@@ -34,7 +34,9 @@ locked**: six of seven had review fixes pasted after the goodbye (8–28 spoken 
 AI tutor" (removed), four fact sheets are under the gate's 1,200 words (B13, B13b, B14, B14b), URLs survive only in the Docs'
 HTML export, one meaningless "aggregate NFR" sum (B13). Arithmetic in all seven numericals re-computed: correct. Each folder's
 `review_pending.md` lists what to verify. Next: per lesson, integrate the tails, verify key rows in the primary text, fresh-agent
-review with the IIBF-book check, fix until ADOPT, lock, then voice page. B04–B10 Gemini folders also sit in the Drive inbox, not
+review with the IIBF-book check, fix until ADOPT, lock, then voice page. **Gemini fix task written (2026-12-02):**
+`B/gemini_fix_B11-B14b.md`, copy in Drive `_gemini/FIX_B11-B14b.md`; owner runs "Read FIX_B11-B14b and fix <ID>", one
+lesson per turn; c2 Docs replace c1 (old ones moved to `<ID>/_c1/`), plus `<ID>_fix_report`. B04–B10 Gemini folders also sit in the Drive inbox, not
 pulled yet.
 
 ## Changes wanted in shared files (for the Module A session to apply)
