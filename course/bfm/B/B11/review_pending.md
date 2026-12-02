@@ -20,3 +20,20 @@ Quick gate (spoken words, '!' count) passes; primary links pass in the Docs' HTM
   ≥ ₹5 crore (Credit Risk Mgmt Directions 2025 paras 64–65); CC/OD no SMA-0; LEF 20 % (+5 % Board, exceptional) / 25 % group;
   LRM coverage 30–40 % a year (bank practice or RBI text?); ECL Directions 2026 "issued, coming 1 Apr 2027".
 - Numericals re-computed: Altman Z 1.565, LEF ₹1,600 / ₹2,000 cr, homework 21 %: all correct.
+
+## c2 check (Claude, 2026-12-02)
+Gemini c2 (Drive `_inbox/gemini/B11/`, .docx; c1 moved to `_c1/`) gate PASS: 9 primary links, fact sheet 1,880 w, spoken
+1,771 w, 0 '!'. Structure: N001–N098 in order, goodbye last, four chapters + close, no AI line, no codes spoken.
+Re-checked in the primary text (rbi.org.in, opened 2026-12-02):
+- RFA ≥ ₹3 crore, CRILC within 7 days, closure within 180 days: Fraud Risk Management Directions 2026 (RBI/DoS/2026-27/412,
+  31 Jul 2026) paras 22, 29, 31 ✓ (the fix report cites paras 14–16: para 14 is the EWS TAT). EWS TAT "preferably not more
+  than 30 days", RMCB approves EWS indicators: para 14 ✓.
+- LEI 20 digits, non-individuals ≥ ₹5 crore, no new / renewal / enhancement: Credit Risk Management Directions 2025 paras 63–65 ✓.
+- CC/OD: SMA-1 (> 30–60 days) and SMA-2 (> 60–90 days) only, no SMA-0: Resolution of Stressed Assets Directions 2025 para 15 ✓.
+- LEF 20 % of eligible capital base (+5 % Board-approved, exceptional) and 25 % group: Concentration Risk Directions 2025
+  paras 15–16 ✓.
+- LRM: at least 30–40 % of the portfolio a year; high-value loans reviewed within 3 months of sanction: RMS in Banks
+  (21 Oct 1999) 3.2.7 ✓ (an RBI figure, not bank practice).
+- ECL / Asset Classification Directions 2026 (RBI/DOR/2026-27/398, 27 Apr 2026) para 2: in force 1 Apr 2027 ✓.
+c1's post-goodbye lines N099–N104 were deleted by Gemini (glossary and an LRM-independence check), not moved: the review
+checks that LRM independence is still taught in Ch4.

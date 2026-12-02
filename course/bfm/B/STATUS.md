@@ -20,7 +20,7 @@ voice page. This session edits only `course/bfm/B/**`, `research/bfm/facts/B*`, 
 | B09 | | | | | |
 | B09b | | | | | |
 | B10 | | | | | |
-| B11 | Gemini draft (`research/bfm/facts/B5.3-B5.6_B11.md`) | c1 draft, NOT locked | pending (`B11/review_pending.md`) | not built (do not voice until reviewed) | PR (2026-12-02) |
+| B11 | c2 (`research/bfm/facts/B5.3-B5.6_B11.md`, 1,880 w, 9 primary URLs) | c2 (Gemini fix, 2026-12-02): tail removed, layout fixed, 1,771 words | 8 key facts re-checked by Claude in RBI texts: all ✓; independent review c1 running | not built | PR (2026-12-02) |
 | B11b | Gemini draft (`research/bfm/facts/B5.7-B5.9-C7.3_B11b.md`) | c1 draft, NOT locked | pending (`B11b/review_pending.md`) | not built (do not voice until reviewed) | PR (2026-12-02) |
 | B12 | Gemini draft (`research/bfm/facts/B6.1-B6.5_B12.md`) | c1 draft, NOT locked | pending (`B12/review_pending.md`) | not built (do not voice until reviewed) | PR (2026-12-02) |
 | B13 | Gemini draft (`research/bfm/facts/B7.1-B7.3-B7.5_B13.md`) | c1 draft, NOT locked | pending (`B13/review_pending.md`) | not built (do not voice until reviewed) | PR (2026-12-02) |
