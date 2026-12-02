@@ -168,6 +168,7 @@ Never a new loose doc.
     Regulatory Board replacing BPSS; IFR final wording; UFCE provision; NARCL guarantee; D-SIB list.
   - Accounts added today (proxy-injected network secrets): Hugging Face (`huggingface.co`, the Maya 2 demo space),
     Kaggle (`api.kaggle.com`).
+- **Resume here (2026-12-02, paused at the usage limit; PR #122 open, branch `ccr-c258ac8b-vwt0r4`):** finishing Module A. Done: A19c c2 locked; c4 trap cards A11, A11b, A15b, A16b; A12 c4. Next, one agent at a time: (1) apply `A/A21/review_c1.md` and `A/A22/review_c1.md` fixes, re-review each (c2); (2) re-run the A20 review (stopped unfinished); (3) c4 queue: A02, A04, A06, A08, A09, A15, A16, A17/A18 (`research/bfm/depth/iibf_book.md`); prompts in this session's scratchpad are lost, re-write from the A19c review.
 - **Research done:** IIBF syllabus; 453 recalled exam items from 7 cycles tagged to units; Importance Map
   (`research/bfm/importance_map.md`), cross-checked with two full memory-based papers; regulatory changes to early
   November 2026 (`research/bfm/regulatory_updates.md`).
