@@ -20,15 +20,29 @@ voice page. This session edits only `course/bfm/B/**`, `research/bfm/facts/B*`, 
 | B09 | | | | | |
 | B09b | | | | | |
 | B10 | | | | | |
-| B11 | | | | | |
-| B11b | | | | | |
-| B12 | | | | | |
-| B13 | | | | | |
-| B13b | | | | | |
-| B14 | | | | | |
-| B14b | | | | | |
+| B11 | Gemini draft (`research/bfm/facts/B5.3-B5.6_B11.md`) | c1 draft, NOT locked | pending (`B11/review_pending.md`) | not built (do not voice until reviewed) | PR (2026-12-02) |
+| B11b | Gemini draft (`research/bfm/facts/B5.7-B5.9-C7.3_B11b.md`) | c1 draft, NOT locked | pending (`B11b/review_pending.md`) | not built (do not voice until reviewed) | PR (2026-12-02) |
+| B12 | Gemini draft (`research/bfm/facts/B6.1-B6.5_B12.md`) | c1 draft, NOT locked | pending (`B12/review_pending.md`) | not built (do not voice until reviewed) | PR (2026-12-02) |
+| B13 | Gemini draft (`research/bfm/facts/B7.1-B7.3-B7.5_B13.md`) | c1 draft, NOT locked | pending (`B13/review_pending.md`) | not built (do not voice until reviewed) | PR (2026-12-02) |
+| B13b | Gemini draft (`research/bfm/facts/B7.4-B7.6-B7.8_B13b.md`) | c1 draft, NOT locked | pending (`B13b/review_pending.md`) | not built (do not voice until reviewed) | PR (2026-12-02) |
+| B14 | Gemini draft (`research/bfm/facts/B8.1_B14.md`) | c1 draft, NOT locked | pending (`B14/review_pending.md`) | not built (do not voice until reviewed) | PR (2026-12-02) |
+| B14b | Gemini draft (`research/bfm/facts/B8.2-B8.3_B14b.md`) | c1 draft, NOT locked | pending (`B14b/review_pending.md`) | not built (do not voice until reviewed) | PR (2026-12-02) |
+
+## Gemini batch B11–B14b (imported 2026-12-02)
+Drafts from Drive `_inbox/gemini/` (Gemini's handoff said each passed three Gemini-run reviews). Found at import, so **not
+locked**: six of seven had review fixes pasted after the goodbye (8–28 spoken lines; B11 is clean), six opened with "I am your
+AI tutor" (removed), four fact sheets are under the gate's 1,200 words (B13, B13b, B14, B14b), URLs survive only in the Docs'
+HTML export, one meaningless "aggregate NFR" sum (B13). Arithmetic in all seven numericals re-computed: correct. Each folder's
+`review_pending.md` lists what to verify. Next: per lesson, integrate the tails, verify key rows in the primary text, fresh-agent
+review with the IIBF-book check, fix until ADOPT, lock, then voice page. B04–B10 Gemini folders also sit in the Drive inbox, not
+pulled yet.
 
 ## Changes wanted in shared files (for the Module A session to apply)
+- `research/bfm/coverage.csv` row C7.3 (Module C row) still names B11; the credit-derivatives comparison is taught in B11b.
+  D4.2 names B13;B14 (B14b also touches it). Module A/C/D sessions please update.
+- `tools/gemini/gate.py` reads the Docs .txt export, which drops hyperlinks, so "primary links 0" for B11–B14b although the
+  Docs hold 8–11 each. Suggest counting links from an HTML export. Gemini's scripts came in three cue layouts (glued, cue-first
+  `N001 · [S | …] line`, and a tab table); `unglue.py`/`import_lesson.py` read only the first.
 - `course/bfm/B/plans_B.md` is Module B's own file, so the plan lines are corrected here, not in a shared file. Done or
   noted: B01 "basis risk 5 cycles" is right only when the Dec 2025 full paper (FP1 Q60) is counted (topic lists: 4).
 - `research/bfm/course_plan.md` v4: lesson lengths. Class-edition lessons run longer than the plan's ~14.5 min:
