@@ -1,6 +1,6 @@
 All names, amounts, and rates illustrative. Checked two independent ways in Python (Decimal arithmetic and basic calculator key presses); all match. Basic 8-function calculator only (+ − × ÷ % √).
 
-# Warm-up · B10 Homework (N002–N004)
+# Warm-up · last class homework (N002–N004)
 
 Altman Z-score ratios: X1 = 0.05, X2 = 0.10, X3 = 0.05, X4 = 0.50, X5 = 0.90.
 
@@ -40,7 +40,7 @@ Bank Eligible Capital Base (Tier 1 capital) = ₹8,000 crore \[F20\].
 
   - **Method 2:** 8000 ÷ 4 = → **₹2,000.0000 crore**
 
-# Homework (N096)
+# Homework (N102)
 
 Bank Tier 1 capital = ₹10,000 crore; single borrower exposure = ₹2,100 crore \[F20\].
 

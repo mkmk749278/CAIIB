@@ -37,3 +37,6 @@ Re-checked in the primary text (rbi.org.in, opened 2026-12-02):
 - ECL / Asset Classification Directions 2026 (RBI/DOR/2026-27/398, 27 Apr 2026) para 2: in force 1 Apr 2027 ✓.
 c1's post-goodbye lines N099–N104 were deleted by Gemini (glossary and an LRM-independence check), not moved: the review
 checks that LRM independence is still taught in Ch4.
+
+## Locked (2026-12-02)
+Review c1 ADOPT WITH FIXES → c3 fixes → re-review c2 ADOPT. This file is history now.

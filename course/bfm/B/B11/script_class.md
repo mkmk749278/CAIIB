@@ -1,5 +1,5 @@
 # B11 · "Credit risk controlled: from one loan to the whole book" · CLASS EDITION (script c3, with cue sheet)
-* Status: c3, 2026-12-02 (review c1 fixes applied). Standard style (course/spec/lesson_spec.md): one question per idea, one pause check per chapter, at most one light line per chapter, plain words; 12–15 min.
+* Status: c3 LOCKED, 2026-12-02 (review c1 fixes applied; re-review c2 ADOPT). Standard style (course/spec/lesson_spec.md): one question per idea, one pause check per chapter, at most one light line per chapter, plain words; 12–15 min.
 * Plan: course/bfm/B/plans_B.md §B11 (split: B11 controls & LRM; v3 additions (1)–(5)). Course order v4: B10 → B11 → B11b.
 * Syllabus: B5.3 (Credit risk control and monitoring), B5.4 (Credit risk policies at transaction level), B5.5 (Portfolio-level control; active portfolio management), B5.6 (Loan review mechanism).
 * Facts: B11_fact_sheet, rows cited as [F1]–[F28]. Sums: B11_numericals. Practice: B11_practice.
@@ -405,7 +405,7 @@ N092 · The Board or a Committee of the Board. Two: what minimum share of the po
 > 1 N: "1. Board / Board Committee ✓" · 2 S: card "2/3: annual LRM portfolio coverage?" · H: 3 s [F25]
 
 
-N093 · Thirty to forty per cent. Three, the twist: how often should a high-risk account undergo L-R-M review?
+N093 · Thirty to forty per cent. Three, the twist: in R-B-I's example, how often is a high-risk account reviewed?
 > 1 N: "2. At least 30–40% ✓" · 2 S: card "3/3: high-risk account LRM frequency?" · H: 3 s [F26]
 
 
@@ -446,7 +446,7 @@ N101 · You can now check transaction policies, tag E-W-S and S-M-A, apply L-E-F
 
 
 N102 · Homework: Tier one capital is ten thousand crore; one borrower owes two thousand one hundred crore. Within the normal limit? If not, what allows it?
-> 1 C: homework card "Tier 1 ₹10,000 cr · Exposure ₹2,100 cr → LEF breach?"
+> 1 C: homework card "Tier 1 ₹10,000 cr · Exposure ₹2,100 cr → within 20%? If not, what allows it?"
 
 
 N103 · Next class, we pass credit risk on—using collateral, securitisation, and credit derivatives—and see what risk stays behind.
