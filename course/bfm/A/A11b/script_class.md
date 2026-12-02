@@ -1,6 +1,6 @@
 # A11b · "The money before the money" · CLASS EDITION (script c3, with cue sheet)
 
-- **Status**: **c3 locked**, 2026-11-22: re-review c2 ADOPT WITH FIXES (0 H, 1 M), the Medium (practice key spread) and Lows applied. c2, 2026-11-22: every High and Medium of the three c1 reviews fixed (`review_ack_c1.md`). c1, 2026-11-22. Standard style (`course/spec/lesson_spec.md`): concepts plus two short sums.
+- **Status**: **c4 locked**, 2026-12-02: IIBF-book check (`research/bfm/depth/book_check_A5.md`): trap 'LIBOR ✗ · ARR ✓' (S2); cue sheet only, spoken lines and voice page unchanged. **c3**, 2026-11-22: re-review c2 ADOPT WITH FIXES (0 H, 1 M), the Medium (practice key spread) and Lows applied. c2, 2026-11-22: every High and Medium of the three c1 reviews fixed (`review_ack_c1.md`). c1, 2026-11-22. Standard style (`course/spec/lesson_spec.md`): concepts plus two short sums.
 - **Plan**: `course/bfm/A/plans_A.md` §A11 (split v4: A11 rules, **A11b finance**). Course order v4: A11 → **A11b** → A12.
 - **Syllabus**: A5.3 (export finance); feeds A12 (discounting, crystallisation, the full case).
 - **Facts**: `research/bfm/facts/A5.3_A11b.md`; rows cited as [F3]. NTP from `research/bfm/sources/fedai_rules_cutoff.md`
@@ -257,7 +257,7 @@ N060 · The normal transit period. Now, her loan could be in dollars, not rupees
 > 1 S: the blue band splits: "₹ PC" · "USD PCFC" [F22]
 
 N061 · Why? Dollar loans often cost less than rupee loans. Her bank prices it on a dollar benchmark rate, and funds it from foreign currency deposits or lines abroad.
-> 1 C: card "PCFC: any convertible currency · priced on an alternative reference rate (ARR) · funded from EEFC, FCNR(B), lines of credit" [F21, F22]
+> 1 C: card "PCFC: any convertible currency · priced on an alternative reference rate (ARR) · funded from EEFC, FCNR(B), lines of credit" [F21, F22] · 2 C: trap card "PCFC / EBR over 'LIBOR' ✗ ended (USD, 30 Jun 2023) · ARR (e.g. SOFR) ✓" [F22] (c4, book check S2)
 
 N062 · It covers domestic and imported inputs, for cash exports only. Same three sixty days. No export by then? It's settled at the T-T selling rate.
 > 1 C: card "PCFC: domestic + imported inputs (imported inputs on supplier's credit → domestic inputs only) · cash exports · max 360 days · no export → TT selling rate" [F22] · 2 B: circle "TT selling"

@@ -1,6 +1,6 @@
 # A15b · "Who covers the lender?" · CLASS EDITION (script c3, with cue sheet)
 
-- **Status**: **c3 locked**, 2026-11-22: re-review c2 ADOPT (0 H, 0 M, 7 L); Lows applied (ack at the end of
+- **Status**: **c4 locked**, 2026-12-02: IIBF-book check (`research/bfm/depth/book_check_A7.md`): old 'WTPS 90–95 %' on the ECIB trap card (S2); cue sheet only, spoken lines and voice page unchanged. **c3**, 2026-11-22: re-review c2 ADOPT (0 H, 0 M, 7 L); Lows applied (ack at the end of
   `review_c2.md`). c2: every High and Medium of the three c1 reviews fixed, most Lows applied
   (`review_ack_c1.md`). c1, 2026-11-22. Standard style (`course/spec/lesson_spec.md`): one question per idea, one pause
   check per chapter, at most one light line per chapter, plain words; 12–15 min.
@@ -119,7 +119,7 @@ N021 · And for eligible small exporters' accounts, whole turnover now offers ni
 > 1 C: cover table adds "WT, eligible small exporters' accounts: 90 % (since Jul 2022; check the latest)" [F11] · 2 B: box "90 %"
 
 N022 · So when a question says "E-C-I-B pays", ask: which cover, which account? Two-thirds, seventy-five and ninety each belong to one.
-> 1 C: trap card "'ECIB pays 75 %' as a rule ✗ · ask: which cover, which account ✓" [F12] · 2 S: the cover table glows
+> 1 C: trap card "'ECIB pays 75 %' as a rule ✗ · ask: which cover, which account ✓" [F12] · 2 S: the cover table glows · 3 N: "older books: 'WTPS 90–95 % for policyholders, 50–75 % for others' ✗ · today: WT-PC 50–75 %, WT-PS 50–95 %" [F9, F10] (c4, book check S2)
 
 N023 · Premium is in paise per hundred rupees per month. Individual packing credit: twelve paise, on the highest amount outstanding that month.
 > 1 C: card "IN-PC premium: 12 paise per ₹100 per month · on the highest amount outstanding on any day · WT covers: on the average daily product" [F7, F19]
