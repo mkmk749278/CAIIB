@@ -1,4 +1,4 @@
-# A12 · Practice (c3, 2026-11-22; c1 and c2 review fixes applied)
+# A12 · Practice (c3, 2026-11-22; c1 and c2 review fixes applied; c4 P13, 2026-12-02)
 
 Our own items; figures illustrative. Rules as at 31 Dec 2026. Reasons cite `research/bfm/facts/A5.11-A5.3_A12.md`
 [F#], A11b's sheet [A11b F#] or `numericals.md`. Sums checked by `tools/check/export_bills.py`. Interest on a
@@ -71,3 +71,10 @@ numericals P11].*
 the dollars at:
 (a) TT selling (b) bill buying (c) **TT buying, after the money is credited to its Nostro** (d) the crystallisation rate
 *Reason: FEDAI 2.5(a) [F20]; nothing was advanced, so nothing is crystallised.*
+
+**P13.** (c4) After crystallisation, the buyer's dollars are credited in the bank's Nostro on 14 July; the credit advice
+reaches the branch on 16 July. Interest on her crystallised rupee debt is charged up to:
+(a) 16 July, when the branch learns of it (b) the notional due date (c) **14 July, the date the proceeds are credited in
+the Nostro** (d) the crystallisation date
+*Reason: the bill is realised when the proceeds reach the bank's Nostro, not when the advice arrives [F24]; ₹86,40,000
+× 10.95 % × 20 ÷ 365 = ₹51,840 (numericals Q5a); (b), (d) are earlier dates already passed.*

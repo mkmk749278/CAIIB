@@ -1,6 +1,6 @@
 # A12 · "When the money is late" · CLASS EDITION (script c3, with cue sheet)
 
-- **Status**: **c3 locked**, 2026-11-22: re-review c2 ADOPT WITH FIXES (1 H, 1 M, 7 L), all applied (`review_c2.md`). c2, 2026-11-22: every High and Medium of the three c1 reviews fixed (`review_ack_c1.md`). c1, 2026-11-22.
+- **Status**: **c4 locked**. c4 (2026-12-02): book-check fixes: trap "bill selling ✗" added to the crystallisation card (N041, cue only); realisation = the Nostro credit (value) date (N048 reworded, N049a added, N049 trimmed; F24; numericals Q5a; practice P13); commission line decided: not in the sums, cue note on N017a's card (charges are each bank's own schedule, FEDAI Rules preamble para 1; F23); not added: the book's Vostro-debit rule for rupee bills (not in FEDAI 10th edition or the CF Directions); `c4_changes.md`. c3 locked, 2026-11-22: re-review c2 ADOPT WITH FIXES (1 H, 1 M, 7 L), all applied (`review_c2.md`). c2, 2026-11-22: every High and Medium of the three c1 reviews fixed (`review_ack_c1.md`). c1, 2026-11-22.
   Standard style (`course/spec/lesson_spec.md`); a case lesson (C): the moves kept, the time spent on the case's steps
   and sums.
 - **Plan**: `course/bfm/A/plans_A.md` §A12. Course order v4: A11b → **A12** → A13.
@@ -25,7 +25,7 @@
 - **Not in this video**: import bill crystallisation (A13); ECGC cover (A15); EBR detail (A11b); externalisation
   countries and EBR overdue rules (fact sheet F12, F18: PDF traps page). The five statements of chapter 4 cover period,
   no export, liquidation, running account and amount basis (eligibility was A11b's N012a).
-- **Length**: ~1,680 spoken words + ~3 min of holds ≈ 15 min. Chapters: 1 discounting the bill (~3.5 min) ·
+- **Length**: ~1,700 spoken words (c4: +18) + ~3 min of holds ≈ 15 min. Chapters: 1 discounting the bill (~3.5 min) ·
   2 interest up front (~3.5 min) · 3 unpaid: crystallisation (~5 min) · 4 the packing-credit statements (~2 min) ·
   close (~1.5 min). If the measured take runs over 15:00, cut in order: N017a's second sentence; N052a.
 - **Cue sheet**: S scene · N note · G glow · M map · C card · B board mark · H hold. Picture: A11b's money lane under the
@@ -99,7 +99,7 @@ N017 · Eighty-five lakh eighty thousand rupees. Hold on to that number. It's wh
 > 1 S: keys "100000 × 85.8 = 8580000" · 2 B: box "₹85,80,000" [numericals Q1]
 
 N017a · On bills not under an L-C, many banks also hold back a margin. That's bank practice; the case will say. Here, none.
-> 1 C: card "margin on bills not under LC: bank practice, stated in the case · here: none" [Leads]
+> 1 C: card "margin on bills not under LC: bank practice, stated in the case · commission / charges: the bank's own schedule, added only if the case gives them · here: none" [Leads, F23]
 
 N018 · Pause check for chapter one. One. A bill under an L-C: purchased, discounted, or negotiated?
 > 1 S: card "under LC?" · H: 3 s
@@ -199,7 +199,7 @@ N040 · The twenty-fourth of June. Now the big question. Which rate? Think about
 > 1 S: pin "Thu 24 Jun 2027 · crystallise" [numericals Q3] · 2 S: the counter, both sides lit · H: 3 s
 
 N041 · Many of you say bill buying again. No. The dollars never came, and she owes them. So the bank sells her the dollars.
-> 1 B: arrow OUT, red side "bank sells" · 2 C: trap card "bill buying again ✗ · TT selling ✓" [F10, F15]
+> 1 B: arrow OUT, red side "bank sells" · 2 C: trap card "bill buying again ✗ · bill selling ✗ · TT selling ✓" [F10, F15]
 
 N042 · The T-T selling rate on that day. Here, eighty-six rupees forty paise, illustrative. Her rupee debt?
 > 1 C: card "crystallisation → TT selling rate (FEDAI 2.1(b)(iii)) · even if a forward was used at discount" [F10] · 2 S: sum card "USD 100,000 × ₹86.40" · H: 8 s
@@ -222,11 +222,14 @@ N046a · So on that day, her total dues are eighty-seven lakh seventeen thousand
 N047 · So our opening question. The bank doesn't simply wait. It fixes her debt in rupees, at T-T selling, and adds interest.
 > 1 G: "bank waits" dims; "makes her owe it in rupees" lights with "at TT selling + interest"
 
-N048 · Then, on the fourteenth of July, Hamburg pays. Dollars arrive now. Which rate converts them?
-> 1 S: pin "Wed 14 Jul 2027 · paid"; dollars arrive at the counter · H: 3 s
+N048 · Then Hamburg pays. The dollars land in the bank's account abroad on the fourteenth of July. Which rate converts them?
+> 1 S: pin "Wed 14 Jul 2027 · credited in the bank's Nostro"; dollars arrive at the counter · H: 3 s
 
-N049 · T-T buying. The dollars are already in the bank's account abroad. At eighty-five rupees ninety-five paise, illustrative: eighty-five lakh ninety-five thousand.
+N049 · T-T buying. At eighty-five rupees ninety-five paise, illustrative: eighty-five lakh ninety-five thousand.
 > 1 C: card "proceeds after crystallisation → TT buying (or a contract booked for them)" [F13] · 2 S: keys "100000 × 85.95 = 8595000" [numericals Q5]
+
+N049a · Remember that landing date: it's when her bill is realised. Count interest to it, even if the advice reaches the branch later.
+> 1 C: card "realised = the day the proceeds are credited in the bank's Nostro (value date) · not the day the advice reaches the branch" [F24] · 2 N: "advice on 16 Jul? interest still to 14 Jul" [numericals Q5a]
 
 N050 · Her debt is now in rupees, so interest runs on eighty-six lakh forty thousand. Twenty days: fifty-one thousand eight hundred forty.
 > 1 S: keys "8640000 × 10.95 % = 946080 × 20 = 18921600 ÷ 365 = 51840" [numericals Q5]
