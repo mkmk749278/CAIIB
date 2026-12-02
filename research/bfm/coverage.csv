@@ -55,11 +55,11 @@ A6.6,A,A6 External Commercial Borrowings and Foreign Investments in India,Eligib
 A6.7,A,A6 External Commercial Borrowings and Foreign Investments in India,Eligible investee entities,A19b,assigned,v3: moved to new A19b (A19 was overloaded)
 A6.8,A,A6 External Commercial Borrowings and Foreign Investments in India,Eligible investment instruments,A19b,assigned,v3: moved to new A19b (A19 was overloaded)
 A6.9,A,A6 External Commercial Borrowings and Foreign Investments in India,Prohibited sectors,A19b,assigned,v3: moved to new A19b (A19 was overloaded)
-A6.10,A,A6 External Commercial Borrowings and Foreign Investments in India,Rules governing pledge of shares,A19b,assigned,v3: moved to new A19b (A19 was overloaded)
-A6.11,A,A6 External Commercial Borrowings and Foreign Investments in India,Operational guidelines,A19b,assigned,v3: moved to new A19b (A19 was overloaded)
+A6.10,A,A6 External Commercial Borrowings and Foreign Investments in India,Rules governing pledge of shares,A19c,assigned,v3: moved to new A19b (A19 was overloaded); v4: A19c
+A6.11,A,A6 External Commercial Borrowings and Foreign Investments in India,Operational guidelines,A19c,assigned,v3: moved to new A19b (A19 was overloaded); v4: A19c
 A6.12,A,A6 External Commercial Borrowings and Foreign Investments in India,Snapshot of Non-Debt Instruments (NDI) Rules,A19b,assigned,v3: moved to new A19b (A19 was overloaded)
-A6.13,A,A6 External Commercial Borrowings and Foreign Investments in India,Documents for obtaining foreign investment,A19b,assigned,v3: moved to new A19b (A19 was overloaded)
-A6.14,A,A6 External Commercial Borrowings and Foreign Investments in India,Documents for refund of foreign investment,A19b,assigned,v3: moved to new A19b (A19 was overloaded)
+A6.13,A,A6 External Commercial Borrowings and Foreign Investments in India,Documents for obtaining foreign investment,A19c,assigned,v3: moved to new A19b (A19 was overloaded); v4: A19c
+A6.14,A,A6 External Commercial Borrowings and Foreign Investments in India,Documents for refund of foreign investment,A19c,assigned,v3: moved to new A19b (A19 was overloaded); v4: A19c
 A7.1,A,A7 Risks in Foreign Trade: Role of ECGC,Definition of risk and risks in international trade,A15,assigned,
 A7.2,A,A7 Risks in Foreign Trade: Role of ECGC,Country risk,A15,assigned,
 A7.3,A,A7 Risks in Foreign Trade: Role of ECGC,Export credit insurance in international trade,A15,assigned,
