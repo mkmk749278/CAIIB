@@ -1,6 +1,6 @@
 # A16b · "Owning abroad, lending home, and the travel counter" · CLASS EDITION (script c3, with cue sheet)
 
-- **Status**: **c3 locked**, 2026-11-22: re-review c2 ADOPT WITH FIXES (0 H, 1 M, 8 L); the Medium and Lows applied (ack at
+- **Status**: **c4 locked**, 2026-12-02: IIBF-book check (`research/bfm/depth/book_check_A2.md`): trap '60 days ✗ · 90 days ✓' for ODI proceeds (S4); the cash 'below ₹50,000' trap was already there (S5); cue sheet only, spoken lines and voice page unchanged. **c3**, 2026-11-22: re-review c2 ADOPT WITH FIXES (0 H, 1 M, 8 L); the Medium and Lows applied (ack at
   the end of `review_c2.md`); the re-review said no further review is needed after the M1 fix. c2, 2026-11-22: every Medium of the three c1 reviews fixed (expert 3, examiner 3, beginner 9) and the
   main Lows applied (`review_ack_c1.md`); for re-review. c1, 2026-11-22. Standard style (`course/spec/lesson_spec.md`): one
   question per idea, one pause check per chapter, at most one light line per chapter, plain words; 12–15 min.
@@ -166,7 +166,7 @@ N034 · Before the first remittance, her bank registers the foreign company and 
 > 1 C: card "before remitting: UIN through one designated bank · Form FC with Form A2" [F21, F34]
 
 N034a · Then proof of her shares within six months. She can sell only after a year; the money comes home within ninety days.
-> 1 C: card "proof: 6 months · sell: after at least 1 year · proceeds home: 90 days · sale reported: 30 days" [F21, F22]
+> 1 C: card "proof: 6 months · sell: after at least 1 year · proceeds home: 90 days · sale reported: 30 days" [F21, F22] · 2 C: trap card "proceeds home in '60 days' ✗ old ODI rule · 90 days ✓" [F22] (c4, book check S4)
 
 N034b · And a yearly performance report, by thirty-first December. Below ten per cent without control, none needed.
 > 1 C: card "Annual Performance Report: by 31 Dec · CA-certified · not needed below 10 % without control" [F23] · 2 N: "her listed-share OPI: reported by the bank under LRS, no OPI form" [F24] · 3 C: trap card "FEMA 120/2004 'JV / WOS' ✗ superseded 22 Aug 2022 · OI Rules 2022 ✓" [F26]

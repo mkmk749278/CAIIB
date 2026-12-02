@@ -1,4 +1,4 @@
-# A12 · Numericals (c3, 2026-11-22)
+# A12 · Numericals (c3, 2026-11-22; c4 Q5a, 2026-12-02)
 
 All rates, interest rates and dates illustrative. Checked by `python3 tools/check/export_bills.py` (two ways: Decimal,
 and 12-digit calculator key presses; dates by calendar); all OK. Basic 8-function calculator only. Interest on a
@@ -35,6 +35,13 @@ Hamburg pays on Wed 14 Jul 2027, 20 days after crystallisation. TT buying [F13]:
 Interest on the crystallised ₹86,40,000 for 20 days [F11]: `8640000 × 10.95 % =` 946080 · `× 20 =` 18921600 ·
 `÷ 365 =` → ₹51,840.
 She still pays: `8640000 − 8595000 =` 45000 · `+ 51840 =` → **₹96,840**.
+
+### Q5a · Which day counts as realised (N049a, c4)
+The dollars are credited in the bank's Nostro on **Wed 14 Jul 2027**; the credit advice reaches the branch on Fri 16 Jul.
+Realised on the **Nostro credit (value) date** [F24], so interest runs 24 Jun → 14 Jul = **20 days**: ₹51,840 (Q5).
+Way 1 (keys): `8640000 × 10.95 % =` 946080 · `× 20 =` 18921600 · `÷ 365 =` → **₹51,840**.
+Way 2 (per day): `8640000 × 10.95 % =` 946080 · `÷ 365 =` 2592 a day · `× 20 =` → ₹51,840. Counting to the advice date
+(22 days, `2592 × 22 =` 57024) would overcharge her `57024 − 51840 =` **₹5,184** ✗.
 
 ## Faded variant (N026–N027): sight bill
 USD 60,000 sight bill, not under LC, purchased at bill buying ₹85.50; NTP 25 days at 7.3 %.

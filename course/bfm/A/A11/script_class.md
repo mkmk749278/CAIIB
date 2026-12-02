@@ -1,6 +1,6 @@
 # A11 · "From the first form to the last dollar" · CLASS EDITION (script c3, with cue sheet)
 
-- **Status**: **c3 locked**, 2026-11-22: re-review c2 ADOPT WITH FIXES (0 H, 1 M), the Medium (cuts) and Lows applied; N005a, N055, N073 dropped. c2, 2026-11-22: every High and Medium of the three c1 reviews fixed (`review_ack_c1.md`). c1, 2026-11-22. Standard style (`course/spec/lesson_spec.md`): concepts, one date calendar, no sums
+- **Status**: **c4 locked**, 2026-12-02: IIBF-book check (`research/bfm/depth/book_check_A5.md`): EDF-waiver note on the exempt-list trap (S5); cue sheet only, spoken lines and voice page unchanged. **c3**, 2026-11-22: re-review c2 ADOPT WITH FIXES (0 H, 1 M), the Medium (cuts) and Lows applied; N005a, N055, N073 dropped. c2, 2026-11-22: every High and Medium of the three c1 reviews fixed (`review_ack_c1.md`). c1, 2026-11-22. Standard style (`course/spec/lesson_spec.md`): concepts, one date calendar, no sums
   beyond counting months.
 - **Plan**: `course/bfm/A/plans_A.md` §A11 (split v4: A11 rules, A11b finance). Course order v4: A10 → **A11** → A11b.
 - **Syllabus**: A5.1 (exchange and trade control guidelines for exporters), A5.5 (EDPMS), and from A5.2 the
@@ -111,7 +111,7 @@ N022 · For an individual, at any amount. For a firm or company, if the remittan
 > 1 N: "resident individual: any amount · others: ≤ ₹10 lakh" [F6] · 2 B: box "₹10 lakh"
 
 N023 · Who needn't declare? Many of you will remember a long exempt list from older books: samples, gifts. The new rules keep just one: a traveller's personal effects.
-> 1 C: trap card "long exempt list (old MD) ✗ superseded 1 Oct 2026 · traveller's personal effects: not an exporter ✓" [F7]
+> 1 C: trap card "long exempt list (old MD) ✗ superseded 1 Oct 2026 · traveller's personal effects: not an exporter ✓" [F7] · 2 N: "also gone with the old MD: EDF waiver limits (2 %; gems and jewellery ₹1 cr or 2 %) ✗ · status holders' free-of-cost limit is the FTP's own rule (later lesson)" [F14; A14 F29] (c4, book check S5)
 
 N024 · Pause check for chapter one. One. Who issues the I-E-C?
 > 1 S: card "IEC issued by?" · H: 3 s
