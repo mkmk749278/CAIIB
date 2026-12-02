@@ -45,7 +45,7 @@ order, so they stand; change A07's lines if it is ever re-voiced.
 | B01 | "Hello and welcome, everyone. Today we open a new module." | "That's Module B begun. Rest well, and I'll see you in the next class." |
 | B02 | "Good to have you back. Let's pick up from the house we drew last time." | "That's the framework done. Close the notebook, stretch, and I'll see you in the next class." |
 | B03 | "Hi everyone. Pen, notebook and calculator, please. This one is a working class." | "That's the numbers class done. Two more sums on your own tonight, and we meet again next class." |
-| B11 (draft) | "Welcome back, everyone. Last class we measured credit risk; today we control it." | "That's credit risk controlled, from one loan file to the whole book. Take a breather, and I'll see you in the next class." |
+| B11 | "Welcome back, everyone. Last class we measured credit risk; today we step into the file room to control it." | "That's credit risk controlled, from one loan file to the whole book. Take a breather, and I'll see you in the next class." |
 | B11b (draft) | "Good to have you back, everyone. Last time we controlled loans; today we pass risk on." | "That's credit risk passed on—and the pieces that stay behind. Rest up, and I'll see you in the next class." |
 | B12 (draft) | "Hello everyone, and welcome in. An ATM outage, forged cheque, and flooded server room all trigger one risk type." | "That's operational risk—from cause and event to resilience. Take a good break, and I'll see you in the next class." |
 | B13 (draft) | "Good afternoon, everyone, and welcome to today's liquidity risk session." | "Keep revising your maturity ladders cleanly, and I will see you in the next session. Take care." |

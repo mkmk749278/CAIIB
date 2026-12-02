@@ -20,7 +20,7 @@ voice page. This session edits only `course/bfm/B/**`, `research/bfm/facts/B*`, 
 | B09 | | | | | |
 | B09b | | | | | |
 | B10 | | | | | |
-| B11 | Gemini draft (`research/bfm/facts/B5.3-B5.6_B11.md`) | c1 draft, NOT locked | pending (`B11/review_pending.md`) | not built (do not voice until reviewed) | PR (2026-12-02) |
+| B11 | c3 (`research/bfm/facts/B5.3-B5.6_B11.md`, 9 primary URLs; key facts re-checked by Claude) | **c3 locked** (2026-12-02; Gemini c2 + Claude fixes; 1,885 words, 104 lines) | review c1 ADOPT WITH FIXES (H1 rejected: GN 2002 para 8.4.4 exists), re-review c2 ADOPT | `B11/voice_page.html` (2 parts: 8,936 · 3,169 chars) https://claude.ai/artifact/W19XPsbcsqRrHsqf6Q3mJ9 | PR (2026-12-02) |
 | B11b | Gemini draft (`research/bfm/facts/B5.7-B5.9-C7.3_B11b.md`) | c1 draft, NOT locked | pending (`B11b/review_pending.md`) | not built (do not voice until reviewed) | PR (2026-12-02) |
 | B12 | Gemini draft (`research/bfm/facts/B6.1-B6.5_B12.md`) | c1 draft, NOT locked | pending (`B12/review_pending.md`) | not built (do not voice until reviewed) | PR (2026-12-02) |
 | B13 | Gemini draft (`research/bfm/facts/B7.1-B7.3-B7.5_B13.md`) | c1 draft, NOT locked | pending (`B13/review_pending.md`) | not built (do not voice until reviewed) | PR (2026-12-02) |
@@ -52,6 +52,9 @@ pulled yet.
   method") is followed; the plan's minute figures for Module B can be updated when convenient.
 - Shared tools: none needed so far. B03's numerical checker lives in its lesson folder
   (`course/bfm/B/B03/check_b03.py`) instead of `tools/check/`; move it there if the Module A session prefers.
+
+## Notes for other Module B lessons
+- B10: its homework must be the Z-score set B11's warm-up checks: X1 0.05 · X2 0.10 · X3 0.05 · X4 0.50 · X5 0.90 (Z = 1.565, distress).
 
 ## Fact-freeze items (January 2027)
 - B01: open Annex 1 of RBI circular DOR.MRG.REC.80 (28 Feb 2024) or the CA Directions 2025 paragraph that defines
