@@ -124,9 +124,9 @@ B5.3,B,B5 Credit Risk,Credit risk control and monitoring,B11,assigned,
 B5.4,B,B5 Credit Risk,Credit risk policies at transaction level,B11,assigned,
 B5.5,B,B5 Credit Risk,Credit control and monitoring at portfolio level; active credit portfolio management,B11,assigned,
 B5.6,B,B5 Credit Risk,Loan review mechanism (LRM),B11,assigned,
-B5.7,B,B5 Credit Risk,Credit risk mitigation,B06;B11,assigned,
-B5.8,B,B5 Credit Risk,Securitisation,B11,assigned,
-B5.9,B,B5 Credit Risk,Credit derivatives,B11,assigned,
+B5.7,B,B5 Credit Risk,Credit risk mitigation,B06;B11b,assigned,v4: B11b split (CRM levels and residual risks)
+B5.8,B,B5 Credit Risk,Securitisation,B11b,assigned,v4: B11b split
+B5.9,B,B5 Credit Risk,Credit derivatives,B11b,assigned,v4: B11b split
 B6.1,B,B6 Operational Risk and Integrated Risk Management,Operational risk: general; classification; event types (definitions),B12,assigned,
 B6.2,B,B6 Operational Risk and Integrated Risk Management,Operational risk management practices; management overview and organisation structure,B12,assigned,
 B6.3,B,B6 Operational Risk and Integrated Risk Management,Processes and framework; monitoring and control practices,B12,assigned,
@@ -142,8 +142,8 @@ B7.6,B,B7 Liquidity Risk Management,Overseas operations of Indian banks; foreign
 B7.7,B,B7 Liquidity Risk Management,Broad norms for liquidity management; liquidity across currencies,B13b,assigned,v3: B13 split into B13 + B13b
 B7.8,B,B7 Liquidity Risk Management,Management information system; reporting to RBI; internal controls,B13b,assigned,v3: B13 split into B13 + B13b
 B8.1,B,B8 Basel III Framework on Liquidity Standards,Liquidity coverage ratio,B14,assigned,
-B8.2,B,B8 Basel III Framework on Liquidity Standards,Liquidity risk monitoring tools,B14,assigned,v3: added to B14
-B8.3,B,B8 Basel III Framework on Liquidity Standards,Net stable funding ratio,B14,assigned,
+B8.2,B,B8 Basel III Framework on Liquidity Standards,Liquidity risk monitoring tools,B14b,assigned,v3: added to B14; v4: B14b split
+B8.3,B,B8 Basel III Framework on Liquidity Standards,Net stable funding ratio,B14b,assigned,v4: B14b split
 C1.1,C,C1 Introduction to Treasury Management,The concept; functions of integrated treasury,C01,assigned,
 C1.2,C,C1 Introduction to Treasury Management,The process of globalisation,C01,assigned,check C01 plan v4 (2026-11-21): full home C01
 C1.3,C,C1 Introduction to Treasury Management,Evolving role of treasury as profit centre,C01,assigned,
