@@ -1,5 +1,5 @@
 # C05 · Practice Questions ("Bonds: the family, price and yield") (c2, 2026-12-06)
-7 original CAIIB BFM questions (4 MCQs + 3 keyed-in numericals) covering all blueprint question kinds (define, purpose, who/when/how much, compare, exception, calculate, apply to a case). Every answer and trap traces to C05_fact_sheet ([F#]). All names and numbers are illustrative.
+7 original CAIIB BFM questions (4 MCQs + 3 keyed-in numericals) covering all blueprint question kinds (define, purpose, who/when/how much, compare, exception, calculate, apply to a case). Every answer and trap traces to `research/bfm/facts/C2.3-C5.3_C05.md` ([F#]). All names and numbers are illustrative.
 Q1 · MCQ (Compare / Regulatory Trap — Investment Classification)
 Under RBI's Commercial Banks – Classification, Valuation and Operation of Investment Portfolio Directions, 2025 (as at 31 December 2026), which statement is correct?
 
@@ -106,3 +106,16 @@ Workings & Keys:
 
 
 Reason: For a premium bond, annual capital loss reduces YTM below both coupon rate (9.00%) and current yield (8.65%) [F26, F28].
+
+Q8 · MCQ (Who — valuation benchmarks; old-book trap)
+Since 31 March 2018, the valuation benchmarks banks use for Central and State Government securities are published by:
+* A. FIMMDA
+* B. FBIL
+* C. CCIL
+* D. the Public Debt Office of RBI
+
+
+Answer: B
+
+
+Reason: FBIL took over G-Sec and SDL valuation from FIMMDA w.e.f. 31 Mar 2018 (RBI/2017-18/146); FIMMDA in this role is the old-book trap [F35].

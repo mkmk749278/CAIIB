@@ -1,22 +1,22 @@
-# C05 · "Bonds: the family, price and yield" · CLASS EDITION (script c2, with cue sheet)
-* Status: **c2** (2026-12-06): review c1 fixes applied (warm-up answers C04b homework; Meera's desk continues from C04b; tenors 3–50 y; numbers spoken in words; FBIL-not-FIMMDA trap; new greeting / goodbye; hand-over to C06; IFR / SPPI left to C07). Re-review c2 pending; do not voice until locked.
+# C05 · "Bonds: the family, price and yield" · CLASS EDITION (script c3, with cue sheet)
+* Status: **c2** (2026-12-06): review c1 fixes applied (warm-up answers C04b homework; Meera's desk continues from C04b; tenors 3–50 y; numbers spoken in words; FBIL-not-FIMMDA trap; new greeting / goodbye; hand-over to C06; IFR / SPPI left to C07). Re-review c2 ADOPT WITH FIXES (0 H · 1 M · 8 L), all fixed: **c3 LOCKED** (2026-12-06).
 * Plan: course/bfm/C/plans_C.md §C05 (v3 depth pass: all 5 v3 additions folded into Chapter 1; 4 numericals + 1 your-turn sum). Course order v4: C04b → C05 → C06.
 * Syllabus: C2.3 (Securities market products — bond varieties, STRIPS, SLR vs non-SLR, primary auctions recall, demat-only holding, investment categories) and C5.3 groundwork (bond pricing, current yield, YTM approximation, clean vs dirty price, accrued interest, credit spread, yield curve shapes, bond risks).
-* Facts: `research/bfm/facts/C2.3-C5.3_C05.md`, rows cited as [F1]–[F36]. Sums: C05_numericals (all 5 sums verified two independent ways in Python Decimal). Practice: C05_practice. Map nodes: C05_map_nodes.
+* Facts: `research/bfm/facts/C2.3-C5.3_C05.md`, rows cited as [F1]–[F37]. Sums: `numericals.md` (every sum solved two ways on the basic calculator). Practice: `practice.md`. Map nodes: `map_nodes.md`.
 * Rule version (opening card): "Banking Regulation Act 1949 s. 24 · Government Securities Act 2006 · RBI Commercial Banks – CRR and SLR Directions 2025 (updated 27 Nov 2026) · RBI Commercial Banks – Investment Portfolio Directions 2025 (updated 1 Oct 2026) & Second Amendment Directions 2026 (18 May 2026, IFR discontinued) · RBI STRIPS Guidelines (3 May 2018) & STRIPS in SGS (12 Jun 2025) · RBI auction PR 23 Nov 2026 (prid=64029) & Primer · RBI issuance calendar Oct 2026–Mar 2027 (25 Sep 2026) · FBIL valuation of G-secs / SDLs (RBI/2017-18/146, from 31 Mar 2018) · MPC resolution 4 Dec 2026 · SEBI NCS Regulations 2021 (amended Jan 2026) · FIMMDA Market Practices · as at 31 December 2026".
-* Greeting / goodbye (c2, checked unused in greetings.md): greeting "Back again, everyone, and right on time. Today a loan you can sell turns into a price, so keep your calculator beside you."; goodbye "From coupon to curve, the bond book is open. Get some fresh air, and we'll measure its risk in the next class."
+* Greeting / goodbye (c2, checked unused in greetings.md): greeting "Back again, everyone, and right on time. Today a loan you can sell turns into a price, and your calculator does the work."; goodbye "From coupon to curve, the bond book is open. Get some fresh air, and we'll measure its risk in the next class."
 * Story: Meera, South Bank's illustrative G-sec dealer in Chennai (continuing from C04b), watches her Government securities portfolio fall in market value on the afternoon RBI raises the repo rate, though every bond still pays the same coupon. All bank names, securities, dates, prices and amounts are illustrative.
 * Holds: recall and check questions 3–5 s; one-step sums 8 s; "your turn" numerical 15 s; blank mind map 5 s.
-* Say it right: "G-Sec" as "GEE-sek"; "SDL", "SGS", "T-Bill", "CMB", "FRB", "ZCB", "STRIPS" as a word; "SLR", "NDTL", "SGL", "CSGL", "HTM", "AFS", "FVTPL", "HFT", "YTM", "PV", "ZCYC", "FBIL", "FIMMDA" as "FIM-da"; "seven twenty" for 7.20%, "one hundred one forty" for ₹101.40.
+* Say it right: "G-Sec" as "GEE-sek"; "SGS", "T-Bill", "CMB", "FRB", "ZCB", "STRIPS" as a word; "S-L-R", "H-T-M", "A-F-S", "F-V-T-P-L", "H-F-T"; "Y-T-M", "F-BIL", "FIMMDA" as "FIM-da"; "seven point two per cent" for 7.20 %, "one-oh-one forty" for ₹101.40, "one-oh-two eighty" for ₹102.80.
 * Not in this video: Macaulay duration, modified duration, convexity, and BPV/PV01 (next class); detailed T-Bill discount yield and LAF/money-market instruments (earlier in this module); full MTM journal entries, AFS-Reserve, and VaR (later in this module and risk management).
-* Length (c2): 110 spoken lines, ~1,920 spoken words (numbers in words) ÷ 140 wpm + 79 s holds ≈ 15.0 min; 0 lines > 25 words.
+* Length (c3): 110 spoken lines, 1,922 spoken words ÷ 140 wpm = 13.7 min + 79 s holds ≈ 15.05 min; 0 lines > 25 words (longest N004, 25).
 * Cue sheet: S scene · N note · G glow · M map · C card · B board mark · H hold. Stable picture: the price–yield see-saw (amber price on the left, purple yield on the right — always moving opposite) and the yield curve hill.
 
 ---
 
 ## Warm-up
 
-N001 · [warmly] Back again, everyone, and right on time. Today a loan you can sell turns into a price, so keep your calculator beside you.
+N001 · [warmly] Back again, everyone, and right on time. Today a loan you can sell turns into a price, and your calculator does the work.
 > 0 C: rule-version card (as at 31 Dec 2026) · 1 S: notebook page; title "Bonds: The Family, Price and Yield"
 
 N002 · Notifications on silent, please. First, last class's homework: the four-node map and four launch years.
@@ -26,9 +26,9 @@ N003 · Did your map have the rupee pipes, the G-sec screen, the central guarant
 > 1 S: blank map + four blank year boxes · H: 5 s
 
 N004 · N-D-S in February two thousand two, R-T-G-S in March two thousand four, N-D-S-O-M in August two thousand five, and N-E-F-T in November two thousand five.
-> 1 N: "NDS 15 Feb 2002 · RTGS 26 Mar 2004 · NDS-OM 1 Aug 2005 · NEFT Nov 2005 ✓"
+> 1 N: "NDS 15 Feb 2002 · RTGS 26 Mar 2004 · NDS-OM 1 Aug 2005 · NEFT Nov 2005 ✓ (C04b facts F3, F9, F18, F19)"
 
-N005 · Reach back two classes to reserves: what percentage of NDTL must commercial banks hold as SLR today?
+N005 · Reach back two classes to reserves: what percentage of N-D-T-L must commercial banks hold as S-L-R today?
 > 1 S: recall card "Current SLR % of NDTL?" · H: 3 s
 
 N006 · Eighteen per cent of N-D-T-L, in cash, bullion, excess C-R-R, S-D-F balances, or unencumbered approved securities.
@@ -46,7 +46,7 @@ N008a · Remember last class's question? When R-B-I raises rates, why do bond pr
 ## Opening Branch Moment
 
 N009 · This afternoon R-B-I raises the repo rate. Meera, South Bank's illustrative dealer in Chennai, watches her government bonds on the screen.
-> 1 S: trading desk screen (illustrative) showing G-Sec portfolio value turning red · 2 N: "MPC 4 Dec 2026: repo +50 bps → 6.00 % (SDF 5.75 %, MSF / Bank Rate 6.25 %)"
+> 1 S: trading desk screen (illustrative) showing G-Sec portfolio value turning red · 2 N: "MPC 4 Dec 2026: repo +50 bps → 6.00 % (SDF 5.75 %, MSF / Bank Rate 6.25 %)" [F37]
 
 N010 · Her bond portfolio just lost market value, though every bond still pays the same coupon.
 > 2 G: "lost market value" · N: "Rates ↑ → Portfolio value ↓" [F26]
@@ -63,7 +63,7 @@ N014 · Sovereign Government Securities, or G-Secs, carry virtually zero default
 > 1 N: "G-Sec = sovereign, zero default risk (gilt-edged)" [F2]
 
 N015 · The Centre issues T-Bills and Cash Management Bills under one year, and dated securities, today from three up to fifty years.
-> 1 N: "Centre: T-Bills (91 / 182 / 364 d) · CMBs (< 91 d) · Dated: 3, 5, 7, 10, 15, 30, 40, 50 y (calendar Oct 2026–Mar 2027) · 30-y Sovereign Green Bonds" [F2, F3, F4]
+> 1 N: "Centre: T-Bills (91 / 182 / 364 d) · CMBs (< 91 d) · Dated: 3, 5, 7, 10, 15, 30, 40, 50 y (calendar Oct 2026–Mar 2027) · 30-y Sovereign Green Bonds" [F2, F3, F4, F36]
 
 N016 · States issue only dated bonds: State Government Securities, once called State Development Loans.
 > 1 N: "States: only dated — State Government Securities (SGS / old SDL)" [F2]
@@ -72,7 +72,7 @@ N017 · Holiday rule: a coupon falling on a holiday is paid the next working day
 > 1 N: "Coupon on holiday → NEXT working day" [F3] · then 1 N: "Maturity on holiday → PREVIOUS working day" [F3]
 
 N019 · Let's put all seven bond varieties on one card so you spot any structure instantly.
-> 1 S: 7-item Bond Varieties Card · N: "Also: Inflation-Indexed Bonds · Sovereign Green Bonds (30 y) · RBI Retail Direct"
+> 1 S: 7-item Bond Varieties Card · N: "Also: Inflation-Indexed Bonds · Sovereign Green Bonds (30 y)" [F13, F36]
 
 N020 · First, fixed-rate bonds pay a constant coupon; second, floating-rate bonds reset to a T-Bill benchmark plus a fixed spread.
 > 1 N: "1. Fixed-rate · 2. Floating-rate (FRB = benchmark + spread)" [F5]
@@ -95,7 +95,7 @@ N026 · Fifth, callable bonds let the issuer redeem early when rates fall; putab
 N028 · Sixth, step-up bonds raise coupons on set triggers; seventh, convertible debentures turn debt into equity, lowering issuer debt.
 > 1 N: "6. Step-up/down · 7. Convertible (FCD/PCD/OCD → equity)" [F11, F12]
 
-N029 · Separate SLR from non-SLR. Approved SLR securities are unencumbered Central dated G-Secs, T-Bills, CMBs, State Government Securities, and STRIPS.
+N029 · Separate S-L-R from non-S-L-R. Approved S-L-R securities are unencumbered Central dated G-Secs, T-Bills, CMBs, State Government Securities, and STRIPS.
 > 1 N: "SLR securities: GoI dated, T-Bills, CMBs, SGS, STRIPS" [F7, F14]
 
 N030 · Corporate bonds, debentures, and special securities like oil or fertiliser bonds are non-S-L-R.
@@ -104,13 +104,13 @@ N030 · Corporate bonds, debentures, and special securities like oil or fertilis
 N033 · Banks must hold all securities — G-Secs or corporate debt, listed or privately placed — strictly in dematerialised form.
 > 1 N: "Mandatory demat-only holding (SGL / CSGL / NSDL / CDSL)" [F18]
 
-N034 · Now break a major trap. Outdated books still teach three equal buckets: HTM, AFS, and HFT.
+N034 · Now break a major trap. Outdated books still teach three equal buckets: H-T-M, A-F-S, and H-F-T.
 > 1 C: trap card "OLD: HTM / AFS / HFT vs NEW: HTM / AFS / FVTPL (HFT inside)" [F20]
 
-N035 · Under RBI's consolidated 2025 directions, the three categories are HTM, AFS, and FVTPL, with HFT inside FVTPL.
-> 1 N: "Current: HTM · AFS · FVTPL (HFT = sub-category)" [F20]
+N035 · Under R-B-I's consolidated twenty twenty-five directions, the three categories are H-T-M, A-F-S, and F-V-T-P-L, with H-F-T inside F-V-T-P-L.
+> 1 N: "Current: HTM · AFS · FVTPL (HFT = sub-category) · 'IFR 2 %' ✗ discontinued 18 May 2026 (detail in C07)" [F20, F23]
 
-N038 · Chapter One pause check. First: do corporate bonds ever count toward a bank's SLR?
+N038 · Chapter One pause check. First: do corporate bonds ever count toward a bank's S-L-R?
 > 1 S: pause check card (Q1) · H: 3 s
 
 N039 · Second: can a bank hold privately placed corporate debentures in physical certificate form?
@@ -119,7 +119,7 @@ N039 · Second: can a bank hold privately placed corporate debentures in physica
 N040 · Third, the twist: can a fixed-coupon State Government Security with ten years left and two thousand crore outstanding be stripped today?
 > 1 S: pause check card (Q3) · H: 4 s
 
-N041 · Answers: one, no, corporate bonds are non-SLR; two, no, banks must hold all investments in demat form only.
+N041 · Answers: one, no, corporate bonds are non-S-L-R; two, no, banks must hold all investments in demat form only.
 > 1 N: "1. No (non-SLR) · 2. No (demat-only)" [F15, F18]
 
 N042 · Three: yes. Since twelfth June twenty twenty-five, eligible fixed-coupon S-G-S up to fourteen years and a thousand crore qualify.
@@ -134,7 +134,7 @@ N044 · Recall from chapter one: what are today's three investment categories?
 > 1 S: recall card "Today's three investment categories?" · H: 3 s
 
 N045 · H-T-M, A-F-S and F-V-T-P-L, with H-F-T as a sub-category inside F-V-T-P-L.
-> 1 N: "HTM · AFS · FVTPL (HFT inside FVTPL) ✓" [F21]
+> 1 N: "HTM · AFS · FVTPL (HFT inside FVTPL) ✓" [F20, F21]
 
 N046 · Now we solve Meera's puzzle. A bond's fair price equals the present value of all future cash flows, discounted at Y-T-M.
 > 1 N: "Price = Sum of PV of coupons + PV of face value (at YTM)" [F24]
@@ -146,7 +146,7 @@ N048 · Write this down: when yields rise, the denominator grows, every cash flo
 > 1 G: "bond price falls" · S: see-saw tilts (purple Yield ↑, amber Price ↓) [F26]
 
 N049 · That explains Meera's screen: her coupon stayed fixed, while R-B-I's hike raised the discount rate and lowered bond prices.
-> 1 N: "Ravi's answer: fixed coupon discounted at higher yield = lower price ✓" [F26]
+> 1 N: "Meera's answer: fixed coupon discounted at higher yield = lower price ✓" [F26]
 
 N050 · First full numerical: an illustrative three-year bond, annual coupon. Face value one thousand rupees, coupon eight per cent, Y-T-M nine per cent.
 > 1 S: Sum 1 data card "FV ₹1,000 · C 8% (₹80) · n = 3 · YTM 9%" [F24]
@@ -182,7 +182,7 @@ N060a · That gives about three point three seven, three point two four, and thr
 > 1 N: "3.5 ÷ 1.04 = 3.3654 · ÷ 1.04 = 3.2359 · ÷ 1.04 = 3.1115"
 
 N061 · Period four pays one hundred three fifty. Divide by one point zero four, four times: about eighty-eight point four seven.
-> 1 N: "P4: 103.5 ÷ 1.04⁴ = ₹88.4722" [F25]
+> 1 N: "P4: 103.5 ÷ 1.04 ÷ 1.04 ÷ 1.04 ÷ 1.04 = ₹88.4722" [F25]
 
 N062 · Add all four: ninety-eight rupees nineteen paise. Forget to halve, and you get ninety-eight twenty-two, the commonest wrong answer.
 > 1 B: box "₹98.19" · C: error note "Wrong (annual): ₹98.22" [F25]
@@ -210,7 +210,7 @@ N069 · One thing to remember: price and yield sit on a see-saw, and semi-annual
 
 ## Chapter 3 · Yields, Accrued Interest, Clean vs Dirty Price, and Spreads
 
-N070 · Recall from Chapter Two: for a premium bond, is YTM higher or lower than its coupon?
+N070 · Recall from Chapter Two: for a premium bond, is Y-T-M higher or lower than its coupon?
 > 1 S: recall card "Premium bond: YTM vs Coupon?" · H: 3 s
 
 N071 · Lower, because paying above par creates a redemption loss that pulls total return below coupon.
@@ -222,10 +222,10 @@ N072 · Coupon is not yield. Let's separate all three yield measures cleanly.
 N073 · Coupon yield is coupon over face value; current yield is coupon over market price, ignoring capital gain or loss.
 > 1 N: "Coupon = C / FV · Current Yield = C / Market Price" [F27]
 
-N074 · Yield to Maturity, or YTM, is the bond's internal rate of return if held to maturity, reinvesting coupons at YTM.
+N074 · Yield to Maturity, or Y-T-M, is the bond's internal rate of return if held to maturity, reinvesting coupons at Y-T-M.
 > 1 N: "YTM = IRR (coupon + capital gain/loss + reinvestment)" [F28]
 
-N075 · On a basic calculator, use the YTM approximation: coupon plus annual capital gain, divided by average price.
+N075 · On a basic calculator, use the Y-T-M approximation: coupon plus annual capital gain, divided by average price.
 > 1 N: "YTM approx = [C + (FV − P) ÷ n] ÷ [(FV + P) ÷ 2]" [F28]
 
 N076 · Illustrative four-year bond: face value one thousand, coupon eighty-four rupees, trading at nine hundred sixty.
@@ -274,9 +274,9 @@ N090 · Corporate bonds yield more than equivalent G-Secs; that extra gap is the
 > 1 N: "Credit Spread = Corporate Yield − Equivalent G-Sec Yield" [F32]
 
 N091 · Unquoted rated corporate bonds take at least fifty basis points over the G-sec yield. And G-sec valuation prices come from F-BIL, not FIMMDA.
-> 1 N: "Unquoted rated corp bond: ≥ 50 bps over G-sec YTM (INV25 para 78) · G-sec / SDL / T-Bill prices: FBIL since 31 Mar 2018 ✓ · 'FIMMDA publishes G-sec prices' ✗ (book, pre-2018)" [F32, F35]
+> 1 N: "Unquoted rated corp bond: ≥ 50 bps over G-sec YTM (INV25 para 78) · G-sec / SDL valuation: FBIL since 31 Mar 2018 ✓ · 'FIMMDA publishes G-sec prices' ✗ (book, pre-2018)" [F32, F35]
 
-N092 · Chapter Three pause check. First: which price is quoted on NDS-OM — clean or dirty?
+N092 · Chapter Three pause check. First: which price is quoted on N-D-S-O-M — clean or dirty?
 > 1 S: pause check card (Q1) · H: 3 s
 
 N093 · Second: which day-count convention applies to accrued interest on an Indian dated G-Sec?
@@ -308,7 +308,7 @@ N100 · Three shapes: a normal curve slopes upward because investors demand high
 N101 · A flat curve shows similar yields across tenors; an inverted curve slopes downward, with short yields above long yields.
 > 1 S: flat line + downward curve "Flat · Inverted (Short > Long)" [F33]
 
-N102 · F-BIL publishes a zero coupon yield curve daily; it avoids Y-T-M's same-rate reinvestment assumption.
+N102 · Desks also read a zero coupon yield curve, which avoids Y-T-M's same-rate reinvestment assumption.
 > 1 N: "ZCYC (Spot Curve): zero-coupon yields, no constant-reinvestment assumption" [F7, F33]
 
 N103 · Even default-free G-Secs carry interest-rate risk, reinvestment risk on coupons, and liquidity risk in thin papers.
@@ -341,7 +341,7 @@ N111 · Look at the blank six o'clock branch of our trading-desk map. Fill all t
 > 1 M: blank 6 o'clock branch of Mind Map C · H: 5 s
 
 N112 · Now compare with the completed branch.
-> 1 M: completed 6 o'clock branch (Bonds: Varieties, Price, Yield) [F1–F34]
+> 1 M: completed 6 o'clock branch (Bonds: Varieties, Price, Yield) [F1–F37]
 
 N113 · You can now sort the main treasury bonds, price cash flows on a basic calculator, and find current yield, Y-T-M and dirty price.
 > 1 C: "You can now" card (C2.3 complete; C5.3 groundwork complete)
