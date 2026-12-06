@@ -14,7 +14,7 @@ Q1 · MSF SLR dip limit and 1-day interest cost (Chapter 1)
 * Data: Bank NDTL (end of second preceding fortnight) = ₹15,000 crore. Bank borrows ₹200 crore overnight under MSF at 6.25% p.a. (365-day basis).
 * Method 1 (8-function calculator key presses):
    * Maximum SLR dip: 15000 × 2 % = → ₹300 crore (₹200 crore borrowing is within the ₹300 crore cap).
-   * Overnight interest (in exact rupees, ₹200 crore = ₹2,00,00,00,000): 2000000000 × 6.25 ÷ 100 ÷ 365 = → ₹3,42,465.75 (or in ₹ lakh: 20000 × 6.25 ÷ 100 ÷ 365 = → ₹3.15 lakh).
+   * Overnight interest (in exact rupees, ₹200 crore = ₹2,00,00,00,000): 2000000000 × 6.25 ÷ 100 ÷ 365 = → ₹3,42,465.75 (or in ₹ lakh: 20000 × 6.25 ÷ 100 ÷ 365 = → ₹3.42 lakh).
 * Method 2 (independent check):
    * SLR dip: 15000 × 0.02 = ₹300 crore — matches.
    * Daily rate factor: 6.25 ÷ 36500 = 0.000171232877; 2000000000 × 0.000171232877 = ₹3,42,465.75 — matches.

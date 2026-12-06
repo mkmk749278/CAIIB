@@ -1,5 +1,5 @@
 # C02b · Practice (c1, 2026-11-24)
-8 original questions (MCQ and keyed-in numericals) covering all blueprint question kinds (define, purpose, who/when/how much, compare, exception, calculate, apply to a case). Rules as at 31 December 2026 (verified as of 24 Nov 2026). All names and figures are illustrative.
+8 original questions (MCQ and keyed-in numericals) covering all blueprint question kinds (define, purpose, who/when/how much, compare, exception, calculate, apply to a case). Rules as at 31 December 2026 (verified 6 Dec 2026 (MPC and A.P. (DIR) 31 of 4 Dec 2026)). All names and figures are illustrative.
 Q1 · Define / Purpose (C4.2)
 Under RBI's Revised Liquidity Management Framework (30 September 2025), which rate serves as the single operating target of monetary policy?
 

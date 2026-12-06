@@ -1,9 +1,9 @@
 # C02b · "Steering the call rate, and linking to the world" · CLASS EDITION (script c2, with cue sheet)
-* Status: **c2**, 2026-12-06: review `review_c1.md` ADOPT WITH FIXES (3 H, 4 M, 9 L) applied: rates after the MPC of 4 Dec 2026 (repo 6.00 / SDF 5.75 / MSF 6.25); FPI debt per the Directions of 4 Dec 2026 (Single Access Route, Voluntary Retention Route closed); warm-up answers C02 homework; ADR sum spoken in full; FIMMDA trap. Re-review c2 pending. Earlier: **c1 GEMINI DRAFT, gate PASS (after Gemini cut it from about 3,300 words), full review pending** (owner, 2026-11-24: "save as drafts, check later"). Not locked: do not voice until reviewed.
+* Status: **c3 locked**, 2026-12-06: re-review `review_c2.md` ADOPT WITH FIXES (0 H, 4 M, 5 L), all applied (N063 wording, cues N010 / N066 / N085 / N086, cites, N064a compare line, numericals, practice header); no further round. **c2**, 2026-12-06: review `review_c1.md` ADOPT WITH FIXES (3 H, 4 M, 9 L) applied: rates after the MPC of 4 Dec 2026 (repo 6.00 / SDF 5.75 / MSF 6.25); FPI debt per the Directions of 4 Dec 2026 (Single Access Route, Voluntary Retention Route closed); warm-up answers C02 homework; ADR sum spoken in full; FIMMDA trap. Re-review c2 pending. Earlier: **c1 GEMINI DRAFT, gate PASS (after Gemini cut it from about 3,300 words), full review pending** (owner, 2026-11-24: "save as drafts, check later"). Not locked: do not voice until reviewed.
 * Plan: course/bfm/C/plans_C.md §C02b (C4.2 RBI liquidity tools and C2.4 domestic vs global markets; v3 additions 1–8).
 * Syllabus: C4.2 (Liquidity adjustment facility (LAF)), C2.4 (Domestic and global markets).
 * Facts: C02b_fact_sheet, rows cited as [F1]–[F42]. Sums: C02b_numericals. Practice: C02b_practice.
-* Rule version (opening card): "RBI MPC Resolution (4 Dec 2026; LAF rates RBI/2026-27/322) · Revised LMF (30 Sep 2025) · CRR & SLR Directions 2025 (updated 27 Nov 2026) · TCCFM (4 Nov 2026) · RBI (Non-resident Investment in Debt Instruments) Directions 2026 and A.P. (DIR) 31 (4 Dec 2026) · MD Risk Management & Inter-Bank Dealings (updated 1 Oct 2026) · Investment Portfolio Directions 2025 (updated 1 Oct 2026) · FBA Directions 2023 (updated 6 Aug 2026) · RIRD Directions 2025 · as at 31 December 2026 (Dec 2–4, 2026 MPC pending verify)".
+* Rule version (opening card): "RBI MPC Resolution (4 Dec 2026; LAF rates RBI/2026-27/322) · Revised LMF (30 Sep 2025) · CRR & SLR Directions 2025 (updated 27 Nov 2026) · TCCFM (4 Nov 2026) · RBI (Non-resident Investment in Debt Instruments) Directions 2026 and A.P. (DIR) 31 (4 Dec 2026) · MD Risk Management & Inter-Bank Dealings (updated 1 Oct 2026) · Investment Portfolio Directions 2025 (updated 1 Oct 2026) · FBA Directions 2023 (updated 6 Aug 2026) · RIRD Directions 2025 · as at 31 December 2026 (Dec 2–4, 2026".
 * Greeting / goodbye (new, verified against greetings.md): greeting "Good to have you with me today. Keep your pen and calculator handy; tonight we step inside RBI's liquidity desk."; goodbye "That completes the corridor, global links, and benchmarks. Close the notebook for tonight, and I'll meet you in the next class."
 * Story: Thursday evening, 6:45 PM at a Mumbai bank treasury desk. Dealer Raghav watches the overnight call rate jump to 6.15%, above the 6.00% repo rate. All names, amounts, rates, and dates are illustrative.
 * Holds: questions at least 3 s; one-step sums 8 s; "your turn" 15 s; blank map recall 5 s.
@@ -46,7 +46,7 @@ N009 · Cash is tight. The call rate jumps to six point one five percent, above 
 > 1 S: call-rate ticker moves to "6.15%" above "Repo 6.00%" [F1]
 
 N010 · My question: which RBI window caps how high Raghav's overnight borrowing cost can climb tonight?
-> 1 C: "A: Fixed-rate reverse repo" vs "B: Marginal Standing Facility" · H: 3 s
+> 1 C: "A: Standing Deposit Facility" vs "B: Marginal Standing Facility" · H: 3 s
 
 N011 · Some pick the Standing Deposit Facility. Others pick the Marginal Standing Facility. Hold your answer; chapter one settles it.
 > 1 B: circle both options
@@ -210,17 +210,20 @@ N062 · Remember one thing: seven-day auctions lead transient liquidity now, and
 
 ## Chapter 3 · Domestic and global links
 
-N063 · Chapter three: domestic and global links. Recall from chapter two: how much advance notice does RBI normally give for V-R-R?
-> 1 S: chapter title "3 · Domestic and global links" · 2 C: recall "Normal VRR notice?" · H: 3 s
+N063 · Chapter three: domestic and global links. Recall from chapter two: how much advance notice does R-B-I normally give for its Variable Rate Repo auctions?
+> 1 S: chapter title "3 · Domestic and global links" · 2 C: recall "Normal Variable Rate Repo notice?" · H: 3 s
 
 N064 · At least one day. Now zoom out: three bridges connect Indian and global markets.
 > 1 N: "≥ 1 day ✓" · M: node "Money market: global links"
+
+N064a · Domestic markets trade rupees under R-B-I and S-E-B-I rules; global markets trade round the clock, priced off global benchmarks.
+> 1 N: "domestic: ₹, RBI / SEBI rules · global: 24-hour, global benchmarks" [F22]
 
 N065 · Bridge one is interest parity and forex swaps, covered earlier in this module. Global rate shifts feed into forward premia.
 > 1 S: bridge 1 "Interest parity & FX swaps"
 
 N066 · Bridge two is Foreign Portfolio Investor debt flows. R-B-I's Directions of four December twenty twenty-six give three main routes.
-> 1 S: bridge 2 "FPI debt routes: General · FAR · VRR" [F22]
+> 1 S: bridge 2 "FPI debt routes: General · FAR · Single Access Route" [F22]
 
 N067 · The General Route now covers only government securities: six percent of Central G-secs and two percent of State securities.
 > 1 N: "General Route (4 Dec 2026): G-secs only · 6 % Central · 2 % State" [F23]
@@ -282,10 +285,10 @@ N084 · Remember one thing: F-A-R has no cap, corporate bonds use the Single Acc
 ## Chapter 4 · Benchmarks
 
 N085 · Chapter four: benchmarks. Recall from chapter three: which route do F-P-Is now use for corporate bonds?
-> 1 S: chapter title "4 · Benchmarks" · 2 C: recall "G-Sec concentration limit withdrawn?" · H: 3 s
+> 1 S: chapter title "4 · Benchmarks" · 2 C: recall "FPI route for corporate bonds?" · H: 3 s
 
 N086 · The Single Access Route. Now, older textbooks still mention LIBOR as if banks price loans off it today.
-> 1 N: "5 Jun 2026 ✓" · M: node "Money market: benchmarks"
+> 1 N: "Single Access Route ✓" · M: node "Money market: benchmarks"
 
 N087 · LIBOR is permanently gone. Panel dollar LIBOR and MIFOR ceased after thirty June 2023; synthetic dollar LIBOR ended thirty September 2024.
 > 1 C: trap card "Old: USD LIBOR & MIFOR" vs "Gone: 30 Jun 2023 / 30 Sep 2024" [F32]
@@ -306,7 +309,7 @@ N092 · F-B-I-L administers all six Significant Benchmarks: Overnight MIBOR, Dol
 > 1 C: "6 Significant Benchmarks: MIBOR · USD/INR · T-Bill · G-Sec · SDL · MMIFOR" [F36]
 
 N092a · Old books name FIMMDA here. FIMMDA is a market body; F-B-I-L administers the benchmarks.
-> 1 C: trap card "benchmark administrator: FIMMDA ✗ · FBIL ✓" [F33]
+> 1 C: trap card "benchmark administrator: FIMMDA ✗ · FBIL ✓" [F35, F36]
 
 N093 · On seven July 2025, F-B-I-L launched S-O-R-R, the Secured Overnight Rupee Rate, built from Basket Repo and TREPS trades.
 > 1 N: "SORR launched 7 Jul 2025 (Basket Repo + TREPS · 12:45 PM)" [F37]
@@ -327,7 +330,7 @@ N098 · S-O-F-R, secured by Treasury repo. Two: which secured rupee benchmark di
 > 1 N: "Q1: SOFR, secured ✓" · 2 C: Q2 "July 2025 secured rupee benchmark?" · H: 3 s
 
 N099 · S-O-R-R, the Secured Overnight Rupee Rate.
-> 1 N: "Q2: SORR ✓" [F35]
+> 1 N: "Q2: SORR ✓" [F37]
 
 N100 · Remember one thing: LIBOR and MIFOR are gone; S-O-F-R leads dollars, Modified MIFOR leads dollar-rupee swaps, and F-B-I-L runs six significant benchmarks plus S-O-R-R.
 > 1 S: chapter 4 summary bar locks
