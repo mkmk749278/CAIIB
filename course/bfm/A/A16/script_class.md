@@ -1,6 +1,6 @@
 # A16 · "Money out of India, by the rules" · CLASS EDITION (script c3, with cue sheet)
 
-- **Status**: **c3 locked**, 2026-11-22: re-review c2 ADOPT (0 H, 0 M, 7 L); Lows applied (ack at the end of
+- **Status**: **c4 locked**, 2026-12-06: IIBF-book check (`c4_changes.md`: N040 card wording only; voice page unchanged). **c3 locked**, 2026-11-22: re-review c2 ADOPT (0 H, 0 M, 7 L); Lows applied (ack at the end of
   `review_c2.md`). c2: every High and Medium of the three c1 reviews fixed, main Lows applied
   (`review_ack_c1.md`). c1, 2026-11-22. Standard style (`course/spec/lesson_spec.md`): one question per idea, one pause
   check per chapter, at most one light line per chapter, plain words; 12–15 min.
@@ -206,7 +206,7 @@ N039 · Then Form A-two: purpose, a declaration that the money is hers, and not 
 > 1 C: card "Form A2: purpose code · own funds · not prohibited · paper or digital, any value" [F23, F24]
 
 N040 · She uses one designated branch for her L-R-S remittances. For capital ones, like shares, the bank wants a year's relationship.
-> 1 C: card "one designated branch · capital uses: one year's relationship (new customer: last year's statement or tax return)" [F25, F26]
+> 1 C: card "one designated branch · capital uses: one year's relationship (new customer: due diligence; last year's statement or tax return = source of funds)" [F25, F26]
 
 N041 · Can her bank lend her the money to send?
 > 1 S: two buttons "yes" · "no" · H: 3 s
