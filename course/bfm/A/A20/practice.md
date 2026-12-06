@@ -15,6 +15,6 @@ Answers and reasons
 3. (c) — Under Reg 12(1)–(2) and the July 2024 Amendment, IBUs operate in 15 specified foreign currencies with cash strictly prohibited; individuals may hold current, savings, or term accounts, while non-individuals hold current or term accounts only [F30, F31, F32].
 4. (b) — Section 147(2) of the Income-tax Act, 2025, as substituted by the Finance Act 2026 (from 1 Apr 2026, existing units too), gives 100% for any 20 consecutive tax years out of 25; (c) is the old rule (ex-s. 80LA(1A)) [F9].
 5. (d) — SEBI's 2024 framework allows GIFT City IFSC-based FPIs regulated by IFSCA to accept up to 100% aggregate NRI/OCI/RI contribution under Option A or Option B (vs the standard <50% cap) [F38].
-6. (b) — Notification FEMA 10(R)(7)/2025-RB (6 Oct 2025) set a 3-month repatriation window for exporters' FCAs in IFSCs, and A.P. DIR Circular No. 27 (12 Oct 2026) restricted INR NDDCs by AD Cat-I banks with an IBU to non-residents strictly to hedging [F40, F41].
+6. (b) — Notification FEMA 10(R)(7)/2025-RB (October 2025) set a 3-month repatriation window for exporters' FCAs in IFSCs, and A.P. DIR Circular No. 27 (12 Oct 2026) restricted INR NDDCs by AD Cat-I banks with an IBU to non-residents strictly to hedging [F40, F41].
 7. USD 180,000 — Only individual deposits count toward RDRR (3,500,000 + 2,500,000 = 6,000,000; corporate USD 15M is exempt); 6,000,000 × 3% = USD 180,000 [F26, F27].
 8. USD 270,000 — Only individual deposits count (company deposits exempt): 9000000 × 3 % = USD 270,000 [F27].

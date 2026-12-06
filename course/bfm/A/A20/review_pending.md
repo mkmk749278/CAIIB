@@ -12,3 +12,6 @@
   date 27 Apr 2020; cheques softened; Option A/B explained; FPI cap wording; regulation numbers cut; old-book traps for "RBI
   regulates IBUs" and "no individuals' deposits"; L13–L19 as listed (new goodbye). Fact sheet: c2 corrections section. 1,711 words,
   about 12.7 min. Re-review c2 next; do not voice until ADOPT.
+- 2026-12-06: re-review c2 (`review_c2.md`): ADOPT WITH FIXES (0 H, 2 M, 5 L); c3 applies all seven word for word ("twenty
+  consecutive years"; spoken exam rule for old figures N063a; no circular number in N099; S-E-B-I; N090; N066; practice Q6 date).
+  **c3 LOCKED.** Voice page 2 parts (8,753 · 2,706 chars), https://claude.ai/artifact/M4Vibwf9qALKo6RaT2d3ji

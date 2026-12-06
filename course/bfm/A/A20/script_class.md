@@ -1,5 +1,5 @@
 # A20 · "IFSC, GIFT City, IBUs, IFSCA" · CLASS EDITION (script c1, with cue sheet)
-* Status: **c2 (2026-12-06): every review c1 finding applied (3 H, 8 M, 8 L); re-review c2 pending. Do not voice until ADOPT.**
+* Status: **c3 LOCKED (2026-12-06)**: review c1 (ADOPT WITH FIXES, 3 H, 8 M, 8 L) → c2 author pass → re-review c2 (ADOPT WITH FIXES, 0 H, 2 M, 5 L) → c3 applies all seven word for word; the reviewer cleared c3 to lock without another round. Finance Act 2026 s. 147(2) (20 of 25): re-check the enacted text at the freeze. Voice page: `voice_page_class.html` (2 parts: 8,753 · 2,706 chars) https://claude.ai/artifact/M4Vibwf9qALKo6RaT2d3ji
 * Plan: course/bfm/A/plans_A.md §A20 (all 9 v3 depth additions covered). Course order v4: A19c → A20 → A21.
 * Syllabus: A9.1 (Scope of IFSC in India), A9.2 (Opportunities at GIFT City), A9.3 (Guidelines for setting up IBUs), A9.4 (Role of IFSCA), A9.5 (Regulatory framework), A9.6 (Permissible activities at IBUs), A9.7 (Relaxations for FPI entities at GIFT City).
 * Facts: `research/bfm/facts/A9.1-A9.6_A20.md`, rows cited as [F1]–[F42]. Sums: `numericals.md` (two ways each). Practice: `practice.md`.
@@ -9,7 +9,7 @@
 * Holds: recall/check questions 3–5 s; one-step sums 8 s; "your turn" numerical 15 s; blank mind map 5 s.
 * Say it right: "I-F-S-C"; "GIFT City" as "gift city"; "I-B-U", "I-B-C"; "I-F-S-C-A"; "S-E-Z"; "FEMA" as "FAY-ma"; "R-B-I", "S-E-B-I", "I-R-D-A-I", "P-F-R-D-A"; "C-R-R", "S-L-R", "L-C-R", "N-S-F-R", "R-D-R-R"; "D-I-C-G-C"; "L-O-L-R"; "S-N-R-R-A"; "F-P-I", "N-R-I", "O-C-I"; "S-T-T", "C-T-T"; "N-D-D-C"; "Section eighteen" for s. 18; "Section one-forty-seven" for s. 147.
 * Not in this video: Full ECB 2026 rules (three classes back); FDI/FPI routes and FIRMS/FLAIR reporting (previous two classes); full FEMA history, 2026 AD categories, and FEDAI rules (next class); full FERR computation (Module C).
-* Length (c2): 1711 spoken words in 104 lines + 79 s of holds ≈ 12.7 min at 150 wpm.
+* Length (c3): 1735 spoken words in 105 lines + 79 s of holds ≈ 12.9 min at 150 wpm.
 * Cue sheet: S scene · N note · G glow · M map · C card · B board mark · H hold. Stable picture: India map with an island carved inside Gujarat ringed by a dollar fence (IFSC SEZ), business-line shops inside the fence, and four domestic regulator badges merging into one IFSCA badge.
 
 
@@ -90,7 +90,7 @@ N022 · Picture six shops inside the fence: banking, capital markets, fund manag
 N023 · Tax reliefs are given by the Finance Acts and the Income-tax Act, twenty twenty-five, effective April twenty twenty-six.
 > 1 N: "Tax reliefs: Income-tax Act, 2025 (w.e.f. 1 Apr 2026) & Finance Acts" [F9]
 
-N024 · An I-F-S-C unit can deduct a hundred percent of its eligible income for any twenty years out of twenty-five.
+N024 · An I-F-S-C unit can deduct a hundred percent of its eligible income for twenty consecutive years of its choice, out of twenty-five.
 > 1 N: "s. 147 (ex-80LA, FA 2026): 100 % for 20 of 25 yrs · old 10 of 15 ✗" [F9] · G: glow "20 of 25"
 
 N024a · Older books say ten years out of fifteen. Finance Act twenty twenty-six raised it.
@@ -216,7 +216,11 @@ N062 · L-C-R and N-S-F-R apply, and with I-F-S-C-A's prior approval, both may b
 > 1 N: "LCR & NSFR: IBU level, or parent level with IFSCA approval" [F28]
 
 N063 · Older books give exposure limits of five and ten percent of the parent's Tier one. Today they follow I-F-S-C-A's directions and the parent's home rules.
-> 1 N: "Exposure 5 % / 10 % of parent Tier 1 ✗ (old, to 2021) → IFSCA directions + home-regulator rules" [F29] · 2 C: "If an option shows the old figure only, it is the intended answer (PLAYBOOK §4a)"
+> 1 N: "Exposure 5 % / 10 % of parent Tier 1 ✗ (old, to 2021) → IFSCA directions + home-regulator rules" [F29]
+
+N063a · In the exam, answer by today's rule. If the options show only the old figure, the question uses the old rule, so pick it.
+> 1 C: "Answer by today's rule · only the old figure offered → pick it"
+
 
 N064 · Worked sum: Deccan Bank's I-B-U holds twelve million corporate deposits and four point five million individual deposits like Meera's.
 > 1 S: worked sum card "Corp deposits: USD 12M · Individual deposits: USD 4.5M · Daily RDRR (3%)?"
@@ -224,7 +228,7 @@ N064 · Worked sum: Deccan Bank's I-B-U holds twelve million corporate deposits 
 N065 · Corporate deposits are exempt from R-D-R-R. Key four point five million times three percent equals one hundred thirty-five thousand dollars.
 > 1 N: "4500000 × 3 % = USD 135,000 ✓ (Trap: 3% of 16.5M = 495,000 wrong)" [F27]
 
-N066 · Faded check: individual deposits two point five million, plus one point five million from N-R-Is. R-D-R-R?
+N066 · Faded check: resident individuals two point five million, plus one point five million from N-R-Is. R-D-R-R?
 > 1 S: faded sum card "Individuals USD 2.5M + NRIs USD 1.5M · RDRR (3%)?" · H: 8 s
 
 N067 · Four million times three percent: one hundred twenty thousand dollars.
@@ -299,7 +303,7 @@ N088 · For GIFT City F-P-Is regulated by I-F-S-C-A, S-E-B-I allows up to one hu
 N089 · Now lock in three fresh R-B-I updates up to December twenty twenty-six.
 > 1 S: 2024–2026 Regulatory Updates timeline card
 
-N090 · July twenty twenty-four: R-B-I allowed all permissible L-R-S remittances into I-F-S-C foreign-currency accounts, while keeping domestic resident settlements barred.
+N090 · July twenty twenty-four: R-B-I allowed all permissible L-R-S remittances into I-F-S-C foreign-currency accounts, for every permissible purpose.
 > 1 N: "Jul 2024 (Cir 15): All permissible LRS purposes allowed to IFSC FCAs" [F39]
 
 N091 · October twenty twenty-five: exporters with an I-F-S-C foreign-currency account get three months to repatriate unused balances, against the end of the next month elsewhere.
@@ -311,7 +315,7 @@ N092 · October twenty twenty-six: A-D Category-One banks with an I-B-U may offe
 N093 · Pause check for Chapter four. Question one: maximum aggregate N-R-I and O-C-I corpus in a GIFT City F-P-I?
 > 1 S: pause card "Ch 4 Check · Q1: Max NRI/OCI/RI corpus in GIFT FPI?" · H: 3 s
 
-N094 · Up to one hundred percent, if the F-P-I meets SEBI's disclosure or pooling conditions; elsewhere, below fifty percent.
+N094 · Up to one hundred percent, if the F-P-I meets S-E-B-I's disclosure or pooling conditions; elsewhere, below fifty percent.
 > 1 N: "Q1: Up to 100% (vs <50% standard) ✓" [F38]
 
 N095 · Question two: how long may an Indian exporter keep unutilised export proceeds in an I-F-S-C bank account?
@@ -329,7 +333,7 @@ N097 · Deccan Bank's case is settled: I-F-S-C-A licenses its I-B-U with twenty 
 N098 · Mixed check: can an A-D Category-One bank with an I-B-U offer a speculative rupee N-D-D-C to a non-resident now?
 > 1 S: mixed check card "Speculative INR NDDC to non-resident in Nov 2026?" · H: 4 s
 
-N099 · No, Circular twenty-seven of October twenty twenty-six restricts rupee N-D-D-Cs to non-residents strictly to hedging.
+N099 · No. Since October twenty twenty-six, R-B-I allows rupee N-D-D-Cs to non-residents only for hedging.
 > 1 N: "No — hedging only since 12 Oct 2026 ✓" [F41]
 
 N100 · Look at our blank mind map for five seconds and name today's four nodes from memory.
