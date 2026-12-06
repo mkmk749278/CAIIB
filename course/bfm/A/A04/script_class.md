@@ -1,11 +1,11 @@
 # A04 · "Rates through a third currency" · CLASS EDITION (script c3, with cue sheet) · DRILL (N)
 
-- **Status**: **c3 locked, 2026-11-21**: re-review `review_c2.md` ADOPT WITH FIXES (0 H, 2 M, 7 L), all applied; no further re-review needed. c2, 2026-11-21: every High and Medium of the three c1 reviews fixed (`review_ack_c1.md`). c1,
+- **Status**: **c4 locked**. c4 (2026-12-06): book-check fix: a Vostro-funding sum added to chapter 4 (N046h–N046k: a London bank funds its ₹50 lakh Vostro by paying USD into our Nostro → the bank buys USD at TT buying 85.5315 → USD 58,458.00; traps ask and no-margin; F14 (FEDAI 4.4 by analogy: FEDAI has no Vostro-funding rule); numericals Q13; practice P9; checker); N046c "Last one" → "Now one"; `c4_changes.md`. c3 locked, 2026-11-21: re-review `review_c2.md` ADOPT WITH FIXES (0 H, 2 M, 7 L), all applied; no further re-review needed. c2, 2026-11-21: every High and Medium of the three c1 reviews fixed (`review_ack_c1.md`). c1, Voice page: https://claude.ai/artifact/DDf4adcT4qQnwWdtrHrCeQ
   2026-11-21. Standard style, drill format (`course/spec/lesson_spec.md`).
 - **Plan**: `course/bfm/A/plans_A.md` §A04. Course order v4: A03 → **A04** → A05.
 - **Syllabus**: A1.3 (quotes, cross rates), A1.7 (forex arithmetic).
 - **Facts**: `research/bfm/facts/A1.3-A1.7_A04.md`; rows cited as [F3]. Sums: `numericals.md`, checked two ways by
-  `tools/check/fx_cross_rates.py`. Practice: `practice.md` (8 items).
+  `tools/check/fx_cross_rates.py`. Practice: `practice.md` (9 items).
 - **Rule version (opening card)**: "FEDAI Rules, 10th ed. (updated to 20 Aug 2026) · FBIL Reference Rate method v2
   (15 Jan 2019) · as at 31 December 2026".
 - **Greeting / goodbye** (in `course/bfm/greetings.md`): greeting "Hello again, everyone. Good to see you back,
@@ -15,8 +15,8 @@
   15–20 s; map 3–5 s.
 - **Say it right**: "EUR/USD" as "euro-dollar"; "USD/JPY" as "dollar-yen"; "per hundred yen"; the first time,
   "one hundred forty-nine point five zero", after that "one forty-nine".
-- **Length target**: about 14–15 minutes (drill; ~1,700 spoken words + ~195 s holds). Chapters: 1 reading a quote
-  (~3.5 min) · 2 cross rates (~4.5 min) · 3 chain rule (~3 min) · 4 exam case (~3 min) · close (~1 min). If the
+- **Length target**: about 14–15 minutes (drill; ~1,810 spoken words after c4 + ~210 s holds). Chapters: 1 reading a quote
+  (~3.5 min) · 2 cross rates (~4.5 min) · 3 chain rule (~3 min) · 4 exam case (~3.5 min) · close (~1 min). If the
   measured take runs over 15:00, cut N022–N023 (practice P2 drills the same rule).
 - **Cue sheet**: S scene · N note · G glow · M map · C card · B board mark · H hold. Picture: the balance scale (base
   left, quote currency right); the chain of rings.
@@ -234,7 +234,7 @@ N046a · Now the opposite deal. A Coimbatore importer pays twenty lakh yen to Ja
 N046b · The ask, fifty-seven point two seven zero nine per hundred. Twenty lakh yen is twenty thousand hundreds. Eleven lakh, forty-five thousand, four hundred eighteen rupees.
 > 1 S: keys 57.2709 × 20000 = · 2 B: box "₹11,45,418.00" · 3 C: trap card "bid → ₹11,44,386 ✗ · no ÷ 100 → ₹11,45,41,800 ✗"
 
-N046c · Last one, with no options. Work backwards. Euro-rupee is ninety-two point eight seven six zero, ninety-two point nine four zero five.
+N046c · Now one with no options. Work backwards. Euro-rupee is ninety-two point eight seven six zero, ninety-two point nine four zero five.
 > 1 S: label "No options · 4 decimals" · card "EUR/INR 92.8760 / 92.9405"
 
 N046d · Euro-dollar is one point zero eight five zero, one point zero eight five five. Find dollar-rupee, bid and ask. Pause.
@@ -248,6 +248,18 @@ N046f · Eighty-five point five six zero six. Ask: ninety-two point nine four ze
 
 N046g · If you got exactly eighty-five point six zero, you divided bid by bid. It looks right. It's the trap.
 > 1 C: trap card "92.876 ÷ 1.085 = 85.6000 ✗" · 2 N: "a backed-out leg is wider than the original (spread adds up)"
+
+N046h · One more. A London bank wants fifty lakh rupees in its rupee Vostro account with us. It pays dollars into our Nostro. Which rate? Pause.
+> 1 S: card "London bank funds its ₹ Vostro: ₹50,00,000 · pays USD into our Nostro" (illustrative) · 2 S: arrows "USD → our Nostro (New York) · ₹ → its Vostro (our books)" · H: 15 s
+
+N046i · We buy its dollars, and they're already in our Nostro. So T-T buying, as for any inward remittance.
+> 1 N: "bank buys USD, funds already in Nostro → TT buying" [F14] · 2 B: circle "buys"
+
+N046j · Interbank bid eighty-five point six zero, less point zero eight percent. Eighty-five point five three one five. Fifty lakh, divided by that.
+> 1 S: keys 85.60 × 0.9992 = → 85.53152 · 2 B: box "TT buying 85.5315 (margin 0.08%, as in A03)" · 3 S: keys 5000000 ÷ 85.5315 = · H: 6 s
+
+N046k · Fifty-eight thousand, four hundred fifty-eight dollars. Divide by the ask, and you'd ask for fewer dollars. Wrong side: the bank is buying.
+> 1 B: box "USD 58,458.00 debited to the London bank" · 2 C: trap card "÷ 85.62 (ask) → USD 58,397.57 ✗ · ÷ 85.60 (no margin) → USD 58,411.21 ✗" [F14] · 3 N: "check: 58458 × 85.5315 = ₹50,00,000.43 ≈ ₹50 lakh"
 
 ## Close
 

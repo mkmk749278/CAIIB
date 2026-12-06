@@ -41,3 +41,8 @@ Answer **0.8586 / 0.8596**: USD is the quote in both, so divide crossing the sid
 (a) He forgot ×100 (b) **He crossed the sides the wrong way round: bid used the yen bid** (c) He should have
 multiplied (d) Nothing; yen quotes are reversed
 Answer (b): he swapped the two answers: 57.2709 is rupee ask ÷ yen bid, which is the ask. For the bid, divide the rupee bid by the yen **ask**; the bid must be below the ask.
+
+**P9 (Vostro funding, MCQ; c4).** A Singapore bank asks you to credit ₹20,00,000 to its rupee Vostro account and pays
+USD into your Nostro. USD/INR interbank 85.30 / 85.33; TT buying margin 0.08 %, TT selling margin 0.12 %. USD debited to it?
+(a) USD 23,438.42 (b) USD 23,446.66 (c) **USD 23,465.42** (d) USD 23,410.32
+Answer (c): the bank buys dollars already in its Nostro, so TT buying: `85.30 × 0.9992 =` 85.23176 (85.2318); `2000000 ÷ 85.2318 =` 23465.42. (a) divides by the ask; (b) by the bid with no margin; (d) by TT selling 85.4324.

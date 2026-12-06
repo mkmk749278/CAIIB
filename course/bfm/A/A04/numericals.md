@@ -16,3 +16,6 @@ All quotes illustrative. Rates to 4 decimals (half up). Rupees to paise.
 | 10 | Importer pays JPY 20,00,000 at JPY/INR 57.2193 / 57.2709 per 100 | bank sells → ask; ÷ 100 | `57.2709 × 20000 =` | **₹11,45,418.00** (bid ₹11,44,386.00) |
 | 11 | Back out USD/INR from EUR/INR 92.8760 / 92.9405 and EUR/USD 1.0850 / 1.0855 | EUR the base in both: divide, cross | `92.876 ÷ 1.0855 =` · `92.9405 ÷ 1.085 =` | **85.5606 / 85.6594** (trap bid÷bid 85.6000) |
 | 12 | Trap ask ÷ ask for yen | — | `85.62 ÷ 149.60 × 100 =` | 57.2326 (bid 57.2575 above it: the check fires) |
+| 13 | Vostro funding (c4): a London bank wants ₹50,00,000 in its rupee Vostro and pays USD into our Nostro. USD/INR 85.60 / 85.62; TT buying margin 0.08 % | bank buys USD, funds in Nostro → TT buying (FEDAI 4.4 by analogy) | `85.60 × 0.9992 =` → 85.53152 (85.5315); `5000000 ÷ 85.5315 =` → 58457.995 | **USD 58,458.00** (traps: ÷ ask 85.62 → 58,397.57; ÷ 85.60 → 58,411.21) |
+
+Q13 solved two ways. Way 1 (divide): ₹50,00,000 ÷ 85.5315 = 58,457.995 → **USD 58,458.00**. Way 2 (indirect quote, then multiply back): 100 ÷ 85.5315 = 1.1691599 USD per ₹100; × 50,000 hundreds = 58,457.995 → USD 58,458.00; check `58458 × 85.5315 =` 50,00,000.43, i.e. ₹50 lakh to the nearest rupee.

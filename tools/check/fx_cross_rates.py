@@ -48,3 +48,22 @@ assert (D("92.9405")*25000).quantize(D("0.01")) == D("2323512.50")
 check("P7 EUR/GBP bid", D("1.0920")/D("1.2718"), c12(1.092/1.2718), "0.8586")
 check("P7 EUR/GBP ask", D("1.0925")/D("1.2710"), c12(1.0925/1.271), "0.8596")
 print("c2 additions and practice OK")
+# --- c4 addition (2026-12-06): Vostro funding, bank buys USD at TT buying ---
+def q2(x): return D(str(x)).quantize(D("0.01"), rounding=ROUND_HALF_UP)
+def check2(label, w1, w2, want):
+    a, b = q2(w1), q2(w2); ok = a == b == D(want)
+    print(f"{label:<40} way1 {a} way2 {b} want {want} {'OK' if ok else 'MISMATCH'}")
+    if not ok: sys.exit(1)
+    return a
+ttb = check("Vostro TT buying 85.60 less 0.08%", ub*(1-D("0.0008")), c12(85.60*0.9992), "85.5315")
+check2("Vostro USD for Rs 50 lakh", D(5000000)/ttb, c12(c12(100/85.5315)*50000), "58458.00")
+check2("trap Vostro / ask", D(5000000)/ua, c12(5000000/85.62), "58397.57")
+check2("trap Vostro / bid no margin", D(5000000)/ub, c12(5000000/85.60), "58411.21")
+assert abs(D(58458)*ttb - D(5000000)) < 1
+p9 = check("P9 TT buying 85.30 less 0.08%", D("85.30")*D("0.9992"), c12(85.30*0.9992), "85.2318")
+check2("P9 USD for Rs 20 lakh", D(2000000)/p9, c12(c12(100/85.2318)*20000), "23465.42")
+check2("P9 trap / ask", D(2000000)/D("85.33"), c12(2000000/85.33), "23438.42")
+check2("P9 trap / bid", D(2000000)/D("85.30"), c12(2000000/85.30), "23446.66")
+p9s = check("P9 TT selling 85.33 plus 0.12%", D("85.33")*D("1.0012"), c12(85.33*1.0012), "85.4324")
+check2("P9 trap / TT selling", D(2000000)/p9s, c12(2000000/85.4324), "23410.32")
+print("c4 Vostro funding OK")
