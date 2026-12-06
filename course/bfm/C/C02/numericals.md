@@ -5,18 +5,18 @@ All names, amounts, and figures are illustrative. Checked by Python (two indepen
 Rules used:
 
 
-* SFB Call & Notice Money borrowing cap: 100% of capital funds (fortnightly daily average), 125% on any single day [F6].
+* RRB (and Payments Bank) Call, Notice and Term borrowing cap: 100% of capital funds (fortnightly daily average), 125% on any single day [F6] (CNT26 Table 1 row 3; SFBs moved to Board limits on 30 Nov 2026).
 * Primary Dealer Call & Notice Money borrowing cap: 225% of previous-FY NOF (fortnightly daily average) [F9].
 * Co-operative Bank Call, Notice & Term Money combined borrowing cap: 2.0% of previous-FY aggregate deposits [F8].
 * Market repo minimum haircut on Municipal Debt Securities: 2% of market value [F25].
 * Commercial Paper minimum denomination ₹5 lakh [F31]; individual + HUF primary subscription cap 25% of total issue [F36].
-Q1 · Small Finance Bank Call & Notice borrowing ceiling (Ch 1, worked in full)
-* Data: Small Finance Bank (illustrative) with Capital Funds = ₹800 crore.
+Q1 · Regional Rural Bank Call, Notice and Term borrowing ceiling (Ch 1, worked in full)
+* Data: Regional Rural Bank (illustrative) with Capital Funds = ₹800 crore.
 * Fortnightly daily average (100%): 800 × 100 % = → ₹800.00 crore.
 * Any single day (125%):
    * Method 1 (key presses): 800 × 125 % = → ₹1,000.00 crore.
    * Method 2 (check): 125% = 100% + 25% = 100% + one-fourth → 800 ÷ 4 = 200; 800 + 200 = → ₹1,000.00 crore. Both match.
-* Common wrong answer: Applying 125% to the fortnightly average (overstates the average limit by ₹200 crore) or assuming an SCB also faces this 100%/125% cap (SCBs excluding SFBs/PBs moved to Board-approved limits on 8 June 2023 [F5]).
+* Common wrong answer: Applying 125% to the fortnightly average (overstates the average limit by ₹200 crore) or assuming an SCB or SFB also faces this 100%/125% cap (they moved to Board-approved limits on 8 June 2023 [F5]).
 Q2 · Primary Dealer Call & Notice borrowing ceiling (Ch 1, faded / your turn)
 * Data: Primary Dealer (illustrative) with Net Owned Fund (NOF) at previous FY end = ₹400 crore.
 * Fortnightly daily average (225% of NOF):

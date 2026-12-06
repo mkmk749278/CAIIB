@@ -4,7 +4,7 @@ Our own questions, written from C02_fact_sheet. Sums verified in C02_numericals.
 
 1. Unsecured interbank borrowing or lending for a period of 10 days falls under:
 (a) Call Money (b) Notice Money (c) Term Money (d) Market Repo
-2. Under the operative Call, Notice and Term Money Directions (updated 8 June 2023), the borrowing limit in Call and Notice Money for a Scheduled Commercial Bank (excluding SFBs and Payment Banks) is:
+2. Under the RBI (Call, Notice and Term Money Markets) Directions, 2026, the borrowing limit in Call and Notice Money for a Small Finance Bank is:
 (a) 100% of capital funds fortnightly average and 125% on any day (b) 225% of Net Owned Fund (c) internal Board-approved limit within DoR inter-bank liability limits (d) 2.0% of previous-year aggregate deposits
 3. A Primary Dealer has Net Owned Fund (NOF) of ₹400 crore at the end of the previous financial year. Its maximum fortnightly daily average borrowing in Call and Notice Money is:
 (a) ₹500 crore (b) ₹400 crore (c) ₹900 crore (d) ₹800 crore
@@ -25,10 +25,10 @@ Our own questions, written from C02_fact_sheet. Sums verified in C02_numericals.
 11. Compare buyback rules for Certificates of Deposit as at 31 December 2026:
 (a) Neither banks nor AIFIs may buy back their own CDs before maturity (b) Both banks and AIFIs may buy back their own CDs after 30 days (c) Issuing banks may buy back CDs after 7 days (offered to all investors at market price), whereas AIFIs are prohibited from buying back their own CDs (d) Issuing banks may buy back CDs at any time without a minimum holding period
 12. Under the Commercial Banks – Credit Facilities Directions, 2025 (Chapter X) and RBI's Bill Rediscounting framework, which of the following is eligible for rediscounting?
-(a) Genuine commercial trade usance bills backed by a DUPN of 15 to 90 days (b) Accommodation bills drawn between group entities (c) Services-sector usance bills (d) Discounted bills pledged as collateral in a market repo
+(a) Genuine usance trade bills held by another bank (b) Accommodation bills drawn between group entities (c) Services-sector usance bills (d) Discounted bills pledged as collateral in a market repo
 Answers (one-line reasons)
    1. b — Notice Money covers unsecured interbank funds for 2 to 14 days [F2].
-   2. c — Since 8 June 2023, SCBs (excluding SFBs & PBs) fix internal Board-approved limits within DoR IBL limits; 100%/125% is the old trap [F5].
+   2. c — Since 30 Nov 2026 SFBs, like SCBs (since 8 Jun 2023), fix Board-approved limits within DoR inter-bank liability limits; 100 %/125 % now applies only to Payments Banks and RRBs [F5, F6].
    3. c — PDs are capped at 225% of previous-FY NOF: 400 × 225% = ₹900 crore [F9; numericals Q2].
    4. a — Co-operative Banks are capped at 2.0% of previous-FY aggregate deposits: 1500 × 2% = ₹30 crore [F8; numericals HW].
    5. c — Borrowing against own securities or securities of a related entity (holding/subsidiary/associate) is strictly barred [F21].
@@ -38,4 +38,7 @@ Answers (one-line reasons)
    9. c — Individual + HUF primary CP subscription is capped at 25% [F36]; dual rating was dropped in 2024 [F32], IPA must be a Scheduled Commercial Bank [F33], and options are barred [F35].
    10. b — Companies issue CPs (not CDs) [F30, F37], and all fund-based facilities from banks/AIFIs/NBFCs must be Standard [F30].
    11. c — Issuing banks may buy back CDs after 7 days (CD Directions 2021 Para 5(e)), whereas AIFIs cannot (AIFI Directions 2025 Para 18) [F40].
-   12. a — Only genuine trade bills (DUPN 15–90 days) qualify [F41, F42]; accommodation bills, services bills, and repo against discounted bills are barred [F42, F43].
+   12. a — Banks may rediscount only usance bills held by other banks (CF25 para 154) [F41]; accommodation bills, services bills, and repo against discounted bills are barred [F42, F43].
+
+13. (c2, 2026 Directions) In the term money market, a company may: (a) borrow and lend (b) **lend only** (c) borrow only (d) not participate
+   13. b — Companies may participate in Term Money only as lenders (CNT26 para 4(d)); Payments Banks may only borrow there (para 4(b)) [F4].
