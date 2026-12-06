@@ -1,13 +1,13 @@
 # C02b · "Steering the call rate, and linking to the world" · CLASS EDITION (script c2, with cue sheet)
-* Status: **c1 GEMINI DRAFT, gate PASS (after Gemini cut it from about 3,300 words), full review pending** (owner, 2026-11-24: "save as drafts, check later"). Not locked: do not voice until reviewed.
+* Status: **c2**, 2026-12-06: review `review_c1.md` ADOPT WITH FIXES (3 H, 4 M, 9 L) applied: rates after the MPC of 4 Dec 2026 (repo 6.00 / SDF 5.75 / MSF 6.25); FPI debt per the Directions of 4 Dec 2026 (Single Access Route, Voluntary Retention Route closed); warm-up answers C02 homework; ADR sum spoken in full; FIMMDA trap. Re-review c2 pending. Earlier: **c1 GEMINI DRAFT, gate PASS (after Gemini cut it from about 3,300 words), full review pending** (owner, 2026-11-24: "save as drafts, check later"). Not locked: do not voice until reviewed.
 * Plan: course/bfm/C/plans_C.md §C02b (C4.2 RBI liquidity tools and C2.4 domestic vs global markets; v3 additions 1–8).
 * Syllabus: C4.2 (Liquidity adjustment facility (LAF)), C2.4 (Domestic and global markets).
 * Facts: C02b_fact_sheet, rows cited as [F1]–[F42]. Sums: C02b_numericals. Practice: C02b_practice.
-* Rule version (opening card): "RBI MPC Resolution (7 Oct 2026) · Revised LMF (30 Sep 2025) · CRR & SLR Directions 2025 (updated 9 Oct 2026) · TCCFM (4 Nov 2026) · MD Non-resident Investment in Debt 2025 (updated 5 Jun 2026) · MD Risk Management & Inter-Bank Dealings (updated 1 Oct 2026) · Investment Portfolio Directions 2025 (updated 1 Oct 2026) · FBA Directions 2023 (updated 6 Aug 2026) · RIRD Directions 2025 · as at 31 December 2026 (Dec 2–4, 2026 MPC pending verify)".
+* Rule version (opening card): "RBI MPC Resolution (4 Dec 2026; LAF rates RBI/2026-27/322) · Revised LMF (30 Sep 2025) · CRR & SLR Directions 2025 (updated 27 Nov 2026) · TCCFM (4 Nov 2026) · RBI (Non-resident Investment in Debt Instruments) Directions 2026 and A.P. (DIR) 31 (4 Dec 2026) · MD Risk Management & Inter-Bank Dealings (updated 1 Oct 2026) · Investment Portfolio Directions 2025 (updated 1 Oct 2026) · FBA Directions 2023 (updated 6 Aug 2026) · RIRD Directions 2025 · as at 31 December 2026 (Dec 2–4, 2026 MPC pending verify)".
 * Greeting / goodbye (new, verified against greetings.md): greeting "Good to have you with me today. Keep your pen and calculator handy; tonight we step inside RBI's liquidity desk."; goodbye "That completes the corridor, global links, and benchmarks. Close the notebook for tonight, and I'll meet you in the next class."
-* Story: Thursday evening, 6:45 PM at a Mumbai bank treasury desk. Dealer Raghav watches the overnight call rate jump to 5.65%, above the 5.50% repo rate. All names, amounts, rates, and dates are illustrative.
+* Story: Thursday evening, 6:45 PM at a Mumbai bank treasury desk. Dealer Raghav watches the overnight call rate jump to 6.15%, above the 6.00% repo rate. All names, amounts, rates, and dates are illustrative.
 * Holds: questions at least 3 s; one-step sums 8 s; "your turn" 15 s; blank map recall 5 s.
-* Say it right: "L-A-F"; "W-A-C-R" (weighted average call rate); "S-D-F"; "M-S-F"; "V-R-R" and "V-triple-R"; "N-D-T-L"; "S-L-R"; "C-R-R"; "F-P-I"; "F-A-R"; "A-D-R" and "G-D-R"; "LIBOR" ("LYE-bor"); "SOFR" ("SO-fer"); "SONIA" ("SON-ya"); "euro-STR"; "F-B-I-L"; "MIBOR" ("MY-bor"); "SORR" ("sore").
+* Say it right: "L-A-F"; "W-A-C-R" (weighted average call rate); "S-D-F"; "M-S-F"; "V-R-R" (Variable Rate Repo, chapter 2 only) and "V-triple-R"; chapter 3 always says "Voluntary Retention Route" in full; "N-D-T-L"; "S-L-R"; "C-R-R"; "F-P-I"; "F-A-R"; "A-D-R" and "G-D-R"; "LIBOR" ("LYE-bor"); "SOFR" ("SO-fer"); "SONIA" ("SON-ya"); "euro-STR"; "F-B-I-L"; "MIBOR" ("MY-bor"); "SORR" ("sore").
 * Length: 1,878 spoken words across 108 lines + ~2.5 min holds ≈ 14.5 min at 150 wpm.
 * Cue sheet: S scene · N note · G glow · B board mark · M map · C card · H hold. Picture: a three-lane corridor road beside last class's tenor ladder (SDF floor, Repo middle, MSF ceiling; WACR as the car).
 
@@ -19,19 +19,19 @@
 N001 · [warmly] Good to have you with me today. Keep your pen and calculator handy; tonight we step inside RBI's liquidity desk.
 > 1 S: notebook page opens; rule-version card ("as at 31 December 2026") · 2 N: title "RBI's liquidity tools and global links"
 
-N002 · Two quick checks first. From last class: can a bank prematurely close a Certificate of Deposit?
-> 1 C: recall card "CD premature closure: yes or no?" · H: 3 s
+N002 · Two quick checks first. Last class's homework: an urban co-operative bank with fifteen hundred crore of last year's deposits. Its borrowing cap?
+> 1 S: homework card "UCB · previous-FY deposits ₹1,500 cr · cap?" · H: 3 s
 
-N003 · No. Certificates of Deposit allow no premature closure and no buyback by the issuer.
-> 1 N: "CD → no premature closure ✓"
+N003 · Press one five zero zero, times two, percent: thirty crore rupees.
+> 1 S: keys "1500 × 2 % = 30" · 2 N: "₹30 cr ✓"
 
-N004 · From two classes back: what is the core idea of an integrated treasury?
+N004 · From our first Treasury class: what is the core idea of an integrated treasury?
 > 1 C: recall card "integrated treasury = ?" · H: 3 s
 
 N005 · One combined desk managing domestic funds, forex, and investments together instead of separate silos.
 > 1 N: "one desk: domestic + forex + investments ✓"
 
-N006 · In December 2025, Treasury carried twenty-seven of one hundred questions, mostly plain rules and liquidity tools.
+N006 · In a recalled December twenty twenty-five paper, Treasury carried twenty-seven of one hundred questions.
 > 1 C: exam signal "Module C: 27 / 100 questions (Dec 2025 paper)"
 
 N007 · Stay with me for fourteen minutes. You will pick the right liquidity window, read auction bids, and separate every global benchmark.
@@ -42,13 +42,13 @@ N007 · Stay with me for fourteen minutes. You will pick the right liquidity win
 N008 · Picture a Mumbai treasury desk at six forty-five on a Thursday evening. Dealer Raghav watches the call-money screen.
 > 1 S: trading desk screen (illustrative); 6:45 PM · 2 N: "Raghav's desk · call rate jumps"
 
-N009 · Cash is tight. The call rate jumps to five point six five percent, above the five point five zero repo rate.
-> 1 S: call-rate ticker moves to "5.65%" above "Repo 5.50%" [F1]
+N009 · Cash is tight. The call rate jumps to six point one five percent, above the six percent repo rate.
+> 1 S: call-rate ticker moves to "6.15%" above "Repo 6.00%" [F1]
 
 N010 · My question: which RBI window caps how high Raghav's overnight borrowing cost can climb tonight?
 > 1 C: "A: Fixed-rate reverse repo" vs "B: Marginal Standing Facility" · H: 3 s
 
-N011 · Some picked fixed-rate reverse repo. Others picked the Marginal Standing Facility. Hold your answer; chapter one settles it.
+N011 · Some pick the Standing Deposit Facility. Others pick the Marginal Standing Facility. Hold your answer; chapter one settles it.
 > 1 B: circle both options
 
 ## Chapter 1 · The LAF corridor: floor, middle, and ceiling
@@ -59,20 +59,20 @@ N012 · Chapter one: the L-A-F corridor. Picture a three-lane road beside last c
 N013 · The car on this road is the overnight Weighted Average Call Rate, W-A-C-R. That is RBI's single operating target.
 > 1 N: "WACR = operating target" [F3] · 2 S: car labelled "WACR"
 
-N014 · In the middle lane sits the policy repo rate: five point five zero percent from seven October 2026.
-> 1 N: "Policy Repo = 5.50% (7 Oct 2026)" [F1] · 2 C: "stance: calibrated tightening" [F1]
+N014 · In the middle lane sits the policy repo rate: six percent from four December twenty twenty-six.
+> 1 N: "Policy Repo = 6.00% (MPC, 4 Dec 2026: +50 bps)" [F1] · 2 C: "stance: calibrated tightening" [F1]
 
 N015 · Two guardrails sit twenty-five basis points on either side, making a symmetric fifty-basis-point corridor.
 > 1 N: "corridor = ±25 bps (50 bps wide)" [F4]
 
-N016 · The floor is the Standing Deposit Facility, S-D-F, at five point two five percent.
-> 1 N: "Floor: SDF = 5.25% (−25 bps)" [F2, F4]
+N016 · The floor is the Standing Deposit Facility, S-D-F, at five point seven five percent.
+> 1 N: "Floor: SDF = 5.75% (−25 bps)" [F2, F4]
 
-N017 · The ceiling is the Marginal Standing Facility, M-S-F, at five point seven five percent, equal to the Bank Rate.
-> 1 N: "Ceiling: MSF = 5.75% (+25 bps) = Bank Rate" [F2, F4]
+N017 · The ceiling is the Marginal Standing Facility, M-S-F, at six point two five percent, equal to the Bank Rate.
+> 1 N: "Ceiling: MSF = 6.25% (+25 bps) = Bank Rate" [F2, F4]
 
-N018 · Remember my opening question? M-S-F caps Raghav's overnight borrowing cost at five point seven five.
-> 1 B: box "MSF 5.75%" · 2 G: opening card resolves to B ✓ [F2, F9]
+N018 · Remember my opening question? M-S-F caps Raghav's overnight borrowing cost at six point two five.
+> 1 B: box "MSF 6.25%" · 2 G: opening card resolves to B ✓ [F2, F9]
 
 N019 · Stop for a classic trap. Many think S-D-F absorbs cash, so RBI must give Government securities as collateral.
 > 1 N: thought bubble "SDF needs G-sec collateral?"
@@ -110,11 +110,11 @@ N029 · Quick sum. Raghav's bank has N-D-T-L of fifteen thousand crore rupees. W
 N030 · Press one five zero zero zero, times two, percent, equals: three hundred crore rupees.
 > 1 N: keys "15000 × 2 % = ₹300 cr" [F39]
 
-N031 · Suppose he borrows two hundred crore overnight at five point seven five percent on a three-sixty-five day year.
-> 1 N: "₹200 cr (₹20,000 lakh) · 5.75% · 1 day" [F39]
+N031 · Suppose he borrows two hundred crore overnight at six point two five percent on a three-sixty-five day year.
+> 1 N: "₹200 cr (₹20,000 lakh) · 6.25% · 1 day" [F39]
 
-N032 · Press two zero zero zero zero, times five point seven five, divide by one hundred, divide by three six five: three point one five lakh.
-> 1 N: keys "20000 × 5.75 ÷ 100 ÷ 365 = ₹3.15 lakh (₹3,15,068.49)" [F39]
+N032 · Press two zero zero zero zero, times six point two five, divide by one hundred, divide by three six five: three point four two lakh.
+> 1 N: keys "20000 × 6.25 ÷ 100 ÷ 365 = ₹3.42 lakh (₹3,42,465.75)" [F39]
 
 N033 · Your turn. Another bank has N-D-T-L of twenty-two thousand five hundred crore. Find its maximum M-S-F S-L-R dip. Pause now.
 > 1 S: "Your turn: NDTL = ₹22,500 cr · max MSF dip?" · H: 15 s
@@ -142,8 +142,8 @@ N039 · Remember one thing: S-D-F is the collateral-free floor at repo minus twe
 N040 · Chapter two: RBI's liquidity auctions. Recall first: which corridor window needs zero collateral?
 > 1 S: chapter title "2 · Revised liquidity framework" · 2 C: recall "Zero-collateral window?" · H: 3 s
 
-N041 · S-D-F, at five point two five percent. Now suppose the call rate drifts away from repo all week. How does RBI steer it?
-> 1 N: "SDF (5.25%) ✓" · M: node "Money market: liquidity framework"
+N041 · S-D-F, at five point seven five percent. Now suppose the call rate drifts away from repo all week. How does R-B-I steer it?
+> 1 N: "SDF (5.75%) ✓" · M: node "Money market: liquidity framework"
 
 N042 · Many still read that fourteen-day Variable Rate Repo is RBI's main liquidity operation.
 > 1 N: thought bubble "14-day VRR = main operation?"
@@ -172,23 +172,23 @@ N049 · In a V-R-R injection, bids at or below repo are rejected. Remaining bids
 N050 · In a V-triple-R absorption, bids at or above repo are rejected. Remaining bids sort ascending—lowest bids win first.
 > 1 N: "VRRR (absorb): reject ≥ repo · ascending (lowest win)" [F19]
 
-N051 · Try a V-R-R auction: RBI notifies fifty thousand crore; repo is five point five zero percent.
-> 1 S: auction table (illustrative): "Notified ₹50,000 cr · Repo 5.50%" [F40]
+N051 · Try a Variable Rate Repo auction: R-B-I notifies fifty thousand crore; repo is six percent.
+> 1 S: auction table (illustrative): "Notified ₹50,000 cr · Repo 6.00%" [F40]
 
-N052 · Bank A bids five point five eight for twenty thousand crore. Bank B bids five point five six for eighteen thousand.
-> 1 N: "A: 5.58% (₹20,000 cr) · B: 5.56% (₹18,000 cr)" [F40]
+N052 · Bank A bids six point zero eight for twenty thousand crore. Bank B bids six point zero six for eighteen thousand.
+> 1 N: "A: 6.08% (₹20,000 cr) · B: 6.06% (₹18,000 cr)" [F40]
 
-N053 · Bank C bids five point five four for twenty-four thousand. Bank D bids five point five zero for ten thousand. Who is rejected outright?
-> 1 N: "C: 5.54% (₹24,000 cr) · D: 5.50% (₹10,000 cr)" · H: 3 s
+N053 · Bank C bids six point zero four for twenty-four thousand. Bank D bids six percent for ten thousand. Who is rejected outright?
+> 1 N: "C: 6.04% (₹24,000 cr) · D: 6.00% (₹10,000 cr)" · H: 3 s
 
-N054 · Bank D, because five point five zero equals repo. Press fifty thousand, minus twenty thousand, minus eighteen thousand.
+N054 · Bank D, because six percent equals repo. Press fifty thousand, minus twenty thousand, minus eighteen thousand.
 > 1 B: strike through Bank D · 2 N: keys "50000 − 20000 − 18000 = ₹12,000 cr" [F40]
 
-N055 · Twelve thousand crore goes to Bank C at five point five four—the cut-off, fifty percent pro-rata.
-> 1 N: "Cut-off = 5.54% · C gets ₹12,000 cr (50% pro-rata)" [F40]
+N055 · Twelve thousand crore goes to Bank C at six point zero four, the cut-off: fifty percent pro-rata.
+> 1 N: "Cut-off = 6.04% · C gets ₹12,000 cr (50% pro-rata)" [F40]
 
-N056 · Trap: Bank A still pays five point five eight, and Bank B five point five six, because V-R-R is multiple-price.
-> 1 G: highlight "A pays 5.58%, B pays 5.56%" [F17, F40]
+N056 · Trap: Bank A still pays six point zero eight, and Bank B six point zero six, because the auction is multiple-price.
+> 1 G: highlight "A pays 6.08%, B pays 6.06%" [F17, F40]
 
 N057 · For durable liquidity, RBI keeps Open Market Operations, long-term V-R-R or V-triple-R beyond fourteen days, and forex swap auctions.
 > 1 N: "Durable tools: OMOs · LT VRR/VRRR (>14d) · FX swaps" [F15]
@@ -208,6 +208,8 @@ N061 · O-M-Os, long-term V-R-R or V-triple-R beyond a fortnight, and forex swap
 N062 · Remember one thing: seven-day auctions lead transient liquidity now, and multiple-price means highest wins V-R-R, lowest wins V-triple-R.
 > 1 S: chapter 2 summary bar locks
 
+## Chapter 3 · Domestic and global links
+
 N063 · Chapter three: domestic and global links. Recall from chapter two: how much advance notice does RBI normally give for V-R-R?
 > 1 S: chapter title "3 · Domestic and global links" · 2 C: recall "Normal VRR notice?" · H: 3 s
 
@@ -217,25 +219,25 @@ N064 · At least one day. Now zoom out: three bridges connect Indian and global 
 N065 · Bridge one is interest parity and forex swaps, covered earlier in this module. Global rate shifts feed into forward premia.
 > 1 S: bridge 1 "Interest parity & FX swaps"
 
-N066 · Bridge two is Foreign Portfolio Investor debt flows. Under RBI's 2025 Master Direction, F-P-Is use three main debt routes.
+N066 · Bridge two is Foreign Portfolio Investor debt flows. R-B-I's Directions of four December twenty twenty-six give three main routes.
 > 1 S: bridge 2 "FPI debt routes: General · FAR · VRR" [F22]
 
-N067 · General Route caps sit at six percent of Central G-secs, two percent of State securities, and fifteen percent of corporate debt.
-> 1 N: "General Route: 6% G-Sec · 2% SGS · 15% Corp" [F23]
+N067 · The General Route now covers only government securities: six percent of Central G-secs and two percent of State securities.
+> 1 N: "General Route (4 Dec 2026): G-secs only · 6 % Central · 2 % State" [F23]
 
 N068 · Under the Fully Accessible Route, F-A-R, non-residents buy specified Central G-secs with zero investment ceiling until maturity.
 > 1 N: "FAR (2020): NO ceiling on specified G-Secs" [F24]
 
-N069 · Break two 2026 traps. Many heard the Voluntary Retention Route, V-R-R, was abolished on one April 2026.
-> 1 N: thought bubble "FPI VRR abolished 1 Apr 2026?"
+N068a · Corporate bonds use the new Single Access Route: no investment ceiling, no issue-wise limit, no minimum residual maturity.
+> 1 C: card "Single Access Route (4 Dec 2026): all corporate debt except money-market instruments · no limit · no issue-wise limit · no residual-maturity rule" [F24]
 
-N070 · Not abolished. Only its standalone two-point-five lakh crore cap folded into General Route limits; the three-year retention channel still runs.
-> 1 B: strike through thought bubble · 2 C: trap card "1 Apr 2026: VRR cap subsumed; 3-yr channel stays" [F25]
+N069 · Old notes still say fifteen percent for corporate bonds, and list the Voluntary Retention Route as open.
+> 1 N: thought bubble "15 % corporate? Voluntary Retention Route open?"
 
-N071 · Second: on five June 2026, RBI withdrew all three General Route G-sec limits—short-term, security-wise, and concentration limits.
-> 1 N: "5 Jun 2026: G-Sec short-term, security-wise & concentration limits withdrawn" [F26]
+N070 · Both are gone. On four December twenty twenty-six that route closed to new money; old commitments simply run out their retention period.
+> 1 C: trap card "15 % corporate ✗ · Voluntary Retention Route open ✗ (closed 4 Dec 2026; existing commitments to end of retention) · Single Access Route ✓" [F25]
 
-N072 · Bridge three: banks and equities. An A-D Category-One bank's overseas borrowing cap is unimpaired Tier One capital, or ten million dollars, whichever is higher.
+N072 · Bridge three: banks and equities. A bank's overseas borrowing cap is one hundred percent of unimpaired Tier One, or ten million dollars, whichever is higher.
 > 1 N: "AD Cat-I overseas borrowing: max(100% Tier I, USD 10m)" [F27]
 
 N073 · Above fifty percent of Tier One needs a Board policy, twelve percent C-R-A-R, and three-year maturity. Export-credit borrowings sit outside this cap.
@@ -250,10 +252,13 @@ N075 · Fifty million dollars. That beats ten million, so fifty million is the c
 N076 · On equities, A-D-Rs and G-D-Rs are foreign-currency receipts backed by Indian rupee shares. Who bears the currency risk?
 > 1 C: "ADR/GDR FX risk: issuer or holder?" · H: 3 s
 
-N077 · The overseas holder. If a share rises six percent to nine zero one while the rupee falls from eighty-five to ninety-one,
+N077 · The overseas holder. Say she pays one thousand dollars: one hundred receipts at eight hundred fifty rupees, dollar at eighty-five.
 > 1 N: "₹850 → ₹901 (+6%) · FX ₹85 → ₹91" [F30, F42]
 
-N078 · press nine zero one, divide by ninety-one, times one hundred: a one-thousand-dollar stake drops to nine hundred ninety dollars eleven cents.
+N077a · The share rises six percent to nine hundred one rupees, but the dollar climbs to ninety-one.
+> 1 S: keys "850 × 1.06 = 901 · ₹85 → ₹91"
+
+N078 · Press nine zero one, divide by ninety-one, times one hundred: nine hundred ninety dollars, eleven cents. A loss, despite the gain at home.
 > 1 N: keys "901 ÷ 91 × 100 = USD 990.11 (loss USD 9.89)" [F42]
 
 N079 · Domestically, bank treasuries hold debt and equity across H-T-M, A-F-S, and F-V-T-P-L including H-F-T.
@@ -271,13 +276,15 @@ N082 · Fully Accessible Route, F-A-R. Two: does overseas borrowing for export c
 N083 · No. Export-credit borrowings sit outside that ceiling.
 > 1 N: "Q2: Outside ceiling ✓" [F27]
 
-N084 · Remember one thing: F-A-R has no cap, V-R-R's cap merged into General Route in April 2026, and A-D-R holders bear rupee risk.
+N084 · Remember one thing: F-A-R has no cap, corporate bonds use the Single Access Route, and A-D-R holders bear rupee risk.
 > 1 S: chapter 3 summary bar locks
 
-N085 · Chapter four: benchmarks. Recall from chapter three: when were General Route G-sec concentration limits withdrawn?
+## Chapter 4 · Benchmarks
+
+N085 · Chapter four: benchmarks. Recall from chapter three: which route do F-P-Is now use for corporate bonds?
 > 1 S: chapter title "4 · Benchmarks" · 2 C: recall "G-Sec concentration limit withdrawn?" · H: 3 s
 
-N086 · Five June 2026. Now, older textbooks still mention LIBOR as if banks price loans off it today.
+N086 · The Single Access Route. Now, older textbooks still mention LIBOR as if banks price loans off it today.
 > 1 N: "5 Jun 2026 ✓" · M: node "Money market: benchmarks"
 
 N087 · LIBOR is permanently gone. Panel dollar LIBOR and MIFOR ceased after thirty June 2023; synthetic dollar LIBOR ended thirty September 2024.
@@ -297,6 +304,9 @@ N091 · F-B-I-L is regulated under RBI's 2023 Financial Benchmark Administrators
 
 N092 · F-B-I-L administers all six Significant Benchmarks: Overnight MIBOR, Dollar-Rupee Reference Rate, T-Bill, G-Sec valuation, S-D-L valuation, and Modified MIFOR.
 > 1 C: "6 Significant Benchmarks: MIBOR · USD/INR · T-Bill · G-Sec · SDL · MMIFOR" [F36]
+
+N092a · Old books name FIMMDA here. FIMMDA is a market body; F-B-I-L administers the benchmarks.
+> 1 C: trap card "benchmark administrator: FIMMDA ✗ · FBIL ✓" [F33]
 
 N093 · On seven July 2025, F-B-I-L launched S-O-R-R, the Secured Overnight Rupee Rate, built from Basket Repo and TREPS trades.
 > 1 N: "SORR launched 7 Jul 2025 (Basket Repo + TREPS · 12:45 PM)" [F37]
@@ -322,11 +332,11 @@ N099 · S-O-R-R, the Secured Overnight Rupee Rate.
 N100 · Remember one thing: LIBOR and MIFOR are gone; S-O-F-R leads dollars, Modified MIFOR leads dollar-rupee swaps, and F-B-I-L runs six significant benchmarks plus S-O-R-R.
 > 1 S: chapter 4 summary bar locks
 
-N101 · Final mixed check. One: S-D-F rate when policy repo is five point five zero?
+N101 · Final mixed check. One: S-D-F rate when policy repo is six percent?
 > 1 C: Q1 "SDF rate?" · H: 3 s
 
-N102 · Five point two five percent. Two: in a V-R-R auction, do highest or lowest bids win first?
-> 1 N: "5.25% ✓" · 2 C: Q2 "VRR winners?" · H: 3 s
+N102 · Five point seven five percent. Two: in a Variable Rate Repo auction, do highest or lowest bids win first?
+> 1 N: "5.75% ✓" · 2 C: Q2 "VRR winners?" · H: 3 s
 
 N103 · Highest bids, paying their own rate. Three: who bears exchange-rate risk on an A-D-R?
 > 1 N: "Highest bids (multiple-price) ✓" · 2 C: Q3 "ADR FX risk?" · H: 3 s
@@ -337,7 +347,7 @@ N104 · The overseas A-D-R holder, because the underlying shares are in rupees.
 N105 · Look at the blank money-market branch now. From memory, name the four nodes we added tonight.
 > 1 S: Mind Map C with 4 blank slots on Money Market branch · H: 5 s
 
-N106 · Corridor, liquidity framework, global links, and benchmarks. You can now handle every L-A-F, F-P-I debt route, and benchmark question.
+N106 · Corridor, liquidity framework, global links, and benchmarks. You can now place every R-B-I window, F-P-I route and benchmark on the map.
 > 1 M: all 4 nodes fill in: "corridor · liquidity framework · global links · benchmarks"
 
 N107 · Homework: compute one day's interest on one hundred crore at S-D-F versus M-S-F. Next class: turning a T-Bill price into yield.
