@@ -1,4 +1,4 @@
-# C02 · Numericals (c1, 2026-11-24)
+# C02 · Numericals (c3, 2026-11-24)
 All names, amounts, and figures are illustrative. Checked by Python (two independent methods: exact Decimal and 12-digit basic calculator key presses); all match. Basic 8-function IIBF calculator (+ − × ÷ % √) only.
 
 
@@ -10,13 +10,17 @@ Rules used:
 * Co-operative Bank Call, Notice & Term Money combined borrowing cap: 2.0% of previous-FY aggregate deposits [F8].
 * Market repo minimum haircut on Municipal Debt Securities: 2% of market value [F25].
 * Commercial Paper minimum denomination ₹5 lakh [F31]; individual + HUF primary subscription cap 25% of total issue [F36].
+Warm-up · C01b homework (N003–N004)
+* USD: 12 + 18 − 22 = 8 m × 85 = ₹68 crore long. EUR: 4 × 92 = ₹36.8 crore short; GBP: 3 × 108 = ₹32.4 crore short; shorts 36.8 + 32.4 = ₹69.2 crore.
+* Overall NOP (shorthand) = larger of 68 and 69.2 = ₹69.2 crore. Way 2: 680,000,000 vs 368,000,000 + 324,000,000 = 692,000,000 rupees → ₹69.2 crore.
+
 Q1 · Regional Rural Bank Call, Notice and Term borrowing ceiling (Ch 1, worked in full)
 * Data: Regional Rural Bank (illustrative) with Capital Funds = ₹800 crore.
 * Fortnightly daily average (100%): 800 × 100 % = → ₹800.00 crore.
 * Any single day (125%):
    * Method 1 (key presses): 800 × 125 % = → ₹1,000.00 crore.
    * Method 2 (check): 125% = 100% + 25% = 100% + one-fourth → 800 ÷ 4 = 200; 800 + 200 = → ₹1,000.00 crore. Both match.
-* Common wrong answer: Applying 125% to the fortnightly average (overstates the average limit by ₹200 crore) or assuming an SCB or SFB also faces this 100%/125% cap (they moved to Board-approved limits on 8 June 2023 [F5]).
+* Common wrong answer: Applying 125% to the fortnightly average (overstates the average limit by ₹200 crore) or assuming an SCB or SFB also faces this 100%/125% cap (SCBs moved to Board-approved limits within IBL on 8 Jun 2023; SFBs on 30 Nov 2026).
 Q2 · Primary Dealer Call & Notice borrowing ceiling (Ch 1, faded / your turn)
 * Data: Primary Dealer (illustrative) with Net Owned Fund (NOF) at previous FY end = ₹400 crore.
 * Fortnightly daily average (225% of NOF):

@@ -1,5 +1,5 @@
-# C02 · "The money-market ladder" · CLASS EDITION (script c1, with cue sheet)
-* Status: **c2**, 2026-12-06: review `review_c1.md` ADOPT WITH FIXES (2 H, 6 M, 9 L) applied: Chapter 1 rewritten to the RBI (Call, Notice and Term Money Markets) Directions, 2026 (30 Nov 2026); bill rediscounting re-based on Credit Facilities Directions para 154; re-review c2 pending. Earlier: **c1 GEMINI DRAFT, gate PASS (after Gemini cut it from about 3,300 words), full review pending** (owner, 2026-11-24: "save as drafts, check later"). Not locked: do not voice until reviewed.
+# C02 · "The money-market ladder" · CLASS EDITION (script c3, with cue sheet)
+* Status: **c3 locked**, 2026-12-06: re-review `review_c2.md` ADOPT WITH FIXES (0 H, 2 M, 3 L), all applied (warm-up answers the C01b homework; numericals date; map; headers); no further round. **c2**, 2026-12-06: review `review_c1.md` ADOPT WITH FIXES (2 H, 6 M, 9 L) applied: Chapter 1 rewritten to the RBI (Call, Notice and Term Money Markets) Directions, 2026 (30 Nov 2026); bill rediscounting re-based on Credit Facilities Directions para 154; re-review c2 pending. Earlier: **c1 GEMINI DRAFT, gate PASS (after Gemini cut it from about 3,300 words), full review pending** (owner, 2026-11-24: "save as drafts, check later"). Not locked: do not voice until reviewed.
 * Plan: course/bfm/C/plans_C.md §C02 (v4 split: C02 = C2.2 money-market instruments; C02b = C4.2 LAF corridor & C2.4 domestic vs global; C03 = T-Bill/CMB auctions & yield sums; v3 additions: CP/CD fine print, call-money prudential limits, repo fine print, OMO line, bill rediscounting).
 * Syllabus: C2.2 (Money market products: Call, Notice, Term Money; Market Repo & TREPS; Commercial Paper; Certificate of Deposit; Bill Rediscounting Scheme; OMO link).
 * Facts: C02_fact_sheet, rows cited as [F1]–[F45]. Sums: C02_numericals. Practice: C02_practice.
@@ -23,11 +23,11 @@ N001 · [warmly] Good evening, everyone. Notebook open, calculator ready; tonigh
 N002 · Quick recall from last class. When a front-office dealer strikes a deal, which office confirms it independently?
 > 1 S: recall card "who confirms a deal independently?" · H: 3 s
 
-N003 · Back office. Never the dealer, never mid office. One more from two classes back: name the three books of integrated treasury.
-> 1 N: "back office ✓" · 2 S: recall card "three treasury books?" · H: 3 s
+N003 · Back office. Never the dealer, never mid office. Now your homework: longs sixty-eight crore, shorts sixty-nine point two crore.
+> 1 N: "back office ✓" · 2 S: homework card "USD +8 m × 85 = ₹68 cr long · EUR −4 m × 92 = ₹36.8 cr + GBP −3 m × 108 = ₹32.4 cr → ₹69.2 cr short" · H: 3 s
 
-N004 · The A-L-M book, the merchant book, and the trading book. Easy win.
-> 1 N: "ALM · merchant · trading ✓"
+N004 · The overall open position is the larger side: sixty-nine point two crore. Easy win.
+> 1 N: "overall NOP = larger side = ₹69.2 cr ✓"
 
 N005 · Deccan Bank's treasury desk, four P-M. The bank is short five hundred crore overnight.
 > 1 S: treasury desk "Deccan Bank · Hyderabad · illustrative"

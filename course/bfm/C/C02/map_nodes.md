@@ -2,12 +2,11 @@
 Nodes added by lesson C02 (Money-market instruments, syllabus C2.2) to the Module C mind map, in exact order of appearance in C02_script_class. Names match course/bfm/C/plans_C.md §C02 (Money market: instruments).
 
 
-1. Money market: instruments (root branch introduced at N011)
+1. Money market: instruments (root branch introduced at N009)
    * Call, Notice & Term (completed at N033)
       * Tenors: Call (overnight), Notice (2–14 days), Term (15 days–1 year) — all unsecured
-      * Participants: Banks (excl. LABs) & Primary Dealers (all both borrow & lend)
       * Participants (2026 Directions): banks + standalone PDs in all three; Term also AIFIs, NBFCs (not BL) both ways, companies lend only, PBs borrow only. Borrowing caps: SCBs and SFBs Board within IBL; PBs/RRBs 100%/125%; Co-op 2% deposits; SPDs 225% NOF (Term + ICDs 400%); NBFCs Term 200% NOF; Term early exit only after 14 days; hours 9 AM–7 PM; Lending = Board within exposure norms
-      * Operations: NDS-CALL mandatory, OTC report ≤ 15 min, Call hours 9:00 AM–7:00 PM (Jul 2025)
+      * Operations: NDS-CALL mandatory, OTC report ≤ 15 min, hours 9:00 AM–7:00 PM (Directions 2026 para 6(b))
    * Repo & TREPS (completed at N056)
       * Market Repo / Reverse Repo (Repo MD Nov 2025, excl. LAF/MSF): 1 day–1 year, Leg 1 T+0/T+1, DvP
       * Eligible collateral: G-Secs, listed corporate bonds, CP/CD, Debt ETFs, Municipal Debt Securities (Nov 2025, min 2% haircut); own/related-entity securities barred
