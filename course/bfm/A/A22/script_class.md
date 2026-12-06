@@ -1,7 +1,7 @@
-# A22 · "The paper trail goes digital" · CLASS EDITION (script c1, with cue sheet)
+# A22 · "The paper trail goes digital" · CLASS EDITION (script c3, with cue sheet)
 
 
-- **Status**: **c2 (2026-12-06): every review c1 finding applied (2 H, 6 M, 10 L); re-review c2 pending. Do not voice until ADOPT.**
+- **Status**: **c3 LOCKED (2026-12-06)**: review c1 (ADOPT WITH FIXES, 2 H, 6 M, 10 L) → c2 author pass → re-review c2 (ADOPT WITH FIXES, 0 H, 1 M, 7 L) → c3 applies all eight; the reviewer cleared c3 to lock without another round. Voice page: `voice_page_class.html` (2 parts: 9,014 · 4,561 chars) https://claude.ai/artifact/KKZiXyXJvz2zH8wqJYeBFr
 - **Plan**: `course/bfm/A/plans_A.md` §A22 (new in v3; all 7 v3 additions covered). Course order v4: A21 → **A22** → AR.
 - **Syllabus**: A10.1 (digitisation overview and evolution), A10.2 (benefits and limitations), A10.3 (digital platforms), A10.4 (fintech and evolution), A10.5 (delivery channels under fintech), A10.6 (sample process of international trade using blockchain), A10.7 (challenges in fintech).
 - **Facts**: `research/bfm/facts/A10.1-A10.7_A22.md`, rows cited as [F1]–[F57]. Numericals: `numericals.md` (none). Practice: `practice.md`.
@@ -12,7 +12,7 @@
 - **Holds**: questions at least 3 s; pause-check items 3–5 s; blank-map recall 5 s.
 - **Say it right**: "SWIFT" as a word; "g-p-i" as letters; "U-E-T-R" as letters; "I-S-O two-zero-zero-two-two"; "e-U-C-P two point one"; "e-U-R-C one point one"; "S-F-M-S"; "I-D-R-B-T"; "IF-tas" for IFTAS; "T-Reds" for TReDS; "I-T-F-S"; "U-P-I"; "D-L-T"; "C-B-D-C"; "F-A-T-F".
 - **Not in this video**: SWIFT/CHIPS/Fedwire/Nostro-Vostro basics (A02); UCP 600 document rules (A08–A09); domestic payment basics (JAIIB PPB); GIFT City IBU licensing (A20); FEMA and FEDAI governance (A21).
-- **Length (c2)**: 1969 spoken words in 109 lines (0 over 25) + 83 s of holds ≈ 14.5 min at 150 wpm. Chapters: warm-up · 1 telex to ISO 20022 and e-documents · 2 platforms, fintech and channels · 3 a trade deal on blockchain · 4 benefits, limits and challenges · close.
+- **Length (c3)**: 1976 spoken words in 109 lines (0 over 25) + 83 s of holds ≈ 14.5 min at 150 wpm. Chapters: warm-up · 1 telex to ISO 20022 and e-documents · 2 platforms, fintech and channels · 3 a trade deal on blockchain · 4 benefits, limits and challenges · close.
 - **Cue sheet**: S scene · N note · G glow · M map · C card · B board mark · H hold. Picture: Meena's **trade journey** digitised — in chapter 1 a **timeline pipe** (telex → MT → ISO 20022 + gpi + eUCP); in chapter 2 a **platform hub** (bank portals, EDPMS/IDPMS/FIRMS, SFMS/IFTAS, TReDS, ITFS, FX-Retail, Sandbox, UPI abroad, Nexus) and the **four engines** (AI, big data, RPA, blockchain); in chapter 3 a **six-block shared ledger** mirroring the paper LC relay; in chapter 4 a **balance scale** (benefits vs limits and challenges).
 
 
@@ -96,7 +96,7 @@ N021 · That tracking uses a thirty-six character U-E-T-R, Unique End-to-End Tra
 > 1 C: names-first card "UETR = 36-char tracking code · field 121" [F10] · 2 B: underline "36-char"
 
 
-N022 · Intermediary banks must pass the U-E-T-R onward unaltered, and since November twenty twenty, banks must confirm credit to the Tracker.
+N022 · Intermediaries pass the U-E-T-R on unaltered. Since November twenty twenty, banks confirm credits to the Tracker, and Stop and Recall can halt a wrong payment.
 > 1 N: "Universal Confirmations (22 Nov 2020) · Stop & Recall" [F9, F10, F11]
 
 
@@ -159,10 +159,10 @@ N035a · Start with what customers see: bank portals for online inward and outwa
 
 
 N035b · Behind them sit R-B-I's reporting platforms: E-D-P-M-S for exports, I-D-P-M-S for imports, and FIRMS for foreign investment.
-> 1 N: "RBI platforms: EDPMS (exports) · IDPMS (imports) · FIRMS (FDI)" [F51] · 2 C: trap card "Services not in EDPMS / IDPMS ✗ (old book) → services in EDPMS; service imports > ₹10 lakh (non-individuals) in IDPMS" [F51]
+> 1 N: "RBI platforms: EDPMS (exports) · IDPMS (imports) · FIRMS (FDI)" [F51] · 2 C: trap card "Services not in EDPMS / IDPMS ✗ (old book) → services in EDPMS; service imports > ₹10 lakh by importers other than resident individuals in IDPMS" [F51]
 
 
-N036 · First, S-F-M-S, India's domestic financial messaging system over INFINET, with four tiers, carrying R-T-G-S and N-E-F-T.
+N036 · Next, S-F-M-S, India's domestic financial messaging system over INFINET, with four tiers, carrying R-T-G-S and N-E-F-T.
 > 1 C: names-first card "SFMS over INFINET · 4-tier · carries RTGS & NEFT" [F17]
 
 
@@ -194,8 +194,8 @@ N044 · For cross-border receivables at GIFT City, I-F-S-C-A regulates I-T-F-S p
 > 1 N: "IFSCA ITFS (GIFT IFSC, rev. Dec 2024): global factoring, forfaiting, LC discounting" [F21]
 
 
-N045 · For small customers, R-B-I's F-X Retail platform, run by C-C-I-L since August twenty nineteen, lets them buy dollars at live market rates.
-> 1 N: "FX-Retail (CCIL, live 5 Aug 2019): individuals & MSMEs buy USD at market rates" [F53]
+N045 · For small customers, R-B-I's F-X Retail platform, run by C-C-I-L since August twenty nineteen, lets them buy or sell dollars at live market rates.
+> 1 N: "FX-Retail (CCIL, live 5 Aug 2019): individuals & MSMEs buy or sell USD at market rates" [F53]
 
 
 N046 · Now fintech. RBI groups FinTech into five areas: payments, lending, market provisioning, investment management, and data analytics, built on India Stack.
@@ -248,7 +248,7 @@ N052d · Robotic process automation hands repetitive work, like data collection 
 > 1 N: "RPA: repetitive tasks → software robots" [F52]
 
 
-N052e · R-B-I's sandbox lists A-I, machine learning and data analytics among the technologies it will test.
+N052e · R-B-I's sandbox lists A-I, machine learning and data analytics among the technologies it may test.
 > 1 N: "Sandbox para 6.1.3.2: AI/ML · data analytics · blockchain · APIs" [F52]
 
 

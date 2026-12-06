@@ -71,7 +71,7 @@ Our own questions, written strictly from `research/bfm/facts/A10.1-A10.7_A22.md`
    (d) Application Programming Interfaces
 
 
-10. Which RBI-approved platform lets individuals and MSMEs buy US dollars against rupees at live market rates?
+10. Which RBI-approved platform lets individuals and MSMEs buy or sell US dollars against rupees at live market rates?
    (a) TReDS
    (b) SFMS, run by IFTAS
    (c) FX-Retail, run by CCIL
@@ -100,5 +100,5 @@ Our own questions, written strictly from `research/bfm/facts/A10.1-A10.7_A22.md`
 7. **(a)** — First the smart contract and digital LC are recorded (3), then the exporter ships and uploads hashed e-documents (1), next the smart contract verifies compliance and triggers payment (2), and finally money settles through nostro / RTGS accounts or CBDC, with SWIFT carrying only the messages (4) [F43].
 8. **(b)** — RBI's 15 September 2025 Master Direction caps PA-CB transactions at ₹25 lakh per inward or outward transaction (USD 2,500 is the MTSS cap; ₹10 lakh is the Regulatory Sandbox net-worth floor) [F29, F32, F33].
 9. **(b)** — Robotic process automation moves repetitive tasks to software robots; AI and big data score, flag and spot patterns [F52].
-10. **(c)** — FX-Retail is CCIL's platform (RBI A.P. (DIR), 20 Jun 2019; live 5 Aug 2019) for individuals and MSMEs to buy USD at market rates [F53].
+10. **(c)** — FX-Retail is CCIL's platform (RBI A.P. (DIR), 20 Jun 2019; live 5 Aug 2019) for individuals and MSMEs to buy or sell USD at market rates [F53].
 11. **(c)** — Glitches and the need to train customers are limitations; (a), (b) and (d) are benefits [F46, F56].
