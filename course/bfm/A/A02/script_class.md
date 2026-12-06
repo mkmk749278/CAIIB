@@ -1,6 +1,6 @@
 # A02 · "Where the dollar actually sits" · CLASS EDITION (script c3, with cue sheet)
 
-- **Status**: **c3 locked, 2026-11-21**: re-review `review_c2.md` ADOPT WITH FIXES (0 H, 2 M, 4 L), all applied; no further re-review needed. c2, 2026-11-21: all High and Medium findings of the three c1 reviews fixed (`review_ack_c1.md`). c1, 2026-11-21. Standard style (`course/spec/lesson_spec.md`). First script for A02.
+- **Status**: **c4 locked**. c4 (2026-12-06): book-check fixes: account / non-account services already in N008a (cue list widened); FATF Recommendation 13 named (N020a; F35); Vostro rules: ordinary rupee Vostro needs no RBI approval except Pakistani banks, Exchange House Vostro needs RBI approval, Nostro abroad under the FCA regulations and Board policy (N062b–N062d; F36–F38); trap "CHAPS net ✗" on the N043b summary card (cue only); `c4_changes.md`. c3 locked, 2026-11-21: re-review `review_c2.md` ADOPT WITH FIXES (0 H, 2 M, 4 L), all applied; no further re-review needed. c2, 2026-11-21: all High and Medium findings of the three c1 reviews fixed (`review_ack_c1.md`). c1, 2026-11-21. Standard style (`course/spec/lesson_spec.md`). First script for A02.
 - **Plan**: `course/bfm/A/plans_A.md` §A02. Course order v4: A01 → **A02** → A03.
 - **Syllabus**: A3.1 correspondent banking, A3.2 Nostro / Vostro / Loro, A3.3 electronic transmission and payment
   systems (`coverage.csv`).
@@ -54,7 +54,7 @@ N008 · Correspondent banking means one bank giving banking services to another.
 > 1 C: card "correspondent banking = bank → services → bank" [F1] · 2 S: service tiles: payments · collections · LC advising / confirming · reimbursement · guarantees · credit lines · surplus investment [F3]
 
 N008a · Some of these need an account. Paying, receiving, reimbursing, investing balances: money must sit there. Others need only a secure SWIFT link, like advising a letter of credit.
-> 1 S: two columns: "needs an account: payments · receipts · reimbursement · surplus investment" | "SWIFT link only (key exchange): LC advising, messages" [F3]
+> 1 S: two columns: "needs an account: payments · receipts · reimbursement · surplus investment" | "SWIFT link only (key exchange): LC advising / confirming, guarantees, FX deals, credit reports" [F3]
 
 N009 · Now the names. Your bank's dollar account in New York. Your bank calls it the Nostro. Latin for "ours".
 > 1 S: two ledgers facing each other across the sea; New York ledger "Chennai bank, USD a/c" · 2 N: Chennai side "NOSTRO = ours" [F10]
@@ -91,6 +91,9 @@ N019 · And the rules. Every bank needs a Board-approved policy on correspondent
 
 N020 · Senior management approves it first. The Board, or its committee, approves it afterwards. And never, with a shell bank.
 > 1 N: "prior: senior management · post facto: Board or empowered committee" [F6] · 2 B: box "never a shell bank" [F8]
+
+N020a · These rules follow the world standard, F-A-T-F Recommendation thirteen, on cross-border correspondent banking.
+> 1 N: under the card "global standard: FATF Recommendation 13 · extra due diligence · senior management approval · no shell banks" [F35]
 
 N021 · A shell bank has no real presence in the country where it's licensed, and belongs to no properly supervised group. A brass plate, a local agent, nothing more.
 > 1 S: an empty office with a nameplate · 2 N: "shell bank = no mind and management where licensed + no regulated group" [F9]
@@ -176,7 +179,7 @@ N043a · Now a trap. Who built R-T-G-S? I-D-R-B-T, the banking technology instit
 > 1 C: trap card "IDRBT built RTGS, SFMS, INFINET · RBI owns and runs RTGS · live 26 Mar 2004 · SFMS now run by IFTAS (RBI subsidiary)" [F34]
 
 N043b · So, the whole set on one card. Fedwire, the Fed, gross. CHIPS, private, net. CHAPS, Bank of England, gross. T-two, Eurosystem, gross. R-T-G-S and N-E-F-T, R-B-I.
-> 1 C: summary table "system · who runs it · gross/net · currency" (Fedwire · CHIPS · CHAPS · T2 · RTGS · NEFT) [F28]–[F33]
+> 1 C: summary table "system · who runs it · gross/net · currency" (Fedwire · CHIPS · CHAPS · T2 · RTGS · NEFT) [F28]–[F33] · 2 C: trap strip "CHAPS net ✗ · gross ✓ (Bank of England RTGS)" [F30]
 
 N044 · One R-T-G-S rule to know. The receiving bank must credit the customer within thirty minutes. If it can't, it returns the money within one hour.
 > 1 B: box "credit within 30 min · else return within 1 hour (or by end of RTGS day, if earlier)" [F32]
@@ -245,6 +248,15 @@ N062 · No R-B-I approval is needed to open one now. The balance is freely repat
 
 N062a · And the Indian bank may open an extra current account for an exporter or importer, only for these rupee trade settlements.
 > 1 N: "extra current account: only for SRVA trade settlement" [F21]
+
+N062b · Compare the ordinary rupee Vostro. A bank opens one for its foreign correspondent without R-B-I approval. Only Pakistani banks need R-B-I's approval.
+> 1 C: card "Who approves?" row 1 "ordinary rupee Vostro of a foreign bank: no RBI approval · Pakistani banks' branches: RBI approval" [F36]
+
+N062c · But a rupee Vostro for an Exchange House, a remittance firm abroad that sends workers' money home, needs R-B-I approval.
+> 1 C: row 2 "Exchange House rupee Vostro (Rupee Drawing Arrangement): RBI approval" [F37] · 2 B: box "Exchange House → RBI approval"
+
+N062d · And your bank's own Nostro accounts abroad? The regulations already allow them. The bank's Board policy governs them.
+> 1 C: row 3 "Nostro abroad: allowed by FEM (Foreign Currency Accounts) Regs, reg. 5(A)(1) · Board-approved policy" [F38] [F4] · 2 N: trap "every Vostro needs RBI approval ✗"
 
 N063 · Why does it matter? The Indian trader invoices in rupees. So his exchange-rate risk is reduced.
 > 1 B: box "INR invoice → less exchange risk for the Indian trader" [F25]
