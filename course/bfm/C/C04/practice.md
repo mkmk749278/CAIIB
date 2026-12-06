@@ -1,5 +1,5 @@
-# C04 · Practice (c1, 2026-11-24)
-Original questions written from C04_fact_sheet (rules as at 31 December 2026; subject to 2–4 Dec 2026 MPC freeze check). All numericals verified two ways in C04_numericals. All bank names and figures are illustrative. Answers and one-line reasons at the end.
+# C04 · Practice (c2, 2026-12-06; MPC 4 Dec 2026 and RBI/2026-27/310, /324 applied)
+Original questions written from C04_fact_sheet (rules as at 31 December 2026; MPC 4 Dec 2026 applied). All numericals verified two ways in C04_numericals. All bank names and figures are illustrative. Answers and one-line reasons at the end.
 1. Under the Banking Laws (Amendment) Act, 2025 and RBI's Amendment Directions effective 15 December 2025, a "fortnight" for CRR and SLR maintenance means:
 (a) Saturday to the second following Friday, both days inclusive
 (b) 1st to 15th and 16th to the last day of each calendar month, both days inclusive
@@ -30,7 +30,7 @@ Original questions written from C04_fact_sheet (rules as at 31 December 2026; su
 (b) Cash in hand at branches counts for both CRR and SLR
 (c) Mandatory CRR balances held with RBI also count toward the 18% SLR requirement
 (d) SDF balances count for CRR, while excess CRR balances count for SLR
-7. Under RBI's Monetary Policy Framework (as at 24 November 2026), what happens if average headline CPI inflation stays above 6% for three consecutive quarters?
+7. Under RBI's Monetary Policy Framework (as at 31 December 2026), what happens if average headline CPI inflation stays above 6% for three consecutive quarters?
 (a) The Monetary Policy Committee is dissolved automatically
 (b) It constitutes a failure to achieve the inflation target, and RBI must submit a report to the Central Government stating reasons, remedial actions, and timeline
 (c) CRR is automatically raised by 100 basis points

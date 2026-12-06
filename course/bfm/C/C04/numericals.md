@@ -1,14 +1,13 @@
-# C04 · Numericals (c1, 2026-11-24)
+# C04 · Numericals (c2, 2026-12-06)
 All bank names, amounts, rates, and dates are illustrative. Every calculation is verified two independent ways in Python Decimal and designed for the IIBF basic 8-function calculator (+ − × ÷ % √, 12 digits, no scientific keys). Rates rounded to 4 decimals where applicable; rupee amounts to 2 decimals.
 Governing rules as at 31 Dec 2026 (MPC 4 Dec 2026 and RBI/2026-27/310, /324 applied, c2): CRR = 3.00% [F18], Daily minimum CRR = 90% of required CRR (w.e.f. 1 Dec 2026; 99% only 16 Oct–30 Nov 2026) and fortnight average ≥ 100% [F20], SLR = 18.00% [F22], Bank Rate = 6.25% [F35], Penal interest = 9.25% p.a. (Bank Rate + 3%, Day 1) and 11.25% p.a. (Bank Rate + 5%, continuing days) [F30, F32], LTB exemption = Min(EC, LB) [F14].
-Warm-up Recall · Last Class T-Bill Yield (N003–N004)
-* Data: 91-day GoI Treasury Bill priced at ₹98.50 (face value ₹100).
-* Method 1: Discount = 100 − 98.50 = 1.50; keys: 1.5 ÷ 98.5 × 365 ÷ 91 × 100 = → 6.1081%.
-* Method 2: Numerator 1.5 × 36500 = 54750; Denominator 98.5 × 91 = 8963.5; 54750 ÷ 8963.5 = → 6.1081% (exact match).
+Warm-up · C03 homework: 146-day CD, ₹10 lakh, 7.50 % (N003–N004a)
+* Method 1: 7.5 × 146 ÷ 36500 + 1 = 1.03; 100 ÷ 1.03 = 97.0874 per ₹100; × 10000 = ₹9,70,874 (exact ₹9,70,873.79).
+* Method 2: 0.075 × 146 + 365 = 375.95; 36500 ÷ 375.95 = 97.0874 (exact match).
 Sum 1 (Ch 1 & Ch 4 Case Q1) · Adjusted NDTL with Exclusions, Inter-Bank Netting & LTB Exemption (N022–N028, N087–N089)
 * Data (Deccan Commercial Bank, illustrative, as on 30 November 2026 — governing fortnight 16–31 December 2026): Demand liabilities (others) ₹12,000 cr [F2]; Time liabilities (others) ₹28,000 cr, incl. LB ₹2,500 cr [F3]; ODTL ₹2,000 cr [F5]. Excluded traps: Capital & reserves ₹4,500 cr [F8], NABARD refinance ₹800 cr [F8], Net income-tax provision ₹200 cr [F9], DICGC pending claim ₹50 cr [F9]. Inter-bank: Liabilities ₹1,500 cr, Assets ₹2,200 cr [F7]. LTB: Outstanding LB = ₹2,500 cr, Eligible Credit EC = ₹2,000 cr [F13, F14].
 * Method 1: Liabilities to others 12000 + 28000 + 2000 = ₹42,000 cr; Net inter-bank 1500 − 2200 = −700 → floored at ₹0 [F7]; LTB exemption Min(2000, 2500) = ₹2,000 cr [F14]; Adjusted NDTL: 42000 − 2000 = → ₹40,000.00 crore.
-* Method 2: Aggregate public deposits 12000 + 28000 = 40000; 40000 + 2000 − 2000 = → ₹40,000.00 crore (exact match). Wrong answer to flag: ₹38,000 cr if the LB deduction is taken again from a total that never held LB (LB sits inside I first).
+* Method 2: Demand + time liabilities (time incl. LB) 12000 + 28000 = 40000; 40000 + 2000 − 2000 = → ₹40,000.00 crore (exact match). Wrong answers to flag: ₹38,000 cr if Min(EC, LB) is deducted twice, or ₹40,500 cr if LB is added again on top of time liabilities that already hold it.
 * Common wrong answer: Subtracting ₹700 cr excess inter-bank assets (₹39,300 cr), or deducting ₹2,500 cr instead of Min(EC, LB).
 Sum 2 (Ch 2) · Required CRR, Daily Minimum CRR (90%), and Shortfall Penal Interest (N048–N055)
 * Step A · Required CRR (3.00%): Method 1 40000 × 3 % = ₹1,200.00 crore; Method 2 40000 × 0.03 = ₹1,200.00 crore [F18].

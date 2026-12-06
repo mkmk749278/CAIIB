@@ -1,10 +1,10 @@
-# C04 · "CRR, SLR, NDTL and monetary policy" · CLASS EDITION (script c1, with cue sheet)
-* Status: **c2** (2026-12-06): review c1 fixes applied (daily CRR 90 % from 1 Dec 2026; MPC 4 Dec 2026 rates; penal 9.25 / 11.25 %; case bonds inside time liabilities; warm-up answers C03 homework; new greeting). Re-review c2 pending; do not voice until locked.
+# C04 · "CRR, SLR, NDTL and monetary policy" · CLASS EDITION (script c3, with cue sheet)
+* Status: **c2** (2026-12-06): review c1 fixes applied (daily CRR 90 % from 1 Dec 2026; MPC 4 Dec 2026 rates; penal 9.25 / 11.25 %; case bonds inside time liabilities; warm-up answers C03 homework; new greeting). Re-review c2 ADOPT (2026-12-06); its 7 Lows applied: **c3 LOCKED**.
 * Plan: course/bfm/C/plans_C.md §C04 (v4 split: C04 = C4.1 — NDTL, exclusions, LTB exemption, CRR, SLR, daily minimum 90 % (99 % 16 Oct–30 Nov 2026 as a dated trap), new fortnight, penalties, MPC, M3, money multiplier, 5-part case; C4.3 payment & settlement systems moved to C04b; all 6 v3 depth additions covered). Course order v4: C03 → C04 → C04b.
 * Syllabus: C4.1 (Reserve assets: CRR and SLR).
 * Facts: C04_fact_sheet, rows cited as [F1]–[F38]. Sums: C04_numericals (verified two independent ways in Python Decimal). Practice: C04_practice. Map nodes: C04_map_nodes.
 * Rule version (opening card): "RBI Act 1934 ss. 42, 45ZA–45ZL, 49 · BR Act 1949 ss. 24, 46 · Banking Laws (Amendment) Act, 2025 (fortnight, w.e.f. 15 Dec 2025) · RBI (Commercial Banks – CRR and SLR) Directions, 2025 (updated 27 Nov 2026) · RBI/2026-27/310 (daily CRR 90 % from 1 Dec 2026; 99 % 16 Oct–30 Nov 2026 under RBI/2026-27/290) · RBI/2026-27/324 (penal 9.25 % / 11.25 %, 4 Dec 2026) · MPC resolution 4 Dec 2026 · RBI (Commercial Banks – Resource Raising Norms) Directions, 2025 · as at 31 December 2026".
-* Greeting / goodbye (c2, checked unused in greetings.md): greeting "Nice to see you all again. Today we count how much of every deposit a bank must set aside before it lends."; goodbye "That is reserves and monetary policy clear in your head. Close the notebook, stretch a little, and I will see you next class."
+* Greeting / goodbye (c2, checked unused in greetings.md): greeting "Nice to see you all again. Today we count how much of every deposit a bank must set aside before it lends."; goodbye "That is reserves and monetary policy clear in your head. Let those two scoops sink in tonight, and I will see you next class."
 * Story: Morning review at the Mumbai treasury of Deccan Commercial Bank (illustrative), looking at a whiteboard of the bank's liabilities on 30 November 2026 to compute reserves for the fortnight 16–31 December 2026. All names, amounts, rates, and dates are illustrative.
 * Holds: recall and check questions 3–5 s; one-step sums 8 s; "your turn" numerical 15 s; blank mind map 5 s.
 * Say it right: "C-R-R", "S-L-R", "N-D-T-L", "O-D-T-L", "L-T-B", "S-D-F", "M-S-F", "W-A-C-R", "C-I-M-S", "M-P-C", "C-P-I", "M-zero", "M-one", "M-three"; "section forty-two, sub-section one" on first use, then "forty-two-one"; "six point two five per cent" for 6.25%; "nine point two five per cent" for 9.25%; "eleven point two five per cent" for 11.25%; "forty thousand crore" for ₹40,000 crore.
@@ -168,7 +168,7 @@ N047 · Now a dated trap. From 16 October 2026 the daily minimum rose to ninety-
 N047a · So every day you hold at least ninety percent, and the fortnight's average must still reach a full hundred.
 > 1 N: "Daily ≥ 90 % · Fortnight average ≥ 100 % (MD ¶10)" [F20]
 
-N047b · In the exam, answer by today's rule. If the options show only ninety-nine, the item was set in October, so choose it.
+N047b · In the exam, answer by today's rule. If the options show only ninety-nine, the item was set while that rule ran, so choose it.
 > 1 C: exam-rule card "Today's figure first · old figure only if it is the only fit"
 
 N048 · Let us work a shortfall sum on ₹40,000 crore NDTL. Press 40,000 times 3%.
@@ -263,8 +263,8 @@ N076 · Under section 45ZB, the 6-member Monetary Policy Committee — three RBI
 N077 · Minutes publish on day 14 under section 45ZL.
 > 1 N: "s.45ZL: minutes on day 14" [F34]
 
-N077a · On 4 December 2026, the MPC raised the repo rate by fifty basis points, to 6.00%. All six voted to hike.
-> 1 N: "4 Dec 2026: Repo 6.00% | SDF 5.75% | MSF & Bank Rate 6.25%" [F34, F35]
+N077a · On 4 December 2026, the MPC raised the repo rate by fifty basis points, to 6.00%. Five voted for fifty; one, for twenty-five.
+> 1 N: "4 Dec 2026: Repo 6.00% | SDF 5.75% | MSF & Bank Rate 6.25% · vote 5–1 (one for +25 bps) · stance 5–1" [F34, F35]
 
 N078 · That moved S-D-F to 5.75%, M-S-F and Bank Rate to 6.25%, and the stance stayed calibrated tightening.
 > 1 C: corridor card "5.75% SDF ← 6.00% Repo (WACR target) → 6.25% MSF/BR · calibrated tightening (retained)" [F35]
@@ -354,5 +354,5 @@ N104 · Homework: on ₹50,000 crore NDTL, compute CRR, the 90% daily floor, and
 N105 · Carry one question into next class: at 4:55 p.m., your treasury pays ₹300 crore for a bond. Which pipe settles it, and when?
 > 1 S: preview card "4:55 p.m. · ₹300 cr G-sec trade · Which pipe? When final?"
 
-N106 · That is reserves and monetary policy clear in your head. Close the notebook, stretch a little, and I will see you next class.
+N106 · That is reserves and monetary policy clear in your head. Let those two scoops sink in tonight, and I will see you next class.
 > 1 S: notebook closes gently
