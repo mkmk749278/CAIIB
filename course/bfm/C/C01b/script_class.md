@@ -1,15 +1,15 @@
 # C01b · "Organising the treasury and the dealing room" · CLASS EDITION (script c1, with cue sheet)
-* Status: **c2**, 2026-12-06: independent review `review_c1.md` ADOPT WITH FIXES (2 H, 6 M, 9 L); all fixed (see its acknowledgement). Re-review c2 pending before lock. Earlier: **c1 GEMINI DRAFT, spot-checked, full review pending** (owner, 2026-11-24: "save as drafts, check later"). Not locked: do not voice until reviewed.
+* Status: **c3 locked**, 2026-12-06: re-review `review_c2.md` ADOPT WITH FIXES (0 H, 3 M, 6 L): Mediums and L1, L2, L4, L5, L6 applied; L3 (cue F-numbers off by one against the sheet) recorded, the new exclusion row added. **c2**, 2026-12-06: independent review `review_c1.md` ADOPT WITH FIXES (2 H, 6 M, 9 L); all fixed (see its acknowledgement). Re-review c2 pending before lock. Earlier: **c1 GEMINI DRAFT, spot-checked, full review pending** (owner, 2026-11-24: "save as drafts, check later"). Not locked: do not voice until reviewed.
 * Plan: course/bfm/C/plans_C.md §C01b (v4 split: C01 = C1.1–C1.3, C2.1, C2.4; C01b = C1.4, A1.4, C5.1 dealer level; all 9 v3 depth additions covered: 3 from depth/C + 6 from depth/A). Course order v4: C01 → C01b → C02.
 * Syllabus: C1.4 (Organisation of treasury), A1.4 (Foreign exchange dealing room operations), C5.1 (Supervision and control of treasury — dealer level).
 * Facts: C01b_fact_sheet, rows cited as [F1]–[F39]. Sums: C01b_numericals (verified two independent ways in Python Decimal). Practice: C01b_practice.
-* Rule version (opening card): "RBI MD – Risk Management and Inter-Bank Dealings (updated 1 Oct 2026) · RBI A.P. (DIR) Circular No. 24 (27 Mar 2026, NOP-INR USD 100m w.e.f. 10 Apr 2026) · RBI Commercial Banks Investment Portfolio Directions 2025 (updated 1 Oct 2026) · RBI Governance Directions 2025 (updated 1 Oct 2026) · RBI Financial Statements Directions 2025 (updated 1 Jul 2026) · RBI Internal Control Guidelines for FX Business (2011) · RBI ETP Directions 2025 (16 Jun 2025) & Alert List (Nov 2025) · FEDAI / FBIL NOOP Spot Rate Notice (6 Apr 2026) · BIS RMA20 (Jan 2026) · Capital Adequacy 10th Amendment 2026 (issued 24 Jun 2026, coming 1 Apr 2027) · as at 31 December 2026".
+* Rule version (opening card): "RBI MD – Risk Management and Inter-Bank Dealings (updated 3 Dec 2026) · RBI A.P. (DIR) Circular No. 13 (8 Jun 2026, swap-facility exclusion) · RBI A.P. (DIR) Circular No. 24 (27 Mar 2026, NOP-INR USD 100m w.e.f. 10 Apr 2026) · RBI Commercial Banks Investment Portfolio Directions 2025 (updated 1 Oct 2026) · RBI Governance Directions 2025 (updated 1 Oct 2026) · RBI Financial Statements Directions 2025 (updated 1 Jul 2026) · RBI Internal Control Guidelines for FX Business (2011) · RBI ETP Directions 2025 (16 Jun 2025) & Alert List (Nov 2025) · BIS RMA20 (Jan 2026) · Capital Adequacy 10th Amendment 2026 (issued 24 Jun 2026, coming 1 Apr 2027) · as at 31 December 2026".
 * Greeting / goodbye (new, verified unused in greetings.md): greeting "Good to have you back at the trading desk. Last class we saw why treasury earns; today we see how it is controlled."; goodbye "That is the dealing room mapped and guarded. Put the calculator aside, get some rest, and I will meet you next class."
 * Story: Kaveri Commercial Bank (illustrative) in Mumbai. Forex dealer Arjun executes a large US dollar deal at 3:00 p.m., and his own dealing-room manager supervises deal confirmations. All names, amounts, and rates are illustrative.
 * Holds: recall/check questions 3–5 s; one-step sums 8 s; "your turn" numerical 15 s; blank mind map 5 s.
 * Say it right: "A-S seventeen" for AS 17; "G-L" for General Ledger; "P-and-L" for Profit and Loss; "A-D Category One"; "M-T-M" for mark-to-market; "M-I-S"; "C-R-O" for Chief Risk Officer; "R-M-C-B"; "N-O-O-P-L"; "N-O-P-I-N-R"; "A-G-L"; "F-B-I-L"; "F-E-D-A-I"; "F-I-M-M-D-A"; "C-C-I-L"; "C-I-M-S"; "F-T-D"; "G-P-B"; "E-D-P"; "P-V-P"; "I-S-D-A"; "I-F-E-M-A"; "I-C-O-M"; "E-T-P"; "L-R-S"; "Her-stat" for Herstatt.
 * Not in this video: Integrated treasury concept, profit-centre drivers, globalisation, and covered interest arbitrage (last class); money-market instruments and RBI liquidity tools (next classes); full VaR, duration, BPV, and portfolio stop-loss governance (later in this module); FEMA adjudication and AD categories (earlier in international banking).
-* Length: 1,955 spoken words + ~2.6 min of holds ≈ 15.0 min at 150 wpm (exact count verified by linter; 0 lines > 25 words; 0 spoken lesson codes).
+* Length (c2): 2,007 spoken words + 1.7 min holds ≈ 15.1 min (cut N072 first if a take runs over 15:00).
 * Cue sheet: S scene · N note · G glow · M map · C card · B board mark · H hold. Stable picture: the treasury desk seen from above with three concentric rings (Front: deal · Mid: watch risk · Back: settle and account) plus the dealing-room clock for daylight and overnight limits.
 
 
@@ -215,23 +215,23 @@ N061 · Take the higher side: three hundred crore. Twenty-five percent of two th
 N062 · Write this down: the Board, not R-B-I case by case, sets dealer limits, and reports N-O-O-P-L and A-G-L to R-B-I through C-I-M-S.
 > 1 C: Trap card "Board sets limits within RBI caps (not RBI case by case)" [F14]
 
-N063 · Dealers work under deal-size, currency-wise, counterparty, stop-loss, daylight, and overnight limits. Pause: which is larger, daylight or overnight?
-> 1 S: dealing-room clock "Daylight (intraday) vs Overnight" · H: 3 s
+N063 · Dealers work under deal-size, currency-wise, counterparty, stop-loss, daylight, and overnight limits.
+> 1 N: "limits: deal size · currency-wise · counterparty · stop-loss · daylight · overnight" [F18]
 
 N063a · A stop-loss limit is the most loss a dealer may run before he must close the position.
 > 1 N: "stop-loss = maximum loss before the position must be closed" [F18]
 
-N064 · Daylight limit caps the biggest position at any moment in the day; overnight limit caps what is left at close of business.
-> 1 N: "peak in the day → daylight limit · close of business → overnight limit" [F18]
+N064 · Daylight limit caps the biggest position at any moment in the day; overnight limit caps what is left at close of business. Which is larger?
+> 1 N: "peak in the day → daylight limit · close of business → overnight limit" [F18] · H: 3 s
 
 N064a · Daylight is larger: during the day dealers watch and square; overnight, markets abroad move unwatched.
 > 1 N: "Daylight limit > Overnight limit ✓" [F18]
 
-N065 · Two twenty twenty-six rules. R-B-I's direction of twenty-seven March twenty twenty-six caps onshore deliverable N-O-P-I-N-R at one hundred million dollars at day end.
+N065 · Two recent rules. R-B-I's direction of twenty-seven March twenty twenty-six caps onshore deliverable N-O-P-I-N-R at one hundred million dollars at day end.
 > 1 C: 2026 rule badge "NOP-INR ≤ USD 100 m at end of each business day (direction 27 Mar 2026, RBI/2025-26/252; from 10 Apr 2026)" [F19]
 
-N065a · Since June twenty twenty-six, swaps from F-C-N-R-B deposits, E-C-Bs and overseas borrowings may be left out of this cap.
-> 1 N: "excluded from NOP-INR: swaps from FCNR(B) deposits, ECBs, overseas FC borrowing (MD Annex I A(iii), June 2026)" [F19]
+N065a · Since June twenty twenty-six, swaps done with R-B-I under its swap windows for F-C-N-R-B deposits, E-C-Bs and overseas borrowings may be left out.
+> 1 N: "excluded from NOP-INR: swaps under RBI's FCNR(B) and ECB / OFCB swap facilities (A.P. (DIR) 13, 8 Jun 2026; MD Annex I A(iii))" [F19]
 
 N067 · Issued, coming: from one April twenty twenty-seven, R-B-I changes how the open position is worked out; the charge stays nine percent of it.
 > 1 C: Issued, coming card "from 1 Apr 2027: one NOP onshore + offshore, spot rates, gold added · capital charge still 9 % of NOP" [F20]

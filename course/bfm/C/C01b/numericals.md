@@ -1,16 +1,11 @@
 # C01b · Numericals (c1, 2026-11-24)
 All bank names, currency amounts, exchange rates, and capital figures are illustrative. Every calculation uses only the IIBF basic 8-function calculator (+ − × ÷ % √, 12 digits, no scientific keys) and has been solved two independent ways (verified in Python Decimal). Exchange rates to 4 decimals where shown; rupee/currency amounts to 2 decimals.
 Rules applied (from C01b_fact_sheet): - Net Currency Position: Opening position + Purchases − Sales. Positive (+) = Overbought (Long); Negative (−) = Oversold (Short); Zero = Square [F13]. - Overall Net Open Position (Shorthand Method): Convert each currency's net position to INR; take the higher of (sum of all net longs) or (sum of all net shorts) [F17]. - Maximum Board NOOPL: 25% of Total Capital (Tier I + Tier II) [F16]. - Maximum Board AGL: 6 times Total Capital (Tier I + Tier II) [F21]. - Individual Broker Limit (Securities): 5% of total brokered transactions (purchases + sales, excluding direct deals; Primary Dealers exempt) [F24].
-Warm-up · Previous class homework recall (N002–N003)
-* Data: Borrow USD 1,000,000 at 5.00% p.a. for 6 months (repay USD 1,025,000). Spot USD/INR = 84.0000; invest ₹8,40,00,000 at 7.00% p.a. for 6 months; 6-month forward = 84.8000. Is there an arbitrage gain? (Illustrative.)
-* Method 1 (step-by-step cash flow):
-* Interest for 6 months = 7 ÷ 2 = 3.50%.
-* Key presses: 84000000 × 1.035 = → ₹8,69,40,000.
-* Convert back at forward: 86940000 ÷ 84.8 = → USD 1,025,235.85.
-* Subtract repayment: 1025235.85 − 1025000 = → +USD 235.85 (arbitrage gain).
-* Method 2 (effective yield ratio):
-* 84 × 1.035 ÷ 84.8 = → 1.02523585; multiply by 1,000,000 = USD 1,025,235.85 → gain +USD 235.85.
-* Both methods match: +USD 235.85 arbitrage profit.
+Warm-up · Previous class homework recall (N002–N003; C01 N106)
+* Data: Borrow USD 200,000 at 4.00 % p.a. for 6 months; spot USD/INR 84.0000; invest rupees at 7.00 % p.a. for 6 months; 6-month forward 85.0000. Find the rupee gain (illustrative).
+* Way 1 (cash flows): 200000 × 84 = × 1.035 = → ₹1,73,88,000 in hand; 200000 × 1.02 = × 85 = → ₹1,73,40,000 to repay; 17388000 − 17340000 = → ₹48,000 gain.
+* Way 2 (per dollar): 84 × 1.035 = 86.94; 85 × 1.02 = 86.70; 86.94 − 86.70 = 0.24; 0.24 × 200000 = → ₹48,000.
+* Both ways match: ₹48,000 (c3, replaces the old USD 1 m sum).
 Q1 (Worked in full) · Net USD Currency Position from a Day's Deals (N051–N054)
 * Data: Kaveri Commercial Bank (illustrative) opens the day Overbought (Long) USD 4.50 million (+4.50). During the day, the desk executes four deals:
 * Buys USD 3.20 million from an exporter (+3.20)
@@ -46,7 +41,7 @@ Q3 (Your Turn) · Shorthand Overall NOP & 25% NOOPL Cap Check (N058–N061)
 * Max NOOPL = 2000 ÷ 4 = → ₹500 crore.
 * Commonest wrong answer (trap): Netting longs against shorts (250 − 300 = ₹50 crore — wrong; shorthand method NEVER nets longs against shorts [F17]).
 * Both methods match: Overall NOP = ₹300 crore; Max NOOPL = ₹500 crore.
-Homework Sum · Multi-Currency Net Position & Shorthand NOP (N100)
+Homework Sum · Multi-Currency Net Position & Shorthand NOP (N101–N101a)
 * Data: USD opens +12m, buys 18m, sells 22m (spot ₹85.0000); EUR closing net −4m (spot ₹92.0000); GBP closing net −3m (spot ₹108.0000). Find the Overall NOP in ₹ crore [F13, F17].
 * Method 1 (INR crore per currency, noting 1 million × ₹1 = ₹0.10 crore, i.e., ÷ 10):
 * USD net: 12 + 18 − 22 = → +8m; 8 × 85 ÷ 10 = → +₹68.00 crore.
