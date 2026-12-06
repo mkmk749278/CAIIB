@@ -39,8 +39,8 @@ end.
 16. Before lodging an ECIB claim the bank must: (a) sell the account to an ARC (b) recall the advance (c) restructure
     the loan (d) get RBI's approval
 17. Which will **not** by itself defeat a bank's ECIB claim? (a) a compromise settlement made without ECGC's approval
-    (b) a Report of Default filed late (c) the bank taking legal action to recover (d) the claim filed after 6 months
-    of the default report's due date
+    (b) a Report of Default filed late (c) the bank taking legal action to recover (d) the claim filed more than 6 months
+    after the Report of Default
 18. Under SCR, a claim for a buyer's protracted default becomes payable: (a) immediately on the due date (b) one month
     after the due date (c) four months after the due date (d) one year after shipment
 19. Under SCR, ECGC paid 90 % of a USD 80,000 loss. USD 20,000 is later recovered (no costs). ECGC's share is:

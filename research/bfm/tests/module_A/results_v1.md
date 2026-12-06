@@ -31,6 +31,16 @@ conversion timing, FEDAI accredits only voice brokers since 2018.
   A03 should say both.
 - Key fixed (v1.1): Q127 option E was also true (rent into NRE if current income and tax-paid); replaced.
 
+## Fixes made (2026-12-06, c4)
+- Q92 gap: A21 N088f–N088j teach FEDAI Rule 4.6 with a sum (A21 c4, ~14.8 min).
+- Q87: ECGC's current WT-PC / WT-PS pages and the WT-PS cover wording say the claim is due within 6 months of the
+  Report of Default; A15b was wrong (it followed the Dec 2023 booklet) and is fixed (A15b c4).
+- Q62: Reg 18(1)(c) gives five working days only for bills from non-EDI ports: **the course was right, the key was
+  wrong**; key note added below. A13 cue cards now cite the regulation.
+- Rounding: FEDAI Rule 5.8 covers only the rupee amount (actual paise or rounded, bank policy); it names no 0.0025
+  step. A03 card says so.
+- Key errata: Q62 option C is right only for non-EDI bills; re-word it in v2.
+
 ## Limits of this test
 - Examiner and candidate are the same model family; the candidate may draw on background knowledge despite the rule
   (3 of 4 guesses were right). The basis column, not the raw score, is the real measure.

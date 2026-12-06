@@ -1,5 +1,5 @@
-# A21 · Practice (c2, 2026-12-06: Q3, Q5(b), Q7 wording per review c1)
-Eight original exam-style questions (6 MCQs + 2 keyed-in numericals) written strictly from A21_fact_sheet (rules as at 31 December 2026) and A21_numericals. All names and figures are illustrative. Options use realistic exam traps (1947 vs 1939 exchange control start, pre-2026 AD-II ban on trade, 10 vs 8 FEDAI Rules, FEDAI supervising / ICC representation, flat ₹2 lakh compounding cap myth). Answers with one-line reasons citing [F#] are at the end.
+# A21 · Practice (c4, 2026-12-06: Q9 FEDAI Rule 4.6 added; c2: Q3, Q5(b), Q7 wording per review c1)
+Nine original exam-style questions (7 MCQs + 2 keyed-in numericals) written strictly from A21_fact_sheet (rules as at 31 December 2026) and A21_numericals. All names and figures are illustrative. Options use realistic exam traps (1947 vs 1939 exchange control start, pre-2026 AD-II ban on trade, 10 vs 8 FEDAI Rules, FEDAI supervising / ICC representation, flat ₹2 lakh compounding cap myth). Answers with one-line reasons citing [F#] are at the end.
 
 
 1. Exchange control was first introduced in India on 3 September 1939 under which legal instrument?
@@ -34,6 +34,11 @@ Eight original exam-style questions (6 MCQs + 2 keyed-in numericals) written str
 (d) World Bank (IBRD / World Bank Group) — Geneva, Switzerland
 7. (Keyed-in numerical) Under RBI Master Directions on Compounding of Contraventions under FEMA (updated 23 October 2026), a company applies to compound a quantifiable contravention of ₹85,00,000 (not a reporting-delay case). What is the statutory maximum compounding ceiling in rupees (300% of sum involved)?
 8. (Keyed-in numerical) Under the Foreign Exchange (Compounding Proceedings) Rules, 2024, an applicant submits a compounding application attracting the statutory fee of ₹10,000 plus 18% GST. Calculate the total payable application fee in rupees.
+9. Under FEDAI Rule 4.6, Bank P moves funds from one Vostro account to another Vostro account at Bank Q by RTGS on 2 March. Form A3 reaches Bank Q 14 days after the transfer; Bank Q lodged its claim 10 days after the transfer. What may Bank Q claim from Bank P?
+(a) Nothing, because the claim was lodged within 15 days
+(b) ₹9,000
+(c) ₹10,000, the cap on every Form A3 claim
+(d) ₹14,000
 Answers and one-line reasons
    1. (b) — Exchange control began in India on 3 September 1939 as a temporary wartime measure under the Defence of India Rules [F1].
    2. (b) — Under FEMA, the Central Government makes Rules under s. 46 and RBI makes Regulations under s. 47 (both laid before Parliament for 30 days) [F13].
@@ -43,3 +48,4 @@ Answers and one-line reasons
    6. (d) — The World Bank (World Bank Group: IBRD, IDA, IFC, MIGA, ICSID) is headquartered in Washington, D.C., USA, not Geneva [F38].
    7. ₹2,55,00,000 — General compounding ceiling is 300% of the sum involved (8500000 × 300 % = ₹2,55,00,000; the ₹2 lakh cap is only an optional, per-regulation relief for some reporting-delay cases) [F16].
    8. ₹11,800 — Compounding application fee is ₹10,000 + 18% GST (10000 × 1.18 = ₹11,800) [F14].
+   9. (b) — Rule 4.6(iv): ₹1,000 a day for the period beyond 5 days from the transfer till A3 arrives: 14 − 5 = 9 × 1000 = ₹9,000; the ₹10,000 cap (4.6(v)) applies only to a claim lodged after 15 days, and this one was in time [F45].

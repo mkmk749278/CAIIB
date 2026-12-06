@@ -1,15 +1,15 @@
 # A21 · "Who sets the rules: RBI, FEMA, AD categories, FEDAI" · CLASS EDITION (script c1, with cue sheet)
-* Status: **c3 LOCKED (2026-12-06)**: review c1 (ADOPT WITH FIXES) → c2 author pass → re-review c2 (ADOPT WITH FIXES, 0 H, 1 M, 5 L) → c3 applies all six; the reviewer cleared c3 to lock without another round. Voice page: `voice_page_class.html` (2 parts: 8,374 · 4,100 chars) https://claude.ai/artifact/H5RFFdcYiH6FaT6ChtWZpK
+* Status: **c4 (2026-12-06): FEDAI Rule 4.6 added (Vostro-to-Vostro Form A3: 5 working days, ₹1,000 a day, ₹10,000 cap on late claims; N088f–j, one sum); N085 folded into N084 for time; voice page rebuilt, 2 parts 8,374 · 4,703 chars (artifact below is still c3: re-publish); `c4_changes.md`.** Before: **c3 LOCKED (2026-12-06)**: review c1 (ADOPT WITH FIXES) → c2 author pass → re-review c2 (ADOPT WITH FIXES, 0 H, 1 M, 5 L) → c3 applies all six; the reviewer cleared c3 to lock without another round. Voice page: `voice_page_class.html` (2 parts: 8,374 · 4,100 chars) https://claude.ai/artifact/H5RFFdcYiH6FaT6ChtWZpK
 * Plan: course/bfm/A/plans_A.md §A21 (v3 depth pass; all 6 v3 additions covered; technology moved to A22). Course order v4: A20 → A21 → A22.
 * Syllabus: A1.6 (RBI / FEDAI guidelines — with A01, A03, A06), A8.2 (RBI: role and exchange control regulations in India), A8.3 (FEMA 1999), A8.4 (Role of FEDAI and FEDAI rules).
-* Facts: A21_fact_sheet, rows cited as [F1]–[F38]. Sums: A21_numericals (verified two independent ways in Python Decimal). Practice: A21_practice.
+* Facts: A21_fact_sheet, rows cited as [F1]–[F45]. Sums: A21_numericals (verified two independent ways in Python Decimal). Practice: A21_practice.
 * Rule version (opening card): "FEMA, 1999 (Act 42 of 1999) · Income-tax Act, 2025 (s. 6, eff. 1 Apr 2026) · Foreign Exchange (Compounding Proceedings) Rules, 2024 & RBI MD Compounding (Updated 23 Oct 2026) · FEM (Authorised Persons) Regulations, 2026 (FEMA 401/2026-RB, eff. 6 May 2026) · RBI MD Money Changing Activities (Updated 29 Sep 2026) · FEDAI Rules 10th Edition (Updated 20 Aug 2026) & RBI SRO Recognition (14 Jan 2026) · BIS, ICC, SWIFT, World Bank · as at 31 December 2026".
 * Greeting / goodbye (new, verified unused in greetings.md, A19b, A19c): greeting "Good evening, everyone. Tonight we leave the counter and meet the referees who write its rules."; goodbye "Every referee now has a clear job on your map. Give the notebook a rest tonight, and I will see you next class."
 * Story: Mr. Ramesh (illustrative) is flying from Bengaluru to Singapore for a conference. Three counters offer him US dollars: an airport money-changer, his local Bengaluru bank branch, and his neighbourhood travel agent. Who allowed each counter, and which one is breaking the law? All names and amounts are illustrative.
 * Holds: questions 3–5 s; one-step sums 8 s; "your turn" numerical 15 s; blank mind map 5 s.
 * Say it right: "FEMA" as "FAY-ma"; "FERA" as "FAY-ra"; "F-E-D-A-I" or "FED-eye"; "F-B-I-L"; "R-B-I"; "E-D"; "A-D Category One / Two / Three"; "F-F-M-C"; "F-x-C"; "P-R-A-V-A-A-H"; "O-D-I"; "U-I-N"; "A-P-R"; "F-L-A"; "B-I-S"; "B-C-B-S"; "I-C-C"; "SWIFT" as a word; "Section ten, sub-section five" on first use, then "ten-five".
 * Not in this video: Overseas Direct Investment limits and forms (taught in the LRS capital lesson); detailed FEDAI forex arithmetic and cancellation sums (earlier in Module A); LRS schedules and TCS (earlier in Module A); FDI pledge, FIRMS/SMF forms, and LSF (earlier in Module A); IFSC, GIFT City, and IBUs (last class); international banking technology and blockchain (next class); dealing room organisation (Module C).
-* Length (c3): 1900 spoken words in 109 lines (0 over 25 words) + 83 s of holds ≈ 14.0 min at 150 wpm. Chapters: warm-up · opening · Ch 1 RBI & FEMA · Ch 2 Authorised Persons 2026 · Ch 3 FEDAI & international bodies · close.
+* Length (c4): 1998 spoken words in 113 lines (0 over 25 words) + 89 s of holds ≈ 14.8 min at 150 wpm. (c3: 1900 words, 83 s, 14.0 min.) Chapters: warm-up · opening · Ch 1 RBI & FEMA · Ch 2 Authorised Persons 2026 · Ch 3 FEDAI & international bodies · close.
 * Cue sheet: S scene · N note · G glow · M map · C card · B board mark · H hold. Stable picture: five referees standing around the forex counter (RBI, Central Government, Authorised Persons, FEDAI, Global Bodies) with a 1939–2000 timeline ribbon underneath.
 
 
@@ -328,12 +328,8 @@ N083 · On fourteen January twenty twenty-six, R-B-I recognised F-E-D-A-I as the
 > 1 N: "14 Jan 2026: RBI recognised FEDAI as SRO for all ADs" [F29]
 
 
-N084 · Even as an S-R-O, F-E-D-A-I does not supervise banks and does not represent India at the International Chamber of Commerce.
-> 1 C: trap card "FEDAI ≠ Supervisor (RBI does) · FEDAI ≠ India at ICC (ICC India / FICCI does)" [F32]
-
-
-N085 · R-B-I supervises banks, and I-C-C India represents India at the I-C-C.
-> 1 B: underline "RBI supervises · ICC India represents at ICC" [F32]
+N084 · Even as an S-R-O, F-E-D-A-I supervises no bank; R-B-I does. And I-C-C India represents India at the International Chamber of Commerce.
+> 1 C: trap card "FEDAI ≠ Supervisor (RBI does) · FEDAI ≠ India at ICC (ICC India / FICCI does)" [F32] · 2 B: underline "RBI supervises · ICC India represents at ICC" (c4: N085 folded into N084 for time)
 
 
 N086 · So what does F-E-D-A-I do? Five jobs: forex rules, month-end revaluation rates, voice broker accreditation, staff training, and advising R-B-I.
@@ -369,6 +365,22 @@ N088d · Rule eight: a bank that delivers interbank funds late pays two percent 
 
 N088e · Some notes say remittances up to ten thousand dollars must be converted at once. Today each bank sets that amount in its own policy.
 > 1 C: trap card "USD 10,000 auto-conversion ✗ · each bank's uniform policy ✓" [F39]
+
+
+N088f · Rule four point six: when funds move between Vostro accounts at two banks in India, the remitting bank sends Form A-three separately.
+> 1 C: card "Rule 4.6 (since 1 Apr 2013): Vostro → Vostro transfer at two banks (RTGS) · remark 'We undertake to send form A3 separately'" [F45] · M: FEDAI → Rule 4.6
+
+N088g · The form must reach the beneficiary bank within five working days. After that, the remitting bank pays one thousand rupees a day.
+> 1 N: "Form A3 due ≤ 5 working days · penalty ₹1,000/day beyond 5 days from transfer, till A3 arrives" [F45]
+
+N088h · The beneficiary bank should claim within fifteen days of the transfer. A claim lodged later is capped at ten thousand rupees.
+> 1 N: "Claim ≤ 15 days from transfer · claim after 15 days → capped at ₹10,000" [F45] · 2 B: underline "after 15 days → cap ₹10,000"
+
+N088i · Quick sum: Form A-three arrives twelve days after the transfer, and the claim came in time. What does the remitting bank pay?
+> 1 S: Calculator panel "Quick sum: A3 arrives day 12 · claim in time · penalty?" · H: 6 s
+
+N088j · Press twelve, minus five, equals seven; times one thousand, equals seven thousand rupees. Claimed after fifteen days, it could never pass ten thousand.
+> 1 N: "12 − 5 = 7 × 1000 = ₹7,000 ✓ · late claim: penalty ≤ ₹10,000" [F45] · 2 C: card "Example: A3 day 20, claim day 18 → 15 × 1,000 = 15,000 → capped ₹10,000"
 
 
 N089 · On the last working day of each month, F-E-D-A-I publishes revaluation rates, so all banks value their positions the same way.
