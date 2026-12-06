@@ -1,11 +1,11 @@
-# C05 · Practice Questions ("Bonds: the family, price and yield")
+# C05 · Practice Questions ("Bonds: the family, price and yield") (c2, 2026-12-06)
 7 original CAIIB BFM questions (4 MCQs + 3 keyed-in numericals) covering all blueprint question kinds (define, purpose, who/when/how much, compare, exception, calculate, apply to a case). Every answer and trap traces to C05_fact_sheet ([F#]). All names and numbers are illustrative.
 Q1 · MCQ (Compare / Regulatory Trap — Investment Classification)
 Under RBI's Commercial Banks – Classification, Valuation and Operation of Investment Portfolio Directions, 2025 (as at 31 December 2026), which statement is correct?
 
 
-* A. Commercial banks classify investments into three equal top-level categories: HTM, AFS, and HFT, and must maintain an Investment Fluctuation Reserve of 2% of AFS + HFT.
-* B. Commercial banks classify investments into HTM, AFS, and FVTPL, with HFT as a separate sub-category within FVTPL, and IFR has been discontinued effective 18 May 2026.
+* A. Commercial banks classify investments into three equal top-level categories: HTM, AFS, and HFT.
+* B. Commercial banks classify investments into HTM, AFS, and FVTPL, with HFT as a sub-category within FVTPL.
 * C. All SLR securities must be classified under HTM, while all corporate bonds must be classified under AFS or HFT.
 * D. Convertible debentures may be classified under HTM if the bank intends to hold them until conversion.
 
@@ -13,7 +13,7 @@ Under RBI's Commercial Banks – Classification, Valuation and Operation of Inve
 Answer: B
 
 
-Reason: Under INV25 Paras 33 & 105 (and Second Amendment Directions, 18 May 2026), categories are HTM, AFS, and FVTPL (with HFT inside FVTPL), classification depends on business objective plus SPPI (not SLR status), convertible bonds fail SPPI, and IFR was discontinued on 18 May 2026 [F12, F20, F21, F23].
+Reason: Under INV25 Para 33, categories are HTM, AFS, and FVTPL (with HFT inside FVTPL); the old three equal buckets are a trap; classification does not follow SLR status (detail, SPPI and IFR in C07) [F20, F21].
 Q2 · MCQ (Who / When / Exception — STRIPS & SLR Status)
 A commercial bank holds four securities in its treasury portfolio: (i) a fixed-coupon 10-year GoI dated security (SLR-eligible, transferable), (ii) a fixed-coupon State Government Security with 8 years residual maturity and ₹2,500 crore outstanding (SLR-eligible, transferable), (iii) a GoI Special Oil Bond, and (iv) a AAA-rated listed corporate bond. Which of these qualify for both SLR maintenance and STRIPS?
 

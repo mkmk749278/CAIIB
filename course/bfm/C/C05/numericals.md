@@ -1,5 +1,5 @@
-# C05 · Numericals ("Bonds: the family, price and yield")
-All numbers, bank names, and securities are illustrative. Every sum is designed for the IIBF basic 8-function calculator (+ − × ÷ % √, 12 digits, no scientific or power x^y keys), solved two independent ways in Python Decimal, and verified to match to 4 decimal places. Rates/discount factors shown to 4 decimals; final rupee amounts rounded to 2 decimals.
+# C05 · Numericals ("Bonds: the family, price and yield") (c2, 2026-12-06)
+All numbers, bank names, and securities are illustrative. Every sum is designed for the IIBF basic 8-function calculator (+ − × ÷ % √ Tax+ Tax−, 12 digits, no scientific or power x^y keys), solved two independent ways in Python Decimal, and verified to match to 4 decimal places. Rates/discount factors shown to 4 decimals; final rupee amounts rounded to 2 decimals.
 Sum 1 · Price of a 3-Year Annual Coupon Bond (Full Worked — Chapter 2)
 Data (illustrative)
 * Face Value (FV) = ₹1,000
@@ -112,3 +112,8 @@ Commonest Wrong Answer (Exam Trap): Using Actual/365 (15 + 31 + 25 = 71 days; 7.
 
 
 Verification: Method 1 (₹5,14,00,000.00) = Method 2 (₹5,14,00,000.00). Exact match.
+
+Homework (N114) · dirty price, 30/360 (answered in C06's warm-up)
+* Data: 7.20 % G-sec, clean ₹101.20 per ₹100, 90 days since the last coupon (30/360).
+* Method 1: 7.2 × 90 ÷ 360 = 1.80; 101.2 + 1.8 = ₹103.00.
+* Method 2: 7.2 ÷ 4 = 1.80 (90 days = a quarter of a 360-day year); 101.2 + 1.8 = ₹103.00. Exact match.
