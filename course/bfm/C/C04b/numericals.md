@@ -1,5 +1,8 @@
 # C04b · Numericals (c3, 2026-12-06)
-All names, amounts, rates, and dates are illustrative. Every calculation uses only the IIBF basic 8-function calculator (+ − × ÷ % √, 12 digits, no scientific keys) and is solved two independent ways with matching results. Rates shown to 4 decimals where applicable; rupee amounts to 2 decimals.
+All names, amounts, rates, and dates are illustrative. Every calculation uses only the IIBF basic 8-function calculator (+ − × ÷ % √ Tax+ Tax−, 12 digits, no scientific keys) and is solved two independent ways with matching results. Rates shown to 4 decimals where applicable; rupee amounts to 2 decimals.
+Warm-up · C04 homework (N002–N004a)
+* NDTL ₹50,000 cr → CRR 50000 × 3 % = ₹1,500 cr; 90 % daily floor 1500 × 90 % = ₹1,350 cr (check 1500 − 150); SLR 50000 × 18 % = ₹9,000 cr (check 50000 ÷ 100 × 18).
+
 Sum 1 · DvP-III Net Settlement on NDS-OM via CCIL (Chapter 3, Worked Example)
 Scenario (illustrative): On a single settlement day on NDS-OM, South Bank buys ₹300 crore (face value) of the 10-year G-sec at par (₹300.00 crore) in the morning, and sells ₹180 crore (face value) of the same 10-year G-sec at ₹101.00 per ₹100 face value in the afternoon. Both trades settle on DvP-III (net securities, net funds) through CCIL [F23].
 
@@ -38,7 +41,6 @@ Method 2 (Per-day rate factor first)
 * Apply to principal: 5000000 × 0.0438356164 ÷ 100 = → ₹2,191.78 (2191.7808...).
 * Check: Method 1 (₹2,191.78) = Method 2 (₹2,191.78). Exact match. Dated trap: at October's repo 5.50 % the answer was ₹2,054.79.
 
-Warm-up · C04 homework (N002–N004a): NDTL ₹50,000 cr → CRR 50000 × 3 % = ₹1,500 cr; 90 % daily floor 1500 × 90 % = ₹1,350 cr (check 1500 − 150); SLR 50000 × 18 % = ₹9,000 cr (check 50000 ÷ 100 × 18).
 
 
 Commonest wrong answer (trap): Using Bank Rate + 3% (that is CRR penal interest from last class, not RTGS delay compensation, which is Repo Rate + 2%).

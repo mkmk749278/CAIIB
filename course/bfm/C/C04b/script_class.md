@@ -1,8 +1,8 @@
 # C04b · "How money and bonds actually move" · CLASS EDITION (script c3, with cue sheet)
-* Status: **c3** (2026-12-06): review c1 fixes applied (warm-up answers C04 homework at 90 %; T+1 answered; RTGS compensation at repo 6.00 %; PRB nominees; book date trap; new goodbye). Re-review c2 pending; do not voice until locked.
+* Status: **c3** (2026-12-06): review c1 fixes applied (warm-up answers C04 homework at 90 %; T+1 answered; RTGS compensation at repo 6.00 %; PRB nominees; book date trap; new goodbye). Re-review c2 ADOPT (0 H · 0 M · 6 L), Lows fixed: **c3 LOCKED** (2026-12-06).
 * Plan: course/bfm/C/plans_C.md §C04b (v4 split from C04: C4.3 Payment and settlement systems; v3 additions (1)–(4)). Course order v4: C04 → C04b → C05.
 * Syllabus: C4.3 (Payment and settlement systems: RTGS vs NEFT, INFINET/SFMS/SWIFT, NDS/NDS-OM, CCIL, FX-CLEAR, TREPS, DvP, STP, depositories, PSS Act 2007 and Payments Regulatory Board).
-* Facts: `research/bfm/facts/C4.3_C04b.md`, rows cited as [F1]–[F33]. Sums: C04b_numericals. Practice: C04b_practice.
+* Facts: `research/bfm/facts/C4.3_C04b.md`, rows cited as [F1]–[F36]. Sums: C04b_numericals. Practice: C04b_practice.
 * Rule version (opening card): "Payment and Settlement Systems Act, 2007 · Payments Regulatory Board Regulations, 2025 (PRB w.e.f. 9 May 2025) · RBI RTGS FAQs (14 Oct 2026) & NEFT FAQs (20 Nov 2026) · RBI LEI Circular (5 Jan 2021) · Master Direction – Access Criteria for NDS-OM Directions, 2025 (updated 27 Apr 2026) · Master Direction – Repo Directions, 2025 · Depositories Act, 1996 · RBI T+1 for outright G-sec trades (24 May 2005) · MPC resolution 4 Dec 2026 (repo 6.00 %) · as at 31 December 2026".
 * Greeting / goodbye (new, verified not in course/bfm/greetings.md):
    * Greeting: "Hello, everyone. Settle in with your notebook; tonight we trace the pipes that carry India's money and bonds."
@@ -11,7 +11,7 @@
 * Holds: questions at least 3 s; one-step sums 8 s; "your turn" 15 s; map 3–5 s per node.
 * Say it right: "R-T-G-S", "N-E-F-T", "I-F-S-C", "U-T-R", "L-E-I", "IN-fi-net" (INFINET), "S-F-M-S", "N-D-S-O-M", "C-C-I-L", "C-C-P", "TREPS" (as a word), "CROMS" (as a word), "D-v-P", "S-T-P", "N-S-D-L", "C-D-S-L", "S-G-L", "P-S-S Act", "P-R-B", "B-P-S-S".
 * Not in this video: CRR, SLR, NDTL, the 90 % daily CRR floor (last class); SWIFT message formats, CHIPS, CHAPS, Nostro/Vostro (earlier in Module A); bond pricing and yield (next class).
-* Length (c3): see review_c2.md.
+* Length (c3): 103 lines, 1,897 spoken words ÷ 140 wpm = 13.6 min + 89 s holds ≈ 15.0 min; 0 lines > 25 words.
 * Cue sheet: S scene · N note · G glow · B board mark (circle/box/underline/strike) · M map node · C card · H hold.
 
 ---
@@ -57,13 +57,13 @@ N012 · Start with R-T-G-S, Real Time Gross Settlement. It settles fund transfer
 > 1 N: "RTGS = Real Time Gross Settlement (one by one, no netting)" [F1] · 2 B: underline "without any netting"
 
 N013 · Because settlement happens directly in R-B-I's own books, every R-T-G-S payment is final and irrevocable the moment it posts.
-> 1 C: card "RTGS finality: in RBI books → final &amp; irrevocable · intra-day liquidity from RBI keeps it flowing" [F2]
+> 1 C: card "RTGS finality: in RBI books → final &amp; irrevocable · intra-day liquidity from RBI keeps it flowing" [F2, F7]
 
 N014 · Remember the limits. R-T-G-S carries a minimum of two lakh rupees, and no upper ceiling set by R-B-I.
 > 1 N: "RTGS min: ₹2,00,000 · max: no RBI ceiling" [F4] · 2 B: box "₹2,00,000"
 
 N015 · It began on twenty-six March two thousand four, and runs twenty-four by seven since fourteen December two thousand twenty.
-> 1 C: card "RTGS live: 26 Mar 2004 (4 banks) · customer transfers 29 Apr 2004 · IIBF book: 'fully activated Oct 2004' · 24x7: 14 Dec 2020 · ISO 20022" [F3]
+> 1 C: card "RTGS live: 26 Mar 2004 (4 banks) · customer transfers 29 Apr 2004 · IIBF book: 'fully activated Oct 2004' · 24x7: 14 Dec 2020 · ISO 20022" [F3, F35]
 
 N016 · Now look at N-E-F-T, National Electronic Funds Transfer. Many of you think N-E-F-T settles each transfer individually.
 > 1 S: lower pipe "NEFT" glows · 2 C: trap card "'NEFT settles individually' ✗" [F9]
@@ -105,10 +105,10 @@ N028 · If a bank delays returning an R-T-G-S payment, it must pay automatic com
 > 1 C: card "RTGS delay compensation: Repo Rate + 2% (automatic, no request needed)" [F6]
 
 N029 · Let us calculate one. A client sends fifty lakh via R-T-G-S; the account is closed, and return is two days late.
-> 1 S: numerical card "₹50,00,000 · 2 days delay · Repo 6.00% (4 Dec 2026)" [F6]
+> 1 S: numerical card "₹50,00,000 · 2 days delay · Repo 6.00% (4 Dec 2026)" [F6, F36]
 
 N030 · Repo Rate today is six per cent, after the December policy. Add two per cent: eight per cent.
-> 1 N: "Rate = 6.00% + 2% = 8.00% p.a." · 2 S: keys "6 + 2 = 8" [F6]
+> 1 N: "Rate = 6.00% + 2% = 8.00% p.a." · 2 S: keys "6 + 2 = 8" [F6, F36]
 
 N031 · Your turn on the calculator: multiply fifty lakh by eight per cent, times two, divided by three hundred sixty-five.
 > 1 S: keys "5000000 × 8 % = 400000 × 2 ÷ 365 =" · H: 15 s
@@ -141,7 +141,7 @@ N039 · Over I-N-F-I-N-E-T, the Indian Financial Network. Write this down: INFIN
 > 1 S: highway lane labelled "INFINET · MPLS · CUG" [F15]
 
 N041 · It was built in nineteen ninety-nine by I-D-R-B-T in Hyderabad, and is now operated round the clock by I-F-T-A-S.
-> 1 N: "Built by: IDRBT (1999) · Operated by: IFTAS (wholly owned RBI subsidiary)" [F15] · then 1 C: card "IFTAS = wholly owned RBI subsidiary · runs INFINET & SFMS 24x7" [F15, F16]
+> 1 N: "Built by: IDRBT (1999) · Operated by: IFTAS (wholly owned RBI subsidiary)" [F15] · then 1 C: card "IFTAS = Indian Financial Technology & Allied Services · wholly owned RBI subsidiary · runs INFINET & SFMS 24x7" [F15, F16]
 
 N043 · If INFINET is the private road, what are the locked envelopes travelling on it? S-F-M-S, Structured Financial Messaging System.
 > 1 S: sealed envelope labelled "SFMS" driving along the INFINET road [F16]
@@ -221,7 +221,7 @@ N067 · Since two April two thousand four, C-C-I-L settles G-secs on D-v-P Three
 > 1 N: "DvP III extended to Gilt Account Holders: 6 Jul 2011" [F23]
 
 N067a · And when? Outright G-sec trades settle T plus one, so Meera's four fifty-five deal settles on the next working day.
-> 1 C: card "Outright G-sec: T+1 (RBI, 24 May 2005)" · G: glow "T+1" [F34]
+> 1 C: card "Outright G-sec: T+1 (RBI, eff. 24 May 2005) · FPI may be T+2" · G: glow "T+1" [F34]
 
 N068 · Test D-v-P Three on Meera's desk. She buys three hundred crore at par, and sells one eighty crore at one hundred one.
 > 1 S: worked box "Buy ₹300 cr @ ₹100 · Sell ₹180 cr @ ₹101 (same G-sec, illustrative)" [F23]
@@ -286,7 +286,7 @@ N087 · Now the biggest twenty twenty-five update. Many old books still name B-P
 > 1 C: trap card "OLD: BPSS (Committee of RBI Central Board) ✗" [F32]
 
 N088 · On nine May two thousand twenty-five, the Payments Regulatory Board, or P-R-B, replaced B-P-S-S under amended section three.
-> 1 C: card "NEW (w.e.f. 9 May 2025): Payments Regulatory Board (PRB) · Regs eff. 20 May 2025 · members notified 30 Sep 2025 · first meeting Jan 2026 ✓" [F32] · 2 B: box "9 May 2025"
+> 1 C: card "NEW (w.e.f. 9 May 2025): Payments Regulatory Board (PRB) · Regs eff. 20 May 2025 · members notified 30 Sep 2025 ✓" [F32] · 2 B: box "9 May 2025"
 
 N090 · Of its six members, three are from R-B-I: the Governor as Chairperson, and the Deputy Governor and Executive Director for payments.
 > 1 N: "RBI (3): Governor (Chair), DG (PSS), ED (PSS) · Permanent invitee: RBI Principal Legal Adviser" [F33] · then 1 S: six seats around a table: 3 blue (RBI) + 3 green (Central Govt) [F33]
@@ -312,7 +312,7 @@ N095 · Now settle Meera's desk in one mixed check. First: how does her three hu
 > 1 S: mixed check card "1. ₹300 cr G-sec on NDS-OM · 2. ₹40,000 cash walk-in · 3. ₹60 cr corporate RTGS" · H: 4 s
 
 N096 · Via S-T-P to C-C-I-L, net on D-v-P Three, on T plus one, final under section twenty-three. So the net view was right.
-> 1 N: "1. NDS-OM → STP → CCIL DvP-III ✓" · H: 3 s
+> 1 N: "1. NDS-OM → STP → CCIL · DvP-III · T+1 · s. 23 ✓" · H: 3 s
 
 N096a · Second: the walk-in customer with forty thousand rupees in cash?
 > 1 S: question card "Walk-in · ₹40,000 cash → which pipe?" · H: 3 s
