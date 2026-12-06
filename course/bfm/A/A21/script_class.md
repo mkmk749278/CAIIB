@@ -1,15 +1,15 @@
 # A21 · "Who sets the rules: RBI, FEMA, AD categories, FEDAI" · CLASS EDITION (script c1, with cue sheet)
-* Status: **c2 (2026-12-06): every review c1 finding applied (2 H, 9 M, 8 L); re-review c2 pending. Do not voice until ADOPT.**
+* Status: **c3 LOCKED (2026-12-06)**: review c1 (ADOPT WITH FIXES) → c2 author pass → re-review c2 (ADOPT WITH FIXES, 0 H, 1 M, 5 L) → c3 applies all six; the reviewer cleared c3 to lock without another round.
 * Plan: course/bfm/A/plans_A.md §A21 (v3 depth pass; all 6 v3 additions covered; technology moved to A22). Course order v4: A20 → A21 → A22.
 * Syllabus: A1.6 (RBI / FEDAI guidelines — with A01, A03, A06), A8.2 (RBI: role and exchange control regulations in India), A8.3 (FEMA 1999), A8.4 (Role of FEDAI and FEDAI rules).
 * Facts: A21_fact_sheet, rows cited as [F1]–[F38]. Sums: A21_numericals (verified two independent ways in Python Decimal). Practice: A21_practice.
 * Rule version (opening card): "FEMA, 1999 (Act 42 of 1999) · Income-tax Act, 2025 (s. 6, eff. 1 Apr 2026) · Foreign Exchange (Compounding Proceedings) Rules, 2024 & RBI MD Compounding (Updated 23 Oct 2026) · FEM (Authorised Persons) Regulations, 2026 (FEMA 401/2026-RB, eff. 6 May 2026) · RBI MD Money Changing Activities (Updated 29 Sep 2026) · FEDAI Rules 10th Edition (Updated 20 Aug 2026) & RBI SRO Recognition (14 Jan 2026) · BIS, ICC, SWIFT, World Bank · as at 31 December 2026".
-* Greeting / goodbye (new, verified unused in greetings.md, A19b, A19c): greeting "Good evening, everyone. Tonight we leave the counter and meet the referees who write its rules."; goodbye "Every referee now has a clear job on your map. Close your notebook, rest well, and I will see you next class."
+* Greeting / goodbye (new, verified unused in greetings.md, A19b, A19c): greeting "Good evening, everyone. Tonight we leave the counter and meet the referees who write its rules."; goodbye "Every referee now has a clear job on your map. Give the notebook a rest tonight, and I will see you next class."
 * Story: Mr. Ramesh (illustrative) is flying from Bengaluru to Singapore for a conference. Three counters offer him US dollars: an airport money-changer, his local Bengaluru bank branch, and his neighbourhood travel agent. Who allowed each counter, and which one is breaking the law? All names and amounts are illustrative.
 * Holds: questions 3–5 s; one-step sums 8 s; "your turn" numerical 15 s; blank mind map 5 s.
 * Say it right: "FEMA" as "FAY-ma"; "FERA" as "FAY-ra"; "F-E-D-A-I" or "FED-eye"; "F-B-I-L"; "R-B-I"; "E-D"; "A-D Category One / Two / Three"; "F-F-M-C"; "F-x-C"; "P-R-A-V-A-A-H"; "O-D-I"; "U-I-N"; "A-P-R"; "F-L-A"; "B-I-S"; "B-C-B-S"; "I-C-C"; "SWIFT" as a word; "Section ten, sub-section five" on first use, then "ten-five".
 * Not in this video: Overseas Direct Investment limits and forms (taught in the LRS capital lesson); detailed FEDAI forex arithmetic and cancellation sums (earlier in Module A); LRS schedules and TCS (earlier in Module A); FDI pledge, FIRMS/SMF forms, and LSF (earlier in Module A); IFSC, GIFT City, and IBUs (last class); international banking technology and blockchain (next class); dealing room organisation (Module C).
-* Length (c2): 1900 spoken words in 109 lines (0 over 25 words) + 83 s of holds ≈ 14.0 min at 150 wpm. Chapters: warm-up · opening · Ch 1 RBI & FEMA · Ch 2 Authorised Persons 2026 · Ch 3 FEDAI & international bodies · close.
+* Length (c3): 1900 spoken words in 109 lines (0 over 25 words) + 83 s of holds ≈ 14.0 min at 150 wpm. Chapters: warm-up · opening · Ch 1 RBI & FEMA · Ch 2 Authorised Persons 2026 · Ch 3 FEDAI & international bodies · close.
 * Cue sheet: S scene · N note · G glow · M map · C card · B board mark · H hold. Stable picture: five referees standing around the forex counter (RBI, Central Government, Authorised Persons, FEDAI, Global Bodies) with a 1939–2000 timeline ribbon underneath.
 
 
@@ -87,7 +87,7 @@ N020 · F-E-M-A is a civil law built to facilitate external trade and develop an
 N021 · Reflecting that shift, R-B-I renamed its Exchange Control Department to Foreign Exchange Department on thirty-one January two thousand four.
 > 1 N: "31 Jan 2004: ECD → Foreign Exchange Department (FED)" [F5]
 
-N021a · Today R-B-I runs exchange control through its Regulations, Master Directions and A-P DIR circulars to banks.
+N021a · Today R-B-I runs exchange control through its Regulations, Master Directions and circulars to banks.
 > 1 N: "RBI today: Regulations · Master Directions · A.P. (DIR) circulars" [F43]
 
 
@@ -122,8 +122,8 @@ N028 · Sections ten to twelve cover Authorised Persons: R-B-I licenses them, is
 N029 · Under section eleven, sub-section three, R-B-I can fine a non-compliant Authorised Person ten thousand rupees plus two thousand daily.
 > 1 N: "s. 11(3) AP penalty: up to ₹10,000 + ₹2,000/day" [F11]
 
-N029a · The same fine applies if it fails to file a return, such as the monthly E-C-B two or the daily L-R-S return.
-> 1 C: card "Who reports what to RBI: ECB-2 monthly · LRS daily · ODI APR by 31 Dec" [F11]
+N029a · The same fine applies if it fails to file a return, such as the daily L-R-S return or the E-C-B two form.
+> 1 C: card "LRS daily return (next working day) · ECB 2 within 7 days of month-end, only in a month with a drawdown or repayment · ODI APR by 31 Dec (filed by the investor)" [F11]
 
 
 N030 · Sections thirteen to fifteen cover penalties and compounding, while sections thirty-six to thirty-seven-A empower the Enforcement Directorate.
@@ -339,8 +339,8 @@ N085 · R-B-I supervises banks, and I-C-C India represents India at the I-C-C.
 N086 · So what does F-E-D-A-I do? Five jobs: forex rules, month-end revaluation rates, voice broker accreditation, staff training, and advising R-B-I.
 > 1 N: "FEDAI 5 jobs: Rules · Revaluation · Voice brokers · Training · Advise RBI" [F31]
 
-N086a · Every member must also follow F-E-D-A-I's Code of Conduct and sign a yearly commitment; banks also commit to the global F-X Code.
-> 1 N: "FEDAI Code of Conduct (yearly commitment) · FX Global Code register" [F42]
+N086a · Members follow F-E-D-A-I's Code of Conduct, and each April confirm their dealers signed it; F-E-D-A-I also lists banks under the global F-X Code.
+> 1 N: "FEDAI Code of Conduct: dealers sign · member confirms each April · public FX Global Code register" [F42]
 
 
 N087 · Its tenth edition, updated twenty August twenty twenty-six, has five general guidelines and eight rules, and lets banks set their own charges.
@@ -364,7 +364,7 @@ N088c · Every deal confirmation carries the clause "subject to F-E-D-A-I rules"
 
 
 N088d · Rule eight: a bank that delivers interbank funds late pays two percent over that currency's overnight benchmark, such as SOFR.
-> 1 N: "Rule 8: late interbank delivery → overnight ARR + 2%" · 2 C: trap card "Old benchmarks (term MIBOR, Barclays base, Citibank prime) ✗ · overnight ARRs ✓" [F41]
+> 1 N: "Rule 8: late interbank delivery → overnight ARR + 2%" · 2 C: trap card "Old benchmarks (Barclays base, Citibank prime) ✗ · overnight ARRs ✓" [F41]
 
 
 N088e · Some notes say remittances up to ten thousand dollars must be converted at once. Today each bank sets that amount in its own policy.
@@ -452,5 +452,5 @@ N109 · Next class, we look at how international banking moved from paper and te
 > 1 S: preview card "Next class: Technology in international banking"
 
 
-N110 · Every referee now has a clear job on your map. Close your notebook, rest well, and I will see you next class.
+N110 · Every referee now has a clear job on your map. Give the notebook a rest tonight, and I will see you next class.
 > 1 S: closing notebook screen
