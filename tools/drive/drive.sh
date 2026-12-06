@@ -42,6 +42,10 @@ EOF
 )
 export RCLONE_CONFIG_GD_TYPE=drive RCLONE_CONFIG_GD_SCOPE=drive RCLONE_CONFIG_GD_TOKEN="$TOKEN"
 export RCLONE_CONFIG_GD_ROOT_FOLDER_ID="$FOLDER_ID" RCLONE_CONFIG=/dev/null
+# The owner's own Google OAuth client (faster, not throttled like rclone's shared one); the token must come from it.
+if [[ -n ${GDRIVE_CLIENT_ID:-} && -n ${GDRIVE_CLIENT_SECRET:-} ]]; then
+  export RCLONE_CONFIG_GD_CLIENT_ID="$GDRIVE_CLIENT_ID" RCLONE_CONFIG_GD_CLIENT_SECRET="$GDRIVE_CLIENT_SECRET"
+fi
 
 # a file: its view link; a folder (lsjson --stat gives no ID for folders): found in its parent's listing
 link() { local id; id=$("$RCLONE" lsjson --stat --no-mimetype "gd:$1" | python3 -c 'import json,sys; print(json.load(sys.stdin).get("ID",""))')

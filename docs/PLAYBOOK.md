@@ -639,3 +639,10 @@ checks decide when a cut is ready, not a feeling.
   after two minutes. rclone also warned that its **shared Google Drive client id is being retired during 2026**:
   before it stops, the owner should create an own client id once (rclone docs, "Making your own client_id") and add it
   to the phone's `creator` remote and to `GDRIVE_RCLONE_TOKEN`'s remote; the Creator repo is affected the same way.
+- **2026-12-06: narration copied to Drive; own Google client.** The owner asked to keep the repo light. The repo is about 11 MB of
+  plain text (no media), and the voice text and voice pages built from each script (114 files, 2.4 MB) are the only
+  duplicated part, so they now also live in Drive `BFM/<video>/voice_text/` (`tools/drive/sync_narration.sh`), with
+  the git copy kept (owner: "keep copy in repo too"). Scripts, fact sheets and reviews stay in git only: every
+  review, fix, PR and the parallel Module B session work on them through git. `drive.sh` now uses the owner's own
+  OAuth client (`GDRIVE_CLIENT_ID` / `GDRIVE_CLIENT_SECRET`) when set: the token was re-authorised with it, and the
+  shared rclone client then fails with `unauthorized_client`.
