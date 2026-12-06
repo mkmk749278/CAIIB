@@ -30,12 +30,12 @@ Original questions written from C04_fact_sheet (rules as at 31 December 2026; su
 (b) Cash in hand at branches counts for both CRR and SLR
 (c) Mandatory CRR balances held with RBI also count toward the 18% SLR requirement
 (d) SDF balances count for CRR, while excess CRR balances count for SLR
-7. Under RBI's Monetary Policy Framework (as at 24 November 2026), what happens if average headline CPI inflation stays above 6% for three consecutive quarters?
+7. Under RBI's Monetary Policy Framework (as at 31 December 2026), what happens if average headline CPI inflation stays above 6% for three consecutive quarters?
 (a) The Monetary Policy Committee is dissolved automatically
 (b) It constitutes a failure to achieve the inflation target, and RBI must submit a report to the Central Government stating reasons, remedial actions, and timeline
 (c) CRR is automatically raised by 100 basis points
 (d) The inflation target automatically resets to 6%
-8. (Keyed-in numerical) A Scheduled Commercial Bank has a daily CRR shortfall of ₹20 crore below the 99% daily minimum on Day 1 of a reporting fortnight, and the exact same ₹20 crore shortfall continues on Day 2. With the Bank Rate at 5.75%, compute the total penal interest payable to RBI for the two days combined (use 365 days; round to 2 decimals).
+8. (Keyed-in numerical) A Scheduled Commercial Bank has a daily CRR shortfall of ₹20 crore below the 90% daily minimum on Day 1 of a reporting fortnight, and the exact same ₹20 crore shortfall continues on Day 2. With the Bank Rate at 6.25 %, compute the total penal interest payable to RBI for the two days combined (use 365 days; round to 2 decimals).
 Answers (one-line reasons)
    1. (b) — Banking Laws (Amendment) Act, 2025 redefined fortnight to 1st–15th and 16th–month end w.e.f. 15 Dec 2025, replacing alternate Fridays [F19].
    2. (c) — Corporate-bond repo borrowings are reckoned as liabilities for CRR/SLR (unlike G-sec market repo), whereas NABARD/SIDBI refinance, net tax provision, and pending DICGC claims are excluded under Para 19 [F8, F9, F11].
@@ -44,4 +44,7 @@ Answers (one-line reasons)
    5. (d) — SLR securities are GoI dated securities, T-Bills/CMBs, State Government Securities, and RBI-notified instruments; development-bank bonds are not automatically SLR assets [F24, F25, F26].
    6. (a) — SCBs hold CRR solely as RBI cash balances (neither branch cash nor SDF counts for CRR), whereas branch cash, SDF, and excess CRR (not mandatory CRR) count for SLR [F18, F23, F24].
    7. (b) — Under RBI Act s. 45ZA (CPI 4% ± 2% retained through 31 Mar 2031), 3 consecutive quarters outside 2%–6% is a target failure requiring an RBI report to the Central Government [F33].
-   8. ₹1,06,849.32 — Day 1 at Bank Rate + 3% = 8.75% (20,00,00,000 × 8.75% ÷ 365 = ₹47,945.21) + Day 2 at Bank Rate + 5% = 10.75% (20,00,00,000 × 10.75% ÷ 365 = ₹58,904.11) [F20, F30, F35; C04_numericals].
+   8. ₹1,12,328.77 — Day 1 at Bank Rate + 3% = 9.25% (20,00,00,000 × 9.25% ÷ 365 = ₹50,684.93) + Day 2 at Bank Rate + 5% = 11.25% (20,00,00,000 × 11.25% ÷ 365 = ₹61,643.84); Bank Rate 6.25 % after the MPC of 4 Dec 2026 [F30, F35].
+
+9. (c2) What is the daily minimum CRR a bank must maintain as at 31 December 2026? (a) 99 % (b) **90 %** (c) 100 % (d) 95 %
+   9. b — RBI/2026-27/310 (27 Nov 2026): 90 % from the fortnight of 1 Dec 2026; 99 % applied only 16 Oct – 30 Nov 2026 [F20].
