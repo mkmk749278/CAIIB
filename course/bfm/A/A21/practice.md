@@ -1,4 +1,4 @@
-# A21 · Practice (c1, 2026-11-24)
+# A21 · Practice (c2, 2026-12-06: Q3, Q5(b), Q7 wording per review c1)
 Eight original exam-style questions (6 MCQs + 2 keyed-in numericals) written strictly from A21_fact_sheet (rules as at 31 December 2026) and A21_numericals. All names and figures are illustrative. Options use realistic exam traps (1947 vs 1939 exchange control start, pre-2026 AD-II ban on trade, 10 vs 8 FEDAI Rules, FEDAI supervising / ICC representation, flat ₹2 lakh compounding cap myth). Answers with one-line reasons citing [F#] are at the end.
 
 
@@ -24,7 +24,7 @@ Eight original exam-style questions (6 MCQs + 2 keyed-in numericals) written str
 (d) Only FFMCs may appoint Forex Correspondents under a principal-agent model
 5. Which of the following statements about FEDAI as at 31 December 2026 is INCORRECT?
 (a) FEDAI was formally recognised by RBI as a Self-Regulatory Organisation (SRO) on 14 January 2026
-(b) FEDAI publishes Month-End Revaluation Rates for 26 currencies on the last working day of each month for uniform AS 11 valuation
+(b) FEDAI publishes Month-End Revaluation Rates on the last working day of each month so that all banks value their positions uniformly
 (c) FEDAI Rules (10th Edition, updated 20 August 2026) contain 8 Rules and leave member banks free to determine their own charges
 (d) FEDAI exercises statutory supervisory inspection powers over banks and formally represents India at the International Chamber of Commerce (ICC)
 6. Which international body is incorrectly matched with its headquarters?
@@ -32,14 +32,14 @@ Eight original exam-style questions (6 MCQs + 2 keyed-in numericals) written str
 (b) International Chamber of Commerce (ICC) — Paris, France
 (c) SWIFT — La Hulpe, Belgium
 (d) World Bank (IBRD / World Bank Group) — Geneva, Switzerland
-7. (Keyed-in numerical) Under RBI Master Directions on Compounding of Contraventions under FEMA (updated 23 October 2026), a company applies to compound a quantifiable contravention of ₹85,00,000 (not falling under the discretionary Row 5 non-reporting cap). What is the statutory maximum compounding ceiling in rupees (300% of sum involved)?
+7. (Keyed-in numerical) Under RBI Master Directions on Compounding of Contraventions under FEMA (updated 23 October 2026), a company applies to compound a quantifiable contravention of ₹85,00,000 (not a reporting-delay case). What is the statutory maximum compounding ceiling in rupees (300% of sum involved)?
 8. (Keyed-in numerical) Under the Foreign Exchange (Compounding Proceedings) Rules, 2024, an applicant submits a compounding application attracting the statutory fee of ₹10,000 plus 18% GST. Calculate the total payable application fee in rupees.
 Answers and one-line reasons
    1. (b) — Exchange control began in India on 3 September 1939 as a temporary wartime measure under the Defence of India Rules [F1].
    2. (b) — Under FEMA, the Central Government makes Rules under s. 46 and RBI makes Regulations under s. 47 (both laid before Parliament for 30 days) [F13].
-   3. (c) — Under FEMA 401/2026-RB Reg. 7 (effective 6 May 2026), AD Category-II receives perpetual authorisation and may handle permissible non-trade current account transactions (other than gift and donation) plus foreign trade transactions up to ₹25 lakh per transaction [F22, F25].
+   3. (c) — Under FEMA 401/2026-RB Reg. 7 (effective 6 May 2026), AD Category-II holds an authorisation valid until revoked or surrendered and may handle permissible non-trade current account transactions (other than gift and donation) plus foreign trade transactions up to ₹25 lakh per transaction [F22, F25].
    4. (b) — Under FEMA 401/2026-RB Regs. 10–16 and MD Money Changing (updated 29 Sep 2026), no fresh franchisees are allowed from 6 May 2026, existing ones must wind down by 6 May 2028, and AD Cat-I/II (not FFMCs) may appoint FxCs to both purchase and sell travel forex [F26, F27].
    5. (d) — FEDAI does not supervise banks (RBI supervises and inspects ADs under FEMA ss. 10–12) and does not represent India at the ICC (ICC India / FICCI does) [F11, F32].
    6. (d) — The World Bank (World Bank Group: IBRD, IDA, IFC, MIGA, ICSID) is headquartered in Washington, D.C., USA, not Geneva [F38].
-   7. ₹2,55,00,000 — General compounding ceiling is 300% of the sum involved (8500000 × 300 % = ₹2,55,00,000; the ₹2 lakh cap is discretionary for Row 5 non-reporting cases only) [F16].
+   7. ₹2,55,00,000 — General compounding ceiling is 300% of the sum involved (8500000 × 300 % = ₹2,55,00,000; the ₹2 lakh cap is only an optional, per-regulation relief for some reporting-delay cases) [F16].
    8. ₹11,800 — Compounding application fee is ₹10,000 + 18% GST (10000 × 1.18 = ₹11,800) [F14].

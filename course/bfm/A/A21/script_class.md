@@ -1,15 +1,15 @@
 # A21 · "Who sets the rules: RBI, FEMA, AD categories, FEDAI" · CLASS EDITION (script c1, with cue sheet)
-* Status: **c1 GEMINI DRAFT, NOT locked: length fine (about 1,940 spoken words), but its sources have no URLs; full review pending.** Do not voice.
+* Status: **c2 (2026-12-06): every review c1 finding applied (2 H, 9 M, 8 L); re-review c2 pending. Do not voice until ADOPT.**
 * Plan: course/bfm/A/plans_A.md §A21 (v3 depth pass; all 6 v3 additions covered; technology moved to A22). Course order v4: A20 → A21 → A22.
 * Syllabus: A1.6 (RBI / FEDAI guidelines — with A01, A03, A06), A8.2 (RBI: role and exchange control regulations in India), A8.3 (FEMA 1999), A8.4 (Role of FEDAI and FEDAI rules).
 * Facts: A21_fact_sheet, rows cited as [F1]–[F38]. Sums: A21_numericals (verified two independent ways in Python Decimal). Practice: A21_practice.
-* Rule version (opening card): "FEMA, 1999 (Act 42 of 1999) · Income-tax Act, 2025 (s. 6, eff. 1 Apr 2026) · Foreign Exchange (Compounding Proceedings) Rules, 2024 & RBI MD Compounding (Updated 23 Oct 2026) · FEM (Overseas Investment) Rules & Regulations, 2022 & RBI MD OI (Updated 1 Apr 2026) · FEM (Authorised Persons) Regulations, 2026 (FEMA 401/2026-RB, eff. 6 May 2026) · RBI MD Money Changing Activities (Updated 29 Sep 2026) · FEDAI Rules 10th Edition (Updated 20 Aug 2026) & RBI SRO Recognition (14 Jan 2026) · BIS, ICC, SWIFT, World Bank · as at 31 December 2026".
-* Greeting / goodbye (new, verified unused in greetings.md, A19b, A19c): greeting "Welcome back, everyone. Today we step back from the counter and meet the referees who write the rules."; goodbye "Every referee now has a clear job on your map. Close your notebook, rest well, and I will see you next class."
+* Rule version (opening card): "FEMA, 1999 (Act 42 of 1999) · Income-tax Act, 2025 (s. 6, eff. 1 Apr 2026) · Foreign Exchange (Compounding Proceedings) Rules, 2024 & RBI MD Compounding (Updated 23 Oct 2026) · FEM (Authorised Persons) Regulations, 2026 (FEMA 401/2026-RB, eff. 6 May 2026) · RBI MD Money Changing Activities (Updated 29 Sep 2026) · FEDAI Rules 10th Edition (Updated 20 Aug 2026) & RBI SRO Recognition (14 Jan 2026) · BIS, ICC, SWIFT, World Bank · as at 31 December 2026".
+* Greeting / goodbye (new, verified unused in greetings.md, A19b, A19c): greeting "Good evening, everyone. Tonight we leave the counter and meet the referees who write its rules."; goodbye "Every referee now has a clear job on your map. Close your notebook, rest well, and I will see you next class."
 * Story: Mr. Ramesh (illustrative) is flying from Bengaluru to Singapore for a conference. Three counters offer him US dollars: an airport money-changer, his local Bengaluru bank branch, and his neighbourhood travel agent. Who allowed each counter, and which one is breaking the law? All names and amounts are illustrative.
 * Holds: questions 3–5 s; one-step sums 8 s; "your turn" numerical 15 s; blank mind map 5 s.
 * Say it right: "FEMA" as "FAY-ma"; "FERA" as "FAY-ra"; "F-E-D-A-I" or "FED-eye"; "F-B-I-L"; "R-B-I"; "E-D"; "A-D Category One / Two / Three"; "F-F-M-C"; "F-x-C"; "P-R-A-V-A-A-H"; "O-D-I"; "U-I-N"; "A-P-R"; "F-L-A"; "B-I-S"; "B-C-B-S"; "I-C-C"; "SWIFT" as a word; "Section ten, sub-section five" on first use, then "ten-five".
-* Not in this video: Detailed FEDAI forex arithmetic and cancellation sums (earlier in Module A); LRS schedules and TCS (earlier in Module A); FDI pledge, FIRMS/SMF forms, and LSF (earlier in Module A); IFSC, GIFT City, and IBUs (last class); international banking technology and blockchain (next class); dealing room organisation (Module C).
-* Length: 1,956 spoken words (exact count verified by linter; 0 lines > 25 words; 0 spoken lesson codes) + ~2.6 min of holds ≈ 15.6 min at 150 wpm (if trimming, cut N025 or N047 first). Chapters: warm-up (~1.3 min) · opening (~0.5 min) · Ch 1 RBI, FEMA & ODI (~4.4 min) · Ch 2 Authorised Persons 2026 (~4.1 min) · Ch 3 FEDAI & International Bodies (~3.2 min) · close (~1.3 min).
+* Not in this video: Overseas Direct Investment limits and forms (taught in the LRS capital lesson); detailed FEDAI forex arithmetic and cancellation sums (earlier in Module A); LRS schedules and TCS (earlier in Module A); FDI pledge, FIRMS/SMF forms, and LSF (earlier in Module A); IFSC, GIFT City, and IBUs (last class); international banking technology and blockchain (next class); dealing room organisation (Module C).
+* Length (c2): 1900 spoken words in 109 lines (0 over 25 words) + 83 s of holds ≈ 14.0 min at 150 wpm. Chapters: warm-up · opening · Ch 1 RBI & FEMA · Ch 2 Authorised Persons 2026 · Ch 3 FEDAI & international bodies · close.
 * Cue sheet: S scene · N note · G glow · M map · C card · B board mark · H hold. Stable picture: five referees standing around the forex counter (RBI, Central Government, Authorised Persons, FEDAI, Global Bodies) with a 1939–2000 timeline ribbon underneath.
 
 
@@ -17,7 +17,7 @@
 
 ## Warm-up
 
-N001 · [warmly] Welcome back, everyone. Today we step back from the counter and meet the referees who write the rules.
+N001 · [warmly] Good evening, everyone. Tonight we leave the counter and meet the referees who write its rules.
 > 0 C: rule-version card (as at 31 Dec 2026) · 1 S: notebook page; title "Who Sets the Rules"
 
 
@@ -37,11 +37,7 @@ N005 · Sixty days from receiving the money, with fifteen more days to refund if
 > 1 N: "FDI allotment: 60 days (+ 15 days refund) ✓"
 
 
-N006 · Easy win on the board. Questions on A-D categories, B-I-S headquarters, and the World Bank keep appearing in exams.
-> 1 C: Evidence badge "AD categories Dec 2024 · BIS HQ Jul 2024 · World Bank Jun 2026"
-
-
-N007 · By the end of this class, you will place every forex referee, rulebook, and licence category without guessing.
+N007 · By the end, you will place every forex referee without guessing.
 > 1 S: five referees standing around the forex counter: "RBI · Govt · APs · FEDAI · Global Bodies"
 
 ## Opening
@@ -58,10 +54,7 @@ N010 · Pause and think: who allowed these counters to sell dollars, and which o
 > 1 C: split card "A: All three allowed | B: Only RBI-authorised counters" · H: 4 s
 
 
-N011 · Keep that question open. We will settle all three counters once we meet the referees.
-> 1 G: three counters badge
-
-## Chapter 1 · RBI, Exchange Control History, FEMA Structure, Compounding & ODI
+## Chapter 1 · RBI, Exchange Control History, FEMA Structure & Compounding
 
 N012 · First referee: the Reserve Bank of India and Parliament's law, F-E-M-A, nineteen ninety-nine.
 > 1 S: Referee 1 & 2 glow "RBI + Central Government (FEMA 1999)" · M: Referees → RBI & FEMA
@@ -72,19 +65,11 @@ N013 · Many of you think exchange control in India began after independence in 
 
 
 N014 · Actually, exchange control started earlier, on three September nineteen thirty-nine, under the wartime Defence of India Rules.
-> 1 B: strike "1947?" · 2 N: "3 Sep 1939 · Defence of India Rules (wartime)" [F1]
+> 1 B: strike "1947?" · 2 N: "3 Sep 1939 · Defence of India Rules (wartime)" [F1] · 3 S: timeline ribbon starts at "1939"
 
 
-N015 · The British Government introduced it temporarily to steer scarce foreign exchange toward wartime priorities.
-> 1 S: timeline ribbon starts at "1939: Defence of India Rules" [F1]
-
-
-N016 · Statutory backing arrived with F-E-R-A nineteen forty-seven, then the strict F-E-R-A nineteen seventy-three from one January nineteen seventy-four.
-> 1 N: "1947: FERA 1947 → 1 Jan 1974: FERA 1973 (conserve forex; criminal)" [F2, F3]
-
-
-N017 · F-E-R-A seventy-three treated violations as criminal offences to conserve scarce foreign exchange.
-> 1 G: "conserve · criminal" on timeline [F3]
+N016 · Statutory backing arrived with F-E-R-A nineteen forty-seven, then the strict F-E-R-A nineteen seventy-three, a criminal law, from one January nineteen seventy-four.
+> 1 N: "1947: FERA 1947 → 1 Jan 1974: FERA 1973 (conserve forex; criminal)" [F2, F3] · 2 G: "conserve · criminal" on timeline
 
 
 N018 · Then came F-E-M-A nineteen ninety-nine, enacted twenty-nine December nineteen ninety-nine and effective from one June two thousand.
@@ -102,8 +87,15 @@ N020 · F-E-M-A is a civil law built to facilitate external trade and develop an
 N021 · Reflecting that shift, R-B-I renamed its Exchange Control Department to Foreign Exchange Department on thirty-one January two thousand four.
 > 1 N: "31 Jan 2004: ECD → Foreign Exchange Department (FED)" [F5]
 
+N021a · Today R-B-I runs exchange control through its Regulations, Master Directions and A-P DIR circulars to banks.
+> 1 N: "RBI today: Regulations · Master Directions · A.P. (DIR) circulars" [F43]
 
-N022 · Now open the F-E-M-A structure card. First, scope: all of India plus overseas branches controlled by Indian residents.
+
+N021b · It also manages India's forex reserves and steps into the market to curb wild swings in the rupee.
+> 1 N: "RBI: manages reserves · curbs excess rupee volatility" [F43]
+
+
+N022 · F-E-M-A's scope: all of India, plus overseas branches controlled by Indian residents.
 > 1 S: FEMA Structure Card (5 blocks) · 2 N: "s. 1(2)–(3): Whole of India + overseas PRI branches" [F6]
 
 
@@ -115,11 +107,7 @@ N024 · Do not mix this with the Income-tax Act twenty twenty-five, effective on
 > 1 C: trap card "FEMA (preceding FY + intention) vs Income-tax Act 2025 (current tax year, 60/120d, RNOR, POEM)" [F9]
 
 
-N025 · Income-tax checks the current tax year, uses sixty-day and one-twenty-day tests, and recognises R-N-O-R and P-O-E-M.
-> 1 G: "current tax year · RNOR · POEM" [F9]
-
-
-N026 · Next block on the structure card: sections three to eight govern dealings, holding, current and capital accounts, and exports.
+N026 · Sections three to eight cover dealing, holding, current and capital accounts, and exports.
 > 1 N: "ss. 3–8: Dealing (3) · Holding (4) · Current (5) · Capital (6) · Exports (7–8)" [F10]
 
 
@@ -134,6 +122,9 @@ N028 · Sections ten to twelve cover Authorised Persons: R-B-I licenses them, is
 N029 · Under section eleven, sub-section three, R-B-I can fine a non-compliant Authorised Person ten thousand rupees plus two thousand daily.
 > 1 N: "s. 11(3) AP penalty: up to ₹10,000 + ₹2,000/day" [F11]
 
+N029a · The same fine applies if it fails to file a return, such as the monthly E-C-B two or the daily L-R-S return.
+> 1 C: card "Who reports what to RBI: ECB-2 monthly · LRS daily · ODI APR by 31 Dec" [F11]
+
 
 N030 · Sections thirteen to fifteen cover penalties and compounding, while sections thirty-six to thirty-seven-A empower the Enforcement Directorate.
 > 1 N: "ss. 13–15: Penalties & Compounding · ss. 36–37A: ED & asset seizure" [F12, F13]
@@ -147,8 +138,8 @@ N032 · Continuing contraventions add five thousand rupees per day, and undisclo
 > 1 N: "s. 13(1A)–(1C): undisclosed foreign assets → up to 5 yrs prison" [F12]
 
 
-N033 · Non-payment of penalty within ninety days invites civil imprisonment under section fourteen, while section thirty-seven-A seizures cannot be compounded.
-> 1 N: "s. 14: 90d unpaid → civil prison · s. 37A: non-compoundable" [F12, F13]
+N033 · A penalty unpaid for ninety days invites civil imprisonment under section fourteen.
+> 1 N: "s. 14: 90d unpaid → civil prison" [F12, F13]
 
 
 N034 · Who makes F-E-M-A Rules and who makes Regulations? Pause three seconds and say both section numbers.
@@ -183,28 +174,12 @@ N041 · Watch one big trap: some notes claim every compounding penalty is capped
 > 1 C: trap card "Wrong: flat ₹2L cap on all compounding | Right: 300% cap" [F16]
 
 
-N042 · False. The general ceiling is three hundred percent of the sum involved; the two-lakh cap is discretionary for Row five only.
-> 1 B: strike "flat ₹2L cap" · 2 N: "Cap = 300% (₹2L discretionary only for Row 5 non-reporting)" [F16]
+N042 · False. The ceiling is three hundred percent of the sum involved. The two-lakh cap is only an optional relief for some late-reporting cases.
+> 1 B: strike "flat ₹2L cap" · 2 N: "Cap = 300% · ₹2 L per regulation, discretionary, reporting delays" [F16]
 
 
-N043 · Repeat contraventions within three years, unquantifiable amounts, section thirty-seven-A cases, and suspected money laundering cannot be compounded.
+N043 · Not compoundable: a repeat within three years, an unquantifiable amount, a section thirty-seven-A case, or suspected money laundering.
 > 1 N: "Non-compoundable: repeat <3 yrs · s. 37A · unquantifiable · AML" [F16]
-
-
-N044 · Quick outline of Overseas Direct Investment forms under the twenty twenty-two Rules and April twenty twenty-six Master Direction.
-> 1 S: ODI Forms card "OI Rules/Regs 2022 · MD Apr 2026" [F17]
-
-
-N045 · Indian entities have a four hundred percent net-worth limit, obtain a U-I-N first, and route through one designated bank.
-> 1 N: "ODI: 400% net worth cap · UIN before remittance · 1 designated AD" [F17]
-
-
-N046 · Four forms to know: Form F-C for commitments, Form O-P-I half-yearly, A-P-R by thirty-one December, and F-L-A by fifteen July.
-> 1 N: "Form FC (30d disinv.) · Form OPI (60d) · APR (31 Dec) · FLA (15 Jul)" [F17]
-
-
-N047 · Indian banks and N-B-F-Cs investing abroad remain subject to R-B-I's specific regulatory conditions and approvals.
-> 1 N: "Banks/NBFCs ODI: RBI conditions & home/host approvals" [F18]
 
 
 N048 · Pause check for Chapter One: three quick questions. One: what exact year did exchange control begin in India?
@@ -212,13 +187,11 @@ N048 · Pause check for Chapter One: three quick questions. One: what exact year
 
 
 N049 · Two: who makes F-E-M-A Regulations, and under which section? Three: who compounds a section three-a contravention?
-> 1 C: "Q1 Year? | Q2 Regulations section? | Q3 s. 3(a) compounding?" · H
-: 5 s
-	N050 · Answers: nineteen thirty-nine under Defence of India Rules; R-B-I under section forty-seven; Enforcement Directorate for section three-a.
-	
+> 1 C: "Q1 Year? | Q2 Regulations section? | Q3 s. 3(a) compounding?" · H: 5 s
 
+
+N050 · Answers: nineteen thirty-nine under Defence of India Rules; R-B-I under section forty-seven; Enforcement Directorate for section three-a.
 > 1 N: "1: 1939 ✓ · 2: RBI, s. 47 ✓ · 3: ED ✓" [F1, F13, F15]
-
 
 
 N051 · One thing to remember: F-E-M-A is civil law splitting Rules to Government and Regulations to R-B-I.
@@ -234,15 +207,15 @@ N053 · Section ten, sub-section one. Now let us look at R-B-I's new Authorised 
 > 1 N: "FEMA s. 10(1) → FEM (Authorised Persons) Regs, 2026 (eff. 6 May 2026)" [F11, F19]
 
 
-N054 · Many officers still study old textbooks saying A-D Category-Two cannot handle trade and licences renew every few years.
-> 1 C: trap card "Pre-May 2026: AD-II no trade · 1–5 yr renewal" [F22, F25]
+N054 · Older books put regional rural and co-operative banks under A-D Two, with no trade and short licences. That is history now.
+> 1 C: trap card "2006 AD-II list ✗ · 2026 eligibility ✓ · no trade ✗ · 1–5 yr renewal ✗" [F22, F25, F44]
 
 
-N055 · Both changed on six May twenty twenty-six. Fresh authorisations via P-R-A-V-A-A-H now come in three categories, and licences are perpetual.
-> 1 B: strike "1–5 yr renewal" · 2 N: "Perpetual licence · 3 fresh categories via PRAVAAH" [F19, F25] · M: Referees → AD categories
+N055 · From six May twenty twenty-six, fresh authorisations via P-R-A-V-A-A-H come in three categories, and stay valid until revoked or surrendered.
+> 1 B: strike "1–5 yr renewal" · 2 N: "Valid until revoked or surrendered · 3 fresh categories via PRAVAAH" [F19, F25] · M: Referees → AD categories
 
 
-N056 · Fresh Full-Fledged Money Changer licences are discontinued, though existing F-F-M-Cs stay a fourth category eligible for renewal.
+N056 · No fresh money-changer licences, but existing F-F-M-Cs stay as a fourth category and can renew.
 > 1 N: "No fresh FFMC licences · existing FFMCs renewable" [F19, F24]
 
 
@@ -254,7 +227,7 @@ N058 · A-D Category-Two covers banks, N-B-F-Cs, or two-year F-F-M-Cs and Forex 
 > 1 N: "AD Cat-II: min net worth ₹10 Cr · ₹50 Cr turnover (2 yrs)" [F21]
 
 
-N059 · Minimum positive net worth for A-D Category-Two is ten crore rupees, and non-bank entities must maintain fifty crore turnover.
+N059 · A-D Two also needs a positive net worth of ten crore rupees.
 > 1 G: "₹10 Cr net worth · ₹50 Cr turnover" [F21]
 
 
@@ -270,7 +243,7 @@ N062 · A-D Category-Three needs two crore net worth and handles forex incidenta
 > 1 N: "AD Cat-III: min net worth ₹2 Cr · incidental/innovative forex" [F23]
 
 
-N063 · Existing F-F-M-Cs renew with twenty-five lakh net worth for single branch, fifty lakh for multi-branch, and ten crore turnover.
+N063 · Existing F-F-M-Cs renew with twenty-five lakh net worth, or fifty lakh with many branches, and must reach ten crore turnover.
 > 1 N: "Existing FFMC: ₹25L single / ₹50L multi · ₹10 Cr turnover · travel FX & MTSS" [F24]
 
 
@@ -282,7 +255,7 @@ N065 · Existing franchisees must wind down within two years, by six May twenty 
 > 1 N: "No fresh franchisees · wind down ≤ 2 yrs (6 May 2028)" [F26]
 
 
-N066 · Only A-D Category-One or Two can appoint Forex Correspondents under a principal-agent model, and they can both buy and sell travel forex.
+N066 · Only A-D One or Two can appoint Forex Correspondents, as their agents, and they can both buy and sell travel forex.
 > 1 N: "FxC: appointed by AD-I/II (not FFMC) · buy & sell travel FX + MTSS" [F27]
 
 
@@ -314,8 +287,8 @@ N073 · Key fifteen times two thousand equals thirty thousand, plus ten thousand
 > 1 N: "15 × 2000 = 30000 + 10000 = ₹40,000 ✓" [F11]
 
 
-N074 · Your turn, fifteen seconds. An F-F-M-C had forty-four crore turnover last year and fifty-eight crore this year. Can it upgrade to A-D Two?
-> 1 S: "Your Turn Q3: Yr1 ₹44 Cr, Yr2 ₹58 Cr → AD-II eligible?" · H: 15 s
+N074 · Your turn, fifteen seconds. A three-year-old F-F-M-C turned over forty-four and fifty-eight crore in the last two financial years. A-D Two?
+> 1 S: "Your Turn Q3: previous two FYs ₹44 Cr, ₹58 Cr → AD-II eligible?" · H: 15 s
 
 
 N075 · Forty-four plus fifty-eight equals one hundred two; divided by two is fifty-one crore, above fifty crore, so yes if net worth hits ten crore.
@@ -334,8 +307,8 @@ N078 · Answers: twenty-five lakh rupees; no, only A-D One or Two can; six May t
 > 1 N: "1: ₹25 lakh ✓ · 2: No, only AD-I/II ✓ · 3: 6 May 2028 ✓" [F22, F26, F27]
 
 
-N079 · One thing to remember: twenty twenty-six brought perpetual licences, trade access for A-D Two, and Forex Correspondents replacing franchisees.
-> 1 B: box "2026 AP Regs: Perpetual · AD-II ₹25L trade · FxCs replace franchisees"
+N079 · One thing to remember: twenty twenty-six brought open-ended licences, trade access for A-D Two, and Forex Correspondents replacing franchisees.
+> 1 B: box "2026 AP Regs: Open-ended · AD-II ₹25L trade · FxCs replace franchisees"
 
 ## Chapter 3 · FEDAI, Month-End Revaluation & International Bodies
 
@@ -347,43 +320,66 @@ N081 · Section twelve. Keep that in mind because many bankers confuse F-E-D-A-I
 > 1 N: "RBI inspects under FEMA s. 12 ✓" [F11] · M: Referees → FEDAI
 
 
-N082 · F-E-D-A-I was set up in nineteen fifty-eight as a non-profit Section Eight association of Authorised Dealers, now numbering one hundred members.
-> 1 N: "FEDAI: est. 1958 · Sec 8 non-profit · 100 members (AD-I, II, III)" [F29, F30]
+N082 · F-E-D-A-I began in nineteen fifty-eight as an association of banks dealing in forex; today it is a not-for-profit company.
+> 1 N: "FEDAI: 1958 association · now a not-for-profit company · members: ADs" [F29]
 
 
-N083 · On fourteen January twenty twenty-six, R-B-I formally recognised F-E-D-A-I as a Self-Regulatory Organisation for India's forex market.
-> 1 N: "14 Jan 2026: RBI recognised FEDAI as Forex SRO" [F29]
+N083 · On fourteen January twenty twenty-six, R-B-I recognised F-E-D-A-I as the self-regulatory body for all Authorised Dealers.
+> 1 N: "14 Jan 2026: RBI recognised FEDAI as SRO for all ADs" [F29]
 
 
 N084 · Even as an S-R-O, F-E-D-A-I does not supervise banks and does not represent India at the International Chamber of Commerce.
 > 1 C: trap card "FEDAI ≠ Supervisor (RBI does) · FEDAI ≠ India at ICC (ICC India / FICCI does)" [F32]
 
 
-N085 · R-B-I supervises banks under F-E-M-A, and I-C-C India at F-I-C-C-I represents India at the I-C-C.
+N085 · R-B-I supervises banks, and I-C-C India represents India at the I-C-C.
 > 1 B: underline "RBI supervises · ICC India represents at ICC" [F32]
 
 
 N086 · So what does F-E-D-A-I do? Five jobs: forex rules, month-end revaluation rates, voice broker accreditation, staff training, and advising R-B-I.
 > 1 N: "FEDAI 5 jobs: Rules · Revaluation · Voice brokers · Training · Advise RBI" [F31]
 
-
-N087 · Its tenth edition Rules, updated twenty August twenty twenty-six, contain eight rules, not ten, and let banks set their own charges.
-> 1 N: "FEDAI Rules 10th Ed (20 Aug 2026): 8 Rules (not 10!) · free charges" [F33]
-
-
-N088 · Key operational rules: normal hours nine to five, overdue forward cancellation within three working days, and two percent over savings for remittance delays.
-> 1 N: "Hours 9–5 · Overdue cancel ≤3 wd · Delay interest: SB + 2%" [F33]
+N086a · Every member must also follow F-E-D-A-I's Code of Conduct and sign a yearly commitment; banks also commit to the global F-X Code.
+> 1 N: "FEDAI Code of Conduct (yearly commitment) · FX Global Code register" [F42]
 
 
-N089 · On the last working day of each month, F-E-D-A-I publishes revaluation rates for twenty-six currencies so all banks value positions uniformly under A-S eleven.
-> 1 N: "Month-end Revaluation Rates (26 currencies) → mandatory AS 11 closing rate" [F34]
+N087 · Its tenth edition, updated twenty August twenty twenty-six, has five general guidelines and eight rules, and lets banks set their own charges.
+> 1 N: "FEDAI Rules 10th Ed (20 Aug 2026): 5 guidelines · 8 Rules · banks set charges" [F33]
 
 
-N090 · Watch the benchmark split: F-B-I-L took over daily Reference Rates in twenty eighteen and daily N-O-O-P spot rates on six April twenty twenty-six.
-> 1 C: split card "FBIL: Daily Ref (2018) + NOOP Spot (6 Apr 2026) | FEDAI: Month-end Reval" [F34]
+N088 · Key rules: hours nine to five, overdue forwards cancelled within three working days, inward remittances credited within two working days.
+> 1 N: "Hours 9–5 · Overdue cancel ≤3 wd · Inward credit ≤2 wd" [F33, F39]
 
 
-N091 · Finally, four global referees whose headquarters appear often in exams. One: B-I-S in Basel, Switzerland, opened nineteen thirty.
+N088a · Credit late, and the bank pays the savings rate plus two percent.
+> 1 G: "late credit → SB rate + 2%" [F39]
+
+
+N088b · Rule seven: dealers use only brokers accredited by F-E-D-A-I or platforms authorised by R-B-I, never dealing with a broker as principal.
+> 1 N: "Rule 7: FEDAI-accredited voice brokers · RBI-authorised platforms · no broker as principal" [F40]
+
+
+N088c · Every deal confirmation carries the clause "subject to F-E-D-A-I rules".
+> 1 G: "Subject to the Rules & Regulations of FEDAI" [F40]
+
+
+N088d · Rule eight: a bank that delivers interbank funds late pays two percent over that currency's overnight benchmark, such as SOFR.
+> 1 N: "Rule 8: late interbank delivery → overnight ARR + 2%" · 2 C: trap card "Old benchmarks (term MIBOR, Barclays base, Citibank prime) ✗ · overnight ARRs ✓" [F41]
+
+
+N088e · Some notes say remittances up to ten thousand dollars must be converted at once. Today each bank sets that amount in its own policy.
+> 1 C: trap card "USD 10,000 auto-conversion ✗ · each bank's uniform policy ✓" [F39]
+
+
+N089 · On the last working day of each month, F-E-D-A-I publishes revaluation rates, so all banks value their positions the same way.
+> 1 N: "Month-end Revaluation Rates → uniform closing rate for all banks" [F34]
+
+
+N090 · Do not mix it up: F-B-I-L, not F-E-D-A-I, has published the daily reference rate since twenty eighteen.
+> 1 C: split card "FBIL: daily reference rate (2018) | FEDAI: month-end revaluation" [F34]
+
+
+N091 · Finally, four global referees. One: B-I-S in Basel, Switzerland, opened nineteen thirty.
 > 1 S: Global Bodies card (4 pins on world map) · 2 N: "BIS: Basel (1930) · bank for central banks · hosts BCBS (1974)" [F35] · M: Referees → international bodies
 
 
@@ -391,8 +387,8 @@ N092 · B-I-S is the bank for central banks and hosts the Basel Committee on Ban
 > 1 G: "Basel · BCBS (1974)" [F35]
 
 
-N093 · Two: I-C-C in Paris, France, founded nineteen nineteen, whose Banking Commission writes U-C-P six hundred and Incoterms.
-> 1 N: "ICC: Paris (1919) · UCP 600, URR 725, Incoterms" [F36]
+N093 · Two: I-C-C in Paris, France, founded nineteen nineteen. Its Banking Commission writes U-C-P six hundred; I-C-C also publishes Incoterms.
+> 1 N: "ICC: Paris (1919) · Banking Commission: UCP 600, URR 725 · ICC also: Incoterms" [F36]
 
 
 N094 · Three: SWIFT in La Hulpe, Belgium, founded nineteen seventy-three — a secure messaging cooperative, never a bank or settlement system.
@@ -448,12 +444,8 @@ N106 · Here is the full branch: R-B-I, F-E-M-A, F-E-D-A-I, A-D categories, and 
 > 1 M: fill all 5 nodes: "Referees: RBI · FEMA · FEDAI · AD categories · international bodies"
 
 
-N107 · You can now handle exchange-control history, F-E-M-A structure and compounding, twenty twenty-six A-D rules, F-E-D-A-I, and global bodies.
-> 1 C: "You can now" checklist (A1.6, A8.2, A8.3, A8.4 · as at 31 Dec 2026)
-
-
-N108 · Homework: an Indian company has one hundred twenty crore net worth. Calculate its maximum O-D-I financial commitment at four hundred percent.
-> 1 C: Homework card "Net worth ₹120 Cr · Max ODI FC at 400% = ?" [F17]
+N108 · Homework: a quantifiable breach of twenty-five lakh rupees continues six more days. What is the maximum penalty?
+> 1 C: Homework card "Breach ₹25 L (quantifiable) · continues 6 days · max s. 13(1) penalty = ?" [F12]
 
 
 N109 · Next class, we look at how international banking moved from paper and telex to I-S-O twenty thousand twenty-two and blockchain.
