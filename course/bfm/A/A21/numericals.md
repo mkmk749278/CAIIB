@@ -1,4 +1,4 @@
-# A21 · Numericals (c2, 2026-12-06: homework replaced, typo fixed, per review c1)
+# A21 · Numericals (c4, 2026-12-06: Sum 4 FEDAI Rule 4.6 added; c2: homework replaced, typo fixed, per review c1)
 All names, amounts, and dates are illustrative. Every calculation uses only the IIBF basic 8-function calculator (+ − × ÷ % √, 12 digits, no scientific keys) and has been verified two independent ways in Python (Decimal); all pairs match exactly. Rupees to 2 decimals where applicable.
 
 
@@ -31,6 +31,15 @@ Sum 3 (Your Turn) · AD Category-II Average Annual Forex Turnover Check (N074–
    * 44 + 58 = 102 ÷ 2 = → ₹51.00 crore (≥ ₹50 crore → Eligible on turnover, subject to ₹10 crore minimum positive net worth).
 * Method 2 (Deviation from ₹50 crore target):
    * Year 1 shortfall: 44 − 50 = −6 crore; Year 2 surplus: 58 − 50 = +8 crore; Net surplus = +2 crore → Average = 50 + (2 ÷ 2) = ₹51.00 crore (≥ ₹50 crore → Eligible). Both methods match.
+Sum 4 (Quick) · FEDAI Rule 4.6 Form A3 delay penalty (N088i–N088j)
+* Rule: penalty ₹1,000 per day for the period in excess of 5 days from the date of transfer of funds, till Form A3 reaches the beneficiary bank; a claim lodged after 15 days from the transfer is capped at ₹10,000 [F45].
+* Data (a): Form A3 reaches the beneficiary bank 12 days after the Vostro-to-Vostro transfer (illustrative); the claim was lodged within 15 days. Penalty?
+   * Method 1 (key presses): 12 − 5 = → 7; × 1000 = → ₹7,000
+   * Method 2 (day by day): days 6, 7, 8, 9, 10, 11, 12 are in excess of 5 = 7 days; 7 × 1000 = ₹7,000. Both methods match.
+* Data (b, card only): A3 reaches on day 20; the claim was lodged on day 18 (after 15 days). Penalty?
+   * Method 1: 20 − 5 = → 15; × 1000 = → 15,000; claim late → capped at ₹10,000.
+   * Method 2: 15,000 − 10,000 = 5,000 > 0, so the cap binds: ₹10,000. Both methods match.
+* Traps: 12 × 1000 = ₹12,000 (counting from day 1, not beyond day 5); ₹10,000 cap applied to a claim made in time (the cap is only for claims lodged after 15 days).
 Homework Sum · FEMA s. 13(1) maximum penalty (N108)
 * Data: a quantifiable contravention of ₹25,00,000 (illustrative) continues for 6 more days. Maximum penalty? [F12]
 * Method 1 (key presses): 2500000 × 3 = → 7,500,000; 6 × 5000 = → 30,000; 7500000 + 30000 = → ₹75,30,000

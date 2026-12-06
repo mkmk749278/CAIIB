@@ -1,6 +1,6 @@
 # A03 · "Four rates in two minutes" · CLASS EDITION (script c3, with cue sheet) · DRILL (N)
 
-- **Status**: **c3 locked, 2026-11-21**: re-review `review_c2.md` ADOPT WITH FIXES (0 H, 1 M, 6 L), all applied; no further re-review needed. c2, 2026-11-21: all High and Medium findings of the three c1 reviews fixed (`review_ack_c1.md`). c1, 2026-11-21. Standard style, drill format: the time goes to sums (`course/spec/lesson_spec.md`).
+- **Status**: **c4 (2026-12-06, exam test v1)**: cue-only note on N021a's card: FEDAI Rule 5.8 leaves rounding of the rupee amount to bank policy; our sums use 4-decimal rates (F14; `c4_changes.md`); spoken lines unchanged. Earlier **c3 locked, 2026-11-21**: re-review `review_c2.md` ADOPT WITH FIXES (0 H, 1 M, 6 L), all applied; no further re-review needed. c2, 2026-11-21: all High and Medium findings of the three c1 reviews fixed (`review_ack_c1.md`). c1, 2026-11-21. Standard style, drill format: the time goes to sums (`course/spec/lesson_spec.md`).
 - **Plan**: `course/bfm/A/plans_A.md` §A03. Course order v4: A02 → **A03** → A04.
 - **Syllabus**: A1.6 (FEDAI merchant-rate rules), A1.7 (forex arithmetic).
 - **Facts**: `research/bfm/facts/A1.6-A1.7_A03.md` (and A01's sheet for the rate rules); rows cited as [F3], [A01-F13].
@@ -102,7 +102,7 @@ N021 · Which rate? T-T buying, because the money comes in by wire. Ninety-nine 
 > 1 N: "inward remittance → TT buying" [F3] · 2 S: keys 99.20 × 0.9992 = · 3 B: box "99.1206"
 
 N021a · And the exam convention for every rupee amount: multiply by the rate rounded to four decimals.
-> 1 C: card "exam convention: rupees = amount × rate rounded to 4 decimals" [F1]
+> 1 C: card "exam convention: rupees = amount × rate rounded to 4 decimals" [F1] · 2 C: small note on the card "FEDAI Rule 5.8: the rupee amount is rounded off or settled in actual paise, per the bank's own policy · rate steps (4 decimals, or e.g. 0.0025) are bank practice, not a FEDAI rule · our sums: rate to 4 decimals, rupees to paise; follow the question if it says otherwise" [F14] (c4, exam test v1)
 
 N022 · Now your step. How many rupees for five thousand euros? Pause and press.
 > 1 S: blank "₹ = ?" · H: 12 s
