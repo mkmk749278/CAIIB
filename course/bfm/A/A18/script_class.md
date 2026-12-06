@@ -210,9 +210,50 @@ N060 · Never against N-R-O. Remember: deposit loans stay in India with no early
 > 1 N: "no (NRE/FCNR only) ✓" · 2 S: Chapter 3 notes dim to grey
 
 
-## Chapter 4 · Case study: Vikram returns from London (5 questions)
+## Chapter 4 · Property and other N-R-I doors
 
-N061 · Chapter four: a five-question exam case on Vikram. Recall first: can housing loan proceeds be credited into an N-R-E account?
+N060a · Chapter four. Recall first: can an N-R-I buy a farm house?
+> 1 S: chapter title "4 · Property and other NRI doors" · H: 3 s
+
+N060b · No. He may buy any property except agricultural land, plantations and farm houses. And from anyone, resident or not.
+> 1 C: card "BUY: any property except agri land · plantation · farm house · from a resident or an NRI / OCI · pay by inward remittance or NRE / FCNR(B) / NRO" [F26]
+
+N060c · By gift, the same list, but only from a relative. By inheritance, anything, even farmland.
+> 1 N: "GIFT: same list · relative only (Companies Act s. 2(77)) · INHERIT: any property" [F26] · 2 B: circle "any"
+
+N060d · Now the sale. Vikram bought his Pune flat with N-R-E money. Can the sale proceeds go abroad?
+> 1 S: the Pune flat; a "SOLD" tag; an arrow abroad "?" · H: 3 s
+
+N060e · Yes, up to what he paid in foreign exchange: inward remittance, N-R-E or F-C-N-R-B. Loan E-M-Is paid from these count too. For homes, two at most.
+> 1 C: card "REPATRIATE sale proceeds: paid in forex (inward / NRE / FCNR(B); housing-loan EMIs from these count) · residential: max 2 properties" [F27] · 2 B: box "2"
+
+N060f · Bought from N-R-O money, or inherited? Then the N-R-O route: up to one million dollars a financial year. Some notes add a ten-year lock-in. There's none.
+> 1 C: trap card "10-year lock-in ✗ · NRO route: USD 1 m per FY, one AD ✓" [F28]
+
+N060g · Citizens of eleven listed countries, like Pakistan, Bangladesh and China, need R-B-I's approval to buy, except on a lease up to five years. O-C-Is are exempt.
+> 1 C: card "RBI approval: Pakistan · Bangladesh · Sri Lanka · Afghanistan · China · Iran · Nepal · Bhutan · Macau · Hong Kong · DPRK · except lease ≤ 5 years · OCI exempt" [F29]
+
+N060h · Beyond property and shares: government securities, treasury bills, debt mutual funds, P-S-U bonds and listed debentures. All allowed, even on repatriation basis.
+> 1 C: card "DEBT routes (repatriable too): G-secs · T-bills · debt MFs (≤ 50 % equity) · PSU bonds · listed NCDs" [F30]
+
+N060i · Capital in a firm or proprietorship? Non-repatriation only, and never in farming, plantations, print media or real estate business.
+> 1 N: "firm / proprietorship: non-repat only · not agri / plantation / print media / real estate business" [F31]
+
+N060j · And three don'ts: no new P-P-F account, no buying farmland, no trading in T-D-Rs.
+> 1 C: trap card "NRI ✗: new PPF · buy agri land · TDR trading" [F32]
+
+N060k · Pause check. One: can an O-C-I inherit a coffee plantation?
+> 1 S: card "OCI inherits a plantation?" · H: 3 s
+
+N060l · Yes; inheritance has no list. Two, the twist: Vikram sells three flats, all bought with N-R-E money. Proceeds of how many can go abroad this way?
+> 1 N: "yes ✓" · H: 5 s
+
+N060m · Two. The third goes through N-R-O, within one million dollars. Remember: buy anything but farmland; repatriate what came in as forex, two homes at most.
+> 1 N: "2 ✓ · third → NRO route" [F27, F28] · 2 S: Chapter 4 notes dim to grey
+
+## Chapter 5 · Case study: Vikram returns from London (5 questions)
+
+N061 · Chapter five: a five-question exam case on Vikram. Recall first: can housing loan proceeds be credited into an N-R-E account?
 > 1 S: chapter title "4 · Case Study: Vikram" · H: 3 s
 
 N062 · Never. Vikram's profile: Indian citizen, abroad six years, returns one November twenty twenty-six, one-fifty-one days in India, twenty lakh Indian consulting income.
@@ -263,14 +304,17 @@ N075 · Section six-thirteen. Two: are loans against your own N-R-E term deposit
 N076 · No, exempt under the twenty twenty-five Advances Directions. Three: does T-D-R trading appear on FEMA Regulation three-A's barred end-use list?
 > 1 N: "no, exempt ✓" · H: 4 s
 
-N077 · Yes, explicitly barred from February twenty twenty-six. Now fill the blank mind map: branch People abroad, two new nodes. First: Residency.
+N077 · Yes, explicitly barred from February twenty twenty-six. Now fill the blank mind map: branch People abroad, three new nodes. First: Residency.
 > 1 N: "yes, Reg. 3A ✓" · 2 M: branch "People abroad" (A17 nodes filled); 2 blank amber nodes: "residency · NRI loans" · H: 4 s
 
 N078 · FEMA: prior-year one-eighty-two days plus intention; Income-tax twenty twenty-five: current tax-year days, Deemed Resident six-seven, R-N-O-R six-thirteen. Second: N-R-I loans.
 > 1 M: node "residency" fills · H: 4 s
 
 N079 · Deposit loans: no cap, barred end-uses, no repatriation, no early break, no overseas N-R-O loan. Housing: resident L-T-V, no N-R-E credit, rent repays.
-> 1 M: node "NRI loans" fills; branch completes · 2 C: "You can now: A3.4 · A3.7 · A3.8"
+> 1 M: node "NRI loans" fills
+
+N079a · Third: property. Buy anything but farmland; repatriate what came in as forex, two homes at most.
+> 1 M: node "property" fills; branch completes · 2 C: "You can now: A3.4 · A3.6 · A3.7 · A3.8"
 
 N080 · Homework: calculate the max housing loan and margin on a twenty-eight-lakh flat in the ninety-percent L-T-V slab.
 > 1 S: homework card "₹28,00,000 flat · 90% LTV (illustrative)" [F25]

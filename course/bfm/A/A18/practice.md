@@ -18,3 +18,14 @@ Answers (one-line reasons)
 6. (b) — Overseas branches/correspondents may lend abroad against NRE/FCNR(B) deposits (MD 14 Para 4.8.2), but overseas loans against NRO are not permitted (RBI FAQ Id=52) [F16].
 7. ₹60,00,000 — Stamp duty/registration are excluded from property cost above ₹10 lakh (Para 113); 80,00,000 × 75% = ₹60,00,000 [F18, F23].
 8. (d) — FED MD 6 Para 4 expressly prohibits crediting the housing loan amount to the borrower's NRE/FCNR(B) account [F19].
+## c4 items (2026-12-06): NRI property and investment routes
+9. An NRI may acquire which of these **by gift from a resident friend** (not a relative)? (a) a flat in Chennai (b) a shop in Kochi (c) agricultural land in Mysuru (d) **none of these**
+10. An NRI bought two flats with NRE funds and a third with NRO funds, and now sells all three. Which is correct? (a) proceeds of all three are repatriable as foreign exchange paid in (b) **proceeds of the two NRE-funded flats may be repatriated; the third's go through the NRO route within USD 1 million a financial year** (c) none is repatriable before a 10-year lock-in (d) only one flat's proceeds are repatriable
+11. Which person needs RBI's prior permission to **buy** a flat in India? (a) an OCI cardholder who is a Chinese citizen (b) **a Sri Lankan citizen resident outside India, not an OCI** (c) a Bangladeshi citizen taking a 3-year lease (d) an NRI living in Nepal
+12. Which is **not** open to an NRI? (a) T-bills on repatriation basis (b) PSU bonds (c) capital in a proprietorship on non-repatriation basis (d) **opening a new PPF account**
+
+Answers (c4):
+9. (d) — gifts to an NRI / OCI must come from a relative (Companies Act s. 2(77)); agricultural land can't be gifted to an NRI at all (RBI MD Immovable Property 3.1.2) [F26].
+10. (b) — repatriation of sale proceeds needs payment in foreign exchange / NRE / FCNR(B) and is limited to two residential properties (MD 8.2); other proceeds use the USD 1 million NRO route (MD Remittance of Assets 3.2); no lock-in [F27, F28].
+11. (b) — citizens of the 11 listed countries need RBI permission except leases up to 5 years; the bar does not apply to an OCI (MD 9.1–9.2) [F29].
+12. (d) — PPF is for residents [F32]; (a), (b) FEM (Debt Instruments) Regs Sch. 1 B [F30]; (c) MD Foreign Investment Annex 4 B [F31].
