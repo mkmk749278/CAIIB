@@ -1,5 +1,5 @@
-# C04b · Practice Questions (c1, 2026-11-24)
-Original questions written from C04b_fact_sheet (rules as at 31 December 2026). All figures are illustrative. Covers all 7 question kinds: define, purpose, who/when/how much, compare, exception, calculate, and apply to a case. Answers and one-line reasons at the end.
+# C04b · Practice Questions (c3, 2026-12-06)
+Original questions written from `research/bfm/facts/C4.3_C04b.md` (rules as at 31 December 2026). All figures are illustrative. Covers all 7 question kinds: define, purpose, who/when/how much, compare, exception, calculate, and apply to a case. Answers and one-line reasons at the end.
 
 
 1. (Who/When — 2025 regulatory update) With effect from 9 May 2025, RBI exercises its regulatory and supervisory powers under Section 3 of the Payment and Settlement Systems Act, 2007 through which body?
@@ -38,6 +38,7 @@ Original questions written from C04b_fact_sheet (rules as at 31 December 2026). 
 (c) The ₹65 crore transfer is barred on NEFT because NEFT is capped at ₹50 crore; the bond settles on CDSL
 (d) Only the beneficiary needs an LEI; the bond trade requires manual back-office re-keying into CCIL
 8. (Calculate — Keyed-in Numerical) On a single settlement day on NDS-OM, a bank buys ₹250 crore (face value) of a Government security at ₹100.00 and sells ₹150 crore (face value) of the same security at ₹102.00. Under CCIL's DvP-III settlement, calculate the net funds payable by the bank (in ₹ crore, to 2 decimal places).
+9. (Who/When — settlement cycle) An outright secondary-market trade in a Government security done by a bank on NDS-OM at 4:55 p.m. settles on: (a) T+0, the same day (b) T+1, the next working day (c) T+2 for all participants (d) in the next NEFT batch.
 Answers and One-Line Reasons
    1. (b) Under amended Section 3 of the PSS Act, 2007, the 6-member Payments Regulatory Board (PRB) replaced BPSS with effect from 9 May 2025 [F32, F33].
    2. (a) RTGS settles continuously transaction-by-transaction with a ₹2,00,000 minimum (no upper cap), while NEFT settles in 48 half-hourly DNS batches with no RBI minimum or maximum [F1, F4, F9, F10, F11].
@@ -47,3 +48,4 @@ Answers and One-Line Reasons
    6. (b) DvP-III nets both securities and funds (in force at CCIL since 2 Apr 2004), whereas cross-border forex trades face principal/settlement risk from time-zone gaps [F23, F24].
    7. (b) Non-individual RTGS/NEFT transfers of ₹50 crore and above require a 20-digit LEI, and NDS-OM matches G-sec orders anonymously on price-time priority with STP to CCIL [F14, F19, F25].
    8. ₹97.00 crore — Gross buy outflow = 250 × 100 ÷ 100 = ₹250.00 cr; gross sell inflow = 150 × 102 ÷ 100 = ₹153.00 cr; net funds payable under DvP-III = 250 − 153 = ₹97.00 cr (check: net purchase ₹100 cr at par minus ₹2 × 150 ÷ 100 = ₹3.00 cr profit = ₹97.00 cr) [F23].
+   9. (b) Outright secondary-market G-sec trades settle T+1 (RBI, effective 24 May 2005), net on DvP III through CCIL; only FPI trades may use T+2 [F34].

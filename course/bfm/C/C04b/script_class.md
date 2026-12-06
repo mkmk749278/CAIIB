@@ -1,19 +1,18 @@
-# C04b · "How money and bonds actually move" · CLASS EDITION (script c2, with cue sheet)
-* Status: **c1 GEMINI DRAFT, gate PASS (after Gemini cut it from about 3,300 words), full review pending** (owner, 2026-11-24: "save as drafts, check later"). Not locked: do not voice until reviewed.
+# C04b · "How money and bonds actually move" · CLASS EDITION (script c3, with cue sheet)
+* Status: **c3** (2026-12-06): review c1 fixes applied (warm-up answers C04 homework at 90 %; T+1 answered; RTGS compensation at repo 6.00 %; PRB nominees; book date trap; new goodbye). Re-review c2 ADOPT (0 H · 0 M · 6 L), Lows fixed: **c3 LOCKED** (2026-12-06).
 * Plan: course/bfm/C/plans_C.md §C04b (v4 split from C04: C4.3 Payment and settlement systems; v3 additions (1)–(4)). Course order v4: C04 → C04b → C05.
 * Syllabus: C4.3 (Payment and settlement systems: RTGS vs NEFT, INFINET/SFMS/SWIFT, NDS/NDS-OM, CCIL, FX-CLEAR, TREPS, DvP, STP, depositories, PSS Act 2007 and Payments Regulatory Board).
-* Facts: C04b_fact_sheet, rows cited as [F1]–[F33]. Sums: C04b_numericals. Practice: C04b_practice.
-* Rule version (opening card): "Payment and Settlement Systems Act, 2007 · Payments Regulatory Board Regulations, 2025 (PRB w.e.f. 9 May 2025) · RBI RTGS FAQs (14 Oct 2026) & NEFT FAQs (20 Nov 2026) · RBI LEI Circular (5 Jan 2021) · Master Direction – Access Criteria for NDS-OM Directions, 2025 (updated 27 Apr 2026) · Master Direction – Repo Directions, 2025 · Depositories Act, 1996 · as at 31 December 2026".
+* Facts: `research/bfm/facts/C4.3_C04b.md`, rows cited as [F1]–[F36]. Sums: C04b_numericals. Practice: C04b_practice.
+* Rule version (opening card): "Payment and Settlement Systems Act, 2007 · Payments Regulatory Board Regulations, 2025 (PRB w.e.f. 9 May 2025) · RBI RTGS FAQs (14 Oct 2026) & NEFT FAQs (20 Nov 2026) · RBI LEI Circular (5 Jan 2021) · Master Direction – Access Criteria for NDS-OM Directions, 2025 (updated 27 Apr 2026) · Master Direction – Repo Directions, 2025 · Depositories Act, 1996 · RBI T+1 for outright G-sec trades (24 May 2005) · MPC resolution 4 Dec 2026 (repo 6.00 %) · as at 31 December 2026".
 * Greeting / goodbye (new, verified not in course/bfm/greetings.md):
    * Greeting: "Hello, everyone. Settle in with your notebook; tonight we trace the pipes that carry India's money and bonds."
-   * Goodbye: "That's the plumbing of Indian banking, start to finish. Rest well tonight, and I'll see you in the next class."
+   * Goodbye (c3): "Every rupee and every bond now has its pipe. Pour yourself some tea, and I'll catch you in the next class."
 * Story: South Bank's treasury desk in Chennai (all names, amounts, and rates illustrative). At 4:55 p.m., dealer Meera has just bought ₹300 crore of 10-year Government securities on NDS-OM, and a corporate client needs ₹50 lakh sent urgently while a walk-in customer wants to remit ₹40,000 in cash.
 * Holds: questions at least 3 s; one-step sums 8 s; "your turn" 15 s; map 3–5 s per node.
 * Say it right: "R-T-G-S", "N-E-F-T", "I-F-S-C", "U-T-R", "L-E-I", "IN-fi-net" (INFINET), "S-F-M-S", "N-D-S-O-M", "C-C-I-L", "C-C-P", "TREPS" (as a word), "CROMS" (as a word), "D-v-P", "S-T-P", "N-S-D-L", "C-D-S-L", "S-G-L", "P-S-S Act", "P-R-B", "B-P-S-S".
-* Not in this video: CRR, SLR, NDTL, daily 99% minimum (last class); SWIFT message formats, CHIPS, CHAPS, Nostro/Vostro (earlier in Module A); bond pricing and yield (next class).
-* Length: 1,916 spoken words (103 N-lines, 0 lines over 25 words) + ~2.3 min of holds ≈ 15.0 min at 150 wpm.
+* Not in this video: CRR, SLR, NDTL, the 90 % daily CRR floor (last class); SWIFT message formats, CHIPS, CHAPS, Nostro/Vostro (earlier in Module A); bond pricing and yield (next class).
+* Length (c3): 103 lines, 1,897 spoken words ÷ 140 wpm = 13.6 min + 89 s holds ≈ 15.0 min; 0 lines > 25 words.
 * Cue sheet: S scene · N note · G glow · B board mark (circle/box/underline/strike) · M map node · C card · H hold.
-
 
 ---
 
@@ -22,14 +21,17 @@
 N001 · [warmly] Hello, everyone. Settle in with your notebook; tonight we trace the pipes that carry India's money and bonds.
 > 0 C: rule-version card "PSS Act 2007 · PRB w.e.f. 9 May 2025 · RTGS/NEFT FAQs Oct–Nov 2026 · NDS-OM MD 2025 (27 Apr 2026) · as at 31 Dec 2026" · 1 S: notebook page; title "Payment and Settlement Systems"
 
-N002 · Put your phone on silent and keep your basic calculator nearby. First, one quick recall from last class.
-> 1 S: calculator icon in corner · 2 S: recall card "Last class: daily minimum CRR?" · H: 3 s
+N002 · Notifications on silent, and keep your basic calculator nearby. First, last class's homework.
+> 1 S: calculator icon in corner · 2 S: recall card "Homework: NDTL ₹50,000 cr → CRR? 90% floor? SLR?"
 
-N003 · What is the minimum daily Cash Reserve Ratio a bank must maintain across a reporting fortnight now?
-> 1 S: blank box "___% of required CRR" · H: 3 s
+N003 · On fifty thousand crore of N-D-T-L: what is the C-R-R, the ninety per cent daily floor, and the S-L-R?
+> 1 S: three blank boxes "CRR ___ · 90% floor ___ · SLR ___" · H: 8 s
 
-N004 · Ninety-nine per cent, raised from ninety per cent in October twenty twenty-six. Good start.
-> 1 N: "99% daily CRR ✓" · 2 S: second recall card "Earlier in Module A: international bank messaging network?"
+N004 · C-R-R at three per cent is fifteen hundred crore. The ninety per cent daily floor is thirteen fifty crore.
+> 1 N: "50000 × 3 % = 1500 · 1500 × 90 % = 1350 ✓"
+
+N004a · S-L-R at eighteen per cent is nine thousand crore. If you wrote ninety-nine for the floor, that rule ended on thirty November.
+> 1 N: "50000 × 18 % = 9000 ✓" · 2 C: trap card "99 % only 16 Oct–30 Nov 2026 ✗ · 90 % from 1 Dec 2026 ✓" · 3 S: second recall card "Earlier in Module A: international bank messaging network?"
 
 N005 · Now from earlier in Module A. Which global network carries cross-border payment messages between banks without moving money itself?
 > 1 S: globe icon between two banks · H: 3 s
@@ -37,17 +39,14 @@ N005 · Now from earlier in Module A. Which global network carries cross-border 
 N006 · SWIFT. Keep that rule in mind, because we will meet its Indian twin tonight.
 > 1 N: "SWIFT = messages only ✓" · 2 S: treasury desk in Chennai; clock reads 4:55 p.m.; card "South Bank Treasury · illustrative"
 
-N007 · Picture South Bank's treasury desk in Chennai at four fifty-five. Dealer Meera just bought three hundred crore of government bonds.
+N007 · Last class I left you a question. At four fifty-five, South Bank's dealer Meera buys three hundred crore of government bonds.
 > 1 C: card "Meera · South Bank · bought ₹300 cr G-sec (illustrative)"
 
-N008 · Two questions hit her desk at once. Which pipe settles her bond trade, and when is settlement truly final?
-> 1 S: two pipes appear: one wide pipe, one pipe with batches · 2 C: card "Which pipe? When is it final?"
+N008 · Two questions hit her desk at once. Which pipe settles her bond trade, and on which day does the money move?
+> 1 S: two pipes appear: one wide pipe, one pipe with batches · 2 C: card "Which pipe? Which day?"
 
 N009 · Some of you think R-T-G-S handles everything large. Others think C-C-I-L settles the trade on a net basis.
-> 1 S: two buttons "RTGS direct" · "CCIL net settlement" · H: 3 s
-
-N010 · Hold your guess. By the end of this class, you will pick the right pipe for every treasury and branch payment.
-> 1 N: "Goal: pick the right payment, network, market pipe, and regulator"
+> 1 S: two buttons "RTGS direct" · "CCIL net settlement" · H: 3 s · then 1 N: "Goal: pick the right payment, network, market pipe, and regulator"
 
 ## Chapter 1 · RTGS and NEFT: two pipes for rupees
 
@@ -58,13 +57,13 @@ N012 · Start with R-T-G-S, Real Time Gross Settlement. It settles fund transfer
 > 1 N: "RTGS = Real Time Gross Settlement (one by one, no netting)" [F1] · 2 B: underline "without any netting"
 
 N013 · Because settlement happens directly in R-B-I's own books, every R-T-G-S payment is final and irrevocable the moment it posts.
-> 1 C: card "RTGS finality: in RBI books → final &amp; irrevocable" [F2]
+> 1 C: card "RTGS finality: in RBI books → final &amp; irrevocable · intra-day liquidity from RBI keeps it flowing" [F2, F7]
 
 N014 · Remember the limits. R-T-G-S carries a minimum of two lakh rupees, and no upper ceiling set by R-B-I.
 > 1 N: "RTGS min: ₹2,00,000 · max: no RBI ceiling" [F4] · 2 B: box "₹2,00,000"
 
 N015 · It began on twenty-six March two thousand four, and runs twenty-four by seven since fourteen December two thousand twenty.
-> 1 C: card "RTGS launch: 26 Mar 2004 · 24x7x365: 14 Dec 2020 · ISO 20022" [F3]
+> 1 C: card "RTGS live: 26 Mar 2004 (4 banks) · customer transfers 29 Apr 2004 · IIBF book: 'fully activated Oct 2004' · 24x7: 14 Dec 2020 · ISO 20022" [F3, F35]
 
 N016 · Now look at N-E-F-T, National Electronic Funds Transfer. Many of you think N-E-F-T settles each transfer individually.
 > 1 S: lower pipe "NEFT" glows · 2 C: trap card "'NEFT settles individually' ✗" [F9]
@@ -99,23 +98,23 @@ N025 · For large transfers, any non-individual R-T-G-S or N-E-F-T of fifty cror
 N026 · In India, L-E-I is issued by L-E-I-L, a C-C-I-L subsidiary. Remember R-T-G-S uses a twenty-two-character U-T-R code.
 > 1 N: "LEI issuer in India: LEIL · RTGS UTR = 22 chars · NEFT confirm = N10" [F7, F13, F14]
 
-N027 · Under R-T-G-S, banks must credit within thirty minutes, or return uncreditable funds within one hour, or before end-of-day.
+N027 · Under R-T-G-S, banks must credit within thirty minutes, or return uncreditable funds within one hour, or before end of day, whichever is earlier.
 > 1 N: "RTGS: credit ≤ 30 min · return ≤ 1 hr (or EOD) · NEFT: credit/return ≤ 2 hrs" [F6, F13]
 
 N028 · If a bank delays returning an R-T-G-S payment, it must pay automatic compensation at current Repo Rate plus two per cent.
 > 1 C: card "RTGS delay compensation: Repo Rate + 2% (automatic, no request needed)" [F6]
 
 N029 · Let us calculate one. A client sends fifty lakh via R-T-G-S; the account is closed, and return is two days late.
-> 1 S: numerical card "₹50,00,000 · 2 days delay · Repo 5.50% (illustrative)" [F6]
+> 1 S: numerical card "₹50,00,000 · 2 days delay · Repo 6.00% (4 Dec 2026)" [F6, F36]
 
-N030 · Assume Repo Rate is five point five zero per cent. Add two per cent to get seven point five zero per cent.
-> 1 N: "Rate = 5.50% + 2% = 7.50% p.a." · 2 S: keys "5.5 + 2 = 7.5" [F6]
+N030 · Repo Rate today is six per cent, after the December policy. Add two per cent: eight per cent.
+> 1 N: "Rate = 6.00% + 2% = 8.00% p.a." · 2 S: keys "6 + 2 = 8" [F6, F36]
 
-N031 · Your turn on the calculator: multiply fifty lakh by seven point five per cent, times two, divided by three hundred sixty-five.
-> 1 S: keys "5000000 × 7.5 % = 375000 × 2 ÷ 365 =" · H: 15 s
+N031 · Your turn on the calculator: multiply fifty lakh by eight per cent, times two, divided by three hundred sixty-five.
+> 1 S: keys "5000000 × 8 % = 400000 × 2 ÷ 365 =" · H: 15 s
 
-N032 · Two thousand fifty-four rupees and seventy-nine paise. Watch the trap: Bank Rate plus three is for C-R-R shortfall, not R-T-G-S.
-> 1 N: "₹2,054.79 ✓" · 2 C: trap card "RTGS delay = Repo + 2% ✓ · Bank Rate + 3% = CRR penalty ✗" [F6]
+N032 · Two thousand one hundred ninety-one rupees and seventy-eight paise. Watch the trap: Bank Rate plus three is for C-R-R shortfall, not R-T-G-S.
+> 1 N: "₹2,191.78 ✓" · 2 C: trap card "RTGS delay = Repo + 2% ✓ · Bank Rate + 3% = CRR penalty ✗" [F6]
 
 N033 · Pause check for chapter one. Question one: a customer wants to send one lakh fifty thousand rupees. R-T-G-S or N-E-F-T?
 > 1 S: pause card "Ch 1 Check · Q1: ₹1,50,000 — RTGS or NEFT?" · H: 3 s
@@ -139,15 +138,10 @@ N038 · Because settlement occurs directly in R-B-I's books. Good. Now, how do p
 
 N039 · Over I-N-F-I-N-E-T, the Indian Financial Network. Write this down: INFINET is a Closed User Group M-P-L-S network for Indian banks.
 > 1 C: card "INFINET = Indian Financial Network (Closed User Group MPLS network)" [F15] · 2 B: underline "Closed User Group"
-
-N040 · Picture INFINET as a private highway reserved strictly for banks and financial institutions, completely separate from the public internet.
 > 1 S: highway lane labelled "INFINET · MPLS · CUG" [F15]
 
 N041 · It was built in nineteen ninety-nine by I-D-R-B-T in Hyderabad, and is now operated round the clock by I-F-T-A-S.
-> 1 N: "Built by: IDRBT (1999) · Operated by: IFTAS (wholly owned RBI subsidiary)" [F15]
-
-N042 · I-F-T-A-S stands for Indian Financial Technology and Allied Services, a wholly owned subsidiary of the Reserve Bank of India.
-> 1 C: card "IFTAS = wholly owned RBI subsidiary · runs INFINET & SFMS 24x7" [F15, F16]
+> 1 N: "Built by: IDRBT (1999) · Operated by: IFTAS (wholly owned RBI subsidiary)" [F15] · then 1 C: card "IFTAS = Indian Financial Technology & Allied Services · wholly owned RBI subsidiary · runs INFINET & SFMS 24x7" [F15, F16]
 
 N043 · If INFINET is the private road, what are the locked envelopes travelling on it? S-F-M-S, Structured Financial Messaging System.
 > 1 S: sealed envelope labelled "SFMS" driving along the INFINET road [F16]
@@ -178,7 +172,7 @@ N050 · Chapter three: answering Meera's bond question. First, recall chapter tw
 N051 · S-F-M-S. Now follow Meera's three hundred crore G-sec trade from screen to settlement. First, where did she buy the bond?
 > 1 N: "SFMS ✓" · 2 S: trading screen "NDS-OM" connected by arrow to central hub "CCIL"
 
-N052 · On N-D-S-O-M, Negotiated Dealing System – Order Matching. First, clear a famous date trap heard in many public classes.
+N052 · On N-D-S-O-M, Negotiated Dealing System – Order Matching. First, clear a famous date trap.
 > 1 C: trap card "Wrong years in classes: 'NDS 2022 / NDS-OM 2025' ✗" [F18, F19]
 
 N053 · R-B-I launched N-D-S on fifteen February two thousand two, and launched N-D-S-O-M on one August two thousand five.
@@ -190,7 +184,7 @@ N054 · Owned by R-B-I and managed by Clearcorp, N-D-S-O-M is screen-based, anon
 N055 · Orders match strictly on price-time priority: best price first, and earliest order first when two orders quote the same price.
 > 1 N: "Matching: strict price-time priority · counterparty hidden" [F19]
 
-N056 · Under R-B-I's twenty twenty-five Master Direction, updated April twenty twenty-six, three access routes exist for N-D-S-O-M today.
+N056 · Under R-B-I's current Directions, three access routes exist for N-D-S-O-M today.
 > 1 C: card "NDS-OM Access (2025 MD, upd. 27 Apr 2026): 1 Direct · 2 Indirect · 3 Stock Broker Connect" [F20]
 
 N057 · Direct Access covers banks, primary dealers, N-B-F-Cs, AIFIs, mutual funds, insurers, and pension funds holding S-G-L and C-C-I-L membership.
@@ -206,7 +200,7 @@ N060 · Stop and break a classic misconception. Many of you think C-C-I-L is a m
 > 1 C: trap card "'CCIL is a regulator' ✗" [F21]
 
 N061 · It is not. C-C-I-L is an authorised payment system and Central Counterparty, regulated by R-B-I under the P-S-S Act.
-> 1 C: card "CCIL (est. 15 Feb 2002) = Central Counterparty (CCP), NOT a regulator ✓" [F21]
+> 1 C: card "CCIL (operations from 15 Feb 2002) = Central Counterparty (CCP), NOT a regulator ✓" [F21]
 
 N062 · Through novation, C-C-I-L steps in the middle: it becomes buyer to every seller and seller to every buyer.
 > 1 S: CCIL hub splits one trade into two guaranteed legs: Seller → CCIL → Buyer [F21]
@@ -214,7 +208,7 @@ N062 · Through novation, C-C-I-L steps in the middle: it becomes buyer to every
 N063 · It guarantees settlement using a Settlement Guarantee Fund, initial and mark-to-market margins, and committed bank credit lines.
 > 1 N: "CCIL guarantee: novation + Settlement Guarantee Fund (SGF) + margins" [F21]
 
-N064 · Remember Clearcorp's platforms: N-D-S-O-M for G-secs, T-R-E-P-S for triparty repo, C-R-O-M-S for repo, F-X-CLEAR for dollar-rupee, and A-S-T-R-O-I-D for O-I-S.
+N064 · Remember Clearcorp's platforms: N-D-S-O-M for G-secs, TREPS for triparty repo, CROMS for repo, F-X-CLEAR for dollar-rupee, and ASTROID for O-I-S.
 > 1 C: card "Clearcorp platforms: NDS-OM (G-sec) · TREPS (triparty repo) · CROMS (repo) · FX-CLEAR (USD-INR) · ASTROID (OIS)" [F22] · 2 M: map node "CCIL"
 
 N065 · Next, how does C-C-I-L prevent Meera from paying cash without receiving bonds? Through Delivery versus Payment, or D-v-P.
@@ -225,6 +219,9 @@ N066 · D-v-P One is gross-gross. D-v-P Two is gross securities, net funds. D-v-
 
 N067 · Since two April two thousand four, C-C-I-L settles G-secs on D-v-P Three, netting both bonds and cash across the day.
 > 1 N: "DvP III extended to Gilt Account Holders: 6 Jul 2011" [F23]
+
+N067a · And when? Outright G-sec trades settle T plus one, so Meera's four fifty-five deal settles on the next working day.
+> 1 C: card "Outright G-sec: T+1 (RBI, eff. 24 May 2005) · FPI may be T+2" · G: glow "T+1" [F34]
 
 N068 · Test D-v-P Three on Meera's desk. She buys three hundred crore at par, and sells one eighty crore at one hundred one.
 > 1 S: worked box "Buy ₹300 cr @ ₹100 · Sell ₹180 cr @ ₹101 (same G-sec, illustrative)" [F23]
@@ -238,10 +235,10 @@ N070 · Next, sell inflow: one eighty times one hundred one divided by one hundr
 N071 · Subtract from three hundred crore: Meera's bank pays one hundred eighteen point two zero crore net, not three hundred crore gross.
 > 1 S: keys "300 − 181.8 = 118.2" · 2 B: box "Net cash paid: ₹118.20 cr" [F23]
 
-N072 · Why is D-v-P harder in cross-border forex? Dollars settle in New York hours after rupees settle in Mumbai.
+N072 · Cross-border forex is harder: dollars settle in New York hours after rupees in Mumbai, so a mid-day failure leaves principal risk.
 > 1 C: card "FX time-zone gap → principal/settlement risk (no automatic DvP across currencies)" [F24]
 
-N073 · That time-zone gap creates principal risk if a counterparty fails mid-day. Finally, where are securities actually stored electronically?
+N073 · Finally, where are securities actually stored electronically?
 > 1 S: two vaults: "RBI SGL/CSGL (G-secs)" vs "NSDL (1996) &amp; CDSL (1999) (Corporate/Equity)" [F26]
 
 N074 · Banks hold G-secs in R-B-I's S-G-L. Equities, corporate bonds, C-Ps, and C-Ds sit in N-S-D-L or C-D-S-L under S-E-B-I.
@@ -254,7 +251,7 @@ N076 · Strict price-time priority. Question two: under D-v-P Three, are securit
 > 1 N: "Q1: Price-time priority ✓" · H: 3 s
 
 N077 · Net — both legs are netted. Question three: which Clearcorp platform handles interbank dollar-rupee spot and swaps?
-> 1 N: "Q2: Net (both legs) ✓" · H: 3 s
+> 1 N: "Q2: Net (both legs) ✓" · 2 N: "CCIL also settles interbank USD-INR net as CCP" · H: 3 s
 
 N078 · F-X-CLEAR. Remember: N-D-S-O-M matches anonymously, S-T-P sends it straight, and C-C-I-L guarantees net D-v-P Three settlement.
 > 1 N: "Q3: FX-CLEAR ✓" · 2 S: Ch 3 dims to corner card [F19, F21, F22, F23, F25]
@@ -285,20 +282,20 @@ N085 · Section twenty-three gives statutory finality to both gross and net sett
 N086 · Section twenty-five makes dishonour of an electronic fund transfer for insufficient funds a criminal offence, just like a bounced cheque.
 > 1 N: "s. 25: EFT dishonour = criminal offence · ss. 17–18: RBI directions · s. 24: dispute adjudication" [F30, F31]
 
-N087 · Now for the biggest twenty twenty-five update. Many old books still name B-P-S-S as R-B-I's oversight board.
+N087 · Now the biggest twenty twenty-five update. Many old books still name B-P-S-S as the oversight board.
 > 1 C: trap card "OLD: BPSS (Committee of RBI Central Board) ✗" [F32]
 
 N088 · On nine May two thousand twenty-five, the Payments Regulatory Board, or P-R-B, replaced B-P-S-S under amended section three.
-> 1 C: card "NEW (w.e.f. 9 May 2025): Payments Regulatory Board (PRB) · Regs eff. 20 May 2025 ✓" [F32] · 2 B: box "9 May 2025"
+> 1 C: card "NEW (w.e.f. 9 May 2025): Payments Regulatory Board (PRB) · Regs eff. 20 May 2025 · members notified 30 Sep 2025 ✓" [F32] · 2 B: box "9 May 2025"
 
-N089 · The P-R-B has six members: three from R-B-I, and three nominated by the Central Government.
-> 1 S: six seats around a table: 3 blue (RBI) + 3 green (Central Govt) [F33]
+N090 · Of its six members, three are from R-B-I: the Governor as Chairperson, and the Deputy Governor and Executive Director for payments.
+> 1 N: "RBI (3): Governor (Chair), DG (PSS), ED (PSS) · Permanent invitee: RBI Principal Legal Adviser" [F33] · then 1 S: six seats around a table: 3 blue (RBI) + 3 green (Central Govt) [F33]
 
-N090 · On R-B-I's side sit the Governor as Chairperson, the Deputy Governor for payments, and the Executive Director for payments.
-> 1 N: "RBI (3): Governor (Chair), DG (PSS), ED (PSS) · Permanent invitee: RBI Principal Legal Adviser" [F33]
-
-N091 · On the Government's side sit three nominees, including Finance and I-T Secretaries. R-B-I's Principal Legal Adviser is permanent invitee.
+N091 · The Government nominates three: the Financial Services Secretary, the Electronics and I-T Secretary, and one expert.
 > 1 N: "Govt (3): DFS Secy, MeitY Secy, 3rd nominee (notified 30 Sep 2025)" [F33] · 2 M: map node "PSS Act"
+
+N091a · R-B-I's Principal Legal Adviser attends as a permanent invitee.
+> 1 N: "Permanent invitee: RBI Principal Legal Adviser" [F33]
 
 N092 · Pause check for chapter four. Question one: which board oversees India's payment systems today, and since what date?
 > 1 S: pause card "Ch 4 Check · Q1: Current oversight board &amp; effective date?" · H: 3 s
@@ -314,8 +311,11 @@ N094 · Thirty days, under section nine. One thing to remember: P-S-S Act protec
 N095 · Now settle Meera's desk in one mixed check. First: how does her three hundred crore G-sec trade settle?
 > 1 S: mixed check card "1. ₹300 cr G-sec on NDS-OM · 2. ₹40,000 cash walk-in · 3. ₹60 cr corporate RTGS" · H: 4 s
 
-N096 · Via S-T-P to C-C-I-L on D-v-P Three, final under section twenty-three. Second: the walk-in customer with forty thousand rupees cash?
-> 1 N: "1. NDS-OM → STP → CCIL DvP-III ✓" · H: 3 s
+N096 · Via S-T-P to C-C-I-L, net on D-v-P Three, on T plus one, final under section twenty-three. So the net view was right.
+> 1 N: "1. NDS-OM → STP → CCIL · DvP-III · T+1 · s. 23 ✓" · H: 3 s
+
+N096a · Second: the walk-in customer with forty thousand rupees in cash?
+> 1 S: question card "Walk-in · ₹40,000 cash → which pipe?" · H: 3 s
 
 N097 · N-E-F-T, allowed up to fifty thousand rupees in cash. Third: a sixty crore corporate R-T-G-S needs what extra code?
 > 1 N: "2. NEFT cash (≤ ₹50,000) ✓" · H: 3 s
@@ -326,7 +326,7 @@ N098 · A twenty-digit L-E-I, mandatory from fifty crore upward. Now look at the
 N099 · Say all four nodes aloud before I reveal them: the rupee pipes, the G-sec screen, the central guarantor, and the law.
 > 1 S: four blank slots glow one by one · H: 5 s
 
-N100 · R-T-G-S and N-E-F-T, N-D-S-O-M, C-C-I-L, and the P-S-S Act with P-R-B. You now command this entire payment-systems unit.
+N100 · R-T-G-S and N-E-F-T, N-D-S-O-M, C-C-I-L, and the P-S-S Act with P-R-B. You can now put every payment and bond trade on its right pipe.
 > 1 M: full branch revealed "RTGS/NEFT · NDS-OM · CCIL · PSS Act (PRB)" · 2 C: card "You can now: compare RTGS/NEFT, explain INFINET/SFMS, trace NDS-OM→CCIL DvP-III, apply PSS Act &amp; PRB (C4.3)"
 
 N101 · Tonight's homework: draw that four-node map from memory, and write the launch years of N-D-S, R-T-G-S, N-D-S-O-M, and N-E-F-T.
@@ -335,5 +335,5 @@ N101 · Tonight's homework: draw that four-node map from memory, and write the l
 N102 · Next class, we stay on Meera's bond desk and ask: when R-B-I raises rates, why do bond prices drop immediately?
 > 1 S: preview card "Next class: Bonds — why price and yield move like a see-saw"
 
-N103 · [warmly] That's the plumbing of Indian banking, start to finish. Rest well tonight, and I'll see you in the next class.
+N103 · [warmly] Every rupee and every bond now has its pipe. Pour yourself some tea, and I'll catch you in the next class.
 > 1 S: notebook closes gently
