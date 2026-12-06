@@ -1,5 +1,5 @@
 # C01b · "Organising the treasury and the dealing room" · CLASS EDITION (script c1, with cue sheet)
-* Status: **c1 GEMINI DRAFT, spot-checked, full review pending** (owner, 2026-11-24: "save as drafts, check later"). Not locked: do not voice until reviewed.
+* Status: **c2**, 2026-12-06: independent review `review_c1.md` ADOPT WITH FIXES (2 H, 6 M, 9 L); all fixed (see its acknowledgement). Re-review c2 pending before lock. Earlier: **c1 GEMINI DRAFT, spot-checked, full review pending** (owner, 2026-11-24: "save as drafts, check later"). Not locked: do not voice until reviewed.
 * Plan: course/bfm/C/plans_C.md §C01b (v4 split: C01 = C1.1–C1.3, C2.1, C2.4; C01b = C1.4, A1.4, C5.1 dealer level; all 9 v3 depth additions covered: 3 from depth/C + 6 from depth/A). Course order v4: C01 → C01b → C02.
 * Syllabus: C1.4 (Organisation of treasury), A1.4 (Foreign exchange dealing room operations), C5.1 (Supervision and control of treasury — dealer level).
 * Facts: C01b_fact_sheet, rows cited as [F1]–[F39]. Sums: C01b_numericals (verified two independent ways in Python Decimal). Practice: C01b_practice.
@@ -20,11 +20,11 @@
 N001 · [warmly] Good to have you back at the trading desk. Last class we saw why treasury earns; today we see how it is controlled.
 > 0 C: rule-version card (as at 31 Dec 2026) · 1 S: notebook page; title "Organising the Treasury and the Dealing Room"
 
-N002 · Calculator ready. Last class's homework: borrow one million dollars at five percent, invest rupees at seven percent, six months.
-> 1 S: homework card "USD 1m @ 5% · Spot 84.00 · INR @ 7% · 6m Fwd 84.80 (illustrative)" · H: 4 s
+N002 · Calculator ready. Last class's homework: borrow two lakh dollars at four percent for six months, spot eighty-four, rupee rate seven percent, forward eighty-five.
+> 1 S: homework card "USD 200,000 @ 4% · 6m · Spot 84.00 · INR @ 7% · 6m Fwd 85.00 (illustrative)" · H: 4 s
 
-N003 · Eight crore sixty-nine lakh forty thousand rupees divided by eighty-four eighty gives a two hundred thirty-six dollar arbitrage gain.
-> 1 N: "₹8,69,40,000 ÷ 84.80 = USD 1,025,235.85 → +USD 235.85 gain ✓"
+N003 · One crore seventy-three lakh eighty-eight thousand rupees in hand; one crore seventy-three lakh forty thousand to repay. A gain of forty-eight thousand rupees.
+> 1 N: "200000 × 84 × 1.035 = ₹1,73,88,000 · 204000 × 85 = ₹1,73,40,000 · gain ₹48,000 ✓"
 
 N004 · Recall from earlier classes: is F-E-D-A-I a statutory regulator or a self-regulatory association?
 > 1 S: recall card "FEDAI: statutory regulator or self-regulatory association?" · H: 3 s
@@ -65,7 +65,7 @@ N013 · Banks organise treasury as a Head Office department or a specialised tre
 N014 · A Head Office department lacks a branch ledger; a specialised branch runs its own General Ledger and profit-and-loss account.
 > 1 N: left "HO Dept: part of central office" · right "Specialised Branch: own GL & P&L" [F2]
 
-N015 · A specialised branch holds Authorised Dealer Category One status and settles directly with counterparties, clearing corporations, and R-B-I.
+N015 · A specialised branch is usually an Authorised Dealer branch, and settles directly with counterparties, clearing corporations, and R-B-I.
 > 1 N: right column "+ AD Cat-I · direct settlement" [F2]
 
 N016 · Large banks prefer a specialised branch for clean profit tracking; smaller banks often use a department.
@@ -137,7 +137,7 @@ N036 · Remember this trap card: Back Office confirms deals independently, and M
 N037 · Remember Arjun at Kaveri Commercial Bank? His dealing-room manager signed confirmations, placing Front and Back Office under one boss.
 > 1 S: case diagram "Arjun (Front) + Confirmations (Back) → same manager ✗" [F9, F11]
 
-N038 · R-B-I rules say in no case may dealers sign confirmations; Back Office must verify confirmations and fix discrepancies the same day.
+N038 · R-B-I rules say dealers may never sign confirmations, except deals matched through C-C-I-L; Back Office verifies and fixes discrepancies the same day.
 > 1 B: strike "Dealer signs confirmation ✗" · N: "Same-day discrepancy fix" [F9]
 
 N039 · If Mid Office breach reports are also ignored, that structural control failure invites off-market rates, unauthorised positions, and hidden losses.
@@ -191,10 +191,10 @@ N053 · Keys: four point five plus three point two minus five point eight plus t
 N054 · Check by totals: ten point three zero minus seven point three zero equals plus three million. Trap: never drop the opening balance or forwards.
 > 1 B: box "Closing: +USD 3.00m Overbought · Trap: include opening & forwards" [F13, F16]
 
-N055 · Faded euro check: opens Oversold two million, buys four point five, sells six point two five, buys one point two five. Closing?
+N055 · Quick euro check: opens oversold two million, buys four point five, sells six point two five, buys one point two five. Closing?
 > 1 S: faded sum "Open −2.00 | +4.50 | −6.25 | +1.25 (EUR m)" · H: 8 s
 
-N056 · Buys five point seven five minus sells and opening short eight point two five equals minus two point five million euros.
+N056 · Buys total five point seven five; sells plus the opening short total eight point two five. Net: minus two point five million euros.
 > 1 N: "5.75 − 8.25 = −EUR 2.50m (Oversold / Short) ✓" [F13]
 
 N057 · Now your turn on the shorthand method and regulatory cap. A bank has Total Capital of two thousand crore rupees, illustrative.
@@ -209,26 +209,32 @@ N059 · Pause fifteen seconds: compute Overall Net Open Position by shorthand me
 N060 · Sum of longs is two fifty crore; sum of shorts is three hundred crore. Shorthand never nets longs against shorts.
 > 1 N: "Longs = ₹250 cr · Shorts = ₹300 cr → Higher = ₹300 cr" [F17]
 
-N061 · Take the higher side: three hundred crore. Maximum Board limit is twenty-five percent of two thousand, five hundred crore — comfortably within cap.
+N061 · Take the higher side: three hundred crore. Twenty-five percent of two thousand crore is five hundred crore, so the position is within the cap.
 > 1 B: box "Overall NOP = ₹300 cr · Max NOOPL (25%) = ₹500 cr ✓" [F16, F17]
 
-N062 · Write this down: the Board — not R-B-I case by case — sets dealer limits, N-O-O-P-L, and A-G-L, then notifies R-B-I via C-I-M-S.
+N062 · Write this down: the Board, not R-B-I case by case, sets dealer limits, and reports N-O-O-P-L and A-G-L to R-B-I through C-I-M-S.
 > 1 C: Trap card "Board sets limits within RBI caps (not RBI case by case)" [F14]
 
-N063 · Dealers work under deal-size, currency-wise, stop-loss, Daylight, and Overnight limits. Pause: which time limit is larger, Daylight or Overnight?
+N063 · Dealers work under deal-size, currency-wise, counterparty, stop-loss, daylight, and overnight limits. Pause: which is larger, daylight or overnight?
 > 1 S: dealing-room clock "Daylight (intraday) vs Overnight" · H: 3 s
 
-N064 · Daylight limit is larger, because dealers actively square intraday trades, whereas overnight positions face unmonitored offshore moves.
+N063a · A stop-loss limit is the most loss a dealer may run before he must close the position.
+> 1 N: "stop-loss = maximum loss before the position must be closed" [F18]
+
+N064 · Daylight limit caps the biggest position at any moment in the day; overnight limit caps what is left at close of business.
+> 1 N: "peak in the day → daylight limit · close of business → overnight limit" [F18]
+
+N064a · Daylight is larger: during the day dealers watch and square; overnight, markets abroad move unwatched.
 > 1 N: "Daylight limit > Overnight limit ✓" [F18]
 
-N065 · Two twenty twenty-six updates. First, from ten April twenty twenty-six, onshore deliverable N-O-P-I-N-R is capped at one hundred million dollars.
-> 1 C: 2026 Update badge "NOP-INR ≤ USD 100m at day end (w.e.f. 10 Apr 2026)" [F19]
+N065 · Two twenty twenty-six rules. R-B-I's direction of twenty-seven March twenty twenty-six caps onshore deliverable N-O-P-I-N-R at one hundred million dollars at day end.
+> 1 C: 2026 rule badge "NOP-INR ≤ USD 100 m at end of each business day (direction 27 Mar 2026, RBI/2025-26/252; from 10 Apr 2026)" [F19]
 
-N066 · Second, from six April twenty twenty-six, F-B-I-L publishes the daily dollar-rupee N-O-O-P spot rate; F-E-D-A-I keeps month-end revaluation rates.
-> 1 C: 2026 Update badge "NOOP spot rate = FBIL (6 Apr 2026) · Month-end reval = FEDAI" [F22]
+N065a · Since June twenty twenty-six, swaps from F-C-N-R-B deposits, E-C-Bs and overseas borrowings may be left out of this cap.
+> 1 N: "excluded from NOP-INR: swaps from FCNR(B) deposits, ECBs, overseas FC borrowing (MD Annex I A(iii), June 2026)" [F19]
 
-N067 · Issued, coming: R-B-I's June twenty twenty-six amendment revamping N-O-P and the nine percent forex charge begins one April twenty twenty-seven.
-> 1 C: Issued, Coming card "Revamped NOP & 9% FX charge: effective 1 Apr 2027" [F20]
+N067 · Issued, coming: from one April twenty twenty-seven, R-B-I changes how the open position is worked out; the charge stays nine percent of it.
+> 1 C: Issued, coming card "from 1 Apr 2027: one NOP onshore + offshore, spot rates, gold added · capital charge still 9 % of NOP" [F20]
 
 N068 · Board-approved Aggregate Gap Limit cannot exceed six times total capital, though banks with strong models may substitute Board-approved P-V-zero-one and V-a-R limits.
 > 1 N: "Max AGL = 6× Total Capital (or Board PV01 & VaR)" [F21]
@@ -242,7 +248,7 @@ N070 · Securities trades per approved broker are capped at five percent of annu
 N071 · Core controls: non-dealer E-D-P access, auto-stamped trades, two-month voice tapes, and compulsory two-week continuous annual dealer leave.
 > 1 N: "Controls: non-dealer EDP · 2m voice tapes · 2-wk annual leave" [F25, F26, F27]
 
-N072 · Add thrice-daily rate scans for off-market deals, no broker bank-name substitution, monthly F-E-D-A-I revaluation, monthly concurrent audit, and annual system audit.
+N072 · Add rate scans for off-market deals, monthly F-E-D-A-I revaluation, monthly concurrent audit, and an annual system audit.
 > 1 N: "3× rate scan · monthly reval · concurrent audit · annual system audit" [F24, F28, F30, F32]
 
 N073 · Real-time Nostro reconciliation: debits over two years need full provision; credits over three years move to Blocked Account.
@@ -251,7 +257,7 @@ N073 · Real-time Nostro reconciliation: debits over two years need full provisi
 N074 · Pause check three. Question one: what is the twenty twenty-six end-of-day cap on onshore deliverable N-O-P-I-N-R?
 > 1 C: Pause Check 3 Q1 "Onshore deliverable NOP-INR cap?" · H: 3 s
 
-N075 · One hundred million US dollars, from ten April twenty twenty-six. Question two: who fixes N-O-O-P-L, and what is its statutory ceiling?
+N075 · One hundred million US dollars, at day end. Question two: who fixes N-O-O-P-L, and what is its regulatory ceiling?
 > 1 N: "Q1: USD 100 million ✓" · C: Q2 "Who sets NOOPL & cap?" · H: 3 s
 
 N076 · The Board fixes it, capped at twenty-five percent of total capital. Question three: after how many years do unreconciled Nostro debits need full provision?
@@ -263,31 +269,31 @@ N077 · Over two years, while credits over three years move to Blocked Account. 
 
 ## Chapter 4 · Risks in forex dealing and the RBI Alert List
 
-N078 · Quick recall from chapter three: who publishes the daily dollar-rupee N-O-O-P spot rate since six April twenty twenty-six?
-> 1 S: recall banner "Daily USD/INR NOOP spot rate publisher?" · H: 3 s
+N078 · Quick recall from chapter three: up to how many times total capital may the Board fix the Aggregate Gap Limit?
+> 1 S: recall banner "AGL ceiling?" · H: 3 s
 
-N079 · F-B-I-L, while F-E-D-A-I keeps month-end revaluation rates. Now let us map the risks behind every dealing screen on one card.
-> 1 N: "FBIL ✓" · S: single 10-risk grid card "Risks in Forex Dealing" [F22]
+N079 · Six times total capital. Now let us map the risks behind every dealing screen on one card.
+> 1 N: "6 × total capital ✓" · S: single 10-risk grid card "Risks in Forex Dealing" [F22]
 
-N080 · First, Exchange risk from adverse currency moves on open positions, and Gap risk from maturity mismatches in forwards, swaps, and deposits.
+N080 · Exchange risk comes from adverse currency moves on open positions, and gap risk from maturity mismatches in forwards, swaps, and deposits.
 > 1 N: grid "1. Exchange · 2. Gap (maturity/interest)" [F33]
 
-N081 · Second, Credit risk has two halves: Pre-settlement risk is replacement cost before maturity, while Settlement risk loses full principal across time zones.
+N081 · Credit risk has two halves: pre-settlement risk is replacement cost before maturity, while settlement risk loses full principal across time zones.
 > 1 N: grid "3. Credit: Pre-settlement (replacement) & Settlement (full principal)" [F34]
 
 N082 · That settlement principal risk is called Herstatt Risk. How do banks eliminate it under Basel guidance?
 > 1 G: glow "Herstatt Risk" · H: 3 s
 
-N083 · Through Payment-versus-Payment settlement, like C-L-S Bank or C-C-I-L, where one currency transfers only if the other transfers simultaneously.
+N083 · Through payment-versus-payment settlement, like C-L-S Bank, where one currency moves only if the other does. In India, C-C-I-L guarantees settlement.
 > 1 N: "Mitigant: Payment-versus-Payment (PVP)" [F34]
 
 N084 · Liquidity risk covers funding and market shortages; Operational risk covers system breakdowns, fat-finger errors, and misconduct, cut by straight-through processing.
 > 1 N: grid "4. Liquidity · 5. Operational (STP & BCP)" [F35, F36]
 
-N085 · Fourth, Legal risk — unenforceable contracts or netting — mitigated by master agreements like I-S-D-A, I-F-E-M-A, and I-C-O-M, plus Board resolutions.
+N085 · Legal risk, from unenforceable contracts or netting, is cut by master agreements like I-S-D-A, I-F-E-M-A, and I-C-O-M, plus Board resolutions.
 > 1 N: grid "6. Legal (ISDA / IFEMA / ICOM)" [F36]
 
-N086 · Finish the card with Country risk on E-C-G-C's seven-category scale, Sovereign risk of government default, and Systemic risk of market contagion.
+N086 · Finish with country risk, sovereign risk of government default, and systemic risk of market contagion.
 > 1 N: grid "7. Country · 8. Sovereign · 9. Systemic" [F37]
 
 N087 · One counter warning before we close: under R-B-I's twenty twenty-five Electronic Trading Platforms Directions, no platform may operate without prior R-B-I authorisation.
@@ -335,7 +341,10 @@ N099 · Look at the blank mind map for the trading desk. Name today's four branc
 N100 · Organisation, Three Offices, Dealer Limits, Forex Risks. You can now handle treasury organisation and dealer controls; full VaR comes later.
 > 1 M: full branch filled "Organisation · Three offices · Dealer limits · Forex risks"
 
-N101 · Homework: dollar plus twelve, buys eighteen, sells twenty-two at eighty-five; euro minus four at ninety-two; pound minus three at one-oh-eight. Find Overall N-O-P.
+N101 · Homework, in dollars: opening long twelve million, buy eighteen million, sell twenty-two million, rate eighty-five.
+> 1 S: homework card opens "USD (illustrative)"
+
+N101a · Euro short four million at ninety-two; pound short three million at one-oh-eight. Find the overall open position in crore.
 > 1 C: Homework card "USD +12+18−22 @85 · EUR −4 @92 · GBP −3 @108 → Overall NOP?"
 
 N102 · Before next class, think: when a bank's treasury needs overnight rupee cash at four p.m., which money-market instruments can it tap within minutes?

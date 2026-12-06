@@ -17,7 +17,7 @@ Sum 1 · Worked in Full: Covered Interest Arbitrage (Ch 2, N046–N050)
 * Total INR profit on USD 1,020,000: 1020000 × 0.43529412 = → ₹4,44,000.00.
 * Convert to USD at ₹84.8000: 444000 ÷ 84.8 = → USD 5,235.85.
 * Both methods match exactly: ₹4,44,000.00 / USD 5,235.85.
-* Commonest wrong answer (trap): Using annual rates 4% and 7% without halving for 6 months (1.07 and 1.04 instead of 1.035 and 1.02), which grossly overstates profit as USD 16,132.08.
+* Commonest wrong answer (trap): Using annual rates 4% and 7% without halving for 6 months (1.07 and 1.04 instead of 1.035 and 1.02), which grossly overstates profit as USD 19,905.66 (84,000,000 × 1.07 ÷ 84.8 − 1,040,000; review c1 L8).
 ________________
 Sum 2 · Faded Check: Parity Forward — Why Arbitrage Disappears (Ch 2, N051–N052)
 * Data (illustrative): Same borrowing (USD 1,000,000, 6 months, 4% USD, 7% INR, Spot ₹84.0000), but the 6-month forward rate is at exact Interest Rate Parity = ₹85.2353 [F18].
