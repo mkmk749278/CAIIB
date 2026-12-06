@@ -17,7 +17,7 @@ Compute the Macaulay Duration (in years, to 4 decimal places) of a 2-year annual
 Q4 · Calculate — Semi-annual Modified Duration & Price Change (No-option numerical)
 A semi-annual Government Security has a Macaulay Duration of 5.2000 years, YTM of 8.00% p.a., and current market price of ₹102.00. If market yields fall by 50 basis points, compute: (a) Modified Duration, and (b) approximate new bond price (to 2 decimal places).
 Q5 · Calculate — BPV / PV01 (No-option numerical)
-A bank holds ₹5 crore (market value) of a dated G-sec whose Modified Duration is 6.4000 years. Compute: (a) the BPV (PV01) of the position in rupees, and (b) the approximate rupee gain or loss if yields rise by 15 basis points.
+A bank holds ₹5 crore (market value) of a dated G-sec whose Modified Duration is 6.40. Compute: (a) the BPV (PV01) of the position in rupees, and (b) the approximate rupee gain or loss if yields rise by 15 basis points.
 Q6 · Compare — Convexity & Scope of Duration (MCQ)
 When market yields increase sharply (say by 200 bps) on an option-free fixed-coupon bond, how does the actual price decline compare with the decline predicted by Modified Duration alone?
 A) Actual price decline is larger than Modified Duration predicts
@@ -38,13 +38,16 @@ C) 2.75
 D) 2.55
 Q9 · Calculate (keyed-in)
 A 1-year bond, face value ₹100, pays an 8 % coupon half-yearly and yields 8 %. Find (a) its Macaulay duration in years and (b) its modified duration (4 decimals).
+Q10 · Compare (MCQ)
+Which bond has the longest Macaulay duration? A) 10-year zero-coupon bond at 8 % B) 10-year 8 % coupon bond at 8 % C) 10-year 8 % coupon bond at 10 % D) 5-year zero-coupon bond.
 Answers (one-line reasons)
 1. B — Macaulay Duration is always less than or equal to maturity and equals maturity only for a zero-coupon bond (including G-sec STRIPS) [F4, F25].
 2. B — Holding maturity constant, a lower coupon delivers less cash early, so the 6% bond (Bond Q) has a longer Macaulay Duration than the 9% bond [F5].
 3. 1.9091 years — Year 1 PV = 9.0909 (t×PV = 9.0909), Year 2 PV = 90.9091 (t×PV = 181.8182); 190.9091 ÷ 100 = 1.9091 [F2; numericals.md P1].
-4. (a) MD = 5.0000 years; (b) ₹104.55 — Semi-annual MD = 5.20 ÷ (1 + 0.08/2) = 5.20 ÷ 1.04 = 5.0000; yield falls 0.50% so price rises +2.50% (102 × 1.025 = ₹104.55) [F7, F8; numericals.md P2].
+4. (a) MD = 5.0000; (b) ₹104.55 — Semi-annual MD = 5.20 ÷ (1 + 0.08/2) = 5.20 ÷ 1.04 = 5.0000; yield falls 0.50% so price rises +2.50% (102 × 1.025 = ₹104.55) [F7, F8; numericals.md P2].
 5. (a) BPV = ₹32,000.00; (b) Loss of ₹4,80,000.00 — BPV = 5,00,00,000 × 6.40 × 0.0001 = ₹32,000; a 15 bps yield rise causes a loss of 32,000 × 15 = ₹4,80,000 [F12, F14; numericals.md P3].
 6. B — Because the price-yield curve is convex, for an option-free bond the actual price drop on a yield increase is smaller than the straight-line duration estimate [F10, F11].
 7. D — RBI's Commercial Banks – Miscellaneous (Second Amendment) Directions, 2026 (RBI/2026-27/294, 19 Oct 2026) deleted paragraph 37 with immediate effect, removing the 0.25% of net worth PV01 cap [F17, F18].
-8. C — Market-value-weighted average: (0.50 × 2.40) + (0.30 × 5.00) + (0.20 × 0.25) = 1.20 + 1.50 + 0.05 = 2.7500 years [F19; numericals.md Num 5 Q5].
-9. (a) 0.9808 years; (b) 0.9430 — PVs 3.8462 (t 0.5) and 96.1538 (t 1); Σ t×PV = 98.0769 ÷ 100 = 0.9808; MD = 0.9808 ÷ 1.04 [F2, F7; numericals.md P5].
+8. C — Market-value-weighted average: (0.50 × 2.40) + (0.30 × 5.00) + (0.20 × 0.25) = 1.20 + 1.50 + 0.05 = 2.75 [F19; numericals.md Num 5 Q5].
+9. (a) 0.9808 years; (b) 0.9430 — PVs 3.8462 (t 0.5) and 96.1538 (t 1); Σ t×PV = 98.0769 ÷ 100 = 0.9808; MD = 0.9808 ÷ 1.04 [F2, F7; numericals.md P4].
+10. A — a zero's duration equals its maturity (10 years); the coupon bonds are below 10 years, and the one at the higher yield is shorter still; the 5-year zero is 5 years [F4, F5, F29].

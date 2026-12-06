@@ -1,22 +1,22 @@
-# C06 · "Duration, modified duration, and BPV" · CLASS EDITION (script c2, with cue sheet)
-* Status: **c2** (2026-12-06): review c1 fixes applied (warm-up answers C05 homework without giving it away; Meera's desk continues; per-rupee framing of Bond B; duration drivers; immunisation; PV01 cap deletion trimmed; new greeting / goodbye; hand-over to C07; numbers to two decimals). Re-review c2 pending; do not voice until locked.
+# C06 · "Duration, modified duration, and BPV" · CLASS EDITION (script c3, with cue sheet)
+* Status: **c2** (2026-12-06): review c1 fixes applied (warm-up answers C05 homework without giving it away; Meera's desk continues; per-rupee framing of Bond B; duration drivers; immunisation; PV01 cap deletion trimmed; new greeting / goodbye; hand-over to C07; numbers to two decimals). Re-review c2 ADOPT WITH FIXES (0 H · 1 M · 8 L), all fixed: **c3 LOCKED** (2026-12-06).
 * Plan: course/bfm/C/plans_C.md §C06 (C5.3 duration part; 4 chapters: Macaulay duration as balance point, Modified duration & % price change, BPV/PV01, Portfolio duration & 5-question case; v3 addition: RBI/2026-27/294 PV01 cap removal trap). Course order v4: C05 → C06 → C07.
 * Syllabus: C5.3 Risk measures: VaR and duration (duration, modified duration, BPV/PV01, portfolio duration; VaR part is in B09).
 * Facts: `research/bfm/facts/C5.3_C06.md`, rows cited as [F1]–[F30]. Sums: `numericals.md` (every sum solved two ways on the basic calculator). Practice: `practice.md`. Map nodes: `map_nodes.md`.
 * Rule version (opening card): "RBI G-Sec Primer (1 Apr 2020), Q25–Q27 · RBI (Commercial Banks – Miscellaneous) Directions 2025, para 37 deleted by Second Amendment Directions 2026 (RBI/2026-27/294, 19 Oct 2026) · Capital Adequacy Directions 2025, Ch IV Sec D (market risk, today) · Market Risk Directions 2026 (issued 21 Sep 2026, effective 1 Apr 2027; duration method paras 47–50) · as at 31 December 2026".
-* Greeting / goodbye (c2, checked unused in greetings.md): greeting "Lovely to have you here, everyone. Last class we priced a bond; today we find out how far that price can swing."; goodbye "That's bond risk, measured in years and in rupees. Enjoy a quiet break, and we'll meet the people who set the limits next class."
+* Greeting / goodbye (c2, checked unused in greetings.md): greeting "Lovely to see you all. Last class we priced a bond; today we find out how far that price can swing."; goodbye "That's bond risk, measured in years and in rupees. Enjoy a quiet break, and we'll meet the people who set the limits next class."
 * Story: Meera, South Bank's illustrative G-sec dealer in Chennai (continuing from C04b–C05). Two three-year bonds, face value ₹100, sit on her screen: Bond A pays an 8 % annual coupon (price ₹100); Bond B is a three-year zero-coupon bond (price ₹79.38). Both yield 8 %. Market yields jump one percentage point: per rupee invested, which falls more? All names, rates and amounts illustrative.
 * Holds: questions at least 3 s; one-step sums 8 s; "your turn" 15 s; map 3–5 s per node.
 * Say it right: "Macaulay" as "muh-KAW-lee"; "M-D" for Modified Duration; "B-P-V" for Basis Point Value; "P-V-zero-one" for PV01; "G-sec" for Government Security; "Y-T-M" for Yield to Maturity; "bips" or "basis points" for bps; "STRIPS" as "strips".
 * Not in this video: VaR methods and scaling (B09); treasury stop-loss limits, horizontal/vertical disallowance sums, and investment classification rules (C07); full balance-sheet Duration Gap Analysis (D06/D06b); derivatives hedging and full rupee derivative rules (C08/C09b).
-* Length (c2): 95 spoken lines, 1,848 spoken words ÷ 140 wpm + 113 s holds ≈ 15.08 min; 0 lines > 25 words.
+* Length (c3): 95 spoken lines, 1,837 spoken words ÷ 140 wpm + 108 s holds ≈ 14.92 min; 0 lines > 25 words.
 * Cue sheet: S scene · N note · G glow · M map · C card · B board mark · H hold. Picture: the price-yield see-saw with a moving pivot (duration = where the pivot sits); weighted cash-flow blocks on a timeline.
 
 ---
 
 ## Warm-up
 
-N001 · [warmly] Lovely to have you here, everyone. Last class we priced a bond; today we find out how far that price can swing.
+N001 · [warmly] Lovely to see you all. Last class we priced a bond; today we find out how far that price can swing.
 > 0 C: rule-version card · 1 S: notebook page; title "Duration, modified duration, and BPV"
 
 N002 · Notifications on silent, pen ready. First, last class's homework: the seven point two per cent G-sec at one-oh-one twenty, ninety days on.
@@ -38,7 +38,7 @@ N007 · Today: duration, modified duration and B-P-V, all on your basic calculat
 > 1 N: goal line "Goal: D → MD → %ΔP → BPV → Portfolio"
 
 N008 · Remember last class's question? Back to Meera's desk at South Bank. Two three-year bonds sit on her screen, all numbers illustrative.
-> 1 S: treasury desk screen; label "Ananya · Chennai · illustrative"
+> 1 S: treasury desk screen; label "Meera · South Bank treasury, Chennai · illustrative"
 
 N009 · Bond A pays an eight per cent annual coupon. Bond B is a zero-coupon bond. Both yield eight per cent.
 > 1 C: two cards "Bond A: 3-yr, 8% coupon, YTM 8%" · "Bond B: 3-yr, 0% coupon, YTM 8%" · N: "Face value ₹100 · A price ₹100 · B price ₹79.38"
@@ -76,7 +76,7 @@ N019a · Two more levers: a longer maturity lengthens duration, and a higher yie
 > 1 C: card "D ↑ when: maturity ↑ · coupon ↓ · yield ↓ · longer D → bigger price swing" [F29]
 
 N020 · Now Bond A's exact duration, by the table method: face value one hundred, coupon and yield both eight per cent.
-> 1 SS: 4-column table "Year | Cash Flow | PV at 8% | t × PV" · 2 N: "Bond A: FV ₹100, c = 8%, y = 8%, Price = ₹100" · then 1 S: calculator keypad showing "÷ 1.08"
+> 1 S: 4-column table "Year | Cash Flow | PV at 8% | t × PV" · 2 N: "Bond A: FV ₹100, c = 8%, y = 8%, Price = ₹100" · then 1 S: calculator keypad showing "÷ 1.08"
 
 N022 · Year one pays eight rupees. Eight divided by one point zero eight: about seven point four one.
 > 1 S: keys "8 ÷ 1.08 = 7.4074" · 2 N: row 1 "1 | 8 | 7.4074 | 7.4074"
@@ -142,7 +142,7 @@ N040 · And Bond B? Three divided by one point zero eight gives an M-D of about 
 > 1 S: keys "3 ÷ 1.08 = 2.7778" · 2 N: "Bond B MD = 2.7778 → −2.7778%" · 3 G: glow on "Bond B falls more"
 
 N041 · Remember my opening question? Per rupee invested, Bond B falls more: about two point seven eight per cent, against Bond A's two point five eight.
-> 1 N: "Opening settled: Bond B hurts more ✓"
+> 1 N: "Opening settled: per ₹ invested, the zero falls more ✓ (−2.78 % vs −2.58 %) · per bond held: B ₹79.38 × 2.78 % ≈ ₹2.21 < A ₹2.58" [F7, F8]
 
 N042 · Now the exam's favourite trap. Write this down: for half-yearly G-secs, divide the yield by two inside the bracket.
 > 1 C: trap card "Wrong: D ÷ (1 + y) | Right: D ÷ (1 + y/2)" [F7, F23]
@@ -160,7 +160,7 @@ N046 · About four point zero six. Watch the trap: divide by one point zero seve
 > 1 S: keys "4.2 ÷ 1.035 = 4.0580" · 2 N: "MD = 4.0580 ✓ (not 3.9252)" [F7] · 3 M: map node "Modified duration"
 
 N047 · Yield rises forty basis points. Multiply M-D by zero point four: the price falls about one point six two per cent.
-> 1 S: keys "4.0580 × 0.40 = 1.6232" · 2 N: "%ΔP = −1.6232% (price falls)" [F8] · N: "a 0.16 % price change may be written '16 bps of price' (book style)"
+> 1 S: keys "4.0580 × 0.40 = 1.6232" · 2 N: "%ΔP = −1.6232% (price falls)" [F8] · N: "−1.62 % of price may be written '162 bps of price' (book style)"
 
 N048 · One quick reality check on our see-saw analogy: the real price-yield line is curved, not straight. That curve is called convexity.
 > 1 C: card "Convexity: price-yield is curved, not straight" [F10, F11] · N: "MD = first-order measure; convexity = second-order correction"
@@ -216,19 +216,19 @@ N062 · Watch the commonest slip: forgetting one zero and multiplying by zero po
 > 1 C: error-analysis note "0.0001 = 0.01% (1 bps), not 0.001 (10 bps)" [F12]
 
 N063a · Older notes say R-B-I caps gross P-V-zero-one on rupee derivatives at zero point two five per cent of net worth.
-> 1 C: trap card "Rule update · 19 Oct 2026: gross PV01 ≤ 0.25 % of net worth (non-option rupee derivatives) ✗ deleted" [F16, F17]
+> 1 C: trap card "Rule update · 19 Oct 2026: gross PV01 ≤ 0.25 % of net worth (non-option rupee derivatives) ✗ deleted" [F17]
 
 N064 · That cap was deleted on nineteen October twenty twenty-six. P-V-zero-one stays, but under the bank's Board-approved limits.
 > 1 N: "RBI/2026-27/294 (19 Oct 2026): para 37 deleted" [F18] · then 1 N: "Internal Board limits stay; 0.25% cap gone" [F16, F18]
 
 N066 · Pause check for chapter three. First: two desks, B-P-V twenty thousand and forty thousand. Rates rise ten basis points. Which loses more?
-> 1 S: pause card "Ch 3 Check · Q1: Higher PV01 → ? volatility" · H: 3 s
+> 1 S: pause card "Ch 3 Check · Q1: Desk BPV ₹20,000 vs ₹40,000 · rates +10 bps → which loses more?" · H: 3 s
 
 N066a · Second: does R-B-I's zero point two five per cent P-V-zero-one cap apply on thirty-one December twenty twenty-six?
 > 1 S: add "Q2: 0.25% cap on 31 Dec 2026?" · H: 3 s
 
 N067 · The forty-thousand desk: it loses four lakh against two lakh, because higher B-P-V means more rupees per basis point.
-> 1 N: "Q1: Higher ✓" [F15]
+> 1 N: "Q1: ₹40,000 desk loses ₹4,00,000 vs ₹2,00,000 ✓ · higher BPV = more rupees per bp" [F14, F15]
 
 N067a · And no, R-B-I deleted that zero point two five per cent cap on nineteen October twenty twenty-six.
 > 1 N: "Q2: No, deleted 19 Oct 2026 ✓" [F18] · 2 C: summary strip "Ch 3: BPV = MV × MD × 0.0001"
@@ -251,9 +251,9 @@ N072 · Let's walk through a five-question exam case on Meera's ten-crore G-sec 
 > 1 S: case table "Desk total ₹10 cr · X: ₹5 cr, MD 2.40 · Y: ₹3 cr, MD 5.00 · Z: ₹2 cr, MD 8.00"
 
 N073 · Bond Y: three crore, M-D five. Bond Z: two crore, M-D eight. The weights are half, three-tenths and one-fifth.
-> 1 S: "Case Q1: weights of X, Y, Z?" · H: 5 s · then 1 N: "Q1: 0.50, 0.30, 0.20 ✓"
+> 1 S: "Case Q1: weights" · N: "Q1: weights 0.50 · 0.30 · 0.20 ✓"
 
-N075 · Question two: compute portfolio modified duration. Multiply each weight by its M-D and add. Take ten seconds.
+N075 · Question two: compute portfolio modified duration. Multiply each weight by its M-D and add. Take eight seconds.
 > 1 S: "Case Q2: Portfolio MD = ?" · H: 8 s
 
 N076 · Four point three. Point five times two point four gives one point two; point three times five gives one point five.
@@ -281,17 +281,17 @@ N082 · Two point seven five. One point two plus one point five plus zero point 
 > 1 S: keys "1.20 + 1.50 + 0.05 = 2.75" · 2 N: "Q5: New MD = 2.7500 ✓" [F19] · 3 M: map node "Portfolio duration"
 
 N082a · One more use. To protect a two-year holding, keep the portfolio's duration at two years, and rebalance as time shortens it.
-> 1 C: card "Immunisation: portfolio duration = holding period · rebalance as time passes" [F30]
+> 1 C: card "Immunisation: portfolio duration = holding period · rebalance as time passes" [F26, F30]
 
 N083 · That's how desks cut risk before a rate hike. R-B-I's market-risk capital uses the same modified-duration idea, which we meet next class.
-> 1 N: "Duration method: 15 time bands · 3 zones · yield shifts 0.6–1.0 pp · 5 % vertical disallowance · today Capital Adequacy Directions 2025 Ch IV Sec D · from 1 Apr 2027 Market Risk Directions 2026 paras 47–50" [F20, F21]
+> 1 N: "Duration method: 15 time bands · 3 zones · yield shifts 0.6–1.0 pp · 5 % vertical disallowance · today Capital Adequacy Directions 2025 Ch IV Sec D · from 1 Apr 2027 Market Risk Directions 2026 paras 47–50" [F21]
 
 ## Close
 
-N084 · Quick mixed check before we close. One: a semi-annual bond has D equal to six and Y-T-M ten per cent. What divides six?
+N084 · Mixed check before we close. One: semi-annual, D six, Y-T-M ten per cent. What divides six? Two: a four-year zero's duration?
 > 1 S: mixed-check card "1) Semi-annual D=6, YTM=10% → divisor? 2) Zero-coupon 4-yr → D?" · H: 5 s
 
-N085 · One point zero five. Two: a four-year zero-coupon bond has Macaulay duration of four years. Three: B-P-V measures a move of how many basis points?
+N085 · One point zero five, and four years. Three: B-P-V measures a move of how many basis points?
 > 1 N: "1) 1.05 ✓ [F7] · 2) 4 years ✓ [F4]" · 2 S: "3) BPV = ? bps" · H: 3 s
 
 N086 · One basis point. Now the blank map for our bond branch. Say the four nodes aloud from memory before they appear.
@@ -300,8 +300,8 @@ N086 · One basis point. Now the blank map for our bond branch. Say the four nod
 N087 · Macaulay duration, modified duration, B-P-V, and portfolio duration. You can now measure a bond's risk in years, in per cent, and in rupees.
 > 1 S: full branch 6 revealed "Bonds: duration · MD · BPV · portfolio MD" · 2 C: "You can now (C5.3): D, MD, %ΔP, BPV, Portfolio MD, immunisation"
 
-N087a · Value at Risk waits for the risk module, and duration gap for the whole balance sheet comes in Module D.
-> 1 C: scope card "VaR → risk module · duration gap → Module D"
+N087a · Value at Risk you met in the risk module; duration gap for the whole balance sheet comes in Module D.
+> 1 C: scope card "VaR: done in the risk module (B09) · duration gap → Module D (D06)"
 
 N088 · Tonight's homework: a ten-crore bond has M-D four point five. Yields rise ten basis points. Find its B-P-V and the rupee loss.
 > 1 C: homework card "Homework: ₹10 cr bond, MD 4.5, +10 bps → BPV & loss?"
