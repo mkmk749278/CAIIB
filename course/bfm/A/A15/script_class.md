@@ -1,6 +1,6 @@
 # A15 · "When the money doesn't come" · CLASS EDITION (script c3, with cue sheet)
 
-- **Status**: **c3 locked**, 2026-11-22: re-review c2 ADOPT WITH FIXES (0 H, 1 M, 9 L); M1 and the Lows applied
+- **Status**: **c4 locked**, 2026-12-06: IIBF-book check (`c4_changes.md`: cue-only trap note on N058a, Exchange Fluctuation Risk Cover not offered; voice page unchanged). **c3 locked**, 2026-11-22: re-review c2 ADOPT WITH FIXES (0 H, 1 M, 9 L); M1 and the Lows applied
   (ack at the end of `review_c2.md`). c2: every High and Medium of the three c1 reviews fixed (`review_ack_c1.md`). c1, 2026-11-22. Standard style (`course/spec/lesson_spec.md`): one question per idea, one pause check per
   chapter, at most one light line per chapter, plain words; 12–15 min.
 - **Plan**: `course/bfm/A/plans_A.md` §A15 (v4 split: A15 = A7.1–A7.5; A15b = bank covers, claims, EXIM Bank).
@@ -257,7 +257,7 @@ N033 · How much political cover for each country? For most, open cover: no limi
 > 1 C: card "open cover: most countries, no limit on political-risk cover · restricted cover: Group I revolving limits (normally a year) · Group II specific approval, case by case · off-cover: no cover at all (e.g. Pakistan, short-term, since 12 May 2025)" [F9] · 2 N: "cover status ≠ grade · not the old word 'restricted'"
 
 N058a · Not covered: quality disputes, the exporter's own fault, exchange-rate losses, and damage to goods.
-> 1 C: card "NOT covered: commercial / quality disputes (unless a court decree abroad) · exporter's own default · exchange fluctuation · goods' loss or damage · agent's or collecting bank's default · buyer's failure to get import or exchange permits" [F19]
+> 1 C: card "NOT covered: commercial / quality disputes (unless a court decree abroad) · exporter's own default · exchange fluctuation · goods' loss or damage · agent's or collecting bank's default · buyer's failure to get import or exchange permits" [F19] · 2 N (c4, cue only): "old 'Exchange Fluctuation Risk Cover' (book) ✗ · not on ECGC's 2026 list · hedge with a forward ✓" [F37]
 
 N058b · And two sly ones. The buyer fails to get his own import permit: not covered. The collecting bank or agent defaults: not covered.
 > 1 C: trap card "new import ban by the government ✓ covered · buyer fails to get his own permit ✗ · collecting bank / agent defaults ✗" [F18, F19]
