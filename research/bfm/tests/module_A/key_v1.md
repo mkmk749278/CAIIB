@@ -599,7 +599,7 @@ Source: FEM (Export and Import of Goods and Services) Regulations, 2026 (FEMA 23
 
 **Q127. B** [A3.5 | compare | A-NRI]  
 Reason: NRE: inward remittances, repatriable; NRO: any person resident outside India, bona fide rupee transactions, repatriation of current income and USD 1 million per FY.  
-Source: RBI Master Direction - Deposits and Accounts (FEMA) and FEM (Deposit) Regulations, 2016: https://rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=10198 ; https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=10325 (paras 4, 6)
+Source: RBI Master Direction - Deposits and Accounts (FEMA) and FEM (Deposit) Regulations, 2016: https://rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=10198 ; https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=10325 (paras 4, 6). v1.1 (2026-12-06): option E changed: the old E (rent into NRE) is also true under Schedule 1 of the Deposit Regulations if the income is current and tax-paid, so the question had two right answers.
 
 **Q128. D** [A3.5 | apply | A-NRI]  
 Reason: NRE para 4.3: joint with resident relative on 'former or survivor' basis; resident relative operates only as PoA holder during NRI's lifetime.  

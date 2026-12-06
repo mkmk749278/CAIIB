@@ -1024,7 +1024,7 @@ Tags show the syllabus sub-topic id (A1.1 to A10.7), the question form, and for 
    B. NRE balances are freely repatriable; NRO is for bona fide rupee transactions in India, repatriable only for current income and up to USD 1 million per financial year
    C. NRO can be opened only by NRIs; NRE by any non-resident
    D. NRE accounts can hold foreign currency
-   E. Local rupee income such as rent can be credited to an NRE account
+   E. NRO balances are freely repatriable without any limit
 
 **Q128.** [A3.5 | apply | A-NRI] An NRI wants to open an NRE savings account jointly with his resident mother. Under FEMA this is:
 
