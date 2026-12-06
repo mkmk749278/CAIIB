@@ -1,6 +1,6 @@
 # A15b · "Who covers the lender?" · CLASS EDITION (script c3, with cue sheet)
 
-- **Status**: **c4 (2026-12-06, exam test v1 Q87)**: N042 claim clock corrected to "within six months of the Report of Default" (ECGC WT-PC / WT-PS pages; WT-PS cover cl. 12(c), proviso (d)); card, F40; `c4_changes.md`. Earlier **c4 locked**, 2026-12-02: IIBF-book check (`research/bfm/depth/book_check_A7.md`): old 'WTPS 90–95 %' on the ECIB trap card (S2); cue sheet only, spoken lines and voice page unchanged. **c3**, 2026-11-22: re-review c2 ADOPT (0 H, 0 M, 7 L); Lows applied (ack at the end of
+- **Status**: **c4 (2026-12-06, exam test v1 Q87)**: N042 claim clock corrected to "within six months of the Report of Default" (ECGC WT-PC / WT-PS pages; WT-PS cover cl. 12(c), proviso (d)); card, F40; `c4_changes.md`; voice page https://claude.ai/artifact/5NqnK1VgeQVCfNxihjocDz. Earlier **c4 locked**, 2026-12-02: IIBF-book check (`research/bfm/depth/book_check_A7.md`): old 'WTPS 90–95 %' on the ECIB trap card (S2); cue sheet only, spoken lines and voice page unchanged. **c3**, 2026-11-22: re-review c2 ADOPT (0 H, 0 M, 7 L); Lows applied (ack at the end of
   `review_c2.md`). c2: every High and Medium of the three c1 reviews fixed, most Lows applied
   (`review_ack_c1.md`). c1, 2026-11-22. Standard style (`course/spec/lesson_spec.md`): one question per idea, one pause
   check per chapter, at most one light line per chapter, plain words; 12–15 min.
