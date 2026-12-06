@@ -94,7 +94,7 @@ Unit files: `book_check_A1.md` … `book_check_A8.md`, `book_check_A9-A10.md`, `
 **Overall:** no scope gap anywhere. Our lessons are deeper and more current than the 2023 book almost everywhere. The
 book's value is (1) a short list of missed sub-points, (2) **trap cards** for its now-old figures, (3) a few kinds of sum.
 
-**c4 queue for locked Module A lessons** (each item is in its unit file; check the primary source first):
+**c4 queue for locked Module A lessons** (each item is in its unit file; check the primary source first). **Done 2026-12-06** (each lesson's `c4_changes.md`; A07 waits for the freeze re-stamp):
 | Lesson | Fixes |
 |---|---|
 | A02 | correspondent services split account / non-account; FATF R.13 / no shell banks; Vostro and Exchange House rules; trap "CHAPS net ✗" |
