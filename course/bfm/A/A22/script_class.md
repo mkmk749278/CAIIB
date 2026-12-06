@@ -1,19 +1,19 @@
 # A22 · "The paper trail goes digital" · CLASS EDITION (script c1, with cue sheet)
 
 
-- **Status**: **c1 GEMINI DRAFT, spot-checked, full review pending** (owner, 2026-11-24: "save as drafts, check later"). Not locked: do not voice until reviewed.
+- **Status**: **c2 (2026-12-06): every review c1 finding applied (2 H, 6 M, 10 L); re-review c2 pending. Do not voice until ADOPT.**
 - **Plan**: `course/bfm/A/plans_A.md` §A22 (new in v3; all 7 v3 additions covered). Course order v4: A21 → **A22** → AR.
 - **Syllabus**: A10.1 (digitisation overview and evolution), A10.2 (benefits and limitations), A10.3 (digital platforms), A10.4 (fintech and evolution), A10.5 (delivery channels under fintech), A10.6 (sample process of international trade using blockchain), A10.7 (challenges in fintech).
-- **Facts**: `A22_fact_sheet.md`, rows cited as [F1]–[F50]. Numericals: `A22_numericals.md` (none). Practice: `A22_practice.md`.
-- **Rule version (opening card)**: "Swift CBPR+ ISO 20022 (coexistence ended 22 Nov 2025; SR 2026) · Swift GPI · ICC eUCP 2.1, eURC 1.1, URDTT 1.0 · UK Electronic Trade Documents Act 2023 · RBI (TReDS) Directions, 2026 (23 Jun 2026) · RBI Regulatory Sandbox Framework (28 Feb 2024) · RBI Payment Aggregators MD (15 Sep 2025) · RBI Payment Systems Report (Dec 2025, pub. May 2026) · MoF/PIB UPI Global (30 Oct 2026) · BIS CPMI G20 Roadmap · as at 31 December 2026".
-- **Greeting / goodbye** (new, verified unused in `course/bfm/greetings.md`): greeting "Hello everyone, glad to have you with me. Today, the paper trail goes digital, and we see what actually changes."; goodbye "That wraps up our final topic in this module. Step away from the screen, rest well, and I'll see you in the revision class."
+- **Facts**: `research/bfm/facts/A10.1-A10.7_A22.md`, rows cited as [F1]–[F57]. Numericals: `numericals.md` (none). Practice: `practice.md`.
+- **Rule version (opening card)**: "Swift CBPR+ ISO 20022 (coexistence ended 22 Nov 2025; SR 2026) · Swift GPI · ICC eUCP 2.1, eURC 1.1, URDTT 1.0 · UK Electronic Trade Documents Act 2023 · RBI (TReDS) Directions, 2026 (23 Jun 2026) · RBI Regulatory Sandbox Framework (28 Feb 2024) · RBI Payment Aggregators MD (15 Sep 2025) · RBI Payment Systems Report (Dec 2025, pub. May 2026) · RBI FX-Retail (A.P. (DIR), 20 Jun 2019) · BIS CPMI G20 Roadmap · as at 31 December 2026".
+- **Greeting / goodbye** (new, verified unused in `course/bfm/greetings.md`): greeting "Hello everyone, glad to have you with me. Today, the courier envelope turns into data, and we see what really changes."; goodbye "That wraps up our final topic in this module. Step away from the screen, rest well, and I'll see you in the revision class."
 - **Story**: Meena, a Tiruppur garment exporter (illustrative, continuing the export thread from A07–A08). Last year her export documents travelled by courier and her letter of credit took days to check. This year her bank offers the same letter of credit on a permissioned shared ledger. All names, shipments, and amounts are illustrative.
 - **Not settled**: IBBIC (2021, 15 banks) is secondary-only and omitted from spoken script (listed under Facts needed); UNCITRAL MLETR full page and eUCP 2.1 exact effective date on verify list.
 - **Holds**: questions at least 3 s; pause-check items 3–5 s; blank-map recall 5 s.
 - **Say it right**: "SWIFT" as a word; "g-p-i" as letters; "U-E-T-R" as letters; "I-S-O two-zero-zero-two-two"; "e-U-C-P two point one"; "e-U-R-C one point one"; "S-F-M-S"; "I-D-R-B-T"; "IF-tas" for IFTAS; "T-Reds" for TReDS; "I-T-F-S"; "U-P-I"; "D-L-T"; "C-B-D-C"; "F-A-T-F".
 - **Not in this video**: SWIFT/CHIPS/Fedwire/Nostro-Vostro basics (A02); UCP 600 document rules (A08–A09); domestic payment basics (JAIIB PPB); GIFT City IBU licensing (A20); FEMA and FEDAI governance (A21).
-- **Length**: 1,983 spoken words + ~2.2 min of holds ≈ 15.4 min at 150 wpm, 16.3 min at 140 wpm. Chapters: warm-up (~1.1 min) · 1 from telex to ISO 20022 and e-documents (~3.4 min) · 2 platforms, fintech and delivery channels (~4.0 min) · 3 a trade deal on blockchain (~3.0 min) · 4 benefits, limits and challenges (~2.5 min) · close (~1.4 min).
-- **Cue sheet**: S scene · N note · G glow · M map · C card · B board mark · H hold. Picture: Meena's **trade journey** digitised — in chapter 1 a **timeline pipe** (telex → MT → ISO 20022 + gpi + eUCP); in chapter 2 a **platform hub** (SFMS/IFTAS, TReDS, ITFS, Sandbox, UPI Global, Nexus); in chapter 3 a **six-block shared ledger** mirroring the paper LC relay; in chapter 4 a **balance scale** (benefits vs limits and challenges).
+- **Length (c2)**: 1969 spoken words in 109 lines (0 over 25) + 83 s of holds ≈ 14.5 min at 150 wpm. Chapters: warm-up · 1 telex to ISO 20022 and e-documents · 2 platforms, fintech and channels · 3 a trade deal on blockchain · 4 benefits, limits and challenges · close.
+- **Cue sheet**: S scene · N note · G glow · M map · C card · B board mark · H hold. Picture: Meena's **trade journey** digitised — in chapter 1 a **timeline pipe** (telex → MT → ISO 20022 + gpi + eUCP); in chapter 2 a **platform hub** (bank portals, EDPMS/IDPMS/FIRMS, SFMS/IFTAS, TReDS, ITFS, FX-Retail, Sandbox, UPI abroad, Nexus) and the **four engines** (AI, big data, RPA, blockchain); in chapter 3 a **six-block shared ledger** mirroring the paper LC relay; in chapter 4 a **balance scale** (benefits vs limits and challenges).
 
 
 ---
@@ -22,7 +22,7 @@
 ## Warm-up
 
 
-N001 · [warmly] Hello everyone, glad to have you with me. Today, the paper trail goes digital, and we see what actually changes.
+N001 · [warmly] Hello everyone, glad to have you with me. Today, the courier envelope turns into data, and we see what really changes.
 > 0 C: rule-version card · 1 S: notebook page; title "Technology in international banking"
 
 
@@ -46,10 +46,6 @@ N006 · Why does this unit matter? Blockchain technology was tested in July twen
 > 1 C: exam-signal card "Blockchain tested: Jul 2024; Jun 2026 (×2)"
 
 
-N007 · No sums today, no heavy jargon. Stay with me, and you will trace a full digital trade deal cleanly.
-> 1 N: "Goal: messaging → platforms → blockchain LC → balance scale"
-
-
 ## Opening
 
 
@@ -65,23 +61,15 @@ N010 · Here is my question. Does a shared ledger speed up trade and replace SWI
 > 1 S: two buttons "replaces SWIFT & speeds up" · "just a buzzword" · H: 3 s
 
 
-N011 · Hold your answer. By chapter three, you will see what the ledger speeds up and what still needs banking rails.
-> 1 G: both buttons dim into the margin
-
-
 ## Chapter 1 · From telex to ISO 20022 and e-documents
 
 
-N012 · Chapter one: how international banking moved from telex messages to structured data and electronic trade documents.
+N012 · Chapter one: from telex to structured data and electronic documents.
 > 1 S: chapter title "1 · From telex to ISO 20022 & e-documents" · 2 S: horizontal timeline pipe
 
 
-N013 · For decades, cross-border banks sent legacy M-T messages over SWIFT, a Belgian member-owned cooperative connecting over eleven thousand institutions.
-> 1 S: timeline node 1 "Telex → SWIFT MT (MT103)" · 2 C: card "SWIFT: Belgian cooperative · >11,000 FIs" [F1, F5]
-
-
-N014 · The National Bank of Belgium is SWIFT's lead overseer, and RBI sits on the SWIFT Oversight Forum.
-> 1 N: "Lead overseer: NBB · RBI on SWIFT Oversight Forum" [F2]
+N013 · For decades, cross-border banks sent M-T messages over SWIFT, a Belgian member-owned cooperative linking thousands of banks in over two hundred countries.
+> 1 S: timeline node 1 "Telex → SWIFT MT (MT103)" · 2 C: card "SWIFT: Belgian cooperative (1973) · 200+ countries · lead overseer NBB · RBI on SWIFT Oversight Forum" [F2] [F1, F5]
 
 
 N015 · Legacy M-T messages had cramped text fields. So banking adopted I-S-O two-zero-zero-two-two, an open standard from I-S-O committee T-C sixty-eight.
@@ -93,11 +81,7 @@ N016 · India's Next Generation R-T-G-S adopted I-S-O two-zero-zero-two-two in D
 
 
 N017 · On SWIFT, coexistence between M-T and I-S-O two-zero-zero-two-two began in March twenty twenty-three and ended on twenty-second November twenty twenty-five.
-> 1 C: timeline card "CBPR+ coexistence: Mar 2023 → ended 22 Nov 2025 (>98% adoption)" [F5, F6] · 2 B: box "22 Nov 2025"
-
-
-N018 · Structured fields for town and country also support anti-money laundering screening and F-A-T-F Recommendation sixteen under the twenty twenty-six release.
-> 1 N: "SR 2026: structured/hybrid postal addresses → FATF Rec 16" [F7]
+> 1 C: timeline card "CBPR+ coexistence: Mar 2023 → ended 22 Nov 2025 (≈ 97 % ISO on cutover eve)" [F5, F6] · 2 B: box "22 Nov 2025" · 3 N: "SR 2026: structured addresses → FATF Rec 16" [F7]
 
 
 N019 · Next is SWIFT g-p-i, Global Payments Innovation, which brought courier-style tracking to international wires.
@@ -159,7 +143,7 @@ N032 · No, it supplements U-C-P six hundred. One thing from chapter one: I-S-O 
 ## Chapter 2 · Platforms, fintech and delivery channels
 
 
-N033 · Chapter two: digital platforms, fintech rules, and delivery channels. First, quick recall from chapter one.
+N033 · Chapter two: platforms, fintech and channels. First, a recall from chapter one.
 > 1 S: chapter title "2 · Platforms, fintech & delivery channels"
 
 
@@ -170,8 +154,15 @@ N034 · Which SWIFT g-p-i feature lets a bank halt a fraudulent or erroneous pay
 N035 · Stop and Recall. Good. Now let us map India's banking platforms on our hub picture.
 > 1 N: "Stop and Recall ✓" [F9] · 2 S: central platform hub diagram · 3 M: node "platforms"
 
+N035a · Start with what customers see: bank portals for online inward and outward remittances, trade finance, and live forex dealing.
+> 1 S: hub spoke "Bank portals: remittances · trade finance · live FX" [F51]
 
-N036 · First, S-F-M-S, Structured Financial Messaging System, India's domestic messaging standard over INFINET in a four-tier architecture carrying R-T-G-S and N-E-F-T.
+
+N035b · Behind them sit R-B-I's reporting platforms: E-D-P-M-S for exports, I-D-P-M-S for imports, and FIRMS for foreign investment.
+> 1 N: "RBI platforms: EDPMS (exports) · IDPMS (imports) · FIRMS (FDI)" [F51] · 2 C: trap card "Services not in EDPMS / IDPMS ✗ (old book) → services in EDPMS; service imports > ₹10 lakh (non-individuals) in IDPMS" [F51]
+
+
+N036 · First, S-F-M-S, India's domestic financial messaging system over INFINET, with four tiers, carrying R-T-G-S and N-E-F-T.
 > 1 C: names-first card "SFMS over INFINET · 4-tier · carries RTGS & NEFT" [F17]
 
 
@@ -179,23 +170,19 @@ N037 · Many officers think I-D-R-B-T still runs S-F-M-S. Is that still true?
 > 1 N: thought bubble "IDRBT operates SFMS?" · H: 3 s
 
 
-N038 · No. I-D-R-B-T, set up by RBI in nineteen ninety-six, built S-F-M-S. Today, RBI's wholly owned subsidiary I-F-T-A-S operates it round the clock.
-> 1 B: strike thought bubble · 2 C: trap card "Built by: IDRBT (1996) | Operated 24×7 by: IFTAS (RBI subsidiary)" [F15, F16]
+N038 · No. I-D-R-B-T, a society R-B-I set up in nineteen ninety-six, built S-F-M-S. R-B-I's subsidiary I-F-T-A-S runs it today.
+> 1 B: strike thought bubble · 2 C: trap card "Built by: IDRBT (1996, a society; RBI subsidiary ✗) | Run 24×7 by: IFTAS (wholly owned RBI subsidiary ✓)" [F15, F16, F57]
 
 
 N039 · Write this down: I-D-R-B-T initiated Indian banking blockchain work with its January twenty seventeen White Paper and domestic sight-L-C proof of concept.
 > 1 C: card "IDRBT Jan 2017: Blockchain White Paper & sight-LC PoC · Jan 2019 Blueprint" [F23] · 2 B: box "IDRBT Jan 2017"
 
 
-N040 · RBI also records early bank pilots: Axis Bank's Ripple payments in twenty seventeen and H-S-B-C India's trade deal with Reliance in twenty eighteen.
-> 1 N: "Pilots: Axis/Ripple (Nov 2017) · HSBC-Reliance trade (Nov 2018)" [F24]
-
-
 N041 · Next platform: T-ReDS, Trade Receivables Discounting System, an RBI-authorised electronic network under the Payment and Settlement Systems Act for M-S-M-E invoices.
 > 1 C: names-first card "TReDS: RBI (TReDS) Directions, 2026 (23 Jun 2026)" [F18]
 
 
-N042 · RBI's June twenty twenty-six T-ReDS Master Direction requires twenty-five crore minimum net worth and includes sellers, buyers, financiers, insurers, and credit guarantee trusts.
+N042 · R-B-I's June twenty twenty-six T-ReDS Directions need an operator net worth of twenty-five crore, and admit sellers, buyers, financiers, insurers, and the credit guarantee trust.
 > 1 N: "Min net worth: ₹25 cr · Sellers, buyers, financiers, insurers, CGFSF" [F19]
 
 
@@ -207,20 +194,27 @@ N044 · For cross-border receivables at GIFT City, I-F-S-C-A regulates I-T-F-S p
 > 1 N: "IFSCA ITFS (GIFT IFSC, rev. Dec 2024): global factoring, forfaiting, LC discounting" [F21]
 
 
-N045 · In interbank forex, C-C-I-L acts as Qualified Central Counterparty, settling U-S-D-I-N-R via Payment-versus-Payment and cross-currency trades through C-L-S Bank.
-> 1 N: "CCIL (QCCP, 2001): USD/INR PvP · cross-currency via CLS" [F22]
+N045 · For small customers, R-B-I's F-X Retail platform, run by C-C-I-L since August twenty nineteen, lets them buy dollars at live market rates.
+> 1 N: "FX-Retail (CCIL, live 5 Aug 2019): individuals & MSMEs buy USD at market rates" [F53]
 
 
 N046 · Now fintech. RBI groups FinTech into five areas: payments, lending, market provisioning, investment management, and data analytics, built on India Stack.
 > 1 C: card "FinTech: 5 areas · India Stack DPI" [F26, F27] · 2 M: node "fintech and channels"
 
+N046a · Fintech came in waves. The first rode the transatlantic telegraph cable of eighteen sixty-six; banking itself stayed on paper.
+> 1 C: card "FinTech 1.0: cable 1866" [F54]
+
+
+N046b · The digital wave began with the first cash machine in nineteen sixty-seven; SWIFT followed in nineteen seventy-three.
+> 1 N: "FinTech 2.0: digital (ATM 1967 · SWIFT 1973)" · 2 C: trap card "SWIFT est. 1967 ✗ → 1973 ✓" [F54]
+
+
+N046c · After the two thousand eight crisis, start-ups and mobile money took over, and countries like India leapt ahead.
+> 1 N: "FinTech 3.0: post-2008 start-ups · 3.5: emerging markets leapfrog" [F54]
+
 
 N047 · RBI launched its Regulatory Sandbox in August twenty nineteen, updated February twenty twenty-four, overseen by its FinTech Department with a nine-month cohort.
-> 1 C: card "RBI Regulatory Sandbox (Feb 2024): 9-month cohort · ₹10 lakh min net worth" [F28, F29]
-
-
-N048 · The Second Cohort focused on Cross-Border Payments in December twenty twenty and opened for On Tap applications in September twenty twenty-two.
-> 1 N: "Cohort 2: Cross-Border Payments (Dec 2020) → On Tap (5 Sep 2022)" [F30]
+> 1 C: card "RBI Regulatory Sandbox (Feb 2024): 9-month cohort · ₹10 lakh min net worth · Cohort 2 cross-border (Dec 2020) · on tap (5 Sep 2022)" [F28, F29, F30]
 
 
 N049 · Many assume Sandbox entry grants legal waivers. Does RBI allow that?
@@ -238,17 +232,32 @@ N051 · Under RBI's September twenty twenty-five Master Direction, Payment Aggre
 N052 · Key delivery channels include mobile and internet banking, A-P-I-linked third-party apps on U-P-I, interoperable Q-R codes, and B-B-P-S cross-border bill payments.
 > 1 N: "Channels: mobile/web · APIs/TPAPs · UPI/Bharat QR · BBPS cross-border" [F33]
 
+N052a · Behind these channels sit four engines: artificial intelligence, big data analytics, robotic process automation, and blockchain.
+> 1 S: four engines under the channels "AI · Big data · RPA · Blockchain" [F52] · 2 B: box "4 engines"
 
-N053 · Globally, N-P-C-I International linked U-P-I with Singapore's PayNow in February twenty twenty-three, reaching ten countries by October twenty twenty-six, with Uzbekistan eleventh.
-> 1 C: card "NIPL (2020): UPI–PayNow (Feb 2023) · UPI in 10 countries (Oct 2026) + Uzbekistan" [F34, F35]
+
+N052b · Artificial intelligence helps banks onboard exporters, score credit, and flag unusual payments for fraud and sanctions checks.
+> 1 N: "AI: onboarding · credit scoring · fraud / sanctions alerts" [F52]
+
+
+N052c · Big data analytics reads past trade patterns, so a bank spots volatile currencies and risky countries early.
+> 1 N: "Big data: trade patterns → currency & country risk" [F52]
+
+
+N052d · Robotic process automation hands repetitive work, like data collection and compliance reports, to software robots instead of people.
+> 1 N: "RPA: repetitive tasks → software robots" [F52]
+
+
+N052e · R-B-I's sandbox lists A-I, machine learning and data analytics among the technologies it will test.
+> 1 N: "Sandbox para 6.1.3.2: AI/ML · data analytics · blockchain · APIs" [F52]
+
+
+N053 · Abroad, N-P-C-I International linked U-P-I with Singapore's PayNow in February twenty twenty-three, and U-P-I now works in more than ten countries.
+> 1 C: card "UPI–PayNow Feb 2023 · UPI abroad: 10+ countries (acceptance or remittance; count changes)" [F34, F55]
 
 
 N054 · Multilaterally, RBI joined B-I-S Project Nexus in June twenty twenty-four to interlink U-P-I with four ASEAN fast payment systems.
 > 1 N: "Project Nexus (30 Jun 2024): India + Malaysia, Philippines, Singapore, Thailand" [F36]
-
-
-N055 · Also note: the Payments Regulatory Board replaced B-P-S-S in May twenty twenty-five, and faster inward payment guidelines arrived in April twenty twenty-six.
-> 1 N: "PRB replaced BPSS (9 May 2025) · Faster inward payments (9 Apr 2026)" [F37]
 
 
 N056 · Pause check, chapter two. One: which RBI subsidiary operates S-F-M-S round the clock today?
@@ -259,18 +268,18 @@ N057 · I-F-T-A-S. Two: is T-ReDS discounting with recourse or without recourse 
 > 1 N: "IFTAS ✓" · 2 S: card "Q2: TReDS recourse rule?" · H: 3 s
 
 
-N058 · Strictly without recourse. Three: what is the per-transaction cap for Payment Aggregators Cross-Border under the twenty twenty-five Master Direction?
-> 1 N: "Without recourse ✓" · 2 S: card "Q3: PA-CB per-transaction cap?" · H: 3 s
+N058 · Strictly without recourse. Three: which engine hands repetitive compliance work to software robots?
+> 1 N: "Without recourse ✓" · 2 S: card "Q3: which engine automates repetitive work?" · H: 3 s
 
 
-N059 · Twenty-five lakh rupees. One thing from chapter two: India pairs public rails like S-F-M-S and U-P-I with regulated fintechs under RBI oversight.
-> 1 N: "₹25 lakh ✓" · 2 S: chapter 2 summary card fills and dims [F16, F20, F32]
+N059 · Robotic process automation. One thing from chapter two: India pairs public rails like S-F-M-S and U-P-I with regulated fintechs under R-B-I oversight.
+> 1 N: "RPA ✓" · 2 S: chapter 2 summary card fills and dims [F16, F20, F52]
 
 
 ## Chapter 3 · A trade deal on blockchain, step by step
 
 
-N060 · Chapter three: Meena's letter of credit on a blockchain, step by step. First, quick recall from chapter two.
+N060 · Chapter three: Meena's L-C on a blockchain. First, a recall from chapter two.
 > 1 S: chapter title "3 · A trade deal on blockchain"
 
 
@@ -298,10 +307,6 @@ N066 · False on both counts. Bitcoin is permissionless. Banks use permissioned 
 > 1 B: strike thought bubble · 2 C: trap card "Public/Permissionless (crypto) ≠ Permissioned DLT (banks: Corda, Hyperledger)" [F40, F42]
 
 
-N067 · Picture permissioned D-L-T like a locked conference room, not a public board: only trade parties enter, though legal rules and payment rails still apply.
-> 1 S: locked room icon around the 4 trade parties
-
-
 N068 · Next term: a smart contract is self-executing code on D-L-T that checks agreed conditions and triggers actions automatically.
 > 1 C: names-first card "Smart contract = self-executing code on DLT" [F41]
 
@@ -318,7 +323,7 @@ N071 · Step two: the issuing bank approves and records the digital L-C on the l
 > 1 S: block 2 lights up "2 · Issuing bank records digital LC (live view)" [F43]
 
 
-N072 · Step three: Meena ships the garments and uploads hashed electronic trade documents — invoice, packing list, transport token — onto the ledger.
+N072 · Step three: Meena ships and uploads hashed e-documents, invoice, packing list, transport token; inspectors and customs add digital signatures.
 > 1 S: block 3 lights up "3 · Goods shipped → e-docs/tokens hashed on ledger" [F43]
 
 
@@ -334,8 +339,12 @@ N075 · Step six — our opening question — does the blockchain move central b
 > 1 S: block 6 "6 · Money settlement?" · H: 3 s
 
 
-N076 · No. Money still settles over banking rails like SWIFT and R-T-G-S, unless tokenised deposits or central bank digital currency are integrated.
-> 1 C: card "Step 6: Settlement still uses banking rails (SWIFT/RTGS) or CBDC" [F43] · 2 B: box "banking rails"
+N076 · No. The ledger only sends the instruction. Money still moves through nostro accounts and R-T-G-S, with SWIFT carrying the messages.
+> 1 C: card "Step 6: money settles via nostro / RTGS (SWIFT = messages) or CBDC" [F43] · 2 B: box "nostro / RTGS"
+
+
+N076a · Only tokenised deposits or a central bank digital currency on the ledger could settle there.
+> 1 G: "tokenised deposits · CBDC" [F43, F50]
 
 
 N077 · So back to Meena's opening question: the shared ledger cuts document delays, but it does not replace banks or payment rails.
@@ -361,7 +370,7 @@ N081 · The smart contract checks data against L-C terms. One thing from chapter
 ## Chapter 4 · Benefits, limits and challenges on one balance scale
 
 
-N082 · Chapter four: weighing benefits against limits and challenges on one balance scale. First, quick recall from chapter three.
+N082 · Chapter four: the balance scale. First, a recall from chapter three.
 > 1 S: chapter title "4 · Benefits, limits & challenges" · 2 S: balance scale appears
 
 
@@ -374,22 +383,22 @@ N084 · A smart contract. Now load the left pan: the benefits.
 
 
 N085 · Traditional correspondent banking faces three frictions: chains of intermediaries, multi-country compliance checks, and foreign exchange plus time-zone delays.
-> 1 C: card "3 frictions: intermediaries · multi-country AML/CDD · FX & time zones" [F44]
+> 1 C: card "3 frictions: intermediaries · multi-country AML/CDD · FX & time zones" [F44] · 2 N: "G20 Roadmap (2020 → rev. 2023): 15 items · 3 themes" [F45]
 
 
-N086 · Digital platforms and D-L-T cut turnaround from days to minutes, lower costs, improve transparency, create tamper-evident trails, and reduce discrepancies.
-> 1 S: left pan fills "Benefits: speed · lower cost · transparency · tamper-evident · fewer discrepancies" [F46]
+N086 · Technology brings accuracy, speed, lower cost, fewer staff hours, better M-I-S, business continuity, and tamper-evident trails.
+> 1 S: left pan fills "Benefits: accuracy · speed · cost · manpower · MIS · continuity · tamper-evident" [F46, F56]
 
 
-N087 · Globally, the G-twenty Roadmap, revised in twenty twenty-three to fifteen action items across three themes, pushes interoperability, I-S-O two-zero-zero-two-two, and aligned regulation.
-> 1 N: "G20 Roadmap (2020 → rev. 2023): 15 items · 3 themes" [F45]
+N086a · On a shared ledger, one bill of lading cannot be financed twice, and regulators see key documents in real time.
+> 1 N: "DLT: no double financing of one BL · regulators' real-time view" [F56]
 
 
-N088 · Now load the right pan: the real limits and challenges bankers must manage.
-> 1 S: right pan lowers "Limits & challenges"
+N088 · Now the right pan. Infrastructure costs, technical glitches, customers who need training, and rising cybercrime and fraud.
+> 1 S: right pan lowers "Limits: infrastructure cost · glitches · customer awareness · cybercrime" [F56]
 
 
-N089 · Challenge one: cyber security and quantum risk. Banks rely on SWIFT's Customer Security Programme, ReBIT, annual audits, and post-quantum testing under B-I-S Project Leap.
+N089 · Challenge one: cyber security. Banks rely on SWIFT's security programme, ReBIT and annual audits; central banks test quantum-safe cryptography in B-I-S Project Leap.
 > 1 N: "1 · Cyber risk (SWIFT CSP, ReBIT, audits) · Quantum (BIS Project Leap, Dec 2025)" [F2, F47]
 
 
@@ -397,8 +406,11 @@ N090 · Challenge two: legal gaps and interoperability. Electronic trade documen
 > 1 N: "2 · Legal gaps (e-docs) & interoperability ('digital islands')" [F14, F49]
 
 
-N091 · Challenge three: legacy IT cost, data privacy, and A-M-L. RBI's April twenty eighteen circular mandates storing Indian payment data strictly inside India.
-> 1 N: "3 · Legacy cost · Local data storage (6 Apr 2018) · DPDP Act 2023 · AML/FATF Rec 16" [F48, F49]
+N091 · Challenge three: legacy cost, privacy and A-M-L. Since April twenty eighteen, payment operators must store payment data only in India.
+> 1 N: "3 · Legacy cost · Local data storage (6 Apr 2018; foreign leg may also sit abroad) · DPDP Act 2023 · AML/FATF Rec 16" [F48, F49]
+
+N091a · Fintech also faces doubtful regulators, high start-up costs, and customers who still want a human at the counter.
+> 1 N: "Fintech: regulators' doubts · start-up cost · human touch" [F56]
 
 
 N092 · Challenge four: private stablecoins versus central bank digital currency. RBI notes stablecoins fail three tests: singleness of money, elasticity, and integrity.
@@ -413,7 +425,7 @@ N094 · Multiple intermediaries, cross-border compliance checks, or FX and time-
 > 1 N: "Intermediaries / compliance / FX-time zones ✓" · 2 S: card "Q2: RBI payment data storage rule?" · H: 3 s
 
 
-N095 · Only in India, under RBI's April twenty eighteen circular. Three: which three monetary tests do private stablecoins fail?
+N095 · Only in India, though a cross-border payment's foreign leg may also be kept abroad. Three: which three monetary tests do private stablecoins fail?
 > 1 N: "Only in India ✓" · 2 S: card "Q3: 3 tests stablecoins fail?" · H: 3 s
 
 
@@ -448,15 +460,11 @@ N102 · I-S-O two-zero-zero-two-two, g-p-i, platforms, fintech and channels, blo
 > 1 M: full 6 nodes light up in order: "ISO 20022 · gpi · platforms · fintech and channels · blockchain trade · benefits / challenges"
 
 
-N103 · You can now trace payment digitisation, compare key platforms, walk a six-step blockchain L-C, and weigh fintech risks against RBI rules.
-> 1 C: "You can now" card tied to A10.1–A10.7; scope card "Excludes basic SWIFT/UCP 600 & GIFT IBU rules"
-
-
 N104 · Homework tonight: draw the six-step blockchain flow beside a traditional L-C relay, and mark where banking payment rails still sit.
 > 1 N: "Homework: 6-step blockchain LC vs paper LC relay"
 
 
-N105 · Next class is our module revision. Before we meet, note which three recent regulatory changes surprised you most across international banking.
+N105 · Next class is our module revision. Before we meet, note three recent rule changes that surprised you.
 > 1 C: preview card "Next: Module A full revision"
 
 
