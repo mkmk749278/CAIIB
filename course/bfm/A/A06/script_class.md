@@ -1,11 +1,11 @@
 # A06 · "When the plan changes" · CLASS EDITION (script c3, with cue sheet)
 
-- **Status**: **c3 locked, 2026-11-21**: re-review `review_c2.md` ADOPT (0 H, 0 M, 4 L), all Lows applied. If a take runs over 15:00, cut N036a, then N048, then N046. c2, 2026-11-21: every High and Medium of the three c1 reviews fixed (`review_ack_c1.md`). c1,
+- **Status**: **c4 locked**. c4 (2026-12-06): book-check fixes: N047a added (a forward hedges *transaction* exposure) with a card naming the three kinds of exposure (transaction, translation, economic / operating; in full at C07; F17); trap card on N047 "hedge on past performance ✗ · separate USD 100,000 route for individuals ✗ (replaced by the 2020 framework, in force 1 Sep 2020) · today a real exposure, or up to USD 5 m without proving it ✓" (cue only; A.P. (DIR) 29/2020, 31/2020; F18); practice P9; `c4_changes.md`; voice page https://claude.ai/artifact/5sxhou2foTTHNamCNvfmZg (2 parts). c3 locked, 2026-11-21: re-review `review_c2.md` ADOPT (0 H, 0 M, 4 L), all Lows applied. If a take runs over 15:00, cut N036a, then N048, then N046. c2, 2026-11-21: every High and Medium of the three c1 reviews fixed (`review_ack_c1.md`). c1,
   2026-11-21. Standard style (`course/spec/lesson_spec.md`): teaching plus sums.
 - **Plan**: `course/bfm/A/plans_A.md` §A06. Course order v4: A05 → **A06** → A07.
 - **Syllabus**: A1.5 (forwards), A1.6 (FEDAI rules: Rules 2.2(c), 6), A1.7 (forex arithmetic).
 - **Facts**: `research/bfm/facts/A1.5-A1.7_A06.md`; rows cited as [F3]. Sums: `numericals.md`, checked two ways by
-  `tools/check/fx_forward_contracts.py`. Practice: `practice.md` (8 items).
+  `tools/check/fx_forward_contracts.py`. Practice: `practice.md` (9 items).
 - **Rule version (opening card)**: "FEDAI Rules, 10th edition (updated to 20 Aug 2026) · RBI A.P. (DIR Series)
   Circulars 25–27 (Oct 2026) · as at 31 December 2026".
 - **Greeting / goodbye** (in `course/bfm/greetings.md`): greeting "Good to see you, everyone. Today, plans change, and
@@ -201,7 +201,10 @@ N046a · The limit was a hundred million dollars. Now, how much?
 > 1 S: card "hedge without proving the underlying: USD 100 million → ?" · H: 3 s
 
 N047 · Five million dollars, across all banks. And the bank takes an undertaking that the same exposure isn't hedged elsewhere.
-> 1 C: card "USD 5 million (all ADs together) · undertaking: not hedged with another AD" [F14] · 2 N: "some study material still prints 100 million: old"
+> 1 C: card "USD 5 million (all ADs together) · undertaking: not hedged with another AD" [F14] · 2 N: "some study material still prints 100 million: old" · 3 C: trap card "hedge on past performance ✗ · a separate USD 100,000 forward route for individuals ✗ (old; replaced from 1 Sep 2020) · today: hedge a real exposure, or up to USD 5 m without proving it ✓" [F18]
+
+N047a · And why book forwards at all? To cover transaction exposure: a known payment in dollars, on a known date.
+> 1 C: card "three kinds of currency exposure: transaction (a known payment on a known date) → a forward hedges this ✓ · translation (foreign accounts restated in rupees) · economic / operating (future earnings and competitiveness) · in full: C07" [F17]
 
 N048 · One line for later. For some contracts, the bank now keeps twenty percent of the rupee value in cash with R-B-I. We'll work that in C-zero-eight.
 > 1 N: "FERR: 20% of notional, cash with RBI · e.g. users above USD 2 m buying foreign currency for current-account exposures (C08)" [F15]

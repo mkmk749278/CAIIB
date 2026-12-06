@@ -54,6 +54,15 @@ are correct (A.P. (DIR Series) Circular No. 25).
 (d) is extended automatically
 Answer (c): FEDAI 6.4(iii): impossibility, even by Government order, does not make the contract void.
 
+**P9 (exposure and old routes, MCQ, c4).** Which statement is **correct** as at 31 Dec 2026?
+(a) An exporter may book forwards on past performance, up to an average of past turnover
+(b) Resident individuals have a separate forward route up to USD 100,000
+(c) **A forward contract hedges transaction exposure: a known foreign-currency payment on a known date**
+(d) A forward contract hedges translation exposure in the bank's balance sheet
+Answer (c). (a) and (b) are old routes, replaced by RBI's hedging directions in force from 1 Sep 2020 (A.P. (DIR
+Series) Circulars No. 29 and 31 of 2020); today a user hedges a real exposure, or up to USD 5 million without
+proving it. (d) Translation exposure is restating foreign accounts in rupees (C07).
+
 **Homework answer (N065).** Purchase contract @ 86.05; spot 85.90 / 85.92 on maturity. TT selling
 `85.92 × 1.0012 =` 86.023104 → **86.0231**, below the contract rate, so the **bank pays** the exporter:
 `86.05 − 86.0231 = × 100000 =` **₹2,690.00**.
