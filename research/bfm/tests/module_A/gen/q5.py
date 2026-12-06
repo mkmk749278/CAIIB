@@ -1,0 +1,46 @@
+from q1 import q,Q
+from src import *
+# ---------------- A5 ----------------
+q(["A5.1"],"how much","Under the FEM (Export and Import of Goods and Services) Regulations, 2026, in force from 1 October 2026, the full export value of goods invoiced in US dollars must be realised and repatriated within:",
+ ["6 months from the date of shipment","9 months from the date of shipment","12 months from the date of shipment","15 months from the date of shipment","18 months from the date of shipment"],
+ "B","Reg 5(1)(a), as amended before commencement: nine months from shipment (goods) or invoice (services); for INR-invoiced exports twelve months (proviso).",EXIM26+" Reg 5(1)",trap="Old figure trap: 15 months (Nov 2025 - Jun 2026 under the 2015 regulations, and in the 2026 regulations as first notified).")
+q(["A5.1"],"exception","Under the 2026 export-import regulations, which of the following is permitted to an exporter through its AD bank?",
+ ["Set-off of export receivables against import payables to/from the same overseas buyer/supplier","Set-off of export receivables against the exporter's personal LRS remittances","Realisation of export proceeds in Indian rupee cash from a foreign tourist","Receiving advance payment through a different AD each time without reporting","Shipment against advance payment without any time limit"],
+ "A","Reg 7 permits set-off of export receivables against import payables from/to the same overseas buyer or supplier.",EXIM26+" Reg 7")
+q(["A5.2"],"how much","An exporter wishes to keep its export earnings in foreign currency in India. Up to what share of its foreign exchange earnings received through normal banking channels may it credit to its EEFC account, and what kind of account is it?",
+ ["50%; interest-bearing savings account","100%; non-interest-bearing current account","60%; term deposit","100%; interest-bearing term deposit","25%; current account"],
+ "B","EEFC: 100% of foreign exchange earnings by inward remittance (other than loans/investments) may be credited; the account is non-interest bearing current account.",DEPMD+" (para 3.1, EEFC)")
+q(["A5.3"],"exception","A packing credit advance granted on 1 March 2026 is not adjusted by export documents within 360 days. Under RBI's Credit Facilities Directions, the consequence is:",
+ ["it is automatically converted to post-shipment credit","it ceases to qualify as export credit ab initio","the bank must report it to ECGC for a claim","it may be extended by the bank without limit","the exporter is placed on the RBI caution list"],
+ "B","Para 235: pre-shipment advances not adjusted by export documents within 360 days cease to qualify for export credit to the exporter ab initio.",CF25+" para 235")
+q(["A5.3"],"how much","For usance export bills, rupee post-shipment credit may be granted for a maximum period from the date of shipment (including normal transit period and grace period) of:",
+ ["90 days","180 days","270 days","365 days","450 days"],
+ "D","Para 270: maximum 365 days from date of shipment inclusive of NTP and grace period.",CF25+" para 270",trap="450 days was a temporary Trade Relief Measures extension for disbursals up to 30 June 2026.")
+q(["A5.4"],"who/when","Under the Gold Card Scheme for exporters, which statement is correct?",
+ ["Exporters on ECGC's Specific Approval List are eligible","In-principle limits are sanctioned for three years with automatic renewal, and a standby limit of not less than 20% of the assessed limit is made available","The interest rate must be higher than the general export credit rate","Only exporters with turnover above Rs 100 crore are eligible","Gold Card holders get no preference for PCFC"],
+ "B","Paras 367, 373, 374, 377, 380: SAL exporters and those with overdues above 10% of previous year's turnover excluded; 3-year in-principle limits; standby at least 20%; PCFC preference; rate not above general export credit rate.",CF25+" paras 365-383")
+q(["A5.5"],"purpose","The Export Data Processing and Monitoring System (EDPMS) is used mainly to:",
+ ["issue Importer-Exporter Codes","monitor shipping bills/export declarations received from customs and their realisation and closure by AD banks","settle rupee trade with Russia","pay ECGC claims","calculate interest subvention"],
+ "B","EDPMS (live from 1 Mar 2014) captures shipping bill data and tracks realisation, reduction, write-off and closure by ADs.","RBI A.P. (DIR Series) Circular No. 101 of 4 Feb 2014 (RBI/2013-14/481, EDPMS) and No. 109 of 28 Feb 2014 (live from 1 Mar 2014): https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=8733 ; "+EXIM26+" Reg 18; RBI MD on Export of Goods and Services")
+q(["A5.6"],"compare","Which statement correctly distinguishes forfaiting from factoring?",
+ ["Forfaiting is usually with recourse and short-term; factoring is without recourse and medium-term","Forfaiting is typically without recourse to the exporter, deals in medium/long-term receivables evidenced by bills or promissory notes (often avalised), and has ICC/IFA uniform rules URF 800","Factoring is governed by URF 800","Forfaiting is available only to importers","Factoring cannot be done by banks in India"],
+ "B","URF 800 (ICC/IFA, 2013) governs forfaiting: purchase of payment claims without recourse; factoring in India is governed by the Factoring Regulation Act, 2011 and is commonly short-term.",URF+" ; Factoring Regulation Act, 2011: https://www.indiacode.nic.in")
+q(["A5.7"],"exception","Under the 2026 export-import regulations, for which import is an AD NOT allowed to permit advance remittance?",
+ ["Capital goods","Gold or silver","Crude oil","Services","Raw materials for an EOU"],
+ "B","Reg 11: no advance remittance for import of gold or silver; Reg 10(3): ADs may otherwise permit advance remittance after verifying genuineness.",EXIM26+" Regs 10(3), 11",trap="Old figure trap: the USD 200,000 limit for advance remittance without bank guarantee belonged to the earlier Import MD.")
+q(["A5.8"],"who/when","An importer has no forward cover and retires an import bill drawn under an LC. Under FEDAI Rules, the rate applied is the bank's:",
+ ["TT buying rate","bills buying rate","TT selling rate","prevailing bills selling rate","FBIL reference rate"],
+ "D","Rule 3.1(a): retirement of import bills at the hedge contract rate if any; otherwise the prevailing bill selling rate.",FEDAI+" Rule 3.1")
+q(["A5.9"],"who/when","Under the 2026 regulations, AD banks must enter import details in the Import Data Processing and Monitoring System (IDPMS):",
+ ["within five working days of receipt of documents","within 30 days of the bill of entry","within six months of payment","only for imports above USD 1 million","annually"],
+ "A","Reg 18(1)(c): import details go into IDPMS within five working days of receipt of documents.",EXIM26+" Reg 18(1)(c)")
+q(["A5.10"],"how much","An Indian importer (not in oil/gas refining, airline or shipping) wants buyer's credit for import of capital goods. Under the automatic route the maximum amount per import transaction and the maximum period are:",
+ ["USD 150 million; 3 years","USD 50 million; 3 years from the date of shipment","USD 50 million; 1 year","USD 20 million; 5 years","USD 750 million; 3 years"],
+ "B","Trade Credit Part II para 14: USD 50 million per import transaction (USD 150 million for oil/gas refining & marketing, airline, shipping); up to 3 years for capital goods, 1 year or operating cycle (lower) for non-capital goods.",TCMD+" para 14")
+q(["A5.10"],"exception","Which statement about trade credit (TC) for imports into India is NOT true?",
+ ["Suppliers' credit is extended by the overseas supplier","Buyers' credit may be given by overseas banks or financial institutions, including financial institutions in IFSC","AD banks may issue bank guarantees to the overseas lender, not exceeding the TC amount","AD Category-I banks may issue Letters of Undertaking/Letters of Comfort for trade credit","TC drawals and repayments are reported in Form TC by the 10th of the following month"],
+ "D","Para 16.1: issue of LoU/LoC for trade credit by AD Cat-I banks is not permitted (banned since March 2018). Other statements are in paras 14, 16, 17.",TCMD+" paras 14, 16.1, 17.1",trap="Old practice trap: LoU/LoC-backed buyer's credit (pre-2018).")
+q(["A5.11"],"calculate","An exporter submits a sight bill for USD 40,000 (not under LC) for purchase. The bank's bill buying rate is Rs 88.30, the FEDAI normal transit period for a foreign currency sight bill applies, and export credit interest is 9% p.a. (365-day year). The net amount credited to the exporter is closest to:",
+ ["Rs 35,32,000","Rs 35,10,227","Rs 35,05,873","Rs 35,14,582","Rs 34,92,809"],
+ "B","Rule 2.1(a): interest for the normal transit period is recovered upfront; Rule 2.3(b): NTP for foreign currency demand bills not under LC = 25 days.",FEDAI+" Rules 2.1(a), 2.3(b)",
+ work="Rupee value = 40,000 x 88.30 = 35,32,000. Interest = 35,32,000 x 9% x 25/365 = 21,772.60. Net = 35,10,227. Keys: 40000 x 88.3 = 3532000; x 9 % = 317880; x 25 = 7947000; / 365 = 21772.6; 3532000 - 21772.6 =. Check: 3532000 x (1 - 0.09 x 25/365) = 3532000 x 0.993836 = 3510227.",num=True,trap="Option C uses 30 days; option D uses 20 days (rupee bills' NTP); option E uses 45 days.")
