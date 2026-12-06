@@ -1,15 +1,15 @@
 # C03 · "T-Bills, CMBs, CP and CD: auctions and the sums" · CLASS EDITION (script c1, with cue sheet)
-* Status: **c2**, 2026-12-06: review `review_c1.md` ADOPT WITH FIXES (1 H, 6 M, 10 L) applied (CRR 90 % preview; warm-up answers C02b homework; CD loans voiced; greeting; N101; T-Bill calendar; traps); fact-sheet table rebuilt as a c2 section. Re-review c2 pending. Earlier: **c1 GEMINI DRAFT, gate PASS (after Gemini cut it from about 3,300 words), full review pending** (owner, 2026-11-24: "save as drafts, check later"). Not locked: do not voice until reviewed.
+* Status: **c3 locked**, 2026-12-06: re-review `review_c2.md` ADOPT (0 H, 0 M, 4 L); Lows applied. **c2**, 2026-12-06: review `review_c1.md` ADOPT WITH FIXES (1 H, 5 M, 10 L) applied (CRR 90 % preview; warm-up answers C02b homework; CD loans voiced; greeting; N101; T-Bill calendar; traps); fact-sheet table rebuilt as a c2 section. Re-review c2 pending. Earlier: **c1 GEMINI DRAFT, gate PASS (after Gemini cut it from about 3,300 words), full review pending** (owner, 2026-11-24: "save as drafts, check later"). Not locked: do not voice until reviewed.
 * Plan: course/bfm/C/plans_C.md §C03 (v3 depth pass; both v3 additions covered: C2.2 T-Bill auction/CMB features and C2.3 G-sec auction methods taught here once). Course order v4: C02b → C03 → C04.
 * Syllabus: C2.2 (Money market products — T-Bills, CMBs, CP & CD discount/yield sums and auction rules), C2.3 (Securities market products — G-sec auction methods, taught here once and recalled later in bond valuation).
 * Facts: C03_fact_sheet, rows cited as [F1]–[F30]. Sums: C03_numericals (verified two independent ways in Python Decimal). Practice: C03_practice.
 * Rule version (opening card): "RBI Act, 1934 (ss. 20–21) · Government Securities Act, 2006 · GoI Consolidated General Notification (26 Mar 2025) · RBI NCB Scheme (12 Nov 2021) · RBI Multiple Price Auction Policy (1 Apr 2024; verified Oct–Nov 2026) · RBI CRR & SLR Directions, 2025 (updated 27 Nov 2026; 90 % daily minimum from 1 Dec 2026, RBI/2026-27/310) · T-Bill GN (26 May 2016) · RBI CP & NCD Master Direction, 2024 (eff. 1 Apr 2024) · RBI CD Master Direction, 2021 & AIFI Resource Raising Directions, 2025 (Nov 2025) · FIMMDA Handbook of Market Practices 2026 · as at 31 December 2026".
-* Greeting / goodbye (new, verified unused in greetings.md and A21): greeting "Good to have you with me today. Keep your basic calculator beside you, because we are bidding at an auction and pricing the bills."; goodbye "Your auction board and discount bar are set. Close your calculator, take a breather, and I will meet you next class."
+* Greeting / goodbye (new, verified unused in greetings.md and A21): greeting "Welcome in, everyone. Today the government borrows from us, one auction at a time, so keep your basic calculator out."; goodbye "Your auction board and discount bar are set. Close your calculator, take a breather, and I will meet you next class."
 * Story: A bank officer checks the morning paper showing a 91-day Treasury Bill auction result at ₹98.75 (illustrative). Two colleagues disagree on the yield: one divides ₹1.25 by ₹100 face value; the other divides by ₹98.75 purchase price. Who is right, and what does the bank actually earn? All names, prices, yields, and amounts are illustrative.
 * Holds: questions 3–5 s; one-step sums 8 s; "your turn" numerical 15 s; blank mind map 5 s.
 * Say it right: "T-Bill" as "Tee-Bill"; "C-M-B"; "I-T-B"; "G-Sec" as "Gee-Sek"; "S-L-R"; "C-R-R"; "E-Kuber" as "Ee-Koo-ber"; "C-C-I-L"; "N-C-B"; "F-R-B"; "C-P"; "C-D"; "I-P-A"; "A-I-F-I"; "FIMMDA" as "FIM-da"; "ninety-eight seventy-five" for ₹98.75.
 * Not in this video: Call, notice, term money limits, repo collateral, and TREPS (earlier in this module); LAF corridor, Oct 2025 liquidity framework, and SOFR benchmarks (last class); CRR/SLR/NDTL calculation and 90 % daily CRR minimum (99 % from 16 Oct to 30 Nov 2026) (next class); dated G-Sec clean/dirty price, YTM, and STRIPS (later in this module).
-* Length: 1,836 spoken words (exact count verified by linter; 0 lines > 25 words; 0 spoken lesson codes) + ~2.6 min of holds ≈ 14.8 min at 150 wpm. Chapters: warm-up (~1.2 min) · opening (~0.5 min) · Ch 1 Discount instruments & tenors (~3.1 min) · Ch 2 The auction (~3.7 min) · Ch 3 Yield & price sums (~3.3 min) · Ch 4 CP & CD sums and traps (~2.1 min) · close (~1.1 min).
+* Length: 1,860 spoken words (exact count verified by linter; 0 lines > 25 words; 0 spoken lesson codes) + ~2.6 min of holds ≈ 14.8 min at 150 wpm. Chapters: warm-up (~1.2 min) · opening (~0.5 min) · Ch 1 Discount instruments & tenors (~3.1 min) · Ch 2 The auction (~3.7 min) · Ch 3 Yield & price sums (~3.3 min) · Ch 4 CP & CD sums and traps (~2.1 min) · close (~1.1 min).
 * Cue sheet: S scene · N note · G glow · M map · C card · B board mark · H hold. Stable picture: a discount bar rising from Purchase Price to ₹100 Face Value beside an auction board with competitive bids stacked in a column.
 
 
@@ -29,7 +29,7 @@ N003 · At S-D-F, five point seven five percent, the bank earns one lakh fifty-s
 N004 · At M-S-F, six point two five percent, it pays one lakh seventy-one thousand two hundred thirty-three rupees.
 > 1 S: keys "1000000000 × 6.25 ÷ 100 ÷ 365 = 1,71,232.88"
 
-N005 · The gap is thirteen thousand six hundred ninety-nine rupees a day. Today's bills are where a treasury parks cash more cheaply than that.
+N005 · The gap is thirteen thousand six hundred ninety-nine rupees a day. Today's bills give a treasury another place to park spare cash and earn.
 > 1 N: "gap ₹13,698.63 a day ✓"
 
 N006 · Solid start. T-Bill sums appeared in July 2024 and June 2026, and Cash Management Bills came up across five exam cycles.
@@ -76,7 +76,7 @@ N018 · 91-day, 182-day, and 364-day. Auctions run usually every Wednesday on E-
 > 1 N: "Auction tenors: 91d · 182d · 364d | Wed on E-Kuber | T+1 at RBI" [F3, F7, F13]
 
 N018a · R-B-I notifies each quarter's T-Bill calendar in the last week of the quarter before.
-> 1 N: "T-Bill calendar: notified in the last week of the previous quarter (RBI FAQ 3.3)" [F11]
+> 1 N: "T-Bill calendar: notified in the last week of the previous quarter (RBI FAQ 3.3)" [F31]
 
 N019 · What about 14-day Intermediate T-Bills? They are non-marketable, strictly for State Governments and Union Territories.
 > 1 N: "14-day ITB = non-marketable · States/UTs surplus cash only" [F4]
