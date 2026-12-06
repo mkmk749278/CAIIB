@@ -14,7 +14,7 @@ Sum 1 (Worked) · 91-Day T-Bill Yield from Price (Opening Story, Ch 3)
 * Method 1 (IIBF calculator key presses — step by step):
    * Discount earned: 100 − 98.75 = → 1.25
    * Divide by purchase price: 1.25 ÷ 98.75 = → 0.01265822784
-   * Annualise for 365 days: x 365 ÷ 91 = → 0.05077199299
+   * Annualise for 365 days: x 365 ÷ 91 = → 0.05077201280
    * Convert to percentage: x 100 = → 5.0772%
 * Method 2 (Combined numerator ÷ combined denominator):
    * Numerator: 1.25 x 36500 = → 45625
