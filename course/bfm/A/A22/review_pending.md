@@ -8,3 +8,6 @@
   full (M6); data-storage foreign leg (M7); IDRBT a society, IFTAS the subsidiary (M8); L9–L18 as listed (new greeting; A21 N109
   aligned to "two-zero-zero-two-two"). Fact sheet rows 51–57; practice Q9–Q11. 1,969 spoken words, about 14.5 minutes.
   Re-review c2 next; do not voice until ADOPT.
+- 2026-12-06: re-review c2 (`review_c2.md`): ADOPT WITH FIXES (0 H, 1 M, 7 L); c3 applies all eight (Stop and Recall now
+  spoken in N022; FX-Retail buy or sell; "may test"; "Next, S-F-M-S"; title c3; map node fixes; 97 %; regulation wording on the
+  N035b card). The reviewer cleared c3 to lock. **c3 LOCKED.** Voice page 2 parts (9,014 · 4,561 chars), https://claude.ai/artifact/KKZiXyXJvz2zH8wqJYeBFr
