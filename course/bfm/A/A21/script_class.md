@@ -448,7 +448,7 @@ N108 · Homework: a quantifiable breach of twenty-five lakh rupees continues six
 > 1 C: Homework card "Breach ₹25 L (quantifiable) · continues 6 days · max s. 13(1) penalty = ?" [F12]
 
 
-N109 · Next class, we look at how international banking moved from paper and telex to I-S-O twenty thousand twenty-two and blockchain.
+N109 · Next class, we look at how international banking moved from paper and telex to I-S-O two-zero-zero-two-two and blockchain.
 > 1 S: preview card "Next class: Technology in international banking"
 
 

@@ -1,7 +1,7 @@
-# # A22 · Practice (c1, 2026-11-24)
+# A22 · Practice (c2, 2026-12-06: Q7 option 4 fixed; Q9–Q11 added per review c1)
 
 
-Our own questions, written strictly from `A22_fact_sheet.md` (rules as at 31 December 2026). No numericals in this lesson. Options are balanced in length, use realistic exam traps, and contain no inline citations. Answers and one-line reasons at the end.
+Our own questions, written strictly from `research/bfm/facts/A10.1-A10.7_A22.md` (rules as at 31 December 2026). No numericals in this lesson. Options are balanced in length, use realistic exam traps, and contain no inline citations. Answers and one-line reasons at the end.
 
 
 1. Which statement accurately describes how ICC's eUCP Version 2.1 operates in a digital letter of credit?
@@ -50,7 +50,7 @@ Our own questions, written strictly from `A22_fact_sheet.md` (rules as at 31 Dec
    1. Exporter ships goods and uploads hashed electronic trade documents onto the ledger
    2. Smart contract checks document data against LC conditions and triggers the payment instruction
    3. Sales and LC terms are encoded as a smart contract and the issuing bank records the digital LC
-   4. Final money settlement occurs via integrated banking payment rails or central bank digital currency
+   4. Money settles through nostro / RTGS accounts or CBDC, with SWIFT carrying the messages
    (a) 3 → 1 → 2 → 4
    (b) 1 → 3 → 2 → 4
    (c) 3 → 2 → 1 → 4
@@ -62,6 +62,27 @@ Our own questions, written strictly from `A22_fact_sheet.md` (rules as at 31 Dec
    (b) ₹25 lakh per inward or outward transaction
    (c) ₹50 lakh per inward or outward transaction
    (d) USD 2,500 per inward transaction only
+
+
+9. In a bank's international business, which technology hands repetitive work such as data collection and compliance reports to software robots?
+   (a) Big data analytics
+   (b) Robotic process automation
+   (c) Permissioned distributed ledger
+   (d) Application Programming Interfaces
+
+
+10. Which RBI-approved platform lets individuals and MSMEs buy US dollars against rupees at live market rates?
+   (a) TReDS
+   (b) SFMS, run by IFTAS
+   (c) FX-Retail, run by CCIL
+   (d) ITFS, regulated by IFSCA
+
+
+11. Which of the following is a limitation of technology in international banking, not a benefit?
+   (a) Tamper-evident audit trail
+   (b) Better MIS and business continuity
+   (c) Technical glitches and customers who need training
+   (d) One bill of lading cannot be financed twice on a shared ledger
 
 
 ---
@@ -76,5 +97,8 @@ Our own questions, written strictly from `A22_fact_sheet.md` (rules as at 31 Dec
 4. **(c)** — A UETR is a 36-character unique reference in field 121 that intermediary banks must receive, copy, and pass on unaltered to enable end-to-end tracking [F10].
 5. **(b)** — Under the 2026 TReDS Directions, discounted Factoring Units are strictly without recourse to MSME sellers, buyer payment is unconditional with no set-offs, and assignments are filed with CERSAI [F20].
 6. **(c)** — RBI's Enabling Framework for Regulatory Sandbox (28 Feb 2024) places cryptocurrency/crypto-asset services and ICOs on the negative list while allowing smart contracts, APIs, blockchain applications, and cross-border payments [F28, F30, F31].
-7. **(a)** — First the smart contract and digital LC are recorded (3), then the exporter ships and uploads hashed e-documents (1), next the smart contract verifies compliance and triggers payment (2), and finally money settles over banking rails or CBDC (4) [F43].
+7. **(a)** — First the smart contract and digital LC are recorded (3), then the exporter ships and uploads hashed e-documents (1), next the smart contract verifies compliance and triggers payment (2), and finally money settles through nostro / RTGS accounts or CBDC, with SWIFT carrying only the messages (4) [F43].
 8. **(b)** — RBI's 15 September 2025 Master Direction caps PA-CB transactions at ₹25 lakh per inward or outward transaction (USD 2,500 is the MTSS cap; ₹10 lakh is the Regulatory Sandbox net-worth floor) [F29, F32, F33].
+9. **(b)** — Robotic process automation moves repetitive tasks to software robots; AI and big data score, flag and spot patterns [F52].
+10. **(c)** — FX-Retail is CCIL's platform (RBI A.P. (DIR), 20 Jun 2019; live 5 Aug 2019) for individuals and MSMEs to buy USD at market rates [F53].
+11. **(c)** — Glitches and the need to train customers are limitations; (a), (b) and (d) are benefits [F46, F56].
