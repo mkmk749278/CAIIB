@@ -1,4 +1,4 @@
-# C06 · Practice (c1, 2026-11-24)
+# C06 · Practice (c2, 2026-12-06)
 Original exam-style questions covering all question kinds for syllabus sub-topic C5.3 (duration, modified duration, BPV/PV01, portfolio duration, and the 19 October 2026 RBI PV01 update). All names, amounts, and yields are illustrative.
 Q1 · Define / Exception (MCQ)
 For which of the following option-free bonds is Macaulay Duration exactly equal to its remaining time to maturity?
@@ -29,13 +29,15 @@ As on 31 December 2026, what is RBI's prudential regulatory cap on the gross PV0
 A) 0.25% of net worth as on the last balance sheet date
 B) 0.50% of net worth as on the last balance sheet date
 C) 1.00% of Tier 1 capital
-D) There is no regulatory PV01 cap; paragraph 37 was deleted effective 19 October 2026
+D) No regulatory cap; it was deleted in October 2026
 Q8 · Apply to a Case — Portfolio Duration & Rebalancing (MCQ)
 A ₹10 crore bond portfolio holds ₹5 crore of Bond X (MD 2.40), ₹3 crore of Bond Y (MD 5.00), and ₹2 crore of Bond Z (MD 8.00). If the dealer expects yields to rise and replaces Bond Z with ₹2 crore of 91-day Treasury Bills (MD 0.25), what is the new portfolio Modified Duration?
-A) 4.3000 years
-B) 3.5500 years
-C) 2.7500 years
-D) 2.5500 years
+A) 4.30
+B) 3.55
+C) 2.75
+D) 2.55
+Q9 · Calculate (keyed-in)
+A 1-year bond, face value ₹100, pays an 8 % coupon half-yearly and yields 8 %. Find (a) its Macaulay duration in years and (b) its modified duration (4 decimals).
 Answers (one-line reasons)
 1. B — Macaulay Duration is always less than or equal to maturity and equals maturity only for a zero-coupon bond (including G-sec STRIPS) [F4, F25].
 2. B — Holding maturity constant, a lower coupon delivers less cash early, so the 6% bond (Bond Q) has a longer Macaulay Duration than the 9% bond [F5].
@@ -45,3 +47,4 @@ Answers (one-line reasons)
 6. B — Because the price-yield curve is convex, for an option-free bond the actual price drop on a yield increase is smaller than the straight-line duration estimate [F10, F11].
 7. D — RBI's Commercial Banks – Miscellaneous (Second Amendment) Directions, 2026 (RBI/2026-27/294, 19 Oct 2026) deleted paragraph 37 with immediate effect, removing the 0.25% of net worth PV01 cap [F17, F18].
 8. C — Market-value-weighted average: (0.50 × 2.40) + (0.30 × 5.00) + (0.20 × 0.25) = 1.20 + 1.50 + 0.05 = 2.7500 years [F19; numericals.md Num 5 Q5].
+9. (a) 0.9808 years; (b) 0.9430 — PVs 3.8462 (t 0.5) and 96.1538 (t 1); Σ t×PV = 98.0769 ÷ 100 = 0.9808; MD = 0.9808 ÷ 1.04 [F2, F7; numericals.md P5].

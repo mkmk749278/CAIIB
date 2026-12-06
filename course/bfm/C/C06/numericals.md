@@ -1,5 +1,5 @@
-# C06 · Numericals (c1, 2026-11-24)
-All names, amounts, coupons, and yields are illustrative. Every sum works on the IIBF basic 8-function calculator (+ − × ÷ % √, 12 digits, no scientific keys) and is solved by two independent methods matching to 4 decimal places. Convention: rates/durations to 4 decimals, rupees to 2 decimals.
+# C06 · Numericals (c1, 2026-11-24) (c2, 2026-12-06)
+All names, amounts, coupons, and yields are illustrative. Every sum works on the IIBF basic 8-function calculator (+ − × ÷ % √ Tax+ Tax−, 12 digits, no scientific keys) and is solved by two independent methods matching to 4 decimal places. Convention: rates/durations to 4 decimals, rupees to 2 decimals.
 Warm-up · Previous class homework recall (N002–N003)
 * Data: Bond clean price = ₹101.20; accrued interest = ₹1.80.
 * Method 1 (Direct sum): Dirty price = Clean price + Accrued interest = 101.20 + 1.80 = ₹103.00.
@@ -29,16 +29,16 @@ Year (t)
 	108.00
 	108 ÷ 1.08 ÷ 1.08 ÷ 1.08
 	85.7339
-	257.2016
+	257.2017
 	Total
 	—
 	—
 	₹100.0000
-	278.3264
+	278.3265
 	
 
 * Sum of PVs (Price): 7.4074 + 6.8587 + 85.7339 = ₹100.0000.
-* Sum of (t × PV): 7.4074 + 13.7174 + 257.2016 = 278.3264 (unrounded: 278.3265).
+* Sum of (t × PV): 7.4074 + 13.7174 + 257.2017 = 278.3265.
 * Macaulay Duration: 278.3265 ÷ 100 = 2.7833 years.
 * Method 2 (Closed-form par-bond formula):
    * Formula: D = [(1 + y) / y] × [1 − 1/(1 + y)^n]
@@ -80,7 +80,7 @@ Num 4 · BPV / PV01 per ₹1 Crore — Your Turn (Ch 3, N059–N062)
    * Divide by 100 for 1 bps: 450000 ÷ 100 = ₹4,500.00.
    * For 25 bps (0.25%): 10000000 × 4.5 × 0.25 ÷ 10000 = ₹1,12,500.00. Both methods match exactly.
 Num 5 · Portfolio Duration & BPV 5-Question Case (Ch 4, N072–N082)
-* Data: Ananya's ₹10 crore G-sec desk holds three bonds:
+* Data: Meera's ₹10 crore G-sec desk holds three bonds:
    * Bond X: Market Value ₹5 crore, MD = 2.4000
    * Bond Y: Market Value ₹3 crore, MD = 5.0000
    * Bond Z: Market Value ₹2 crore, MD = 8.0000
@@ -136,10 +136,13 @@ Asset
 * Q5 (Rebalancing: replace Bond Z ₹2 cr, MD 8.00 with 91-day T-bill ₹2 cr, MD 0.25):
    * Method 1 (Recompute weighted average): (0.50 × 2.40) + (0.30 × 5.00) + (0.20 × 0.25) = 1.20 + 1.50 + 0.05 = 2.7500 years.
    * Method 2 (Incremental change): 4.3000 − 0.20 × (8.00 − 0.25) = 4.3000 − 0.20 × 7.75 = 4.3000 − 1.5500 = 2.7500 years. Both match.
-Homework (Close, N088)
-* Data: ₹20 crore bond desk (₹20,00,00,000), Portfolio MD = 5.0000, yields rise by 20 bps.
-* Method 1: BPV = 200000000 × 5.00 × 0.0001 = ₹1,00,000.00 (₹1 lakh per bps). Loss for +20 bps: 100000 × 20 = ₹20,00,000.00 (₹20 lakh).
-* Method 2: %ΔP = −5.00 × 0.20% = −1.00%; 200000000 × 1 % = ₹20,00,000.00. Both match.
+Homework (Close, N088; answered in C07's warm-up)
+* Data: ₹10 crore bond (₹10,00,00,000), MD = 4.5000, yields rise by 10 bps.
+* Method 1: BPV = 100000000 × 4.5 × 0.0001 = ₹45,000.00 per bp. Loss for +10 bps: 45000 × 10 = ₹4,50,000.00 (₹4.5 lakh).
+* Method 2: %ΔP = −4.5 × 0.10 % = −0.45 %; 100000000 × 0.45 % = ₹4,50,000.00. Both match.
+
+Warm-up (N002–N003) · C05 homework
+* 7.2 × 90 ÷ 360 = 1.80; 101.20 + 1.80 = ₹103.00 (check: 7.2 ÷ 4 = 1.8).
 Practice Sums (in C06_practice)
 P1 · 2-year 10% annual par bond Macaulay Duration
 * Data: FV = ₹100, Maturity = 2 years, Annual coupon = 10%, YTM = 10% (Price = ₹100.00).
@@ -153,3 +156,6 @@ P3 · ₹5 crore bond BPV and +15 bps loss
 * Data: Market Value = ₹5,00,00,000 (₹5 crore), MD = 6.4000, yield rises by 15 bps.
 * Method 1: BPV = 50000000 × 6.40 × 0.0001 = ₹32,000.00. Loss = 32000 × 15 = ₹4,80,000.00 (₹4.80 lakh).
 * Method 2: %ΔP = −6.40 × 0.15% = −0.96%; 50000000 × 0.96 % = ₹4,80,000.00. Both match.
+P5 · 1-year 8 % semi-annual bond at 8 % (practice Q9)
+* Method 1: 4 ÷ 1.04 = 3.8462 (t = 0.5 → 1.9231); 104 ÷ 1.04 ÷ 1.04 = 96.1538 (t = 1 → 96.1538); Σ t×PV = 98.0769; ÷ 100 = D 0.9808 years. MD = 0.9808 ÷ 1.04 = 0.9430.
+* Method 2 (in half-years): 1 × 3.8462 + 2 × 96.1538 = 196.1538 ÷ 100 = 1.9615 half-years ÷ 2 = 0.9808 years; MD = 1.9615 ÷ 1.04 ÷ 2 = 0.9430. Both match.
