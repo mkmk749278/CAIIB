@@ -1,6 +1,6 @@
 # A09 · "Count the days" · CLASS EDITION (script c2, with cue sheet)
 
-- **Status**: **c3 locked**, 2026-11-21: re-review c2 ADOPT WITH FIXES (0 H, 2 M), both Mediums and Lows 3–8, 10 applied (mechanical; no further round, per the reviewer). c2, 2026-11-21: every High and Medium of the three c1 reviews fixed (`review_ack_c1.md`). c1,
+- **Status**: **c4 locked**, 2026-12-06: IIBF-book check fixes (`c4_changes.md`: N013a UCP 37, N085a URR 7 / 11(b)). **c3 locked**, 2026-11-21: re-review c2 ADOPT WITH FIXES (0 H, 2 M), both Mediums and Lows 3–8, 10 applied (mechanical; no further round, per the reviewer). c2, 2026-11-21: every High and Medium of the three c1 reviews fixed (`review_ack_c1.md`). c1,
   2026-11-21. Standard style (`course/spec/lesson_spec.md`): concepts, a date calendar, no sums.
 - **Plan**: `course/bfm/A/plans_A.md` §A09. Course order v4: A08 → **A09** → A10.
 - **Syllabus**: A4.4 (UCP 600 articles), A4.5 (liabilities, with A08), A4.6 (document checks, with A10, A13), A4.9
@@ -78,6 +78,9 @@ N012 · Fourteen to sixteen, checking. Seventeen to twenty-eight, documents. Twe
 
 N013 · Thirty-four to thirty-seven, what banks aren't liable for. Thirty-eight and thirty-nine, transfer.
 > 1 S: shelves 6–7 "34–37 disclaimers" · "38–39 transfer, assignment" [F23]
+
+N013a · One from that shelf. A bank that passes instructions to another bank isn't liable if that bank fails to act, even when it chose it. That's Article thirty-seven.
+> 1 C: card "Art. 37: instructions passed to another bank, even one it chose → not liable if that bank fails to act · at the applicant's risk" [F24]
 
 N014 · Today we live on three shelves: checking, documents, dates. Plus reimbursement.
 > 1 G: shelves 3, 4, 5 glow; a small tag on shelf 2 "Art. 13"
@@ -302,6 +305,9 @@ N084 · Must New York pay? Only if it gave its own promise, a reimbursement unde
 
 N085 · It has up to three banking days after receiving the claim to process it. Its charges go to the issuing bank, unless agreed otherwise.
 > 1 C: card "URR: ≤ 3 banking days to process a claim (+ any pre-debit notice period) · charges: issuing bank" [F20] · 2 B: circle "3"
+
+N085a · Two more. The authorisation carries no expiry date. And a claim for a future date may go in at most ten banking days early; earlier, New York may ignore it.
+> 1 C: card "URR: authorisation has no expiry date (Art. 7) · future-date claim ≤ 10 banking days before (Art. 11(b)) · earlier → may be disregarded" [F20]
 
 N086 · And if New York doesn't pay? Hamburg still owes her bank. That's Article thirteen of U-C-P.
 > 1 N: "UCP 13: issuing bank stays liable" [F19]

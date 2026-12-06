@@ -69,3 +69,22 @@ board **Tuesday 2 March 2027**; the credit expires 31 March. The last day for pr
 (a) 16 March (b) **17 March** (c) 31 March (d) 23 March, as the 21-day rule overrides the credit
 *Reason: the 21-day rule applies only when the credit sets no presentation period of its own (Art. 14(c)); here 2 +
 15 = Wed 17 March [F4].*
+
+**P9.** (c4) Under URR 725, a claiming bank sends a claim for a predetermined reimbursement date 14 banking days away;
+no reimbursement undertaking was issued. The reimbursing bank:
+(a) must pay at once and debit the issuing bank with back value
+(b) must hold the claim until the date
+(c) **may disregard the claim, telling the claiming bank without delay**
+(d) must refuse within five banking days
+*Reason: a future-date claim should not be presented more than ten banking days before the date; if it is, the
+reimbursing bank may disregard it and must inform the claiming bank (URR Art. 11(b)); no back value (Art. 11(c)). The
+authorisation itself carries no expiry date (Art. 7) [F20].*
+
+**P10.** (c4) An issuing bank asks a correspondent it chose to advise the credit; the correspondent fails to do so.
+Under UCP 600:
+(a) the issuing bank compensates the beneficiary
+(b) **the issuing bank is not liable; the risk is the applicant's**
+(c) the advising bank's country decides
+(d) the credit becomes void
+*Reason: Art. 37: a bank using another bank to carry out the applicant's instructions does so for the account and at
+the risk of the applicant, even if it chose that bank [F24].*
