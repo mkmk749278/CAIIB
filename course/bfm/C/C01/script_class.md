@@ -1,15 +1,15 @@
 # C01 · "Integrated treasury: what it is, why it pays, and the world it trades in" · CLASS EDITION (script c1, with cue sheet)
-* Status: **c2**, 2026-12-06: independent review `review_c1.md` ADOPT WITH FIXES (2 H, 4 M, 9 L); every High and Medium fixed and Lows 7–15 applied (CRR daily minimum back to 90 % from 1 Dec 2026; overseas borrowing "whichever is higher" + trap "50 % ✗"; trims). Re-review c2 pending before lock. c1 Gemini draft, 2026-11-24.
+* Status: **c3 locked**, 2026-12-06: re-review `review_c2.md` ADOPT WITH FIXES (0 H, 1 M, 5 L), all applied (fact-sheet summary, F33, cues, header; "overseas gold borrowing" dropped from the N080a card, not confirmed in 5(a)); no further round. **c2**, 2026-12-06: independent review `review_c1.md` ADOPT WITH FIXES (2 H, 4 M, 9 L); every High and Medium fixed and Lows 7–15 applied (CRR daily minimum back to 90 % from 1 Dec 2026; overseas borrowing "whichever is higher" + trap "50 % ✗"; trims). Re-review c2 pending before lock. c1 Gemini draft, 2026-11-24.
 * Plan: course/bfm/C/plans_C.md §C01 (v4 split: C01 = C1.1, C1.2, C1.3, C2.1 market features & FC surplus, C2.4 overseas borrowing ceiling, plus A1.4 integrated treasury scope; C1.4 & rest of A1.4 in C01b; all 16 v3 depth additions covered). Course order v4: Module B → C01 → C01b → C02.
 * Syllabus: C1.1 (The concept; functions of integrated treasury), C1.2 (The process of globalisation), C1.3 (Evolving role of treasury as profit centre), C2.1 (Products of foreign exchange markets — features, FC surplus, nostro), C2.4 (Domestic and global markets — overseas borrowing ceiling).
 * Facts: C01_fact_sheet, rows cited as [F1]–[F36]. Sums: C01_numericals (verified two independent ways in Python Decimal). Practice: C01_practice. Map nodes: C01_map_nodes.
 * Rule version (opening card): "FEMA 1999 ss. 2, 5, 6 · FEM (Current Account Transactions) Rules, 2000 · RBI MD – Risk Management & Inter-Bank Dealings (updated 3 Dec 2026) · RBI Commercial Banks – Investment Portfolio Directions, 2025 (updated 1 Oct 2026), ALM Directions, 2025 & CRR/SLR Directions, 2025 (updated 27 Nov 2026) · Short Sale Directions, 2018 · Rupee IRD Directions, 2025 & Credit Derivatives Directions, 2026 · RBI TCCFM Press Release (4 Nov 2026) · FEDAI Rules 10th Ed. (20 Aug 2026) · BIS Triennial Survey (Apr 2025) · as at 31 December 2026".
-* Greeting / goodbye (new, verified unused in greetings.md and A19c): greeting "Hello everyone, and welcome to the trading floor. Today we begin treasury management, starting with why three desks became one."; goodbye "That is our integrated treasury desk set up. Close your notebook, rest your eyes, and I will meet you in the next class."
+* Greeting / goodbye (new, verified unused in greetings.md and A19c): greeting "Hello everyone, and welcome to the trading floor. Today we begin treasury management, starting with why three desks became one."; goodbye "Desk closed for today. Stretch, switch off, and I will meet you in the next class."
 * Story: 9:00 a.m. at the Mumbai treasury of Kaveri Commercial Bank (illustrative), where the money-market dealer, the forex dealer, and the bond dealer sit at one integrated desk. A Bengaluru manufacturing client also approaches the desk for a USD 400,000 royalty remittance and a foreign-currency loan. All bank names, amounts, and rates are illustrative.
 * Holds: recall and check questions 3–5 s; one-step sums 8 s; "your turn" numerical 15 s; blank mind map 5 s.
 * Say it right: "C-R-R", "S-L-R", "N-D-T-L", "A-L-M", "A-L-C-O", "H-Q-L-A", "H-T-M", "A-F-S", "F-V-T-P-L", "H-F-T", "I-F-R", "FEMA" as "FAY-ma", "F-D-I", "F-P-I", "E-C-B", "A-D-R", "G-D-R", "F-C-C-B", "C-C-I-L", "S-E-B-I", "I-R-D-A-I", "I-R-F", "C-D-S", "T-R-S", "T-C-C-F-M", "N-O-O-P-L", "A-G-L", "F-E-D-A-I", "B-I-S", "Nostro" as "NOSS-tro"; "AA-minus" for AA(-), "A-a-three" for Aa3; "eighty-four eighty" for ₹84.8000.
 * Not in this video: treasury organisation (department vs specialised branch), front/mid/back office segregation, dealer limits (daylight vs overnight, NOP-INR cap), forex dealing risks, and RBI Alert List (next class); money-market instruments and LAF (later in this module); full CRR/SLR computation and payment systems (later in this module); bond duration and derivative pricing (later in this module).
-* Length (c2): 1,894 spoken words + ~1.4 min of holds ≈ 14.5 min at 140 wpm; longest line ≤ 25 words.
+* Length (c2): 1,884 spoken words + 86 s holds ≈ 14.9 min (re-review c2).
 * Cue sheet: S scene · N note · G glow · M map · C card · B board mark · H hold. Stable picture: the integrated treasury desk seen from above (three desks joined into one), bridging the bank's branches (deposits and loans) to domestic and global markets.
 
 
@@ -111,7 +111,7 @@ N030 · The merchant book, because it serves an external customer rather than ba
 > 1 N: "Q1: Merchant book ✓" [F9]
 
 N031 · Question two, a twist: what is the daily minimum C-R-R today?
-> 1 C: Pause Check Q2 "Daily minimum CRR (from 16 Oct 2026)?" · H: 3 s
+> 1 C: Pause Check Q2 "Daily minimum CRR today?" · H: 3 s
 
 N032 · Ninety percent of required C-R-R. The ninety-nine percent rule ran only from mid-October to the end of November twenty twenty-six.
 > 1 N: "Q2: 90 % daily minimum ✓ (99 % only 16 Oct – 30 Nov 2026)" [F3]
@@ -138,7 +138,7 @@ N038 · First, low credit risk, because counterparties are sovereigns, regulated
 > 1 N: "1. Low credit risk (sovereigns / banks / CCIL)" [F14]
 
 N039 · Second, high leverage via money markets and swaps; third, low cost with few dealers and no branches; fourth, huge volume over thin margins.
-> 1 N: "2. Leverage · 3. Low operating cost (no branches)" [F14]
+> 1 N: "2. Leverage · 3. Low operating cost (no branches) · 4. Volume over thin margins" [F14]
 
 N041 · Treasury income comes from four bars: merchant spread, money-market deployment, investment coupons and dividends, and trading or arbitrage gains.
 > 1 S: four income bars "Merchant · Money Market · Investments · Trading/Arbitrage" [F15]
@@ -264,7 +264,7 @@ N080 · One global limit: a bank's overseas foreign-currency borrowing is capped
 > 1 B: box "Overseas FC Borrowing ≤ max(100% Tier I, USD 10m)" [F30]
 
 N080a · Older books say fifty percent of Tier One. Today fifty percent is not the cap; it is where extra conditions start.
-> 1 C: trap card "cap = 50 % of Tier I ✗ · cap = 100 % of unimpaired Tier I or USD 10 m, whichever higher ✓ · 50 % = where extra conditions start · inside the cap: Nostro ODs not adjusted within 5 days, overseas gold borrowing" [F30, F31] · book check S5
+> 1 C: trap card "cap = 50 % of Tier I ✗ · cap = 100 % of unimpaired Tier I or USD 10 m, whichever higher ✓ · 50 % = where extra conditions start · inside the cap: Nostro ODs not adjusted within 5 days" [F30, F31] · book check S5
 
 N081 · Above fifty percent of Tier One, banks need a Board policy, twelve percent C-R-A-R, and three-year maturity; export-credit loans sit outside.
 > 1 N: ">50% Tier I: Board policy + 12% CRAR + 3-yr min · Export credit excluded" · M: add node "Globalisation" [F31, F32]
