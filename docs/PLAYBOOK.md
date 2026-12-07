@@ -302,6 +302,14 @@ evening want to feel someone is *talking to them*. From A1 v3 on, every script f
   Goodbyes re-checked: no two alike (`greetings.md` regenerated from the scripts). Lesson learned: a rewrite tends to
   slide back into the same tics ("from memory", "remember one thing"), so run `template_lines.py` after every edit,
   not just once.
+- **2026-12-07, plain words for a non-banker** (owner: "I'm not the student, even I don't know that much banking
+  terminology because I'm not a banker; fix that too; which is important for examination and which is confusing,
+  concentrate more on them; they should pass in one attempt if they watched all our videos; simple regular Indian
+  English, cover everything"). Owner chose lessons up to 18–20 min and "one pilot, then all". Why: our scripts were
+  written for bank officers and had grown telegraphic: C07 c3 spoke B-P-V, M-D, N-O-O-P-L, H-T-M and A-F-S without
+  ever saying what they mean. `tools/voice/plain_check.py` (short form spoken first without its full form, or a line
+  over 25 words) found 741 such spots across the 41 locked A and C scripts. Pilot C07 c4: every term in plain words
+  the first time, five Tier-A confusion points spoon-fed with a worked example each, 14.5 → 20.3 min.
 
 ## 5c. The v2 look: a notebook that is drawn, and a map that grows (owner, 2026-11-19)
 Owner on the Incoterms r1 cut: "voice is fine, but visuals look too plain; need more refinement; and what about mind
