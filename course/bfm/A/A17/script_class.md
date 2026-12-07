@@ -11,6 +11,7 @@
 * Not in this lesson: loans against NRI deposits and housing loans to NRIs (A18); full Income-tax day-count tests and deemed-resident numericals (A18); deposit insurance (separate lesson).
 * Length: 1,993 spoken words + ~2.4 min of holds ≈ 14.5 min at 150 wpm (exact count verified by linter below).
 * Cue sheet: S scene · N note · G glow · M map · C card · B board mark · H hold. Stable picture: the four-drawer cabinet (NRE green, NRO amber, FCNR(B) blue, SNRR grey) with a fifth homecoming drawer (RFC teal) sliding out in Chapter 4.
+* Sameness pass (2026-12-07, owner: "sameness is the main problem"): 15 template lines reworded in this lesson's own words (lesson_spec "Natural, not a template"); no fact, number or line id changed.
 
 ---
 
@@ -20,7 +21,7 @@
 N001 · [warmly] Welcome back to the desk, everyone. Today money comes home from abroad, and we sort it into four neat drawers.
 > 1 S: notebook page; opening rule-version card "as at 31 December 2026" · 2 N: title "A17 · NRI Accounts"
 
-N002 · Calculator nearby. First, last class's homework: sixty thousand fees, forty thousand O-D-I, fifty thousand loan. What's left in her jar?
+N002 · Last class's homework first: sixty thousand fees, forty thousand O-D-I, fifty thousand loan. What's left in her jar?
 > 1 S: A16b jar card "USD 60k + 40k + 50k · limit USD 250k" · H: 4 s
 
 N003 · One hundred thousand dollars. One more from last class: maximum cash allowed when buying travel forex?
@@ -29,7 +30,7 @@ N003 · One hundred thousand dollars. One more from last class: maximum cash all
 N004 · Below fifty thousand rupees per journey. Today matters: N-R-I accounts appeared in six of seven exam cycles.
 > 1 N: "< ₹50,000 ✓" · 2 C: Importance Map badge "6/7 cycles · 21 mentions"
 
-N005 · Stay with me, and you'll fill the whole four-account table from memory. No heavy jargon, just one cabinet.
+N005 · By the end, you'll fill the whole four-account table from memory. No heavy jargon, just one cabinet.
 > 1 S: four-drawer cabinet outline appears on the notebook page
 
 
@@ -41,13 +42,13 @@ N006 · Picture Meera, a nurse in Dubai. Illustrative. She sends salary to Kochi
 N007 · She asks your branch: "Can I put both my salary and my flat rent into one N-R-E account?"
 > 1 S: branch counter; two buttons: "Yes — all in NRE" · "No — split them" · H: 3 s
 
-N008 · Hold your answer. Some say yes; others say put rent in N-R-O. By Chapter two, you'll know the exact rule.
+N008 · Rent into N-R-E, yes or no? Or does rent belong in N-R-O? You'll have the exact rule shortly.
 > 1 G: both buttons pulse once
 
 
 ## Chapter 1 · Who the accounts are for: NRI, PIO, OCI, and OCBs
 
-N009 · Chapter one: who can open these drawers? Under FEMA section two-v, a resident stayed over one-eighty-two days last financial year.
+N009 · Who can open these drawers? Under FEMA section two-v, a resident stayed over one-eighty-two days last financial year.
 > 1 S: chapter title "1 · Who the accounts are for" · 2 N: "FEMA s. 2(v): > 182 days in prior FY" [F1]
 
 N010 · Many think you stay resident until a hundred and eighty-two days pass. Wrong. Leave for a job, business, or an uncertain stay: non-resident at once.
@@ -80,13 +81,13 @@ N018 · O-C-Bs were overseas firms owned sixty percent plus by N-R-Is. On sixtee
 N019 · No O-C-B can open fresh accounts today. Incorporated erstwhile O-C-Bs invest fresh funds only via F-D-I with R-B-I clearance.
 > 1 N: "OCB now: no fresh accounts · FDI route only (with NOC)" [F7]
 
-N020 · Pause check. One: Meera leaves for a Dubai job today. When does she become non-resident under FEMA?
+N020 · Who counts as an N-R-I? One: Meera leaves for a Dubai job today. When does she become non-resident under FEMA?
 > 1 S: pause card "Ch 1 Check" · H: 3 s
 
 N021 · Immediately, on departure. Two: is an O-C-I cardholder an Indian citizen?
 > 1 N: "Day 1 ✓" · H: 3 s
 
-N022 · No, a foreign national. Three, the twist: can a newly formed O-C-B open an N-R-O account today?
+N022 · No, a foreign national. Three, a relic from the past: can a newly formed O-C-B open an N-R-O account today?
 > 1 N: "foreign national ✓" · H: 3 s
 
 N023 · No, derecognised in two thousand three. Remember: N-R-I is Indian citizen, O-C-I is foreign national, O-C-B is closed.
@@ -95,7 +96,7 @@ N023 · No, derecognised in two thousand three. Remember: N-R-I is Indian citize
 
 ## Chapter 2 · The four drawers: money in, money out, and the POA limit
 
-N024 · Chapter two: open the four drawers. Recall first: which year did R-B-I derecognise O-C-Bs?
+N024 · Now open the four drawers. A date to start: which year did R-B-I derecognise O-C-Bs?
 > 1 S: chapter title "2 · The four drawers" · H: 3 s
 
 N025 · Two thousand three. Meet the cabinet: N-R-E, N-R-O, F-C-N-R-B, and S-N-R-R.
@@ -158,13 +159,13 @@ N043 · Can he gift five lakh or remit to a friend? Never. P-O-A holders cannot 
 N044 · Note one loan line: rupee loans against N-R-E deposits cannot be repatriated abroad. All N-R-I loans come next class.
 > 1 N: "Loan vs NRE: no repatriation (full rules A18)" [F18]
 
-N045 · Pause check. One: tenure band of an F-C-N-R-B deposit?
+N045 · Drawer by drawer. One: tenure band of an F-C-N-R-B deposit?
 > 1 S: pause card "Ch 2 Check" · H: 3 s
 
 N046 · One to five years, fixed deposit only. Two: can an N-R-E P-O-A holder gift rupees to a resident?
 > 1 N: "1–5 yrs FD only ✓" · H: 3 s
 
-N047 · No, gifting is barred. Three, the twist: since June twenty twenty-six, can an N-R-I transfer N-R-O funds to S-N-R-R?
+N047 · No, gifting is barred. Three, a new door since June twenty twenty-six: can an N-R-I transfer N-R-O funds to S-N-R-R?
 > 1 N: "barred ✓" · H: 3 s
 
 N048 · Yes, within one million. Remember: F-C-N-R-B is term-only, N-R-O caps at one million with Forms one-forty-five and one-forty-six, and P-O-A cannot gift.
@@ -173,7 +174,7 @@ N048 · Yes, within one million. Remember: F-C-N-R-B is term-only, N-R-O caps at
 
 ## Chapter 3 · Tax, exchange risk, and FCNR(B) interest sums
 
-N049 · Chapter three: tax, exchange risk, and F-C-N-R-B math. Recall first: which account lets a non-relative resident join on former-or-survivor basis?
+N049 · Tax, exchange risk, and F-C-N-R-B math next. Warm-up: which account lets a non-relative resident join on former-or-survivor basis?
 > 1 S: chapter title "3 · Tax, risk, and FCNR(B) math" · H: 3 s
 
 N050 · N-R-O. Now, who carries exchange risk? Look at the currency on the deposit receipt.
@@ -242,7 +243,7 @@ N070 · First one-eighty days: two hundred. Next one-eighty: two hundred four. L
 N071 · Total interest: four hundred nine point seven eight; maturity: ten thousand four hundred nine point seven eight. Not four hundred flat!
 > 1 B: box "USD 10,409.78 ✓" [F32]
 
-N072 · Pause check. One: who bears exchange risk in an N-R-E account?
+N072 · Who carries what. One: who bears exchange risk in an N-R-E account?
 > 1 S: pause card "Ch 3 Check" · H: 3 s
 
 N073 · The depositor. Two: an F-C-N-R-B deposit breaks after nine months. How much interest is paid?
@@ -257,7 +258,7 @@ N075 · Plus three-fifty. Remember: N-R-E risk is yours; F-C-N-R-B risk is the b
 
 ## Chapter 4 · Coming home: RFC, RFC(D), and NRI facilities
 
-N076 · Chapter four: Meera comes home for good. Recall first: what is the base T-D-S rate on N-R-O interest before cess?
+N076 · Meera comes home for good. Before she does: what is the base T-D-S rate on N-R-O interest before cess?
 > 1 S: chapter title "4 · Coming home & NRI facilities" · H: 3 s
 
 N077 · Thirty percent. When Meera returns permanently, her N-R-O becomes a normal resident rupee account.
@@ -296,16 +297,16 @@ N087 · Property: N-R-Is and O-C-Is may buy residential or commercial property v
 N088 · They cannot buy or receive by gift agricultural land, farm houses, or plantations — only inherit them. Repatriation caps at two forex-funded residential properties.
 > 1 B: box "Agri/farmhouse/plantation: inherit ONLY · repat ≤ 2 res properties" [F30]
 
-N089 · Pause check. One: can a returning N-R-I let F-C-N-R-B run to maturity at the contracted rate?
+N089 · Coming home, tested. One: can a returning N-R-I let F-C-N-R-B run to maturity at the contracted rate?
 > 1 S: pause card "Ch 4 Check" · H: 3 s
 
 N090 · Yes. Two: does an R-F-C-D account earn interest?
 > 1 N: "yes ✓" · H: 3 s
 
-N091 · No, non-interest-bearing current account only. Three, the twist: can an O-C-I buy a coffee plantation in Coorg using N-R-E funds?
+N091 · No, non-interest-bearing current account only. Three, land with a catch: can an O-C-I buy a coffee plantation in Coorg using N-R-E funds?
 > 1 N: "no, 0% CA ✓" · H: 3 s
 
-N092 · No — plantations can only be inherited. One thing from Chapter four: R-F-C is the returning N-R-I's repatriable drawer, tax-free while R-N-O-R.
+N092 · No, plantations can only be inherited. And her drawer at home: R-F-C is the returning N-R-I's repatriable account, tax-free while R-N-O-R.
 > 1 N: "inherit only ✓" · 2 S: Chapter 4 notes dim to grey
 
 

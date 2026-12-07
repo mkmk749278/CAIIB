@@ -21,6 +21,7 @@
   close (~1.5 min).
 - **Cue sheet**: S scene · N note · G glow · M map · C card · B board mark (circle / box / underline / strike) · H hold.
   The board is cumulative inside a chapter; finished parts dim to grey. Music bed out under the sums and checks.
+* Sameness pass (2026-12-07, owner: "sameness is the main problem"): 16 template lines reworded in this lesson's own words (lesson_spec "Natural, not a template"); no fact, number or line id changed.
 
 ---
 
@@ -29,7 +30,7 @@
 N001 · [warmly] Hello, and welcome back. Last class, I left you with one question. At a forex counter, is the bank buying, or selling?
 > 0 C: rule-version card "FEDAI Rules, 10th edition (updated to 20 Aug 2026), as at 31 December 2026" · 1 S: notebook page; title "A01 · Which side of the counter?" · 2 N: the question in the margin "bank: buying or selling?"
 
-N002 · Hold your answer. By the end of chapter one, you'll never get it wrong again. And this one matters. Forex rate sums came up in all seven recent exams we checked.
+N002 · Keep your answer to yourself for now. A few minutes from here, you'll never get it wrong again. And it matters: forex rate sums came up in all seven recent exams we checked.
 > 1 G: the margin question pulses once
 
 ## Opening
@@ -46,12 +47,12 @@ N004a · Easy one first. The exporter's dollars. Coming into the bank, or going 
 N004b · In. Good. Keep that word, in. Now the harder one.
 > 1 N: exporter "IN"
 
-N005 · Here's my question. The father. Does he get the higher rate on the board, or the lower one? Lock your answer.
+N005 · Here's my question. The father. Does he get the higher rate on the board, or the lower one? Decide.
 > 1 B: circle the top and bottom rates · H: 3 s
 
 ## Chapter 1 · Which side of the counter?
 
-N006 · Chapter one. Many of you are thinking: the father is buying dollars, so he pays the bank's buying rate.
+N006 · The usual first thought: the father is buying dollars, so he pays the bank's buying rate.
 > 1 S: chapter title "1 · Which side of the counter?" · 2 N: thought bubble "father buys → buying rate?"
 
 N007 · It sounds logical. But it's wrong. And here's why.
@@ -81,25 +82,25 @@ N014 · And the exporter? His bill brings dollars in. In. So the bank buys. He g
 N015 · If you said "buying rate" for the father, you were standing on the customer's side. Come round to the bank's side, and it's easy.
 > 1 S: a small figure walks round the counter to the bank's side
 
-N016 · Pause check. Three quick ones. Answer each before I do. One. A son abroad sends two thousand five hundred dollars home to his mother. Bank buying, or selling?
+N016 · Let's see if in and out has landed. Three quick ones; answer each before I do. One. A son abroad sends two thousand five hundred dollars home to his mother. Bank buying, or selling?
 > 1 S: card "son abroad → mother · $2,500" · H: 3 s
 
 N017 · Buying. The dollars come in. Two. A student pays her foreign college fee by wire. Buying or selling?
 > 1 N: "IN → buys ✓" · 2 S: card "student → college abroad" · H: 3 s
 
-N018 · Selling. The dollars go out. Three, the twist. An importer wants dollars, so many of you think "importer buys". Which side is the bank on?
+N018 · Selling. The dollars go out. Three, the tricky one. An importer wants dollars, and it's tempting to say importer buys. Which side is the bank on?
 > 1 N: "OUT → sells ✓" · 2 S: card "importer pays supplier abroad" · H: 3 s
 
 N019 · Selling. The importer's dollars go out of the bank. Always the bank's side, never the customer's.
 > 1 N: "OUT → sells ✓" · 2 B: box "bank's side"
 
-N020 · [seriously] If you remember one thing from chapter one: in means the bank buys, out means the bank sells. And buying is always the lower number.
+N020 · [seriously] Say it with me: in means the bank buys, out means the bank sells. And buying is always the lower number.
 > 1 S: the chapter card fills: "IN = buy (lower) · OUT = sell (higher)"; finished parts dim to grey
 
 
 ## Chapter 2 · The rate ladder
 
-N021 · Chapter two. First, from chapter one. An exporter's dollars come in. Is the bank buying or selling? And is that the lower number, or the higher?
+N021 · Now to the rungs of the ladder. Warm up: an exporter's dollars come in. Is the bank buying or selling? And is that the lower number, or the higher?
 > 1 S: chapter title "2 · The rate ladder" · 2 S: exporter card, arrow IN · H: 3 s
 
 N022 · Buying, and the lower number. Good. But the board had four rates, not two. So which buying rate?
@@ -171,24 +172,24 @@ N042 · So, the full T-T selling figure, not the rounded one. Eighty-five point 
 N043 · Look. The same four rates we saw on the board at the start. And one tip. Use the multiplier, not the percent key. It works the same on every basic calculator.
 > 1 S: the four boxes slide onto the board; they match · 2 N: "use multipliers, not the % key" · Music bed in
 
-N044 · Pause check for chapter two. Three quick ones. One. In "eighty-five forty, eighty-five forty-two", which is the bid?
+N044 · Can you read a quote now? Three quick ones. One. In "eighty-five forty, eighty-five forty-two", which is the bid?
 > 1 S: card "85.40 / 85.42" · H: 3 s
 
 N045 · Eighty-five forty, the lower one. The bank buys there. Two. T-T rates, or bill rates: which sit closer to the market?
 > 1 N: "bid = 85.40 ✓" · H: 3 s
 
-N046 · T-T rates. Money moves at the same time, nothing to wait for. Three, the twist. Who fixes the bank's margin: FEDAI, R-B-I, or the bank?
+N046 · T-T rates. Money moves at the same time, nothing to wait for. Three, and this one catches people. Who fixes the bank's margin: FEDAI, R-B-I, or the bank?
 > 1 N: "TT = nearest the market ✓" · H: 3 s
 
 N047 · The bank itself. FEDAI fixes which rate to use. Not how big the margin is.
 > 1 N: "margin: the bank ✓" [F8]
 
-N048 · [seriously] If you remember one thing from chapter two: T-T rates sit next to the market, bill rates one rung further out.
+N048 · [seriously] Picture the ladder once more: T-T rates sit next to the market, bill rates one rung further out.
 > 1 S: the ladder, TT rungs glowing, bill rungs outside; finished parts dim to grey
 
 ## Chapter 3 · Which rate for which deal
 
-N049 · Chapter three. First, from chapter two. Bill selling. Is its margin added to the ask, or to T-T selling?
+N049 · Now to real counter cases. First, bill selling. Is its margin added to the ask, or to T-T selling?
 > 1 S: chapter title "3 · Which rate for which deal" · H: 3 s
 
 N050 · To T-T selling. Good. FEDAI's rules tell us which rung each deal uses. I give the deal, you say the rate, before I do.
@@ -230,7 +231,7 @@ N061 · And one rule above all five. If the customer has already booked a contra
 N062 · Now a question that splits the class. The bank bought an export bill. On the due date, it isn't paid. The bank converts the unpaid dollars into a rupee debt on the exporter. Which rate?
 > 1 S: the export bill card stamped "unpaid" · H: 3 s
 
-N063 · Some of you are thinking bill buying, since it was a bill. Others, bill selling. Both are wrong. It's T-T selling.
+N063 · It was a bill, so bill buying? Or bill selling? Neither. It's T-T selling.
 > 1 B: strike "bill buying", strike "bill selling" · 2 N: "TT selling" [F18]
 
 N064 · Think it through. The bank paid him rupees for dollars that never came. Now he owes the bank those dollars. In effect, the bank sells them to him.
@@ -257,10 +258,10 @@ N069 · Now test that hook. The bank paid an importer's supplier under a letter 
 N070 · No. Nothing is undone. The bank sold dollars to pay the supplier, and the importer still owes for them. So, the same rate as retirement: bill selling, or his contract rate.
 > 1 B: strike "flip?" · 2 N: "import crystallisation = same as retirement" [F21]
 
-N071 · Pause check for chapter three. Three quick ones. One. An importer sends an advance payment for goods, by wire. Which rate?
+N071 · Three counter cases, your call each time. One. An importer sends an advance payment for goods, by wire. Which rate?
 > 1 S: card "importer's advance by wire" · H: 3 s
 
-N072 · T-T selling. It's a remittance going out, not an import bill. Two, the twist. A customer cancels a forward sale contract on its due date. Which rate?
+N072 · T-T selling. It's a remittance going out, not an import bill. Two, the hard one. A customer cancels a forward sale contract on its due date. Which rate?
 > 1 N: "outward remittance → TT selling ✓" [F14] · H: 3 s
 
 N073 · T-T buying. Undoing a sale, so the bank buys back. Three. An exporter has a forward contract at eighty-five point three. The bank buys his bill today. Which rate?
@@ -269,7 +270,7 @@ N073 · T-T buying. Undoing a sale, so the bank buys back. Three. An exporter ha
 N073a · His contract rate, eighty-five point three. A booked contract beats the board.
 > 1 N: "contract rate ✓" [F26]
 
-N074 · [seriously] If you remember one thing from chapter three: undo a deal, flip sides on the T-T rung. An unpaid import bill doesn't flip.
+N074 · [seriously] The rule that settles every undo: flip sides on the T-T rung. An unpaid import bill doesn't flip.
 > 1 S: the deal list complete beside the ladder; finished parts dim to grey · Music bed in
 
 ## Close
@@ -283,7 +284,7 @@ N075a · T-T selling. Eighteen thousand times eighty-five point five zero five f
 N076 · The exporter's forty thousand dollar bill, bought today. Which rate? Bill buying. Thirty-four lakh, ten thousand, eight hundred seventy-six rupees, before interest.
 > 1 S: exporter's card "$40,000 bill bought" · H: 3 s after "Which rate?" · 2 S: "40,000 × 85.2719 = ₹34,10,876.00 (before transit interest)"
 
-N077 · Now the map, from memory. Say each answer before I show it. Step one. What do you ask first, at any counter?
+N077 · Now build the whole map yourself. Say each answer before I show it. Step one. What do you ask first, at any counter?
 > 1 M: map branch "Rates" (12 o'clock), node 1 empty · H: 5 s
 
 N078 · Is the currency coming in, or going out? In, the bank buys. Out, it sells. Step two. T-T or bill: how do you choose?

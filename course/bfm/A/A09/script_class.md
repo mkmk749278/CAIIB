@@ -30,6 +30,7 @@
 - **Cue sheet**: S scene · N note · G glow · M map · C card · B board mark · H hold. Pictures: the scrutiny desk with a
   five-slot clock (one slot per banking day); the March 2027 calendar strip; the A02 Nostro picture with the New York
   bank.
+* Sameness pass (2026-12-07, owner: "sameness is the main problem"): 25 template lines reworded in this lesson's own words (lesson_spec "Natural, not a template"); no fact, number or line id changed.
 
 ---
 
@@ -55,13 +56,13 @@ N005 · It depends on why the bank is shut. By the end of the class, you'll answ
 
 ## Chapter 1 · The rule book
 
-N006 · Chapter one. First, from last class. Banks deal in goods, or in documents?
+N006 · Start where last class ended. Banks deal in goods, or in documents?
 > 1 S: chapter title "1 · The rule book" · H: 3 s
 
 N007 · Documents. And the rule book for those documents is U-C-P six hundred. Uniform Customs and Practice for Documentary Credits, from the I-C-C in Paris.
 > 1 C: card "UCP 600 · ICC · in force 1 July 2007" [F1]
 
-N008 · Many of you think it is a law. It isn't. It applies only when the L-C itself says it is subject to U-C-P six hundred.
+N008 · It sounds like a law. It isn't. It applies only when the L-C itself says it is subject to U-C-P six hundred.
 > 1 C: trap card "UCP is law ✗ · applies when the LC says so ✓" [F1]
 
 N009 · How many articles? Thirty-nine. The one before it, U-C-P five hundred, had forty-nine.
@@ -85,18 +86,18 @@ N013a · One from that shelf. A bank that passes instructions to another bank is
 N014 · Today we live on three shelves: checking, documents, dates. Plus reimbursement.
 > 1 G: shelves 3, 4, 5 glow; a small tag on shelf 2 "Art. 13"
 
-N015 · Pause check for chapter one. One. U-C-P six hundred, how many articles?
+N015 · Settle the rule book first. One. U-C-P six hundred, how many articles?
 > 1 S: card "how many articles?" · H: 3 s
 
-N016 · Thirty-nine. Two, the twist. An L-C doesn't mention U-C-P at all. Does U-C-P six hundred still apply?
+N016 · Thirty-nine. Two, the one that surprises people. An L-C doesn't mention U-C-P at all. Does U-C-P six hundred still apply?
 > 1 N: "39 ✓" · H: 3 s
 
-N017 · No. It must be written into the credit. [seriously] If you remember one thing from chapter one: U-C-P is a rule book the L-C chooses.
+N017 · No. It must be written into the credit. Think of U-C-P as a rule book the L-C chooses.
 > 1 N: "only if the LC says so ✓" · 2 S: the shelf; finished parts dim to grey
 
 ## Chapter 2 · The checking clock
 
-N018 · Chapter two. First, from chapter one. Which shelf holds the checking?
+N018 · Now the checking itself. Which shelf holds it?
 > 1 S: chapter title "2 · The checking clock" · H: 3 s
 
 N019 · Fourteen to sixteen. Handing the documents to a bank under the L-C is called presentation.
@@ -153,21 +154,21 @@ N035 · Her bank finds the documents complying, pays her, and posts them to Hamb
 N036 · Yes. Found complying and sent on, they must be paid for, even if lost on the way.
 > 1 C: card "Art. 35: complying + forwarded → issuing bank pays, even if lost in transit" [F22]
 
-N037 · Pause check for chapter two. One. Five calendar days, or banking?
+N037 · The clock, tested. One. Five calendar days, or banking?
 > 1 S: card "5 ... days?" · H: 3 s
 
-N038 · Banking. Two, the twist. The refusal notice lists two discrepancies. Next day the bank finds a third. Can it add it?
+N038 · Banking. Two, a second thought. The refusal notice lists two discrepancies. Next day the bank finds a third. Can it add it?
 > 1 N: "banking ✓" · H: 3 s
 
-N039 · No. One notice, every discrepancy. [seriously] If you remember one thing from chapter two: five banking days, one complete notice.
+N039 · No. One notice, every discrepancy. Five banking days, one complete notice: that's the deal.
 > 1 N: "one notice ✓" · 2 S: the desk; finished parts dim to grey
 
 ## Chapter 3 · Three documents
 
-N040 · Chapter three. First, from chapter two. A complying presentation: L-C terms, U-C-P articles, and what third thing?
+N040 · Now the third leg. A complying presentation: L-C terms, U-C-P articles, and what else?
 > 1 S: chapter title "3 · Three documents" · H: 3 s
 
-N041 · Standard banking practice. Its book is I-S-B-P, International Standard Banking Practice. Many of you think it is a second rule book. It isn't.
+N041 · Standard banking practice. Its book is I-S-B-P, International Standard Banking Practice. People treat it as a second rule book. It isn't.
 > 1 C: trap card "ISBP is a rule ✗ · practice that supports UCP ✓" [F21]
 
 N042 · It's how checkers apply U-C-P six hundred. The syllabus calls it I-S-B-P seven forty-five; that's the name you'll see in the exam. The current edition is eight twenty-one, from twenty twenty-three.
@@ -203,18 +204,18 @@ N051 · Dated no later than shipment, unless it shows cover from the shipment da
 N052 · At least a hundred and ten per cent of the C-I-F or C-I-P value.
 > 1 B: circle "110%" · 2 N: "≥ 110% of CIF / CIP value" [F15]
 
-N053 · Pause check for chapter three. One. Is I-S-B-P a rule?
+N053 · Two from the document desk. One. Is I-S-B-P a rule?
 > 1 S: card "ISBP: rule?" · H: 3 s
 
-N054 · No, practice. Two, the twist. The insurance is dated a day after shipment, but says cover starts from shipment. Accept?
+N054 · No, practice. Two, read the dates closely. The insurance is dated a day after shipment, but says cover starts from shipment. Accept?
 > 1 N: "practice ✓" · H: 3 s
 
-N055 · Yes. Cover started in time. [seriously] If you remember one thing from chapter three: each document has a few checks; learn those, not the whole book.
+N055 · Yes. Cover started in time. The way to study this: each document has a few checks; learn those, not the whole book.
 > 1 N: "accept ✓" · 2 S: the three desk cards; finished parts dim to grey
 
 ## Chapter 4 · The date calendar
 
-N056 · Chapter four. First, from chapter three. Insurance from a broker, signing only as broker?
+N056 · Deadlines next. Insurance from a broker, signing only as broker?
 > 1 S: chapter title "4 · The date calendar" · H: 3 s
 
 N057 · Not accepted. Now three dates rule every presentation. The latest shipment date, the expiry date, and twenty-one days after shipment.
@@ -229,7 +230,7 @@ N059 · Her bill of lading shows shipped on board Thursday, the fourth of March.
 N060 · Thursday the twenty-fifth. Four plus twenty-one, before the expiry.
 > 1 S: the strip fills 5 → 25; 25 circled "last day" · 2 B: cross out 28 [F4]
 
-N061 · Many of you think only the expiry date matters. It doesn't. Two limits; the earlier one wins. Documents presented too late are called stale.
+N061 · Only the expiry date matters? No. Two limits; the earlier one wins. Documents presented too late are called stale.
 > 1 C: trap card "only expiry matters ✗ · earlier of expiry and shipment + 21 ✓ · late = stale"
 
 N062 · She ships on the eleventh. Eleven plus twenty-one is thirty-two. March has thirty-one days, so that's the first of April.
@@ -265,18 +266,18 @@ N071 · One more shelf-five rule. "About" or "approximately" in an L-C allows te
 N072 · Without it, a quantity may still vary five per cent, unless counted in units. Partial shipments are allowed, unless the L-C says no.
 > 1 N: "Art. 30(b): quantity ±5% (not for units / items; amount not exceeded) · Art. 31: partial shipments ✓ unless prohibited" [F18]
 
-N073 · Pause check for chapter four. One. Twenty-one days: calendar or banking?
+N073 · Count the days with me. One. Twenty-one days: calendar or banking?
 > 1 S: card "21 days?" · H: 3 s
 
-N074 · Calendar. Two, the twist. Expiry on Sunday, Monday a holiday, so it moves to Tuesday. But on Tuesday a strike shuts the bank. More days?
+N074 · Calendar. Two, a nasty calendar. Expiry on Sunday, Monday a holiday, so it moves to Tuesday. But on Tuesday a strike shuts the bank. More days?
 > 1 N: "calendar ✓" · 2 S: strip Sun · Mon · Tue; Tue gets a strike band · H: 6 s
 
-N075 · No. Tuesday's closure is force majeure, Article thirty-six. [seriously] If you remember one thing from chapter four: closed for a holiday, it moves; closed by force majeure, it doesn't.
+N075 · No. Tuesday's closure is force majeure, Article thirty-six. So a holiday moves the date; force majeure doesn't.
 > 1 N: "Art. 36: no extension ✓" · 2 S: the calendar; finished parts dim to grey
 
 ## Chapter 5 · Getting the money back
 
-N076 · Chapter five. First, from chapter four. Which date never moves?
+N076 · Reimbursement last. Which date never moves?
 > 1 S: chapter title "5 · Getting the money back" · H: 3 s
 
 N077 · The latest shipment date. Now, her Indian bank paid her under its confirmation. How does it get its dollars back from Hamburg?
@@ -312,13 +313,13 @@ N085a · Two more. The authorisation carries no expiry date. And a claim for a f
 N086 · And if New York doesn't pay? Hamburg still owes her bank. That's Article thirteen of U-C-P.
 > 1 N: "UCP 13: issuing bank stays liable" [F19]
 
-N087 · Pause check for chapter five. One. Who checks the documents: the reimbursing bank?
+N087 · Two on reimbursement. One. Who checks the documents: the reimbursing bank?
 > 1 S: card "reimbursing bank checks?" · H: 3 s
 
-N088 · No. Two, the twist. Days to process a claim: three or five?
+N088 · No. Two, numbers that look alike. Days to process a claim: three or five?
 > 1 N: "no ✓" · H: 3 s
 
-N089 · Three under U-R-R. Five is the checking clock under U-C-P. [seriously] If you remember one thing from chapter five: the reimbursing bank follows the authorisation, never the credit.
+N089 · Three under U-R-R. Five is the checking clock under U-C-P. And the reimbursing bank follows the authorisation, never the credit.
 > 1 N: "URR 3 · UCP 5 ✓" · 2 S: the Nostro picture; finished parts dim to grey
 
 ## Close
@@ -332,7 +333,7 @@ N092 · The twenty-third. Two. The L-C says, goods must be of good quality, and 
 N093 · Ignores it. Three. A presentation complied, and the courier lost it on the way to the issuing bank. Who bears it?
 > 1 N: "ignore ✓" · H: 6 s
 
-N094 · The issuing bank still pays, Article thirty-five. Now the map, from memory. First node: U-C-P six hundred.
+N094 · The issuing bank still pays, Article thirty-five. Now build the map yourself. First node: U-C-P six hundred.
 > 1 N: "issuing bank pays ✓" · 2 M: branch "Trade documents", new nodes "UCP 600 · checking · documents · dates · URR 725" empty · H: 4 s
 
 N095 · Thirty-nine articles, only if the L-C says so. Second node: the checking.
@@ -356,5 +357,5 @@ N100 · Homework. Take this month's calendar. Pick a shipment date, and mark the
 N101 · Next class, a full L-C case, exam style. The buyer asks the bank not to pay. Can he stop it?
 > 1 S: a case card, face down, "A10"
 
-N102 · [warmly] That's today's class. Count your days carefully, and I'll see you next time.
+N102 · [warmly] That's today's class. Count your days carefully; the calendar is where marks leak.
 > 1 S: the calendar settles; lights dim

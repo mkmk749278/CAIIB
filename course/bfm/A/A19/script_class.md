@@ -11,6 +11,7 @@
 * Not in this lesson: FDI/FPI rules, NDI schedules, share pledges, FC-GPR/FC-TRS, and refunds (next two classes); Trade Credit ≤ 3 years in detail (import finance); GIFT City IBU setup (IFSC).
 * Length: 1858 spoken words + ~2.4 min of holds ≈ 14.3 min at 150 wpm (exact count verified by linter; 0 lines > 25 words; 0 spoken lesson codes).
 * Cue sheet: S scene · N note · G glow · M map · C card · B board mark · H hold. Stable picture: a bridge from foreign lenders to Indian borrowers with six toll booths (borrowers, lenders, limit, MAMP, cost/currency, end-uses), plus a second lane for depository receipts and overseas bonds.
+* Sameness pass (2026-12-07, owner: "sameness is the main problem"): 10 template lines reworded in this lesson's own words (lesson_spec "Natural, not a template"); no fact, number or line id changed.
 
 ---
 
@@ -23,13 +24,13 @@ N001 · [warmly] Hello everyone, good to have your company again. Tonight we bui
 N002 · Keep your basic calculator close. First, last class's homework: a twenty-eight-lakh flat in the ninety-percent L-T-V slab. Loan and margin?
 > 1 S: homework card '₹28,00,000 flat · 90% LTV (illustrative)' · H: 4 s
 
-N003 · Loan twenty-five lakh twenty thousand rupees; margin two lakh eighty thousand rupees. Quick recall from two classes back: who bears F-C-N-R-B currency risk?
+N003 · Loan twenty-five lakh twenty thousand rupees; margin two lakh eighty thousand rupees. And from two classes back: who bears F-C-N-R-B currency risk?
 > 1 N: '₹25,20,000 / ₹2,80,000 ✓' [F24] · 2 S: recall card 'FCNR(B) FX risk?' · H: 3 s
 
 N004 · The bank bears it, since repayment is in foreign currency. This topic appeared in four of seven exam cycles, and E-C-B changed in twenty twenty-six.
 > 1 N: 'Bank bears FX risk ✓' · 2 C: Importance Map badge '4/7 cycles · Feb 2026 ECB Overhaul' [F1]
 
-N005 · Stay with me: by the end, you will apply the twenty twenty-six E-C-B rules and tell A-D-R, G-D-R, I-D-R, F-C-C-B, and Masala Bonds apart.
+N005 · By the end, you will apply the twenty twenty-six E-C-B rules and tell A-D-R, G-D-R, I-D-R, F-C-C-B, and Masala Bonds apart.
 > 1 S: bridge graphic appears: 'Foreign Lenders → Toll Booths → Indian Borrowers' + second lane 'Depository Receipts'
 
 
@@ -41,13 +42,13 @@ N006 · Meet Deccan Precision Limited, an auto-component manufacturer in Hyderab
 N007 · Their finance head asks your branch two things: does the old seven-fifty-million annual cap apply, and can our bank issue a standby L-C guarantee?
 > 1 S: two buttons: 'Old 750M cap + Bank SBLC allowed' · 'New 2026 cap + Bank guarantee barred' · H: 3 s
 
-N008 · Lock your answer. Many exam guides still teach the pre-twenty-twenty-six E-C-B rules. Let's cross the bridge booth by booth to see the current law.
+N008 · Decide now. Exam guides still teach the pre-twenty-twenty-six E-C-B rules. Let's cross the bridge booth by booth to see the current law.
 > 1 G: both buttons pulse once
 
 
 ## Chapter 1 · ECB after February 2026
 
-N009 · Chapter one: External Commercial Borrowings after sixteen February twenty twenty-six. R-B-I consolidated E-C-B into Schedule One of the Borrowing and Lending Regulations.
+N009 · External Commercial Borrowings after sixteen February twenty twenty-six. R-B-I consolidated E-C-B into Schedule One of the Borrowing and Lending Regulations.
 > 1 S: chapter title '1 · ECB after Feb 2026' · 2 N: 'FEMA 3(R)(5)/2026-RB · eff. 16 Feb 2026' [F1]
 
 N010 · Old loans with an L-R-N before sixteen February twenty twenty-six stay on old rules, except reporting. First booth: who is an eligible borrower?
@@ -59,7 +60,7 @@ N011 · Any non-individual Indian entity formed or registered under a Central or
 N012 · Firms under insolvency or restructuring may borrow if their plan permits. Pending FEMA investigations do not bar borrowing once disclosed in Form E-C-B One.
 > 1 N: 'CIRP/restructuring: if plan permits · Investigation: disclose' [F2]
 
-N013 · Second booth: recognised lenders. Many of you are thinking the lender must be from an F-A-T-F or I-O-S-C-O compliant country.
+N013 · Second booth: recognised lenders. Old notes say the lender must be from an F-A-T-F or I-O-S-C-O compliant country.
 > 1 S: Toll Booth 2 'Recognised Lenders' · 2 N: thought bubble 'FATF/IOSCO required?'
 
 N014 · Not anymore. From sixteen February twenty twenty-six, recognised lenders are any person resident outside India, overseas branches of R-B-I-regulated lenders, and I-F-S-C financial institutions.
@@ -119,7 +120,7 @@ N031 · Notice what moved off the negative list: ordinary working capital and ge
 N032 · Entities regulated by R-B-I—banks, A-I-F-Is, and N-B-F-Cs—cannot issue any guarantee, standby L-C, L-o-U, or L-o-C for E-C-Bs. So Deccan Precision's S-B-L-C request fails.
 > 1 N: 'RBI-RE guarantee bar: NO bank guarantee/SBLC/LoU/LoC' [F8] · 2 B: underline 'NO'
 
-N033 · Pause check for chapter one. One: can a regulated N-B-F-C exceed the three-hundred-percent net-worth E-C-B cap? Two: can an Indian bank issue an E-C-B guarantee?
+N033 · Two at the first booth. One: can a regulated N-B-F-C exceed the three-hundred-percent net-worth E-C-B cap? Two: can an Indian bank issue an E-C-B guarantee?
 > 1 S: Pause Check 1 (2 questions) · H: 5 s
 
 N034 · One: yes, regulated financial borrowers are exempt. Two: no, R-B-I entities face a blanket guarantee bar. Remember: higher of one billion or three hundred percent.
@@ -128,7 +129,7 @@ N034 · One: yes, regulated financial borrowers are exempt. Two: no, R-B-I entit
 
 ## Chapter 2 · Reporting, late fees, operations, and conversion
 
-N035 · Chapter two: after the loan is signed—reporting, late fees, parking, and equity conversion. First, recall: what is the outstanding cap for one-to-three-year manufacturing E-C-Bs?
+N035 · After the loan is signed: reporting, late fees, parking, and equity conversion. Warm-up: what is the outstanding cap for one-to-three-year manufacturing E-C-Bs?
 > 1 S: chapter title '2 · Reporting, Operations & Conversion' · 2 S: recall card 'Mfg 1–3 yr cap?' · H: 3 s
 
 N036 · One hundred fifty million dollars outstanding. Now follow reporting: first, file Form E-C-B One through your designated A-D bank for a Loan Registration Number.
@@ -179,7 +180,7 @@ N049 · Finally, converting E-C-B into equity. Even matured unpaid E-C-B may con
 N050 · Which exchange rate fixes the rupee liability on conversion? The rate prevailing on the conversion agreement date, or a rate that gives no higher liability.
 > 1 N: 'FX rate: conversion agreement date (or lower liability)' [F13]
 
-N051 · Pause check for chapter two. One: how many calendar days does a borrower get to file Form E-C-B Two? Two: does M-A-M-P block equity conversion?
+N051 · The paperwork, tested. One: how many calendar days does a borrower get to file Form E-C-B Two? Two: does M-A-M-P block equity conversion?
 > 1 S: Pause Check 2 (2 questions) · H: 5 s
 
 N052 · One: seven calendar days from month-end. Two: no, equity conversion is M-A-M-P exempt. Remember: L-R-N before drawdown, event-based E-C-B Two in seven calendar days.
@@ -188,7 +189,7 @@ N052 · One: seven calendar days from month-end. Two: no, equity conversion is M
 
 ## Chapter 3 · ADR, GDR, FCCB, IDR, and overseas rupee bonds
 
-N053 · Chapter three: the second lane on our bridge—depository receipts and overseas bonds. Quick recall: what is the flat L-S-F for a delayed Form E-C-B One?
+N053 · The second lane on our bridge: depository receipts and overseas bonds. A fee to recall first: the flat L-S-F for a delayed Form E-C-B One?
 > 1 S: chapter title '3 · ADR, GDR, FCCB, IDR & Rupee Bonds' · 2 S: recall card 'ECB 1 LSF?' · H: 3 s
 
 N054 · Seven thousand five hundred rupees. Now look at American and Global Depository Receipts—A-D-R in the U-S, G-D-R globally—under the Depository Receipts Scheme twenty fourteen.
@@ -230,7 +231,7 @@ N065 · Additional Tier One Perpetual Debt Instruments, Tier Two capital, and lo
 N066 · From one October twenty twenty-five, overseas foreign-currency or rupee-bond A-T-One P-D-Is cap at one point five percent of Risk Weighted Assets, replacing forty-nine percent.
 > 1 N: 'Overseas AT1 PDI cap = 1.5% of RWAs (eff. 1 Oct 2025)' [F23] · 2 B: circle '1.5% of RWAs'
 
-N067 · Pause check for chapter three. One: in which currency are I-D-Rs denominated? Two: what is the current cap on a bank's overseas A-T-One P-D-Is?
+N067 · Second lane, tested. One: in which currency are I-D-Rs denominated? Two: what is the current cap on a bank's overseas A-T-One P-D-Is?
 > 1 S: Pause Check 3 (2 questions) · H: 5 s
 
 N068 · One: Indian Rupees only. Two: one point five percent of Risk Weighted Assets. Remember: A-D-R and G-D-R go abroad; I-D-R comes to India in rupees.

@@ -11,6 +11,8 @@
 * Not in this video: Pledge of shares, FIRMS/SMF reporting forms and Late Submission Fee, documents for obtaining foreign investment, and refund rules — all in the next class (A19c).
 * Length estimate: 1,896 spoken words (~14 minutes at ~130 wpm including holds).
 * Cue-sheet legend: S: scene · N: notebook note · G: glow · B: board mark (circle/box/underline/strike) · M: mind-map node · C: card · H: hold. Stable picture: the borrowing bridge widens into the equity lane with five toll booths (who · into what · instrument · sector/route · forms next class).
+* Sameness pass (2026-12-07, owner: "sameness is the main problem"): 13 template lines reworded in this lesson's own words (lesson_spec "Natural, not a template"); no fact, number or line id changed.
+
 ---
 
 ## Warm-up & Opening
@@ -39,15 +41,15 @@ N007 · Meridian puts five crore into equity for eight per cent, plus thirty lak
 N008 · Your branch gets the funds. Some say eight per cent is below ten, so F-P-I.
 > 1 S: two buttons "FPI (<10%)" · "FDI (unlisted)"
 
-N009 · Others say unlisted is always F-D-I. Which side are you on, and what else matters?
+N009 · Or is unlisted always F-D-I? Which side are you on, and what else matters?
 > 1 G: both buttons · H: 3 s
 
-N010 · Hold that answer. Today we clear every toll booth on India's equity lane.
+N010 · Keep that answer. Today we clear every toll booth on India's equity lane.
 > 1 S: equity lane with 5 toll booths ("Who · Into What · Instrument · Sector/Route · Forms next class") · 2 N: "Goal: classify FDI/FPI, check investor, entity, instrument & sector rules"
 
 ## Chapter 1 · The equity lane: FDI, FPI, and the NDI snapshot
 
-N011 · Chapter one. Foreign investment follows the Non-Debt Instruments Rules, twenty nineteen, updated to September twenty twenty-six.
+N011 · Foreign investment follows the Non-Debt Instruments Rules, twenty nineteen, updated to September twenty twenty-six.
 > 1 S: chapter title "1 · The equity lane & NDI snapshot" · 2 M: "Equity lane: NDI Rules 2019" [F1]
 
 N012 · Non-debt covers nine classes: company equity, L-L-P capital, R-E-I-Ts, Inv-I-Ts, A-I-Fs, property, and equity receipts.
@@ -77,7 +79,7 @@ N019 · Now the classic trap: F-D-I versus F-P-I. Many think ten per cent separa
 N020 · Not in unlisted companies. Any repatriable equity stake in an unlisted company is F-D-I, even one per cent.
 > 1 C: trap card right side "Right: Unlisted company = ALWAYS FDI (any %)" [F5] · 2 B: box "unlisted = always FDI"
 
-N021 · Remember my opening question on Meridian's eight per cent stake? Sahyadri is unlisted, so it is F-D-I.
+N021 · So, Meridian's eight per cent stake from the start? Sahyadri is unlisted, so it is F-D-I.
 > 1 S: Sahyadri card flips to "FDI ✓" [F5]
 
 N022 · The ten per cent line applies only to listed companies, tested on a fully diluted basis.
@@ -137,7 +139,7 @@ N039 · Pricing rule: floor on entry, ceiling on exit, and never an assured exit
 N040 · Unlisted fair value needs a C-A, SEBI Merchant Banker, or Cost Accountant certificate, valid ninety days.
 > 1 N: "Unlisted valuer: CA / SEBI MB / Cost Accountant · max 90 days · N/A non-repatriation" [F17]
 
-N041 · Pause check for Chapter one. First: five per cent equity in an unlisted company—F-D-I or F-P-I?
+N041 · Sort these at the first booth. First: five per cent equity in an unlisted company, F-D-I or F-P-I?
 > 1 S: Pause Check 1 (Q1) · H: 3 s
 
 N042 · F-D-I, because unlisted equity is always F-D-I. Second: a twelve per cent F-D-I stake drops to seven. What now?
@@ -146,12 +148,12 @@ N042 · F-D-I, because unlisted equity is always F-D-I. Second: a twelve per cen
 N043 · Still F-D-I. Third: how many trading days to divest an unapproved F-P-I breach?
 > 1 N: "2: Still FDI ✓" [F8] · 2 S: Pause Check 1 (Q3) · H: 5 s
 
-N044 · Five trading days from settlement. One thing to remember: ten per cent diluted tests listed companies; unlisted is always F-D-I.
+N044 · Five trading days from settlement. The ten per cent line, settled: ten per cent diluted tests listed companies; unlisted is always F-D-I.
 > 1 N: "3: 5 trading days ✓" [F10, F11] · 2 C: summary strip "Listed ≥10% diluted = FDI · Unlisted = always FDI"
 
 ## Chapter 2 · Who may invest, and into what entity
 
-N045 · Chapter two. Recall from Chapter one: how many days is an unlisted-share valuation certificate valid?
+N045 · Next booth: who can invest, and in what. A number from the first booth: how many days is an unlisted-share valuation certificate valid?
 > 1 S: chapter title "2 · Who and into what" · H: 3 s
 
 N046 · Ninety days. Now step up to toll booth one: who may invest under the N-D-I Rules?
@@ -226,7 +228,7 @@ N068 · Bank shares acquired through loan restructuring or defaults are exempt; 
 N069 · Second, foreign technology collaboration means foreign technology transfer, including franchise, trademark, brand-name, or management-contract licensing.
 > 1 C: card "Foreign technology collaboration = franchise, trademark, brand name, management contract" [F33]
 
-N070 · Pause check for Chapter two. First: can an F-P-I invest in an L-L-P in a one hundred per cent automatic sector?
+N070 · The second booth, tested. First: can an F-P-I invest in an L-L-P in a one hundred per cent automatic sector?
 > 1 S: Pause Check 2 (Q1) · H: 3 s
 
 N071 · No, F-P-Is are barred from L-L-Ps. Second: the twenty twenty-six regular startup turnover cap?
@@ -235,12 +237,12 @@ N071 · No, F-P-Is are barred from L-L-Ps. Second: the twenty twenty-six regular
 N072 · Two hundred crore—three hundred for Deep Tech. Third: can foreign-owned firms use domestic loans downstream?
 > 1 N: "2: ₹200 cr (Deep Tech ₹300 cr) ✓" [F31] · 2 S: Pause Check 2 (Q3) · H: 5 s
 
-N073 · No, only overseas funds or internal accruals. One thing to remember: check country and beneficial owner before checking the sector.
+N073 · No, only overseas funds or internal accruals. The order that saves you: check country and beneficial owner before checking the sector.
 > 1 N: "3: No domestic loans ✓" [F32] · 2 C: summary strip "Check country & BO first; LLP = 100% auto + no conditions"
 
 ## Chapter 3 · Through which instrument
 
-N074 · Chapter three. Recall from Chapter two: how are Schedule Four N-R-I non-repatriation investments treated for sectoral caps?
+N074 · Now caps and instruments. Warm-up: how are Schedule Four N-R-I non-repatriation investments treated for sectoral caps?
 > 1 S: chapter title "3 · Through which instrument" · H: 3 s
 
 N075 · As deemed domestic investment, outside sectoral caps. Now toll booth three: eligible investment instruments.
@@ -288,7 +290,7 @@ N088 · E-S-O-Ps, sweat equity, and employee share schemes count upfront diluted
 N089 · Under Rule nine-A, Indian equity swaps against Indian or foreign equity capital, valued by a Merchant Banker.
 > 1 N: "Rule 9A (Aug 2024): Indian or foreign equity swap · SEBI MB / overseas IB valuation" [F42]
 
-N090 · Pause check for Chapter three. First: upfront share and balance period for share warrants?
+N090 · Instruments, tested. First: upfront share and balance period for share warrants?
 > 1 S: Pause Check 3 (Q1) · H: 3 s
 
 N091 · Twenty-five per cent upfront and eighteen months. Second: can a startup issue a twenty lakh rupee convertible note abroad?
@@ -302,7 +304,7 @@ N093 · No, they are debt under E-C-B rules. Remember: shares twelve, warrants e
 
 ## Chapter 4 · Where not: prohibited sectors and the trap card
 
-N094 · Chapter four, the red stop sign. Recall: can a prohibited-sector firm issue bonus shares to existing foreign holders?
+N094 · Last, the red stop sign. Can a prohibited-sector firm issue bonus shares to existing foreign holders?
 > 1 S: chapter title "4 · Prohibited sectors" · 2 S: toll booth 4 (red stop sign) · H: 3 s
 
 N095 · Yes, if shareholding percentages stay unchanged. Now learn the eight prohibited sectors in three buckets.
@@ -335,7 +337,7 @@ N103 · Trap three: railway infrastructure—high-speed trains, freight terminal
 N104 · From September twenty twenty-six, inventory e-commerce—barred domestically—is allowed exclusively for exporting India-made goods.
 > 1 B: circle "Export-only inventory e-commerce (Sep 2026)" [F47]
 
-N105 · Pause check for Chapter four. First: is one hundred per cent F-D-I allowed in real estate broking?
+N105 · Stop signs, tested. First: is one hundred per cent F-D-I allowed in real estate broking?
 > 1 S: Pause Check 4 (Q1) · H: 3 s
 
 N106 · Yes, broking is excluded from real estate business. Second: can a foreign casino sign a trademark licence in India without equity?

@@ -11,6 +11,7 @@
 * Not in this video: Macaulay duration, modified duration, convexity, and BPV/PV01 (next class); detailed T-Bill discount yield and LAF/money-market instruments (earlier in this module); full MTM journal entries, AFS-Reserve, and VaR (later in this module and risk management).
 * Length (c3): 110 spoken lines, 1,922 spoken words ÷ 140 wpm = 13.7 min + 79 s holds ≈ 15.05 min; 0 lines > 25 words (longest N004, 25).
 * Cue sheet: S scene · N note · G glow · M map · C card · B board mark · H hold. Stable picture: the price–yield see-saw (amber price on the left, purple yield on the right — always moving opposite) and the yield curve hill.
+* Sameness pass (2026-12-07, owner: "sameness is the main problem"): 13 template lines reworded in this lesson's own words (lesson_spec "Natural, not a template"); no fact, number or line id changed.
 
 ---
 
@@ -19,7 +20,7 @@
 N001 · [warmly] Back again, everyone, and right on time. Today a loan you can sell turns into a price, and your calculator does the work.
 > 0 C: rule-version card (as at 31 Dec 2026) · 1 S: notebook page; title "Bonds: The Family, Price and Yield"
 
-N002 · Notifications on silent, please. First, last class's homework: the four-node map and four launch years.
+N002 · First, last class's homework: the four-node map and four launch years.
 > 1 S: warm-up desk icon + 8-function calculator icon · 2 S: homework card "4-node map · launch years of NDS, RTGS, NDS-OM, NEFT"
 
 N003 · Did your map have the rupee pipes, the G-sec screen, the central guarantor, and the law? Now the years: N-D-S, R-T-G-S, N-D-S-O-M, N-E-F-T?
@@ -40,7 +41,7 @@ N007 · Bonds keep coming back: a bond case in December twenty twenty-three, yie
 N008 · Today: the bond family, its price on a basic calculator, and its yield and curve.
 > 1 N: goal bar "Family → Price → Yield → Curve"
 
-N008a · Remember last class's question? When R-B-I raises rates, why do bond prices drop at once? Back to Meera's desk at South Bank.
+N008a · Last class ended on this: when R-B-I raises rates, why do bond prices drop at once? Back to Meera's desk at South Bank.
 > 1 S: preview card from last class "RBI raises rates → why do bond prices drop at once?"
 
 ## Opening Branch Moment
@@ -83,7 +84,7 @@ N021 · Third, zero-coupon bonds pay no periodic interest; issued at a discount,
 N023 · Fourth, STRIPS means Separate Trading of Registered Interest and Principal of Securities: coupons and principal split into zero-coupon G-Secs.
 > 1 N: "4. STRIPS: coupons + principal split into sovereign ZCBs" [F7]
 
-N024 · Many of you think STRIPS cover only Central G-Secs. That rule expanded on twelfth June twenty twenty-five.
+N024 · Do STRIPS cover only Central G-Secs? Not any more. That rule expanded on twelfth June twenty twenty-five.
 > 1 C: trap card "Old: Central G-Secs only vs New (12 Jun 2025): Central + eligible SGS" [F8]
 
 N025 · All transferable S-L-R Central G-Secs qualify, plus fixed-coupon State Government Securities up to fourteen years left, with a thousand crore outstanding.
@@ -110,13 +111,13 @@ N034 · Now break a major trap. Outdated books still teach three equal buckets: 
 N035 · Under R-B-I's consolidated twenty twenty-five directions, the three categories are H-T-M, A-F-S, and F-V-T-P-L, with H-F-T inside F-V-T-P-L.
 > 1 N: "Current: HTM · AFS · FVTPL (HFT = sub-category) · 'IFR 2 %' ✗ discontinued 18 May 2026 (detail in C07)" [F20, F23]
 
-N038 · Chapter One pause check. First: do corporate bonds ever count toward a bank's S-L-R?
+N038 · Bonds and S-L-R, tested. First: do corporate bonds ever count toward a bank's S-L-R?
 > 1 S: pause check card (Q1) · H: 3 s
 
 N039 · Second: can a bank hold privately placed corporate debentures in physical certificate form?
 > 1 S: pause check card (Q2) · H: 3 s
 
-N040 · Third, the twist: can a fixed-coupon State Government Security with ten years left and two thousand crore outstanding be stripped today?
+N040 · Third, a State bond: can a fixed-coupon State Government Security with ten years left and two thousand crore outstanding be stripped today?
 > 1 S: pause check card (Q3) · H: 4 s
 
 N041 · Answers: one, no, corporate bonds are non-S-L-R; two, no, banks must hold all investments in demat form only.
@@ -125,7 +126,7 @@ N041 · Answers: one, no, corporate bonds are non-S-L-R; two, no, banks must hol
 N042 · Three: yes. Since twelfth June twenty twenty-five, eligible fixed-coupon S-G-S up to fourteen years and a thousand crore qualify.
 > 1 N: "3. Yes (SGS ≤14y, ≥₹1,000 cr eligible since 12 Jun 2025)" [F8]
 
-N043 · One thing to remember: G-secs count for S-L-R, corporate bonds don't, everything sits in demat, and H-F-T now lives inside F-V-T-P-L.
+N043 · So G-secs count for S-L-R, corporate bonds don't, everything sits in demat, and H-F-T now lives inside F-V-T-P-L.
 > 1 M: Mind Map C (6 o'clock) → "Bonds → Varieties" [F18, F20, F21]
 
 ## Chapter 2 · Bond Price: Present Value of Cash Flows
@@ -196,7 +197,7 @@ N064 · Period one: four divided by one point zero five. Period two: one hundred
 N065 · Add them: ninety-eight rupees fourteen paise. If you matched that, your calculator rhythm is solid.
 > 1 B: box "₹98.14 ✓" [F25]
 
-N066 · Chapter Two pause check. First: if market yield equals coupon rate, does the bond trade at discount, par, or premium?
+N066 · Price and yield, tested. First: if market yield equals coupon rate, does the bond trade at discount, par, or premium?
 > 1 S: pause check card (Q1) · H: 3 s
 
 N067 · Second: for a five-year semi-annual bond yielding nine per cent, what periodic rate and period count do you use?
@@ -205,7 +206,7 @@ N067 · Second: for a five-year semi-annual bond yielding nine per cent, what pe
 N068 · Answers: one, par, since yield equals coupon; two, four point five per cent across ten half-yearly periods.
 > 1 N: "1. Par · 2. 4.5% for 10 periods" [F25, F26]
 
-N069 · One thing to remember: price and yield sit on a see-saw, and semi-annual means halve rates, double periods.
+N069 · Price and yield sit on a see-saw, and semi-annual means halve rates, double periods.
 > 1 M: Mind Map C (6 o'clock) → "Bonds → Price" [F25, F26]
 
 ## Chapter 3 · Yields, Accrued Interest, Clean vs Dirty Price, and Spreads
@@ -276,19 +277,19 @@ N090 · Corporate bonds yield more than equivalent G-Secs; that extra gap is the
 N091 · Unquoted rated corporate bonds take at least fifty basis points over the G-sec yield. And G-sec valuation prices come from F-BIL, not FIMMDA.
 > 1 N: "Unquoted rated corp bond: ≥ 50 bps over G-sec YTM (INV25 para 78) · G-sec / SDL valuation: FBIL since 31 Mar 2018 ✓ · 'FIMMDA publishes G-sec prices' ✗ (book, pre-2018)" [F32, F35]
 
-N092 · Chapter Three pause check. First: which price is quoted on N-D-S-O-M — clean or dirty?
+N092 · Clean and dirty, tested. First: which price is quoted on N-D-S-O-M, clean or dirty?
 > 1 S: pause check card (Q1) · H: 3 s
 
 N093 · Second: which day-count convention applies to accrued interest on an Indian dated G-Sec?
 > 1 S: pause check card (Q2) · H: 3 s
 
-N094 · Third, the twist: should a bank capitalise broken-period interest paid into the bond's purchase cost?
+N094 · Third, an accounting one: should a bank capitalise broken-period interest paid into the bond's purchase cost?
 > 1 S: pause check card (Q3) · H: 4 s
 
 N095 · Answers: one, clean price; two, thirty by three-sixty; three, no, R-B-I requires broken-period interest to go to Profit and Loss.
 > 1 N: "1. Clean · 2. 30/360 · 3. No (expense to P&L)" [F29, F30, F31]
 
-N096 · One thing to remember: quote clean, settle dirty on thirty by three-sixty for G-Secs, and expense broken-period interest.
+N096 · Quote clean, settle dirty on thirty by three-sixty for G-Secs, and expense broken-period interest.
 > 1 M: Mind Map C (6 o'clock) → "Bonds → Yield (CY, YTM, Clean/Dirty, Spread)" [F29, F30, F31]
 
 ## Chapter 4 · Yield Curve Shapes and Bond Risks
@@ -317,7 +318,7 @@ N103 · Even default-free G-Secs carry interest-rate risk, reinvestment risk on 
 N104 · Corporate bonds add credit risk, while callable bonds add call risk when falling rates trigger early redemption.
 > 1 N: "Corp adds Credit risk · Callable adds Call risk" [F9, F34]
 
-N105 · Chapter Four pause check. First: on an inverted yield curve, are ten-year yields higher or lower than one-year yields?
+N105 · The curve, tested. First: on an inverted yield curve, are ten-year yields higher or lower than one-year yields?
 > 1 S: pause check card (Q1) · H: 3 s
 
 N106 · Second: which sovereign bond variety eliminates reinvestment risk completely?
@@ -326,7 +327,7 @@ N106 · Second: which sovereign bond variety eliminates reinvestment risk comple
 N107 · Answers: one, lower, because an inverted curve slopes downward; two, zero-coupon bonds or STRIPS, having no interim coupons.
 > 1 N: "1. Lower · 2. Zero-coupon / STRIPS ✓" [F6, F7, F33, F34]
 
-N108 · One thing to remember: sovereign bonds still carry rate, reinvestment, and liquidity risk, and the curve maps rates across time.
+N108 · Sovereign bonds still carry rate, reinvestment and liquidity risk, and the curve maps rates across time.
 > 1 M: Mind Map C (6 o'clock) → "Bonds → Yield Curve & Risks" [F33, F34]
 
 ## Close

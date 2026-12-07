@@ -11,16 +11,16 @@
 * Not in this video: LAF corridor, SDF, MSF, Oct 2025 liquidity framework, FPI debt routes, FBIL/SOFR (next class); T-Bill & CMB auctions and discount yield/price sums (later class); CRR/SLR/NDTL math (later class).
 * Length (c2): about 1,880 spoken words + ~1.7 min holds ≈ 15 min.
 * Cue sheet: S scene · N note · G glow · M map · C card · B board mark · H hold. Picture: a tenor ladder (overnight at the bottom to one year at the top) with each instrument placed on its rung.
-
+* Sameness pass (2026-12-07, owner: "sameness is the main problem"): 16 template lines reworded in this lesson's own words (lesson_spec "Natural, not a template"); no fact, number or line id changed.
 
 ---
 
 ## Warm-up
 
-N001 · [warmly] Good evening, everyone. Notebook open, calculator ready; tonight we walk the money-market ladder, one rung at a time.
+N001 · [warmly] Good evening, everyone. Today we walk the money-market ladder, one rung at a time.
 > 0 C: rule-version card ("as at 31 December 2026") · 1 S: notebook page; title "Money-market instruments"
 
-N002 · Quick recall from last class. When a front-office dealer strikes a deal, which office confirms it independently?
+N002 · One from last class. When a front-office dealer strikes a deal, which office confirms it independently?
 > 1 S: recall card "who confirms a deal independently?" · H: 3 s
 
 N003 · Back office. Never the dealer, never mid office. Now your homework: longs sixty-eight crore, shorts sixty-nine point two crore.
@@ -32,12 +32,12 @@ N004 · The overall open position is the larger side: sixty-nine point two crore
 N005 · Deccan Bank's treasury desk, four P-M. The bank is short five hundred crore overnight.
 > 1 S: treasury desk "Deccan Bank · Hyderabad · illustrative"
 
-N006 · Meanwhile, Godavari Textiles holds spare cash for three months. Same market, or different rungs? Lock your answer.
+N006 · Meanwhile, Godavari Textiles holds spare cash for three months. Same market, or different rungs? Choose.
 > 1 C: note 1 "Bank short ₹500 cr · 1 night" · 2 C: note 2 "Godavari Textiles · spare cash · 3 months" · 3 S: empty tenor ladder · H: 3 s
 
 ## Chapter 1 · Call, Notice, and Term Money
 
-N009 · Chapter one. The money market covers short-term funds up to one year. First, the unsecured interbank ladder.
+N009 · The money market covers short-term funds up to one year. First, the unsecured interbank ladder.
 > 1 S: chapter title "1 · Call, Notice, and Term Money" · 2 M: root node "Money market: instruments"
 
 N010 · Three rungs sit here by tenor. Call Money is unsecured borrowing or lending overnight.
@@ -115,24 +115,24 @@ N032 · Deals rarely cancel. Notice or Term deals may end early at an agreed pri
 N033 · And the market runs from nine A-M to seven P-M on business days.
 > 1 N: "hours: 9:00 AM – 7:00 PM (para 6(b))" [F15] · 2 M: node "Call, Notice & Term"
 
-N034 · Pause check. One. An unsecured interbank loan for ten days belongs to which market?
+N034 · Climb the ladder. One. An unsecured interbank loan for ten days belongs to which market?
 > 1 C: pause Q1 "Unsecured interbank · 10 days?" · H: 3 s
 
 N035 · Notice Money, up to fourteen days. Two. Who sets a Small Finance Bank's Call borrowing limit today?
 > 1 N: "Notice Money ✓" · 2 C: pause Q2 "SFB Call limit?" · H: 3 s
 
-N036 · Its own Board, within inter-bank liability norms. Three, the twist. Can a company borrow in Term Money?
+N036 · Its own Board, within inter-bank liability norms. Three, under the new 2026 rules. Can a company borrow in Term Money?
 > 1 N: "Board within IBL ✓" · 2 C: pause Q3 "company borrows in Term?" · H: 3 s
 
 N037 · No. A company may only lend there.
 > 1 N: "No: lend only ✓" [F4]
 
-N038 · [seriously] One thing to remember: Call is overnight, Notice two to fourteen, Term fifteen to a year, all unsecured.
+N038 · [seriously] The rungs by tenor: Call is overnight, Notice two to fourteen, Term fifteen to a year, all unsecured.
 > 1 S: chapter summary card fills; previous notes dim [F1–F3, F12]
 
 ## Chapter 2 · Market Repo and TREPS
 
-N039 · Chapter two. Recall first: if Deccan Bank borrows overnight without collateral, which rung did it use?
+N039 · Now with collateral. If Deccan Bank borrows overnight without collateral, which rung did it use?
 > 1 S: chapter title "2 · Market Repo and TREPS" · 2 C: recall "overnight, unsecured?" · H: 3 s
 
 N040 · Call Money. Now suppose Deccan Bank pledges government securities for cheaper funds. That is Market Repo.
@@ -186,7 +186,7 @@ N055 · Clearcorp runs the screen, while C-C-I-L acts as Central Counterparty an
 N056 · TREPS replaced the old C-B-L-O on five November twenty-eighteen, with a five-lakh minimum lot against eligible government securities.
 > 1 N: "TREPS replaced CBLO (5 Nov 2018) · min ₹5 lakh" [F28] · 2 M: node "Repo & TREPS"
 
-N057 · Pause check. One. Can a listed firm borrow in repo against its subsidiary's bonds?
+N057 · Repo, tested. One. Can a listed firm borrow in repo against its subsidiary's bonds?
 > 1 C: pause Q1 "Repo vs subsidiary's bonds?" · H: 3 s
 
 N058 · No, related-entity securities are barred. Two. What is the first-leg settlement cycle for market repo?
@@ -195,12 +195,12 @@ N058 · No, related-entity securities are barred. Two. What is the first-leg set
 N059 · T plus zero or T plus one, Delivery versus Payment. Three. What did TREPS replace in twenty-eighteen?
 > 1 N: "T+0 or T+1, DvP ✓" · 2 C: pause Q3 "TREPS replaced?" · H: 3 s
 
-N060 · C-B-L-O. One thing to remember: repo is secured borrowing up to one year, never against related-entity paper.
+N060 · C-B-L-O. So repo is secured borrowing up to one year, never against related-entity paper.
 > 1 N: "CBLO ✓" · 2 S: chapter summary card fills; previous notes dim [F21, F23, F28]
 
 ## Chapter 3 · Commercial Paper and Certificate of Deposit
 
-N061 · Chapter three. Recall first: which new security became eligible for market repo in November twenty-twenty-five?
+N061 · Paper next: C-P and C-D. Which new security became eligible for market repo in November twenty-twenty-five?
 > 1 S: chapter title "3 · Commercial Paper and Certificate of Deposit" · 2 C: recall "new repo security Nov 2025?" · H: 3 s
 
 N062 · Municipal Debt Securities. Now let us match Godavari Textiles with two sibling instruments: C-P and C-D.
@@ -275,24 +275,24 @@ N085 · Here is tonight's sharpest trap. Many teachers say issuers can never buy
 N086 · Issuing banks may buy back C-Ds after seven days, offered to all investors at market price. A-I-F-Is are strictly barred from CD buyback.
 > 1 N: "Banks: allowed ≥ 7 days · AIFIs: PROHIBITED" [F40] · 2 M: node "CP & CD"
 
-N087 · Pause check. One. Godavari Textiles is A-three rated, but one N-B-F-C loan is substandard. Can it issue a C-P?
+N087 · Paper, tested. One. Godavari Textiles is A-three rated, but one N-B-F-C loan is substandard. Can it issue a C-P?
 > 1 C: pause Q1 "A3 firm · substandard NBFC loan → CP?" · H: 3 s
 
 N088 · No, all facilities from banks, A-I-F-Is, and N-B-F-Cs must be Standard. Two. What is the C-P buyback lock-in today?
 > 1 N: "No — must be Standard ✓" · 2 C: pause Q2 "CP buyback lock-in?" · H: 3 s
 
-N089 · Seven days. Three, the twist. Can a Small Finance Bank buy back its C-D after ten days?
+N089 · Seven days. Three, a small bank's paper. Can a Small Finance Bank buy back its C-D after ten days?
 > 1 N: "7 days ✓" · 2 C: pause Q3 "SFB buyback CD after 10d?" · H: 3 s
 
 N090 · Yes, issuing banks may buy back C-Ds after seven days at market price to all investors.
 > 1 N: "Yes — banks allowed ≥ 7d ✓" [F40]
 
-N091 · [seriously] One thing to remember: C-P is corporate paper with a bank I-P-A; C-D is bank or A-I-F-I paper, no loans against it.
+N091 · [seriously] Who issues what: C-P is corporate paper with a bank I-P-A; C-D is bank or A-I-F-I paper, no loans against it.
 > 1 S: chapter summary card fills; previous notes dim [F32, F33, F37, F39]
 
 ## Chapter 4 · Bill Rediscounting and OMOs
 
-N092 · Chapter four, the rest of the shelf. Recall: what is the minimum denomination for both C-P and C-D?
+N092 · The rest of the shelf. What is the minimum denomination for both C-P and C-D?
 > 1 S: chapter title "4 · Bill Rediscounting and OMOs" · 2 C: recall "Min size CP & CD?" · H: 3 s
 
 N093 · Five lakh rupees. Suppose Deccan Bank discounted genuine trade bills and wants cash before maturity.
@@ -313,7 +313,7 @@ N097 · Services sector bills are also ineligible, and banks cannot enter repo t
 N098 · Finally, one line on Open Market Operations: RBI buys government securities outright to inject durable liquidity, and sells to absorb it.
 > 1 C: card "OMO: buy → inject · sell → absorb (durable)" [F45] · 2 M: node "BRDS & OMO"
 
-N099 · Pause check. One. Whose bills may a bank rediscount?
+N099 · The shelf, tested. One. Whose bills may a bank rediscount?
 > 1 C: pause Q1 "whose bills may a bank rediscount?" · H: 3 s
 
 N100 · Usance bills held by other banks. Two. Can a bank rediscount an accommodation bill or a services bill?

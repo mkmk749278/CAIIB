@@ -14,6 +14,7 @@
 - **Length target**: about 13–14 minutes (drill). Chapters: 1 ladder (~1.5 min) · 2 four rates (~5.5 min) · 3 eight
   deals (~3 min) · 4 no options (~2.5 min) · close (~1 min).
 - **Cue sheet**: S scene · N note · G glow · M map · C card · B board mark · H hold. Calculator keys light as spoken.
+* Sameness pass (2026-12-07, owner: "sameness is the main problem"): 10 template lines reworded in this lesson's own words (lesson_spec "Natural, not a template"); no fact, number or line id changed.
 
 ---
 
@@ -30,7 +31,7 @@ N003 · Here's a board of eight deals. For each, which rate? Just guess for now,
 
 ## Chapter 1 · The ladder in one minute
 
-N004 · Chapter one. From two classes ago. Say the ladder, top to bottom, before I show it.
+N004 · Start with the ladder from two classes ago. Say it, top to bottom, before I show it.
 > 1 S: chapter title "1 · The ladder in one minute"; an empty five-rung ladder · H: 5 s
 
 N005 · Bill selling. T-T selling. The market, bid and ask. T-T buying. Bill buying.
@@ -53,7 +54,7 @@ N010 · One point zero zero one two. Good. That's all the tools we need.
 
 ## Chapter 2 · Four rates from one quote
 
-N011 · Chapter two. First, from chapter one: plus point one two percent, what do you multiply by? One point zero zero one two. Good. Sum one, I do it with you. Press along. The interbank dollar is eighty-five point six zero, eighty-five point six two.
+N011 · Warm-up: plus point one two percent, what do you multiply by? One point zero zero one two. Good. Sum one, I do it with you. Press along. The interbank dollar is eighty-five point six zero, eighty-five point six two.
 > 1 S: chapter title "2 · Four rates from one quote" · H: 3 s after the question · 2 S: quote card "USD/INR 85.60 / 85.62 (illustrative)"
 
 N012 · Margins: T-T buying point zero eight percent. Bill buying point one five. T-T selling point one two. Bill selling, another point one five on T-T selling.
@@ -134,21 +135,21 @@ N030 · Sum four, quickly. Twenty-five thousand dollars, an export bill bought a
 N031 · Bill buying, eighty-five point four seven one six. Times twenty-five thousand. Twenty-one lakh, thirty-six thousand, seven hundred ninety rupees. Before interest for the transit days, the days the bill takes to be paid.
 > 1 N: "export bill bought → bill buying" [F5] · 2 B: box "₹21,36,790.00 (before transit interest, A12)"
 
-N032 · Pause check for chapter two. One. For T-T selling, do you start from the bid or the ask?
+N032 · Your turn to catch the slips. One. For T-T selling, do you start from the bid or the ask?
 > 1 S: card "TT selling starts from?" · H: 3 s
 
-N033 · The ask. Two, the twist. You've rounded T-T selling. Do you load bill selling on the rounded figure, or the full one?
+N033 · The ask. Two, a sneaky one. You've rounded T-T selling. Do you load bill selling on the rounded figure, or the full one?
 > 1 N: "ask ✓" · H: 3 s
 
 N034 · The full one. Usually the answer comes out the same. But use the full figure, so you're never one digit off.
 > 1 N: "full figure ✓" [F1]
 
-N035 · [seriously] If you remember one thing from chapter two: buying from the bid, selling from the ask, and bill selling in two steps.
+N035 · [seriously] What your fingers should keep: buying from the bid, selling from the ask, and bill selling in two steps.
 > 1 S: the four answer boxes; finished parts dim to grey
 
 ## Chapter 3 · Eight deals, eight rates
 
-N036 · Chapter three. Back to our board of eight deals. First, from chapter two. Bill buying: from the bid or the ask?
+N036 · Back to our board of eight deals. Bill buying: from the bid or the ask?
 > 1 S: chapter title "3 · Eight deals, eight rates"; the quiz board returns · H: 3 s
 
 N037 · The bid. Now the board. I'll read a deal. You say the rate, before I do.
@@ -193,12 +194,12 @@ N049 · T-T selling. The bank undoes its purchase, so it flips to the selling si
 N050 · How did your guesses from the start do? If you got six or more, well done.
 > 1 S: the full board, eight answers · 2 N: "6+ = well done"
 
-N051 · [seriously] If you remember one thing from chapter three: first ask, is the money coming in or going out? Then, does it move at once, or does the bank pay first? And if a deal is undone, flip.
+N051 · [seriously] Every deal on that board came down to two questions. Is the money coming in or going out? Does it move at once, or does the bank pay first? And if a deal is undone, flip.
 > 1 S: the board dims to grey
 
 ## Chapter 4 · No options
 
-N052 · Chapter four. First, from chapter three: a returned export bill, which rate? T-T selling. Now, some exam sums come with no options. You key in the answer. So all four decimals, and paise, must be right. Three quick ones.
+N052 · A returned export bill, which rate? T-T selling. Now, some exam sums come with no options. You key in the answer. So all four decimals, and paise, must be right. Three quick ones.
 > 1 S: chapter title "4 · No options"; a blank answer box with a keypad · H: 3 s after the question
 
 N052a · One. An N-R-I's F-C-N-R deposit of thirty thousand dollars matures, paid in rupees. Interbank eighty-five point four zero, eighty-five point four two. T-T buying margin point zero eight percent. Rupees? Pause.
@@ -227,7 +228,7 @@ N053 · If you forgot to divide by a hundred, you got a crore-sized answer. Alwa
 
 ## Close
 
-N054 · Now the map, from memory. Branch one. Where do buying rates start, and selling rates?
+N054 · Now the map, built by you. Branch one. Where do buying rates start, and selling rates?
 > 1 M: branch "Rates", node "four rates" empty · H: 5 s
 
 N055 · Buying from the bid, selling from the ask. Bill selling in two steps. Branch two. A returned export bill?
@@ -245,5 +246,5 @@ N058 · Homework. Take any quote you like, and build the four rates. Two minutes
 N059 · Next class: cross rates. When the bank has no direct quote for a currency, how does it make one?
 > 1 S: three currency coins in a triangle
 
-N060 · [warmly] Good work today. Keep the calculator close, and see you next class.
+N060 · [warmly] Good work today. Keep that calculator close; your fingers learn faster than your notes.
 > 1 S: calculator screen dims

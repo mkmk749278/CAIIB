@@ -31,6 +31,7 @@ As v3 (PLAYBOOK §5e) plus the teaching-method board rules: **S** scene · **N**
 **C** card · **B** board mark (circle / box / underline / strike), drawn live on the bold word, one per key idea ·
 **H** hold. The board is cumulative inside a chapter: nothing is wiped; finished parts dim to grey. **Music bed out**
 under rules, traps and checks: N017–N041, N068–N093, N110–N122, N154–N165.
+* Sameness pass (2026-12-07, owner: "sameness is the main problem"): 20 template lines reworded in this lesson's own words (lesson_spec "Natural, not a template"); no fact, number or line id changed.
 
 ---
 
@@ -68,10 +69,10 @@ N010 · Picture a branch counter, eleven in the morning. A customer comes back w
 N011 · He says, "Yesterday you gave me dollars at eighty-five twenty. Today your board says eighty-five sixty-five. Who changed it? R-B-I?"
 > 1 S: receipt "USD/INR 85.20 · yesterday · illustrative" · 2 S: board "85.65 · today" · 3 S: bubble "Who changed it? RBI?"
 
-N012 · Fair question. Now, some of you are thinking: R-B-I fixes the rupee rate every morning, and banks just follow.
+N012 · Fair question. One answer you'll hear: R-B-I fixes the rupee rate every morning, and banks just follow.
 > 1 S: cloud "Some of you": "RBI fixes it every morning · banks follow"
 
-N013 · Others are thinking: each bank decides its own rate, any rate it likes. [curious] Which one is it? Lock your answer.
+N013 · Another: each bank decides its own rate, any rate it likes. Which one is it? Pick before we go on.
 > 1 S: cloud "Others": "each bank sets any rate" · 2 C: pause card "RBI fixes it, or each bank any rate?" · H: 5 s
 
 N014 · Hold on to it. I'll answer it in the last chapter, and I'll ask you again before I do.
@@ -79,7 +80,7 @@ N014 · Hold on to it. I'll answer it in the last chapter, and I'll ask you agai
 
 ## Chapter 1 · What foreign exchange is
 
-N015 · Chapter one. What foreign exchange is. First, a question. A bank in London draws a draft on an Indian bank, payable in rupees. [curious] Is that foreign exchange?
+N015 · So what counts as foreign exchange? Try this. A bank in London draws a draft on an Indian bank, payable in rupees. Is that foreign exchange?
 > 1 S: chapter title "1 · What foreign exchange is" · 2 S: draft card "drawn in London · payable in ₹" · H: 3 s
 
 N016 · I'm guessing many of you said no. It's rupees, so how can it be foreign? Keep that answer. In two minutes we'll test it.
@@ -142,7 +143,7 @@ N034 · Quick check. An importer paying dollars. Does he want a strong rupee, or
 N035 · Strong. A strong rupee means fewer rupees for each dollar he pays. And the exporter receiving dollars likes a weaker one. Same rate, opposite feelings.
 > 1 S: tag on importer "pays $ · wants strong ₹" · 2 S: exporter "gets $ · likes weak ₹" [F7] · 3 N: "same rate, opposite feelings"
 
-N036 · Pause check for chapter one. Three questions. First. An Indian exporter's dollar deposit. Foreign exchange? Which pocket?
+N036 · Let's see if the pockets stuck. Three questions. First. An Indian exporter's dollar deposit. Foreign exchange? Which pocket?
 > 1 C: check card "Chapter 1 · 3 questions" · 2 S: Q1 · H: 4 s
 
 N037 · Yes. Pocket one. Foreign-currency balances.
@@ -160,12 +161,12 @@ N040 · Third. Under FEMA, is a dollar cheque foreign currency, or only the doll
 N041 · Both. In FEMA, currency includes cheques, drafts and cards. Only "currency notes" means notes and coins.
 > 1 S: answer "✓ both" · 2 G: the s. 2(h) tag
 
-N042 · [seriously] If you remember one thing from chapter one: foreign exchange is the money, plus three pockets. Stretch for a second.
+N042 · [seriously] So the whole idea fits in one line: foreign exchange is the money, plus three pockets. Stretch for a second.
 > 1 B: the coat pulses once; everything else dims · 2 M: map node 1 "what forex is"; tick on the chapter title · H: 1 s
 
 ## Chapter 2 · The market and its players
 
-N043 · Chapter two. The market. Before we start, from chapter one. Say the three pockets.
+N043 · Now to the market where it trades. Before that, say the three pockets.
 > 1 S: chapter title "2 · The market and its players"; the coat small in the corner, labels hidden · H: 4 s
 
 N044 · Balances. Rupee paper, foreign pay. Drawn abroad, rupee pay. Good. Now, where is this market? Picture it. A big building, like a stock exchange?
@@ -216,7 +217,7 @@ N058 · Last idea in this chapter. Two tiers. Banks dealing with each other is t
 N059 · A bank dealing with a customer is the merchant market. Merchant here means any customer. And merchant rates are built on interbank rates, with the bank's margin.
 > 1 S: lower tier "merchant · bank ↔ any customer" · 2 S: arrow down to the counter board, "+ margin"
 
-N060 · Pause check for chapter two. Two questions. First. Rupee to dollar to euro and back to rupee, for a profit. Simple or compound arbitrage?
+N060 · Try the arbitrage idea on your own. Two questions. First. Rupee to dollar to euro and back to rupee, for a profit. Simple or compound arbitrage?
 > 1 C: check card "Chapter 2" · 2 S: Q1 · H: 4 s
 
 N061 · Compound. Three currencies. Second. Your branch sells dollars to a student. Interbank, or merchant market?
@@ -225,12 +226,12 @@ N061 · Compound. Three currencies. Second. Your branch sells dollars to a stude
 N062 · Merchant. Bank with a customer.
 > 1 S: answer "✓ merchant"
 
-N063 · [seriously] If you remember one thing from chapter two: your counter rate is the interbank rate, plus a margin.
+N063 · [seriously] Hold on to this: your counter rate is the interbank rate, plus a margin.
 > 1 B: the "+ margin" arrow pulses · 2 M: map node 2 "players" · H: 1 s
 
 ## Chapter 3 · When the money moves
 
-N064 · Chapter three. We're nearly halfway, stay with me. This one turns up in the exam as straight questions, so stay sharp. First, from chapter two. Merchant rates are built on which rate?
+N064 · We're nearly halfway. This next part turns up in the exam as straight questions, so stay sharp. Merchant rates are built on which rate?
 > 1 S: chapter title "3 · When the money moves" · 2 N: "asked straight" · H: 3 s
 
 N065 · The interbank rate. And from chapter one: a draft drawn in Singapore, payable in rupees. Foreign exchange?
@@ -239,7 +240,7 @@ N065 · The interbank rate. And from chapter one: a draft drawn in Singapore, pa
 N066 · Yes. Drawn abroad, rupee pay. Pocket three. Now a branch story. Friday afternoon. An exporter books a spot deal with you, to sell his dollars.
 > 1 S: the coat glows pocket 3 · 2 S: counter, calendar with "Fri" circled, tag "spot deal"
 
-N067 · He asks, "When do the rupees reach my account? I pay salaries on Monday." [curious] Some of you are thinking Monday. Others, Tuesday. Hold your answer.
+N067 · He asks, "When do the rupees reach my account? I pay salaries on Monday." Monday, or Tuesday? Decide now.
 > 1 S: bubble "When do the rupees reach me?" · 2 S: two tags "Mon?" "Tue?" pinned beside the calendar · H: 3 s
 
 N068 · In three minutes, you'll know. Four words first. Cash. Tom. Spot. Forward. Each one is a value date, counted from the deal day.
@@ -308,7 +309,7 @@ N087 · Try it. A customer's forward contract falls due on a holiday announced a
 N088 · Before. Known early, go back. If it had been declared suddenly, the next working day.
 > 1 B: circle "back" on the hook card
 
-N089 · Pause check for chapter three. Three quick ones, easy first. Deal on Tuesday, cash. Which day?
+N089 · Dates are where marks slip, so three quick ones, easy first. Deal on Tuesday, cash. Which day?
 > 1 C: check card "Chapter 3 · 3 questions" · 2 S: Q1 · H: 3 s
 
 N090 · Tuesday. Same day. Next. Deal on Tuesday, tom?
@@ -320,12 +321,12 @@ N091 · Wednesday. Now harder. Deal on Thursday, spot, and Monday is a holiday. 
 N092 · Tuesday. Friday is day one. Saturday, Sunday and the Monday holiday don't count. Tuesday is day two.
 > 1 S: answer "✓ Tue" with the count 1 Fri · 2 Tue
 
-N093 · [seriously] If you remember one thing from chapter three: count working days, and spot is the second one.
+N093 · [seriously] The habit that saves you here: count working days, and spot is the second one.
 > 1 B: the boxed "SPOT = 2nd working day" pulses; everything else dims · 2 M: map node 3 "deal dates" · H: 1 s
 
 ## Chapter 4 · Why rates move
 
-N094 · Chapter four. Why rates move. Two quick ones first. From chapter three: spot settles on which day?
+N094 · Next, why rates move at all. A warm-up first. Spot settles on which day?
 > 1 S: chapter title "4 · Why rates move" · H: 3 s
 
 N095 · The second working day. And from chapter two: a company fixes today the rate for dollars it pays in three months. Hedging or speculation?
@@ -373,7 +374,7 @@ N108 · Technical means how the market is set up. Government controls, limits on
 N109 · Speculative means expectations. If traders expect the dollar to rise, they buy it, and it rises.
 > 1 S: box 3 "expectations" · 2 S: loop arrow "expect up → buy → up" [F18]
 
-N110 · Now the classic trap. Some of you are thinking: if inflation in India runs higher than in the U-S, the rupee gets stronger. Others: weaker. Which is it?
+N110 · Now the classic trap. If inflation in India runs higher than in the U-S, does the rupee get stronger, or weaker? Most people guess wrong.
 > 1 S: cloud "Some of you": "inflation India > US → ₹ stronger" · 2 S: cloud "Others": "→ ₹ weaker" · 3 C: pause card · H: 5 s
 
 N111 · Weaker. If the same basket of goods gets dearer faster in India than in the U-S, each rupee buys less. So over time, it's worth less against the dollar.
@@ -394,7 +395,7 @@ N115 · Discount. Say it with me. Higher interest… forward discount. So if the
 N116 · Don't mix the two. Higher rates pull money in and lift a currency today. Parity is only about the forward price.
 > 1 S: see-saw thumbnail "today: money in → stronger" · 2 S: timeline thumbnail "future price: discount" [F21]
 
-N117 · Pause check for chapter four. Three questions. First. Which of these strengthens the rupee? A bigger current account deficit. Higher inflation in India than in the U-S. More foreign investment coming in.
+N117 · Time to test the see-saw. Three questions. First. Which of these strengthens the rupee? A bigger current account deficit. Higher inflation in India than in the U-S. More foreign investment coming in.
 > 1 C: check card "Chapter 4 · 3 questions" with three options · H: 5 s
 
 N118 · More foreign investment coming in. The other two weaken it. If you picked inflation, go back to the baskets: each rupee buys less.
@@ -412,12 +413,12 @@ N121 · Third. Higher interest rates in India pull money in. Today, does the rup
 N122 · Strengthen. That's today's see-saw. The forward discount is a different question.
 > 1 S: answer "✓ stronger today" · 2 G: the see-saw thumbnail, then the timeline thumbnail
 
-N123 · [seriously] If you remember one thing from chapter four: more rupees per dollar means a weaker rupee, and the see-saw shows which way.
+N123 · [seriously] If the see-saw stays in your head, you're set: more rupees per dollar means a weaker rupee, and the see-saw shows which way.
 > 1 B: dial and "more ₹ per $ = weaker ₹" pulse · 2 M: map node 4 "why rates move" · H: 1 s
 
 ## Chapter 5 · Who sets the rate in India?
 
-N124 · Chapter five. The big question. First, two from earlier. Higher inflation in India than in the U-S. Rupee stronger, or weaker?
+N124 · Now the big question. Two from earlier first. Higher inflation in India than in the U-S. Rupee stronger, or weaker?
 > 1 S: chapter title "5 · Who sets the rate in India?" · H: 3 s
 
 N125 · Weaker. And from chapter three: a forward contract due on a holiday that was announced long ago. Deliver before, or after?
@@ -507,7 +508,7 @@ N151 · Now you be the officer. Your customer asks, "Who changed it? R-B-I?" Ans
 N152 · Something like this. "The market moved overnight. R-B-I only stops wild swings. Our board is the interbank rate, plus our margin."
 > 1 S: the officer's bubble fills with the model answer
 
-N153 · [seriously] If you remember one thing from chapter five: India's rate is market determined since nineteen ninety-three, and R-B-I steadies it, it doesn't fix it.
+N153 · [seriously] Put it in one sentence: India's rate is market determined since nineteen ninety-three, and R-B-I steadies it, it doesn't fix it.
 > 1 B: post 5 and the hand pulse · 2 M: map node 5 "regimes and RBI" · H: 1 s
 
 ## Mixed practice
@@ -558,11 +559,11 @@ N166 · So now you can define foreign exchange under FEMA, with its three pocket
 N167 · And you can explain India's path to a market rate, and what R-B-I and F-B-I-L do. That covers syllabus units A one point one to one point three. The sums on these ideas come in A-zero-four and A-zero-five.
 > 1 C: list adds "India's path · RBI and FBIL roles" (A1.3) · 2 N: "sums: A04, A05"
 
-N168 · If any line made you hesitate, rewatch that chapter. Small homework. Tonight, redraw this map from memory. Two minutes, that's all.
+N168 · If any line made you hesitate, rewatch that part. Small homework: close your eyes and redraw this map. Two minutes, that's all.
 > 1 S: a blank page with five empty branches · 2 N: "redraw from memory · 2 min"
 
 N169 · And next class, we walk up to the counter itself. One question trips up a lot of people. At a forex counter, is the bank buying, or selling?
 > 1 S: the counter, front view · 2 S: the question written large
 
-N170 · [warmly] That's our class for today. Take care of yourselves, and I'll see you in the next one.
+N170 · [warmly] That's our class for today. Take care of yourselves, and come back fresh for the next one.
 > 1 N: "that's our class" · 2 S: the page closes softly; map A in the corner with its first branch lit

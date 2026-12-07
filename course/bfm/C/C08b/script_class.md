@@ -11,6 +11,7 @@
 * Not in this video: Options (next class, C09); RBI derivative rulebook — FERR 20 %, no rebooking, suitability, ISDA precedence, LEI/UTI, novation, PV01 cap removal (C09b; the USD 5 m no-proof limit was taught in C08); full ALM gap buckets and duration gap numericals (D05–D06b); credit derivatives (B11b).
 * Length (c2): 97 spoken lines, 1,742 spoken words ÷ 140 wpm + 99 s holds ≈ 14.09 min (≈ 14.9 read aloud); 0 lines > 25 words.
 * Cue sheet: S scene · N note · G glow · M map · C card · B board mark · H hold. Picture: Module C trading desk; Chapter 1 two crossing arrows between two banks (fixed one way, floating the other) with an FBIL benchmark clock; Chapter 2 a 2×2 decision grid (position × rate view) beside a two-bucket ALM balance sheet; Chapter 3 three currency-swap boxes (POS, COS, CCS) and a near-leg / far-leg FX swap bridge; Chapter 4 branch case board.
+* Sameness pass (2026-12-07, owner: "sameness is the main problem"): 16 template lines reworded in this lesson's own words (lesson_spec "Natural, not a template"); no fact, number or line id changed.
 
 ---
 
@@ -19,7 +20,7 @@
 N001 · [warmly] There you are, everyone. Last class closed with three words, swap the risk, and that's today's whole job.
 > 0 C: rule-version card · 1 S: trading desk notebook page; title "Derivatives 2: FRAs and swaps"
 
-N002 · Calculator out. Homework first: twenty lots sold at eighty-four eighty, next day eighty-four ninety-five. Credit or debit?
+N002 · Homework first: twenty lots sold at eighty-four eighty, next day eighty-four ninety-five. Credit or debit?
 > 1 S: homework card "Short 20 lots @ ₹84.8000 → DSP ₹84.9500 → ?" · H: 5 s
 
 N003 · Debit, three thousand rupees: zero point one five, times twenty thousand. A short loses when the rate rises.
@@ -37,7 +38,7 @@ N006 · Back at South Bank, Chennai, Meera's treasury desk holds ten-year fixed 
 N007 · The M-P-C's stance hints at more hikes. Meera wants an interest rate swap to protect her margin.
 > 1 C: card "MPC stance: calibrated tightening · more hikes = margin risk (illustrative)"
 
-N008 · Here's today's question. Should Meera pay fixed and receive floating, or receive fixed and pay floating? Lock your answer.
+N008 · Here's today's question. Should Meera pay fixed and receive floating, or receive fixed and pay floating? Choose one.
 > 1 S: two buttons "Pay Fixed" · "Receive Fixed" · H: 3 s
 
 N009 · Hold that choice. A recent paper asked how derivatives hedge a bank's asset-liability mismatch; you'll answer it today, plus three sums.
@@ -45,7 +46,7 @@ N009 · Hold that choice. A recent paper asked how derivatives hedge a bank's as
 
 ## Chapter 1 · FRAs, Interest Rate Swaps, and FBIL
 
-N010 · Chapter one. Start with the Forward Rate Agreement, or F-R-A.
+N010 · Start with the Forward Rate Agreement, or F-R-A.
 > 1 S: chapter title "1 · FRAs, IRS and FBIL" · 2 C: names-first card "Forward Rate Agreement (FRA)" [F2]
 
 N011 · An F-R-A is a cash-settled over-the-counter contract locking an interest rate on a notional principal for one future period.
@@ -57,7 +58,7 @@ N012 · Say a bank buys a three by six F-R-A. That locks a three-month rate star
 N014 · For many periods in a row, say ten half-years, you use an Interest Rate Swap, or I-R-S.
 > 1 C: names-first card "Interest Rate Swap (IRS) = many periods · FRA = one period · both allowed in India since Jul 1999 (RBI MPD.BC.187) [F4, F5, F41]" · then 1 S: timeline stretches to 5 years with 10 reset dots
 
-N015 · Many of you are thinking: in a fifty-crore swap, both banks wire fifty crore to each other on day one.
+N015 · In a fifty-crore swap, do both banks wire fifty crore to each other on day one? That picture is wrong.
 > 1 N: thought bubble "exchange ₹50 crore principal?"
 
 N016 · No. In an interest rate swap, the notional principal is never exchanged. Only the net interest difference changes hands.
@@ -87,7 +88,7 @@ N022 · Your turn. Forty crore notional, Bank A pays six point six zero fixed, f
 N023 · Fixed is higher by half a per cent, so Bank A pays nine lakh, ninety-seven thousand, two hundred sixty rupees, twenty-seven paise.
 > 1 S: keys "400000000 × 0.50 % × 182 ÷ 365 =" · 2 B: box "Bank A pays ₹9,97,260.27"
 
-N024 · Now watch the twist in an F-R-A sum. An F-R-A settles at the start of the forward period, not the end.
+N024 · Now one detail that catches people in an F-R-A sum. An F-R-A settles at the start of the forward period, not the end.
 > 1 S: timeline glows at month 3 "settled UPFRONT" [F3]
 
 N025 · So we discount the gap back to the start. A bank buys a twenty-crore three by six F-R-A, for ninety-one days.
@@ -138,21 +139,21 @@ N038 · False. Any resident—including corporates—can enter MY-bor or S-O-R-R
 N038a · Non-retail firms face no purpose limit, except Modified MIFOR swaps: hedging only, for everyone.
 > 1 N: "Non-retail (₹500 cr NW or ₹1,000 cr turnover): no purpose limit · retail: hedging only · Modified MIFOR: SCBs / AD SPDs only, hedging only · traps: 'MIFOR = LIBOR-based, interbank-only' ✗ (ceased 30 Jun 2023) · 'corporates hedge only / plain vanilla only' ✗ old [F10, F11, F17]"
 
-N040 · Pause check, chapter one. First: why do we discount an F-R-A payoff?
+N040 · F-R-A, tested. First: why do we discount an F-R-A payoff?
 > 1 S: pause card "Ch 1 Check · Q1" · H: 3 s
 
-N041 · Because it settles upfront. Second, the twist: can a mid-sized manufacturer use a MY-bor O-I-S to hedge?
+N041 · Because it settles upfront. Second, a user question: can a mid-sized manufacturer use a MY-bor O-I-S to hedge?
 > 1 N: "1: Upfront settlement → discounted ✓" · S: "Q2 (twist)" · H: 3 s
 
 N043 · Yes. Any resident, even a retail user, can hedge with a MY-bor O-I-S.
 > 1 N: "2: Yes, for hedging ✓ [F11]"
 
-N043a · One thing to remember from chapter one: F-R-A is one discounted period; I-R-S is many net periods, never exchanging principal.
+N043a · F-R-A is one discounted period; I-R-S is many net periods, never exchanging principal.
 > 1 M: map adds "FRA" and "IRS" [F4, F5]
 
 ## Chapter 2 · The Decision Grid and Swaps in ALM
 
-N044 · Chapter two. First, recall from chapter one: who publishes the floating benchmarks required for Indian rupee swaps?
+N044 · On to the swaps. Who publishes the floating benchmarks required for Indian rupee swaps?
 > 1 S: chapter title "2 · Decision Grid and Swaps in ALM" · H: 3 s
 
 N045 · F-B-I-L. Now let's answer Meera's opening question at South Bank.
@@ -191,7 +192,7 @@ N056 · Match the tool to the gap: a swap for many repricing periods; an F-R-A o
 N057 · For a foreign-currency mismatch, use a currency swap—under a Top Management policy, never exceeding the underlying value or maturity.
 > 1 N: "FC mismatch → Currency swap (policy + ≤ underlying)" [F26, F27]
 
-N058 · Pause check, chapter two. One: a bank has floating corporate loans funded by fixed deposits, expecting rate cuts. Which side of an I-R-S?
+N058 · Swaps, tested. One: a bank has floating corporate loans funded by fixed deposits, expecting rate cuts. Which side of an I-R-S?
 > 1 S: pause card "Ch 2 Check · Q1" · H: 3 s
 
 N059 · Receive fixed, pay floating, locking the asset yield. Two: to hedge a bond book against rising yields using futures, buy or sell I-R-F?
@@ -200,12 +201,12 @@ N059 · Receive fixed, pay floating, locking the asset yield. Two: to hedge a bo
 N060 · Sell, or short, the I-R-F, which gains as bond prices fall.
 > 1 N: "2: Short IRF ✓"
 
-N060a · One thing to remember from chapter two: fear rising rates, pay fixed; fear falling rates, receive fixed.
+N060a · Fear rising rates, pay fixed; fear falling rates, receive fixed.
 > 1 M: map adds "Swaps in ALM" [F25, F26]
 
 ## Chapter 3 · Currency Swaps, Five Swap Types, and FX Swap Funding
 
-N061 · Chapter three. Quick recall from chapter two: which derivative closes a multi-period rupee repricing gap?
+N061 · Currency swaps next. Which derivative closes a multi-period rupee repricing gap?
 > 1 S: chapter title "3 · Currency Swaps and FX Swap Funding" · H: 3 s
 
 N062 · An interest rate swap. Now a South Bank client, Marina Motors, has a five-year dollar loan and earns only rupees.
@@ -262,7 +263,7 @@ N079 · About six point six seven per cent a year.
 N079a · Quick check: four point five zero dollar cost plus two point one five annualised premium equals roughly six point six five.
 > 1 N: "approx: 4.50% + 2.15% = 6.65%"
 
-N080 · Pause check, chapter three. One: which currency swap hedges only the final principal repayment of an external borrowing?
+N080 · Currency swaps, tested. One: which currency swap hedges only the final principal repayment of an external borrowing?
 > 1 S: pause card "Ch 3 Check · Q1" · H: 3 s
 
 N081 · A Principal-Only Swap. Two: does a ninety-day dollar-rupee F-X swap exchange interim interest coupons?
@@ -271,12 +272,12 @@ N081 · A Principal-Only Swap. Two: does a ninety-day dollar-rupee F-X swap exch
 N082 · No—an F-X swap exchanges principal only on its near and far legs.
 > 1 N: "2: No, principal only ✓" [F35]
 
-N082a · One thing to remember from chapter three: match P-O-S, C-O-S, or full swap to the exact cash flows at risk.
+N082a · Match P-O-S, C-O-S, or full swap to the exact cash flows at risk.
 > 1 M: map adds "Currency swaps" [F31]
 
 ## Chapter 4 · Mixed Case Check
 
-N083 · Chapter four. Two quick calls from Meera's desk, mixing everything.
+N083 · Two quick calls from Meera's desk, mixing everything.
 > 1 S: chapter title "4 · Mixed Case Check"
 
 N084 · Call one. A bank borrows for six months, starting three months from now, and fears a hike. Which tool, and which side?
@@ -285,7 +286,7 @@ N084 · Call one. A bank borrows for six months, starting three months from now,
 N085 · A three by nine F-R-A, bought: the buyer pays the fixed rate, so it gains if rates rise.
 > 1 N: "One period → FRA · 3×9 · BUY (pays fixed) ✓ [F2, F3, F40]"
 
-N086 · Call two, the twist. A company with six hundred crore net worth wants a Modified MIFOR swap to trade. Allowed?
+N086 · Call two. A company with six hundred crore net worth wants a Modified MIFOR swap to trade. Allowed?
 > 1 C: card "Case 2: NW ₹600 cr · Modified MIFOR swap for trading?" · H: 3 s
 
 N087 · No. It's non-retail, so MY-bor swaps are open for any purpose, but Modified MIFOR is hedging only, for everyone.

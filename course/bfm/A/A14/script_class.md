@@ -37,6 +37,7 @@
 - **Cue sheet**: S scene · N note · G glow · M map · C card · B board mark · H hold. Picture: the export road (A11)
   with **two lanes** after the ship: lane 1 many small invoice cards flowing into a "factor" box; lane 2 one large
   bill with a stamp "aval" sliding to a "forfaiter" box. A **risk backpack** sits on whoever carries the buyer's risk.
+* Sameness pass (2026-12-07, owner: "sameness is the main problem"): 16 template lines reworded in this lesson's own words (lesson_spec "Natural, not a template"); no fact, number or line id changed.
 
 ---
 
@@ -66,7 +67,7 @@ N007 · Yes. Selling receivables, the money owed to you: for many small ones, fa
 N008 · Remember A-twelve? The bank discounted her bill; if the buyer didn't pay, it came back to her. That's recourse.
 > 1 S: A12's discounted bill; an arrow back to the exporter, label "recourse"
 
-N008a · Some of you think forfaiting is with recourse, like that discount. Others, without. Keep your answer.
+N008a · Forfaiting: with recourse, like that discount? Or without? Keep your answer.
 > 1 S: two buttons "with recourse" · "without recourse" · H: 3 s
 
 N009 · Factoring, status holders and the Diamond Dollar Account: all asked in recent papers.
@@ -74,7 +75,7 @@ N009 · Factoring, status holders and the Diamond Dollar Account: all asked in r
 
 ## Chapter 1 · Factoring
 
-N010 · Chapter one. Factoring means buying someone's receivables, the money her buyers owe her. She signs that right over to the factor. That's assignment.
+N010 · Factoring means buying someone's receivables, the money her buyers owe her. She signs that right over to the factor. That's assignment.
 > 1 S: chapter title "1 · Factoring" · 2 C: card "factoring business = acquiring receivables by assignment, for a consideration, to collect or to finance · Factoring Regulation Act 2011 (amended 2021)" [F1]
 
 N011 · Three parties. The seller who's owed, the assignor. The buyer who owes, the debtor. And the factor.
@@ -137,18 +138,18 @@ N024 · The seller must be an M-S-M-E. Financiers bid, the seller picks the best
 N024a · And the idea goes back to R-B-I's study group of nineteen eighty-eight, under C. S. Kalyanasundaram.
 > 1 C: card "1988 · RBI Study Group for Examining Introduction of Factoring Services in India · chair C. S. Kalyanasundaram · FRA 2011 · TReDS 2014 → Directions 2026" [F11]
 
-N025 · Pause check for chapter one. One. Without recourse, on whom does the bank book its exposure?
+N025 · Who carries what, tested. One. Without recourse, on whom does the bank book its exposure?
 > 1 S: card "without recourse → exposure on?" · H: 3 s
 
-N025a · The debtor, the buyer. Two, the twist. Must a bank register under the Factoring Act to factor?
+N025a · The debtor, the buyer. Two, a licensing question. Must a bank register under the Factoring Act to factor?
 > 1 N: "the debtor ✓" · H: 3 s
 
-N026 · No; banks are exempt. [seriously] If you remember one thing from chapter one: recourse decides who carries the risk.
+N026 · No; banks are exempt. The word that decides the risk: recourse.
 > 1 N: "banks exempt from FRA registration ✓" · 2 S: chapter-one parts dim to grey
 
 ## Chapter 2 · Forfaiting
 
-N027 · Chapter two. First, from chapter one. On T-REDS, who must the seller be?
+N027 · Now the other tools. But first: on T-REDS, who must the seller be?
 > 1 S: chapter title "2 · Forfaiting" · H: 3 s
 
 N028 · An M-S-M-E. Now Coimbatore. Two million dollars in ten promissory notes, the buyer's written promises to pay: two hundred thousand each, every six months.
@@ -205,18 +206,18 @@ N043 · Factoring: many invoices, short term, with or without recourse, part pai
 N044 · Forfaiting: one deal, medium term, always without recourse, up to the full value, a negotiable instrument with an aval.
 > 1 S: forfaiting column fills: "one large deal · medium term (≈ 6 months–5+ years) · without recourse · up to 100 %, fixed rate · avalised bills / notes or LC · export finance only, no ledger service · doesn't use the exporter's credit limits · credit sale → cash sale" [F12–F14]
 
-N045 · Pause check for chapter two. One. Forfaiting: with or without recourse?
+N045 · Factoring versus forfaiting. One. Forfaiting: with or without recourse?
 > 1 S: card "forfaiting recourse?" · H: 3 s
 
-N045a · Without. Two, the twist. Which one gives sales-ledger management?
+N045a · Without. Two, the service side. Which one gives sales-ledger management?
 > 1 N: "without recourse ✓" · H: 3 s
 
-N046 · Factoring. [seriously] If you remember one thing from chapter two: many small, factoring; one big avalised deal, forfaiting.
+N046 · Factoring. A picture that sorts them: many small, factoring; one big avalised deal, forfaiting.
 > 1 N: "factoring ✓" · 2 S: chapter-two parts dim to grey
 
 ## Chapter 3 · What exporters get: Gold Card, status, accounts
 
-N047 · Chapter three. First, from chapter two. The fee charged from the forfaiter's promise till the purchase?
+N047 · Last, the exporter's privileges. The fee charged from the forfaiter's promise till the purchase?
 > 1 S: chapter title "3 · What exporters get" · H: 3 s
 
 N048 · The commitment fee. Now, what does a bank give its best exporters? R-B-I's Gold Card scheme.
@@ -279,7 +280,7 @@ N064 · Now, the Hamburg buyer pays. Must our exporter convert every dollar to r
 N065 · No. She may keep it in an E-E-F-C account, the Exchange Earners' Foreign Currency account.
 > 1 C: card "EEFC: 100 % of foreign-exchange earnings (export proceeds, export advances, professional fees) · not loans or investments" [F30]
 
-N065a · Some of you think it earns interest, like a savings account. Does it?
+N065a · Does it earn interest, like a savings account?
 > 1 S: two buttons "earns interest" · "no interest" · H: 3 s
 
 N066 · No. It pays no interest. And no loans against the balance. Rupees taken out can't be put back.
@@ -303,13 +304,13 @@ N070 · Since October twenty twenty-six those fixed conditions are gone. The ban
 N070a · In the exam, answer by today's rule. If the options offer only the old figure, the question follows the old rule: pick it.
 > 1 C: card "exam: today's rule first · only the old figure offered → pick it" · 2 B: underline "only the old figure"
 
-N071 · Pause check for chapter three. One. The Gold Card standby limit?
+N071 · Privileges, tested. One. The Gold Card standby limit?
 > 1 S: card "standby?" · H: 3 s
 
-N071a · Not less than twenty per cent. Two, the twist. A jeweller: three years' record, but two and a half crore turnover. Diamond Dollar Account?
+N071a · Not less than twenty per cent. Two, a near miss. A jeweller: three years' record, but two and a half crore turnover. Diamond Dollar Account?
 > 1 N: "≥ 20 % ✓" · H: 3 s
 
-N072 · No; turnover must be at least three crore. [seriously] If you remember one thing: Gold Card, bank; status, D-G-F-T; E-E-F-C holds, never lends.
+N072 · No; turnover must be at least three crore. Who gives what: Gold Card, bank; status, D-G-F-T; E-E-F-C holds, never lends.
 > 1 N: "no: avg turnover < ₹3 cr ✓" · 2 S: chapter-three parts dim to grey
 
 ## Close
@@ -323,7 +324,7 @@ N074 · Forfaiting. Two. Twenty buyers, ninety days, someone to chase them. Whic
 N075 · Factoring. Three. An exporter on E-C-G-C's Specific Approval List. Gold Card?
 > 1 N: "factoring ✓" · H: 6 s
 
-N076 · No. Now the map, from memory. First node: factoring.
+N076 · No. Now lay out the toolkit yourself, before it appears. First node: factoring.
 > 1 N: "no ✓" · 2 M: branch "Exporters", nodes "factoring · forfaiting · Gold Card · status holders · EEFC & accounts" empty (amber) · H: 4 s
 
 N077 · Assignor, debtor, factor; recourse decides the risk; banks and N-B-F-C factors; T-REDS for small sellers. Second: forfaiting.
@@ -347,5 +348,5 @@ N082 · Homework. A third note, due in five hundred forty days, same rate. What 
 N083 · Next class: no one bought the bill, and the buyer's country shuts its doors. Who pays then? E-C-G-C.
 > 1 S: card face down "A15"
 
-N084 · [warmly] That's the exporter's toolkit, complete. Look after yourselves, and I'll see you in the next class.
+N084 · [warmly] That's the exporter's toolkit, complete. Look after yourselves; tomorrow, risk.
 > 1 S: the two lanes fade; lights dim

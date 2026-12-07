@@ -11,7 +11,7 @@
 * Not in this video: Integrated treasury concept, profit-centre drivers, globalisation, and covered interest arbitrage (last class); money-market instruments and RBI liquidity tools (next classes); full VaR, duration, BPV, and portfolio stop-loss governance (later in this module); FEMA adjudication and AD categories (earlier in international banking).
 * Length (c2): 2,007 spoken words + 1.7 min holds ≈ 15.1 min (cut N072 first if a take runs over 15:00).
 * Cue sheet: S scene · N note · G glow · M map · C card · B board mark · H hold. Stable picture: the treasury desk seen from above with three concentric rings (Front: deal · Mid: watch risk · Back: settle and account) plus the dealing-room clock for daylight and overnight limits.
-
+* Sameness pass (2026-12-07, owner: "sameness is the main problem"): 11 template lines reworded in this lesson's own words (lesson_spec "Natural, not a template"); no fact, number or line id changed.
 
 ---
 
@@ -20,7 +20,7 @@
 N001 · [warmly] Good to have you back at the trading desk. Last class we saw why treasury earns; today we see how it is controlled.
 > 0 C: rule-version card (as at 31 Dec 2026) · 1 S: notebook page; title "Organising the Treasury and the Dealing Room"
 
-N002 · Calculator ready. Last class's homework: borrow two lakh dollars at four percent for six months, spot eighty-four, rupee rate seven percent, forward eighty-five.
+N002 · Last class's homework: borrow two lakh dollars at four percent for six months, spot eighty-four, rupee rate seven percent, forward eighty-five.
 > 1 S: homework card "USD 200,000 @ 4% · 6m · Spot 84.00 · INR @ 7% · 6m Fwd 85.00 (illustrative)" · H: 4 s
 
 N003 · One crore seventy-three lakh eighty-eight thousand rupees in hand; one crore seventy-three lakh forty thousand to repay. A gain of forty-eight thousand rupees.
@@ -77,7 +77,7 @@ N017 · Either way, the Board approves the Investment Policy and risk policy, wh
 N018 · Support units cover the investment cell, accounts, I-T systems, and S-W-I-F-T, R-T-G-S, N-E-F-T, and C-C-I-L connectivity.
 > 1 N: "Support: Investment Cell · Accounts · IT · SWIFT/RTGS/NEFT/CCIL" · M: node "Organisation" [F3]
 
-N019 · Pause check one. Question one: under A-S seventeen, which portfolio must always sit inside the Treasury business segment?
+N019 · Where treasury sits, tested. Question one: under A-S seventeen, which portfolio must always sit inside the Treasury business segment?
 > 1 C: Pause Check 1 Q1 "AS 17 Treasury includes?" · H: 3 s
 
 N020 · The bank's entire investment portfolio. Question two: which treasury form keeps its own General Ledger and settles directly?
@@ -86,13 +86,13 @@ N020 · The bank's entire investment portfolio. Question two: which treasury for
 N021 · The specialised treasury branch, because it operates as an independent accounting and Authorised Dealer unit.
 > 1 N: "Q2: Specialised treasury branch ✓" [F2]
 
-N022 · One thing to remember: department or specialised branch, the Board sets policy and support units power connectivity.
+N022 · Department or specialised branch, the Board sets policy and support units power connectivity.
 > 1 B: box "Policy = Board · Connectivity = Support Units" [F3]
 
 
 ## Chapter 2 · Front, mid, and back office
 
-N023 · Quick recall from chapter one: who approves a commercial bank's comprehensive Investment Policy?
+N023 · Inside the dealing room now. Who approves a commercial bank's comprehensive Investment Policy?
 > 1 S: recall banner "Who approves Investment Policy?" · H: 3 s
 
 N024 · The Board of Directors. Now step inside the desk, where one cardinal rule protects the bank: strict functional segregation.
@@ -104,7 +104,7 @@ N025 · R-B-I's twenty twenty-five Investment Directions mandate four-way separa
 N026 · In forex dealing, R-B-I's Internal Control Guidelines split the department into three offices: Front Office, Mid Office, and Back Office.
 > 1 N: ring 1 "Front Office" · ring 2 "Mid Office" · ring 3 "Back Office" [F5]
 
-N027 · Many of you think Back Office only files paperwork and Mid Office places trades. Both beliefs are wrong.
+N027 · Back Office only files paperwork? Mid Office places trades? Both beliefs are wrong.
 > 1 C: Misconception card struck through "Back = only paper · Mid = trades ✗" [F6, F7, F9]
 
 N028 · Front Office is the dealing room: dealers execute trades and primary-auction bids strictly within delegated limits.
@@ -146,7 +146,7 @@ N039 · If Mid Office breach reports are also ignored, that structural control f
 N040 · Good dealers need calm decisions under stress, limit discipline, owning mistakes fast, verified integrity, and written F-E-D-A-I and F-I-M-M-D-A Code undertakings.
 > 1 N: "Dealer: stress discipline, integrity, owns mistakes, Code undertaking" · M: node "Three offices" [F12]
 
-N041 · Pause check two. Question one: which office independently confirms forex trades with the counterparty bank?
+N041 · The three offices, tested. Question one: which office independently confirms forex trades with the counterparty bank?
 > 1 C: Pause Check 2 Q1 "Who confirms deals independently?" · H: 3 s
 
 N042 · Back Office, because dealers may never sign confirmations. Question two: to whom must Mid Office and the Chief Risk Officer never report?
@@ -158,13 +158,13 @@ N043 · The Head of Treasury or any business vertical. Question three: which off
 N044 · Mid Office monitors risk, stop-loss, and valuation, while Back Office also flags operational or rate breaches.
 > 1 N: "Q3: Mid Office (Back flags breaches) ✓" [F7, F9]
 
-N045 · One thing to remember: Front deals, Mid watches risk independently, Back confirms and settles — never mix their bosses.
+N045 · Never mix their bosses: Front deals, Mid watches risk independently, Back confirms and settles.
 > 1 B: box "Front = deal · Mid = independent risk · Back = confirm & settle" [F5, F8, F9]
 
 
 ## Chapter 3 · The dealing room's positions, limits, and controls
 
-N046 · Quick recall from chapter two: why is control-function staff pay weighted toward fixed compensation?
+N046 · Now the limits. But why is control-function staff pay weighted toward fixed compensation?
 > 1 S: recall banner "Why fixed-weighted pay for control staff?" · H: 3 s
 
 N047 · So short-term trading profits cannot compromise their independence. Now let us examine the dealing room's daily numbers, limits, and controls.
@@ -254,7 +254,7 @@ N072 · Add rate scans for off-market deals, monthly F-E-D-A-I revaluation, mont
 N073 · Real-time Nostro reconciliation: debits over two years need full provision; credits over three years move to Blocked Account.
 > 1 N: "Nostro: >2 yr debit = 100% prov · >3 yr credit = Blocked A/c" · M: node "Dealer limits" [F31]
 
-N074 · Pause check three. Question one: what is the twenty twenty-six end-of-day cap on onshore deliverable N-O-P-I-N-R?
+N074 · Limits, tested. Question one: what is the twenty twenty-six end-of-day cap on onshore deliverable N-O-P-I-N-R?
 > 1 C: Pause Check 3 Q1 "Onshore deliverable NOP-INR cap?" · H: 3 s
 
 N075 · One hundred million US dollars, at day end. Question two: who fixes N-O-O-P-L, and what is its regulatory ceiling?
@@ -269,7 +269,7 @@ N077 · Over two years, while credits over three years move to Blocked Account. 
 
 ## Chapter 4 · Risks in forex dealing and the RBI Alert List
 
-N078 · Quick recall from chapter three: up to how many times total capital may the Board fix the Aggregate Gap Limit?
+N078 · Last, settlement risk. Up to how many times total capital may the Board fix the Aggregate Gap Limit?
 > 1 S: recall banner "AGL ceiling?" · H: 3 s
 
 N079 · Six times total capital. Now let us map the risks behind every dealing screen on one card.
@@ -308,7 +308,7 @@ N089 · R-B-I publishes an Alert List of unauthorised forex platforms. Many thin
 N090 · Wrong. The Alert List is non-exhaustive; absence never implies authorisation — always verify on R-B-I's official authorised lists.
 > 1 B: box "Alert List is NON-EXHAUSTIVE" · M: node "Forex risks" [F39]
 
-N091 · Pause check four. Question one: which settlement mechanism eliminates Herstatt principal risk?
+N091 · Settlement, tested. Question one: which settlement mechanism eliminates Herstatt principal risk?
 > 1 C: Pause Check 4 Q1 "What eliminates Herstatt risk?" · H: 3 s
 
 N092 · Payment-versus-Payment settlement, because both legs settle simultaneously. Question two: which master agreements mitigate legal risk in forex and derivatives?

@@ -11,6 +11,7 @@
 * Not in this video: RBI's derivative rulebook — suitability, user classes, ISDA, FERR 20 %, no rebooking, novation, LEI / UTI, PV01 cap removal (next class); the USD 5 m no-proof limit (taught in C08); forwards and futures (C08), FRAs and swaps (C08b); option Greeks beyond Theta / Vega names; option pricing formulas (named only).
 * Length (c3): 110 spoken lines, 1,817 spoken words ÷ 140 wpm + 94 s holds ≈ 14.55 min (≈ 14.65 read aloud); 0 lines > 25 words.
 * Cue sheet: S scene · N note · G glow · M map · C card · B board mark · H hold. Stable pictures: the four hockey-stick payoff lines (long call, long put, short call, short put) and the two-colour premium bar (intrinsic value + time value).
+* Sameness pass (2026-12-07, owner: "sameness is the main problem"): 12 template lines reworded in this lesson's own words (lesson_spec "Natural, not a template"); no fact, number or line id changed.
 
 ---
 
@@ -19,7 +20,7 @@
 N001 · [warmly] Nice and settled, everyone? Last class promised the right to say no; today we find out what that right costs.
 > 1 C: rule-version card (text in header "Rule version") · S: notebook page; title "Options: choice, premium, and payoff"
 
-N002 · Notifications on silent, calculator out, and homework first.
+N002 · Homework first.
 > 1 S: desk + 8-function calculator icon
 
 N003 · A ten-crore six by nine F-R-A, bought at six point two zero; the reference fixed at five point eight zero. Who pays whom?
@@ -54,7 +55,7 @@ N012 · Hold that choice. In chapter four, we work out his exact rupees.
 
 ## Chapter 1 · Call, Put, and Option Styles
 
-N013 · Chapter one. How does an option differ from a forward or a future?
+N013 · How does an option differ from a forward or a future?
 > 1 S: chapter title "1 · Call, Put, and Option Styles" · 2 M: branch node "Derivatives → Options"
 
 N014 · Forwards and futures bind both sides. An option gives the buyer a right, with no obligation.
@@ -99,7 +100,7 @@ N028 · European. Exchange currency and equity options in India are European, an
 N029 · Seven currency pairs trade there, in one-thousand-dollar lots, with premium and settlement in rupees.
 > 1 N: "USD-INR, EUR-INR, GBP-INR, JPY-INR, EUR-USD, GBP-USD, USD-JPY · ≤ 12 months · cash-settled in INR · INR pairs at FBIL Reference Rate · premium in INR · lot USD 1,000 (NSE spec)" [F7]
 
-N030 · Pause check, chapter one. First: who carries the binding obligation in an option contract?
+N030 · Options, tested. First: who carries the binding obligation in an option contract?
 > 1 S: pause-check banner "Ch 1 Check (1/2)" · H: 3 s
 
 N031 · The option seller or writer, because the buyer holds only a right.
@@ -111,12 +112,12 @@ N032 · Second: can you exercise an Indian exchange dollar-rupee call ten days b
 N033 · No, because Indian exchange currency options are European and exercise only on expiry day.
 > 1 N: "2. No — European style ✓" [F6, F7]
 
-N034 · One thing to remember: buyer holds the right with capped loss; India's exchange options are European.
+N034 · The buyer holds the right with capped loss; India's exchange options are European.
 > 1 G: Ch 1 summary strip
 
 ## Chapter 2 · Moneyness and the Two Halves of Premium
 
-N035 · Chapter two. Recall from chapter one: what is the maximum amount an option seller can ever earn?
+N035 · Now moneyness. But first: what is the maximum amount an option seller can ever earn?
 > 1 S: chapter title "2 · Moneyness and the Two Halves of Premium" · 2 S: recall card · H: 3 s
 
 N036 · Only the premium received upfront. Now compare spot price against strike price — called moneyness.
@@ -170,7 +171,7 @@ N052 · Now a trap: is an option premium worked out like a forward premium, from
 N053 · No. A forward premium is just the interest-rate gap; an option premium also prices strike, time and, above all, volatility.
 > 1 N: "Forward premium = interest differential only · Option premium = spot, strike, time, volatility, rates" [F14, F15]
 
-N054 · Pause check, chapter two. First: spot is four eighty, strike five hundred. Is a put In-the-Money or Out-of-the-Money?
+N054 · Moneyness, tested. First: spot is four eighty, strike five hundred. Is a put In-the-Money or Out-of-the-Money?
 > 1 S: pause-check banner "Ch 2 Check (1/2)" · H: 3 s
 
 N055 · In-the-Money, because spot is below strike, giving twenty rupees of intrinsic value.
@@ -182,12 +183,12 @@ N056 · Second: an Out-of-the-Money call trades at nine rupees. What is its intr
 N057 · Zero, because intrinsic value never goes below zero; all nine rupees are time value.
 > 1 N: "2. ₹0 (all ₹9 is time value) ✓" [F12]
 
-N060 · One thing to remember: puts flip moneyness, intrinsic value stops at zero, volatility lifts both.
+N060 · Puts flip moneyness, intrinsic value stops at zero, volatility lifts both.
 > 1 G: Ch 2 summary strip
 
 ## Chapter 3 · Payoff, Profit, and the Four Positions
 
-N061 · Chapter three. Recall from chapter two: on expiry day, what is any option's time value?
+N061 · Payoffs next. On expiry day, what is any option's time value?
 > 1 S: chapter title "3 · Payoff, Profit, and the Four Positions" · 2 S: recall card · H: 3 s
 
 N062 · Zero. So on expiry day, payoff equals intrinsic value alone.
@@ -247,7 +248,7 @@ N079 · Your turn, Sum four. Call on one hundred shares: strike five twenty, pre
 N080 · Spot five zero five sits below strike five twenty, so the call lapses. Payoff is zero; net loss is one thousand four hundred rupees.
 > 1 N: "Lapses (OTM) · Payoff = ₹0 · Profit = −14 × 100 = −₹1,400.00 ✓ · trap: −₹1,500 or −₹2,900 ✗ (a buyer never pays more than the premium)" [F4, F17, F18]
 
-N082 · Pause check, chapter three. First: a put has strike ninety and premium four. What is breakeven?
+N082 · Payoffs, tested. First: a put has strike ninety and premium four. What is breakeven?
 > 1 S: pause-check banner "Ch 3 Check (1/2)" · H: 3 s
 
 N083 · Eighty-six, because put breakeven is strike minus premium.
@@ -259,12 +260,12 @@ N084 · Second: which single option position carries theoretically unlimited los
 N085 · A naked short call, because underlying prices have no ceiling.
 > 1 N: "2. Naked Short Call ✓" [F20]
 
-N086 · One thing to remember: profit always counts the premium, and a naked call writer's risk has no ceiling.
+N086 · Profit always counts the premium, and a naked call writer's risk has no ceiling.
 > 1 G: Ch 3 summary strip
 
 ## Chapter 4 · Hedging, Vanilla vs Structured, and Embedded Options
 
-N087 · Chapter four. Recall from chapter three: if a call expires Out-of-the-Money, who keeps the premium?
+N087 · Last, strategies. If a call expires Out-of-the-Money, who keeps the premium?
 > 1 S: chapter title "4 · Hedging, Vanilla vs Structured, and Embedded Options" · 2 S: recall card · H: 3 s
 
 N088 · The seller. Now ask why treasurers pay option premium instead of booking a free forward.
@@ -315,7 +316,7 @@ N101 · Anything else, like barriers or digitals, is structured: only for non-re
 N102 · Leveraged derivatives, paying more than the notional, are barred for users. And callable or putable bonds carry options inside the debt.
 > 1 N: "Leveraged (payout > notional or multiplier > 1.0) = not offered to users (RMIBD 1(i)(27), 2.2(iii); RIRD 2.1(xx), 5.3(ii)) · callable = issuer's right · putable = investor's right (embedded options) [F28, F30]"
 
-N103 · Pause check, chapter four. First: does a covered call cap your upside or cap your downside?
+N103 · Strategies, tested. First: does a covered call cap your upside or cap your downside?
 > 1 S: pause-check banner "Ch 4 Check (1/2)" · H: 3 s
 
 N104 · It caps your upside at the strike price, while the premium only cushions a small drop.

@@ -10,7 +10,7 @@
 * Say it right: "L-A-F"; "W-A-C-R" (weighted average call rate); "S-D-F"; "M-S-F"; "V-R-R" (Variable Rate Repo, chapter 2 only) and "V-triple-R"; chapter 3 always says "Voluntary Retention Route" in full; "N-D-T-L"; "S-L-R"; "C-R-R"; "F-P-I"; "F-A-R"; "A-D-R" and "G-D-R"; "LIBOR" ("LYE-bor"); "SOFR" ("SO-fer"); "SONIA" ("SON-ya"); "euro-STR"; "F-B-I-L"; "MIBOR" ("MY-bor"); "SORR" ("sore").
 * Length: 1,878 spoken words across 108 lines + ~2.5 min holds ≈ 14.5 min at 150 wpm.
 * Cue sheet: S scene · N note · G glow · B board mark · M map · C card · H hold. Picture: a three-lane corridor road beside last class's tenor ladder (SDF floor, Repo middle, MSF ceiling; WACR as the car).
-
+* Sameness pass (2026-12-07, owner: "sameness is the main problem"): 16 template lines reworded in this lesson's own words (lesson_spec "Natural, not a template"); no fact, number or line id changed.
 
 ---
 
@@ -34,7 +34,7 @@ N005 · One combined desk managing domestic funds, forex, and investments togeth
 N006 · In a recalled December twenty twenty-five paper, Treasury carried twenty-seven of one hundred questions.
 > 1 C: exam signal "Module C: 27 / 100 questions (Dec 2025 paper)"
 
-N007 · Stay with me for fourteen minutes. You will pick the right liquidity window, read auction bids, and separate every global benchmark.
+N007 · Fourteen minutes from now, you'll pick the right liquidity window, read auction bids, and separate every global benchmark.
 > 1 G: title pulses once
 
 ## Opening
@@ -48,12 +48,12 @@ N009 · Cash is tight. The call rate jumps to six point one five percent, above 
 N010 · My question: which RBI window caps how high Raghav's overnight borrowing cost can climb tonight?
 > 1 C: "A: Standing Deposit Facility" vs "B: Marginal Standing Facility" · H: 3 s
 
-N011 · Some pick the Standing Deposit Facility. Others pick the Marginal Standing Facility. Hold your answer; chapter one settles it.
+N011 · The Standing Deposit Facility? Or the Marginal Standing Facility? The corridor settles it.
 > 1 B: circle both options
 
 ## Chapter 1 · The LAF corridor: floor, middle, and ceiling
 
-N012 · Chapter one: the L-A-F corridor. Picture a three-lane road beside last class's tenor ladder.
+N012 · The L-A-F corridor. Picture a three-lane road beside last class's tenor ladder.
 > 1 S: chapter title "1 · The LAF corridor" · M: node "Money market: corridor"
 
 N013 · The car on this road is the overnight Weighted Average Call Rate, W-A-C-R. That is RBI's single operating target.
@@ -71,7 +71,7 @@ N016 · The floor is the Standing Deposit Facility, S-D-F, at five point seven f
 N017 · The ceiling is the Marginal Standing Facility, M-S-F, at six point two five percent, equal to the Bank Rate.
 > 1 N: "Ceiling: MSF = 6.25% (+25 bps) = Bank Rate" [F2, F4]
 
-N018 · Remember my opening question? M-S-F caps Raghav's overnight borrowing cost at six point two five.
+N018 · So, Raghav's problem from the start: M-S-F caps his overnight borrowing cost at six point two five.
 > 1 B: box "MSF 6.25%" · 2 G: opening card resolves to B ✓ [F2, F9]
 
 N019 · Stop for a classic trap. Many think S-D-F absorbs cash, so RBI must give Government securities as collateral.
@@ -122,24 +122,24 @@ N033 · Your turn. Another bank has N-D-T-L of twenty-two thousand five hundred 
 N034 · Press two two five zero zero, times two, percent: four hundred fifty crore. Six seventy-five is the old three-percent trap.
 > 1 N: "22500 × 2 % = ₹450 cr ✓ (trap: 3% = ₹675 cr)" [F39]
 
-N035 · Pause check. One: what is RBI's operating target of monetary policy?
+N035 · The corridor, tested. One: what is RBI's operating target of monetary policy?
 > 1 C: Q1 "Operating target?" · H: 3 s
 
 N036 · Overnight W-A-C-R. Two: does S-D-F balance count toward C-R-R or S-L-R?
 > 1 N: "Q1: WACR ✓" · 2 C: Q2 "SDF: CRR or SLR?" · H: 3 s
 
-N037 · S-L-R only, not C-R-R. Three, the twist: can a Standalone Primary Dealer borrow under M-S-F?
+N037 · S-L-R only, not C-R-R. Three, who may use it: can a Standalone Primary Dealer borrow under M-S-F?
 > 1 N: "Q2: SLR only ✓" · 2 C: Q3 "Can SPDs use MSF?" · H: 3 s
 
 N038 · No. S-P-Ds access S-D-F and repo auctions, not M-S-F.
 > 1 N: "Q3: No (SDF & repo only) ✓" [F11, F20]
 
-N039 · Remember one thing: S-D-F is the collateral-free floor at repo minus twenty-five; M-S-F is the two-percent S-L-R ceiling at repo plus twenty-five.
+N039 · Floor and ceiling: S-D-F is the collateral-free floor at repo minus twenty-five; M-S-F is the two-percent S-L-R ceiling at repo plus twenty-five.
 > 1 S: chapter 1 summary bar locks
 
 ## Chapter 2 · The revised liquidity framework and auctions
 
-N040 · Chapter two: RBI's liquidity auctions. Recall first: which corridor window needs zero collateral?
+N040 · Now RBI's auctions. Which corridor window needs zero collateral?
 > 1 S: chapter title "2 · Revised liquidity framework" · 2 C: recall "Zero-collateral window?" · H: 3 s
 
 N041 · S-D-F, at five point seven five percent. Now suppose the call rate drifts away from repo all week. How does R-B-I steer it?
@@ -196,7 +196,7 @@ N057 · For durable liquidity, RBI keeps Open Market Operations, long-term V-R-R
 N058 · On four November 2026, RBI also constituted the Technical Consultative Committee for Financial Markets, meeting at least quarterly.
 > 1 C: "TCCFM (4 Nov 2026) · Chair: DG FMRD · quarterly" [F21]
 
-N059 · Pause check. One: in a V-triple-R absorption auction, do highest or lowest bids win first?
+N059 · Auctions, tested. One: in a V-triple-R absorption auction, do highest or lowest bids win first?
 > 1 C: Q1 "VRRR: highest or lowest win?" · H: 3 s
 
 N060 · Lowest bids, because RBI pays less interest. Two: name the three durable liquidity tools.
@@ -205,12 +205,12 @@ N060 · Lowest bids, because RBI pays less interest. Two: name the three durable
 N061 · O-M-Os, long-term V-R-R or V-triple-R beyond a fortnight, and forex swap auctions.
 > 1 N: "Q2: OMOs, LT VRR/VRRR, FX swaps ✓" [F15]
 
-N062 · Remember one thing: seven-day auctions lead transient liquidity now, and multiple-price means highest wins V-R-R, lowest wins V-triple-R.
+N062 · How auctions work now: seven-day auctions lead transient liquidity, and multiple-price means highest wins V-R-R, lowest wins V-triple-R.
 > 1 S: chapter 2 summary bar locks
 
 ## Chapter 3 · Domestic and global links
 
-N063 · Chapter three: domestic and global links. Recall from chapter two: how much advance notice does R-B-I normally give for its Variable Rate Repo auctions?
+N063 · Domestic and global links next. How much advance notice does R-B-I normally give for its Variable Rate Repo auctions?
 > 1 S: chapter title "3 · Domestic and global links" · 2 C: recall "Normal Variable Rate Repo notice?" · H: 3 s
 
 N064 · At least one day. Now zoom out: three bridges connect Indian and global markets.
@@ -270,7 +270,7 @@ N079 · Domestically, bank treasuries hold debt and equity across H-T-M, A-F-S, 
 N080 · Recognised stock exchanges provide active-market price discovery, liquidity, and mandatory fifteen-minute reporting for over-the-counter corporate bond trades.
 > 1 N: "Exchanges: price discovery · liquidity · 15-min OTC bond reporting" [F31]
 
-N081 · Pause check. One: which F-P-I debt route has zero ceiling on specified G-secs?
+N081 · Foreign money, tested. One: which F-P-I debt route has zero ceiling on specified G-secs?
 > 1 C: Q1 "Zero-ceiling FPI route?" · H: 3 s
 
 N082 · Fully Accessible Route, F-A-R. Two: does overseas borrowing for export credit count inside the Tier One ceiling?
@@ -279,12 +279,12 @@ N082 · Fully Accessible Route, F-A-R. Two: does overseas borrowing for export c
 N083 · No. Export-credit borrowings sit outside that ceiling.
 > 1 N: "Q2: Outside ceiling ✓" [F27]
 
-N084 · Remember one thing: F-A-R has no cap, corporate bonds use the Single Access Route, and A-D-R holders bear rupee risk.
+N084 · The routes in a line: F-A-R has no cap, corporate bonds use the Single Access Route, and A-D-R holders bear rupee risk.
 > 1 S: chapter 3 summary bar locks
 
 ## Chapter 4 · Benchmarks
 
-N085 · Chapter four: benchmarks. Recall from chapter three: which route do F-P-Is now use for corporate bonds?
+N085 · Last, the benchmarks. Which route do F-P-Is now use for corporate bonds?
 > 1 S: chapter title "4 · Benchmarks" · 2 C: recall "FPI route for corporate bonds?" · H: 3 s
 
 N086 · The Single Access Route. Now, older textbooks still mention LIBOR as if banks price loans off it today.
@@ -323,7 +323,7 @@ N095 · Last myth check: some say MIBOR is usable only by interbank participants
 N096 · False. Under RBI's 2025 Rupee Interest Rate Derivatives Directions, mutual funds, N-B-F-Cs, insurers, corporates, and non-residents use MIBOR-O-I-S.
 > 1 N: "FALSE: non-banks use MIBOR-OIS ✓" [F38]
 
-N097 · Pause check. One: which U-S dollar benchmark replaced LIBOR, and is it secured or unsecured?
+N097 · Benchmarks, tested. One: which U-S dollar benchmark replaced LIBOR, and is it secured or unsecured?
 > 1 C: Q1 "USD ARR + secured/unsecured?" · H: 3 s
 
 N098 · S-O-F-R, secured by Treasury repo. Two: which secured rupee benchmark did F-B-I-L launch in July 2025?
@@ -332,7 +332,7 @@ N098 · S-O-F-R, secured by Treasury repo. Two: which secured rupee benchmark di
 N099 · S-O-R-R, the Secured Overnight Rupee Rate.
 > 1 N: "Q2: SORR ✓" [F37]
 
-N100 · Remember one thing: LIBOR and MIFOR are gone; S-O-F-R leads dollars, Modified MIFOR leads dollar-rupee swaps, and F-B-I-L runs six significant benchmarks plus S-O-R-R.
+N100 · Where benchmarks stand: LIBOR and MIFOR are gone; S-O-F-R leads dollars, Modified MIFOR leads dollar-rupee swaps, and F-B-I-L runs six significant benchmarks plus S-O-R-R.
 > 1 S: chapter 4 summary bar locks
 
 N101 · Final mixed check. One: S-D-F rate when policy repo is six percent?

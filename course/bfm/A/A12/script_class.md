@@ -31,6 +31,7 @@
 - **Cue sheet**: S scene · N note · G glow · M map · C card · B board mark · H hold. Picture: A11b's money lane under the
   export road (green band "post-shipment"), A01's bank counter beside it (green side "bank buys", red side "bank
   sells"), and a calendar strip with three pins: discount, due date, crystallisation.
+* Sameness pass (2026-12-07, owner: "sameness is the main problem"): 21 template lines reworded in this lesson's own words (lesson_spec "Natural, not a template"); no fact, number or line id changed.
 
 ---
 
@@ -54,7 +55,7 @@ N005 · Our Tiruppur exporter ships a second lot to Hamburg. Her bill: a hundred
 N006 · Her bank discounts it on the first of March. On the due date, Hamburg doesn't pay.
 > 1 S: calendar strip; pin "1 Mar 2027"; a later pin "due date" with a red "?"
 
-N007 · What does the bank do? Some of you say, it simply waits. Others, it makes her owe the money in rupees.
+N007 · What does the bank do? Just wait? Or make her owe the money in rupees?
 > 1 S: two buttons "bank waits" · "bank makes her owe it in rupees" · H: 3 s
 
 N008 · Keep your answer. We settle it in chapter three, with the rule and the numbers.
@@ -62,13 +63,13 @@ N008 · Keep your answer. We settle it in chapter three, with the rule and the n
 
 ## Chapter 1 · Discounting the bill
 
-N009 · Chapter one. Banks use three words here. A sight bill is purchased. A usance bill is discounted. A bill under an L-C is negotiated.
+N009 · Banks use three words here. A sight bill is purchased. A usance bill is discounted. A bill under an L-C is negotiated.
 > 1 S: chapter title "1 · Discounting the bill" · 2 C: card "sight → purchased · usance → discounted · under LC → negotiated" [F1]
 
 N010 · All three are the same idea. The bank pays her now, and collects from Hamburg later.
 > 1 S: the counter; rupees go to her now; an arrow to Hamburg marked "later"
 
-N010a · Many of you think the bank has now bought the risk too. It hasn't. If Hamburg doesn't pay, she owes the bank those dollars.
+N010a · Has the bank bought the risk too? No. If Hamburg doesn't pay, she owes the bank those dollars.
 > 1 C: card "purchase / discount = an advance to her · Hamburg doesn't pay → she owes the bank the dollars" [F9]
 
 N011 · Her bill is payable after sight. Which word fits?
@@ -101,18 +102,18 @@ N017 · Eighty-five lakh eighty thousand rupees. Hold on to that number. It's wh
 N017a · On bills not under an L-C, many banks also hold back a margin. That's bank practice; the case will say. Here, none.
 > 1 C: card "margin on bills not under LC: bank practice, stated in the case · commission / charges: the bank's own schedule, added only if the case gives them · here: none" [Leads, F23]
 
-N018 · Pause check for chapter one. One. A bill under an L-C: purchased, discounted, or negotiated?
+N018 · The three words, tested. One. A bill under an L-C: purchased, discounted, or negotiated?
 > 1 S: card "under LC?" · H: 3 s
 
-N019 · Negotiated. Two, the twist. She had booked a forward at eighty-six rupees, illustrative. Which rate now?
+N019 · Negotiated. Two, she hedged. She had booked a forward at eighty-six rupees, illustrative. Which rate now?
 > 1 N: "negotiated ✓" · H: 3 s
 
-N019a · Eighty-six, the contracted rate. [seriously] If you remember one thing from chapter one: bank receives dollars, bill buying rate, unless there's a forward.
+N019a · Eighty-six, the contracted rate. So: bank receives dollars, bill buying rate, unless there's a forward.
 > 1 N: "contracted rate ✓" · 2 S: the counter; chapter-one parts dim to grey
 
 ## Chapter 2 · Interest up front
 
-N020 · Chapter two. First, from chapter one. Which rate for discounting, if there's no forward?
+N020 · Now the discount sum. Which rate for discounting, if there's no forward?
 > 1 S: chapter title "2 · Interest up front" · H: 3 s
 
 N021 · Bill buying. Now, the bank pays today but gets the dollars later. So it charges interest, and it takes it up front.
@@ -157,18 +158,18 @@ N029 · What if Hamburg pays early? The bank refunds interest for the days it di
 N030 · Ten days early here: seventeen thousand one hundred sixty rupees back.
 > 1 C: card "early payment → refund interest for unexpired days · ± notional swap cost (the cost of shifting the bank's own dollar deal earlier, as for early delivery, A06)" [F8] · 2 N: "8580000 × 7.3 % × 10 ÷ 365 = 17160" [numericals early]
 
-N031 · Pause check for chapter two. One. Interest on a discounted bill is taken when?
+N031 · Check the interest logic. One. Interest on a discounted bill is taken when?
 > 1 S: card "interest: when?" · H: 3 s
 
-N031a · Up front. Two, the twist. A bill payable ninety days from shipment. Do we add the transit period?
+N031a · Up front. Two, a fixed-date bill. Payable ninety days from shipment. Do we add the transit period?
 > 1 N: "up front ✓" · H: 3 s
 
-N032 · No. Its due date is fixed. [seriously] If you remember one thing from chapter two: after sight, add the transit period; a fixed date, don't.
+N032 · No. Its due date is fixed. After sight, add the transit period; a fixed date, don't.
 > 1 N: "no: fixed due date ✓" · 2 S: the calendar strip; chapter-two parts dim to grey
 
 ## Chapter 3 · Unpaid: crystallisation
 
-N033 · Chapter three. First, from chapter two. Her bill's notional due date was how many days after discounting?
+N033 · Then Hamburg goes silent. Her bill's notional due date was how many days after discounting?
 > 1 S: chapter title "3 · Unpaid: crystallisation" · H: 3 s
 
 N034 · Eighty-five. From the first of March, that's the twenty-fifth of May. Hamburg doesn't pay. From that day, the bill is overdue.
@@ -198,7 +199,7 @@ N039 · Her bank's policy: thirty days after the due date. Twenty-fifth of May p
 N040 · The twenty-fourth of June. Now the big question. Which rate? Think about the counter.
 > 1 S: pin "Thu 24 Jun 2027 · crystallise" [numericals Q3] · 2 S: the counter, both sides lit · H: 3 s
 
-N041 · Many of you say bill buying again. No. The dollars never came, and she owes them. So the bank sells her the dollars.
+N041 · Bill buying again? No. The dollars never came, and she owes them. So the bank sells her the dollars.
 > 1 B: arrow OUT, red side "bank sells" · 2 C: trap card "bill buying again ✗ · bill selling ✗ · TT selling ✓" [F10, F15]
 
 N042 · The T-T selling rate on that day. Here, eighty-six rupees forty paise, illustrative. Her rupee debt?
@@ -246,18 +247,18 @@ N052 · One more case: the bill comes back dishonoured before crystallisation. T
 N052a · And her export entry in E-D-P-M-S stays open till Hamburg pays. Paying the bank isn't the same as the export being paid for.
 > 1 N: "EDF / EDPMS stays open till realised" [F17]
 
-N053 · Pause check for chapter three. One. Crystallisation uses which rate?
+N053 · Unpaid bills, tested. One. Crystallisation uses which rate?
 > 1 S: card "crystallisation rate?" · H: 3 s
 
-N053a · T-T selling. Two, the twist. After crystallisation, the dollars arrive. Which rate?
+N053a · T-T selling. Two, the money turns up late. After crystallisation, the dollars arrive. Which rate?
 > 1 N: "TT selling ✓" · H: 3 s
 
-N053b · T-T buying. [seriously] If you remember one thing from chapter three: unpaid, the bank sells; money in, the bank buys.
+N053b · T-T buying. It flows with the money: unpaid, the bank sells; money in, the bank buys.
 > 1 N: "TT buying ✓" · 2 S: the counter; chapter-three parts dim to grey
 
 ## Chapter 4 · The packing-credit statements
 
-N054 · Chapter four. First, from chapter three. Who decides the crystallisation day today?
+N054 · Now the exam case, start to finish. Who decides the crystallisation day today?
 > 1 S: chapter title "4 · The packing-credit statements" · H: 3 s
 
 N055 · The bank's own policy. Now the second case the exam likes: five statements on packing credit. True or false? Say it before I do.
@@ -281,13 +282,13 @@ N060 · False. Only exporters with a good track record, or E-O-U and S-E-Z units
 N061 · False, and it's a sharp one. R-B-I says need-based. The lower of the two is bank practice, and how exam sums are set.
 > 1 N: "5 false: RBI = need-based; 'lower of FOB and cost' = bank practice [A11b F24]"
 
-N063 · Pause check for chapter four. One. The outer limit for packing credit, in days?
+N063 · Two from across the module. One. The outer limit for packing credit, in days?
 > 1 S: card "PC outer limit?" · H: 3 s
 
-N063a · Three sixty. Two, the twist. A P-C-F-C where export never happens: which rate settles it?
+N063a · Three sixty. Two, the dollar loan that never shipped. A P-C-F-C where export never happens: which rate settles it?
 > 1 N: "360 ✓" · H: 3 s
 
-N064 · T-T selling, as she must buy dollars. [seriously] If you remember one thing from chapter four: read every word of a statement.
+N064 · T-T selling, as she must buy dollars. And in case questions, read every word of a statement.
 > 1 N: "TT selling ✓ [A11b F22]" · 2 S: chapter-four parts dim to grey
 
 ## Close
@@ -301,7 +302,7 @@ N066 · T-T selling: it's the bank's selling side. Two. A sight bill's interest:
 N067 · The normal transit period, twenty-five days. Three. Why crystallise at all?
 > 1 N: "NTP 25 days ✓" · H: 6 s
 
-N068 · To move the exchange risk from the bank to the exporter. Now the map, from memory. First node: discounting.
+N068 · To move the exchange risk from the bank to the exporter. Now trace her bill on the map yourself. First node: discounting.
 > 1 N: "moves exchange risk to the exporter ✓" · 2 M: branch "Exporters: finance", new nodes "discounting · interest up front · overdue · crystallisation · after crystallisation" empty (amber) · H: 4 s
 
 N069 · Usance bill discounted, at bill buying or the forward rate. Second node: interest up front.
@@ -325,5 +326,5 @@ N074 · Homework. Change the T-T selling rate to eighty-seven, and work out her 
 N075 · Next class, we cross the counter. An importer's bill arrives, and the bank must pay out dollars. Which rate will it use?
 > 1 S: the counter turns; the red side lights; card face down "A13"
 
-N076 · [warmly] That's the full case, start to finish. Breathe out, and I'll see you in the next class.
+N076 · [warmly] That's the full case, start to finish. Breathe out; you've just done the hardest sum in exports.
 > 1 S: the money lane settles; lights dim

@@ -280,8 +280,9 @@ first. Longer lessons are fine (owner). Its 30-item reviewer checklist is part o
   slot ("Pause check for chapter two", "One thing to remember from chapter one", "Many of you think", "see you in the
   next class"). Depth follows confusion: one line for what officers already know, spoon-feed what confuses them.
   `python3 tools/voice/sameness.py --lesson <id>` must list no template phrase for a new or revised script.
-  **Next: the sameness pass over every locked A and C script (C06 done as the pilot, c3.1), then their voice pages;
-  do not voice A or C before its pass.**
+  `python3 tools/voice/template_lines.py <script_class.md>` must list nothing. **Sameness pass done for all 41 locked A
+  and C scripts (2026-12-07; transition lines only, no fact, number or id changed); voice pages rebuilt, lint 0, combined
+  artifact re-published.** Do the same pass on every B and D script before it locks.
 
 ## How a lesson video is built (the r4 method, PLAYBOOK §5e)
 ElevenLabs take per part (owner generates from the voice page, drops `part_N.mp3` in Drive `BFM/<video>/voice/`) →

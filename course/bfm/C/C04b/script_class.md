@@ -13,6 +13,7 @@
 * Not in this video: CRR, SLR, NDTL, the 90 % daily CRR floor (last class); SWIFT message formats, CHIPS, CHAPS, Nostro/Vostro (earlier in Module A); bond pricing and yield (next class).
 * Length (c3): 103 lines, 1,897 spoken words ÷ 140 wpm = 13.6 min + 89 s holds ≈ 15.0 min; 0 lines > 25 words.
 * Cue sheet: S scene · N note · G glow · B board mark (circle/box/underline/strike) · M map node · C card · H hold.
+* Sameness pass (2026-12-07, owner: "sameness is the main problem"): 16 template lines reworded in this lesson's own words (lesson_spec "Natural, not a template"); no fact, number or line id changed.
 
 ---
 
@@ -21,7 +22,7 @@
 N001 · [warmly] Hello, everyone. Settle in with your notebook; tonight we trace the pipes that carry India's money and bonds.
 > 0 C: rule-version card "PSS Act 2007 · PRB w.e.f. 9 May 2025 · RTGS/NEFT FAQs Oct–Nov 2026 · NDS-OM MD 2025 (27 Apr 2026) · as at 31 Dec 2026" · 1 S: notebook page; title "Payment and Settlement Systems"
 
-N002 · Notifications on silent, and keep your basic calculator nearby. First, last class's homework.
+N002 · First, last class's homework.
 > 1 S: calculator icon in corner · 2 S: recall card "Homework: NDTL ₹50,000 cr → CRR? 90% floor? SLR?"
 
 N003 · On fifty thousand crore of N-D-T-L: what is the C-R-R, the ninety per cent daily floor, and the S-L-R?
@@ -45,12 +46,12 @@ N007 · Last class I left you a question. At four fifty-five, South Bank's deale
 N008 · Two questions hit her desk at once. Which pipe settles her bond trade, and on which day does the money move?
 > 1 S: two pipes appear: one wide pipe, one pipe with batches · 2 C: card "Which pipe? Which day?"
 
-N009 · Some of you think R-T-G-S handles everything large. Others think C-C-I-L settles the trade on a net basis.
+N009 · Does R-T-G-S handle everything large? Does C-C-I-L settle the trade on a net basis? Officers split on both.
 > 1 S: two buttons "RTGS direct" · "CCIL net settlement" · H: 3 s · then 1 N: "Goal: pick the right payment, network, market pipe, and regulator"
 
 ## Chapter 1 · RTGS and NEFT: two pipes for rupees
 
-N011 · Chapter one: R-T-G-S and N-E-F-T. Both are Centralised Payment Systems owned and operated directly by the Reserve Bank of India.
+N011 · R-T-G-S and N-E-F-T first. Both are Centralised Payment Systems owned and operated directly by the Reserve Bank of India.
 > 1 S: chapter title "1 · RTGS and NEFT" · 2 S: RBI building feeding two pipes: "RTGS" (top) and "NEFT" (bottom) [F1, F9]
 
 N012 · Start with R-T-G-S, Real Time Gross Settlement. It settles fund transfers continuously, one by one, without any netting.
@@ -65,7 +66,7 @@ N014 · Remember the limits. R-T-G-S carries a minimum of two lakh rupees, and n
 N015 · It began on twenty-six March two thousand four, and runs twenty-four by seven since fourteen December two thousand twenty.
 > 1 C: card "RTGS live: 26 Mar 2004 (4 banks) · customer transfers 29 Apr 2004 · IIBF book: 'fully activated Oct 2004' · 24x7: 14 Dec 2020 · ISO 20022" [F3, F35]
 
-N016 · Now look at N-E-F-T, National Electronic Funds Transfer. Many of you think N-E-F-T settles each transfer individually.
+N016 · Now look at N-E-F-T, National Electronic Funds Transfer. Does it settle each transfer individually? Most officers guess yes.
 > 1 S: lower pipe "NEFT" glows · 2 C: trap card "'NEFT settles individually' ✗" [F9]
 
 N017 · It does not. N-E-F-T uses Deferred Net Settlement, grouping transfers into forty-eight half-hourly batches every single day.
@@ -116,13 +117,13 @@ N031 · Your turn on the calculator: multiply fifty lakh by eight per cent, time
 N032 · Two thousand one hundred ninety-one rupees and seventy-eight paise. Watch the trap: Bank Rate plus three is for C-R-R shortfall, not R-T-G-S.
 > 1 N: "₹2,191.78 ✓" · 2 C: trap card "RTGS delay = Repo + 2% ✓ · Bank Rate + 3% = CRR penalty ✗" [F6]
 
-N033 · Pause check for chapter one. Question one: a customer wants to send one lakh fifty thousand rupees. R-T-G-S or N-E-F-T?
+N033 · The two pipes, tested. Question one: a customer wants to send one lakh fifty thousand rupees. R-T-G-S or N-E-F-T?
 > 1 S: pause card "Ch 1 Check · Q1: ₹1,50,000 — RTGS or NEFT?" · H: 3 s
 
 N034 · N-E-F-T, because R-T-G-S starts at two lakh rupees. Question two: how many batches does N-E-F-T run daily?
 > 1 N: "Q1: NEFT (below ₹2 lakh) ✓" · H: 3 s
 
-N035 · Forty-eight half-hourly batches. Question three, the twist: a company sends sixty crore by N-E-F-T. Is an L-E-I needed?
+N035 · Forty-eight half-hourly batches. Question three, a large one: a company sends sixty crore by N-E-F-T. Is an L-E-I needed?
 > 1 N: "Q2: 48 batches ✓" · H: 3 s
 
 N036 · Yes, L-E-I applies to both pipes from fifty crore upward. Remember: R-T-G-S is gross and instant; N-E-F-T is batched and net.
@@ -130,7 +131,7 @@ N036 · Yes, L-E-I applies to both pipes from fifty crore upward. Remember: R-T-
 
 ## Chapter 2 · The bank network: INFINET, SFMS, and SWIFT
 
-N037 · Chapter two: the wires underneath those pipes. Recall chapter one: why is an R-T-G-S payment final and irrevocable?
+N037 · Now the wires underneath those pipes. But first: why is an R-T-G-S payment final and irrevocable?
 > 1 S: chapter title "2 · INFINET, SFMS, and SWIFT" · 2 S: recall box "Why is RTGS final?" · H: 3 s
 
 N038 · Because settlement occurs directly in R-B-I's books. Good. Now, how do payment messages safely reach R-B-I from your branch?
@@ -155,18 +156,18 @@ N045 · Here is the clean contrast with SWIFT: S-F-M-S is India's domestic messa
 N046 · Watch the limit of this analogy: neither S-F-M-S nor SWIFT settles money. They carry authenticated instructions; bank accounts settle later.
 > 1 N: "Limit: messaging ≠ settlement (funds settle in RBI / Nostro books)" [F17]
 
-N047 · Pause check for chapter two. Question one: which organisation operates INFINET and S-F-M-S twenty-four by seven today?
+N047 · The wires, tested. Question one: which organisation operates INFINET and S-F-M-S twenty-four by seven today?
 > 1 S: pause card "Ch 2 Check · Q1: Who operates INFINET & SFMS today?" · H: 3 s
 
 N048 · I-F-T-A-S, the wholly owned R-B-I subsidiary; I-D-R-B-T built them earlier. Question two: does S-F-M-S settle funds between banks?
 > 1 N: "Q1: IFTAS ✓" · H: 3 s
 
-N049 · No, messaging only; settlement happens in R-B-I's books. One thing to remember: INFINET is the road, S-F-M-S is the envelope.
+N049 · No, messaging only; settlement happens in R-B-I's books. INFINET is the road, S-F-M-S is the envelope.
 > 1 N: "Q2: No — messaging only ✓" · 2 S: Ch 2 dims to corner card [F15, F16, F17]
 
 ## Chapter 3 · Market plumbing: NDS-OM, CCIL, DvP, STP, and depositories
 
-N050 · Chapter three: answering Meera's bond question. First, recall chapter two: what is the domestic Indian twin of SWIFT?
+N050 · Now, Meera's bond question. Before we answer it: what is the domestic Indian twin of SWIFT?
 > 1 S: chapter title "3 · NDS-OM, CCIL, DvP, STP &amp; Depositories" · 2 S: recall box "Domestic twin of SWIFT?" · H: 3 s
 
 N051 · S-F-M-S. Now follow Meera's three hundred crore G-sec trade from screen to settlement. First, where did she buy the bond?
@@ -196,7 +197,7 @@ N058 · Indirect Access goes through a direct member, while Stock Broker Connect
 N059 · The moment Meera's order matches, Straight Through Processing, or S-T-P, sends her trade straight to C-C-I-L with zero manual re-keying.
 > 1 S: glowing arrow "STP (zero manual re-keying)" from NDS-OM to CCIL [F19, F25] · 2 M: map node "NDS-OM"
 
-N060 · Stop and break a classic misconception. Many of you think C-C-I-L is a market regulator like R-B-I or S-E-B-I.
+N060 · Is C-C-I-L a market regulator like R-B-I or S-E-B-I? Plenty of officers assume so. It is not.
 > 1 C: trap card "'CCIL is a regulator' ✗" [F21]
 
 N061 · It is not. C-C-I-L is an authorised payment system and Central Counterparty, regulated by R-B-I under the P-S-S Act.
@@ -244,7 +245,7 @@ N073 · Finally, where are securities actually stored electronically?
 N074 · Banks hold G-secs in R-B-I's S-G-L. Equities, corporate bonds, C-Ps, and C-Ds sit in N-S-D-L or C-D-S-L under S-E-B-I.
 > 1 N: "NSDL (1996) &amp; CDSL (1999): SEBI-regulated under Depositories Act 1996 · access via DPs" [F26]
 
-N075 · Pause check for chapter three. Question one: on N-D-S-O-M, how are competing orders matched?
+N075 · C-C-I-L, tested. Question one: on N-D-S-O-M, how are competing orders matched?
 > 1 S: pause card "Ch 3 Check · Q1: NDS-OM order matching rule?" · H: 3 s
 
 N076 · Strict price-time priority. Question two: under D-v-P Three, are securities settled gross or net?
@@ -258,7 +259,7 @@ N078 · F-X-CLEAR. Remember: N-D-S-O-M matches anonymously, S-T-P sends it strai
 
 ## Chapter 4 · The law and the new overseer: PSS Act and PRB
 
-N079 · Chapter four: the law behind every pipe. Recall chapter three: is C-C-I-L a regulator or a regulated entity?
+N079 · Last, the law behind every pipe. Is C-C-I-L a regulator or a regulated entity?
 > 1 S: chapter title "4 · PSS Act 2007 and Payments Regulatory Board" · 2 S: recall box "CCIL: regulator or regulated?" · H: 3 s
 
 N080 · Regulated, as an authorised payment system. The governing law is the Payment and Settlement Systems Act, two thousand seven.
@@ -297,13 +298,13 @@ N091 · The Government nominates three: the Financial Services Secretary, the El
 N091a · R-B-I's Principal Legal Adviser attends as a permanent invitee.
 > 1 N: "Permanent invitee: RBI Principal Legal Adviser" [F33]
 
-N092 · Pause check for chapter four. Question one: which board oversees India's payment systems today, and since what date?
+N092 · The law, tested. Question one: which board oversees India's payment systems today, and since what date?
 > 1 S: pause card "Ch 4 Check · Q1: Current oversight board &amp; effective date?" · H: 3 s
 
 N093 · The Payments Regulatory Board, from nine May two thousand twenty-five. Question two: how many days to appeal a refusal?
 > 1 N: "Q1: PRB, w.e.f. 9 May 2025 ✓" · H: 3 s
 
-N094 · Thirty days, under section nine. One thing to remember: P-S-S Act protects net finality, and the six-member P-R-B leads oversight.
+N094 · Thirty days, under section nine. So the P-S-S Act protects net finality, and the six-member P-R-B leads oversight.
 > 1 N: "Q2: 30 days (s. 9) ✓" · 2 S: Ch 4 dims [F29, F30, F32, F33]
 
 ## Close
@@ -329,7 +330,7 @@ N099 · Say all four nodes aloud before I reveal them: the rupee pipes, the G-se
 N100 · R-T-G-S and N-E-F-T, N-D-S-O-M, C-C-I-L, and the P-S-S Act with P-R-B. You can now put every payment and bond trade on its right pipe.
 > 1 M: full branch revealed "RTGS/NEFT · NDS-OM · CCIL · PSS Act (PRB)" · 2 C: card "You can now: compare RTGS/NEFT, explain INFINET/SFMS, trace NDS-OM→CCIL DvP-III, apply PSS Act &amp; PRB (C4.3)"
 
-N101 · Tonight's homework: draw that four-node map from memory, and write the launch years of N-D-S, R-T-G-S, N-D-S-O-M, and N-E-F-T.
+N101 · Homework: sketch that four-node map without looking, and write the launch years of N-D-S, R-T-G-S, N-D-S-O-M, and N-E-F-T.
 > 1 C: homework card "Draw 4-node map + years: NDS (2002), RTGS (2004), NDS-OM (Aug 2005), NEFT (Nov 2005)"
 
 N102 · Next class, we stay on Meera's bond desk and ask: when R-B-I raises rates, why do bond prices drop immediately?

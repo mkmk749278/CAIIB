@@ -18,6 +18,7 @@
 - **Length target**: about 13 minutes (case band 10–14). Chapters: 1 read the case (~3.5 min) · 2 five questions
   (~4.5 min) · 3 two variants (~3 min) · close (~1.5 min).
 - **Cue sheet**: S scene · N note · G glow · M map · C card · B board mark · H hold.
+* Sameness pass (2026-12-07, owner: "sameness is the main problem"): 15 template lines reworded in this lesson's own words (lesson_spec "Natural, not a template"); no fact, number or line id changed.
 
 ---
 
@@ -37,7 +38,7 @@ N004 · L-C questions came in six of the seven exam cycles we studied, often as 
 
 ## Chapter 1 · Read the case
 
-N005 · Chapter one. Here's the case. Read along with me.
+N005 · Here's the case. Read along with me.
 > 1 S: chapter title "1 · Read the case" · 2 S: case card slides in, left third (illustrative)
 
 N006 · Anand, an importer in Chennai, buys a C-N-C lathe, a computer-run machine tool, from Mei, a seller in Singapore. Eighty thousand dollars, C-I-F Chennai.
@@ -82,10 +83,10 @@ N013d · And Anand phones his bank. He's heard the lathe is a cheaper model than
 N014 · Box four: the three dates. Latest shipment, fourteenth of May. Expiry, fifteenth of June. And shipment plus twenty-one. Box five, what's asked: that's chapter two.
 > 1 B: box 4 "14 May · 15 Jun · 12 May + 21" · box 5 "→ ch2"
 
-N015 · Pause check for chapter one. One. Did she ship in time?
+N015 · First pass through the facts. One. Did she ship in time?
 > 1 S: card "shipped by 14 May?" · H: 3 s
 
-N016 · Yes, the twelfth is before the fourteenth. Two, the twist. Was her presentation on the thirty-first in time?
+N016 · Yes, the twelfth is before the fourteenth. Two, count carefully. Was her presentation on the thirty-first in time?
 > 1 N: "shipment ✓" · H: 8 s
 
 N017 · Twelve plus twenty-one is thirty-three. May has thirty-one days, so that's the second of June. Expiry is later, so the thirty-first is fine.
@@ -94,12 +95,12 @@ N017 · Twelve plus twenty-one is thirty-three. May has thirty-one days, so that
 N018 · And Chennai got them on the third, after the second. Stale? No. She presented in time to the nominated bank. That's what counts.
 > 1 N: "presented to the nominated bank 31 May ✓ · reached the issuing bank later: not stale" [F18, A09-F4]
 
-N019 · [seriously] If you remember one thing from chapter one: run the checklist before you read the options.
+N019 · [seriously] The method that wins case questions: run the checklist before you read the options.
 > 1 S: finished parts dim to grey
 
 ## Chapter 2 · Five questions
 
-N020 · Chapter two. First, from chapter one. What's the first box on the checklist?
+N020 · Now the buyer complains. What's the first box on the checklist?
 > 1 S: chapter title "2 · Five questions" · H: 3 s
 
 N021 · Is it subject to U-C-P six hundred. Now, the questions. Pause before each, and answer first.
@@ -111,7 +112,7 @@ N022 · Question one. Anand says the lathe is a cheaper model. Must the Chennai 
 N023 · No. Many of you would say yes; it's his money. But the L-C is separate from the sale, and banks deal in documents, not goods.
 > 1 C: card "Q1: no · Art. 4 credit ≠ contract · Art. 5 documents, not goods" [F3]
 
-N024 · Some of you are thinking: isn't a wrong machine fraud? His word isn't enough. For a goods complaint, only a court order stops payment, for established fraud.
+N024 · Isn't a wrong machine fraud? His word isn't enough. For a goods complaint, only a court order stops payment, for established fraud.
 > 1 N: "his word ✗ · court order, established fraud only" [F3, A08-F22]
 
 N024a · His real remedy is against Mei, under the sale contract.
@@ -174,18 +175,18 @@ N037a · And how does Chennai protect itself? A margin and a limit from Anand. A
 N037b · One more risk: local law. U-C-P is only part of the contract, so a court order or a sanction can still stop payment.
 > 1 N: "legal risk: local law and courts over UCP" [F15]
 
-N038 · Pause check for chapter two. One. Quality dispute: can the bank stop payment?
+N038 · Decide as the bank would. One. Quality dispute: can the bank stop payment?
 > 1 S: card "quality dispute → stop?" · H: 3 s
 
-N039 · No. Two, the twist. Who decides whether to accept a waiver: Anand, or his bank?
+N039 · No. Two, who holds the pen? Who decides whether to accept a waiver: Anand, or his bank?
 > 1 N: "no ✓" · H: 3 s
 
-N040 · His bank. [seriously] If you remember one thing from chapter two: the bank decides on paper, the buyer argues on goods.
+N040 · His bank. The split to keep: the bank decides on paper, the buyer argues on goods.
 > 1 N: "the issuing bank ✓" · 2 S: the case card; finished parts dim to grey
 
 ## Chapter 3 · Two variants
 
-N041 · Chapter three. First, from chapter two. Complying documents: must the issuing bank honour?
+N041 · Now we change the facts. Complying documents: must the issuing bank honour?
 > 1 S: chapter title "3 · Two variants" · H: 3 s
 
 N042 · Yes. Now, the exam often keeps the case and changes one thing. Two favourite changes.
@@ -227,13 +228,13 @@ N053 · Many mix this with U-C-P. U-C-P six hundred gives a hard five banking da
 N053a · One more I-S-P difference. If the bank is closed on the standby's last day, the supplier gets thirty calendar days after it reopens, unless the standby says otherwise.
 > 1 N: "ISP98 3.14: closed on last day → +30 calendar days after reopening · UCP: Art. 29 / 36" [F11]
 
-N054 · Pause check for chapter three. One. Transferable L-C: how many times?
+N054 · Changed facts, fresh answers. One. Transferable L-C: how many times?
 > 1 S: card "transferred how many times?" · H: 3 s
 
-N055 · Once. Two, the twist. Does a standby issuer investigate the default?
+N055 · Once. Two, a standby this time. Does its issuer investigate the default?
 > 1 N: "once ✓" · H: 3 s
 
-N056 · No; it checks the statement. [seriously] If you remember one thing from chapter three: change one fact, then rerun the checklist.
+N056 · No; it checks the statement. That's the drill for every variant: change one fact, then rerun the checklist.
 > 1 N: "no: documents only ✓" · 2 S: the variants; finished parts dim to grey
 
 ## Close
@@ -247,7 +248,7 @@ N058 · Quick mix. One. A confirming bank negotiated complying documents and pai
 N059 · No. Without recourse. Two. Refusal notice sent on day three. On day four, a second discrepancy turns up. Can it be added?
 > 1 N: "no ✓" · H: 8 s
 
-N060 · No. One notice, every discrepancy. Now the map, from memory. First node: the case checklist.
+N060 · No. One notice, every discrepancy. Now put the map together yourself. First node: the case checklist.
 > 1 N: "no ✓" · 2 M: branch "Trade documents", new nodes "case checklist · stop payment · waiver and loss · variants" empty · H: 4 s
 
 N061 · U-C-P, the banks, how paid, the dates, what's asked. Second node: stop payment.
@@ -268,5 +269,5 @@ N065 · Homework. Change one fact in Anand's case, and write the question an exa
 N066 · Next class: from the L-C to the exporter's whole journey. What must she do before she even ships?
 > 1 S: a ship at a quay; a checklist "before shipment?"
 
-N067 · [warmly] Well worked, everyone. Sleep on the case, and I'll see you next class.
+N067 · [warmly] Well worked, everyone. Sleep on the case; it'll look simpler tomorrow.
 > 1 S: the case card closes; lights dim

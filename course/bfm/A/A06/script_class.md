@@ -18,6 +18,7 @@
   extension and the 2026 rules (~3 min) · 4 when the customer does nothing (~1.5 min) · close (~1 min).
 - **Cue sheet**: S scene · N note · G glow · M map · C card · B board mark · H hold. Picture: the counter from A01,
   flipped to amber for cancelling (the opposite deal at today's rate for the same date); the calendar strip from A05.
+* Sameness pass (2026-12-07, owner: "sameness is the main problem"): 16 template lines reworded in this lesson's own words (lesson_spec "Natural, not a template"); no fact, number or line id changed.
 
 ---
 
@@ -46,7 +47,7 @@ N006 · Hold that. By the end, you'll work out what she actually gets.
 
 ## Chapter 1 · Cancellation: the opposite deal
 
-N007 · Chapter one. Start with the simplest change. The deal is off, and the customer cancels the contract.
+N007 · Start with the simplest change. The deal is off, and the customer cancels the contract.
 > 1 S: chapter title "1 · Cancellation" · 2 S: the counter from A01
 
 N008 · Here's the picture. Cancelling is doing the opposite deal, at today's rate for the same date. The counter flips.
@@ -97,18 +98,18 @@ N019 · And before maturity? The same opposite deal. Today's rate for the maturi
 N020 · A loss can be paid in one go, or in instalments at least once a quarter, until the original maturity.
 > 1 N: "loss: lump sum or quarterly instalments · not beyond maturity · Board policy" [F9]
 
-N021 · Pause check for chapter one. One. A purchase contract is cancelled at which rate?
+N021 · Test the mirror idea. One. A purchase contract is cancelled at which rate?
 > 1 S: card "purchase contract → ?" · H: 3 s
 
-N022 · T-T selling. Two, the twist. Cancelled a month before maturity. Spot rate, or forward?
+N022 · T-T selling. Two, here's where people slip. Cancelled a month before maturity. Spot rate, or forward?
 > 1 N: "TT selling ✓" · H: 3 s
 
-N023 · The forward T-T rate. [seriously] If you remember one thing from chapter one: cancelling is the opposite deal, at today's rate for the same date.
+N023 · The forward T-T rate. Think of it as a mirror: cancelling is the opposite deal, at today's rate for the same date.
 > 1 N: "forward TT rate ✓" · 2 S: the amber counter; finished parts dim to grey
 
 ## Chapter 2 · Early delivery
 
-N024 · Chapter two. First, from chapter one. A sale contract is cancelled at which rate?
+N024 · Flip it round. A sale contract is cancelled at which rate?
 > 1 S: chapter title "2 · Early delivery" · H: 3 s
 
 N025 · T-T buying. Now our Ludhiana exporter. Her dollars came two months early. The bank doesn't have to accept early delivery. It's optional. But usually it does.
@@ -153,18 +154,18 @@ N036 · Eighty-five lakh, sixty-three thousand, four hundred sixteen rupees, six
 N036a · A cousin of early delivery: an export bill paid early. The bank refunds interest for the days left, and settles a notional swap, just like this.
 > 1 C: card "early realisation of a bill: refund interest for unexpired days + notional swap cost or gain" [F13]
 
-N037 · Pause check for chapter two. One. Early delivery: must the bank accept it?
+N037 · Early delivery, tested. One. Must the bank accept it?
 > 1 S: card "early delivery: must accept?" · H: 3 s
 
-N038 · No, it's optional. Two, the twist. The bank never actually did a swap. Does it still recover swap cost?
+N038 · No, it's optional. Two, a sneaky one. The bank never actually did a swap. Does it still recover swap cost?
 > 1 N: "optional ✓" · H: 3 s
 
-N039 · Yes. In all cases. [seriously] If you remember one thing from chapter two: early delivery means a swap. Swap cost or gain, plus interest on the outlay.
+N039 · Yes. In all cases. Remember it as a swap in disguise: swap cost or gain, plus interest on the outlay.
 > 1 N: "always ✓" [F3] · 2 S: finished parts dim to grey
 
 ## Chapter 3 · Extension and the 2026 rules
 
-N040 · Chapter three. First, from chapter two. Early delivery: what two costs?
+N040 · Before extensions, early delivery once more: what two costs?
 > 1 S: chapter title "3 · Extension" · H: 3 s
 
 N041 · Swap cost, and interest on the outlay. Now, the opposite problem. The buyer will pay late. The customer wants more time: a rollover, carrying the contract on to a later date.
@@ -209,18 +210,18 @@ N047a · And why book forwards at all? To cover transaction exposure: a known pa
 N048 · One line for later. For some contracts, the bank now keeps twenty percent of the rupee value in cash with R-B-I. We'll work that later, in the derivatives rulebook class.
 > 1 N: "FERR: 20% of notional, cash with RBI · users buying foreign currency to hedge current-account exposures: any size for contracts after 3 Dec 2026, MSEs exempt (A.P. (DIR) 30); above USD 2 m only for contracts 10 Oct – 3 Dec 2026 (C09b)" [F15]
 
-N049 · Pause check for chapter three. One. A rollover: old rate or current rate?
+N049 · Rollovers, tested. One. Old rate or current rate?
 > 1 S: card "rollover rate?" · H: 3 s
 
-N050 · Current. Two, the twist. A contract cancelled with Bank A. Can it be rebooked with Bank B?
+N050 · Current. Two, and the rule changed recently. A contract cancelled with Bank A. Can it be rebooked with Bank B?
 > 1 N: "current ✓" · H: 3 s
 
-N051 · No, with no bank. [seriously] If you remember one thing from chapter three: extend by rollover on maturity, at the current rate. A cancelled contract stays cancelled.
+N051 · No, with no bank. So extend by rollover on maturity, at the current rate. A cancelled contract stays cancelled.
 > 1 N: "no bank ✓" · 2 S: finished parts dim to grey
 
 ## Chapter 4 · When the customer does nothing
 
-N052 · Chapter four. First, from chapter three. Rollover is allowed on which date?
+N052 · Last case: the customer goes quiet. First, rollover is allowed on which date?
 > 1 S: chapter title "4 · When the customer does nothing" · H: 3 s
 
 N053 · On maturity. Now, a customer simply forgets. Maturity passes, no delivery, no instructions. What does the bank do?
@@ -238,10 +239,10 @@ N056 · No. He defaulted, so the gain stays with the bank. A loss, he must pay. 
 N057 · And if a government order makes the deal impossible? The contract still stands. The customer must ask to cancel it.
 > 1 N: "impossible ≠ void → customer applies to cancel" [F10]
 
-N057a · Pause check for chapter four. No instructions after maturity. Within how many days does the bank cancel?
+N057a · One question on silence. No instructions after maturity. Within how many days does the bank cancel?
 > 1 S: card "auto-cancel within ?" · H: 3 s
 
-N058 · Three working days. [seriously] If you remember one thing from chapter four: do nothing, and the bank cancels. You pay the loss, but don't get the gain.
+N058 · Three working days. The cost of silence: the bank cancels, you pay the loss, and you don't get the gain.
 > 1 N: "3 working days ✓" · 2 S: finished parts dim to grey
 
 ## Close
@@ -252,7 +253,7 @@ N059 · Back to Ludhiana. The contract rate, with no cost? No. She gets the cont
 N059a · And any market gain? Not here. Early delivery is priced by the swap. Eighty-five lakh, sixty-three thousand, four hundred sixteen rupees, sixty-seven paise.
 > 1 B: box "₹85,63,416.67"
 
-N060 · Now the map, from memory. Branch one. Cancelling a purchase contract?
+N060 · Rebuild the map, branch by branch. Cancelling a purchase contract?
 > 1 M: branch "Rates", nodes "cancellation · early delivery · extension · no instructions" empty (amber) · H: 5 s
 
 N061 · T-T selling: the opposite deal. Branch two. Early delivery?

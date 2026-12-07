@@ -11,6 +11,7 @@
 * Not in this video: full dealing room structure (C01b); VaR three methods and correlation sums (B09, B09b); bond duration derivations (C06); derivatives pricing (C08–C09b); full Basel III CRAR (B06–B07b). · trading book = HFT since 2024 (taught here as a trap, N072)
 * Length (c3): 98 spoken lines, 1,765 spoken words ÷ 140 wpm + 111 s holds ≈ 14.46 min (≈ 15.1 with letter strings spelled out); 0 lines > 25 words read aloud.
 * Cue sheet: S scene · N note · G glow · M map · C card · B board mark · H hold. Pictures: trading desk with limit fence (ch 1); two clocks — Frankfurt 15:30 and New York morning — plus bell curve (ch 2); three-zone duration ladder (ch 3); three investment buckets (HTM, AFS, FVTPL with HFT drawer) (ch 4).
+* Sameness pass (2026-12-07, owner: "sameness is the main problem"): 19 template lines reworded in this lesson's own words (lesson_spec "Natural, not a template"); no fact, number or line id changed.
 
 ---
 
@@ -19,7 +20,7 @@
 N001 · [warmly] Right, everyone, let's begin. A bond book can lose money fast; today we meet the people and the numbers that stop it.
 > 0 C: rule-version card (as at 31 Dec 2026) · 1 S: notebook page; title "Treasury Risk Control"
 
-N002 · Notifications on silent, calculator ready. First, last class's homework: the ten-crore bond, M-D four point five, yields up ten basis points.
+N002 · First, last class's homework: the ten-crore bond, M-D four point five, yields up ten basis points.
 > 1 S: calculator icon · 2 C: card "₹10 crore bond · MD 4.5 · yield +10 bps → BPV? loss?" · H: 5 s
 
 N004 · B-P-V is one thousand per crore, times four point five, times ten crore: forty-five thousand rupees. Ten basis points: four lakh fifty thousand.
@@ -31,10 +32,10 @@ N005 · Now reach back to the risk module. A one-day Value at Risk at ninety-nin
 N006 · The loss we don't expect to cross on ninety-nine days out of a hundred, in normal markets. Not the worst possible loss.
 > 1 N: "1-day 99 % VaR = loss not exceeded on 99 days in 100 (normal markets) · 'worst possible loss' ✗" [F20]
 
-N007 · Remember last class's question? Back at South Bank, Chennai, Meera's G-sec book is two crore down by noon. All numbers illustrative.
+N007 · Last class ended on a question, and here it is in real life. Back at South Bank, Chennai, Meera's G-sec book is two crore down by noon. All numbers illustrative.
 > 1 S: trading desk; screen shows "Meera · MTM loss: ₹2.00 crore · 12:00 PM · illustrative"
 
-N008 · Who stops her, and at what number? Some of you think Meera decides. Others think Reserve Bank sets it.
+N008 · Who stops her, and at what number? Does Meera decide? Does the Reserve Bank set it?
 > 1 S: two buttons "Dealer decides" · "RBI sets it" · H: 3 s
 
 N009 · Stop-loss came up three times in December twenty twenty-five, one a case; Value at Risk in three of the last seven cycles.
@@ -42,7 +43,7 @@ N009 · Stop-loss came up three times in December twenty twenty-five, one a case
 
 ## Chapter 1 · Why treasury risk is special and how it is fenced
 
-N010 · Chapter one: why treasury risk worries management, and the fence around the desk.
+N010 · Why does treasury risk worry management, and what fence goes around the desk?
 > 1 S: chapter title "1 · Why treasury risk is special & the control fence" · 2 M: node "Risk control"
 
 N011 · Three reasons make treasury risk special: high leverage, huge deals by few dealers, and quick, irreversible losses.
@@ -96,21 +97,21 @@ N022 · Daylight. By day dealers watch and square; overnight, positions sit whil
 N027 · Exposure ceilings cover counterparties and brokers. Each broker gets at most five per cent of a year's brokered deals; Primary Dealers are exempt.
 > 1 C: card "Brokers: intermediaries only · brokerage passed by Back Office, never by dealers · ≤ 5 % of total brokered deals (buy + sell) per FY · PDs exempt · e.g. ₹4,000 cr brokered → ₹200 cr per broker (4000 × 5 % = 200) · breach → record reasons + inform Board" [F11]
 
-N031 · Pause check for chapter one. One: who approves stop-loss triggers and Aggregate Gap Limit?
+N031 · The fence, tested. One: who approves stop-loss triggers and Aggregate Gap Limit?
 > 1 S: pause card "1. Who approves stop-loss & AGL?" · H: 3 s
 
 N032 · The Board and Risk Management Committee—not dealers, and without prior Reserve Bank approval.
 > 1 N: "Board / RMC ✓" [F5, F6]
 
-N033 · Two, the twist: does the five per cent broker cap apply to Primary Dealers?
+N033 · Two, about brokers: does the five per cent broker cap apply to Primary Dealers?
 > 1 S: pause card "2. Does 5% broker cap apply to Primary Dealers?" · H: 3 s
 
-N034 · No, Primary Dealers are exempt. [seriously] One thing to remember: Board sets the fence, Mid-Office watches it.
+N034 · No, Primary Dealers are exempt. [seriously] The Board sets the fence; Mid-Office watches it.
 > 1 N: "No — Primary Dealers exempt ✓" [F11] · 2 S: ch 1 dims to corner card
 
 ## Chapter 2 · Market risk, credit risk, and VaR on the desk
 
-N035 · Chapter two: sorting desk risks. Recall from chapter one: Meera's B-P-V is five lakh. How far can yields rise before her stop-loss trips?
+N035 · Now sort the desk's risks. Start with Meera: her B-P-V is five lakh. How far can yields rise before her stop-loss trips?
 > 1 S: chapter title "2 · Market risk, credit risk, and VaR" · H: 3 s
 
 N036 · Forty basis points. Two crore over five lakh.
@@ -170,18 +171,18 @@ N052 · From the risk module: desks use ninety-five to ninety-nine per cent; Bas
 N055 · V-a-R assumes normal markets and misses extreme crashes. So banks validate it with back-testing and add stress testing.
 > 1 C: card "VaR limits: misses tail events → validate by Back-testing + supplement with Stress testing" [F21]
 
-N056 · Pause check for chapter two. One: in pre-settlement risk, is loss full principal or replacement cost?
+N056 · Desk risks, tested. One: in pre-settlement risk, is loss full principal or replacement cost?
 > 1 S: pause card "1. Pre-settlement risk loss = ?" · H: 3 s
 
-N057 · Replacement cost. Two, the twist: a rupee drop causes loss on an unhedged dollar payable. Which risk?
+N057 · Replacement cost. Two, an unhedged payable: a rupee drop causes loss on a dollar payable. Which risk?
 > 1 N: "Replacement cost ✓" [F16] · 2 S: pause card "2. Unhedged FX loss = ?" · H: 3 s
 
-N058 · Market risk. [seriously] One thing to remember: pre-settlement risks replacement cost, Herstatt risks full principal, and V-a-R needs stress tests.
+N058 · Market risk. [seriously] Pre-settlement risks replacement cost, Herstatt risks full principal, and V-a-R needs stress tests.
 > 1 N: "Market risk ✓" [F13] · 2 S: ch 2 dims to corner card
 
 ## Chapter 3 · Capital for market risk
 
-N059 · Chapter three: market-risk capital. Recall from chapter two: how do specific risk and general market risk differ?
+N059 · How much capital does market risk need? First: how do specific risk and general market risk differ?
 > 1 S: chapter title "3 · Capital for market risk" · H: 3 s
 
 N060 · Specific risk is issuer-specific; general market risk comes from broad market-wide rate or price moves.
@@ -223,18 +224,18 @@ N072 · Trap: since April twenty twenty-four, the trading book for capital is H-
 N073 · What the coming directions change: a simplified standardised method, forex risk on both books, and no credit for trading-to-banking risk transfers.
 > 1 N: "Coming 1 Apr 2027: Simplified Standardised Approach · FX risk (incl. gold / precious metals) on BOTH books · no trading→banking IRT credit (MR26 paras 11, 26(2), 64)" [F26]
 
-N074 · Pause check for chapter three. One: what risk does the five per cent vertical disallowance capture?
+N074 · Capital, tested. One: what risk does the five per cent vertical disallowance capture?
 > 1 S: pause card "1. Vertical disallowance (5%) captures ?" · H: 3 s
 
-N075 · Basis risk inside the same band. Two, the twist: horizontal disallowance between Zone One and Zone Three?
+N075 · Basis risk inside the same band. Two, across zones: horizontal disallowance between Zone One and Zone Three?
 > 1 N: "Basis risk ✓" [F24] · 2 S: pause card "2. Horizontal disallowance: Zone 1 vs Zone 3?" · H: 3 s
 
-N076 · One hundred per cent. [seriously] One thing to remember: vertical is five per cent inside a band, horizontal is across bands.
+N076 · One hundred per cent. [seriously] Vertical is five per cent inside a band; horizontal is across bands.
 > 1 N: "100% ✓" [F25] · 2 S: ch 3 dims to corner card
 
 ## Chapter 4 · Investment classification, valuation, and IFR
 
-N077 · Chapter four: investment classification, valuation, and I-F-R. Recall: when do the twenty-twenty-six Market Risk Directions take effect?
+N077 · Last, investment classification, valuation and I-F-R. When do the twenty-twenty-six Market Risk Directions take effect?
 > 1 S: chapter title "4 · Investment classification, valuation & IFR" · H: 3 s
 
 N078 · One April twenty-twenty-seven—so at thirty-one December twenty-twenty-six they are issued, coming.
@@ -285,13 +286,13 @@ N094 · Existing I-F-R balances move below the line to Statutory Reserve, Genera
 N095 · Small Finance, Payments, Co-operative, and Regional Rural Banks still keep I-F-R, tested on balance-sheet dates.
 > 1 N: "IFR kept by: SFBs, PBs, UCBs, RCBs, RRBs (balance-sheet dates)" [F34]
 
-N096 · Pause check for chapter four. One: where do quarterly valuation changes on A-F-S debt go?
+N096 · Classification, tested. One: where do quarterly valuation changes on A-F-S debt go?
 > 1 S: pause card "1. AFS quarterly MTM goes to ?" · H: 3 s
 
-N097 · Directly to A-F-S Reserve. Two, the twist: does a commercial bank create I-F-R on thirty-one December twenty-twenty-six?
+N097 · Directly to A-F-S Reserve. Two, a date question: does a commercial bank create I-F-R on thirty-one December twenty-twenty-six?
 > 1 N: "AFS-Reserve ✓" [F30] · 2 S: pause card "2. Commercial bank IFR on 31 Dec 2026?" · H: 3 s
 
-N098 · No—discontinued from eighteen May twenty-twenty-six. [seriously] One thing to remember: no twenty-five per cent H-T-M cap, and no commercial-bank I-F-R.
+N098 · No, discontinued from eighteen May twenty-twenty-six. [seriously] So: no twenty-five per cent H-T-M cap, and no commercial-bank I-F-R.
 > 1 N: "No — discontinued 18 May 2026 ✓" [F34] · 2 S: ch 4 dims to corner card
 
 ## Close
