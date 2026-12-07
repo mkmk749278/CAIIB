@@ -1,4 +1,4 @@
-# D01b · Mind Map Nodes (c1, 2026-11-24)
+# D01b · Mind Map Nodes (c3, 2026-12-07)
 Module D Mind Map: "Reading a bank's balance sheet" — Branch 12 o'clock (shared with D01: Components, Form A/B, P&L heads → D01b: ALM, ALCO, Treasury, Policies, FTP).
 
 

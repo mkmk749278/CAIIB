@@ -42,7 +42,7 @@ Our own questions, written strictly from D01b_fact_sheet ([F1]–[F39]) and D01b
 (b) The bucket has a negative gap of ₹80 crore, and the bank faces liquidity risk, embedded-option reinvestment risk, and interest-rate risk together
 (c) Perfect maturity matching would eliminate both earnings and economic value risk completely
 (d) Prepayment of fixed-rate loans is a credit default event, not an embedded option
-9. Under a bank's integrated risk management policy, which of these is NOT a policy within ALCO's purview?
+9. In the usual bank framework, which of these is NOT a policy within ALCO's purview?
 (a) Liquidity policy (b) Composite foreign exchange and treasury policy (c) Credit risk policy (d) Funds transfer pricing policy
 10. Which statement on funds transfer pricing is correct?
 (a) Only the Board may set daily transfer rates (b) ALCO decides the transfer pricing policy; Treasury runs it daily and sets the rates (c) Branch managers set their own transfer rates (d) RBI prescribes each bank's transfer rate
@@ -58,5 +58,5 @@ Answers (one-line reasons)
    6. (a) — Deposit unit: 7.60 − 6.80 = 0.80%; Lending unit: 10.10 − 8.20 = 1.90%; Treasury: 8.20 − 7.60 = 0.60%; sum = 3.30% = 10.10 − 6.80 [F37; numericals Q1].
    7. (b) — Economic Equity Ratio = Owners' Funds ÷ Total Assets = 1,800 ÷ 20,000 × 100 = 9.00% [F15; numericals P1].
    8. (b) — Gap = RSA − RSL = 420 − 500 = −₹80 crore (negative gap), and falling rates with loan prepayments and locked deposits combine liquidity, embedded-option (reinvestment), and interest-rate risks [F9, F10, F11, F14; numericals P2].
-   9. (c) — ALCO's set covers ALM, liquidity, investment, derivatives, FX and treasury, and transfer pricing; credit risk and operational risk policies sit outside ALCO (book Unit 25.7 as lead; RMIBD Part C for the FX policy) [F28, F32].
+   9. (c) — ALCO's set covers ALM, liquidity, investment, derivatives, FX and treasury, and transfer pricing; credit risk and operational risk policies sit outside ALCO: the credit risk policy is a separate Board policy (Credit Risk Management Directions 2025 para 5), watched by the Board's Risk Management Committee [F28a].
    10. (b) — RBI ALM Directions 2025 para 26(7): ALCO decides the transfer pricing policy; the daily running and rate-setting is Treasury's [F20, F35].

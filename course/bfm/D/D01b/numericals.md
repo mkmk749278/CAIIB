@@ -1,4 +1,4 @@
-# D01b · Numericals (c1, 2026-11-24)
+# D01b · Numericals (c3, 2026-12-07)
 All bank names, branch names, rates, and amounts are illustrative. Every calculation works on the IIBF basic 8-function calculator (+ − × ÷ % √, 12 digits, no scientific keys). Rates/percentages to 2–4 decimals as shown; rupees to 2 decimals. Every sum is solved two independent ways and verified by Python.
 
 
