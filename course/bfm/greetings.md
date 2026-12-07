@@ -78,7 +78,7 @@ order, so they stand; change A07's lines if it is ever re-voiced.
 | Video | Greeting (first words) | Goodbye (last words) |
 |---|---|---|
 | D01 | "Hello everyone, and welcome to Module D. The fresh module I promised is here, and we begin with a bank's own accounts." | "That is a bank's balance sheet and profit account, shelf by shelf. Keep your sketch close; Divya has a harder question waiting." |
-| D01b (draft) | "Welcome back to class, everyone. Last time we mapped the balance sheet shelves; today we see who steers them." | "That wraps up the ALM engine. Sketch the hub and three-way split once tonight, and I'll see you next class." |
+| D01b | "Two shelves stocked last class, and today we meet the people who steer them. Welcome, everyone." | "Now you know who steers the shelves and how the margin is shared. Draw the three slices once, and we meet again over loan accounts." |
 | D02 (draft) | "Hello everyone, welcome to the asset quality class. Keep a pen and a calendar in mind today." | "That's how banks draw the line between standard and bad loans. Rest well, and I'll see you in the next class." |
 | D03 (draft) | "Welcome back, everyone, and settle in. Keep your calculator handy; today we put a rupee price on credit risk." | "That is provisioning, from standard loans to PCR. Close your notes, take a breather, and we will work a full case next class." |
 | D04 (draft) | "Welcome back, everyone. Calculator beside you?" | "That wraps up bad loans, from first provision to final resolution. Close your notebook, rest well, and see you next class." |

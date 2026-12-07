@@ -1,4 +1,4 @@
-# D01b · Practice (c1, 2026-11-24)
+# D01b · Practice (c2, 2026-12-07)
 Our own questions, written strictly from D01b_fact_sheet ([F1]–[F39]) and D01b_numericals. All names, rates, and figures are illustrative. Answers with one-line reasons at the end.
 
 
@@ -37,11 +37,18 @@ Our own questions, written strictly from D01b_fact_sheet ([F1]–[F39]) and D01b
 (b) 9.00%
 (c) 11.11%
 (d) 18.00%
-8. Mini Case (Mixed risks & gap sign): Market interest rates fall by 100 bps. Borrowers prepay fixed-rate 5-year loans while depositors keep fixed-rate 3-year deposits locked in at older high rates. In the 15–30 days bucket, the bank's RSA is ₹420 crore and RSL is ₹500 crore. Which statement is correct?
+8. Mini Case (Mixed risks & gap sign): Market interest rates fall by 100 bps. Borrowers prepay fixed-rate 5-year loans while depositors keep fixed-rate 3-year deposits locked in at older high rates. In the 29 days to 3 months bucket, the bank's RSA is ₹420 crore and RSL is ₹500 crore. Which statement is correct?
 (a) The bucket has a positive gap of ₹80 crore and only credit risk is present
-(b) The bucket has a negative gap of ₹80 crore, and the bank faces liquidity/refinancing risk, embedded-option reinvestment risk, and interest-rate risk together
+(b) The bucket has a negative gap of ₹80 crore, and the bank faces liquidity risk, embedded-option reinvestment risk, and interest-rate risk together
 (c) Perfect maturity matching would eliminate both earnings and economic value risk completely
 (d) Prepayment of fixed-rate loans is a credit default event, not an embedded option
+9. Under a bank's integrated risk management policy, which of these is NOT a policy within ALCO's purview?
+(a) Liquidity policy (b) Composite foreign exchange and treasury policy (c) Credit risk policy (d) Funds transfer pricing policy
+10. Which statement on funds transfer pricing is correct?
+(a) Only the Board may set daily transfer rates (b) ALCO decides the transfer pricing policy; Treasury runs it daily and sets the rates (c) Branch managers set their own transfer rates (d) RBI prescribes each bank's transfer rate
+
+
+
 Answers (one-line reasons)
    1. (b) — The Board (or its delegated Board committee) approves the Liquidity Risk Management Policy and reviews it at least annually; ALCO implements it [F17, F21, F28].
    2. (c) — RBI ALM Directions 2025 para 25 mandates that ALCO be headed by the CEO/CMD or Executive Director [F19].
@@ -50,4 +57,6 @@ Answers (one-line reasons)
    5. (c) — Rate-sensitive items are slotted by residual maturity or next repricing date, whichever is earlier; a fixed-rate item sits in its residual maturity bucket (over 1 to 3 years) [F12, F13].
    6. (a) — Deposit unit: 7.60 − 6.80 = 0.80%; Lending unit: 10.10 − 8.20 = 1.90%; Treasury: 8.20 − 7.60 = 0.60%; sum = 3.30% = 10.10 − 6.80 [F37; numericals Q1].
    7. (b) — Economic Equity Ratio = Owners' Funds ÷ Total Assets = 1,800 ÷ 20,000 × 100 = 9.00% [F15; numericals P1].
-   8. (b) — Gap = RSA − RSL = 420 − 500 = −₹80 crore (negative gap), and falling rates with loan prepayments and locked deposits combine liquidity/refinancing, embedded-option, and interest-rate risks [F9, F10, F11, F14; numericals P2].
+   8. (b) — Gap = RSA − RSL = 420 − 500 = −₹80 crore (negative gap), and falling rates with loan prepayments and locked deposits combine liquidity, embedded-option (reinvestment), and interest-rate risks [F9, F10, F11, F14; numericals P2].
+   9. (c) — ALCO's set covers ALM, liquidity, investment, derivatives, FX and treasury, and transfer pricing; credit risk and operational risk policies sit outside ALCO (book Unit 25.7 as lead; RMIBD Part C for the FX policy) [F28, F32].
+   10. (b) — RBI ALM Directions 2025 para 26(7): ALCO decides the transfer pricing policy; the daily running and rate-setting is Treasury's [F20, F35].

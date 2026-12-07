@@ -12,6 +12,6 @@ Nodes added by D01b in exact order of appearance in D01b_script_class:
 3. Treasury — Introduced at N044 (Chapter 2)
    * Central pool of funds & HQLA; executes ALCO decisions; supplies market pricing inputs; hedges only residual risk (why not perfect matching); derivative shields in ALM (IRS for repricing gap, FRA/IRF for future gap, Currency Swap for FX mismatch).
 4. Policies — Introduced at N056 (Chapter 3)
-   * Five core policies (ALM, Liquidity, Investment, Derivatives, FTP); Board-approved and reviewed at least annually; backed by SRO codes (FIMMDA for debt/Rupee IRDs; FEDAI / FX Global Code 2024 for FX).
+   * Six policies under one integrated risk policy (ALM, Liquidity, Investment, Derivatives, FX & Treasury, FTP; credit and operational risk policies outside ALCO); Board-approved and reviewed at least annually; backed by SRO codes (FIMMDA for debt/Rupee IRDs; FEDAI / FX Global Code 2024 for FX).
 5. FTP — Introduced at N071 (Chapter 4)
    * Funds Transfer Pricing: transfer rate components (market rate + liquidity/hedging cost + CRR/SLR reserve cost); three-way margin split (Deposit unit + Lending unit + Treasury mismatch); risk split (branches keep credit risk, Treasury holds rate & liquidity risk centrally).
