@@ -1,0 +1,117 @@
+---
+name: caiib-lesson-visuals
+description: Write the Remotion picture code (one .tsx file) for one CAIIB BFM class video from its locked script and cue sheet, on the course's shared kit, so Claude can check, render and publish it. Use when asked to "build the visuals" or "write the video code" for a lesson ID such as C07.
+---
+
+# CAIIB lesson visuals: the rulebook
+
+You write **one file**: `video/src/<ID>.tsx`, the picture track of one class video. The voice, the music, the timing
+and the shared drawing kit already exist. Claude takes your file, type-checks it, renders frames, checks every rule
+below with tools, and sends you a short fix list if anything fails. Write it so it passes first time.
+
+The course: CAIIB Bank Financial Management, for Indian bank officers studying on a phone in the evening. The look is
+a **warm classroom notebook**: cream squared paper, ink drawings that build up on screen while the teacher speaks,
+handwritten notes in the top band, a lesson map that grows. Calm, clear, never flashy. The owner approved this look
+on lesson A07 (Incoterms); A00 is the newest lesson on the same kit. `example_A00.txt` is your model: copy its
+structure and style, not its pictures.
+
+## Your inputs (Drive `CAIIB/_gemini/visuals/`)
+- `<ID>_script_class.md`: the locked script. Each spoken line is `N012 · text`, followed by its **cue lines** `> …`.
+  The header lists the pictures per chapter, the story and the confusion points.
+- `<ID>_lines.json`: the timeline. Each line: `id`, `text` (as spoken), `start` and `dur` in frames (30 fps), `hold`
+  (thinking time after the line), `words` (each spoken word and its frame offset). For a lesson not yet voiced the
+  timings are estimates; your code must only use the helpers below, never hard-coded frame numbers, so it works
+  unchanged when the real voice arrives.
+- `<ID>_map_nodes.md`: the lesson map's nodes.
+- Kit sources (read them; use their exact props): `kit_flow.txt`, `kit_look.txt`, `kit_forex.txt`,
+  `kit_mindmap.txt`, `kit_classroom.txt`, `parts.txt`, `theme.txt`.
+- `example_A00.txt`: a complete lesson file on this kit.
+
+## The cue sheet, and what each cue becomes
+Cues are numbered by order in the line (`1 S: …`, `2 N: …`). Each is shown **on the sentence or word that says it**.
+- `S` scene / picture → the drawing for that idea, inside a `Scene` (or an element inside the current scene).
+- `C` card → an `InfoCard` (`tone="trap"` for a trap card, `tone="ok"` for a correct-answer card) or a `TrapNote`.
+  **The card text is copied exactly from the cue**: every number, unit, ₹, %, date, ✓ and ✗. Never round, never
+  rephrase a number, never add a figure the cue does not have. Long cards may be split into two cards shown one after
+  the other.
+- `keys "…"` → a calculator key strip: the keys in a monospace font (`FT.mono`), each key in a small rounded box,
+  the result last in bold. Exactly the keys given.
+- `N` note → a short note: a `B()`/`W()` teacher's note in the top band, or a `Tag2` beside the picture.
+- `B` board mark → drawn live on the named thing: underline, box, circle or arrow (SVG path that draws in with
+  `strokeDashoffset`).
+- `M` map → the lesson map (`GrowMap`) at that moment, with the named twig appearing.
+- `G` glow → `glowOf(f, ['word'], from, to)` on the named element.
+- `H: n s` hold → a `PauseCard` from `./parts` during the hold: `from = E(id) - 6`, `to = H(id) + 4`,
+  `timerFrom = E(id)`, `timerFrames = by[id].hold`, `q` = the question in at most 8 words.
+
+## The helpers (from `makeFlow` in kit/flow.tsx; use only these for timing)
+`S(id)` line start · `E(id)` line end · `H(id)` end of its hold · `sk(id, k)` frame where sentence k (0-based) of line
+id starts · `at(id, 'word', frac, nth)` frame where a word is spoken · `W0(id)` first word · `ap(f, t)` 0→1 eased from
+frame t · `glowOf` · `B(id, k, text, x, y, opts)` note on sentence k · `W(id, word, nth, text, x, y, opts)` note on
+a word · `Scene a b` crossfading scene · `ChapterStrip` · `Notes`, `Captions`. In the component, define
+`p = (id, k = 0, n = 16) => ap(f, sk(id, k), n)` and `out = (t) => 1 - tw(f, t - 2, t + XF)` as A00 does.
+
+## File shape (follow example_A00.txt)
+1. A header comment: lesson id, title, script version.
+2. Imports **only** from `react`, `remotion`, `./theme`, `./parts`, `./kit/look`, `./kit/flow`, `./kit/mindmap`,
+   `./kit/forex`, `./kit/classroom`, and the timeline `./<id>_lines.json` (lower-case id, e.g. `./c07_lines.json`).
+3. `CAP`: caption fixes, spoken words → written form (e.g. `[/forty basis points/g, '40 bps']`,
+   `[/two crore/g, '₹2 crore']`), so captions show figures.
+4. `const FL = makeFlow(tl as unknown as Timeline, CAP);` and destructure what you use.
+5. `MAP` for `GrowMap`: the lesson's branches from map_nodes.md, each with at most 3 leaves of at most 4 words.
+6. The teacher's notes: `B()` / `W()` calls at module level, top band `y` about 92, `{center: true}` at x 960, or
+   x 1180 when the picture is on the left. One short note per sentence that the picture does not already say; at
+   most 40 characters; never the same words as the caption.
+7. `export const <ID>: React.FC = () => { … }` with the layer switch exactly as A00
+   (`getInputProps().layer`: 'scene' | 'notes' | 'caption'), `Page` as the root, one `Scene` per idea in time order
+   (each scene's `a` is the previous scene's `b`, so there is never an empty page), `ChapterStrip` on the first line of
+   every `## Chapter`, then `<Notes>` and `<Captions>`.
+8. Audio: render `<Audio src={staticFile(tl.voice)} />` **only if `tl.voice` is a non-empty string**.
+
+## Pictures
+- Reuse kit parts where they fit (`Pop`, `Tag2`, `Hand`, `Fig`, `Speech`, `Cross`, `Tick`, `InfoCard`, `TrapNote`,
+  `SeeSaw`, `Calendar4`, `Ledger`, `Coin`, `GrowMap`, `Thoughts`). For new pictures (this lesson: the trading desk with
+  a limit fence, the fuse, the three office desks, sun and moon, two clocks, the bell curve with a shaded tail, fifteen
+  boxes in three zones, three buckets with a drawer), **define small components inside your file**: flat SVG, ink
+  outline `P.ink` 4 px, fills from `P` scenery colours, rounded joins, labels in `FT.sans` or `FT.hand`.
+- One picture per idea. Build it on screen in steps that follow the voice (parts appear on the sentence that names
+  them), then keep it while the idea lasts. At most 3 new things appear at the same moment.
+- **Signal colours mean one thing each**: `P.risk` red = wrong answer, loss or risk only; `P.ok` green = correct answer
+  only; `P.gold` = marker underline and highlight only. Scenery in neutral inks and browns.
+- Story numbers carry a small `illustrative` tag the first time they appear.
+- The lesson map appears where the cues say `M`, and in full at the close (A00's close is the model).
+
+## Layout (1920 × 1080)
+- Safe area x 120–1800. Top band y 70–170 is for notes; the chapter strip sits top-right (y 26–100).
+- Captions take the bottom: **nothing important below y 880**.
+- Pictures and cards between y 180 and 870. Text at least 30 px; card body 38–52 px; key strips 40 px or more.
+- No two text elements may overlap at any moment (Claude's overlap check renders the scene, notes and caption
+  layers separately and fails any overlap). When a new card comes, the old one leaves (`q={out(...)}`).
+
+## Hard rules (the gate fails the file if any is broken)
+1. One file, `<ID>.tsx`, exporting `const <ID>`. Strict TypeScript: it must compile with `tsc --noEmit` (strict).
+2. Only the imports listed above. No other files changed or needed. No images, fonts, URLs, `fetch`.
+3. Deterministic: frame-based only. No `Math.random`, `Date`, `setTimeout`, `useState`, `useEffect`, `performance`.
+4. Timing only through the helpers, by line id and sentence or word. No hard-coded frame numbers except small
+   offsets (±40) around a helper value.
+5. Every line id you use exists in the timeline. Every line of the script is covered by some scene.
+6. Every card, key strip and number copied exactly from the cue sheet. Nothing invented. No AI images.
+7. No lesson code spoken or shown except the title card (`C07` may appear in the opening card's small header only).
+8. The opening card (first scene): small header `CAIIB · BFM · MODULE C · <ID>`, the lesson title, a one-line
+   subtitle, the rule-version card text from the script header, and "Names and numbers are illustrative".
+
+## Before you save: check each, fix every No
+1. Does it compile in your head: every JSX tag closed, every prop name as in the kit source, no unused imports?
+2. Is every `C` card's text, every `keys` strip and every number identical to the cue sheet?
+3. Does every scene start where the previous one ends, from the first line to the last?
+4. Is there a `PauseCard` for every `H:` hold, and a `ChapterStrip` for every chapter?
+5. Is anything placed below y 880, or two texts on top of each other at the same time?
+6. Any red or green used for something that is not risk/wrong or correct?
+
+## Save
+- Save the code as a Google Doc named `<ID>_visuals` in Drive folder `CAIIB/_inbox/gemini/<ID>/` (create the folder
+  if needed). The Doc holds **only the code**, from the first `//` comment to the last `};`: no markdown fences, no
+  heading, no notes. Keep straight quotes (' and ") exactly as in code; never let them turn into curly quotes.
+- Save a second Doc `<ID>_visuals_report`: the self-check answers, every place you had to choose (and what you chose),
+  and anything in the cue sheet you could not draw.
+- Reply to the owner in at most 5 lines: what you saved, and "Next: tell Claude 'check <ID> visuals from Gemini'".
