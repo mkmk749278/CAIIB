@@ -1,44 +1,38 @@
-# D06 · Practice (c1, 2026-11-24)
-Eight original questions (6 MCQs and 2 keyed-in numericals) written from D06_fact_sheet and verified in D06_numericals. All figures are illustrative. Answer keys are balanced across options; distractors use real exam traps (omitting W = RSL/RSA, outdated pre-Oct 2025 spread/switchover rules, confusable reset periods).
-Questions
-1. Under the RBI (Commercial Banks – Asset Liability Management) Directions, 2025, a commercial bank's Modified Duration Gap (MDG) is computed as:
-(a) MDA − MDL
-(b) MDA − (RSL / RSA) × MDL
-(c) MDL − (RSA / RSL) × MDA
-(d) (MDA + MDL) × (RSL / RSA)
-2. A bank's Duration Gap Analysis shows that a +200 bps interest rate shock reduces the economic value of its banking book by 24% of its Market Value of Equity (MVE). Under RBI's ALM Directions, 2025, which statement is correct?
-(a) The bank must book an immediate 24% accounting loss in its Profit & Loss account
-(b) The bank is within the 25% Pillar II supervisory tolerance limit
-(c) The bank is treated as a supervisory outlier under Pillar II, though the drop is an economic impact and not an accounting loss
-(d) The outlier threshold applies only to the combined banking and trading book, not the banking book alone
-3. Which of the following is NOT one of the four prescribed components of MCLR under the RBI (Commercial Banks – Interest Rates on Advances) Directions, 2025?
-(a) Marginal cost of funds
-(b) Negative carry on account of CRR
-(c) Tenor premium
-(d) Credit risk premium
-4. Which statement about EBLR spread changes is TRUE as at 31 December 2026?
-(a) Other spread components (such as operating costs) can never be reduced earlier than three years
-(b) Credit risk premium can be increased every quarter whenever the policy repo rate rises
-(c) Banks may reduce other spread components earlier than three years for a loan category for customer retention, on justifiable, non-discriminatory grounds
-(d) Banks must reset both the external benchmark and all spread components once every six months
-5. Under the RBI circular on Reset of Floating Interest Rate on EMI-based Personal Loans (as updated on 1 October 2025), at the time of an interest rate reset, providing a choice to switch over to a fixed interest rate is:
-(a) Optional at the bank's discretion, as per its Board-approved policy
-(b) Mandatory for all regulated entities on every reset date
-(c) Prohibited for home loans linked to the RBI policy repo rate
-(d) Allowed only once after five years of loan repayment
-6. Which of the following rupee loans is EXEMPT from being priced with reference to Base Rate, MCLR, or EBLR under the 2025 Directions?
-(a) A floating-rate housing loan to a retail individual
-(b) A floating-rate working capital loan to a Medium Enterprise
-(c) A fixed-rate term loan of two years' tenor
-(d) A fixed-rate term loan of five years' tenor
-7. [Keyed-in numerical] A bank has RSA = ₹5,000 crore (Macaulay DA = 3.24 years) and RSL = ₹4,500 crore (Macaulay DL = 1.62 years). Current market yield y = 8% p.a. Compute (i) Modified Duration Gap (MDG) in years and (ii) Change in Market Value of Equity (ΔE) in ₹ crore for a parallel interest rate rise of 100 bps (+1%).
-8. [Keyed-in numerical] A commercial bank has Marginal Cost of Borrowings = 6.20% and Return on Net Worth = 12.00%. Required CRR is 3.00%. Operating costs are 0.55% and 1-year tenor premium is 0.30%. Compute (i) Marginal Cost of Funds (%), (ii) Negative Carry on CRR (%), and (iii) 1-Year MCLR (%).
-Answers and reasons
-   1. (b) — RBI defines MDG as MDA − (RSL / RSA) × MDL; omitting the weight W = RSL / RSA is a classic error [F5].
-   2. (c) — A banking-book decline exceeding 20% of MVE under a 200 bps shock marks a Pillar II supervisory outlier, and the decline is an economic impact rather than an accounting loss because the banking book is not marked to market [F9, F10].
-   3. (d) — Credit risk premium is part of the spread added over MCLR, not one of the four components of MCLR itself (MCF, negative carry on CRR, operating costs, tenor premium) [F16, F21].
-   4. (c) — Effective 1 October 2025, RBI inserted a proviso allowing banks to reduce other spread components earlier than three years for customer retention on justifiable, non-discriminatory grounds per policy; credit risk premium changes only on substantial change in credit assessment [F26].
-   5. (a) — Effective 1 October 2025, RBI amended paragraph 2(ii) from "shall" to "may, at its option", making the floating-to-fixed switchover discretionary per Board-approved policy (while no negative amortisation and quarterly statements remain mandatory) [F29].
-   6. (d) — Fixed-rate loans of tenor above three years are exempt; fixed-rate loans up to three years have a floor equal to the sum of MCLR components, and floating retail/MSME loans must link to EBLR [F23, F28].
-   7. MDG = 1.65 years; ΔE = −₹82.50 crore — MDA = 3.24 / 1.08 = 3.00; MDL = 1.62 / 1.08 = 1.50; W = 4500 / 5000 = 0.90; MDG = 3.00 − (0.90 × 1.50) = 1.65; ΔE = −1.65 × 5000 × 0.01 = −₹82.50 crore [F3, F5, F6].
-   8. MCF = 6.6640%; Negative Carry on CRR = 0.2061%; 1-Year MCLR = 7.7201% (7.72%) — MCF = 0.92 × 6.20 + 0.08 × 12.00 = 6.6640%; Negative Carry = (3 × 6.6640) / 97 = 0.2061%; MCLR = 6.6640 + 0.2061 + 0.55 + 0.30 = 7.7201% [F16, F17, F18].
+# D06 · Practice (c2, 2026-12-07) ("Duration gap, MCLR, and EBLR")
+Our own questions, written from the fact sheet research/bfm/facts/D5.2_D06.md; every numerical is solved two ways in numericals.md. All bank names and figures are illustrative; the repo rate is the real 6.00 % (MPC 4 Dec 2026). Part A: three numericals without options; Part B: seven MCQs. Answers with one-line reasons at the end.
+
+## Part A · Numericals (no options)
+1. A bank has RSA ₹5,000 crore (Macaulay duration 3.24 years) and RSL ₹4,500 crore (Macaulay duration 1.62 years). Market yield 8 % (recall from the bond class: modified duration = Macaulay duration ÷ (1 + y)). Find (i) the modified duration gap and (ii) the change in market value of equity for a parallel rise of 100 bps (₹ crore, with sign).
+2. Cost of new borrowings 7.00 %, return on net worth 14 %, CRR 3 %, operating costs 0.50 %, one year tenor premium 0.25 %. Find (i) the marginal cost of funds, (ii) the negative carry on CRR, (iii) one year MCLR (%, 2 decimals).
+3. RSA ₹12,000 crore, RSL ₹10,800 crore, MDA 2.5, MDL 1.0, net worth ₹900 crore. A 200 bps rise: find the change in equity, the % fall in MVE, and say whether the bank is an outlier.
+
+## Part B · MCQs
+1. Under the RBI ALM Directions, 2025, the modified duration gap is:
+   (a) MDA − MDL (b) MDA − (RSL ÷ RSA) × MDL (c) MDL − (RSA ÷ RSL) × MDA (d) (MDA + MDL) × (RSL ÷ RSA)
+2. A 200 bps shock cuts the economic value of a bank's banking book by 24 % of its MVE. Which is correct?
+   (a) It must book a 24 % loss in the profit and loss account at once (b) It is within a 25 % Pillar 2 tolerance (c) It is a Pillar 2 outlier, though the fall is an economic impact, not an accounting loss (d) The threshold applies only to the banking and trading books combined
+3. Which is NOT one of the four components of MCLR?
+   (a) Marginal cost of funds (b) Negative carry on CRR (c) Tenor premium (d) Credit risk premium
+4. As at 31 December 2026, which is TRUE of the spread on an EBLR loan?
+   (a) Other spread components can never be reduced before three years (b) The credit risk premium can be raised whenever the repo rate rises (c) Banks may reduce other spread components earlier than three years for a loan category, for customer retention, on justifiable, non-discriminatory grounds (d) Benchmark and spread both reset every six months
+5. Under the EMI personal loan reset circular as amended w.e.f. 1 October 2025, offering a switch to a fixed rate at reset is:
+   (a) At the lender's option under its Board policy (b) Mandatory on every reset (c) Prohibited for repo-linked home loans (d) Allowed only after five years
+6. Match the benchmark: which one is internal, published monthly in five tenors, with a loan reset period of one year or less?
+   (a) Base Rate (b) MCLR (c) EBLR linked to repo (d) EBLR linked to a three-month Treasury Bill yield
+7. A bank has a NEGATIVE modified duration gap, and rates rise. Its market value of equity:
+   (a) Falls (b) Rises (c) Does not change (d) Falls only if RSL exceeds RSA
+8. A bank revises its one year MCLR downwards this month. A borrower on one year MCLR has his next reset in five months. His rate changes:
+   (a) This month (b) Next month (c) At his reset in five months (d) Only on renewal of the loan
+
+## Answers and reasons
+* A1. **MDG 1.65 years; ΔE −₹82.50 crore.** MDA 3.24 ÷ 1.08 = 3.00, MDL 1.62 ÷ 1.08 = 1.50, W 0.9; 3 − 1.35 = 1.65; 1.65 × 5000 × 1 % = 82.5, minus [F3, F5, F6].
+* A2. **MCF 7.56 %; negative carry 0.2338 %; MCLR 8.54 %** (8.5438) [F16–F18].
+* A3. W = 10800 ÷ 12000 = 0.9; MDG 2.5 − 0.9 = 1.6; ΔE 1.6 × 12000 × 2 % = 384 → **−₹384 crore**; 384 ÷ 900 × 100 = **42.67 %** > 20 % → **outlier** [F5, F6, F10]. (Check: leverage 12000 ÷ 900 = 13.333; MDOE 21.333; × 2 = 42.67 %.)
+* B1. (b): the weight W = RSL ÷ RSA scales the liability duration; (a) is the classic slip [F5].
+* B2. (c): above 20 % of MVE at 200 bps on the banking book = outlier; economic value, not a book loss [F9, F10].
+* B3. (d): the credit risk premium sits in the spread over MCLR, not in MCLR [F16, F21].
+* B4. (c): the 1 Oct 2025 amendment allows early reduction only; the credit risk premium changes only on a substantial change in credit assessment [F26].
+* B5. (a): "shall" became "may, at its option"; no negative amortisation and the quarterly statement stay [F29, F36].
+* B6. (b): MCLR is the bank's own (internal) benchmark, published monthly for overnight, 1, 3, 6 and 12 months; Base Rate is one rate reviewed at least quarterly; EBLR is external [F15, F20, F22, F24].
+* B7. (b): ΔE = −MDG × RSA × Δi; with MDG negative and Δi positive the two minuses give a plus [F6, F37].
+* B8. (c): MCLR is published monthly, but a loan's rate changes only on its own reset date [F22].

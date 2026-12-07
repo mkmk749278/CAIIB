@@ -16,6 +16,8 @@
     "NOPINR": ["net open position in rupees"],
     "MTM": ["mark to market", "marked to market", "market price"],
     "SNFA": ["specified non-financial asset"],
-    "CGTMSE": ["credit guarantee fund trust for micro and small enterprises"]
+    "CGTMSE": ["credit guarantee fund trust for micro and small enterprises"],
+    "MCLR": ["marginal cost of funds based lending rate"],
+    "EBLR": ["external benchmark based lending rate"]
   }
 }

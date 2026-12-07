@@ -187,7 +187,7 @@ D3.2,D,D3 Asset Classification and Provisioning Norms,Provisioning norms,D03;D04
 D4.1,D,D4 Liquidity Management,Definition; dimensions and role of liquidity risk management,B13,assigned,
 D4.2,D,D4 Liquidity Management,Measuring and managing liquidity risk,B13;B14,assigned,
 D5.1,D,D5 Interest Rate Risk Management,"Essentials, sources and effects of interest rate risk",D05,assigned,
-D5.2,D,D5 Interest Rate Risk Management,Measurement and measurement techniques,D05;D06,assigned,
+D5.2,D,D5 Interest Rate Risk Management,Measurement and measurement techniques,D05;D06,assigned,"D06 c2 (2026-12-07): duration gap, change in equity, MDOE; loan benchmarks (Base Rate, MCLR, EBLR) also taught in D06"
 D5.3,D,D5 Interest Rate Risk Management,Strategies for controlling interest rate risk,D06b,assigned,check D06 plan v4 (2026-11-21): full home D06b
 D5.4,D,D5 Interest Rate Risk Management,Controls and supervision; sound practices,D06b,assigned,check plans v4 (2026-11-21): full home D06b
 D5.5,D,D5 Interest Rate Risk Management,RBI guidelines on interest rate risk in the banking book (IRRBB),D06b,assigned,"D05 one line (N110, issued, coming); full home D06b per plans_D §D05 (review_c1 L5, 2026-12-07)"
