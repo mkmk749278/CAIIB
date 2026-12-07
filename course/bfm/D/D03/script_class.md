@@ -11,7 +11,7 @@
 * Say it right: short forms written hyphenated in the script (N-P-A, S-M-A, P-C-R, U-F-C-E, E-B-I-D, C-R-E, C-R-E-R-H, E-C-G-C, C-G-T-M-S-E, F-E-D-A-I, C-R-I-L-C, E-C-L); say_it_right.py writes them plain. "D-one / D-two / D-three" in words. Spoken in full, never as letters: the provisioning rules (cards may keep IRACP), profit and loss account (cards may keep P&L), Tier two. "ab initio" as "ab in-ISH-ee-oh"; "basis points" in full.
 * Not in this video: asset classification rules, S-M-A days, crop seasons, cash credit out of order, S-N-F-A income (D02); multi-borrower case, ECGC / CGTMSE cover deductions, IBC, NARCL (D04); full Tier 2 / CRAR sums (Module B); country-risk provisions (A15); tax on provisions (fact sheet F42 only).
 * Cue sheet: S scene · N note · G glow · B board mark · M map · C card · H hold. Picture: a provision jar filling as an account ages; secured and unsecured parts in two colours (blue = secured, red = unsecured); the N-P-A ladder (sub-standard → D-one → D-two → D-three → loss).
-* Length: LENGTH_PLACEHOLDER
+* Length: 2,546 spoken words across 135 lines ÷ 140 wpm + 105 s of holds ≈ 19.9 min (max 25 words a line; 0 spoken digits, dashes or lesson codes). Cut for length: N003a (exam signal → badge on N009), N012 (merged into N011), N018 (rain fund), N019, N032 (EBID parts → card on N031a), N039a (merged into N039), N074 (card kept on N069), N095. Chapters: warm-up (~1.2 min) · opening (~0.6 min) · 1 standard assets and U-F-C-E (~4.8 min) · 2 sub-standard, doubtful, loss (~5.9 min) · 3 fraud, wilful defaulters, accelerated, E-C-L (~4.1 min) · 4 P-C-R, floating provisions, mixed check (~2.4 min) · close (~0.8 min).
 
 
 ---
@@ -92,7 +92,7 @@ N022 · Zero point four zero per cent. Only Small and Micro get zero point two f
 > 1 N: "Medium Enterprises & all others: 0.40%" · 2 B: underline "Medium" [F4, F8]
 
 
-N022a · Personal loans, car loans and credit card dues have no special rate. While standard, they are all others: zero point four zero per cent.
+N022a · Personal loans, car loans and credit card dues have no special rate: zero point four zero while standard.
 > 1 N: "Personal / car / card dues (standard): 0.40%" [F8]
 
 
@@ -152,7 +152,7 @@ N030 · Protected means covered by a forward contract or other hedge, or by doll
 > 1 N: "UFCE = foreign currency exposure − financial hedges − natural hedges" [F13]
 
 
-N031 · The bank takes the worst one-year swing in the dollar-rupee rate in ten years, from F-E-D-A-I, the Foreign Exchange Dealers' Association of India.
+N031 · The bank takes the worst one-year dollar-rupee swing of the last ten years, published by F-E-D-A-I, the Foreign Exchange Dealers' Association of India.
 > 1 N: "Largest annual USD-INR volatility, last 10 years (FEDAI)" [F14]
 
 
@@ -181,7 +181,7 @@ N035 · Smaller entities, owing banks up to fifty crore in all, may take a flat 
 > 1 N: "Smaller entities (≤ ₹50 cr): 10 bps option · counts as general provision (Tier 2)" [F16]
 
 
-N036 · This charge is for healthy loans only. Loans to the Government, to banks, to individuals, and N-P-A accounts may be left out.
+N036 · This charge is for healthy loans only; loans to the Government, banks, individuals and N-P-A accounts may be left out.
 > 1 C: trap card ("UFCE = standard loans' currency risk ≠ accelerated NPA provisioning") [F16]
 
 
@@ -235,7 +235,7 @@ N046 · Sub-standard means N-P-A for up to twelve months. It takes fifteen per c
 > 1 N: "Sub-standard secured: 15% of total outstanding (ignore security / ECGC)" [F20]
 
 
-N046a · E-C-G-C cover is ignored too: that is export-credit insurance from the Export Credit Guarantee Corporation of India.
+N046a · E-C-G-C cover is ignored too: export-credit insurance from the Export Credit Guarantee Corporation of India.
 > 1 N: "ECGC cover ignored" [F20]
 
 
@@ -347,7 +347,7 @@ N062 · A D-one loan of sixty lakh with forty lakh security: how much provision?
 > 1 H: 8 s
 
 
-N062a · And a loan that turned N-P-A exactly two years ago: which doubtful band?
+N062a · And a loan that turned N-P-A twenty months ago: which doubtful band?
 > 1 H: 3 s
 
 
@@ -355,8 +355,8 @@ N063 · Twenty per cent. Thirty lakh: twenty unsecured plus ten secured.
 > 1 N: ticks: "20%" · "60 − 40 = 20 · 40 × 25 % = 10 · 20 + 10 = 30" [F22, F23, F24]
 
 
-N063a · And D-one: twelve months as sub-standard, then one year in doubtful.
-> 1 N: tick: "2 yrs as NPA = 1 yr doubtful = D1" [F24]
+N063a · D-one: twelve months as sub-standard, then only eight months in doubtful.
+> 1 N: tick: "20 months as NPA − 12 sub-standard = 8 months doubtful = D1" [F24]
 
 
 N064 · Sub-standard ignores security, doubtful splits it, loss takes everything: that's the ladder.
@@ -432,7 +432,7 @@ N073 · Unsecured, forty lakh in full. Secured: sixty, times, forty, per cent, t
 > 1 N: "100 − 60 = 40 · 60 × 40 % = 24" [F34]
 
 
-N073a · Total, sixty-four lakh: nine lakh more than a normal D-one loan would need.
+N073a · Total, sixty-four lakh: nine lakh more than a normal D-one loan.
 > 1 B: box "₹64.00 L (+₹9 L vs regular ₹55 L: 60 × 25 % = 15, 15 + 40 = 55)" [F24, F34]
 
 
@@ -456,7 +456,7 @@ N077 · One change worth knowing: under E-C-L a fraud is provided in full at onc
 > 1 N: "ECL (1 Apr 2027): 3 stages · fraud 100% at once, no spread · capital impact phased" [F41]
 
 
-N078 · Two for you about Ongole. A standard loan, director listed twice: what rate?
+N078 · Two for you. Ongole's standard loan, director listed twice: what rate?
 > 1 C: card (Q1–Q3) · 2 H: 3 s
 
 
@@ -485,7 +485,7 @@ N083 · P-C-R, the provisioning coverage ratio, shows how much of its bad loans 
 > 1 C: names-first card ("PCR = Provisioning Coverage Ratio") [F38]
 
 
-N083a · It is N-P-A provisions divided by gross non-performing assets, times one hundred. Gross means all bad loans, before deducting any provision.
+N083a · It is N-P-A provisions divided by gross N-P-As, the non-performing assets, times one hundred. Gross means before deducting any provision.
 > 1 N: "PCR = NPA provisions ÷ Gross NPAs × 100" [F38]
 
 
@@ -505,7 +505,7 @@ N085b · It may be used for specific N-P-A provisions only in a system-wide down
 > 1 C: look-alike card "Buffer: system-wide downturn + RBI approval · Floating: extraordinary events + Board + RBI" [F39, F40]
 
 
-N086 · Floating provisions are extra, not tied to any loan. Use is allowed only in extraordinary events, like a pandemic or a market crash.
+N086 · Floating provisions are extra, tied to no loan, used only in extraordinary events like a pandemic or a market crash.
 > 1 N: "Floating: extraordinary circumstances only (general / market / credit)" [F40, F48]
 
 
@@ -525,7 +525,7 @@ N088 · Key in two sixty, plus, twenty, equals two eighty. Divide by four hundre
 > 1 N: "260 + 20 = 280 ÷ 400 × 100 = 70.00%" · 2 B: box "70.00%" [F38, F39]
 
 
-N089 · The fifteen crore of standard provisions on the board stays out. Adding them is the commonest slip in these sums.
+N089 · The fifteen crore of standard provisions stays out; adding it is the commonest slip.
 > 1 C: card ("295 ÷ 400 × 100 = 73.75% ✗ · standard provisions excluded") [F11, F39]
 
 
@@ -550,7 +550,7 @@ N093 · Picture the asset quality branch of our map. Four new boxes went up toda
 > 1 S: Module D mind map, asset-quality branch with 4 empty boxes · 2 H: 5 s
 
 
-N094 · Provisions, U-F-C-E, wilful defaulters, and P-C-R, all under asset quality on your balance-sheet map.
+N094 · Provisions, U-F-C-E, wilful defaulters and P-C-R, all under asset quality.
 > 1 M: all 4 nodes light up ("provisions · UFCE · wilful defaulters · PCR")
 
 

@@ -3,123 +3,153 @@
 One teacher voice. Paste each part into ElevenLabs text to speech and generate it in one go;
 same voice and settings for every part.
 
-## part_1.mp3 · Warm-up + Opening · The branch moment + Chapter 1 · Standard asset provisions and UFCE + Chapter 2 · Sub-standard, doubtful, loss, and fraud + Chapter 3 · Wilful defaulters, accelerated provisioning, and ECL (N001–N080) (1 turns, 9944 chars)
+## part_1.mp3 · Warm-up + Opening · Prakash's next file + Chapter 1 · Standard asset provisions and UFCE + Chapter 2 · Sub-standard, doubtful and loss (N001–N064) (1 turns, 9503 chars)
 
-**1. Teacher** (N001–N080)
+**1. Teacher** (N001–N064)
 ```
-Welcome back, everyone, and settle in. Keep your calculator handy; today we put a rupee price on credit risk. Put your phone on silent, and keep one sheet of paper open beside your calculator. Provisioning is tested across five recent exam cycles, including four questions in one paper. Quick check from last class: a cash credit account stays above drawing power for ninety-two continuous days. What is its status? Non-performing asset, because staying continuously above drawing power for ninety days makes it out of order. And from two classes back: where do standard asset provisions sit on a bank's balance sheet? Schedule five, under Other Liabilities and Provisions, never deducted from gross advances. One quick refresher from your accounting paper: a provision is a charge to profit and loss, reducing profit before reserves. Today, you will compute provisions across every loan class, handle fraud and wilful defaulters, and calculate PCR. Picture a credit officer at Vijayawada Main Branch reviewing Kaveri Granites Private Limited, an illustrative account. The term loan is one hundred twenty lakh rupees, backed by factory land worth one hundred eighty lakh. Every instalment arrived on time, so the loan is fully standard. Then a routine check shows one company director appears twice on the List of Wilful Defaulters. Some of you think: it is secured and standard, so zero point four zero per cent is enough. Others suspect the wilful defaulter tag jumps it to five per cent. Hold your answer; we will settle it soon. First, clear a common wrong belief: many think standard loans need zero provision because nothing is overdue. Under the twenty-twenty-five IRACP directions, banks keep a general provision on standard funded advances worldwide. Think of it like a small rain fund on sunny days, though it covers general risk only, not specific defaults. Let us build the exact standard-asset table from the current directions, sector by sector. Farm credit to agriculture, individual housing loans, and Small and Micro Enterprises attract zero point two five per cent. Watch the trap: what rate applies to Medium Enterprises? Zero point two five, or zero point four zero? Zero point four zero per cent. Only Small and Micro get zero point two five; Medium sits with all others. Commercial Real Estate, CRE, carries one per cent, while CRE Residential Housing, CRE-RH, carries zero point seven five per cent. Teaser-rate housing loans still carry two per cent, reverting to zero point four zero one year after higher reset if standard. For post-October twenty-twenty-five project finance, construction phase takes one point two five for CRE and one per cent for others. Once repayment starts in the operational phase, project rates revert to one per cent, zero point seven five, and zero point four zero. From July twenty-twenty-six, calamity-restructured accounts carry an additional five per cent specific provision under the updated directions. Standard provisions never reduce Net NPAs; they count in Tier two capital up to one point two five per cent of credit RWAs. Now meet a second layer on standard loans: Unhedged Foreign Currency Exposure, or UFCE, incremental provisioning. UFCE is foreign currency balance-sheet exposure minus effective financial hedges and same-year natural hedges. Quarterly, banks multiply UFCE by FEDAI's largest ten-year dollar-rupee volatility to find potential loss, then divide by EBID. EBID equals profit after tax, plus depreciation, plus interest on debt, plus lease rentals. Up to fifteen per cent adds zero basis points; each higher band steps up by twenty: twenty, forty, sixty, and eighty. Above seventy-five per cent, add eighty basis points and raise the borrower's risk weight by twenty-five percentage points. Smaller entities with banking exposure up to fifty crore may instead take a flat ten basis points when data is missing. Do not mix UFCE with accelerated provisioning: UFCE sits on standard loans, and sovereigns, banks, individuals, and NPAs are exempt. Pause now for three checks. First: what standard rate applies to a Medium Enterprise term loan? Second: what rate applies to CRE-RH? Third: if UFCE potential loss is eighty per cent of EBID, what two charges apply? Answers: Medium Enterprises take zero point four zero; CRE-RH takes zero point seven five. Above seventy-five per cent, UFCE adds eighty basis points plus twenty-five percentage points of risk weight. One thing to remember: standard assets carry sector rates in Schedule five, plus quarterly UFCE bands when currency risk is unhedged. Quick recall from last chapter: what standard provision rate applies to individual housing loans? Zero point two five per cent, unless it is a teaser-rate loan, which starts at two per cent. Once a loan turns NPA, two definitions decide every rate: tangible security and unsecured exposure. Security means tangible security properly charged; guarantees, including State government guarantees, and comfort letters do not count. An unsecured exposure means realisable security at the start, ab initio, is not more than ten per cent of outstanding. For a secured sub-standard asset, provide fifteen per cent on total outstanding, ignoring ECGC cover and available security. If the sub-standard exposure was unsecured ab initio, add ten per cent, making twenty-five per cent total. The infrastructure exception: unsecured sub-standard infrastructure loans take twenty per cent when cash flows are escrowed with a legal first claim. Now move to doubtful assets. Many officers mistakenly apply the doubtful percentage to the entire loan balance. Never do that. Split every doubtful loan into two parts: the unsecured shortfall takes one hundred per cent immediately. On the secured portion only, the rate climbs by age: twenty-five per cent up to one year, forty from one to three. Beyond three years in doubtful, even the secured portion takes one hundred per cent. Let us work one in full. Deccan Paper Mills has an eighty lakh loan, doubtful two years, with fifty lakh security. Step one: unsecured part. Key in eighty minus fifty equals thirty lakh; at one hundred per cent, that is thirty lakh. Step two: two years means D2, forty per cent on secured fifty lakh. Key in fifty times forty per cent equals twenty lakh. Add them: thirty plus twenty equals fifty lakh. The common wrong answer is thirty-two lakh, from taking forty per cent of eighty. Now a faded one on loss assets. Write off loss assets; if kept on books, provide one hundred per cent. Narmada Tools is a loss asset of twenty-four lakh with two lakh salvage value. What provision is needed? Twenty-four lakh — one hundred per cent, ignoring salvage. Also, deduct interest suspense from the loan first; it is not a provision. Finally, fraud. Upon detecting fraud, a bank normally provides one hundred per cent immediately, adjusting eligible financial collateral. Today, banks may spread fraud provisioning over up to four quarters; across March thirty-one, debit other reserves and reverse next year. Pause now for three checks. First: what rate hits an unsecured infrastructure sub-standard loan with a legal first-claim escrow? Second: a D1 loan of sixty lakh has forty lakh security — how much provision? Third: can statutory reserve cover fraud spreading? Answers: twenty per cent for escrow infrastructure; thirty lakh for D1, twenty unsecured plus ten secured; and no, only other reserves. One thing to remember: sub-standard ignores security, doubtful splits secured from unsecured, and loss or fraud takes one hundred per cent. Quick recall from last chapter: what makes an exposure unsecured ab initio? Realisable tangible security not more than ten per cent of outstanding at the start. Remember Kaveri Granites from our opening? Its director appears twice on the List of Wilful Defaulters, where the threshold is twenty-five lakh. Under IRACP twenty-twenty-five, an existing standard loan to a company with a director listed more than once attracts five per cent provision. Government or FI distress nominees are exempt; wilful defaulters face a one-year credit bar, and five years for new ventures, after removal. If that wilful-defaulter account turns NPA, accelerated provisioning kicks in, pushing rates sharply higher. Write this down: in Doubtful two, accelerated provisioning jumps to one hundred per cent on both secured and unsecured portions. Your turn. Kaveri Granites slips to Doubtful one, balance one hundred lakh, security sixty lakh. Compute its accelerated provision. Unsecured is one hundred minus sixty equals forty lakh at one hundred per cent; secured sixty times forty per cent equals twenty-four lakh. Total accelerated provision is sixty-four lakh — nine lakh higher than the fifty-five lakh regular D1 charge. Banks must declare wilful defaulters within six months of NPA; an April twenty-twenty-six amendment aligns this rule to ECL from April twenty-twenty-seven. Also, for large exposures of fifteen hundred crore and above, delaying a resolution plan past one eighty days adds twenty per cent. Past three hundred sixty-five days, add another fifteen per cent — thirty-five per cent total, capped at one hundred per cent. Keep the cut-off clear: RBI's Expected Credit Loss directions were issued in April twenty-twenty-six, effective only from one April twenty-twenty-seven — issued, coming. ECL brings three stages, removes the four-quarter fraud spread, and phases CET1 impact over four years — never use LGD in today's sums. Pause check: first, what rate hits a standard loan when a director appears twice in the wilful defaulters list? Second: when do the Expected Credit Loss directions take effect? Answers: five per cent on the standard loan, and one April twenty-twenty-seven for ECL, so IRACP twenty-twenty-five governs your exam. One thing to remember: repeat wilful defaulters jump standard loans to five per cent and push D2 NPAs to one hundred per cent.
+Guntur, first of April. Prakash opens Krishna Hardware's file: nineteen lakh, now an NPA, a non-performing asset. How much must South Bank set aside? Hi everyone. Provisions were waiting, so today every bad loan in Prakash's files gets a rupee figure. First, your dates. An instalment due thirty-first May: when does it become SMA one, a special mention account, then SMA two, then NPA? Thirtieth June, SMA one. Thirtieth July, SMA two. Twenty-ninth August, NPA. Thirty, sixty, ninety days, counted exactly. A provision is money set aside from profit for a loss the bank expects. It is charged to profit and loss, so profit falls. A reserve is different: profit kept back after profit is worked out. Provisions cover expected losses; reserves add strength. By the end, you will price every loan, healthy or bad, and read a bank's coverage ratio. Divya and Sahana stay at Guntur a second day. Prakash's next file: Ongole Granites, an illustrative company account. The term loan is one hundred twenty lakh, backed by factory land worth one eighty lakh. Every instalment came on time: fully standard. Then Sahana runs a routine check: one director's name appears twice on the List of Wilful Defaulters. Prakash says standard and fully secured, so zero point four zero per cent. Sahana suspects five. Write yours down; we settle it later. Sahana's first instinct: nothing is overdue, so nothing to set aside. The rule says otherwise. Even a healthy loan needs a small cushion, called a general provision, because some good loans will go bad. It is worked out on the money actually lent, every standard loan the bank has, in India and abroad. Farm credit to agriculture, individual housing loans, and loans to Small and Micro Enterprises: zero point two five per cent. Watch the trap: what rate for a Medium Enterprise? Zero point two five, or zero point four zero? Zero point four zero per cent. Only Small and Micro get zero point two five; Medium sits with all others. Personal loans, car loans and credit card dues have no special rate: zero point four zero while standard. These are minimums; a bank may keep more for a stressed sector. Commercial real estate, CRE, means loans for offices, shops or malls built to rent out or sell. Rate: one per cent. A loan to a builder for flats to be sold is commercial real estate residential housing, CRERH. Rate: zero point seven five per cent. A teaser-rate home loan starts at a low rate for a few years, then resets higher. It carries two per cent. One year after the rate resets, if the loan is still standard, it drops to zero point four zero. Project loans whose funding was not yet fully tied up by first October twenty twenty-five follow a two-phase table. While the project is being built: one point two five per cent for CRE, one per cent for the rest. Once interest and principal repayments begin, the operational phase: one per cent, zero point seven five, and zero point four zero. A loan rescued after a flood or drought under RBI's calamity rules carries five per cent extra from July twenty twenty-six. Standard provisions sit in Schedule five as a liability. They never reduce the net NPA figure, the bad loans left after provisions. They also count as Tier two capital, the bank's second layer of strength, up to one point two five per cent of credit risk-weighted assets. Next, a second layer on some healthy loans. Some companies borrow in dollars but earn in rupees. If the rupee falls, the dollar loan costs more rupees to repay. The part not protected, UFCE, is unhedged foreign currency exposure. Protected means covered by a forward contract or other hedge, or by dollar income arriving in the same year, a natural hedge. The bank takes the worst one-year dollar-rupee swing of the last ten years, published by FEDAI, the Foreign Exchange Dealers' Association of India. That swing times UFCE is the possible loss. Compare it with EBID, earnings before interest and depreciation, every quarter. A basis point is one-hundredth of one per cent, so eighty basis points is zero point eight zero per cent. Up to fifteen per cent of EBID adds nothing. Each higher band adds twenty basis points more: twenty, forty, sixty, eighty. Above seventy-five per cent, add eighty basis points and raise the borrower's risk weight by twenty-five percentage points. Risk weight is how heavily a loan counts when the bank works out its capital. Fifty becomes seventy-five. Smaller entities, owing banks up to fifty crore in all, may take a flat ten basis points instead. This charge is for healthy loans only; loans to the Government, banks, individuals and NPA accounts may be left out. Before Prakash closes the healthy files, three for you. A Medium Enterprise term loan: what rate? A builder's flats loan, CRERH? And a company whose possible currency loss is eighty per cent of EBID: which two charges? Medium, zero point four zero. Builder's flats, zero point seven five. Above seventy-five per cent, eighty basis points plus twenty-five points of risk weight. So a healthy loan still costs something: a sector rate, plus a currency charge if the borrower is exposed. Sahana tests herself on the way to the bad files. A family's plain home loan, standard: what rate? Zero point two five, unless it is a teaser loan at two per cent. A paddy loan is standard at zero point two five. Once the crop-season rule makes it NPA, it follows the same table as any loan. Once a loan turns NPA, two definitions decide the rate: security, and unsecured exposure. Security means something real the bank can sell, properly charged to it: land, building, stock. A guarantee, even a State Government's, is not security. Realisable value means what the security would actually fetch if sold today, not its book value. An unsecured exposure is one where realisable value at the start, ab initio, is not more than ten per cent of the loan. Sub-standard means NPA for up to twelve months. It takes fifteen per cent of the whole balance; security is ignored. ECGC cover is ignored too: export-credit insurance from the Export Credit Guarantee Corporation of India. So at this stage, security doesn't lower the provision. From doubtful onwards, it does. Back to Krishna Hardware. Nineteen lakh, sub-standard, stock as security. Key in nineteen, times, fifteen, per cent: two point eight five lakh. If the loan was unsecured from the start, add ten per cent more: twenty-five per cent in all. Credit card dues usually have no security at all, so a sub-standard card account takes twenty-five per cent. Careful: two ten per cent tests look alike. This one checks security at the start: ten per cent or less means unsecured. Last class's test looks at security now. If erosion leaves it below ten per cent of the loan, the NPA jumps straight to loss. Fifty lakh loan, four lakh security from day one: unsecured, so twelve point five lakh. Forty lakh security that fell to four: loss, fifty lakh. Infrastructure loans, like roads or power plants, get a lighter twenty per cent instead of twenty-five. Condition: their cash flows run through an escrow account, a locked account from which the bank, by law, is paid first. Now doubtful loans. Here half the exam hall reaches for the whole balance and takes forty per cent of it. Never do that. Split every doubtful loan in two. The part not covered by security takes one hundred per cent at once. Doubtful means twelve months in sub-standard. On the secured part, the rate grows with time in doubtful: D-one, up to one year, twenty-five per cent. D-two, one to three years, forty per cent. D-three, beyond three years, one hundred per cent even on the secured part. Let us work one in full. Tenali Paper Mills owes eighty lakh, doubtful for two years, with security that would fetch fifty lakh. Step one, the unsecured part. Key in eighty, minus, fifty, equals: thirty lakh, provided in full. Step two: two years in doubtful is D-two. Key in fifty, times, forty, per cent: twenty lakh. Add them: thirty plus twenty is fifty lakh. The usual wrong answer is thirty-two lakh, forty per cent of eighty. Now the age trap. An NPA spends its first twelve months as sub-standard. Only then does the doubtful clock start. A loan turned NPA on thirty-first March twenty twenty-five. Balance one crore twenty lakh, security eighty lakh. Provision on thirty-first December twenty twenty-six? Doubtful from thirty-first March twenty twenty-six, so nine months in doubtful: D-one. One twenty minus eighty, forty, at one hundred per cent. Eighty times twenty-five per cent, twenty. Total sixty lakh. Twenty-one months as NPA tempts you to D-two and seventy-two lakh. Wrong. Next, loss assets: loans where recovery is practically gone. Write them off, or if kept on the books, provide one hundred per cent. Mangalagiri Tools is a loss asset of twenty-four lakh, with two lakh salvage value. What provision? Twenty-four lakh. Salvage is ignored. One more step: interest suspense, interest charged but never received, is first removed from the balance. It is not a provision. Three before the wilful defaulters. An unsecured road loan, escrow in place, sub-standard: what rate? A D-one loan of sixty lakh with forty lakh security: how much provision? And a loan that turned NPA twenty months ago: which doubtful band? Twenty per cent. Thirty lakh: twenty unsecured plus ten secured. D-one: twelve months as sub-standard, then only eight months in doubtful. Sub-standard ignores security, doubtful splits it, loss takes everything: that's the ladder.
 ```
 
-## part_2.mp3 · Chapter 4 · PCR, floating provisions, and mixed check + Close (N081–N098) (1 turns, 2504 chars)
+## part_2.mp3 · Chapter 3 · Fraud, wilful defaulters and accelerated provisioning + Chapter 4 · PCR, floating provisions and a mixed check + Close (N065–N098) (1 turns, 5577 chars)
 
-**1. Teacher** (N081–N098)
+**1. Teacher** (N065–N098)
 ```
-Quick recall: for a delayed resolution plan past one eighty days on an eighteen hundred crore loan, what additional provision applies? Twenty per cent additional specific provision, rising by another fifteen per cent at three hundred sixty-five days. Now zoom out to the whole bank: Provisioning Coverage Ratio, PCR, equals total NPA provisions divided by Gross NPAs, times one hundred. Many candidates still quote seventy per cent as an ongoing RBI floor. That is a classic exam trap. RBI prescribes no ongoing minimum PCR today; seventy per cent was a one-time September twenty-ten norm creating the countercyclical buffer. Floating provisions are extra cushions usable only in extraordinary downturns with Board and prior RBI approval, never reversed to P&L. Until used, either net floating provisions from Gross NPAs or count them in Tier two within the one point two five per cent cap. Let us compute PCR: Gross NPAs four hundred crore, specific provisions two sixty crore, non-Tier-two floating provisions twenty crore. Add two sixty plus twenty equals two eighty; divide by four hundred, times one hundred equals seventy per cent. Never add standard asset provisions to the PCR numerator; that is the commonest mistake in exam sums. Final mixed check — pause and answer three quick ones. First: what standard rate applies to a CRE loan? Second: what rate hits a sub-standard secured loan? Third: can floating provisions be reversed to profit and loss? Answers: one per cent for CRE, fifteen per cent for sub-standard secured, and no — floating provisions can never be reversed to P&L. One thing to remember: PCR divides NPA provisions by Gross NPAs, excludes standard provisions, and has no ongoing RBI minimum. Look at the blank Asset Quality branch on screen and name the four nodes we added today before they appear. Provisions, PCR, wilful defaulters, and UFCE — all sitting under Asset Quality on your balance-sheet map. You can now compute standard, UFCE, sub-standard, doubtful, loss, fraud, wilful-defaulter, and PCR numbers under rules as at thirty-one December twenty-twenty-six. Homework tonight: take a fifty crore standard CRE loan whose borrower has UFCE potential loss at forty per cent of EBID. Compute total provision. Next class, we work a five-question NPA case — and ask: with ECGC or CGTMSE cover, do you deduct security first or the guarantee first? That is provisioning, from standard loans to PCR. Close your notes, take a breather, and we will work a full case next class.
+Prakash's last red file is a fraud. First, from the ladder: what makes a loan unsecured from the start? Security that would fetch ten per cent of the loan or less, at the start. When a fraud is found, the bank normally provides one hundred per cent at once. Only financial collateral, like pledged deposits, may be set off. Or the bank may spread it over up to four quarters. If that crosses thirty-first March, the unprovided part is debited to other reserves. Never the statutory reserve under section seventeen two of the Banking Regulation Act. Next year it is reversed and charged to profit. Back to Ongole Granites. First, what is a wilful defaulter? A borrower who defaults although it can pay. Or who diverts or siphons the loan money, sells the pledged security without the bank's consent, or breaks a promise to bring in equity. A plain business loss is not wilful. The label applies from twenty-five lakh outstanding, and banks send the list to credit bureaus every month. The rule: a company whose director appears more than once on that list keeps five per cent on its standard loan. Ongole: six lakh. One exception: a director placed by the Government or a financial institution to rescue a company does not count. If such a company's loan turns NPA, the higher rates come sooner. That is accelerated provisioning. The accelerated table counts years as NPA: doubtful one is the second year as NPA. Same clock, seen from the start. Write this down: from doubtful two, accelerated provisioning takes one hundred per cent on both parts. Older books tie this table to hiding SMA status from CRILC, the Central Repository of Information on Large Credits. Today, repeat wilful defaulters trigger it. Hiding stress now draws whatever higher provision and penalty RBI decides. Answer by today's rule; if only the old trigger is offered, pick it. Your turn. Ongole slips to doubtful one, balance one hundred lakh, security sixty lakh. Work out its accelerated provision. Unsecured, forty lakh in full. Secured: sixty, times, forty, per cent, twenty-four lakh. Total, sixty-four lakh: nine lakh more than a normal D-one loan. One more add-on, only for borrowers owing fifteen hundred crore or more across lenders. After a default, lenders get thirty days to agree a plan. That rescue plan is a resolution plan. Not in place within one hundred eighty days after those thirty days? Each bank adds twenty per cent. Still not done a year after the review began? Fifteen per cent more: thirty-five per cent extra over the normal provision, never above one hundred. New rules on expected credit loss, ECL, start on first April twenty twenty-seven. Until then, and in your exam, today's percentages apply. One change worth knowing: under ECL a fraud is provided in full at once; the four-quarter spread ends. Two for you. Ongole's standard loan, director listed twice: what rate? And when do the expected credit loss rules begin? Five per cent on the standard loan, and first April twenty twenty-seven. Repeat wilful defaulters cost five per cent while healthy, and everything by the second doubtful band. Divya steps back to the whole bank. A quick one first: which reserve may never absorb a fraud's unprovided part? The statutory reserve under section seventeen two. Only other reserves may. PCR, the provisioning coverage ratio, shows how much of its bad loans a bank has already covered. It is NPA provisions divided by gross NPAs, the non-performing assets, times one hundred. Gross means before deducting any provision. Some exam options still print seventy per cent as RBI's floor. RBI sets no minimum today. Seventy per cent was a one-time target, for thirtieth September twenty ten. The surplus above normal provisions, at that one-time target, became the countercyclical provisioning buffer: a cushion built in good years. It may be used for specific NPA provisions only in a system-wide downturn, with RBI's prior approval. Floating provisions also need the Board. Floating provisions are extra, tied to no loan, used only in extraordinary events like a pandemic or a market crash. That needs the Board's approval and RBI's prior permission; they are never written back to profit. Until used, they reduce net NPA or count in Tier two, within the one point two five per cent cap. Let us work out PCR. Gross NPAs four hundred crore, specific provisions two sixty crore, floating provisions not in Tier two, twenty crore. Key in two sixty, plus, twenty, equals two eighty. Divide by four hundred, times one hundred: seventy per cent. The fifteen crore of standard provisions stays out; adding it is the commonest slip. Mixed up on purpose now: three quick ones from across the class. A CRE loan, standard? A sub-standard secured loan? And may floating provisions be written back to profit and loss? One per cent. Fifteen per cent. And no, never written back. PCR: NPA provisions over gross NPAs, no standard provisions, and no RBI minimum. Picture the asset quality branch of our map. Four new boxes went up today; say them to Sahana before they appear. Provisions, UFCE, wilful defaulters and PCR, all under asset quality. For homework: a fifty crore standard CRE loan, borrower's possible currency loss forty per cent of EBID. Total provision? Next class, a full NPA case with guarantee cover from ECGC or CGTMSE, the Credit Guarantee Fund Trust for Micro and Small Enterprises. Which comes off first, the security or the guarantee? Every loan carries its price tag, from a healthy home loan to a fraud. Let the percentages settle; Divya brings the full case file next.
 ```
 
 ## Line order (for the edit)
-- N001: Welcome back, everyone, and settle in. Keep your calculator handy; tod
-- N002: Put your phone on silent, and keep one sheet of paper open beside your
-- N003: Provisioning is tested across five recent exam cycles, including four 
-- N004: Quick check from last class: a cash credit account stays above drawing
-- N005: Non-performing asset, because staying continuously above drawing power
-- N006: And from two classes back: where do standard asset provisions sit on a
-- N007: Schedule five, under Other Liabilities and Provisions, never deducted 
-- N008: One quick refresher from your accounting paper: a provision is a charg
-- N009: Today, you will compute provisions across every loan class, handle fra
-- N010: Picture a credit officer at Vijayawada Main Branch reviewing Kaveri Gr
-- N011: The term loan is one hundred twenty lakh rupees, backed by factory lan
-- N012: Every instalment arrived on time, so the loan is fully standard.
-- N013: Then a routine check shows one company director appears twice on the L
-- N014: Some of you think: it is secured and standard, so zero point four zero
-- N015: Others suspect the wilful defaulter tag jumps it to five per cent. Hol
-- N016: First, clear a common wrong belief: many think standard loans need zer
-- N017: Under the twenty-twenty-five IRACP directions, banks keep a general pr
-- N018: Think of it like a small rain fund on sunny days, though it covers gen
-- N019: Let us build the exact standard-asset table from the current direction
-- N020: Farm credit to agriculture, individual housing loans, and Small and Mi
-- N021: Watch the trap: what rate applies to Medium Enterprises? Zero point tw
+- N001: Guntur, first of April. Prakash opens Krishna Hardware's file: ninetee
+- N001a: Hi everyone. Provisions were waiting, so today every bad loan in Praka
+- N002: First, your dates. An instalment due thirty-first May: when does it be
+- N003: Thirtieth June, SMA one. Thirtieth July, SMA two. Twenty-ninth August,
+- N008: A provision is money set aside from profit for a loss the bank expects
+- N008a: A reserve is different: profit kept back after profit is worked out. P
+- N009: By the end, you will price every loan, healthy or bad, and read a bank
+- N010: Divya and Sahana stay at Guntur a second day. Prakash's next file: Ong
+- N011: The term loan is one hundred twenty lakh, backed by factory land worth
+- N013: Then Sahana runs a routine check: one director's name appears twice on
+- N014: Prakash says standard and fully secured, so zero point four zero per c
+- N016: Sahana's first instinct: nothing is overdue, so nothing to set aside. 
+- N017: Even a healthy loan needs a small cushion, called a general provision,
+- N017a: It is worked out on the money actually lent, every standard loan the b
+- N020: Farm credit to agriculture, individual housing loans, and loans to Sma
+- N021: Watch the trap: what rate for a Medium Enterprise? Zero point two five
 - N022: Zero point four zero per cent. Only Small and Micro get zero point two
-- N023: Commercial Real Estate, CRE, carries one per cent, while CRE Residenti
-- N024: Teaser-rate housing loans still carry two per cent, reverting to zero 
-- N025: For post-October twenty-twenty-five project finance, construction phas
-- N026: Once repayment starts in the operational phase, project rates revert t
-- N027: From July twenty-twenty-six, calamity-restructured accounts carry an a
-- N028: Standard provisions never reduce Net NPAs; they count in Tier two capi
-- N029: Now meet a second layer on standard loans: Unhedged Foreign Currency E
-- N030: UFCE is foreign currency balance-sheet exposure minus effective financ
-- N031: Quarterly, banks multiply UFCE by FEDAI's largest ten-year dollar-rupe
-- N032: EBID equals profit after tax, plus depreciation, plus interest on debt
-- N033: Up to fifteen per cent adds zero basis points; each higher band steps 
+- N022a: Personal loans, car loans and credit card dues have no special rate: z
+- N022b: These are minimums; a bank may keep more for a stressed sector.
+- N023: Commercial real estate, CRE, means loans for offices, shops or malls b
+- N023a: A loan to a builder for flats to be sold is commercial real estate res
+- N024: A teaser-rate home loan starts at a low rate for a few years, then res
+- N024a: One year after the rate resets, if the loan is still standard, it drop
+- N025: Project loans whose funding was not yet fully tied up by first October
+- N025a: While the project is being built: one point two five per cent for CRE,
+- N026: Once interest and principal repayments begin, the operational phase: o
+- N027: A loan rescued after a flood or drought under RBI's calamity rules car
+- N028: Standard provisions sit in Schedule five as a liability. They never re
+- N028a: They also count as Tier two capital, the bank's second layer of streng
+- N029: Next, a second layer on some healthy loans. Some companies borrow in d
+- N029a: If the rupee falls, the dollar loan costs more rupees to repay. The pa
+- N030: Protected means covered by a forward contract or other hedge, or by do
+- N031: The bank takes the worst one-year dollar-rupee swing of the last ten y
+- N031a: That swing times UFCE is the possible loss. Compare it with EBID, earn
+- N032a: A basis point is one-hundredth of one per cent, so eighty basis points
+- N033: Up to fifteen per cent of EBID adds nothing. Each higher band adds twe
 - N034: Above seventy-five per cent, add eighty basis points and raise the bor
-- N035: Smaller entities with banking exposure up to fifty crore may instead t
-- N036: Do not mix UFCE with accelerated provisioning: UFCE sits on standard l
-- N037: Pause now for three checks. First: what standard rate applies to a Med
-- N038: Second: what rate applies to CRE-RH? Third: if UFCE potential loss is 
-- N039: Answers: Medium Enterprises take zero point four zero; CRE-RH takes ze
-- N039a: Above seventy-five per cent, UFCE adds eighty basis points plus twenty
-- N040: One thing to remember: standard assets carry sector rates in Schedule 
-- N041: Quick recall from last chapter: what standard provision rate applies t
-- N042: Zero point two five per cent, unless it is a teaser-rate loan, which s
-- N043: Once a loan turns NPA, two definitions decide every rate: tangible sec
-- N044: Security means tangible security properly charged; guarantees, includi
-- N045: An unsecured exposure means realisable security at the start, ab initi
-- N046: For a secured sub-standard asset, provide fifteen per cent on total ou
-- N047: If the sub-standard exposure was unsecured ab initio, add ten per cent
-- N048: The infrastructure exception: unsecured sub-standard infrastructure lo
-- N049: Now move to doubtful assets. Many officers mistakenly apply the doubtf
-- N050: Never do that. Split every doubtful loan into two parts: the unsecured
-- N051: On the secured portion only, the rate climbs by age: twenty-five per c
-- N051a: Beyond three years in doubtful, even the secured portion takes one hun
-- N052: Let us work one in full. Deccan Paper Mills has an eighty lakh loan, d
-- N053: Step one: unsecured part. Key in eighty minus fifty equals thirty lakh
-- N054: Step two: two years means D2, forty per cent on secured fifty lakh. Ke
-- N055: Add them: thirty plus twenty equals fifty lakh. The common wrong answe
-- N056: Now a faded one on loss assets. Write off loss assets; if kept on book
-- N057: Narmada Tools is a loss asset of twenty-four lakh with two lakh salvag
-- N058: Twenty-four lakh — one hundred per cent, ignoring salvage. Also, deduc
-- N059: Finally, fraud. Upon detecting fraud, a bank normally provides one hun
-- N060: Today, banks may spread fraud provisioning over up to four quarters; a
-- N061: Pause now for three checks. First: what rate hits an unsecured infrast
-- N062: Second: a D1 loan of sixty lakh has forty lakh security — how much pro
-- N063: Answers: twenty per cent for escrow infrastructure; thirty lakh for D1
-- N064: One thing to remember: sub-standard ignores security, doubtful splits 
-- N065: Quick recall from last chapter: what makes an exposure unsecured ab in
-- N066: Realisable tangible security not more than ten per cent of outstanding
-- N067: Remember Kaveri Granites from our opening? Its director appears twice 
-- N068: Under IRACP twenty-twenty-five, an existing standard loan to a company
-- N069: Government or FI distress nominees are exempt; wilful defaulters face 
-- N070: If that wilful-defaulter account turns NPA, accelerated provisioning k
-- N071: Write this down: in Doubtful two, accelerated provisioning jumps to on
-- N072: Your turn. Kaveri Granites slips to Doubtful one, balance one hundred 
-- N073: Unsecured is one hundred minus sixty equals forty lakh at one hundred 
-- N073a: Total accelerated provision is sixty-four lakh — nine lakh higher than
-- N074: Banks must declare wilful defaulters within six months of NPA; an Apri
-- N075: Also, for large exposures of fifteen hundred crore and above, delaying
-- N075a: Past three hundred sixty-five days, add another fifteen per cent — thi
-- N076: Keep the cut-off clear: RBI's Expected Credit Loss directions were iss
-- N077: ECL brings three stages, removes the four-quarter fraud spread, and ph
-- N078: Pause check: first, what rate hits a standard loan when a director app
-- N078a: Second: when do the Expected Credit Loss directions take effect?
-- N079: Answers: five per cent on the standard loan, and one April twenty-twen
-- N080: One thing to remember: repeat wilful defaulters jump standard loans to
-- N081: Quick recall: for a delayed resolution plan past one eighty days on an
-- N082: Twenty per cent additional specific provision, rising by another fifte
-- N083: Now zoom out to the whole bank: Provisioning Coverage Ratio, PCR, equa
-- N084: Many candidates still quote seventy per cent as an ongoing RBI floor. 
-- N085: RBI prescribes no ongoing minimum PCR today; seventy per cent was a on
-- N086: Floating provisions are extra cushions usable only in extraordinary do
-- N086a: Until used, either net floating provisions from Gross NPAs or count th
-- N087: Let us compute PCR: Gross NPAs four hundred crore, specific provisions
-- N088: Add two sixty plus twenty equals two eighty; divide by four hundred, t
-- N089: Never add standard asset provisions to the PCR numerator; that is the 
-- N090: Final mixed check — pause and answer three quick ones. First: what sta
-- N090a: Second: what rate hits a sub-standard secured loan? Third: can floatin
-- N091: Answers: one per cent for CRE, fifteen per cent for sub-standard secur
-- N092: One thing to remember: PCR divides NPA provisions by Gross NPAs, exclu
-- N093: Look at the blank Asset Quality branch on screen and name the four nod
-- N094: Provisions, PCR, wilful defaulters, and UFCE — all sitting under Asset
-- N095: You can now compute standard, UFCE, sub-standard, doubtful, loss, frau
-- N096: Homework tonight: take a fifty crore standard CRE loan whose borrower 
-- N097: Next class, we work a five-question NPA case — and ask: with ECGC or C
-- N098: That is provisioning, from standard loans to PCR. Close your notes, ta
+- N034a: Risk weight is how heavily a loan counts when the bank works out its c
+- N035: Smaller entities, owing banks up to fifty crore in all, may take a fla
+- N036: This charge is for healthy loans only; loans to the Government, banks,
+- N037: Before Prakash closes the healthy files, three for you. A Medium Enter
+- N038: A builder's flats loan, CRERH? And a company whose possible currency l
+- N039: Medium, zero point four zero. Builder's flats, zero point seven five. 
+- N040: So a healthy loan still costs something: a sector rate, plus a currenc
+- N041: Sahana tests herself on the way to the bad files. A family's plain hom
+- N042: Zero point two five, unless it is a teaser loan at two per cent.
+- N042a: A paddy loan is standard at zero point two five. Once the crop-season 
+- N043: Once a loan turns NPA, two definitions decide the rate: security, and 
+- N044: Security means something real the bank can sell, properly charged to i
+- N044a: Realisable value means what the security would actually fetch if sold 
+- N045: An unsecured exposure is one where realisable value at the start, ab i
+- N046: Sub-standard means NPA for up to twelve months. It takes fifteen per c
+- N046a: ECGC cover is ignored too: export-credit insurance from the Export Cre
+- N046b: So at this stage, security doesn't lower the provision. From doubtful 
+- N046c: Back to Krishna Hardware. Nineteen lakh, sub-standard, stock as securi
+- N047: If the loan was unsecured from the start, add ten per cent more: twent
+- N047d: Credit card dues usually have no security at all, so a sub-standard ca
+- N047a: Careful: two ten per cent tests look alike. This one checks security a
+- N047b: Last class's test looks at security now. If erosion leaves it below te
+- N047c: Fifty lakh loan, four lakh security from day one: unsecured, so twelve
+- N048: Infrastructure loans, like roads or power plants, get a lighter twenty
+- N048a: Condition: their cash flows run through an escrow account, a locked ac
+- N049: Now doubtful loans. Here half the exam hall reaches for the whole bala
+- N050: Never do that. Split every doubtful loan in two. The part not covered 
+- N051: Doubtful means twelve months in sub-standard. On the secured part, the
+- N051a: D-two, one to three years, forty per cent. D-three, beyond three years
+- N052: Let us work one in full. Tenali Paper Mills owes eighty lakh, doubtful
+- N053: Step one, the unsecured part. Key in eighty, minus, fifty, equals: thi
+- N054: Step two: two years in doubtful is D-two. Key in fifty, times, forty, 
+- N055: Add them: thirty plus twenty is fifty lakh. The usual wrong answer is 
+- N055a: Now the age trap. An NPA spends its first twelve months as sub-standar
+- N055b: A loan turned NPA on thirty-first March twenty twenty-five. Balance on
+- N055c: Doubtful from thirty-first March twenty twenty-six, so nine months in 
+- N055d: Eighty times twenty-five per cent, twenty. Total sixty lakh. Twenty-on
+- N056: Next, loss assets: loans where recovery is practically gone. Write the
+- N057: Mangalagiri Tools is a loss asset of twenty-four lakh, with two lakh s
+- N058: Twenty-four lakh. Salvage is ignored.
+- N058a: One more step: interest suspense, interest charged but never received,
+- N061: Three before the wilful defaulters. An unsecured road loan, escrow in 
+- N062: A D-one loan of sixty lakh with forty lakh security: how much provisio
+- N062a: And a loan that turned NPA twenty months ago: which doubtful band?
+- N063: Twenty per cent. Thirty lakh: twenty unsecured plus ten secured.
+- N063a: D-one: twelve months as sub-standard, then only eight months in doubtf
+- N064: Sub-standard ignores security, doubtful splits it, loss takes everythi
+- N065: Prakash's last red file is a fraud. First, from the ladder: what makes
+- N066: Security that would fetch ten per cent of the loan or less, at the sta
+- N059: When a fraud is found, the bank normally provides one hundred per cent
+- N060: Or the bank may spread it over up to four quarters. If that crosses th
+- N060a: Never the statutory reserve under section seventeen two of the Banking
+- N067: Back to Ongole Granites. First, what is a wilful defaulter? A borrower
+- N067a: Or who diverts or siphons the loan money, sells the pledged security w
+- N067b: A plain business loss is not wilful. The label applies from twenty-fiv
+- N068: The rule: a company whose director appears more than once on that list
+- N069: One exception: a director placed by the Government or a financial inst
+- N070: If such a company's loan turns NPA, the higher rates come sooner. That
+- N070a: The accelerated table counts years as NPA: doubtful one is the second 
+- N071: Write this down: from doubtful two, accelerated provisioning takes one
+- N070b: Older books tie this table to hiding SMA status from CRILC, the Centra
+- N070c: Hiding stress now draws whatever higher provision and penalty RBI deci
+- N072: Your turn. Ongole slips to doubtful one, balance one hundred lakh, sec
+- N073: Unsecured, forty lakh in full. Secured: sixty, times, forty, per cent,
+- N073a: Total, sixty-four lakh: nine lakh more than a normal D-one loan.
+- N075: One more add-on, only for borrowers owing fifteen hundred crore or mor
+- N075a: That rescue plan is a resolution plan. Not in place within one hundred
+- N075b: Still not done a year after the review began? Fifteen per cent more: t
+- N076: New rules on expected credit loss, ECL, start on first April twenty tw
+- N077: One change worth knowing: under ECL a fraud is provided in full at onc
+- N078: Two for you. Ongole's standard loan, director listed twice: what rate?
+- N078a: And when do the expected credit loss rules begin?
+- N079: Five per cent on the standard loan, and first April twenty twenty-seve
+- N080: Repeat wilful defaulters cost five per cent while healthy, and everyth
+- N081: Divya steps back to the whole bank. A quick one first: which reserve m
+- N082: The statutory reserve under section seventeen two. Only other reserves
+- N083: PCR, the provisioning coverage ratio, shows how much of its bad loans 
+- N083a: It is NPA provisions divided by gross NPAs, the non-performing assets,
+- N084: Some exam options still print seventy per cent as RBI's floor.
+- N085: RBI sets no minimum today. Seventy per cent was a one-time target, for
+- N085a: The surplus above normal provisions, at that one-time target, became t
+- N085b: It may be used for specific NPA provisions only in a system-wide downt
+- N086: Floating provisions are extra, tied to no loan, used only in extraordi
+- N086a: That needs the Board's approval and RBI's prior permission; they are n
+- N086b: Until used, they reduce net NPA or count in Tier two, within the one p
+- N087: Let us work out PCR. Gross NPAs four hundred crore, specific provision
+- N088: Key in two sixty, plus, twenty, equals two eighty. Divide by four hund
+- N089: The fifteen crore of standard provisions stays out; adding it is the c
+- N090: Mixed up on purpose now: three quick ones from across the class. A CRE
+- N090a: A sub-standard secured loan? And may floating provisions be written ba
+- N091: One per cent. Fifteen per cent. And no, never written back.
+- N092: PCR: NPA provisions over gross NPAs, no standard provisions, and no RB
+- N093: Picture the asset quality branch of our map. Four new boxes went up to
+- N094: Provisions, UFCE, wilful defaulters and PCR, all under asset quality.
+- N096: For homework: a fifty crore standard CRE loan, borrower's possible cur
+- N097: Next class, a full NPA case with guarantee cover from ECGC or CGTMSE, 
+- N097a: Which comes off first, the security or the guarantee?
+- N098: Every loan carries its price tag, from a healthy home loan to a fraud.
