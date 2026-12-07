@@ -71,7 +71,7 @@ order, so they stand; change A07's lines if it is ever re-voiced.
 | C08 | "Okay, everyone, let's get going. Last class ended on a promise: today the bank starts using derivatives." | "Both sides of the see-saw now sit on your map. Well done for staying the course; next, we swap the risk." |
 | C08b | "There you are, everyone. Last class closed with three words, swap the risk, and that's today's whole job." | "Pay or receive, that grid is yours now. Give it one calm look; next class, we buy the right to say no." |
 | C09 | "Nice and settled, everyone? Last class promised the right to say no; today we find out what that right costs." | "Every right has its price, and you can count it now. Keep that thought; next class, we open the rulebook behind it." |
-| C09b (draft) | "Hello everyone, and welcome back to the trading desk. Tonight we open the rulebook behind every derivative deal." | "That closes our treasury desk and its rulebook. Rest your eyes tonight, and I'll see you in the next class." |
+| C09b (draft) | "Welcome along, everyone. The rulebook I promised is open on the desk, and today we read it, one tab at a time." | "Rulebook read, and our treasury module is complete. Take a proper break; a fresh module is waiting for you." |
 
 ## Module D
 

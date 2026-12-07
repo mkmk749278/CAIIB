@@ -1,476 +1,354 @@
-# C09b · "The rulebook on the desk: RBI's derivative rules and 2026 changes" · CLASS EDITION (script c1, with cue sheet)
-* Status: **c1 GEMINI DRAFT, gate PASS, full review pending** (owner, 2026-11-24: "save as drafts, check later"). Not locked: do not voice until reviewed.
+# C09b · "The rulebook on the desk: RBI's derivative rules and 2026 changes" · CLASS EDITION (script c2, with cue sheet)
+* Status: **c2** (2026-12-07): review c1 (REWORK, fixed in place) applied: FERR now any size for user current-account hedges booked after 3 Dec 2026 with MSEs exempt (A.P. (DIR) 30), old USD 2 m line as dated trap; warm-up answers C09 homework; South Bank story; C08 / C09 material recalled not re-taught; CCIL trade repository and market timeline added; numbers and initialisms spoken. Re-review c2 pending; do not voice until locked.
 * Plan: course/bfm/C/plans_C.md §C09b (v4 split: C6.5 RBI's derivative rules and Indian market developments; v3 additions (1)–(4)). Course order v4: C09 → C09b → D01.
 * Syllabus: C6.5 (Developments in Indian markets and RBI guidelines on risk exposure).
-* Facts: C09b_fact_sheet, rows cited as [F1]–[F36]. Sums: C09b_numericals. Practice: C09b_practice.
-* Rule version (opening card): "RBI MD – Risk Management and Inter-Bank Dealings (updated 1 Oct 2026) · RBI MD – Market-makers in OTC Derivatives 2021 (updated 21 Feb 2025) · RBI MD – Rupee IRD 2025 (updated 22 Sep 2026) · RBI MD – Credit Derivatives 2026 (updated 22 Sep 2026) · RBI MD – Unique Identifiers 2026 (27 Mar 2026) · A.P. (DIR) Circulars 07 (20 Apr 2026), 25 & 26 (10 Oct 2026), 27 (12 Oct 2026) · RBI FERR FAQs (15 Oct 2026) · RBI Novation Circular (22 Sep 2026) · RBI Misc Second Amendment (19 Oct 2026) · as at 31 December 2026".
-* Greeting / goodbye (new, checked against greetings.md):
-   * Greeting: "Hello everyone, and welcome back to the trading desk. Tonight we open the rulebook behind every derivative deal."
-   * Goodbye: "That closes our treasury desk and its rulebook. Rest your eyes tonight, and I'll see you in the next class."
-* Story: Illustrative Chennai branch / treasury desk. An exporter, Mr. Ramesh, cancels an INR-USD forward in November 2026 and asks to book a fresh forward at a better rate. Later in Chapter 3, an importer, Ms. Kavitha (illustrative), hedges a current-account machinery import of USD 3 million at ₹86.00, triggering FERR. All names, amounts, rates, and dates are illustrative.
-* Holds: questions at least 3 s; one-step sums 8 s; "your turn" 15 s; map 3–5 s per node.
-* Say it right: "I-S-D-A" (not iz-da); "F-E-R-R"; "N-D-D-C"; "L-E-I"; "U-T-I"; "P-V-zero-one"; "FIMMDA" (FIM-da); "FEDAI" (FAY-dai); "FBIL" (F-B-I-L); "section forty-five V" for s. 45V; "eighty-six rupees" for ₹86.00.
-* Not in this video: Option pricing and payoffs (last class); swaps and FRAs (earlier derivatives class); forward cancellation FEDAI arithmetic (Module A forex); CDS pricing and capital charges (Module B credit risk); detailed ALM and IRRBB (next module).
-* Length: 1,866 spoken words (verified by automated check) + ~2.3 min of holds ≈ 14.5 min at 150 wpm. Chapters: Warm-up (~1.1 min) · Opening (~0.7 min) · Ch 1 Who may deal & protection (~2.9 min) · Ch 2 Documents, bodies & milestones (~2.6 min) · Ch 3 2025–26 changes & FERR (~4.5 min) · Close (~1.7 min).
+* Facts: `research/bfm/facts/C6.5_C09b.md`, rows [F1]–[F39] by position. Sums, practice, map: `numericals.md`, `practice.md`, `map_nodes.md`.
+* Rule version (opening card): "RBI MD – Risk Management and Inter-Bank Dealings (updated 3 Dec 2026) · A.P. (DIR) Circulars 07 (20 Apr 2026), 25 & 26 (10 Oct 2026), 27 (12 Oct 2026), 30 (3 Dec 2026, FERR amendment) · RBI FERR FAQs (15 Oct 2026) · RBI MD – Market-makers in OTC Derivatives 2021 (updated 21 Feb 2025) · RBI MD – Rupee IRD Directions 2025 (updated 22 Sep 2026) · RBI MD – Credit Derivatives 2026 (updated 22 Sep 2026) · RBI MD – Unique Identifiers 2026 · Novation circular RBI/2026-27/263 (22 Sep 2026) · RBI/2026-27/294 (19 Oct 2026) · as at 31 December 2026".
+* Greeting / goodbye (c2, checked unused in greetings.md): greeting "Welcome along, everyone. The rulebook I promised is open on the desk, and today we read it, one tab at a time."; goodbye "Rulebook read, and our treasury module is complete. Take a proper break; a fresh module is waiting for you."
+* Story: South Bank, Chennai (Meera at the dealing desk). An exporter, Mr. Ramesh, cancels a USD-INR forward in November 2026 and asks Meera to rebook at a better rate (answered in ch 3). In ch 3, Ms. Kavitha, a large importer, hedges a current-account machinery import of USD 3 m at ₹86.00 in mid-December 2026 (FERR). All names, amounts, rates and dates illustrative.
+* Holds: questions at least 3 s; one-step sums 8 s; "your turn" 15 s; map 3–5 s per node; homework 5 s; warm-up homework 5 s.
+* Say it right: "R-B-I"; "O-T-C"; "I-S-D-A"; "F-E-R-R"; "P-V-zero-one"; "C-R-R"; "C-C-I-L"; "I-F-S-C"; "N-S-E"; "A-I-Fs"; "F-B-I-L"; "FIMMDA" (FIM-da); "FEDAI" (FAY-dai); "Modified MIFOR" ('MY-for'); "MIBOR" ('MY-bor'); "dollar-rupee" for USD-INR; "section forty-five V"; "Mr. Ramesh", "Ms. Kavitha"; years in words.
+* Not in this video: Option pricing and payoffs (last class); swaps and FRAs (earlier derivatives class); forward cancellation FEDAI arithmetic (Module A forex); CDS pricing and capital charges (Module B credit risk); detailed ALM and IRRBB (next module); currency-option and futures mechanics (earlier classes); market-maker lists, the user-class thresholds and the USD 5 m limit in detail (recalled from the futures class).
+* Length (c2): 109 spoken lines, 1,801 spoken words ÷ 140 wpm + 80 s holds ≈ 14.20 min (≈ 14.7 read aloud); 0 lines > 25 words.
 * Cue sheet: S scene · N note · G glow · B board mark (circle/box/underline/strike) · M map node · C card · H hold. Picture: a rulebook on the trading desk with five tabs (Who, Protection, Documents, Bodies, 2026), plus a reserve jar at RBI for FERR.
-
 
 ---
 
 ## Warm-up
 
-N001 · Hello everyone, and welcome back to the trading desk. Tonight we open the rulebook behind every derivative deal.
-> 1 S: Trading desk with rulebook; rule-version card ("Rules as at 31 December 2026 · Illustrative names and rates") on "rulebook" · 2 N: "RBI Derivative Rules · 31 Dec 2026"
+N001 · [warmly] Welcome along, everyone. The rulebook I promised is open on the desk, and today we read it, one tab at a time.
+> 1 C: rule-version card "RBI MD – Risk Management and Inter-Bank Dealings (updated 3 Dec 2026) · A.P. (DIR) Circulars 07 (20 Apr 2026), 25 & 26 (10 Oct 2026), 27 (12 Oct 2026), 30 (3 Dec 2026, FERR amendment) · RBI FERR FAQs (15 Oct 2026) · RBI MD – Market-makers in OTC Derivatives 2021 (updated 21 Feb 2025) · RBI MD – Rupee IRD Directions 2025 (updated 22 Sep 2026) · RBI MD – Credit Derivatives 2026 (updated 22 Sep 2026) · RBI MD – Unique Identifiers 2026 · Novation circular RBI/2026-27/263 (22 Sep 2026) · RBI/2026-27/294 (19 Oct 2026) · as at 31 December 2026" · S: notebook page; title "RBI's derivative rulebook"
 
+N002 · Notifications off, a pen nearby, and we start with last class's homework.
+> 1 S: desk + 8-function calculator icon
 
-N002 · Put your phone on silent, keep your basic calculator handy, and let's settle in.
-> 1 S: Desk view, 8-function calculator on right on "calculator"
+N003 · Mr. Iqbal's shares, bought at five hundred, a put at five hundred for twelve, and the shares end at four fifty. His net result?
+> 1 S: homework card "100 shares @ ₹500 · long put K ₹500, premium ₹12 · S_T ₹450 · net result?" · H: 5 s
 
+N004 · A net loss of twelve hundred rupees: the shares lose five thousand, the put pays five thousand back, and the premium costs twelve hundred.
+> 1 N: "Shares (450 − 500) × 100 = −5000 · Put (500 − 450) × 100 = +5000 · Premium 12 × 100 = −1200 · −5000 + 5000 − 1200 = −₹1,200 · floor (500 − 500 − 12) × 100 = −₹1,200: the most he can lose ✓" · H: 3 s
 
-N003 · First, last class's options check: a call option, strike eighty-five, spot eighty-eight, premium two rupees.
-> 1 N: "Last class: Call · Strike ₹85 · Spot ₹88 · Prem ₹2" on "strike eighty-five"
+N005 · Now from the futures class: when is a resident company a non-retail user, and how much may it hedge without proof?
+> 1 S: recall card "Non-retail resident? · No-proof hedging limit?" · H: 4 s
 
+N006 · Five hundred crore net worth, or one thousand crore turnover. And five million dollars without proof, with a separate limit on the exchanges.
+> 1 N: "Non-retail: ≥ ₹500 cr net worth OR ≥ ₹1,000 cr turnover (RMIBD 2.1(ii)) · no-proof limit USD 5 m: OTC across all ADs; exchanges, a separate USD 5 m across all exchanges (A.P. (DIR) 25, 10 Oct 2026) ✓" [F4, F28] · H: 3 s
 
-N004 · What is the buyer's net profit per dollar? Take three seconds.
-> 1 H: 3 s on "three seconds"
+N007 · Why this matters: in one recent full paper, treasury carried twenty-seven of a hundred questions, one on when currency futures began.
+> 1 C: exam-signal card "Dec 2025 memory-based full paper: Module C 27 / 100 · Q93: currency futures commenced in…"
 
-
-N005 · Payoff is three rupees minus the two-rupee premium, giving one rupee profit; profit always deducts the premium.
-> 1 N: "Payoff ₹3 − Prem ₹2 = Profit ₹1" on "one rupee profit"
-
-
-N006 · From two classes back: can a bank quote a forward rate without holding an underlying exposure?
-> 1 H: 3 s on "underlying"
-
-
-N007 · Yes — a market-maker quotes prices and needs no underlying risk exposure.
-> 1 N: "Market-maker: no underlying needed" on "market-maker" · [F2]
-
-
-N008 · Why does this class matter? In the December 2025 full paper, treasury carried twenty-seven of one hundred questions, mostly theory.
-> 1 C: Exam-signal card "Module C: 27 / 100 Qs (Dec 2025 full paper)" on "twenty-seven"
-
-
-N009 · October 2026 also reshaped India's derivative rules. Stay with me; we will make every rule clear and exam-ready.
-> 1 S: Rulebook opens showing five tabs: Who · Protection · Documents · Bodies · 2026 on "every rule"
+N008 · And R-B-I rewrote several of these rules this autumn, the last one in December. Stay with me; each becomes a clean exam answer.
+> 1 S: rulebook opens on five tabs: Who · Protection · Documents · Bodies · 2026
 
 ## Opening Branch Moment (~0.7 min)
 
-N010 · Picture a Chennai branch desk in November 2026. All names and numbers tonight are illustrative.
-> 1 S: Chennai branch desk; label "Illustrative" on "Chennai"
+N010 · Picture Meera's dealing desk at South Bank, Chennai, one morning in November. Names and figures are illustrative.
+> 1 S: South Bank dealing desk, Chennai; label "Illustrative"
 
+N011 · An exporter, Mr. Ramesh, cancels his dollar-rupee forward after the rupee moves his way.
+> 1 N: "Mr. Ramesh (exporter, illustrative): cancels USD-INR forward · Nov 2026"
 
-N011 · An exporter, Mr. Ramesh, cancels his INR-USD forward after the rupee moves in his favour.
-> 1 N: "Mr. Ramesh (exporter): cancels INR-USD forward · Nov 2026" on "cancels"
+N012 · Straight away, he asks Meera to book a fresh forward at the better rate.
+> 1 N: "Request: rebook a fresh forward"
 
+N013 · Can South Bank rebook it? Some of you say yes, others say no.
+> 1 C: split card "YES: allowed" vs "NO: barred" · H: 3 s
 
-N012 · He immediately asks your desk to book a fresh forward at the better rate.
-> 1 N: "Request: rebook fresh forward" on "fresh forward"
-
-
-N013 · Can your bank allow him to rebook? Some of you say yes, others say no.
-> 1 C: Split card "YES: allowed" vs "NO: barred" on "yes" / "no" · 2 H: 3 s
-
-
-N014 · Hold that thought. By Chapter 3, you will know the October 2026 rule and the one action still permitted.
-> 1 B: Circle "?" on split card on "October 2026"
+N014 · Hold that thought. By chapter three, you'll know the October rule and the one thing still allowed.
+> 1 B: circle "?" on the split card
 
 ## Chapter 1 · Who May Deal and User Protection (~2.9 min)
 
 N015 · Open Tab One: who may deal in derivatives in India?
 > 1 S: Rulebook Tab 1 "Who may deal" opens on "Tab One"
 
+N016 · Section forty-five V of the R-B-I Act: an O-T-C derivative is valid only if one party is R-B-I-regulated.
+> 1 N: "s. 45V RBI Act: valid if ≥ 1 party is RBI, a scheduled bank or another RBI-regulated entity" [F1]
 
-N016 · Under section forty-five V of the RBI Act, an OTC derivative is valid only if at least one party is RBI-regulated.
-> 1 N: "s. 45V RBI Act: ≥ 1 party = market-maker or CCP" on "forty-five V" · [F1]
+N017 · You met the two camps in the futures class: market-makers quote prices and need no underlying; everyone else is a user.
+> 1 N: "Recall: market-maker = quotes prices, no underlying needed · FX: AD Cat-I banks + SPDs as AD Cat-III · Rupee IRD: Scheduled Banks, SPDs, NBFC-UL, EXIM / NABARD / NHB / SIDBI / NaBFID (RIRD 5.1(i)) · everyone else = user" [F2, F3]
 
+N020 · Every user then goes into one of two buckets, retail or non-retail, using the thresholds you just recalled.
+> 1 N: "Users → Retail vs Non-retail · non-retail also: AIFIs, NBFCs, insurers, pension funds, MFs, AIFs, non-resident non-individuals (RMIBD 2.1(ii))" [F4]
 
-N017 · That regulated side is the market-maker, quoting prices to users and other market-makers without needing an underlying risk.
-> 1 N: "Market-maker: quotes prices · no underlying needed" on "market-maker" · [F2]
+N023 · Quick check: can a non-retail company choose to be treated as retail?
+> 1 S: check card "Non-retail → retail: allowed?" · H: 3 s
 
+N024 · Yes, freely. A retail user moves up only on request, and only if the bank is satisfied with its risk management.
+> 1 N: "Opt down: free (RMIBD 2.1(iv)) · Opt up: on request, AD satisfied on risk management (2.1(v))" [F5]
 
-N018 · In forex derivatives, market-makers are Authorised Dealer Category-I banks and Standalone Primary Dealers authorised as Category-III.
-> 1 N: "FX ADs: AD Cat-I banks + AD Cat-III SPDs" on "Category-I" · [F3]
+N025 · Before any deal, a retail user must be told the mid-market mark, the fair middle price, and it goes on the confirmation.
+> 1 N: "Retail: mid-market mark / bid-ask disclosed before the deal + shown in the confirmation (RMIBD 2.4(v))" [F7]
 
+N026 · Non-retail users may also write covered options and take structured products; leveraged ones, as you saw last class, are barred for all.
+> 1 N: "Retail: plain vanilla; options bought only · Non-retail: + covered options, structured · leveraged derivatives: barred (RMIBD 2.2(ii)–(iii))" [F6]
 
-N019 · In rupee interest rate derivatives, market-makers are Scheduled Banks, SPDs, Upper-Layer NBFCs, and five All-India Financial Institutions.
-> 1 N: "IRD market-makers: SCBs · SPDs · NBFC-UL · 5 AIFIs" on "Scheduled Banks" · [F3]
+N027 · Insurers, mutual funds, pension funds and A-I-Fs deal only as far as their own regulators allow.
+> 1 N: "Insurers / MFs / pension funds / AIFs: within their own regulator's permission (IRDAI, SEBI, PFRDA)" [F13]
 
+N028 · Credit default swaps on corporate bonds are allowed too, but never for individuals, and never on a related company.
+> 1 N: "Credit Derivatives Directions 2026: CDS / TRS on eligible corporate bonds & money-market debt · NOT for individuals (4.3.1(vi), 4.3.2(iv)) · retail non-individuals: hedging only · no related-party reference entity (4.5.1(i))" [F14]
 
-N020 · Everyone else is a user, classified by the bank into two buckets: retail or non-retail.
-> 1 N: "Users → Retail vs Non-retail" on "retail" · [F4]
+N029 · Now tab two: protection. Every market-maker needs a Board-approved derivative policy, and a front office kept apart from the back office.
+> 1 S: tab 2 "Protection" · N: "Board policy · CCO + CRO sign-off on new products · front office ≠ back office (MM-OTC 3.2, 4.3, 7.2)" [F8, F12]
 
+N030 · Before a deal, the bank checks suitability, does the product fit the goal, and appropriateness, can this user understand and bear it.
+> 1 N: "Suitability = fits objective & risk appetite · Appropriateness = knowledge, financial ability, risk framework · + Product & Risk Disclosure Statements (MM-OTC 5.1.2–5.1.3)" [F9, F10, F12]
 
-N021 · Non-retail users include AIFIs, NBFCs, insurers, pension funds, mutual funds, AIFs, and non-resident non-individuals.
-> 1 N: "Non-retail: AIFIs · NBFCs · Insurers · PFs · MFs · AIFs · NR non-ind" on "Non-retail" · [F4]
+N031 · Many of you assume these checks apply to every forex forward. That's a classic trap.
+> 1 C: trap card "Wrong: every FX forward needs the checks"
 
-
-N022 · Resident entities also qualify as non-retail with at least five hundred crore net worth or one thousand crore turnover.
-> 1 N: "Resident: ≥ ₹500 cr net worth OR ≥ ₹1,000 cr turnover" on "five hundred crore" · [F4]
-
-
-N023 · Quick check: can an eligible non-retail company opt to be treated as a retail user? Three seconds.
-> 1 H: 3 s on "Three seconds"
-
-
-N024 · Yes — non-retail users may opt down freely; retail users may opt up only if the bank approves their risk capabilities.
-> 1 N: "Opt down: free · Opt up: bank checks risk capability" on "opt down" · [F5]
-
-
-N025 · Retail users get plain-vanilla hedges only, and banks must disclose the mid-market mark before dealing.
-> 1 N: "Retail: plain vanilla + mid-market mark disclosed" on "mid-market mark" · [F6, F7]
-
-
-N026 · Non-retail users can access covered options and structured derivatives, but leveraged derivatives are barred for everyone.
-> 1 N: "Non-retail: structured allowed · NO leveraged derivatives" on "leveraged" · [F6]
-
-
-N027 · Insurers, mutual funds, pension funds, and AIFs may participate only if their own sectoral regulators allow it.
-> 1 N: "Insurers/MFs/PFs/AIFs: own regulator approval needed" on "own sectoral regulators" · [F13]
-
-
-N028 · Single-name credit default swaps on eligible corporate bonds are permitted too, linked to credit risk classes, but never to individuals.
-> 1 N: "CDS/TRS: corporate bonds · NO individuals · no related-party ref" on "individuals" · [F14]
-
-
-N029 · Now Tab Two: user protection. Every market-maker needs a Board-approved derivative policy and physical separation between front and back office.
-> 1 S: Rulebook Tab 2 "Protection" opens · 2 N: "Board policy · CCO+CRO sign-off · Front ≠ Back office" on "Board-approved" · [F8, F12]
-
-
-N030 · Before dealing, banks run product suitability and user appropriateness checks, and issue Product and Risk Disclosure Statements.
-> 1 N: "Suitability (fits goal) + Appropriateness (skill, funds, risk framework)" on "suitability" · [F9, F10, F12]
-
-
-N031 · Many of you assume suitability checks apply to every forex forward. That is a classic trap.
-> 1 C: Trap card "Wrong: every FX forward needs suitability" on "every forex forward"
-
-
-N032 · Pre-trade due diligence is not mandatory for plain-vanilla FX forwards and European FX options up to thirteen months.
-> 1 C: Trap card right side "Right: Exempt up to 13 months" on "thirteen months" · 2 B: Box "13 months" · [F11]
-
+N032 · They don't. Plain-vanilla forex forwards and European forex options up to thirteen months are exempt.
+> 1 C: trap card right side "Right: exempt up to 13 months (MM-OTC 5.1.3)" · B: box "13 months" [F11]
 
 N033 · If a product is unsuitable yet the user insists, the bank must document it and escalate approval on both sides.
 > 1 N: "Unsuitable + user insists → document + escalate both sides" on "escalate" · [F9]
 
+N034 · Pause check for chapter one. Two quick questions.
+> 1 C: pause-check card "Ch 1 Check (2 Qs)"
 
-N034 · Pause check for Chapter 1. Two quick questions.
-> 1 C: Pause Check card "Ch 1 Check (2 Qs)" on "Pause check"
+N035 · First: four hundred crore net worth and nine hundred crore turnover. Retail or non-retail?
+> 1 S: check card "₹400 cr net worth · ₹900 cr turnover → ?" · H: 3 s
 
+N036 · Retail. It misses both tests, five hundred crore net worth and one thousand crore turnover.
+> 1 N: "✓ Retail (₹400 cr < ₹500 cr · ₹900 cr < ₹1,000 cr)" [F4]
 
-N035 · First: what minimum turnover qualifies a resident company as a non-retail user?
-> 1 H: 3 s on "non-retail user"
+N037 · Second: a retail exporter books a six-month plain-vanilla dollar-rupee forward. Is the suitability check mandatory?
+> 1 S: check card "6-month plain-vanilla forward · check mandatory?" · H: 4 s
 
+N038 · No. Plain-vanilla forex forwards up to thirteen months are exempt.
+> 1 N: "✓ Exempt (≤ 13 months)" [F11]
 
-N036 · One thousand crore rupees turnover, or five hundred crore net worth, per latest audited financials.
-> 1 N: "✓ ₹1,000 cr turnover (or ₹500 cr net worth)" on "One thousand crore" · [F4]
-
-
-N037 · Second: a retail exporter books a six-month plain-vanilla USD-INR forward. Is suitability due diligence mandatory?
-> 1 H: 4 s on "mandatory"
-
-
-N038 · No — plain-vanilla FX forwards up to thirteen months are exempt from mandatory pre-trade due diligence.
-> 1 N: "✓ Exempt (tenor ≤ 13 months)" on "thirteen months" · [F11]
-
-
-N039 · One thing to remember: classify every user first, protect retail users, and remember the thirteen-month exemption.
-> 1 B: Underline "classify · protect · 13-month exempt" on "One thing to remember" · 2 M: Add node "Derivatives: rules"
+N039 · One thing to remember: classify the user, protect the retail user, and keep the thirteen-month exemption in mind.
+> 1 B: underline "classify · protect · 13-month exempt" · M: add node "Derivatives: rules"
 
 ## Chapter 2 · Documents, Market Bodies, and Milestones (~2.6 min)
 
-N040 · Moving to Tabs Three and Four. First, recall from Chapter 1: can an individual buy a single-name CDS?
-> 1 H: 3 s on "single-name CDS"
+N040 · Tabs three and four. First, recall from chapter one: can an individual take a credit default swap?
+> 1 S: recall card "Individual + CDS?" · H: 3 s
 
+N041 · No. Market-makers can't offer credit default swaps or total return swaps to individuals.
+> 1 N: "Recall ✓ no CDS / TRS for individuals" [F14]
 
-N041 · No — RBI bars market-makers from offering CDS or TRS contracts to individuals.
-> 1 N: "Recall ✓ No CDS/TRS to individuals" on "No" · [F14]
-
-
-N042 · Tab Three: legal documents. To control legal risk, RBI expects market-makers to use standard contracts like the I-S-D-A Master Agreement.
-> 1 S: Rulebook Tab 3 "Documents (ISDA)" opens · 2 N: "ISDA 2002: legal risk control" on "Master Agreement" · [F15]
-
+N042 · Tab three: documents. To control legal risk, R-B-I expects standard contracts, such as the I-S-D-A Master Agreement.
+> 1 S: tab 3 "Documents" · N: "Legal risk → standard documentation, e.g. ISDA Master Agreement (MM-OTC 6.6)" [F15]
 
 N043 · The I-S-D-A chain has three layers: the printed Master Agreement, the negotiated Schedule, and each trade's Confirmation.
 > 1 N: "3 layers: Master Agreement → Schedule → Confirmation" on "three layers" · [F16]
 
+N044 · Some of you think the Schedule beats the Confirmation when they clash. Let's settle it.
+> 1 C: trap card "Wrong: Schedule beats Confirmation"
 
-N044 · Many classes claim the Schedule beats the Confirmation when they clash. Let's fix that.
-> 1 C: Trap card "Wrong: Schedule beats Confirmation" on "Schedule beats"
-
-
-N045 · Under section one-b of I-S-D-A 2002, the Schedule beats the Master Agreement, and the Confirmation beats both for that trade.
-> 1 C: Trap card right side "Right: Confirmation > Schedule > Master Agreement" on "Confirmation beats both" · 2 B: Circle "Confirmation" · [F17]
-
+N045 · Section one-b of the I-S-D-A agreement: the Schedule beats the printed form, and the Confirmation beats both, for its trade.
+> 1 C: trap card right side "Right: Confirmation > Schedule > Master Agreement (ISDA 2002 s. 1(b))" · B: circle "Confirmation" [F17]
 
 N046 · Picture a lease: standard printed form, custom schedule, and a signed memo for one room's rent.
 > 1 N: "Analogy: form < schedule < trade memo (limit: one trade only)" on "signed memo"
 
-
 N047 · That analogy stops at one trade: a Confirmation overrides the Schedule only for that specific transaction.
 > 1 G: Glow "that specific transaction" on "specific transaction" · [F17]
 
+N048 · Now tab four: three market bodies, FEDAI, FIMMDA and F-B-I-L.
+> 1 S: tab 4 "Market bodies" · N: "FEDAI · FIMMDA · FBIL"
 
-N048 · Now Tab Four: three market bodies — FEDAI, FIMMDA, and FBIL.
-> 1 S: Rulebook Tab 4 "Market Bodies" opens · 2 N: "FEDAI · FIMMDA · FBIL" on "FEDAI"
+N049 · FEDAI, set up in nineteen fifty-eight, is the self-regulatory body of India's forex market and its authorised dealers.
+> 1 N: "FEDAI (1958): forex SRO · rules for inter-bank & customer forex, broker accreditation" [F18]
 
+N050 · FIMMDA, for bonds, money markets and derivatives, came forty years later, in nineteen ninety-eight. Not fifty-eight.
+> 1 C: trap card "FEDAI = 1958 · FIMMDA = 1998 (4 May), not 1958" [F19]
 
-N049 · FEDAI was set up in 1958 as the self-regulatory body for India's forex market and Authorised Dealers.
-> 1 N: "FEDAI (1958): Forex SRO · rules & broker accreditation" on "1958" · [F18]
+N051 · FIMMDA sets market conventions for bonds and rupee derivatives, and accredits brokers in those markets.
+> 1 N: "FIMMDA (1998): bond / money market / derivatives association · conventions, broker accreditation" [F19]
 
+N052 · F-B-I-L was set up in December twenty fourteen by FIMMDA, FEDAI and the Indian Banks' Association, to run benchmarks independently.
+> 1 N: "FBIL (Dec 2014): FIMMDA + FEDAI + IBA · independent benchmark administrator" [F20]
 
-N050 · FIMMDA, for bonds, money markets, and derivatives, was incorporated on four May 1998 — not 1958.
-> 1 C: Trap card "FEDAI = 1958 · FIMMDA = 1998 (not 1958)" on "1998" · [F19]
+N053 · R-B-I regulates it, and its six significant benchmarks include Overnight MIBOR, Modified MIFOR and the dollar-rupee reference rate.
+> 1 N: "FBIL: RBI-authorised benchmark administrator (s. 45W) · significant benchmarks: O/N MIBOR, MMIFOR, USD-INR Reference Rate, T-Bill rates, G-Sec & SDL valuation" [F20]
 
+N054 · Two milestones from the futures class: currency futures began on N-S-E on twenty-nine August two thousand eight.
+> 1 N: "Currency futures, NSE: 29 Aug 2008 · IRF: Jun 2003 (first) · Aug 2009 (relaunch) · Jan 2014 (cash-settled 10-yr), as in the futures class" [F21, F22]
 
-N051 · FIMMDA sets rupee IRD and CDS conventions, accredits IRD brokers, and runs the Credit Derivatives Determinations Committee.
-> 1 N: "FIMMDA (1998): Bond/Money/Deriv SRO · CDDC" on "Determinations Committee" · [F19]
+N055 · Rate futures came back in two thousand nine. And before all this, only forwards existed, until nineteen ninety-eight.
+> 1 C: timeline card "≤ 1998 forwards only · 7 Jul 1999 FRA / IRS · 2003 USD-INR options · 29 Aug 2008 currency futures · 31 Aug 2009 IRF relaunch · 31 Jan 2017 IR options · 1 Jun 2020 banks' IBUs in offshore rupee NDFs" [F38]
 
+N055a · Then came rate swaps in ninety-nine, currency options in two thousand three, and rate options in twenty seventeen.
+> 1 G: timeline dots light in turn [F38]
 
-N052 · FBIL was jointly promoted by FIMMDA, FEDAI, and IBA in December 2014 as India's independent benchmark administrator.
-> 1 N: "FBIL (Dec 2014): promoted by FIMMDA + FEDAI + IBA" on "2014" · [F20]
+N056 · Pause check for chapter two. Two quick questions.
+> 1 C: pause-check card "Ch 2 Check (2 Qs)"
 
+N057 · First: a swap Confirmation clashes with the I-S-D-A Schedule. Which one governs that swap?
+> 1 S: check card "Confirmation vs Schedule?" · H: 3 s
 
-N053 · Regulated by RBI under section forty-five W, FBIL publishes six significant benchmarks including MIBOR, MMIFOR, and the USD-INR Reference Rate.
-> 1 N: "FBIL: RBI-regulated (s. 45W) · MIBOR, MMIFOR, USD-INR Ref" on "forty-five W" · [F20]
+N058 · The Confirmation. Under section one-b, it wins for its own trade.
+> 1 N: "✓ Confirmation (s. 1(b))" [F17]
 
+N059 · Second: which body dates from nineteen fifty-eight, and which publishes the dollar-rupee reference rate?
+> 1 S: check card "1958? · USD-INR reference rate?" · H: 3 s
 
-N054 · Two milestones to know: exchange-traded USD-INR currency futures launched on NSE on twenty-nine August 2008.
-> 1 N: "Milestone: Currency futures on NSE — 29 Aug 2008" on "twenty-nine August 2008" · [F21]
+N060 · FEDAI dates from fifty-eight, and F-B-I-L publishes the reference rate.
+> 1 N: "✓ FEDAI (1958) · FBIL (USD-INR Reference Rate)" [F18, F20]
 
-
-N055 · Interest Rate Futures began in June 2003, relaunched thirty-one August 2009, and cash-settled ten-year G-Sec IRFs arrived December 2013.
-> 1 N: "Milestone: IRF — Jun 2003 · 31 Aug 2009 · Cash-settled Dec 2013" on "thirty-one August 2009" · [F22]
-
-
-N056 · Pause check for Chapter 2. Two quick questions.
-> 1 C: Pause Check card "Ch 2 Check (2 Qs)" on "Pause check"
-
-
-N057 · First: if a swap Confirmation conflicts with the I-S-D-A Schedule, which document governs that swap?
-> 1 H: 3 s on "governs"
-
-
-N058 · The Confirmation, because under section one-b it prevails for that specific transaction.
-> 1 N: "✓ Confirmation (s. 1(b))" on "Confirmation" · [F17]
-
-
-N059 · Second: which body began in 1958, and which publishes the USD-INR Reference Rate?
-> 1 H: 3 s on "Reference Rate"
-
-
-N060 · FEDAI began in 1958, and FBIL publishes the USD-INR Reference Rate.
-> 1 N: "✓ FEDAI (1958) · FBIL (USD-INR Ref Rate)" on "FEDAI" · [F18, F20]
-
-
-N061 · One thing to remember: Confirmation wins the trade, FEDAI is 1958, FIMMDA is 1998, and FBIL runs benchmarks.
-> 1 B: Underline "Confirmation · 1958 · 1998 · benchmarks" on "One thing to remember"
+N061 · One thing to remember: the Confirmation wins its trade, FEDAI fifty-eight, FIMMDA ninety-eight, and F-B-I-L runs the benchmarks.
+> 1 B: underline "Confirmation · 1958 · 1998 · benchmarks"
 
 ## Chapter 3 · The 2025–2026 RBI Changes and FERR (~4.5 min)
 
-N062 · Now Tab Five: the 2025–26 RBI changes. First, quick recall: which three bodies promoted FBIL?
-> 1 S: Rulebook Tab 5 "2026 Changes" opens · 2 H: 3 s on "FBIL"
+N062 · Tab five: this year's changes. Quick recall first: which three bodies set up F-B-I-L?
+> 1 S: tab 5 "2026 changes" · H: 3 s
 
+N063 · FIMMDA, FEDAI and the Indian Banks' Association. Now, back to Mr. Ramesh at Meera's desk.
+> 1 N: "Recall ✓ FIMMDA + FEDAI + IBA" [F20]
 
-N063 · FIMMDA, FEDAI, and IBA. Now return to Mr. Ramesh at our Chennai desk.
-> 1 N: "Recall ✓ FIMMDA + FEDAI + IBA" on "FIMMDA" · [F20]
+N064 · Remember my opening question? He cancelled a forward in November and wants to rebook at a better rate.
+> 1 S: South Bank desk; split card returns
 
+N065 · On ten October twenty twenty-six, R-B-I barred banks from letting users rebook any cancelled rupee forex derivative, deliverable or not.
+> 1 N: "A.P. (DIR) 25, 10 Oct 2026: NO rebooking of a cancelled INR FX derivative, with any AD (RMIBD 2.4(ii))" · B: strike "YES" [F27]
 
-N064 · Remember my opening question? He cancelled an INR-USD forward in November 2026 and asked to rebook at a better rate.
-> 1 S: Return to Chennai desk split card on "opening question"
+N066 · So Meera has to say no. What's still allowed is rolling a contract over on maturity.
+> 1 C: trap card "Rebook after cancelling = BARRED, with any AD · rollover on maturity = ALLOWED (RMIBD 2.4(ii))" [F27]
 
+N067 · The same circular set the no-proof limit at five million dollars, not a hundred million, and added an undertaking against double hedging.
+> 1 C: trap card "Old USD 100 m ✗ → USD 5 m (10 Oct 2026): OTC across all ADs; exchanges, a separate limit across all exchanges · undertaking: not hedged with another AD · documents kept ≥ 2 years (A.P. (DIR) 25)" · B: strike "100 m" [F28, F29]
 
-N065 · On ten October 2026, RBI barred ADs from letting users rebook any cancelled INR forex derivative, deliverable or non-deliverable.
-> 1 N: "10 Oct 2026: NO rebooking of cancelled INR FX derivatives" on "ten October 2026" · 2 B: Strike "YES" · [F27]
+N071 · Rupee non-deliverable contracts go only through banks' I-F-S-C units or standalone primary dealers.
+> 1 N: "INR NDDCs: AD Cat-I banks with an IBU + SPDs (AD Cat-III) only (RMIBD 2.2(vi)) · banks' IBUs in offshore NDFs since 1 Jun 2020 (A.P. (DIR) 23, 27 Mar 2020)" [F23, F38]
 
+N072 · And since twelve October twenty twenty-six, non-residents may use them only for hedging.
+> 1 B: box "HEDGING ONLY" · N: "12 Oct 2026 (A.P. (DIR) 27): INR NDDCs to non-residents = hedging only" [F23]
 
-N066 · So Mr. Ramesh gets a no; however, rolling over an existing contract on maturity is still allowed.
-> 1 C: Trap card "Rebooking cancelled deal = BARRED · Rollover on maturity = ALLOWED" on "rolling over" · [F27]
+N073 · Since twenty April twenty twenty-six, banks can't do rupee forex derivatives with their own related parties.
+> 1 N: "20 Apr 2026 (A.P. (DIR) 07): related-party bar, Ind AS 24 meaning (RMIBD 2.4(vii)(a))" [F24]
 
+N074 · Two exceptions: cancelling or rolling over existing deals, and back-to-back deals for unrelated non-resident users.
+> 1 N: "Exceptions: (1) cancel / roll over existing · (2) back-to-back with non-related non-resident users" [F24]
 
-N067 · On the same day, RBI cut the limit for hedging contracted exposure without proving the underlying.
-> 1 N: "No-proof underlying limit: USD 100 m → USD 5 m" on "cut" · [F28]
+N075 · For reporting, a twenty-character Legal Entity Identifier is already compulsory for every non-individual's O-T-C deal.
+> 1 N: "LEI (20 characters): live for all non-individual OTC deals (G-secs, money market, FX, derivatives; non-derivative FX ≥ USD 1 m)" [F25]
 
+N075a · Banks also report these O-T-C deals to C-C-I-L's trade repository; rupee rate swaps within thirty minutes.
+> 1 N: "OTC FX / IRD / credit derivatives → CCIL Trade Repository (RMIBD Part E; RIRD 5.7(a): IRD within 30 min; novations too)" [F39]
 
-N068 · Cross out USD one hundred million in old notes: the limit is now USD five million.
-> 1 C: Trap card "Old: USD 100 m → New (10 Oct 2026): USD 5 m" on "five million" · 2 B: Strike "100 m" · [F28]
+N076 · The Unique Transaction Identifier, up to fifty-two characters, is issued, and comes into force on one January twenty twenty-seven.
+> 1 C: status badge "UTI (≤ 52 characters): ISSUED (27 Mar 2026), COMING 1 Jan 2027" [F26]
 
+N077 · Two more: on nineteen October, R-B-I deleted the P-V-zero-one cap of zero point two five percent of net worth.
+> 1 C: trap card "Old: gross PV01 of non-option rupee derivatives ≤ 0.25 % of net worth → DELETED 19 Oct 2026 (RBI/2026-27/294)" [F34]
 
-N069 · That USD five million cap applies across all ADs for OTC deals, and separately across all exchanges combined.
-> 1 N: "USD 5 m across ALL ADs (OTC) · USD 5 m across ALL exchanges (ETCD)" on "all exchanges" · [F28]
+N078 · And since twenty-two September, novation, handing a deal to a new counterparty, runs market-maker to market-maker only, never between two users.
+> 1 N: "Novation (RBI/2026-27/263, 22 Sep 2026): transferor & transferee = market-makers · remaining party = user / market-maker / CCP · no user-to-user" [F35]
 
+N079 · It needs the remaining party's consent, the mark-to-market paid upfront, a three-way agreement, and a report to the trade repository.
+> 1 N: "Consent + MTM upfront + tripartite agreement + CCIL-TR" [F36]
 
-N070 · Banks must also take a user undertaking against double-hedging and keep underlying records for at least two years.
-> 1 N: "User undertaking (no double hedge) · Retain docs ≥ 2 years" on "two years" · [F29]
+N080 · Now write this down: the big numerical of this autumn, the Foreign Exchange Risk Reserve, or F-E-R-R.
+> 1 S: reserve jar at RBI labelled "FERR" [F30]
 
+N081 · Since ten October, banks keep twenty percent of the rupee notional, in cash with R-B-I, on certain user hedges.
+> 1 N: "FERR = 20 % of the INR equivalent of the notional · cash with RBI, daily, till the contract ends (A.P. (DIR) 26; RMIBD Sec III para 8)" [F30]
 
-N071 · On non-deliverable INR derivatives: after a brief April 2026 ban was withdrawn on twenty April, RBI tightened non-resident rules in October.
-> 1 N: "12 Oct 2026: INR NDDCs to non-residents = HEDGING ONLY" on "non-resident" · [F23]
+N082 · It applies when a user buys foreign currency against rupees to hedge a current-account payment, such as an import.
+> 1 N: "User FERR: INR contract · user BUYS FC against INR · current-account hedge (not a flow from a capital-account deal, e.g. ECB interest)" [F30, F32]
 
+N082a · October's rule also had a size test: only deals above two million dollars. From the third of December, that line is gone.
+> 1 C: trap card "'Only above USD 2 m' = contracts booked 10 Oct – 3 Dec 2026 · from 3 Dec 2026: any size (A.P. (DIR) 30, RBI/2026-27/320)" · B: strike "> USD 2 m" [F37]
 
-N072 · Since twelve October 2026, ADs may offer INR non-deliverable derivatives to non-residents only for hedging.
-> 1 B: Box "HEDGING ONLY" on "only for hedging" · [F23]
+N082b · Now the reserve applies whatever the size, except on deals with micro and small enterprises.
+> 1 N: "Exempt: deals with Micro & Small Enterprises (MSMED Act 2006) · older contracts keep the old rule till they end · a rollover after 3 Dec 2026 = a fresh contract" [F37]
 
+N083 · Banks also keep it on hedges of their own balance sheet where they buy foreign currency, but not on trading positions.
+> 1 N: "12 Oct 2026 (A.P. (DIR) 27): AD's own A/L hedges buying FC → 20 % FERR · not market-making / proprietary positions (FAQ)" [F31]
 
-N073 · From twenty April 2026, ADs cannot enter INR forex derivatives with related parties under Ind AS twenty-four.
-> 1 N: "20 Apr 2026: Related-party bar (Ind AS 24)" on "related parties" · [F24]
+N084 · F-E-R-R earns no interest, sits on top of C-R-R, doesn't count as high-quality liquid assets, and is reported daily.
+> 1 N: "0 % interest · over and above CRR (same current account) · not HQLA · daily CIMS report by 5 PM" [F33]
 
+N085 · And an exporter selling dollars is outside it altogether: the user has to be buying foreign currency.
+> 1 C: trap card "Exporter SELLING USD = no FERR · the user must BUY FC" [F32]
 
-N074 · Two exceptions apply: cancelling or rolling over existing deals, and back-to-back trades for non-related non-resident users.
-> 1 N: "2 exceptions: (1) cancel/rollover existing · (2) back-to-back non-related NR" on "Two exceptions" · [F24]
+N086 · Let's work one. Ms. Kavitha, a large importer, buys three million dollars forward at eighty-six for machinery, in mid-December.
+> 1 N: "Worked sum (illustrative): Ms. Kavitha, large importer (not MSE) · buys USD 3 m forward @ ₹86 · booked mid-Dec 2026"
 
+N087 · She's buying dollars for a current-account import, and she isn't a small enterprise, so the reserve applies.
+> 1 N: "INR ✓ · buys FC ✓ · current account ✓ · not MSE ✓ → FERR applies, any size" [F30, F37]
 
-N075 · For trade reporting, a twenty-character Legal Entity Identifier is mandatory today for all non-individual OTC trades.
-> 1 N: "LEI (20 chars): mandatory now for non-individual OTC" on "twenty-character" · [F25]
+N088 · Notional first: three million times eighty-six is twenty-five crore eighty lakh rupees.
+> 1 N: "Keys: 3000000 × 86 = 258000000 → ₹25,80,00,000"
 
+N089 · Then times twenty percent: five crore sixteen lakh rupees, in cash with R-B-I.
+> 1 N: "258000000 × 20 % = 51600000 → ₹5,16,00,000 (₹5.16 cr)" · B: box "₹5.16 cr"
 
-N076 · The Unique Transaction Identifier — up to fifty-two characters — was issued in March 2026 and is coming one January 2027.
-> 1 C: Status badge "UTI (≤ 52 chars): ISSUED, COMING 1 Jan 2027" on "coming" · [F26]
+N090 · Commonest slip: still using October's two-million-dollar line. For deals after the third of December, every size counts, on the full notional.
+> 1 C: error card "✗ no FERR below USD 2 m (old line, contracts to 3 Dec 2026) · ✗ 20 % of the excess only (₹1.72 cr) · ✓ 20 % of the FULL notional" [F30, F37]
 
+N091 · Check it another way: twenty percent of three million is six lakh dollars; times eighty-six, again five crore sixteen lakh.
+> 1 N: "Check: 3000000 × 20 % = 600000 × 86 = 51600000 ✓"
 
-N077 · Two more autumn 2026 updates: on nineteen October 2026, RBI deleted the zero-point-two-five percent net worth gross PV01 cap.
-> 1 C: Trap card "Old: Gross PV01 ≤ 0.25% net worth → DELETED 19 Oct 2026" on "deleted" · [F34]
+N092 · Your turn: an importer buys four million dollars at eighty-five fifty for a current-account import. Work out the reserve.
+> 1 N: "Your turn: importer buys USD 4 m @ ₹85.50 · current account · not MSE · FERR = ?" · H: 15 s
 
+N093 · Thirty-four crore twenty lakh notional, so the reserve is six crore eighty-four lakh rupees.
+> 1 N: "4000000 × 85.5 = 342000000 × 20 % = 68400000 → ₹6,84,00,000 ✓"
 
-N078 · And on twenty-two September 2026, RBI consolidated OTC novation rules: market-maker to market-maker only, never between two users.
-> 1 N: "22 Sep 2026 Novation: MM → MM only · NO user-to-user" on "never between two users" · [F35]
+N094 · Pause check for chapter three. Two quick questions.
+> 1 C: pause-check card "Ch 3 Check (2 Qs)"
 
+N095 · First: what's R-B-I's cap today on gross P-V-zero-one in rupee swaps?
+> 1 S: check card "PV01 cap?" · H: 3 s
 
-N079 · Novation requires remaining-party consent, upfront mark-to-market exchange between transferor and transferee, a tripartite agreement, and CCIL reporting.
-> 1 N: "Consent + upfront MTM + tripartite agreement + CCIL-TR" on "upfront" · [F36]
+N096 · None. R-B-I deleted it on nineteen October twenty twenty-six.
+> 1 N: "✓ No cap (deleted 19 Oct 2026)" [F34]
 
+N097 · Second: can two group companies novate a swap directly between themselves?
+> 1 S: check card "User ↔ user novation?" · H: 3 s
 
-N080 · Now write this down: the big new numerical of October 2026 — the Foreign Exchange Risk Reserve, or FERR.
-> 1 S: Reserve jar at RBI appears labelled "FERR · 20% Cash" on "Foreign Exchange Risk Reserve" · [F30]
+N098 · No. Novation moves a deal from one market-maker to another, never from user to user.
+> 1 N: "✓ No (market-maker to market-maker only)" [F35]
 
-
-N081 · From ten October 2026, ADs keep twenty percent of the rupee notional in cash with RBI on qualifying user hedges.
-> 1 N: "FERR = 20% of INR notional · cash with RBI" on "twenty percent" · [F30]
-
-
-N082 · Five user tests must all hold: INR contract, user, user buys foreign currency, notional above USD two million, current-account hedge.
-> 1 N: "User FERR: INR + User + Buys FC + > USD 2 m + Current A/c" on "Five" · [F30]
-
-
-N083 · From twelve October 2026, ADs also keep twenty percent FERR when hedging their own assets and liabilities by buying foreign currency.
-> 1 N: "12 Oct: AD own A/L hedges buying FC → 20% FERR (not trading)" on "own assets" · [F31]
-
-
-N084 · Crucial trap: FERR earns zero interest, sits above CRR, is not HQLA, and is reported daily on CIMS by five PM next day.
-> 1 N: "0% interest · ≠ CRR · ≠ HQLA · CIMS daily by 5 PM T+1" on "zero interest" · [F33]
-
-
-N085 · Exporters selling dollars are exempt, and contracts of USD two million or less are also exempt.
-> 1 C: Trap card "Exporter selling USD = NO FERR · ≤ USD 2 m = NO FERR" on "exempt" · [F30, F32]
-
-
-N086 · Let's work one FERR sum. Ms. Kavitha imports machinery and hedges USD three million at eighty-six rupees. Illustrative figures.
-> 1 N: "Worked sum: Import (buys USD) · USD 3 m · ₹86.00 (illustrative)" on "three million"
-
-
-N087 · All five tests pass: INR, user, buys USD, current account, and three million exceeds two million.
-> 1 N: "5/5 tests pass → FERR applies" on "exceeds" · [F30]
-
-
-N088 · On your calculator, press 3000000 × 86 = for twenty-five crore eighty lakh rupees notional.
-> 1 N: "Calc: 3000000 × 86 = ₹25,80,00,000 (₹25.80 cr)" on "3000000"
-
-
-N089 · Press × 20 % = to get five crore sixteen lakh rupees, or ₹5.16 crore, in cash with RBI.
-> 1 N: "× 20 % = ₹5,16,00,000 (₹5.16 cr)" on "five crore sixteen lakh" · 2 B: Box "₹5.16 cr"
-
-
-N090 · Common mistake: taking twenty percent of only the excess above two million. No — once above two million, FERR hits the full notional.
-> 1 C: Error card "Wrong: 20% of USD 1 m excess · Right: 20% of FULL USD 3 m" on "full notional" · [F30]
-
-
-N091 · Second check: twenty percent of three million is six lakh dollars; 600000 × 86 = ₹5.16 crore. Both match.
-> 1 N: "Check: 20% × 3m = 0.6m × 86 = ₹5.16 cr ✓" on "Both match"
-
-
-N092 · Your turn: an importer hedges USD four million at eighty-five fifty for a current-account import. Compute FERR. Fifteen seconds.
-> 1 N: "Your turn: Import USD 4 m · ₹85.50 · FERR = ?" on "four million" · 2 H: 15 s
-
-
-N093 · Check your answer: 4000000 × 85.5 = ₹34.20 crore; × 20 % = ₹6.84 crore cash with RBI.
-> 1 N: "4000000 × 85.5 × 20% = ₹6,84,00,000 (₹6.84 cr)" on "₹6.84 crore"
-
-
-N094 · Pause check for Chapter 3. Two quick questions.
-> 1 C: Pause Check card "Ch 3 Check (2 Qs)" on "Pause check"
-
-
-N095 · First: what is the current RBI gross PV01 cap on non-option rupee derivatives?
-> 1 H: 3 s on "PV01"
-
-
-N096 · None — RBI deleted the zero-point-two-five percent net worth limit on nineteen October 2026.
-> 1 N: "✓ Deleted on 19 Oct 2026" on "deleted" · [F34]
-
-
-N097 · Second: can two group companies novate an OTC swap directly between themselves?
-> 1 H: 3 s on "themselves"
-
-
-N098 · No — novation replaces one market-maker with another; user-to-user novation is barred.
-> 1 N: "✓ No (MM to MM only)" on "market-maker" · [F35]
-
-
-N099 · One thing to remember: no rebooking, USD five million limit, twenty percent FERR above two million, and PV01 cap deleted.
-> 1 B: Underline "no rebooking · $5m · 20% FERR · PV01 gone" on "One thing to remember" · 2 M: Add node "2026 changes"
+N099 · One thing to remember: no rebooking, five million without proof, a twenty percent reserve on import-side hedges, and no P-V-zero-one cap.
+> 1 B: underline "no rebooking · USD 5 m · 20 % FERR (any size, not MSE) · PV01 gone" · M: add node "2026 changes"
 
 ## Close
 
-N100 · Final mixed check across all three chapters. Three rapid traps.
-> 1 C: Mixed Check card "Final Mixed Check (3 Qs)" on "mixed check"
+N100 · Final mixed check: three quick traps.
+> 1 C: mixed-check card "3 Qs"
 
+N101 · One: an exporter sells five million dollars forward at eighty-six. What's the reserve?
+> 1 S: check card "Exporter sells USD 5 m @ ₹86 · FERR?" · H: 4 s
 
-N101 · One: an exporter sells USD five million forward at eighty-six rupees. What is the FERR?
-> 1 H: 4 s on "FERR"
+N102 · Zero. The reserve applies only when the user buys foreign currency, and an exporter sells it.
+> 1 N: "✓ Zero (exporter sells FC)" [F32]
 
+N103 · Two: the I-S-D-A Schedule says Mumbai business days; the Confirmation says London. Which governs that trade?
+> 1 S: check card "Schedule: Mumbai · Confirmation: London" · H: 3 s
 
-N102 · Zero — FERR applies only when buying foreign currency, never when an exporter sells dollars.
-> 1 N: "✓ Zero (exporter sells FC)" on "Zero" · [F32]
+N104 · London. The Confirmation wins for its own trade.
+> 1 N: "✓ London (Confirmation prevails)" [F17]
 
+N105 · Three: on thirty-one December twenty twenty-six, is the Unique Transaction Identifier compulsory?
+> 1 S: check card "UTI on 31 Dec 2026?" · H: 3 s
 
-N103 · Two: an I-S-D-A Schedule says Mumbai business days, while the Confirmation says London. Which governs that trade?
-> 1 H: 3 s on "governs"
+N106 · Not yet. It starts on one January twenty twenty-seven, while the Legal Entity Identifier is already live.
+> 1 N: "✓ Coming 1 Jan 2027 (LEI live)" [F25, F26]
 
+N107 · Blank branch on our map. Four seconds: name the two nodes we added today.
+> 1 M: blank branch on the Module C map · H: 4 s
 
-N104 · London — the Confirmation prevails over the Schedule for that specific transaction.
-> 1 N: "✓ London (Confirmation prevails)" on "Confirmation" · [F17]
+N108 · First, Derivatives: rules. User classes, the thirteen-month exemption, I-S-D-A precedence, and FEDAI, FIMMDA and F-B-I-L.
+> 1 M: fill node "Derivatives: rules"
 
+N109 · Second, this year's changes: no rebooking, five million dollars, the reserve, related parties, novation, identifiers, and no P-V-zero-one cap.
+> 1 M: fill node "2026 changes"
 
-N105 · Three: is the Unique Transaction Identifier mandatory on thirty-one December 2026?
-> 1 H: 3 s on "mandatory"
+N110 · You can now answer questions on Indian market developments and R-B-I's derivative rules, as at thirty-one December twenty twenty-six.
+> 1 C: "You can now" card "C6.5 · scope: rules, bodies, milestones & 2026 changes (pricing and payoffs: earlier classes)"
 
+N111 · Homework: a large importer buys one and a half million dollars at eighty-seven, in late December. Is there a reserve, and how much?
+> 1 C: homework card "Import hedge USD 1.5 m @ ₹87 · booked late Dec 2026 · not MSE · FERR?" · H: 5 s
 
-N106 · Not yet — it is issued and coming on one January 2027, while the twenty-character LEI is already live.
-> 1 N: "✓ Coming 1 Jan 2027 (LEI is live)" on "one January 2027" · [F25, F26]
+N112 · Next class opens a new module with the bank's balance sheet. Think about it: are customer deposits assets or liabilities?
+> 1 S: preview card "Next: the bank's balance sheet · deposits: asset or liability?"
 
-
-N107 · Now look at the blank branch on our trading-desk mind map. Name the two nodes we added tonight. Four seconds.
-> 1 M: Blank branch on Module C mind map at 10 o'clock · 2 H: 4 s on "Four seconds"
-
-
-N108 · First, Derivatives: rules — user classes, thirteen-month suitability exemption, I-S-D-A precedence, and FEDAI, FIMMDA, and FBIL.
-> 1 M: Fill node "Derivatives: rules" on "Derivatives: rules"
-
-
-N109 · Second, 2026 changes — no rebooking, USD five million cap, FERR, related-party bar, novation, UTI coming, and PV01 cap gone.
-> 1 M: Fill node "2026 changes" on "2026 changes"
-
-
-N110 · You can now handle every sub-topic C6.5 question on Indian market developments and RBI derivative rules as at thirty-one December 2026.
-> 1 C: "You can now" card tied to C6.5 (scope: rules & 2026 changes; not pricing) on "C6.5"
-
-
-N111 · Small homework: draw both nodes from memory, and compute FERR on a USD two-point-five million import hedge at eighty-seven rupees.
-> 1 N: "Homework: Draw 2 nodes + FERR on USD 2.5 m @ ₹87.00" on "two-point-five million"
-
-
-N112 · Next class, we open the bank's full balance sheet: do customer deposits sit on the asset shelf or the liability shelf?
-> 1 S: Preview card "Next: Bank's Balance Sheet — Deposits: Asset or Liability?" on "balance sheet"
-
-
-N113 · That closes our treasury desk and its rulebook. Rest your eyes tonight, and I'll see you in the next class.
-> 1 S: Rulebook closes calmly on desk; end card on "Rest your eyes"
+N113 · [warmly] Rulebook read, and our treasury module is complete. Take a proper break; a fresh module is waiting for you.
+> 1 S: rulebook closes on the desk; end card "See you in the next class"
