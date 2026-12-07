@@ -1,11 +1,11 @@
-# D02 · "The 90-day clock, the crop calendar, and the drawing-power line" · CLASS EDITION (script c2, 2026-12-07, with cue sheet)
-* Status: c2, 2026-12-07 (c1 Gemini draft 2026-11-24; review_c1 ADOPT WITH FIXES, 1 H + 10 M fixed: H1 plain words (short forms hyphenated with full forms, every term one plain line, five confusion points); M1 warm-up answers D01b homework and preview; M2 story to South Bank's Guntur branch (Divya, Sahana, officer Prakash; Subba Rao, Krishna Hardware, Mr. Ravi); M3 erosion jumps only for an account already N-P-A; M4 cane-loan N-P-A date and ageing by dates; M5 "lower of limit and drawing power"; M6 borrower-wise covers the borrower's bonds the bank holds; M7 guarantee shelters the shelf, not the income, and S-M-A two below C-R-I-L-C size; M8 template lines replaced; M9 new greeting / goodbye, provision preview; M10 fact sheet repaired. Lows: L1 book trap card + line N028b; L2 card at N045; L3 no digits spoken; L4 rule card named in full, no dashes in N111; L5 leased-asset card at N028a; L6 card at N081; L7 homework moved to a 31 May due date, practice Q9–Q10 added; L8 header and map_nodes. No Low skipped). Lessons up to 18–20 min (owner, 2026-12-07).
+# D02 · "The 90-day clock, the crop calendar, and the drawing-power line" · CLASS EDITION (script c3, locked, with cue sheet)
+* Status: c3 locked, 2026-12-07 (review_c2 ADOPT; L1–L5 applied: greeting tail dropped, N118 denominator, N084a link, Divya helps with the Guntur year-end review, F1 cites the 1991 report). Earlier: c2, 2026-12-07 (c1 Gemini draft 2026-11-24; review_c1 ADOPT WITH FIXES, 1 H + 10 M fixed: H1 plain words (short forms hyphenated with full forms, every term one plain line, five confusion points); M1 warm-up answers D01b homework and preview; M2 story to South Bank's Guntur branch (Divya, Sahana, officer Prakash; Subba Rao, Krishna Hardware, Mr. Ravi); M3 erosion jumps only for an account already N-P-A; M4 cane-loan N-P-A date and ageing by dates; M5 "lower of limit and drawing power"; M6 borrower-wise covers the borrower's bonds the bank holds; M7 guarantee shelters the shelf, not the income, and S-M-A two below C-R-I-L-C size; M8 template lines replaced; M9 new greeting / goodbye, provision preview; M10 fact sheet repaired. Lows: L1 book trap card + line N028b; L2 card at N045; L3 no digits spoken; L4 rule card named in full, no dashes in N111; L5 leased-asset card at N028a; L6 card at N081; L7 homework moved to a 31 May due date, practice Q9–Q10 added; L8 header and map_nodes. No Low skipped). Lessons up to 18–20 min (owner, 2026-12-07).
 * Plan: course/bfm/D/plans_D.md §D02 (v3 additions (1)–(3)). Course order v4: D01b → D02 → D03 → D04.
 * Syllabus: D3.1 (Asset classification, with the income-recognition part of the IRACP Directions).
 * Facts: research/bfm/facts/D3.1_D02.md ([F1]–[F39], with a-rows F6a, F13a, F14a, F15a, F36a). Sums: numericals.md, each solved two ways. Practice: practice.md. Map nodes: map_nodes.md.
 * Rule version (opening card): "RBI (Commercial Banks – Income Recognition, Asset Classification and Provisioning) Directions, 2025 (updated 1 Oct 2026) · RBI (Commercial Banks – Resolution of Stressed Assets) Directions, 2025 (updated 1 Oct 2026) · RBI (Commercial Banks – Asset Classification, Provisioning and Income Recognition) Directions, 2026 (ECL; issued 27 Apr 2026, in force 1 Apr 2027: issued, coming) · as at 31 December 2026".
-* Greeting / goodbye (new, checked against greetings.md): greeting "Loan accounts, as promised, and today the calendar decides which shelf each one sits on. Glad you are here, everyone." (picks up D01b's "we meet again over loan accounts"); goodbye "That is the calendar every loan lives by, from the first missed day to the loss shelf. Keep your dates exact; provisions are waiting."
-* Story: South Bank's Guntur branch (illustrative; continues D01 / D01b). On 31 March, year-end, Divya (branch manager, D01) takes Sahana (new officer, never worked in a bank) to Guntur, where officer Prakash has three unpaid accounts: (1) farmer Subba Rao's sugarcane crop loan (18-month season, unpaid 7 months since 31 August); (2) Krishna Hardware's cash credit (limit ₹20 lakh, drawing power ₹18 lakh, balance ₹19 lakh continuously for 101 days since 20 December); (3) Mr. Ravi's credit card (minimum amount due unpaid 106 days past the statement due date, 15 December). Sahana asks the plain-words questions. All names, amounts and dates illustrative.
+* Greeting / goodbye (new, checked against greetings.md): greeting "Loan accounts, as promised, and today the calendar decides which shelf each one sits on." (picks up D01b's "we meet again over loan accounts"); goodbye "That is the calendar every loan lives by, from the first missed day to the loss shelf. Keep your dates exact; provisions are waiting."
+* Story: South Bank's Guntur branch (illustrative; continues D01 / D01b; Divya helps with the Guntur year-end review). On 31 March, year-end, Divya (branch manager, D01) takes Sahana (new officer, never worked in a bank) to Guntur, where officer Prakash has three unpaid accounts: (1) farmer Subba Rao's sugarcane crop loan (18-month season, unpaid 7 months since 31 August); (2) Krishna Hardware's cash credit (limit ₹20 lakh, drawing power ₹18 lakh, balance ₹19 lakh continuously for 101 days since 20 December); (3) Mr. Ravi's credit card (minimum amount due unpaid 106 days past the statement due date, 15 December). Sahana asks the plain-words questions. All names, amounts and dates illustrative.
 * Confusion points (spoon-fed): (a) counting the day-end dates: exact days, not months; 29 June, not 30 June (N046–N053); (b) cash credit / overdraft: the lower of limit and drawing power is the ceiling; no S-M-A zero; the three out-of-order tests, including "under the limit but still N-P-A" (N042–N043, N058–N059, N071–N078, N088–N089); (c) crop seasons vs ninety days: two seasons short, one season long; who qualifies; when the cane loan actually turns N-P-A (N063–N070, N118–N119); (d) erosion denominators (half of the last assessed value; ten per cent of the loan), and only for an account already N-P-A (N101–N109); (e) ageing by dates: sub-standard up to twelve months, then doubtful, D-one counted from the day it became doubtful (N097–N099c, N113–N114).
 * Holds: questions at least 3 s; one-step sums 8 s; "your turn" 15 s; map 5 s.
 * Say it right: short forms written hyphenated in the script (N-P-A, S-M-A, E-M-I, C-R-I-L-C, S-L-B-C, S-N-F-A, E-C-L); say_it_right.py writes them plain. "S-M-A zero / one / two" and "D-one / D-two / D-three" in words. Spoken in full, never as letters: drawing power, cash credit, overdraft, the asset classification rules (cards may keep DP / CC / OD / IRACP).
@@ -18,7 +18,7 @@
 
 ## Warm-up
 
-N001 · [warmly] Loan accounts, as promised, and today the calendar decides which shelf each one sits on. Glad you are here, everyone.
+N001 · [warmly] Loan accounts, as promised, and today the calendar decides which shelf each one sits on.
 > 0 C: rule-version card (IRACP Directions 2025 updated 1 Oct 2026 · Resolution of Stressed Assets Directions 2025 updated 1 Oct 2026 · Asset Classification, Provisioning and Income Recognition Directions 2026 (ECL): issued, coming, in force 1 Apr 2027 · as at 31 Dec 2026) [F3, F38] · 1 S: notebook page; title "Standard, SMA, NPA: the loan calendar"
 
 
@@ -55,7 +55,7 @@ N010 · No. A term loan turns N-P-A only after more than ninety days overdue. At
 
 ## Chapter 1 · The ninety-day idea, income recognition, and SNFA
 
-N011 · Thirty-first March, year-end. Divya takes Sahana to South Bank's Guntur branch, where officer Prakash has three unpaid accounts. All names and figures are illustrative.
+N011 · Thirty-first March, year-end. Divya, helping with the year-end review, takes Sahana to South Bank's Guntur branch, where officer Prakash has three unpaid accounts.
 > 1 S: Guntur branch desk, Prakash with three folders (labelled "Illustrative")
 
 
@@ -397,7 +397,7 @@ N084 · Reporting him late to the credit bureaus, or charging a late fee, must w
 > 1 N: "Card: report to CIC / late fee only when > 3 d overdue" [F29]
 
 
-N084a · Credit bureaus keep everyone's loan record. But the ninety days count from the due date.
+N084a · Credit bureaus keep everyone's loan record. Still, the ninety days count from the due date itself.
 > 1 N: "Days past due count from the payment due date" [F29]
 
 
@@ -543,7 +543,7 @@ N117 · In short: twelve months sub-standard, then doubtful; a security collapse
 
 ## Close
 
-N118 · Mixed check. One: a paddy loan, one season overdue. Two: a card, ninety-five days unpaid. Three: an N-P-A whose security is now seven per cent.
+N118 · Mixed check: a paddy loan one season overdue; a card unpaid ninety-five days; an N-P-A whose security is worth seven per cent of the loan.
 > 1 C: mixed check "1. Paddy, 1 season · 2. Card 95 d · 3. NPA, security 7% of loan" · 2 H: 5 s
 
 
