@@ -5,7 +5,9 @@ is leaving and text that is arriving are both on screen in the same place.
 Usage: python3 tools/video/card_overlap.py <frames_dir> <timeline.json> [step_seconds=0.5] [min_pixels=40]
 For frames f0, f1, f2 (one step apart): leaving = ink in f0 and not in f2, arriving = ink in f2 and not in f0; at f1 the
 leaving and arriving ink that is still drawn is widened by 3 px, and their overlap is counted. A clean crossfade in
-another part of the page, or a card that fades out before the next fades in, scores near zero.
+another part of the page, or a card that fades out before the next fades in, scores near zero. At a 0.5 s step the
+template's normal 0.6 s scene crossfade (XF = 18) also shows up when old and new content share a place; read the list
+for moments of 1.5 s or more, and look at the frames.
 """
 import glob, json, os, sys
 import numpy as np
