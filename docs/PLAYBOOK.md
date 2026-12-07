@@ -277,6 +277,23 @@ evening want to feel someone is *talking to them*. From A1 v3 on, every script f
   phone). With one voice
   each part is a single block; the tool still supports multi-speaker turns if a lesson ever needs them. ElevenLabs
   v3 expression tags (`[chuckles]`) are allowed sparingly; the page can strip them for other models.
+- **2026-12-07: the Gemini handoff polish spec (Drive `_gemini/CAIIB_BFM_Claude_Handoff_Polish_Spec`), and what the
+  owner kept.** The spec asked for parts of at most 3,500 characters, R-B-I-style letter spelling, and stripped tags.
+  Built (`tools/voice/say_it_right.py`, `voice_lint.py`, `rebuild_class_voice.py`, `voice_blocks.py --chapters`),
+  then the owner corrected two of them the same day: **parts stay 9,000–10,000** ("ElevenLabs generates well, no
+  problem"), and **acronyms are written plain** ("R-B-I … our audio speaks R space B space I, then it feels robotic,
+  missing naturality"): the sanitiser now collapses C-C-I-L → CCIL, keeping the hyphens only where the plain letters
+  read as an English word (AS seventeen, FAR, ERIC, US). Kept: tags and dashes out of the paste text, wrapping quotes
+  dropped, Form VIII → Form eight, bps → basis points, respellings (FAY-ma, MY-bor) untouched, the lint gate with
+  `--fresh`. Spec claims found already true: hold silences from `H:` cues were already opened by `flow_voice.py`.
+- **2026-12-07, the owner: "sameness is the main problem … should not feel boring, generic AI tic … student already
+  might know something, we don't need to explain that much regular things; what is important and confusing, spoon-feed
+  them."** `tools/voice/sameness.py` measured the template across the 41 locked A and C scripts: "Pause check for
+  chapter N" 73 %, "If you remember one thing from chapter N" 54 %, "Many of you think" 49 %, "see you in the next
+  class" 46 %, "Now the map, from memory" 44 %, "Chapter N. First, from chapter N−1" 39 %. Rule written into the lesson
+  spec ("Natural, not a template"): do the moves in the lesson's own words, vary openings and closes, depth follows
+  confusion. Pilot: C06 c3.1 (21 transition lines reworded; no fact, number or line id changed); its shared phrases
+  fell to topic words only (dates, CCIL).
 
 ## 5c. The v2 look: a notebook that is drawn, and a map that grows (owner, 2026-11-19)
 Owner on the Incoterms r1 cut: "voice is fine, but visuals look too plain; need more refinement; and what about mind
