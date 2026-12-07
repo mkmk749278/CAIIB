@@ -1,5 +1,5 @@
 # C07 · "Fencing the trading desk: treasury risk, capital, and investment rules" · CLASS EDITION (script c4, with cue sheet)
-* Status: **c4.1 (2026-12-07, cue sheet only, no spoken line changed): on-screen cards shortened for a phone after the silent v4 render review (N019d, N020c, N027a, N072, N073, N083, N091); circulars and paragraph numbers stay in the fact sheet, not on screen; N068c shows how the matched part pairs across zones.** **c4 LOCKED (2026-12-07): plain-words pilot; review_c4 ADOPT WITH FIXES (1 H · 5 M · 10 L), H1 (₹8.5 crore, not ₹85 crore), M1–M5 and L1–L6, L8–L10 fixed as worded (L7 optional, skipped for length; L5 partly: yield, Board, issuer, NAV done; Basel, position left on cards).** Earlier: **c2** (2026-12-06): review c1 fixes applied (trading book = HFT since 1 Apr 2024; South Bank story with Meera dealing and Farhan in Mid-Office; stop-loss trigger sum answers "at what number"; Chapters 1–2 turned into recall of C01b / B09; exposure kinds; market vs credit-risk limits; new greeting / goodbye; C08 hand-over). Re-review c2 ADOPT WITH FIXES (0 H · 1 M · 8 L), all fixed: **c3 LOCKED** (2026-12-06).
+* Status: **c4.2 (2026-12-07): from a fresh-chat student review (Gemini, read as a lead): N020e defines daylight and overnight limits before N021 asks about them; N043 glosses Deutsche marks; N068 split into short spoken steps; N073 no longer points to a card line that c4.1 removed, and says the 2027 rules are issued and coming. Its two fact doubts were wrong (trading book = HFT only since 1 Apr 2024, RBI/2023-24/128 read in full; IFR discontinued for commercial banks from 18 May 2026, RBI/2026-27/83 read in full).** **c4.1 (2026-12-07, cue sheet only, no spoken line changed): on-screen cards shortened for a phone after the silent v4 render review (N019d, N020c, N027a, N072, N073, N083, N091); circulars and paragraph numbers stay in the fact sheet, not on screen; N068c shows how the matched part pairs across zones.** **c4 LOCKED (2026-12-07): plain-words pilot; review_c4 ADOPT WITH FIXES (1 H · 5 M · 10 L), H1 (₹8.5 crore, not ₹85 crore), M1–M5 and L1–L6, L8–L10 fixed as worded (L7 optional, skipped for length; L5 partly: yield, Board, issuer, NAV done; Basel, position left on cards).** Earlier: **c2** (2026-12-06): review c1 fixes applied (trading book = HFT since 1 Apr 2024; South Bank story with Meera dealing and Farhan in Mid-Office; stop-loss trigger sum answers "at what number"; Chapters 1–2 turned into recall of C01b / B09; exposure kinds; market vs credit-risk limits; new greeting / goodbye; C08 hand-over). Re-review c2 ADOPT WITH FIXES (0 H · 1 M · 8 L), all fixed: **c3 LOCKED** (2026-12-06).
 * Plan: course/bfm/C/plans_C.md §C07 (v3 depth pass; 7 v3 additions covered). Course order v4: C06 → C07 → C08.
 * Syllabus: C5.1 (supervision and control of treasury), C5.2 (market risk and credit risk), C5.3 (VaR use on the desk), C2.3 (investment classification, valuation, and IFR).
 * Facts: `research/bfm/facts/C5.1-C5.3_C07.md` (rows cited as [F1]–[F39]). Sums: `numericals.md`. Practice: `practice.md`. Map nodes: `map_nodes.md`.
@@ -138,6 +138,11 @@ N020b · Second, the Aggregate Gap Limit, for mismatched dates: dollars coming i
 N020c · The Board fixes both and informs R-B-I. No prior approval is needed.
 > 1 C: card "Board approves both → informs RBI · 'RBI pre-approves' ✗" [F5, F8, F9] (NOP-INR ≤ USD 100 mn is C01b's; not on this card)
 
+N020e · Each desk also has a daylight limit, for positions held during the working day.
+
+N020f · And an overnight limit, for whatever is still open when the day closes.
+> 1 S: sun and moon icons drawn in [F7]
+
 N021 · Think about it: the daylight limit or the overnight limit, which is larger?
 > 1 S: sun icon vs moon icon · H: 3 s
 
@@ -209,7 +214,7 @@ N041c · Now the loss is the whole eight crore fifty lakh, the full principal. R
 N042 · Why does this happen? Time zones. Picture two clocks: Frankfurt in the afternoon, New York still early morning.
 > 1 S: two clocks: "Frankfurt 15:30 CET · 26 Jun 1974" and "New York morning" [F17]
 
-N043 · On twenty-six June nineteen seventy-four, regulators closed Bankhaus Herstatt after it received Deutsche marks, before paying US dollars.
+N043 · On twenty-six June nineteen seventy-four, regulators closed Bankhaus Herstatt after it received Deutsche marks, Germany's currency then, before paying US dollars.
 > 1 N: "Herstatt / time-zone risk: paid one leg, counter-leg defaulted → full principal lost" [F17]
 
 N044 · So settlement risk is also called Herstatt risk. The cure is C-L-S, Continuous Linked Settlement: both currencies are paid together, or neither is.
@@ -292,7 +297,9 @@ N065a · But two different bonds never move exactly together. That leftover risk
 N067 · Horizontal disallowance is across boxes and zones. Short-term and long-term rates do not always move together, so matching across boxes also gets a charge.
 > 1 C: card "Horizontal disallowance (yield-curve risk): Within Z1 40%, Z2 30%, Z3 30% · Adjacent 40% · Z1–Z3 100%" [F25]
 
-N068 · Write this down: within Zone One forty, within Zones Two and Three thirty, adjacent zones forty, Zone One against Zone Three one hundred.
+N068 · Write this down, slowly. Inside Zone One, forty per cent. Inside Zone Two, or inside Zone Three, thirty.
+
+N068d · Between neighbouring zones, forty. Zone One against Zone Three, the full hundred.
 > 1 B: underline "40 / 30 / 30 · 40 · 100" [F25]
 
 N068a · Easy way to hold it: the further apart the zones, the bigger the charge. Zone One against Three is the full hundred.
@@ -316,7 +323,9 @@ N071 · Now a rule issued but not yet in force: R-B-I's Market Risk Directions t
 N072 · Old answer to avoid: since April twenty twenty-four, the capital trading book is H-F-T, Held for Trading, alone. Adding A-F-S, Available for Sale, is old.
 > 1 C: trap card "Trading book (capital) = HFT only since 1 Apr 2024 ✓ · 'HFT + AFS' ✗ (old)" [F26] (RBI/2023-24/128; kept by MR26 para 6: fact sheet, not on screen)
 
-N073 · The coming rules also put forex risk on both books, among other changes on the card.
+N073 · The coming rules also put forex risk, gold included, on both books.
+
+N073a · For the exam, know them as issued and coming; the rules in force are the ones you just learned.
 > 1 N: "Coming 1 Apr 2027: forex (and gold) risk on BOTH books" [F26] (other changes, MR26 paras 11, 26(2), 64: fact sheet, not on screen)
 
 N074 · Check yourself. One: what risk does the five per cent vertical disallowance capture?

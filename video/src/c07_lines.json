@@ -1,6 +1,6 @@
 {
  "fps": 30,
- "durationInFrames": 35509,
+ "durationInFrames": 36175,
  "voice": null,
  "estimated": true,
  "gaps": [
@@ -49,127 +49,127 @@
   {
    "kind": "hold",
    "after": "N021",
-   "start": 11053,
+   "start": 11398,
    "dur": 90
   },
   {
    "kind": "hold",
    "after": "N031",
-   "start": 12061,
+   "start": 12406,
    "dur": 90
   },
   {
    "kind": "hold",
    "after": "N033",
-   "start": 12496,
+   "start": 12841,
    "dur": 90
   },
   {
    "kind": "hold",
    "after": "N035",
-   "start": 12853,
+   "start": 13198,
    "dur": 90
   },
   {
    "kind": "hold",
    "after": "N047",
-   "start": 17344,
+   "start": 17725,
    "dur": 90
   },
   {
    "kind": "hold",
    "after": "N048",
-   "start": 17613,
+   "start": 17994,
    "dur": 90
   },
   {
    "kind": "hold",
    "after": "N049",
-   "start": 17953,
+   "start": 18334,
    "dur": 90
   },
   {
    "kind": "hold",
    "after": "N056",
-   "start": 19855,
+   "start": 20236,
    "dur": 90
   },
   {
    "kind": "hold",
    "after": "N057",
-   "start": 20232,
+   "start": 20613,
    "dur": 90
   },
   {
    "kind": "hold",
    "after": "N059",
-   "start": 20829,
+   "start": 21210,
    "dur": 90
   },
   {
    "kind": "hold",
    "after": "N061",
-   "start": 21276,
+   "start": 21657,
    "dur": 90
   },
   {
    "kind": "hold",
    "after": "N068b",
-   "start": 24374,
+   "start": 24849,
    "dur": 240
   },
   {
    "kind": "hold",
    "after": "N069",
-   "start": 25114,
+   "start": 25590,
    "dur": 240
   },
   {
    "kind": "hold",
    "after": "N074",
-   "start": 26559,
+   "start": 27225,
    "dur": 90
   },
   {
    "kind": "hold",
    "after": "N075",
-   "start": 26840,
+   "start": 27505,
    "dur": 90
   },
   {
    "kind": "hold",
    "after": "N077",
-   "start": 27280,
+   "start": 27946,
    "dur": 90
   },
   {
    "kind": "hold",
    "after": "N085",
-   "start": 29316,
+   "start": 29982,
    "dur": 240
   },
   {
    "kind": "hold",
    "after": "N096",
-   "start": 32584,
+   "start": 33250,
    "dur": 90
   },
   {
    "kind": "hold",
    "after": "N097",
-   "start": 32913,
+   "start": 33579,
    "dur": 90
   },
   {
    "kind": "hold",
    "after": "N099",
-   "start": 33594,
+   "start": 34260,
    "dur": 150
   },
   {
    "kind": "hold",
    "after": "N101",
-   "start": 34137,
+   "start": 34803,
    "dur": 300
   }
  ],
@@ -3680,10 +3680,140 @@
    ]
   },
   {
+   "id": "N020e",
+   "speaker": "teacher",
+   "text": "Each desk also has a daylight limit, for positions held during the working day.",
+   "start": 10897,
+   "dur": 168,
+   "hold": 0,
+   "audio": null,
+   "words": [
+    [
+     "Each",
+     0
+    ],
+    [
+     "desk",
+     10
+    ],
+    [
+     "also",
+     21
+    ],
+    [
+     "has",
+     31
+    ],
+    [
+     "a",
+     40
+    ],
+    [
+     "daylight",
+     44
+    ],
+    [
+     "limit,",
+     63
+    ],
+    [
+     "for",
+     78
+    ],
+    [
+     "positions",
+     86
+    ],
+    [
+     "held",
+     107
+    ],
+    [
+     "during",
+     118
+    ],
+    [
+     "the",
+     132
+    ],
+    [
+     "working",
+     141
+    ],
+    [
+     "day.",
+     158
+    ]
+   ]
+  },
+  {
+   "id": "N020f",
+   "speaker": "teacher",
+   "text": "And an overnight limit, for whatever is still open when the day closes.",
+   "start": 11076,
+   "dur": 156,
+   "hold": 0,
+   "audio": null,
+   "words": [
+    [
+     "And",
+     0
+    ],
+    [
+     "an",
+     9
+    ],
+    [
+     "overnight",
+     15
+    ],
+    [
+     "limit,",
+     37
+    ],
+    [
+     "for",
+     52
+    ],
+    [
+     "whatever",
+     61
+    ],
+    [
+     "is",
+     80
+    ],
+    [
+     "still",
+     87
+    ],
+    [
+     "open",
+     100
+    ],
+    [
+     "when",
+     110
+    ],
+    [
+     "the",
+     121
+    ],
+    [
+     "day",
+     130
+    ],
+    [
+     "closes.",
+     139
+    ]
+   ]
+  },
+  {
    "id": "N021",
    "speaker": "teacher",
    "text": "Think about it: the daylight limit or the overnight limit, which is larger?",
-   "start": 10897,
+   "start": 11242,
    "dur": 156,
    "hold": 90,
    "audio": null,
@@ -3746,7 +3876,7 @@
    "id": "N022",
    "speaker": "teacher",
    "text": "Daylight. By day dealers watch and can close positions; overnight, markets abroad move while nobody watches.",
-   "start": 11154,
+   "start": 11499,
    "dur": 192,
    "hold": 0,
    "audio": null,
@@ -3821,7 +3951,7 @@
    "id": "N027",
    "speaker": "teacher",
    "text": "Exposure ceilings cover the other parties and the brokers. A broker is a middleman who brings buyer and seller together for a fee.",
-   "start": 11356,
+   "start": 11701,
    "dur": 276,
    "hold": 0,
    "audio": null,
@@ -3924,7 +4054,7 @@
    "id": "N027a",
    "speaker": "teacher",
    "text": "One broker may get at most five per cent of a year's brokered deals. Primary Dealers, the specialist government-bond firms, are exempt.",
-   "start": 11643,
+   "start": 11988,
    "dur": 264,
    "hold": 0,
    "audio": null,
@@ -4023,7 +4153,7 @@
    "id": "N031",
    "speaker": "teacher",
    "text": "Check yourself. One: who approves stop-loss triggers and the Aggregate Gap Limit?",
-   "start": 11917,
+   "start": 12262,
    "dur": 144,
    "hold": 90,
    "audio": null,
@@ -4082,7 +4212,7 @@
    "id": "N032",
    "speaker": "teacher",
    "text": "The Board and its Risk Management Committee. Not dealers, and no prior Reserve Bank approval.",
-   "start": 12162,
+   "start": 12507,
    "dur": 180,
    "hold": 0,
    "audio": null,
@@ -4153,7 +4283,7 @@
    "id": "N033",
    "speaker": "teacher",
    "text": "Two: does the five per cent broker cap apply to Primary Dealers?",
-   "start": 12352,
+   "start": 12697,
    "dur": 144,
    "hold": 90,
    "audio": null,
@@ -4212,7 +4342,7 @@
    "id": "N034",
    "speaker": "teacher",
    "text": "No, Primary Dealers are exempt. The Board sets the fence; Mid-Office watches it.",
-   "start": 12597,
+   "start": 12942,
    "dur": 156,
    "hold": 0,
    "audio": null,
@@ -4275,7 +4405,7 @@
    "id": "N035",
    "speaker": "teacher",
    "text": "Now sort the desk's risks.",
-   "start": 12793,
+   "start": 13138,
    "dur": 60,
    "hold": 90,
    "audio": null,
@@ -4306,7 +4436,7 @@
    "id": "N037",
    "speaker": "teacher",
    "text": "Market risk is loss because market prices move: interest rates, exchange rates, bond prices and share prices.",
-   "start": 12954,
+   "start": 13299,
    "dur": 204,
    "hold": 0,
    "audio": null,
@@ -4385,7 +4515,7 @@
    "id": "N037c",
    "speaker": "teacher",
    "text": "Credit risk is different. It is loss because the other party does not pay.",
-   "start": 13168,
+   "start": 13513,
    "dur": 168,
    "hold": 0,
    "audio": null,
@@ -4452,7 +4582,7 @@
    "id": "N037a",
    "speaker": "teacher",
    "text": "Each has its own limits. Open-position and stop-loss limits control market risk. Counterparty and settlement limits control credit risk.",
-   "start": 13347,
+   "start": 13692,
    "dur": 228,
    "hold": 0,
    "audio": null,
@@ -4539,7 +4669,7 @@
    "id": "N037b",
    "speaker": "teacher",
    "text": "Exchange-rate risk comes three ways: transaction, a deal not yet settled; translation, restating overseas books in rupees; and economic, future earnings.",
-   "start": 13585,
+   "start": 13930,
    "dur": 252,
    "hold": 0,
    "audio": null,
@@ -4634,7 +4764,7 @@
    "id": "N038",
    "speaker": "teacher",
    "text": "Liquidity risk has two sides. Funding liquidity: cash runs short. Market liquidity: you want to sell, but there is no buyer at a fair price.",
-   "start": 13848,
+   "start": 14193,
    "dur": 300,
    "hold": 0,
    "audio": null,
@@ -4745,7 +4875,7 @@
    "id": "N039",
    "speaker": "teacher",
    "text": "Market risk splits in two. General risk hits the whole market. Specific risk hits one issuer, the company behind one bond.",
-   "start": 14158,
+   "start": 14503,
    "dur": 252,
    "hold": 0,
    "audio": null,
@@ -4840,7 +4970,7 @@
    "id": "N039a",
    "speaker": "teacher",
    "text": "In exam words: general is systematic, specific is unsystematic.",
-   "start": 14421,
+   "start": 14766,
    "dur": 108,
    "hold": 0,
    "audio": null,
@@ -4887,7 +5017,7 @@
    "id": "N040",
    "speaker": "teacher",
    "text": "Now the part that confuses most people: two credit risks on the desk, pre-settlement risk and settlement risk. Let's take one deal through both.",
-   "start": 14539,
+   "start": 14884,
    "dur": 288,
    "hold": 0,
    "audio": null,
@@ -4994,7 +5124,7 @@
    "id": "N040a",
    "speaker": "teacher",
    "text": "South Bank agrees to buy one million dollars at eighty-five, to be settled in one month.",
-   "start": 14838,
+   "start": 15183,
    "dur": 192,
    "hold": 0,
    "audio": null,
@@ -5069,7 +5199,7 @@
    "id": "N041",
    "speaker": "teacher",
    "text": "Pre-settlement risk: the other bank fails before settlement day. Nothing has been paid. South Bank simply buys the dollars again in the market.",
-   "start": 15040,
+   "start": 15385,
    "dur": 276,
    "hold": 0,
    "audio": null,
@@ -5172,7 +5302,7 @@
    "id": "N041a",
    "speaker": "teacher",
    "text": "If the rate is now eighty-six, the loss is one rupee on a million dollars: ten lakh rupees. That is the replacement cost.",
-   "start": 15327,
+   "start": 15672,
    "dur": 276,
    "hold": 0,
    "audio": null,
@@ -5275,7 +5405,7 @@
    "id": "N041b",
    "speaker": "teacher",
    "text": "Settlement risk is worse. On settlement day South Bank pays eight crore fifty lakh rupees, and the dollars never arrive.",
-   "start": 15613,
+   "start": 15958,
    "dur": 240,
    "hold": 0,
    "audio": null,
@@ -5366,7 +5496,7 @@
    "id": "N041c",
    "speaker": "teacher",
    "text": "Now the loss is the whole eight crore fifty lakh, the full principal. Replacement cost for one, full principal for the other.",
-   "start": 15864,
+   "start": 16209,
    "dur": 264,
    "hold": 0,
    "audio": null,
@@ -5465,7 +5595,7 @@
    "id": "N042",
    "speaker": "teacher",
    "text": "Why does this happen? Time zones. Picture two clocks: Frankfurt in the afternoon, New York still early morning.",
-   "start": 16138,
+   "start": 16483,
    "dur": 216,
    "hold": 0,
    "audio": null,
@@ -5547,9 +5677,9 @@
   {
    "id": "N043",
    "speaker": "teacher",
-   "text": "On twenty-six June nineteen seventy-four, regulators closed Bankhaus Herstatt after it received Deutsche marks, before paying U-S dollars.",
-   "start": 16365,
-   "dur": 216,
+   "text": "On twenty-six June nineteen seventy-four, regulators closed Bankhaus Herstatt after it received Deutsche marks, Germany's currency then, before paying U-S dollars.",
+   "start": 16710,
+   "dur": 252,
    "hold": 0,
    "audio": null,
    "words": [
@@ -5567,11 +5697,11 @@
     ],
     [
      "nineteen",
-     30
+     29
     ],
     [
      "seventy-four,",
-     44
+     43
     ],
     [
      "regulators",
@@ -5579,51 +5709,63 @@
     ],
     [
      "closed",
-     82
+     81
     ],
     [
      "Bankhaus",
-     93
+     92
     ],
     [
      "Herstatt",
-     107
+     106
     ],
     [
      "after",
-     121
+     120
     ],
     [
      "it",
-     131
+     129
     ],
     [
      "received",
-     135
+     134
     ],
     [
      "Deutsche",
-     149
+     148
     ],
     [
      "marks,",
-     163
+     161
+    ],
+    [
+     "Germany's",
+     172
+    ],
+    [
+     "currency",
+     187
+    ],
+    [
+     "then,",
+     201
     ],
     [
      "before",
-     174
+     211
     ],
     [
      "paying",
-     185
+     221
     ],
     [
      "U-S",
-     196
+     232
     ],
     [
      "dollars.",
-     202
+     238
     ]
    ]
   },
@@ -5631,7 +5773,7 @@
    "id": "N044",
    "speaker": "teacher",
    "text": "So settlement risk is also called Herstatt risk. The cure is CLS, Continuous Linked Settlement: both currencies are paid together, or neither is.",
-   "start": 16591,
+   "start": 16972,
    "dur": 276,
    "hold": 0,
    "audio": null,
@@ -5734,7 +5876,7 @@
    "id": "N046",
    "speaker": "teacher",
    "text": "A company bond carries two risks: rates move, or the company doesn't pay. Its yield is government yield plus a margin, the credit spread.",
-   "start": 16878,
+   "start": 17259,
    "dur": 288,
    "hold": 0,
    "audio": null,
@@ -5841,7 +5983,7 @@
    "id": "N047",
    "speaker": "teacher",
    "text": "Sort these. First: the rupee moves and hurts the forex desk's open dollar position.",
-   "start": 17176,
+   "start": 17557,
    "dur": 168,
    "hold": 90,
    "audio": null,
@@ -5908,7 +6050,7 @@
    "id": "N048",
    "speaker": "teacher",
    "text": "Market risk, never credit risk. Second: a corporate bond issuer's credit rating drops sharply.",
-   "start": 17445,
+   "start": 17826,
    "dur": 168,
    "hold": 90,
    "audio": null,
@@ -5975,7 +6117,7 @@
    "id": "N049",
    "speaker": "teacher",
    "text": "Credit risk, the specific kind: one issuer, its spread widens. Third: a bank fails after we have already wired euros.",
-   "start": 17713,
+   "start": 18094,
    "dur": 240,
    "hold": 90,
    "audio": null,
@@ -6066,7 +6208,7 @@
    "id": "N050",
    "speaker": "teacher",
    "text": "Settlement, or Herstatt, risk. Now, how does Value at Risk work on the desk?",
-   "start": 18054,
+   "start": 18435,
    "dur": 168,
    "hold": 0,
    "audio": null,
@@ -6133,7 +6275,7 @@
    "id": "N050a",
    "speaker": "teacher",
    "text": "Say Meera's one-day ninety-nine per cent V-a-R is one crore. On ninety-nine days in a hundred, in normal markets, she loses no more.",
-   "start": 18232,
+   "start": 18613,
    "dur": 276,
    "hold": 0,
    "audio": null,
@@ -6236,7 +6378,7 @@
    "id": "N050b",
    "speaker": "teacher",
    "text": "On about one day in a hundred, the loss can be bigger, and V-a-R does not say how much bigger.",
-   "start": 18519,
+   "start": 18900,
    "dur": 240,
    "hold": 0,
    "audio": null,
@@ -6327,7 +6469,7 @@
    "id": "N051",
    "speaker": "teacher",
    "text": "So does V-a-R replace the stop-loss? No. Banks use V-a-R alongside stop-loss and BPV limits.",
-   "start": 18770,
+   "start": 19150,
    "dur": 180,
    "hold": 0,
    "audio": null,
@@ -6398,7 +6540,7 @@
    "id": "N052",
    "speaker": "teacher",
    "text": "Desks use ninety-five to ninety-nine per cent. Basel, for capital, uses ninety-nine per cent over ten days.",
-   "start": 18960,
+   "start": 19341,
    "dur": 204,
    "hold": 0,
    "audio": null,
@@ -6477,7 +6619,7 @@
    "id": "N053",
    "speaker": "teacher",
    "text": "For ten-day V-a-R, multiply one-day V-a-R by the square root of ten. One point two crore becomes about three point seven nine crore.",
-   "start": 19174,
+   "start": 19555,
    "dur": 276,
    "hold": 0,
    "audio": null,
@@ -6580,7 +6722,7 @@
    "id": "N055",
    "speaker": "teacher",
    "text": "V-a-R misses big crashes. So banks back-test it against actual daily results, and stress-test it with what-if questions.",
-   "start": 19461,
+   "start": 19842,
    "dur": 216,
    "hold": 0,
    "audio": null,
@@ -6663,7 +6805,7 @@
    "id": "N056",
    "speaker": "teacher",
    "text": "Check yourself. One: in pre-settlement risk, is the loss full principal or replacement cost?",
-   "start": 19687,
+   "start": 20068,
    "dur": 168,
    "hold": 90,
    "audio": null,
@@ -6730,7 +6872,7 @@
    "id": "N057",
    "speaker": "teacher",
    "text": "Replacement cost. Two: the bank must pay dollars later and has not covered the rate. The rupee falls, and it loses. Which risk?",
-   "start": 19956,
+   "start": 20337,
    "dur": 276,
    "hold": 90,
    "audio": null,
@@ -6833,7 +6975,7 @@
    "id": "N058",
    "speaker": "teacher",
    "text": "Market risk. Before settlement, you lose the replacement cost; at settlement, the whole principal.",
-   "start": 20332,
+   "start": 20713,
    "dur": 168,
    "hold": 0,
    "audio": null,
@@ -6900,7 +7042,7 @@
    "id": "N059",
    "speaker": "teacher",
    "text": "Banks must keep some of their own money aside against trading losses: the capital charge. First, how do specific and general market risk differ?",
-   "start": 20541,
+   "start": 20922,
    "dur": 288,
    "hold": 90,
    "audio": null,
@@ -7007,7 +7149,7 @@
    "id": "N060",
    "speaker": "teacher",
    "text": "Specific risk comes from one issuer; general market risk from the whole market.",
-   "start": 20930,
+   "start": 21310,
    "dur": 156,
    "hold": 0,
    "audio": null,
@@ -7070,7 +7212,7 @@
    "id": "N061",
    "speaker": "teacher",
    "text": "For general interest-rate risk, which method does India use today, at thirty-one December twenty twenty-six?",
-   "start": 21096,
+   "start": 21477,
    "dur": 180,
    "hold": 90,
    "audio": null,
@@ -7141,7 +7283,7 @@
    "id": "N062",
    "speaker": "teacher",
    "text": "The Standardised Duration Method, not the Maturity Method. It is the method RBI prescribes, today and from April twenty twenty-seven.",
-   "start": 21376,
+   "start": 21757,
    "dur": 240,
    "hold": 0,
    "audio": null,
@@ -7232,7 +7374,7 @@
    "id": "N063",
    "speaker": "teacher",
    "text": "Picture fifteen boxes, called time bands, sorted by how long each bond has left.",
-   "start": 21627,
+   "start": 22008,
    "dur": 168,
    "hold": 0,
    "audio": null,
@@ -7299,7 +7441,7 @@
    "id": "N063b",
    "speaker": "teacher",
    "text": "For each bond, the bank multiplies its MD by an assumed yield rise: one per cent for short bonds, zero point six for long.",
-   "start": 21806,
+   "start": 22186,
    "dur": 288,
    "hold": 0,
    "audio": null,
@@ -7406,7 +7548,7 @@
    "id": "N063a",
    "speaker": "teacher",
    "text": "The fifteen boxes sit in three zones: up to one year, one to three point six years, and over three point six years.",
-   "start": 22104,
+   "start": 22485,
    "dur": 276,
    "hold": 0,
    "audio": null,
@@ -7509,7 +7651,7 @@
    "id": "N064",
    "speaker": "teacher",
    "text": "The charge for general market risk adds four parts: the net open position, vertical disallowance, horizontal disallowance, and a charge for options.",
-   "start": 22390,
+   "start": 22772,
    "dur": 264,
    "hold": 0,
    "audio": null,
@@ -7608,7 +7750,7 @@
    "id": "N065",
    "speaker": "teacher",
    "text": "Vertical disallowance first. Inside one box, the bank holds one bond and has sold another. You would think they cancel out.",
-   "start": 22665,
+   "start": 23046,
    "dur": 252,
    "hold": 0,
    "audio": null,
@@ -7703,7 +7845,7 @@
    "id": "N065a",
    "speaker": "teacher",
    "text": "But two different bonds never move exactly together. That leftover risk is basis risk. So five per cent of the matched amount still needs capital.",
-   "start": 22928,
+   "start": 23308,
    "dur": 300,
    "hold": 0,
    "audio": null,
@@ -7814,7 +7956,7 @@
    "id": "N067",
    "speaker": "teacher",
    "text": "Horizontal disallowance is across boxes and zones. Short-term and long-term rates do not always move together, so matching across boxes also gets a charge.",
-   "start": 23238,
+   "start": 23619,
    "dur": 288,
    "hold": 0,
    "audio": null,
@@ -7920,9 +8062,9 @@
   {
    "id": "N068",
    "speaker": "teacher",
-   "text": "Write this down: within Zone One forty, within Zones Two and Three thirty, adjacent zones forty, Zone One against Zone Three one hundred.",
-   "start": 23537,
-   "dur": 276,
+   "text": "Write this down, slowly. Inside Zone One, forty per cent. Inside Zone Two, or inside Zone Three, thirty.",
+   "start": 23918,
+   "dur": 216,
    "hold": 0,
    "audio": null,
    "words": [
@@ -7935,88 +8077,127 @@
      12
     ],
     [
-     "down:",
-     22
+     "down,",
+     23
     ],
     [
-     "within",
-     34
+     "slowly.",
+     35
+    ],
+    [
+     "Inside",
+     51
     ],
     [
      "Zone",
-     48
-    ],
-    [
-     "One",
-     58
-    ],
-    [
-     "forty,",
      66
     ],
     [
-     "within",
-     80
+     "One,",
+     76
     ],
     [
-     "Zones",
-     94
+     "forty",
+     86
     ],
     [
-     "Two",
-     106
+     "per",
+     99
     ],
     [
-     "and",
-     114
+     "cent.",
+     107
     ],
     [
-     "Three",
-     122
+     "Inside",
+     119
     ],
     [
-     "thirty,",
+     "Zone",
      134
     ],
     [
-     "adjacent",
-     150
+     "Two,",
+     144
     ],
     [
-     "zones",
-     168
+     "or",
+     154
     ],
     [
-     "forty,",
-     180
+     "inside",
+     160
     ],
     [
      "Zone",
-     194
+     175
+    ],
+    [
+     "Three,",
+     185
+    ],
+    [
+     "thirty.",
+     200
+    ]
+   ]
+  },
+  {
+   "id": "N068d",
+   "speaker": "teacher",
+   "text": "Between neighbouring zones, forty. Zone One against Zone Three, the full hundred.",
+   "start": 24144,
+   "dur": 144,
+   "hold": 0,
+   "audio": null,
+   "words": [
+    [
+     "Between",
+     0
+    ],
+    [
+     "neighbouring",
+     14
+    ],
+    [
+     "zones,",
+     37
+    ],
+    [
+     "forty.",
+     49
+    ],
+    [
+     "Zone",
+     61
     ],
     [
      "One",
-     204
+     70
     ],
     [
      "against",
-     212
+     77
     ],
     [
      "Zone",
-     228
+     91
     ],
     [
-     "Three",
-     238
+     "Three,",
+     100
     ],
     [
-     "one",
-     250
+     "the",
+     112
+    ],
+    [
+     "full",
+     119
     ],
     [
      "hundred.",
-     258
+     128
     ]
    ]
   },
@@ -8024,7 +8205,7 @@
    "id": "N068a",
    "speaker": "teacher",
    "text": "Easy way to hold it: the further apart the zones, the bigger the charge. Zone One against Three is the full hundred.",
-   "start": 23823,
+   "start": 24298,
    "dur": 264,
    "hold": 0,
    "audio": null,
@@ -8123,7 +8304,7 @@
    "id": "N068b",
    "speaker": "teacher",
    "text": "Try one. Zone One has a long of twenty crore, Zone Three a short of ten crore, Zone Two is empty. The charge?",
-   "start": 24098,
+   "start": 24573,
    "dur": 276,
    "hold": 240,
    "audio": null,
@@ -8226,7 +8407,7 @@
    "id": "N068c",
    "speaker": "teacher",
    "text": "Ten crore. The matched part is ten, the smaller side, and Zone One against Zone Three is one hundred per cent.",
-   "start": 24624,
+   "start": 25099,
    "dur": 252,
    "hold": 0,
    "audio": null,
@@ -8321,7 +8502,7 @@
    "id": "N069",
    "speaker": "teacher",
    "text": "Quick sum. Inside one box, long is one hundred crore and short is sixty crore. Find the vertical disallowance.",
-   "start": 24886,
+   "start": 25362,
    "dur": 228,
    "hold": 240,
    "audio": null,
@@ -8408,7 +8589,7 @@
    "id": "N070",
    "speaker": "teacher",
    "text": "Three crore rupees. The matched amount is sixty crore, the smaller side; sixty times five per cent is three crore.",
-   "start": 25365,
+   "start": 25840,
    "dur": 240,
    "hold": 0,
    "audio": null,
@@ -8499,7 +8680,7 @@
    "id": "N071",
    "speaker": "teacher",
    "text": "Now a rule issued but not yet in force: RBI's Market Risk Directions twenty twenty-six take effect on one April twenty twenty-seven.",
-   "start": 25616,
+   "start": 26091,
    "dur": 264,
    "hold": 0,
    "audio": null,
@@ -8598,7 +8779,7 @@
    "id": "N072",
    "speaker": "teacher",
    "text": "Old answer to avoid: since April twenty twenty-four, the capital trading book is HFT, Held for Trading, alone. Adding AFS, Available for Sale, is old.",
-   "start": 25890,
+   "start": 26365,
    "dur": 300,
    "hold": 0,
    "audio": null,
@@ -8708,9 +8889,9 @@
   {
    "id": "N073",
    "speaker": "teacher",
-   "text": "The coming rules also put forex risk on both books, among other changes on the card.",
-   "start": 26200,
-   "dur": 192,
+   "text": "The coming rules also put forex risk, gold included, on both books.",
+   "start": 26676,
+   "dur": 144,
    "hold": 0,
    "audio": null,
    "words": [
@@ -8720,63 +8901,134 @@
     ],
     [
      "coming",
-     9
+     8
     ],
     [
      "rules",
-     25
+     23
     ],
     [
      "also",
-     38
+     36
     ],
     [
      "put",
-     50
+     47
     ],
     [
      "forex",
-     59
+     55
     ],
     [
-     "risk",
-     72
+     "risk,",
+     68
+    ],
+    [
+     "gold",
+     80
+    ],
+    [
+     "included,",
+     91
     ],
     [
      "on",
-     84
+     112
     ],
     [
      "both",
-     90
+     119
     ],
     [
-     "books,",
-     102
-    ],
+     "books.",
+     129
+    ]
+   ]
+  },
+  {
+   "id": "N073a",
+   "speaker": "teacher",
+   "text": "For the exam, know them as issued and coming; the rules in force are the ones you just learned.",
+   "start": 26830,
+   "dur": 228,
+   "hold": 0,
+   "audio": null,
+   "words": [
     [
-     "among",
-     117
-    ],
-    [
-     "other",
-     131
-    ],
-    [
-     "changes",
-     145
-    ],
-    [
-     "on",
-     163
+     "For",
+     0
     ],
     [
      "the",
-     169
+     10
     ],
     [
-     "card.",
-     178
+     "exam,",
+     19
+    ],
+    [
+     "know",
+     33
+    ],
+    [
+     "them",
+     45
+    ],
+    [
+     "as",
+     57
+    ],
+    [
+     "issued",
+     64
+    ],
+    [
+     "and",
+     81
+    ],
+    [
+     "coming;",
+     90
+    ],
+    [
+     "the",
+     109
+    ],
+    [
+     "rules",
+     119
+    ],
+    [
+     "in",
+     133
+    ],
+    [
+     "force",
+     140
+    ],
+    [
+     "are",
+     154
+    ],
+    [
+     "the",
+     164
+    ],
+    [
+     "ones",
+     173
+    ],
+    [
+     "you",
+     185
+    ],
+    [
+     "just",
+     195
+    ],
+    [
+     "learned.",
+     207
     ]
    ]
   },
@@ -8784,7 +9036,7 @@
    "id": "N074",
    "speaker": "teacher",
    "text": "Check yourself. One: what risk does the five per cent vertical disallowance capture?",
-   "start": 26403,
+   "start": 27069,
    "dur": 156,
    "hold": 90,
    "audio": null,
@@ -8847,7 +9099,7 @@
    "id": "N075",
    "speaker": "teacher",
    "text": "Basis risk inside the same box. Two: horizontal disallowance between Zone One and Zone Three?",
-   "start": 26660,
+   "start": 27325,
    "dur": 180,
    "hold": 90,
    "audio": null,
@@ -8918,7 +9170,7 @@
    "id": "N076",
    "speaker": "teacher",
    "text": "One hundred per cent. Vertical is five per cent inside one box; horizontal is across boxes.",
-   "start": 26940,
+   "start": 27606,
    "dur": 192,
    "hold": 0,
    "audio": null,
@@ -8993,7 +9245,7 @@
    "id": "N077",
    "speaker": "teacher",
    "text": "Last, how a bank sorts and values its investments.",
-   "start": 27172,
+   "start": 27838,
    "dur": 108,
    "hold": 90,
    "audio": null,
@@ -9040,7 +9292,7 @@
    "id": "N079",
    "speaker": "teacher",
    "text": "Under the Investment Portfolio Directions twenty twenty-five, banks hold securities only in demat, that is electronic, form, and sort them into three buckets.",
-   "start": 27381,
+   "start": 28047,
    "dur": 276,
    "hold": 0,
    "audio": null,
@@ -9143,7 +9395,7 @@
    "id": "N079a",
    "speaker": "teacher",
    "text": "This sorting confuses many officers, so here is one simple picture. The bucket depends on what the bank plans to do with the bond.",
-   "start": 27668,
+   "start": 28333,
    "dur": 288,
    "hold": 0,
    "audio": null,
@@ -9250,7 +9502,7 @@
    "id": "N080",
    "speaker": "teacher",
    "text": "Bucket one: Held to Maturity, HTM. Like a fixed deposit you will keep till the end. Recorded at cost; market price changes are not booked.",
-   "start": 27966,
+   "start": 28632,
    "dur": 300,
    "hold": 0,
    "audio": null,
@@ -9361,7 +9613,7 @@
    "id": "N081",
    "speaker": "teacher",
    "text": "The bond must pass SPPI: Solely Payments of Principal and Interest. It just pays interest and returns principal. Shares and convertibles fail.",
-   "start": 28277,
+   "start": 28942,
    "dur": 264,
    "hold": 0,
    "audio": null,
@@ -9460,7 +9712,7 @@
    "id": "N082",
    "speaker": "teacher",
    "text": "Old books say HTM is capped at twenty-five per cent of investments. That cap is gone.",
-   "start": 28551,
+   "start": 29217,
    "dur": 192,
    "hold": 0,
    "audio": null,
@@ -9535,7 +9787,7 @@
    "id": "N083",
    "speaker": "teacher",
    "text": "Instead, HTM sales in a year may not exceed five per cent of the opening book value, called carrying value, without prior RBI approval.",
-   "start": 28754,
+   "start": 29420,
    "dur": 288,
    "hold": 0,
    "audio": null,
@@ -9642,7 +9894,7 @@
    "id": "N085",
    "speaker": "teacher",
    "text": "Quick sum: the opening HTM carrying value is twelve thousand crore. The most it can sell in a year without prior approval?",
-   "start": 29052,
+   "start": 29718,
    "dur": 264,
    "hold": 240,
    "audio": null,
@@ -9741,7 +9993,7 @@
    "id": "N086",
    "speaker": "teacher",
    "text": "Six hundred crore: twelve thousand times five per cent. Profit on an HTM sale goes to the Capital Reserve.",
-   "start": 29567,
+   "start": 30232,
    "dur": 228,
    "hold": 0,
    "audio": null,
@@ -9828,7 +10080,7 @@
    "id": "N087",
    "speaker": "teacher",
    "text": "Bucket two: Available for Sale, AFS. Keep or sell. Valued at market price every quarter, and the change goes to the AFS Reserve, not profit.",
-   "start": 29805,
+   "start": 30471,
    "dur": 300,
    "hold": 0,
    "audio": null,
@@ -9939,7 +10191,7 @@
    "id": "N088",
    "speaker": "teacher",
    "text": "Bucket three: FVTPL, Fair Value Through Profit and Loss. Everything else, like mutual funds and shares. Gains and losses go straight to profit.",
-   "start": 30116,
+   "start": 30782,
    "dur": 276,
    "hold": 0,
    "audio": null,
@@ -10042,7 +10294,7 @@
    "id": "N089",
    "speaker": "teacher",
    "text": "Held for Trading, HFT, sits inside FVTPL as a small drawer, and is valued at market price every day.",
-   "start": 30402,
+   "start": 31068,
    "dur": 228,
    "hold": 0,
    "audio": null,
@@ -10129,7 +10381,7 @@
    "id": "N089a",
    "speaker": "teacher",
    "text": "Three speeds: HTM at cost, AFS quarterly into a reserve, FVTPL into profit, HFT daily.",
-   "start": 30641,
+   "start": 31306,
    "dur": 180,
    "hold": 0,
    "audio": null,
@@ -10200,7 +10452,7 @@
    "id": "N090",
    "speaker": "teacher",
    "text": "Can banks shift bonds between buckets every April? No. Moving needs Board approval plus prior Reserve Bank approval, and it is rare.",
-   "start": 30831,
+   "start": 31497,
    "dur": 264,
    "hold": 0,
    "audio": null,
@@ -10299,7 +10551,7 @@
    "id": "N091",
    "speaker": "teacher",
    "text": "Two recent updates. First, InvITs and REITs, trusts that own roads or offices: unquoted units go at declared net asset value, else one rupee.",
-   "start": 31106,
+   "start": 31772,
    "dur": 288,
    "hold": 0,
    "audio": null,
@@ -10406,7 +10658,7 @@
    "id": "N093",
    "speaker": "teacher",
    "text": "Second, and very likely in the exam: from eighteen May twenty twenty-six, the Investment Fluctuation Reserve is discontinued for commercial banks and Local Area Banks.",
-   "start": 31404,
+   "start": 32070,
    "dur": 300,
    "hold": 0,
    "audio": null,
@@ -10517,7 +10769,7 @@
    "id": "N093a",
    "speaker": "teacher",
    "text": "IFR was a cushion banks built from profits, against falls in bond prices.",
-   "start": 31715,
+   "start": 32380,
    "dur": 156,
    "hold": 0,
    "audio": null,
@@ -10580,7 +10832,7 @@
    "id": "N094",
    "speaker": "teacher",
    "text": "Existing IFR balances move straight to the Statutory Reserve, the General Reserve, or the Profit and Loss balance.",
-   "start": 31881,
+   "start": 32547,
    "dur": 216,
    "hold": 0,
    "audio": null,
@@ -10663,7 +10915,7 @@
    "id": "N094a",
    "speaker": "teacher",
    "text": "They do not pass through this year's profit; accountants call that below the line.",
-   "start": 32108,
+   "start": 32773,
    "dur": 168,
    "hold": 0,
    "audio": null,
@@ -10730,7 +10982,7 @@
    "id": "N095",
    "speaker": "teacher",
    "text": "Small Finance, Payments, Co-operative and Regional Rural Banks still keep it.",
-   "start": 32286,
+   "start": 32952,
    "dur": 132,
    "hold": 0,
    "audio": null,
@@ -10785,7 +11037,7 @@
    "id": "N096",
    "speaker": "teacher",
    "text": "Check yourself. One: where do the quarterly valuation changes on AFS bonds go?",
-   "start": 32428,
+   "start": 33094,
    "dur": 156,
    "hold": 90,
    "audio": null,
@@ -10848,7 +11100,7 @@
    "id": "N097",
    "speaker": "teacher",
    "text": "To the AFS Reserve. Two, a date question: does a commercial bank create IFR on thirty-one December twenty twenty-six?",
-   "start": 32685,
+   "start": 33351,
    "dur": 228,
    "hold": 90,
    "audio": null,
@@ -10935,7 +11187,7 @@
    "id": "N098",
    "speaker": "teacher",
    "text": "No, it was discontinued from eighteen May twenty twenty-six. So: no twenty-five per cent HTM cap, and no IFR for commercial banks.",
-   "start": 33014,
+   "start": 33679,
    "dur": 264,
    "hold": 0,
    "audio": null,
@@ -11034,7 +11286,7 @@
    "id": "N099",
    "speaker": "teacher",
    "text": "Mixed check. Forex breaks its overnight limit; one ordinary broker gets eight per cent, no reason recorded; a dealer confirms his own deal.",
-   "start": 33318,
+   "start": 33984,
    "dur": 276,
    "hold": 150,
    "audio": null,
@@ -11137,7 +11389,7 @@
    "id": "N100",
    "speaker": "teacher",
    "text": "All three are control failures: the overnight limit, the broker cap without recorded reasons, and Back Office independence.",
-   "start": 33754,
+   "start": 34420,
    "dur": 216,
    "hold": 0,
    "audio": null,
@@ -11220,7 +11472,7 @@
    "id": "N101",
    "speaker": "teacher",
    "text": "Name the six twigs of the Risk Control branch before they light up.",
-   "start": 33981,
+   "start": 34647,
    "dur": 156,
    "hold": 300,
    "audio": null,
@@ -11283,7 +11535,7 @@
    "id": "N102",
    "speaker": "teacher",
    "text": "Reasons, control types, limits, market versus credit risk, capital, and classification.",
-   "start": 34448,
+   "start": 35113,
    "dur": 132,
    "hold": 0,
    "audio": null,
@@ -11338,7 +11590,7 @@
    "id": "N104",
    "speaker": "teacher",
    "text": "Homework: Meera's new book has a BPV of three lakh and a stop-loss of one crore fifty lakh. Basis points to the trigger?",
-   "start": 34590,
+   "start": 35256,
    "dur": 276,
    "hold": 0,
    "audio": null,
@@ -11441,7 +11693,7 @@
    "id": "N105",
    "speaker": "teacher",
    "text": "And a question for next class: an exporter and our bank worry about the same rupee, from opposite sides. How can both lock today's rate?",
-   "start": 34876,
+   "start": 35542,
    "dur": 300,
    "hold": 0,
    "audio": null,
@@ -11552,7 +11804,7 @@
    "id": "N106",
    "speaker": "teacher",
    "text": "And that's the fence around the desk, built and watched. Let it settle tonight; next class, the bank starts using derivatives.",
-   "start": 35187,
+   "start": 35853,
    "dur": 252,
    "hold": 0,
    "audio": null,
