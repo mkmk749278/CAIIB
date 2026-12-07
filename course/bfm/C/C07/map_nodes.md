@@ -9,4 +9,4 @@ Nodes Added in Order of Appearance
 4. limits (N022 — daylight > overnight, NOOPL ≤ 25 % capital, AGL ≤ 6× capital, NOP-INR USD 100 mn, 5 % broker cap, stop-loss trigger = stop-loss ÷ BPV)
 5. market vs credit (N037 — IR / FX / price, market- vs credit-risk limits, exposure kinds, liquidity, pre-settlement replacement vs Herstatt full principal, credit spread, VaR + stress testing)
 6. capital (N060 — Standardised Duration Method, 5 % vertical & 40/30/30/40/100 horizontal; trading book = HFT since 1 Apr 2024; Market Risk Directions 2026 coming 1 Apr 2027)
-7. classification (N078 — HTM/AFS/FVTPL+HFT, no 25% HTM cap, 5% HTM sales cap, InvIT/REIT NAV Sep 2026, IFR discontinued May 2026)
+7. classification (N079 — HTM/AFS/FVTPL+HFT, no 25% HTM cap, 5% HTM sales cap, InvIT/REIT NAV Sep 2026, IFR discontinued May 2026)

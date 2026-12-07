@@ -291,6 +291,14 @@ first. Longer lessons are fine (owner). Its 30-item reviewer checklist is part o
   artifact re-published.** Do the same pass on every B and D script before it locks. **Next: the plain-words pass (C07 pilot, then all A and C).**
 
 ## How a lesson video is built (the r4 method, PLAYBOOK §5e)
+**Gemini visuals pilot (owner, 2026-12-07: "first we try with one video"; two Google AI Pro accounts; Jules is
+desktop-only, so the Gemini Android app):** Gemini writes a lesson's picture code by the rulebook
+`tools/gemini/skills/caiib-lesson-visuals/SKILL.md`. Pack: `tools/gemini/make_visuals_pack.py <ID> --push` → Drive
+`_gemini/visuals/` (owner: "Read VISUALS_START_HERE.md and do it for lesson <ID>"); Gemini saves
+`_inbox/gemini/<ID>/<ID>_visuals`; Claude: `tools/gemini/pull_inbox.py <ID>` → `tools/gemini/visuals_gate.py <ID>
+--stills` → look at the stills, fix list back to Gemini, then a 720p render on Modal. No voice yet: timings from
+`tools/video/estimate_timeline.py <ID>`. Pilot C07; judge after it (if Claude's checking costs about what writing it
+would, stop).
 ElevenLabs take per part (owner generates from the voice page, drops `part_N.mp3` in Drive `BFM/<video>/voice/`) →
 Resemble Enhance on Kaggle (`tools/voice/kaggle_enhance.py from-drive <video>` → `BFM/<video>/voice_enhanced/`;
 owner, 2026-11-20; it never changes a take's licence, so sold lessons still need Creator-plan takes). **Only enhanced
