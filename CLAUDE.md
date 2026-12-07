@@ -267,6 +267,15 @@ first. Longer lessons are fine (owner). Its 30-item reviewer checklist is part o
   characters (about 9,000) so each part is one continuous take, owner uploads to Drive, Resemble Enhance, and only
   the enhanced take goes into a lesson.
 
+## Voice text (house setting from 2026-12-07, PLAYBOOK §5b)
+`tools/video/voice_blocks.py <script_class.md> voice_class.md voice_page_class.html` with **no option**: parts cut at
+chapter boundaries, 2,200–3,200 characters, **never over 3,500**; every spoken line sanitised by
+`tools/voice/say_it_right.py` (tags, dashes, quotes, acronyms; table `tools/voice/say_it_right.json`: add a new acronym
+there, never hand-edit a voice file). **No voice page goes to the owner unless `python3 tools/voice/voice_lint.py
+--fresh` exits 0.** After a dictionary or chunker change: `tools/voice/rebuild_class_voice.py`, then
+`tools/drive/sync_narration.sh`, then re-publish the voice pages (all A and C pages: one artifact
+https://claude.ai/artifact/VOICE_INDEX_LINK).
+
 ## How a lesson video is built (the r4 method, PLAYBOOK §5e)
 ElevenLabs take per part (owner generates from the voice page, drops `part_N.mp3` in Drive `BFM/<video>/voice/`) →
 Resemble Enhance on Kaggle (`tools/voice/kaggle_enhance.py from-drive <video>` → `BFM/<video>/voice_enhanced/`;

@@ -277,6 +277,21 @@ evening want to feel someone is *talking to them*. From A1 v3 on, every script f
   phone). With one voice
   each part is a single block; the tool still supports multi-speaker turns if a lesson ever needs them. ElevenLabs
   v3 expression tags (`[chuckles]`) are allowed sparingly; the page can strip them for other models.
+- **Superseded 2026-12-07 (owner, from the Gemini handoff polish spec in Drive `_gemini/`): chapter-boundary parts
+  of 2,200–3,200 characters, never over 3,500, and a sanitised paste text.** Why: a 9,000–9,800-character paste drifts
+  in prosody over the take, and a one-word fix re-runs the whole part (credits). Now `voice_blocks.py` with no option:
+  part 1 = warm-up + chapter 1 when it fits, then about one chapter per part, the close joined to the last chapter
+  when it fits; a chapter is cut inside only when it is itself over 3,500 characters, preferably before its pause
+  check, never right after a question or a "take N seconds" line. Every spoken line first goes through
+  `tools/voice/say_it_right.py` (table `say_it_right.json`): expression tags removed (v3 reads them as hints, not
+  words, but the owner chose clean text), dashes to commas / colons, wrapping quotes and markdown marks dropped,
+  letter acronyms spelled (RBI → R-B-I, CRR → C-R-R; C04 had 18 raw ones), emphasis capitals lowered (NOT → not),
+  words like FEMA, SWIFT, NABARD, PAN left as written (whitelist). `tools/voice/voice_lint.py --fresh` is the gate
+  (no tag, no dash, no part over 3,500, no capitals outside the whitelist, file equal to a fresh build).
+  `tools/voice/rebuild_class_voice.py` rebuilt all 41 locked A and C voice files (193 parts, lint 0 errors).
+  Checked in the spec and found already true or wrong: hold silences (`H:` cues) were already opened by
+  `flow_voice.py`; the locked scripts already spelled nearly all acronyms (the leaks were C04, C01 "FAY-ma" is a
+  respelling, kept); "PAN → P-A-N" would be wrong (Indians say "pan"), so PAN is whitelisted.
 
 ## 5c. The v2 look: a notebook that is drawn, and a map that grows (owner, 2026-11-19)
 Owner on the Incoterms r1 cut: "voice is fine, but visuals look too plain; need more refinement; and what about mind

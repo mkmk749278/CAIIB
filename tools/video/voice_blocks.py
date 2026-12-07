@@ -1,9 +1,16 @@
 """Build ElevenLabs dialogue turns from a lesson script, in speaking order.
 
-Usage: python3 tools/video/voice_blocks.py course/bfm/A/A1/script_v4.md OUT.md OUT.html [--max 10000]
+Usage: python3 tools/video/voice_blocks.py course/bfm/A/A1/script_class.md voice_class.md voice_page_class.html
+  (no option, the house setting since 2026-12-07): chapter-boundary parts of 2,200-3,200 characters, never over
+  3,500 (handoff polish spec: long single pastes drift in ElevenLabs and a one-word fix re-runs 9,000 characters).
+  Part 1 is the warm-up + chapter 1, then about one chapter per part, the close joined to the last chapter when it
+  fits. A chapter too long for one part is cut only between lines, preferring a pause check or a new step, and never
+  right after a question or a "take N seconds" line (the answer stays in the same take as its question).
   --max N: fewest parts of at most N characters, cut only between sections (chapters), sizes balanced.
-  --target T [--max N]: parts of about T characters (never over N), cut between lines; a chapter break near T wins.
-  House setting (owner, 2026-11-20): --target 9000 --max 10000.
+  --target T [--max N]: parts of about T characters (never over N), cut between lines (old house setting
+  2026-11-20: --target 9000 --max 10000).
+Every spoken line goes through tools/voice/say_it_right.py first (tags, dashes, quotes, acronyms), and the result
+is checked by tools/voice/voice_lint.py.
 
 Script lines look like "N01 · text" (N = teacher, M = Meera, R = Ravi), separated by blank lines, under "## "
 section headings. The owner pastes them into the ElevenLabs app's multi-speaker text to speech (one speaker card
@@ -15,8 +22,18 @@ Writes a Markdown copy for the repo and a phone page with one Copy button per tu
 """
 import html
 import json
+import os
 import re
 import sys
+
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "voice"))
+from say_it_right import clean  # noqa: E402
+
+CHUNK_LO, CHUNK_HI, CHUNK_CAP = 2200, 3200, 3500
+NEW_STEP = re.compile(r"^(Pause check|Mixed check|Question|Now\b|Next\b|Second|Third|Your turn|Let's|One more|Here|"
+                      r"Back to|Quick recall|First, recall|Chapter)", re.I)
+HOLD_END = re.compile(r"(\?|take \w+ seconds\.?|hold your (pick|answer)\.?|lock your (pick|answer)\.?|"
+                      r"from memory[^.]*\.)\s*$", re.I)
 
 TURN_MAX, PART_MAX, PART_MIN = 1200, 3000, 1800
 SPEAKERS = {"N": "Teacher", "M": "Meera", "R": "Ravi"}
@@ -39,7 +56,14 @@ MULTI = {"H1": "{{LESSON}} dialogue · live class",
 """ + COMMON}
 
 
-def parse(path):
+def say_note(path):
+    """The script header's "Say it right" line, shown to the owner on the voice page."""
+    head = open(path, encoding="utf-8").read().split("\n---\n", 1)[0]
+    m = re.search(r"^[-*]\s*\**Say it right\**:?\**\s*(.+)$", head, re.M)
+    return "Say: " + m.group(1).strip() if m else None
+
+
+def parse(path, keep_tags=False, auto=None):
     body = open(path, encoding="utf-8").read().split("\n---\n", 1)[1]
     section, out = "", []
     for para in re.split(r"\n\s*\n", body):
@@ -52,7 +76,8 @@ def parse(path):
             continue
         m = re.match(r"([NMR]\d{2,3}[a-z]?) · (.*)", p)
         if m:
-            out.append({"id": m.group(1), "text": m.group(2), "section": section})
+            out.append({"id": m.group(1), "text": clean(m.group(2), keep_tags, auto), "raw": m.group(2),
+                        "section": section})
     return out
 
 
@@ -134,6 +159,64 @@ def parts_target(lines, target, maxc, slack=1000):
     return out
 
 
+def parts_chapters(lines, lo=CHUNK_LO, hi=CHUNK_HI, cap=CHUNK_CAP):
+    """Chapter-boundary chunker (handoff polish spec, 2026-12-07). Dynamic programme over the cuts between lines:
+    a part over `cap` is impossible; a cut between chapters is free; a chapter is cut only when it is itself over
+    `cap`, then preferably before a pause check or a new step, and never right after a question or a hold prompt."""
+    n = len(lines)
+    size = [len(l["text"]) for l in lines]
+    sec_chars = {}
+    for l in lines:
+        sec_chars[l["section"]] = sec_chars.get(l["section"], -1) + len(l["text"]) + 1
+    if max(size) > cap:
+        raise SystemExit(f"a line is longer than {cap} characters")
+
+    def cut_cost(k):  # cut before line k
+        if k in (0, n):
+            return 0
+        if lines[k]["section"] != lines[k - 1]["section"]:
+            return 0
+        if sec_chars[lines[k]["section"]] <= cap or HOLD_END.search(lines[k - 1]["text"]):
+            return float("inf")  # a chapter that fits in one part is never cut
+        return 60 if NEW_STEP.match(lines[k]["text"]) else 150
+
+    def part_cost(c):
+        if c > cap:
+            return float("inf")
+        return 10 + (0 if lo <= c <= hi else (lo - c if c < lo else c - hi) / 20)
+
+    best = [(0.0, None)] + [(float("inf"), None)] * n
+    for i in range(1, n + 1):
+        ci = cut_cost(i)
+        if ci == float("inf"):
+            continue
+        c = -1
+        for j in range(i - 1, -1, -1):
+            c += size[j] + 1
+            if c > cap:
+                break
+            if best[j][0] == float("inf"):
+                continue
+            v = best[j][0] + part_cost(c) + ci
+            if v < best[i][0]:
+                best[i] = (v, j)
+    if best[n][0] == float("inf"):
+        raise SystemExit("no way to cut this lesson into parts under the cap; shorten a chapter or the question run")
+    bounds, i = [n], n
+    while i:
+        i = best[i][1]
+        bounds.append(i)
+    bounds.reverse()
+    out = []
+    for a, b in zip(bounds, bounds[1:]):
+        grp = lines[a:b]
+        out.append({"file": f"part_{len(out) + 1}.mp3",
+                    "section": " + ".join(dict.fromkeys(l["section"] for l in grp)) + f" ({grp[0]['id']}–{grp[-1]['id']})",
+                    "turns": [{"speaker": SPEAKERS[grp[0]["id"][0]], "first": grp[0]["id"], "last": grp[-1]["id"],
+                               "text": " ".join(l["text"] for l in grp)}]})
+    return out
+
+
 def parts(ts):
     res = []
     for t in ts:
@@ -154,13 +237,17 @@ def parts(ts):
     return out
 
 
-def main(src, md_out, html_out, maxc=None, target=None):
-    lines = parse(src)
+def build(src, maxc=None, target=None, keep_tags=False):
+    """Return (markdown, html page, parts, auto-spelled tokens) for one script."""
+    auto = set()
+    lines = parse(src, keep_tags, auto)
     single = len({l["id"][0] for l in lines}) == 1
-    leak = [l["id"] for l in lines if re.search(r"(^|\s)>\s|\b\d\s?[SNGMC]:", l["text"])]
+    leak = [l["id"] for l in lines if re.search(r"(^|\s)>\s|\b\d\s?[SNGMC]:", l["raw"])]
     if leak:
         raise SystemExit(f"cue-sheet text found in spoken lines {leak[:5]}: fix the script before voicing")
-    if target and single:
+    if single and not (target or maxc):
+        ps = parts_chapters(lines)
+    elif target and single:
         ps = parts_target(lines, target, maxc or 10000)
     elif maxc:
         ps = parts_balanced(turns(lines, maxc if single else TURN_MAX), maxc)
@@ -182,25 +269,35 @@ def main(src, md_out, html_out, maxc=None, target=None):
         for k, t in enumerate(p["turns"], 1):
             md += [f"**{k}. {t['speaker']}** ({t['first']}–{t['last']})", "```", t["text"], "```", ""]
     md += ["## Line order (for the edit)"] + [f"- {l['id']}: {l['text'][:70]}" for l in lines]
-    open(md_out, "w", encoding="utf-8").write("\n".join(md) + "\n")
+    md = "\n".join(md) + "\n"
 
     tpl = open(__file__.replace("voice_blocks.py", "voice_blocks_page.html"), encoding="utf-8").read()
     page = tpl.replace("/*DATA*/[]", json.dumps(ps, ensure_ascii=False).replace("</", "<\\/"))
     page = page.replace("{{SRC}}", html.escape(src))
     lesson = {"A9_incoterms": "Incoterms"}.get(src.split("/")[-2], src.split("/")[-2])
-    SAY.setdefault(lesson, SAY.get(src.split("/")[-2], '"Into" means times.'))
+    say = SAY.get(lesson) or SAY.get(src.split("/")[-2]) or say_note(src) or '"Into" means times.'
     for k, v in (SINGLE if single else MULTI).items():
         page = page.replace("{{" + k + "}}", v)
-    page = page.replace("{{LESSON}}", lesson).replace("{{SAY}}", SAY.get(lesson, '"Into" means times.'))
+    page = page.replace("{{LESSON}}", lesson).replace("{{SAY}}", html.escape(say, quote=False))
     page = page.replace("<title>A1 Voice Blocks</title>", f"<title>{lesson} Voice Parts</title>")
+    return md, page, ps, auto
+
+
+def main(src, md_out, html_out, maxc=None, target=None, keep_tags=False):
+    md, page, ps, auto = build(src, maxc, target, keep_tags)
+    open(md_out, "w", encoding="utf-8").write(md)
     open(html_out, "w", encoding="utf-8").write(page)
     for p in ps:
         print(p["file"], p["section"], len(p["turns"]), sum(len(t["text"]) for t in p["turns"]))
+    if auto:
+        print("spelled letter by letter (add to tools/voice/say_it_right.json if wrong):", ", ".join(sorted(auto)))
 
 
 if __name__ == "__main__":
     a = sys.argv[1:]
     opt = lambda k: int(a[a.index(k) + 1]) if k in a else None
     mx, tg = opt("--max"), opt("--target")
+    kt = "--keep-tags" in a
+    a = [x for x in a if x != "--keep-tags"]
     a = [x for i, x in enumerate(a) if not x.startswith("--") and (i == 0 or not a[i - 1].startswith("--"))]
-    main(*a[:3], maxc=mx, target=tg)
+    main(*a[:3], maxc=mx, target=tg, keep_tags=kt)
