@@ -1,32 +1,42 @@
-# D05 · Practice ("Interest rate risk 1: sources, gap, NII, NIM")
-Our own questions, written strictly from D05_fact_sheet. Numericals verified two independent ways in D05_numericals. All bank names and figures are illustrative. Part A contains three no-options exam-style numericals (per plan); Part B contains one conceptual MCQ on RBI rules; Part C contains the 4-item "Which source of IRR is this?" set. Answers with one-line reasons at the end.
-Part A · No-Options Numericals (Keyed-In Format)
-1. A commercial bank has a cumulative 1-year repricing gap of +₹1,200 crore (RSA > RSL). If market interest rates fall by 40 basis points across all maturities, compute the expected change in Net Interest Income (ΔNII, in ₹ crore, with sign, to 2 decimals).
-2. An illustrative bank reports Opening Total Assets of ₹11,500 crore and Closing Total Assets of ₹12,500 crore. Gross Interest Earned for the year is ₹1,020 crore, Interest Expended is ₹675 crore, and ₹45 crore of accrued interest on accounts turning NPA remains unrealised and must be reversed. Compute the bank's Net Interest Margin (NIM) under RBI's Statistical Tables / IIBF standard formula (in %, to 2 decimals).
-3. In the 0–3 month horizon, a bank reports: 1–28 days RSA = ₹1,450 crore, RSL = ₹1,900 crore; 29 days–3 months RSA = ₹2,300 crore, RSL = ₹1,650 crore. It also holds Cash of ₹250 crore and Current Deposits of ₹400 crore. Compute the cumulative 0–3 month Repricing Gap (in ₹ crore, with sign).
-Part B · Regulatory & Measurement Concept MCQ
-1. Under the operative RBI (Commercial Banks – Asset Liability Management) Directions, 2025 as at 31 December 2026, which of the following statements is CORRECT?
-2. (a) Traditional Gap Analysis captures both basis risk and embedded loan prepayment risk automatically.
-3. (b) A bank must carry out both Traditional Gap Analysis (earnings perspective) and Duration Gap Analysis (economic value perspective), slotting items into 11 IRS time buckets by residual maturity or next repricing date, whichever is earlier.
-4. (c) BCBS-aligned six-shock IRRBB guidelines have already replaced TGA and DGA across all Indian commercial banks from April 2025.
-5. (d) Cash in hand and Current Deposits are slotted in the 1–28 days rate-sensitive bucket of the IRS Statement.
-Part C · "Which Source of IRR Is This?" (4-Item Case Set)
-Identify the primary source of Interest Rate Risk in each branch/treasury situation:
-1. Situation A: A bank funds its 1-year floating corporate loans (linked to 364-day T-Bill yields) using 1-year wholesale deposits (linked to the policy repo rate). Both reprice on the same date, but the T-Bill yield rises 20 bps while the repo-linked deposit rate rises 50 bps.
-2. (a) Gap / Mismatch Risk (b) Basis Risk (c) Yield Curve Risk (d) Reinvestment Risk
-3. Situation B: Market interest rates jump by 150 bps in six months. Retail customers prematurely close their old 5.5% fixed deposits (paying a small penalty) to re-book at 7.0%, sharply raising the bank's funding cost before contractual maturity.
-4. (a) Embedded Option Risk (b) Price Risk (c) Basis Risk (d) Net Interest Position Risk
-5. Situation C: A bank funds 10-year fixed-rate infrastructure bonds using 6-month money-market borrowings. During a monetary tightening cycle, 6-month rates rise by 125 bps while 10-year yields remain unchanged, flattening the yield curve and squeezing spreads.
-6. (a) Reinvestment Risk (b) Embedded Option Risk (c) Yield Curve Risk (d) Price Risk
-7. Situation D: A bank's treasury holds a 7.50% Government Security in its trading book and sells it three years before maturity after market yields climb to 8.25%, realising an immediate capital loss.
-8. (a) Reinvestment Risk (b) Basis Risk (c) Price Risk (d) Net Interest Position Risk
-________________
-Answers (One-Line Reasons)
-1. −₹4.80 crore — ΔNII = (+1,200) × (−0.40%) = −₹4.80 crore; a positive (asset-sensitive) gap loses NII when rates fall [F18, F20; numericals Q1].
-2. 2.50% — Average Total Assets = (11,500 + 12,500) ÷ 2 = ₹12,000 cr; Net Interest Earned = 1,020 − 45 = ₹975 cr; NII = 975 − 675 = ₹300 cr; NIM = 300 ÷ 12,000 × 100 = 2.50% [F23, F25; numericals Q2].
-3. +₹200.00 crore — Cash and Current Deposits are non-sensitive and excluded; cumulative RSA 3,750 − cumulative RSL 3,550 = +₹200 crore [F15, F17; numericals Q3].
-4. (b) — Operative ALM Directions 2025 require both TGA and DGA across 11 buckets by earlier of maturity/repricing [F13, F14, F28]; TGA misses basis/options [F27], IRRBB is "issued, coming" [F32], and Cash/Current Deposits are non-sensitive [F15].
-5. (b) Basis Risk — Instruments of similar tenor priced on different indices move by unequal magnitudes [F5].
-6. (a) Embedded Option Risk — Depositors exercise early-withdrawal (behavioural) options against the bank when rates rise [F6].
-7. (c) Yield Curve Risk — Non-parallel flattening across different maturity benchmarks (6-month vs 10-year) erodes spread [F7].
-8. (c) Price Risk — Selling a bond prior to maturity after yields rise crystallises a capital loss [F8].
+# D05 · Practice (c2, 2026-12-07) ("Interest rate risk 1: sources, gap, NII, NIM")
+Our own questions, written from the fact sheet research/bfm/facts/D5.1-D5.2_D05.md. Every numerical is solved two ways in numericals.md. All bank names and figures are illustrative. Part A: four numericals without options; Part B: two concept MCQs; Part C: five "which source of interest rate risk?" items. Answers with one-line reasons at the end.
+
+## Part A · Numericals (no options)
+1. A bank has a cumulative one-year repricing gap of +₹1,200 crore. Rates fall by 40 basis points across all periods. Find the change in NII (₹ crore, with sign, 2 decimals).
+2. Opening total assets ₹11,500 crore; closing total assets ₹12,500 crore. Interest earned ₹1,020 crore, including ₹45 crore accrued on accounts that have turned NPA and is still unpaid. Interest paid ₹675 crore. Find NIM on RBI's average-total-assets basis (%, 2 decimals).
+3. For the 0–3 month horizon: 1–28 days RSA ₹1,450 crore, RSL ₹1,900 crore; 29 days–3 months RSA ₹2,300 crore, RSL ₹1,650 crore. The bank also holds cash ₹250 crore and current deposits ₹400 crore. Find the cumulative 0–3 month repricing gap (₹ crore, with sign).
+4. RSA ₹800 crore, RSL ₹700 crore for one year. The market says "rates up 1 %", but the bank's loan rates rise only 0.50 % while its deposit rates rise the full 1.00 %. (a) What does the gap predict for NII? (b) What actually happens to NII? (c) Which risk explains the difference?
+
+## Part B · Concept MCQs
+1. As at 31 December 2026, which statement is correct for an Indian commercial bank?
+   (a) Traditional gap analysis captures basis risk and loan prepayments automatically.
+   (b) The bank must run both traditional gap analysis (earnings view) and duration gap analysis (economic value view), placing each item by the earlier of residual maturity and next repricing.
+   (c) The six-shock IRRBB framework replaced gap analysis from 1 April 2019.
+   (d) Cash in hand and current deposits go into the 1–28 days rate-sensitive bucket.
+2. A five-year floating-rate loan was last reset four months ago and resets every six months. In which bucket of the interest rate sensitivity statement does it sit?
+   (a) Over 3 to 5 years (b) Over 3 to 6 months (c) 29 days to 3 months (d) Non-sensitive
+
+## Part C · Which source of interest rate risk is this?
+1. Loans repriced on the 364-day Treasury Bill yield are funded by deposits repriced on the repo rate (illustrative). Both reset on the same day, but the Bill yield rises 20 bps while the repo-linked deposit rate rises 50 bps.
+   (a) Gap / mismatch risk (b) Basis risk (c) Yield curve risk (d) Reinvestment risk
+2. Rates jump 150 bps in six months. Customers break old 5.5 % fixed deposits, pay the small penalty, and re-book at 7.0 %.
+   (a) Embedded option risk (b) Price risk (c) Basis risk (d) Net interest position risk
+3. Ten-year fixed-rate bonds are funded with six-month borrowings. Six-month rates rise 125 bps while ten-year yields stay put.
+   (a) Reinvestment risk (b) Embedded option risk (c) Yield curve risk (d) Price risk
+4. The treasury sells a 7.50 % Government security three years before maturity after market yields climb to 8.25 %, booking a loss.
+   (a) Reinvestment risk (b) Basis risk (c) Price risk (d) Net interest position risk
+5. A ten-year home loan given at 8 % years ago is now funded by deposits costing 8.5 %, and it cannot be repriced. What is this loss called, and which source of risk caused it?
+   (a) An embedded loss from past gap / mismatch risk (b) A credit loss (c) Price risk (d) Net interest position risk
+
+## Answers (one-line reasons)
+- A1. −₹4.80 crore. 1200 × 0.4 % = 4.8; a positive gap loses when rates fall [F18, F20].
+- A2. 2.50 %. Average total assets (11,500 + 12,500) ÷ 2 = 12,000; NII = (1,020 − 45) − 675 = 300; 300 ÷ 12,000 × 100 [F23, F25].
+- A3. +₹200 crore. Cash and current deposits are non-sensitive; 3,750 − 3,550 [F15, F17].
+- A4. (a) +₹1 crore (gap +100 × 1 %); (b) NII falls ₹3 crore (earned +4, paid +7); (c) basis risk: the two sides moved by unequal amounts, which gap analysis assumes away [F5, F27, F38].
+- B1. (b). Gap misses basis risk and options [F27]; IRRBB is still "issued, coming" at 31 Dec 2026, the 2019 date is an old-notes trap [F32, F37]; cash and current deposits are non-sensitive [F15]; both analyses, earlier of maturity or repricing [F13, F28].
+- B2. (c). The next reset is two months away (six minus four), earlier than the maturity, so 29 days to 3 months [F13, F39].
+- C1. (b) Basis risk: same period, different benchmarks moving by different amounts [F5].
+- C2. (a) Embedded option risk: depositors use the early-withdrawal choice against the bank [F6].
+- C3. (c) Yield curve risk: short and long rates moved differently; the curve flattened [F7].
+- C4. (c) Price risk: a bond sold before maturity after yields rise is sold at a loss [F8].
+- C5. (a) An embedded loss: a past mismatch (fixed long loan, shorter funding) now drains income for years (book depth note, review_c1 L9; lesson card cut for length) [F4].
