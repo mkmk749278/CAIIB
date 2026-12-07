@@ -1,526 +1,579 @@
-# D02 · "The 90-day clock, the crop calendar, and the drawing-power line" · CLASS EDITION (script c1, with cue sheet)
-* Status: c1, 2026-11-24. Standard style (course/spec/lesson_spec.md): one question per idea, one pause check per chapter, at most one light line per chapter, plain words; 12–15 min.
+# D02 · "The 90-day clock, the crop calendar, and the drawing-power line" · CLASS EDITION (script c2, 2026-12-07, with cue sheet)
+* Status: c2, 2026-12-07 (c1 Gemini draft 2026-11-24; review_c1 ADOPT WITH FIXES, 1 H + 10 M fixed: H1 plain words (short forms hyphenated with full forms, every term one plain line, five confusion points); M1 warm-up answers D01b homework and preview; M2 story to South Bank's Guntur branch (Divya, Sahana, officer Prakash; Subba Rao, Krishna Hardware, Mr. Ravi); M3 erosion jumps only for an account already N-P-A; M4 cane-loan N-P-A date and ageing by dates; M5 "lower of limit and drawing power"; M6 borrower-wise covers the borrower's bonds the bank holds; M7 guarantee shelters the shelf, not the income, and S-M-A two below C-R-I-L-C size; M8 template lines replaced; M9 new greeting / goodbye, provision preview; M10 fact sheet repaired. Lows: L1 book trap card + line N028b; L2 card at N045; L3 no digits spoken; L4 rule card named in full, no dashes in N111; L5 leased-asset card at N028a; L6 card at N081; L7 homework moved to a 31 May due date, practice Q9–Q10 added; L8 header and map_nodes. No Low skipped). Lessons up to 18–20 min (owner, 2026-12-07).
 * Plan: course/bfm/D/plans_D.md §D02 (v3 additions (1)–(3)). Course order v4: D01b → D02 → D03 → D04.
 * Syllabus: D3.1 (Asset classification, with the income-recognition part of the IRACP Directions).
-* Facts: D02_fact_sheet (F1–F38), rows cited as [F#]. Sums: D02_numericals, checked two ways in Python. Practice: D02_practice.
-* Rule version (opening card): "RBI (Commercial Banks – Income Recognition, Asset Classification and Provisioning) Directions, 2025 (updated 1 Oct 2026) · RBI (Commercial Banks – Resolution of Stressed Assets) Directions, 2025 (updated 1 Oct 2026) · ECL Directions, 2026 (issued 27 Apr 2026, effective 1 Apr 2027: issued, coming) · as at 31 December 2026".
-* Greeting / goodbye (new, checked against greetings.md): greeting "Hello everyone, welcome to the asset quality class. Keep a pen and a calendar in mind today."; goodbye "That's how banks draw the line between standard and bad loans. Rest well, and I'll see you in the next class."
-* Story: Branch officer Raghav at a Guntur branch reviews three unpaid accounts on 31 March: (1) farmer Subba Rao's sugarcane crop loan (18-month crop season, unpaid 7 months since 31 August); (2) Meena Hardware's cash credit (₹20 lakh limit, ₹18 lakh drawing power, balance ₹19 lakh continuously for 101 days since 20 December); (3) Arjun's credit card (minimum amount due unpaid 106 days since statement due date 15 December). All names, amounts, and dates are illustrative.
-* Holds: questions >= 3 s; one-step sums 8 s; "your turn" 15 s; map 3–5 s per node.
-* Say it right: "N-P-A", "S-M-A zero / one / two", "I-R-A-C-P", "C-R-I-L-C", "S-L-B-C", "O-D / C-C", "S-N-F-A", "E-C-L", "S-I-C-R".
-* Not in this video: provisioning percentages and PCR (next class); restructuring upgrade monitoring/specified periods, IBC CIRP, NARCL, wilful defaulters (case-study class after next).
-* Length: 1,981 spoken words + ~2.5 min holds ≈ 15.7 min at 150 wpm. Chapters: warm-up (~1.1 min) · 1 90-day idea, income recognition, SNFA (~2.9 min) · 2 SMA, day-end rule, CRILC (~2.7 min) · 3 special cases: crops, OD/CC, working capital, credit cards, upgrades (~4.1 min) · 4 NPA classes, security erosion, ECL coming (~2.6 min) · close (~1.1 min).
-* Cue sheet: S scene · N note · G glow · B board mark · M map · C card · H hold. Picture: 90-day clock (green = standard, amber = SMA, red = NPA); crop calendar (short vs long duration); CC account with drawing-power line.
+* Facts: research/bfm/facts/D3.1_D02.md ([F1]–[F39], with a-rows F6a, F13a, F14a, F15a, F36a). Sums: numericals.md, each solved two ways. Practice: practice.md. Map nodes: map_nodes.md.
+* Rule version (opening card): "RBI (Commercial Banks – Income Recognition, Asset Classification and Provisioning) Directions, 2025 (updated 1 Oct 2026) · RBI (Commercial Banks – Resolution of Stressed Assets) Directions, 2025 (updated 1 Oct 2026) · RBI (Commercial Banks – Asset Classification, Provisioning and Income Recognition) Directions, 2026 (ECL; issued 27 Apr 2026, in force 1 Apr 2027: issued, coming) · as at 31 December 2026".
+* Greeting / goodbye (new, checked against greetings.md): greeting "Loan accounts, as promised, and today the calendar decides which shelf each one sits on. Glad you are here, everyone." (picks up D01b's "we meet again over loan accounts"); goodbye "That is the calendar every loan lives by, from the first missed day to the loss shelf. Keep your dates exact; provisions are waiting."
+* Story: South Bank's Guntur branch (illustrative; continues D01 / D01b). On 31 March, year-end, Divya (branch manager, D01) takes Sahana (new officer, never worked in a bank) to Guntur, where officer Prakash has three unpaid accounts: (1) farmer Subba Rao's sugarcane crop loan (18-month season, unpaid 7 months since 31 August); (2) Krishna Hardware's cash credit (limit ₹20 lakh, drawing power ₹18 lakh, balance ₹19 lakh continuously for 101 days since 20 December); (3) Mr. Ravi's credit card (minimum amount due unpaid 106 days past the statement due date, 15 December). Sahana asks the plain-words questions. All names, amounts and dates illustrative.
+* Confusion points (spoon-fed): (a) counting the day-end dates: exact days, not months; 29 June, not 30 June (N046–N053); (b) cash credit / overdraft: the lower of limit and drawing power is the ceiling; no S-M-A zero; the three out-of-order tests, including "under the limit but still N-P-A" (N042–N043, N058–N059, N071–N078, N088–N089); (c) crop seasons vs ninety days: two seasons short, one season long; who qualifies; when the cane loan actually turns N-P-A (N063–N070, N118–N119); (d) erosion denominators (half of the last assessed value; ten per cent of the loan), and only for an account already N-P-A (N101–N109); (e) ageing by dates: sub-standard up to twelve months, then doubtful, D-one counted from the day it became doubtful (N097–N099c, N113–N114).
+* Holds: questions at least 3 s; one-step sums 8 s; "your turn" 15 s; map 5 s.
+* Say it right: short forms written hyphenated in the script (N-P-A, S-M-A, E-M-I, C-R-I-L-C, S-L-B-C, S-N-F-A, E-C-L); say_it_right.py writes them plain. "S-M-A zero / one / two" and "D-one / D-two / D-three" in words. Spoken in full, never as letters: drawing power, cash credit, overdraft, the asset classification rules (cards may keep DP / CC / OD / IRACP).
+* Not in this video: provisioning percentages and PCR (D03); restructuring upgrade, monitoring and specified periods, IBC, NARCL, wilful defaulters (D04); the unsecured-exposure test (D03); stock audit and three-yearly valuation of large NPAs (F37, fact sheet only); securitisation and derivative NPA triggers (F7, fact sheet only).
+* Length: 2,551 spoken words across 139 lines ÷ 140 wpm + 98 s of holds ≈ 19.9 min (max 25 words a line; 0 spoken digits or lesson codes). N007 (exam-signal line; badge kept as a card on N008) and N112 (its box moved to N116) cut for length. Chapters: warm-up (~1.5 min) · 1 ninety-day idea, income, S-N-F-A (~4.9 min) · 2 S-M-A, day-end, C-R-I-L-C (~3.4 min) · 3 special cases (~5.1 min) · 4 N-P-A shelves, erosion, E-C-L (~3.5 min) · close (~1.4 min).
+* Cue sheet: S scene · N note · G glow · B board mark · M map · C card · H hold. Picture: 90-day clock (green = standard, amber = SMA, red = NPA); crop calendar (short vs long duration); CC account bar with the limit line and the lower drawing-power line; NPA staircase with a trapdoor.
 
 
 ---
 
 ## Warm-up
 
-N001 · Hello everyone, welcome to the asset quality class. Keep a pen and a calendar in mind today.
-> 1 S: opening card (rule version: RBI IRACP Directions 2025 updated 1 Oct 2026 · Resolution of Stressed Assets Directions 2025 · ECL 2026 issued, coming · as at 31 Dec 2026) on "welcome" [F3, F38] · 2 N: title "Asset Classification: NPA & SMA" on "asset quality"
+N001 · [warmly] Loan accounts, as promised, and today the calendar decides which shelf each one sits on. Glad you are here, everyone.
+> 0 C: rule-version card (IRACP Directions 2025 updated 1 Oct 2026 · Resolution of Stressed Assets Directions 2025 updated 1 Oct 2026 · Asset Classification, Provisioning and Income Recognition Directions 2026 (ECL): issued, coming, in force 1 Apr 2027 · as at 31 Dec 2026) [F3, F38] · 1 S: notebook page; title "Standard, SMA, NPA: the loan calendar"
 
 
-N002 · Put your phone on silent, keep your basic calculator near, and let us do two quick checks.
-> 1 C: basic calculator icon on "calculator"
+N002 · First, last class's split. Deposit at six per cent, loan at nine point eight; three-year transfer price seven, five-year seven point five. Your three slices?
+> 1 C: homework card "Dep 6.00% · 3Y FTP 7.00% · 5Y FTP 7.50% · Loan 9.80%" · H: 8 s
 
 
-N003 · From last class, who approves the bank's ALM policy, and who executes it?
-> 1 C: recall card "Last class: ALM policy" on "ALM policy" · 2 H: 3 s
+N003 · Deposit side keeps seven minus six, one per cent. Lending side keeps nine point eight minus seven point five, two point three per cent.
+> 1 N: "Deposit: 7.00 − 6.00 = 1.00 · Lending: 9.80 − 7.50 = 2.30" · keys: 7 − 6 = · 9.8 − 7.5 =
 
 
-N004 · The Board approves, ALCO decides, and the treasury executes.
-> 1 N: "Board approves · ALCO decides · Treasury executes" on "Board approves"
+N004 · Treasury keeps seven point five minus seven, half a per cent. Together three point eight: exactly nine point eight minus six.
+> 1 C: card "7.00 − 6.00 = 1.00 · 9.80 − 7.50 = 2.30 · 7.50 − 7.00 = 0.50 · total 3.80 = 9.80 − 6.00 ✓" · keys: 1 + 2.3 + 0.5 = 3.8 · 9.8 − 6 = 3.8
 
 
-N005 · Earlier still, on which shelf of the balance sheet do loans sit?
-> 1 C: recall card "Balance sheet: two shelves" on "shelf" · 2 H: 3 s
+N005 · But that two point three per cent comes only if the borrower pays.
+> 1 G: the 2.30 slice flickers grey
 
 
-N006 · The asset shelf, which is why loan quality is called asset quality.
-> 1 N: "Loans = Asset shelf" on "asset shelf"
+N006 · When does a missed instalment make a loan an S-M-A, a special mention account, and then an N-P-A, a non-performing asset? Today, with dates.
+> 1 S: 90-day clock: green → amber (SMA) → red (NPA) [F4, F16]
 
 
-N007 · This topic appeared in six of seven recent exam cycles, with twenty-nine recalled questions.
-> 1 C: exam-signal badge "6 of 7 cycles · 29 recalled items" on "six of seven"
+N008 · By the end, you will put any loan on its right shelf and know when its interest counts.
+> 1 N: goal line "Any loan → right shelf · when interest counts" · 2 C: exam-signal badge "6 of 7 cycles · 29 recalled items"
 
 
-N008 · Today you will classify any loan, from crop loans to credit cards, and book NPA income right.
-> 1 N: goal line "Classify any loan · Book NPA income" on "classify any loan"
+N009 · Easy one first. A term loan's E-M-I, the equated monthly instalment, is sixty days overdue. Is it already a non-performing asset?
+> 1 S: 90-day clock showing day 60 in amber [F6] · 2 H: 3 s
 
 
-N009 · Easy win first: a term loan EMI is sixty days overdue. Is it NPA today?
-> 1 S: 90-day clock showing day 60 in amber on "sixty days" [F6] · 2 H: 3 s
+N010 · No. A term loan turns N-P-A only after more than ninety days overdue. At sixty it is still standard, a healthy loan, but flagged.
+> 1 N: "Term loan NPA: > 90 days overdue · day 60 = standard (flagged)" [F6]
 
+## Chapter 1 · The ninety-day idea, income recognition, and SNFA
 
-N010 · No; a term loan turns NPA only when overdue for more than ninety days.
-> 1 N: "Term loan NPA: > 90 days" on "more than ninety days" [F6]
+N011 · Thirty-first March, year-end. Divya takes Sahana to South Bank's Guntur branch, where officer Prakash has three unpaid accounts. All names and figures are illustrative.
+> 1 S: Guntur branch desk, Prakash with three folders (labelled "Illustrative")
 
-## Chapter 1 · The 90-day idea, income recognition, and SNFA
 
-N011 · Meet Raghav at a Guntur branch checking three unpaid accounts on thirty-one March. All figures are illustrative.
-> 1 S: Guntur branch desk with three folders (labelled "Illustrative") on "Raghav"
+N012 · One: farmer Subba Rao's sugarcane loan, unpaid for seven months.
+> 1 N: "1. Subba Rao · sugarcane · unpaid 7 m"
 
 
-N012 · First, Subba Rao's sugarcane loan, unpaid seven months. Second, Meena Hardware's cash credit, above drawing power for one hundred one days.
-> 1 N: "1. Sugarcane: 7m unpaid · 2. CC: excess 101d" on "sugarcane loan"
+N012a · Two: Krishna Hardware's cash credit, a running loan account for its shop, above its drawing power for one hundred one days.
+> 1 N: "2. Krishna Hardware · cash credit · above DP 101 d"
 
 
-N013 · Third, Arjun's credit card, minimum due unpaid one hundred six days past the statement due date.
-> 1 N: "3. Credit card: unpaid 106d" on "credit card"
+N013 · Three: Mr. Ravi's credit card, minimum due unpaid one hundred six days past the due date. Which of these are N-P-As, non-performing assets?
+> 1 N: "3. Mr. Ravi · card · unpaid 106 d"
 
 
-N014 · Some think all three are NPAs; others think only two are. Hold that thought.
-> 1 C: split card "All 3 NPA? vs Only 2 NPA?" on "all three" · 2 H: 3 s
+N014 · Sahana guesses all three. Prakash says two. Write your own answer down; we settle it in chapter three.
+> 1 C: card "All 3? · Only 2?" · 2 H: 3 s
 
 
-N015 · India's IRACP norms began on the Narasimham Committee recommendations, replacing the old subjective Health Code system.
-> 1 N: "Narasimham Committee → objective norms" on "Narasimham Committee" [F1, F2]
+N015 · Why objective rules? In nineteen ninety-one, the Narasimham Committee said bad loans must be judged by repayment record, not by a manager's feeling.
+> 1 N: card "Narasimham Committee → objective IRACP norms (old Health Code: subjective)" [F1, F2]
 
 
-N016 · A non-performing asset, or NPA, is an asset, including a leased asset, that has ceased generating income.
-> 1 C: names-first card "NPA: ceased to generate income" on "non-performing asset" [F4]
+N015a · Before that, banks graded loans by a Health Code of eight grades, set by judgement.
+> 1 B: strike "Health Code (8 grades, judgement)" [F2]
 
 
-N017 · An amount is overdue if unpaid on the due date fixed by the bank.
-> 1 C: names-first card "Overdue: unpaid on due date" on "overdue" [F5]
+N016 · So, in exam words: an N-P-A, a non-performing asset, is an asset, including a leased asset, that has stopped earning income for the bank.
+> 1 C: names-first card "NPA: an asset (incl. leased) that has ceased to generate income" [F4]
 
 
-N018 · Term loans and discounted bills turn NPA when principal or interest stays overdue beyond ninety days.
-> 1 G: 90-day clock turns red past day 90 on "beyond ninety days" [F6]
+N017 · Sahana asks what overdue means. Divya: not paid on the due date the bank fixed. One rupee short, one day late, the clock starts.
+> 1 C: names-first card "Overdue: not paid on the due date fixed by the bank" [F5]
 
 
-N019 · Many think strong collateral or a rich guarantor prevents NPA. That is wrong.
-> 1 C: misconception card "Strong security prevents NPA?" on "strong collateral" [F8]
+N018 · Term loans, and bills the bank has discounted, turn N-P-A when principal or interest stays overdue for more than ninety days.
+> 1 G: 90-day clock turns red past day 90 [F6]
 
 
-N020 · Classification rests strictly on the record of recovery, never on security or borrower net worth.
-> 1 B: strike "Strong security" · N: "Rule: Record of recovery only" on "record of recovery" [F8]
+N019 · Your branch instinct says a rich guarantor keeps a loan safe. The rule ignores him.
+> 1 C: card "Strong security / rich guarantor prevents NPA? ✗" [F8]
 
 
-N021 · Classification is borrower-wise, not facility-wise. One failed loan turns every facility and security of that borrower NPA.
-> 1 N: "Borrower-wise, NOT facility-wise" on "borrower-wise" [F9] · 2 B: underline "Borrower-wise" on "every facility"
+N020 · Only the record of recovery counts: what was actually repaid. Security and the borrower's wealth do not.
+> 1 B: strike "Security / net worth" · N: "Rule: record of recovery only" [F8]
 
 
-N022 · Narrow exceptions: bills discounted under LC, PACS on-lending, Central Government guarantees, and select deposit-backed loans.
-> 1 N: "Exceptions: LC bills · PACS · Central Govt · TD/NSC/KVP/LIC" on "Narrow exceptions" [F10]
+N021 · And it is borrower-wise. If one loan turns N-P-A, every loan to that borrower, and any bonds of his the bank holds, turn N-P-A.
+> 1 N: "Borrower-wise: all facilities + his securities the bank holds (NPI)" [F9] · 2 B: underline "Borrower-wise"
 
 
-N023 · Watch two traps. Loans against pledged ornaments or government securities are not exempt, even with full margin.
-> 1 C: trap card "Exempt: TD/NSC/KVP/LIC (with margin) · NOT exempt: Gold ornaments, G-secs" on "ornaments" [F10]
+N022 · A few narrow exceptions stand alone: bills discounted under a letter of credit, loans to village societies for re-lending to farmers, and Central Government-guaranteed loans.
+> 1 N: card "LC bills · PACS on-lending · Central Govt · TD / NSC / KVP / LIC" [F10]
 
 
-N024 · Central Government guaranteed loans turn NPA only on repudiation; State Government guaranteed loans follow ninety days.
-> 1 C: trap card "Central Govt: on repudiation · State Govt: 90 days" on "repudiation" [F10]
+N022a · Also loans against term deposits, National Savings Certificates, Kisan Vikas Patras and Life Insurance Corporation policies, with enough margin.
+> 1 N: "TD · NSC · KVP · LIC policy (with margin)" [F10]
 
 
-N025 · In a consortium, each bank classifies by its own recovery; if the lead bank withholds your share, it is NPA.
-> 1 N: "Consortium: individual bank's recovery" on "own recovery" [F11]
+N022b · Margin means the security is worth more than the loan, so the bank simply cashes it.
+> 1 S: deposit bar taller than loan bar; gap labelled "margin"
 
 
-N026 · Now income recognition: accrual basis applies only to Standard assets; NPAs follow actual cash receipt.
-> 1 N: "Income: Standard = Accrual · NPA = Cash basis" on "cash receipt" [F12] · 2 M: node "Income recognition" on "income recognition"
+N023 · Two traps here. Loans against gold ornaments or Government bonds are not exempt, even with full margin.
+> 1 C: trap card "Exempt: TD / NSC / KVP / LIC (with margin) · NOT exempt: gold ornaments, G-secs, all other securities" [F10]
 
 
-N027 · Even an overdue Central Government guaranteed loan cannot accrue interest; the exemption never covers income recognition.
-> 1 B: box "Govt guarantee ≠ accrual income" on "never covers" [F12]
+N024 · A Central Government guarantee keeps a loan out of N-P-A until the Government refuses to pay when called. A State guarantee: normal ninety days.
+> 1 C: trap card "Central Govt: NPA only on repudiation when invoked · State Govt: normal 90 days" [F10]
 
 
-N028 · On turning NPA, reverse all unrealised past interest through P&L, and record future interest in a Memorandum account.
-> 1 N: "Reverse unrealised interest · Memorandum account (excluded from Gross Advances)" on "reverse" [F13, F14]
+N025 · When several banks lend together, a consortium, each goes by the money it actually received. If the lead bank holds back its share: N-P-A.
+> 1 N: "Consortium: each bank's own recovery" [F11]
 
 
-N029 · Never book interest paid out of a fresh loan to the same borrower; that is evergreening.
-> 1 N: "No fresh loan to pay interest" on "fresh loan" [F14]
+N026 · Now income. On a standard loan, interest is booked as it falls due, called accrual. On an N-P-A, only when cash actually arrives.
+> 1 N: "Income: Standard = accrual · NPA = cash basis" [F12] · 2 M: node "Income recognition"
 
 
-N030 · Effective one October twenty-twenty-six, Specified Non-Financial Assets, or SNFAs, mean immovable property acquired to settle borrower dues.
-> 1 C: names-first card "SNFA: immovable asset acquired in settlement (from 1 Oct 2026)" on "Specified Non-Financial Assets" [F15]
+N027 · But past ninety days overdue, even that guaranteed loan earns interest only in cash. The guarantee shelters the shelf, not the income.
+> 1 B: box "Central Govt guarantee ≠ accrual income" [F12, F13a]
 
 
-N031 · Banks cannot book prior unrealised interest upon acquiring an SNFA; legacy amounts must reverse by thirty September twenty-twenty-seven.
-> 1 N: "SNFA (1 Oct 2026): no prior unrealised interest · reverse legacy by 30 Sep 2027" on "thirty September" [F15]
+N028 · The day a loan turns N-P-A, interest booked earlier but never received is taken back out of the profit and loss account.
+> 1 N: "Turns NPA → reverse ALL unrealised past interest (debit P&L)" [F13]
 
 
-N032 · Actual income received from an SNFA is booked under other income only in the year realised.
-> 1 N: "SNFA receipts = Other income (when realised)" on "other income" [F15]
+N028a · Further interest is only noted in a side register, the Memorandum account. It never enters income or the advances total.
+> 1 N: "Memorandum account (outside income and Gross Advances)" [F14] · 2 C: card "Leased asset turns NPA → finance charge booked but unpaid is reversed (para 131); fees / commission too (para 130)" [F14a]
 
 
-N033 · Pause check, Chapter One. Question one: a borrower's housing loan is Standard, his car loan is NPA. Status of both?
-> 1 C: pause check card "Ch1 Q1: Car loan NPA → Housing loan?" on "Question one" · 2 H: 3 s
+N028b · Older books reverse only last year's interest. Today's rule: every rupee booked and never received.
+> 1 C: trap card "Book: NPA if a quarter's interest unpaid 90 days from quarter end ✗ · out of order checked on balance-sheet date ✗ → every day-end · reverse only last year's interest ✗ → entire unrealised past interest (para 128)" [F39]
 
 
-N034 · Both are NPA, because classification is borrower-wise, not facility-wise.
-> 1 N: "A1: Both NPA (borrower-wise)" on "Both are NPA" [F9]
+N029 · And interest paid with a fresh loan from the same bank does not count. That is evergreening, keeping a dead loan looking alive.
+> 1 N: "Interest paid from a fresh loan ≠ income (evergreening)" [F14]
 
 
-N035 · Question two: a loan against pledged ornaments is ninety-five days overdue with ample margin. Exempt from NPA?
-> 1 C: pause check card "Ch1 Q2: Gold ornaments loan 95d overdue?" on "Question two" · 2 H: 3 s
+N030 · From first October twenty twenty-six, one new term: S-N-F-A, a specified non-financial asset.
+> 1 C: names-first card "SNFA: Specified Non-Financial Asset (from 1 Oct 2026)" [F15]
 
 
-N036 · No; only term deposits, NSCs, KVPs, and LIC policies with adequate margin qualify.
-> 1 N: "A2: NPA (gold ornaments not exempt)" on "term deposits" [F10]
+N030a · It means land or a building the bank takes over to settle a borrower's dues.
+> 1 S: house icon moves from borrower to bank, "in satisfaction of dues" [F15a]
 
 
-N037 · One thing to remember: record of recovery decides NPA, borrower-wise, and NPA interest is cash-only.
-> 1 G: highlight Chapter 1 summary on "One thing to remember" [F8, F9, F12]
+N031 · The bank cannot book the old unpaid interest when it takes one over. Any booked earlier is reversed by thirtieth September twenty twenty-seven.
+> 1 N: "SNFA: no prior unrealised interest as income · legacy reversed by 30 Sep 2027" [F15]
+
+
+N032 · Money actually received from it goes to other income, in the year it arrives.
+> 1 N: "SNFA receipts = other income (year realised)" [F15]
+
+
+N033 · Before Prakash opens the next file, two for you. A borrower's housing loan is standard; his car loan is N-P-A. Status of both?
+> 1 C: card "Car loan NPA → housing loan?" · 2 H: 3 s
+
+
+N034 · Both N-P-A. Classification goes borrower by borrower, not loan by loan.
+> 1 N: "Both NPA (borrower-wise)" [F9]
+
+
+N035 · Next: a loan against gold ornaments is ninety-five days overdue, with plenty of margin. Safe from N-P-A?
+> 1 C: card "Gold loan 95 d overdue, full margin?" · 2 H: 3 s
+
+
+N036 · No. Gold is not on the list; only deposits, those certificates and insurance policies are.
+> 1 N: "NPA (gold ornaments not exempt)" [F10]
+
+
+N037 · If chapter one leaves one line: repayment record decides, borrower by borrower, and an N-P-A's interest counts only in cash.
+> 1 G: chapter 1 summary glows [F8, F9, F12]
 
 ## Chapter 2 · SMA, the day-end rule, and CRILC
 
-N038 · Chapter Two: early warning before day ninety. Recall first: where do banks record uncollected interest on an NPA?
-> 1 C: recall card "Ch1 recall: uncollected NPA interest?" on "Recall first" · 2 H: 3 s
+N038 · Prakash's next worry is loans not yet at ninety days. First: where does an N-P-A's unpaid interest go?
+> 1 C: card "Unpaid NPA interest goes where?" · 2 H: 3 s
 
 
-N039 · In a Memorandum account, excluded from Gross Advances.
-> 1 N: "Memorandum account (outside Gross Advances)" on "Memorandum account" [F14]
+N039 · The Memorandum account, outside income and the advances total.
+> 1 N: "Memorandum account (outside Gross Advances)" [F14]
 
 
-N040 · Immediately on default, banks flag stress as Special Mention Accounts, or SMA.
-> 1 C: names-first card "SMA: Special Mention Account" on "Special Mention Accounts" [F16] · 2 M: node "SMA" on "SMA"
+N040 · Before ninety days comes an early flag. S-M-A, special mention account, means watch this one; it starts the day a payment is missed.
+> 1 C: names-first card "SMA: Special Mention Account" [F16] · 2 M: node "SMA"
 
 
-N041 · For non-revolving loans: SMA-0 is up to thirty days; SMA-1, thirty-one to sixty; SMA-2, sixty-one to ninety.
-> 1 S: 90-day clock with amber bands "SMA-0 (≤30d) · SMA-1 (>30–60d) · SMA-2 (>60–90d)" on "SMA-0" [F16]
+N041 · For a term loan: S-M-A zero is up to thirty days; S-M-A one, over thirty up to sixty; S-M-A two, over sixty up to ninety.
+> 1 S: 90-day clock with amber bands "SMA-0 (≤ 30 d) · SMA-1 (> 30–60 d) · SMA-2 (> 60–90 d)" [F16]
 
 
-N042 · Classic twist for revolving cash credit and overdraft: does CC have an SMA-0 bucket?
-> 1 C: trap card "CC / OD: Is there an SMA-0?" on "SMA-0 bucket" [F17] · 2 H: 3 s
+N042 · Now a cash credit, or an overdraft, which lets a current account go below zero. Does it have an S-M-A zero?
+> 1 C: trap card "CC / OD: is there an SMA-0?" [F17] · 2 H: 3 s
 
 
-N043 · No. Revolving facilities skip SMA-0 and start at SMA-1 when continuous excess over limit or DP crosses thirty days.
-> 1 N: "CC/OD: NO SMA-0 · SMA-1 (>30–60d) · SMA-2 (>60–90d)" on "skip SMA-0" [F17]
+N043 · No. S-M-A one starts when the balance stays above the lower of limit and drawing power for over thirty days.
+> 1 N: "CC / OD: no SMA-0 · SMA-1 (> 30–60 d) · SMA-2 (> 60–90 d) · excess over the LOWER of limit and DP" [F17]
 
 
-N044 · SMA covers every loan, including retail loans, except agricultural advances governed by crop seasons.
-> 1 N: "SMA: all loans (incl. retail) · exempt: crop-season agri" on "crop seasons" [F18]
+N044 · S-M-A covers every loan of every size, retail too. Only crop-season farm loans stay outside.
+> 1 N: "SMA: all loans, any size (incl. retail) · outside: crop-season farm loans" [F18]
 
 
-N045 · Flagging runs during the automated day-end process, and the classification date is that exact calendar date.
-> 1 N: "Day-end STP · calendar date of run" on "day-end process" [F19, F20]
+N045 · The flag is set in the bank's automatic day-end run, and dated that calendar day.
+> 1 N: "Day-end STP · date = that calendar date" [F19, F20] · 2 C: card "Loans sanctioned from 31 Dec 2021: the agreement shows example SMA / NPA dates (para 13)" [F6a]
 
 
-N046 · Let us work RBI's exact date sum. An EMI due thirty-one March stays unpaid at day-end.
-> 1 S: calendar strip starting "Due: 31 Mar (Overdue)" on "thirty-one March" [F19]
+N046 · Let us count RBI's own example. An E-M-I due thirty-first March stays unpaid at day-end.
+> 1 S: calendar strip "Due: 31 Mar (overdue at day-end)" [F19]
 
 
-N047 · Write this down once: count thirty exact continuous days, never calendar months.
-> 1 B: box "Count 30 / 60 / 90 exact days" on "Write this down" [F19]
+N047 · Count exact days, thirty at a time, never calendar months.
+> 1 B: box "Count 30 / 60 / 90 exact days" [F19]
 
 
-N048 · April has thirty days. On thirty April day-end, thirty days finish: SMA-1.
-> 1 N: "31 Mar + 30d = 30 Apr (SMA-1)" on "thirty April" [F19]
+N048 · April has thirty days. At day-end on thirtieth April, thirty days are complete: S-M-A one.
+> 1 N: "31 Mar + 30 d = 30 Apr (SMA-1)" [F19]
 
 
-N049 · Press thirty plus thirty equals sixty. May has thirty-one days, so thirty May day-end is SMA-2.
-> 1 N: "30 Apr + 30d = 30 May (SMA-2) · keys: 30 + 30 =" on "thirty May" [F19]
+N049 · Press thirty plus thirty equals: sixty. May has thirty-one days, so day-end on thirtieth May makes it S-M-A two.
+> 1 N: "30 Apr + 30 d = 30 May (SMA-2) · keys: 30 + 30 = 60" [F19]
 
 
-N050 · Press sixty plus thirty equals ninety. One day left in May plus twenty-nine in June gives twenty-nine June: NPA.
-> 1 N: "30 May + 30d = 29 Jun (NPA) · keys: 60 + 30 = 90" on "twenty-nine June" [F19]
+N050 · Press sixty plus thirty equals: ninety. One day left in May, plus twenty-nine in June: twenty-ninth June, N-P-A.
+> 1 N: "30 May + 30 d = 29 Jun (NPA) · keys: 60 + 30 = 90 · 31 − 30 = 1 · 30 − 1 = 29" [F19]
 
 
-N051 · Many answer thirty June by adding three months; that is ninety-one days, one day late.
-> 1 C: error-analysis card "Common error: 30 Jun (3 months = 91d)" on "ninety-one days" [F19]
+N051 · Add three months and you get thirtieth June. That is ninety-one days: one day late, and the wrong option.
+> 1 C: error card "30 Jun = 3 months = 91 d ✗ · 29 Jun ✓" [F19]
 
 
-N052 · Your turn. EMI due thirty June stays unpaid. Which date is SMA-1? July has thirty-one days.
-> 1 C: "Your turn: Due 30 Jun → SMA-1 date?" on "thirty June" [F19] · 2 H: 15 s
+N052 · Your turn. An E-M-I due thirtieth June stays unpaid. Which date is S-M-A one? July has thirty-one days.
+> 1 C: "Your turn: due 30 Jun → SMA-1 date?" [F19] · 2 H: 15 s
 
 
-N053 · Thirty July, because thirty exact days from thirty June lands on thirty July day-end.
-> 1 N: "30 Jun + 30d = 30 Jul (SMA-1)" on "Thirty July" [F19]
+N053 · Thirtieth July. Thirty exact days from thirtieth June end at day-end on thirtieth July.
+> 1 N: "30 Jun + 30 d = 30 Jul (SMA-1)" [F19]
 
 
-N054 · For borrowers with aggregate exposure of five crore rupees and above, banks report SMA monthly to CRILC.
-> 1 C: names-first card "CRILC: Large Credits ≥ ₹5 crore" on "CRILC" [F21]
+N054 · Large borrowers get one more watch. C-R-I-L-C, the Central Repository of Information on Large Credits, is RBI's shared database of big borrowers.
+> 1 C: names-first card "CRILC: Central Repository of Information on Large Credits" [F21]
 
 
-N055 · Banks also send CRILC a weekly default report every Friday for system-wide early warning.
-> 1 N: "CRILC ≥ ₹5 cr: Monthly main + Weekly Friday default" on "every Friday" [F21]
+N054a · Banks report every borrower with five crore rupees or more of exposure, with its S-M-A status, monthly.
+> 1 N: "CRILC: exposure ≥ ₹5 crore · monthly, with SMA status" [F21]
 
 
-N056 · Pause check, Chapter Two. Question one: a three-crore loan is SMA-2. Must the bank report it to CRILC?
-> 1 C: pause check card "Ch2 Q1: ₹3 cr SMA-2 → CRILC?" on "Question one" · 2 H: 3 s
+N055 · And every Friday, a weekly report of defaults.
+> 1 N: "+ weekly default report: every Friday (close of business)" [F21]
 
 
-N057 · No, because CRILC starts at five crore rupees and above.
-> 1 N: "A1: No (threshold ₹5 crore)" on "five crore" [F21]
+N056 · Sahana tests herself. A three-crore loan is S-M-A two. Does it go to C-R-I-L-C?
+> 1 C: card "₹3 cr loan, SMA-2 → CRILC?" · 2 H: 3 s
 
 
-N058 · Question two: a cash credit stays above DP for twenty days. What is its SMA tag?
-> 1 C: pause check card "Ch2 Q2: CC excess 20d → SMA?" on "Question two" · 2 H: 3 s
+N057 · No. It is still S-M-A two in the bank's own books; only the C-R-I-L-C report starts at five crore.
+> 1 N: "Still SMA-2 in own books · CRILC only ≥ ₹5 cr" [F18, F21]
 
 
-N059 · None; revolving facilities have no SMA-0, so SMA-1 starts only after thirty continuous days.
-> 1 N: "A2: None (no SMA-0 for CC)" on "no SMA-0" [F17]
+N058 · And a cash credit has stayed above its drawing power for twenty days. Which flag?
+> 1 C: card "CC excess 20 d → which SMA?" · 2 H: 3 s
 
 
-N060 · One thing to remember: SMA tags at day-end by exact days, CC skips SMA-0, and CRILC tracks five crore plus.
-> 1 G: highlight Chapter 2 summary on "One thing to remember" [F17, F19, F21]
+N059 · None yet. A cash credit has no S-M-A zero, so S-M-A one waits for more than thirty days.
+> 1 N: "None (no SMA-0 for CC / OD)" [F17]
+
+
+N060 · So: flags at day-end by exact days, cash credit skips the first flag, and big borrowers go to C-R-I-L-C.
+> 1 G: chapter 2 summary glows [F17, F19, F21]
 
 ## Chapter 3 · Special cases: crops, OD/CC, working capital, credit cards, and upgrades
 
-N061 · Chapter Three: special cases. Recall from Chapter Two: which weekday is the weekly CRILC default report due?
-> 1 C: recall card "Ch2 recall: Weekly CRILC day?" on "Chapter Two" · 2 H: 3 s
+N061 · Back in Guntur. Quickly first: which weekday does the weekly C-R-I-L-C default report go?
+> 1 C: card "Weekly CRILC report: which day?" · 2 H: 3 s
 
 
-N062 · Every Friday by close of business, or the prior working day on a holiday.
-> 1 N: "Weekly CRILC: every Friday" on "Every Friday" [F21]
+N062 · Friday, or the working day before if Friday is a holiday.
+> 1 N: "Every Friday (or the preceding working day)" [F21]
 
 
-N063 · Back to Raghav's three folders. First, Subba Rao's sugarcane loan, unpaid seven months.
-> 1 S: crop calendar (short ≤1 yr vs long >1 yr) on "sugarcane loan" [F22]
+N063 · Prakash opens the first file. Subba Rao's sugarcane loan, unpaid seven months.
+> 1 S: crop calendar (short ≤ 1 yr vs long > 1 yr) [F22]
 
 
-N064 · Many counted ninety days and marked it NPA. That is the classic agriculture trap.
-> 1 C: trap card "Agri trap: 90 days vs Crop seasons" on "ninety days" [F22]
+N064 · Count ninety days here and you mark a healthy farmer as a defaulter.
+> 1 C: trap card "Crop loan: 90 days ✗ · crop seasons ✓" [F22]
 
 
-N065 · Eligible farm credit follows crop seasons fixed by the State Level Bankers' Committee, not ninety days.
-> 1 N: "Crop season fixed by SLBC" on "State Level Bankers' Committee" [F22]
+N065 · Farm loans run on the farmer's calendar. A crop season is the time up to harvest, fixed by the S-L-B-C, the State Level Bankers' Committee.
+> 1 N: "Crop season = period up to harvest, fixed by SLBC" [F22]
 
 
-N066 · Short-duration crops, up to one year like paddy, turn NPA after two overdue crop seasons.
-> 1 N: "Short-duration (≤1 yr): 2 crop seasons" on "two overdue crop seasons" [F22]
+N066 · Short-duration crops, season up to one year, like paddy: N-P-A after two crop seasons overdue.
+> 1 N: "Short duration (≤ 1 yr): 2 crop seasons overdue" [F22]
 
 
-N067 · Long-duration crops, over one year like sugarcane, turn NPA after one overdue crop season.
-> 1 N: "Long-duration (>1 yr, sugarcane): 1 crop season" on "one overdue crop season" [F22]
+N067 · Long-duration crops, season over one year, like sugarcane: N-P-A after one crop season overdue.
+> 1 N: "Long duration (> 1 yr, sugarcane): 1 crop season overdue" [F22]
 
 
-N068 · Sugarcane's season is eighteen months; at seven months unpaid, Subba Rao's loan is still Standard on thirty-one March.
-> 1 G: Folder 1 (Subba Rao) stamped "STANDARD" in green on "still Standard" [F22]
+N068 · Sugarcane's season here is eighteen months. Unpaid seven months, Subba Rao's loan is still standard.
+> 1 G: folder 1 (Subba Rao) stamped "STANDARD" in green [F22]
 
 
-N069 · Boundary: crop seasons cover individual farmers, SHGs, JLGs, and corporate farmers or FPOs up to four crore rupees.
-> 1 N: "Eligible: farmers/SHGs/JLGs · corporate/FPOs ≤ ₹4 cr" on "four crore" [F23]
+N068a · When would it turn N-P-A? Only if still unpaid one full season after its due date: eighteen months after thirty-first August.
+> 1 C: card "Long crop: NPA after 1 season overdue · cane 18 m → 31 Aug + 18 m" [F22]
 
 
-N070 · All other agricultural loans follow the normal ninety-day norm.
-> 1 N: "Other agri loans = 90 days" on "ninety-day" [F23]
+N069 · Who gets this calendar? Individual farmers, and their self-help groups and joint liability groups; and company or producer-organisation farmers, up to four crore rupees.
+> 1 N: "Farmers · SHG / JLG · corporate farmers / FPO ≤ ₹4 cr" [F23]
 
 
-N071 · Next, Meena Hardware's cash credit. Refresher: sanctioned limit is the ceiling; drawing power comes from stock minus margin.
-> 1 S: CC bar: Sanctioned Limit ₹20 L · Drawing Power ₹18 L on "drawing power"
+N070 · Every other farm loan follows the normal ninety days.
+> 1 N: "Other farm loans = 90 days" [F23]
 
 
-N072 · An OD or CC turns NPA when out of order, meaning any one of three tests fails.
-> 1 C: names-first card "Out of order: ANY ONE of 3 tests" on "out of order" [F24]
+N071 · Next, Krishna Hardware's cash credit, a running account the shop draws and repays daily. The limit is the ceiling the bank sanctioned.
+> 1 S: CC bar: sanctioned limit line ₹20 L
 
 
-N073 · Test one: balance stays continuously above limit or drawing power for ninety days.
-> 1 N: "Test 1: Balance > Limit/DP continuously 90d" on "ninety days" [F24]
+N071a · Drawing power is what it may actually draw today: its stock's value minus a safety margin. The lower of the two is the real ceiling.
+> 1 S: lower line "Drawing power ₹18 L" · C: card "Ceiling = lower of limit (₹20 L) and drawing power (₹18 L)" [F17, F24]
 
 
-N074 · Meena Hardware stayed at nineteen lakh above eighteen lakh DP for one hundred one days, so it is NPA.
-> 1 G: Folder 2 (Meena Hardware) stamped "NPA (Test 1)" in red on "so it is NPA" [F24]
+N072 · In exam words, such an account becomes N-P-A when it is "out of order". Out of order means any one of three things has happened.
+> 1 C: names-first card "Out of order: ANY ONE of 3 tests" [F24]
 
 
-N075 · Many think staying under the limit keeps an OD Standard. Tests two and three break that belief.
-> 1 C: misconception card "Balance < DP = always Standard?" on "under the limit" [F24]
+N073 · Test one: the balance stays above the lower of limit and drawing power, without a break, for ninety days.
+> 1 N: "Test 1: balance > lower of limit / DP continuously 90 d" [F24]
 
 
-N076 · Test two: balance is within limit, but zero credits arrive continuously for ninety days.
-> 1 N: "Test 2: No credits continuously 90d" on "zero credits" [F24]
+N074 · Krishna Hardware sat at nineteen lakh against drawing power of eighteen, for one hundred one days. Test one fails: N-P-A.
+> 1 G: folder 2 (Krishna Hardware) stamped "NPA (test 1)" in red [F24]
 
 
-N077 · Test three: credits over the previous ninety days, including the run date, cannot cover interest debited then.
-> 1 N: "Test 3: Credits < interest debited (prev 90d incl. run day)" on "interest debited" [F24]
+N075 · "Under the limit, so it's fine," says Sahana. Tests two and three say otherwise.
+> 1 C: card "Balance under the limit = always standard? ✗" [F24]
 
 
-N078 · Out-of-order rules apply to every overdraft, including personal and interest-only overdrafts.
-> 1 N: "Applies to ALL ODs" on "every overdraft" [F24]
+N076 · Test two: the balance is within the ceiling, but no money at all comes in for ninety days in a row.
+> 1 N: "Test 2: no credits continuously 90 d" [F24]
 
 
-N079 · Now working-capital irregularity rules. First, stock statements used for drawing power must not be older than three months.
-> 1 N: "Stock statement ≤ 3 months (older = irregular DP)" on "three months" [F25]
+N077 · Test three: money comes in, but over the last ninety days, counting today, it is less than the interest charged.
+> 1 N: "Test 3: credits < interest debited (previous 90 d incl. today)" [F24]
 
 
-N080 · Drawings on an older stock statement for ninety continuous days turn the account NPA, even if profitable.
-> 1 N: "Irregular drawings 90 continuous days → NPA" on "ninety continuous days" [F25]
+N078 · This applies to every overdraft, even a personal one.
+> 1 N: "Applies to ALL overdrafts" [F24]
 
 
-N081 · Second, temporary deficiencies, like a brief excess or late statement, do not alone make an account NPA.
-> 1 N: "Temporary deficiencies alone ≠ NPA" on "temporary deficiencies" [F26]
+N079 · Drawing power comes from the stock statement, the borrower's monthly list of stock. Over three months old, and drawings on it are irregular.
+> 1 N: "Stock statement ≤ 3 months (older → DP irregular)" [F25]
 
 
-N082 · Third, regular and ad hoc limits need review within three months; unreviewed for one hundred eighty days means NPA.
-> 1 N: "Limit review: target 3m · 180d unreviewed → NPA" on "one hundred eighty days" [F27]
+N080 · If drawings on such an old statement go on for ninety days in a row, the account is N-P-A, even if the business thrives.
+> 1 N: "Irregular drawings 90 continuous days → NPA" [F25]
 
 
-N083 · Now Arjun's credit card: NPA if minimum amount due stays unpaid ninety days from the statement payment due date.
-> 1 G: Folder 3 (Arjun) stamped "NPA (106d)" in red on "payment due date" [F29]
+N081 · But a short slip alone, a brief excess, a late statement, a renewal a few days overdue, does not make it N-P-A.
+> 1 N: "Temporary deficiencies alone ≠ NPA" [F26] · 2 C: card "One credit just before 31 March? Judge the real record; weak → NPA" [F28]
 
 
-N084 · Credit bureau reporting and late fees start after three days overdue, but days count from the due date.
-> 1 N: "Card CIC/late fee: > 3d overdue · DPD from due date" on "three days" [F29]
+N082 · Every limit is reviewed each year, and a temporary extra, called an ad hoc limit, is reviewed too.
+> 1 N: "Regular + ad hoc limits: review" [F27]
 
 
-N085 · So Raghav's opening answer is clear: only two accounts, Meena Hardware and Arjun, are NPAs on thirty-one March.
-> 1 S: 3 folders: Sugarcane Green · CC Red · Card Red on "only two accounts" [F22, F24, F29]
+N082a · Do it within three months of the due date. Left unreviewed for one hundred eighty days, the account is N-P-A.
+> 1 N: "Review within 3 m · 180 d unreviewed → NPA" [F27]
 
 
-N086 · Upgrading an NPA to Standard requires paying entire arrears of interest and principal across all facilities.
-> 1 N: "Upgrade: ENTIRE arrears (interest + principal) across ALL facilities" on "entire arrears" [F30]
+N083 · Mr. Ravi's card. His statement shows a minimum amount due, the least he must pay. Unpaid ninety days after the due date: N-P-A.
+> 1 G: folder 3 (Mr. Ravi) stamped "NPA (106 d)" in red [F29]
 
 
-N087 · Restructured accounts are different; paying arrears alone does not upgrade them, as we see in a later class.
-> 1 C: trap card "Restructured NPA ≠ upgrade on arrears alone" on "Restructured accounts" [F31]
+N084 · Reporting him late to the credit bureaus, or charging a late fee, must wait until he is more than three days overdue.
+> 1 N: "Card: report to CIC / late fee only when > 3 d overdue" [F29]
 
 
-N088 · Pause check, Chapter Three. Question one: CC balance is under limit, but ninety-day credits cover only half the interest. Status?
-> 1 C: pause check card "Ch3 Q1: Credits < 90d interest?" on "Question one" · 2 H: 3 s
+N084a · Credit bureaus keep everyone's loan record. But the ninety days count from the due date.
+> 1 N: "Days past due count from the payment due date" [F29]
 
 
-N089 · Out of order and NPA under test three, even below the limit.
-> 1 N: "A1: NPA (Test 3)" on "Out of order" [F24]
+N085 · So Prakash was right: two. Krishna Hardware and Mr. Ravi are N-P-As on thirty-first March; Subba Rao's cane loan is still standard.
+> 1 S: 3 folders: sugarcane green · cash credit red · card red [F22, F24, F29]
 
 
-N090 · Question two: an ad hoc limit sanctioned one October is still unreviewed on ten April. Status?
-> 1 C: pause check card "Ch3 Q2: Ad hoc unreviewed > 180d?" on "Question two" · 2 H: 3 s
+N086 · To climb back to standard, an N-P-A must clear all overdue interest and principal, on every loan the borrower has.
+> 1 N: "Upgrade: ENTIRE arrears (interest + principal) across ALL facilities" [F30]
 
 
-N091 · NPA, because it crossed one hundred eighty days without review or renewal.
-> 1 N: "A2: NPA (> 180d unreviewed)" on "one hundred eighty days" [F27]
+N087 · Restructured loans, whose repayment terms were changed, upgrade by different rules, in a later class.
+> 1 C: card "Restructured NPA ≠ upgrade on arrears alone" [F31]
 
 
-N092 · Question three: an NPA borrower pays all overdue interest but leaves one principal EMI unpaid. Upgrade allowed?
-> 1 C: pause check card "Ch3 Q3: Only interest paid → Upgrade?" on "Question three" · 2 H: 3 s
+N088 · Three for you. A cash credit is under its limit, but ninety days of credits cover only half the interest. Status?
+> 1 C: card "Under limit · credits < half the interest?" · 2 H: 3 s
 
 
-N093 · No; entire arrears of interest and principal must be cleared across all facilities.
-> 1 N: "A3: No (entire interest + principal)" on "interest and principal" [F30]
+N089 · N-P-A, by test three, even though it is under the limit.
+> 1 N: "NPA (test 3)" [F24]
 
 
-N094 · One thing to remember: crops use seasons, CC has three tests, unreviewed limits hit one-eighty days, upgrades need full arrears.
-> 1 G: highlight Chapter 3 summary on "One thing to remember" [F22, F24, F27, F30]
+N090 · Next: an ad hoc limit sanctioned on first October is still unreviewed on tenth April. Status?
+> 1 C: card "Ad hoc 1 Oct → unreviewed 10 Apr?" · 2 H: 3 s
+
+
+N091 · N-P-A. First October to tenth April: one hundred ninety-one days, past one hundred eighty, with no review.
+> 1 N: "30 + 30 + 31 + 31 + 28 + 31 + 10 = 191 > 180 → NPA" [F27]
+
+
+N092 · Last one: an N-P-A borrower pays all overdue interest but leaves one principal instalment unpaid. Back to standard?
+> 1 C: card "Interest paid, one principal instalment unpaid → upgrade?" · 2 H: 3 s
+
+
+N093 · No. Every overdue rupee, on every loan, must be cleared first.
+> 1 N: "No (entire interest + principal, all facilities)" [F30]
+
+
+N094 · Hold these: crops count seasons, cash credit has three tests, unreviewed limits die at one-eighty days, and only full arrears lift a loan.
+> 1 G: chapter 3 summary glows [F22, F24, F27, F30]
 
 ## Chapter 4 · NPA classes, security erosion, and ECL coming
 
-N095 · Chapter Four: NPA ageing. Quick recall: how old can a stock statement be before drawing power turns irregular?
-> 1 C: recall card "Ch3 recall: Max stock statement age?" on "how old" · 2 H: 3 s
+N095 · Bad loans also grow older. But first: how old can a stock statement be before drawing power turns irregular?
+> 1 C: card "Max age of a stock statement?" · 2 H: 3 s
 
 
-N096 · Three months; older than three months makes drawing power irregular.
-> 1 N: "Stock statement > 3m = irregular" on "Three months" [F25]
+N096 · Three months.
+> 1 N: "> 3 months = irregular" [F25]
 
 
-N097 · An NPA ages through three categories: sub-standard, doubtful, and loss.
-> 1 M: node "NPA classes" on "sub-standard" [F32, F33, F34]
+N097 · An N-P-A grows older through three shelves: sub-standard, doubtful and loss.
+> 1 M: node "NPA classes" · S: staircase sub-standard → doubtful → loss [F32, F33, F34]
 
 
-N098 · Sub-standard means NPA for twelve months or less.
-> 1 N: "Sub-standard: NPA ≤ 12 months" on "twelve months" [F32]
+N098 · Sub-standard means it has been an N-P-A for twelve months or less.
+> 1 N: "Sub-standard: NPA ≤ 12 months" [F32]
 
 
-N099 · After twelve months in sub-standard, it turns doubtful: D1 up to one year, D2 one to three, D3 over three.
-> 1 N: "Doubtful: D1 (≤1y) · D2 (1–3y) · D3 (>3y)" on "doubtful" [F33]
+N099 · After twelve months in sub-standard, it is doubtful, in three bands: D-one, up to one year as doubtful; D-two, one to three; D-three, beyond.
+> 1 N: "Doubtful: D1 (≤ 1 y) · D2 (1–3 y) · D3 (> 3 y), counted from the date it became doubtful" [F33]
 
 
-N100 · Loss means loss identified by bank, auditors, or RBI inspection, not yet wholly written off.
-> 1 N: "Loss: identified by bank / auditor / RBI, not written off" on "Loss" [F34]
+N099a · Dates, as the exam asks them. A loan turned N-P-A on thirty-first March twenty twenty-five. On thirty-first December that year, which shelf?
+> 1 C: card "NPA 31 Mar 2025 → shelf on 31 Dec 2025?" · 2 H: 5 s
 
 
-N101 · Normally NPAs step down one rung at a time. Security erosion is the trapdoor that skips rungs.
-> 1 S: staircase Sub-standard → Doubtful → Loss with trapdoor on "trapdoor" [F35, F36]
+N099b · Nine months as an N-P-A, under twelve: sub-standard. It stays sub-standard up to thirty-first March twenty twenty-six, then becomes doubtful.
+> 1 N: "NPA 31 Mar 2025 → sub-std to 31 Mar 2026 (≤ 12 m) → doubtful (D1) for its first year in doubtful" [F32, F33]
 
 
-N102 · Realisable security below fifty percent of the last assessed value moves the NPA straightaway to Doubtful.
-> 1 N: "< 50% of last assessed value → Straightaway DOUBTFUL" on "fifty percent" [F35]
+N099c · On thirtieth April twenty twenty-six, it is doubtful, D-one.
+> 1 N: "30 Apr 2026 → D1" [F33]
 
 
-N103 · Realisable security below ten percent of loan outstanding ignores security and moves it straightaway to Loss.
-> 1 N: "< 10% of outstanding → Straightaway LOSS" on "ten percent" [F36]
+N100 · Loss means the bank, its auditors or RBI have found a loss not yet fully written off.
+> 1 N: "Loss: identified by bank / auditors / RBI, not wholly written off" [F34]
 
 
-N104 · Quick sum: loan outstanding is one hundred lakh; last assessed security was eighty lakh; fresh value is thirty-five lakh.
-> 1 S: calculator "Loan ₹100 L · Old sec ₹80 L · New sec ₹35 L" on "thirty-five lakh"
+N101 · An N-P-A normally walks down one step at a time. If its security collapses, it jumps steps. Only an N-P-A jumps.
+> 1 S: staircase with a trapdoor; label "only for an NPA" [F35, F36, F36a]
 
 
-N105 · Press thirty-five divided by eighty equals zero point four three seven five, or forty-three point seven five percent: straightaway Doubtful.
-> 1 N: "35 ÷ 80 = 0.4375 (43.75% < 50%) → DOUBTFUL" on "forty-three point seven five" [F35]
+N102 · Realisable value is what the security would fetch if sold now. Below half its last assessed value, the N-P-A goes straight to doubtful.
+> 1 N: "< 50% of last assessed value → straightaway DOUBTFUL" [F35]
 
 
-N106 · Against outstanding, thirty-five divided by one hundred is thirty-five percent, above ten percent, so not Loss.
-> 1 N: "35 ÷ 100 = 35% (≥ 10%) → Not Loss" on "thirty-five percent" [F36]
+N103 · If it is below ten per cent of the loan outstanding, the security is ignored: straight to loss.
+> 1 N: "< 10% of outstanding → straightaway LOSS" [F36]
 
 
-N107 · Common mistake: dividing by outstanding for the fifty-percent test. Fifty percent uses last assessed security value.
-> 1 C: error-analysis card "50% = ÷ last assessed · 10% = ÷ outstanding" on "last assessed security value" [F35, F36]
+N104 · Quick sum: a sub-standard N-P-A of one hundred lakh. Its security was last assessed at eighty lakh; a fresh valuation says thirty-five lakh.
+> 1 S: calculator "NPA ₹100 L · last assessed ₹80 L · now ₹35 L" [F36a]
 
 
-N108 · Your turn: loan fifty lakh, last security forty lakh, fresh value four lakh. Doubtful or Loss?
-> 1 C: "Your turn: Loan ₹50 L · Old ₹40 L · New ₹4 L" on "four lakh" [F35, F36] · 2 H: 15 s
+N105 · Press thirty-five divided by eighty equals: zero point four three seven five. That is forty-three point seven five per cent, below half: straight to doubtful.
+> 1 N: "35 ÷ 80 = 0.4375 (43.75% < 50%) → DOUBTFUL" [F35]
 
 
-N109 · Press four divided by fifty equals zero point zero eight, or eight percent of outstanding: straightaway Loss.
-> 1 N: "4 ÷ 50 = 0.08 (8% < 10%) → Straightaway LOSS" on "straightaway Loss" [F36]
+N106 · Against the loan, thirty-five per cent: above ten, so not loss.
+> 1 N: "35 ÷ 100 = 0.35 (35% ≥ 10%) → not loss" [F36]
 
 
-N110 · One issued-coming update: RBI issued Expected Credit Loss, or ECL, Directions on twenty-seven April twenty-twenty-six, effective one April twenty-twenty-seven.
-> 1 C: "ISSUED, COMING" card "ECL Directions 2026: issued 27 Apr 2026 · effective 1 Apr 2027" on "Expected Credit Loss" [F38]
+N107 · The trap is the bottom number. Fifty per cent divides by the last assessed value; ten per cent divides by the loan.
+> 1 C: error card "50% test ÷ last assessed value · 10% test ÷ outstanding" [F35, F36]
 
 
-N111 · ECL uses three stages — Stage one twelve-month loss, Stage two lifetime loss past thirty days, Stage three NPA — keeping current NPA rules.
-> 1 N: "ECL (1 Apr 2027): Stage 1 (12m) · Stage 2 (SICR >30d) · Stage 3 (NPA)" on "three stages" [F38]
+N108 · Your turn: a sub-standard N-P-A of fifty lakh, security last assessed at forty lakh, now worth four lakh. Doubtful or loss?
+> 1 C: "Your turn: NPA ₹50 L · last ₹40 L · now ₹4 L" [F35, F36] · 2 H: 15 s
 
 
-N112 · On thirty-one December twenty-twenty-six, current IRACP rules still govern; treat ECL strictly as issued, coming.
-> 1 B: box "31 Dec 2026 = IRACP 2025 · ECL = issued, coming" on "issued, coming" [F3, F38]
+N109 · Press four divided by fifty equals: zero point zero eight. Eight per cent of the loan, under ten: straight to loss.
+> 1 N: "4 ÷ 50 = 0.08 (8% < 10%) → straightaway LOSS" [F36]
 
 
-N113 · Pause check, Chapter Four. Question one: an NPA is fourteen months old with intact security. Category?
-> 1 C: pause check card "Ch4 Q1: NPA 14 months old?" on "Question one" · 2 H: 3 s
+N110 · One rule issued, coming. RBI's Expected Credit Loss Directions, E-C-L, were issued on twenty-seventh April twenty twenty-six; they start on first April twenty twenty-seven.
+> 1 C: "ISSUED, COMING" card "Asset Classification, Provisioning and Income Recognition Directions 2026 (ECL): issued 27 Apr 2026 · in force 1 Apr 2027" [F38]
 
 
-N114 · Doubtful D1, having crossed twelve months in sub-standard.
-> 1 N: "A1: Doubtful (D1)" on "Doubtful" [F33]
+N111 · E-C-L sorts loans into three stages: healthy; risk gone up, presumed once past thirty days overdue; and N-P-As. The N-P-A rules stay.
+> 1 N: "ECL (1 Apr 2027): Stage 1 healthy · Stage 2 risk up (> 30 d presumed) · Stage 3 NPA · NPA norms kept" [F38]
 
 
-N115 · Question two: are RBI's ECL Directions in force on thirty-one December twenty-twenty-six?
-> 1 C: pause check card "Ch4 Q2: ECL in force 31 Dec 2026?" on "Question two" · 2 H: 3 s
+N113 · Two to close the chapter. An N-P-A is fourteen months old, security intact. Which shelf?
+> 1 C: card "NPA 14 months old, security intact?" · 2 H: 3 s
 
 
-N116 · No; they take effect on one April twenty-twenty-seven.
-> 1 N: "A2: No — effective 1 Apr 2027 (issued, coming)" on "one April twenty-twenty-seven" [F38]
+N114 · Doubtful, D-one: past twelve months in sub-standard, first year as doubtful.
+> 1 N: "Doubtful (D1)" [F33]
 
 
-N117 · One thing to remember: sub-standard lasts twelve months, erosion under fifty or ten percent skips steps, ECL starts April twenty-twenty-seven.
-> 1 G: highlight Chapter 4 summary on "One thing to remember" [F32, F35, F36, F38]
+N115 · And is E-C-L in force on thirty-first December twenty twenty-six?
+> 1 C: card "ECL in force 31 Dec 2026?" · 2 H: 3 s
+
+
+N116 · No. It starts on first April twenty twenty-seven.
+> 1 N: "No: in force 1 Apr 2027 (issued, coming)" [F38] · 2 B: box "31 Dec 2026 = IRACP 2025 · ECL = issued, coming" [F3]
+
+
+N117 · In short: twelve months sub-standard, then doubtful; a security collapse jumps steps; E-C-L waits for April twenty twenty-seven.
+> 1 G: chapter 4 summary glows [F32, F35, F36, F38]
 
 ## Close
 
-N118 · Final mixed check: paddy loan one season overdue, credit card ninety-five days unpaid, and security at seven percent of loan.
-> 1 C: mixed check "1. Paddy 1 season · 2. Card 95d · 3. Security 7% of loan" on "paddy loan" · 2 H: 3 s
+N118 · Mixed check. One: a paddy loan, one season overdue. Two: a card, ninety-five days unpaid. Three: an N-P-A whose security is now seven per cent.
+> 1 C: mixed check "1. Paddy, 1 season · 2. Card 95 d · 3. NPA, security 7% of loan" · 2 H: 5 s
 
 
-N119 · Answers: paddy is Standard, needing two seasons; card is NPA; seven percent security is straightaway Loss.
-> 1 N: "1. Standard · 2. NPA · 3. Straightaway Loss" on "Standard" [F22, F29, F36]
+N119 · Paddy is standard: it needs two seasons. The card is N-P-A. And security under ten per cent sends that N-P-A straight to loss.
+> 1 N: "1. Standard · 2. NPA · 3. Straightaway loss" [F22, F29, F36]
 
 
-N120 · Picture the blank Asset Quality branch on our Balance Sheet mind map. Name its three nodes from memory.
-> 1 M: blank Asset Quality branch (3 empty boxes) on "blank Asset Quality" · 2 H: 5 s
+N120 · Picture the asset quality branch of our balance-sheet map, three boxes still empty. Tell Sahana what goes in each.
+> 1 M: asset quality branch with 3 empty boxes · 2 H: 5 s
 
 
-N121 · Income recognition with SNFA, SMA with CRILC, and NPA classes with special cases and erosion.
-> 1 M: fill all 3 nodes in green/amber/red on "Income recognition" [F12, F15, F16, F32]
+N121 · Income recognition with S-N-F-A; S-M-A with C-R-I-L-C; and the N-P-A shelves, special cases and the erosion jump.
+> 1 M: all 3 nodes fill in green / amber / red [F12, F15, F16, F32]
 
 
-N122 · You can now classify any loan under asset classification, compute day-end SMA dates, and apply NPA income rules.
-> 1 C: "You can now (D3.1)" checklist card on "You can now"
+N122 · You can now shelve any loan, date its flags, and say when its interest counts.
+> 1 C: "You can now (D3.1)" checklist card
 
 
-N123 · Provisioning rates come next class, and restructured-account upgrades follow in the case-study class.
-> 1 N: scope note "Next: Provisioning · Then: Case study & upgrades" on "next class"
+N123 · Provision rates come next class; restructured loans in the case-study class.
+> 1 N: scope note "Next: provisioning · then: case study and upgrades"
 
 
-N124 · Homework tonight: draw the three nodes from memory, and find the SMA-2 date for an EMI due thirty June.
-> 1 C: homework card "Draw 3 nodes · Find SMA-2 date for 30 Jun EMI" on "Homework"
+N124 · For homework, sketch the three boxes from memory, and an instalment due thirty-first May: find its S-M-A one, S-M-A two and N-P-A dates.
+> 1 C: homework card "Sketch 3 nodes · Due 31 May → SMA-1? SMA-2? NPA?"
 
 
-N125 · Question for next class: once Meena Hardware turns sub-standard, how much profit must the bank set aside on day one?
-> 1 C: preview card "Next class: Sub-standard provision on day one?" on "next class"
+N125 · Next class: once Krishna Hardware turns sub-standard, how much must South Bank set aside as a provision on day one?
+> 1 C: preview card "Next: sub-standard provision on day one?"
 
 
-N126 · That's how banks draw the line between standard and bad loans. Rest well, and I'll see you in the next class.
-> 1 S: closing card with completed Mind Map D Asset Quality branch on "Rest well"
+N126 · [warmly] That is the calendar every loan lives by, from the first missed day to the loss shelf. Keep your dates exact; provisions are waiting.
+> 1 S: closing card with the completed Asset Quality branch
