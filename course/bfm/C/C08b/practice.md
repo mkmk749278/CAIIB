@@ -22,7 +22,7 @@ Our own questions, written strictly from `research/bfm/facts/C6.3-C7.2_C08b.md` 
 (a) Coupon-only swap (b) Full cross-currency swap (c) Principal-only swap (d) Basis swap
 10. (Keyed-in numerical) Bank A enters a ₹50 crore notional rupee IRS (Actual/365, 182 days), paying 6.40% p.a. fixed and receiving floating. Floating resets at 7.10% p.a. Calculate the net settlement amount (in ₹, to 2 decimals) and state who pays whom.
 11. (Keyed-in numerical) A bank buys a 3×6 FRA (91 days, Actual/365) on ₹20 crore notional at 6.50% p.a. On the fixing date, the 3-month reference rate fixes at 7.30% p.a. Calculate the discounted settlement amount (in ₹, to 2 decimals) and state who pays whom.
-12. (Keyed-in numerical) A treasury has USD 1,000,000 borrowed at 4.50 % p.a. in a 90-day USD/INR FX swap (Actual/365) at spot ₹85.0000 and 90-day forward ₹85.4500 to raise rupees. Calculate the exact annualised rupee funding cost (% p.a., to 4 decimals).
+12. (Keyed-in numerical) A treasury has USD 1,000,000 borrowed abroad at 4.50 % p.a. It swaps the dollars into rupees in a 90-day USD/INR FX swap (Actual/365) at spot ₹85.0000 and 90-day forward ₹85.4500, covering principal plus interest on the far leg. Calculate the exact annualised rupee funding cost (% p.a., to 4 decimals).
 13. In a rupee IRS, the party paying the fixed rate is called the: (a) seller (b) buyer (c) market-maker (d) receiver
 Answers (one-line reasons)
    1. b: An FRA is a cash-settled OTC derivative locking one future interest period on a notional principal [F2].
@@ -37,4 +37,4 @@ Answers (one-line reasons)
    10. ₹17,45,205.48, paid by Bank B to Bank A: 50,00,00,000 × (7.10% − 6.40%) × 182 ÷ 365 = ₹17,45,205.48 [F4, F7; numericals Q1].
    11. ₹3,91,773.83, paid by FRA seller to FRA buyer: Undiscounted ₹3,98,904.11 ÷ (1 + 7.30% × 91 ÷ 365) = ₹3,98,904.11 ÷ 1.0182 = ₹3,91,773.83 [F3; numericals Q2].
    12. 6.6709% p.a.: INR raised ₹8,50,00,000; INR outflow USD 1,011,095.89 × 85.45 = ₹8,63,98,143.80; (13,98,143.80 ÷ 8,50,00,000) × (365 ÷ 90) × 100 = 6.6709% [F36; numericals Q3].
-   13. (b) — Market convention: fixed payer = buyer, fixed receiver = seller [F40].
+   13. b: Market convention: fixed payer = buyer, fixed receiver = seller [F40].

@@ -1,5 +1,5 @@
 # C08b · Numericals (c2, 2026-12-07)
-All names, amounts, rates, and dates are illustrative. Each sum solved twice on the IIBF basic calculator (+ − × ÷ % √ Tax+ Tax−, 12 digits) (both methods match to 4 decimal places). Basic 8-function IIBF calculator only (+ − × ÷ % √, 12 digits). Day-count convention for Rupee IRDs (MIBOR-OIS / SORR-OIS / FRA): Actual/365 Fixed (FIMMDA FIMCIR/2025-26/39 Annex item 8). Rates to 4 decimals; rupee amounts to 2 decimals.
+All names, amounts, rates, and dates are illustrative. Each sum solved twice on the IIBF basic calculator (+ − × ÷ % √ Tax+ Tax−, 12 digits) (both methods match to 4 decimal places). Day-count convention for Rupee IRDs (MIBOR-OIS / SORR-OIS / FRA): Actual/365 Fixed (FIMMDA FIMCIR/2025-26/39 Annex item 8). Rates to 4 decimals; rupee amounts to 2 decimals.
 Q1 · IRS semi-annual net settlement (N017–N021)
 * Data: Notional ₹50 crore (₹50,00,00,000), Bank A pays 6.40% p.a. fixed, receives floating, period 182 days (Actual/365). Floating benchmark resets at 7.10% p.a.
 * Direction: Floating (7.10%) > Fixed (6.40%) → Bank B pays Bank A the net interest difference (0.70%).
@@ -38,11 +38,11 @@ Q3 · Cost of raising rupee funds via USD/INR FX swap (N072–N079a)
 * Method 1 (Exact cash-flow method):
    * INR raised: 1000000 × 85.0000 = ₹8,50,00,000.00
    * USD interest: 1000000 × 4.50 % × 90 ÷ 365 = USD 11,095.89 → USD outflow = USD 1,011,095.89
-   * INR outflow at forward: 1011095.89 × 85.45 = ₹8,63,98,143.80
+   * INR outflow at forward: 1011095.89 × 85.45 = ₹8,63,98,143.80 (the far leg buys back principal + interest, USD 1,011,095.89: strictly a USD 1 m FX swap plus an outright forward for USD 11,095.89)
    * Net INR cost: 86398143.80 − 85000000 = ₹13,98,143.80
    * Annualised rupee cost: 1398143.80 ÷ 85000000 × 365 ÷ 90 × 100 = 6.6709% p.a.
 * Method 2 (Exact Interest Rate Parity formula):
-   * 1 + (4.50 % × 90 ÷ 365) = 1.01109589
+   * 0.045 × 90 ÷ 365 = 0.01109589 → + 1 = 1.01109589
    * 85.45 ÷ 85.00 = 1.00529412
    * 1.01109589 × 1.00529412 − 1 = 0.01644875
    * 0.01644875 × 365 ÷ 90 × 100 = 6.6709% p.a. (exact match to 4 decimals).

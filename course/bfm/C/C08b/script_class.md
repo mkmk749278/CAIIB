@@ -1,14 +1,14 @@
-# C08b · "Swapping the risk: FRAs, IRS and currency swaps" · CLASS EDITION (script c2, with cue sheet)
-* Status: **c2** (2026-12-07): review c1 fixes applied (warm-up answers C08 homework, recalls the 4 Dec 2026 hike; South Bank story with Meera, Farhan and Marina Motors; swap buyer = fixed payer; IRS / FRA since 1999; book benchmark traps; FRA and FX-swap sums with keys on cards, FX swap ₹13,98,143.80; drops for length). Re-review c2 pending; do not voice until locked.
+# C08b · "Swapping the risk: FRAs, IRS and currency swaps" · CLASS EDITION (script c3, with cue sheet)
+* Status: **c3 (2026-12-07): reviews c1, c2 (ADOPT WITH FIXES), fixes applied; LOCKED.**
 * Plan: course/bfm/C/plans_C.md §C08b (v4 split from C08: FRAs, IRS, currency swaps, swaps in ALM, USD/INR FX swap funding; all 7 v3 additions covered). Course order v4: C08 → C08b → C09.
 * Syllabus: C6.3 (FRA), C6.4 (interest rate and currency swaps; FBIL benchmarks), C5.4 (use of derivatives in risk management: decision grid, bond-book hedge), C7.2 (derivatives in ALM), C2.1 (FX swap used to fund a rupee need).
 * Facts: `research/bfm/facts/C6.3-C7.2_C08b.md`, rows cited as [F1]–[F41]. Sums: `numericals.md`. Practice: `practice.md`. Map nodes: `map_nodes.md`.
 * Rule version (opening card): "RBI MD – Rupee Interest Rate Derivatives Directions, 2025 (effective 1 Mar 2026, updated 22 Sep 2026) · RBI MD – Risk Management and Inter-Bank Dealings (updated 3 Dec 2026) · RBI Commercial Banks – ALM Directions, 2025 (28 Nov 2025) · RBI Financial Benchmark Administrators Directions, 2023 · FBIL Overnight MIBOR (from 4 Aug 2025) and SORR (from 7 Jul 2025) · FIMMDA SORR-OIS conventions (18 Dec 2025) · MPC 4 Dec 2026: repo 6.00 % · as at 31 December 2026".
-* Greeting / goodbye (c2, checked unused in greetings.md): greeting "There you are, everyone. Last class closed with three words, swap the risk, and that's today's whole job."; goodbye "Both legs of the swap are on your map now. Give the grid one calm look; next class, we buy the right to say no."
+* Greeting / goodbye (c2, checked unused in greetings.md): greeting "There you are, everyone. Last class closed with three words, swap the risk, and that's today's whole job."; goodbye "Pay or receive, that grid is yours now. Give it one calm look; next class, we buy the right to say no."
 * Story: South Bank, Chennai (illustrative; continues from C04b–C08): Meera's treasury desk holds ten-year fixed home loans funded by six-month floating deposits after the MPC's December hike; client Marina Motors has a five-year dollar loan; Meera raises ninety-day rupees with an FX swap and Farhan (Mid-Office) annualises the cost. All names, rates and amounts are illustrative.
 * Holds: questions at least 3 s; one-step sums 8 s; "your turn" 15 s; map 3–5 s per node.
-* Say it right: "F-R-A" (letter by letter); "I-R-S"; "O-I-S"; "MY-bor" for MIBOR; "S-O-R-R"; "Modified MIFOR" ('MY-for'); "M-P-C"; "F-X swap"; "Marina Motors"; "F-B-I-L"; "A-L-M"; "I-R-F"; "three by six F-R-A" for 3×6 FRA; "eighty-five forty-five" for ₹85.45.
-* Not in this video: Options (next class, C09); full RBI derivative compliance rules — FERR 20%, no rebooking, USD 5 m unhedged limit, ISDA precedence, LEI/UTI, PV01 cap removal (C09b); full ALM gap buckets and duration gap numericals (D05–D06b); credit derivatives (B11b); options (C09).
+* Say it right: "F-R-A" (letter by letter); "I-R-S"; "O-I-S"; "MY-bor" for MIBOR; "S-O-R-R"; "Modified MIFOR" ('MY-for'); "M-P-C"; "F-X swap"; "Marina Motors"; "F-B-I-L"; "A-L-M"; "I-R-F"; "three by six F-R-A" for 3×6 FRA; "eighty-five forty-five" for ₹85.45.; "P-O-S"; "C-O-S"; "N-B-F-Cs"; "R-B-I"
+* Not in this video: Options (next class, C09); RBI derivative rulebook — FERR 20 %, no rebooking, suitability, ISDA precedence, LEI/UTI, novation, PV01 cap removal (C09b; the USD 5 m no-proof limit was taught in C08); full ALM gap buckets and duration gap numericals (D05–D06b); credit derivatives (B11b).
 * Length (c2): 97 spoken lines, 1,742 spoken words ÷ 140 wpm + 99 s holds ≈ 14.09 min (≈ 14.9 read aloud); 0 lines > 25 words.
 * Cue sheet: S scene · N note · G glow · M map · C card · B board mark · H hold. Picture: Module C trading desk; Chapter 1 two crossing arrows between two banks (fixed one way, floating the other) with an FBIL benchmark clock; Chapter 2 a 2×2 decision grid (position × rate view) beside a two-bucket ALM balance sheet; Chapter 3 three currency-swap boxes (POS, COS, CCS) and a near-leg / far-leg FX swap bridge; Chapter 4 branch case board.
 
@@ -67,7 +67,7 @@ N016a · One name to know: the fixed-rate payer is the swap's buyer, and the fix
 > 1 C: card "Swap BUYER = pays fixed · SELLER = receives fixed · FRA buyer pays the FRA rate (market convention) [F40]"
 
 N017 · Let's solve our first sum. Bank A enters a fifty-crore rupee I-R-S, paying six point four zero per cent fixed.
-> 1 S: two crossing arrows between Bank A and Bank B; "Notional ₹50 cr · Fixed 6.40% · 182/365 days · illustrative" [F4, F7]
+> 1 S: two crossing arrows between Bank A and Bank B; "Notional ₹50 cr · Fixed 6.40% · 182/365 · Act/365 · illustrative" [F4, F7]
 
 N018 · For this hundred-and-eighty-two-day period, the floating benchmark resets at seven point one zero per cent. Who pays whom?
 > 1 N: "Floating 7.10% > Fixed 6.40%" · H: 3 s
@@ -186,7 +186,7 @@ N054 · Falling rates? Flip it. Receive fixed, pay floating—to lock yields on 
 > 1 N: "Rates FALLING (floating asset / pos gap / fixed liability) → REC FIXED, PAY FLOATING" [F25]
 
 N056 · Match the tool to the gap: a swap for many repricing periods; an F-R-A or I-R-F for one future gap.
-> 1 C: card "ALM Directions 2025 (paras 254, 263): RSA, RSL and rate-sensitive OBS (swaps, FRAs) in the same buckets · multi-period gap → IRS · single future gap → FRA / IRF [F22, F23, F26]" · then 1 C: card "Commercial Banks ALM Directions 2025: TGA (NII) & DGA (MVE) include OBS swaps/FRAs" [F22, F23]
+> 1 C: card "ALM Directions 2025 (paras 254, 263): RSA, RSL and rate-sensitive OBS (swaps, FRAs) in the same buckets · multi-period gap → IRS · single future gap → FRA / IRF [F22, F23, F26]"
 
 N057 · For a foreign-currency mismatch, use a currency swap—under a Top Management policy, never exceeding the underlying value or maturity.
 > 1 N: "FC mismatch → Currency swap (policy + ≤ underlying)" [F26, F27]
@@ -212,7 +212,7 @@ N062 · An interest rate swap. Now a South Bank client, Marina Motors, has a fiv
 > 1 N: "IRS ✓" · S: Marina Motors card "USD 5-year ECB · INR revenues · illustrative"
 
 N063 · They need a currency swap—an over-the-counter contract exchanging interest and or principal in two currencies at a pre-agreed exchange rate.
-> 1 C: names-first card "Currency Swap (RMID Annex XXII)" [F29]
+> 1 C: names-first card "Currency swap (RMIBD 1(i)(6)): interest and/or principal, two currencies, pre-agreed rate [F29]"
 
 N064 · Spot the contrast. An I-R-S never exchanges principal; a full currency swap usually does, at the start and at maturity.
 > 1 C: trap card "IRS = no principal exchange · Full Currency Swap = principal exchanged" [F30]
@@ -229,7 +229,7 @@ N067 · Two: Coupon-Only Swap, or C-O-S. Only periodic interest is swapped—rem
 N068 · Three: Principal plus Interest, the full cross-currency swap, removing both currency and interest-rate risk.
 > 1 N: "Full CCS = principal + coupons → removes BOTH risks" [F31]
 
-N069 · Two guardrails. Resident retail firms can swap a rupee loan into foreign currency only if they hold a natural hedge.
+N069 · Two guardrails: retail firms need a natural hedge to swap a rupee loan into foreign currency; banks can't swap Tier one or two bonds.
 > 1 C: card "INR → FCY liability swap: residents other than individuals; retail needs a natural hedge (RMIBD 2.3(vi)) · banks: no swap of Innovative Tier I / Tier II rupee bonds into floating FCY (§III 3(b)(2)) [F32, F33]"
 
 N071 · Here are the five swap types on one card: Interest Rate, Currency, Basis, Zero-Coupon—one fixed lump sum at maturity—and Equity swaps.
@@ -314,5 +314,5 @@ N094a · The reference fixes at five point eight zero per cent. Who pays whom, a
 N095 · And next class: what if you want protection when rates move against you, but freedom to walk away when they don't?
 > 1 S: preview card "Protection without obligation?" · then 1 G: preview card glows
 
-N096 · [warmly] Both legs of the swap are on your map now. Give the grid one calm look; next class, we buy the right to say no.
+N096 · [warmly] Pay or receive, that grid is yours now. Give it one calm look; next class, we buy the right to say no.
 > 1 S: desk dims; closing card
