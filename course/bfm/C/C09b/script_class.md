@@ -1,15 +1,15 @@
-# C09b · "The rulebook on the desk: RBI's derivative rules and 2026 changes" · CLASS EDITION (script c2, with cue sheet)
-* Status: **c2** (2026-12-07): review c1 (REWORK, fixed in place) applied: FERR now any size for user current-account hedges booked after 3 Dec 2026 with MSEs exempt (A.P. (DIR) 30), old USD 2 m line as dated trap; warm-up answers C09 homework; South Bank story; C08 / C09 material recalled not re-taught; CCIL trade repository and market timeline added; numbers and initialisms spoken. Re-review c2 pending; do not voice until locked.
+# C09b · "The rulebook on the desk: RBI's derivative rules and 2026 changes" · CLASS EDITION (script c3, with cue sheet)
+* Status: **c3 (2026-12-07): reviews c1 (REWORK, fixed in place), c2 (ADOPT WITH FIXES), fixes applied; LOCKED.**
 * Plan: course/bfm/C/plans_C.md §C09b (v4 split: C6.5 RBI's derivative rules and Indian market developments; v3 additions (1)–(4)). Course order v4: C09 → C09b → D01.
 * Syllabus: C6.5 (Developments in Indian markets and RBI guidelines on risk exposure).
 * Facts: `research/bfm/facts/C6.5_C09b.md`, rows [F1]–[F39] by position. Sums, practice, map: `numericals.md`, `practice.md`, `map_nodes.md`.
 * Rule version (opening card): "RBI MD – Risk Management and Inter-Bank Dealings (updated 3 Dec 2026) · A.P. (DIR) Circulars 07 (20 Apr 2026), 25 & 26 (10 Oct 2026), 27 (12 Oct 2026), 30 (3 Dec 2026, FERR amendment) · RBI FERR FAQs (15 Oct 2026) · RBI MD – Market-makers in OTC Derivatives 2021 (updated 21 Feb 2025) · RBI MD – Rupee IRD Directions 2025 (updated 22 Sep 2026) · RBI MD – Credit Derivatives 2026 (updated 22 Sep 2026) · RBI MD – Unique Identifiers 2026 · Novation circular RBI/2026-27/263 (22 Sep 2026) · RBI/2026-27/294 (19 Oct 2026) · as at 31 December 2026".
 * Greeting / goodbye (c2, checked unused in greetings.md): greeting "Welcome along, everyone. The rulebook I promised is open on the desk, and today we read it, one tab at a time."; goodbye "Rulebook read, and our treasury module is complete. Take a proper break; a fresh module is waiting for you."
-* Story: South Bank, Chennai (Meera at the dealing desk). An exporter, Mr. Ramesh, cancels a USD-INR forward in November 2026 and asks Meera to rebook at a better rate (answered in ch 3). In ch 3, Ms. Kavitha, a large importer, hedges a current-account machinery import of USD 3 m at ₹86.00 in mid-December 2026 (FERR). All names, amounts, rates and dates illustrative.
+* Story: South Bank, Chennai (Meera at the dealing desk). An exporter, Mr. Thomas, cancels a USD-INR forward in November 2026 and asks Meera to rebook at a better rate (answered in ch 3). In ch 3, Ms. Kavitha, a large importer, hedges a current-account machinery import of USD 3 m at ₹86.00 in mid-December 2026 (FERR). All names, amounts, rates and dates illustrative.
 * Holds: questions at least 3 s; one-step sums 8 s; "your turn" 15 s; map 3–5 s per node; homework 5 s; warm-up homework 5 s.
-* Say it right: "R-B-I"; "O-T-C"; "I-S-D-A"; "F-E-R-R"; "P-V-zero-one"; "C-R-R"; "C-C-I-L"; "I-F-S-C"; "N-S-E"; "A-I-Fs"; "F-B-I-L"; "FIMMDA" (FIM-da); "FEDAI" (FAY-dai); "Modified MIFOR" ('MY-for'); "MIBOR" ('MY-bor'); "dollar-rupee" for USD-INR; "section forty-five V"; "Mr. Ramesh", "Ms. Kavitha"; years in words.
+* Say it right: "R-B-I"; "O-T-C"; "I-S-D-A"; "F-E-R-R"; "P-V-zero-one"; "C-R-R"; "C-C-I-L"; "I-F-S-C"; "N-S-E"; "A-I-Fs"; "F-B-I-L"; "FIMMDA" (FIM-da); "FEDAI" (FAY-dai); "Modified MIFOR" ('MY-for'); "MIBOR" ('MY-bor'); "dollar-rupee" for USD-INR; "section forty-five V"; "Mr. Thomas", "Ms. Kavitha"; years in words.
 * Not in this video: Option pricing and payoffs (last class); swaps and FRAs (earlier derivatives class); forward cancellation FEDAI arithmetic (Module A forex); CDS pricing and capital charges (Module B credit risk); detailed ALM and IRRBB (next module); currency-option and futures mechanics (earlier classes); market-maker lists, the user-class thresholds and the USD 5 m limit in detail (recalled from the futures class).
-* Length (c2): 109 spoken lines, 1,801 spoken words ÷ 140 wpm + 80 s holds ≈ 14.20 min (≈ 14.7 read aloud); 0 lines > 25 words.
+* Length (c3): 109 spoken lines, 1,803 spoken words ÷ 140 wpm + 80 s holds ≈ 14.21 min (≈ 14.88 read aloud); 0 lines > 25 words. Chapters ≈ Opening 0.6 · Ch 1 2.7 · Ch 2 2.7 · Ch 3 4.9 min.
 * Cue sheet: S scene · N note · G glow · B board mark (circle/box/underline/strike) · M map node · C card · H hold. Picture: a rulebook on the trading desk with five tabs (Who, Protection, Documents, Bodies, 2026), plus a reserve jar at RBI for FERR.
 
 ---
@@ -45,8 +45,8 @@ N008 · And R-B-I rewrote several of these rules this autumn, the last one in De
 N010 · Picture Meera's dealing desk at South Bank, Chennai, one morning in November. Names and figures are illustrative.
 > 1 S: South Bank dealing desk, Chennai; label "Illustrative"
 
-N011 · An exporter, Mr. Ramesh, cancels his dollar-rupee forward after the rupee moves his way.
-> 1 N: "Mr. Ramesh (exporter, illustrative): cancels USD-INR forward · Nov 2026"
+N011 · An exporter, Mr. Thomas, cancels his dollar-rupee forward after the rupee moves his way.
+> 1 N: "Mr. Thomas (exporter, illustrative): cancels USD-INR forward · Nov 2026"
 
 N012 · Straight away, he asks Meera to book a fresh forward at the better rate.
 > 1 N: "Request: rebook a fresh forward"
@@ -93,7 +93,7 @@ N029 · Now tab two: protection. Every market-maker needs a Board-approved deriv
 > 1 S: tab 2 "Protection" · N: "Board policy · CCO + CRO sign-off on new products · front office ≠ back office (MM-OTC 3.2, 4.3, 7.2)" [F8, F12]
 
 N030 · Before a deal, the bank checks suitability, does the product fit the goal, and appropriateness, can this user understand and bear it.
-> 1 N: "Suitability = fits objective & risk appetite · Appropriateness = knowledge, financial ability, risk framework · + Product & Risk Disclosure Statements (MM-OTC 5.1.2–5.1.3)" [F9, F10, F12]
+> 1 N: "Suitability = fits objective & risk appetite · Appropriateness = knowledge, financial ability, risk framework · + Product & Risk Disclosure Statements (MM-OTC 5.1.2–5.1.3)" [F9, F10, F12] · B: box "suitability" / "appropriateness"
 
 N031 · Many of you assume these checks apply to every forex forward. That's a classic trap.
 > 1 C: trap card "Wrong: every FX forward needs the checks"
@@ -198,7 +198,7 @@ N061 · One thing to remember: the Confirmation wins its trade, FEDAI fifty-eigh
 N062 · Tab five: this year's changes. Quick recall first: which three bodies set up F-B-I-L?
 > 1 S: tab 5 "2026 changes" · H: 3 s
 
-N063 · FIMMDA, FEDAI and the Indian Banks' Association. Now, back to Mr. Ramesh at Meera's desk.
+N063 · FIMMDA, FEDAI and the Indian Banks' Association. Now, back to Mr. Thomas at Meera's desk.
 > 1 N: "Recall ✓ FIMMDA + FEDAI + IBA" [F20]
 
 N064 · Remember my opening question? He cancelled a forward in November and wants to rebook at a better rate.
@@ -252,11 +252,11 @@ N081 · Since ten October, banks keep twenty percent of the rupee notional, in c
 N082 · It applies when a user buys foreign currency against rupees to hedge a current-account payment, such as an import.
 > 1 N: "User FERR: INR contract · user BUYS FC against INR · current-account hedge (not a flow from a capital-account deal, e.g. ECB interest)" [F30, F32]
 
-N082a · October's rule also had a size test: only deals above two million dollars. From the third of December, that line is gone.
-> 1 C: trap card "'Only above USD 2 m' = contracts booked 10 Oct – 3 Dec 2026 · from 3 Dec 2026: any size (A.P. (DIR) 30, RBI/2026-27/320)" · B: strike "> USD 2 m" [F37]
+N082a · October's rule also had a size test: only deals above two million dollars. For deals after the third of December, that line is gone.
+> 1 C: trap card "'Only above USD 2 m' = contracts booked 10 Oct – 3 Dec 2026 · after 3 Dec 2026: any size (A.P. (DIR) 30, RBI/2026-27/320)" · B: strike "> USD 2 m" [F37]
 
 N082b · Now the reserve applies whatever the size, except on deals with micro and small enterprises.
-> 1 N: "Exempt: deals with Micro & Small Enterprises (MSMED Act 2006) · older contracts keep the old rule till they end · a rollover after 3 Dec 2026 = a fresh contract" [F37]
+> 1 N: "Exempt: deals with Micro & Small Enterprises (MSMED Act 2006) · older contracts keep the old rule till they end · a rollover after 3 Dec 2026 = a fresh contract" [F37] · B: underline "micro and small"
 
 N083 · Banks also keep it on hedges of their own balance sheet where they buy foreign currency, but not on trading positions.
 > 1 N: "12 Oct 2026 (A.P. (DIR) 27): AD's own A/L hedges buying FC → 20 % FERR · not market-making / proprietary positions (FAQ)" [F31]
