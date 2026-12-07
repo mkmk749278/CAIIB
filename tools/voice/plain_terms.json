@@ -14,6 +14,7 @@
     "BPV": ["basis point value"],
     "ALCO": ["asset liability committee"],
     "NOPINR": ["net open position in rupees"],
-    "MTM": ["mark to market", "marked to market", "market price"]
+    "MTM": ["mark to market", "marked to market", "market price"],
+    "SNFA": ["specified non-financial asset"]
   }
 }
