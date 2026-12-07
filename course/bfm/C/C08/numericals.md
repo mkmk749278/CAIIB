@@ -1,10 +1,10 @@
-# C08 · Numericals (c1, 2026-11-24)
-All names, rates, prices, and amounts are illustrative. Every calculation uses only the IIBF basic 8-function calculator (+ − x ÷ % √, 12 digits, no scientific keys) and has been verified two independent ways in Python (Decimal); all pairs match exactly. Exchange rates and bond prices per ₹100 to 4 decimal places where applicable; rupee totals to 2 decimal places.
-Core Rules (from C08_fact_sheet)
+# C08 · Numericals (c2, 2026-12-07)
+All names, rates, prices, and amounts are illustrative. Every calculation uses only the IIBF basic 8-function calculator (+ − × ÷ % √ Tax+ Tax−, 12 digits, no scientific keys) and is solved twice on the basic calculator. Exchange rates and bond prices per ₹100 to 4 decimal places where applicable; rupee totals to 2 decimal places.
+Core Rules (from `research/bfm/facts/C6.1-C6.3_C08.md`)
 * USD/INR Currency Futures lot size: 1 lot = USD 1,000; tick size = ₹0.0025; cash-settled in INR at the FBIL Reference Rate on expiry; daily M2M settled in cash on T+1 [F12, F22].
 * Futures payoff direction: Buyer (Long) Payoff = (Settlement − Contract) x Notional; Seller (Short) Payoff = (Contract − Settlement) x Notional [F23].
 * Interest Rate Futures (IRF) lot size: 1 lot = ₹2,00,000 face value (= 2,000 units of ₹100 par) [F28].
-Sum 1 (Worked) · Daily Mark-to-Market (M2M) on Short USD/INR Futures (Ch 2)
+## Sum 1 (Worked) · Daily Mark-to-Market (M2M) on Short USD/INR Futures (Ch 2)
 Data
 An exporter sells (shorts) 50 lots of USD/INR futures (1 lot = USD 1,000 -> notional USD 50,000) at ₹84.5000 (illustrative). Day 1 Daily Settlement Price (DSP) closes at ₹84.2000. Day 2 DSP closes at ₹84.6500. Compute Day 1 M2M, Day 2 M2M, and cumulative net M2M. [F12, F22, F23]
 Method 1 (IIBF calculator key presses — per-dollar move x total USD)
@@ -21,7 +21,7 @@ Method 2 (Contract value difference & overall entry-to-Day-2 check)
 * Verification: Both methods match exactly (+₹15,000.00; −₹22,500.00; net −₹7,500.00).
 Common Wrong Answer (Trap)
 Computing Day 2 M2M from the original entry price 84.5000 instead of Day 1's DSP 84.2000 (giving −₹7,500.00 for Day 2 instead of −₹22,500.00). Daily M2M always resets to the prior day's settlement price.
-Sum 2 (Faded) · Currency Futures Final Cash Settlement Direction & Payoff (Ch 3)
+## Sum 2 (Faded) · Currency Futures Final Cash Settlement Direction & Payoff (Ch 3)
 Data
 An importer buys (goes long) 20 lots of USD/INR futures (USD 20,000) at ₹84.4000 (illustrative). On the last trading day, the FBIL Reference Rate is ₹85.1500. Compute the settlement direction and total rupee payoff. [F22, F23]
 Method 1 (IIBF calculator key presses — per-dollar gain x total USD)
@@ -35,9 +35,9 @@ Method 2 (Per-lot gain x number of lots)
 Common Wrong Answers (Traps)
 * Forgetting the lot size of USD 1,000 (0.7500 x 20 = ₹15.00 — off by 1,000x).
 * Reversing direction and assuming the buyer loses when the rupee weakens (a buyer of USD/INR futures gains when USD rises).
-Sum 3 (Your Turn) · Hedging a G-Sec Bond Book with Interest Rate Futures (Ch 4)
+## Sum 3 (Your Turn) · Hedging a G-Sec Bond Book with Interest Rate Futures (Ch 4)
 Data
-A bank holds ₹10 crore face value of 10-year G-Secs priced at ₹101.50 per ₹100 face value (illustrative). Fearing a yield rise, the treasury shorts 500 lots of 10-year G-Sec IRF (1 lot = ₹2,00,000 face value = 2,000 units; 500 lots = ₹10 crore) at ₹101.50. Yields rise and both the G-Sec and IRF drop to ₹100.25. Compute the bond-book loss, the IRF gain, and the net hedged result. [F28, F30]
+Meera at South Bank (illustrative) holds ₹10 crore face value of 10-year G-Secs priced at ₹101.50 per ₹100 face value (illustrative). Fearing a yield rise, the treasury shorts 500 lots of 10-year G-Sec IRF (1 lot = ₹2,00,000 face value = 2,000 units; 500 lots = ₹10 crore) at ₹101.50. Yields rise and both the G-Sec and IRF drop to ₹100.25. Compute the bond-book loss, the IRF gain, and the net hedged result. [F28, F30]
 Method 1 (IIBF calculator key presses — price move x units)
 * Price drop per ₹100 face value: 101.50 − 100.25 = -> 1.25
 * Bond-book loss: 100000000 ÷ 100 x 1.25 = -> −₹12,50,000.00 (−₹12.50 lakh)
@@ -50,3 +50,16 @@ Method 2 (Per-lot gain x 500 lots vs percentage drop on ₹10 crore)
 * Verification: Both methods match exactly (−₹12,50,000.00 bond loss; +₹12,50,000.00 IRF gain; net ₹0.00).
 Common Wrong Answer (Trap)
 Buying (going long) IRF instead of shorting IRF — when yields rise and prices fall, a long IRF loses another ₹12,50,000.00, doubling the bank's loss to −₹25,00,000.00.
+
+## Warm-up · C07 homework (N002–N003)
+* 15000000 ÷ 300000 = 50 bps (check: 150 lakh ÷ 3 lakh = 50).
+
+## Lot rounding (N068a)
+* USD 560,700 ÷ 1,000 = 560.7 → 561 lots (USD 561,000 hedged; USD 300 over-hedged). Lot rounding + basis = a futures hedge is never exact.
+
+## Hedge logic (N045a)
+* Futures: −₹7,500 (net of days 1–2). Receivable: rupee moved 84.50 → 84.65, +0.15 × 50,000 = +₹7,500. Locked ≈ ₹84.50.
+
+## Homework (N098; answered in C08b's warm-up)
+* Short 20 lots @ ₹84.80; next day DSP ₹84.95. Method 1: 84.95 − 84.80 = 0.15 × 20 × 1000 = 3000 → ₹3,000 debited (short loses when the rate rises).
+* Method 2: 0.15 × 20000 = 3000. Both match.
