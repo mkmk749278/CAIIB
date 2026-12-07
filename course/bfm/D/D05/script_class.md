@@ -1,10 +1,10 @@
-# D05 · "Interest rate risk 1: sources, gap, NII, NIM" · CLASS EDITION (script c2, with cue sheet)
-* Status: c2, 2026-12-07 (c1 Gemini draft 2026-11-24; review_c1 ADOPT WITH FIXES, 1 H + 12 M fixed: H1 plain words (short forms hyphenated with full forms, every term one plain line, five confusion points, the provisioning rules and S-N-F-A dropped from speech, "earnings at risk" always in full); M1 warm-up answers D04's homework (₹90 crore cash, ₹510 crore security receipts) and its preview (rates up one per cent, one bank gains, one loses); M2 story to South Bank's treasury, Bengaluru (Mr. Venkat, Sahana; rival Coastal Bank; Kaveri, Meera, Godavari removed); M3 basis-risk sum (N102a–N102f); M4 NIM denominator described honestly (RBI statistics use average total assets; some books use earning assets); M5 current deposits non-sensitive, behavioural study without the unconfirmed three-year figure; M6 next-reset bucket question (N061–N062a), "all the buckets up to one year"; M7 SNFA line cut; M8 template lines replaced; M9 new greeting / goodbye, "tonight" dropped; M10 no digits, dashes or symbols spoken; M11 fact sheet repaired (F1–F32 rebuilt as tables, F33–F39 added); M12 length and header. Lows: L1 exam signal to a badge; L2 rule-version card; L3 trap "IRRBB from April 2019 ✗" (N110a); L4 N109 split; L5 coverage D5.5 → D06b; L6 practice reformatted, basis and next-reset items added; L7 numericals renamed and extended; L8 map_nodes; L9 embedded losses written, then cut for length (practice.md item C5 carries it); L10 claims.csv skipped as D01–D04 (the repaired fact sheet carries every source), review_pending.md deleted, voice files rebuilt). Lessons up to 18–20 min (owner, 2026-12-07).
+# D05 · "Interest rate risk 1: sources, gap, NII, NIM" · CLASS EDITION (script c3 locked, 2026-12-07, with cue sheet)
+* Status: c3 locked, 2026-12-07 (review_c2 ADOPT WITH FIXES: M1 NIM base aligned in D01b c4; L1 two situations; L2 guarantee question / answer; L3 Treasury Bill and principal plain lines; L4 borrowings spoken; L5 fact sheet; L6 practice A2 / C5 stretch, NIM and IRR added to keep_spelled; greeting "Head Office"). Earlier: c2, 2026-12-07 (c1 Gemini draft 2026-11-24; review_c1 ADOPT WITH FIXES, 1 H + 12 M fixed: H1 plain words (short forms hyphenated with full forms, every term one plain line, five confusion points, the provisioning rules and S-N-F-A dropped from speech, "earnings at risk" always in full); M1 warm-up answers D04's homework (₹90 crore cash, ₹510 crore security receipts) and its preview (rates up one per cent, one bank gains, one loses); M2 story to South Bank's treasury, Bengaluru (Mr. Venkat, Sahana; rival Coastal Bank; Kaveri, Meera, Godavari removed); M3 basis-risk sum (N102a–N102f); M4 NIM denominator described honestly (RBI statistics use average total assets; some books use earning assets); M5 current deposits non-sensitive, behavioural study without the unconfirmed three-year figure; M6 next-reset bucket question (N061–N062a), "all the buckets up to one year"; M7 SNFA line cut; M8 template lines replaced; M9 new greeting / goodbye, "tonight" dropped; M10 no digits, dashes or symbols spoken; M11 fact sheet repaired (F1–F32 rebuilt as tables, F33–F39 added); M12 length and header. Lows: L1 exam signal to a badge; L2 rule-version card; L3 trap "IRRBB from April 2019 ✗" (N110a); L4 N109 split; L5 coverage D5.5 → D06b; L6 practice reformatted, basis and next-reset items added; L7 numericals renamed and extended; L8 map_nodes; L9 embedded losses written, then cut for length (practice.md item C5 carries it); L10 claims.csv skipped as D01–D04 (the repaired fact sheet carries every source), review_pending.md deleted, voice files rebuilt). Lessons up to 18–20 min (owner, 2026-12-07).
 * Plan: course/bfm/D/plans_D.md §D05 (v3 additions: six sources + net interest position risk; "which risk?" set; history line; gap blind spots; earnings at risk; techniques ladder; NIM with N-P-A reversal; denominator trap). IRRBB detail and sound practices sit in D06b. Course order v4: D04 → D05 → D06.
 * Syllabus: D5.1 (essentials, sources and effects of interest rate risk), D5.2 (measurement: gap and earnings perspective; duration gap in D06). D5.5 (IRRBB) one line only (N110), taught in D06b.
 * Facts: research/bfm/facts/D5.1-D5.2_D05.md, rows cited as [F1]–[F39] (F33–F39 added at c2); D04's homework cites D04's fact sheet research/bfm/facts/D3.1-D3.2_D04.md. Sums: numericals.md, each solved two ways. Practice: practice.md. Map nodes: map_nodes.md.
 * Rule version (opening card): "RBI (Commercial Banks – Asset Liability Management) Directions, 2025 (28 Nov 2025; TGA + DGA operative) · RBI (Commercial Banks – Income Recognition, Asset Classification and Provisioning) Directions, 2025 (updated 1 Oct 2026) · IRRBB in RBI (Commercial Banks – Forthcoming Instructions) Directions, 2025: issued, coming · as at 31 December 2026".
-* Greeting / goodbye (new, checked against greetings.md): greeting "Right, class, we move upstairs today. Mr. Venkat promised to take the rate question, and the treasury floor is ours." (after the branch moment; picks up D04's "Mr. Venkat from treasury picks up the rate question"); goodbye "From six sources to one margin figure, the rate story adds up. Next, Mr. Venkat puts a number on net worth itself."
+* Greeting / goodbye (new, checked against greetings.md): greeting "Right, class, we move to Head Office today. Mr. Venkat promised to take the rate question, and the treasury floor is ours." (after the branch moment; picks up D04's "Mr. Venkat from treasury picks up the rate question"); goodbye "From six sources to one margin figure, the rate story adds up. Next, Mr. Venkat puts a number on net worth itself."
 * Story: South Bank's treasury floor, Bengaluru (illustrative; continues D01b and D04's goodbye). Mr. Venkat (treasury head, D01b) compares South Bank with Coastal Bank (illustrative rival, same size, ten thousand crore) a year after R-B-I raised rates one per cent. Sahana (new officer, never worked in a bank; D02–D04) has come up from the Guntur branch and asks the plain-words questions. All names, rates and amounts illustrative.
 * Confusion points (spoon-fed): (a) a positive gap is not "good": it gains only when rates rise; four-box sign card; examples South Bank / Coastal Bank, the minus-one-thousand question (N057–N059, N063–N064, N068–N069, N093–N094); (b) what goes into the gap: only what reprices inside the period; cash, buildings, current deposits, capital out; place by the earlier of maturity or next reset; usual wrong answer counts current deposits (gap zero); second example the next-reset bucket (N042–N056, N061–N062a); (c) signs and the per cent key in the change in N-I-I: seventy-five basis points is zero point seven five per cent, not seventy-five; two minuses make a plus (N070–N077a, homework); (d) N-I-M: reverse the unpaid N-P-A interest first; divide by average total assets, not earning assets; a Central Government guarantee does not change the income rule (N078–N091, N095–N099); (e) gap vs basis risk: the same gap can lose money when the two sides move by unequal amounts; the gap's prediction reverses (N102–N102f, N119–N120).
 * Holds: questions at least 3 s; one-step sums 8 s; "your turn" 15 s; map 5 s.
@@ -22,7 +22,7 @@ N001 · Bengaluru, South Bank's treasury floor. Mr. Venkat has two banks' result
 > 0 C: rule-version card (ALM Directions 2025: TGA + DGA operative · IRACP Directions 2025, updated 1 Oct 2026 · IRRBB in Forthcoming Instructions Directions 2025: issued, coming · as at 31 Dec 2026) [F2, F32] · 1 S: treasury floor, Mr. Venkat at a wide screen with two bank logos (South Bank, Coastal Bank, illustrative)
 
 
-N001a · [warmly] Right, class, we move upstairs today. Mr. Venkat promised to take the rate question, and the treasury floor is ours.
+N001a · [warmly] Right, class, we move to Head Office today. Mr. Venkat promised to take the rate question, and the treasury floor is ours.
 > 1 S: notebook page; title "Interest rate risk 1: sources, gap, NII, NIM"
 
 
@@ -108,7 +108,7 @@ N021 · Second, basis risk. Items of the same period follow different outside ra
 > 1 C: names-first card "2. Basis risk: different benchmarks move unequally" [F5]
 
 
-N022 · Say loans follow the Treasury Bill rate, and deposits follow the repo rate, R-B-I's lending rate to banks.
+N022 · Say loans follow the Treasury Bill rate, the rate on short government borrowing, and deposits follow the repo rate, R-B-I's lending rate to banks.
 > 1 C: refresher card "Treasury Bill = short government borrowing · repo rate = RBI's rate for lending to banks" [F5]
 
 
@@ -152,8 +152,8 @@ N030 · R-B-I's list adds net interest position risk: if a bank has more interes
 > 1 N: "+ Net interest position risk: earning assets > paying liabilities; rates ↓ → NII ↓" [F10]
 
 
-N031 · Three situations from Mr. Venkat's desk. Name the risk in each.
-> 1 S: three folders on the desk
+N031 · Two situations from Mr. Venkat's desk. Name the risk in each.
+> 1 S: two folders on the desk
 
 
 N032 · Rates fall one per cent, and borrowers repay their fixed loans early. Which risk?
@@ -189,7 +189,7 @@ N041 · Now we measure the mismatch. R-B-I's main tool for this year's profit is
 > 1 S: gap bars (green assets up, red liabilities down) · 2 C: names-first card "Traditional Gap Analysis (TGA)" [F13, F28]
 
 
-N042 · An asset or liability is rate sensitive in a period if it matures or pays back principal in that period.
+N042 · An asset or liability is rate sensitive in a period if it matures, or pays back part of the loan amount, in that period.
 > 1 C: names-first card "Rate sensitive" · 2 N: "1. matures / repays principal" [F12]
 
 
@@ -414,7 +414,7 @@ N087 · One corporate loan turned N-P-A, so thirty crore of unpaid interest is r
 > 1 C: keys "750 − 30 = 720" [F25]
 
 
-N088 · Deposits cost four hundred five: seven thousand five hundred crore at five point four per cent. Borrowings cost sixty-five.
+N088 · Deposits cost four hundred five: seven thousand five hundred crore at five point four per cent. Borrowings, one thousand crore at six point five: sixty-five.
 > 1 C: keys "7500 × 5.4 % = 405 (deposits) · 1000 × 6.5 % = 65 (borrowings) · 405 + 65 = 470"
 
 
@@ -438,11 +438,11 @@ N094 · Minus two crore fifty lakh. One thousand times zero point two five per c
 > 1 C: keys "1000 × 0.25 % = 2.5" · 2 N: "ΔNII = −₹2.50 cr ✓" [F20]
 
 
-N095 · A loan with a Central Government guarantee turns N-P-A. May the bank keep booking its interest?
-> 1 C: card "Govt-guaranteed loan, NPA: keep accruing?" · 2 H: 3 s
+N095 · A loan with a Central Government guarantee is over ninety days overdue. May the bank keep booking its interest?
+> 1 C: card "Govt-guaranteed loan, > 90 days overdue: keep accruing?" · 2 H: 3 s
 
 
-N096 · No. A Central Government guarantee can delay the N-P-A label, but not the income rule: unpaid interest is reversed, and income waits for cash.
+N096 · No. The guarantee keeps it out of N-P-A until the Government refuses to pay, but income still waits for cash.
 > 1 N: "No ✓ · guarantee delays NPA status only, not income recognition · reverse, cash basis" [F25, F33]
 
 

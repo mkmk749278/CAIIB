@@ -3,7 +3,7 @@ Our own questions, written from the fact sheet research/bfm/facts/D5.1-D5.2_D05.
 
 ## Part A · Numericals (no options)
 1. A bank has a cumulative one-year repricing gap of +₹1,200 crore. Rates fall by 40 basis points across all periods. Find the change in NII (₹ crore, with sign, 2 decimals).
-2. Opening total assets ₹11,500 crore; closing total assets ₹12,500 crore. Interest earned ₹1,020 crore, including ₹45 crore accrued on accounts that have turned NPA and is still unpaid. Interest paid ₹675 crore. Find NIM on RBI's average-total-assets basis (%, 2 decimals).
+2. Opening total assets ₹11,500 crore; closing total assets ₹12,500 crore. Interest earned ₹1,020 crore, including ₹45 crore accrued on accounts that have turned NPA, still unpaid. Interest paid ₹675 crore. Find NIM on RBI's average-total-assets basis (%, 2 decimals).
 3. For the 0–3 month horizon: 1–28 days RSA ₹1,450 crore, RSL ₹1,900 crore; 29 days–3 months RSA ₹2,300 crore, RSL ₹1,650 crore. The bank also holds cash ₹250 crore and current deposits ₹400 crore. Find the cumulative 0–3 month repricing gap (₹ crore, with sign).
 4. RSA ₹800 crore, RSL ₹700 crore for one year. The market says "rates up 1 %", but the bank's loan rates rise only 0.50 % while its deposit rates rise the full 1.00 %. (a) What does the gap predict for NII? (b) What actually happens to NII? (c) Which risk explains the difference?
 
@@ -25,7 +25,7 @@ Our own questions, written from the fact sheet research/bfm/facts/D5.1-D5.2_D05.
    (a) Reinvestment risk (b) Embedded option risk (c) Yield curve risk (d) Price risk
 4. The treasury sells a 7.50 % Government security three years before maturity after market yields climb to 8.25 %, booking a loss.
    (a) Reinvestment risk (b) Basis risk (c) Price risk (d) Net interest position risk
-5. A ten-year home loan given at 8 % years ago is now funded by deposits costing 8.5 %, and it cannot be repriced. What is this loss called, and which source of risk caused it?
+5. (Stretch: book depth, not in the video.) A ten-year home loan given at 8 % years ago is now funded by deposits costing 8.5 %, and it cannot be repriced. What is this loss called, and which source of risk caused it?
    (a) An embedded loss from past gap / mismatch risk (b) A credit loss (c) Price risk (d) Net interest position risk
 
 ## Answers (one-line reasons)
