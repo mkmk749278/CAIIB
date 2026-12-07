@@ -1,4 +1,4 @@
-# C08 · Practice (c2, 2026-12-06)
+# C08 · Practice (c2, 2026-12-07)
 Our own questions, written from `research/bfm/facts/C6.1-C6.3_C08.md` and `numericals.md`. All names, rates, prices, and amounts are illustrative. Rules as at 31 December 2026. Answers and one-line reasons at the end.
 
 

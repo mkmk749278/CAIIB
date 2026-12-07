@@ -1,4 +1,4 @@
-# C08 · Numericals (c2, 2026-12-06)
+# C08 · Numericals (c2, 2026-12-07)
 All names, rates, prices, and amounts are illustrative. Every calculation uses only the IIBF basic 8-function calculator (+ − × ÷ % √ Tax+ Tax−, 12 digits, no scientific keys) and is solved twice on the basic calculator. Exchange rates and bond prices per ₹100 to 4 decimal places where applicable; rupee totals to 2 decimal places.
 Core Rules (from `research/bfm/facts/C6.1-C6.3_C08.md`)
 * USD/INR Currency Futures lot size: 1 lot = USD 1,000; tick size = ₹0.0025; cash-settled in INR at the FBIL Reference Rate on expiry; daily M2M settled in cash on T+1 [F12, F22].
