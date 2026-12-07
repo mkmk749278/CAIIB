@@ -453,6 +453,16 @@ checks decide when a cut is ready, not a feeling.
   things inside one layer (map leaf on map leaf) or a note on a light card border: look at stills of every map
   and card moment as well. The overlap check counts scene ink below grey 120, so the sea and tinted fills are not mistaken for text.
 
+
+**Gemini visuals pilot, C07 (2026-12-07).** Gemini (Neon, Android app, Drive handoff) wrote C07's picture code from
+`tools/gemini/skills/caiib-lesson-visuals/SKILL.md`: v1 passed the gate first time but was text-heavy; Claude's fix list
+1 (mind-map placement, highlight boxes, empty pages, small opening text) gave v2; Gemini then watched the v2 render
+itself and found 7 real bugs (wrong caption number "One point ₹2 crore", forex labels on a bond see-saw, pause-card
+overlaps, a red arc through text, a mind-map ghost), all confirmed by Claude, fixed in v4. Claude's own share: three
+gate runs, about 75 stills, one fix list and three small code fixes, against writing about 1,800 lines. Lessons went
+into the rulebook ("Lessons from the C07 pilot"). Gemini's self-review is a lead: it called v4 "ready to ship"
+about its own work, so the owner's eye on the render decides.
+
 ## 5f. Voice: ElevenLabs, and the open voices we tested (2026-11-20)
 - **Decision:** ElevenLabs v3 is the course voice (owner: "still ElevenLabs is the top notch… we can't compromise on
   quality"). The owner generates each part as one take on the phone. **Licence:** only audio made on a paid plan may

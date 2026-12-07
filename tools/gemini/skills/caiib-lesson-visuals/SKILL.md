@@ -98,7 +98,32 @@ a word · `Scene a b` crossfading scene · `ChapterStrip` · `Notes`, `Captions`
 6. Every card, key strip and number copied exactly from the cue sheet. Nothing invented. No AI images.
 7. No lesson code spoken or shown except the title card (`C07` may appear in the opening card's small header only).
 8. The opening card (first scene): small header `CAIIB · BFM · MODULE C · <ID>`, the lesson title, a one-line
-   subtitle, the rule-version card text from the script header, and "Names and numbers are illustrative".
+   subtitle, one 30 px line "Rules as at <cut-off date> · RBI Directions and circulars" (the full source list stays
+   in the script, not on screen), and "Names and numbers are illustrative".
+
+## Lessons from the C07 pilot (2026-12-07): each one was a real bug in a render
+- **Captions (`CAP`)**: make every regex case-insensitive (`/…/gi`) and cover every spoken form of each number and
+  date, longest first ("one point two crore" before "two crore"; "April twenty twenty-seven" as well as "one April
+  twenty twenty-seven"). Then read every caption that contains ₹ or a date: "One point ₹2 crore" is a wrong number on
+  screen.
+- **Kit parts keep their own labels**: reuse one only when its labels fit this lesson (C07 showed the forex
+  "want $ / offer $" see-saw during a bond lesson). Otherwise draw a new component.
+- **Pause cards** sit at y 90–270: while one shows, every scene card stays at y ≥ 300.
+- **Highlight boxes** go around a whole line of their own (a separate line in the card at a known x/y), never
+  across the middle of a sentence.
+- **Size bars** are to scale and have no grey track behind the fill (a track makes ₹10 lakh look as long as
+  ₹8.5 crore).
+- **No empty cards**: a card appears on the line that names it, with its text; never an empty box waiting.
+- **No text-only stretch longer than about 30 seconds**: give each idea its picture; a lone card goes in the middle
+  of the page (y 380–600), not at the top over an empty page.
+- **The mind map** renders only in its own scenes (never faintly behind another scene), and its branch text fits
+  x 120–1800.
+- Labels inside pictures are at least 26 px; card text at least 30 px.
+
+## After the render: review it yourself
+When the owner gives you the review cut, watch all of it as a student would and list every bug with its time and
+line id (overlaps, wrong captions, empty or late cards, text-only stretches). Fix them, then tell the owner to ask
+Claude to check. Claude checks every claim and number again; your review is a lead, not the sign-off.
 
 ## Before you save: check each, fix every No
 1. Does it compile in your head: every JSX tag closed, every prop name as in the kit source, no unused imports?
@@ -107,6 +132,8 @@ a word · `Scene a b` crossfading scene · `ChapterStrip` · `Notes`, `Captions`
 4. Is there a `PauseCard` for every `H:` hold, and a `ChapterStrip` for every chapter?
 5. Is anything placed below y 880, or two texts on top of each other at the same time?
 6. Any red or green used for something that is not risk/wrong or correct?
+7. Every rule in "Lessons from the C07 pilot" above: captions, kit labels, pause cards, highlight boxes, bars,
+   empty cards, text-only stretches, mind map, label sizes?
 
 ## Save
 - Save the code as a Google Doc named `<ID>_visuals` in Drive folder `CAIIB/_inbox/gemini/<ID>/` (create the folder
