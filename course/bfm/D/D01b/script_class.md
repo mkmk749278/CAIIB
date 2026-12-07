@@ -1,5 +1,5 @@
 # D01b · "ALM, ALCO, treasury and transfer pricing" · CLASS EDITION (script c3, locked, with cue sheet)
-* Status: c3 locked, 2026-12-07 (review_c2 ADOPT WITH FIXES: M1 homework answer with both homes, M2 six policies taught as the usual bank framework with the RBI reason credit / operational risk sit outside ALCO; L1–L4 applied). Earlier: c2, 2026-12-07 (c1 Gemini draft 2026-11-24; review_c1 ADOPT WITH FIXES, 2 H + 9 M fixed: plain words and confusion points, sameness lines, six policies under one integrated risk policy with credit / operational risk outside ALCO, opening question answered, story to South Bank (Divya; Mr. Venkat, treasury head; Farhan nod), warm-up answers D01 homework and preview, derivatives recalled not previewed, Board approves new products, ALCO vs Treasury on FTP, IRS two meanings, new greeting / goodbye). Lessons up to 18–20 min (owner, 2026-12-07).
+* Status: c4, 2026-12-07: N018a NIM base aligned with D05 (average total assets; review D05 c2 M1). Earlier: c3 locked, 2026-12-07 (review_c2 ADOPT WITH FIXES: M1 homework answer with both homes, M2 six policies taught as the usual bank framework with the RBI reason credit / operational risk sit outside ALCO; L1–L4 applied). Earlier: c2, 2026-12-07 (c1 Gemini draft 2026-11-24; review_c1 ADOPT WITH FIXES, 2 H + 9 M fixed: plain words and confusion points, sameness lines, six policies under one integrated risk policy with credit / operational risk outside ALCO, opening question answered, story to South Bank (Divya; Mr. Venkat, treasury head; Farhan nod), warm-up answers D01 homework and preview, derivatives recalled not previewed, Board approves new products, ALCO vs Treasury on FTP, IRS two meanings, new greeting / goodbye). Lessons up to 18–20 min (owner, 2026-12-07).
 * Plan: course/bfm/D/plans_D.md §D01b (v4 split from D01; covers all 19 v3 additions). Course order v4: D01 → D01b → D02.
 * Syllabus: D1.2 (what is ALM; significance; purpose and objectives), D1.3 (ALM as co-ordinated balance sheet management), C7.1 (meaning of ALM; liquidity risk and interest rate risk), C7.2 (role of treasury in ALM; use of derivatives in ALM), C7.4 (transfer pricing), C7.5 (policy environment).
 * Facts: research/bfm/facts/D1.2-D1.3_D01b.md ([F1]–[F39]). Sums: numericals.md. Practice: practice.md.
@@ -94,8 +94,8 @@ N017 · A customer option is a right to change timing: a borrower repays early w
 N018 · A-L-M has three goals: steady earnings, a growing net worth, and every risk kept inside the Board's limits.
 > 1 S: three-part objective badge "1. Stable NII / NIM · 2. Net worth (market value of equity) · 3. Risk within Board limits" [F4]
 
-N018a · Net interest margin, N-I-M, is that net interest income as a share of the bank's earning assets.
-> 1 N: "NIM = NII ÷ earning assets"
+N018a · Net interest margin, N-I-M, is that net interest income as a share of the bank's average total assets.
+> 1 N: "NIM = NII ÷ average total assets (D05 shows the earning-assets variant)"
 
 
 N019 · To hit those goals, A-L-M runs two linked strands: price matching and liquidity matching.

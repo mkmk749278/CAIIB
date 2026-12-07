@@ -1,23 +1,27 @@
-# D05 · Map Nodes (c1, 2026-11-24)
-Nodes added by lesson D05 ("Interest rate risk 1: sources, gap, NII, NIM", syllabus D5.1 & D5.2 gap/earnings) to Mind Map D ("Reading a bank's balance sheet"), Branch 8 (Interest rate risk), in exact order of appearance in D05_script_class. Names match course/bfm/D/plans_D.md §D05.
-1. Interest rate risk (branch 8 introduced at N018)
-2. Sources (introduced N018, completed N038)
-   * Deregulation history: 1990s → 1997 → Savings bank deposit rate deregulated 25 Oct 2011
-   * Six core sources: Gap/Mismatch, Basis, Embedded Option (automatic & behavioural), Yield Curve, Price, Reinvestment (+ Net Interest Position Risk)
-   * Trading book (price risk) vs Banking book (earnings & economic value)
-3. Gap (introduced N047, completed N067)
-   * Gap = RSA − RSL; slot by residual maturity or next repricing date, whichever is earlier
-   * RBI 11 IRS time buckets (1–28d to >15y + Non-sensitive); global position + ≥ 5% significant currencies
-   * Non-sensitive excluded (Cash, Fixed Assets, Current Deposits, Capital & Reserves); behavioural studies (≥ 3 yrs data) for savings/current/mortgages
-   * Positive (asset-sensitive): Rate↑ → NII↑, Rate↓ → NII↓; Negative (liability-sensitive): Rate↑ → NII↓, Rate↓ → NII↑
-4. NII (introduced N070, completed N077)
-   * ΔNII = Gap × Δr (signed Gap × signed rate change)
-   * NII = Interest Earned − Interest Expended (reverse all accrued unrealised NPA interest; SNFA rule eff. 1 Oct 2026)
-5. NIM (introduced N078, completed N097)
-   * RBI / IIBF standard: NIM = (NII ÷ Average Total Assets) × 100
-   * Denominator trap: Average Earning Assets excludes non-earning assets and yields a higher %
-6. EaR (introduced N107, completed N118)
-   * Earnings at Risk: potential 1-year NII drop under adverse rate scenarios; Board/RMC limits linked to NII
-   * Gap blind spots (6): intra-bucket timing, basis risk, embedded options, non-parallel shifts, time value/MVE, non-interest items
-   * Two perspectives: Earnings (TGA, short-term) vs Economic Value (DGA, long-term MVE; 200 bps / >20% MVE outlier operative; 6-shock 15% Tier 1 IRRBB "issued, coming")
-   * Techniques ladder: Gap → Duration → Simulation (static vs dynamic)
+# D05 · Map Nodes (c2, 2026-12-07)
+Nodes added by lesson D05 ("Interest rate risk 1: sources, gap, NII, NIM"; syllabus D5.1, D5.2 gap and earnings part) to Mind Map D ("Reading a bank's balance sheet"), new branch "Interest rate risk", in order of appearance in script_class.md. The five boxes filled at N121–N122: Sources · Gap · ΔNII · NIM · EaR.
+1. Interest rate risk (branch opened at N018)
+   * Rate risk arrived with deregulation: early 1990s → mostly by 1997 → savings deposit rate 25 Oct 2011 [F1]
+   * IRR = a move in market rates hurting profit (NII) or net worth [F2]; trading book → price · banking book → NII and long-run net worth [F3]
+2. Sources (N018–N038)
+   * Six: gap / mismatch · basis · embedded option (automatic: caps, floors; behavioural: prepay, early withdrawal) · yield curve · price · reinvestment; + net interest position risk [F4]–[F11]
+   * Look-alikes: same period, different benchmarks = basis; different periods on a bending curve = yield curve
+3. Gap (N041–N067)
+   * TGA; rate sensitive = matures / repays, resets, RBI-fixed rate changes, can be prepaid or withdrawn [F12]
+   * Place by the earlier of residual maturity and next reset; count to the next reset [F13, F39]
+   * Interest rate sensitivity statement: buckets from 1 day to over 15 years + non-sensitive (exact list: check at the freeze) [F14]; IRS here = interest rate sensitivity, not swap
+   * Non-sensitive: cash, fixed assets, capital & reserves, current deposits [F15]; savings deposits and home loans placed by a behavioural study [F16]
+   * Gap = RSA − RSL; + asset-sensitive, − liability-sensitive; four-box signs: +gap gains only when rates rise [F17, F18]
+   * Separate gap per currency at ≥ 5 % of global assets or liabilities [F19]
+4. ΔNII (N068–N077a, N093–N094)
+   * ΔNII = gap × change in rate; 1 bp = 0.01 %; (−)(−) = + [F20]
+   * Gap vs basis: same gap, unequal moves; the gap's prediction can reverse [F38]
+5. NIM (N078–N099)
+   * NIM = NII ÷ average total assets × 100; average = (opening + closing) ÷ 2 [F23]
+   * Earning-assets base gives a higher NIM; use it only if the question names it [F24, F36]
+   * Reverse unrealised interest when a loan turns NPA (accrual only on standard loans); a Central Government guarantee changes NPA timing, not the income rule [F25, F33]
+6. EaR and the two views (N100–N115)
+   * Gap's six blind spots: timing inside a bucket, basis, options, non-parallel shifts, long-run value, non-interest items [F27]
+   * Earnings view (NII, NIM; TGA, earnings at risk with a Board-approved limit) vs economic value view (MVE; DGA, next class) [F21, F28]
+   * Operative at 31 Dec 2026: TGA + DGA; 200 bps shock cutting MVE by > 20 % → outlier [F31, F35]; IRRBB issued, coming (old "April 2019" ✗) [F32, F37]
+   * Ladder: gap → duration → simulation (static: today's book; dynamic: + rate paths, curve shapes, new business) [F29, F30]

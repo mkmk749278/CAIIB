@@ -1,414 +1,590 @@
-# D05 · "Interest rate risk 1: sources, gap, NII, NIM" · CLASS EDITION (script c1, with cue sheet)
-* Status: c1, 2026-11-24 (drafted, linted, and self-checked against teaching_method.md §7, lesson_spec.md, greetings.md, module_D.md §D05, and D05_fact_sheet; ready for independent audit).
-* Plan: course/bfm/D/plans_D.md §D05 (v3 depth pass: all 8 v3 additions covered; 3 core numericals + Your Turn + Homework). Course order v4: D04 → D05 → D06 → D06b.
-* Syllabus: D5.1 (Essentials, sources and effects of interest rate risk), D5.2 (Measurement and measurement techniques — gap and earnings perspective; duration gap in next class).
-* Facts: D05_fact_sheet, rows cited as [F1]–[F32]. Sums: D05_numericals (all sums verified two independent ways in Python Decimal). Practice: D05_practice. Map nodes: D05_map_nodes.
-* Rule version (opening card): "RBI Commercial Banks – Asset Liability Management Directions 2025 (28 Nov 2025, TGA & DGA operative) · RBI Commercial Banks – IRACP Directions 2025 (updated 1 Oct 2026, incl. SNFA unrealised interest rule) · RBI Risk Management Systems Guidelines (1999) · RBI Statistical Tables NIM definition · RBI Forthcoming Instructions Directions 2025 Ch. V IRRBB (issued, coming) · BCBS SRP31 (eff. 1 Jan 2026) · as at 31 December 2026".
-* Greeting / goodbye (new, verified unused in greetings.md): greeting "Good to have you here, everyone. Keep your basic calculator nearby, because today we track what happens when interest rates move."; goodbye "That is interest rate risk mapped from sources to margin. Rest well tonight, and I will meet you in the next class."
-* Story: Officer Meera at the Chennai head office ALM desk of Kaveri Commercial Bank (illustrative), comparing her bank's profit after a 100 bps rate hike against Godavari Bank (illustrative) of the exact same size. All bank names, rates, and rupee amounts are illustrative.
-* Holds: recall and check questions 3–5 s; one-step sums 8 s; "your turn" numerical 15 s; blank mind map 5 s.
-* Say it right: "I-R-R" for IRR; "R-S-A", "R-S-L"; "N-I-I", "N-I-M"; "E-a-R" as "earnings at risk"; "T-G-A", "D-G-A"; "M-V-E"; "I-R-R-B-B"; "S-N-F-A"; "seventy-five basis points" for 75 bps; "five thousand eight hundred crore" for ₹5,800 crore.
-* Not in this video: Duration gap formula, MVE change sums, Base Rate, MCLR, and EBLR (next class); on/off-balance-sheet hedging strategies, governance checklist, and full IRRBB six-shock framework (following class); Third Schedule forms and ALCO setup (earlier in this module).
-* Length: 1,875 spoken words + ~2.4 min of holds ≈ 14.9 min at 150 wpm (verified by linter; max ≤ 25 words/line; 0 spoken lesson codes; 0 exclamation marks).
-* Cue sheet: S scene · N note · G glow · M map · C card · B board mark · H hold. Stable picture: Gap bars per time bucket (assets pointing up in green, liabilities pointing down in red) and a margin ruler showing ΔNII = Gap × Δr.
+# D05 · "Interest rate risk 1: sources, gap, NII, NIM" · CLASS EDITION (script c3 locked, 2026-12-07, with cue sheet)
+* Status: c3 locked, 2026-12-07 (review_c2 ADOPT WITH FIXES: M1 NIM base aligned in D01b c4; L1 two situations; L2 guarantee question / answer; L3 Treasury Bill and principal plain lines; L4 borrowings spoken; L5 fact sheet; L6 practice A2 / C5 stretch, NIM and IRR added to keep_spelled; greeting "Head Office"). Earlier: c2, 2026-12-07 (c1 Gemini draft 2026-11-24; review_c1 ADOPT WITH FIXES, 1 H + 12 M fixed: H1 plain words (short forms hyphenated with full forms, every term one plain line, five confusion points, the provisioning rules and S-N-F-A dropped from speech, "earnings at risk" always in full); M1 warm-up answers D04's homework (₹90 crore cash, ₹510 crore security receipts) and its preview (rates up one per cent, one bank gains, one loses); M2 story to South Bank's treasury, Bengaluru (Mr. Venkat, Sahana; rival Coastal Bank; Kaveri, Meera, Godavari removed); M3 basis-risk sum (N102a–N102f); M4 NIM denominator described honestly (RBI statistics use average total assets; some books use earning assets); M5 current deposits non-sensitive, behavioural study without the unconfirmed three-year figure; M6 next-reset bucket question (N061–N062a), "all the buckets up to one year"; M7 SNFA line cut; M8 template lines replaced; M9 new greeting / goodbye, "tonight" dropped; M10 no digits, dashes or symbols spoken; M11 fact sheet repaired (F1–F32 rebuilt as tables, F33–F39 added); M12 length and header. Lows: L1 exam signal to a badge; L2 rule-version card; L3 trap "IRRBB from April 2019 ✗" (N110a); L4 N109 split; L5 coverage D5.5 → D06b; L6 practice reformatted, basis and next-reset items added; L7 numericals renamed and extended; L8 map_nodes; L9 embedded losses written, then cut for length (practice.md item C5 carries it); L10 claims.csv skipped as D01–D04 (the repaired fact sheet carries every source), review_pending.md deleted, voice files rebuilt). Lessons up to 18–20 min (owner, 2026-12-07).
+* Plan: course/bfm/D/plans_D.md §D05 (v3 additions: six sources + net interest position risk; "which risk?" set; history line; gap blind spots; earnings at risk; techniques ladder; NIM with N-P-A reversal; denominator trap). IRRBB detail and sound practices sit in D06b. Course order v4: D04 → D05 → D06.
+* Syllabus: D5.1 (essentials, sources and effects of interest rate risk), D5.2 (measurement: gap and earnings perspective; duration gap in D06). D5.5 (IRRBB) one line only (N110), taught in D06b.
+* Facts: research/bfm/facts/D5.1-D5.2_D05.md, rows cited as [F1]–[F39] (F33–F39 added at c2); D04's homework cites D04's fact sheet research/bfm/facts/D3.1-D3.2_D04.md. Sums: numericals.md, each solved two ways. Practice: practice.md. Map nodes: map_nodes.md.
+* Rule version (opening card): "RBI (Commercial Banks – Asset Liability Management) Directions, 2025 (28 Nov 2025; TGA + DGA operative) · RBI (Commercial Banks – Income Recognition, Asset Classification and Provisioning) Directions, 2025 (updated 1 Oct 2026) · IRRBB in RBI (Commercial Banks – Forthcoming Instructions) Directions, 2025: issued, coming · as at 31 December 2026".
+* Greeting / goodbye (new, checked against greetings.md): greeting "Right, class, we move to Head Office today. Mr. Venkat promised to take the rate question, and the treasury floor is ours." (after the branch moment; picks up D04's "Mr. Venkat from treasury picks up the rate question"); goodbye "From six sources to one margin figure, the rate story adds up. Next, Mr. Venkat puts a number on net worth itself."
+* Story: South Bank's treasury floor, Bengaluru (illustrative; continues D01b and D04's goodbye). Mr. Venkat (treasury head, D01b) compares South Bank with Coastal Bank (illustrative rival, same size, ten thousand crore) a year after R-B-I raised rates one per cent. Sahana (new officer, never worked in a bank; D02–D04) has come up from the Guntur branch and asks the plain-words questions. All names, rates and amounts illustrative.
+* Confusion points (spoon-fed): (a) a positive gap is not "good": it gains only when rates rise; four-box sign card; examples South Bank / Coastal Bank, the minus-one-thousand question (N057–N059, N063–N064, N068–N069, N093–N094); (b) what goes into the gap: only what reprices inside the period; cash, buildings, current deposits, capital out; place by the earlier of maturity or next reset; usual wrong answer counts current deposits (gap zero); second example the next-reset bucket (N042–N056, N061–N062a); (c) signs and the per cent key in the change in N-I-I: seventy-five basis points is zero point seven five per cent, not seventy-five; two minuses make a plus (N070–N077a, homework); (d) N-I-M: reverse the unpaid N-P-A interest first; divide by average total assets, not earning assets; a Central Government guarantee does not change the income rule (N078–N091, N095–N099); (e) gap vs basis risk: the same gap can lose money when the two sides move by unequal amounts; the gap's prediction reverses (N102–N102f, N119–N120).
+* Holds: questions at least 3 s; one-step sums 8 s; "your turn" 15 s; map 5 s.
+* Say it right: short forms written hyphenated in the script (I-R-R, N-I-I, N-I-M, R-S-A, R-S-L, T-G-A, I-R-S, N-P-A, M-V-E, D-G-A, I-R-R-B-B, N-A-R-C-L); say_it_right.py writes them plain. Spoken in full, never as letters: earnings at risk (cards may keep EaR), the change in N-I-I (cards may keep ΔNII), basis points (cards may keep bps), the provisioning rules (cards may keep IRACP), Treasury Bills.
+* Not in this video: duration gap formula, change in M-V-E sums, Base Rate, MCLR and EBLR (D06); hedging strategies, the gap strategy matrix, sound practices and the full IRRBB six-shock framework (D06b); balance-sheet forms, ALCO and FTP (D01, D01b); N-P-A classification and provisioning (D02–D04); S-N-F-A income (D02; it is other income and never enters N-I-I, fact sheet F34); the separate-currency rule's detail beyond the five per cent line (card on N066).
+* Cue sheet: S scene · N note · G glow · B board mark · M map · C card · H hold. Picture: gap bars per time bucket (assets up in green, liabilities down in red); a margin ruler "ΔNII = Gap × Δr"; the four-box sign card (gap + / −, rates up / down).
+* Length: 2,572 spoken words across 141 lines ÷ 140 wpm + 87 s of holds ≈ 19.8 min (max 25 words a line; 0 spoken digits, dashes or lesson codes). Chapters: warm-up (~1.2 min) · opening (~0.6 min) · 1 sources (~3.6 min) · 2 the gap (~4.5 min) · 3 rupees and margin (~5.1 min) · 4 what the gap misses, two views, ladder (~3.5 min) · close (~1.2 min). Cut at c2 for length (each fact kept on a card): N006, N007 (exam signal → badge on N008), N010 (merged into N009), N017a (card on N017), N025–N025a (automatic vs behavioural options, card on N023), N027 (folded into N026a), N036–N037 (reinvestment question, card on N035), N060, N065–N066 (five per cent currency rule, card on N064), N084 (SNFA, M7), N092, N097, N104a (embedded losses, L9), N113, N116–N118 (cards and glow on N115).
 
 
 ---
 
 ## Warm-up
 
-N001 · [warmly] Good to have you here, everyone. Keep your basic calculator nearby, because today we track what happens when interest rates move.
-> 0 C: rule-version card (as at 31 Dec 2026) · 1 S: notebook page; title "Interest Rate Risk 1: Sources, Gap, NII, NIM"
-
-N002 · Silence your phone. Let us open with two quick recalls.
-> 1 S: warm-up desk icon + 8-function calculator icon
-
-N003 · From last class: does interest suspense count as a provision?
-> 1 S: recall card "Interest suspense = provision?" · H: 3 s
-
-N004 · No. Deduct it from the loan first; never count it as provision.
-> 1 N: "Interest suspense ≠ provision (deduct first) ✓"
-
-N005 · Earlier in this module: are customer deposits an asset or a liability?
-> 1 S: recall card "Customer deposits = asset or liability?" · H: 3 s
-
-N006 · A liability — funds owed to customers on the left shelf.
-> 1 N: "Deposits = Liability (left shelf) ✓"
-
-N007 · IRR, repricing gaps, NII, and NIM appeared in 4 of 7 recent cycles.
-> 1 C: exam-signal badge "Seen in 4 of 7 recent cycles: gap, NII, NIM"
-
-N008 · Today: six IRR sources, repricing gap, ΔNII, NIM, and gap limits.
-> 1 N: goal bar "Sources → Gap → ΔNII & NIM → Limits"
+N001 · Bengaluru, South Bank's treasury floor. Mr. Venkat has two banks' results on one screen, and they do not agree.
+> 0 C: rule-version card (ALM Directions 2025: TGA + DGA operative · IRACP Directions 2025, updated 1 Oct 2026 · IRRBB in Forthcoming Instructions Directions 2025: issued, coming · as at 31 Dec 2026) [F2, F32] · 1 S: treasury floor, Mr. Venkat at a wide screen with two bank logos (South Bank, Coastal Bank, illustrative)
 
 
-## Opening Branch Moment
+N001a · [warmly] Right, class, we move to Head Office today. Mr. Venkat promised to take the rate question, and the treasury floor is ours.
+> 1 S: notebook page; title "Interest rate risk 1: sources, gap, NII, NIM"
 
-N009 · Picture Meera at illustrative Kaveri Commercial Bank's ALM desk when RBI hikes rates 1%.
-> 1 S: ALM desk screen (illustrative) showing RBI rate +1.00%
 
-N010 · Illustrative Godavari Bank has the exact same ₹10,000 crore balance sheet.
-> 1 N: "Kaveri Bank = ₹10,000 cr · Godavari Bank = ₹10,000 cr (illustrative)"
+N002 · First, last class's homework. N-A-R-C-L, the National Asset Reconstruction Company Limited, buys bad loans for six hundred crore. How much comes as cash?
+> 1 C: homework card "NARCL buys for ₹600 cr: cash? SRs?" · 2 H: 8 s
 
-N011 · Yet Kaveri's NII rises, while Godavari's NII falls sharply.
-> 1 S: two profit arrows — Kaveri up (green), Godavari down (red)
 
-N012 · Some of you think rate hikes always help banks. Others think hikes hurt every bank.
-> 1 C: split card "Rate hike helps all? / Hurts all?" · H: 3 s
+N003 · Fifteen per cent in cash. Key in six hundred, times, fifteen, per cent: ninety crore.
+> 1 C: keys "600 × 15 % = 90" (D04 fact sheet F33)
 
-N013 · Both miss the real driver: the repricing gap. Stay with me to see why.
+
+N004 · The other eighty-five per cent comes as security receipts: six hundred minus ninety, five hundred ten crore, paid only as the loans recover.
+> 1 C: card "600 − 90 = 510 · or 600 × 85 % = 510 · SRs paid as recoveries come in"
+
+
+N005 · And last class's question: rates rise one per cent. Why does one bank's profit rise while a bank of the same size loses?
+> 1 C: preview card "Rates +1 %: bank A gains, bank B loses. Why?" · 2 H: 3 s
+
+
+N008 · By the end, you will name the source of a rate problem, build a gap, and turn it into rupees and a margin.
+> 1 N: goal bar "Sources → Gap → ΔNII & NIM → What gap misses" · 2 C: exam-signal badge "Gap, NII, NIM: seen in 4 of 7 recent cycles"
+
+## Opening · Two banks, one rate move
+
+N009 · R-B-I has just raised its policy rate by one per cent. South Bank and Coastal Bank are the same size: ten thousand crore each.
+> 1 N: "Policy rate +1.00 % · South Bank ₹10,000 cr · Coastal Bank ₹10,000 cr (illustrative)"
+
+
+N011 · A year later, South Bank's interest income has grown, and Coastal Bank's has shrunk. Same size, same rate move.
+> 1 S: two profit arrows, South Bank up (green), Coastal Bank down (red)
+
+
+N012 · Sahana asks the obvious thing: don't higher rates help every bank? Write yes or no, and one reason.
+> 1 C: card "Higher rates help every bank? Yes / No" · 2 H: 3 s
+
+
+N013 · Mr. Venkat smiles. It depends on which side changes its rate first: the repricing gap, which we build today.
 > 1 G: "repricing gap"
 
+## Chapter 1 · Why rate risk matters, and its six sources
 
-## Chapter 1 · Why IRR Matters and Its Six Sources
+N014 · Until the early nineteen-nineties, R-B-I fixed most rates, so they hardly moved. Then they were freed, mostly by nineteen ninety-seven.
+> 1 N: "Before the 1990s: administered rates → little rate risk" [F1]
 
-N014 · Before the 1990s, RBI administered rates, shielding banks from rate swings.
-> 1 N: "Pre-1990s: administered rates → low IRR" [F1]
 
-N015 · Deregulation began in the early 1990s, largely finished by 1997, and ended on savings deposits on 25 October 2011.
-> 1 N: "Deregulation: 1990s → 1997 → Savings rate 25 Oct 2011" [F1]
+N015 · The savings deposit rate came last, in October twenty eleven.
+> 1 N: "Deregulation: early 1990s → mostly by 1997 → savings rate 25 Oct 2011" [F1]
 
-N016 · Interest rate risk is the risk that market rate changes adversely affect a bank's financial condition.
-> 1 C: names-first card "Interest Rate Risk (IRR)" · 2 N: "IRR = rate moves hurting earnings or equity" [F2]
 
-N017 · Trading book faces price risk; banking book tracks earnings and economic value.
-> 1 N: "Trading book → Price risk · Banking book → NII & MVE" [F3]
+N016 · That created a new risk. I-R-R, interest rate risk: the chance that a move in market rates hurts a bank's profit or net worth.
+> 1 C: names-first card "Interest Rate Risk (IRR)" · 2 N: "IRR = rate moves hurting earnings or net worth" [F2]
 
-N018 · Meet six IRR sources, each with one branch situation.
-> 1 M: module D map branch 8 "Interest rate risk → Sources"
 
-N019 · First is gap or mismatch risk: assets and liabilities mature or reprice on different dates.
-> 1 C: names-first card "1. Gap / Mismatch Risk" · 2 N: "1. Gap risk: different maturity/repricing dates" [F4]
+N016a · Profit here means N-I-I, net interest income: interest earned on loans and investments, minus interest paid on deposits and borrowings.
+> 1 C: names-first card "Net Interest Income (NII) = interest earned − interest paid" [F22]
 
-N020 · Example: 5-year fixed loans funded by 1-year FDs squeeze margins when FDs renew higher.
-> 1 S: 5-yr fixed loan vs 1-yr FD mismatch bar [F4]
 
-N021 · Second is basis risk: similar-tenor assets and liabilities priced on different benchmarks move by unequal amounts.
-> 1 C: names-first card "2. Basis Risk" · 2 N: "2. Basis risk: different indices move unequally" [F5]
+N016b · Net worth is what is left for the owners: everything the bank owns, minus everything it owes.
+> 1 N: "Net worth = assets − liabilities (the owners' share)" [F2, F28]
 
-N022 · Example: T-Bill loans funded by repo deposits lose spread when indices diverge.
-> 1 S: T-Bill +0.40% vs Repo +0.70% spread squeeze [F5]
 
-N023 · Third is embedded option risk: borrowers prepay loans when rates fall, or depositors break FDs early when rates rise.
-> 1 C: names-first card "3. Embedded Option Risk" · 2 N: "3. Embedded option: loan prepayment / early FD exit" [F6]
+N016c · Sahana asks what repricing means. It is the day a loan's or deposit's rate changes: at maturity, or at a reset date.
+> 1 C: card "Repricing = the day the rate changes: maturity (fixed) or next reset (floating)" [F13]
 
-N024 · Many think customer options work both ways. In practice, customers exercise them only against the bank.
-> 1 B: underline "against the bank" [F6]
 
-N025 · Basel standards split option risk into automatic options like caps and floors, and behavioural options like prepayments.
-> 1 N: "Automatic (caps/floors) vs Behavioural (prepay/exit)" [F6, F11]
+N017 · The trading book holds bonds bought to sell soon, so price matters most. The banking book holds loans and deposits kept to maturity.
+> 1 N: "Trading book → price risk · Banking book → NII and net worth" [F3] · 2 N: "Banking book: (1) this year's NII · (2) long-run net worth" [F28]
 
-N026 · Fourth is yield curve risk: non-parallel curve twists, steepening, or flattening hurt books priced across different maturities.
-> 1 C: names-first card "4. Yield Curve Risk" · 2 N: "4. Yield curve risk: non-parallel curve twist/flatten" [F7]
 
-N027 · Example: 3-month funding into 5-year loans hurts when short rates jump and long rates stay flat.
-> 1 S: yield curve flattening diagram [F7]
+N018 · Rate trouble comes from six places. Each one has a branch picture.
+> 1 M: Module D map, new branch "Interest rate risk → Sources"
 
-N028 · Fifth is price risk: selling a fixed-rate bond before maturity after yields rise locks in a capital loss.
-> 1 C: names-first card "5. Price Risk" · 2 N: "5. Price risk: bond sold early when yields rise" [F8]
 
-N029 · Sixth is reinvestment risk: uncertainty over the lower rate earned when maturing loans or bond coupons are reinvested.
-> 1 C: names-first card "6. Reinvestment Risk" · 2 N: "6. Reinvestment risk: cash flows reinvested lower" [F9]
+N019 · First, gap risk, also called mismatch risk. Assets and liabilities mature or change their rates on different dates.
+> 1 C: names-first card "1. Gap / mismatch risk" [F4]
 
-N030 · RBI adds net interest position risk: when earning assets exceed paying liabilities, falling rates cut NII.
-> 1 N: "+ Net interest position risk: earning assets > paying liabilities" [F10]
 
-N031 · Chapter One check. Name the risk in three cases.
-> 1 S: pause-check banner "Chapter 1 Check (3 questions)"
+N020 · A five-year fixed loan funded by one-year deposits: the deposits renew each year at the new rate, but the loan rate stays put.
+> 1 S: five-year loan bar against five one-year deposit bars, each renewing [F4]
 
-N032 · First: borrowers prepay fixed loans after a 1% rate cut. Which risk?
-> 1 S: Q1 card "Fixed loan prepayments after rate cut" · H: 3 s
 
-N033 · Embedded option risk — specifically behavioural option risk, exercised against the bank.
-> 1 N: "Q1: Embedded option risk ✓" [F6]
+N021 · Second, basis risk. Items of the same period follow different outside rates, called benchmarks, and those benchmarks move by different amounts.
+> 1 C: names-first card "2. Basis risk: different benchmarks move unequally" [F5]
 
-N034 · Second: 3-month repo deposits fund 3-month T-Bill loans, moving unequally. Which risk?
-> 1 S: Q2 card "Same tenor, different benchmarks" · H: 3 s
 
-N035 · Basis risk, because similar-tenor instruments priced on different indices shift by different magnitudes.
-> 1 N: "Q2: Basis risk ✓" [F5]
+N022 · Say loans follow the Treasury Bill rate, the rate on short government borrowing, and deposits follow the repo rate, R-B-I's lending rate to banks.
+> 1 C: refresher card "Treasury Bill = short government borrowing · repo rate = RBI's rate for lending to banks" [F5]
 
-N036 · Third: a high-coupon bond matures in a rate cut, reinvested lower. Which risk?
-> 1 S: Q3 card "Maturing bond cash redeployed lower" · H: 4 s
 
-N037 · Reinvestment risk, because future cash flows face a lower reinvestment rate.
-> 1 N: "Q3: Reinvestment risk ✓" [F9]
+N022a · Bill rates rise a little, the repo rate much more, and the margin between them shrinks.
+> 1 S: two arrows "Loans: T-Bill +0.40 % · Deposits: repo +0.70 % → margin −0.30 %" (illustrative) [F5]
 
-N038 · Remember: same tenor, different benchmarks is basis risk; different tenors on a twisting curve is yield curve risk.
+
+N023 · Third, embedded option risk. Customers hold hidden choices: borrowers repay early when rates fall; depositors break fixed deposits when rates rise.
+> 1 C: names-first card "3. Embedded option risk: prepay a loan / break a deposit" · 3 N: "Basel: automatic (caps = rate ceiling, floors = rate minimum) vs behavioural (prepay, early withdrawal)" [F11] [F6]
+
+
+N024 · They use those choices only when it suits them, so it always costs the bank.
+> 1 B: underline "only when it suits them" [F6]
+
+
+N026 · Fourth, yield curve risk. The yield curve is the line of rates by period, from overnight to ten years and more.
+> 1 C: names-first card "4. Yield curve risk" · 2 S: rising curve with points overnight, 3 m, 1 y, 5 y, 10 y [F7]
+
+
+N026a · When short and long rates move differently, the curve flattens or steepens. A bank borrowing short and lending long feels it.
+> 1 S: curve flattening; short end jumps, long end flat; caption "3-month funding, 5-year loans" [F7]
+
+
+N028 · Fifth, price risk. A bond's yield is the return it gives at today's price. When market yields rise, bond prices fall.
+> 1 C: names-first card "5. Price risk" · 2 S: see-saw "yield ↑ · price ↓" [F8]
+
+
+N028a · So a bond sold early, after a rise in yields, is sold at a loss.
+> 1 N: "Sold before maturity after yields rise → loss" [F8]
+
+
+N029 · Sixth, reinvestment risk. A bond's yearly interest is called its coupon.
+> 1 C: names-first card "6. Reinvestment risk" [F9]
+
+
+N029a · When coupons and loan repayments come back, the bank may have to lend them again at a lower rate.
+> 1 N: "Cash coming back → lent again lower" [F9]
+
+
+N030 · R-B-I's list adds net interest position risk: if a bank has more interest-earning assets than interest-paying liabilities, falling rates cut its N-I-I.
+> 1 N: "+ Net interest position risk: earning assets > paying liabilities; rates ↓ → NII ↓" [F10]
+
+
+N031 · Two situations from Mr. Venkat's desk. Name the risk in each.
+> 1 S: two folders on the desk
+
+
+N032 · Rates fall one per cent, and borrowers repay their fixed loans early. Which risk?
+> 1 C: card "Fixed loans prepaid after a rate cut" · 2 H: 3 s
+
+
+N033 · Embedded option risk: the customer's choice, used against the bank.
+> 1 N: "Embedded option risk ✓" [F6]
+
+
+N034 · Loans on the Treasury Bill rate, deposits on the repo rate, both three months, moving unequally. Which risk?
+> 1 C: card "Same period, different benchmarks" · 2 H: 3 s
+
+
+N035 · Basis risk: the same period, but different benchmarks moving by different amounts.
+> 1 N: "Basis risk ✓" [F5] · 2 C: card "Also: maturing bond money lent again lower → reinvestment risk" [F9]
+
+
+N038 · Keep the look-alikes apart. Same period, different benchmarks: basis risk. Different periods on a bending curve: yield curve risk.
 > 1 G: "basis risk" · 2 G: "yield curve risk" [F5, F7]
 
+## Chapter 2 · Building the repricing gap
 
-## Chapter 2 · RSA, RSL, Repricing Gap and Its Sign
+N039 · A quick look back: a bank sells a bond early after yields rise. What hit it?
+> 1 C: card "Bond sold early after yields rise?" · 2 H: 3 s
 
-N039 · Chapter One recall: which risk hits bonds sold early after a hike?
-> 1 S: recall card "Selling bonds early after rate hike?" · H: 3 s
 
-N040 · Price risk, because bond prices move opposite to market yields.
-> 1 N: "Recall: Price risk ✓" [F8]
+N040 · Price risk. Bond prices move opposite to market yields.
+> 1 N: "Price risk ✓" [F8]
 
-N041 · Now measure mismatch risk via Traditional Gap Analysis, RBI's operative earnings tool.
-> 1 S: gap bars diagram (green RSA bars up, red RSL bars down) [F2, F13]
 
-N042 · An item is rate sensitive if it matures, pays principal, resets contractually, or can be withdrawn within the bucket.
-> 1 C: names-first card "RSA & RSL" · 2 N: "Rate sensitive = matures, resets, or cash flow in bucket" [F12]
+N041 · Now we measure the mismatch. R-B-I's main tool for this year's profit is traditional gap analysis, T-G-A.
+> 1 S: gap bars (green assets up, red liabilities down) · 2 C: names-first card "Traditional Gap Analysis (TGA)" [F13, F28]
 
-N043 · RBI's bucketing rule: slot every item by residual maturity or next repricing date, whichever is earlier.
-> 1 N: "Rule: residual maturity OR next repricing, whichever is EARLIER" [F13]
 
-N044 · Under RBI's ALM Directions, banks use 11 IRS buckets: 1–28 days up to over 15 years, plus Non-sensitive.
-> 1 C: 11-bucket strip "1-28d | 29d-3m | 3-6m | 6m-1y | 1-3y | 3-5y | 5-7y | 7-10y | 10-15y | >15y | Non-sensitive" [F14]
+N042 · An asset or liability is rate sensitive in a period if it matures, or pays back part of the loan amount, in that period.
+> 1 C: names-first card "Rate sensitive" · 2 N: "1. matures / repays principal" [F12]
 
-N045 · Cash, fixed assets, current deposits, capital, and reserves do not reprice, so they sit in Non-sensitive.
-> 1 N: "Non-sensitive: Cash, Fixed Assets, Current Dep, Capital & Reserves" [F15]
 
-N046 · Savings, current deposits, and mortgages need behavioural studies on ≥ 3 years data, reviewed yearly.
-> 1 N: "Savings / Current / Mortgages → behavioural study (≥ 3 yrs data)" [F16]
+N042a · It also counts if its rate resets by contract, if R-B-I changes a rate it fixes, or if it can be withdrawn early.
+> 1 N: "2. rate resets · 3. RBI changes an administered rate · 4. can be prepaid / withdrawn" [F12]
 
-N047 · Write this down: Repricing Gap equals Rate Sensitive Assets minus Rate Sensitive Liabilities, or RSA minus RSL.
+
+N043 · Where does each item go? Into the period of its maturity or its next rate reset, whichever comes earlier.
+> 1 B: box "Earlier of: residual maturity · next repricing" [F13]
+
+
+N044 · Banks sort them in R-B-I's interest rate sensitivity statement, in time buckets from one day to over fifteen years.
+> 1 C: bucket strip "1–28 d | 29 d–3 m | 3–6 m | 6 m–1 y | 1–3 y | 3–5 y | 5–7 y | 7–10 y | 10–15 y | > 15 y | non-sensitive" (bucket list: check at the freeze) [F14]
+
+
+N044a · Careful: on these sheets, I-R-S means interest rate sensitivity, not the interest rate swap of the derivatives classes.
+> 1 C: card "IRS here = Interest Rate Sensitivity (not swap)" [F14]
+
+
+N045 · Cash, buildings, capital and reserves never reprice. Current deposits pay no interest at all. All of them sit in non-sensitive.
+> 1 N: "Non-sensitive: cash, fixed assets, capital & reserves, current deposits" [F15]
+
+
+N046 · Savings deposits have no maturity date, so banks study past customer behaviour to decide how much really moves with rates.
+> 1 N: "Savings deposits → behavioural study: rate-moving part vs stable part" [F16]
+
+
+N046a · Home loans need the same study, because borrowers repay early. The study decides which bucket each part goes into.
+> 1 N: "Home loans → prepayment study" [F16]
+
+
+N047 · Write this down. R-S-A, rate sensitive assets; R-S-L, rate sensitive liabilities. The repricing gap is R-S-A minus R-S-L.
 > 1 B: box "Gap = RSA − RSL" · 2 M: map node "Gap" [F17]
 
-N048 · Let us solve Sum One for Kaveri Bank's 1-year bucket (illustrative).
-> 1 S: Sum 1 data card (illustrative) [F17]
 
-N049 · Assets: 3-month floating loans ₹4,200 crore, 6-month T-Bills ₹1,100 crore, call money ₹500 crore.
+N048 · Sum one. Mr. Venkat adds up everything at South Bank that reprices within one year: all the buckets up to one year, together.
+> 1 S: Sum 1 card "South Bank, cumulative up to 1 year (illustrative)" [F17]
+
+
+N049 · Assets: floating loans resetting in three months, four thousand two hundred crore. Six-month Treasury Bills, eleven hundred. Call money lent, five hundred.
 > 1 N: "RSA: 4,200 + 1,100 + 500"
 
-N050 · Cash ₹300 crore and fixed assets ₹400 crore are non-sensitive, so we skip both.
-> 1 B: strike "Cash 300, Fixed Assets 400 (non-sensitive)" [F15]
 
-N051 · On your calculator: 4200 + 1100 + 500 = gives RSA of ₹5,800 crore.
-> 1 N: "4200 + 1100 + 500 = → RSA = ₹5,800 cr"
+N049a · A floating loan's rate moves with its benchmark at each reset. Call money is lending between banks for a day at a time.
+> 1 C: card "Floating = rate follows a benchmark at each reset · Call money = overnight lending between banks"
 
-N052 · Liabilities: 1-year term deposits ₹3,600 crore, 6-month floating borrowings ₹900 crore, rate-sensitive savings ₹700 crore.
+
+N050 · Cash, three hundred crore, and buildings, four hundred, never reprice. Leave both out.
+> 1 B: strike "Cash 300 · Fixed assets 400 (non-sensitive)" [F15]
+
+
+N051 · Key in four thousand two hundred, plus eleven hundred, plus five hundred, equals: five thousand eight hundred crore of R-S-A.
+> 1 C: keys "4200 + 1100 + 500 = 5800" · 2 N: "RSA = ₹5,800 cr"
+
+
+N052 · Liabilities: one-year term deposits, three thousand six hundred crore; six-month floating borrowings, nine hundred; and seven hundred crore of savings.
 > 1 N: "RSL: 3,600 + 900 + 700"
 
-N053 · Current deposits ₹600 crore and capital ₹800 crore are non-sensitive, so we exclude them.
-> 1 B: strike "Current Dep 600, Capital 800 (non-sensitive)" [F15]
 
-N054 · Punch 3600 + 900 + 700 = to get RSL of ₹5,200 crore.
-> 1 N: "3600 + 900 + 700 = → RSL = ₹5,200 cr"
-
-N055 · Subtract: 5800 − 5200 = +₹600 crore — a positive, asset-sensitive gap.
-> 1 N: "Gap = 5,800 − 5,200 = +₹600 cr (Asset-sensitive)" [F17]
-
-N056 · Common mistake: adding ₹600 crore current deposits to RSL wipes the gap to zero.
-> 1 C: error-analysis card "Trap: adding Current Dep (600) gives Gap = 0 (WRONG)" [F15]
-
-N057 · Now break a classic myth: many of you think a positive gap always helps a bank.
-> 1 S: misconception card "Positive gap always helps?" · H: 3 s
-
-N058 · False. A positive gap helps only when rates rise; when rates fall, more assets reprice down, cutting NII.
-> 1 C: sign matrix "+Gap: Rate↑ → NII↑, Rate↓ → NII↓ | −Gap: Rate↑ → NII↓, Rate↓ → NII↑" [F18]
-
-N059 · Our opening puzzle solved: Kaveri's positive gap gained; Godavari's negative gap lost.
-> 1 S: return to Kaveri (+Gap) vs Godavari (−Gap) [F18]
-
-N060 · Chapter Two check. Three quick questions.
-> 1 S: pause-check banner "Chapter 2 Check (3 questions)"
-
-N061 · First: a 5-year floating loan resets every 6 months. Which bucket — 6 months or 5 years?
-> 1 S: Q1 card "5-yr floating loan, 6-month reset" · H: 3 s
-
-N062 · Over 3 to 6 months, because we slot by residual maturity or next repricing date, whichever is earlier.
-> 1 N: "Q1: 3–6m bucket (earlier of maturity/repricing) ✓" [F13]
-
-N063 · Second: if RSL exceeds RSA, is the bank asset-sensitive or liability-sensitive?
-> 1 S: Q2 card "RSL > RSA → ?" · H: 3 s
-
-N064 · Liability-sensitive — a negative gap whose NII falls when rates rise and rises when rates fall.
-> 1 N: "Q2: Liability-sensitive (−Gap) ✓" [F17, F18]
-
-N065 · Third: at what global share must a bank compute gap separately per currency?
-> 1 S: Q3 card "Significant currency threshold?" · H: 4 s
-
-N066 · 5% or more of global assets or global liabilities; smaller currencies are aggregated as residual.
-> 1 N: "Q3: ≥ 5% of global assets or liabilities ✓" [F19]
-
-N067 · One thing to remember: Gap is RSA minus RSL excluding non-sensitive items, and a positive gap gains only when rates rise.
-> 1 G: "RSA minus RSL" [F17, F18]
+N052a · That seven hundred is the part of savings the bank's study treats as moving with rates.
+> 1 N: "Savings: rate-moving part only (₹700 cr)" [F16]
 
 
-## Chapter 3 · Change in NII, Net Interest Margin and the NPA Twist
-
-N068 · Chapter Two recall: negative gap plus falling rates — does NII rise or fall?
-> 1 S: recall card "Negative gap + Rate cut → NII?" · H: 3 s
-
-N069 · NII rises, because more liabilities reprice down to cheaper rates than assets do.
-> 1 N: "Recall: −Gap + Rate↓ → NII rises ✓" [F18]
-
-N070 · Turn the gap into rupees with our ruler: change in NII equals Gap times change in rate.
-> 1 C: formula card "ΔNII = Gap × Δr" · 2 M: map node "NII" [F20]
-
-N071 · Faded sum: Kaveri's gap is +₹600 crore; rates rise 75 bps (+0.75%).
-> 1 S: Sum 2A card "Gap = +₹600 cr · Δr = +75 bps (+0.75%)" [F20]
-
-N072 · Punch 600 × 0.75 % = on your calculator. What do you get?
-> 1 N: "600 × 0.75 % =" · H: 8 s
-
-N073 · +₹4.50 crore. Both Gap and rate change are positive, so NII rises by ₹4.50 crore.
-> 1 N: "ΔNII = +₹4.50 cr (check: 600 × 0.0075 = +4.50) ✓" [F20]
-
-N074 · Your turn, Godavari Bank: RSA ₹4,100 crore, RSL ₹4,900 crore, rates rise 50 bps.
-> 1 S: Sum 2B "Your Turn" card "RSA 4,100 · RSL 4,900 · Δr +50 bps"
-
-N075 · Pause and find Gap and ΔNII. Fifteen seconds.
-> 1 N: "Step 1: Gap = 4,100 − 4,900 · Step 2: Gap × 0.50%" · H: 15 s
-
-N076 · Gap is −₹800 crore; −800 × 0.50% gives −₹4.00 crore, meaning NII drops ₹4 crore.
-> 1 N: "Gap = −₹800 cr · ΔNII = −800 × 0.50% = −₹4.00 cr ✓" [F20]
-
-N077 · Watch two classic slips: dropping the minus sign, or multiplying by 50 instead of 0.50%.
-> 1 C: error-analysis card "Traps: +₹4 cr (wrong sign) or ₹400 cr (forgot %)" [F20]
-
-N078 · Next is Net Interest Margin, or NIM, expressing NII as a percentage of the bank's asset base.
-> 1 C: names-first card "Net Interest Margin (NIM)" · 2 M: map node "NIM" [F22, F23]
-
-N079 · RBI's Statistical Tables and IIBF's standard formula define NIM as NII divided by Average Total Assets, times 100.
-> 1 B: box "NIM = (NII ÷ Average Total Assets) × 100" [F23]
-
-N080 · Denominator trap: international texts divide by Average Earning Assets, excluding cash and premises, giving a higher %.
-> 1 C: trap card "RBI/IIBF: Average Total Assets | International: Average Earning Assets (higher %)" [F24]
-
-N081 · Use Average Total Assets unless the question specifies or gives only earning assets.
-> 1 G: "Average Total Assets" [F23, F24]
-
-N082 · Now add the favourite exam twist: reversing unrealised interest on an account turning NPA.
-> 1 S: Sum 3 case card (illustrative, Kaveri Commercial Bank) [F25]
-
-N083 · Under IRACP Directions, accrual applies only to Standard loans; on NPA, reverse unrealised accrued interest.
-> 1 N: "NPA = cash basis; reverse all accrued unrealised interest" [F25]
-
-N084 · From 1 October 2026, accrued unrealised interest on acquired SNFAs also cannot be booked as income.
-> 1 N: "SNFA (eff. 1 Oct 2026): no pre-acquisition unrealised interest" [F26]
-
-N085 · Sum Three for Kaveri Bank: advances ₹6,000 crore yield 9.50%; investments ₹2,500 crore yield 7.20%.
-> 1 N: "Adv 6,000 × 9.5% = 570 · Inv 2,500 × 7.2% = 180 → Gross IE = ₹750 cr"
-
-N086 · Non-earning assets are ₹1,500 crore, giving Average Total Assets ₹10,000 crore and Earning Assets ₹8,500 crore.
-> 1 N: "Avg Total Assets = 6,000 + 2,500 + 1,500 = ₹10,000 cr"
-
-N087 · A corporate loan turns NPA, reversing ₹30 crore of unrealised interest; Net Interest Earned drops to ₹720 crore.
-> 1 N: "Net IE = 750 − 30 = ₹720 cr" [F25]
-
-N088 · Deposits ₹7,500 crore at 5.40% cost ₹405 crore; borrowings ₹1,000 crore at 6.50% cost ₹65 crore; total ₹470 crore.
-> 1 N: "Dep 405 + Bor 65 → IX = ₹470 cr"
-
-N089 · Subtract interest expended: 720 − 470 = ₹250 crore Net Interest Income.
-> 1 N: "NII = 720 − 470 = ₹250 cr" [F22]
-
-N090 · Divide by Average Total Assets: 250 ÷ 10000 × 100 = 2.50% NIM.
-> 1 N: "NIM = 250 ÷ 10,000 × 100 = 2.50% ✓" [F23]
-
-N091 · Both traps: skipping ₹30 crore reversal gives 2.80%; using earning assets gives 2.94%.
-> 1 C: trap card "No reversal → 2.80% · Earning assets → 2.94% · Correct → 2.50%" [F24, F25]
-
-N092 · Pause check for Chapter Three. Two quick questions.
-> 1 S: pause-check banner "Chapter 3 Check (2 questions)"
-
-N093 · First: a bank has a +₹1,000 crore gap and rates fall 25 bps. What is ΔNII?
-> 1 S: Q1 card "Gap +₹1,000 cr · Δr −25 bps" · H: 8 s
-
-N094 · −₹2.50 crore — 1,000 × −0.25%, because a rate cut hurts a positive gap.
-> 1 N: "Q1: −₹2.50 cr ✓" [F20]
-
-N095 · Second: when a Government-guaranteed loan turns NPA, may the bank continue booking accrued interest?
-> 1 S: Q2 card "Govt-guaranteed NPA: accrual allowed?" · H: 3 s
-
-N096 · No. NPA income recognition is strictly on cash basis even for Government-guaranteed accounts, and unrealised interest must be reversed.
-> 1 N: "Q2: No — cash basis, reverse unrealised interest ✓" [F25]
-
-N097 · One thing to remember: reverse unrealised NPA interest before computing NII, and confirm whether NIM uses Average Total Assets.
-> 1 G: "reverse unrealised NPA interest" [F23, F25]
+N053 · Current deposits, six hundred crore, and capital, eight hundred, stay out.
+> 1 B: strike "Current deposits 600 · Capital 800 (non-sensitive)" [F15]
 
 
-## Chapter 4 · What Gap Misses, EaR, and the Techniques Ladder
+N054 · Key in three thousand six hundred, plus nine hundred, plus seven hundred, equals: five thousand two hundred crore of R-S-L.
+> 1 C: keys "3600 + 900 + 700 = 5200" · 2 N: "RSL = ₹5,200 cr"
 
-N098 · Chapter Three recall: which denominator makes NIM higher — Total or Earning Assets?
-> 1 S: recall card "Higher NIM denominator?" · H: 3 s
 
-N099 · Average Earning Assets, because excluding non-earning assets shrinks the denominator and lifts the ratio.
-> 1 N: "Recall: Average Earning Assets gives higher NIM ✓" [F24]
+N055 · Five thousand eight hundred minus five thousand two hundred: plus six hundred crore. More assets reprice than liabilities.
+> 1 C: keys "5800 − 5200 = 600" · 2 B: box "Gap = +₹600 cr" [F17]
 
-N100 · Traditional Gap Analysis is fast, yet it has six major blind spots that exams regularly test.
-> 1 C: trap card "What Gap Analysis Misses (6 Blind Spots)" [F27]
 
-N101 · First, it assumes every item inside a bucket reprices on the exact same day, ignoring intra-bucket timing.
-> 1 N: "1. Ignores intra-bucket repricing timing" [F27]
+N056 · The usual slip: counting the six hundred crore of current deposits. The gap drops to zero, and the bank looks safe when it is not.
+> 1 C: trap card "Current deposits in RSL → 5,800 − 5,800 = 0 ✗ · correct +₹600 cr ✓" [F15]
 
-N102 · Second and third, it ignores basis risk and embedded options like loan prepayments or early deposit withdrawals.
-> 1 N: "2. Ignores basis risk · 3. Ignores embedded options" [F27]
 
-N103 · Fourth, it assumes a parallel shift across the yield curve, missing steepening or flattening twists.
-> 1 N: "4. Assumes parallel yield curve shift" [F27]
+N057 · Sahana says a positive gap must be the safe side to be on. Is it?
+> 1 C: card "Positive gap = always safe?" · 2 H: 3 s
 
-N104 · Fifth and sixth, it ignores time value of money on long-term equity value, and ignores non-interest income and expense shifts.
-> 1 N: "5. Ignores time value / MVE · 6. Ignores non-interest items" [F27]
 
-N105 · That leads to the two complementary views of IRR required under RBI's ALM Directions.
-> 1 S: two-column table "Earnings View vs Economic Value View" [F28]
+N058 · Not always. A positive gap gains when rates rise, because more assets earn the higher rate. When rates fall, the same gap loses.
+> 1 C: four-box sign card, first row "+Gap: rates ↑ → NII ↑ · rates ↓ → NII ↓" [F18]
 
-N106 · The earnings perspective tracks short-term profit — NII and NIM over one year — via Traditional Gap Analysis and Earnings at Risk.
-> 1 N: "Earnings view: short-term NII/NIM (1 yr) → TGA & EaR" [F21, F28]
 
-N107 · Earnings at Risk, or EaR, is the potential 1-year NII drop under adverse rate scenarios, capped by Board-approved limits.
+N058a · Flip it for a negative gap: rates up, N-I-I falls; rates down, N-I-I rises. Two signs, four boxes.
+> 1 C: four-box sign card, second row "−Gap: rates ↑ → NII ↓ · rates ↓ → NII ↑" [F18]
+
+
+N058b · In exam words, a positive gap is asset-sensitive: assets reprice first. A negative gap is liability-sensitive: deposits and borrowings reprice first.
+> 1 N: "+Gap = asset-sensitive · −Gap = liability-sensitive" [F17]
+
+
+N059 · So the opening puzzle: South Bank ran a positive gap and gained; Coastal Bank ran a negative gap and lost.
+> 1 S: back to the two logos; "+Gap ✓ gained" under South Bank, "−Gap ✗ lost" under Coastal Bank [F18]
+
+
+N061 · A five-year floating loan whose next rate reset is five months away. Which bucket?
+> 1 C: card "5-year floating loan · next reset in 5 months → bucket?" · 2 H: 3 s
+
+
+N062 · Over three to six months. The next reset comes before the maturity, and the earlier date decides.
+> 1 N: "Over 3–6 months ✓ (next reset is earlier)" [F13, F39]
+
+
+N062a · If that reset were two months away, it would sit in twenty-nine days to three months. Always count to the next reset.
+> 1 N: "Next reset in 2 months → 29 days–3 months" [F39]
+
+
+N063 · R-S-L is bigger than R-S-A. Asset-sensitive or liability-sensitive?
+> 1 C: card "RSL > RSA → ?" · 2 H: 3 s
+
+
+N064 · Liability-sensitive: a negative gap. N-I-I falls when rates rise and rises when rates fall.
+> 1 N: "Liability-sensitive (−Gap) ✓" [F17, F18] · 2 C: card "Separate gap per currency if ≥ 5 % of global assets or global liabilities; rest grouped" [F19]
+
+
+N067 · Count only what reprices. And a positive gap wins only when rates rise.
+> 1 G: "RSA − RSL" · 2 G: "wins only when rates rise" [F17, F18]
+
+## Chapter 3 · The gap in rupees, and the margin
+
+N068 · Before the rupees: a negative gap, and rates are cut. Does N-I-I rise or fall?
+> 1 C: card "−Gap + rate cut → NII?" · 2 H: 3 s
+
+
+N069 · It rises. More deposits than loans move down to the cheaper rate.
+> 1 N: "−Gap + rates ↓ → NII ↑ ✓" [F18]
+
+
+N070 · Now turn the gap into rupees. The change in N-I-I equals the gap times the change in rate.
+> 1 C: formula card "ΔNII = Gap × Δr" · 2 M: map node "ΔNII" [F20]
+
+
+N071 · A basis point is one hundredth of a per cent. South Bank's gap is plus six hundred crore; rates rise seventy-five basis points.
+> 1 N: "1 bp = 0.01 % · Gap +₹600 cr · Δr +75 bps" [F20]
+
+
+N071a · Seventy-five basis points is zero point seven five per cent. Never key in seventy-five.
+> 1 B: box "75 bps = 0.75 %" [F20]
+
+
+N072 · Key in six hundred, times, zero point seven five, per cent. What do you get?
+> 1 C: keys "600 × 0.75 % =" · 2 H: 8 s
+
+
+N073 · Four point five. Gap plus, rate change plus, so N-I-I rises by four crore fifty lakh.
+> 1 N: "ΔNII = +₹4.50 cr (check: 600 × 0.0075 = 4.5)" [F20]
+
+
+N074 · Your turn, with Coastal Bank: R-S-A four thousand one hundred crore, R-S-L four thousand nine hundred, rates up fifty basis points.
+> 1 C: your-turn card "RSA 4,100 · RSL 4,900 · Δr +50 bps"
+
+
+N075 · Find the gap first, then the change in N-I-I. Fifteen seconds.
+> 1 N: "Step 1: gap · Step 2: gap × rate change" · 2 H: 15 s
+
+
+N076 · The gap is minus eight hundred. Fifty basis points is zero point five per cent, so the answer is four.
+> 1 C: keys "4100 − 4900 = −800 · 800 × 0.5 % = 4" [F20]
+
+
+N076a · Minus times plus is minus. Coastal Bank's N-I-I falls by four crore.
+> 1 N: "ΔNII = −₹4.00 cr ✓" [F20]
+
+
+N077 · Two slips cost marks: dropping the minus sign, or keying in fifty, which gives four hundred crore.
+> 1 C: trap card "+₹4 cr (sign dropped) ✗ · ₹400 cr (keyed 50) ✗ · −₹4 cr ✓" [F20]
+
+
+N077a · And when both are minus, a negative gap and a rate cut, the answer is plus. Two minuses make a plus.
+> 1 B: box "(−) × (−) = (+)" [F20]
+
+
+N078 · Next, N-I-M, net interest margin: N-I-I as a percentage of the bank's average total assets.
+> 1 C: names-first card "Net Interest Margin (NIM)" · 2 M: map node "NIM" [F23]
+
+
+N078a · Average total assets means this year's opening total plus closing total, divided by two.
+> 1 N: "Average total assets = (opening + closing) ÷ 2" [F23]
+
+
+N079 · R-B-I's own bank statistics divide N-I-I by average total assets, times one hundred. That is the formula we use.
+> 1 B: box "NIM = NII ÷ Average Total Assets × 100" [F23]
+
+
+N080 · Some books, even some exam books, divide by average earning assets instead, leaving out cash and buildings. A smaller base gives a higher margin.
+> 1 C: trap card "RBI statistics: average total assets · some books: average earning assets (higher %)" [F24, F36]
+
+
+N081 · So use average total assets, unless the question says earning assets or gives you only earning assets.
+> 1 G: "average total assets" [F23, F24]
+
+
+N082 · Now the step examiners love. When a loan becomes an N-P-A, a non-performing asset, interest booked but never received must come back out.
+> 1 S: Sum 3 case card (South Bank, illustrative) [F25]
+
+
+N083 · Accrual means booking interest as earned before the cash arrives. It is allowed only on standard loans; on an N-P-A, income counts only when paid.
+> 1 N: "Accrual: standard loans only · NPA: cash basis" [F25]
+
+
+N083a · So that unpaid interest is reversed, taken back out of income. Interest earned falls, so N-I-I and N-I-M fall too.
+> 1 N: "Reverse unrealised interest → interest earned ↓ → NII ↓ → NIM ↓" [F25]
+
+
+N085 · Sum three, South Bank's year. Advances, six thousand crore at nine point five per cent; investments, two thousand five hundred crore at seven point two.
+> 1 N: "Advances 6,000 @ 9.5 % · Investments 2,500 @ 7.2 %"
+
+
+N085a · Key in six thousand, times, nine point five, per cent: five seventy. Then two thousand five hundred, times, seven point two, per cent: one eighty.
+> 1 C: keys "6000 × 9.5 % = 570 · 2500 × 7.2 % = 180 · 570 + 180 = 750"
+
+
+N086 · Non-earning assets, like cash and buildings, are fifteen hundred crore. Average total assets: ten thousand crore. Earning assets: eight thousand five hundred.
+> 1 N: "Average total assets ₹10,000 cr (given as the year's average) · earning assets ₹8,500 cr"
+
+
+N087 · One corporate loan turned N-P-A, so thirty crore of unpaid interest is reversed: seven fifty minus thirty, seven hundred twenty crore earned.
+> 1 C: keys "750 − 30 = 720" [F25]
+
+
+N088 · Deposits cost four hundred five: seven thousand five hundred crore at five point four per cent. Borrowings, one thousand crore at six point five: sixty-five.
+> 1 C: keys "7500 × 5.4 % = 405 (deposits) · 1000 × 6.5 % = 65 (borrowings) · 405 + 65 = 470"
+
+
+N089 · Interest paid, four hundred seventy. N-I-I: seven hundred twenty minus four hundred seventy, two hundred fifty crore.
+> 1 C: keys "720 − 470 = 250" · 2 N: "NII = ₹250 cr" [F22]
+
+
+N090 · Divide by ten thousand, times one hundred: two point five per cent. That is South Bank's N-I-M.
+> 1 C: keys "250 ÷ 10000 × 100 = 2.5" · 2 B: box "NIM = 2.50 %" [F23]
+
+
+N091 · Skip the reversal and you get two point eight. Divide by earning assets and you get two point nine four. Both wrong.
+> 1 C: trap card "No reversal → 2.80 % ✗ · earning assets → 2.94 % ✗ · correct → 2.50 % ✓" [F24, F25]
+
+
+N093 · A gap of plus one thousand crore, and rates fall twenty-five basis points. The change in N-I-I?
+> 1 C: card "Gap +₹1,000 cr · Δr −25 bps → ΔNII?" · 2 H: 8 s
+
+
+N094 · Minus two crore fifty lakh. One thousand times zero point two five per cent is two point five, and a cut hurts a positive gap.
+> 1 C: keys "1000 × 0.25 % = 2.5" · 2 N: "ΔNII = −₹2.50 cr ✓" [F20]
+
+
+N095 · A loan with a Central Government guarantee is over ninety days overdue. May the bank keep booking its interest?
+> 1 C: card "Govt-guaranteed loan, > 90 days overdue: keep accruing?" · 2 H: 3 s
+
+
+N096 · No. The guarantee keeps it out of N-P-A until the Government refuses to pay, but income still waits for cash.
+> 1 N: "No ✓ · guarantee delays NPA status only, not income recognition · reverse, cash basis" [F25, F33]
+
+
+## Chapter 4 · What the gap misses, two views, three tools
+
+N098 · Which base gives the higher N-I-M, total assets or earning assets?
+> 1 C: card "Higher NIM: total or earning assets?" · 2 H: 3 s
+
+
+N099 · Earning assets. The base is smaller, so the same N-I-I gives a bigger percentage.
+> 1 N: "Earning assets → higher NIM ✓" [F24]
+
+
+N100 · Gap analysis is quick, but it is blind in six places, and examiners list them.
+> 1 C: card "What gap analysis misses (6)" [F27]
+
+
+N101 · One. Everything in a bucket is treated as repricing on the same day, even items weeks apart.
+> 1 N: "1. Timing inside a bucket" [F27]
+
+
+N102 · Two. It assumes asset and liability rates move by the same amount, so it cannot see basis risk.
+> 1 N: "2. Basis risk" [F27]
+
+
+N102a · See that blind spot in rupees. R-S-A, five hundred crore; R-S-L, six hundred crore. The gap is minus one hundred.
+> 1 S: basis-sum card "RSA 500 · RSL 600 · Gap −100 (illustrative)" [F38]
+
+
+N102b · Rates fall one per cent. What does the gap predict for N-I-I?
+> 1 C: card "Rates −1 % · gap says?" · 2 H: 3 s
+
+
+N102c · A rise: minus one hundred times minus one per cent, plus one crore.
+> 1 N: "Gap view: (−100) × (−1 %) = +₹1 cr" [F20, F38]
+
+
+N102d · But loan rates fall the full one per cent, while deposit rates fall only half a per cent.
+> 1 S: two arrows "Loan rates −1.00 % · Deposit rates −0.50 %" [F5, F38]
+
+
+N102e · Interest earned falls by five crore; interest paid falls by only three. N-I-I falls two crore instead of rising.
+> 1 C: keys "500 × 1 % = 5 · 600 × 0.5 % = 3 · 5 − 3 = 2 (NII falls)" [F38]
+
+
+N102f · Same gap, unequal moves. That is basis risk, and a gap table cannot see it.
+> 1 C: trap card "Gap view +₹1 cr ✗ · actual −₹2 cr ✓" [F5, F27, F38]
+
+
+N102g · Three. It ignores customer options: early loan repayments and early deposit withdrawals.
+> 1 N: "3. Embedded options" [F27]
+
+
+N103 · Four. It assumes the whole yield curve moves in parallel, so it misses a curve that flattens or steepens.
+> 1 N: "4. Parallel shift only" [F27]
+
+
+N104 · Five, it ignores the long-run value of net worth. Six, it ignores fees and costs that are not interest.
+> 1 N: "5. Long-run value / time value · 6. Non-interest income and costs" [F27]
+
+
+N105 · That is why R-B-I asks every bank to look at rate risk in two ways.
+> 1 S: two-column table "Earnings view | Economic value view" [F28]
+
+
+N106 · The earnings view watches this year's N-I-I and N-I-M, using gap analysis and earnings at risk.
+> 1 N: "Earnings view: NII / NIM over 1 year → TGA, EaR" [F21, F28]
+
+
+N107 · Earnings at risk is how much N-I-I could fall in a year if rates move against the bank. The Board approves a limit.
 > 1 C: names-first card "Earnings at Risk (EaR)" · 2 M: map node "EaR" [F21]
 
-N108 · The economic value perspective tracks long-term Market Value of Equity across all cash flows via Duration Gap Analysis.
-> 1 N: "Economic value view: long-term MVE → Duration Gap (DGA)" [F28]
 
-N109 · Operative ALM Directions require TGA and DGA; a 200 bps shock cutting banking-book MVE over 20% flags an outlier.
-> 1 N: "Operative (31 Dec 2026): TGA + DGA; 200 bps / >20% MVE outlier" [F31]
+N108 · The economic value view watches M-V-E, the market value of equity: what the bank's net worth is worth at today's rates.
+> 1 N: "Economic value view: MVE (net worth at today's rates)" [F28]
 
-N110 · RBI's six-shock IRRBB (15% Tier 1 outlier) sits in Forthcoming Instructions — issued, coming.
-> 1 C: rule-status badge "IRRBB (6 shocks, 15% Tier 1): ISSUED, COMING" [F32]
 
-N111 · Three-rung ladder: Gap for short-term earnings, Duration for economic value, Simulation at the top.
-> 1 S: 3-step ladder "1. Gap → 2. Duration → 3. Simulation" [F29]
+N108a · Its tool is duration gap analysis, D-G-A. We build that next class.
+> 1 N: "→ Duration Gap Analysis (DGA)" [F28]
 
-N112 · Static simulation tests today's existing balance sheet; dynamic simulation adds future rate paths, curve twists, and projected new business.
-> 1 N: "Static (current book) vs Dynamic (future business & curve twists)" [F30]
 
-N113 · Pause check for Chapter Four. Two quick questions.
-> 1 S: pause-check banner "Chapter 4 Check (2 questions)"
+N109 · Today, R-B-I wants both views. Imagine every rate jumps two hundred basis points, that is, two per cent.
+> 1 N: "Operative at 31 Dec 2026: TGA + DGA · shock 200 bps" [F31, F35]
 
-N114 · First: does Traditional Gap Analysis capture embedded loan prepayment risk and non-parallel yield curve shifts?
-> 1 S: Q1 card "Does TGA capture prepayments & curve twists?" · H: 3 s
 
-N115 · No. Gap analysis ignores options, basis risk, intra-bucket timing, and non-parallel shifts; simulation models capture them.
-> 1 N: "Q1: No — gap ignores options & non-parallel shifts ✓" [F27, F29]
+N109a · If that would cut the market value of net worth by more than twenty per cent, R-B-I treats the bank as an outlier.
+> 1 B: box "200 bps shock · fall > 20 % of MVE → outlier" [F31, F35]
 
-N116 · Second: which view focuses on long-term Market Value of Equity — earnings perspective or economic value perspective?
-> 1 S: Q2 card "Long-term MVE = which perspective?" · H: 3 s
 
-N117 · The economic value perspective, measured under RBI's operative framework by Duration Gap Analysis.
-> 1 N: "Q2: Economic value perspective (DGA) ✓" [F28]
+N109b · An outlier is a bank singled out for a closer look by the supervisor.
+> 1 C: card "Outlier = flagged for closer supervisory review (Pillar 2)" [F31]
 
-N118 · One thing to remember: Gap handles short-term NII and EaR, Duration handles long-term MVE, and Simulation handles twists and options.
-> 1 G: "Gap" · 2 G: "Duration" · 3 G: "Simulation" [F29]
+
+N110 · A newer framework, I-R-R-B-B, interest rate risk in the banking book, has six shock tests. It is issued, with no start date yet.
+> 1 C: rule-status badge "IRRBB (6 shocks; outlier ΔEVE > 15 % of Tier 1): ISSUED, COMING" [F32]
+
+
+N110a · Old notes say it began in April twenty nineteen. It still has no start date.
+> 1 C: trap card "IRRBB from 1 Apr 2019 ✗ · still issued, coming at 31 Dec 2026 ✓" [F32, F37]
+
+
+N111 · The tools form a ladder. Gap for this year's profit, duration for net worth, and simulation at the top.
+> 1 S: three-step ladder "1. Gap → 2. Duration → 3. Simulation" [F29]
+
+
+N112 · Simulation means computer models of future rates. Static simulation uses today's balance sheet; dynamic adds future rate paths, curve shapes and new business.
+> 1 N: "Static: today's book · Dynamic: + rate paths, curve shapes, new business" [F30]
+
+
+N114 · Does gap analysis catch early loan repayments, or a curve that steepens?
+> 1 C: card "Gap catches prepayments? Curve twists?" · 2 H: 3 s
+
+
+N115 · Neither. Gap misses options, basis risk, timing inside a bucket and curve twists. Simulation can model them.
+> 1 N: "No ✓ · simulation captures them" [F27, F29] · 3 C: card "Long-run MVE → economic value view (DGA)" [F28] · 2 G: "Gap → this year's profit · Duration → net worth · Simulation → twists and options"
 
 
 ## Close
 
-N119 · Mixed check: a bank runs a negative gap, and short deposit rates jump more than loan benchmarks. Which two risks hit?
-> 1 S: mixed-check card "−Gap + short deposit rates jump > loan benchmark" · H: 4 s
+N119 · One mixed case. A bank runs a negative gap, and deposit rates jump more than its loan benchmarks. Which two risks hit?
+> 1 C: mixed card "−Gap + deposit rates jump more than loan benchmarks" · 2 H: 4 s
 
-N120 · Gap risk from the negative gap cuts NII, and basis risk squeezes the spread even further.
-> 1 N: "Mixed check: Gap risk + Basis risk ✓" [F4, F5, F18]
 
-N121 · Look at the blank mind map for Interest Rate Risk. Name all five nodes we added today from memory.
-> 1 M: blank branch 8 with 5 empty slots · H: 5 s
+N120 · Gap risk, because more deposits reprice upward. And basis risk, because the deposit rates rose by more. Both cut N-I-I.
+> 1 N: "Gap risk + basis risk ✓" [F4, F5, F18]
 
-N122 · Sources, Gap, NII, NIM, and EaR — sitting cleanly on branch eight of our balance sheet map.
-> 1 M: fill all 5 nodes "Sources · Gap · NII · NIM · EaR"
 
-N123 · You can now spot six IRR sources, compute gap, ΔNII, NIM with NPA reversals, and gap limits.
-> 1 C: "You can now" checklist (D5.1 & D5.2 gap/earnings)
+N121 · Five boxes on the rate-risk branch are still empty. Say what goes in each before they fill.
+> 1 M: rate-risk branch with 5 empty boxes · 2 H: 5 s
 
-N124 · Homework tonight: RSA is ₹3,200 crore, RSL is ₹4,000 crore, and rates fall 100 bps. Find Gap and ΔNII.
-> 1 C: homework card "HW: RSA ₹3,200 cr · RSL ₹4,000 cr · Δr −100 bps → Gap & ΔNII?" [F20]
 
-N125 · Next class, we climb rung two: Duration Gap, change in equity value, and why EBLR resets faster than MCLR.
-> 1 S: preview card "Next: Duration Gap, ΔMVE, MCLR & EBLR"
+N122 · Six sources, the repricing gap, the change in N-I-I, N-I-M with the reversal, and earnings at risk.
+> 1 M: fill "Sources · Gap · ΔNII · NIM · EaR" · 2 C: card "You can now: name the source · build a gap · price it in rupees · work a NIM"
 
-N126 · [warmly] That is interest rate risk mapped from sources to margin. Rest well tonight, and I will meet you in the next class.
-> 1 S: closing notebook page
+
+N124 · For homework: R-S-A three thousand two hundred crore, R-S-L four thousand crore, rates fall one per cent. Find the gap and the change in N-I-I.
+> 1 C: homework card "RSA ₹3,200 cr · RSL ₹4,000 cr · Δr −1 % → Gap? ΔNII?" [F20]
+
+
+N125 · And for next class: when rates move, what happens to net worth, and how fast do lending rates follow?
+> 1 C: preview card "Rate move → net worth? Lending rates → how fast?"
+
+
+N126 · [warmly] From six sources to one margin figure, the rate story adds up. Next, Mr. Venkat puts a number on net worth itself.
+> 1 S: notebook closes
