@@ -86,7 +86,7 @@ def _workdir(lines: str, audio_dir: str) -> Path:
     if not work.exists():
         shutil.copytree("/repo", work, symlinks=True)
         (work / "video/node_modules").symlink_to("/opt/video/node_modules")
-    if lines:
+    if lines and lines != "none":  # "none": a silent cut (no voice yet, e.g. the Gemini visuals pilot)
         _run(["bash", "tools/drive/drive.sh", "pull", lines, f"video/public/{audio_dir}"], cwd=work)
     return work
 

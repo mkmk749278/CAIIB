@@ -14,7 +14,7 @@ on:
         description: "video id = Drive folder under CAIIB/BFM (e.g. A07)"
         required: true
       lines:
-        description: "Drive folder with the voice or mix the composition plays, under CAIIB/ (e.g. BFM/A07/flow)"
+        description: "Drive folder with the voice or mix the composition plays, under CAIIB/ (e.g. BFM/A07/flow; \"none\" for a silent cut)"
         required: true
       audio_dir:
         description: "where the composition expects them, under video/public (e.g. audio/inc)"
