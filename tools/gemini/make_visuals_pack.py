@@ -41,6 +41,9 @@ in the report. This is a **coding** task: use your strongest model (Gemini 4 Neo
 kit_forex.txt · kit_mindmap.txt · kit_classroom.txt · parts.txt · theme.txt. Read **all** of them before writing.
 
 ## The task
+**Fix round?** If `{lid}_current_code.txt` is in this folder, it is the checked file from the repo, with Claude's
+own fixes in it: start from it, not from your earlier doc, and change only what the fix list asks.
+
 Write `video/src/{lid}.tsx` by THE RULEBOOK below, run its self-check, fix every No, save as it says, and report.
 The file is long (expect 700–1,200 lines). Write all of it; never leave "…" or "add the rest here".
 
@@ -59,6 +62,9 @@ The file is long (expect 700–1,200 lines). Write all of it; never leave "…" 
                       ("video/src/kit/classroom.tsx", "kit_classroom.txt"), ("video/src/parts.tsx", "parts.txt"),
                       ("video/src/theme.ts", "theme.txt")]:
         shutil.copy(ROOT / src, OUT / name)
+    cur = ROOT / f"video/src/{lid}.tsx"
+    if cur.exists():  # a fix round: Gemini must start from the repo's checked file, which carries Claude's own fixes
+        shutil.copy(cur, OUT / f"{lid}_current_code.txt")
     print(f"pack: {OUT.relative_to(ROOT)} ({len(list(OUT.iterdir()))} files)")
     if push:
         r = subprocess.run([str(ROOT / "tools/drive/drive.sh"), "sync", "_gemini/visuals", str(OUT)],
