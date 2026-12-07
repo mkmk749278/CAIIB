@@ -23,5 +23,5 @@ for d in dirs:
         open(os.path.join(folder, "voice_class.md"), "w", encoding="utf-8").write(md)
         open(os.path.join(folder, "voice_page_class.html"), "w", encoding="utf-8").write(page)
         sizes = [sum(len(t["text"]) for t in p["turns"]) for p in ps]
-        print(f"{folder}: {len(ps)} parts {sizes}" + (f"  auto-spelled {sorted(auto)}" if auto else ""))
+        print(f"{folder}: {len(ps)} parts {sizes}" + (f"  kept spelled {sorted(auto)}" if auto else ""))
 sys.exit(voice_lint.main(dirs + ["--fresh"]))

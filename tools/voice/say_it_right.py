@@ -1,16 +1,17 @@
 """Make a spoken line safe to paste into ElevenLabs: the TTS sanitizer and the central pronunciation table.
 
 Applied by tools/video/voice_blocks.py to every spoken line when it builds voice_class.md and voice_page_class.html;
-script_class.md is never changed (its tags and dashes stay there for the edit). Rules (handoff spec, 2026-12-07):
-  1. expression tags such as [warmly], [seriously] are removed (keep_tags=True keeps them: ElevenLabs v3 reads them
-     as delivery hints, PLAYBOOK "voice tags", but the owner chose clean text for the course takes, 2026-12-07);
+script_class.md is never changed. Rules (owner, 2026-12-07):
+  1. expression tags such as [warmly], [seriously] are removed (keep_tags=True keeps them);
   2. em-dashes and spaced en-dashes become spoken punctuation: paired ones commas, a lone one a colon;
   3. quote marks wrapping a word or phrase are dropped (apostrophes in don't / Meera's stay);
   4. markdown marks * _ ` are dropped;
-  5. say_it_right.json: phrase fixes, then acronyms (RBI -> R-B-I), emphasis capitals to lower case (NOT -> not),
-     whitelisted words left as written (FEMA, SWIFT), and any other all-capital token spelled letter by letter.
+  5. acronyms written plain so the voice reads them naturally: C-C-I-L -> CCIL, R-B-I's -> RBI's, A-I-F-Is -> AIFIs
+     (owner: "R-B-I … our audio speaks R space B space I, then it feels robotic"); a chain that would become an
+     English word (AS seventeen, FAR, ERIC, US) keeps its hyphens; emphasis capitals are lowered (NOT -> not);
+     phrase fixes from say_it_right.json (bps -> basis points, Form VIII -> Form eight).
 
-Usage:  python3 tools/voice/say_it_right.py "text …"      (prints the cleaned text and what was auto-spelled)
+Usage:  python3 tools/voice/say_it_right.py "text …"      (prints the cleaned text and what was kept spelled)
 """
 import json
 import os
@@ -18,17 +19,9 @@ import re
 import sys
 
 TABLE = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "say_it_right.json"), encoding="utf-8"))
-DIGITS = "zero one two three four five six seven eight nine".split()
 TAG = re.compile(r"\s*\[[a-zA-Z0-9_\s-]+\]\s*")
-CAPS = re.compile(r"\b[A-Z]{2,}[0-9]*\b")
-PLURAL = re.compile(r"\b([A-Z]{2,})s\b")  # FDs -> F-Ds, AIFIs -> A-I-F-Is
-
-
-def spell(tok):
-    """CET1 -> C-E-T-one"""
-    letters = re.match(r"[A-Z]+", tok).group(0)
-    tail = [DIGITS[int(d)] for d in tok[len(letters):]]
-    return "-".join(list(letters) + tail)
+CHAIN = re.compile(r"(?<![\w-])([A-Z](?:-[A-Z])+)(s?)\b")   # C-C-I-L, A-I-F-Is, R-B-I's
+WORD = re.compile(r"(?<!-)\b[A-Z]{2,}\b(?!-)")   # FAY-ma, MY-bor are respellings: left alone
 
 
 def dashes(t):
@@ -55,20 +48,25 @@ def quotes(t):
 
 
 def caps(t, auto):
-    ac, white = TABLE["acronym_normalizations"], set(TABLE["approved_spoken_whitelist"])
+    keep, ac = set(TABLE["keep_spelled"]), TABLE["acronym_normalizations"]
     low = set(TABLE["emphasis_lowercase"])
 
-    def one(w):
+    def chain(m):
+        w = m.group(1).replace("-", "")
+        return m.group(0) if w in keep else w + m.group(2)
+
+    def word(m):
+        w = m.group(0)
         if w in ac:
             return ac[w]
-        if w in white:
-            return w
         if w in low:
             return w.lower()
-        auto.add(w)
-        return spell(w)
-    t = PLURAL.sub(lambda m: m.group(0) if m.group(1) in white else one(m.group(1)) + "s", t)
-    return CAPS.sub(lambda m: one(m.group(0)), t)
+        if w in keep and w not in ("PAN",):
+            auto.add(w)
+            return "-".join(w)
+        return w
+    t = CHAIN.sub(chain, t)
+    return WORD.sub(word, t)
 
 
 def clean(text, keep_tags=False, auto=None):
@@ -91,4 +89,4 @@ if __name__ == "__main__":
     seen = set()
     print(clean(" ".join(sys.argv[1:]) or sys.stdin.read(), auto=seen))
     if seen:
-        print("auto-spelled:", ", ".join(sorted(seen)), file=sys.stderr)
+        print("kept spelled (would read as a word):", ", ".join(sorted(seen)), file=sys.stderr)

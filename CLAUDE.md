@@ -267,14 +267,21 @@ first. Longer lessons are fine (owner). Its 30-item reviewer checklist is part o
   characters (about 9,000) so each part is one continuous take, owner uploads to Drive, Resemble Enhance, and only
   the enhanced take goes into a lesson.
 
-## Voice text (house setting from 2026-12-07, PLAYBOOK §5b)
-`tools/video/voice_blocks.py <script_class.md> voice_class.md voice_page_class.html` with **no option**: parts cut at
-chapter boundaries, 2,200–3,200 characters, **never over 3,500**; every spoken line sanitised by
-`tools/voice/say_it_right.py` (tags, dashes, quotes, acronyms; table `tools/voice/say_it_right.json`: add a new acronym
-there, never hand-edit a voice file). **No voice page goes to the owner unless `python3 tools/voice/voice_lint.py
---fresh` exits 0.** After a dictionary or chunker change: `tools/voice/rebuild_class_voice.py`, then
-`tools/drive/sync_narration.sh`, then re-publish the voice pages (all A and C pages: one artifact
-https://claude.ai/artifact/VOICE_INDEX_LINK).
+## Voice text and sameness (owner, 2026-12-07; PLAYBOOK §5b; lesson_spec "Natural, not a template")
+- `tools/video/voice_blocks.py <script_class.md> voice_class.md voice_page_class.html` with **no option**: parts of
+  about 9,000 characters, never over 10,000 (owner: "keep block size 9000 to 10000, ElevenLabs generates well"), a
+  chapter break preferred. Every spoken line goes through `tools/voice/say_it_right.py`: tags and dashes out, and
+  **acronyms written plain** (R-B-I → RBI, C-C-I-L → CCIL: owner, "R-B-I … our audio speaks R space B space I, it feels
+  robotic"), except where the plain letters read as a word (AS, FAR, US; `keep_spelled` in `say_it_right.json`).
+  Never hand-edit a voice file. **No voice page goes to the owner unless `python3 tools/voice/voice_lint.py --fresh`
+  exits 0.** After a table or tool change: `tools/voice/rebuild_class_voice.py`, `tools/drive/sync_narration.sh`, then
+  re-publish the pages (all A and C pages in one artifact: https://claude.ai/artifact/9DLn48uikfREzmkgghaqNg).
+- **Sameness is the main problem (owner).** Do the teaching moves in words that belong to the lesson, never a named
+  slot ("Pause check for chapter two", "One thing to remember from chapter one", "Many of you think", "see you in the
+  next class"). Depth follows confusion: one line for what officers already know, spoon-feed what confuses them.
+  `python3 tools/voice/sameness.py --lesson <id>` must list no template phrase for a new or revised script.
+  **Next: the sameness pass over every locked A and C script (C06 done as the pilot, c3.1), then their voice pages;
+  do not voice A or C before its pass.**
 
 ## How a lesson video is built (the r4 method, PLAYBOOK §5e)
 ElevenLabs take per part (owner generates from the voice page, drops `part_N.mp3` in Drive `BFM/<video>/voice/`) →

@@ -35,14 +35,44 @@ built from them later; the text files are the master.
 The teaching moves of `research/pedagogy/teaching_method.md`, kept tight:
 - Lesson 12–15 minutes; chapters 3–5 minutes. About 1,600–2,000 spoken words plus holds.
 - **One question to the learner per idea** (asked, a hold of at least 3 s, then the answer), not one per sentence.
-- The common wrong belief is said aloud ("Many of you are thinking…") and broken in the next line.
-- **One pause check per chapter** (2–3 quick questions, easy first, one twist) and a **"one thing to remember"** line.
-- Each chapter (after the first) opens with one recall question from an earlier chapter.
+- The common wrong belief is said aloud, in this lesson's own words, and broken in the next line.
+- **One pause check per chapter** (2–3 quick questions, easy first, one twist) and a one-line takeaway, both worded fresh (below).
+- Each chapter (after the first) opens with one recall question from an earlier chapter, folded into the story.
 - At most **one light line per chapter**; "write this down" at most once per lesson; voice tags sparing.
 - Plain words: one new term at a time, said with its meaning; no line over 25 words.
 - Close: a mixed check, the map filled from memory, a small homework, a question that leads into the next lesson.
 - Drills (N) and case walk-throughs (C) keep the moves but spend the time on sums and steps.
 The owner judges this style on the first built video; any change is then a revision pass over all scripts.
+
+## Natural, not a template (owner, 2026-12-07: "sameness is the main problem … should not feel boring, generic AI tic … treat what matters differently")
+The moves above stay; **their words never repeat from lesson to lesson.** A learner who binge-watches ten lessons
+must not be able to predict the next sentence. Measured on 7 Dec 2026 (`tools/voice/sameness.py`): "Pause check for
+chapter N" in 73 % of lessons, "If you remember one thing from chapter N" 54 %, "Many of you think" 49 %, "see you
+in the next class" 46 %, "Now the map, from memory" 44 %, "Chapter N. First, from chapter N−1" 39 %.
+- **Say the move, don't name it.** No signposts like "Pause check for chapter two", "One thing to remember from
+  chapter two", "Chapter three. First, from chapter two". Do the move in words that belong to this lesson's story:
+  "Before Meera books that deal, two quick ones for you." / "If this lesson leaves you with one line, make it this."
+  / "Hold on. What did the exporter have to file in the last chapter?" The chapter card on screen carries the number.
+- **The wrong belief in fresh words each time**, and only when learners really hold it: "Half the exam hall ticks
+  the first option here." / "It sounds right. It was right, until October." / "Your branch instinct says yes. The
+  rule says no." Never the same lead-in in two lessons of a module.
+- **Vary the opening shape** across lessons (never the same in consecutive lessons): (a) straight into a branch
+  moment, greeting after; (b) one trap question at 0:00; (c) three quick recall shots from earlier lessons; (d) the
+  warm greeting and homework answer. The homework answer and the hook still come in the first minute.
+- **Vary the close**: the map from memory can be a quick-fire, a "fill the gap", a story retold, or the learner
+  explaining it to a new colleague. The goodbye is new every time (greetings.md), and never "see you in the next
+  class".
+- **Depth follows confusion, not the syllabus line count.** What a bank officer already knows from the branch or
+  JAIIB (what an LC is, what a nostro is, simple interest) gets one line or a refresher card, not a lesson segment.
+  What actually confuses learners and costs marks (look-alike terms, old vs new figures, which side pays, the
+  semi-annual trap, who approves what, a sum's one tricky step) gets spoon-fed: slower, a picture, a worked case,
+  the trap shown, then asked back. Every script names its 2–3 "confusion points" in the header and spends most of
+  its time there.
+- **No AI tics**: no "Let's dive in", "Great question", "Here's the thing", "It's important to note", "In
+  conclusion", "Stay with me" more than once a module; no triple adjectives; no paired "not X, but Y" in every
+  chapter. Write the way a good senior colleague talks across the desk.
+- Gate: `python3 tools/voice/sameness.py` lists every 4-word phrase spoken in a quarter or more of the module's
+  lessons; a new or revised script adds none of its own (`--lesson <id>` shows a lesson's list).
 
 ## Voice and words (full rules: PLAYBOOK §5b)
 - One AI teacher voice, an online class: warm-up, check-ins at each chapter break, the teacher says the learners'

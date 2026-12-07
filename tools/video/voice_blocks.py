@@ -1,14 +1,12 @@
 """Build ElevenLabs dialogue turns from a lesson script, in speaking order.
 
 Usage: python3 tools/video/voice_blocks.py course/bfm/A/A1/script_class.md voice_class.md voice_page_class.html
-  (no option, the house setting since 2026-12-07): chapter-boundary parts of 2,200-3,200 characters, never over
-  3,500 (handoff polish spec: long single pastes drift in ElevenLabs and a one-word fix re-runs 9,000 characters).
-  Part 1 is the warm-up + chapter 1, then about one chapter per part, the close joined to the last chapter when it
-  fits. A chapter too long for one part is cut only between lines, preferring a pause check or a new step, and never
-  right after a question or a "take N seconds" line (the answer stays in the same take as its question).
+  (no option = the house setting, owner 2026-11-20 and again 2026-12-07 "keep block size 9000 to 10000, ElevenLabs
+  generates well"): --target 9000 --max 10000, cut between lines, a chapter break near the target preferred.
+  --target T [--max N]: parts of about T characters (never over N), cut between lines.
   --max N: fewest parts of at most N characters, cut only between sections (chapters), sizes balanced.
-  --target T [--max N]: parts of about T characters (never over N), cut between lines (old house setting
-  2026-11-20: --target 9000 --max 10000).
+  --chapters: chapter-boundary parts of 2,200-3,200, never over 3,500 (tried 2026-12-07 from the Gemini handoff
+  spec; the owner kept 9-10k). Never cuts right after a question or a "take N seconds" line.
 Every spoken line goes through tools/voice/say_it_right.py first (tags, dashes, quotes, acronyms), and the result
 is checked by tools/voice/voice_lint.py.
 
@@ -237,7 +235,7 @@ def parts(ts):
     return out
 
 
-def build(src, maxc=None, target=None, keep_tags=False):
+def build(src, maxc=None, target=None, keep_tags=False, chapters=False):
     """Return (markdown, html page, parts, auto-spelled tokens) for one script."""
     auto = set()
     lines = parse(src, keep_tags, auto)
@@ -245,8 +243,10 @@ def build(src, maxc=None, target=None, keep_tags=False):
     leak = [l["id"] for l in lines if re.search(r"(^|\s)>\s|\b\d\s?[SNGMC]:", l["raw"])]
     if leak:
         raise SystemExit(f"cue-sheet text found in spoken lines {leak[:5]}: fix the script before voicing")
-    if single and not (target or maxc):
+    if single and chapters:
         ps = parts_chapters(lines)
+    elif single and not (target or maxc):
+        ps = parts_target(lines, 9000, 10000)
     elif target and single:
         ps = parts_target(lines, target, maxc or 10000)
     elif maxc:
@@ -283,21 +283,21 @@ def build(src, maxc=None, target=None, keep_tags=False):
     return md, page, ps, auto
 
 
-def main(src, md_out, html_out, maxc=None, target=None, keep_tags=False):
-    md, page, ps, auto = build(src, maxc, target, keep_tags)
+def main(src, md_out, html_out, maxc=None, target=None, keep_tags=False, chapters=False):
+    md, page, ps, auto = build(src, maxc, target, keep_tags, chapters)
     open(md_out, "w", encoding="utf-8").write(md)
     open(html_out, "w", encoding="utf-8").write(page)
     for p in ps:
         print(p["file"], p["section"], len(p["turns"]), sum(len(t["text"]) for t in p["turns"]))
     if auto:
-        print("spelled letter by letter (add to tools/voice/say_it_right.json if wrong):", ", ".join(sorted(auto)))
+        print("kept spelled, as plain they read as words (tools/voice/say_it_right.json keep_spelled):", ", ".join(sorted(auto)))
 
 
 if __name__ == "__main__":
     a = sys.argv[1:]
     opt = lambda k: int(a[a.index(k) + 1]) if k in a else None
     mx, tg = opt("--max"), opt("--target")
-    kt = "--keep-tags" in a
-    a = [x for x in a if x != "--keep-tags"]
+    kt, ch = "--keep-tags" in a, "--chapters" in a
+    a = [x for x in a if x not in ("--keep-tags", "--chapters")]
     a = [x for i, x in enumerate(a) if not x.startswith("--") and (i == 0 or not a[i - 1].startswith("--"))]
-    main(*a[:3], maxc=mx, target=tg, keep_tags=kt)
+    main(*a[:3], maxc=mx, target=tg, keep_tags=kt, chapters=ch)

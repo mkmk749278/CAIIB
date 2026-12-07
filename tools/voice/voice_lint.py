@@ -6,8 +6,8 @@ Usage:  python3 tools/voice/voice_lint.py [PATH …] [--max 3500] [--fresh]
 Checks, on the spoken blocks only (the ``` blocks of each part):
   a. no square-bracket tag ([warmly] …);
   b. no em-dash (—) or spaced en-dash;
-  c. no part over --max characters (3,500: the chunker's cap; the handoff spec's hard fail is 4,000);
-  d. no all-capital token outside the whitelist in tools/voice/say_it_right.json (RBI must be R-B-I);
+  c. no part over --max characters (10,000, the house cap: owner 2026-12-07);
+  d. no hyphenated letter chain (R-B-I reads robotic; write RBI) unless it is in keep_spelled (AS, FAR, US …);
   e. no quote marks or markdown marks (* _ `);
   f. --fresh: the file is exactly what tools/video/voice_blocks.py builds from its script today (a script edited
      after its voice page was built fails here).
@@ -21,7 +21,7 @@ import sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.abspath(os.path.join(HERE, "..", ".."))
 TABLE = json.load(open(os.path.join(HERE, "say_it_right.json"), encoding="utf-8"))
-WHITE = set(TABLE["approved_spoken_whitelist"])
+KEEP = set(TABLE["keep_spelled"])
 
 
 def parts_of(md):
@@ -50,9 +50,10 @@ def lint(path, maxc, fresh):
             errs.append(f"{name}: em-dash or spaced en-dash")
         if len(text) > maxc:
             errs.append(f"{name}: {len(text)} characters > {maxc}")
-        bad = sorted({w for w in re.findall(r"\b([A-Z]{2,}[0-9]*)s?\b", text) if w not in WHITE})
+        bad = sorted({w for w in re.findall(r"(?<![\w-])([A-Z](?:-[A-Z])+)s?\b", text)
+                      if w.replace("-", "") not in KEEP})
         if bad:
-            errs.append(f"{name}: capitals not in the whitelist: {', '.join(bad)}")
+            errs.append(f"{name}: hyphenated letters (write them plain): {', '.join(bad)}")
         if re.search(r"[\"“”*_`]", text):
             errs.append(f"{name}: quote or markdown mark")
     if fresh:
@@ -74,7 +75,7 @@ def lint(path, maxc, fresh):
 
 
 def main(argv):
-    maxc = int(argv[argv.index("--max") + 1]) if "--max" in argv else 3500
+    maxc = int(argv[argv.index("--max") + 1]) if "--max" in argv else 10000
     fresh, allv = "--fresh" in argv, "--all-voice" in argv
     paths = [a for i, a in enumerate(argv) if not a.startswith("--") and (i == 0 or argv[i - 1] != "--max")]
     paths = paths or [os.path.join(ROOT, "course/bfm/A"), os.path.join(ROOT, "course/bfm/C")]
