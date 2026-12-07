@@ -1,16 +1,16 @@
-# D01b · "ALM, ALCO, treasury and transfer pricing" · CLASS EDITION (script c1, with cue sheet)
-* Status: c2, 2026-12-07 (c1 Gemini draft 2026-11-24; review_c1 ADOPT WITH FIXES, 2 H + 9 M fixed: plain words and confusion points, sameness lines, six policies under one integrated risk policy with credit / operational risk outside ALCO, opening question answered, story to South Bank (Divya; Mr. Venkat, treasury head; Farhan nod), warm-up answers D01 homework and preview, derivatives recalled not previewed, Board approves new products, ALCO vs Treasury on FTP, IRS two meanings, new greeting / goodbye). Lessons up to 18–20 min (owner, 2026-12-07).
+# D01b · "ALM, ALCO, treasury and transfer pricing" · CLASS EDITION (script c3, locked, with cue sheet)
+* Status: c3 locked, 2026-12-07 (review_c2 ADOPT WITH FIXES: M1 homework answer with both homes, M2 six policies taught as the usual bank framework with the RBI reason credit / operational risk sit outside ALCO; L1–L4 applied). Earlier: c2, 2026-12-07 (c1 Gemini draft 2026-11-24; review_c1 ADOPT WITH FIXES, 2 H + 9 M fixed: plain words and confusion points, sameness lines, six policies under one integrated risk policy with credit / operational risk outside ALCO, opening question answered, story to South Bank (Divya; Mr. Venkat, treasury head; Farhan nod), warm-up answers D01 homework and preview, derivatives recalled not previewed, Board approves new products, ALCO vs Treasury on FTP, IRS two meanings, new greeting / goodbye). Lessons up to 18–20 min (owner, 2026-12-07).
 * Plan: course/bfm/D/plans_D.md §D01b (v4 split from D01; covers all 19 v3 additions). Course order v4: D01 → D01b → D02.
 * Syllabus: D1.2 (what is ALM; significance; purpose and objectives), D1.3 (ALM as co-ordinated balance sheet management), C7.1 (meaning of ALM; liquidity risk and interest rate risk), C7.2 (role of treasury in ALM; use of derivatives in ALM), C7.4 (transfer pricing), C7.5 (policy environment).
 * Facts: research/bfm/facts/D1.2-D1.3_D01b.md ([F1]–[F39]). Sums: numericals.md. Practice: practice.md.
 * Rule version (opening card): "RBI ALM Directions 2025 (28 Nov 2025) · Interest Rate on Deposits Directions 2025 (updated 1 Oct 2026) · Investment Portfolio Directions 2025 (updated 1 Oct 2026) · Market-makers in OTC Derivatives Directions 2021 · Risk Management and Inter-Bank Dealings MD (updated 3 Dec 2026) · FEDAI Code (8 May 2025) · as at 31 Dec 2026".
-* Greeting / goodbye (new, checked against greetings.md): greeting "Two shelves stocked last class, and today we meet the people who steer them. Welcome, everyone." (greeting after the hook; D01 opens greeting-first); goodbye "Now you know who steers the shelves and how the margin is shared. Draw the three slices once, and we meet again over loan accounts."
+* Greeting / goodbye (new, checked against greetings.md): greeting "Two shelves stocked last class, and today we meet the people who steer them. Welcome, everyone." (recap clause first, "Welcome" last; D01 opens with "Hello"); goodbye "Now you know who steers the shelves and how the margin is shared. Draw the three slices once, and we meet again over loan accounts."
 * Story: South Bank, Bengaluru (illustrative; continues D01 and Module C). Divya, the branch manager from D01; Mr. Venkat, South Bank's treasury head (new name; Arjun is C01b's dealer); Farhan's Mid-Office numbers feed ALCO (C07). Rates fall; borrowers prepay fixed loans while fixed depositors stay locked in, squeezing the margin. All names, rates and amounts illustrative.
 * Confusion points (spoon-fed): (1) Board approves vs ALCO decides vs Treasury executes (N034–N039, N054); (2) "IRS" means two things: Interest Rate Sensitivity statement (ladder) and Interest Rate Swap (N049a); (3) fixed-rate items sit by time left, floating by next reset (N024a, N026, N030); (4) after FTP the branch keeps credit risk and its slices stay fixed; the rate fall lands on Treasury (N075–N075b); (5) the FTP split: which rate is subtracted from which, and the 2.60 error (N077–N086).
 * Holds: questions at least 3 s; one-step sums 8 s; "your turn" 15 s; map 3–5 s per node.
 * Say it right: short forms written hyphenated in the script (A-L-M, N-I-I, N-I-M, R-S-A, R-S-L, H-Q-L-A, L-C-R, I-R-S, F-T-P, C-R-R, S-L-R, S-M-A, N-P-A); say_it_right.py writes them plain. ALCO, FIMMDA and FEDAI are read as words.
 * Not in this video: Third Schedule forms and placement traps (D01); LCR, NSFR and liquidity-bucket numericals (Module B); traditional gap, duration gap, MCLR / EBLR and IRRBB sums (later in Module D, D05–D06b); derivative product mechanics (taught in C08–C09b). Book depth items left out for length (review_c1 L8): very long deposits discouraged for rate risk; marketable paper improves liquidity; monitoring committee and policy copy to RBI; committed credit lines in liquidity.
-* Length: 2,353 spoken words across 122 lines ÷ 140 wpm + 81 s of holds ≈ 18.2 min (max 25 words a line; 0 spoken digits or lesson codes).
+* Length: 2,404 spoken words across 124 lines ÷ 140 wpm + 81 s of holds ≈ 18.5 min (max 25 words a line; 0 spoken digits or lesson codes).
 * Cue sheet: S scene · N note · G glow · M map · C card · B board mark · H hold. Stable pictures: Chapter 1 = two balance-sheet shelves joined by an ALM hub (assets, liabilities, income, expense) with a gap scale below; Chapter 2 = ALCO meeting table between the shelves, feeding a central Treasury fund pool and three derivative shields; Chapter 3 = six policy folders on a Board table with FIMMDA and FEDAI code badges; Chapter 4 = one margin bar sliced three ways (deposit unit, lending unit, treasury) plus a mixed-risk dashboard.
 
 
@@ -26,8 +26,11 @@ N002 · Homework first. Where did NABARD refinance, standard asset provisions an
 > 1 C: card "Refinance? · Std asset prov.? · Income tax prov.?" · H: 4 s
 
 
-N003 · Schedule four, Borrowings; Schedule five, Other Liabilities and Provisions; and the profit account's own line, Provisions and Contingencies.
-> 1 N: "Refinance → Sch 4 · Std asset prov. → Sch 5 · Income tax → P&L Provisions & Contingencies ✓"
+N003 · Refinance: Schedule four, Borrowings. Standard asset provisions and the tax provision: Schedule five, Other Liabilities and Provisions.
+> 1 N: "Refinance → Sch 4 · Std asset prov. & tax prov. (stock) → Sch 5 · yearly charge → P&L Provisions & Contingencies ✓"
+
+N003a · And each year's charge for both goes through the profit account's own line, Provisions and Contingencies.
+> 1 G: "Provisions & Contingencies" line
 
 
 N004 · Last class ended on a question: short deposits, long loans, so who manages that mismatch? Today the answer gets a name.
@@ -111,7 +114,7 @@ N022 · And remember one shock-absorber ratio: Economic Equity Ratio equals owne
 > 1 C: card "Economic Equity Ratio = Owners' Funds ÷ Total Assets" [F15]
 
 
-N023 · A lower Economic Equity Ratio means higher leverage and a thinner cushion against balance-sheet shocks.
+N023 · A lower ratio means more borrowed money for every rupee of owners' money: a thinner cushion against shocks.
 > 1 N: "Lower ratio → higher leverage" [F15]
 
 
@@ -192,7 +195,7 @@ N039 · The Board and ALCO get mixed up easily. The Board approves policies and 
 > 1 C: trap card "Wrong: ALCO approves policies · Right: Board approves, ALCO implements & decides pricing/mix" [F21]
 
 
-N040 · ALCO decides the desired maturity profile, funding mix, deposit and loan pricing, stress-test reviews, and transfer pricing policy.
+N040 · ALCO decides the desired maturity profile, funding mix, deposit and loan pricing, stress tests, meaning what-if checks for a bad day, and transfer pricing policy.
 > 1 N: "ALCO decides: maturity/funding mix · pricing · stress tests · FTP policy" [F20]
 
 
@@ -270,12 +273,12 @@ N056 · A currency swap. And every treasury and A-L-M action sits inside a writt
 > 1 N: "Currency swap ✓" [F27] · 2 S: six policy folders on Board table · 3 M: node "Policies"
 
 
-N057 · Six written policies sit under one integrated risk policy: A-L-M, liquidity, investment, derivatives, foreign exchange and treasury, and transfer pricing.
-> 1 N: "6 policies: ALM · Liquidity · Investment · Derivatives · FX & Treasury · FTP" [F28a, F32]
+N057 · Most banks keep six written policies under one integrated risk policy: A-L-M, liquidity, investment, derivatives, foreign exchange and treasury, and transfer pricing.
+> 1 N: "6 policies (bank framework): ALM · Liquidity · Investment · Derivatives · FX & Treasury · FTP" [F28a, F32]
 
 
 N058 · One line on each. The A-L-M policy sets ALCO's role, risk measures, pricing rules, and limits on earnings and net worth at risk.
-> 1 G: ALM folder [F28, F29]
+> 1 G: ALM folder [F28, F28a, F29]
 
 
 N059 · The liquidity policy sets risk tolerance, funding mix, short-term mismatch caps, stress tests, and the contingency funding plan, a written plan for a cash crunch.
@@ -292,8 +295,11 @@ N061 · The derivative policy sets risk appetite and permitted products. A new p
 N061a · The foreign exchange and treasury policy sets dealers' limits: positions held during the day and overnight, and the stop-loss, where a losing deal is cut.
 > 1 G: FX & Treasury folder · N: "intra-day / overnight limits · stop-loss · valuation (Board-fixed; recall C01b, C07)" [F32]
 
-N061b · Careful here. The credit risk and operational risk policies are not ALCO's. ALCO looks after market risk: cash and rates.
+N061b · Careful here. Credit risk and operational risk have their own Board policies, watched by the Board's Risk Management Committee.
 > 1 C: trap card "Outside ALCO: credit risk policy ✗ · operational risk policy ✗" [F28a]
+
+N061c · They are not ALCO's. ALCO looks after cash and interest rates.
+> 1 B: strike "ALCO" on credit / operational folders [F28a]
 
 
 N062 · The transfer pricing policy, decided by ALCO within the Board's risk tolerance, sets how money is priced between the bank's own units.
@@ -364,10 +370,10 @@ N074 · Look at the big trap. After F-T-P, which risk stays with the lending bra
 N075 · Credit risk stays with the lending branch. Interest rate risk and liquidity risk move to Treasury.
 > 1 N: "Branch = credit risk & franchise spread · Treasury = rate & liquidity risk" [F38]
 
-N075a · Now Divya's squeeze. Her deposit and loan were priced against the day's transfer rates, so her slices stay the same.
+N075a · Now Divya's squeeze. Each deposit and loan was priced against the transfer rate of the day it was booked, so its slice stays the same.
 > 1 S: Divya's slices fixed; arrow of rate fall to Treasury slice
 
-N075b · The rate fall lands on Treasury's slice, where the rate risk belongs.
+N075b · The rate fall lands on Treasury's slice, where the rate risk belongs. A loan repaid early simply stops earning her slice.
 > 1 G: Treasury slice
 
 
