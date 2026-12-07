@@ -204,6 +204,34 @@ const Full: React.FC<{o: number; children: React.ReactNode}> = ({o, children}) =
         o <= 0 ? null : <AbsoluteFill style={{background: P.paper, opacity: o}}>{children}</AbsoluteFill>;
 
 
+/** Scaled and shifted container so GrowMap + all branch leaves fit strictly inside x 120–1800, y 190–870. */
+const MapFrame: React.FC<{o: number; children: React.ReactNode; extra?: React.ReactNode}> = ({o, children, extra}) =>
+        o <= 0 ? null : (
+                <Full o={o}>
+                        <div style={{position: 'absolute', inset: 0, transform: 'translate(0px, 56px) scale(0.78)', transformOrigin: '960px 470px'}}>
+                                {children}
+                        </div>
+                        {extra}
+                </Full>
+        );
+
+
+/** Inline highlight box around exact words so borders never cut across text. */
+const HiBox: React.FC<{p: number; color?: string; bg?: string; children: React.ReactNode}> = ({p, color = P.gold, bg = '#FFF4C9', children}) => (
+        <span
+                style={{
+                        display: 'inline-block',
+                        padding: '0 10px',
+                        borderRadius: 10,
+                        border: p > 0.05 ? `4px solid ${color}` : '4px solid transparent',
+                        background: p > 0.05 ? bg : 'transparent',
+                }}
+        >
+                {children}
+        </span>
+);
+
+
 /** Calculator key strip: monospace keys in rounded boxes, result last in bold. */
 const KeysStrip: React.FC<{x: number; y: number; p: number; q?: number; parts: string[]; center?: boolean}> = ({x, y, p, q = 1, parts, center}) => (
         <Pop x={x} y={y} p={p} q={q} center={center}>
@@ -260,9 +288,9 @@ const DrawBox: React.FC<{x: number; y: number; w: number; h: number; p: number; 
 
 
 /** Trading desk with limit fence, monitor screen, and name plate. */
-const TradingDesk: React.FC<{x: number; y: number; p: number; q?: number; screenText?: string; screenP?: number; fenceP?: number}> = ({x, y, p, q = 1, screenText, screenP = 0, fenceP = 0}) => (
+const TradingDesk: React.FC<{x: number; y: number; p: number; q?: number; s?: number; screenText?: string; screenP?: number; fenceP?: number}> = ({x, y, p, q = 1, s = 1, screenText, screenP = 0, fenceP = 0}) => (
         <Pop x={x} y={y} p={p} q={q}>
-                <svg width={940} height={540} viewBox="0 0 940 540" style={{overflow: 'visible'}}>
+                <svg width={940 * s} height={540 * s} viewBox="0 0 940 540" style={{overflow: 'visible'}}>
                         {/* desk top & body */}
                         <rect x={60} y={320} width={820} height={36} rx={8} fill={P.roof} {...INK} />
                         <rect x={100} y={356} width={740} height={150} fill={P.box} {...INK} />
@@ -346,9 +374,9 @@ const FuseBox: React.FC<{x: number; y: number; p: number; q?: number; blown: num
 
 
 /** Sun vs Moon (Daylight vs Overnight). */
-const SunMoon: React.FC<{x: number; y: number; p: number; q?: number; showWin?: number}> = ({x, y, p, q = 1, showWin = 0}) => (
-        <Pop x={x} y={y} p={p} q={q}>
-                <div style={{display: 'flex', gap: 120, alignItems: 'center'}}>
+const SunMoon: React.FC<{x: number; y: number; p: number; q?: number; s?: number; center?: boolean; showWin?: number}> = ({x, y, p, q = 1, s = 1, center, showWin = 0}) => (
+        <Pop x={x} y={y} p={p} q={q} center={center}>
+                <div style={{display: 'flex', gap: 120, alignItems: 'center', transform: s === 1 ? undefined : `scale(${s})`, transformOrigin: 'top center'}}>
                         <div style={{textAlign: 'center', background: '#fff', border: `4px solid ${showWin > 0.5 ? P.ok : P.ink}`, borderRadius: 24, padding: '24px 48px', boxShadow: '6px 6px 0 rgba(31,42,55,0.14)'}}>
                                 <svg width={180} height={180} viewBox="0 0 180 180">
                                         <circle cx={90} cy={90} r={42} fill={P.gold} {...INK} />
@@ -400,9 +428,9 @@ const TwoClocks: React.FC<{x: number; y: number; p: number; q?: number}> = ({x, 
 
 
 /** Bell curve with shaded right tail (1 day in 100) and optional tail circle. */
-const BellCurve: React.FC<{x: number; y: number; p: number; q?: number; tailP?: number; circleP?: number; label?: string; w?: number}> = ({x, y, p, q = 1, tailP = 1, circleP = 0, label, w = 820}) => (
-        <Pop x={x} y={y} p={p} q={q}>
-                <div style={{background: '#fff', border: `4px solid ${P.ink}`, borderRadius: 22, padding: '20px 28px', width: w, boxShadow: '6px 6px 0 rgba(31,42,55,0.14)'}}>
+const BellCurve: React.FC<{x: number; y: number; p: number; q?: number; s?: number; center?: boolean; tailP?: number; circleP?: number; label?: string; w?: number}> = ({x, y, p, q = 1, s = 1, center, tailP = 1, circleP = 0, label, w = 820}) => (
+        <Pop x={x} y={y} p={p} q={q} center={center}>
+                <div style={{background: '#fff', border: `4px solid ${P.ink}`, borderRadius: 22, padding: '20px 28px', width: w, boxShadow: '6px 6px 0 rgba(31,42,55,0.14)', transform: s === 1 ? undefined : `scale(${s})`, transformOrigin: 'top center'}}>
                         <svg width={w - 56} height={310} viewBox="0 0 760 310" style={{overflow: 'visible'}}>
                                 {/* baseline */}
                                 <line x1={30} y1={250} x2={730} y2={250} stroke={P.ink} strokeWidth={4} />
@@ -431,18 +459,18 @@ const BellCurve: React.FC<{x: number; y: number; p: number; q?: number; tailP?: 
 
 
 /** 15 time-band boxes grouped into 3 zones, with optional Z1->Z3 arrow. */
-const DurationLadder: React.FC<{x: number; y: number; p: number; q?: number; zonesP: number; arrowP?: number}> = ({x, y, p, q = 1, zonesP, arrowP = 0}) => {
+const DurationLadder: React.FC<{x: number; y: number; p: number; q?: number; s?: number; center?: boolean; zonesP: number; arrowP?: number; marks?: [string, string, string]}> = ({x, y, p, q = 1, s = 1, center, zonesP, arrowP = 0, marks}) => {
         const zones = [
                 {name: 'Zone 1', range: '≤ 1 yr', count: 4, shift: '1.00%'},
                 {name: 'Zone 2', range: '1–3.6 yrs', count: 3, shift: '0.75%–0.85%'},
                 {name: 'Zone 3', range: '> 3.6 yrs', count: 8, shift: '0.60%–0.70%'},
         ];
         return (
-                <Pop x={x} y={y} p={p} q={q}>
-                        <div style={{width: 1580, background: '#fff', border: `4px solid ${P.ink}`, borderRadius: 22, padding: '22px 26px', boxShadow: '6px 6px 0 rgba(31,42,55,0.14)'}}>
+                <Pop x={x} y={y} p={p} q={q} center={center}>
+                        <div style={{width: 1580, background: '#fff', border: `4px solid ${P.ink}`, borderRadius: 22, padding: '22px 26px', boxShadow: '6px 6px 0 rgba(31,42,55,0.14)', transform: s === 1 ? undefined : `scale(${s})`, transformOrigin: 'top center'}}>
                                 <div style={{display: 'flex', gap: 18, alignItems: 'flex-end'}}>
-                                        {zones.map((z) => (
-                                                <div key={z.name} style={{flex: z.count, border: zonesP > 0.3 ? `4px solid ${P.ink}` : '4px solid transparent', borderRadius: 16, padding: '12px 10px', background: zonesP > 0.3 ? P.wall : 'transparent'}}>
+                                        {zones.map((z, zi) => (
+                                                <div key={z.name} style={{flex: z.count, border: zonesP > 0.3 ? `4px solid ${marks && zi !== 1 ? P.gold : P.ink}` : '4px solid transparent', borderRadius: 16, padding: '12px 10px', background: marks && zi !== 1 ? '#FFF4C9' : zonesP > 0.3 ? P.wall : 'transparent'}}>
                                                         <div style={{opacity: zonesP, textAlign: 'center', marginBottom: 8}}>
                                                                 <span style={{fontFamily: FT.sans, fontWeight: 700, fontSize: 32, color: P.ink}}>{z.name}</span>
                                                                 <span style={{fontFamily: FT.sans, fontWeight: 600, fontSize: 28, color: P.soft}}> · {z.range}</span>
@@ -454,7 +482,11 @@ const DurationLadder: React.FC<{x: number; y: number; p: number; q?: number; zon
                                                                         </div>
                                                                 ))}
                                                         </div>
-                                                        <div style={{opacity: zonesP, textAlign: 'center', fontFamily: FT.mono, fontSize: 24, color: P.soft, marginTop: 6}}>shift {z.shift}</div>
+                                                        {marks ? (
+                                                                <div style={{textAlign: 'center', fontFamily: FT.sans, fontWeight: 700, fontSize: 32, color: zi === 1 ? P.soft : P.ink, marginTop: 8}}>{marks[zi]}</div>
+                                                        ) : (
+                                                                <div style={{opacity: zonesP, textAlign: 'center', fontFamily: FT.mono, fontSize: 24, color: P.soft, marginTop: 6}}>shift {z.shift}</div>
+                                                        )}
                                                 </div>
                                         ))}
                                 </div>
@@ -497,6 +529,89 @@ const ThreeBuckets: React.FC<{x: number; y: number; p: number; q?: number; label
 );
 
 
+/** Stacked yield bar: G-sec yield + credit spread block on top (N046). */
+const YieldSpreadBar: React.FC<{x: number; y: number; p: number; q?: number}> = ({x, y, p, q = 1}) => (
+        <Pop x={x} y={y} p={p} q={q} center>
+                <div style={{background: '#fff', border: `4px solid ${P.ink}`, borderRadius: 22, padding: '20px 36px', boxShadow: '6px 6px 0 rgba(31,42,55,0.14)'}}>
+                        <svg width={920} height={340} viewBox="0 0 920 340">
+                                <rect x={80} y={30} width={360} height={100} rx={12} fill="#FFF4C9" {...INK} />
+                                <text x={260} y={76} textAnchor="middle" style={{fontFamily: FT.sans, fontWeight: 700, fontSize: 32, fill: P.ink}}>Credit spread</text>
+                                <text x={260} y={112} textAnchor="middle" style={{fontFamily: FT.sans, fontWeight: 600, fontSize: 24, fill: P.soft}}>≥ 50 bps · unquoted rated</text>
+                                <rect x={80} y={136} width={360} height={174} rx={12} fill={P.paper2} {...INK} />
+                                <text x={260} y={232} textAnchor="middle" style={{fontFamily: FT.sans, fontWeight: 700, fontSize: 34, fill: P.ink}}>G-sec yield</text>
+                                <path d="M475 30 L505 30 L505 310 L475 310 M505 170 L535 170" fill="none" stroke={P.ink} strokeWidth={5} strokeLinecap="round" strokeLinejoin="round" />
+                                <text x={555} y={162} style={{fontFamily: FT.sans, fontWeight: 700, fontSize: 36, fill: P.ink}}>Corporate bond</text>
+                                <text x={555} y={208} style={{fontFamily: FT.sans, fontWeight: 700, fontSize: 36, fill: P.ink}}>yield</text>
+                        </svg>
+                </div>
+        </Pop>
+);
+
+
+/** Four stacked blocks that add up to General Market Risk (N064). */
+const FourBlocksStack: React.FC<{x: number; y: number; p: number; q?: number}> = ({x, y, p, q = 1}) => (
+        <Pop x={x} y={y} p={p} q={q} center>
+                <div style={{background: '#fff', border: `4px solid ${P.ink}`, borderRadius: 22, padding: '22px 36px', boxShadow: '6px 6px 0 rgba(31,42,55,0.14)'}}>
+                        <svg width={1040} height={370} viewBox="0 0 1040 370">
+                                {[
+                                        {label: '1. Net position', fill: P.paper2, y: 18},
+                                        {label: '2. Vertical disallowance', fill: P.wall, y: 106},
+                                        {label: '3. Horizontal disallowance', fill: '#FFF4C9', y: 194},
+                                        {label: '4. Options', fill: P.paper2, y: 282},
+                                ].map((b, i) => (
+                                        <g key={b.label}>
+                                                <rect x={40} y={b.y} width={520} height={72} rx={12} fill={b.fill} {...INK} />
+                                                <text x={300} y={b.y + 47} textAnchor="middle" style={{fontFamily: FT.sans, fontWeight: 700, fontSize: 34, fill: P.ink}}>{b.label}</text>
+                                                {i > 0 ? <text x={18} y={b.y + 8} textAnchor="middle" style={{fontFamily: FT.mono, fontWeight: 700, fontSize: 32, fill: P.soft}}>+</text> : null}
+                                        </g>
+                                ))}
+                                <path d="M595 24 L625 24 L625 348 L595 348 M625 186 L655 186" fill="none" stroke={P.ink} strokeWidth={5} strokeLinecap="round" strokeLinejoin="round" />
+                                <text x={675} y={176} style={{fontFamily: FT.sans, fontWeight: 700, fontSize: 38, fill: P.ink}}>General Market</text>
+                                <text x={675} y={222} style={{fontFamily: FT.sans, fontWeight: 700, fontSize: 38, fill: P.ink}}>Risk capital</text>
+                        </svg>
+                </div>
+        </Pop>
+);
+
+
+/** Horizontal proportion bar with a 5% slice highlighted (N027a & N085). */
+const SliceBar: React.FC<{x: number; y: number; p: number; q?: number; totalLabel: string; sliceLabel: string}> = ({x, y, p, q = 1, totalLabel, sliceLabel}) => (
+        <Pop x={x} y={y} p={p} q={q} center>
+                <div style={{background: '#fff', border: `4px solid ${P.ink}`, borderRadius: 22, padding: '20px 32px', boxShadow: '6px 6px 0 rgba(31,42,55,0.14)'}}>
+                        <svg width={1260} height={156} viewBox="0 0 1260 156">
+                                <rect x={20} y={44} width={1220} height={74} rx={12} fill={P.paper2} {...INK} />
+                                <rect x={1100} y={44} width={140} height={74} rx={10} fill="#FFF4C9" {...INK} />
+                                <text x={560} y={92} textAnchor="middle" style={{fontFamily: FT.sans, fontWeight: 700, fontSize: 34, fill: P.ink}}>{totalLabel}</text>
+                                <text x={1170} y={92} textAnchor="middle" style={{fontFamily: FT.mono, fontWeight: 700, fontSize: 32, fill: P.ink}}>5%</text>
+                                <text x={1170} y={148} textAnchor="middle" style={{fontFamily: FT.sans, fontWeight: 700, fontSize: 30, fill: P.soft}}>{sliceLabel}</text>
+                        </svg>
+                </div>
+        </Pop>
+);
+
+
+/** Two-sided arrow: Exporter ↔ Bank (N105). */
+const ExporterBankArrow: React.FC<{x: number; y: number; p: number; q?: number}> = ({x, y, p, q = 1}) => (
+        <Pop x={x} y={y} p={p} q={q} center>
+                <div style={{background: '#fff', border: `4px solid ${P.ink}`, borderRadius: 22, padding: '26px 40px', boxShadow: '6px 6px 0 rgba(31,42,55,0.14)'}}>
+                        <svg width={1240} height={260} viewBox="0 0 1240 260">
+                                <rect x={20} y={50} width={360} height={160} rx={20} fill={P.wall} {...INK} />
+                                <text x={200} y={124} textAnchor="middle" style={{fontFamily: FT.sans, fontWeight: 700, fontSize: 44, fill: P.ink}}>Exporter</text>
+                                <text x={200} y={176} textAnchor="middle" style={{fontFamily: FT.hand, fontWeight: 700, fontSize: 42, fill: P.soft}}>receives USD</text>
+                                <rect x={860} y={50} width={360} height={160} rx={20} fill={P.wall} {...INK} />
+                                <text x={1040} y={124} textAnchor="middle" style={{fontFamily: FT.sans, fontWeight: 700, fontSize: 44, fill: P.ink}}>Bank</text>
+                                <text x={1040} y={176} textAnchor="middle" style={{fontFamily: FT.hand, fontWeight: 700, fontSize: 42, fill: P.soft}}>opposite side</text>
+                                <line x1={420} y1={130} x2={820} y2={130} stroke={P.ink} strokeWidth={8} strokeLinecap="round" />
+                                <path d="M446 106 L412 130 L446 154" fill="none" stroke={P.ink} strokeWidth={8} strokeLinecap="round" strokeLinejoin="round" />
+                                <path d="M794 106 L828 130 L794 154" fill="none" stroke={P.ink} strokeWidth={8} strokeLinecap="round" strokeLinejoin="round" />
+                                <text x={620} y={96} textAnchor="middle" style={{fontFamily: FT.sans, fontWeight: 700, fontSize: 34, fill: P.ink}}>same rupee</text>
+                                <text x={620} y={186} textAnchor="middle" style={{fontFamily: FT.hand, fontWeight: 700, fontSize: 44, fill: P.soft}}>lock today&apos;s rate?</text>
+                        </svg>
+                </div>
+        </Pop>
+);
+
+
 export const C07: React.FC = () => {
         const f = useCurrentFrame();
         const layer = (getInputProps() as {layer?: string}).layer;
@@ -524,8 +639,8 @@ export const C07: React.FC = () => {
                                                                 <div style={{position: 'absolute', top: 305, width: '100%', textAlign: 'center', fontFamily: FT.hand, fontWeight: 700, fontSize: 66, color: P.soft, opacity: tw(f, 14, 34)}}>
                                                                         fencing the trading desk: risk, capital, and investment rules
                                                                 </div>
-                                                                <div style={{position: 'absolute', top: 410, left: 160, width: 1600, textAlign: 'center', background: '#fff', border: `3px solid ${P.ink}`, borderRadius: 18, padding: '16px 26px', fontFamily: FT.sans, fontWeight: 500, fontSize: 30, lineHeight: 1.3, color: P.ink, opacity: tw(f, 20, 40)}}>
-                                                                        RBI MD – Risk Management &amp; Inter-Bank Dealings (updated 1 Oct 2026), Annex I · A.P. (DIR) 24/2026, 13/2026 &amp; 16/2026 (NOP-INR) · RBI Guidance Note on Market Risk Management (28 Nov 2025) · RBI Internal Control Guidelines, Forex (3 Feb 2011) · RBI Investment Portfolio Directions 2025 (updated; IFR discontinued 18 May 2026; InvIT / REIT NAV 22 Sep 2026) · Capital Adequacy Directions 2025, Ch IV Sec D (market risk, today); trading book = HFT since 1 Apr 2024 (RBI/2023-24/128) · Market Risk Directions 2026 (issued 21 Sep 2026, effective 1 Apr 2027; duration method para 49) · as at 31 December 2026
+                                                                <div style={{position: 'absolute', top: 470, left: 260, width: 1400, textAlign: 'center', background: '#fff', border: `3px solid ${P.ink}`, borderRadius: 18, padding: '20px 32px', fontFamily: FT.sans, fontWeight: 600, fontSize: 30, lineHeight: 1.35, color: P.ink, opacity: tw(f, 20, 40)}}>
+                                                                        Rules as at 31 December 2026 · RBI Directions and circulars
                                                                 </div>
                                                                 <div style={{position: 'absolute', top: 790, width: '100%', textAlign: 'center', fontFamily: FT.sans, fontWeight: 500, fontSize: 30, color: P.soft, opacity: tw(f, 26, 46)}}>
                                                                         Names and numbers are illustrative
@@ -600,9 +715,6 @@ export const C07: React.FC = () => {
 
                                                                 {/* N007–N009: South Bank story */}
                                                                 <TradingDesk x={140} y={290} p={p('N007', 0)} q={out(S('N009'))} screenText="MTM loss: ₹2.00 crore" screenP={p('N007a', 1)} fenceP={0} />
-                                                                <Pop x={1150} y={320} p={p('N007', 0)} q={out(S('N008'))}>
-                                                                        <Tag2 size={32} color={P.soft} border={P.soft}>illustrative</Tag2>
-                                                                </Pop>
                                                                 <Pop x={1150} y={400} p={p('N008', 0)} q={out(S('N009'))}>
                                                                         <div style={{display: 'flex', flexDirection: 'column', gap: 24}}>
                                                                                 <InfoCard title="OPTION A" w={560} size={46}>Dealer decides</InfoCard>
@@ -632,9 +744,9 @@ export const C07: React.FC = () => {
                                                         const map1 = mapMoment(S('N010'), S('N011'));
                                                         return (
                                                                 <>
-                                                                        <Full o={map1}>
+                                                                        <MapFrame o={map1}>
                                                                                 <GrowMap {...MAP} shown={0} />
-                                                                        </Full>
+                                                                        </MapFrame>
                                                                         <Pop x={960} y={240} p={p('N011', 0)} q={out(S('N012'))} center>
                                                                                 <InfoCard title="WHY TREASURY RISK IS SPECIAL" w={1440} size={44}>
                                                                                         3 reasons: 1. Leverage · 2. Big deals by few dealers · 3. Quick, irreversible losses
@@ -642,10 +754,12 @@ export const C07: React.FC = () => {
                                                                         </Pop>
                                                                         <Pop x={960} y={250} p={p('N012', 0)} q={out(S('N013'))} center>
                                                                                 <InfoCard title="LOAN vs TRADING LOSS" w={1460} size={44}>
-                                                                                        Loan loss ≤ Principal + Interest · Trading/derivative loss: <span style={{color: P.risk}}>no natural cap</span>
+                                                                                        Loan loss ≤ Principal + Interest · Trading/derivative loss:{' '}
+                                                                                        <HiBox p={p('N012', 1)} color={P.risk} bg="#FDECEC">
+                                                                                                <span style={{color: P.risk}}>no natural cap</span>
+                                                                                        </HiBox>
                                                                                 </InfoCard>
                                                                         </Pop>
-                                                                        <DrawBox x={1230} y={320} w={370} h={72} p={Math.min(p('N012', 1), out(S('N013')))} color={P.risk} />
                                                                         <Pop x={960} y={500} p={p('N012a', 0)} q={out(S('N013'))} center>
                                                                                 <InfoCard title="BIGGEST RISK ON THE DESK" tone="ink" w={1100} size={46}>
                                                                                         Treasury: market risk most pronounced
@@ -679,31 +793,31 @@ export const C07: React.FC = () => {
                                         <Scene a={S('N016')} b={S('N020')}>
                                                 {(f) => (
                                                         <>
-                                                                <FuseBox x={160} y={280} p={p('N016', 0)} q={out(S('N017'))} blown={p('N016', 2)} />
-                                                                <Pop x={660} y={320} p={p('N016', 1)} q={out(S('N017'))}>
-                                                                        <InfoCard title="STOP-LOSS" w={1060} size={46}>
+                                                                <FuseBox x={150} y={310} p={p('N016', 0)} q={out(S('N019e'))} blown={p('N016', 2)} />
+                                                                <Pop x={650} y={320} p={p('N016', 1)} q={out(S('N017'))}>
+                                                                        <InfoCard title="STOP-LOSS" w={1110} size={46}>
                                                                                 Stop-loss = pre-set loss trigger → cut or escalate
                                                                         </InfoCard>
                                                                 </Pop>
 
 
-                                                                {/* N017–N019a: Who sets it */}
-                                                                <Pop x={960} y={310} p={p('N017', 0)} q={out(S('N018'))} center>
-                                                                        <div style={{display: 'flex', gap: 60}}>
-                                                                                <InfoCard title="OPTION A" w={520} size={46}>Dealer decides</InfoCard>
-                                                                                <InfoCard title="OPTION B" w={520} size={46}>RBI sets it</InfoCard>
+                                                                {/* N017–N019a: Who sets it (FuseBox stays visible on left) */}
+                                                                <Pop x={660} y={240} p={p('N017', 0)} q={out(S('N018'))}>
+                                                                        <div style={{display: 'flex', flexDirection: 'column', gap: 28}}>
+                                                                                <InfoCard title="OPTION A" w={1060} size={46}>Dealer decides</InfoCard>
+                                                                                <InfoCard title="OPTION B" w={1060} size={46}>RBI sets it</InfoCard>
                                                                         </div>
                                                                 </Pop>
                                                                 <PauseCard top f={f} from={E('N017') - 6} to={H('N017') + 4} q="Who sets Meera's stop-loss?" timerFrom={E('N017')} timerFrames={by.N017.hold} />
 
 
-                                                                <Pop x={960} y={240} p={p('N018', 0)} q={out(S('N019e'))} center>
-                                                                        <InfoCard title="⚠ TRAP" tone="trap" w={1440} size={44}>
+                                                                <Pop x={650} y={220} p={p('N018', 0)} q={out(S('N019e'))}>
+                                                                        <InfoCard title="⚠ TRAP" tone="trap" w={1120} size={40}>
                                                                                 &apos;RBI prior approval / dealer sets stop-loss&apos; <span style={{color: P.risk}}>✗</span> · Board &amp; RMC set limits <span style={{color: P.ok}}>✓</span>
                                                                         </InfoCard>
                                                                 </Pop>
-                                                                <Pop x={960} y={490} p={p('N019', 0)} q={out(S('N019e'))} center>
-                                                                        <InfoCard title="GOVERNANCE" w={1440} size={40}>
+                                                                <Pop x={650} y={480} p={p('N019', 0)} q={out(S('N019e'))}>
+                                                                        <InfoCard title="GOVERNANCE" w={1120} size={38}>
                                                                                 Board sets policy &amp; limits · RMC approves stop-loss annually · ALCO monitors · Mid-Office (Farhan) monitors breach
                                                                         </InfoCard>
                                                                 </Pop>
@@ -752,25 +866,24 @@ export const C07: React.FC = () => {
                                                         const mapCh1 = mapMoment(S('N022') + 100, S('N027'));
                                                         return (
                                                                 <>
-                                                                        {/* NOOPL & AGL */}
-                                                                        <Pop x={160} y={220} p={p('N020', 0)} q={out(S('N020c'))}>
-                                                                                <InfoCard title="FOREX LIMIT 1" w={760} size={40}>
+                                                                        {/* NOOPL & AGL + SunMoon below */}
+                                                                        <Pop x={150} y={200} p={p('N020', 0)} q={out(S('N020c'))}>
+                                                                                <InfoCard title="FOREX LIMIT 1" w={780} size={38}>
                                                                                         NOOPL = Net Overnight Open Position Limit
-                                                                                        <div style={{opacity: p('N020d', 0), marginTop: 12}}>NOOPL ≤ 25 % of total capital (Tier I + Tier II)</div>
+                                                                                        <div style={{opacity: p('N020d', 0), marginTop: 10}}>
+                                                                                                NOOPL <HiBox p={p('N020d', 0)}>≤ 25 %</HiBox> of total capital (Tier I + Tier II)
+                                                                                        </div>
                                                                                 </InfoCard>
                                                                         </Pop>
-                                                                        <DrawBox x={318} y={348} w={140} h={64} p={Math.min(p('N020d', 0), out(S('N020c')))} />
-                                                                        <Pop x={160} y={530} p={p('N020a', 0)} q={out(S('N020b'))}>
-                                                                                <Tag2 size={38} bg="#FFF4C9">bought USD ≠ sold USD → open</Tag2>
-                                                                        </Pop>
-
-
-                                                                        <Pop x={980} y={220} p={p('N020b', 0)} q={out(S('N020c'))}>
-                                                                                <InfoCard title="FOREX LIMIT 2" w={780} size={40}>
-                                                                                        AGL ≤ 6 × total capital (or tenor-wise PV01 / VaR limits)
+                                                                        <Pop x={980} y={200} p={p('N020b', 0)} q={out(S('N020c'))}>
+                                                                                <InfoCard title="FOREX LIMIT 2" w={790} size={38}>
+                                                                                        AGL <HiBox p={p('N020b', 1)}>≤ 6 ×</HiBox> total capital (or tenor-wise PV01 / VaR limits)
                                                                                 </InfoCard>
                                                                         </Pop>
-                                                                        <DrawBox x={1115} y={288} w={110} h={64} p={Math.min(p('N020b', 1), out(S('N020c')))} />
+                                                                        <Pop x={960} y={485} p={p('N020a', 0)} q={out(S('N020b'))} center>
+                                                                                <Tag2 size={36} bg="#FFF4C9">bought USD ≠ sold USD → open</Tag2>
+                                                                        </Pop>
+                                                                        <SunMoon x={960} y={560} s={0.78} center p={p('N020', 0)} q={out(S('N020c'))} showWin={0} />
 
 
                                                                         {/* N020c: CIMS & NOP-INR */}
@@ -794,22 +907,23 @@ export const C07: React.FC = () => {
                                                                                         Daylight limit &gt; Overnight limit <span style={{color: P.ok}}>✓</span> · overnight = higher closed-market uncertainty
                                                                                 </InfoCard>
                                                                         </Pop>
-                                                                        <Full o={mapCh1}>
+                                                                        <MapFrame o={mapCh1}>
                                                                                 <GrowMap {...MAP} shown={3} newFrom={0} p={tw(f, S('N022') + 100, S('N022') + 150)} lit={2} />
-                                                                        </Full>
+                                                                        </MapFrame>
 
 
                                                                         {/* N027–N027a: Brokers */}
-                                                                        <Pop x={960} y={240} p={p('N027', 0)} q={out(S('N031'))} center>
+                                                                        <Pop x={960} y={200} p={p('N027', 0)} q={out(S('N031'))} center>
                                                                                 <InfoCard title="BROKERS" w={1480} size={40}>
                                                                                         Brokers: intermediaries only · brokerage passed by Back Office, never by dealers
                                                                                 </InfoCard>
                                                                         </Pop>
-                                                                        <Pop x={960} y={470} p={p('N027a', 0)} q={out(S('N031'))} center>
+                                                                        <Pop x={960} y={390} p={p('N027a', 0)} q={out(S('N031'))} center>
                                                                                 <InfoCard title="5% BROKER CAP · PDs EXEMPT" w={1480} size={38}>
                                                                                         ≤ 5 % of total brokered deals (buy + sell) per FY · PDs exempt · e.g. ₹4,000 cr brokered → ₹200 cr per broker (4000 × 5 % = 200) · breach → record reasons + inform Board
                                                                                 </InfoCard>
                                                                         </Pop>
+                                                                        <SliceBar x={960} y={645} p={p('N027a', 0)} q={out(S('N031'))} totalLabel="Total brokered deals · ₹4,000 cr" sliceLabel="₹200 cr cap" />
 
 
                                                                         {/* N031–N034: Ch 1 check */}
@@ -925,11 +1039,12 @@ export const C07: React.FC = () => {
 
 
                                                                 {/* N046: Corporate bond credit spread */}
-                                                                <Pop x={960} y={350} p={p('N046', 0)} center>
-                                                                        <InfoCard title="CORPORATE BOND YIELD" w={1480} size={44}>
+                                                                <Pop x={960} y={200} p={p('N046', 0)} center>
+                                                                        <InfoCard title="CORPORATE BOND YIELD" w={1480} size={42}>
                                                                                 Corporate bond yield = G-sec yield + Credit spread (unquoted rated: ≥ 50 bps mark-up)
                                                                         </InfoCard>
                                                                 </Pop>
+                                                                <YieldSpreadBar x={960} y={425} p={p('N046', 0)} />
                                                         </>
                                                 )}
                                         </Scene>
@@ -968,16 +1083,17 @@ export const C07: React.FC = () => {
                                                                 <BellCurve x={550} y={240} p={p('N050a', 0)} q={out(S('N051'))} tailP={1} circleP={p('N050b', 0)} label="VaR ₹1 crore · illustrative" />
 
 
-                                                                <Pop x={960} y={220} p={p('N051', 0)} q={out(S('N053'))} center>
-                                                                        <InfoCard title="⚠ TRAP" tone="trap" w={1460} size={42}>
+                                                                <Pop x={960} y={195} p={p('N051', 0)} q={out(S('N053'))} center>
+                                                                        <InfoCard title="⚠ TRAP" tone="trap" w={1500} size={38}>
                                                                                 &apos;VaR replaces stop-loss&apos; <span style={{color: P.risk}}>✗</span> · VaR supplements stop-loss &amp; BPV (PV01) limits <span style={{color: P.ok}}>✓</span>
                                                                         </InfoCard>
                                                                 </Pop>
-                                                                <Pop x={960} y={480} p={p('N052', 0)} q={out(S('N053'))} center>
-                                                                        <InfoCard title="CONFIDENCE & HORIZON" w={1460} size={40}>
+                                                                <Pop x={960} y={370} p={p('N052', 0)} q={out(S('N053'))} center>
+                                                                        <InfoCard title="CONFIDENCE & HORIZON" w={1500} size={38}>
                                                                                 Internal VaR: 95%–99% · Basel VaR: 99% one-tailed, 10 trading days, ≥ 1-yr data
                                                                         </InfoCard>
                                                                 </Pop>
+                                                                <BellCurve x={960} y={555} s={0.82} center p={p('N051', 0)} q={out(S('N053'))} tailP={1} label="99% one-tailed · 10 trading days" />
 
 
                                                                 <KeysStrip x={960} y={260} p={p('N053', 0)} q={out(S('N056'))} center parts={['10 √ × 1.2 = 3.7947']} />
@@ -1028,9 +1144,9 @@ export const C07: React.FC = () => {
                                                                         <PauseCard top f={f} from={E('N059') - 6} to={H('N059') + 4} q="Specific vs general market risk?" timerFrom={E('N059')} timerFrames={by.N059.hold} />
 
 
-                                                                        <Full o={mapCap}>
+                                                                        <MapFrame o={mapCap}>
                                                                                 <GrowMap {...MAP} shown={5} newFrom={4} p={tw(f, S('N060'), S('N060') + 40)} lit={4} />
-                                                                        </Full>
+                                                                        </MapFrame>
 
 
                                                                         <Pop x={960} y={320} p={p('N061', 0)} q={out(S('N062'))} center>
@@ -1057,11 +1173,12 @@ export const C07: React.FC = () => {
                                                                         </Pop>
 
 
-                                                                        <Pop x={960} y={340} p={p('N064', 0)} center>
-                                                                                <InfoCard title="FOUR PARTS OF GENERAL MARKET RISK" w={1540} size={44}>
+                                                                        <Pop x={960} y={195} p={p('N064', 0)} center>
+                                                                                <InfoCard title="FOUR PARTS OF GENERAL MARKET RISK" w={1540} size={40}>
                                                                                         General Market Risk = Net position + Vertical disallowance + Horizontal disallowance + Options
                                                                                 </InfoCard>
                                                                         </Pop>
+                                                                        <FourBlocksStack x={960} y={405} p={p('N064', 0)} />
                                                                 </>
                                                         );
                                                 }}
@@ -1082,10 +1199,9 @@ export const C07: React.FC = () => {
                                                                 </Pop>
                                                                 <Pop x={960} y={420} p={p('N065a', 0)} q={out(S('N067'))} center>
                                                                         <InfoCard title="VERTICAL DISALLOWANCE" w={1460} size={42}>
-                                                                                Vertical disallowance = 5% of matched long/short in SAME time band (captures basis risk)
+                                                                                Vertical disallowance = <HiBox p={p('N065a', 2)}>5%</HiBox> of matched long/short in SAME time band (captures basis risk)
                                                                         </InfoCard>
                                                                 </Pop>
-                                                                <DrawBox x={410} y={570} w={420} h={66} p={Math.min(p('N065a', 2), out(S('N067')))} />
 
 
                                                                 {/* Horizontal disallowance */}
@@ -1104,13 +1220,14 @@ export const C07: React.FC = () => {
 
 
                                                                 {/* N068b–N070: Horizontal & Vertical sums */}
-                                                                <Pop x={960} y={310} p={p('N068b', 0)} q={out(S('N069'))} center>
-                                                                        <InfoCard title="TRY ONE · HORIZONTAL" tone="ink" w={1320} size={46}>
-                                                                                Z1 long ₹20 cr · Z2 0 · Z3 short ₹10 cr → ?
+                                                                <Pop x={960} y={200} p={p('N068b', 0)} q={out(S('N069'))} center>
+                                                                        <InfoCard title="TRY ONE · HORIZONTAL" tone="ink" w={1380} size={44}>
+                                                                                Z1 long ₹20 cr · Z2 nil · Z3 short ₹10 cr → ?
                                                                         </InfoCard>
                                                                 </Pop>
+                                                                <DurationLadder x={960} y={390} s={0.84} center p={p('N068b', 0)} q={out(S('N069'))} zonesP={1} arrowP={p('N068c', 0)} marks={['Long ₹20 cr', 'nil', 'Short ₹10 cr']} />
                                                                 <PauseCard top f={f} from={E('N068b') - 6} to={H('N068b') + 4} q="Horizontal disallowance Z1 vs Z3?" timerFrom={E('N068b')} timerFrames={by.N068b.hold} />
-                                                                <KeysStrip x={960} y={550} p={p('N068c', 0)} q={out(S('N069'))} center parts={['10 × 100 % = 10']} />
+                                                                <KeysStrip x={960} y={715} p={p('N068c', 0)} q={out(S('N069'))} center parts={['10 × 100 % = 10']} />
 
 
                                                                 <Pop x={960} y={310} p={p('N069', 0)} q={out(S('N071'))} center>
@@ -1125,7 +1242,7 @@ export const C07: React.FC = () => {
                                                                 {/* N071–N073: MR26 & HFT trap */}
                                                                 <Pop x={960} y={210} p={p('N071', 0)} q={out(S('N074'))} center>
                                                                         <InfoCard title="ISSUED, COMING" w={1480} size={40}>
-                                                                                ISSUED, COMING 1 Apr 2027 · RBI Market Risk Directions 2026 (21 Sep 2026)
+                                                                                1 Apr 2027 · RBI Market Risk Directions 2026 (21 Sep 2026)
                                                                         </InfoCard>
                                                                 </Pop>
                                                                 <Pop x={960} y={390} p={p('N072', 0)} q={out(S('N074'))} center>
@@ -1170,8 +1287,8 @@ export const C07: React.FC = () => {
                                         <Scene a={S('N077')} b={S('N090')}>
                                                 {(f) => (
                                                         <>
-                                                                <Pop x={960} y={360} p={p('N077', 0)} q={out(S('N079'))} center>
-                                                                        <InfoCard title="CHAPTER 4" tone="ink" w={1240} size={48}>4 · Investment classification, valuation &amp; IFR</InfoCard>
+                                                                <Pop x={960} y={420} p={p('N077', 0)} q={out(S('N079'))} center>
+                                                                        <InfoCard title="CHAPTER 4" tone="ink" w={1320} size={52}>4 · Investment classification, valuation &amp; IFR</InfoCard>
                                                                 </Pop>
                                                                 <PauseCard top f={f} from={E('N077') - 6} to={H('N077') + 4} q="Ready for investment classification rules?" timerFrom={E('N077')} timerFrames={by.N077.hold} />
 
@@ -1206,13 +1323,14 @@ export const C07: React.FC = () => {
                                                                 </Pop>
 
 
-                                                                <Pop x={960} y={310} p={p('N085', 0)} q={out(S('N087'))} center>
+                                                                <Pop x={960} y={205} p={p('N085', 0)} q={out(S('N087'))} center>
                                                                         <InfoCard title="QUICK SUM · HTM 5%" tone="ink" w={1320} size={46}>
                                                                                 Opening HTM = ₹12,000 cr · 5% limit = ?
                                                                         </InfoCard>
                                                                 </Pop>
+                                                                <SliceBar x={960} y={415} p={p('N085', 0)} q={out(S('N087'))} totalLabel="Opening HTM = ₹12,000 cr" sliceLabel={f >= S('N086') ? '₹600 cr' : '?'} />
                                                                 <PauseCard top f={f} from={E('N085') - 6} to={H('N085') + 4} q="5% of ₹12,000 cr opening HTM?" timerFrom={E('N085')} timerFrames={by.N085.hold} />
-                                                                <KeysStrip x={960} y={550} p={p('N086', 0)} q={out(S('N087'))} center parts={['12000 × 5 % = 600']} />
+                                                                <KeysStrip x={960} y={665} p={p('N086', 0)} q={out(S('N087'))} center parts={['12000 × 5 % = 600']} />
 
 
                                                                 {/* N087–N089a: AFS, FVTPL, HFT & 3 speeds */}
@@ -1259,12 +1377,12 @@ export const C07: React.FC = () => {
                                                                 </Pop>
 
 
-                                                                <Pop x={960} y={310} p={p('N091', 0)} q={out(S('N093'))} center>
-                                                                        <InfoCard title="UPDATE 1 · INVIT / REIT" w={1480} size={42}>
-                                                                                InvIT / REIT (22 Sep 2026): quoted = market/FBIL · unquoted = disclosed NAV · no NAV / infrequently traded = ₹1
+                                                                <Pop x={960} y={370} p={p('N091', 0)} q={out(S('N093'))} center>
+                                                                        <InfoCard title="UPDATE 1 · INVIT / REIT" w={1480} size={44}>
+                                                                                InvIT / REIT (22 Sep 2026): quoted = market/FBIL · unquoted = disclosed NAV · no NAV / infrequently traded ={' '}
+                                                                                <HiBox p={tw(f, at('N091', 'rupee', 0.8), at('N091', 'rupee', 0.8) + 18)}>₹1</HiBox>
                                                                         </InfoCard>
                                                                 </Pop>
-                                                                <DrawBox x={1350} y={442} w={110} h={64} p={Math.min(tw(f, at('N091', 'rupee', 0.8), at('N091', 'rupee', 0.8) + 18), out(S('N093')))} />
 
 
                                                                 <Pop x={960} y={220} p={p('N093', 0)} q={out(S('N096'))} center>
@@ -1348,33 +1466,34 @@ export const C07: React.FC = () => {
 
 
                                                                         {/* N101–N102: Mind Map */}
-                                                                        <Full o={mapO}>
+                                                                        <MapFrame o={mapO}>
                                                                                 <GrowMap centre={MAP.centre} branches={MAP.branches} shown={f < S('N102') ? 0 : shown} newFrom={Math.max(0, shown - 1)} p={tw(f, fromT, fromT + 20)} lit={f >= S('N102') && shown > 0 ? shown - 1 : undefined} />
-                                                                        </Full>
+                                                                        </MapFrame>
                                                                         <PauseCard top f={f} from={E('N101') - 6} to={H('N101') + 4} q="Name the 6 Risk Control twigs" timerFrom={E('N101')} timerFrames={by.N101.hold} />
 
 
-                                                                        {/* N104: Homework */}
-                                                                        <Pop x={960} y={320} p={p('N104', 0)} q={out(S('N105'))} center>
+                                                                        {/* N104: Homework + fenced trading desk */}
+                                                                        <Pop x={960} y={195} p={p('N104', 0)} q={out(S('N105'))} center>
                                                                                 <InfoCard title="HOMEWORK" tone="ink" w={1320} size={46}>
                                                                                         BPV ₹3,00,000 · stop-loss ₹1.50 cr → bps to trigger?
                                                                                 </InfoCard>
                                                                         </Pop>
+                                                                        <TradingDesk x={593} y={395} s={0.78} p={p('N104', 0)} q={out(S('N105'))} screenText="Stop-loss: ₹1.50 cr" screenP={1} fenceP={1} />
 
 
-                                                                        {/* N105: Preview */}
-                                                                        <Pop x={960} y={320} p={p('N105', 0)} q={out(S('N106'))} center>
+                                                                        {/* N105: Preview + Exporter ↔ Bank */}
+                                                                        <Pop x={960} y={205} p={p('N105', 0)} q={out(S('N106'))} center>
                                                                                 <InfoCard title="NEXT CLASS" w={1440} size={44}>
                                                                                         Next class: exporter &amp; bank, same rupee, opposite sides → how do both lock today&apos;s rate?
                                                                                 </InfoCard>
                                                                         </Pop>
+                                                                        <ExporterBankArrow x={960} y={455} p={p('N105', 0)} q={out(S('N106'))} />
 
 
                                                                         {/* N106: Full mind map glows and fades */}
-                                                                        <Full o={byeO * (1 - tw(f, TOTAL - 36, TOTAL))}>
+                                                                        <MapFrame o={byeO * (1 - tw(f, TOTAL - 36, TOTAL))} extra={<Tick x={1720} y={110} s={1.2} p={tw(f, S('N106') + 10, S('N106') + 34)} />}>
                                                                                 <GrowMap centre={MAP.centre} branches={MAP.branches} shown={6} />
-                                                                                <Tick x={1720} y={110} s={1.2} p={tw(f, S('N106') + 10, S('N106') + 34)} />
-                                                                        </Full>
+                                                                        </MapFrame>
                                                                 </>
                                                         );
                                                 }}
