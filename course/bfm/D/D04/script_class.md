@@ -1,5 +1,5 @@
-# D04 · "Three bad files, one total, and the road after an NPA" · CLASS EDITION (script c2, with cue sheet)
-* Status: c2, 2026-12-07 (c1 Gemini draft 2026-11-24; review_c1 ADOPT WITH FIXES, 1 H + 11 M + 9 L fixed: H1 plain words (short forms hyphenated with full forms, every term one plain line, five confusion points, I-R-A-C-P dropped from speech, "the committee of creditors" in words, SARFAESI explained, triple B minus explained); M1 warm-up answers D03's homework (₹0.70 crore) and its preview (security first, then cover); M2 story to South Bank's Guntur branch (Divya, Sahana, Prakash; Chilakaluripet Castings replaces Deccan Precision Works; Krishna Hardware in the upgrade hook); M3 ECGC counts only when doubtful, CGTMSE at any NPA stage, with a sub-standard CGTMSE sum (N045–N045d); M4 the loss test on the outstanding, why cover now runs on the whole balance, no ECGC on a loss asset (N058–N060a); M5 haircut is case data, not a rule (N050a); M6 NARCL is itself an RBI-registered ARC; security receipts, ARC explained (N082–N086a, N090–N091); M7 IBC 2026 Amendment as "parts start in stages" (N081 + card), trap "270 days ✗" (N080b), specified-period default wording and the 10 % / 20 % contrast (N075–N075d); M8 template lines replaced; M9 new greeting / goodbye, "tonight" dropped; M10 length to the 18–20 min rule, Chapter 4 split into 4 (restructuring) and 5 (IBC and NARCL); M11 fact sheet repaired (ids F1–F35 in the first column, Sources rebuilt, F36–F43 added). Lows: L1 no dashes or digits spoken; L2 header; L3 N038 split (N038 / N038a); L4 N095 reworded; L5 coverage.csv D3.1 row is for the Module D session's coverage pass (noted, not edited here); L6 map_nodes updated; L7 numericals and practice renamed, M1 / M3 sums added, haircut note, 270-day distractor; L8 claims.csv skipped (D01–D03 c3 carry none; the repaired fact sheet holds every source); L9 review_pending.md deleted, voice files rebuilt). Lessons up to 18–20 min (owner, 2026-12-07).
+# D04 · "Three bad files, one total, and the road after an NPA" · CLASS EDITION (script c3 locked, 2026-12-07, with cue sheet)
+* Status: c3 locked, 2026-12-07 (review_c2 ADOPT, 7 L applied: L1 SARFAESI split N078b / N078c with the N-P-A precondition; L2 N010; L3 N079; L4 security for collateral; L5 N075a; L6 EBID / CIRP / NARCL added to keep_spelled in say_it_right.json (D03 voice rebuilt); L7 fact sheet F40 / F41. c2: c1 Gemini draft 2026-11-24; review_c1 ADOPT WITH FIXES, 1 H + 11 M + 9 L fixed: H1 plain words (short forms hyphenated with full forms, every term one plain line, five confusion points, I-R-A-C-P dropped from speech, "the committee of creditors" in words, SARFAESI explained, triple B minus explained); M1 warm-up answers D03's homework (₹0.70 crore) and its preview (security first, then cover); M2 story to South Bank's Guntur branch (Divya, Sahana, Prakash; Chilakaluripet Castings replaces Deccan Precision Works; Krishna Hardware in the upgrade hook); M3 ECGC counts only when doubtful, CGTMSE at any NPA stage, with a sub-standard CGTMSE sum (N045–N045d); M4 the loss test on the outstanding, why cover now runs on the whole balance, no ECGC on a loss asset (N058–N060a); M5 haircut is case data, not a rule (N050a); M6 NARCL is itself an RBI-registered ARC; security receipts, ARC explained (N082–N086a, N090–N091); M7 IBC 2026 Amendment as "parts start in stages" (N081 + card), trap "270 days ✗" (N080b), specified-period default wording and the 10 % / 20 % contrast (N075–N075d); M8 template lines replaced; M9 new greeting / goodbye, "tonight" dropped; M10 length to the 18–20 min rule, Chapter 4 split into 4 (restructuring) and 5 (IBC and NARCL); M11 fact sheet repaired (ids F1–F35 in the first column, Sources rebuilt, F36–F43 added). Lows: L1 no dashes or digits spoken; L2 header; L3 N038 split (N038 / N038a); L4 N095 reworded; L5 coverage.csv D3.1 row is for the Module D session's coverage pass (noted, not edited here); L6 map_nodes updated; L7 numericals and practice renamed, M1 / M3 sums added, haircut note, 270-day distractor; L8 claims.csv skipped (D01–D03 c3 carry none; the repaired fact sheet holds every source); L9 review_pending.md deleted, voice files rebuilt). Lessons up to 18–20 min (owner, 2026-12-07).
 * Plan: course/bfm/D/plans_D.md §D04 (v3 additions (1)–(5): multi-borrower total-provision case; loss-asset case with haircut, legal costs, ECGC / CGTMSE cover and interest suspense; restructured-account upgrade; IBC CIRP basics; NARCL structure; no LGD in an IRACP sum). Course order v4: D03 → D04 → D05.
 * Syllabus: D3.1 (Asset classification, case form), D3.2 (Provisioning norms, case form).
 * Facts: research/bfm/facts/D3.1-D3.2_D04.md, rows cited as [F1]–[F43] (F36–F43 added at c2); D03's homework sum cites D03's fact sheet research/bfm/facts/D3.2_D03.md. Sums: numericals.md, each solved two ways. Practice: practice.md. Map nodes: map_nodes.md.
@@ -59,7 +59,7 @@ N009 · Picture Prakash's desk on thirty-first March. Divya's file holds three o
 > 1 S: chapter card "1 · Read the branch case" · 2 S: three folders "South Bank, Guntur · 31 Mar · illustrative"
 
 
-N010 · Start with the second file, Bala Logistics. It is an N-P-A, a non-performing asset: nothing paid for over ninety days.
+N010 · Start with the second file, Bala Logistics. It is an N-P-A, a non-performing asset: dues unpaid for more than ninety days.
 > 1 C: card "Bala Logistics (illustrative)" · 2 N: "NPA = overdue > 90 days"
 
 
@@ -273,7 +273,7 @@ N047a · Sahana asks what interest suspense is. It is interest charged on paper 
 > 1 C: names-first card "Interest suspense = interest debited, not received, kept out of income" [F15]
 
 
-N047b · The collateral's book value is twenty lakh. The valuer cuts a quarter for a quick sale, and legal and selling costs take one lakh.
+N047b · The security's book value is twenty lakh. The valuer cuts a quarter for a quick sale, and legal and selling costs take one lakh.
 > 1 N: "Book value ₹20 L · valuer's cut 25 % · legal / sale costs ₹1 L (case data)"
 
 
@@ -317,7 +317,7 @@ N056 · Ten point five plus five point six: sixteen point one lakh in all.
 > 1 S: keys "10.5 + 5.6 = 16.1" · 2 B: box "Total provision = ₹16.10 L" [F11, F17]
 
 
-N057 · Now change one fact. Suppose the collateral, after the cut and costs, would fetch only four lakh.
+N057 · Now change one fact. Suppose the security, after the cut and costs, would fetch only four lakh.
 > 1 C: card "Same file · realisable security falls to ₹4 L"
 
 
@@ -402,7 +402,7 @@ N075 · The watch does not stop at the upgrade. It runs on as the specified peri
 > 1 C: card "Specified period: from the plan's start until ≥ 20 % repaid (RSA 6(16))" [F25]
 
 
-N075a · A default during either watch means a fresh plan. Fifteen per cent extra provision follows, when the thirty-day review period ends.
+N075a · A default during either watch means a fresh plan. Fifteen per cent extra provision follows when the review period ends, thirty days after the default.
 > 1 N: "Default in the monitoring period or after upgrade before the specified period ends → fresh plan + 15 % additional at the end of the 30-day review period (RSA 61, 62, 64)" [F25, F39]
 
 
@@ -443,11 +443,14 @@ N078a · No new suits, no sale of the company's assets, and no action under SARF
 > 1 C: card "Moratorium bars: suits · transfer of assets · enforcing security, incl. SARFAESI" [F30]
 
 
-N078b · SARFAESI is the law of two thousand two that lets a secured lender, after a sixty-day notice, take and sell security without going to court.
+N078b · SARFAESI, a law of two thousand two, lets a bank recover a secured loan that is an N-P-A without going to court.
 > 1 C: names-first card "SARFAESI = Securitisation and Reconstruction of Financial Assets and Enforcement of Security Interest Act, 2002 · s. 13(2) 60-day notice · s. 13(4) possession, no court" [F40]
 
+N078c · First a sixty-day notice to pay. If the borrower does not, the bank takes the security and sells it.
+> 1 B: two steps "60-day notice → take and sell" [F40]
 
-N079 · An insolvency professional takes over running the company. The committee of creditors, the lenders of money, decides its future. Promoters lose control.
+
+N079 · An insolvency professional takes over running the company. The committee of creditors, the lenders of money, decides its future. Promoters, the owners, lose control.
 > 1 N: "IRP / RP runs the company · CoC of financial creditors (s. 21) · promoters out" [F30]
 
 
