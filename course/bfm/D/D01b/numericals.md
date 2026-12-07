@@ -9,7 +9,7 @@ Rules used:
 * Economic Equity Ratio [F15]: Owners' Funds (Net Worth) ÷ Total Assets × 100.
 * Bucket Gap [F11]: Rate Sensitive Assets (RSA) − Rate Sensitive Liabilities (RSL).
 Q1 · Worked Three-Way FTP Split (Chapter 4)
-Data (illustrative — Kaveri Bank, ₹10 crore = ₹1,000 lakh)
+Data (illustrative — South Bank, ₹10 crore = ₹1,000 lakh)
 
 
 * 3-year fixed deposit mobilised by deposit unit: 6.80% p.a.

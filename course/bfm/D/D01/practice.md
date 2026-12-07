@@ -1,4 +1,4 @@
-# D01 · Practice (c1, 2026-11-24)
+# D01 · Practice (c2, 2026-12-07)
 Our own questions, written strictly from D01_fact_sheet. All bank names and figures are illustrative. Options use real exam traps (old figures, confusable schedules, and common misconceptions). Answers with one-line reasons citing [F#] at the end.
 Questions
 1. Under Section 29 of the Banking Regulation Act, 1949, a bank's annual Balance Sheet and Profit & Loss Account must be prepared in the forms set out in the Third Schedule, where:
@@ -46,42 +46,37 @@ Questions
 (b) Printing charges for publicity brochures go under Schedule 16 (Advertisement and Publicity), not Printing and Stationery
 (c) Provision for Non-Performing Investments (NPI) is netted inside Schedule 14 (Profit on revaluation of investments)
 (d) Broken period interest paid on acquiring Government Securities is expensed in P&L rather than capitalised
-10. Under RBI's Call, Notice and Term Money Markets Directions, unsecured interbank funds lent for 10 days fall under which category, and in which Form A schedule does the lending bank report them?
+10. Under the RBI (Call, Notice and Term Money Markets) Directions, 2026, unsecured interbank funds lent for 10 days fall under which category, and in which Form A schedule does the lending bank report them?
 (a) Call Money — Schedule 6
 (b) Notice Money — Schedule 7 (Money at Call and Short Notice)
 (c) Term Money — Schedule 9 (Advances)
 (d) Notice Money — Schedule 8 (Investments)
+11. South Bank (illustrative, ₹ crore): capital 500, reserves 1,500, deposits 40,000, borrowings 3,000, other liabilities 1,000; guarantees outstanding 9,000; bills for collection 2,000. Its balance-sheet total is:
+(a) ₹46,000 crore (b) ₹55,000 crore (c) ₹48,000 crore (d) ₹57,000 crore
+12. Interest accrued but not yet due on the bank's advances and investments is shown in Form A under:
+(a) Schedule 9 Advances (b) Schedule 5 Other Liabilities (c) Schedule 11 Other Assets (d) Schedule 13 Interest Earned
+13. Profit on sale of a branch building, and an ECGC premium the bank did not recover from the customer, go respectively to:
+(a) Schedule 14 Other Income and Schedule 16 Operating Expenses (Insurance) (b) Schedule 13 and Provisions and Contingencies (c) Schedule 2 Capital Reserve and Schedule 15 (d) Schedule 14 and Schedule 15
+14. Under the Financial Statements Directions, significant accounting policies and Notes to Accounts are:
+(a) not part of the annual accounts (b) shown inside Schedule 12 (c) disclosed as separate schedules, usually numbered 17 and 18 (d) filed only with RBI, not published
+
+
+
 Answers (with one-line reasons)
-Q#
-	Key
-	Rationale & Reference
-	1
-	b
-	Under BR Act s. 29 and Third Schedule (S.O. 240(E)), Form A is the Balance Sheet (with no current/non-current split) and Form B is the Profit & Loss Account [F2, F7].
-	2
-	c
-	Under BR Act s. 29(4), the Central Government may amend the Third Schedule by Official Gazette notification after giving not less than three months' notice [F3].
-	3
-	c
-	Matured or overdue term deposits stay in Schedule 3 Deposits and are classified under Schedule 3(I) Demand Deposits, never Schedule 5 [F26].
-	4
-	a
-	Refinance from RBI, NABARD, or EXIM Bank is shown under Schedule 4 Borrowings, and the underlying loans remain gross in Schedule 9 Advances [F28].
-	5
-	b
-	Standard Asset provisions are never netted from Schedule 9 Advances; they are shown separately under Schedule 5(IV) Others [F17, F31].
-	6
-	c
-	Corporate debentures sit in Schedule 8(I)(iv) Investments, while loans backed solely by rights, licences, or authorisations are classified as Unsecured in Schedule 9 B(iii) [F30, F32].
-	7
-	b
-	RBI mandates at least 25% transfer of net profit to Statutory Reserve (above the 20% s. 17(1) floor), and IFR was discontinued w.e.f. 18 May 2026 and deleted from Schedule 2(IV) [F13, F14].
-	8
-	b
-	DICGC premium sits in Schedule 16(XI) Insurance, net profit on sale of investments sits in Schedule 14(II) Other Income, and income tax provision sits in Provisions & Contingencies outside Schedule 16 [F34, F37, F38].
-	9
-	c
-	Provision for NPI is NOT shown in Schedule 14; it is shown under Provisions and Contingencies outside Schedule 16 [F34, F38].
-	10
-	b
-	Unsecured interbank lending for 2 to 14 days is Notice Money, reported by the lender under Schedule 7 Money at Call and Short Notice (original tenors up to and inclusive of 14 days) [F19, F20].
+
+| Q | Key | Reason |
+|---|---|---|
+| 1 | b | Under BR Act s. 29 and Third Schedule (S.O. 240(E)), Form A is the Balance Sheet (with no current/non-current split) and Form B is the Profit & Loss Account [F2, F7]. |
+| 2 | c | Under BR Act s. 29(4), the Central Government may amend the Third Schedule by Official Gazette notification after giving not less than three months' notice [F3]. |
+| 3 | c | Matured or overdue term deposits stay in Schedule 3 Deposits and are classified under Schedule 3(I) Demand Deposits, never Schedule 5 [F26]. |
+| 4 | a | Refinance from RBI, NABARD, or EXIM Bank is shown under Schedule 4 Borrowings, and the underlying loans remain gross in Schedule 9 Advances [F28]. |
+| 5 | b | Standard Asset provisions are never netted from Schedule 9 Advances; they are shown separately under Schedule 5(IV) Others [F17, F31]. |
+| 6 | c | Corporate debentures sit in Schedule 8(I)(iv) Investments, while loans backed solely by rights, licences, or authorisations are classified as Unsecured in Schedule 9 B(iii) [F30, F32]. |
+| 7 | b | RBI mandates at least 25% transfer of net profit to Statutory Reserve (above the 20% s. 17(1) floor), and IFR was discontinued w.e.f. 18 May 2026 and deleted from Schedule 2(IV) [F13, F14]. |
+| 8 | b | DICGC premium sits in Schedule 16(XI) Insurance, net profit on sale of investments sits in Schedule 14(II) Other Income, and income tax provision sits in Provisions & Contingencies outside Schedule 16 [F34, F37, F38]. |
+| 9 | c | Provision for NPI is NOT shown in Schedule 14; it is shown under Provisions and Contingencies outside Schedule 16 [F34, F38]. |
+| 10 | b | Unsecured interbank lending for 2 to 14 days is Notice Money, reported by the lender under Schedule 7 Money at Call and Short Notice (original tenors up to and inclusive of 14 days) [F19, F20]. |
+| 11 | a | 500 + 1500 + 40000 + 3000 + 1000 = 46000; guarantees (Sch 12) and bills for collection sit below the total and are never added (FSD25 Form A; "Bills for collection: summary version only"). |
+| 12 | c | Sch 11(II) Interest accrued: on investments and advances (FSD25 Sch 9 Note 6, Sch 11(II)); interest accrued on deposits is the mirror item in Sch 5(III). |
+| 13 | a | Profit on sale of land, buildings and other assets → Sch 14(IV); insurance premia incl. DICGC / ECGC to the extent not recovered → Sch 16(XI). |
+| 14 | c | FSD25 para 9: accounting policies and Notes to Accounts are disclosed as separate schedules (banks usually number them 17 and 18). |

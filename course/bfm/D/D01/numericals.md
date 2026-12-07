@@ -1,11 +1,18 @@
-# D01 · Numericals (c1, 2026-11-24)
+# D01 · Numericals (c2, 2026-12-07)
 Plan note (module_D.md §D01): Lesson D01 ("The bank's balance sheet and P&L", syllabus D1.1) has no exam numericals — it uses Balance Sheet placement and P&L classification drills instead.
+
+
+Lesson sum (spoken at N066a–N066d) · Balance-sheet total, South Bank (illustrative, ₹ crore)
+* Left shelf: capital 500, reserves 1,500, deposits 40,000, borrowings 3,000, other liabilities 1,000. Guarantees outstanding 9,000 (Sch 12, below the total).
+* Method 1 (keys): 500 + 1500 + 40000 + 3000 + 1000 = → 46000 (₹46,000 crore). Guarantees are never added: 46000 + 9000 = 55000 ✗.
+* Method 2 (the right shelf must match): 2000 + 1500 + 12000 + 28000 + 800 + 1700 = → 46000 ✓.
+* Warm-up (answers C09b homework): 1500000 × 87 = 130500000 × 20 % = 26100000 → ₹2,61,00,000; check 1500000 × 20 % = 300000 × 87 = 26100000 ✓ (FERR, any size after 3 Dec 2026, not an MSE).
 
 
 To support self-study verification of the Form A accounting identity and Form B Profit & Appropriations mechanics taught in D01, two illustrative verification checks are provided below. All bank names and figures are illustrative. Both checks work on the IIBF basic 8-function calculator (+ − × ÷ % √, 12 digits) and were verified two independent ways in Python Decimal.
 Check 1 · Form A Balance Sheet Identity (Sources of Funds = Uses of Funds)
 * Rule used: Total Capital & Liabilities (Schedules 1–5) must always equal Total Assets (Schedules 6–11); Schedule 12 Contingent Liabilities sits below the total and is NOT added to Total Assets or Total Liabilities [F10, F25].
-* Illustrative data (Deccan Commercial Bank, ₹ crore):
+* Illustrative data (a larger illustrative bank, ₹ crore):
    * Schedule 1 Capital = ₹1,200.00
    * Schedule 2 Reserves & Surplus = ₹8,800.00
    * Schedule 3 Deposits = ₹1,12,000.00
