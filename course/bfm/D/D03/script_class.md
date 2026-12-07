@@ -18,7 +18,7 @@
 
 ## Warm-up
 
-N001 · Guntur, first of April. Prakash opens Krishna Hardware's file: nineteen lakh, now an N-P-A, a non-performing asset. Sahana asks: how much does South Bank set aside today?
+N001 · Guntur, first of April. Prakash opens Krishna Hardware's file: nineteen lakh, now an N-P-A, a non-performing asset. How much must South Bank set aside?
 > 0 C: rule-version card (IRACP Directions 2025 · Credit Risk Management Directions 2025 · Resolution of Stressed Assets Directions 2025, all updated 1 Oct 2026 · Wilful Defaulters Directions 2025 · ECL Directions 2026: issued, coming, in force 1 Apr 2027 · as at 31 Dec 2026) [F1, F41] · 1 S: Guntur branch desk, Prakash with the Krishna Hardware folder stamped "NPA" · 2 H: 3 s
 
 
@@ -34,9 +34,6 @@ N003 · Thirtieth June, S-M-A one. Thirtieth July, S-M-A two. Twenty-ninth Augus
 > 1 C: card "31 May + 30 / 60 / 90 days = 30 Jun (SMA-1) · 30 Jul (SMA-2) · 29 Aug (NPA)"
 
 
-N003a · Provisioning is tested in five recent exam cycles, once with four questions in a single paper.
-> 1 C: exam-signal card ("Tested Dec 2023, Jul 2024, Jun 2025, Dec 2025, Jun 2026")
-
 
 N008 · A provision is money set aside from profit for a loss the bank expects. It is charged to profit and loss, so profit falls.
 > 1 S: provision jar beside the profit line; profit bar shrinks as the jar fills
@@ -46,8 +43,8 @@ N008a · A reserve is different: profit kept back after profit is worked out. Pr
 > 1 C: refresher card ("Provision = P&L charge · Reserve = profit appropriation")
 
 
-N009 · By the end, you will price every kind of loan, healthy or bad, handle fraud and wilful defaulters, and read a bank's coverage ratio.
-> 1 N: 4 chapter headers on the margin
+N009 · By the end, you will price every loan, healthy or bad, and read a bank's coverage ratio.
+> 1 N: 4 chapter headers on the margin · 2 C: exam-signal badge ("Tested Dec 2023, Jul 2024, Jun 2025, Dec 2025, Jun 2026")
 
 ## Opening · Prakash's next file
 
@@ -55,19 +52,16 @@ N010 · Divya and Sahana stay at Guntur a second day. Prakash's next file: Ongol
 > 1 S: branch desk, file "Ongole Granites (illustrative)" · 2 N: "Ongole Granites: ₹120 L term loan"
 
 
-N011 · The term loan is one hundred twenty lakh rupees, backed by factory land worth one hundred eighty lakh.
-> 1 N: "Security: ₹180 L land · Standard, 0 days overdue"
+N011 · The term loan is one hundred twenty lakh, backed by factory land worth one eighty lakh. Every instalment came on time: fully standard.
+> 1 N: "Security: ₹180 L land · Standard, 0 days overdue" · 2 B: green dot on "Standard"
 
-
-N012 · Every instalment arrived on time, so the loan is fully standard, a healthy loan.
-> 1 B: green dot on "Standard"
 
 
 N013 · Then Sahana runs a routine check: one director's name appears twice on the List of Wilful Defaulters.
 > 1 C: alert card ("Director listed > 1 time in the List of Wilful Defaulters") [F33]
 
 
-N014 · Prakash says: standard, fully secured, so zero point four zero per cent. Sahana suspects five per cent. Write yours down; the wilful defaulter rules settle it later today.
+N014 · Prakash says standard and fully secured, so zero point four zero per cent. Sahana suspects five. Write yours down; we settle it later.
 > 1 C: split card ("Prakash: 0.40% (₹0.48 L)" vs "Sahana: 5% (₹6.00 L)") · 2 H: 3 s
 
 ## Chapter 1 · Standard asset provisions and UFCE
@@ -84,12 +78,6 @@ N017a · It is worked out on the money actually lent, every standard loan the ba
 > 1 N: "Base: funded outstanding, global (India + abroad)" [F3]
 
 
-N018 · Think of it as a rain fund kept on sunny days. It covers loans in general, not one known default.
-> 1 S: small base layer fills the bottom of the provision jar
-
-
-N019 · Now the table, sector by sector, because the exam loves to swap these rates.
-> 1 N: table header "Standard asset rates (IRACP 2025)" [F3]
 
 
 N020 · Farm credit to agriculture, individual housing loans, and loans to Small and Micro Enterprises: zero point two five per cent.
@@ -169,11 +157,8 @@ N031 · The bank takes the worst one-year swing in the dollar-rupee rate in ten 
 
 
 N031a · That swing times U-F-C-E is the possible loss. Compare it with E-B-I-D, earnings before interest and depreciation, every quarter.
-> 1 N: "Ratio = potential loss ÷ EBID (at least quarterly)" [F14]
+> 1 N: "Ratio = potential loss ÷ EBID (at least quarterly)" · 2 C: card "EBID = PAT + Dep + Interest on debt + Lease rentals" [F14]
 
-
-N032 · E-B-I-D here is profit after tax, plus depreciation, plus interest on debt, plus lease rentals.
-> 1 N: "EBID = PAT + Dep + Interest + Lease rentals" [F14]
 
 
 N032a · A basis point is one-hundredth of one per cent, so eighty basis points is zero point eight zero per cent.
@@ -192,7 +177,7 @@ N034a · Risk weight is how heavily a loan counts when the bank works out its ca
 > 1 N: "Risk weight 50% → 75%" [F15]
 
 
-N035 · Smaller entities, owing banks up to fifty crore in all, may instead take a flat ten basis points when their data is missing.
+N035 · Smaller entities, owing banks up to fifty crore in all, may take a flat ten basis points instead.
 > 1 N: "Smaller entities (≤ ₹50 cr): 10 bps option · counts as general provision (Tier 2)" [F16]
 
 
@@ -208,12 +193,9 @@ N038 · A builder's flats loan, C-R-E-R-H? And a company whose possible currency
 > 1 H: 5 s
 
 
-N039 · Medium Enterprises take zero point four zero; the builder's flats loan takes zero point seven five.
-> 1 N: ticks on 0.40%, 0.75% [F4, F6]
+N039 · Medium, zero point four zero. Builder's flats, zero point seven five. Above seventy-five per cent, eighty basis points plus twenty-five points of risk weight.
+> 1 N: ticks on 0.40%, 0.75%, "80 bps + 25 pp RW" [F4, F6, F15]
 
-
-N039a · Above seventy-five per cent, U-F-C-E adds eighty basis points plus twenty-five percentage points of risk weight.
-> 1 N: tick on "80 bps + 25 pp RW" [F15]
 
 
 N040 · So a healthy loan still costs something: a sector rate, plus a currency charge if the borrower is exposed.
@@ -221,11 +203,11 @@ N040 · So a healthy loan still costs something: a sector rate, plus a currency 
 
 ## Chapter 2 · Sub-standard, doubtful and loss
 
-N041 · Sahana tests herself on the way to the bad files. A plain home loan for a family: what rate while standard?
+N041 · Sahana tests herself on the way to the bad files. A family's plain home loan, standard: what rate?
 > 1 S: provision jar shifts from green to red · 2 H: 3 s
 
 
-N042 · Zero point two five per cent, unless it is a teaser-rate loan, which starts at two per cent.
+N042 · Zero point two five, unless it is a teaser loan at two per cent.
 > 1 N: "0.25% (teaser 2.00%)" [F3, F7]
 
 
@@ -273,7 +255,7 @@ N047d · Credit card dues usually have no security at all, so a sub-standard car
 > 1 N: "Card dues (sub-standard, unsecured): 25%" [F21]
 
 
-N047a · Careful, two ten per cent tests look alike. This one checks security at the start: ten per cent or less of the loan means unsecured.
+N047a · Careful: two ten per cent tests look alike. This one checks security at the start: ten per cent or less means unsecured.
 > 1 S: two clocks: "at sanction" and "today" [F19]
 
 
@@ -313,11 +295,11 @@ N052 · Let us work one in full. Tenali Paper Mills owes eighty lakh, doubtful f
 > 1 S: calculator + split bar (₹50 L blue, ₹30 L red) · 2 N: "Tenali Paper (D2): ₹80 L · security ₹50 L"
 
 
-N053 · Step one, the unsecured part. Key in eighty, minus, fifty, equals: thirty lakh. At one hundred per cent, that is thirty lakh.
+N053 · Step one, the unsecured part. Key in eighty, minus, fifty, equals: thirty lakh, provided in full.
 > 1 N: "80 − 50 = 30 × 100% = ₹30.00 L" [F23]
 
 
-N054 · Step two: two years in doubtful means D-two, forty per cent on the secured fifty lakh. Key in fifty, times, forty, per cent: twenty lakh.
+N054 · Step two: two years in doubtful is D-two. Key in fifty, times, forty, per cent: twenty lakh.
 > 1 N: "50 × 40 % = ₹20.00 L" [F24]
 
 
@@ -369,7 +351,7 @@ N062a · And a loan that turned N-P-A exactly two years ago: which doubtful band
 > 1 H: 3 s
 
 
-N063 · Twenty per cent for the escrow road loan. Thirty lakh for the D-one loan: twenty unsecured plus ten on the secured part.
+N063 · Twenty per cent. Thirty lakh: twenty unsecured plus ten secured.
 > 1 N: ticks: "20%" · "60 − 40 = 20 · 40 × 25 % = 10 · 20 + 10 = 30" [F22, F23, F24]
 
 
@@ -430,11 +412,11 @@ N070a · The accelerated table counts years as N-P-A: doubtful one is the second
 > 1 N: "D-I = 2nd year as NPA · D-II = 3rd–4th · D-III = 5th+" [F34]
 
 
-N071 · Write this down: from doubtful two, accelerated provisioning takes one hundred per cent on both the secured and unsecured parts.
+N071 · Write this down: from doubtful two, accelerated provisioning takes one hundred per cent on both parts.
 > 1 B: box "D2 accelerated: 100% secured AND unsecured" [F34]
 
 
-N070b · Older books link this table to banks that hid S-M-A status from C-R-I-L-C, the Central Repository of Information on Large Credits. Today's rule ties it to repeat wilful defaulters.
+N070b · Older books tie this table to hiding S-M-A status from C-R-I-L-C, the Central Repository of Information on Large Credits. Today, repeat wilful defaulters trigger it.
 > 1 C: trap card "Older books: accelerated = SMA not reported to CRILC ✗ (2014) · Now: IRACP 118 wilful director" [F47]
 
 
@@ -446,11 +428,11 @@ N072 · Your turn. Ongole slips to doubtful one, balance one hundred lakh, secur
 > 1 S: calculator prompt · 2 N: "Your turn: D1 accelerated · ₹100 L · security ₹60 L" · 3 H: 15 s
 
 
-N073 · Unsecured: one hundred minus sixty, forty lakh, at one hundred per cent. Secured: sixty times forty per cent, twenty-four lakh.
+N073 · Unsecured, forty lakh in full. Secured: sixty, times, forty, per cent, twenty-four lakh.
 > 1 N: "100 − 60 = 40 · 60 × 40 % = 24" [F34]
 
 
-N073a · Total, sixty-four lakh. That is nine lakh more than the fifty-five lakh a normal D-one loan would need.
+N073a · Total, sixty-four lakh: nine lakh more than a normal D-one loan would need.
 > 1 B: box "₹64.00 L (+₹9 L vs regular ₹55 L: 60 × 25 % = 15, 15 + 40 = 55)" [F24, F34]
 
 
@@ -478,12 +460,12 @@ N078 · Two for you about Ongole. A standard loan, director listed twice: what r
 > 1 C: card (Q1–Q3) · 2 H: 3 s
 
 
-N078a · And a fraud spread across thirty-first March: may the statutory reserve absorb the unprovided part? When do the expected credit loss rules begin?
-> 1 H: 5 s
+N078a · And when do the expected credit loss rules begin?
+> 1 H: 3 s
 
 
-N079 · Five per cent on the standard loan. No: only other reserves, never section seventeen two. And first April twenty twenty-seven.
-> 1 N: ticks on "5%", "other reserves only", "1 Apr 2027" [F33, F28, F41]
+N079 · Five per cent on the standard loan, and first April twenty twenty-seven.
+> 1 N: ticks on "5%", "1 Apr 2027" [F33, F41]
 
 
 N080 · Repeat wilful defaulters cost five per cent while healthy, and everything by the second doubtful band.
@@ -491,19 +473,19 @@ N080 · Repeat wilful defaulters cost five per cent while healthy, and everythin
 
 ## Chapter 4 · PCR, floating provisions and a mixed check
 
-N081 · Divya now steps back to the whole bank. Quickly first: a big borrower's plan is still missing two hundred days after the review ended. What extra?
+N081 · Divya steps back to the whole bank. A quick one first: which reserve may never absorb a fraud's unprovided part?
 > 1 S: bank-level portfolio board · 2 H: 3 s
 
 
-N082 · Twenty per cent extra, then fifteen more after three hundred sixty-five days: thirty-five extra in all, on top of the normal rate.
-> 1 N: "+20% (180 days after review) · +15% more (365 days from start) = +35%" [F36, F46]
+N082 · The statutory reserve under section seventeen two. Only other reserves may.
+> 1 N: "Fraud spread at year-end: other reserves ✓ · s. 17(2) statutory reserve ✗" [F28]
 
 
-N083 · Now the whole bank. P-C-R, the provisioning coverage ratio, shows how much of its bad loans a bank has already covered.
+N083 · P-C-R, the provisioning coverage ratio, shows how much of its bad loans a bank has already covered.
 > 1 C: names-first card ("PCR = Provisioning Coverage Ratio") [F38]
 
 
-N083a · It is N-P-A provisions divided by gross N-P-As, times one hundred. Gross means all bad loans, before deducting any provision.
+N083a · It is N-P-A provisions divided by gross non-performing assets, times one hundred. Gross means all bad loans, before deducting any provision.
 > 1 N: "PCR = NPA provisions ÷ Gross NPAs × 100" [F38]
 
 
@@ -555,7 +537,7 @@ N090a · A sub-standard secured loan? And may floating provisions be written bac
 > 1 H: 5 s
 
 
-N091 · One per cent for C-R-E. Fifteen per cent for sub-standard secured. And no, floating provisions are never written back to profit.
+N091 · One per cent. Fifteen per cent. And no, never written back.
 > 1 N: ticks on 1.00%, 15%, "never reversed" [F5, F20, F40]
 
 
@@ -571,9 +553,6 @@ N093 · Picture the asset quality branch of our map. Four new boxes went up toda
 N094 · Provisions, U-F-C-E, wilful defaulters, and P-C-R, all under asset quality on your balance-sheet map.
 > 1 M: all 4 nodes light up ("provisions · UFCE · wilful defaulters · PCR")
 
-
-N095 · You can now price standard, currency, sub-standard, doubtful, loss, fraud and wilful-defaulter provisions, and P-C-R, by the rules of thirty-first December twenty twenty-six.
-> 1 C: summary card ("D3.2 · IRACP 2025 as at 31 Dec 2026")
 
 
 N096 · For homework: a fifty crore standard C-R-E loan, borrower's possible currency loss forty per cent of E-B-I-D. Total provision?
