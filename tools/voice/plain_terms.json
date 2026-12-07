@@ -15,6 +15,7 @@
     "ALCO": ["asset liability committee"],
     "NOPINR": ["net open position in rupees"],
     "MTM": ["mark to market", "marked to market", "market price"],
-    "SNFA": ["specified non-financial asset"]
+    "SNFA": ["specified non-financial asset"],
+    "CGTMSE": ["credit guarantee fund trust for micro and small enterprises"]
   }
 }

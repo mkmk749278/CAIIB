@@ -1,71 +1,74 @@
-# D03 · Numericals (c1, 2026-11-24)
-All names, amounts, rates, and dates are illustrative. Verified in Python using Decimal and simulated 12-digit basic 8-function calculator key presses (+ − × ÷ % √, no scientific keys). Every sum is solved two independent ways and both match to 2 decimal places (rupees) / 4 decimal places (rates).
-Opening Case · Wilful Defaulter Director on a Standard Loan (N010–N015, N068)
-* Data: Kaveri Granites Pvt. Ltd. — Standard term loan outstanding ₹120.00 lakh, backed by factory land worth ₹180.00 lakh. One director (not a govt/FI distress nominee) appears more than once in the List of Wilful Defaulters [F33].
-* Rule: 5% standard provision under IRACP25 Para 118(1) [F33] (replaces normal 0.40%).
-* Method 1 (Basic calculator): 120 × 5 % = → ₹6.00 lakh
-* Method 2 (Decimal check): 120 × 0.05 = → ₹6.00 lakh
-* Match: Both methods give ₹6.00 lakh.
-* Trap: Applying normal 0.40% (120 × 0.4 % = ₹0.48 lakh) ignores the repeat wilful-defaulter director rule.
-Q1 (Worked in Full) · Doubtful D2 with Tangible Security (N052–N055)
-* Data: Deccan Paper Mills — Term loan outstanding ₹80.00 lakh, classified Doubtful for 2 years (D2: 1 to 3 years). Realisable value of tangible security = ₹50.00 lakh [F23, F24].
-* Rules: Unsecured portion = 100% [F23]; Secured portion (D2: 1–3 yrs) = 40% [F24].
-* Method 1 (Split secured + unsecured, Basic calculator):
-   * Unsecured portion: 80 − 50 = → ₹30.00 lakh → 30 × 100 % = ₹30.00 lakh
-   * Secured portion: 50 × 40 % = ₹20.00 lakh
-   * Total: 30 + 20 = → ₹50.00 lakh
-* Method 2 (100% minus security relief):
-   * Relief on secured portion = 100% − 40% = 60%
-   * 50 × 60 % = ₹30.00 lakh; 80 − 30 = → ₹50.00 lakh
-* Match: Both methods give ₹50.00 lakh.
-* Common wrong answer: Applying 40% to the whole ₹80 lakh (80 × 40 % = ₹32.00 lakh) — forgets the unsecured portion takes 100%.
-Q2 (Faded) · Loss Asset with Salvage Value (N056–N058)
-* Data: Narmada Tools — Loss asset, outstanding ₹24.00 lakh, salvage value of old machinery ₹2.00 lakh (less than 10% of outstanding), kept on books pending legal closure [F25].
-* Rule: Loss assets should be written off; if kept on books, provide 100% of outstanding (security < 10% is ignored) [F25].
-* Method 1 (Basic calculator): 24 × 100 % = → ₹24.00 lakh
-* Method 2 (Direct full-balance rule): 100% of ₹24.00 lakh = ₹24.00 lakh
-* Match: Both methods give ₹24.00 lakh.
-* Common wrong answer: Deducting salvage (24 − 2 = ₹22.00 lakh).
-Q3 (Your Turn) · Accelerated Provisioning on Wilful Defaulter NPA (N072–N073a)
-* Data: Kaveri Granites Pvt. Ltd. slips to Doubtful I (2nd year as NPA), outstanding ₹100.00 lakh, realisable security ₹60.00 lakh. Director appears more than once in LWD [F34].
-* Rule: Accelerated D1 rate = 40% on secured portion (vs 25% regular) and 100% on unsecured portion [F34].
-* Method 1 (Split secured + unsecured, Basic calculator):
-   * Unsecured portion: 100 − 60 = → ₹40.00 lakh → at 100% = ₹40.00 lakh
-   * Secured portion: 60 × 40 % = ₹24.00 lakh
-   * Total: 40 + 24 = → ₹64.00 lakh
-* Method 2 (100% minus security relief):
-   * Relief on secured portion = 100% − 40% = 60%
-   * 60 × 60 % = ₹36.00 lakh; 100 − 36 = → ₹64.00 lakh
-* Match: Both methods give ₹64.00 lakh.
-* Comparison with regular D1: 60 × 25 % = 15; 15 + 40 = ₹55.00 lakh (extra ₹9.00 lakh due to accelerated provisioning).
-Q4 (Worked) · Provisioning Coverage Ratio (PCR) (N087–N089)
-* Data: Illustrative bank portfolio — Gross NPAs = ₹400.00 crore, Specific provisions for NPAs = ₹260.00 crore, Floating provisions for advances (not used as Tier 2 capital) = ₹20.00 crore, Standard asset provisions = ₹15.00 crore (distractor) [F11, F38, F39].
-* Rule: PCR = (Eligible NPA Provisions ÷ Gross NPAs) × 100. Standard asset provisions are excluded [F11, F39].
-* Method 1 (Basic calculator):
-   * 260 + 20 = → ₹280.00 crore
-   * 280 ÷ 400 × 100 = → 70.00%
-* Method 2 (Component sum):
-   * Specific ratio: 260 ÷ 400 × 100 = 65.00%
-   * Floating ratio: 20 ÷ 400 × 100 = 5.00%
-   * Total: 65 + 5 = → 70.00%
-* Match: Both methods give 70.00%.
-* Common wrong answer: Including ₹15 crore standard provisions (295 ÷ 400 × 100 = 73.75%).
-Pause Check 2 Quick Sum · Doubtful D1 (N062–N063)
-* Data: D1 loan ₹60.00 lakh, realisable security ₹40.00 lakh.
-* Method 1: Unsecured 60 − 40 = 20 (100% = ₹20.00L); Secured 40 × 25 % = ₹10.00L; Total 20 + 10 = ₹30.00 lakh.
-* Method 2: 60 − (40 × 75 %) = 60 − 30 = ₹30.00 lakh. Match!
-Homework · Standard CRE + UFCE Incremental Provision (N096)
-* Data: Standard CRE loan = ₹50.00 crore; borrower's UFCE Potential Loss / EBID = 40% [F5, F15].
-* Rules: CRE standard = 1.00% [F5]; UFCE (>30% to 50% band) = 40 bps = 0.40% [F15].
-* Method 1 (Separate then add, Basic calculator):
-   * CRE standard: 50 × 1 % = ₹0.50 crore (₹50 lakh)
-   * UFCE incremental: 50 × 0.4 % = ₹0.20 crore (₹20 lakh)
-   * Total: 0.5 + 0.2 = → ₹0.70 crore (₹70.00 lakh)
-* Method 2 (Combined rate):
-   * Combined rate = 1.00% + 0.40% = 1.40%
-   * 50 × 1.4 % = → ₹0.70 crore (₹70.00 lakh)
-* Match: Both methods give ₹0.70 crore (₹70.00 lakh).
-Practice Sums (from D03_practice)
-* P6 (Sub-standard unsecured infrastructure with escrow): Outstanding ₹45.00 lakh × 20% = 45 × 20 % = ₹9.00 lakh; Method 2: 45 ÷ 5 = ₹9.00 lakh [F22].
-* P7 (Delayed RP >180 days on ₹1,800 crore sub-standard secured exposure): Regular 15% + Additional 20% = 35%. Method 1: 1800 × 15 % = 270; 1800 × 20 % = 360; 270 + 360 = ₹630.00 crore. Method 2: 1800 × 35 % = ₹630.00 crore [F20, F36].
-* P8 (Wilful defaulter D2 accelerated): Outstanding ₹90.00 lakh, security ₹50.00 lakh, Doubtful II (3rd year). Accelerated D2 = 100% on BOTH secured and unsecured → 90 × 100 % = ₹90.00 lakh; Method 2: 50 × 100% + 40 × 100% = ₹90.00 lakh [F34].
+# D03 · Numericals (c2, 2026-12-07)
+All names, amounts, rates and dates are illustrative (South Bank, Guntur branch). Every sum is solved two independent ways, and both match. Keys are for the IIBF-allowed basic calculator (8 functions: + − × ÷ % √ Tax+ Tax−, 12 digits); "50 × 40 %" means key 50, ×, 40, % (the % key completes the multiplication). Fact rows: research/bfm/facts/D3.2_D03.md.
+
+## Warm-up · D02 homework: S-M-A and N-P-A dates (N002–N003)
+* Data: an instalment due 31 May, unpaid.
+* Method 1 (count forward): June has 30 days → 31 May + 30 days = 30 June (SMA-1, overdue more than 30 days from then on); + 30 more = 30 July (SMA-2); + 30 more = 29 August (NPA: more than 90 days overdue from then on, day-end).
+* Method 2 (day count): days remaining in May 0; June 30 → day 30 = 30 Jun; July 30 → day 60 = 30 Jul; July has 31, so day 61 = 31 Jul; August 29 → day 90 = 29 Aug.
+* Match: 30 Jun / 30 Jul / 29 Aug (as D02 c2 N124 and its numericals).
+
+## Warm-up hook · Krishna Hardware, day one as sub-standard (N001, N046c)
+* Data: cash credit ₹19.00 lakh (D02: above drawing power for 101 days → NPA), secured by hypothecated stock. Sub-standard, secured [F20].
+* Method 1 (keys): 19 × 15 % = → 2.85
+* Method 2: 10 % + 5 %: 1.9 + 0.95 = 2.85
+* Match: ₹2.85 lakh. Security is ignored at the sub-standard stage, so the stock value does not reduce it.
+
+## Opening case · Wilful-defaulter director on a standard loan (N010–N014, N068)
+* Data: Ongole Granites Pvt. Ltd., standard term loan ₹120.00 lakh, factory land ₹180.00 lakh. One director (not a Government / FI distress nominee) appears more than once on the List of Wilful Defaulters [F33].
+* Method 1 (keys): 120 × 5 % = → 6
+* Method 2: 120 × 0.05 = 6 (or 120 ÷ 20 = 6)
+* Match: ₹6.00 lakh. Trap: normal 0.40 %: 120 × 0.4 % = 0.48 (₹0.48 lakh) ignores para 118(1).
+
+## Two ten-per-cent tests (N047a–N047c)
+* (a) ₹50.00 lakh loan, realisable security ₹4.00 lakh from sanction: 4 ÷ 50 × 100 = 8 % ≤ 10 % ab initio → unsecured; sub-standard → 25 % [F19, F21].
+  * Method 1: 50 × 25 % = → 12.5 · Method 2: 50 ÷ 4 = 12.5 · ₹12.50 lakh.
+* (b) ₹50.00 lakh loan, security ₹40.00 lakh at sanction, now ₹4.00 lakh after erosion: 4 ÷ 50 × 100 = 8 % < 10 % now, with erosion → loss → 100 % [F44].
+  * Method 1: 50 × 100 % = → 50 · Method 2: whole balance = 50 · ₹50.00 lakh.
+* Common wrong answer: treating (b) as "unsecured, 25 %" (₹12.50 lakh), or (a) as loss.
+
+## Q1 (worked in full) · Doubtful D-two (N052–N055)
+* Data: Tenali Paper Mills, ₹80.00 lakh, doubtful for 2 years (D-two: 1 to 3 years in doubtful), realisable security ₹50.00 lakh [F23, F24].
+* Method 1 (split, keys): 80 − 50 = → 30 (unsecured, × 100 % = 30); 50 × 40 % = → 20; 30 + 20 = → 50
+* Method 2 (relief on the secured part): 50 × 60 % = 30; 80 − 30 = → 50
+* Match: ₹50.00 lakh. Common wrong answer: 80 × 40 % = 32 (₹32.00 lakh) forgets that the unsecured part takes 100 %.
+
+## Age trap · ageing by time in doubtful (N055a–N055d)
+* Data: NPA on 31 Mar 2025; balance ₹120.00 lakh, realisable security ₹80.00 lakh; provision on 31 Dec 2026 [F24].
+* Classification: sub-standard 31 Mar 2025 → 31 Mar 2026 (12 months); doubtful from 31 Mar 2026; on 31 Dec 2026 = 9 months in doubtful → D-one (25 % on the secured part).
+* Method 1 (keys): 120 − 80 = → 40; 80 × 25 % = → 20; 40 + 20 = → 60
+* Method 2: 120 − (80 × 75 %) = 120 − 60 = → 60
+* Match: ₹60.00 lakh. Common wrong answer: "21 months as NPA → D-two": 80 × 40 % = 32; 40 + 32 = 72 (₹72.00 lakh).
+
+## Q2 (faded) · Loss asset with salvage (N056–N058)
+* Data: Mangalagiri Tools, loss asset ₹24.00 lakh, salvage ₹2.00 lakh, kept on the books [F25].
+* Method 1 (keys): 24 × 100 % = → 24 · Method 2: whole balance = 24.
+* Match: ₹24.00 lakh. Common wrong answer: 24 − 2 = 22 (salvage deducted). Any interest suspense is deducted from the balance first [F26].
+
+## Pause sum · D-one (N062–N063)
+* Data: D-one loan ₹60.00 lakh, security ₹40.00 lakh.
+* Method 1 (keys): 60 − 40 = 20; 40 × 25 % = 10; 20 + 10 = 30 · Method 2: 60 − (40 × 75 %) = 60 − 30 = 30.
+* Match: ₹30.00 lakh. (N062a: NPA 20 months ago → 12 months sub-standard + 8 months doubtful → D-one.)
+
+## Q3 (your turn) · Accelerated provisioning, D-one (N072–N073a)
+* Data: Ongole Granites slips to doubtful one (2nd year as NPA), ₹100.00 lakh, security ₹60.00 lakh; director listed more than once [F34].
+* Method 1 (keys): 100 − 60 = → 40 (× 100 %); 60 × 40 % = → 24; 40 + 24 = → 64
+* Method 2: 100 − (60 × 60 %) = 100 − 36 = → 64
+* Match: ₹64.00 lakh. Normal D-one: 60 × 25 % = 15; 15 + 40 = 55; 64 − 55 = 9 (₹9.00 lakh more).
+
+## Q4 (worked) · PCR (N087–N089)
+* Data: gross NPAs ₹400.00 crore; specific NPA provisions ₹260.00 crore; floating provisions for advances not counted in Tier 2 ₹20.00 crore; standard-asset provisions ₹15.00 crore (distractor) [F11, F38, F39].
+* Method 1 (keys): 260 + 20 = → 280; 280 ÷ 400 × 100 = → 70
+* Method 2: 260 ÷ 400 × 100 = 65; 20 ÷ 400 × 100 = 5; 65 + 5 = 70
+* Match: 70.00 %. Common wrong answer: 295 ÷ 400 × 100 = 73.75 % (standard provisions included).
+
+## Homework · Standard CRE + UFCE (N096; answered in D04's warm-up)
+* Data: standard CRE loan ₹50.00 crore; potential loss ÷ EBID = 40 % (band > 30–50 % = 40 bps) [F5, F15].
+* Method 1 (keys): 50 × 1 % = → 0.5; 50 × 0.4 % = → 0.2; 0.5 + 0.2 = → 0.7
+* Method 2: 50 × 1.4 % = → 0.7
+* Match: ₹0.70 crore (₹70.00 lakh).
+
+## Practice sums (practice.md Part B)
+* P6 · Infrastructure, unsecured, escrow, sub-standard ₹45.00 lakh: 45 × 20 % = 9; check 45 ÷ 5 = 9 → ₹9.00 lakh [F22].
+* P7 · ₹1,800 crore, sub-standard secured, plan not implemented 180 days after the review period (not yet 365 days from its start): 1800 × 15 % = 270; 1800 × 20 % = 360; 270 + 360 = 630; check 1800 × 35 % = 630 → ₹630.00 crore (additional provision over the higher of held / required; total ≤ 100 %) [F20, F36, F46].
+* P8 · Accelerated, doubtful II (3rd year as NPA), ₹90.00 lakh, security ₹50.00 lakh: 90 × 100 % = 90; check 50 × 100 % + 40 × 100 % = 90 → ₹90.00 lakh [F34].
+* P9 · Age trap, NPA on 30 Jun 2024, ₹200.00 lakh, security ₹150.00 lakh, on 31 Dec 2026: sub-standard to 30 Jun 2025; doubtful 18 months → D-two. 200 − 150 = 50; 150 × 40 % = 60; 50 + 60 = 110; check 200 − (150 × 60 %) = 200 − 90 = 110 → ₹110.00 lakh [F23, F24].
