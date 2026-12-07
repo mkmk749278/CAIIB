@@ -1,175 +1,174 @@
 {
  "fps": 30,
- "durationInFrames": 36199,
- "voice": null,
- "estimated": true,
+ "durationInFrames": 35169,
+ "voice": "audio/c07/mix.flac",
  "gaps": [
   {
    "kind": "hold",
    "after": "N002",
-   "start": 1428,
+   "start": 1406,
    "dur": 150
   },
   {
    "kind": "hold",
    "after": "N005",
-   "start": 2676,
+   "start": 2578,
    "dur": 90
   },
   {
    "kind": "hold",
    "after": "N008",
-   "start": 3804,
+   "start": 3630,
    "dur": 90
   },
   {
    "kind": "hold",
    "after": "N014",
-   "start": 5545,
+   "start": 5087,
    "dur": 90
   },
   {
    "kind": "hold",
    "after": "N017",
-   "start": 6565,
+   "start": 6059,
    "dur": 90
   },
   {
    "kind": "hold",
    "after": "N019b",
-   "start": 8182,
+   "start": 7640,
    "dur": 450
   },
   {
    "kind": "hold",
    "after": "N019g",
-   "start": 9372,
+   "start": 8822,
    "dur": 240
   },
   {
    "kind": "hold",
    "after": "N021",
-   "start": 11422,
+   "start": 10679,
    "dur": 90
   },
   {
    "kind": "hold",
    "after": "N031",
-   "start": 12430,
+   "start": 11640,
    "dur": 90
   },
   {
    "kind": "hold",
    "after": "N033",
-   "start": 12865,
+   "start": 12049,
    "dur": 90
   },
   {
    "kind": "hold",
    "after": "N035",
-   "start": 13222,
+   "start": 12383,
    "dur": 90
   },
   {
    "kind": "hold",
    "after": "N047",
-   "start": 17749,
+   "start": 16877,
    "dur": 90
   },
   {
    "kind": "hold",
    "after": "N048",
-   "start": 18018,
+   "start": 17179,
    "dur": 90
   },
   {
    "kind": "hold",
    "after": "N049",
-   "start": 18358,
+   "start": 17563,
    "dur": 90
   },
   {
    "kind": "hold",
    "after": "N056",
-   "start": 20260,
+   "start": 19422,
    "dur": 90
   },
   {
    "kind": "hold",
    "after": "N057",
-   "start": 20637,
+   "start": 19786,
    "dur": 90
   },
   {
    "kind": "hold",
    "after": "N059",
-   "start": 21234,
+   "start": 20385,
    "dur": 90
   },
   {
    "kind": "hold",
    "after": "N061",
-   "start": 21681,
+   "start": 20838,
    "dur": 90
   },
   {
    "kind": "hold",
    "after": "N068b",
-   "start": 24873,
+   "start": 23965,
    "dur": 240
   },
   {
    "kind": "hold",
    "after": "N069",
-   "start": 25614,
+   "start": 24666,
    "dur": 240
   },
   {
    "kind": "hold",
    "after": "N074",
-   "start": 27249,
+   "start": 26265,
    "dur": 90
   },
   {
    "kind": "hold",
    "after": "N075",
-   "start": 27529,
+   "start": 26572,
    "dur": 90
   },
   {
    "kind": "hold",
    "after": "N077",
-   "start": 27970,
+   "start": 26986,
    "dur": 90
   },
   {
    "kind": "hold",
    "after": "N085",
-   "start": 30006,
+   "start": 28970,
    "dur": 240
   },
   {
    "kind": "hold",
    "after": "N096",
-   "start": 33274,
+   "start": 32309,
    "dur": 90
   },
   {
    "kind": "hold",
    "after": "N097",
-   "start": 33603,
+   "start": 32655,
    "dur": 90
   },
   {
    "kind": "hold",
    "after": "N099",
-   "start": 34284,
+   "start": 33323,
    "dur": 150
   },
   {
    "kind": "hold",
    "after": "N101",
-   "start": 34827,
+   "start": 33837,
    "dur": 300
   }
  ],
@@ -179,7 +178,7 @@
    "speaker": "teacher",
    "text": "Right, everyone, let's begin. A bank's bond book, the bonds it holds, can lose money fast; today we meet the people who stop it.",
    "start": 30,
-   "dur": 288,
+   "dur": 310,
    "hold": 0,
    "audio": null,
    "words": [
@@ -189,95 +188,95 @@
     ],
     [
      "everyone,",
-     16
+     18
     ],
     [
      "let's",
-     38
+     40
     ],
     [
      "begin.",
-     51
+     49
     ],
     [
      "A",
-     67
+     79
     ],
     [
      "bank's",
-     71
+     82
     ],
     [
      "bond",
-     87
+     101
     ],
     [
      "book,",
-     98
+     106
     ],
     [
      "the",
-     112
+     123
     ],
     [
      "bonds",
-     121
+     130
     ],
     [
      "it",
-     134
+     138
     ],
     [
      "holds,",
-     141
+     143
     ],
     [
      "can",
-     156
+     164
     ],
     [
      "lose",
-     165
+     169
     ],
     [
      "money",
-     176
+     179
     ],
     [
-     "fast;",
-     190
+     "fast.",
+     189
     ],
     [
-     "today",
-     203
+     "Today,",
+     226
     ],
     [
      "we",
-     217
+     241
     ],
     [
      "meet",
-     223
+     250
     ],
     [
      "the",
-     234
+     256
     ],
     [
      "people",
-     243
+     261
     ],
     [
      "who",
-     259
+     269
     ],
     [
      "stop",
-     268
+     280
     ],
     [
      "it.",
-     279
+     290
     ]
    ]
   },
@@ -285,165 +284,161 @@
    "id": "N001a",
    "speaker": "teacher",
    "text": "First, two words we will use all class. A basis point is one-hundredth of one per cent. Fifty basis points is half a per cent.",
-   "start": 328,
-   "dur": 300,
+   "start": 340,
+   "dur": 286,
    "hold": 0,
    "audio": null,
    "words": [
     [
      "First,",
-     0
+     5
     ],
     [
      "two",
-     17
+     29
     ],
     [
      "words",
-     26
+     35
     ],
     [
      "we",
-     40
+     43
     ],
     [
      "will",
-     47
+     49
     ],
     [
      "use",
-     59
+     53
     ],
     [
      "all",
-     69
+     60
     ],
     [
      "class.",
-     78
+     71
     ],
     [
      "A",
-     94
+     102
     ],
     [
      "basis",
-     99
+     106
     ],
     [
      "point",
-     113
+     118
     ],
     [
      "is",
-     128
-    ],
-    [
-     "one-hundredth",
-     135
-    ],
-    [
-     "of",
-     168
+     129
     ],
     [
      "one",
-     175
+     139
     ],
     [
-     "per",
-     184
+     "hundredth",
+     151
     ],
     [
-     "cent.",
-     194
+     "of",
+     167
+    ],
+    [
+     "one",
+     173
+    ],
+    [
+     "percent.",
+     182
     ],
     [
      "Fifty",
-     208
+     214
     ],
     [
      "basis",
-     222
+     221
     ],
     [
      "points",
-     236
+     233
     ],
     [
      "is",
-     253
+     242
     ],
     [
      "half",
-     260
+     253
     ],
     [
      "a",
-     272
+     263
     ],
     [
-     "per",
-     276
-    ],
-    [
-     "cent.",
-     286
+     "percent.",
+     269
     ]
    ]
   },
   {
    "id": "N001b",
    "speaker": "teacher",
-   "text": "And BPV, basis point value, is the rupees a bond book gains or loses when its yield moves by just one basis point.",
-   "start": 639,
-   "dur": 276,
+   "text": "And B-P-V, basis point value, is the rupees a bond book gains or loses when its yield moves by just one basis point.",
+   "start": 625,
+   "dur": 258,
    "hold": 0,
    "audio": null,
    "words": [
     [
      "And",
-     0
+     7
     ],
     [
      "BPV,",
-     10
+     14
     ],
     [
      "basis",
-     22
+     46
     ],
     [
      "point",
-     36
+     51
     ],
     [
      "value,",
-     50
+     61
     ],
     [
      "is",
-     67
+     83
     ],
     [
      "the",
-     74
+     91
     ],
     [
      "rupees",
-     84
+     97
     ],
     [
      "a",
-     101
+     109
     ],
     [
      "bond",
-     106
+     116
     ],
     [
      "book",
-     118
+     125
     ],
     [
      "gains",
@@ -451,47 +446,47 @@
     ],
     [
      "or",
-     144
+     142
     ],
     [
      "loses",
-     151
+     152
     ],
     [
      "when",
-     166
+     165
     ],
     [
      "its",
-     178
+     176
     ],
     [
      "yield",
-     187
+     182
     ],
     [
      "moves",
-     202
+     193
     ],
     [
      "by",
-     216
+     203
     ],
     [
      "just",
-     223
+     212
     ],
     [
      "one",
-     235
+     222
     ],
     [
      "basis",
-     245
+     236
     ],
     [
      "point.",
-     259
+     246
     ]
    ]
   },
@@ -499,8 +494,8 @@
    "id": "N001c",
    "speaker": "teacher",
    "text": "Yield is the yearly return a buyer earns on the price paid. Yield up, price down, always. So rising yields mean a bond book loses.",
-   "start": 925,
-   "dur": 300,
+   "start": 883,
+   "dur": 311,
    "hold": 0,
    "audio": null,
    "words": [
@@ -510,27 +505,27 @@
     ],
     [
      "is",
-     14
+     27
     ],
     [
      "the",
-     21
+     34
     ],
     [
      "yearly",
-     30
+     40
     ],
     [
      "return",
-     46
+     51
     ],
     [
      "a",
-     62
+     64
     ],
     [
      "buyer",
-     66
+     73
     ],
     [
      "earns",
@@ -538,242 +533,234 @@
     ],
     [
      "on",
-     94
+     91
     ],
     [
      "the",
-     101
+     99
     ],
     [
      "price",
-     110
+     103
     ],
     [
      "paid.",
-     124
+     112
     ],
     [
      "Yield",
-     137
+     142
     ],
     [
      "up,",
-     151
+     145
     ],
     [
      "price",
-     160
+     169
     ],
     [
      "down,",
-     174
+     172
     ],
     [
      "always.",
-     188
+     198
     ],
     [
      "So",
-     206
-    ],
-    [
-     "rising",
-     213
-    ],
-    [
-     "yields",
      229
     ],
     [
-     "mean",
-     245
+     "rising",
+     230
     ],
     [
-     "a",
+     "yields",
+     242
+    ],
+    [
+     "mean",
      256
     ],
     [
-     "bond",
-     261
+     "a",
+     265
     ],
     [
-     "book",
+     "bond",
      273
     ],
     [
+     "book",
+     278
+    ],
+    [
      "loses.",
-     284
+     286
     ]
    ]
   },
   {
    "id": "N002",
    "speaker": "teacher",
-   "text": "Now last class's homework: the ten-crore bond, MD four point five, yields up ten basis points.",
-   "start": 1236,
-   "dur": 192,
+   "text": "Now last class's homework: the ten-crore bond, M-D four point five, yields up ten basis points.",
+   "start": 1194,
+   "dur": 212,
    "hold": 150,
    "audio": null,
    "words": [
     [
      "Now",
-     0
+     13
     ],
     [
      "last",
-     8
+     15
     ],
     [
      "class's",
-     18
+     25
     ],
     [
-     "homework:",
-     34
+     "homework.",
+     38
     ],
     [
-     "the",
-     55
-    ],
-    [
-     "ten-crore",
-     63
-    ],
-    [
-     "bond,",
-     83
-    ],
-    [
-     "MD",
-     95
-    ],
-    [
-     "four",
-     101
-    ],
-    [
-     "point",
-     111
-    ],
-    [
-     "five,",
-     123
-    ],
-    [
-     "yields",
-     135
-    ],
-    [
-     "up",
-     150
+     "The",
+     62
     ],
     [
      "ten",
-     156
+     68
+    ],
+    [
+     "crore",
+     79
+    ],
+    [
+     "bond,",
+     86
+    ],
+    [
+     "MD",
+     109
+    ],
+    [
+     "4",
+     116
+    ],
+    [
+     ".5,",
+     125
+    ],
+    [
+     "yields",
+     151
+    ],
+    [
+     "up",
+     162
+    ],
+    [
+     "ten",
+     170
     ],
     [
      "basis",
-     164
+     181
     ],
     [
      "points.",
-     176
+     192
     ]
    ]
   },
   {
    "id": "N003",
    "speaker": "teacher",
-   "text": "MD, modified duration, says roughly how many per cent the price falls when the yield rises one per cent.",
-   "start": 1588,
-   "dur": 228,
+   "text": "M-D, modified duration, says roughly how many per cent the price falls when the yield rises one per cent.",
+   "start": 1556,
+   "dur": 201,
    "hold": 0,
    "audio": null,
    "words": [
     [
      "MD,",
-     0
-    ],
-    [
-     "modified",
      9
     ],
     [
+     "modified",
+     29
+    ],
+    [
      "duration,",
-     28
+     37
     ],
     [
      "says",
-     50
+     63
     ],
     [
      "roughly",
-     61
+     73
     ],
     [
      "how",
-     78
+     86
     ],
     [
      "many",
-     87
+     97
     ],
     [
-     "per",
-     98
-    ],
-    [
-     "cent",
-     106
+     "percent",
+     104
     ],
     [
      "the",
-     117
+     114
     ],
     [
      "price",
-     126
+     120
     ],
     [
      "falls",
-     139
+     128
     ],
     [
      "when",
-     152
+     141
     ],
     [
      "the",
-     163
+     151
     ],
     [
      "yield",
-     172
+     156
     ],
     [
      "rises",
-     185
+     165
     ],
     [
      "one",
-     198
+     178
     ],
     [
-     "per",
-     206
-    ],
-    [
-     "cent.",
-     215
+     "percent.",
+     189
     ]
    ]
   },
   {
    "id": "N004",
    "speaker": "teacher",
-   "text": "BPV is one thousand per crore, times four point five, times ten crore: forty-five thousand rupees. Ten basis points: four lakh fifty thousand.",
-   "start": 1827,
-   "dur": 276,
+   "text": "B-P-V is one thousand per crore, times four point five, times ten crore: forty-five thousand rupees. Ten basis points: four lakh fifty thousand.",
+   "start": 1757,
+   "dur": 270,
    "hold": 0,
    "audio": null,
    "words": [
@@ -783,91 +770,79 @@
     ],
     [
      "is",
-     8
+     37
     ],
     [
      "one",
-     14
+     43
     ],
     [
      "thousand",
-     21
+     52
     ],
     [
      "per",
-     39
+     61
     ],
     [
-     "crore,",
-     46
+     "crore",
+     75
     ],
     [
      "times",
-     60
+     85
     ],
     [
      "four",
-     71
+     101
     ],
     [
      "point",
-     81
+     110
     ],
     [
-     "five,",
-     93
-    ],
-    [
-     "times",
-     104
-    ],
-    [
-     "ten",
+     "five",
      116
     ],
     [
-     "crore:",
-     124
+     "times",
+     130
     ],
     [
-     "forty-five",
-     137
+     "ten",
+     145
+    ],
+    [
+     "crore.",
+     154
+    ],
+    [
+     "Forty",
+     179
+    ],
+    [
+     "five",
+     184
     ],
     [
      "thousand",
-     158
+     196
     ],
     [
      "rupees.",
-     176
+     208
     ],
     [
      "Ten",
-     191
+     236
     ],
     [
      "basis",
-     199
+     241
     ],
     [
-     "points:",
-     210
-    ],
-    [
-     "four",
-     226
-    ],
-    [
-     "lakh",
-     235
-    ],
-    [
-     "fifty",
-     245
-    ],
-    [
-     "thousand.",
-     257
+     "points,",
+     251
     ]
    ]
   },
@@ -875,110 +850,126 @@
    "id": "N004a",
    "speaker": "teacher",
    "text": "Why one thousand per crore? One crore times one basis point, zero point zero zero zero one, is one thousand rupees. That is the base.",
-   "start": 2113,
-   "dur": 300,
+   "start": 2027,
+   "dur": 351,
    "hold": 0,
    "audio": null,
    "words": [
     [
-     "Why",
-     0
-    ],
-    [
-     "one",
+     "four",
      9
     ],
     [
+     "lakh",
+     10
+    ],
+    [
+     "fifty",
+     17
+    ],
+    [
+     "thousand.",
+     26
+    ],
+    [
+     "Why",
+     56
+    ],
+    [
+     "one",
+     64
+    ],
+    [
      "thousand",
-     18
+     74
     ],
     [
      "per",
-     38
+     84
     ],
     [
      "crore?",
-     47
+     92
     ],
     [
      "One",
-     63
+     118
     ],
     [
      "crore",
-     72
+     122
     ],
     [
      "times",
-     85
+     133
     ],
     [
      "one",
-     99
+     146
     ],
     [
      "basis",
-     107
+     155
     ],
     [
      "point,",
-     121
+     167
     ],
     [
      "zero",
-     137
+     185
     ],
     [
      "point",
-     148
+     193
     ],
     [
      "zero",
-     161
+     203
     ],
     [
      "zero",
-     172
+     216
     ],
     [
      "zero",
-     184
+     230
     ],
     [
      "one,",
-     195
+     236
     ],
     [
      "is",
-     206
+     256
     ],
     [
      "one",
-     213
+     263
     ],
     [
      "thousand",
-     222
-    ],
-    [
-     "rupees.",
-     242
-    ],
-    [
-     "That",
-     260
-    ],
-    [
-     "is",
      271
     ],
     [
+     "rupees.",
+     282
+    ],
+    [
+     "That",
+     308
+    ],
+    [
+     "is",
+     316
+    ],
+    [
      "the",
-     278
+     324
     ],
     [
      "base.",
-     287
+     329
     ]
    ]
   },
@@ -986,94 +977,98 @@
    "id": "N005",
    "speaker": "teacher",
    "text": "One more from the risk module. A one-day Value at Risk at ninety-nine per cent: what does it tell the desk?",
-   "start": 2424,
-   "dur": 252,
+   "start": 2379,
+   "dur": 199,
    "hold": 90,
    "audio": null,
    "words": [
     [
      "One",
-     0
+     11
     ],
     [
      "more",
-     9
+     13
     ],
     [
      "from",
-     21
+     19
     ],
     [
      "the",
-     33
+     25
     ],
     [
      "risk",
-     42
+     30
     ],
     [
      "module.",
-     54
+     37
     ],
     [
      "A",
-     72
+     65
     ],
     [
-     "one-day",
-     77
+     "one",
+     71
     ],
     [
-     "Value",
-     96
+     "day",
+     79
     ],
     [
-     "at",
-     110
-    ],
-    [
-     "Risk",
-     117
+     "value",
+     85
     ],
     [
      "at",
+     95
+    ],
+    [
+     "risk",
+     102
+    ],
+    [
+     "at",
+     112
+    ],
+    [
+     "ninety",
+     119
+    ],
+    [
+     "nine",
      128
     ],
     [
-     "ninety-nine",
-     135
+     "percent.",
+     141
     ],
     [
-     "per",
-     163
-    ],
-    [
-     "cent:",
-     173
-    ],
-    [
-     "what",
-     187
+     "What",
+     165
     ],
     [
      "does",
-     198
+     171
     ],
     [
      "it",
-     210
+     176
     ],
     [
      "tell",
-     217
+     180
     ],
     [
      "the",
-     229
+     185
     ],
     [
      "desk?",
-     238
+     189
     ]
    ]
   },
@@ -1081,8 +1076,8 @@
    "id": "N006",
    "speaker": "teacher",
    "text": "The loss we don't expect to cross on ninety-nine days out of a hundred, in normal markets. Not the worst possible loss.",
-   "start": 2776,
-   "dur": 264,
+   "start": 2668,
+   "dur": 234,
    "hold": 0,
    "audio": null,
    "words": [
@@ -1092,87 +1087,91 @@
     ],
     [
      "loss",
-     9
+     17
     ],
     [
      "we",
-     20
-    ],
-    [
-     "don't",
      26
     ],
     [
+     "don't",
+     32
+    ],
+    [
      "expect",
-     40
+     44
     ],
     [
      "to",
-     55
+     53
     ],
     [
      "cross",
-     62
+     59
     ],
     [
      "on",
-     75
+     67
     ],
     [
-     "ninety-nine",
-     81
+     "ninety",
+     76
+    ],
+    [
+     "nine",
+     87
     ],
     [
      "days",
-     108
+     95
     ],
     [
      "out",
-     119
+     104
     ],
     [
      "of",
-     128
+     111
     ],
     [
      "a",
-     134
+     115
     ],
     [
-     "hundred,",
-     139
+     "hundred",
+     118
     ],
     [
      "in",
-     158
+     129
     ],
     [
      "normal",
-     165
+     142
     ],
     [
      "markets.",
-     180
+     151
     ],
     [
      "Not",
-     200
+     176
     ],
     [
      "the",
-     209
+     182
     ],
     [
      "worst",
-     218
+     188
     ],
     [
      "possible",
-     231
+     198
     ],
     [
      "loss.",
-     251
+     211
     ]
    ]
   },
@@ -1180,102 +1179,98 @@
    "id": "N007",
    "speaker": "teacher",
    "text": "Now the story. South Bank, Chennai. Meera is a dealer in the treasury, the department that manages the bank's money, bonds and currencies.",
-   "start": 3051,
-   "dur": 276,
+   "start": 2902,
+   "dur": 273,
    "hold": 0,
    "audio": null,
    "words": [
     [
      "Now",
-     0
+     10
     ],
     [
      "the",
-     8
+     10
     ],
     [
      "story.",
-     16
+     17
     ],
     [
-     "South",
-     30
-    ],
-    [
-     "Bank,",
-     42
+     "Southbank,",
+     50
     ],
     [
      "Chennai.",
-     54
+     67
     ],
     [
      "Meera",
-     71
+     99
     ],
     [
      "is",
-     83
-    ],
-    [
-     "a",
-     89
-    ],
-    [
-     "dealer",
-     93
-    ],
-    [
-     "in",
      107
     ],
     [
-     "the",
-     113
+     "a",
+     115
     ],
     [
-     "treasury,",
-     121
+     "dealer",
+     120
+    ],
+    [
+     "in",
+     128
     ],
     [
      "the",
-     141
+     135
+    ],
+    [
+     "treasury.",
+     139
+    ],
+    [
+     "The",
+     162
     ],
     [
      "department",
-     149
+     164
     ],
     [
      "that",
-     171
+     175
     ],
     [
      "manages",
-     181
+     184
     ],
     [
      "the",
-     197
+     196
     ],
     [
      "bank's",
-     205
+     202
     ],
     [
      "money,",
-     218
+     213
     ],
     [
      "bonds",
-     232
+     233
     ],
     [
      "and",
-     244
+     238
     ],
     [
      "currencies.",
-     252
+     249
     ]
    ]
   },
@@ -1283,86 +1278,86 @@
    "id": "N007a",
    "speaker": "teacher",
    "text": "She holds government bonds, G-secs, to trade. By noon her book is two crore down. All numbers are illustrative.",
-   "start": 3337,
-   "dur": 228,
+   "start": 3175,
+   "dur": 248,
    "hold": 0,
    "audio": null,
    "words": [
     [
      "She",
-     0
+     11
     ],
     [
      "holds",
-     8
+     12
     ],
     [
      "government",
-     20
+     23
     ],
     [
      "bonds,",
-     43
+     36
     ],
     [
-     "G-secs,",
-     57
+     "GSEX,",
+     62
     ],
     [
      "to",
-     73
+     76
     ],
     [
      "trade.",
-     79
+     82
     ],
     [
      "By",
-     94
+     104
     ],
     [
-     "noon",
-     100
+     "noon,",
+     109
     ],
     [
      "her",
-     110
-    ],
-    [
-     "book",
-     118
-    ],
-    [
-     "is",
      128
     ],
     [
-     "two",
+     "book",
      134
     ],
     [
-     "crore",
+     "is",
      142
     ],
     [
+     "two",
+     150
+    ],
+    [
+     "crore",
+     160
+    ],
+    [
      "down.",
-     155
+     169
     ],
     [
      "All",
-     167
+     196
     ],
     [
      "numbers",
-     175
+     201
     ],
     [
      "are",
-     191
+     212
     ],
     [
      "illustrative.",
-     199
+     220
     ]
    ]
   },
@@ -1370,34 +1365,34 @@
    "id": "N008",
    "speaker": "teacher",
    "text": "Last class's question: who stops her, and at what number? Does Meera decide? Does the Reserve Bank set it?",
-   "start": 3576,
-   "dur": 228,
+   "start": 3423,
+   "dur": 207,
    "hold": 90,
    "audio": null,
    "words": [
     [
      "Last",
-     0
+     10
     ],
     [
      "class's",
-     11
+     14
     ],
     [
-     "question:",
+     "question.",
      28
     ],
     [
-     "who",
-     49
+     "Who",
+     56
     ],
     [
      "stops",
-     58
+     60
     ],
     [
-     "her,",
-     70
+     "her",
+     71
     ],
     [
      "and",
@@ -1405,51 +1400,51 @@
     ],
     [
      "at",
-     89
+     91
     ],
     [
      "what",
-     96
+     94
     ],
     [
      "number?",
-     107
+     101
     ],
     [
      "Does",
-     124
+     112
     ],
     [
      "Meera",
-     134
+     130
     ],
     [
      "decide?",
-     147
+     140
     ],
     [
      "Does",
-     164
+     163
     ],
     [
      "the",
-     175
+     166
     ],
     [
      "Reserve",
-     183
+     170
     ],
     [
      "Bank",
-     200
+     181
     ],
     [
      "set",
-     211
+     188
     ],
     [
      "it?",
-     219
+     195
     ]
    ]
   },
@@ -1457,70 +1452,74 @@
    "id": "N009",
    "speaker": "teacher",
    "text": "This matters for marks: stop-loss and Value at Risk come up in almost every exam.",
-   "start": 3904,
-   "dur": 180,
+   "start": 3720,
+   "dur": 173,
    "hold": 0,
    "audio": null,
    "words": [
     [
      "This",
-     0
+     6
     ],
     [
      "matters",
-     11
+     12
     ],
     [
      "for",
-     29
+     23
     ],
     [
-     "marks:",
-     37
+     "marks.",
+     32
     ],
     [
-     "stop-loss",
-     53
+     "Stop",
+     64
+    ],
+    [
+     "loss",
+     64
     ],
     [
      "and",
-     75
+     71
     ],
     [
-     "Value",
-     83
+     "value",
+     81
     ],
     [
      "at",
-     97
+     90
     ],
     [
-     "Risk",
-     103
+     "risk",
+     96
     ],
     [
      "come",
-     114
+     106
     ],
     [
      "up",
-     125
+     114
     ],
     [
      "in",
-     132
+     119
     ],
     [
      "almost",
-     138
+     123
     ],
     [
      "every",
-     154
+     134
     ],
     [
      "exam.",
-     167
+     150
     ]
    ]
   },
@@ -1528,62 +1527,62 @@
    "id": "N010",
    "speaker": "teacher",
    "text": "Why does treasury risk worry management, and what fence goes round the desk?",
-   "start": 4125,
-   "dur": 156,
+   "start": 3892,
+   "dur": 140,
    "hold": 0,
    "audio": null,
    "words": [
     [
      "Why",
-     0
+     10
     ],
     [
      "does",
-     8
+     10
     ],
     [
      "treasury",
-     18
+     17
     ],
     [
      "risk",
-     36
+     27
     ],
     [
      "worry",
-     47
+     44
     ],
     [
-     "management,",
-     59
+     "management",
+     52
     ],
     [
      "and",
-     83
+     70
     ],
     [
      "what",
-     91
+     82
     ],
     [
      "fence",
-     101
+     89
     ],
     [
      "goes",
-     113
+     102
     ],
     [
      "round",
-     124
+     110
     ],
     [
      "the",
-     136
+     117
     ],
     [
      "desk?",
-     144
+     123
     ]
    ]
   },
@@ -1591,14 +1590,14 @@
    "id": "N011",
    "speaker": "teacher",
    "text": "Three reasons. A few dealers make huge deals, often with borrowed money, which we call leverage. And losses come fast and cannot be undone.",
-   "start": 4291,
-   "dur": 288,
+   "start": 4032,
+   "dur": 283,
    "hold": 0,
    "audio": null,
    "words": [
     [
      "Three",
-     0
+     7
     ],
     [
      "reasons.",
@@ -1606,15 +1605,15 @@
     ],
     [
      "A",
-     31
+     42
     ],
     [
      "few",
-     35
+     42
     ],
     [
      "dealers",
-     43
+     51
     ],
     [
      "make",
@@ -1622,75 +1621,75 @@
     ],
     [
      "huge",
-     70
+     72
     ],
     [
      "deals,",
-     80
+     84
     ],
     [
      "often",
-     95
+     108
     ],
     [
      "with",
-     107
+     114
     ],
     [
      "borrowed",
-     117
+     123
     ],
     [
      "money,",
-     136
+     132
     ],
     [
      "which",
-     150
+     152
     ],
     [
      "we",
-     163
+     155
     ],
     [
      "call",
-     169
+     162
     ],
     [
      "leverage.",
-     179
+     171
     ],
     [
      "And",
-     200
+     201
     ],
     [
      "losses",
-     208
+     205
     ],
     [
      "come",
-     222
+     214
     ],
     [
      "fast",
-     232
+     225
     ],
     [
      "and",
-     243
+     237
     ],
     [
      "cannot",
-     251
+     249
     ],
     [
      "be",
-     265
+     257
     ],
     [
      "undone.",
-     272
+     265
     ]
    ]
   },
@@ -1698,90 +1697,90 @@
    "id": "N012",
    "speaker": "teacher",
    "text": "On a loan, the most a bank can lose is principal plus interest. A trading loss has no such limit.",
-   "start": 4590,
-   "dur": 240,
+   "start": 4316,
+   "dur": 194,
    "hold": 0,
    "audio": null,
    "words": [
     [
      "On",
-     0
+     6
     ],
     [
      "a",
-     7
+     11
     ],
     [
      "loan,",
-     12
+     17
     ],
     [
      "the",
-     27
+     30
     ],
     [
      "most",
-     37
+     35
     ],
     [
      "a",
-     49
+     45
     ],
     [
      "bank",
-     54
+     50
     ],
     [
      "can",
-     66
+     56
     ],
     [
      "lose",
-     76
+     63
     ],
     [
      "is",
-     88
+     70
     ],
     [
      "principal",
-     96
+     79
     ],
     [
      "plus",
-     120
+     95
     ],
     [
      "interest.",
-     132
+     105
     ],
     [
      "A",
-     157
+     134
     ],
     [
      "trading",
-     162
+     140
     ],
     [
      "loss",
-     181
+     149
     ],
     [
      "has",
-     193
+     159
     ],
     [
      "no",
-     203
+     168
     ],
     [
      "such",
-     211
+     177
     ],
     [
      "limit.",
-     223
+     185
     ]
    ]
   },
@@ -1789,8 +1788,8 @@
    "id": "N012a",
    "speaker": "teacher",
    "text": "Which risk is biggest on a treasury desk? Market risk, because prices move every minute.",
-   "start": 4840,
-   "dur": 180,
+   "start": 4510,
+   "dur": 189,
    "hold": 0,
    "audio": null,
    "words": [
@@ -1800,59 +1799,59 @@
     ],
     [
      "risk",
-     12
+     19
     ],
     [
      "is",
-     22
+     29
     ],
     [
      "biggest",
-     28
+     37
     ],
     [
      "on",
-     44
+     47
     ],
     [
      "a",
-     51
+     56
     ],
     [
      "treasury",
-     55
+     61
     ],
     [
      "desk?",
-     73
+     67
     ],
     [
      "Market",
-     85
+     98
     ],
     [
      "risk,",
-     99
+     102
     ],
     [
      "because",
-     111
+     128
     ],
     [
      "prices",
-     127
+     130
     ],
     [
      "move",
-     142
+     141
     ],
     [
      "every",
-     152
+     153
     ],
     [
      "minute.",
-     164
+     169
     ]
    ]
   },
@@ -1860,90 +1859,90 @@
    "id": "N013",
    "speaker": "teacher",
    "text": "Three kinds of control: who does what, limits for each party, and how big a position or loss to allow.",
-   "start": 5031,
-   "dur": 240,
+   "start": 4698,
+   "dur": 199,
    "hold": 0,
    "audio": null,
    "words": [
     [
      "Three",
-     0
+     8
     ],
     [
      "kinds",
-     14
+     12
     ],
     [
      "of",
-     28
+     20
     ],
     [
-     "control:",
-     35
+     "control.",
+     27
     ],
     [
-     "who",
-     56
+     "Who",
+     52
     ],
     [
      "does",
-     65
+     56
     ],
     [
      "what,",
-     77
+     62
     ],
     [
      "limits",
-     91
+     81
     ],
     [
      "for",
-     107
+     88
     ],
     [
      "each",
-     117
+     97
     ],
     [
-     "party,",
-     128
+     "party",
+     103
     ],
     [
      "and",
-     144
+     115
     ],
     [
      "how",
-     154
+     129
     ],
     [
      "big",
-     163
+     136
     ],
     [
      "a",
-     172
+     145
     ],
     [
      "position",
-     177
+     150
     ],
     [
      "or",
-     198
+     160
     ],
     [
      "loss",
-     205
+     169
     ],
     [
      "to",
-     217
+     176
     ],
     [
      "allow.",
-     224
+     184
     ]
    ]
   },
@@ -1951,145 +1950,149 @@
    "id": "N014",
    "speaker": "teacher",
    "text": "The first control is the three offices you met in the dealing room. Quick: who confirms a deal with the other bank?",
-   "start": 5281,
-   "dur": 264,
+   "start": 4897,
+   "dur": 190,
    "hold": 90,
    "audio": null,
    "words": [
     [
      "The",
-     0
+     6
     ],
     [
      "first",
-     9
+     10
     ],
     [
      "control",
-     23
+     18
     ],
     [
      "is",
-     41
+     31
     ],
     [
      "the",
-     48
+     39
     ],
     [
      "three",
-     57
+     45
     ],
     [
      "offices",
-     71
+     52
     ],
     [
      "you",
-     89
+     63
     ],
     [
      "met",
-     98
+     71
     ],
     [
      "in",
-     107
+     76
     ],
     [
      "the",
-     114
+     83
     ],
     [
      "dealing",
-     123
+     87
     ],
     [
      "room.",
-     141
+     94
     ],
     [
-     "Quick:",
-     155
+     "Quick,",
+     117
     ],
     [
      "who",
-     171
+     133
     ],
     [
      "confirms",
-     180
+     136
     ],
     [
      "a",
-     200
+     149
     ],
     [
      "deal",
-     205
+     155
     ],
     [
      "with",
-     216
+     160
     ],
     [
      "the",
-     228
+     165
     ],
     [
      "other",
-     237
+     169
     ],
     [
      "bank?",
-     250
+     175
     ]
    ]
   },
   {
    "id": "N015",
    "speaker": "teacher",
-   "text": "Back Office, independently. Front Office makes the deal. Mid-Office measures the risk and reports to ALCO, never to the treasury head.",
-   "start": 5646,
-   "dur": 252,
+   "text": "Back Office, independently. Front Office makes the deal. Mid-Office measures the risk and reports to A-L-C-O, never to the treasury head.",
+   "start": 5177,
+   "dur": 253,
    "hold": 0,
    "audio": null,
    "words": [
     [
      "Back",
-     0
+     7
     ],
     [
-     "Office,",
-     9
+     "office,",
+     11
     ],
     [
      "independently.",
-     24
+     31
     ],
     [
      "Front",
-     52
+     66
     ],
     [
-     "Office",
-     63
+     "office",
+     69
     ],
     [
      "makes",
-     77
+     79
     ],
     [
      "the",
-     88
+     89
     ],
     [
      "deal.",
      95
     ],
     [
-     "Mid-Office",
-     106
+     "Mid",
+     118
+    ],
+    [
+     "office",
+     119
     ],
     [
      "measures",
@@ -2097,56 +2100,56 @@
     ],
     [
      "the",
-     144
+     142
     ],
     [
      "risk",
-     151
+     149
     ],
     [
      "and",
-     161
+     156
     ],
     [
      "reports",
-     168
+     163
     ],
     [
      "to",
-     183
+     174
     ],
     [
      "ALCO,",
-     189
+     182
     ],
     [
      "never",
-     200
+     215
     ],
     [
      "to",
-     211
+     220
     ],
     [
      "the",
-     217
+     228
     ],
     [
      "treasury",
-     224
+     233
     ],
     [
      "head.",
-     241
+     242
     ]
    ]
   },
   {
    "id": "N015a",
    "speaker": "teacher",
-   "text": "ALCO is the Asset Liability Committee of senior managers. Mid-Office reports there, so no dealer can hide a loss.",
-   "start": 5908,
-   "dur": 228,
+   "text": "A-L-C-O is the Asset Liability Committee of senior managers. Mid-Office reports there, so no dealer can hide a loss.",
+   "start": 5430,
+   "dur": 242,
    "hold": 0,
    "audio": null,
    "words": [
@@ -2156,75 +2159,79 @@
     ],
     [
      "is",
-     10
+     31
     ],
     [
      "the",
-     16
+     38
     ],
     [
-     "Asset",
-     24
+     "asset",
+     44
     ],
     [
-     "Liability",
-     36
+     "liability",
+     55
     ],
     [
-     "Committee",
-     56
+     "committee",
+     70
     ],
     [
      "of",
-     76
+     83
     ],
     [
      "senior",
-     82
-    ],
-    [
-     "managers.",
      96
     ],
     [
-     "Mid-Office",
-     116
+     "managers.",
+     104
+    ],
+    [
+     "Mid",
+     139
+    ],
+    [
+     "office",
+     140
     ],
     [
      "reports",
-     138
+     146
     ],
     [
      "there,",
-     154
+     161
     ],
     [
      "so",
-     168
-    ],
-    [
-     "no",
-     174
-    ],
-    [
-     "dealer",
      180
     ],
     [
+     "no",
+     187
+    ],
+    [
+     "dealer",
+     198
+    ],
+    [
      "can",
-     194
+     206
     ],
     [
      "hide",
-     202
+     213
     ],
     [
      "a",
-     212
+     221
     ],
     [
      "loss.",
-     216
+     226
     ]
    ]
   },
@@ -2232,54 +2239,58 @@
    "id": "N016",
    "speaker": "teacher",
    "text": "What is a stop-loss? A loss amount fixed in advance. When the loss reaches it, the position must be cut, like a fuse blowing.",
-   "start": 6147,
-   "dur": 288,
+   "start": 5671,
+   "dur": 262,
    "hold": 0,
    "audio": null,
    "words": [
     [
      "What",
-     0
+     8
     ],
     [
      "is",
-     11
+     12
     ],
     [
      "a",
-     18
+     17
     ],
     [
-     "stop-loss?",
-     23
+     "stop",
+     22
+    ],
+    [
+     "loss?",
+     31
     ],
     [
      "A",
-     48
+     54
     ],
     [
      "loss",
-     53
+     57
     ],
     [
      "amount",
-     64
+     66
     ],
     [
      "fixed",
-     80
+     75
     ],
     [
      "in",
-     94
+     88
     ],
     [
      "advance.",
-     101
+     99
     ],
     [
      "When",
-     121
+     130
     ],
     [
      "the",
@@ -2287,51 +2298,51 @@
     ],
     [
      "loss",
-     142
+     138
     ],
     [
      "reaches",
-     153
+     144
     ],
     [
      "it,",
-     171
+     156
     ],
     [
      "the",
-     181
+     174
     ],
     [
      "position",
-     190
+     175
     ],
     [
      "must",
-     210
+     188
     ],
     [
      "be",
-     222
+     200
     ],
     [
      "cut,",
-     229
+     210
     ],
     [
      "like",
-     240
+     226
     ],
     [
      "a",
-     251
+     232
     ],
     [
      "fuse",
-     256
+     236
     ],
     [
      "blowing.",
-     267
+     244
     ]
    ]
   },
@@ -2339,50 +2350,54 @@
    "id": "N017",
    "speaker": "teacher",
    "text": "So, who sets Meera's stop-loss, and the forex desk's limits?",
-   "start": 6445,
-   "dur": 120,
+   "start": 5934,
+   "dur": 125,
    "hold": 90,
    "audio": null,
    "words": [
     [
      "So,",
-     0
+     9
     ],
     [
      "who",
-     8
+     22
     ],
     [
      "sets",
-     16
+     29
     ],
     [
      "Meera's",
-     26
+     39
     ],
     [
-     "stop-loss,",
-     41
+     "stop",
+     57
     ],
     [
-     "and",
+     "loss",
      63
     ],
     [
+     "and",
+     70
+    ],
+    [
      "the",
-     71
+     82
     ],
     [
      "forex",
-     79
+     86
     ],
     [
      "desk's",
-     90
+     96
     ],
     [
      "limits?",
-     104
+     111
     ]
    ]
   },
@@ -2390,74 +2405,74 @@
    "id": "N018",
    "speaker": "teacher",
    "text": "Not the Reserve Bank, and never the dealer. Both answers are common, and both are wrong.",
-   "start": 6666,
-   "dur": 192,
+   "start": 6149,
+   "dur": 180,
    "hold": 0,
    "audio": null,
    "words": [
     [
      "Not",
-     0
+     8
     ],
     [
      "the",
-     9
+     15
     ],
     [
      "Reserve",
-     17
+     20
     ],
     [
-     "Bank,",
-     35
+     "Bank",
+     27
     ],
     [
      "and",
-     47
+     36
     ],
     [
      "never",
-     56
+     51
     ],
     [
      "the",
-     69
+     65
     ],
     [
      "dealer.",
-     78
+     73
     ],
     [
      "Both",
-     95
+     94
     ],
     [
      "answers",
-     106
+     102
     ],
     [
      "are",
-     123
+     112
     ],
     [
-     "common,",
-     132
+     "common",
+     120
     ],
     [
      "and",
-     149
+     129
     ],
     [
      "both",
-     157
+     144
     ],
     [
      "are",
-     168
+     156
     ],
     [
      "wrong.",
-     177
+     167
     ]
    ]
   },
@@ -2465,8 +2480,8 @@
    "id": "N019",
    "speaker": "teacher",
    "text": "The Board of Directors sets policy and risk limits. Its Risk Management Committee, a committee of directors, approves market-risk limits and stop-loss triggers every year.",
-   "start": 6868,
-   "dur": 300,
+   "start": 6329,
+   "dur": 335,
    "hold": 0,
    "audio": null,
    "words": [
@@ -2475,100 +2490,108 @@
      0
     ],
     [
-     "Board",
-     7
+     "board",
+     18
     ],
     [
      "of",
-     17
+     28
     ],
     [
-     "Directors",
-     23
+     "directors",
+     33
     ],
     [
      "sets",
-     40
-    ],
-    [
-     "policy",
      49
     ],
     [
+     "policy",
+     59
+    ],
+    [
      "and",
-     61
+     73
     ],
     [
      "risk",
-     68
+     86
     ],
     [
      "limits.",
-     77
+     94
     ],
     [
      "Its",
-     91
+     122
     ],
     [
-     "Risk",
-     98
+     "risk",
+     124
     ],
     [
-     "Management",
-     106
+     "management",
+     134
     ],
     [
-     "Committee,",
-     126
-    ],
-    [
-     "a",
-     145
-    ],
-    [
-     "committee",
+     "committee,",
      148
     ],
     [
-     "of",
-     166
-    ],
-    [
-     "directors,",
+     "a",
      171
     ],
     [
-     "approves",
-     190
+     "committee",
+     175
     ],
     [
-     "market-risk",
-     206
+     "of",
+     181
+    ],
+    [
+     "directors,",
+     188
+    ],
+    [
+     "approves",
+     214
+    ],
+    [
+     "market",
+     229
+    ],
+    [
+     "risk",
+     242
     ],
     [
      "limits",
-     227
+     252
     ],
     [
      "and",
-     239
+     262
     ],
     [
-     "stop-loss",
-     246
+     "stop",
+     271
+    ],
+    [
+     "loss",
+     281
     ],
     [
      "triggers",
-     263
+     286
     ],
     [
      "every",
-     279
+     298
     ],
     [
      "year.",
-     290
+     316
     ]
    ]
   },
@@ -2576,46 +2599,50 @@
    "id": "N019a",
    "speaker": "teacher",
    "text": "Farhan in Mid-Office, not Meera, watches that number. When it is hit, the position is cut or escalated.",
-   "start": 7179,
-   "dur": 216,
+   "start": 6664,
+   "dur": 212,
    "hold": 0,
    "audio": null,
    "words": [
     [
      "Farhan",
-     0
+     8
     ],
     [
      "in",
-     15
+     17
     ],
     [
-     "Mid-Office,",
-     21
+     "mid",
+     24
+    ],
+    [
+     "office,",
+     32
     ],
     [
      "not",
-     46
-    ],
-    [
-     "Meera,",
      54
     ],
     [
+     "Meera,",
+     60
+    ],
+    [
      "watches",
-     69
+     79
     ],
     [
      "that",
-     85
+     89
     ],
     [
      "number.",
-     96
+     97
     ],
     [
      "When",
-     112
+     119
     ],
     [
      "it",
@@ -2623,139 +2650,135 @@
     ],
     [
      "is",
-     129
+     127
     ],
     [
      "hit,",
-     135
+     131
     ],
     [
      "the",
-     145
+     147
     ],
     [
      "position",
-     154
+     149
     ],
     [
      "is",
-     172
+     158
     ],
     [
      "cut",
-     179
+     166
     ],
     [
      "or",
-     187
+     175
     ],
     [
      "escalated.",
-     193
+     188
     ]
    ]
   },
   {
    "id": "N019e",
    "speaker": "teacher",
-   "text": "Now the number, slowly, because this sum is asked often. Step one: BPV is one thousand, times MD, times the crores.",
-   "start": 7405,
-   "dur": 252,
+   "text": "Now the number, slowly, because this sum is asked often. Step one: B-P-V is one thousand, times M-D, times the crores.",
+   "start": 6876,
+   "dur": 273,
    "hold": 0,
    "audio": null,
    "words": [
     [
      "Now",
-     0
+     8
     ],
     [
      "the",
-     9
+     14
     ],
     [
      "number,",
-     17
+     20
     ],
     [
      "slowly,",
-     35
+     40
     ],
     [
      "because",
-     52
+     61
     ],
     [
      "this",
-     70
+     67
     ],
     [
      "sum",
-     80
+     75
     ],
     [
      "is",
-     89
+     83
     ],
     [
      "asked",
-     96
+     92
     ],
     [
      "often.",
-     109
+     104
     ],
     [
      "Step",
-     124
-    ],
-    [
-     "one:",
      135
     ],
     [
+     "one,",
+     138
+    ],
+    [
      "BPV",
-     146
+     164
     ],
     [
      "is",
-     154
+     179
     ],
     [
-     "one",
-     161
-    ],
-    [
-     "thousand,",
-     169
+     "1000",
+     187
     ],
     [
      "times",
-     191
+     209
     ],
     [
-     "MD,",
-     204
+     "MD",
+     225
     ],
     [
      "times",
-     213
+     241
     ],
     [
      "the",
-     226
+     257
     ],
     [
-     "crores.",
-     235
+     "crows.",
+     265
     ]
    ]
   },
   {
    "id": "N019f",
    "speaker": "teacher",
-   "text": "Step two: stop-loss divided by BPV. That gives the basis points the yield can rise before the fuse blows.",
-   "start": 7668,
-   "dur": 228,
+   "text": "Step two: stop-loss divided by B-P-V. That gives the basis points the yield can rise before the fuse blows.",
+   "start": 7149,
+   "dur": 242,
    "hold": 0,
    "audio": null,
    "words": [
@@ -2764,91 +2787,95 @@
      0
     ],
     [
-     "two:",
-     11
-    ],
-    [
-     "stop-loss",
+     "two,",
      22
     ],
     [
+     "stop",
+     49
+    ],
+    [
+     "loss",
+     52
+    ],
+    [
      "divided",
-     43
+     61
     ],
     [
      "by",
-     60
+     79
     ],
     [
      "BPV.",
-     67
+     91
     ],
     [
      "That",
-     77
+     116
     ],
     [
      "gives",
-     88
+     122
     ],
     [
      "the",
-     101
+     128
     ],
     [
      "basis",
-     110
+     135
     ],
     [
      "points",
-     123
+     145
     ],
     [
      "the",
-     138
+     156
     ],
     [
      "yield",
-     146
+     164
     ],
     [
      "can",
-     159
+     173
     ],
     [
      "rise",
-     168
+     180
     ],
     [
      "before",
-     179
+     190
     ],
     [
      "the",
-     194
+     206
     ],
     [
      "fuse",
-     202
+     213
     ],
     [
      "blows.",
-     213
+     221
     ]
    ]
   },
   {
    "id": "N019b",
    "speaker": "teacher",
-   "text": "Your turn. Meera's book is one hundred crore at MD five; her stop-loss is two crore. How many basis points to the trigger?",
-   "start": 7906,
-   "dur": 276,
+   "text": "Your turn. Meera's book is one hundred crore at M-D five; her stop-loss is two crore. How many basis points to the trigger?",
+   "start": 7391,
+   "dur": 249,
    "hold": 450,
    "audio": null,
    "words": [
     [
      "Your",
-     0
+     7
     ],
     [
      "turn.",
@@ -2856,199 +2883,187 @@
     ],
     [
      "Meera's",
-     25
+     35
     ],
     [
      "book",
-     43
+     44
     ],
     [
      "is",
-     54
+     49
     ],
     [
-     "one",
-     61
-    ],
-    [
-     "hundred",
-     70
+     "100",
+     57
     ],
     [
      "crore",
-     88
+     76
     ],
     [
      "at",
-     101
+     85
     ],
     [
-     "MD",
-     108
+     "MD5.",
+     95
     ],
     [
-     "five;",
-     114
-    ],
-    [
-     "her",
+     "Her",
      128
     ],
     [
-     "stop-loss",
-     137
+     "stop",
+     133
+    ],
+    [
+     "loss",
+     142
     ],
     [
      "is",
-     159
+     148
     ],
     [
-     "two",
-     166
+     "2",
+     157
     ],
     [
      "crore.",
-     175
+     166
     ],
     [
      "How",
-     191
+     187
     ],
     [
      "many",
-     200
+     191
     ],
     [
      "basis",
-     211
+     198
     ],
     [
      "points",
-     224
+     211
     ],
     [
      "to",
-     240
+     220
     ],
     [
      "the",
-     247
+     228
     ],
     [
      "trigger?",
-     256
+     232
     ]
    ]
   },
   {
    "id": "N019c",
    "speaker": "teacher",
-   "text": "BPV: one thousand, times five, times one hundred: five lakh. Two crore over five lakh: forty basis points. At forty, Farhan stops her.",
-   "start": 8643,
-   "dur": 276,
+   "text": "B-P-V: one thousand, times five, times one hundred: five lakh. Two crore over five lakh: forty basis points. At forty, Farhan stops her.",
+   "start": 8090,
+   "dur": 314,
    "hold": 0,
    "audio": null,
    "words": [
     [
-     "BPV:",
-     0
+     "BPV.",
+     9
     ],
     [
-     "one",
-     10
-    ],
-    [
-     "thousand,",
-     18
+     "1000",
+     46
     ],
     [
      "times",
-     39
+     46
     ],
     [
-     "five,",
-     51
+     "5",
+     66
     ],
     [
      "times",
-     63
+     79
     ],
     [
-     "one",
-     76
+     "100.",
+     92
     ],
     [
-     "hundred:",
-     84
-    ],
-    [
-     "five",
-     102
+     "5",
+     127
     ],
     [
      "lakh.",
-     112
+     132
     ],
     [
-     "Two",
-     125
+     "2",
+     153
     ],
     [
      "crore",
-     133
+     159
     ],
     [
      "over",
-     145
+     168
     ],
     [
-     "five",
-     155
-    ],
-    [
-     "lakh:",
-     166
-    ],
-    [
-     "forty",
+     "5",
      178
     ],
     [
+     "lakh.",
+     187
+    ],
+    [
+     "40",
+     213
+    ],
+    [
      "basis",
-     190
-    ],
-    [
-     "points.",
-     202
-    ],
-    [
-     "At",
      219
     ],
     [
-     "forty,",
-     225
+     "points.",
+     231
+    ],
+    [
+     "At",
+     255
+    ],
+    [
+     "40,",
+     260
     ],
     [
      "Farhan",
-     239
+     286
     ],
     [
      "stops",
-     254
+     294
     ],
     [
      "her.",
-     266
+     303
     ]
    ]
   },
   {
    "id": "N019d",
    "speaker": "teacher",
-   "text": "If you got four, your BPV is ten times too big: a basis point is zero point zero one per cent, not zero point one.",
-   "start": 8930,
-   "dur": 300,
+   "text": "If you got four, your B-P-V is ten times too big: a basis point is zero point zero one per cent, not zero point one.",
+   "start": 8404,
+   "dur": 261,
    "hold": 0,
    "audio": null,
    "words": [
@@ -3058,47 +3073,47 @@
     ],
     [
      "you",
-     8
+     13
     ],
     [
      "got",
-     18
+     17
     ],
     [
-     "four,",
-     29
+     "4,",
+     22
     ],
     [
      "your",
-     44
+     41
     ],
     [
      "BPV",
-     57
+     49
     ],
     [
      "is",
-     68
+     64
     ],
     [
-     "ten",
-     76
+     "10",
+     73
     ],
     [
      "times",
-     86
+     84
     ],
     [
      "too",
-     102
+     94
     ],
     [
-     "big:",
-     112
+     "big.",
+     104
     ],
     [
-     "a",
-     125
+     "A",
+     126
     ],
     [
      "basis",
@@ -3106,204 +3121,188 @@
     ],
     [
      "point",
-     146
+     139
     ],
     [
      "is",
-     162
+     149
     ],
     [
-     "zero",
+     "0",
+     158
+    ],
+    [
+     ".01%,",
      170
     ],
     [
-     "point",
-     183
-    ],
-    [
-     "zero",
-     198
-    ],
-    [
-     "one",
-     211
-    ],
-    [
-     "per",
-     222
-    ],
-    [
-     "cent,",
-     232
-    ],
-    [
      "not",
-     248
+     214
     ],
     [
-     "zero",
-     258
+     "0",
+     227
     ],
     [
-     "point",
-     271
-    ],
-    [
-     "one.",
-     287
+     ".1.",
+     238
     ]
    ]
   },
   {
    "id": "N019g",
    "speaker": "teacher",
-   "text": "One more, quickly. BPV four lakh, stop-loss one crore. Basis points?",
-   "start": 9240,
-   "dur": 132,
+   "text": "One more, quickly. B-P-V four lakh, stop-loss one crore. Basis points?",
+   "start": 8665,
+   "dur": 158,
    "hold": 240,
    "audio": null,
    "words": [
     [
      "One",
-     0
+     4
     ],
     [
      "more,",
-     8
+     10
     ],
     [
      "quickly.",
-     19
+     23
     ],
     [
      "BPV",
-     36
+     50
     ],
     [
-     "four",
-     44
+     "4",
+     59
     ],
     [
-     "lakh,",
-     54
+     "lakh.",
+     69
     ],
     [
-     "stop-loss",
-     65
+     "Stop",
+     88
     ],
     [
-     "one",
-     84
+     "loss",
+     91
+    ],
+    [
+     "1",
+     98
     ],
     [
      "crore.",
-     92
+     112
     ],
     [
      "Basis",
-     105
+     134
     ],
     [
      "points?",
-     117
+     143
     ]
    ]
   },
   {
    "id": "N019h",
    "speaker": "teacher",
-   "text": "Twenty-five. One crore divided by four lakh. Bigger BPV means the fuse blows sooner.",
-   "start": 9622,
-   "dur": 168,
+   "text": "Twenty-five. One crore divided by four lakh. Bigger B-P-V means the fuse blows sooner.",
+   "start": 9062,
+   "dur": 188,
    "hold": 0,
    "audio": null,
    "words": [
     [
-     "Twenty-five.",
-     0
+     "25.",
+     8
     ],
     [
-     "One",
-     26
+     "1",
+     36
     ],
     [
      "crore",
-     34
-    ],
-    [
-     "divided",
      45
     ],
     [
-     "by",
-     61
+     "divided",
+     54
     ],
     [
-     "four",
+     "by",
      67
     ],
     [
-     "lakh.",
+     "4",
      77
     ],
     [
+     "lakh.",
+     85
+    ],
+    [
      "Bigger",
-     89
+     107
     ],
     [
      "BPV",
-     103
+     114
     ],
     [
      "means",
-     111
-    ],
-    [
-     "the",
-     123
-    ],
-    [
-     "fuse",
      130
     ],
     [
+     "the",
+     138
+    ],
+    [
+     "fuse",
+     146
+    ],
+    [
      "blows",
-     140
+     155
     ],
     [
      "sooner.",
-     152
+     167
     ]
    ]
   },
   {
    "id": "N020",
    "speaker": "teacher",
-   "text": "The forex desk has two limits of its own. First, NOOPL, the Net Overnight Open Position Limit.",
-   "start": 9801,
-   "dur": 204,
+   "text": "The forex desk has two limits of its own. First, N-O-O-P-L, the Net Overnight Open Position Limit.",
+   "start": 9250,
+   "dur": 225,
    "hold": 0,
    "audio": null,
    "words": [
     [
      "The",
-     0
+     7
     ],
     [
-     "forex",
-     9
+     "Forex",
+     11
     ],
     [
      "desk",
-     21
+     24
     ],
     [
      "has",
-     32
+     30
     ],
     [
      "two",
-     41
+     40
     ],
     [
      "limits",
@@ -3311,47 +3310,47 @@
     ],
     [
      "of",
-     64
+     58
     ],
     [
      "its",
-     71
+     65
     ],
     [
      "own.",
-     79
+     70
     ],
     [
      "First,",
-     90
+     94
     ],
     [
      "NOOPL,",
-     105
+     116
     ],
     [
      "the",
-     120
+     161
     ],
     [
      "Net",
-     129
+     162
     ],
     [
      "Overnight",
-     137
+     171
     ],
     [
      "Open",
-     159
+     189
     ],
     [
      "Position",
-     170
+     201
     ],
     [
      "Limit.",
-     189
+     213
     ]
    ]
   },
@@ -3359,8 +3358,8 @@
    "id": "N020a",
    "speaker": "teacher",
    "text": "An open position is currency bought but not yet sold, or sold but not yet bought.",
-   "start": 10015,
-   "dur": 192,
+   "start": 9475,
+   "dur": 176,
    "hold": 0,
    "audio": null,
    "words": [
@@ -3370,63 +3369,63 @@
     ],
     [
      "open",
-     7
+     16
     ],
     [
      "position",
-     19
+     26
     ],
     [
      "is",
-     40
+     38
     ],
     [
      "currency",
-     47
+     49
     ],
     [
      "bought",
-     68
+     60
     ],
     [
      "but",
+     73
+    ],
+    [
+     "not",
      84
     ],
     [
-     "not",
-     94
-    ],
-    [
      "yet",
-     103
+     92
     ],
     [
-     "sold,",
-     112
+     "sold.",
+     98
     ],
     [
-     "or",
-     126
+     "Or",
+     121
     ],
     [
      "sold",
-     133
+     124
     ],
     [
      "but",
-     145
+     134
     ],
     [
      "not",
-     155
+     146
     ],
     [
      "yet",
-     164
+     154
     ],
     [
      "bought.",
-     173
+     160
     ]
    ]
   },
@@ -3434,94 +3433,90 @@
    "id": "N020d",
    "speaker": "teacher",
    "text": "The Board's limit for it can be at most twenty-five per cent of the bank's total capital, its own money cushion.",
-   "start": 10218,
-   "dur": 252,
+   "start": 9651,
+   "dur": 202,
    "hold": 0,
    "audio": null,
    "words": [
     [
      "The",
-     0
+     6
     ],
     [
-     "Board's",
-     9
+     "board's",
+     8
     ],
     [
      "limit",
-     27
+     21
     ],
     [
      "for",
-     40
+     26
     ],
     [
      "it",
-     49
+     32
     ],
     [
      "can",
-     56
+     38
     ],
     [
      "be",
-     65
+     44
     ],
     [
      "at",
-     71
+     49
     ],
     [
      "most",
-     78
+     57
     ],
     [
-     "twenty-five",
-     89
+     "25",
+     65
     ],
     [
-     "per",
-     116
-    ],
-    [
-     "cent",
-     125
+     "%",
+     92
     ],
     [
      "of",
-     136
+     103
     ],
     [
      "the",
-     143
+     110
     ],
     [
      "bank's",
-     152
+     115
     ],
     [
      "total",
-     167
+     128
     ],
     [
-     "capital,",
-     181
+     "capital.",
+     135
     ],
     [
-     "its",
-     201
+     "Its",
+     159
     ],
     [
      "own",
-     210
+     163
     ],
     [
      "money",
-     219
+     172
     ],
     [
      "cushion.",
-     232
+     184
     ]
    ]
   },
@@ -3529,161 +3524,161 @@
    "id": "N020b",
    "speaker": "teacher",
    "text": "Second, the Aggregate Gap Limit, for mismatched dates: dollars coming in one month, going out in another. At most six times total capital.",
-   "start": 10480,
-   "dur": 276,
+   "start": 9853,
+   "dur": 265,
    "hold": 0,
    "audio": null,
    "words": [
     [
      "Second,",
-     0
+     9
     ],
     [
      "the",
-     16
+     25
     ],
     [
      "Aggregate",
-     24
+     28
     ],
     [
      "Gap",
-     44
+     43
     ],
     [
-     "Limit,",
-     52
+     "Limit.",
+     53
     ],
     [
-     "for",
-     66
+     "For",
+     72
     ],
     [
-     "mismatched",
-     73
+     "mismatch",
+     74
     ],
     [
-     "dates:",
-     95
+     "dates.",
+     86
     ],
     [
-     "dollars",
-     109
+     "Dollars",
+     120
     ],
     [
      "coming",
-     125
+     120
     ],
     [
      "in",
-     139
+     129
     ],
     [
      "one",
-     145
+     135
     ],
     [
      "month,",
-     153
+     143
     ],
     [
      "going",
-     167
+     158
     ],
     [
      "out",
-     179
+     163
     ],
     [
      "in",
-     187
+     171
     ],
     [
      "another.",
-     193
+     178
     ],
     [
      "At",
-     210
+     199
     ],
     [
      "most",
-     216
+     203
     ],
     [
-     "six",
-     226
+     "6",
+     213
     ],
     [
      "times",
-     234
+     226
     ],
     [
      "total",
-     246
+     238
     ],
     [
      "capital.",
-     258
+     247
     ]
    ]
   },
   {
    "id": "N020c",
    "speaker": "teacher",
-   "text": "The Board fixes both and informs RBI. No prior approval is needed.",
-   "start": 10767,
-   "dur": 144,
+   "text": "The Board fixes both and informs R-B-I. No prior approval is needed.",
+   "start": 10118,
+   "dur": 150,
    "hold": 0,
    "audio": null,
    "words": [
     [
      "The",
-     0
+     5
     ],
     [
-     "Board",
-     9
+     "board",
+     10
     ],
     [
      "fixes",
-     21
+     18
     ],
     [
      "both",
-     34
+     30
     ],
     [
      "and",
-     45
+     41
     ],
     [
      "informs",
-     54
+     53
     ],
     [
      "RBI.",
-     71
+     68
     ],
     [
      "No",
-     82
+     95
     ],
     [
      "prior",
-     88
+     102
     ],
     [
      "approval",
-     101
+     111
     ],
     [
      "is",
-     120
+     123
     ],
     [
      "needed.",
-     127
+     133
     ]
    ]
   },
@@ -3691,42 +3686,46 @@
    "id": "N020e",
    "speaker": "teacher",
    "text": "Each desk also has a daylight limit, for positions held during the working day.",
-   "start": 10921,
-   "dur": 168,
+   "start": 10268,
+   "dur": 152,
    "hold": 0,
    "audio": null,
    "words": [
     [
      "Each",
-     0
+     7
     ],
     [
      "desk",
-     10
+     13
     ],
     [
      "also",
-     21
+     22
     ],
     [
      "has",
-     31
+     34
     ],
     [
      "a",
-     40
+     45
     ],
     [
-     "daylight",
-     44
+     "day",
+     53
     ],
     [
-     "limit,",
-     63
+     "-like",
+     59
     ],
     [
-     "for",
-     78
+     "limit.",
+     66
+    ],
+    [
+     "For",
+     74
     ],
     [
      "positions",
@@ -3734,23 +3733,23 @@
     ],
     [
      "held",
-     107
+     98
     ],
     [
      "during",
-     118
+     107
     ],
     [
      "the",
-     132
+     118
     ],
     [
      "working",
-     141
+     124
     ],
     [
      "day.",
-     158
+     133
     ]
    ]
   },
@@ -3758,62 +3757,62 @@
    "id": "N020f",
    "speaker": "teacher",
    "text": "And an overnight limit, for whatever is still open when the day closes.",
-   "start": 11100,
-   "dur": 156,
+   "start": 10420,
+   "dur": 123,
    "hold": 0,
    "audio": null,
    "words": [
     [
      "And",
-     0
+     6
     ],
     [
      "an",
-     9
+     6
     ],
     [
      "overnight",
-     15
+     13
     ],
     [
-     "limit,",
-     37
+     "limit.",
+     28
     ],
     [
-     "for",
-     52
+     "For",
+     47
     ],
     [
      "whatever",
-     61
+     49
     ],
     [
      "is",
-     80
+     58
     ],
     [
      "still",
-     87
+     67
     ],
     [
      "open",
-     100
+     76
     ],
     [
      "when",
-     110
+     85
     ],
     [
      "the",
-     121
+     93
     ],
     [
      "day",
-     130
+     98
     ],
     [
      "closes.",
-     139
+     102
     ]
    ]
   },
@@ -3821,62 +3820,62 @@
    "id": "N021",
    "speaker": "teacher",
    "text": "Think about it: the daylight limit or the overnight limit, which is larger?",
-   "start": 11266,
-   "dur": 156,
+   "start": 10544,
+   "dur": 135,
    "hold": 90,
    "audio": null,
    "words": [
     [
      "Think",
-     0
+     10
     ],
     [
      "about",
-     12
+     13
     ],
     [
-     "it:",
-     25
+     "it.",
+     20
     ],
     [
-     "the",
-     33
+     "The",
+     38
     ],
     [
      "daylight",
-     41
+     38
     ],
     [
      "limit",
-     60
+     49
     ],
     [
      "or",
-     72
+     59
     ],
     [
      "the",
-     78
+     70
     ],
     [
      "overnight",
-     86
+     74
     ],
     [
-     "limit,",
-     107
+     "limit.",
+     87
     ],
     [
-     "which",
-     121
+     "Which",
+     108
     ],
     [
      "is",
-     133
+     110
     ],
     [
      "larger?",
-     140
+     115
     ]
    ]
   },
@@ -3884,74 +3883,78 @@
    "id": "N022",
    "speaker": "teacher",
    "text": "Daylight. By day dealers watch and can close positions; overnight, markets abroad move while nobody watches.",
-   "start": 11523,
-   "dur": 192,
+   "start": 10769,
+   "dur": 223,
    "hold": 0,
    "audio": null,
    "words": [
     [
      "Daylight.",
-     0
+     9
     ],
     [
      "By",
-     18
+     31
     ],
     [
-     "day",
-     23
+     "day,",
+     34
     ],
     [
      "dealers",
-     30
+     51
     ],
     [
      "watch",
-     44
+     60
     ],
     [
      "and",
-     55
+     71
     ],
     [
      "can",
-     62
-    ],
-    [
-     "close",
-     69
-    ],
-    [
-     "positions;",
      79
     ],
     [
-     "overnight,",
-     99
+     "close",
+     85
+    ],
+    [
+     "positions.",
+     94
+    ],
+    [
+     "Overnight",
+     124
     ],
     [
      "markets",
-     118
+     136
     ],
     [
-     "abroad",
-     132
-    ],
-    [
-     "move",
-     144
-    ],
-    [
-     "while",
+     "a",
      153
     ],
     [
+     "broad",
+     160
+    ],
+    [
+     "move",
+     168
+    ],
+    [
+     "while",
+     178
+    ],
+    [
      "nobody",
-     164
+     188
     ],
     [
      "watches.",
-     176
+     201
     ]
    ]
   },
@@ -3959,102 +3962,106 @@
    "id": "N027",
    "speaker": "teacher",
    "text": "Exposure ceilings cover the other parties and the brokers. A broker is a middleman who brings buyer and seller together for a fee.",
-   "start": 11725,
-   "dur": 276,
+   "start": 10992,
+   "dur": 254,
    "hold": 0,
    "audio": null,
    "words": [
     [
      "Exposure",
-     0
+     9
     ],
     [
      "ceilings",
-     19
+     20
     ],
     [
      "cover",
-     38
+     34
     ],
     [
      "the",
-     51
+     45
     ],
     [
      "other",
-     59
+     51
     ],
     [
      "parties",
-     72
+     59
     ],
     [
      "and",
-     88
+     71
     ],
     [
      "the",
-     97
+     85
     ],
     [
      "brokers.",
-     105
+     90
     ],
     [
      "A",
-     124
+     114
     ],
     [
      "broker",
-     129
+     120
     ],
     [
      "is",
-     143
+     129
     ],
     [
      "a",
-     150
+     140
     ],
     [
      "middleman",
-     154
+     144
     ],
     [
      "who",
-     175
+     158
     ],
     [
      "brings",
-     183
+     166
     ],
     [
      "buyer",
-     198
+     174
     ],
     [
      "and",
-     211
+     185
     ],
     [
      "seller",
-     219
+     193
     ],
     [
      "together",
-     234
+     201
     ],
     [
      "for",
-     253
+     215
     ],
     [
      "a",
-     261
+     225
     ],
     [
      "fee.",
-     265
+     229
+    ],
+    [
+     "One",
+     237
     ]
    ]
   },
@@ -4062,98 +4069,94 @@
    "id": "N027a",
    "speaker": "teacher",
    "text": "One broker may get at most five per cent of a year's brokered deals. Primary Dealers, the specialist government-bond firms, are exempt.",
-   "start": 12012,
-   "dur": 264,
+   "start": 11246,
+   "dur": 240,
    "hold": 0,
    "audio": null,
    "words": [
     [
-     "One",
+     "broker",
      0
     ],
     [
-     "broker",
-     8
-    ],
-    [
      "may",
-     21
+     11
     ],
     [
      "get",
-     29
+     18
     ],
     [
      "at",
-     37
+     24
     ],
     [
      "most",
-     43
+     32
     ],
     [
-     "five",
-     52
+     "5",
+     40
     ],
     [
-     "per",
-     62
-    ],
-    [
-     "cent",
-     70
+     "%",
+     55
     ],
     [
      "of",
-     80
+     65
     ],
     [
      "a",
-     85
+     72
     ],
     [
      "year's",
+     76
+    ],
+    [
+     "broker",
      89
     ],
     [
-     "brokered",
-     103
-    ],
-    [
      "deals.",
-     120
+     96
     ],
     [
      "Primary",
      134
     ],
     [
-     "Dealers,",
-     149
+     "dealers,",
+     134
     ],
     [
      "the",
-     167
+     158
     ],
     [
      "specialist",
-     175
+     159
     ],
     [
-     "government-bond",
-     196
+     "government",
+     173
     ],
     [
-     "firms,",
-     227
+     "bond",
+     188
+    ],
+    [
+     "firms",
+     198
     ],
     [
      "are",
-     241
+     208
     ],
     [
      "exempt.",
-     248
+     220
     ]
    ]
   },
@@ -4161,58 +4164,62 @@
    "id": "N031",
    "speaker": "teacher",
    "text": "Check yourself. One: who approves stop-loss triggers and the Aggregate Gap Limit?",
-   "start": 12286,
-   "dur": 144,
+   "start": 11486,
+   "dur": 154,
    "hold": 90,
    "audio": null,
    "words": [
     [
      "Check",
-     0
+     9
     ],
     [
      "yourself.",
-     11
+     12
     ],
     [
-     "One:",
-     28
+     "One,",
+     41
     ],
     [
      "who",
-     37
+     56
     ],
     [
      "approves",
-     44
+     62
     ],
     [
-     "stop-loss",
-     60
+     "stock",
+     75
+    ],
+    [
+     "loss",
+     85
     ],
     [
      "triggers",
-     77
+     92
     ],
     [
      "and",
-     93
+     102
     ],
     [
      "the",
-     100
+     113
     ],
     [
-     "Aggregate",
-     107
+     "aggregate",
+     116
     ],
     [
-     "Gap",
-     125
+     "gap",
+     129
     ],
     [
-     "Limit?",
-     132
+     "limit?",
+     139
     ]
    ]
   },
@@ -4220,70 +4227,70 @@
    "id": "N032",
    "speaker": "teacher",
    "text": "The Board and its Risk Management Committee. Not dealers, and no prior Reserve Bank approval.",
-   "start": 12531,
-   "dur": 180,
+   "start": 11730,
+   "dur": 190,
    "hold": 0,
    "audio": null,
    "words": [
     [
      "The",
-     0
+     7
     ],
     [
-     "Board",
-     8
+     "board",
+     14
     ],
     [
      "and",
-     19
+     24
     ],
     [
      "its",
-     27
+     36
     ],
     [
-     "Risk",
-     34
+     "risk",
+     43
     ],
     [
-     "Management",
-     44
+     "management",
+     52
     ],
     [
-     "Committee.",
-     65
+     "committee.",
+     68
     ],
     [
      "Not",
-     86
-    ],
-    [
-     "dealers,",
      94
     ],
     [
+     "dealers",
+     103
+    ],
+    [
      "and",
-     111
+     113
     ],
     [
      "no",
-     119
+     129
     ],
     [
      "prior",
-     124
+     140
     ],
     [
-     "Reserve",
-     136
+     "reserve",
+     152
     ],
     [
-     "Bank",
-     151
+     "bank",
+     163
     ],
     [
      "approval.",
-     161
+     172
     ]
    ]
   },
@@ -4291,58 +4298,54 @@
    "id": "N033",
    "speaker": "teacher",
    "text": "Two: does the five per cent broker cap apply to Primary Dealers?",
-   "start": 12721,
-   "dur": 144,
+   "start": 11920,
+   "dur": 128,
    "hold": 90,
    "audio": null,
    "words": [
     [
-     "Two:",
-     0
+     "Two,",
+     7
     ],
     [
      "does",
-     11
+     28
     ],
     [
      "the",
-     22
+     33
     ],
     [
-     "five",
-     31
+     "5",
+     39
     ],
     [
-     "per",
-     42
-    ],
-    [
-     "cent",
-     51
+     "%",
+     49
     ],
     [
      "broker",
-     62
+     61
     ],
     [
      "cap",
-     78
+     70
     ],
     [
      "apply",
-     86
+     80
     ],
     [
      "to",
-     100
+     91
     ],
     [
-     "Primary",
-     106
+     "primary",
+     98
     ],
     [
-     "Dealers?",
-     124
+     "dealers?",
+     107
     ]
    ]
   },
@@ -4350,62 +4353,66 @@
    "id": "N034",
    "speaker": "teacher",
    "text": "No, Primary Dealers are exempt. The Board sets the fence; Mid-Office watches it.",
-   "start": 12966,
-   "dur": 156,
+   "start": 12139,
+   "dur": 183,
    "hold": 0,
    "audio": null,
    "words": [
     [
      "No,",
-     0
-    ],
-    [
-     "Primary",
      8
     ],
     [
-     "Dealers",
-     23
+     "primary",
+     34
+    ],
+    [
+     "dealers",
+     34
     ],
     [
      "are",
-     39
+     50
     ],
     [
      "exempt.",
-     46
+     58
     ],
     [
      "The",
-     62
+     72
     ],
     [
-     "Board",
-     69
+     "board",
+     88
     ],
     [
      "sets",
-     81
-    ],
-    [
-     "the",
-     91
-    ],
-    [
-     "fence;",
      98
     ],
     [
-     "Mid-Office",
-     112
+     "the",
+     105
+    ],
+    [
+     "fence,",
+     113
+    ],
+    [
+     "mid",
+     138
+    ],
+    [
+     "office",
+     141
     ],
     [
      "watches",
-     133
+     147
     ],
     [
      "it.",
-     148
+     162
     ]
    ]
   },
@@ -4413,30 +4420,30 @@
    "id": "N035",
    "speaker": "teacher",
    "text": "Now sort the desk's risks.",
-   "start": 13162,
-   "dur": 60,
+   "start": 12322,
+   "dur": 61,
    "hold": 90,
    "audio": null,
    "words": [
     [
      "Now",
-     0
+     7
     ],
     [
      "sort",
-     9
+     7
     ],
     [
      "the",
-     20
+     17
     ],
     [
      "desk's",
-     29
+     25
     ],
     [
      "risks.",
-     44
+     40
     ]
    ]
   },
@@ -4444,14 +4451,14 @@
    "id": "N037",
    "speaker": "teacher",
    "text": "Market risk is loss because market prices move: interest rates, exchange rates, bond prices and share prices.",
-   "start": 13323,
-   "dur": 204,
+   "start": 12473,
+   "dur": 226,
    "hold": 0,
    "audio": null,
    "words": [
     [
      "Market",
-     0
+     13
     ],
     [
      "risk",
@@ -4459,63 +4466,63 @@
     ],
     [
      "is",
-     22
+     24
     ],
     [
      "loss",
-     28
+     32
     ],
     [
      "because",
-     37
+     42
     ],
     [
      "market",
-     52
+     54
     ],
     [
      "prices",
-     65
+     68
     ],
     [
-     "move:",
-     78
+     "move.",
+     81
     ],
     [
-     "interest",
-     89
+     "Interest",
+     114
     ],
     [
      "rates,",
-     106
+     115
     ],
     [
      "exchange",
-     119
+     134
     ],
     [
      "rates,",
-     135
+     145
     ],
     [
      "bond",
-     148
+     166
     ],
     [
      "prices",
-     158
+     169
     ],
     [
      "and",
-     171
+     182
     ],
     [
      "share",
-     178
+     193
     ],
     [
      "prices.",
-     189
+     202
     ]
    ]
   },
@@ -4523,66 +4530,66 @@
    "id": "N037c",
    "speaker": "teacher",
    "text": "Credit risk is different. It is loss because the other party does not pay.",
-   "start": 13537,
-   "dur": 168,
+   "start": 12698,
+   "dur": 148,
    "hold": 0,
    "audio": null,
    "words": [
     [
      "Credit",
-     0
+     10
     ],
     [
      "risk",
-     16
+     14
     ],
     [
      "is",
-     27
+     25
     ],
     [
      "different.",
-     34
+     35
     ],
     [
      "It",
-     58
+     60
     ],
     [
      "is",
-     65
+     64
     ],
     [
      "loss",
-     72
+     68
     ],
     [
      "because",
-     83
+     78
     ],
     [
      "the",
-     101
+     89
     ],
     [
      "other",
-     110
+     95
     ],
     [
      "party",
-     123
+     106
     ],
     [
      "does",
-     137
+     116
     ],
     [
      "not",
-     148
+     124
     ],
     [
      "pay.",
-     157
+     131
     ]
    ]
   },
@@ -4590,86 +4597,94 @@
    "id": "N037a",
    "speaker": "teacher",
    "text": "Each has its own limits. Open-position and stop-loss limits control market risk. Counterparty and settlement limits control credit risk.",
-   "start": 13716,
-   "dur": 228,
+   "start": 12846,
+   "dur": 274,
    "hold": 0,
    "audio": null,
    "words": [
     [
      "Each",
-     0
+     6
     ],
     [
      "has",
-     8
+     13
     ],
     [
      "its",
-     15
-    ],
-    [
-     "own",
      22
     ],
     [
-     "limits.",
-     28
+     "own",
+     27
     ],
     [
-     "Open-position",
-     42
+     "limits.",
+     36
+    ],
+    [
+     "Open",
+     63
+    ],
+    [
+     "position",
+     70
     ],
     [
      "and",
-     65
+     79
     ],
     [
-     "stop-loss",
-     72
+     "stock",
+     93
+    ],
+    [
+     "loss",
+     102
     ],
     [
      "limits",
-     88
+     109
     ],
     [
      "control",
-     100
+     120
     ],
     [
      "market",
-     113
-    ],
-    [
-     "risk.",
-     125
-    ],
-    [
-     "Counterparty",
      135
     ],
     [
+     "risk.",
+     147
+    ],
+    [
+     "Counterparty",
+     179
+    ],
+    [
      "and",
-     156
+     188
     ],
     [
      "settlement",
-     163
+     199
     ],
     [
      "limits",
-     181
+     211
     ],
     [
      "control",
-     193
+     225
     ],
     [
      "credit",
-     206
+     240
     ],
     [
      "risk.",
-     218
+     252
     ]
    ]
   },
@@ -4677,94 +4692,98 @@
    "id": "N037b",
    "speaker": "teacher",
    "text": "Exchange-rate risk comes three ways: transaction, a deal not yet settled; translation, restating overseas books in rupees; and economic, future earnings.",
-   "start": 13954,
-   "dur": 252,
+   "start": 13120,
+   "dur": 338,
    "hold": 0,
    "audio": null,
    "words": [
     [
-     "Exchange-rate",
-     0
+     "Exchange",
+     8
+    ],
+    [
+     "rate",
+     18
     ],
     [
      "risk",
-     23
+     26
     ],
     [
      "comes",
-     31
+     36
     ],
     [
      "three",
-     41
+     45
     ],
     [
-     "ways:",
-     51
+     "ways.",
+     56
     ],
     [
-     "transaction,",
-     61
+     "Transaction,",
+     65
     ],
     [
      "a",
-     82
+     107
     ],
     [
      "deal",
-     85
+     110
     ],
     [
      "not",
-     93
+     117
     ],
     [
      "yet",
-     100
+     125
     ],
     [
-     "settled;",
-     106
+     "settled.",
+     131
     ],
     [
-     "translation,",
-     121
-    ],
-    [
-     "restating",
-     142
-    ],
-    [
-     "overseas",
+     "Translation,",
      159
     ],
     [
+     "restating",
+     192
+    ],
+    [
+     "overseas",
+     205
+    ],
+    [
      "books",
-     173
+     220
     ],
     [
      "in",
-     183
+     230
     ],
     [
-     "rupees;",
-     188
+     "rupees.",
+     239
     ],
     [
-     "and",
-     201
+     "And",
+     264
     ],
     [
      "economic,",
-     208
+     272
     ],
     [
      "future",
-     224
+     303
     ],
     [
      "earnings.",
-     236
+     309
     ]
    ]
   },
@@ -4772,22 +4791,22 @@
    "id": "N038",
    "speaker": "teacher",
    "text": "Liquidity risk has two sides. Funding liquidity: cash runs short. Market liquidity: you want to sell, but there is no buyer at a fair price.",
-   "start": 14217,
-   "dur": 300,
+   "start": 13458,
+   "dur": 296,
    "hold": 0,
    "audio": null,
    "words": [
     [
      "Liquidity",
-     0
+     13
     ],
     [
      "risk",
-     21
+     22
     ],
     [
      "has",
-     32
+     30
     ],
     [
      "two",
@@ -4795,87 +4814,87 @@
     ],
     [
      "sides.",
-     49
+     48
     ],
     [
      "Funding",
-     64
+     79
     ],
     [
-     "liquidity:",
-     81
+     "liquidity,",
+     84
     ],
     [
      "cash",
-     104
-    ],
-    [
-     "runs",
      115
     ],
     [
+     "runs",
+     120
+    ],
+    [
      "short.",
-     126
+     131
     ],
     [
      "Market",
-     140
+     165
     ],
     [
-     "liquidity:",
-     155
+     "liquidity,",
+     165
     ],
     [
      "you",
-     179
+     192
     ],
     [
      "want",
-     187
+     197
     ],
     [
      "to",
-     198
+     202
     ],
     [
-     "sell,",
-     204
+     "sell",
+     208
     ],
     [
      "but",
-     217
+     215
     ],
     [
      "there",
-     226
+     227
     ],
     [
      "is",
-     238
+     232
     ],
     [
      "no",
-     245
+     237
     ],
     [
      "buyer",
-     251
+     246
     ],
     [
      "at",
-     264
+     256
     ],
     [
      "a",
-     270
+     263
     ],
     [
      "fair",
-     274
+     268
     ],
     [
      "price.",
-     285
+     274
     ]
    ]
   },
@@ -4883,50 +4902,50 @@
    "id": "N039",
    "speaker": "teacher",
    "text": "Market risk splits in two. General risk hits the whole market. Specific risk hits one issuer, the company behind one bond.",
-   "start": 14527,
-   "dur": 252,
+   "start": 13754,
+   "dur": 257,
    "hold": 0,
    "audio": null,
    "words": [
     [
      "Market",
-     0
+     9
     ],
     [
      "risk",
-     14
+     15
     ],
     [
      "splits",
-     25
+     27
     ],
     [
      "in",
-     39
+     38
     ],
     [
      "two.",
-     45
+     46
     ],
     [
      "General",
-     55
+     69
     ],
     [
      "risk",
-     72
+     76
     ],
     [
      "hits",
-     82
+     89
     ],
     [
      "the",
-     92
+     97
     ],
     [
      "whole",
-     100
+     103
     ],
     [
      "market.",
@@ -4934,43 +4953,43 @@
     ],
     [
      "Specific",
-     129
+     145
     ],
     [
      "risk",
-     148
+     151
     ],
     [
      "hits",
-     158
+     163
     ],
     [
      "one",
-     168
+     172
     ],
     [
      "issuer,",
-     176
+     184
     ],
     [
      "the",
-     193
+     208
     ],
     [
      "company",
-     201
+     213
     ],
     [
      "behind",
-     217
+     222
     ],
     [
      "one",
-     232
+     235
     ],
     [
      "bond.",
-     240
+     246
     ]
    ]
   },
@@ -4978,8 +4997,8 @@
    "id": "N039a",
    "speaker": "teacher",
    "text": "In exam words: general is systematic, specific is unsystematic.",
-   "start": 14790,
-   "dur": 108,
+   "start": 14011,
+   "dur": 167,
    "hold": 0,
    "audio": null,
    "words": [
@@ -4989,35 +5008,35 @@
     ],
     [
      "exam",
-     5
+     17
     ],
     [
-     "words:",
-     14
+     "words,",
+     26
     ],
     [
      "general",
-     25
+     52
     ],
     [
      "is",
-     39
+     60
     ],
     [
      "systematic,",
-     44
+     68
     ],
     [
      "specific",
-     64
+     104
     ],
     [
      "is",
-     79
+     110
     ],
     [
      "unsystematic.",
-     84
+     127
     ]
    ]
   },
@@ -5025,82 +5044,82 @@
    "id": "N040",
    "speaker": "teacher",
    "text": "Now the part that confuses most people: two credit risks on the desk, pre-settlement risk and settlement risk. Let's take one deal through both.",
-   "start": 14908,
-   "dur": 288,
+   "start": 14179,
+   "dur": 280,
    "hold": 0,
    "audio": null,
    "words": [
     [
      "Now",
-     0
-    ],
-    [
-     "the",
      8
     ],
     [
+     "the",
+     10
+    ],
+    [
      "part",
-     16
+     14
     ],
     [
      "that",
-     26
+     22
     ],
     [
      "confuses",
-     36
+     28
     ],
     [
      "most",
-     54
+     44
     ],
     [
-     "people:",
-     64
+     "people.",
+     55
     ],
     [
-     "two",
-     79
+     "Two",
+     84
     ],
     [
      "credit",
-     87
+     86
     ],
     [
      "risks",
-     101
+     97
     ],
     [
      "on",
-     113
+     107
     ],
     [
      "the",
+     115
+    ],
+    [
+     "desk.",
      119
     ],
     [
-     "desk,",
-     127
-    ],
-    [
-     "pre-settlement",
-     139
+     "Presettlement",
+     145
     ],
     [
      "risk",
-     169
+     157
     ],
     [
      "and",
-     179
+     167
     ],
     [
      "settlement",
-     187
+     181
     ],
     [
      "risk.",
-     209
+     193
     ],
     [
      "Let's",
@@ -5108,23 +5127,23 @@
     ],
     [
      "take",
-     232
+     226
     ],
     [
      "one",
-     242
+     232
     ],
     [
      "deal",
-     250
+     241
     ],
     [
      "through",
-     260
+     250
     ],
     [
      "both.",
-     276
+     259
     ]
    ]
   },
@@ -5132,74 +5151,70 @@
    "id": "N040a",
    "speaker": "teacher",
    "text": "South Bank agrees to buy one million dollars at eighty-five, to be settled in one month.",
-   "start": 15207,
-   "dur": 192,
+   "start": 14458,
+   "dur": 163,
    "hold": 0,
    "audio": null,
    "words": [
     [
      "South",
-     0
+     9
     ],
     [
-     "Bank",
-     13
+     "bank",
+     12
     ],
     [
      "agrees",
-     24
+     21
     ],
     [
      "to",
-     39
+     31
     ],
     [
      "buy",
-     45
+     39
     ],
     [
-     "one",
-     54
+     "$1",
+     44
     ],
     [
      "million",
-     63
-    ],
-    [
-     "dollars",
-     80
+     55
     ],
     [
      "at",
-     97
+     62
     ],
     [
-     "eighty-five,",
-     104
+     "85",
+     80
     ],
     [
      "to",
-     132
+     96
     ],
     [
      "be",
-     138
+     112
     ],
     [
      "settled",
-     145
+     117
     ],
     [
      "in",
-     162
+     125
     ],
     [
      "one",
-     168
+     135
     ],
     [
      "month.",
-     177
+     143
     ]
    ]
   },
@@ -5207,102 +5222,102 @@
    "id": "N041",
    "speaker": "teacher",
    "text": "Pre-settlement risk: the other bank fails before settlement day. Nothing has been paid. South Bank simply buys the dollars again in the market.",
-   "start": 15409,
-   "dur": 276,
+   "start": 14622,
+   "dur": 245,
    "hold": 0,
    "audio": null,
    "words": [
     [
-     "Pre-settlement",
-     0
+     "Presettlement",
+     7
     ],
     [
-     "risk:",
-     29
+     "risk.",
+     19
     ],
     [
-     "the",
-     40
+     "The",
+     45
     ],
     [
      "other",
-     48
+     47
     ],
     [
      "bank",
-     59
+     54
     ],
     [
      "fails",
-     69
+     62
     ],
     [
      "before",
-     80
+     75
     ],
     [
      "settlement",
-     94
+     88
     ],
     [
      "day.",
-     115
+     99
     ],
     [
      "Nothing",
-     125
+     122
     ],
     [
      "has",
-     140
+     128
     ],
     [
      "been",
-     148
+     135
     ],
     [
      "paid.",
-     157
+     141
     ],
     [
      "South",
-     169
+     166
     ],
     [
-     "Bank",
-     180
+     "bank",
+     170
     ],
     [
      "simply",
-     190
+     177
     ],
     [
      "buys",
-     203
+     190
     ],
     [
      "the",
-     213
+     201
     ],
     [
      "dollars",
-     220
+     207
     ],
     [
      "again",
-     236
+     215
     ],
     [
      "in",
-     247
+     227
     ],
     [
      "the",
-     253
+     232
     ],
     [
      "market.",
-     261
+     236
     ]
    ]
   },
@@ -5310,8 +5325,8 @@
    "id": "N041a",
    "speaker": "teacher",
    "text": "If the rate is now eighty-six, the loss is one rupee on a million dollars: ten lakh rupees. That is the replacement cost.",
-   "start": 15696,
-   "dur": 276,
+   "start": 14867,
+   "dur": 251,
    "hold": 0,
    "audio": null,
    "words": [
@@ -5321,91 +5336,91 @@
     ],
     [
      "the",
-     7
-    ],
-    [
-     "rate",
      16
     ],
     [
+     "rate",
+     21
+    ],
+    [
      "is",
-     27
+     26
     ],
     [
      "now",
-     34
+     31
     ],
     [
-     "eighty-six,",
-     43
+     "86,",
+     37
     ],
     [
      "the",
-     70
+     67
     ],
     [
      "loss",
-     79
+     72
     ],
     [
      "is",
-     90
+     78
     ],
     [
-     "one",
-     97
+     "1",
+     86
     ],
     [
      "rupee",
-     106
+     96
     ],
     [
      "on",
-     120
+     107
     ],
     [
      "a",
-     127
+     113
     ],
     [
      "million",
-     131
+     117
     ],
     [
-     "dollars:",
-     149
+     "dollars.",
+     124
     ],
     [
-     "ten",
-     170
+     "10",
+     152
     ],
     [
      "lakh",
-     179
+     157
     ],
     [
      "rupees.",
-     190
+     163
     ],
     [
      "That",
-     208
+     192
     ],
     [
      "is",
-     219
+     197
     ],
     [
      "the",
-     226
+     205
     ],
     [
      "replacement",
-     235
+     210
     ],
     [
      "cost.",
-     262
+     223
     ]
    ]
   },
@@ -5413,90 +5428,90 @@
    "id": "N041b",
    "speaker": "teacher",
    "text": "Settlement risk is worse. On settlement day South Bank pays eight crore fifty lakh rupees, and the dollars never arrive.",
-   "start": 15982,
-   "dur": 240,
+   "start": 15118,
+   "dur": 237,
    "hold": 0,
    "audio": null,
    "words": [
     [
      "Settlement",
-     0
+     13
     ],
     [
      "risk",
-     22
+     13
     ],
     [
      "is",
-     32
+     24
     ],
     [
      "worse.",
-     38
+     35
     ],
     [
      "On",
-     52
+     62
     ],
     [
      "settlement",
-     58
+     66
     ],
     [
-     "day",
-     79
+     "day,",
+     77
     ],
     [
      "South",
-     87
+     98
     ],
     [
-     "Bank",
+     "bank",
      99
     ],
     [
      "pays",
-     109
+     107
     ],
     [
-     "eight",
-     119
+     "8",
+     116
     ],
     [
      "crore",
-     131
+     130
     ],
     [
-     "fifty",
-     143
+     "50",
+     136
     ],
     [
      "lakh",
-     155
+     147
     ],
     [
-     "rupees,",
-     165
+     "rupees",
+     156
     ],
     [
      "and",
-     180
+     171
     ],
     [
      "the",
-     188
+     183
     ],
     [
      "dollars",
-     196
+     187
     ],
     [
      "never",
-     212
+     197
     ],
     [
      "arrive.",
-     224
+     212
     ]
    ]
   },
@@ -5504,18 +5519,18 @@
    "id": "N041c",
    "speaker": "teacher",
    "text": "Now the loss is the whole eight crore fifty lakh, the full principal. Replacement cost for one, full principal for the other.",
-   "start": 16233,
-   "dur": 264,
+   "start": 15355,
+   "dur": 231,
    "hold": 0,
    "audio": null,
    "words": [
     [
      "Now",
-     0
+     8
     ],
     [
      "the",
-     8
+     11
     ],
     [
      "loss",
@@ -5523,79 +5538,79 @@
     ],
     [
      "is",
-     27
+     23
     ],
     [
      "the",
-     34
+     30
     ],
     [
      "whole",
-     42
+     37
     ],
     [
-     "eight",
-     54
+     "8",
+     48
     ],
     [
      "crore",
-     67
+     58
     ],
     [
-     "fifty",
-     80
+     "50",
+     65
     ],
     [
-     "lakh,",
-     92
+     "lakh.",
+     75
     ],
     [
-     "the",
-     105
+     "The",
+     93
     ],
     [
      "full",
-     113
+     96
     ],
     [
-     "principal.",
-     124
+     "principle.",
+     107
     ],
     [
      "Replacement",
-     147
+     144
     ],
     [
      "cost",
-     172
+     147
     ],
     [
      "for",
-     182
+     158
     ],
     [
      "one,",
-     191
+     165
     ],
     [
      "full",
-     201
+     187
     ],
     [
-     "principal",
-     212
+     "principle",
+     191
     ],
     [
      "for",
-     233
+     202
     ],
     [
      "the",
-     241
+     212
     ],
     [
      "other.",
-     249
+     217
     ]
    ]
   },
@@ -5603,280 +5618,276 @@
    "id": "N042",
    "speaker": "teacher",
    "text": "Why does this happen? Time zones. Picture two clocks: Frankfurt in the afternoon, New York still early morning.",
-   "start": 16507,
-   "dur": 216,
+   "start": 15586,
+   "dur": 223,
    "hold": 0,
    "audio": null,
    "words": [
     [
      "Why",
-     0
-    ],
-    [
-     "does",
      8
     ],
     [
+     "does",
+     13
+    ],
+    [
      "this",
-     17
+     18
     ],
     [
      "happen?",
-     27
+     23
     ],
     [
      "Time",
-     42
+     49
     ],
     [
      "zones.",
-     52
+     55
     ],
     [
      "Picture",
-     66
+     83
     ],
     [
      "two",
-     81
+     85
     ],
     [
-     "clocks:",
-     89
+     "clocks.",
+     98
     ],
     [
      "Frankfurt",
-     104
+     110
     ],
     [
      "in",
-     123
+     135
     ],
     [
      "the",
-     129
+     140
     ],
     [
-     "afternoon,",
-     137
+     "afternoon.",
+     145
     ],
     [
      "New",
-     158
+     170
     ],
     [
      "York",
-     166
+     173
     ],
     [
      "still",
-     176
+     182
     ],
     [
      "early",
-     187
+     193
     ],
     [
      "morning.",
-     199
+     205
     ]
    ]
   },
   {
    "id": "N043",
    "speaker": "teacher",
-   "text": "On twenty-six June nineteen seventy-four, regulators closed Bankhaus Herstatt after it received Deutsche marks, Germany's currency then, before paying U-S dollars.",
-   "start": 16734,
-   "dur": 252,
+   "text": "On twenty-six June nineteen seventy-four, regulators closed Bankhaus Herstatt after it received Deutsche marks, Germany's currency then, before paying US dollars.",
+   "start": 15809,
+   "dur": 292,
    "hold": 0,
    "audio": null,
    "words": [
     [
      "On",
-     0
+     6
     ],
     [
-     "twenty-six",
-     5
+     "26",
+     9
     ],
     [
      "June",
-     22
+     21
     ],
     [
-     "nineteen",
-     29
-    ],
-    [
-     "seventy-four,",
-     43
+     "1974,",
+     33
     ],
     [
      "regulators",
-     65
-    ],
-    [
-     "closed",
      81
     ],
     [
-     "Bankhaus",
-     92
+     "closed",
+     90
     ],
     [
-     "Herstatt",
+     "bankhouse",
      106
     ],
     [
+     "Herstat",
+     124
+    ],
+    [
      "after",
-     120
+     138
     ],
     [
      "it",
-     129
+     151
     ],
     [
      "received",
-     134
+     157
     ],
     [
      "Deutsche",
-     148
+     168
     ],
     [
-     "marks,",
-     161
+     "Marks,",
+     179
     ],
     [
      "Germany's",
-     172
-    ],
-    [
-     "currency",
-     187
-    ],
-    [
-     "then,",
      201
     ],
     [
+     "currency",
+     214
+    ],
+    [
+     "then,",
+     224
+    ],
+    [
      "before",
-     211
+     241
     ],
     [
      "paying",
-     221
+     250
     ],
     [
-     "U-S",
-     232
+     "US",
+     262
     ],
     [
      "dollars.",
-     238
+     273
     ]
    ]
   },
   {
    "id": "N044",
    "speaker": "teacher",
-   "text": "So settlement risk is also called Herstatt risk. The cure is CLS, Continuous Linked Settlement: both currencies are paid together, or neither is.",
-   "start": 16996,
-   "dur": 276,
+   "text": "So settlement risk is also called Herstatt risk. The cure is C-L-S, Continuous Linked Settlement: both currencies are paid together, or neither is.",
+   "start": 16101,
+   "dur": 315,
    "hold": 0,
    "audio": null,
    "words": [
     [
      "So",
-     0
+     8
     ],
     [
      "settlement",
-     6
+     11
     ],
     [
      "risk",
-     26
+     24
     ],
     [
      "is",
-     36
+     35
     ],
     [
      "also",
-     42
+     43
     ],
     [
      "called",
-     51
+     53
     ],
     [
-     "Herstatt",
-     64
+     "Herstat",
+     63
     ],
     [
      "risk.",
-     81
+     82
     ],
     [
      "The",
-     93
+     105
     ],
     [
      "cure",
-     100
+     108
     ],
     [
      "is",
-     110
+     118
     ],
     [
      "CLS,",
-     115
+     128
     ],
     [
-     "Continuous",
-     125
+     "continuous",
+     167
     ],
     [
-     "Linked",
-     146
+     "linked",
+     179
     ],
     [
-     "Settlement:",
-     159
+     "settlement.",
+     195
     ],
     [
-     "both",
-     181
+     "Both",
+     224
     ],
     [
      "currencies",
-     191
+     232
     ],
     [
      "are",
-     212
+     244
     ],
     [
      "paid",
-     219
+     252
     ],
     [
-     "together,",
-     229
+     "together",
+     257
     ],
     [
      "or",
-     248
+     272
     ],
     [
      "neither",
-     253
+     286
     ],
     [
      "is.",
-     268
+     294
     ]
    ]
   },
@@ -5884,106 +5895,106 @@
    "id": "N046",
    "speaker": "teacher",
    "text": "A company bond carries two risks: rates move, or the company doesn't pay. Its yield is government yield plus a margin, the credit spread.",
-   "start": 17283,
-   "dur": 288,
+   "start": 16415,
+   "dur": 274,
    "hold": 0,
    "audio": null,
    "words": [
     [
      "A",
-     0
+     6
     ],
     [
      "company",
-     4
+     11
     ],
     [
      "bond",
-     21
+     20
     ],
     [
      "carries",
-     31
+     29
     ],
     [
      "two",
-     48
+     41
     ],
     [
-     "risks:",
-     56
+     "risks.",
+     53
     ],
     [
-     "rates",
-     71
-    ],
-    [
-     "move,",
+     "Rates",
      83
     ],
     [
+     "move",
+     85
+    ],
+    [
      "or",
-     96
+     97
     ],
     [
      "the",
-     102
+     110
     ],
     [
      "company",
-     111
+     114
     ],
     [
      "doesn't",
-     127
+     124
     ],
     [
      "pay.",
-     144
+     137
     ],
     [
      "Its",
-     154
+     145
     ],
     [
      "yield",
-     163
+     161
     ],
     [
      "is",
-     175
+     172
     ],
     [
      "government",
-     182
+     181
     ],
     [
      "yield",
-     205
+     190
     ],
     [
      "plus",
-     217
+     203
     ],
     [
      "a",
-     227
+     214
     ],
     [
      "margin,",
-     232
+     222
     ],
     [
      "the",
-     248
+     242
     ],
     [
      "credit",
-     257
+     245
     ],
     [
      "spread.",
-     271
+     254
     ]
    ]
   },
@@ -5991,66 +6002,66 @@
    "id": "N047",
    "speaker": "teacher",
    "text": "Sort these. First: the rupee moves and hurts the forex desk's open dollar position.",
-   "start": 17581,
-   "dur": 168,
+   "start": 16690,
+   "dur": 187,
    "hold": 90,
    "audio": null,
    "words": [
     [
      "Sort",
-     0
+     9
     ],
     [
      "these.",
      10
     ],
     [
-     "First:",
-     24
+     "First,",
+     34
     ],
     [
      "the",
-     38
+     57
     ],
     [
      "rupee",
-     46
+     59
     ],
     [
      "moves",
-     58
+     68
     ],
     [
      "and",
-     70
+     81
     ],
     [
      "hurts",
-     78
+     93
     ],
     [
      "the",
-     90
+     105
     ],
     [
      "forex",
-     98
+     113
     ],
     [
      "desk's",
-     110
+     125
     ],
     [
      "open",
-     124
+     142
     ],
     [
      "dollar",
-     134
+     151
     ],
     [
      "position.",
-     148
+     159
     ]
    ]
   },
@@ -6058,66 +6069,66 @@
    "id": "N048",
    "speaker": "teacher",
    "text": "Market risk, never credit risk. Second: a corporate bond issuer's credit rating drops sharply.",
-   "start": 17850,
-   "dur": 168,
+   "start": 16967,
+   "dur": 212,
    "hold": 90,
    "audio": null,
    "words": [
     [
      "Market",
-     0
-    ],
-    [
-     "risk,",
      12
     ],
     [
-     "never",
-     23
+     "risk.",
+     12
+    ],
+    [
+     "Never",
+     43
     ],
     [
      "credit",
-     34
+     49
     ],
     [
      "risk.",
-     46
+     61
     ],
     [
-     "Second:",
-     57
+     "Second,",
+     88
     ],
     [
      "a",
-     71
+     113
     ],
     [
      "corporate",
-     74
-    ],
-    [
-     "bond",
-     92
-    ],
-    [
-     "issuer's",
-     101
-    ],
-    [
-     "credit",
      117
     ],
     [
+     "bond",
+     127
+    ],
+    [
+     "issuer's",
+     136
+    ],
+    [
+     "credit",
+     152
+    ],
+    [
      "rating",
-     129
+     160
     ],
     [
      "drops",
-     141
+     174
     ],
     [
      "sharply.",
-     152
+     185
     ]
    ]
   },
@@ -6125,90 +6136,90 @@
    "id": "N049",
    "speaker": "teacher",
    "text": "Credit risk, the specific kind: one issuer, its spread widens. Third: a bank fails after we have already wired euros.",
-   "start": 18118,
-   "dur": 240,
+   "start": 17269,
+   "dur": 294,
    "hold": 90,
    "audio": null,
    "words": [
     [
      "Credit",
-     0
+     9
     ],
     [
-     "risk,",
-     14
+     "risk.",
+     13
     ],
     [
-     "the",
-     26
+     "The",
+     37
     ],
     [
      "specific",
-     35
+     38
     ],
     [
-     "kind:",
-     53
+     "kind.",
+     52
     ],
     [
-     "one",
-     65
+     "One",
+     77
     ],
     [
      "issuer,",
-     73
+     85
     ],
     [
      "its",
-     89
+     110
     ],
     [
      "spread",
-     98
+     114
     ],
     [
      "widens.",
-     112
+     126
     ],
     [
-     "Third:",
-     128
+     "Third,",
+     160
     ],
     [
      "a",
-     142
+     184
     ],
     [
      "bank",
-     146
-    ],
-    [
-     "fails",
-     157
-    ],
-    [
-     "after",
-     169
-    ],
-    [
-     "we",
-     181
-    ],
-    [
-     "have",
      187
     ],
     [
+     "fails",
+     195
+    ],
+    [
+     "after",
+     211
+    ],
+    [
+     "we",
+     224
+    ],
+    [
+     "have",
+     231
+    ],
+    [
      "already",
-     197
+     234
     ],
     [
      "wired",
-     214
+     252
     ],
     [
      "euros.",
-     226
+     266
     ]
    ]
   },
@@ -6216,66 +6227,66 @@
    "id": "N050",
    "speaker": "teacher",
    "text": "Settlement, or Herstatt, risk. Now, how does Value at Risk work on the desk?",
-   "start": 18459,
-   "dur": 168,
+   "start": 17653,
+   "dur": 164,
    "hold": 0,
    "audio": null,
    "words": [
     [
-     "Settlement,",
-     0
+     "Settlement",
+     16
     ],
     [
      "or",
-     26
+     16
     ],
     [
-     "Herstatt,",
+     "Herstat",
      33
     ],
     [
      "risk.",
-     55
+     48
     ],
     [
      "Now,",
-     68
+     58
     ],
     [
      "how",
-     79
-    ],
-    [
-     "does",
      87
     ],
     [
-     "Value",
-     98
+     "does",
+     97
+    ],
+    [
+     "value",
+     104
     ],
     [
      "at",
-     111
+     112
     ],
     [
-     "Risk",
+     "risk",
      118
     ],
     [
      "work",
-     129
+     125
     ],
     [
      "on",
-     140
+     137
     ],
     [
      "the",
-     146
+     143
     ],
     [
      "desk?",
-     155
+     147
     ]
    ]
   },
@@ -6283,46 +6294,46 @@
    "id": "N050a",
    "speaker": "teacher",
    "text": "Say Meera's one-day ninety-nine per cent V-a-R is one crore. On ninety-nine days in a hundred, in normal markets, she loses no more.",
-   "start": 18637,
-   "dur": 276,
+   "start": 17817,
+   "dur": 262,
    "hold": 0,
    "audio": null,
    "words": [
     [
      "Say",
-     0
+     10
     ],
     [
      "Meera's",
-     8
-    ],
-    [
-     "one-day",
-     25
-    ],
-    [
-     "ninety-nine",
-     42
-    ],
-    [
-     "per",
-     66
-    ],
-    [
-     "cent",
-     75
-    ],
-    [
-     "V-a-R",
-     85
-    ],
-    [
-     "is",
-     98
+     11
     ],
     [
      "one",
-     104
+     26
+    ],
+    [
+     "day",
+     35
+    ],
+    [
+     "99",
+     42
+    ],
+    [
+     "%",
+     61
+    ],
+    [
+     "VAR",
+     76
+    ],
+    [
+     "is",
+     85
+    ],
+    [
+     "1",
+     101
     ],
     [
      "crore.",
@@ -6330,55 +6341,55 @@
     ],
     [
      "On",
-     127
+     132
     ],
     [
-     "ninety-nine",
-     133
+     "99",
+     137
     ],
     [
      "days",
-     158
+     152
     ],
     [
      "in",
-     168
+     160
     ],
     [
      "a",
-     174
+     165
     ],
     [
      "hundred,",
-     178
+     169
     ],
     [
      "in",
-     197
+     187
     ],
     [
      "normal",
-     203
+     192
     ],
     [
      "markets,",
-     218
+     200
     ],
     [
      "she",
-     237
+     226
     ],
     [
      "loses",
-     245
+     230
     ],
     [
      "no",
-     257
+     237
     ],
     [
      "more.",
-     264
+     249
     ]
    ]
   },
@@ -6386,161 +6397,169 @@
    "id": "N050b",
    "speaker": "teacher",
    "text": "On about one day in a hundred, the loss can be bigger, and V-a-R does not say how much bigger.",
-   "start": 18924,
-   "dur": 240,
+   "start": 18079,
+   "dur": 193,
    "hold": 0,
    "audio": null,
    "words": [
     [
      "On",
-     0
+     5
     ],
     [
      "about",
-     8
+     9
     ],
     [
      "one",
-     23
+     16
     ],
     [
      "day",
-     33
+     29
     ],
     [
      "in",
-     43
+     37
     ],
     [
      "a",
-     51
+     40
     ],
     [
      "hundred,",
-     56
+     43
     ],
     [
      "the",
-     78
+     62
     ],
     [
      "loss",
-     88
+     65
     ],
     [
      "can",
-     101
+     71
     ],
     [
      "be",
-     111
-    ],
-    [
-     "bigger,",
-     119
-    ],
-    [
-     "and",
-     139
-    ],
-    [
-     "V-a-R",
-     149
-    ],
-    [
-     "does",
-     164
-    ],
-    [
-     "not",
-     177
-    ],
-    [
-     "say",
-     187
-    ],
-    [
-     "how",
-     197
-    ],
-    [
-     "much",
-     207
+     78
     ],
     [
      "bigger.",
-     220
+     82
+    ],
+    [
+     "And",
+     106
+    ],
+    [
+     "VAR",
+     110
+    ],
+    [
+     "does",
+     122
+    ],
+    [
+     "not",
+     134
+    ],
+    [
+     "say",
+     144
+    ],
+    [
+     "how",
+     154
+    ],
+    [
+     "much",
+     165
+    ],
+    [
+     "bigger.",
+     175
     ]
    ]
   },
   {
    "id": "N051",
    "speaker": "teacher",
-   "text": "So does V-a-R replace the stop-loss? No. Banks use V-a-R alongside stop-loss and BPV limits.",
-   "start": 19174,
-   "dur": 180,
+   "text": "So does V-a-R replace the stop-loss? No. Banks use V-a-R alongside stop-loss and B-P-V limits.",
+   "start": 18271,
+   "dur": 236,
    "hold": 0,
    "audio": null,
    "words": [
     [
      "So",
-     0
-    ],
-    [
-     "does",
      6
     ],
     [
-     "V-a-R",
-     15
+     "does",
+     12
+    ],
+    [
+     "VAR",
+     25
     ],
     [
      "replace",
-     27
+     40
     ],
     [
      "the",
-     43
+     57
     ],
     [
-     "stop-loss?",
-     50
+     "stop",
+     65
+    ],
+    [
+     "-loss?",
+     71
     ],
     [
      "No.",
-     72
+     93
     ],
     [
      "Banks",
-     79
+     123
     ],
     [
      "use",
-     91
+     123
     ],
     [
-     "V-a-R",
-     99
+     "VAR",
+     131
     ],
     [
      "alongside",
-     110
+     148
     ],
     [
-     "stop-loss",
-     130
+     "stop",
+     164
+    ],
+    [
+     "-loss",
+     182
     ],
     [
      "and",
-     149
+     188
     ],
     [
      "BPV",
-     157
+     202
     ],
     [
      "limits.",
-     165
+     218
     ]
    ]
   },
@@ -6548,78 +6567,66 @@
    "id": "N052",
    "speaker": "teacher",
    "text": "Desks use ninety-five to ninety-nine per cent. Basel, for capital, uses ninety-nine per cent over ten days.",
-   "start": 19365,
-   "dur": 204,
+   "start": 18508,
+   "dur": 215,
    "hold": 0,
    "audio": null,
    "words": [
     [
      "Desks",
-     0
+     10
     ],
     [
      "use",
-     11
+     18
     ],
     [
-     "ninety-five",
-     19
+     "95",
+     25
     ],
     [
      "to",
-     42
+     44
     ],
     [
-     "ninety-nine",
-     47
-    ],
-    [
-     "per",
-     70
-    ],
-    [
-     "cent.",
-     77
+     "99%.",
+     52
     ],
     [
      "Basel,",
-     89
+     91
     ],
     [
      "for",
-     102
+     109
     ],
     [
      "capital,",
-     110
+     117
     ],
     [
      "uses",
-     127
+     139
     ],
     [
-     "ninety-nine",
-     136
+     "99",
+     145
     ],
     [
-     "per",
-     159
-    ],
-    [
-     "cent",
+     "%",
      166
     ],
     [
      "over",
-     176
+     179
     ],
     [
-     "ten",
-     185
+     "10",
+     189
     ],
     [
      "days.",
-     193
+     199
     ]
    ]
   },
@@ -6627,102 +6634,98 @@
    "id": "N053",
    "speaker": "teacher",
    "text": "For ten-day V-a-R, multiply one-day V-a-R by the square root of ten. One point two crore becomes about three point seven nine crore.",
-   "start": 19579,
-   "dur": 276,
+   "start": 18723,
+   "dur": 252,
    "hold": 0,
    "audio": null,
    "words": [
     [
      "For",
-     0
+     6
     ],
     [
-     "ten-day",
-     8
+     "10",
+     9
     ],
     [
-     "V-a-R,",
-     25
+     "day",
+     18
+    ],
+    [
+     "VAR,",
+     23
     ],
     [
      "multiply",
-     39
+     50
     ],
     [
-     "one-day",
-     58
+     "1",
+     60
     ],
     [
-     "V-a-R",
-     75
+     "day",
+     73
+    ],
+    [
+     "VAR",
+     79
     ],
     [
      "by",
-     87
-    ],
-    [
-     "the",
      93
     ],
     [
-     "square",
+     "the",
      102
     ],
     [
+     "square",
+     107
+    ],
+    [
      "root",
-     116
+     115
     ],
     [
      "of",
-     127
+     121
     ],
     [
-     "ten.",
-     133
+     "10.",
+     128
     ],
     [
-     "One",
-     143
+     "1",
+     145
     ],
     [
-     "point",
-     151
-    ],
-    [
-     "two",
-     164
+     ".2",
+     152
     ],
     [
      "crore",
-     172
+     167
     ],
     [
      "becomes",
-     185
+     174
     ],
     [
      "about",
-     201
+     185
     ],
     [
-     "three",
-     214
+     "3",
+     195
     ],
     [
-     "point",
-     226
-    ],
-    [
-     "seven",
-     239
-    ],
-    [
-     "nine",
-     251
+     ".79",
+     206
     ],
     [
      "crore.",
-     261
+     231
     ]
    ]
   },
@@ -6730,82 +6733,90 @@
    "id": "N055",
    "speaker": "teacher",
    "text": "V-a-R misses big crashes. So banks back-test it against actual daily results, and stress-test it with what-if questions.",
-   "start": 19866,
-   "dur": 216,
+   "start": 18975,
+   "dur": 256,
    "hold": 0,
    "audio": null,
    "words": [
     [
-     "V-a-R",
-     0
+     "VAR",
+     8
     ],
     [
      "misses",
-     11
+     19
     ],
     [
      "big",
-     23
+     35
     ],
     [
      "crashes.",
-     30
+     48
     ],
     [
      "So",
-     46
+     79
     ],
     [
      "banks",
-     52
+     84
     ],
     [
-     "back-test",
-     62
+     "backtest",
+     91
     ],
     [
      "it",
-     80
+     109
     ],
     [
      "against",
-     86
+     119
     ],
     [
      "actual",
-     100
+     127
     ],
     [
      "daily",
-     112
+     145
     ],
     [
-     "results,",
-     123
+     "results.",
+     154
     ],
     [
-     "and",
-     139
+     "And",
+     179
     ],
     [
-     "stress-test",
-     146
+     "stress",
+     183
+    ],
+    [
+     "test",
+     193
     ],
     [
      "it",
-     168
+     199
     ],
     [
      "with",
-     173
+     209
     ],
     [
-     "what-if",
-     182
+     "what",
+     218
+    ],
+    [
+     "-if",
+     226
     ],
     [
      "questions.",
-     196
+     233
     ]
    ]
   },
@@ -6813,66 +6824,70 @@
    "id": "N056",
    "speaker": "teacher",
    "text": "Check yourself. One: in pre-settlement risk, is the loss full principal or replacement cost?",
-   "start": 20092,
-   "dur": 168,
+   "start": 19230,
+   "dur": 191,
    "hold": 90,
    "audio": null,
    "words": [
     [
      "Check",
-     0
+     9
     ],
     [
      "yourself.",
-     11
+     13
     ],
     [
-     "One:",
-     29
+     "1.",
+     44
     ],
     [
-     "in",
-     38
+     "In",
+     59
     ],
     [
-     "pre-settlement",
-     43
+     "pre",
+     63
+    ],
+    [
+     "-settlement",
+     72
     ],
     [
      "risk,",
-     70
+     84
     ],
     [
      "is",
-     81
-    ],
-    [
-     "the",
-     87
-    ],
-    [
-     "loss",
-     94
-    ],
-    [
-     "full",
      103
     ],
     [
-     "principal",
+     "the",
+     107
+    ],
+    [
+     "loss",
      112
     ],
     [
+     "full",
+     117
+    ],
+    [
+     "principle",
+     129
+    ],
+    [
      "or",
-     130
+     141
     ],
     [
      "replacement",
-     135
+     156
     ],
     [
      "cost?",
-     157
+     168
     ]
    ]
   },
@@ -6880,102 +6895,102 @@
    "id": "N057",
    "speaker": "teacher",
    "text": "Replacement cost. Two: the bank must pay dollars later and has not covered the rate. The rupee falls, and it loses. Which risk?",
-   "start": 20361,
-   "dur": 276,
+   "start": 19512,
+   "dur": 274,
    "hold": 90,
    "audio": null,
    "words": [
     [
      "Replacement",
-     0
+     8
     ],
     [
      "cost.",
-     26
+     19
     ],
     [
-     "Two:",
-     39
-    ],
-    [
-     "the",
-     50
-    ],
-    [
-     "bank",
-     58
-    ],
-    [
-     "must",
-     69
-    ],
-    [
-     "pay",
-     80
-    ],
-    [
-     "dollars",
-     88
-    ],
-    [
-     "later",
-     106
-    ],
-    [
-     "and",
-     119
-    ],
-    [
-     "has",
-     127
-    ],
-    [
-     "not",
-     136
-    ],
-    [
-     "covered",
-     144
-    ],
-    [
-     "the",
-     162
-    ],
-    [
-     "rate.",
-     170
+     "2.",
+     33
     ],
     [
      "The",
-     183
+     68
     ],
     [
-     "rupee",
-     192
+     "bank",
+     73
     ],
     [
-     "falls,",
-     205
+     "must",
+     79
+    ],
+    [
+     "pay",
+     91
+    ],
+    [
+     "dollars",
+     100
+    ],
+    [
+     "later",
+     108
     ],
     [
      "and",
-     220
+     122
+    ],
+    [
+     "has",
+     135
+    ],
+    [
+     "not",
+     139
+    ],
+    [
+     "covered",
+     149
+    ],
+    [
+     "the",
+     160
+    ],
+    [
+     "rate.",
+     165
+    ],
+    [
+     "The",
+     186
+    ],
+    [
+     "rupee",
+     187
+    ],
+    [
+     "falls",
+     197
+    ],
+    [
+     "and",
+     206
     ],
     [
      "it",
-     229
+     219
     ],
     [
      "loses.",
-     235
+     224
     ],
     [
      "Which",
-     250
+     252
     ],
     [
      "risk?",
-     263
+     257
     ]
    ]
   },
@@ -6983,66 +6998,66 @@
    "id": "N058",
    "speaker": "teacher",
    "text": "Market risk. Before settlement, you lose the replacement cost; at settlement, the whole principal.",
-   "start": 20737,
-   "dur": 168,
+   "start": 19876,
+   "dur": 197,
    "hold": 0,
    "audio": null,
    "words": [
     [
      "Market",
-     0
+     10
     ],
     [
      "risk.",
-     12
+     16
     ],
     [
      "Before",
-     22
+     43
     ],
     [
      "settlement,",
-     34
+     50
     ],
     [
      "you",
-     54
+     75
     ],
     [
      "lose",
-     61
-    ],
-    [
-     "the",
-     70
-    ],
-    [
-     "replacement",
      76
     ],
     [
-     "cost;",
-     97
+     "the",
+     83
     ],
     [
-     "at",
-     107
+     "replacement",
+     90
+    ],
+    [
+     "cost.",
+     103
+    ],
+    [
+     "At",
+     131
     ],
     [
      "settlement,",
-     112
+     135
     ],
     [
      "the",
-     132
+     160
     ],
     [
      "whole",
-     139
+     161
     ],
     [
-     "principal.",
-     149
+     "principle.",
+     172
     ]
    ]
   },
@@ -7050,8 +7065,8 @@
    "id": "N059",
    "speaker": "teacher",
    "text": "Banks must keep some of their own money aside against trading losses: the capital charge. First, how do specific and general market risk differ?",
-   "start": 20946,
-   "dur": 288,
+   "start": 20072,
+   "dur": 312,
    "hold": 90,
    "audio": null,
    "words": [
@@ -7061,95 +7076,95 @@
     ],
     [
      "must",
-     12
+     10
     ],
     [
      "keep",
-     22
+     18
     ],
     [
      "some",
-     32
+     28
     ],
     [
      "of",
-     42
+     38
     ],
     [
      "their",
-     48
+     43
     ],
     [
      "own",
-     60
+     48
     ],
     [
      "money",
-     68
+     58
     ],
     [
      "aside",
-     79
+     66
     ],
     [
      "against",
-     91
+     79
     ],
     [
      "trading",
-     107
+     94
     ],
     [
-     "losses:",
-     123
+     "losses,",
+     106
     ],
     [
      "the",
-     139
+     131
     ],
     [
      "capital",
-     147
+     137
     ],
     [
      "charge.",
-     163
+     149
     ],
     [
      "First,",
-     179
-    ],
-    [
-     "how",
      193
     ],
     [
+     "how",
+     213
+    ],
+    [
      "do",
-     201
+     214
     ],
     [
      "specific",
-     207
+     219
     ],
     [
      "and",
-     224
+     235
     ],
     [
      "general",
-     232
-    ],
-    [
-     "market",
      248
     ],
     [
+     "market",
+     263
+    ],
+    [
      "risk",
-     262
+     272
     ],
     [
      "differ?",
-     272
+     282
     ]
    ]
   },
@@ -7157,14 +7172,14 @@
    "id": "N060",
    "speaker": "teacher",
    "text": "Specific risk comes from one issuer; general market risk from the whole market.",
-   "start": 21334,
-   "dur": 156,
+   "start": 20475,
+   "dur": 165,
    "hold": 0,
    "audio": null,
    "words": [
     [
      "Specific",
-     0
+     18
     ],
     [
      "risk",
@@ -7172,7 +7187,7 @@
     ],
     [
      "comes",
-     27
+     29
     ],
     [
      "from",
@@ -7180,39 +7195,39 @@
     ],
     [
      "one",
-     49
+     48
     ],
     [
-     "issuer;",
-     57
+     "issuer,",
+     58
     ],
     [
      "general",
-     72
+     91
     ],
     [
      "market",
-     88
+     96
     ],
     [
      "risk",
-     101
+     107
     ],
     [
      "from",
-     111
+     117
     ],
     [
      "the",
-     121
+     126
     ],
     [
      "whole",
-     129
+     130
     ],
     [
      "market.",
-     140
+     141
     ]
    ]
   },
@@ -7220,161 +7235,157 @@
    "id": "N061",
    "speaker": "teacher",
    "text": "For general interest-rate risk, which method does India use today, at thirty-one December twenty twenty-six?",
-   "start": 21501,
-   "dur": 180,
+   "start": 20639,
+   "dur": 199,
    "hold": 90,
    "audio": null,
    "words": [
     [
      "For",
-     0
+     10
     ],
     [
      "general",
-     7
+     13
     ],
     [
-     "interest-rate",
-     20
+     "interest",
+     25
+    ],
+    [
+     "rate",
+     35
     ],
     [
      "risk,",
-     43
+     44
     ],
     [
      "which",
-     53
+     67
     ],
     [
      "method",
-     63
+     71
     ],
     [
      "does",
-     74
+     82
     ],
     [
      "India",
-     83
+     90
     ],
     [
      "use",
-     92
-    ],
-    [
-     "today,",
      99
     ],
     [
-     "at",
-     111
+     "today",
+     110
     ],
     [
-     "thirty-one",
-     116
+     "at",
+     122
+    ],
+    [
+     "31",
+     137
     ],
     [
      "December",
-     134
-    ],
-    [
-     "twenty",
      149
     ],
     [
-     "twenty-six?",
-     160
+     "2026?",
+     162
     ]
    ]
   },
   {
    "id": "N062",
    "speaker": "teacher",
-   "text": "The Standardised Duration Method, not the Maturity Method. It is the method RBI prescribes, today and from April twenty twenty-seven.",
-   "start": 21781,
-   "dur": 240,
+   "text": "The Standardised Duration Method, not the Maturity Method. It is the method R-B-I prescribes, today and from April twenty twenty-seven.",
+   "start": 20928,
+   "dur": 289,
    "hold": 0,
    "audio": null,
    "words": [
     [
      "The",
-     0
+     8
     ],
     [
-     "Standardised",
-     7
+     "standardized",
+     15
     ],
     [
-     "Duration",
-     30
+     "duration",
+     33
     ],
     [
-     "Method,",
-     47
+     "method,",
+     49
     ],
     [
      "not",
-     61
+     77
     ],
     [
      "the",
-     68
+     88
     ],
     [
-     "Maturity",
-     75
+     "maturity",
+     94
     ],
     [
-     "Method.",
-     91
+     "method.",
+     105
     ],
     [
      "It",
-     106
+     121
     ],
     [
      "is",
-     111
+     140
     ],
     [
      "the",
-     116
+     144
     ],
     [
      "method",
-     124
+     148
     ],
     [
      "RBI",
-     136
+     158
     ],
     [
      "prescribes,",
-     143
+     174
     ],
     [
      "today",
-     165
+     201
     ],
     [
      "and",
-     176
+     211
     ],
     [
      "from",
-     183
+     228
     ],
     [
      "April",
-     192
+     235
     ],
     [
-     "twenty",
-     202
-    ],
-    [
-     "twenty-seven.",
-     215
+     "2027.",
+     245
     ]
    ]
   },
@@ -7382,85 +7393,85 @@
    "id": "N063",
    "speaker": "teacher",
    "text": "Picture fifteen boxes, called time bands, sorted by how long each bond has left.",
-   "start": 22032,
-   "dur": 168,
+   "start": 21217,
+   "dur": 178,
    "hold": 0,
    "audio": null,
    "words": [
     [
      "Picture",
-     0
+     5
     ],
     [
-     "fifteen",
-     17
+     "15",
+     10
     ],
     [
      "boxes,",
-     33
+     30
     ],
     [
      "called",
-     48
+     54
     ],
     [
      "time",
-     62
+     63
     ],
     [
      "bands,",
-     73
+     76
     ],
     [
      "sorted",
-     87
+     95
     ],
     [
      "by",
-     102
+     106
     ],
     [
      "how",
-     108
+     115
     ],
     [
      "long",
-     116
+     125
     ],
     [
      "each",
-     127
+     134
     ],
     [
      "bond",
-     137
+     145
     ],
     [
      "has",
-     147
+     152
     ],
     [
      "left.",
-     156
+     160
     ]
    ]
   },
   {
    "id": "N063b",
    "speaker": "teacher",
-   "text": "For each bond, the bank multiplies its MD by an assumed yield rise: one per cent for short bonds, zero point six for long.",
-   "start": 22210,
-   "dur": 288,
+   "text": "For each bond, the bank multiplies its M-D by an assumed yield rise: one per cent for short bonds, zero point six for long.",
+   "start": 21396,
+   "dur": 255,
    "hold": 0,
    "audio": null,
    "words": [
     [
      "For",
-     0
+     8
     ],
     [
      "each",
-     9
+     11
     ],
     [
      "bond,",
@@ -7468,7 +7479,7 @@
     ],
     [
      "the",
-     35
+     41
     ],
     [
      "bank",
@@ -7476,79 +7487,71 @@
     ],
     [
      "multiplies",
-     56
+     51
     ],
     [
      "its",
-     82
+     72
     ],
     [
      "MD",
-     91
+     79
     ],
     [
      "by",
-     98
+     91
     ],
     [
      "an",
-     105
+     102
     ],
     [
      "assumed",
-     112
+     107
     ],
     [
      "yield",
-     131
+     121
     ],
     [
-     "rise:",
-     145
+     "rise.",
+     132
     ],
     [
-     "one",
-     159
+     "1",
+     158
     ],
     [
-     "per",
-     169
-    ],
-    [
-     "cent",
-     178
+     "%",
+     164
     ],
     [
      "for",
-     190
+     171
     ],
     [
      "short",
-     199
+     179
     ],
     [
      "bonds,",
-     213
+     187
     ],
     [
-     "zero",
-     229
+     "0",
+     211
     ],
     [
-     "point",
-     241
-    ],
-    [
-     "six",
-     255
+     ".6",
+     216
     ],
     [
      "for",
-     265
+     232
     ],
     [
      "long.",
-     274
+     241
     ]
    ]
   },
@@ -7556,38 +7559,38 @@
    "id": "N063a",
    "speaker": "teacher",
    "text": "The fifteen boxes sit in three zones: up to one year, one to three point six years, and over three point six years.",
-   "start": 22509,
-   "dur": 276,
+   "start": 21651,
+   "dur": 224,
    "hold": 0,
    "audio": null,
    "words": [
     [
      "The",
-     0
+     6
     ],
     [
-     "fifteen",
-     10
+     "15",
+     12
     ],
     [
      "boxes",
-     29
+     26
     ],
     [
      "sit",
-     43
+     38
     ],
     [
      "in",
-     52
+     48
     ],
     [
-     "three",
-     59
+     "3",
+     57
     ],
     [
-     "zones:",
-     74
+     "zones,",
+     66
     ],
     [
      "up",
@@ -7595,63 +7598,55 @@
     ],
     [
      "to",
-     98
+     95
     ],
     [
-     "one",
-     105
+     "1",
+     101
     ],
     [
      "year,",
-     114
+     107
     ],
     [
-     "one",
-     128
+     "1",
+     125
     ],
     [
      "to",
-     138
+     132
     ],
     [
-     "three",
-     145
+     "3",
+     137
     ],
     [
-     "point",
-     159
+     ".6",
+     144
     ],
     [
-     "six",
-     174
-    ],
-    [
-     "years,",
-     183
+     "years",
+     158
     ],
     [
      "and",
-     200
+     167
     ],
     [
      "over",
-     209
+     181
     ],
     [
-     "three",
-     221
+     "3",
+     194
     ],
     [
-     "point",
-     236
-    ],
-    [
-     "six",
-     250
+     ".6",
+     202
     ],
     [
      "years.",
-     259
+     215
     ]
    ]
   },
@@ -7659,8 +7654,8 @@
    "id": "N064",
    "speaker": "teacher",
    "text": "The charge for general market risk adds four parts: the net open position, vertical disallowance, horizontal disallowance, and a charge for options.",
-   "start": 22795,
-   "dur": 264,
+   "start": 21875,
+   "dur": 313,
    "hold": 0,
    "audio": null,
    "words": [
@@ -7670,87 +7665,87 @@
     ],
     [
      "charge",
-     7
-    ],
-    [
-     "for",
      19
     ],
     [
+     "for",
+     29
+    ],
+    [
      "general",
-     27
+     38
     ],
     [
      "market",
-     41
+     50
     ],
     [
      "risk",
-     53
+     59
     ],
     [
      "adds",
-     62
+     70
     ],
     [
-     "four",
-     71
+     "4",
+     82
     ],
     [
-     "parts:",
-     80
+     "parts.",
+     94
     ],
     [
-     "the",
-     92
+     "The",
+     121
     ],
     [
      "net",
-     99
+     123
     ],
     [
      "open",
-     106
+     130
     ],
     [
      "position,",
-     115
+     140
     ],
     [
      "vertical",
-     133
+     167
     ],
     [
      "disallowance,",
-     149
+     179
     ],
     [
      "horizontal",
-     174
+     212
     ],
     [
-     "disallowance,",
-     193
+     "disallowance",
+     222
     ],
     [
      "and",
-     218
+     250
     ],
     [
      "a",
-     225
+     260
     ],
     [
      "charge",
-     229
+     264
     ],
     [
      "for",
-     241
+     273
     ],
     [
      "options.",
-     248
+     282
     ]
    ]
   },
@@ -7758,94 +7753,94 @@
    "id": "N065",
    "speaker": "teacher",
    "text": "Vertical disallowance first. Inside one box, the bank holds one bond and has sold another. You would think they cancel out.",
-   "start": 23070,
-   "dur": 252,
+   "start": 22188,
+   "dur": 248,
    "hold": 0,
    "audio": null,
    "words": [
     [
      "Vertical",
-     0
+     15
     ],
     [
      "disallowance",
-     18
+     15
     ],
     [
      "first.",
-     45
+     35
     ],
     [
      "Inside",
-     59
+     64
     ],
     [
      "one",
-     73
+     71
     ],
     [
      "box,",
-     81
+     83
     ],
     [
      "the",
-     91
+     103
     ],
     [
      "bank",
-     100
+     106
     ],
     [
      "holds",
-     110
+     113
     ],
     [
      "one",
-     122
+     124
     ],
     [
      "bond",
-     130
+     135
     ],
     [
      "and",
-     140
+     145
     ],
     [
      "has",
-     148
+     155
     ],
     [
      "sold",
-     156
+     160
     ],
     [
      "another.",
-     167
+     170
     ],
     [
      "You",
-     185
+     198
     ],
     [
      "would",
-     193
+     204
     ],
     [
      "think",
-     205
+     208
     ],
     [
      "they",
-     217
+     214
     ],
     [
      "cancel",
-     228
+     221
     ],
     [
      "out.",
-     242
+     230
     ]
    ]
   },
@@ -7853,110 +7848,106 @@
    "id": "N065a",
    "speaker": "teacher",
    "text": "But two different bonds never move exactly together. That leftover risk is basis risk. So five per cent of the matched amount still needs capital.",
-   "start": 23332,
-   "dur": 300,
+   "start": 22436,
+   "dur": 297,
    "hold": 0,
    "audio": null,
    "words": [
     [
      "But",
-     0
-    ],
-    [
-     "two",
      8
     ],
     [
+     "two",
+     13
+    ],
+    [
      "different",
-     16
+     23
     ],
     [
      "bonds",
-     37
+     34
     ],
     [
      "never",
-     49
+     44
     ],
     [
      "move",
-     61
+     57
     ],
     [
      "exactly",
-     71
+     69
     ],
     [
      "together.",
-     88
+     85
     ],
     [
      "That",
-     108
+     116
     ],
     [
      "leftover",
-     118
+     127
     ],
     [
      "risk",
-     137
+     142
     ],
     [
      "is",
-     147
+     154
     ],
     [
      "basis",
-     153
-    ],
-    [
-     "risk.",
      165
     ],
     [
-     "So",
+     "risk.",
      178
     ],
     [
-     "five",
-     184
+     "So",
+     204
     ],
     [
-     "per",
-     194
+     "5",
+     210
     ],
     [
-     "cent",
-     202
+     "%",
+     222
     ],
     [
      "of",
-     212
+     231
     ],
     [
      "the",
-     218
+     238
     ],
     [
      "matched",
-     227
-    ],
-    [
-     "amount",
      243
     ],
     [
+     "amount",
+     251
+    ],
+    [
      "still",
-     257
+     262
     ],
     [
      "needs",
-     269
+     276
     ],
     [
      "capital.",
-     282
+     285
     ]
    ]
   },
@@ -7964,8 +7955,8 @@
    "id": "N067",
    "speaker": "teacher",
    "text": "Horizontal disallowance is across boxes and zones. Short-term and long-term rates do not always move together, so matching across boxes also gets a charge.",
-   "start": 23643,
-   "dur": 288,
+   "start": 22733,
+   "dur": 327,
    "hold": 0,
    "audio": null,
    "words": [
@@ -7975,95 +7966,103 @@
     ],
     [
      "disallowance",
-     20
+     32
     ],
     [
      "is",
-     44
+     56
     ],
     [
      "across",
-     50
+     62
     ],
     [
      "boxes",
-     63
+     77
     ],
     [
      "and",
-     74
+     92
     ],
     [
      "zones.",
-     81
+     102
     ],
     [
-     "Short-term",
-     94
+     "Short",
+     137
+    ],
+    [
+     "term",
+     137
     ],
     [
      "and",
-     114
+     146
     ],
     [
-     "long-term",
-     122
+     "long",
+     154
     ],
     [
-     "rates",
-     140
+     "term",
+     160
+    ],
+    [
+     "weights",
+     167
     ],
     [
      "do",
-     151
+     176
     ],
     [
      "not",
-     157
+     183
     ],
     [
      "always",
-     164
+     192
     ],
     [
      "move",
-     177
+     207
     ],
     [
      "together,",
-     186
+     215
     ],
     [
      "so",
-     205
+     236
     ],
     [
      "matching",
-     210
+     245
     ],
     [
      "across",
-     227
+     257
     ],
     [
      "boxes",
-     240
+     268
     ],
     [
      "also",
-     251
+     283
     ],
     [
      "gets",
-     260
+     295
     ],
     [
      "a",
-     270
+     304
     ],
     [
      "charge.",
-     273
+     310
     ]
    ]
   },
@@ -8071,82 +8070,74 @@
    "id": "N068",
    "speaker": "teacher",
    "text": "Write this down, slowly. Inside Zone One, forty per cent. Inside Zone Two, or inside Zone Three, thirty.",
-   "start": 23942,
-   "dur": 216,
+   "start": 23060,
+   "dur": 246,
    "hold": 0,
    "audio": null,
    "words": [
     [
      "Write",
-     0
+     8
     ],
     [
      "this",
-     12
+     10
     ],
     [
-     "down,",
-     23
+     "down",
+     18
     ],
     [
      "slowly.",
-     35
+     30
     ],
     [
      "Inside",
-     51
+     77
     ],
     [
-     "Zone",
-     66
+     "zone",
+     78
     ],
     [
-     "One,",
-     76
-    ],
-    [
-     "forty",
+     "1,",
      86
     ],
     [
-     "per",
-     99
-    ],
-    [
-     "cent.",
-     107
+     "40%.",
+     109
     ],
     [
      "Inside",
-     119
+     135
     ],
     [
-     "Zone",
-     134
+     "zone",
+     152
     ],
     [
-     "Two,",
-     144
-    ],
-    [
-     "or",
-     154
-    ],
-    [
-     "inside",
+     "2",
      160
     ],
     [
-     "Zone",
-     175
+     "or",
+     172
     ],
     [
-     "Three,",
-     185
+     "inside",
+     186
     ],
     [
-     "thirty.",
-     200
+     "zone",
+     198
+    ],
+    [
+     "3,",
+     205
+    ],
+    [
+     "30.",
+     225
     ]
    ]
   },
@@ -8154,58 +8145,58 @@
    "id": "N068d",
    "speaker": "teacher",
    "text": "Between neighbouring zones, forty. Zone One against Zone Three, the full hundred.",
-   "start": 24168,
-   "dur": 144,
+   "start": 23306,
+   "dur": 175,
    "hold": 0,
    "audio": null,
    "words": [
     [
      "Between",
-     0
+     10
     ],
     [
      "neighbouring",
-     14
+     18
     ],
     [
      "zones,",
-     37
+     31
     ],
     [
-     "forty.",
-     49
+     "40.",
+     56
     ],
     [
      "Zone",
-     61
+     84
     ],
     [
-     "One",
-     70
+     "1",
+     92
     ],
     [
      "against",
-     77
+     102
     ],
     [
-     "Zone",
-     91
-    ],
-    [
-     "Three,",
-     100
-    ],
-    [
-     "the",
+     "zone",
      112
     ],
     [
-     "full",
-     119
+     "3,",
+     121
     ],
     [
-     "hundred.",
-     128
+     "the",
+     144
+    ],
+    [
+     "full",
+     144
+    ],
+    [
+     "100.",
+     155
     ]
    ]
   },
@@ -8213,34 +8204,34 @@
    "id": "N068a",
    "speaker": "teacher",
    "text": "Easy way to hold it: the further apart the zones, the bigger the charge. Zone One against Three is the full hundred.",
-   "start": 24322,
-   "dur": 264,
+   "start": 23481,
+   "dur": 233,
    "hold": 0,
    "audio": null,
    "words": [
     [
      "Easy",
-     0
+     8
     ],
     [
      "way",
-     11
+     16
     ],
     [
      "to",
-     20
+     23
     ],
     [
      "hold",
      27
     ],
     [
-     "it:",
-     38
+     "it?",
+     34
     ],
     [
-     "the",
-     47
+     "The",
+     51
     ],
     [
      "further",
@@ -8248,63 +8239,63 @@
     ],
     [
      "apart",
-     74
+     65
     ],
     [
      "the",
-     88
+     77
     ],
     [
      "zones,",
-     97
+     83
     ],
     [
      "the",
-     113
+     102
     ],
     [
      "bigger",
-     122
+     104
     ],
     [
      "the",
-     138
+     112
     ],
     [
      "charge.",
-     147
+     120
     ],
     [
      "Zone",
-     165
+     128
     ],
     [
-     "One",
-     176
+     "1",
+     151
     ],
     [
      "against",
-     185
+     161
     ],
     [
-     "Three",
-     203
+     "3",
+     171
     ],
     [
      "is",
-     217
+     185
     ],
     [
      "the",
-     223
+     195
     ],
     [
      "full",
-     232
+     200
     ],
     [
-     "hundred.",
-     244
+     "100.",
+     209
     ]
    ]
   },
@@ -8312,102 +8303,102 @@
    "id": "N068b",
    "speaker": "teacher",
    "text": "Try one. Zone One has a long of twenty crore, Zone Three a short of ten crore, Zone Two is empty. The charge?",
-   "start": 24597,
-   "dur": 276,
+   "start": 23714,
+   "dur": 250,
    "hold": 240,
    "audio": null,
    "words": [
     [
      "Try",
-     0
-    ],
-    [
-     "one.",
      10
     ],
     [
-     "Zone",
-     23
+     "one.",
+     12
     ],
     [
-     "One",
-     35
+     "Zone",
+     43
+    ],
+    [
+     "1",
+     43
     ],
     [
      "has",
-     45
+     53
     ],
     [
      "a",
-     55
+     61
     ],
     [
      "long",
-     60
+     69
     ],
     [
      "of",
      73
     ],
     [
-     "twenty",
-     80
+     "20",
+     81
     ],
     [
-     "crore,",
-     98
+     "crore.",
+     93
     ],
     [
      "Zone",
-     115
+     113
     ],
     [
-     "Three",
-     128
+     "3",
+     118
     ],
     [
      "a",
-     143
+     130
     ],
     [
      "short",
-     148
+     137
     ],
     [
      "of",
-     163
+     144
     ],
     [
-     "ten",
-     171
+     "10",
+     152
     ],
     [
-     "crore,",
-     181
+     "crore.",
+     160
     ],
     [
      "Zone",
-     198
+     182
     ],
     [
-     "Two",
-     211
+     "2",
+     189
     ],
     [
      "is",
-     221
+     198
     ],
     [
      "empty.",
-     228
+     205
     ],
     [
      "The",
-     246
+     231
     ],
     [
      "charge?",
-     256
+     236
     ]
    ]
   },
@@ -8415,26 +8406,26 @@
    "id": "N068c",
    "speaker": "teacher",
    "text": "Ten crore. The matched part is ten, the smaller side, and Zone One against Zone Three is one hundred per cent.",
-   "start": 25123,
-   "dur": 252,
+   "start": 24205,
+   "dur": 216,
    "hold": 0,
    "audio": null,
    "words": [
     [
-     "Ten",
-     0
+     "10",
+     5
     ],
     [
      "crore.",
-     9
+     14
     ],
     [
      "The",
-     25
+     35
     ],
     [
      "matched",
-     34
+     42
     ],
     [
      "part",
@@ -8442,67 +8433,55 @@
     ],
     [
      "is",
-     64
+     61
     ],
     [
-     "ten,",
-     70
+     "10,",
+     69
     ],
     [
      "the",
-     82
+     89
     ],
     [
      "smaller",
-     91
+     90
     ],
     [
-     "side,",
-     109
+     "side.",
+     99
     ],
     [
-     "and",
-     123
+     "And",
+     120
     ],
     [
-     "Zone",
+     "zone",
+     126
+    ],
+    [
+     "1",
      132
     ],
     [
-     "One",
+     "against",
      143
     ],
     [
-     "against",
+     "zone",
      152
     ],
     [
-     "Zone",
-     170
-    ],
-    [
-     "Three",
-     182
+     "3",
+     160
     ],
     [
      "is",
-     195
+     172
     ],
     [
-     "one",
-     202
-    ],
-    [
-     "hundred",
-     211
-    ],
-    [
-     "per",
-     229
-    ],
-    [
-     "cent.",
-     238
+     "100%.",
+     182
     ]
    ]
   },
@@ -8510,86 +8489,82 @@
    "id": "N069",
    "speaker": "teacher",
    "text": "Quick sum. Inside one box, long is one hundred crore and short is sixty crore. Find the vertical disallowance.",
-   "start": 25386,
-   "dur": 228,
+   "start": 24421,
+   "dur": 245,
    "hold": 240,
    "audio": null,
    "words": [
     [
      "Quick",
-     0
-    ],
-    [
-     "sum.",
      12
     ],
     [
+     "sum.",
+     22
+    ],
+    [
      "Inside",
-     23
+     49
     ],
     [
      "one",
-     37
-    ],
-    [
-     "box,",
-     45
-    ],
-    [
-     "long",
      55
     ],
     [
+     "box,",
+     64
+    ],
+    [
+     "long",
+     90
+    ],
+    [
      "is",
-     66
+     93
     ],
     [
-     "one",
-     72
-    ],
-    [
-     "hundred",
-     80
+     "100",
+     102
     ],
     [
      "crore",
-     97
+     120
     ],
     [
      "and",
-     109
+     128
     ],
     [
      "short",
-     117
+     141
     ],
     [
      "is",
-     129
+     151
     ],
     [
-     "sixty",
-     136
+     "60",
+     159
     ],
     [
      "crore.",
-     148
+     170
     ],
     [
      "Find",
-     162
+     191
     ],
     [
      "the",
-     173
+     200
     ],
     [
      "vertical",
-     181
+     207
     ],
     [
      "disallowance.",
-     199
+     215
     ]
    ]
   },
@@ -8597,300 +8572,284 @@
    "id": "N070",
    "speaker": "teacher",
    "text": "Three crore rupees. The matched amount is sixty crore, the smaller side; sixty times five per cent is three crore.",
-   "start": 25864,
-   "dur": 240,
+   "start": 24906,
+   "dur": 223,
    "hold": 0,
    "audio": null,
    "words": [
     [
-     "Three",
-     0
+     "3",
+     7
     ],
     [
      "crore",
-     13
+     12
     ],
     [
      "rupees.",
-     25
+     19
     ],
     [
      "The",
-     42
+     34
     ],
     [
      "matched",
-     50
+     51
     ],
     [
      "amount",
-     67
+     61
     ],
     [
      "is",
-     81
+     70
     ],
     [
-     "sixty",
-     88
+     "60",
+     78
     ],
     [
      "crore,",
-     100
+     91
     ],
     [
      "the",
-     115
+     107
     ],
     [
      "smaller",
-     123
+     108
     ],
     [
-     "side;",
-     140
+     "side.",
+     115
     ],
     [
-     "sixty",
-     152
+     "60",
+     143
     ],
     [
      "times",
-     165
+     151
     ],
     [
-     "five",
-     177
+     "5",
+     161
     ],
     [
-     "per",
-     188
-    ],
-    [
-     "cent",
-     196
+     "%",
+     172
     ],
     [
      "is",
-     207
+     183
     ],
     [
-     "three",
-     213
+     "3",
+     194
     ],
     [
      "crore.",
-     225
+     205
     ]
    ]
   },
   {
    "id": "N071",
    "speaker": "teacher",
-   "text": "Now a rule issued but not yet in force: RBI's Market Risk Directions twenty twenty-six take effect on one April twenty twenty-seven.",
-   "start": 26115,
-   "dur": 264,
+   "text": "Now a rule issued but not yet in force: R-B-I's Market Risk Directions twenty twenty-six take effect on one April twenty twenty-seven.",
+   "start": 25129,
+   "dur": 281,
    "hold": 0,
    "audio": null,
    "words": [
     [
      "Now",
-     0
+     10
     ],
     [
      "a",
-     8
+     13
     ],
     [
      "rule",
-     12
+     21
     ],
     [
      "issued",
-     22
+     27
     ],
     [
      "but",
-     36
+     43
     ],
     [
      "not",
-     44
+     53
     ],
     [
      "yet",
-     52
+     64
     ],
     [
      "in",
-     60
+     71
     ],
     [
-     "force:",
-     66
+     "force.",
+     76
     ],
     [
      "RBI's",
-     79
+     109
     ],
     [
      "Market",
-     91
+     122
     ],
     [
      "Risk",
-     105
+     131
     ],
     [
      "Directions",
-     115
+     140
     ],
     [
-     "twenty",
-     137
-    ],
-    [
-     "twenty-six",
-     151
+     "2026",
+     154
     ],
     [
      "take",
-     173
+     185
     ],
     [
      "effect",
-     183
+     199
     ],
     [
      "on",
-     197
+     209
     ],
     [
-     "one",
-     202
+     "1",
+     218
     ],
     [
      "April",
-     210
+     227
     ],
     [
-     "twenty",
-     222
-    ],
-    [
-     "twenty-seven.",
-     236
+     "2027.",
+     240
     ]
    ]
   },
   {
    "id": "N072",
    "speaker": "teacher",
-   "text": "Old answer to avoid: since April twenty twenty-four, the capital trading book is HFT, Held for Trading, alone. Adding AFS, Available for Sale, is old.",
-   "start": 26389,
-   "dur": 300,
+   "text": "Old answer to avoid: since April twenty twenty-four, the capital trading book is H-F-T, Held for Trading, alone. Adding A-F-S, Available for Sale, is old.",
+   "start": 25409,
+   "dur": 333,
    "hold": 0,
    "audio": null,
    "words": [
     [
      "Old",
-     0
+     7
     ],
     [
      "answer",
-     8
+     12
     ],
     [
      "to",
      22
     ],
     [
-     "avoid:",
-     28
+     "avoid.",
+     30
     ],
     [
-     "since",
-     42
+     "Since",
+     58
     ],
     [
      "April",
-     54
+     64
     ],
     [
-     "twenty",
-     66
-    ],
-    [
-     "twenty-four,",
-     79
+     "2024,",
+     75
     ],
     [
      "the",
-     105
+     115
     ],
     [
      "capital",
-     113
+     118
     ],
     [
      "trading",
-     129
+     130
     ],
     [
      "book",
-     145
+     138
     ],
     [
      "is",
-     155
+     148
     ],
     [
      "HFT,",
-     161
+     157
     ],
     [
-     "Held",
-     171
-    ],
-    [
-     "for",
-     181
-    ],
-    [
-     "Trading,",
+     "held",
      189
     ],
     [
+     "for",
+     193
+    ],
+    [
+     "trading,",
+     201
+    ],
+    [
      "alone.",
-     207
+     220
     ],
     [
      "Adding",
-     221
+     248
     ],
     [
      "AFS,",
-     234
+     257
     ],
     [
-     "Available",
-     244
+     "available",
+     286
     ],
     [
      "for",
-     264
+     292
     ],
     [
-     "Sale,",
-     272
+     "sale,",
+     302
     ],
     [
      "is",
-     284
+     318
     ],
     [
      "old.",
-     290
+     323
     ]
    ]
   },
@@ -8898,8 +8857,8 @@
    "id": "N073",
    "speaker": "teacher",
    "text": "The coming rules also put forex risk, gold included, on both books.",
-   "start": 26700,
-   "dur": 144,
+   "start": 25742,
+   "dur": 152,
    "hold": 0,
    "audio": null,
    "words": [
@@ -8909,47 +8868,47 @@
     ],
     [
      "coming",
-     8
+     20
     ],
     [
      "rules",
-     23
+     29
     ],
     [
      "also",
-     36
+     37
     ],
     [
      "put",
-     47
+     52
     ],
     [
      "forex",
-     55
+     59
     ],
     [
      "risk,",
-     68
+     76
     ],
     [
      "gold",
-     80
+     95
     ],
     [
      "included,",
-     91
+     99
     ],
     [
      "on",
-     112
-    ],
-    [
-     "both",
      119
     ],
     [
+     "both",
+     125
+    ],
+    [
      "books.",
-     129
+     134
     ]
    ]
   },
@@ -8957,86 +8916,86 @@
    "id": "N073a",
    "speaker": "teacher",
    "text": "For the exam, know them as issued and coming; the rules in force are the ones you just learned.",
-   "start": 26854,
-   "dur": 228,
+   "start": 25894,
+   "dur": 201,
    "hold": 0,
    "audio": null,
    "words": [
     [
      "For",
-     0
+     5
     ],
     [
      "the",
-     10
+     9
     ],
     [
      "exam,",
-     19
+     13
     ],
     [
      "know",
-     33
+     39
     ],
     [
      "them",
-     45
+     42
     ],
     [
      "as",
-     57
+     49
     ],
     [
-     "issued",
-     64
+     "Issued",
+     61
     ],
     [
      "and",
      81
     ],
     [
-     "coming;",
-     90
+     "Coming.",
+     91
     ],
     [
-     "the",
-     109
+     "The",
+     115
     ],
     [
      "rules",
-     119
+     121
     ],
     [
      "in",
-     133
+     127
     ],
     [
      "force",
-     140
+     133
     ],
     [
      "are",
-     154
+     143
     ],
     [
      "the",
-     164
+     152
     ],
     [
      "ones",
-     173
+     157
     ],
     [
      "you",
-     185
+     163
     ],
     [
      "just",
-     195
+     170
     ],
     [
      "learned.",
-     207
+     181
     ]
    ]
   },
@@ -9044,62 +9003,58 @@
    "id": "N074",
    "speaker": "teacher",
    "text": "Check yourself. One: what risk does the five per cent vertical disallowance capture?",
-   "start": 27093,
-   "dur": 156,
+   "start": 26095,
+   "dur": 169,
    "hold": 90,
    "audio": null,
    "words": [
     [
      "Check",
-     0
+     8
     ],
     [
      "yourself.",
-     11
+     12
     ],
     [
-     "One:",
-     29
-    ],
-    [
-     "what",
-     39
-    ],
-    [
-     "risk",
+     "1.",
      48
     ],
     [
+     "What",
+     62
+    ],
+    [
+     "risk",
+     68
+    ],
+    [
      "does",
-     57
+     80
     ],
     [
      "the",
-     66
+     89
     ],
     [
-     "five",
-     73
+     "5",
+     95
     ],
     [
-     "per",
-     83
-    ],
-    [
-     "cent",
-     90
+     "%",
+     103
     ],
     [
      "vertical",
-     99
-    ],
-    [
-     "disallowance",
      116
     ],
     [
+     "disallowance",
+     127
+    ],
+    [
      "capture?",
-     139
+     149
     ]
    ]
   },
@@ -9107,70 +9062,70 @@
    "id": "N075",
    "speaker": "teacher",
    "text": "Basis risk inside the same box. Two: horizontal disallowance between Zone One and Zone Three?",
-   "start": 27349,
-   "dur": 180,
+   "start": 26355,
+   "dur": 217,
    "hold": 90,
    "audio": null,
    "words": [
     [
      "Basis",
-     0
+     9
     ],
     [
      "risk",
-     11
+     18
     ],
     [
      "inside",
-     21
+     26
     ],
     [
      "the",
-     34
+     41
     ],
     [
      "same",
-     42
+     48
     ],
     [
      "box.",
-     52
+     59
     ],
     [
-     "Two:",
-     61
+     "2.",
+     81
     ],
     [
-     "horizontal",
-     71
+     "Horizontal",
+     106
     ],
     [
      "disallowance",
-     92
+     115
     ],
     [
      "between",
-     117
+     138
     ],
     [
-     "Zone",
-     132
-    ],
-    [
-     "One",
-     142
-    ],
-    [
-     "and",
+     "zone",
      149
     ],
     [
-     "Zone",
-     157
+     "1",
+     158
     ],
     [
-     "Three?",
-     167
+     "and",
+     170
+    ],
+    [
+     "zone",
+     181
+    ],
+    [
+     "3?",
+     189
     ]
    ]
   },
@@ -9178,74 +9133,58 @@
    "id": "N076",
    "speaker": "teacher",
    "text": "One hundred per cent. Vertical is five per cent inside one box; horizontal is across boxes.",
-   "start": 27630,
-   "dur": 192,
+   "start": 26662,
+   "dur": 206,
    "hold": 0,
    "audio": null,
    "words": [
     [
-     "One",
-     0
-    ],
-    [
-     "hundred",
-     8
-    ],
-    [
-     "per",
-     25
-    ],
-    [
-     "cent.",
-     33
+     "100%.",
+     17
     ],
     [
      "Vertical",
-     46
+     38
     ],
     [
      "is",
+     52
+    ],
+    [
+     "5",
      65
     ],
     [
-     "five",
-     71
-    ],
-    [
-     "per",
-     81
-    ],
-    [
-     "cent",
-     90
+     "%",
+     76
     ],
     [
      "inside",
-     100
+     91
     ],
     [
      "one",
-     115
+     101
     ],
     [
-     "box;",
-     123
+     "box.",
+     112
     ],
     [
-     "horizontal",
-     134
+     "Horizontal",
+     122
     ],
     [
      "is",
-     157
+     149
     ],
     [
      "across",
-     163
+     162
     ],
     [
      "boxes.",
-     177
+     178
     ]
    ]
   },
@@ -9253,46 +9192,46 @@
    "id": "N077",
    "speaker": "teacher",
    "text": "Last, how a bank sorts and values its investments.",
-   "start": 27862,
-   "dur": 108,
+   "start": 26868,
+   "dur": 118,
    "hold": 90,
    "audio": null,
    "words": [
     [
      "Last,",
-     0
-    ],
-    [
-     "how",
      13
     ],
     [
-     "a",
-     21
-    ],
-    [
-     "bank",
+     "how",
      25
     ],
     [
+     "a",
+     31
+    ],
+    [
+     "bank",
+     38
+    ],
+    [
      "sorts",
-     36
+     44
     ],
     [
      "and",
-     49
+     56
     ],
     [
      "values",
-     57
+     69
     ],
     [
      "its",
-     72
+     85
     ],
     [
      "investments.",
-     80
+     94
     ]
    ]
   },
@@ -9300,102 +9239,98 @@
    "id": "N079",
    "speaker": "teacher",
    "text": "Under the Investment Portfolio Directions twenty twenty-five, banks hold securities only in demat, that is electronic, form, and sort them into three buckets.",
-   "start": 28071,
-   "dur": 276,
+   "start": 27076,
+   "dur": 312,
    "hold": 0,
    "audio": null,
    "words": [
     [
      "Under",
-     0
+     9
     ],
     [
      "the",
-     10
+     14
     ],
     [
      "Investment",
-     17
+     19
     ],
     [
      "Portfolio",
-     36
+     35
     ],
     [
      "Directions",
-     54
+     53
     ],
     [
-     "twenty",
-     73
-    ],
-    [
-     "twenty-five,",
-     85
+     "2025,",
+     65
     ],
     [
      "banks",
-     108
+     121
     ],
     [
      "hold",
-     118
+     121
     ],
     [
      "securities",
-     127
+     130
     ],
     [
      "only",
-     146
+     148
     ],
     [
      "in",
-     154
+     164
     ],
     [
-     "demat,",
-     160
+     "DMAT,",
+     177
     ],
     [
      "that",
-     172
+     202
     ],
     [
      "is",
-     181
+     205
     ],
     [
-     "electronic,",
-     186
+     "electronic",
+     210
     ],
     [
      "form,",
-     207
+     228
     ],
     [
      "and",
-     217
+     249
     ],
     [
      "sort",
-     224
+     257
     ],
     [
      "them",
-     233
+     266
     ],
     [
      "into",
-     241
+     273
     ],
     [
      "three",
-     250
+     284
     ],
     [
      "buckets.",
-     260
+     295
     ]
    ]
   },
@@ -9403,1056 +9338,1036 @@
    "id": "N079a",
    "speaker": "teacher",
    "text": "This sorting confuses many officers, so here is one simple picture. The bucket depends on what the bank plans to do with the bond.",
-   "start": 28357,
-   "dur": 288,
+   "start": 27388,
+   "dur": 271,
    "hold": 0,
    "audio": null,
    "words": [
     [
      "This",
-     0
+     8
     ],
     [
      "sorting",
-     11
+     14
     ],
     [
      "confuses",
-     29
+     25
     ],
     [
      "many",
-     48
+     47
     ],
     [
-     "officers,",
-     59
+     "officers.",
+     60
     ],
     [
-     "so",
-     81
-    ],
-    [
-     "here",
+     "So",
      88
     ],
     [
+     "here",
+     91
+    ],
+    [
      "is",
-     99
+     100
     ],
     [
      "one",
-     106
+     109
     ],
     [
      "simple",
-     114
+     118
     ],
     [
      "picture.",
-     130
+     133
     ],
     [
      "The",
-     149
-    ],
-    [
-     "bucket",
      158
     ],
     [
+     "bucket",
+     161
+    ],
+    [
      "depends",
-     174
+     171
     ],
     [
      "on",
-     191
+     187
     ],
     [
      "what",
-     198
+     194
     ],
     [
      "the",
-     209
+     202
     ],
     [
      "bank",
-     218
+     208
     ],
     [
      "plans",
-     229
+     215
     ],
     [
      "to",
-     242
+     226
     ],
     [
      "do",
-     248
+     236
     ],
     [
      "with",
-     255
+     241
     ],
     [
      "the",
-     266
+     248
     ],
     [
      "bond.",
-     275
+     253
     ]
    ]
   },
   {
    "id": "N080",
    "speaker": "teacher",
-   "text": "Bucket one: Held to Maturity, HTM. Like a fixed deposit you will keep till the end. Recorded at cost; market price changes are not booked.",
-   "start": 28656,
-   "dur": 300,
+   "text": "Bucket one: Held to Maturity, H-T-M. Like a fixed deposit you will keep till the end. Recorded at cost; market price changes are not booked.",
+   "start": 27658,
+   "dur": 307,
    "hold": 0,
    "audio": null,
    "words": [
     [
      "Bucket",
-     0
+     10
     ],
     [
-     "one:",
-     15
+     "1.",
+     10
     ],
     [
      "Held",
-     26
+     36
     ],
     [
      "to",
-     37
+     39
     ],
     [
-     "Maturity,",
-     43
+     "majority.",
+     49
     ],
     [
      "HTM.",
-     65
+     80
     ],
     [
      "Like",
-     76
+     100
     ],
     [
      "a",
-     86
+     115
     ],
     [
      "fixed",
-     91
+     120
     ],
     [
-     "deposit",
-     104
+     "deposit,",
+     128
     ],
     [
      "you",
-     121
+     145
     ],
     [
      "will",
-     129
+     147
     ],
     [
      "keep",
-     140
+     153
     ],
     [
      "till",
-     151
+     160
     ],
     [
      "the",
-     162
+     170
     ],
     [
      "end.",
-     171
+     175
     ],
     [
      "Recorded",
-     181
+     206
     ],
     [
      "at",
-     201
+     206
     ],
     [
-     "cost;",
-     207
+     "cost.",
+     218
     ],
     [
-     "market",
-     220
+     "Market",
+     247
     ],
     [
      "price",
-     235
+     250
     ],
     [
      "changes",
-     248
+     260
     ],
     [
      "are",
-     265
+     273
     ],
     [
      "not",
-     274
+     283
     ],
     [
      "booked.",
-     283
+     290
     ]
    ]
   },
   {
    "id": "N081",
    "speaker": "teacher",
-   "text": "The bond must pass SPPI: Solely Payments of Principal and Interest. It just pays interest and returns principal. Shares and convertibles fail.",
-   "start": 28966,
-   "dur": 264,
+   "text": "The bond must pass S-P-P-I: Solely Payments of Principal and Interest. It just pays interest and returns principal. Shares and convertibles fail.",
+   "start": 27966,
+   "dur": 326,
    "hold": 0,
    "audio": null,
    "words": [
     [
      "The",
-     0
+     6
     ],
     [
      "bond",
-     7
+     9
     ],
     [
      "must",
-     17
+     18
     ],
     [
      "pass",
-     26
+     30
     ],
     [
-     "SPPI:",
-     35
+     "SPPI.",
+     45
     ],
     [
      "Solely",
-     46
+     89
     ],
     [
-     "Payments",
-     59
-    ],
-    [
-     "of",
-     76
-    ],
-    [
-     "Principal",
-     81
-    ],
-    [
-     "and",
+     "payments",
      100
     ],
     [
-     "Interest.",
-     107
+     "of",
+     109
     ],
     [
-     "It",
-     126
+     "principle",
+     119
     ],
     [
-     "just",
+     "and",
      131
     ],
     [
-     "pays",
-     140
+     "interest.",
+     145
     ],
     [
-     "interest",
-     150
+     "It",
+     171
     ],
     [
-     "and",
-     166
-    ],
-    [
-     "returns",
+     "just",
      174
     ],
     [
-     "principal.",
-     188
+     "pays",
+     184
     ],
     [
-     "Shares",
-     209
+     "interest",
+     193
     ],
     [
      "and",
-     222
+     208
+    ],
+    [
+     "returns",
+     220
+    ],
+    [
+     "principle.",
+     232
+    ],
+    [
+     "Shares",
+     271
+    ],
+    [
+     "and",
+     271
     ],
     [
      "convertibles",
-     229
+     281
     ],
     [
      "fail.",
-     253
+     303
     ]
    ]
   },
   {
    "id": "N082",
    "speaker": "teacher",
-   "text": "Old books say HTM is capped at twenty-five per cent of investments. That cap is gone.",
-   "start": 29241,
-   "dur": 192,
-   "hold": 0,
-   "audio": null,
-   "words": [
-    [
-     "Old",
-     0
-    ],
-    [
-     "books",
-     9
-    ],
-    [
-     "say",
-     22
-    ],
-    [
-     "HTM",
-     31
-    ],
-    [
-     "is",
-     40
-    ],
-    [
-     "capped",
-     47
-    ],
-    [
-     "at",
-     63
-    ],
-    [
-     "twenty-five",
-     69
-    ],
-    [
-     "per",
-     96
-    ],
-    [
-     "cent",
-     105
-    ],
-    [
-     "of",
-     116
-    ],
-    [
-     "investments.",
-     123
-    ],
-    [
-     "That",
-     152
-    ],
-    [
-     "cap",
-     163
-    ],
-    [
-     "is",
-     172
-    ],
-    [
-     "gone.",
-     179
-    ]
-   ]
-  },
-  {
-   "id": "N083",
-   "speaker": "teacher",
-   "text": "Instead, HTM sales in a year may not exceed five per cent of the opening book value, called carrying value, without prior RBI approval.",
-   "start": 29443,
-   "dur": 288,
-   "hold": 0,
-   "audio": null,
-   "words": [
-    [
-     "Instead,",
-     0
-    ],
-    [
-     "HTM",
-     19
-    ],
-    [
-     "sales",
-     28
-    ],
-    [
-     "in",
-     40
-    ],
-    [
-     "a",
-     47
-    ],
-    [
-     "year",
-     51
-    ],
-    [
-     "may",
-     61
-    ],
-    [
-     "not",
-     70
-    ],
-    [
-     "exceed",
-     78
-    ],
-    [
-     "five",
-     93
-    ],
-    [
-     "per",
-     104
-    ],
-    [
-     "cent",
-     112
-    ],
-    [
-     "of",
-     123
-    ],
-    [
-     "the",
-     129
-    ],
-    [
-     "opening",
-     138
-    ],
-    [
-     "book",
-     155
-    ],
-    [
-     "value,",
-     165
-    ],
-    [
-     "called",
-     180
-    ],
-    [
-     "carrying",
-     195
-    ],
-    [
-     "value,",
-     214
-    ],
-    [
-     "without",
-     229
-    ],
-    [
-     "prior",
-     246
-    ],
-    [
-     "RBI",
-     258
-    ],
-    [
-     "approval.",
-     267
-    ]
-   ]
-  },
-  {
-   "id": "N085",
-   "speaker": "teacher",
-   "text": "Quick sum: the opening HTM carrying value is twelve thousand crore. The most it can sell in a year without prior approval?",
-   "start": 29742,
-   "dur": 264,
-   "hold": 240,
-   "audio": null,
-   "words": [
-    [
-     "Quick",
-     0
-    ],
-    [
-     "sum:",
-     13
-    ],
-    [
-     "the",
-     24
-    ],
-    [
-     "opening",
-     32
-    ],
-    [
-     "HTM",
-     49
-    ],
-    [
-     "carrying",
-     58
-    ],
-    [
-     "value",
-     77
-    ],
-    [
-     "is",
-     90
-    ],
-    [
-     "twelve",
-     97
-    ],
-    [
-     "thousand",
-     112
-    ],
-    [
-     "crore.",
-     131
-    ],
-    [
-     "The",
-     146
-    ],
-    [
-     "most",
-     155
-    ],
-    [
-     "it",
-     165
-    ],
-    [
-     "can",
-     172
-    ],
-    [
-     "sell",
-     180
-    ],
-    [
-     "in",
-     191
-    ],
-    [
-     "a",
-     197
-    ],
-    [
-     "year",
-     202
-    ],
-    [
-     "without",
-     212
-    ],
-    [
-     "prior",
-     230
-    ],
-    [
-     "approval?",
-     243
-    ]
-   ]
-  },
-  {
-   "id": "N086",
-   "speaker": "teacher",
-   "text": "Six hundred crore: twelve thousand times five per cent. Profit on an HTM sale goes to the Capital Reserve.",
-   "start": 30256,
-   "dur": 228,
-   "hold": 0,
-   "audio": null,
-   "words": [
-    [
-     "Six",
-     0
-    ],
-    [
-     "hundred",
-     9
-    ],
-    [
-     "crore:",
-     26
-    ],
-    [
-     "twelve",
-     40
-    ],
-    [
-     "thousand",
-     55
-    ],
-    [
-     "times",
-     75
-    ],
-    [
-     "five",
-     87
-    ],
-    [
-     "per",
-     98
-    ],
-    [
-     "cent.",
-     107
-    ],
-    [
-     "Profit",
-     119
-    ],
-    [
-     "on",
-     134
-    ],
-    [
-     "an",
-     141
-    ],
-    [
-     "HTM",
-     147
-    ],
-    [
-     "sale",
-     156
-    ],
-    [
-     "goes",
-     166
-    ],
-    [
-     "to",
-     177
-    ],
-    [
-     "the",
-     183
-    ],
-    [
-     "Capital",
-     192
-    ],
-    [
-     "Reserve.",
-     209
-    ]
-   ]
-  },
-  {
-   "id": "N087",
-   "speaker": "teacher",
-   "text": "Bucket two: Available for Sale, AFS. Keep or sell. Valued at market price every quarter, and the change goes to the AFS Reserve, not profit.",
-   "start": 30495,
-   "dur": 300,
-   "hold": 0,
-   "audio": null,
-   "words": [
-    [
-     "Bucket",
-     0
-    ],
-    [
-     "two:",
-     15
-    ],
-    [
-     "Available",
-     26
-    ],
-    [
-     "for",
-     47
-    ],
-    [
-     "Sale,",
-     55
-    ],
-    [
-     "AFS.",
-     68
-    ],
-    [
-     "Keep",
-     79
-    ],
-    [
-     "or",
-     89
-    ],
-    [
-     "sell.",
-     96
-    ],
-    [
-     "Valued",
-     109
-    ],
-    [
-     "at",
-     123
-    ],
-    [
-     "market",
-     130
-    ],
-    [
-     "price",
-     145
-    ],
-    [
-     "every",
-     157
-    ],
-    [
-     "quarter,",
-     170
-    ],
-    [
-     "and",
-     189
-    ],
-    [
-     "the",
-     198
-    ],
-    [
-     "change",
-     206
-    ],
-    [
-     "goes",
-     221
-    ],
-    [
-     "to",
-     232
-    ],
-    [
-     "the",
-     238
-    ],
-    [
-     "AFS",
-     247
-    ],
-    [
-     "Reserve,",
-     255
-    ],
-    [
-     "not",
-     274
-    ],
-    [
-     "profit.",
-     283
-    ]
-   ]
-  },
-  {
-   "id": "N088",
-   "speaker": "teacher",
-   "text": "Bucket three: FVTPL, Fair Value Through Profit and Loss. Everything else, like mutual funds and shares. Gains and losses go straight to profit.",
-   "start": 30805,
-   "dur": 276,
-   "hold": 0,
-   "audio": null,
-   "words": [
-    [
-     "Bucket",
-     0
-    ],
-    [
-     "three:",
-     13
-    ],
-    [
-     "FVTPL,",
-     27
-    ],
-    [
-     "Fair",
-     40
-    ],
-    [
-     "Value",
-     50
-    ],
-    [
-     "Through",
-     61
-    ],
-    [
-     "Profit",
-     77
-    ],
-    [
-     "and",
-     90
-    ],
-    [
-     "Loss.",
-     98
-    ],
-    [
-     "Everything",
-     109
-    ],
-    [
-     "else,",
-     130
-    ],
-    [
-     "like",
-     142
-    ],
-    [
-     "mutual",
-     151
-    ],
-    [
-     "funds",
-     165
-    ],
-    [
-     "and",
-     176
-    ],
-    [
-     "shares.",
-     184
-    ],
-    [
-     "Gains",
-     199
-    ],
-    [
-     "and",
-     211
-    ],
-    [
-     "losses",
-     218
-    ],
-    [
-     "go",
-     232
-    ],
-    [
-     "straight",
-     238
-    ],
-    [
-     "to",
-     255
-    ],
-    [
-     "profit.",
-     261
-    ]
-   ]
-  },
-  {
-   "id": "N089",
-   "speaker": "teacher",
-   "text": "Held for Trading, HFT, sits inside FVTPL as a small drawer, and is valued at market price every day.",
-   "start": 31092,
-   "dur": 228,
-   "hold": 0,
-   "audio": null,
-   "words": [
-    [
-     "Held",
-     0
-    ],
-    [
-     "for",
-     11
-    ],
-    [
-     "Trading,",
-     20
-    ],
-    [
-     "HFT,",
-     41
-    ],
-    [
-     "sits",
-     52
-    ],
-    [
-     "inside",
-     63
-    ],
-    [
-     "FVTPL",
-     79
-    ],
-    [
-     "as",
-     93
-    ],
-    [
-     "a",
-     99
-    ],
-    [
-     "small",
-     104
-    ],
-    [
-     "drawer,",
-     117
-    ],
-    [
-     "and",
-     135
-    ],
-    [
-     "is",
-     144
-    ],
-    [
-     "valued",
-     151
-    ],
-    [
-     "at",
-     167
-    ],
-    [
-     "market",
-     174
-    ],
-    [
-     "price",
-     190
-    ],
-    [
-     "every",
-     203
-    ],
-    [
-     "day.",
-     217
-    ]
-   ]
-  },
-  {
-   "id": "N089a",
-   "speaker": "teacher",
-   "text": "Three speeds: HTM at cost, AFS quarterly into a reserve, FVTPL into profit, HFT daily.",
-   "start": 31330,
+   "text": "Old books say H-T-M is capped at twenty-five per cent of investments. That cap is gone.",
+   "start": 28292,
    "dur": 180,
    "hold": 0,
    "audio": null,
    "words": [
     [
-     "Three",
-     0
+     "Old",
+     8
     ],
     [
-     "speeds:",
-     12
+     "books",
+     13
+    ],
+    [
+     "say",
+     20
     ],
     [
      "HTM",
      29
     ],
     [
-     "at",
-     37
+     "is",
+     52
     ],
     [
-     "cost,",
+     "capped",
+     58
+    ],
+    [
+     "at",
+     66
+    ],
+    [
+     "25",
+     74
+    ],
+    [
+     "%",
+     94
+    ],
+    [
+     "of",
+     104
+    ],
+    [
+     "investments.",
+     110
+    ],
+    [
+     "That",
+     137
+    ],
+    [
+     "cap",
+     145
+    ],
+    [
+     "is",
+     151
+    ],
+    [
+     "gone.",
+     163
+    ]
+   ]
+  },
+  {
+   "id": "N083",
+   "speaker": "teacher",
+   "text": "Instead, H-T-M sales in a year may not exceed five per cent of the opening book value, called carrying value, without prior R-B-I approval.",
+   "start": 28472,
+   "dur": 281,
+   "hold": 0,
+   "audio": null,
+   "words": [
+    [
+     "Instead,",
+     7
+    ],
+    [
+     "HTM",
+     28
+    ],
+    [
+     "sales",
      43
     ],
     [
-     "AFS",
-     56
-    ],
-    [
-     "quarterly",
-     64
-    ],
-    [
-     "into",
-     85
+     "in",
+     50
     ],
     [
      "a",
-     95
+     59
     ],
     [
-     "reserve,",
+     "year",
+     64
+    ],
+    [
+     "may",
+     70
+    ],
+    [
+     "not",
+     79
+    ],
+    [
+     "exceed",
+     87
+    ],
+    [
+     "5",
      99
     ],
     [
-     "FVTPL",
-     118
+     "%",
+     111
     ],
     [
-     "into",
+     "of",
+     123
+    ],
+    [
+     "the",
      130
     ],
     [
-     "profit,",
-     141
+     "opening",
+     134
+    ],
+    [
+     "book",
+     146
+    ],
+    [
+     "value,",
+     155
+    ],
+    [
+     "called",
+     166
+    ],
+    [
+     "carrying",
+     179
+    ],
+    [
+     "value,",
+     193
+    ],
+    [
+     "without",
+     217
+    ],
+    [
+     "prior",
+     224
+    ],
+    [
+     "RBI",
+     240
+    ],
+    [
+     "approval.",
+     254
+    ]
+   ]
+  },
+  {
+   "id": "N085",
+   "speaker": "teacher",
+   "text": "Quick sum: the opening H-T-M carrying value is twelve thousand crore. The most it can sell in a year without prior approval?",
+   "start": 28753,
+   "dur": 217,
+   "hold": 240,
+   "audio": null,
+   "words": [
+    [
+     "Quick",
+     5
+    ],
+    [
+     "sum.",
+     6
+    ],
+    [
+     "The",
+     29
+    ],
+    [
+     "opening",
+     29
+    ],
+    [
+     "HTM",
+     41
+    ],
+    [
+     "carrying",
+     59
+    ],
+    [
+     "value",
+     70
+    ],
+    [
+     "is",
+     82
+    ],
+    [
+     "12",
+     91
+    ],
+    [
+     ",000",
+     101
+    ],
+    [
+     "crore.",
+     117
+    ],
+    [
+     "The",
+     133
+    ],
+    [
+     "most",
+     137
+    ],
+    [
+     "it",
+     145
+    ],
+    [
+     "can",
+     151
+    ],
+    [
+     "sell",
+     156
+    ],
+    [
+     "in",
+     162
+    ],
+    [
+     "a",
+     166
+    ],
+    [
+     "year",
+     171
+    ],
+    [
+     "without",
+     175
+    ],
+    [
+     "prior",
+     188
+    ],
+    [
+     "approval?",
+     199
+    ]
+   ]
+  },
+  {
+   "id": "N086",
+   "speaker": "teacher",
+   "text": "Six hundred crore: twelve thousand times five per cent. Profit on an H-T-M sale goes to the Capital Reserve.",
+   "start": 29210,
+   "dur": 211,
+   "hold": 0,
+   "audio": null,
+   "words": [
+    [
+     "600",
+     7
+    ],
+    [
+     "crore.",
+     21
+    ],
+    [
+     "12",
+     43
+    ],
+    [
+     ",000",
+     49
+    ],
+    [
+     "times",
+     67
+    ],
+    [
+     "5%.",
+     73
+    ],
+    [
+     "Profit",
+     105
+    ],
+    [
+     "on",
+     115
+    ],
+    [
+     "an",
+     123
+    ],
+    [
+     "HTM",
+     127
+    ],
+    [
+     "sale",
+     144
+    ],
+    [
+     "goes",
+     151
+    ],
+    [
+     "to",
+     165
+    ],
+    [
+     "the",
+     171
+    ],
+    [
+     "Capital",
+     175
+    ],
+    [
+     "Reserve.",
+     186
+    ]
+   ]
+  },
+  {
+   "id": "N087",
+   "speaker": "teacher",
+   "text": "Bucket two: Available for Sale, A-F-S. Keep or sell. Valued at market price every quarter, and the change goes to the A-F-S Reserve, not profit.",
+   "start": 29421,
+   "dur": 322,
+   "hold": 0,
+   "audio": null,
+   "words": [
+    [
+     "Bucket",
+     10
+    ],
+    [
+     "2.",
+     10
+    ],
+    [
+     "Available",
+     38
+    ],
+    [
+     "for",
+     43
+    ],
+    [
+     "sale.",
+     56
+    ],
+    [
+     "AFS.",
+     76
+    ],
+    [
+     "Keep",
+     112
+    ],
+    [
+     "or",
+     118
+    ],
+    [
+     "sell.",
+     132
+    ],
+    [
+     "Valued",
+     158
+    ],
+    [
+     "at",
+     164
+    ],
+    [
+     "market",
+     170
+    ],
+    [
+     "price",
+     181
+    ],
+    [
+     "every",
+     193
+    ],
+    [
+     "quarter.",
+     206
+    ],
+    [
+     "And",
+     229
+    ],
+    [
+     "the",
+     231
+    ],
+    [
+     "change",
+     235
+    ],
+    [
+     "goes",
+     244
+    ],
+    [
+     "to",
+     254
+    ],
+    [
+     "the",
+     261
+    ],
+    [
+     "AFS",
+     265
+    ],
+    [
+     "Reserve,",
+     279
+    ],
+    [
+     "not",
+     308
+    ],
+    [
+     "profit.",
+     310
+    ]
+   ]
+  },
+  {
+   "id": "N088",
+   "speaker": "teacher",
+   "text": "Bucket three: F-V-T-P-L, Fair Value Through Profit and Loss. Everything else, like mutual funds and shares. Gains and losses go straight to profit.",
+   "start": 29743,
+   "dur": 313,
+   "hold": 0,
+   "audio": null,
+   "words": [
+    [
+     "Bucket",
+     0
+    ],
+    [
+     "3.",
+     20
+    ],
+    [
+     "FVTPL.",
+     56
+    ],
+    [
+     "Fair",
+     92
+    ],
+    [
+     "value",
+     95
+    ],
+    [
+     "through",
+     106
+    ],
+    [
+     "profit",
+     116
+    ],
+    [
+     "and",
+     127
+    ],
+    [
+     "loss.",
+     133
+    ],
+    [
+     "Everything",
+     164
+    ],
+    [
+     "else,",
+     164
+    ],
+    [
+     "like",
+     185
+    ],
+    [
+     "mutual",
+     187
+    ],
+    [
+     "funds",
+     197
+    ],
+    [
+     "and",
+     209
+    ],
+    [
+     "shares.",
+     219
+    ],
+    [
+     "Gains",
+     244
+    ],
+    [
+     "and",
+     250
+    ],
+    [
+     "losses",
+     256
+    ],
+    [
+     "go",
+     262
+    ],
+    [
+     "straight",
+     274
+    ],
+    [
+     "to",
+     287
+    ],
+    [
+     "profit.",
+     295
+    ]
+   ]
+  },
+  {
+   "id": "N089",
+   "speaker": "teacher",
+   "text": "Held for Trading, H-F-T, sits inside F-V-T-P-L as a small drawer, and is valued at market price every day.",
+   "start": 30055,
+   "dur": 244,
+   "hold": 0,
+   "audio": null,
+   "words": [
+    [
+     "Held",
+     9
+    ],
+    [
+     "for",
+     11
+    ],
+    [
+     "trading.",
+     19
+    ],
+    [
+     "HFT.",
+     44
+    ],
+    [
+     "Sits",
+     69
+    ],
+    [
+     "inside",
+     77
+    ],
+    [
+     "FVTPL",
+     95
+    ],
+    [
+     "as",
+     122
+    ],
+    [
+     "a",
+     131
+    ],
+    [
+     "small",
+     136
+    ],
+    [
+     "draw.",
+     145
+    ],
+    [
+     "And",
+     166
+    ],
+    [
+     "is",
+     167
+    ],
+    [
+     "valued",
+     172
+    ],
+    [
+     "at",
+     181
+    ],
+    [
+     "market",
+     190
+    ],
+    [
+     "price",
+     201
+    ],
+    [
+     "every",
+     214
+    ],
+    [
+     "day.",
+     227
+    ]
+   ]
+  },
+  {
+   "id": "N089a",
+   "speaker": "teacher",
+   "text": "Three speeds: H-T-M at cost, A-F-S quarterly into a reserve, F-V-T-P-L into profit, H-F-T daily.",
+   "start": 30299,
+   "dur": 243,
+   "hold": 0,
+   "audio": null,
+   "words": [
+    [
+     "Three",
+     6
+    ],
+    [
+     "speeds.",
+     12
+    ],
+    [
+     "HTM",
+     40
+    ],
+    [
+     "at",
+     53
+    ],
+    [
+     "cost.",
+     60
+    ],
+    [
+     "AFS",
+     86
+    ],
+    [
+     "quarterly",
+     95
+    ],
+    [
+     "into",
+     111
+    ],
+    [
+     "a",
+     126
+    ],
+    [
+     "reserve.",
+     130
+    ],
+    [
+     "FVTPL",
+     153
+    ],
+    [
+     "into",
+     176
+    ],
+    [
+     "profit.",
+     187
     ],
     [
      "HFT",
-     157
+     210
     ],
     [
      "daily.",
-     166
+     227
     ]
    ]
   },
@@ -10460,8 +10375,8 @@
    "id": "N090",
    "speaker": "teacher",
    "text": "Can banks shift bonds between buckets every April? No. Moving needs Board approval plus prior Reserve Bank approval, and it is rare.",
-   "start": 31521,
-   "dur": 264,
+   "start": 30542,
+   "dur": 278,
    "hold": 0,
    "audio": null,
    "words": [
@@ -10471,87 +10386,87 @@
     ],
     [
      "banks",
-     8
+     19
     ],
     [
      "shift",
-     20
+     29
     ],
     [
      "bonds",
-     32
+     41
     ],
     [
      "between",
-     44
+     52
     ],
     [
      "buckets",
-     60
+     66
     ],
     [
      "every",
-     75
+     77
     ],
     [
      "April?",
-     87
+     91
     ],
     [
      "No.",
-     101
+     115
     ],
     [
      "Moving",
-     109
+     141
     ],
     [
      "needs",
-     123
+     141
     ],
     [
-     "Board",
-     135
+     "board",
+     152
     ],
     [
      "approval",
-     147
+     163
     ],
     [
      "plus",
-     165
+     178
     ],
     [
      "prior",
-     175
+     190
     ],
     [
-     "Reserve",
-     187
+     "reserve",
+     205
     ],
     [
-     "Bank",
-     202
+     "bank",
+     217
     ],
     [
-     "approval,",
-     212
+     "approval.",
+     226
     ],
     [
-     "and",
-     232
+     "And",
+     250
     ],
     [
      "it",
-     240
+     253
     ],
     [
      "is",
-     246
+     256
     ],
     [
      "rare.",
-     252
+     261
     ]
    ]
   },
@@ -10559,106 +10474,110 @@
    "id": "N091",
    "speaker": "teacher",
    "text": "Two recent updates. First, InvITs and REITs, trusts that own roads or offices: unquoted units go at declared net asset value, else one rupee.",
-   "start": 31795,
-   "dur": 288,
+   "start": 30820,
+   "dur": 318,
    "hold": 0,
    "audio": null,
    "words": [
     [
      "Two",
-     0
-    ],
-    [
-     "recent",
      8
     ],
     [
+     "recent",
+     12
+    ],
+    [
      "updates.",
-     22
+     24
     ],
     [
      "First,",
-     41
+     56
     ],
     [
-     "InvITs",
-     55
+     "in",
+     72
     ],
     [
-     "and",
-     69
-    ],
-    [
-     "REITs,",
+     "-wits",
      77
     ],
     [
-     "trusts",
-     91
+     "and",
+     84
+    ],
+    [
+     "reeds.",
+     94
+    ],
+    [
+     "Trusts",
+     122
     ],
     [
      "that",
-     105
+     132
     ],
     [
      "own",
-     116
+     135
     ],
     [
      "roads",
-     124
-    ],
-    [
-     "or",
-     136
-    ],
-    [
-     "offices:",
      142
     ],
     [
-     "unquoted",
-     160
+     "or",
+     154
+    ],
+    [
+     "offices.",
+     163
+    ],
+    [
+     "Uncoated",
+     192
     ],
     [
      "units",
-     178
+     204
     ],
     [
      "go",
-     191
+     214
     ],
     [
      "at",
-     197
+     222
     ],
     [
      "declared",
-     203
-    ],
-    [
-     "net",
-     221
-    ],
-    [
-     "asset",
      229
     ],
     [
-     "value,",
-     241
+     "net",
+     243
     ],
     [
-     "else",
-     256
+     "asset",
+     252
     ],
     [
-     "one",
-     266
+     "value.",
+     261
+    ],
+    [
+     "Else,",
+     281
+    ],
+    [
+     "1",
+     297
     ],
     [
      "rupee.",
-     274
+     302
     ]
    ]
   },
@@ -10666,82 +10585,78 @@
    "id": "N093",
    "speaker": "teacher",
    "text": "Second, and very likely in the exam: from eighteen May twenty twenty-six, the Investment Fluctuation Reserve is discontinued for commercial banks and Local Area Banks.",
-   "start": 32094,
-   "dur": 300,
+   "start": 31138,
+   "dur": 295,
    "hold": 0,
    "audio": null,
    "words": [
     [
      "Second,",
-     0
+     4
     ],
     [
      "and",
-     14
+     23
     ],
     [
      "very",
-     21
+     28
     ],
     [
      "likely",
-     30
+     37
     ],
     [
      "in",
-     43
+     47
     ],
     [
      "the",
-     48
-    ],
-    [
-     "exam:",
      55
     ],
     [
-     "from",
-     66
+     "exam.",
+     58
     ],
     [
-     "eighteen",
-     75
+     "From",
+     80
     ],
     [
-     "May",
-     91
+     "18",
+     85
     ],
     [
-     "twenty",
+     "May,",
      98
     ],
     [
-     "twenty-six,",
-     111
+     "2026,",
+     116
     ],
     [
      "the",
-     132
+     146
     ],
     [
-     "Investment",
-     139
+     "investment",
+     148
     ],
     [
-     "Fluctuation",
-     159
+     "fluctuation",
+     162
     ],
     [
-     "Reserve",
-     180
+     "reserve",
+     185
     ],
     [
      "is",
-     195
+     196
     ],
     [
      "discontinued",
-     200
+     205
     ],
     [
      "for",
@@ -10749,36 +10664,36 @@
     ],
     [
      "commercial",
-     230
+     235
     ],
     [
      "banks",
-     250
+     246
     ],
     [
      "and",
-     261
+     256
     ],
     [
-     "Local",
-     268
+     "local",
+     266
     ],
     [
-     "Area",
-     279
+     "area",
+     275
     ],
     [
-     "Banks.",
-     288
+     "banks.",
+     284
     ]
    ]
   },
   {
    "id": "N093a",
    "speaker": "teacher",
-   "text": "IFR was a cushion banks built from profits, against falls in bond prices.",
-   "start": 32404,
-   "dur": 156,
+   "text": "I-F-R was a cushion banks built from profits, against falls in bond prices.",
+   "start": 31433,
+   "dur": 164,
    "hold": 0,
    "audio": null,
    "words": [
@@ -10788,31 +10703,31 @@
     ],
     [
      "was",
-     8
+     25
     ],
     [
      "a",
-     17
+     32
     ],
     [
      "cushion",
-     21
+     40
     ],
     [
      "banks",
-     38
+     47
     ],
     [
      "built",
-     51
+     61
     ],
     [
      "from",
-     63
+     70
     ],
     [
-     "profits,",
-     74
+     "profits",
+     80
     ],
     [
      "against",
@@ -10820,78 +10735,78 @@
     ],
     [
      "falls",
-     110
+     109
     ],
     [
      "in",
-     122
+     124
     ],
     [
      "bond",
-     129
+     134
     ],
     [
      "prices.",
-     139
+     142
     ]
    ]
   },
   {
    "id": "N094",
    "speaker": "teacher",
-   "text": "Existing IFR balances move straight to the Statutory Reserve, the General Reserve, or the Profit and Loss balance.",
-   "start": 32571,
-   "dur": 216,
+   "text": "Existing I-F-R balances move straight to the Statutory Reserve, the General Reserve, or the Profit and Loss balance.",
+   "start": 31597,
+   "dur": 221,
    "hold": 0,
    "audio": null,
    "words": [
     [
      "Existing",
-     0
+     7
     ],
     [
      "IFR",
-     17
+     18
     ],
     [
      "balances",
-     24
+     36
     ],
     [
      "move",
-     41
+     50
     ],
     [
      "straight",
-     51
+     62
     ],
     [
      "to",
-     68
+     76
     ],
     [
      "the",
-     73
+     83
     ],
     [
-     "Statutory",
-     81
+     "statutory",
+     87
     ],
     [
-     "Reserve,",
-     100
+     "reserve,",
+     101
     ],
     [
      "the",
-     116
+     131
     ],
     [
-     "General",
-     124
+     "general",
+     132
     ],
     [
-     "Reserve,",
-     139
+     "reserve",
+     142
     ],
     [
      "or",
@@ -10899,19 +10814,19 @@
     ],
     [
      "the",
-     162
+     171
     ],
     [
-     "Profit",
-     169
+     "profit",
+     177
     ],
     [
      "and",
-     182
+     186
     ],
     [
-     "Loss",
-     190
+     "loss",
+     192
     ],
     [
      "balance.",
@@ -10923,66 +10838,66 @@
    "id": "N094a",
    "speaker": "teacher",
    "text": "They do not pass through this year's profit; accountants call that below the line.",
-   "start": 32797,
-   "dur": 168,
+   "start": 31818,
+   "dur": 157,
    "hold": 0,
    "audio": null,
    "words": [
     [
      "They",
-     0
+     8
     ],
     [
      "do",
-     10
+     13
     ],
     [
      "not",
-     16
+     18
     ],
     [
      "pass",
-     24
+     27
     ],
     [
      "through",
-     34
+     36
     ],
     [
      "this",
-     51
+     45
     ],
     [
      "year's",
-     61
+     52
     ],
     [
-     "profit;",
-     75
+     "profit.",
+     62
     ],
     [
-     "accountants",
-     91
+     "Accountants",
+     93
     ],
     [
      "call",
-     115
+     101
     ],
     [
      "that",
-     125
+     107
     ],
     [
      "below",
-     136
+     117
     ],
     [
      "the",
-     148
+     131
     ],
     [
      "line.",
-     156
+     137
     ]
    ]
   },
@@ -10990,101 +10905,101 @@
    "id": "N095",
    "speaker": "teacher",
    "text": "Small Finance, Payments, Co-operative and Regional Rural Banks still keep it.",
-   "start": 32976,
-   "dur": 132,
+   "start": 31975,
+   "dur": 169,
    "hold": 0,
    "audio": null,
    "words": [
     [
      "Small",
-     0
+     13
     ],
     [
-     "Finance,",
-     10
+     "finance,",
+     15
     ],
     [
-     "Payments,",
-     25
+     "payments,",
+     38
     ],
     [
-     "Co-operative",
-     42
+     "cooperative",
+     63
     ],
     [
      "and",
-     64
+     74
     ],
     [
-     "Regional",
-     71
+     "regional",
+     92
     ],
     [
-     "Rural",
-     86
-    ],
-    [
-     "Banks",
-     96
-    ],
-    [
-     "still",
+     "rural",
      107
     ],
     [
+     "banks",
+     114
+    ],
+    [
+     "still",
+     129
+    ],
+    [
      "keep",
-     117
+     144
     ],
     [
      "it.",
-     125
+     152
     ]
    ]
   },
   {
    "id": "N096",
    "speaker": "teacher",
-   "text": "Check yourself. One: where do the quarterly valuation changes on AFS bonds go?",
-   "start": 33118,
-   "dur": 156,
+   "text": "Check yourself. One: where do the quarterly valuation changes on A-F-S bonds go?",
+   "start": 32143,
+   "dur": 165,
    "hold": 90,
    "audio": null,
    "words": [
     [
      "Check",
-     0
+     6
     ],
     [
      "yourself.",
-     12
+     9
     ],
     [
-     "One:",
-     32
+     "One.",
+     42
     ],
     [
-     "where",
-     41
+     "Where",
+     65
     ],
     [
      "do",
-     53
+     68
     ],
     [
      "the",
-     59
+     73
     ],
     [
      "quarterly",
-     67
+     78
     ],
     [
      "valuation",
-     87
+     89
     ],
     [
      "changes",
-     107
+     105
     ],
     [
      "on",
@@ -11092,24 +11007,24 @@
     ],
     [
      "AFS",
-     128
+     131
     ],
     [
      "bonds",
-     136
+     144
     ],
     [
      "go?",
-     148
+     154
     ]
    ]
   },
   {
    "id": "N097",
    "speaker": "teacher",
-   "text": "To the AFS Reserve. Two, a date question: does a commercial bank create IFR on thirty-one December twenty twenty-six?",
-   "start": 33375,
-   "dur": 228,
+   "text": "To the A-F-S Reserve. Two, a date question: does a commercial bank create I-F-R on thirty-one December twenty twenty-six?",
+   "start": 32399,
+   "dur": 256,
    "hold": 90,
    "audio": null,
    "words": [
@@ -11119,174 +11034,162 @@
     ],
     [
      "the",
-     6
+     17
     ],
     [
      "AFS",
-     14
+     22
     ],
     [
-     "Reserve.",
-     21
+     "reserve.",
+     38
     ],
     [
-     "Two,",
-     39
+     "Two.",
+     76
     ],
     [
-     "a",
-     48
-    ],
-    [
-     "date",
-     52
-    ],
-    [
-     "question:",
-     62
-    ],
-    [
-     "does",
-     81
-    ],
-    [
-     "a",
+     "A",
      91
     ],
     [
+     "date",
+     91
+    ],
+    [
+     "question.",
+     97
+    ],
+    [
+     "Does",
+     128
+    ],
+    [
+     "a",
+     130
+    ],
+    [
      "commercial",
-     95
+     136
     ],
     [
      "bank",
-     116
+     145
     ],
     [
      "create",
-     126
+     156
     ],
     [
      "IFR",
-     139
+     168
     ],
     [
      "on",
-     147
+     183
     ],
     [
-     "thirty-one",
-     153
+     "31",
+     194
     ],
     [
-     "December",
-     174
+     "December,",
+     207
     ],
     [
-     "twenty",
-     191
-    ],
-    [
-     "twenty-six?",
-     205
+     "2026?",
+     227
     ]
    ]
   },
   {
    "id": "N098",
    "speaker": "teacher",
-   "text": "No, it was discontinued from eighteen May twenty twenty-six. So: no twenty-five per cent HTM cap, and no IFR for commercial banks.",
-   "start": 33703,
-   "dur": 264,
+   "text": "No, it was discontinued from eighteen May twenty twenty-six. So: no twenty-five per cent H-T-M cap, and no I-F-R for commercial banks.",
+   "start": 32745,
+   "dur": 288,
    "hold": 0,
    "audio": null,
    "words": [
     [
-     "No,",
-     0
-    ],
-    [
-     "it",
+     "No.",
      8
     ],
     [
+     "It",
+     27
+    ],
+    [
      "was",
-     14
+     29
     ],
     [
      "discontinued",
-     22
+     33
     ],
     [
      "from",
-     48
+     50
     ],
     [
-     "eighteen",
-     58
+     "18",
+     64
     ],
     [
-     "May",
+     "May,",
      77
     ],
     [
-     "twenty",
-     85
-    ],
-    [
-     "twenty-six.",
+     "2026.",
      99
     ],
     [
-     "So:",
-     123
+     "So,",
+     130
     ],
     [
      "no",
-     131
+     152
     ],
     [
-     "twenty-five",
-     137
+     "25",
+     157
     ],
     [
-     "per",
-     161
-    ],
-    [
-     "cent",
-     169
+     "%",
+     171
     ],
     [
      "HTM",
-     179
+     184
     ],
     [
-     "cap,",
-     187
+     "cap",
+     201
     ],
     [
      "and",
-     197
+     208
     ],
     [
      "no",
-     206
+     222
     ],
     [
      "IFR",
-     212
+     231
     ],
     [
      "for",
-     220
+     246
     ],
     [
      "commercial",
-     228
+     257
     ],
     [
      "banks.",
-     250
+     266
     ]
    ]
   },
@@ -11294,102 +11197,94 @@
    "id": "N099",
    "speaker": "teacher",
    "text": "Mixed check. Forex breaks its overnight limit; one ordinary broker gets eight per cent, no reason recorded; a dealer confirms his own deal.",
-   "start": 34008,
-   "dur": 276,
+   "start": 33034,
+   "dur": 289,
    "hold": 150,
    "audio": null,
    "words": [
     [
      "Mixed",
-     0
+     9
     ],
     [
      "check.",
-     12
+     13
     ],
     [
      "Forex",
-     26
+     44
     ],
     [
      "breaks",
-     37
-    ],
-    [
-     "its",
      51
     ],
     [
+     "its",
+     62
+    ],
+    [
      "overnight",
-     59
+     71
     ],
     [
-     "limit;",
-     79
+     "limit.",
+     83
     ],
     [
-     "one",
-     93
+     "One",
+     107
     ],
     [
      "ordinary",
-     101
+     114
     ],
     [
      "broker",
-     118
+     127
     ],
     [
      "gets",
-     132
+     139
     ],
     [
-     "eight",
-     142
+     "8%.",
+     149
     ],
     [
-     "per",
-     154
-    ],
-    [
-     "cent,",
-     162
-    ],
-    [
-     "no",
-     173
+     "No",
+     174
     ],
     [
      "reason",
-     179
+     188
     ],
     [
-     "recorded;",
-     193
+     "recorded.",
+     196
     ],
     [
-     "a",
-     213
+     "A",
+     224
     ],
     [
      "dealer",
-     217
+     230
     ],
     [
      "confirms",
-     231
+     237
     ],
     [
      "his",
-     248
+     253
     ],
     [
      "own",
-     256
+     263
     ],
     [
      "deal.",
-     264
+     274
     ]
    ]
   },
@@ -11397,82 +11292,82 @@
    "id": "N100",
    "speaker": "teacher",
    "text": "All three are control failures: the overnight limit, the broker cap without recorded reasons, and Back Office independence.",
-   "start": 34444,
-   "dur": 216,
+   "start": 33473,
+   "dur": 236,
    "hold": 0,
    "audio": null,
    "words": [
     [
      "All",
-     0
+     8
     ],
     [
      "three",
-     7
+     15
     ],
     [
      "are",
-     17
-    ],
-    [
-     "control",
      24
     ],
     [
-     "failures:",
-     38
+     "control",
+     32
     ],
     [
-     "the",
-     56
+     "failures.",
+     46
+    ],
+    [
+     "The",
+     66
     ],
     [
      "overnight",
-     63
+     76
     ],
     [
-     "limit,",
-     80
+     "limit.",
+     88
     ],
     [
-     "the",
-     92
+     "The",
+     110
     ],
     [
      "broker",
-     99
+     112
     ],
     [
      "cap",
-     111
+     121
     ],
     [
      "without",
-     118
+     129
     ],
     [
      "recorded",
-     132
+     141
     ],
     [
-     "reasons,",
-     148
+     "reasons",
+     155
     ],
     [
      "and",
-     164
+     169
     ],
     [
-     "Back",
-     171
+     "back",
+     186
     ],
     [
-     "Office",
-     179
+     "office",
+     197
     ],
     [
      "independence.",
-     192
+     205
     ]
    ]
   },
@@ -11480,22 +11375,22 @@
    "id": "N101",
    "speaker": "teacher",
    "text": "Name the six twigs of the Risk Control branch before they light up.",
-   "start": 34671,
-   "dur": 156,
+   "start": 33709,
+   "dur": 128,
    "hold": 300,
    "audio": null,
    "words": [
     [
      "Name",
-     0
-    ],
-    [
-     "the",
      11
     ],
     [
+     "the",
+     13
+    ],
+    [
      "six",
-     21
+     20
     ],
     [
      "twigs",
@@ -11503,39 +11398,39 @@
     ],
     [
      "of",
-     44
+     42
     ],
     [
      "the",
-     50
+     48
     ],
     [
-     "Risk",
-     60
+     "risk",
+     53
     ],
     [
-     "Control",
-     71
+     "control",
+     59
     ],
     [
      "branch",
-     89
+     71
     ],
     [
      "before",
-     106
+     83
     ],
     [
      "they",
-     122
+     97
     ],
     [
      "light",
-     133
+     103
     ],
     [
      "up.",
-     147
+     107
     ]
    ]
   },
@@ -11543,157 +11438,161 @@
    "id": "N102",
    "speaker": "teacher",
    "text": "Reasons, control types, limits, market versus credit risk, capital, and classification.",
-   "start": 35137,
-   "dur": 132,
+   "start": 34137,
+   "dur": 193,
    "hold": 0,
    "audio": null,
    "words": [
     [
-     "Reasons,",
-     0
+     "Reasons.",
+     3
     ],
     [
-     "control",
-     14
+     "Control",
+     29
     ],
     [
-     "types,",
-     26
-    ],
-    [
-     "limits,",
+     "types.",
      36
     ],
     [
-     "market",
-     48
+     "Limits.",
+     62
+    ],
+    [
+     "Market",
+     93
     ],
     [
      "versus",
-     59
+     93
     ],
     [
      "credit",
-     69
+     103
     ],
     [
-     "risk,",
-     80
+     "risk.",
+     112
     ],
     [
-     "capital,",
-     88
+     "Capital",
+     146
     ],
     [
      "and",
-     102
+     146
     ],
     [
      "classification.",
-     108
+     164
     ]
    ]
   },
   {
    "id": "N104",
    "speaker": "teacher",
-   "text": "Homework: Meera's new book has a BPV of three lakh and a stop-loss of one crore fifty lakh. Basis points to the trigger?",
-   "start": 35280,
-   "dur": 276,
+   "text": "Homework: Meera's new book has a B-P-V of three lakh and a stop-loss of one crore fifty lakh. Basis points to the trigger?",
+   "start": 34329,
+   "dur": 253,
    "hold": 0,
    "audio": null,
    "words": [
     [
-     "Homework:",
-     0
+     "Homework.",
+     12
     ],
     [
      "Meera's",
-     23
-    ],
-    [
-     "new",
      41
     ],
     [
+     "new",
+     51
+    ],
+    [
      "book",
-     50
+     58
     ],
     [
      "has",
-     62
+     64
     ],
     [
      "a",
-     71
+     72
     ],
     [
      "BPV",
-     75
+     77
     ],
     [
      "of",
-     84
+     93
     ],
     [
-     "three",
-     91
+     "3",
+     100
     ],
     [
      "lakh",
-     105
+     111
     ],
     [
      "and",
-     116
+     117
     ],
     [
      "a",
-     125
+     129
     ],
     [
-     "stop-loss",
-     130
+     "stop",
+     132
+    ],
+    [
+     "loss",
+     139
     ],
     [
      "of",
-     153
+     147
     ],
     [
-     "one",
-     160
+     "1",
+     155
     ],
     [
      "crore",
-     169
+     166
     ],
     [
-     "fifty",
-     182
+     "50",
+     174
     ],
     [
      "lakh.",
-     196
+     184
     ],
     [
      "Basis",
-     210
+     214
     ],
     [
      "points",
-     224
+     220
     ],
     [
      "to",
-     240
+     226
     ],
     [
      "the",
-     246
+     233
     ],
     [
-     "trigger?",
-     255
+     "trigger.",
+     237
     ]
    ]
   },
@@ -11701,110 +11600,110 @@
    "id": "N105",
    "speaker": "teacher",
    "text": "And a question for next class: an exporter and our bank worry about the same rupee, from opposite sides. How can both lock today's rate?",
-   "start": 35566,
-   "dur": 300,
+   "start": 34582,
+   "dur": 278,
    "hold": 0,
    "audio": null,
    "words": [
     [
      "And",
-     0
-    ],
-    [
-     "a",
      9
     ],
     [
+     "a",
+     10
+    ],
+    [
      "question",
-     13
+     14
     ],
     [
      "for",
-     33
+     20
     ],
     [
      "next",
-     42
+     30
     ],
     [
-     "class:",
-     53
+     "class.",
+     38
     ],
     [
-     "an",
-     68
+     "An",
+     48
     ],
     [
      "exporter",
-     74
+     67
     ],
     [
      "and",
-     94
+     86
     ],
     [
      "our",
-     103
+     97
     ],
     [
      "bank",
-     112
+     107
     ],
     [
      "worry",
-     123
+     117
     ],
     [
      "about",
-     136
+     128
     ],
     [
      "the",
-     149
+     138
     ],
     [
      "same",
-     158
+     143
     ],
     [
-     "rupee,",
-     169
+     "rupee",
+     153
     ],
     [
      "from",
-     184
+     165
     ],
     [
      "opposite",
-     195
+     177
     ],
     [
      "sides.",
-     215
+     188
     ],
     [
      "How",
-     230
+     218
     ],
     [
      "can",
-     239
+     221
     ],
     [
      "both",
-     247
+     228
     ],
     [
      "lock",
-     258
+     239
     ],
     [
      "today's",
-     269
+     251
     ],
     [
      "rate?",
-     287
+     264
     ]
    ]
   },
@@ -11812,94 +11711,94 @@
    "id": "N106",
    "speaker": "teacher",
    "text": "And that's the fence around the desk, built and watched. Let it settle tonight; next class, the bank starts using derivatives.",
-   "start": 35877,
-   "dur": 252,
+   "start": 34861,
+   "dur": 249,
    "hold": 0,
    "audio": null,
    "words": [
     [
      "And",
-     0
-    ],
-    [
-     "that's",
      8
     ],
     [
+     "that's",
+     11
+    ],
+    [
      "the",
-     22
+     19
     ],
     [
      "fence",
-     30
+     24
     ],
     [
      "around",
-     42
+     31
     ],
     [
      "the",
-     56
+     40
     ],
     [
-     "desk,",
-     63
+     "desk.",
+     46
     ],
     [
-     "built",
-     75
+     "Built",
+     70
     ],
     [
      "and",
-     87
+     73
     ],
     [
      "watched.",
-     95
+     88
     ],
     [
      "Let",
-     113
+     115
     ],
     [
      "it",
-     121
+     119
     ],
     [
      "settle",
-     127
+     123
     ],
     [
-     "tonight;",
-     141
+     "tonight.",
+     131
     ],
     [
-     "next",
+     "Next",
      159
     ],
     [
      "class,",
-     169
+     165
     ],
     [
      "the",
-     183
+     187
     ],
     [
      "bank",
-     190
+     189
     ],
     [
      "starts",
-     200
+     196
     ],
     [
      "using",
-     214
+     206
     ],
     [
      "derivatives.",
-     226
+     220
     ]
    ]
   }
