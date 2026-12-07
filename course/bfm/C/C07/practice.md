@@ -1,4 +1,4 @@
-# C07 · Practice (c1, 2026-11-24)
+# C07 · Practice (c2, 2026-12-06)
 Original questions (c2, 2026-12-06) written from `research/bfm/facts/C5.1-C5.3_C07.md` (rules as at 31 December 2026). All names and figures are illustrative. Answers and one-line reasons citing [F#] are at the end.
 Questions
 1. Who approves a commercial bank's Net Overnight Open Position Limit (NOOPL) and Aggregate Gap Limit (AGL) under RBI's Master Direction on Risk Management and Inter-Bank Dealings?

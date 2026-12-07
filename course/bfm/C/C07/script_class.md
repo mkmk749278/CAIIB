@@ -1,22 +1,22 @@
-# C07 · "Fencing the trading desk: treasury risk, capital, and investment rules" · CLASS EDITION (script c2, with cue sheet)
-* Status: **c2** (2026-12-06): review c1 fixes applied (trading book = HFT since 1 Apr 2024; South Bank story with Meera dealing and Farhan in Mid-Office; stop-loss trigger sum answers "at what number"; Chapters 1–2 turned into recall of C01b / B09; exposure kinds; market vs credit-risk limits; new greeting / goodbye; C08 hand-over). Re-review c2 pending; do not voice until locked.
+# C07 · "Fencing the trading desk: treasury risk, capital, and investment rules" · CLASS EDITION (script c3, with cue sheet)
+* Status: **c2** (2026-12-06): review c1 fixes applied (trading book = HFT since 1 Apr 2024; South Bank story with Meera dealing and Farhan in Mid-Office; stop-loss trigger sum answers "at what number"; Chapters 1–2 turned into recall of C01b / B09; exposure kinds; market vs credit-risk limits; new greeting / goodbye; C08 hand-over). Re-review c2 ADOPT WITH FIXES (0 H · 1 M · 8 L), all fixed: **c3 LOCKED** (2026-12-06).
 * Plan: course/bfm/C/plans_C.md §C07 (v3 depth pass; 7 v3 additions covered). Course order v4: C06 → C07 → C08.
 * Syllabus: C5.1 (supervision and control of treasury), C5.2 (market risk and credit risk), C5.3 (VaR use on the desk), C2.3 (investment classification, valuation, and IFR).
 * Facts: `research/bfm/facts/C5.1-C5.3_C07.md` (rows cited as [F1]–[F39]). Sums: `numericals.md`. Practice: `practice.md`. Map nodes: `map_nodes.md`.
 * Rule version (opening card): "RBI MD – Risk Management & Inter-Bank Dealings (updated 1 Oct 2026), Annex I · A.P. (DIR) 24/2026, 13/2026 & 16/2026 (NOP-INR) · RBI Guidance Note on Market Risk Management (28 Nov 2025) · RBI Internal Control Guidelines, Forex (3 Feb 2011) · RBI Investment Portfolio Directions 2025 (updated; IFR discontinued 18 May 2026; InvIT / REIT NAV 22 Sep 2026) · Capital Adequacy Directions 2025, Ch IV Sec D (market risk, today); trading book = HFT since 1 Apr 2024 (RBI/2023-24/128) · Market Risk Directions 2026 (issued 21 Sep 2026, effective 1 Apr 2027; duration method para 49) · as at 31 December 2026".
-* Greeting / goodbye (c2, checked unused in greetings.md): greeting "Right, everyone, let's begin. Last class we measured bond risk in rupees; today we decide who stops it."; goodbye "And that's the fence around the desk, built and watched. Let it settle tonight; next class, the bank starts using derivatives."
+* Greeting / goodbye (c2, checked unused in greetings.md): greeting "Right, everyone, let's begin. A bond book can lose money fast; today we meet the people and the numbers that stop it."; goodbye "And that's the fence around the desk, built and watched. Let it settle tonight; next class, the bank starts using derivatives."
 * Story: South Bank, Chennai (illustrative; continuing from C04b–C06). Dealer Meera's G-sec book is ₹2 crore down by noon; Farhan in Mid-Office watches her stop-loss. Book ₹100 crore, MD 5, stop-loss ₹2 crore → BPV ₹5 lakh, trigger at 40 bps. All names and numbers illustrative.
 * Holds: questions at least 3 s; one-step sums 8 s; "your turn" 15 s; map 3–5 s per node.
 * Say it right: "N-O-O-P-L"; "A-G-L"; "N-O-P I-N-R"; "V-a-R"; "Herstatt" (HAIR-shtaht); "H-T-M", "A-F-S", "F-V-T-P-L", "H-F-T"; "S-P-P-I"; "I-F-R"; "Inv-I-T", "R-E-I-T"; "P-V-zero-one".
-* Not in this video: full dealing room structure (C01b); VaR three methods and correlation sums (B09, B09b); bond duration derivations (C06); derivatives pricing (C08–C09b); full Basel III CRAR (B06–B07b).
-* Length (c2): 98 spoken lines, 1,779 spoken words ÷ 140 wpm + 111 s holds ≈ 14.56 min; 0 lines > 25 words.
+* Not in this video: full dealing room structure (C01b); VaR three methods and correlation sums (B09, B09b); bond duration derivations (C06); derivatives pricing (C08–C09b); full Basel III CRAR (B06–B07b). · trading book = HFT since 2024 (taught here as a trap, N072)
+* Length (c3): 98 spoken lines, 1,765 spoken words ÷ 140 wpm + 111 s holds ≈ 14.46 min (≈ 15.1 with letter strings spelled out); 0 lines > 25 words read aloud.
 * Cue sheet: S scene · N note · G glow · M map · C card · B board mark · H hold. Pictures: trading desk with limit fence (ch 1); two clocks — Frankfurt 15:30 and New York morning — plus bell curve (ch 2); three-zone duration ladder (ch 3); three investment buckets (HTM, AFS, FVTPL with HFT drawer) (ch 4).
 
 ---
 
 ## Warm-up
 
-N001 · [warmly] Right, everyone, let's begin. Last class we measured bond risk in rupees; today we decide who stops it.
+N001 · [warmly] Right, everyone, let's begin. A bond book can lose money fast; today we meet the people and the numbers that stop it.
 > 0 C: rule-version card (as at 31 Dec 2026) · 1 S: notebook page; title "Treasury Risk Control"
 
 N002 · Notifications on silent, calculator ready. First, last class's homework: the ten-crore bond, M-D four point five, yields up ten basis points.
@@ -78,13 +78,13 @@ N019a · And Farhan in Mid-Office, not Meera, watches that number. When it is hi
 N019b · Your turn. Meera's book is one hundred crore at M-D five; her stop-loss is two crore. How many basis points to the trigger?
 > 1 S: sum card "Book ₹100 cr · MD 5 · stop-loss ₹2 cr → bps to trigger?" · H: 15 s
 
-N019c · B-P-V: one thousand, times five, times one hundred: five lakh. Two crore divided by five lakh: forty basis points. At forty, Farhan stops her.
+N019c · B-P-V: one thousand, times five, times one hundred: five lakh. Two crore over five lakh: forty basis points. At forty, Farhan stops her.
 > 1 S: keys "1000 × 5 × 100 = 500000 · 20000000 ÷ 500000 = 40" · 2 N: "Trigger at 40 bps ✓" [F37]
 
-N019d · If you got four, you divided two crore by fifty lakh: B-P-V is per crore of book, so multiply by one hundred.
-> 1 C: error card "4 bps ✗ (BPV per crore not scaled)"
+N019d · If you got four, your B-P-V is ten times too big: a basis point is zero point zero one per cent.
+> 1 C: error card "4 bps ✗ · BPV ten times too big (₹50 lakh): 1 bp = 0.01 %, not 0.1 % (C06 trap)"
 
-N020 · For the forex desk, the Board fixes N-O-O-P-L and the Aggregate Gap Limit, then simply informs R-B-I. No prior approval.
+N020 · For the forex desk, the Board fixes N-O-O-P-L and Aggregate Gap Limit, then informs R-B-I. No prior approval.
 > 1 C: card "NOOPL ≤ 25 % of total capital · AGL ≤ 6 × total capital (or tenor-wise PV01 / VaR limits) · Board approves → inform RBI via CIMS · 'RBI pre-approves' ✗ · NOP-INR ≤ USD 100 mn EOD (A.P. (DIR) 13, 8 Jun 2026, as modified by 16, 23 Jun 2026; FCNR-B / ECB / OFCB swap hedges excluded)" [F5, F8, F9, F10]
 
 N021 · Recall: daylight limit or overnight limit, which is larger?
@@ -94,7 +94,7 @@ N022 · Daylight. By day dealers watch and square; overnight, positions sit whil
 > 1 C: trap card "Daylight limit > Overnight limit ✓ · overnight = higher closed-market uncertainty" [F7] · 2 M: node "limits"
 
 N027 · Exposure ceilings cover counterparties and brokers. Each broker gets at most five per cent of a year's brokered deals; Primary Dealers are exempt.
-> 1 C: card "Brokers: intermediaries only · ≤ 5 % of total brokered deals (buy + sell) per FY · PDs exempt · breach → record reasons + inform Board" [F11]
+> 1 C: card "Brokers: intermediaries only · brokerage passed by Back Office, never by dealers · ≤ 5 % of total brokered deals (buy + sell) per FY · PDs exempt · e.g. ₹4,000 cr brokered → ₹200 cr per broker (4000 × 5 % = 200) · breach → record reasons + inform Board" [F11]
 
 N031 · Pause check for chapter one. One: who approves stop-loss triggers and Aggregate Gap Limit?
 > 1 S: pause card "1. Who approves stop-loss & AGL?" · H: 3 s
@@ -117,7 +117,7 @@ N036 · Forty basis points. Two crore over five lakh.
 > 1 N: "20000000 ÷ 500000 = 40 bps ✓" [F37]
 
 N037 · Market risk is loss from market price moves: interest rates, exchange rates, security prices, and equity prices.
-> 1 C: card "Market risk: Interest rate · Exchange rate · Equity/Security price · Commodity" [F13] · 2 M: node "market vs credit"
+> 1 C: card "Market risk: Interest rate · Exchange rate · Equity/Security price" [F13] · 2 M: node "market vs credit"
 
 N037a · Which limits control market risk? Open-position and stop-loss limits. Counterparty and settlement limits control credit risk.
 > 1 C: card "Market risk → open-position & stop-loss limits · Credit risk → counterparty & settlement limits" [F38]
@@ -161,13 +161,13 @@ N049 · Credit risk—specifically unsystematic specific risk—widening its spr
 N050 · Settlement or Herstatt risk. Now, how does Value at Risk work on the desk?
 > 1 N: "3. Settlement (Herstatt) risk ✓" [F17]
 
-N051 · Many think Value at Risk replaces stop-loss limits. It does not. Banks use VaR alongside stop-loss and P-V-B-P limits.
-> 1 C: trap card "'VaR replaces stop-loss' ✗ · VaR supplements stop-loss & PVBP ✓" [F20]
+N051 · Many think Value at Risk replaces stop-loss limits. It does not. Banks use V-a-R alongside stop-loss and B-P-V limits.
+> 1 C: trap card "'VaR replaces stop-loss' ✗ · VaR supplements stop-loss & BPV (PV01) limits ✓" [F20]
 
-N052 · From the risk module: desks use ninety-five to ninety-nine per cent; Basel uses ninety-nine over ten days, scaling one-day VaR by root ten.
+N052 · From the risk module: desks use ninety-five to ninety-nine per cent; Basel uses ninety-nine over ten days, scaling one-day V-a-R by root ten.
 > 1 C: card "Internal VaR: 95%–99% · Basel VaR: 99% one-tailed, 10 trading days, ≥ 1-yr data" [F20] · N: "e.g. 1-day VaR ₹1.20 cr × √10 ≈ ₹3.79 cr (keys 10 √ × 1.2 = 3.7947)"
 
-N055 · VaR assumes normal markets and misses extreme crashes. So banks validate it with back-testing and add stress testing.
+N055 · V-a-R assumes normal markets and misses extreme crashes. So banks validate it with back-testing and add stress testing.
 > 1 C: card "VaR limits: misses tail events → validate by Back-testing + supplement with Stress testing" [F21]
 
 N056 · Pause check for chapter two. One: in pre-settlement risk, is loss full principal or replacement cost?
@@ -176,7 +176,7 @@ N056 · Pause check for chapter two. One: in pre-settlement risk, is loss full p
 N057 · Replacement cost. Two, the twist: a rupee drop causes loss on an unhedged dollar payable. Which risk?
 > 1 N: "Replacement cost ✓" [F16] · 2 S: pause card "2. Unhedged FX loss = ?" · H: 3 s
 
-N058 · Market risk. [seriously] One thing to remember: pre-settlement risks replacement cost, Herstatt risks full principal, and VaR needs stress tests.
+N058 · Market risk. [seriously] One thing to remember: pre-settlement risks replacement cost, Herstatt risks full principal, and V-a-R needs stress tests.
 > 1 N: "Market risk ✓" [F13] · 2 S: ch 2 dims to corner card
 
 ## Chapter 3 · Capital for market risk
@@ -214,14 +214,14 @@ N069 · Quick sum. Inside one time band, long sensitivity is one hundred crore a
 N070 · Three crore rupees. Matched amount is sixty crore; sixty times five per cent equals three crore.
 > 1 S: keys "60 × 5 % = 3" · 2 N: "Vertical disallowance = ₹3 cr ✓" [F24]
 
-N071 · Now one line on rules issued, coming one April twenty-twenty-seven: Reserve Bank's Market Risk Directions twenty-twenty-six, issued twenty-one September twenty-twenty-six.
-> 1 C: card "ISSUED, COMING 1 Apr 2027 · RBI Market Risk Directions 2026 (21 Sep 2026) · Simplified Standardised Approach" [F26]
+N071 · Now rules issued, coming: Reserve Bank's Market Risk Directions twenty twenty-six take effect on one April twenty twenty-seven.
+> 1 C: card "ISSUED, COMING 1 Apr 2027 · RBI Market Risk Directions 2026 (21 Sep 2026)" [F26]
 
-N072 · One trap first. The trading book for capital has been the H-F-T drawer alone since April twenty twenty-four. 'H-F-T plus A-F-S' is the old rule.
+N072 · Trap: since April twenty twenty-four, the trading book for capital is H-F-T alone. Adding A-F-S is the old rule.
 > 1 C: trap card "Trading book (capital) = HFT only since 1 Apr 2024 (RBI/2023-24/128) ✓ · 'HFT + AFS' ✗ (old) · kept by Market Risk Directions 2026 para 6" [F26]
 
 N073 · What the coming directions change: a simplified standardised method, forex risk on both books, and no credit for trading-to-banking risk transfers.
-> 1 N: "Coming 1 Apr 2027: FX risk (incl. bullion) on BOTH books · no trading→banking IRT credit" [F26]
+> 1 N: "Coming 1 Apr 2027: Simplified Standardised Approach · FX risk (incl. gold / precious metals) on BOTH books · no trading→banking IRT credit (MR26 paras 11, 26(2), 64)" [F26]
 
 N074 · Pause check for chapter three. One: what risk does the five per cent vertical disallowance capture?
 > 1 S: pause card "1. Vertical disallowance (5%) captures ?" · H: 3 s
@@ -270,10 +270,10 @@ N088 · Bucket three: F-V-T-P-L—the residual bucket for non-S-P-P-I items, wit
 N089 · Held for Trading, H-F-T, sits as a sub-category inside F-V-T-P-L and is marked to market daily.
 > 1 B: underline "HFT inside FVTPL · daily MTM" [F31]
 
-N090 · Can banks shift bonds between buckets every April? No. Reclassification needs Board approval plus prior Reserve Bank DoS approval.
+N090 · Can banks shift bonds between buckets every April? No. Reclassification needs Board approval plus prior Reserve Bank approval.
 > 1 C: trap card "'Annual April shifting allowed' ✗ · Rare, needs Board + prior RBI DoS approval ✓" [F32]
 
-N091 · Two twenty twenty-six updates. First, unquoted Inv-I-T and R-E-I-T units are valued at disclosed N-A-V, else at one rupee.
+N091 · Two recent updates. First, unquoted Inv-I-T and R-E-I-T units are valued at disclosed N-A-V, else at one rupee.
 > 1 C: card "InvIT / REIT (22 Sep 2026): quoted = market/FBIL · unquoted = disclosed NAV · no NAV / infrequently traded = ₹1" [F33] · then 1 B: box "₹1" [F33]
 
 N093 · Second, the biggest twenty-twenty-six trap: from eighteen May twenty-twenty-six, Investment Fluctuation Reserve is discontinued for commercial banks and Local Area Banks.
@@ -296,8 +296,8 @@ N098 · No—discontinued from eighteen May twenty-twenty-six. [seriously] One t
 
 ## Close
 
-N099 · Mixed check. The forex desk breaks its overnight limit, sends eight per cent through one non-P-D broker with no reason recorded, and the dealer confirms.
-> 1 S: mixed case card "1. Overnight breach · 2. 8% via 1 broker · 3. No Back Office confirmation" · H: 5 s
+N099 · Mixed check. Forex breaks its overnight limit; the bond desk gives one non-P-D broker eight per cent, no reason recorded; a dealer confirms.
+> 1 S: mixed case card "1. Forex: overnight breach · 2. Bonds: 8 % via 1 non-PD broker, no reason recorded · 3. Dealer confirms own deal" · H: 5 s
 
 N100 · All three are control failures: the overnight limit, the broker cap without recorded reasons, and Back Office independence.
 > 1 N: "All 3 are control failures ✓" [F3, F7, F11]
@@ -311,7 +311,7 @@ N102 · Reasons, control types, limits, market versus credit risk, capital, and 
 N103 · You can now name who sets each limit, find a stop-loss trigger, sort market from Herstatt risk, apply disallowances, and classify investments.
 > 1 C: card "You can now: C5.1 · C5.2 · C5.3 (VaR) · C2.3 (Classification, InvIT/REIT, IFR)"
 
-N104 · Homework: Meera's new book has a B-P-V of three lakh and a stop-loss of one crore fifty lakh. How many basis points to the trigger?
+N104 · Homework: Meera's new book has a B-P-V of three lakh and a stop-loss of one crore fifty lakh. Basis points to the trigger?
 > 1 C: homework card "BPV ₹3,00,000 · stop-loss ₹1.50 cr → bps to trigger?"
 
 N105 · And a question for next class: an exporter and our bank worry about the same rupee, from opposite sides. How can both lock today's rate?
