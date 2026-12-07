@@ -1,5 +1,5 @@
 # C07 · "Fencing the trading desk: treasury risk, capital, and investment rules" · CLASS EDITION (script c4, with cue sheet)
-* Status: **c4 plain-words pilot draft (2026-12-07), review_c4 pending.** Earlier: **c2** (2026-12-06): review c1 fixes applied (trading book = HFT since 1 Apr 2024; South Bank story with Meera dealing and Farhan in Mid-Office; stop-loss trigger sum answers "at what number"; Chapters 1–2 turned into recall of C01b / B09; exposure kinds; market vs credit-risk limits; new greeting / goodbye; C08 hand-over). Re-review c2 ADOPT WITH FIXES (0 H · 1 M · 8 L), all fixed: **c3 LOCKED** (2026-12-06).
+* Status: **c4 LOCKED (2026-12-07): plain-words pilot; review_c4 ADOPT WITH FIXES (1 H · 5 M · 10 L), H1 (₹8.5 crore, not ₹85 crore), M1–M5 and L1–L6, L8–L10 fixed as worded (L7 optional, skipped for length; L5 partly: yield, Board, issuer, NAV done; Basel, position left on cards).** Earlier: **c2** (2026-12-06): review c1 fixes applied (trading book = HFT since 1 Apr 2024; South Bank story with Meera dealing and Farhan in Mid-Office; stop-loss trigger sum answers "at what number"; Chapters 1–2 turned into recall of C01b / B09; exposure kinds; market vs credit-risk limits; new greeting / goodbye; C08 hand-over). Re-review c2 ADOPT WITH FIXES (0 H · 1 M · 8 L), all fixed: **c3 LOCKED** (2026-12-06).
 * Plan: course/bfm/C/plans_C.md §C07 (v3 depth pass; 7 v3 additions covered). Course order v4: C06 → C07 → C08.
 * Syllabus: C5.1 (supervision and control of treasury), C5.2 (market risk and credit risk), C5.3 (VaR use on the desk), C2.3 (investment classification, valuation, and IFR).
 * Facts: `research/bfm/facts/C5.1-C5.3_C07.md` (rows cited as [F1]–[F39]). Sums: `numericals.md`. Practice: `practice.md`. Map nodes: `map_nodes.md`.
@@ -9,15 +9,14 @@
 * Holds: questions at least 3 s; one-step sums 8 s; "your turn" 15 s; map 3–5 s per node.
 * Say it right: "N-O-O-P-L"; "A-G-L"; "N-O-P I-N-R"; "V-a-R"; "Herstatt" (HAIR-shtaht); "H-T-M", "A-F-S", "F-V-T-P-L", "H-F-T"; "S-P-P-I"; "I-F-R"; "Inv-I-T", "R-E-I-T"; "P-V-zero-one".
 * Not in this video: full dealing room structure (C01b); VaR three methods and correlation sums (B09, B09b); bond duration derivations (C06); derivatives pricing (C08–C09b); full Basel III CRAR (B06–B07b). · trading book = HFT since 2024 (taught here as a trap, N072)
-* Length (c4): 130 spoken lines, 2,560 spoken words ÷ 140 wpm + 119 s holds ≈ 20.3 min; 0 lines > 25 words; `plain_check.py` 0.
+* Length (c4): 131 spoken lines, 2,507 spoken words ÷ 140 wpm + 127 s holds ≈ 20.0 min; 0 lines > 25 words; `plain_check.py` 0.
 * Cue sheet: S scene · N note · G glow · M map · C card · B board mark · H hold. Pictures: trading desk with limit fence (ch 1); two clocks — Frankfurt 15:30 and New York morning — plus bell curve (ch 2); three-zone duration ladder (ch 3); three investment buckets (HTM, AFS, FVTPL with HFT drawer) (ch 4).
 * **c4 plain-words pilot (2026-12-07, owner: "I'm not a banker… explain the terminology; concentrate on what is important for the exam and confusing"; length up to 18–20 min):** every short form and term said with its plain meaning the first time (basis point, BPV, MD, treasury, G-sec, leverage, stop-loss, ALCO, NOOPL, open position, AGL, broker, Primary Dealer, credit risk, CLS, credit spread, VaR tail, back-testing, stress testing, capital charge, time bands, basis risk, demat, HTM / AFS / FVTPL / HFT, SPPI, carrying value, InvIT / REIT, NAV, IFR); short sentences.
-* Confusion points (spoon-fed in c4, all Tier A C-MKTRISK or a frequent trap): (1) stop-loss trigger sum: steps, the ten-times error, a second sum (N019e–N019h); (2) pre-settlement vs settlement risk on one USD 1 m deal: ₹10 lakh replacement cost vs ₹85 crore principal (N040a–N041c); (3) what VaR does and does not say, and √10 (N050a–N053); (4) vertical vs horizontal disallowance as boxes (N065–N068a); (5) the three investment buckets as "keep / keep or sell / everything else" with three speeds (N079a–N089a). Cut: the "you can now" recap line (old N103).
+* Confusion points (spoon-fed in c4, all Tier A C-MKTRISK or a frequent trap): (1) stop-loss trigger sum: steps, the ten-times error, a second sum (N019e–N019h); (2) pre-settlement vs settlement risk on one USD 1 m deal: ₹10 lakh replacement cost vs ₹8.5 crore principal (N040a–N041c); (3) what VaR does and does not say, and √10 (N050a–N053); (4) vertical vs horizontal disallowance as boxes, one sum each (N065–N070, N068b–c); (5) the three investment buckets as "keep / keep or sell / everything else" with three speeds (N079a–N089a). Cut: the "you can now" recap line (old N103), recall lines N013a, N036, N078 made redundant by c4.
 * Sameness pass (2026-12-07, owner: "sameness is the main problem"): 19 template lines reworded in this lesson's own words (lesson_spec "Natural, not a template"); no fact, number or line id changed.
 
 ---
 
-## Warm-up
 ## Warm-up
 
 N001 · [warmly] Right, everyone, let's begin. A bond book can lose money fast; today we meet the people and the numbers that stop it.
@@ -29,7 +28,7 @@ N001a · First, two words we will use all class. A basis point is one-hundredth 
 N001b · And B-P-V, basis point value, is the rupees a bond book gains or loses when its yield moves by just one basis point.
 > 1 C: card "BPV = ₹ change in value for a 1 bp yield move" [F35] · 2 B: underline "one basis point"
 
-N001c · Yield up, price down, always. So when yields rise, a bond book loses, and B-P-V tells us how much per basis point.
+N001c · Yield is the yearly return a buyer earns on the price paid. Yield up, price down, always. So rising yields mean a bond book loses.
 > 1 S: see-saw "yield ↑ · price ↓" (from C05)
 
 N002 · Now last class's homework: the ten-crore bond, M-D four point five, yields up ten basis points.
@@ -50,37 +49,34 @@ N005 · One more from the risk module. A one-day Value at Risk at ninety-nine pe
 N006 · The loss we don't expect to cross on ninety-nine days out of a hundred, in normal markets. Not the worst possible loss.
 > 1 N: "1-day 99 % VaR = loss not exceeded on 99 days in 100 (normal markets) · 'worst possible loss' ✗" [F20]
 
-N007 · Now the story. South Bank, Chennai. Meera is a dealer in the treasury, the bank's own trading room for bonds and currencies.
+N007 · Now the story. South Bank, Chennai. Meera is a dealer in the treasury, the department that manages the bank's money, bonds and currencies.
 > 1 S: trading desk; name plate "Meera · Dealer · Treasury" · "illustrative"
 
 N007a · She holds government bonds, G-secs, to trade. By noon her book is two crore down. All numbers are illustrative.
 > 1 S: screen shows "Meera · MTM loss: ₹2.00 crore · 12:00 PM · illustrative"
 
-N008 · Who stops her, and at what number? Does Meera decide? Does the Reserve Bank set it?
+N008 · Last class's question: who stops her, and at what number? Does Meera decide? Does the Reserve Bank set it?
 > 1 S: two buttons "Dealer decides" · "RBI sets it" · H: 3 s
 
-N009 · This matters for marks: stop-loss was asked three times in December twenty twenty-five, and Value at Risk in three of the last seven exams.
+N009 · This matters for marks: stop-loss and Value at Risk come up in almost every exam.
 > 1 N: "Recalled: stop-loss ×3 Dec 2025 (1 case) · VaR 3 of 7 cycles"
 
 ## Chapter 1 · Why treasury risk is special and how it is fenced
 
-N010 · Why does treasury risk worry management so much, and what fence goes around the desk?
+N010 · Why does treasury risk worry management, and what fence goes round the desk?
 > 1 S: chapter title "1 · Why treasury risk is special & the control fence" · 2 M: node "Risk control"
 
 N011 · Three reasons. A few dealers make huge deals, often with borrowed money, which we call leverage. And losses come fast and cannot be undone.
 > 1 C: card "3 reasons: 1. Leverage · 2. Big deals by few dealers · 3. Quick, irreversible losses" [F1] · 2 M: node "reasons"
 
-N012 · On a loan, the most a bank can lose is principal plus interest. A trading or derivative loss has no such natural limit.
+N012 · On a loan, the most a bank can lose is principal plus interest. A trading loss has no such limit.
 > 1 C: comparison "Loan loss ≤ Principal + Interest · Trading/derivative loss: no natural cap" [F1] · 2 B: box "no natural cap"
 
-N012a · So which risk is biggest on a treasury desk? Market risk: prices move every minute, and the desk holds positions to trade.
+N012a · Which risk is biggest on a treasury desk? Market risk, because prices move every minute.
 > 1 C: card "Treasury: market risk most pronounced" [F36]
 
-N013 · Banks build three kinds of control: who does what, how much to deal with each party, and how big a position or loss to allow.
-> 1 C: card "3 control types: 1. Organisational · 2. Exposure ceilings · 3. Position & stop-loss" [F2] · 2 M: node "control types"
-
-N013a · In exam words: organisational controls, exposure ceilings, and position plus stop-loss limits.
-> 1 B: underline the three names [F2]
+N013 · Three kinds of control: who does what, limits for each party, and how big a position or loss to allow.
+> 1 C: card "3 control types: 1. Organisational · 2. Exposure ceilings · 3. Position & stop-loss" [F2] · 2 M: node "control types" · 3 B: underline the three exam names
 
 N014 · The first control is the three offices you met in the dealing room. Quick: who confirms a deal with the other bank?
 > 1 S: three desks separated by walls: "Front (Deal)" · "Mid (Risk → ALCO)" · "Back (Settle & MTM)" · H: 3 s [F3]
@@ -94,16 +90,16 @@ N015a · A-L-C-O is the Asset Liability Committee of senior managers. Mid-Office
 N016 · What is a stop-loss? A loss amount fixed in advance. When the loss reaches it, the position must be cut, like a fuse blowing.
 > 1 S: fuse icon blows at "₹2 crore" · 2 C: card "Stop-loss = pre-set loss trigger → cut or escalate" [F6]
 
-N017 · So, our opening question. Who sets Meera's stop-loss, and the forex desk's overnight and gap limits?
+N017 · So, who sets Meera's stop-loss, and the forex desk's limits?
 > 1 S: returns to opening buttons · H: 3 s
 
 N018 · Not the Reserve Bank, and never the dealer. Both answers are common, and both are wrong.
 > 1 C: trap card "'RBI prior approval / dealer sets stop-loss' ✗ · Board & RMC set limits ✓" [F5, F6]
 
-N019 · The Board sets policy and risk limits. Its Risk Management Committee, a committee of directors, approves market-risk limits and stop-loss triggers every year.
+N019 · The Board of Directors sets policy and risk limits. Its Risk Management Committee, a committee of directors, approves market-risk limits and stop-loss triggers every year.
 > 1 N: "Board sets policy & limits · RMC approves stop-loss annually · ALCO monitors" [F5, F6]
 
-N019a · And Farhan in Mid-Office, not Meera, watches that number. When it is hit, the position is cut or escalated, as Board policy says.
+N019a · Farhan in Mid-Office, not Meera, watches that number. When it is hit, the position is cut or escalated.
 > 1 N: "Mid-Office (Farhan) monitors · breach → cut / escalate per Board policy" [F3, F6]
 
 N019e · Now the number, slowly, because this sum is asked often. Step one: B-P-V is one thousand, times M-D, times the crores.
@@ -133,19 +129,19 @@ N020 · The forex desk has two limits of its own. First, N-O-O-P-L, the Net Over
 N020a · An open position is currency bought but not yet sold, or sold but not yet bought.
 > 1 S: scale "bought USD ≠ sold USD → open" [F8]
 
-N020d · Overnight, the open position may be at most twenty-five per cent of total capital.
+N020d · The Board's limit for it can be at most twenty-five per cent of the bank's total capital, its own money cushion.
 > 1 C: card "NOOPL ≤ 25 % of total capital (Tier I + Tier II)" [F8] · 2 B: box "25 %"
 
 N020b · Second, the Aggregate Gap Limit, for mismatched dates: dollars coming in one month, going out in another. At most six times total capital.
 > 1 C: card "AGL ≤ 6 × total capital (or tenor-wise PV01 / VaR limits)" [F9] · 2 B: box "6 ×"
 
-N020c · Both are fixed by the Board, which then informs R-B-I. No prior R-B-I approval is needed.
+N020c · The Board fixes both and informs R-B-I. No prior approval is needed.
 > 1 C: card "Board approves → inform RBI via CIMS · 'RBI pre-approves' ✗ · NOP-INR ≤ USD 100 mn EOD (A.P. (DIR) 13, 8 Jun 2026, as modified by 16, 23 Jun 2026; FCNR-B / ECB / OFCB swap hedges excluded)" [F5, F8, F9, F10]
 
 N021 · Think about it: the daylight limit or the overnight limit, which is larger?
 > 1 S: sun icon vs moon icon · H: 3 s
 
-N022 · Daylight. By day dealers are watching and can close positions; overnight, positions sit while markets abroad move and nobody is watching.
+N022 · Daylight. By day dealers watch and can close positions; overnight, markets abroad move while nobody watches.
 > 1 C: trap card "Daylight limit > Overnight limit ✓ · overnight = higher closed-market uncertainty" [F7] · 2 M: node "limits"
 
 N027 · Exposure ceilings cover the other parties and the brokers. A broker is a middleman who brings buyer and seller together for a fee.
@@ -168,11 +164,8 @@ N034 · No, Primary Dealers are exempt. [seriously] The Board sets the fence; Mi
 
 ## Chapter 2 · Market risk, credit risk, and VaR on the desk
 
-N035 · Now sort the desk's risks. But first, Meera again: her B-P-V is five lakh. How far can yields rise before her stop-loss trips?
+N035 · Now sort the desk's risks.
 > 1 S: chapter title "2 · Market risk, credit risk, and VaR" · H: 3 s
-
-N036 · Forty basis points. Two crore over five lakh.
-> 1 N: "20000000 ÷ 500000 = 40 bps ✓" [F37]
 
 N037 · Market risk is loss because market prices move: interest rates, exchange rates, bond prices and share prices.
 > 1 C: card "Market risk: Interest rate · Exchange rate · Equity/Security price" [F13] · 2 M: node "market vs credit"
@@ -183,13 +176,13 @@ N037c · Credit risk is different. It is loss because the other party does not p
 N037a · Each has its own limits. Open-position and stop-loss limits control market risk. Counterparty and settlement limits control credit risk.
 > 1 C: card "Market risk → open-position & stop-loss limits · Credit risk → counterparty & settlement limits" [F38]
 
-N037b · Exchange-rate risk shows up three ways. Transaction: a deal not yet settled. Translation: restating an overseas branch's books in rupees. Economic: future earnings and competitiveness.
+N037b · Exchange-rate risk comes three ways: transaction, a deal not yet settled; translation, restating overseas books in rupees; and economic, future earnings.
 > 1 C: card "FX exposure: transaction · translation · economic" [F39]
 
 N038 · Liquidity risk has two sides. Funding liquidity: cash runs short. Market liquidity: you want to sell, but there is no buyer at a fair price.
 > 1 N: "Liquidity risk: Funding (cash) vs Market (exit price)" [F14]
 
-N039 · Market risk splits in two. General market risk hits the whole market, like rates rising for all. Specific risk hits one issuer only.
+N039 · Market risk splits in two. General risk hits the whole market. Specific risk hits one issuer, the company behind one bond.
 > 1 C: card "General market risk = systematic · Specific risk = unsystematic (issuer-specific)" [F15]
 
 N039a · In exam words: general is systematic, specific is unsystematic.
@@ -207,13 +200,13 @@ N041 · Pre-settlement risk: the other bank fails before settlement day. Nothing
 N041a · If the rate is now eighty-six, the loss is one rupee on a million dollars: ten lakh rupees. That is the replacement cost.
 > 1 S: keys "1000000 × 1 = 1000000" · 2 N: "loss = ₹10 lakh (replacement cost), not ₹8.5 crore" [F16]
 
-N041b · Settlement risk is worse. On settlement day South Bank pays eighty-five crore rupees, and the dollars never arrive.
-> 1 S: arrow "₹85 crore paid →" · "← USD 1 m ✗"
+N041b · Settlement risk is worse. On settlement day South Bank pays eight crore fifty lakh rupees, and the dollars never arrive.
+> 1 S: arrow "₹8.5 crore paid →" · "← USD 1 m ✗"
 
-N041c · Now the loss is the whole eighty-five crore, the full principal. Replacement cost for one, full principal for the other.
-> 1 B: box "full principal" · C: card "Pre-settlement → replacement cost · Settlement → full principal" [F16, F17]
+N041c · Now the loss is the whole eight crore fifty lakh, the full principal. Replacement cost for one, full principal for the other.
+> 1 B: box "full principal" · C: card "Pre-settlement → replacement cost · Settlement → full principal · ₹10 lakh vs ₹8.5 crore" [F16, F17]
 
-N042 · Why does this happen? Time zones. Picture two clocks: Frankfurt at three-thirty in the afternoon, New York still early morning.
+N042 · Why does this happen? Time zones. Picture two clocks: Frankfurt in the afternoon, New York still early morning.
 > 1 S: two clocks: "Frankfurt 15:30 CET · 26 Jun 1974" and "New York morning" [F17]
 
 N043 · On twenty-six June nineteen seventy-four, regulators closed Bankhaus Herstatt after it received Deutsche marks, before paying US dollars.
@@ -222,7 +215,7 @@ N043 · On twenty-six June nineteen seventy-four, regulators closed Bankhaus Her
 N044 · So settlement risk is also called Herstatt risk. The cure is C-L-S, Continuous Linked Settlement: both currencies are paid together, or neither is.
 > 1 C: card "Mitigation: pre-settlement netting + PvP through CLS (payment-versus-payment)" [F17, F18]
 
-N046 · Corporate bonds carry both risks, so their yield is the government bond yield plus an extra margin, the credit spread.
+N046 · A company bond carries two risks: rates move, or the company doesn't pay. Its yield is government yield plus a margin, the credit spread.
 > 1 C: card "Corporate bond yield = G-sec yield + Credit spread (unquoted rated: ≥ 50 bps mark-up)" [F19]
 
 N047 · Sort these. First: the rupee moves and hurts the forex desk's open dollar position.
@@ -237,7 +230,7 @@ N049 · Credit risk, the specific kind: one issuer, its spread widens. Third: a 
 N050 · Settlement, or Herstatt, risk. Now, how does Value at Risk work on the desk?
 > 1 N: "3. Settlement (Herstatt) risk ✓" [F17]
 
-N050a · Say Meera's one-day ninety-nine per cent Value at Risk is one crore. On ninety-nine normal days in a hundred, she loses less than that.
+N050a · Say Meera's one-day ninety-nine per cent V-a-R is one crore. On ninety-nine days in a hundred, in normal markets, she loses no more.
 > 1 S: bell curve, shaded right tail "1 day in 100" · "VaR ₹1 crore · illustrative" [F20]
 
 N050b · On about one day in a hundred, the loss can be bigger, and V-a-R does not say how much bigger.
@@ -249,19 +242,19 @@ N051 · So does V-a-R replace the stop-loss? No. Banks use V-a-R alongside stop-
 N052 · Desks use ninety-five to ninety-nine per cent. Basel, for capital, uses ninety-nine per cent over ten days.
 > 1 C: card "Internal VaR: 95%–99% · Basel VaR: 99% one-tailed, 10 trading days, ≥ 1-yr data" [F20]
 
-N053 · To turn one-day V-a-R into ten-day, multiply by the square root of ten. One point two crore becomes about three point seven nine crore.
+N053 · For ten-day V-a-R, multiply one-day V-a-R by the square root of ten. One point two crore becomes about three point seven nine crore.
 > 1 S: keys "10 √ × 1.2 = 3.7947" · 2 N: "1-day ₹1.20 cr × √10 ≈ ₹3.79 cr" [F20]
 
-N055 · V-a-R misses big crashes. So banks check it against actual daily results, called back-testing, and ask what-if questions, called stress testing.
+N055 · V-a-R misses big crashes. So banks back-test it against actual daily results, and stress-test it with what-if questions.
 > 1 C: card "VaR limits: misses tail events → validate by Back-testing + supplement with Stress testing" [F21]
 
 N056 · Check yourself. One: in pre-settlement risk, is the loss full principal or replacement cost?
 > 1 S: pause card "1. Pre-settlement risk loss = ?" · H: 3 s
 
-N057 · Replacement cost. Two: a rupee fall causes a loss on an unhedged dollar payable. Which risk?
+N057 · Replacement cost. Two: the bank must pay dollars later and has not covered the rate. The rupee falls, and it loses. Which risk?
 > 1 N: "Replacement cost ✓" [F16] · 2 S: pause card "2. Unhedged FX loss = ?" · H: 3 s
 
-N058 · Market risk. [seriously] Before settlement, you lose the replacement cost; at settlement, the whole principal. And V-a-R always needs stress tests.
+N058 · Market risk. [seriously] Before settlement, you lose the replacement cost; at settlement, the whole principal.
 > 1 N: "Market risk ✓" [F13] · 2 S: ch 2 dims to corner card
 
 ## Chapter 3 · Capital for market risk
@@ -269,7 +262,7 @@ N058 · Market risk. [seriously] Before settlement, you lose the replacement cos
 N059 · Banks must keep some of their own money aside against trading losses: the capital charge. First, how do specific and general market risk differ?
 > 1 S: chapter title "3 · Capital for market risk" · H: 3 s
 
-N060 · Specific risk comes from one issuer; general market risk comes from moves across the whole market.
+N060 · Specific risk comes from one issuer; general market risk from the whole market.
 > 1 N: "Recall ✓" [F15] · 2 M: node "capital"
 
 N061 · For general interest-rate risk, which method does India use today, at thirty-one December twenty twenty-six?
@@ -278,8 +271,11 @@ N061 · For general interest-rate risk, which method does India use today, at th
 N062 · The Standardised Duration Method, not the Maturity Method. It is the method R-B-I prescribes, today and from April twenty twenty-seven.
 > 1 C: card "India uses Standardised Duration Method: 15 time bands · 3 zones · yield shifts 0.60%–1.00%" [F22]
 
-N063 · Picture fifteen boxes, called time bands, sorted by how long each bond has left. Each box has its own assumed yield shift.
+N063 · Picture fifteen boxes, called time bands, sorted by how long each bond has left.
 > 1 S: fifteen boxes in a row [F22]
+
+N063b · For each bond, the bank multiplies its M-D by an assumed yield rise: one per cent for short bonds, zero point six for long.
+> 1 N: "sensitivity = MD × assumed yield change (1.00 % short → 0.60 % long)" [F22]
 
 N063a · The fifteen boxes sit in three zones: up to one year, one to three point six years, and over three point six years.
 > 1 S: three-zone duration ladder appears (Zone 1: ≤1 yr · Zone 2: 1–3.6 yrs · Zone 3: >3.6 yrs) [F22]
@@ -300,7 +296,13 @@ N068 · Write this down: within Zone One forty, within Zones Two and Three thirt
 > 1 B: underline "40 / 30 / 30 · 40 · 100" [F25]
 
 N068a · Easy way to hold it: the further apart the zones, the bigger the charge. Zone One against Three is the full hundred.
-> 1 B: arrow from Z1 to Z3 "further apart → bigger charge"
+> 1 B: arrow from Z1 to Z3 "further apart → bigger charge" · card note "(within Zone One is already 40 %)"
+
+N068b · Try one. Zone One has a long of twenty crore, Zone Three a short of ten crore, Zone Two is empty. The charge?
+> 1 S: sum card "Z1 long ₹20 cr · Z2 0 · Z3 short ₹10 cr → ?" · H: 8 s
+
+N068c · Ten crore. The matched part is ten, the smaller side, and Zone One against Zone Three is one hundred per cent.
+> 1 S: keys "10 × 100 % = 10" · 2 N: "Horizontal Z1–Z3 = ₹10 cr ✓" [F25]
 
 N069 · Quick sum. Inside one box, long is one hundred crore and short is sixty crore. Find the vertical disallowance.
 > 1 S: sum card "Same band: Long ₹100 cr, Short ₹60 cr · matched = ₹60 cr" · H: 8 s
@@ -314,7 +316,7 @@ N071 · Now a rule issued but not yet in force: R-B-I's Market Risk Directions t
 N072 · Old answer to avoid: since April twenty twenty-four, the capital trading book is H-F-T, Held for Trading, alone. Adding A-F-S, Available for Sale, is old.
 > 1 C: trap card "Trading book (capital) = HFT only since 1 Apr 2024 (RBI/2023-24/128) ✓ · 'HFT + AFS' ✗ (old) · kept by Market Risk Directions 2026 para 6" [F26]
 
-N073 · The coming rules bring a simplified standardised method, forex risk on both books, and no credit for risk moved from trading to banking book.
+N073 · The coming rules also put forex risk on both books, among other changes on the card.
 > 1 N: "Coming 1 Apr 2027: Simplified Standardised Approach · FX risk (incl. gold / precious metals) on BOTH books · no trading→banking IRT credit (MR26 paras 11, 26(2), 64)" [F26]
 
 N074 · Check yourself. One: what risk does the five per cent vertical disallowance capture?
@@ -328,19 +330,16 @@ N076 · One hundred per cent. [seriously] Vertical is five per cent inside one b
 
 ## Chapter 4 · Investment classification, valuation, and IFR
 
-N077 · Last, how a bank sorts and values its investments. Quick date first: when do the Market Risk Directions take effect?
+N077 · Last, how a bank sorts and values its investments.
 > 1 S: chapter title "4 · Investment classification, valuation & IFR" · H: 3 s
 
-N078 · One April twenty twenty-seven. So at thirty-one December twenty twenty-six they are issued, coming.
-> 1 N: "Recall ✓ (issued, coming 1 Apr 2027)" [F26] · 2 M: node "classification"
-
 N079 · Under the Investment Portfolio Directions twenty twenty-five, banks hold securities only in demat, that is electronic, form, and sort them into three buckets.
-> 1 S: three buckets appear: "HTM" · "AFS" · "FVTPL (with HFT drawer)" [F27]
+> 1 S: three buckets appear: "HTM" · "AFS" · "FVTPL (with HFT drawer)" [F27] · 2 M: node "classification"
 
 N079a · This sorting confuses many officers, so here is one simple picture. The bucket depends on what the bank plans to do with the bond.
 > 1 S: three buckets with labels "keep" · "keep or sell" · "everything else"
 
-N080 · Bucket one: Held to Maturity, H-T-M. Like a fixed deposit you will keep till the end. Recorded at cost; no daily price change.
+N080 · Bucket one: Held to Maturity, H-T-M. Like a fixed deposit you will keep till the end. Recorded at cost; market price changes are not booked.
 > 1 C: card "HTM: hold to collect + SPPI · carried at cost, no MTM" [F28]
 
 N081 · The bond must pass S-P-P-I: Solely Payments of Principal and Interest. It just pays interest and returns principal. Shares and convertibles fail.
@@ -355,7 +354,7 @@ N083 · Instead, H-T-M sales in a year may not exceed five per cent of the openi
 N085 · Quick sum: the opening H-T-M carrying value is twelve thousand crore. The most it can sell in a year without prior approval?
 > 1 S: sum card "Opening HTM = ₹12,000 cr · 5% limit = ?" · H: 8 s
 
-N086 · Six hundred crore rupees: twelve thousand times five per cent. Any profit on an H-T-M sale goes to the Capital Reserve.
+N086 · Six hundred crore: twelve thousand times five per cent. Profit on an H-T-M sale goes to the Capital Reserve.
 > 1 S: keys "12000 × 5 % = 600" · 2 N: "Limit = ₹600 cr · profit → P&L → Capital Reserve ✓" [F29]
 
 N087 · Bucket two: Available for Sale, A-F-S. Keep or sell. Valued at market price every quarter, and the change goes to the A-F-S Reserve, not profit.
@@ -367,7 +366,7 @@ N088 · Bucket three: F-V-T-P-L, Fair Value Through Profit and Loss. Everything 
 N089 · Held for Trading, H-F-T, sits inside F-V-T-P-L as a small drawer, and is valued at market price every day.
 > 1 B: underline "HFT inside FVTPL · daily MTM" [F31]
 
-N089a · So remember the three speeds: H-T-M at cost, A-F-S every quarter into a reserve, F-V-T-P-L into profit, with H-F-T daily.
+N089a · Three speeds: H-T-M at cost, A-F-S quarterly into a reserve, F-V-T-P-L into profit, H-F-T daily.
 > 1 C: summary card "HTM cost · AFS quarterly → reserve · FVTPL → P&L · HFT daily"
 
 N090 · Can banks shift bonds between buckets every April? No. Moving needs Board approval plus prior Reserve Bank approval, and it is rare.
@@ -382,10 +381,13 @@ N093 · Second, and very likely in the exam: from eighteen May twenty twenty-six
 N093a · I-F-R was a cushion banks built from profits, against falls in bond prices.
 > 1 N: "IFR = reserve against fall in investment value (old rule for commercial banks)" [F34]
 
-N094 · Existing I-F-R balances move below the line to the Statutory Reserve, the General Reserve, or the Profit and Loss balance.
+N094 · Existing I-F-R balances move straight to the Statutory Reserve, the General Reserve, or the Profit and Loss balance.
 > 1 N: "IFR balance → below the line to Statutory / General Reserve or P&L" [F34]
 
-N095 · Small Finance, Payments, Co-operative and Regional Rural Banks still keep I-F-R, tested on balance-sheet dates.
+N094a · They do not pass through this year's profit; accountants call that below the line.
+> 1 B: line drawn under "Profit for the year"; arrow goes below it [F34]
+
+N095 · Small Finance, Payments, Co-operative and Regional Rural Banks still keep it.
 > 1 N: "IFR kept by: SFBs, PBs, UCBs, RCBs, RRBs (balance-sheet dates)" [F34]
 
 N096 · Check yourself. One: where do the quarterly valuation changes on A-F-S bonds go?
@@ -405,10 +407,10 @@ N099 · Mixed check. Forex breaks its overnight limit; one ordinary broker gets 
 N100 · All three are control failures: the overnight limit, the broker cap without recorded reasons, and Back Office independence.
 > 1 N: "All 3 are control failures ✓" [F3, F7, F11]
 
-N101 · Look at the blank Risk Control branch. Name the six twigs yourself before they light up.
+N101 · Name the six twigs of the Risk Control branch before they light up.
 > 1 S: Mind Map C branch 8 blank (6 empty twigs) · H: 10 s
 
-N102 · Reasons, control types, limits, market versus credit risk, capital, and classification. Every twig is now locked in.
+N102 · Reasons, control types, limits, market versus credit risk, capital, and classification.
 > 1 M: all 6 twigs light up: "reasons · control types · limits · market vs credit · capital · classification"
 
 N104 · Homework: Meera's new book has a B-P-V of three lakh and a stop-loss of one crore fifty lakh. Basis points to the trigger?
