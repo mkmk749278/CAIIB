@@ -12,7 +12,7 @@ Lesson sum (spoken at N066a–N066d) · Balance-sheet total, South Bank (illustr
 To support self-study verification of the Form A accounting identity and Form B Profit & Appropriations mechanics taught in D01, two illustrative verification checks are provided below. All bank names and figures are illustrative. Both checks work on the IIBF basic 8-function calculator (+ − × ÷ % √, 12 digits) and were verified two independent ways in Python Decimal.
 Check 1 · Form A Balance Sheet Identity (Sources of Funds = Uses of Funds)
 * Rule used: Total Capital & Liabilities (Schedules 1–5) must always equal Total Assets (Schedules 6–11); Schedule 12 Contingent Liabilities sits below the total and is NOT added to Total Assets or Total Liabilities [F10, F25].
-* Illustrative data (South Bank, ₹ crore):
+* Illustrative data (a larger illustrative bank, ₹ crore):
    * Schedule 1 Capital = ₹1,200.00
    * Schedule 2 Reserves & Surplus = ₹8,800.00
    * Schedule 3 Deposits = ₹1,12,000.00

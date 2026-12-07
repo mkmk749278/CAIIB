@@ -1,17 +1,17 @@
-# D01 · "The bank's balance sheet and P&L" · CLASS EDITION (script c1, with cue sheet)
-* Status: c2, 2026-12-07 (c1 Gemini draft 2026-11-24; review_c1 ADOPT WITH FIXES, all H/M fixed: plain words + confusion points, warm-up answers C09b homework, story to South Bank (Divya, Sahana), new greeting/goodbye, rule card, s. 29 "last working day", Sch 17/18, 46,000 add-up, sameness lines, accrued interest / reverse repo / Bills for Collection placements).
+# D01 · "The bank's balance sheet and P&L" · CLASS EDITION (script c3, locked, with cue sheet)
+* Status: c3 locked, 2026-12-07 (review_c2 ADOPT WITH FIXES: M1 Sch 7 = balances with banks + call / short notice ≤ 14 days, M2 net credit / debit inter-office explained, lows applied, N014 cut). Earlier: c2, 2026-12-07 (c1 Gemini draft 2026-11-24; review_c1 ADOPT WITH FIXES, all H/M fixed: plain words + confusion points, warm-up answers C09b homework, story to South Bank (Divya, Sahana), new greeting/goodbye, rule card, s. 29 "last working day", Sch 17/18, 46,000 add-up, sameness lines, accrued interest / reverse repo / Bills for Collection placements).
 * Plan: course/bfm/D/plans_D.md §D01 (v4 split: D01 = D1.1; D1.2, D1.3, C7 move to D01b; all 6 v3 additions covered). Course order v4: C09b → D01 → D01b → D02.
 * Syllabus: D1.1 (Components of a bank's balance sheet — Third Schedule Form A and Form B, Schedules 1–16, behaviour of each item, placement traps, P&L heads drill, call/notice/term money tenors, contingent liabilities).
 * Facts: D01_fact_sheet, rows cited as [F1]–[F40]. Sums: D01_numericals (no exam numericals per plan; illustrative identity and P&L verification sums checked two ways in Python Decimal). Practice: D01_practice. Map nodes: D01_map_nodes.
 * Rule version (opening card): "BR Act 1949 ss. 9, 17, 26A, 29–31 & Third Schedule · RBI Financial Statements Directions 2025 (updated 1 Jul 2026; IFR deleted 18 May 2026; ECL presentation from 1 Apr 2027: issued, coming) · RBI Call, Notice & Term Money Directions 2026 (30 Nov 2026) · CRR & SLR Directions 2025 (as amended 27 Nov 2026) · as at 31 Dec 2026". IRACP and Investment Portfolio citations stay in the fact sheet.
 * Greeting / goodbye (new, checked against greetings.md): greeting "Hello everyone, and welcome to Module D. The fresh module I promised is here, and we begin with a bank's own accounts." (picks up C09b's goodbye); goodbye "That is a bank's balance sheet and profit account, shelf by shelf. Keep your sketch close; Divya has a harder question waiting."
 * Story: South Bank (illustrative; Module C's bank, where Meera deals and Farhan watches risk). Divya manages a Bengaluru branch and opens the annual report after closing; her new officer Sahana, who has never worked in a bank, asks where the money comes from and goes. All names and figures illustrative. D01b continues Divya.
-* Confusion points (spoon-fed): (a) a deposit is the customer's asset but the bank's liability (N011, N047); (b) the three homes of provisions: NPA provisions netted in Sch 9, standard asset provisions in Sch 5, yearly charge in P&L Provisions and Contingencies (N091a–c, N098); (c) interest accrued but not due: on deposits Sch 5, on loans / bonds Sch 11 (N073, N073a); (d) past 14 days money leaves Sch 7 (reverse repo > 14 days → Sch 9) (N053a–b); (e) contingent liabilities and Bills for Collection are never added to the total (N030a–b, N066a–d).
+* Confusion points (spoon-fed): (a) a deposit is the customer's asset but the bank's liability (N011, N047); (b) the three homes of provisions: NPA provisions netted in Sch 9, standard asset provisions in Sch 5, yearly charge in P&L Provisions and Contingencies (N091a–c, N098); (c) interest accrued but not due: on deposits Sch 5, on loans / bonds Sch 11 (N073, N073a); (d) past 14 days, lending at call / short notice leaves Sch 7 (reverse repo > 14 days → Sch 9); deposits kept with other banks stay in Sch 7 (N053–N053b); (e) contingent liabilities and Bills for Collection are never added to the total (N030a–b, N066a–d).
 * JAIIB prerequisite: AFM final accounts of banking companies (Form A and Form B). Refresher: both forms shown together on one screen in Chapter 1.
 * Holds: recall and check questions 3–5 s; placement and P&L drill beats 4–5 s; blank mind map 5 s.
 * Say it right: short forms are written hyphenated in the script (N-D-T-L, C-R-R, S-L-R, N-P-A, N-P-I, D-I-C-G-C, D-E-A); say_it_right.py writes them plain for the voice. Word readings: NABARD "na-BARD", EXIM "EK-sim", "Form A", "Form B".
 * Not in this video: ALM, ALCO, treasury execution and Funds Transfer Pricing (next class); IRACP NPA ageing and provisioning percentages (later in Module D); Basel III capital and off-balance-sheet CCFs (Module B); LCR and NSFR (Module B); contents of Schedules 17 / 18 (Notes items are tested elsewhere).
-* Length: 2,514 spoken words across 137 lines ÷ 140 wpm + 106 s of holds ≈ 19.7 min (max 25 words a line; 0 spoken digits or lesson codes).
+* Length: 2,537 spoken words across 137 lines ÷ 140 wpm + 106 s of holds ≈ 19.9 min (max 25 words a line; 0 spoken digits or lesson codes). N007 and N014 cut at c3 for length.
 * Cue sheet: S scene · N note · G glow · M map · C card · B board mark · H hold. Stable picture: two shelves (Sources / Capital & Liabilities left; Uses / Assets right) plus a dotted shelf below for Contingent Liabilities.
 
 
@@ -39,10 +39,6 @@ N004 · Eighteen per cent of N-D-T-L, net demand and time liabilities: mainly th
 
 N004a · It is kept in cash, gold, or Government Securities not pledged anywhere. Hold that; it explains Schedule eight later.
 > 1 N: "cash · gold · unencumbered approved securities" [F21]
-
-
-N007 · Balance-sheet items do turn up in the exam, usually as 'which is a source of funds' or 'where does this go'.
-> 1 C: exam-signal badge "Asked as: source vs use · which schedule · which P&L head"
 
 
 N008 · By the end, no balance-sheet item will fool you: you will know its schedule and why it sits there.
@@ -76,9 +72,6 @@ N013 · Hold that thought; first the legal frame.
 > 1 S: two empty shelves appearing on screen + dotted shelf below
 
 ## Chapter 1 · The Law and the Forms (Third Schedule Map)
-
-N014 · Every bank's financial statements follow a fixed statutory format, not a format chosen by management.
-> 1 S: Chapter 1 title "The Law and the Forms"
 
 
 N015 · Under Section twenty-nine of the Banking Regulation Act, nineteen forty-nine, every banking company prepares a balance sheet and a profit and loss account.
@@ -195,7 +188,7 @@ N041 · On the left shelf, Schedule one is Capital: the owners' paid-up money, p
 > 1 N: "Sch 1 Capital: equity + Tier 1 PNCPS (perpetual non-cumulative preference shares) · permanent, loss-absorbing, repaid last" [F11]
 
 
-N042 · Capital is permanent, absorbs losses first, and stands last in line for repayment if a bank winds up.
+N042 · Capital is permanent, absorbs losses first, and stands last in line for repayment if a bank is closed down.
 > 1 G: glow on "loss-absorbing" [F11]
 
 
@@ -232,7 +225,7 @@ N048 · Schedule four is Borrowings: from RBI, other banks, NABARD and EXIM Bank
 N050 · Schedule five is Other Liabilities and Provisions. Bills payable are drafts and pay orders issued but not yet cashed.
 > 1 N: "Sch 5 Other Liabilities & Provisions" [F17]
 
-N050a · Inter-office adjustments are money in transit between the bank's own branches. Accrued interest is interest depositors have earned but are not yet due.
+N050a · Inter-office adjustments are money in transit between the bank's own branches. Accrued interest is interest earned by depositors and lenders, not yet due.
 > 1 N: "Sch 5: bills payable · inter-office (net credit) · interest accrued" [F17]
 
 N050b · Standard asset provisions are a small cushion kept even on good loans. And provision for tax also sits here.
@@ -247,14 +240,14 @@ N052 · That includes C-R-R, the Cash Reserve Ratio: three per cent of N-D-T-L k
 > 1 G: glow on "earns nothing" [F18]
 
 
-N053 · Schedule seven is Balances with Banks and Money at Call and Short Notice, for tenors up to fourteen days.
-> 1 N: "Sch 7 Banks & Call/Short Notice (≤ 14 days)" [F19]
+N053 · Schedule seven is Balances with Banks, our accounts with other banks, plus Money at Call and Short Notice: lending for up to fourteen days.
+> 1 N: "Sch 7: balances with banks (current, deposit a/cs) · money at call & short notice = original period ≤ 14 days" [F19]
 
-N053a · Past fourteen days, money leaves this schedule. A reverse repo, a short loan against bonds, with a bank for over fourteen days,
+N053a · Past fourteen days, such lending leaves the call money line. A reverse repo, a short loan against bonds, with a bank for over fourteen days,
 > 1 S: arrow out of Sch 7
 
 N053b · is shown under Advances, in Schedule nine.
-> 1 N: "Sch 7 = original tenor ≤ 14 days · reverse repo > 14 days → Sch 9 (FSD25 Sch 9 Note 10)" [F22a]
+> 1 N: "Call / short notice ≤ 14 days original period · reverse repo > 14 days → Sch 9 (Sch 9 Note 10) · deposits with banks stay in Sch 7" [F19, F22a]
 
 
 N054 · From our money market class: Call Money is overnight, Notice Money is two to fourteen days, Term Money is fifteen days to one year.
@@ -304,7 +297,7 @@ N064 · Second: what separates Call Money, Notice Money, and Term Money?
 > 1 S: Pause Check 2 (Q2) · H: 4 s
 
 
-N065 · Tenor: Call is overnight, Notice is two to fourteen days, and Term is over fourteen days up to one year.
+N065 · The period: Call is overnight, Notice is two to fourteen days, and Term is over fourteen days up to one year.
 > 1 N: "Q2: Call 1d · Notice 2–14d · Term 15d–1yr ✓" [F20]
 
 
@@ -360,7 +353,7 @@ N074 · Third trap: refinance from NABARD or EXIM Bank, or RBI repo borrowing. W
 > 1 S: Trap Card 3 "NABARD / EXIM / RBI Refinance" · H: 3 s
 
 
-N075 · Always under Schedule four Borrowings, never Deposits, while the underlying loans stay gross in Schedule nine.
+N075 · Always under Schedule four Borrowings, never Deposits, while the loans it refinanced stay at their full amount in Schedule nine, never reduced.
 > 1 C: Trap 3 Right "Sch 4 Borrowings; Advances stay gross ✓" [F28]
 
 
@@ -370,6 +363,12 @@ N076 · Fourth trap: bills payable like demand drafts, net credit inter-office a
 
 N077 · All three sit in Schedule five Other Liabilities; Standard Asset provisions are never netted from Schedule nine Advances.
 > 1 C: Trap 4 Right "Sch 5 Other Liabilities & Provisions ✓" [F17, F31]
+
+N077a · Inter-office entries are netted: after all branches' entries cancel out, one balance is left.
+> 1 S: branch arrows cancelling to one balance
+
+N077b · If the books owe money, that net credit is a liability here. If money is due, that net debit is an asset in Schedule eleven.
+> 1 C: "Inter-office: net credit → Sch 5(II) · net debit → Sch 11(I) · never in Sch 4 or Sch 7" [F29]
 
 
 N078 · One coming change: from one April twenty twenty-seven, new Expected Credit Loss rules rename that line as provisions for loans in Stages one and two.
@@ -387,7 +386,7 @@ N080 · Wrong. Corporate debentures and bonds always sit in Schedule eight Inves
 > 1 C: Trap 5 Right "Sch 8(I)(iv) Investments ✓" [F30]
 
 
-N081 · Sixth trap: Schedule nine splits advances by security — tangible assets, bank or government guarantee, or unsecured.
+N081 · Sixth trap: Schedule nine splits advances by security: tangible assets you can touch, a bank or government guarantee, or unsecured.
 > 1 S: Trap Card 6 "Advances by Security" [F22]
 
 
@@ -479,7 +478,7 @@ N099 · Now five quick ones. Say the schedule aloud. One: the premium paid to D-
 > 1 S: P&L Drill item 1 "DICGC deposit insurance premium" · H: 4 s
 
 
-N100 · Schedule sixteen, under Insurance. From April twenty twenty-six, the annual report must also say the premium was paid on time.
+N100 · Schedule sixteen, under Insurance. From April twenty twenty-six, the annual report must also say whether the premium was paid on time.
 > 1 N: "1. DICGC premium → Sch 16(XI) Insurance ✓" [F37]
 
 
