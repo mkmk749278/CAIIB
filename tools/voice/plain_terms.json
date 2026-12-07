@@ -1,0 +1,15 @@
+{
+  "_about": "plain_check.py: 'known' short forms need no full form (everyday for any Indian learner); 'full' gives accepted full forms or plain explanations (lower case phrases) when the initials do not spell the short form.",
+  "known": ["RBI", "US", "UK", "EU", "CEO", "GST", "PAN", "ATM", "SBI", "UPI", "IT", "TV", "PDF"],
+  "full": {
+    "VaR": ["value at risk"],
+    "NOOPL": ["net overnight open position limit"],
+    "SPPI": ["solely payments of principal and interest"],
+    "FVTPL": ["fair value through profit and loss"],
+    "PV01": ["price value of one basis point", "basis point value"],
+    "BPV": ["basis point value"],
+    "ALCO": ["asset liability committee"],
+    "NOPINR": ["net open position in rupees"],
+    "MTM": ["mark to market", "marked to market", "market price"]
+  }
+}

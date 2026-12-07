@@ -8,11 +8,14 @@ All names, amounts, rates, and dates are illustrative. Every sum works on the II
 * Desk shortcut: BPV = ₹1,000 per crore × MD × crores = 1000 × 4.5 × 10 = ₹45,000 per bp.
 * Check: Both methods match exactly (BPV ₹45,000; loss ₹4,50,000).
 
-## Sum 1b · Ch 1: Stop-loss trigger in basis points (N019b–N019d, N035–N036)
+## Sum 1b · Ch 1: Stop-loss trigger in basis points (N019b–N019d)
 * Data: Meera's book ₹100 crore, MD 5, stop-loss ₹2 crore [F37].
 * Method 1: BPV = 1000 × 5 × 100 = ₹5,00,000; trigger = 20000000 ÷ 500000 = 40 bps.
 * Method 2: ₹2 crore = 2 % of ₹100 crore; 2 % ÷ MD 5 = 0.40 % = 40 bps. Both match.
 * Wrong answer to flag: 4 bps (20000000 ÷ 5000000: BPV taken as ₹50,00,000, i.e. 1 bp keyed as 0.1 % instead of 0.01 %). Forgetting × 100 crore gives BPV ₹5,000 and an absurd 4,000 bps.
+
+## Sum 1c · Ch 1 (c4): second stop-loss trigger (N019g–N019h)
+* BPV ₹4,00,000 · stop-loss ₹1,00,00,000. Keys: 10000000 ÷ 400000 = 25 → **25 bps**. Check: 400000 × 25 = 10000000 ✓.
 
 ## Sum 2 · Ch 1: Individual Broker 5% Prudential Cap (card on N027)
 * Data: Total brokered investment transactions (purchases + sales, excluding direct non-brokered deals and Primary Dealers) in FY = ₹4,000 crore; prudential cap = 5% [F11].
@@ -31,6 +34,12 @@ All names, amounts, rates, and dates are illustrative. Every sum works on the II
 * Method 1 (Matched amount × 5%): Matched position = min(100, 60) = ₹60 crore (net carried forward = 100 − 60 = ₹40 crore long). Key presses: 60 × 5 % = → ₹3.00 crore.
 * Method 2 (Divide by 20): 5% = 1/20. Key presses: 60 ÷ 20 = → ₹3.00 crore.
 * Check: Both methods match exactly (₹3.00 crore).
+
+## Sum 4b · Ch 3 (c4): horizontal disallowance, Zone 1 vs Zone 3 (N068b–N068c)
+* Z1 long ₹20 cr · Z2 nil · Z3 short ₹10 cr. Matched = smaller side = ₹10 cr; Z1–Z3 rate 100 %. Keys: 10 × 100 % = 10 → **₹10 crore**. Check: 10 × 1 = 10 ✓.
+
+## Sum 4c · Ch 2 (c4): pre-settlement vs settlement loss, USD 1 m @ 85 (N040a–N041c; illustrative)
+* Replacement cost at 86: 1000000 × 1 = 1000000 → **₹10,00,000**. Full principal: 1000000 × 85 = 85000000 → **₹8,50,00,000 (₹8.5 crore)**. Check: 85000000 ÷ 1000000 = 85 ✓.
 
 ## Sum 5 · Ch 4: HTM 5% Annual Sales Threshold (N085–N086)
 * Data: Opening carrying value of HTM portfolio = ₹12,000 crore; annual sales limit without prior RBI DoS approval = 5% [F29].

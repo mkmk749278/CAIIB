@@ -27,7 +27,13 @@ Never a new loose doc.
   (the teaching moves, lessons 12–15 min, one question per idea, one pause check per chapter, at most one light line
   per chapter, plain words; recorded in `course/spec/lesson_spec.md`). The owner judges the style on the first built
   video after the scripts are done; any change then is a revision pass over the scripts.
-- **Lesson length (owner, 2026-11-21, chose "Tight 12–15 min"):** every remaining lesson, in every module session,
+- **Plain words and length (owner, 2026-12-07, replaces the 12–15 min rule below): "I'm not a banker… fix the
+  terminology; concentrate on what is important for the exam and confusing; they should pass in one attempt; simple
+  regular Indian English; cover everything."** Lessons up to **18–20 min** (split over 20); every short form and term
+  explained in plain words the first time; 3–5 confusion points per lesson spoon-fed (lesson_spec "Plain words for a
+  non-banker"; gate `tools/voice/plain_check.py`). **Pilot first: C07 c4**, then the other 40 A and C scripts, each with
+  an independent review (owner chose "one pilot, then all").
+- **Lesson length (owner, 2026-11-21, chose "Tight 12–15 min"; superseded 2026-12-07 above):** every remaining lesson, in every module session,
   is 12–15 minutes (drills about 10–14) in the standard style: one question per idea, not one per sentence. **Module B:
   from B02 on**, write to this length (B02 at about 28 min is to be tightened to 12–15, or split if its syllabus truly
   needs two videos: say so in `B/STATUS.md`). **B01 (about 35 min) stays as it is**, as the long comparison sample: when
@@ -282,7 +288,7 @@ first. Longer lessons are fine (owner). Its 30-item reviewer checklist is part o
   `python3 tools/voice/sameness.py --lesson <id>` must list no template phrase for a new or revised script.
   `python3 tools/voice/template_lines.py <script_class.md>` must list nothing. **Sameness pass done for all 41 locked A
   and C scripts (2026-12-07; transition lines only, no fact, number or id changed); voice pages rebuilt, lint 0, combined
-  artifact re-published.** Do the same pass on every B and D script before it locks.
+  artifact re-published.** Do the same pass on every B and D script before it locks. **Next: the plain-words pass (C07 pilot, then all A and C).**
 
 ## How a lesson video is built (the r4 method, PLAYBOOK §5e)
 ElevenLabs take per part (owner generates from the voice page, drops `part_N.mp3` in Drive `BFM/<video>/voice/`) →

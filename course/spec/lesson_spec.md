@@ -33,13 +33,14 @@ built from them later; the text files are the master.
 
 ## Standard style (owner, 2026-11-21; model: `course/bfm/A/A1/script_class_sample.md`)
 The teaching moves of `research/pedagogy/teaching_method.md`, kept tight:
-- Lesson 12–15 minutes; chapters 3–5 minutes. About 1,600–2,000 spoken words plus holds.
+- Lesson **up to 18–20 minutes** (owner, 2026-12-07; was 12–15); chapters 3–6 minutes; about 2,200–2,600 spoken words
+  plus holds. Over 20 minutes: split into a/b. The time goes to plain explanations and the confusion points, not padding.
 - **One question to the learner per idea** (asked, a hold of at least 3 s, then the answer), not one per sentence.
 - The common wrong belief is said aloud, in this lesson's own words, and broken in the next line.
 - **One pause check per chapter** (2–3 quick questions, easy first, one twist) and a one-line takeaway, both worded fresh (below).
 - Each chapter (after the first) opens with one recall question from an earlier chapter, folded into the story.
 - At most **one light line per chapter**; "write this down" at most once per lesson; voice tags sparing.
-- Plain words: one new term at a time, said with its meaning; no line over 25 words.
+- Plain words: one new term at a time, said with its meaning; no line over 25 words (see "Plain words for a non-banker").
 - Close: a mixed check, the map filled from memory, a small homework, a question that leads into the next lesson.
 - Drills (N) and case walk-throughs (C) keep the moves but spend the time on sums and steps.
 The owner judges this style on the first built video; any change is then a revision pass over all scripts.
@@ -73,6 +74,26 @@ in the next class" 46 %, "Now the map, from memory" 44 %, "Chapter N. First, fro
   chapter. Write the way a good senior colleague talks across the desk.
 - Gate: `python3 tools/voice/sameness.py` lists every 4-word phrase spoken in a quarter or more of the module's
   lessons; a new or revised script adds none of its own (`--lesson <id>` shows a lesson's list).
+
+## Plain words for a non-banker (owner, 2026-12-07: "I'm not a banker… I don't know that much banking terminology; fix that… which is important for the examination and which is confusing, concentrate more on them… pass in one attempt… simple regular Indian English and cover everything")
+Write so that a person who has never worked in a bank can follow. Officers lose nothing by it: a one-clause meaning
+costs two seconds.
+- **Every short form, the first time it is spoken in a lesson, comes with its full form** in the same line or the next
+  ("A-L-C-O, the Asset Liability Committee"). Only everyday ones need none (`tools/voice/plain_terms.json` "known":
+  RBI, US, GST…). Gate: `python3 tools/voice/plain_check.py <script>` lists 0.
+- **Every technical term gets one plain line the first time**: what it is, in everyday words, often a picture from
+  daily life ("a stop-loss is a loss amount fixed in advance; when it is reached the position must be cut, like a fuse
+  blowing"; "an open position is currency bought but not yet sold"). Then the exam's exact words once ("In exam words:
+  general is systematic, specific is unsystematic"), because the options use them.
+- **Simple regular Indian English**: short sentences, one idea each; everyday words (use "pays", "keeps", "sells", not
+  "remits", "retains", "disposes"); numbers said the Indian way (lakh, crore).
+- **Spend the time where marks and confusion meet.** Each header lists 3–5 confusion points, chosen from the exam
+  weight (`importance_map.md` Tier A / B, recalled questions) and what confuses learners (look-alike terms, old vs new
+  rules, which side pays, a sum's tricky step). Each gets: the plain picture, the steps one by one, one worked example
+  in numbers, the usual wrong answer and why it is wrong, then a second quick example or question. Familiar or thinly
+  asked points get one line, and their figures stay on a card.
+- **Cover everything**: nothing testable that a card or line taught before may be lost in a rewrite (the review diffs
+  the old and new versions).
 
 ## Voice and words (full rules: PLAYBOOK §5b)
 - One AI teacher voice, an online class: warm-up, check-ins at each chapter break, the teacher says the learners'
