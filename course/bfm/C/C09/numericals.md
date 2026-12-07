@@ -1,4 +1,4 @@
-# C09 · Numericals (c1, 2026-11-24)
+# C09 · Numericals (c2, 2026-12-07)
 All names, securities, rates, and amounts are illustrative. Every sum is designed for the IIBF basic 8-function calculator (+ − × ÷ % √ Tax+ Tax−, 12 digits, no scientific keys), each solved two independent ways, and confirmed to match exactly. Rates shown to 4 decimals; final rupee amounts rounded to 2 decimals.
 
 
@@ -20,8 +20,8 @@ Sum 1 · Intrinsic Value and Time Value of a Quoted Call (Ch 2, N047–N048)
 * Method 2 (check):
    * Sum of components = Intrinsic Value + Time Value = 15 + 7 = → ₹22.00 (equals quoted premium). Both match.
 * Common wrong answer: Treating the entire ₹22.00 premium as intrinsic value, or subtracting spot from strike for a call when S < K to get a negative number (intrinsic value is floored at ₹0 [F12]).
-Sum 2 · Long Call Payoff & Net Profit on USD-INR Exchange Option (Ch 3, Full Worked, N070–N076)
-* Data (illustrative): South Bank importer client (illustrative) buys exchange USD-INR European calls [F7]; 10 lots = USD 10,000 (1 lot = USD 1,000); Strike (K) = ₹84.0000; Premium (P) = ₹0.6000 per USD; Expiry FBIL Reference Rate (S_T) = ₹85.2000.
+Sum 2 · Long Call Payoff & Net Profit on USD-INR Exchange Option (Ch 3, Full Worked, N070–N076a)
+* Data (illustrative): South Bank importer client buys exchange USD-INR European calls [F7]; 10 lots = USD 10,000 (1 lot = USD 1,000); Strike (K) = ₹84.0000; Premium (P) = ₹0.6000 per USD; Expiry FBIL Reference Rate (S_T) = ₹85.2000.
 * Method 1 (Payoff minus Premium — key presses):
    * Unit Payoff: 85.2000 − 84.0000 = → ₹1.2000 per USD
    * Total Gross Payoff: 1.2000 × 10000 = → ₹12,000.00
@@ -80,5 +80,5 @@ Homework · Protective Put (Close, N112–N112a)
 * Method 2 (Floor Formula — check):
    * Max Loss = [(K − S_0) − P] × 100 = [(500 − 500) − 12] × 100 = −12 × 100 = → −₹1,200.00. Both match.
 
-## Warm-up · C08b homework (N002–N004)
+## Warm-up · C08b homework (N003–N004)
 * 6×9 FRA, ₹10 cr, contract 6.20 %, reference 5.80 % → buyer pays seller. Keys: 100000000 × 0.40 % × 92 ÷ 365 = 100821.92; 0.058 × 92 ÷ 365 = 0.01461918 → + 1 = 1.01461918; 100821.92 ÷ 1.01461918 = ₹99,369.22.

@@ -1,5 +1,5 @@
-# C09 · Map Nodes (c1, 2026-11-24)
-Nodes added by lesson C09 ("Options: choice, premium, and payoff", syllabus C6.3 & C5.4) to Mind Map C ("The bank's trading desk", 10 o'clock branch: Derivatives), in exact order of appearance in C09_script_class. Names match course/bfm/C/plans_C.md §C09 (Derivatives: options).
+# C09 · Map Nodes (c2, 2026-12-07)
+Nodes added by lesson C09 ("Options: choice, premium, and payoff", syllabus C6.3 & C5.4) to Mind Map C ("The bank's trading desk", 10 o'clock branch: Derivatives), in exact order of appearance in `script_class.md`. Names match course/bfm/C/plans_C.md §C09 (Derivatives: options).
 1. Derivatives → Options (root branch introduced at N013)
 Call, Put & Styles (completed at N034)
 * Asymmetry: Buyer (holder) = right without obligation, max loss = premium paid; Seller (writer) = binding obligation, max gain = premium received [F1, F4]
@@ -15,7 +15,7 @@ Moneyness & Premium (completed at N060)
 * Premium Breakdown: Premium = Intrinsic Value (IV) + Time Value (TV)
    * IV ≥ 0 always (Call: max(S − K, 0); Put: max(K − S, 0))
    * ATM & OTM options have IV = 0 (100% time value) [F11, F12]
-* Time Decay (Theta): Time value erodes to ₹0 at expiry (eroding asset) [F13, F31]
+* Time Decay (Theta): Time value erodes to ₹0 at expiry (eroding asset); TV highest at ATM (N049) [F13, F31]
 * Five drivers: spot, strike, time, volatility (lifts calls and puts), interest rates (both currencies' for FX) · trap: option premium ≠ forward premium [F14, F15, F16]
 Payoff, Profit & Four Positions (completed at N086)
 * Expiry Mechanics (TV = 0): Payoff = IV; Buyer Net Profit = Payoff − Premium; Seller Net Profit = Premium − Payoff (zero-sum game) [F17, F22]
@@ -24,11 +24,11 @@ Payoff, Profit & Four Positions (completed at N086)
    * Long Put: BE = K − P | Max Loss = P | Max Gain = K − P [F19]
    * Short Call: BE = K + P | Max Gain = P | Max Loss = Unlimited (naked short call) [F20]
    * Short Put: BE = K − P | Max Gain = P | Max Loss = K − P (large, but bounded) [F21]
-   * Exchange Settlement & Margining: Buyer pays premium T+1; Seller posts SPAN + ELM margin [F32]
+   * Exchange settlement & margin: buyer pays premium T+1; writer posts margin [F32]
 Hedging, Structures & Embedded Options (completed at N106)
    * Option Hedging Advantage: Preserves favourable upside potential (versus forward contracts which lock in both sides) [F23]
    * Protective Put Structure: Long Asset + Long Put = Downside floor protection + open upside participation [F24]
-   * Importer buys USD call · exporter buys USD put (N076a) · TV highest at ATM (N049)
+   * Importer buys USD call · exporter buys USD put (N076a)
    * Covered Call Structure: Long Asset + Short Call = Upfront premium income + capped upside at Strike K (BE = S_0 − P) [F25]
    * RBI OTC Regulatory Framework:
    * Generic / plain-vanilla European calls, puts, caps, floors permitted (retail customers = buy only)

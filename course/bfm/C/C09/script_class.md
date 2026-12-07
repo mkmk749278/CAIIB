@@ -1,5 +1,5 @@
-# C09 · "Options: choice, premium, and payoff" · CLASS EDITION (script c2, with cue sheet)
-* Status: **c2** (2026-12-07): review c1 fixes applied (warm-up answers C08b homework ₹99,369.22; Mr. Iqbal replaces 'Investor Meera' / 'Deccan Infra'; short-put loss capped at strike − premium; forward premium vs option premium reframed; importer call / exporter put hedges; time value highest ATM; drops for length). Re-review c2 pending; do not voice until locked.
+# C09 · "Options: choice, premium, and payoff" · CLASS EDITION (script c3, with cue sheet)
+* Status: **c3 (2026-12-07): reviews c1, c2 (ADOPT WITH FIXES), fixes applied; LOCKED.**
 * Plan: course/bfm/C/plans_C.md §C09 (v4 split: C08 = basics/forwards/futures; C08b = FRAs/swaps; C09 = options; C09b = RBI derivative rules & 2025–26 changes; v3 additions: premium = intrinsic + time value & drivers, structured vs vanilla & embedded options, option basics incl. max loss, moneyness for calls & puts separately, European vs American incl. India's exchange style, option payoff case set incl. covered call).
 * Syllabus: C6.3 (Options: calls, puts, European vs American, moneyness, intrinsic & time value, pricing drivers, payoff vs profit, four positions, vanilla vs structured, embedded options) and C5.4 (hedging with options keeps the upside: protective put, covered call).
 * Facts: `research/bfm/facts/C6.3_C09.md`, rows [F1]–[F32] by position. Sums: `numericals.md`. Practice: `practice.md`. Map nodes: `map_nodes.md`.
@@ -7,9 +7,9 @@
 * Greeting / goodbye (c2, checked unused in greetings.md): greeting "Nice and settled, everyone? Last class promised the right to say no; today we find out what that right costs."; goodbye "Every right has its price, and you can count it now. Keep that thought; next class, we open the rulebook behind it."
 * Story: Mr. Iqbal (illustrative), a South Bank customer, holds 100 shares bought at ₹500 and wants extra income without selling (covered call, ch 4; protective put homework). Sum 2: a South Bank importer client buys exchange USD-INR calls. All names, prices and amounts illustrative.
 * Holds: questions 3 s; one-step sums 8 s; "your turn" 15 s; blank map 5 s; homework 5 s.
-* Say it right: "R-B-I", "S-E-B-I", "N-S-E", "B-S-E", "F-B-I-L"; "I-T-M", "A-T-M", "O-T-M"; "O-T-C"; "C-E", "P-E"; "eighty-four point zero zero" for ₹84.0000;; "dollar-rupee" for USD-INR
+* Say it right: "R-B-I", "F-R-A", "F-B-I-L", "O-T-C"; "dollar-rupee" for USD-INR; "eighty-four rupees" for ₹84.0000; "Mr. Iqbal" (ik-BAAL).
 * Not in this video: RBI's derivative rulebook — suitability, user classes, ISDA, FERR 20 %, no rebooking, novation, LEI / UTI, PV01 cap removal (next class); the USD 5 m no-proof limit (taught in C08); forwards and futures (C08), FRAs and swaps (C08b); option Greeks beyond Theta / Vega names; option pricing formulas (named only).
-* Length (c2): 110 spoken lines, 1,800 spoken words ÷ 140 wpm + 87 s holds ≈ 14.31 min; 0 lines > 25 words.
+* Length (c3): 110 spoken lines, 1,817 spoken words ÷ 140 wpm + 94 s holds ≈ 14.55 min (≈ 14.65 read aloud); 0 lines > 25 words.
 * Cue sheet: S scene · N note · G glow · M map · C card · B board mark · H hold. Stable pictures: the four hockey-stick payoff lines (long call, long put, short call, short put) and the two-colour premium bar (intrinsic value + time value).
 
 ---
@@ -17,7 +17,7 @@
 ## Warm-up
 
 N001 · [warmly] Nice and settled, everyone? Last class promised the right to say no; today we find out what that right costs.
-> 1 C: rule-version card (finding 3) · S: notebook page; title "Options: choice, premium, and payoff"
+> 1 C: rule-version card (text in header "Rule version") · S: notebook page; title "Options: choice, premium, and payoff"
 
 N002 · Notifications on silent, calculator out, and homework first.
 > 1 S: desk + 8-function calculator icon
@@ -58,7 +58,7 @@ N013 · Chapter one. How does an option differ from a forward or a future?
 > 1 S: chapter title "1 · Call, Put, and Option Styles" · 2 M: branch node "Derivatives → Options"
 
 N014 · Forwards and futures bind both sides. An option gives the buyer a right, with no obligation.
-> 1 N: "Option = Buyer's right, NO obligation" [F1] · 2 B: underline "right"
+> 1 N: "Option = buyer's right, NO obligation · not to be confused with an option-period forward (A05: delivery is compulsory, only the date is chosen)" [F1] · 2 B: underline "right"
 
 N015 · The seller, or writer, accepts the binding obligation if the buyer chooses to exercise.
 > 1 N: "Seller (writer) = binding obligation" [F1]
@@ -135,7 +135,7 @@ N040 · Flip it. A put is the right to sell at K. Selling at five hundred when m
 > 1 B: strike through wrong line · 2 N: "Put = right to SELL high" [F3, F10]
 
 N041 · So a put is the mirror: spot below strike is In-the-Money, equal is At-the-Money, above is Out-of-the-Money.
-> 1 C: mirror card "Put: S < K (ITM) · S = K (ATM) · S > K (OTM)" [F10] · 2 B: box "Put ITM: S < K"
+> 1 C: mirror card "Put: S < K (ITM) · S = K (ATM) · S > K (OTM) · ITM = strike better than market" [F10] · 2 B: box "Put ITM: S < K"
 
 N042 · Now split option premium into two blocks. Write this down: Premium equals Intrinsic Value plus Time Value.
 > 1 S: two-colour bar "Premium = Intrinsic Value + Time Value" [F11]
@@ -212,7 +212,7 @@ N068 · Short Call and Short Put flip below the line: the writer's gain caps at 
 > 1 G: Short Call & Short Put hockey sticks · N: "Writer: max gain = premium" [F20, F21]
 
 N068a · A short call's loss is unlimited. A short put's loss is large, but it stops at strike minus premium.
-> 1 C: trap card "'An option seller's loss is always unlimited' ✗ · short call: unlimited · short put: max loss K − P (price can't go below zero)" [F20, F21]
+> 1 C: trap card "'An option seller's loss is always unlimited' ✗ · short call: unlimited · short put: max loss K − P (price can't go below zero) · exchanges: buyer pays premium (T+1), writer posts margin" [F20, F21, F32] · B: underline "stops"
 
 N070 · Sum two, full worked. An importer client of South Bank buys an exchange dollar-rupee call: ten lots, ten thousand dollars.
 > 1 S: Sum 2 data card "Importer hedge (illustrative): Long USD-INR call · 10 lots = USD 10,000 · K = ₹84.0000 · Prem = ₹0.6000 · S_T (FBIL) = ₹85.2000"
@@ -282,7 +282,7 @@ N091 · Like insurance, the put caps the worst loss and keeps the upside; unlike
 N092 · Second, a covered call: hold the asset and sell a call. Remember Mr. Iqbal from the start?
 > 1 C: names-first card "Covered Call = Long Asset + Short Call (income + capped upside)" [F25]
 
-N093 · If you picked 
+N093 · If you picked 'sell a call', you got it. Writing a call against shares he owns is a covered call.
 > 1 G: Mr. Iqbal's card returns · N: "His choice: Covered Call ✓" [F25]
 
 N094 · Sum five, his numbers: one hundred shares bought at five hundred, and one hundred calls sold at strike five twenty, premium fifteen.
@@ -307,7 +307,7 @@ N099 · Now one regulatory line from R-B-I: plain-vanilla versus structured opti
 > 1 C: compare card "Generic (plain-vanilla) vs structured derivatives (Market-makers in OTC Derivatives Directions 2021, 2.1(xxiii))" [F27]
 
 N100 · Plain-vanilla European calls and puts, and interest rate caps and floors, are generic. Retail users may only buy options.
-> 1 N: "Generic: European FX & IR calls/puts, caps, floors (+ forwards, swaps, FRAs, CDS, bond forwards) · Retail: buy only (FX calls, puts, call/put spreads, RMIBD 2.2(ii); IR options, caps, floors; collars only with no net premium received, RIRD 5.3(i))" [F27, F28, F29]
+> 1 N: "Generic: European FX & IR calls/puts, caps, floors (+ forwards, swaps, FRAs, CDS, bond forwards) · Retail: buy only (FX calls, puts, call/put spreads, RMIBD 2.2(ii); IR options, caps, floors; collars only with no net premium received, RIRD 5.3(i))" [F27, F28, F29] · C: card "Cap = series of IR call options (caplets) · Floor = series of IR puts · Collar = buy cap + sell floor · Swaption = option on an IRS (non-retail only) (RIRD 2.1(xi)–(xiii), (xvi), 5.3(ii))" [F29]
 
 N101 · Anything else, like barriers or digitals, is structured: only for non-retail users, after enhanced due diligence.
 > 1 N: "Structured = any OTC derivative other than generic · enhanced due diligence first (MM-OTC 5.1.3(iv)) · non-retail only: RMIBD 2.2(iii), RIRD 5.3(ii) (incl. swaptions)" [F26, F27, F28]
@@ -335,11 +335,11 @@ N107 · Mixed check: an exchange dollar-rupee put, strike eighty-five, premium o
 N108 · Is it In-the-Money, what is net profit per dollar, and could the buyer exercise a week early?
 > 1 S: three blanks "Moneyness? · Net profit? · Early exercise?" · H: 5 s
 
-N109 · I-T-M because spot is below strike; net profit is zero, one minus one; and no early exercise because it is European.
+N109 · In-the-Money, because spot is below strike; net profit is zero, one minus one; and no early exercise, because it is European.
 > 1 N: "ITM ✓ · Net profit = ₹0 (breakeven) ✓ · No (European) ✓" [F7, F10, F19]
 
 N110 · Blank map on screen. Five seconds: name our four branches before they appear.
-> 1 M: blank Options branch · H: 5 s · M: full branch reveals "Styles · Moneyness & premium · Four payoffs · Hedging & structures" · H: 5 s
+> 1 M: blank Options branch · H: 5 s · M: full branch reveals "Styles · Moneyness & premium · Four payoffs · Hedging & structures"
 
 N111 · You can now read calls and puts, split a premium, solve payoffs and covered calls, and tell vanilla from structured.
 > 1 N: "C6.3 & C5.4 Options complete · Scope: RBI rules & 2026 changes in next class"
@@ -348,7 +348,7 @@ N112 · Homework: Mr. Iqbal holds one hundred shares at five hundred and buys on
 > 1 C: homework card "Protective Put: 100 shares @ ₹500 + Long Put K = ₹500, P = ₹12 · S_T = ₹450"
 
 N112a · Find his net result if the shares fall to four fifty at expiry.
-> 1 N: "Find net P&L at S_T = ₹450"
+> 1 N: "Find net P&L at S_T = ₹450" · H: 5 s
 
 N113 · And next class opens R-B-I's derivative rulebook: an exporter cancels a forward in November twenty twenty-six. Can the bank rebook it?
 > 1 C: next-class teaser "Forward cancelled, Nov 2026: rebook allowed or barred?"

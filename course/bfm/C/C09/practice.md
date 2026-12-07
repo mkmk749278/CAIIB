@@ -1,5 +1,5 @@
-# C09 · Practice (c1, 2026-11-24)
-8 original CAIIB BFM questions (5 MCQs + 3 keyed-in numericals without options, matching the plan's blueprint question kinds: define, compare, who/when/how much, exception, calculate, apply to a case). Written from C09_fact_sheet; all figures illustrative. Options use real exam traps (put moneyness flip, payoff vs profit, forward premium myth, retail OTC restrictions). Answers with one-line reasons citing [F#] are at the end.
+# C09 · Practice (c2, 2026-12-07)
+8 original CAIIB BFM questions (5 MCQs + 3 keyed-in numericals without options, matching the plan's blueprint question kinds: define, compare, who/when/how much, exception, calculate, apply to a case). Written from `research/bfm/facts/C6.3_C09.md`; all figures illustrative. Options use real exam traps (put moneyness flip, payoff vs profit, option premium vs forward premium, retail OTC restrictions). Answers with one-line reasons citing [F#] are at the end.
 Part A · Multiple-Choice Questions (MCQs)
 Q1 (Define & Compare — Exercise Style in India)
 Which of the following statements about option exercise styles in India (as at 31 December 2026) is CORRECT?
