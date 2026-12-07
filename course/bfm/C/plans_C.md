@@ -511,7 +511,7 @@ C08b ch4 (C08b then runs about 16 minutes).
 ## C09b · RBI's derivative rules and Indian market developments *(proposed split; C6.5 was "C08 ch4 / C09")*
 - **Goal**: state the rules that govern derivatives in India as at 31 Dec 2026: who may deal, how a user is
   protected, the documents, the market bodies, and the 2025–26 changes.
-- **Sub-topics**: C6.5 (define: FERR, suitability; who/when/how much: FERR 20% above USD 2 m, USD 5 m, LEI/UTI dates;
+- **Sub-topics**: C6.5 (define: FERR, suitability; who/when/how much: FERR 20% (any size after 3 Dec 2026, MSEs exempt; > USD 2 m only 10 Oct – 3 Dec 2026), USD 5 m, LEI/UTI dates;
   compare: user vs market maker, rollover vs rebooking; exception: related-party bar exceptions, NDDC for hedging only;
   calculate: FERR amount; apply to a case: an exporter cancels and wants to rebook).
 - **JAIIB prerequisite**: none beyond C08–C09; A06 (forward cancellation) recalled for rebooking.
@@ -531,14 +531,14 @@ C08b ch4 (C08b then runs about 16 minutes).
      **FIMMDA, FEDAI, FBIL** roles (founding facts checked); milestones (currency futures, IRFs).
   3. **2025–26 changes**: NDDC bar to residents (1 Apr 2026) and NDDCs to non-residents only for hedging (Oct 2026);
      related-party bar and its exceptions; LEI for OTC deals, UTI coming 1 Jan 2027; **FERR** (20% of the INR
-     notional, cash with RBI, above USD 2 m, current-account hedges where the user buys FC; AD's own hedges) with a
+     notional, cash with RBI, any size after 3 Dec 2026 (MSEs exempt; > USD 2 m for 10 Oct – 3 Dec 2026 contracts), current-account hedges where the user buys FC; AD's own hedges) with a
      sum; **no rebooking** of cancelled INR forex derivatives (rollover still allowed); **USD 5 m** without proof of
      underlying, with a user undertaking; **PV01 cap removed**; **novation** rules.
   4. Case and quiz.
 - **Numericals**: 1 (FERR: 20% of a USD notional × the rate, in rupees; illustrative).
 - **Traps**: rebooking (now barred) vs rollover (allowed); USD 5 m, not 100 m; the 0.25% PV01 cap no longer exists;
   ISDA: the confirmation prevails for its trade, not the schedule (class claim reversed: verify); FIMMDA was not set
-  up in 1958 (FEDAI's year); FERR applies only above USD 2 m and only where the user buys foreign currency; no
+  up in 1958 (FEDAI's year); FERR applies at any size (after 3 Dec 2026; MSEs exempt) but only where the user buys foreign currency; no
   novation between two users.
 - **Practice**: 3 (one rebooking case).
 - **Map nodes**: Derivatives: rules, 2026 changes.

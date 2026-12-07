@@ -206,8 +206,8 @@ N047 · Five million dollars, across all banks. And the bank takes an undertakin
 N047a · And why book forwards at all? To cover transaction exposure: a known payment in dollars, on a known date.
 > 1 C: card "three kinds of currency exposure: transaction (a known payment on a known date) → a forward hedges this ✓ · translation (foreign accounts restated in rupees) · economic / operating (future earnings and competitiveness) · in full: C07" [F17]
 
-N048 · One line for later. For some contracts, the bank now keeps twenty percent of the rupee value in cash with R-B-I. We'll work that in C-zero-eight.
-> 1 N: "FERR: 20% of notional, cash with RBI · e.g. users above USD 2 m buying foreign currency for current-account exposures (C08)" [F15]
+N048 · One line for later. For some contracts, the bank now keeps twenty percent of the rupee value in cash with R-B-I. We'll work that later, in the derivatives rulebook class.
+> 1 N: "FERR: 20% of notional, cash with RBI · users buying foreign currency to hedge current-account exposures: any size for contracts after 3 Dec 2026, MSEs exempt (A.P. (DIR) 30); above USD 2 m only for contracts 10 Oct – 3 Dec 2026 (C09b)" [F15]
 
 N049 · Pause check for chapter three. One. A rollover: old rate or current rate?
 > 1 S: card "rollover rate?" · H: 3 s
