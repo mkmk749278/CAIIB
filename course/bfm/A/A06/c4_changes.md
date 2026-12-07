@@ -11,3 +11,6 @@ Source of the list: `research/bfm/depth/book_check_A1.md` (G1, S1, S2) / `iibf_b
 
 Spoken words +19 (1,746 → 1,765). Voice page rebuilt: part 1 9,487 chars, part 2 959 chars; no cue text in spoken
 lines. Sums unchanged (checker not re-run). If a take runs over 15:00, N047a may be cut first (the card stays).
+
+## c4.1 (2026-12-07): A.P. (DIR) 30 knock-on
+- N048: spoken lesson code "C-zero-eight" removed (FERR is taught in C09b) → "later, in the derivatives rulebook class"; card updated to A.P. (DIR) 30 (3 Dec 2026): FERR on users' current-account hedges buying FC is any size for contracts after 3 Dec 2026, MSEs exempt; the USD 2 m line applies only to contracts 10 Oct – 3 Dec 2026. Found by the C09b reviews (`course/bfm/C/C09b/review_c1.md`, `review_c2.md`). Spoken change is one clause; voice page rebuilt.
