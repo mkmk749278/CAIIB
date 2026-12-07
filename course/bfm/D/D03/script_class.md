@@ -1,5 +1,5 @@
-# D03 · "Putting a rupee price on credit risk" · CLASS EDITION (script c2, 2026-12-07, with cue sheet)
-* Status: c2, 2026-12-07 (c1 Gemini draft 2026-11-24; review_c1 ADOPT WITH FIXES, 1 H + 12 M fixed: H1 plain words (short forms hyphenated with full forms, every term one plain line, five confusion points); M1 branch-moment opening, D02 homework answered, Krishna Hardware's day-one provision (N046c); M2 story to South Bank's Guntur branch (Divya, Sahana, Prakash; Ongole Granites, Tenali Paper Mills, Mangalagiri Tools); M3 ageing by time in doubtful with a date sum (N055a–N055d, N062, N070a); M4 the two ten-per-cent tests (N047a–N047c); M5 wilful default defined, twenty-five lakh kept off the provision (N067–N068); M6 book traps on cards and N070b–N070c; M7 delayed plans, countercyclical buffer, floating provisions, E-C-L cut to two lines, N074 cut (card kept on N069); M8 retail, card, paddy lines and "rates are minimums"; M9 template lines replaced; M10 new greeting / goodbye; M11 practice Q4 moved to FY 2025-26; M12 fact sheet repaired. Lows: L1 no digits or dashes spoken; L2 header; L3 via H1; L4 via N060 / N060a; L5 leased-asset card on N047; L6 card on N058a; L7 map_nodes, numericals and practice updated. Skipped: L8 claims.csv (D01–D02 c3 carry none; the repaired fact sheet holds every source); L9 done (review_pending.md deleted, voice files rebuilt). Fraud lines moved to the start of Chapter 3 so Chapter 2 stays near six minutes). Lessons up to 18–20 min (owner, 2026-12-07).
+# D03 · "Putting a rupee price on credit risk" · CLASS EDITION (script c3 locked, 2026-12-07, with cue sheet)
+* Status: c3 locked, 2026-12-07 (review_c2 ADOPT WITH FIXES, 1 M + 6 L fixed: M1 C-R-E-R-H spoken as C-R-E residential housing; L1 ten-basis-point option only without currency data (CRM 58(7)); L2 N016; L3 fact sheet F21 / F49; L4 N072 "Suppose"; L5 thirty-day review period; L6 assets charged to the bank. c2: c1 Gemini draft 2026-11-24; review_c1 ADOPT WITH FIXES, 1 H + 12 M fixed: H1 plain words (short forms hyphenated with full forms, every term one plain line, five confusion points); M1 branch-moment opening, D02 homework answered, Krishna Hardware's day-one provision (N046c); M2 story to South Bank's Guntur branch (Divya, Sahana, Prakash; Ongole Granites, Tenali Paper Mills, Mangalagiri Tools); M3 ageing by time in doubtful with a date sum (N055a–N055d, N062, N070a); M4 the two ten-per-cent tests (N047a–N047c); M5 wilful default defined, twenty-five lakh kept off the provision (N067–N068); M6 book traps on cards and N070b–N070c; M7 delayed plans, countercyclical buffer, floating provisions, E-C-L cut to two lines, N074 cut (card kept on N069); M8 retail, card, paddy lines and "rates are minimums"; M9 template lines replaced; M10 new greeting / goodbye; M11 practice Q4 moved to FY 2025-26; M12 fact sheet repaired. Lows: L1 no digits or dashes spoken; L2 header; L3 via H1; L4 via N060 / N060a; L5 leased-asset card on N047; L6 card on N058a; L7 map_nodes, numericals and practice updated. Skipped: L8 claims.csv (D01–D02 c3 carry none; the repaired fact sheet holds every source); L9 done (review_pending.md deleted, voice files rebuilt). Fraud lines moved to the start of Chapter 3 so Chapter 2 stays near six minutes). Lessons up to 18–20 min (owner, 2026-12-07).
 * Plan: course/bfm/D/plans_D.md §D03 (v3 depth additions (1)–(4): full standard-asset table by sector; infrastructure-escrow sub-standard rate; definition of "unsecured exposure"; UFCE incremental provisioning card). Course order v4: D02 → D03 → D04.
 * Syllabus: D3.2 (Provisioning norms).
 * Facts: research/bfm/facts/D3.2_D03.md, rows cited as [F1]–[F49] (F43–F49 added at c2). Sums: numericals.md, each solved two ways. Practice: practice.md. Map nodes: map_nodes.md.
@@ -8,7 +8,7 @@
 * Story: South Bank's Guntur branch (illustrative; continues D02). On 1 April, the day after year-end, Divya (branch manager) and Sahana (new officer, never worked in a bank) stay a second day with officer Prakash. Krishna Hardware's cash credit (₹19 lakh, stock-secured) turned N-P-A in D02: its day-one provision opens the class. Prakash's other files: Ongole Granites Pvt. Ltd. (₹120 lakh standard term loan, factory land ₹180 lakh; one director twice on the List of Wilful Defaulters), Tenali Paper Mills (doubtful two years, ₹80 lakh, security ₹50 lakh), Mangalagiri Tools (loss, ₹24 lakh, salvage ₹2 lakh); then the whole bank's ₹400 crore gross N-P-As. Sahana asks the plain-words questions. All names, amounts and dates illustrative.
 * Confusion points (spoon-fed): (a) the doubtful split: unsecured part one hundred per cent, secured part by age; the usual wrong answer is forty per cent of the whole (N049–N055, N062–N063); (b) age means time in doubtful, not time as N-P-A: the first twelve months are sub-standard; date sum (N055a–N055d, N062a, N070a); (c) two ten-per-cent tests: at the start, ten per cent or less → unsecured, twenty-five per cent; now, below ten per cent after erosion → loss, one hundred per cent (N047a–N047c); (d) sub-standard ignores security, doubtful uses it (N046–N046b, N050, N064); (e) P-C-R: N-P-A provisions only over gross N-P-As, no standard provisions, no minimum; floating provisions vs the countercyclical buffer (N083–N089, N085a–N086b).
 * Holds: questions at least 3 s; one-step sums 8 s; "your turn" 15 s; map 5 s.
-* Say it right: short forms written hyphenated in the script (N-P-A, S-M-A, P-C-R, U-F-C-E, E-B-I-D, C-R-E, C-R-E-R-H, E-C-G-C, C-G-T-M-S-E, F-E-D-A-I, C-R-I-L-C, E-C-L); say_it_right.py writes them plain. "D-one / D-two / D-three" in words. Spoken in full, never as letters: the provisioning rules (cards may keep IRACP), profit and loss account (cards may keep P&L), Tier two. "ab initio" as "ab in-ISH-ee-oh"; "basis points" in full.
+* Say it right: short forms written hyphenated in the script (N-P-A, S-M-A, P-C-R, U-F-C-E, E-B-I-D, C-R-E, E-C-G-C, C-G-T-M-S-E, F-E-D-A-I, C-R-I-L-C, E-C-L); say_it_right.py writes them plain. "D-one / D-two / D-three" in words. Spoken in full, never as letters: the provisioning rules (cards may keep IRACP), profit and loss account (cards may keep P&L), Tier two. "ab initio" as "ab in-ISH-ee-oh"; "basis points" in full.
 * Not in this video: asset classification rules, S-M-A days, crop seasons, cash credit out of order, S-N-F-A income (D02); multi-borrower case, ECGC / CGTMSE cover deductions, IBC, NARCL (D04); full Tier 2 / CRAR sums (Module B); country-risk provisions (A15); tax on provisions (fact sheet F42 only).
 * Cue sheet: S scene · N note · G glow · B board mark · M map · C card · H hold. Picture: a provision jar filling as an account ages; secured and unsecured parts in two colours (blue = secured, red = unsecured); the N-P-A ladder (sub-standard → D-one → D-two → D-three → loss).
 * Length: 2,546 spoken words across 135 lines ÷ 140 wpm + 105 s of holds ≈ 19.9 min (max 25 words a line; 0 spoken digits, dashes or lesson codes). Cut for length: N003a (exam signal → badge on N009), N012 (merged into N011), N018 (rain fund), N019, N032 (EBID parts → card on N031a), N039a (merged into N039), N074 (card kept on N069), N095. Chapters: warm-up (~1.2 min) · opening (~0.6 min) · 1 standard assets and U-F-C-E (~4.8 min) · 2 sub-standard, doubtful, loss (~5.9 min) · 3 fraud, wilful defaulters, accelerated, E-C-L (~4.1 min) · 4 P-C-R, floating provisions, mixed check (~2.4 min) · close (~0.8 min).
@@ -66,7 +66,7 @@ N014 · Prakash says standard and fully secured, so zero point four zero per cen
 
 ## Chapter 1 · Standard asset provisions and UFCE
 
-N016 · Sahana's first instinct: nothing is overdue, so nothing to set aside. The rule says otherwise.
+N016 · Nothing overdue, so nothing to set aside? The rule says otherwise.
 > 1 S: provision jar next to the green standard shelf · 2 C: card ("Standard = 0%? ✗")
 
 
@@ -104,7 +104,7 @@ N023 · Commercial real estate, C-R-E, means loans for offices, shops or malls b
 > 1 N: "CRE: 1.00%" [F5]
 
 
-N023a · A loan to a builder for flats to be sold is commercial real estate residential housing, C-R-E-R-H. Rate: zero point seven five per cent.
+N023a · A loan to a builder for flats to be sold is C-R-E residential housing. Rate: zero point seven five per cent.
 > 1 N: "CRE-RH: 0.75%" [F6]
 
 
@@ -177,11 +177,11 @@ N034a · Risk weight is how heavily a loan counts when the bank works out its ca
 > 1 N: "Risk weight 50% → 75%" [F15]
 
 
-N035 · Smaller entities, owing banks up to fifty crore in all, may take a flat ten basis points instead.
-> 1 N: "Smaller entities (≤ ₹50 cr): 10 bps option · counts as general provision (Tier 2)" [F16]
+N035 · Smaller entities, owing banks up to fifty crore in all, that cannot give currency data may take a flat ten basis points.
+> 1 N: "Smaller entities (≤ ₹50 cr) with no UFCE data: 10 bps option (CRM 58(7)) · counts as general provision (Tier 2)" [F16]
 
 
-N036 · This charge is for healthy loans only; loans to the Government, banks, individuals and N-P-A accounts may be left out.
+N036 · This charge is for healthy loans only; loans to Government, banks, individuals and N-P-A accounts may be left out.
 > 1 C: trap card ("UFCE = standard loans' currency risk ≠ accelerated NPA provisioning") [F16]
 
 
@@ -189,7 +189,7 @@ N037 · Before Prakash closes the healthy files, three for you. A Medium Enterpr
 > 1 C: card (Q1–Q3) · 2 H: 3 s
 
 
-N038 · A builder's flats loan, C-R-E-R-H? And a company whose possible currency loss is eighty per cent of E-B-I-D: which two charges?
+N038 · A builder's flats loan, C-R-E residential housing? And a company whose possible currency loss is eighty per cent of E-B-I-D: which two charges?
 > 1 H: 5 s
 
 
@@ -388,7 +388,7 @@ N067 · Back to Ongole Granites. First, what is a wilful defaulter? A borrower w
 > 1 S: Ongole Granites folder returns · 2 C: names-first card "Wilful default" [F43]
 
 
-N067a · Or who diverts or siphons the loan money, sells the pledged security without the bank's consent, or breaks a promise to bring in equity.
+N067a · Or who diverts the loan money, sells the assets charged to the bank without its consent, or breaks a promise to bring in equity.
 > 1 N: "Can pay but won't · diverts / siphons funds · sells charged assets · fails equity promise" [F43]
 
 
@@ -424,7 +424,7 @@ N070c · Hiding stress now draws whatever higher provision and penalty RBI decid
 > 1 C: card "RSA 21: concealment / evergreening → higher provisioning + penalty at RBI's discretion" [F45, F47]
 
 
-N072 · Your turn. Ongole slips to doubtful one, balance one hundred lakh, security sixty lakh. Work out its accelerated provision.
+N072 · Your turn. Suppose Ongole slips to doubtful one, balance one hundred lakh, security sixty lakh. Work out its accelerated provision.
 > 1 S: calculator prompt · 2 N: "Your turn: D1 accelerated · ₹100 L · security ₹60 L" · 3 H: 15 s
 
 
@@ -436,11 +436,11 @@ N073a · Total, sixty-four lakh: nine lakh more than a normal D-one loan.
 > 1 B: box "₹64.00 L (+₹9 L vs regular ₹55 L: 60 × 25 % = 15, 15 + 40 = 55)" [F24, F34]
 
 
-N075 · One more add-on, only for borrowers owing fifteen hundred crore or more across lenders. After a default, lenders get thirty days to agree a plan.
+N075 · One more add-on, only for borrowers owing fifteen hundred crore or more across lenders. After a default, lenders get thirty days to review the account.
 > 1 N: "Borrowers ≥ ₹1,500 cr · review period 30 days" [F36]
 
 
-N075a · That rescue plan is a resolution plan. Not in place within one hundred eighty days after those thirty days? Each bank adds twenty per cent.
+N075a · Their rescue plan is a resolution plan. Not in place within one hundred eighty days after those thirty days? Each bank adds twenty per cent.
 > 1 N: "Not implemented 180 days after the review period ends: +20%" [F36, F46]
 
 
