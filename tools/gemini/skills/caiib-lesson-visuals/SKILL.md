@@ -119,6 +119,11 @@ a word · `Scene a b` crossfading scene · `ChapterStrip` · `Notes`, `Captions`
 - **The mind map** renders only in its own scenes (never faintly behind another scene), and its branch text fits
   x 120–1800.
 - Labels inside pictures are at least 26 px; card text at least 30 px.
+- **Same place, one at a time**: a card, note or picture coming in where another is leaving starts only after the old
+  one is gone (old out time + `XF`). Crossfade only things in different parts of the page (C07 v4: the Governance
+  card faded in on top of the two forex limit cards).
+- **No references on screen**: no circular numbers, paragraph numbers or "(Cxx trap)" on any card or note. They
+  stay in the fact sheet. Cards are short: about 12 words at most.
 
 ## After the render: review it yourself
 When the owner gives you the review cut, watch all of it as a student would and list every bug with its time and

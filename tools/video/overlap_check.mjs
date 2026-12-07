@@ -14,7 +14,7 @@ const {selectComposition, renderStill, openBrowser} = req('@remotion/renderer');
 
 fs.mkdirSync(out, {recursive: true});
 const serveUrl = await bundle({entryPoint: path.resolve('src/index.ts'), publicDir: path.resolve('public')});
-const browser = await openBrowser('chrome');
+const browser = await openBrowser('chrome', process.env.BROWSER ? {browserExecutable: process.env.BROWSER} : {});
 for (const layer of (layersArg ?? 'scene,notes,caption').split(',')) {
 	const composition = await selectComposition({serveUrl, id: comp, inputProps: {layer}, puppeteerInstance: browser});
 	const n = Math.floor(composition.durationInFrames / (composition.fps * step));

@@ -1,5 +1,5 @@
 # C07 · "Fencing the trading desk: treasury risk, capital, and investment rules" · CLASS EDITION (script c4, with cue sheet)
-* Status: **c4 LOCKED (2026-12-07): plain-words pilot; review_c4 ADOPT WITH FIXES (1 H · 5 M · 10 L), H1 (₹8.5 crore, not ₹85 crore), M1–M5 and L1–L6, L8–L10 fixed as worded (L7 optional, skipped for length; L5 partly: yield, Board, issuer, NAV done; Basel, position left on cards).** Earlier: **c2** (2026-12-06): review c1 fixes applied (trading book = HFT since 1 Apr 2024; South Bank story with Meera dealing and Farhan in Mid-Office; stop-loss trigger sum answers "at what number"; Chapters 1–2 turned into recall of C01b / B09; exposure kinds; market vs credit-risk limits; new greeting / goodbye; C08 hand-over). Re-review c2 ADOPT WITH FIXES (0 H · 1 M · 8 L), all fixed: **c3 LOCKED** (2026-12-06).
+* Status: **c4.1 (2026-12-07, cue sheet only, no spoken line changed): on-screen cards shortened for a phone after the silent v4 render review (N019d, N020c, N027a, N072, N073, N083, N091); circulars and paragraph numbers stay in the fact sheet, not on screen; N068c shows how the matched part pairs across zones.** **c4 LOCKED (2026-12-07): plain-words pilot; review_c4 ADOPT WITH FIXES (1 H · 5 M · 10 L), H1 (₹8.5 crore, not ₹85 crore), M1–M5 and L1–L6, L8–L10 fixed as worded (L7 optional, skipped for length; L5 partly: yield, Board, issuer, NAV done; Basel, position left on cards).** Earlier: **c2** (2026-12-06): review c1 fixes applied (trading book = HFT since 1 Apr 2024; South Bank story with Meera dealing and Farhan in Mid-Office; stop-loss trigger sum answers "at what number"; Chapters 1–2 turned into recall of C01b / B09; exposure kinds; market vs credit-risk limits; new greeting / goodbye; C08 hand-over). Re-review c2 ADOPT WITH FIXES (0 H · 1 M · 8 L), all fixed: **c3 LOCKED** (2026-12-06).
 * Plan: course/bfm/C/plans_C.md §C07 (v3 depth pass; 7 v3 additions covered). Course order v4: C06 → C07 → C08.
 * Syllabus: C5.1 (supervision and control of treasury), C5.2 (market risk and credit risk), C5.3 (VaR use on the desk), C2.3 (investment classification, valuation, and IFR).
 * Facts: `research/bfm/facts/C5.1-C5.3_C07.md` (rows cited as [F1]–[F39]). Sums: `numericals.md`. Practice: `practice.md`. Map nodes: `map_nodes.md`.
@@ -115,7 +115,7 @@ N019c · B-P-V: one thousand, times five, times one hundred: five lakh. Two cror
 > 1 S: keys "1000 × 5 × 100 = 500000 · 20000000 ÷ 500000 = 40" · 2 N: "Trigger at 40 bps ✓" [F37]
 
 N019d · If you got four, your B-P-V is ten times too big: a basis point is zero point zero one per cent, not zero point one.
-> 1 C: error card "4 bps ✗ · BPV ten times too big (₹50 lakh): 1 bp = 0.01 %, not 0.1 % (C06 trap)"
+> 1 C: error card "4 bps ✗ · BPV ten times too big: 1 bp = 0.01 %, not 0.1 %"
 
 N019g · One more, quickly. B-P-V four lakh, stop-loss one crore. Basis points?
 > 1 S: sum card "BPV ₹4,00,000 · stop-loss ₹1 cr → ?" · H: 8 s
@@ -136,7 +136,7 @@ N020b · Second, the Aggregate Gap Limit, for mismatched dates: dollars coming i
 > 1 C: card "AGL ≤ 6 × total capital (or tenor-wise PV01 / VaR limits)" [F9] · 2 B: box "6 ×"
 
 N020c · The Board fixes both and informs R-B-I. No prior approval is needed.
-> 1 C: card "Board approves → inform RBI via CIMS · 'RBI pre-approves' ✗ · NOP-INR ≤ USD 100 mn EOD (A.P. (DIR) 13, 8 Jun 2026, as modified by 16, 23 Jun 2026; FCNR-B / ECB / OFCB swap hedges excluded)" [F5, F8, F9, F10]
+> 1 C: card "Board approves both → informs RBI · 'RBI pre-approves' ✗" [F5, F8, F9] (NOP-INR ≤ USD 100 mn is C01b's; not on this card)
 
 N021 · Think about it: the daylight limit or the overnight limit, which is larger?
 > 1 S: sun icon vs moon icon · H: 3 s
@@ -148,7 +148,7 @@ N027 · Exposure ceilings cover the other parties and the brokers. A broker is a
 > 1 C: card "Brokers: intermediaries only · brokerage passed by Back Office, never by dealers" [F11]
 
 N027a · One broker may get at most five per cent of a year's brokered deals. Primary Dealers, the specialist government-bond firms, are exempt.
-> 1 C: card "≤ 5 % of total brokered deals (buy + sell) per FY · PDs exempt · e.g. ₹4,000 cr brokered → ₹200 cr per broker (4000 × 5 % = 200) · breach → record reasons + inform Board" [F11]
+> 1 C: card "One broker ≤ 5 % of a year's brokered deals · PDs exempt" · 2 S: bar "₹4,000 cr brokered → ₹200 cr per broker" · 3 N: "breach → record reasons + inform Board" [F11]
 
 N031 · Check yourself. One: who approves stop-loss triggers and the Aggregate Gap Limit?
 > 1 S: pause card "1. Who approves stop-loss & AGL?" · H: 3 s
@@ -299,10 +299,10 @@ N068a · Easy way to hold it: the further apart the zones, the bigger the charge
 > 1 B: arrow from Z1 to Z3 "further apart → bigger charge" · card note "(within Zone One is already 40 %)"
 
 N068b · Try one. Zone One has a long of twenty crore, Zone Three a short of ten crore, Zone Two is empty. The charge?
-> 1 S: sum card "Z1 long ₹20 cr · Z2 0 · Z3 short ₹10 cr → ?" · H: 8 s
+> 1 S: sum card "Z1 long ₹20 cr · Z2 nil · Z3 short ₹10 cr → ?" · H: 8 s
 
 N068c · Ten crore. The matched part is ten, the smaller side, and Zone One against Zone Three is one hundred per cent.
-> 1 S: keys "10 × 100 % = 10" · 2 N: "Horizontal Z1–Z3 = ₹10 cr ✓" [F25]
+> 1 S: keys "10 × 100 % = 10" · 2 B: on the zone ladder, ₹10 cr of the Z1 long joined by a line to the ₹10 cr Z3 short ("matched = the smaller side"); the other ₹10 cr of Z1 greyed ("unmatched: stays in the net position") · 3 N: "Horizontal Z1–Z3 = ₹10 cr ✓" [F25]
 
 N069 · Quick sum. Inside one box, long is one hundred crore and short is sixty crore. Find the vertical disallowance.
 > 1 S: sum card "Same band: Long ₹100 cr, Short ₹60 cr · matched = ₹60 cr" · H: 8 s
@@ -314,10 +314,10 @@ N071 · Now a rule issued but not yet in force: R-B-I's Market Risk Directions t
 > 1 C: card "ISSUED, COMING 1 Apr 2027 · RBI Market Risk Directions 2026 (21 Sep 2026)" [F26]
 
 N072 · Old answer to avoid: since April twenty twenty-four, the capital trading book is H-F-T, Held for Trading, alone. Adding A-F-S, Available for Sale, is old.
-> 1 C: trap card "Trading book (capital) = HFT only since 1 Apr 2024 (RBI/2023-24/128) ✓ · 'HFT + AFS' ✗ (old) · kept by Market Risk Directions 2026 para 6" [F26]
+> 1 C: trap card "Trading book (capital) = HFT only since 1 Apr 2024 ✓ · 'HFT + AFS' ✗ (old)" [F26] (RBI/2023-24/128; kept by MR26 para 6: fact sheet, not on screen)
 
 N073 · The coming rules also put forex risk on both books, among other changes on the card.
-> 1 N: "Coming 1 Apr 2027: Simplified Standardised Approach · FX risk (incl. gold / precious metals) on BOTH books · no trading→banking IRT credit (MR26 paras 11, 26(2), 64)" [F26]
+> 1 N: "Coming 1 Apr 2027: forex (and gold) risk on BOTH books" [F26] (other changes, MR26 paras 11, 26(2), 64: fact sheet, not on screen)
 
 N074 · Check yourself. One: what risk does the five per cent vertical disallowance capture?
 > 1 S: pause card "1. Vertical disallowance (5%) captures ?" · H: 3 s
@@ -349,7 +349,7 @@ N082 · Old books say H-T-M is capped at twenty-five per cent of investments. Th
 > 1 C: trap card "'HTM capped at 25% of investments' ✗ · No percentage cap since Apr 2024 ✓" [F28]
 
 N083 · Instead, H-T-M sales in a year may not exceed five per cent of the opening book value, called carrying value, without prior R-B-I approval.
-> 1 C: card "HTM sales limit: ≤ 5% of opening carrying value per FY (else prior RBI DoS approval)" [F29] · then 1 N: "Excluded: OMO/GSAP, GoI/State buyback/switch, issuer call, downgrade/default, resolution plan, RBI-permitted · Repo ≠ sale" [F29]
+> 1 C: card "HTM sales limit: ≤ 5% of opening carrying value per FY (else prior RBI DoS approval)" [F29] · then 1 N: "Not counted: RBI / Government buybacks, issuer calls, defaults · repo ≠ sale" [F29]
 
 N085 · Quick sum: the opening H-T-M carrying value is twelve thousand crore. The most it can sell in a year without prior approval?
 > 1 S: sum card "Opening HTM = ₹12,000 cr · 5% limit = ?" · H: 8 s
@@ -373,7 +373,7 @@ N090 · Can banks shift bonds between buckets every April? No. Moving needs Boar
 > 1 C: trap card "'Annual April shifting allowed' ✗ · Rare, needs Board + prior RBI DoS approval ✓" [F32]
 
 N091 · Two recent updates. First, InvITs and REITs, trusts that own roads or offices: unquoted units go at declared net asset value, else one rupee.
-> 1 C: card "InvIT / REIT (22 Sep 2026): quoted = market/FBIL · unquoted = disclosed NAV · no NAV / infrequently traded = ₹1" [F33] · then 1 B: box "₹1" [F33]
+> 1 C: card "InvIT / REIT units: unquoted = declared NAV · no NAV = ₹1" [F33] · then 1 B: box "₹1" [F33]
 
 N093 · Second, and very likely in the exam: from eighteen May twenty twenty-six, the Investment Fluctuation Reserve is discontinued for commercial banks and Local Area Banks.
 > 1 C: trap card "'Commercial banks must hold 2% IFR' ✗ · IFR discontinued w.e.f. 18 May 2026 ✓" [F34]
