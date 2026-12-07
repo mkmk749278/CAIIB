@@ -11,7 +11,7 @@
 * Not in this video: Overseas Direct Investment limits and forms (taught in the LRS capital lesson); detailed FEDAI forex arithmetic and cancellation sums (earlier in Module A); LRS schedules and TCS (earlier in Module A); FDI pledge, FIRMS/SMF forms, and LSF (earlier in Module A); IFSC, GIFT City, and IBUs (last class); international banking technology and blockchain (next class); dealing room organisation (Module C).
 * Length (c4): 1998 spoken words in 113 lines (0 over 25 words) + 89 s of holds ≈ 14.8 min at 150 wpm. (c3: 1900 words, 83 s, 14.0 min.) Chapters: warm-up · opening · Ch 1 RBI & FEMA · Ch 2 Authorised Persons 2026 · Ch 3 FEDAI & international bodies · close.
 * Cue sheet: S scene · N note · G glow · M map · C card · B board mark · H hold. Stable picture: five referees standing around the forex counter (RBI, Central Government, Authorised Persons, FEDAI, Global Bodies) with a 1939–2000 timeline ribbon underneath.
-
+* Sameness pass (2026-12-07, owner: "sameness is the main problem"): 11 template lines reworded in this lesson's own words (lesson_spec "Natural, not a template"); no fact, number or line id changed.
 
 ---
 
@@ -21,7 +21,7 @@ N001 · [warmly] Good evening, everyone. Tonight we leave the counter and meet t
 > 0 C: rule-version card (as at 31 Dec 2026) · 1 S: notebook page; title "Who Sets the Rules"
 
 
-N002 · Notifications on silent, calculator beside you. Quick recall from last class: who regulates an I-B-U inside GIFT City?
+N002 · Before the history, one from last class: who regulates an I-B-U inside GIFT City?
 > 1 S: recall card "Last class: Who regulates IBUs at GIFT City?" · H: 4 s
 
 
@@ -60,7 +60,7 @@ N012 · First referee: the Reserve Bank of India and Parliament's law, F-E-M-A, 
 > 1 S: Referee 1 & 2 glow "RBI + Central Government (FEMA 1999)" · M: Referees → RBI & FEMA
 
 
-N013 · Many of you think exchange control in India began after independence in nineteen forty-seven.
+N013 · Exchange control in India began after independence in nineteen forty-seven? It's older than that.
 > 1 C: misconception card "Exchange control began in 1947?"
 
 
@@ -182,7 +182,7 @@ N043 · Not compoundable: a repeat within three years, an unquantifiable amount,
 > 1 N: "Non-compoundable: repeat <3 yrs · s. 37A · unquantifiable · AML" [F16]
 
 
-N048 · Pause check for Chapter One: three quick questions. One: what exact year did exchange control begin in India?
+N048 · Three quick ones on the history. One: what exact year did exchange control begin in India?
 > 1 S: Pause Check 1 card (Q1–Q3) · H: 3 s
 
 
@@ -194,12 +194,12 @@ N050 · Answers: nineteen thirty-nine under Defence of India Rules; R-B-I under 
 > 1 N: "1: 1939 ✓ · 2: RBI, s. 47 ✓ · 3: ED ✓" [F1, F13, F15]
 
 
-N051 · One thing to remember: F-E-M-A is civil law splitting Rules to Government and Regulations to R-B-I.
+N051 · Keep the split straight: F-E-M-A is civil law, with Rules from Government and Regulations from R-B-I.
 > 1 B: box "FEMA = civil · s. 46 Govt Rules · s. 47 RBI Regs"
 
 ## Chapter 2 · Authorised Persons under the 2026 Regulations & Money Changing
 
-N052 · Chapter Two: who actually gets licensed to deal in forex? Quick recall: which F-E-M-A section empowers R-B-I to license them?
+N052 · Who actually gets licensed to deal in forex? And which F-E-M-A section empowers R-B-I to license them?
 > 1 S: Referee 3 glows "Authorised Persons (2026)" · H: 3 s
 
 
@@ -295,7 +295,7 @@ N075 · Forty-four plus fifty-eight equals one hundred two; divided by two is fi
 > 1 N: "(44 + 58) ÷ 2 = ₹51 Cr ≥ ₹50 Cr → Eligible (with ₹10 Cr net worth) ✓" [F21]
 
 
-N076 · Pause check for Chapter Two. One: what is A-D Category-Two's per-transaction trade limit?
+N076 · The licence ladder, tested. One: what is A-D Category-Two's per-transaction trade limit?
 > 1 S: Pause Check 2 card (Q1–Q3) · H: 3 s
 
 
@@ -307,12 +307,12 @@ N078 · Answers: twenty-five lakh rupees; no, only A-D One or Two can; six May t
 > 1 N: "1: ₹25 lakh ✓ · 2: No, only AD-I/II ✓ · 3: 6 May 2028 ✓" [F22, F26, F27]
 
 
-N079 · One thing to remember: twenty twenty-six brought open-ended licences, trade access for A-D Two, and Forex Correspondents replacing franchisees.
+N079 · What twenty twenty-six changed: open-ended licences, trade access for A-D Two, and Forex Correspondents replacing franchisees.
 > 1 B: box "2026 AP Regs: Open-ended · AD-II ₹25L trade · FxCs replace franchisees"
 
 ## Chapter 3 · FEDAI, Month-End Revaluation & International Bodies
 
-N080 · Chapter Three: F-E-D-A-I and the global referees. Quick recall: which F-E-M-A section lets R-B-I inspect an Authorised Person's books?
+N080 · Now F-E-D-A-I and the global referees. Warm-up: which F-E-M-A section lets R-B-I inspect an Authorised Person's books?
 > 1 S: Referee 4 & 5 glow "FEDAI & International Bodies" · H: 3 s
 
 
@@ -411,7 +411,7 @@ N095 · Four: the World Bank in Washington, D-C, conceived in nineteen forty-fou
 > 1 N: "World Bank: Washington, D.C. (1944) · 5 institutions (IBRD, IDA, IFC, MIGA, ICSID)" [F38]
 
 
-N096 · Pause check for Chapter Three. One: who represents India at the I-C-C? Two: how many rules are in F-E-D-A-I's tenth edition?
+N096 · The referees, tested. One: who represents India at the I-C-C? Two: how many rules are in F-E-D-A-I's tenth edition?
 > 1 S: Pause Check 3 card (Q1–Q3) · H: 4 s
 
 
@@ -423,7 +423,7 @@ N098 · Answers: I-C-C India; eight rules; at the B-I-S in Basel, Switzerland.
 > 1 N: "1: ICC India ✓ · 2: 8 Rules ✓ · 3: BIS, Basel ✓" [F32, F33, F35]
 
 
-N099 · One thing to remember: F-E-D-A-I is an S-R-O setting market rules and month-end rates, never a statutory bank supervisor.
+N099 · Don't mix the roles: F-E-D-A-I is an S-R-O setting market rules and month-end rates, never a statutory bank supervisor.
 > 1 B: box "FEDAI = SRO (rules & reval) · RBI = statutory supervisor"
 
 ## Close
@@ -464,5 +464,5 @@ N109 · Next class, we look at how international banking moved from paper and te
 > 1 S: preview card "Next class: Technology in international banking"
 
 
-N110 · Every referee now has a clear job on your map. Give the notebook a rest tonight, and I will see you next class.
+N110 · Every referee now has a clear job on your map. Give the notebook a rest; the players will feel familiar from here on.
 > 1 S: closing notebook screen

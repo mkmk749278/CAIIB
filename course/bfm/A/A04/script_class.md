@@ -20,6 +20,7 @@
   measured take runs over 15:00, cut N022–N023 (practice P2 drills the same rule).
 - **Cue sheet**: S scene · N note · G glow · M map · C card · B board mark · H hold. Picture: the balance scale (base
   left, quote currency right); the chain of rings.
+* Sameness pass (2026-12-07, owner: "sameness is the main problem"): 14 template lines reworded in this lesson's own words (lesson_spec "Natural, not a template"); no fact, number or line id changed.
 
 ---
 
@@ -42,7 +43,7 @@ N004 · Hold that. By the end of this class, you'll work it out in under a minut
 
 ## Chapter 1 · Reading a quote
 
-N005 · Chapter one. Every quote is a pair of currencies. Euro-dollar one point zero eight five zero means one euro costs one point zero eight five zero dollars.
+N005 · Every quote is a pair of currencies. Euro-dollar one point zero eight five zero means one euro costs one point zero eight five zero dollars.
 > 1 S: chapter title "1 · Reading a quote" · 2 S: a balance scale: "1 EUR" on the left, "1.0850 USD" on the right [F1]
 
 N006 · The currency on the left is the base. Always one unit. The one on the right is the quote currency. It tells you the price.
@@ -69,24 +70,24 @@ N010 · And remember the two sides. The bid is where the bank buys the base curr
 N011 · Now the word for today. A cross rate is the rate between two currencies, fixed through a third. Usually the dollar.
 > 1 C: card "cross rate = rate between two currencies through a third (usually USD)" [F4]; second line "FBIL crosses its EUR, GBP, JPY rates through USD/INR · JPY per 100" [F5] · 2 B: box "through a third"
 
-N012a · Pause check for chapter one. One. In pound-dollar, which is the base?
+N012a · Quick, before the sums. One. In pound-dollar, which is the base?
 > 1 S: card "GBP/USD: base = ?" · H: 3 s
 
 N012b · The pound. Two. Rupees for one dollar: direct or indirect?
 > 1 N: "GBP ✓" · H: 3 s
 
-N012c · Direct. Three, the twist. The direct quote is eighty-five point six zero, eighty-five point six two. Which figure gives the indirect bid?
+N012c · Direct. Three, slower this time. The direct quote is eighty-five point six zero, eighty-five point six two. Which figure gives the indirect bid?
 > 1 N: "direct ✓" · H: 3 s
 
 N012d · The direct ask. A hundred divided by eighty-five point six two. Flip and swap.
 > 1 N: "100 ÷ 85.62 = 1.1680 ✓"
 
-N013 · [seriously] If you remember one thing from chapter one: base on the left, one unit. And a cross rate goes through a third currency.
+N013 · [seriously] Two anchors for everything ahead: base on the left, one unit. And a cross rate goes through a third currency.
 > 1 S: the scale and the card; finished parts dim to grey
 
 ## Chapter 2 · Cross rates: multiply or divide
 
-N014 · Chapter two. First, from chapter one. In euro-dollar, which currency is the base?
+N014 · Our exporter's euros are waiting. Remind me: in euro-dollar, which currency is the base?
 > 1 S: chapter title "2 · Multiply or divide" · H: 3 s
 
 N015 · The euro. Now look where the dollar sits. In euro-dollar, it's on the right. In dollar-rupee, it's on the left. Opposite sides.
@@ -149,24 +150,24 @@ N030a · Look. That bid is above that ask. That can't be. So always check: is my
 N030b · Same side works on the right too. Euro-dollar and pound-dollar: the dollar is the quote currency in both. Divide, and cross the sides, for euro-pound.
 > 1 S: "EUR/GBP bid 1.0850 ÷ 1.2660 = 0.8570 · ask 1.0855 ÷ 1.2650 = 0.8581" (illustrative) [F8]
 
-N031 · Pause check for chapter two. One. Euro-dollar and dollar-rupee: multiply or divide?
+N031 · Can you choose the operation? One. Euro-dollar and dollar-rupee: multiply or divide?
 > 1 S: card "EUR/USD & USD/INR → ?" · H: 3 s
 
 N032 · Multiply. The dollar sits on opposite sides. Two. Dollar-rupee and dollar-yen?
 > 1 N: "multiply ✓" · H: 3 s
 
-N033 · Divide. The dollar is on the same side. Three, the twist. For the yen-rupee bid, which yen figure do you divide by?
+N033 · Divide. The dollar is on the same side. Three, the one most people fumble. For the yen-rupee bid, which yen figure do you divide by?
 > 1 N: "divide ✓" · H: 3 s
 
 N034 · The yen ask, the bigger one. So the bid comes out smaller.
 > 1 N: "÷ yen ask ✓" [F8]
 
-N035 · [seriously] If you remember one thing from chapter two: dollar on opposite sides, multiply, like with like. Dollar on the same side, divide, and cross the sides.
+N035 · [seriously] The whole trick in two lines. Dollar on opposite sides, multiply, like with like. Dollar on the same side, divide, and cross the sides.
 > 1 S: the two rule cards; finished parts dim to grey
 
 ## Chapter 3 · The chain rule
 
-N036 · Chapter three. First, from chapter two. Bid times bid, or bid times ask?
+N036 · Longer chains next. But first: bid times bid, or bid times ask?
 > 1 S: chapter title "3 · The chain rule" · H: 3 s
 
 N037 · Bid times bid. Now, sometimes a question gives three or four links. That's the chain rule. Think of rings, each holding the next.
@@ -205,21 +206,21 @@ N042 · Divide. The rate is rupees for one pound. You have rupees and want pound
 N042a · Four thousand, six hundred one pounds, thirty pence.
 > 1 B: box "GBP 4,601.30"
 
-N042b · Pause check for chapter three. One. In a chain, what joins each ring to the next?
+N042b · Try the chain logic. One. In a chain, what joins each ring to the next?
 > 1 S: card "ring joins by ?" · H: 3 s
 
-N042c · The same currency. Two, the twist. A ring starts with a hundred yen. Multiply by that hundred, or divide?
+N042c · The same currency. Two, mind the units. A ring starts with a hundred yen. Multiply by that hundred, or divide?
 > 1 N: "same currency ✓" · H: 3 s
 
 N042d · Divide. It's on the left-hand side.
 > 1 N: "left-hand → divide ✓"
 
-N043 · [seriously] If you remember one thing from chapter three: link the rings, multiply the right side, divide by the left side.
+N043 · [seriously] Chains in one breath: link the rings, multiply the right side, divide by the left side.
 > 1 S: the chain; finished parts dim to grey
 
 ## Chapter 4 · Exam case
 
-N044 · Chapter four, the exam case. Back to our Tiruppur exporter. Forty thousand euros come in. The bank buys euros. Which side of the cross rate?
+N044 · Now the exam case. Back to our Tiruppur exporter. Forty thousand euros come in. The bank buys euros. Which side of the cross rate?
 > 1 S: chapter title "4 · Exam case" · 2 S: the exporter card returns, "EUR 40,000 in" · H: 3 s
 
 N045 · The bid. The bank buys the base, the euro. Ninety-two point eight seven six zero. Round the cross to four decimals first, as in A-zero-three. Before the bank's margin, how many rupees? Pause.
@@ -263,7 +264,7 @@ N046k · Fifty-eight thousand, four hundred fifty-eight dollars. Divide by the a
 
 ## Close
 
-N047 · Now the map, from memory. Branch zero. The currency on the left?
+N047 · Your turn to draw the map. Branch zero. The currency on the left?
 > 1 M: branch "Rates", nodes "quotes · multiply · divide · chain rule" empty · H: 3 s
 
 N047a · The base, one unit. Branch one. Dollar on opposite sides?

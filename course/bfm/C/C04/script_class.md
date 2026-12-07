@@ -11,7 +11,7 @@
 * Not in this video: LAF auction mechanics, VRR/VRRR tenors, and OMO (covered earlier in this module); payment and settlement systems — RTGS, NEFT, CCIL, NDS-OM, PSS Act (next class); bond pricing and HTM/AFS/FVTPL valuation (later in this module); LCR and NSFR (covered in risk management).
 * Length (c2): 110 spoken lines, 1,870 spoken words ÷ 140 wpm = 13.4 min + 91 s holds ≈ 14.9 min; 0 lines > 25 words; no lesson codes spoken.
 * Cue sheet: S scene · N note · G glow · M map · C card · B board mark · H hold. Stable picture: a jar of bank deposits with two scoops taken out (CRR cash to RBI, SLR liquid assets kept) beside a calendar showing the new 1st–15th and 16th–month-end fortnights with a 90% daily bar.
-
+* Sameness pass (2026-12-07, owner: "sameness is the main problem"): 9 template lines reworded in this lesson's own words (lesson_spec "Natural, not a template"); no fact, number or line id changed.
 
 ---
 
@@ -20,7 +20,7 @@
 N001 · [warmly] Nice to see you all again. Today we count how much of every deposit a bank must set aside before it lends.
 > 0 C: rule-version card (as at 31 Dec 2026) · 1 S: notebook page; title "CRR, SLR, NDTL and Monetary Policy"
 
-N002 · Notifications off, basic calculator beside you. Let us begin with last class's homework.
+N002 · Let us begin with last class's homework.
 > 1 S: warm-up desk icon + 8-function calculator icon
 
 N003 · A 146-day C-D of ten lakh at seven point five percent. Price per hundred, and proceeds?
@@ -41,7 +41,7 @@ N006 · The Standing Deposit Facility, or SDF, is the floor — 25 basis points 
 N007 · Reserve assets appeared in 4 of 7 recent exam cycles, often as linked cases.
 > 1 C: exam-signal badge "4 of 7 cycles · linked cases" [F38]
 
-N008 · Stay with me to master NDTL, CRR, SLR, shortfall penalties, and monetary policy.
+N008 · By the end, NDTL, CRR, SLR, shortfall penalties and monetary policy will all sit together on one page.
 > 1 N: goal line "NDTL → CRR & SLR → 90 % daily floor → MPC & M3"
 
 N009 · Picture Deccan Commercial Bank, illustrative, facing a liability whiteboard on 30 November 2026.
@@ -112,7 +112,7 @@ N029 · Yes, confirmed in RBI's November 2025 Directions: deduct the lower of El
 N030 · Also, the temporary 2026 reserve exemption for fresh NRE and FCNR(B) deposits closed 31 August 2026.
 > 1 N: "2026 NRE/FCNR(B) window closed 31 Aug 2026 (prior deposits keep cover)" [F12]
 
-N031 · Pause check for Chapter 1. First: is NABARD refinance included in NDTL?
+N031 · NDTL, tested. First: is NABARD refinance included in NDTL?
 > 1 S: pause check Q1 "NABARD refinance in NDTL?" · H: 3 s
 
 N032 · No, RBI and DFI refinance is excluded from both CRR and SLR.
@@ -130,7 +130,7 @@ N035 · Third, a twist: ₹2,500 crore infra bonds against ₹2,000 crore eligib
 N036 · ₹2,000 crore — always the lower of Eligible Credit and Long-Term Bonds.
 > 1 N: "Q3: Min(2,000, 2,500) = ₹2,000 cr ✓" [F14]
 
-N037 · One thing to remember from Chapter 1: strip own funds, DFI refinance, pending claims, and the lower of eligible credit or long-term bonds.
+N037 · So: strip own funds, DFI refinance, pending claims, and the lower of eligible credit or long-term bonds.
 > 1 B: box around NDTL formula on notebook page [F8, F9, F14]
 
 ## Chapter 2 · CRR, SLR, the new fortnight, and the 90% daily floor
@@ -219,7 +219,7 @@ N062 · From 15 December 2025, banks file one single electronic Form A on CIMS w
 N063 · Monthly Form VIII for SLR goes on CIMS before the 20th of next month; SLR default carries identical penal rates and licence risk.
 > 1 N: "Form VIII (SLR): before 20th · Penal 9.25%/11.25% · Licence risk" [F29, F32]
 
-N064 · Chapter 2 pause check. First: does branch vault cash count toward CRR?
+N064 · Reserves, tested. First: does branch vault cash count toward CRR?
 > 1 S: pause check Q1 "Branch cash counts for CRR?" · H: 3 s
 
 N065 · No, scheduled commercial banks hold CRR solely as balances with RBI; branch cash counts toward SLR instead.
@@ -237,7 +237,7 @@ N068 · Third, a twist: ₹500 crore in SDF helps CRR or SLR?
 N069 · It is SLR only; SDF balances are eligible for SLR in Form VIII, never for CRR in Form A.
 > 1 N: "Q3: SLR only, never CRR ✓" [F24]
 
-N070 · One thing to remember from Chapter 2: CRR is 3% with a 90% daily floor, SLR is 18%, and shortfalls cost 9.25% then 11.25%.
+N070 · CRR is 3% with a 90% daily floor, SLR is 18%, and shortfalls cost 9.25% then 11.25%.
 > 1 B: box around CRR 3%/90% and SLR 18% summary [F18, F20, F22, F30]
 
 ## Chapter 3 · Monetary policy, MPC, M3, and the money multiplier
@@ -278,13 +278,13 @@ N080 · The money multiplier equals M3 divided by M0, like a waterwheel turning 
 N081 · Cutting CRR by 100 basis points on ₹200 lakh crore of NDTL injects ₹2 lakh crore of primary liquidity and lifts the multiplier.
 > 1 S: calculator 20000000 × 1 % = 200000 · N: "(illustrative NDTL) 100 bps CRR cut → ₹2 lakh cr injected; m rises" [F37]
 
-N082 · Chapter 3 check. First: M0 ₹50 lakh crore, M3 ₹275 lakh crore. Multiplier?
+N082 · Money supply, tested. First: M0 ₹50 lakh crore, M3 ₹275 lakh crore. Multiplier?
 > 1 S: pause check Q1 "M0 ₹50L cr, M3 ₹275L cr → multiplier?" · H: 4 s
 
 N083 · 5.50, found by dividing 275 by 50. Second: who breaks a 3–3 tie inside the Monetary Policy Committee?
 > 1 N: "Q1: 275 ÷ 50 = 5.50 ✓" · S: Q2 "Who breaks an MPC tie?" · H: 3 s
 
-N084 · The RBI Governor holds a second or casting vote. One thing to remember: CRR cuts inject liquidity and expand M3 via the multiplier.
+N084 · The RBI Governor holds a second or casting vote. And a CRR cut injects liquidity and expands M3 through the multiplier.
 > 1 N: "Q2: Governor's casting vote ✓" · B: underline "CRR cut → injects liquidity" [F34, F37]
 
 ## Chapter 4 · Five-part case: Deccan Commercial Bank
@@ -354,5 +354,5 @@ N104 · Homework: on ₹50,000 crore NDTL, compute CRR, the 90% daily floor, and
 N105 · Carry one question into next class: at 4:55 p.m., your treasury pays ₹300 crore for a bond. Which pipe settles it, and when?
 > 1 S: preview card "4:55 p.m. · ₹300 cr G-sec trade · Which pipe? When final?"
 
-N106 · That is reserves and monetary policy clear in your head. Let those two scoops sink in tonight, and I will see you next class.
+N106 · That closes reserves and monetary policy. Take a breath, and bring the three-hundred-crore question with you.
 > 1 S: notebook closes gently

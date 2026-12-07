@@ -41,6 +41,7 @@
 - **Cue sheet**: S scene · N note · G glow · M map · C card · B board mark · H hold. Picture: the bank's **forex
   counter**; a **gate** marked "FEMA" with two lanes, "current" and "capital"; a **jar** labelled "USD 250,000 · this
   financial year" per person that fills as she sends; in chapter 4 a **tax meter** that starts only past ₹10 lakh.
+* Sameness pass (2026-12-07, owner: "sameness is the main problem"): 22 template lines reworded in this lesson's own words (lesson_spec "Natural, not a template"); no fact, number or line id changed.
 
 ---
 
@@ -67,15 +68,15 @@ N006 · Mrs Lakshmi, a teacher in Coimbatore. Her son studies in the U-S. She wa
 N007 · She wants to send ten lakh rupees: six for his fees, three for his rent, one as a gift for his friend's wedding.
 > 1 C: card "₹6 lakh fees · ₹3 lakh rent · ₹1 lakh gift to a friend · total ₹10 lakh" · 2 B: underline "gift"
 
-N008 · Some of you say: fine, all of it. Others: not the gift, he's not family. Keep your answer.
+N008 · All of it, fine? Or not the gift, since he's not family? Keep your answer.
 > 1 S: two buttons "all of it" · "not the gift" · H: 3 s
 
-N009 · L-R-S came up in every one of the last seven exams. The limit, the gift, the T-C-S chart. Stay with me.
+N009 · L-R-S came up in every one of the last seven exams. The limit, the gift, the T-C-S chart. Worth every minute today.
 > 1 N: "asked: LRS 7 of the last 7 exams (2023–26): limit, gift, education, TCS chart, medical above the limit" [Leads: importance_map]
 
 ## Chapter 1 · Current or capital: the first sorting
 
-N010 · Chapter one. FEMA, the foreign exchange law, sorts every payment abroad into two lanes. Current account, and capital account.
+N010 · FEMA, the foreign exchange law, sorts every payment abroad into two lanes. Current account, and capital account.
 > 1 S: chapter title "1 · Current or capital" · 2 S: a gate "FEMA" with two lanes "current" · "capital"
 
 N011 · Capital account: it changes a resident's assets or liabilities outside India, or a non-resident's in India. Like buying shares abroad.
@@ -117,18 +118,18 @@ N020a · And schedule three is for individuals, within a yearly limit you'll mee
 N020e · Separately, the rules allow no foreign exchange at all for travel to Nepal or Bhutan.
 > 1 C: card "Nepal, Bhutan: no foreign exchange for travel there or deals with their residents (rule 3)" [F9]
 
-N020b · Pause check for chapter one. One. Buying a flat in Dubai: current or capital?
+N020b · Sort these into lanes. One. Buying a flat in Dubai: current or capital?
 > 1 S: card "flat in Dubai?" · H: 3 s
 
-N020c · Capital: an asset abroad. Two, the twist. Paying abroad for lottery tickets: which schedule?
+N020c · Capital: an asset abroad. Two, a banned one. Paying abroad for lottery tickets: which schedule?
 > 1 N: "capital ✓" · H: 3 s
 
-N020d · Schedule one: prohibited. [seriously] One thing from chapter one: one bans, two needs a ministry, three is for individuals.
+N020d · Schedule one: prohibited. The three schedules in a breath: one bans, two needs a ministry, three is for individuals.
 > 1 N: "Schedule I ✓" · 2 S: chapter-one parts dim to grey
 
 ## Chapter 2 · LRS: who, how much, what for
 
-N021 · Chapter two. First, a recall. Is a gift to a friend abroad current or capital?
+N021 · Now the famous limit. Before that: is a gift to a friend abroad current or capital?
 > 1 S: chapter title "2 · LRS: who, how much, what for" · H: 3 s
 
 N021a · Current. Now, the scheme itself. The Liberalised Remittance Scheme, L-R-S. How much can one person send in a year?
@@ -158,7 +159,7 @@ N027 · Yes. A gift under L-R-S can go to any person abroad. The relative rule i
 N028 · One gift that can't go. Her sister in Chennai holds a U-S account. Mrs Lakshmi can't gift dollars into it.
 > 1 C: trap card "resident → another resident's account abroad: not allowed under LRS" [F12]
 
-N029 · Many of you think: money I bring back frees up the limit again. Does it?
+N029 · Money I bring back frees up the limit again. Does it?
 > 1 S: a hand pours coins back into the jar · H: 3 s
 
 N029a · No. What's sent is counted. Bring it back, and the jar stays used for that year.
@@ -179,18 +180,18 @@ N032a · Any other purpose above the limit needs R-B-I.
 N033 · Credit card spends while she visits him abroad? They don't count against her jar. Her debit or forex card does.
 > 1 C: card "credit card spends while abroad: not counted (rule 7) · debit and forex prepaid cards: counted" [F41] · 2 N: "2023: rule 7 dropped 16 May, restored 30 Jun from the same date" [F42]
 
-N034 · Pause check for chapter two. One. The L-R-S limit, per person per year?
+N034 · The jar, tested. One. The L-R-S limit, per person per year?
 > 1 S: card "LRS limit?" · H: 3 s
 
-N034a · Two lakh fifty thousand dollars. Two, the twist. Surgery abroad estimated at three lakh dollars. Can her bank release it without R-B-I?
+N034a · Two lakh fifty thousand dollars. Two, a big hospital bill. Surgery abroad estimated at three lakh dollars. Can her bank release it without R-B-I?
 > 1 N: "USD 250,000 ✓" · H: 3 s
 
-N035 · Yes, on the hospital's estimate. Medical is one of the three. [seriously] One thing from chapter two: one jar a year, per person; refills don't count.
+N035 · Yes, on the hospital's estimate. Medical is one of the three. Picture it as one jar a year, per person; refills don't count.
 > 1 N: "yes: medical above the limit, on estimate ✓" · 2 S: chapter-two parts dim to grey
 
 ## Chapter 3 · How: the counter rules
 
-N036 · Chapter three. First, a recall. Can a partnership firm use L-R-S?
+N036 · Who may use it, and how. Can a partnership firm use L-R-S?
 > 1 S: chapter title "3 · The counter rules" · H: 3 s
 
 N036a · No. Only individuals. Now, at the counter. What does the bank ask Mrs Lakshmi for first?
@@ -220,24 +221,24 @@ N043 · And family? Each member has a jar. They can club them, add jars together
 N043a · For a capital use, like a joint account abroad, only co-owners can club.
 > 1 B: circle "only co-owners"
 
-N044 · Pause check for chapter three. One. A remittance of five hundred dollars: is PAN needed?
+N044 · The paperwork, tested. One. A remittance of five hundred dollars: is PAN needed?
 > 1 S: card "USD 500: PAN?" · H: 3 s
 
-N044a · Yes: every L-R-S remittance. Two, the twist. Her bank offers a loan for her to buy U-S shares under L-R-S. Allowed?
+N044a · Yes: every L-R-S remittance. Two, a loan offer. Her bank offers a loan for her to buy U-S shares under L-R-S. Allowed?
 > 1 N: "PAN always ✓" · H: 3 s
 
-N045 · No. No credit for capital account remittances. [seriously] One thing from chapter three: PAN, Form A-two, and no loans for investing abroad.
+N045 · No. No credit for capital account remittances. The checklist: PAN, Form A-two, and no loans for investing abroad.
 > 1 N: "no ✓" · 2 S: chapter-three parts dim to grey
 
 ## Chapter 4 · TCS: tax collected at the counter
 
-N046 · Chapter four. First, a recall. Money brought back: does it refill the jar?
+N046 · Now the tax at the counter. Money brought back: does it refill the jar?
 > 1 S: chapter title "4 · TCS" · H: 3 s
 
 N047 · No. Now a second law: the income-tax law. When she sends money, the bank may collect tax at source, T-C-S.
 > 1 S: a tax meter beside the counter · 2 C: card "TCS: collected by the bank · Income-tax Act 2025, s. 394 (from 1 Apr 2026)" [F44]
 
-N048 · Many of you think T-C-S is a fee she loses. It isn't. It's an advance on her income tax; it comes back as credit.
+N048 · T-C-S feels like a fee she loses. It isn't. It's an advance on her income tax; it comes back as credit.
 > 1 C: trap card "'TCS is a cost lost' ✗ · TCS = tax paid on her behalf, credited against her income tax ✓" [F51] · 2 B: underline "comes back as credit"
 
 N049 · The meter starts only after ten lakh rupees in the year. That's the tax law's line, not FEMA's dollar limit.
@@ -285,13 +286,13 @@ N060 · One lakh rupees. Five lakh above the line, at twenty per cent.
 N061 · Did you get three lakh? That's twenty per cent of the full fifteen. The first ten lakh is free.
 > 1 C: trap card "1500000 × 20 % = 300000 ✗ · only the part above ₹10 lakh ✓" 
 
-N062 · Pause check for chapter four. One. T-C-S on fees paid from a bank education loan?
+N062 · The chart, tested. One. T-C-S on fees paid from a bank education loan?
 > 1 S: card "loan-funded fees: TCS?" · H: 3 s
 
-N062a · Nil. Two, the twist. Is the ten lakh rupee line the same as the L-R-S limit?
+N062a · Nil. Two, two lines that get mixed up. Is the ten lakh rupee line the same as the L-R-S limit?
 > 1 N: "nil ✓" · H: 3 s
 
-N063 · No. Ten lakh is the tax line; the dollar limit is FEMA's. [seriously] One thing from chapter four: T-C-S is tax credit, not a loss.
+N063 · No. Ten lakh is the tax line; the dollar limit is FEMA's. And T-C-S is tax credit, not a loss.
 > 1 N: "two laws ✓" · 2 S: chapter-four parts dim to grey
 
 ## Close
@@ -311,7 +312,7 @@ N067 · Capital. Two. Schedule two: what's needed?
 N068 · A ministry's approval. Three. Her only remittance this year: fifteen lakh for medical treatment, own funds. T-C-S?
 > 1 N: "Ministry approval ✓" · H: 6 s
 
-N069 · Ten thousand: two per cent of five lakh. Now the map, from memory. First node: two lanes.
+N069 · Ten thousand: two per cent of five lakh. Now draw the whole picture yourself. First node: two lanes.
 > 1 N: "₹10,000 ✓" · 2 M: branch "People who send money", nodes "two lanes and three lists · LRS · counter rules · TCS" empty (amber) · H: 4 s
 
 N070 · Capital changes assets abroad, current is the rest; schedule one bans, two needs a ministry, three is ours. Second: L-R-S.
@@ -332,5 +333,5 @@ N074 · Homework. This year she sends six lakh for fees in May, then an eight la
 N075 · Next class, her son wants to buy shares abroad, and borrow from his mother. What does FEMA say?
 > 1 S: card face down "A16b"
 
-N076 · [warmly] That's money out of India, by the rules. Switch off, rest up, and I'll see you in the next class.
+N076 · [warmly] That's money out of India, by the rules. Switch off, rest up; the jar will still be there tomorrow.
 > 1 S: the counter's light dims

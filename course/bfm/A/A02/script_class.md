@@ -19,6 +19,7 @@
 - **Length target**: 12–15 minutes. Chapters: 1 accounts (~4 min) · 2 messages and pipes (~5 min) · 3 time and rules
   (~3.5 min) · close (~1.5 min).
 - **Cue sheet**: S scene · N note · G glow · M map · C card · B board mark · H hold. Map branch "Pipes and plumbing".
+* Sameness pass (2026-12-07, owner: "sameness is the main problem"): 16 template lines reworded in this lesson's own words (lesson_spec "Natural, not a template"); no fact, number or line id changed.
 
 ---
 
@@ -27,7 +28,7 @@
 N001 · [warmly] Good to have you here again. Settle in, and let's pick up where we stopped.
 > 0 C: rule-version card (see header) · 1 S: notebook page; title "A02 · Where the dollar actually sits"
 
-N002 · Last class ended with a question. When the money moves together, the bank gives a better rate. The T-T rate. Why? Hold your guess.
+N002 · Last class ended with a question. When the money moves together, the bank gives a better rate. The T-T rate. Why? Keep your guess in mind.
 > 1 N: margin question "why does TT get the better rate?" · H: 3 s
 
 N003 · To answer it, we follow a dollar out of the branch. Where does it actually sit? And how does it move?
@@ -44,7 +45,7 @@ N005 · No. The dollars never leave America. Only the record moves. Keep that in
 
 ## Chapter 1 · One account, three names
 
-N006 · Chapter one. Your bank in Chennai wants to pay and receive dollars. But it has no branch in New York. What does it do?
+N006 · Your bank in Chennai wants to pay and receive dollars. But it has no branch in New York. What does it do?
 > 1 S: chapter title "1 · One account, three names" · 2 S: map: Chennai bank, New York, no branch · H: 3 s
 
 N007 · It opens an account with a bank in New York. That bank becomes its correspondent. Your bank is the respondent.
@@ -62,7 +63,7 @@ N009 · Now the names. Your bank's dollar account in New York. Your bank calls i
 N010 · The New York bank keeps the same account in its books. For it, it's a Vostro. "Yours". Your account, with us.
 > 1 N: New York side "VOSTRO = yours" [F11] · 2 B: a double arrow between the two labels "same account"
 
-N011 · Many of you are thinking: Nostro and Vostro are two different accounts. They're not. It's one account, seen from two sides.
+N011 · Nostro and Vostro sound like two different accounts. They're not. It's one account, seen from two sides.
 > 1 S: thought bubble "two accounts?" · 2 B: strike it · 3 N: "ONE account, two names" [F11]
 
 N012 · Then a third name. Loro, "theirs". When two banks talk about a third bank's account.
@@ -98,13 +99,13 @@ N020a · These rules follow the world standard, F-A-T-F Recommendation thirteen,
 N021 · A shell bank has no real presence in the country where it's licensed, and belongs to no properly supervised group. A brass plate, a local agent, nothing more.
 > 1 S: an empty office with a nameplate · 2 N: "shell bank = no mind and management where licensed + no regulated group" [F9]
 
-N022 · Pause check for chapter one. One. An Indian bank's euro account with a bank in Frankfurt. What does the Indian bank call it?
+N022 · Quick test of the three names. One. An Indian bank's euro account with a bank in Frankfurt. What does the Indian bank call it?
 > 1 S: card "Indian bank → EUR a/c in Frankfurt" · H: 3 s
 
 N023 · Nostro. Ours. Two. A Japanese bank holds a rupee account with your bank in Mumbai. What do you call it?
 > 1 N: "Nostro ✓" · H: 3 s
 
-N024 · Vostro. Yours, with us. Three, the twist. Can an Indian bank keep a correspondent relationship with a shell bank, if the Board approves?
+N024 · Vostro. Yours, with us. Three, the one that trips people. Can an Indian bank keep a correspondent relationship with a shell bank, if the Board approves?
 > 1 N: "Vostro ✓" · H: 3 s
 
 N025 · No. Never. Not with any approval.
@@ -116,12 +117,12 @@ N025a · Four. Advising a letter of credit to an exporter. Does your bank need a
 N025b · No. A secure SWIFT link is enough. Paying and receiving money, that needs the account.
 > 1 N: "SWIFT link only ✓" [F3]
 
-N026 · [seriously] If you remember one thing from chapter one: one account, three names. Ours, yours, theirs, by who is speaking.
+N026 · [seriously] So: one account, three names. Ours, yours, theirs, by who is speaking.
 > 1 S: the card fills; finished parts dim to grey
 
 ## Chapter 2 · Messages, not money
 
-N027 · Chapter two. First, from chapter one. Which bank is the correspondent: the one giving the services, or the one using them?
+N027 · Now the pipes the money travels through. Warm up first: which bank is the correspondent, the one giving the services, or the one using them?
 > 1 S: chapter title "2 · Messages, not money" · H: 3 s
 
 N028 · The one giving them. Good. Now, how does your bank tell New York to pay someone? With a message. Through SWIFT.
@@ -160,7 +161,7 @@ N037 · Fedwire, run by the Federal Reserve. Real-time gross. Each payment final
 N038 · CHIPS, run by The Clearing House, a private body, in New York. It matches and offsets payments, so it needs far less money. The net type.
 > 1 S: box "CHIPS: The Clearing House (private) · matches and offsets: net type" [F29]
 
-N039 · Many of you think CHIPS belongs to the Federal Reserve. It doesn't. Fed runs Fedwire. CHIPS is private.
+N039 · Plenty of notes say CHIPS belongs to the Federal Reserve. It doesn't. Fed runs Fedwire. CHIPS is private.
 > 1 C: trap card "CHIPS ≠ Fed · Fedwire = Fed" [F29]
 
 N040 · In Britain, CHAPS, run by the Bank of England. Sterling, gross. In Europe, T-two, run by the Eurosystem. Euro, gross.
@@ -187,7 +188,7 @@ N044 · One R-T-G-S rule to know. The receiving bank must credit the customer wi
 N045 · If it's late, it pays compensation at repo rate plus two percent. Automatically. The customer doesn't have to ask.
 > 1 N: "delay → repo + 2%, paid automatically" [F32]
 
-N046 · Pause check for chapter two. Four quick ones. One. Which American system is run by the Federal Reserve?
+N046 · Four quick ones on the pipes. One. Which American system is run by the Federal Reserve?
 > 1 S: card "Fed runs: Fedwire or CHIPS?" · H: 3 s
 
 N047 · Fedwire. Two. A customer wants to send one lakh rupees by R-T-G-S. Can he?
@@ -205,12 +206,12 @@ N048b · I-D-R-B-T developed it. R-B-I runs it. And four. Does SWIFT settle the 
 N049 · No. SWIFT only carries the message. The money settles in the accounts and the payment systems.
 > 1 N: "SWIFT = message only ✓"
 
-N050 · [seriously] If you remember one thing from chapter two: SWIFT carries the message. The money settles in the Nostro and in the payment systems.
+N050 · [seriously] Keep the split clean: SWIFT carries the message. The money settles in the Nostro and in the payment systems.
 > 1 S: the chapter board: envelope → ledgers → system boxes; finished parts dim to grey
 
 ## Chapter 3 · Time, rules and rupee trade
 
-N051 · Chapter three. First, from chapter two. CHAPS: gross or net?
+N051 · Before the rules, one from the pipes. CHAPS: gross or net?
 > 1 S: chapter title "3 · Time, rules and rupee trade" · H: 3 s
 
 N052 · Gross. Each payment, in real time. Now, our question from the start. Why does the T-T rate beat the bill rate?
@@ -261,16 +262,16 @@ N062d · And your bank's own Nostro accounts abroad? The regulations already all
 N063 · Why does it matter? The Indian trader invoices in rupees. So his exchange-rate risk is reduced.
 > 1 B: box "INR invoice → less exchange risk for the Indian trader" [F25]
 
-N064 · Pause check for chapter three. Two quick ones. One. An inward payment message arrives at eight at night, after the bank's hours. When must the bank inform the customer?
+N064 · Two cases from the desk. One. An inward payment message arrives at eight at night, after the bank's hours. When must the bank inform the customer?
 > 1 S: clock "8 p.m., after hours, message in" · H: 3 s
 
-N065 · At the start of the next business day. Two, the twist. Can a bank convert its old rupee Vostro account into an S-R-V-A?
+N065 · At the start of the next business day. Two, the catch. Can a bank convert its old rupee Vostro account into an S-R-V-A?
 > 1 N: "start of next business day ✓" [F16] · H: 3 s
 
 N066 · No. They're different kinds of account. A new S-R-V-A is opened.
 > 1 N: "no ✓" [F24]
 
-N067 · [seriously] If you remember one thing from chapter three: time in the Nostro costs money. That's why T-T beats the bill rate.
+N067 · [seriously] And that answers our opening question: time in the Nostro costs money. That's why T-T beats the bill rate.
 > 1 S: the two clocks again; finished parts dim to grey
 
 ## Close
@@ -284,7 +285,7 @@ N069 · Vostro. Two. A sterling payment between two banks in London settles one 
 N070 · CHAPS. Three. Who approves a new correspondent relationship first?
 > 1 N: "CHAPS ✓" · H: 3 s
 
-N071 · Senior management. The Board, after. Now the map, from memory. Say each branch before I show it. Branch one. The three names?
+N071 · Senior management. The Board, after. Now rebuild the map. Say each branch before I show it. Branch one. The three names?
 > 1 N: "senior management, then Board ✓" · 2 M: map branch "Pipes and plumbing", node 1 empty · H: 5 s
 
 N072 · Nostro, Vostro, Loro. Ours, yours, theirs. Branch two. What carries the message, and where does the money settle?
@@ -305,5 +306,5 @@ N076 · Small homework. Tonight, draw three banks and label every account, from 
 N077 · Next class, back to the counter with a calculator. T-T, bill buying and bill selling, in full sums. Which one do you think trips people most?
 > 1 S: the rate ladder from A01 returns, a calculator beside it
 
-N078 · [warmly] That's it for today. Go well, and I'll see you in the next class.
+N078 · [warmly] That's it for today. Go well, and we'll pick up the thread soon.
 > 1 S: the two ledgers across the sea, lights dimming

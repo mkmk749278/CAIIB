@@ -30,6 +30,7 @@
 - **Cue sheet**: S scene · N note · G glow · M map · C card · B board mark · H hold. Picture: A11's export trail, now
   with a **money lane** under the road: a blue band "pre-shipment" from order to ship, a green band "post-shipment"
   from ship to money in, and the hand-over point at the shipment milestone.
+* Sameness pass (2026-12-07, owner: "sameness is the main problem"): 21 template lines reworded in this lesson's own words (lesson_spec "Natural, not a template"); no fact, number or line id changed.
 
 ---
 
@@ -50,15 +51,15 @@ N004 · Why it matters: packing credit came in the papers we studied as a five-m
 N005 · Our Tiruppur exporter has the Hamburg order: forty thousand shirts. But fabric must be bought now, and Hamburg pays months later.
 > 1 S: the order card "40,000 shirts · CIF USD 125,000 (illustrative)"; a fabric roll with a price tag; an empty wallet
 
-N006 · She asks her bank for a loan. Some of you say, lend the full order value. Others, only what the shirts cost to make.
+N006 · She asks her bank for a loan. Lend the full order value? Or only what the shirts cost to make?
 > 1 S: two buttons "full order value" · "cost to make" · H: 3 s
 
-N007 · Hold your answer. We'll work it out with numbers in chapter one.
+N007 · Keep your answer. The numbers will settle it in a minute.
 > 1 G: both buttons; a calculator icon
 
 ## Chapter 1 · Packing credit, and how much
 
-N008 · Chapter one. A loan to an exporter before shipment has two names. Pre-shipment credit, or packing credit.
+N008 · A loan to an exporter before shipment has two names. Pre-shipment credit, or packing credit.
 > 1 S: chapter title "1 · Packing credit, and how much" · 2 S: blue band "pre-shipment = packing credit" from "order" to "ship" [F2]
 
 N009 · It pays to buy, process, make or pack the goods. For a service exporter, the working costs.
@@ -133,18 +134,18 @@ N025b · Now she asks for twenty-five lakh for packing. How much can the bank gi
 N025c · Eighty-one minus sixty-three: eighteen lakh, not twenty-five. The margin is already taken; never take it twice.
 > 1 S: keys "8100000 − 3500000 − 2800000 = 1800000" · 2 B: box "available ₹18,00,000"; strike "25,00,000" [numericals S1b]
 
-N026 · Pause check for chapter one. One. Packing credit is given before, or after, shipment?
+N026 · Now you set the limit. One. Packing credit is given before, or after, shipment?
 > 1 S: card "PC: before or after?" · H: 3 s
 
-N027 · Before. Two, the twist. Domestic cost ninety-five lakh, F-O-B value eighty lakh, margin ten per cent. The limit?
+N027 · Before. Two, the numbers flip. Domestic cost ninety-five lakh, F-O-B value eighty lakh, margin ten per cent. The limit?
 > 1 N: "before ✓" · 2 N: "cost ₹95 L · FOB ₹80 L · margin 10%" · H: 8 s
 
-N028 · Seventy-two lakh: this time the lower is the F-O-B. [seriously] If you remember one thing from chapter one: lower of F-O-B and cost, less margin; never C-I-F.
+N028 · Seventy-two lakh: this time the lower is the F-O-B. So the formula is lower of F-O-B and cost, less margin; never C-I-F.
 > 1 N: "8000000 × 10 % = 800000 · 8000000 − 800000 = 7200000 → ₹72 lakh ✓" [numericals twist] · 2 S: the blue band; chapter-one parts dim to grey
 
 ## Chapter 2 · Time, and paying it back
 
-N029 · Chapter two. First, from chapter one. Which value do we never use for the limit?
+N029 · Next, how the loan comes back. Which value do we never use for the limit?
 > 1 S: chapter title "2 · Time, and paying it back" · H: 3 s
 
 N030 · C-I-F. Now time. How long may her packing credit run?
@@ -168,7 +169,7 @@ N034 · You may have read four hundred and fifty days. Banks could allow that, a
 N034a · For any new packing credit, it's three sixty.
 > 1 B: circle "360"
 
-N035 · How is packing credit repaid? Many of you think, from her own pocket. Normally, it isn't.
+N035 · How is packing credit repaid? Not from her own pocket, normally.
 > 1 S: the hand-over point at "ship"; blue band ends, green band begins
 
 N036 · When she ships, the bank buys or discounts her export bill. Those proceeds repay the packing credit. The exam word is liquidation.
@@ -183,18 +184,18 @@ N038 · Hamburg cancels part of the order. Can a bill for a Dubai order repay th
 N039 · Yes, for a good-record exporter, if truly unavoidable. It's called substitution of contract. But not with sister or group concerns.
 > 1 N: "substitution of contract: good record · commercially necessary · not for group concerns" [F7]
 
-N040 · Pause check for chapter two. One. The outer limit for packing credit: three sixty or three sixty-five days?
+N040 · The repayment rules, tested. One. The outer limit for packing credit: three sixty or three sixty-five days?
 > 1 S: card "PC outer limit?" · H: 3 s
 
-N041 · Three sixty. Two, the twist. Her export never happens. Which rate?
+N041 · Three sixty. Two, the bad day. Her export never happens. Which rate?
 > 1 N: "360 ✓" · H: 3 s
 
-N042 · Domestic lending rate, plus penal charges. [seriously] If you remember one thing from chapter two: the export bill repays the packing credit.
+N042 · Domestic lending rate, plus penal charges. In normal life, though, the export bill repays the packing credit.
 > 1 N: "domestic rate + penal ✓" · 2 S: the money lane; chapter-two parts dim to grey
 
 ## Chapter 3 · After shipment
 
-N043 · Chapter three. First, from chapter two. What normally liquidates, that is, repays, packing credit?
+N043 · After shipment, a new loan takes over. What normally liquidates, that is, repays, packing credit?
 > 1 S: chapter title "3 · After shipment" · H: 3 s
 
 N044 · The export bill. Now the green band, post-shipment credit. Three main forms. Can you name one?
@@ -239,18 +240,18 @@ N054 · Second, consignment exports, sent to be sold abroad later. They carry th
 N055 · Hamburg is late. Can she pay off the overdue loan from her own rupees? Yes. But her export entry stays open in E-D-P-M-S until Hamburg pays.
 > 1 C: card "overdue post-shipment credit: may repay from own rupees · Export Declaration Form (EDF) and EDPMS entry stay open" [F15] · 2 N: "forms: 3 main + undrawn balance + consignment" · H: 3 s
 
-N056 · Pause check for chapter three. One. Name the three forms of post-shipment credit.
+N056 · Post-shipment, tested. One. Name the three forms of post-shipment credit.
 > 1 S: card "three forms?" · H: 3 s
 
-N057 · Bills bought or discounted, advance on collection bills, advance on duty drawback. Two, the twist. A usance bill: three sixty-five days from what?
+N057 · Bills bought or discounted, advance on collection bills, advance on duty drawback. Two, mind the start date. A usance bill: three sixty-five days from what?
 > 1 N: "✓" · H: 3 s
 
-N058 · From shipment, not from the bill date. [seriously] If you remember one thing from chapter three: sight bills get the transit period; usance bills, up to a year from shipment.
+N058 · From shipment, not from the bill date. The periods side by side: sight bills get the transit period; usance bills, up to a year from shipment.
 > 1 N: "from shipment ✓" · 2 S: the green band; chapter-three parts dim to grey
 
 ## Chapter 4 · In foreign currency
 
-N059 · Chapter four. First, from chapter three. A sight bill's post-shipment period is called?
+N059 · Last, the dollar version. A sight bill's post-shipment period is called?
 > 1 S: chapter title "4 · In foreign currency" · H: 3 s
 
 N060 · The normal transit period. Now, her loan could be in dollars, not rupees: P-C-F-C, pre-shipment credit in foreign currency.
@@ -274,13 +275,13 @@ N063a · That second discount is a rediscount. The scheme is E-B-R, Export Bills
 N064 · [lightly] Dollars in, dollars out; the rupee waits outside.
 > 1 S: the USD lane runs from order to Hamburg's payment
 
-N065 · Pause check for chapter four. One. P-C-F-C: cash exports only?
+N065 · Two on P-C-F-C. One. Cash exports only?
 > 1 S: card "PCFC: cash exports only?" · H: 3 s
 
-N066 · Yes. Two, the twist. No export in three sixty days. Which rate settles it?
+N066 · Yes. Two, the failed export again. No export in three sixty days. Which rate settles it?
 > 1 N: "yes ✓" · H: 3 s
 
-N067 · T-T selling. [seriously] If you remember one thing from chapter four: P-C-F-C follows the rupee rules, in dollars.
+N067 · T-T selling. In short, P-C-F-C follows the rupee rules, in dollars.
 > 1 N: "TT selling ✓" · 2 S: the money lane; chapter-four parts dim to grey
 
 ## Close
@@ -294,7 +295,7 @@ N069 · Rupee: domestic lending rate plus penal. P-C-F-C: T-T selling. Two. Pack
 N070 · It stops being export credit, from the start. Three. Who sets a sight bill's transit period?
 > 1 N: "not export credit ab initio ✓" · H: 6 s
 
-N071 · FEDAI. Now the map, from memory. First node: packing credit.
+N071 · FEDAI. Now draw the map without looking. First node: packing credit.
 > 1 N: "FEDAI ✓" · 2 M: branch "Exporters: finance", new nodes "packing credit · how much · time and repayment · post-shipment · PCFC" empty · H: 4 s
 
 N072 · Before shipment, against an order; running account for good records. Second node: how much.
@@ -318,5 +319,5 @@ N077 · Homework. Make up your own order, and work out its packing credit limit.
 N078 · Next class, the full case. Hamburg doesn't pay on the due date. What does the bank do with her bill?
 > 1 S: a bill with a red "overdue" stamp; card face down "A12"
 
-N079 · [warmly] That's export finance done for today. Well done, and I'll see you in the next class.
+N079 · [warmly] That's export finance done for today. Well done; give the numbers a night to settle.
 > 1 S: the money lane settles; lights dim

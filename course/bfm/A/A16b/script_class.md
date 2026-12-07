@@ -45,6 +45,7 @@
   abroad" and a **section ladder** beside it that stays up all chapter (4 · 6 · 6(4) · 10(5) · 10(6) · 11 · 13 · 15); in chapter 2 the jar with **four drawers** (account, property, investment, loan); in
   chapter 3 a **daily ledger** sent up a pipe to one central book; in chapter 4 a **suitcase** with a notes pouch
   and a card.
+* Sameness pass (2026-12-07, owner: "sameness is the main problem"): 21 template lines reworded in this lesson's own words (lesson_spec "Natural, not a template"); no fact, number or line id changed.
 
 ---
 
@@ -76,7 +77,7 @@ N008 · Keep your answer. By the end, you'll settle both plans, and the travel r
 
 ## Chapter 1 · The law behind the counter
 
-N009 · Chapter one. L-R-S stands on a few sections of FEMA, the foreign exchange law. First, the starting rule.
+N009 · L-R-S stands on a few sections of FEMA, the foreign exchange law. First, the starting rule.
 > 1 S: chapter title "1 · The law behind the counter" · 2 S: a wall with one door; an empty ladder beside it
 
 N010 · Section four: a resident may not hold foreign exchange, foreign securities or property abroad, unless the Act allows it.
@@ -106,7 +107,7 @@ N018 · Who disciplines the banks? Section eleven: R-B-I directs them, and can f
 N019 · Anyone at all? Section thirteen: up to three times the sum, or two lakh if it can't be counted. Plus five thousand a day, ongoing.
 > 1 C: card "s. 13: up to 3 × the sum · ₹2 lakh if not quantifiable · + ₹5,000 a day while it continues" [F9] · 2 S: rung "13 · fines anyone" · 3 B: box "3 ×"
 
-N019a · Many of you think a FEMA breach means jail. Mostly not. It's a money penalty, set by an officer who hears the case.
+N019a · A FEMA breach means jail? Mostly not. It's a money penalty, set by an officer who hears the case.
 > 1 C: trap card "'FEMA breach = jail' ✗ · money penalty, after adjudication ✓" [F9]
 
 N019b · Prison comes only in two cases: assets kept abroad against section four, above a set value; or a penalty left unpaid.
@@ -115,18 +116,18 @@ N019b · Prison comes only in two cases: assets kept abroad against section four
 N020 · And section fifteen: she can apply to compound, that is, settle by paying. It's decided within one hundred and eighty days.
 > 1 C: card "s. 15: compounding on application · decided within 180 days · detail in A21" [F11] · 2 S: rung "15 · settle"
 
-N021 · Pause check for chapter one. One. Which section makes her sign a declaration before the deal?
+N021 · Sections, tested. One. Which section makes her sign a declaration before the deal?
 > 1 S: card "declaration?" · the ladder dims · H: 3 s
 
-N022 · Ten-five. Two, the twist. She bought dollars for a trip, never went, and never sold them back. Which section?
+N022 · Ten-five. Two, dollars never used. She bought dollars for a trip, never went, and never sold them back. Which section?
 > 1 N: "10(5) ✓" · H: 3 s
 
-N023 · Ten-six: not surrendered. [seriously] One thing from chapter one: four bans, six permits, ten declares, thirteen fines.
+N023 · Ten-six: not surrendered. A number trick that works: four bans, six permits, ten declares, thirteen fines.
 > 1 N: "10(6) ✓" · 2 S: chapter-one parts dim to grey; the ladder stays as a small card in the corner
 
 ## Chapter 2 · Owning abroad, and lending to family
 
-N024 · Chapter two. First, a recall. Shares abroad aren't debt. So who writes their rules, R-B-I or the Government?
+N024 · Now the capital uses. Shares abroad aren't debt. So who writes their rules, R-B-I or the Government?
 > 1 S: chapter title "2 · Owning abroad, and lending to family" · H: 3 s
 
 N025 · The Government. Now, what can Mrs Lakshmi own abroad under L-R-S? Guess how many routes.
@@ -153,7 +154,7 @@ N030 · Karthik's start-up: twenty per cent, unlisted. Which kind?
 N031 · O-D-I. Can an individual do that? Yes, if the company is an operating business, not in financial services.
 > 1 N: "ODI ✓" · 2 C: card "individual's ODI: operating company · not financial services" [F17]
 
-N032 · Some of you think L-R-S can fund a property business abroad. Can it?
+N032 · Can L-R-S fund a property business abroad?
 > 1 S: two pictures "a flat to live in" · "a property-trading firm" · H: 3 s
 
 N032a · No. Owning a flat abroad, yes. A stake in a real-estate trading business, no. And no gambling business either.
@@ -189,21 +190,21 @@ N036 · One more door. GIFT City has India's International Financial Services Ce
 N036a · Older books say idle money there must come back in fifteen days. That rule went in twenty twenty-three. Now it's one hundred and eighty.
 > 1 C: trap card "'idle funds back in 15 days' ✗ withdrawn 26 Apr 2023 · 180 days unless reinvested ✓" [F30, F32]
 
-N042 · Pause check for chapter two. One. Ten per cent of a listed foreign company: O-P-I or O-D-I?
+N042 · Investing abroad, tested. One. Ten per cent of a listed foreign company: O-P-I or O-D-I?
 > 1 S: card "10 % of listed?" · H: 3 s
 
-N043 · O-D-I. Two, the twist. Karthik's five lakh loan, to pay his rent in the U-S. Allowed?
+N043 · O-D-I. Two, Karthik again. His five lakh loan, to pay his rent in the U-S. Allowed?
 > 1 N: "ODI ✓" · H: 3 s
 
 N044 · No. The loan is used only in India. His rent can go as an ordinary remittance for his studies or upkeep instead.
 > 1 N: "no: loan used only in India ✓ · rent: a current remittance for studies or maintenance [A16 F33]"
 
-N044a · [seriously] One thing from chapter two: four capital uses, one jar, no bank credit.
+N044a · [seriously] Hold the shape of it: four capital uses, one jar, no bank credit.
 > 1 S: chapter-two parts dim to grey
 
 ## Chapter 3 · Reporting, and money outside L-R-S
 
-N045 · Chapter three. First, a recall. The rupee loan to an N-R-I relative: the minimum period?
+N045 · Next, how banks keep count. The rupee loan to an N-R-I relative: the minimum period?
 > 1 S: chapter title "3 · Reporting, and money outside LRS" · H: 3 s
 
 N046 · One year. Now a puzzle. She sends money through two banks. How does the second bank know what the first sent?
@@ -239,18 +240,18 @@ N055 · But the bank stays responsible. The app shows the rate and charges, and 
 N055a · Who else sells forex? Category-two dealers, with a smaller licence than a bank: most payments not linked to trade, but no gifts or donations.
 > 1 C: card "AD Category-II (from 6 May 2026): non-trade current payments except gift and donation · no new money-changer licences" [F47, F48] · 2 N: "old 17-item AD-II purpose list: omitted" [F50]
 
-N056 · Pause check for chapter three. One. When does a bank report its L-R-S remittances?
+N056 · Reporting, tested. One. When does a bank report its L-R-S remittances?
 > 1 S: card "report when?" · H: 3 s
 
-N057 · Next working day; nil if none. Two, the twist. Bank A sent two lakh dollars for her this year. How much can bank B send?
+N057 · Next working day; nil if none. Two, two banks, one person. Bank A sent two lakh dollars for her this year. How much can bank B send?
 > 1 N: "daily ✓" · H: 5 s
 
-N058 · Fifty thousand dollars: bank B sees her total. [seriously] One thing from chapter three: one jar per person, so every bank reports every day.
+N058 · Fifty thousand dollars: bank B sees her total. That's why every bank reports every day: one jar per person.
 > 1 S: keys "250000 − 200000 = 50000" · 2 S: chapter-three parts dim to grey
 
 ## Chapter 4 · At the travel counter
 
-N059 · Chapter four. First, a recall. A remittance app makes a mistake. Who answers for it, the app or the bank?
+N059 · Last, cash and notes for travel. A remittance app makes a mistake. Who answers for it, the app or the bank?
 > 1 S: chapter title "4 · At the travel counter" · H: 3 s
 
 N060 · The bank. Now another trip, his own: Karthik's father flies out to see him. How much can he carry in notes?
@@ -268,7 +269,7 @@ N063 · And Haj or Umrah pilgrims: the cash limit the Haj Committee of India set
 N064 · How can he pay? Cash only below fifty thousand rupees for the whole trip. Fifty thousand or more: cheque, transfer, draft or card.
 > 1 C: card "cash: below ₹50,000 per trip · ₹50,000 or more: cheque, transfer, DD, own card" [F52]
 
-N065 · Many of you say "up to fifty thousand in cash". Up to, or below?
+N065 · Up to fifty thousand in cash? Up to, or below? One word, one mark.
 > 1 S: two buttons "up to" · "below" · H: 3 s
 
 N065a · Below. Fifty thousand itself can't be cash.
@@ -301,13 +302,13 @@ N072 · The other six hundred he must surrender, that is, sell to a bank or mone
 N073 · Older books say ninety days for notes. Today that's only for firms and companies. For an individual: one hundred and eighty.
 > 1 C: trap card "'notes: 90 days' ✗ for individuals · resident individual: 180 days ✓" [F56]
 
-N074 · Pause check for chapter four. One. Notes for a trip to Dubai: at most?
+N074 · Notes and cash, tested. One. Notes for a trip to Dubai: at most?
 > 1 S: card "Dubai: notes?" · H: 3 s
 
-N075 · Three thousand dollars. Two, the twist. A year later he still holds fifteen hundred dollars in notes. Must he surrender them?
+N075 · Three thousand dollars. Two, the leftover notes. A year later he still holds fifteen hundred dollars in notes. Must he surrender them?
 > 1 N: "USD 3,000 ✓" · H: 3 s
 
-N076 · No: within the two thousand he may keep. [seriously] One thing from chapter four: three thousand out, below fifty thousand in cash, two thousand kept.
+N076 · No: within the two thousand he may keep. Three numbers for the traveller: three thousand out, below fifty thousand in cash, two thousand kept.
 > 1 N: "no ✓" · 2 S: chapter-four parts dim to grey
 
 ## Close
@@ -327,7 +328,7 @@ N080 · Up to three times the sum. Two. Idle money in her GIFT City account: bac
 N081 · One hundred and eighty days, unless reinvested. Three. Notes for a trip to Libya?
 > 1 N: "180 days ✓" · H: 6 s
 
-N082 · Up to five thousand dollars. Now the map, from memory. First node: FEMA sections.
+N082 · Up to five thousand dollars. Now say the sections back to me before the map shows them. First node: FEMA sections.
 > 1 N: "USD 5,000 ✓" · 2 M: branch "People who send money" (A16 nodes filled); new nodes "FEMA sections · capital uses · reporting and beyond LRS · travel forex" empty (amber) · H: 4 s
 
 N083 · Four bans, six permits, ten-five declares, ten-six catches misuse, eleven fines banks, thirteen fines anyone, fifteen settles. Second: capital uses.
@@ -348,5 +349,5 @@ N087 · Homework. This year: sixty thousand dollars for fees, forty thousand int
 N088 · Next class, people who live abroad, and the four accounts they can hold in India.
 > 1 S: card face down "A17"
 
-N089 · [warmly] That's the rest of the remittance story. Rest your eyes now, and I'll see you in the next class.
+N089 · [warmly] That's the rest of the remittance story. Rest your eyes now; next, money coming home from N-R-Is.
 > 1 S: the counter's light dims

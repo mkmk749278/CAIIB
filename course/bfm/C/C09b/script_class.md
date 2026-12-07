@@ -11,6 +11,7 @@
 * Not in this video: Option pricing and payoffs (last class); swaps and FRAs (earlier derivatives class); forward cancellation FEDAI arithmetic (Module A forex); CDS pricing and capital charges (Module B credit risk); detailed ALM and IRRBB (next module); currency-option and futures mechanics (earlier classes); market-maker lists, the user-class thresholds and the USD 5 m limit in detail (recalled from the futures class).
 * Length (c3): 109 spoken lines, 1,803 spoken words ÷ 140 wpm + 80 s holds ≈ 14.21 min (≈ 14.88 read aloud); 0 lines > 25 words. Chapters ≈ Opening 0.6 · Ch 1 2.7 · Ch 2 2.7 · Ch 3 4.9 min.
 * Cue sheet: S scene · N note · G glow · B board mark (circle/box/underline/strike) · M map node · C card · H hold. Picture: a rulebook on the trading desk with five tabs (Who, Protection, Documents, Bodies, 2026), plus a reserve jar at RBI for FERR.
+* Sameness pass (2026-12-07, owner: "sameness is the main problem"): 14 template lines reworded in this lesson's own words (lesson_spec "Natural, not a template"); no fact, number or line id changed.
 
 ---
 
@@ -19,7 +20,7 @@
 N001 · [warmly] Welcome along, everyone. The rulebook I promised is open on the desk, and today we read it, one tab at a time.
 > 1 C: rule-version card "RBI MD – Risk Management and Inter-Bank Dealings (updated 3 Dec 2026) · A.P. (DIR) Circulars 07 (20 Apr 2026), 25 & 26 (10 Oct 2026), 27 (12 Oct 2026), 30 (3 Dec 2026, FERR amendment) · RBI FERR FAQs (15 Oct 2026) · RBI MD – Market-makers in OTC Derivatives 2021 (updated 21 Feb 2025) · RBI MD – Rupee IRD Directions 2025 (updated 22 Sep 2026) · RBI MD – Credit Derivatives 2026 (updated 22 Sep 2026) · RBI MD – Unique Identifiers 2026 · Novation circular RBI/2026-27/263 (22 Sep 2026) · RBI/2026-27/294 (19 Oct 2026) · as at 31 December 2026" · S: notebook page; title "RBI's derivative rulebook"
 
-N002 · Notifications off, a pen nearby, and we start with last class's homework.
+N002 · Keep a pen nearby; we start with last class's homework.
 > 1 S: desk + 8-function calculator icon
 
 N003 · Mr. Iqbal's shares, bought at five hundred, a put at five hundred for twelve, and the shares end at four fifty. His net result?
@@ -37,7 +38,7 @@ N006 · Five hundred crore net worth, or one thousand crore turnover. And five m
 N007 · Why this matters: in one recent full paper, treasury carried twenty-seven of a hundred questions, one on when currency futures began.
 > 1 C: exam-signal card "Dec 2025 memory-based full paper: Module C 27 / 100 · Q93: currency futures commenced in…"
 
-N008 · And R-B-I rewrote several of these rules this autumn, the last one in December. Stay with me; each becomes a clean exam answer.
+N008 · And R-B-I rewrote several of these rules this autumn, the last one in December. Each becomes a clean exam answer.
 > 1 S: rulebook opens on five tabs: Who · Protection · Documents · Bodies · 2026
 
 ## Opening Branch Moment (~0.7 min)
@@ -51,7 +52,7 @@ N011 · An exporter, Mr. Thomas, cancels his dollar-rupee forward after the rupe
 N012 · Straight away, he asks Meera to book a fresh forward at the better rate.
 > 1 N: "Request: rebook a fresh forward"
 
-N013 · Can South Bank rebook it? Some of you say yes, others say no.
+N013 · Can South Bank rebook it? Officers answer both ways.
 > 1 C: split card "YES: allowed" vs "NO: barred" · H: 3 s
 
 N014 · Hold that thought. By chapter three, you'll know the October rule and the one thing still allowed.
@@ -95,7 +96,7 @@ N029 · Now tab two: protection. Every market-maker needs a Board-approved deriv
 N030 · Before a deal, the bank checks suitability, does the product fit the goal, and appropriateness, can this user understand and bear it.
 > 1 N: "Suitability = fits objective & risk appetite · Appropriateness = knowledge, financial ability, risk framework · + Product & Risk Disclosure Statements (MM-OTC 5.1.2–5.1.3)" [F9, F10, F12] · B: box "suitability" / "appropriateness"
 
-N031 · Many of you assume these checks apply to every forex forward. That's a classic trap.
+N031 · Do these checks apply to every forex forward? That is a classic trap.
 > 1 C: trap card "Wrong: every FX forward needs the checks"
 
 N032 · They don't. Plain-vanilla forex forwards and European forex options up to thirteen months are exempt.
@@ -104,7 +105,7 @@ N032 · They don't. Plain-vanilla forex forwards and European forex options up t
 N033 · If a product is unsuitable yet the user insists, the bank must document it and escalate approval on both sides.
 > 1 N: "Unsuitable + user insists → document + escalate both sides" on "escalate" · [F9]
 
-N034 · Pause check for chapter one. Two quick questions.
+N034 · Users, tested. Two quick questions.
 > 1 C: pause-check card "Ch 1 Check (2 Qs)"
 
 N035 · First: four hundred crore net worth and nine hundred crore turnover. Retail or non-retail?
@@ -119,12 +120,12 @@ N037 · Second: a retail exporter books a six-month plain-vanilla dollar-rupee f
 N038 · No. Plain-vanilla forex forwards up to thirteen months are exempt.
 > 1 N: "✓ Exempt (≤ 13 months)" [F11]
 
-N039 · One thing to remember: classify the user, protect the retail user, and keep the thirteen-month exemption in mind.
+N039 · Classify the user, protect the retail user, and keep the thirteen-month exemption in mind.
 > 1 B: underline "classify · protect · 13-month exempt" · M: add node "Derivatives: rules"
 
 ## Chapter 2 · Documents, Market Bodies, and Milestones (~2.6 min)
 
-N040 · Tabs three and four. First, recall from chapter one: can an individual take a credit default swap?
+N040 · Tabs three and four. Before them: can an individual take a credit default swap?
 > 1 S: recall card "Individual + CDS?" · H: 3 s
 
 N041 · No. Market-makers can't offer credit default swaps or total return swaps to individuals.
@@ -136,7 +137,7 @@ N042 · Tab three: documents. To control legal risk, R-B-I expects standard cont
 N043 · The I-S-D-A chain has three layers: the printed Master Agreement, the negotiated Schedule, and each trade's Confirmation.
 > 1 N: "3 layers: Master Agreement → Schedule → Confirmation" on "three layers" · [F16]
 
-N044 · Some of you think the Schedule beats the Confirmation when they clash. Let's settle it.
+N044 · When the Schedule and the Confirmation clash, which wins? Let's settle it.
 > 1 C: trap card "Wrong: Schedule beats Confirmation"
 
 N045 · Section one-b of the I-S-D-A agreement: the Schedule beats the printed form, and the Confirmation beats both, for its trade.
@@ -175,7 +176,7 @@ N055 · Rate futures came back in two thousand nine. And before all this, only f
 N055a · Then came rate swaps in ninety-nine, currency options in two thousand three, and rate options in twenty seventeen.
 > 1 G: timeline dots light in turn [F38]
 
-N056 · Pause check for chapter two. Two quick questions.
+N056 · Documents, tested. Two quick questions.
 > 1 C: pause-check card "Ch 2 Check (2 Qs)"
 
 N057 · First: a swap Confirmation clashes with the I-S-D-A Schedule. Which one governs that swap?
@@ -190,18 +191,18 @@ N059 · Second: which body dates from nineteen fifty-eight, and which publishes 
 N060 · FEDAI dates from fifty-eight, and F-B-I-L publishes the reference rate.
 > 1 N: "✓ FEDAI (1958) · FBIL (USD-INR Reference Rate)" [F18, F20]
 
-N061 · One thing to remember: the Confirmation wins its trade, FEDAI fifty-eight, FIMMDA ninety-eight, and F-B-I-L runs the benchmarks.
+N061 · The Confirmation wins its trade, FEDAI fifty-eight, FIMMDA ninety-eight, and F-B-I-L runs the benchmarks.
 > 1 B: underline "Confirmation · 1958 · 1998 · benchmarks"
 
 ## Chapter 3 · The 2025–2026 RBI Changes and FERR (~4.5 min)
 
-N062 · Tab five: this year's changes. Quick recall first: which three bodies set up F-B-I-L?
+N062 · Tab five: this year's changes. Which three bodies set up F-B-I-L?
 > 1 S: tab 5 "2026 changes" · H: 3 s
 
 N063 · FIMMDA, FEDAI and the Indian Banks' Association. Now, back to Mr. Thomas at Meera's desk.
 > 1 N: "Recall ✓ FIMMDA + FEDAI + IBA" [F20]
 
-N064 · Remember my opening question? He cancelled a forward in November and wants to rebook at a better rate.
+N064 · He cancelled that forward in November, and now he wants to rebook at a better rate.
 > 1 S: South Bank desk; split card returns
 
 N065 · On ten October twenty twenty-six, R-B-I barred banks from letting users rebook any cancelled rupee forex derivative, deliverable or not.
@@ -291,7 +292,7 @@ N092 · Your turn: an importer buys four million dollars at eighty-five fifty fo
 N093 · Thirty-four crore twenty lakh notional, so the reserve is six crore eighty-four lakh rupees.
 > 1 N: "4000000 × 85.5 = 342000000 × 20 % = 68400000 → ₹6,84,00,000 ✓"
 
-N094 · Pause check for chapter three. Two quick questions.
+N094 · The new rules, tested. Two quick questions.
 > 1 C: pause-check card "Ch 3 Check (2 Qs)"
 
 N095 · First: what's R-B-I's cap today on gross P-V-zero-one in rupee swaps?
@@ -306,7 +307,7 @@ N097 · Second: can two group companies novate a swap directly between themselve
 N098 · No. Novation moves a deal from one market-maker to another, never from user to user.
 > 1 N: "✓ No (market-maker to market-maker only)" [F35]
 
-N099 · One thing to remember: no rebooking, five million without proof, a twenty percent reserve on import-side hedges, and no P-V-zero-one cap.
+N099 · No rebooking, five million without proof, a twenty percent reserve on import-side hedges, and no P-V-zero-one cap.
 > 1 B: underline "no rebooking · USD 5 m · 20 % FERR (any size, not MSE) · PV01 gone" · M: add node "2026 changes"
 
 ## Close

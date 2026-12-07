@@ -11,7 +11,7 @@
 * Not in this video: treasury organisation (department vs specialised branch), front/mid/back office segregation, dealer limits (daylight vs overnight, NOP-INR cap), forex dealing risks, and RBI Alert List (next class); money-market instruments and LAF (later in this module); full CRR/SLR computation and payment systems (later in this module); bond duration and derivative pricing (later in this module).
 * Length (c2): 1,884 spoken words + 86 s holds ≈ 14.9 min (re-review c2).
 * Cue sheet: S scene · N note · G glow · M map · C card · B board mark · H hold. Stable picture: the integrated treasury desk seen from above (three desks joined into one), bridging the bank's branches (deposits and loans) to domestic and global markets.
-
+* Sameness pass (2026-12-07, owner: "sameness is the main problem"): 16 template lines reworded in this lesson's own words (lesson_spec "Natural, not a template"); no fact, number or line id changed.
 
 ---
 
@@ -20,7 +20,7 @@
 N001 · [warmly] Hello everyone, and welcome to the trading floor. Today we begin treasury management, starting with why three desks became one.
 > 0 C: rule-version card (as at 31 Dec 2026) · 1 S: notebook page; title "Integrated Treasury: What, Why, and the World"
 
-N002 · Keep your basic calculator nearby. Two quick recall questions first.
+N002 · Two questions from earlier lessons to start.
 > 1 S: warm-up desk icon + 8-function calculator icon
 
 N003 · From liquidity risk in our previous module: which function inside a bank controls the stock of H-Q-L-A?
@@ -35,7 +35,7 @@ N005 · Now reach further back to international banking: what determines the for
 N006 · The interest-rate differential between the two currencies drives the forward premium or discount, not market volatility.
 > 1 N: "Forward points = interest-rate differential ✓" [F18]
 
-N007 · Treasury products appear almost every exam cycle, so stay with me for one picture and one worked arbitrage sum.
+N007 · Treasury products appear almost every exam cycle, so today is one picture and one worked arbitrage sum.
 > 1 C: Importance Map badge "6/7 cycles · 27/100 marks in Module C"
 
 
@@ -62,7 +62,7 @@ N014 · The real reason for integration is spillover: a shift in rupee liquidity
 N015 · Seven drivers: cross-currency cash management, arbitrage, capital inflows, corporate hedging, risk management, technology, and reserves.
 > 1 C: "7 Drivers" card (cash across currencies · arbitrage · FDI/FPI/ECB · corporate hedging · risk · technology · reserves) [F2]
 
-N016 · Many of you are thinking treasury only parks spare cash left over by branches. Let us break that belief.
+N016 · Treasury only parks spare cash left over by branches? Let us break that belief.
 > 1 C: misconception card "Only parks spare cash?" · H: 3 s
 
 N017 · Under current R-B-I rules, integrated treasury runs five active functions across the whole balance sheet.
@@ -104,7 +104,7 @@ N027 · The three roles are liquidity management, proprietary trading, and risk 
 N028 · Three books: the A-L-M book for reserves and liquid assets, the merchant book for clients, and the trading book, say G-secs held for price gains.
 > 1 N: "Books: ALM (reserves/HQLA) · Merchant (clients) · Trading (HFT/FX)" · M: add nodes "Integration" & "Functions" [F9]
 
-N029 · Quick pause check for Chapter one. Question one: which book holds a corporate exporter's forward hedge?
+N029 · Roles and books, tested. Question one: which book holds a corporate exporter's forward hedge?
 > 1 C: Pause Check Q1 "Exporter's forward hedge → which book?" · H: 3 s
 
 N030 · The merchant book, because it serves an external customer rather than balance-sheet reserves or proprietary bets.
@@ -116,13 +116,13 @@ N031 · Question two, a twist: what is the daily minimum C-R-R today?
 N032 · Ninety percent of required C-R-R. The ninety-nine percent rule ran only from mid-October to the end of November twenty twenty-six.
 > 1 N: "Q2: 90 % daily minimum ✓ (99 % only 16 Oct – 30 Nov 2026)" [F3]
 
-N033 · One thing to remember: integrated treasury bridges branches and markets across three roles and three books.
+N033 · The picture to keep: integrated treasury bridges branches and markets across three roles and three books.
 > 1 G: "Bridge · 3 Roles · 3 Books"
 
 
 ## Chapter 2 · Treasury as a profit centre and covered interest arbitrage
 
-N034 · Quick recall from Chapter one: before a branch sanctions a foreign-currency loan, what two things must treasury confirm?
+N034 · Now where the money comes from. Before a branch sanctions a foreign-currency loan, what two things must treasury confirm?
 > 1 S: recall card "FC loan clearance = ?" · H: 3 s
 
 N035 · Availability and cost of foreign-currency funds. Good. Now let us see why treasury became a profit centre.
@@ -203,7 +203,7 @@ N059 · Write this down: arbitrage locks matched legs with near-zero market risk
 N060 · Merchant business earns a client spread, trading takes short-term managed positions, and R-B-I caps overnight open forex positions at twenty-five percent of total capital.
 > 1 N: "NOOPL ≤ 25% total capital · AGL ≤ 6× capital" · M: add node "Profit centre" [F19, F20]
 
-N061 · Pause check for Chapter two. Question one: a dealer buys dollars overnight hoping the rupee falls tomorrow. Arbitrage or speculation?
+N061 · Name the motive. Question one: a dealer buys dollars overnight hoping the rupee falls tomorrow. Arbitrage or speculation?
 > 1 C: Pause Check Q1 "Unhedged overnight USD long → ?" · H: 3 s
 
 N062 · Speculation, because it is an unhedged directional bet carrying full market risk.
@@ -215,13 +215,13 @@ N063 · Question two: can a commercial bank short-sell a Central Government date
 N064 · Only the Central Government dated security within R-B-I limits; short-selling equities is prohibited.
 > 1 N: "Q2: Central G-sec only (equities barred) ✓" [F10, F11]
 
-N065 · One thing to remember: treasury profits come from volume, spread, and matched arbitrage, never from equity short sales or subsidiary stakes.
+N065 · Where profit really comes from: volume, spread, and matched arbitrage, never from equity short sales or subsidiary stakes.
 > 1 G: "Volume · Spread · Arbitrage (No equity shorts)"
 
 
 ## Chapter 3 · Globalisation and the treasury
 
-N066 · Quick recall from Chapter two: why does covered interest arbitrage disappear between two freely convertible currencies?
+N066 · The wider world next. But why does covered interest arbitrage disappear between two freely convertible currencies?
 > 1 S: recall card "Why does arbitrage vanish?" · H: 3 s
 
 N067 · Because swap points quickly adjust to match the exact interest-rate differential, bringing profit to zero.
@@ -230,7 +230,7 @@ N067 · Because swap points quickly adjust to match the exact interest-rate diff
 N068 · Now step outside India: globalisation links our economy to the world through freer cross-border flows.
 > 1 S: world map with arrows linking Mumbai to London, New York, Singapore, Tokyo [F21]
 
-N069 · Many of you are thinking globalisation means R-B-I stepped back and deregulated everything. That is a favourite exam trap.
+N069 · Globalisation means R-B-I stepped back and deregulated everything? That is a favourite exam trap.
 > 1 C: misconception card "Globalisation = Deregulation?" · H: 3 s
 
 N070 · Globalisation is not deregulation. R-B-I, S-E-B-I, I-R-D-A-I, and FAY-ma rules actively regulate every market and cross-border flow.
@@ -269,7 +269,7 @@ N080a · Older books say fifty percent of Tier One. Today fifty percent is not t
 N081 · Above fifty percent of Tier One, banks need a Board policy, twelve percent C-R-A-R, and three-year maturity; export-credit loans sit outside.
 > 1 N: ">50% Tier I: Board policy + 12% CRAR + 3-yr min · Export credit excluded" · M: add node "Globalisation" [F31, F32]
 
-N082 · Pause check for Chapter three. Question one: are overseas technical collaboration fees a capital-account or current-account flow?
+N082 · Flows, tested. Question one: are overseas technical collaboration fees a capital-account or current-account flow?
 > 1 C: Pause Check Q1 "Technical collaboration fees → ?" · H: 3 s
 
 N083 · Current-account flow under the Current Account Transactions Rules.
@@ -281,13 +281,13 @@ N084 · Question two: does overseas borrowing raised specifically for export cre
 N085 · No. Export-credit borrowing stays outside, and so does subordinated debt that a foreign bank's head office places with its Indian branches as Tier Two capital.
 > 1 N: "Q2: Outside the 100% ceiling ✓" [F32]
 
-N086 · One thing to remember: globalisation links our desk to global flows under partial convertibility and active regulation, never deregulation.
+N086 · So our desk is linked to global flows under partial convertibility and active regulation, never deregulation.
 > 1 G: "Partial Convertibility · Active Regulation · 100% Tier I Cap"
 
 
 ## Chapter 4 · The forex market the treasury trades in
 
-N087 · Quick recall from Chapter three: what minimum C-R-A-R must a bank hold to borrow overseas beyond fifty percent of Tier One capital?
+N087 · Now the bank's own borrowing. What minimum C-R-A-R must a bank hold to borrow overseas beyond fifty percent of Tier One capital?
 > 1 S: recall card ">50% Tier I overseas borrowing → min CRAR?" · H: 3 s
 
 N088 · Twelve percent C-R-A-R, alongside a Board policy and three-year minimum maturity.
@@ -302,7 +302,7 @@ N090 · A narrow bid-ask spread signals deep liquidity.
 N091 · Onshore rupee hours are nine to five, though banks may deal beyond them within position limits. The rupee is partly convertible, yet deeply liquid.
 > 1 N: "Onshore 9 a.m.–5 p.m. IST · Beyond-hours dealing allowed" [F34]
 
-N093 · Many of you think dollars sitting in a bank's New York Nostro account automatically earn good interest overnight. Do they?
+N093 · Dollars in a bank's New York Nostro earn good interest overnight, surely?
 > 1 C: misconception card "Nostro balance earns automatic interest?" · H: 3 s
 
 N094 · Usually not. A Nostro is a current account, and typically earns little or nothing unless the bank arranges a sweep or placement.
@@ -314,13 +314,13 @@ N095 · Where may treasury place foreign-currency surplus? Overnight placements,
 N096 · Unused F-C-N-R-B funds may go into overseas fixed income matching the deposit maturity.
 > 1 N: "FCNR(B) → matching LT debt · Nostro → permitted FC loans" · M: add node "Forex market" [F36]
 
-N097 · Pause check for Chapter four: what is the minimum international rating for overseas money-market instruments under R-B-I's active Master Direction?
+N097 · One on deployment: what is the minimum international rating for overseas money-market instruments under R-B-I's active Master Direction?
 > 1 C: Pause Check Q1 "Min rating for <1 yr overseas MM/sovereign debt?" · H: 3 s
 
 N098 · At least A-A-minus by S-and-P or Fitch, or A-a-three by Moody's, with residual maturity under one year.
 > 1 N: "Q1: ≥ AA(-) (S&P/Fitch) or Aa3 (Moody's), <1 yr ✓" [F36]
 
-N101 · One thing to remember: the forex market is virtual, round-the-clock, and liquid, and idle Nostro dollars typically earn little until deployed.
+N101 · The market's character in a line: virtual, round-the-clock, and liquid, and idle Nostro dollars typically earn little until deployed.
 > 1 G: "Virtual · 24-Hour · Sweep Idle Nostro"
 
 

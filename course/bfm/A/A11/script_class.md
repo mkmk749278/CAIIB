@@ -28,6 +28,7 @@
 - **Cue sheet**: S scene · N note · G glow · M map · C card · B board mark · H hold. Pictures: the **export trail**, a
   road from the factory gate to the bank (order → declare → ship → money in → EDPMS closed), with a nine-month
   clock over the "money in" stretch.
+* Sameness pass (2026-12-07, owner: "sameness is the main problem"): 19 template lines reworded in this lesson's own words (lesson_spec "Natural, not a template"); no fact, number or line id changed.
 
 ---
 
@@ -48,7 +49,7 @@ N004 · Why it matters: export rules came up in all seven exam cycles we studied
 N005 · Our Tiruppur exporter is back. Her Hamburg buyer orders forty thousand shirts, a hundred and twenty thousand dollars. Shipment in January.
 > 1 S: a truck at the factory gate "40,000 shirts · USD 120,000 · ship Jan 2027 (illustrative)"
 
-N006 · Now her question to you: how long does she have to bring the money home? Some of you say nine months. Others, fifteen.
+N006 · Now her question to you: how long does she have to bring the money home? Nine months? Fifteen? Hold that thought.
 > 1 S: two buttons "9 months" · "15 months" · H: 3 s
 
 N007 · By the end, you'll know which is right now.
@@ -56,7 +57,7 @@ N007 · By the end, you'll know which is right now.
 
 ## Chapter 1 · Two regulators and the declaration
 
-N008 · Chapter one answers last class's question: what must she do before she ships? Two offices watch every export.
+N008 · First, what must she do before she ships? That was last class's question. Two offices watch every export.
 > 1 S: chapter title "1 · Two regulators and the declaration" · 2 S: two empty office doors over the road
 
 N008a · Who decides what she may export, and who watches her dollars?
@@ -77,7 +78,7 @@ N012 · Step one is D-G-F-T's. No export or import of goods without an I-E-C, th
 N013 · It's a ten-character code, the same as her PAN, but issued separately by D-G-F-T, online.
 > 1 C: card "IEC: 10 characters · same as PAN · issued by DGFT online" [F3] · 2 B: circle "DGFT"
 
-N014 · Many of you think an I-E-C, once issued, needs nothing more. It never expires, but she must update it online every year, April to June.
+N014 · An I-E-C, once issued, needs nothing more? It never expires, but she must update it online every year, April to June.
 > 1 C: trap card "IEC: no renewal, no expiry ✓ · update every year, April–June, even with no change ✓ · not updated → deactivated (reactivated on updating)" [F3]
 
 N014a · Even with no change. Miss it, and her code is deactivated.
@@ -113,18 +114,18 @@ N022 · For an individual, at any amount. For a firm or company, if the remittan
 N023 · Who needn't declare? Many of you will remember a long exempt list from older books: samples, gifts. The new rules keep just one: a traveller's personal effects.
 > 1 C: trap card "long exempt list (old MD) ✗ superseded 1 Oct 2026 · traveller's personal effects: not an exporter ✓" [F7] · 2 N: "also gone with the old MD: EDF waiver limits (2 %; gems and jewellery ₹1 cr or 2 %) ✗ · status holders' free-of-cost limit is the FTP's own rule (later lesson)" [F14; A14 F29] (c4, book check S5)
 
-N024 · Pause check for chapter one. One. Who issues the I-E-C?
+N024 · Before the goods move, check yourself. One. Who issues the I-E-C?
 > 1 S: card "IEC issued by?" · H: 3 s
 
-N025 · D-G-F-T. Two, the twist. A company gets a remittance of rupees eight lakh for a service. Must it fill a separate E-D-F?
+N025 · D-G-F-T. Two, a small-ticket case. A company gets a remittance of rupees eight lakh for a service. Must it fill a separate E-D-F?
 > 1 N: "DGFT ✓" · H: 3 s
 
-N026 · No. Up to ten lakh, the payment details to the bank count as the E-D-F. [seriously] If you remember one thing from chapter one: D-G-F-T gives the code; R-B-I wants the full value declared.
+N026 · No. Up to ten lakh, the payment details to the bank count as the E-D-F. Two offices, two jobs: D-G-F-T gives the code; R-B-I wants the full value declared.
 > 1 N: "deemed EDF ✓" · 2 S: the road; chapter-one milestones dim to grey
 
 ## Chapter 2 · The money comes in
 
-N027 · Chapter two. First, from chapter one. At a port linked to Customs, which document is her E-D-F?
+N027 · Now the money comes in. But first: at a port linked to Customs, which document is her E-D-F?
 > 1 S: chapter title "2 · The money comes in" · H: 3 s
 
 N028 · The shipping bill. She ships. Now Hamburg pays. In which currency may Hamburg pay her?
@@ -160,18 +161,18 @@ N036 · And her shipping documents? Older books say: give them to the bank withi
 N037 · Every A-D bank must have that policy: documents, timelines, charges, on its website. And it can't charge her any fee or penalty when she's late on a rule.
 > 1 C: card "AD policy + SOP: documents · timelines · charges" · 2 N: "on its website · no charge or penalty for her regulatory delay" [F20]
 
-N038 · Pause check for chapter two. One. Nepal buys from her. In what currency?
+N038 · Follow the money. One. Nepal buys from her. In what currency?
 > 1 S: card "Nepal pays in?" · H: 3 s
 
-N039 · Rupees. Two, the twist. Her bank receives the dollars. When does it close the E-D-P-M-S entry: after a month, or at once?
+N039 · Rupees. Two, about timing. Her bank receives the dollars. When does it close the E-D-P-M-S entry: after a month, or at once?
 > 1 N: "INR ✓" · H: 3 s
 
-N040 · At once, with the credit. [seriously] If you remember one thing from chapter two: the money comes through the bank, and the bank checks before it credits.
+N040 · At once, with the credit. The flow is simple: the money comes through the bank, and the bank checks before it credits.
 > 1 N: "at the same time ✓" · 2 S: the road; chapter-two stretch dims to grey
 
 ## Chapter 3 · The realisation clock
 
-N041 · Chapter three. First, from chapter two. Older books said twenty-one days for documents. Who sets the timeline now?
+N041 · Now the clock. Older books said twenty-one days for documents. Who sets the timeline now?
 > 1 S: chapter title "3 · The realisation clock" · H: 3 s
 
 N042 · Her A-D bank, in its policy. Now, realisation. That means the money is received and brought into India. The full value, within a fixed time.
@@ -219,18 +220,18 @@ N056 · Many of you have fifteen in your notes. Cross it out. At our cut-off, it
 N057 · [lightly] So both groups were right. Just not in the same year.
 > 1 G: both opening buttons; "15" greys, "9" lights
 
-N058 · Pause check for chapter three. One. Software invoiced on the tenth of March, in dollars. Realise by?
+N058 · Run the clock yourself. One. Software invoiced on the tenth of March, in dollars. Realise by?
 > 1 S: card "software · invoice 10 Mar · USD" · H: 6 s
 
-N059 · The tenth of December. Two, the twist. Goods shipped to her warehouse in May, sold from it in August. From when do nine months run?
+N059 · The tenth of December. Two, goods parked abroad. Shipped to her warehouse in May, sold from it in August. From when do nine months run?
 > 1 N: "10 Dec ✓" · H: 3 s
 
-N060 · From August, the sale. [seriously] If you remember one thing from chapter three: nine months; twelve in rupees; her bank can extend.
+N060 · From August, the sale. The numbers to own: nine months; twelve in rupees; her bank can extend.
 > 1 N: "from the sale ✓" · 2 S: the clock; chapter-three stretch dims to grey
 
 ## Chapter 4 · EDPMS, and when the money doesn't come
 
-N061 · Chapter four. First, from chapter three. Who extends the realisation period?
+N061 · And when the money doesn't come? First, who extends the realisation period?
 > 1 S: chapter title "4 · EDPMS, and when the money doesn't come" · H: 3 s
 
 N062 · Her A-D bank. Now, how does R-B-I know if her money came? Through E-D-P-M-S, the Export Data Processing and Monitoring System.
@@ -284,13 +285,13 @@ N075 · Only against full advance, or an irrevocable L-C. R-B-I no longer needs 
 N076 · Exporters already on R-B-I's old caution list on the thirtieth of September twenty twenty-six stay on it until removed.
 > 1 N: "old caution list: names on it on 30 Sep 2026 stay till removed" [F18]
 
-N077 · Pause check for chapter four. One. A manual E-D-F reaches her bank. Days to enter it in E-D-P-M-S?
+N077 · The tracking system, tested. One. A manual E-D-F reaches her bank. Days to enter it in E-D-P-M-S?
 > 1 S: card "manual EDF → EDPMS in?" · H: 3 s
 
-N078 · Five working days. Two, the twist. Her bill is still inside the nine months, and she owes Hamburg's sister company for fabric. Set-off allowed?
+N078 · Five working days. Two, a set-off. Her bill is still inside the nine months, and she owes Hamburg's sister company for fabric. Allowed?
 > 1 N: "5 working days ✓" · H: 3 s
 
-N079 · Yes, group and associates, within the realisation period. [seriously] If you remember one thing from chapter four: every export stays open in E-D-P-M-S until her bank closes it.
+N079 · Yes, group and associates, within the realisation period. And remember who closes the loop: every export stays open in E-D-P-M-S until her bank closes it.
 > 1 N: "group ✓ · within the (extended) realisation period" · 2 S: the EDPMS screen; chapter-four lines dim to grey
 
 ## Close
@@ -304,7 +305,7 @@ N081 · The fifth of April next year: twelve months. Two. A shipping bill of rup
 N082 · Yes, up to ten lakh. Three. Unpaid a full year past the realisation deadline. How must she export now?
 > 1 N: "declaration ✓" · H: 6 s
 
-N083 · Full advance, or an irrevocable L-C. Now the map, from memory. First node: two regulators.
+N083 · Full advance, or an irrevocable L-C. Now walk the shipment again as a map. First node: two regulators.
 > 1 N: "advance or LC ✓" · 2 M: branch "Exporters: rules", new nodes "regulators · declare · receive · realise · EDPMS" empty · H: 4 s
 
 N084 · D-G-F-T and the I-E-C; R-B-I and the twenty twenty-six rules. Second node: declare.

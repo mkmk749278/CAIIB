@@ -7,34 +7,34 @@ videos running.
 | Video | Greeting (first words) | Goodbye (last words) |
 |---|---|---|
 | 00 | "Hello everyone, good evening, and welcome. This is the very first class…" | "Good night everyone, see you in the next class." |
-| A00 | "Hi everyone, good to see you. Welcome to the first real class of Module A." | "That's our class for today. Take care of yourselves, and I'll see you in the next one." |
-| A01 | "Hello, and welcome back. Last class, I left you with one question…" | "Well done today. Rest a little, and keep that counter in your head. I'll see you soon." |
-| A02 | "Good to have you here again. Settle in, and let's pick up where we stopped." | "That's it for today. Go well, and I'll see you in the next class." |
-| A03 | "Welcome, everyone. Calculators ready? Today we practise." | "Good work today. Keep the calculator close, and see you next class." |
+| A00 | "Hi everyone, good to see you. Welcome to the first real class of Module A." | "That's our class for today. Take care of yourselves, and come back fresh for the next one." |
+| A01 | "Hello, and welcome back. Last class, I left you with one question. At a forex counter, is the bank buying, or selling?" | "Well done today. Rest a little, and keep that counter in your head. I'll see you soon." |
+| A02 | "Good to have you here again. Settle in, and let's pick up where we stopped." | "That's it for today. Go well, and we'll pick up the thread soon." |
+| A03 | "Welcome, everyone. Calculators ready? Today we practise." | "Good work today. Keep that calculator close; your fingers learn faster than your notes." |
 | A04 | "Hello again, everyone. Good to see you back, calculator in hand." | "That's all for today. Practise one cross rate tonight. Until next class." |
-| A05 | "Hi, everyone. Calculator out, please; today we look a little ahead." | "Thank you for staying till the end. Keep that calendar in mind, and we'll meet again soon." |
+| A05 | "Hi, everyone. Today we look a little ahead, at rates for money that moves later." | "Thank you for staying till the end. Keep that calendar in mind, and we'll meet again soon." |
 | A06 | "Good to see you, everyone. Today, plans change, and we find out what it costs." | "That's the class. Go easy tonight, and we'll pick up the next one together." |
 | A07 | "Hello everyone, good evening, and welcome to the class." | "Okay, good night everyone, go and rest. See you in the next class." |
 | A08 | "Hi there, everyone. Today we follow the paper, not the goods." | "That's our class. Rest easy, and we'll follow the documents again next time." |
-| A09 | "Hello, everyone. Diaries open, please; today we count days." | "That's today's class. Count your days carefully, and I'll see you next time." |
-| A10 | "Here we are again, everyone. Today, no new rules; we use them." | "Well worked, everyone. Sleep on the case, and I'll see you next class." |
+| A09 | "Hello, everyone. Diaries open, please; today we count days." | "That's today's class. Count your days carefully; the calendar is where marks leak." |
+| A10 | "Here we are again, everyone. Today, no new rules; we use them." | "Well worked, everyone. Sleep on the case; it'll look simpler tomorrow." |
 | A11 | "Welcome back, everyone. Today we follow one shipment, from the first form to the last dollar." | "That's the export trail, start to end. Rest now, and I'll meet you in the next class." |
-| A11b | "Hi again, everyone. Keep a calculator near; today we lend to our exporter." | "That's export finance done for today. Well done, and I'll see you in the next class." |
-| A12 | "Hello, everyone. Today the money is late, and we find out who carries the risk." | "That's the full case, start to finish. Breathe out, and I'll see you in the next class." |
-| A13 | "Hi, everyone. Today we walk round the counter and stand with the importer." | "That's the importer's side, end to end. Get some rest, and I'll see you in the next class." |
-| A14 | "Hello, all of you. Today our exporter sells what she's owed, and we see who keeps the risk." | "That's the exporter's toolkit, complete. Look after yourselves, and I'll see you in the next class." |
-| A15 | "Welcome in, everyone. Today something goes wrong on purpose, and we find out who pays." | "That's risk, named and shared. Take it easy tonight, and I'll see you in the next class." |
-| A15b | "Glad you're here, everyone. Today we sit on the bank's side of the desk, and ask who protects the lender." | "That's the lender's safety net, and the bank behind our exports. Sleep well, and I'll see you in the next class." |
-| A16 | "Hi, friends. Tonight money leaves India, and we stand at the counter that lets it go." | "That's money out of India, by the rules. Switch off, rest up, and I'll see you in the next class." |
-| A16b | "Good to see you again. Same family as last class, bigger plans: money that owns things abroad." | "That's the rest of the remittance story. Rest your eyes now, and I'll see you in the next class." |
+| A11b | "Hi again, everyone. Keep a calculator near; today we lend to our exporter." | "That's export finance done for today. Well done; give the numbers a night to settle." |
+| A12 | "Hello, everyone. Today the money is late, and we find out who carries the risk." | "That's the full case, start to finish. Breathe out; you've just done the hardest sum in exports." |
+| A13 | "Hi, everyone. Today we walk round the counter and stand with the importer." | "That's the importer's side, end to end. Get some rest; the rates will feel familiar next time." |
+| A14 | "Hello, all of you. Today our exporter sells what she's owed, and we see who keeps the risk." | "That's the exporter's toolkit, complete. Look after yourselves; tomorrow, risk." |
+| A15 | "Welcome in, everyone. Today something goes wrong on purpose, and we find out who pays." | "That's risk, named and shared. Take it easy, and let the three owners sink in." |
+| A15b | "Glad you're here, everyone. Today we sit on the bank's side of the desk, and ask who protects the lender." | "That's the lender's safety net, and the bank behind our exports. Sleep well; trade finance is behind you." |
+| A16 | "Hi, friends. Tonight money leaves India, and we stand at the counter that lets it go." | "That's money out of India, by the rules. Switch off, rest up; the jar will still be there tomorrow." |
+| A16b | "Good to see you again. Same family as last class, bigger plans: money that owns things abroad." | "That's the rest of the remittance story. Rest your eyes now; next, money coming home from N-R-Is." |
 | A17 | "Welcome back to the desk, everyone. Today money comes home from abroad, and we sort it into four neat drawers." | "That's the four drawers and the homecoming drawer sorted. Put your notes away, rest up, and I'll meet you next class." |
-| A18 | "Good to see you back at the desk, everyone. Today we open two doors — FEMA and Income-tax — and settle N-R-I loans." | "That wraps up residency and N-R-I loans. Close the notebook, take a breather, and I'll see you next class." |
+| A18 | "Good to see you back at the desk, everyone. Today we open two doors — FEMA and Income-tax — and settle N-R-I loans." | "That wraps up residency and N-R-I loans. Close the notebook and take a breather; two doors, one person, you've got it." |
 | A19 | "Hello everyone, good to have your company again. Tonight we build the bridge for Indian companies borrowing from abroad." | "That finishes our bridge for overseas borrowing and receipts. Put the notebook away, rest well, and I'll meet you in the next class." |
-| A19c | "Hello again, class. The foreign money has landed; today we clear the paperwork at the bank desk." | "That's the paper trail cleared, form by form. Stretch your legs, sleep well, and I'll meet you in the next class." |
-| A20 (c2) | "Welcome to class, everyone. Today we step into a special financial zone right on Indian soil." | "That is our tour of the special zone complete. Close the map, rest well, and I will meet you in the next class." |
-| A21 (c3) | "Good evening, everyone. Tonight we leave the counter and meet the referees who write its rules." | "Every referee now has a clear job on your map. Give the notebook a rest tonight, and I will see you next class." |
-| A22 (c2) | "Hello everyone, glad to have you with me. Today, the courier envelope turns into data, and we see what really changes." | "That wraps up our final topic in this module. Step away from the screen, rest well, and I'll see you in the revision class." |
 | A19b | "Good day, everyone. Last class we crossed the borrowing bridge; today we take the equity lane." | "That's the equity lane mapped out. Rest well tonight, and I'll meet you in the next class." |
+| A19c | "Hello again, class. The foreign money has landed; today we clear the paperwork at the bank desk." | "That's the paper trail cleared, form by form. Stretch your legs, sleep well, and I'll meet you in the next class." |
+| A20 | "Welcome to class, everyone. Today we step into a special financial zone right on Indian soil." | "That is our tour of the special zone complete. Close the map, rest well, and I will meet you in the next class." |
+| A21 | "Good evening, everyone. Tonight we leave the counter and meet the referees who write its rules." | "Every referee now has a clear job on your map. Give the notebook a rest; the players will feel familiar from here on." |
+| A22 | "Hello everyone, glad to have you with me. Today, the courier envelope turns into data, and we see what really changes." | "That wraps up our final topic in this module. Step away from the screen, rest well, and I'll see you in the revision class." |
 
 Note: 00 and A07 are close to each other (both "good evening … good night"). They are not neighbours in the course
 order, so they stand; change A07's lines if it is ever re-voiced.
@@ -58,14 +58,14 @@ order, so they stand; change A07's lines if it is ever re-voiced.
 
 | Video | Greeting (first words) | Goodbye (last words) |
 |---|---|---|
-| C01 (draft) | "Hello everyone, and welcome to the trading floor. Today we begin treasury management, starting with why three desks became one." | "Desk closed for today. Stretch, switch off, and I will meet you in the next class." |
-| C01b (draft) | "Good to have you back at the trading desk. Last class we saw why treasury earns; today we see how it is controlled." | "That is the dealing room mapped and guarded. Put the calculator aside, get some rest, and I will meet you next class." |
-| C04 | "Nice to see you all again. Today we count how much of every deposit a bank must set aside before it lends." | "That is reserves and monetary policy clear in your head. Let those two scoops sink in tonight, and I will see you next class." |
+| C01 | "Hello everyone, and welcome to the trading floor. Today we begin treasury management, starting with why three desks became one." | "Desk closed for today. Stretch, switch off, and I will meet you in the next class." |
+| C01b | "Good to have you back at the trading desk. Last class we saw why treasury earns; today we see how it is controlled." | "That is the dealing room mapped and guarded. Put the calculator aside, get some rest, and I will meet you next class." |
+| C02 | "Good evening, everyone. Today we walk the money-market ladder, one rung at a time." | "That's the money-market shelf, rung by rung. Rest your pen, and I'll meet you in the next class." |
+| C02b | "Good to have you with me today. Keep your pen and calculator handy; tonight we step inside RBI's liquidity desk." | "That completes the corridor, global links, and benchmarks. Close the notebook for tonight, and I'll meet you in the next class." |
+| C03 | "Welcome in, everyone. Today the government borrows from us, one auction at a time." | "Your auction board and discount bar are set. Close your calculator, take a breather, and I will meet you next class." |
+| C04 | "Nice to see you all again. Today we count how much of every deposit a bank must set aside before it lends." | "That closes reserves and monetary policy. Take a breath, and bring the three-hundred-crore question with you." |
+| C04b | "Hello, everyone. Settle in with your notebook; tonight we trace the pipes that carry India's money and bonds." | "Every rupee and every bond now has its pipe. Pour yourself some tea, and I'll catch you in the next class." |
 | C05 | "Back again, everyone, and right on time. Today a loan you can sell turns into a price, and your calculator does the work." | "From coupon to curve, the bond book is open. Get some fresh air, and we'll measure its risk in the next class." |
-| C02 (draft) | "Good evening, everyone. Notebook open, calculator ready; tonight we walk the money-market ladder, one rung at a time." | "That's the money-market shelf, rung by rung. Rest your pen, and I'll meet you in the next class." |
-| C02b (draft) | "Good to have you with me today. Keep your pen and calculator handy; tonight we step inside RBI's liquidity desk." | "That completes the corridor, global links, and benchmarks. Close the notebook for tonight, and I'll meet you in the next class." |
-| C03 (draft) | "Welcome in, everyone. Today the government borrows from us, one auction at a time, so keep your basic calculator out." | "Your auction board and discount bar are set. Close your calculator, take a breather, and I will meet you next class." |
-| C04b (draft) | "Hello, everyone. Settle in with your notebook; tonight we trace the pipes that carry India's money and bonds." | "Every rupee and every bond now has its pipe. Pour yourself some tea, and I'll catch you in the next class." |
 | C06 | "Lovely to see you all. Last class we priced a bond; today we find out how far that price can swing." | "That's bond risk, measured in years and in rupees. Enjoy a quiet break, and we'll meet the people who set the limits next class." |
 | C07 | "Right, everyone, let's begin. A bond book can lose money fast; today we meet the people and the numbers that stop it." | "And that's the fence around the desk, built and watched. Let it settle tonight; next class, the bank starts using derivatives." |
 | C08 | "Okay, everyone, let's get going. Last class ended on a promise: today the bank starts using derivatives." | "Both sides of the see-saw now sit on your map. Well done for staying the course; next, we swap the risk." |

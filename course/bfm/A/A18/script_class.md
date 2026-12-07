@@ -11,6 +11,7 @@
 * Not in this lesson: NRE/NRO/FCNR(B)/SNRR/RFC drawer tables and FCNR(B) interest math (A17); LRS rupee loans from resident relatives (A16b); ECBs by companies (A13).
 * Length (c4): 1,990 spoken words + ~2.7 min of holds ≈ 15.5 min (cut first if a take runs long: N067–N068, then N078–N079).
 * Cue sheet: S scene · N note · G glow · M map · C card · B board mark · H hold. Stable picture: two doors ("Door 1 · FEMA" in blue, "Door 2 · Income-tax 2025" in amber) beside A17's four-drawer cabinet.
+* Sameness pass (2026-12-07, owner: "sameness is the main problem"): 20 template lines reworded in this lesson's own words (lesson_spec "Natural, not a template"); no fact, number or line id changed.
 
 ---
 
@@ -20,7 +21,7 @@
 N001 · [warmly] Good to see you back at the desk, everyone. Today we open two doors — FEMA and Income-tax — and settle N-R-I loans.
 > 1 S: notebook page; opening rule-version card "as at 31 December 2026" · 2 N: title "A18 · Residency & NRI Loans"
 
-N002 · Basic calculator ready. First, last class's homework: twenty-five thousand dollars in F-C-N-R-B for three-sixty-five days at four percent. Total interest?
+N002 · Homework first: twenty-five thousand dollars in F-C-N-R-B for three-sixty-five days at four percent. Total interest?
 > 1 S: A17 homework card "USD 25,000 · 365d · 4.00%" · H: 4 s
 
 N003 · One thousand twenty-four dollars and forty-five cents, maturity twenty-six thousand twenty-four point four five. And from two classes back: the L-R-S limit for a year?
@@ -29,7 +30,7 @@ N003 · One thousand twenty-four dollars and forty-five cents, maturity twenty-s
 N004 · Two hundred fifty thousand dollars per financial year. Today matters: papers from twenty twenty-three to twenty twenty-six asked these loans, and several N-R-I cases.
 > 1 N: "USD 250,000/FY ✓" · 2 C: Importance Map badge "RNOR · Deemed Resident · NRI Loans"
 
-N005 · Stay with me, and you will classify any returning N-R-I under both laws and answer every deposit-loan and housing-loan trap.
+N005 · By the end, you will classify any returning N-R-I under both laws and answer every deposit-loan and housing-loan trap.
 > 1 S: two doors appear: "Door 1 · FEMA" and "Door 2 · Income-tax 2025"
 
 
@@ -41,13 +42,13 @@ N006 · Meet Vikram, an Indian engineer in London for six years. Illustrative. H
 N007 · He walks into your branch with an N-R-E deposit and asks: "Am I resident today? And can I keep my N-R-E account till March?"
 > 1 S: branch counter; two buttons: "Resident under BOTH laws" · "Resident under FEMA only" · H: 3 s
 
-N008 · Lock your answer. Many assume FEMA and Income-tax give the same verdict. Let's open Door one and Door two to see why they don't.
+N008 · Pick one. Do FEMA and Income-tax give the same verdict? Let's open Door one and Door two to see why they don't.
 > 1 G: both buttons pulse once
 
 
 ## Chapter 1 · Door one: FEMA residency
 
-N009 · Chapter one: Door one, FEMA section two-v. The base rule looks backwards: more than one-eighty-two days in India during the preceding financial year.
+N009 · Door one, FEMA section two-v. The base rule looks backwards: more than one-eighty-two days in India during the preceding financial year.
 > 1 S: chapter title "1 · FEMA Residency" · 2 N: "FEMA s. 2(v): >182d in PRIOR FY + intention" [F1]
 
 N010 · Many think "one-eighty-two days" settles FEMA residency. Wrong. Two intention limbs override the day count immediately, going out and coming in.
@@ -71,22 +72,22 @@ N015 · Now the tourist trap. A non-resident visits India for two hundred days o
 N016 · Still non-resident! Without intention to stay for an uncertain period, even two hundred days keeps you non-resident under FEMA. The onus of proof is yours.
 > 1 B: box "Temporary/tourist visit = NR even >182d" [F4]
 
-N017 · Pause check. One: which year does FEMA's base one-eighty-two-day count examine — current or preceding?
+N017 · Door one, tested. One: which year does FEMA's base one-eighty-two-day count examine, current or preceding?
 > 1 S: pause card "Ch 1 Check" · H: 3 s
 
 N018 · Preceding financial year. Two: does a foreign national staying two hundred days on a tourist visa become a FEMA resident?
 > 1 N: "prior FY ✓" · H: 3 s
 
-N019 · No, no uncertain-period intention. Three, the twist: Vikram returns permanently on one November. When must his N-R-O redesignate?
+N019 · No, no uncertain-period intention. Three, the return date: Vikram returns permanently on one November. When must his N-R-O redesignate?
 > 1 N: "stays NR ✓" · H: 3 s
 
-N020 · Immediately on return. One thing from Chapter one: FEMA tests prior-year days plus intention — leaving or returning permanently flips status on Day one.
+N020 · Immediately on return. So FEMA tests prior-year days plus intention: leaving or returning permanently flips status on Day one.
 > 1 N: "immediately ✓" · 2 S: Door 1 notes dim to grey
 
 
 ## Chapter 2 · Door two: Income-tax Act, 2025 residency
 
-N021 · Chapter two: Door two, the Income-tax Act, twenty twenty-five. Recall first: under FEMA, who carries the onus of proving residential status?
+N021 · Door two, the Income-tax Act, twenty twenty-five. A FEMA warm-up first: who carries the onus of proving residential status?
 > 1 S: chapter title "2 · Income-tax 2025 Residency" · H: 3 s
 
 N022 · The individual. From one April twenty twenty-six, the Income-tax Act, twenty twenty-five replaced "previous year" with one clean term: "tax year", section three-one.
@@ -131,22 +132,22 @@ N034 · Count Vikram's days from one November to thirty-one March: thirty plus t
 N035 · One-fifty-one is below one-eighty-two, and Vikram stayed only one-twenty days in four prior years. Under Income-tax he is Non-Resident — while FEMA resident!
 > 1 B: box "Vikram 2026-27: FEMA Resident · IT Non-Resident!" [F22]
 
-N036 · Pause check. One: new section number for Deemed Resident under the Income-tax Act, twenty twenty-five?
+N036 · Door two, tested. One: new section number for Deemed Resident under the Income-tax Act, twenty twenty-five?
 > 1 S: pause card "Ch 2 Check" · H: 3 s
 
 N037 · Section six-seven. Two: what Indian-source income threshold triggers Deemed Resident?
 > 1 N: "s. 6(7) ✓" · H: 3 s
 
-N038 · Exceeding fifteen lakh rupees. Three, the twist: is a Deemed Resident taxed on all global income as an R-O-R?
+N038 · Exceeding fifteen lakh rupees. Three, the one that fools most: is a Deemed Resident taxed on all global income as an R-O-R?
 > 1 N: "> ₹15 lakh ✓" · H: 3 s
 
-N039 · No — automatically R-N-O-R under section six-thirteen-c! One thing from Chapter two: Income-tax counts current tax-year days; Deemed Residents and high-income one-twenty-day visitors are R-N-O-R.
+N039 · No, automatically R-N-O-R under section six-thirteen-c. Door two's logic: Income-tax counts current tax-year days; Deemed Residents and high-income one-twenty-day visitors are R-N-O-R.
 > 1 N: "RNOR u/s 6(13)(c) ✓" · 2 S: Door 2 notes dim to grey
 
 
 ## Chapter 3 · Loans to NRIs: against deposits and for housing
 
-N040 · Chapter three: loans to N-R-Is. Recall first: how many days in seven preceding years keeps a returning N-R-I in R-N-O-R?
+N040 · Now loans to N-R-Is. But first: how many days in seven preceding years keeps a returning N-R-I in R-N-O-R?
 > 1 S: chapter title "3 · Loans to NRIs (A3.7 & A3.8)" · H: 3 s
 
 N041 · Seven-twenty-nine days or less. Loans against N-R-E and F-C-N-R-B in India carry no regulatory ceiling, covering fund and non-fund facilities with usual margin.
@@ -197,13 +198,13 @@ N055 · Security is equitable mortgage of the property. Four repayment sources: 
 N056 · Employer staff housing loans to N-R-I staff credit to N-R-O and allow repayment only via inward remittance or N-R-E, N-R-O, or F-C-N-R-B.
 > 1 N: "Staff loan: credit NRO · repay inward/NRE/NRO/FCNR only" [F20]
 
-N057 · Pause check. One: can a pledged F-C-N-R-B deposit be broken early while the loan is active?
+N057 · Loans, tested. One: can a pledged F-C-N-R-B deposit be broken early while the loan is active?
 > 1 S: pause card "Ch 3 Check" · H: 3 s
 
 N058 · No, premature withdrawal is barred. Two: can an N-R-I pay housing loan E-M-Is from rent earned on that flat?
 > 1 N: "barred ✓" · H: 3 s
 
-N059 · Yes, expressly permitted! Three, the twist: can a bank's London branch lend pounds against an N-R-O deposit in Mumbai?
+N059 · Yes, expressly permitted. Three, across borders: can a bank's London branch lend pounds against an N-R-O deposit in Mumbai?
 > 1 N: "yes ✓" · H: 3 s
 
 N060 · Never against N-R-O. Remember: deposit loans stay in India with no early break; housing loans match resident L-T-V and accept rent as repayment.
@@ -212,7 +213,7 @@ N060 · Never against N-R-O. Remember: deposit loans stay in India with no early
 
 ## Chapter 4 · Property and other N-R-I doors
 
-N060a · Chapter four. Recall first: can an N-R-I buy a farm house?
+N060a · Property next. Can an N-R-I buy a farm house?
 > 1 S: chapter title "4 · Property and other NRI doors" · H: 3 s
 
 N060b · No. He may buy any property except agricultural land, plantations and farm houses, from a resident or another N-R-I or O-C-I. Paid by inward remittance or a non-resident account; never traveller's cheques or currency notes.
@@ -242,10 +243,10 @@ N060i · Capital in a firm or proprietorship? Non-repatriation only, and never i
 N060j · And three don'ts: no new P-P-F account, no buying farmland, no trading in T-D-Rs.
 > 1 C: trap card "NRI ✗: new PPF · buy agri land · TDR trading" [F32]
 
-N060k · Pause check. One: can an O-C-I inherit a coffee plantation?
+N060k · Property, tested. One: can an O-C-I inherit a coffee plantation?
 > 1 S: card "OCI inherits a plantation?" · H: 3 s
 
-N060l · Yes; inheritance has no list. Two, the twist: Vikram sells three flats, all bought with N-R-E money. Proceeds of how many can go abroad this way?
+N060l · Yes; inheritance has no list. Two, counting flats: Vikram sells three flats, all bought with N-R-E money. Proceeds of how many can go abroad this way?
 > 1 N: "yes ✓" · H: 5 s
 
 N060m · Two. The third goes through N-R-O, within one million dollars. Remember: buy anything but farmland; repatriate forex-funded sales, two homes at most.
@@ -253,7 +254,7 @@ N060m · Two. The third goes through N-R-O, within one million dollars. Remember
 
 ## Chapter 5 · Case study: Vikram returns from London (5 questions)
 
-N061 · Chapter five: a five-question exam case on Vikram. Recall first: can housing loan proceeds be credited into an N-R-E account?
+N061 · Now a five-question exam case on Vikram. Warm-up: can housing loan proceeds be credited into an N-R-E account?
 > 1 S: chapter title "5 · Case Study: Vikram" · H: 3 s
 
 N062 · Never. Vikram's profile: Indian citizen, abroad six years, returns one November twenty twenty-six, one-fifty-one days in India, twenty lakh Indian consulting income.
@@ -271,7 +272,7 @@ N065 · Question two: Vikram pays UK tax for twenty twenty-six-twenty-seven. Wha
 N066 · Non-Resident! One-fifty-one days is under one-eighty-two, and one-twenty prior days is under three-sixty-five. Since he is liable to UK tax, Deemed Resident does not trigger.
 > 1 N: "Q2: IT Non-Resident (151<182, 120<365, liable in UK) ✓" [F6, F9, F22]
 
-N067 · Question three, the twist: suppose instead he moved from tax-free Dubai with twenty lakh Indian income and zero days in India. Status now?
+N067 · Question three changes his story: suppose he moved from tax-free Dubai with twenty lakh Indian income and zero days in India. Status now?
 > 1 S: "Q3: Dubai (no tax) + ₹20L Indian income?" · H: 4 s
 
 N068 · Deemed Resident under section six-seven — and therefore automatically R-N-O-R under section six-thirteen-c! His Dubai salary stays untaxed in India.
@@ -319,7 +320,7 @@ N080 · Homework: calculate the max housing loan and margin on a twenty-eight-la
 N081 · Next class: how foreign money actually travels between banks — Nostro, Vostro, Loro, and SWIFT.
 > 1 S: card face down "A19"
 
-N082 · [warmly] That wraps up residency and N-R-I loans. Close the notebook, take a breather, and I'll see you next class.
+N082 · [warmly] That wraps up residency and N-R-I loans. Close the notebook and take a breather; two doors, one person, you've got it.
 > 1 S: notebook light dims
 
 

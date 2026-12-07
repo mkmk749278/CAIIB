@@ -39,6 +39,7 @@
 - **Cue sheet**: S scene · N note · G glow · M map · C card · B board mark · H hold. Picture: A01's bank counter,
   **red side** "bank sells" now facing us; the import road (A11's export road mirrored: goods come in, money goes out);
   a calendar strip; IDPMS drawn as a two-pan scale (payments on one pan, bills of entry on the other).
+* Sameness pass (2026-12-07, owner: "sameness is the main problem"): 19 template lines reworded in this lesson's own words (lesson_spec "Natural, not a template"); no fact, number or line id changed.
 
 ---
 
@@ -76,7 +77,7 @@ N008a · Keep your answer; chapter three settles it.
 
 ## Chapter 1 · The rules for paying
 
-N009 · Chapter one. From the first of October twenty twenty-six, imports follow the same new regulations you met for exports.
+N009 · From the first of October twenty twenty-six, imports follow the same new regulations you met for exports.
 > 1 S: chapter title "1 · The rules for paying" · 2 C: card "FEM (Export and Import of Goods and Services) Regulations 2026 · in force 1 Oct 2026 · Import MD + 71 circulars superseded" [F1]
 
 N010 · Two checks first. Does the hospital have an I-E-C? And under the Foreign Trade Policy, is the machine free, restricted or prohibited?
@@ -97,7 +98,7 @@ N012a · One special route. Payments to members of the Asian Clearing Union, nei
 N012b · Its units: A-C-U Dollar, Euro and Yen. The Euro is suspended.
 > 1 C: card "ACU Dollar · ACU Euro (suspended since 1 Jul 2016) · ACU Yen (from 2020) · no 'ACU rupee'" [F4]
 
-N013 · How long may the hospital take to pay? Some of you say six months from shipment. Others, whatever the contract says.
+N013 · How long may the hospital take to pay? Six months from shipment, as old notes say? Or whatever the contract says?
 > 1 S: two buttons "6 months from shipment" · "the contract" · H: 3 s
 
 N014 · Today, the contract. The bank follows up, and may extend the time if the reasons are good.
@@ -130,18 +131,18 @@ N020 · Second, if the goods never come, the importer must bring the advance bac
 N020a · If it doesn't, every future advance needs a standby L-C or a guarantee from a reputed bank abroad.
 > 1 N: "not repatriated → future advances only against an SBLC / guarantee of an international bank (or an AD's, against its counter-guarantee)" [F10]
 
-N021 · Pause check for chapter one. One. Who decides today how long the hospital may take to pay?
+N021 · Paying rules, tested. One. Who decides today how long the hospital may take to pay?
 > 1 S: card "time to pay?" · H: 3 s
 
-N021a · The contract, and the bank may extend it. Two, the twist. An ordinary trader wants to pay for gold in advance. Yes or no?
+N021a · The contract, and the bank may extend it. Two, the gold exception. An ordinary trader wants to pay for gold in advance. Yes or no?
 > 1 N: "contract + AD ✓" · H: 3 s
 
-N022 · No. [seriously] If you remember one thing from chapter one: the old fixed numbers are gone; the contract and the bank's policy decide.
+N022 · No. The shift to remember: the old fixed numbers are gone; the contract and the bank's policy decide.
 > 1 N: "no: gold advance only via IIBX for qualified jewellers ✓" · 2 S: chapter-one parts dim to grey
 
 ## Chapter 2 · Retiring the bill
 
-N023 · Chapter two. First, from chapter one. A payment to a supplier in Sri Lanka goes through which route?
+N023 · Now the routes and the rates. First, a payment to a supplier in Sri Lanka goes through which route?
 > 1 S: chapter title "2 · Retiring the bill" · H: 3 s
 
 N024 · The A-C-U. Now the spare coils. They come under a sight L-C, and the bill is fifty thousand dollars.
@@ -210,18 +211,18 @@ N041 · Thirty-eight thousand seven hundred twenty-three rupees thirty-six paise
 N042 · A loan against the coils? Pledge: the bank holds them. Hypothecation: the hospital keeps them; the bank has a charge.
 > 1 C: card "pledge = possession with the bank · hypothecation = charge, possession with the borrower" [F31]
 
-N043 · Pause check for chapter two. One. Retiring an import bill, no forward. Which rate?
+N043 · Rates on the import side. One. Retiring an import bill, no forward. Which rate?
 > 1 S: card "retirement rate?" · H: 3 s
 
-N043a · Bill selling. Two, the twist. The hospital had a forward. The bill is crystallised. Which rate?
+N043a · Bill selling. Two, with a hedge. The hospital had a forward. The bill is crystallised. Which rate?
 > 1 N: "bill selling ✓" · H: 3 s
 
-N044 · The forward rate. [seriously] If you remember one thing from chapter two: on the import side, the bank sells.
+N044 · The forward rate. Flip the export picture: on the import side, the bank sells.
 > 1 N: "forward rate: retirement or crystallisation, whichever first ✓ [F23]" · 2 S: chapter-two parts dim to grey
 
 ## Chapter 3 · Trade credit
 
-N045 · Chapter three. First, from chapter two. Does an import bill flip its rate on crystallisation?
+N045 · Credit next. But first, does an import bill flip its rate on crystallisation?
 > 1 S: chapter title "3 · Trade credit" · H: 3 s
 
 N046 · No. Now, our two offers. Credit for an import is called trade credit. It comes in two kinds.
@@ -275,18 +276,18 @@ N056a · Security? An Indian bank may give a guarantee, within the credit's amou
 N057 · Don't mix it with EXIM Bank's buyer's credit: that lends to a foreign buyer of Indian exports.
 > 1 C: trap card "import buyers' credit (lends to the Indian importer) ≠ EXIM Bank buyer's credit (lends to an overseas buyer of Indian exports)" [Leads]
 
-N058 · Pause check for chapter three. One. Raw material, a ninety-day operating cycle. The longest trade credit?
+N058 · Trade credit, tested. One. Raw material, a ninety-day operating cycle. The longest trade credit?
 > 1 S: card "non-capital · operating cycle 90 days" · H: 3 s
 
-N058a · Ninety days: the lesser of a year and the cycle. Two, the twist. May the bank issue a letter of comfort for it?
+N058a · Ninety days: the lesser of a year and the cycle. Two, the banned paper. May the bank issue a letter of comfort for it?
 > 1 N: "90 days ✓" · H: 3 s
 
-N059 · No. [seriously] If you remember one thing from chapter three: supplier waits, suppliers' credit; bank lends, buyers' credit.
+N059 · No. The two names in one line: supplier waits, suppliers' credit; bank lends, buyers' credit.
 > 1 N: "LoC ✗ ✓" · 2 S: chapter-three parts dim to grey
 
 ## Chapter 4 · Proof of import: IDPMS
 
-N060 · Chapter four. First, from chapter three. Up to how many years is trade credit not an E-C-B?
+N060 · Finally, proof that goods arrived. Up to how many years is trade credit not an E-C-B?
 > 1 S: chapter title "4 · Proof of import: IDPMS" · H: 3 s
 
 N061 · Three. Now, money has left India. How does the bank know the machine really arrived?
@@ -322,13 +323,13 @@ N068 · Last, merchanting. An Indian trader buys in Dubai and sells to Kenya; th
 N068a · Payment out and payment in: within six months. The bank closes both E-D-P-M-S and I-D-P-M-S.
 > 1 C: card "merchanting: outward ↔ inward ≤ 6 months (AD may extend) · pay only the seller, receive only from the buyer · both EDPMS and IDPMS closed" [F30]
 
-N069 · Pause check for chapter four. One. What's the proof of import for goods?
+N069 · Proof of import, tested. One. What's the proof for goods?
 > 1 S: card "proof of import?" · H: 3 s
 
-N069a · The bill of entry. Two, the twist. A bill of entry for eight lakh rupees. How can the entry close?
+N069a · The bill of entry. Two, a small one. A bill of entry for eight lakh rupees. How can the entry close?
 > 1 N: "bill of entry ✓" · H: 3 s
 
-N070 · On the importer's declaration. [seriously] If you remember one thing from chapter four: no money out without a bill of entry to match it.
+N070 · On the importer's declaration. The principle: no money out without a bill of entry to match it.
 > 1 N: "importer's declaration ✓ (≤ ₹10 lakh)" · 2 S: chapter-four parts dim to grey
 
 ## Close
@@ -342,7 +343,7 @@ N072 · Bill selling. Two. The Frankfurt loan for the M-R-I: what kind of credit
 N073 · Buyers' credit. Three. An ordinary trader wants to pay for silver in advance?
 > 1 N: "buyers' credit ✓" · H: 6 s
 
-N074 · Not allowed. Now the map, from memory. First node: paying rules.
+N074 · Not allowed. Now map the importer's side from your own memory. First node: paying rules.
 > 1 N: "no advance for gold or silver (IIBX exception) ✓" · 2 M: branch "Importers", nodes "paying rules · retiring the bill · trade credit · IDPMS" empty (amber) · H: 4 s
 
 N075 · The contract; advances on the bank's policy; no gold advance outside the I-I-B-X. Second node: retiring the bill.
@@ -363,5 +364,5 @@ N079 · Homework. On crystallisation day, bill selling is eighty-six point two. 
 N080 · Next class, our exporter sells her bills outright. Factoring and forfaiting. Who carries the risk then?
 > 1 S: card face down "A14"
 
-N081 · [warmly] That's the importer's side, end to end. Get some rest, and I'll see you in the next class.
+N081 · [warmly] That's the importer's side, end to end. Get some rest; the rates will feel familiar next time.
 > 1 S: the counter turns back; lights dim

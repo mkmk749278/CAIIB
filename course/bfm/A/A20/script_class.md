@@ -11,7 +11,7 @@
 * Not in this video: Full ECB 2026 rules (three classes back); FDI/FPI routes and FIRMS/FLAIR reporting (previous two classes); full FEMA history, 2026 AD categories, and FEDAI rules (next class); full FERR computation (Module C).
 * Length (c3): 1735 spoken words in 105 lines + 79 s of holds ≈ 12.9 min at 150 wpm.
 * Cue sheet: S scene · N note · G glow · M map · C card · B board mark · H hold. Stable picture: India map with an island carved inside Gujarat ringed by a dollar fence (IFSC SEZ), business-line shops inside the fence, and four domestic regulator badges merging into one IFSCA badge.
-
+* Sameness pass (2026-12-07, owner: "sameness is the main problem"): 12 template lines reworded in this lesson's own words (lesson_spec "Natural, not a template"); no fact, number or line id changed.
 
 ---
 
@@ -20,13 +20,13 @@
 N001 · [warmly] Welcome to class, everyone. Today we step into a special financial zone right on Indian soil.
 > 0 C: rule-version card (as at 31 Dec 2026) · 1 S: notebook page; title "IFSC, GIFT City, IBUs, IFSCA"
 
-N002 · Calculator ready. Last class's homework: eight crore allotment, Form F-C-G-P-R nine months late. What is the late fee?
+N002 · Last class's homework: eight crore allotment, Form F-C-G-P-R nine months late. What is the late fee?
 > 1 S: homework card "A = ₹8 crore · delay = 9 months (n = 0.75) · LSF?" · H: 4 s
 
 N003 · Variable fee is fifteen thousand, plus seven thousand five hundred fixed: twenty-two thousand five hundred rupees.
 > 1 N: "LSF = ₹7,500 + ₹15,000 = ₹22,500 ✓" [F42]
 
-N004 · Quick recall from three classes back: under twenty twenty-six E-C-B rules, what is the standard minimum average maturity?
+N004 · And from three classes back: under twenty twenty-six E-C-B rules, what is the standard minimum average maturity?
 > 1 S: recall card "2026 ECB standard minimum average maturity?" · H: 3 s
 
 N005 · Three years, with one to three years allowed for manufacturing borrowers under conditions.
@@ -62,7 +62,7 @@ N012 · Under Section eighteen of the S-E-Z Act, two thousand five, Government a
 N013 · Under FEMA's I-F-S-C regulations, every permitted I-F-S-C financial institution is treated as a person resident outside India.
 > 1 N: "FEMA 339/2015 Reg 3: IFSC unit = person resident outside India" [F2] · B: box "resident outside India"
 
-N014 · Many of you think an I-F-S-C sits outside India for every Indian law.
+N014 · An I-F-S-C sits outside India for every Indian law? Not quite.
 > 1 C: misconception card "Outside India for all laws?"
 
 N015 · Not true. It is non-resident only for FEMA; domestic Indian laws still apply unless specifically exempted.
@@ -104,7 +104,7 @@ N025 · Non-residents pay no capital gains tax on specified securities traded on
 N027 · Trades on I-F-S-C exchanges in foreign currency carry no securities or commodities transaction tax.
 > 1 N: "0% STT / CTT on IFSC exchange trades" [F12]
 
-N028 · Pause check for Chapter one. Question one: how many I-F-S-Cs may Government approve inside one S-E-Z?
+N028 · The island, tested. Question one: how many I-F-S-Cs may Government approve inside one S-E-Z?
 > 1 S: pause card "Ch 1 Check · Q1: Max IFSCs per SEZ?" · H: 3 s
 
 N029 · Only one, under Section eighteen of the S-E-Z Act, two thousand five.
@@ -116,19 +116,19 @@ N030 · Question two: does non-resident status under FEMA exempt an I-F-S-C unit
 N031 · No, domestic laws still apply unless specifically exempted.
 > 1 N: "Q2: No — domestic laws apply unless exempted ✓" [F4]
 
-N032 · One thing to remember: an I-F-S-C is a non-resident dollar island for FEMA inside an Indian S-E-Z.
+N032 · The one-line picture: an I-F-S-C is a non-resident dollar island for FEMA inside an Indian S-E-Z.
 > 1 B: underline "non-resident dollar island for FEMA"
 
 
 ## Chapter 2 · IFSCA and the Regulatory Framework
 
-N033 · Quick recall from Chapter one: in what year was GIFT City I-F-S-C notified and operationalised?
+N033 · Who regulates the island? First, in what year was GIFT City I-F-S-C notified and operationalised?
 > 1 S: recall card "GIFT IFSC operational year?" · H: 3 s
 
 N034 · Twenty fifteen, not twenty nineteen. Now let us answer Deccan Bank's regulator question.
 > 1 N: "2015 ✓" [F6]
 
-N035 · Many of you think R-B-I still licenses and regulates an Indian bank's GIFT City unit.
+N035 · Does R-B-I still license and regulate an Indian bank's GIFT City unit?
 > 1 C: misconception card "Does RBI license & regulate IBUs?"
 
 N036 · That ended in twenty twenty. Today one unified regulator governs I-F-S-Cs: the International Financial Services Centres Authority, or I-F-S-C-A.
@@ -164,7 +164,7 @@ N045 · Older rules said no deposit insurance at all. Today I-F-S-C-A says they 
 N046 · Also, R-B-I's Banking Ombudsman does not cover I-B-Us, and I-B-U loans are excluded from Priority Sector Lending.
 > 1 N: "No Banking Ombudsman · Excluded from PSL" [F20]
 
-N047 · Pause check for Chapter two. Question one: which four domestic regulators did I-F-S-C-A replace inside the I-F-S-C?
+N047 · The regulator, tested. Question one: which four domestic regulators did I-F-S-C-A replace inside the I-F-S-C?
 > 1 S: pause card "Ch 2 Check · Q1: Four regulators replaced by IFSCA?" · H: 4 s
 
 N048 · R-B-I, S-E-B-I, I-R-D-A-I, and P-F-R-D-A, from October twenty twenty.
@@ -176,7 +176,7 @@ N049 · Question two: if an I-B-U faces a dollar liquidity crunch, can it borrow
 N050 · No. Lender of last resort support is not available; the parent bank supports it.
 > 1 N: "Q2: No LOLR from RBI ✓" [F18]
 
-N051 · One thing to remember: inside GIFT City, I-F-S-C-A is sole regulator, A-M-L applies, and no R-B-I liquidity support.
+N051 · So inside GIFT City: I-F-S-C-A is sole regulator, A-M-L applies, and no R-B-I liquidity support.
 > 1 B: underline "sole regulator · AML · no LOLR"
 
 
@@ -261,7 +261,7 @@ N075 · Permitted business includes E-C-Bs, trade finance, factoring, forfaiting
 N076 · Deals with residents in India are allowed only where FEMA permits.
 > 1 N: "Residents: only where FEMA permits" [F35]
 
-N077 · Pause check for Chapter three. Question one: minimum capital for an I-B-U versus an I-B-C?
+N077 · The banking unit, tested. Question one: minimum capital for an I-B-U versus an I-B-C?
 > 1 S: pause card "Ch 3 Check · Q1: Min capital IBU vs IBC?" · H: 3 s
 
 N078 · Twenty million dollars at parent level for an I-B-U, and fifty million for an I-B-C.
@@ -273,7 +273,7 @@ N079 · Question two: can Deccan Bank's I-B-U take cash from Meera or lend in Mu
 N080 · Neither: cash is banned, and I-B-Us are ring-fenced from domestic money markets.
 > 1 N: "Q2: Both prohibited ✓" [F31, F32]
 
-N081 · One thing to remember: twenty million parent capital, three percent R-D-R-R, and cashless ring-fencing define an I-B-U.
+N081 · Three numbers define an I-B-U: twenty million parent capital, three percent R-D-R-R, and cashless ring-fencing.
 > 1 B: underline "USD 20M · 3% RDRR · cashless ring-fencing"
 
 
@@ -312,7 +312,7 @@ N091 · October twenty twenty-five: exporters with an I-F-S-C foreign-currency a
 N092 · October twenty twenty-six: A-D Category-One banks with an I-B-U may offer rupee non-deliverable derivatives to non-residents only for hedging.
 > 1 N: "12 Oct 2026 (Cir 27): INR NDDCs to non-residents by AD-I with IBU = HEDGING ONLY" [F41] · B: box "HEDGING ONLY"
 
-N093 · Pause check for Chapter four. Question one: maximum aggregate N-R-I and O-C-I corpus in a GIFT City F-P-I?
+N093 · Funds and markets, tested. Question one: maximum aggregate N-R-I and O-C-I corpus in a GIFT City F-P-I?
 > 1 S: pause card "Ch 4 Check · Q1: Max NRI/OCI/RI corpus in GIFT FPI?" · H: 3 s
 
 N094 · Up to one hundred percent, if the F-P-I meets S-E-B-I's disclosure or pooling conditions; elsewhere, below fifty percent.

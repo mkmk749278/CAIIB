@@ -42,6 +42,7 @@
   the export road (buyer · country panels) stays; a **second, smaller umbrella** opens over the **bank building** in
   chapter 1 ("ECIB"). In chapter 2 a **clock face** for each deadline. In chapter 3 a **bridge** from India to the
   foreign buyer's country, held up by EXIM Bank.
+* Sameness pass (2026-12-07, owner: "sameness is the main problem"): 19 template lines reworded in this lesson's own words (lesson_spec "Natural, not a template"); no fact, number or line id changed.
 
 ---
 
@@ -68,7 +69,7 @@ N006 · Our Tiruppur exporter again. Her bank gave her a packing credit of fifty
 N007 · Last class, her E-C-G-C policy protected her if the buyer didn't pay. Now her bank asks: if she doesn't repay, who covers my loan?
 > 1 S: A15's umbrella over the road, panels "buyer" · "country"; the bank building stands outside it, in the rain
 
-N008 · Some of you say: her policy does. Others: nobody, the bank carries it alone. Keep your answer.
+N008 · Her policy? Or nobody, the bank carries it alone? Keep your answer.
 > 1 S: two buttons "her policy" · "nobody: the bank alone" · H: 3 s
 
 N009 · E-C-G-C came up in four of the last seven exams, and EXIM Bank had several questions in June twenty twenty-six.
@@ -76,7 +77,7 @@ N009 · E-C-G-C came up in four of the last seven exams, and EXIM Bank had sever
 
 ## Chapter 1 · ECGC's covers for banks
 
-N010 · Chapter one. Her policy pays when the buyer abroad fails. But who is the bank's borrower?
+N010 · Her policy pays when the buyer abroad fails. But who is the bank's borrower?
 > 1 S: chapter title "1 · ECGC's covers for banks" · 2 S: a thread from the bank to the factory, not to the buyer · H: 3 s
 
 N011 · The exporter herself. So the bank needs its own insurance, against her failing. E-C-G-C calls it E-C-I-B: export credit insurance for banks.
@@ -85,7 +86,7 @@ N011 · The exporter herself. So the bank needs its own insurance, against her f
 N012 · Two words for that failing. Protracted default: she just doesn't repay by the due date. Insolvency: she goes bankrupt.
 > 1 C: card "protracted default = not repaid by the due date · insolvency = bankruptcy / winding-up" [F2]
 
-N013 · Many of you think the bank's cover pays when the buyer abroad fails. Does it?
+N013 · Does the bank's cover pay when the buyer abroad fails?
 > 1 S: two arrows "buyer fails" · "exporter fails"; which one points at the small umbrella? · H: 3 s
 
 N013a · No. The buyer's failure is her risk, under her policy. Her failure is the bank's risk, under E-C-I-B.
@@ -145,18 +146,18 @@ N028 · And buyer's credit cover. Here the bank lends to a buyer abroad. Same ru
 N029 · Old books say export performance guarantee, export finance guarantee. Today: surety cover, E-F cover. Answer with today's names; old ones only if nothing else fits.
 > 1 C: trap card "Export Performance Guarantee → Surety Cover · Export Finance Guarantee → EF · Packing Credit Guarantee → PC covers" · 2 N: "Overseas Lending, Transfer Guarantee: not on the 2026 list" [F4] · 3 B: underline "today's names"
 
-N030 · Pause check for chapter one. One. E-C-I-B protects the bank against whose default?
+N030 · Whose default, tested. One. E-C-I-B protects the bank against whose default?
 > 1 S: card "ECIB: whose default?" · H: 3 s
 
-N030a · The exporter-borrower's. Two, the twist. Individual post-shipment cover: why seventy-five per cent for one exporter, sixty for another?
+N030a · The exporter-borrower's. Two, two exporters, two numbers. Individual post-shipment cover: why seventy-five per cent for one, sixty for another?
 > 1 N: "the exporter-borrower ✓" · H: 3 s
 
-N031 · She holds her own whole-turnover policy; the other doesn't. [seriously] One thing from chapter one: her policy covers her buyer; the bank's cover covers her.
+N031 · She holds her own whole-turnover policy; the other doesn't. The neat split: her policy covers her buyer; the bank's cover covers her.
 > 1 N: "policyholder → 75 % ✓" · 2 S: both umbrellas side by side; chapter-one parts dim to grey
 
 ## Chapter 2 · Duties and claims
 
-N032 · Chapter two. First, from chapter one. The individual packing credit cover pays what share?
+N032 · Now the paperwork that makes a claim stick. The individual packing credit cover pays what share?
 > 1 S: chapter title "2 · Duties and claims" · H: 3 s
 
 N033 · Two-thirds. Now, cover isn't automatic. Both sides have duties. The exporter's first.
@@ -189,7 +190,7 @@ N041 · Within four months of the due date, or within one month of recalling the
 N042 · Then it recalls the whole loan before claiming, and files its claim within six months of the Report of Default.
 > 1 C: card "recall before claim · claim within 6 months of the Report of Default (ECGC may extend in writing)" [F34, F40] (c4: was "of the report's due date"; ECGC pages and the WT-PS cover wording count from the Report of Default)
 
-N043 · Many of you think: the bank claims first, and does the paperwork later. Is that safe?
+N043 · Claim first, paperwork later. Is that safe?
 > 1 S: two buttons "claim first" · "duties first" · H: 3 s
 
 N044 · No. A late report, no recall, or a compromise without approval, and E-C-G-C can refuse the claim. Duties come before money.
@@ -231,21 +232,21 @@ N052 · One more idea. Can she hand her policy to her bank, so the bank gets her
 N053 · Yes, but only with E-C-G-C's prior written approval. That's assignment. It's still her policy on her buyer, not the bank's own cover.
 > 1 C: card "assignment: only with ECGC's prior written approval · her claim if the BUYER fails · not the bank's own ECIB" [F25] · 2 B: box "prior written approval"
 
-N054 · Pause check for chapter two. One. The exporter's monthly declaration: by which date?
+N054 · Deadlines, tested. One. The exporter's monthly declaration: by which date?
 > 1 S: card "exporter declares by?" · H: 3 s
 
-N054a · The fifteenth. Two, the twist. Packing credit due on the first of March; the bank recalls it on the tenth of April. Report by when?
+N054a · The fifteenth. Two, two dates in play. Packing credit due on the first of March; the bank recalls it on the tenth of April. Report by when?
 > 1 N: "15th ✓" · 2 S: calendar "due 1 Mar · recalled 10 Apr · illustrative" · H: 8 s
 
 N055 · By the tenth of May. One month after recall comes before four months after the due date, the first of July.
 > 1 S: calendar marks "10 May (1 month from recall)" · "1 Jul (4 months from due date)"; 10 May circled · 2 N: "10 May ✓"
 
-N055a · [seriously] One thing from chapter two: report on time, recall, then claim. Recoveries are shared.
+N055a · [seriously] The order is everything: report on time, recall, then claim. Recoveries are shared.
 > 1 S: chapter-two parts dim to grey
 
 ## Chapter 3 · EXIM Bank
 
-N056 · Chapter three. First, a recall. How are recoveries after a claim shared?
+N056 · Now the bank behind our exports. A recall: how are recoveries after a claim shared?
 > 1 S: chapter title "3 · EXIM Bank" · H: 3 s
 
 N057 · In the same ratio as the loss. Now, insurance is one leg. Who lends for exports where ordinary banks hesitate? EXIM Bank.
@@ -260,7 +261,7 @@ N059 · Fully owned by the Government of India. Not a company, not a commercial 
 N059a · R-B-I regulates it as an all-India financial institution, like NABARD and SIDBI.
 > 1 C: card "RBI regulates EXIM Bank as an All India Financial Institution (AIFI), with NABARD, SIDBI, NHB, NaBFID" [F51]
 
-N060 · Many of you think: EXIM Bank only finances exports. Look at its name again.
+N060 · EXIM Bank only finances exports? Look at its name again.
 > 1 S: the name "Export-Import Bank"; "Import" glows · H: 3 s
 
 N061 · Export and import. The Act lets it finance imports too, and makes it the principal body co-ordinating export-import finance.
@@ -293,7 +294,7 @@ N068a · The Act also lets it refinance banks, give guarantees, open L-Cs, and r
 N068b · And it keeps an Export Development Fund, for loans banks wouldn't ordinarily give, each with the Government's prior approval.
 > 1 C: card "Export Development Fund (ss. 15–20): loans banks wouldn't ordinarily give · prior Central Government approval · old books' Export Marketing Fund (EMF): history" [F50]
 
-N069 · An exam favourite: which facility can't EXIM Bank give? Some of you say guarantees. Others, export credit insurance.
+N069 · An exam favourite: which facility can't EXIM Bank give? Guarantees? Export credit insurance?
 > 1 S: two buttons "guarantees" · "export credit insurance" · H: 3 s
 
 N070 · Guarantees, it gives: the Act says so. Export credit insurance, it can't: that's E-C-G-C's job.
@@ -302,13 +303,13 @@ N070 · Guarantees, it gives: the Act says so. Export credit insurance, it can't
 N070a · And two limits in its Act. Deposits only for twelve months or more, no savings or current accounts. And no loans against its own bonds.
 > 1 C: card "deposits only ≥ 12 months (s. 12(1)(d)) · no loans against its own bonds (s. 10(4))" · 2 N: "EXIM: Finance Ministry · ECGC: Commerce" [F49, F58, F59]
 
-N071 · Pause check for chapter three. One. EXIM Bank's Act is of which year?
+N071 · EXIM Bank, tested. One. Its Act is of which year?
 > 1 S: card "EXIM Bank Act: year?" · H: 3 s
 
-N071a · Nineteen eighty-one, in force from January eighty-two; work started that March. Two, the twist. Under a line of credit, whom does it lend to?
+N071a · Nineteen eighty-one, in force from January eighty-two; work started that March. Two, follow the loan. Under a line of credit, whom does it lend to?
 > 1 N: "1981 Act · in force 1 Jan 1982 · operations Mar 1982 ✓" · H: 3 s
 
-N072 · The foreign side: a government or bank abroad. Our exporter simply gets paid. [seriously] One thing from chapter three: E-C-G-C insures, EXIM Bank lends.
+N072 · The foreign side: a government or bank abroad. Our exporter simply gets paid. One line for both: E-C-G-C insures, EXIM Bank lends.
 > 1 N: "overseas government / bank ✓" · 2 S: chapter-three parts dim to grey
 
 ## Close
@@ -328,7 +329,7 @@ N076 · Surety cover. Two. Under her policy, the buyer simply doesn't pay. When 
 N077 · Four months after the due date. Three. Lines of credit to foreign governments: E-C-G-C or EXIM Bank?
 > 1 N: "4 months after due date ✓" · H: 6 s
 
-N078 · EXIM Bank. Now the map, from memory. First node: bank covers.
+N078 · EXIM Bank. Your turn to rebuild the picture, piece by piece. First node: bank covers.
 > 1 N: "EXIM Bank ✓" · 2 M: branch "Insurance and risk", nodes "bank covers · duties · claims" empty (amber); branch "Referees", node "EXIM Bank" empty · H: 4 s
 
 N079 · E-C-I-B against the exporter's default; P-C and P-S; whole turnover or individual; two-thirds, seventy-five, ninety. Second: duties.
@@ -352,5 +353,5 @@ N083 · Homework. The standard policy paid ninety per cent of a forty thousand d
 N084 · Next class, money goes the other way. A mother in Coimbatore wants to send money to her son abroad. How much can she send?
 > 1 S: card face down "A16"
 
-N085 · [warmly] That's the lender's safety net, and the bank behind our exports. Sleep well, and I'll see you in the next class.
+N085 · [warmly] That's the lender's safety net, and the bank behind our exports. Sleep well; trade finance is behind you.
 > 1 S: both umbrellas fold; lights dim

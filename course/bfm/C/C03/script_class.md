@@ -11,16 +11,16 @@
 * Not in this video: Call, notice, term money limits, repo collateral, and TREPS (earlier in this module); LAF corridor, Oct 2025 liquidity framework, and SOFR benchmarks (last class); CRR/SLR/NDTL calculation and 90 % daily CRR minimum (99 % from 16 Oct to 30 Nov 2026) (next class); dated G-Sec clean/dirty price, YTM, and STRIPS (later in this module).
 * Length: 1,860 spoken words (exact count verified by linter; 0 lines > 25 words; 0 spoken lesson codes) + ~2.6 min of holds ≈ 14.8 min at 150 wpm. Chapters: warm-up (~1.2 min) · opening (~0.5 min) · Ch 1 Discount instruments & tenors (~3.1 min) · Ch 2 The auction (~3.7 min) · Ch 3 Yield & price sums (~3.3 min) · Ch 4 CP & CD sums and traps (~2.1 min) · close (~1.1 min).
 * Cue sheet: S scene · N note · G glow · M map · C card · B board mark · H hold. Stable picture: a discount bar rising from Purchase Price to ₹100 Face Value beside an auction board with competitive bids stacked in a column.
-
+* Sameness pass (2026-12-07, owner: "sameness is the main problem"): 15 template lines reworded in this lesson's own words (lesson_spec "Natural, not a template"); no fact, number or line id changed.
 
 ---
 
 ## Warm-up
 
-N001 · [warmly] Welcome in, everyone. Today the government borrows from us, one auction at a time, so keep your basic calculator out.
+N001 · [warmly] Welcome in, everyone. Today the government borrows from us, one auction at a time.
 > 0 C: rule-version card (as at 31 Dec 2026) · 1 S: notebook page; title "T-Bills, CMBs, CP & CD: Auctions and Sums"
 
-N002 · Phone on silent, notebook open. First, last class's homework: one day's interest on one hundred crore, at S-D-F and at M-S-F?
+N002 · Last class's homework first: one day's interest on one hundred crore, at S-D-F and at M-S-F?
 > 1 S: homework card "₹100 cr · 1 day · SDF 5.75 % vs MSF 6.25 % (MPC 4 Dec 2026)" · H: 5 s
 
 N003 · At S-D-F, five point seven five percent, the bank earns one lakh fifty-seven thousand five hundred thirty-four rupees for the day.
@@ -81,7 +81,7 @@ N018a · R-B-I notifies each quarter's T-Bill calendar in the last week of the q
 N019 · What about 14-day Intermediate T-Bills? They are non-marketable, strictly for State Governments and Union Territories.
 > 1 N: "14-day ITB = non-marketable · States/UTs surplus cash only" [F4]
 
-N020 · Many of you are thinking the minimum T-Bill bid is twenty-five thousand rupees, from older textbooks.
+N020 · Some older textbooks still print twenty-five thousand rupees as the minimum T-Bill bid. That figure is out of date.
 > 1 C: Trap card "OLD: ₹25,000" [F6]
 
 N021 · Today, the minimum bid and multiple is ten thousand rupees, both competitive and non-competitive.
@@ -102,7 +102,7 @@ N025 · Exam favourite exception: can a retail investor place a non-competitive 
 N026 · No. The Non-Competitive Bidding Scheme is not extended to C-M-Bs — there is no non-competitive window.
 > 1 B: box "CMB = NO Non-Competitive window" [F11]
 
-N027 · Chapter one check. Pause and answer three quick questions.
+N027 · Three quick ones on the bills. Pause and answer.
 > 1 S: Pause Check 1 card (3 questions)
 
 N028 · One: which three T-Bill tenors are auctioned? Two: minimum T-Bill bid? Three: are C-M-Bs S-L-R eligible?
@@ -114,12 +114,12 @@ N029 · One: 91, 182, and 364 days, since 14-day bills are non-marketable. Two: 
 N030 · Three: yes, C-M-Bs qualify for S-L-R under Section 24 of the Banking Regulation Act.
 > 1 N: "A3: Yes, SLR-eligible ✓" [F8]
 
-N031 · One thing to remember: C-M-Bs work like under-91-day T-Bills for S-L-R, except they have no non-competitive window.
+N031 · So C-M-Bs work like under-91-day T-Bills for S-L-R, except they have no non-competitive window.
 > 1 M: add node "Money market → T-Bill auction" [F8, F10, F11]
 
 ## Chapter 2 · The auction: competitive, non-competitive, and pricing methods
 
-N032 · Chapter two: how R-B-I auctions T-Bills and dated G-Secs. Quick recall: do C-M-Bs have a non-competitive window?
+N032 · How does R-B-I auction T-Bills and dated G-Secs? Before that: do C-M-Bs have a non-competitive window?
 > 1 S: auction board scene · H: 3 s
 
 N033 · No, competitive only. Now look at the two lanes on R-B-I's E-Kuber auction board.
@@ -146,7 +146,7 @@ N039 · Two exceptions. State Governments, eligible Provident Funds, and designa
 N040 · And Regional Rural Banks and Co-operative Banks use non-competitive bidding only in dated G-Secs, never in T-Bills.
 > 1 N: "RRBs & Co-op banks: NCB in dated G-Secs ONLY" [F17]
 
-N041 · Many of you assume non-competitive bidders pay the cut-off price. Is that true?
+N041 · Does a non-competitive bidder pay the cut-off price? That is the usual guess.
 > 1 C: Trap card "Cut-off price vs Weighted Average Price?" · H: 3 s
 
 N042 · No. They are always allotted at the weighted average price or yield of successful competitive bids.
@@ -188,7 +188,7 @@ N053 · Under Uniform Price, both would pay nine point eight four crore. Overbid
 N054 · Primary auctions settle T plus one directly in R-B-I books; C-C-I-L clears secondary trades on DvP-three.
 > 1 N: "Primary: T+1 at RBI | Secondary: T+1 DvP-III via CCIL" [F13]
 
-N055 · Chapter two pause check — three quick questions.
+N055 · Auctions, tested. Three quick questions.
 > 1 S: Pause Check 2 card (3 questions)
 
 N056 · One: what price do N-C-B bidders pay? Two: basis for a re-issued G-Sec? Three: method for 10-year G-Secs today?
@@ -200,12 +200,12 @@ N057 · One: weighted average price or yield. Two: price-based, since the coupon
 N058 · Three: Multiple Price, because R-B-I moved all GoI borrowing to Multiple Price from 1 April 2024.
 > 1 N: "A3: Multiple Price (from 1 Apr 2024) ✓" [F21]
 
-N059 · One thing to remember: every GoI auction today is Multiple Price, and retail N-C-B gets up to five percent at weighted average.
+N059 · Every GoI auction today is Multiple Price, and retail N-C-B gets up to five percent at weighted average.
 > 1 M: highlight node "T-Bill auction" [F16, F18, F21]
 
 ## Chapter 3 · Yield from price and price from yield: the sums
 
-N060 · Chapter three: calculators ready. Quick recall: are T-Bills auctioned on a yield basis or a price basis?
+N060 · Now the arithmetic. Are T-Bills auctioned on a yield basis or a price basis?
 > 1 S: calculator & discount bar scene · H: 3 s
 
 N061 · Price-based, using Multiple Price. Now back to my opening 91-day T-Bill at ninety-eight seventy-five.
@@ -256,7 +256,7 @@ N075 · Check your screen: 0.70 divided by 99.30, times 365, divided by 42, time
 N076 · Answer: 6.1262%. If you got 6.0833%, you divided by 100 instead of 99.30.
 > 1 N: "= 6.1262% ✓ (Trap ÷100 = 6.0833% ✗)" · B: box "6.1262%" [F23]
 
-N077 · Pause check three — two quick questions, no calculator needed.
+N077 · Two quick sums, no calculator needed.
 > 1 S: Pause Check 3 card (2 questions)
 
 N078 · One: if T-Bill price rises, does yield rise or fall? Two: in a leap year, what denominator do we still use?
@@ -265,12 +265,12 @@ N078 · One: if T-Bill price rises, does yield rise or fall? Two: in a leap year
 N079 · One: yield falls, because the discount shrinks on a larger base. Two: three sixty-five, because Actual over three sixty-five fixes the year.
 > 1 N: "A1: Yield falls ✓ · A2: 365 (fixed) ✓" [F22, F23]
 
-N080 · One thing to remember: price up means yield down, always divide by purchase price, and always use 365 days.
+N080 · Price up means yield down; always divide by purchase price, and always use 365 days.
 > 1 M: add node "Money market → T-Bill yield" [F22, F23]
 
 ## Chapter 4 · Commercial Paper and Certificate of Deposit sums and traps
 
-N081 · Final chapter: C-P and C-D. Quick recall: what day-count basis do money-market discount bills follow?
+N081 · Last, C-P and C-D. What day-count basis do money-market discount bills follow?
 > 1 S: CP & CD comparison board · H: 3 s
 
 N082 · Actual over 365. Under FIMMDA's 2026 Handbook, C-P and C-D use the exact same rear-ended formulas, rounded to four decimals.
@@ -309,7 +309,7 @@ N091 · Divide 100 by 1.018 — price per hundred is ₹98.2318, rounded to four
 N092 · Multiply 50 lakh by 98.2318, divide by 100 — issue proceeds are forty-nine lakh, eleven thousand, five hundred ninety rupees.
 > 1 N: "Proceeds = 50,00,000 × 98.2318 ÷ 100 = ₹49,11,590.00" · B: box "₹49,11,590" [F24]
 
-N093 · Same calculator routine, no new formula. Chapter four pause check — two questions.
+N093 · Same calculator routine, no new formula. Two questions.
 > 1 S: Pause Check 4 card (2 questions)
 
 N094 · One: after how many days can a company buy back its C-P? Two: can an A-I-F-I buy back its C-D?
@@ -318,7 +318,7 @@ N094 · One: after how many days can a company buy back its C-P? Two: can an A-I
 N095 · One: after 7 days under the 2024 Direction, not 30. Two: no, A-I-F-I buyback is barred, though banks may buy back after 7 days.
 > 1 N: "A1: 7 days ✓ · A2: No (banks yes after 7d, AIFIs no) ✓" [F28, F30]
 
-N096 · One thing to remember: one formula prices T-Bills, C-M-Bs, C-P, and C-D, and 7 days is the buyback floor for C-P and Bank C-Ds.
+N096 · One formula prices T-Bills, C-M-Bs, C-P and C-D, and seven days is the buyback floor for C-P and Bank C-Ds.
 > 1 M: highlight node "T-Bill yield" [F23, F28, F30]
 
 ## Close

@@ -38,6 +38,7 @@
 - **Cue sheet**: S scene · N note · G glow · M map · C card · B board mark · H hold. Picture: the export road (A11)
   under an **umbrella**: the umbrella has two panels, "buyer" and "country". A **risk backpack** (A14) sits on whoever
   carries a risk. In chapter 2 a **ladder of seven rungs** A1 → D; in chapter 3 a **shelf of policies**.
+* Sameness pass (2026-12-07, owner: "sameness is the main problem"): 17 template lines reworded in this lesson's own words (lesson_spec "Natural, not a template"); no fact, number or line id changed.
 
 ---
 
@@ -61,7 +62,7 @@ N005 · The buyer accepts the bill. Sixty days later, Country Z's government sto
 N006 · The buyer is honest and has the money. It still can't reach Tiruppur. Who carries this loss?
 > 1 S: the risk backpack hovers between "the buyer" · "the exporter" · H: 3 s
 
-N007 · Some of you say the buyer. Others, the exporter. Keep your answer. By the end of class, a third name joins in.
+N007 · The buyer? The exporter? Keep your answer. By the end, a third name joins in.
 > 1 S: two buttons "the buyer" · "the exporter"; a third button, face down
 
 N008 · Country risk and E-C-G-C came up in four of the last seven exams: country grades, the standard policy, even "shipment risk".
@@ -69,7 +70,7 @@ N008 · Country risk and E-C-G-C came up in four of the last seven exams: countr
 
 ## Chapter 1 · Risks in trade
 
-N009 · Chapter one. What is risk? Simply, the chance that things don't go as agreed, and someone loses money.
+N009 · What is risk? Simply, the chance that things don't go as agreed, and someone loses money.
 > 1 S: chapter title "1 · Risks in trade" · 2 C: card "risk = the chance that the result differs from what was agreed, causing a loss" [F1]
 
 N010 · In a trade there are always two sides, and each one worries about the other.
@@ -96,24 +97,24 @@ N015 · Remember payment methods? With advance payment, who carries the risk?
 N016 · The importer. With open account or collection, the exporter. With an L-C, the issuing bank's promise stands in between.
 > 1 S: backpack moves along the ladder: "advance → importer · LC → issuing bank's undertaking · D/P, D/A, open account → exporter" [F3]
 
-N017 · Many of you think: an old, honest buyer, so no risk. Is that right?
+N017 · An old, honest buyer, so no risk. Is that right?
 > 1 S: a handshake, "10 years with this buyer" · H: 3 s
 
 N017a · Not quite. Years of trust lower buyer and seller risk. They don't touch country risk. Our Country Z buyer was honest too.
 > 1 C: trap card "'old honest buyer = no risk' ✗ · trust lowers commercial risk only; country risk stays ✓" · 2 B: underline "doesn't touch country risk"
 
-N018 · Pause check for chapter one. One. A shipment sinks. Which insurer?
+N018 · Match each risk to its owner. One. A shipment sinks. Which insurer?
 > 1 S: card "goods lost at sea → ?" · H: 3 s
 
-N018a · Marine, or cargo, insurance. Two, the twist. Our D-A buyer: whose risk is non-payment, if nobody insured it?
+N018a · Marine, or cargo, insurance. Two, the uninsured gap. Our D-A buyer: whose risk is non-payment, if nobody insured it?
 > 1 N: "marine / cargo insurer ✓" · H: 3 s
 
-N019 · The exporter's. Not the buyer's: he's willing, his government stopped him. [seriously] One thing from chapter one: each risk has an owner.
+N019 · The exporter's. Not the buyer's: he's willing, his government stopped him. Every risk has an owner; find it first.
 > 1 N: "exporter (collection) ✓ · the buyer button greys out" · 2 S: chapter-one parts dim to grey
 
 ## Chapter 2 · Country risk
 
-N020 · Chapter two. First, from chapter one. A buyer goes insolvent. Commercial or political risk?
+N020 · Now risk by country. A buyer goes insolvent. Commercial or political risk?
 > 1 S: chapter title "2 · Country risk" · H: 3 s
 
 N021 · Commercial. Now, country risk. It's a loss caused by the buyer's country, not by the buyer.
@@ -206,18 +207,18 @@ N047 · Nil. Fifteen hundred over two lakh is point seven five per cent: below o
 N047a · The bank still watches that exposure. The provision just doesn't start yet.
 > 1 B: underline "still watches"
 
-N048 · Pause check for chapter two. One. How many grades in E-C-G-C's list?
+N048 · Country grades, tested. One. How many grades in E-C-G-C's list?
 > 1 S: card "ECGC grades?" · H: 3 s
 
-N048a · Seven. Two, the twist. A buyer in Country Z is solvent and willing, but the money's blocked. Country risk, transfer risk, or both?
+N048a · Seven. Two, a blocked payment. A buyer in Country Z is solvent and willing, but the money's blocked. Country risk, transfer risk, or both?
 > 1 N: "7: A1 to D ✓" · H: 3 s
 
-N049 · Both. Transfer risk is part of country risk. [seriously] If you remember one thing from chapter two: grades by E-C-G-C, provisions by R-B-I.
+N049 · Both. Transfer risk is part of country risk. Who does what: grades by E-C-G-C, provisions by R-B-I.
 > 1 N: "both ✓" · 2 S: chapter-two parts dim to grey
 
 ## Chapter 3 · ECGC and its policies
 
-N050 · Chapter three. First, from chapter two. Grade C-two: what provision?
+N050 · Now the insurer. Grade C-two: what provision?
 > 1 S: chapter title "3 · ECGC and its policies" · H: 3 s
 
 N051 · One hundred per cent. Now, who protects our exporter? Export credit insurance.
@@ -226,7 +227,7 @@ N051 · One hundred per cent. Now, who protects our exporter? Export credit insu
 N051a · It pays a share of the loss when an export sold on credit isn't paid, for commercial or political reasons.
 > 1 C: card "export credit insurance: pays a share of the loss when an export on credit is not paid, for commercial or political reasons" [F15]
 
-N052 · Many of you think E-C-G-C insures the shirts. Does it?
+N052 · Does E-C-G-C insure the shirts?
 > 1 S: two buttons "insures the goods" · "insures the payment" · H: 3 s
 
 N053 · No. It insures the payment. Shirts lost at sea are for the marine insurer.
@@ -307,13 +308,13 @@ N068 · Many shipments to one buyer: the Buyer Exposure Policy. Many buyers: the
 N069 · And policies for consignment exports, services, software, and construction projects abroad.
 > 1 S: shelf boxes "Consignment Exports (Stockholding Agent) · Services · IT-enabled services · Software Project · Construction Works · Supply Contract" [F35]
 
-N070 · Pause check for chapter three. One. E-C-G-C's original name?
+N070 · The policies, tested. One. E-C-G-C's original name?
 > 1 S: card "1957 name?" · H: 3 s
 
-N070a · Export Risks Insurance Corporation. Two, the twist. An exporter wants to insure just one risky shipment. Can she get it under S-C-R?
+N070a · Export Risks Insurance Corporation. Two, a single risky shipment. Can she cover just that one under S-C-R?
 > 1 N: "ERIC ✓" · H: 3 s
 
-N071 · No. S-C-R is whole turnover. One shipment: S-S-P. [seriously] One thing from chapter three: E-C-G-C insures payment, and usually not all of it.
+N071 · No. S-C-R is whole turnover. One shipment: S-S-P. And E-C-G-C insures payment, usually not all of it.
 > 1 N: "SSP ✓" · 2 S: chapter-three parts dim to grey
 
 ## Close
@@ -333,7 +334,7 @@ N075 · Political. Two. A bank's net funded exposure to a D country, all long-te
 N076 · One hundred per cent. Three. Who decides a country's grade for E-C-G-C cover: R-B-I or E-C-G-C?
 > 1 N: "100 % ✓" · H: 6 s
 
-N077 · E-C-G-C. Now the map, from memory. First node: risks in trade.
+N077 · E-C-G-C. Now sketch the risk map yourself. First node: risks in trade.
 > 1 N: "ECGC ✓" · 2 M: branch "Insurance and risk", nodes "trade risks · country risk · ECGC · ECGC policies" empty (amber) · H: 4 s
 
 N078 · Buyer risk to the exporter, seller risk to the importer; commercial and political; transport to the cargo insurer. Second: country risk.
@@ -354,5 +355,5 @@ N082 · Homework. A loss of fifty thousand dollars under the Specific Shipment P
 N083 · Next class, her bank asks: and who covers my packing credit? E-C-G-C's covers for banks, claims, and EXIM Bank.
 > 1 S: card face down "A15b"
 
-N084 · [warmly] That's risk, named and shared. Take it easy tonight, and I'll see you in the next class.
+N084 · [warmly] That's risk, named and shared. Take it easy, and let the three owners sink in.
 > 1 S: the umbrella closes; lights dim

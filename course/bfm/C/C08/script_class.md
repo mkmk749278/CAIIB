@@ -11,6 +11,7 @@
 * Not in this video: FRAs, Interest Rate Swaps, OIS/MIBOR, currency swap types, and swaps in ALM (next class); options and premiums (later in this module); FERR 20% sum, NDDC/related-party bars, LEI/UTI, novation, and ISDA precedence (dedicated regulatory class later in this module); forward rate arithmetic (covered in Module A); the derivative rulebook: suitability, FERR, PV01 cap removal (C09b).
 * Length (c3): 96 spoken lines, 1,767 spoken words ÷ 140 wpm + 95 s holds ≈ 14.20 min (read aloud with letter strings ≈ 14.8 min); 0 lines > 25 words.
 * Cue sheet: S scene · N note · G glow · M map · C card · B board mark · H hold. Stable picture: two counterparties on a see-saw (left = OTC face-to-face; right = Exchange with a clearing house in the middle and a daily M2M ticker underneath).
+* Sameness pass (2026-12-07, owner: "sameness is the main problem"): 14 template lines reworded in this lesson's own words (lesson_spec "Natural, not a template"); no fact, number or line id changed.
 
 ---
 
@@ -19,7 +20,7 @@
 N001 · [warmly] Okay, everyone, let's get going. Last class ended on a promise: today the bank starts using derivatives.
 > 0 C: rule-version card (as at 31 Dec 2026) · 1 S: notebook page; title "Derivatives 1: OTC vs Exchange, Forwards, Futures & IRFs"
 
-N002 · Notifications on silent, calculator ready. Homework first: B-P-V three lakh, stop-loss one crore fifty lakh. Basis points to the trigger?
+N002 · Homework first: B-P-V three lakh, stop-loss one crore fifty lakh. Basis points to the trigger?
 > 1 C: card "Homework: BPV ₹3,00,000 · stop-loss ₹1.50 cr → bps?" · H: 5 s
 
 N003 · Fifty basis points: one crore fifty lakh divided by three lakh. And Farhan in Mid-Office, not Meera, watches that trigger.
@@ -65,7 +66,7 @@ N017 · So why does a bank treasury use derivatives? Three reasons.
 N018 · First, hedging its own balance sheet and A-L-M mismatches. Second, customer service for clients. Third, proprietary trading and market-making.
 > 1 N: "3 Treasury uses: (1) Hedging/ALM (2) Customer service (3) Trading/Market-making [F4]"
 
-N019 · Many of you are thinking derivatives can hedge any bank risk, even operational errors or legal enforceability. Pause and check.
+N019 · Can derivatives hedge any bank risk, even operational errors or legal enforceability? Pause and check.
 > 1 C: Misconception check "Can derivatives hedge operational or legal risk?" · H: 3 s
 
 N020 · No. Derivatives manage market risks like interest-rate and currency risk. Legal risk needs standard agreements; operational risk needs internal controls.
@@ -92,13 +93,13 @@ N026 · Users are retail or non-retail. A resident company is non-retail with fi
 N027 · Quick check. One: is R-B-I a market-maker, a user, or neither?
 > 1 C: Pause Check 1 (Q1) · H: 3 s
 
-N028 · Two, the twist: four hundred crore net worth, but twelve hundred crore turnover. Retail or non-retail?
+N028 · Two, a mixed case: four hundred crore net worth, but twelve hundred crore turnover. Retail or non-retail?
 > 1 C: Pause Check 1 (Q2 twist) · H: 4 s
 
 N029 · Neither: R-B-I regulates. And non-retail, because either test is enough, and turnover crosses one thousand crore.
 > 1 C: card "Answers: RBI = neither ✓ · non-retail (₹1,200 cr ≥ ₹1,000 cr turnover) ✓ [F7, F8]"
 
-N030 · One thing to remember from this chapter: derivatives hedge market risk only, and R-B-I is never a market-maker.
+N030 · Derivatives hedge market risk only, and R-B-I is never a market-maker.
 > 1 B: box "Market risk only · RBI = regulator"
 
 ## Chapter 2 · OTC vs exchange-traded, daily M2M, membership, and the USD 5 million rule
@@ -169,21 +170,21 @@ N051 · Since ten October twenty twenty-six, five million dollars, down from one
 N052 · It's the same five million you met for bank forwards. And the user must still have a real exposure behind it.
 > 1 C: card "Valid underlying exposure must exist (FX MD Part A §I 3.4(i)(a)) · above USD 5 m: designated AD monitors, fully backed · 'USD 100 m' ✗ old (some study material still prints it) · cancelled INR hedge: no rebooking · rollover on maturity ✓ [F15, F16]"
 
-N053 · Pause check two. One: does that five-million limit apply only on exchanges?
+N053 · Exchanges, tested. One: does that five-million limit apply only on exchanges?
 > 1 C: Pause Check 2 (Q1) · H: 3 s
 
-N054 · Two, the twist: a bank passes three tests but made a loss last year. Can it trade currency futures at all?
+N054 · Two, a loss year: a bank passes three tests but made a loss last year. Can it trade currency futures at all?
 > 1 C: Pause Check 2 (Q2 twist) · H: 4 s
 
 N055 · No: it applies on exchanges and, separately, with banks. And yes, the bank can trade, but only as a client.
 > 1 C: card "Answers: USD 5 m on exchanges + a separate USD 5 m with banks ✓ · client only (fails 3-year profit) ✓ [F14, F15]"
 
-N056 · One thing to remember: the exchange gives you a clearing house and daily cash settlement; the five-million limit applies on each side separately.
+N056 · The exchange gives you a clearing house and daily cash settlement; the five-million limit applies on each side separately.
 > 1 B: box "CCP + daily M2M · USD 5 m each: OTC (all ADs) · ETCD (all exchanges)"
 
 ## Chapter 3 · Forwards, futures, currency futures, and OTC G-Sec bond forwards
 
-N057 · Chapter three opens with recall: if a user cancels a rupee forward after ten October, can the bank rebook it?
+N057 · Before futures: if a user cancels a rupee forward after ten October, can the bank rebook it?
 > 1 S: recall card "Ch 2 recall: Rebooking cancelled INR forwards?" · H: 3 s
 
 N058 · No rebooking is permitted, though rollover on maturity is still allowed. Now let us compare forwards and futures closely.
@@ -225,16 +226,16 @@ N069 · A twenty twenty-five addition: since the second of May, O-T-C bond forwa
 N070 · They settle through C-C-I-L or another approved agency, or in cash; G-secs held as cover still count for S-L-R.
 > 1 N: "Physical: CCIL or other RBI-approved clearing · cash: bilateral or approved arrangement · short: covered, hedging only · cover G-secs SLR-eligible [F25]"
 
-N071 · Pause check three. One: can you sign a bond forward on a ninety-one-day Treasury Bill?
+N071 · Forwards and futures, tested. One: can you sign a bond forward on a ninety-one-day Treasury Bill?
 > 1 C: Pause Check 3 (Q1) · H: 3 s
 
-N072 · Two, the twist: you buy dollar-rupee futures at eighty-four; the reference rate settles at eighty-three fifty. Do you receive or pay?
+N072 · Two, a settlement: you buy dollar-rupee futures at eighty-four; the reference rate settles at eighty-three fifty. Do you receive or pay?
 > 1 C: Pause Check 3 (Q2 twist) · H: 4 s
 
 N073 · No, Treasury Bills are excluded. And you pay: the rate fell below your buying price.
 > 1 N: "Answers: T-Bills excluded ✓ · Buyer pays (S < F) ✓ [F22, F23, F24]"
 
-N074 · One thing to remember: forwards and futures both bind both sides, and rupee currency futures settle in cash at the F-B-I-L rate.
+N074 · Forwards and futures both bind both sides, and rupee currency futures settle in cash at the F-B-I-L rate.
 > 1 B: box "Both bind · Cash-settled at FBIL"
 
 ## Chapter 4 · Interest Rate Futures and hedging a bond book
@@ -278,13 +279,13 @@ N086 · Bond loss: ten crore times one point two five per cent, twelve lakh fift
 N086a · Futures gain: one point two five, times two thousand, times five hundred. The same twelve lakh fifty thousand. Net, zero.
 > 1 C: card "1.25 × 2000 × 500 = 1250000 · net ₹0.00 [F28, F30]"
 
-N088 · Pause check four. First: what is one I-R-F lot's face value? Second: to hedge bonds against rising rates, buy or short?
+N088 · Interest rate futures, tested. First: what is one I-R-F lot's face value? Second: to hedge bonds against rising rates, buy or short?
 > 1 C: Pause Check 4 (Q1–Q2) · H: 5 s
 
 N089 · Answers: two lakh rupees per lot, and you short I-R-F so falling bond prices generate an offsetting futures gain.
 > 1 N: "Answers: ₹2,00,000 ✓ · Short IRF ✓ [F28, F30]"
 
-N090 · One thing to remember: rates up means bond prices down, so always short I-R-F to protect a bond portfolio.
+N090 · Rates up means bond prices down, so short I-R-F to protect a bond portfolio.
 > 1 B: box "Rates ↑ → Price ↓ → Short IRF"
 
 ## Close
@@ -298,7 +299,7 @@ N092 · Two: a deal done on an electronic trading platform. O-T-C or exchange?
 N093 · No: bond forwards are for non-retail users only. And a platform deal is still O-T-C.
 > 1 C: card "Mixed answers: non-retail only ✓ · ETP = OTC ✓ [F10, F24]"
 
-N094 · Now fill the blank derivatives branch of our trading-desk map from memory: five nodes we built today.
+N094 · Now the derivatives branch of our trading-desk map is blank. Fill its five nodes yourself before I show them.
 > 1 M: blank Derivatives branch (5 empty boxes) · H: 5 s
 
 N095 · Check your five nodes: Purposes, O-T-C versus Exchange, Forwards, Futures, and Interest Rate Futures.

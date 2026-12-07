@@ -11,7 +11,7 @@
 * Not in this video: FDI vs FPI classification, routes, caps, investors, instruments, and prohibited sectors (covered in the previous class); IFSC and GIFT City (next class); ECGC (taught earlier).
 * Length estimate: 1,927 spoken words (~14 minutes at ~130 wpm including holds).
 * Cue-sheet legend: S: scene · N: notebook note · G: glow · B: board mark (circle/box/underline/strike) · M: mind-map node · C: card · H: hold. Stable picture: the equity lane ends at the AD bank's desk with three trays (Pledge · FIRMS/FLAIR Forms & LSF · Documents & Refunds).
-
+* Sameness pass (2026-12-07, owner: "sameness is the main problem"): 12 template lines reworded in this lesson's own words (lesson_spec "Natural, not a template"); no fact, number or line id changed.
 
 ---
 
@@ -20,13 +20,13 @@
 N001 · [warmly] Hello again, class. The foreign money has landed; today we clear the paperwork at the bank desk.
 > 0 C: rule-version card "NDI Rules (2 Sep 2026) · FEMA 395 (13 Jun 2026) · RBI MD FI (15 Jun 2026) · LSF Cir 16/2022 · as at 31 Dec 2026" · 1 S: notebook page; title "The paper trail of foreign investment"
 
-N002 · Keep your calculator ready. First, last class's homework: fifty lakh shares plus ten lakh convertible debentures, F-P-I holds five point five lakh.
+N002 · Homework first: fifty lakh shares plus ten lakh convertible debentures, F-P-I holds five point five lakh.
 > 1 S: homework card "Listed co: 50L equity + 10L CCDs (1:1) · FPI holds 5.5L → FDI or FPI?" · H: 3 s
 
 N003 · Diluted total is sixty lakh. Five point five over sixty is nine point one seven per cent—below ten, so F-P-I.
 > 1 S: keys "50 + 10 = 60 · 5.5 ÷ 60 × 100 = 9.17 %" · 2 N: "9.17% < 10% → FPI ✓ (trap: 5.5 ÷ 50 = 11%)"
 
-N004 · Quick recall from two classes back: under the twenty twenty-six rules, which return reports E-C-B drawdowns and repayments, and by when?
+N004 · And from two classes back: under the twenty twenty-six rules, which return reports E-C-B drawdowns and repayments, and by when?
 > 1 S: borrowing bridge icon · H: 3 s
 
 N005 · Form E-C-B Two, event-based, within seven calendar days of month-end. Now back to our Pune A-D bank desk.
@@ -41,12 +41,12 @@ N007 · Meridian also wants to pledge its shares to an Indian bank for Sahyadri'
 N008 · Some officers say every non-resident share pledge needs R-B-I approval. Others say the A-D bank clears it. Your view?
 > 1 G: both questions · H: 3 s
 
-N009 · Hold that answer. Today, three trays: pledges, reporting with late fees, and documents for inflows and refunds.
+N009 · Keep that answer handy. Today, three trays: pledges, reporting with late fees, and documents for inflows and refunds.
 > 1 S: AD bank desk with 3 trays ("1. Pledge · 2. FIRMS/FLAIR & LSF · 3. Docs & Refunds") · 2 N: "Goal: pledge rules, SMF/FLA reporting, LSF math, inflow & refund docs"
 
 ## Chapter 1 · Pledge of shares: who, to whom, why, and invocation
 
-N010 · Chapter one: pledge of shares. Many think every such pledge needs R-B-I's prior approval.
+N010 · First tray: pledge of shares. The common belief: every such pledge needs R-B-I's prior approval.
 > 1 S: chapter title "1 · Pledge of shares" · 2 C: trap card left "Wrong: NR share pledge always needs RBI approval" · 3 M: "Pledge of shares (Rule 9(8))"
 
 N011 · Wrong. Under Rule nine-eight of the N-D-I Rules, four pledge routes run without R-B-I approval, verified by the A-D bank.
@@ -103,7 +103,7 @@ N026 · The rules in force at creation of the pledge—not the invocation date. 
 N027 · Any other pledge needs R-B-I's prior approval.
 > 1 N: "other pledges: prior RBI approval" [F13]
 
-N028 · Pause check for Chapter one. First: can a non-resident pledge Indian shares to an overseas bank to fund an Indian subsidiary?
+N028 · The pledge tray, tested. First: can a non-resident pledge Indian shares to an overseas bank to fund an Indian subsidiary?
 > 1 S: Pause Check 1 (Q1) · H: 3 s
 
 N029 · No—overseas-bank pledge loans cannot fund any Indian investment. Second: days for an N-B-F-C to cure a concentration breach?
@@ -117,7 +117,7 @@ N031 · As at creation of the pledge. Remember: four routes clear at the A-D des
 
 ## Chapter 2 · Reporting on FIRMS and FLAIR
 
-N032 · Chapter two: reporting and late fees. Recall from Chapter one: what is a bank's section nineteen-two share-pledge cap?
+N032 · Second tray: reporting and late fees. From the first tray: what is a bank's section nineteen-two share-pledge cap?
 > 1 S: chapter title "2 · Reporting forms & LSF" · H: 3 s
 
 N033 · The lower of thirty per cent of the company's paid-up capital, and thirty per cent of the bank's own capital and reserves.
@@ -177,15 +177,15 @@ N050 · Unaudited accounts? File provisional figures by fifteen July and revise 
 N051 · Entities holding only share application money or only non-repatriable shares skip F-L-A; I-F-S-C entities file with I-F-S-C-A.
 > 1 G: "only share-app money = exempt" [F29]
 
-N051a · Pause check for chapter two. Window for F-C-G-P-R versus F-C-T-R-S? And who files Form D-R-R?
+N051a · Forms and windows, tested. Window for F-C-G-P-R versus F-C-T-R-S? And who files Form D-R-R?
 > 1 S: Pause Check 2 · H: 3 s
 
-N051b · Thirty days and sixty days. The domestic custodian files D-R-R. One thing to remember: thirty-day issue forms, sixty-day transfer forms.
+N051b · Thirty days and sixty days. The domestic custodian files D-R-R. An easy hook: thirty-day issue forms, sixty-day transfer forms.
 > 1 N: "FC-GPR 30 d · FC-TRS 60 d · DRR: domestic custodian ✓" [F17, F18]
 
 ## Chapter 3 · The late fee
 
-N051c · Chapter three: the late fee. Recall: by what date is the F-L-A Return due?
+N051c · Now the late fee itself. By what date is the F-L-A Return due?
 > 1 S: chapter title "3 · Late Submission Fee" · H: 3 s
 
 N051d · Fifteenth July. Now, what happens when a form is late?
@@ -239,7 +239,7 @@ N066 · Forty lakh times zero point zero two five per cent is one thousand; time
 N067 · Add seven thousand five hundred: nine thousand rupees exact. A five-thousand-rupee filing caps at five thousand.
 > 1 S: keys "+ 7500 = 9000" · 2 N: "Your turn = ₹9,000 ✓ · Cap twist: A = ₹5,000 → LSF ₹5,000" [F31, F32]
 
-N068 · Pause check for chapter three. A form is seven months and three days late. What is n?
+N068 · Work out the late fee's n. A form is seven months and three days late. What is n?
 > 1 S: Pause Check 3 (Q1) · H: 3 s
 
 N069 · Eight months: eight over twelve, zero point six seven. Second: flat L-S-F for a delayed F-L-A Return?
@@ -253,7 +253,7 @@ N071 · Compounding: L-S-F stops at three years. Remember: one uniform fee, seve
 
 ## Chapter 4 · Documents for receiving investment and for refunds
 
-N072 · Chapter four: documents. Recall: how many working days does the A-D bank get to verify an S-M-F form?
+N072 · Third tray: documents. How many working days does the A-D bank get to verify an S-M-F form?
 > 1 S: chapter title "4 · Documents: receipt & refund" · H: 3 s
 
 N073 · Five working days. First, check R-B-I's January twenty twenty-five update on how investment money may arrive.
@@ -310,7 +310,7 @@ N086 · False. Missing sixty-day allotment or fifteen-day refund remains a FEMA 
 N087 · On exit later, the A-D bank remits sale proceeds net of taxes if held repatriably and sold within pricing rules.
 > 1 N: "Sale proceeds exit: net of taxes · repatriable · pricing compliant" [F43]
 
-N088 · Pause check for chapter four. First: days to allot equity and days to refund?
+N088 · Documents, tested. First: days to allot equity and days to refund?
 > 1 S: Pause Check 3 (Q1) · H: 3 s
 
 N089 · Sixty days to allot, fifteen days after to refund. Second: is a Special Rupee Vostro Account an allowed payment channel?

@@ -11,6 +11,7 @@
 * Not in this video: VaR methods and scaling (B09); treasury stop-loss limits, horizontal/vertical disallowance sums, and investment classification rules (C07); full balance-sheet Duration Gap Analysis (D06/D06b); derivatives hedging and full rupee derivative rules (C08/C09b).
 * Length (c3): 95 spoken lines, 1,837 spoken words ÷ 140 wpm + 108 s holds ≈ 14.92 min; 0 lines > 25 words.
 * Cue sheet: S scene · N note · G glow · M map · C card · B board mark · H hold. Picture: the price-yield see-saw with a moving pivot (duration = where the pivot sits); weighted cash-flow blocks on a timeline.
+* Sameness pass (2026-12-07, owner: "sameness is the main problem"): 2 template lines reworded in this lesson's own words (lesson_spec "Natural, not a template"); no fact, number or line id changed.
 
 ---
 
@@ -37,7 +38,7 @@ N006 · Why today matters: duration or B-P-V came up in five of the last seven e
 N007 · Today: duration, modified duration and B-P-V, all on your basic calculator.
 > 1 N: goal line "Goal: D → MD → %ΔP → BPV → Portfolio"
 
-N008 · Remember last class's question? Back to Meera's desk at South Bank. Two three-year bonds sit on her screen, all numbers illustrative.
+N008 · Last class left a question hanging. Back to Meera's desk at South Bank. Two three-year bonds sit on her screen, all numbers illustrative.
 > 1 S: treasury desk screen; label "Meera · South Bank treasury, Chennai · illustrative"
 
 N009 · Bond A pays an eight per cent annual coupon. Bond B is a zero-coupon bond. Both yield eight per cent.
@@ -274,7 +275,7 @@ N079 · Question four: if yields jump thirty basis points across the curve, what
 N080 · Twelve lakh ninety thousand rupees: forty-three thousand times thirty.
 > 1 S: keys "43000 × 30 = 1290000" · 2 N: "Q4: Loss = ₹12,90,000.00 ✓" [F14]
 
-N081 · Question five, the twist. Meera swaps Bond Z for a ninety-one-day Treasury Bill with M-D about zero point two five. New portfolio M-D?
+N081 · Question five has a sting. Meera swaps Bond Z for a ninety-one-day Treasury Bill with M-D about zero point two five. New portfolio M-D?
 > 1 S: "Case Q5: Swap Z (MD 8.00) → T-bill (MD 0.25) · New MD?" · H: 8 s
 
 N082 · Two point seven five. One point two plus one point five plus zero point zero five.

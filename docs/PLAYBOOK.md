@@ -294,6 +294,14 @@ evening want to feel someone is *talking to them*. From A1 v3 on, every script f
   spec ("Natural, not a template"): do the moves in the lesson's own words, vary openings and closes, depth follows
   confusion. Pilot: C06 c3.1 (21 transition lines reworded; no fact, number or line id changed); its shared phrases
   fell to topic words only (dates, CCIL).
+- **2026-12-07, the pass over all 41 locked A and C scripts** (owner: "Proceed"). `tools/voice/template_lines.py` lists
+  the spoken lines that match the template patterns (pause-check slots, "one thing to remember", "quick recall from
+  chapter", "many of you think", "the twist", "lock your answer", "phones on silent", "map from memory", "see you next
+  class"); each was reworded into the lesson's own words, keeping every fact, number and line id. Result: 0 template
+  lines in any script; `sameness.py --min 0.25` lists one phrase only, a date ("October twenty twenty-six", 27 %).
+  Goodbyes re-checked: no two alike (`greetings.md` regenerated from the scripts). Lesson learned: a rewrite tends to
+  slide back into the same tics ("from memory", "remember one thing"), so run `template_lines.py` after every edit,
+  not just once.
 
 ## 5c. The v2 look: a notebook that is drawn, and a map that grows (owner, 2026-11-19)
 Owner on the Incoterms r1 cut: "voice is fine, but visuals look too plain; need more refinement; and what about mind

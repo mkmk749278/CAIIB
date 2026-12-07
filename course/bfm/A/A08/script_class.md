@@ -19,6 +19,7 @@
 - **Cue sheet**: S scene · N note · G glow · M map · C card · B board mark · H hold. Pictures: the risk ladder (four
   rungs); the relay: four figures left to right (applicant · issuing bank · advising bank · beneficiary) with three
   lanes: top "L-C →", middle "← documents", bottom "money →".
+* Sameness pass (2026-12-07, owner: "sameness is the main problem"): 24 template lines reworded in this lesson's own words (lesson_spec "Natural, not a template"); no fact, number or line id changed.
 
 ---
 
@@ -41,7 +42,7 @@ N005 · Hold that. By the end of the class, you'll give her a third answer, and 
 
 ## Chapter 1 · Four ways to get paid
 
-N006 · Chapter one. There are four ways to get paid in trade. Put them on a ladder, safest for the exporter at the top.
+N006 · There are four ways to get paid in trade. Put them on a ladder, safest for the exporter at the top.
 > 1 S: chapter title "1 · Four ways to get paid" · 2 S: an empty four-rung ladder
 
 N007 · Top rung: advance payment. The buyer pays before shipment. Safest for her, riskiest for him.
@@ -71,21 +72,21 @@ N012a · Irrevocable means it can't be cancelled or changed without the exporter
 N013 · And two ideas carry the whole subject. First, the L-C is separate from the sale contract. The bank isn't bound by what buyer and seller agreed.
 > 1 C: card "Art. 4: LC independent of the sale contract" [F5]
 
-N014 · Second, many of you think the bank checks the goods. It doesn't. Banks deal in documents, not goods.
+N014 · Second, the bank never checks the goods, whatever people assume. Banks deal in documents, not goods.
 > 1 C: card "Art. 5: documents, not goods" [F6] · 2 S: a bank officer looking at papers; the cartons faded out
 
-N015 · Pause check for chapter one. One. Which rung is riskiest for the exporter?
+N015 · Climb the ladder for me. One. Which rung is riskiest for the exporter?
 > 1 S: card "riskiest for the exporter?" · H: 3 s
 
-N016 · Open account. Two, the twist. The goods arrive damaged, but the documents comply. Must the bank pay?
+N016 · Open account. Two, the uncomfortable one. The goods arrive damaged, but the documents comply. Must the bank pay?
 > 1 N: "open account ✓" · H: 3 s
 
-N017 · Yes. Documents, not goods. [seriously] If you remember one thing from chapter one: an L-C is a bank's promise, paid on documents, separate from the sale.
+N017 · Yes. Documents, not goods. So an L-C is a bank's promise, paid on documents, separate from the sale.
 > 1 N: "yes: documents ✓" · 2 S: the ladder; finished parts dim to grey
 
 ## Chapter 2 · The relay
 
-N018 · Chapter two. First, from chapter one. Does an L-C bank look at goods, or documents?
+N018 · Now the cast of banks. But first: does an L-C bank look at goods, or documents?
 > 1 S: chapter title "2 · The relay" · H: 3 s
 
 N019 · Documents. Now picture a relay race, with four runners in a row.
@@ -142,7 +143,7 @@ N029 · Negotiation means the nominated bank buys her documents, paying her befo
 N030 · Sometimes a third bank pays the nominated bank, for the issuing bank. That's the reimbursing bank. More next class.
 > 1 N: "reimbursing bank → URR 725 (A09)"
 
-N031 · Who can change the L-C? Many of you think the buyer and his bank can. To amend or cancel, three must agree: issuing bank, confirming bank if any, and beneficiary.
+N031 · Who can change the L-C? Not the buyer and his bank alone. To amend or cancel, three must agree: issuing bank, confirming bank if any, and beneficiary.
 > 1 C: card "amend / cancel: issuing bank + confirming bank (if any) + beneficiary" [F11]
 
 N031a · Can she accept half an amendment? No. Accepting part of it means rejecting all of it. And "accepted unless rejected in five days" is simply ignored.
@@ -154,21 +155,21 @@ N032 · What are banks not responsible for? Whether her shipping papers are genu
 N032a · Careful. The advising bank checks the L-C looks real. No bank answers for whether the shipping papers are real. Banks still check that they look right on their face.
 > 1 N: "LC's authenticity (advising bank) ≠ documents' genuineness (no bank) · documents checked on their face"
 
-N033 · Pause check for chapter two. One. Who asks for the L-C to be opened?
+N033 · Name the players. One. Who asks for the L-C to be opened?
 > 1 S: card "who asks?" · H: 3 s
 
 N034 · The applicant, the buyer. Two. Which bank adds a second promise?
 > 1 N: "applicant ✓" · H: 3 s
 
-N035 · The confirming bank. Three, the twist. The advising bank finds the documents comply but doesn't pay. Has it broken a promise?
+N035 · The confirming bank. Three, a fairness question. The advising bank finds the documents comply but doesn't pay. Has it broken a promise?
 > 1 N: "confirming bank ✓" · H: 3 s
 
-N036 · No. It never promised. [seriously] If you remember one thing from chapter two: the issuing bank promises, a confirming bank adds one, and the advising bank only passes it on.
+N036 · No. It never promised. Three roles: the issuing bank promises, a confirming bank adds one, and the advising bank only passes it on.
 > 1 N: "no promise to break ✓" · 2 S: the relay; finished parts dim to grey
 
 ## Chapter 3 · How she gets paid
 
-N037 · Chapter three. First, from chapter two. Who must agree to amend an L-C?
+N037 · On to how the money is paid. Warm-up: who must agree to amend an L-C?
 > 1 S: chapter title "3 · How she gets paid" · H: 3 s
 
 N038 · Issuing bank, confirming bank, and beneficiary. Now a quick refresher from JAIIB. A bill of exchange, or draft, is a written order to pay.
@@ -192,18 +193,18 @@ N040a · One rule on drafts. An L-C can't ask for a draft drawn on the applicant
 N041 · Negotiation: a bank buys the documents and pays early. Restricted, if only one named bank may do it. Freely negotiable, if any bank may.
 > 1 S: tile "negotiation: restricted (one bank) · freely negotiable (any bank)" [F7]
 
-N041a · Pause check for chapter three. Paid later, but with no draft?
+N041a · Match the payment. Paid later, but with no draft?
 > 1 S: card "later, no draft → ?" · H: 3 s
 
-N041b · Deferred payment. Two, the twist. Can an L-C ask for a draft drawn on the buyer?
+N041b · Deferred payment. Two, mind the drawee. Can an L-C ask for a draft drawn on the buyer?
 > 1 N: "deferred payment ✓" · H: 3 s
 
-N041c · No. Drafts go on a bank. [seriously] If you remember one thing from chapter three: acceptance has a draft; deferred payment has none.
+N041c · No. Drafts go on a bank. The line that separates them: acceptance has a draft; deferred payment has none.
 > 1 N: "drawn on a bank ✓" · 2 S: finished parts dim to grey
 
 ## Chapter 4 · Special types, by story
 
-N042 · Chapter four. First, from chapter three. A bank buys her documents and pays early. What is that?
+N042 · Special credits next. Back to her documents: a bank buys them and pays early. What is that?
 > 1 S: chapter title "4 · Special types, by story" · H: 3 s
 
 N042a · Negotiation. Now, stories. A buyer reorders the same goods every month. Must he open a new L-C each time?
@@ -254,21 +255,21 @@ N051 · Many older notes list special R-B-I conditions for import standbys. Not 
 N051a · The deal behind it must be allowed under FEMA. And the issuing bank reports it every quarter, in Form G-R-N.
 > 1 N: "underlying not prohibited · reported quarterly by the issuing bank, Form GRN" [F21]
 
-N052 · Pause check for chapter four. One. An advance before shipment?
+N052 · Name the credit from the need. One. An advance before shipment?
 > 1 S: card "advance before shipment → ?" · H: 3 s
 
 N053 · Red clause. Two. Advance secured by goods in the bank's name?
 > 1 N: "red clause ✓" · H: 3 s
 
-N054 · Green clause. Three, the twist. Two separate credits, one backing the other?
+N054 · Green clause. Three, two credits at once. Separate credits, one backing the other?
 > 1 N: "green clause ✓" · H: 3 s
 
-N055 · Back-to-back. [seriously] If you remember one thing from chapter four: read the story, then name the L-C. Each type answers one need.
+N055 · Back-to-back. That's the method: read the story, then name the L-C. Each type answers one need.
 > 1 N: "back-to-back ✓" · 2 S: finished parts dim to grey
 
 ## Chapter 5 · What can go wrong
 
-N056 · Chapter five. First, from chapter four. Transferable: how many times?
+N056 · Last stretch: risks and disputes. Transferable: how many times?
 > 1 S: chapter title "5 · What can go wrong" · H: 3 s
 
 N057 · Once. Now, the risks. The biggest for an exporter: documents that don't comply. Then the bank may refuse to pay. She can correct them before expiry. Or the issuing bank may ask the buyer to waive them.
@@ -277,19 +278,19 @@ N057 · Once. Now, the risks. The biggest for an exporter: documents that don't 
 N058 · Second, the issuing bank or its country may fail, or block payments. That's what confirmation covers.
 > 1 S: row 2 "issuing bank / country risk → exporter's, unless confirmed"
 
-N059 · Many of you think: the goods were bad, so the buyer can always stop payment. No. Courts stop it only in rare cases: clear fraud the bank knows of, or harm that can't be undone. That's the fraud exception.
+N059 · The goods were bad, so surely the buyer can stop payment? No. Courts stop it only in rare cases: clear fraud the bank knows of, or harm that can't be undone. That's the fraud exception.
 > 1 S: row 3 "fraud exception: narrow (case law) · until shown, applicant and issuing bank bear it" [F22] · 2 N: "legal risk: local law vs UCP → A10"
 
 N060 · Fourth, a red-clause advance that is never repaid. The issuing bank, and its buyer, bear that.
 > 1 S: row 4 "red-clause advance not repaid → issuing bank / applicant" [F17] · 2 N: "details in A10's case"
 
-N060a · Pause check for chapter five. Which risk does confirmation cover?
+N060a · Two on risk. Which risk does confirmation cover?
 > 1 S: card "confirmation covers?" · H: 3 s
 
-N061 · Issuing bank and country risk. Two, the twist. The goods are poor, the documents comply, no fraud. Can the buyer stop payment?
+N061 · Issuing bank and country risk. Two, the one exam setters love. The goods are poor, the documents comply, no fraud. Can the buyer stop payment?
 > 1 N: "issuing bank / country ✓" · H: 3 s
 
-N061a · No. Documents, not goods. [seriously] If you remember one thing from chapter five: an L-C pays on correct paper. Get the documents right.
+N061a · No. Documents, not goods. Everything in this lesson points one way: an L-C pays on correct paper. Get the documents right.
 > 1 N: "documents, not goods ✓" · 2 S: the risk card; finished parts dim to grey
 
 ## Close
@@ -306,7 +307,7 @@ N064 · Revolving. Two. The seller can claim from the bank only if the buyer fai
 N065 · Standby. Three. A middleman passes part of one credit to his supplier.
 > 1 N: "standby ✓" · H: 8 s
 
-N066 · Transferable. Now the map, from memory. First node: the parties.
+N066 · Transferable. Now draw the map yourself. First node: the parties.
 > 1 N: "transferable ✓" · 2 M: branch "Trade documents", nodes "LC parties · LC types · LC risks" empty · H: 4 s
 
 N066a · Applicant, issuing, advising, confirming, nominated, beneficiary. Second node: the types.

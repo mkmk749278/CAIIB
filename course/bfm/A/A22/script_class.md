@@ -14,7 +14,7 @@
 - **Not in this video**: SWIFT/CHIPS/Fedwire/Nostro-Vostro basics (A02); UCP 600 document rules (A08–A09); domestic payment basics (JAIIB PPB); GIFT City IBU licensing (A20); FEMA and FEDAI governance (A21).
 - **Length (c3)**: 1976 spoken words in 109 lines (0 over 25) + 83 s of holds ≈ 14.5 min at 150 wpm. Chapters: warm-up · 1 telex to ISO 20022 and e-documents · 2 platforms, fintech and channels · 3 a trade deal on blockchain · 4 benefits, limits and challenges · close.
 - **Cue sheet**: S scene · N note · G glow · M map · C card · B board mark · H hold. Picture: Meena's **trade journey** digitised — in chapter 1 a **timeline pipe** (telex → MT → ISO 20022 + gpi + eUCP); in chapter 2 a **platform hub** (bank portals, EDPMS/IDPMS/FIRMS, SFMS/IFTAS, TReDS, ITFS, FX-Retail, Sandbox, UPI abroad, Nexus) and the **four engines** (AI, big data, RPA, blockchain); in chapter 3 a **six-block shared ledger** mirroring the paper LC relay; in chapter 4 a **balance scale** (benefits vs limits and challenges).
-
+* Sameness pass (2026-12-07, owner: "sameness is the main problem"): 14 template lines reworded in this lesson's own words (lesson_spec "Natural, not a template"); no fact, number or line id changed.
 
 ---
 
@@ -64,7 +64,7 @@ N010 · Here is my question. Does a shared ledger speed up trade and replace SWI
 ## Chapter 1 · From telex to ISO 20022 and e-documents
 
 
-N012 · Chapter one: from telex to structured data and electronic documents.
+N012 · From telex to structured data and electronic documents.
 > 1 S: chapter title "1 · From telex to ISO 20022 & e-documents" · 2 S: horizontal timeline pipe
 
 
@@ -108,7 +108,7 @@ N024 · Now turn to Meena's trade documents. For electronic L-C presentations, t
 > 1 C: names-first card "ICC eUCP 2.1 · eURC 1.1 · URDTT 1.0" [F12, F13]
 
 
-N025 · Many of you think e-U-C-P replaces U-C-P six hundred when an L-C goes digital. Is that right?
+N025 · When an L-C goes digital, does e-U-C-P replace U-C-P six hundred?
 > 1 N: thought bubble "eUCP replaces UCP 600?" · H: 3 s
 
 
@@ -124,7 +124,7 @@ N028 · For example, Section three of the U-K Electronic Trade Documents Act twe
 > 1 C: card "UK ETDA 2023 s. 3 (20 Sep 2023): same legal effect as paper" [F14]
 
 
-N029 · Pause check, chapter one. One: when did SWIFT's M-T and I-S-O two-zero-zero-two-two coexistence period end?
+N029 · Messages, tested. One: when did SWIFT's M-T and I-S-O two-zero-zero-two-two coexistence period end?
 > 1 S: pause card "Ch 1 Check · Q1: CBPR+ coexistence end date?" · H: 3 s
 
 
@@ -132,18 +132,18 @@ N030 · Twenty-second November twenty twenty-five. Two: how many characters are 
 > 1 N: "22 Nov 2025 ✓" · 2 S: card "Q2: UETR length & intermediary rule?" · H: 3 s
 
 
-N031 · Thirty-six characters, passed unaltered. Three, the twist: does e-U-C-P two point one replace U-C-P six hundred?
+N031 · Thirty-six characters, passed unaltered. Three, the rule book again: does e-U-C-P two point one replace U-C-P six hundred?
 > 1 N: "36 chars, unaltered ✓" · 2 S: card "Q3: eUCP 2.1 vs UCP 600?" · H: 3 s
 
 
-N032 · No, it supplements U-C-P six hundred. One thing from chapter one: I-S-O two-zero-zero-two-two structures data, g-p-i tracks it, e-U-C-P supplements paper rules.
+N032 · No, it supplements U-C-P six hundred. Three tools, three jobs: I-S-O two-zero-zero-two-two structures data, g-p-i tracks it, e-U-C-P supplements paper rules.
 > 1 N: "Supplements UCP 600 ✓" · 2 S: chapter 1 summary card fills and dims [F5, F10, F12]
 
 
 ## Chapter 2 · Platforms, fintech and delivery channels
 
 
-N033 · Chapter two: platforms, fintech and channels. First, a recall from chapter one.
+N033 · Now platforms, fintech and channels. One question from the messages first.
 > 1 S: chapter title "2 · Platforms, fintech & delivery channels"
 
 
@@ -260,7 +260,7 @@ N054 · Multilaterally, RBI joined B-I-S Project Nexus in June twenty twenty-fou
 > 1 N: "Project Nexus (30 Jun 2024): India + Malaysia, Philippines, Singapore, Thailand" [F36]
 
 
-N056 · Pause check, chapter two. One: which RBI subsidiary operates S-F-M-S round the clock today?
+N056 · India's rails, tested. One: which RBI subsidiary operates S-F-M-S round the clock today?
 > 1 S: pause card "Ch 2 Check · Q1: Who operates SFMS 24×7?" · H: 3 s
 
 
@@ -272,14 +272,14 @@ N058 · Strictly without recourse. Three: which engine hands repetitive complian
 > 1 N: "Without recourse ✓" · 2 S: card "Q3: which engine automates repetitive work?" · H: 3 s
 
 
-N059 · Robotic process automation. One thing from chapter two: India pairs public rails like S-F-M-S and U-P-I with regulated fintechs under R-B-I oversight.
+N059 · Robotic process automation. India's pattern: public rails like S-F-M-S and U-P-I, with regulated fintechs under R-B-I oversight.
 > 1 N: "RPA ✓" · 2 S: chapter 2 summary card fills and dims [F16, F20, F52]
 
 
 ## Chapter 3 · A trade deal on blockchain, step by step
 
 
-N060 · Chapter three: Meena's L-C on a blockchain. First, a recall from chapter two.
+N060 · Meena's L-C on a blockchain. One from the platforms first.
 > 1 S: chapter title "3 · A trade deal on blockchain"
 
 
@@ -351,7 +351,7 @@ N077 · So back to Meena's opening question: the shared ledger cuts document del
 > 1 G: opening margin question resolved ✓ [F43]
 
 
-N078 · Pause check, chapter three. One: are all D-L-Ts blockchains, or are all blockchains D-L-Ts?
+N078 · Blockchain, tested. One: are all D-L-Ts blockchains, or are all blockchains D-L-Ts?
 > 1 S: pause card "Ch 3 Check · Q1: DLT vs blockchain?" · H: 3 s
 
 
@@ -363,14 +363,14 @@ N080 · For transaction privacy and controlled access. Three: what happens right
 > 1 N: "Privacy & access control ✓" · 2 S: card "Q3: Step after doc upload?" · H: 3 s
 
 
-N081 · The smart contract checks data against L-C terms. One thing from chapter three: blockchain shares documents and triggers checks, while payment rails settle money.
+N081 · The smart contract checks data against L-C terms. Remember the division of labour: blockchain shares documents and triggers checks, while payment rails settle money.
 > 1 N: "Smart-contract check ✓" · 2 S: chapter 3 summary card fills and dims [F38, F40, F43]
 
 
 ## Chapter 4 · Benefits, limits and challenges on one balance scale
 
 
-N082 · Chapter four: the balance scale. First, a recall from chapter three.
+N082 · The balance scale: gains against risks. One from the blockchain part first.
 > 1 S: chapter title "4 · Benefits, limits & challenges" · 2 S: balance scale appears
 
 
@@ -417,7 +417,7 @@ N092 · Challenge four: private stablecoins versus central bank digital currency
 > 1 C: trap card "Stablecoins: fail singleness, elasticity, integrity | CBDC: sovereign fiat (RBI pilots Nov/Dec 2022)" [F50]
 
 
-N093 · Pause check, chapter four. One: name any two frictions in traditional correspondent cross-border payments.
+N093 · Gains and risks, tested. One: name any two frictions in traditional correspondent cross-border payments.
 > 1 S: pause card "Ch 4 Check · Q1: 2 frictions in correspondent banking?" · H: 3 s
 
 
@@ -429,7 +429,7 @@ N095 · Only in India, though a cross-border payment's foreign leg may also be k
 > 1 N: "Only in India ✓" · 2 S: card "Q3: 3 tests stablecoins fail?" · H: 3 s
 
 
-N096 · Singleness of money, elasticity, and integrity. One thing from chapter four: technology brings speed and visibility, while cyber, legal, privacy, and interoperability need governance.
+N096 · Singleness of money, elasticity, and integrity. The balance in one line: technology brings speed and visibility, while cyber, legal, privacy, and interoperability need governance.
 > 1 N: "Singleness, elasticity, integrity ✓" · 2 S: balance scale locks in equilibrium [F47, F48, F50]
 
 

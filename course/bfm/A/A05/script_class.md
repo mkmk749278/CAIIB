@@ -18,12 +18,13 @@
   the option period (~3.5 min) · 4 usance bills (~2.5 min) · close (~1 min).
 - **Cue sheet**: S scene · N note · G glow · M map · C card · B board mark · H hold. Picture: the rate ladder with a
   calendar strip beside it; the "bank's favour" arrow.
+* Sameness pass (2026-12-07, owner: "sameness is the main problem"): 16 template lines reworded in this lesson's own words (lesson_spec "Natural, not a template"); no fact, number or line id changed.
 
 ---
 
 ## Warm-up
 
-N001 · [warmly] Hi, everyone. Calculator out, please; today we look a little ahead.
+N001 · [warmly] Hi, everyone. Today we look a little ahead, at rates for money that moves later.
 > 0 C: rule-version card · 1 S: notebook page; title "A05 · Today's price for a later date"; calculator beside it
 
 N002 · Last class, I asked: why is the dollar dearer three months from now? We answer it today. Forex sums came in all seven exam cycles we studied.
@@ -40,7 +41,7 @@ N005 · Hold that thought. By the end, you'll quote him the exact rate.
 
 ## Chapter 1 · Value dates
 
-N006 · Chapter one. Every forex deal has two dates. The day you agree it, and the day the money moves. That second day is the value date.
+N006 · Every forex deal has two dates. The day you agree it, and the day the money moves. That second day is the value date.
 > 1 S: chapter title "1 · Value dates" · 2 S: calendar strip; "deal date" and "value date" pins [F1]
 
 N007 · Cash, or ready, means the money moves the same day. Value next day, or tom, means the next working day.
@@ -70,21 +71,21 @@ N014 · A forward with a bank is O-T-C, over the counter. Any amount, any date.
 N015 · A currency future is standard, traded on an exchange. You keep a deposit there, topped up daily. The clearing corporation guarantees every deal.
 > 1 S: second column "future: exchange (since 2008) · USD 1,000 lots · daily deposit (margin) · clearing corporation guarantee" [F20] · 2 N: "futures margin = a deposit, not the bank's rate margin"
 
-N016 · Pause check for chapter one. One. Spot is which day after the deal?
+N016 · Dates first, because the exam loves them. One. Spot is which day after the deal?
 > 1 S: card "spot = ?" · H: 3 s
 
 N017 · The second working day. Two. A known holiday on the delivery date. Earlier day or later day?
 > 1 N: "2nd working day ✓" · H: 3 s
 
-N018 · Earlier, the working day before. Three, the twist. A one-month forward is counted from which date?
+N018 · Earlier, the working day before. Three, watch the starting point. A one-month forward is counted from which date?
 > 1 N: "known → earlier ✓" · H: 3 s
 
-N019 · From spot. [seriously] If you remember one thing from chapter one: spot is two working days, and forwards count from spot.
+N019 · From spot. So: spot is two working days, and forwards count from spot.
 > 1 N: "from spot ✓" · 2 S: the strip; finished parts dim to grey
 
 ## Chapter 2 · Premium and discount
 
-N020 · Chapter two. First, from chapter one. A forward with a bank: exchange or over the counter?
+N020 · Now, where forwards are bought. A forward with a bank: exchange or over the counter?
 > 1 S: chapter title "2 · Premium and discount" · H: 3 s
 
 N021 · Over the counter. Now, the price. A forward rate is the spot rate, plus or minus some points. Here, points are just rupees. Zero point three six is thirty-six paise.
@@ -102,7 +103,7 @@ N024 · Press along. Spot eighty-five point six zero, eighty-five point six two.
 N025 · Small then big, so add. Bid: eighty-five point six, plus point three six, equals. Eighty-five point nine six. Ask: eighty-five point six two, plus point three nine, equals. Eighty-six point zero one.
 > 1 S: keys 85.60 + 0.36 = · H: 6 s (after "equals") · 2 S: keys 85.62 + 0.39 = · H: 6 s · 3 B: box "2m forward 85.96 / 86.01"
 
-N026 · Now last class's question. Why is the dollar dearer later? Many of you think the market expects the rupee to fall.
+N026 · Now last class's question. Why is the dollar dearer later? The popular answer: the market expects the rupee to fall.
 > 1 S: thought bubble "the rupee will fall?" · H: 3 s
 
 N027 · Not quite. The premium comes from interest rates. Rupee deposits pay more than dollar deposits. The forward rate evens that out.
@@ -147,18 +148,18 @@ N031d · Point four percent. So eighty-three point five, times one point zero ze
 N031e · One condition. The premium follows the interest gap fully only when both currencies are freely convertible. For the rupee, exporters' and importers' demand also moves it.
 > 1 C: card "premium = interest gap exactly → only for freely convertible currencies" [F10] · 2 N: "C01: how dealers trade the gap"
 
-N032 · Pause check for chapter two. One. Points zero point two four, zero point two zero. Premium or discount?
+N032 · Read these points for me. One. Zero point two four, zero point two zero. Premium or discount?
 > 1 S: card "0.24 / 0.20 → ?" · H: 3 s
 
 N033 · Discount. Big then small, so take away. Two. Which currency trades at a forward discount, the higher-interest one or the lower?
 > 1 N: "discount ✓" · H: 3 s
 
-N034 · The higher-interest one. [seriously] If you remember one thing from chapter two: small then big, add; and the premium is the interest gap.
+N034 · The higher-interest one. The pattern to keep: small then big, add; and the premium is the interest gap.
 > 1 N: "higher interest → discount ✓" · 2 S: the ladder; finished parts dim to grey
 
 ## Chapter 3 · The option period
 
-N035 · Chapter three. First, from chapter two. Zero point three six, zero point three nine. Add or take away?
+N035 · Points again, the other way. Zero point three six, zero point three nine. Add or take away?
 > 1 S: chapter title "3 · The option period" · H: 3 s
 
 N036 · Add. Now, like our importer, a customer often doesn't know the exact day. So he picks a window: the option period.
@@ -200,18 +201,18 @@ N046 · The bank buys at a premium, so only to the first date, the end of month 
 N047 · Did you get eighty-six point zero seven one one? You used three-month points, the last date. That's the trap.
 > 1 C: trap card "3m points → 86.0711 ✗ · first date → 85.8912 ✓" [F12]
 
-N048 · Pause check for chapter three. One. How long can an option period be?
+N048 · Option forwards, tested. One. How long can an option period be?
 > 1 S: card "option period ≤ ?" · H: 3 s
 
-N049 · One month at most. Two, the twist. The bank buys dollars at a discount. First date or last date?
+N049 · One month at most. Two, think like the bank. It buys dollars at a discount. First date or last date?
 > 1 N: "1 month ✓" · H: 3 s
 
-N050 · The last date. The discount is biggest there, so the rate is lowest. [seriously] If you remember one thing from chapter three: pick the date that's best for the bank.
+N050 · The last date. The discount is biggest there, so the rate is lowest. The banker's rule: pick the date that's best for the bank.
 > 1 N: "purchase + discount → last date ✓" · 2 C: card, four rows "sale+premium → last · sale+discount → first · purchase+premium → first · purchase+discount → last" [F12] · 3 S: finished parts dim to grey
 
 ## Chapter 4 · Usance bills
 
-N051 · Chapter four. First, from chapter three. Bank selling, premium. First date or last?
+N051 · Warm-up for the bill sums. Bank selling, premium. First date or last?
 > 1 S: chapter title "4 · Usance bills" · H: 3 s
 
 N052 · Last. Now, a usance bill: a bill with time to pay. The buyer pays sixty days after sight, after he first sees the bill. The bank buys the bill today.
@@ -244,7 +245,7 @@ N057 · Rounded first: eighty-five point eight three one one, times twenty thous
 N058 · One exception. If the bill has a fixed due date, the bank already knows when it's paid. Then the transit period doesn't apply.
 > 1 C: card "fixed due date → no transit period" [F16]
 
-N059 · [seriously] If you remember one thing from chapter four: usance plus transit, round in the bank's favour, then the margin.
+N059 · [seriously] Every bill sum follows the same route: usance plus transit, round in the bank's favour, then the margin.
 > 1 S: the strip; finished parts dim to grey
 
 ## Close
@@ -252,7 +253,7 @@ N059 · [seriously] If you remember one thing from chapter four: usance plus tra
 N060 · Back to our importer. Wait and hope, or fix the rate? He fixes it, at eighty-six point one one three two, to know his cost.
 > 1 S: importer card returns; "fix the rate today" glows · 2 B: box "86.1132 · cost known"
 
-N061 · Now the map, from memory. Branch one. Spot is which day?
+N061 · Fill the map in yourself. Branch one. Spot is which day?
 > 1 M: branch "Rates", nodes "value dates · premium / discount · option period · usance bill" empty · H: 5 s
 
 N062 · The second working day; forwards count from it. Branch two. Small then big?
