@@ -18,6 +18,18 @@ Never a new loose doc.
 ## Current stage (update this block whenever the stage changes)
 - **Paper 1 = CAIIB Bank Financial Management (BFM)** (owner, 2026-11-14). Target exam **May/June 2027**, so rules
   as at the **31 Dec 2026** cut-off unless the owner says otherwise.
+- **NOW (owner, 2026-12-08, replaces "scripts first" and "build the full course before publishing"): YouTube is the
+  product.** "First prepare best video for YouTube syllabus of BFM, that we upload first to YouTube, then daily
+  possible max videos according to YouTube policies; we keep all BFM course in YouTube and remaining subjects also;
+  BFM remains public, all other subjects members only; we charge membership, that's it." Decisions (owner, same day):
+  (1) first upload = video **00 rewritten as the BFM syllabus video** (`course/bfm/00_start/script_class.md` y1;
+  YouTube texts `youtube.md`); (2) voice: **owner takes the ElevenLabs Creator plan**, records the blocks from the
+  voice page, every take enhanced with Resemble (as before); (3) pace: **as many uploads a day as YouTube allows**
+  (we space them at fixed times; YouTube publishes no daily number; its inauthentic / mass-produced rule is judged
+  across the whole channel); (4) **do not tick YouTube's "altered or synthetic content" box** (owner chose this over
+  the recommendation; YouTube may still add its label). Members-only needs memberships, which open at 500
+  subscribers + 3,000 public watch hours in 12 months (or 3 m Shorts views in 90 days): BFM public builds that first.
+  Upload order = course order (00, then Module A in order) unless the owner reorders. PLAYBOOK §7 (2026-12-08).
 - **NOW (owner, 2026-11-21): write every BFM script first. No recording, no video, no builds until all scripts are
   done.** Per lesson: fact sheet → script with cue sheet → three independent reviews → fix until ADOPT → voice page
   (`voice_blocks.py`). Then compare the whole written course with the public classes (31 Module A captions, Drive
@@ -56,6 +68,11 @@ Never a new loose doc.
     "Read NARRATION_START_HERE.md and do it for lesson C08"; then `tools/gemini/pull_inbox.py C08`,
     `tools/gemini/narration_check.py C08`, agent listener on the blind P / Q files, owner's Gemini on the same, content
     review of the Gemini draft. If it wins or ties, Gemini drafts the plain-words / listener pass for the other lessons.
+    **Owner rule (2026-12-08, after g2): "You do all the work; take review from Gemini to refine it further only."**
+    Claude writes and fixes every script (the listener / plain-words pass included); Gemini is a reviewer only (the
+    owner's fresh-Gemini listener on the spoken-text file, Drive `_gemini/narration/`). No more Gemini drafting rounds.
+    **C08 g3 (Claude, on the g2 base) written 2026-12-08: `C/C08/script_class.md` (c3.1 kept as `script_class_c3.md`);
+    reviews pending: agent listener `listener_C08_g3.md`, content `review_g3.md`, owner's Gemini on `C08_lesson_g3.txt`.**
     **Result g2 (2026-12-08): clean g2 wins narrowly** (Gemini's final save doubled lines: always run
     `tools/gemini/dedupe_draft.py <ID>` after `pull_inbox.py`; agent listener g2 6.5/5.5 vs ours 6/5; `review_g2.md`
     ADOPT WITH FIXES 0 H / 3 M, broader than ours). Gemini's own loop stalls at flow 6: the remaining faults are
@@ -300,7 +317,7 @@ first. Longer lessons are fine (owner). Its 30-item reviewer checklist is part o
 - **Updates**: a short video and page for every RBI change before the IIBF cut-off.
 - **Audience**: bank officers studying in the evening on a phone; many in South India want English, not Hindi. Plain,
   warm Indian English.
-- **Owner decisions (2026-11-14):** build the full course before publishing; then a new YouTube channel for publicity
+- **Owner decisions (2026-11-14; publishing replaced 2026-12-08, see "NOW" above: BFM free and public on YouTube, other subjects members-only):** build the full course before publishing; then a new YouTube channel for publicity
   and free samples only; English only; a paid course with free sample lessons; Claude decides the build order.
   Still open: where the course is hosted, and pricing.
 - **Voice (owner, 2026-11-20; PLAYBOOK §5f):** ElevenLabs v3 is the course voice ("still ElevenLabs is the top

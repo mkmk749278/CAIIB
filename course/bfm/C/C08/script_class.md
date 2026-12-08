@@ -1,318 +1,542 @@
-# C08 · "Derivatives 1: OTC vs exchange, forwards, futures, and IRFs" · CLASS EDITION (script c3, with cue sheet)
-* Status: **c3.1 (2026-12-08): warm-up N002–N003 now answer C07b's homework (HTM 5 % sales sum; owner chose a homework on C07b's own topic). Course order v5: C07 → C07b → C08.** **c2** (2026-12-07): review c1 fixes applied (USD 5 m covers OTC and exchanges alike; warm-up answers C07 homework; South Bank story with Farhan and Meera; hedge logic and the opening question answered; book comparison rows, basis, lot rounding, IRF 2009 relaunch; numbers and initialisms spoken; C08b hand-over). Re-review c2 ADOPT WITH FIXES (0 H · 1 M · 8 L), all fixed: **c3 LOCKED** (2026-12-07).
-* Plan: course/bfm/C/plans_C.md §C08 (v3 depth pass; all 6 depth/C additions + 1 depth/A addition covered). Course order v4: C07 → C08 → C08b.
+# C08 · "Derivatives 1: OTC vs exchange, forwards, futures, and IRFs" · CLASS EDITION (script g3, with cue sheet)
+* Status: **g3 (2026-12-08): Claude's rewrite on the base of Gemini's g2** (owner, 2026-12-08: "You do all the work; take
+  review from Gemini to refine it further only"). From g2 (`gemini_g2/`; content `review_g2.md` ADOPT WITH FIXES 0 H / 3 M;
+  agent listener 6.5 / 5.5): M1 (a buyer-loses check instead of a repeat), M2 (every desk term with its plain meaning
+  first), and the listener's structural points: Chapter 2's promise is kept (Imran's side-by-side opens Chapter 3), the
+  futures specs come as the contract sheet Deccan Tools asks for, the bond forward is Meera's own client deal, each exam
+  card is a client's question with every old figure explained, no "clean / clear" fillers. Greeting and goodbye kept
+  from c3 (in `greetings.md`). Previous locked version: `script_class_c3.md` (c3.1). Not locked: listener (agent +
+  owner's Gemini) and content re-review pending.
+* Plan: course/bfm/C/plans_C.md §C08. Course order v5: C07 → C07b → C08 → C08b.
 * Syllabus: C6.1 (derivatives and the treasury), C6.2 (OTC and exchange-traded products), C6.3 (forwards, futures, IRF), C5.4 (hedging with forwards and IRFs), C2.1 (forex forward and swap recall).
-* Facts: `research/bfm/facts/C6.1-C6.3_C08.md`, rows cited as [F1]–[F30]. Sums: `numericals.md` (solved twice on the basic calculator). Practice: `practice.md`. Map nodes: `map_nodes.md`.
-* Rule version (opening card): "RBI Act, 1934 (s. 45U) · SC(R)A, 1956 (s. 2(ac)) · RBI MD – Rupee Interest Rate Derivatives, 2025 (eff. 1 Mar 2026; updated 22 Sep 2026) · RBI MD – Risk Management and Inter-Bank Dealings (updated 3 Dec 2026) incl. A.P. (DIR) 25 (10 Oct 2026) · RBI MD – Market-makers in OTC Derivatives, 2021 (updated 21 Feb 2025) · RBI (Commercial Banks – Undertaking of Financial Services) Directions, 2025, para 64 (updated 5 Oct 2026) · RBI (Forward Contracts in Government Securities) Directions, 2025 (eff. 2 May 2025; updated 22 Sep 2026) · as at 31 December 2026".
-* Greeting / goodbye (c2, checked unused in greetings.md): greeting "Okay, everyone, let's get going. Last class ended on a promise: today the bank starts using derivatives."; goodbye "Both sides of the see-saw now sit on your map. Well done for staying the course; next class, we swap the risk."
-* Story: South Bank, Chennai (illustrative; continues from C04b–C07): Farhan (Mid-Office) and Meera (G-sec dealer) disagree about futures; a textile exporter's USD 50,000 receivable; Meera hedges her G-sec book with IRF.
-* Holds: questions 3–5 s; one-step sums 8 s; "your turn" numerical 15 s; blank mind map 5 s.
-* Say it right: "O-T-C"; "I-R-F"; "F-B-I-L"; "C-C-I-L"; "N-P-A"; "S-L-R"; "R-B-I"; "N-S-E"; "G-secs"; "B-P-V"; "dollar-rupee" for USD-INR; "a quarter of a paisa" for ₹0.0025.
-* Not in this video: FRAs, Interest Rate Swaps, OIS/MIBOR, currency swap types, and swaps in ALM (next class); options and premiums (later in this module); FERR 20% sum, NDDC/related-party bars, LEI/UTI, novation, and ISDA precedence (dedicated regulatory class later in this module); forward rate arithmetic (covered in Module A); the derivative rulebook: suitability, FERR, PV01 cap removal (C09b).
-* Length (c3): 96 spoken lines, 1,767 spoken words ÷ 140 wpm + 95 s holds ≈ 14.20 min (read aloud with letter strings ≈ 14.8 min); 0 lines > 25 words.
-* Cue sheet: S scene · N note · G glow · M map · C card · B board mark · H hold. Stable picture: two counterparties on a see-saw (left = OTC face-to-face; right = Exchange with a clearing house in the middle and a daily M2M ticker underneath).
-* Sameness pass (2026-12-07, owner: "sameness is the main problem"): 14 template lines reworded in this lesson's own words (lesson_spec "Natural, not a template"); no fact, number or line id changed.
+* Facts: `research/bfm/facts/C6.1-C6.3_C08.md`, rows cited as [F1]–[F30]. Sums: `numericals.md`. Practice: `practice.md`. Map nodes: `map_nodes.md`.
+* Rule version (opening card): "RBI Act, 1934 (s. 45U(a)) · SC(R)A, 1956 (s. 2(ac)) · RBI MD – Market-makers in OTC Derivatives, 2021 (updated 21 Feb 2025) · RBI MD – Risk Management and Inter-Bank Dealings (updated 3 Dec 2026) incl. A.P. (DIR) 25 (10 Oct 2026) · RBI (Commercial Banks – Undertaking of Financial Services) Directions, 2025, para 64 (updated 5 Oct 2026) · RBI MD – Rupee Interest Rate Derivatives, 2025 (eff. 1 Mar 2026; updated 22 Sep 2026) · RBI (Forward Contracts in Government Securities) Directions, 2025 (eff. 2 May 2025; updated 22 Sep 2026) · NSE Clearing IRF margins (updated 9 Mar 2026) · as at 31 December 2026".
+* Greeting / goodbye (c3, in greetings.md): greeting "Okay, everyone, let's get going. Last class ended on a promise: today the bank starts using derivatives."; goodbye "Both sides of the see-saw now sit on your map. Well done for staying the course; next class, we swap the risk."
+* Story: South Bank, Chennai (illustrative). Forex dealer Imran; textile exporter Kaveri Cottons (USD 50,000 in 60 days, fears a falling dollar); importer Deccan Tools (fears a rising dollar); two junior officers disagree whether a future is a forward with another name. G-sec dealer Meera holds ₹10 crore face value of 10-year G-secs and fears rising yields; a pension fund client asks her for a bond forward. Farhan (Mid-Office) audits the day. All names, rates, prices and amounts illustrative.
+* Story question: "How can South Bank lock a price in advance, privately at the desk or on a stock exchange, and when prices move, who pays how much?"
+* Confusion points: (1) market risk only; RBI neither market-maker nor user; the OR rule (N024–N039); (2) daily mark-to-market measured from yesterday, and both legs of a hedge (N053–N076); (3) forward ends in dollars, future ends in rupees; multiply by dollars, not lots; T+1 vs T+2 (N077–N100); (4) short, not buy, IRFs to hedge bonds (N106–N116); (5) USD 5 m once across banks and once across exchanges, old USD 100 m; old 10 % CRAR (N127–N138).
+* Holds: questions 5 s; sums 15 s; audit 10 s; recall 15 s.
+* Not in this video: FRAs, Interest Rate Swaps, OIS/MIBOR, swap types (next class); options (later in this module); FERR, NDDC/related-party bars, LEI/UTI, novation, ISDA precedence (the derivatives rulebook class); forward rate arithmetic and swap points (Module A).
+* Cue sheet: S scene · N note · G glow · M map · C card · B board mark · H hold.
 
 ---
 
 ## Warm-up
 
 N001 · [warmly] Okay, everyone, let's get going. Last class ended on a promise: today the bank starts using derivatives.
-> 0 C: rule-version card (as at 31 Dec 2026) · 1 S: notebook page; title "Derivatives 1: OTC vs Exchange, Forwards, Futures & IRFs"
+> 0 C: rule-version card (as at 31 Dec 2026) · 1 S: notebook page; title "Derivatives 1: OTC vs exchange, forwards, futures, IRFs"
 
-N002 · Homework first: opening H-T-M of eight thousand crore, three hundred crore already sold. How much more without RBI's approval?
-> 1 C: card "Homework: opening HTM ₹8,000 cr · sold ₹300 cr → more?" · H: 8 s
+N002 · First, last class's homework. South Bank's Held-to-Maturity book opened the year at eight thousand crore, and three hundred crore is already sold.
+> 1 S: recall card "Opening HTM ₹8,000 cr · already sold ₹300 cr"
 
-N003 · One hundred crore. Five per cent of eight thousand is four hundred, less the three hundred already sold.
-> 1 N: "8000 × 5 % = 400 · 400 − 300 = ₹100 crore ✓" [C07 fact sheet F29]
+N003 · Without RBI's approval, a bank may sell at most five per cent of that opening book in a year: four hundred crore.
+> 1 S: keys "8000 × 5 % = 400" · 2 N: "Yearly HTM sale cap = 5 % = ₹400 crore"
 
-N004 · One more recall from earlier in this module: when market interest rates rise, which way do existing bond prices move?
-> 1 S: recall card "Earlier recall: Rates up → Bond price ?" · H: 3 s
+N004 · Three hundred is used, so one hundred crore of room remains.
+> 1 S: keys "400 − 300 = 100" · 2 N: "Room left = ₹100 crore ✓"
 
-N005 · Bond prices fall. Keep that see-saw in mind; today we use it to protect a bond book.
-> 1 N: "Rates ↑ → Bond price ↓ (see-saw) ✓"
+N005 · Selling bonds is one way to handle a rate move. Today we meet the other way: lock the price in advance with a derivative.
+> 1 B: underline "derivative"
 
-N006 · Derivatives showed up in four of the last seven cycles, and eight questions in one December twenty twenty-five paper.
-> 1 C: card "C-DERIV: 4 of 7 recalled cycles · 8 Qs in the Dec 2025 memory-based paper (FP1 Q11, 12, 89, 90, 92, 93, 96, 97)"
+N006 · Derivatives came up in four recent exam cycles, with eight questions in one full paper, so this class pays.
+> 1 C: badge "Derivatives: 4/7 cycles · 8 questions in Dec 2025 paper"
 
-N007 · By the end, you'll tell O-T-C from exchange deals, settle a future, and hedge a bond book on your calculator.
-> 1 S: stable picture — OTC face-to-face see-saw (left) vs Exchange CCP see-saw + daily M2M ticker (right)
+N007 · Meet the people at South Bank, Chennai. Imran is the forex dealer that exporters call to fix a dollar rate.
+> 1 S: South Bank floor · name plate "Imran · Forex dealer · illustrative"
 
-## Opening
+N008 · Today, textile exporter Kaveri Cottons expects fifty thousand US dollars in sixty days and fears the dollar will fall before then.
+> 1 S: client slip "Kaveri Cottons · USD 50,000 in 60 days · illustrative"
 
-N008 · Picture a textile exporter expecting fifty thousand US dollars in sixty days, illustrative, worried the rupee will strengthen.
-> 1 S: branch desk card "Exporter receivable: USD 50,000 in 60 days (illustrative)"
+N009 · An importer client, Deccan Tools, has the opposite fear: it must pay dollars, so a rising dollar hurts it.
+> 1 S: exporter and importer on either side of a see-saw
 
-N009 · Across the desk sits South Bank, Chennai, worried about the opposite move. Both want to lock today's rate. How?
-> 1 S: exporter and bank on opposite ends of the see-saw
+N010 · Down the hall, Meera deals in government bonds. She holds ten crore of ten-year bonds and fears interest rates will rise.
+> 1 S: name plate "Meera · G-sec dealer" · screen "10-year G-secs · ₹10 cr face value · illustrative"
 
-N010 · Two South Bank officers disagree. Farhan says a currency future is just a bank forward with an exchange label.
-> 1 C: card "Farhan: same contract, new label" vs "Meera: clearing house + daily cash = different"
+N011 · And Farhan, who checks risk from the Mid-Office, between the dealers and the accounts, will audit the day's deals at the end.
+> 1 S: name plate "Farhan · Mid-Office · illustrative"
 
-N011 · Meera says the clearing house and the daily cash settlement make it a different animal. Who is right?
-> 1 G: "Who is right?" · H: 3 s
+N012 · So here is today's question. How can they lock a price in advance, privately with the bank or on a stock exchange?
+> 1 C: question card "1. Privately with the bank, or on a stock exchange?"
 
-## Chapter 1 · What a derivative is, three purposes, and market-makers vs users
+N013 · And when prices move, which side pays, and how much? By the close, you will work out both.
+> 1 C: question card adds "2. When prices move, who pays how much?" · 2 M: branch root "Derivatives"
 
-N013 · A derivative is a contract settled at a future date whose value comes entirely from an underlying rate, price, or index.
-> 1 N: "Derivative = value from underlying; settled at future date [F1]" · B: underline "underlying" · N: "underlyings: rates, FX, bonds, credit, commodities, indices, weather · players: hedgers, speculators, arbitrageurs [F2, F3]"
+## Chapter 1 · What a derivative is, and who sits at the table
 
-N014 · No underlying, no value. The R-B-I Act defines it this way, in section forty-five U.
-> 1 N: "RBI Act s. 45U(a): value derived from an underlying (rate, FX, credit, security price) · SC(R)A s. 2(ac) [F1, F2]"
+N014 · Picture a wedding caterer who signs a fixed menu price six months before the wedding.
+> 1 S: chapter title "1 · What a derivative is" · 2 S: signed wedding menu card
 
-N017 · So why does a bank treasury use derivatives? Three reasons.
-> 1 M: Derivatives → Purposes [F4]
+N015 · That signed card is worth nothing by itself. Its value comes entirely from what food prices do by the wedding day.
+> 1 C: card "Derivative = settled on a future date · no stand-alone value" [F1, F2]
 
-N018 · First, hedging its own balance sheet and A-L-M mismatches. Second, customer service for clients. Third, proprietary trading and market-making.
-> 1 N: "3 Treasury uses: (1) Hedging/ALM (2) Customer service (3) Trading/Market-making [F4]"
+N016 · A derivative works the same way: a contract settled on a future date, whose value comes from something else, called the underlying.
+> 1 N: "Underlying = the rate, price or index it tracks" [F1]
 
-N019 · Can derivatives hedge any bank risk, even operational errors or legal enforceability? Pause and check.
-> 1 C: Misconception check "Can derivatives hedge operational or legal risk?" · H: 3 s
+N017 · For Kaveri Cottons, the underlying is the dollar-rupee rate. It can also be an interest rate, a bond, a share, a credit rating, or cotton.
+> 1 C: card "Underlyings: interest rates · FX rates · bonds · shares · indices · credit ratings · commodities" [F1, F2]
 
-N020 · No. Derivatives manage market risks like interest-rate and currency risk. Legal risk needs standard agreements; operational risk needs internal controls.
-> 1 C: Trap card "Wrong: hedges all risks | Right: market risk only [F5]"
+N018 · Two laws define a derivative: the RBI Act, in section forty-five U, and the Securities Contracts Regulation Act, in section two, clause a c.
+> 1 C: card "RBI Act, 1934 s. 45U(a) · SC(R)A, 1956 s. 2(ac)" [F1, F2]
 
-N021 · R-B-I rules split every participant into two camps: a market-maker or a user. What is the key difference?
-> 1 S: two columns "Market-Maker" vs "User" · H: 3 s
+N019 · People come to these markets for one of three reasons. Hedgers, like Kaveri Cottons, come to cut a risk.
 
-N022 · A market-maker quotes prices to users and other market-makers, and need not hold any underlying risk of its own.
-> 1 N: "Market-maker: quotes prices; no underlying needed [F6]"
+N020 · Speculators come to bet on a move. Arbitrageurs come to profit from a price gap between two markets.
+> 1 C: card "3 roles: Hedgers (cut risk) · Speculators (bet) · Arbitrageurs (price gaps between markets)" [F3]
 
-N023 · In rupee rate derivatives, any scheduled bank, standalone primary dealers, upper-layer N-B-F-Cs and five development institutions can be market-makers.
-> 1 N: "IRD Market-makers: Scheduled Banks, SPDs, NBFC-UL, EXIM/NABARD/NHB/SIDBI/NaBFID [F7]"
+N021 · Inside South Bank's treasury, derivatives serve three purposes.
+> 1 S: three numbered boxes [F4]
 
-N024 · In forex, the authorised dealer banks, and standalone primary dealers authorised for forex, make markets. And R-B-I itself?
-> 1 G: "What about RBI?" · H: 3 s
+N022 · One: protecting the bank's own balance sheet, which bankers call Asset Liability Management, matching what the bank owns with what it owes.
+> 1 N: "1. Hedging / ALM (own balance sheet)" [F4]
 
-N025 · Neither. R-B-I is the regulator, in neither list. Everyone who isn't a market-maker is a user.
-> 1 C: card "RBI = regulator, not in either list [F7]"
+N023 · Two: serving customers, by selling hedges to clients like Kaveri Cottons. Three: trading for the bank's own profit, within limits.
+> 1 N: "2. Customer hedges · 3. Proprietary trading & market-making (within limits)" [F4]
 
-N026 · Users are retail or non-retail. A resident company is non-retail with five hundred crore net worth, or one thousand crore turnover.
-> 1 N: "Non-retail user: ₹500 cr net worth OR ₹1,000 cr turnover (plus FIs, insurers, MFs, non-resident entities) [F8]"
+N024 · All three deal with prices that move.
 
-N027 · Quick check. One: is R-B-I a market-maker, a user, or neither?
-> 1 C: Pause Check 1 (Q1) · H: 3 s
+N025 · So can a derivative protect the bank when a dealer mistypes a figure, or when it loses a court case?
+> 1 S: mistyped figure · legal file with red cross
 
-N028 · Two, a mixed case: four hundred crore net worth, but twelve hundred crore turnover. Retail or non-retail?
-> 1 C: Pause Check 1 (Q2 twist) · H: 4 s
+N026 · No. Derivatives cover market risk only: moves in interest rates, exchange rates and prices.
+> 1 C: trap card "'Derivatives hedge operational / legal risk' ✗ · Market risk only ✓" [F5]
 
-N029 · Neither: R-B-I regulates. And non-retail, because either test is enough, and turnover crosses one thousand crore.
-> 1 C: card "Answers: RBI = neither ✓ · non-retail (₹1,200 cr ≥ ₹1,000 cr turnover) ✓ [F7, F8]"
+N027 · A typing mistake needs internal controls, and the legal risk needs standard signed agreements.
+> 1 N: "Operational → internal controls · Legal → standard agreements (e.g. ISDA)" [F5]
 
-N030 · Derivatives hedge market risk only, and R-B-I is never a market-maker.
-> 1 B: box "Market risk only · RBI = regulator"
+N028 · Now, who sits across the table from Kaveri Cottons? Think of a bazaar: shopkeepers who quote prices, and customers who come to buy.
+> 1 S: table split "Market-makers (quote prices)" vs "Users (deal)" [F6]
 
-## Chapter 2 · OTC vs exchange-traded, daily M2M, membership, and the USD 5 million rule
+N029 · RBI calls the shopkeepers market-makers. A market-maker quotes a buying and a selling price, and needs no risk of its own to hedge.
+> 1 N: "Market-maker = quotes two-way prices · no underlying exposure needed" [F6]
 
-N031 · Next chapter, starting with recall: what net worth or turnover makes a resident corporate a non-retail user?
-> 1 S: recall card "Ch 1 recall: Non-retail corporate threshold?" · H: 3 s
+N030 · In rupee interest-rate deals, the shopkeepers are scheduled banks, and Primary Dealers, firms that specialise in government bonds.
 
-N032 · Five hundred crore net worth or one thousand crore turnover. Now, back to Farhan and Meera.
-> 1 N: "₹500 cr net worth OR ₹1,000 cr turnover ✓ [F8]"
+N031 · Also the largest finance companies, and five national finance institutions such as EXIM Bank and NABARD.
+> 1 C: card "Rupee IRD market-makers: Scheduled Banks · SPDs · NBFC-Upper Layer · 5 AIFIs (EXIM, NABARD, NHB, SIDBI, NaBFID)" [F7]
 
-N033 · Every derivative trades in one of two places: over the counter, O-T-C, or on an exchange.
-> 1 M: Derivatives → OTC vs exchange [F10, F11]
+N032 · In rupee forex deals, the shop is smaller. Banks with a full foreign exchange licence quote, called Authorised Dealer Category-One banks.
 
-N034 · Careful: a deal on an electronic trading platform is still O-T-C. Only exchange trades aren't.
-> 1 C: card "OTC = everything off-exchange, INCLUDING ETPs (FX MD 1(i)(32)) [F10]"
+N033 · So do a few Primary Dealers that hold a forex licence.
+> 1 C: card "FX market-makers: AD Cat-I banks · AD Cat-III SPDs" [F7]
 
-N035 · On the O-T-C side, two parties deal face to face: any amount, any date, and the bank's price includes its margin.
-> 1 S: highlight left side of see-saw (OTC: bespoke, bilateral counterparty risk) [F11]
+N034 · And the Reserve Bank? It is the referee: neither a market-maker nor a user.
+> 1 C: trap card "'RBI is a market-maker / user' ✗ · RBI regulates (neither) ✓" [F7]
 
-N036 · Each side carries the other's default risk, prices are less visible, and most deals end in delivery, usually to hedge a real exposure.
-> 1 C: card "OTC: customised · bank quote + margin · counterparty risk present · security at the bank's discretion · mostly delivery · mostly hedging [F11]"
+N035 · Everyone else is a user, and users sit in two groups: retail and non-retail.
+> 1 S: two user groups "Retail" · "Non-retail" [F8]
 
-N037 · On the exchange side, a clearing corporation stands in the middle as central counterparty, so counterparty risk for you disappears.
-> 1 S: highlight right side of see-saw (Exchange: CCP in middle, standardised) [F11]
+N036 · Non-retail means the big players: regulated financial firms, foreign entities, and Indian companies with five hundred crore net worth or one thousand crore turnover.
+> 1 C: card "Non-retail company: net worth ≥ ₹500 cr OR turnover ≥ ₹1,000 cr (latest audited)" [F8]
 
-N038 · Lots, ticks and expiries are standard, prices are on screen, most deals settle in cash, and most players use them for trading.
-> 1 C: card "Exchange: standard lot / tick / expiry · screen price · CCP guarantee · mostly cash-settled · mostly trading · exit by an opposite trade · big market-maker banks lay off residual positions here [F11]"
+N037 · Cross either line and the company is non-retail. Everyone else, including a mid-sized firm like Kaveri Cottons, is retail.
+> 1 N: "Cross either bar → non-retail · all others = retail" [F8]
 
-N039 · How does the clearing house stay safe? Margin upfront, and every day's gain or loss paid in cash the next day.
-> 1 N: "Exchange safety: Initial Margin + ELM + Daily M2M in cash (T+1) [F12]" · B: underline "Daily M2M"
+N038 · A big company may choose to be treated as retail, for more protection.
 
-N041 · Back to our exporter. She sells fifty lots of dollar-rupee futures at eighty-four fifty. One lot is one thousand dollars.
-> 1 N: "Short 50 lots x USD 1,000 = USD 50,000 @ ₹84.5000 [F22]" · S: "Sum 1 (worked): exporter daily M2M (illustrative)" [F12, F22, F23]
+N039 · And a smaller firm may ask to move up, if the bank finds it understands the risks.
+> 1 N: "Opt down (big → retail) · opt up (small → non-retail, if the bank is satisfied)" [F8]
 
-N042 · Day one settles at eighty-four twenty. Eighty-four point five minus eighty-four point two: zero point three.
-> 1 N: "Day 1 DSP = ₹84.2000 · Seller gain/USD: 84.5000 − 84.2000 = +0.3000"
+N040 · Why does the group matter? A retail user may use these contracts only to hedge a real exposure, never to bet.
+> 1 N: "Resident retail = hedging only" [F9]
 
-N043 · Times fifty thousand: fifteen thousand rupees, credited in cash the next day.
-> 1 N: "0.3000 x 50,000 = +₹15,000.00 (credited T+1) [F12, F23]"
+N041 · A non-retail user may take rupee interest-rate positions without any exposure.
 
-N044 · Day two settles at eighty-four sixty-five. Start from day one's eighty-four twenty, not her entry: minus zero point four five.
-> 1 N: "Day 2 DSP = ₹84.6500 · Move: 84.2000 − 84.6500 = −0.4500"
+N042 · But in a rupee forex deal where real currency changes hands, every user needs a real exposure.
+> 1 N: "Non-retail: rupee IRD, no purpose limit · deliverable INR FX: exposure needed for all" [F9] · 2 M: node "who and why"
 
-N045 · Times fifty thousand: twenty-two thousand five hundred debited. Net over two days: minus seven thousand five hundred.
-> 1 N: "−0.4500 x 50,000 = −₹22,500.00 · Net: −₹7,500.00" · C: Error check "Common mistake: resetting from Day 0 instead of Day 1 DSP"
+N043 · Check yourself. A company has four hundred crore net worth and twelve hundred crore turnover. Retail or non-retail?
+> 1 S: check card "Net worth ₹400 cr · Turnover ₹1,200 cr → retail or non-retail?" · H: 5 s
 
-N045a · Is she worse off? No. The rupee weakened, so her real dollars now fetch more. Futures plus receivable still lock about eighty-four fifty.
-> 1 C: card "Futures −₹7,500 · receivable +0.15 × 50,000 = +₹7,500 · locked ≈ ₹84.50 (illustrative)"
+N044 · Non-retail. The rule says or, so the turnover alone is enough.
+> 1 N: "Non-retail (turnover ≥ ₹1,000 cr) ✓" [F8]
 
-N046 · So Meera was right: the hedge works like a forward, but the daily cash swings are real, and you must fund them.
-> 1 G: "Meera was right" · N: "Futures hedge like a forward · daily cash swings must be funded [F12, F13]"
+N045 · Kaveri Cottons, then, is a retail user with a real export bill, so it may hedge. The only question is where.
+> 1 S: Kaveri Cottons slip moves to Imran's desk
 
-N047 · Can any bank become a trading and clearing member on a currency-futures exchange? Four tests.
-> 1 S: eligibility checklist card "AD Cat-I bank: currency-derivatives membership (CB – Undertaking of Financial Services Directions 2025, para 64) [F14]"
+N046 · Two junior officers on Imran's desk disagree. One says a stock exchange future is just a bank forward with another name.
+> 1 S: two junior officers at Imran's desk · 2 N: "Officer A: 'Future = forward with another name'"
 
-N048 · Five hundred crore net worth, minimum capital with the conservation buffer, net N-P-A within three per cent, and three years of profit.
-> 1 N: "4 Norms: Net worth >= ₹500 cr · Min capital + CCB · Net NPA <= 3% · 3-yr net profit [F14]"
+N047 · The other says the daily cash on an exchange changes everything. Let's see who is right.
+> 1 N: "Officer B: 'Daily cash settlement changes everything'"
 
-N049 · Old notes say ten per cent C-R-A-R; that wording is gone. Fail any test, and the bank joins only as a client.
-> 1 C: trap card "Old: CRAR ≥ 10 % ✗ (2016 MD fn 16) · now: minimum prescribed capital incl. CCB ✓ · fail any test → client only [F14]"
+## Chapter 2 · Privately with the bank, or on a stock exchange
 
-N050 · Now the biggest twenty twenty-six change. How much can a user hedge, in rupee currency derivatives, without proving the underlying?
-> 1 S: alert card "10 Oct 2026 Rule Change (Circular No. 25)" · H: 3 s
+N048 · A deal done privately with a bank, anywhere outside a recognised stock exchange, is called over the counter, or O-T-C.
+> 1 S: chapter title "2 · OTC vs exchange" · 2 C: card "OTC = traded outside a recognised stock exchange" [F10]
 
-N051 · Since ten October twenty twenty-six, five million dollars, down from one hundred million: one limit across all exchanges, and a separate one across all banks.
-> 1 C: card "No-proof limit: USD 100 m → USD 5 m (10 Oct 2026, A.P. (DIR) 25 para 2(c)) · each facility separately: OTC across all ADs · ETCD across all exchanges · outstanding notional [F15]" · B: box "USD 5 million"
+N049 · Even a deal on an online trading screen between banks stays O-T-C, because no stock exchange stands in the middle.
+> 1 C: card adds "incl. Electronic Trading Platforms (ETPs)" [F10]
 
-N052 · It's the same five million you met for bank forwards. And the user must still have a real exposure behind it.
-> 1 C: card "Valid underlying exposure must exist (FX MD Part A §I 3.4(i)(a)) · above USD 5 m: designated AD monitors, fully backed · 'USD 100 m' ✗ old (some study material still prints it) · cancelled INR hedge: no rebooking · rollover on maturity ✓ [F15, F16]"
+N050 · Think of O-T-C as a tailored shirt. Imran can write Kaveri Cottons a forward for exactly fifty thousand dollars, due in exactly sixty days.
+> 1 S: left panel "OTC: custom amount · custom date" [F11]
 
-N053 · Exchanges, tested. One: does that five-million limit apply only on exchanges?
-> 1 C: Pause Check 2 (Q1) · H: 3 s
+N051 · The catch: each side depends on the other to pay. If one side fails, the other loses. That is counterparty risk.
+> 1 N: "OTC: bilateral counterparty risk" [F11]
 
-N054 · Two, a loss year: a bank passes three tests but made a loss last year. Can it trade currency futures at all?
-> 1 C: Pause Check 2 (Q2 twist) · H: 4 s
+N052 · The bank's rate also carries its own margin, and most O-T-C deals end with real dollars delivered, because the client is hedging a real bill.
+> 1 N: "OTC: bank margin in quote · mostly delivery · mostly hedging" [F11]
 
-N055 · No: it applies on exchanges and, separately, with banks. And yes, the bank can trade, but only as a client.
-> 1 C: card "Answers: USD 5 m on exchanges + a separate USD 5 m with banks ✓ · client only (fails 3-year profit) ✓ [F14, F15]"
+N053 · An exchange contract is a ready-made shirt: fixed sizes, fixed dates, prices everyone sees on the screen, and an easy exit on any day.
+> 1 S: right panel "Exchange: standard lots · fixed expiry · screen prices · easy exit" [F11]
 
-N056 · The exchange gives you a clearing house and daily cash settlement; the five-million limit applies on each side separately.
-> 1 B: box "CCP + daily M2M · USD 5 m each: OTC (all ADs) · ETCD (all exchanges)"
+N054 · In the middle of every exchange deal stands a clearing house, called the central counterparty, or C-C-P.
+> 1 S: clearing house icon between buyer and seller [F11]
 
-## Chapter 3 · Forwards, futures, currency futures, and OTC G-Sec bond forwards
+N055 · It becomes the buyer to every seller and the seller to every buyer, so nobody depends on the stranger on the other side.
+> 1 N: "CCP = buyer to every seller, seller to every buyer ✓" [F11]
 
-N057 · Before futures: if a user cancels a rupee forward after ten October, can the bank rebook it?
-> 1 S: recall card "Ch 2 recall: Rebooking cancelled INR forwards?" · H: 3 s
+N056 · Exchange deals mostly end in cash, not delivery, and most people there are traders, not hedgers.
+> 1 N: "Exchange: mostly cash-settled · mostly trading" [F11]
 
-N058 · No rebooking is permitted, though rollover on maturity is still allowed. Now let us compare forwards and futures closely.
-> 1 N: "No rebooking · Rollover on maturity allowed ✓ [F16]"
+N057 · But if the clearing house stands behind everyone, how does it keep itself safe?
+> 1 S: clearing house icon with a question mark
 
-N059 · From the forex module: a forward is an O-T-C deal, binding on both sides, settling beyond spot at a rate fixed today.
-> 1 M: Derivatives → Forwards [F17] · N: "FX Forward: OTC, > 2 business days, binding on both sides [F17]" · N: "FX swap = near leg + reverse far leg (spot + forward) [F18]"
+N058 · First, a deposit before you trade, called the initial margin, plus an extra deposit for very bad days, called the extreme loss margin.
+> 1 C: card "Upfront: Initial Margin + Extreme Loss Margin" [F12]
 
-N059a · So, our opening pair: one forward between them locks both, from opposite sides. Or each trades futures, facing the clearing house.
-> 1 C: card "Lock today's rate: OTC forward (exporter ↔ bank) · or futures (each faces the CCP)"
+N059 · Second, every evening it marks every contract to that day's settlement price, and the day's gain or loss is paid in cash. That is mark-to-market.
+> 1 C: card "Daily mark-to-market (M2M) = day's gain/loss paid in cash" [F12]
 
-N061 · A future is a standardised exchange forward. Both buyer and seller carry a binding linear obligation with unlimited gain or loss.
-> 1 M: Derivatives → Futures [F19] · N: "Futures: binding obligation, linear symmetric payoff [F19]"
+N060 · The cash moves the next working day, written T plus one, where T is the trade day.
+> 1 B: underline "cash on T+1" [F12]
 
-N063 · Exchange currency futures began on N-S-E on twenty-nine August two thousand eight. Today, seven currency pairs, up to twelve months.
-> 1 C: card "NSE 29 Aug 2008 · BSE 1 Oct 2008 · MCX-SX (now MSE) 7 Oct 2008 · 7 pairs (4 INR + 3 cross) · ≤ 12 months [F20, F21]"
+N061 · So the second officer was right. With a forward, nothing moves until the end. With a future, cash moves every single day.
+> 1 C: trap card "'Future = forward with another name' ✗ · Daily cash M2M ✓" [F12]
 
-N064 · A dollar-rupee lot is one thousand dollars, the tick is a quarter of a paisa, and everything settles in rupees.
-> 1 N: "USD/INR: 1 lot = USD 1,000 · Tick = ₹0.0025 · Cash-settled in INR at FBIL Reference Rate [F22]"
+N062 · Daily cash stops losses from piling up unseen. The price: the firm must keep cash ready for a bad day.
+> 1 N: "Benefit: no loss pile-up · Cost: cash ready for margin calls" [F12]
 
-N065 · Final settlement uses the F-B-I-L Reference Rate. Basis, spot minus futures, shrinks to zero at expiry.
-> 1 C: card "Basis = spot − futures → 0 at expiry · last trading day: 2 working days before the month's last business day · 'last Wednesday' ✗ old [F22, F23]"
+N063 · Let's watch that cash move. Exchange contracts come in fixed bundles called lots, and one dollar-rupee lot is one thousand dollars.
+> 1 S: sum card "1 USD-INR lot = USD 1,000" [F22]
 
-N066 · Faded sum. An importer buys twenty lots of dollar-rupee futures at eighty-four forty.
-> 1 S: calculation board "Sum 2 (Faded): Importer Final Settlement (illustrative)" [F22, F23]
+N064 · So Kaveri Cottons' fifty thousand dollars is fifty lots.
+> 1 S: keys "50000 ÷ 1000 = 50" · 2 N: "USD 50,000 = 50 lots" [F22]
 
-N067 · At expiry the reference rate is eighty-five fifteen. Eighty-five point one five minus eighty-four point four: zero point seven five.
-> 1 N: "Long 20 lots @ ₹84.4000 · FBIL = ₹85.1500 · Gain/USD = +₹0.7500" · H: 8 s
+N065 · It sells fifty lots at eighty-four point five zero. Selling a future is called going short: you lock the rate you will sell at.
+> 1 N: "Short 50 lots (USD 50,000) @ ₹84.5000 · illustrative" [F22, F23]
 
-N068 · Times twenty thousand dollars, not twenty: the importer receives fifteen thousand rupees in cash.
-> 1 N: "0.7500 x 20,000 = +₹15,000.00 received · Trap: forgetting x 1,000 lot size [F22, F23]"
+N066 · If the dollar falls below that rate, the short future gains. If the dollar rises, it loses.
+> 1 N: "Short gains when USD ↓ · loses when USD ↑" [F23]
 
-N068a · Lots come in thousands, so an odd amount can't be matched exactly. That leftover, plus basis, means a futures hedge is never perfect.
-> 1 C: card "USD 560,700 → 561 lots (USD 561,000) · lot rounding + basis = futures hedge never exact"
+N067 · Day one settles at eighty-four point two zero. The dollar fell thirty paise, so Kaveri Cottons gains.
+> 1 S: keys "84.5000 − 84.2000 = 0.3000" [F12, F23]
 
-N069 · A twenty twenty-five addition: since the second of May, O-T-C bond forwards on dated G-secs, for non-retail users only. No Treasury Bills.
-> 1 N: "OTC G-Sec Bond Forwards: eff. 2 May 2025 · Dated G-Secs ONLY (no T-Bills) [F24]"
+N068 · Thirty paise times fifty thousand dollars: fifteen thousand rupees, credited the next day.
+> 1 S: keys "0.3000 × 50000 = 15000" · 2 N: "Day 1 M2M = +₹15,000.00 (T+1)" [F12, F23]
 
-N070 · They settle through C-C-I-L or another approved agency, or in cash; G-secs held as cover still count for S-L-R.
-> 1 N: "Physical: CCIL or other RBI-approved clearing · cash: bilateral or approved arrangement · short: covered, hedging only · cover G-secs SLR-eligible [F25]"
+N069 · Day two settles at eighty-four point six five.
 
-N071 · Forwards and futures, tested. One: can you sign a bond forward on a ninety-one-day Treasury Bill?
-> 1 C: Pause Check 3 (Q1) · H: 3 s
+N070 · Here is the step people miss: measure from yesterday's eighty-four point two zero, not from the starting rate.
+> 1 S: ticker "Day 1 ₹84.2000 → Day 2 ₹84.6500" · 2 B: circle "₹84.2000" [F12]
 
-N072 · Two, a settlement: you buy dollar-rupee futures at eighty-four; the reference rate settles at eighty-three fifty. Do you receive or pay?
-> 1 C: Pause Check 3 (Q2 twist) · H: 4 s
+N071 · The rate rose forty-five paise from yesterday, so this time Kaveri Cottons pays.
+> 1 S: keys "84.6500 − 84.2000 = 0.4500" [F12, F23]
 
-N073 · No, Treasury Bills are excluded. And you pay: the rate fell below your buying price.
-> 1 N: "Answers: T-Bills excluded ✓ · Buyer pays (S < F) ✓ [F22, F23, F24]"
+N072 · Forty-five paise times fifty thousand dollars: twenty-two thousand five hundred rupees, debited.
+> 1 S: keys "0.4500 × 50000 = 22500" · 2 N: "Day 2 M2M = −₹22,500.00 (T+1)" [F12, F23]
 
-N074 · Forwards and futures both bind both sides, and rupee currency futures settle in cash at the F-B-I-L rate.
-> 1 B: box "Both bind · Cash-settled at FBIL"
+N073 · Over two days: fifteen thousand in, twenty-two thousand five hundred out, a net loss of seven thousand five hundred.
+> 1 S: keys "15000 − 22500 = −7500" · 2 N: "Net M2M = −₹7,500.00" [F12, F23]
 
-## Chapter 4 · Interest Rate Futures and hedging a bond book
+N074 · So did the hedge fail? Look at the export bill. The dollar is now fifteen paise above the locked rate.
+> 1 S: keys "84.6500 − 84.5000 = 0.1500" [F12, F23]
 
-N075 · Last chapter. Recall: on which date did currency futures start on N-S-E?
-> 1 S: recall card "Ch 3 recall: Currency futures NSE launch date?" · H: 3 s
+N075 · Fifteen paise times fifty thousand dollars: the export dollars are now worth seven thousand five hundred rupees more.
+> 1 S: keys "0.1500 × 50000 = 7500" · 2 N: "Export bill gain = +₹7,500.00" [F12, F23]
 
-N076 · Twenty-nine August two thousand eight. Now from currencies to interest rates: Interest Rate Futures, or I-R-Fs.
-> 1 M: Derivatives → IRF [F26] · N: "29 Aug 2008 ✓"
+N076 · The futures loss and the export gain cancel. Kaveri Cottons is still locked at eighty-four point five zero. That is what a hedge does.
+> 1 C: card "Futures −₹7,500 · Export bill +₹7,500 · Locked at ₹84.5000" [F12, F23] · 2 M: node "OTC vs exchange"
 
-N077 · An I-R-F is an exchange-traded contract on a notional government bond, a Treasury Bill, or an overnight rate.
-> 1 N: "IRF = exchange-traded IRD on G-Sec, T-Bill, or MIBOR (incl. Money Market Futures) [F26]"
+N077 · Now the other side. Check yourself.
 
-N078 · N-S-E first tried them in two thousand three, relaunched them in two thousand nine, and cash-settled ten-year futures arrived in two thousand fourteen.
-> 1 C: card "Jun 2003 (first) · Aug 2009 (relaunch) · Jan 2014 (cash-settled 10-yr) · Jun 2015 (6-yr & 13-yr) [F27]"
+N078 · An importer buys one lot at eighty-four point five zero, and the next day it settles at eighty-four point three zero.
+> 1 S: check card "Long 1 lot @ ₹84.5000 → next day ₹84.3000" [F12, F23]
 
-N079 · Each I-R-F lot is two lakh rupees of face value: two thousand bonds of one hundred rupees.
-> 1 C: card "1 IRF lot = ₹2,00,000 face (2,000 × ₹100) · FPIs: aggregate net long ≤ ₹5,000 cr [F28, F29]"
+N079 · Does the importer pay or receive, and how much?
+> 1 S: check card adds "Pay or receive? How many ₹?" · H: 5 s
 
-N081 · Now Meera's turn. She holds ten crore of ten-year G-secs and fears yields will rise again.
-> 1 C: card "Meera · South Bank G-sec book ₹10 cr face (illustrative)" [F30]
+N080 · It pays two hundred rupees. A buyer loses when the dollar falls: twenty paise times one thousand dollars.
+> 1 S: keys "84.5000 − 84.3000 = 0.2000" · "0.2000 × 1000 = 200" · 2 N: "Buyer pays ₹200 (USD ↓) ✓" [F12, F23]
 
-N082 · Many of you want to buy I-R-F because you expect rates to go up. Stop and check the see-saw.
-> 1 C: Misconception check "Rates ↑ → Buy IRF or Sell IRF?" · H: 3 s
+N081 · So the daily cash is settled.
 
-N083 · When yields rise, bond prices fall. Buy I-R-F, and you lose twice.
-> 1 C: card "Yields ↑ → bond price ↓ · long IRF falls too = loss twice"
+N082 · Imran now puts the two contracts side by side, a bank forward and an exchange future, to show how each one ends.
+> 1 S: two contracts on the desk, "Forward" and "Future"
 
-N083a · So you sell, or short, I-R-F: when prices drop, the short futures gain.
-> 1 C: Trap card "Wrong: Buy IRF (doubles loss) | Right: Short IRF (gains when bond price falls) [F30]"
+## Chapter 3 · How a forward ends, and how a future ends
 
-N084 · Your turn. Her bonds are at one hundred one fifty, and she shorts five hundred I-R-F lots at the same price.
-> 1 S: calculation board "Sum 3 (Your Turn): ₹10 cr G-Sec + Short 500 IRF lots @ ₹101.50 (illustrative)" [F28, F30]
+N083 · Start with the forward. A spot deal settles in two working days.
 
-N085 · Yields jump; both prices fall to one hundred point two five. Find the bond loss, the futures gain, and the net.
-> 1 N: "New price = ₹100.25 · Drop = ₹1.25 per ₹100 · Pause and solve" · H: 15 s
+N084 · A forward is the same single deal, pushed further out, at a rate fixed today.
+> 1 S: chapter title "3 · Forwards and futures" · 2 C: card "FX forward = OTC · beyond 2 working days · one exchange of currencies" [F17]
 
-N086 · Bond loss: ten crore times one point two five per cent, twelve lakh fifty thousand rupees.
-> 1 C: card "100000000 × 1.25 % = 1250000 (loss)"
+N085 · Both sides are bound, and on the due date the real dollars and rupees change hands at that fixed rate.
+> 1 N: "Forward: binding on both · real delivery at the fixed rate" [F17]
 
-N086a · Futures gain: one point two five, times two thousand, times five hundred. The same twelve lakh fifty thousand. Net, zero.
-> 1 C: card "1.25 × 2000 × 500 = 1250000 · net ₹0.00 [F28, F30]"
+N086 · You met the swap in the forex module: two deals back to back, a near one and a far one.
 
-N088 · Interest rate futures, tested. First: what is one I-R-F lot's face value? Second: to hedge bonds against rising rates, buy or short?
-> 1 C: Pause Check 4 (Q1–Q2) · H: 5 s
+N087 · A forward is just one deal.
+> 1 C: card "FX swap (recall) = near leg + far leg · Forward = one deal" [F18] · 2 M: node "forwards"
 
-N089 · Answers: two lakh rupees per lot, and you short I-R-F so falling bond prices generate an offsetting futures gain.
-> 1 N: "Answers: ₹2,00,000 ✓ · Short IRF ✓ [F28, F30]"
+N088 · The future is the exchange twin.
 
-N090 · Rates up means bond prices down, so short I-R-F to protect a bond portfolio.
-> 1 B: box "Rates ↑ → Price ↓ → Short IRF"
+N089 · It also binds both sides, and each paisa the rate moves gives the same gain or loss either way. Books call this a linear payoff.
+> 1 C: card "FX future = exchange-traded · binding · linear payoff" [F19]
+
+N090 · But it ends differently. No dollars change hands. The future ends in rupees: only the gain or loss is paid.
+> 1 N: "Future: cash-settled in INR · no USD delivered" [F22]
+
+N091 · Deccan Tools, the importer, likes the idea and asks Imran a fair question: what exactly would it be buying on the exchange?
+> 1 S: Deccan Tools' finance head at Imran's desk
+
+N092 · Imran pulls out the contract sheet. These futures have traded in India since twenty-nine August two thousand eight, when the National Stock Exchange started them.
+> 1 C: card "Currency futures: NSE 29 Aug 2008 (BSE 1 Oct 2008 · MCX-SX 7 Oct 2008)" [F20]
+
+N093 · There are seven currency pairs: four against the rupee, like the dollar, euro, pound and yen, and three pairs without the rupee.
+
+N094 · Contracts run up to twelve months.
+> 1 C: card "7 pairs (≤ 12 months): USD/EUR/GBP/JPY-INR + EUR-USD, GBP-USD, USD-JPY" [F21]
+
+N095 · One dollar-rupee lot is one thousand dollars. The smallest price step, the tick, is a quarter of a paisa.
+> 1 C: card "1 lot = USD 1,000 · tick = ₹0.0025" [F22]
+
+N096 · Trading stops two working days before the last working day of the month. Older notes say the last Wednesday; that is outdated.
+> 1 C: card "Last trading day: 2 working days before month's last business day · 'last Wednesday' ✗ old" [F22]
+
+N097 · The final price is the Reserve Bank's daily reference rate, published by Financial Benchmarks India Limited, called the F-B-I-L rate.
+> 1 N: "Final settlement price = FBIL Reference Rate" [F23]
+
+N098 · Daily mark-to-market cash moves on T plus one. The final settlement at expiry moves on T plus two. Two different clocks.
+> 1 B: box "Daily M2M = T+1 · Final settlement = T+2" [F12, F22]
+
+N099 · Deccan Tools buys twenty lots at eighty-four point four zero. Buying a future is called going long.
+> 1 S: sum card "Deccan Tools · Long 20 lots @ ₹84.4000 · illustrative" [F22, F23]
+
+N100 · On the last trading day, the F-B-I-L rate is eighty-five point one five.
+
+N101 · Does Deccan Tools receive or pay, and how much? Pause me if you need longer.
+> 1 S: check card "Long 20 lots @ ₹84.4000 · FBIL ₹85.1500 → receive or pay? ₹?" · H: 15 s
+
+N102 · It receives. The dollar rose, and a buyer gains when the dollar rises.
+> 1 N: "Buyer gains when USD ↑ ✓" [F23]
+
+N103 · Eighty-five point one five minus eighty-four point four zero is seventy-five paise.
+> 1 S: keys "85.1500 − 84.4000 = 0.7500" [F22, F23]
+
+N104 · Twenty lots is twenty thousand dollars. Seventy-five paise times twenty thousand: fifteen thousand rupees.
+> 1 S: keys "20 × 1000 = 20000" · "0.7500 × 20000 = 15000" · 2 N: "+₹15,000.00 received" [F22, F23]
+
+N105 · And its import bill now costs fifteen thousand rupees more. The futures gain pays for it.
+> 1 N: "Futures +₹15,000 offsets import bill +₹15,000 ✓" [F23]
+
+N106 · A common slip: multiplying seventy-five paise by twenty lots. That gives fifteen rupees, a thousand times too small. Always multiply by the dollars.
+> 1 C: trap card "0.75 × 20 = ₹15 ✗ · multiply by USD 20,000 ✓" [F22]
+
+N107 · One more word you will meet. Before expiry, the futures rate and the spot rate usually differ a little. That gap is called the basis.
+> 1 C: card "Basis = spot − futures" [F23]
+
+N108 · On expiry day the two rates meet, so the basis becomes zero. Books call this convergence.
+> 1 N: "Convergence: basis → 0 at expiry" [F23]
+
+N109 · So if a firm closes its future early, some basis may still be left, and its hedge will be a little off.
+> 1 N: "Early exit → basis left → hedge not exact" [F23]
+
+N110 · Lots also come only in thousands of dollars. An odd bill, say fifty thousand five hundred dollars, cannot be matched exactly.
+> 1 N: "Lot rounding → hedge not exact" [F22]
+
+N111 · That is why a futures hedge is close, not perfect, while a bank forward can match the exact amount and date.
+> 1 C: card "Forward: exact match · Future: close, not exact" [F11, F22, F23] · 2 M: node "futures"
+
+N112 · Both of Imran's clients are now covered. Down the hall, Meera has the same worry, only her price is an interest rate.
+> 1 S: camera moves down the hall to Meera's desk
+
+## Chapter 4 · Protecting Meera's bond book
+
+N113 · You know the bond see-saw: when interest rates in the market rise, the price of an existing bond falls.
+
+N114 · So a rate jump hurts Meera's ten-year bonds.
+> 1 S: chapter title "4 · Interest Rate Futures & Bond Forwards" · 2 S: see-saw "Yield ↑ → Bond price ↓" [F30]
+
+N115 · On the exchange, her tool is an Interest Rate Future, or I-R-F: a future on a standard model government bond that the exchange defines.
+> 1 C: card "IRF = exchange-traded future on a notional G-sec" [F26]
+
+N116 · For short-term rates there are also futures on ninety-one-day Treasury Bills and on the overnight rate at which banks lend to each other.
+> 1 N: "Money-market futures: 91-day T-Bill · overnight interbank rate" [F26]
+
+N117 · Three dates for the exam. Interest Rate Futures first came in June two thousand three.
+
+N118 · Ten-year bond futures, settled in cash, came in January two thousand fourteen.
+> 1 C: card "IRF: Jun 2003 (first) · Jan 2014 (10-yr, cash-settled)" [F27]
+
+N119 · Six-year and thirteen-year bond futures followed in June two thousand fifteen.
+> 1 C: card adds "Jun 2015 (6-yr & 13-yr)" [F27]
+
+N120 · One I-R-F lot has a face value of two lakh rupees: two thousand bonds of one hundred rupees each.
+> 1 C: card "IRF lot = ₹2,00,000 face value (2,000 × ₹100)" [F28]
+
+N121 · Now the question that trips most people. Meera owns the bonds and fears rates will rise.
+> 1 S: Meera's screen "Holds ₹10 cr G-secs · fears yield ↑"
+
+N122 · To protect them, should she buy Interest Rate Futures, or sell them short?
+> 1 S: two buttons "Buy IRF" · "Short IRF" · H: 5 s
+
+N123 · Sell them short. If rates rise, bond prices fall, and her bonds lose.
+> 1 B: box "Short IRF ✓" [F30]
+
+N124 · So she needs something that gains when bond prices fall, and a short future does exactly that. Buying would double her loss.
+> 1 C: trap card "'Buy IRF to hedge a bond book' ✗ · Short IRF ✓" [F30]
+
+N125 · How many lots? Ten crore of bonds divided by two lakh per lot is five hundred lots.
+> 1 S: keys "100000000 ÷ 200000 = 500" · 2 N: "500 lots = ₹10 crore" [F28]
+
+N126 · She sells five hundred lots at one hundred and one rupees fifty paise, the same price as her bonds.
+> 1 S: sum card "Short 500 lots @ ₹101.50 · illustrative" [F30]
+
+N127 · Rates rise. Her bonds and the future both fall to one hundred rupees twenty-five paise, a drop of one rupee twenty-five paise on every hundred.
+> 1 S: keys "101.50 − 100.25 = 1.25" · 2 N: "Drop = ₹1.25 per ₹100 = 1.25 %" [F30]
+
+N128 · One point two five per cent of ten crore: her bonds lose twelve lakh fifty thousand rupees.
+> 1 S: keys "100000000 × 1.25 % = 1250000" · 2 N: "Bond loss = −₹12,50,000.00" [F30]
+
+N129 · On the future, one rupee twenty-five times two thousand bonds is two thousand five hundred rupees a lot.
+> 1 S: keys "1.25 × 2000 = 2500" [F28, F30]
+
+N130 · Two thousand five hundred times five hundred lots: twelve lakh fifty thousand rupees gained. Loss and gain cancel.
+> 1 S: keys "2500 × 500 = 1250000" · 2 N: "Short IRF gain = +₹12,50,000.00 · Net = ₹0 ✓" [F28, F30] · 2 M: node "IRF"
+
+N131 · That evening, a pension fund client calls Meera.
+
+N132 · It holds government bonds and wants to fix today the price at which it will sell them in three months.
+> 1 S: phone call "Pension fund · holds dated G-secs · sell in 3 months · illustrative"
+
+N133 · It does not want an exchange contract. It wants a private deal for its own bonds, a bond forward.
+> 1 C: card "Bond forward = OTC deal to buy/sell a dated G-sec on a future date at today's price" [F24]
+
+N134 · RBI has allowed these since the second of May twenty twenty-five. Before quoting, Meera checks three things.
+> 1 C: card adds "eff. 2 May 2025" [F24]
+
+N135 · One: the bond must be a dated government bond, not a Treasury Bill.
+
+N136 · Two: the client must be non-retail, and a pension fund is a regulated big player.
+> 1 N: "Dated G-secs only (no T-Bills) · users non-retail only" [F24]
+
+N137 · Three: a client may sell forward only to hedge, and only bonds it already holds. The fund holds them, so Meera can quote.
+> 1 C: trap card "'T-Bills / retail users / naked short' ✗ · covered short, hedging only ✓" [F24]
+
+N138 · Who may quote such deals? Banks and the bond-specialist Primary Dealers. Small finance banks, payments banks, local area banks and regional rural banks may not.
+> 1 N: "Makers: SCBs (excl. SFB, PB, LAB, RRB) & SPDs" [F24]
+
+N139 · On the due date, the bonds can be delivered through C-C-I-L, the Clearing Corporation of India Limited, or another clearer RBI approves.
+
+N140 · Or the deal can simply be settled in cash.
+> 1 N: "Physical via CCIL (or RBI-approved clearer) · or cash" [F25]
+
+N141 · And bonds held to cover a forward sale still count for the bank's S-L-R, the Statutory Liquidity Ratio, and can still be used in repo.
+
+N142 · So the bank's cash buffer is not blocked.
+> 1 N: "Cover G-secs remain SLR & repo eligible ✓" [F25]
+
+N143 · So Imran's clients and Meera have all locked their prices, and you can work out who pays in each case.
+
+## Exam cards
+
+N144 · That is the story. Before Farhan's audit, three questions clients really ask, each answered by an RBI rule your exam tests.
+> 1 S: chapter title "Exam cards" · three cards on the page
+
+N145 · Your exam follows the rules in force on thirty-one December twenty twenty-six.
+> 1 C: rule-date card "Rules in force on 31 December 2026"
+
+N146 · Card one. Kaveri Cottons asks: do I have to show papers every time I hedge?
+> 1 C: exam card 1 "No-proof limit (10 Oct 2026)" [F15]
+
+N147 · Since the tenth of October twenty twenty-six, a user may hedge up to five million dollars without showing documents, though the exposure must really exist.
+> 1 N: "USD 5 m without documents · exposure must exist" [F15]
+
+N148 · That five million is counted once across all its banks together, and once more, separately, across all exchanges together.
+> 1 C: card "USD 5 m across all ADs (OTC) + separate USD 5 m across all exchanges" [F15]
+
+N149 · Older notes say one hundred million dollars. That limit is gone.
+> 1 C: trap card "'USD 100 million' ✗ old · USD 5 m ✓" [F15]
+
+N150 · Also, if a client cancels a rupee forex hedge, the bank may not book it again.
+
+N151 · It may only roll a contract over when it matures.
+> 1 N: "No rebooking of cancelled INR FX derivatives · rollover at maturity OK · undertaking + records 2 years" [F16]
+
+N152 · And a bank may set its exchange trades against its O-T-C deals, within its open position limit: the most foreign currency it may leave uncovered.
+> 1 N: "ADs may offset ETCD vs OTC within NOPL" [F13]
+
+N153 · Card two. South Bank asks: can we trade on the currency exchange as a member, instead of through a broker like any client?
+> 1 C: exam card 2 "Bank membership, currency derivatives segment" [F14]
+
+N154 · A bank with a full forex licence needs four things. One: five hundred crore net worth.
+> 1 N: "1. Net worth ≥ ₹500 cr" [F14]
+
+N155 · Two: net non-performing assets, the bad loans left after provisions, of three per cent or less.
+
+N156 · Three: a net profit in each of the last three years.
+> 1 N: "2. Net NPA ≤ 3 % · 3. Net profit, last 3 years" [F14]
+
+N157 · Four: the minimum capital RBI prescribes, including the capital conservation buffer, the extra capital kept aside for bad years.
+> 1 N: "4. Minimum prescribed capital incl. CCB" [F14]
+
+N158 · Older books say ten per cent capital adequacy for this; the rule now says the minimum capital with the buffer.
+
+N159 · Miss any one, and the bank can join only as a client.
+> 1 C: trap card "'10 % CRAR' ✗ old wording · min capital incl. CCB ✓ · fails any → client · own and client deals kept separate" [F14]
+
+N160 · Card three. Meera asks: can foreign funds trade Interest Rate Futures beside us?
+
+N161 · Yes. Foreign Portfolio Investors, funds from abroad that buy Indian bonds and shares, may.
+> 1 C: exam card 3 "FPIs in IRFs (Rupee IRD Directions 2025, eff. 1 Mar 2026)" [F29]
+
+N162 · All of them together may hold more futures bought than sold only up to five thousand crore rupees.
+
+N163 · And each one may sell short only up to the bonds and bought futures it already holds.
+> 1 N: "All FPIs: net long ≤ ₹5,000 cr · each FPI: gross short ≤ long G-secs + long IRFs" [F29]
 
 ## Close
 
-N091 · Final mixed check. One: can a retail company sign an O-T-C bond forward?
-> 1 C: Mixed Check (Q1) · H: 3 s
+N164 · Now Farhan's evening audit. Three requests are on his desk.
+> 1 S: Farhan's audit file "South Bank · Mid-Office audit · illustrative"
 
-N092 · Two: a deal done on an electronic trading platform. O-T-C or exchange?
-> 1 C: Mixed Check (Q2) · H: 3 s
+N165 · One: an exporter wants to cancel a dollar-rupee forward today and book it again tomorrow.
+> 1 S: audit list "1. Cancel & rebook INR FX forward"
 
-N093 · No: bond forwards are for non-retail users only. And a platform deal is still O-T-C.
-> 1 C: card "Mixed answers: non-retail only ✓ · ETP = OTC ✓ [F10, F24]"
+N166 · Two: a small bank that made a loss two years ago wants to become a member of the currency exchange.
+> 1 S: audit list adds "2. Bank with a loss 2 years ago applies for membership"
 
-N094 · Now the derivatives branch of our trading-desk map is blank. Fill its five nodes yourself before I show them.
-> 1 M: blank Derivatives branch (5 empty boxes) · H: 5 s
+N167 · Three: a trainee wants to buy Interest Rate Futures to protect the bank's bonds from rising rates. How many should Farhan stop?
+> 1 S: audit list adds "3. Trainee: buy IRF to hedge bonds" · H: 10 s
 
-N095 · Check your five nodes: Purposes, O-T-C versus Exchange, Forwards, Futures, and Interest Rate Futures.
-> 1 M: full Derivatives branch revealed (Purposes · OTC vs exchange · Forwards · Futures · IRF)
+N168 · All three. Rebooking a cancelled hedge is not allowed, and membership needs a profit in each of the last three years.
 
-N096 · You can now sort makers from users, tell O-T-C from exchange, settle a future, and hedge a bond book.
-> 1 C: card "You can now (C6.1 · C6.2 · C6.3 · C5.4 · C2.1) · next: FRAs & swaps · later: options, the derivative rulebook"
+N169 · And a bond book is protected by selling Interest Rate Futures, not buying them.
+> 1 N: "All 3 stopped ✓" [F14, F16, F30]
 
-N098 · Homework: an exporter sells twenty dollar-rupee futures lots at eighty-four eighty; next day's settlement is eighty-four ninety-five. Credit or debit, and how much?
-> 1 C: card "Homework: short 20 lots @ ₹84.8000 → DSP ₹84.9500 → M2M?"
+N170 · Now say three things to yourself: what derivatives protect, how an exchange differs from O-T-C, and how Meera protects her bonds.
 
-N099 · Next class, a bank holds fixed home loans and floating deposits as rates rise: should it pay fixed or receive fixed?
-> 1 C: Preview card "Next class: FRAs & Swaps — Pay fixed or receive fixed?"
+N171 · Pause if you need longer.
+> 1 S: mind map branch "Derivatives" with blank twigs · H: 15 s
 
-N100 · [warmly] Both sides of the see-saw now sit on your map. Well done for staying the course; next, we swap the risk.
-> 1 S: closing card · fade out
+N172 · Here is how I would say it. Derivatives protect against market risk only, for the bank's own book, for clients, and for trading.
+> 1 M: twig lights "who and why"
+
+N173 · O-T-C is made to measure with counterparty risk; an exchange is standard, with a clearing house, cash every day, and a final price from F-B-I-L.
+> 1 M: twigs light "OTC vs exchange · forwards · futures"
+
+N174 · And when rates rise, a bond book is protected by selling Interest Rate Futures short.
+> 1 M: twig lights "IRF"
+
+N175 · For homework, one mark-to-market sum. A trader sells twenty lots of dollar-rupee futures at eighty-four point eight zero.
+> 1 C: homework card "Short 20 lots USD-INR @ ₹84.8000"
+
+N176 · The next day, it settles at eighty-four point nine five. Credit or debit, and how many rupees? Next class opens with the answer.
+> 1 C: homework card adds "Next day ₹84.9500 · credit or debit? ₹?"
+
+N177 · Today each deal locked one price for one date. Next class, a bank trades a whole stream of interest payments, floating for fixed.
+> 1 S: preview card "Next class: trading a stream of interest payments"
+
+N178 · [warmly] Both sides of the see-saw now sit on your map. Well done for staying the course; next class, we swap the risk.
+> 1 S: full branch glows; fade out

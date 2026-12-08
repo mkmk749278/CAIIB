@@ -686,6 +686,17 @@ about its own work, so the owner's eye on the render decides.
   loop gains wording, not structure.** What still holds flow at 5–6 is structural and named the same by every reader: a
   promise not kept (a side-by-side that never comes), a spec list with no place in the story, a run of rule cards after
   "the story is done" with terms used before their meaning. Wording rounds do not move that; a structural fix pass does.
+- **2026-12-08 · YouTube is the product (owner).** Replaces "build the full course before publishing" (2026-11-14)
+  and "scripts first" (2026-11-21): BFM free and public on a new YouTube channel, every other subject members-only,
+  income from channel memberships only. First upload: the BFM syllabus video (00 rewritten). Owner chose the most
+  uploads a day YouTube allows and not to tick the altered-or-synthetic box, against the recommendation; reasons
+  recorded so a later session can revisit them if the channel is flagged: (a) YouTube's monetisation review is per
+  channel and targets mass-produced, repetitive content, so many near-identical uploads a day on a new channel are
+  the main risk; fixed daily slots and real variety per lesson lower it; (b) a realistic AI narrator may count as
+  "realistic synthetic" content; YouTube says the label limits neither reach nor earnings, and may add it itself.
+  Memberships open at 500 subscribers and 3,000 public watch hours (third-party 2026 guides; check YouTube Studio).
+  Sources: YouTube Help "Disclosing use of altered or synthetic content" (answer 14328491); feature access (9890437).
+
 - **2026-12-08 · Character names (owner asked "when are we using Muslim names?"; chose "keep a natural mix").** Audit:
   Farhan (Mid-Office, C07–D01b), Imran (forex dealer, C07), Mr. Iqbal (customer, C09–C09b), Thomas (exporter, C09b);
   the rest Hindu / South Indian. All in neutral or positive roles; every rule-breaker in the stories is unnamed. Rule
