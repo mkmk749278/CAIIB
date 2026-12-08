@@ -52,6 +52,10 @@ Never a new loose doc.
     `C07/script_class_c4|c5|c7|c9.md`, `C07b/script_class_c1|c3|c5.md`.
   - **Next:** listener pass over the other locked A, C, D scripts (worst flow first; exam cards where a lesson bundles
     extras), and the plain-words pass.
+  - **Gemini narration trial, C08 (2026-12-08; PLAYBOOK §7):** pack in Drive `_gemini/narration/`; owner tells Gemini
+    "Read NARRATION_START_HERE.md and do it for lesson C08"; then `tools/gemini/pull_inbox.py C08`,
+    `tools/gemini/narration_check.py C08`, agent listener on the blind P / Q files, owner's Gemini on the same, content
+    review of the Gemini draft. If it wins or ties, Gemini drafts the plain-words / listener pass for the other lessons.
 - **Course plan v4 (2026-11-21): 79 videos.** All 17 proposed splits adopted with "b" ids (no renumbering): A11b, A15b,
   A16b, A19c; B04b, B07b, B09b, B11b, B14b; C01b, C02b, C04b, C08b, C09b; D01b, D06b, D07b. Each one's plan is in
   its module's plans file. No "partial" rows left in `coverage.csv`.
