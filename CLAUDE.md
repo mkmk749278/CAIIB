@@ -18,6 +18,18 @@ Never a new loose doc.
 ## Current stage (update this block whenever the stage changes)
 - **Paper 1 = CAIIB Bank Financial Management (BFM)** (owner, 2026-11-14). Target exam **May/June 2027**, so rules
   as at the **31 Dec 2026** cut-off unless the owner says otherwise.
+- **NOW (owner, 2026-12-08, replaces "scripts first" and "build the full course before publishing"): YouTube is the
+  product.** "First prepare best video for YouTube syllabus of BFM, that we upload first to YouTube, then daily
+  possible max videos according to YouTube policies; we keep all BFM course in YouTube and remaining subjects also;
+  BFM remains public, all other subjects members only; we charge membership, that's it." Decisions (owner, same day):
+  (1) first upload = video **00 rewritten as the BFM syllabus video** (`course/bfm/00_start/script_class.md` y1;
+  YouTube texts `youtube.md`); (2) voice: **owner takes the ElevenLabs Creator plan**, records the blocks from the
+  voice page, every take enhanced with Resemble (as before); (3) pace: **as many uploads a day as YouTube allows**
+  (we space them at fixed times; YouTube publishes no daily number; its inauthentic / mass-produced rule is judged
+  across the whole channel); (4) **do not tick YouTube's "altered or synthetic content" box** (owner chose this over
+  the recommendation; YouTube may still add its label). Members-only needs memberships, which open at 500
+  subscribers + 3,000 public watch hours in 12 months (or 3 m Shorts views in 90 days): BFM public builds that first.
+  Upload order = course order (00, then Module A in order) unless the owner reorders. PLAYBOOK §7 (2026-12-08).
 - **NOW (owner, 2026-11-21): write every BFM script first. No recording, no video, no builds until all scripts are
   done.** Per lesson: fact sheet → script with cue sheet → three independent reviews → fix until ADOPT → voice page
   (`voice_blocks.py`). Then compare the whole written course with the public classes (31 Module A captions, Drive

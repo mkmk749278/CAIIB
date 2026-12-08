@@ -75,6 +75,9 @@
     ],
     "IRF": [
       "interest rate future"
+    ],
+    "NRI": [
+      "non-resident indian"
     ]
   }
 }

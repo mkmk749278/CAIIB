@@ -1,0 +1,150 @@
+<title>00_start Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>00_start voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/bfm/00_start/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Warm-up + Chapter 1 · The paper + Chapter 2 · What the syllabus covers + Chapter 3 · Where the marks are + Chapter 4 · Your calculator + Chapter 5 · How to use this course + Close (N001–N091)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N091", "text": "Hello, and welcome. If you have your CAIIB Bank Financial Management paper coming up, this is the right place to begin. In the next few minutes you will see the whole paper. What it covers, where the marks really are, and how to pass it in one attempt. Let me start with an officer you may know. Ravi, a scale two officer at a branch in Madurai, sat this paper last year. He studied every evening for three months. He read the whole book, chapter by chapter, giving every chapter the same time. And he scored forty-six. Four marks short. So was his problem effort, or aim? Aim. Three months of evenings is real effort. But this paper does not ask every chapter equally, and he gave them equal time. So today we fix the aim, before you study a single topic. First, the paper itself. Bank Financial Management, BFM for short, is one of the compulsory CAIIB papers. One hundred questions, one hundred marks, two hours, all objective, all online. Some questions come as a case: a short story with a bank's figures, followed by three to five questions on that one story. And some sums have no options at all. You work out the number and type it in, so your answer has to be exact. The good news: there is no negative marking. A wrong answer costs nothing, so never leave a question blank. To pass, you need fifty out of a hundred. There is a second route. If you clear all your papers in one sitting, the rule is softer. Forty-five in each paper is enough, as long as your average is fifty per cent. Either way, aim for fifty, and treat sixty as your safe zone. One more rule, and it catches many people. RBI changes its rules all the time, so which rules does the exam follow? IIBF fixes a date. For exams from March to August, the rules count up to the thirty-first of December before. For exams from September to February, they count up to the thirtieth of June. So for the May and June twenty twenty-seven exam, this course teaches every rule as it stood on the thirty-first of December, twenty twenty-six. If a rule was announced before that date but starts later, the lesson says so clearly. Now the syllabus. IIBF splits the paper into four modules, and one simple picture holds them together: money moving through a bank. Module A is International Banking: the money that crosses the bank's counter, from India to the world and back. It starts with exchange rates: how a bank buys and sells foreign currency, and the forex sums that come in every exam. Then money sent abroad by residents, under the Liberalised Remittance Scheme, the yearly limit for sending money out of India. Then accounts for Non-Resident Indians, the NRI accounts, and the foreign banks that a bank keeps its own accounts with. Then trade: letters of credit, the bank's promise to pay an exporter, and the help a bank gives exporters and importers. And the rest of the module: foreign loans and investment into India, export credit insurance, the regulators, the GIFT City finance centre, and technology. Module B is Risk Management: everything that can go wrong for a bank, and how a bank guards against it. It covers the kinds of risk, the Basel rules on how much capital a bank must hold, and the sums on capital adequacy. Then the big three risks in detail. Market risk, from prices that move. Credit risk, from borrowers who do not pay. And operational risk, from mistakes and failures. And finally liquidity: whether a bank will have cash on the day it needs it, with the two Basel tests for that. Module C is Treasury Management: the trading desk where a bank invests its spare money and manages its rates. It covers what a treasury does, its products like Treasury Bills, government bonds and money-market loans, and foreign borrowing products. Then the reserves a bank must keep, and the risk of bond prices falling when rates rise. And derivatives, the contracts that lock a price in advance. Module D is Balance Sheet Management: where everything finally shows up, what the bank owns and what it owes. It covers the parts of a bank's balance sheet, and the capital rules again, from the balance-sheet side. And bad loans: when a loan turns non-performing, and how much the bank must set aside for it. And then liquidity, interest-rate risk on the whole book, and profit planning, including how much return a bank earns for the risk it takes. Four modules, thirty-one units, and a little under two hundred topics. This course gives every one of them a home. Quick check. A question asks about a borrower's loan turning bad and the provision for it. Which module? Module D, the balance sheet, because a bad loan and its provision sit right there. So how do we know which topics matter most? Not by guessing. After every exam, candidates share the questions they remember. We collected those memories from seven exams, June twenty twenty-three to June twenty twenty-six. That gave four hundred and fifty-three questions and topics. We matched every one to the official syllabus and counted. Here is the share of what people remembered. International Banking about thirty-nine per cent, and Risk Management about thirty-five. Treasury about sixteen per cent, and Balance Sheet Management about eleven. But be careful. These are shares of what people remembered, not of marks. People remember sums and strange facts, and they forget plain theory. So we checked one full paper from December twenty twenty-five, all hundred questions. Treasury had twenty-seven of them, mostly plain theory. So Treasury is bigger in the exam than in people's memory. Do not skip it. Next, the topics themselves. We sorted them into three groups by how often they come. Twelve topics come in almost every exam. These you must master. From Module A: forex sums, letters of credit, export and import finance, NRI accounts, and the remittance scheme. From Module B: capital adequacy sums, the kinds of risk, the Basel rules, and credit risk. From Module C: bond risk sums and treasury products. And from Module D: bad loans and provisioning. Two of them came in all seven exams we checked: forex sums and capital adequacy sums. If you are short of time, start there. And the mix? Most exams are about sixty to seventy per cent theory, and thirty to forty per cent sums. In some sittings, close to half were sums or cases. So you cannot pass this paper on theory alone, and you cannot pass it on sums alone. Now the calculator. It matters more than people think. IIBF allows only a simple battery calculator, with twelve digits at most and up to eight functions. Plus, minus, multiply, divide, per cent, square root, and the two tax keys. A scientific calculator is not allowed. It counts as unfair means, even if you only use the basic keys. So practise on the same kind of calculator you will carry, never on your phone's scientific one. What about a power, like one point zero five to the power four? Multiply it by itself, step by step, four times over. Many basic calculators repeat the last multiplication each time you press equals. Try it on yours, so you know how it behaves. And when you add or take off a small percentage, use a multiplier. To take off zero point one five per cent, multiply by zero point nine nine eight five. Why? The per cent key works differently on different calculators, but a multiplier works the same on every one. Every sum in this course shows the exact keys on screen. Last part: how to use these classes. Every lesson is free here, in one playlist for each module. Go in order the first time: Module A, then B, then C, then D. Each module leans on the one before. Each module has one mind map, laid out the same way every time, and it grows a little in every class until it is complete. Every lesson starts with a real situation at a bank, then gives the rule as the answer. And every sum is worked step by step, with the calculator keys. When the lesson asks you a question, pause and answer it first, out loud if you can. Watching is not studying. Answering is. Let's try that now with three questions. Your exam is in June twenty twenty-seven. Up to which date do the rules count? The thirty-first of December, twenty twenty-six. Can you take a scientific calculator if you promise to use only the basic keys? No. It counts as unfair means, whatever keys you use. And should you ever leave a question blank? Never. There is no negative marking. So here is the whole video on one card. Aim beats effort. Start with the twelve must-master topics, give Treasury its due, practise theory and sums together, and use your own basic calculator every day. Before the next class, find the calculator you will carry to the exam, and keep it with your notes. Next class opens Module A with the market behind every forex counter: who trades in it, and why a rate moves at all. If this helped, subscribe, so each new lesson reaches you on the day it comes out. So that is the whole paper on one page. Keep your calculator close; next class, the money starts crossing the counter."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>
