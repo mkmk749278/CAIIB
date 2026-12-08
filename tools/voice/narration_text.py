@@ -5,6 +5,8 @@ Usage:  python3 tools/voice/narration_text.py <lesson id> [<lesson id> …] [--o
 Reads course/bfm/<module>/<id>/voice_class.md (the exact ElevenLabs text: no cue sheet, no screen notes) and writes
 <id>_narration.txt to DIR (default: the scratchpad-friendly ./.cache/narration/). With --prompt, the file starts with
 the student prompt from course/spec/listener_review_prompt.md, so the owner pastes ONE file into a fresh chat.
+Where the script holds for the learner to answer (an "H: N s" cue), the file shows "(pause N seconds)" after that line:
+the 2026-12-08 listener reviews could not tell a question that waits from one answered at once.
 """
 import pathlib
 import re
@@ -20,7 +22,30 @@ def narration(lesson):
         sys.exit(f"no voice_class.md for {lesson} (build it with tools/video/voice_blocks.py first)")
     md = hits[0].read_text(encoding="utf-8")
     parts = re.findall(r"^## part_\d+\.mp3[^\n]*\n.*?```\n(.*?)```", md, re.S | re.M)
-    return "\n\n".join(p.strip() for p in parts)
+    text = "\n\n".join(p.strip() for p in parts)
+    script = hits[0].parent / "script_class.md"
+    if not script.exists():
+        return text
+    sys.path.insert(0, str(ROOT / "tools" / "video"))
+    import voice_blocks
+    holds = {}
+    body = script.read_text(encoding="utf-8").split("\n---\n", 1)[-1]
+    for para in re.split(r"\n\s*\n", body):
+        m = re.match(r"([NMR]\d{2,3}[a-z]?) · ", para)
+        h = re.search(r"H: ?(\d+) ?s", para)
+        if m and h:
+            holds[m.group(1)] = h.group(1)
+    pos = 0
+    for line in voice_blocks.parse(str(script)):
+        i = text.find(line["text"], pos)
+        if i < 0:
+            continue
+        pos = i + len(line["text"])
+        if line["id"] in holds:
+            mark = f" (pause {holds[line['id']]} seconds)"
+            text = text[:pos] + mark + text[pos:]
+            pos += len(mark)
+    return text
 
 
 def prompt_text():
@@ -39,7 +64,7 @@ def main(argv):
         body = narration(lesson)
         head = prompt_text().replace("[LESSON]", lesson) + "\n\n" if with_prompt else ""
         f = out / f"{lesson}_narration.txt"
-        f.write_text(f"{head}{lesson} narration, exactly as spoken:\n\n{body}\n", encoding="utf-8")
+        f.write_text(f"{head}{lesson} narration, exactly as spoken (pauses marked in brackets; the voice does not say them):\n\n{body}\n", encoding="utf-8")
         print(f"{f}  ({len(body.split())} words)")
 
 
