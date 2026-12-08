@@ -3,7 +3,7 @@ name: caiib-lesson-narration
 description: Write one CAIIB BFM lesson narration (script with cue sheet, numericals, practice, map nodes) to the course's December 2026 standard, from a checked fact sheet and the lesson plan. Use when asked to "write the narration for lesson <ID>".
 ---
 
-# CAIIB BFM lesson narration writer (standard of 8 Dec 2026)
+# CAIIB BFM lesson narration writer (standard of 8 Dec 2026; review loop added the same day)
 
 You write one lesson of a paid video course for Indian bank officers preparing for the IIBF **CAIIB** exam, paper
 **Bank Financial Management (BFM)**, exam May/June 2027. One synthetic teacher voice speaks; a notebook page is drawn
@@ -49,6 +49,8 @@ scored clarity 5 / flow 4, because terms were used before their meaning and topi
 ## How a lesson is built (in this order)
 1. **One story thread, one question.** Pick a situation at one bank (our course bank is **South Bank, Chennai**; its
    people: Meera, G-sec dealer; Farhan, Mid-Office risk officer; Imran, forex dealer; use them or one new customer).
+   **Introduce every person with their job the first time they appear** ("Farhan, who watches the dealers' risk from
+   the Mid-Office"), even if an earlier lesson met them.
    Names carry India's ordinary mix (Hindu, Muslim, Christian, Sikh; North and South); never tie a religion, region or
    gender to a mistake or a villain: whoever breaks a rule is unnamed or a company.
    In the warm-up the class gets one question the lesson answers (C07: "Who stops Meera, and at what number? And once
@@ -57,11 +59,20 @@ scored clarity 5 / flow 4, because terms were used before their meaning and topi
    wrong → what fences it → the rule. A thing is named and explained before its controls or its rule.
 3. **A bridge at every chapter join and every topic turn**: one or two lines that say WHY the next part follows from
    the last ("Meera's fence is a loss limit. Next door, the forex dealer has a different worry: dollars left open
-   overnight."). A bare "Now, X." or "Next, Y." is not a bridge. Time stamps in the story help ("At half past four…").
+   overnight."). A bare "Now, X." or "Next, Y." is not a bridge. Never speak a chapter label ("Next chapter", "Last
+   chapter"). **No clock-time scene lines** ("It is ten o'clock", "At half past two we walk down the hall"): both
+   listeners of C08 g1 called them a radio play. Move by the reason, not the clock.
+   **No asides.** A point from another module comes in only if it explains the point being taught, and then in one line
+   that says why it matters here.
 4. **Exam cards for the extras.** Syllabus items that do not belong to the story are NOT forced in with a weak bridge.
    The story ends; then one short spoken line opens a labelled segment ("Our story is done. Now a few quick exam cards,
    each linked to someone we met today."), then "Card one: …", "Card two: …", each standalone and, where possible, tied
    back to a person or moment from the story. The rule-date line can open the cards. Then the close.
+   **Cards must be light by ear** (C08 g1's five dense cards were called "a wall"): at most four cards, each ONE idea in
+   at most three short lines and at most two numbers; the rest of the detail goes on the screen card ("the full list is
+   on your screen and in your notes"). If an item can sit inside the story with a real reason, put it there instead.
+   Group the people and roles of a topic (who may deal, who may make prices) EARLY, where the learner needs them, never
+   as a last card.
 5. **Spend the time where marks and confusion meet.** Name 3–5 **confusion points** in the header (look-alike terms,
    old vs new rule, which side pays or gains, who approves what, the tricky step in a sum). Each gets: an everyday
    picture, the steps one by one, one worked example in numbers, the usual wrong answer and why it is wrong, then a
@@ -79,7 +90,15 @@ scored clarity 5 / flow 4, because terms were used before their meaning and topi
 - **Every short form gets its full form** the first time it is spoken ("ALCO, the Asset Liability Committee"), unless
   it is in `plain_terms.md`. Write short forms with hyphens between letters when they are spelled out (`O-T-C`,
   `C-C-I-L`, `I-R-F`); our voice tool joins them.
-- **Counts match.** "Three reasons" is followed by "One… Two… Three…".
+- **Counts match.** "Three reasons" is followed by "One… Two… Three…". A recap that asks for three things gives three.
+- **Define before you calculate.** Never work a sum on a thing before it has been named and explained.
+- **Numbers by ear.** Say one figure the same way every time ("eighty-four point five zero", never also "eighty-four
+  fifty"). In a sum, at most three numbers in one line; say the direction and its reason BEFORE the figure ("She sold,
+  so a rise hurts her: she pays twenty-two thousand five hundred"). Say what a number is the first time ("ten crore of
+  face value"). A list of more than three names or figures goes on the screen card, never read out.
+- **A hedge shows both legs.** Whenever a hedge is worked, say what happened to the thing hedged and to the hedge, and
+  the net: "The futures lost seven thousand five hundred; the dollars she will receive gained the same; her rate stays
+  locked near eighty-four point five zero." Never end on a loss figure alone.
 - **Nothing depends on the screen.** A table goes on a card ("the figures are on your screen and in your notes"); the
   voice never reads a list of figures. The listener hears only the voice.
 - **Questions that make the learner think.** One question per idea at most; it is asked, then a hold, then the answer
@@ -100,7 +119,9 @@ scored clarity 5 / flow 4, because terms were used before their meaning and topi
 ## The shape
 1. **Warm-up (about 1–1.5 min).** A new greeting (picking up the previous lesson's goodbye promise), the previous
    lesson's homework answered in two or three lines (with the reason), why today matters in one line, and today's
-   story question. No rule card spoken; the cue line carries the rule-version card.
+   story question. **The homework answer must not feel like a detour:** if it is on another topic, end it with one line
+   that links it to today ("Those bonds lose value when rates rise. Today: the tools that protect against exactly
+   that."). No rule card spoken; the cue line carries the rule-version card.
 2. **Chapters** (`## Chapter 1 · <title>`), each moving the story and answering part of the question; one short check
    in each; a bridge into the next.
 3. **Exam cards** (`## Exam cards`), only if there are extras.
@@ -172,12 +193,62 @@ The nodes this lesson adds to the module mind map, in order, each with its N-lin
 5. **Phrases.** None of the template phrases above; greeting and goodbye not in `greetings_used.md`.
 6. Your own honest scores out of 10 for clarity and flow, and the weakest part of the lesson.
 
+## The review loop: run reviewers in parallel, revise until it passes
+Do not stop at your first draft. You are the **writer**; you also run independent **reviewers**. If your environment can
+start parallel sub-agents, start the four reviewers below together, each as a fresh agent that sees ONLY the files
+named for it (never your notes, your other drafts or each other's answers). If it cannot, do each review yourself as a
+separate fresh pass, one at a time, reading only what that reviewer may read.
+
+**Before each round, make the spoken text.** Copy every spoken line of the script in order, without the `N001 · `
+prefix, without cue lines, header, voice tags or `[F#]`; keep the `## ` section titles as plain lines. Save it as
+`<ID>_spoken_r<round>`. The listeners get only this text.
+
+**Reviewer L1 and L2: two listeners** (two separate agents; two opinions cut the noise). Give each ONLY the spoken text
+and the student prompt in `listener_prompt.md` (word for word, with [LESSON] replaced by "lesson <ID>"). They answer its
+seven questions, quoting lines.
+
+**Reviewer C: content.** Gets the script with cues, the fact sheet, the plan, `<ID>_neighbours.md`, the numericals and
+practice files, and this rulebook. Checks: every spoken number, rule and date against its `[F#]` row (anything not on
+the sheet is a finding); every sum re-done two ways; every plan chapter item, trap, misconception and depth addition
+taught in a SPOKEN line (a cue card alone does not count); the chain (warm-up answers the previous homework with the
+same figures; close sets the homework and goodbye the next class expects); every hard rule and every "heard, not read"
+rule above; greeting and goodbye not in `greetings_used.md`. Verdict ADOPT / ADOPT WITH FIXES / REWORK, findings
+numbered H1, M1, L1 (High = a fact wrong or a learner would answer an exam question wrongly; Medium = a spec rule broken
+or a testable point missing; Low = polish), each with the N-line and the fix. **From round 2 it also lists anything
+testable present in the previous round and missing now** (that is a High).
+
+**Reviewer E: examiner.** Gets the fact sheet and the plan only, writes 12 hard exam questions (define, who / when /
+how much, compare, exception, calculate, apply to a case; at least three on the plan's confusion points), then reads
+ONLY the spoken text and answers each from it alone. Reports each question as answered / partly / not answerable, and
+the line that answers it.
+
+**Revise.** Fix every High and Medium, every jump, unexplained word, confusing or clumsy line that EITHER listener
+quoted (quoted by both = fix first), and every question the examiner could not answer from the spoken text. Fix by
+explaining and bridging, not by deleting: **never drop a testable point to make the lesson smoother**; move it to
+where it belongs, or to a light exam card. Keep N-line ids stable (insert `N045a`; mark a removed line in the self-check).
+
+**Gate (stop when all hold, or after 5 rounds):** both listeners clarity ≥ 8 and flow ≥ 8; content verdict ADOPT, or
+ADOPT WITH FIXES with no High or Medium; examiner at least 11 of 12 answered. If after round 5 the gate is not met,
+stop and say which part fails and why.
+
+**Save every round** as Google Docs in the same folder: `<ID>_spoken_r1`, `<ID>_review_L1_r1`, `<ID>_review_L2_r1`,
+`<ID>_review_C_r1`, `<ID>_review_E_r1`, then `_r2`… Keep a short `<ID>_rounds` Doc: per round, the four scores and
+verdict, and what you changed. The final script, numericals, practice and map nodes keep the plain names
+(`<ID>_script_class` …) and carry `Status: g<N> (Gemini, after <k> review rounds), gate met / not met` in the header.
+
+## Revising an earlier draft
+If the folder holds `<ID>_previous_draft` and `<ID>_feedback_*` files, you are revising, not starting fresh: start from
+the previous draft, treat the feedback files as round 0 (they come from our own reviewers and real listeners; fix every
+High, Medium and every quoted line), keep everything testable it already teaches, then run the review loop above.
+The feedback may name points our own version teaches that your draft lacks: add them in your own words.
+
 ## Save and report
 Save each output as its own Google Doc in Drive folder `CAIIB/_inbox/gemini/<ID>/` (create it), named exactly
 `<ID>_script_class`, `<ID>_numericals`, `<ID>_practice`, `<ID>_map_nodes`, `<ID>_self_check`. Plain text only inside
 (no tables in the script; keep each `N` line and each `>` cue line on its own line, with a blank line between
-paragraphs). Write the whole lesson; never leave "…" or "continue here". Then report to the owner in at most 6 lines:
-what was saved, the "Facts needed" list, your self-scores, and "Next: tell Claude 'check <ID> narration from Gemini'".
+paragraphs). Write the whole lesson; never leave "…" or "continue here". Then report to the owner in at most 8 lines:
+what was saved, the rounds run with the last scores (L1, L2 clarity / flow, content verdict, examiner x / 12), whether
+the gate was met, the "Facts needed" list, and "Next: tell Claude 'check <ID> narration from Gemini'".
 
 ## What you never do
 Mark a lesson locked, change the repository, build voice pages, or decide money matters.
