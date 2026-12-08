@@ -59,6 +59,12 @@ Never a new loose doc.
     **Result g1: tie on the ear** (agent P 6/5, Q 6/5; owner's Gemini P 5.5/4.5, Q 5/4; P = Gemini), Gemini broader on
     content (`review_g1.md` ADOPT WITH FIXES, ~20 edits vs 50–70 % rewrite of ours). Next: C08 g2 = Gemini draft + H1/M1
     fixes + the listeners' flow fixes, re-listen to 8+.
+    **Skill updated (2026-12-08, PRs #182–#184):** Gemini now runs a parallel review loop itself (two listeners on spoken
+    text only, content, examiner; gate clarity / flow / keep-watching 8+, no H/M, examiner 11/12; max 5 rounds), plus
+    creativity rules and the g1 lessons. Pack in Drive `_gemini/narration/` built with `make_narration_pack.py C08
+    --revise gemini_g1 --push` (g1 draft + feedback). **Owner pastes the g2 prompt into the same Gemini task; then on
+    "check C08 g2":** `pull_inbox.py C08` → `narration_check.py C08 --version g2` → our agent listener + owner's fresh
+    Gemini on the blind file → content review → decide C08 and whether Gemini drafts the other lessons' pass.
 - **Course plan v4 (2026-11-21): 79 videos.** All 17 proposed splits adopted with "b" ids (no renumbering): A11b, A15b,
   A16b, A19c; B04b, B07b, B09b, B11b, B14b; C01b, C02b, C04b, C08b, C09b; D01b, D06b, D07b. Each one's plan is in
   its module's plans file. No "partial" rows left in `coverage.csv`.
