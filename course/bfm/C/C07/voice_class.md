@@ -3,153 +3,212 @@
 One teacher voice. Paste each part into ElevenLabs text to speech and generate it in one go;
 same voice and settings for every part.
 
-## part_1.mp3 · Warm-up + Chapter 1 · Why treasury risk is special and how it is fenced + Chapter 2 · Market risk, credit risk, and VaR on the desk (N001–N058) (1 turns, 8756 chars)
+## part_1.mp3 · Warm-up + Chapter 1 · Why a trading desk needs watching, and what can go wrong + Chapter 2 · Three words, and three offices + Chapter 3 · Limits on the desk: Meera's answer (N001–N093) (1 turns, 8957 chars)
 
-**1. Teacher** (N001–N058)
+**1. Teacher** (N001–N093)
 ```
-Right, everyone, let's begin. A bank's bond book, the bonds it holds, can lose money fast; today we meet the people who stop it. First, two words we will use all class. A basis point is one-hundredth of one per cent. Fifty basis points is half a per cent. And BPV, basis point value, is the rupees a bond book gains or loses when its yield moves by just one basis point. Yield is the yearly return a buyer earns on the price paid. Yield up, price down, always. So rising yields mean a bond book loses. Now last class's homework: the ten-crore bond, MD four point five, yields up ten basis points. MD, modified duration, says roughly how many per cent the price falls when the yield rises one per cent. BPV is one thousand per crore, times four point five, times ten crore: forty-five thousand rupees. Ten basis points: four lakh fifty thousand. Why one thousand per crore? One crore times one basis point, zero point zero zero zero one, is one thousand rupees. That is the base. One more from the risk module. A one-day Value at Risk at ninety-nine per cent: what does it tell the desk? The loss we don't expect to cross on ninety-nine days out of a hundred, in normal markets. Not the worst possible loss. Now the story. South Bank, Chennai. Meera is a dealer in the treasury, the department that manages the bank's money, bonds and currencies. She holds government bonds, G-secs, to trade. By noon her book is two crore down. All numbers are illustrative. Last class's question: who stops her, and at what number? Does Meera decide? Does the Reserve Bank set it? This matters for marks: stop-loss and Value at Risk come up in almost every exam. Why does treasury risk worry management, and what fence goes round the desk? Three reasons. A few dealers make huge deals, often with borrowed money, which we call leverage. And losses come fast and cannot be undone. On a loan, the most a bank can lose is principal plus interest. A trading loss has no such limit. Which risk is biggest on a treasury desk? Market risk, because prices move every minute. Three kinds of control: who does what, limits for each party, and how big a position or loss to allow. The first control is the three offices you met in the dealing room. Quick: who confirms a deal with the other bank? Back Office, independently. Front Office makes the deal. Mid-Office measures the risk and reports to ALCO, never to the treasury head. ALCO is the Asset Liability Committee of senior managers. Mid-Office reports there, so no dealer can hide a loss. What is a stop-loss? A loss amount fixed in advance. When the loss reaches it, the position must be cut, like a fuse blowing. So, who sets Meera's stop-loss, and the forex desk's limits? Not the Reserve Bank, and never the dealer. Both answers are common, and both are wrong. The Board of Directors sets policy and risk limits. Its Risk Management Committee, a committee of directors, approves market-risk limits and stop-loss triggers every year. Farhan in Mid-Office, not Meera, watches that number. When it is hit, the position is cut or escalated. Now the number, slowly, because this sum is asked often. Step one: BPV is one thousand, times MD, times the crores. Step two: stop-loss divided by BPV. That gives the basis points the yield can rise before the fuse blows. Your turn. Meera's book is one hundred crore at MD five; her stop-loss is two crore. How many basis points to the trigger? BPV: one thousand, times five, times one hundred: five lakh. Two crore over five lakh: forty basis points. At forty, Farhan stops her. If you got four, your BPV is ten times too big: a basis point is zero point zero one per cent, not zero point one. One more, quickly. BPV four lakh, stop-loss one crore. Basis points? Twenty-five. One crore divided by four lakh. Bigger BPV means the fuse blows sooner. The forex desk has two limits of its own. First, NOOPL, the Net Overnight Open Position Limit. An open position is currency bought but not yet sold, or sold but not yet bought. The Board's limit for it can be at most twenty-five per cent of the bank's total capital, its own money cushion. Second, the Aggregate Gap Limit, for mismatched dates: dollars coming in one month, going out in another. At most six times total capital. The Board fixes both and informs RBI. No prior approval is needed. Each desk also has a daylight limit, for positions held during the working day. And an overnight limit, for whatever is still open when the day closes. Think about it: the daylight limit or the overnight limit, which is larger? Daylight. By day dealers watch and can close positions; overnight, markets abroad move while nobody watches. Exposure ceilings cover the other parties and the brokers. A broker is a middleman who brings buyer and seller together for a fee. One broker may get at most five per cent of a year's brokered deals. Primary Dealers, the specialist government-bond firms, are exempt. Check yourself. One: who approves stop-loss triggers and the Aggregate Gap Limit? The Board and its Risk Management Committee. Not dealers, and no prior Reserve Bank approval. Two: does the five per cent broker cap apply to Primary Dealers? No, Primary Dealers are exempt. The Board sets the fence; Mid-Office watches it. Now sort the desk's risks. Market risk is loss because market prices move: interest rates, exchange rates, bond prices and share prices. Credit risk is different. It is loss because the other party does not pay. Each has its own limits. Open-position and stop-loss limits control market risk. Counterparty and settlement limits control credit risk. Exchange-rate risk comes three ways: transaction, a deal not yet settled; translation, restating overseas books in rupees; and economic, future earnings. Liquidity risk has two sides. Funding liquidity: cash runs short. Market liquidity: you want to sell, but there is no buyer at a fair price. Market risk splits in two. General risk hits the whole market. Specific risk hits one issuer, the company behind one bond. In exam words: general is systematic, specific is unsystematic. Now the part that confuses most people: two credit risks on the desk, pre-settlement risk and settlement risk. Let's take one deal through both. South Bank agrees to buy one million dollars at eighty-five, to be settled in one month. Pre-settlement risk: the other bank fails before settlement day. Nothing has been paid. South Bank simply buys the dollars again in the market. If the rate is now eighty-six, the loss is one rupee on a million dollars: ten lakh rupees. That is the replacement cost. Settlement risk is worse. On settlement day South Bank pays eight crore fifty lakh rupees, and the dollars never arrive. Now the loss is the whole eight crore fifty lakh, the full principal. Replacement cost for one, full principal for the other. Why does this happen? Time zones. Picture two clocks: Frankfurt in the afternoon, New York still early morning. On twenty-six June nineteen seventy-four, regulators closed Bankhaus Herstatt after it received Deutsche marks, Germany's currency then, before paying U-S dollars. So settlement risk is also called Herstatt risk. The cure is CLS, Continuous Linked Settlement: both currencies are paid together, or neither is. A company bond carries two risks: rates move, or the company doesn't pay. Its yield is government yield plus a margin, the credit spread. Sort these. First: the rupee moves and hurts the forex desk's open dollar position. Market risk, never credit risk. Second: a corporate bond issuer's credit rating drops sharply. Credit risk, the specific kind: one issuer, its spread widens. Third: a bank fails after we have already wired euros. Settlement, or Herstatt, risk. Now, how does Value at Risk work on the desk? Say Meera's one-day ninety-nine per cent V-a-R is one crore. On ninety-nine days in a hundred, in normal markets, she loses no more. On about one day in a hundred, the loss can be bigger, and V-a-R does not say how much bigger. So does V-a-R replace the stop-loss? No. Banks use V-a-R alongside stop-loss and BPV limits. Desks use ninety-five to ninety-nine per cent. Basel, for capital, uses ninety-nine per cent over ten days. For ten-day V-a-R, multiply one-day V-a-R by the square root of ten. One point two crore becomes about three point seven nine crore. V-a-R misses big crashes. So banks back-test it against actual daily results, and stress-test it with what-if questions. Check yourself. One: in pre-settlement risk, is the loss full principal or replacement cost? Replacement cost. Two: the bank must pay dollars later and has not covered the rate. The rupee falls, and it loses. Which risk? Market risk. Before settlement, you lose the replacement cost; at settlement, the whole principal.
+Right, everyone, let's begin. A bank's bond book, the bonds it holds, can lose money fast; today we meet the people who stop it. Last class ended with a dealer who was two crore down by noon. Her name is Meera, and she works in South Bank's treasury. The treasury is the department that invests the bank's spare money, in bonds and currencies, and trades them for profit. Meera trades government bonds, which dealers call G-secs. This morning her bonds were worth one hundred crore. By noon, two crore of that has gone. So here is today's question. Who stops her, and at what number? We will reach both answers in the middle of the class. Everything today follows the rules in force on thirty-one December twenty twenty-six, the date your exam uses. To answer it, we need a few tools from earlier classes. Let's rebuild them slowly. A bond pays a fixed interest every year. Yield is the yearly return a buyer earns on the price paid for it. Suppose new bonds start paying more. Nobody wants Meera's old bond at its old price, because it pays less. So its price falls until its return matches. That is why, when market yields rise, bond prices fall. Meera's two crore loss came from exactly that. Yields move in tiny steps, so dealers count in basis points. A basis point is one-hundredth of one per cent. Modified duration, which dealers shorten to MD, says roughly how many per cent a bond's price falls when its yield rises by one per cent. And BPV, basis point value, is how many rupees a bond book loses when yields rise by just one basis point. There is a quick way to get it. One per cent of one crore is one lakh rupees. One basis point is a hundredth of that, so one thousand rupees. So BPV is one thousand rupees, times the MD, times the number of crores. Last class's homework used exactly this: a ten-crore bond, with MD four point five, and yields up ten basis points. What were its BPV and its loss? Its BPV is one thousand, times four point five, times ten: forty-five thousand rupees. So a ten basis point rise costs ten times that, four lakh fifty thousand. Now, why does a bank watch its dealers so closely? Think of a loan at your branch first. When the branch lends ten lakh, the worst case is clear. The borrower never pays, and the bank loses the ten lakh plus the interest. No more. A trading desk is different. Its losses have no such natural limit, and three things make that dangerous. One: a handful of dealers handle very large amounts. A single deal can be worth hundreds of crores. Two: much of it is done with borrowed money. That is called leverage. Here is why leverage matters. Say a desk buys bonds worth ten times the money it really has. Then a fall of just ten per cent in price wipes out all of that money. Three: prices move in minutes. A loss, once taken, cannot be undone. That is why the bank puts controls around the desk. But controls against what? Name one thing that could go wrong for Meera. Three things. The first is market risk: a loss because market prices move. Interest rates, exchange rates, bond prices, share prices, even gold. Meera's loss today is market risk. Nobody cheated her, and nobody failed to pay. Yields simply rose. On a treasury desk this is the biggest risk, because the desk holds things in order to trade them, and their prices change all day. The second is credit risk: a loss because the other party to a deal does not pay. Later today we will watch it happen on a real deal. The third is liquidity risk. Liquidity simply means how easily you can get cash. It has two sides. Market liquidity risk: Meera wants to sell her bonds to stop the loss, but nobody will buy them at a fair price. Funding liquidity risk: the bank borrowed short-term money to hold long bonds, and now cannot raise the cash to repay on time. The desk's own limits guard mainly against market risk, and limits on other banks against credit risk. Liquidity risk is watched mostly by ALCO, a committee we meet in a minute. Before the controls, a few desk words. Dealers use them in every sentence, so let's be sure of them. A position is simply whatever the desk is holding right now. A long position means the desk owns something. Meera owns her bonds, so she is long. A long gains when the price rises, and loses when it falls. A short position is the opposite. The desk has sold something it does not yet own, and must deliver it later. A short gains when the price falls, because the desk can buy it back cheaper before it has to deliver. Let's check. Another dealer at South Bank has sold bonds he does not own, to deliver next week. Is he long or short? Short. If prices rise before he buys, he loses. And any position that is not yet matched by an opposite deal is called an open position. Now the controls. Banks use three kinds, and they follow a simple logic. First, split the jobs, so one person cannot deal and also check his own deals. Second, put limits on the desk's own positions and losses. Third, put limits on outsiders: the other banks and the brokers the desk deals with. The exam's names for them are: organisational controls; position and stop-loss limits; and exposure ceilings. Let's take them one at a time. The first, organisational controls, means splitting the jobs. The treasury is divided into three offices, separated by walls. The Front Office is the dealing room. It makes the deals. Meera sits here. The Back Office does the paperwork and the money. It confirms each deal with the other bank, pays and receives, and keeps the accounts. The Mid-Office sits between them and measures the risk every day. A colleague of Meera's, Farhan, works there. Farhan does not report to the treasury head, who is Meera's boss. He reports to ALCO, the Asset Liability Committee. ALCO is a committee of the bank's senior managers that watches the whole balance sheet. So if Meera's losses grow, people above the treasury see it. The same logic explains a rule the exam likes. Can a dealer confirm his own deal with the other bank? No. Confirmation is the Back Office's job. If a dealer could confirm his own deals, he could hide a bad one. For the same reason, dealers must take at least two weeks of leave in a row every year, so that someone else sees their book. Splitting the jobs stops hiding. But it does not stop a loss from growing. For that we need the second control, position and stop-loss limits: limits on the desk itself. The simplest is a cap on the size of any single deal. But the limit that answers our question is the stop-loss. A stop-loss is a loss amount fixed in advance. When the loss reaches it, the position must be cut, like a fuse that blows when the current is too high. So who fixes Meera's stop-loss? Does Meera decide it herself? Or does the Reserve Bank set it? Neither, and both guesses are common. Not Meera, because a dealer who is losing will always want a little more room. Not RBI, because each bank's appetite for risk is different. The bank's Board of Directors sets its risk policy and its limits. A Board committee, the Risk Management Committee, approves the stop-loss limits every year. And Farhan, in the Mid-Office, watches the number. When it is reached, the position is cut, or the matter goes straight up to senior management. So that settles who fixes it. Now the number, which is the sum this lesson is most often examined on. Meera's book is one hundred crore of bonds, with MD five. Her stop-loss is two crore. First find her BPV. One thousand, times five, times one hundred, is five lakh rupees. So every basis point costs her five lakh. Then ask: how many basis points before she has lost two crore? Divide two crore by five lakh. The answer is forty. So if yields rise forty basis points, Meera's loss reaches two crore. The fuse blows, and Farhan stops her. A common slip gives four instead of forty. That slip takes a basis point as zero point one per cent. Then the BPV comes out ten times too big, fifty lakh. And two crore divided by fifty lakh is four. Remember, a basis point is zero point zero one per cent. Try one yourself. A book has a BPV of four lakh, and a stop-loss of one crore. How many basis points can yields rise? Twenty-five. One crore divided by four lakh. Notice that the bigger the BPV, the sooner the stop-loss is reached. So our opening question is answered. The Board's committee sets the stop-loss, Farhan watches it, and for Meera it is forty basis points. Meera's own losses are now capped. But the treasury can be hurt in two more ways: by currency moves, and by the other side of a deal not paying. Currency moves first. For that, walk next door to the forex desk, which buys and sells currencies. Its risk is exchange-rate risk: a loss because a currency's rate moves. The exam sorts that risk into three kinds, by where it shows up for the bank. Transaction exposure is on deals already agreed but not yet settled. South Bank must pay a customer's dollars next month, and the rate can move before then.
 ```
 
-## part_2.mp3 · Chapter 3 · Capital for market risk + Chapter 4 · Investment classification, valuation, and IFR + Close (N059–N106) (1 turns, 6307 chars)
+## part_2.mp3 · Chapter 3 · Limits on the desk: Meera's answer + Chapter 4 · When the other side does not pay + Chapter 5 · An early warning: Value at Risk + Close (N094–N194) (1 turns, 9914 chars)
 
-**1. Teacher** (N059–N106)
+**1. Teacher** (N094–N194)
 ```
-Banks must keep some of their own money aside against trading losses: the capital charge. First, how do specific and general market risk differ? Specific risk comes from one issuer; general market risk from the whole market. For general interest-rate risk, which method does India use today, at thirty-one December twenty twenty-six? The Standardised Duration Method, not the Maturity Method. It is the method RBI prescribes, today and from April twenty twenty-seven. Picture fifteen boxes, called time bands, sorted by how long each bond has left. For each bond, the bank multiplies its MD by an assumed yield rise: one per cent for short bonds, zero point six for long. The fifteen boxes sit in three zones: up to one year, one to three point six years, and over three point six years. The charge for general market risk adds four parts: the net open position, vertical disallowance, horizontal disallowance, and a charge for options. Vertical disallowance first. Inside one box, the bank holds one bond and has sold another. You would think they cancel out. But two different bonds never move exactly together. That leftover risk is basis risk. So five per cent of the matched amount still needs capital. Horizontal disallowance is across boxes and zones. Short-term and long-term rates do not always move together, so matching across boxes also gets a charge. Write this down, slowly. Inside Zone One, forty per cent. Inside Zone Two, or inside Zone Three, thirty. Between neighbouring zones, forty. Zone One against Zone Three, the full hundred. Easy way to hold it: the further apart the zones, the bigger the charge. Zone One against Three is the full hundred. Try one. Zone One has a long of twenty crore, Zone Three a short of ten crore, Zone Two is empty. The charge? Ten crore. The matched part is ten, the smaller side, and Zone One against Zone Three is one hundred per cent. Quick sum. Inside one box, long is one hundred crore and short is sixty crore. Find the vertical disallowance. Three crore rupees. The matched amount is sixty crore, the smaller side; sixty times five per cent is three crore. Now a rule issued but not yet in force: RBI's Market Risk Directions twenty twenty-six take effect on one April twenty twenty-seven. Old answer to avoid: since April twenty twenty-four, the capital trading book is HFT, Held for Trading, alone. Adding AFS, Available for Sale, is old. The coming rules also put forex risk, gold included, on both books. For the exam, know them as issued and coming; the rules in force are the ones you just learned. Check yourself. One: what risk does the five per cent vertical disallowance capture? Basis risk inside the same box. Two: horizontal disallowance between Zone One and Zone Three? One hundred per cent. Vertical is five per cent inside one box; horizontal is across boxes. Last, how a bank sorts and values its investments. Under the Investment Portfolio Directions twenty twenty-five, banks hold securities only in demat, that is electronic, form, and sort them into three buckets. This sorting confuses many officers, so here is one simple picture. The bucket depends on what the bank plans to do with the bond. Bucket one: Held to Maturity, HTM. Like a fixed deposit you will keep till the end. Recorded at cost; market price changes are not booked. The bond must pass SPPI: Solely Payments of Principal and Interest. It just pays interest and returns principal. Shares and convertibles fail. Old books say HTM is capped at twenty-five per cent of investments. That cap is gone. Instead, HTM sales in a year may not exceed five per cent of the opening book value, called carrying value, without prior RBI approval. Quick sum: the opening HTM carrying value is twelve thousand crore. The most it can sell in a year without prior approval? Six hundred crore: twelve thousand times five per cent. Profit on an HTM sale goes to the Capital Reserve. Bucket two: Available for Sale, AFS. Keep or sell. Valued at market price every quarter, and the change goes to the AFS Reserve, not profit. Bucket three: FVTPL, Fair Value Through Profit and Loss. Everything else, like mutual funds and shares. Gains and losses go straight to profit. Held for Trading, HFT, sits inside FVTPL as a small drawer, and is valued at market price every day. Three speeds: HTM at cost, AFS quarterly into a reserve, FVTPL into profit, HFT daily. Can banks shift bonds between buckets every April? No. Moving needs Board approval plus prior Reserve Bank approval, and it is rare. Two recent updates. First, InvITs and REITs, trusts that own roads or offices: unquoted units go at declared net asset value, else one rupee. Second, and very likely in the exam: from eighteen May twenty twenty-six, the Investment Fluctuation Reserve is discontinued for commercial banks and Local Area Banks. IFR was a cushion banks built from profits, against falls in bond prices. Existing IFR balances move straight to the Statutory Reserve, the General Reserve, or the Profit and Loss balance. They do not pass through this year's profit; accountants call that below the line. Small Finance, Payments, Co-operative and Regional Rural Banks still keep it. Check yourself. One: where do the quarterly valuation changes on AFS bonds go? To the AFS Reserve. Two, a date question: does a commercial bank create IFR on thirty-one December twenty twenty-six? No, it was discontinued from eighteen May twenty twenty-six. So: no twenty-five per cent HTM cap, and no IFR for commercial banks. Mixed check. Forex breaks its overnight limit; one ordinary broker gets eight per cent, no reason recorded; a dealer confirms his own deal. All three are control failures: the overnight limit, the broker cap without recorded reasons, and Back Office independence. Name the six twigs of the Risk Control branch before they light up. Reasons, control types, limits, market versus credit risk, capital, and classification. Homework: Meera's new book has a BPV of three lakh and a stop-loss of one crore fifty lakh. Basis points to the trigger? And a question for next class: an exporter and our bank worry about the same rupee, from opposite sides. How can both lock today's rate? And that's the fence around the desk, built and watched. Let it settle tonight; next class, the bank starts using derivatives.
+Translation exposure is in the accounts. South Bank's London branch keeps its books in pounds. If the pound falls, those books are worth fewer rupees. Economic exposure is in the bank's future business, over years. If the rupee stays strong for years, the exporters the bank lends to earn less, and so does the bank. The forex desk's limits deal with the first kind: its own deals that are still open. A forex dealer who has bought dollars, but not yet sold them, has an open position in dollars. If he goes home with it, the dollar keeps moving. London and New York keep trading long after India's market closes. By morning, an open position can have lost a lot, with nobody here watching. That is why the forex desk's main limits are on positions, not only on losses. The first is the overnight limit. Its formal name is the Net Overnight Open Position Limit. It caps the open position the bank may keep overnight. RBI ties the ceiling for this limit to the bank's capital. Why capital? Capital is the bank's own money, its cushion against losses. If an overnight position goes wrong, that cushion takes the hit. RBI sets the outer ceiling: the overnight limit can be at most twenty-five per cent of total capital. Think of it as a quarter. The second is the Aggregate Gap Limit. It watches mismatched dates. Suppose the bank will receive dollars in March, but must pay dollars in June. Between those dates there is a gap, and rates can move in between. The bank adds up such mismatches across all the coming months. RBI's outer ceiling for that total is six times total capital. An easy pair to remember: a quarter for the overnight position, six times for the gaps. Inside those ceilings, the bank's own Board fixes its actual figures. It informs RBI straight away; RBI's prior approval is not needed. The Board's figure is then shared out among the dealers. Each one gets an overnight share, and also a daylight limit, for the working day. Which would you make larger, the daylight limit or the overnight limit? The daylight limit. During the day, dealers are at their screens and can close a position in minutes. At night, nobody can. So far, every limit was on the bank's own holdings. The third control, exposure ceilings, looks outward, at the parties the desk deals with. A counterparty is the bank on the other side of a deal. Each one gets a limit on how much business may be running with it at a time. So the limits on the desk guard against market risk, and the counterparty limits guard against credit risk. Then the brokers. A broker is a middleman who brings a buyer and a seller together for a fee. If one broker got most of the bank's business, the desk would come to depend on him, and his word would carry too much weight. So one ordinary broker may get at most five per cent of the value of the bank's brokered deals in a year. If that is crossed, the bank must record the reasons in writing and report it to the Board. Primary Dealers are kept outside this cap. They are large government-bond dealers approved by RBI, who buy and sell for themselves, not as middlemen. Before we move on, two quick ones. Who approves Meera's stop-loss? And must RBI approve the gap limit first? The Board and its Risk Management Committee approve the stop-loss. And no, RBI is only informed. All of that guards the desk's own holdings. Now the second risk from the start of the class: a counterparty that does not pay. Let's take one deal. South Bank agrees to buy one million dollars from another bank at eighty-five rupees, with both sides paying in one month. That other bank can fail at two different moments, and the loss is very different at each. Many people mix them up. Moment one: the other bank fails before settlement day. Nobody has paid anything yet. This is called pre-settlement risk. South Bank has paid nothing. But it still needs its dollars, so it buys them from someone else. Suppose the rate has moved to eighty-six. Now it pays one rupee more per dollar. On one million dollars, that is ten lakh rupees extra. That extra cost of replacing the deal is called the replacement cost. In pre-settlement risk, that is the loss. Moment two: settlement day itself. One million dollars at eighty-five rupees is eight crore fifty lakh rupees. South Bank pays that, and the dollars never arrive. This is called settlement risk. Now the loss is the whole eight crore fifty lakh, the full amount paid. So the pair to hold: before settlement, you lose only the replacement cost. On settlement day, you can lose the whole principal. But how can money go out and nothing come back? Because each currency is paid in its own country, during that country's working hours. This really happened. In June nineteen seventy-four, German regulators shut a bank called Herstatt in the middle of the afternoon. That day, other banks had paid Herstatt in German marks, in Germany. Herstatt was to pay them dollars later that day, in New York. New York had barely opened when Herstatt was shut. The dollars were never paid, and those banks lost everything they had sent. Ever since, settlement risk has also been called Herstatt risk. The cure is a system called CLS, Continuous Linked Settlement. It pays both currencies together, or neither, so nobody pays first. Not every danger from the other side is a failed payment. Meera's book also holds a few company bonds, and a weakening company hurts her differently. So a company bond carries two risks. Its price moves with market rates, which is market risk, and the company may not pay, which is credit risk. Investors want extra return for that second risk. So a company bond's yield is the government yield plus an extra margin, called the credit spread. Now suppose the company's credit rating, the agencies' grade of its safety, is cut. It has not missed a payment. But buyers now want a bigger spread. So the bond's price falls at once. Meera loses through the price, not through non-payment. So when one issuer's trouble makes its bond fall, the exam calls it specific risk. A fall of the whole market, like every bond after an RBI rate rise, is general market risk. The exam also calls them unsystematic and systematic. Specific is unsystematic; general is systematic. Let's sort a few cases. First, the rupee moves, and the forex desk's open dollar position loses money. Which risk is that? Market risk. A price moved; nobody failed to pay. Second, one company's rating is cut sharply, and its bonds in Meera's book fall. Specific risk: one issuer's trouble, a wider spread, a price fall. Third, on settlement day, South Bank pays its rupees, and the other bank collapses before paying the dollars. Settlement risk, or Herstatt risk. The full amount paid is lost. Look back at every control so far. The stop-loss only acts once Meera has already lost two crore. Management also wants a warning in advance: how much could the desk lose tomorrow, on a bad day? That estimate is called Value at Risk, or VaR for short. Say Meera's one-day VaR, at ninety-nine per cent, is one crore. It means this. On ninety-nine days out of a hundred, in normal markets, she should not lose more than one crore in a day. On the remaining one day in a hundred, she can lose more. And VaR does not tell you how much more. So VaR is not the worst possible loss. That is a favourite wrong option. Then does VaR replace the stop-loss? No. They do different jobs. VaR warns before; the stop-loss acts after. Banks use both, along with BPV limits. A desk usually sets its own VaR at a confidence level between ninety-five and ninety-nine per cent. When VaR is used to set capital, Basel, the international rulebook, asks for ninety-nine per cent over ten days. To stretch a one-day VaR to ten days, you do not multiply by ten. You multiply by the square root of ten, about three point one six. Why not ten? Because over ten days, bad days and good days partly cancel out. So the likely loss grows more slowly than the number of days. So Meera's one crore becomes about three point one six crore over ten days. VaR has one big weakness. It is built on normal days, so it misses rare crashes. Banks check it in two ways. Back-testing looks back: it compares each day's VaR with what the desk actually lost that day. Stress testing looks ahead: it asks what-if questions, like what if yields jump two per cent overnight. So the desk has warnings before a loss, and limits that cut it. Even so, some losses get through. What absorbs those? The bank's own capital, and next class ties that capital to the bonds the bank holds. Let's test the whole desk with one audit. Three things happened at South Bank this month. The forex desk broke its overnight limit. One ordinary broker got eight per cent of the year's brokered deals, with no reason recorded. And a dealer confirmed his own deal. How many of these are control failures? All three. A limit was broken, the broker cap was crossed without written reasons, and the Back Office was bypassed. Imagine a friend asks what you learned today. Tell them three things: who fixes the stop-loss, the two settlement losses, and what VaR is. Here is how I would tell it. The Board and its Risk Management Committee fix the stop-loss, and the Mid-Office watches it. If the other bank fails before settlement, you lose the replacement cost; on settlement day, you can lose the whole principal. And VaR is a warning of a bad day's loss, not the worst loss. It works before a loss; the stop-loss acts after. For homework, one sum on the broker cap. A bank's brokered deals this year total four thousand crore. What is the most one ordinary broker may get? And a question for next class. Before any bond reaches Meera's desk, the bank must decide which of its books it belongs in. Which books are there, and why does it matter? That's the desk, its dangers and the people who watch it. Let it settle; next class, we open the bank's bond cupboard.
 ```
 
 ## Line order (for the edit)
 - N001: Right, everyone, let's begin. A bank's bond book, the bonds it holds, 
-- N001a: First, two words we will use all class. A basis point is one-hundredth
-- N001b: And BPV, basis point value, is the rupees a bond book gains or loses w
-- N001c: Yield is the yearly return a buyer earns on the price paid. Yield up, 
-- N002: Now last class's homework: the ten-crore bond, MD four point five, yie
-- N003: MD, modified duration, says roughly how many per cent the price falls 
-- N004: BPV is one thousand per crore, times four point five, times ten crore:
-- N004a: Why one thousand per crore? One crore times one basis point, zero poin
-- N005: One more from the risk module. A one-day Value at Risk at ninety-nine 
-- N006: The loss we don't expect to cross on ninety-nine days out of a hundred
-- N007: Now the story. South Bank, Chennai. Meera is a dealer in the treasury,
-- N007a: She holds government bonds, G-secs, to trade. By noon her book is two 
-- N008: Last class's question: who stops her, and at what number? Does Meera d
-- N009: This matters for marks: stop-loss and Value at Risk come up in almost 
-- N010: Why does treasury risk worry management, and what fence goes round the
-- N011: Three reasons. A few dealers make huge deals, often with borrowed mone
-- N012: On a loan, the most a bank can lose is principal plus interest. A trad
-- N012a: Which risk is biggest on a treasury desk? Market risk, because prices 
-- N013: Three kinds of control: who does what, limits for each party, and how 
-- N014: The first control is the three offices you met in the dealing room. Qu
-- N015: Back Office, independently. Front Office makes the deal. Mid-Office me
-- N015a: ALCO is the Asset Liability Committee of senior managers. Mid-Office r
-- N016: What is a stop-loss? A loss amount fixed in advance. When the loss rea
-- N017: So, who sets Meera's stop-loss, and the forex desk's limits?
-- N018: Not the Reserve Bank, and never the dealer. Both answers are common, a
-- N019: The Board of Directors sets policy and risk limits. Its Risk Managemen
-- N019a: Farhan in Mid-Office, not Meera, watches that number. When it is hit, 
-- N019e: Now the number, slowly, because this sum is asked often. Step one: BPV
-- N019f: Step two: stop-loss divided by BPV. That gives the basis points the yi
-- N019b: Your turn. Meera's book is one hundred crore at MD five; her stop-loss
-- N019c: BPV: one thousand, times five, times one hundred: five lakh. Two crore
-- N019d: If you got four, your BPV is ten times too big: a basis point is zero 
-- N019g: One more, quickly. BPV four lakh, stop-loss one crore. Basis points?
-- N019h: Twenty-five. One crore divided by four lakh. Bigger BPV means the fuse
-- N020: The forex desk has two limits of its own. First, NOOPL, the Net Overni
-- N020a: An open position is currency bought but not yet sold, or sold but not 
-- N020d: The Board's limit for it can be at most twenty-five per cent of the ba
-- N020b: Second, the Aggregate Gap Limit, for mismatched dates: dollars coming 
-- N020c: The Board fixes both and informs RBI. No prior approval is needed.
-- N020e: Each desk also has a daylight limit, for positions held during the wor
-- N020f: And an overnight limit, for whatever is still open when the day closes
-- N021: Think about it: the daylight limit or the overnight limit, which is la
-- N022: Daylight. By day dealers watch and can close positions; overnight, mar
-- N027: Exposure ceilings cover the other parties and the brokers. A broker is
-- N027a: One broker may get at most five per cent of a year's brokered deals. P
-- N031: Check yourself. One: who approves stop-loss triggers and the Aggregate
-- N032: The Board and its Risk Management Committee. Not dealers, and no prior
-- N033: Two: does the five per cent broker cap apply to Primary Dealers?
-- N034: No, Primary Dealers are exempt. The Board sets the fence; Mid-Office w
-- N035: Now sort the desk's risks.
-- N037: Market risk is loss because market prices move: interest rates, exchan
-- N037c: Credit risk is different. It is loss because the other party does not 
-- N037a: Each has its own limits. Open-position and stop-loss limits control ma
-- N037b: Exchange-rate risk comes three ways: transaction, a deal not yet settl
-- N038: Liquidity risk has two sides. Funding liquidity: cash runs short. Mark
-- N039: Market risk splits in two. General risk hits the whole market. Specifi
-- N039a: In exam words: general is systematic, specific is unsystematic.
-- N040: Now the part that confuses most people: two credit risks on the desk, 
-- N040a: South Bank agrees to buy one million dollars at eighty-five, to be set
-- N041: Pre-settlement risk: the other bank fails before settlement day. Nothi
-- N041a: If the rate is now eighty-six, the loss is one rupee on a million doll
-- N041b: Settlement risk is worse. On settlement day South Bank pays eight cror
-- N041c: Now the loss is the whole eight crore fifty lakh, the full principal. 
-- N042: Why does this happen? Time zones. Picture two clocks: Frankfurt in the
-- N043: On twenty-six June nineteen seventy-four, regulators closed Bankhaus H
-- N044: So settlement risk is also called Herstatt risk. The cure is CLS, Cont
-- N046: A company bond carries two risks: rates move, or the company doesn't p
-- N047: Sort these. First: the rupee moves and hurts the forex desk's open dol
-- N048: Market risk, never credit risk. Second: a corporate bond issuer's cred
-- N049: Credit risk, the specific kind: one issuer, its spread widens. Third: 
-- N050: Settlement, or Herstatt, risk. Now, how does Value at Risk work on the
-- N050a: Say Meera's one-day ninety-nine per cent V-a-R is one crore. On ninety
-- N050b: On about one day in a hundred, the loss can be bigger, and V-a-R does 
-- N051: So does V-a-R replace the stop-loss? No. Banks use V-a-R alongside sto
-- N052: Desks use ninety-five to ninety-nine per cent. Basel, for capital, use
-- N053: For ten-day V-a-R, multiply one-day V-a-R by the square root of ten. O
-- N055: V-a-R misses big crashes. So banks back-test it against actual daily r
-- N056: Check yourself. One: in pre-settlement risk, is the loss full principa
-- N057: Replacement cost. Two: the bank must pay dollars later and has not cov
-- N058: Market risk. Before settlement, you lose the replacement cost; at sett
-- N059: Banks must keep some of their own money aside against trading losses: 
-- N060: Specific risk comes from one issuer; general market risk from the whol
-- N061: For general interest-rate risk, which method does India use today, at 
-- N062: The Standardised Duration Method, not the Maturity Method. It is the m
-- N063: Picture fifteen boxes, called time bands, sorted by how long each bond
-- N063b: For each bond, the bank multiplies its MD by an assumed yield rise: on
-- N063a: The fifteen boxes sit in three zones: up to one year, one to three poi
-- N064: The charge for general market risk adds four parts: the net open posit
-- N065: Vertical disallowance first. Inside one box, the bank holds one bond a
-- N065a: But two different bonds never move exactly together. That leftover ris
-- N067: Horizontal disallowance is across boxes and zones. Short-term and long
-- N068: Write this down, slowly. Inside Zone One, forty per cent. Inside Zone 
-- N068d: Between neighbouring zones, forty. Zone One against Zone Three, the fu
-- N068a: Easy way to hold it: the further apart the zones, the bigger the charg
-- N068b: Try one. Zone One has a long of twenty crore, Zone Three a short of te
-- N068c: Ten crore. The matched part is ten, the smaller side, and Zone One aga
-- N069: Quick sum. Inside one box, long is one hundred crore and short is sixt
-- N070: Three crore rupees. The matched amount is sixty crore, the smaller sid
-- N071: Now a rule issued but not yet in force: RBI's Market Risk Directions t
-- N072: Old answer to avoid: since April twenty twenty-four, the capital tradi
-- N073: The coming rules also put forex risk, gold included, on both books.
-- N073a: For the exam, know them as issued and coming; the rules in force are t
-- N074: Check yourself. One: what risk does the five per cent vertical disallo
-- N075: Basis risk inside the same box. Two: horizontal disallowance between Z
-- N076: One hundred per cent. Vertical is five per cent inside one box; horizo
-- N077: Last, how a bank sorts and values its investments.
-- N079: Under the Investment Portfolio Directions twenty twenty-five, banks ho
-- N079a: This sorting confuses many officers, so here is one simple picture. Th
-- N080: Bucket one: Held to Maturity, HTM. Like a fixed deposit you will keep 
-- N081: The bond must pass SPPI: Solely Payments of Principal and Interest. It
-- N082: Old books say HTM is capped at twenty-five per cent of investments. Th
-- N083: Instead, HTM sales in a year may not exceed five per cent of the openi
-- N085: Quick sum: the opening HTM carrying value is twelve thousand crore. Th
-- N086: Six hundred crore: twelve thousand times five per cent. Profit on an H
-- N087: Bucket two: Available for Sale, AFS. Keep or sell. Valued at market pr
-- N088: Bucket three: FVTPL, Fair Value Through Profit and Loss. Everything el
-- N089: Held for Trading, HFT, sits inside FVTPL as a small drawer, and is val
-- N089a: Three speeds: HTM at cost, AFS quarterly into a reserve, FVTPL into pr
-- N090: Can banks shift bonds between buckets every April? No. Moving needs Bo
-- N091: Two recent updates. First, InvITs and REITs, trusts that own roads or 
-- N093: Second, and very likely in the exam: from eighteen May twenty twenty-s
-- N093a: IFR was a cushion banks built from profits, against falls in bond pric
-- N094: Existing IFR balances move straight to the Statutory Reserve, the Gene
-- N094a: They do not pass through this year's profit; accountants call that bel
-- N095: Small Finance, Payments, Co-operative and Regional Rural Banks still k
-- N096: Check yourself. One: where do the quarterly valuation changes on AFS b
-- N097: To the AFS Reserve. Two, a date question: does a commercial bank creat
-- N098: No, it was discontinued from eighteen May twenty twenty-six. So: no tw
-- N099: Mixed check. Forex breaks its overnight limit; one ordinary broker get
-- N100: All three are control failures: the overnight limit, the broker cap wi
-- N101: Name the six twigs of the Risk Control branch before they light up.
-- N102: Reasons, control types, limits, market versus credit risk, capital, an
-- N104: Homework: Meera's new book has a BPV of three lakh and a stop-loss of 
-- N105: And a question for next class: an exporter and our bank worry about th
-- N106: And that's the fence around the desk, built and watched. Let it settle
+- N002: Last class ended with a dealer who was two crore down by noon. Her nam
+- N003: The treasury is the department that invests the bank's spare money, in
+- N004: Meera trades government bonds, which dealers call G-secs. This morning
+- N005: So here is today's question. Who stops her, and at what number? We wil
+- N006: Everything today follows the rules in force on thirty-one December twe
+- N007: To answer it, we need a few tools from earlier classes. Let's rebuild 
+- N008: A bond pays a fixed interest every year. Yield is the yearly return a 
+- N009: Suppose new bonds start paying more. Nobody wants Meera's old bond at 
+- N010: So its price falls until its return matches.
+- N011: That is why, when market yields rise, bond prices fall. Meera's two cr
+- N012: Yields move in tiny steps, so dealers count in basis points. A basis p
+- N013: Modified duration, which dealers shorten to MD, says roughly how many 
+- N014: And BPV, basis point value, is how many rupees a bond book loses when 
+- N015: There is a quick way to get it. One per cent of one crore is one lakh 
+- N016: One basis point is a hundredth of that, so one thousand rupees.
+- N017: So BPV is one thousand rupees, times the MD, times the number of crore
+- N018: Last class's homework used exactly this: a ten-crore bond, with MD fou
+- N019: What were its BPV and its loss?
+- N020: Its BPV is one thousand, times four point five, times ten: forty-five 
+- N021: So a ten basis point rise costs ten times that, four lakh fifty thousa
+- N022: Now, why does a bank watch its dealers so closely? Think of a loan at 
+- N023: When the branch lends ten lakh, the worst case is clear.
+- N024: The borrower never pays, and the bank loses the ten lakh plus the inte
+- N025: A trading desk is different. Its losses have no such natural limit, an
+- N026: One: a handful of dealers handle very large amounts. A single deal can
+- N027: Two: much of it is done with borrowed money. That is called leverage.
+- N028: Here is why leverage matters. Say a desk buys bonds worth ten times th
+- N029: Then a fall of just ten per cent in price wipes out all of that money.
+- N030: Three: prices move in minutes. A loss, once taken, cannot be undone.
+- N031: That is why the bank puts controls around the desk. But controls again
+- N032: Three things. The first is market risk: a loss because market prices m
+- N033: Meera's loss today is market risk. Nobody cheated her, and nobody fail
+- N034: On a treasury desk this is the biggest risk, because the desk holds th
+- N035: The second is credit risk: a loss because the other party to a deal do
+- N036: Later today we will watch it happen on a real deal.
+- N037: The third is liquidity risk. Liquidity simply means how easily you can
+- N038: Market liquidity risk: Meera wants to sell her bonds to stop the loss,
+- N039: Funding liquidity risk: the bank borrowed short-term money to hold lon
+- N040: The desk's own limits guard mainly against market risk, and limits on 
+- N041: Liquidity risk is watched mostly by ALCO, a committee we meet in a min
+- N042: Before the controls, a few desk words. Dealers use them in every sente
+- N043: A position is simply whatever the desk is holding right now.
+- N044: A long position means the desk owns something. Meera owns her bonds, s
+- N045: A long gains when the price rises, and loses when it falls.
+- N046: A short position is the opposite. The desk has sold something it does 
+- N047: A short gains when the price falls, because the desk can buy it back c
+- N048: Let's check. Another dealer at South Bank has sold bonds he does not o
+- N049: Short. If prices rise before he buys, he loses.
+- N050: And any position that is not yet matched by an opposite deal is called
+- N051: Now the controls. Banks use three kinds, and they follow a simple logi
+- N052: First, split the jobs, so one person cannot deal and also check his ow
+- N053: Third, put limits on outsiders: the other banks and the brokers the de
+- N054: The exam's names for them are: organisational controls; position and s
+- N055: The first, organisational controls, means splitting the jobs. The trea
+- N056: The Front Office is the dealing room. It makes the deals. Meera sits h
+- N057: The Back Office does the paperwork and the money. It confirms each dea
+- N058: The Mid-Office sits between them and measures the risk every day. A co
+- N059: Farhan does not report to the treasury head, who is Meera's boss. He r
+- N060: ALCO is a committee of the bank's senior managers that watches the who
+- N061: So if Meera's losses grow, people above the treasury see it.
+- N062: The same logic explains a rule the exam likes. Can a dealer confirm hi
+- N063: No. Confirmation is the Back Office's job. If a dealer could confirm h
+- N064: For the same reason, dealers must take at least two weeks of leave in 
+- N065: Splitting the jobs stops hiding. But it does not stop a loss from grow
+- N066: For that we need the second control, position and stop-loss limits: li
+- N067: The simplest is a cap on the size of any single deal. But the limit th
+- N068: A stop-loss is a loss amount fixed in advance.
+- N069: When the loss reaches it, the position must be cut, like a fuse that b
+- N070: So who fixes Meera's stop-loss? Does Meera decide it herself? Or does 
+- N071: Neither, and both guesses are common.
+- N072: Not Meera, because a dealer who is losing will always want a little mo
+- N073: The bank's Board of Directors sets its risk policy and its limits. A B
+- N074: And Farhan, in the Mid-Office, watches the number. When it is reached,
+- N075: So that settles who fixes it. Now the number, which is the sum this le
+- N076: Meera's book is one hundred crore of bonds, with MD five. Her stop-los
+- N077: First find her BPV. One thousand, times five, times one hundred, is fi
+- N078: Then ask: how many basis points before she has lost two crore? Divide 
+- N079: So if yields rise forty basis points, Meera's loss reaches two crore. 
+- N080: A common slip gives four instead of forty.
+- N081: That slip takes a basis point as zero point one per cent. Then the BPV
+- N082: And two crore divided by fifty lakh is four. Remember, a basis point i
+- N083: Try one yourself. A book has a BPV of four lakh, and a stop-loss of on
+- N084: Twenty-five. One crore divided by four lakh. Notice that the bigger th
+- N085: So our opening question is answered. The Board's committee sets the st
+- N086: Meera's own losses are now capped.
+- N087: But the treasury can be hurt in two more ways: by currency moves, and 
+- N088: Currency moves first.
+- N089: For that, walk next door to the forex desk, which buys and sells curre
+- N090: Its risk is exchange-rate risk: a loss because a currency's rate moves
+- N091: The exam sorts that risk into three kinds, by where it shows up for th
+- N092: Transaction exposure is on deals already agreed but not yet settled.
+- N093: South Bank must pay a customer's dollars next month, and the rate can 
+- N094: Translation exposure is in the accounts. South Bank's London branch ke
+- N095: Economic exposure is in the bank's future business, over years.
+- N096: If the rupee stays strong for years, the exporters the bank lends to e
+- N097: The forex desk's limits deal with the first kind: its own deals that a
+- N098: A forex dealer who has bought dollars, but not yet sold them, has an o
+- N099: If he goes home with it, the dollar keeps moving.
+- N100: London and New York keep trading long after India's market closes. By 
+- N101: That is why the forex desk's main limits are on positions, not only on
+- N102: The first is the overnight limit. Its formal name is the Net Overnight
+- N103: It caps the open position the bank may keep overnight.
+- N104: RBI ties the ceiling for this limit to the bank's capital. Why capital
+- N105: If an overnight position goes wrong, that cushion takes the hit.
+- N106: RBI sets the outer ceiling: the overnight limit can be at most twenty-
+- N107: The second is the Aggregate Gap Limit. It watches mismatched dates.
+- N108: Suppose the bank will receive dollars in March, but must pay dollars i
+- N109: Between those dates there is a gap, and rates can move in between.
+- N110: The bank adds up such mismatches across all the coming months. RBI's o
+- N111: An easy pair to remember: a quarter for the overnight position, six ti
+- N112: Inside those ceilings, the bank's own Board fixes its actual figures. 
+- N113: The Board's figure is then shared out among the dealers. Each one gets
+- N114: Which would you make larger, the daylight limit or the overnight limit
+- N115: The daylight limit. During the day, dealers are at their screens and c
+- N116: So far, every limit was on the bank's own holdings. The third control,
+- N117: A counterparty is the bank on the other side of a deal.
+- N118: Each one gets a limit on how much business may be running with it at a
+- N119: So the limits on the desk guard against market risk, and the counterpa
+- N120: Then the brokers. A broker is a middleman who brings a buyer and a sel
+- N121: If one broker got most of the bank's business, the desk would come to 
+- N122: So one ordinary broker may get at most five per cent of the value of t
+- N123: If that is crossed, the bank must record the reasons in writing and re
+- N124: Primary Dealers are kept outside this cap. They are large government-b
+- N125: Before we move on, two quick ones. Who approves Meera's stop-loss? And
+- N126: The Board and its Risk Management Committee approve the stop-loss. And
+- N127: All of that guards the desk's own holdings. Now the second risk from t
+- N128: Let's take one deal. South Bank agrees to buy one million dollars from
+- N129: That other bank can fail at two different moments, and the loss is ver
+- N130: Moment one: the other bank fails before settlement day. Nobody has pai
+- N131: South Bank has paid nothing. But it still needs its dollars, so it buy
+- N132: Now it pays one rupee more per dollar. On one million dollars, that is
+- N133: That extra cost of replacing the deal is called the replacement cost. 
+- N134: Moment two: settlement day itself. One million dollars at eighty-five 
+- N135: South Bank pays that, and the dollars never arrive. This is called set
+- N136: Now the loss is the whole eight crore fifty lakh, the full amount paid
+- N137: So the pair to hold: before settlement, you lose only the replacement 
+- N138: But how can money go out and nothing come back? Because each currency 
+- N139: This really happened. In June nineteen seventy-four, German regulators
+- N140: That day, other banks had paid Herstatt in German marks, in Germany. H
+- N141: New York had barely opened when Herstatt was shut. The dollars were ne
+- N142: Ever since, settlement risk has also been called Herstatt risk.
+- N143: The cure is a system called CLS, Continuous Linked Settlement. It pays
+- N144: Not every danger from the other side is a failed payment.
+- N145: Meera's book also holds a few company bonds, and a weakening company h
+- N146: So a company bond carries two risks.
+- N147: Its price moves with market rates, which is market risk, and the compa
+- N148: Investors want extra return for that second risk. So a company bond's 
+- N149: Now suppose the company's credit rating, the agencies' grade of its sa
+- N150: It has not missed a payment. But buyers now want a bigger spread.
+- N151: So the bond's price falls at once. Meera loses through the price, not 
+- N152: So when one issuer's trouble makes its bond fall, the exam calls it sp
+- N153: A fall of the whole market, like every bond after an RBI rate rise, is
+- N154: The exam also calls them unsystematic and systematic. Specific is unsy
+- N155: Let's sort a few cases. First, the rupee moves, and the forex desk's o
+- N156: Market risk. A price moved; nobody failed to pay.
+- N157: Second, one company's rating is cut sharply, and its bonds in Meera's 
+- N158: Specific risk: one issuer's trouble, a wider spread, a price fall.
+- N159: Third, on settlement day, South Bank pays its rupees, and the other ba
+- N160: Settlement risk, or Herstatt risk. The full amount paid is lost.
+- N161: Look back at every control so far. The stop-loss only acts once Meera 
+- N162: Management also wants a warning in advance: how much could the desk lo
+- N163: That estimate is called Value at Risk, or VaR for short.
+- N164: Say Meera's one-day VaR, at ninety-nine per cent, is one crore.
+- N165: It means this. On ninety-nine days out of a hundred, in normal markets
+- N166: On the remaining one day in a hundred, she can lose more. And VaR does
+- N167: So VaR is not the worst possible loss. That is a favourite wrong optio
+- N168: Then does VaR replace the stop-loss?
+- N169: No. They do different jobs. VaR warns before; the stop-loss acts after
+- N170: A desk usually sets its own VaR at a confidence level between ninety-f
+- N171: When VaR is used to set capital, Basel, the international rulebook, as
+- N172: To stretch a one-day VaR to ten days, you do not multiply by ten.
+- N173: You multiply by the square root of ten, about three point one six.
+- N174: Why not ten? Because over ten days, bad days and good days partly canc
+- N175: So the likely loss grows more slowly than the number of days.
+- N176: So Meera's one crore becomes about three point one six crore over ten 
+- N177: VaR has one big weakness. It is built on normal days, so it misses rar
+- N178: Back-testing looks back: it compares each day's VaR with what the desk
+- N179: Stress testing looks ahead: it asks what-if questions, like what if yi
+- N180: So the desk has warnings before a loss, and limits that cut it.
+- N181: Even so, some losses get through. What absorbs those? The bank's own c
+- N182: Let's test the whole desk with one audit. Three things happened at Sou
+- N183: The forex desk broke its overnight limit. One ordinary broker got eigh
+- N184: And a dealer confirmed his own deal. How many of these are control fai
+- N185: All three. A limit was broken, the broker cap was crossed without writ
+- N186: Imagine a friend asks what you learned today. Tell them three things: 
+- N187: Here is how I would tell it. The Board and its Risk Management Committ
+- N188: If the other bank fails before settlement, you lose the replacement co
+- N189: And VaR is a warning of a bad day's loss, not the worst loss. It works
+- N190: For homework, one sum on the broker cap. A bank's brokered deals this 
+- N191: What is the most one ordinary broker may get?
+- N192: And a question for next class. Before any bond reaches Meera's desk, t
+- N193: Which books are there, and why does it matter?
+- N194: That's the desk, its dangers and the people who watch it. Let it settl

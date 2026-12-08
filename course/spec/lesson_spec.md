@@ -5,14 +5,14 @@ built from them later; the text files are the master.
 
 | File | What it holds | Gate |
 |---|---|---|
-| `script.md` | the narration with picture directions **and its cue sheet** (a picture beat for every sentence, PLAYBOOK §5e); about 1,200–2,000 words (at about 140 words a minute, plus calculator and practice pauses, 12–15 minutes) | read aloud test: no line over 25 words; no reading of rules verbatim except short quotes |
+| `script.md` | the narration with picture directions **and its cue sheet** (a picture beat for every sentence, PLAYBOOK §5e); as many words as clarity needs (no length target, owner 2026-12-08) | read aloud test: no line over 25 words; no reading of rules verbatim except short quotes |
 | `numericals.md` | every sum in the lesson: data, steps, **calculator key presses**, answer | `tools/check/*.py` computes each answer two independent ways and they match to 4 decimals |
 | `practice.md` | 5–8 of our own questions (MCQ and keyed-in numericals) with answers and one-line reasons | every answer traced to `claims.csv` or `numericals.md` |
 | `claims.csv` | every rule or number taught: claim, primary source (title, section, URL), version date, status | no claim without a primary source; version on or before the cut-off the lesson states |
 | `map_nodes.md` | the nodes this lesson adds to the module mind map, in order of appearance | node names match the module map |
 | `voice.md` | the voice text in parts of about 9,000 characters (never over 10,000), cut between lines, a chapter break preferred (owner, 2026-11-20), built by `tools/video/voice_blocks.py --target 9000 --max 10000` from the locked script, with a phone page of Copy buttons | built only after the script is locked |
 
-## The shape of every lesson (about 12–15 minutes)
+## The shape of every lesson (length follows clarity)
 0. **Warm-up** (about 1–1.5 minutes; PLAYBOOK §5b): the rule-version card (no AI-voice disclosure, owner 2026-11-21), a greeting
    that no other video uses, connect with the class ("long day?", notifications on silent, calculator nearby), why
    today's topic matters with a true number from the Importance Map, and a promise ("no heavy theory, stay with me").
@@ -33,7 +33,7 @@ built from them later; the text files are the master.
 
 ## Standard style (owner, 2026-11-21; model: `course/bfm/A/A1/script_class_sample.md`)
 The teaching moves of `research/pedagogy/teaching_method.md`, kept tight:
-- Lesson **up to 18–20 minutes** (owner, 2026-12-07; was 12–15); chapters 3–6 minutes; about 2,200–2,600 spoken words
+- **No length target** (owner, 2026-12-08: "don't keep length in mind while writing lessons"; replaces 12–15 and 18–20 min); write for clarity, never cut a reason, bridge or example to save time; split only where topics do not belong together; chapters 3–6 minutes
   plus holds. Over 20 minutes: split into a/b. The time goes to plain explanations and the confusion points, not padding.
 - **One question to the learner per idea** (asked, a hold of at least 3 s, then the answer), not one per sentence.
 - The common wrong belief is said aloud, in this lesson's own words, and broken in the next line.
@@ -94,6 +94,36 @@ costs two seconds.
   asked points get one line, and their figures stay on a card.
 - **Cover everything**: nothing testable that a card or line taught before may be lost in a rewrite (the review diffs
   the old and new versions).
+
+## Heard, not read (owner, 2026-12-08, after the first real listener: "clumsy… one topic has no relation to the next… terms not explained… examples not clear")
+A learner hears the lesson once, on a phone, tired; the cue sheet does not reach the ear. Two voice-only reviews of
+C07 c4 (Claude and Gemini, fresh chats, spoken text only) scored clarity 5 and flow 4, while the earlier AI reviews,
+which read the script **with** its cue sheet, scored 8. So:
+- **One story thread per lesson**, said in the warm-up as a question the lesson answers (C07: "who stops Meera, and at
+  what number?"). Chapters follow the order a learner would ask: what can go wrong → what fences it → what gets
+  through → what absorbs it. Name a thing before its controls; never the controls first.
+- **A bridge at every chapter join and every topic turn**, in one or two lines that say why the next part follows:
+  "Those limits fence the desk's own risk. Now the second danger I promised: the other party not paying."
+  "Meera's fence is a loss limit. Next door, the forex dealers worry about currency left open overnight." A bare
+  "Now X." or "Last, Y." is not a bridge.
+- **No word before its meaning.** Every term the lesson uses gets its plain meaning, ideally with a small everyday
+  example, the first time it is spoken, including ordinary-looking desk words (position, long, short, capital,
+  counterparty, carrying value, below the line) and names (Basel, a method the books mention). A term used in a
+  question or a recap must already have been taught in this lesson or be a recall said with its meaning.
+- **One number per sentence where it can be.** Sums are said in steps. Tables go on screen and in the PDF ("the rates
+  are on your screen and in your notes"), never "write this down" read out as a list.
+- **Counts match.** "Three reasons" is followed by "One… Two… Three…"; never "three speeds" with four items.
+- **One rule date per lesson, said once, plainly**: "Your exam follows the rules in force on 31 December 2026." What
+  is issued but coming goes in one short line after the current rule, never mixed into it. An old rule is called old
+  only after the current one has been taught.
+- **Checks that make the learner reason**, at most one short set per chapter; no check that repeats a line said
+  seconds earlier, and no mixed-check item that tests something the lesson did not teach. At most one "this comes in
+  the exam" line per lesson.
+- **Listener review before lock** (new layer, 2026-12-08; how-to and prompt: `course/spec/listener_review_prompt.md`):
+  the spoken text alone (`tools/voice/narration_text.py <ID> --prompt`) goes to a fresh agent that sees nothing else,
+  and to a fresh Gemini chat (owner); both answer as a first-attempt student. Target 8 or more on clarity and flow;
+  every jump, unexplained term and clumsy line they quote is fixed or answered. Then, where possible, a real fresh
+  listener. Their scores, not the cue-sheet reviews, judge flow.
 
 ## Voice and words (full rules: PLAYBOOK §5b)
 - One AI teacher voice, an online class: warm-up, check-ins at each chapter break, the teacher says the learners'

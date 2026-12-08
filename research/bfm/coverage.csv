@@ -150,7 +150,7 @@ C1.3,C,C1 Introduction to Treasury Management,Evolving role of treasury as profi
 C1.4,C,C1 Introduction to Treasury Management,Organisation of treasury,C01b,assigned,
 C2.1,C,C2 Treasury Products,Products of foreign exchange markets,C01;A05;C08,assigned,
 C2.2,C,C2 Treasury Products,Money market products,C02;C03,assigned,
-C2.3,C,C2 Treasury Products,Securities market products,C05,assigned,
+C2.3,C,C2 Treasury Products,Securities market products,C05;C07b,assigned,
 C2.4,C,C2 Treasury Products,Domestic and global markets,C01;C02b,assigned,check plans v4 (2026-11-21): full home C02b
 C3.1,C,C3 International Equity and Debt Products,Regulatory environment,A19,assigned,
 C3.2,C,C3 International Equity and Debt Products,Global depository receipts,A19,assigned,
@@ -162,7 +162,7 @@ C4.1,C,C4 Funding and Regulatory Aspects,Reserve assets: CRR and SLR,C04,assigne
 C4.2,C,C4 Funding and Regulatory Aspects,Liquidity adjustment facility (LAF),C02,assigned,
 C4.3,C,C4 Funding and Regulatory Aspects,Payment and settlement systems,C04b,assigned,
 C5.1,C,C5 Treasury Risk Management,Supervision and control of treasury,C01b;C07,assigned,
-C5.2,C,C5 Treasury Risk Management,Market risk and credit risk,C07,assigned,
+C5.2,C,C5 Treasury Risk Management,Market risk and credit risk,C07;C07b;B07,assigned,duration-method sums in B07; C07b recalls the skeleton (2026-12-08)
 C5.3,C,C5 Treasury Risk Management,Risk measures: VaR and duration,B09;C06,assigned,
 C5.4,C,C5 Treasury Risk Management,Use of derivatives in risk management,C08;C09,assigned,
 C6.1,C,C6 Derivative Products,Derivatives and the treasury,C08,assigned,

@@ -1,12 +1,13 @@
-# C07 · Map Nodes (c2, 2026-12-06)
-Module Mind Map: Mind Map C — "The bank's trading desk"
-Branch: 8 o'clock — Risk control (C07)
-Plan match: Risk control: reasons, control types, limits, market vs credit, capital, classification
-Nodes Added in Order of Appearance
-1. Risk control (branch root — N010)
-2. reasons (N011 — leverage, big deals by few dealers, quick/irreversible losses vs capped loan loss)
-3. control types (N013 — organisational Front/Mid/Back, exposure ceilings, position & stop-loss limits)
-4. limits (N022 — daylight > overnight, NOOPL ≤ 25 % capital, AGL ≤ 6× capital, NOP-INR USD 100 mn, 5 % broker cap, stop-loss trigger = stop-loss ÷ BPV)
-5. market vs credit (N037 — IR / FX / price, market- vs credit-risk limits, exposure kinds, liquidity, pre-settlement replacement vs Herstatt full principal, credit spread, VaR + stress testing)
-6. capital (N060 — Standardised Duration Method, 5 % vertical & 40/30/30/40/100 horizontal; trading book = HFT since 1 Apr 2024; Market Risk Directions 2026 coming 1 Apr 2027)
-7. classification (N079 — HTM/AFS/FVTPL+HFT, no 25% HTM cap, 5% HTM sales cap, InvIT/REIT NAV Sep 2026, IFR discontinued May 2026)
+# C07 · Map Nodes (c9, 2026-12-08)
+Module Mind Map: Mind Map C, "The bank's trading desk". Branch: Risk control (C07). The capital and classification nodes moved to C07b's branch "Investment buckets".
+1. Risk control (branch root, N022)
+2. why watch (N031: few dealers, big deals; leverage; quick, irreversible losses vs a loan's capped loss)
+3. three risks (N039: market incl. gold; credit; liquidity, market and funding; ALCO watches liquidity)
+4. three words (N050: position, long, short, open position)
+5. three controls (N054: organisational · position and stop-loss limits · exposure ceilings)
+6. three offices (N064: Front / Mid / Back, own-deal confirmation barred, two weeks' leave)
+7. stop-loss (N084: Board / RMC, Mid-Office watches; trigger = stop-loss ÷ BPV)
+8. forex limits (N115: transaction / translation / economic exposure; NOOPL ≤ 25 % of capital, AGL ≤ 6×, Board fixes and informs RBI; daylight > overnight)
+9. outsiders (N124: counterparty limits; broker ≤ 5 %, written reasons, PDs outside)
+10. other side fails (N160: pre-settlement = replacement cost, settlement = full principal, Herstatt 1974, CLS; credit spread; rating cut = specific risk; general vs specific = systematic vs unsystematic)
+11. VaR (N179: 99 % one-day, not the worst loss, warns before vs stop-loss after, Basel own-model 99 % / 10 days, × √10, back-testing, stress testing)

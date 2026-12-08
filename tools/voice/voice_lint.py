@@ -54,6 +54,9 @@ def lint(path, maxc, fresh):
                       if w.replace("-", "") not in KEEP})
         if bad:
             errs.append(f"{name}: hyphenated letters (write them plain): {', '.join(bad)}")
+        ids = sorted(set(re.findall(r"\b[NMR]\d{2,3}[a-z]? ·", text)))
+        if ids:  # 2026-12-08: a script line not set off by a blank line was glued into the one before it
+            errs.append(f"{name}: script line ids in the spoken text: {', '.join(ids[:5])}")
         if re.search(r"[\"“”*_`]", text):
             errs.append(f"{name}: quote or markdown mark")
     if fresh:

@@ -51,8 +51,8 @@ Method 2 (Per-lot gain x 500 lots vs percentage drop on ₹10 crore)
 Common Wrong Answer (Trap)
 Buying (going long) IRF instead of shorting IRF — when yields rise and prices fall, a long IRF loses another ₹12,50,000.00, doubling the bank's loss to −₹25,00,000.00.
 
-## Warm-up · C07 homework (N002–N003)
-* 15000000 ÷ 300000 = 50 bps (check: 150 lakh ÷ 3 lakh = 50).
+## Warm-up · C07b homework (N002–N003; 2026-12-08)
+* 8000 × 5 % = 400; 400 − 300 = ₹100 crore (check: 8000 ÷ 20 = 400; 400 − 300 = 100).
 
 ## Lot rounding (N068a)
 * USD 560,700 ÷ 1,000 = 560.7 → 561 lots (USD 561,000 hedged; USD 300 over-hedged). Lot rounding + basis = a futures hedge is never exact.

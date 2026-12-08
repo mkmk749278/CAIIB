@@ -24,20 +24,47 @@ Never a new loose doc.
   `BFM/_downloads/playlist_GdPR6Y/`) and the module exam tests. The A00 builds below are paused. PLAYBOOK §7.
 - **Standard style (owner, 2026-11-21: "with the read I can't tell; only watching a video I decide… so first continue to
   build the full BFM, each video"):** write every full script now in the style of `course/bfm/A/A1/script_class_sample.md`
-  (the teaching moves, lessons 12–15 min, one question per idea, one pause check per chapter, at most one light line
+  (the teaching moves, one question per idea, one pause check per chapter, at most one light line
   per chapter, plain words; recorded in `course/spec/lesson_spec.md`). The owner judges the style on the first built
   video after the scripts are done; any change then is a revision pass over the scripts.
 - **Plain words and length (owner, 2026-12-07, replaces the 12–15 min rule below): "I'm not a banker… fix the
   terminology; concentrate on what is important for the exam and confusing; they should pass in one attempt; simple
-  regular Indian English; cover everything."** Lessons up to **18–20 min** (split over 20); every short form and term
+  regular Indian English; cover everything."** Every short form and term
   explained in plain words the first time; 3–5 confusion points per lesson spoon-fed (lesson_spec "Plain words for a
   non-banker"; gate `tools/voice/plain_check.py`). **Pilot first: C07 c4**, then the other 40 A and C scripts, each with
   an independent review (owner chose "one pilot, then all").
-- **Lesson length (owner, 2026-11-21, chose "Tight 12–15 min"; superseded 2026-12-07 above):** every remaining lesson, in every module session,
-  is 12–15 minutes (drills about 10–14) in the standard style: one question per idea, not one per sentence. **Module B:
-  from B02 on**, write to this length (B02 at about 28 min is to be tightened to 12–15, or split if its syllabus truly
-  needs two videos: say so in `B/STATUS.md`). **B01 (about 35 min) stays as it is**, as the long comparison sample: when
-  videos are built, the owner watches A01 (tight) and B01 (long) and confirms.
+- **Lesson length: no target (owner, 2026-12-08: "No to fix the lesson length; it can vary; write the lesson with clarity
+  to fit in length, don't make it clumsy; don't keep length in mind while writing lessons").** Replaces the 12–15 min
+  (2026-11-21) and 18–20 min (2026-12-07) rules. Write for clarity and flow; never cut a reason, bridge or example to
+  save time. Split a lesson only where its topics do not belong together (as C07 → C07 + C07b), never for minutes alone.
+- **HANDOFF (2026-12-08, end of session; PR #175 merged, branch `ccr-6638cb9d-8ta5ve`). Resume here.**
+  - **Why:** a real listener (the owner's friend) called the C07 test video clumsy; spoken-text reviews (Claude, Gemini)
+    gave clarity 5, flow 4. Owner: split C07 into two videos (course plan v5 = 80), add a listener half to every review,
+    no length target.
+  - **State: C07 c9 and C07b c5.1 are DRAFTS, not locked.** Content reviews `review_c6.md` (C07) and `review_c2.md`
+    (C07b) said ADOPT WITH FIXES, all fixed. The fresh-agent listener review (`listener_C07_c9.md`,
+    `listener_C07b_c5.md`) is stuck at clarity 7, flow 6–6.5 after five rewrites (gate 8). **Owner chose "wait for
+    Gemini"**: the owner runs `course/bfm/C/C07/narration_C07_c9.txt` and `course/bfm/C/C07b/narration_C07b_c5.txt` in
+    fresh Gemini chats. If Gemini gives 8+, do one fix pass on the points both reviewers share, then lock: re-run gates,
+    `rebuild_class_voice.py course/bfm/C`, `voice_lint.py --fresh`, `sync_narration.sh C07 C07b C08`, re-publish the
+    C07, C07b and C08 voice pages and the combined A+C artifact. If below 8, keep rewriting.
+  - **Open points the last agent reviews raised:** C07: second half still feels like a list (company bonds after
+    CLS; specific / systematic said fast; only transaction exposure used); first two minutes dense (yield, bp, MD, BPV);
+    rule-date line N0xx sits between the question and "To answer it"; ALCO vs Risk Management Committee not
+    distinguished; "capital" vs "total capital"; 3 s quiz holds too short. C07b: last third is add-ons (InvIT note,
+    forex / gold, duration skeleton, IFR, dates); capital recall weak (name general / specific; "long and short cancel";
+    third "five per cent"); HTM profit route as a picture; why some HTM sales are excluded; HTM as the bigger hiding place.
+  - **Decisions made this session:** C07b recalls only the duration-method skeleton; **B07 (Module B, not yet written)
+    must teach the full method and both sums** (15 bands, 3 zones, vertical 5 %, horizontal 40/30/30/40/100, net
+    position in full; trading book = HFT; noted in `course_plan.md` B07 row, `coverage.csv` C5.2). C07b homework = HTM
+    headroom (₹8,000 cr × 5 % − ₹300 cr = ₹100 cr); **C08 c3.1** warm-up N002–N003 answers it (C08 voice page rebuilt, not
+    yet re-published). C07b greeting "Nice to see you again, everyone…"; C07 goodbye "…we open the bank's bond cupboard".
+  - **Tools changed:** `narration_text.py` (spoken text + "(pause N seconds)" from H cues, for listener reviews);
+    `voice_lint.py` fails on line ids in spoken text; `voice_blocks.py` stops on a malformed id (two C07 lines had
+    silently dropped). Script rule learnt: a suffixed line (N012a) must start its own paragraph (blank line before).
+  - **After C07 / C07b lock:** listener pass (both halves) over the other locked A, C and D scripts, worst-flow first,
+    and the plain-words pass (lesson_spec "Heard, not read"). Old copies kept: `C07/script_class_c4|c5|c7.md`,
+    `C07b/script_class_c1|c3.md`.
 - **Course plan v4 (2026-11-21): 79 videos.** All 17 proposed splits adopted with "b" ids (no renumbering): A11b, A15b,
   A16b, A19c; B04b, B07b, B09b, B11b, B14b; C01b, C02b, C04b, C08b, C09b; D01b, D06b, D07b. Each one's plan is in
   its module's plans file. No "partial" rows left in `coverage.csv`.
@@ -58,6 +85,13 @@ Never a new loose doc.
     sources (web research allowed), the lesson spec and §5b/§5e rules. It writes `review_v<N>.md` in the lesson folder
     with a verdict (ADOPT / ADOPT WITH FIXES / REWORK). The author fixes every High and Medium finding (or records
     why not) and re-runs the review until ADOPT. The owner still decides look, voice and anything paid.
+  - **Every review now has two halves (owner, 2026-12-08, after a real listener called C07 "clumsy… one topic has no
+    relation to the next"; cue-sheet reviews had scored it 8, voice-only reviews 5):** (a) the **content review** above
+    (facts, coverage, spec, and a diff against the previous version: nothing testable lost); (b) the **listener review**
+    (`course/spec/listener_review_prompt.md`): `tools/voice/narration_text.py <ID> --prompt` builds the spoken-text-only
+    file; a fresh agent that sees ONLY that file answers as a first-attempt student (`listener_<ID>_<version>.md`); the
+    owner runs the same file in a fresh Gemini chat. Gate: clarity and flow 8+ in both, every quoted jump, unexplained
+    term and clumsy line fixed. A script locks only when both halves pass. Write and fix to lesson_spec "Heard, not read".
   - Order: `research/bfm/course_plan.md` v3: 62 videos (00, A00–A22 with A19b, B01–B14 with B13b, C01–C09,
     D01–D07, 4 revisions, U01, X01). v3 (2026-11-20) added A00, A19b, A22, B13b from the syllabus check.
   - Plans: `course/bfm/<module>/plans_<module>.md`, draft 1 for all four modules (owner to review).
@@ -237,7 +271,8 @@ a large bank; few questions repeat. So content is built in layers, each checked 
 7. **Three independent reviews per script** (fresh agents): *subject expert* (every fact against its source),
    *examiner* (writes 10 hard questions from the syllabus and fact sheet; can the lesson answer them?), *beginner*
    (an officer new to the topic: does every step follow?). Verdicts in `review_v<N>.md`; fix and re-review until all
-   ADOPT.
+   ADOPT. **Plus the listener review (2026-12-08):** spoken text only, fresh agent and fresh Gemini chat as a student,
+   clarity and flow 8+ (`course/spec/listener_review_prompt.md`). Reviews that read the cue sheet cannot judge flow.
 8. **Module exam test**: our own syllabus-wide exam (every sub-topic, all question forms) plus the recalled questions,
    answered by a fresh agent using only our course; target 75+ (pass is 50); every miss is a gap to fix.
 9. **After launch**: after every exam cycle, check what learners recall against the ledger; keep an errata list.
@@ -252,7 +287,7 @@ belief is named and broken, each chapter (3–6 min) ends with a recall check, a
 first. Longer lessons are fine (owner). Its 30-item reviewer checklist is part of every independent review.
 
 ## Product (PLAYBOOK §5–§6; the lesson spec is `course/spec/lesson_spec.md`)
-- **Lessons**, about 12–15 minutes in chapters under 6 minutes: an online class with one AI teacher voice (warm-up,
+- **Lessons**, as long as clarity needs (no length target, owner 2026-12-08), in chapters of a few minutes: an online class with one AI teacher voice (warm-up,
   check-ins, "some of you think X, others Y"); a real branch situation, then the rule as the answer; one picture per
   idea; a mind map that grows; numericals step by step with calculator keys; trap cards; in-video practice; the
   finished map as the recap. A different greeting and goodbye in every video; trade lessons in US dollars.
