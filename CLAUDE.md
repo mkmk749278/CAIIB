@@ -58,6 +58,13 @@ Never a new loose doc.
     sources (web research allowed), the lesson spec and §5b/§5e rules. It writes `review_v<N>.md` in the lesson folder
     with a verdict (ADOPT / ADOPT WITH FIXES / REWORK). The author fixes every High and Medium finding (or records
     why not) and re-runs the review until ADOPT. The owner still decides look, voice and anything paid.
+  - **Every review now has two halves (owner, 2026-12-08, after a real listener called C07 "clumsy… one topic has no
+    relation to the next"; cue-sheet reviews had scored it 8, voice-only reviews 5):** (a) the **content review** above
+    (facts, coverage, spec, and a diff against the previous version: nothing testable lost); (b) the **listener review**
+    (`course/spec/listener_review_prompt.md`): `tools/voice/narration_text.py <ID> --prompt` builds the spoken-text-only
+    file; a fresh agent that sees ONLY that file answers as a first-attempt student (`listener_<ID>_<version>.md`); the
+    owner runs the same file in a fresh Gemini chat. Gate: clarity and flow 8+ in both, every quoted jump, unexplained
+    term and clumsy line fixed. A script locks only when both halves pass. Write and fix to lesson_spec "Heard, not read".
   - Order: `research/bfm/course_plan.md` v3: 62 videos (00, A00–A22 with A19b, B01–B14 with B13b, C01–C09,
     D01–D07, 4 revisions, U01, X01). v3 (2026-11-20) added A00, A19b, A22, B13b from the syllabus check.
   - Plans: `course/bfm/<module>/plans_<module>.md`, draft 1 for all four modules (owner to review).
@@ -237,7 +244,8 @@ a large bank; few questions repeat. So content is built in layers, each checked 
 7. **Three independent reviews per script** (fresh agents): *subject expert* (every fact against its source),
    *examiner* (writes 10 hard questions from the syllabus and fact sheet; can the lesson answer them?), *beginner*
    (an officer new to the topic: does every step follow?). Verdicts in `review_v<N>.md`; fix and re-review until all
-   ADOPT.
+   ADOPT. **Plus the listener review (2026-12-08):** spoken text only, fresh agent and fresh Gemini chat as a student,
+   clarity and flow 8+ (`course/spec/listener_review_prompt.md`). Reviews that read the cue sheet cannot judge flow.
 8. **Module exam test**: our own syllabus-wide exam (every sub-topic, all question forms) plus the recalled questions,
    answered by a fresh agent using only our course; target 75+ (pass is 50); every miss is a gap to fix.
 9. **After launch**: after every exam cycle, check what learners recall against the ledger; keep an errata list.

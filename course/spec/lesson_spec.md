@@ -95,6 +95,36 @@ costs two seconds.
 - **Cover everything**: nothing testable that a card or line taught before may be lost in a rewrite (the review diffs
   the old and new versions).
 
+## Heard, not read (owner, 2026-12-08, after the first real listener: "clumsy… one topic has no relation to the next… terms not explained… examples not clear")
+A learner hears the lesson once, on a phone, tired; the cue sheet does not reach the ear. Two voice-only reviews of
+C07 c4 (Claude and Gemini, fresh chats, spoken text only) scored clarity 5 and flow 4, while the earlier AI reviews,
+which read the script **with** its cue sheet, scored 8. So:
+- **One story thread per lesson**, said in the warm-up as a question the lesson answers (C07: "who stops Meera, and at
+  what number?"). Chapters follow the order a learner would ask: what can go wrong → what fences it → what gets
+  through → what absorbs it. Name a thing before its controls; never the controls first.
+- **A bridge at every chapter join and every topic turn**, in one or two lines that say why the next part follows:
+  "Those limits fence the desk's own risk. Now the second danger I promised: the other party not paying."
+  "Meera's fence is a loss limit. Next door, the forex dealers worry about currency left open overnight." A bare
+  "Now X." or "Last, Y." is not a bridge.
+- **No word before its meaning.** Every term the lesson uses gets its plain meaning, ideally with a small everyday
+  example, the first time it is spoken, including ordinary-looking desk words (position, long, short, capital,
+  counterparty, carrying value, below the line) and names (Basel, a method the books mention). A term used in a
+  question or a recap must already have been taught in this lesson or be a recall said with its meaning.
+- **One number per sentence where it can be.** Sums are said in steps. Tables go on screen and in the PDF ("the rates
+  are on your screen and in your notes"), never "write this down" read out as a list.
+- **Counts match.** "Three reasons" is followed by "One… Two… Three…"; never "three speeds" with four items.
+- **One rule date per lesson, said once, plainly**: "Your exam follows the rules in force on 31 December 2026." What
+  is issued but coming goes in one short line after the current rule, never mixed into it. An old rule is called old
+  only after the current one has been taught.
+- **Checks that make the learner reason**, at most one short set per chapter; no check that repeats a line said
+  seconds earlier, and no mixed-check item that tests something the lesson did not teach. At most one "this comes in
+  the exam" line per lesson.
+- **Listener review before lock** (new layer, 2026-12-08; how-to and prompt: `course/spec/listener_review_prompt.md`):
+  the spoken text alone (`tools/voice/narration_text.py <ID> --prompt`) goes to a fresh agent that sees nothing else,
+  and to a fresh Gemini chat (owner); both answer as a first-attempt student. Target 8 or more on clarity and flow;
+  every jump, unexplained term and clumsy line they quote is fixed or answered. Then, where possible, a real fresh
+  listener. Their scores, not the cue-sheet reviews, judge flow.
+
 ## Voice and words (full rules: PLAYBOOK §5b)
 - One AI teacher voice, an online class: warm-up, check-ins at each chapter break, the teacher says the learners'
   thoughts aloud ("some of you… others…"). Plain, warm Indian English for a bank officer studying after work on a

@@ -546,6 +546,20 @@ about its own work, so the owner's eye on the render decides.
   (which cut-off date it follows); a QR code to the lesson on every page; a one-page night-before sheet per module.
 
 ## 7. Decisions log
+- 2026-12-08: **Heard, not read; and the listener review.** The first real listener (the owner's friend, on the C07
+  test build of 7 Dec, raw takes) said, in Telugu: "not explained neatly, clumsy… explains as if one topic has no
+  relation to the next… terms used in between are not explained… examples not clear; if a new word is explained when it
+  is used, only then is it clear." Two reviews of the spoken text only (fresh Claude and Gemini chats, student prompt)
+  agreed: clarity 5, flow 4, exam value 6.5–7, would not pay yet. Earlier AI reviews scored the same lesson 8 because
+  they read the cue sheet, which explains what the voice does not. Root causes found in the text: chapters opened cold
+  ("Now sort the desk's risks."), only 4 of 135 lines carried a "because / so", 29 question lines, terms such as long,
+  short, position and Basel never explained, number chains by ear, mixed rule dates, and four plain errors (VaR ₹1 cr vs
+  ₹1.2 cr; "three speeds" with four items; the current HFT rule labelled "old answer"; a mixed-check item never taught).
+  Our own 7 Dec passes (sameness, plain words) had cut connecting words. Decisions (owner): C07 split into C07 (risk
+  control) and C07b (investment buckets), course plan v5 = 80 videos; lesson_spec "Heard, not read"; every independent
+  review now has a listener half (`course/spec/listener_review_prompt.md`, `tools/voice/narration_text.py`) and a lesson
+  locks only at clarity and flow 8+. Every locked A, C and D script was written the same way, so a listener pass over
+  them follows once C07 / C07b pass and the friend confirms.
 - 2026-11-24: **Gemini drafts: lock only after a full review.** Batch runs in one chat skipped Deep Research (12 drafts
   rejected); one lesson per chat with `tools/gemini/gate.py` fixed that (13–24 primary links per lesson). A17–A19b got a
   full cross-model review and were locked. For A19c, A20, A22, C01, C01b only 2–4 facts each were spot-checked, so the

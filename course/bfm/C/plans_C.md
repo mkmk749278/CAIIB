@@ -391,7 +391,8 @@ C08b ch4 (C08b then runs about 16 minutes).
      card: which risk is this loss?** (incl. systematic vs unsystematic); VaR on the desk (link B09).
   3. Capital for market risk: duration method, horizontal and vertical disallowance (current rules); the market-risk
      Directions 2026 "issued, coming 1 Apr 2027" (trading book = all HFT; FX risk on both books) in one line.
-  4. Investment classification (HTM, AFS, FVTPL incl. HFT), InvIT/REIT valuation at NAV (unquoted), and IFR removal.
+  4. *(v5, 2026-12-08: moved to C07b.)* C07 c5 order: why fence → three dangers (market, credit, liquidity) → desk
+     words (position, long, short) → three controls → the other side failing → VaR warning and capital cushion.
 - **Traps**: horizontal vs vertical disallowance; HTM limits; IFR discontinued for commercial banks (still kept by
   RRBs, UCBs, SFBs, PBs); **daylight limit > overnight limit**; who sets the limits (board, not RBI approval); an FX
   loss is market risk, not credit risk; old "HFT/AFS as the trading book" wording.
@@ -405,6 +406,23 @@ C08b ch4 (C08b then runs about 16 minutes).
   investment classification directions (2023, in force Apr 2024; broker limit); IFR withdrawal text for commercial
   banks (final wording not yet seen); InvIT/REIT valuation (Sep 2026, verify); RBI MD on risk management and
   inter-bank dealings (AGL/NOOP: check whether AGL survives the 2026 NOP revamp).
+
+## C07b · Investment buckets: classification, valuation, recent changes *(v5 split from C07, 2026-12-08)*
+- **Why split** (owner, 2026-12-08, after a real listener and two voice-only reviews of the C07 build: "one topic
+  has no relation to the next"): the old C07 Chapter 4 was a different syllabus line (C2.3) attached to treasury risk.
+  C07 now ends on capital; C07b teaches the buckets on their own, then links back (trading book = the HFT drawer).
+- **Sub-topics**: C2.3 investment classification (define, who / how much: HTM 5 % sales limit; exception: IFR kept
+  by SFBs, PBs, UCBs, RCBs, RRBs; compare: four valuation speeds).
+- **Opening**: trap question at 0:00: can a bank shift bonds between books every April to show profit?
+- **Picture**: a cupboard with three buckets and a trading drawer inside the third; a speedometer for valuation.
+- **Chapters** (~10 min): 1. demat only; bucket fixed at purchase by plan; HTM / AFS / FVTPL + HFT; SPPI.
+  2. four speeds (cost; quarterly → AFS Reserve; → profit; daily); no 25 % HTM cap; 5 % HTM sales (sum ₹600 cr);
+  HTM profit → Capital Reserve; reclassification Board + prior RBI; trading book = HFT only since 1 Apr 2024.
+  3. InvIT / REIT (quoted, NAV, ₹1; 22 Sep 2026); IFR discontinued 18 May 2026, below the line, who still keeps it.
+- **Traps**: 25 % HTM cap; annual April shifting; trading book = HFT + AFS; IFR for commercial banks.
+- **Homework / preview**: the C07 stop-loss sum (BPV ₹3 lakh, stop-loss ₹1.5 cr → 50 bps) and the exporter-and-bank
+  question, both answered by C08's warm-up, so C08 stays as locked.
+- **Map nodes**: Investment buckets: three buckets, SPPI test, four speeds, recent changes.
 
 ## C08 · Derivatives 1: what they are, OTC vs exchange, forwards and futures
 - **Goal**: explain what a derivative is and why a treasury uses one, tell OTC from exchange-traded, and explain
