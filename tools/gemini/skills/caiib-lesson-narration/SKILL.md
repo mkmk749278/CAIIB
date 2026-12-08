@@ -49,6 +49,8 @@ scored clarity 5 / flow 4, because terms were used before their meaning and topi
 ## How a lesson is built (in this order)
 1. **One story thread, one question.** Pick a situation at one bank (our course bank is **South Bank, Chennai**; its
    people: Meera, G-sec dealer; Farhan, Mid-Office risk officer; Imran, forex dealer; use them or one new customer).
+   Names carry India's ordinary mix (Hindu, Muslim, Christian, Sikh; North and South); never tie a religion, region or
+   gender to a mistake or a villain: whoever breaks a rule is unnamed or a company.
    In the warm-up the class gets one question the lesson answers (C07: "Who stops Meera, and at what number? And once
    she is stopped, is the bank safe?"). Every chapter moves that story on; the close answers the question.
 2. **Order chapters the way a learner would ask**: what is it and why do we need it → how does it work → what can go
