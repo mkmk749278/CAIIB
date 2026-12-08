@@ -1,5 +1,5 @@
 # C08 · "Derivatives 1: OTC vs exchange, forwards, futures, and IRFs" · CLASS EDITION (script c3, with cue sheet)
-* Status: **c2** (2026-12-07): review c1 fixes applied (USD 5 m covers OTC and exchanges alike; warm-up answers C07 homework; South Bank story with Farhan and Meera; hedge logic and the opening question answered; book comparison rows, basis, lot rounding, IRF 2009 relaunch; numbers and initialisms spoken; C08b hand-over). Re-review c2 ADOPT WITH FIXES (0 H · 1 M · 8 L), all fixed: **c3 LOCKED** (2026-12-07).
+* Status: **c3.1 (2026-12-08): warm-up N002–N003 now answer C07b's homework (HTM 5 % sales sum; owner chose a homework on C07b's own topic). Course order v5: C07 → C07b → C08.** **c2** (2026-12-07): review c1 fixes applied (USD 5 m covers OTC and exchanges alike; warm-up answers C07 homework; South Bank story with Farhan and Meera; hedge logic and the opening question answered; book comparison rows, basis, lot rounding, IRF 2009 relaunch; numbers and initialisms spoken; C08b hand-over). Re-review c2 ADOPT WITH FIXES (0 H · 1 M · 8 L), all fixed: **c3 LOCKED** (2026-12-07).
 * Plan: course/bfm/C/plans_C.md §C08 (v3 depth pass; all 6 depth/C additions + 1 depth/A addition covered). Course order v4: C07 → C08 → C08b.
 * Syllabus: C6.1 (derivatives and the treasury), C6.2 (OTC and exchange-traded products), C6.3 (forwards, futures, IRF), C5.4 (hedging with forwards and IRFs), C2.1 (forex forward and swap recall).
 * Facts: `research/bfm/facts/C6.1-C6.3_C08.md`, rows cited as [F1]–[F30]. Sums: `numericals.md` (solved twice on the basic calculator). Practice: `practice.md`. Map nodes: `map_nodes.md`.
@@ -20,11 +20,11 @@
 N001 · [warmly] Okay, everyone, let's get going. Last class ended on a promise: today the bank starts using derivatives.
 > 0 C: rule-version card (as at 31 Dec 2026) · 1 S: notebook page; title "Derivatives 1: OTC vs Exchange, Forwards, Futures & IRFs"
 
-N002 · Homework first: B-P-V three lakh, stop-loss one crore fifty lakh. Basis points to the trigger?
-> 1 C: card "Homework: BPV ₹3,00,000 · stop-loss ₹1.50 cr → bps?" · H: 5 s
+N002 · Homework first: opening H-T-M of eight thousand crore, three hundred crore already sold. How much more without RBI's approval?
+> 1 C: card "Homework: opening HTM ₹8,000 cr · sold ₹300 cr → more?" · H: 8 s
 
-N003 · Fifty basis points: one crore fifty lakh divided by three lakh. And Farhan in Mid-Office, not Meera, watches that trigger.
-> 1 N: "15000000 ÷ 300000 = 50 bps ✓ · stop-loss: RMC-approved yearly · Mid-Office (Farhan) monitors"
+N003 · One hundred crore. Five per cent of eight thousand is four hundred, less the three hundred already sold.
+> 1 N: "8000 × 5 % = 400 · 400 − 300 = ₹100 crore ✓" [C07 fact sheet F29]
 
 N004 · One more recall from earlier in this module: when market interest rates rise, which way do existing bond prices move?
 > 1 S: recall card "Earlier recall: Rates up → Bond price ?" · H: 3 s

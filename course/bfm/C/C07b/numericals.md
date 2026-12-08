@@ -22,5 +22,6 @@ All amounts illustrative. Every sum works on the IIBF basic 8-function calculato
 * Step 1: Z1 vs Z2 matched ₹25 crore × 40 % = ₹10 crore; Z1 left +₹15 crore. Step 2: Z1 vs Z3 matched ₹10 crore × 100 % = ₹10 crore.
 * Total: 10 + 10 = **₹20 crore**. Check: 25 × 0.4 + 10 × 1 = 20 ✓.
 
-## Sum 6 · Homework (N098–N099; answered in C08's warm-up): stop-loss trigger
-* BPV ₹3,00,000; stop-loss ₹1.50 crore. Method 1: 15000000 ÷ 300000 = **50 bps**. Method 2: 150 lakh ÷ 3 lakh = 50 ✓.
+## Sum 6 · Homework (N098–N100; answered in C08's warm-up N002–N003): HTM sales headroom
+* Opening HTM carrying value ₹8,000 crore; already sold ₹300 crore (no excluded sales) [F29].
+* Method 1: 8000 × 5 % = 400; 400 − 300 = **₹100 crore**. Method 2: 8000 ÷ 20 = 400; 400 − 300 = 100 ✓.
