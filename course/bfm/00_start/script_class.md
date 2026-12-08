@@ -1,5 +1,5 @@
-# 00 · "CAIIB BFM syllabus: what IIBF really asks, and how to pass in one attempt" · CLASS EDITION (script y3, with cue sheet)
-* Status: **y3 (2026-12-08)**: listener y2 (`listener_00_y2.md`: 7.5 / 7 / exam 6 / keep 8; would continue: yes) applied: sums count (three sums, two seen 7/7), one picture through all four modules, fractions cut to one, Kiran story closed, bridges before the calculator habits, one goodbye, a harder last check. **y2 (2026-12-08)**: content review `review_y1.md` ADOPT WITH FIXES (1 H · 3 M · 14 L) and listener
+# 00 · "CAIIB BFM syllabus: what IIBF really asks, and how to pass in one attempt" · CLASS EDITION (script y4, with cue sheet)
+* Status: **y4 (2026-12-08)**: listener y3 (8 / 7 / 7 / 8) fixes: four views of one bank, Treasury one sixth vs 27, aim for sixty, reasons for the calculator habits, last check = the two 7/7 sums, one goodbye. **y3 (2026-12-08)**: listener y2 (`listener_00_y2.md`: 7.5 / 7 / exam 6 / keep 8; would continue: yes) applied: sums count (three sums, two seen 7/7), one picture through all four modules, fractions cut to one, Kiran story closed, bridges before the calculator habits, one goodbye, a harder last check. **y2 (2026-12-08)**: content review `review_y1.md` ADOPT WITH FIXES (1 H · 3 M · 14 L) and listener
   `listener_00_y1.md` (clarity 7 · flow 7 · exam 6 · keep watching 8; would continue: yes) applied. H1 (only two of the
   five all-seven topics are the sums), M1 (second pass route = all five papers in one attempt), M2 (the Dec 2025 paper
   is rebuilt from memory), M3 (C3 = raising money abroad as shares or loans); Lows L1–L12; listener: units / topics
@@ -13,8 +13,8 @@
 * Rule version (opening card): "IIBF CAIIB Rules & Syllabus 2026 · rules taught as at 31 December 2026 (for the
   May/June 2027 exam)".
 * Greeting / goodbye (new, in greetings.md): greeting "Hello, and welcome. If you have your CAIIB Bank Financial
-  Management paper coming up, this is the right place to begin."; goodbye "So that is the whole paper on one page, and
-  your aim is set. Well begun."
+  Management paper coming up, this is the right place to begin."; goodbye "That is the whole paper, and
+  your aim is set. Well done for starting the right way."
 * Story: an officer, Kiran, scale two, Madurai (made up and labelled so), who scored forty-six after reading every
   chapter evenly.
 * Story question: "What does BFM really ask, and how do you pass it in one attempt?"
@@ -22,7 +22,7 @@
   or 45 each with a 50 % average across all five papers in one attempt; (3) which date's rules count; (4) basic
   calculator only, no phone; (5) the paper needs both theory and sums.
 * Holds: questions 5 s.
-* YouTube: texts in `youtube.md`; chapters = the headings below.
+* YouTube: texts in `youtube.md`; chapters = the headings below. Voice page (1 part, 9,972 characters): https://claude.ai/artifact/Hz3cetWNvJeG6nWN6WGWh4; take → Drive `BFM/00/voice/part_1.mp3`.
 * Cue sheet: S scene · N note · M map · C card · B board mark · H hold.
 
 ---
@@ -81,7 +81,7 @@ N016 · There is a second route. It works only if you write all five papers, the
 N017 · Then forty-five in each paper is enough, as long as your average across all five comes to fifty.
 > 1 C: card "≥ 45 in each paper + 50 % average across all 5 (single attempt)" [IIBF 2026]
 
-N018 · Either way, aim for fifty in this paper, and treat sixty as your safe zone.
+N018 · Either way, fifty passes. But aim for sixty, so a few hard questions cannot sink you.
 > 1 B: box "Target 60"
 
 N019 · One more rule, and it catches many people. RBI changes its rules all the time, so which rules does the exam follow?
@@ -96,7 +96,7 @@ N021 · For exams from September to February, they count up to the thirtieth of 
 N022 · So for the May and June twenty twenty-seven exam, this course teaches every rule as it stood on the thirty-first of December, twenty twenty-six.
 > 1 C: card "May/June 2027 exam → rules as at 31 Dec 2026"
 
-N023 · A rule announced before that date but starting later is flagged as coming.
+N023 · If a rule was announced before that date but starts later, the lesson tells you it is coming.
 > 1 N: "Issued before the cut-off, starts later → taught as 'issued, coming'"
 
 ## Chapter 2 · What the syllabus covers
@@ -104,9 +104,9 @@ N023 · A rule announced before that date but starting later is flagged as comin
 N024 · Now the syllabus. IIBF splits the paper into four modules. Each module has units, like chapters, and each unit has a list of topics.
 > 1 S: chapter title "2 · What the syllabus covers" · 2 C: card "Module → units (chapters) → topics"
 
-N025 · Picture money moving through a bank. It crosses the counter in A and meets its dangers in B.
+N025 · Think of the four modules as four views of one bank. Module A is the counter, where money crosses borders.
 
-N026 · It is invested at the treasury desk in C, and lands on the balance sheet in D.
+N026 · B is the dangers. C is the treasury desk. And D is the balance sheet, where it all lands.
 > 1 M: four empty branches around "BFM"
 
 N027 · Module A is International Banking: money that crosses the bank's counter, from India to the world and back.
@@ -123,7 +123,7 @@ N030 · That means letters of credit, a bank's promise to pay the exporter again
 N031 · The module also covers money residents send abroad under a yearly limit, called the Liberalised Remittance Scheme.
 > 1 N: "A: LRS (Liberalised Remittance Scheme)"
 
-N032 · And accounts for Non-Resident Indians, the N-R-I accounts, plus the accounts banks keep with each other across countries, so money can be paid abroad.
+N032 · Then accounts for Non-Resident Indians, called N-R-I accounts, and the links a bank keeps with banks abroad to pay money there.
 > 1 N: "A: NRI accounts · correspondent banking"
 
 N033 · Smaller units finish it: foreign loans Indian companies take, foreign investment into India, the forex regulators, the GIFT City centre, and trade technology.
@@ -202,7 +202,7 @@ N057 · That gave four hundred and fifty-three recalled questions. We matched ea
 N058 · International Banking and Risk Management came up the most: together, about three quarters of what people remembered.
 > 1 M: branches fill "A 39 % · B 35 %"
 
-N059 · Treasury and Balance Sheet Management shared the rest. The exact shares are on your screen.
+N059 · Treasury and Balance Sheet Management shared the rest, with Treasury at about one sixth.
 > 1 M: branches fill "C 16 % · D 11 %"
 
 N060 · But careful. That is what people remembered, not how the marks are split. People remember sums and odd facts, and forget plain theory.
@@ -211,13 +211,13 @@ N060 · But careful. That is what people remembered, not how the marks are split
 N061 · So we also checked one complete paper, rebuilt from candidates' memories of the December twenty twenty-five exam.
 > 1 N: "Dec 2025 paper, rebuilt from candidates' memories (100 questions)" [our cross-check]
 
-N062 · Out of its hundred questions, twenty-seven were Treasury, most of them plain theory. That is far more than memory suggested.
+N062 · Out of its hundred questions, twenty-seven were Treasury, most of them plain theory. More than a quarter, not one sixth.
 > 1 C: card "Treasury: 27 / 100 (memory said ≈ 16 %)"
 
 N063 · So do not skip Treasury.
 > 1 B: circle "C"
 
-N064 · Next, the topics. We sorted them into three groups by how often they come: must master, know well, and know the basics.
+N064 · To show which topics matter, we sorted them into three groups by how often they come: must master, know well, and know the basics.
 > 1 S: three shelves "Must master · Know well · Know the basics"
 
 N065 · The first group is twelve topics that come in almost every exam. Start there.
@@ -253,7 +253,7 @@ N074 · With a third of the paper in sums, your calculator decides real marks.
 N075 · IIBF allows only a simple battery calculator, with twelve digits at most and up to eight functions.
 > 1 C: card "Allowed: basic battery calculator · up to 8 functions · 12 digits" [IIBF 2026]
 
-N076 · Plus, minus, multiply, divide, per cent, square root, and two tax keys you will never need here.
+N076 · It can add, subtract, multiply, divide, take a per cent and a square root.
 > 1 N: "+ − × ÷ % √ Tax+ Tax−"
 
 N077 · A scientific calculator is not allowed. It counts as unfair means, even if you only use the basic keys.
@@ -268,35 +268,34 @@ N079 · So practise on the same kind of calculator you will carry, never on your
 N080 · Now two habits for the sums themselves. First, powers, like interest growing for four years at five per cent.
 > 1 S: card "1.05⁴ = ?"
 
-N081 · That is one point zero five, times one point zero five, times one point zero five, times one point zero five.
+N081 · That is one point zero five, multiplied by itself four times over.
 > 1 S: keys "1.05 × 1.05 × 1.05 × 1.05 = 1.21550625"
 
-N082 · Many calculators have a shortcut: type one point zero five, press multiply, then press equals three times.
+N082 · Many calculators have a shortcut: one point zero five, multiply, then equals three times, since the first one is already typed.
 
 N083 · If you see one point two one five five, yours has it.
 > 1 S: keys "1.05 × = = = → 1.21550625"
 
-N084 · Second, margins. The per cent key works differently on different calculators, so use a multiplier instead.
+N084 · Second, margins, as when a bank adds its small charge to an exchange rate.
+
+N085 · The per cent key behaves differently on different calculators, so use a multiplier.
 > 1 S: keys "× 1.001" · 2 N: "+0.1 % → × 1.001 · −0.15 % → × 0.9985"
 
-N085 · To add zero point one per cent, multiply by one point zero zero one. It works the same on every calculator.
+N086 · To add zero point one per cent, multiply by one point zero zero one. It works the same on every calculator.
 
 > 1 N: "Every sum: keys on screen"
 
 ## Chapter 5 · How to use this course
 
-N086 · Last part: how to use these classes. Every B-F-M lesson is free on this channel, in one playlist for each module.
+N087 · Last part: how to use these classes. Every B-F-M lesson is free on this channel, in one playlist for each module.
 > 1 S: chapter title "5 · How to use this course" · 2 S: four playlists A · B · C · D
 
-N087 · Go in order the first time: A, then B, then C, then D.
+N088 · Go in order the first time: A, then B, then C, then D.
 
-N088 · Each builds on the last, and D brings it all together.
+N089 · Each builds on the last, and D brings it all together.
 > 1 M: arrows A → B → C → D
 
-N089 · Every lesson starts with a real situation at a bank, then gives the rule as the answer.
-
-N090 · And every sum is worked step by step, with the keys.
-> 1 N: "Situation → rule · sums with keys"
+N090 · Every lesson starts with a real situation at a bank, then gives the rule as the answer, and works every sum with the keys.
 
 N091 · When the lesson asks you a question, pause and answer it first, out loud if you can. Watching is not studying. Answering is.
 > 1 B: underline "Answering is"
@@ -313,10 +312,10 @@ N094 · You write all five papers in one attempt and score forty-seven in this o
 N095 · Yes, because it is at least forty-five, as long as your average across all five papers is at least fifty.
 > 1 N: "Yes: ≥ 45 here + 50 % average across all 5 ✓"
 
-N096 · Last one. Which module asks you to work out whether a bank's capital is enough?
+N096 · Last one. Which two sums came in all seven exams we checked?
 > 1 S: check card "Leave a blank?" · H: 5 s
 
-N097 · Module B, risk management. And Module D comes back to it from the balance sheet.
+N097 · Forex sums and capital adequacy sums.
 > 1 N: "Never ✓"
 
 ## Close
@@ -332,8 +331,8 @@ N100 · Before the next class, find the basic calculator you will carry to the e
 N101 · Next class opens Module A with the market behind every forex counter: who trades in it, and why a rate moves at all.
 > 1 S: preview card "Next: the forex market and why rates move"
 
-N102 · Subscribe, so the next lessons reach you.
+N102 · If this helped, subscribe, so the next lessons reach you.
 > 1 S: subscribe card
 
-N103 · [warmly] So that is the whole paper on one page, and your aim is set. Well begun.
+N103 · [warmly] That is the whole paper, and your aim is set. Well done for starting the right way.
 > 1 M: full map glows; fade out
