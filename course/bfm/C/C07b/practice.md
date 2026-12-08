@@ -1,5 +1,5 @@
-# C07b · Practice (c2, 2026-12-08)
-Original questions from `research/bfm/facts/C5.1-C5.3_C07.md` (rules as at 31 December 2026). Names and figures illustrative. Answers at the end. (Q1, Q4, Q5 moved from C07's c2 practice.)
+# C07b · Practice (c8.1, 2026-12-08)
+Original questions from `research/bfm/facts/C5.1-C5.3_C07.md` (rules as at 31 December 2026). Names and figures illustrative. Answers at the end. (Q1, Q4, Q5 moved from C07's c2 practice; Q4–Q5 are recall of B07, where the duration-method sums are taught.)
 
 1. Which statement is TRUE for a scheduled commercial bank as at 31 December 2026?
 (a) HTM is capped at 25 % of investments, and IFR of 2 % of AFS + HFT must be kept
@@ -16,6 +16,16 @@ Original questions from `research/bfm/facts/C5.1-C5.3_C07.md` (rules as at 31 De
 (a) HFT and AFS (b) HFT only (c) All FVTPL including non-HFT (d) HTM and HFT
 7. Which bucket can a convertible bond go into?
 (a) HTM (b) AFS (c) FVTPL (d) HTM or AFS, at the bank's choice
+8. A bank sells HTM bonds during the year in four ways. Which one counts towards its 5 % HTM sales limit?
+(a) Bonds sold to RBI when it buys in the market
+(b) Bonds tendered into a Government buyback
+(c) Bonds sold because the bank needed cash
+(d) A company bond sold after its rating was cut
+9. A bank sells HTM bonds at a ₹10 crore gain. Where does the gain end up?
+(a) In profit, free to pay as dividend
+(b) In the AFS Reserve until the bonds mature
+(c) First in profit; after tax and the Statutory Reserve share, the rest goes to the Capital Reserve
+(d) Straight to the Investment Fluctuation Reserve
 
 Answers and reasons
 1. (b) [F33, F34]; the 25 % cap went in April 2024 [F28]; reclassification needs Board + prior RBI approval [F32]; SFBs, PBs, UCBs, RCBs, RRBs keep IFR [F34].
@@ -25,3 +35,5 @@ Answers and reasons
 5. ₹20 crore (numericals Sum 5) [F25].
 6. (b): HFT only since 1 Apr 2024 (RBI/2023-24/128); "HFT + AFS" is the old rule [F26].
 7. (c): it can turn into shares, so it fails SPPI and cannot be HTM or AFS [F28, F31].
+8. (c): a cash-need sale is the bank's own choice and counts; (a), (b), (d) are excluded sales [F29].
+9. (c): HTM sale profit goes through P&L, then net of tax and the Statutory Reserve share to the Capital Reserve, kept from dividends [F29].

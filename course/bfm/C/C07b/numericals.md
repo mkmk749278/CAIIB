@@ -1,11 +1,11 @@
-# C07b · Numericals (c5, 2026-12-08)
-c5: the vertical and horizontal sums are worked in B07 (market-risk capital, Module B); C07b recalls the method's skeleton only (N077–N082). Sums 3–5 stay here as practice for the recall.
+# C07b · Numericals (c8.1, 2026-12-08)
+c5: the vertical and horizontal sums are worked in B07 (market-risk capital, Module B); C07b names the method and the idea of a disallowance only (card three, N087–N092). Sums 3–5 stay here as practice for B07's recall.
 All amounts illustrative. Every sum works on the IIBF basic 8-function calculator and is solved two ways. Moved here from C07's c2 numericals with the bucket and capital chapters.
 
-## Sum 1 · Warm-up: C07 homework, broker cap (N006–N007)
+## Sum 1 · Warm-up: C07 homework, broker cap (N003–N004)
 * ₹4,000 crore brokered: 4000 × 5 % = **₹200 crore**. Check: 4000 ÷ 20 = 200 ✓ [F11].
 
-## Sum 2 · Ch 2: HTM 5 % annual sales limit (N038–N039)
+## Sum 2 · Ch 2: HTM 5 % annual sales limit (N035–N040)
 * Opening HTM carrying value ₹12,000 crore [F29].
 * Method 1: 12000 × 5 % = **₹600 crore**. Method 2: 12000 ÷ 20 = 600 ✓.
 
@@ -22,6 +22,6 @@ All amounts illustrative. Every sum works on the IIBF basic 8-function calculato
 * Step 1: Z1 vs Z2 matched ₹25 crore × 40 % = ₹10 crore; Z1 left +₹15 crore. Step 2: Z1 vs Z3 matched ₹10 crore × 100 % = ₹10 crore.
 * Total: 10 + 10 = **₹20 crore**. Check: 25 × 0.4 + 10 × 1 = 20 ✓.
 
-## Sum 6 · Homework (N098–N100; answered in C08's warm-up N002–N003): HTM sales headroom
+## Sum 6 · Homework (N107–N109; answered in C08's warm-up N002–N003): HTM sales headroom
 * Opening HTM carrying value ₹8,000 crore; already sold ₹300 crore (no excluded sales) [F29].
 * Method 1: 8000 × 5 % = 400; 400 − 300 = **₹100 crore**. Method 2: 8000 ÷ 20 = 400; 400 − 300 = 100 ✓.
