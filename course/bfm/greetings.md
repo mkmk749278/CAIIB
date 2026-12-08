@@ -6,7 +6,7 @@ videos running.
 
 | Video | Greeting (first words) | Goodbye (last words) |
 |---|---|---|
-| 00 | "Hello, and welcome. If you have your CAIIB Bank Financial Management paper coming up, this is the right place to begin." | "So that is the whole paper on one page, and your aim is set. The forex counter opens next." |
+| 00 | "Hello, and welcome. If you have your CAIIB Bank Financial Management paper coming up, this is the right place to begin." | "So that is the whole paper on one page, and your aim is set. Well begun." |
 | A00 | "Hi everyone, good to see you. Welcome to the first real class of Module A." | "That's our class for today. Take care of yourselves, and come back fresh for the next one." |
 | A01 | "Hello, and welcome back. Last class, I left you with one question. At a forex counter, is the bank buying, or selling?" | "Well done today. Rest a little, and keep that counter in your head. I'll see you soon." |
 | A02 | "Good to have you here again. Settle in, and let's pick up where we stopped." | "That's it for today. Go well, and we'll pick up the thread soon." |
