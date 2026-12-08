@@ -80,6 +80,25 @@ scored clarity 5 / flow 4, because terms were used before their meaning and topi
 6. **Length follows clarity.** There is no word target. Never cut a reason, a bridge or an example to be short; never
    pad. Chapters of about 3–6 minutes.
 
+## Be creative (owner, 8 Dec 2026: "tell it to use creativity too")
+The rules above are the floor, not the lesson. Within them, be inventive, so a tired officer wants to keep listening:
+- **Find a fresh picture for every hard idea**, from Indian daily life the learner knows: a kirana shop's advance
+  orders, a chit fund, a wedding caterer fixing the menu price months ahead, an auto meter, a cricket scoreboard, a
+  railway Tatkal ticket, a monsoon crop. Pick the picture that makes THIS idea obvious, not a stock one. One picture per
+  idea; carry a good picture through the lesson instead of piling on new ones.
+- **Make the story move.** Something is at stake for a person (an order, a loss, a deadline, an audit), a small
+  surprise turns it, and the rule arrives as the answer to that person's problem. Let people disagree and let the
+  learner decide who is right, then show why.
+- **Vary the rhythm.** Mix a short punchy line, a longer explaining line, a question, a one-word answer. Never three
+  lines in a row built the same way.
+- **Find the line that sticks.** For each confusion point, try for one short, memorable sentence (a contrast, a
+  "not this, but that") that the learner could repeat in the exam hall.
+- **Do not copy the example lesson's shape.** C07 shows the format and the standard; its story, pictures, order of
+  moves and sentences are its own. A lesson that reads like C07 with new numbers fails.
+- **Creativity never bends a fact**: every rule, number and date still comes from the fact sheet, and a picture that
+  could mislead on an exam point is dropped. Light lines stay respectful and at most one per chapter.
+In the review loop, the listeners' "how likely I am to keep watching" score is part of the gate (below).
+
 ## Rules for every spoken line ("heard, not read")
 - **At most 25 words per line**, one idea. A short line, then a longer one. One number per sentence where possible.
 - **No word before its meaning.** Every term, the first time it is spoken, gets its plain meaning in the same or the
@@ -227,7 +246,7 @@ quoted (quoted by both = fix first), and every question the examiner could not a
 explaining and bridging, not by deleting: **never drop a testable point to make the lesson smoother**; move it to
 where it belongs, or to a light exam card. Keep N-line ids stable (insert `N045a`; mark a removed line in the self-check).
 
-**Gate (stop when all hold, or after 5 rounds):** both listeners clarity ≥ 8 and flow ≥ 8; content verdict ADOPT, or
+**Gate (stop when all hold, or after 5 rounds):** both listeners clarity ≥ 8, flow ≥ 8 and keep-watching ≥ 8; content verdict ADOPT, or
 ADOPT WITH FIXES with no High or Medium; examiner at least 11 of 12 answered. If after round 5 the gate is not met,
 stop and say which part fails and why.
 
