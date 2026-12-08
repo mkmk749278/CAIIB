@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>C07 · Who stops Meera? Risk and control on a bank's trading desk</title>
+<style>
+@page{size:A4;margin:14mm 14mm 16mm}
+:root{--ink:#15181c;--mut:#5d646b;--ac:#0b5d63;--acl:#e3f1f1;--warn:#9a3412;--warnl:#fdeee6;--ok:#166534;--okl:#e7f5ec;--rule:#d9dee2}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);font:9.5pt/1.4 "Noto Sans","DejaVu Sans",sans-serif}
+.page{page-break-after:always;position:relative;height:265mm;overflow:hidden;padding-bottom:8mm}
+.page:last-child{page-break-after:auto}
+h1{font-size:23pt;line-height:1.1;margin:0 0 4mm;color:var(--ac)}
+h2{font-size:14pt;margin:0 0 3mm;color:var(--ac);border-bottom:2px solid var(--ac);padding-bottom:1.5mm}
+h3{font-size:11pt;margin:4mm 0 1.5mm}
+p{margin:0 0 2mm}
+.kick{font-size:8.5pt;letter-spacing:.08em;text-transform:uppercase;color:var(--mut);margin-bottom:2mm}
+.stamp{display:inline-block;border:1.5px solid var(--ac);color:var(--ac);border-radius:3mm;padding:1mm 3mm;font-size:8.5pt;font-weight:700}
+.foot{position:absolute;bottom:0;left:0;right:0;font-size:7.5pt;color:var(--mut);display:flex;justify-content:space-between;border-top:1px solid var(--rule);padding-top:1.5mm}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:3mm}
+.box{border:1px solid var(--rule);border-radius:2.5mm;padding:2.4mm 3mm;break-inside:avoid}
+.box h3{margin-top:0;color:var(--ac)}
+.tint{background:var(--acl);border-color:transparent}
+ul{margin:0 0 1mm;padding-left:4.5mm}li{margin:0 0 .8mm}
+.keys{font-family:"DejaVu Sans Mono",monospace;background:#f3f5f6;border-radius:1.5mm;padding:.4mm 1.5mm;font-size:9pt;white-space:nowrap}
+table{width:100%;border-collapse:collapse;font-size:9.4pt}
+th,td{text-align:left;vertical-align:top;padding:1.6mm 2mm;border-bottom:1px solid var(--rule)}
+th{background:var(--acl);color:var(--ac);font-size:8.6pt}
+.trap td:first-child{color:var(--warn)}.trap td:nth-child(2){color:var(--ok)}
+.x{color:var(--warn);font-weight:700}.v{color:var(--ok);font-weight:700}
+.q{margin:0 0 2.6mm;break-inside:avoid}.q b{color:var(--ac)}
+.opts{padding-left:5mm;margin-top:.6mm}
+.ans li{margin-bottom:1.4mm}
+.big{font-size:12pt;font-weight:700}
+.night .box{padding:2.2mm 3mm}.night{font-size:9.4pt}
+.qr{width:22mm;height:22mm;border:1.5px dashed var(--mut);border-radius:2mm;display:flex;align-items:center;justify-content:center;text-align:center;font-size:6.5pt;color:var(--mut)}
+svg text{font-family:"Noto Sans","DejaVu Sans",sans-serif}
+</style></head><body>
+
+<!-- PAGE 1: cover + mind map -->
+<section class="page">
+  <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:6mm">
+    <div>
+      <div class="kick">CAIIB · Bank Financial Management · Module C · Lesson C07</div>
+      <h1>Who stops Meera?<br><span style="font-size:15pt;color:var(--ink)">Risk and control on a bank's trading desk</span></h1>
+      <span class="stamp">Rules as at 31 December 2026 · for the May / June 2027 exam</span>
+    </div>
+    <div class="qr">QR to the lesson<br>(added when the course is hosted)</div>
+  </div>
+  <p style="margin-top:4mm">Syllabus: C5.1 supervision and control of treasury · C5.2 market risk and credit risk · C5.3 VaR on the desk.
+  Next lesson C07b covers the investment buckets and market-risk capital.</p>
+
+  <div class="box tint" style="margin:3mm 0 4mm">
+    <h3>The lesson in one minute</h3>
+    <p>A trading desk can lose without a natural limit. So the bank <b>splits the work</b> (Front, Mid and Back Office), the <b>Board's Risk Management Committee fixes a stop-loss</b> that the Mid-Office watches, the forex desk keeps <b>open positions inside the overnight and gap limits</b>, every <b>counterparty has a limit</b>, and each evening <b>VaR</b> warns what a bad day could cost. The bank is <b>safer, not safe</b>: capital absorbs what gets through.</p>
+  </div>
+
+  <h2>Mind map · Risk control</h2>
+  <svg viewBox="0 0 700 430" width="100%" style="display:block">
+    <defs><style>.nd{fill:#fff;stroke:#0b5d63;stroke-width:1.6}.ln{stroke:#9cc7c9;stroke-width:2}.t{font-size:12.5px;font-weight:700;fill:#0b5d63}.s{font-size:10.2px;fill:#15181c}</style></defs>
+    <g class="ln">
+      <line x1="350" y1="215" x2="120" y2="48"/><line x1="350" y1="215" x2="350" y2="40"/><line x1="350" y1="215" x2="580" y2="48"/>
+      <line x1="350" y1="215" x2="95" y2="160"/><line x1="350" y1="215" x2="605" y2="160"/>
+      <line x1="350" y1="215" x2="95" y2="275"/><line x1="350" y1="215" x2="605" y2="275"/>
+      <line x1="350" y1="215" x2="120" y2="385"/><line x1="350" y1="215" x2="350" y2="392"/><line x1="350" y1="215" x2="580" y2="385"/>
+    </g>
+    <rect x="270" y="190" width="160" height="50" rx="25" fill="#0b5d63"/>
+    <text x="350" y="221" text-anchor="middle" style="font-size:16px;font-weight:700;fill:#fff">Risk control</text>
+    <!-- nodes: x,y centre; box 200x54 -->
+    <g>
+      <rect class="nd" x="20" y="18" width="200" height="60" rx="8"/><text class="t" x="30" y="36">1 · Why watch the desk</text>
+      <text class="s" x="30" y="52">few dealers, huge deals · leverage</text><text class="s" x="30" y="66">fast, irreversible · no natural limit</text>
+
+      <rect class="nd" x="250" y="10" width="200" height="60" rx="8"/><text class="t" x="260" y="28">2 · Three offices</text>
+      <text class="s" x="260" y="44">Front deals · Mid measures (→ ALCO)</text><text class="s" x="260" y="58">Back confirms, pays, accounts</text>
+
+      <rect class="nd" x="480" y="18" width="200" height="60" rx="8"/><text class="t" x="490" y="36">3 · Stop-loss</text>
+      <text class="s" x="490" y="52">Board's RMC fixes · ALCO checks</text><text class="s" x="490" y="66">trigger = stop-loss ÷ BPV</text>
+
+      <rect class="nd" x="5" y="130" width="190" height="60" rx="8"/><text class="t" x="15" y="148">4 · Three risks</text>
+      <text class="s" x="15" y="164">market · liquidity · credit</text><text class="s" x="15" y="178">FX rate loss = market risk</text>
+
+      <rect class="nd" x="505" y="130" width="190" height="60" rx="8"/><text class="t" x="515" y="148">5 · Three words</text>
+      <text class="s" x="515" y="164">long owns · short sold first</text><text class="s" x="515" y="178">open = not yet matched</text>
+
+      <rect class="nd" x="5" y="245" width="190" height="60" rx="8"/><text class="t" x="15" y="263">6 · Forex limits</text>
+      <text class="s" x="15" y="279">overnight ≤ ¼ capital · gaps ≤ 6×</text><text class="s" x="15" y="293">Board fixes · daylight &gt; overnight</text>
+
+      <rect class="nd" x="505" y="245" width="190" height="60" rx="8"/><text class="t" x="515" y="263">7 · Outsiders</text>
+      <text class="s" x="515" y="279">counterparty limits</text><text class="s" x="515" y="293">one broker ≤ 5 % · PDs outside</text>
+
+      <rect class="nd" x="20" y="355" width="200" height="60" rx="8"/><text class="t" x="30" y="373">8 · Other side fails</text>
+      <text class="s" x="30" y="389">before: replacement cost</text><text class="s" x="30" y="403">on the day: full principal (Herstatt)</text>
+
+      <rect class="nd" x="250" y="362" width="200" height="60" rx="8"/><text class="t" x="260" y="380">9 · Three controls</text>
+      <text class="s" x="260" y="396">organisational · position &amp; stop-loss</text><text class="s" x="260" y="410">exposure ceilings (outsiders)</text>
+
+      <rect class="nd" x="480" y="355" width="200" height="60" rx="8"/><text class="t" x="490" y="373">10 · VaR</text>
+      <text class="s" x="490" y="389">99 % one day: not the worst loss</text><text class="s" x="490" y="403">Basel 99 %, 10 days, × √10</text>
+    </g>
+  </svg>
+  <div class="foot"><span>C07 · Next-gen notes · our own material; names and figures in examples are illustrative</span><span>1</span></div>
+</section>
+
+<!-- PAGE 2: what you must know (part 1) -->
+<section class="page">
+  <h2>What you must know · 1 · The desk, its watchers and the stop-loss</h2>
+  <div class="grid2">
+    <div class="box">
+      <h3>Why a desk needs watching</h3>
+      <p>A branch loan's worst case is clear: principal plus interest. A trading desk has <b>no natural limit</b>, for three reasons:</p>
+      <ul><li>a handful of dealers handle <b>very large deals</b>;</li>
+      <li><b>leverage</b>: trading with borrowed money (hold 10× your own money, and a 10 % fall wipes it out);</li>
+      <li>prices move in minutes, and a loss is <b>irreversible</b>.</li></ul>
+      <p>So a desk needs a <b>watcher</b> and a <b>loss figure fixed in advance</b>.</p>
+    </div>
+    <div class="box">
+      <h3>Market risk, in plain words</h3>
+      <p>A loss because <b>market prices moved</b>: interest rates, exchange rates, bond and share prices, commodities such as gold. On a treasury desk it is the <b>biggest</b> risk.</p>
+      <p><b>Yields up → bond prices down.</b> New bonds pay more, so nobody pays the old price for an old bond; its price falls until a buyer earns as much on it.</p>
+    </div>
+    <div class="box">
+      <h3>Three offices, with walls between them</h3>
+      <table><tr><th>Office</th><th>Job</th></tr>
+      <tr><td><b>Front</b> (dealing room)</td><td>makes the deals</td></tr>
+      <tr><td><b>Mid</b></td><td>measures risk daily, watches limits; reports to <b>ALCO</b> (Asset Liability Committee of senior managers), <b>not</b> to the treasury head</td></tr>
+      <tr><td><b>Back</b></td><td>confirms deals with the other bank, pays and receives, keeps accounts, checks rates, passes brokerage</td></tr></table>
+      <p style="margin-top:1.5mm">A dealer <span class="x">never</span> confirms his own deal: he could hide a bad one.</p>
+    </div>
+    <div class="box">
+      <h3>Who fixes the stop-loss?</h3>
+      <p><b>Stop-loss</b> = a loss amount fixed in advance; when it is reached, the position is cut (or escalated at once).</p>
+      <ul><li><span class="x">Not the dealer</span> (a losing dealer always wants more room).</li>
+      <li><span class="x">Not RBI</span> (each bank's risk appetite differs).</li>
+      <li><span class="v">The Board</span> sets risk policy and limits; its <b>Risk Management Committee</b> approves stop-loss limits every year.</li>
+      <li><b>ALCO</b> sees the limits are kept; the <b>Mid-Office</b> watches the number.</li></ul>
+    </div>
+    <div class="box" style="grid-column:1/3">
+      <h3>From modified duration to the stop-loss trigger</h3>
+      <p><b>Basis point (bp)</b> = 0.01 %; 100 bps = 1 %. <b>Modified duration (MD)</b> ≈ the % fall in price for a 1 % rise in yield.
+      <b>BPV</b> (basis point value) = the rupees a book loses for each 1 bp rise in yield.</p>
+      <p>Meera: book ₹100 crore, MD 5 → a 1 % rise costs 5 % = ₹5 crore → 1 bp costs a hundred times less = <b>₹5,00,000</b>.
+      Stop-loss ₹2 crore ÷ ₹5 lakh = <b>40 bps</b>. The bigger the BPV, the sooner the stop-loss is reached.</p>
+    </div>
+  </div>
+  <div class="foot"><span>C07 · Rules as at 31 Dec 2026</span><span>2</span></div>
+</section>
+
+<!-- PAGE 3: what you must know (part 2) -->
+<section class="page">
+  <h2>What you must know · 2 · Forex limits, credit risk and VaR</h2>
+  <div class="grid2">
+    <div class="box">
+      <h3>Long, short, open</h3>
+      <ul><li><b>Position</b>: what the desk holds now.</li>
+      <li><b>Long</b>: you own it, so you gain if the price rises.</li>
+      <li><b>Short</b>: you sold first and must deliver later (a rice shop taking advance orders), so you gain if the price falls.</li>
+      <li><b>Open position</b>: not yet matched by an opposite deal.</li></ul>
+    </div>
+    <div class="box">
+      <h3>Two forex limits, measured differently</h3>
+      <ul><li><b>NOOPL</b> (Net Overnight Open Position Limit): the most left open overnight, <b>≤ 25 % of total capital</b>.</li>
+      <li><b>AGL</b> (Aggregate Gap Limit): total of date mismatches (receive USD in March, pay in June), <b>≤ 6 × total capital</b>, or PV01 / VaR limits instead.</li>
+      <li>These are RBI's outer ceilings. The <b>Board fixes</b> the bank's figures and <b>informs RBI at once</b>; no prior approval.</li>
+      <li><b>Daylight limit &gt; overnight limit</b>: during the day the dealer can close in minutes; at night nobody is at the screen.</li></ul>
+    </div>
+    <div class="box" style="grid-column:1/3">
+      <h3>Credit risk on a deal: two moments, two losses</h3>
+      <table><tr><th></th><th>Pre-settlement risk</th><th>Settlement risk (Herstatt risk)</th></tr>
+      <tr><td><b>When</b></td><td>counterparty fails <b>before</b> settlement day</td><td>counterparty fails <b>on</b> settlement day, after you paid</td></tr>
+      <tr><td><b>Loss</b></td><td><b>replacement cost</b> only; nil if the rate moved your way</td><td><b>full principal</b> paid</td></tr>
+      <tr><td><b>Example</b> (buy USD 1 m @ ₹85)</td><td>rate now ₹86 → ₹10,00,000</td><td>paid ₹8.5 crore, dollars never came → ₹8.5 crore</td></tr>
+      <tr><td><b>Control</b></td><td>counterparty limits, netting</td><td><b>CLS</b> (Continuous Linked Settlement): both currencies together or neither</td></tr></table>
+      <p style="margin-top:1.5mm"><b>Herstatt, 26 June 1974:</b> German regulators shut Bankhaus Herstatt in the afternoon; banks had paid it marks in Germany, but the dollars due in New York were never paid. Each currency settles in its own country's hours: that is why money can go out with nothing coming back.</p>
+      <p><b>Which limit guards which risk:</b> position and stop-loss limits → market risk; counterparty and settlement limits → credit risk. An FX loss because the rate moved is <b>market risk</b>: nobody failed to pay.</p>
+    </div>
+    <div class="box" style="grid-column:1/3">
+      <h3>VaR (Value at Risk)</h3>
+      <p>A loss estimate <b>made in advance</b>. 1-day VaR at 99 % = ₹1 crore: on 99 days in 100, in normal markets, the loss should not exceed ₹1 crore.</p>
+      <ul><li>It is <span class="x">not</span> the worst possible loss; it says nothing about how big the 1-in-100 day is.</li>
+      <li>It does <span class="x">not</span> replace the stop-loss: VaR <b>warns before</b>, the stop-loss <b>acts after</b>.</li>
+      <li>It can miss rare crashes, so banks add <b>back-testing</b> (VaR vs the actual daily loss) and <b>stress testing</b> (what-if shocks).</li></ul>
+      <p style="margin:1.5mm 0 0"><b>Is the bank safe once Meera is stopped? <span style="color:var(--ac)">Safer, not safe.</span></b> Limits cut losses and VaR warns of them, but some losses get through; the bank's own capital absorbs those (lesson C07b).</p>
+    </div>
+  </div>
+  <div class="foot"><span>C07 · Rules as at 31 Dec 2026</span><span>3</span></div>
+</section>
+
+<!-- PAGE 4: exam cards -->
+<section class="page">
+  <h2>Exam cards · the rules questions like to test</h2>
+  <div class="grid2">
+    <div class="box"><h3>1 · Dealing-room safeguards</h3>
+      <ul><li>Every dealer takes <b>at least two weeks' continuous leave</b> each year; someone else runs his book meanwhile.</li>
+      <li>Dealing-room recordings kept <b>at least two months</b> (longer if disputed).</li>
+      <li>Concurrent audit reported <b>monthly to the Chief Executive</b>; system audit yearly.</li>
+      <li><b>Deal-size limit</b>: the most one deal may be worth.</li></ul></div>
+    <div class="box"><h3>2 · Brokers</h3>
+      <ul><li>Broker = middleman for a fee; brokerage is passed by the <b>Back Office</b>, never by dealers.</li>
+      <li>One approved broker ≤ <b>5 % of total brokered deals</b> (purchases + sales) in a <b>financial year</b>.</li>
+      <li>Crossed → <b>reasons in writing</b> and <b>report to the Board</b>.</li>
+      <li><b>Primary Dealers</b> trade for themselves, not as middlemen: outside the cap.</li></ul></div>
+    <div class="box"><h3>3 · The three control types</h3>
+      <table><tr><td><b>Organisational</b></td><td>split the jobs: Front / Mid / Back</td></tr>
+      <tr><td><b>Position &amp; stop-loss limits</b></td><td>limits on the desk: deal size, daylight / overnight, NOOPL, AGL, stop-loss, VaR</td></tr>
+      <tr><td><b>Exposure ceilings</b></td><td>limits on outsiders: counterparty, issuer, country, broker; reviewed at least yearly</td></tr></table></div>
+    <div class="box"><h3>4 · Liquidity: two sides</h3>
+      <p><b>Market liquidity</b>: cannot sell at a fair price. <b>Funding liquidity</b>: the bank cannot raise cash to repay (whole-bank, watched by ALCO).</p></div>
+    <div class="box"><h3>5 · Three currency exposures</h3>
+      <table><tr><td><b>Transaction</b></td><td>deals agreed, not yet settled: what the desk's limits control</td></tr>
+      <tr><td><b>Translation</b></td><td>overseas books (a London branch in pounds) restated in rupees in the accounts</td></tr>
+      <tr><td><b>Economic</b></td><td>future earnings, such as exporter customers hurt by a strong rupee for years</td></tr></table></div>
+    <div class="box"><h3>6 · Company bonds: specific vs general</h3>
+      <ul><li>A company bond carries market risk <b>and</b> credit risk, so its yield = G-sec yield + <b>credit spread</b>.</li>
+      <li>Rating cut → wider spread → yield up, price down: <b>specific risk</b> (unsystematic, one issuer).</li>
+      <li>The whole market moves (Meera's morning): <b>general market risk</b> (systematic).</li></ul></div>
+    <div class="box" style="grid-column:1/3"><h3>7 · VaR for capital (Basel)</h3>
+      <p>Desk VaR: the bank chooses the level, 95–99 %. For capital under Basel own-model rules: <b>99 %, over 10 days</b>, at least one year of data. Ten days ≠ 1-day × 10:
+      multiply by <b>√10 ≈ 3.16</b>, because over ten days good and bad days partly cancel. ₹1 crore 1-day → about <b>₹3.16 crore</b> 10-day.</p></div>
+  </div>
+  <div class="foot"><span>C07 · Rules as at 31 Dec 2026</span><span>4</span></div>
+</section>
+
+<!-- PAGE 5: formula sheet -->
+<section class="page">
+  <h2>Formula sheet · worked examples on the IIBF calculator</h2>
+  <p class="kick">Basic 8-function calculator (+ − × ÷ % √ Tax+ Tax−, 12 digits). Each sum solved two ways.</p>
+  <table>
+    <tr><th style="width:24%">Formula</th><th>Worked example</th><th style="width:30%">Keys and check</th></tr>
+    <tr><td><b>BPV</b> = value × MD × 0.01 %<br><span class="m">shortcut: ₹1,000 × MD × crores</span></td>
+      <td>₹10 crore bond, MD 4.5: a 1 % rise costs 4.5 % = ₹45 lakh; 1 bp is a hundredth: <b>₹45,000</b>. Yields +10 bps → loss <b>₹4,50,000</b>.</td>
+      <td><span class="keys">100000000 × 4.5 % = 4500000</span><br><span class="keys">4500000 ÷ 100 = 45000</span><br><span class="keys">45000 × 10 = 450000</span><br>Check: 1000 × 4.5 × 10 = 45,000 ✓</td></tr>
+    <tr><td><b>Stop-loss trigger (bps)</b> = stop-loss ÷ BPV</td>
+      <td>Book ₹100 crore, MD 5 → BPV ₹5,00,000. Stop-loss ₹2 crore → <b>40 bps</b>.</td>
+      <td><span class="keys">20000000 ÷ 500000 = 40</span><br>Check: 2 % of the book ÷ MD 5 = 0.40 % = 40 bps ✓</td></tr>
+    <tr><td colspan="3" style="background:var(--warnl)"><span class="x">Common slip:</span> taking 1 bp as 0.1 % makes BPV ₹50 lakh and the answer 4 bps. <b>1 bp = 0.01 %.</b></td></tr>
+    <tr><td><b>NOOPL ceiling</b> = 25 % × total capital<br><b>AGL ceiling</b> = 6 × total capital</td>
+      <td>Total capital ₹1,000 crore → overnight at most <b>₹250 crore</b>; gaps up to <b>₹6,000 crore</b>.</td>
+      <td><span class="keys">1000 × 25 % = 250</span> · check 1000 ÷ 4 = 250 ✓<br><span class="keys">1000 × 6 = 6000</span></td></tr>
+    <tr><td><b>Broker cap</b> = 5 % × total brokered deals</td>
+      <td>₹6,000 crore brokered in the year → one ordinary broker at most <b>₹300 crore</b>.</td>
+      <td><span class="keys">6000 × 5 % = 300</span> · check 6000 ÷ 20 = 300 ✓</td></tr>
+    <tr><td><b>Pre-settlement loss</b> = amount × rate change<br><b>Settlement loss</b> = full principal</td>
+      <td>Buy USD 1 m @ ₹85; counterparty fails. Before settlement, new rate ₹86 → <b>₹10,00,000</b>. On settlement day → <b>₹8,50,00,000</b>.</td>
+      <td><span class="keys">1000000 × 1 = 1000000</span><br><span class="keys">1000000 × 85 = 85000000</span></td></tr>
+    <tr><td><b>10-day VaR</b> = 1-day VaR × √10</td>
+      <td>1-day 99 % VaR ₹1 crore → <b>about ₹3.16 crore</b>. Wrong answer to avoid: ₹10 crore (× 10).</td>
+      <td><span class="keys">10 √ = 3.1622776</span><br><span class="keys">3.1622776 × 1 = 3.16</span></td></tr>
+  </table>
+  <div class="box tint" style="margin-top:4mm">
+    <h3>Try these (answers on the practice page)</h3>
+    <p>(a) Book ₹60 crore, MD 4, stop-loss ₹96 lakh: trigger in bps? (b) BPV ₹4,00,000, stop-loss ₹1 crore: trigger in bps? (c) Brokered deals ₹4,000 crore: one ordinary broker at most?</p>
+  </div>
+  <div class="foot"><span>C07 · Rules as at 31 Dec 2026 · all figures illustrative</span><span>5</span></div>
+</section>
+
+<!-- PAGE 6: traps -->
+<section class="page">
+  <h2>Traps page · wrong options the exam likes</h2>
+  <table class="trap">
+    <tr><th style="width:46%">✗ Wrong</th><th>✓ Right</th></tr>
+    <tr><td>The dealer sets his own stop-loss / RBI sets it</td><td>The Board's Risk Management Committee approves stop-loss limits yearly; ALCO checks they are kept; the Mid-Office watches</td></tr>
+    <tr><td>The Mid-Office reports to the treasury head</td><td>The Mid-Office reports to ALCO, above the treasury, so no dealer can hide a loss</td></tr>
+    <tr><td>A dealer may confirm his own deal</td><td>The Back Office confirms deals, pays and keeps accounts</td></tr>
+    <tr><td>RBI must approve NOOPL and AGL first</td><td>The Board fixes them within RBI's ceilings (¼ and 6× total capital) and informs RBI at once</td></tr>
+    <tr><td>Overnight limit larger than the daylight limit</td><td>Daylight limit &gt; overnight limit</td></tr>
+    <tr><td>Stop-loss trigger of 4 bps for Meera</td><td>40 bps: 1 bp = 0.01 %, not 0.1 %</td></tr>
+    <tr><td>Pre-settlement loss = the full amount</td><td>Pre-settlement = replacement cost; full principal only on settlement day</td></tr>
+    <tr><td>An FX loss from a rate move is credit risk</td><td>It is market risk; credit risk is the other side not paying</td></tr>
+    <tr><td>VaR = the worst possible loss</td><td>VaR = the loss not exceeded on, say, 99 days in 100, in normal markets</td></tr>
+    <tr><td>VaR replaces the stop-loss</td><td>Both are used: VaR warns before, the stop-loss acts after; plus BPV limits</td></tr>
+    <tr><td>10-day VaR = 1-day VaR × 10</td><td>× √10 ≈ 3.16</td></tr>
+    <tr><td>The 5 % broker cap applies to Primary Dealers too</td><td>Primary Dealers are outside it; for ordinary brokers, crossing 5 % needs written reasons and a report to the Board</td></tr>
+    <tr><td>Dealers pass the broker's brokerage bill</td><td>The Back Office passes brokerage, never dealers</td></tr>
+    <tr><td>Translation exposure = deals not yet settled</td><td>That is transaction exposure; translation is overseas books restated in rupees</td></tr>
+    <tr><td>A rating cut is general market risk</td><td>It is specific (unsystematic) risk; a whole-market move is general (systematic)</td></tr>
+    <tr><td>Once stopped, the bank is safe</td><td>Safer, not safe: capital absorbs what gets through</td></tr>
+  </table>
+  <div class="foot"><span>C07 · Rules as at 31 Dec 2026</span><span>6</span></div>
+</section>
+
+<!-- PAGE 7: practice -->
+<section class="page">
+  <h2>Practice · answer from memory, then check</h2>
+  <div class="q"><b>1.</b> Who approves a commercial bank's NOOPL and AGL?
+    <div class="opts">(a) The Chief Dealer, ratified monthly by ALCO (b) RBI, by prior written approval (c) The bank's Board of Directors, informing RBI at once (d) FEDAI with FIMMDA</div></div>
+  <div class="q"><b>2.</b> Why is the daylight open-position limit usually higher than the overnight limit?
+    <div class="opts">(a) RBI makes it twice the NOOPL (b) Risk is easier to manage while markets are open and client deals flow; overnight, markets here are closed (c) Overnight positions need no capital (d) Daylight positions are not marked to market</div></div>
+  <div class="q"><b>3.</b> An audit at South Bank finds: (i) a dealer passed a broker's brokerage bill; (ii) 7.5 % of the year's brokered bond deals went through one ordinary broker with no written reasons and no report to the Board; (iii) a dealer has taken no continuous leave for 20 months. Which are control breaches?
+    <div class="opts">(a) Only (ii) (b) (i) and (ii) (c) (ii) and (iii) (d) All three</div></div>
+  <div class="q"><b>4.</b> A bank pays EUR 10 million in Europe in the morning, expecting USD 11 million in New York later that day. The counterparty is shut before New York settles. Which risk, and what is at stake?
+    <div class="opts">(a) Market risk; replacement cost (b) Pre-settlement risk; the market-value difference (c) Settlement (Herstatt) risk; the full principal (d) Operational risk; fees</div></div>
+  <div class="q"><b>5.</b> (Calculate) Book ₹60 crore, MD 4, stop-loss ₹96 lakh. How many bps can yields rise before the stop-loss trips?</div>
+  <div class="q"><b>6.</b> A London branch keeps its books in pounds. When the rupee rises against the pound, the rupee value of the branch's net assets in the consolidated accounts falls, though no deal has settled. This is:
+    <div class="opts">(a) transaction exposure (b) translation exposure (c) economic exposure (d) settlement risk</div></div>
+  <div class="q"><b>7.</b> (Calculate) BPV ₹4,00,000, stop-loss ₹1 crore. Trigger in bps?</div>
+  <div class="q"><b>8.</b> Classify: (i) open dollars lose value when the rupee rises; (ii) a counterparty fails before settlement and the bank buys dollars elsewhere at a higher rate; (iii) the bank pays rupees on settlement day and the dollars never arrive.
+    <div class="opts">(a) market · credit (pre-settlement) · credit (settlement) (b) credit · market · credit (settlement) (c) market · market · credit (settlement) (d) credit · credit (pre-settlement) · market</div></div>
+  <div class="q"><b>9.</b> (Homework) A bank's brokered deals this year total ₹4,000 crore. What is the most one ordinary broker may get?</div>
+
+  <h3 style="color:var(--ac);margin-top:3mm">Answers</h3>
+  <ol class="ans" style="font-size:9.2pt;padding-left:5mm">
+    <li><b>(c)</b>: the Board fixes them within ¼ and 6× of total capital and informs RBI at once; no prior approval.</li>
+    <li><b>(b)</b>: the dealer can act in minutes during the day; overnight, nobody here is at the screen.</li>
+    <li><b>(d)</b>: brokerage is passed by the Back Office; the 5 % cap was crossed without written reasons or a Board report; two weeks' continuous leave is due every year.</li>
+    <li><b>(c)</b>: one leg paid before the other across time zones is settlement (Herstatt) risk: the full principal.</li>
+    <li><b>40 bps</b>: BPV = 1000 × 4 × 60 = ₹2,40,000; 96,00,000 ÷ 2,40,000 = 40. Check: 1.6 % ÷ 4 = 0.40 %.</li>
+    <li><b>(b)</b>: translation exposure. Transaction = unsettled deals; economic = future earnings.</li>
+    <li><b>25 bps</b>: 1,00,00,000 ÷ 4,00,000 = 25; check 4,00,000 × 25 = 1,00,00,000.</li>
+    <li><b>(a)</b>: a rate move is market risk; credit risk is the other side not paying.</li>
+    <li><b>₹200 crore</b>: 4000 × 5 % = 200; check 4000 ÷ 20 = 200. (Answered at the start of C07b.)</li>
+  </ol>
+  <div class="foot"><span>C07 · Original questions, rules as at 31 Dec 2026 · names and figures illustrative</span><span>7</span></div>
+</section>
+
+<!-- PAGE 8: night-before -->
+<section class="page night">
+  <h2>Night-before sheet · C07 on one page</h2>
+  <div class="grid2">
+    <div class="box"><h3>Who does what</h3>
+      <ul><li><b>Front</b> deals · <b>Mid</b> measures → <b>ALCO</b> · <b>Back</b> confirms, pays, accounts, passes brokerage</li>
+      <li>Board sets policy; <b>RMC</b> approves stop-loss yearly; ALCO checks</li>
+      <li>NOOPL / AGL: <b>Board fixes, informs RBI</b>; no prior approval</li></ul></div>
+    <div class="box"><h3>Numbers to know</h3>
+      <ul><li>1 bp = <b>0.01 %</b> · 100 bps = 1 %</li>
+      <li>NOOPL ≤ <b>25 %</b> of total capital · AGL ≤ <b>6×</b></li>
+      <li>One broker ≤ <b>5 %</b> of a financial year's brokered deals (PDs outside)</li>
+      <li>Leave ≥ <b>2 weeks</b> continuous · tapes ≥ <b>2 months</b></li>
+      <li>Basel VaR: <b>99 %, 10 days</b>, × <b>√10 ≈ 3.16</b> · desk 95–99 %</li></ul></div>
+    <div class="box"><h3>Formulas</h3>
+      <ul><li>BPV = value × MD × 0.01 % (₹1,000 × MD × crores)</li>
+      <li>Trigger bps = stop-loss ÷ BPV</li>
+      <li>Pre-settlement loss = amount × rate change</li>
+      <li>10-day VaR = 1-day × √10</li></ul></div>
+    <div class="box"><h3>Pairs not to mix up</h3>
+      <ul><li>Long (owns) vs short (sold first) · open = unmatched</li>
+      <li>Daylight &gt; overnight limit</li>
+      <li>Pre-settlement (replacement cost) vs settlement (full principal, Herstatt 1974, CLS)</li>
+      <li>Market liquidity vs funding liquidity</li>
+      <li>Specific (unsystematic) vs general (systematic)</li>
+      <li>Transaction vs translation vs economic exposure</li></ul></div>
+    <div class="box" style="grid-column:1/3"><h3>Three control types</h3>
+      <p><b>Organisational</b> (split the jobs) · <b>position &amp; stop-loss limits</b> (limits on the desk) · <b>exposure ceilings</b> (limits on outsiders: counterparty, issuer, country, broker).</p></div>
+    <div class="box tint" style="grid-column:1/3"><h3>VaR in one breath</h3>
+      <p>A warning made in advance: the loss not exceeded on 99 days in 100 in normal markets. Not the worst loss, not a stop-loss replacement; checked by back-testing and stress testing. Limits make the bank <b>safer, not safe</b>.</p></div>
+  </div>
+  <div class="foot"><span>C07 · Rules as at 31 Dec 2026 · Next: C07b, the investment buckets</span><span>8</span></div>
+</section>
+</body></html>
