@@ -119,6 +119,10 @@ which read the script **with** its cue sheet, scored 8. So:
 - **Checks that make the learner reason**, at most one short set per chapter; no check that repeats a line said
   seconds earlier, and no mixed-check item that tests something the lesson did not teach. At most one "this comes in
   the exam" line per lesson.
+- **Exam-cards segment (owner, 2026-12-08)** for a lesson whose syllabus bundles items that do not belong to its story: the
+  story carries the main ideas and ends; then a short, labelled "Exam cards" segment ("Card one: …"), one card per fact
+  or small group, each standalone, then the close. The rule date can open the cards. Never force an extra into the story
+  with a weak bridge: six C07 / C07b versions held at listener clarity 7 / flow 6 because the tail read as "and also…".
 - **Listener review before lock** (new layer, 2026-12-08; how-to and prompt: `course/spec/listener_review_prompt.md`):
   the spoken text alone (`tools/voice/narration_text.py <ID> --prompt`) goes to a fresh agent that sees nothing else,
   and to a fresh Gemini chat (owner); both answer as a first-attempt student. Target 8 or more on clarity and flow;

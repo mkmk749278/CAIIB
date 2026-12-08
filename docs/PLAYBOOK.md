@@ -648,6 +648,13 @@ about its own work, so the owner's eye on the render decides.
 - 2026-11-14: start with CAIIB BFM. Evidence-based Importance Map instead of copying a course. Synthetic voice is
   acceptable, honestly handled. Repo `mkmk749278/CAIIB` created with `main`; work lands by PR merged the same day.
 
+- **2026-12-08 · Exam-cards segment (owner).** C07 and C07b were rewritten six to eight times (a full restructure into one
+  afternoon in the treasury included); every listener review, Claude agent and Gemini, held at clarity 7 / flow 6 (Gemini
+  6 / 4.5–5) and named the same cause: the last third is syllabus extras with no place in the story (currency exposure
+  kinds, broker cap, Primary Dealers, credit spread, Basel VaR, control names; InvIT / REIT, forex and gold, duration
+  method, IFR). Wording fixes no longer moved the score. Owner chose a labelled exam-cards segment after the story over
+  another split, a lower gate or more rewriting. Rule in lesson_spec "Heard, not read".
+
 ## 8. Drive: where media lives (2026-11-19)
 - **Why**: git is for text that changes and gets reviewed. Audio, renders and PDFs are big, binary and replaced
   whole; in git they bloat every clone forever. Cloud containers are wiped, so media must live somewhere durable that

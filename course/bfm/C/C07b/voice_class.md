@@ -3,112 +3,131 @@
 One teacher voice. Paste each part into ElevenLabs text to speech and generate it in one go;
 same voice and settings for every part.
 
-## part_1.mp3 · Warm-up + Chapter 1 · Three buckets, chosen by what the bank plans to do + Chapter 2 · Three speeds, two destinations + Chapter 3 · The trading drawer, and the capital behind it + Chapter 4 · The cushion that was removed + Close (N001–N102) (1 turns, 9780 chars)
+## part_1.mp3 · Warm-up + Chapter 1 · Three buckets, chosen by what the bank plans to do + Chapter 2 · How often each bucket is checked, and where the change goes + Chapter 3 · The trading drawer, and the capital behind it + Exam cards (N001–N094) (1 turns, 9018 chars)
 
-**1. Teacher** (N001–N102)
+**1. Teacher** (N001–N094)
 ```
-A question before we start. Can a bank move its bonds from one account book to another every April, just to show a better profit? Keep your guess. By the middle of the class, you will know the answer and the reason. Nice to see you again, everyone. Last class we watched Meera's trading desk; today we open the cupboard where all the bank's bonds are kept. Before we open it, one look back at how the bank buys. Last class's homework: brokered deals of four thousand crore in a year. What may one ordinary broker get? Two hundred crore, which is five per cent of four thousand. That rule was about buying: it stops the desk leaning on one middleman. Today is about what happens after the bank buys: where each investment sits, and how it is valued. By investments, we mean everything the bank buys to hold or to trade: government bonds, company bonds, shares and mutual fund units. Where an investment sits decides two things: how often it is valued, and whether a fall in its price cuts this year's profit. These rules began in April twenty twenty-four. RBI now keeps them in one rulebook, the Investment Portfolio Directions of twenty twenty-five. Two ground rules come first. The bank holds its securities only in demat form, that is, electronically, never as paper certificates. And on the day it buys, the bank decides and records which bucket each security goes into. The choice depends on what it plans to do. Bucket one is Held to Maturity, HTM. The plan is to keep the bond till it matures, and simply collect its interest. Think of a fixed deposit you never break. You don't care what it would fetch today, because you are not selling it. Bucket two is Available for Sale, AFS. The plan is to collect interest, but to sell if a good chance comes. Bucket three is Fair Value Through Profit and Loss, FVTPL. Fair value simply means today's market price. This bucket takes everything that does not fit the first two, like shares and mutual fund units. And inside bucket three sits a small drawer called Held for Trading, HFT. Meera's bonds are here, because she buys them to sell quickly. So the picture is: keep; keep or sell; everything else; and a trading drawer inside the last one. For a bond to enter the first two buckets, the plan is not enough. It must also pass a test called SPPI. SPPI stands for Solely Payments of Principal and Interest. It asks one plain question: does this security only pay interest, and then return the money lent? An ordinary bond passes. A share fails, because its dividends can change and it never promises your money back. So a share never sits in Held to Maturity. It usually goes into FVTPL. There is one exception, which we will meet in a few minutes. Your turn. A convertible bond can be turned into shares later. Can it go into Held to Maturity? No. Because it can become shares, it fails the SPPI test. It goes to FVTPL. Now the heart of the lesson. Each bucket values its investments at its own speed, and sends gains and losses to its own place. Start with HTM. It stays at cost, the price paid. Market price changes are not booked at all, because the bank is not planning to sell. Because these bonds are meant to be kept, selling them is limited. In a year, the bank may sell at most five per cent without RBI's approval. Five per cent of what? Of the opening carrying value: simply what the HTM bonds stand at in the books on the first day of the year. Let's put a number on it. The opening carrying value is twelve thousand crore. How much can the bank sell this year without asking RBI? Six hundred crore. Twelve thousand times five per cent. Notice the limit is on selling, not on holding. Older books cap HTM at twenty-five per cent of investments; that cap went in April twenty twenty-four. Some sales are not counted in the five per cent. For example, when RBI buys bonds in the market, or the government buys back bonds. And if the bank sells an HTM bond at a profit? The profit first shows in this year's accounts, and tax is paid on it. Next, the law makes every bank set aside a share of its profit each year, in what is called the Statutory Reserve. What is left of the HTM profit then moves to the Capital Reserve. Think of it as a locked box, kept apart from the year's normal profit. Hold on to that name; it comes back soon. Next, AFS. It is valued at market price at least every quarter. But the rise or fall does not touch profit. It goes into a separate account called the AFS Reserve. So if AFS bonds fall in a quarter, profit is untouched; only this reserve shrinks. When an AFS bond is finally sold, its gain or loss leaves that reserve and goes into profit. Now the exception promised earlier. On the day it buys, a bank may put a share it means to keep for long into AFS. That choice can never be undone. When such a share is sold, its gain or loss leaves the AFS Reserve and goes into the locked box, the Capital Reserve, not profit. Then FVTPL. It is also valued at least every quarter, but here every gain or loss goes straight into profit. Last, the HFT drawer. It belongs to FVTPL, but because it is traded every day, it is valued every day, straight into profit. That is why Meera's loss showed up in the bank's books by noon. So, three speeds and two destinations. HTM is never revalued. AFS and FVTPL are revalued at least every quarter. The HFT drawer, every day. And the destinations: an AFS change goes to its reserve; an FVTPL or HFT change goes to profit. Test yourself. An AFS bond and an HFT bond each fall one crore this quarter. Where does each fall go? The AFS fall goes to the AFS Reserve, so profit is untouched. The HFT fall hits profit straight away. Now, with the speeds and destinations clear, back to our opening question. A fall can hide in a reserve in one bucket and hit profit in another, so moving bonds around could dress up profit. So the answer is no. A move needs the Board's approval and RBI's prior approval, and it is allowed only rarely, when the bank's business truly changes. Before we leave the buckets, one side note on FVTPL. Units of InvITs and REITs, infrastructure and real estate investment trusts, sit there, with their own valuation rule since September twenty twenty-six. These trusts own things like toll roads and office buildings. Listed units take the exchange price; other units, the value the trust declares. If a trust declares no value, or its units hardly ever trade, each unit counts as just one rupee, a token value nobody can inflate. Of all the buckets, only the HFT drawer feels price falls in profit every single day. So that is where RBI wants capital kept ready. This also answers the question last class ended on: what absorbs the trading losses that get through? The bank's own capital, kept aside for this drawer. RBI's name for that drawer is the trading book. Since April twenty twenty-four, it is the HFT drawer alone. Older books say HFT plus AFS; that is old. The capital kept for its bonds and shares is the capital charge for market risk. Forex and gold are different. A currency or gold position anywhere in the bank moves with the same market, so they need capital across the whole bank. The charge on a bond has two parts, for the two reasons its price can fall: one issuer's trouble, or a whole-market move. For the general part, RBI prescribes one method, the Standardised Duration Method. Books also mention a Maturity Method; India does not use it. You worked that method's sums in the Basel capital lessons of Module B. Here, hold on to just its skeleton. Bonds are sorted into fifteen time bands, in three zones by time left. Where a long and a short cancel, a slice of capital is still kept. Inside one band, that slice is five per cent, the vertical disallowance. Across bands, it is the horizontal disallowance, and it grows with the distance. One more thing about those AFS and HFT price falls. For years, banks kept an extra cushion for them, the Investment Fluctuation Reserve, IFR. It was built out of profits. From eighteen May twenty twenty-six, commercial banks no longer keep it. Nor do Local Area Banks, small private banks serving a few districts. The money already in it moves to the bank's other reserves directly, without passing through this year's profit. But some kinds of bank still keep IFR: Small Finance Banks, Payments Banks, co-operative banks and Regional Rural Banks. Check yourself. On thirty-one December twenty twenty-six, must a Small Finance Bank keep IFR? And a commercial bank? The Small Finance Bank, yes. The commercial bank, no. So an option saying a commercial bank must build IFR today is the old rule. One word on dates. Your exam follows the rules in force on thirty-one December twenty twenty-six. RBI has issued new market-risk rules that start on one April twenty twenty-seven, after that date. They keep the duration method, so today's method stays useful. A new officer at South Bank asks you three things: the three buckets, which one is the trading book, and who still keeps IFR. Answer her first. Here is how I would answer. Keep is HTM, at cost. Keep or sell is AFS, into its reserve. Everything else is FVTPL, into profit. The trading book is the HFT drawer alone, and it needs capital by the duration method. And IFR stays only with Small Finance, Payments, co-operative and Regional Rural Banks. Commercial banks gave it up in May twenty twenty-six. For homework, one HTM sum. South Bank's opening HTM carrying value is eight thousand crore. This year it has already sold three hundred crore of HTM bonds, none of them excluded sales. How much more can it sell this year without RBI's approval? Next class opens with it. That's every bond in its bucket, and the capital behind the trading drawer. Enjoy the evening; next class, the bank starts using derivatives.
+Nice to see you again, everyone. Last class we watched Meera's trading desk; today we open the cupboard where all the bank's bonds are kept. First, last class's homework on brokers, the middlemen who bring the bank many of its bonds. Here it is again. The bank's brokered deals came to four thousand crore in a year. What is the most one ordinary broker may get? Two hundred crore, which is five per cent of four thousand. So brokers bring the bonds in. Today we follow a bond after it arrives: which shelf it goes on, and why the shelf matters. So think about this. Can a bank move its bonds from one book to another every April, just to show a better profit? April matters because that is when a bank's financial year begins. Keep your guess; by the middle of the class you will know the answer, and the reason. By investments, today, we mean everything the bank buys with its spare money, apart from its loans. That is mostly government and company bonds, but also shares and mutual fund units. So the cupboard holds more than bonds. Where an investment sits decides two things: how often its price is checked, and whether a fall in that price cuts this year's profit. On the day it buys, the bank decides and records which bucket each security goes into. The choice depends on what it plans to do with it. Bucket one is Held to Maturity, HTM. The plan is to keep the bond till it matures, and simply collect its interest. Think of a fixed deposit you never break. You don't care what it would fetch today, because you are not selling it. Bucket two is Available for Sale, AFS. The plan is to collect the interest, but to sell if a good price comes along. Bucket three is Fair Value Through Profit and Loss, FVTPL. Fair value simply means today's market price, and through profit and loss means every change in it goes straight into profit. This bucket takes everything that does not fit the first two, such as most shares and mutual fund units. And inside bucket three sits a small drawer called Held for Trading, HFT. Meera's bonds are here, because she buys them to sell quickly. So, by plan: one bucket to keep, one to keep or sell, and one for everything else, with a drawer inside for quick trading. The plan alone is not enough for the first two buckets, though. A bond must also pass a test called SPPI. SPPI stands for Solely Payments of Principal and Interest. The bank checks this by reading what the security promises to pay. The test asks one plain question: does it only pay interest, and then return the money lent? An ordinary bond passes. A share fails, because its dividend can change and it never promises your money back. So a share never sits in Held to Maturity. Most shares go into FVTPL. Your turn. A convertible bond can be turned into shares later. Can it go into Held to Maturity? No. Because it can become shares, it does not promise only interest and principal, so it fails the test. It goes to FVTPL. So the bucket decides two things: how often the price is checked, and where any rise or fall is written. Held to Maturity is the slowest. Its bonds stay at cost, which is the price paid. Market price changes are not booked at all, because the bank is not planning to sell. And because these bonds are meant to be kept, selling them is limited. In a year, the bank may sell at most five per cent without RBI's approval. Five per cent of what? Of the opening carrying value. That is simply what the HTM bonds stand at in the books on the first day of the year. Since they are kept at cost, that is close to what the bank paid for them. Let's put a number on it. The opening carrying value is twelve thousand crore. How much can the bank sell this year without asking RBI? Six hundred crore. Twelve thousand times five per cent. Notice the limit is on selling, not on holding. Today there is no cap on how much a bank may keep in HTM. Older books say HTM can be at most twenty-five per cent of investments. That cap went in April twenty twenty-four. Next, Available for Sale. It is checked at market price at least every quarter, but the rise or fall does not touch profit. It is written in a separate account called the AFS Reserve. So if AFS bonds fall in a quarter, profit is untouched; only this reserve shrinks. When an AFS bond is finally sold, its gain or loss leaves that reserve and goes into profit. Then FVTPL. It too is checked at least every quarter, but here every rise or fall goes straight into profit. Last, the HFT drawer. It belongs to FVTPL, but because it is traded every day, it is checked every day, and the change goes straight into profit. That is why Meera's loss showed up in the bank's books by noon. Put together, HTM is never checked at market price. AFS and FVTPL are checked at least every quarter, and the HFT drawer every day. And a change in AFS waits in its reserve, while a change in FVTPL or HFT goes straight to profit. Test yourself. An AFS bond and an HFT bond each fall one crore this quarter. Where does each fall go? The AFS fall goes to the AFS Reserve, so profit is untouched. The HFT fall hits profit straight away. Now you can answer the April question yourself. The same fall hits profit in one bucket, waits in a reserve in another, and in HTM is not counted at all. So a bank that could move bonds freely would move its falling bonds into HTM, where the fall disappears from view. Its profit would look better than it is. That is why the answer is no. A move needs the Board's approval and RBI's prior approval, and it is allowed only rarely, when the bank's business truly changes. Now look again at HFT, the only place where every fall hits profit, every single day. If a fall is bigger than the profit, what takes the hit? The bank's own capital. So RBI makes the bank keep capital ready for that drawer, and the drawer has a name. It is called the trading book. Since April twenty twenty-four, the trading book is the HFT drawer alone. If an option says the trading book is HFT plus AFS, that is the old rule. The capital kept for the bonds and shares in that drawer is called the capital charge for market risk. That is how the buckets work, and why the trading drawer has capital behind it. Now some exam cards: short facts the exam likes to ask around these same buckets. All of today's rules are as on thirty-one December twenty twenty-six, the date your exam follows. Card one: the rulebook. These bucket rules began in April twenty twenty-four. RBI now keeps them in the Investment Portfolio Directions of twenty twenty-five. And whichever bucket a security sits in, it sits there electronically, in demat form, never as a paper certificate. Card two: HTM sales that are not counted in the five per cent. They are sales where the bank was pushed, rather than choosing to sell. For example, RBI or the government buying bonds back, or a sale after a bond's rating is cut, when holding on has become risky. Card three: where the profit goes when an HTM bond is sold. The bank may sell, but it cannot spend that gain freely. Say the bank sells HTM bonds at a ten crore gain. First, the gain counts in this year's profit, and tax is paid on it. Next, the law makes every bank set aside a share of its profit each year, in what is called the Statutory Reserve. So part of the ten crore goes there. What is left moves to the Capital Reserve. HTM bonds were meant to be kept, so their gain is locked away too. Think of it as a locked box, kept apart from the profit the bank can pay out as dividend. Card four: one exception to the SPPI rule. A share fails the test, so it normally goes to FVTPL. But if the bank means to keep a share for years, not to trade it, RBI lets it choose AFS on the day it buys. That choice can never be undone. When such a share is sold, its gain or loss leaves the AFS Reserve for the Capital Reserve, the locked box, not profit. So inside AFS, a bond's gain ends in profit, and a long-term share's gain ends in the Capital Reserve. Card five: InvITs and REITs, infrastructure and real estate investment trusts, which own things like toll roads and office buildings. Their units sit in FVTPL. Since September twenty twenty-six, listed units take the exchange price, and other units the value the trust declares. If a trust declares no value, or its units hardly ever trade, each unit counts as one rupee, so it cannot be overstated. Card six: forex and gold. A dollar held in the dealing room and a dollar held in a branch fall together when the rupee moves. So for forex and gold, RBI asks for capital against every position in the whole bank, not just in the trading drawer. Card seven: how capital for the drawer's bonds is worked out. It has two parts: one for specific risk, one issuer's own trouble, and one for general market risk. For the general part, India uses the Standardised Duration Method. You may see a Maturity Method in an option; India does not use it. Its details, fifteen time bands in three zones, with their figures, are in the Basel capital lessons of Module B and in your notes.
+```
+
+## part_2.mp3 · Exam cards + Close (N095–N113) (1 turns, 1889 chars)
+
+**1. Teacher** (N095–N113)
+```
+RBI has also issued new market-risk rules that start on one April twenty twenty-seven. They come after your exam's cut-off of thirty-one December twenty twenty-six, and they keep this same method anyway. Card eight: the Investment Fluctuation Reserve, IFR. Banks used to build it out of profits, as a cushion for falls in AFS and HFT bonds. From eighteen May twenty twenty-six, commercial banks stopped keeping it. So did Local Area Banks, small private banks that serve a few districts. The money already in it was not lost. It moved to the bank's other reserves directly, without passing through that year's profit. Smaller kinds of bank still keep it: Small Finance Banks, Payments Banks, co-operative banks and Regional Rural Banks. So an option saying a commercial bank must build IFR today is the old rule. One check on the cards. A bank sells HTM bonds at a profit. After tax and the Statutory Reserve, where does the rest go? To the Capital Reserve, the locked box, not into profit the bank can pay out. Now say three things to yourself: the three buckets, where a fall in each one goes, and what the trading book is. Pause me if you need longer. Here is how I would say it. Keep is HTM, at cost. Keep or sell is AFS, into its reserve. Everything else is FVTPL, into profit. A fall in HTM is not booked, a fall in AFS waits in its reserve, and a fall in FVTPL or HFT hits profit. And the trading book is the HFT drawer alone, with capital kept ready behind it. For homework, one HTM sum. South Bank's opening HTM carrying value is eight thousand crore. This year it has already sold three hundred crore of HTM bonds, none of them excluded sales. How much more can it sell this year without RBI's approval? Next class opens with the answer. That's every bond in its bucket, and the capital behind the trading drawer. Enjoy the evening; next class, the bank starts using derivatives.
 ```
 
 ## Line order (for the edit)
-- N001: A question before we start. Can a bank move its bonds from one account
-- N002: Keep your guess. By the middle of the class, you will know the answer 
-- N003: Nice to see you again, everyone.
-- N004: Last class we watched Meera's trading desk; today we open the cupboard
-- N005: Before we open it, one look back at how the bank buys.
-- N006: Last class's homework: brokered deals of four thousand crore in a year
-- N007: Two hundred crore, which is five per cent of four thousand.
-- N008: That rule was about buying: it stops the desk leaning on one middleman
-- N009: Today is about what happens after the bank buys: where each investment
-- N010: By investments, we mean everything the bank buys to hold or to trade: 
-- N011: Where an investment sits decides two things: how often it is valued, a
-- N012: These rules began in April twenty twenty-four. RBI now keeps them in o
-- N013: Two ground rules come first. The bank holds its securities only in dem
-- N014: And on the day it buys, the bank decides and records which bucket each
-- N015: The choice depends on what it plans to do.
-- N016: Bucket one is Held to Maturity, HTM. The plan is to keep the bond till
-- N017: Think of a fixed deposit you never break. You don't care what it would
-- N018: Bucket two is Available for Sale, AFS. The plan is to collect interest
-- N019: Bucket three is Fair Value Through Profit and Loss, FVTPL. Fair value 
-- N020: This bucket takes everything that does not fit the first two, like sha
+- N001: Nice to see you again, everyone. Last class we watched Meera's trading
+- N002: First, last class's homework on brokers, the middlemen who bring the b
+- N003: Here it is again. The bank's brokered deals came to four thousand cror
+- N004: Two hundred crore, which is five per cent of four thousand.
+- N005: So brokers bring the bonds in. Today we follow a bond after it arrives
+- N006: So think about this.
+- N007: Can a bank move its bonds from one book to another every April, just t
+- N008: April matters because that is when a bank's financial year begins.
+- N009: Keep your guess; by the middle of the class you will know the answer, 
+- N010: By investments, today, we mean everything the bank buys with its spare
+- N011: That is mostly government and company bonds, but also shares and mutua
+- N012: Where an investment sits decides two things: how often its price is ch
+- N013: On the day it buys, the bank decides and records which bucket each sec
+- N014: The choice depends on what it plans to do with it.
+- N015: Bucket one is Held to Maturity, HTM. The plan is to keep the bond till
+- N016: Think of a fixed deposit you never break. You don't care what it would
+- N017: Bucket two is Available for Sale, AFS. The plan is to collect the inte
+- N018: Bucket three is Fair Value Through Profit and Loss, FVTPL.
+- N019: Fair value simply means today's market price, and through profit and l
+- N020: This bucket takes everything that does not fit the first two, such as 
 - N021: And inside bucket three sits a small drawer called Held for Trading, H
-- N022: So the picture is: keep; keep or sell; everything else; and a trading 
-- N023: For a bond to enter the first two buckets, the plan is not enough. It 
-- N024: SPPI stands for Solely Payments of Principal and Interest.
-- N025: It asks one plain question: does this security only pay interest, and 
-- N026: An ordinary bond passes. A share fails, because its dividends can chan
-- N027: So a share never sits in Held to Maturity. It usually goes into FVTPL.
-- N028: There is one exception, which we will meet in a few minutes.
-- N029: Your turn. A convertible bond can be turned into shares later. Can it 
-- N030: No. Because it can become shares, it fails the SPPI test. It goes to F
-- N031: Now the heart of the lesson. Each bucket values its investments at its
-- N032: Start with HTM. It stays at cost, the price paid.
-- N033: Market price changes are not booked at all, because the bank is not pl
-- N034: Because these bonds are meant to be kept, selling them is limited.
-- N035: In a year, the bank may sell at most five per cent without RBI's appro
-- N036: Five per cent of what?
-- N037: Of the opening carrying value: simply what the HTM bonds stand at in t
+- N022: So, by plan: one bucket to keep, one to keep or sell, and one for ever
+- N023: The plan alone is not enough for the first two buckets, though. A bond
+- N024: SPPI stands for Solely Payments of Principal and Interest. The bank ch
+- N025: The test asks one plain question: does it only pay interest, and then 
+- N026: An ordinary bond passes. A share fails, because its dividend can chang
+- N027: So a share never sits in Held to Maturity. Most shares go into FVTPL.
+- N028: Your turn. A convertible bond can be turned into shares later. Can it 
+- N029: No. Because it can become shares, it does not promise only interest an
+- N030: So the bucket decides two things: how often the price is checked, and 
+- N031: Held to Maturity is the slowest. Its bonds stay at cost, which is the 
+- N032: Market price changes are not booked at all, because the bank is not pl
+- N033: And because these bonds are meant to be kept, selling them is limited.
+- N034: In a year, the bank may sell at most five per cent without RBI's appro
+- N035: Five per cent of what? Of the opening carrying value.
+- N036: That is simply what the HTM bonds stand at in the books on the first d
+- N037: Since they are kept at cost, that is close to what the bank paid for t
 - N038: Let's put a number on it. The opening carrying value is twelve thousan
 - N039: Six hundred crore. Twelve thousand times five per cent.
-- N040: Notice the limit is on selling, not on holding.
-- N041: Older books cap HTM at twenty-five per cent of investments; that cap w
-- N042: Some sales are not counted in the five per cent. For example, when RBI
-- N043: And if the bank sells an HTM bond at a profit? The profit first shows 
-- N044: Next, the law makes every bank set aside a share of its profit each ye
-- N045: What is left of the HTM profit then moves to the Capital Reserve.
-- N046: Think of it as a locked box, kept apart from the year's normal profit.
-- N047: Hold on to that name; it comes back soon.
-- N048: Next, AFS. It is valued at market price at least every quarter. But th
-- N049: It goes into a separate account called the AFS Reserve. So if AFS bond
-- N050: When an AFS bond is finally sold, its gain or loss leaves that reserve
-- N051: Now the exception promised earlier. On the day it buys, a bank may put
-- N052: That choice can never be undone.
-- N053: When such a share is sold, its gain or loss leaves the AFS Reserve and
-- N054: Then FVTPL. It is also valued at least every quarter, but here every g
-- N055: Last, the HFT drawer. It belongs to FVTPL, but because it is traded ev
-- N056: That is why Meera's loss showed up in the bank's books by noon.
-- N057: So, three speeds and two destinations. HTM is never revalued. AFS and 
-- N058: And the destinations: an AFS change goes to its reserve; an FVTPL or H
-- N059: Test yourself. An AFS bond and an HFT bond each fall one crore this qu
-- N060: The AFS fall goes to the AFS Reserve, so profit is untouched. The HFT 
-- N061: Now, with the speeds and destinations clear, back to our opening quest
-- N062: A fall can hide in a reserve in one bucket and hit profit in another, 
-- N063: So the answer is no.
-- N064: A move needs the Board's approval and RBI's prior approval, and it is 
-- N065: Before we leave the buckets, one side note on FVTPL.
-- N066: Units of InvITs and REITs, infrastructure and real estate investment t
-- N067: These trusts own things like toll roads and office buildings. Listed u
-- N068: If a trust declares no value, or its units hardly ever trade, each uni
-- N069: Of all the buckets, only the HFT drawer feels price falls in profit ev
-- N070: This also answers the question last class ended on: what absorbs the t
-- N071: The bank's own capital, kept aside for this drawer.
-- N072: RBI's name for that drawer is the trading book.
-- N073: Since April twenty twenty-four, it is the HFT drawer alone. Older book
-- N074: The capital kept for its bonds and shares is the capital charge for ma
-- N075: Forex and gold are different.
-- N076: A currency or gold position anywhere in the bank moves with the same m
-- N077: The charge on a bond has two parts, for the two reasons its price can 
-- N078: For the general part, RBI prescribes one method, the Standardised Dura
-- N079: You worked that method's sums in the Basel capital lessons of Module B
-- N080: Bonds are sorted into fifteen time bands, in three zones by time left.
-- N081: Where a long and a short cancel, a slice of capital is still kept.
-- N082: Inside one band, that slice is five per cent, the vertical disallowanc
-- N083: One more thing about those AFS and HFT price falls. For years, banks k
-- N084: It was built out of profits. From eighteen May twenty twenty-six, comm
-- N085: Nor do Local Area Banks, small private banks serving a few districts.
-- N086: The money already in it moves to the bank's other reserves directly, w
-- N087: But some kinds of bank still keep IFR: Small Finance Banks, Payments B
-- N088: Check yourself. On thirty-one December twenty twenty-six, must a Small
-- N089: The Small Finance Bank, yes. The commercial bank, no. So an option say
-- N090: One word on dates. Your exam follows the rules in force on thirty-one 
-- N091: RBI has issued new market-risk rules that start on one April twenty tw
-- N092: They keep the duration method, so today's method stays useful.
-- N093: A new officer at South Bank asks you three things: the three buckets, 
-- N094: Answer her first.
-- N095: Here is how I would answer. Keep is HTM, at cost. Keep or sell is AFS,
-- N096: The trading book is the HFT drawer alone, and it needs capital by the 
-- N097: And IFR stays only with Small Finance, Payments, co-operative and Regi
-- N098: For homework, one HTM sum. South Bank's opening HTM carrying value is 
-- N099: This year it has already sold three hundred crore of HTM bonds, none o
-- N100: How much more can it sell this year without RBI's approval? Next class
-- N102: That's every bond in its bucket, and the capital behind the trading dr
+- N040: Notice the limit is on selling, not on holding. Today there is no cap 
+- N041: Older books say HTM can be at most twenty-five per cent of investments
+- N042: Next, Available for Sale. It is checked at market price at least every
+- N043: It is written in a separate account called the AFS Reserve.
+- N044: So if AFS bonds fall in a quarter, profit is untouched; only this rese
+- N045: When an AFS bond is finally sold, its gain or loss leaves that reserve
+- N046: Then FVTPL. It too is checked at least every quarter, but here every r
+- N047: Last, the HFT drawer.
+- N048: It belongs to FVTPL, but because it is traded every day, it is checked
+- N049: That is why Meera's loss showed up in the bank's books by noon.
+- N050: Put together, HTM is never checked at market price. AFS and FVTPL are 
+- N051: And a change in AFS waits in its reserve, while a change in FVTPL or H
+- N052: Test yourself. An AFS bond and an HFT bond each fall one crore this qu
+- N053: The AFS fall goes to the AFS Reserve, so profit is untouched. The HFT 
+- N054: Now you can answer the April question yourself.
+- N055: The same fall hits profit in one bucket, waits in a reserve in another
+- N056: So a bank that could move bonds freely would move its falling bonds in
+- N057: Its profit would look better than it is.
+- N058: That is why the answer is no.
+- N059: A move needs the Board's approval and RBI's prior approval, and it is 
+- N060: Now look again at HFT, the only place where every fall hits profit, ev
+- N061: If a fall is bigger than the profit, what takes the hit?
+- N062: The bank's own capital.
+- N063: So RBI makes the bank keep capital ready for that drawer, and the draw
+- N064: It is called the trading book. Since April twenty twenty-four, the tra
+- N065: If an option says the trading book is HFT plus AFS, that is the old ru
+- N066: The capital kept for the bonds and shares in that drawer is called the
+- N067: That is how the buckets work, and why the trading drawer has capital b
+- N068: Now some exam cards: short facts the exam likes to ask around these sa
+- N069: All of today's rules are as on thirty-one December twenty twenty-six, 
+- N070: Card one: the rulebook. These bucket rules began in April twenty twent
+- N071: And whichever bucket a security sits in, it sits there electronically,
+- N072: Card two: HTM sales that are not counted in the five per cent.
+- N073: They are sales where the bank was pushed, rather than choosing to sell
+- N074: For example, RBI or the government buying bonds back, or a sale after 
+- N075: Card three: where the profit goes when an HTM bond is sold. The bank m
+- N076: Say the bank sells HTM bonds at a ten crore gain. First, the gain coun
+- N077: Next, the law makes every bank set aside a share of its profit each ye
+- N078: So part of the ten crore goes there.
+- N079: What is left moves to the Capital Reserve. HTM bonds were meant to be 
+- N080: Think of it as a locked box, kept apart from the profit the bank can p
+- N081: Card four: one exception to the SPPI rule. A share fails the test, so 
+- N082: But if the bank means to keep a share for years, not to trade it, RBI 
+- N083: That choice can never be undone.
+- N084: When such a share is sold, its gain or loss leaves the AFS Reserve for
+- N085: So inside AFS, a bond's gain ends in profit, and a long-term share's g
+- N086: Card five: InvITs and REITs, infrastructure and real estate investment
+- N087: Since September twenty twenty-six, listed units take the exchange pric
+- N088: If a trust declares no value, or its units hardly ever trade, each uni
+- N089: Card six: forex and gold. A dollar held in the dealing room and a doll
+- N090: So for forex and gold, RBI asks for capital against every position in 
+- N091: Card seven: how capital for the drawer's bonds is worked out.
+- N092: It has two parts: one for specific risk, one issuer's own trouble, and
+- N093: For the general part, India uses the Standardised Duration Method. You
+- N094: Its details, fifteen time bands in three zones, with their figures, ar
+- N095: RBI has also issued new market-risk rules that start on one April twen
+- N096: They come after your exam's cut-off of thirty-one December twenty twen
+- N097: Card eight: the Investment Fluctuation Reserve, IFR. Banks used to bui
+- N098: From eighteen May twenty twenty-six, commercial banks stopped keeping 
+- N099: The money already in it was not lost. It moved to the bank's other res
+- N100: Smaller kinds of bank still keep it: Small Finance Banks, Payments Ban
+- N101: So an option saying a commercial bank must build IFR today is the old 
+- N102: One check on the cards. A bank sells HTM bonds at a profit. After tax 
+- N103: To the Capital Reserve, the locked box, not into profit the bank can p
+- N104: Now say three things to yourself: the three buckets, where a fall in e
+- N105: Pause me if you need longer.
+- N106: Here is how I would say it. Keep is HTM, at cost.
+- N107: Keep or sell is AFS, into its reserve. Everything else is FVTPL, into 
+- N108: A fall in HTM is not booked, a fall in AFS waits in its reserve, and a
+- N109: And the trading book is the HFT drawer alone, with capital kept ready 
+- N110: For homework, one HTM sum. South Bank's opening HTM carrying value is 
+- N111: This year it has already sold three hundred crore of HTM bonds, none o
+- N112: How much more can it sell this year without RBI's approval? Next class
+- N113: That's every bond in its bucket, and the capital behind the trading dr
