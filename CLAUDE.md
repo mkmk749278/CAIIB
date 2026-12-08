@@ -56,6 +56,11 @@ Never a new loose doc.
     "Read NARRATION_START_HERE.md and do it for lesson C08"; then `tools/gemini/pull_inbox.py C08`,
     `tools/gemini/narration_check.py C08`, agent listener on the blind P / Q files, owner's Gemini on the same, content
     review of the Gemini draft. If it wins or ties, Gemini drafts the plain-words / listener pass for the other lessons.
+    **Owner rule (2026-12-08, after g2): "You do all the work; take review from Gemini to refine it further only."**
+    Claude writes and fixes every script (the listener / plain-words pass included); Gemini is a reviewer only (the
+    owner's fresh-Gemini listener on the spoken-text file, Drive `_gemini/narration/`). No more Gemini drafting rounds.
+    **C08 g3 (Claude, on the g2 base) written 2026-12-08: `C/C08/script_class.md` (c3.1 kept as `script_class_c3.md`);
+    reviews pending: agent listener `listener_C08_g3.md`, content `review_g3.md`, owner's Gemini on `C08_lesson_g3.txt`.**
     **Result g2 (2026-12-08): clean g2 wins narrowly** (Gemini's final save doubled lines: always run
     `tools/gemini/dedupe_draft.py <ID>` after `pull_inbox.py`; agent listener g2 6.5/5.5 vs ours 6/5; `review_g2.md`
     ADOPT WITH FIXES 0 H / 3 M, broader than ours). Gemini's own loop stalls at flow 6: the remaining faults are
