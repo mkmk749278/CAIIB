@@ -665,6 +665,11 @@ about its own work, so the owner's eye on the render decides.
   trial also shows whether Gemini can do the rewrite pass for us. Judge: listener scores on both, content review of
   Gemini's facts; if Gemini's draft needs less fixing than our own rewrite, use it for the pass.
 
+- **2026-12-08 · Character names (owner asked "when are we using Muslim names?"; chose "keep a natural mix").** Audit:
+  Farhan (Mid-Office, C07–D01b), Imran (forex dealer, C07), Mr. Iqbal (customer, C09–C09b), Thomas (exporter, C09b);
+  the rest Hindu / South Indian. All in neutral or positive roles; every rule-breaker in the stories is unnamed. Rule
+  added to lesson_spec "Voice and words" and the Gemini narration skill.
+
 ## 8. Drive: where media lives (2026-11-19)
 - **Why**: git is for text that changes and gets reviewed. Audio, renders and PDFs are big, binary and replaced
   whole; in git they bloat every clone forever. Cloud containers are wiped, so media must live somewhere durable that

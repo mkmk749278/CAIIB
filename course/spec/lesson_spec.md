@@ -134,6 +134,10 @@ which read the script **with** its cue sheet, scored 8. So:
   thoughts aloud ("some of you… others…"). Plain, warm Indian English for a bank officer studying after work on a
   phone. Talk to one person.
 - Each script header lists its `greeting` and `goodbye`; check the module's other scripts so none repeats.
+- **Names (owner, 2026-12-08: "keep a natural mix")**: characters carry India's ordinary mix of names: Hindu, Muslim,
+  Christian, Sikh, North and South (South Indian names a little more often, for the audience). Never tie a religion,
+  region or gender to a role, a mistake, a fault or a villain: whoever breaks a rule in a story is unnamed or a company.
+  Keep a person's role fixed across lessons (South Bank: Meera G-sec dealer, Farhan Mid-Office, Imran forex dealer).
 - Money in the deal's currency: trade, LC, export and import lessons in US dollars; rupee lessons in rupees.
 - One idea per sentence; a short line, then a longer one; nothing over 25 words.
 - Explain once, then recap with a picture; never re-explain the same thing from scratch.
