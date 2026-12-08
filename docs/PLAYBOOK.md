@@ -665,6 +665,16 @@ about its own work, so the owner's eye on the render decides.
   trial also shows whether Gemini can do the rewrite pass for us. Judge: listener scores on both, content review of
   Gemini's facts; if Gemini's draft needs less fixing than our own rewrite, use it for the pass.
 
+  **Result (2026-12-08, g1, blind P = Gemini, Q = our C08 c3.1):** a tie on the ear, Gemini broader on content.
+  Agent listener P 6 / 5 / exam 7, Q 6 / 5 / exam 8; owner's Gemini P 5.5 / 4.5 / 6.5, Q 5 / 4 / 6.5 (clarity / flow /
+  exam). Content review `review_g1.md` ADOPT WITH FIXES (1 H: hedge outcome, receivable +₹7,500 offsets the futures
+  loss; 7 M): no fact against the sheet, every sum right, homework chain both sides, every short form expanded (ours
+  fails 10), about 12 testable rows spoken that ours lacks; ours keeps the book OTC-vs-exchange rows, basis and lot
+  rounding. Effort: about 20 edits to the Gemini draft vs 50–70 % of our lines. **Both readers named the same faults
+  in both versions:** an opening homework unrelated to the lesson's promise, dense multi-number lines, a run of rule
+  cards after "the story is done", time-of-day scene lines, pauses that repeat the last line. Lesson: Gemini drafts at
+  our content level for a fraction of the cost; neither author reaches the 8+ ear gate without a listener-led fix pass,
+  so the gain is in the drafting, not the gate. Files `course/bfm/C/C08/gemini_g1/`.
 - **2026-12-08 · Character names (owner asked "when are we using Muslim names?"; chose "keep a natural mix").** Audit:
   Farhan (Mid-Office, C07–D01b), Imran (forex dealer, C07), Mr. Iqbal (customer, C09–C09b), Thomas (exporter, C09b);
   the rest Hindu / South Indian. All in neutral or positive roles; every rule-breaker in the stories is unnamed. Rule

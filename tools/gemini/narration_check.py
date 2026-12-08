@@ -44,10 +44,14 @@ def main(lid):
         if not f.exists():
             print(f"MISSING {f.relative_to(ROOT)}")
             continue
-        t = f.read_text(encoding="utf-8-sig").replace("\r\n", "\n")
+        t = f.read_text(encoding="utf-8-sig").replace("\r\n", "\n").replace("\r", "").replace("\u00a0", " ")
         if k == "script_class":
             t = unglue(t)
             t = re.sub(r"\n(?=N\d{3}[a-z]? · )", "\n\n", t)  # each N line its own paragraph
+            # Docs exports drop markdown: restore "## " headings and the header/body "---" line
+            t = re.sub(r"^(?!## )((Warm-up|Opening|Chapter \d+ ·|Exam cards|Close)(?=\s|$)[^\n]*)$", r"\n## \1\n", t, flags=re.M)
+            if "\n---\n" not in t:
+                t = re.sub(r"\n(?=\n?## )", "\n\n---\n", t, count=1)
             t = re.sub(r"\n{3,}", "\n\n", t)
         (trial / f"{k}.md").write_text(t.strip() + "\n", encoding="utf-8")
     script = trial / "script_class.md"

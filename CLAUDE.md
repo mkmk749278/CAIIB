@@ -56,6 +56,9 @@ Never a new loose doc.
     "Read NARRATION_START_HERE.md and do it for lesson C08"; then `tools/gemini/pull_inbox.py C08`,
     `tools/gemini/narration_check.py C08`, agent listener on the blind P / Q files, owner's Gemini on the same, content
     review of the Gemini draft. If it wins or ties, Gemini drafts the plain-words / listener pass for the other lessons.
+    **Result g1: tie on the ear** (agent P 6/5, Q 6/5; owner's Gemini P 5.5/4.5, Q 5/4; P = Gemini), Gemini broader on
+    content (`review_g1.md` ADOPT WITH FIXES, ~20 edits vs 50–70 % rewrite of ours). Next: C08 g2 = Gemini draft + H1/M1
+    fixes + the listeners' flow fixes, re-listen to 8+.
 - **Course plan v4 (2026-11-21): 79 videos.** All 17 proposed splits adopted with "b" ids (no renumbering): A11b, A15b,
   A16b, A19c; B04b, B07b, B09b, B11b, B14b; C01b, C02b, C04b, C08b, C09b; D01b, D06b, D07b. Each one's plan is in
   its module's plans file. No "partial" rows left in `coverage.csv`.
