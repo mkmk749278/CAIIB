@@ -655,6 +655,16 @@ about its own work, so the owner's eye on the render decides.
   method, IFR). Wording fixes no longer moved the score. Owner chose a labelled exam-cards segment after the story over
   another split, a lower gate or more rewriting. Rule in lesson_spec "Heard, not read".
 
+- **2026-12-08 · Gemini narration trial, C08 (owner: "can Gemini make our narrations at this level… create a skill, try
+  with C08").** Skill `tools/gemini/skills/caiib-lesson-narration/SKILL.md` (the Dec 2026 standard: one story question,
+  bridges, no word before its meaning, exam cards, plain words, no template phrases, a listener self-pass). Pack
+  `tools/gemini/make_narration_pack.py <ID> --push` → Drive `_gemini/narration/` (fact sheet, plan, neighbours' homework
+  and goodbye, C07 as the format example; blind: our own script and greeting row left out). Check:
+  `pull_inbox.py <ID>` → `narration_check.py <ID>` (gates, then blind listener files P / Q for ours and Gemini's).
+  Why C08: locked before the plain-words and heard-not-read rules (fails plain_check with 10 short forms), so the
+  trial also shows whether Gemini can do the rewrite pass for us. Judge: listener scores on both, content review of
+  Gemini's facts; if Gemini's draft needs less fixing than our own rewrite, use it for the pass.
+
 ## 8. Drive: where media lives (2026-11-19)
 - **Why**: git is for text that changes and gets reviewed. Audio, renders and PDFs are big, binary and replaced
   whole; in git they bloat every clone forever. Cloud containers are wiped, so media must live somewhere durable that

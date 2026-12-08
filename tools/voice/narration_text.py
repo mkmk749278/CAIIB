@@ -17,7 +17,9 @@ PROMPT = ROOT / "course" / "spec" / "listener_review_prompt.md"
 
 
 def narration(lesson):
-    hits = list((ROOT / "course" / "bfm").glob(f"*/{lesson}/voice_class.md"))
+    d = pathlib.Path(lesson)
+    hits = [d / "voice_class.md"] if (d / "voice_class.md").exists() else \
+        list((ROOT / "course" / "bfm").glob(f"*/{lesson}/voice_class.md"))  # an ID, or a folder (trial drafts)
     if not hits:
         sys.exit(f"no voice_class.md for {lesson} (build it with tools/video/voice_blocks.py first)")
     md = hits[0].read_text(encoding="utf-8")
@@ -62,6 +64,7 @@ def main(argv):
     out.mkdir(parents=True, exist_ok=True)
     for lesson in ids:
         body = narration(lesson)
+        lesson = pathlib.Path(lesson).name  # a folder path names the file by its last part
         head = prompt_text().replace("[LESSON]", lesson) + "\n\n" if with_prompt else ""
         f = out / f"{lesson}_narration.txt"
         f.write_text(f"{head}{lesson} narration, exactly as spoken (pauses marked in brackets; the voice does not say them):\n\n{body}\n", encoding="utf-8")
