@@ -1,5 +1,5 @@
 # C07b · "Every bond in its bucket, and the capital behind the trading book" · CLASS EDITION (script c7, with cue sheet)
-* Status: **c7 DRAFT (2026-12-08).** c7 = c6.1 with an **exam-cards segment** (owner, 2026-12-08: "Exam-cards segment", after the listener reviews held at clarity 7 / flow 6): the story (homework → April question → three buckets → SPPI → speeds and destinations → the April answer → trading book and capital) carries the main ideas; eight labelled cards follow: the rulebook and demat; HTM sales not counted; where HTM sale profit goes; the long-term AFS share (the SPPI exception); InvIT / REIT; forex and gold; the duration method (idea only, figures on screen, sums in B07; the 2027 rules); IFR. Rule date once, at the cards. Recall now asks buckets, destinations, trading book. c6.1 was: c6.1 = c6 plus listener_C07b_c6 (clarity 7, flow 6): "keep the broker five per cent apart"; the long-term AFS share said as an exception to SPPI (no contradiction); the HTM profit route "may sell, cannot spend freely", Capital Reserve kept from dividends; excluded sales = "pushed, not choosing"; FVTPL name unpacked; InvIT / REIT as "the tricky ones to price"; capital turn from the HFT daily hit; forex and gold as "one exception"; duration: "just the idea", rice-shop recall for short, horizontal said in full (30 or 40 inside a zone, 40 neighbouring, 100 shortest-longest); Maturity Method as an option to reject; fewer signposts; "older books" once; convertible hold 6 s; homework ends "next class opens with the answer". c6 was: c6 is a restructure (c5.1 kept as `script_class_c5.md`) after the owner's Gemini listener review of c5 (`listener_gemini_c5.md`: clarity 6, flow 5) and listener_C07b_c5: one warm-up, not two (homework first, tied to how bonds arrive, then the April question with "April = start of the financial year"); "investments" said as "not loans, more than bonds"; SPPI said as reading what the security promises, no dangling "exception in a few minutes"; carrying value tied to cost; the 25 % trap after "no cap today"; why some HTM sales are not counted (sales the bank did not set out to make); HTM profit followed as one rupee in three steps; the long-term AFS share told as "a special kind of share" with a one-line contrast; InvIT / REIT moved inside FVTPL valuation (no side note); the April answer now says why: falling bonds would be moved into HTM, where the fall disappears; capital bridged from C07's closing question; specific / general named; the duration skeleton told with one long-and-short example (vertical 5 %, horizontal 30–40 % to 100 %); the 2027 line after the method; IFR framed as "the cushion older books mention", money moved not lost; the redundant SFB check dropped; retell 10 s with "pause me". Nothing testable dropped. c5.1 history: see `script_class_c5.md`.
+* Status: **c7.1 DRAFT (2026-12-08).** c7.1 = c7 plus listener_C07b_c7 (clarity 7, flow 6; story part "8 or 9", cards a list): broker homework restated, 8 s; capital turn without relying on last class; "story" said once; cards introduced as "facts the exam asks around these same buckets"; HTM profit route with a ₹10 crore example and its reason; excluded sales reason; forex / gold "capital against every position"; card seven cut to the idea (figures on screen and in B07); 2027 line says "after the cut-off"; one check on the cards (HTM profit → Capital Reserve); recall answers in the order asked. c7 was: c7 = c6.1 with an **exam-cards segment** (owner, 2026-12-08: "Exam-cards segment", after the listener reviews held at clarity 7 / flow 6): the story (homework → April question → three buckets → SPPI → speeds and destinations → the April answer → trading book and capital) carries the main ideas; eight labelled cards follow: the rulebook and demat; HTM sales not counted; where HTM sale profit goes; the long-term AFS share (the SPPI exception); InvIT / REIT; forex and gold; the duration method (idea only, figures on screen, sums in B07; the 2027 rules); IFR. Rule date once, at the cards. Recall now asks buckets, destinations, trading book. c6.1 was: c6.1 = c6 plus listener_C07b_c6 (clarity 7, flow 6): "keep the broker five per cent apart"; the long-term AFS share said as an exception to SPPI (no contradiction); the HTM profit route "may sell, cannot spend freely", Capital Reserve kept from dividends; excluded sales = "pushed, not choosing"; FVTPL name unpacked; InvIT / REIT as "the tricky ones to price"; capital turn from the HFT daily hit; forex and gold as "one exception"; duration: "just the idea", rice-shop recall for short, horizontal said in full (30 or 40 inside a zone, 40 neighbouring, 100 shortest-longest); Maturity Method as an option to reject; fewer signposts; "older books" once; convertible hold 6 s; homework ends "next class opens with the answer". c6 was: c6 is a restructure (c5.1 kept as `script_class_c5.md`) after the owner's Gemini listener review of c5 (`listener_gemini_c5.md`: clarity 6, flow 5) and listener_C07b_c5: one warm-up, not two (homework first, tied to how bonds arrive, then the April question with "April = start of the financial year"); "investments" said as "not loans, more than bonds"; SPPI said as reading what the security promises, no dangling "exception in a few minutes"; carrying value tied to cost; the 25 % trap after "no cap today"; why some HTM sales are not counted (sales the bank did not set out to make); HTM profit followed as one rupee in three steps; the long-term AFS share told as "a special kind of share" with a one-line contrast; InvIT / REIT moved inside FVTPL valuation (no side note); the April answer now says why: falling bonds would be moved into HTM, where the fall disappears; capital bridged from C07's closing question; specific / general named; the duration skeleton told with one long-and-short example (vertical 5 %, horizontal 30–40 % to 100 %); the 2027 line after the method; IFR framed as "the cushion older books mention", money moved not lost; the redundant SFB check dropped; retell 10 s with "pause me". Nothing testable dropped. c5.1 history: see `script_class_c5.md`.
 * Plan: course/bfm/C/plans_C.md §C07b. Course order v5: C07 → C07b → C08. C08's warm-up answers this lesson's homework (HTM: ₹8,000 cr × 5 % = ₹400 cr, less ₹300 cr sold = ₹100 cr; owner 2026-12-08 chose a homework on today's topic) and its opening is the exporter and the bank.
 * Syllabus: C2.3 (investment classification, valuation and IFR, as placed in the plan); C5.2 market-risk capital (duration method and disallowances).
 * Facts: `research/bfm/facts/C5.1-C5.3_C07.md` rows F11, F15, F20, F22–F34 (the shared C07 sheet). Sums: `numericals.md`. Practice: `practice.md`. Map nodes: `map_nodes.md`.
@@ -22,12 +22,12 @@ N001 · [warmly] Nice to see you again, everyone. Last class we watched Meera's 
 
 N002 · First, last class's homework on brokers, the middlemen who bring the bank many of its bonds.
 
-N003 · The bank's brokered deals came to four thousand crore in a year. What is the most one ordinary broker may get?
-> 1 C: card "Brokered deals ₹4,000 cr · one broker at most?" · H: 5 s
+N003 · Here it is again. The bank's brokered deals came to four thousand crore in a year. What is the most one ordinary broker may get?
+> 1 C: card "Brokered deals ₹4,000 cr · one broker at most?" · H: 8 s
 
 N004 · Two hundred crore, which is five per cent of four thousand.
 
-N005 · Today is about what happens once a bond arrives: which book it goes into, and why that matters.
+N005 · So brokers bring the bonds in. Today we follow a bond after it arrives: which shelf it goes on, and why the shelf matters.
 > 1 S: camera pulls back from Meera's desk to a big cupboard
 
 N006 · So think about this.
@@ -180,14 +180,14 @@ N059 · A move needs the Board's approval and RBI's prior approval, and it is al
 
 ## Chapter 3 · The trading drawer, and the capital behind it
 
-N060 · One drawer needs a last word: H-F-T, where every fall hits profit, every single day.
+N060 · Now look again at H-F-T, the only place where every fall hits profit, every single day.
 
-N061 · That brings back last class's closing question: if a fall is too big for profit, what absorbs it?
+N061 · If a fall is bigger than the profit, what takes the hit?
 > 1 S: chapter title "3 · The trading drawer and its capital" · 2 S: a loss arrow landing on a cushion "capital"
 
 N062 · The bank's own capital.
 
-N063 · So RBI wants capital kept ready for that drawer, and it gives the drawer a name.
+N063 · So RBI makes the bank keep capital ready for that drawer, and the drawer has a name.
 > 1 S: the HFT drawer glows
 
 N064 · It is called the trading book. Since April twenty twenty-four, the trading book is the H-F-T drawer alone.
@@ -198,40 +198,40 @@ N065 · If an option says the trading book is H-F-T plus A-F-S, that is the old 
 
 N066 · The capital kept for the bonds and shares in that drawer is called the capital charge for market risk.
 
-N067 · So the trading drawer has capital behind it, and that is the end of today's story.
+N067 · That is how the buckets work, and why the trading drawer has capital behind it.
 
 ## Exam cards
 
-N068 · That is the story. Now a few exam cards: short facts the exam asks, which sit beside it.
+N068 · Now some exam cards: short facts the exam likes to ask around these same buckets.
 > 1 S: chapter title "Exam cards" · cards fan out on the notebook page
 
-N069 · Every rule today, in the story and on the cards, is as on thirty-one December twenty twenty-six, the date your exam follows.
+N069 · All of today's rules are as on thirty-one December twenty twenty-six, the date your exam follows.
 > 1 C: card "Your exam: rules as at 31 Dec 2026"
 
 N070 · Card one: the rulebook. These bucket rules began in April twenty twenty-four. RBI now keeps them in the Investment Portfolio Directions of twenty twenty-five.
 > 1 S: chapter title "1 · Three buckets" · 2 C: card "Framework since 1 Apr 2024 · now in the Investment Portfolio Directions 2025" [F27]
 
-N071 · And the bank holds its securities only in demat form, that is, electronically, never as paper certificates.
+N071 · And whichever bucket a security sits in, it sits there electronically, in demat form, never as a paper certificate.
 > 1 C: card "Securities only in demat (electronic) form" [F27]
 
 N072 · Card two: H-T-M sales that are not counted in the five per cent.
 
 N073 · They are sales where the bank was pushed, rather than choosing to sell.
 
-N074 · For example, when RBI or the government buys bonds back from banks, or when a bond is sold after its rating is cut.
+N074 · For example, RBI or the government buying bonds back, or a sale after a bond's rating is cut, when holding on has become risky.
 > 1 C: card "Not counted: RBI market purchases · Government buybacks · issuer calls · non-SLR sales after a downgrade or default · stressed-asset resolution · RBI-permitted · repo is not a sale" [F29]
 
 N075 · Card three: where the profit goes when an H-T-M bond is sold. The bank may sell, but it cannot spend that gain freely.
 > 1 S: a rupee coin moving along three boxes
 
-N076 · First, the profit is counted in this year's accounts, and tax is paid on it.
+N076 · Say the bank sells H-T-M bonds at a ten crore gain. First, the gain counts in this year's profit, and tax is paid on it.
 > 1 N: "HTM sale profit → P&L first" [F29]
 
 N077 · Next, the law makes every bank set aside a share of its profit each year, in what is called the Statutory Reserve.
 
-N078 · Part of the gain goes there.
+N078 · So part of the ten crore goes there.
 
-N079 · What is left moves to the Capital Reserve.
+N079 · What is left moves to the Capital Reserve. H-T-M bonds were meant to be kept, so their gain is locked away too.
 
 N080 · Think of it as a locked box, kept apart from the profit the bank can pay out as dividend.
 > 1 S: a locked box labelled "Capital Reserve"
@@ -259,7 +259,7 @@ N088 · If a trust declares no value, or its units hardly ever trade, each unit 
 
 N089 · Card six: forex and gold. A dollar held in the dealing room and a dollar held in a branch fall together when the rupee moves.
 
-N090 · So for forex and gold, RBI charges capital across the whole bank, not just the trading drawer.
+N090 · So for forex and gold, RBI asks for capital against every position in the whole bank, not just in the trading drawer.
 > 1 C: card "Capital charge for market risk: bonds & shares → trading book · forex & gold → whole bank" [F22, F26]
 
 N091 · Card seven: how capital for the drawer's bonds is worked out.
@@ -269,63 +269,61 @@ N092 · It has two parts: one for specific risk, one issuer's own trouble, and o
 
 N093 · For the general part, India uses the Standardised Duration Method. You may see a Maturity Method in an option; India does not use it.
 
-N094 · The method sorts bonds by how long they have left, into fifteen time bands in three zones.
-
-N095 · Where a long and a short cancel, a slice of capital is still kept.
-> 1 N: "15 bands · 3 zones (≤1 yr · 1–3.6 yrs · >3.6 yrs)" [F22]
-
-N096 · Inside one band, the slice is five per cent, the vertical disallowance.
-
-N097 · Across bands it is bigger, the horizontal disallowance, up to a hundred per cent.
-> 1 C: card "Vertical 5 % (same band)" [F24]
 > 1 C: card "Horizontal: within Z1 40 % · within Z2 / Z3 30 % · neighbouring zones 40 % · Z1 vs Z3 100 %" [F25] · 2 M: node "trading book & capital"
 
-N098 · The full figures are on your screen and in your notes, and the sums are in the Basel capital lessons of Module B.
+N094 · Its details, fifteen time bands in three zones, with their figures, are in the Basel capital lessons of Module B and in your notes.
+> 1 S: a row of fifteen boxes in three coloured zones [F22] · 2 C: card "15 bands · 3 zones · vertical 5 % · horizontal 40 / 30 / 30 / 40 / 100" [F24, F25]
 
-N099 · RBI has also issued new market-risk rules that start on one April twenty twenty-seven.
+N095 · RBI has also issued new market-risk rules that start on one April twenty twenty-seven.
 
-N100 · They keep this duration method, and your exam follows the December rules.
+N096 · They come after your exam's cut-off of thirty-one December twenty twenty-six, and they keep this same method anyway.
 > 1 C: card "Issued, coming 1 Apr 2027: Market Risk Directions 2026 · duration method carries on" [F22, F26]
 
-N101 · Card eight: the Investment Fluctuation Reserve, I-F-R. Banks used to build it out of profits, as a cushion for falls in A-F-S and H-F-T bonds.
+N097 · Card eight: the Investment Fluctuation Reserve, I-F-R. Banks used to build it out of profits, as a cushion for falls in A-F-S and H-F-T bonds.
 > 1 C: card "IFR = Investment Fluctuation Reserve" [F34]
 
-N102 · From eighteen May twenty twenty-six, commercial banks stopped keeping it. So did Local Area Banks, small private banks that serve a few districts.
+N098 · From eighteen May twenty twenty-six, commercial banks stopped keeping it. So did Local Area Banks, small private banks that serve a few districts.
 > 1 C: trap card "'Commercial banks must keep 2 % IFR' ✗ · discontinued from 18 May 2026 ✓" [F34]
 
-N103 · The money already in it was not lost. It moved to the bank's other reserves directly, without passing through that year's profit.
+N099 · The money already in it was not lost. It moved to the bank's other reserves directly, without passing through that year's profit.
 > 1 N: "Old IFR → Statutory Reserve / General Reserve / P&L balance, below the line" [F34] · 2 B: line drawn under "Profit for the year"; arrow goes below it
 
-N104 · Small Finance Banks, Payments Banks, co-operative banks and Regional Rural Banks still keep it.
+N100 · Smaller kinds of bank still keep it: Small Finance Banks, Payments Banks, co-operative banks and Regional Rural Banks.
 
-N105 · So an option saying a commercial bank must build I-F-R today is the old rule.
+N101 · So an option saying a commercial bank must build I-F-R today is the old rule.
+
+N102 · One check on the cards. A bank sells H-T-M bonds at a profit. After tax and the Statutory Reserve, where does the rest go?
+> 1 S: pause card "HTM sale profit → ?" · H: 6 s
+
+N103 · To the Capital Reserve, the locked box, not into profit the bank can pay out.
+> 1 N: "Capital Reserve ✓" [F29]
 > 1 N: "Still keep IFR: Small Finance, Payments, co-operative, Regional Rural Banks" [F34]
 
 ## Close
 
-N106 · Now say three things to yourself: the three buckets, where a fall in each one goes, and what the trading book is.
+N104 · Now say three things to yourself: the three buckets, where a fall in each one goes, and what the trading book is.
 
-N107 · Pause me if you need longer.
+N105 · Pause me if you need longer.
 > 1 S: Mind Map C branch "Investment buckets" with blank twigs · H: 10 s
 
-N108 · Here is how I would say it. Keep is H-T-M, at cost.
+N106 · Here is how I would say it. Keep is H-T-M, at cost.
 
-N109 · Keep or sell is A-F-S, into its reserve. Everything else is F-V-T-P-L, into profit.
+N107 · Keep or sell is A-F-S, into its reserve. Everything else is F-V-T-P-L, into profit.
 > 1 M: twigs light "three buckets · speeds · destinations"
 
-N110 · The trading book is the H-F-T drawer alone, and its capital comes from the duration method.
+N108 · A fall in H-T-M is not booked, a fall in A-F-S waits in its reserve, and a fall in F-V-T-P-L or H-F-T hits profit.
 > 1 M: twig lights "trading book & capital"
 
-N111 · And a fall in H-T-M is not booked, a fall in A-F-S waits in its reserve, and a fall in F-V-T-P-L or H-F-T hits profit.
+N109 · And the trading book is the H-F-T drawer alone, with capital kept ready behind it.
 > 1 M: twig lights "destinations"
 
-N112 · For homework, one H-T-M sum. South Bank's opening H-T-M carrying value is eight thousand crore.
+N110 · For homework, one H-T-M sum. South Bank's opening H-T-M carrying value is eight thousand crore.
 > 1 C: homework card "Opening HTM ₹8,000 cr · already sold ₹300 cr"
 
-N113 · This year it has already sold three hundred crore of H-T-M bonds, none of them excluded sales.
+N111 · This year it has already sold three hundred crore of H-T-M bonds, none of them excluded sales.
 
-N114 · How much more can it sell this year without RBI's approval? Next class opens with the answer.
+N112 · How much more can it sell this year without RBI's approval? Next class opens with the answer.
 > 1 C: homework card adds "→ how much more without RBI approval?"
 
-N115 · [warmly] That's every bond in its bucket, and the capital behind the trading drawer. Enjoy the evening; next class, the bank starts using derivatives.
+N113 · [warmly] That's every bond in its bucket, and the capital behind the trading drawer. Enjoy the evening; next class, the bank starts using derivatives.
 > 1 S: full branch glows; fade out

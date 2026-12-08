@@ -37,34 +37,21 @@ Never a new loose doc.
   to fit in length, don't make it clumsy; don't keep length in mind while writing lessons").** Replaces the 12–15 min
   (2026-11-21) and 18–20 min (2026-12-07) rules. Write for clarity and flow; never cut a reason, bridge or example to
   save time. Split a lesson only where its topics do not belong together (as C07 → C07 + C07b), never for minutes alone.
-- **HANDOFF (2026-12-08, end of session; PR #175 merged, branch `ccr-6638cb9d-8ta5ve`). Resume here.**
-  - **Why:** a real listener (the owner's friend) called the C07 test video clumsy; spoken-text reviews (Claude, Gemini)
-    gave clarity 5, flow 4. Owner: split C07 into two videos (course plan v5 = 80), add a listener half to every review,
-    no length target.
-  - **State: C07 c9 and C07b c5.1 are DRAFTS, not locked.** Content reviews `review_c6.md` (C07) and `review_c2.md`
-    (C07b) said ADOPT WITH FIXES, all fixed. The fresh-agent listener review (`listener_C07_c9.md`,
-    `listener_C07b_c5.md`) is stuck at clarity 7, flow 6–6.5 after five rewrites (gate 8). **Owner chose "wait for
-    Gemini"**: the owner runs `course/bfm/C/C07/narration_C07_c9.txt` and `course/bfm/C/C07b/narration_C07b_c5.txt` in
-    fresh Gemini chats. If Gemini gives 8+, do one fix pass on the points both reviewers share, then lock: re-run gates,
-    `rebuild_class_voice.py course/bfm/C`, `voice_lint.py --fresh`, `sync_narration.sh C07 C07b C08`, re-publish the
-    C07, C07b and C08 voice pages and the combined A+C artifact. If below 8, keep rewriting.
-  - **Open points the last agent reviews raised:** C07: second half still feels like a list (company bonds after
-    CLS; specific / systematic said fast; only transaction exposure used); first two minutes dense (yield, bp, MD, BPV);
-    rule-date line N0xx sits between the question and "To answer it"; ALCO vs Risk Management Committee not
-    distinguished; "capital" vs "total capital"; 3 s quiz holds too short. C07b: last third is add-ons (InvIT note,
-    forex / gold, duration skeleton, IFR, dates); capital recall weak (name general / specific; "long and short cancel";
-    third "five per cent"); HTM profit route as a picture; why some HTM sales are excluded; HTM as the bigger hiding place.
-  - **Decisions made this session:** C07b recalls only the duration-method skeleton; **B07 (Module B, not yet written)
-    must teach the full method and both sums** (15 bands, 3 zones, vertical 5 %, horizontal 40/30/30/40/100, net
-    position in full; trading book = HFT; noted in `course_plan.md` B07 row, `coverage.csv` C5.2). C07b homework = HTM
-    headroom (₹8,000 cr × 5 % − ₹300 cr = ₹100 cr); **C08 c3.1** warm-up N002–N003 answers it (C08 voice page rebuilt, not
-    yet re-published). C07b greeting "Nice to see you again, everyone…"; C07 goodbye "…we open the bank's bond cupboard".
-  - **Tools changed:** `narration_text.py` (spoken text + "(pause N seconds)" from H cues, for listener reviews);
-    `voice_lint.py` fails on line ids in spoken text; `voice_blocks.py` stops on a malformed id (two C07 lines had
-    silently dropped). Script rule learnt: a suffixed line (N012a) must start its own paragraph (blank line before).
-  - **After C07 / C07b lock:** listener pass (both halves) over the other locked A, C and D scripts, worst-flow first,
-    and the plain-words pass (lesson_spec "Heard, not read"). Old copies kept: `C07/script_class_c4|c5|c7.md`,
-    `C07b/script_class_c1|c3.md`.
+- **HANDOFF (2026-12-08, second session; branch `ccr-bbf94300-kg7f3z`). Resume here.**
+  - Owner's Gemini on C07 c9 / C07b c5: clarity 6, flow 4.5 / 5 (saved `listener_gemini_c9.md`, `listener_gemini_c5.md`).
+    Restructure (C07 c10: one afternoon in the treasury; C07b c6) and two fix rounds held the agent listener at 7 / 6,
+    all naming the syllabus extras in the last third. **Owner chose an exam-cards segment** (lesson_spec "Heard, not
+    read"; PLAYBOOK §7, 2026-12-08). **Now: C07 c11.1 and C07b c7.1 DRAFTS** (story carries the main ideas, then 7 / 8
+    labelled cards). Agent listener on c11 / c7: 7 / 6 (exam 8, keep watching 7; story "smooth / 8 or 9", cards "a list");
+    their points fixed in c11.1 / c7.1. **Waiting on the owner's Gemini run** of `course/bfm/C/C07/narration_C07_c11.1.txt`
+    and `course/bfm/C/C07b/narration_C07b_c7.1.txt`. If Gemini gives 7+ with no new structural complaint: content review
+    (fresh agent, diff vs c9 / c5.1: nothing testable lost; C07b now leaves vertical / horizontal figures to the screen and
+    B07), fix, then lock: gates, `rebuild_class_voice.py course/bfm/C`, `voice_lint.py --fresh`, `sync_narration.sh C07
+    C07b C08`, re-publish C07, C07b, C08 voice pages and the combined A+C artifact.
+  - Decisions kept from the first session: B07 teaches the full duration method; C07b homework HTM headroom → C08 c3.1
+    warm-up (C08 page rebuilt, not re-published); old copies `C07/script_class_c4|c5|c7|c9.md`, `C07b/script_class_c1|c3|c5.md`.
+  - After C07 / C07b lock: listener pass over the other locked A, C, D scripts (worst flow first; use exam cards where a
+    lesson bundles extras), and the plain-words pass.
 - **Course plan v4 (2026-11-21): 79 videos.** All 17 proposed splits adopted with "b" ids (no renumbering): A11b, A15b,
   A16b, A19c; B04b, B07b, B09b, B11b, B14b; C01b, C02b, C04b, C08b, C09b; D01b, D06b, D07b. Each one's plan is in
   its module's plans file. No "partial" rows left in `coverage.csv`.
