@@ -56,6 +56,10 @@ Never a new loose doc.
     "Read NARRATION_START_HERE.md and do it for lesson C08"; then `tools/gemini/pull_inbox.py C08`,
     `tools/gemini/narration_check.py C08`, agent listener on the blind P / Q files, owner's Gemini on the same, content
     review of the Gemini draft. If it wins or ties, Gemini drafts the plain-words / listener pass for the other lessons.
+    **Result g2 (2026-12-08): clean g2 wins narrowly** (Gemini's final save doubled lines: always run
+    `tools/gemini/dedupe_draft.py <ID>` after `pull_inbox.py`; agent listener g2 6.5/5.5 vs ours 6/5; `review_g2.md`
+    ADOPT WITH FIXES 0 H / 3 M, broader than ours). Gemini's own loop stalls at flow 6: the remaining faults are
+    structural (PLAYBOOK §7). Next: C08 g3 = g2 + M1–M3 + a structural pass on the listener's points, re-listen to 8+.
     **Result g1: tie on the ear** (agent P 6/5, Q 6/5; owner's Gemini P 5.5/4.5, Q 5/4; P = Gemini), Gemini broader on
     content (`review_g1.md` ADOPT WITH FIXES, ~20 edits vs 50–70 % rewrite of ours). Next: C08 g2 = Gemini draft + H1/M1
     fixes + the listeners' flow fixes, re-listen to 8+.

@@ -675,6 +675,17 @@ about its own work, so the owner's eye on the render decides.
   cards after "the story is done", time-of-day scene lines, pauses that repeat the last line. Lesson: Gemini drafts at
   our content level for a fraction of the cost; neither author reaches the 8+ ear gate without a listener-led fix pass,
   so the gain is in the drafting, not the gate. Files `course/bfm/C/C08/gemini_g1/`.
+
+  **Result g2 (2026-12-08, Gemini's own loop, 4 rounds):** Gemini's listeners 7 / 6 and 6.5 / 5.5; it stopped below the
+  gate. **Its final Docs save merged two rounds** (245 spoken lines: 72 back-to-back copies, 30 old-round lines beside
+  their rewrites); the first agent listener heard that file and scored 4 / 3, void. Repaired with
+  `tools/gemini/dedupe_draft.py C08` (keeps the lines of the last `spoken_r<N>`, renumbers; run it after every
+  `pull_inbox.py` before `narration_check.py`). Clean g2: 143 lines, 2,824 spoken words (ours 1,743). Agent listener
+  6.5 / 5.5 / exam 7.5 / keep 6 (ours 6 / 5 / 8): half a point up after four rounds. Content `review_g2.md` ADOPT WITH
+  FIXES 0 H / 3 M; about a dozen testable rows ours never speaks; nothing testable lost. **Lesson: Gemini's self-review
+  loop gains wording, not structure.** What still holds flow at 5–6 is structural and named the same by every reader: a
+  promise not kept (a side-by-side that never comes), a spec list with no place in the story, a run of rule cards after
+  "the story is done" with terms used before their meaning. Wording rounds do not move that; a structural fix pass does.
 - **2026-12-08 · Character names (owner asked "when are we using Muslim names?"; chose "keep a natural mix").** Audit:
   Farhan (Mid-Office, C07–D01b), Imran (forex dealer, C07), Mr. Iqbal (customer, C09–C09b), Thomas (exporter, C09b);
   the rest Hindu / South Indian. All in neutral or positive roles; every rule-breaker in the stories is unnamed. Rule
