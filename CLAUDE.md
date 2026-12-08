@@ -317,7 +317,7 @@ first. Longer lessons are fine (owner). Its 30-item reviewer checklist is part o
 - **Updates**: a short video and page for every RBI change before the IIBF cut-off.
 - **Audience**: bank officers studying in the evening on a phone; many in South India want English, not Hindi. Plain,
   warm Indian English.
-- **Owner decisions (2026-11-14):** build the full course before publishing; then a new YouTube channel for publicity
+- **Owner decisions (2026-11-14; publishing replaced 2026-12-08, see "NOW" above: BFM free and public on YouTube, other subjects members-only):** build the full course before publishing; then a new YouTube channel for publicity
   and free samples only; English only; a paid course with free sample lessons; Claude decides the build order.
   Still open: where the course is hosted, and pricing.
 - **Voice (owner, 2026-11-20; PLAYBOOK §5f):** ElevenLabs v3 is the course voice ("still ElevenLabs is the top
