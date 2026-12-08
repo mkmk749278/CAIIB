@@ -162,7 +162,7 @@ C4.1,C,C4 Funding and Regulatory Aspects,Reserve assets: CRR and SLR,C04,assigne
 C4.2,C,C4 Funding and Regulatory Aspects,Liquidity adjustment facility (LAF),C02,assigned,
 C4.3,C,C4 Funding and Regulatory Aspects,Payment and settlement systems,C04b,assigned,
 C5.1,C,C5 Treasury Risk Management,Supervision and control of treasury,C01b;C07,assigned,
-C5.2,C,C5 Treasury Risk Management,Market risk and credit risk,C07,assigned,
+C5.2,C,C5 Treasury Risk Management,Market risk and credit risk,C07;C07b,assigned,market-risk capital (duration method) in C07b (2026-12-08)
 C5.3,C,C5 Treasury Risk Management,Risk measures: VaR and duration,B09;C06,assigned,
 C5.4,C,C5 Treasury Risk Management,Use of derivatives in risk management,C08;C09,assigned,
 C6.1,C,C6 Derivative Products,Derivatives and the treasury,C08,assigned,

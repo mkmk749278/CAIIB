@@ -560,6 +560,13 @@ about its own work, so the owner's eye on the render decides.
   review now has a listener half (`course/spec/listener_review_prompt.md`, `tools/voice/narration_text.py`) and a lesson
   locks only at clarity and flow 8+. Every locked A, C and D script was written the same way, so a listener pass over
   them follows once C07 / C07b pass and the friend confirms.
+- 2026-12-08: **No lesson length target.** Owner: "No to fix the lesson length; it can vary; write the lesson with
+  clarity to fit in length, don't make it clumsy; don't keep length in mind while writing lessons." Why: the 12–15 and
+  18–20 minute targets pushed us to cut the very "because / so" lines and bridges whose absence made C07 clumsy (C07 c5
+  was trimmed from 24 min). Rule: write for clarity and flow; a lesson is as long as its ideas need; split only where
+  topics do not belong together (as C07 / C07b), never for minutes. C07 c6 (about 3,300 spoken words) and C07b c2
+  (about 2,200, now carrying the market-risk capital chapter) are the first lessons written this way.
+
 - 2026-11-24: **Gemini drafts: lock only after a full review.** Batch runs in one chat skipped Deep Research (12 drafts
   rejected); one lesson per chat with `tools/gemini/gate.py` fixed that (13–24 primary links per lesson). A17–A19b got a
   full cross-model review and were locked. For A19c, A20, A22, C01, C01b only 2–4 facts each were spot-checked, so the

@@ -126,8 +126,8 @@ Part 4: capital flows and the rule-makers
 | C04b | Payment and settlement systems (**added v4**, split from C04; plan in `plans_C.md`) | C | B | C4 | C04 | — |
 | C05 | Bonds: G-secs, coupon, price and yield, YTM, accrued interest, clean and dirty price | N | A | C2, C5 | C03 | the see-saw (price vs yield) |
 | C06 | Duration, modified duration, BPV/PV01 | N | A | C5 | C05 | see-saw with a pivot |
-| C07 | Treasury risk control: why fence the desk, three controls, stop loss, forex limits, market vs credit risk, VaR on the desk, market-risk capital | L | A | C5 | B09, C06 | desk + fence + bell curve |
-| C07b | Investment buckets: HTM / AFS / FVTPL + HFT, SPPI, valuation speeds, trading book = HFT, InvIT / REIT, IFR removal (**added v5**, split from C07; plan in `plans_C.md`) | L | A | C2 | C07 | cupboard with three buckets |
+| C07 | Treasury risk control: why fence the desk, three controls, stop loss, forex limits, market vs credit risk, broker cap, settlement risk, VaR on the desk (capital → C07b) | L | A | C5 | B09, C06 | desk + fence + bell curve |
+| C07b | Investment buckets: HTM / AFS / FVTPL + HFT, SPPI, valuation speeds, trading book = HFT and its market-risk capital (duration method, disallowances), InvIT / REIT, IFR removal (**added v5**, split from C07; plan in `plans_C.md`) | L | A | C2 | C07 | cupboard with three buckets |
 | C08 | Derivatives 1: OTC vs exchange, forwards, futures, FRAs, swaps (interest rate and currency) | L | B | C6 | A05, C05 | — (to design) |
 | C08b | Derivatives: FRAs and swaps (**added v4**, split from C08; plan in `plans_C.md`) | L | B | C6 | C08 | — |
 | C09 | Derivatives 2: options (call, put, ITM/ATM/OTM, payoffs) and RBI's derivative rules | L+N | B | C6 | C08 | payoff lines |

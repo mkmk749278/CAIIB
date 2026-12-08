@@ -24,20 +24,19 @@ Never a new loose doc.
   `BFM/_downloads/playlist_GdPR6Y/`) and the module exam tests. The A00 builds below are paused. PLAYBOOK §7.
 - **Standard style (owner, 2026-11-21: "with the read I can't tell; only watching a video I decide… so first continue to
   build the full BFM, each video"):** write every full script now in the style of `course/bfm/A/A1/script_class_sample.md`
-  (the teaching moves, lessons 12–15 min, one question per idea, one pause check per chapter, at most one light line
+  (the teaching moves, one question per idea, one pause check per chapter, at most one light line
   per chapter, plain words; recorded in `course/spec/lesson_spec.md`). The owner judges the style on the first built
   video after the scripts are done; any change then is a revision pass over the scripts.
 - **Plain words and length (owner, 2026-12-07, replaces the 12–15 min rule below): "I'm not a banker… fix the
   terminology; concentrate on what is important for the exam and confusing; they should pass in one attempt; simple
-  regular Indian English; cover everything."** Lessons up to **18–20 min** (split over 20); every short form and term
+  regular Indian English; cover everything."** Every short form and term
   explained in plain words the first time; 3–5 confusion points per lesson spoon-fed (lesson_spec "Plain words for a
   non-banker"; gate `tools/voice/plain_check.py`). **Pilot first: C07 c4**, then the other 40 A and C scripts, each with
   an independent review (owner chose "one pilot, then all").
-- **Lesson length (owner, 2026-11-21, chose "Tight 12–15 min"; superseded 2026-12-07 above):** every remaining lesson, in every module session,
-  is 12–15 minutes (drills about 10–14) in the standard style: one question per idea, not one per sentence. **Module B:
-  from B02 on**, write to this length (B02 at about 28 min is to be tightened to 12–15, or split if its syllabus truly
-  needs two videos: say so in `B/STATUS.md`). **B01 (about 35 min) stays as it is**, as the long comparison sample: when
-  videos are built, the owner watches A01 (tight) and B01 (long) and confirms.
+- **Lesson length: no target (owner, 2026-12-08: "No to fix the lesson length; it can vary; write the lesson with clarity
+  to fit in length, don't make it clumsy; don't keep length in mind while writing lessons").** Replaces the 12–15 min
+  (2026-11-21) and 18–20 min (2026-12-07) rules. Write for clarity and flow; never cut a reason, bridge or example to
+  save time. Split a lesson only where its topics do not belong together (as C07 → C07 + C07b), never for minutes alone.
 - **Course plan v4 (2026-11-21): 79 videos.** All 17 proposed splits adopted with "b" ids (no renumbering): A11b, A15b,
   A16b, A19c; B04b, B07b, B09b, B11b, B14b; C01b, C02b, C04b, C08b, C09b; D01b, D06b, D07b. Each one's plan is in
   its module's plans file. No "partial" rows left in `coverage.csv`.
@@ -260,7 +259,7 @@ belief is named and broken, each chapter (3–6 min) ends with a recall check, a
 first. Longer lessons are fine (owner). Its 30-item reviewer checklist is part of every independent review.
 
 ## Product (PLAYBOOK §5–§6; the lesson spec is `course/spec/lesson_spec.md`)
-- **Lessons**, about 12–15 minutes in chapters under 6 minutes: an online class with one AI teacher voice (warm-up,
+- **Lessons**, as long as clarity needs (no length target, owner 2026-12-08), in chapters of a few minutes: an online class with one AI teacher voice (warm-up,
   check-ins, "some of you think X, others Y"); a real branch situation, then the rule as the answer; one picture per
   idea; a mind map that grows; numericals step by step with calculator keys; trap cards; in-video practice; the
   finished map as the recap. A different greeting and goodbye in every video; trade lessons in US dollars.

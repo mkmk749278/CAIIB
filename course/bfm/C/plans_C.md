@@ -389,10 +389,11 @@ C08b ch4 (C08b then runs about 16 minutes).
   2. Market risk and credit risk on the desk: interest-rate, exchange-rate, price, liquidity risk; **default vs
      settlement (Herstatt) risk** with the time-zone picture; **credit spread** in bond yields (link C05); **sorting
      card: which risk is this loss?** (incl. systematic vs unsystematic); VaR on the desk (link B09).
-  3. Capital for market risk: duration method, horizontal and vertical disallowance (current rules); the market-risk
-     Directions 2026 "issued, coming 1 Apr 2027" (trading book = all HFT; FX risk on both books) in one line.
-  4. *(v5, 2026-12-08: moved to C07b.)* C07 c5 order: why fence → three dangers (market, credit, liquidity) → desk
-     words (position, long, short) → three controls → the other side failing → VaR warning and capital cushion.
+  3. *(c6, 2026-12-08)* Capital for market risk moved to C07b ch 3, after the trading book is defined there.
+  C07 c6 order: why watch the desk (three reasons, three dangers) → desk words (position, long, short) → three
+  controls, three offices → limits (deal size, stop-loss, NOOPL / AGL, daylight / overnight, counterparty, broker 5 %)
+  → the other side failing (pre-settlement vs settlement, Herstatt, CLS; credit spread; general vs specific) → VaR as
+  a warning, ending on the question "what absorbs losses that get through?", answered in C07b.
 - **Traps**: horizontal vs vertical disallowance; HTM limits; IFR discontinued for commercial banks (still kept by
   RRBs, UCBs, SFBs, PBs); **daylight limit > overnight limit**; who sets the limits (board, not RBI approval); an FX
   loss is market risk, not credit risk; old "HFT/AFS as the trading book" wording.
@@ -415,14 +416,18 @@ C08b ch4 (C08b then runs about 16 minutes).
   by SFBs, PBs, UCBs, RCBs, RRBs; compare: four valuation speeds).
 - **Opening**: trap question at 0:00: can a bank shift bonds between books every April to show profit?
 - **Picture**: a cupboard with three buckets and a trading drawer inside the third; a speedometer for valuation.
-- **Chapters** (~10 min): 1. demat only; bucket fixed at purchase by plan; HTM / AFS / FVTPL + HFT; SPPI.
-  2. four speeds (cost; quarterly → AFS Reserve; → profit; daily); no 25 % HTM cap; 5 % HTM sales (sum ₹600 cr);
-  HTM profit → Capital Reserve; reclassification Board + prior RBI; trading book = HFT only since 1 Apr 2024.
-  3. InvIT / REIT (quoted, NAV, ₹1; 22 Sep 2026); IFR discontinued 18 May 2026, below the line, who still keeps it.
+- **Chapters** (c2, 2026-12-08; no length target): 1. demat only; bucket fixed at purchase by plan; HTM / AFS /
+  FVTPL + HFT; SPPI; shares usually FVTPL, AFS by an irrevocable choice (reserve → Capital Reserve on sale).
+  2. four speeds (cost; quarterly → AFS Reserve; FVTPL at least quarterly → profit, InvIT / REIT valuation; HFT daily);
+  no 25 % HTM cap; 5 % HTM sales (sum ₹600 cr); HTM profit net of tax → Capital Reserve; reclassification Board +
+  prior RBI (answers the opening). 3. trading book = HFT only since 1 Apr 2024; capital charge (bonds / shares →
+  trading book, forex / gold → whole bank); Standardised Duration Method (15 bands, 3 zones, 1.00 → 0.60 %),
+  vertical 5 % (sum ₹3 cr), horizontal 40 / 30 / 30 / 40 / 100 % (sum ₹10 cr); Market Risk Directions 2026 coming
+  1 Apr 2027. 4. IFR discontinued 18 May 2026, below the line, who still keeps it.
 - **Traps**: 25 % HTM cap; annual April shifting; trading book = HFT + AFS; IFR for commercial banks.
 - **Homework / preview**: the C07 stop-loss sum (BPV ₹3 lakh, stop-loss ₹1.5 cr → 50 bps) and the exporter-and-bank
   question, both answered by C08's warm-up, so C08 stays as locked.
-- **Map nodes**: Investment buckets: three buckets, SPPI test, four speeds, recent changes.
+- **Map nodes**: Investment buckets: three buckets, SPPI test, four speeds, trading book & capital, IFR removed.
 
 ## C08 · Derivatives 1: what they are, OTC vs exchange, forwards and futures
 - **Goal**: explain what a derivative is and why a treasury uses one, tell OTC from exchange-traded, and explain

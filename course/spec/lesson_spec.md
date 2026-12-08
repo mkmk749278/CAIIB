@@ -5,14 +5,14 @@ built from them later; the text files are the master.
 
 | File | What it holds | Gate |
 |---|---|---|
-| `script.md` | the narration with picture directions **and its cue sheet** (a picture beat for every sentence, PLAYBOOK §5e); about 1,200–2,000 words (at about 140 words a minute, plus calculator and practice pauses, 12–15 minutes) | read aloud test: no line over 25 words; no reading of rules verbatim except short quotes |
+| `script.md` | the narration with picture directions **and its cue sheet** (a picture beat for every sentence, PLAYBOOK §5e); as many words as clarity needs (no length target, owner 2026-12-08) | read aloud test: no line over 25 words; no reading of rules verbatim except short quotes |
 | `numericals.md` | every sum in the lesson: data, steps, **calculator key presses**, answer | `tools/check/*.py` computes each answer two independent ways and they match to 4 decimals |
 | `practice.md` | 5–8 of our own questions (MCQ and keyed-in numericals) with answers and one-line reasons | every answer traced to `claims.csv` or `numericals.md` |
 | `claims.csv` | every rule or number taught: claim, primary source (title, section, URL), version date, status | no claim without a primary source; version on or before the cut-off the lesson states |
 | `map_nodes.md` | the nodes this lesson adds to the module mind map, in order of appearance | node names match the module map |
 | `voice.md` | the voice text in parts of about 9,000 characters (never over 10,000), cut between lines, a chapter break preferred (owner, 2026-11-20), built by `tools/video/voice_blocks.py --target 9000 --max 10000` from the locked script, with a phone page of Copy buttons | built only after the script is locked |
 
-## The shape of every lesson (about 12–15 minutes)
+## The shape of every lesson (length follows clarity)
 0. **Warm-up** (about 1–1.5 minutes; PLAYBOOK §5b): the rule-version card (no AI-voice disclosure, owner 2026-11-21), a greeting
    that no other video uses, connect with the class ("long day?", notifications on silent, calculator nearby), why
    today's topic matters with a true number from the Importance Map, and a promise ("no heavy theory, stay with me").
@@ -33,7 +33,7 @@ built from them later; the text files are the master.
 
 ## Standard style (owner, 2026-11-21; model: `course/bfm/A/A1/script_class_sample.md`)
 The teaching moves of `research/pedagogy/teaching_method.md`, kept tight:
-- Lesson **up to 18–20 minutes** (owner, 2026-12-07; was 12–15); chapters 3–6 minutes; about 2,200–2,600 spoken words
+- **No length target** (owner, 2026-12-08: "don't keep length in mind while writing lessons"; replaces 12–15 and 18–20 min); write for clarity, never cut a reason, bridge or example to save time; split only where topics do not belong together; chapters 3–6 minutes
   plus holds. Over 20 minutes: split into a/b. The time goes to plain explanations and the confusion points, not padding.
 - **One question to the learner per idea** (asked, a hold of at least 3 s, then the answer), not one per sentence.
 - The common wrong belief is said aloud, in this lesson's own words, and broken in the next line.
