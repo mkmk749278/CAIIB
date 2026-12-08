@@ -304,7 +304,7 @@ N107 · Inside a zone it is thirty or forty per cent, depending on the zone.
 N108 · Between neighbouring zones it is forty, and between the shortest and longest zones, the full hundred.
 > 1 C: card "Horizontal: within Z1 40 % · within Z2 / Z3 30 % · neighbouring zones 40 % · Z1 vs Z3 100 %" [F25] · 2 M: node "trading book & capital"
 
-N109 · RBI has also issued new market-risk rules that start on one April twenty twenty-seven, after your exam date.
+N109 · RBI has also issued new market-risk rules that start on one April twenty twenty-seven. Your exam still follows the rules of thirty-one December twenty twenty-six.
 
 N110 · They keep this duration method, so nothing here goes to waste.
 > 1 C: card "Issued, coming 1 Apr 2027: Market Risk Directions 2026 · duration method carries on" [F22, F26]
