@@ -99,7 +99,7 @@ Part 4: capital flows and the rule-makers
 | B04b | Pillars 2 and 3: ICAAP, SREP, disclosure (**added v4**, split from B04; plan in `plans_B.md`) | L | A | B3, D2 | B04 | — |
 | B05 | The capital stack: CET1, AT1, Tier 2, CCB, CCyB, leverage ratio, D-SIBs; dividend buckets; changes up to the cut-off | L | A | B3, D2 | B04 | the stack of bricks |
 | B06 | Credit risk-weighted assets: risk weights (new standardised approach where in force), CCF for off-balance sheet, mitigation and haircuts | N | A | B3, B5 | B05 | — (to design) |
-| B07 | Market and operational risk capital (capital charge × 12.5; BIA, TSA) and the full CRAR sum | N | A | B3, B6 | B06 | the stack + three RWA buckets |
+| B07 | Market and operational risk capital (capital charge × 12.5; BIA, TSA) and the full CRAR sum (**2026-12-08: C07b relies on B07 for the duration-method sums: 15 bands, 3 zones, vertical 5 %, horizontal 40 / 30 / 30 / 40 / 100, net position in full; trading book = HFT only**) | N | A | B3, B6 | B06 | the stack + three RWA buckets |
 | B07b | Operational-risk capital and the full CRAR (**added v4**, split from B07; plan in `plans_B.md`) | N | A | B3, B6 | B07 | — |
 | B08 | Capital adequacy case study, exam style | C | A | B3, D2 | B05–B07 | the stack |
 | B09 | Market risk and VaR: framework, limits, trading liquidity, VaR from SD and confidence level | L+N | A | B4, C5 | B03 | the bell curve with a cut-off tail |

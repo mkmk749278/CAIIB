@@ -73,6 +73,9 @@ def parse(path, keep_tags=False, auto=None):
             section = p[3:]
             continue
         m = re.match(r"([NMR]\d{2,3}[a-z]?) · (.*)", p)
+        if not m and re.match(r"[NMR]\d{2,3}\w* · ", p):
+            # 2026-12-08: an id like "N072ba" did not match and its line was silently left out of the voice text.
+            raise SystemExit(f"{path}: malformed line id, not voiced: {p[:40]}")
         if m:
             out.append({"id": m.group(1), "text": clean(m.group(2), keep_tags, auto), "raw": m.group(2),
                         "section": section})

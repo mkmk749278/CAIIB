@@ -421,9 +421,9 @@ C08b ch4 (C08b then runs about 16 minutes).
   2. four speeds (cost; quarterly → AFS Reserve; FVTPL at least quarterly → profit, InvIT / REIT valuation; HFT daily);
   no 25 % HTM cap; 5 % HTM sales (sum ₹600 cr); HTM profit net of tax → Capital Reserve; reclassification Board +
   prior RBI (answers the opening). 3. trading book = HFT only since 1 Apr 2024; capital charge (bonds / shares →
-  trading book, forex / gold → whole bank); Standardised Duration Method (15 bands, 3 zones, 1.00 → 0.60 %),
-  vertical 5 % (sum ₹3 cr), horizontal 40 / 30 / 30 / 40 / 100 % (sum ₹10 cr); Market Risk Directions 2026 coming
-  1 Apr 2027. 4. IFR discontinued 18 May 2026, below the line, who still keeps it.
+  trading book, forex / gold → whole bank); Standardised Duration Method recalled as a skeleton only (c5,
+  2026-12-08: the listener review found the full method crammed here; its sums belong to B07, planned as a full
+  chapter and earlier in the course); Market Risk Directions 2026 coming 1 Apr 2027. 4. IFR discontinued 18 May 2026, below the line, who still keeps it.
 - **Traps**: 25 % HTM cap; annual April shifting; trading book = HFT + AFS; IFR for commercial banks.
 - **Homework / preview**: the C07 stop-loss sum (BPV ₹3 lakh, stop-loss ₹1.5 cr → 50 bps) and the exporter-and-bank
   question, both answered by C08's warm-up, so C08 stays as locked.
