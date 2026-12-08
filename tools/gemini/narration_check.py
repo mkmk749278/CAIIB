@@ -2,7 +2,7 @@
 """Check a Gemini narration draft (skill caiib-lesson-narration) and set up the blind listener comparison.
 
   python3 tools/gemini/pull_inbox.py C08          # Gemini's Docs → .cache/gemini_in/C08/*.txt
-  python3 tools/gemini/narration_check.py C08     # → course/bfm/C/C08/gemini_g1/ + gates + listener files
+  python3 tools/gemini/narration_check.py C08     # → course/bfm/C/C08/gemini_g1/ (--version g2 → gemini_g2/) + gates + listener files
 
 What it does:
 1. Copies Gemini's files into `course/bfm/<M>/<ID>/gemini_g1/` (script_class.md, numericals.md, practice.md,
@@ -32,12 +32,12 @@ def run(*a):
     return (r.stdout + r.stderr).strip()
 
 
-def main(lid):
+def main(lid, ver="g1"):
     src = ROOT / ".cache/gemini_in" / lid
     ours = next((p for p in (ROOT / "course/bfm").glob(f"*/{lid}") if (p / "script_class.md").exists()), None)
     if not ours:
         raise SystemExit(f"no lesson folder for {lid}")
-    trial = ours / "gemini_g1"
+    trial = ours / f"gemini_{ver}"
     trial.mkdir(exist_ok=True)
     for k in KINDS:
         f = src / f"{lid}_{k}.txt"
@@ -89,7 +89,7 @@ def main(lid):
     print(run("tools/video/voice_blocks.py", script, trial / "voice_class.md", trial / "voice_page_class.html")[-600:])
     out = ROOT / ".cache/narration"
     print(run("tools/voice/narration_text.py", ours, trial, "--prompt", "--out", out))
-    pair = [("ours", out / f"{lid}_narration.txt"), ("gemini", out / "gemini_g1_narration.txt")]
+    pair = [("ours", out / f"{lid}_narration.txt"), ("gemini", out / f"gemini_{ver}_narration.txt")]
     random.shuffle(pair)
     key = []
     for label, (who, f) in zip("PQ", pair):
@@ -102,4 +102,4 @@ def main(lid):
 
 
 if __name__ == "__main__":
-    main(sys.argv[1])
+    main(sys.argv[1], sys.argv[sys.argv.index("--version") + 1] if "--version" in sys.argv else "g1")

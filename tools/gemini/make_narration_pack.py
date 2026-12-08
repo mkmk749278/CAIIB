@@ -8,6 +8,11 @@ and do it for lesson C08". Gemini saves its Docs into Drive `_inbox/gemini/C08/`
 The pack is BLIND: it never contains our own script for the lesson, so the trial compares two independent versions.
 
   python3 tools/gemini/make_narration_pack.py C08 [--prev C07b] [--next C08b] [--push]
+  python3 tools/gemini/make_narration_pack.py C08 --revise gemini_g1 --push   # revise Gemini's earlier draft
+
+--revise <subfolder of the lesson folder>: adds `<ID>_previous_draft.md` (that folder's script_class.md) and every
+review / listener file in it as `<ID>_feedback_<name>.md`; Gemini starts from the draft (rulebook "Revising an earlier
+draft"). Every pack carries `listener_prompt.md` for the review loop's listener agents.
 """
 import json
 import pathlib
@@ -54,7 +59,7 @@ def plan_section(lid):
     return m.group(0).strip()
 
 
-def main(lid, prev, nxt, push):
+def main(lid, prev, nxt, push, revise=None):
     shutil.rmtree(OUT, ignore_errors=True)
     OUT.mkdir(parents=True)
     dp, dn = neighbours(lid)
@@ -90,13 +95,32 @@ def main(lid, prev, nxt, push):
         "\n\nEvery other short form is said with its full form (or a plain meaning) the first time it is spoken.\n",
         encoding="utf-8")
 
+    lp = (ROOT / "course/spec/listener_review_prompt.md").read_text(encoding="utf-8")
+    prompt = re.search(r"```text\n(.*?)```", lp, re.S).group(1).strip()
+    (OUT / "listener_prompt.md").write_text(
+        "# Student prompt for the listener reviewers (give it word for word, with the spoken text only)\n\n"
+        + prompt + "\n", encoding="utf-8")
+    if revise:
+        src = folder(lid) / revise
+        shutil.copy(src / "script_class.md", OUT / f"{lid}_previous_draft.md")
+        key = (src / "blind_key.md").read_text() if (src / "blind_key.md").exists() else ""
+        mine = (re.search(r"- ([PQ]) = gemini", key) or [None, None])[1]  # keep feedback on Gemini's own draft only
+        for f in sorted(src.glob("*.md")):
+            lab = re.search(r"_([PQ])$", f.stem)
+            if not f.name.startswith(("listener", "review")) or (lab and mine and lab.group(1) != mine):
+                continue
+            body = f.read_text(encoding="utf-8")
+            if mine:
+                body = f"(Feedback on YOUR previous draft, shown to its reviewers as \"Lesson {mine}\".)\n\n" + body
+            (OUT / f"{lid}_feedback_{f.stem}.md").write_text(body, encoding="utf-8")
+
     skill = (ROOT / "tools/gemini/skills/caiib-lesson-narration/SKILL.md").read_text(encoding="utf-8")
     skill = re.sub(r"^---.*?---\n", "", skill, flags=re.S).strip().replace("<ID>", lid)
     files = sorted(p.name for p in OUT.iterdir())
     head = f"""# NARRATION START HERE · Gemini task for the CAIIB BFM course
 
 The owner gives you one line: "Read NARRATION_START_HERE.md and do it for lesson {lid}". Treat it as a **task to
-finish on your own**, start to end. Don't ask questions on the way: where you must choose, pick the safest option and
+finish on your own**, start to end, including the review loop with parallel reviewer agents. Don't ask questions on the way: where you must choose, pick the safest option and
 note it in the self-check. Use your strongest model (Gemini 4 Neon or the best you have). No web research is needed:
 the facts are in the fact sheet, already checked; do not add facts from memory.
 
@@ -119,4 +143,4 @@ the facts are in the fact sheet, already checked; do not add facts from memory.
 if __name__ == "__main__":
     a = sys.argv[1:]
     get = lambda k: a[a.index(k) + 1] if k in a else None
-    main(a[0], get("--prev"), get("--next"), "--push" in a)
+    main(a[0], get("--prev"), get("--next"), "--push" in a, get("--revise"))
