@@ -1,10 +1,10 @@
-# C07b · "Every bond in its bucket, and the capital behind the trading book" · CLASS EDITION (script c2, with cue sheet)
-* Status: **c2 DRAFT (2026-12-08).** Owner, 2026-12-08: "No to fix the lesson length; it can vary; write the lesson with clarity." c1 (kept as `script_class_c1.md`) reviews: content review_c1 ADOPT WITH FIXES (0 H · 3 M · 9 L); listener reviews on the spoken text only: Claude agent 8 / 7 / 7 / 8, Gemini 6.5 / 5 / 7 / 6. c2 answers them and takes over C07's capital chapter: the warm-up no longer repeats itself; the bucket is decided by plan and, for bonds, by the SPPI test, with shares as the one stated exception (AFS by an irrevocable choice at purchase; on sale its reserve goes to the Capital Reserve: review_c1 M1); the framework's dates said once (began April 2024, now held in the 2025 Directions: L2); current rule before old (L1); HTM profit route net of tax (L3); every bucket's speed and destination (L4); InvIT / REIT taught inside valuation and placed in FVTPL (L5, L6), no longer a "news item"; the trading book taught here, then its capital charge (moved from C07 c5; C07 review_c5 M1 and M4: Basel's 10-day VaR is for own-model banks, Indian banks use the Standardised Duration Method; the charge is for the trading book; forex and gold already need capital across the whole bank); zones and disallowances said with their logic and a memory pattern, not read as a table, and nothing that needs the screen; one rule-date line (M3); IFR linked to the buckets, Local Area Banks and "below the line" explained, the old 2 % figure on the trap card (L7); subsidiaries card (L8); new greeting opening (L9).
+# C07b · "Every bond in its bucket, and the capital behind the trading book" · CLASS EDITION (script c3, with cue sheet)
+* Status: **c3 DRAFT (2026-12-08).** c3 = c2 plus fixes from review_c2 (ADOPT WITH FIXES: M1 checks N024b–c, N042b–c, N082a–b; M2 AFS bond vs share N024–N024a; M3 numericals / practice / map_nodes created; Lows: N031a, N045a, greeting) and listener_C07b_c2 (clarity 7, flow 6: Primary Dealers N005a, 25 % trap after the 5 % rule, InvIT / REIT cut to three lines, HFT speed N041, bridge N045, Basel aside dropped, zones before rates, short position N058, rates mnemonic N068a, net position charged in full, dates moved to the end, IFR tie N077, below the line N081). c2 was: Owner, 2026-12-08: "No to fix the lesson length; it can vary; write the lesson with clarity." c1 (kept as `script_class_c1.md`) reviews: content review_c1 ADOPT WITH FIXES (0 H · 3 M · 9 L); listener reviews on the spoken text only: Claude agent 8 / 7 / 7 / 8, Gemini 6.5 / 5 / 7 / 6. c2 answers them and takes over C07's capital chapter: the warm-up no longer repeats itself; the bucket is decided by plan and, for bonds, by the SPPI test, with shares as the one stated exception (AFS by an irrevocable choice at purchase; on sale its reserve goes to the Capital Reserve: review_c1 M1); the framework's dates said once (began April 2024, now held in the 2025 Directions: L2); current rule before old (L1); HTM profit route net of tax (L3); every bucket's speed and destination (L4); InvIT / REIT taught inside valuation and placed in FVTPL (L5, L6), no longer a "news item"; the trading book taught here, then its capital charge (moved from C07 c5; C07 review_c5 M1 and M4: Basel's 10-day VaR is for own-model banks, Indian banks use the Standardised Duration Method; the charge is for the trading book; forex and gold already need capital across the whole bank); zones and disallowances said with their logic and a memory pattern, not read as a table, and nothing that needs the screen; one rule-date line (M3); IFR linked to the buckets, Local Area Banks and "below the line" explained, the old 2 % figure on the trap card (L7); subsidiaries card (L8); new greeting opening (L9).
 * Plan: course/bfm/C/plans_C.md §C07b. Course order v5: C07 → C07b → C08. C08's warm-up answers this lesson's homework (50 bps) and picks up its preview (exporter and bank, same rupee).
 * Syllabus: C2.3 (investment classification, valuation and IFR, as placed in the plan); C5.2 market-risk capital (duration method and disallowances).
 * Facts: `research/bfm/facts/C5.1-C5.3_C07.md` rows F15, F20, F22–F34 (the shared C07 sheet). Sums: `numericals.md`. Practice: `practice.md`. Map nodes: `map_nodes.md`.
 * Rule version (opening card): "RBI Investment Portfolio Directions 2025 (updated 1 Oct 2026; framework in force since 1 Apr 2024) · IFR discontinued 18 May 2026 · InvIT / REIT valuation 22 Sep 2026 · trading book = HFT since 1 Apr 2024 (RBI/2023-24/128) · Capital Adequacy Directions 2025, Ch IV Sec D (market risk) · Market Risk Directions 2026 (issued 21 Sep 2026, effective 1 Apr 2027) · as at 31 December 2026".
-* Greeting / goodbye: greeting "Welcome back, everyone. Last class we watched Meera's trading desk; today we open the cupboard where all the bank's bonds are kept."; goodbye "That's every bond in its bucket, and the capital behind the trading drawer. Enjoy the evening; next class, the bank starts using derivatives." (the second sentence is the promise C08's greeting picks up).
+* Greeting / goodbye: greeting "Nice to see you again, everyone. Last class we watched Meera's trading desk; today we open the cupboard where all the bank's bonds are kept."; goodbye "That's every bond in its bucket, and the capital behind the trading drawer. Enjoy the evening; next class, the bank starts using derivatives." (the second sentence is the promise C08's greeting picks up).
 * Opening shape: (b) one trap question at 0:00, greeting after (C07 opens with the greeting and the story).
 * Story: South Bank, Chennai (illustrative). Meera's trading bonds sit in the HFT drawer; the bank's other investments fill the three buckets.
 * Holds: questions at least 3 s; one-step sums 10 s; retell 10 s.
@@ -24,7 +24,7 @@ N001a · Can a bank move its bonds from one account book to another every April,
 N002 · Keep your guess. By the middle of the class, you will know the answer and the reason.
 > 1 C: corner card "Move bonds every April? (answer soon)"
 
-N003 · [warmly] Welcome back, everyone. Last class we watched Meera's trading desk; today we open the cupboard where all the bank's bonds are kept.
+N003 · [warmly] Nice to see you again, everyone. Last class we watched Meera's trading desk; today we open the cupboard where all the bank's bonds are kept.
 > 1 S: notebook page; title "Every Bond in Its Bucket"
 
 N004 · First, last class's homework: a bank's brokered deals this year total four thousand crore. What is the most one ordinary broker may get?
@@ -107,8 +107,16 @@ N023 · There is one exception. On the day it buys, the bank may choose A-F-S fo
 N023a · That choice can never be undone.
 > 1 N: "Exception: AFS for a long-term share, chosen at purchase, irrevocable" [F30]
 
-N024 · And when such a share is finally sold, its gain does not go to profit. It goes to the Capital Reserve.
-> 1 C: card "AFS share sold → its reserve goes to Capital Reserve, not profit" [F30] · 2 M: node "SPPI test"
+N024 · When such a share is finally sold, its reserve, gain or loss, goes to the Capital Reserve, not to profit.
+
+N024a · An A-F-S bond is different. When it is sold, its reserve goes to profit.
+> 1 C: card "AFS sold: share → reserve to Capital Reserve · bond → reserve to profit" [F30] · 2 M: node "SPPI test"
+
+N024b · A quick one. A convertible bond: can it go into Held to Maturity?
+> 1 S: pause card "Convertible bond → HTM?" · H: 3 s
+
+N024c · No. It can turn into shares, so it fails the S-P-P-I test. It goes to F-V-T-P-L.
+> 1 N: "Convertible → fails SPPI → FVTPL ✓" [F28, F31]
 
 ## Chapter 2 · Each bucket counts value at its own speed
 
@@ -143,7 +151,7 @@ N030 · Six hundred crore. Twelve thousand times five per cent.
 
 N031 · Some sales are not counted in that five per cent.
 
-N031a · For example, when RBI or the government buys back its bonds, or a bond's rating is cut and the bank sells.
+N031a · For example, when RBI buys bonds in the market, the government buys back its bonds, or a company bond is downgraded and the bank sells.
 > 1 C: card "Not counted: RBI / Government buybacks · issuer calls · sales after a downgrade or default · stressed-asset resolution · RBI-permitted · repo is not a sale" [F29]
 
 N033 · If the bank sells an H-T-M bond at a profit, that profit first shows in this year's accounts.
@@ -181,6 +189,12 @@ N042 · So, four speeds. H-T-M, never: it stays at cost. A-F-S, every quarter, i
 N042a · F-V-T-P-L, at least every quarter, into profit. And the H-F-T drawer, every day, into profit.
 > 1 C: summary card "HTM cost · AFS quarterly → reserve · FVTPL quarterly → profit · HFT daily → profit" · 2 M: node "four speeds"
 
+N042b · Try this. An A-F-S bond and an H-F-T bond each fall one crore this quarter. Where does each fall go?
+> 1 S: pause card "AFS fall ₹1 cr → ? · HFT fall ₹1 cr → ?" · H: 5 s
+
+N042c · The A-F-S fall goes to the A-F-S Reserve, so profit is untouched. The H-F-T fall hits profit straight away.
+> 1 N: "AFS → reserve · HFT → profit ✓" [F30, F31]
+
 N043 · Now you can see why the opening question matters.
 
 N043a · If a bank could move bonds between buckets every April, it could hide losses or show gains at will.
@@ -195,7 +209,7 @@ N044a · A move needs the Board's approval and RBI's prior approval, and it is a
 
 N045 · So the H-F-T drawer is the one part whose price falls hit profit every day. That is why RBI asks for capital against it.
 
-N045a · Last class ended with a question: what absorbs the trading losses that get through? The bank's own capital.
+N045a · Last class left us with a question: what absorbs the trading losses that get through? The bank's own capital.
 > 1 S: chapter title "3 · The trading drawer and its capital" · 2 S: a loss arrow landing on a cushion "capital"
 
 N046 · Capital for which bonds? Only the ones the bank holds to trade. That group is called the trading book.
@@ -325,6 +339,12 @@ N081a · Accountants call that a transfer below the line, meaning below the prof
 
 N082 · But some kinds of bank still keep I-F-R: Small Finance Banks, Payments Banks, co-operative banks and Regional Rural Banks.
 > 1 N: "Still keep IFR: Small Finance, Payments, co-operative, Regional Rural Banks" [F34]
+
+N082a · Check yourself. On thirty-one December twenty twenty-six, must a Small Finance Bank keep I-F-R? And a commercial bank?
+> 1 S: pause card "IFR: Small Finance Bank? · commercial bank?" · H: 5 s
+
+N082b · The Small Finance Bank, yes. The commercial bank, no.
+> 1 N: "SFB keeps IFR ✓ · commercial bank no ✓" [F34]
 
 N083 · So if an option says a commercial bank must build I-F-R today, that is the old rule.
 > 1 N: "Commercial bank, 31 Dec 2026: no IFR ✓" [F34] · 2 M: node "IFR removed"

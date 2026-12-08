@@ -1,9 +1,9 @@
-# C07 · "Who stops Meera? Risk and control on a bank's trading desk" · CLASS EDITION (script c6, with cue sheet)
-* Status: **c6 DRAFT (2026-12-08).** Owner, 2026-12-08: "No to fix the lesson length; it can vary; write the lesson with clarity… don't make it clumsy; don't keep length in mind while writing." c5 (kept as `script_class_c5.md`) reviews: content review_c5 ADOPT WITH FIXES (1 H · 5 M · 12 L); listener reviews on the spoken text only: Claude agent 6 / 5 / 7 / 6, Gemini 5 / 4 / 6 / 5.5 (clarity / flow / exam / keep watching), both saying "ten mini-topics glued together", definitions without reasons, screen-dependent lines, "fence" overused, clipped quiz cues. c6 answers them: the capital charge moved to C07b (after the trading book is taught), so C07 ends on Value at Risk; every idea now carries its reason (why leverage removes the limit, why the Board and not RBI or the dealer, why limits are tied to capital, why daylight is larger, why the square root of ten); ALCO and Primary Dealers explained; exposure kinds told from the bank's own side; specific risk taught as one of two ways a bond's price falls (cause: the issuer's credit; loss: price), so the sort case no longer contradicts it; deal-size limit added (M3); no "on your screen", no chapter numbers spoken; quiz cues worded fresh; review_c5 H1 line (forex and gold capital "coming") deleted, M1 (Basel VaR vs India's method) moved to C07b with the method, M4 (trading book) taught in C07b, M5 card example changed, Lows applied where they still apply.
+# C07 · "Who stops Meera? Risk and control on a bank's trading desk" · CLASS EDITION (script c7, with cue sheet)
+* Status: **c7 DRAFT (2026-12-08).** c7 = c6 plus fixes from review_c6 (ADOPT WITH FIXES: M1 rule-date line N005a; Lows: leverage N022a, London N073, settlement N101, rating N121, capital next class N146a, rule card 3 Dec 2026) and listener_C07_c6 (clarity 7, flow 6: BPV reason N013a, slip N067a–b, liquidity → ALCO N032a, three control names N043/N044/N053a/N090, exposure bridge N086, ₹8.5 cr step N107, company-bond bridge N116, rating cut N123, VaR said as a word, Basel N139). c6 was: Owner, 2026-12-08: "No to fix the lesson length; it can vary; write the lesson with clarity… don't make it clumsy; don't keep length in mind while writing." c5 (kept as `script_class_c5.md`) reviews: content review_c5 ADOPT WITH FIXES (1 H · 5 M · 12 L); listener reviews on the spoken text only: Claude agent 6 / 5 / 7 / 6, Gemini 5 / 4 / 6 / 5.5 (clarity / flow / exam / keep watching), both saying "ten mini-topics glued together", definitions without reasons, screen-dependent lines, "fence" overused, clipped quiz cues. c6 answers them: the capital charge moved to C07b (after the trading book is taught), so C07 ends on Value at Risk; every idea now carries its reason (why leverage removes the limit, why the Board and not RBI or the dealer, why limits are tied to capital, why daylight is larger, why the square root of ten); ALCO and Primary Dealers explained; exposure kinds told from the bank's own side; specific risk taught as one of two ways a bond's price falls (cause: the issuer's credit; loss: price), so the sort case no longer contradicts it; deal-size limit added (M3); no "on your screen", no chapter numbers spoken; quiz cues worded fresh; review_c5 H1 line (forex and gold capital "coming") deleted, M1 (Basel VaR vs India's method) moved to C07b with the method, M4 (trading book) taught in C07b, M5 card example changed, Lows applied where they still apply.
 * Plan: course/bfm/C/plans_C.md §C07 (v5 split: C07 + C07b). Course order v5: C06 → C07 → C07b → C08.
 * Syllabus: C5.1 (supervision and control of treasury), C5.2 (market risk and credit risk), C5.3 (VaR use on the desk). Market-risk capital and C2.3 investment classification → C07b.
 * Facts: `research/bfm/facts/C5.1-C5.3_C07.md` (rows cited as [F1]–[F39]). Sums: `numericals.md`. Practice: `practice.md`. Map nodes: `map_nodes.md`.
-* Rule version (opening card): "RBI MD – Risk Management & Inter-Bank Dealings (updated 1 Oct 2026), Annex I · RBI Guidance Note on Market Risk Management (28 Nov 2025) · RBI Internal Control Guidelines, Forex (3 Feb 2011) · as at 31 December 2026".
+* Rule version (opening card): "RBI MD – Risk Management & Inter-Bank Dealings (updated 3 Dec 2026), Annex I · RBI Guidance Note on Market Risk Management (28 Nov 2025) · RBI Internal Control Guidelines, Forex (3 Feb 2011) · as at 31 December 2026".
 * Greeting / goodbye: greeting (kept) "Right, everyone, let's begin. A bank's bond book, the bonds it holds, can lose money fast; today we meet the people who stop it."; goodbye "That's the desk, its dangers and the people who watch it. Let it settle; next class, we open the bank's bond cupboard."
 * Story: South Bank, Chennai (illustrative; continuing from C04b–C06). Dealer Meera's G-sec book is ₹2 crore down by noon; Farhan in Mid-Office watches her stop-loss. Book ₹100 crore, MD 5, stop-loss ₹2 crore → BPV ₹5 lakh, trigger at 40 bps. All names and numbers illustrative.
 * Holds: questions at least 3 s; one-step sums 10 s; retell 10 s.
@@ -30,6 +30,9 @@ N004 · Meera trades government bonds, which dealers call G-secs. This morning h
 
 N005 · So here is today's question. Who stops her, and at what number? We will reach both answers in the middle of the class.
 > 1 C: question card "Who stops Meera? · At what number?" (stays in the corner until N070)
+
+N005a · Everything today follows the rules in force on thirty-one December twenty twenty-six, the date your exam uses.
+> 1 C: rule-date card "Rules as at 31 Dec 2026"
 
 N006 · To answer it, we need a few tools from earlier classes. Let's rebuild them slowly.
 > 1 S: toolbox icon
@@ -91,7 +94,7 @@ N021 · Two: much of it is done with borrowed money. That is called leverage.
 
 N022 · Here is why leverage matters. Say a desk buys bonds worth ten times the money it really has.
 
-N022a · Then a small price fall can wipe out more than all of that money.
+N022a · Then a fall of just ten per cent in price wipes out all of that money.
 > 1 S: small "own money" block under a tall "borrowed" stack; a 10 % fall wipes out the whole own-money block
 
 N023 · Three: prices move in minutes. A loss, once taken, cannot be undone.
@@ -268,7 +271,7 @@ N072 · A forex dealer who has bought dollars, but not yet sold them, has an ope
 N072a · If he goes home with it, the dollar keeps moving overnight.
 > 1 S: dealer leaving; a dollar sign still on his screen [F8]
 
-N073 · Markets in London and New York trade while India sleeps. So by morning, an open position can have lost a lot, with nobody here watching.
+N073 · London and New York keep trading long after India's market closes. By morning, an open position can have lost a lot, with nobody here watching.
 > 1 S: night sky; London and New York clocks ticking
 
 N074 · That is why the forex desk's main limits are on positions, not only on losses.
@@ -366,7 +369,7 @@ N099 · The Board and its Risk Management Committee approve the stop-loss. And n
 N100 · All of that guards the desk's own holdings. Now the second risk from the start of the class: a counterparty that does not pay.
 > 1 S: chapter title "4 · When the other side does not pay"
 
-N101 · Let's take one deal. South Bank agrees to buy one million dollars from another bank at eighty-five rupees, to be settled in one month.
+N101 · Let's take one deal. South Bank agrees to buy one million dollars from another bank at eighty-five rupees, with both sides paying in one month.
 > 1 S: deal ticket "Buy USD 1 m @ ₹85 · settle in 1 month · illustrative"
 
 N102 · That other bank can fail at two different moments, and the loss is very different at each. Many people mix them up.
@@ -430,7 +433,9 @@ N119 · That leads to a pair of words the exam uses a lot. A bond's price can fa
 N120 · Either the whole market moves, like every bond falling after an RBI rate rise. That is general market risk.
 > 1 N: "General market risk = whole market moves" [F15]
 
-N121 · Or something hits one issuer only, like that company's rating being cut. Only its bonds fall. That is specific risk.
+N121 · Or something hits one issuer only, like a cut in that company's credit rating, the agencies' grade of its safety. Only its bonds fall.
+
+N121a · That is specific risk.
 > 1 N: "Specific risk = one issuer only" [F15]
 
 N122 · The exam also calls them systematic and unsystematic. General is systematic; specific is unsystematic.
@@ -517,7 +522,7 @@ N145 · Stress testing looks ahead: it asks what-if questions, like what if yiel
 
 N146 · So the desk has warnings before a loss, and limits that cut it.
 
-N146a · Even so, some losses get through. What absorbs those? The bank's own capital, and that is next class.
+N146a · Even so, some losses get through. What absorbs those? The bank's own capital, and next class shows how much is needed.
 > 1 S: a loss arrow passing all the controls onto a cushion labelled "capital (next class)"
 
 ## Close
