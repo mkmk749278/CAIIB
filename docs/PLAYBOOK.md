@@ -311,6 +311,22 @@ evening want to feel someone is *talking to them*. From A1 v3 on, every script f
   over 25 words) found 741 such spots across the 41 locked A and C scripts. Pilot C07 c4: every term in plain words
   the first time, five Tier-A confusion points spoon-fed with a worked example each, 14.5 → 20.3 min.
 
+- **2026-12-09, expressive cues (owner's spec "Realistic eleven_v4 expressive narration", taken as a refinement only:
+  "use it refinement only, to be more natural and realistic").** The owner's tests on an ElevenLabs v4 voice: a light
+  vowel stretch ("Okkkkk", "Buttttt", "Sooooo") or a hesitation word ("Hmm", "Hold on") at a structural turn gives breath,
+  pace change and stress that clean textbook lines don't; typed laughter ("Haha") makes the model over-act a belly laugh.
+  Kept from the spec: cues only at turns (reset, trap, story hook, held question, effort), at most two in 150 spoken
+  words, never in a line with numbers, rates, dates, formulas or rule names, no laughter, stretches never printed.
+  Not taken, because our own rules win: the spec's `...` beats and em-dash pivots (`say_it_right.py` turns dashes into
+  commas and colons, and `voice_lint.py` fails on them), and mastering without Resemble Enhance (the raw voice hisses,
+  §5e: only enhanced takes are used). How: a caret in the script (`Okay^,`) becomes the stretch from
+  `say_it_right.json` "stretch" in the voice text only (`voice_blocks.py` passes `stretch=True`); captions and the
+  timeline keep "Okay". `voice_lint.py` (g) fails on laughter, more than two stretches or "Hmm" in 150 words, a stretch
+  or "Hmm" beside a number, and a caret on an unlisted word. The spec was tested on a different voice and model than
+  ours: **audition the first lesson that uses cues on the course voice** (listen to every stretched word in the take;
+  one that sounds forced is removed) before using them across a module. New and revised scripts only: locked voice
+  pages are not changed.
+
 ## 5c. The v2 look: a notebook that is drawn, and a map that grows (owner, 2026-11-19)
 Owner on the Incoterms r1 cut: "voice is fine, but visuals look too plain; need more refinement; and what about mind
 maps? Look at research and use your creativity as tutor." r1 was dark slides with small parts and a lot of empty

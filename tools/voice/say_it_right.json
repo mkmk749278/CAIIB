@@ -67,6 +67,31 @@
     "CAN",
     "MAP",
     "BAR",
-    "PAN", "EBID", "CIRP", "NARCL", "NIM", "IRR"
-  ]
+    "PAN",
+    "EBID",
+    "CIRP",
+    "NARCL",
+    "NIM",
+    "IRR"
+  ],
+  "stretch": {
+    "_about": "Owner, 2026-12-09 (PLAYBOOK §5b expressive cues): a word marked with a caret in script_class.md (Okay^, But^) is stretched in the voice text only; script, board, captions and timeline keep the plain word. Only these words may carry the mark.",
+    "okay": "Okkkkkkk",
+    "but": "Buttttt",
+    "so": "Sooooo",
+    "now": "Nowww",
+    "well": "Wellll",
+    "see": "Seeee",
+    "right": "Riiight",
+    "never": "Neeever",
+    "ever": "Eeever",
+    "three": "Threeeee",
+    "all": "Allll",
+    "very": "Veeery",
+    "long": "Looong",
+    "no": "Nooo",
+    "yes": "Yesss",
+    "wait": "Waaait",
+    "hmm": "Hmmm"
+  }
 }

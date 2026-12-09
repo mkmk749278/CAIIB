@@ -9,6 +9,9 @@ Checks, on the spoken blocks only (the ``` blocks of each part):
   c. no part over --max characters (10,000, the house cap: owner 2026-12-07);
   d. no hyphenated letter chain (R-B-I reads robotic; write RBI) unless it is in keep_spelled (AS, FAR, US …);
   e. no quote marks or markdown marks (* _ `);
+  g. expressive cues (owner, 2026-12-09; PLAYBOOK §5b): no typed laughter (Haha); at most 2 stretches or "Hmm" in any
+     150 spoken words; no stretch or "Hmm" in a sentence that says a number (the clean zone); a caret mark in the
+     script only on a word listed in say_it_right.json "stretch";
   f. --fresh: the file is exactly what tools/video/voice_blocks.py builds from its script today (a script edited
      after its voice page was built fails here).
 """
@@ -22,6 +25,31 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.abspath(os.path.join(HERE, "..", ".."))
 TABLE = json.load(open(os.path.join(HERE, "say_it_right.json"), encoding="utf-8"))
 KEEP = set(TABLE["keep_spelled"])
+STRETCHED = {v.lower() for k, v in TABLE.get("stretch", {}).items() if not k.startswith("_")}
+LAUGH = re.compile(r"\b(h+a+h+[ah]*|he+he+|lol)\b", re.I)
+NUMBER = re.compile(r"\b(zero|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|\w+teen|twenty|thirty|"
+                    r"forty|fifty|sixty|seventy|eighty|ninety|hundred|thousand|lakh|lakhs|crore|crores|million|"
+                    r"billion|point|per cent|percent|half|\d+)\b", re.I)
+
+
+def cue_errs(name, text):
+    """Expressive-cue rules on one part's spoken text (g)."""
+    errs = [f"{name}: typed laughter {m.group(0)!r} (v4 over-acts it)" for m in LAUGH.finditer(text)]
+    words = re.findall(r"[A-Za-z0-9'’-]+", text)
+    cues = [i for i, w in enumerate(words) if w.lower() in STRETCHED or re.fullmatch(r"hm+", w, re.I)]
+    for a in cues:
+        inside = [c for c in cues if a <= c < a + 150]
+        if len(inside) > 2:
+            errs.append(f"{name}: {len(inside)} stretches or Hmm inside 150 words near {words[a]!r} (at most 2)")
+            break
+    for sent in re.split(r"(?<=[.?!])\s+", text):
+        hit = [w for w in re.findall(r"[A-Za-z]+", sent) if w.lower() in STRETCHED or re.fullmatch(r"hm+", w, re.I)]
+        if hit:
+            rest = re.sub(r"\b(" + "|".join(map(re.escape, hit)) + r")\b", " ", sent)
+            num = NUMBER.search(rest)
+            if num:
+                errs.append(f"{name}: clean zone, {hit[0]!r} and the number {num.group(0)!r} in one sentence: {sent[:60]}")
+    return errs
 
 
 def parts_of(md):
@@ -59,6 +87,14 @@ def lint(path, maxc, fresh):
             errs.append(f"{name}: script line ids in the spoken text: {', '.join(ids[:5])}")
         if re.search(r"[\"“”*_`]", text):
             errs.append(f"{name}: quote or markdown mark")
+        errs += cue_errs(name, text)
+    src = re.match(r"# Voice parts from `([^`]+)`", md)
+    if src and os.path.exists(os.path.join(ROOT, src.group(1))):
+        marked = re.findall(r"\b([A-Za-z]+)\^", open(os.path.join(ROOT, src.group(1)), encoding="utf-8").read())
+        allowed = {k for k in TABLE.get("stretch", {}) if not k.startswith("_")}
+        bad = sorted({w for w in marked if w.lower() not in allowed})
+        if bad:
+            errs.append(f"script: caret on a word with no stretch (say_it_right.json): {', '.join(bad)}")
     if fresh:
         m = re.match(r"# Voice parts from `([^`]+)`", md)
         if not m:
