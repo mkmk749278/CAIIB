@@ -142,6 +142,12 @@ which read the script **with** its cue sheet, scored 8. So:
 - One idea per sentence; a short line, then a longer one; nothing over 25 words.
 - Explain once, then recap with a picture; never re-explain the same thing from scratch.
 - No "Sir" persona, no claims that a human teacher is speaking; the narrator is a synthetic voice (owner, 2026-11-14).
+- **Expressive cues (owner, 2026-12-09; PLAYBOOK §5b):** a light stretch, written with a caret (`Okay^,` `But^,`
+  `So^,` `Three^ months`), or "Hmm." / "Hold on." / "Wait," only at a turn: a reset after a heavy section, right
+  before a trap, a story hook, a question held before its answer, the weight of effort. At most two in any 150 spoken
+  words; most chapters need one or none. **The clean zone:** never in a line with a number, a rate, a date, a formula,
+  a section or a rule name. Never "Haha". The caret turns into the stretch in the voice text only
+  (`say_it_right.py`); the script, board, captions and timeline show the plain word. Vary them (sameness rule above).
 
 ## Numbers
 - Rates quoted in direct terms, rupees per unit of foreign currency (FEDAI Rule 5.7), 4 decimals unless the

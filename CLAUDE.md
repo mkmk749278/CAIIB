@@ -345,6 +345,10 @@ first. Longer lessons are fine (owner). Its 30-item reviewer checklist is part o
   `python3 tools/voice/template_lines.py <script_class.md>` must list nothing. **Sameness pass done for all 41 locked A
   and C scripts (2026-12-07; transition lines only, no fact, number or id changed); voice pages rebuilt, lint 0, combined
   artifact re-published.** Do the same pass on every B and D script before it locks. **Next: the plain-words pass (C07 pilot, then all A and C).**
+- **Expressive cues (owner, 2026-12-09; PLAYBOOK §5b, lesson_spec "Voice and words"):** a caret stretch (`Okay^,`
+  `But^,`) or "Hmm." / "Hold on." only at a turn, at most 2 per 150 spoken words, never in a line with a number, rate,
+  date, formula or rule name, never "Haha"; the voice text gets the stretch, captions keep the plain word;
+  `voice_lint.py` enforces it. New and revised scripts only; audition the first one on the course voice.
 
 ## How a lesson video is built (the r4 method, PLAYBOOK §5e)
 **Gemini visuals pilot (owner, 2026-12-07: "first we try with one video"; two Google AI Pro accounts; Jules is

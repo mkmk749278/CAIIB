@@ -9,7 +9,10 @@ script_class.md is never changed. Rules (owner, 2026-12-07):
   5. acronyms written plain so the voice reads them naturally: C-C-I-L -> CCIL, R-B-I's -> RBI's, A-I-F-Is -> AIFIs
      (owner: "R-B-I … our audio speaks R space B space I, then it feels robotic"); a chain that would become an
      English word (AS seventeen, FAR, ERIC, US) keeps its hyphens; emphasis capitals are lowered (NOT -> not);
-     phrase fixes from say_it_right.json (bps -> basis points, Form VIII -> Form eight).
+     phrase fixes from say_it_right.json (bps -> basis points, Form VIII -> Form eight);
+  6. expressive stretches (owner, 2026-12-09; PLAYBOOK §5b): a word marked with a caret in the script (Okay^, But^)
+     becomes its stretch from say_it_right.json "stretch" (Okkkkkkk, Buttttt) only with stretch=True, which
+     voice_blocks.py passes for the ElevenLabs text; everywhere else (captions, timeline) the plain word is kept.
 
 Usage:  python3 tools/voice/say_it_right.py "text …"      (prints the cleaned text and what was kept spelled)
 """
@@ -21,7 +24,8 @@ import sys
 TABLE = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "say_it_right.json"), encoding="utf-8"))
 TAG = re.compile(r"\s*\[[a-zA-Z0-9_\s-]+\]\s*")
 CHAIN = re.compile(r"(?<![\w-])([A-Z](?:-[A-Z])+)(s?)\b")   # C-C-I-L, A-I-F-Is, R-B-I's
-WORD = re.compile(r"(?<!-)\b[A-Z]{2,}\b(?!-)")   # FAY-ma, MY-bor are respellings: left alone
+WORD = re.compile(r"(?<!-)\b[A-Z]{2,}\b(?!-)")
+MARK = re.compile(r"\b([A-Za-z]+)\^")   # Okay^ -> stretched in the voice text, plain elsewhere   # FAY-ma, MY-bor are respellings: left alone
 
 
 def dashes(t):
@@ -69,9 +73,22 @@ def caps(t, auto):
     return WORD.sub(word, t)
 
 
-def clean(text, keep_tags=False, auto=None):
+def stretches(t, stretch):
+    """Okay^ -> Okkkkkkk (stretch=True, voice text) or Okay (captions, timeline). An unlisted word just loses the mark."""
+    table = TABLE.get("stretch", {})
+
+    def one(m):
+        w = m.group(1)
+        if not stretch or w.lower() not in table:
+            return w
+        s = table[w.lower()]
+        return s if w[0].isupper() else s.lower()
+    return MARK.sub(one, t)
+
+
+def clean(text, keep_tags=False, auto=None, stretch=False):
     auto = set() if auto is None else auto
-    t = text
+    t = stretches(text, stretch)
     if not keep_tags:
         t = TAG.sub(" ", t)
     t = dashes(t)
