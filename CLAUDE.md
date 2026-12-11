@@ -14,6 +14,7 @@ Never a new loose doc.
 1. Read "Current stage" below. When the owner says "continue", do its **Next** item.
 2. `git fetch origin main` and branch from the fresh `origin/main` (a stale local `main` once put old files in a PR).
 3. For a lesson, read `course/spec/lesson_spec.md` and PLAYBOOK §5–§5f; for facts, §4a; for media, §8.
+4. **Read the Opportunity Radar at the start of every session** (owner, 12 DEC 2026: grow every day against the competition and the real world): `scripts/radar.sh pull` shows the COMMON section (all projects) and this course's section from Drive `My Drive/Radar/` (Gemini's daily Doc, Claude's `where_we_are.md`, the daily `scorecard.csv`). Act on what fits, add a dated line under this project's notes in `radar/where_we_are.md`, then `scripts/radar.sh push`. Never write personal details there.
 
 ## Current stage (update this block whenever the stage changes)
 - **Paper 1 = CAIIB Bank Financial Management (BFM)** (owner, 2026-11-14). Target exam **May/June 2027**, so rules
