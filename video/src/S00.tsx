@@ -159,7 +159,7 @@ B('N008', 0, 'fix the aim first', 960, T, c);
 W('N001', 'if', 1, 'BFM paper coming up?', 960, 640, c);
 W('N034', 'everything', 1, 'everything that can go wrong', 170, 340, {size: 56});
 W('N038', 'three', 1, 'three big risks', 170, 340, {size: 56});
-W('N043', 'products', 1, 'its products', 170, 340, {size: 56});
+W('N043', 'meet', 1, 'its products', 170, 330, {size: 76});
 W('N032', 'accounts', 1, 'NRI = Non-Resident Indian', 170, 340, {size: 56});
 B('N089', 0, 'each builds on the last', 960, 470, {...c, size: 64});
 B('N103', 1, 'well done ✓', 960, T, {...c, color: P.ok, size: 80});
