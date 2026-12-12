@@ -1,6 +1,6 @@
 # A06 · "When the plan changes" · CLASS EDITION (script c3, with cue sheet)
 
-- **Status**: **c4 locked**. c4 (2026-12-06): book-check fixes: N047a added (a forward hedges *transaction* exposure) with a card naming the three kinds of exposure (transaction, translation, economic / operating; in full at C07; F17); trap card on N047 "hedge on past performance ✗ · separate USD 100,000 route for individuals ✗ (replaced by the 2020 framework, in force 1 Sep 2020) · today a real exposure, or up to USD 5 m without proving it ✓" (cue only; A.P. (DIR) 29/2020, 31/2020; F18); practice P9; `c4_changes.md`; voice page https://claude.ai/artifact/5sxhou2foTTHNamCNvfmZg (2 parts). c3 locked, 2026-11-21: re-review `review_c2.md` ADOPT (0 H, 0 M, 4 L), all Lows applied. If a take runs over 15:00, cut N036a, then N048, then N046. c2, 2026-11-21: every High and Medium of the three c1 reviews fixed (`review_ack_c1.md`). c1,
+- **Status**: **c5 locked (2026-12-12, batch 1)**: strict Gemini listen-and-adjust 7/7 → 9/9 (`gemini_edits_batch1.md`), every edit checked (give-aways and "real" removed, cues tidied); content review `course/bfm/_batches/review_batch1.md` 0 H / 0 M / 2 L, fixed; new goodbye in greetings.md. Previous version kept as `script_class_c4.1.md`. Earlier: **c4 locked**. c4 (2026-12-06): book-check fixes: N047a added (a forward hedges *transaction* exposure) with a card naming the three kinds of exposure (transaction, translation, economic / operating; in full at C07; F17); trap card on N047 "hedge on past performance ✗ · separate USD 100,000 route for individuals ✗ (replaced by the 2020 framework, in force 1 Sep 2020) · today a real exposure, or up to USD 5 m without proving it ✓" (cue only; A.P. (DIR) 29/2020, 31/2020; F18); practice P9; `c4_changes.md`; voice page https://claude.ai/artifact/5sxhou2foTTHNamCNvfmZg (2 parts). c3 locked, 2026-11-21: re-review `review_c2.md` ADOPT (0 H, 0 M, 4 L), all Lows applied. If a take runs over 15:00, cut N036a, then N048, then N046. c2, 2026-11-21: every High and Medium of the three c1 reviews fixed (`review_ack_c1.md`). c1,
   2026-11-21. Standard style (`course/spec/lesson_spec.md`): teaching plus sums.
 - **Plan**: `course/bfm/A/plans_A.md` §A06. Course order v4: A05 → **A06** → A07.
 - **Syllabus**: A1.5 (forwards), A1.6 (FEDAI rules: Rules 2.2(c), 6), A1.7 (forex arithmetic).
@@ -9,7 +9,7 @@
 - **Rule version (opening card)**: "FEDAI Rules, 10th edition (updated to 20 Aug 2026) · RBI A.P. (DIR Series)
   Circulars 25–27 (Oct 2026) · as at 31 December 2026".
 - **Greeting / goodbye** (in `course/bfm/greetings.md`): greeting "Good to see you, everyone. Today, plans change, and
-  we find out what it costs."; goodbye "That's the class. Go easy tonight, and we'll pick up the next one together."
+  we find out what it costs."; goodbye "That's the class. Well done on the sums today; we'll pick up the next one together."
 - **Money**: all rates, points, margins and interest illustrative, labelled on screen. Purchase and sale always from
   the bank's side.
 - **Holds**: questions at least 3 s; press-along: "equals", hold 5–8 s, then the answer; your-turn sums 15–20 s; map
@@ -228,7 +228,7 @@ N051 · No, with no bank. So extend by rollover on maturity, at the current rate
 ## Chapter 4 · When the customer does nothing
 
 N052 · Last case: the customer goes quiet.
-> 1 S: chapter title "4 · When the customer does nothing" · H: 3 s
+> 1 S: chapter title "4 · When the customer does nothing"
 
 N053 · A customer simply forgets. Maturity passes, no delivery, no instructions. What does the bank do?
 > 1 S: calendar strip; maturity passes; a silent phone

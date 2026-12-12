@@ -1,6 +1,6 @@
 # A04 · "Rates through a third currency" · CLASS EDITION (script c3, with cue sheet) · DRILL (N)
 
-- **Status**: **c4 locked**. c4 (2026-12-06): book-check fix: a Vostro-funding sum added to chapter 4 (N046h–N046k: a London bank funds its ₹50 lakh Vostro by paying USD into our Nostro → the bank buys USD at TT buying 85.5315 → USD 58,458.00; traps ask and no-margin; F14 (FEDAI 4.4 by analogy: FEDAI has no Vostro-funding rule); numericals Q13; practice P9; checker); N046c "Last one" → "Now one"; `c4_changes.md`. c3 locked, 2026-11-21: re-review `review_c2.md` ADOPT WITH FIXES (0 H, 2 M, 7 L), all applied; no further re-review needed. c2, 2026-11-21: every High and Medium of the three c1 reviews fixed (`review_ack_c1.md`). c1, Voice page: https://claude.ai/artifact/DDf4adcT4qQnwWdtrHrCeQ
+- **Status**: **c5 locked (2026-12-12, batch 1)**: strict Gemini listen-and-adjust 7/7 → 9/9 (`gemini_edits_batch1.md`), every edit checked (give-aways and "real" removed, cues tidied); content review `course/bfm/_batches/review_batch1.md` 0 H / 0 M / 3 L, fixed (N040f id left: file order is what counts). Previous version kept as `script_class_c4.md`. Earlier: **c4 locked**. c4 (2026-12-06): book-check fix: a Vostro-funding sum added to chapter 4 (N046h–N046k: a London bank funds its ₹50 lakh Vostro by paying USD into our Nostro → the bank buys USD at TT buying 85.5315 → USD 58,458.00; traps ask and no-margin; F14 (FEDAI 4.4 by analogy: FEDAI has no Vostro-funding rule); numericals Q13; practice P9; checker); N046c "Last one" → "Now one"; `c4_changes.md`. c3 locked, 2026-11-21: re-review `review_c2.md` ADOPT WITH FIXES (0 H, 2 M, 7 L), all applied; no further re-review needed. c2, 2026-11-21: every High and Medium of the three c1 reviews fixed (`review_ack_c1.md`). c1, Voice page: https://claude.ai/artifact/DDf4adcT4qQnwWdtrHrCeQ
   2026-11-21. Standard style, drill format (`course/spec/lesson_spec.md`).
 - **Plan**: `course/bfm/A/plans_A.md` §A04. Course order v4: A03 → **A04** → A05.
 - **Syllabus**: A1.3 (quotes, cross rates), A1.7 (forex arithmetic).
@@ -61,7 +61,7 @@ N009 · Turn it round, and you get an indirect quote: foreign currency for a hun
 N009a · With two sides, flip and swap. The indirect bid is a hundred divided by the direct ask. The indirect ask is a hundred divided by the direct bid.
 > 1 S: "85.60 / 85.62 → USD 1.1680 / 1.1682 per ₹100" · 2 B: crossed arrows "÷ ask → bid · ÷ bid → ask" [F2]
 
-N009b · Careful. In an indirect quote, you are pricing foreign currency per hundred rupees—so when the bank buys dollars, it wants more dollars for its hundred rupees, the higher figure one point one six eight two. When it sells dollars, it gives fewer dollars, the lower figure. That is why indirect quotes follow "buy high, sell low."
+N009b · Careful. Here the rupee is the base. In an indirect quote, you are pricing foreign currency per hundred rupees—so when the bank buys dollars, it wants more dollars for its hundred rupees, the higher figure one point one six eight two. When it sells dollars, it gives fewer dollars, the lower figure. That is why indirect quotes follow "buy high, sell low."
 > 1 N: "indirect: bank buys USD at 1.1682, sells USD at 1.1680 → buy high, sell low (for the foreign currency)" [F2, F12]
 
 N010 · And remember the two sides. The bid is where the bank buys the base currency. The ask is where it sells it.
@@ -180,7 +180,7 @@ N035 · [seriously] The whole trick in two lines. Dollar on opposite sides, mult
 ## Chapter 3 · The chain rule
 
 N036 · Longer chains next.
-> 1 S: chapter title "3 · The chain rule" · H: 3 s
+> 1 S: chapter title "3 · The chain rule"
 
 N037 · Sometimes a question gives three or four links. That's the chain rule. Think of rings, each holding the next.
 > 1 S: a chain of rings [F10]

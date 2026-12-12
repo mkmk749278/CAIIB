@@ -1,6 +1,6 @@
 # A05 · "Today's price for a later date" · CLASS EDITION (script c3, with cue sheet)
 
-- **Status**: **c3 locked, 2026-11-21**: re-review `review_c2.md` ADOPT WITH FIXES (0 H, 2 M, 4 L), all applied; no further re-review needed. If the measured take runs over 15:00, cut in order: merge N014–N015; merge N029b into N029a; drop N019's "one thing" sentence. c2, 2026-11-21: every High and Medium of the three c1 reviews fixed (`review_ack_c1.md`). c1,
+- **Status**: **c4 locked (2026-12-12, batch 1)**: strict Gemini listen-and-adjust 6/7 → 9/8 (`gemini_edits_batch1.md`), every edit checked (give-aways and "real" removed, cues tidied); content review `course/bfm/_batches/review_batch1.md` ADOPT, 0 H / 0 M / 2 L, fixed; N045 now gives both bids so the date choice stays a test. Previous version kept as `script_class_c3.md`. Earlier: **c3 locked, 2026-11-21**: re-review `review_c2.md` ADOPT WITH FIXES (0 H, 2 M, 4 L), all applied; no further re-review needed. If the measured take runs over 15:00, cut in order: merge N014–N015; merge N029b into N029a; drop N019's "one thing" sentence. c2, 2026-11-21: every High and Medium of the three c1 reviews fixed (`review_ack_c1.md`). c1,
   2026-11-21. Standard style (`course/spec/lesson_spec.md`): teaching plus sums.
 - **Plan**: `course/bfm/A/plans_A.md` §A05. Course order v4: A04 → **A05** → A06.
 - **Syllabus**: A1.5 (forwards), A1.6 (FEDAI rules: value dates, option period, transit period), A1.7 (forex
@@ -101,7 +101,7 @@ N024 · Press along. Spot eighty-five point six zero, eighty-five point six two.
 > 1 S: quote card "spot 85.60 / 85.62 · 1m 0.18/0.20 · 2m 0.36/0.39 · 3m 0.54/0.58" (illustrative); the card stays up to N047
 
 N025 · Small then big, so add. Bid: eighty-five point six, plus point three six, equals eighty-five point nine six. Ask: eighty-five point six two, plus point three nine, equals.
-> 1 S: keys 85.60 + 0.36 = · 2 S: keys 85.62 + 0.39 = · H: 5 s
+> 1 S: keys 85.60 + 0.36 = · 2 S: keys 85.62 + 0.39 = · H: 6 s
 
 N025a · Eighty-six point zero one.
 > 1 B: box "2m forward 85.96 / 86.01"

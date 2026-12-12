@@ -1,6 +1,6 @@
 # A03 · "Four rates in two minutes" · CLASS EDITION (script c3, with cue sheet) · DRILL (N)
 
-- **Status**: **c4 (2026-12-06, exam test v1)**: cue-only note on N021a's card: FEDAI Rule 5.8 leaves rounding of the rupee amount to bank policy; our sums use 4-decimal rates (F14; `c4_changes.md`); spoken lines unchanged. Earlier **c3 locked, 2026-11-21**: re-review `review_c2.md` ADOPT WITH FIXES (0 H, 1 M, 6 L), all applied; no further re-review needed. c2, 2026-11-21: all High and Medium findings of the three c1 reviews fixed (`review_ack_c1.md`). c1, 2026-11-21. Standard style, drill format: the time goes to sums (`course/spec/lesson_spec.md`).
+- **Status**: **c5 locked (2026-12-12, batch 1)**: strict Gemini listen-and-adjust 7/6 → 9/9 (`gemini_edits_batch1.md`), every edit checked (give-aways and "real" removed, cues tidied); content review `course/bfm/_batches/review_batch1.md` 0 H / 1 M / 3 L, M and Ls fixed except L3 (N030 rewording, kept: it names quote and margin, the learner still builds the rate). Previous version kept as `script_class_c4.md`. Earlier: **c4 (2026-12-06, exam test v1)**: cue-only note on N021a's card: FEDAI Rule 5.8 leaves rounding of the rupee amount to bank policy; our sums use 4-decimal rates (F14; `c4_changes.md`); spoken lines unchanged. Earlier **c3 locked, 2026-11-21**: re-review `review_c2.md` ADOPT WITH FIXES (0 H, 1 M, 6 L), all applied; no further re-review needed. c2, 2026-11-21: all High and Medium findings of the three c1 reviews fixed (`review_ack_c1.md`). c1, 2026-11-21. Standard style, drill format: the time goes to sums (`course/spec/lesson_spec.md`).
 - **Plan**: `course/bfm/A/plans_A.md` §A03. Course order v4: A02 → **A03** → A04.
 - **Syllabus**: A1.6 (FEDAI merchant-rate rules), A1.7 (forex arithmetic).
 - **Facts**: `research/bfm/facts/A1.6-A1.7_A03.md` (and A01's sheet for the rate rules); rows cited as [F3], [A01-F13].
@@ -150,7 +150,7 @@ N035 · [seriously] What your fingers should keep: buying from the bid, selling 
 ## Chapter 3 · Eight deals, eight rates
 
 N036 · Now let's test those rules on eight common branch deals.
-> 1 S: chapter title "3 · Eight deals, eight rates"; the quiz board returns · H: 3 s
+> 1 S: chapter title "3 · Eight deals, eight rates"; the quiz board returns
 
 N037 · I'll read each deal. You say the rate, before I do.
 > 1 S: deal cards face down, card 1 lifts
@@ -191,7 +191,7 @@ N048 · Last one, the trap. An export bill the bank bought comes back unpaid, be
 N049 · T-T selling. The bank undoes its purchase, so it flips to the selling side. The foreign bank's charges too, plus interest.
 > 1 N: card 8 "returned unpaid (before crystallisation): bill + foreign charges at TT selling, + interest" [F7] · 2 C: memory card "undo → flip, TT rung"
 
-N050 · How did your guesses from the start do? If you got six or more, well done.
+N050 · How many did you call before I said them? If you got six or more, well done.
 > 1 S: the full board, eight answers · 2 N: "6+ = well done"
 
 N051 · [seriously] Every deal on that board came down to two questions. Is the money coming in or going out? Does it move at once, or does the bank pay first? And if a deal is undone, flip.
@@ -209,7 +209,7 @@ N052b · T-T buying, eighty-five point three three one seven. Times thirty thous
 > 1 S: keys 85.40 × 0.9992 = → 85.33168 · 2 B: box "₹25,59,951.00" [F9]
 
 N052c · Two. An export bill of twenty thousand dollars, bought earlier, comes back unpaid. Sum one's quote again: eighty-five point six zero, eighty-five point six two, with sum one's margins. Which rate, and how much to recover, before interest? Pause.
-> 1 S: card "returned bill USD 20,000"; sum 1 answer boxes on screen (TT selling 85.7227) · H: 15 s
+> 1 S: card "returned bill USD 20,000"; sum 1's four answer boxes on screen, none highlighted · H: 15 s
 
 N052d · T-T selling, eighty-five point seven two two seven. Times twenty thousand. Seventeen lakh, fourteen thousand, four hundred fifty-four rupees.
 > 1 B: box "₹17,14,454.00 (+ interest, charges)" [F7]

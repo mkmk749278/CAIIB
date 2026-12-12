@@ -78,8 +78,12 @@ Never a new loose doc.
   `tools/gemini/batch.py push <NAME> <IDs…> --pr N` → one [GEMINI-HANDOFF] email → Gemini listens strictly to each
   lesson, writes line edits (never a fact) and re-listens up to three rounds → `batch.py pull <NAME>` →
   `batch.py apply <ID> <NAME>` per lesson (check every CHECK line and every edit, write cues for new lines) → lint →
-  **one** content-review agent for the whole batch → fix → lock all, one PR. **Batch 1 (A03 A04 A05 A06 A08) sent
-  2026-12-12** (A07 is the built template in the old format: separate).
+  **one** content-review agent for the whole batch → fix → lock all, one PR. **Batch 1 (A03 A04 A05 A06 A08) LOCKED 2026-12-12** (A03 c5, A04 c5, A05 c4, A06 c5, A08 c4): strict Gemini 6–7 → 9 / 8–9,
+  every edit checked by Claude (5 reverted or reworded: quiz give-aways, "real" for illustrative deals, a goodbye clash),
+  `course/bfm/_batches/review_batch1.md` 0 H / 1 M / 11 L fixed; voice pages in the A+C artifact. **Check Gemini's edits for
+  give-aways**: it fixes "answer before the pause" and "number remembered from minutes ago" by restating figures, and
+  sometimes restates the answer itself. `batch.py pull` handles Gemini's `.md.md` names and unlabelled fences; `apply`
+  moves answer boxes to the answer line and flags changed number words. Next: batch 2 (A09 onward; A07 separate).
 - **HANDOFF (2026-12-08, second session; branch `ccr-bbf94300-kg7f3z`). Resume here.**
   - **C07 c11.2 and C07b c8.1 LOCKED (2026-12-08).** Owner's Gemini: C07 c9 6 / 4.5 → c11.1 7 / 6; C07b c5 6 / 5 → c7.1
     6 / 5 ("each fact with its own bucket"). Owner chose exam cards (lesson_spec "Heard, not read"), then "fold C07b, then

@@ -1,6 +1,6 @@
 # A08 · "Paper you can trust" · CLASS EDITION (script c2, with cue sheet)
 
-- **Status**: **c3 locked**, 2026-11-21: re-review c2 ADOPT (`review_c2.md`), its Lows 1, 3–12 applied (Low 2 left out for length). c2, 2026-11-21: every High and Medium of the three c1 reviews fixed (`review_ack_c1.md`). c1,
+- **Status**: **c4 locked (2026-12-12, batch 1)**: strict Gemini listen-and-adjust 7/7 → 9/9 (`gemini_edits_batch1.md`), every edit checked (give-aways and "real" removed, cues tidied); content review `course/bfm/_batches/review_batch1.md` ADOPT, 0 H / 0 M / 1 L, fixed. Previous version kept as `script_class_c3.md`. Earlier: **c3 locked**, 2026-11-21: re-review c2 ADOPT (`review_c2.md`), its Lows 1, 3–12 applied (Low 2 left out for length). c2, 2026-11-21: every High and Medium of the three c1 reviews fixed (`review_ack_c1.md`). c1,
   2026-11-21. Standard style (`course/spec/lesson_spec.md`): concepts and stories, no sums.
 - **Plan**: `course/bfm/A/plans_A.md` §A08. Course order v4: A07 → **A08** → A09.
 - **Syllabus**: A4.1 (definition), A4.2 (types), A4.3 (operations), A4.5 (parties' liabilities, with A09), A4.7 (risks,
@@ -140,7 +140,7 @@ N028 · The nominated bank is the bank where she can present documents and get p
 N029 · Negotiation means the nominated bank buys her documents, paying her before the issuing bank pays it back.
 > 1 N: "negotiation = nominated bank buys the documents, pays in advance" [F4]
 
-N030 · Sometimes a third bank pays the nominated bank, for the issuing bank. That's the reimbursing bank. More next class. That's the whole cast of banks.
+N030 · Sometimes a third bank pays the nominated bank, for the issuing bank. That's the reimbursing bank, more on it next class. And that's the whole cast of banks.
 > 1 N: "reimbursing bank → URR 725 (A09)" · H: 3 s
 
 N031 · Who can change the L-C? Not the buyer and his bank alone. To amend or cancel, three must agree: issuing bank, confirming bank if any, and beneficiary.
