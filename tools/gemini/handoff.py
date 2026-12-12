@@ -95,7 +95,7 @@ exam_prep: <n>
 keep_watching: <n>
 verdict: <PASS if clarity and flow are both 8 or more, else FIX>
 ```
-Then send a short email with the subject `[GEMINI-RESULT] {repo} {lid} listener-review` (the from_gemini link in the
+Then send a short email with the subject `[GEMINI-RESULT] {repo} {lid} {ver} listener-review` (the from_gemini link in the
 body). If something stops you (the file will not open, the prompt is unclear), use `verdict: QUESTION` and ask in
 short numbered questions instead.
 """
@@ -136,7 +136,7 @@ def push(lid, ver, pr):
         rurl = drive("push", folder, str(rq)).split()[-1]
     print(f"Pushed request: {rurl}\nSpoken text:    {url}\nLocal copy:     {local.relative_to(ROOT)}\n")
     print("=== WAKE-UP EMAIL (Gmail connector, to the owner's own Gmail, plain text) ===")
-    print(f"Subject: [GEMINI-HANDOFF] {REPO} {lid} listener-review")
+    print(f"Subject: [GEMINI-HANDOFF] {REPO} {lid} {ver} listener-review")  # version in the subject: Gmail threads same-subject mails and Gemini wakes only on a new thread
     print(f"Repo: {REPO}\nLesson: {lid} ({ver})\nTask: listener-review\nHandoff File: {rurl}\n=== END ===")
     if pr:
         print(f"\nThen: subscribe_pr_activity on PR #{pr}, and one send_later check-in about 15 min from now.")
