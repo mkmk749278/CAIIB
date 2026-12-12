@@ -1,4 +1,4 @@
-# A00 · "The market behind the counter" · CLASS EDITION (script c14, with cue sheet)
+# A00 · "The market behind the counter" · CLASS EDITION (script c14.1, with cue sheet)
 
 - **Why this file**: owner, 2026-11-21, after watching A00 r3: "narration still not like a class feel; injecting the
   concept into the student's mind is important… do another video with these fixes, then we can understand which is
@@ -9,6 +9,7 @@
   ways, the wrong belief broken, a worked example, a pause check and "the one thing"; value dates get their own
   chapter; a mixed round; the closing map is filled from memory first; the learner answers the opening customer as
   the officer; a "you can now" self-check.
+- **c14.1 (2026-12-12)**: Gemini c14 PASS (`gemini_listener_c14.md`: clarity 9, flow 8, exam prep 9, keep watching 9; no STOPS); polish: a signpost before the players and motives (N049), current-account caps vs capital limits told apart (N137c), the branch-three recap tightened (N163). "Japan's rainfall" kept on purpose (every agent listener named it a highlight).
 - **c14 (2026-12-12)**: first hands-free Gemini listener (`gemini_listener_c13.md`: clarity 8, flow 7, exam prep 9) with the agent c13 listener (8 / 7.5): parity opens with the short version ("the extra interest is taken back in the forward rate") and spells out the discount flip ("bigger number, premium? Careful: more rupees for the same dollar = each rupee worth less later"); the road in two stretches (controlled years to 1991; four reform steps 1991–94, 1994 as step four); notebook lines become "pause the video if you want to jot them down" (2 s); the holiday rule gets its reason (time to plan → back; no time → forward); buyers / sellers instead of wanting / offering side; "Count with me"; LC / bill forward promise dropped; FBIL benchmark line tightened. Old copy `script_class_c13.md`.
 - **c13 (2026-12-12)**: listener c12 (`listener_A00_c12.md`: clarity 8, flow 7): order fixed. Interest rate parity moved to the end of chapter 4, after the see-saw checks, opening "One last thing about interest rates" (the second "back to…" turn gone), the trade spoken as three numbered steps; the customer-forward holiday rule moved after the spot drills with a bridge ("spot steps past a holiday; a forward has a fixed date"); Saturday caveat to screen only; "one term", five motives in five sentences, arbitrage kinds line. Old copy `script_class_c12.md`.
 - **c12 (2026-12-12)**: listener c11 (`listener_A00_c11.md`: clarity 8, flow 7.5) and `review_c11.md` (ADOPT WITH FIXES, 0 H / 2 M / 6 L) applied: parity bridged from the economy group and spoken as "roughly three percent above, about eighty-seven and a half" (87.45 on screen, fact sheet row 20a, numericals.md), question split with a hold (N112e–f), "Back to today's rate" turn (N117); post seven "one year on, a different kind of freedom"; 1994 in the map recap; technical group given its reason; holiday memory line with the three working days; RBI published the reference rate until July 2018; LERMS 40/60 in the notebook road; easy tom drill dropped (N090; tom stays in the mixed round); "has moved". Old copy `script_class_c11.md`.
@@ -182,7 +183,7 @@ N047 · And because it lives on screens, it follows the sun. The day starts in S
 N048 · In India, the normal hours for rupee deals are nine in the morning to five in the evening, Monday to Friday.
 > 1 G: Mumbai · 2 C: "9 a.m. to 5 p.m. IST · Mon–Fri · FEDAI Rule 1.1" [F9]
 
-N049 · Who trades in this market? Six kinds of players, and you know most of them already. The central bank, that is R-B-I. Banks. Companies. Investors and funds. Brokers, who bring buyers and sellers together. And individuals, like your customer.
+N049 · So that's where the market lives. For the exam, keep two short lists about it: who trades here, and why. Who first. Six kinds of players, and you know most of them already. The central bank, that is R-B-I. Banks. Companies. Investors and funds. Brokers, who bring buyers and sellers together. And individuals, like your customer.
 > 1 S: player tags write one by one: "central bank" "banks" "companies" "investors and funds" "brokers" "individuals" [F11]
 
 N052 · And why do they come to this market? Some to pay for trade. Some to invest. Some to protect themselves from a rate change. Some to bet on one. And some to catch a price gap. These five reasons have short names: trade, investment, hedging, speculation and arbitrage.
@@ -434,7 +435,7 @@ N137 · Step three. March nineteen ninety-three. The two rates were unified into
 N137b · And step four, one year on, is a different kind of freedom. In August nineteen ninety-four, the rupee became convertible on the current account. India accepted Article Eight of the I-M-F, the International Monetary Fund: a promise to let everyday foreign payments, like trade, travel and money sent home, flow freely.
 > 1 S: step 4 "Aug 1994 · current account convertible · IMF Art. VIII" [F29]
 
-N137c · Convertible on the current account means you can change rupees into dollars for trade, services or travel without special permission. A few items are still banned, a few need approval, and a few have a limit; you'll meet that list in the class on remittances. Capital moves, like investing abroad, still have limits.
+N137c · Convertible on the current account means you can change rupees into dollars for trade, services or travel without special permission. A few of those items are still banned, a few need approval, and a few have a cap; you'll meet that list in the class on remittances. Capital moves, like investing abroad, are a separate matter, with their own limits.
 > 1 S: "₹ → $ for trade · services · travel ✓" · 2 S: "a few banned · a few need approval · a few capped" [F29a] · 3 S: "capital: limits" greyed
 
 N137a · If you want the road in your notebook, pause the video and jot it down. Controlled years: par value, nineteen seventy-one sterling, seventy-five basket. Reform steps: ninety-one devaluation, ninety-two dual rate, forty and sixty, ninety-three unified, ninety-four current account convertible.
@@ -507,7 +508,7 @@ N161 · The money, plus three pockets. Branch two: what is its price, and where 
 N162 · Rupees per dollar, a direct quote; more rupees means a weaker rupee. An over-the-counter market with no building, six players, and two floors, interbank and merchant. Branch three: the value dates.
 > 1 M: branch 2 fills · H: 5 s
 
-N163 · Cash, tom, spot, forward. Spot on the second working day. A customer's forward that falls on a holiday known at least three working days ahead goes back; a sudden holiday, forward. Branch four: what moves the rate?
+N163 · Cash, tom, spot, forward. Spot is the second working day. And a customer's forward on a holiday: known three working days early, go back; sudden, go forward. Branch four: what moves the rate?
 > 1 M: branch 3 fills · H: 5 s
 
 N164 · One see-saw, three groups of causes, and two traps: inflation, and the forward discount. Branch five: who sets India's rate?
