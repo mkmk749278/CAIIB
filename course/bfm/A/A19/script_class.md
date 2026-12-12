@@ -1,5 +1,5 @@
-# A19 · "Borrowing from abroad: ECB, depository receipts, and overseas bonds" · CLASS EDITION (script c1, with cue sheet)
-* Status: **c2 locked**, 2026-11-24: Gemini draft c1 (skill + Deep Research, gate PASS, 18 primary links), cross-model review by Claude (`review_c1.md`). c1, 2026-11-24.
+# A19 · "Borrowing from abroad: ECB, depository receipts, and overseas bonds" · CLASS EDITION (script c3, with cue sheet)
+* Status: **c3 locked (2026-12-12, batch 4)**: strict Gemini listen-and-adjust 7/7 → 9/9 (`gemini_edits_batch4.md`), every edit checked; content review `course/bfm/_batches/review_batch4.md` 0 H / 0 M / 1 L, fixed (N073 recall line); Claude moved Gemini's inline holds into the cues (two-question checks hold 8 s). Previous version kept as `script_class_c2.md`. Earlier: **c2 locked**, 2026-11-24: Gemini draft c1 (skill + Deep Research, gate PASS, 18 primary links), cross-model review by Claude (`review_c1.md`). c1, 2026-11-24.
 * Plan: course/bfm/A/plans_A.md §A19 (all 10 v3 depth additions covered). Course order v4: A18 → A19 → A19b.
 * Syllabus: A6.1 (ECB: concepts), A6.2 (ECB: other operational concepts), A6.3 (Reporting requirements), A6.4 (Conversion of ECB into equity), A8.5 (Short notes: ECB, ADR/GDR, FCCB; also syllabus C3.2, C3.3, C3.4, C3.6).
 * Facts: A19_fact_sheet, rows cited as [F1]–[F28]. Sums: A19_numericals (verified two ways in Python Decimal). Practice: A19_practice.
@@ -252,7 +252,7 @@ N071 · Yes, two-way conversion is permitted. Two: who files Form D-R-R, and wit
 N072 · The Domestic Custodian, within thirty days of close. Three: does an Indian company's F-C-C-B count inside the F-D-I sectoral cap before conversion?
 > 1 N: '2. Domestic Custodian, 30 days ✓' [F15] · H: 4 s
 
-N073 · No—outside the sectoral cap until converted into equity. Now recall today's three branches from memory. First: E-C-B.
+N073 · No—outside the sectoral cap until converted into equity. Now say this bridge back to me, lane by lane. First: E-C-B.
 > 1 N: '3. No, outside cap till conversion ✓' [F17] · 2 M: blank branch 'Borrowing from abroad' (4 empty nodes) · H: 4 s
 
 N074 · Higher of one billion or three hundred percent net worth, three-year M-A-M-P, market cost, guarantee bar, seven-day event E-C-B Two. Second: A-D-R, G-D-R, I-D-R.

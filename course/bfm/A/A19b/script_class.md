@@ -1,5 +1,5 @@
-# A19b · "Foreign investment: who, into what, how" · CLASS EDITION (script c1, with cue sheet)
-* Status: **c2 locked**, 2026-11-24: Gemini draft c1 (skill + Deep Research, gate PASS), cross-model review by Claude (`review_c1.md`). c1, 2026-11-24. Standard style (lesson_spec.md): one question per idea, one pause check per chapter, at most one light line per chapter, plain words; ~14 min.
+# A19b · "Foreign investment: who, into what, how" · CLASS EDITION (script c3, with cue sheet)
+* Status: **c3 locked (2026-12-12, batch 4)**: strict Gemini listen-and-adjust 7/8 → 9/9 (`gemini_edits_batch4.md`), every edit checked; content review `course/bfm/_batches/review_batch4.md` 0 H / 1 M / 2 L, fixed (N048 Press Note Three: land-border entity, citizen, or beneficial owner from such a country). Previous version kept as `script_class_c2.md`. Earlier: **c2 locked**, 2026-11-24: Gemini draft c1 (skill + Deep Research, gate PASS), cross-model review by Claude (`review_c1.md`). c1, 2026-11-24. Standard style (lesson_spec.md): one question per idea, one pause check per chapter, at most one light line per chapter, plain words; ~14 min.
 * Plan: course/bfm/A/plans_A.md §A19b (v4 split: A19b = A6.5, A6.6, A6.7, A6.8, A6.9, A6.12; A19c = A6.10, A6.11, A6.13, A6.14; v3 additions (1)–(7), (12)–(14) = 10 additions). Course order v4: A19 → A19b → A19c → A20.
 * Syllabus: A6.5 (key concepts), A6.6 (eligible foreign investors), A6.7 (eligible investee entities), A6.8 (eligible investment instruments), A6.9 (prohibited sectors), A6.12 (snapshot of NDI Rules).
 * Facts: `research/bfm/facts/A6.5-A6.12_A19b.md` (rows [F1]–[F47]). Sums: A19b_numericals. Practice: A19b_practice.
@@ -52,7 +52,7 @@ N010 · Keep that answer. Today we clear every toll booth on India's equity lane
 N011 · Foreign investment follows the Non-Debt Instruments Rules, twenty nineteen, updated to September twenty twenty-six.
 > 1 S: chapter title "1 · The equity lane & NDI snapshot" · 2 M: "Equity lane: NDI Rules 2019" [F1]
 
-N012 · Non-debt covers nine classes, including company equity, Limited Liability Partnership or L-L-P capital, real-estate and infrastructure trusts — R-E-I-Ts and Inv-I-Ts — Alternative Investment Funds or A-I-Fs, property, and equity receipts.
+N012 · Non-debt covers nine classes, including company equity, Limited Liability Partnership or L-L-P capital, real-estate and infrastructure investment trusts, R-E-I-Ts and Inv-I-Ts, Alternative Investment Funds or A-I-Fs, property, and equity receipts.
 > 1 C: names-first card "Non-Debt Instruments (r. 2(ai)): 9 classes" · 2 N: "Equity · LLP · REIT/InvIT/AIF · MF/ETF >50% equity · property · equity DRs" [F2]
 
 N013 · Mutual funds or E-T-Fs over fifty per cent equity are non-debt; fifty per cent or less, debt.
@@ -101,7 +101,7 @@ N027 · Add diluted shares: eighty plus twenty is one hundred lakh. Nine over on
 > 1 S: keys "80 + 20 = 100 · 9 ÷ 100 × 100 = 9 %" · 2 N: "9.00% < 10% → FPI ✓" [F6, F7]
 
 N028 · Try another: eighty lakh shares plus ten lakh warrants converting one-for-one. F-P-I holds nine lakh shares.
-> 1 C: numerical card "Q2 (faded): 80L equity + 10L warrants · FPI holds 9L shares"
+> 1 C: numerical card "Q2 (faded): 80L equity + 10L warrants · FPI holds 9L shares" · H: 6 s
 
 N029 · Diluted total is ninety lakh. Nine divided by ninety is ten per cent—that crosses into F-D-I.
 > 1 S: keys "80 + 10 = 90 · 9 ÷ 90 × 100 = 10 %" · 2 N: "10.00% ≥ 10% → FDI ✓" [F6, F7]
@@ -162,7 +162,7 @@ N046 · Ninety days. Now step up to toll booth one: who may invest under the N-D
 N047 · Any non-resident may invest under Schedule One, subject to five country and investor rules.
 > 1 C: card "General rule: any PROI (r. 6(a))" [F18]
 
-N048 · One: under Press Note Three, any land-border entity, citizen, or beneficial owner under the Prevention of Money Laundering Act, P-M-L-A, needs Government approval.
+N048 · One: under Press Note Three, an entity or citizen of a country sharing a land border with India needs Government approval, and so does any investor whose beneficial owner, as the Prevention of Money Laundering Act, P-M-L-A, defines it, is from such a country.
 > 1 C: card "Land-border (PN3 + May 2026): Govt route only · PMLA beneficial owner test" [F19]
 
 N049 · Even a Singapore firm triggers this if beneficially owned from a land-border country—check Meridian.

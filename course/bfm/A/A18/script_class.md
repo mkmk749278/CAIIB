@@ -1,5 +1,5 @@
-# A18 · "Residency and loans to NRIs: case" · CLASS EDITION (script c1, with cue sheet)
-* Status: **c4 locked**, 2026-12-06: IIBF-book check: new Chapter 4 (NRI property, debt routes, firm capital, don'ts; F26–F33), independent review `review_c4.md` ADOPT WITH FIXES, Medium and Lows applied (`c4_changes.md`). **c2 locked**, 2026-11-24: Gemini draft c1 (skill + Deep Research), cross-model review by Claude (`review_c1.md`: key rows checked in the RBI text, fixes applied). c1, 2026-11-24.
+# A18 · "Residency and loans to NRIs: case" · CLASS EDITION (script c5, with cue sheet)
+* Status: **c5 locked (2026-12-12, batch 4)**: strict Gemini listen-and-adjust 7/8 → 9/9 (`gemini_edits_batch4.md`), every edit checked; content review `course/bfm/_batches/review_batch4.md` 0 H / 0 M / 2 L, fixed (N062 'this tax year'; N077 'three topics'). Previous version kept as `script_class_c4.md`. Earlier: **c4 locked**, 2026-12-06: IIBF-book check: new Chapter 4 (NRI property, debt routes, firm capital, don'ts; F26–F33), independent review `review_c4.md` ADOPT WITH FIXES, Medium and Lows applied (`c4_changes.md`). **c2 locked**, 2026-11-24: Gemini draft c1 (skill + Deep Research), cross-model review by Claude (`review_c1.md`: key rows checked in the RBI text, fixes applied). c1, 2026-11-24.
 * Plan: course/bfm/A/plans_A.md §A18 (all 7 v3 depth additions covered: barred end-uses incl. TDR, no repatriation, no FX benefit on third-party loans, repayment sources, no early withdrawal of pledged deposit, housing loan repayment incl. rent & no NRE/FCNR credit / stage-linked disbursal, and Income-tax Act 2025 residency citations). Course order: A17 → A18 → A19.
 * Syllabus: A3.4 (residency), A3.6 (with A17; property and investment routes in Chapter 4 from c4), A3.7 (Advances to non-residents against non-resident deposits), A3.8 (Housing loans to non-resident Indians).
 * Facts: `research/bfm/facts/A3.4-A3.8_A18.md`, rows cited as [F1]–[F25]. Sums: `numericals.md` (re-solved by Claude). Practice: `practice.md`.
@@ -257,7 +257,7 @@ N060m · Two. The third goes through N-R-O, within one million dollars. Remember
 N061 · Now a five-question exam case on Vikram. Warm-up: can housing loan proceeds be credited into an N-R-E account?
 > 1 S: chapter title "5 · Case Study: Vikram" · H: 3 s
 
-N062 · Never. Vikram's profile: Indian citizen, abroad six years, returns one November twenty twenty-six, one-fifty-one days in India this year, one-twenty days in the four preceding years, and twenty lakh Indian consulting income.
+N062 · Never. Vikram's profile: Indian citizen, abroad six years, returns one November twenty twenty-six, one-fifty-one days in India this tax year, one-twenty days in the four preceding years, and twenty lakh Indian consulting income.
 > 1 N: "never ✓" · 2 S: case card "Vikram · returns 1 Nov 2026 · 151d · ₹20L Indian income · 120d in 4 prior yrs"
 
 N063 · Question one: what is Vikram's FEMA status on one November twenty twenty-six, and what happens to his N-R-E account? Pause and answer.
@@ -302,7 +302,7 @@ N074 · Mixed check. One: under Income-tax Act twenty twenty-five, which section
 N075 · Section six-thirteen. Two: does T-D-R trading appear on FEMA Regulation three-A's barred end-use list?
 > 1 N: "s. 6(13) ✓" · H: 4 s
 
-N077 · Yes, barred from February twenty twenty-six. Now recall today's three branches from memory. First: Residency.
+N077 · Yes, barred from February twenty twenty-six. Now recall today's three topics from memory. First: Residency.
 > 1 N: "yes, Reg. 3A ✓" · 2 M: branch "People abroad" (A17 nodes filled); 3 blank amber nodes: "residency · NRI loans · property" · H: 4 s
 
 N078 · FEMA: prior-year one-eighty-two days plus intention; Income-tax twenty twenty-five: current tax-year days, Deemed Resident six-seven, R-N-O-R six-thirteen. Second: N-R-I loans.
