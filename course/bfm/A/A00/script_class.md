@@ -1,4 +1,4 @@
-# A00 · "The market behind the counter" · CLASS EDITION (script c14.1, with cue sheet)
+# A00 · "The market behind the counter" · CLASS EDITION (script c14.2, LOCKED, with cue sheet)
 
 - **Why this file**: owner, 2026-11-21, after watching A00 r3: "narration still not like a class feel; injecting the
   concept into the student's mind is important… do another video with these fixes, then we can understand which is
@@ -9,6 +9,7 @@
   ways, the wrong belief broken, a worked example, a pause check and "the one thing"; value dates get their own
   chapter; a mixed round; the closing map is filled from memory first; the learner answers the opening customer as
   the officer; a "you can now" self-check.
+- **c14.2 LOCKED (2026-12-12)**: final content review `review_c14.md` ADOPT WITH FIXES (0 H / 1 M / 6 L): M1 "devalued in two rounds" (N133); L2 cue "steps dim"; L3 holiday rule added to the chapter habit line (N093); L4 fact sheet row 20a; L5 "the next year" (N137b); L6 Saturday card keeps the individual-deals exception; L1 (LC / bill named before pocket two) left as is: Gemini c14 marked it a momentary flicker, defined 30 s later. Locked on Gemini listener c14 PASS (9 / 8 / 9 / 9) + this content review.
 - **c14.1 (2026-12-12)**: Gemini c14 PASS (`gemini_listener_c14.md`: clarity 9, flow 8, exam prep 9, keep watching 9; no STOPS); polish: a signpost before the players and motives (N049), current-account caps vs capital limits told apart (N137c), the branch-three recap tightened (N163). "Japan's rainfall" kept on purpose (every agent listener named it a highlight).
 - **c14 (2026-12-12)**: first hands-free Gemini listener (`gemini_listener_c13.md`: clarity 8, flow 7, exam prep 9) with the agent c13 listener (8 / 7.5): parity opens with the short version ("the extra interest is taken back in the forward rate") and spells out the discount flip ("bigger number, premium? Careful: more rupees for the same dollar = each rupee worth less later"); the road in two stretches (controlled years to 1991; four reform steps 1991–94, 1994 as step four); notebook lines become "pause the video if you want to jot them down" (2 s); the holiday rule gets its reason (time to plan → back; no time → forward); buyers / sellers instead of wanting / offering side; "Count with me"; LC / bill forward promise dropped; FBIL benchmark line tightened. Old copy `script_class_c13.md`.
 - **c13 (2026-12-12)**: listener c12 (`listener_A00_c12.md`: clarity 8, flow 7): order fixed. Interest rate parity moved to the end of chapter 4, after the see-saw checks, opening "One last thing about interest rates" (the second "back to…" turn gone), the trade spoken as three numbered steps; the customer-forward holiday rule moved after the spot drills with a bridge ("spot steps past a holiday; a forward has a fixed date"); Saturday caveat to screen only; "one term", five motives in five sentences, arbitrage kinds line. Old copy `script_class_c12.md`.
@@ -270,7 +271,7 @@ N079 · Now, the word working. Count with me. A deal on Friday, spot. Saturday d
 > 1 S: calendar Fri–Tue; a grey cross on Sat, on Sun, as named · 2 S: "1" Mon, "2" Tue
 
 N079a · Why not Saturday? In India, the forex market itself does not work on Saturday. So when you count working days for a value date, skip Saturday, always.
-> 1 C: card "Saturday · not a forex working day · never in the count" [F9; a few individual deals may still happen, FEDAI 1.2: screen only] · 2 B: strike "Sat"
+> 1 C: card "Saturday · not a forex working day · a few individual deals only (FEDAI 1.2) · never in the count" [F9] · 2 B: strike "Sat"
 
 N080 · So, our exporter's spot deal on Friday. Do his rupees come on Monday, or Tuesday?
 > 1 S: the "Mon?" "Tue?" tags return · H: 3 s
@@ -305,8 +306,8 @@ N087 · Apply it. A customer's forward contract falls due on a holiday announced
 N088 · Before. It was known early, so go back. If it had been declared suddenly, the next working day.
 > 1 B: circle "back" on the hook card
 
-N093 · [seriously] The habit that saves you here: count working days only, and spot is the second one.
-> 1 B: the boxed "SPOT = 2nd working day" pulses; everything else dims · 2 M: map node 3 "deal dates" · H: 1 s
+N093 · [seriously] The habit that saves you here: count working days only, and spot is the second one. And for a customer's forward on a holiday: known early, go back; sudden, go forward.
+> 1 B: the boxed "SPOT = 2nd working day" pulses, then the hook card "known early → back · sudden → forward"; everything else dims · 2 M: map node 3 "deal dates" · H: 1 s
 
 ## Chapter 4 · Why rates move
 
@@ -417,8 +418,8 @@ N131 · When that system broke down in nineteen seventy-one, the rupee was linke
 N132 · And from September nineteen seventy-five, it was pegged to a basket of currencies, so that no single currency could pull it around. That ends the controlled years.
 > 1 S: marker "Sept 1975 · basket peg" [F25] · 2 S: the controlled stretch closes
 
-N133 · The reform steps begin with a storm. Step one, nineteen ninety-one. India ran short of dollars, and in July the rupee was devalued in two steps, about eighteen percent in all.
-> 1 S: storm cloud · 2 S: step 1 "Jul 1991 · 2 steps · ≈ 18%" [F26]
+N133 · The reform steps begin with a storm. Step one, nineteen ninety-one. India ran short of dollars, and in July the rupee was devalued in two rounds, about eighteen percent in all.
+> 1 S: storm cloud · 2 S: step 1 "Jul 1991 · 2 rounds · ≈ 18%" [F26]
 
 N134 · So was the nineteen ninety-one cut a devaluation, or a depreciation?
 > 1 S: the compare card returns small · H: 3 s
@@ -432,7 +433,7 @@ N136 · Step two. March nineteen ninety-two, LERMS, the Liberalised Exchange Rat
 N137 · Step three. March nineteen ninety-three. The two rates were unified into one. From then on, the rupee's rate is market determined.
 > 1 S: step 3 "Mar 1993 · unified" [F28] · 2 B: circle "1993" on step 3
 
-N137b · And step four, one year on, is a different kind of freedom. In August nineteen ninety-four, the rupee became convertible on the current account. India accepted Article Eight of the I-M-F, the International Monetary Fund: a promise to let everyday foreign payments, like trade, travel and money sent home, flow freely.
+N137b · And step four, the next year, is a different kind of freedom. In August nineteen ninety-four, the rupee became convertible on the current account. India accepted Article Eight of the I-M-F, the International Monetary Fund: a promise to let everyday foreign payments, like trade, travel and money sent home, flow freely.
 > 1 S: step 4 "Aug 1994 · current account convertible · IMF Art. VIII" [F29]
 
 N137c · Convertible on the current account means you can change rupees into dollars for trade, services or travel without special permission. A few of those items are still banned, a few need approval, and a few have a cap; you'll meet that list in the class on remittances. Capital moves, like investing abroad, are a separate matter, with their own limits.
@@ -442,7 +443,7 @@ N137a · If you want the road in your notebook, pause the video and jot it down.
 > 1 S: the margin notebook gets the road in its two stretches as each is spoken · H: 2 s
 
 N140 · Here's the one the exam loves to ask. Since when has the rupee's rate been market determined?
-> 1 S: the road; posts dim · H: 3 s
+> 1 S: the road; steps dim · H: 3 s
 
 N141 · March nineteen ninety-three. Not ninety-one, that was the devaluation. Not ninety-two, that was the dual rate.
 > 1 G: the circled "1993" on step 3 · 2 N: "1991 devalued · 1992 dual · 1993 unified"
