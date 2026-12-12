@@ -1,5 +1,5 @@
-# A17 · "NRE, NRO, FCNR(B), SNRR: one table you will never forget" · CLASS EDITION (script c1, with cue sheet)
-* Status: **c2 locked**, 2026-11-24: Gemini draft c1 (Gemini 4 Neon with the `caiib-bfm-lesson` skill and Deep Research), cross-model review by Claude (`review_c1.md`: every key row checked in the RBI text, 6 fixes applied). c1, 2026-11-24.
+# A17 · "NRE, NRO, FCNR(B), SNRR: one table you will never forget" · CLASS EDITION (script c3, with cue sheet)
+* Status: **c3 locked (2026-12-12, batch 4)**: strict Gemini listen-and-adjust 7/8 → 9/9 (`gemini_edits_batch4.md`), every edit checked; content review `course/bfm/_batches/review_batch4.md` 0 H / 0 M / 1 L (S-N-R-R left for N031, where it is spelled out). Previous version kept as `script_class_c2.md`. Earlier: **c2 locked**, 2026-11-24: Gemini draft c1 (Gemini 4 Neon with the `caiib-bfm-lesson` skill and Deep Research), cross-model review by Claude (`review_c1.md`: every key row checked in the RBI text, 6 fixes applied). c1, 2026-11-24.
 * Plan: course/bfm/A/plans_A.md §A17 (all 9 v3 depth additions covered: RFC/RFC(D), POA limits, Forms 145/146 [formerly 15CA/15CB], FCNR(B) interest conventions, SNRR 2025–2026 rules, PIO/OCI, OCBs, NDI Rules Sch. III/IV investments, Ch. IX immovable property). Course order: A16b → A17 → A18.
 * Syllabus: A3.4 (NRI banking), A3.5 (NRI accounts: rupee and foreign currency accounts), A3.6 (Facilities to NRIs — investments and property headlines; loans in A18).
 * Facts: `research/bfm/facts/A3.4-A3.6_A17.md`, rows cited as [F1]–[F34]. Sums: `numericals.md` (re-solved by Claude, all match). Practice: `practice.md`.
@@ -63,10 +63,10 @@ N012 · Anyone not resident is a person resident outside India under section two
 N013 · Yes. Under the Deposit Regulations, an N-R-I is a non-resident Indian citizen. Non-resident plus Indian passport equals N-R-I.
 > 1 C: names-first card "NRI = non-resident + Indian citizen" [F5] · 2 B: underline "Indian citizen"
 
-N014 · Next: P-I-O. A non-resident foreign citizen, excluding Pakistan and Bangladesh, with Indian lineage or an Indian spouse.
+N014 · Next: P-I-O, Person of Indian Origin. A non-resident foreign citizen, excluding Pakistan and Bangladesh, with Indian lineage or an Indian spouse.
 > 1 C: names-first card "PIO = foreign citizen (not Pak/Bang) + Indian roots/spouse" [F6]
 
-N015 · O-C-I under Citizenship Act section seven-A sits inside P-I-O. A foreign spouse needs two years' registered marriage.
+N015 · O-C-I, Overseas Citizen of India, under Citizenship Act section seven-A sits inside P-I-O. A foreign spouse needs two years' registered marriage.
 > 1 N: "OCI (s. 7A) ⊂ PIO · spouse ≥ 2 yrs" [F6]
 
 N016 · Remember nine January twenty-fifteen: the old P-I-O card scheme ended, and all P-I-O cardholders were deemed O-C-I cardholders.
@@ -99,7 +99,7 @@ N023 · No, derecognised in two thousand three. Remember: N-R-I is Indian citize
 N024 · Now open the four drawers. A date to start: which year did R-B-I derecognise O-C-Bs?
 > 1 S: chapter title "2 · The four drawers" · H: 3 s
 
-N025 · Two thousand three. Meet the cabinet: N-R-E, N-R-O, F-C-N-R-B, and S-N-R-R.
+N025 · Two thousand three. Meet the cabinet: N-R-E, Non-Resident External; N-R-O, Non-Resident Ordinary; F-C-N-R-B, Foreign Currency Non-Resident Bank; and S-N-R-R.
 > 1 S: four drawers labelled "NRE (green)" · "NRO (amber)" · "FCNR(B) (blue)" · "SNRR (grey)"
 
 N026 · N-R-E and F-C-N-R-B are only for N-R-Is and P-I-Os or O-C-Is. N-R-O and S-N-R-R accept any non-resident.
@@ -148,7 +148,7 @@ N040 · Watch the tax-form trap on N-R-O repatriation. Under Income-tax Rules tw
 > 1 C: trap card "OLD: Form 15CA / 15CB (Rule 37BB)" vs "NEW (1 Apr 2026): Form 145 / 146 (Rule 220)" [F14]
 
 N041 · Form one-forty-five replaces fifteen-C-A; Form one-forty-six replaces fifteen-C-B, the C-A certificate needed above five lakh rupees.
-> 1 N: "Form 145 (undertaking) · Form 146 (CA cert > ₹5 lakh)" [F14]
+> 1 N: "Form 145 (undertaking) · Form 146 (CA cert > ₹5 lakh)" [F14] · H: 3 s
 
 N042 · One more trap: Power of Attorney holders. Meera's brother holds her N-R-E P-O-A. He can pay local bills and remit to Meera herself.
 > 1 N: "POA CAN: local bills, investments, remit to holder" [F17]
@@ -189,7 +189,7 @@ N052 · F-C-N-R-B is in dollars. The bank must return exact dollars whatever the
 N053 · Rate ceilings today: N-R-E and N-R-O rates cannot be higher than the bank's comparable domestic rupee term deposits.
 > 1 N: "NRE/NRO ceiling ≤ comparable domestic ₹ TD" [F20]
 
-N054 · F-C-N-R-B ceilings: Overnight A-R-R or Swap plus two-fifty basis points for one to under three years, plus three-fifty for three to five.
+N054 · F-C-N-R-B ceilings: Overnight Alternative Reference Rate, A-R-R, or Swap plus two-fifty basis points for one to under three years, plus three-fifty for three to five.
 > 1 N: "FCNR(B) ceiling: ARR/Swap +250 bps (1–<3y) · +350 bps (3–5y)" [F20]
 
 N055 · Trap alert! In June twenty twenty-six, R-B-I briefly lifted three-year N-R-E and F-C-N-R-B ceilings with C-R-R, S-L-R, and swap relief.
@@ -201,7 +201,7 @@ N056 · That window ended thirty-one August twenty twenty-six; December twenty t
 N057 · Tax under the Income-tax Act, twenty twenty-five: N-R-E interest is exempt, as long as you are a FEMA non-resident.
 > 1 N: "NRE interest: exempt (IT Act 2025 s. 11 Sch. IV Sl. 1)" [F24]
 
-N058 · F-C-N-R-B interest is exempt for non-residents, and for R-N-O-Rs. Many think N-R-O interest is tax-free too. Wrong.
+N058 · F-C-N-R-B interest is exempt for non-residents, and for R-N-O-Rs, people who are Resident but Not Ordinarily Resident; we meet them next chapter. Many think N-R-O interest is tax-free too. Wrong.
 > 1 N: "FCNR(B) interest: exempt (s. 11 Sch. IV Sl. 14 · NR/RNOR)" [F24] · 2 B: strike "NRO tax-free?"
 
 N059 · N-R-O interest suffers T-D-S: thirty percent, plus surcharge, plus four percent cess, unless a tax treaty gives a lower rate.
@@ -217,7 +217,7 @@ N062 · Now F-C-N-R-B interest rules: three-sixty days a year, compounded every 
 > 1 B: box "FCNR(B): 360-day yr · 180-day compound + actual days · 6-mo reset" [F22]
 
 N063 · Breaking F-C-N-R-B before one year pays zero interest. Overdue deposits renewed within fourteen days earn the lower rate. Interest rounds to two decimals.
-> 1 N: "<1 yr = 0% · overdue ≤14d = lower rate · round 2 dec" [F22, F23]
+> 1 N: "<1 yr = 0% · overdue ≤14d = lower rate · round 2 dec" [F22, F23] · H: 3 s
 
 N064 · Worked sum, calculators out. Meera deposits twenty thousand dollars in F-C-N-R-B for one year, three-sixty-five days, at five percent. Illustrative.
 > 1 S: sum card "USD 20,000 · 365 days · 5.00% p.a. (illustrative)" [F31]
@@ -282,7 +282,7 @@ N082 · R-F-C-D is strictly a non-interest-bearing current account. Monthly infl
 N083 · Tax shield: under section six-thirteen, you are R-N-O-R if non-resident nine of ten years, or in India up to seven-twenty-nine days in seven.
 > 1 N: "RNOR (s. 6(13)): NR 9/10 yrs OR ≤729d in 7 yrs" [F28]
 
-N084 · While R-N-O-R, F-C-N-R-B and R-F-C interest stay tax-free. N-R-E exemption stops on Day one. Once R-O-R, R-F-C is taxable.
+N084 · While R-N-O-R, F-C-N-R-B and R-F-C interest stay tax-free. N-R-E exemption stops on Day one. Once R-O-R, Resident and Ordinarily Resident, R-F-C is taxable.
 > 1 B: box "RNOR: FCNR(B)/RFC exempt · NRE ends Day 1" [F28]
 
 N085 · Facility headlines. Shares on repatriation basis: since June twenty twenty-six, each N-R-I holds under ten percent; all together, at most twenty-four.
@@ -324,7 +324,7 @@ N095 · S-N-R-R. Two: which account allows any resident as a joint holder on for
 N096 · N-R-O. Three: which accounts stay tax-free while R-N-O-R after permanent return?
 > 1 N: "NRO ✓" · H: 4 s
 
-N097 · F-C-N-R-B and R-F-C. Now fill the blank mind map: branch People abroad, five empty nodes. First: N-R-E.
+N097 · F-C-N-R-B and R-F-C. Now recall the five drawers from memory. First: N-R-E.
 > 1 N: "FCNR(B) & RFC ✓" · 2 M: branch "People abroad" with 5 blank amber nodes: NRE · NRO · FCNR(B) · SNRR · RFC · H: 4 s
 
 N098 · Rupees, all forms, repatriable, tax-free for FEMA non-resident, depositor bears FX risk. Second: N-R-O.
@@ -339,7 +339,7 @@ N100 · Foreign currency, fixed deposit only, one to five years, bank bears FX r
 N101 · Rupees, non-interest-bearing, repatriable, no seven-year cap, N-R-O transfers allowed within one million. Fifth: R-F-C.
 > 1 M: node "SNRR" fills · H: 4 s
 
-N102 · Returning N-R-I's foreign currency drawer, freely repatriable, tax-free while R-N-O-R. You can now handle all three syllabus topics; loans come next class.
+N102 · Returning N-R-I's foreign currency drawer, freely repatriable, tax-free while R-N-O-R. That's the full five-drawer picture; loans come next class.
 > 1 M: node "RFC" fills; branch completes · 2 C: "You can now: A3.4 · A3.5 · A3.6 (loans in A18)"
 
 N103 · Homework: draw the five drawers from memory, and solve twenty-five thousand dollars F-C-N-R-B for three-sixty-five days at four percent.

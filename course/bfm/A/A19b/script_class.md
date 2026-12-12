@@ -1,5 +1,5 @@
-# A19b · "Foreign investment: who, into what, how" · CLASS EDITION (script c1, with cue sheet)
-* Status: **c2 locked**, 2026-11-24: Gemini draft c1 (skill + Deep Research, gate PASS), cross-model review by Claude (`review_c1.md`). c1, 2026-11-24. Standard style (lesson_spec.md): one question per idea, one pause check per chapter, at most one light line per chapter, plain words; ~14 min.
+# A19b · "Foreign investment: who, into what, how" · CLASS EDITION (script c3, with cue sheet)
+* Status: **c3 locked (2026-12-12, batch 4)**: strict Gemini listen-and-adjust 7/8 → 9/9 (`gemini_edits_batch4.md`), every edit checked; content review `course/bfm/_batches/review_batch4.md` 0 H / 1 M / 2 L, fixed (N048 Press Note Three: land-border entity, citizen, or beneficial owner from such a country). Previous version kept as `script_class_c2.md`. Earlier: **c2 locked**, 2026-11-24: Gemini draft c1 (skill + Deep Research, gate PASS), cross-model review by Claude (`review_c1.md`). c1, 2026-11-24. Standard style (lesson_spec.md): one question per idea, one pause check per chapter, at most one light line per chapter, plain words; ~14 min.
 * Plan: course/bfm/A/plans_A.md §A19b (v4 split: A19b = A6.5, A6.6, A6.7, A6.8, A6.9, A6.12; A19c = A6.10, A6.11, A6.13, A6.14; v3 additions (1)–(7), (12)–(14) = 10 additions). Course order v4: A19 → A19b → A19c → A20.
 * Syllabus: A6.5 (key concepts), A6.6 (eligible foreign investors), A6.7 (eligible investee entities), A6.8 (eligible investment instruments), A6.9 (prohibited sectors), A6.12 (snapshot of NDI Rules).
 * Facts: `research/bfm/facts/A6.5-A6.12_A19b.md` (rows [F1]–[F47]). Sums: A19b_numericals. Practice: A19b_practice.
@@ -52,7 +52,7 @@ N010 · Keep that answer. Today we clear every toll booth on India's equity lane
 N011 · Foreign investment follows the Non-Debt Instruments Rules, twenty nineteen, updated to September twenty twenty-six.
 > 1 S: chapter title "1 · The equity lane & NDI snapshot" · 2 M: "Equity lane: NDI Rules 2019" [F1]
 
-N012 · Non-debt covers nine classes: company equity, L-L-P capital, R-E-I-Ts, Inv-I-Ts, A-I-Fs, property, and equity receipts.
+N012 · Non-debt covers nine classes, including company equity, Limited Liability Partnership or L-L-P capital, real-estate and infrastructure investment trusts, R-E-I-Ts and Inv-I-Ts, Alternative Investment Funds or A-I-Fs, property, and equity receipts.
 > 1 C: names-first card "Non-Debt Instruments (r. 2(ai)): 9 classes" · 2 N: "Equity · LLP · REIT/InvIT/AIF · MF/ETF >50% equity · property · equity DRs" [F2]
 
 N013 · Mutual funds or E-T-Fs over fifty per cent equity are non-debt; fifty per cent or less, debt.
@@ -91,7 +91,7 @@ N023 · Ten per cent or more is F-D-I; less than ten is F-P-I. What does fully d
 N024 · Count every share outstanding if all convertible debentures, preference shares, warrants, and options converted today.
 > 1 B: underline "all possible sources of conversion" [F7]
 
-N025 · Let's calculate. Listed Apex Auto has eighty lakh equity shares and twenty lakh one-for-one C-C-Ds.
+N025 · Let's calculate. Listed Apex Auto has eighty lakh equity shares and twenty lakh one-for-one compulsorily convertible debentures, C-C-Ds.
 > 1 C: numerical card "Q1 (worked): Apex Auto (listed) · 80L equity + 20L CCDs (1:1) · FPI holds 9L shares" [F7]
 
 N026 · An F-P-I holds nine lakh shares. Dividing nine by eighty gives eleven point two five per cent—wrong.
@@ -100,13 +100,13 @@ N026 · An F-P-I holds nine lakh shares. Dividing nine by eighty gives eleven po
 N027 · Add diluted shares: eighty plus twenty is one hundred lakh. Nine over one hundred is nine per cent—F-P-I.
 > 1 S: keys "80 + 20 = 100 · 9 ÷ 100 × 100 = 9 %" · 2 N: "9.00% < 10% → FPI ✓" [F6, F7]
 
-N028 · Faded check: eighty lakh shares plus ten lakh warrants converting one-for-one. F-P-I holds nine lakh shares.
-> 1 C: numerical card "Q2 (faded): 80L equity + 10L warrants · FPI holds 9L shares"
+N028 · Try another: eighty lakh shares plus ten lakh warrants converting one-for-one. F-P-I holds nine lakh shares.
+> 1 C: numerical card "Q2 (faded): 80L equity + 10L warrants · FPI holds 9L shares" · H: 6 s
 
 N029 · Diluted total is ninety lakh. Nine divided by ninety is ten per cent—that crosses into F-D-I.
 > 1 S: keys "80 + 10 = 90 · 9 ÷ 90 × 100 = 10 %" · 2 N: "10.00% ≥ 10% → FDI ✓" [F6, F7]
 
-N030 · Your turn. Sixty lakh equity shares plus fifteen lakh C-C-P-S converting one-for-one. F-P-I buys eight lakh shares. F-D-I or F-P-I?
+N030 · Your turn. Sixty lakh equity shares plus fifteen lakh compulsorily convertible preference shares, C-C-P-S, converting one-for-one. F-P-I buys eight lakh shares. F-D-I or F-P-I?
 > 1 C: numerical card "Your turn: 60L equity + 15L CCPS · FPI buys 8L shares" · H: 15 s
 
 N031 · Sixty plus fifteen is seventy-five lakh. Eight over seventy-five times one hundred is ten point six seven per cent—F-D-I.
@@ -124,7 +124,7 @@ N034 · It divests the excess or reclassifies its entire stake as F-D-I—never 
 N035 · Reclassification needs prior Government approval if applicable and company concurrence beforehand; otherwise divestment is compulsory.
 > 1 B: underline "prior approval + company concurrence" [F11]
 
-N036 · Now the N-D-I snapshot: routes, caps, and pricing. Entry is automatic—no prior approval—or Government route via F-I-F-P.
+N036 · Now the N-D-I snapshot: routes, caps, and pricing. Entry is automatic—no prior approval—or Government route via F-I-F-P, the Foreign Investment Facilitation Portal.
 > 1 C: snapshot card "Routes: Automatic vs Govt (FIFP) · Default: 100% Automatic (except unlisted financial services)" [F12, F13] · 2 M: "Routes, caps & pricing"
 
 N037 · Unlisted non-prohibited sectors default to one hundred per cent automatic, except unlisted financial services.
@@ -162,7 +162,7 @@ N046 · Ninety days. Now step up to toll booth one: who may invest under the N-D
 N047 · Any non-resident may invest under Schedule One, subject to five country and investor rules.
 > 1 C: card "General rule: any PROI (r. 6(a))" [F18]
 
-N048 · One: under Press Note Three, any land-border entity, citizen, or P-M-L-A beneficial owner needs Government approval.
+N048 · One: under Press Note Three, an entity or citizen of a country sharing a land border with India needs Government approval, and so does any investor whose beneficial owner, as the Prevention of Money Laundering Act, P-M-L-A, defines it, is from such a country.
 > 1 C: card "Land-border (PN3 + May 2026): Govt route only · PMLA beneficial owner test" [F19]
 
 N049 · Even a Singapore firm triggers this if beneficially owned from a land-border country—check Meridian.
@@ -192,7 +192,7 @@ N056 · Since twelve June twenty twenty-six, any individual non-resident may buy
 N057 · N-R-I and O-C-I non-repatriation investments under Schedule Four have no limit and count as deemed domestic.
 > 1 C: card "Schedule IV (NRI/OCI non-repatriation): no limit · deemed domestic · excluded from caps" [F25]
 
-N058 · Institutions: F-P-Is under SEBI's twenty nineteen regulations—not twenty fourteen—and F-V-C-Is under SEBI's two thousand rules.
+N058 · Institutions: F-P-Is under SEBI's twenty nineteen regulations—not twenty fourteen—and Foreign Venture Capital Investors, F-V-C-Is, under SEBI's two thousand rules.
 > 1 C: card "FPI: SEBI 2019 (Cat I/II; SWAGAT-FI Jun 2026) · FVCI: 10 sectors + any startup; mutual pricing" [F26, F27]
 
 N059 · F-V-C-Is invest in ten specified sectors, startups in any sector, and Category-One A-I-Fs, at mutually agreed prices.
@@ -210,7 +210,7 @@ N062 · L-L-Ps allow FDI only in one hundred per cent automatic sectors without 
 N063 · Investment vehicles mean R-E-I-Ts, Inv-I-Ts, and A-I-Fs; old nineteen ninety-six venture capital funds do not qualify.
 > 1 N: "Investment vehicles = REITs, InvITs, AIFs (not 1996 VCFs)" [F30]
 
-N064 · Now startups—a big February twenty twenty-six update. Under N-D-I Rules, a startup company is a D-P-I-I-T-recognised private company.
+N064 · Now startups—a big February twenty twenty-six update. Under N-D-I Rules, a startup company is a private company recognised by D-P-I-I-T, the Department for Promotion of Industry and Internal Trade.
 > 1 C: trap card "Startup cap: Old ₹100 cr (2019) → New ₹200 cr (4 Feb 2026, G.S.R. 108(E)) · Deep Tech: 20 yrs / ₹300 cr" [F31]
 
 N065 · From February twenty twenty-six, startup turnover doubled to two hundred crore in ten years; Deep Tech: twenty years, three hundred crore.
@@ -225,7 +225,7 @@ N067 · If foreign owned or controlled, that stake is indirect foreign investmen
 N068 · Bank shares acquired through loan restructuring or defaults are exempt; only strategic subsidiaries or joint ventures count.
 > 1 N: "Bank CDR/default shares = exempt; strategic subs/JVs = counted" [F32]
 
-N069 · Second, foreign technology collaboration means foreign technology transfer, including franchise, trademark, brand-name, or management-contract licensing.
+N069 · Also note foreign technology collaboration: it means foreign technology transfer, including franchise, trademark, brand-name, or management-contract licensing.
 > 1 C: card "Foreign technology collaboration = franchise, trademark, brand name, management contract" [F33]
 
 N070 · The second booth, tested. First: can an F-P-I invest in an L-L-P in a one hundred per cent automatic sector?
@@ -362,10 +362,10 @@ N111 · Mixed check. A land-border investor buys fifteen per cent of a listed co
 N112 · Fifteen per cent is F-D-I under Government route; warrants need twenty-five per cent upfront, balance in eighteen months.
 > 1 N: "Mixed check: FDI + Govt route (PN3) + warrants 25% upfront / 18 months ✓" [F6, F19, F36]
 
-N113 · Look at the blank mind map. Pause and recall the four branches: concepts, who and into what, instruments, and prohibited sectors.
-> 1 S: blank equity-lane mind map (4 empty branches) · H: 5 s
+N113 · Now recall the four branches from memory: concepts, who and into what, instruments, and prohibited sectors.
+> 1 S: blank equity-lane mind map (4 empty branches) · H: 6 s
 
-N114 · Here is the full map: ten per cent diluted, investor and entity rules, four equity instruments plus convertible notes, and eight prohibited sectors.
+N114 · Here is the full recap: ten per cent diluted, investor and entity rules, four equity instruments plus convertible notes, and eight prohibited sectors.
 > 1 S: full mind map illuminates · 2 N: "Covered: A6.5, A6.6, A6.7, A6.8, A6.9, A6.12"
 
 N115 · Homework: listed company, fifty lakh shares plus ten lakh one-for-one C-C-Ds. F-P-I holds five point five lakh. F-D-I or F-P-I?

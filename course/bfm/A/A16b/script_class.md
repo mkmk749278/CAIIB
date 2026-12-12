@@ -1,6 +1,6 @@
-# A16b · "Owning abroad, lending home, and the travel counter" · CLASS EDITION (script c3, with cue sheet)
+# A16b · "Owning abroad, lending home, and the travel counter" · CLASS EDITION (script c5, with cue sheet)
 
-- **Status**: **c4 locked**, 2026-12-02: IIBF-book check (`research/bfm/depth/book_check_A2.md`): trap '60 days ✗ · 90 days ✓' for ODI proceeds (S4); the cash 'below ₹50,000' trap was already there (S5); cue sheet only, spoken lines and voice page unchanged. **c3**, 2026-11-22: re-review c2 ADOPT WITH FIXES (0 H, 1 M, 8 L); the Medium and Lows applied (ack at
+- **Status**: **c5 locked (2026-12-12, batch 4)**: strict Gemini listen-and-adjust 8/8 → 9/9 (`gemini_edits_batch4.md`), every edit checked; content review `course/bfm/_batches/review_batch4.md` 0 H / 0 M / 0 L, ADOPT. Previous version kept as `script_class_c4.md`. Earlier: **c4 locked**, 2026-12-02: IIBF-book check (`research/bfm/depth/book_check_A2.md`): trap '60 days ✗ · 90 days ✓' for ODI proceeds (S4); the cash 'below ₹50,000' trap was already there (S5); cue sheet only, spoken lines and voice page unchanged. **c3**, 2026-11-22: re-review c2 ADOPT WITH FIXES (0 H, 1 M, 8 L); the Medium and Lows applied (ack at
   the end of `review_c2.md`); the re-review said no further review is needed after the M1 fix. c2, 2026-11-22: every Medium of the three c1 reviews fixed (expert 3, examiner 3, beginner 9) and the
   main Lows applied (`review_ack_c1.md`); for re-review. c1, 2026-11-22. Standard style (`course/spec/lesson_spec.md`): one
   question per idea, one pause check per chapter, at most one light line per chapter, plain words; 12–15 min.
@@ -163,14 +163,14 @@ N032a · No. Owning a flat abroad, yes. A stake in a real-estate trading busines
 N033 · A software start-up qualifies. One more start-up rule: her own money, not borrowed. And she can't lend to the company.
 > 1 N: "start-up abroad: own funds only · no loan or guarantee by an individual to his foreign company" [F18, F19] · 2 G: plan-1 card ticks
 
-N034 · Before the first remittance, her bank registers the foreign company and gets it a number, the U-I-N.
+N034 · Before the first remittance, her bank registers the foreign company and gets it a Unique Identification Number, the U-I-N.
 > 1 C: card "before remitting: UIN through one designated bank · Form FC with Form A2" [F21, F34]
 
 N034a · Then proof of her shares within six months. She can sell only after a year; the money comes home within ninety days.
 > 1 C: card "proof: 6 months · sell: after at least 1 year · proceeds home: 90 days · sale reported: 30 days" [F21, F22] · 2 C: trap card "proceeds home in '60 days' ✗ old ODI rule · 90 days ✓" [F22] (c4, book check S4)
 
 N034b · And a yearly performance report, by thirty-first December. Below ten per cent without control, none needed.
-> 1 C: card "Annual Performance Report: by 31 Dec · CA-certified · not needed below 10 % without control" [F23] · 2 N: "her listed-share OPI: reported by the bank under LRS, no OPI form" [F24] · 3 C: trap card "FEMA 120/2004 'JV / WOS' ✗ superseded 22 Aug 2022 · OI Rules 2022 ✓" [F26]
+> 1 C: card "Annual Performance Report: by 31 Dec · CA-certified · not needed below 10 % without control" [F23] · 2 N: "her listed-share OPI: reported by the bank under LRS, no OPI form" [F24] · 3 C: trap card "FEMA 120/2004 'JV / WOS' ✗ superseded 22 Aug 2022 · OI Rules 2022 ✓" [F26] · H: 3 s
 
 N038 · Now Karthik's second plan. He has gone abroad to study, so for FEMA he's a non-resident. Can she lend him rupees?
 > 1 S: plan-2 card · 2 N: "student abroad: person resident outside India (A17–A18)" [F65] · H: 3 s
@@ -187,7 +187,7 @@ N041 · Where can he spend it? Only in India: his own needs, or his business her
 N036 · One more door. GIFT City has India's International Financial Services Centre, the I-F-S-C. L-R-S money can go there, just as abroad.
 > 1 C: card "LRS to GIFT IFSC: foreign currency account there · all LRS purposes (since 10 Jul 2024)" [F29]
 
-N036a · Older books say idle money there must come back in fifteen days. That rule went in twenty twenty-three. Now it's one hundred and eighty.
+N036a · Older books say idle money there must come back in fifteen days. That rule went in twenty twenty-three. Now it's one hundred and eighty days.
 > 1 C: trap card "'idle funds back in 15 days' ✗ withdrawn 26 Apr 2023 · 180 days unless reinvested ✓" [F30, F32]
 
 N042 · Investing abroad, tested. One. Ten per cent of a listed foreign company: O-P-I or O-D-I?
@@ -260,7 +260,7 @@ N060 · The bank. Now another trip, his own: Karthik's father flies out to see h
 N061 · Up to three thousand dollars in notes per trip. The rest on a forex card, traveller's cheques or a remittance.
 > 1 C: card "notes and coins: up to USD 3,000 per trip · rest: card, TCs, remittance · inside his LRS" [F51]
 
-N062 · Two exceptions. Iraq or Libya: up to five thousand. Iran, Russia and the former Soviet states, the C-I-S: the whole amount, in notes.
+N062 · Three exceptions. Iraq or Libya: up to five thousand. Iran, Russia and the former Soviet states, the C-I-S: the whole amount, in notes.
 > 1 C: card "Iraq, Libya: USD 5,000 · Iran, Russia, CIS: full amount" [F51] · 2 B: circle "5,000"
 
 N063 · And Haj or Umrah pilgrims: the cash limit the Haj Committee of India sets.
@@ -328,7 +328,7 @@ N080 · Up to three times the sum. Two. Idle money in her GIFT City account: bac
 N081 · One hundred and eighty days, unless reinvested. Three. Notes for a trip to Libya?
 > 1 N: "180 days ✓" · H: 6 s
 
-N082 · Up to five thousand dollars. Now say the sections back to me before the map shows them. First node: FEMA sections.
+N082 · Up to five thousand dollars. Now say the four parts back to me from memory. First: FEMA sections.
 > 1 N: "USD 5,000 ✓" · 2 M: branch "People who send money" (A16 nodes filled); new nodes "FEMA sections · capital uses · reporting and beyond LRS · travel forex" empty (amber) · H: 4 s
 
 N083 · Four bans, six permits, ten-five declares, ten-six catches misuse, eleven fines banks, thirteen fines anyone, fifteen settles. Second: capital uses.

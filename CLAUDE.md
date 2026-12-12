@@ -87,7 +87,7 @@ Never a new loose doc.
   up from Drive with no email), 1 wording fix by Claude, `review_batch2.md` 0 H / 1 M / 5 L fixed. **Batch 3 (A13 A14 A15 A15b A16) LOCKED 2026-12-12** (A13 c4, A14 c4, A15 c5, A15b c5, A16 c5):
   `review_batch3.md` 1 H / 1 M / 7 L fixed; **the High was Gemini's own wrong fact** (A15b N019a "sixty per cent otherwise": no cover on
   an associate buyer without a policy), so the content review stays mandatory. EDI, DA, DP, HUF added to `keep_spelled`
-  (C02 voice page rebuilt). Next: batch 4 (A16b A17 A18 A19 A19b; A07 separate).
+  (C02 voice page rebuilt). **Batch 4 (A16b A17 A18 A19 A19b) LOCKED 2026-12-12** (A16b c5, A17 c3, A18 c5, A19 c3, A19b c3): Gemini 7–8 → 9/9; Claude moved Gemini's inline `[hold 4s]` tags into the cues (Gemini put stage tags in spoken lines: always check); `review_batch4.md` 0 H / 1 M / 6 L fixed (A19b N048 Press Note Three scope). Next: batch 5 (A19c A20 A21 A22; A07 separate), then Module C.
 - **HANDOFF (2026-12-08, second session; branch `ccr-bbf94300-kg7f3z`). Resume here.**
   - **C07 c11.2 and C07b c8.1 LOCKED (2026-12-08).** Owner's Gemini: C07 c9 6 / 4.5 → c11.1 7 / 6; C07b c5 6 / 5 → c7.1
     6 / 5 ("each fact with its own bucket"). Owner chose exam cards (lesson_spec "Heard, not read"), then "fold C07b, then

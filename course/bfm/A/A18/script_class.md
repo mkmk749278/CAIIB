@@ -1,5 +1,5 @@
-# A18 · "Residency and loans to NRIs: case" · CLASS EDITION (script c1, with cue sheet)
-* Status: **c4 locked**, 2026-12-06: IIBF-book check: new Chapter 4 (NRI property, debt routes, firm capital, don'ts; F26–F33), independent review `review_c4.md` ADOPT WITH FIXES, Medium and Lows applied (`c4_changes.md`). **c2 locked**, 2026-11-24: Gemini draft c1 (skill + Deep Research), cross-model review by Claude (`review_c1.md`: key rows checked in the RBI text, fixes applied). c1, 2026-11-24.
+# A18 · "Residency and loans to NRIs: case" · CLASS EDITION (script c5, with cue sheet)
+* Status: **c5 locked (2026-12-12, batch 4)**: strict Gemini listen-and-adjust 7/8 → 9/9 (`gemini_edits_batch4.md`), every edit checked; content review `course/bfm/_batches/review_batch4.md` 0 H / 0 M / 2 L, fixed (N062 'this tax year'; N077 'three topics'). Previous version kept as `script_class_c4.md`. Earlier: **c4 locked**, 2026-12-06: IIBF-book check: new Chapter 4 (NRI property, debt routes, firm capital, don'ts; F26–F33), independent review `review_c4.md` ADOPT WITH FIXES, Medium and Lows applied (`c4_changes.md`). **c2 locked**, 2026-11-24: Gemini draft c1 (skill + Deep Research), cross-model review by Claude (`review_c1.md`: key rows checked in the RBI text, fixes applied). c1, 2026-11-24.
 * Plan: course/bfm/A/plans_A.md §A18 (all 7 v3 depth additions covered: barred end-uses incl. TDR, no repatriation, no FX benefit on third-party loans, repayment sources, no early withdrawal of pledged deposit, housing loan repayment incl. rent & no NRE/FCNR credit / stage-linked disbursal, and Income-tax Act 2025 residency citations). Course order: A17 → A18 → A19.
 * Syllabus: A3.4 (residency), A3.6 (with A17; property and investment routes in Chapter 4 from c4), A3.7 (Advances to non-residents against non-resident deposits), A3.8 (Housing loans to non-resident Indians).
 * Facts: `research/bfm/facts/A3.4-A3.8_A18.md`, rows cited as [F1]–[F25]. Sums: `numericals.md` (re-solved by Claude). Practice: `practice.md`.
@@ -112,7 +112,7 @@ N028 · Meet Deemed Resident, section six-seven — formerly six-one-A: Indian c
 > 1 C: names-first card "Deemed Resident (s. 6(7)): Indian citizen · >₹15L · stateless tax · 0 days!" [F9]
 
 N029 · Zero days in India required! And remember the trap: never cite the repealed nineteen-sixty-one section numbers — cite six-two, six-five, six-seven, and six-thirteen.
-> 1 C: trap card "OLD 1961: s. 6(1), 6(1A), 6(6)" vs "NEW 2025: s. 6(2)-(5), 6(7), 6(13)" [F6, F9, F10]
+> 1 C: trap card "OLD 1961: s. 6(1), 6(1A), 6(6)" vs "NEW 2025: s. 6(2)-(5), 6(7), 6(13)" [F6, F9, F10] · H: 3 s
 
 N030 · Next: R-N-O-R, section six-thirteen. Four ways in: non-resident nine of ten prior years, or up to seven-twenty-nine days in seven.
 > 1 N: "RNOR s. 6(13)(a): NR 9/10 yrs OR ≤729d in 7 yrs" [F10]
@@ -159,7 +159,7 @@ N042 · Two deposit-lien bars: never mark a lien on N-R-E savings deposits, and 
 N043 · Write this down — five hard rules on deposit loans. One: domestic loan proceeds can never be repatriated outside India.
 > 1 B: box "Rule 1: NO repatriation of domestic loan" [F13]
 
-N044 · Two: barred end-uses — relending, real estate business, most farming and plantations. Since February twenty twenty-six, Regulation three-A adds T-D-R trading, chit funds, Nidhis, farmhouses.
+N044 · Two: barred end-uses — relending, real estate business, most farming and plantations. Since February twenty twenty-six, Regulation three-A adds T-D-R trading — Transferable Development Rights — chit funds, Nidhis, farmhouses.
 > 1 N: "Rule 2 Barred: relending, agri/plantation, real estate, TDR, farmhouses" [F13]
 
 N045 · Three: on third-party loans in India, there must be no direct or indirect foreign exchange consideration to the non-resident depositor.
@@ -171,16 +171,16 @@ N046 · Four: repay by adjusting the deposit, inward remittance, or N-R-O. Five:
 N047 · What about loans outside India? Overseas branches may lend abroad against N-R-E or F-C-N-R-B deposits in India — never against N-R-O deposits!
 > 1 C: trap card "Overseas loan vs NRE/FCNR(B): YES · vs NRO: NOT PERMITTED" [F16]
 
-N048 · Pricing: own-deposit loans are exempt from M-C-L-R and E-B-L-R; third-party rupee loans against F-C-N-R-B must follow M-C-L-R or E-B-L-R.
+N048 · Pricing: own-deposit loans are exempt from M-C-L-R and E-B-L-R — Marginal Cost of Funds-based Lending Rate and External Benchmark Lending Rate; third-party rupee loans against F-C-N-R-B must follow M-C-L-R or E-B-L-R.
 > 1 N: "Own deposit = free pricing · 3rd-party vs FCNR(B) = MCLR/EBLR" [F17]
 
 N049 · Resident borrower becomes N-R-I? The bank may continue the loan till maturity, repaid via inward remittance or N-R-E, F-C-N-R-B, or N-R-O.
-> 1 N: "Resident loan on becoming NRI: may continue till maturity" [F17]
+> 1 N: "Resident loan on becoming NRI: may continue till maturity" [F17] · H: 3 s
 
 N050 · Housing loans to N-R-Is and O-C-Is. Many think N-R-Is can't borrow. Wrong — same quantum, margin, and tenor as residents.
 > 1 B: strike "NRIs can't get housing loans?" · 2 N: "Housing loans: resident parity (ADs & HFCs)" [F18]
 
-N051 · Resident-parity L-T-V slabs: up to thirty lakh, ninety percent; thirty to seventy-five, eighty percent; above seventy-five, seventy-five percent. Stamp duty excluded above ten lakh.
+N051 · Resident-parity Loan-to-Value, L-T-V, slabs: up to thirty lakh, ninety percent; thirty to seventy-five, eighty percent; above seventy-five, seventy-five percent. Stamp duty excluded above ten lakh.
 > 1 N: "LTV: ≤30L = 90% · 30–75L = 80% · >75L = 75% (no stamp duty >10L)" [F18]
 
 N052 · Worked sum: eighty-lakh Pune flat, plus five point six lakh stamp duty. Above seventy-five lakh, L-T-V is seventy-five percent. Press eighty lakh times seventy-five percent.
@@ -257,7 +257,7 @@ N060m · Two. The third goes through N-R-O, within one million dollars. Remember
 N061 · Now a five-question exam case on Vikram. Warm-up: can housing loan proceeds be credited into an N-R-E account?
 > 1 S: chapter title "5 · Case Study: Vikram" · H: 3 s
 
-N062 · Never. Vikram's profile: Indian citizen, abroad six years, returns one November twenty twenty-six, one-fifty-one days in India, twenty lakh Indian consulting income.
+N062 · Never. Vikram's profile: Indian citizen, abroad six years, returns one November twenty twenty-six, one-fifty-one days in India this tax year, one-twenty days in the four preceding years, and twenty lakh Indian consulting income.
 > 1 N: "never ✓" · 2 S: case card "Vikram · returns 1 Nov 2026 · 151d · ₹20L Indian income · 120d in 4 prior yrs"
 
 N063 · Question one: what is Vikram's FEMA status on one November twenty twenty-six, and what happens to his N-R-E account? Pause and answer.
@@ -293,7 +293,7 @@ N072 · Yes — rent from the acquired property is an expressly permitted repaym
 
 ## Close
 
-N073 · Back to our opening buttons: Vikram is resident under FEMA on one November, not automatically under Income-tax, so his N-R-E converts immediately.
+N073 · Back to our opening question: Vikram is resident under FEMA on one November, not automatically under Income-tax, so his N-R-E converts immediately.
 > 1 S: opening button resolves: "Resident under FEMA only ✓" [F3, F22]
 
 N074 · Mixed check. One: under Income-tax Act twenty twenty-five, which section defines R-N-O-R?
@@ -302,16 +302,16 @@ N074 · Mixed check. One: under Income-tax Act twenty twenty-five, which section
 N075 · Section six-thirteen. Two: does T-D-R trading appear on FEMA Regulation three-A's barred end-use list?
 > 1 N: "s. 6(13) ✓" · H: 4 s
 
-N077 · Yes, barred from February twenty twenty-six. Now fill the blank mind map: branch People abroad, three new nodes. First: Residency.
+N077 · Yes, barred from February twenty twenty-six. Now recall today's three topics from memory. First: Residency.
 > 1 N: "yes, Reg. 3A ✓" · 2 M: branch "People abroad" (A17 nodes filled); 3 blank amber nodes: "residency · NRI loans · property" · H: 4 s
 
 N078 · FEMA: prior-year one-eighty-two days plus intention; Income-tax twenty twenty-five: current tax-year days, Deemed Resident six-seven, R-N-O-R six-thirteen. Second: N-R-I loans.
 > 1 M: node "residency" fills · H: 4 s
 
-N079 · Deposit loans: no cap, barred end-uses, no repatriation, no early break, no overseas N-R-O loan. Housing: resident L-T-V, no N-R-E credit, rent repays.
-> 1 M: node "NRI loans" fills
+N079 · Deposit loans: no cap, barred end-uses, no repatriation, no early break, no overseas N-R-O loan. Housing: resident L-T-V, no N-R-E credit, rent repays. Third: property.
+> 1 M: node "NRI loans" fills · H: 4 s
 
-N079a · Third: property. Buy anything but farmland; repatriate forex-funded sales, two homes at most.
+N079a · Buy anything but farmland; repatriate forex-funded sales, two homes at most.
 > 1 M: node "property" fills; branch completes · 2 C: "You can now: A3.4 · A3.6 · A3.7 · A3.8"
 
 N080 · Homework: calculate the max housing loan and margin on a twenty-eight-lakh flat in the ninety-percent L-T-V slab.
