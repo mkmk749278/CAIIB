@@ -153,7 +153,7 @@ const Calc: React.FC<{screen: string; press?: string; s?: number}> = ({screen, p
 // ---- teacher's notes: one per sentence the scene does not already answer (top band y ≈ 90–150) ----
 const c = {center: true};
 const T = 96;
-B('N003', 0, 'a story', 960, T, c); B('N003', 1, 'made up, but familiar', 960, T, c);
+B('N003', 1, 'made up, but familiar', 960, 800, c);
 B('N007', 1, 'real effort', 1250, T); B('N007', 2, 'but the aim was off', 1250, T);
 B('N008', 0, 'fix the aim first', 960, T, c);
 W('N001', 'if', 1, 'BFM paper coming up?', 960, 640, c);
