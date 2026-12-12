@@ -74,7 +74,7 @@ N011 · What does the bank want to see first? Think.
 N012 · An L-C in her favour, or a confirmed, irrevocable export order. Or other proof of an order.
 > 1 C: card "against: LC · confirmed irrevocable order · other evidence of an order" [F2]
 
-N012a · Banks also check she has an I-E-C, and isn't on R-B-I's caution list or E-C-G-C's specific approval list. That's bank practice.
+N012a · Banks also check she has an I-E-C, and isn't on R-B-I's caution list or the specific approval list of E-C-G-C, the Export Credit Guarantee Corporation. That's bank practice.
 > 1 C: card "bank checks: IEC · not caution-listed · not on ECGC's Specific Approval List (bank practice)"
 
 N013 · For exporters with a good record, banks shall waive showing each order. Orders exist; she just sends a regular list of them.
@@ -83,8 +83,8 @@ N013 · For exporters with a good record, banks shall waive showing each order. 
 N014 · Some exporters must buy cotton in season, before any order arrives. For them there's the running account.
 > 1 S: a cotton field, "season"; the blue band extends left of "order"
 
-N015 · A running account goes further: packing credit before any order exists, for a good track record, or E-O-U and S-E-Z units. Bills mark off the oldest loan first.
-> 1 C: card "running account: no prior order · good track record, EOU / SEZ · orders within a reasonable time · FIFO · not for sub-suppliers (they get PC through an inland LC)" [F8] · 2 N: "waiver: orders exist, list sent · running account: no order yet · FIFO = first in, first out"
+N015 · A running account goes further: packing credit before any order exists, for exporters with a good track record, or E-O-U and S-E-Z units — export-oriented units and special economic zones. Bills mark off the oldest loan first.
+> 1 C: card "running account: no prior order · good track record, EOU / SEZ · orders within a reasonable time · FIFO · not for sub-suppliers (they get PC through an inland LC)" [F8] · 2 N: "waiver: orders exist, list sent · running account: no order yet · FIFO = first in, first out" · H: 3 s
 
 N016 · The bank keeps a separate account for each packing credit, and releases it in one go, or in stages.
 > 1 N: "separate account per PC · lump sum or stages" [F5]
@@ -131,7 +131,7 @@ N025a · She doesn't take it all at once. Yarn first, thirty-five lakh. Stitchin
 N025b · Now she asks for twenty-five lakh for packing. How much can the bank give? Think.
 > 1 S: request "₹25,00,000?" · H: 8 s
 
-N025c · Eighty-one minus sixty-three: eighteen lakh, not twenty-five. The margin is already taken; never take it twice.
+N025c · Thirty-five plus twenty-eight is sixty-three lakh already drawn. Eighty-one minus sixty-three: eighteen lakh, not twenty-five. The margin is already taken; never take it twice.
 > 1 S: keys "8100000 − 3500000 − 2800000 = 1800000" · 2 B: box "available ₹18,00,000"; strike "25,00,000" [numericals S1b]
 
 N026 · Now you set the limit. One. Packing credit is given before, or after, shipment?
@@ -175,7 +175,7 @@ N035 · How is packing credit repaid? Not from her own pocket, normally.
 N036 · When she ships, the bank buys or discounts her export bill. Those proceeds repay the packing credit. The exam word is liquidation.
 > 1 C: card "liquidation: proceeds of the export bill → pre-shipment turns into post-shipment" [F6] · 2 S: an arrow from the green band pays off the blue band
 
-N037 · By agreement, she may also repay from her E-E-F-C foreign currency account, or her rupees, but only as far as she has exported.
+N037 · By agreement, she may also repay from her E-E-F-C account — her Exchange Earners' Foreign Currency account — or from her rupees, but only as far as she has exported.
 > 1 N: "or EEFC balance / own rupees, to the extent exported" [F6] · 2 N: "EEFC = exporter's foreign currency account in India"
 
 N038 · Hamburg cancels part of the order. Can a bill for a Dubai order repay this loan?
@@ -198,7 +198,7 @@ N042 · Domestic lending rate, plus penal charges. In normal life, though, the e
 N043 · After shipment, a new loan takes over. What normally liquidates, that is, repays, packing credit?
 > 1 S: chapter title "3 · After shipment" · H: 3 s
 
-N044 · The export bill. Now the green band, post-shipment credit. Three main forms. Can you name one?
+N044 · The export bill. Now, post-shipment credit — the finance after she ships. Three main forms. Can you name one?
 > 1 S: green band with three empty slots · H: 3 s
 
 N045 · One, the bank purchases, discounts or negotiates her export bill. Two, an advance against a bill sent for collection. Three, an advance against her duty drawback.
@@ -207,10 +207,10 @@ N045 · One, the bank purchases, discounts or negotiates her export bill. Two, a
 N046 · Duty drawback is the Customs refund of duties on her inputs. The bank lends against it once Customs certifies it provisionally.
 > 1 N: "duty drawback = refund of duties on inputs · advance once provisionally certified" [F19]
 
-N047 · Let's repay her packing credit. She sold C-I-F, so her bill is the full hundred and twenty-five thousand dollars. Bill buying rate: eighty-four rupees eighty paise, illustrative.
+N047 · Let's repay her packing credit. She sold C-I-F, so her bill is the full hundred and twenty-five thousand dollars. Bill buying rate: eighty-four rupees eighty paise, illustrative. Work out the rupee proceeds.
 > 1 S: sum card "bill USD 125,000 (CIF invoice) × bill buying ₹84.80 (illustrative)" · H: 8 s
 
-N048 · One crore six lakh. Her packing credit, fully drawn, plus interest of, say, one lakh thirty-five thousand, is eighty-two lakh thirty-five thousand.
+N048 · One crore six lakh. Her packing credit was eighty-one lakh, fully drawn. Add interest of, say, one lakh thirty-five thousand, and she owes eighty-two lakh thirty-five thousand.
 > 1 S: keys "125000 × 84.8 = 10600000" · 2 S: keys "8100000 + 135000 = 8235000" · 3 N: "PC ₹81,00,000 + interest ₹1,35,000 (given; working interest for days: A12)" [numericals S2]
 
 N049 · So the bank keeps eighty-two lakh thirty-five, and credits her the rest: twenty-three lakh sixty-five thousand.
@@ -219,7 +219,7 @@ N049 · So the bank keeps eighty-two lakh thirty-five, and credits her the rest:
 N049a · Suppose she ships only half: a bill of sixty-two thousand five hundred dollars. Proceeds, fifty-three lakh.
 > 1 S: keys "62500 × 84.8 = 5300000" [numericals S2b]
 
-N049b · That repays part. The other twenty-eight lakh stays as packing credit for her next shipment, inside the three sixty days.
+N049b · That repays part. Eighty-one minus fifty-three leaves twenty-eight lakh as packing credit for her next shipment, inside the three sixty days.
 > 1 S: keys "8100000 − 5300000 = 2800000" · 2 N: "interest aside · rest stays as PC, within 360 days" [F3, F6]
 
 N050 · How long can post-shipment credit run? For a sight bill, the normal transit period. FEDAI sets it, for example twenty-five days for a foreign currency bill not under an L-C.
@@ -229,7 +229,7 @@ N051 · For a usance bill, up to three hundred and sixty-five days from shipment
 > 1 C: card "usance bill → max 365 days from shipment, incl. NTP and grace" [F14] · 2 B: circle "365"
 
 N052 · Three sixty for packing credit, three sixty-five after shipment. That pair is a favourite trap.
-> 1 C: trap card "PC 360 · post-shipment usance 365 (from shipment)" [F3, F14]
+> 1 C: trap card "PC 360 · post-shipment usance 365 (from shipment)" [F3, F14] · H: 3 s
 
 N053 · Two smaller forms, quickly. First, the undrawn balance. Some trades draw bills for ninety to ninety-eight per cent of F-O-B; the rest may be financed too.
 > 1 N: "undrawn balance: bills for 90–98% of FOB; rest paid after the buyer checks; advance at bank's judgement" [F16]
@@ -241,7 +241,7 @@ N055 · Hamburg is late. Can she pay off the overdue loan from her own rupees? Y
 > 1 C: card "overdue post-shipment credit: may repay from own rupees · Export Declaration Form (EDF) and EDPMS entry stay open" [F15] · 2 N: "forms: 3 main + undrawn balance + consignment" · H: 3 s
 
 N056 · Post-shipment, tested. One. Name the three forms of post-shipment credit.
-> 1 S: card "three forms?" · H: 3 s
+> 1 S: card "three forms?" · H: 6 s
 
 N057 · Bills bought or discounted, advance on collection bills, advance on duty drawback. Two, mind the start date. A usance bill: three sixty-five days from what?
 > 1 N: "✓" · H: 3 s

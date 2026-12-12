@@ -78,9 +78,9 @@ N012 · Fourteen to sixteen, checking. Seventeen to twenty-eight, documents. Twe
 > 1 S: shelves 3–5 "14–16 checking" · "17–28 documents" · "29–33 dates, tolerances" [F23]
 
 N013 · Thirty-four to thirty-seven, what banks aren't liable for. Thirty-eight and thirty-nine, transfer.
-> 1 S: shelves 6–7 "34–37 disclaimers" · "38–39 transfer, assignment" [F23]
+> 1 S: shelves 6–7 "34–37 disclaimers" · "38–39 transfer, assignment" [F23] · H: 3 s
 
-N013a · One from that shelf. A bank that passes instructions to another bank isn't liable if that bank fails to act, even when it chose it. That's Article thirty-seven.
+N013a · One quick example from that liability shelf. A bank that passes instructions to another bank isn't liable if that bank fails to act, even when it chose it. That's Article thirty-seven.
 > 1 C: card "Art. 37: instructions passed to another bank, even one it chose → not liable if that bank fails to act · at the applicant's risk" [F24]
 
 N014 · Today we live on three shelves: checking, documents, dates. Plus reimbursement.
@@ -137,7 +137,7 @@ N030 · Say the L-C says "goods must be new", but asks for no document to prove 
 > 1 C: card "Art. 14(h): a condition with no document named → ignored" [F8]
 
 N031 · And a document may be dated before the L-C was issued. Never after it is presented.
-> 1 N: "Art. 14(i): dated before LC issue ✓ · after presentation ✗" [F9]
+> 1 N: "Art. 14(i): dated before LC issue ✓ · after presentation ✗" [F9] · H: 3 s
 
 N032 · A problem the checker finds is a discrepancy. Then the bank may refuse. But it sends one notice: every discrepancy, and what it does with the documents.
 > 1 C: card "Art. 16: one notice · every discrepancy · documents held / returned / per instructions · by day 5" [F11] · 2 N: "discrepancy = documents don't comply"
@@ -151,7 +151,7 @@ N034 · A bank that misses the notice, or the five days, loses the right to refu
 N035 · Her bank finds the documents complying, pays her, and posts them to Hamburg. The courier loses them. Must Hamburg still pay?
 > 1 S: a courier van; the envelope vanishes · H: 3 s
 
-N036 · Yes. Found complying and sent on, they must be paid for, even if lost on the way.
+N036 · Yes. Found complying and sent on, they must be paid for, even if lost on the way. That's Article thirty-five.
 > 1 C: card "Art. 35: complying + forwarded → issuing bank pays, even if lost in transit" [F22]
 
 N037 · The clock, tested. One. Five calendar days, or banking?
@@ -174,16 +174,16 @@ N041 · Standard banking practice. Its book is I-S-B-P, International Standard B
 N042 · It's how checkers apply U-C-P six hundred. The syllabus calls it I-S-B-P seven forty-five; that's the name you'll see in the exam. The current edition is eight twenty-one, from twenty twenty-three.
 > 1 S: timeline "645 (2002) → 681 (2007) → 745 (2013) → 821 (2023)" · 2 B: box "745 = syllabus · 821 = current" [F21]
 
-N043 · Now three desk cards. First, the invoice. Quick one. Must the exporter sign it?
+N043 · Now the three main documents. First, the invoice. Quick one. Must the exporter sign it?
 > 1 S: desk card 1, blank · H: 3 s
 
 N044 · No. Issued by the beneficiary, to the applicant, in the credit's currency. It needn't be signed. Its goods description must correspond with the credit's.
 > 1 S: desk card 1 "invoice: by beneficiary · to applicant · LC currency · no signature needed · description corresponds" [F6, F12]
 
-N045 · Elsewhere, general terms are fine. An invoice above the credit amount? A bank may accept it, but pays no more than the credit.
+N045 · On the other documents, general terms are fine. An invoice above the credit amount? A bank may accept it, but pays no more than the credit.
 > 1 N: "others: general terms · Art. 18(b): may accept; pays ≤ LC amount" [F6, F12]
 
-N046 · Second, the bill of lading. Signed by the carrier, the master, or an agent for either. Shipped on board a named vessel. And the full set of originals.
+N046 · Second, the bill of lading. Signed by the carrier, the ship's master, or an agent for either. Shipped on board a named vessel. And the full set of originals.
 > 1 S: desk card 2 "B/L: carrier / master / named agent signs · on board · full set" [F13]
 
 N047 · The on-board date is the shipment date. Now, the B-L says "two cartons torn". Can it still be clean?
@@ -201,7 +201,7 @@ N050 · So a broker signing only as broker fails. A broker signing as the insure
 N051 · Dated no later than shipment, unless it shows cover from the shipment date. Quick one. If the credit names no cover amount?
 > 1 N: "dated ≤ shipment, or cover effective from shipment" [F15] · H: 3 s
 
-N052 · At least a hundred and ten per cent of the C-I-F or C-I-P value.
+N052 · At least a hundred and ten per cent of the C-I-F or C-I-P value of the goods.
 > 1 B: circle "110%" · 2 N: "≥ 110% of CIF / CIP value" [F15]
 
 N053 · Two from the document desk. One. Is I-S-B-P a rule?
@@ -251,7 +251,7 @@ N066 · A different story, on its own calendar. Her L-C expires on Wednesday the
 N067 · The bank reopens on Monday the twenty-second. Can she present then?
 > 1 S: Mon 22 "reopens" · H: 6 s
 
-N068 · No. That's force majeure: events nobody can control, like storms, riots, wars or strikes. A credit that expires during the closure is not honoured afterwards.
+N068 · No. That's force majeure, Article thirty-six: events nobody can control, like storms, riots, wars or strikes. A credit that expires during the closure is not honoured afterwards.
 > 1 C: card "Art. 36: force majeure → no extension · expired credit not honoured after reopening" [F17]
 
 N069 · Her way out: an amendment of the expiry, agreed by the banks, and accepted by her.
@@ -260,7 +260,7 @@ N069 · Her way out: an amendment of the expiry, agreed by the banks, and accept
 N070 · [lightly] So pray for holidays, not cyclones.
 > 1 S: a small sun icon beside the holiday; the cloud fades
 
-N071 · One more shelf-five rule. "About" or "approximately" in an L-C allows ten per cent either way, on whatever it refers to.
+N071 · One more rule from the dates and tolerances shelf. "About" or "approximately" in an L-C allows ten per cent either way, on whatever it refers to.
 > 1 C: card "Art. 30(a): 'about' = ±10% of the amount, quantity or unit price it refers to" [F18]
 
 N072 · Without it, a quantity may still vary five per cent, unless counted in units. Partial shipments are allowed, unless the L-C says no.
@@ -305,7 +305,7 @@ N084 · Must New York pay? Only if it gave its own promise, a reimbursement unde
 > 1 N: "bound to pay only under its own reimbursement undertaking" [F20]
 
 N085 · It has up to three banking days after receiving the claim to process it. Its charges go to the issuing bank, unless agreed otherwise.
-> 1 C: card "URR: ≤ 3 banking days to process a claim (+ any pre-debit notice period) · charges: issuing bank" [F20] · 2 B: circle "3"
+> 1 C: card "URR: ≤ 3 banking days to process a claim (+ any pre-debit notice period) · charges: issuing bank" [F20] · 2 B: circle "3" · H: 3 s
 
 N085a · Two more. The authorisation carries no expiry date. And a claim for a future date may go in at most ten banking days early; earlier, New York may ignore it.
 > 1 C: card "URR: authorisation has no expiry date (Art. 7) · future-date claim ≤ 10 banking days before (Art. 11(b)) · earlier → may be disregarded" [F20]

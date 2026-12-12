@@ -30,7 +30,7 @@ N001 · [warmly] Here we are again, everyone. Today, no new rules; we use them.
 N002 · First, from last class. Documents reach a bank on Thursday. How many days does it get, and what kind?
 > 1 S: the A09 clock, empty · H: 3 s
 
-N003 · Five banking days, following the day of presentation. Good. Today we join A-zero-eight and A-zero-nine, the way the exam does: one case, five questions.
+N003 · Five banking days, following the day of presentation. Good. Today we join the last two classes — L-C basics and U-C-P rules — the way the exam does: one case, five questions.
 > 1 N: "5 banking days ✓" · 2 S: the relay (A08) and the calendar (A09) side by side
 
 N004 · L-C questions came in six of the seven exam cycles we studied, often as a case. Some of you freeze when a long case appears. Don't. A case is old rules, in a story.
@@ -53,8 +53,8 @@ N008 · At the Chennai bank's request, the Singapore bank adds its confirmation.
 N009 · The L-C asks for an original bill of lading, an invoice, and insurance for a hundred and ten per cent. Latest shipment, Friday the fourteenth of May. Expiry, Tuesday the fifteenth of June.
 > 1 S: case line 4 "B/L (original) · invoice · insurance 110% · latest shipment Fri 14 May · expiry Tue 15 Jun 2027" · 2 S: date strip; "14 May" and "15 Jun" land on it as spoken
 
-N009a · Why insurance from Mei? Under C-I-F, the seller insures, so the policy is one of her documents. Take a look at the card.
-> 1 N: "CIF → seller insures · ≥ 110% of CIF value" [A09-F15] · H: 5 s
+N009a · Why insurance from Mei? Under C-I-F, the seller insures, so the policy is one of her documents. Hold those facts for a second.
+> 1 N: "CIF → seller insures · ≥ 110% of CIF value" [A09-F15] · H: 3 s
 
 N010 · Before the questions, a thirty-second checklist. Do it on every case. One: is it subject to U-C-P six hundred? Yes.
 > 1 C: checklist card, five empty boxes · 2 B: tick box 1 "UCP 600 ✓"
@@ -77,10 +77,10 @@ N013b · She presents the documents to the Singapore bank on Monday the thirty-f
 N013c · They reach Chennai on Thursday the third of June. The Chennai checker spots one thing: the insurance is dated the thirteenth of May. The day after shipment, with no cover from shipment.
 > 1 S: case line 7 "reach Chennai Thu 3 Jun · insurance dated 13 May" · 2 S: "3 Jun" lands on the strip · 3 B: circle "13 May"
 
-N013d · And Anand phones his bank. He's heard the lathe is a cheaper model than he ordered. He says, don't pay. Take a look at the card.
-> 1 S: case line 8 "Anand: 'cheaper model; don't pay'" · H: 5 s
+N013d · And Anand phones his bank. He's heard the lathe is a cheaper model than he ordered. He says, don't pay. Let that sink in for a moment.
+> 1 S: case line 8 "Anand: 'cheaper model; don't pay'" · H: 3 s
 
-N014 · Box four: the three dates. Latest shipment, fourteenth of May. Expiry, fifteenth of June. And shipment plus twenty-one. Box five, what's asked: that's chapter two.
+N014 · Four: the three dates. Latest shipment, fourteenth of May. Expiry, fifteenth of June. And shipment plus twenty-one days. Five: what the question actually asks — we'll take that next.
 > 1 B: box 4 "14 May · 15 Jun · 12 May + 21" · box 5 "→ ch2"
 
 N015 · First pass through the facts. One. Did she ship in time?
@@ -100,7 +100,7 @@ N019 · [seriously] The method that wins case questions: run the checklist befor
 
 ## Chapter 2 · Five questions
 
-N020 · Now the buyer complains. What's the first box on the checklist?
+N020 · Now the buyer complains. What's the first item on the checklist?
 > 1 S: chapter title "2 · Five questions" · H: 3 s
 
 N021 · Is it subject to U-C-P six hundred. Now, the questions. Pause before each, and answer first.
@@ -157,7 +157,7 @@ N033 · Question five. Anand refuses to waive, so Chennai won't pay. Singapore a
 N034 · Singapore. It missed the date. Chennai pays back only for complying documents. And Singapore's confirmation covers only complying documents too.
 > 1 C: card "Q5: the paying bank bears it · Art. 7(c), 8: only complying documents are reimbursed / confirmed" [F5]
 
-N035 · Can Singapore claim from Mei? Only if it paid her with recourse, under reserve, or against her indemnity. That's why checkers take insurance dates seriously.
+N035 · Can Singapore claim the money back from Mei? Only if it paid her with recourse — meaning with the right to recover — or under reserve, or against her written indemnity. That's why checkers take insurance dates seriously.
 > 1 N: "recover from Mei: only if paid with recourse / under reserve / against indemnity (practice)" [F5]
 
 N035a · A bank that only negotiates, without confirming, normally keeps that recourse. So the loss usually goes back to the seller.
@@ -207,7 +207,7 @@ N046 · Now Ludhiana wants to pass its part to its own cotton supplier. Allowed?
 N047 · No. A credit is transferred only once. The mills are the end of the line, though a part may come back to the trader.
 > 1 C: trap card "onward transfer ✗ · once only · back to the first beneficiary ✓" [F7]
 
-N048 · Variant two. Anand's bank issues a standby L-C under I-S-P ninety-eight, for fifty thousand dollars, backing his payment to another supplier.
+N048 · Variant two. Anand's bank issues a standby L-C under I-S-P ninety-eight, the International Standby Practices, for fifty thousand dollars, backing his payment to another supplier.
 > 1 S: variant 2 card "standby LC · ISP98 · USD 50,000 · backs Anand's payment" (illustrative)
 
 N049 · Anand doesn't pay. The supplier sends a signed, dated statement: payment is due, because Anand has defaulted. Does the bank check whether he really defaulted?
@@ -222,8 +222,8 @@ N051 · And if the bank refuses the claim? It must tell the supplier in time. Un
 N052 · Within three business days is always in time. Beyond seven is always too late. In between, it depends on the facts.
 > 1 C: card "ISP98 5.01: ≤ 3 business days: timely · > 7: too late · 4–7: depends" [F10]
 
-N053 · Many mix this with U-C-P. U-C-P six hundred gives a hard five banking days. Don't pick "seven allowed" for I-S-P.
-> 1 B: box "UCP: max 5" and "ISP: ≤ 3 safe · > 7 late" side by side
+N053 · Many mix this with U-C-P. U-C-P six hundred gives a hard five banking days. Under I-S-P ninety-eight, don't assume seven days is always safe — only up to three business days is always in time.
+> 1 B: box "UCP: max 5" and "ISP: ≤ 3 safe · > 7 late" side by side · H: 3 s
 
 N053a · One more I-S-P difference. If the bank is closed on the standby's last day, the supplier gets thirty calendar days after it reopens, unless the standby says otherwise.
 > 1 N: "ISP98 3.14: closed on last day → +30 calendar days after reopening · UCP: Art. 29 / 36" [F11]
