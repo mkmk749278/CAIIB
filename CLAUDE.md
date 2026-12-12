@@ -52,6 +52,8 @@ Never a new loose doc.
   to fit in length, don't make it clumsy; don't keep length in mind while writing lessons").** Replaces the 12–15 min
   (2026-11-21) and 18–20 min (2026-12-07) rules. Write for clarity and flow; never cut a reason, bridge or example to
   save time. Split a lesson only where its topics do not belong together (as C07 → C07 + C07b), never for minutes alone.
+  **No fixed lengths at all (owner, 2026-12-12): "don't spoil video and narration with fixed lengths; we need to get clarity
+  as much as possible."** No word cap per line either; the long-line list of `plain_check.py` is a hint, not a gate.
 - **HANDOFF (2026-12-08, second session; branch `ccr-bbf94300-kg7f3z`). Resume here.**
   - **C07 c11.2 and C07b c8.1 LOCKED (2026-12-08).** Owner's Gemini: C07 c9 6 / 4.5 → c11.1 7 / 6; C07b c5 6 / 5 → c7.1
     6 / 5 ("each fact with its own bucket"). Owner chose exam cards (lesson_spec "Heard, not read"), then "fold C07b, then

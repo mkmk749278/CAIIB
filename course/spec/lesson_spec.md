@@ -5,7 +5,7 @@ built from them later; the text files are the master.
 
 | File | What it holds | Gate |
 |---|---|---|
-| `script.md` | the narration with picture directions **and its cue sheet** (a picture beat for every sentence, PLAYBOOK §5e); as many words as clarity needs (no length target, owner 2026-12-08) | read aloud test: no line over 25 words; no reading of rules verbatim except short quotes |
+| `script.md` | the narration with picture directions **and its cue sheet** (a picture beat for every sentence, PLAYBOOK §5e); as many words as clarity needs (no length target, owner 2026-12-08) | read aloud test: every line easy to follow by ear (no word cap, owner 2026-12-12); no reading of rules verbatim except short quotes |
 | `numericals.md` | every sum in the lesson: data, steps, **calculator key presses**, answer | `tools/check/*.py` computes each answer two independent ways and they match to 4 decimals |
 | `practice.md` | 5–8 of our own questions (MCQ and keyed-in numericals) with answers and one-line reasons | every answer traced to `claims.csv` or `numericals.md` |
 | `claims.csv` | every rule or number taught: claim, primary source (title, section, URL), version date, status | no claim without a primary source; version on or before the cut-off the lesson states |
@@ -40,7 +40,8 @@ The teaching moves of `research/pedagogy/teaching_method.md`, kept tight:
 - **One pause check per chapter** (2–3 quick questions, easy first, one twist) and a one-line takeaway, both worded fresh (below).
 - Each chapter (after the first) opens with one recall question from an earlier chapter, folded into the story.
 - At most **one light line per chapter**; "write this down" at most once per lesson; voice tags sparing.
-- Plain words: one new term at a time, said with its meaning; no line over 25 words (see "Plain words for a non-banker").
+- Plain words: one new term at a time, said with its meaning (see "Plain words for a non-banker").
+- **No fixed lengths anywhere (owner, 2026-12-12: "don't spoil video and narration with fixed lengths; we need to get clarity as much as possible")**: no lesson length, no chapter length, no word cap per line. Split a sentence only where it is clearer heard aloud; never cut a reason, example or bridge to shorten anything. `plain_check.py`'s long-line list is a hint to re-read the line by ear, not a gate.
 - Close: a mixed check, the map filled from memory, a small homework, a question that leads into the next lesson.
 - Drills (N) and case walk-throughs (C) keep the moves but spend the time on sums and steps.
 The owner judges this style on the first built video; any change is then a revision pass over all scripts.
@@ -139,7 +140,7 @@ which read the script **with** its cue sheet, scored 8. So:
   region or gender to a role, a mistake, a fault or a villain: whoever breaks a rule in a story is unnamed or a company.
   Keep a person's role fixed across lessons (South Bank: Meera G-sec dealer, Farhan Mid-Office, Imran forex dealer).
 - Money in the deal's currency: trade, LC, export and import lessons in US dollars; rupee lessons in rupees.
-- One idea per sentence; a short line, then a longer one; nothing over 25 words.
+- One idea per sentence; a short line, then a longer one; length only as clarity needs (no word cap).
 - Explain once, then recap with a picture; never re-explain the same thing from scratch.
 - No "Sir" persona, no claims that a human teacher is speaking; the narrator is a synthetic voice (owner, 2026-11-14).
 - **Expressive cues (owner, 2026-12-09; PLAYBOOK §5b):** a light stretch, written with a caret (`Okay^,` `But^,`

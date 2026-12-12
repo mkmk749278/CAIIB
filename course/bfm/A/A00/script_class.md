@@ -1,4 +1,4 @@
-# A00 · "The market behind the counter" · CLASS EDITION (script c5, with cue sheet)
+# A00 · "The market behind the counter" · CLASS EDITION (script c6, with cue sheet)
 
 - **Why this file**: owner, 2026-11-21, after watching A00 r3: "narration still not like a class feel; injecting the
   concept into the student's mind is important… do another video with these fixes, then we can understand which is
@@ -9,6 +9,7 @@
   ways, the wrong belief broken, a worked example, a pause check and "the one thing"; value dates get their own
   chapter; a mixed round; the closing map is filled from memory first; the learner answers the opening customer as
   the officer; a "you can now" self-check.
+- **c6 (2026-12-12)**: listener pass (`listener_A00_c5.md`: clarity 7, flow 6) and plain-words pass, clarity first, no length rule (owner, 2026-12-12). Structure: the opening names the four steps (what · where · when · why) on the way to the customer's answer; the price (rupees per dollar, direct quote, more rupees = weaker) moves from chapter 1 to open chapter 2, before the importer question; "spot is the default quote" sits after spot's definition; the forward is counted from spot with a worked Monday → Wednesday example; the balance of payments refresher is introduced as the word the economy factors need; factor groups get a hook (economy · plumbing · mood) and technical a reason; interest rate parity gets its reason (the higher-interest currency already pays more, so its forward price is lower) and why it does not contradict "higher rates strengthen today"; 1991 is a post, so the road has six; LERMS says whose 40 %; the FBIL slot stays on screen only; "Neither" says why a bank cannot pick any rate. Cut: the pocket chants beyond three, the broker and "Are you one of them?" pauses, "Stretch", the Tokyo line, the easy cash question, chapter numbers and lesson codes spoken aloud. Pocket two is labelled rare at the counter. Old copy `script_class_c5.md`. No fact, number or rule changed; nothing testable dropped (cash value date stays in the chapter and the map).
 - **c5 (2026-11-21)**: online-class refinements (owner "Go"): notebook moments (N007, N032, N075a, N137a), one light line per chapter (N027, N046, N077, N104, N150), signposts (N064, N154), sparing voice tags ([curious] ×3, [warmly] ×2, [seriously] on the five "one thing" lines, [chuckles] ×1).
 - **c4 (2026-11-21)**: owner: no AI-voice line and no source line in the lesson; N002 and the disclosure card removed.
 - **c3 (2026-11-21)**: re-review `review_c2.md` ADOPT; its Lows L1, L2, L4–L8 applied.
@@ -27,11 +28,6 @@
 - **Greeting and goodbye**: as v3 (only one of the two A00 videos will be sold).
 
 ## How to read the cue sheet
-As v3 (PLAYBOOK §5e) plus the teaching-method board rules: **S** scene · **N** note · **G** glow · **M** map ·
-**C** card · **B** board mark (circle / box / underline / strike), drawn live on the bold word, one per key idea ·
-**H** hold. The board is cumulative inside a chapter: nothing is wiped; finished parts dim to grey. **Music bed out**
-under rules, traps and checks: N017–N041, N068–N093, N110–N122, N154–N165.
-* Sameness pass (2026-12-07, owner: "sameness is the main problem"): 20 template lines reworded in this lesson's own words (lesson_spec "Natural, not a template"); no fact, number or line id changed.
 
 ---
 
@@ -43,213 +39,207 @@ N001 · [warmly] Hi everyone, good to see you. Welcome to the first real class o
 N003 · Last time we talked about the paper. Today we finally start the subject.
 > 1 N: "last time: the paper → today: the subject"
 
-N004 · Here's my promise for today. By the end, you'll explain how the rupee's rate is set, and you'll name the value date of any deal.
+N004 · Here's my promise for today. By the end, you'll be able to explain how the rupee's rate is set, and you'll name the day the money moves in any deal.
 > 1 C: goal card "today: how the rate is set · the value date of any deal" · 2 B: underline "any deal"
 
-N005 · And this area is asked. Factors that move exchange rates came up in June twenty twenty-three. Value dates came up then too.
+N005 · And this area is asked. Questions on what moves exchange rates, and on these settlement days, came up in the June twenty twenty-three exam.
 > 1 S: exam chips stamp in: "Factors · Jun 2023", "Value dates · Jun 2023", "Spot as base quote · Dec 2025" [fact sheet blueprint; items_tagged]
 
-N006 · One more thing, and it's important. This class will feel easy while you watch. Easy now is not the same as remembered in May.
+N006 · One thing before we begin. This class will feel easy while you watch. But easy now is not the same as remembered in May.
 > 1 N: "easy now ≠ remembered in May" · 2 B: box around "remembered"
 
-N007 · So I'll stop and ask you questions. When I do, answer out loud, even a whisper. Then I'll check you. And keep a notebook and pen with you. This is a class, not a movie. Okay?
+N007 · So I'll stop and ask you questions. When I do, answer out loud, even in a whisper, and then I'll check you. Keep a notebook and pen near you too. This is a class, not a movie.
 > 1 S: a small pause icon with "answer out loud" · 2 S: a notebook and pen slide in at the margin and stay · H: 2 s
 
-N008 · Let's start with something you already know. At your branch, a customer buys dollars for his son's college fees. Does he pay in rupees, or in dollars?
+N008 · Let's start with something you already know. At your branch, a customer buys dollars for his son's college fees abroad. Does he pay you in rupees, or in dollars?
 > 1 S: the counter from the side; customer with a fee letter · H: 3 s
 
-N009 · Rupees, of course. He gives rupees, he gets dollars. That's foreign exchange, and you've done it already. Now let's see what's behind it.
+N009 · Rupees, of course. He gives rupees, and he gets dollars. That's foreign exchange, and you've done it already. Today we look at what sits behind that simple deal.
 > 1 S: rupee notes slide across, a dollar slip comes back · 2 N: "₹ in, $ out" · 3 G: the counter
 
 ## Opening
 
-N010 · Picture a branch counter, eleven in the morning. A customer comes back with yesterday's receipt in his hand.
+N010 · Picture the same counter, eleven in the morning. A customer comes back with yesterday's receipt in his hand.
 > 1 S: the counter, "illustrative" label, clock 11 a.m. · 2 S: customer with a receipt slip
 
 N011 · He says, "Yesterday you gave me dollars at eighty-five twenty. Today your board says eighty-five sixty-five. Who changed it? R-B-I?"
 > 1 S: receipt "USD/INR 85.20 · yesterday · illustrative" · 2 S: board "85.65 · today" · 3 S: bubble "Who changed it? RBI?"
 
-N012 · Fair question. One answer you'll hear: R-B-I fixes the rupee rate every morning, and banks just follow.
+N012 · Fair question. Some officers would answer: R-B-I fixes the rupee rate every morning, and banks just follow it.
 > 1 S: cloud "Some of you": "RBI fixes it every morning · banks follow"
 
-N013 · Another: each bank decides its own rate, any rate it likes. Which one is it? Pick before we go on.
+N013 · Others would say: each bank decides its own rate, any rate it likes. Which one do you believe? Pick one before we go on.
 > 1 S: cloud "Others": "each bank sets any rate" · 2 C: pause card "RBI fixes it, or each bank any rate?" · H: 5 s
 
-N014 · Hold on to it. I'll answer it in the last chapter, and I'll ask you again before I do.
-> 1 N: "answer: chapter 5" · 2 S: both clouds shrink into a sticky note "our question" in the corner, which stays
+N014 · Hold on to your answer. This whole class is the road to the right one, and we'll settle it at the end. To get there, we need four things: what foreign exchange is, where it's traded, when the money moves, and what pushes the rate.
+> 1 N: "answer: at the end" · 2 S: both clouds shrink into a sticky note "our question" in the corner, which stays · 3 S: four small signposts "what · where · when · why" under the note
 
 ## Chapter 1 · What foreign exchange is
 
-N015 · So what counts as foreign exchange? Try this. A bank in London draws a draft on an Indian bank, payable in rupees. Is that foreign exchange?
+N015 · First, what exactly counts as foreign exchange? Try this. A bank in London writes a draft on an Indian bank, payable in rupees. Is that foreign exchange?
 > 1 S: chapter title "1 · What foreign exchange is" · 2 S: draft card "drawn in London · payable in ₹" · H: 3 s
 
-N016 · I'm guessing many of you said no. It's rupees, so how can it be foreign? Keep that answer. In two minutes we'll test it.
+N016 · I'm guessing many of you said no. It's in rupees, so how can it be foreign? Keep that answer. In two minutes, we'll test it.
 > 1 N: "rupees → not forex?" · 2 S: the draft card moves to the margin with a "?" tag
 
-N017 · Two words first. Foreign currency. Foreign exchange. They sound the same. They are not the same.
+N017 · To test it, we need two terms that sound alike but mean different things: foreign currency, and foreign exchange.
 > 1 S: two tiles write: "foreign currency" · "foreign exchange" · 2 B: a "≠" draws between them
 
-N018 · The law here is FEMA, the Foreign Exchange Management Act of nineteen ninety-nine. It came into force in June two thousand, replacing the older law, FERA.
+N018 · Both are defined in one law, FEMA, the Foreign Exchange Management Act of nineteen ninety-nine. It came into force in June two thousand, and it replaced the older law, FERA.
 > 1 S: law-book card "FEMA 1999" [F5] · 2 N: "in force 1 June 2000 · replaced FERA 1973"
 
-N019 · FEMA defines foreign currency simply. Any currency other than Indian currency. Dollar, euro, yen, dirham.
+N019 · FEMA defines foreign currency very simply: any currency other than Indian currency. The dollar, the euro, the yen, the dirham.
 > 1 S: card line "s. 2(m) foreign currency = any currency other than Indian" [F1]
 
-N020 · And careful: in FEMA, currency isn't only notes. It includes cheques, drafts, travellers cheques, letters of credit, bills, even credit and debit cards.
-> 1 S: a USD note, a USD cheque and a card draw · 2 S: tag "s. 2(h) currency: notes · cheques · drafts · TCs · LCs · bills · cards" [F1]
+N020 · And in FEMA, the word currency is wider than notes. It also covers cheques, drafts, travellers cheques and even cards. Only the words "currency notes" mean notes and coins.
+> 1 S: a USD note, a USD cheque and a card draw · 2 S: tag "s. 2(h) currency: notes · cheques · drafts · TCs · LCs · bills · cards" [F1] · 3 B: box around "currency notes = notes and coins only"
 
-N021 · Only the words "currency notes" mean notes and coins. So a dollar note and a dollar cheque are both foreign currency. That's the money itself.
-> 1 B: box around "currency notes = notes and coins only" · 2 B: box around the note and cheque, label "the money itself"
+N021 · So a dollar note and a dollar cheque are both foreign currency. Think of foreign currency as the foreign money itself.
+> 1 B: box around the note and cheque, label "the money itself"
 
-N022 · Foreign exchange is wider. It means foreign currency, and it includes three more things. Think of a coat with three pockets.
+N022 · Foreign exchange is wider. It is all of that foreign money, plus three more kinds of claims. Picture a coat: the money is the coat, and it has three pockets.
 > 1 S: card line "s. 2(n) foreign exchange = foreign currency + includes" [F2] · 2 B: underline "includes" · 3 S: the coat draws live, three empty pockets
 
-N023 · Pocket one. Deposits, credits and balances payable in a foreign currency. Like an exporter's dollar account.
+N023 · Pocket one: money kept in a foreign currency. Deposits, credits and balances payable in dollars or any other foreign currency. Like an exporter's dollar account in your bank.
 > 1 S: pocket 1 fills "deposits · credits · balances in FCY" · 2 S: a passbook "USD a/c" tucks in
 
-N024 · Pocket two. Drafts, travellers cheques, letters of credit or bills, drawn in rupees, but payable in a foreign currency.
-> 1 S: pocket 2 fills "drafts · TCs · LCs · bills: in ₹, payable in FCY" · 2 B: underline "payable in FCY" · 3 S: a TC "in ₹ terms · pays $" tucks in
+N024 · Pocket two: a paper written in rupees, but paid out in a foreign currency. A draft, travellers cheque, letter of credit or bill, expressed in rupees, but payable in dollars, say. You will rarely meet this one at a counter. Just know its shape: rupees on paper, foreign money when paid.
+> 1 S: pocket 2 fills "drafts · TCs · LCs · bills: in ₹, payable in FCY" · 2 B: underline "payable in FCY" · 3 N: "rare at the counter · know the shape"
 
 N025 · Pocket three is the surprise. The same kinds of paper, drawn by someone outside India, but payable in rupees.
 > 1 G: pocket 3 · 2 S: pocket 3 fills "same papers, drawn outside India, payable in ₹" · 3 B: circle "drawn outside India"
 
-N026 · Now, remember my question? The London draft, payable in rupees. Is it foreign exchange?
+N026 · Now, back to my question. The London draft, payable in rupees. Is it foreign exchange?
 > 1 S: the draft card slides back from the margin toward pocket three · H: 3 s
 
-N027 · Yes. Pocket three. It's rupees on paper, but it was born abroad. Drawn outside India. That's why it counts.
+N027 · Yes. Pocket three. It says rupees on paper, but it was born abroad: someone outside India drew it. That's why the law counts it.
 > 1 S: the draft drops into pocket 3; the circle round "drawn outside India" redraws in green · 2 N: "drawn abroad → forex, even in ₹" [F3]
 
-N028 · So, the hook. Foreign currency is the money. Foreign exchange is the money, plus the three pockets.
+N028 · So here is the difference in one line. Foreign currency is the money. Foreign exchange is the money, plus the three pockets.
 > 1 B: box around the whole coat, label "foreign exchange" · 2 S: the note and cheque beside it, label "foreign currency"
 
-N029 · Let's give the pockets short names. Say them with me. One: foreign-currency balances. Two: rupee paper, foreign pay. Three: drawn abroad, rupee pay.
+N029 · Give the pockets short names, so they stick. One: foreign-currency balances. Two: rupee paper, foreign pay. Three: drawn abroad, rupee pay.
 > 1 G: pocket 1, 2, 3 in turn; each short label writes on its words and stays
 
-N030 · Once more, faster. Balances. Rupee paper, foreign pay. Drawn abroad, rupee pay.
-> 1 G: the three labels pulse in rhythm · H: 1 s
+N032 · Write those three names in your notebook now.
+> 1 G: pockets 1, 2, 3 in turn · 2 S: the margin notebook gets the three lines, written by the pen · H: 5 s
 
-N031 · And as a question. What does foreign exchange add to the money?
-> 1 B: the word "plus" circled · H: 3 s
+N036 · Let's see if the pockets stuck. Three questions. First, an Indian exporter's dollar deposit. Foreign exchange? Which pocket?
+> 1 C: check card "3 questions" · 2 S: Q1 · H: 4 s
 
-N032 · Three pockets. Write them in your notebook now. Balances. Rupee paper, foreign pay. Drawn abroad, rupee pay.
-> 1 G: pockets 1, 2, 3 in turn, each on its words · 2 S: the margin notebook gets the three lines, written by the pen · H: 5 s
-
-N033 · One more word. The exchange rate is just the price of one currency in another. In India we quote it directly: so many rupees for one dollar.
-> 1 S: price tag "₹ per 1 USD" [F6] · 2 N: "direct quote"
-
-N034 · Quick check. An importer paying dollars. Does he want a strong rupee, or a weak one?
-> 1 S: importer figure, a bill in USD · H: 3 s
-
-N035 · Strong. A strong rupee means fewer rupees for each dollar he pays. And the exporter receiving dollars likes a weaker one. Same rate, opposite feelings.
-> 1 S: tag on importer "pays $ · wants strong ₹" · 2 S: exporter "gets $ · likes weak ₹" [F7] · 3 N: "same rate, opposite feelings"
-
-N036 · Let's see if the pockets stuck. Three questions. First. An Indian exporter's dollar deposit. Foreign exchange? Which pocket?
-> 1 C: check card "Chapter 1 · 3 questions" · 2 S: Q1 · H: 4 s
-
-N037 · Yes. Pocket one. Foreign-currency balances.
+N037 · Yes. Pocket one, a foreign-currency balance.
 > 1 S: answer "✓ pocket 1 · balances"
 
-N038 · Second. A traveller's cheque in rupee terms, but payable in dollars. Which pocket?
+N038 · Second, a rupee draft issued by a bank in Chennai, payable in Mumbai. Foreign exchange?
 > 1 S: Q2 · H: 4 s
 
-N039 · Pocket two. Rupee paper, foreign pay. Pocket three would need it drawn abroad and paid in rupees.
-> 1 S: answer "✓ pocket 2" · 2 N: "pocket 3 = drawn abroad, rupee pay"
+N039 · No. It was drawn in India and is paid in India, in rupees. It fits none of the pockets. Compare it with the London draft: same rupees, but drawn abroad.
+> 1 S: answer "✗ not forex" · 2 N: "drawn and paid in India → not forex"
 
-N040 · Third. Under FEMA, is a dollar cheque foreign currency, or only the dollar note?
+N040 · Third, under FEMA, is a dollar cheque foreign currency, or only the dollar note?
 > 1 S: Q3 · H: 3 s
 
 N041 · Both. In FEMA, currency includes cheques, drafts and cards. Only "currency notes" means notes and coins.
 > 1 S: answer "✓ both" · 2 G: the s. 2(h) tag
 
-N042 · [seriously] So the whole idea fits in one line: foreign exchange is the money, plus three pockets. Stretch for a second.
+N042 · [seriously] So the whole first idea fits in one line: foreign exchange is the money, plus three pockets.
 > 1 B: the coat pulses once; everything else dims · 2 M: map node 1 "what forex is"; tick on the chapter title · H: 1 s
 
-## Chapter 2 · The market and its players
+## Chapter 2 · The price, the market and its players
 
-N043 · Now to the market where it trades. Before that, say the three pockets.
-> 1 S: chapter title "2 · The market and its players"; the coat small in the corner, labels hidden · H: 4 s
+N033 · Now that we know what foreign exchange is, what is its price? The exchange rate is simply the price of one currency in another. In India, we say it as so many rupees for one dollar.
+> 1 S: chapter title "2 · The price, the market and its players" · 2 S: price tag "₹ per 1 USD" [F6]
 
-N044 · Balances. Rupee paper, foreign pay. Drawn abroad, rupee pay. Good. Now, where is this market? Picture it. A big building, like a stock exchange?
-> 1 S: pocket labels reappear · 2 S: a building outline draws, dashed · H: 3 s
+N033a · This way of quoting, the home currency's price for one unit of the foreign one, is called a direct quote. The exam uses that name.
+> 1 N: "direct quote = ₹ for 1 unit of FCY"
 
-N045 · No. The main market has no building. It's over the counter. O-T-C. Banks and dealers deal with each other directly, mostly on screens.
+N101 · So here's a question to think about. If you need more rupees to buy one dollar, has the rupee become stronger, or weaker?
+> 1 S: two tags "₹80 per $" → "₹85 per $" · H: 3 s
+
+N102 · Weaker. Each rupee buys less of a dollar. So our customer's rate, eighty-five sixty-five, up from eighty-five twenty, means the rupee fell a little overnight.
+> 1 S: "85.20 → 85.65 · more ₹ per $ = weaker ₹" [F15a] · 2 B: circle "weaker" · 3 S: the receipt gets a "₹ fell" stamp
+
+N034 · Now you can reason this one out. An importer has to pay dollars. Does he want a strong rupee, or a weak one?
+> 1 S: importer figure, a bill in USD · H: 3 s
+
+N035 · Strong. A strong rupee means fewer rupees for each dollar he pays. An exporter who receives dollars likes a weaker rupee, because each dollar brings him more rupees. Same rate, opposite feelings.
+> 1 S: tag on importer "pays $ · wants strong ₹" · 2 S: exporter "gets $ · likes weak ₹" [F7] · 3 N: "same rate, opposite feelings"
+
+N044 · So where is this price set? Picture the market where currencies are bought and sold. Is it a big building, like a stock exchange?
+> 1 S: a building outline draws, dashed · H: 3 s
+
+N045 · No. The main foreign exchange market has no building. It's what we call an over-the-counter market, O-T-C. Banks and dealers deal with each other directly, mostly on screens, with no exchange in the middle.
 > 1 B: red cross over the building · 2 N: "OTC = no exchange in between" [F8] · 3 S: dealer screens linked by lines
 
-N046 · Careful. Over the counter here doesn't mean our branch counter. It just means there's no exchange in the middle. Nobody in Tokyo is queueing at your branch counter.
+N046 · Careful with the name. Over the counter here doesn't mean your branch counter. It only means no exchange stands between the two sides.
 > 1 S: a small branch counter with a "not this" tag
 
-N047 · And it follows the sun. The day starts in Sydney and Tokyo, and ends in New York. So on weekdays, somewhere in the world, it's always open.
+N047 · And because it lives on screens, it follows the sun. The day starts in Sydney and Tokyo and ends in New York. So on weekdays, somewhere in the world, the market is always open.
 > 1 S: the world strip; centres light east to west as the sun moves · 2 N: "round the clock, weekdays"
 
-N048 · In India, the normal hours for rupee deals are nine in the morning to five in the evening. And Saturday is not a working day for forex, apart from some individual customer transactions.
+N048 · In India, the normal hours for rupee deals are nine in the morning to five in the evening. Saturday is not a working day for forex, except for some deals with individual customers.
 > 1 G: Mumbai · 2 C: "9 a.m. to 5 p.m. IST · FEDAI Rule 1.1" [F9] · 3 B: strike "Saturday"
 
-N049 · Now, who trades here? Let me count them for you. One, the central bank. Two, banks. Three, companies.
-> 1 S: player tags write one by one: "1 central bank" "2 banks" "3 companies" [F11]
+N049 · Who trades in this market? Six kinds of players. The central bank. Banks. Companies. Investors and funds. Brokers, who bring buyers and sellers together. And individuals, like your customer.
+> 1 S: player tags write one by one: "central bank" "banks" "companies" "investors and funds" "brokers" "individuals" [F11]
 
-N050 · Four, investors and funds. Five, brokers, who bring buyers and sellers together. And six, individuals like your customer.
-> 1 S: "4 investors and funds" "5 brokers" "6 individuals"
+N052 · And why do they trade? Five reasons. Trade, investment, hedging, speculation and arbitrage. Trade and investment are plain. The other three need a line each.
+> 1 S: five motive tags drop in under the players
 
-N051 · Without looking back. Who brings buyers and sellers together?
-> 1 S: the six tags blur · H: 3 s
-
-N052 · Brokers. [warmly] Good. Now, why do they trade? Five reasons. Trade, investment, hedging, speculation, arbitrage.
-> 1 S: tags sharpen; "brokers" glows · 2 S: five motive tags drop in under the players
-
-N053 · Two of these get mixed up. Hedging means protecting yourself from a rate change. Speculation means taking a risk to profit from one.
+N053 · Two of them get mixed up. Hedging means protecting yourself from a rate change. Speculation means taking a risk on purpose, to profit from a rate change.
 > 1 S: "hedging = protect" with an umbrella · 2 S: "speculation = bet on a move" · 3 B: underline "protect" only
 
-N054 · Quick one. A company that has to pay dollars in three months books its rate today. Hedging or speculation?
+N054 · Try one. A company has to pay dollars in three months. It fixes its rate with the bank today. Is that hedging or speculation?
 > 1 S: a small calendar "pay $ in 3 months · rate fixed today" · H: 3 s
 
-N055 · Hedging. It's protecting itself, not betting.
+N055 · Hedging. It's protecting itself from a rise in the dollar, not betting on one.
 > 1 S: the umbrella glows; "✓ hedging"
 
-N056 · Now arbitrage. Buy where it's cheap, sell where it's dear, at the same moment. With two centres or two currencies, it's simple arbitrage.
+N056 · The third one is arbitrage: buying where something is cheap and selling where it is dear, at the same moment, to lock in a sure gap. With two centres or two currencies, it's called simple arbitrage.
 > 1 C: rule card "Arbitrage" [F14] · 2 S: two centres, an arrow cheap → dear · 3 S: "simple: 2"
 
-N057 · With three or more, like rupee to dollar to euro and back to rupee, it's compound. And because traders jump on every gap, prices in different centres stay close.
+N057 · With three or more currencies, like rupee to dollar to euro and back to rupee, it's compound arbitrage. And because traders jump on every gap, prices in different centres stay close to each other.
 > 1 S: triangle ₹ → $ → € → ₹, label "compound: 3 or more" · 2 S: the price gap between the two centres closes
 
-N058 · Last idea in this chapter. Two tiers. Banks dealing with each other is the interbank market, the wholesale side.
+N058 · One last idea about the market. It has two floors. When banks deal with each other, that's the interbank market, the wholesale floor.
 > 1 S: upper tier "interbank · bank ↔ bank · wholesale" [F10]
 
-N059 · A bank dealing with a customer is the merchant market. Merchant here means any customer. And merchant rates are built on interbank rates, with the bank's margin.
+N059 · When a bank deals with a customer, that's the merchant market. Merchant here means any customer, not only a trader. And the merchant rate is built on the interbank rate, with the bank's margin added.
 > 1 S: lower tier "merchant · bank ↔ any customer" · 2 S: arrow down to the counter board, "+ margin"
 
-N060 · Try the arbitrage idea on your own. Two questions. First. Rupee to dollar to euro and back to rupee, for a profit. Simple or compound arbitrage?
-> 1 C: check card "Chapter 2" · 2 S: Q1 · H: 4 s
+N060 · Two questions on the market. First. Rupee to dollar to euro and back to rupee, for a profit. Simple or compound arbitrage?
+> 1 C: check card "2 questions" · 2 S: Q1 · H: 4 s
 
-N061 · Compound. Three currencies. Second. Your branch sells dollars to a student. Interbank, or merchant market?
+N061 · Compound, because three currencies are involved. Second. Your branch sells dollars to a student. Interbank, or merchant market?
 > 1 S: answer "✓ compound" · 2 S: Q2 · H: 3 s
 
-N062 · Merchant. Bank with a customer.
+N062 · Merchant. A bank dealing with a customer.
 > 1 S: answer "✓ merchant"
 
-N063 · [seriously] Hold on to this: your counter rate is the interbank rate, plus a margin.
-> 1 B: the "+ margin" arrow pulses · 2 M: map node 2 "players" · H: 1 s
+N063 · [seriously] Hold on to this one: your counter rate is the interbank rate, plus a margin. We'll need it when we answer our customer.
+> 1 B: the "+ margin" arrow pulses · 2 M: map node 2 "price · market · players" · H: 1 s
 
 ## Chapter 3 · When the money moves
 
-N064 · We're nearly halfway. This next part turns up in the exam as straight questions, so stay sharp. Merchant rates are built on which rate?
+N064 · We're about halfway. Next comes the part the exam asks most plainly: when the money in a deal actually moves. First, one from the market. Your counter rate is built on which rate?
 > 1 S: chapter title "3 · When the money moves" · 2 N: "asked straight" · H: 3 s
 
-N065 · The interbank rate. And from chapter one: a draft drawn in Singapore, payable in rupees. Foreign exchange?
+N065 · The interbank rate, plus the margin. And one from the pockets: a draft drawn in Singapore, payable in rupees. Foreign exchange?
 > 1 S: a small draft card "Singapore · ₹" · H: 3 s
 
-N066 · Yes. Drawn abroad, rupee pay. Pocket three. Now a branch story. Friday afternoon. An exporter books a spot deal with you, to sell his dollars.
+N066 · Yes. Drawn abroad, rupee pay: pocket three. Now a branch story. It's Friday afternoon. An exporter books a spot deal with you, to sell you his dollars.
 > 1 S: the coat glows pocket 3 · 2 S: counter, calendar with "Fri" circled, tag "spot deal"
 
-N067 · He asks, "When do the rupees reach my account? I pay salaries on Monday." Monday, or Tuesday? Decide now.
+N067 · He asks, "When will the rupees reach my account? I pay salaries on Monday." Monday, or Tuesday? Decide now.
 > 1 S: bubble "When do the rupees reach me?" · 2 S: two tags "Mon?" "Tue?" pinned beside the calendar · H: 3 s
 
-N068 · In three minutes, you'll know. Four words first. Cash. Tom. Spot. Forward. Each one is a value date, counted from the deal day.
+N068 · In three minutes, you'll know. To answer him, you need four words: cash, tom, spot and forward. Each one tells you the day the money moves, counted from the day of the deal.
 > 1 S: four tiles write one by one, each on its word [F12]
 
-N069 · Value date means the day the money actually changes hands. The settlement day. Say it once. Value date.
+N069 · That day has a name: the value date. It's the day the money actually changes hands, the settlement day.
 > 1 S: a timeline line draws; "value date = money changes hands" · 2 B: box around "value date"
 
-N070 · FEDAI, the banks' own association that frames the rules for forex dealing, names four value dates. Cash, also called ready, settles the same day.
+N070 · The four value dates come from FEDAI, the Foreign Exchange Dealers' Association of India, the banks' own body that frames the rules for forex dealing. Cash, also called ready, settles the same day.
 > 1 S: FEDAI badge "banks' association · forex rules" · 2 S: rung "T · CASH (ready) · same day"
 
 N071 · Tom, short for tomorrow, settles the next working day.
@@ -258,294 +248,282 @@ N071 · Tom, short for tomorrow, settles the next working day.
 N072 · Spot settles on the second working day after the deal.
 > 1 S: rung "T+2 · SPOT" drawn stroke by stroke · 2 B: circle closes round "2nd working day" on the word "second"
 
-N073 · The second… working… day. So, a deal on Monday. Spot is which day?
+N073 · So, a deal on Monday. Spot is which day?
 > 1 S: a small calendar "Mon deal" in the working column · H: 3 s
 
-N074 · Wednesday. Monday is the deal day. Tuesday, working day one. Wednesday, working day two.
+N074 · Wednesday. Monday is the deal day. Tuesday is working day one. Wednesday is working day two.
 > 1 S: "1" on Tue, "2" on Wed; box round "SPOT = Wed"
 
-N075 · And forward is anything beyond spot. A one-month forward is counted from the spot date, not from today.
-> 1 S: open arrow past T+2, "FORWARD · counted from spot" [F13a] · 2 B: underline "from the spot date"
+N076 · Notice what that means. Many officers believe spot means "on the spot", so, today. It doesn't. A spot deal done on Monday settles on Wednesday. [chuckles] Spot is not on the spot. The same-day deal is the one called cash.
+> 1 S: "SPOT = TODAY?" writes at right · 2 B: red strike on "today" · 3 N: "same day = cash"
 
-N075a · Write this down. Cash, same day. Tom, next working day. Spot, second working day. Forward, beyond spot.
-> 1 S: the margin notebook gets the four lines as each is spoken · H: 6 s
-
-N076 · Now, a belief many officers carry. Spot means "on the spot", so, today. Are you one of them? Decide now, yes or no.
-> 1 S: "SPOT = TODAY?" writes at right · H: 3 s
-
-N077 · Here's the test. Monday deal, spot. Today? No. Wednesday. Spot is not today. [chuckles] Spot is not on the spot. Bankers do like confusing names. The same-day deal is called cash.
-> 1 B: red strike on "today" on the word "No" · 2 N: "same day = cash"
-
-N078 · Spot is also the market's base. A dealer's quote is a spot rate unless it says otherwise.
+N078 · Spot is also the normal deal of the market. So when a dealer gives you a rate without saying more, it's a spot rate.
 > 1 G: the spot rung · 2 N: "default quote = spot" [F13a]
 
-N079 · Watch how I count working days. Deal on Friday, spot. Saturday? Not a working day. Sunday? No. Monday, working day one. Tuesday, working day two.
+N075 · And forward is any date beyond spot. A forward is counted from the spot date, not from today. So for a Monday deal, spot is Wednesday, and a one-month forward falls one month after that Wednesday.
+> 1 S: open arrow past T+2, "FORWARD · counted from spot" [F13a] · 2 B: underline "from the spot date" · 3 S: calendar "Mon deal → spot Wed → 1 month after Wed"
+
+N075a · Write the four in your notebook. Cash, same day. Tom, next working day. Spot, second working day. Forward, beyond spot.
+> 1 S: the margin notebook gets the four lines as each is spoken · H: 6 s
+
+N079 · Now, the word working. Watch how I count. A deal on Friday, spot. Saturday is not a working day. Sunday, no. Monday is working day one. Tuesday is working day two.
 > 1 S: calendar Fri–Tue; a grey cross on Sat, on Sun, as named · 2 S: "1" Mon, "2" Tue
 
-N080 · Now, remember the exporter? His spot deal on Friday. Do his rupees come Monday, or Tuesday?
+N080 · So, our exporter's spot deal on Friday. Do his rupees come on Monday, or Tuesday?
 > 1 S: the "Mon?" "Tue?" tags return · H: 3 s
 
-N081 · Tuesday. Spot is the second working day. If he needs the rupees today, he asks for a cash deal, value today, instead of spot.
-> 1 B: box "SPOT = Tue" on his calendar; "Mon?" gets a red strike · 2 N: "need it today → cash deal"
+N081 · Tuesday, the second working day. If he needs the rupees sooner, he can ask for a cash deal, value today, instead of spot.
+> 1 B: box "SPOT = Tue" on his calendar; "Mon?" gets a red strike · 2 N: "need it sooner → cash deal"
 
-N082 · And holidays are skipped, just like weekends. A Monday deal, with Wednesday a holiday, settles on Thursday.
+N082 · Holidays are skipped too, just like weekends. A Monday deal, with Wednesday a holiday, settles on Thursday.
 > 1 S: calendar Mon, Tue, Wed (holiday, struck), Thu = spot [F13]
 
-N083 · Now you do the last step. Deal on Thursday, spot. Friday is working day one. Working day two is which day?
+N083 · Now you do it. A deal on Thursday, spot. Friday is working day one. Which day is working day two?
 > 1 S: calendar Thu–Mon in the working column · H: 3 s
 
 N084 · Monday. Saturday and Sunday don't count.
 > 1 S: box "SPOT = Mon"
 
-N085 · One more date rule, only for a customer's forward contract. If its delivery date falls on a holiday known at least three working days ahead, deliver on the working day before.
+N085 · One more date rule, and it is only for a customer's forward contract. Suppose its delivery date falls on a holiday. If that holiday was known at least three working days ahead, delivery moves to the working day before.
 > 1 S: tag "merchant forward contract · delivery date on a holiday" [F13] · 2 S: arrow back "known 3+ working days → working day before"
 
-N086 · If the holiday is declared suddenly, deliver on the next working day. So: known early, go back. Sudden, go forward.
+N086 · If the holiday is declared suddenly, delivery moves to the next working day. So: known early, go back. Sudden, go forward.
 > 1 S: arrow forward "sudden → next working day · FEDAI 1.4, 5.2" · 2 C: hook card "known early → back · sudden → forward"
 
 N087 · Try it. A customer's forward contract falls due on a holiday announced a month ago. Deliver before, or after?
 > 1 G: the hook card · H: 3 s
 
-N088 · Before. Known early, go back. If it had been declared suddenly, the next working day.
+N088 · Before. It was known early, so go back. If it had been declared suddenly, the next working day.
 > 1 B: circle "back" on the hook card
 
-N089 · Dates are where marks slip, so three quick ones, easy first. Deal on Tuesday, cash. Which day?
-> 1 C: check card "Chapter 3 · 3 questions" · 2 S: Q1 · H: 3 s
+N089 · Dates are where marks slip, so two more. A deal on Tuesday, tom. Which day?
+> 1 C: check card "2 questions" · 2 S: Q1 · H: 3 s
 
-N090 · Tuesday. Same day. Next. Deal on Tuesday, tom?
-> 1 S: answer "✓ Tue" · 2 S: Q2 · H: 3 s
-
-N091 · Wednesday. Now harder. Deal on Thursday, spot, and Monday is a holiday. Which day?
-> 1 S: answer "✓ Wed" · 2 S: Q3 with Mon struck · H: 4 s
+N090 · Wednesday, the next working day. Now a harder one. A deal on Thursday, spot, and Monday is a holiday. Which day?
+> 1 S: answer "✓ Wed" · 2 S: Q2 with Mon struck · H: 4 s
 
 N092 · Tuesday. Friday is day one. Saturday, Sunday and the Monday holiday don't count. Tuesday is day two.
 > 1 S: answer "✓ Tue" with the count 1 Fri · 2 Tue
 
-N093 · [seriously] The habit that saves you here: count working days, and spot is the second one.
+N093 · [seriously] The habit that saves you here: count working days only, and spot is the second one.
 > 1 B: the boxed "SPOT = 2nd working day" pulses; everything else dims · 2 M: map node 3 "deal dates" · H: 1 s
 
 ## Chapter 4 · Why rates move
 
-N094 · Next, why rates move at all. A warm-up first. Spot settles on which day?
+N094 · Now, the reason our customer's rate changed overnight. Two from earlier first. Spot settles on which day?
 > 1 S: chapter title "4 · Why rates move" · H: 3 s
 
-N095 · The second working day. And from chapter two: a company fixes today the rate for dollars it pays in three months. Hedging or speculation?
-> 1 S: the umbrella from chapter 2, small · H: 3 s
+N095 · The second working day. And from the market: a company fixes today the rate for dollars it pays in three months. Hedging or speculation?
+> 1 S: the umbrella small · H: 3 s
 
-N096 · Hedging. Protecting, not betting. Now back to our customer. Why was the dollar dearer today?
+N096 · Hedging. Protecting, not betting. Now back to our customer. Why was the dollar dearer today than yesterday?
 > 1 S: the customer and receipt return, small, top left
 
-N097 · Picture a see-saw. On one side, people who want dollars. Importers paying bills. Students paying fees. Investors taking money out.
+N097 · Picture a see-saw. On one side sit the people who want dollars. Importers paying bills. Students paying fees. Investors taking money out of India.
 > 1 S: the see-saw draws live; dial "₹ per $" [F15] · 2 S: left pan "want $" with three icons
 
-N098 · On the other side, people who have dollars to sell. Exporters. Money sent home from abroad. Investors bringing money in.
+N098 · On the other side sit the people who have dollars to sell. Exporters. Families receiving money from relatives abroad. Investors bringing money into India.
 > 1 S: right pan "offer $" with three icons
 
-N099 · When more people want dollars than offer them, the buyers' side goes down. So the dollar gets dearer, and the rupee weakens.
-> 1 S: left pan sinks on the word "so", never before · 2 S: dial needle to "₹ weaker" · 3 B: underline "weakens"
+N099 · When more people want dollars than offer them, the buyers' side goes down. The dollar gets dearer, and the rupee weakens.
+> 1 S: left pan sinks on the word "goes", never before · 2 S: dial needle to "₹ weaker" · 3 B: underline "weakens"
 
-N100 · When dollars pour in, the sellers' side goes down, and the rupee strengthens. That's the whole engine. One limit: the see-saw shows the direction, not how far.
+N100 · When dollars pour in, the sellers' side goes down, and the rupee strengthens. That's the whole engine. One limit: the see-saw shows which way the rate moves, not how far.
 > 1 S: right pan sinks; needle to "₹ stronger" · 2 S: dashed outline round the see-saw, "direction, not size"
 
-N101 · Now, careful with the numbers. The rate is rupees for one dollar. If you need more rupees for one dollar, is the rupee stronger or weaker?
-> 1 S: price tag "₹ per 1 USD" returns · H: 3 s
+N105 · So what tips the see-saw? The books sort the causes into three groups: fundamental, technical and speculative. A simple way to hold them: the economy, the market's plumbing, and the mood.
+> 1 S: three empty boxes under the see-saw · 2 S: labels write on each word: "fundamental = economy" "technical = plumbing" "speculative = mood" [F16–18]
 
-N102 · Weaker. So our customer's eighty-five sixty-five, up from eighty-five twenty, means the rupee fell a little overnight.
-> 1 S: "85.20 → 85.65 · more ₹ per $ = weaker ₹" [F15a] · 2 B: circle "weaker" · 3 S: the receipt gets a "₹ fell" stamp
-
-N103 · A thirty-second refresher from J-A-I-I-B. The balance of payments is India's account book with the world. The current account holds trade, services, income and remittances.
+N103 · The first group, the economy, needs one word you met in J-A-I-I-B. The balance of payments is India's account book with the world. Its current account holds trade, services, income and money sent home.
 > 1 S: the ledger "India ↔ world" draws [F15b] · 2 S: column 1 "current: trade · services · income · remittances"
 
-N104 · The capital account holds investment and loans, in and out. And no, this current account is not the one at your branch. No cheque book comes with it.
+N104 · Its capital account holds investment and loans, in and out. And no, this current account is not the one at your branch. No cheque book comes with it.
 > 1 S: column 2 "capital: investment · loans" · 2 S: a branch passbook "CA" with a red cross
 
-N105 · So what pushes the see-saw? Three groups of factors. Fundamental, technical and speculative. Say them with me. Fundamental. Technical. Speculative.
-> 1 S: three empty boxes under the see-saw · 2 S: labels write on each word [F16–18]
-
-N106 · Fundamental means the economy itself. A big current account deficit means India spends more abroad than it earns. So the rupee weakens.
+N106 · Now the economy factors. A big current account deficit means India spends more dollars abroad than it earns. More people want dollars, so the rupee weakens.
 > 1 S: box 1 "economy" · 2 S: "CAD: spend > earn → ₹ weaker"
 
-N107 · Higher interest rates pull money in, and strengthen the rupee. So do strong growth, sound government finances, foreign investment coming in, and political stability. Their opposites weaken it.
+N107 · Higher interest rates in India pull foreign money in, and that strengthens the rupee. So do strong growth, sound government finances, foreign investment and political stability. Their opposites weaken it.
 > 1 S: "interest rates ↑ → money in → ₹ stronger" · 2 S: "growth · sound fiscal · FDI/FPI in · stability → ₹ stronger; opposites → weaker"
 
-N108 · Technical means how the market is set up. Government controls, limits on capital, and the demand and supply in the market that day.
-> 1 S: box 2 "controls · capital limits · the day's demand and supply" [F17]
+N108 · The second group, technical, is about the market's plumbing, not the economy. Government controls on the market, limits on how much money may move in and out, and how many dollars happen to be on offer that day.
+> 1 S: box 2 "plumbing: controls · capital limits · the day's demand and supply" [F17]
 
-N109 · Speculative means expectations. If traders expect the dollar to rise, they buy it, and it rises.
-> 1 S: box 3 "expectations" · 2 S: loop arrow "expect up → buy → up" [F18]
+N109 · The third group, speculative, is the mood: what traders expect. If they expect the dollar to rise, they buy it now, and their buying makes it rise.
+> 1 S: box 3 "mood · expectations" · 2 S: loop arrow "expect up → buy → up" [F18]
 
-N110 · Now the classic trap. If inflation in India runs higher than in the U-S, does the rupee get stronger, or weaker? Most people guess wrong.
+N110 · Now the classic trap. If prices in India rise faster than in the U-S, that is, India's inflation is higher, does the rupee get stronger or weaker? Most people guess wrong.
 > 1 S: cloud "Some of you": "inflation India > US → ₹ stronger" · 2 S: cloud "Others": "→ ₹ weaker" · 3 C: pause card · H: 5 s
 
-N111 · Weaker. If the same basket of goods gets dearer faster in India than in the U-S, each rupee buys less. So over time, it's worth less against the dollar.
+N111 · Weaker. If the same basket of goods gets dearer faster in India than in the U-S, each rupee buys less. So over time, the rupee is worth less against the dollar.
 > 1 S: left cloud crossed, right ticked · 2 S: two baskets, India's price tag grows faster [F19] · 3 B: underline "buys less"; the rupee coin shrinks on "worth less"
 
-N112 · That idea has a name: purchasing power parity. You only need the idea today.
+N112 · That idea has a name: purchasing power parity. Today you only need the idea.
 > 1 N: "PPP = the idea only"
 
-N113 · One more idea, and a second trap. It's called interest rate parity, and it's about the price for a future date. We'll do the sums in A-zero-five.
+N113 · The second trap is about the forward rate you met in the value dates, the price fixed today for a later date. Its rule is called interest rate parity.
 > 1 S: timeline "today | future date"; "interest rate parity" writes on its words [F20]
 
-N114 · Today, just one pairing to learn. Have a guess. The currency with the higher interest rate: forward premium, or forward discount?
-> 1 C: pause card · H: 4 s
+N114 · Have a guess first. The currency with the higher interest rate: is it at a forward premium, a higher price for the later date, or a forward discount, a lower one?
+> 1 C: pause card "higher interest → forward premium or discount?" · H: 4 s
 
-N115 · Discount. Say it with me. Higher interest… forward discount. So if the rupee is at a discount, the dollar is at a premium.
-> 1 C: rule card "higher interest → forward DISCOUNT" · 2 B: circle "discount" on the word · 3 S: flip arrow "₹ discount ⇄ $ premium"
+N115 · A discount. Here's why. Holding the higher-interest currency already earns you more interest. If its forward price were not lower, everyone would borrow the cheap currency, hold the dear one, sell it forward, and make a sure profit. The lower forward price takes that free profit away.
+> 1 C: rule card "higher interest → forward DISCOUNT" · 2 S: two jars "₹ earns more interest" "$ earns less"; the ₹ forward tag drops · 3 B: circle "discount" on the word
 
-N116 · Don't mix the two. Higher rates pull money in and lift a currency today. Parity is only about the forward price.
-> 1 S: see-saw thumbnail "today: money in → stronger" · 2 S: timeline thumbnail "future price: discount" [F21]
+N115a · So if rupee interest rates are higher than dollar rates, the rupee is at a forward discount, and the dollar is at a forward premium. The sums come in the class on forward rates.
+> 1 S: flip arrow "₹ discount ⇄ $ premium" · 2 N: "sums: the forward-rate class"
+
+N116 · But didn't we just say higher interest rates strengthen a currency? Both are true, because they answer different questions. Today, the higher rate pulls money in and lifts the rupee. The forward price is still lower, because of the interest it already pays.
+> 1 S: see-saw thumbnail "today: money in → stronger" · 2 S: timeline thumbnail "forward price: discount" [F21]
 
 N117 · Time to test the see-saw. Three questions. First. Which of these strengthens the rupee? A bigger current account deficit. Higher inflation in India than in the U-S. More foreign investment coming in.
-> 1 C: check card "Chapter 4 · 3 questions" with three options · H: 5 s
+> 1 C: check card "3 questions" with three options · H: 5 s
 
 N118 · More foreign investment coming in. The other two weaken it. If you picked inflation, go back to the baskets: each rupee buys less.
 > 1 S: option 3 ticked; options 1 and 2 crossed · 2 N: "inflation → weaker"
 
-N119 · Second, a twist the exam likes. Which of these does NOT move the rupee-dollar rate? India's inflation. U-S interest rates. Japan's rainfall.
+N119 · Second, a twist the exam likes. Which of these does not move the rupee-dollar rate? India's inflation. U-S interest rates. Japan's rainfall.
 > 1 S: Q2 with three options · H: 4 s
 
-N120 · Japan's rainfall. India's inflation and U-S rates both move it, because the rate compares the two countries.
+N120 · Japan's rainfall. India's inflation and U-S rates both move it, because the rupee-dollar rate compares the two countries.
 > 1 S: option 3 ticked "not a factor" · 2 B: underline "compares the two countries"
 
-N121 · Third. Higher interest rates in India pull money in. Today, does the rupee strengthen or weaken?
-> 1 S: Q3 beside the see-saw thumbnail · H: 3 s
+N121 · Third. A government limit on how much money can flow out of the country. Fundamental, technical, or speculative?
+> 1 S: Q3 beside the three boxes · H: 4 s
 
-N122 · Strengthen. That's today's see-saw. The forward discount is a different question.
-> 1 S: answer "✓ stronger today" · 2 G: the see-saw thumbnail, then the timeline thumbnail
+N122 · Technical. It's a rule on the market's plumbing, not a change in the economy or the traders' mood.
+> 1 S: answer "✓ technical" · 2 G: box 2
 
-N123 · [seriously] If the see-saw stays in your head, you're set: more rupees per dollar means a weaker rupee, and the see-saw shows which way.
+N123 · [seriously] If the see-saw stays in your head, you're set: more rupees per dollar means a weaker rupee, and the see-saw tells you which way it will go.
 > 1 B: dial and "more ₹ per $ = weaker ₹" pulse · 2 M: map node 4 "why rates move" · H: 1 s
 
 ## Chapter 5 · Who sets the rate in India?
 
-N124 · Now the big question. Two from earlier first. Higher inflation in India than in the U-S. Rupee stronger, or weaker?
+N124 · Now we can answer our customer's real question: who sets the rate in India? Two from earlier first. India's inflation runs higher than in the U-S. Rupee stronger, or weaker?
 > 1 S: chapter title "5 · Who sets the rate in India?" · H: 3 s
 
-N125 · Weaker. And from chapter three: a forward contract due on a holiday that was announced long ago. Deliver before, or after?
+N125 · Weaker. And from the dates: a customer's forward contract falls due on a holiday announced long ago. Deliver before, or after?
 > 1 S: the hook card "known early → back" small, face down · H: 3 s
 
-N126 · Before. Known early, go back. Good. Now, three regimes. A fixed rate is set officially, and the central bank holds it there. A floating rate is set by the market alone.
+N126 · Before. Known early, go back. Good. To see who sets the rate, we need three kinds of systems a country can choose. A fixed rate is set officially, and the central bank holds it there. A floating rate is set by the market alone.
 > 1 S: card "fixed · set officially, held" [F22] · 2 S: card "floating · market only"
 
-N127 · And a managed float is in between. The market sets the rate. The central bank smooths it, with no fixed target.
+N127 · And a managed float is in between. The market sets the rate, and the central bank smooths it, with no fixed target.
 > 1 S: card "managed float · market sets, central bank smooths, no target" · 2 B: box around "no target"
 
-N128 · Two words to keep apart. An official cut in a fixed rate is a devaluation. A market fall in a floating rate is a depreciation.
-> 1 S: compare card "devaluation = official cut" · 2 S: "depreciation = market fall" [F21a] · 3 B: underline "official"
+N128 · Two words to keep apart. When a fixed rate is officially cut, that's a devaluation. When a floating rate falls in the market, that's a depreciation. And a market rise is an appreciation.
+> 1 S: compare card "devaluation = official cut" · 2 S: "depreciation = market fall" [F21a] · 3 S: "appreciation = market rise" · 4 B: underline "official"
 
-N129 · And a market rise is an appreciation.
-> 1 S: compare card adds "appreciation = market rise"
-
-N130 · Now India's road, in five posts. Post one. After the Second World War, India had a par value system, a fixed official rate, under the Bretton Woods system.
+N130 · Now India's road to a market rate, in six posts. Post one. After the Second World War, India had a par value system, a fixed official rate, under the Bretton Woods system.
 > 1 S: the road draws left to right · 2 S: post 1 "par value · Bretton Woods" [F23]
 
 N131 · Post two. When that system broke down in nineteen seventy-one, the rupee was linked to the pound sterling.
 > 1 S: post 2 "1971 · linked to £" [F24]
 
-N132 · Post three. From September nineteen seventy-five, it was pegged to a basket of currencies, so no single currency could pull it around.
+N132 · Post three. From September nineteen seventy-five, it was pegged to a basket of currencies, so that no single currency could pull it around.
 > 1 S: post 3 "Sept 1975 · basket peg" [F25]
 
-N133 · Then the storm of nineteen ninety-one. In July, the rupee was devalued in two steps, about eighteen percent in all.
-> 1 S: storm cloud "1991" · 2 S: "Jul 1991 · 2 steps · ≈ 18%" [F26]
+N133 · Post four, the storm of nineteen ninety-one. India ran short of dollars, and in July the rupee was devalued in two steps, about eighteen percent in all.
+> 1 S: storm cloud · 2 S: post 4 "Jul 1991 · 2 steps · ≈ 18%" [F26]
 
-N134 · Quick one. In July ninety-one, the cut was official. Devaluation, or depreciation?
+N134 · That cut was made officially. So was it a devaluation, or a depreciation?
 > 1 S: the compare card returns small · H: 3 s
 
-N135 · Devaluation. An official cut. Depreciation is the market's fall.
+N135 · Devaluation, because it was an official cut. A depreciation is a fall in the market.
 > 1 B: circle "official" on the word
 
-N136 · Post four. March nineteen ninety-two. LERMS, the Liberalised Exchange Rate Management System. A dual rate: forty percent of exchange earnings at the official rate, sixty percent at the market rate.
-> 1 S: post 4 "Mar 1992 · LERMS · dual" [F27] · 2 S: bar "40% official · 60% market"
+N136 · Post five. March nineteen ninety-two, LERMS, the Liberalised Exchange Rate Management System. It was a dual rate. Anyone earning foreign exchange, like an exporter, had to sell forty percent of it at an official rate set by R-B-I. The other sixty percent was converted at the market rate.
+> 1 S: post 5 "Mar 1992 · LERMS · dual" [F27] · 2 S: bar "40% official · 60% market"
 
-N137 · Post five. March nineteen ninety-three. The two rates were unified. From then, the rupee's rate is market determined.
-> 1 S: post 5 "Mar 1993 · unified" [F28] · 2 B: circle "1993" on post 5
+N137 · Post six. March nineteen ninety-three. The two rates were unified into one. From then on, the rupee's rate is market determined.
+> 1 S: post 6 "Mar 1993 · unified" [F28] · 2 B: circle "1993" on post 6
 
-N137a · Write the road in your notebook. Par value. Nineteen seventy-one, sterling. Seventy-five, basket. Ninety-two, dual rate. Ninety-three, unified.
-> 1 S: the margin notebook gets the five posts as each is spoken · H: 6 s
+N137a · Write the road in your notebook. Par value. Nineteen seventy-one, sterling. Seventy-five, basket. Ninety-one, devaluation. Ninety-two, dual rate. Ninety-three, unified.
+> 1 S: the margin notebook gets the six posts as each is spoken · H: 6 s
 
-N138 · One more flag. In August nineteen ninety-four, the rupee became convertible on the current account, as India accepted Article Eight of the I-M-F.
+N138 · A year after the road ends comes one more milestone. In August nineteen ninety-four, the rupee became convertible on the current account, when India accepted Article Eight of the I-M-F, the International Monetary Fund.
 > 1 S: flag past the road "Aug 1994 · current account convertible · IMF Art. VIII" [F29]
 
-N139 · That means you can change rupees into dollars for trade, services or travel without special permission. Only a short list is banned, needs approval, or has a cap. Capital moves still have limits.
-> 1 S: "₹ → $ for trade · services · travel ✓" · 2 S: "a short list banned · needs approval · capped" [F29a] · 3 S: "capital: limits" greyed
+N139 · Convertible on the current account means you can change rupees into dollars for trade, services or travel without special permission. A few items are still banned, a few need approval, and a few have a limit; you'll meet that list in the class on remittances. Capital moves, like investing abroad, still have limits.
+> 1 S: "₹ → $ for trade · services · travel ✓" · 2 S: "a few banned · a few need approval · a few capped" [F29a] · 3 S: "capital: limits" greyed
 
-N140 · Quick one. Since when has the rupee's rate been market determined?
+N140 · Here's the one the exam loves. Since when has the rupee's rate been market determined?
 > 1 S: the road; posts dim · H: 3 s
 
 N141 · March nineteen ninety-three. Not ninety-one, that was the devaluation. Not ninety-two, that was the dual rate.
-> 1 G: the circled "1993" on post 5 · 2 N: "1991 devalued · 1992 dual · 1993 unified"
+> 1 G: the circled "1993" on post 6 · 2 N: "1991 devalued · 1992 dual · 1993 unified"
 
-N142 · So what does R-B-I do today? It doesn't fix the rate. In R-B-I's own words, it acts to keep the market orderly and contain excessive volatility.
+N142 · So what does R-B-I do today? It doesn't fix the rate. In R-B-I's own words, it acts to keep the market orderly and to contain excessive volatility, which means sudden, wild swings.
 > 1 S: RBI's hand reaches toward the see-saw · 2 S: quote card "orderly · contain excessive volatility · RBI Annual Report 2025-26" [F30]
 
-N143 · It sells dollars from its reserves, or buys them into its reserves, when the swings get jerky. The see-saw still moves. R-B-I only stops the wild swings.
+N143 · When the swings get jerky, R-B-I sells dollars from its reserves, or buys dollars into them. The see-saw still moves. R-B-I only calms the wild swings.
 > 1 S: the hand damps a wild swing; the see-saw keeps moving gently [F31]
 
-N144 · And the reference rate you see every afternoon? It's published by F-B-I-L, Financial Benchmarks India, since July twenty eighteen.
+N144 · There is also an official reference rate for the rupee, published every working afternoon. Since July twenty eighteen, it comes from F-B-I-L, Financial Benchmarks India.
 > 1 S: notice board "FBIL reference rate" · 2 N: "FBIL · since 10 July 2018" [F32]
 
-N145 · The dollar rate is built from real spot trades, in a random fifteen-minute slot between eleven-thirty and twelve-thirty. It comes out at about one-thirty in the afternoon.
+N145 · F-B-I-L builds the dollar rate from real deals done in the market that late morning, and publishes it at about half past one.
 > 1 S: clock band 11.30–12.30, a random 15-minute slice lit [F33] · 2 S: "≈ 1.30 p.m. · Mumbai business days · € £ ¥ via cross rates"
 
-N146 · It's a benchmark, used for things like converting figures in reports. It isn't a rate R-B-I forces on your deal.
+N146 · It's a benchmark, used for things like converting figures in reports. It is not a rate R-B-I forces on your deal.
 > 1 S: a report sheet "₹ conversion" · 2 N: "benchmark, not imposed" [F35]
 
-N147 · Quick one. The F-B-I-L reference rate. A rate R-B-I forces on your deal, or a benchmark?
+N147 · So, the F-B-I-L reference rate. A rate R-B-I forces on your deal, or a benchmark?
 > 1 S: the notice board small · H: 3 s
 
-N148 · A benchmark. Published by F-B-I-L, at about one-thirty.
+N148 · A benchmark, published by F-B-I-L at about half past one.
 > 1 S: answer "✓ benchmark"
 
-N149 · Now, our question from the start. R-B-I fixes the rate every morning, or each bank sets any rate it likes? Answer it now.
+N149 · Now, our question from the start. Does R-B-I fix the rate every morning, or does each bank set any rate it likes? Answer it now.
 > 1 S: the "our question" sticky note opens; both clouds return · H: 4 s
 
-N150 · Neither. Sorry, both camps lose this one. The rate moves with the market every day. R-B-I only steps in to stop wild swings. And your board follows the interbank rate, plus the bank's margin.
-> 1 S: both clouds crossed · 2 S: the officer's bubble "moves with the market · RBI stops wild swings · board = interbank + margin"
+N150 · Neither. R-B-I doesn't fix it: the rate moves with the market every day, and R-B-I only calms wild swings. And a bank can't pick any rate it likes either: its board has to start from the interbank market rate, and it only adds its margin.
+> 1 S: both clouds crossed · 2 S: the officer's bubble "moves with the market · RBI calms wild swings · board = interbank + margin"
 
 N151 · Now you be the officer. Your customer asks, "Who changed it? R-B-I?" Answer him out loud, in one line.
 > 1 S: the customer from the opening returns with his bubble · H: 5 s
 
-N152 · Something like this. "The market moved overnight. R-B-I only stops wild swings. Our board is the interbank rate, plus our margin."
+N152 · Something like this. "The market moved overnight, sir. R-B-I only calms wild swings. Our board is the interbank rate, plus our margin."
 > 1 S: the officer's bubble fills with the model answer
 
-N153 · [seriously] Put it in one sentence: India's rate is market determined since nineteen ninety-three, and R-B-I steadies it, it doesn't fix it.
-> 1 B: post 5 and the hand pulse · 2 M: map node 5 "regimes and RBI" · H: 1 s
+N153 · [seriously] In one sentence: India's rate has been market determined since nineteen ninety-three, and R-B-I steadies it; it doesn't fix it.
+> 1 B: post 6 and the hand pulse · 2 M: map node 5 "regimes and RBI" · H: 1 s
 
 ## Mixed practice
 
-N154 · Last stretch now. Five questions, then the map, and we're done. A mixed round, like the exam mixes them. Answer each before I do. One. A rupee draft issued by a bank in Chennai, payable in Mumbai. Foreign exchange?
+N154 · Last stretch: five questions mixed up, the way the exam mixes them, then the map. Answer each before I do. One. A draft written by a bank in Dubai on an Indian bank, payable in rupees. Foreign exchange?
 > 1 C: practice card "Mixed round · 5" · 2 S: Q1 · H: 4 s
 
-N155 · No. It's Indian currency, drawn and paid in India. It fits none of the three pockets. Two. A deal on Thursday, spot, and Friday is a holiday. Which day?
+N155 · Yes. Drawn abroad, rupee pay, pocket three. Two. A deal on Thursday, spot, and Friday is a holiday. Which day?
 > 1 S: ✓ Q1 · 2 S: Q2 · H: 4 s
 
 N156 · Tuesday. Monday is day one, Tuesday is day two. Three. LERMS, the dual rate. Which year?
 > 1 S: ✓ Q2 · 2 S: Q3 · H: 3 s
 
-N157 · Nineteen ninety-two. Unified a year later, in ninety-three. Four. Government limits on capital flows. Fundamental, technical, or speculative factor?
+N157 · Nineteen ninety-two. Unified a year later, in ninety-three. Four. A sudden jump in traders' expectations that the dollar will rise. Fundamental, technical, or speculative factor?
 > 1 S: ✓ Q3 · 2 S: Q4 · H: 4 s
 
-N158 · Technical. Five, the trap one. Rupee interest rates are higher than dollar rates. Is the rupee at a forward premium, or a forward discount?
+N158 · Speculative, the mood. Five, the trap. Rupee interest rates are higher than dollar rates. Is the rupee at a forward premium, or a forward discount?
 > 1 S: ✓ Q4 · 2 S: Q5 · H: 4 s
 
-N159 · Discount. The higher-interest currency is at a forward discount. [warmly] Count your score. Four or five, you're ready. Fewer, rewatch the chapter you missed, tonight.
-> 1 S: ✓ Q5 · 2 N: "4–5: ready · fewer: rewatch the chapter you missed"
+N159 · Discount. The higher-interest currency is at a forward discount, because it already pays more interest. [warmly] Count your score. Four or five, you're ready to move on. Fewer, rewatch the part you missed tonight.
+> 1 S: ✓ Q5 · 2 N: "4–5: ready · fewer: rewatch the part you missed"
 
 ## The map, from memory
 
-N160 · Now the map. This time you fill it first. Five branches. Say each branch out loud before I draw it. Branch one. What is foreign exchange?
+N160 · Now the map. This time you fill it first. Five branches. Say each one out loud before I draw it. Branch one: what is foreign exchange?
 > 1 M: the map skeleton, five empty branches · H: 5 s
 
-N161 · The money, plus three pockets. Balances. Rupee paper, foreign pay. Drawn abroad, rupee pay. Branch two. Who trades, and where?
+N161 · The money, plus three pockets. Branch two: what is its price, and where is it traded?
 > 1 M: branch 1 fills · H: 5 s
 
-N162 · Over the counter, no building for the main market. Six players, from the central bank to individuals. And two tiers, interbank and merchant. Branch three. The value dates?
+N162 · Rupees per dollar, a direct quote; more rupees means a weaker rupee. An over-the-counter market with no building, six players, and two floors, interbank and merchant. Branch three: the value dates.
 > 1 M: branch 2 fills · H: 5 s
 
-N163 · Cash, tom, spot, forward. Spot on the second working day. And a customer's forward on a known holiday goes back. Branch four. What moves the rate?
+N163 · Cash, tom, spot, forward. Spot on the second working day. A customer's forward on a holiday known early goes back. Branch four: what moves the rate?
 > 1 M: branch 3 fills · H: 5 s
 
-N164 · One see-saw, three groups of factors, and two traps: inflation, and the forward discount. Branch five. Who sets India's rate?
+N164 · One see-saw, three groups of causes, and two traps: inflation, and the forward discount. Branch five: who sets India's rate?
 > 1 M: branch 4 fills · H: 5 s
 
 N165 · The market, since March nineteen ninety-three. R-B-I steadies, it doesn't fix. F-B-I-L publishes the reference rate. That's the whole map.
@@ -553,16 +531,16 @@ N165 · The market, since March nineteen ninety-three. R-B-I steadies, it doesn'
 
 ## Close
 
-N166 · So now you can define foreign exchange under FEMA, with its three pockets. You can name the value date of any deal. You can say which factors push the rupee, and which way.
+N166 · So now you can define foreign exchange under FEMA, with its three pockets. You can name the value date of any deal. And you can say which factors push the rupee, and in which direction.
 > 1 C: "you can now" list: "define forex (FEMA) · value date of any deal · factors and direction" (A1.1, A1.2)
 
-N167 · And you can explain India's path to a market rate, and what R-B-I and F-B-I-L do. That covers syllabus units A one point one to one point three. The sums on these ideas come in A-zero-four and A-zero-five.
+N167 · You can also explain India's road to a market rate, and what R-B-I and F-B-I-L do. The sums on these ideas come in the forex sums classes ahead.
 > 1 C: list adds "India's path · RBI and FBIL roles" (A1.3) · 2 N: "sums: A04, A05"
 
 N168 · If any line made you hesitate, rewatch that part. Small homework: close your eyes and redraw this map. Two minutes, that's all.
 > 1 S: a blank page with five empty branches · 2 N: "redraw from memory · 2 min"
 
-N169 · And next class, we walk up to the counter itself. One question trips up a lot of people. At a forex counter, is the bank buying, or selling?
+N169 · And next class, we walk up to the counter itself. One question there trips up a lot of people. At a forex counter, the rate on the board: is it the bank buying, or the bank selling?
 > 1 S: the counter, front view · 2 S: the question written large
 
 N170 · [warmly] That's our class for today. Take care of yourselves, and come back fresh for the next one.
