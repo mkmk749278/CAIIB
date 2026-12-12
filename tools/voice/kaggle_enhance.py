@@ -60,7 +60,7 @@ for src in sorted(s for s in srcs if os.path.isdir(s)):
             sh(f"{PY} -c \"import soundfile as s; a,r=s.read('{f}'); s.write('{out}',a,r)\"")
     print(name, len(files), "files", flush=True)
     t = time.time()
-    sh(f"/kaggle/tmp/re/bin/resemble-enhance {d} /kaggle/working/enh/{name} --device cuda")
+    sh(f"/kaggle/tmp/re/bin/resemble-enhance {d} /kaggle/working/enh/{name} --device cuda __ARGS__")
     print("ENHANCED", name, round(time.time() - t), "s", flush=True)
 sh("ls -la /kaggle/working/enh/*")
 print("DONE", flush=True)
@@ -102,7 +102,8 @@ def from_drive(video):
 
 def run(slug, kernels, datasets):
     d = tempfile.mkdtemp()
-    open(f"{d}/{slug}.py", "w", encoding="utf-8").write(JOB)
+    # RE_ARGS: extra resemble-enhance options for a re-enhance of damaged clips, e.g. "--tau 0.1" (PLAYBOOK §5f)
+    open(f"{d}/{slug}.py", "w", encoding="utf-8").write(JOB.replace("__ARGS__", os.environ.get("RE_ARGS", "")))
     json.dump({"id": f"{USER}/{slug}", "title": slug, "code_file": f"{slug}.py", "language": "python",
                "kernel_type": "script", "is_private": True, "enable_gpu": True, "enable_tpu": False,
                "enable_internet": True, "machine_shape": "NvidiaTeslaT4",
