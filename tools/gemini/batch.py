@@ -168,13 +168,14 @@ def pull(name):
     with tempfile.TemporaryDirectory() as t:
         drive("rclone", "copy", "--drive-export-formats", "md,txt", "--include", "from_gemini*",
               "--max-age", "30d", f"gd:{folder}", t)
-        newer = {Path(f["Name"]).stem for f in items if f["Name"].startswith("from_gemini") and f["ModTime"] > since}
+        newer = {f["Name"].split(".")[0] for f in items if f["Name"].startswith("from_gemini") and f["ModTime"] > since}
         for p in sorted(Path(t).iterdir()):
-            if p.stem not in newer:
+            base = p.name.split(".")[0]  # Gemini may save "x.md.md"
+            if base not in newer:
                 continue
             text = p.read_text(encoding="utf-8", errors="replace").lstrip("﻿")
             text = "\n".join(re.sub(r"\\([-\\`*_{}\[\]()#+.!|>~=<])", r"\1", l).rstrip() for l in text.splitlines()) + "\n"
-            m = re.match(r"from_gemini_([A-D]\d+[a-z]?)$", p.stem)
+            m = re.match(r"from_gemini_([A-D]\d+[a-z]?)$", base)
             if m:
                 out = lesson_dir(m[1]) / f"gemini_edits_{name}.md"
             else:
@@ -197,7 +198,8 @@ NUM = re.compile(r"\d|\b(zero|one|two|three|four|five|six|seven|eight|nine|ten|e
 def apply(lid, name):
     d = lesson_dir(lid)
     src = (d / f"gemini_edits_{name}.md").read_text(encoding="utf-8")
-    m = re.search(r"```\s*edits\s*\n(.*?)```", src, re.S)
+    m = (re.search(r"```\s*edits\s*\n(.*?)```", src, re.S)  # Docs export drops the fence label
+         or re.search(r"```[^\n]*\n((?:\s*N\d+.*\n)+?)```", src))
     if not m:
         sys.exit("no ```edits block in the Gemini file")
     script = d / "script_class.md"
