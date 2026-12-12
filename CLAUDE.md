@@ -73,8 +73,13 @@ Never a new loose doc.
   A01 N082 leads into A02 N002). **A02 c7.2 LOCKED (2026-12-12)**: strict Gemini c6 7 / 6 → c7 9 / 8 / 9 / 9,
   `review_c7.md` 1 H / 4 M fixed (S-R-V-A "made for", not "only", for trade); voice page 2 parts; A00–A02 ready to voice.
   Worker note: the phone's 5-min anti-loop cooldown per repo skips a second wake-up (A02 c7, 2026-12-12): keep handoffs
-  20+ min apart; the check-in is the backstop. **Next: A03** (drill c3, locked 2026-11-21; its N002 already answers
-  A02's closing question): listener loop → content review → lock.
+  20+ min apart; the check-in is the backstop. **Batches (owner, 2026-12-12, replaces one-by-one rounds to save Claude usage: "write all set on some lessons at a
+  time, ask Gemini to review all of them and it itself write adjustments, then you run your content review"):**
+  `tools/gemini/batch.py push <NAME> <IDs…> --pr N` → one [GEMINI-HANDOFF] email → Gemini listens strictly to each
+  lesson, writes line edits (never a fact) and re-listens up to three rounds → `batch.py pull <NAME>` →
+  `batch.py apply <ID> <NAME>` per lesson (check every CHECK line and every edit, write cues for new lines) → lint →
+  **one** content-review agent for the whole batch → fix → lock all, one PR. **Batch 1 (A03 A04 A05 A06 A08) sent
+  2026-12-12** (A07 is the built template in the old format: separate).
 - **HANDOFF (2026-12-08, second session; branch `ccr-bbf94300-kg7f3z`). Resume here.**
   - **C07 c11.2 and C07b c8.1 LOCKED (2026-12-08).** Owner's Gemini: C07 c9 6 / 4.5 → c11.1 7 / 6; C07b c5 6 / 5 → c7.1
     6 / 5 ("each fact with its own bucket"). Owner chose exam cards (lesson_spec "Heard, not read"), then "fold C07b, then
