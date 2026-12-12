@@ -1,5 +1,6 @@
-# A02 · "Where the dollar actually sits" · CLASS EDITION (script c7, with cue sheet)
+# A02 · "Where the dollar actually sits" · CLASS EDITION (script c7.1, with cue sheet)
 
+- **c7.1 (2026-12-12)**: strict Gemini c7 PASS (9 / 8 / 9 / 9, `gemini_listener_c7.md`) polish: "First, R-T-G-S" (N041, no doubled "at home"), "Now compare the ordinary rupee Vostro" (N062b), "the university's bank" (N032a).
 - **c7 (2026-12-12)**: strict Gemini c6 (`gemini_listener_c6.md`: 7 / 6, FIX, 3 STOPS): SWIFT glossed at first use (N008a, "reimbursing" glossed too); shell bank defined where named (N020; FATF after, N021); the payment systems split: a recap and check after the four foreign ones, then "come home" (N040a–b), Indian recap names who runs vs who built (N043b); breather and bridge before the rupee trade (N059–N060); S-R-V-A vs ordinary Vostro said plainly, with "authorised bank" glossed (N061, N066); mirror account tied to reconciliation (N057); "ISO two zero zero two two"; "sent back abroad"; goodbye without "Go well"; stray hold after N048 removed, map hold 7 s. Old copy `script_class_c6.md`.
 - **c6 (2026-12-12)**: full forms spoken for R-T-G-S, N-E-F-T, S-F-M-S, I-D-R-B-T, INFINET (N041–N043a); N002 promises the step-by-step answer to A01's closing question, given in the father's own payment (N032a: one SWIFT payment message, Nostro debited in New York; MT103 named as the exam's word, pacs.008 on screen since the 22 Nov 2025 switch, F27). Old copies `script_class_c4.md` (locked), draft `script_class_c5_draft.md`.
 - **c5 (2026-12-12)**: listener pass (`listener_A02_c4.md`: clarity 7, flow 5.5) and plain-words pass, clarity first (no length rule). Opening picks up A01 c5's new closing question (what happens in the Nostro) and the T-T puzzle; the exam line moved after the warm-up; the services said as a sentence; a bridge into the rules (trust both ways → check the other bank); FATF and SWIFT full forms, T-two explained (Eurosystem, replaced TARGET2 Mar 2023), INFINET named as the banks' private network; the mid-lesson correspondent warm-up and the CHAPS recall cut; the M-T codes come before the payment systems, and a new line N034a brings in the systems; chapter 3 runs as one chain: T-T answer → so R-B-I pushes fast credit (inward rules, reconcile = match records, at least once an hour, same words in the recap) → SRVA as a way to avoid dollars, with why it matters straight after → ordinary Vostro exceptions (branches of Pakistani banks outside Pakistan; Exchange Houses) → own Nostros need no approval; the second T-T answer cut; "Yours, with us" and SWIFT repeats trimmed; audio-only wording ("in one line", "before I say it"). Old copy `script_class_c4.md`. No fact, number or rule changed; FEDAI's "any exchange loss as its policy sets out" left to the export bills class.
@@ -134,7 +135,7 @@ N031 · Each message has a number. M-T one-oh-three, a customer's payment. M-T t
 N032 · For payments, SWIFT now uses a newer format, called ISO two zero zero two two. But the M-T numbers still appear in exam questions.
 > 1 N: "payments: ISO 20022 since 22 Nov 2025 (MT103 → pacs.008 · MT202 → pacs.009)" [F27]
 
-N032a · So, back to the father. His bank sends one payment message through SWIFT to its bank in New York, the kind the exam still calls an M-T one-oh-three: pay eighteen thousand dollars to the university's bank. The New York bank takes the money out of the Nostro, and pays the university's side. That's all that happens. The dollars were in New York all along; only the balance changed hands.
+N032a · So, back to the father. His bank sends one payment message through SWIFT to its bank in New York, the kind the exam still calls an M-T one-oh-three: pay eighteen thousand dollars to the university's bank. The New York bank takes the money out of the Nostro, and pays the university's bank. That's all that happens. The dollars were in New York all along; only the balance changed hands.
 > 1 S: father's card "$18,000" → SWIFT envelope "MT103 (now pacs.008)" → New York ledger: Nostro −18,000, university's bank +18,000 [F10] [F27]
 
 N033 · Quick one. An Indian bank issues a letter of credit for an importer. Which message goes to the bank abroad?
@@ -170,7 +171,7 @@ N040a · Hold those four foreign systems for a moment. Fedwire: the Fed, gross. 
 N040b · CHIPS. Now let's come home, to India's own systems.
 > 1 N: "CHIPS = private, net ✓" · 2 S: map of India
 
-N041 · And at home. R-T-G-S, Real Time Gross Settlement, run by R-B-I. Each payment settles on its own, at once. Open twenty-four by seven since December twenty twenty. Minimum two lakh rupees. No maximum.
+N041 · First, R-T-G-S, Real Time Gross Settlement, run by R-B-I. Each payment settles on its own, at once. Open twenty-four by seven since December twenty twenty. Minimum two lakh rupees. No maximum.
 > 1 S: box "RTGS: RBI · real-time gross · 24x7 since 14 Dec 2020 · min ₹2 lakh, no max" [F32]
 
 N042 · N-E-F-T, National Electronic Funds Transfer, also run by R-B-I. It settles in half-hourly batches, round the clock. No minimum amount.
@@ -250,7 +251,7 @@ N062 · Why does it matter? The Indian trader can invoice in rupees, so his exch
 N062a · And the Indian bank may open an extra current account for an exporter or importer, only for these rupee trade settlements.
 > 1 N: "extra current account: only for SRVA trade settlement" [F21]
 
-N062b · Don't mix the S-R-V-A with the ordinary rupee Vostro. A bank opens an ordinary one for its foreign correspondent without R-B-I approval. There are two exceptions. Branches of Pakistani banks outside Pakistan need R-B-I's specific approval.
+N062b · Now compare the ordinary rupee Vostro. A bank opens an ordinary one for its foreign correspondent without R-B-I approval. There are two exceptions. Branches of Pakistani banks outside Pakistan need R-B-I's specific approval.
 > 1 C: card "Who approves?" row 1 "ordinary rupee Vostro of a foreign bank: no RBI approval · Pakistani banks' branches: RBI approval" [F36]
 
 N062c · And so does a rupee Vostro for an Exchange House, a remittance firm abroad that sends workers' money home.
