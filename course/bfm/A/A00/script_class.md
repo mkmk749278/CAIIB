@@ -1,4 +1,4 @@
-# A00 · "The market behind the counter" · CLASS EDITION (script c13, with cue sheet)
+# A00 · "The market behind the counter" · CLASS EDITION (script c14, with cue sheet)
 
 - **Why this file**: owner, 2026-11-21, after watching A00 r3: "narration still not like a class feel; injecting the
   concept into the student's mind is important… do another video with these fixes, then we can understand which is
@@ -9,6 +9,7 @@
   ways, the wrong belief broken, a worked example, a pause check and "the one thing"; value dates get their own
   chapter; a mixed round; the closing map is filled from memory first; the learner answers the opening customer as
   the officer; a "you can now" self-check.
+- **c14 (2026-12-12)**: first hands-free Gemini listener (`gemini_listener_c13.md`: clarity 8, flow 7, exam prep 9) with the agent c13 listener (8 / 7.5): parity opens with the short version ("the extra interest is taken back in the forward rate") and spells out the discount flip ("bigger number, premium? Careful: more rupees for the same dollar = each rupee worth less later"); the road in two stretches (controlled years to 1991; four reform steps 1991–94, 1994 as step four); notebook lines become "pause the video if you want to jot them down" (2 s); the holiday rule gets its reason (time to plan → back; no time → forward); buyers / sellers instead of wanting / offering side; "Count with me"; LC / bill forward promise dropped; FBIL benchmark line tightened. Old copy `script_class_c13.md`.
 - **c13 (2026-12-12)**: listener c12 (`listener_A00_c12.md`: clarity 8, flow 7): order fixed. Interest rate parity moved to the end of chapter 4, after the see-saw checks, opening "One last thing about interest rates" (the second "back to…" turn gone), the trade spoken as three numbered steps; the customer-forward holiday rule moved after the spot drills with a bridge ("spot steps past a holiday; a forward has a fixed date"); Saturday caveat to screen only; "one term", five motives in five sentences, arbitrage kinds line. Old copy `script_class_c12.md`.
 - **c12 (2026-12-12)**: listener c11 (`listener_A00_c11.md`: clarity 8, flow 7.5) and `review_c11.md` (ADOPT WITH FIXES, 0 H / 2 M / 6 L) applied: parity bridged from the economy group and spoken as "roughly three percent above, about eighty-seven and a half" (87.45 on screen, fact sheet row 20a, numericals.md), question split with a hold (N112e–f), "Back to today's rate" turn (N117); post seven "one year on, a different kind of freedom"; 1994 in the map recap; technical group given its reason; holiday memory line with the three working days; RBI published the reference rate until July 2018; LERMS 40/60 in the notebook road; easy tom drill dropped (N090; tom stays in the mixed round); "has moved". Old copy `script_class_c11.md`.
 - **c11 (2026-12-12)**: c10's exam-cards segment scored lower (`listener_A00_c10.md`: clarity 7, flow 6.5: the cards came after the payoff), so each fact goes back where it belongs with a bridge: Saturday inside the working-day count (N079a), interest rate parity as a worked round trip after PPP (₹85, 7 % vs 4 %, forward ≈ ₹87.45; N112a–e), Aug 1994 as post seven of the road (N137b–c), FBIL as "is there no official rate?" after RBI's role (N143a–c). `review_c10.md` M1 FERA spoken in full (N018); currency-notes wording, LC / bill forward reference, arbitrage count, technical group as the day's buyers vs sellers, no hint in the devaluation question, time promises removed. Old copy `script_class_c10.md`.
@@ -98,7 +99,7 @@ N018 · Both are defined in one law, FEMA, the Foreign Exchange Management Act o
 N019 · FEMA defines foreign currency very simply: any currency other than Indian currency. The dollar, the euro, the yen, the dirham.
 > 1 S: card line "s. 2(m) foreign currency = any currency other than Indian" [F1]
 
-N020 · And in FEMA, the word currency is wider than notes. It also covers cheques, drafts, travellers cheques, cards, and trade papers like letters of credit and bills, which we'll explain in a minute. When the law says currency notes, it means only notes and coins.
+N020 · And in FEMA, the word currency is wider than notes. It also covers cheques, drafts, travellers cheques, cards, and trade papers like letters of credit and bills. When the law says currency notes, it means only notes and coins.
 > 1 S: a USD note, a USD cheque and a card draw · 2 S: tag "s. 2(h) currency: notes · cheques · drafts · TCs · LCs · bills · cards" [F1] · 3 B: box around "currency notes = notes and coins only"
 
 N021 · So a dollar note and a dollar cheque are both foreign currency. Think of foreign currency as the foreign money itself.
@@ -261,10 +262,10 @@ N078 · Spot is also the normal deal of the market. So when a dealer gives you a
 N075 · And forward is any date beyond spot. A forward deal fixes its price today, called the forward rate, for money that moves on that later date. The date is counted from the spot date, not from today. So for a Monday deal, spot is Wednesday, and a one-month forward falls one month after that Wednesday.
 > 1 S: open arrow past T+2, "FORWARD · counted from spot" [F13a] · 2 B: underline "from the spot date" · 3 S: calendar "Mon deal → spot Wed → 1 month after Wed"
 
-N075a · Write the four in your notebook. Cash, same day. Tom, next working day. Spot, second working day. Forward, beyond spot.
-> 1 S: the margin notebook gets the four lines as each is spoken · H: 6 s
+N075a · If you want these in your notebook, pause the video and jot them down. Cash, same day. Tom, next working day. Spot, second working day. Forward, beyond spot.
+> 1 S: the margin notebook gets the four lines as each is spoken · H: 2 s
 
-N079 · Now, the word working. Watch how I count. A deal on Friday, spot. Saturday doesn't count. Sunday doesn't count. Monday is working day one. Tuesday is working day two.
+N079 · Now, the word working. Count with me. A deal on Friday, spot. Saturday doesn't count. Sunday doesn't count. Monday is working day one. Tuesday is working day two.
 > 1 S: calendar Fri–Tue; a grey cross on Sat, on Sun, as named · 2 S: "1" Mon, "2" Tue
 
 N079a · Why not Saturday? In India, the forex market itself does not work on Saturday. So when you count working days for a value date, skip Saturday, always.
@@ -291,10 +292,10 @@ N089 · Dates are where marks slip, so here's a harder one. A deal on Wednesday,
 N092 · Monday. The Thursday holiday doesn't count, so Friday is day one. Saturday and Sunday don't count either. Monday is day two.
 > 1 S: answer "✓ Mon" with the count 1 Fri · 2 Mon
 
-N085 · Spot simply steps past a holiday. But a customer's forward contract has a fixed delivery date, so when that date lands on a holiday, one rule decides it. Forwards get their own class later, but this rule belongs with the dates. If the holiday was known at least three working days before the delivery date, delivery moves to the working day before.
+N085 · Spot simply steps past a holiday. But a customer's forward contract has a fixed delivery date, so when that date lands on a holiday, one rule decides it. Forwards get their own class later, but this rule belongs with the dates. If the holiday was known at least three working days before the delivery date, there was time to plan, so delivery moves to the working day before.
 > 1 S: spot calendar steps past the holiday · 2 S: tag "merchant forward contract · fixed delivery date on a holiday" [F13] · 3 S: arrow back "known 3+ working days → working day before"
 
-N086 · If the holiday is declared suddenly, delivery moves to the next working day. So: known three working days ahead or more, go back. Sudden, go forward.
+N086 · If the holiday is declared suddenly, there's no time to settle early, so delivery moves to the next working day. So: known three working days ahead or more, go back. Sudden, go forward.
 > 1 S: arrow forward "sudden → next working day · FEDAI 1.4, 5.2" · 2 C: hook card "known 3+ working days ahead → back · sudden → forward"
 
 N087 · Apply it. A customer's forward contract falls due on a holiday announced a month ago. Deliver before, or after?
@@ -317,10 +318,10 @@ N097 · Think of a see-saw. On one side sit the people who want dollars. Importe
 N098 · On the other side sit the people who have dollars to sell. Exporters. Families receiving money from relatives abroad. Investors bringing money into India.
 > 1 S: right pan "offer $" with three icons
 
-N099 · When more people want dollars than offer them, the wanting side outweighs the offering side. So the price of a dollar goes up, and the rupee weakens.
+N099 · When more people want to buy dollars than sell them, the buyers outweigh the sellers. So the price of a dollar goes up, and the rupee weakens.
 > 1 S: left pan sinks on the word "goes", never before · 2 S: dial needle to "₹ weaker" · 3 B: underline "weakens"
 
-N100 · When dollars pour in and the offering side outweighs, the price of a dollar comes down, and the rupee strengthens. That's the whole engine. One limit: the see-saw shows which way the rate moves, not how far.
+N100 · When dollars pour in and the sellers outweigh the buyers, the price of a dollar comes down, and the rupee strengthens. That's the whole engine. One limit: the see-saw shows which way the rate moves, not how far.
 > 1 S: right pan sinks; needle to "₹ stronger" · 2 S: dashed outline round the see-saw, "direction, not size"
 
 N105 · So what tips the see-saw? We sort the causes into three groups: fundamental, technical and speculative. A simple way to hold them: the economy, the market's plumbing, and the mood.
@@ -371,7 +372,7 @@ N121 · And one on the three groups. A government limit on how much money can fl
 N122 · Technical. It's a rule on the market's plumbing, not a change in the economy or the traders' mood.
 > 1 S: answer "✓ technical" · 2 G: box 2
 
-N112a · One last thing about interest rates: they also decide the price for a later date, the forward rate we met with the value dates. Take round numbers. Today, eighty-five rupees a dollar. Rupee deposits pay seven percent a year, dollar deposits four.
+N112a · We've seen what moves today's rate. One last thing: interest rates also set the price for a later date, the forward rate we met with the value dates. The short version first: the extra interest one currency pays is taken back in its forward rate. Now with round numbers. Today, eighty-five rupees a dollar. Rupee deposits pay seven percent a year, dollar deposits four.
 > 1 S: timeline "today ₹85 | 1 year" [F20] · 2 S: two jars "₹ 7%" "$ 4%" (illustration)
 
 N112b · Now a dealer tries three steps. One: change dollars into rupees today. Two: earn seven percent instead of four for a year. Three: change back into dollars at a forward rate he books today. If that forward rate were also eighty-five, he would keep three percent extra, with no risk at all.
@@ -380,8 +381,8 @@ N112b · Now a dealer tries three steps. One: change dollars into rupees today. 
 N112c · Markets don't leave free money lying around. So the one-year forward rate settles higher, at more rupees for each dollar: roughly three percent above eighty-five, about eighty-seven and a half. That wipes out the extra three percent.
 > 1 S: forward tag "≈ ₹87.45 (illustration)" · 2 N: "85 × 1.07 ÷ 1.04 ≈ 87.45 · keys 85 × 1.07 = ÷ 1.04 =" [F20a] · 3 S: the "+3%" crosses out
 
-N112d · That's the rule called interest rate parity. The currency with the higher interest rate, here the rupee, is at a forward discount: later, each dollar costs more rupees. The other side, the dollar, is at a forward premium. The full method and the sums come in the class on forward rates.
-> 1 C: rule card "interest rate parity · higher interest → forward DISCOUNT · ₹ discount ⇄ $ premium" [F20] · 2 B: circle "discount" on the word · 3 N: "sums: the forward-rate class"
+N112d · Eighty-seven and a half is a bigger number than eighty-five, so is the rupee at a premium? Careful. More rupees for the same dollar means each rupee is worth less later. So the rupee, the currency with the higher interest rate, is at a forward discount. The dollar, which now fetches more rupees, is at a forward premium. That rule is called interest rate parity. The full method and the sums come in the class on forward rates.
+> 1 S: "87.5 > 85 → premium?" with a question mark; then "more ₹ per $ = each ₹ worth less later" · 2 C: rule card "interest rate parity · higher interest → forward DISCOUNT · ₹ discount ⇄ $ premium" [F20] · 3 B: circle "discount" on the word · 4 N: "sums: the forward-rate class"
 
 N112e · So does a higher rupee interest rate make the rupee stronger, or weaker? Think before I answer.
 > 1 S: see-saw thumbnail and timeline thumbnail side by side · H: 3 s
@@ -406,17 +407,17 @@ N127 · And a managed float is in between. The market sets the rate, and the cen
 N128 · Two words to keep apart. When a fixed rate is officially cut, that's a devaluation. When a floating rate falls in the market, that's a depreciation. And a market rise is an appreciation.
 > 1 S: compare card "devaluation = official cut" · 2 S: "depreciation = market fall" [F21a] · 3 S: "appreciation = market rise" · 4 B: underline "official"
 
-N130 · Now India's road to a market rate, in seven posts. Post one. After the Second World War, India had a par value system, a fixed official rate. It was part of the Bretton Woods system, a world agreement under which currencies were fixed against the dollar.
-> 1 S: the road draws left to right · 2 S: post 1 "par value · Bretton Woods" [F23]
+N130 · Now India's road to a market rate. It comes in two stretches: the controlled years, up to nineteen ninety-one, and then four quick reform steps. The controlled years first. After the Second World War, India had a par value system, a fixed official rate. It was part of the Bretton Woods system, a world agreement under which currencies were fixed against the dollar.
+> 1 S: the road draws left to right in two coloured stretches "controlled · to 1991" and "reform steps · 1991–94" · 2 S: marker "par value · Bretton Woods" [F23]
 
-N131 · Post two. When that system broke down in nineteen seventy-one, the rupee was linked to the pound sterling.
-> 1 S: post 2 "1971 · linked to £" [F24]
+N131 · When that system broke down in nineteen seventy-one, the rupee was linked to the pound sterling.
+> 1 S: marker "1971 · linked to £" [F24]
 
-N132 · Post three. From September nineteen seventy-five, it was pegged to a basket of currencies, so that no single currency could pull it around.
-> 1 S: post 3 "Sept 1975 · basket peg" [F25]
+N132 · And from September nineteen seventy-five, it was pegged to a basket of currencies, so that no single currency could pull it around. That ends the controlled years.
+> 1 S: marker "Sept 1975 · basket peg" [F25] · 2 S: the controlled stretch closes
 
-N133 · Post four, the storm of nineteen ninety-one. India ran short of dollars, and in July the rupee was devalued in two steps, about eighteen percent in all.
-> 1 S: storm cloud · 2 S: post 4 "Jul 1991 · 2 steps · ≈ 18%" [F26]
+N133 · The reform steps begin with a storm. Step one, nineteen ninety-one. India ran short of dollars, and in July the rupee was devalued in two steps, about eighteen percent in all.
+> 1 S: storm cloud · 2 S: step 1 "Jul 1991 · 2 steps · ≈ 18%" [F26]
 
 N134 · So was the nineteen ninety-one cut a devaluation, or a depreciation?
 > 1 S: the compare card returns small · H: 3 s
@@ -424,26 +425,26 @@ N134 · So was the nineteen ninety-one cut a devaluation, or a depreciation?
 N135 · Devaluation, because it was an official cut. A depreciation is a fall in the market.
 > 1 B: circle "official" on the word
 
-N136 · Post five. March nineteen ninety-two, LERMS, the Liberalised Exchange Rate Management System. It was a dual rate. Anyone earning foreign exchange, like an exporter, had to sell forty percent of it at an official rate set by R-B-I. The other sixty percent was converted at the market rate. That was then. Today, R-B-I sets no official rate.
-> 1 S: post 5 "Mar 1992 · LERMS · dual" [F27] · 2 S: bar "40% official · 60% market"
+N136 · Step two. March nineteen ninety-two, LERMS, the Liberalised Exchange Rate Management System. It was a dual rate. Anyone earning foreign exchange, like an exporter, had to sell forty percent of it at an official rate set by R-B-I. The other sixty percent was converted at the market rate. That was then. Today, R-B-I sets no official rate.
+> 1 S: step 2 "Mar 1992 · LERMS · dual" [F27] · 2 S: bar "40% official · 60% market"
 
-N137 · Post six. March nineteen ninety-three. The two rates were unified into one. From then on, the rupee's rate is market determined.
-> 1 S: post 6 "Mar 1993 · unified" [F28] · 2 B: circle "1993" on post 6
+N137 · Step three. March nineteen ninety-three. The two rates were unified into one. From then on, the rupee's rate is market determined.
+> 1 S: step 3 "Mar 1993 · unified" [F28] · 2 B: circle "1993" on step 3
 
-N137b · Post seven, one year on, is a different kind of freedom. In August nineteen ninety-four, the rupee became convertible on the current account. India accepted Article Eight of the I-M-F, the International Monetary Fund: the I-M-F's rule for countries that let everyday foreign payments flow freely.
-> 1 S: post 7 "Aug 1994 · current account convertible · IMF Art. VIII" [F29]
+N137b · And step four, one year on, is a different kind of freedom. In August nineteen ninety-four, the rupee became convertible on the current account. India accepted Article Eight of the I-M-F, the International Monetary Fund: a promise to let everyday foreign payments, like trade, travel and money sent home, flow freely.
+> 1 S: step 4 "Aug 1994 · current account convertible · IMF Art. VIII" [F29]
 
 N137c · Convertible on the current account means you can change rupees into dollars for trade, services or travel without special permission. A few items are still banned, a few need approval, and a few have a limit; you'll meet that list in the class on remittances. Capital moves, like investing abroad, still have limits.
 > 1 S: "₹ → $ for trade · services · travel ✓" · 2 S: "a few banned · a few need approval · a few capped" [F29a] · 3 S: "capital: limits" greyed
 
-N137a · Write the road in your notebook. Par value. Nineteen seventy-one, sterling. Seventy-five, basket. Ninety-one, devaluation. Ninety-two, dual rate, forty and sixty. Ninety-three, unified. Ninety-four, current account convertible.
-> 1 S: the margin notebook gets the seven posts as each is spoken · H: 6 s
+N137a · If you want the road in your notebook, pause the video and jot it down. Controlled years: par value, nineteen seventy-one sterling, seventy-five basket. Reform steps: ninety-one devaluation, ninety-two dual rate, forty and sixty, ninety-three unified, ninety-four current account convertible.
+> 1 S: the margin notebook gets the road in its two stretches as each is spoken · H: 2 s
 
 N140 · Here's the one the exam loves to ask. Since when has the rupee's rate been market determined?
 > 1 S: the road; posts dim · H: 3 s
 
 N141 · March nineteen ninety-three. Not ninety-one, that was the devaluation. Not ninety-two, that was the dual rate.
-> 1 G: the circled "1993" on post 6 · 2 N: "1991 devalued · 1992 dual · 1993 unified"
+> 1 G: the circled "1993" on step 3 · 2 N: "1991 devalued · 1992 dual · 1993 unified"
 
 N142 · So what does R-B-I do today? It doesn't fix the rate. In R-B-I's own words, it acts to keep the market orderly and to contain excessive volatility, which means sudden, wild swings. That's the managed float we met a minute ago.
 > 1 S: RBI's hand reaches toward the see-saw · 2 S: quote card "orderly · contain excessive volatility · RBI Annual Report 2025-26" [F30]
@@ -457,7 +458,7 @@ N143a · So is there no official rate at all? There is a reference rate, publish
 N143b · F-B-I-L builds the dollar rate from real deals done in the market around noon, in a random fifteen-minute slice between half past eleven and half past twelve. It publishes the rate at about half past one.
 > 1 S: clock band 11.30–12.30, a random 15-minute slice lit [F33] · 2 S: "≈ 1.30 p.m. · Mumbai business days · € £ ¥ via cross rates"
 
-N143c · It's a benchmark, used for things like converting figures in reports. It is not a rate R-B-I forces on your deal, and your counter rate does not have to match it.
+N143c · It's only a benchmark, used for things like converting figures in reports. R-B-I doesn't force it on your deal, and your counter rate needn't match it.
 > 1 S: a report sheet "₹ conversion" · 2 N: "benchmark, not imposed" [F35]
 
 N149 · Now, our question from the start. Does R-B-I fix the rate every morning, or does each bank set any rate it likes? Answer it now.
@@ -473,7 +474,7 @@ N152 · Something like this. "The market rate has moved since yesterday, sir. R-
 > 1 S: the officer's bubble fills with the model answer
 
 N153 · [seriously] In one sentence: India's rate has been market determined since nineteen ninety-three, and R-B-I steadies it; it doesn't fix it.
-> 1 B: post 6 and the hand pulse · 2 M: map node 5 "regimes and RBI" · H: 1 s
+> 1 B: step 3 and the hand pulse · 2 M: map node 5 "regimes and RBI" · H: 1 s
 
 ## Mixed practice
 

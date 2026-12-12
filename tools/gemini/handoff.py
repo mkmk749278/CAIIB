@@ -155,7 +155,8 @@ def pull(lid, ver):
         sys.exit(4)
     f = cands[-1]
     with tempfile.TemporaryDirectory() as t:
-        drive("rclone", "copy", "--drive-export-formats", "md,txt", f"gd:{folder}/{f['Path']}", t)
+        drive("rclone", "copy", "--drive-export-formats", "md,txt", "--include", f"{Path(f['Path']).stem}*",
+              "--max-age", "30d", f"gd:{folder}", t)
         got = list(Path(t).iterdir())
         if not got:
             sys.exit(f"could not download {f['Path']}")
