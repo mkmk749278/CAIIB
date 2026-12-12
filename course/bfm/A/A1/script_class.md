@@ -1,5 +1,7 @@
-# A01 · "Which side of the counter?" · CLASS EDITION (script c4, with cue sheet)
+# A01 · "Which side of the counter?" · CLASS EDITION (script c5, with cue sheet)
 
+- **c5 (2026-12-12)**: second listener (`listener_A01_c4.md`: clarity 7, flow 7) and content review `review_c4.md` (ADOPT WITH FIXES, 0 H / 1 M / 7 L), all applied: M1 confusion points in the header; the two sides of the ladder built differently, said with the reason (exam convention, follow a question's own base); "five rungs" = the market rate plus the four board rates; "write the full figure down"; the forward sale contract in the quiz said from the bank's side; the father's sum holds 12 s and says the rounded board rate; bill-selling trap asked again (Q4, N047–N047a); bill, letter of credit (once the right documents arrive) explained; N012 stale hold removed; "on or after" in both halves. Old copy `script_class_c4.md`.
+* Confusion points: (1) whose side decides the rate, the father's "buying" trap (N005–N019); (2) TT vs bill rung by timing (N028–N034); (3) bill selling on TT selling, not on the ask (N041–N047a); (4) collection vs bill bought (N055–N058); (5) what flips when a deal goes wrong: crystallisation, contract cancellation, the import-bill exception (N062–N074).
 - **c4 (2026-12-12)**: listener pass (`listener_A01_c3.md`: clarity 7, flow 6) and plain-words pass, clarity first (no length rule, owner 2026-12-12). Opening line matches A00 c7's closing question; the board's "two higher, two lower" said aloud so N043 can point back; the ladder introduced as a picture before its rungs; the mid-lesson "warm up" and the empty pause after the interbank quote replaced by a bridge and a real question; Nostro, FEDAI (full form), on collection, retiring a bill, discount / negotiate, forward contract and letter of credit each explained on first use; the four margins spoken; forward-contract cancellation taught with one exporter and one importer example (purchase / sale contract from the bank's side) instead of one breath; the exporter's sum gets its pause; lesson codes replaced by class names; "Say it with me" and "Many of you said" gone; the next-class question is a new one. Old copy `script_class_c3.md`. No fact, number or rule changed.
 - **Status**: **c3 locked, 2026-11-21**: re-review `review_c2.md` (all c1 Highs/Mediums fixed; its two new Mediums, N034 and N072, and Lows applied; no further re-review needed). c2, 2026-11-21: all High and Medium findings of the three c1 reviews fixed (`review_ack_c1.md`). c1, 2026-11-21. The standard style (`course/spec/lesson_spec.md`, "Standard style") applied to the
   content of `script.md` v6. Same deals, numbers and rules; tighter wording; a question per idea; a pause check per
@@ -38,7 +40,7 @@ N002 · Keep your answer to yourself for now. In a few minutes, you'll never get
 N003 · Picture a forex counter in a busy branch on a Monday morning. The rate board shows four different dollar rates, two higher ones and two lower ones.
 > 1 S: the counter from above; a rate board with four USD rates (illustrative, `numericals.md`): 85.6337 · 85.5054 · 85.3573 · 85.2719
 
-N004 · Two customers walk in. A father sending eighteen thousand dollars for his daughter's fees. And an exporter with a bill for forty thousand dollars.
+N004 · Two customers walk in. A father sending eighteen thousand dollars abroad for his daughter's college fees. And an exporter with a bill, his written demand for payment from a foreign buyer, for forty thousand dollars.
 > 1 S: father with a fee letter "$18,000" · 2 S: exporter with a bill "$40,000"
 
 N004a · Easy one first. The exporter's dollars. Coming into the bank, or going out?
@@ -71,7 +73,7 @@ N011 · Now, which number is which? Think of a money-changer at an airport. He b
 > 1 S: a money-changer's board, "buy low · sell high"
 
 N012 · And remember how India quotes the dollar: so many rupees for one dollar, the direct quote from last class. When the bank buys a dollar, it pays you fewer rupees. When it sells one, it takes more rupees. So the buying rate is the lower number.
-> 1 S: card "direct quote: ₹ per 1 unit (per 100 units for the yen)" [F4] · H: 3 s after "quote the dollar?" · 2 N: "buying = lower ₹ · selling = higher ₹" [F3]
+> 1 S: card "direct quote: ₹ per 1 unit (per 100 units for the yen)" [F4] · 2 N: "buying = lower ₹ · selling = higher ₹" [F3]
 
 N013 · Back to the father. His dollars are leaving the bank, going to the university. Out. So the bank sells. He pays the higher rate.
 > 1 S: father's arrow goes OUT, red · 2 G: the top rates on the board
@@ -100,7 +102,7 @@ N020 · [seriously] So here's the whole first idea. In means the bank buys, out 
 
 ## Chapter 2 · The rate ladder
 
-N021 · Buying is the lower number. But the board showed two lower rates, and two higher ones. Which buying rate, then? To answer that, we start where every rate comes from.
+N021 · Good. But the board showed two lower rates, and two higher ones. Which buying rate, then? To answer that, we start where every rate comes from.
 > 1 S: chapter title "2 · The rate ladder" · 2 G: the four board rates
 
 N023 · Banks deal with each other first, in the market we met last class: the interbank market. Say today it quotes eighty-five forty, eighty-five forty-two. Which of these two is the bank's buying price?
@@ -133,7 +135,7 @@ N030 · When the bank pays out before the dollars arrive, or has to handle the t
 N031 · Bill buying is for an exporter's bill: the bank pays him rupees today, but his dollars reach the Nostro only weeks later. Bill selling is for an importer's bill: the bank handles his shipping documents and pays his supplier. The interest for any waiting days is charged separately, on top; that comes in the export bills class.
 > 1 S: exporter paid now, dollar clock "weeks later" · 2 S: an import document folder · 3 N: "interest for the wait: separate (A12)" [F11]
 
-N032 · So the ladder, top to bottom. Bill selling. T-T selling. The market rate. T-T buying. Bill buying. Five rungs.
+N032 · So the ladder, top to bottom. Bill selling. T-T selling. The market rate in the middle. T-T buying. Bill buying. Five rungs: the market rate, and the four rates your customers see on the board.
 > 1 S: the full ladder, rungs lighting top to bottom [F10] · H: 2 s
 
 N033 · Now close your eyes and say the five rungs, top to bottom. Then tell me: which rate is the very highest?
@@ -148,28 +150,28 @@ N035 · Now let's build the board ourselves. Calculators out. Our bank uses four
 N036 · T-T selling first. It's the ask, plus point one percent. Adding point one percent is the same as multiplying by one point zero zero one. So press eighty-five point four two, times one point zero zero one, equals.
 > 1 S: calculator keys light: 85.42 × 1.001 = · 2 N: display "85.50542"
 
-N037 · Your display shows eighty-five point five zero five four two. Rounded to four decimals, that's eighty-five point five zero five four. Keep the full figure on your calculator; we'll need it again in a minute.
+N037 · Your display shows eighty-five point five zero five four two. Rounded to four decimals, that's eighty-five point five zero five four. Write the full figure down; we'll need it again in a minute.
 > 1 B: box "TT selling 85.5054"
 
 N038 · T-T buying next. It's the bid, less point zero five percent. Taking off point zero five percent means multiplying by point nine nine nine five. Eighty-five point four zero, times point nine nine nine five, equals eighty-five point three five seven three.
 > 1 S: keys: 85.40 × 0.9995 = · 2 B: box "TT buying 85.3573"
 
-N039 · Your turn. Bill buying is the bid, less point one five percent. What do you multiply by? Pause, press the keys, then come back.
+N039 · Your turn. Bill buying also comes off the bid, with a bigger margin: less point one five percent. What do you multiply by? Pause, press the keys, then come back.
 > 1 S: blank box "bill buying = ?" · 2 N: "less 0.15% → × 0.9985?" appears after the hold · H: 10 s
 
 N040 · Eighty-five point four zero, times point nine nine eight five. Eighty-five point two seven one nine.
 > 1 S: keys: 85.40 × 0.9985 = · 2 B: box "bill buying 85.2719"
 
-N041 · Last one, and here people slip. Bill selling adds another point one five percent. The easy mistake is to add it to the ask. But in exam sums, it goes on top of T-T selling, unless the question says otherwise.
+N041 · Last one, and here people slip. Notice the two sides are built differently. On the buying side, both margins come off the bid. On the selling side, the exam sums put the bill margin on top of T-T selling, not on the ask. That's simply how these sums are set, so if a question names its own base, follow the question.
 > 1 C: trap card "exam convention: bill selling = TT selling + margin (not ask + margin), unless the question says otherwise" [F10] · H: 3 s
 
-N042 · So take the full T-T selling figure, eighty-five point five zero five four two, times one point zero zero one five. That gives eighty-five point six three three seven. If you got eighty-five point five four eight one, you added it to the ask.
+N042 · So take the full T-T selling figure you wrote down, eighty-five point five zero five four two, times one point zero zero one five. That gives eighty-five point six three three seven. If you got eighty-five point five four eight one, you added it to the ask.
 > 1 S: keys: 85.50542 × 1.0015 = · 2 B: box "bill selling 85.6337" · 3 N: "85.5481? → margin put on the ask ✗"
 
 N043 · Now look. These four numbers are exactly the board the father and the exporter saw on Monday morning. And one tip: use the multiplier, not the percent key. It works the same on every basic calculator.
 > 1 S: the four boxes slide onto the board; they match · 2 N: "use multipliers, not the % key" · Music bed in
 
-N044 · Can you read a quote now? Three questions. One. In "eighty-five forty, eighty-five forty-two", which is the bid?
+N044 · Can you read a quote now? Four questions. One. In "eighty-five forty, eighty-five forty-two", which is the bid?
 > 1 S: card "85.40 / 85.42" · H: 3 s
 
 N045 · Eighty-five forty, the lower one. The bank buys there. Two. T-T rates, or bill rates: which sit closer to the market?
@@ -178,8 +180,11 @@ N045 · Eighty-five forty, the lower one. The bank buys there. Two. T-T rates, o
 N046 · T-T rates. The money moves at the same time, so there's nothing to wait for. Three, and this one catches people. Who fixes the bank's margin: FEDAI, R-B-I, or the bank?
 > 1 N: "TT = nearest the market ✓" · H: 3 s
 
-N047 · The bank itself. FEDAI tells banks which rate to use for which deal. It does not decide how big the margin is.
-> 1 N: "margin: the bank ✓" [F8]
+N047 · The bank itself. FEDAI tells banks which rate to use for which deal. It does not decide how big the margin is. Four. Bill selling: is its margin added to the ask, or to T-T selling?
+> 1 N: "margin: the bank ✓" [F8] · 2 S: Q4 card "bill selling: ask + margin, or TT selling + margin?" · H: 3 s
+
+N047a · On top of T-T selling. In exam sums, the bill selling margin sits on the T-T selling rate.
+> 1 N: "bill selling = TT selling + margin ✓" [F10]
 
 N048 · [seriously] Hold the ladder in your head: T-T rates sit next to the market, bill rates one rung further out.
 > 1 S: the ladder, TT rungs glowing, bill rungs outside; finished parts dim to grey
@@ -240,13 +245,13 @@ N066 · And if the buyer's dollars do arrive later after all, the bank converts 
 N067 · The same flip happens when a forward contract is cancelled on or after its due date. Say an exporter booked a contract to sell dollars to the bank. For the bank, that's a purchase contract. If it's cancelled, his dollars never come, so the bank sells them back to him to close it: T-T selling.
 > 1 S: card "cancel on due date: purchase → TT selling · sale → TT buying" [F22] [F23]
 
-N067a · The other way round: an importer booked a contract to buy dollars, a sale contract for the bank. Cancelled on its due date, the bank buys those dollars back: T-T buying. If a contract is cancelled before its due date, a forward rate is used instead; those sums come in the forward contracts class.
+N067a · The other way round: an importer booked a contract to buy dollars, a sale contract for the bank. Cancelled on or after its due date, the bank buys those dollars back: T-T buying. If a contract is cancelled before its due date, a forward rate is used instead; those sums come in the forward contracts class.
 > 1 N: "before due date → forward TT rate (A06)" [F24]
 
 N068 · So here's a memory hook. When a deal the bank already did is undone, you go to the other side of the counter, on the T-T rung.
 > 1 C: memory card "undo → flip sides, TT rung" (our hook)
 
-N069 · Now test that hook. The bank paid an importer's supplier under a letter of credit, which is the bank's promise to pay that supplier. The importer doesn't pay the bank on time, and the bank crystallises the debt. Does the side flip?
+N069 · Now test that hook. The bank paid an importer's supplier under a letter of credit, which is the bank's promise to pay that supplier once the right documents arrive. The importer doesn't pay the bank on time, and the bank crystallises the debt. Does the side flip?
 > 1 S: import bill card "paid under the LC · importer late · crystallised" · H: 3 s
 
 N070 · No. Nothing is undone. The bank sold dollars to pay the supplier, and the importer still owes for them. So the rate is the same one he'd have paid by retiring the bill on time: bill selling, or his contract rate.
@@ -255,7 +260,7 @@ N070 · No. Nothing is undone. The bank sold dollars to pay the supplier, and th
 N071 · Three more counter cases, your call each time. One. An importer sends an advance payment for goods, by wire. Which rate?
 > 1 S: card "importer's advance by wire" · H: 3 s
 
-N072 · T-T selling. It's a remittance going out, not an import bill. Two, the hard one. A customer cancels a forward sale contract on its due date. Which rate?
+N072 · T-T selling. It's a remittance going out, not an import bill. Two, the hard one. The bank had agreed to sell a customer dollars on a forward contract, a sale contract for the bank. On its due date, the customer cancels it. Which rate?
 > 1 N: "outward remittance → TT selling ✓" [F14] · H: 3 s
 
 N073 · T-T buying. The bank had agreed to sell, so undoing it means the bank buys back. Three. An exporter has a forward contract at eighty-five point three. The bank buys his bill today. Which rate?
@@ -269,8 +274,8 @@ N074 · [seriously] The rule that settles every undo: flip sides on the T-T rung
 
 ## Close
 
-N075 · Last stretch, back to our two customers. The father's eighteen thousand dollars go out. Which rate, and how many rupees? Calculators.
-> 1 S: father's card "$18,000 out" · H: 3 s after "Which rate" · H: 8 s after "Calculators"
+N075 · Last stretch, back to our two customers. The father's eighteen thousand dollars go out. Which rate, and how many rupees? Use the board rate, rounded to four decimals. Calculators.
+> 1 S: father's card "$18,000 out" · H: 12 s
 
 N075a · T-T selling. Eighteen thousand times eighty-five point five zero five four. Fifteen lakh, thirty-nine thousand, ninety-seven rupees, twenty paise.
 > 1 S: "18,000 × 85.5054 = ₹15,39,097.20" (`numericals.md`)

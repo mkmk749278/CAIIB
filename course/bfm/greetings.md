@@ -8,7 +8,7 @@ videos running.
 |---|---|---|
 | 00 | "Hello, and welcome. If you have your CAIIB Bank Financial Management paper coming up, this is the right place to begin." | "That is the whole paper, and your aim is set. Well done for starting the right way." |
 | A00 | "Hi everyone, good to see you. Welcome to the first real class of Module A." | "That's our class for today. Take care of yourselves, and come back fresh for the next one." |
-| A01 | "Hello, and welcome back. Last class, I left you with one question. At a forex counter, is the bank buying, or selling?" | "Well done today. Rest a little, and keep that counter in your head. I'll see you soon." |
+| A01 | "Hello, and welcome back. Last class, I left you with one question. At a forex counter, the rate on the board: is it the bank buying, or the bank selling?" | "Well done today. Rest a little, and keep that counter in your head. I'll see you soon." |
 | A02 | "Good to have you here again. Settle in, and let's pick up where we stopped." | "That's it for today. Go well, and we'll pick up the thread soon." |
 | A03 | "Welcome, everyone. Calculators ready? Today we practise." | "Good work today. Keep that calculator close; your fingers learn faster than your notes." |
 | A04 | "Hello again, everyone. Good to see you back, calculator in hand." | "That's all for today. Practise one cross rate tonight. Until next class." |

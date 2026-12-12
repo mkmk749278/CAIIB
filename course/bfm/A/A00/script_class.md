@@ -1,4 +1,4 @@
-# A00 · "The market behind the counter" · CLASS EDITION (script c8, with cue sheet)
+# A00 · "The market behind the counter" · CLASS EDITION (script c9, with cue sheet)
 
 - **Why this file**: owner, 2026-11-21, after watching A00 r3: "narration still not like a class feel; injecting the
   concept into the student's mind is important… do another video with these fixes, then we can understand which is
@@ -9,6 +9,7 @@
   ways, the wrong belief broken, a worked example, a pause check and "the one thing"; value dates get their own
   chapter; a mixed round; the closing map is filled from memory first; the learner answers the opening customer as
   the officer; a "you can now" self-check.
+- **c9 (2026-12-12)**: fourth listener (`listener_A00_c8.md`: clarity 7.5, flow 7): the forward rate taught as a price in the value dates (N075), so interest rate parity points back to something taught; the parity reason in three plain sentences; India named as a managed float (N127, N142); the map's five branches = the four things + the answer; see-saw in outweighs / price terms; the three-working-days holiday rule in the recap; "hold on" and notebook repeats trimmed; "the last motive". Old copy `script_class_c8.md`.
 - **c8 (2026-12-12)**: third listener (`listener_A00_c7.md`: clarity 8, flow 7): the opening's four things (what · where · when · why) now said aloud at each turn as spoken signposts; the five trading reasons said as plain motives first, names after; chapter 5 goes straight to the answer's tools (the inflation recall cut, so chapter 5 has no recall); see-saw "gets heavier and sinks"; technical = plumbing with its reason; interest rate parity in short steps, plus what a rupee discount looks like in numbers (forward shows more rupees per dollar); Bretton Woods and Article Eight explained; FBIL times in three short sentences; homework on paper; the rewatch advice said once. Old copy `script_class_c7.md`.
 - **c7 (2026-12-12)**: second listener (`listener_A00_c6.md`: clarity 7.5, flow 7) and content review `review_c6.md` (ADOPT WITH FIXES, 0 H / 3 M / 9 L), all applied: M1 pocket two practised (mixed Q1, travellers cheque in rupees paid in dollars) and given a real example; M2 FBIL slot spoken (random 15 minutes, 11.30–12.30, ≈ 1.30 p.m.); M3 interest rate parity reason without "dear" and with the change-the-money step; chapter openers start with the topic, not "two from earlier" (recalls N065, N095–N096 cut, one inflation recall kept at chapter 5); parrot / too-easy pauses cut (rupees-or-dollars, building, FBIL benchmark question); Saturday: never counts for value dates; technical factors without "dollars on offer" (example: a one-day squeeze); "count the places or currencies" for arbitrage; indirect quote named; LERMS "that was then"; FBIL brought in as the customer's next question; "the rate on its board"; the rule date said once (N005); letters of credit, bills and reserves given plain meanings; "higher rates lift today" checked again in mixed Q5. Old copy `script_class_c6.md`.
 - **c6 (2026-12-12)**: listener pass (`listener_A00_c5.md`: clarity 7, flow 6) and plain-words pass, clarity first, no length rule (owner, 2026-12-12). Structure: the opening names the four steps (what · where · when · why) on the way to the customer's answer; the price (rupees per dollar, direct quote, more rupees = weaker) moves from chapter 1 to open chapter 2, before the importer question; "spot is the default quote" sits after spot's definition; the forward is counted from spot with a worked Monday → Wednesday example; the balance of payments refresher is introduced as the word the economy factors need; factor groups get a hook (economy · plumbing · mood) and technical a reason; interest rate parity gets its reason (the higher-interest currency already pays more, so its forward price is lower) and why it does not contradict "higher rates strengthen today"; 1991 is a post, so the road has six; LERMS says whose 40 %; the FBIL slot stays on screen only; "Neither" says why a bank cannot pick any rate. Cut: the pocket chants beyond three, the broker and "Are you one of them?" pauses, "Stretch", the Tokyo line, the easy cash question, chapter numbers and lesson codes spoken aloud. Pocket two is labelled rare at the counter. Old copy `script_class_c5.md`. No fact, number or rule changed; nothing testable dropped (cash value date stays in the chapter and the map).
@@ -73,7 +74,7 @@ N012 · Fair question. Some officers would answer: R-B-I fixes the rupee rate ev
 N013 · Others would say: each bank decides its own rate, any rate it likes. Which one do you believe? Pick one before we go on.
 > 1 S: cloud "Others": "each bank sets any rate" · 2 C: pause card "RBI fixes it, or each bank any rate?" · H: 5 s
 
-N014 · Hold on to your answer. This whole class is the road to the right one, and we'll settle it at the end. To get there, we need four things: what foreign exchange is, where it's traded, when the money moves, and what pushes the rate.
+N014 · Keep your answer in mind. This whole class is the road to the right one, and we'll settle it at the end. To get there, we need four things: what foreign exchange is, where it's traded, when the money moves, and what pushes the rate.
 > 1 N: "answer: at the end" · 2 S: both clouds shrink into a sticky note "our question" in the corner, which stays · 3 S: four small signposts "what · where · when · why" under the note
 
 ## Chapter 1 · What foreign exchange is
@@ -123,7 +124,7 @@ N028 · So here is the difference in one line. Foreign currency is the money. Fo
 N029 · Give the pockets short names, so they stick. One: foreign-currency balances. Two: rupee paper, foreign pay. Three: drawn abroad, rupee pay.
 > 1 G: pocket 1, 2, 3 in turn; each short label writes on its words and stays
 
-N032 · Write those three names in your notebook now.
+N032 · Say those three names once more, out loud.
 > 1 G: pockets 1, 2, 3 in turn · 2 S: the margin notebook gets the three lines, written by the pen · H: 5 s
 
 N036 · Let's see if the pockets stuck. Three questions. First, an Indian exporter's dollar deposit. Foreign exchange? Which pocket?
@@ -194,7 +195,7 @@ N054 · Here's one for you. A company has to pay dollars in three months. It fix
 N055 · Hedging. It's protecting itself from a rise in the dollar, not betting on one.
 > 1 S: the umbrella glows; "✓ hedging"
 
-N056 · The third one is arbitrage: buying where something is cheap and selling where it is costly, at the same moment, to lock in a sure gain.
+N056 · The last motive is arbitrage: buying where something is cheap and selling where it is costly, at the same moment, to lock in a sure gain.
 > 1 C: rule card "Arbitrage" [F14] · 2 S: two centres, an arrow cheap → dear · 3 S: "simple: 2"
 
 N057 · Count the places or currencies in the chain. With two, it's called simple arbitrage. With three or more, like rupee to dollar to euro and back to rupee, it's compound arbitrage. And because traders jump on every gap, prices in different centres stay close to each other.
@@ -215,7 +216,7 @@ N061 · Compound, because three currencies are involved. Second. Your branch sel
 N062 · Merchant. A bank dealing with a customer.
 > 1 S: answer "✓ merchant"
 
-N063 · [seriously] Hold on to this one: your counter rate is the interbank rate, plus a margin. We'll need it when we answer our customer.
+N063 · [seriously] Remember this one: your counter rate is the interbank rate, plus a margin. We'll need it when we answer our customer.
 > 1 B: the "+ margin" arrow pulses · 2 M: map node 2 "price · market · players" · H: 1 s
 
 ## Chapter 3 · When the money moves
@@ -256,7 +257,7 @@ N076 · Notice what that means. Many officers believe spot means "on the spot", 
 N078 · Spot is also the normal deal of the market. So when a dealer gives you a rate without saying more, it's a spot rate.
 > 1 G: the spot rung · 2 N: "default quote = spot" [F13a]
 
-N075 · And forward is any date beyond spot. A forward is counted from the spot date, not from today. So for a Monday deal, spot is Wednesday, and a one-month forward falls one month after that Wednesday.
+N075 · And forward is any date beyond spot. A forward deal fixes its price today, called the forward rate, for money that moves on that later date. The date is counted from the spot date, not from today. So for a Monday deal, spot is Wednesday, and a one-month forward falls one month after that Wednesday.
 > 1 S: open arrow past T+2, "FORWARD · counted from spot" [F13a] · 2 B: underline "from the spot date" · 3 S: calendar "Mon deal → spot Wed → 1 month after Wed"
 
 N075a · Write the four in your notebook. Cash, same day. Tom, next working day. Spot, second working day. Forward, beyond spot.
@@ -315,10 +316,10 @@ N097 · Think of a see-saw. On one side sit the people who want dollars. Importe
 N098 · On the other side sit the people who have dollars to sell. Exporters. Families receiving money from relatives abroad. Investors bringing money into India.
 > 1 S: right pan "offer $" with three icons
 
-N099 · When more people want dollars than offer them, the buyers' side gets heavier and sinks. The dollar gets dearer, and the rupee weakens.
+N099 · When more people want dollars than offer them, the wanting side outweighs the offering side. So the price of a dollar goes up, and the rupee weakens.
 > 1 S: left pan sinks on the word "goes", never before · 2 S: dial needle to "₹ weaker" · 3 B: underline "weakens"
 
-N100 · When dollars pour in, the sellers' side gets heavier instead, and the rupee strengthens. That's the whole engine. One limit: the see-saw shows which way the rate moves, not how far.
+N100 · When dollars pour in and the offering side outweighs, the price of a dollar comes down, and the rupee strengthens. That's the whole engine. One limit: the see-saw shows which way the rate moves, not how far.
 > 1 S: right pan sinks; needle to "₹ stronger" · 2 S: dashed outline round the see-saw, "direction, not size"
 
 N105 · So what tips the see-saw? We sort the causes into three groups: fundamental, technical and speculative. A simple way to hold them: the economy, the market's plumbing, and the mood.
@@ -351,19 +352,19 @@ N111 · Weaker. If the same basket of goods gets dearer faster in India than in 
 N112 · That idea has a name: purchasing power parity. Today you only need the idea.
 > 1 N: "PPP = the idea only"
 
-N113 · One more trap, and it takes us back to the forward rate from the value dates: a price fixed today for a later date. Its rule is called interest rate parity.
+N113 · One more trap, about the forward rate from the value dates: the price fixed today for a later date. Its rule is called interest rate parity.
 > 1 S: timeline "today | future date"; "interest rate parity" writes on its words [F20]
 
 N114 · Have a guess first. The currency with the higher interest rate: is it at a forward premium, a higher price for the later date, or a forward discount, a lower one?
 > 1 C: pause card "higher interest → forward premium or discount?" · H: 4 s
 
-N115 · A discount. Here's why. Say rupee interest rates are higher than dollar rates. Then anyone holding rupees already earns extra interest. If the rupee's forward price were not lower, a dealer could borrow dollars cheaply, change them into rupees, and earn that extra interest. Then he'd sell the rupees forward at a fixed price, and lock in a sure profit. The lower forward price takes that free profit away.
+N115 · A discount. Here's the reason in plain words. The rupee already pays you more interest while you hold it. If its forward price were not lower, you could earn that extra interest and still sell forward at a good price: free money. The lower forward price takes that free money away.
 > 1 C: rule card "higher interest → forward DISCOUNT" · 2 S: two jars "₹ earns more interest" "$ earns less"; the ₹ forward tag drops · 3 B: circle "discount" on the word
 
 N115a · In numbers, a rupee at a forward discount means the forward rate shows more rupees per dollar than today's rate. And the dollar, the other side, is at a forward premium. The sums come in the class on forward rates.
 > 1 S: flip arrow "₹ discount ⇄ $ premium" · 2 N: "sums: the forward-rate class"
 
-N116 · But didn't we just say higher interest rates strengthen a currency? Both are true, because they answer two different questions. Today, the higher rate pulls money in and lifts the rupee. But the price fixed for a later date is lower, so that nobody gets the extra interest and a good forward price both.
+N116 · But didn't we just say higher interest rates strengthen a currency? Both are true, because they answer two different questions. Today, the higher rate pulls money in and lifts the rupee. The forward price is lower, to balance the extra interest.
 > 1 S: see-saw thumbnail "today: money in → stronger" · 2 S: timeline thumbnail "forward price: discount" [F21]
 
 N117 · Time to test the see-saw. Three questions. First. Which of these strengthens the rupee? A bigger current account deficit. Higher inflation in India than in the U-S. More foreign investment coming in.
@@ -395,7 +396,7 @@ N124 · Now we have everything we need to answer our customer's real question: w
 N126 · A fixed rate is set officially, and the central bank holds it there. A floating rate is set by the market alone.
 > 1 S: card "fixed · set officially, held" [F22] · 2 S: card "floating · market only"
 
-N127 · And a managed float is in between. The market sets the rate, and the central bank smooths it, with no fixed target.
+N127 · And a managed float is in between. The market sets the rate, and the central bank smooths it, with no fixed target. Keep that one in mind: it's where India is today.
 > 1 S: card "managed float · market sets, central bank smooths, no target" · 2 B: box around "no target"
 
 N128 · Two words to keep apart. When a fixed rate is officially cut, that's a devaluation. When a floating rate falls in the market, that's a depreciation. And a market rise is an appreciation.
@@ -440,7 +441,7 @@ N140 · Here's the one the exam loves to ask. Since when has the rupee's rate be
 N141 · March nineteen ninety-three. Not ninety-one, that was the devaluation. Not ninety-two, that was the dual rate.
 > 1 G: the circled "1993" on post 6 · 2 N: "1991 devalued · 1992 dual · 1993 unified"
 
-N142 · So what does R-B-I do today? It doesn't fix the rate. In R-B-I's own words, it acts to keep the market orderly and to contain excessive volatility, which means sudden, wild swings.
+N142 · So what does R-B-I do today? It doesn't fix the rate. In R-B-I's own words, it acts to keep the market orderly and to contain excessive volatility, which means sudden, wild swings. That's the managed float we met a minute ago.
 > 1 S: RBI's hand reaches toward the see-saw · 2 S: quote card "orderly · contain excessive volatility · RBI Annual Report 2025-26" [F30]
 
 N143 · When the swings get jerky, R-B-I sells dollars from its reserves, the dollars it keeps for the country, or buys dollars into them. The see-saw still moves. R-B-I only calms the wild swings.
@@ -492,7 +493,7 @@ N159 · A forward discount, because the rupee already pays more interest. And ye
 
 ## The map, from memory
 
-N160 · Now the map. This time you fill it first. Five branches. Say each one out loud before I draw it. Branch one: what is foreign exchange?
+N160 · Now the map. This time you fill it first. Five branches: our four things, and the answer to our customer. Say each one out loud before I draw it. Branch one: what is foreign exchange?
 > 1 M: the map skeleton, five empty branches · H: 5 s
 
 N161 · The money, plus three pockets. Branch two: what is its price, and where is it traded?
@@ -501,7 +502,7 @@ N161 · The money, plus three pockets. Branch two: what is its price, and where 
 N162 · Rupees per dollar, a direct quote; more rupees means a weaker rupee. An over-the-counter market with no building, six players, and two floors, interbank and merchant. Branch three: the value dates.
 > 1 M: branch 2 fills · H: 5 s
 
-N163 · Cash, tom, spot, forward. Spot on the second working day. A customer's forward on a holiday known early goes back. Branch four: what moves the rate?
+N163 · Cash, tom, spot, forward. Spot on the second working day. A customer's forward that falls on a holiday known at least three working days ahead goes back; a sudden holiday, forward. Branch four: what moves the rate?
 > 1 M: branch 3 fills · H: 5 s
 
 N164 · One see-saw, three groups of causes, and two traps: inflation, and the forward discount. Branch five: who sets India's rate?
