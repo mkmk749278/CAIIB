@@ -1,6 +1,6 @@
 # A04 · "Rates through a third currency" · CLASS EDITION (script c3, with cue sheet) · DRILL (N)
 
-- **Status**: **c4 locked**. c4 (2026-12-06): book-check fix: a Vostro-funding sum added to chapter 4 (N046h–N046k: a London bank funds its ₹50 lakh Vostro by paying USD into our Nostro → the bank buys USD at TT buying 85.5315 → USD 58,458.00; traps ask and no-margin; F14 (FEDAI 4.4 by analogy: FEDAI has no Vostro-funding rule); numericals Q13; practice P9; checker); N046c "Last one" → "Now one"; `c4_changes.md`. c3 locked, 2026-11-21: re-review `review_c2.md` ADOPT WITH FIXES (0 H, 2 M, 7 L), all applied; no further re-review needed. c2, 2026-11-21: every High and Medium of the three c1 reviews fixed (`review_ack_c1.md`). c1, Voice page: https://claude.ai/artifact/DDf4adcT4qQnwWdtrHrCeQ
+- **Status**: **c5 locked (2026-12-12, batch 1)**: strict Gemini listen-and-adjust 7/7 → 9/9 (`gemini_edits_batch1.md`), every edit checked (give-aways and "real" removed, cues tidied); content review `course/bfm/_batches/review_batch1.md` 0 H / 0 M / 3 L, fixed (N040f id left: file order is what counts). Previous version kept as `script_class_c4.md`. Earlier: **c4 locked**. c4 (2026-12-06): book-check fix: a Vostro-funding sum added to chapter 4 (N046h–N046k: a London bank funds its ₹50 lakh Vostro by paying USD into our Nostro → the bank buys USD at TT buying 85.5315 → USD 58,458.00; traps ask and no-margin; F14 (FEDAI 4.4 by analogy: FEDAI has no Vostro-funding rule); numericals Q13; practice P9; checker); N046c "Last one" → "Now one"; `c4_changes.md`. c3 locked, 2026-11-21: re-review `review_c2.md` ADOPT WITH FIXES (0 H, 2 M, 7 L), all applied; no further re-review needed. c2, 2026-11-21: every High and Medium of the three c1 reviews fixed (`review_ack_c1.md`). c1, Voice page: https://claude.ai/artifact/DDf4adcT4qQnwWdtrHrCeQ
   2026-11-21. Standard style, drill format (`course/spec/lesson_spec.md`).
 - **Plan**: `course/bfm/A/plans_A.md` §A04. Course order v4: A03 → **A04** → A05.
 - **Syllabus**: A1.3 (quotes, cross rates), A1.7 (forex arithmetic).
@@ -61,7 +61,7 @@ N009 · Turn it round, and you get an indirect quote: foreign currency for a hun
 N009a · With two sides, flip and swap. The indirect bid is a hundred divided by the direct ask. The indirect ask is a hundred divided by the direct bid.
 > 1 S: "85.60 / 85.62 → USD 1.1680 / 1.1682 per ₹100" · 2 B: crossed arrows "÷ ask → bid · ÷ bid → ask" [F2]
 
-N009b · Careful. Here the rupee is the base. So the bank buys dollars at the higher figure, one point one six eight two. Buy high, sell low.
+N009b · Careful. Here the rupee is the base. In an indirect quote, you are pricing foreign currency per hundred rupees—so when the bank buys dollars, it wants more dollars for its hundred rupees, the higher figure one point one six eight two. When it sells dollars, it gives fewer dollars, the lower figure. That is why indirect quotes follow "buy high, sell low."
 > 1 N: "indirect: bank buys USD at 1.1682, sells USD at 1.1680 → buy high, sell low (for the foreign currency)" [F2, F12]
 
 N010 · And remember the two sides. The bid is where the bank buys the base currency. The ask is where it sells it.
@@ -102,11 +102,17 @@ N017 · And multiply like with like. Bid with bid. Ask with ask. Small times sma
 N018 · Press along. Euro-dollar: bid one point zero eight five zero, ask one point zero eight five five. Dollar-rupee: bid eighty-five point six zero, ask eighty-five point six two.
 > 1 S: quote cards (illustrative)
 
-N019 · Bid: one point zero eight five. The last zero needn't be keyed. Times eighty-five point six, equals. Ninety-two point eight seven six zero.
-> 1 S: keys 1.085 × 85.60 = · H: 6 s (after "equals") · 2 B: box "EUR/INR bid 92.8760"
+N019 · Bid: one point zero eight five—you don't need to key the last zero—times eighty-five point six, equals.
+> 1 S: keys 1.085 × 85.60 = · H: 6 s
 
-N020 · Ask: one point zero eight five five, times eighty-five point six two, equals. Ninety-two point nine four zero five.
-> 1 S: keys 1.0855 × 85.62 = · H: 6 s (after "equals") · 2 B: box "EUR/INR ask 92.9405"
+N019a · Ninety-two point eight seven six zero.
+> 1 B: box "EUR/INR bid 92.8760"
+
+N020 · Ask: one point zero eight five five, times eighty-five point six two, equals.
+> 1 S: keys 1.0855 × 85.62 = · H: 6 s
+
+N020a · Ninety-two point nine four zero five.
+> 1 B: box "EUR/INR ask 92.9405"
 
 N021 · Many of you will multiply the euro-dollar bid by the dollar-rupee ask. That gives ninety-two point eight nine seven seven. Wrong. Bid goes with bid.
 > 1 C: trap card "bid × ask = 92.8977 ✗ · bid × bid = 92.8760 ✓" [F7]
@@ -114,7 +120,7 @@ N021 · Many of you will multiply the euro-dollar bid by the dollar-rupee ask. T
 N021a · A cross rate's spread, in percent, is about the two spreads added. So a cross costs a little more.
 > 1 N: "EUR/USD 0.046% + USD/INR 0.023% ≈ EUR/INR 0.069%"
 
-N022 · Your turn. Pound-dollar: bid one point two six five zero, ask one point two six six zero. Same dollar-rupee. Find pound-rupee, bid and ask. Pause.
+N022 · Your turn. Pound-dollar: bid one point two six five zero, ask one point two six six zero. Same dollar-rupee: eighty-five point six zero, eighty-five point six two. Find pound-rupee, bid and ask. Pause.
 > 1 S: card "GBP/USD 1.2650 / 1.2660 · USD/INR 85.60 / 85.62" (illustrative) · H: 15 s
 
 N023 · Bid, one point two six five, times eighty-five point six. One hundred eight point two eight four zero. Ask, one point two six six, times eighty-five point six two. One hundred eight point three nine four nine.
@@ -135,11 +141,17 @@ N027 · Why? The bid must be the smallest answer you can make. So put the smalle
 N027a · Small on top, big below: the smallest answer. That's the bid. The ask is the other way round: big on top, small below.
 > 1 S: second fraction "85.62 (big) / 149.50 (small) → biggest = ask"
 
-N028 · Press along. Eighty-five point six, divided by one forty-nine point six, times a hundred, for per hundred yen, equals. Fifty-seven point two one nine three.
-> 1 S: keys 85.60 ÷ 149.60 × 100 = · H: 8 s (after "equals") · 2 B: box "JPY/INR bid 57.2193 per 100"
+N028 · Press along. Eighty-five point six, divided by one forty-nine point six, times a hundred, for per hundred yen, equals.
+> 1 S: keys 85.60 ÷ 149.60 × 100 = · H: 8 s
 
-N029 · Ask: eighty-five point six two, divided by one forty-nine point five, times a hundred, equals. Fifty-seven point two seven zero nine.
-> 1 S: keys 85.62 ÷ 149.50 × 100 = · H: 8 s (after "equals") · 2 B: box "JPY/INR ask 57.2709 per 100"
+N028a · Fifty-seven point two one nine three.
+> 1 B: box "JPY/INR bid 57.2193 per 100"
+
+N029 · Ask: eighty-five point six two, divided by one forty-nine point five, times a hundred, equals.
+> 1 S: keys 85.62 ÷ 149.50 × 100 = · H: 8 s
+
+N029a · Fifty-seven point two seven zero nine.
+> 1 B: box "JPY/INR ask 57.2709 per 100"
 
 N030 · Many of you divided bid by bid, and ask by ask. That gives fifty-seven point two five seven five, and fifty-seven point two three two six.
 > 1 C: trap card "bid ÷ bid 57.2575 · ask ÷ ask 57.2326" [F9]
@@ -167,11 +179,11 @@ N035 · [seriously] The whole trick in two lines. Dollar on opposite sides, mult
 
 ## Chapter 3 · The chain rule
 
-N036 · Longer chains next. But first: bid times bid, or bid times ask?
-> 1 S: chapter title "3 · The chain rule" · H: 3 s
+N036 · Longer chains next.
+> 1 S: chapter title "3 · The chain rule"
 
-N037 · Bid times bid. Now, sometimes a question gives three or four links. That's the chain rule. Think of rings, each holding the next.
-> 1 N: "bid × bid ✓" · 2 S: a chain of rings [F10]
+N037 · Sometimes a question gives three or four links. That's the chain rule. Think of rings, each holding the next.
+> 1 S: a chain of rings [F10]
 
 N038 · How many rupees for one pound? On another day's rates: one pound is one point one seven euro. One euro is one point zero eight five dollars. One dollar is eighty-five point six zero rupees.
 > 1 S: rings fill: "1 GBP = 1.17 EUR" · "1 EUR = 1.085 USD" · "1 USD = 85.60 INR" (illustrative, a different day's rates)
@@ -179,8 +191,11 @@ N038 · How many rupees for one pound? On another day's rates: one pound is one 
 N039 · See how each ring starts with the currency the last one ended in? Pound, euro, dollar, rupee.
 > 1 B: underline the joining currencies EUR, USD [F10]
 
-N040 · So multiply along the chain. One point one seven, times one point zero eight five, times eighty-five point six, equals. One hundred eight point six six four nine.
-> 1 S: keys 1.17 × 1.085 × 85.60 = · H: 8 s (after "equals") · 2 B: box "₹108.6649 per GBP"
+N040 · So multiply along the chain. One point one seven, times one point zero eight five, times eighty-five point six, equals.
+> 1 S: keys 1.17 × 1.085 × 85.60 = · H: 8 s
+
+N040f · One hundred eight point six six four nine.
+> 1 B: box "₹108.6649 per GBP"
 
 N040a · Sometimes a ring starts with a number other than one, like a hundred yen. Then the full rule: multiply the right-hand numbers, and divide by the left-hand ones.
 > 1 C: card "chain: × every right-hand number · ÷ every left-hand number" [F10, F11]
@@ -197,7 +212,7 @@ N040d · Right side: one point one seven, times one forty-nine point five, times
 N040e · One hundred eight point five eight eight nine. If you multiplied by zero point nine two one seven, you got ninety-two point two four nine six. Too small. Check the left side.
 > 1 B: box "₹108.5889 per GBP" · 2 C: trap card "× 0.9217 → 92.2496 ✗" [F10]
 
-N041 · One more. At the first chain's rate, how many pounds for five lakh rupees? Some of you will multiply again. Think first. Pause.
+N041 · One more. At the first chain's rate, one hundred eight point six six four nine rupees per pound, how many pounds for five lakh rupees? Some of you will multiply again. Think first. Pause.
 > 1 S: card "₹5,00,000 → GBP ? (at ₹108.6649)" · H: 15 s
 
 N042 · Divide. The rate is rupees for one pound. You have rupees and want pounds, so divide. Five lakh, divided by one hundred eight point six six four nine.
@@ -223,13 +238,13 @@ N043 · [seriously] Chains in one breath: link the rings, multiply the right sid
 N044 · Now the exam case. Back to our Tiruppur exporter. Forty thousand euros come in. The bank buys euros. Which side of the cross rate?
 > 1 S: chapter title "4 · Exam case" · 2 S: the exporter card returns, "EUR 40,000 in" · H: 3 s
 
-N045 · The bid. The bank buys the base, the euro. Ninety-two point eight seven six zero. Round the cross to four decimals first, as in A-zero-three. Before the bank's margin, how many rupees? Pause.
+N045 · The bid. The bank buys the base, the euro. Ninety-two point eight seven six zero. Round the cross to four decimals first, as we did in our last class. Before the bank's margin, how many rupees? Pause.
 > 1 N: "bank buys EUR → bid 92.8760 (4 decimals)" · H: 10 s
 
 N046 · Forty thousand times ninety-two point eight seven six. Thirty-seven lakh, fifteen thousand, forty rupees. Then the bank's margin comes off.
 > 1 B: box "₹37,15,040.00 (before margin)" · 2 N: "then the merchant margin (A03)"
 
-N046a · Now the opposite deal. A Coimbatore importer pays twenty lakh yen to Japan. The bank sells yen. Which side, and how many rupees? Pause.
+N046a · Now the opposite deal. A Coimbatore importer pays twenty lakh yen to Japan. Using our yen-rupee quote—fifty-seven point two one nine three, fifty-seven point two seven zero nine per hundred—the bank sells yen. Which side, and how many rupees? Pause.
 > 1 S: card "JPY 20,00,000 out · JPY/INR 57.2193 / 57.2709 per 100" · H: 15 s
 
 N046b · The ask, fifty-seven point two seven zero nine per hundred. Twenty lakh yen is twenty thousand hundreds. Eleven lakh, forty-five thousand, four hundred eighteen rupees.

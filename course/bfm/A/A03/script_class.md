@@ -1,6 +1,6 @@
 # A03 · "Four rates in two minutes" · CLASS EDITION (script c3, with cue sheet) · DRILL (N)
 
-- **Status**: **c4 (2026-12-06, exam test v1)**: cue-only note on N021a's card: FEDAI Rule 5.8 leaves rounding of the rupee amount to bank policy; our sums use 4-decimal rates (F14; `c4_changes.md`); spoken lines unchanged. Earlier **c3 locked, 2026-11-21**: re-review `review_c2.md` ADOPT WITH FIXES (0 H, 1 M, 6 L), all applied; no further re-review needed. c2, 2026-11-21: all High and Medium findings of the three c1 reviews fixed (`review_ack_c1.md`). c1, 2026-11-21. Standard style, drill format: the time goes to sums (`course/spec/lesson_spec.md`).
+- **Status**: **c5 locked (2026-12-12, batch 1)**: strict Gemini listen-and-adjust 7/6 → 9/9 (`gemini_edits_batch1.md`), every edit checked (give-aways and "real" removed, cues tidied); content review `course/bfm/_batches/review_batch1.md` 0 H / 1 M / 3 L, M and Ls fixed except L3 (N030 rewording, kept: it names quote and margin, the learner still builds the rate). Previous version kept as `script_class_c4.md`. Earlier: **c4 (2026-12-06, exam test v1)**: cue-only note on N021a's card: FEDAI Rule 5.8 leaves rounding of the rupee amount to bank policy; our sums use 4-decimal rates (F14; `c4_changes.md`); spoken lines unchanged. Earlier **c3 locked, 2026-11-21**: re-review `review_c2.md` ADOPT WITH FIXES (0 H, 1 M, 6 L), all applied; no further re-review needed. c2, 2026-11-21: all High and Medium findings of the three c1 reviews fixed (`review_ack_c1.md`). c1, 2026-11-21. Standard style, drill format: the time goes to sums (`course/spec/lesson_spec.md`).
 - **Plan**: `course/bfm/A/plans_A.md` §A03. Course order v4: A02 → **A03** → A04.
 - **Syllabus**: A1.6 (FEDAI merchant-rate rules), A1.7 (forex arithmetic).
 - **Facts**: `research/bfm/facts/A1.6-A1.7_A03.md` (and A01's sheet for the rate rules); rows cited as [F3], [A01-F13].
@@ -26,8 +26,8 @@ N001 · [warmly] Welcome, everyone. Calculators ready? Today we practise.
 N002 · Last time I asked which sum trips people most. Many learners find bill selling the hardest. Today we fix that, and do it fast. In the exam you'll have a little over a minute a question.
 > 1 N: "today: four rates, fast" · 2 S: a timer "~1 min / question"
 
-N003 · Here's a board of eight deals. For each, which rate? Just guess for now, quickly. We'll come back to it.
-> 1 S: quiz board, 8 deal cards (inward remittance · FCNR(B) payout · import bill · travel cash · outward fee · export bill bought · cheque purchased · bill returned unpaid) · H: 20 s
+N003 · Later in this class, we'll run through eight common branch deals and name the rate for each one—keep the ladder ready.
+> 1 S: quiz board, 8 deal cards (inward remittance · FCNR(B) payout · import bill · travel cash · outward fee · export bill bought · cheque purchased · bill returned unpaid) · H: 2 s
 
 ## Chapter 1 · The ladder in one minute
 
@@ -54,8 +54,8 @@ N010 · One point zero zero one two. Good. That's all the tools we need.
 
 ## Chapter 2 · Four rates from one quote
 
-N011 · Warm-up: plus point one two percent, what do you multiply by? One point zero zero one two. Good. Sum one, I do it with you. Press along. The interbank dollar is eighty-five point six zero, eighty-five point six two.
-> 1 S: chapter title "2 · Four rates from one quote" · H: 3 s after the question · 2 S: quote card "USD/INR 85.60 / 85.62 (illustrative)"
+N011 · Sum one, I do it with you. Press along. The interbank dollar is eighty-five point six zero, eighty-five point six two.
+> 1 S: chapter title "2 · Four rates from one quote" · 2 S: quote card "USD/INR 85.60 / 85.62 (illustrative)" · H: 3 s
 
 N012 · Margins: T-T buying point zero eight percent. Bill buying point one five. T-T selling point one two. Bill selling, another point one five on T-T selling.
 > 1 S: margin card, four lines, each appearing as spoken [F1]
@@ -99,7 +99,7 @@ N019 · Four rates, one quote. That's sum one. Now sum two, and you do the last 
 N020 · A euro remittance of five thousand euros comes in. Interbank euro is ninety-nine point two zero, ninety-nine point two four. T-T buying margin, point zero eight percent.
 > 1 S: card "EUR 5,000 in · EUR/INR 99.20 / 99.24 · TT buying 0.08%" (illustrative)
 
-N021 · Which rate? T-T buying, because the money comes in by wire. Ninety-nine point two zero, times point nine nine nine two. Ninety-nine point one two zero six.
+N021 · Which rate? T-T buying, because the money comes in electronically. Ninety-nine point two zero, times point nine nine nine two. Ninety-nine point one two zero six.
 > 1 N: "inward remittance → TT buying" [F3] · 2 S: keys 99.20 × 0.9992 = · 3 B: box "99.1206"
 
 N021a · And the exam convention for every rupee amount: multiply by the rate rounded to four decimals.
@@ -129,7 +129,7 @@ N028 · Now, did anyone get one fourteen point eight five nine three? Then you a
 N029 · In the exam, both numbers may be in the options. The two-step answer is right, unless the question says the margin is on the market rate.
 > 1 B: underline "two steps"
 
-N030 · Sum four, quickly. Twenty-five thousand dollars, an export bill bought at sight, the dollar quote from sum one. Rate, then rupees. Pause.
+N030 · Sum four, quickly. Twenty-five thousand dollars, an export bill bought at sight—meaning payable when presented—on sum one's quote: bid eighty-five point six zero, bill buying margin point one five percent. Rate first, then rupees. Pause.
 > 1 S: card "export bill USD 25,000 bought · quote of sum 1"; sum 1 answer boxes stay on screen · H: 15 s
 
 N031 · Bill buying, eighty-five point four seven one six. Times twenty-five thousand. Twenty-one lakh, thirty-six thousand, seven hundred ninety rupees. Before interest for the transit days, the days the bill takes to be paid.
@@ -149,16 +149,16 @@ N035 · [seriously] What your fingers should keep: buying from the bid, selling 
 
 ## Chapter 3 · Eight deals, eight rates
 
-N036 · Back to our board of eight deals. Bill buying: from the bid or the ask?
-> 1 S: chapter title "3 · Eight deals, eight rates"; the quiz board returns · H: 3 s
+N036 · Now let's test those rules on eight common branch deals.
+> 1 S: chapter title "3 · Eight deals, eight rates"; the quiz board returns
 
-N037 · The bid. Now the board. I'll read a deal. You say the rate, before I do.
-> 1 N: "bid ✓"
+N037 · I'll read each deal. You say the rate, before I do.
+> 1 S: deal cards face down, card 1 lifts
 
 N038 · An inward remittance, paid in rupees.
 > 1 G: card 1 · H: 3 s
 
-N039 · T-T buying. A fee sent abroad by wire?
+N039 · T-T buying. A fee sent abroad as an outward remittance?
 > 1 N: card 1 "TT buying" [F3] · 2 G: card 5 · H: 3 s
 
 N040 · T-T selling. An export bill bought at sight?
@@ -191,7 +191,7 @@ N048 · Last one, the trap. An export bill the bank bought comes back unpaid, be
 N049 · T-T selling. The bank undoes its purchase, so it flips to the selling side. The foreign bank's charges too, plus interest.
 > 1 N: card 8 "returned unpaid (before crystallisation): bill + foreign charges at TT selling, + interest" [F7] · 2 C: memory card "undo → flip, TT rung"
 
-N050 · How did your guesses from the start do? If you got six or more, well done.
+N050 · How many did you call before I said them? If you got six or more, well done.
 > 1 S: the full board, eight answers · 2 N: "6+ = well done"
 
 N051 · [seriously] Every deal on that board came down to two questions. Is the money coming in or going out? Does it move at once, or does the bank pay first? And if a deal is undone, flip.
@@ -199,8 +199,8 @@ N051 · [seriously] Every deal on that board came down to two questions. Is the 
 
 ## Chapter 4 · No options
 
-N052 · A returned export bill, which rate? T-T selling. Now, some exam sums come with no options. You key in the answer. So all four decimals, and paise, must be right. Three quick ones.
-> 1 S: chapter title "4 · No options"; a blank answer box with a keypad · H: 3 s after the question
+N052 · Now, some exam sums come with no options. You key in the answer. So all four decimals, and paise, must be right. Three quick ones.
+> 1 S: chapter title "4 · No options"; a blank answer box with a keypad · H: 3 s
 
 N052a · One. An N-R-I's F-C-N-R deposit of thirty thousand dollars matures, paid in rupees. Interbank eighty-five point four zero, eighty-five point four two. T-T buying margin point zero eight percent. Rupees? Pause.
 > 1 S: card "FCNR(B) USD 30,000 → ₹ · 85.40 / 85.42 · TT buying 0.08%" (illustrative) · H: 15 s
@@ -208,8 +208,8 @@ N052a · One. An N-R-I's F-C-N-R deposit of thirty thousand dollars matures, pai
 N052b · T-T buying, eighty-five point three three one seven. Times thirty thousand. Twenty-five lakh, fifty-nine thousand, nine hundred fifty-one rupees.
 > 1 S: keys 85.40 × 0.9992 = → 85.33168 · 2 B: box "₹25,59,951.00" [F9]
 
-N052c · Two. An export bill of twenty thousand dollars, bought earlier, comes back unpaid. Use sum one's quote and margins, still on your screen. Amount to recover, before interest? Pause.
-> 1 S: card "returned bill USD 20,000"; sum 1 answer boxes on screen (TT selling 85.7227) · H: 15 s
+N052c · Two. An export bill of twenty thousand dollars, bought earlier, comes back unpaid. Sum one's quote again: eighty-five point six zero, eighty-five point six two, with sum one's margins. Which rate, and how much to recover, before interest? Pause.
+> 1 S: card "returned bill USD 20,000"; sum 1's four answer boxes on screen, none highlighted · H: 15 s
 
 N052d · T-T selling, eighty-five point seven two two seven. Times twenty thousand. Seventeen lakh, fourteen thousand, four hundred fifty-four rupees.
 > 1 B: box "₹17,14,454.00 (+ interest, charges)" [F7]
@@ -237,7 +237,7 @@ N055 · Buying from the bid, selling from the ask. Bill selling in two steps. Br
 N056 · T-T selling. Undo, flip. That's the map.
 > 1 M: node "which rate for which deal" fills; branch completes
 
-N057 · You can now build all four rates from one quote, pick the rate for eight common deals, and key in a no-options answer. That's the rate side of A-one point seven. If a sum went wrong, rewatch chapter two and press along.
+N057 · You can now build all four rates from one quote, pick the rate for eight common deals, and key in a no-options answer. If a sum went wrong, rewatch chapter two and press along.
 > 1 S: checklist ticks
 
 N058 · Homework. Take any quote you like, and build the four rates. Two minutes, on the calculator.

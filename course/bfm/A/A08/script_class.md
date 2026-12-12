@@ -1,6 +1,6 @@
 # A08 · "Paper you can trust" · CLASS EDITION (script c2, with cue sheet)
 
-- **Status**: **c3 locked**, 2026-11-21: re-review c2 ADOPT (`review_c2.md`), its Lows 1, 3–12 applied (Low 2 left out for length). c2, 2026-11-21: every High and Medium of the three c1 reviews fixed (`review_ack_c1.md`). c1,
+- **Status**: **c4 locked (2026-12-12, batch 1)**: strict Gemini listen-and-adjust 7/7 → 9/9 (`gemini_edits_batch1.md`), every edit checked (give-aways and "real" removed, cues tidied); content review `course/bfm/_batches/review_batch1.md` ADOPT, 0 H / 0 M / 1 L, fixed. Previous version kept as `script_class_c3.md`. Earlier: **c3 locked**, 2026-11-21: re-review c2 ADOPT (`review_c2.md`), its Lows 1, 3–12 applied (Low 2 left out for length). c2, 2026-11-21: every High and Medium of the three c1 reviews fixed (`review_ack_c1.md`). c1,
   2026-11-21. Standard style (`course/spec/lesson_spec.md`): concepts and stories, no sums.
 - **Plan**: `course/bfm/A/plans_A.md` §A08. Course order v4: A07 → **A08** → A09.
 - **Syllabus**: A4.1 (definition), A4.2 (types), A4.3 (operations), A4.5 (parties' liabilities, with A09), A4.7 (risks,
@@ -63,7 +63,7 @@ N011 · Here's the promise in one line. An L-C is the issuing bank's definite pr
 N011a · Comply means the documents meet the L-C's terms. The right description, amounts and dates, on paper.
 > 1 N: "comply = documents meet the LC's terms" [F4]
 
-N012 · U-C-P six hundred is the I-C-C's rule book for L-Cs. Each L-C says it follows it. Under it, every L-C is irrevocable, even if it doesn't say so.
+N012 · U-C-P six hundred is the rule book for L-Cs from the I-C-C, the International Chamber of Commerce. Each L-C says it follows it. Under it, every L-C is irrevocable, even if it doesn't say so.
 > 1 C: card "UCP 600 applies when the LC says so · irrevocable even if silent" [F1, F3]
 
 N012a · Irrevocable means it can't be cancelled or changed without the exporter agreeing. There is no revocable credit.
@@ -86,10 +86,10 @@ N017 · Yes. Documents, not goods. So an L-C is a bank's promise, paid on docume
 
 ## Chapter 2 · The relay
 
-N018 · Now the cast of banks. But first: does an L-C bank look at goods, or documents?
+N018 · Now the cast of banks.
 > 1 S: chapter title "2 · The relay" · H: 3 s
 
-N019 · Documents. Now picture a relay race, with four runners in a row.
+N019 · Picture a relay race, with four runners in a row.
 > 1 S: four figures left to right; three lanes: "L-C →" · "← documents" · "money →"
 
 N020 · On the left, the buyer. He asks his bank to open the L-C. He's the applicant.
@@ -128,7 +128,7 @@ N025e · The buyer. He needs them to take his goods.
 N026 · Now, what if she doesn't trust the issuing bank, or its country? She asks the buyer for a confirmed L-C. The issuing bank then asks an Indian bank to add its own promise.
 > 1 S: a second promise badge pinned on figure 3 [F9]
 
-N027 · The confirming bank's promise is in addition to the issuing bank's. Two banks now promise her. And if it negotiates, it's without recourse: it can't claim the money back from her.
+N027 · The confirming bank's promise is in addition to the issuing bank's. Two banks now promise her. And if it negotiates—buys her documents early—it's without recourse: it can't claim the money back from her.
 > 1 C: card "confirming bank: on the issuing bank's request (Arts. 2, 8) · promise in addition · negotiates without recourse" [F9]
 
 N027a · And if the Indian bank won't confirm? It tells the issuing bank at once. It may still advise the L-C, without its promise.
@@ -140,8 +140,8 @@ N028 · The nominated bank is the bank where she can present documents and get p
 N029 · Negotiation means the nominated bank buys her documents, paying her before the issuing bank pays it back.
 > 1 N: "negotiation = nominated bank buys the documents, pays in advance" [F4]
 
-N030 · Sometimes a third bank pays the nominated bank, for the issuing bank. That's the reimbursing bank. More next class.
-> 1 N: "reimbursing bank → URR 725 (A09)"
+N030 · Sometimes a third bank pays the nominated bank, for the issuing bank. That's the reimbursing bank, more on it next class. And that's the whole cast of banks.
+> 1 N: "reimbursing bank → URR 725 (A09)" · H: 3 s
 
 N031 · Who can change the L-C? Not the buyer and his bank alone. To amend or cancel, three must agree: issuing bank, confirming bank if any, and beneficiary.
 > 1 C: card "amend / cancel: issuing bank + confirming bank (if any) + beneficiary" [F11]
@@ -241,12 +241,12 @@ N048 · The mill's invoice is cheaper. So the trader replaces it with his own in
 > 1 N: "first beneficiary substitutes his invoice → keeps the margin" [F14]
 
 N049 · Or, his own bank opens a second, new L-C for the mill, backed by the Dubai one. That's back-to-back. Two separate credits.
-> 1 C: trap card "transferable = one credit, passed on · back-to-back = two separate credits" [F16]
+> 1 C: trap card "transferable = one credit, passed on · back-to-back = two separate credits" [F16] · H: 3 s
 
 N050 · Last type. A standby L-C. The buyer pays the seller as usual. The bank pays only if he fails, when the seller sends a statement of default.
 > 1 C: card "standby LC = used as a guarantee · paid on a statement of default" [F18]
 
-N050a · So it works like a guarantee. It can follow U-C-P six hundred, or its own rules, I-S-P ninety-eight.
+N050a · So it works like a guarantee. It can follow U-C-P six hundred, or its own rules, I-S-P ninety-eight—the International Standby Practices.
 > 1 N: "standby: UCP 600 or ISP98" [F18]
 
 N051 · Many older notes list special R-B-I conditions for import standbys. Not any more. Under the twenty twenty-six guarantee rules, two things matter.
@@ -278,7 +278,7 @@ N057 · Once. Now, the risks. The biggest for an exporter: documents that don't 
 N058 · Second, the issuing bank or its country may fail, or block payments. That's what confirmation covers.
 > 1 S: row 2 "issuing bank / country risk → exporter's, unless confirmed"
 
-N059 · The goods were bad, so surely the buyer can stop payment? No. Courts stop it only in rare cases: clear fraud the bank knows of, or harm that can't be undone. That's the fraud exception.
+N059 · Third, disputes over bad goods. The goods were bad, so surely the buyer can stop payment? No. Courts stop it only in rare cases: clear fraud the bank knows of, or harm that can't be undone. That's the fraud exception.
 > 1 S: row 3 "fraud exception: narrow (case law) · until shown, applicant and issuing bank bear it" [F22] · 2 N: "legal risk: local law vs UCP → A10"
 
 N060 · Fourth, a red-clause advance that is never repaid. The issuing bank, and its buyer, bear that.
@@ -308,10 +308,10 @@ N065 · Standby. Three. A middleman passes part of one credit to his supplier.
 > 1 N: "standby ✓" · H: 8 s
 
 N066 · Transferable. Now draw the map yourself. First node: the parties.
-> 1 N: "transferable ✓" · 2 M: branch "Trade documents", nodes "LC parties · LC types · LC risks" empty · H: 4 s
+> 1 N: "transferable ✓" · 2 M: branch "Trade documents", nodes "LC parties · LC types · LC risks" empty · H: 6 s
 
 N066a · Applicant, issuing, advising, confirming, nominated, beneficiary. Second node: the types.
-> 1 M: node "LC parties" fills · H: 4 s
+> 1 M: node "LC parties" fills · H: 6 s
 
 N067 · Sight, acceptance, deferred, negotiation; revolving, red, green, transferable, back-to-back, standby. Third node: the risks.
 > 1 M: node "LC types" fills · H: 4 s

@@ -1,6 +1,6 @@
 # A05 · "Today's price for a later date" · CLASS EDITION (script c3, with cue sheet)
 
-- **Status**: **c3 locked, 2026-11-21**: re-review `review_c2.md` ADOPT WITH FIXES (0 H, 2 M, 4 L), all applied; no further re-review needed. If the measured take runs over 15:00, cut in order: merge N014–N015; merge N029b into N029a; drop N019's "one thing" sentence. c2, 2026-11-21: every High and Medium of the three c1 reviews fixed (`review_ack_c1.md`). c1,
+- **Status**: **c4 locked (2026-12-12, batch 1)**: strict Gemini listen-and-adjust 6/7 → 9/8 (`gemini_edits_batch1.md`), every edit checked (give-aways and "real" removed, cues tidied); content review `course/bfm/_batches/review_batch1.md` ADOPT, 0 H / 0 M / 2 L, fixed; N045 now gives both bids so the date choice stays a test. Previous version kept as `script_class_c3.md`. Earlier: **c3 locked, 2026-11-21**: re-review `review_c2.md` ADOPT WITH FIXES (0 H, 2 M, 4 L), all applied; no further re-review needed. If the measured take runs over 15:00, cut in order: merge N014–N015; merge N029b into N029a; drop N019's "one thing" sentence. c2, 2026-11-21: every High and Medium of the three c1 reviews fixed (`review_ack_c1.md`). c1,
   2026-11-21. Standard style (`course/spec/lesson_spec.md`): teaching plus sums.
 - **Plan**: `course/bfm/A/plans_A.md` §A05. Course order v4: A04 → **A05** → A06.
 - **Syllabus**: A1.5 (forwards), A1.6 (FEDAI rules: value dates, option period, transit period), A1.7 (forex
@@ -100,8 +100,11 @@ N023 · How do you tell from the screen? Look at the two point figures. Small th
 N024 · Press along. Spot eighty-five point six zero, eighty-five point six two. Two-month points, zero point three six, zero point three nine.
 > 1 S: quote card "spot 85.60 / 85.62 · 1m 0.18/0.20 · 2m 0.36/0.39 · 3m 0.54/0.58" (illustrative); the card stays up to N047
 
-N025 · Small then big, so add. Bid: eighty-five point six, plus point three six, equals. Eighty-five point nine six. Ask: eighty-five point six two, plus point three nine, equals. Eighty-six point zero one.
-> 1 S: keys 85.60 + 0.36 = · H: 6 s (after "equals") · 2 S: keys 85.62 + 0.39 = · H: 6 s · 3 B: box "2m forward 85.96 / 86.01"
+N025 · Small then big, so add. Bid: eighty-five point six, plus point three six, equals eighty-five point nine six. Ask: eighty-five point six two, plus point three nine, equals.
+> 1 S: keys 85.60 + 0.36 = · 2 S: keys 85.62 + 0.39 = · H: 6 s
+
+N025a · Eighty-six point zero one.
+> 1 B: box "2m forward 85.96 / 86.01"
 
 N026 · Now last class's question. Why is the dollar dearer later? The popular answer: the market expects the rupee to fall.
 > 1 S: thought bubble "the rupee will fall?" · H: 3 s
@@ -127,23 +130,32 @@ N029b · A quarter of four and a half is one point one two five percent. One dol
 N029c · Forward equals spot, times the rupee growth, divided by the dollar growth.
 > 1 C: card "F = S × (1 + ₹ rate × t) ÷ (1 + $ rate × t)" [F11]
 
-N030 · Eighty-five point six, times one point zero one six two five, divided by one point zero one one two five, equals. Eighty-six point zero two three two.
-> 1 S: keys 85.60 × 1.01625 ÷ 1.01125 = · H: 12 s (after "equals") · 2 B: box "3m forward 86.0232" [F11]
+N030 · Eighty-five point six, times one point zero one six two five, divided by one point zero one one two five, equals.
+> 1 S: keys 85.60 × 1.01625 ÷ 1.01125 = · H: 10 s
+
+N030a · Eighty-six point zero two three two.
+> 1 B: box "3m forward 86.0232" [F11]
 
 N031 · Dollar at a premium means the rupee, the higher-interest currency, is at a discount.
-> 1 C: trap card "premium = forecast ✗ · = volatility ✗ · = interest gap ✓" [F10]
+> 1 C: trap card "premium = forecast ✗ · = volatility ✗ · = interest gap ✓" [F10] · H: 2 s
 
 N031a · How big a premium, per year? Forward minus spot, divided by spot. Then times twelve over the months, times a hundred.
 > 1 C: card "annual % = (F − S) ÷ S × 12/months × 100" [F11]
 
-N031b · Eighty-six point zero two three two, minus eighty-five point six. Divided by eighty-five point six, times four, times a hundred, equals. One point nine eight. The gap.
-> 1 S: keys 86.0232 − 85.60 = ÷ 85.60 × 4 × 100 = · H: 8 s (after "equals") · 2 B: box "≈ 1.98% a year ≈ 6.5% − 4.5%"
+N031b · Eighty-six point zero two three two, minus eighty-five point six. Divided by eighty-five point six, times four, times a hundred, equals.
+> 1 S: keys 86.0232 − 85.60 = ÷ 85.60 × 4 × 100 = · H: 8 s
 
-N031c · Exams also run it backwards, with no options. Premium two point four percent a year, two months. Two point four, divided by twelve, times two, equals.
-> 1 S: label "No options · 4 decimals" · card "spot 83.50 · premium 2.4% p.a. · 2 months" (illustrative) · H: 6 s (after "equals")
+N031f · One point nine eight percent. Right around the two percent interest gap.
+> 1 B: box "≈ 1.98% a year ≈ 6.5% − 4.5%" · H: 2 s
 
-N031d · Point four percent. So eighty-three point five, times one point zero zero four, equals. Eighty-three point eight three four zero.
-> 1 S: keys 2.4 ÷ 12 × 2 = · 83.50 × 1.004 = · H: 6 s (after "equals") · 2 B: box "83.8340" · 3 C: trap card "× 1.024 = 85.5040 ✗ (not cut to 2 months)"
+N031c · Exams also run it backwards, with no options. Say spot is eighty-three point five zero, and the premium is two point four percent a year, for two months. Two point four, divided by twelve, times two, equals.
+> 1 S: label "No options · 4 decimals" · card "spot 83.50 · premium 2.4% p.a. · 2 months" (illustrative) · 2 S: keys 2.4 ÷ 12 × 2 = · H: 6 s
+
+N031d · Point four percent. So eighty-three point five, times one point zero zero four, equals.
+> 1 S: keys 83.50 × 1.004 = · H: 6 s
+
+N031g · Eighty-three point eight three four zero.
+> 1 B: box "83.8340" · 2 C: trap card "× 1.024 = 85.5040 ✗ (not cut to 2 months)"
 
 N031e · One condition. The premium follows the interest gap fully only when both currencies are freely convertible. For the rupee, exporters' and importers' demand also moves it.
 > 1 C: card "premium = interest gap exactly → only for freely convertible currencies" [F10] · 2 N: "C01: how dealers trade the gap"
@@ -159,11 +171,8 @@ N034 · The higher-interest one. The pattern to keep: small then big, add; and t
 
 ## Chapter 3 · The option period
 
-N035 · Points again, the other way. Zero point three six, zero point three nine. Add or take away?
-> 1 S: chapter title "3 · The option period" · H: 3 s
-
-N036 · Add. Now, like our importer, a customer often doesn't know the exact day. So he picks a window: the option period.
-> 1 N: "add ✓" · 2 S: calendar strip with a shaded window [F6]
+N035 · Now, like our importer, a customer often doesn't know the exact day. So he picks a window: the option period.
+> 1 S: chapter title "3 · The option period" · 2 S: calendar strip with a shaded window [F6]
 
 N037 · The window is at most one month. The contract states the first and the last date. And the customer chooses the day of delivery inside it.
 > 1 C: card "option period ≤ 1 month · first & last dates in the contract · customer chooses the day" [F6, F7]
@@ -192,8 +201,8 @@ N043 · Eighty-six point zero one, times one point zero zero one two, equals. Ei
 N044 · Round it to four decimals first. Eighty-six point one one three two, times fifty thousand, equals. Forty-three lakh, five thousand, six hundred sixty rupees. Fixed today.
 > 1 S: keys 86.1132 × 50000 = · H: 5 s (after "equals") · 2 B: box "₹43,05,660.00"
 
-N045 · Your turn. An exporter sells the bank dollars, delivery in the third month. T-T buying margin, point zero eight percent. Same points; the card is still up. Pause the video.
-> 1 S: card "bank buys USD · option: 3rd month · TT buying − 0.08%" (illustrative) · H: 20 s
+N045 · Your turn. An exporter sells the bank dollars, delivery in the third month. T-T buying margin, point zero eight percent. Our bids: two months, eighty-five point nine six; three months, eighty-six point one four. Pause the video and work out the rate.
+> 1 S: card "bank buys USD · option: 3rd month · TT buying − 0.08% · bids 2m 85.96 · 3m 86.14" (illustrative) · H: 20 s
 
 N046 · The bank buys at a premium, so only to the first date, the end of month two. Two-month bid, eighty-five point nine six, times point nine nine nine two. Eighty-five point eight nine one two.
 > 1 S: keys 85.96 × 0.9992 = · 2 B: box "85.8912"
@@ -215,7 +224,7 @@ N050 · The last date. The discount is biggest there, so the rate is lowest. The
 N051 · Warm-up for the bill sums. Bank selling, premium. First date or last?
 > 1 S: chapter title "4 · Usance bills" · H: 3 s
 
-N052 · Last. Now, a usance bill: a bill with time to pay. The buyer pays sixty days after sight, after he first sees the bill. The bank buys the bill today.
+N052 · Last. Now, a usance bill: a bill with time to pay. Say an exporter brings a twenty-thousand-dollar bill, payable sixty days after sight—meaning sixty days after the buyer first sees it. The bank buys the bill today.
 > 1 N: "last ✓" · 2 S: an export bill "USD 20,000 · 60 days sight" (illustrative)
 
 N052a · The dollars come in later, so the bank prices them for that later date. That's a forward rate.
@@ -236,11 +245,17 @@ N055 · Down, to two completed months. Rounding up would give more premium than 
 N055a · At a discount, it's the other way. Round up to the next month. A bigger discount gives a lower rate, again in the bank's favour.
 > 1 C: card "bank buys · premium → round down · discount → round up" [F14]
 
-N056 · Two-month bid, eighty-five point nine six. Less the bill buying margin, point one five percent. Times point nine nine eight five, equals. Eighty-five point eight three one one.
-> 1 S: keys 85.96 × 0.9985 = · H: 6 s (after "equals") · 2 B: box "85.8311"
+N056 · Two-month bid, eighty-five point nine six. Less the bill buying margin, point one five percent. Times point nine nine eight five, equals.
+> 1 S: keys 85.96 × 0.9985 = · H: 6 s
 
-N057 · Rounded first: eighty-five point eight three one one, times twenty thousand, equals. Seventeen lakh, sixteen thousand, six hundred twenty-two rupees. And the bank recovers interest for those eighty-five days upfront.
-> 1 S: keys 85.8311 × 20000 = · H: 5 s (after "equals") · 2 B: box "₹17,16,622.00" · 3 N: "interest for transit + usance: recovered upfront" [F13]
+N056a · Eighty-five point eight three one one.
+> 1 B: box "85.8311"
+
+N057 · Rounded first: eighty-five point eight three one one, times twenty thousand dollars, equals.
+> 1 S: keys 85.8311 × 20000 = · H: 5 s
+
+N057a · Seventeen lakh, sixteen thousand, six hundred twenty-two rupees. And the bank recovers interest for those eighty-five days upfront.
+> 1 B: box "₹17,16,622.00" · 2 N: "interest for transit + usance: recovered upfront" [F13]
 
 N058 · One exception. If the bill has a fixed due date, the bank already knows when it's paid. Then the transit period doesn't apply.
 > 1 C: card "fixed due date → no transit period" [F16]
@@ -268,7 +283,7 @@ N064 · Up to a month, priced at the bank's best date. Branch four. A usance bil
 N065 · Usance plus transit, rounded in the bank's favour. That's the map.
 > 1 M: node "usance bill" fills; branch completes · 2 S: checklist ticks
 
-N066 · Homework. Use discount points, zero point two four, zero point two zero, for one month. The bank sells, delivery in the second month. Which date, and what rate?
+N066 · Homework. Take spot eighty-five point six zero, eighty-five point six two, and one-month discount points zero point two four, zero point two zero. The bank sells, delivery in the second month. Which date, and what rate?
 > 1 S: notebook page "spot 85.60 / 85.62 · 1m 0.24 / 0.20 (discount)"; the four-row card faint
 
 N067 · Next class: an exporter's buyer pays two months early. What happens to her forward contract?
