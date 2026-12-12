@@ -3,7 +3,7 @@ repo: CAIIB
 batch: batch5
 lessons: A19c A20 A21 A22
 task_type: listen-and-adjust
-created_ist: 2026-12-13 05:08 IST
+created_ist: 2026-12-13 05:09 IST
 return_folder: CAIIB/_gemini/handoff/batch5/
 ---
 
@@ -88,5 +88,5 @@ the from_gemini link.
 After saving from_gemini and sending the [GEMINI-RESULT] email, save one file in Drive Studio-Queue/pending/ named
 <YYYYMMDD_HHMM>_batch5_notify_claude.json (IST time) with exactly this, filling only the three <...> values:
 ```json
-{"action": "notify_claude", "repo": "CAIIB", "slug": "batch5", "task_type": "listen-and-adjust", "verdict": "<PASS if every lesson passed, else FIX>", "doc_url": "<Drive link of from_gemini>", "summary": "<one plain line>", "issue": 0}
+{"action": "notify_claude", "repo": "CAIIB", "slug": "batch5", "task_type": "listen-and-adjust", "verdict": "<PASS if every lesson passed, else FIX>", "doc_url": "<Drive link of from_gemini>", "summary": "<one plain line>", "issue": 199}
 ```
