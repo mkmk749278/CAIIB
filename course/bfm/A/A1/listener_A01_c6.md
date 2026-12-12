@@ -23,3 +23,10 @@ quote check Four: it tests the bill-selling base, the lesson's main numerical tr
 
 Full agent reply kept in the session record; summary of its STOPS fix: bridge from "we'll study it later", one plain
 example, the labels on screen not in the voice, the importer's mirror left to the quiz.
+
+## c7, same blind Claude listener (2026-12-12)
+clarity: 8 · flow: 7 · exam_prep: 8 · keep_watching: 8 · verdict: FIX. STOPS still on forward cancellation ("the bank
+sells him the dollars he had promised" is a double turn; "forward rate" unexplained). New POLISH: undo rule vs "nothing
+is undone" in the LC case reads as a contradiction; margins never listed together; "interest… on top" for bill buying
+sounds like the rate rises; calculator pauses (10 / 8 s) short; importer quiz item gives the trap away. Numbers and
+rate assignments all correct. Not yet applied: owner deciding the gate (Gemini 9 vs strict Claude 7 on flow).
