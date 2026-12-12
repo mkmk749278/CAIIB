@@ -64,7 +64,7 @@ N006 · Both want their money now, and neither wants the buyer's risk. Can they 
 N007 · Yes. Selling receivables, the money owed to you: for many small ones, factoring. For one big deferred deal, forfaiting.
 > 1 S: the road splits into two lanes: "factoring" (many cards) · "forfaiting" (one bill)
 
-N008 · Remember A-twelve? The bank discounted her bill; if the buyer didn't pay, it came back to her. That's recourse.
+N008 · Remember our export bill discounting class? The bank discounted her bill; if the buyer didn't pay, it came back to her. That's recourse.
 > 1 S: A12's discounted bill; an arrow back to the exporter, label "recourse"
 
 N008a · Forfaiting: with recourse, like that discount? Or without? Keep your answer.
@@ -96,7 +96,7 @@ N014 · With recourse, if a buyer doesn't pay, the factor comes back to the sell
 N015 · Banks may also offer limited recourse. And the bank books its exposure on whoever carries the risk.
 > 1 C: card "with recourse → exposure on the assignor (seller) · without → on the debtor (buyer) · international → on the import factor · limited → per agreement · without-recourse limits: Board-approved" [F5] · 2 B: underline "whoever carries the risk"
 
-N016 · Who may factor? Banks, without registering under the Factoring Regulation Act. N-B-F-C factors, registered with R-B-I.
+N016 · Who may factor? Banks, without registering under the Factoring Regulation Act. And N-B-F-C factors — non-banking financial company factors — registered with R-B-I.
 > 1 C: card "banks: departmentally or via a subsidiary, no FRA registration · NBFC-Factor: RBI CoR under FRA · NBFC-ICC with ₹1,000 cr+ assets may also be registered" [F3]
 
 N017 · An N-B-F-C factor must earn at least half its income from factoring, and keep at least half its assets in it.
@@ -170,7 +170,7 @@ N032 · So the risks leave the exporter: the buyer, the buyer's country, the int
 N033 · Usually: one big deal, about six months to five years or more, up to the full value, at a fixed rate.
 > 1 C: card "usually: one large deal (capital goods, projects) · ~6 months to 5+ years · up to 100 % · fixed rate · market practice, not RBI figures" [F14]
 
-N034 · First note: due in one hundred eighty days. Discount six point four per cent a year, three-sixty-day year. What does Coimbatore receive?
+N034 · First note, for two hundred thousand dollars, due in one hundred eighty days. Discount six point four per cent a year, three-sixty-day year. What does Coimbatore receive?
 > 1 S: sum card "USD 200,000 × 6.4 % × 180 ÷ 360" · H: 10 s
 
 N035 · Discount, six thousand four hundred. It receives a hundred ninety-three thousand six hundred dollars, today, with no risk left.
@@ -245,7 +245,7 @@ N054 · And: preference for P-C-F-C, foreign currency packing credit. Collateral
 > 1 C: card "preference in PCFC · priority for FCNR(B)-funded loans · collateral and ECGC's cover for the bank (ECIB) may be waived" [F18]
 
 N054a · And the rate is no higher than the bank's normal export-credit rate.
-> 1 C: card "rate ≤ bank's general export-credit rate · lower charges · FC credit cards for urgent payments" [F18]
+> 1 C: card "rate ≤ bank's general export-credit rate · lower charges · FC credit cards for urgent payments" [F18] · H: 3 s
 
 N055 · Now, status holders. The government, through D-G-F-T, recognises top exporters by their export performance.
 > 1 C: card "status holder: recognised by DGFT under FTP 2023 · any exporter with an IEC · current + preceding 3 years (gems & jewellery: 2)" [F21]
@@ -272,7 +272,7 @@ N060 · That was the old rule; five per cent for others. Today, the bank may all
 > 1 C: trap card "'status holder self write-off 10 %, others 5 %' ✗ old Export MD · today: AD may allow reduction if satisfied with the reasons ✓ (reg 6)" [F24]
 
 N060a · And where the shipping bill is up to ten lakh rupees, the exporter's own declaration is enough, even if nothing came.
-> 1 N: "shipping bill / invoice ≤ ₹10 lakh → reduction (even non-realisation) on the exporter's declaration" [F24]
+> 1 N: "shipping bill / invoice ≤ ₹10 lakh → reduction (even non-realisation) on the exporter's declaration" [F24] · H: 3 s
 
 N064 · Now, the Hamburg buyer pays. Must our exporter convert every dollar to rupees at once?
 > 1 S: dollars arriving at the counter · H: 3 s
@@ -296,7 +296,7 @@ N068 · Diamond traders have their own: the Diamond Dollar Account. Three years'
 > 1 C: card "DDA: rough / cut & polished diamonds, coloured gemstones, diamond & gold jewellery · track record 3 years in the FEMA text (changed 29 Apr 2025) · 2 years still printed in CF para 338 and older books: if only 2 is offered, pick it · avg turnover ₹3 cr (3 licensing years) · up to 5 DDAs · USD only · current, no interest · CRR/SLR apply" [F32]
 
 N069 · Older books list more: commission to a foreign agent who found the buyer, a cap on reducing invoices, and conditions for refunds.
-> 1 S: four old cards fan out: "agency commission: by remittance or deduction from the invoice · declared on EDF/SOFTEX · after shipment · not on exports for JV/WOS equity" · "cash discount (prepaid usance bill): up to proportionate interest on the unexpired usance" · "other reductions: ≤ 25 % (no cap if > 3 years in exports and outstandings ≤ 5 %) · incentives surrendered" · "refund: by the AD that realised · goods re-imported for poor quality · exporter undertakes to re-import within 3 months of the refund · incentives surrendered · not needed if destroyed / auctioned abroad" · and "RBI's EDF-waiver paragraph (old MD C.1)" [F26–F29] · H: 5 s
+> 1 S: four old cards fan out: "agency commission: by remittance or deduction from the invoice · declared on EDF/SOFTEX · after shipment · not on exports for JV/WOS equity" · "cash discount (prepaid usance bill): up to proportionate interest on the unexpired usance" · "other reductions: ≤ 25 % (no cap if > 3 years in exports and outstandings ≤ 5 %) · incentives surrendered" · "refund: by the AD that realised · goods re-imported for poor quality · exporter undertakes to re-import within 3 months of the refund · incentives surrendered · not needed if destroyed / auctioned abroad" · and "RBI's EDF-waiver paragraph (old MD C.1)" [F26–F29] · H: 2 s
 
 N070 · Since October twenty twenty-six those fixed conditions are gone. The bank's own policy decides, within the new regulations.
 > 1 S: the cards stamp "superseded 1 Oct 2026" · 2 C: card "today: AD's policy & SOP (reg 19): extension · under/over/non-realisation · advances · factoring · reduction: reg 6" [F25]
@@ -324,7 +324,7 @@ N074 · Forfaiting. Two. Twenty buyers, ninety days, someone to chase them. Whic
 N075 · Factoring. Three. An exporter on E-C-G-C's Specific Approval List. Gold Card?
 > 1 N: "factoring ✓" · H: 6 s
 
-N076 · No. Now lay out the toolkit yourself, before it appears. First node: factoring.
+N076 · No. Now lay out the toolkit yourself from memory. First node: factoring.
 > 1 N: "no ✓" · 2 M: branch "Exporters", nodes "factoring · forfaiting · Gold Card · status holders · EEFC & accounts" empty (amber) · H: 4 s
 
 N077 · Assignor, debtor, factor; recourse decides the risk; banks and N-B-F-C factors; T-REDS for small sellers. Second: forfaiting.
@@ -333,7 +333,7 @@ N077 · Assignor, debtor, factor; recourse decides the risk; banks and N-B-F-C f
 N078 · One big deal, avalised notes, without recourse; commitment fee and discount. Third: Gold Card.
 > 1 M: node "forfaiting" fills · H: 4 s
 
-N079 · Three-year limits, standby at least twenty per cent, no S-A-L, overdues not above ten per cent. Fourth: status holders.
+N079 · Three-year limits, standby at least twenty per cent, not on E-C-G-C's Specific Approval List, overdues not above ten per cent. Fourth: status holders.
 > 1 M: node "Gold Card" fills · H: 4 s
 
 N080 · D-G-F-T, five stars, three to eight hundred million. Fifth: accounts.
@@ -342,7 +342,7 @@ N080 · D-G-F-T, five stars, three to eight hundred million. Fifth: accounts.
 N081 · E-E-F-C: no interest, no loans; D-D-A for diamonds. That's the map.
 > 1 M: node "EEFC & accounts" fills; branch completes
 
-N082 · Homework. A third note, due in five hundred forty days, same rate. What does Coimbatore receive?
+N082 · Homework. A third note for two hundred thousand dollars, due in five hundred forty days, at six point four per cent. What does Coimbatore receive?
 > 1 S: notebook page; sum card "USD 200,000 · 540 days · 6.4 % · 360-day year"
 
 N083 · Next class: no one bought the bill, and the buyer's country shuts its doors. Who pays then? E-C-G-C.
