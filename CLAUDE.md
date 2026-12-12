@@ -60,13 +60,18 @@ Never a new loose doc.
   every listener round is Gemini's, not a Claude agent: `tools/voice/narration_text.py <ID> --prompt` →
   `tools/gemini/handoff.py push <ID> <ver> --pr <open PR>` → send the printed `[GEMINI-HANDOFF] CAIIB <ID> <ver> …` email
   with the Gmail connector to the owner's own Gmail (version in the subject: Gmail threads same-subject mails and Gemini
-  wakes only on a new thread) → `subscribe_pr_activity` on the PR + one `send_later` check-in ~15 min. Gemini saves
+  wakes only on a new thread; send it 20+ min after Gemini's last run: mails 6 and 12 min after a run were ignored, 2026-12-12; no run in 15 min → resend with "r2" in the subject) → `subscribe_pr_activity` on the PR + one `send_later` check-in ~15 min. Gemini saves
   `from_gemini` in Drive `_gemini/handoff/<ID>/` and queues `notify_claude`; the phone's studio worker (repo list now
   includes CAIIB) comments `@claude [GEMINI-RESULT]` on the PR, which wakes the session → `handoff.py pull <ID> <ver>` →
-  `gemini_listener_<ver>.md` → fix. Gate: Gemini clarity and flow 8+, then **one** Claude content review (facts, diff
-  against the last reviewed version) before lock. **A00 c14.2 LOCKED (2026-12-12)** this way: Gemini c14 9 / 8 / 9 / 9,
-  `review_c14.md` fixed; voice page 3 parts in the A+C artifact. **Next: A01** (from c5: `listener_A01_c5.md` points),
-  then A02 (from `script_class_c5_draft.md`; its N002 answers A01's closing question).
+  `gemini_listener_<ver>.md` → fix. Gate: Gemini clarity and flow 8+ **and no STOPS point**, then **one** Claude content
+  review (facts, diff against the last reviewed version) before lock. **Gemini is told to be strict (owner, 2026-12-12:
+  "go with Gemini but instruct more")**: a blind Claude listener scored A01 c6 at 8 / 7 where the old Gemini prompt gave
+  9 / 9; `handoff.py` now carries score anchors, "any STOPS caps the score at 7" and a ten-fault checklist, and the strict
+  Gemini then failed c8 at 7 / 7 (`listener_A01_c6.md`). **A00 c14.2 LOCKED (2026-12-12)**: Gemini c14 9 / 8 / 9 / 9,
+  `review_c14.md` fixed; voice page 3 parts in the A+C artifact. **A01 c9.2 LOCKED (2026-12-12)**: strict Gemini c9
+  9 / 8 / 9 / 9, `review_c9.md` 0 H / 0 M fixed; voice page 2 parts in the A+C artifact (voice only after A02 c5 locks:
+  A01 N082 leads into A02 c5 N002). **Next: A02** (from `script_class_c5_draft.md`: add RTGS, NEFT, SFMS, IDRBT full
+  forms; its N002 answers A01's closing question about the Nostro).
 - **HANDOFF (2026-12-08, second session; branch `ccr-bbf94300-kg7f3z`). Resume here.**
   - **C07 c11.2 and C07b c8.1 LOCKED (2026-12-08).** Owner's Gemini: C07 c9 6 / 4.5 → c11.1 7 / 6; C07b c5 6 / 5 → c7.1
     6 / 5 ("each fact with its own bucket"). Owner chose exam cards (lesson_spec "Heard, not read"), then "fold C07b, then
