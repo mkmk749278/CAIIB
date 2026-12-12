@@ -1,6 +1,6 @@
 # A15b · "Who covers the lender?" · CLASS EDITION (script c3, with cue sheet)
 
-- **Status**: **c4 (2026-12-06, exam test v1 Q87)**: N042 claim clock corrected to "within six months of the Report of Default" (ECGC WT-PC / WT-PS pages; WT-PS cover cl. 12(c), proviso (d)); card, F40; `c4_changes.md`. Earlier **c4 locked**, 2026-12-02: IIBF-book check (`research/bfm/depth/book_check_A7.md`): old 'WTPS 90–95 %' on the ECIB trap card (S2); cue sheet only, spoken lines and voice page unchanged. **c3**, 2026-11-22: re-review c2 ADOPT (0 H, 0 M, 7 L); Lows applied (ack at the end of
+- **Status**: **c5 locked (2026-12-12, batch 3)**: strict Gemini listen-and-adjust 7/6 → 9/9 (`gemini_edits_batch3.md`), every edit checked; content review `course/bfm/_batches/review_batch3.md` 1 H / 0 M / 1 L, fixed (N019a: no cover on an associate buyer without a policy; Gemini's edit had said 60 %). Previous version kept as `script_class_c4.md`. Earlier: **c4 (2026-12-06, exam test v1 Q87)**: N042 claim clock corrected to "within six months of the Report of Default" (ECGC WT-PC / WT-PS pages; WT-PS cover cl. 12(c), proviso (d)); card, F40; `c4_changes.md`. Earlier **c4 locked**, 2026-12-02: IIBF-book check (`research/bfm/depth/book_check_A7.md`): old 'WTPS 90–95 %' on the ECIB trap card (S2); cue sheet only, spoken lines and voice page unchanged. **c3**, 2026-11-22: re-review c2 ADOPT (0 H, 0 M, 7 L); Lows applied (ack at the end of
   `review_c2.md`). c2: every High and Medium of the three c1 reviews fixed, most Lows applied
   (`review_ack_c1.md`). c1, 2026-11-22. Standard style (`course/spec/lesson_spec.md`): one question per idea, one pause
   check per chapter, at most one light line per chapter, plain words; 12–15 min.
@@ -110,7 +110,7 @@ N018 · How much does a cover pay? Guess for the individual packing credit cover
 N019 · Two-thirds. Sixty-six and two-thirds per cent.
 > 1 C: cover table opens at the screen edge and stays: "IN-PC 66⅔ %" [F7] · 2 B: box "66⅔ %"
 
-N019a · Individual post-shipment: seventy-five per cent, if she holds her own whole-turnover policy and the buyer isn't her associate.
+N019a · Individual post-shipment: seventy-five per cent, if she holds her own whole-turnover policy and the buyer isn't her associate. Otherwise sixty per cent, and nothing at all on an associate buyer if she has no policy.
 > 1 C: cover table adds "IN-PS 75 % (policyholder, non-associate) · 60 % otherwise; no cover on associates without a policy" [F8] · 2 B: circle "her own policy"
 
 N020 · Whole-turnover covers move in a band, set by the bank's own claims record. The bands stay on the card.
@@ -169,7 +169,7 @@ N034 · Her premium is paid in advance, on her projected exports, into a deposit
 N035 · Each buyer needs a credit limit from E-C-G-C. Commercial risk on that buyer is covered only up to that limit.
 > 1 C: card "credit limit per buyer = ECGC's cap on commercial risk · small discretionary limits without applying" [F21, F22]
 
-N036 · Want to give a buyer more time, or switch D-P to D-A? Ask E-C-G-C first. Without prior approval, that bill isn't covered.
+N036 · Want to give a buyer more time, or switch from D-P, documents against payment, to D-A, documents against acceptance? Ask E-C-G-C first. Without prior approval, that bill isn't covered.
 > 1 C: card "prior approval before: a longer due date · DP → DA · a compromise" [F24, F36] · 2 B: underline "first"
 
 N037 · Every month, by the fifteenth, she declares her shipments, and her bills thirty days overdue.
@@ -178,8 +178,8 @@ N037 · Every month, by the fifteenth, she declares her shipments, and her bills
 N038 · Her bank declares its advances monthly too, with premium: by the tenth for individual covers, by the end of the next month for whole turnover.
 > 1 S: clock faces "10th (individual covers)" · "end of next month (WT)" [F31]
 
-N039 · Before some steps, the bank needs E-C-G-C's approval: packing credit beyond three hundred sixty days, a compromise, restructuring, or a sale to an A-R-C.
-> 1 C: card "bank's prior approval: PC beyond 360 days · PS beyond 180 · compromise · restructuring · sale to an ARC (asset reconstruction company)" [F33]
+N039 · Before some steps, the bank needs E-C-G-C's approval: packing credit beyond three hundred sixty days, a compromise, restructuring, or a sale to an A-R-C, an Asset Reconstruction Company.
+> 1 C: card "bank's prior approval: PC beyond 360 days · PS beyond 180 · compromise · restructuring · sale to an ARC (asset reconstruction company)" [F33] · H: 3 s
 
 N040 · Now the bank's clock. Her packing credit falls due, and she doesn't pay. When must the bank report the default?
 > 1 S: clock face, due date marked · H: 3 s
@@ -246,7 +246,7 @@ N055a · [seriously] The order is everything: report on time, recall, then claim
 
 ## Chapter 3 · EXIM Bank
 
-N056 · Now the bank behind our exports. A recall: how are recoveries after a claim shared?
+N056 · Now the bank behind our exports. Quick recap: how are recoveries after a claim shared?
 > 1 S: chapter title "3 · EXIM Bank" · H: 3 s
 
 N057 · In the same ratio as the loss. Now, insurance is one leg. Who lends for exports where ordinary banks hesitate? EXIM Bank.
@@ -276,11 +276,11 @@ N063 · Many are Government of India lines, under a scheme called IDEAS. At leas
 N064 · Next, buyer's credit: a loan to one overseas buyer, so he pays our exporter in cash, with no recourse to her.
 > 1 C: card "Buyer's Credit: loan to an overseas buyer of Indian goods · exporter paid, no recourse" [F54]
 
-N065 · Careful. This isn't the import buyer's credit from A-thirteen, where an Indian importer borrows abroad. Same name, opposite direction.
+N065 · Careful. This isn't the import buyer's credit from our imports class, where an Indian importer borrows abroad. Same name, opposite direction.
 > 1 C: trap card "EXIM buyer's credit: TO a foreign buyer · import buyer's credit (A13): Indian importer borrows FROM abroad" [F54] · 2 B: circle "opposite direction"
 
 N066 · For big projects, EXIM Bank gives buyer's credit to foreign governments, backed by the National Export Insurance Account, N-E-I-A, run by E-C-G-C.
-> 1 C: card "BC-NEIA (since Apr 2011): EXIM lends to foreign governments or government-owned entities · NEIA cover · generally ≤ 85 % of contract" [F43, F44]
+> 1 C: card "BC-NEIA (since Apr 2011): EXIM lends to foreign governments or government-owned entities · NEIA cover · generally ≤ 85 % of contract" [F43, F44] · H: 3 s
 
 N067 · At home, it gives exporters packing and post-shipment credit, term loans to export units, and loans to invest in joint ventures abroad.
 > 1 C: card "pre- and post-shipment credit · term loans to export units · Overseas Investment Finance" [F52, F55, F56]

@@ -1,6 +1,6 @@
 # A13 · "The importer's side of the counter" · CLASS EDITION (script c3, with cue sheet)
 
-- **Status**: **c3 locked**, 2026-11-22: re-review c2 ADOPT (0 H, 0 M, 7 L), Lows applied (`review_c2.md`). c2: every High and Medium of the three c1 reviews fixed (`review_ack_c1.md`). c1,
+- **Status**: **c4 locked (2026-12-12, batch 3)**: strict Gemini listen-and-adjust 7/7 → 9/9 (`gemini_edits_batch3.md`), every edit checked; content review `course/bfm/_batches/review_batch3.md` ADOPT, 0 H / 0 M / 2 L, fixed (N063 split; EDI kept spelled). Previous version kept as `script_class_c3.md`. Earlier: **c3 locked**, 2026-11-22: re-review c2 ADOPT (0 H, 0 M, 7 L), Lows applied (`review_c2.md`). c2: every High and Medium of the three c1 reviews fixed (`review_ack_c1.md`). c1,
   2026-11-22. Standard style (`course/spec/lesson_spec.md`): one question per idea, one pause check per chapter, at most
   one light line per chapter, plain words; 12–15 min.
 - **Plan**: `course/bfm/A/plans_A.md` §A13. Course order v4: A12 → **A13** → A14.
@@ -72,7 +72,7 @@ N007a · The supplier says, pay me in two years. A bank in Frankfurt says, we'll
 N008 · Same thing? Some say yes, both are credit. Others say both are E-C-B, external commercial borrowing, a company's foreign loan.
 > 1 S: three buttons "same thing" · "both ECB" · "different" · 2 N: "ECB = external commercial borrowing: a company's foreign loan, own rules (A19)" · H: 3 s
 
-N008a · Keep your answer; chapter three settles it.
+N008a · Keep your answer; we'll settle it when we get to trade credit.
 > 1 G: the three buttons
 
 ## Chapter 1 · The rules for paying
@@ -145,7 +145,7 @@ N022 · No. The shift to remember: the old fixed numbers are gone; the contract 
 N023 · Now the routes and the rates. First, a payment to a supplier in Sri Lanka goes through which route?
 > 1 S: chapter title "2 · Retiring the bill" · H: 3 s
 
-N024 · The A-C-U. Now the spare coils. They come under a sight L-C, and the bill is fifty thousand dollars.
+N024 · The A-C-U. Now suppose the hospital also imports spare coils for that M-R-I machine. They come under a sight L-C, and the bill is fifty thousand dollars.
 > 1 S: bill card "USD 50,000 · sight · under the hospital's LC · illustrative"
 
 N024a · The bank pays abroad; the hospital pays the bank. That's retiring the bill.
@@ -160,7 +160,7 @@ N026 · The bill selling rate. Or, if the hospital booked a forward contract, th
 N027 · Interbank, eighty-five eighty, eighty-five eighty-two. The bank sells, so start from the higher one. T-T selling margin, point one two per cent. Work it out.
 > 1 S: sum card "USD/INR 85.80 / 85.82 · TT selling +0.12% · bill selling +0.15% more · illustrative" · H: 8 s
 
-N028 · Eighty-five eighty-two times one point zero zero one two. Keep the full figure. Now times one point zero zero one five, for bill selling.
+N028 · Eighty-five eighty-two times one point zero zero one two. Keep the full figure. Now add the bill selling margin of point one five per cent: multiply by one point zero zero one five.
 > 1 S: keys "85.82 × 1.0012 = 85.922984" · H: 8 s
 
 N029 · Eighty-six point zero five one nine. That's the bill selling rate.
@@ -190,7 +190,7 @@ N036 · It crystallises: turns the dollar debt into a rupee debt. On which day? 
 N036a · Older books gave the tenth day after the documents arrive; a holiday moved it on. In the exam, the question gives you the day.
 > 1 C: trap card "'FEDAI: 10th day after receipt of documents' ✗ old rule (holiday → next working day) · today: the bank's stated policy ✓ · export bills (A12): old 30th day" [Leads] · 2 B: circle "the question gives the day"
 
-N037 · Which rate? In A-twelve, the export bill flipped to T-T selling. Here?
+N037 · Which rate? In the last class, the export bill flipped to T-T selling. Here?
 > 1 S: A12's card "export: buy → crystallise at TT selling" beside a blank card · H: 3 s
 
 N038 · No flip. The bank was already selling. So it's the same as retirement: bill selling, or the forward rate.
@@ -240,7 +240,7 @@ N048 · So our opening question. Different things, both trade credit. And not an
 N049 · Who may lend? For suppliers' credit, the supplier abroad. For buyers' credit?
 > 1 S: lender card, blank · H: 3 s
 
-N050 · Banks and institutions abroad, foreign equity holders, and institutions in an I-F-S-C, like GIFT City.
+N050 · Banks and institutions abroad, foreign equity holders, and institutions in an I-F-S-C, an International Financial Services Centre, like GIFT City.
 > 1 C: card "buyers' credit lenders: overseas banks, FIs, foreign equity holders, FIs in IFSC (e.g. GIFT City)" [F17]
 
 N050a · Overseas branches of Indian banks too, but only in foreign currency. And trade credit can be in rupees.
@@ -261,7 +261,7 @@ N053 · How much, per import? Fifty million dollars. A hundred and fifty million
 N054 · The cost is capped, all in: interest plus fees. Foreign-currency credit: a benchmark rate plus three hundred basis points, three per cent.
 > 1 C: card "all-in-cost ceiling a year: FCY = benchmark (6-month ARR for the currency) + 300 bps · INR = G-sec yield of the same maturity + 250 bps" [F19]
 
-N054a · For rupee credit, the benchmark is the government bond yield, plus two hundred fifty basis points.
+N054a · For rupee credit, the benchmark is the government bond yield, plus two hundred fifty basis points, two point five per cent.
 > 1 N: "1 bp = 0.01% · 300 bps = 3%"
 
 N055 · Benchmark four point two per cent, illustrative. The highest the Frankfurt bank may charge, all in?
@@ -296,10 +296,10 @@ N061 · Three. Now, money has left India. How does the bank know the machine rea
 N062 · The bill of entry: the importer's declaration to Customs when goods land. That's the proof of import.
 > 1 C: card "bill of entry = importer's declaration to Customs (home consumption or warehousing) = evidence of import" [F24]
 
-N063 · I-D-P-M-S, the import twin of E-D-P-M-S, puts payments on one pan, bills of entry on the other.
+N063 · I-D-P-M-S is the Import Data Processing and Monitoring System. It's the import twin of E-D-P-M-S. It puts payments on one pan, bills of entry on the other.
 > 1 S: two-pan scale "outward remittances | bills of entry" · 2 C: card "IDPMS = Import Data Processing and Monitoring System (2016) · twin of EDPMS (A11) · replaced the old BEF statement (after Dec 2017)" [F25]
 
-N063a · From an E-D-I port, Customs sends the bill of entry in. From a non-E-D-I port, the bank enters it within five working days.
+N063a · From an E-D-I port — one linked electronically to Customs — Customs sends the bill of entry in. From a non-E-D-I port, the bank enters it within five working days.
 > 1 N: "EDI port → automatic · non-EDI → AD enters within 5 working days of receipt of documents (reg 18(1)(c))" [F24]
 
 N064 · The bank debits the hospital only once it's sure the deal is genuine. The entry stays open until payment and bill of entry match.
@@ -315,7 +315,7 @@ N067 · Some of you learnt: proof of import within three months of payment. Stil
 > 1 S: card "3 months?" · H: 3 s
 
 N067a · No. That was the old Direction. Today, I-D-P-M-S matching and the bank's follow-up.
-> 1 C: trap card "'evidence of import within 3 months, then 3 months' follow-up' ✗ old Import MD · today: IDPMS matching, AD follow-up ✓" [F28]
+> 1 C: trap card "'evidence of import within 3 months, then 3 months' follow-up' ✗ old Import MD · today: IDPMS matching, AD follow-up ✓" [F28] · H: 3 s
 
 N068 · Last, merchanting. An Indian trader buys in Dubai and sells to Kenya; the goods never touch India.
 > 1 S: map: Dubai → Kenya, India off the route; money out to Dubai, money in from Kenya · "illustrative"
@@ -358,7 +358,7 @@ N077 · Supplier or bank; three years, or a year or the cycle; benchmark plus th
 N078 · Bill of entry matched to payment; ten lakh declaration. That's the map.
 > 1 M: node "IDPMS" fills; branch completes
 
-N079 · Homework. On crystallisation day, bill selling is eighty-six point two. Work out the rupee debt, and thirty days' interest.
+N079 · Homework. On crystallisation day, bill selling is eighty-six point two. On the fifty-thousand-dollar bill, work out the rupee debt, and thirty days' interest at ten point nine five per cent.
 > 1 S: notebook page; the sum card with "₹86.20 · 30 days · 10.95%"
 
 N080 · Next class, our exporter sells her bills outright. Factoring and forfaiting. Who carries the risk then?

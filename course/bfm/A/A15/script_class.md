@@ -1,6 +1,6 @@
 # A15 · "When the money doesn't come" · CLASS EDITION (script c3, with cue sheet)
 
-- **Status**: **c4 locked**, 2026-12-06: IIBF-book check (`c4_changes.md`: cue-only trap note on N058a, Exchange Fluctuation Risk Cover not offered; voice page unchanged). **c3 locked**, 2026-11-22: re-review c2 ADOPT WITH FIXES (0 H, 1 M, 9 L); M1 and the Lows applied
+- **Status**: **c5 locked (2026-12-12, batch 3)**: strict Gemini listen-and-adjust 7/7 → 9/9 (`gemini_edits_batch3.md`), every edit checked; content review `course/bfm/_batches/review_batch3.md` ADOPT, 0 H / 0 M / 1 L (DA kept spelled). Previous version kept as `script_class_c4.md`. Earlier: **c4 locked**, 2026-12-06: IIBF-book check (`c4_changes.md`: cue-only trap note on N058a, Exchange Fluctuation Risk Cover not offered; voice page unchanged). **c3 locked**, 2026-11-22: re-review c2 ADOPT WITH FIXES (0 H, 1 M, 9 L); M1 and the Lows applied
   (ack at the end of `review_c2.md`). c2: every High and Medium of the three c1 reviews fixed (`review_ack_c1.md`). c1, 2026-11-22. Standard style (`course/spec/lesson_spec.md`): one question per idea, one pause check per
   chapter, at most one light line per chapter, plain words; 12–15 min.
 - **Plan**: `course/bfm/A/plans_A.md` §A15 (v4 split: A15 = A7.1–A7.5; A15b = bank covers, claims, EXIM Bank).
@@ -53,7 +53,7 @@ N002 · First, homework. The third note, five hundred forty days, six point four
 N003 · Discount, nineteen thousand two hundred. It receives a hundred eighty thousand eight hundred dollars.
 > 1 S: keys "200000 × 6.4 % = × 540 = ÷ 360 = 19200 · 200000 − 19200 = 180800" · 2 N: "homework ✓"
 
-N004 · Now our Tiruppur exporter again. She ships eighty thousand dollars of shirts to a buyer in Country Z, documents against acceptance, ninety days.
+N004 · Now our Tiruppur exporter again. She ships eighty thousand dollars of shirts to a buyer in Country Z, documents against acceptance, or D-A, ninety days.
 > 1 S: the export road; a ship; card "USD 80,000 · D/A 90 days · Country Z · illustrative"
 
 N005 · The buyer accepts the bill. Sixty days later, Country Z's government stops all payments abroad.
@@ -156,7 +156,7 @@ N032 · On today's lists, the U-S and the U-K are A-one, the U-A-E A-two, and Af
 N034 · Now the bank's side. Her bank has loans and bills in Country Z too. What does R-B-I ask of the bank?
 > 1 S: the bank building beside the road; a thread to Country Z · H: 3 s
 
-N035 · R-B-I treats country risk as part of credit risk. So the bank needs a Board-approved country risk policy, with exit plans.
+N035 · R-B-I treats country risk as part of credit risk. Three requirements. First, the bank needs a Board-approved country risk policy, with exit plans.
 > 1 C: card "country risk management: part of the credit risk policy (Credit Risk Management Directions, ch. VI) · Board-approved · contingency and exit plans · KYC not diluted by collateral or short maturities · Board / RMC reviews exposures and exits" [F10]
 
 N035a · For watching a country, count everything: funded, like loans; non-funded, like L-Cs and guarantees. From Indian and foreign branches.
@@ -175,7 +175,7 @@ N039 · B-two, twenty. C-one, twenty-five. C-two and D, one hundred per cent.
 > 1 S: column completes "B2 20 · C1 25 · C2 100 · D 100" [F13] · 2 B: box "C2, D = 100 %"
 
 N040 · Short-term exposure, under a hundred eighty days? The bank may hold just twenty-five per cent of that provision. And nothing on India itself.
-> 1 C: card "short-term (< 180 days): may, say 25 % of the requirement (bank's choice) · no provision on India (home country) · foreign branches: host-country exposure included · in addition to the asset-classification provision (standard or NPA) · doubtful / loss: total ≤ 100 % of outstanding" [F13]
+> 1 C: card "short-term (< 180 days): may, say 25 % of the requirement (bank's choice) · no provision on India (home country) · foreign branches: host-country exposure included · in addition to the asset-classification provision (standard or NPA) · doubtful / loss: total ≤ 100 % of outstanding" [F13] · H: 3 s
 
 N041 · Careful with the words. Until late twenty twenty-five, R-B-I used other words for the same letters. B-two was "high", C-one "very high".
 > 1 C: trap card, two rows: "old words (RBI to Nov 2025): A1 insignificant · A2 low · B1 moderate · B2 high · C1 very high · C2 restricted · D off-credit" · "today: … B1 moderately low · B2 moderate · C1 moderately high · C2 high · D very high" [F14]
@@ -261,7 +261,7 @@ N058a · Not covered: quality disputes, the exporter's own fault, exchange-rate 
 > 1 C: card "NOT covered: commercial / quality disputes (unless a court decree abroad) · exporter's own default · exchange fluctuation · goods' loss or damage · agent's or collecting bank's default · buyer's failure to get import or exchange permits" [F19] · 2 N (c4, cue only): "old 'Exchange Fluctuation Risk Cover' (book) ✗ · not on ECGC's 2026 list · hedge with a forward ✓" [F37]
 
 N058b · And two sly ones. The buyer fails to get his own import permit: not covered. The collecting bank or agent defaults: not covered.
-> 1 C: trap card "new import ban by the government ✓ covered · buyer fails to get his own permit ✗ · collecting bank / agent defaults ✗" [F18, F19]
+> 1 C: trap card "new import ban by the government ✓ covered · buyer fails to get his own permit ✗ · collecting bank / agent defaults ✗" [F18, F19] · H: 3 s
 
 N059 · Now the standard policy: the Shipments Comprehensive Risks Policy, S-C-R. For exports above five crore rupees a year, on short credit.
 > 1 S: the policy shelf; first box "SCR · the Standard Policy" · 2 C: card "SCR: export turnover > ₹5 cr · short-term credit, normally ≤ 180 days · whole turnover: all shipments (LC-backed or associates may be excluded) · 12 months · commercial + political + LC bank" [F28]
@@ -297,7 +297,7 @@ N065a · And richer cover: ninety-five per cent for commercial losses, a hundred
 > 1 C: card "SEP (ECGC FAQ): 95 % commercial · 100 % political · standard policy: 90 % both" [F29] · 2 B: circle "100 % political, SEP only"
 
 N066 · Very small exporters, up to one crore: M-E-P, the micro exporters' policy. Large ones, twenty lakh premium or more: the Export Turnover Policy.
-> 1 S: shelf boxes "MEP (ECGC's menu: 'SME policy'): ≤ ₹100 lakh, 90 %" · "ETP: premium ≥ ₹20 lakh a year, whole turnover, 90 %" [F30, F33]
+> 1 S: shelf boxes "MEP (ECGC's menu: 'SME policy'): ≤ ₹100 lakh, 90 %" · "ETP: premium ≥ ₹20 lakh a year, whole turnover, 90 %" [F30, F33] · H: 3 s
 
 N067 · Just one shipment? The Specific Shipment Policy, S-S-P. Just chosen buyers? The Export Specific Buyers Policy, B-W-P, buyer-wise. Both pay eighty per cent.
 > 1 S: shelf boxes "SSP: pick a contract or shipment, 80 %" · "BWP (Export Specific Buyers): chosen buyer(s), per shipment, 12 months, 80 %" [F31, F32]

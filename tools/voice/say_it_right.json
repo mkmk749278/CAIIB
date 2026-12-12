@@ -72,7 +72,11 @@
     "CIRP",
     "NARCL",
     "NIM",
-    "IRR"
+    "IRR",
+    "EDI",
+    "DA",
+    "DP",
+    "HUF"
   ],
   "stretch": {
     "_about": "Owner, 2026-12-09 (PLAYBOOK §5b expressive cues): a word marked with a caret in script_class.md (Okay^, But^) is stretched in the voice text only; script, board, captions and timeline keep the plain word. Only these words may carry the mark.",
