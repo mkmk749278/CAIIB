@@ -69,19 +69,19 @@ N012 · Press along. A different exporter: a purchase contract, a lakh of dollar
 > 1 S: data card "purchase contract USD 1,00,000 @ 86.05 · spot 86.38 / 86.40 · TT selling +0.12%" (illustrative)
 
 N013 · T-T selling, from the ask, with our point one two percent margin. Eighty-six point four, times one point zero zero one two, equals.
-> 1 S: keys 86.40 × 1.0012 = (after "equals") · 2 B: box "TT selling 86.5037" · 3 N: "round to 4 places, then re-key" · H: 6 s
+> 1 S: keys 86.40 × 1.0012 = · H: 6 s
 
 N013a · Eighty-six point five zero three seven. Rounded to four places; key that in fresh.
-> 1 N: (cue to write: Gemini line)
+> 1 B: box "TT selling 86.5037" · 2 N: "round to 4 places, then re-key"
 
 N014 · The bank bought at eighty-six point zero five. It sells back at eighty-six point five zero three seven. Who pays the difference?
 > 1 S: two figures side by side "bought 86.05 · sells back 86.5037" · H: 3 s
 
 N015 · The exporter. Eighty-six point five zero three seven, minus eighty-six point zero five, times a lakh, equals.
-> 1 S: keys 86.5037 − 86.05 = × 100000 = (after "equals") · 2 B: box "exporter pays ₹45,370.00" · H: 6 s
+> 1 S: keys 86.5037 − 86.05 = × 100000 = · H: 6 s
 
 N015b · Forty-five thousand, three hundred seventy rupees.
-> 1 N: (cue to write: Gemini line)
+> 1 B: box "exporter pays ₹45,370.00"
 
 N015a · Why him? He must buy the dollars back dearer than he sold them. So the rule. Purchase contract: cancellation rate above the contract rate, the customer pays. Below it, the bank pays him.
 > 1 C: card "purchase contract: cancel rate > contract → customer pays · < contract → bank pays" [F7, F16]
@@ -137,10 +137,10 @@ N030 · In the market, the bank sells at the bid, eighty-five point seven zero. 
 > 1 B: boxes "sell spot 85.70 (bid)" · "buy 2m forward 86.11 (ask)"
 
 N031 · Eighty-six point one one, minus eighty-five point seven, times a lakh, equals.
-> 1 S: keys 85.72 + 0.39 = − 85.70 = × 100000 = (after "equals") · 2 B: box "swap cost ₹41,000.00" · H: 6 s
+> 1 S: keys 85.72 + 0.39 = − 85.70 = × 100000 = · H: 6 s
 
 N031a · Forty-one thousand rupees of swap cost.
-> 1 N: (cue to write: Gemini line)
+> 1 B: box "swap cost ₹41,000.00"
 
 N032 · One more piece. The bank pays her eighty-six point zero five today. But it got only eighty-five point seven zero from the spot sale. That thirty-five paise gap, on one lakh dollars, is thirty-five thousand rupees of outlay: the bank's own money, paid out until the original date.
 > 1 C: card "outlay = money the bank pays from its own pocket" [F4] · 2 B: box "outlay = 86.05 − 85.70 = 0.35 × 1,00,000 = ₹35,000"
@@ -175,7 +175,7 @@ N039 · Yes. In all cases. Remember it as a swap in disguise: swap cost or gain,
 ## Chapter 3 · Extension and the 2026 rules
 
 N040 · Now, the opposite problem. The buyer will pay late. The customer wants more time: a rollover, carrying the contract on to a later date.
-> 1 S: chapter title "3 · Extension" · H: 3 s
+> 1 S: chapter title "3 · Extension" · 2 S: calendar strip, the due date sliding later
 
 N042 · F-E-D-A-I's rule: settle the old contract at today's rate, and start a new one at the current rate. The request must come on or before maturity.
 > 1 C: card "FEDAI 6.3: cancel at today's rate + new contract at the current rate · request on or before maturity" [F5]
@@ -187,7 +187,7 @@ N042b · Step one: settle at T-T buying, eighty-five point seven three one four.
 > 1 B: box "settle: pays ₹23,430.00"
 
 N042c · Step two: a new one-month contract at today's forward T-T selling. Take the ask eighty-five point eight two, add a one-month premium of point two zero, and add the point one two percent margin: eighty-five point eight two, plus point two, times one point zero zero one two, equals.
-> 1 S: keys 85.82 + 0.20 = × 1.0012 = (after "equals") · H: 6 s
+> 1 S: keys 85.82 + 0.20 = × 1.0012 = · H: 6 s
 
 N042d · Eighty-six point one two three two. Not his old eighty-six point two zero. A rollover is always at the current rate.
 > 1 B: box "new contract 86.1232" · 2 C: trap card "rollover at the old rate 86.20 ✗ · current rate 86.1232 ✓" [F5]
@@ -231,7 +231,7 @@ N052 · Last case: the customer goes quiet.
 > 1 S: chapter title "4 · When the customer does nothing" · H: 3 s
 
 N053 · A customer simply forgets. Maturity passes, no delivery, no instructions. What does the bank do?
-> 1 N: "maturity ✓" · 2 S: calendar strip; maturity passes; a silent phone
+> 1 S: calendar strip; maturity passes; a silent phone
 
 N054 · It cancels the contract itself, within three working days after maturity. Any swap cost is charged to the customer, with a written note, an advice.
 > 1 C: card "automatic cancellation: within 3 working days after maturity · swap cost recovered from the customer, under advice" [F11]
@@ -280,5 +280,5 @@ N065 · Homework. Take sum one, but the market fell: spot eighty-five point nine
 N066 · Next class: the goods themselves. Who pays the freight, and where does the risk pass? Incoterms.
 > 1 S: a ship and a truck on a road
 
-N067 · [warmly] That's the class. Take care tonight, and we'll pick up the next one together.
+N067 · [warmly] That's the class. Well done on the sums today; we'll pick up the next one together.
 > 1 S: the amber counter flips back; lights dim

@@ -243,9 +243,14 @@ def apply(lid, name):
         on, nn = sorted(re.findall(r"\d[\d,.]*", old)), sorted(re.findall(r"\d[\d,.]*", text))
         if on != nn:
             warn.append(f"{i}: digits differ ({on} → {nn})")
+        ow = sorted(w.lower() for w in NUM.findall(old) if w)
+        nw = sorted(w.lower() for w in NUM.findall(text) if w)
+        if ow != nw and i not in adds:  # number words moved or changed (a split line is checked by eye)
+            warn.append(f"{i}: number words differ: check every figure and that no quiz answer is given away")
         p[0] = f"{i} · {text}"
         if hold:
-            p = [p[0]] + [re.sub(r"\s*·\s*H: \d+ s", "", c) + f" · H: {hold} s" if c.startswith(">") else c
+            p = [p[0]] + [re.sub(r"\s*\(after \"equals\"\)", "", re.sub(r"\s*·\s*H: \d+ s", "", c)) + f" · H: {hold} s"
+                          if c.startswith(">") else c
                           for c in p[1:]] if len(p) > 1 else [p[0], f"> H: {hold} s"]
         paras[idx[i]] = "\n".join(p)
     for i, items in adds.items():
@@ -254,6 +259,18 @@ def apply(lid, name):
             warn.append(f"{i}: line deleted but lines added after it; added anyway")
         used = set(idx)
         block = []
+        moved = []  # answer boxes of a split line go with the answer, not the question
+        if base and i in repl:
+            bl = base.split("\n")
+            for k, c in enumerate(bl[1:], 1):
+                if c.startswith(">"):
+                    hh = re.search(r"\s*·\s*H: \d+ s\s*$", c)
+                    body = c[2:hh.start()] if hh else c[2:]
+                    parts = re.split(r"\s+·\s+(?=\d+ [A-Z]:)", body)
+                    keep = [x for x in parts if not re.match(r"\d+ B:", x)]
+                    moved += [re.sub(r"^\d+ ", "", x) for x in parts if re.match(r"\d+ B:", x)]
+                    bl[k] = ("> " + " · ".join(keep) if keep else "> ") + (hh.group(0) if hh else "")
+            base = "\n".join(x.replace(">  · ", "> ") for x in bl if x.strip() != ">")
         for text, hold in items:
             for c in "abcdefghijklmnopqrstuvwxyz":
                 nid = f"{re.sub(r'[a-z]$', '', i)}{c}"
@@ -261,7 +278,12 @@ def apply(lid, name):
                     used.add(nid)
                     idx[nid] = -1
                     break
-            cue = "> 1 N: (cue to write: Gemini line)" + (f" · H: {hold} s" if hold else "")
+            if moved:
+                cue = "> " + " · ".join(f"{n} {x}" for n, x in enumerate(moved, 1)) + "  (moved from the question line: check)"
+                moved = []
+            else:
+                cue = "> 1 N: (cue to write: Gemini line)"
+            cue += f" · H: {hold} s" if hold else ""
             block.append(f"{nid} · {text}\n{cue}")
         paras[idx[i]] = (base or "") + ("\n\n" if base else "") + "\n\n".join(block)
     out = head + "\n---\n" + "\n\n".join(p for p in paras if p is not None)
