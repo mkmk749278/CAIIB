@@ -1,5 +1,6 @@
-# A02 · "Where the dollar actually sits" · CLASS EDITION (script c7.1, with cue sheet)
+# A02 · "Where the dollar actually sits" · CLASS EDITION (script c7.2, with cue sheet)
 
+- **c7.2 (2026-12-12) LOCKED**: content review `review_c7.md` ADOPT WITH FIXES (1 H / 4 M / 9 L), all fixed: H1 S-R-V-A "made for trade in rupees", not "only" (N061, N066; F20 any permitted transaction); M1 FEDAI exchange-loss compensation spoken again (N059); M2 a branch abroad opens its S-R-V-A with its own bank back home (N061); M3 MT103 "to the university, at its bank" (N032a); M4 investment card points to the NR Debt Directions 2026, list to re-check at the freeze; L1–L9 (reconcile card, "it should", "advise and confirm", FX deal confirmations, "from the Italian", "euro payment system", N034 card, closing pair reworded, header fragment). Gate: strict Gemini c7 9 / 8 / 9 / 9.
 - **c7.1 (2026-12-12)**: strict Gemini c7 PASS (9 / 8 / 9 / 9, `gemini_listener_c7.md`) polish: "First, R-T-G-S" (N041, no doubled "at home"), "Now compare the ordinary rupee Vostro" (N062b), "the university's bank" (N032a).
 - **c7 (2026-12-12)**: strict Gemini c6 (`gemini_listener_c6.md`: 7 / 6, FIX, 3 STOPS): SWIFT glossed at first use (N008a, "reimbursing" glossed too); shell bank defined where named (N020; FATF after, N021); the payment systems split: a recap and check after the four foreign ones, then "come home" (N040a–b), Indian recap names who runs vs who built (N043b); breather and bridge before the rupee trade (N059–N060); S-R-V-A vs ordinary Vostro said plainly, with "authorised bank" glossed (N061, N066); mirror account tied to reconciliation (N057); "ISO two zero zero two two"; "sent back abroad"; goodbye without "Go well"; stray hold after N048 removed, map hold 7 s. Old copy `script_class_c6.md`.
 - **c6 (2026-12-12)**: full forms spoken for R-T-G-S, N-E-F-T, S-F-M-S, I-D-R-B-T, INFINET (N041–N043a); N002 promises the step-by-step answer to A01's closing question, given in the father's own payment (N032a: one SWIFT payment message, Nostro debited in New York; MT103 named as the exam's word, pacs.008 on screen since the 22 Nov 2025 switch, F27). Old copies `script_class_c4.md` (locked), draft `script_class_c5_draft.md`.
@@ -21,7 +22,6 @@
 - **Not here (planned elsewhere)**: CCIL and DvP settlement (C04b, payment and settlement systems); NEFT's Nepal-only
   outward rule (A16).
 - **Length**: no target (owner, 2026-12-12); as long as clarity needs.
-  (~3.5 min) · close (~1.5 min).
 - **Cue sheet**: S scene · N note · G glow · M map · C card · B board mark · H hold. Map branch "Pipes and plumbing".
 * Sameness pass (2026-12-07, owner: "sameness is the main problem"): 16 template lines reworded in this lesson's own words (lesson_spec "Natural, not a template"); no fact, number or line id changed.
 
@@ -52,13 +52,13 @@ N006 · Your bank in Chennai wants to pay and receive dollars. But it has no bra
 N007 · It opens an account with a bank in New York. That bank becomes its correspondent. Your bank is the respondent.
 > 1 S: a New York bank tower "correspondent"; Chennai bank "respondent"; a line joins them [F1]
 
-N008 · Correspondent banking means one bank giving banking services to another. The New York bank can make and receive dollar payments for yours, pay out under its letters of credit, collect its bills, give guarantees and credit lines, and invest its spare dollars.
+N008 · Correspondent banking means one bank giving banking services to another. The New York bank can make and receive dollar payments for yours, advise and confirm its letters of credit and pay out under them, collect its bills, give guarantees and credit lines, and invest your bank's spare dollars.
 > 1 C: card "correspondent banking = bank → services → bank" [F1] · 2 S: service tiles: payments · collections · LC advising / confirming · reimbursement · guarantees · credit lines · surplus investment [F3]
 
 N008a · Some of these need money sitting in an account: paying, receiving, investing spare balances, and reimbursing, which means paying back another bank that has paid under your letter of credit. Others need only a secure message link between the two banks, called SWIFT, which we'll open up in a minute. Advising a letter of credit, which means passing it on to the exporter, is one of those.
-> 1 S: two columns: "needs an account: payments · receipts · reimbursement · surplus investment" | "SWIFT link only (key exchange): LC advising / confirming, guarantees, FX deals, credit reports" [F3]
+> 1 S: two columns: "needs an account: payments · receipts · reimbursement · surplus investment" | "SWIFT link only (key exchange): LC advising / confirming, guarantee messages, FX deal confirmations, credit reports" [F3]
 
-N009 · Now the names. Your bank's dollar account in New York. Your bank calls it the Nostro. Latin for "ours".
+N009 · Now the names. Your bank's dollar account in New York. Your bank calls it the Nostro. From the Italian, "ours".
 > 1 S: two ledgers facing each other across the sea; New York ledger "Chennai bank, USD a/c" · 2 N: Chennai side "NOSTRO = ours" [F10]
 
 N010 · The New York bank keeps the same account in its own books. For it, it's a Vostro, "yours": your account, with us.
@@ -133,16 +133,16 @@ N031 · Each message has a number. M-T one-oh-three, a customer's payment. M-T t
 > 1 S: four envelopes "MT103 customer payment · MT202 bank to bank (MT202 COV: cover) · MT700 LC issued · MT707 LC amended" [F27]
 
 N032 · For payments, SWIFT now uses a newer format, called ISO two zero zero two two. But the M-T numbers still appear in exam questions.
-> 1 N: "payments: ISO 20022 since 22 Nov 2025 (MT103 → pacs.008 · MT202 → pacs.009)" [F27]
+> 1 N: "payments: ISO 20022 only, since 22 Nov 2025 (end of MT coexistence) (MT103 → pacs.008 · MT202 → pacs.009)" [F27]
 
-N032a · So, back to the father. His bank sends one payment message through SWIFT to its bank in New York, the kind the exam still calls an M-T one-oh-three: pay eighteen thousand dollars to the university's bank. The New York bank takes the money out of the Nostro, and pays the university's bank. That's all that happens. The dollars were in New York all along; only the balance changed hands.
+N032a · So, back to the father. His bank sends one payment message through SWIFT to its bank in New York, the kind the exam still calls an M-T one-oh-three: pay eighteen thousand dollars to the university, at its bank. The New York bank takes the money out of the Nostro, and pays the university's bank. That's all that happens. The dollars were in New York all along; only the balance changed hands.
 > 1 S: father's card "$18,000" → SWIFT envelope "MT103 (now pacs.008)" → New York ledger: Nostro −18,000, university's bank +18,000 [F10] [F27]
 
 N033 · Quick one. An Indian bank issues a letter of credit for an importer. Which message goes to the bank abroad?
 > 1 S: LC card · H: 3 s
 
 N034 · M-T seven hundred.
-> 1 N: "MT700 ✓" · 2 S: frame card "for each system: who runs it? gross or net?"
+> 1 N: "MT700 ✓"
 
 N034a · Now the money itself. If the payee banks with a different New York bank, the dollars must cross between the two New York banks, through America's payment system. For each payment system, ask just two things: who runs it, and is it gross, or net?
 > 1 S: two NY bank towers, a pipe between them · 2 N: "who runs it? gross or net?"
@@ -162,7 +162,7 @@ N038 · CHIPS, run by The Clearing House, a private body, in New York. It matche
 N039 · Plenty of notes say CHIPS belongs to the Federal Reserve. It doesn't. Fed runs Fedwire. CHIPS is private.
 > 1 C: trap card "CHIPS ≠ Fed · Fedwire = Fed" [F29]
 
-N040 · In Britain, CHAPS, run by the Bank of England: sterling, gross. In Europe, T-two, the euro system run by the Eurosystem, that is, the European Central Bank with the euro countries' central banks. It replaced the older TARGET2 in March twenty twenty-three. Euro, gross.
+N040 · In Britain, CHAPS, run by the Bank of England: sterling, gross. In Europe, T-two, the euro payment system, run by the Eurosystem, that is, the European Central Bank with the euro countries' central banks. It replaced the older TARGET2 in March twenty twenty-three. Euro, gross.
 > 1 S: box "CHAPS: Bank of England · GBP · RTGS" [F30] · 2 S: box "T2: Eurosystem · EUR · RTGS · replaced TARGET2, Mar 2023" [F31]
 
 N040a · Hold those four foreign systems for a moment. Fedwire: the Fed, gross. CHIPS: private, net. CHAPS: the Bank of England, gross. T-two: the euro system, gross. Quick check: which one is private, and net?
@@ -231,22 +231,22 @@ N056 · So time in the Nostro costs money. That's why R-B-I now pushes banks to 
 > 1 C: card "inward payment: tell the customer at once · after hours → start of next business day" [F16]
 
 N057 · It must reconcile the Nostro often, which means matching its mirror account, its own copy, with the foreign bank's statement: normally at least once an hour, not just at the end of the day.
-> 1 N: "reconcile mirror account with Nostro statement: normally within 1 hour" [F13] [F16]
+> 1 N: "reconcile mirror account with Nostro statement: at least hourly (near real time)" [F13] [F16]
 
-N058 · And they should try to credit money received in forex market hours the same business day. After hours, the next business day.
+N058 · And it should try to credit money received in forex market hours the same business day. After hours, the next business day.
 > 1 N: "aim: market hours → same business day · after → next" [F16]
 
-N059 · For export bills on collection, FEDAI, the dealers' association that frames the forex rules, has the same aim, and an outer limit: credit the exporter within two working days of the Nostro credit. If the bank is late, it pays the exporter interest at its lowest export-credit rate.
+N059 · For export bills on collection, FEDAI, the dealers' association that frames the forex rules, has the same aim, and an outer limit: credit the exporter within two working days of the Nostro credit. If the bank is late, it pays the exporter interest at its lowest export-credit rate, and makes good any exchange loss, as its own policy sets out.
 > 1 N: "collection: aim same day · outer limit 2 working days · late → interest at the minimum export-credit rate + exchange loss per policy" [F17] · H: 3 s
 
 N060 · That's the speed rule for dollars. Now a different idea. There's one more way to cut the waiting and the dollar risk: don't use dollars at all. Trade in rupees. For that there's a special account, the Special Rupee Vostro Account, S-R-V-A.
 > 1 S: a rupee symbol on a Vostro ledger, "SRVA" [F19]
 
-N061 · A foreign bank, or an Indian bank's own branch abroad, opens this special rupee account with an authorised bank in India, meaning a bank R-B-I allows to deal in foreign exchange. Exports and imports are then paid in rupees, through it. It's kept apart from any ordinary rupee Vostro, for a reason. An ordinary Vostro is a correspondent's everyday rupee account. The S-R-V-A exists only to settle trade in rupees under R-B-I's special arrangement, and its spare balance has its own permitted uses.
+N061 · A foreign bank opens this special rupee account with an authorised bank in India, meaning a bank R-B-I allows to deal in foreign exchange. An Indian bank's own branch abroad can open one too, with its own bank back home. Exports and imports are then paid in rupees, through it. It's kept apart from any ordinary rupee Vostro. An ordinary Vostro is a correspondent's everyday rupee account. The S-R-V-A was made for trade in rupees under R-B-I's special arrangement, and it's kept separate so those payments can be tracked.
 > 1 S: foreign bank → SRVA (₹) with an Indian AD bank, beside an ordinary "rupee Vostro" marked "separate: everyday correspondent account"; an invoice in ₹ [F19] [F20] [F24]
 
 N062 · Why does it matter? The Indian trader can invoice in rupees, so his exchange-rate risk is reduced. And the rules are light: no R-B-I approval is needed to open one now. The balance can be sent back abroad freely, used for any permitted current or capital account deal, or invested in Indian government and corporate debt.
-> 1 N: "no RBI approval · freely repatriable · any permitted transaction · invest: G-secs, T-bills, bonds, CP" [F19] [F20] [F22] [F23]
+> 1 N: "no RBI approval · freely repatriable · any permitted current / capital transaction · invest: Indian government and corporate debt (NR Debt Directions 2026: re-check list at the freeze)" [F19] [F20] [F22] [F23]
 
 N062a · And the Indian bank may open an extra current account for an exporter or importer, only for these rupee trade settlements.
 > 1 N: "extra current account: only for SRVA trade settlement" [F21]
@@ -266,7 +266,7 @@ N064 · Two cases from the desk. One. An inward payment message arrives at eight
 N065 · At the start of the next business day. Two, the catch. Can a bank convert its old rupee Vostro account into an S-R-V-A?
 > 1 N: "start of next business day ✓" [F16] · H: 3 s
 
-N066 · No. An S-R-V-A is its own arrangement, only for trade in rupees. So a new S-R-V-A is opened.
+N066 · No. An S-R-V-A is a separate arrangement, made for trade in rupees. An old Vostro can't be turned into one; a new S-R-V-A is opened.
 > 1 N: "no ✓" [F24]
 
 ## Close
@@ -292,10 +292,10 @@ N073 · SWIFT carries it. The money settles in the accounts and the systems: Fed
 N074 · Time in the Nostro. And the rules: tell the customer at once, reconcile at least once an hour, and S-R-V-A for trade in rupees. That's the whole map.
 > 1 M: node 3 fills; the branch completes
 
-N075 · You can now name any account from any side, pick the payment system, and explain why time costs money. If one chapter made you pause, rewatch it.
+N075 · Now you can look at any dollar account and say whose it is, from either side, name the system a payment runs through, and explain why waiting in the Nostro costs money. If one part felt shaky, play that part once more.
 > 1 S: checklist ticks
 
-N076 · Small homework. Tonight, draw three banks and label every account, from every side. Two minutes.
+N076 · Before the next class, sketch three banks on a page and label every account between them, from every side.
 > 1 S: notebook page, three empty bank boxes
 
 N077 · Next class, back to the counter with a calculator. T-T, bill buying and bill selling, in full sums. Which one do you think trips people most?
