@@ -1,5 +1,6 @@
-# A01 · "Which side of the counter?" · CLASS EDITION (script c9, with cue sheet)
+# A01 · "Which side of the counter?" · CLASS EDITION (script c9.1, with cue sheet)
 
+- **c9.1 (2026-12-12)**: strict Gemini c9 PASS (9 / 8 / 9 / 9, `gemini_listener_c9.md`) polish: "Two quick checks on the ladder" (N044), key-press holds 6 s (N036, N038), "living expenses", "before any import bill arrives" (N053, N071).
 - **c9 (2026-12-12)**: strict Gemini listener c8 (`gemini_listener_c8.md`: 7 / 7, FIX, 3 STOPS): forward-contract rule no longer "study it later" then taught (N061 says the cancelling rule comes in a minute); cancellation states the bank's side first, "the bank had agreed to buy his dollars… undoes its purchase" (N067), importer walked through before any quiz (N067a), a 3 s breather before it (N066); export vs import crystallisation side by side (N070); key-press holds before each answer (N036, N038–N038a, N042–N042a), 5 s to note margins (N035); bill-selling base check moved to the start of chapter 3 as spaced recall (N049–N049a; N046–N047a trimmed); fresh quiz items (N017 medical, N053 son's living costs, N072 late proceeds after crystallisation); "eighty-five thirty" (N073). Old copy `script_class_c8.md`.
 - **c8 (2026-12-12)**: blind Claude listener on c7 (8 / 7, FIX; `listener_A01_c6.md`): forward cancellation as "one more kind of undo", the bank does the opposite of the booked deal, no double turn, "forward rate" said in plain words (N067–N067a); unpaid import bill "is not an undo" in the case, the rule and the map (N069, N074, N080); margins said together before the first press (N035); bill-buying interest "recovered from the exporter" (N031); longer calculator holds and "pause the video" (N039, N075a, N076a); importer quiz no longer gives the trap away (N018–N019); Nostro phrasing (N028). Old copy `script_class_c7.md`.
 - **c7 (2026-12-12)**: blind Claude listener on the c6 file (`listener_A01_c6.md`: 8 / 7, FIX; Gemini gave the same file 9 / 9): forward cancellation bridged from "come later", one plain exporter example, purchase / sale labels on screen only, importer side left to the quiz (N067–N067a); late proceeds "already in its Nostro" (no "again", N066); the market = one rung holding bid and ask (N032); "follow the question" after the sum (N041–N042); quote checks three, the just-taught bid check dropped (N044–N047); LC case introduced as the no-flip trap (N069). Old copy `script_class_c6.1.md`.
@@ -153,13 +154,13 @@ N035 · Now let's build the board ourselves. Calculators out. Today's margins, s
 > 1 N: margins "TT sell +0.1 % · TT buy −0.05 % · bills 0.15 %" · 2 N: "use multipliers, not the % key" · 3 N: "0.1 % → 1.001 · 0.05 % → 0.9995" · H: 5 s after "note them down" · Music bed out
 
 N036 · T-T selling first. It's the ask, plus point one percent. Adding point one percent is the same as multiplying by one point zero zero one. So press eighty-five point four two, times one point zero zero one, equals.
-> 1 S: calculator keys light: 85.42 × 1.001 = · H: 4 s · 2 N: display "85.50542"
+> 1 S: calculator keys light: 85.42 × 1.001 = · H: 6 s · 2 N: display "85.50542"
 
 N037 · Your display shows eighty-five point five zero five four two. Keep that full figure on paper; we'll use it again in a minute. On the board, rounded to four decimals, it reads eighty-five point five zero five four.
 > 1 B: box "TT selling 85.5054"
 
 N038 · T-T buying next. It's the bid, less point zero five percent. Taking off point zero five percent means multiplying by point nine nine nine five. Press eighty-five point four zero, times point nine nine nine five, equals.
-> 1 S: keys: 85.40 × 0.9995 = · H: 4 s
+> 1 S: keys: 85.40 × 0.9995 = · H: 6 s
 
 N038a · Eighty-five point three five seven three.
 > 1 B: box "TT buying 85.3573"
@@ -182,7 +183,7 @@ N042a · Eighty-five point six three three seven. If you got eighty-five point f
 N043 · Now look. These four numbers are exactly the board the father and the exporter saw on Monday morning.
 > 1 S: the four boxes slide onto the board; they match · Music bed in
 
-N044 · Can you read a quote now? Two questions. One. T-T rates, or bill rates: which sit closer to the market?
+N044 · Two quick checks on the ladder. One. T-T rates, or bill rates: which sit closer to the market?
 > 1 N: quote checks (TT vs bill · margin) · 2 S: Q1 card "TT or bill: closer to market?" · H: 3 s
 
 N045 · T-T rates. The money moves at the same time, so there's nothing to wait for. Two. Who fixes the bank's margin: FEDAI, R-B-I, or the bank?
@@ -208,7 +209,7 @@ N051 · One. A remittance from abroad, paid out in rupees.
 N052 · T-T buying. The dollars are already in the Nostro.
 > 1 M: deal → TT buying rung [F13]
 
-N053 · Two. A family sends money abroad for their son's living costs, an outward remittance.
+N053 · Two. A family sends money abroad for their son's living expenses, an outward remittance.
 > 1 S: deal card "outward remittance" · H: 3 s
 
 N054 · T-T selling.
@@ -265,7 +266,7 @@ N069 · Now a case that looks like an undo, but isn't, and it's a favourite trap
 N070 · No. Put the two side by side. On the unpaid export bill, the bank had bought dollars that never came, so it undid that purchase by selling: T-T selling. Here, the bank already sold dollars and paid the supplier. That sale stands; nothing is undone. The importer simply owes for it, so the rate is the one he'd have paid by retiring the bill on time: bill selling, or his contract rate.
 > 1 B: two columns "export bill: bought, never came → undo → TT selling" | "import bill (LC): sold, stands → bill selling" [F18] [F21]
 
-N071 · Three more counter cases, your call each time. One. An importer sends an advance payment for goods, abroad, before any bill comes. Which rate?
+N071 · Three more counter cases, your call each time. One. An importer sends an advance payment abroad, before any import bill arrives. Which rate?
 > 1 S: card "importer's advance abroad" · H: 3 s
 
 N072 · T-T selling. It's a remittance going out, not an import bill. Two. The bank bought an exporter's bill and later crystallised it, because the buyer didn't pay. A month on, the buyer's dollars finally arrive. Which rate now?
