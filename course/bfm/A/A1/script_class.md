@@ -1,5 +1,6 @@
-# A01 · "Which side of the counter?" · CLASS EDITION (script c6, with cue sheet)
+# A01 · "Which side of the counter?" · CLASS EDITION (script c6.1, with cue sheet)
 
+- **c6.1 (2026-12-12)**: Gemini listener c6 (`gemini_listener_c6.md`: 9 / 9 / 9 / 9, PASS) polish: the closing sums name the rate first, then read the board figure before the calculator pause (N075–N076b); 2 s to get a calculator and the percent-to-multiplier rule said once (N035); a 2 s beat before the forward-cancellation flip (N066); repeated forward-contract definition dropped (N067); "by wire" → "transfer abroad" / "electronically" (N017, N029, N053, N071). Old copy `script_class_c6.md`.
 - **c6 (2026-12-12)**: listener c5 (`listener_A01_c5.md`: clarity 8, flow 7.5): N049 no longer restarts "which rung" (now "put real deals on the ladder"); crystallisation policy given its exam use (the case gives the day, N065); late proceeds explained (N066); forward cancellation said plainly, "sells him the dollars he had promised", not "sells them back" (N067–N067a); bill rates' reason fits the importer too ("more for the bank to do", N030–N031); bill-selling base given a reason (N041); margins one at a time, multiplier tip before the first press (N035, N043); middle rung = bid and ask pair (N032); trap labels trimmed; "go back to that part: the ladder, or the counter cases". Old copy `script_class_c5.md`.
 - **c5 (2026-12-12)**: second listener (`listener_A01_c4.md`: clarity 7, flow 7) and content review `review_c4.md` (ADOPT WITH FIXES, 0 H / 1 M / 7 L), all applied: M1 confusion points in the header; the two sides of the ladder built differently, said with the reason (exam convention, follow a question's own base); "five rungs" = the market rate plus the four board rates; "write the full figure down"; the forward sale contract in the quiz said from the bank's side; the father's sum holds 12 s and says the rounded board rate; bill-selling trap asked again (Q4, N047–N047a); bill, letter of credit (once the right documents arrive) explained; N012 stale hold removed; "on or after" in both halves. Old copy `script_class_c4.md`.
 * Confusion points: (1) whose side decides the rate, the father's "buying" trap (N005–N019); (2) TT vs bill rung by timing (N028–N034); (3) bill selling on TT selling, not on the ask (N041–N047a); (4) collection vs bill bought (N055–N058); (5) what flips when a deal goes wrong: crystallisation, contract cancellation, the import-bill exception (N062–N074).
@@ -88,7 +89,7 @@ N015 · If you said "buying rate" for the father, you were standing on the custo
 N016 · Let's see if in and out has landed. Three quick ones; answer each before I do. One. A son abroad sends two thousand five hundred dollars home to his mother. Bank buying, or selling?
 > 1 S: card "son abroad → mother · $2,500" · H: 3 s
 
-N017 · Buying. The dollars come in. Two. A student pays her foreign college fee by wire. Buying or selling?
+N017 · Buying. The dollars come in. Two. A student pays her foreign college fee through her bank, as a transfer abroad. Buying or selling?
 > 1 N: "IN → buys ✓" · 2 S: card "student → college abroad" · H: 3 s
 
 N018 · Selling. The dollars go out. Three. An importer wants dollars, and it's tempting to say importer buys. Which side is the bank on?
@@ -124,8 +125,8 @@ N027 · How big is that margin? Each bank decides its own. FEDAI, the Foreign Ex
 N028 · So which rung does each deal get? It depends on timing. Watch two things: the rupees at your counter, and the dollars in the bank's own account abroad, which is called the Nostro account.
 > 1 S: two clocks side by side: "₹ at the counter" · "$ in the Nostro"
 
-N029 · When the rupees and the dollars move at the same moment, the bank waits for nothing, so it uses the rungs nearest the market. These are the T-T rates. T-T means telegraphic transfer: money sent by wire, at once.
-> 1 S: both clocks tick together · 2 S: term tile "TT = telegraphic transfer (a wire)" [F11]
+N029 · When the rupees and the dollars move at the same moment, the bank waits for nothing, so it uses the rungs nearest the market. These are the T-T rates. T-T means telegraphic transfer: money sent electronically, at once.
+> 1 S: both clocks tick together · 2 S: term tile "TT = telegraphic transfer (sent electronically, at once)" [F11]
 
 N029a · T-T buying sits just below the bid. T-T selling sits just above the ask.
 > 1 S: the ladder adds "TT selling" above, "TT buying" below the middle [F11]
@@ -145,8 +146,8 @@ N033 · Now close your eyes and say the five rungs, top to bottom. Then tell me:
 N034 · Bill selling, at the top. And at the bottom, bill buying. The bank pays first, and carries the bill until the dollars arrive. So it sits furthest out on the buying side.
 > 1 N: top rung "bill selling" ✓ · 2 N: bottom rung "bill buying"
 
-N035 · Now let's build the board ourselves. Calculators out. We'll take each rate with its own margin, one at a time. One tip before the first press: use a multiplier, not the percent key. It works the same on every basic calculator.
-> 1 N: "use multipliers, not the % key" · Music bed out
+N035 · Now let's build the board ourselves. Calculators out; take a second to get yours. We'll take each rate with its own margin, one at a time. One tip before the first press: use a multiplier, not the percent key. Divide the percent by a hundred; add that to one when the rate goes up, take it from one when the rate comes down. It works the same on every basic calculator.
+> 1 N: "use multipliers, not the % key" · 2 N: "0.1 % → 1.001 · 0.05 % → 0.9995" · H: 2 s after "get yours" · Music bed out
 
 N036 · T-T selling first. It's the ask, plus point one percent. Adding point one percent is the same as multiplying by one point zero zero one. So press eighty-five point four two, times one point zero zero one, equals.
 > 1 S: calculator keys light: 85.42 × 1.001 = · 2 N: display "85.50542"
@@ -201,7 +202,7 @@ N051 · One. A remittance from abroad, paid out in rupees.
 N052 · T-T buying. The dollars are already in the Nostro.
 > 1 M: deal → TT buying rung [F13]
 
-N053 · Two. The father's fee goes out by wire.
+N053 · Two. The father's fee goes out as a transfer abroad.
 > 1 S: deal card "outward remittance" · H: 3 s
 
 N054 · T-T selling.
@@ -241,9 +242,9 @@ N065 · No documents move now; it's a plain conversion. So, T-T selling. Turning
 > 1 B: box "crystallisation = TT selling" [F18] · 2 N: "when: the bank's own policy (FEDAI 2.1(b)) · exam: the case gives the day"
 
 N066 · And if the buyer's dollars do turn up later after all, the bank is now buying them, so T-T buying again; or, if the exporter had booked a rate for them in advance, his contract rate.
-> 1 N: "proceeds later → TT buying" [F19]
+> 1 N: "proceeds later → TT buying" [F19] · H: 2 s
 
-N067 · The same flip happens when a forward contract is cancelled on or after its due date. Remember, a forward contract is a rate booked in advance. Say an exporter booked one to sell the bank dollars; from the bank's side, a purchase contract. He cancels, so no dollars will come. To close the deal, the bank sells him the dollars he had promised to deliver: T-T selling.
+N067 · The same flip happens when a forward contract is cancelled on or after its due date. Say an exporter booked one to sell the bank dollars; from the bank's side, a purchase contract. He cancels, so no dollars will come. To close the deal, the bank sells him the dollars he had promised to deliver: T-T selling.
 > 1 S: card "cancel on due date: purchase → TT selling · sale → TT buying" [F22] [F23]
 
 N067a · The other way round: an importer booked a contract to buy dollars from the bank, a sale contract for the bank. He cancels on or after its due date, so the bank takes back the dollars it had promised, which means it buys them: T-T buying. If a contract is cancelled before its due date, a forward rate is used instead; those sums come in the forward contracts class.
@@ -258,8 +259,8 @@ N069 · Now test that hook. The bank paid an importer's supplier under a letter 
 N070 · No. Nothing is undone. The bank sold dollars to pay the supplier, and the importer still owes for them. So the rate is the same one he'd have paid by retiring the bill on time: bill selling, or his contract rate.
 > 1 B: strike "flip?" · 2 N: "import crystallisation = same as retirement" [F21]
 
-N071 · Three more counter cases, your call each time. One. An importer sends an advance payment for goods, by wire. Which rate?
-> 1 S: card "importer's advance by wire" · H: 3 s
+N071 · Three more counter cases, your call each time. One. An importer sends an advance payment for goods, abroad, before any bill comes. Which rate?
+> 1 S: card "importer's advance abroad" · H: 3 s
 
 N072 · T-T selling. It's a remittance going out, not an import bill. Two. A customer cancels, on its due date, a forward contract under which the bank was to sell him dollars. Which rate?
 > 1 N: "outward remittance → TT selling ✓" [F14] · H: 3 s
@@ -275,16 +276,22 @@ N074 · [seriously] The rule that settles every undo: flip sides on the T-T rung
 
 ## Close
 
-N075 · Last stretch, back to our two customers. The father's eighteen thousand dollars go out. Which rate, and how many rupees? Use the board rate, rounded to four decimals. Calculators again.
-> 1 S: father's card "$18,000 out" · H: 12 s
+N075 · Last stretch, back to our two customers. The father's eighteen thousand dollars go out. Which rate first?
+> 1 S: father's card "$18,000 out" · H: 4 s
 
-N075a · T-T selling. Eighteen thousand times eighty-five point five zero five four. Fifteen lakh, thirty-nine thousand, ninety-seven rupees, twenty paise.
+N075a · T-T selling. On our board, that's eighty-five point five zero five four. Now the rupees: eighteen thousand times that. Calculators again.
+> 1 B: box "TT selling 85.5054" · H: 10 s
+
+N075b · Fifteen lakh, thirty-nine thousand, ninety-seven rupees, twenty paise.
 > 1 S: "18,000 × 85.5054 = ₹15,39,097.20" (`numericals.md`)
 
-N076 · Now the exporter's forty thousand dollar bill, bought today. Which rate, and how many rupees?
-> 1 S: exporter's card "$40,000 bill bought" · H: 8 s
+N076 · Now the exporter's forty thousand dollar bill, bought today. Which rate?
+> 1 S: exporter's card "$40,000 bill bought" · H: 4 s
 
-N076a · Bill buying. Forty thousand times eighty-five point two seven one nine: thirty-four lakh, ten thousand, eight hundred seventy-six rupees, before the interest for the waiting days.
+N076a · Bill buying. On our board, eighty-five point two seven one nine. How many rupees?
+> 1 B: box "bill buying 85.2719" · H: 8 s
+
+N076b · Thirty-four lakh, ten thousand, eight hundred seventy-six rupees, before the interest for the waiting days.
 > 1 S: "40,000 × 85.2719 = ₹34,10,876.00 (before transit interest)"
 
 N077 · Now build the whole map yourself. Say each answer before I show it. Step one. What do you ask first, at any counter?
