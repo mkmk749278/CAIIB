@@ -60,7 +60,7 @@ Never a new loose doc.
   every listener round is Gemini's, not a Claude agent: `tools/voice/narration_text.py <ID> --prompt` →
   `tools/gemini/handoff.py push <ID> <ver> --pr <open PR>` → send the printed `[GEMINI-HANDOFF] CAIIB <ID> <ver> …` email
   with the Gmail connector to the owner's own Gmail (version in the subject: Gmail threads same-subject mails and Gemini
-  wakes only on a new thread) → `subscribe_pr_activity` on the PR + one `send_later` check-in ~15 min. Gemini saves
+  wakes only on a new thread; send it 20+ min after Gemini's last run: mails 6 and 12 min after a run were ignored, 2026-12-12; no run in 15 min → resend with "r2" in the subject) → `subscribe_pr_activity` on the PR + one `send_later` check-in ~15 min. Gemini saves
   `from_gemini` in Drive `_gemini/handoff/<ID>/` and queues `notify_claude`; the phone's studio worker (repo list now
   includes CAIIB) comments `@claude [GEMINI-RESULT]` on the PR, which wakes the session → `handoff.py pull <ID> <ver>` →
   `gemini_listener_<ver>.md` → fix. Gate: Gemini clarity and flow 8+, then **one** Claude content review (facts, diff
