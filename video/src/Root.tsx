@@ -10,6 +10,8 @@ import {A00} from './A00';
 import {C07} from './C07';
 import c07tl from './c07_lines.json';
 import a00 from './a00_lines.json';
+import {S00} from './S00';
+import s00 from './s00_lines.json';
 
 const h = delayRender('fonts');
 loadFonts().then(() => continueRender(h)).catch(() => continueRender(h));
@@ -20,6 +22,7 @@ export const Root: React.FC = () => (
 	<Composition id="Incoterms" component={Incoterms} durationInFrames={(inc as {durationInFrames: number}).durationInFrames} fps={30} width={1920} height={1080} />
 	<Composition id="A00" component={A00} durationInFrames={(a00 as {durationInFrames: number}).durationInFrames} fps={30} width={1920} height={1080} />
 	<Composition id="C07" component={C07} durationInFrames={(c07tl as {durationInFrames: number}).durationInFrames} fps={30} width={1920} height={1080} />
+	<Composition id="S00" component={S00} durationInFrames={(s00 as {durationInFrames: number}).durationInFrames} fps={30} width={1920} height={1080} />
 	<Composition id="StyleFrames" component={StyleFrames} durationInFrames={6} fps={30} width={1920} height={1080} />
 	</>
 );

@@ -313,10 +313,10 @@ N095 · Yes, because it is at least forty-five, as long as your average across a
 > 1 N: "Yes: ≥ 45 here + 50 % average across all 5 ✓"
 
 N096 · Last one. Which two sums came in all seven exams we checked?
-> 1 S: check card "Leave a blank?" · H: 5 s
+> 1 S: check card "Which two sums came in all 7 exams?" · H: 5 s
 
 N097 · Forex sums and capital adequacy sums.
-> 1 N: "Never ✓"
+> 1 N: "Forex sums · capital adequacy sums ✓"
 
 ## Close
 

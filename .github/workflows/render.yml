@@ -1,0 +1,137 @@
+# Render one lesson video on GitHub runners and put it in Drive. Retired 2026-11-22 (GitHub removed the Creator repo
+# for 4K rendering on its runners); brought back by the owner 2026-12-12 ("Use GitHub runners max 18 runners now",
+# no Modal credits). 720p review cuts first; never 4K.
+# Original note (owner, 2026-11-19: "use 6 runners like Creator").
+# N runners (default 6) each render one slice of the composition as silent video; one more runner renders the whole
+# lesson's sound at the same time; a last job glues the slices (no re-encode), lays the sound under them, normalises
+# loudness to -16 LUFS and uploads the MP4 to Drive CAIIB/BFM/<video>/renders/<name>, printing the link in the summary.
+# Each runner pulls the lesson's cut voice lines from Drive. Needs the repo secret GDRIVE_RCLONE_TOKEN (PLAYBOOK §8).
+# The account shares about 20 runners with the owner's other repos: 6 by default; up to 18 (+ the sound runner, then
+# the join) when the owner says the runners are free (owner, 2026-11-21: "all 20 runners are free, use all of them").
+# Start it from the GitHub app: Actions → render → Run workflow.
+name: render
+on:
+  workflow_dispatch:
+    inputs:
+      comp:
+        description: "Remotion composition id (e.g. Incoterms, A1)"
+        required: true
+      video:
+        description: "video id = Drive folder under CAIIB/BFM (e.g. A07)"
+        required: true
+      lines:
+        description: "Drive folder with the voice or mix.flac, under CAIIB/ (e.g. BFM/00/flow)"
+        required: true
+      audio_dir:
+        description: "where the composition expects them, under video/public (e.g. audio/inc)"
+        required: true
+      scale:
+        description: "2/3 = 720p review cut (always first), 1 = 1080p master; never 4K"
+        default: "2/3"
+      runners:
+        description: "parallel video runners (6 default; max 18, only when the account's runners are free)"
+        default: "6"
+      name:
+        description: "output file name (e.g. r2_720p.mp4)"
+        required: true
+
+permissions:
+  contents: read
+
+env:
+  GDRIVE_RCLONE_TOKEN: ${{ secrets.GDRIVE_RCLONE_TOKEN }}
+
+jobs:
+  plan:
+    runs-on: ubuntu-24.04
+    outputs:
+      jobs: ${{ steps.p.outputs.jobs }}
+    steps:
+      - name: Secret present
+        run: '[ -n "$GDRIVE_RCLONE_TOKEN" ] || { echo "::error::repo secret GDRIVE_RCLONE_TOKEN is missing (PLAYBOOK §8)"; exit 1; }'
+      - id: p
+        run: |
+          n=$(( ${{ inputs.runners }} )); (( n >= 1 && n <= 18 )) || n=6
+          # flow lessons carry their finished mix.flac in Drive: the join lays it under the picture, no sound runner
+          snd='[]'; case "${{ inputs.lines }}" in */flow) ;; *) snd="['sound']";; esac
+          echo "jobs=$(python3 -c "import json; print(json.dumps($snd + [f'{i}/$n' for i in range($n)]))")" >> "$GITHUB_OUTPUT"
+
+  render:
+    needs: plan
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    strategy:
+      fail-fast: true
+      matrix:
+        job: ${{ fromJson(needs.plan.outputs.jobs) }}
+    steps:
+      - uses: actions/checkout@v4.2.2
+      - uses: actions/setup-node@v4.1.0
+        with:
+          node-version: "22"
+          cache: npm
+          cache-dependency-path: video/package-lock.json
+      - name: Install
+        timeout-minutes: 10
+        # no apt: apt-get hung for 13+ minutes on the first run (2026-11-19); Remotion ships its own ffmpeg
+        run: cd video && npm ci --no-audit --no-fund
+      - name: Voice lines from Drive
+        run: tools/drive/drive.sh pull "${{ inputs.lines }}" "video/public/${{ inputs.audio_dir }}" | tail -2
+      - name: Render
+        working-directory: video
+        run: |
+          mkdir -p out
+          job="${{ matrix.job }}"
+          if [ "$job" = sound ]; then
+            node ../tools/video/render_part.mjs "${{ inputs.comp }}" sound out/sound.wav
+          else
+            node ../tools/video/render_part.mjs "${{ inputs.comp }}" part "${job%/*}" "${job#*/}" "${{ inputs.scale }}" \
+              "out/part_$(printf %02d "${job%/*}").mp4"
+          fi
+      - uses: actions/upload-artifact@v4.6.2
+        with:
+          name: piece_${{ strategy.job-index }}
+          path: video/out/*
+          compression-level: 0
+          retention-days: 3
+          if-no-files-found: error
+
+  join:
+    needs: render
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4.2.2
+      - uses: actions/setup-node@v4.1.0
+        with:
+          node-version: "22"
+          cache: npm
+          cache-dependency-path: video/package-lock.json
+      - name: Install
+        timeout-minutes: 10
+        run: cd video && npm ci --no-audit --no-fund
+      - name: Mix from Drive (flow lessons)
+        if: endsWith(inputs.lines, '/flow')
+        run: GDRIVE_INCLUDE='mix.flac' tools/drive/drive.sh pull "${{ inputs.lines }}" video/out | tail -2 && mv video/out/mix.flac video/out/sound.wav.flac
+      - uses: actions/download-artifact@v4.1.8
+        with:
+          pattern: piece_*
+          path: video/out
+          merge-multiple: true
+      - name: Join, lay the sound, loudness to -16 LUFS, check
+        working-directory: video/out
+        run: |
+          ls part_*.mp4 | sed "s/.*/file '&'/" > parts.txt && cat parts.txt
+          snd=sound.wav; [ -f sound.wav.flac ] && snd=sound.wav.flac
+          npx --prefix .. remotion ffmpeg -y -v error -f concat -safe 0 -i parts.txt -i "$snd" -map 0:v -map 1:a \
+            -c:v copy -af loudnorm=I=-16:TP=-1.5:LRA=11 -c:a aac -b:a 192k -ar 48000 -shortest -movflags +faststart \
+            "${{ inputs.name }}"
+          npx --prefix .. remotion ffprobe -v error -show_entries format=duration:stream=codec_name,width,height \
+            -of compact "${{ inputs.name }}"
+      - name: Smoothness audit (PLAYBOOK §5d)
+        continue-on-error: true
+        env:
+          FFMPEG: npx --prefix video remotion ffmpeg
+        run: python3 tools/video/smooth_audit.py "video/out/${{ inputs.name }}" "video/src/$(echo '${{ inputs.comp }}' | tr A-Z a-z)_lines.json" | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: Upload to Drive
+        run: tools/drive/drive.sh push "BFM/${{ inputs.video }}/renders" "video/out/${{ inputs.name }}" | tee -a "$GITHUB_STEP_SUMMARY"

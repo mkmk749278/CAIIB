@@ -1,0 +1,8192 @@
+{
+ "fps": 30,
+ "durationInFrames": 21344,
+ "voice": "audio/s00/mix.flac",
+ "gaps": [
+  {
+   "kind": "hold",
+   "after": "N006",
+   "start": 1266,
+   "dur": 150
+  },
+  {
+   "kind": "hold",
+   "after": "N053",
+   "start": 11444,
+   "dur": 150
+  },
+  {
+   "kind": "hold",
+   "after": "N092",
+   "start": 19072,
+   "dur": 150
+  },
+  {
+   "kind": "hold",
+   "after": "N094",
+   "start": 19485,
+   "dur": 150
+  },
+  {
+   "kind": "hold",
+   "after": "N096",
+   "start": 19961,
+   "dur": 150
+  }
+ ],
+ "lines": [
+  {
+   "id": "N001",
+   "speaker": "teacher",
+   "text": "Hello, and welcome. If you have your CAIIB Bank Financial Management paper coming up, this is the right place to begin.",
+   "start": 30,
+   "dur": 259,
+   "hold": 0,
+   "audio": null,
+   "words": [
+    [
+     "Hello",
+     0
+    ],
+    [
+     "and",
+     10
+    ],
+    [
+     "welcome.",
+     26
+    ],
+    [
+     "If",
+     58
+    ],
+    [
+     "you",
+     64
+    ],
+    [
+     "have",
+     69
+    ],
+    [
+     "your",
+     76
+    ],
+    [
+     "CAIIB",
+     84
+    ],
+    [
+     "bank",
+     120
+    ],
+    [
+     "financial",
+     127
+    ],
+    [
+     "management",
+     145
+    ],
+    [
+     "paper",
+     160
+    ],
+    [
+     "coming",
+     167
+    ],
+    [
+     "up,",
+     176
+    ],
+    [
+     "this",
+     194
+    ],
+    [
+     "is",
+     202
+    ],
+    [
+     "the",
+     213
+    ],
+    [
+     "right",
+     218
+    ],
+    [
+     "place",
+     228
+    ],
+    [
+     "to",
+     236
+    ],
+    [
+     "begin.",
+     242
+    ]
+   ]
+  },
+  {
+   "id": "N002",
+   "speaker": "teacher",
+   "text": "Today: what the paper covers, where the marks are, and how to pass it in one attempt.",
+   "start": 289,
+   "dur": 184,
+   "hold": 0,
+   "audio": null,
+   "words": [
+    [
+     "Today,",
+     7
+    ],
+    [
+     "what",
+     29
+    ],
+    [
+     "the",
+     35
+    ],
+    [
+     "paper",
+     41
+    ],
+    [
+     "covers,",
+     47
+    ],
+    [
+     "where",
+     71
+    ],
+    [
+     "the",
+     79
+    ],
+    [
+     "marks",
+     83
+    ],
+    [
+     "are,",
+     92
+    ],
+    [
+     "and",
+     108
+    ],
+    [
+     "how",
+     116
+    ],
+    [
+     "to",
+     125
+    ],
+    [
+     "pass",
+     130
+    ],
+    [
+     "it",
+     137
+    ],
+    [
+     "in",
+     145
+    ],
+    [
+     "one",
+     152
+    ],
+    [
+     "attempt.",
+     161
+    ]
+   ]
+  },
+  {
+   "id": "N003",
+   "speaker": "teacher",
+   "text": "Let me start with a story. It is made up, but you may know someone like this.",
+   "start": 472,
+   "dur": 165,
+   "hold": 0,
+   "audio": null,
+   "words": [
+    [
+     "Let",
+     10
+    ],
+    [
+     "me",
+     13
+    ],
+    [
+     "start",
+     18
+    ],
+    [
+     "with",
+     27
+    ],
+    [
+     "a",
+     34
+    ],
+    [
+     "story.",
+     39
+    ],
+    [
+     "It",
+     63
+    ],
+    [
+     "is",
+     67
+    ],
+    [
+     "made",
+     71
+    ],
+    [
+     "up,",
+     78
+    ],
+    [
+     "but",
+     93
+    ],
+    [
+     "you",
+     99
+    ],
+    [
+     "may",
+     104
+    ],
+    [
+     "know",
+     112
+    ],
+    [
+     "someone",
+     120
+    ],
+    [
+     "like",
+     129
+    ],
+    [
+     "this.",
+     138
+    ]
+   ]
+  },
+  {
+   "id": "N004",
+   "speaker": "teacher",
+   "text": "Kiran, a scale two officer in Madurai, sat this paper last year.",
+   "start": 637,
+   "dur": 137,
+   "hold": 0,
+   "audio": null,
+   "words": [
+    [
+     "Kiran,",
+     11
+    ],
+    [
+     "a",
+     27
+    ],
+    [
+     "Scale",
+     31
+    ],
+    [
+     "2",
+     39
+    ],
+    [
+     "officer",
+     48
+    ],
+    [
+     "in",
+     57
+    ],
+    [
+     "Madurai,",
+     67
+    ],
+    [
+     "sacked",
+     83
+    ],
+    [
+     "this",
+     92
+    ],
+    [
+     "paper",
+     101
+    ],
+    [
+     "last",
+     109
+    ],
+    [
+     "year.",
+     119
+    ]
+   ]
+  },
+  {
+   "id": "N005",
+   "speaker": "teacher",
+   "text": "Three months of evenings went into it. Kiran read the whole book, chapter by chapter, and gave every chapter the same time.",
+   "start": 775,
+   "dur": 266,
+   "hold": 0,
+   "audio": null,
+   "words": [
+    [
+     "Three",
+     9
+    ],
+    [
+     "months",
+     18
+    ],
+    [
+     "of",
+     34
+    ],
+    [
+     "evenings",
+     41
+    ],
+    [
+     "went",
+     49
+    ],
+    [
+     "into",
+     61
+    ],
+    [
+     "it.",
+     70
+    ],
+    [
+     "Kiran",
+     79
+    ],
+    [
+     "read",
+     101
+    ],
+    [
+     "the",
+     109
+    ],
+    [
+     "whole",
+     116
+    ],
+    [
+     "book,",
+     130
+    ],
+    [
+     "chapter",
+     154
+    ],
+    [
+     "by",
+     157
+    ],
+    [
+     "chapter,",
+     167
+    ],
+    [
+     "and",
+     184
+    ],
+    [
+     "gave",
+     194
+    ],
+    [
+     "every",
+     200
+    ],
+    [
+     "chapter",
+     218
+    ],
+    [
+     "the",
+     228
+    ],
+    [
+     "same",
+     236
+    ],
+    [
+     "time.",
+     245
+    ]
+   ]
+  },
+  {
+   "id": "N006",
+   "speaker": "teacher",
+   "text": "And the result was forty-six, four marks short. So was the problem effort, or aim?",
+   "start": 1041,
+   "dur": 225,
+   "hold": 150,
+   "audio": null,
+   "words": [
+    [
+     "And",
+     9
+    ],
+    [
+     "the",
+     12
+    ],
+    [
+     "result",
+     15
+    ],
+    [
+     "was",
+     25
+    ],
+    [
+     "46.",
+     38
+    ],
+    [
+     "Four",
+     90
+    ],
+    [
+     "marks",
+     102
+    ],
+    [
+     "short.",
+     113
+    ],
+    [
+     "So",
+     152
+    ],
+    [
+     "was",
+     153
+    ],
+    [
+     "the",
+     157
+    ],
+    [
+     "problem",
+     163
+    ],
+    [
+     "effort",
+     173
+    ],
+    [
+     "or",
+     188
+    ],
+    [
+     "aim?",
+     205
+    ]
+   ]
+  },
+  {
+   "id": "N007",
+   "speaker": "teacher",
+   "text": "Aim. Three months of evenings is real effort. But this paper does not ask every chapter equally, and Kiran gave them all equal time.",
+   "start": 1416,
+   "dur": 303,
+   "hold": 0,
+   "audio": null,
+   "words": [
+    [
+     "Aim.",
+     12
+    ],
+    [
+     "Three",
+     38
+    ],
+    [
+     "months",
+     47
+    ],
+    [
+     "of",
+     57
+    ],
+    [
+     "evenings",
+     66
+    ],
+    [
+     "is",
+     75
+    ],
+    [
+     "real",
+     86
+    ],
+    [
+     "effort.",
+     99
+    ],
+    [
+     "But",
+     124
+    ],
+    [
+     "this",
+     130
+    ],
+    [
+     "paper",
+     137
+    ],
+    [
+     "does",
+     146
+    ],
+    [
+     "not",
+     155
+    ],
+    [
+     "ask",
+     165
+    ],
+    [
+     "every",
+     174
+    ],
+    [
+     "chapter",
+     188
+    ],
+    [
+     "equally,",
+     200
+    ],
+    [
+     "and",
+     224
+    ],
+    [
+     "Kiran",
+     232
+    ],
+    [
+     "gave",
+     245
+    ],
+    [
+     "them",
+     252
+    ],
+    [
+     "all",
+     259
+    ],
+    [
+     "equal",
+     272
+    ],
+    [
+     "time.",
+     285
+    ]
+   ]
+  },
+  {
+   "id": "N008",
+   "speaker": "teacher",
+   "text": "So today we fix the aim, before you study a single topic.",
+   "start": 1718,
+   "dur": 140,
+   "hold": 0,
+   "audio": null,
+   "words": [
+    [
+     "So",
+     7
+    ],
+    [
+     "today,",
+     14
+    ],
+    [
+     "we",
+     28
+    ],
+    [
+     "fix",
+     36
+    ],
+    [
+     "the",
+     46
+    ],
+    [
+     "aim,",
+     54
+    ],
+    [
+     "before",
+     70
+    ],
+    [
+     "you",
+     82
+    ],
+    [
+     "study",
+     88
+    ],
+    [
+     "a",
+     98
+    ],
+    [
+     "single",
+     106
+    ],
+    [
+     "topic.",
+     119
+    ]
+   ]
+  },
+  {
+   "id": "N009",
+   "speaker": "teacher",
+   "text": "First, the paper itself. CAIIB has five papers: four compulsory ones, and one elective you choose.",
+   "start": 1858,
+   "dur": 264,
+   "hold": 0,
+   "audio": null,
+   "words": [
+    [
+     "First,",
+     8
+    ],
+    [
+     "the",
+     32
+    ],
+    [
+     "paper",
+     35
+    ],
+    [
+     "itself.",
+     44
+    ],
+    [
+     "CAIIB",
+     94
+    ],
+    [
+     "has",
+     112
+    ],
+    [
+     "five",
+     121
+    ],
+    [
+     "papers.",
+     132
+    ],
+    [
+     "Four",
+     164
+    ],
+    [
+     "compulsory",
+     169
+    ],
+    [
+     "ones,",
+     183
+    ],
+    [
+     "and",
+     205
+    ],
+    [
+     "one",
+     210
+    ],
+    [
+     "elective",
+     218
+    ],
+    [
+     "you",
+     235
+    ],
+    [
+     "choose.",
+     243
+    ]
+   ]
+  },
+  {
+   "id": "N010",
+   "speaker": "teacher",
+   "text": "Bank Financial Management, B-F-M for short, is one of the four compulsory papers.",
+   "start": 2122,
+   "dur": 173,
+   "hold": 0,
+   "audio": null,
+   "words": [
+    [
+     "Bank",
+     11
+    ],
+    [
+     "Financial",
+     16
+    ],
+    [
+     "Management,",
+     29
+    ],
+    [
+     "BFM",
+     59
+    ],
+    [
+     "for",
+     74
+    ],
+    [
+     "short,",
+     83
+    ],
+    [
+     "is",
+     100
+    ],
+    [
+     "one",
+     105
+    ],
+    [
+     "of",
+     113
+    ],
+    [
+     "the",
+     117
+    ],
+    [
+     "four",
+     121
+    ],
+    [
+     "compulsory",
+     131
+    ],
+    [
+     "papers.",
+     149
+    ]
+   ]
+  },
+  {
+   "id": "N011",
+   "speaker": "teacher",
+   "text": "One hundred questions, one hundred marks, two hours, all objective, all online.",
+   "start": 2295,
+   "dur": 170,
+   "hold": 0,
+   "audio": null,
+   "words": [
+    [
+     "One",
+     9
+    ],
+    [
+     "hundred",
+     12
+    ],
+    [
+     "questions,",
+     21
+    ],
+    [
+     "one",
+     46
+    ],
+    [
+     "hundred",
+     51
+    ],
+    [
+     "marks,",
+     60
+    ],
+    [
+     "two",
+     81
+    ],
+    [
+     "hours,",
+     85
+    ],
+    [
+     "all",
+     106
+    ],
+    [
+     "objective,",
+     112
+    ],
+    [
+     "all",
+     139
+    ],
+    [
+     "online.",
+     146
+    ]
+   ]
+  },
+  {
+   "id": "N012",
+   "speaker": "teacher",
+   "text": "Some questions come as a case: a short story with a bank's figures, followed by three to five questions on that one story.",
+   "start": 2465,
+   "dur": 235,
+   "hold": 0,
+   "audio": null,
+   "words": [
+    [
+     "Some",
+     9
+    ],
+    [
+     "questions",
+     17
+    ],
+    [
+     "come",
+     30
+    ],
+    [
+     "as",
+     39
+    ],
+    [
+     "a",
+     44
+    ],
+    [
+     "case.",
+     49
+    ],
+    [
+     "A",
+     70
+    ],
+    [
+     "short",
+     74
+    ],
+    [
+     "story",
+     83
+    ],
+    [
+     "with",
+     94
+    ],
+    [
+     "a",
+     103
+    ],
+    [
+     "bank's",
+     107
+    ],
+    [
+     "figures,",
+     118
+    ],
+    [
+     "followed",
+     137
+    ],
+    [
+     "by",
+     145
+    ],
+    [
+     "three",
+     154
+    ],
+    [
+     "to",
+     163
+    ],
+    [
+     "five",
+     168
+    ],
+    [
+     "questions",
+     175
+    ],
+    [
+     "on",
+     188
+    ],
+    [
+     "that",
+     198
+    ],
+    [
+     "one",
+     205
+    ],
+    [
+     "story.",
+     215
+    ]
+   ]
+  },
+  {
+   "id": "N013",
+   "speaker": "teacher",
+   "text": "And not every question gives you choices. Some sums have no options at all: you type in the number, so it has to be exact.",
+   "start": 2700,
+   "dur": 246,
+   "hold": 0,
+   "audio": null,
+   "words": [
+    [
+     "And",
+     7
+    ],
+    [
+     "not",
+     15
+    ],
+    [
+     "every",
+     22
+    ],
+    [
+     "question",
+     37
+    ],
+    [
+     "gives",
+     48
+    ],
+    [
+     "you",
+     55
+    ],
+    [
+     "choices.",
+     62
+    ],
+    [
+     "Some",
+     92
+    ],
+    [
+     "sums",
+     96
+    ],
+    [
+     "have",
+     103
+    ],
+    [
+     "no",
+     113
+    ],
+    [
+     "options",
+     124
+    ],
+    [
+     "at",
+     136
+    ],
+    [
+     "all.",
+     141
+    ],
+    [
+     "You",
+     157
+    ],
+    [
+     "type",
+     161
+    ],
+    [
+     "in",
+     172
+    ],
+    [
+     "the",
+     178
+    ],
+    [
+     "number,",
+     182
+    ],
+    [
+     "so",
+     194
+    ],
+    [
+     "it",
+     202
+    ],
+    [
+     "has",
+     205
+    ],
+    [
+     "to",
+     215
+    ],
+    [
+     "be",
+     221
+    ],
+    [
+     "exact.",
+     225
+    ]
+   ]
+  },
+  {
+   "id": "N014",
+   "speaker": "teacher",
+   "text": "The good news: there is no negative marking. A wrong answer costs nothing, so never leave a question blank.",
+   "start": 2946,
+   "dur": 228,
+   "hold": 0,
+   "audio": null,
+   "words": [
+    [
+     "The",
+     9
+    ],
+    [
+     "good",
+     14
+    ],
+    [
+     "news?",
+     19
+    ],
+    [
+     "There",
+     38
+    ],
+    [
+     "is",
+     45
+    ],
+    [
+     "no",
+     50
+    ],
+    [
+     "negative",
+     61
+    ],
+    [
+     "marking.",
+     75
+    ],
+    [
+     "A",
+     102
+    ],
+    [
+     "wrong",
+     107
+    ],
+    [
+     "answer",
+     115
+    ],
+    [
+     "costs",
+     128
+    ],
+    [
+     "nothing.",
+     139
+    ],
+    [
+     "So",
+     166
+    ],
+    [
+     "never",
+     173
+    ],
+    [
+     "leave",
+     186
+    ],
+    [
+     "a",
+     195
+    ],
+    [
+     "question",
+     200
+    ],
+    [
+     "blank.",
+     209
+    ]
+   ]
+  },
+  {
+   "id": "N015",
+   "speaker": "teacher",
+   "text": "To pass a paper, you need fifty out of a hundred.",
+   "start": 3173,
+   "dur": 102,
+   "hold": 0,
+   "audio": null,
+   "words": [
+    [
+     "To",
+     8
+    ],
+    [
+     "pass",
+     16
+    ],
+    [
+     "a",
+     23
+    ],
+    [
+     "paper,",
+     29
+    ],
+    [
+     "you",
+     45
+    ],
+    [
+     "need",
+     48
+    ],
+    [
+     "50",
+     53
+    ],
+    [
+     "out",
+     70
+    ],
+    [
+     "of",
+     77
+    ],
+    [
+     "100.",
+     82
+    ]
+   ]
+  },
+  {
+   "id": "N016",
+   "speaker": "teacher",
+   "text": "There is a second route. It works only if you write all five papers, the four compulsory ones and your elective, in the same attempt.",
+   "start": 3275,
+   "dur": 255,
+   "hold": 0,
+   "audio": null,
+   "words": [
+    [
+     "There",
+     8
+    ],
+    [
+     "is",
+     18
+    ],
+    [
+     "a",
+     23
+    ],
+    [
+     "second",
+     28
+    ],
+    [
+     "route.",
+     35
+    ],
+    [
+     "It",
+     55
+    ],
+    [
+     "works",
+     61
+    ],
+    [
+     "only",
+     70
+    ],
+    [
+     "if",
+     83
+    ],
+    [
+     "you",
+     91
+    ],
+    [
+     "write",
+     95
+    ],
+    [
+     "all",
+     102
+    ],
+    [
+     "five",
+     115
+    ],
+    [
+     "papers,",
+     124
+    ],
+    [
+     "the",
+     148
+    ],
+    [
+     "four",
+     152
+    ],
+    [
+     "compulsory",
+     158
+    ],
+    [
+     "ones,",
+     172
+    ],
+    [
+     "and",
+     188
+    ],
+    [
+     "your",
+     195
+    ],
+    [
+     "elective",
+     199
+    ],
+    [
+     "in",
+     216
+    ],
+    [
+     "the",
+     226
+    ],
+    [
+     "same",
+     230
+    ],
+    [
+     "attempt.",
+     241
+    ]
+   ]
+  },
+  {
+   "id": "N017",
+   "speaker": "teacher",
+   "text": "Then forty-five in each paper is enough, as long as your average across all five comes to fifty.",
+   "start": 3530,
+   "dur": 204,
+   "hold": 0,
+   "audio": null,
+   "words": [
+    [
+     "Then,",
+     0
+    ],
+    [
+     "45",
+     29
+    ],
+    [
+     "in",
+     40
+    ],
+    [
+     "each",
+     53
+    ],
+    [
+     "paper",
+     61
+    ],
+    [
+     "is",
+     69
+    ],
+    [
+     "enough,",
+     76
+    ],
+    [
+     "as",
+     94
+    ],
+    [
+     "long",
+     99
+    ],
+    [
+     "as",
+     106
+    ],
+    [
+     "your",
+     115
+    ],
+    [
+     "average",
+     119
+    ],
+    [
+     "across",
+     133
+    ],
+    [
+     "all",
+     145
+    ],
+    [
+     "five",
+     156
+    ],
+    [
+     "comes",
+     167
+    ],
+    [
+     "to",
+     178
+    ],
+    [
+     "50.",
+     185
+    ]
+   ]
+  },
+  {
+   "id": "N018",
+   "speaker": "teacher",
+   "text": "Either way, fifty passes. But aim for sixty, so a few hard questions cannot sink you.",
+   "start": 3734,
+   "dur": 204,
+   "hold": 0,
+   "audio": null,
+   "words": [
+    [
+     "Either",
+     9
+    ],
+    [
+     "way,",
+     18
+    ],
+    [
+     "50",
+     38
+    ],
+    [
+     "passes.",
+     45
+    ],
+    [
+     "But",
+     75
+    ],
+    [
+     "aim",
+     80
+    ],
+    [
+     "for",
+     90
+    ],
+    [
+     "60,",
+     97
+    ],
+    [
+     "so",
+     117
+    ],
+    [
+     "a",
+     125
+    ],
+    [
+     "few",
+     128
+    ],
+    [
+     "hard",
+     136
+    ],
+    [
+     "questions",
+     149
+    ],
+    [
+     "cannot",
+     162
+    ],
+    [
+     "sink",
+     175
+    ],
+    [
+     "you.",
+     186
+    ]
+   ]
+  },
+  {
+   "id": "N019",
+   "speaker": "teacher",
+   "text": "One more rule, and it catches many people. RBI changes its rules all the time, so which rules does the exam follow?",
+   "start": 3938,
+   "dur": 247,
+   "hold": 0,
+   "audio": null,
+   "words": [
+    [
+     "One",
+     8
+    ],
+    [
+     "more",
+     17
+    ],
+    [
+     "rule,",
+     24
+    ],
+    [
+     "and",
+     39
+    ],
+    [
+     "it",
+     41
+    ],
+    [
+     "catches",
+     44
+    ],
+    [
+     "many",
+     53
+    ],
+    [
+     "people.",
+     65
+    ],
+    [
+     "RBI",
+     97
+    ],
+    [
+     "changes",
+     108
+    ],
+    [
+     "its",
+     124
+    ],
+    [
+     "rules",
+     134
+    ],
+    [
+     "all",
+     142
+    ],
+    [
+     "the",
+     157
+    ],
+    [
+     "time.",
+     162
+    ],
+    [
+     "So",
+     182
+    ],
+    [
+     "which",
+     183
+    ],
+    [
+     "rules",
+     192
+    ],
+    [
+     "does",
+     201
+    ],
+    [
+     "the",
+     209
+    ],
+    [
+     "exam",
+     215
+    ],
+    [
+     "follow?",
+     224
+    ]
+   ]
+  },
+  {
+   "id": "N020",
+   "speaker": "teacher",
+   "text": "IIBF fixes a cut-off date. For exams from March to August, the rules count up to the thirty-first of December of the year before.",
+   "start": 4184,
+   "dur": 267,
+   "hold": 0,
+   "audio": null,
+   "words": [
+    [
+     "IIBF",
+     11
+    ],
+    [
+     "fixes",
+     29
+    ],
+    [
+     "a",
+     41
+    ],
+    [
+     "cut",
+     52
+    ],
+    [
+     "-off",
+     58
+    ],
+    [
+     "date.",
+     64
+    ],
+    [
+     "For",
+     83
+    ],
+    [
+     "exams",
+     89
+    ],
+    [
+     "from",
+     100
+    ],
+    [
+     "March",
+     110
+    ],
+    [
+     "to",
+     119
+    ],
+    [
+     "August,",
+     128
+    ],
+    [
+     "the",
+     150
+    ],
+    [
+     "rules",
+     155
+    ],
+    [
+     "count",
+     163
+    ],
+    [
+     "up",
+     173
+    ],
+    [
+     "to",
+     181
+    ],
+    [
+     "the",
+     186
+    ],
+    [
+     "31st",
+     190
+    ],
+    [
+     "of",
+     212
+    ],
+    [
+     "December",
+     213
+    ],
+    [
+     "of",
+     224
+    ],
+    [
+     "the",
+     233
+    ],
+    [
+     "year",
+     239
+    ],
+    [
+     "before.",
+     245
+    ]
+   ]
+  },
+  {
+   "id": "N021",
+   "speaker": "teacher",
+   "text": "For exams from September to February, they count up to the thirtieth of June.",
+   "start": 4452,
+   "dur": 140,
+   "hold": 0,
+   "audio": null,
+   "words": [
+    [
+     "For",
+     7
+    ],
+    [
+     "exams",
+     14
+    ],
+    [
+     "from",
+     22
+    ],
+    [
+     "September",
+     32
+    ],
+    [
+     "to",
+     45
+    ],
+    [
+     "February,",
+     54
+    ],
+    [
+     "they",
+     77
+    ],
+    [
+     "count",
+     81
+    ],
+    [
+     "up",
+     89
+    ],
+    [
+     "to",
+     97
+    ],
+    [
+     "the",
+     102
+    ],
+    [
+     "30th",
+     105
+    ],
+    [
+     "of",
+     120
+    ],
+    [
+     "June.",
+     124
+    ]
+   ]
+  },
+  {
+   "id": "N022",
+   "speaker": "teacher",
+   "text": "So for the May and June twenty twenty-seven exam, this course teaches every rule as it stood on the thirty-first of December, twenty twenty-six.",
+   "start": 4592,
+   "dur": 273,
+   "hold": 0,
+   "audio": null,
+   "words": [
+    [
+     "So",
+     9
+    ],
+    [
+     "for",
+     13
+    ],
+    [
+     "the",
+     17
+    ],
+    [
+     "May",
+     21
+    ],
+    [
+     "and",
+     29
+    ],
+    [
+     "June",
+     37
+    ],
+    [
+     "2027",
+     45
+    ],
+    [
+     "exam,",
+     77
+    ],
+    [
+     "this",
+     98
+    ],
+    [
+     "course",
+     107
+    ],
+    [
+     "teaches",
+     117
+    ],
+    [
+     "every",
+     129
+    ],
+    [
+     "rule",
+     146
+    ],
+    [
+     "as",
+     156
+    ],
+    [
+     "it",
+     167
+    ],
+    [
+     "stood",
+     172
+    ],
+    [
+     "on",
+     180
+    ],
+    [
+     "the",
+     187
+    ],
+    [
+     "31st",
+     191
+    ],
+    [
+     "of",
+     212
+    ],
+    [
+     "December,",
+     215
+    ],
+    [
+     "2026.",
+     238
+    ]
+   ]
+  },
+  {
+   "id": "N023",
+   "speaker": "teacher",
+   "text": "If a rule was announced before that date but starts later, the lesson tells you it is coming.",
+   "start": 4865,
+   "dur": 173,
+   "hold": 0,
+   "audio": null,
+   "words": [
+    [
+     "If",
+     9
+    ],
+    [
+     "a",
+     15
+    ],
+    [
+     "rule",
+     19
+    ],
+    [
+     "was",
+     24
+    ],
+    [
+     "announced",
+     29
+    ],
+    [
+     "before",
+     40
+    ],
+    [
+     "that",
+     53
+    ],
+    [
+     "date,",
+     60
+    ],
+    [
+     "but",
+     71
+    ],
+    [
+     "starts",
+     76
+    ],
+    [
+     "later,",
+     85
+    ],
+    [
+     "the",
+     109
+    ],
+    [
+     "lesson",
+     113
+    ],
+    [
+     "tells",
+     122
+    ],
+    [
+     "you",
+     133
+    ],
+    [
+     "it",
+     142
+    ],
+    [
+     "is",
+     149
+    ],
+    [
+     "coming.",
+     153
+    ]
+   ]
+  },
+  {
+   "id": "N024",
+   "speaker": "teacher",
+   "text": "Now the syllabus. IIBF splits the paper into four modules. Each module has units, like chapters, and each unit has a list of topics.",
+   "start": 5038,
+   "dur": 311,
+   "hold": 0,
+   "audio": null,
+   "words": [
+    [
+     "Now,",
+     11
+    ],
+    [
+     "the",
+     28
+    ],
+    [
+     "syllabus.",
+     30
+    ],
+    [
+     "IIBF",
+     67
+    ],
+    [
+     "splits",
+     82
+    ],
+    [
+     "the",
+     95
+    ],
+    [
+     "paper",
+     102
+    ],
+    [
+     "into",
+     111
+    ],
+    [
+     "four",
+     120
+    ],
+    [
+     "modules.",
+     131
+    ],
+    [
+     "Each",
+     158
+    ],
+    [
+     "module",
+     168
+    ],
+    [
+     "has",
+     180
+    ],
+    [
+     "units,",
+     188
+    ],
+    [
+     "like",
+     210
+    ],
+    [
+     "chapters,",
+     215
+    ],
+    [
+     "and",
+     240
+    ],
+    [
+     "each",
+     245
+    ],
+    [
+     "unit",
+     254
+    ],
+    [
+     "has",
+     265
+    ],
+    [
+     "a",
+     273
+    ],
+    [
+     "list",
+     278
+    ],
+    [
+     "of",
+     282
+    ],
+    [
+     "topics.",
+     290
+    ]
+   ]
+  },
+  {
+   "id": "N025",
+   "speaker": "teacher",
+   "text": "Think of the four modules as four views of one bank. Module A is the counter, where money crosses borders.",
+   "start": 5349,
+   "dur": 231,
+   "hold": 0,
+   "audio": null,
+   "words": [
+    [
+     "Think",
+     9
+    ],
+    [
+     "of",
+     12
+    ],
+    [
+     "the",
+     17
+    ],
+    [
+     "four",
+     21
+    ],
+    [
+     "modules",
+     28
+    ],
+    [
+     "as",
+     40
+    ],
+    [
+     "four",
+     51
+    ],
+    [
+     "views",
+     63
+    ],
+    [
+     "of",
+     72
+    ],
+    [
+     "one",
+     82
+    ],
+    [
+     "bank.",
+     93
+    ],
+    [
+     "Module",
+     122
+    ],
+    [
+     "A",
+     122
+    ],
+    [
+     "is",
+     137
+    ],
+    [
+     "the",
+     145
+    ],
+    [
+     "counter,",
+     151
+    ],
+    [
+     "where",
+     173
+    ],
+    [
+     "money",
+     180
+    ],
+    [
+     "crosses",
+     190
+    ],
+    [
+     "borders.",
+     203
+    ]
+   ]
+  },
+  {
+   "id": "N026",
+   "speaker": "teacher",
+   "text": "B is the dangers. C is the treasury desk. And D is the balance sheet, where it all lands.",
+   "start": 5581,
+   "dur": 231,
+   "hold": 0,
+   "audio": null,
+   "words": [
+    [
+     "B",
+     13
+    ],
+    [
+     "is",
+     16
+    ],
+    [
+     "the",
+     26
+    ],
+    [
+     "dangers.",
+     32
+    ],
+    [
+     "C",
+     74
+    ],
+    [
+     "is",
+     77
+    ],
+    [
+     "the",
+     86
+    ],
+    [
+     "treasury",
+     93
+    ],
+    [
+     "desk.",
+     104
+    ],
+    [
+     "And",
+     133
+    ],
+    [
+     "D",
+     137
+    ],
+    [
+     "is",
+     145
+    ],
+    [
+     "the",
+     156
+    ],
+    [
+     "balance",
+     163
+    ],
+    [
+     "sheet,",
+     173
+    ],
+    [
+     "where",
+     190
+    ],
+    [
+     "it",
+     196
+    ],
+    [
+     "all",
+     200
+    ],
+    [
+     "lands.",
+     206
+    ]
+   ]
+  },
+  {
+   "id": "N027",
+   "speaker": "teacher",
+   "text": "Module A is International Banking: money that crosses the bank's counter, from India to the world and back.",
+   "start": 5812,
+   "dur": 237,
+   "hold": 0,
+   "audio": null,
+   "words": [
+    [
+     "Module",
+     13
+    ],
+    [
+     "A",
+     19
+    ],
+    [
+     "is",
+     32
+    ],
+    [
+     "international",
+     44
+    ],
+    [
+     "banking,",
+     62
+    ],
+    [
+     "money",
+     98
+    ],
+    [
+     "that",
+     107
+    ],
+    [
+     "crosses",
+     117
+    ],
+    [
+     "the",
+     127
+    ],
+    [
+     "bank's",
+     134
+    ],
+    [
+     "counter",
+     145
+    ],
+    [
+     "from",
+     157
+    ],
+    [
+     "India",
+     172
+    ],
+    [
+     "to",
+     185
+    ],
+    [
+     "the",
+     194
+    ],
+    [
+     "world",
+     199
+    ],
+    [
+     "and",
+     209
+    ],
+    [
+     "back.",
+     220
+    ]
+   ]
+  },
+  {
+   "id": "N028",
+   "speaker": "teacher",
+   "text": "Think of an exporter shipping goods.",
+   "start": 6048,
+   "dur": 76,
+   "hold": 0,
+   "audio": null,
+   "words": [
+    [
+     "Think",
+     6
+    ],
+    [
+     "of",
+     16
+    ],
+    [
+     "an",
+     22
+    ],
+    [
+     "exporter",
+     25
+    ],
+    [
+     "shipping",
+     42
+    ],
+    [
+     "goods.",
+     55
+    ]
+   ]
+  },
+  {
+   "id": "N029",
+   "speaker": "teacher",
+   "text": "You will learn how the bank sets the exchange rate, how it finances the shipment, and how it gets paid.",
+   "start": 6125,
+   "dur": 194,
+   "hold": 0,
+   "audio": null,
+   "words": [
+    [
+     "You",
+     8
+    ],
+    [
+     "will",
+     14
+    ],
+    [
+     "learn",
+     19
+    ],
+    [
+     "how",
+     25
+    ],
+    [
+     "the",
+     34
+    ],
+    [
+     "bank",
+     40
+    ],
+    [
+     "sets",
+     47
+    ],
+    [
+     "the",
+     55
+    ],
+    [
+     "exchange",
+     63
+    ],
+    [
+     "rate,",
+     76
+    ],
+    [
+     "how",
+     98
+    ],
+    [
+     "it",
+     101
+    ],
+    [
+     "finances",
+     107
+    ],
+    [
+     "the",
+     122
+    ],
+    [
+     "shipment,",
+     131
+    ],
+    [
+     "and",
+     149
+    ],
+    [
+     "how",
+     155
+    ],
+    [
+     "it",
+     161
+    ],
+    [
+     "gets",
+     166
+    ],
+    [
+     "paid.",
+     173
+    ]
+   ]
+  },
+  {
+   "id": "N030",
+   "speaker": "teacher",
+   "text": "That means letters of credit, a bank's promise to pay the exporter against the right documents, and insurance against a foreign buyer who never pays.",
+   "start": 6318,
+   "dur": 286,
+   "hold": 0,
+   "audio": null,
+   "words": [
+    [
+     "That",
+     9
+    ],
+    [
+     "means",
+     13
+    ],
+    [
+     "letters",
+     23
+    ],
+    [
+     "of",
+     36
+    ],
+    [
+     "credit,",
+     43
+    ],
+    [
+     "a",
+     70
+    ],
+    [
+     "bank's",
+     71
+    ],
+    [
+     "promise",
+     82
+    ],
+    [
+     "to",
+     92
+    ],
+    [
+     "pay",
+     100
+    ],
+    [
+     "the",
+     107
+    ],
+    [
+     "exporter",
+     112
+    ],
+    [
+     "against",
+     127
+    ],
+    [
+     "the",
+     138
+    ],
+    [
+     "right",
+     145
+    ],
+    [
+     "documents,",
+     150
+    ],
+    [
+     "and",
+     174
+    ],
+    [
+     "insurance",
+     185
+    ],
+    [
+     "against",
+     204
+    ],
+    [
+     "a",
+     218
+    ],
+    [
+     "foreign",
+     225
+    ],
+    [
+     "buyer",
+     234
+    ],
+    [
+     "who",
+     244
+    ],
+    [
+     "never",
+     255
+    ],
+    [
+     "pays.",
+     265
+    ]
+   ]
+  },
+  {
+   "id": "N031",
+   "speaker": "teacher",
+   "text": "The module also covers money residents send abroad under a yearly limit, called the Liberalised Remittance Scheme.",
+   "start": 6604,
+   "dur": 217,
+   "hold": 0,
+   "audio": null,
+   "words": [
+    [
+     "The",
+     8
+    ],
+    [
+     "module",
+     17
+    ],
+    [
+     "also",
+     25
+    ],
+    [
+     "covers",
+     39
+    ],
+    [
+     "money",
+     51
+    ],
+    [
+     "residents",
+     62
+    ],
+    [
+     "send",
+     79
+    ],
+    [
+     "abroad",
+     91
+    ],
+    [
+     "under",
+     102
+    ],
+    [
+     "a",
+     115
+    ],
+    [
+     "yearly",
+     119
+    ],
+    [
+     "limit,",
+     129
+    ],
+    [
+     "called",
+     152
+    ],
+    [
+     "the",
+     161
+    ],
+    [
+     "Liberalised",
+     170
+    ],
+    [
+     "Remittance",
+     191
+    ],
+    [
+     "Scheme.",
+     205
+    ]
+   ]
+  },
+  {
+   "id": "N032",
+   "speaker": "teacher",
+   "text": "Then accounts for Non-Resident Indians, called N-R-I accounts, and the links a bank keeps with banks abroad to pay money there.",
+   "start": 6821,
+   "dur": 271,
+   "hold": 0,
+   "audio": null,
+   "words": [
+    [
+     "Then",
+     0
+    ],
+    [
+     "accounts",
+     26
+    ],
+    [
+     "for",
+     40
+    ],
+    [
+     "non",
+     50
+    ],
+    [
+     "-resident",
+     59
+    ],
+    [
+     "Indians,",
+     71
+    ],
+    [
+     "called",
+     95
+    ],
+    [
+     "NRI",
+     100
+    ],
+    [
+     "accounts,",
+     119
+    ],
+    [
+     "and",
+     140
+    ],
+    [
+     "the",
+     150
+    ],
+    [
+     "links",
+     154
+    ],
+    [
+     "a",
+     163
+    ],
+    [
+     "bank",
+     172
+    ],
+    [
+     "keeps",
+     178
+    ],
+    [
+     "with",
+     188
+    ],
+    [
+     "banks",
+     197
+    ],
+    [
+     "abroad",
+     206
+    ],
+    [
+     "to",
+     218
+    ],
+    [
+     "pay",
+     230
+    ],
+    [
+     "money",
+     237
+    ],
+    [
+     "there.",
+     245
+    ]
+   ]
+  },
+  {
+   "id": "N033",
+   "speaker": "teacher",
+   "text": "Smaller units finish it: foreign loans Indian companies take, foreign investment into India, the forex regulators, the GIFT City centre, and trade technology.",
+   "start": 7092,
+   "dur": 316,
+   "hold": 0,
+   "audio": null,
+   "words": [
+    [
+     "Smaller",
+     12
+    ],
+    [
+     "units",
+     19
+    ],
+    [
+     "finish",
+     26
+    ],
+    [
+     "it.",
+     37
+    ],
+    [
+     "Foreign",
+     60
+    ],
+    [
+     "loans",
+     65
+    ],
+    [
+     "Indian",
+     73
+    ],
+    [
+     "companies",
+     88
+    ],
+    [
+     "take,",
+     100
+    ],
+    [
+     "foreign",
+     124
+    ],
+    [
+     "investment",
+     130
+    ],
+    [
+     "into",
+     146
+    ],
+    [
+     "India,",
+     157
+    ],
+    [
+     "the",
+     181
+    ],
+    [
+     "forex",
+     184
+    ],
+    [
+     "regulators,",
+     197
+    ],
+    [
+     "the",
+     228
+    ],
+    [
+     "gift",
+     230
+    ],
+    [
+     "city",
+     237
+    ],
+    [
+     "centre,",
+     245
+    ],
+    [
+     "and",
+     271
+    ],
+    [
+     "trade",
+     276
+    ],
+    [
+     "technology.",
+     286
+    ]
+   ]
+  },
+  {
+   "id": "N034",
+   "speaker": "teacher",
+   "text": "Module B is Risk Management: everything that can go wrong for a bank, and how a bank guards against it.",
+   "start": 7409,
+   "dur": 221,
+   "hold": 0,
+   "audio": null,
+   "words": [
+    [
+     "Module",
+     11
+    ],
+    [
+     "B",
+     14
+    ],
+    [
+     "is",
+     28
+    ],
+    [
+     "risk",
+     42
+    ],
+    [
+     "management.",
+     54
+    ],
+    [
+     "Everything",
+     89
+    ],
+    [
+     "that",
+     99
+    ],
+    [
+     "can",
+     109
+    ],
+    [
+     "go",
+     114
+    ],
+    [
+     "wrong",
+     121
+    ],
+    [
+     "for",
+     129
+    ],
+    [
+     "a",
+     135
+    ],
+    [
+     "bank,",
+     140
+    ],
+    [
+     "and",
+     155
+    ],
+    [
+     "how",
+     160
+    ],
+    [
+     "a",
+     170
+    ],
+    [
+     "bank",
+     175
+    ],
+    [
+     "guards",
+     181
+    ],
+    [
+     "against",
+     195
+    ],
+    [
+     "it.",
+     206
+    ]
+   ]
+  },
+  {
+   "id": "N035",
+   "speaker": "teacher",
+   "text": "The heart of it is capital.",
+   "start": 7630,
+   "dur": 63,
+   "hold": 0,
+   "audio": null,
+   "words": [
+    [
+     "The",
+     6
+    ],
+    [
+     "heart",
+     14
+    ],
+    [
+     "of",
+     22
+    ],
+    [
+     "it",
+     27
+    ],
+    [
+     "is",
+     32
+    ],
+    [
+     "capital.",
+     44
+    ]
+   ]
+  },
+  {
+   "id": "N036",
+   "speaker": "teacher",
+   "text": "The Basel rules, agreed between countries, say how much of its own money a bank must keep against its risks.",
+   "start": 7693,
+   "dur": 228,
+   "hold": 0,
+   "audio": null,
+   "words": [
+    [
+     "The",
+     6
+    ],
+    [
+     "Basel",
+     17
+    ],
+    [
+     "Rules,",
+     31
+    ],
+    [
+     "agreed",
+     47
+    ],
+    [
+     "between",
+     57
+    ],
+    [
+     "countries,",
+     69
+    ],
+    [
+     "say",
+     97
+    ],
+    [
+     "how",
+     102
+    ],
+    [
+     "much",
+     112
+    ],
+    [
+     "of",
+     118
+    ],
+    [
+     "its",
+     122
+    ],
+    [
+     "own",
+     127
+    ],
+    [
+     "money",
+     138
+    ],
+    [
+     "a",
+     148
+    ],
+    [
+     "bank",
+     156
+    ],
+    [
+     "must",
+     162
+    ],
+    [
+     "keep",
+     176
+    ],
+    [
+     "against",
+     189
+    ],
+    [
+     "its",
+     200
+    ],
+    [
+     "risks.",
+     208
+    ]
+   ]
+  },
+  {
+   "id": "N037",
+   "speaker": "teacher",
+   "text": "And capital adequacy asks whether that money is enough. Those sums come in every exam.",
+   "start": 7921,
+   "dur": 199,
+   "hold": 0,
+   "audio": null,
+   "words": [
+    [
+     "And",
+     8
+    ],
+    [
+     "capital",
+     17
+    ],
+    [
+     "adequacy",
+     26
+    ],
+    [
+     "asks",
+     48
+    ],
+    [
+     "whether",
+     61
+    ],
+    [
+     "that",
+     73
+    ],
+    [
+     "money",
+     80
+    ],
+    [
+     "is",
+     88
+    ],
+    [
+     "enough.",
+     97
+    ],
+    [
+     "Those",
+     127
+    ],
+    [
+     "sums",
+     136
+    ],
+    [
+     "come",
+     145
+    ],
+    [
+     "in",
+     155
+    ],
+    [
+     "every",
+     163
+    ],
+    [
+     "exam.",
+     175
+    ]
+   ]
+  },
+  {
+   "id": "N038",
+   "speaker": "teacher",
+   "text": "Then the three big risks. Market risk, from prices that move. Credit risk, from borrowers who do not pay.",
+   "start": 8120,
+   "dur": 245,
+   "hold": 0,
+   "audio": null,
+   "words": [
+    [
+     "Then",
+     11
+    ],
+    [
+     "the",
+     17
+    ],
+    [
+     "three",
+     27
+    ],
+    [
+     "big",
+     39
+    ],
+    [
+     "risks.",
+     52
+    ],
+    [
+     "Market",
+     83
+    ],
+    [
+     "risk,",
+     91
+    ],
+    [
+     "from",
+     110
+    ],
+    [
+     "prices",
+     113
+    ],
+    [
+     "that",
+     125
+    ],
+    [
+     "move.",
+     134
+    ],
+    [
+     "Credit",
+     171
+    ],
+    [
+     "risk,",
+     171
+    ],
+    [
+     "from",
+     191
+    ],
+    [
+     "borrowers",
+     195
+    ],
+    [
+     "who",
+     208
+    ],
+    [
+     "do",
+     217
+    ],
+    [
+     "not",
+     221
+    ],
+    [
+     "pay.",
+     226
+    ]
+   ]
+  },
+  {
+   "id": "N039",
+   "speaker": "teacher",
+   "text": "And operational risk, from failed processes, people, systems or events outside the bank.",
+   "start": 8366,
+   "dur": 204,
+   "hold": 0,
+   "audio": null,
+   "words": [
+    [
+     "And",
+     8
+    ],
+    [
+     "operational",
+     13
+    ],
+    [
+     "risk,",
+     30
+    ],
+    [
+     "from",
+     56
+    ],
+    [
+     "failed",
+     60
+    ],
+    [
+     "processes,",
+     70
+    ],
+    [
+     "people,",
+     103
+    ],
+    [
+     "systems",
+     126
+    ],
+    [
+     "or",
+     135
+    ],
+    [
+     "events",
+     147
+    ],
+    [
+     "outside",
+     161
+    ],
+    [
+     "the",
+     172
+    ],
+    [
+     "bank.",
+     188
+    ]
+   ]
+  },
+  {
+   "id": "N040",
+   "speaker": "teacher",
+   "text": "Last comes liquidity: will the bank have cash on the day it needs it?",
+   "start": 8569,
+   "dur": 155,
+   "hold": 0,
+   "audio": null,
+   "words": [
+    [
+     "Last",
+     9
+    ],
+    [
+     "comes",
+     19
+    ],
+    [
+     "liquidity.",
+     35
+    ],
+    [
+     "Will",
+     70
+    ],
+    [
+     "the",
+     75
+    ],
+    [
+     "bank",
+     80
+    ],
+    [
+     "have",
+     86
+    ],
+    [
+     "cash",
+     94
+    ],
+    [
+     "on",
+     106
+    ],
+    [
+     "the",
+     115
+    ],
+    [
+     "day",
+     119
+    ],
+    [
+     "it",
+     125
+    ],
+    [
+     "needs",
+     128
+    ],
+    [
+     "it?",
+     137
+    ]
+   ]
+  },
+  {
+   "id": "N041",
+   "speaker": "teacher",
+   "text": "Basel sets two tests for that, one for the next thirty days and one for the coming year.",
+   "start": 8725,
+   "dur": 178,
+   "hold": 0,
+   "audio": null,
+   "words": [
+    [
+     "Basel",
+     10
+    ],
+    [
+     "sets",
+     17
+    ],
+    [
+     "two",
+     26
+    ],
+    [
+     "tests",
+     37
+    ],
+    [
+     "for",
+     48
+    ],
+    [
+     "that.",
+     55
+    ],
+    [
+     "One",
+     71
+    ],
+    [
+     "for",
+     79
+    ],
+    [
+     "the",
+     83
+    ],
+    [
+     "next",
+     87
+    ],
+    [
+     "30",
+     93
+    ],
+    [
+     "days,",
+     104
+    ],
+    [
+     "and",
+     121
+    ],
+    [
+     "one",
+     127
+    ],
+    [
+     "for",
+     134
+    ],
+    [
+     "the",
+     143
+    ],
+    [
+     "coming",
+     147
+    ],
+    [
+     "year.",
+     155
+    ]
+   ]
+  },
+  {
+   "id": "N042",
+   "speaker": "teacher",
+   "text": "Module C is Treasury Management: the desk where a bank invests its spare money and borrows when it is short.",
+   "start": 8903,
+   "dur": 220,
+   "hold": 0,
+   "audio": null,
+   "words": [
+    [
+     "Module",
+     9
+    ],
+    [
+     "C",
+     15
+    ],
+    [
+     "is",
+     30
+    ],
+    [
+     "Treasury",
+     42
+    ],
+    [
+     "Management.",
+     54
+    ],
+    [
+     "The",
+     86
+    ],
+    [
+     "desk",
+     92
+    ],
+    [
+     "where",
+     102
+    ],
+    [
+     "a",
+     110
+    ],
+    [
+     "bank",
+     114
+    ],
+    [
+     "invests",
+     120
+    ],
+    [
+     "its",
+     138
+    ],
+    [
+     "spare",
+     146
+    ],
+    [
+     "money",
+     155
+    ],
+    [
+     "and",
+     163
+    ],
+    [
+     "borrows",
+     174
+    ],
+    [
+     "when",
+     192
+    ],
+    [
+     "it",
+     195
+    ],
+    [
+     "is",
+     200
+    ],
+    [
+     "short.",
+     204
+    ]
+   ]
+  },
+  {
+   "id": "N043",
+   "speaker": "teacher",
+   "text": "You will meet its products: Treasury Bills, government bonds, short loans between banks, and the ways a bank itself raises money abroad.",
+   "start": 9123,
+   "dur": 260,
+   "hold": 0,
+   "audio": null,
+   "words": [
+    [
+     "You",
+     6
+    ],
+    [
+     "will",
+     15
+    ],
+    [
+     "meet",
+     18
+    ],
+    [
+     "its",
+     24
+    ],
+    [
+     "products.",
+     30
+    ],
+    [
+     "Treasury",
+     62
+    ],
+    [
+     "bills,",
+     66
+    ],
+    [
+     "government",
+     90
+    ],
+    [
+     "bonds,",
+     96
+    ],
+    [
+     "short",
+     125
+    ],
+    [
+     "loans",
+     129
+    ],
+    [
+     "between",
+     138
+    ],
+    [
+     "banks,",
+     150
+    ],
+    [
+     "and",
+     170
+    ],
+    [
+     "the",
+     177
+    ],
+    [
+     "ways",
+     181
+    ],
+    [
+     "a",
+     186
+    ],
+    [
+     "bank",
+     195
+    ],
+    [
+     "itself",
+     201
+    ],
+    [
+     "raises",
+     216
+    ],
+    [
+     "money",
+     230
+    ],
+    [
+     "abroad.",
+     239
+    ]
+   ]
+  },
+  {
+   "id": "N044",
+   "speaker": "teacher",
+   "text": "Then the reserves a bank must keep with RBI, and RBI's daily window, where banks borrow from it or park spare money.",
+   "start": 9383,
+   "dur": 258,
+   "hold": 0,
+   "audio": null,
+   "words": [
+    [
+     "Then",
+     8
+    ],
+    [
+     "the",
+     18
+    ],
+    [
+     "reserves",
+     28
+    ],
+    [
+     "a",
+     41
+    ],
+    [
+     "bank",
+     49
+    ],
+    [
+     "must",
+     54
+    ],
+    [
+     "keep",
+     66
+    ],
+    [
+     "with",
+     77
+    ],
+    [
+     "RBI.",
+     84
+    ],
+    [
+     "And",
+     117
+    ],
+    [
+     "RBI's",
+     120
+    ],
+    [
+     "daily",
+     141
+    ],
+    [
+     "window,",
+     148
+    ],
+    [
+     "where",
+     173
+    ],
+    [
+     "banks",
+     177
+    ],
+    [
+     "borrow",
+     186
+    ],
+    [
+     "from",
+     195
+    ],
+    [
+     "it",
+     205
+    ],
+    [
+     "or",
+     210
+    ],
+    [
+     "park",
+     219
+    ],
+    [
+     "spare",
+     228
+    ],
+    [
+     "money.",
+     238
+    ]
+   ]
+  },
+  {
+   "id": "N045",
+   "speaker": "teacher",
+   "text": "And the payment systems that move money between banks.",
+   "start": 9641,
+   "dur": 106,
+   "hold": 0,
+   "audio": null,
+   "words": [
+    [
+     "And",
+     8
+    ],
+    [
+     "the",
+     14
+    ],
+    [
+     "payment",
+     19
+    ],
+    [
+     "systems",
+     28
+    ],
+    [
+     "that",
+     41
+    ],
+    [
+     "move",
+     50
+    ],
+    [
+     "money",
+     60
+    ],
+    [
+     "between",
+     70
+    ],
+    [
+     "banks.",
+     84
+    ]
+   ]
+  },
+  {
+   "id": "N046",
+   "speaker": "teacher",
+   "text": "And the treasury's own risks: bond prices that fall when rates rise, and derivatives, the contracts that lock a price in advance.",
+   "start": 9747,
+   "dur": 276,
+   "hold": 0,
+   "audio": null,
+   "words": [
+    [
+     "And",
+     8
+    ],
+    [
+     "the",
+     18
+    ],
+    [
+     "Treasury's",
+     28
+    ],
+    [
+     "own",
+     45
+    ],
+    [
+     "risks,",
+     51
+    ],
+    [
+     "bond",
+     81
+    ],
+    [
+     "prices",
+     85
+    ],
+    [
+     "that",
+     96
+    ],
+    [
+     "fall",
+     105
+    ],
+    [
+     "when",
+     115
+    ],
+    [
+     "rates",
+     125
+    ],
+    [
+     "rise,",
+     132
+    ],
+    [
+     "and",
+     157
+    ],
+    [
+     "derivatives,",
+     164
+    ],
+    [
+     "the",
+     191
+    ],
+    [
+     "contracts",
+     197
+    ],
+    [
+     "that",
+     210
+    ],
+    [
+     "lock",
+     221
+    ],
+    [
+     "a",
+     230
+    ],
+    [
+     "price",
+     235
+    ],
+    [
+     "in",
+     243
+    ],
+    [
+     "advance.",
+     252
+    ]
+   ]
+  },
+  {
+   "id": "N047",
+   "speaker": "teacher",
+   "text": "Module D is Balance Sheet Management, where the money lands: what the bank owns, and what it owes.",
+   "start": 10023,
+   "dur": 214,
+   "hold": 0,
+   "audio": null,
+   "words": [
+    [
+     "Module",
+     13
+    ],
+    [
+     "D",
+     19
+    ],
+    [
+     "is",
+     32
+    ],
+    [
+     "Balance",
+     45
+    ],
+    [
+     "Sheet",
+     58
+    ],
+    [
+     "Management,",
+     67
+    ],
+    [
+     "where",
+     79
+    ],
+    [
+     "the",
+     98
+    ],
+    [
+     "money",
+     103
+    ],
+    [
+     "lands,",
+     110
+    ],
+    [
+     "what",
+     139
+    ],
+    [
+     "the",
+     145
+    ],
+    [
+     "bank",
+     151
+    ],
+    [
+     "owns",
+     157
+    ],
+    [
+     "and",
+     169
+    ],
+    [
+     "what",
+     186
+    ],
+    [
+     "it",
+     191
+    ],
+    [
+     "owes.",
+     196
+    ]
+   ]
+  },
+  {
+   "id": "N048",
+   "speaker": "teacher",
+   "text": "Its biggest topic is bad loans: when a loan turns non-performing, and how much money the bank must set aside for it.",
+   "start": 10238,
+   "dur": 242,
+   "hold": 0,
+   "audio": null,
+   "words": [
+    [
+     "Its",
+     8
+    ],
+    [
+     "biggest",
+     18
+    ],
+    [
+     "topic",
+     30
+    ],
+    [
+     "is",
+     42
+    ],
+    [
+     "bad",
+     54
+    ],
+    [
+     "loans,",
+     66
+    ],
+    [
+     "when",
+     87
+    ],
+    [
+     "a",
+     92
+    ],
+    [
+     "loan",
+     96
+    ],
+    [
+     "turns",
+     102
+    ],
+    [
+     "non",
+     116
+    ],
+    [
+     "-performing",
+     125
+    ],
+    [
+     "and",
+     137
+    ],
+    [
+     "how",
+     155
+    ],
+    [
+     "much",
+     163
+    ],
+    [
+     "money",
+     169
+    ],
+    [
+     "the",
+     177
+    ],
+    [
+     "bank",
+     183
+    ],
+    [
+     "must",
+     190
+    ],
+    [
+     "set",
+     200
+    ],
+    [
+     "aside",
+     210
+    ],
+    [
+     "for",
+     220
+    ],
+    [
+     "it.",
+     227
+    ]
+   ]
+  },
+  {
+   "id": "N049",
+   "speaker": "teacher",
+   "text": "You will also see capital, liquidity and interest rates again.",
+   "start": 10479,
+   "dur": 122,
+   "hold": 0,
+   "audio": null,
+   "words": [
+    [
+     "You",
+     5
+    ],
+    [
+     "will",
+     10
+    ],
+    [
+     "also",
+     13
+    ],
+    [
+     "see",
+     20
+    ],
+    [
+     "capital,",
+     30
+    ],
+    [
+     "liquidity",
+     57
+    ],
+    [
+     "and",
+     67
+    ],
+    [
+     "interest",
+     83
+    ],
+    [
+     "rates",
+     95
+    ],
+    [
+     "again.",
+     103
+    ]
+   ]
+  },
+  {
+   "id": "N050",
+   "speaker": "teacher",
+   "text": "Module B asked what can go wrong; Module D asks how the whole balance sheet handles it.",
+   "start": 10601,
+   "dur": 200,
+   "hold": 0,
+   "audio": null,
+   "words": [
+    [
+     "Module",
+     8
+    ],
+    [
+     "B",
+     8
+    ],
+    [
+     "asked",
+     22
+    ],
+    [
+     "what",
+     36
+    ],
+    [
+     "can",
+     50
+    ],
+    [
+     "go",
+     56
+    ],
+    [
+     "wrong.",
+     62
+    ],
+    [
+     "Module",
+     90
+    ],
+    [
+     "D",
+     94
+    ],
+    [
+     "asks",
+     106
+    ],
+    [
+     "how",
+     121
+    ],
+    [
+     "the",
+     139
+    ],
+    [
+     "whole",
+     144
+    ],
+    [
+     "balance",
+     155
+    ],
+    [
+     "sheet",
+     163
+    ],
+    [
+     "handles",
+     173
+    ],
+    [
+     "it.",
+     185
+    ]
+   ]
+  },
+  {
+   "id": "N051",
+   "speaker": "teacher",
+   "text": "And it ends with profit planning: how much return a bank earns for the risk it takes.",
+   "start": 10802,
+   "dur": 177,
+   "hold": 0,
+   "audio": null,
+   "words": [
+    [
+     "And",
+     3
+    ],
+    [
+     "it",
+     9
+    ],
+    [
+     "ends",
+     13
+    ],
+    [
+     "with",
+     24
+    ],
+    [
+     "profit",
+     38
+    ],
+    [
+     "planning.",
+     48
+    ],
+    [
+     "How",
+     75
+    ],
+    [
+     "much",
+     79
+    ],
+    [
+     "return",
+     86
+    ],
+    [
+     "a",
+     98
+    ],
+    [
+     "bank",
+     106
+    ],
+    [
+     "earns",
+     115
+    ],
+    [
+     "for",
+     129
+    ],
+    [
+     "the",
+     140
+    ],
+    [
+     "risk",
+     144
+    ],
+    [
+     "it",
+     152
+    ],
+    [
+     "makes.",
+     159
+    ]
+   ]
+  },
+  {
+   "id": "N052",
+   "speaker": "teacher",
+   "text": "Four modules, thirty-one units, and one hundred and ninety-five topics. Every one of them is taught in this course.",
+   "start": 10978,
+   "dur": 240,
+   "hold": 0,
+   "audio": null,
+   "words": [
+    [
+     "Four",
+     7
+    ],
+    [
+     "modules,",
+     14
+    ],
+    [
+     "31",
+     38
+    ],
+    [
+     "units",
+     49
+    ],
+    [
+     "and",
+     62
+    ],
+    [
+     "195",
+     75
+    ],
+    [
+     "topics.",
+     110
+    ],
+    [
+     "Every",
+     154
+    ],
+    [
+     "one",
+     164
+    ],
+    [
+     "of",
+     174
+    ],
+    [
+     "them",
+     179
+    ],
+    [
+     "is",
+     184
+    ],
+    [
+     "taught",
+     191
+    ],
+    [
+     "in",
+     199
+    ],
+    [
+     "this",
+     208
+    ],
+    [
+     "course.",
+     217
+    ]
+   ]
+  },
+  {
+   "id": "N053",
+   "speaker": "teacher",
+   "text": "Quick check. An exporter asks the bank for a loan to buy raw material and pack goods before shipping. Which module?",
+   "start": 11218,
+   "dur": 226,
+   "hold": 150,
+   "audio": null,
+   "words": [
+    [
+     "Quick",
+     5
+    ],
+    [
+     "check.",
+     7
+    ],
+    [
+     "An",
+     30
+    ],
+    [
+     "exporter",
+     30
+    ],
+    [
+     "asks",
+     43
+    ],
+    [
+     "the",
+     56
+    ],
+    [
+     "bank",
+     64
+    ],
+    [
+     "for",
+     71
+    ],
+    [
+     "a",
+     78
+    ],
+    [
+     "loan",
+     83
+    ],
+    [
+     "to",
+     92
+    ],
+    [
+     "buy",
+     99
+    ],
+    [
+     "raw",
+     105
+    ],
+    [
+     "material",
+     114
+    ],
+    [
+     "and",
+     127
+    ],
+    [
+     "pack",
+     139
+    ],
+    [
+     "goods",
+     148
+    ],
+    [
+     "before",
+     163
+    ],
+    [
+     "shipping.",
+     173
+    ],
+    [
+     "Which",
+     199
+    ],
+    [
+     "module?",
+     203
+    ]
+   ]
+  },
+  {
+   "id": "N054",
+   "speaker": "teacher",
+   "text": "Module A. It is export finance, and in a later lesson it gets its own name: packing credit.",
+   "start": 11594,
+   "dur": 200,
+   "hold": 0,
+   "audio": null,
+   "words": [
+    [
+     "Module",
+     15
+    ],
+    [
+     "A.",
+     15
+    ],
+    [
+     "It",
+     38
+    ],
+    [
+     "is",
+     43
+    ],
+    [
+     "Export",
+     50
+    ],
+    [
+     "Finance.",
+     65
+    ],
+    [
+     "And",
+     91
+    ],
+    [
+     "in",
+     94
+    ],
+    [
+     "a",
+     97
+    ],
+    [
+     "later",
+     101
+    ],
+    [
+     "lesson,",
+     108
+    ],
+    [
+     "it",
+     119
+    ],
+    [
+     "gets",
+     129
+    ],
+    [
+     "its",
+     135
+    ],
+    [
+     "own",
+     142
+    ],
+    [
+     "name,",
+     150
+    ],
+    [
+     "packing",
+     175
+    ],
+    [
+     "credit.",
+     179
+    ]
+   ]
+  },
+  {
+   "id": "N055",
+   "speaker": "teacher",
+   "text": "So which of those topics matter most? We did not guess.",
+   "start": 11793,
+   "dur": 128,
+   "hold": 0,
+   "audio": null,
+   "words": [
+    [
+     "So",
+     8
+    ],
+    [
+     "which",
+     12
+    ],
+    [
+     "of",
+     23
+    ],
+    [
+     "those",
+     28
+    ],
+    [
+     "topics",
+     34
+    ],
+    [
+     "matter",
+     45
+    ],
+    [
+     "most?",
+     55
+    ],
+    [
+     "We",
+     87
+    ],
+    [
+     "did",
+     94
+    ],
+    [
+     "not",
+     100
+    ],
+    [
+     "guess.",
+     110
+    ]
+   ]
+  },
+  {
+   "id": "N056",
+   "speaker": "teacher",
+   "text": "After every exam, candidates share the questions they remember. We collected them from seven exams, June twenty twenty-three to June twenty twenty-six.",
+   "start": 11921,
+   "dur": 290,
+   "hold": 0,
+   "audio": null,
+   "words": [
+    [
+     "After",
+     7
+    ],
+    [
+     "every",
+     13
+    ],
+    [
+     "exam,",
+     28
+    ],
+    [
+     "candidates",
+     60
+    ],
+    [
+     "share",
+     60
+    ],
+    [
+     "the",
+     75
+    ],
+    [
+     "questions",
+     81
+    ],
+    [
+     "they",
+     93
+    ],
+    [
+     "remember.",
+     102
+    ],
+    [
+     "We",
+     114
+    ],
+    [
+     "collected",
+     132
+    ],
+    [
+     "them",
+     142
+    ],
+    [
+     "from",
+     152
+    ],
+    [
+     "7",
+     159
+    ],
+    [
+     "exams,",
+     172
+    ],
+    [
+     "June",
+     200
+    ],
+    [
+     "2023",
+     204
+    ],
+    [
+     "to",
+     232
+    ],
+    [
+     "June",
+     244
+    ],
+    [
+     "2026.",
+     253
+    ]
+   ]
+  },
+  {
+   "id": "N057",
+   "speaker": "teacher",
+   "text": "That gave four hundred and fifty-three recalled questions. We matched each one to the official syllabus and counted.",
+   "start": 12211,
+   "dur": 228,
+   "hold": 0,
+   "audio": null,
+   "words": [
+    [
+     "That",
+     5
+    ],
+    [
+     "gave",
+     11
+    ],
+    [
+     "453",
+     20
+    ],
+    [
+     "recalled",
+     71
+    ],
+    [
+     "questions.",
+     84
+    ],
+    [
+     "We",
+     115
+    ],
+    [
+     "matched",
+     120
+    ],
+    [
+     "each",
+     129
+    ],
+    [
+     "one",
+     141
+    ],
+    [
+     "to",
+     150
+    ],
+    [
+     "the",
+     156
+    ],
+    [
+     "official",
+     160
+    ],
+    [
+     "syllabus",
+     174
+    ],
+    [
+     "and",
+     188
+    ],
+    [
+     "counted.",
+     201
+    ]
+   ]
+  },
+  {
+   "id": "N058",
+   "speaker": "teacher",
+   "text": "International Banking and Risk Management came up the most: together, about three quarters of what people remembered.",
+   "start": 12439,
+   "dur": 203,
+   "hold": 0,
+   "audio": null,
+   "words": [
+    [
+     "International",
+     12
+    ],
+    [
+     "banking",
+     12
+    ],
+    [
+     "and",
+     28
+    ],
+    [
+     "risk",
+     39
+    ],
+    [
+     "management",
+     47
+    ],
+    [
+     "came",
+     62
+    ],
+    [
+     "up",
+     71
+    ],
+    [
+     "the",
+     77
+    ],
+    [
+     "most.",
+     82
+    ],
+    [
+     "Together,",
+     106
+    ],
+    [
+     "about",
+     125
+    ],
+    [
+     "three",
+     131
+    ],
+    [
+     "quarters",
+     144
+    ],
+    [
+     "of",
+     157
+    ],
+    [
+     "what",
+     166
+    ],
+    [
+     "people",
+     172
+    ],
+    [
+     "remembered.",
+     179
+    ]
+   ]
+  },
+  {
+   "id": "N059",
+   "speaker": "teacher",
+   "text": "Treasury and Balance Sheet Management shared the rest, with Treasury at about one sixth.",
+   "start": 12642,
+   "dur": 155,
+   "hold": 0,
+   "audio": null,
+   "words": [
+    [
+     "Treasury",
+     7
+    ],
+    [
+     "and",
+     13
+    ],
+    [
+     "balance",
+     26
+    ],
+    [
+     "sheet",
+     35
+    ],
+    [
+     "management",
+     44
+    ],
+    [
+     "shared",
+     57
+    ],
+    [
+     "the",
+     68
+    ],
+    [
+     "rest.",
+     74
+    ],
+    [
+     "With",
+     92
+    ],
+    [
+     "Treasury",
+     97
+    ],
+    [
+     "at",
+     108
+    ],
+    [
+     "about",
+     119
+    ],
+    [
+     "one",
+     126
+    ],
+    [
+     "sixth.",
+     137
+    ]
+   ]
+  },
+  {
+   "id": "N060",
+   "speaker": "teacher",
+   "text": "But careful. That is what people remembered, not how the marks are split. People remember sums and odd facts, and forget plain theory.",
+   "start": 12797,
+   "dur": 280,
+   "hold": 0,
+   "audio": null,
+   "words": [
+    [
+     "But",
+     7
+    ],
+    [
+     "careful,",
+     12
+    ],
+    [
+     "that",
+     32
+    ],
+    [
+     "is",
+     43
+    ],
+    [
+     "what",
+     51
+    ],
+    [
+     "people",
+     57
+    ],
+    [
+     "remembered.",
+     66
+    ],
+    [
+     "Not",
+     86
+    ],
+    [
+     "how",
+     105
+    ],
+    [
+     "the",
+     112
+    ],
+    [
+     "marks",
+     117
+    ],
+    [
+     "are",
+     126
+    ],
+    [
+     "split.",
+     132
+    ],
+    [
+     "People",
+     155
+    ],
+    [
+     "remember",
+     159
+    ],
+    [
+     "sums",
+     174
+    ],
+    [
+     "and",
+     186
+    ],
+    [
+     "odd",
+     200
+    ],
+    [
+     "facts",
+     210
+    ],
+    [
+     "and",
+     223
+    ],
+    [
+     "forget",
+     234
+    ],
+    [
+     "plain",
+     248
+    ],
+    [
+     "theory.",
+     260
+    ]
+   ]
+  },
+  {
+   "id": "N061",
+   "speaker": "teacher",
+   "text": "So we also checked one complete paper, rebuilt from candidates' memories of the December twenty twenty-five exam.",
+   "start": 13077,
+   "dur": 214,
+   "hold": 0,
+   "audio": null,
+   "words": [
+    [
+     "So",
+     7
+    ],
+    [
+     "we",
+     8
+    ],
+    [
+     "also",
+     13
+    ],
+    [
+     "checked",
+     24
+    ],
+    [
+     "one",
+     35
+    ],
+    [
+     "complete",
+     48
+    ],
+    [
+     "paper.",
+     66
+    ],
+    [
+     "Rebuilt",
+     95
+    ],
+    [
+     "from",
+     103
+    ],
+    [
+     "candidates'",
+     111
+    ],
+    [
+     "memories",
+     130
+    ],
+    [
+     "of",
+     138
+    ],
+    [
+     "the",
+     148
+    ],
+    [
+     "December",
+     153
+    ],
+    [
+     "2025",
+     163
+    ],
+    [
+     "exam.",
+     191
+    ]
+   ]
+  },
+  {
+   "id": "N062",
+   "speaker": "teacher",
+   "text": "Out of its hundred questions, twenty-seven were Treasury, most of them plain theory. More than a quarter, not one sixth.",
+   "start": 13291,
+   "dur": 238,
+   "hold": 0,
+   "audio": null,
+   "words": [
+    [
+     "Out",
+     4
+    ],
+    [
+     "of",
+     9
+    ],
+    [
+     "its",
+     14
+    ],
+    [
+     "100",
+     19
+    ],
+    [
+     "questions,",
+     31
+    ],
+    [
+     "27",
+     56
+    ],
+    [
+     "were",
+     77
+    ],
+    [
+     "Treasury.",
+     89
+    ],
+    [
+     "Most",
+     112
+    ],
+    [
+     "of",
+     120
+    ],
+    [
+     "them,",
+     126
+    ],
+    [
+     "plain",
+     137
+    ],
+    [
+     "theory.",
+     144
+    ],
+    [
+     "More",
+     170
+    ],
+    [
+     "than",
+     174
+    ],
+    [
+     "a",
+     179
+    ],
+    [
+     "quarter,",
+     188
+    ],
+    [
+     "not",
+     209
+    ],
+    [
+     "one",
+     214
+    ],
+    [
+     "sixth.",
+     224
+    ]
+   ]
+  },
+  {
+   "id": "N063",
+   "speaker": "teacher",
+   "text": "So do not skip Treasury.",
+   "start": 13529,
+   "dur": 60,
+   "hold": 0,
+   "audio": null,
+   "words": [
+    [
+     "So",
+     5
+    ],
+    [
+     "do",
+     11
+    ],
+    [
+     "not",
+     19
+    ],
+    [
+     "skip",
+     30
+    ],
+    [
+     "Treasury.",
+     41
+    ]
+   ]
+  },
+  {
+   "id": "N064",
+   "speaker": "teacher",
+   "text": "To show which topics matter, we sorted them into three groups by how often they come: must master, know well, and know the basics.",
+   "start": 13590,
+   "dur": 265,
+   "hold": 0,
+   "audio": null,
+   "words": [
+    [
+     "To",
+     7
+    ],
+    [
+     "show",
+     11
+    ],
+    [
+     "which",
+     17
+    ],
+    [
+     "topics",
+     27
+    ],
+    [
+     "matter,",
+     37
+    ],
+    [
+     "we",
+     60
+    ],
+    [
+     "sorted",
+     65
+    ],
+    [
+     "them",
+     75
+    ],
+    [
+     "into",
+     83
+    ],
+    [
+     "3",
+     92
+    ],
+    [
+     "groups",
+     103
+    ],
+    [
+     "by",
+     114
+    ],
+    [
+     "how",
+     123
+    ],
+    [
+     "often",
+     132
+    ],
+    [
+     "they",
+     142
+    ],
+    [
+     "come.",
+     150
+    ],
+    [
+     "Must",
+     158
+    ],
+    [
+     "master,",
+     177
+    ],
+    [
+     "know",
+     201
+    ],
+    [
+     "well",
+     210
+    ],
+    [
+     "and",
+     220
+    ],
+    [
+     "know",
+     233
+    ],
+    [
+     "the",
+     242
+    ],
+    [
+     "basics.",
+     247
+    ]
+   ]
+  },
+  {
+   "id": "N065",
+   "speaker": "teacher",
+   "text": "The first group is twelve topics that come in almost every exam. Start there.",
+   "start": 13855,
+   "dur": 161,
+   "hold": 0,
+   "audio": null,
+   "words": [
+    [
+     "The",
+     8
+    ],
+    [
+     "first",
+     11
+    ],
+    [
+     "group",
+     18
+    ],
+    [
+     "is",
+     28
+    ],
+    [
+     "12",
+     38
+    ],
+    [
+     "topics",
+     49
+    ],
+    [
+     "that",
+     62
+    ],
+    [
+     "come",
+     70
+    ],
+    [
+     "in",
+     76
+    ],
+    [
+     "almost",
+     83
+    ],
+    [
+     "every",
+     92
+    ],
+    [
+     "exam.",
+     109
+    ],
+    [
+     "Start",
+     133
+    ],
+    [
+     "there.",
+     142
+    ]
+   ]
+  },
+  {
+   "id": "N066",
+   "speaker": "teacher",
+   "text": "From Module A, five: forex sums, letters of credit, export and import finance as one topic, N-R-I accounts, and the remittance scheme.",
+   "start": 14016,
+   "dur": 277,
+   "hold": 0,
+   "audio": null,
+   "words": [
+    [
+     "From",
+     6
+    ],
+    [
+     "Module",
+     8
+    ],
+    [
+     "A,",
+     17
+    ],
+    [
+     "5.",
+     39
+    ],
+    [
+     "Forex",
+     61
+    ],
+    [
+     "sums,",
+     72
+    ],
+    [
+     "letters",
+     92
+    ],
+    [
+     "of",
+     96
+    ],
+    [
+     "credit,",
+     104
+    ],
+    [
+     "export",
+     126
+    ],
+    [
+     "and",
+     136
+    ],
+    [
+     "import",
+     142
+    ],
+    [
+     "finance",
+     154
+    ],
+    [
+     "as",
+     167
+    ],
+    [
+     "one",
+     176
+    ],
+    [
+     "topic,",
+     185
+    ],
+    [
+     "NRI",
+     207
+    ],
+    [
+     "accounts",
+     219
+    ],
+    [
+     "and",
+     229
+    ],
+    [
+     "the",
+     243
+    ],
+    [
+     "remittance",
+     247
+    ],
+    [
+     "scheme.",
+     258
+    ]
+   ]
+  },
+  {
+   "id": "N067",
+   "speaker": "teacher",
+   "text": "From Module B, four: capital adequacy sums, the main kinds of risk, the Basel rules, and credit risk in depth.",
+   "start": 14292,
+   "dur": 229,
+   "hold": 0,
+   "audio": null,
+   "words": [
+    [
+     "From",
+     5
+    ],
+    [
+     "Module",
+     11
+    ],
+    [
+     "B,",
+     20
+    ],
+    [
+     "4.",
+     38
+    ],
+    [
+     "Capital",
+     70
+    ],
+    [
+     "adequacy",
+     70
+    ],
+    [
+     "sums,",
+     86
+    ],
+    [
+     "the",
+     108
+    ],
+    [
+     "main",
+     110
+    ],
+    [
+     "kinds",
+     118
+    ],
+    [
+     "of",
+     127
+    ],
+    [
+     "risk,",
+     132
+    ],
+    [
+     "the",
+     151
+    ],
+    [
+     "Basel",
+     155
+    ],
+    [
+     "rules",
+     165
+    ],
+    [
+     "and",
+     173
+    ],
+    [
+     "credit",
+     189
+    ],
+    [
+     "risk",
+     201
+    ],
+    [
+     "in",
+     211
+    ],
+    [
+     "-depth.",
+     219
+    ]
+   ]
+  },
+  {
+   "id": "N068",
+   "speaker": "teacher",
+   "text": "From Module C, two: bond risk sums and treasury products. And from Module D, one: bad loans and provisioning.",
+   "start": 14521,
+   "dur": 257,
+   "hold": 0,
+   "audio": null,
+   "words": [
+    [
+     "From",
+     0
+    ],
+    [
+     "Module",
+     17
+    ],
+    [
+     "C,",
+     27
+    ],
+    [
+     "2.",
+     51
+    ],
+    [
+     "Bond",
+     70
+    ],
+    [
+     "risk",
+     74
+    ],
+    [
+     "sums",
+     81
+    ],
+    [
+     "and",
+     90
+    ],
+    [
+     "Treasury",
+     105
+    ],
+    [
+     "products.",
+     115
+    ],
+    [
+     "And",
+     142
+    ],
+    [
+     "from",
+     148
+    ],
+    [
+     "Module",
+     153
+    ],
+    [
+     "D,",
+     163
+    ],
+    [
+     "1.",
+     181
+    ],
+    [
+     "Bad",
+     209
+    ],
+    [
+     "loans",
+     211
+    ],
+    [
+     "and",
+     220
+    ],
+    [
+     "provisioning.",
+     233
+    ]
+   ]
+  },
+  {
+   "id": "N069",
+   "speaker": "teacher",
+   "text": "Three of the twelve are sums. Two of them came in all seven exams we checked: forex sums and capital adequacy sums.",
+   "start": 14778,
+   "dur": 232,
+   "hold": 0,
+   "audio": null,
+   "words": [
+    [
+     "3",
+     4
+    ],
+    [
+     "of",
+     10
+    ],
+    [
+     "the",
+     14
+    ],
+    [
+     "12",
+     19
+    ],
+    [
+     "are",
+     27
+    ],
+    [
+     "sums.",
+     36
+    ],
+    [
+     "Two",
+     62
+    ],
+    [
+     "of",
+     67
+    ],
+    [
+     "them",
+     71
+    ],
+    [
+     "came",
+     78
+    ],
+    [
+     "in",
+     85
+    ],
+    [
+     "all",
+     91
+    ],
+    [
+     "7",
+     101
+    ],
+    [
+     "exams",
+     115
+    ],
+    [
+     "we",
+     127
+    ],
+    [
+     "checked.",
+     135
+    ],
+    [
+     "Forex",
+     157
+    ],
+    [
+     "sums",
+     165
+    ],
+    [
+     "and",
+     171
+    ],
+    [
+     "capital",
+     185
+    ],
+    [
+     "adequacy",
+     199
+    ],
+    [
+     "sums.",
+     216
+    ]
+   ]
+  },
+  {
+   "id": "N070",
+   "speaker": "teacher",
+   "text": "If time is short, start with those.",
+   "start": 15010,
+   "dur": 73,
+   "hold": 0,
+   "audio": null,
+   "words": [
+    [
+     "If",
+     6
+    ],
+    [
+     "time",
+     11
+    ],
+    [
+     "is",
+     18
+    ],
+    [
+     "short,",
+     22
+    ],
+    [
+     "start",
+     41
+    ],
+    [
+     "with",
+     50
+    ],
+    [
+     "those.",
+     57
+    ]
+   ]
+  },
+  {
+   "id": "N071",
+   "speaker": "teacher",
+   "text": "And the mix? Candidates report about sixty to seventy per cent theory and thirty to forty per cent sums.",
+   "start": 15083,
+   "dur": 200,
+   "hold": 0,
+   "audio": null,
+   "words": [
+    [
+     "And",
+     7
+    ],
+    [
+     "the",
+     13
+    ],
+    [
+     "next?",
+     16
+    ],
+    [
+     "Candidates",
+     38
+    ],
+    [
+     "report",
+     49
+    ],
+    [
+     "about",
+     61
+    ],
+    [
+     "60",
+     71
+    ],
+    [
+     "-70",
+     88
+    ],
+    [
+     "%",
+     107
+    ],
+    [
+     "theory",
+     117
+    ],
+    [
+     "and",
+     127
+    ],
+    [
+     "30",
+     143
+    ],
+    [
+     "-40",
+     156
+    ],
+    [
+     "%",
+     171
+    ],
+    [
+     "sums.",
+     186
+    ]
+   ]
+  },
+  {
+   "id": "N072",
+   "speaker": "teacher",
+   "text": "In some sittings, close to half were sums or cases.",
+   "start": 15282,
+   "dur": 106,
+   "hold": 0,
+   "audio": null,
+   "words": [
+    [
+     "In",
+     6
+    ],
+    [
+     "some",
+     13
+    ],
+    [
+     "settings,",
+     20
+    ],
+    [
+     "close",
+     41
+    ],
+    [
+     "to",
+     45
+    ],
+    [
+     "half",
+     54
+    ],
+    [
+     "were",
+     66
+    ],
+    [
+     "sums",
+     77
+    ],
+    [
+     "or",
+     87
+    ],
+    [
+     "cases.",
+     98
+    ]
+   ]
+  },
+  {
+   "id": "N073",
+   "speaker": "teacher",
+   "text": "So you cannot pass this paper on theory alone, and you cannot pass it on sums alone.",
+   "start": 15388,
+   "dur": 181,
+   "hold": 0,
+   "audio": null,
+   "words": [
+    [
+     "So",
+     0
+    ],
+    [
+     "you",
+     13
+    ],
+    [
+     "cannot",
+     25
+    ],
+    [
+     "pass",
+     39
+    ],
+    [
+     "this",
+     48
+    ],
+    [
+     "paper",
+     56
+    ],
+    [
+     "on",
+     65
+    ],
+    [
+     "theory",
+     74
+    ],
+    [
+     "alone.",
+     86
+    ],
+    [
+     "And",
+     110
+    ],
+    [
+     "you",
+     112
+    ],
+    [
+     "cannot",
+     117
+    ],
+    [
+     "pass",
+     128
+    ],
+    [
+     "it",
+     139
+    ],
+    [
+     "on",
+     145
+    ],
+    [
+     "sums",
+     155
+    ],
+    [
+     "alone.",
+     165
+    ]
+   ]
+  },
+  {
+   "id": "N074",
+   "speaker": "teacher",
+   "text": "With a third of the paper in sums, your calculator decides real marks.",
+   "start": 15569,
+   "dur": 147,
+   "hold": 0,
+   "audio": null,
+   "words": [
+    [
+     "With",
+     5
+    ],
+    [
+     "a",
+     10
+    ],
+    [
+     "third",
+     15
+    ],
+    [
+     "of",
+     24
+    ],
+    [
+     "the",
+     29
+    ],
+    [
+     "paper",
+     33
+    ],
+    [
+     "in",
+     40
+    ],
+    [
+     "sums,",
+     49
+    ],
+    [
+     "your",
+     71
+    ],
+    [
+     "calculator",
+     79
+    ],
+    [
+     "decides",
+     98
+    ],
+    [
+     "real",
+     116
+    ],
+    [
+     "marks.",
+     126
+    ]
+   ]
+  },
+  {
+   "id": "N075",
+   "speaker": "teacher",
+   "text": "IIBF allows only a simple battery calculator, with twelve digits at most and up to eight functions.",
+   "start": 15716,
+   "dur": 208,
+   "hold": 0,
+   "audio": null,
+   "words": [
+    [
+     "IIBF",
+     7
+    ],
+    [
+     "allows",
+     26
+    ],
+    [
+     "only",
+     39
+    ],
+    [
+     "a",
+     53
+    ],
+    [
+     "simple",
+     61
+    ],
+    [
+     "battery",
+     72
+    ],
+    [
+     "calculator,",
+     86
+    ],
+    [
+     "with",
+     114
+    ],
+    [
+     "12",
+     119
+    ],
+    [
+     "digits",
+     131
+    ],
+    [
+     "at",
+     141
+    ],
+    [
+     "most",
+     147
+    ],
+    [
+     "and",
+     157
+    ],
+    [
+     "up",
+     168
+    ],
+    [
+     "to",
+     172
+    ],
+    [
+     "8",
+     179
+    ],
+    [
+     "functions.",
+     187
+    ]
+   ]
+  },
+  {
+   "id": "N076",
+   "speaker": "teacher",
+   "text": "It can add, subtract, multiply, divide, take a per cent and a square root.",
+   "start": 15924,
+   "dur": 174,
+   "hold": 0,
+   "audio": null,
+   "words": [
+    [
+     "It",
+     7
+    ],
+    [
+     "can",
+     12
+    ],
+    [
+     "add,",
+     17
+    ],
+    [
+     "subtract,",
+     40
+    ],
+    [
+     "multiply,",
+     67
+    ],
+    [
+     "divide,",
+     91
+    ],
+    [
+     "take",
+     115
+    ],
+    [
+     "a",
+     118
+    ],
+    [
+     "percent",
+     123
+    ],
+    [
+     "and",
+     133
+    ],
+    [
+     "a",
+     147
+    ],
+    [
+     "square",
+     156
+    ],
+    [
+     "root.",
+     160
+    ]
+   ]
+  },
+  {
+   "id": "N077",
+   "speaker": "teacher",
+   "text": "A scientific calculator is not allowed. It counts as unfair means, even if you only use the basic keys.",
+   "start": 16098,
+   "dur": 211,
+   "hold": 0,
+   "audio": null,
+   "words": [
+    [
+     "A",
+     5
+    ],
+    [
+     "scientific",
+     10
+    ],
+    [
+     "calculator",
+     23
+    ],
+    [
+     "is",
+     45
+    ],
+    [
+     "not",
+     54
+    ],
+    [
+     "allowed.",
+     65
+    ],
+    [
+     "It",
+     84
+    ],
+    [
+     "counts",
+     89
+    ],
+    [
+     "as",
+     97
+    ],
+    [
+     "unfair",
+     103
+    ],
+    [
+     "meanings.",
+     118
+    ],
+    [
+     "Even",
+     128
+    ],
+    [
+     "if",
+     147
+    ],
+    [
+     "you",
+     151
+    ],
+    [
+     "only",
+     156
+    ],
+    [
+     "use",
+     167
+    ],
+    [
+     "the",
+     176
+    ],
+    [
+     "basic",
+     182
+    ],
+    [
+     "keys.",
+     192
+    ]
+   ]
+  },
+  {
+   "id": "N078",
+   "speaker": "teacher",
+   "text": "And leave your phone outside the hall. Just having it with you, even switched off, also counts as unfair means.",
+   "start": 16309,
+   "dur": 203,
+   "hold": 0,
+   "audio": null,
+   "words": [
+    [
+     "And",
+     8
+    ],
+    [
+     "leave",
+     11
+    ],
+    [
+     "your",
+     19
+    ],
+    [
+     "phone",
+     26
+    ],
+    [
+     "outside",
+     32
+    ],
+    [
+     "the",
+     51
+    ],
+    [
+     "hall.",
+     59
+    ],
+    [
+     "Just",
+     76
+    ],
+    [
+     "having",
+     80
+    ],
+    [
+     "it",
+     92
+    ],
+    [
+     "with",
+     97
+    ],
+    [
+     "you,",
+     103
+    ],
+    [
+     "even",
+     114
+    ],
+    [
+     "switched",
+     121
+    ],
+    [
+     "off,",
+     130
+    ],
+    [
+     "also",
+     150
+    ],
+    [
+     "counts",
+     159
+    ],
+    [
+     "as",
+     170
+    ],
+    [
+     "unfair",
+     178
+    ],
+    [
+     "means.",
+     189
+    ]
+   ]
+  },
+  {
+   "id": "N079",
+   "speaker": "teacher",
+   "text": "So practise on the same kind of calculator you will carry, never on your phone.",
+   "start": 16512,
+   "dur": 143,
+   "hold": 0,
+   "audio": null,
+   "words": [
+    [
+     "So",
+     5
+    ],
+    [
+     "practice",
+     11
+    ],
+    [
+     "on",
+     21
+    ],
+    [
+     "the",
+     30
+    ],
+    [
+     "same",
+     33
+    ],
+    [
+     "kind",
+     44
+    ],
+    [
+     "of",
+     51
+    ],
+    [
+     "calculator",
+     59
+    ],
+    [
+     "you",
+     69
+    ],
+    [
+     "will",
+     78
+    ],
+    [
+     "carry.",
+     82
+    ],
+    [
+     "Never",
+     108
+    ],
+    [
+     "on",
+     113
+    ],
+    [
+     "your",
+     123
+    ],
+    [
+     "phone.",
+     128
+    ]
+   ]
+  },
+  {
+   "id": "N080",
+   "speaker": "teacher",
+   "text": "Now two habits for the sums themselves. First, powers, like interest growing for four years at five per cent.",
+   "start": 16655,
+   "dur": 217,
+   "hold": 0,
+   "audio": null,
+   "words": [
+    [
+     "Now",
+     7
+    ],
+    [
+     "two",
+     11
+    ],
+    [
+     "habits",
+     20
+    ],
+    [
+     "for",
+     30
+    ],
+    [
+     "the",
+     38
+    ],
+    [
+     "sums",
+     43
+    ],
+    [
+     "themselves.",
+     51
+    ],
+    [
+     "First,",
+     84
+    ],
+    [
+     "powers.",
+     104
+    ],
+    [
+     "Like",
+     126
+    ],
+    [
+     "interest",
+     131
+    ],
+    [
+     "growing",
+     145
+    ],
+    [
+     "for",
+     156
+    ],
+    [
+     "4",
+     163
+    ],
+    [
+     "years",
+     172
+    ],
+    [
+     "at",
+     179
+    ],
+    [
+     "5%.",
+     187
+    ]
+   ]
+  },
+  {
+   "id": "N081",
+   "speaker": "teacher",
+   "text": "That is one point zero five, multiplied by itself four times over.",
+   "start": 16871,
+   "dur": 130,
+   "hold": 0,
+   "audio": null,
+   "words": [
+    [
+     "That",
+     0
+    ],
+    [
+     "is",
+     9
+    ],
+    [
+     "1",
+     14
+    ],
+    [
+     ".05",
+     24
+    ],
+    [
+     "multiplied",
+     52
+    ],
+    [
+     "by",
+     71
+    ],
+    [
+     "itself",
+     84
+    ],
+    [
+     "4",
+     94
+    ],
+    [
+     "times",
+     107
+    ],
+    [
+     "over.",
+     114
+    ]
+   ]
+  },
+  {
+   "id": "N082",
+   "speaker": "teacher",
+   "text": "Many calculators have a shortcut: one point zero five, multiply, then equals three times, since the first one is already typed.",
+   "start": 17002,
+   "dur": 254,
+   "hold": 0,
+   "audio": null,
+   "words": [
+    [
+     "Many",
+     5
+    ],
+    [
+     "calculators",
+     13
+    ],
+    [
+     "have",
+     32
+    ],
+    [
+     "a",
+     40
+    ],
+    [
+     "shortcut.",
+     44
+    ],
+    [
+     "1",
+     55
+    ],
+    [
+     ".05,",
+     75
+    ],
+    [
+     "multiply,",
+     113
+    ],
+    [
+     "then",
+     140
+    ],
+    [
+     "equals",
+     142
+    ],
+    [
+     "3",
+     157
+    ],
+    [
+     "times.",
+     171
+    ],
+    [
+     "Since",
+     191
+    ],
+    [
+     "the",
+     196
+    ],
+    [
+     "first",
+     202
+    ],
+    [
+     "one",
+     208
+    ],
+    [
+     "is",
+     216
+    ],
+    [
+     "already",
+     223
+    ],
+    [
+     "typed.",
+     236
+    ]
+   ]
+  },
+  {
+   "id": "N083",
+   "speaker": "teacher",
+   "text": "If you see one point two one five five, yours has it.",
+   "start": 17256,
+   "dur": 117,
+   "hold": 0,
+   "audio": null,
+   "words": [
+    [
+     "If",
+     5
+    ],
+    [
+     "you",
+     9
+    ],
+    [
+     "see",
+     13
+    ],
+    [
+     "1",
+     19
+    ],
+    [
+     ".2155,",
+     28
+    ],
+    [
+     "yours",
+     85
+    ],
+    [
+     "has",
+     90
+    ],
+    [
+     "it.",
+     99
+    ]
+   ]
+  },
+  {
+   "id": "N084",
+   "speaker": "teacher",
+   "text": "Second, margins, as when a bank adds its small charge to an exchange rate.",
+   "start": 17373,
+   "dur": 148,
+   "hold": 0,
+   "audio": null,
+   "words": [
+    [
+     "Second,",
+     7
+    ],
+    [
+     "margins.",
+     31
+    ],
+    [
+     "As",
+     51
+    ],
+    [
+     "when",
+     56
+    ],
+    [
+     "a",
+     60
+    ],
+    [
+     "bank",
+     64
+    ],
+    [
+     "adds",
+     71
+    ],
+    [
+     "its",
+     82
+    ],
+    [
+     "small",
+     87
+    ],
+    [
+     "charge",
+     99
+    ],
+    [
+     "to",
+     109
+    ],
+    [
+     "an",
+     117
+    ],
+    [
+     "exchange",
+     120
+    ],
+    [
+     "rate.",
+     131
+    ]
+   ]
+  },
+  {
+   "id": "N085",
+   "speaker": "teacher",
+   "text": "The per cent key behaves differently on different calculators, so use a multiplier.",
+   "start": 17521,
+   "dur": 147,
+   "hold": 0,
+   "audio": null,
+   "words": [
+    [
+     "The",
+     4
+    ],
+    [
+     "percent",
+     10
+    ],
+    [
+     "key",
+     22
+    ],
+    [
+     "behaves",
+     31
+    ],
+    [
+     "differently",
+     43
+    ],
+    [
+     "on",
+     58
+    ],
+    [
+     "different",
+     67
+    ],
+    [
+     "calculators.",
+     78
+    ],
+    [
+     "So",
+     108
+    ],
+    [
+     "use",
+     112
+    ],
+    [
+     "a",
+     121
+    ],
+    [
+     "multiplier.",
+     126
+    ]
+   ]
+  },
+  {
+   "id": "N086",
+   "speaker": "teacher",
+   "text": "To add zero point one per cent, multiply by one point zero zero one. It works the same on every calculator.",
+   "start": 17667,
+   "dur": 222,
+   "hold": 0,
+   "audio": null,
+   "words": [
+    [
+     "To",
+     6
+    ],
+    [
+     "add",
+     9
+    ],
+    [
+     "0",
+     17
+    ],
+    [
+     ".1%,",
+     29
+    ],
+    [
+     "multiply",
+     63
+    ],
+    [
+     "by",
+     82
+    ],
+    [
+     "1",
+     91
+    ],
+    [
+     ".001.",
+     102
+    ],
+    [
+     "It",
+     150
+    ],
+    [
+     "works",
+     154
+    ],
+    [
+     "the",
+     160
+    ],
+    [
+     "same",
+     167
+    ],
+    [
+     "on",
+     175
+    ],
+    [
+     "every",
+     183
+    ],
+    [
+     "calculator.",
+     196
+    ]
+   ]
+  },
+  {
+   "id": "N087",
+   "speaker": "teacher",
+   "text": "Last part: how to use these classes. Every B-F-M lesson is free on this channel, in one playlist for each module.",
+   "start": 17890,
+   "dur": 240,
+   "hold": 0,
+   "audio": null,
+   "words": [
+    [
+     "Last",
+     9
+    ],
+    [
+     "part.",
+     17
+    ],
+    [
+     "How",
+     26
+    ],
+    [
+     "to",
+     43
+    ],
+    [
+     "use",
+     49
+    ],
+    [
+     "these",
+     59
+    ],
+    [
+     "classes.",
+     66
+    ],
+    [
+     "Every",
+     103
+    ],
+    [
+     "BFM",
+     106
+    ],
+    [
+     "lesson",
+     119
+    ],
+    [
+     "is",
+     128
+    ],
+    [
+     "free",
+     139
+    ],
+    [
+     "on",
+     149
+    ],
+    [
+     "this",
+     155
+    ],
+    [
+     "channel.",
+     161
+    ],
+    [
+     "In",
+     178
+    ],
+    [
+     "one",
+     182
+    ],
+    [
+     "playlist",
+     191
+    ],
+    [
+     "for",
+     201
+    ],
+    [
+     "each",
+     212
+    ],
+    [
+     "module.",
+     221
+    ]
+   ]
+  },
+  {
+   "id": "N088",
+   "speaker": "teacher",
+   "text": "Go in order the first time: A, then B, then C, then D.",
+   "start": 18129,
+   "dur": 144,
+   "hold": 0,
+   "audio": null,
+   "words": [
+    [
+     "Go",
+     7
+    ],
+    [
+     "in",
+     12
+    ],
+    [
+     "order",
+     18
+    ],
+    [
+     "the",
+     27
+    ],
+    [
+     "first",
+     34
+    ],
+    [
+     "time.",
+     40
+    ],
+    [
+     "A,",
+     67
+    ],
+    [
+     "then",
+     80
+    ],
+    [
+     "B,",
+     81
+    ],
+    [
+     "then",
+     103
+    ],
+    [
+     "C,",
+     105
+    ],
+    [
+     "then",
+     126
+    ],
+    [
+     "D.",
+     129
+    ]
+   ]
+  },
+  {
+   "id": "N089",
+   "speaker": "teacher",
+   "text": "Each builds on the last, and D brings it all together.",
+   "start": 18273,
+   "dur": 106,
+   "hold": 0,
+   "audio": null,
+   "words": [
+    [
+     "Each",
+     5
+    ],
+    [
+     "builds",
+     13
+    ],
+    [
+     "on",
+     22
+    ],
+    [
+     "the",
+     29
+    ],
+    [
+     "last.",
+     33
+    ],
+    [
+     "And",
+     53
+    ],
+    [
+     "D",
+     56
+    ],
+    [
+     "brings",
+     65
+    ],
+    [
+     "it",
+     76
+    ],
+    [
+     "all",
+     81
+    ],
+    [
+     "together.",
+     89
+    ]
+   ]
+  },
+  {
+   "id": "N090",
+   "speaker": "teacher",
+   "text": "Every lesson starts with a real situation at a bank, then gives the rule as the answer, and works every sum with the keys.",
+   "start": 18379,
+   "dur": 224,
+   "hold": 0,
+   "audio": null,
+   "words": [
+    [
+     "Every",
+     7
+    ],
+    [
+     "lesson",
+     16
+    ],
+    [
+     "starts",
+     26
+    ],
+    [
+     "with",
+     34
+    ],
+    [
+     "a",
+     42
+    ],
+    [
+     "real",
+     47
+    ],
+    [
+     "situation",
+     56
+    ],
+    [
+     "at",
+     72
+    ],
+    [
+     "a",
+     81
+    ],
+    [
+     "bank.",
+     85
+    ],
+    [
+     "Then",
+     102
+    ],
+    [
+     "gives",
+     107
+    ],
+    [
+     "the",
+     113
+    ],
+    [
+     "rule",
+     119
+    ],
+    [
+     "as",
+     129
+    ],
+    [
+     "the",
+     137
+    ],
+    [
+     "answer.",
+     142
+    ],
+    [
+     "And",
+     162
+    ],
+    [
+     "works",
+     166
+    ],
+    [
+     "every",
+     173
+    ],
+    [
+     "sum",
+     189
+    ],
+    [
+     "with",
+     198
+    ],
+    [
+     "the",
+     205
+    ],
+    [
+     "keys.",
+     210
+    ]
+   ]
+  },
+  {
+   "id": "N091",
+   "speaker": "teacher",
+   "text": "When the lesson asks you a question, pause and answer it first, out loud if you can. Watching is not studying. Answering is.",
+   "start": 18603,
+   "dur": 258,
+   "hold": 0,
+   "audio": null,
+   "words": [
+    [
+     "When",
+     8
+    ],
+    [
+     "the",
+     11
+    ],
+    [
+     "lesson",
+     16
+    ],
+    [
+     "asks",
+     23
+    ],
+    [
+     "you",
+     33
+    ],
+    [
+     "a",
+     40
+    ],
+    [
+     "question,",
+     44
+    ],
+    [
+     "pause",
+     69
+    ],
+    [
+     "and",
+     75
+    ],
+    [
+     "answer",
+     86
+    ],
+    [
+     "it",
+     97
+    ],
+    [
+     "first.",
+     103
+    ],
+    [
+     "Out",
+     122
+    ],
+    [
+     "loud",
+     127
+    ],
+    [
+     "if",
+     133
+    ],
+    [
+     "you",
+     139
+    ],
+    [
+     "can.",
+     144
+    ],
+    [
+     "Watching",
+     151
+    ],
+    [
+     "is",
+     171
+    ],
+    [
+     "not",
+     186
+    ],
+    [
+     "studying.",
+     196
+    ],
+    [
+     "Answering",
+     222
+    ],
+    [
+     "is.",
+     236
+    ]
+   ]
+  },
+  {
+   "id": "N092",
+   "speaker": "teacher",
+   "text": "Let's try it with three questions. Your exam is in June twenty twenty-seven. Up to which date do the rules count?",
+   "start": 18861,
+   "dur": 212,
+   "hold": 150,
+   "audio": null,
+   "words": [
+    [
+     "Let's",
+     7
+    ],
+    [
+     "try",
+     16
+    ],
+    [
+     "it",
+     23
+    ],
+    [
+     "with",
+     27
+    ],
+    [
+     "three",
+     31
+    ],
+    [
+     "questions.",
+     40
+    ],
+    [
+     "Your",
+     73
+    ],
+    [
+     "exam",
+     74
+    ],
+    [
+     "is",
+     85
+    ],
+    [
+     "in",
+     94
+    ],
+    [
+     "June",
+     100
+    ],
+    [
+     "2027.",
+     107
+    ],
+    [
+     "Up",
+     150
+    ],
+    [
+     "to",
+     153
+    ],
+    [
+     "which",
+     158
+    ],
+    [
+     "date",
+     166
+    ],
+    [
+     "do",
+     175
+    ],
+    [
+     "the",
+     182
+    ],
+    [
+     "rules",
+     186
+    ],
+    [
+     "count?",
+     195
+    ]
+   ]
+  },
+  {
+   "id": "N093",
+   "speaker": "teacher",
+   "text": "The thirty-first of December, twenty twenty-six.",
+   "start": 19222,
+   "dur": 82,
+   "hold": 0,
+   "audio": null,
+   "words": [
+    [
+     "The",
+     8
+    ],
+    [
+     "31st",
+     10
+    ],
+    [
+     "of",
+     30
+    ],
+    [
+     "December",
+     34
+    ],
+    [
+     "2026.",
+     44
+    ]
+   ]
+  },
+  {
+   "id": "N094",
+   "speaker": "teacher",
+   "text": "You write all five papers in one attempt and score forty-seven in this one. Can you still pass it?",
+   "start": 19304,
+   "dur": 180,
+   "hold": 150,
+   "audio": null,
+   "words": [
+    [
+     "You",
+     7
+    ],
+    [
+     "write",
+     13
+    ],
+    [
+     "all",
+     19
+    ],
+    [
+     "five",
+     30
+    ],
+    [
+     "papers",
+     38
+    ],
+    [
+     "in",
+     50
+    ],
+    [
+     "one",
+     59
+    ],
+    [
+     "attempt",
+     67
+    ],
+    [
+     "and",
+     78
+    ],
+    [
+     "score",
+     88
+    ],
+    [
+     "47",
+     96
+    ],
+    [
+     "in",
+     116
+    ],
+    [
+     "this",
+     125
+    ],
+    [
+     "one.",
+     130
+    ],
+    [
+     "Can",
+     147
+    ],
+    [
+     "you",
+     150
+    ],
+    [
+     "still",
+     154
+    ],
+    [
+     "pass",
+     160
+    ],
+    [
+     "it?",
+     167
+    ]
+   ]
+  },
+  {
+   "id": "N095",
+   "speaker": "teacher",
+   "text": "Yes, because it is at least forty-five, as long as your average across all five papers is at least fifty.",
+   "start": 19635,
+   "dur": 199,
+   "hold": 0,
+   "audio": null,
+   "words": [
+    [
+     "Yes.",
+     6
+    ],
+    [
+     "Because",
+     24
+    ],
+    [
+     "it",
+     29
+    ],
+    [
+     "is",
+     34
+    ],
+    [
+     "at",
+     38
+    ],
+    [
+     "least",
+     42
+    ],
+    [
+     "45.",
+     52
+    ],
+    [
+     "As",
+     79
+    ],
+    [
+     "long",
+     84
+    ],
+    [
+     "as",
+     89
+    ],
+    [
+     "your",
+     94
+    ],
+    [
+     "average",
+     99
+    ],
+    [
+     "across",
+     112
+    ],
+    [
+     "all",
+     123
+    ],
+    [
+     "five",
+     135
+    ],
+    [
+     "papers",
+     142
+    ],
+    [
+     "is",
+     154
+    ],
+    [
+     "at",
+     164
+    ],
+    [
+     "least",
+     169
+    ],
+    [
+     "50.",
+     179
+    ]
+   ]
+  },
+  {
+   "id": "N096",
+   "speaker": "teacher",
+   "text": "Last one. Which two sums came in all seven exams we checked?",
+   "start": 19834,
+   "dur": 127,
+   "hold": 150,
+   "audio": null,
+   "words": [
+    [
+     "Last",
+     8
+    ],
+    [
+     "one.",
+     14
+    ],
+    [
+     "Which",
+     24
+    ],
+    [
+     "two",
+     39
+    ],
+    [
+     "sums",
+     49
+    ],
+    [
+     "came",
+     55
+    ],
+    [
+     "in",
+     66
+    ],
+    [
+     "all",
+     71
+    ],
+    [
+     "seven",
+     81
+    ],
+    [
+     "exams",
+     90
+    ],
+    [
+     "we",
+     101
+    ],
+    [
+     "checked?",
+     109
+    ]
+   ]
+  },
+  {
+   "id": "N097",
+   "speaker": "teacher",
+   "text": "Forex sums and capital adequacy sums.",
+   "start": 20111,
+   "dur": 87,
+   "hold": 0,
+   "audio": null,
+   "words": [
+    [
+     "Forex",
+     8
+    ],
+    [
+     "sums",
+     15
+    ],
+    [
+     "and",
+     20
+    ],
+    [
+     "capital",
+     37
+    ],
+    [
+     "adequacy",
+     50
+    ],
+    [
+     "sums.",
+     66
+    ]
+   ]
+  },
+  {
+   "id": "N098",
+   "speaker": "teacher",
+   "text": "So here is what Kiran should have done, and what you will do. Aim beats effort.",
+   "start": 20198,
+   "dur": 156,
+   "hold": 0,
+   "audio": null,
+   "words": [
+    [
+     "So",
+     9
+    ],
+    [
+     "here",
+     10
+    ],
+    [
+     "is",
+     19
+    ],
+    [
+     "what",
+     25
+    ],
+    [
+     "Kirin",
+     32
+    ],
+    [
+     "should",
+     39
+    ],
+    [
+     "have",
+     48
+    ],
+    [
+     "done",
+     52
+    ],
+    [
+     "and",
+     60
+    ],
+    [
+     "what",
+     72
+    ],
+    [
+     "you",
+     78
+    ],
+    [
+     "will",
+     87
+    ],
+    [
+     "do.",
+     93
+    ],
+    [
+     "Aim",
+     113
+    ],
+    [
+     "beats",
+     119
+    ],
+    [
+     "effort.",
+     135
+    ]
+   ]
+  },
+  {
+   "id": "N099",
+   "speaker": "teacher",
+   "text": "Start with the twelve must-master topics, give Treasury its due, and practise theory and sums together.",
+   "start": 20354,
+   "dur": 203,
+   "hold": 0,
+   "audio": null,
+   "words": [
+    [
+     "Start",
+     5
+    ],
+    [
+     "with",
+     16
+    ],
+    [
+     "the",
+     22
+    ],
+    [
+     "12",
+     28
+    ],
+    [
+     "must",
+     40
+    ],
+    [
+     "master",
+     51
+    ],
+    [
+     "topics.",
+     61
+    ],
+    [
+     "Give",
+     85
+    ],
+    [
+     "treasury",
+     94
+    ],
+    [
+     "its",
+     106
+    ],
+    [
+     "due",
+     116
+    ],
+    [
+     "and",
+     122
+    ],
+    [
+     "practice",
+     136
+    ],
+    [
+     "theory",
+     148
+    ],
+    [
+     "and",
+     161
+    ],
+    [
+     "sums",
+     171
+    ],
+    [
+     "together.",
+     181
+    ]
+   ]
+  },
+  {
+   "id": "N100",
+   "speaker": "teacher",
+   "text": "Before the next class, find the basic calculator you will carry to the exam, and use it for every sum from now on.",
+   "start": 20557,
+   "dur": 205,
+   "hold": 0,
+   "audio": null,
+   "words": [
+    [
+     "Before",
+     6
+    ],
+    [
+     "the",
+     14
+    ],
+    [
+     "next",
+     18
+    ],
+    [
+     "class,",
+     26
+    ],
+    [
+     "find",
+     45
+    ],
+    [
+     "the",
+     50
+    ],
+    [
+     "basic",
+     56
+    ],
+    [
+     "calculator",
+     68
+    ],
+    [
+     "you",
+     83
+    ],
+    [
+     "will",
+     92
+    ],
+    [
+     "carry",
+     97
+    ],
+    [
+     "to",
+     104
+    ],
+    [
+     "the",
+     110
+    ],
+    [
+     "exam.",
+     115
+    ],
+    [
+     "And",
+     133
+    ],
+    [
+     "use",
+     137
+    ],
+    [
+     "it",
+     144
+    ],
+    [
+     "for",
+     149
+    ],
+    [
+     "every",
+     155
+    ],
+    [
+     "sum",
+     169
+    ],
+    [
+     "from",
+     177
+    ],
+    [
+     "now",
+     185
+    ],
+    [
+     "on.",
+     191
+    ]
+   ]
+  },
+  {
+   "id": "N101",
+   "speaker": "teacher",
+   "text": "Next class opens Module A with the market behind every forex counter: who trades in it, and why a rate moves at all.",
+   "start": 20762,
+   "dur": 232,
+   "hold": 0,
+   "audio": null,
+   "words": [
+    [
+     "Next",
+     6
+    ],
+    [
+     "class",
+     15
+    ],
+    [
+     "opens",
+     23
+    ],
+    [
+     "module",
+     38
+    ],
+    [
+     "A",
+     47
+    ],
+    [
+     "with",
+     60
+    ],
+    [
+     "the",
+     70
+    ],
+    [
+     "market",
+     75
+    ],
+    [
+     "behind",
+     86
+    ],
+    [
+     "every",
+     99
+    ],
+    [
+     "forex",
+     115
+    ],
+    [
+     "counter.",
+     128
+    ],
+    [
+     "Who",
+     136
+    ],
+    [
+     "trades",
+     152
+    ],
+    [
+     "in",
+     163
+    ],
+    [
+     "it",
+     169
+    ],
+    [
+     "and",
+     176
+    ],
+    [
+     "why",
+     185
+    ],
+    [
+     "a",
+     195
+    ],
+    [
+     "rate",
+     199
+    ],
+    [
+     "moves",
+     206
+    ],
+    [
+     "at",
+     215
+    ],
+    [
+     "all.",
+     220
+    ]
+   ]
+  },
+  {
+   "id": "N102",
+   "speaker": "teacher",
+   "text": "If this helped, subscribe, so the next lessons reach you.",
+   "start": 20994,
+   "dur": 115,
+   "hold": 0,
+   "audio": null,
+   "words": [
+    [
+     "If",
+     5
+    ],
+    [
+     "this",
+     6
+    ],
+    [
+     "helped,",
+     12
+    ],
+    [
+     "subscribe",
+     37
+    ],
+    [
+     "so",
+     48
+    ],
+    [
+     "the",
+     65
+    ],
+    [
+     "next",
+     69
+    ],
+    [
+     "lessons",
+     78
+    ],
+    [
+     "reach",
+     89
+    ],
+    [
+     "you.",
+     99
+    ]
+   ]
+  },
+  {
+   "id": "N103",
+   "speaker": "teacher",
+   "text": "That is the whole paper, and your aim is set. Well done for starting the right way.",
+   "start": 21109,
+   "dur": 175,
+   "hold": 0,
+   "audio": null,
+   "words": [
+    [
+     "That",
+     4
+    ],
+    [
+     "is",
+     14
+    ],
+    [
+     "the",
+     19
+    ],
+    [
+     "whole",
+     23
+    ],
+    [
+     "paper",
+     32
+    ],
+    [
+     "and",
+     45
+    ],
+    [
+     "your",
+     59
+    ],
+    [
+     "aim",
+     64
+    ],
+    [
+     "is",
+     74
+    ],
+    [
+     "set.",
+     82
+    ],
+    [
+     "Well",
+     112
+    ],
+    [
+     "done",
+     118
+    ],
+    [
+     "for",
+     128
+    ],
+    [
+     "starting",
+     137
+    ],
+    [
+     "the",
+     147
+    ],
+    [
+     "right",
+     152
+    ],
+    [
+     "way.",
+     159
+    ]
+   ]
+  }
+ ]
+}

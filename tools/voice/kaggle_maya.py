@@ -55,6 +55,9 @@ def kaggle(*args):
     oauth.OAuthClient.introspect_token = lambda self, req: type("R", (), {"active": True, "username": USER})()
     from kaggle.api.kaggle_api_extended import KaggleApi
     KaggleApi._introspect_token = lambda self, t: USER
+    # kaggle >= 2.x authenticates once at import (before the patch above) and keeps the failed result: redo it
+    import kaggle as _k
+    _k.api.authenticate()
     from kaggle.cli import main
     sys.argv = ["kaggle", *args]
     try:
