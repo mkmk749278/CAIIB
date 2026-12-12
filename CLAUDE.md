@@ -24,7 +24,9 @@ Never a new loose doc.
   possible max videos according to YouTube policies; we keep all BFM course in YouTube and remaining subjects also;
   BFM remains public, all other subjects members only; we charge membership, that's it." Decisions (owner, same day):
   (1) first upload = video **00 rewritten as the BFM syllabus video** (`course/bfm/00_start/script_class.md` y1;
-  YouTube texts `youtube.md`); (2) voice: **owner takes the ElevenLabs Creator plan**, records the blocks from the
+  YouTube texts `youtube.md`; **built 2026-12-12**: take enhanced on Kaggle, two enhancer slips re-enhanced at tau 0 and
+  spliced; composition `video/src/S00.tsx`; 720p cut r9 in Drive `BFM/00/renders/r9_720p.mp4`, smooth / sentence_sync /
+  overlap clean; owner to watch, then the 1080p master on GitHub runners, scale 1); (2) voice: **owner takes the ElevenLabs Creator plan**, records the blocks from the
   voice page, every take enhanced with Resemble (as before); (3) pace: **as many uploads a day as YouTube allows**
   (we space them at fixed times; YouTube publishes no daily number; its inauthentic / mass-produced rule is judged
   across the whole channel); (4) **do not tick YouTube's "altered or synthetic content" box** (owner chose this over
