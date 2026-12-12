@@ -1,4 +1,4 @@
-# A00 · "The market behind the counter" · CLASS EDITION (script c12, with cue sheet)
+# A00 · "The market behind the counter" · CLASS EDITION (script c13, with cue sheet)
 
 - **Why this file**: owner, 2026-11-21, after watching A00 r3: "narration still not like a class feel; injecting the
   concept into the student's mind is important… do another video with these fixes, then we can understand which is
@@ -9,6 +9,7 @@
   ways, the wrong belief broken, a worked example, a pause check and "the one thing"; value dates get their own
   chapter; a mixed round; the closing map is filled from memory first; the learner answers the opening customer as
   the officer; a "you can now" self-check.
+- **c13 (2026-12-12)**: listener c12 (`listener_A00_c12.md`: clarity 8, flow 7): order fixed. Interest rate parity moved to the end of chapter 4, after the see-saw checks, opening "One last thing about interest rates" (the second "back to…" turn gone), the trade spoken as three numbered steps; the customer-forward holiday rule moved after the spot drills with a bridge ("spot steps past a holiday; a forward has a fixed date"); Saturday caveat to screen only; "one term", five motives in five sentences, arbitrage kinds line. Old copy `script_class_c12.md`.
 - **c12 (2026-12-12)**: listener c11 (`listener_A00_c11.md`: clarity 8, flow 7.5) and `review_c11.md` (ADOPT WITH FIXES, 0 H / 2 M / 6 L) applied: parity bridged from the economy group and spoken as "roughly three percent above, about eighty-seven and a half" (87.45 on screen, fact sheet row 20a, numericals.md), question split with a hold (N112e–f), "Back to today's rate" turn (N117); post seven "one year on, a different kind of freedom"; 1994 in the map recap; technical group given its reason; holiday memory line with the three working days; RBI published the reference rate until July 2018; LERMS 40/60 in the notebook road; easy tom drill dropped (N090; tom stays in the mixed round); "has moved". Old copy `script_class_c11.md`.
 - **c11 (2026-12-12)**: c10's exam-cards segment scored lower (`listener_A00_c10.md`: clarity 7, flow 6.5: the cards came after the payoff), so each fact goes back where it belongs with a bridge: Saturday inside the working-day count (N079a), interest rate parity as a worked round trip after PPP (₹85, 7 % vs 4 %, forward ≈ ₹87.45; N112a–e), Aug 1994 as post seven of the road (N137b–c), FBIL as "is there no official rate?" after RBI's role (N143a–c). `review_c10.md` M1 FERA spoken in full (N018); currency-notes wording, LC / bill forward reference, arbitrage count, technical group as the day's buyers vs sellers, no hint in the devaluation question, time promises removed. Old copy `script_class_c10.md`.
 - **c10 (2026-12-12)**: fifth listener (`listener_A00_c9.md`: clarity 7.5, flow 7) stalled at the C07 plateau, so the side facts leave the story for an "Exam cards" segment after chapter 5 (lesson_spec "Heard, not read"): Saturday rule, interest rate parity, Aug 1994 Article Eight, FBIL reference rate; the four things now "where it's traded and at what price"; "the market's position" → buyers and sellers that day; holiday rule "three working days before the delivery date"; a third Thursday drill replaced (Wednesday spot with a Thursday holiday; mixed Q2 Friday tom); N032 dropped; "Three questions. First." and "RBI only calms wild swings" repeats trimmed. Old copy `script_class_c9.md`.
@@ -183,7 +184,7 @@ N048 · In India, the normal hours for rupee deals are nine in the morning to fi
 N049 · Who trades in this market? Six kinds of players, and you know most of them already. The central bank, that is R-B-I. Banks. Companies. Investors and funds. Brokers, who bring buyers and sellers together. And individuals, like your customer.
 > 1 S: player tags write one by one: "central bank" "banks" "companies" "investors and funds" "brokers" "individuals" [F11]
 
-N052 · And why do they come to this market? Some to pay for trade, or to invest. Some to protect themselves from a rate change. Some to bet on one. And some to catch a price gap. These five reasons have short names: trade, investment, hedging, speculation and arbitrage.
+N052 · And why do they come to this market? Some to pay for trade. Some to invest. Some to protect themselves from a rate change. Some to bet on one. And some to catch a price gap. These five reasons have short names: trade, investment, hedging, speculation and arbitrage.
 > 1 S: five motive tags drop in under the players
 
 N053 · Two of them get mixed up. Hedging means protecting yourself from a rate change. Speculation means taking a risk on purpose, to profit from a rate change.
@@ -198,7 +199,7 @@ N055 · Hedging. It's protecting itself from a rise in the dollar, not betting o
 N056 · The last motive is arbitrage: buying where something is cheap and selling where it is costly, at the same moment, to lock in a sure gain.
 > 1 C: rule card "Arbitrage" [F14] · 2 S: two centres, an arrow cheap → dear · 3 S: "simple: 2"
 
-N057 · Count what's involved. Two centres or two currencies, like buying dollars cheap in one city and selling them dear in another, is simple arbitrage. Three or more, like rupee to dollar to euro and back to rupee, is compound arbitrage. And because traders jump on every gap, prices in different centres stay close to each other.
+N057 · Arbitrage comes in two kinds, named by how many centres or currencies are in the chain. Two, like buying dollars cheap in one city and selling them dear in another, is simple arbitrage. Three or more, like rupee to dollar to euro and back to rupee, is compound arbitrage. And because traders jump on every gap, prices in different centres stay close to each other.
 > 1 S: triangle ₹ → $ → € → ₹, label "compound: 3 or more" · 2 S: the price gap between the two centres closes
 
 N058 · One last idea about the market. It has two floors. When banks deal with each other, that's the interbank market, the wholesale floor.
@@ -266,8 +267,8 @@ N075a · Write the four in your notebook. Cash, same day. Tom, next working day.
 N079 · Now, the word working. Watch how I count. A deal on Friday, spot. Saturday doesn't count. Sunday doesn't count. Monday is working day one. Tuesday is working day two.
 > 1 S: calendar Fri–Tue; a grey cross on Sat, on Sun, as named · 2 S: "1" Mon, "2" Tue
 
-N079a · Why not Saturday? In India, Saturday is not a working day for the forex market. A bank may still do a few deals with individual customers that day, but when you count working days for a value date, skip Saturday, always.
-> 1 C: card "Saturday · not a forex working day · a few individual deals only · never in the count" [F9] · 2 B: strike "Sat"
+N079a · Why not Saturday? In India, the forex market itself does not work on Saturday. So when you count working days for a value date, skip Saturday, always.
+> 1 C: card "Saturday · not a forex working day · never in the count" [F9; a few individual deals may still happen, FEDAI 1.2: screen only] · 2 B: strike "Sat"
 
 N080 · So, our exporter's spot deal on Friday. Do his rupees come on Monday, or Tuesday?
 > 1 S: the "Mon?" "Tue?" tags return · H: 3 s
@@ -284,8 +285,14 @@ N083 · Now you do it. A deal on Thursday, spot. Friday is working day one. Whic
 N084 · Monday. Saturday and Sunday don't count.
 > 1 S: box "SPOT = Mon"
 
-N085 · Forwards get their own class later, but one holiday rule belongs with the dates, so let's take it now. It applies only to a customer's forward contract. Suppose its delivery date falls on a holiday. If that holiday was known at least three working days before the delivery date, delivery moves to the working day before.
-> 1 S: tag "merchant forward contract · delivery date on a holiday" [F13] · 2 S: arrow back "known 3+ working days → working day before"
+N089 · Dates are where marks slip, so here's a harder one. A deal on Wednesday, spot, and Thursday is a holiday. Which day?
+> 1 C: check card "a harder one" · 2 S: calendar Wed deal, Thu struck · H: 4 s
+
+N092 · Monday. The Thursday holiday doesn't count, so Friday is day one. Saturday and Sunday don't count either. Monday is day two.
+> 1 S: answer "✓ Mon" with the count 1 Fri · 2 Mon
+
+N085 · Spot simply steps past a holiday. But a customer's forward contract has a fixed delivery date, so when that date lands on a holiday, one rule decides it. Forwards get their own class later, but this rule belongs with the dates. If the holiday was known at least three working days before the delivery date, delivery moves to the working day before.
+> 1 S: spot calendar steps past the holiday · 2 S: tag "merchant forward contract · fixed delivery date on a holiday" [F13] · 3 S: arrow back "known 3+ working days → working day before"
 
 N086 · If the holiday is declared suddenly, delivery moves to the next working day. So: known three working days ahead or more, go back. Sudden, go forward.
 > 1 S: arrow forward "sudden → next working day · FEDAI 1.4, 5.2" · 2 C: hook card "known 3+ working days ahead → back · sudden → forward"
@@ -295,12 +302,6 @@ N087 · Apply it. A customer's forward contract falls due on a holiday announced
 
 N088 · Before. It was known early, so go back. If it had been declared suddenly, the next working day.
 > 1 B: circle "back" on the hook card
-
-N089 · Dates are where marks slip, so here's a harder one. A deal on Wednesday, spot, and Thursday is a holiday. Which day?
-> 1 C: check card "a harder one" · 2 S: calendar Wed deal, Thu struck · H: 4 s
-
-N092 · Monday. The Thursday holiday doesn't count, so Friday is day one. Saturday and Sunday don't count either. Monday is day two.
-> 1 S: answer "✓ Mon" with the count 1 Fri · 2 Mon
 
 N093 · [seriously] The habit that saves you here: count working days only, and spot is the second one.
 > 1 B: the boxed "SPOT = 2nd working day" pulses; everything else dims · 2 M: map node 3 "deal dates" · H: 1 s
@@ -325,7 +326,7 @@ N100 · When dollars pour in and the offering side outweighs, the price of a dol
 N105 · So what tips the see-saw? We sort the causes into three groups: fundamental, technical and speculative. A simple way to hold them: the economy, the market's plumbing, and the mood.
 > 1 S: three empty boxes under the see-saw · 2 S: labels write on each word: "fundamental = economy" "technical = plumbing" "speculative = mood" [F16–18]
 
-N103 · The first group, the economy, needs one word you met in J-A-I-I-B. The balance of payments is India's account book with the world. Its current account holds trade, services, income and money sent home.
+N103 · The first group, the economy, needs one term you met in J-A-I-I-B. The balance of payments is India's account book with the world. Its current account holds trade, services, income and money sent home.
 > 1 S: the ledger "India ↔ world" draws [F15b] · 2 S: column 1 "current: trade · services · income · remittances"
 
 N104 · Its capital account holds investment and loans, in and out. And no, this current account is not the one at your branch. No cheque book comes with it.
@@ -352,25 +353,7 @@ N111 · Weaker. If the same basket of goods gets dearer faster in India than in 
 N112 · That idea has a name: purchasing power parity. Today you only need the idea.
 > 1 N: "PPP = the idea only"
 
-N112a · Back in the economy group, we said higher interest rates in India pull money in and lift the rupee. That same interest gap does one more thing. It sets the forward rate we met with the value dates: the price fixed today for a later date. Say today's rate is eighty-five rupees a dollar. Rupee deposits pay seven percent a year, and dollar deposits pay four.
-> 1 S: timeline "today ₹85 | 1 year" [F20] · 2 S: two jars "₹ 7%" "$ 4%" (illustration)
-
-N112b · A dealer could change his dollars into rupees today, earn seven percent instead of four, and book a forward deal today to change those rupees back into dollars after a year. If that forward rate were also eighty-five, he would pocket three percent extra, with no risk at all.
-> 1 S: round trip $ → ₹ deposit 7% → $ at the forward rate booked today · 2 S: "if forward = 85 → +3% free" with a red question mark
-
-N112c · Markets don't leave free money lying around. So the one-year forward rate settles higher, at more rupees for each dollar: roughly three percent above eighty-five, about eighty-seven and a half. That wipes out the extra three percent.
-> 1 S: forward tag "≈ ₹87.45 (illustration)" · 2 N: "85 × 1.07 ÷ 1.04 ≈ 87.45 · keys 85 × 1.07 = ÷ 1.04 =" [F20a] · 3 S: the "+3%" crosses out
-
-N112d · That's the rule called interest rate parity. The currency with the higher interest rate, here the rupee, is at a forward discount: later, each dollar costs more rupees. The other side, the dollar, is at a forward premium. The full method and the sums come in the class on forward rates.
-> 1 C: rule card "interest rate parity · higher interest → forward DISCOUNT · ₹ discount ⇄ $ premium" [F20] · 2 B: circle "discount" on the word · 3 N: "sums: the forward-rate class"
-
-N112e · So does a higher rupee interest rate make the rupee stronger, or weaker? Think before I answer.
-> 1 S: see-saw thumbnail and timeline thumbnail side by side · H: 3 s
-
-N112f · It depends on the question. Today's rate: stronger, because the higher rate pulls money in. The price fixed for a later date: a discount, to cancel the extra interest. Both are true.
-> 1 S: see-saw thumbnail "today: money in → stronger" · 2 S: timeline thumbnail "forward: discount" [F21]
-
-N117 · Back to today's rate and the see-saw. Which of these strengthens the rupee? A bigger current account deficit. Higher inflation in India than in the U-S. More foreign investment coming in.
+N117 · Let's put the see-saw to work. Which of these strengthens the rupee? A bigger current account deficit. Higher inflation in India than in the U-S. More foreign investment coming in.
 > 1 C: check card "see-saw" with three options · H: 5 s
 
 N118 · More foreign investment coming in. The other two weaken it. If you picked inflation, go back to the baskets: each rupee buys less.
@@ -388,7 +371,25 @@ N121 · And one on the three groups. A government limit on how much money can fl
 N122 · Technical. It's a rule on the market's plumbing, not a change in the economy or the traders' mood.
 > 1 S: answer "✓ technical" · 2 G: box 2
 
-N123 · [seriously] If the see-saw stays in your head, you're set: more rupees per dollar means a weaker rupee, and the see-saw tells you which way it will go.
+N112a · One last thing about interest rates: they also decide the price for a later date, the forward rate we met with the value dates. Take round numbers. Today, eighty-five rupees a dollar. Rupee deposits pay seven percent a year, dollar deposits four.
+> 1 S: timeline "today ₹85 | 1 year" [F20] · 2 S: two jars "₹ 7%" "$ 4%" (illustration)
+
+N112b · Now a dealer tries three steps. One: change dollars into rupees today. Two: earn seven percent instead of four for a year. Three: change back into dollars at a forward rate he books today. If that forward rate were also eighty-five, he would keep three percent extra, with no risk at all.
+> 1 S: three numbered steps: "1 $ → ₹ today · 2 earn 7% not 4% · 3 back to $ at the forward booked today" · 2 S: "if forward = 85 → +3% free" with a red question mark
+
+N112c · Markets don't leave free money lying around. So the one-year forward rate settles higher, at more rupees for each dollar: roughly three percent above eighty-five, about eighty-seven and a half. That wipes out the extra three percent.
+> 1 S: forward tag "≈ ₹87.45 (illustration)" · 2 N: "85 × 1.07 ÷ 1.04 ≈ 87.45 · keys 85 × 1.07 = ÷ 1.04 =" [F20a] · 3 S: the "+3%" crosses out
+
+N112d · That's the rule called interest rate parity. The currency with the higher interest rate, here the rupee, is at a forward discount: later, each dollar costs more rupees. The other side, the dollar, is at a forward premium. The full method and the sums come in the class on forward rates.
+> 1 C: rule card "interest rate parity · higher interest → forward DISCOUNT · ₹ discount ⇄ $ premium" [F20] · 2 B: circle "discount" on the word · 3 N: "sums: the forward-rate class"
+
+N112e · So does a higher rupee interest rate make the rupee stronger, or weaker? Think before I answer.
+> 1 S: see-saw thumbnail and timeline thumbnail side by side · H: 3 s
+
+N112f · It depends on the question. Today's rate: stronger, because the higher rate pulls money in. The price fixed for a later date: a discount, to cancel the extra interest. Both are true.
+> 1 S: see-saw thumbnail "today: money in → stronger" · 2 S: timeline thumbnail "forward: discount" [F21]
+
+N123 · [seriously] If the see-saw stays in your head, you're set: more rupees per dollar means a weaker rupee, the see-saw tells you which way it will go, and the higher-interest currency sits at a forward discount.
 > 1 B: dial and "more ₹ per $ = weaker ₹" pulse · 2 M: map node 4 "why rates move" · H: 1 s
 
 ## Chapter 5 · Who sets the rate in India?
