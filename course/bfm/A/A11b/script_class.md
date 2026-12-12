@@ -1,6 +1,6 @@
 # A11b · "The money before the money" · CLASS EDITION (script c3, with cue sheet)
 
-- **Status**: **c4 locked**, 2026-12-02: IIBF-book check (`research/bfm/depth/book_check_A5.md`): trap 'LIBOR ✗ · ARR ✓' (S2); cue sheet only, spoken lines and voice page unchanged. **c3**, 2026-11-22: re-review c2 ADOPT WITH FIXES (0 H, 1 M), the Medium (practice key spread) and Lows applied. c2, 2026-11-22: every High and Medium of the three c1 reviews fixed (`review_ack_c1.md`). c1, 2026-11-22. Standard style (`course/spec/lesson_spec.md`): concepts plus two short sums.
+- **Status**: **c5 locked (2026-12-12, batch 2)**: strict Gemini listen-and-adjust 7/6 → 9/9 (`gemini_edits_batch2.md`), every edit and figure checked; content review `course/bfm/_batches/review_batch2.md` 0 H / 0 M / 2 L, fixed. Previous version kept as `script_class_c4.md`. Earlier: **c4 locked**, 2026-12-02: IIBF-book check (`research/bfm/depth/book_check_A5.md`): trap 'LIBOR ✗ · ARR ✓' (S2); cue sheet only, spoken lines and voice page unchanged. **c3**, 2026-11-22: re-review c2 ADOPT WITH FIXES (0 H, 1 M), the Medium (practice key spread) and Lows applied. c2, 2026-11-22: every High and Medium of the three c1 reviews fixed (`review_ack_c1.md`). c1, 2026-11-22. Standard style (`course/spec/lesson_spec.md`): concepts plus two short sums.
 - **Plan**: `course/bfm/A/plans_A.md` §A11 (split v4: A11 rules, **A11b finance**). Course order v4: A11 → **A11b** → A12.
 - **Syllabus**: A5.3 (export finance); feeds A12 (discounting, crystallisation, the full case).
 - **Facts**: `research/bfm/facts/A5.3_A11b.md`; rows cited as [F3]. NTP from `research/bfm/sources/fedai_rules_cutoff.md`
@@ -74,7 +74,7 @@ N011 · What does the bank want to see first? Think.
 N012 · An L-C in her favour, or a confirmed, irrevocable export order. Or other proof of an order.
 > 1 C: card "against: LC · confirmed irrevocable order · other evidence of an order" [F2]
 
-N012a · Banks also check she has an I-E-C, and isn't on R-B-I's caution list or the specific approval list of E-C-G-C, the Export Credit Guarantee Corporation. That's bank practice.
+N012a · Banks also check she has an I-E-C, and isn't on R-B-I's caution list or the specific approval list of E-C-G-C, the Export Credit Guarantee Corporation of India. That's bank practice.
 > 1 C: card "bank checks: IEC · not caution-listed · not on ECGC's Specific Approval List (bank practice)"
 
 N013 · For exporters with a good record, banks shall waive showing each order. Orders exist; she just sends a regular list of them.
@@ -83,7 +83,7 @@ N013 · For exporters with a good record, banks shall waive showing each order. 
 N014 · Some exporters must buy cotton in season, before any order arrives. For them there's the running account.
 > 1 S: a cotton field, "season"; the blue band extends left of "order"
 
-N015 · A running account goes further: packing credit before any order exists, for exporters with a good track record, or E-O-U and S-E-Z units — export-oriented units and special economic zones. Bills mark off the oldest loan first.
+N015 · A running account goes further: packing credit before any order exists, for exporters with a good track record, or E-O-U and S-E-Z units, that is, export-oriented units and units in special economic zones. Bills mark off the oldest loan first.
 > 1 C: card "running account: no prior order · good track record, EOU / SEZ · orders within a reasonable time · FIFO · not for sub-suppliers (they get PC through an inland LC)" [F8] · 2 N: "waiver: orders exist, list sent · running account: no order yet · FIFO = first in, first out" · H: 3 s
 
 N016 · The bank keeps a separate account for each packing credit, and releases it in one go, or in stages.

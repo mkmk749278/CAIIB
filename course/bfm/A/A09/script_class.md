@@ -1,6 +1,6 @@
 # A09 · "Count the days" · CLASS EDITION (script c2, with cue sheet)
 
-- **Status**: **c4 locked**, 2026-12-06: IIBF-book check fixes (`c4_changes.md`: N013a UCP 37, N085a URR 7 / 11(b)). **c3 locked**, 2026-11-21: re-review c2 ADOPT WITH FIXES (0 H, 2 M), both Mediums and Lows 3–8, 10 applied (mechanical; no further round, per the reviewer). c2, 2026-11-21: every High and Medium of the three c1 reviews fixed (`review_ack_c1.md`). c1,
+- **Status**: **c5 locked (2026-12-12, batch 2)**: strict Gemini listen-and-adjust 7/7 → 9/9 (`gemini_edits_batch2.md`), every edit and figure checked; content review `course/bfm/_batches/review_batch2.md` ADOPT, no findings; N052 wording fixed by Claude. Previous version kept as `script_class_c4.md`. Earlier: **c4 locked**, 2026-12-06: IIBF-book check fixes (`c4_changes.md`: N013a UCP 37, N085a URR 7 / 11(b)). **c3 locked**, 2026-11-21: re-review c2 ADOPT WITH FIXES (0 H, 2 M), both Mediums and Lows 3–8, 10 applied (mechanical; no further round, per the reviewer). c2, 2026-11-21: every High and Medium of the three c1 reviews fixed (`review_ack_c1.md`). c1,
   2026-11-21. Standard style (`course/spec/lesson_spec.md`): concepts, a date calendar, no sums.
 - **Plan**: `course/bfm/A/plans_A.md` §A09. Course order v4: A08 → **A09** → A10.
 - **Syllabus**: A4.4 (UCP 600 articles), A4.5 (liabilities, with A08), A4.6 (document checks, with A10, A13), A4.9

@@ -1,6 +1,6 @@
 # A12 · "When the money is late" · CLASS EDITION (script c3, with cue sheet)
 
-- **Status**: **c4 locked**. c4 (2026-12-02): book-check fixes: trap "bill selling ✗" added to the crystallisation card (N041, cue only); realisation = the Nostro credit (value) date (N048 reworded, N049a added, N049 trimmed; F24; numericals Q5a; practice P13); commission line decided: not in the sums, cue note on N017a's card (charges are each bank's own schedule, FEDAI Rules preamble para 1; F23); not added: the book's Vostro-debit rule for rupee bills (not in FEDAI 10th edition or the CF Directions); `c4_changes.md`. c3 locked, 2026-11-22: re-review c2 ADOPT WITH FIXES (1 H, 1 M, 7 L), all applied (`review_c2.md`). c2, 2026-11-22: every High and Medium of the three c1 reviews fixed (`review_ack_c1.md`). c1, 2026-11-22.
+- **Status**: **c5 locked (2026-12-12, batch 2)**: strict Gemini listen-and-adjust 7/7 → 9/9 (`gemini_edits_batch2.md`), every edit and figure checked; content review `course/bfm/_batches/review_batch2.md` 0 H / 0 M / 1 L, fixed. Previous version kept as `script_class_c4.md`. Earlier: **c4 locked**. c4 (2026-12-02): book-check fixes: trap "bill selling ✗" added to the crystallisation card (N041, cue only); realisation = the Nostro credit (value) date (N048 reworded, N049a added, N049 trimmed; F24; numericals Q5a; practice P13); commission line decided: not in the sums, cue note on N017a's card (charges are each bank's own schedule, FEDAI Rules preamble para 1; F23); not added: the book's Vostro-debit rule for rupee bills (not in FEDAI 10th edition or the CF Directions); `c4_changes.md`. c3 locked, 2026-11-22: re-review c2 ADOPT WITH FIXES (1 H, 1 M, 7 L), all applied (`review_c2.md`). c2, 2026-11-22: every High and Medium of the three c1 reviews fixed (`review_ack_c1.md`). c1, 2026-11-22.
   Standard style (`course/spec/lesson_spec.md`); a case lesson (C): the moves kept, the time spent on the case's steps
   and sums.
 - **Plan**: `course/bfm/A/plans_A.md` §A12. Course order v4: A11b → **A12** → A13.
@@ -155,7 +155,7 @@ N028 · Many of you forget the transit period for a sight bill. It's paid at sig
 N029 · What if Hamburg pays early? The bank refunds interest for the days it didn't need.
 > 1 S: calendar strip; payment arrives before the due-date pin
 
-N030 · Ten days early on her eighty-five lakh eighty thousand bill: seventeen thousand one hundred sixty rupees back.
+N030 · Ten days early, on the eighty-five lakh eighty thousand the bank paid her: seventeen thousand one hundred sixty rupees back.
 > 1 C: card "early payment → refund interest for unexpired days · ± notional swap cost (the cost of shifting the bank's own dollar deal earlier, as for early delivery, A06)" [F8] · 2 N: "8580000 × 7.3 % × 10 ÷ 365 = 17160" [numericals early]
 
 N031 · Check the interest logic. One. Interest on a discounted bill is taken when?

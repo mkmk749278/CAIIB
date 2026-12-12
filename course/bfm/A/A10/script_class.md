@@ -1,6 +1,6 @@
 # A10 · "Read the case" · CLASS EDITION (script c2, with cue sheet) · CASE (C)
 
-- **Status**: **c3 locked**, 2026-11-21: re-review c2 ADOPT WITH FIXES (0 H, 2 M), both Mediums and the Lows applied. c2, 2026-11-21: every High and Medium of the three c1 reviews fixed (`review_ack_c1.md`). c1,
+- **Status**: **c4 locked (2026-12-12, batch 2)**: strict Gemini listen-and-adjust 7/7 → 9/9 (`gemini_edits_batch2.md`), every edit and figure checked; content review `course/bfm/_batches/review_batch2.md` 0 H / 1 M / 2 L, all fixed (N014 back to the checklist). Previous version kept as `script_class_c3.md`. Earlier: **c3 locked**, 2026-11-21: re-review c2 ADOPT WITH FIXES (0 H, 2 M), both Mediums and the Lows applied. c2, 2026-11-21: every High and Medium of the three c1 reviews fixed (`review_ack_c1.md`). c1,
   2026-11-21. Standard style, case format: the time goes to the case questions (`course/spec/lesson_spec.md`).
 - **Plan**: `course/bfm/A/plans_A.md` §A10. Course order v4: A09 → **A10** → A11.
 - **Syllabus**: A4.12 (case studies), with A4.6 (documents, safeguards) and A4.7 (risks, incl. legal risk) applied.
@@ -53,7 +53,7 @@ N008 · At the Chennai bank's request, the Singapore bank adds its confirmation.
 N009 · The L-C asks for an original bill of lading, an invoice, and insurance for a hundred and ten per cent. Latest shipment, Friday the fourteenth of May. Expiry, Tuesday the fifteenth of June.
 > 1 S: case line 4 "B/L (original) · invoice · insurance 110% · latest shipment Fri 14 May · expiry Tue 15 Jun 2027" · 2 S: date strip; "14 May" and "15 Jun" land on it as spoken
 
-N009a · Why insurance from Mei? Under C-I-F, the seller insures, so the policy is one of her documents. Hold those facts for a second.
+N009a · Why insurance from Mei? Under C-I-F, the seller insures, so the policy is one of her documents. Keep that hundred and ten per cent in mind.
 > 1 N: "CIF → seller insures · ≥ 110% of CIF value" [A09-F15] · H: 3 s
 
 N010 · Before the questions, a thirty-second checklist. Do it on every case. One: is it subject to U-C-P six hundred? Yes.
@@ -77,10 +77,10 @@ N013b · She presents the documents to the Singapore bank on Monday the thirty-f
 N013c · They reach Chennai on Thursday the third of June. The Chennai checker spots one thing: the insurance is dated the thirteenth of May. The day after shipment, with no cover from shipment.
 > 1 S: case line 7 "reach Chennai Thu 3 Jun · insurance dated 13 May" · 2 S: "3 Jun" lands on the strip · 3 B: circle "13 May"
 
-N013d · And Anand phones his bank. He's heard the lathe is a cheaper model than he ordered. He says, don't pay. Let that sink in for a moment.
+N013d · And Anand phones his bank. He's heard the lathe is a cheaper model than he ordered. He says, don't pay. Keep that call in mind.
 > 1 S: case line 8 "Anand: 'cheaper model; don't pay'" · H: 3 s
 
-N014 · Four: the three dates. Latest shipment, fourteenth of May. Expiry, fifteenth of June. And shipment plus twenty-one days. Five: what the question actually asks — we'll take that next.
+N014 · Back to the checklist. Four: the three dates. Latest shipment, fourteenth of May. Expiry, fifteenth of June. And shipment plus twenty-one days. Five: what the question actually asks. We'll do that with each question.
 > 1 B: box 4 "14 May · 15 Jun · 12 May + 21" · box 5 "→ ch2"
 
 N015 · First pass through the facts. One. Did she ship in time?
@@ -222,7 +222,7 @@ N051 · And if the bank refuses the claim? It must tell the supplier in time. Un
 N052 · Within three business days is always in time. Beyond seven is always too late. In between, it depends on the facts.
 > 1 C: card "ISP98 5.01: ≤ 3 business days: timely · > 7: too late · 4–7: depends" [F10]
 
-N053 · Many mix this with U-C-P. U-C-P six hundred gives a hard five banking days. Under I-S-P ninety-eight, don't assume seven days is always safe — only up to three business days is always in time.
+N053 · Many mix this with U-C-P. U-C-P six hundred gives a hard five banking days. I-S-P ninety-eight has no hard limit: only three business days is always safe.
 > 1 B: box "UCP: max 5" and "ISP: ≤ 3 safe · > 7 late" side by side · H: 3 s
 
 N053a · One more I-S-P difference. If the bank is closed on the standby's last day, the supplier gets thirty calendar days after it reopens, unless the standby says otherwise.
