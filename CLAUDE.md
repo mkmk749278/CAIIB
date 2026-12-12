@@ -60,7 +60,7 @@ Never a new loose doc.
   every listener round is Gemini's, not a Claude agent: `tools/voice/narration_text.py <ID> --prompt` →
   `tools/gemini/handoff.py push <ID> <ver> --pr <open PR>` → send the printed `[GEMINI-HANDOFF] CAIIB <ID> <ver> …` email
   with the Gmail connector to the owner's own Gmail (version in the subject: Gmail threads same-subject mails and Gemini
-  wakes only on a new thread; send it 20+ min after Gemini's last run: mails 6 and 12 min after a run were ignored, 2026-12-12; no run in 15 min → resend with "r2" in the subject) → `subscribe_pr_activity` on the PR + one `send_later` check-in ~15 min. Gemini saves
+  wakes only on a new thread; the Gmail trigger has a ~15–20 min cooldown, so send 20+ min after Gemini's last run for a fast answer; since 2026-12-12 Gemini also sweeps every unanswered [GEMINI-HANDOFF] of the last 24 h on each wake and hourly at about :07 IST, so a mail sent in the cooldown is answered within the hour without a resend) → `subscribe_pr_activity` on the PR + one `send_later` check-in ~15 min. Gemini saves
   `from_gemini` in Drive `_gemini/handoff/<ID>/` and queues `notify_claude`; the phone's studio worker (repo list now
   includes CAIIB) comments `@claude [GEMINI-RESULT]` on the PR, which wakes the session → `handoff.py pull <ID> <ver>` →
   `gemini_listener_<ver>.md` → fix. Gate: Gemini clarity and flow 8+ **and no STOPS point**, then **one** Claude content
@@ -70,8 +70,11 @@ Never a new loose doc.
   Gemini then failed c8 at 7 / 7 (`listener_A01_c6.md`). **A00 c14.2 LOCKED (2026-12-12)**: Gemini c14 9 / 8 / 9 / 9,
   `review_c14.md` fixed; voice page 3 parts in the A+C artifact. **A01 c9.2 LOCKED (2026-12-12)**: strict Gemini c9
   9 / 8 / 9 / 9, `review_c9.md` 0 H / 0 M fixed; voice page 2 parts in the A+C artifact (voice only after A02 c5 locks:
-  A01 N082 leads into A02 c5 N002). **Next: A02** (from `script_class_c5_draft.md`: add RTGS, NEFT, SFMS, IDRBT full
-  forms; its N002 answers A01's closing question about the Nostro).
+  A01 N082 leads into A02 N002). **A02 c7.2 LOCKED (2026-12-12)**: strict Gemini c6 7 / 6 → c7 9 / 8 / 9 / 9,
+  `review_c7.md` 1 H / 4 M fixed (S-R-V-A "made for", not "only", for trade); voice page 2 parts; A00–A02 ready to voice.
+  Worker note: the phone's 5-min anti-loop cooldown per repo skips a second wake-up (A02 c7, 2026-12-12): keep handoffs
+  20+ min apart; the check-in is the backstop. **Next: A03** (drill c3, locked 2026-11-21; its N002 already answers
+  A02's closing question): listener loop → content review → lock.
 - **HANDOFF (2026-12-08, second session; branch `ccr-bbf94300-kg7f3z`). Resume here.**
   - **C07 c11.2 and C07b c8.1 LOCKED (2026-12-08).** Owner's Gemini: C07 c9 6 / 4.5 → c11.1 7 / 6; C07b c5 6 / 5 → c7.1
     6 / 5 ("each fact with its own bucket"). Owner chose exam cards (lesson_spec "Heard, not read"), then "fold C07b, then
