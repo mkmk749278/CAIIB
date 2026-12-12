@@ -84,7 +84,7 @@ const ModulePage: React.FC<{i: number; o: number; pic: React.ReactNode; items: {
 			{items.map((it, k) => it.p <= 0 ? null : (
 				<div key={k} style={{opacity: it.p, transform: `translateX(${(1 - it.p) * 30}px)`, display: 'flex', alignItems: 'flex-start', gap: 18, marginBottom: items.length > 9 ? 10 : 20}}>
 					<div style={{width: 20, height: 20, marginTop: 18, borderRadius: 4, background: MODS[i].col, border: `3px solid ${P.ink}`, flex: 'none'}} />
-					<div style={{fontFamily: FT.sans, fontWeight: 600, fontSize: items.length > 9 ? 38 : 42, lineHeight: 1.2, color: P.ink, background: (it.g ?? 0) > 0 ? `rgba(242,179,61,${0.45 * (it.g ?? 0)})` : undefined, borderRadius: 8, padding: '0 6px'}}>{it.t}</div>
+					<div style={{fontFamily: FT.sans, fontWeight: 600, fontSize: items.length > 9 ? 38 : 42, lineHeight: 1.2, color: P.ink, background: (it.g ?? 0) > 0 ? `rgba(242,179,61,${0.6 * (it.g ?? 0)})` : undefined, borderRadius: 8, padding: '0 6px'}}>{it.t}</div>
 				</div>
 			))}
 		</div>
@@ -157,17 +157,17 @@ B('N003', 1, 'made up, but familiar', 960, 800, c);
 B('N007', 1, 'real effort', 1250, T); B('N007', 2, 'but the aim was off', 1250, T);
 B('N008', 0, 'fix the aim first', 960, T, c);
 W('N001', 'if', 1, 'BFM paper coming up?', 960, 640, c);
-W('N034', 'everything', 1, 'everything that can go wrong', 170, 820, {size: 50});
-W('N038', 'three', 1, 'three big risks', 170, 820, {size: 50});
-W('N043', 'products', 1, 'its products', 170, 820, {size: 50});
-W('N032', 'accounts', 1, 'NRI = Non-Resident Indian', 170, 820, {size: 50});
+W('N034', 'everything', 1, 'everything that can go wrong', 170, 805, {size: 54});
+W('N038', 'three', 1, 'three big risks', 170, 805, {size: 64});
+W('N043', 'products', 1, 'its products', 170, 805, {size: 72});
+W('N032', 'accounts', 1, 'NRI = Non-Resident Indian', 170, 805, {size: 58});
 B('N089', 0, 'each builds on the last', 960, T, c);
 B('N103', 1, 'well done ✓', 960, T, {...c, color: P.ok, size: 80});
 W('N014', 'good', 1, 'good news', 960, T, c);
 W('N014', 'wrong', 1, 'wrong answer = 0, never minus', 960, T, c);
 B('N014', 2, 'never leave a blank', 960, T, {...c, size: 66});
 B('N018', 0, 'either way: 50 passes', 960, T, c);
-B('N041', 0, 'two Basel tests', 170, 820, {size: 50});
+B('N041', 0, 'two Basel tests', 170, 805, {size: 68});
 B('N012', 0, 'case study = one story, 3–5 questions', 960, T, {...c, size: 52});
 B('N013', 0, 'not always choices', 960, T, c); B('N013', 1, 'type the exact number', 960, T, c);
 B('N016', 0, 'a second route', 1180, T);
@@ -196,6 +196,8 @@ export const S00: React.FC = () => {
 	const layer = (getInputProps() as {layer?: string}).layer;
 	const Root: React.FC<{children: React.ReactNode}> = layer ? ({children}) => <AbsoluteFill style={{background: '#fff'}}>{children}</AbsoluteFill> : Page;
 	const p = (id: string, k = 0, n = 16) => ap(f, sk(id, k), n);
+	// a just-written item glows gold for about a second
+	const fr = (t0: number) => tw(f, t0 - 4, t0 + 6) * (1 - tw(f, t0 + 30, t0 + 50));
 	const out = (t: number) => 1 - tw(f, t - 2, t + XF);
 	const hold = (id: string) => by[id].hold;
 	// a quick-check card with its answer (question line q, answer line a)
@@ -438,10 +440,10 @@ export const S00: React.FC = () => {
 						{t: 'Export & import finance', p: tw(f, at('N029', 'finances') - 8, at('N029', 'finances') + 12)},
 						{t: 'Letters of credit (a bank’s promise to pay)', p: p('N030', 0)},
 						{t: 'ECGC: cover if a foreign buyer never pays', p: tw(f, at('N030', 'insurance') - 8, at('N030', 'insurance') + 12)},
-						{t: 'Money residents send abroad: a yearly limit', p: p('N031', 0)},
-						{t: '= LRS, the Liberalised Remittance Scheme', p: tw(f, at('N031', 'called') - 8, at('N031', 'called') + 12)},
-						{t: 'NRI accounts', p: p('N032', 0)},
-						{t: 'Correspondent banks: links with banks abroad', p: tw(f, at('N032', 'links') - 8, at('N032', 'links') + 12)},
+						{t: 'Money residents send abroad: a yearly limit', p: p('N031', 0), g: fr(sk('N031', 0))},
+						{t: '= LRS, the Liberalised Remittance Scheme', p: tw(f, at('N031', 'called') - 8, at('N031', 'called') + 12), g: fr(at('N031', 'called'))},
+						{t: 'NRI accounts', p: p('N032', 0), g: fr(sk('N032', 0))},
+						{t: 'Correspondent banks: links with banks abroad', p: tw(f, at('N032', 'links') - 8, at('N032', 'links') + 12), g: fr(at('N032', 'links'))},
 						{t: 'smaller units:', p: p('N033', 0)},
 						{t: 'ECB, foreign investment, regulators, GIFT City, technology', p: tw(f, at('N033', 'foreign') - 8, at('N033', 'foreign') + 12)},
 					]} />}
@@ -451,21 +453,21 @@ export const S00: React.FC = () => {
 						{t: 'Basel rules: own money kept against risks', p: p('N036', 0)},
 						{t: 'Capital adequacy: is it enough?', p: p('N037', 0)},
 						{t: '→ those sums come in every exam', p: p('N037', 1), g: glowOf(f, ['every'], S('N037'), E('N037'))},
-						{t: 'Market risk: prices that move', p: p('N038', 1)},
-						{t: 'Credit risk: borrowers who don’t pay', p: p('N038', 2)},
+						{t: 'Market risk: prices that move', p: p('N038', 1), g: fr(sk('N038', 1))},
+						{t: 'Credit risk: borrowers who don’t pay', p: p('N038', 2), g: fr(sk('N038', 2))},
 						{t: 'Operational risk: failed processes, people', p: p('N039', 0)},
 						{t: '· systems, events outside the bank', p: tw(f, at('N039', 'systems') - 8, at('N039', 'systems') + 12)},
 						{t: 'Liquidity', p: p('N040', 0)},
 						{t: '→ cash on the day it needs it?', p: tw(f, at('N040', 'will') - 8, at('N040', 'will') + 12)},
-						{t: 'Basel tests: LCR (30 days)', p: tw(f, at('N041', 'next') - 8, at('N041', 'next') + 12)},
-						{t: '· NSFR (the coming year)', p: tw(f, at('N041', 'coming') - 8, at('N041', 'coming') + 12)},
+						{t: 'Basel tests: LCR (30 days)', p: tw(f, at('N041', 'next') - 8, at('N041', 'next') + 12), g: fr(at('N041', 'next'))},
+						{t: '· NSFR (the coming year)', p: tw(f, at('N041', 'coming') - 8, at('N041', 'coming') + 12), g: fr(at('N041', 'coming'))},
 					]} />}
 				</Scene>
 				<Scene a={S('N042')} b={S('N047')}>
 					{(f) => <ModulePage i={2} o={1} pic={<div style={{opacity: tw(f, at('N042', 'desk') - 8, at('N042', 'desk') + 12)}}><DeskPic /></div>} items={[
-						{t: 'T-Bills · government bonds (G-secs)', p: tw(f, at('N043', 'treasury') - 8, at('N043', 'treasury') + 12)},
-						{t: 'Money market: short loans between banks', p: tw(f, at('N043', 'short') - 8, at('N043', 'short') + 12)},
-						{t: 'Raising money abroad: shares or loans', p: tw(f, at('N043', 'abroad') - 8, at('N043', 'abroad') + 12)},
+						{t: 'T-Bills · government bonds (G-secs)', p: tw(f, at('N043', 'treasury') - 8, at('N043', 'treasury') + 12), g: fr(at('N043', 'treasury'))},
+						{t: 'Money market: short loans between banks', p: tw(f, at('N043', 'short') - 8, at('N043', 'short') + 12), g: fr(at('N043', 'short'))},
+						{t: 'Raising money abroad: shares or loans', p: tw(f, at('N043', 'abroad') - 8, at('N043', 'abroad') + 12), g: fr(at('N043', 'abroad'))},
 						{t: 'CRR, SLR: reserves kept with RBI', p: p('N044', 0)},
 						{t: 'RBI’s daily window (LAF): borrow or park', p: tw(f, at('N044', 'daily') - 8, at('N044', 'daily') + 12)},
 						{t: 'Payment systems', p: p('N045', 0)},
