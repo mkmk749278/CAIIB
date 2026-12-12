@@ -1,6 +1,6 @@
 # A11 · "From the first form to the last dollar" · CLASS EDITION (script c3, with cue sheet)
 
-- **Status**: **c4 locked**, 2026-12-02: IIBF-book check (`research/bfm/depth/book_check_A5.md`): EDF-waiver note on the exempt-list trap (S5); cue sheet only, spoken lines and voice page unchanged. **c3**, 2026-11-22: re-review c2 ADOPT WITH FIXES (0 H, 1 M), the Medium (cuts) and Lows applied; N005a, N055, N073 dropped. c2, 2026-11-22: every High and Medium of the three c1 reviews fixed (`review_ack_c1.md`). c1, 2026-11-22. Standard style (`course/spec/lesson_spec.md`): concepts, one date calendar, no sums
+- **Status**: **c5 locked (2026-12-12, batch 2)**: strict Gemini listen-and-adjust 7/7 → 9/9 (`gemini_edits_batch2.md`), every edit and figure checked; content review `course/bfm/_batches/review_batch2.md` ADOPT, no findings. Previous version kept as `script_class_c4.md`. Earlier: **c4 locked**, 2026-12-02: IIBF-book check (`research/bfm/depth/book_check_A5.md`): EDF-waiver note on the exempt-list trap (S5); cue sheet only, spoken lines and voice page unchanged. **c3**, 2026-11-22: re-review c2 ADOPT WITH FIXES (0 H, 1 M), the Medium (cuts) and Lows applied; N005a, N055, N073 dropped. c2, 2026-11-22: every High and Medium of the three c1 reviews fixed (`review_ack_c1.md`). c1, 2026-11-22. Standard style (`course/spec/lesson_spec.md`): concepts, one date calendar, no sums
   beyond counting months.
 - **Plan**: `course/bfm/A/plans_A.md` §A11 (split v4: A11 rules, A11b finance). Course order v4: A10 → **A11** → A11b.
 - **Syllabus**: A5.1 (exchange and trade control guidelines for exporters), A5.5 (EDPMS), and from A5.2 the
@@ -109,7 +109,7 @@ N021 · And a newer relief, notified in November twenty twenty-six. When he give
 > 1 C: card "deemed EDF (services): payment details to the AD = EDF filed · notified 2 Nov 2026, effective 1 Oct 2026" [F6] · 2 N: "deemed = treated as filed"
 
 N022 · For an individual, at any amount. For a firm or company, if the remittance is up to rupees ten lakh.
-> 1 N: "resident individual: any amount · others: ≤ ₹10 lakh" [F6] · 2 B: box "₹10 lakh"
+> 1 N: "resident individual: any amount · others: ≤ ₹10 lakh" [F6] · 2 B: box "₹10 lakh" · H: 3 s
 
 N023 · Who needn't declare? Many of you will remember a long exempt list from older books: samples, gifts. The new rules keep just one: a traveller's personal effects.
 > 1 C: trap card "long exempt list (old MD) ✗ superseded 1 Oct 2026 · traveller's personal effects: not an exporter ✓" [F7] · 2 N: "also gone with the old MD: EDF waiver limits (2 %; gems and jewellery ₹1 cr or 2 %) ✗ · status holders' free-of-cost limit is the FTP's own rule (later lesson)" [F14; A14 F29] (c4, book check S5)
@@ -158,7 +158,7 @@ N035 · Can someone other than Hamburg pay her, say its parent company in London
 N036 · And her shipping documents? Older books say: give them to the bank within twenty-one days, the old R-B-I rule. Now her bank's own published policy sets the timeline.
 > 1 C: trap card "FEMA: documents to AD in 21 days (old MD) ✗ · AD's own policy and SOP sets timelines ✓ · (LC presentation: UCP 600's 21 days still apply)" [F20]
 
-N037 · Every A-D bank must have that policy: documents, timelines, charges, on its website. And it can't charge her any fee or penalty when she's late on a rule.
+N037 · Every A-D bank must have that policy: documents, timelines, charges, on its website. And it can't charge her any fee or penalty when she's late under these regulations.
 > 1 C: card "AD policy + SOP: documents · timelines · charges" · 2 N: "on its website · no charge or penalty for her regulatory delay" [F20]
 
 N038 · Follow the money. One. Nepal buys from her. In what currency?
@@ -217,7 +217,7 @@ N054 · For years it was nine. From November twenty twenty-five to June twenty t
 N056 · Many of you have fifteen in your notes. Cross it out. At our cut-off, it's nine months, or twelve in rupees.
 > 1 C: trap card "15 months ✗ (general rule only Nov 2025 – Jun 2026; also the old warehouse rule and COVID 2020) · 9 months; INR 12 ✓ (as at 31 Dec 2026)" [F13] · 2 B: cross out "15"
 
-N057 · [lightly] So both groups were right. Just not in the same year.
+N057 · [lightly] So both answers — nine and fifteen — were right. Just not in the same year.
 > 1 G: both opening buttons; "15" greys, "9" lights
 
 N058 · Run the clock yourself. One. Software invoiced on the tenth of March, in dollars. Realise by?
@@ -253,9 +253,9 @@ N066 · Before E-D-P-M-S, banks sent R-B-I statements of outstanding export bill
 > 1 N: "XOS statements of outstanding bills → replaced by EDPMS (2014; old XOS data moved in 2016)" [F19]
 
 N067 · Small exports have a short cut. A shipping bill or invoice up to rupees ten lakh? Her bank may close the entry on her own declaration.
-> 1 C: card "≤ ₹10 lakh per shipping bill / invoice: close on the exporter's declaration · or one quarterly declaration for bulk closure" [F10]
+> 1 C: card "≤ ₹10 lakh per shipping bill / invoice: close on the exporter's declaration · or one quarterly declaration for bulk closure" [F10] · H: 3 s
 
-N068 · Now, Hamburg pays only a hundred thousand of the hundred and twenty. Older books say she may write off the rest herself. What now?
+N068 · Now suppose Hamburg pays only a hundred thousand dollars out of her hundred-and-twenty-thousand-dollar order. Older books say she may write off the rest herself. What now?
 > 1 S: the dollar note shrinks "USD 100,000 of 120,000" · H: 3 s
 
 N069 · She asks her bank, with reasons, to reduce the export value to a hundred thousand. If satisfied, it agrees, and her entry can close.
@@ -268,7 +268,7 @@ N070 · Many of you learnt: self write-off five per cent, status holders ten. Th
 > 1 C: trap card "self write-off 5% / status holder 10% / AD 10% (base: last calendar year's realisation) ✗ superseded 1 Oct 2026 · AD allows reduction ✓" [F14] · 2 B: cross out "5% / 10%"
 
 N070a · Notice ten lakh three times. Services: payment details count as the E-D-F. E-D-P-M-S: close on her word. Reduction: on her word.
-> 1 C: card "₹10 lakh: deemed EDF (services, non-individuals) · EDPMS closure on declaration · reduction on declaration" [F6, F10, F14]
+> 1 C: card "₹10 lakh: deemed EDF (services, non-individuals) · EDPMS closure on declaration · reduction on declaration" [F6, F10, F14] · H: 3 s
 
 N071 · Another way out. She also buys fabric from Hamburg's sister company. Can the two bills cancel out?
 > 1 S: two arrows: "export receivable ←" and "import payable →" between her and the Hamburg group · H: 3 s

@@ -1,6 +1,6 @@
 # A12 · "When the money is late" · CLASS EDITION (script c3, with cue sheet)
 
-- **Status**: **c4 locked**. c4 (2026-12-02): book-check fixes: trap "bill selling ✗" added to the crystallisation card (N041, cue only); realisation = the Nostro credit (value) date (N048 reworded, N049a added, N049 trimmed; F24; numericals Q5a; practice P13); commission line decided: not in the sums, cue note on N017a's card (charges are each bank's own schedule, FEDAI Rules preamble para 1; F23); not added: the book's Vostro-debit rule for rupee bills (not in FEDAI 10th edition or the CF Directions); `c4_changes.md`. c3 locked, 2026-11-22: re-review c2 ADOPT WITH FIXES (1 H, 1 M, 7 L), all applied (`review_c2.md`). c2, 2026-11-22: every High and Medium of the three c1 reviews fixed (`review_ack_c1.md`). c1, 2026-11-22.
+- **Status**: **c5 locked (2026-12-12, batch 2)**: strict Gemini listen-and-adjust 7/7 → 9/9 (`gemini_edits_batch2.md`), every edit and figure checked; content review `course/bfm/_batches/review_batch2.md` 0 H / 0 M / 1 L, fixed. Previous version kept as `script_class_c4.md`. Earlier: **c4 locked**. c4 (2026-12-02): book-check fixes: trap "bill selling ✗" added to the crystallisation card (N041, cue only); realisation = the Nostro credit (value) date (N048 reworded, N049a added, N049 trimmed; F24; numericals Q5a; practice P13); commission line decided: not in the sums, cue note on N017a's card (charges are each bank's own schedule, FEDAI Rules preamble para 1; F23); not added: the book's Vostro-debit rule for rupee bills (not in FEDAI 10th edition or the CF Directions); `c4_changes.md`. c3 locked, 2026-11-22: re-review c2 ADOPT WITH FIXES (1 H, 1 M, 7 L), all applied (`review_c2.md`). c2, 2026-11-22: every High and Medium of the three c1 reviews fixed (`review_ack_c1.md`). c1, 2026-11-22.
   Standard style (`course/spec/lesson_spec.md`); a case lesson (C): the moves kept, the time spent on the case's steps
   and sums.
 - **Plan**: `course/bfm/A/plans_A.md` §A12. Course order v4: A11b → **A12** → A13.
@@ -87,7 +87,7 @@ N014 · The bill buying rate. Or, if she booked a forward contract, that contrac
 N015 · Let's build it, as we did before. Spot buying, eighty-five fifty. The bill's sixty days, plus twenty-five in transit: eighty-five days. So two completed months of premium.
 > 1 S: sum card "spot bid ₹85.5000 · 85 days → 2 completed months (A05) · illustrative"
 
-N015a · Premium forty-three point seven five paise: eighty-five point nine three seven five. Less a margin of point one six per cent.
+N015a · Premium forty-three point seven five paise, taking it to eighty-five point nine three seven five. Less a margin of point one six per cent. Work it out.
 > 1 S: keys "85.5 + 0.4375 = 85.9375" · 2 N: "margin 0.16% → × 0.9984" · H: 8 s
 
 N015b · Eighty-five rupees eighty paise. That's her bill buying rate.
@@ -155,7 +155,7 @@ N028 · Many of you forget the transit period for a sight bill. It's paid at sig
 N029 · What if Hamburg pays early? The bank refunds interest for the days it didn't need.
 > 1 S: calendar strip; payment arrives before the due-date pin
 
-N030 · Ten days early here: seventeen thousand one hundred sixty rupees back.
+N030 · Ten days early, on the eighty-five lakh eighty thousand the bank paid her: seventeen thousand one hundred sixty rupees back.
 > 1 C: card "early payment → refund interest for unexpired days · ± notional swap cost (the cost of shifting the bank's own dollar deal earlier, as for early delivery, A06)" [F8] · 2 N: "8580000 × 7.3 % × 10 ÷ 365 = 17160" [numericals early]
 
 N031 · Check the interest logic. One. Interest on a discounted bill is taken when?
@@ -176,7 +176,7 @@ N034 · Eighty-five. From the first of March, that's the twenty-fifth of May. Ha
 > 1 S: pin "Tue 25 May 2027 · due" turns red [numericals Q3]
 
 N034a · That's the rule for a usance bill: not paid on the due date. A sight bill is overdue if not paid within the transit period, plus any grace.
-> 1 C: card "overdue: usance → not paid on the due date · sight (demand) → not paid within NTP + grace" [F6, F7]
+> 1 C: card "overdue: usance → not paid on the due date · sight (demand) → not paid within NTP + grace" [F6, F7] · H: 3 s
 
 N035 · Remember, she owes the bank those hundred thousand dollars. The bank paid rupees for dollars it still doesn't have. And the rate keeps moving.
 > 1 S: the counter; an unfilled dollar slot on the bank's side; a rate needle wobbles
@@ -202,7 +202,7 @@ N040 · The twenty-fourth of June. Now the big question. Which rate? Think about
 N041 · Bill buying again? No. The dollars never came, and she owes them. So the bank sells her the dollars.
 > 1 B: arrow OUT, red side "bank sells" · 2 C: trap card "bill buying again ✗ · bill selling ✗ · TT selling ✓" [F10, F15]
 
-N042 · The T-T selling rate on that day. Here, eighty-six rupees forty paise, illustrative. Her rupee debt?
+N042 · The T-T selling rate on that day. Here, eighty-six rupees forty paise, illustrative. On her hundred thousand dollars, what's her rupee debt?
 > 1 C: card "crystallisation → TT selling rate (FEDAI 2.1(b)(iii)) · even if a forward was used at discount" [F10] · 2 S: sum card "USD 100,000 × ₹86.40" · H: 8 s
 
 N043 · Eighty-six lakh forty thousand rupees. The bank's advance was eighty-five lakh eighty thousand. That sixty thousand gap is her exchange loss, for now.
@@ -232,7 +232,7 @@ N049 · T-T buying. At eighty-five rupees ninety-five paise, illustrative: eight
 N049a · Remember that landing date: it's when her bill is realised. Count interest to it, even if the advice reaches the branch later.
 > 1 C: card "realised = the day the proceeds are credited in the bank's Nostro (value date) · not the day the advice reaches the branch" [F24] · 2 N: "advice on 16 Jul? interest still to 14 Jul" [numericals Q5a]
 
-N050 · Her debt is now in rupees, so interest runs on eighty-six lakh forty thousand. Twenty days: fifty-one thousand eight hundred forty.
+N050 · Her debt is now in rupees, so overdue interest at the same ten point nine five per cent runs on eighty-six lakh forty thousand. Twenty days from the twenty-fourth of June to the fourteenth of July: fifty-one thousand eight hundred forty rupees.
 > 1 S: keys "8640000 × 10.95 % = 946080 × 20 = 18921600 ÷ 365 = 51840" [numericals Q5]
 
 N050a · Debt eighty-six lakh forty thousand, dollars bring eighty-five lakh ninety-five thousand. What does she still pay? Work it out.
@@ -265,19 +265,19 @@ N055 · The bank's own policy. Now the second case the exam likes: five statemen
 > 1 S: five statement cards, face down
 
 N056 · One. Packing credit not closed by export documents in three hundred and sixty days stops being export credit from the start.
-> 1 C: statement 1 flips · H: 3 s
+> 1 C: statement 1 flips · H: 4 s
 
 N057 · True. Ab initio. Two. If the export never happens, the bank keeps charging the export credit rate.
-> 1 N: "1 true ✓ [A11b F3]" · 2 C: statement 2 flips · H: 3 s
+> 1 N: "1 true ✓ [A11b F3]" · 2 C: statement 2 flips · H: 4 s
 
 N058 · False. Domestic lending rate, plus penal charges. Three. Packing credit is normally repaid by the export bill's proceeds.
-> 1 N: "2 false: domestic rate + penal [A11b F4]" · 2 C: statement 3 flips · H: 3 s
+> 1 N: "2 false: domestic rate + penal [A11b F4]" · 2 C: statement 3 flips · H: 4 s
 
 N059 · True. That's liquidation. Four. Any exporter may have a running account, with no order in hand.
-> 1 N: "3 true ✓ [A11b F6]" · 2 C: statement 4 flips · H: 3 s
+> 1 N: "3 true ✓ [A11b F6]" · 2 C: statement 4 flips · H: 4 s
 
 N060 · False. Only exporters with a good track record, or E-O-U and S-E-Z units. Five. R-B-I fixes the limit as the lower of F-O-B and cost.
-> 1 N: "4 false: good track record, or EOU / SEZ [A11b F8]" · 2 C: statement 5 flips · H: 3 s
+> 1 N: "4 false: good track record, or EOU / SEZ [A11b F8]" · 2 C: statement 5 flips · H: 4 s
 
 N061 · False, and it's a sharp one. R-B-I says need-based. The lower of the two is bank practice, and how exam sums are set.
 > 1 N: "5 false: RBI = need-based; 'lower of FOB and cost' = bank practice [A11b F24]"
