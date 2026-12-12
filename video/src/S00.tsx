@@ -80,11 +80,11 @@ const ModulePage: React.FC<{i: number; o: number; pic: React.ReactNode; items: {
 			</div>
 		</div>
 		<div style={{position: 'absolute', left: 170, top: 420, width: 640, height: 420}}>{pic}</div>
-		<div style={{position: 'absolute', left: 900, top: 190, width: 900}}>
+		<div style={{position: 'absolute', left: 900, top: items.length > 9 ? 160 : 190, width: 900}}>
 			{items.map((it, k) => it.p <= 0 ? null : (
-				<div key={k} style={{opacity: it.p, transform: `translateX(${(1 - it.p) * 30}px)`, display: 'flex', alignItems: 'flex-start', gap: 18, marginBottom: 20}}>
+				<div key={k} style={{opacity: it.p, transform: `translateX(${(1 - it.p) * 30}px)`, display: 'flex', alignItems: 'flex-start', gap: 18, marginBottom: items.length > 9 ? 10 : 20}}>
 					<div style={{width: 20, height: 20, marginTop: 18, borderRadius: 4, background: MODS[i].col, border: `3px solid ${P.ink}`, flex: 'none'}} />
-					<div style={{fontFamily: FT.sans, fontWeight: 600, fontSize: 42, lineHeight: 1.2, color: P.ink, background: (it.g ?? 0) > 0 ? `rgba(242,179,61,${0.45 * (it.g ?? 0)})` : undefined, borderRadius: 8, padding: '0 6px'}}>{it.t}</div>
+					<div style={{fontFamily: FT.sans, fontWeight: 600, fontSize: items.length > 9 ? 38 : 42, lineHeight: 1.2, color: P.ink, background: (it.g ?? 0) > 0 ? `rgba(242,179,61,${0.45 * (it.g ?? 0)})` : undefined, borderRadius: 8, padding: '0 6px'}}>{it.t}</div>
 				</div>
 			))}
 		</div>
@@ -157,27 +157,27 @@ B('N003', 1, 'made up, but familiar', 960, 800, c);
 B('N007', 1, 'real effort', 1250, T); B('N007', 2, 'but the aim was off', 1250, T);
 B('N008', 0, 'fix the aim first', 960, T, c);
 W('N001', 'if', 1, 'BFM paper coming up?', 960, 640, c);
-W('N034', 'everything', 1, 'everything that can go wrong', 1250, T, {size: 48});
-W('N038', 'three', 1, 'three big risks', 1250, T, {size: 50});
-W('N043', 'products', 1, 'its products', 1250, T, {size: 70});
-W('N032', 'accounts', 1, 'NRI = Non-Resident Indian', 1250, T, {size: 54});
+W('N034', 'everything', 1, 'everything that can go wrong', 170, 820, {size: 50});
+W('N038', 'three', 1, 'three big risks', 170, 820, {size: 50});
+W('N043', 'products', 1, 'its products', 170, 820, {size: 50});
+W('N032', 'accounts', 1, 'NRI = Non-Resident Indian', 170, 820, {size: 50});
 B('N089', 0, 'each builds on the last', 960, T, c);
 B('N103', 1, 'well done ✓', 960, T, {...c, color: P.ok, size: 80});
 W('N014', 'good', 1, 'good news', 960, T, c);
 W('N014', 'wrong', 1, 'wrong answer = 0, never minus', 960, T, c);
 B('N014', 2, 'never leave a blank', 960, T, {...c, size: 66});
 B('N018', 0, 'either way: 50 passes', 960, T, c);
-B('N041', 0, 'two Basel tests', 1250, T, {size: 66});
+B('N041', 0, 'two Basel tests', 170, 820, {size: 50});
 B('N012', 0, 'case study = one story, 3–5 questions', 960, T, {...c, size: 52});
 B('N013', 0, 'not always choices', 960, T, c); B('N013', 1, 'type the exact number', 960, T, c);
 B('N016', 0, 'a second route', 1180, T);
 B('N019', 0, 'one more rule', 960, T, c); B('N019', 1, 'which rules count?', 960, T, c);
 B('N025', 0, 'four views of one bank', 960, T, c);
-B('N028', 0, 'an exporter ships goods', 1250, T, {size: 50});
-B('N035', 0, 'the heart: capital', 1250, T, {size: 50});
-B('N040', 0, 'cash on the day?', 1250, T, {size: 50});
-B('N044', 0, 'RBI: reserves + daily window', 1250, T, {size: 48});
-B('N049', 0, 'capital, liquidity, rates: again', 1250, T, {size: 48});
+B('N028', 0, 'an exporter ships goods', 170, 820, {size: 50});
+B('N035', 0, 'the heart: capital', 170, 820, {size: 50});
+B('N040', 0, 'cash on the day?', 170, 820, {size: 50});
+B('N044', 0, 'RBI: reserves + daily window', 170, 820, {size: 50});
+B('N049', 0, 'capital, liquidity, rates: again', 170, 820, {size: 50});
 B('N055', 1, 'we did not guess', 960, T, c);
 B('N060', 0, 'careful', 960, T, {...c, color: P.risk}); B('N060', 2, 'sums & odd facts stick; theory fades', 960, T, {...c, size: 50});
 B('N065', 1, 'start there', 1250, T);
@@ -188,7 +188,6 @@ B('N082', 0, 'shortcut: × then = = =', 1200, T);
 B('N084', 0, 'margins', 1200, T);
 B('N086', 1, 'same on every calculator ✓', 1200, T, {color: P.ok});
 B('N088', 0, 'first time: in order', 960, T, c);
-B('N090', 0, 'situation → rule → keys', 960, T, c);
 B('N098', 1, 'aim beats effort', 960, T, {...c, size: 70});
 B('N102', 0, 'subscribe', 960, T, c);
 
@@ -603,9 +602,10 @@ export const S00: React.FC = () => {
 										<div style={{fontFamily: FT.sans, fontWeight: 700, fontSize: 52, color: '#fff', background: P.ink, width: 76, height: 76, borderRadius: '50%', display: 'flex', alignItems: 'center', justifyContent: 'center'}}>{items.length}</div>
 										{items.map((t, k) => {
 											const isSum = sums.includes(t), isStar = star.includes(t);
-											const hi = isStar ? starG : isSum ? sumG * (1 - 0.5 * starG) : 0;
+											const ca = chipAt(t, t0); const fresh = tw(f, ca - 4, ca + 6) * (1 - tw(f, ca + 30, ca + 50));
+											const hi = Math.max(isStar ? starG : isSum ? sumG * (1 - 0.5 * starG) : 0, fresh);
 											return (
-												<div key={t} style={{fontFamily: FT.sans, fontWeight: 600, fontSize: 34, color: P.ink, background: '#fff', border: `3px solid ${P.ink}`, borderRadius: 12, padding: '8px 16px', boxShadow: `0 0 0 ${10 * hi}px rgba(242,179,61,${0.85 * hi})`, opacity: tw(f, chipAt(t, t0) - 8, chipAt(t, t0) + 10) * (f > S('N069') - 6 && !isSum ? 0.45 : 1)}}>
+												<div key={t} style={{fontFamily: FT.sans, fontWeight: 600, fontSize: 38, color: P.ink, background: fresh > 0.3 ? '#FFF4D6' : '#fff', border: `3px solid ${P.ink}`, borderRadius: 12, padding: '10px 18px', boxShadow: `0 0 0 ${14 * hi}px rgba(242,179,61,${0.85 * hi})`, opacity: tw(f, chipAt(t, t0) - 8, chipAt(t, t0) + 10) * (f > S('N069') - 6 && !isSum ? 0.45 : 1)}}>
 													{t}{isStar && starG > 0.5 ? <span style={{marginLeft: 10, fontWeight: 700}}>7/7</span> : null}
 												</div>
 											);
