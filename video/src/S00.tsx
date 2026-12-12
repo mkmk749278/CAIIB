@@ -399,7 +399,7 @@ export const S00: React.FC = () => {
 								</Pop>
 								<Pop x={200} y={600} p={p('N021', 0)}><InfoCard w={720} size={40}>Sep–Feb exam → rules up to <b>30 June</b></InfoCard></Pop>
 								<Pop x={1000} y={600} p={p('N022', 0)}><InfoCard tone="ink" w={720} size={40}>May/June 2027 exam<span style={{opacity: tw(f, at('N022', 'stood') - 8, at('N022', 'stood') + 12)}}> → rules as at <b>31 Dec 2026</b></span></InfoCard></Pop>
-								<Pop x={1000} y={800} p={p('N023', 0)}><Tag2 size={38} bg="#FFF4C9">announced before, starts later → "issued, coming"</Tag2></Pop>
+								<Pop x={760} y={800} p={p('N023', 0)}><Tag2 size={38} bg="#FFF4C9">announced before, starts later → "issued, coming"</Tag2></Pop>
 							</>
 						);
 					}}
