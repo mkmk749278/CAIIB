@@ -51,7 +51,7 @@ N008 · Decide now. Exam guides still teach the pre-twenty-twenty-six E-C-B rule
 N009 · External Commercial Borrowings after sixteen February twenty twenty-six. R-B-I consolidated E-C-B into Schedule One of the Borrowing and Lending Regulations.
 > 1 S: chapter title '1 · ECB after Feb 2026' · 2 N: 'FEMA 3(R)(5)/2026-RB · eff. 16 Feb 2026' [F1]
 
-N010 · Old loans with an L-R-N before sixteen February twenty twenty-six stay on old rules, except reporting. First booth: who is an eligible borrower?
+N010 · Old loans with a Loan Registration Number, L-R-N, before sixteen February twenty twenty-six stay on old rules, except reporting. First booth: who is an eligible borrower?
 > 1 N: 'Pre-16 Feb 2026 LRN = grandfathered (except reporting)' [F1] · 2 S: Toll Booth 1 'Borrowers' · H: 3 s
 
 N011 · Any non-individual Indian entity formed or registered under a Central or State Act, if its Act permits E-C-B. So Deccan Precision easily qualifies.
@@ -60,7 +60,7 @@ N011 · Any non-individual Indian entity formed or registered under a Central or
 N012 · Firms under insolvency or restructuring may borrow if their plan permits. Pending FEMA investigations do not bar borrowing once disclosed in Form E-C-B One.
 > 1 N: 'CIRP/restructuring: if plan permits · Investigation: disclose' [F2]
 
-N013 · Second booth: recognised lenders. Old notes say the lender must be from an F-A-T-F or I-O-S-C-O compliant country.
+N013 · Second booth: recognised lenders. Old notes say the lender must be from an F-A-T-F or I-O-S-C-O compliant country — the global anti-money-laundering and securities bodies.
 > 1 S: Toll Booth 2 'Recognised Lenders' · 2 N: thought bubble 'FATF/IOSCO required?'
 
 N014 · Not anymore. From sixteen February twenty twenty-six, recognised lenders are any person resident outside India, overseas branches of R-B-I-regulated lenders, and I-F-S-C financial institutions.
@@ -97,7 +97,7 @@ N024 · Fourth booth: Minimum Average Maturity Period, called M-A-M-P. Standard 
 > 1 S: Toll Booth 4 'MAMP' · 2 N: 'MAMP = 3 years (no early call/put)' [F6]
 
 N025 · One key exception: manufacturing companies may borrow for one to three years, capped at one hundred fifty million dollars outstanding—replacing the old fifty-million annual cap.
-> 1 N: 'Manufacturing 1–3 yrs ≤ USD 150M outstanding (old: 50M/FY)' [F6, F14]
+> 1 N: 'Manufacturing 1–3 yrs ≤ USD 150M outstanding (old: 50M/FY)' [F6, F14] · H: 3 s
 
 N026 · Fifth booth: cost of borrowing. Many think the old fixed all-in-cost ceiling still applies. Wrong: R-B-I removed fixed ceilings for three-year-plus E-C-Bs.
 > 1 S: Toll Booth 5 'Cost & Currency' · 2 C: trap card 'OLD: +500/+450 bps → NEW: Market conditions' [F7, F14]
@@ -117,11 +117,11 @@ N030 · Barred: chit funds, Nidhi, real estate business and farmhouses, restrict
 N031 · Notice what moved off the negative list: ordinary working capital and general corporate purposes are now allowed at three-year M-A-M-P. And the guarantee bar?
 > 1 N: 'WC & GCP allowed (3-yr MAMP)' [F8] · 2 S: Guarantee warning card
 
-N032 · Entities regulated by R-B-I—banks, A-I-F-Is, and N-B-F-Cs—cannot issue any guarantee, standby L-C, L-o-U, or L-o-C for E-C-Bs. So Deccan Precision's S-B-L-C request fails.
+N032 · Entities regulated by R-B-I—banks, All-India Financial Institutions or A-I-F-Is, and N-B-F-Cs—cannot issue any guarantee, standby L-C, Letter of Undertaking, or Letter of Comfort for E-C-Bs. So Deccan Precision's standby L-C request fails.
 > 1 N: 'RBI-RE guarantee bar: NO bank guarantee/SBLC/LoU/LoC' [F8] · 2 B: underline 'NO'
 
 N033 · Two at the first booth. One: can a regulated N-B-F-C exceed the three-hundred-percent net-worth E-C-B cap? Two: can an Indian bank issue an E-C-B guarantee?
-> 1 S: Pause Check 1 (2 questions) · H: 5 s
+> 1 S: Pause Check 1 (2 questions) · H: 8 s
 
 N034 · One: yes, regulated financial borrowers are exempt. Two: no, R-B-I entities face a blanket guarantee bar. Remember: higher of one billion or three hundred percent.
 > 1 N: '1. Yes (FI exempt) [F5] · 2. No (blanket bar) [F8]' · 2 M: node 'ECB (borrow)' added
@@ -147,7 +147,7 @@ N039 · Many think Form E-C-B Two is filed every month, even with zero activity.
 N040 · File Form E-C-B Two within seven calendar days of month-end when proceeds arrive, servicing occurs, or balances change. A-D banks forward it in seven days.
 > 1 N: 'Form ECB 2: event-based, 7 calendar days (AD: 7 cal days)' [F10]
 
-N041 · What if a borrower vanishes? Missing specified returns for four consecutive quarters, unreachable, and inoperative at registered office triggers untraceable status—reported to R-B-I and E-D.
+N041 · What if a borrower vanishes? Missing specified returns for four consecutive quarters, unreachable, and inoperative at registered office triggers untraceable status—reported to R-B-I and E-D, the Enforcement Directorate.
 > 1 N: 'Untraceable: 4 consecutive quarters (old: 8) → RBI + ED' [F10, F14]
 
 N042 · From one April twenty twenty-six, Late Submission Fee for a delayed Form E-C-B One or Revised One is a flat seven thousand five hundred rupees.
@@ -174,14 +174,14 @@ N047 · Operational rules: rupee proceeds reach the A-D bank by next month-end a
 N048 · The old seventy-percent mandatory hedging rule for infrastructure borrowers is gone. Security may cover immovable, movable, financial, or intangible assets with domestic lender N-O-C.
 > 1 N: '70% hedging removed [F9] · Security: assets + NOC; no foreign land acquisition [F12]'
 
-N049 · Finally, converting E-C-B into equity. Even matured unpaid E-C-B may convert under N-D-I Rules—with lender consent, no extra cost, other-lender notice, and M-A-M-P exempt.
+N049 · Finally, converting E-C-B into equity. Even matured unpaid E-C-B may convert under Non-Debt Instruments, N-D-I, Rules—with lender consent, no extra cost, other-lender notice, and M-A-M-P exempt.
 > 1 S: Conversion card 'ECB → Equity: MAMP exempt · NDI Rules · no extra cost' [F13]
 
 N050 · Which exchange rate fixes the rupee liability on conversion? The rate prevailing on the conversion agreement date, or a rate that gives no higher liability.
 > 1 N: 'FX rate: conversion agreement date (or lower liability)' [F13]
 
 N051 · The paperwork, tested. One: how many calendar days does a borrower get to file Form E-C-B Two? Two: does M-A-M-P block equity conversion?
-> 1 S: Pause Check 2 (2 questions) · H: 5 s
+> 1 S: Pause Check 2 (2 questions) · H: 8 s
 
 N052 · One: seven calendar days from month-end. Two: no, equity conversion is M-A-M-P exempt. Remember: L-R-N before drawdown, event-based E-C-B Two in seven calendar days.
 > 1 N: '1. 7 calendar days [F10] · 2. No, MAMP exempt [F13]' · 2 M: node 'ECB (report, convert)' added
@@ -217,7 +217,7 @@ N061 · Residents, F-P-Is, and N-R-Is may buy I-D-Rs. Redemption has a one-year 
 > 1 N: '1-yr lock-in · Partial 2-way fungibility (25%/yr, 20% retail)' [F18, F19]
 
 N062 · Crucial resident rule: if an Indian individual redeems I-D-Rs into foreign shares, they may hold those shares only to sell within thirty days of conversion.
-> 1 N: 'Resident individual on IDR redemption: sell within 30 days' [F20]
+> 1 N: 'Resident individual on IDR redemption: sell within 30 days' [F20] · H: 3 s
 
 N063 · Last instrument: Rupee-Denominated Bonds overseas, called Masala Bonds. Because principal and coupon are fixed in rupees, who bears the exchange rate risk?
 > 1 S: Masala Bond card 'INR-denominated bond abroad (INR ECB)' [F21] · H: 3 s
@@ -232,7 +232,7 @@ N066 · From one October twenty twenty-five, overseas foreign-currency or rupee-
 > 1 N: 'Overseas AT1 PDI cap = 1.5% of RWAs (eff. 1 Oct 2025)' [F23] · 2 B: circle '1.5% of RWAs'
 
 N067 · Second lane, tested. One: in which currency are I-D-Rs denominated? Two: what is the current cap on a bank's overseas A-T-One P-D-Is?
-> 1 S: Pause Check 3 (2 questions) · H: 5 s
+> 1 S: Pause Check 3 (2 questions) · H: 8 s
 
 N068 · One: Indian Rupees only. Two: one point five percent of Risk Weighted Assets. Remember: A-D-R and G-D-R go abroad; I-D-R comes to India in rupees.
 > 1 N: '1. INR only [F18] · 2. 1.5% of RWAs [F23]' · 2 M: nodes 'ADR/GDR/IDR · FCCB · RDB' added
@@ -252,7 +252,7 @@ N071 · Yes, two-way conversion is permitted. Two: who files Form D-R-R, and wit
 N072 · The Domestic Custodian, within thirty days of close. Three: does an Indian company's F-C-C-B count inside the F-D-I sectoral cap before conversion?
 > 1 N: '2. Domestic Custodian, 30 days ✓' [F15] · H: 4 s
 
-N073 · No—outside the sectoral cap until converted into equity. Now fill your blank mind map: branch Borrowing from Abroad has four nodes. First: E-C-B.
+N073 · No—outside the sectoral cap until converted into equity. Now recall today's three branches from memory. First: E-C-B.
 > 1 N: '3. No, outside cap till conversion ✓' [F17] · 2 M: blank branch 'Borrowing from abroad' (4 empty nodes) · H: 4 s
 
 N074 · Higher of one billion or three hundred percent net worth, three-year M-A-M-P, market cost, guarantee bar, seven-day event E-C-B Two. Second: A-D-R, G-D-R, I-D-R.
