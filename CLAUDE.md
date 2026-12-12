@@ -84,8 +84,10 @@ Never a new loose doc.
   give-aways**: it fixes "answer before the pause" and "number remembered from minutes ago" by restating figures, and
   sometimes restates the answer itself. `batch.py pull` handles Gemini's `.md.md` names and unlabelled fences; `apply`
   moves answer boxes to the answer line and flags changed number words. **Batch 2 (A09 A10 A11 A11b A12) LOCKED 2026-12-12** (A09 c5, A10 c4, A11 c5, A11b c5, A12 c5): Gemini 7/6–7 → 9/9 (picked
-  up from Drive with no email), 1 wording fix by Claude, `review_batch2.md` 0 H / 1 M / 5 L fixed. Next: batch 3 (A13 A14 A15
-  A15b A16; A07 separate).
+  up from Drive with no email), 1 wording fix by Claude, `review_batch2.md` 0 H / 1 M / 5 L fixed. **Batch 3 (A13 A14 A15 A15b A16) LOCKED 2026-12-12** (A13 c4, A14 c4, A15 c5, A15b c5, A16 c5):
+  `review_batch3.md` 1 H / 1 M / 7 L fixed; **the High was Gemini's own wrong fact** (A15b N019a "sixty per cent otherwise": no cover on
+  an associate buyer without a policy), so the content review stays mandatory. EDI, DA, DP, HUF added to `keep_spelled`
+  (C02 voice page rebuilt). Next: batch 4 (A16b A17 A18 A19 A19b; A07 separate).
 - **HANDOFF (2026-12-08, second session; branch `ccr-bbf94300-kg7f3z`). Resume here.**
   - **C07 c11.2 and C07b c8.1 LOCKED (2026-12-08).** Owner's Gemini: C07 c9 6 / 4.5 → c11.1 7 / 6; C07b c5 6 / 5 → c7.1
     6 / 5 ("each fact with its own bucket"). Owner chose exam cards (lesson_spec "Heard, not read"), then "fold C07b, then

@@ -1,6 +1,6 @@
 # A16 · "Money out of India, by the rules" · CLASS EDITION (script c3, with cue sheet)
 
-- **Status**: **c4 locked**, 2026-12-06: IIBF-book check (`c4_changes.md`: N040 card wording only; voice page unchanged). **c3 locked**, 2026-11-22: re-review c2 ADOPT (0 H, 0 M, 7 L); Lows applied (ack at the end of
+- **Status**: **c5 locked (2026-12-12, batch 3)**: strict Gemini listen-and-adjust 7/7 → 9/9 (`gemini_edits_batch3.md`), every edit checked; content review `course/bfm/_batches/review_batch3.md` 0 H / 1 M / 2 L, fixed (N028: no LRS gift into another resident's account abroad). Previous version kept as `script_class_c4.md`. Earlier: **c4 locked**, 2026-12-06: IIBF-book check (`c4_changes.md`: N040 card wording only; voice page unchanged). **c3 locked**, 2026-11-22: re-review c2 ADOPT (0 H, 0 M, 7 L); Lows applied (ack at the end of
   `review_c2.md`). c2: every High and Medium of the three c1 reviews fixed, main Lows applied
   (`review_ack_c1.md`). c1, 2026-11-22. Standard style (`course/spec/lesson_spec.md`): one question per idea, one pause
   check per chapter, at most one light line per chapter, plain words; 12–15 min.
@@ -112,7 +112,7 @@ N019 · On it: lottery winnings, lottery tickets, racing income, and call-back p
 N020 · Schedule two needs a Government ministry's approval. Like sports prize money above a hundred thousand dollars.
 > 1 C: card "Schedule II: a named Ministry's approval · e.g. sports prize money above USD 100,000 (not by sports bodies)" [F10]
 
-N020a · And schedule three is for individuals, within a yearly limit you'll meet next.
+N020a · And schedule three is for individuals, within a yearly limit you'll meet shortly.
 > 1 C: card "Schedule III: individuals, within the LRS limit; above it RBI, except three cases (chapter 2)" [F7]
 
 N020e · Separately, the rules allow no foreign exchange at all for travel to Nepal or Bhutan.
@@ -156,7 +156,7 @@ N026 · Now our opening. Can she gift her son's friend a lakh of rupees?
 N027 · Yes. A gift under L-R-S can go to any person abroad. The relative rule is for maintenance, not for gifts.
 > 1 C: card "gift: to any person abroad, within USD 250,000 · maintenance: close relatives (Companies Act s. 2(77)) · rupee gift to an NRI relative's NRO account: also within LRS" [F35, F40] · 2 G: "all of it" lights; "not the gift" greys
 
-N028 · One gift that can't go. Her sister lives in Chennai — she's an Indian resident — and holds a U-S account. Mrs Lakshmi can't use L-R-S to gift dollars to another resident.
+N028 · One gift that can't go. Her sister lives in Chennai, so she's a resident, and she holds a U-S bank account. Mrs Lakshmi can't use L-R-S to gift dollars into another resident's account abroad.
 > 1 C: trap card "resident → another resident's account abroad: not allowed under LRS" [F12]
 
 N029 · Money I bring back frees up the limit again. Does it?

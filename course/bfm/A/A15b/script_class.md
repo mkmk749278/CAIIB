@@ -1,6 +1,6 @@
 # A15b · "Who covers the lender?" · CLASS EDITION (script c3, with cue sheet)
 
-- **Status**: **c4 (2026-12-06, exam test v1 Q87)**: N042 claim clock corrected to "within six months of the Report of Default" (ECGC WT-PC / WT-PS pages; WT-PS cover cl. 12(c), proviso (d)); card, F40; `c4_changes.md`. Earlier **c4 locked**, 2026-12-02: IIBF-book check (`research/bfm/depth/book_check_A7.md`): old 'WTPS 90–95 %' on the ECIB trap card (S2); cue sheet only, spoken lines and voice page unchanged. **c3**, 2026-11-22: re-review c2 ADOPT (0 H, 0 M, 7 L); Lows applied (ack at the end of
+- **Status**: **c5 locked (2026-12-12, batch 3)**: strict Gemini listen-and-adjust 7/6 → 9/9 (`gemini_edits_batch3.md`), every edit checked; content review `course/bfm/_batches/review_batch3.md` 1 H / 0 M / 1 L, fixed (N019a: no cover on an associate buyer without a policy; Gemini's edit had said 60 %). Previous version kept as `script_class_c4.md`. Earlier: **c4 (2026-12-06, exam test v1 Q87)**: N042 claim clock corrected to "within six months of the Report of Default" (ECGC WT-PC / WT-PS pages; WT-PS cover cl. 12(c), proviso (d)); card, F40; `c4_changes.md`. Earlier **c4 locked**, 2026-12-02: IIBF-book check (`research/bfm/depth/book_check_A7.md`): old 'WTPS 90–95 %' on the ECIB trap card (S2); cue sheet only, spoken lines and voice page unchanged. **c3**, 2026-11-22: re-review c2 ADOPT (0 H, 0 M, 7 L); Lows applied (ack at the end of
   `review_c2.md`). c2: every High and Medium of the three c1 reviews fixed, most Lows applied
   (`review_ack_c1.md`). c1, 2026-11-22. Standard style (`course/spec/lesson_spec.md`): one question per idea, one pause
   check per chapter, at most one light line per chapter, plain words; 12–15 min.
@@ -110,10 +110,10 @@ N018 · How much does a cover pay? Guess for the individual packing credit cover
 N019 · Two-thirds. Sixty-six and two-thirds per cent.
 > 1 C: cover table opens at the screen edge and stays: "IN-PC 66⅔ %" [F7] · 2 B: box "66⅔ %"
 
-N019a · Individual post-shipment: seventy-five per cent, if she holds her own whole-turnover policy and the buyer isn't her associate; sixty per cent otherwise.
+N019a · Individual post-shipment: seventy-five per cent, if she holds her own whole-turnover policy and the buyer isn't her associate. Otherwise sixty per cent, and nothing at all on an associate buyer if she has no policy.
 > 1 C: cover table adds "IN-PS 75 % (policyholder, non-associate) · 60 % otherwise; no cover on associates without a policy" [F8] · 2 B: circle "her own policy"
 
-N020 · Whole-turnover covers move in a band, set by the bank's own claims record. The bands stay on the card for revision.
+N020 · Whole-turnover covers move in a band, set by the bank's own claims record. The bands stay on the card.
 > 1 C: cover table adds "WT-PC 50–75 % · WT-PS 50–95 % (by claim-premium ratio, premium paid, and whether the exporter holds a policy; ECGC terms Dec 2023)" [F9, F10]
 
 N021 · And for eligible small exporters' accounts, whole turnover now offers ninety per cent, so banks can lend to them cheaper.

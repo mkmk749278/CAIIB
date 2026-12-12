@@ -1,6 +1,6 @@
 # A15 · "When the money doesn't come" · CLASS EDITION (script c3, with cue sheet)
 
-- **Status**: **c4 locked**, 2026-12-06: IIBF-book check (`c4_changes.md`: cue-only trap note on N058a, Exchange Fluctuation Risk Cover not offered; voice page unchanged). **c3 locked**, 2026-11-22: re-review c2 ADOPT WITH FIXES (0 H, 1 M, 9 L); M1 and the Lows applied
+- **Status**: **c5 locked (2026-12-12, batch 3)**: strict Gemini listen-and-adjust 7/7 → 9/9 (`gemini_edits_batch3.md`), every edit checked; content review `course/bfm/_batches/review_batch3.md` ADOPT, 0 H / 0 M / 1 L (DA kept spelled). Previous version kept as `script_class_c4.md`. Earlier: **c4 locked**, 2026-12-06: IIBF-book check (`c4_changes.md`: cue-only trap note on N058a, Exchange Fluctuation Risk Cover not offered; voice page unchanged). **c3 locked**, 2026-11-22: re-review c2 ADOPT WITH FIXES (0 H, 1 M, 9 L); M1 and the Lows applied
   (ack at the end of `review_c2.md`). c2: every High and Medium of the three c1 reviews fixed (`review_ack_c1.md`). c1, 2026-11-22. Standard style (`course/spec/lesson_spec.md`): one question per idea, one pause check per
   chapter, at most one light line per chapter, plain words; 12–15 min.
 - **Plan**: `course/bfm/A/plans_A.md` §A15 (v4 split: A15 = A7.1–A7.5; A15b = bank covers, claims, EXIM Bank).

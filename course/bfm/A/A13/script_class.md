@@ -1,6 +1,6 @@
 # A13 · "The importer's side of the counter" · CLASS EDITION (script c3, with cue sheet)
 
-- **Status**: **c3 locked**, 2026-11-22: re-review c2 ADOPT (0 H, 0 M, 7 L), Lows applied (`review_c2.md`). c2: every High and Medium of the three c1 reviews fixed (`review_ack_c1.md`). c1,
+- **Status**: **c4 locked (2026-12-12, batch 3)**: strict Gemini listen-and-adjust 7/7 → 9/9 (`gemini_edits_batch3.md`), every edit checked; content review `course/bfm/_batches/review_batch3.md` ADOPT, 0 H / 0 M / 2 L, fixed (N063 split; EDI kept spelled). Previous version kept as `script_class_c3.md`. Earlier: **c3 locked**, 2026-11-22: re-review c2 ADOPT (0 H, 0 M, 7 L), Lows applied (`review_c2.md`). c2: every High and Medium of the three c1 reviews fixed (`review_ack_c1.md`). c1,
   2026-11-22. Standard style (`course/spec/lesson_spec.md`): one question per idea, one pause check per chapter, at most
   one light line per chapter, plain words; 12–15 min.
 - **Plan**: `course/bfm/A/plans_A.md` §A13. Course order v4: A12 → **A13** → A14.
@@ -296,7 +296,7 @@ N061 · Three. Now, money has left India. How does the bank know the machine rea
 N062 · The bill of entry: the importer's declaration to Customs when goods land. That's the proof of import.
 > 1 C: card "bill of entry = importer's declaration to Customs (home consumption or warehousing) = evidence of import" [F24]
 
-N063 · I-D-P-M-S, the Import Data Processing and Monitoring System — the import twin of E-D-P-M-S — puts payments on one pan, bills of entry on the other.
+N063 · I-D-P-M-S is the Import Data Processing and Monitoring System. It's the import twin of E-D-P-M-S. It puts payments on one pan, bills of entry on the other.
 > 1 S: two-pan scale "outward remittances | bills of entry" · 2 C: card "IDPMS = Import Data Processing and Monitoring System (2016) · twin of EDPMS (A11) · replaced the old BEF statement (after Dec 2017)" [F25]
 
 N063a · From an E-D-I port — one linked electronically to Customs — Customs sends the bill of entry in. From a non-E-D-I port, the bank enters it within five working days.
