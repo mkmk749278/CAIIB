@@ -52,6 +52,21 @@ Never a new loose doc.
   to fit in length, don't make it clumsy; don't keep length in mind while writing lessons").** Replaces the 12–15 min
   (2026-11-21) and 18–20 min (2026-12-07) rules. Write for clarity and flow; never cut a reason, bridge or example to
   save time. Split a lesson only where its topics do not belong together (as C07 → C07 + C07b), never for minutes alone.
+  **No fixed lengths at all (owner, 2026-12-12): "don't spoil video and narration with fixed lengths; we need to get clarity
+  as much as possible."** No word cap per line either; the long-line list of `plain_check.py` is a hint, not a gate.
+  **One lesson at a time (owner, 2026-12-12: "don't go another one without fully complete and finalise"):** a lesson is
+  listened, fixed, reviewed, locked, its voice page rebuilt, synced and published before any work starts on the next one.
+- **Hands-free Gemini listener (owner, 2026-12-12: "reduce usage with Gemini without losing quality"; the Be-Practical-with-Kishore loop):**
+  every listener round is Gemini's, not a Claude agent: `tools/voice/narration_text.py <ID> --prompt` →
+  `tools/gemini/handoff.py push <ID> <ver> --pr <open PR>` → send the printed `[GEMINI-HANDOFF] CAIIB <ID> <ver> …` email
+  with the Gmail connector to the owner's own Gmail (version in the subject: Gmail threads same-subject mails and Gemini
+  wakes only on a new thread) → `subscribe_pr_activity` on the PR + one `send_later` check-in ~15 min. Gemini saves
+  `from_gemini` in Drive `_gemini/handoff/<ID>/` and queues `notify_claude`; the phone's studio worker (repo list now
+  includes CAIIB) comments `@claude [GEMINI-RESULT]` on the PR, which wakes the session → `handoff.py pull <ID> <ver>` →
+  `gemini_listener_<ver>.md` → fix. Gate: Gemini clarity and flow 8+, then **one** Claude content review (facts, diff
+  against the last reviewed version) before lock. **A00 c14.2 LOCKED (2026-12-12)** this way: Gemini c14 9 / 8 / 9 / 9,
+  `review_c14.md` fixed; voice page 3 parts in the A+C artifact. **Next: A01** (from c5: `listener_A01_c5.md` points),
+  then A02 (from `script_class_c5_draft.md`; its N002 answers A01's closing question).
 - **HANDOFF (2026-12-08, second session; branch `ccr-bbf94300-kg7f3z`). Resume here.**
   - **C07 c11.2 and C07b c8.1 LOCKED (2026-12-08).** Owner's Gemini: C07 c9 6 / 4.5 → c11.1 7 / 6; C07b c5 6 / 5 → c7.1
     6 / 5 ("each fact with its own bucket"). Owner chose exam cards (lesson_spec "Heard, not read"), then "fold C07b, then
