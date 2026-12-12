@@ -159,13 +159,15 @@ B('N008', 0, 'fix the aim first', 960, T, c);
 W('N001', 'if', 1, 'BFM paper coming up?', 960, 640, c);
 W('N034', 'everything', 1, 'everything that can go wrong', 1250, T, {size: 48});
 W('N038', 'three', 1, 'three big risks', 1250, T, {size: 50});
-W('N043', 'products', 1, 'its products', 1250, T, {size: 62});
+W('N043', 'products', 1, 'its products', 1250, T, {size: 70});
+W('N032', 'accounts', 1, 'NRI = Non-Resident Indian', 1250, T, {size: 54});
 B('N089', 0, 'each builds on the last', 960, T, c);
 B('N103', 1, 'well done ✓', 960, T, {...c, color: P.ok, size: 80});
+W('N014', 'good', 1, 'good news', 960, T, c);
 W('N014', 'wrong', 1, 'wrong answer = 0, never minus', 960, T, c);
 B('N014', 2, 'never leave a blank', 960, T, {...c, size: 66});
 B('N018', 0, 'either way: 50 passes', 960, T, c);
-B('N041', 0, 'two Basel tests', 1250, T, {size: 54});
+B('N041', 0, 'two Basel tests', 1250, T, {size: 66});
 B('N012', 0, 'case study = one story, 3–5 questions', 960, T, {...c, size: 52});
 B('N013', 0, 'not always choices', 960, T, c); B('N013', 1, 'type the exact number', 960, T, c);
 B('N016', 0, 'a second route', 1180, T);
@@ -273,7 +275,7 @@ export const S00: React.FC = () => {
 									<div style={{width: 640, background: '#fff', border: `5px solid ${P.ink}`, borderRadius: 22, padding: '26px 30px', textAlign: 'center', boxShadow: '8px 8px 0 rgba(31,42,55,0.15)'}}>
 										<div style={{fontFamily: FT.sans, fontWeight: 700, fontSize: 30, letterSpacing: 4, color: P.soft}}>RESULT · BFM</div>
 										<div style={{fontFamily: FT.sans, fontWeight: 700, fontSize: 150, color: P.ink, lineHeight: 1.1}}>46<span style={{fontSize: 70, color: P.soft}}> / 100</span></div>
-										<div style={{fontFamily: FT.hand, fontWeight: 700, fontSize: 56, color: P.risk, opacity: tw(f, at('N006', 'four') - 8, at('N006', 'four') + 12)}}>pass mark 50: four short</div>
+										 <div style={{fontFamily: FT.hand, fontWeight: 700, fontSize: 76, color: P.risk, opacity: tw(f, at('N006', 'four') - 8, at('N006', 'four') + 12)}}>pass mark 50: four short</div>
 									</div>
 								</Pop>
 								<Pop x={1050} y={790} p={p('N006', 1)}>
@@ -284,6 +286,16 @@ export const S00: React.FC = () => {
 									</div>
 								</Pop>
 								<Cross x={1050} y={790} w={250} h={90} p={p('N007', 1, 20)} />
+								<Pop x={150} y={150} p={p('N007', 2)}>
+									<div style={{display: 'flex', gap: 40, background: '#fff', border: `4px solid ${P.ink}`, borderRadius: 18, padding: '14px 22px'}}>
+										{[['what IIBF asks', [90, 30, 120, 50, 20, 70]], ['Kiran\'s time', [60, 60, 60, 60, 60, 60]]].map(([t, h], j) => (
+											<div key={j} style={{opacity: j ? tw(f, at('N007', 'kiran') - 8, at('N007', 'kiran') + 12) : 1}}>
+												<div style={{display: 'flex', alignItems: 'flex-end', gap: 8, height: 130}}>{(h as number[]).map((v, k) => <div key={k} style={{width: 34, height: v, background: j ? P.soft : P.Cc, border: `2px solid ${P.ink}`, borderRadius: 4}} />)}</div>
+												<div style={{fontFamily: FT.hand, fontWeight: 700, fontSize: 40, textAlign: 'center'}}>{t as string}</div>
+											</div>
+										))}
+									</div>
+								</Pop>
 								<svg width={1920} height={1080} style={{position: 'absolute', inset: 0}}>
 									<path d="M1400 895 C 1460 905, 1540 890, 1600 900" stroke={P.gold} strokeWidth={10} fill="none" strokeLinecap="round" pathLength={1} strokeDasharray={1} strokeDashoffset={1 - p('N007', 0, 24)} />
 								</svg>
@@ -325,8 +337,8 @@ export const S00: React.FC = () => {
 								</div>
 							</Pop>
 							<Pop x={150} y={760} p={p('N012', 0)}><InfoCard w={520} size={38} title="CASE STUDY">one story · a bank's figures → 3–5 questions</InfoCard></Pop>
-							<Pop x={700} y={760} p={p('N013', 1)}><InfoCard w={520} size={38} title="NO OPTIONS">type the exact number</InfoCard></Pop>
-							<Pop x={1250} y={760} p={p('N014', 0)}><InfoCard w={520} size={38} tone="ok" title="NO NEGATIVE MARKING"><div style={{opacity: p('N014', 1)}}>wrong answer costs 0</div><div style={{opacity: p('N014', 2)}}>never leave a blank</div></InfoCard></Pop>
+							<Pop x={700} y={760} p={p('N013', 1)}><InfoCard w={520} size={38} title="NO OPTIONS"><span style={{opacity: tw(f, at('N013', 'type') - 8, at('N013', 'type') + 12)}}>type the exact number</span></InfoCard></Pop>
+							<Pop x={1250} y={760} p={tw(f, at('N014', 'negative') - 8, at('N014', 'negative') + 12)}><InfoCard w={520} size={38} tone="ok" title="NO NEGATIVE MARKING"><div style={{opacity: p('N014', 1)}}>wrong answer costs 0</div><div style={{opacity: p('N014', 2)}}>never leave a blank</div></InfoCard></Pop>
 						</>
 					)}
 				</Scene>
@@ -427,7 +439,8 @@ export const S00: React.FC = () => {
 						{t: 'Export & import finance', p: tw(f, at('N029', 'finances') - 8, at('N029', 'finances') + 12)},
 						{t: 'Letters of credit (a bank’s promise to pay)', p: p('N030', 0)},
 						{t: 'ECGC: cover if a foreign buyer never pays', p: tw(f, at('N030', 'insurance') - 8, at('N030', 'insurance') + 12)},
-						{t: 'LRS: the yearly limit residents send abroad', p: p('N031', 0)},
+						{t: 'Money residents send abroad: a yearly limit', p: p('N031', 0)},
+						{t: '= LRS, the Liberalised Remittance Scheme', p: tw(f, at('N031', 'called') - 8, at('N031', 'called') + 12)},
 						{t: 'NRI accounts', p: p('N032', 0)},
 						{t: 'Correspondent banks: links with banks abroad', p: tw(f, at('N032', 'links') - 8, at('N032', 'links') + 12)},
 						{t: 'smaller units:', p: p('N033', 0)},
@@ -441,8 +454,10 @@ export const S00: React.FC = () => {
 						{t: '→ those sums come in every exam', p: p('N037', 1), g: glowOf(f, ['every'], S('N037'), E('N037'))},
 						{t: 'Market risk: prices that move', p: p('N038', 1)},
 						{t: 'Credit risk: borrowers who don’t pay', p: p('N038', 2)},
-						{t: 'Operational risk: processes, people, systems, events', p: p('N039', 0)},
-						{t: 'Liquidity: cash on the day?', p: tw(f, at('N040', 'will') - 8, at('N040', 'will') + 12)},
+						{t: 'Operational risk: failed processes, people', p: p('N039', 0)},
+						{t: '· systems, events outside the bank', p: tw(f, at('N039', 'systems') - 8, at('N039', 'systems') + 12)},
+						{t: 'Liquidity', p: p('N040', 0)},
+						{t: '→ cash on the day it needs it?', p: tw(f, at('N040', 'will') - 8, at('N040', 'will') + 12)},
 						{t: 'Basel tests: LCR (30 days)', p: tw(f, at('N041', 'next') - 8, at('N041', 'next') + 12)},
 						{t: '· NSFR (the coming year)', p: tw(f, at('N041', 'coming') - 8, at('N041', 'coming') + 12)},
 					]} />}
@@ -477,12 +492,12 @@ export const S00: React.FC = () => {
 								<div style={{opacity: 1 - 0.85 * chk * (1 - tw(f, S('N054') - 6, S('N054') + 18))}}>
 									<FourMap o={mods4(1)} glow={[glowOf(f, ['module'], S('N054'), E('N054') + 30), 0, 0, 0]} lit={f >= S('N054') - 6 ? 0 : undefined} />
 								</div>
-								<Pop x={960} y={870} p={p('N052', 0)} q={out(S('N053'))} center><Tag2 size={46} bg={P.ink} color="#fff">4 modules · 31 units · 195 topics</Tag2></Pop>
+								<Pop x={960} y={870} p={p('N052', 0)} q={out(S('N053'))} center><Tag2 size={46} bg={P.ink} color="#fff">4 modules<span style={{opacity: tw(f, at('N052', 'units') - 8, at('N052', 'units') + 12)}}> · 31 units</span><span style={{opacity: tw(f, at('N052', 'topics') - 8, at('N052', 'topics') + 12)}}> · 195 topics</span></Tag2></Pop>
 								<Pop x={960} y={140} p={p('N052', 1)} q={out(S('N053'))} center><Hand size={84} color={P.ok}>every one taught in this course ✓</Hand></Pop>
 								<Pop x={960} y={380} p={p('N053', 1)} q={out(S('N054'))} center><InfoCard title="QUICK CHECK" w={1300} size={56}>A loan to buy raw material<span style={{opacity: tw(f, at('N053', 'pack') - 8, at('N053', 'pack') + 12)}}> and pack goods before shipping</span><span style={{opacity: tw(f, at('N053', 'which') - 8, at('N053', 'which') + 12)}}>: which module?</span></InfoCard></Pop>
 								{f >= E('N053') - 10 && f < S('N054') + 10 ? <PauseCard f={f} a={E('N053')} n={hold('N053')} text="Pause. Answer first." /> : null}
 								<Pop x={960} y={870} p={p('N054', 0)} center><Tag2 size={46} border={P.ok}>Module A ✓ · export finance</Tag2></Pop>
-								<Pop x={960} y={140} p={p('N054', 1)} center><Hand size={84}>later lesson: "packing credit"</Hand></Pop>
+								<Pop x={960} y={140} p={tw(f, at('N054', 'later') - 8, at('N054', 'later') + 12)} center><Hand size={84}>later lesson: "packing credit"</Hand></Pop>
 							</>
 						);
 					}}
@@ -540,6 +555,7 @@ export const S00: React.FC = () => {
 						return (
 							<>
 								<TrapNote x={160} y={170} w={760} p={p('N060', 1)} title="CAREFUL">Remembered share <span style={{opacity: tw(f, at('N060', 'not') - 8, at('N060', 'not') + 12), color: P.risk, fontSize: 72}}>≠ marks</span></TrapNote>
+								<Pop x={1150} y={330} p={tw(f, at('N060', 'not') - 8, at('N060', 'not') + 12)} q={out(S('N061'))}><Hand size={110} color={P.risk}>memory ≠ marks</Hand></Pop>
 								<Pop x={160} y={460} p={p('N061', 0)}><InfoCard w={760} size={38} title="CROSS-CHECK">one full paper, rebuilt from memories of the Dec 2025 exam · 100 questions</InfoCard></Pop>
 								<Pop x={1060} y={180} p={tw(f, at('N061', 'rebuilt') - 8, at('N061', 'rebuilt') + 12)}>
 									<div style={{display: 'grid', gridTemplateColumns: 'repeat(10, 58px)', gap: 8}}>
@@ -567,6 +583,8 @@ export const S00: React.FC = () => {
 							[2, ['bond risk sums', 'treasury products'], 'N068', at('N068', 'bond')],
 							[3, ['NPA & provisioning'], 'N068', at('N068', 'bad')],
 						];
+						const WD: Record<string, [string, string]> = {'letters of credit': ['N066', 'letters'], 'export/import finance': ['N066', 'export'], 'NRI accounts': ['N066', 'accounts'], 'LRS': ['N066', 'remittance'], 'kinds of risk': ['N067', 'kinds'], 'Basel': ['N067', 'basel'], 'credit risk': ['N067', 'credit'], 'treasury products': ['N068', 'treasury']};
+						const chipAt = (t: string, t0: number) => WD[t] ? at(WD[t][0], WD[t][1]) : t0;
 						const sums = ['forex sums', 'capital adequacy sums', 'bond risk sums'];
 						const star = ['forex sums', 'capital adequacy sums'];
 						const sumG = tw(f, sk('N069', 0) - 6, sk('N069', 0) + 16), starG = tw(f, at('N069', 'forex') - 6, at('N069', 'forex') + 16);
@@ -582,12 +600,12 @@ export const S00: React.FC = () => {
 								{groups.map(([i, items, id, t0], g) => (
 									<div key={g} style={{position: 'absolute', left: 150, top: 300 + g * 135, display: 'flex', alignItems: 'center', gap: 16, opacity: g === 3 ? tw(f, at('N068', 'module', 0.6, 2) - 6, at('N068', 'module', 0.6, 2) + 12) : p(id, 0)}}>
 										<Badge i={i} size={70} />
-										<div style={{fontFamily: FT.sans, fontWeight: 700, fontSize: 56, color: P.ink, width: 50, textAlign: 'center'}}>{items.length}</div>
+										<div style={{fontFamily: FT.sans, fontWeight: 700, fontSize: 52, color: '#fff', background: P.ink, width: 76, height: 76, borderRadius: '50%', display: 'flex', alignItems: 'center', justifyContent: 'center'}}>{items.length}</div>
 										{items.map((t, k) => {
 											const isSum = sums.includes(t), isStar = star.includes(t);
 											const hi = isStar ? starG : isSum ? sumG * (1 - 0.5 * starG) : 0;
 											return (
-												<div key={t} style={{fontFamily: FT.sans, fontWeight: 600, fontSize: 34, color: P.ink, background: '#fff', border: `3px solid ${P.ink}`, borderRadius: 12, padding: '8px 16px', boxShadow: `0 0 0 ${10 * hi}px rgba(242,179,61,${0.85 * hi})`, opacity: tw(f, t0 - 8 + k * 14, t0 + 8 + k * 14) * (f > S('N069') - 6 && !isSum ? 0.45 : 1)}}>
+												<div key={t} style={{fontFamily: FT.sans, fontWeight: 600, fontSize: 34, color: P.ink, background: '#fff', border: `3px solid ${P.ink}`, borderRadius: 12, padding: '8px 16px', boxShadow: `0 0 0 ${10 * hi}px rgba(242,179,61,${0.85 * hi})`, opacity: tw(f, chipAt(t, t0) - 8, chipAt(t, t0) + 10) * (f > S('N069') - 6 && !isSum ? 0.45 : 1)}}>
 													{t}{isStar && starG > 0.5 ? <span style={{marginLeft: 10, fontWeight: 700}}>7/7</span> : null}
 												</div>
 											);
@@ -681,7 +699,7 @@ export const S00: React.FC = () => {
 								<div style={{opacity: 1 - second}}>
 									<Pop x={720} y={220} p={p('N080', 1)}><div style={{fontFamily: FT.sans, fontWeight: 700, fontSize: 40, letterSpacing: 3, color: P.soft}}>HABIT 1 · POWERS</div><div style={{fontFamily: FT.sans, fontWeight: 700, fontSize: 110, color: P.ink, opacity: tw(f, at('N080', 'interest') - 8, at('N080', 'interest') + 12)}}>1.05<sup style={{fontSize: 60}}>4</sup> = ?</div><div style={{opacity: tw(f, at('N080', 'interest') - 8, at('N080', 'interest') + 12)}}><Hand size={50} color={P.soft}>interest: 4 years at 5%</Hand></div></Pop>
 									<Pop x={720} y={540} p={p('N081', 0)}><div style={{fontFamily: FT.mono, fontWeight: 700, fontSize: 46, color: P.ink}}>1.05 × 1.05 × 1.05 × 1.05</div></Pop>
-									<Pop x={720} y={640} p={p('N082', 0)}><div style={{fontFamily: FT.mono, fontWeight: 700, fontSize: 64, color: P.ink}}>1.05 × = = =</div></Pop>
+									<Pop x={720} y={640} p={tw(f, at('N082', 'multiply') - 24, at('N082', 'multiply') - 4)}><div style={{fontFamily: FT.mono, fontWeight: 700, fontSize: 64, color: P.ink}}>1.05 × = = =</div></Pop>
 									<Pop x={720} y={730} p={tw(f, at('N082', 'since') - 8, at('N082', 'since') + 12)} q={out(S('N083'))}><Hand size={64} color={P.soft}>the first 1.05 is already typed</Hand></Pop>
 									<Pop x={720} y={760} p={p('N083', 0)}><Tag2 size={46} border={P.ok}>1.21550625 → your calculator has the shortcut ✓</Tag2></Pop>
 								</div>
