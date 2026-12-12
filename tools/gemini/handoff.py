@@ -1,0 +1,192 @@
+#!/usr/bin/env python3
+"""Hands-free Gemini review loop for CAIIB (owner, 2026-12-12: "how Gemini and Claude talk without manual effort
+through Termux in Be-Practical-with-Kishore; implement that here"). Same bus as that repo (its PLAYBOOK §11.1, §13.3):
+
+  1. push: the spoken-text file and a self-contained request go to Drive CAIIB/_gemini/handoff/<ID>/.
+  2. The session sends the printed [GEMINI-HANDOFF] email with the Gmail connector to the owner's own Gmail
+     (the address is never written in git). Gemini's Gmail monitor wakes on it.
+  3. Gemini reviews, saves from_gemini.md in the same folder, emails [GEMINI-RESULT], and saves one notify_claude job
+     in Drive Studio-Queue/pending/. The owner's Termux studio worker comments "@claude [GEMINI-RESULT] ..." on the
+     PR named in the job; the session, subscribed to that PR, wakes.
+  4. pull: the newest from_gemini newer than the request -> the lesson folder (gemini_listener_<ver>.md).
+  Backup bell: one send_later check-in about 15 min after the push, then pull (exit 4 = no reply yet).
+
+  python3 tools/gemini/handoff.py push <ID> <version> --pr N     e.g. push A00 c13 --pr 195
+  python3 tools/gemini/handoff.py pull <ID> <version>
+  python3 tools/gemini/handoff.py status <ID>
+
+Gemini is a reviewer only (owner, 2026-12-08). Its notes are leads: we decide every fix ourselves.
+"""
+import datetime as dt
+import json
+import re
+import subprocess
+import sys
+import tempfile
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[2]
+DRIVE = ROOT / "tools/drive/drive.sh"
+REPO = "CAIIB"
+
+
+def ist():
+    return (dt.datetime.now(dt.timezone.utc) + dt.timedelta(hours=5, minutes=30)).strftime("%Y-%m-%d %H:%M IST")
+
+
+def drive(*args, capture=True):
+    r = subprocess.run([str(DRIVE), *args], capture_output=capture, text=True)
+    if r.returncode:
+        sys.exit(f"drive.sh {' '.join(args)} failed:\n{r.stderr}")
+    return r.stdout
+
+
+def lesson_dir(lid):
+    hits = [p for p in (ROOT / "course/bfm").glob("*/*") if p.is_dir() and p.name == lid]
+    if not hits:  # older folder names: A01 lives in A/A1
+        m = re.match(r"([A-D])0?(\d+)([a-z]?)$", lid)
+        if m:
+            hits = [p for p in (ROOT / "course/bfm").glob(f"{m[1]}/{m[1]}{int(m[2])}{m[3]}") if p.is_dir()]
+    if not hits:
+        sys.exit(f"no lesson folder for {lid}")
+    return hits[0]
+
+
+REQUEST = """---
+repo: {repo}
+id: {lid}
+version: {ver}
+task_type: listener-review
+created_ist: {now}
+return_path: CAIIB/_gemini/handoff/{lid}/from_gemini.md
+---
+
+# Request for Gemini: listener review, CAIIB lesson {lid} ({ver})
+
+This is the CAIIB course (bank exam lessons), a separate project from the documentary channel: none of the
+channel's rules apply here, and nothing from this request goes into the channel's work.
+
+## File to open (only this one)
+- Spoken text: {spoken_url}
+
+## What to do
+1. Open ONLY the spoken-text file above. Do not open the script, cue sheet, repository, earlier reviews or the web,
+   and do not use memory of earlier versions of this lesson. The file begins with a prompt addressed to you as a
+   first-attempt student: answer it in full, as that student.
+2. Score out of 10: clarity, flow, exam_prep, keep_watching.
+3. Quote every jump between topics, every term used before it is explained, every clumsy or confusing line and every
+   repeat that tires the ear, each with a concrete fix, and mark each point STOPS (a student would lose the thread)
+   or POLISH.
+4. End with the five most important fixes, in order.
+
+## How to answer (exactly this, every time)
+Save a Markdown file or Google Doc named `from_gemini` at the return_path above (Drive folder
+CAIIB/_gemini/handoff/{lid}/, the same folder as this request). Start it with these lines, filled in:
+
+```
+repo: {repo}
+id: {lid}
+version: {ver}
+task_type: listener-review
+completed_ist: <YYYY-MM-DD HH:MM IST>
+clarity: <n>
+flow: <n>
+exam_prep: <n>
+keep_watching: <n>
+verdict: <PASS if clarity and flow are both 8 or more, else FIX>
+```
+Then send a short email with the subject `[GEMINI-RESULT] {repo} {lid} listener-review` (the from_gemini link in the
+body). If something stops you (the file will not open, the prompt is unclear), use `verdict: QUESTION` and ask in
+short numbered questions instead.
+"""
+
+WAKE = """
+## When you are done: wake Claude (every time)
+After saving from_gemini and sending the [GEMINI-RESULT] email, save one file in Drive Studio-Queue/pending/ named
+<YYYYMMDD_HHMM>_{slug}_notify_claude.json (IST time) with exactly this, filling only the three <...> values:
+```json
+{job}
+```
+"""
+
+
+def push(lid, ver, pr):
+    spoken = ROOT / f".cache/narration/{lid}_narration.txt"
+    if not spoken.exists():
+        sys.exit(f"no {spoken}: run tools/voice/narration_text.py {lid} --prompt first")
+    folder = f"_gemini/handoff/{lid}"
+    with tempfile.TemporaryDirectory() as t:
+        sp = Path(t) / f"{lid}_{ver}_spoken.txt"
+        sp.write_text(spoken.read_text(encoding="utf-8"), encoding="utf-8")
+        out = drive("push", folder, str(sp))
+        url = out.split()[-1]
+        req = REQUEST.format(repo=REPO, lid=lid, ver=ver, now=ist(), spoken_url=url)
+        if re.search(r"[\w.+-]+@[\w-]+\.[\w.]+|ya29\.|AIza|gh[pousr]_", req):
+            sys.exit("request looks like it holds an email address or a secret: not pushed")
+        slug = lid.lower()
+        job = {"action": "notify_claude", "repo": REPO, "slug": slug, "task_type": "listener-review",
+               "verdict": "<your verdict>", "doc_url": "<Drive link of from_gemini>", "summary": "<one plain line>"}
+        if pr:
+            job["issue"] = int(pr)
+        req += WAKE.format(slug=slug, job=json.dumps(job))
+        rq = Path(t) / "to_gemini.md"
+        rq.write_text(req, encoding="utf-8")
+        local = lesson_dir(lid) / f"to_gemini_{ver}.md"
+        local.write_text(req, encoding="utf-8")
+        rurl = drive("push", folder, str(rq)).split()[-1]
+    print(f"Pushed request: {rurl}\nSpoken text:    {url}\nLocal copy:     {local.relative_to(ROOT)}\n")
+    print("=== WAKE-UP EMAIL (Gmail connector, to the owner's own Gmail, plain text) ===")
+    print(f"Subject: [GEMINI-HANDOFF] {REPO} {lid} listener-review")
+    print(f"Repo: {REPO}\nLesson: {lid} ({ver})\nTask: listener-review\nHandoff File: {rurl}\n=== END ===")
+    if pr:
+        print(f"\nThen: subscribe_pr_activity on PR #{pr}, and one send_later check-in about 15 min from now.")
+
+
+def pull(lid, ver):
+    folder = f"_gemini/handoff/{lid}"
+    items = json.loads(drive("rclone", "lsjson", "--files-only", f"gd:{folder}") or "[]")
+    req = [f for f in items if f["Name"] == "to_gemini.md"]
+    since = req[0]["ModTime"] if req else ""
+    cands = sorted((f for f in items if re.match(r"from_gemini", f["Name"], re.I) and f["ModTime"] > since),
+                   key=lambda f: f["ModTime"])
+    if not cands:
+        print(f"no reply in CAIIB/{folder}/ newer than the request ({since or 'no request'}); "
+              "also search Gmail for [GEMINI-RESULT]", file=sys.stderr)
+        sys.exit(4)
+    f = cands[-1]
+    with tempfile.TemporaryDirectory() as t:
+        drive("rclone", "copy", "--drive-export-formats", "md,txt", f"gd:{folder}/{f['Path']}", t)
+        got = list(Path(t).iterdir())
+        if not got:
+            sys.exit(f"could not download {f['Path']}")
+        text = got[0].read_text(encoding="utf-8", errors="replace").lstrip("﻿")
+    if f.get("Size", 0) < 0 or got[0].suffix in (".md", ".txt") and f["Name"] == "from_gemini":  # Google Doc export
+        text = "\n".join(re.sub(r"\\([-\\`*_{}\[\]()#+.!|>~=<])", r"\1", l).rstrip() for l in text.splitlines()) + "\n"
+    out = lesson_dir(lid) / f"gemini_listener_{ver}.md"
+    out.write_text(text, encoding="utf-8")
+    fm = {}
+    for line in text.splitlines()[:25]:
+        m = re.match(r"^[\s*•-]*\**(\w+)\**:\**\s*(.+?)\s*$", line)
+        if m and m[1] in ("clarity", "flow", "exam_prep", "keep_watching", "verdict", "version") and m[1] not in fm:
+            fm[m[1]] = m[2].strip("* ")
+    print(f"{f['Name']} ({f['ModTime']}) -> {out.relative_to(ROOT)}")
+    print("  ".join(f"{k}: {v}" for k, v in fm.items()))
+    if fm.get("version") and fm["version"] != ver:
+        print(f"WARNING: the reply is for version {fm['version']}, not {ver}", file=sys.stderr)
+
+
+def main(a):
+    if len(a) < 2 or a[0] not in ("push", "pull", "status"):
+        sys.exit(__doc__)
+    if a[0] == "status":
+        print(drive("rclone", "lsf", "--format", "tsp", f"gd:_gemini/handoff/{a[1]}"))
+        return
+    lid, ver = a[1], (a[2] if len(a) > 2 and not a[2].startswith("--") else sys.exit("give the version, e.g. c13"))
+    pr = a[a.index("--pr") + 1] if "--pr" in a else None
+    if pr and not pr.isdigit():
+        sys.exit(f"bad PR number {pr}")
+    push(lid, ver, pr) if a[0] == "push" else pull(lid, ver)
+
+
+if __name__ == "__main__":
+    main(sys.argv[1:])
