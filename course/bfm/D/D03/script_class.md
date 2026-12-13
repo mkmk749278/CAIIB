@@ -1,5 +1,5 @@
 # D03 · "Putting a rupee price on credit risk" · CLASS EDITION (script c3 locked, 2026-12-07, with cue sheet)
-* Status: c3 locked, 2026-12-07 (review_c2 ADOPT WITH FIXES, 1 M + 6 L fixed: M1 C-R-E-R-H spoken as C-R-E residential housing; L1 ten-basis-point option only without currency data (CRM 58(7)); L2 N016; L3 fact sheet F21 / F49; L4 N072 "Suppose"; L5 thirty-day review period; L6 assets charged to the bank. c2: c1 Gemini draft 2026-11-24; review_c1 ADOPT WITH FIXES, 1 H + 12 M fixed: H1 plain words (short forms hyphenated with full forms, every term one plain line, five confusion points); M1 branch-moment opening, D02 homework answered, Krishna Hardware's day-one provision (N046c); M2 story to South Bank's Guntur branch (Divya, Sahana, Prakash; Ongole Granites, Tenali Paper Mills, Mangalagiri Tools); M3 ageing by time in doubtful with a date sum (N055a–N055d, N062, N070a); M4 the two ten-per-cent tests (N047a–N047c); M5 wilful default defined, twenty-five lakh kept off the provision (N067–N068); M6 book traps on cards and N070b–N070c; M7 delayed plans, countercyclical buffer, floating provisions, E-C-L cut to two lines, N074 cut (card kept on N069); M8 retail, card, paddy lines and "rates are minimums"; M9 template lines replaced; M10 new greeting / goodbye; M11 practice Q4 moved to FY 2025-26; M12 fact sheet repaired. Lows: L1 no digits or dashes spoken; L2 header; L3 via H1; L4 via N060 / N060a; L5 leased-asset card on N047; L6 card on N058a; L7 map_nodes, numericals and practice updated. Skipped: L8 claims.csv (D01–D02 c3 carry none; the repaired fact sheet holds every source); L9 done (review_pending.md deleted, voice files rebuilt). Fraud lines moved to the start of Chapter 3 so Chapter 2 stays near six minutes). Lessons up to 18–20 min (owner, 2026-12-07).
+* Status: **c4 locked (13 Dec 2026, batch 9)**: strict Gemini listen-and-adjust → 9/9 (`gemini_edits_batch9.md`), every edit checked; content review `course/bfm/_batches/review_batch9.md` 0 H / 0 M / 1 L fixed (UFCE band cut-offs now spoken). Previous version kept as `script_class_c3.md`. Earlier: c3 locked, 2026-12-07 (review_c2 ADOPT WITH FIXES, 1 M + 6 L fixed: M1 C-R-E-R-H spoken as C-R-E residential housing; L1 ten-basis-point option only without currency data (CRM 58(7)); L2 N016; L3 fact sheet F21 / F49; L4 N072 "Suppose"; L5 thirty-day review period; L6 assets charged to the bank. c2: c1 Gemini draft 2026-11-24; review_c1 ADOPT WITH FIXES, 1 H + 12 M fixed: H1 plain words (short forms hyphenated with full forms, every term one plain line, five confusion points); M1 branch-moment opening, D02 homework answered, Krishna Hardware's day-one provision (N046c); M2 story to South Bank's Guntur branch (Divya, Sahana, Prakash; Ongole Granites, Tenali Paper Mills, Mangalagiri Tools); M3 ageing by time in doubtful with a date sum (N055a–N055d, N062, N070a); M4 the two ten-per-cent tests (N047a–N047c); M5 wilful default defined, twenty-five lakh kept off the provision (N067–N068); M6 book traps on cards and N070b–N070c; M7 delayed plans, countercyclical buffer, floating provisions, E-C-L cut to two lines, N074 cut (card kept on N069); M8 retail, card, paddy lines and "rates are minimums"; M9 template lines replaced; M10 new greeting / goodbye; M11 practice Q4 moved to FY 2025-26; M12 fact sheet repaired. Lows: L1 no digits or dashes spoken; L2 header; L3 via H1; L4 via N060 / N060a; L5 leased-asset card on N047; L6 card on N058a; L7 map_nodes, numericals and practice updated. Skipped: L8 claims.csv (D01–D02 c3 carry none; the repaired fact sheet holds every source); L9 done (review_pending.md deleted, voice files rebuilt). Fraud lines moved to the start of Chapter 3 so Chapter 2 stays near six minutes). Lessons up to 18–20 min (owner, 2026-12-07).
 * Plan: course/bfm/D/plans_D.md §D03 (v3 depth additions (1)–(4): full standard-asset table by sector; infrastructure-escrow sub-standard rate; definition of "unsecured exposure"; UFCE incremental provisioning card). Course order v4: D02 → D03 → D04.
 * Syllabus: D3.2 (Provisioning norms).
 * Facts: research/bfm/facts/D3.2_D03.md, rows cited as [F1]–[F49] (F43–F49 added at c2). Sums: numericals.md, each solved two ways. Practice: practice.md. Map nodes: map_nodes.md.
@@ -165,7 +165,7 @@ N032a · A basis point is one-hundredth of one per cent, so eighty basis points 
 > 1 C: card "1 bp = 0.01% · 80 bps = 0.80%"
 
 
-N033 · Up to fifteen per cent of E-B-I-D adds nothing. Each higher band adds twenty basis points more: twenty, forty, sixty, eighty.
+N033 · Up to fifteen per cent of E-B-I-D adds nothing. Above fifteen and up to thirty per cent, twenty basis points. Above thirty and up to fifty, forty. Above fifty and up to seventy-five, sixty.
 > 1 N: "≤15%: 0 · 15–30%: 20 · 30–50%: 40 · 50–75%: 60 · >75%: 80 bps" [F15]
 
 
@@ -189,8 +189,11 @@ N037 · Before Prakash closes the healthy files, three for you. A Medium Enterpr
 > 1 C: card (Q1–Q3) · 2 H: 3 s
 
 
-N038 · A builder's flats loan, C-R-E residential housing? And a company whose possible currency loss is eighty per cent of E-B-I-D: which two charges?
-> 1 H: 5 s
+N038 · A builder's flats loan, C-R-E residential housing?
+> 1 H: 3 s
+
+N038a · And a company whose possible currency loss is eighty per cent of E-B-I-D: which two charges?
+> 1 G: Q3 on the card · H: 5 s
 
 
 N039 · Medium, zero point four zero. Builder's flats, zero point seven five. Above seventy-five per cent, eighty basis points plus twenty-five points of risk weight.
@@ -396,7 +399,7 @@ N067b · A plain business loss is not wilful. The label applies from twenty-five
 > 1 N: "Genuine business loss ≠ wilful · wilful defaulter: ₹25 L+ · large defaulter: ₹1 cr+ · list to credit bureaus monthly" [F31, F43]
 
 
-N068 · The rule: a company whose director appears more than once on that list keeps five per cent on its standard loan. Ongole: six lakh.
+N068 · The rule: a company whose director appears more than once on that list keeps five per cent on its standard loan. On Ongole's one hundred twenty lakh loan, that is six lakh.
 > 1 B: box "120 × 5 % = ₹6.00 L" · 2 G: Sahana's "5%" on the split card [F33]
 
 
@@ -412,8 +415,8 @@ N070a · The accelerated table counts years as N-P-A: doubtful one is the second
 > 1 N: "D-I = 2nd year as NPA · D-II = 3rd–4th · D-III = 5th+" [F34]
 
 
-N071 · Write this down: from doubtful two, accelerated provisioning takes one hundred per cent on both parts.
-> 1 B: box "D2 accelerated: 100% secured AND unsecured" [F34]
+N071 · Write this down: on the secured part, doubtful one jumps from twenty-five to forty per cent, and from doubtful two, accelerated provisioning takes one hundred per cent on both parts.
+> 1 B: box "Accelerated: D1 secured 25 → 40% · D2: 100% secured AND unsecured" [F34]
 
 
 N070b · Older books tie this table to hiding S-M-A status from C-R-I-L-C, the Central Repository of Information on Large Credits. Today, repeat wilful defaulters trigger it.
@@ -533,8 +536,11 @@ N090 · Mixed up on purpose now: three quick ones from across the class. A C-R-E
 > 1 C: card (Q1–Q3) · 2 H: 3 s
 
 
-N090a · A sub-standard secured loan? And may floating provisions be written back to profit and loss?
-> 1 H: 5 s
+N090a · A sub-standard secured loan?
+> 1 H: 3 s
+
+N090b · And may floating provisions be written back to profit and loss?
+> 1 G: Q3 on the card · H: 4 s
 
 
 N091 · One per cent. Fifteen per cent. And no, never written back.
@@ -546,7 +552,7 @@ N092 · P-C-R: N-P-A provisions over gross N-P-As, no standard provisions, and n
 
 ## Close
 
-N093 · Picture the asset quality branch of our map. Four new boxes went up today; say them to Sahana before they appear.
+N093 · Four new boxes joined the asset-quality branch today. Sahana is listening: name them for her.
 > 1 S: Module D mind map, asset-quality branch with 4 empty boxes · 2 H: 5 s
 
 
