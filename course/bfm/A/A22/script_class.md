@@ -1,12 +1,12 @@
-# A22 · "The paper trail goes digital" · CLASS EDITION (script c3, with cue sheet)
+# A22 · "The paper trail goes digital" · CLASS EDITION (script c4, with cue sheet)
 
 
-- **Status**: **c3 LOCKED (2026-12-06)**: review c1 (ADOPT WITH FIXES, 2 H, 6 M, 10 L) → c2 author pass → re-review c2 (ADOPT WITH FIXES, 0 H, 1 M, 7 L) → c3 applies all eight; the reviewer cleared c3 to lock without another round. Voice page: `voice_page_class.html` (2 parts: 9,014 · 4,561 chars) https://claude.ai/artifact/KKZiXyXJvz2zH8wqJYeBFr
+- **Status**: **c4 locked (2026-12-13, batch 5)**: strict Gemini listen-and-adjust 7/8 → 9/9 (`gemini_edits_batch5.md`), every edit checked; content review `course/bfm/_batches/review_batch5.md` 0 H / 0 M / 4 L, fixed (new goodbye; N089 ReBIT wording). Previous version kept as `script_class_c3.md`. Earlier: **c3 LOCKED (2026-12-06)**: review c1 (ADOPT WITH FIXES, 2 H, 6 M, 10 L) → c2 author pass → re-review c2 (ADOPT WITH FIXES, 0 H, 1 M, 7 L) → c3 applies all eight; the reviewer cleared c3 to lock without another round. Voice page: `voice_page_class.html` (2 parts: 9,014 · 4,561 chars) https://claude.ai/artifact/KKZiXyXJvz2zH8wqJYeBFr
 - **Plan**: `course/bfm/A/plans_A.md` §A22 (new in v3; all 7 v3 additions covered). Course order v4: A21 → **A22** → AR.
 - **Syllabus**: A10.1 (digitisation overview and evolution), A10.2 (benefits and limitations), A10.3 (digital platforms), A10.4 (fintech and evolution), A10.5 (delivery channels under fintech), A10.6 (sample process of international trade using blockchain), A10.7 (challenges in fintech).
 - **Facts**: `research/bfm/facts/A10.1-A10.7_A22.md`, rows cited as [F1]–[F57]. Numericals: `numericals.md` (none). Practice: `practice.md`.
 - **Rule version (opening card)**: "Swift CBPR+ ISO 20022 (coexistence ended 22 Nov 2025; SR 2026) · Swift GPI · ICC eUCP 2.1, eURC 1.1, URDTT 1.0 · UK Electronic Trade Documents Act 2023 · RBI (TReDS) Directions, 2026 (23 Jun 2026) · RBI Regulatory Sandbox Framework (28 Feb 2024) · RBI Payment Aggregators MD (15 Sep 2025) · RBI Payment Systems Report (Dec 2025, pub. May 2026) · RBI FX-Retail (A.P. (DIR), 20 Jun 2019) · BIS CPMI G20 Roadmap · as at 31 December 2026".
-- **Greeting / goodbye** (new, verified unused in `course/bfm/greetings.md`): greeting "Hello everyone, glad to have you with me. Today, the courier envelope turns into data, and we see what really changes."; goodbye "That wraps up our final topic in this module. Step away from the screen, rest well, and I'll see you in the revision class."
+- **Greeting / goodbye** (new, verified unused in `course/bfm/greetings.md`): greeting "Hello everyone, glad to have you with me. Today, the courier envelope turns into data, and we see what really changes."; goodbye "That wraps up our final topic in this module. Close the laptop for today, and I'll see you in the revision class."
 - **Story**: Meena, a Tiruppur garment exporter (illustrative, continuing the export thread from A07–A08). Last year her export documents travelled by courier and her letter of credit took days to check. This year her bank offers the same letter of credit on a permissioned shared ledger. All names, shipments, and amounts are illustrative.
 - **Not settled**: IBBIC (2021, 15 banks) is secondary-only and omitted from spoken script (listed under Facts needed); UNCITRAL MLETR full page and eUCP 2.1 exact effective date on verify list.
 - **Holds**: questions at least 3 s; pause-check items 3–5 s; blank-map recall 5 s.
@@ -151,7 +151,7 @@ N034 · Which SWIFT g-p-i feature lets a bank halt a fraudulent or erroneous pay
 > 1 S: recall card "SWIFT gpi halt feature?" · H: 3 s
 
 
-N035 · Stop and Recall. Good. Now let us map India's banking platforms layer by layer.
+N035 · Stop and Recall. Good. Now let us take India's banking platforms one by one.
 > 1 N: "Stop and Recall ✓" [F9] · 2 S: central platform hub diagram · 3 M: node "platforms"
 
 N035a · Start with what customers see: bank portals for online inward and outward remittances, trade finance, and live forex dealing.
@@ -398,7 +398,7 @@ N088 · Now the right pan. Infrastructure costs, technical glitches, customers w
 > 1 S: right pan lowers "Limits: infrastructure cost · glitches · customer awareness · cybercrime" [F56]
 
 
-N089 · Challenge one: cyber security. Banks rely on SWIFT's security programme, R-B-I's cyber arm ReBIT, and annual audits; central banks test quantum-safe cryptography in B-I-S Project Leap.
+N089 · Challenge one: cyber security. Banks rely on SWIFT's security programme and annual audits, under R-B-I's cyber watch with its arm ReBIT; central banks test quantum-safe cryptography in B-I-S Project Leap.
 > 1 N: "1 · Cyber risk (SWIFT CSP, ReBIT, audits) · Quantum (BIS Project Leap, Dec 2025)" [F2, F47]
 
 
@@ -468,7 +468,7 @@ N105 · Next class is our module revision. Before we meet, note three recent rul
 > 1 C: preview card "Next: Module A full revision"
 
 
-N106 · [warmly] That wraps up our final topic in this module. Take a proper break, and I'll see you in the revision class.
+N106 · [warmly] That wraps up our final topic in this module. Close the laptop for today, and I'll see you in the revision class.
 > 1 S: notebook closes gently
 
 

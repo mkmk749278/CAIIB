@@ -1,10 +1,10 @@
-# A20 · "IFSC, GIFT City, IBUs, IFSCA" · CLASS EDITION (script c1, with cue sheet)
-* Status: **c3 LOCKED (2026-12-06)**: review c1 (ADOPT WITH FIXES, 3 H, 8 M, 8 L) → c2 author pass → re-review c2 (ADOPT WITH FIXES, 0 H, 2 M, 5 L) → c3 applies all seven word for word; the reviewer cleared c3 to lock without another round. Finance Act 2026 s. 147(2) (20 of 25): re-check the enacted text at the freeze. Voice page: `voice_page_class.html` (2 parts: 8,753 · 2,706 chars) https://claude.ai/artifact/M4Vibwf9qALKo6RaT2d3ji
+# A20 · "IFSC, GIFT City, IBUs, IFSCA" · CLASS EDITION (script c4, with cue sheet)
+* Status: **c4 locked (2026-12-13, batch 5)**: strict Gemini listen-and-adjust 7/8 → 9/9 (`gemini_edits_batch5.md`), every edit checked; content review `course/bfm/_batches/review_batch5.md` 0 H / 0 M / 4 L, fixed (N015 'No.', new goodbye). Previous version kept as `script_class_c3.md`. Earlier: **c3 LOCKED (2026-12-06)**: review c1 (ADOPT WITH FIXES, 3 H, 8 M, 8 L) → c2 author pass → re-review c2 (ADOPT WITH FIXES, 0 H, 2 M, 5 L) → c3 applies all seven word for word; the reviewer cleared c3 to lock without another round. Finance Act 2026 s. 147(2) (20 of 25): re-check the enacted text at the freeze. Voice page: `voice_page_class.html` (2 parts: 8,753 · 2,706 chars) https://claude.ai/artifact/M4Vibwf9qALKo6RaT2d3ji
 * Plan: course/bfm/A/plans_A.md §A20 (all 9 v3 depth additions covered). Course order v4: A19c → A20 → A21.
 * Syllabus: A9.1 (Scope of IFSC in India), A9.2 (Opportunities at GIFT City), A9.3 (Guidelines for setting up IBUs), A9.4 (Role of IFSCA), A9.5 (Regulatory framework), A9.6 (Permissible activities at IBUs), A9.7 (Relaxations for FPI entities at GIFT City).
 * Facts: `research/bfm/facts/A9.1-A9.6_A20.md`, rows cited as [F1]–[F42]. Sums: `numericals.md` (two ways each). Practice: `practice.md`.
 * Rule version (opening card): "SEZ Act, 2005 s. 18 · FEM (IFSC) Regulations, 2015 (FEMA 339, amended 2020) · IFSCA Act, 2019 · IFSCA (Banking) Regulations, 2020 (amended Jul 2023 & Jul 2024) & Banking Handbook · IFSCA (AML, CFT and KYC) Guidelines, 2022 · Income-tax Act, 2025 (ss. 11/Sch VI, 70(1)(r), 147 as substituted by Finance Act 2026: 20 of 25 years) · IFSCA market regulations & SEBI May 2024 FPI Framework · RBI A.P. (DIR) Cir 15/2024 (LRS), FEMA 10(R)(7)/2025 (Exporter FCA) & Cir 27/2026 (NDDCs) · as at 31 December 2026".
-* Greeting / goodbye (new, verified unused in greetings.md and A17–A19c): greeting "Welcome to class, everyone. Today we step into a special financial zone right on Indian soil."; goodbye "That is our tour of the special zone complete. Close the map, rest well, and I will meet you in the next class."
+* Greeting / goodbye (new, verified unused in greetings.md and A17–A19c): greeting "Welcome to class, everyone. Today we step into a special financial zone right on Indian soil."; goodbye "That is our tour of the special zone complete. Leave GIFT City here for today, and we meet again next class, back onshore."
 * Story: Deccan Commercial Bank (illustrative Indian bank, Mumbai) wants to open an IFSC Banking Unit at GIFT City, Gandhinagar, to lend USD 40 million to Narmada Infra Pte Ltd (illustrative overseas subsidiary of an Indian firm) and accept USD deposits from Meera (illustrative NRI engineer in Singapore). All names, amounts, and figures are illustrative.
 * Holds: recall/check questions 3–5 s; one-step sums 8 s; "your turn" numerical 15 s; blank mind map 5 s.
 * Say it right: "I-F-S-C"; "GIFT City" as "gift city"; "I-B-U", "I-B-C"; "I-F-S-C-A"; "S-E-Z"; "FEMA" as "FAY-ma"; "R-B-I", "S-E-B-I", "I-R-D-A-I", "P-F-R-D-A"; "C-R-R", "S-L-R", "L-C-R", "N-S-F-R", "R-D-R-R"; "D-I-C-G-C"; "L-O-L-R"; "S-N-R-R-A"; "F-P-I", "N-R-I", "O-C-I"; "S-T-T", "C-T-T"; "N-D-D-C"; "Section eighteen" for s. 18; "Section one-forty-seven" for s. 147.
@@ -63,9 +63,9 @@ N013 · Under FEMA's I-F-S-C regulations, every permitted I-F-S-C financial inst
 > 1 N: "FEMA 339/2015 Reg 3: IFSC unit = person resident outside India" [F2] · B: box "resident outside India"
 
 N014 · Does an I-F-S-C sit outside India for every Indian law?
-> 1 C: misconception card "Outside India for all laws?" · H: 2 s
+> 1 C: misconception card "Outside India for all laws?" · H: 3 s
 
-N015 · Not true. It is non-resident only for FEMA; domestic Indian laws still apply unless specifically exempted.
+N015 · No. It is non-resident only for FEMA; domestic Indian laws still apply unless specifically exempted.
 > 1 B: strike misconception · 2 N: "Non-resident for FEMA only; domestic laws apply unless exempted" [F4]
 
 N016 · India's first I-F-S-C sits at GIFT City in Gandhinagar, Gujarat.
@@ -351,5 +351,5 @@ N103 · Homework: an I-B-U holds six point two million dollars of individual dep
 N104 · Next class, back onshore: an airport money-changer, a bank branch, and a travel agent sell dollars—who allowed each one?
 > 1 S: preview card "Next class: RBI, FEMA, 2026 AD Categories & FEDAI"
 
-N105 · [warmly] That is our tour of the special zone complete. Rest well, and I will meet you in the next class.
+N105 · [warmly] That is our tour of the special zone complete. Leave GIFT City here for today, and we meet again next class, back onshore.
 > 1 S: closing card "See you next class"

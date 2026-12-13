@@ -1,5 +1,5 @@
-# A19c · "The paper trail of foreign investment" · CLASS EDITION (script c2, with cue sheet)
-* Status: **c2 locked**, 2026-12-02: independent review `review_c1.md` ADOPT WITH FIXES (2 H, 4 M, 7 L); every High and Medium fixed (ECB 2 event-based recall; next class = A20; BR Act s. 19(2) both 30 % limbs; chapter 2 split into forms and late fee, now four chapters; pre-incorporation cap "whichever is less" + 30 days / 1 year; counter documents for receipt and refund as bank practice) and the Lows applied (N076 'different signer' and N027 'five documents' dropped as unread). c1 = Gemini draft, 2026-11-24.
+# A19c · "The paper trail of foreign investment" · CLASS EDITION (script c3, with cue sheet)
+* Status: **c3 locked (2026-12-13, batch 5)**: strict Gemini listen-and-adjust 7/7 → 9/9 (`gemini_edits_batch5.md`), every edit checked; content review `course/bfm/_batches/review_batch5.md` 0 H / 1 M / 1 L, fixed (N097 recall no longer names the trays before the pause). Previous version kept as `script_class_c2.md`. Earlier: **c2 locked**, 2026-12-02: independent review `review_c1.md` ADOPT WITH FIXES (2 H, 4 M, 7 L); every High and Medium fixed (ECB 2 event-based recall; next class = A20; BR Act s. 19(2) both 30 % limbs; chapter 2 split into forms and late fee, now four chapters; pre-incorporation cap "whichever is less" + 30 days / 1 year; counter documents for receipt and refund as bank practice) and the Lows applied (N076 'different signer' and N027 'five documents' dropped as unread). c1 = Gemini draft, 2026-11-24.
 * Plan: course/bfm/A/plans_A.md §A19b/A19c (v4 split: A19c = A6.10, A6.11, A6.13, A6.14; v3 additions (8)–(11) = 4 additions). Course order v4: A19 → A19b → A19c → A20.
 * Syllabus: A6.10 (rules governing pledge of shares), A6.11 (operational guidelines: reporting forms & LSF), A6.13 (documents for obtaining foreign investment), A6.14 (documents for refund of foreign investment).
 * Facts: A19c_fact_sheet (rows [F1]–[F43]). Sums: A19c_numericals. Practice: A19c_practice.
@@ -339,7 +339,7 @@ N095 · Mixed check. A company refunds on Day eighty with interest, and files F-
 N096 · Day eighty is a FEMA contravention despite interest, and a four-year reporting delay exceeds three years, so it needs compounding.
 > 1 N: "Mixed check: Day 80 = FEMA contravention · 4 yrs late = compounding (>3 yrs) ✓" [F32, F42]
 
-N097 · Now pause and recall the three trays from memory: pledge routes, reporting with L-S-F, and inflow-refund documents.
+N097 · Now pause. From memory, name the three trays we filled today, and one rule from each.
 > 1 S: blank paper-trail mind map (3 empty branches) · H: 5 s
 
 N098 · Here is the full recap: pledge routes; thirty- and sixty-day forms, fifteen July F-L-A, uniform L-S-F; and receipt and refund documents.

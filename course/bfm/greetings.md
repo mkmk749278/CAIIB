@@ -32,9 +32,9 @@ videos running.
 | A19 | "Hello everyone, good to have your company again. Tonight we build the bridge for Indian companies borrowing from abroad." | "That finishes our bridge for overseas borrowing and receipts. Put the notebook away, rest well, and I'll meet you in the next class." |
 | A19b | "Good day, everyone. Last class we crossed the borrowing bridge; today we take the equity lane." | "That's the equity lane mapped out. Rest well tonight, and I'll meet you in the next class." |
 | A19c | "Hello again, class. The foreign money has landed; today we clear the paperwork at the bank desk." | "That's the paper trail cleared, form by form. Stretch your legs, sleep well, and I'll meet you in the next class." |
-| A20 | "Welcome to class, everyone. Today we step into a special financial zone right on Indian soil." | "That is our tour of the special zone complete. Rest well, and I will meet you in the next class." |
+| A20 | "Welcome to class, everyone. Today we step into a special financial zone right on Indian soil." | "That is our tour of the special zone complete. Leave GIFT City here for today, and we meet again next class, back onshore." |
 | A21 | "Good evening, everyone. Tonight we leave the counter and meet the referees who write its rules." | "Every referee now has a clear job on your map. Give the notebook a rest; the players will feel familiar from here on." |
-| A22 | "Hello everyone, glad to have you with me. Today, the courier envelope turns into data, and we see what really changes." | "That wraps up our final topic in this module. Take a proper break, and I'll see you in the revision class." |
+| A22 | "Hello everyone, glad to have you with me. Today, the courier envelope turns into data, and we see what really changes." | "That wraps up our final topic in this module. Close the laptop for today, and I'll see you in the revision class." |
 
 Note: 00 and A07 are close to each other (both "good evening … good night"). They are not neighbours in the course
 order, so they stand; change A07's lines if it is ever re-voiced.
