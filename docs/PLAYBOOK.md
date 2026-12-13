@@ -479,6 +479,19 @@ gate runs, about 75 stills, one fix list and three small code fixes, against wri
 into the rulebook ("Lessons from the C07 pilot"). Gemini's self-review is a lead: it called v4 "ready to ship"
 about its own work, so the owner's eye on the render decides.
 
+
+**Preflight before every render (2026-12-13; owner: "test smoothness, overlaps and quality, satisfaction before render to
+optimise more").** `tools/video/preflight.py <COMP>` (run detached with nohup; about 1 h for a 32-min lesson on the
+session CPU) renders a quarter-size proxy (`proxy_render.mjs`, every 3rd frame, with sound) and runs on it every check
+we used to run only after the 720p render: `smooth_audit.py`, `sentence_sync.py`, `overlap_check`, plus the new
+`layout_check.py` (text clipped at an edge, a page crowded for 3 s, an empty page for 5 s while the voice speaks, caption
+height, and a pacing summary: share of seconds that change, longest still stretch). Report `.cache/preflight/<COMP>/report.md`
+lists every failing moment with the words spoken, ready to hand to Gemini as a fix list. Proven on S00: smooth and sync
+PASS, one real notes-over-scene spot (5:05), one real clip (the 0:12 kicker touches the top), two empty stretches.
+`card_overlap.py` is advisory there: at a 0.5 s step every big hit on S00 was a normal 0.6 s crossfade, a bar growing,
+a chip highlight or a grid redrawing, which pixel counts cannot tell from a real card landing on a card, so preflight
+puts the top eight moments on a contact sheet (`cards_review.png`, before / at / after) to look at, and marks it REVIEW,
+never FAIL.
 ## 5f. Voice: ElevenLabs, and the open voices we tested (2026-11-20)
 - **Decision:** ElevenLabs v3 is the course voice (owner: "still ElevenLabs is the top notch… we can't compromise on
   quality"). The owner generates each part as one take on the phone. **Licence:** only audio made on a paid plan may

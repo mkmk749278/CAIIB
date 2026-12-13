@@ -10,7 +10,7 @@ the layer stills; run it detached (nohup) for a long lesson. Defaults: proxy eve
 2. smooth_audit.py on the proxy: dead silence, hard cuts, frozen screen
 3. sentence_sync.py on the proxy: the picture moves when a new sentence starts; no long static picture under the voice
 4. layer frames (overlap_check.mjs, one every STEP s) → overlap_check.py (text over text), card_overlap.py (a card
-   arriving on top of one leaving), layout_check.py (clipped, crowded, empty, caption height, pacing)
+   arriving on top of one leaving; advisory: a contact sheet cards_review.png to look at, never a fail), layout_check.py (clipped, crowded, empty, caption height, pacing)
 Writes .cache/preflight/<COMP>/report.md: a pass / fail per check and every failing moment with the words being
 spoken, ready to paste to Gemini as a fix list. Exit 1 if any check fails. Only then render the 720p cut.
 """
@@ -37,6 +37,33 @@ def run(name, cmd, cwd=ROOT, timeout=7200):
     print(f"  {name}: {'PASS' if r.returncode == 0 else 'FAIL' if r.returncode == 1 else 'ERROR'} ({time.time() - t0:.0f} s)",
           flush=True)
     return r.returncode, out
+
+
+def card_sheet(log, cards, dest, top=8, gap=3.0):
+    """Contact sheet of the biggest card_overlap moments, at least `gap` s apart."""
+    import re
+    from PIL import Image
+    hits = []
+    for m in re.finditer(r"^\s*(\d+):(\d+(?:\.\d)?)\s+(\d+) px", log, re.M):
+        hits.append((int(m[3]), int(m[1]) * 60 + float(m[2])))
+    pick = []
+    for px, t in sorted(hits, reverse=True):
+        if all(abs(t - u) >= gap for _, u in pick):
+            pick.append((px, t))
+        if len(pick) == top:
+            break
+    if not pick:
+        return None
+    W, H = 480, 270
+    img = Image.new("RGB", (W * 3, H * len(pick)), "white")
+    for r, (_, t) in enumerate(sorted(pick, key=lambda x: x[1])):
+        i = round(t / 0.5)
+        for c, k in enumerate((i - 1, i, i + 1)):
+            f = cards / f"scene_{k:05d}.png"
+            if f.exists():
+                img.paste(Image.open(f).convert("RGB").resize((W, H)), (W * c, H * r))
+    img.save(dest)
+    return dest
 
 
 def main(argv):
@@ -73,18 +100,25 @@ def main(argv):
         if rc:
             print(log[-3000:])
             return 2
-    results.append(("Card arriving on a card leaving",
-                    *run("card_overlap", [sys.executable, "tools/video/card_overlap.py", str(cards), tl, "0.5"])))
+    rc, log = run("card_overlap", [sys.executable, "tools/video/card_overlap.py", str(cards), tl, "0.5"])
+    # Advisory only (S00, 2026-12-13): every big hit there was a normal crossfade, a bar growing, a chip highlight or
+    # a grid redrawing; pixel counts cannot tell those from a real card landing on a card. So the top moments go on a
+    # contact sheet (frame before / at / after) to look at, and the check never fails the preflight.
+    sheet = card_sheet(log, cards, out / "cards_review.png") if rc == 1 else None
+    if sheet:
+        log += f"\n\nLook at {sheet.relative_to(ROOT)} (each row: 0.5 s before, the moment, 0.5 s after)."
+    results.append(("Card arriving on a card leaving (look, not a gate)", 3 if rc == 1 else rc, log))
     results.append(("Layout and pacing (clipped, crowded, empty, caption)",
                     *run("layout_check", [sys.executable, "tools/video/layout_check.py", str(frames), tl, step])))
     md = [f"# Preflight · {comp}", "",
           f"Proxy `{proxy.relative_to(ROOT)}` · layer frames every {step} s · timeline `{pathlib.Path(tl).relative_to(ROOT)}`", "",
           "| Check | Result |", "|---|---|"]
-    md += [f"| {n} | {'PASS' if rc == 0 else 'FAIL' if rc == 1 else 'ERROR'} |" for n, rc, _ in results]
+    word = {0: "PASS", 1: "FAIL", 3: "REVIEW"}
+    md += [f"| {n} | {word.get(rc, 'ERROR')} |" for n, rc, _ in results]
     for n, rc, log in results:
         md += ["", f"## {n}", "", "```", log[-6000:] or "(no output)", "```"]
     (out / "report.md").write_text("\n".join(md) + "\n")
-    bad = [n for n, rc, _ in results if rc]
+    bad = [n for n, rc, _ in results if rc not in (0, 3)]
     print(f"report: {(out / 'report.md').relative_to(ROOT)} · {'all checks pass' if not bad else str(len(bad)) + ' failing'}")
     return 1 if bad else 0
 
