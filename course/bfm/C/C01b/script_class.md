@@ -1,5 +1,5 @@
-# C01b · "Organising the treasury and the dealing room" · CLASS EDITION (script c1, with cue sheet)
-* Status: **c3 locked**, 2026-12-06: re-review `review_c2.md` ADOPT WITH FIXES (0 H, 3 M, 6 L): Mediums and L1, L2, L4, L5, L6 applied; L3 (cue F-numbers off by one against the sheet) recorded, the new exclusion row added. **c2**, 2026-12-06: independent review `review_c1.md` ADOPT WITH FIXES (2 H, 6 M, 9 L); all fixed (see its acknowledgement). Re-review c2 pending before lock. Earlier: **c1 GEMINI DRAFT, spot-checked, full review pending** (owner, 2026-11-24: "save as drafts, check later"). Not locked: do not voice until reviewed.
+# C01b · "Organising the treasury and the dealing room" · CLASS EDITION (script c4, with cue sheet)
+* Status: **c4 locked (2026-12-13, batch 6)**: strict Gemini listen-and-adjust 7/8 → 9/9 (`gemini_edits_batch6.md`), every edit checked; content review `course/bfm/_batches/review_batch6.md` 0 H / 0 M / 2 L, fixed. Previous version kept as `script_class_c3.md`. Earlier: **c3 locked**, 2026-12-06: re-review `review_c2.md` ADOPT WITH FIXES (0 H, 3 M, 6 L): Mediums and L1, L2, L4, L5, L6 applied; L3 (cue F-numbers off by one against the sheet) recorded, the new exclusion row added. **c2**, 2026-12-06: independent review `review_c1.md` ADOPT WITH FIXES (2 H, 6 M, 9 L); all fixed (see its acknowledgement). Re-review c2 pending before lock. Earlier: **c1 GEMINI DRAFT, spot-checked, full review pending** (owner, 2026-11-24: "save as drafts, check later"). Not locked: do not voice until reviewed.
 * Plan: course/bfm/C/plans_C.md §C01b (v4 split: C01 = C1.1–C1.3, C2.1, C2.4; C01b = C1.4, A1.4, C5.1 dealer level; all 9 v3 depth additions covered: 3 from depth/C + 6 from depth/A). Course order v4: C01 → C01b → C02.
 * Syllabus: C1.4 (Organisation of treasury), A1.4 (Foreign exchange dealing room operations), C5.1 (Supervision and control of treasury — dealer level).
 * Facts: C01b_fact_sheet, rows cited as [F1]–[F39]. Sums: C01b_numericals (verified two independent ways in Python Decimal). Practice: C01b_practice.
@@ -143,7 +143,7 @@ N038 · R-B-I rules say dealers may never sign confirmations, except deals match
 N039 · If Mid Office breach reports are also ignored, that structural control failure invites off-market rates, unauthorised positions, and hidden losses.
 > 1 N: "Ignored Mid Office alerts → structural control failure" [F11]
 
-N040 · Good dealers need calm decisions under stress, limit discipline, owning mistakes fast, verified integrity, and written F-E-D-A-I and F-I-M-M-D-A — Fixed Income Money Market and Derivatives Association — Code undertakings.
+N040 · Good dealers need calm decisions under stress, limit discipline, owning mistakes fast, verified integrity, and written F-E-D-A-I and F-I-M-M-D-A — Fixed Income Money Market and Derivatives Association of India — Code undertakings.
 > 1 N: "Dealer: stress discipline, integrity, owns mistakes, Code undertaking" · M: node "Three offices" [F12]
 
 N041 · The three offices, tested. Question one: which office independently confirms forex trades with the counterparty bank?
@@ -212,7 +212,7 @@ N060 · Sum of longs is two fifty crore; sum of shorts is three hundred crore. S
 N061 · Take the higher side: three hundred crore. Twenty-five percent of two thousand crore is five hundred crore, so the position is within the cap.
 > 1 B: box "Overall NOP = ₹300 cr · Max NOOPL (25%) = ₹500 cr ✓" [F16, F17]
 
-N062 · Write this down: the Board, not R-B-I case by case, sets dealer limits, and reports N-O-O-P-L and Aggregate Gap Limit, A-G-L, to R-B-I through C-I-M-S, its Centralised Information Management System.
+N062 · Write this down: the Board, not R-B-I case by case, sets dealer limits, and reports N-O-O-P-L and Aggregate Gap Limit, A-G-L, to R-B-I through C-I-M-S, R-B-I's Centralised Information Management System.
 > 1 C: Trap card "Board sets limits within RBI caps (not RBI case by case)" [F14]
 
 N063 · Dealers work under deal-size, currency-wise, counterparty, stop-loss, daylight, and overnight limits.

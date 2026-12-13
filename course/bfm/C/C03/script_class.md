@@ -1,5 +1,5 @@
-# C03 · "T-Bills, CMBs, CP and CD: auctions and the sums" · CLASS EDITION (script c1, with cue sheet)
-* Status: **c3 locked**, 2026-12-06: re-review `review_c2.md` ADOPT (0 H, 0 M, 4 L); Lows applied. **c2**, 2026-12-06: review `review_c1.md` ADOPT WITH FIXES (1 H, 5 M, 10 L) applied (CRR 90 % preview; warm-up answers C02b homework; CD loans voiced; greeting; N101; T-Bill calendar; traps); fact-sheet table rebuilt as a c2 section. Re-review c2 pending. Earlier: **c1 GEMINI DRAFT, gate PASS (after Gemini cut it from about 3,300 words), full review pending** (owner, 2026-11-24: "save as drafts, check later"). Not locked: do not voice until reviewed.
+# C03 · "T-Bills, CMBs, CP and CD: auctions and the sums" · CLASS EDITION (script c4, with cue sheet)
+* Status: **c4 locked (2026-12-13, batch 6)**: strict Gemini listen-and-adjust 7/7 → 9/9 (`gemini_edits_batch6.md`), every edit checked; content review `course/bfm/_batches/review_batch6.md` 0 H / 1 M, fixed (N089 cue 'Sum 4'); Claude moved Gemini's inline holds into the cues (quizzes hold 8 s). Previous version kept as `script_class_c3.md`. Earlier: **c3 locked**, 2026-12-06: re-review `review_c2.md` ADOPT (0 H, 0 M, 4 L); Lows applied. **c2**, 2026-12-06: review `review_c1.md` ADOPT WITH FIXES (1 H, 5 M, 10 L) applied (CRR 90 % preview; warm-up answers C02b homework; CD loans voiced; greeting; N101; T-Bill calendar; traps); fact-sheet table rebuilt as a c2 section. Re-review c2 pending. Earlier: **c1 GEMINI DRAFT, gate PASS (after Gemini cut it from about 3,300 words), full review pending** (owner, 2026-11-24: "save as drafts, check later"). Not locked: do not voice until reviewed.
 * Plan: course/bfm/C/plans_C.md §C03 (v3 depth pass; both v3 additions covered: C2.2 T-Bill auction/CMB features and C2.3 G-sec auction methods taught here once). Course order v4: C02b → C03 → C04.
 * Syllabus: C2.2 (Money market products — T-Bills, CMBs, CP & CD discount/yield sums and auction rules), C2.3 (Securities market products — G-sec auction methods, taught here once and recalled later in bond valuation).
 * Facts: C03_fact_sheet, rows cited as [F1]–[F30]. Sums: C03_numericals (verified two independent ways in Python Decimal). Practice: C03_practice.
@@ -298,7 +298,7 @@ N088 · All India Financial Institutions issue C-Ds for 1 to 3 years, and under 
 > 1 B: box "AIFI CD: 1–3 yrs · Buyback PROHIBITED · No loans against any CD" [F30] · H: 3 s
 
 N089 · Sum four, worked. A company issues a 90-day C-P of ₹50 lakh face value at 7.30%, illustrative.
-> 1 S: Sum 5 box "90-day CP · FV = ₹50,00,000 · Y = 7.30% (illustrative)" [F24, F25]
+> 1 S: Sum 4 box "90-day CP · FV = ₹50,00,000 · Y = 7.30% (illustrative)" [F24, F25]
 
 N090 · Press 7.30 times 90, divided by 36,500 — 0.018, exact. Add one: 1.018.
 > 1 N: "7.30 × 90 ÷ 36500 = 0.018 → 1 + 0.018 = 1.018" [F24]

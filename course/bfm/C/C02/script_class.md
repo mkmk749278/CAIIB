@@ -1,5 +1,5 @@
-# C02 · "The money-market ladder" · CLASS EDITION (script c3, with cue sheet)
-* Status: **c3 locked**, 2026-12-06: re-review `review_c2.md` ADOPT WITH FIXES (0 H, 2 M, 3 L), all applied (warm-up answers the C01b homework; numericals date; map; headers); no further round. **c2**, 2026-12-06: review `review_c1.md` ADOPT WITH FIXES (2 H, 6 M, 9 L) applied: Chapter 1 rewritten to the RBI (Call, Notice and Term Money Markets) Directions, 2026 (30 Nov 2026); bill rediscounting re-based on Credit Facilities Directions para 154; re-review c2 pending. Earlier: **c1 GEMINI DRAFT, gate PASS (after Gemini cut it from about 3,300 words), full review pending** (owner, 2026-11-24: "save as drafts, check later"). Not locked: do not voice until reviewed.
+# C02 · "The money-market ladder" · CLASS EDITION (script c4, with cue sheet)
+* Status: **c4 locked (2026-12-13, batch 6)**: strict Gemini listen-and-adjust 7/8 → 9/9 (`gemini_edits_batch6.md`), every edit checked; content review `course/bfm/_batches/review_batch6.md` 0 H / 1 M, fixed (N049 participants vs excluded). Previous version kept as `script_class_c3.md`. Earlier: **c3 locked**, 2026-12-06: re-review `review_c2.md` ADOPT WITH FIXES (0 H, 2 M, 3 L), all applied (warm-up answers the C01b homework; numericals date; map; headers); no further round. **c2**, 2026-12-06: review `review_c1.md` ADOPT WITH FIXES (2 H, 6 M, 9 L) applied: Chapter 1 rewritten to the RBI (Call, Notice and Term Money Markets) Directions, 2026 (30 Nov 2026); bill rediscounting re-based on Credit Facilities Directions para 154; re-review c2 pending. Earlier: **c1 GEMINI DRAFT, gate PASS (after Gemini cut it from about 3,300 words), full review pending** (owner, 2026-11-24: "save as drafts, check later"). Not locked: do not voice until reviewed.
 * Plan: course/bfm/C/plans_C.md §C02 (v4 split: C02 = C2.2 money-market instruments; C02b = C4.2 LAF corridor & C2.4 domestic vs global; C03 = T-Bill/CMB auctions & yield sums; v3 additions: CP/CD fine print, call-money prudential limits, repo fine print, OMO line, bill rediscounting).
 * Syllabus: C2.2 (Money market products: Call, Notice, Term Money; Market Repo & TREPS; Commercial Paper; Certificate of Deposit; Bill Rediscounting Scheme; OMO link).
 * Facts: C02_fact_sheet, rows cited as [F1]–[F45]. Sums: C02_numericals. Practice: C02_practice.
@@ -162,7 +162,7 @@ N047 · Watch the big repo trap. Can a bank borrow in repo by pledging listed bo
 N048 · Never. No participant may borrow against its own securities or a related entity's securities — holding, subsidiary, or associate.
 > 1 B: strike thought bubble · 2 C: rule card "Own / related-entity corporate bonds BARRED (para 3(1)(b))" [F21]
 
-N049 · Participants are regulated entities excluding individuals and Hindu Undivided Families or H-U-Fs, listed corporates, and five A-I-F-Is, including NaBFID.
+N049 · Participants are regulated entities, listed corporates, and five A-I-F-Is, including NaBFID. Individuals and Hindu Undivided Families, or H-U-Fs, are kept out.
 > 1 N: "Regulated entities, listed corporates, 5 AIFIs (+NaBFID)" [F22]
 
 N050 · Calculator check. Deccan Bank pledges two hundred crore of Municipal Debt Securities at the two per cent minimum haircut.
