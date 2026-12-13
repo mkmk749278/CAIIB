@@ -99,8 +99,8 @@ def fixlist(lid, rnd, link, sync, smooth, gate_fail=None):
                 stat.append(f"{m.group(1)}:{m.group(2)}–{m.group(3)}:{m.group(4)} ({line_at(a)})")
         o += [f"## 1. Watch the cut first, as an audience (your main job this round)",
               f"r{rnd}: {link}",
-              "Download the full cut and watch it in full motion, start to end, as a bank officer studying on a phone in the evening
-(then step frame by frame through any moment that looks off). Note every moment (time + what",
+              "Download the full cut and watch it in full motion, start to end, as a bank officer studying on a phone in the evening",
+              "(then step frame by frame through any moment that looks off). Note every moment (time + what",
               "you saw) that a viewer would feel: board empty or still while the voice moves on; picture not matching the",
               "words; text too small, cut off, overlapping or crowded; something appearing late or too early (giving an",
               "answer before the pause); motion that distracts; a pause card missing in a pause; a wrong number, date or",
