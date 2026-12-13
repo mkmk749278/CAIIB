@@ -66,8 +66,15 @@ def main(argv):
             return 2
     results.append(("Text over text (scene / notes / caption)",
                     *run("overlap_check", [sys.executable, "tools/video/overlap_check.py", str(frames), tl])))
+    cards = out / "cards"  # card_overlap needs the scene layer every 0.5 s: at 2 s a normal crossfade looks like an overlap
+    if "--keep" not in argv or not cards.exists():
+        rc, log = run("scene frames 0.5 s", ["node", str(ROOT / "tools/video/overlap_check.mjs"), comp, str(cards), "0.5",
+                                            "scene"], cwd=VID)
+        if rc:
+            print(log[-3000:])
+            return 2
     results.append(("Card arriving on a card leaving",
-                    *run("card_overlap", [sys.executable, "tools/video/card_overlap.py", str(frames), tl, step])))
+                    *run("card_overlap", [sys.executable, "tools/video/card_overlap.py", str(cards), tl, "0.5"])))
     results.append(("Layout and pacing (clipped, crowded, empty, caption)",
                     *run("layout_check", [sys.executable, "tools/video/layout_check.py", str(frames), tl, step])))
     md = [f"# Preflight · {comp}", "",
