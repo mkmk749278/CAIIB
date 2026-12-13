@@ -27,19 +27,31 @@ if [[ ! -x $RCLONE ]]; then
 fi
 
 # The Claude app's environment field can strip parts of the token JSON; rebuild it from the refresh token.
-TOKEN=$(python3 - <<'EOF'
+# The token may also carry "client_id" / "client_secret" (2026-12-13: one value to paste instead of three; the
+# phone's Termux line adds them); those then override GDRIVE_CLIENT_ID / GDRIVE_CLIENT_SECRET.
+PARSED=$(python3 - <<'EOF'
 import json, os, re
 t = os.environ["GDRIVE_RCLONE_TOKEN"].strip()
+def grab(k):
+    m = re.search(k + r'"?\s*:\s*"?([^",}\s]+)', t)
+    return m.group(1) if m else ""
+cid, sec = grab("client_id"), grab("client_secret")
 try:
-    json.loads(t); print(t)
+    d = json.loads(t)
+    d.pop("client_id", None); d.pop("client_secret", None)
+    tok = json.dumps(d)
 except ValueError:
-    rt = re.search(r'refresh_token"?\s*:\s*"?([^",}\s]+)', t)
+    rt = grab("refresh_token")
     if not rt:
         raise SystemExit("GDRIVE_RCLONE_TOKEN has no refresh_token; run rclone authorize again")
-    print(json.dumps({"access_token": "", "token_type": "Bearer",
-                      "refresh_token": rt.group(1), "expiry": "2000-01-01T00:00:00Z"}))
+    tok = json.dumps({"access_token": "", "token_type": "Bearer",
+                      "refresh_token": rt, "expiry": "2000-01-01T00:00:00Z"})
+print(tok); print(cid); print(sec)
 EOF
 )
+TOKEN=$(sed -n 1p <<<"$PARSED")
+TOK_CID=$(sed -n 2p <<<"$PARSED"); TOK_SEC=$(sed -n 3p <<<"$PARSED")
+if [[ -n $TOK_CID && -n $TOK_SEC ]]; then GDRIVE_CLIENT_ID=$TOK_CID GDRIVE_CLIENT_SECRET=$TOK_SEC; fi
 export RCLONE_CONFIG_GD_TYPE=drive RCLONE_CONFIG_GD_SCOPE=drive RCLONE_CONFIG_GD_TOKEN="$TOKEN"
 export RCLONE_CONFIG_GD_ROOT_FOLDER_ID="$FOLDER_ID" RCLONE_CONFIG=/dev/null
 # The owner's own Google OAuth client (faster, not throttled like rclone's shared one); the token must come from it.
