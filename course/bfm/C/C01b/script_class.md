@@ -128,7 +128,7 @@ N033 · Under twenty twenty-five Governance Directions, the Chief Risk Officer r
 N034 · Mid Office, Back Office, and audit pay stays independent of trading profits and weighted toward fixed pay.
 > 1 N: "Control staff pay: independent, weighted to fixed pay" [F10]
 
-N035 · Back Office handles independent counterparty confirmation, value-date settlement, accounting, Position and Funds Registers, Nostro and P-D-O reconciliation, and flagging breaches.
+N035 · Back Office handles independent counterparty confirmation, value-date settlement, accounting, Position and Funds Registers, Nostro and Public Debt Office or P-D-O reconciliation, and flagging breaches.
 > 1 G: glow Ring 3 "Back Office: confirm, settle, account, reconcile, flag" [F9]
 
 N036 · Remember this trap card: Back Office confirms deals independently, and Mid or Back Office values positions — never the dealer.
@@ -143,7 +143,7 @@ N038 · R-B-I rules say dealers may never sign confirmations, except deals match
 N039 · If Mid Office breach reports are also ignored, that structural control failure invites off-market rates, unauthorised positions, and hidden losses.
 > 1 N: "Ignored Mid Office alerts → structural control failure" [F11]
 
-N040 · Good dealers need calm decisions under stress, limit discipline, owning mistakes fast, verified integrity, and written F-E-D-A-I and F-I-M-M-D-A Code undertakings.
+N040 · Good dealers need calm decisions under stress, limit discipline, owning mistakes fast, verified integrity, and written F-E-D-A-I and F-I-M-M-D-A — Fixed Income Money Market and Derivatives Association — Code undertakings.
 > 1 N: "Dealer: stress discipline, integrity, owns mistakes, Code undertaking" · M: node "Three offices" [F12]
 
 N041 · The three offices, tested. Question one: which office independently confirms forex trades with the counterparty bank?
@@ -195,7 +195,7 @@ N055 · Quick euro check: opens oversold two million, buys four point five, sell
 > 1 S: faded sum "Open −2.00 | +4.50 | −6.25 | +1.25 (EUR m)" · H: 8 s
 
 N056 · Buys total five point seven five; sells plus the opening short total eight point two five. Net: minus two point five million euros.
-> 1 N: "5.75 − 8.25 = −EUR 2.50m (Oversold / Short) ✓" [F13]
+> 1 N: "5.75 − 8.25 = −EUR 2.50m (Oversold / Short) ✓" [F13] · H: 3 s
 
 N057 · Now your turn on the shorthand method and regulatory cap. A bank has Total Capital of two thousand crore rupees, illustrative.
 > 1 S: Your Turn card "Total Capital = ₹2,000 cr (illustrative)" [F16, F17]
@@ -212,7 +212,7 @@ N060 · Sum of longs is two fifty crore; sum of shorts is three hundred crore. S
 N061 · Take the higher side: three hundred crore. Twenty-five percent of two thousand crore is five hundred crore, so the position is within the cap.
 > 1 B: box "Overall NOP = ₹300 cr · Max NOOPL (25%) = ₹500 cr ✓" [F16, F17]
 
-N062 · Write this down: the Board, not R-B-I case by case, sets dealer limits, and reports N-O-O-P-L and A-G-L to R-B-I through C-I-M-S.
+N062 · Write this down: the Board, not R-B-I case by case, sets dealer limits, and reports N-O-O-P-L and Aggregate Gap Limit, A-G-L, to R-B-I through C-I-M-S, its Centralised Information Management System.
 > 1 C: Trap card "Board sets limits within RBI caps (not RBI case by case)" [F14]
 
 N063 · Dealers work under deal-size, currency-wise, counterparty, stop-loss, daylight, and overnight limits.
@@ -227,16 +227,16 @@ N064 · Daylight limit caps the biggest position at any moment in the day; overn
 N064a · Daylight is larger: during the day dealers watch and square; overnight, markets abroad move unwatched.
 > 1 N: "Daylight limit > Overnight limit ✓" [F18]
 
-N065 · Two recent rules. R-B-I's direction of twenty-seven March twenty twenty-six caps onshore deliverable N-O-P-I-N-R at one hundred million dollars at day end.
+N065 · Two recent rules. R-B-I's direction of twenty-seven March twenty twenty-six caps onshore deliverable N-O-P-I-N-R — Net Open Position in Indian Rupees — at one hundred million dollars at day end.
 > 1 C: 2026 rule badge "NOP-INR ≤ USD 100 m at end of each business day (direction 27 Mar 2026, RBI/2025-26/252; from 10 Apr 2026)" [F19]
 
 N065a · Since June twenty twenty-six, swaps done with R-B-I under its swap windows for F-C-N-R-B deposits, E-C-Bs and overseas borrowings may be left out.
 > 1 N: "excluded from NOP-INR: swaps under RBI's FCNR(B) and ECB / OFCB swap facilities (A.P. (DIR) 13, 8 Jun 2026; MD Annex I A(iii))" [F19]
 
-N067 · Issued, coming: from one April twenty twenty-seven, R-B-I changes how the open position is worked out; the charge stays nine percent of it.
+N067 · One upcoming change: from one April twenty twenty-seven, R-B-I changes how the open position is worked out; the charge stays nine percent of it.
 > 1 C: Issued, coming card "from 1 Apr 2027: one NOP onshore + offshore, spot rates, gold added · capital charge still 9 % of NOP" [F20]
 
-N068 · Board-approved Aggregate Gap Limit cannot exceed six times total capital, though banks with strong models may substitute Board-approved P-V-zero-one and V-a-R limits.
+N068 · Board-approved Aggregate Gap Limit cannot exceed six times total capital, though banks with strong models may substitute Board-approved P-V-zero-one and Value at Risk, V-a-R, limits.
 > 1 N: "Max AGL = 6× Total Capital (or Board PV01 & VaR)" [F21]
 
 N069 · Head Office reports daily turnover in Form F-T-D and positions in Form G-P-B through C-I-M-S by the next working day.
@@ -245,7 +245,7 @@ N069 · Head Office reports daily turnover in Form F-T-D and positions in Form G
 N070 · Securities trades per approved broker are capped at five percent of annual brokered turnover; Primary Dealers are exempt, and brokers never settle deals.
 > 1 N: "Broker cap = 5% of brokered turnover · PDs exempt · no settlement" [F24]
 
-N071 · Core controls: non-dealer E-D-P access, auto-stamped trades, two-month voice tapes, and compulsory two-week continuous annual dealer leave.
+N071 · Core controls: non-dealer Electronic Data Processing or E-D-P access, auto-stamped trades, two-month voice tapes, and compulsory two-week continuous annual dealer leave.
 > 1 N: "Controls: non-dealer EDP · 2m voice tapes · 2-wk annual leave" [F25, F26, F27]
 
 N072 · Add rate scans for off-market deals, monthly F-E-D-A-I revaluation, monthly concurrent audit, and an annual system audit.
@@ -284,13 +284,13 @@ N081 · Credit risk has two halves: pre-settlement risk is replacement cost befo
 N082 · That settlement principal risk is called Herstatt Risk. How do banks eliminate it under Basel guidance?
 > 1 G: glow "Herstatt Risk" · H: 3 s
 
-N083 · Through payment-versus-payment settlement, like C-L-S Bank, where one currency moves only if the other does. In India, C-C-I-L guarantees settlement.
+N083 · Through payment-versus-payment settlement, like C-L-S — Continuous Linked Settlement — Bank, where one currency moves only if the other does. In India, C-C-I-L guarantees settlement.
 > 1 N: "Mitigant: Payment-versus-Payment (PVP)" [F34]
 
 N084 · Liquidity risk covers funding and market shortages; Operational risk covers system breakdowns, fat-finger errors, and misconduct, cut by straight-through processing.
 > 1 N: grid "4. Liquidity · 5. Operational (STP & BCP)" [F35, F36]
 
-N085 · Legal risk, from unenforceable contracts or netting, is cut by master agreements like I-S-D-A, I-F-E-M-A, and I-C-O-M, plus Board resolutions.
+N085 · Legal risk, from unenforceable contracts or netting, is cut by standard international master agreements like I-S-D-A, I-F-E-M-A, and I-C-O-M, plus Board resolutions.
 > 1 N: grid "6. Legal (ISDA / IFEMA / ICOM)" [F36]
 
 N086 · Finish with country risk, sovereign risk of government default, and systemic risk of market contagion.
@@ -335,7 +335,7 @@ N097 · Fifty crore — five percent of brokered turnover only, excluding direct
 N098 · The mandatory two-week continuous annual leave rule under R-B-I's Internal Control Guidelines, meant to uncover concealed positions.
 > 1 N: "2: Compulsory 2-week continuous leave breached ✓" [F24, F27]
 
-N099 · Look at the blank mind map for the trading desk. Name today's four branches from memory.
+N099 · Four branches on the dealing desk today. See how many come back to you.
 > 1 M: blank Mind Map C branch "The desk" (4 empty slots) · H: 5 s
 
 N100 · Organisation, Three Offices, Dealer Limits, Forex Risks. You can now handle treasury organisation and dealer controls; full VaR comes later.

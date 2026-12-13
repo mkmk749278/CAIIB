@@ -53,7 +53,7 @@ N011 · The Standing Deposit Facility? Or the Marginal Standing Facility? The co
 
 ## Chapter 1 · The LAF corridor: floor, middle, and ceiling
 
-N012 · The L-A-F corridor. Picture a three-lane road beside last class's tenor ladder.
+N012 · The Liquidity Adjustment Facility, L-A-F, corridor. Picture a three-lane road beside last class's tenor ladder.
 > 1 S: chapter title "1 · The LAF corridor" · M: node "Money market: corridor"
 
 N013 · The car on this road is the overnight Weighted Average Call Rate, W-A-C-R. That is RBI's single operating target.
@@ -102,7 +102,7 @@ N027 · M-S-F bids start at one crore rupees in one-crore multiples, and Standal
 > 1 N: "MSF: min ₹1 cr · SPDs excluded" [F11]
 
 N028 · Both S-D-F and M-S-F run daily from seven P-M to eleven fifty-nine P-M, with weekend reversals allowed.
-> 1 N: "SDF & MSF: 7:00–11:59 PM daily (1 Jul 2025) · weekend reversals ✓" [F12]
+> 1 N: "SDF & MSF: 7:00–11:59 PM daily (1 Jul 2025) · weekend reversals ✓" [F12] · H: 3 s
 
 N029 · Quick sum. Raghav's bank has N-D-T-L of fifteen thousand crore rupees. What is its maximum S-L-R dip?
 > 1 S: calculator pad (illustrative) · 2 N: "NDTL = ₹15,000 cr · MSF cap = 2%" [F39]
@@ -148,7 +148,7 @@ N041 · S-D-F, at five point seven five percent. Now suppose the call rate drift
 N042 · Many still read that fourteen-day Variable Rate Repo is RBI's main liquidity operation.
 > 1 N: thought bubble "14-day VRR = main operation?"
 
-N043 · That was the 2020 framework. On thirty September 2025, RBI discontinued fourteen-day V-R-R and V-triple-R as the main operation.
+N043 · That was the 2020 framework. On thirty September 2025, RBI discontinued fourteen-day V-R-R and Variable Rate Reverse Repo, V-triple-R, as the main operation.
 > 1 B: strike through thought bubble · 2 C: trap card "Old (2020): 14-day main op" vs "Now (30 Sep 2025): 7-day primary + O/N to 14d" [F13]
 
 N044 · Short-term liquidity now runs primarily through seven-day V-R-R and V-triple-R, plus discretionary tenors from overnight up to fourteen days.
@@ -170,7 +170,7 @@ N049 · In a V-R-R injection, bids at or below repo are rejected. Remaining bids
 > 1 N: "VRR (inject): reject ≤ repo · descending (highest win)" [F18]
 
 N050 · In a V-triple-R absorption, bids at or above repo are rejected. Remaining bids sort ascending—lowest bids win first.
-> 1 N: "VRRR (absorb): reject ≥ repo · ascending (lowest win)" [F19]
+> 1 N: "VRRR (absorb): reject ≥ repo · ascending (lowest win)" [F19] · H: 3 s
 
 N051 · Try a Variable Rate Repo auction: R-B-I notifies fifty thousand crore; repo is six percent.
 > 1 S: auction table (illustrative): "Notified ₹50,000 cr · Repo 6.00%" [F40]
@@ -246,7 +246,7 @@ N072 · Bridge three: banks and equities. A bank's overseas borrowing cap is one
 N073 · Above fifty percent of Tier One needs a Board policy, twelve percent C-R-A-R, and three-year maturity. Export-credit borrowings sit outside this cap.
 > 1 N: ">50% Tier I → 12% CRAR + 3-yr min · export credit excluded" [F27, F28]
 
-N074 · Quick sum: Tier One capital is four hundred twenty crore rupees at eighty-four per dollar. Press four two zero, times ten, divide by eighty-four.
+N074 · Quick sum: Tier One capital is four hundred twenty crore rupees at eighty-four per dollar. One crore equals ten million, so press four two zero, times ten, divide by eighty-four.
 > 1 S: calculator pad "Tier I ₹420 cr · ₹84/USD" · H: 8 s
 
 N075 · Fifty million dollars. That beats ten million, so fifty million is the ceiling.
@@ -287,10 +287,10 @@ N084 · The routes in a line: F-A-R has no cap, corporate bonds use the Single A
 N085 · Last, the benchmarks. Which route do F-P-Is now use for corporate bonds?
 > 1 S: chapter title "4 · Benchmarks" · 2 C: recall "FPI route for corporate bonds?" · H: 3 s
 
-N086 · The Single Access Route. Now, older textbooks still mention LIBOR as if banks price loans off it today.
+N086 · The Single Access Route. Now, older textbooks still mention LIBOR — the London Interbank Offered Rate — as if banks price loans off it today.
 > 1 N: "Single Access Route ✓" · M: node "Money market: benchmarks"
 
-N087 · LIBOR is permanently gone. Panel dollar LIBOR and MIFOR ceased after thirty June 2023; synthetic dollar LIBOR ended thirty September 2024.
+N087 · LIBOR is permanently gone. Panel dollar LIBOR and MIFOR — the Mumbai Interbank Forward Outright Rate — ceased after thirty June 2023; synthetic dollar LIBOR ended thirty September 2024.
 > 1 C: trap card "Old: USD LIBOR & MIFOR" vs "Gone: 30 Jun 2023 / 30 Sep 2024" [F32]
 
 N088 · Five overnight Alternative Reference Rates replaced it. S-O-F-R anchors dollars, secured by Treasury repo, run by the New York Fed.
@@ -305,7 +305,7 @@ N090 · In India, F-B-I-L Modified MIFOR replaced MIFOR, combining compounded Ad
 N091 · F-B-I-L is regulated under RBI's 2023 Financial Benchmark Administrators Directions, requiring five crore net worth for significant benchmarks.
 > 1 N: "FBIL · FBA Directions 2023 · ₹5 cr net worth (significant)" [F35]
 
-N092 · F-B-I-L administers all six Significant Benchmarks: Overnight MIBOR, Dollar-Rupee Reference Rate, T-Bill, G-Sec valuation, S-D-L valuation, and Modified MIFOR.
+N092 · F-B-I-L administers all six Significant Benchmarks: Overnight MIBOR, Dollar-Rupee Reference Rate, T-Bill, G-Sec valuation, State Development Loan or S-D-L valuation, and Modified MIFOR.
 > 1 C: "6 Significant Benchmarks: MIBOR · USD/INR · T-Bill · G-Sec · SDL · MMIFOR" [F36]
 
 N092a · Old books name FIMMDA here. FIMMDA is a market body; F-B-I-L administers the benchmarks.
@@ -320,7 +320,7 @@ N094 · From four August 2025, Overnight MIBOR also shifted to a three-hour morn
 N095 · Last myth check: some say MIBOR is usable only by interbank participants. True or false?
 > 1 C: myth check "MIBOR interbank-only: true or false?" · H: 3 s
 
-N096 · False. Under RBI's 2025 Rupee Interest Rate Derivatives Directions, mutual funds, N-B-F-Cs, insurers, corporates, and non-residents use MIBOR-O-I-S.
+N096 · False. Under RBI's 2025 Rupee Interest Rate Derivatives Directions, mutual funds, N-B-F-Cs, insurers, corporates, and non-residents use MIBOR Overnight Index Swaps, MIBOR-O-I-S.
 > 1 N: "FALSE: non-banks use MIBOR-OIS ✓" [F38]
 
 N097 · Benchmarks, tested. One: which U-S dollar benchmark replaced LIBOR, and is it secured or unsecured?
@@ -347,7 +347,7 @@ N103 · Highest bids, paying their own rate. Three: who bears exchange-rate risk
 N104 · The overseas A-D-R holder, because the underlying shares are in rupees.
 > 1 N: "Overseas holder ✓"
 
-N105 · Look at the blank money-market branch now. From memory, name the four nodes we added tonight.
+N105 · Four topics joined the money-market branch today. Recall them before the recap.
 > 1 S: Mind Map C with 4 blank slots on Money Market branch · H: 5 s
 
 N106 · Corridor, liquidity framework, global links, and benchmarks. You can now place every R-B-I window, F-P-I route and benchmark on the map.

@@ -23,7 +23,7 @@ N001 · [warmly] Hello everyone, and welcome to the trading floor. Today we begi
 N002 · Two questions from earlier lessons to start.
 > 1 S: warm-up desk icon + 8-function calculator icon
 
-N003 · From liquidity risk in our previous module: which function inside a bank controls the stock of H-Q-L-A?
+N003 · From liquidity risk in our previous module: which function inside a bank controls the stock of H-Q-L-A, High-Quality Liquid Assets?
 > 1 S: recall card "Who controls the HQLA stock?" · H: 3 s
 
 N004 · The treasury's liquidity function, so liquid assets can be sold at once in stress.
@@ -68,7 +68,7 @@ N016 · Treasury only parks spare cash left over by branches? Let us break that 
 N017 · Under current R-B-I rules, integrated treasury runs five active functions across the whole balance sheet.
 > 1 B: strike "Only parks spare cash" · 2 N: "5 Core Functions" [F3–F7]
 
-N018 · Function one is statutory reserves: maintaining C-R-R at three percent of N-D-T-L, earning zero interest from R-B-I.
+N018 · Function one is statutory reserves: maintaining C-R-R at three percent of N-D-T-L — Net Demand and Time Liabilities — earning zero interest from R-B-I.
 > 1 N: "1. Reserves: CRR 3.0% NDTL (0% interest)" [F3]
 
 N019 · Watch the dates. From mid-October twenty twenty-six the daily minimum was ninety-nine percent of required C-R-R.
@@ -80,7 +80,7 @@ N019a · From the first of December twenty twenty-six, R-B-I put it back to nine
 N020 · Alongside C-R-R, treasury maintains S-L-R at eighteen percent of N-D-T-L in cash, bullion, or unencumbered approved government securities.
 > 1 N: "SLR 18% NDTL (cash / gold / approved G-secs)" [F3]
 
-N021 · Function two is global liquidity, A-L-M, and transfer pricing: the treasury head sits on A-L-C-O and prices internal funds.
+N021 · Function two is global liquidity, Asset-Liability Management or A-L-M, and transfer pricing: the treasury head sits on the Asset-Liability Committee, A-L-C-O, and prices internal funds.
 > 1 N: "2. Liquidity, ALM & internal transfer pricing (ALCO)" [F4]
 
 N022 · Function three is merchant and advisory service: quoting customer hedges and, in most banks, confirming foreign-currency funds before branches sanction a loan.
@@ -89,7 +89,7 @@ N022 · Function three is merchant and advisory service: quoting customer hedges
 N023 · Why must treasury clear a foreign-currency loan first? Because treasury verifies both availability and cost of foreign-currency funds.
 > 1 C: "FC loan check: availability + cost of FC funds" [F5]
 
-N024 · Function four is investment and trading across H-T-M, A-F-S, and F-V-T-P-L, including the daily-valued H-F-T trading book.
+N024 · Function four is investment and trading across Held to Maturity or H-T-M, Available for Sale or A-F-S, and Fair Value Through Profit and Loss, F-V-T-P-L, including the daily-valued Held for Trading, H-F-T, book.
 > 1 N: "4. Investments (HTM / AFS / FVTPL-HFT) & FX trading" [F6]
 
 N025 · Function five is risk management: hedging the bank's own balance-sheet interest-rate and currency risks with permitted derivatives.
@@ -140,7 +140,7 @@ N038 · First, low credit risk, because counterparties are sovereigns, regulated
 N039 · Second, high leverage via money markets and swaps; third, low cost with few dealers and no branches; fourth, huge volume over thin margins.
 > 1 N: "2. Leverage · 3. Low operating cost (no branches) · 4. Volume over thin margins" [F14]
 
-N041 · Treasury income comes from four bars: merchant spread, money-market deployment, investment coupons and dividends, and trading or arbitrage gains.
+N041 · Treasury income comes from four sources: merchant spread, money-market deployment, investment coupons and dividends, and trading or arbitrage gains.
 > 1 S: four income bars "Merchant · Money Market · Investments · Trading/Arbitrage" [F15]
 
 N042 · Watch two classic traps here. First, are strategic stakes in a bank's subsidiaries held for short-term trading profit?
@@ -156,7 +156,7 @@ N045 · No. R-B-I prohibits short positions except in permitted derivatives and 
 > 1 B: box "No equity short-selling (only G-secs & permitted derivatives)" [F10, F11]
 
 N046 · Note one more update: R-B-I discontinued the Investment Fluctuation Reserve from eighteen May twenty twenty-six.
-> 1 C: update card "IFR discontinued w.e.f. 18 May 2026" [F12]
+> 1 C: update card "IFR discontinued w.e.f. 18 May 2026" [F12] · H: 3 s
 
 N047 · Now pick up your calculator for covered interest arbitrage, our one worked sum in this class.
 > 1 S: calculator board "Covered Interest Arbitrage (illustrative)" [F17]
@@ -170,13 +170,13 @@ N049 · It invests the rupees for six months at seven percent per annum, and buy
 N049a · Convert at spot first: one million times eighty-four gives eight crore forty lakh rupees.
 > 1 S: keys "1000000 × 84 = 84,000,000" [F17]
 
-N050 · Step one, dollar repayment: halve four percent to two percent. Key one million times one point zero two equals.
+N050 · Step one, dollar repayment: halve four percent to two percent. Key one million times one point zero two equals one million twenty thousand dollars.
 > 1 N: "1000000 × 1.02 = USD 1,020,000" [F17]
 
 N051 · Step two, rupee maturity: eight crore forty lakh times one point zero three five equals eight crore sixty-nine lakh forty thousand.
 > 1 N: "84,000,000 × 1.035 = ₹8,69,40,000" [F17]
 
-N052 · Step three, convert back at eighty-four eighty: divide that rupee maturity by eighty-four point eight.
+N052 · Step three, convert back at eighty-four eighty: divide that rupee maturity by eighty-four point eight, giving one million twenty-five thousand two hundred thirty-five dollars.
 > 1 N: "86940000 ÷ 84.8 = USD 1,025,235.85" [F17]
 
 N053 · Subtract one million twenty thousand owed: net arbitrage profit is five thousand two hundred thirty-five dollars, or four lakh forty-four thousand rupees.
@@ -185,7 +185,7 @@ N053 · Subtract one million twenty thousand owed: net arbitrage profit is five 
 N054 · The commonest mistake is forgetting to halve the annual rates for six months; always match rate to tenor first.
 > 1 C: error card "Trap: using 4% & 7% instead of 2% & 3.5%"
 
-N055 · Fade one step: at parity, eighty-four times one point zero three five, divided by one point zero two, gives eighty-five point two three five three.
+N055 · Now test parity: eighty-four times one point zero three five, divided by one point zero two, gives eighty-five point two three five three.
 > 1 N: "Parity Fwd = 84 × 1.035 ÷ 1.02 = ₹85.2353" · H: 5 s [F18]
 
 N056 · Dividing rupee maturity by eighty-five point two three five three leaves zero profit. That is why arbitrage vanishes between freely convertible currencies.
@@ -266,7 +266,7 @@ N080 · One global limit: a bank's overseas foreign-currency borrowing is capped
 N080a · Older books say fifty percent of Tier One. Today fifty percent is not the cap; it is where extra conditions start.
 > 1 C: trap card "cap = 50 % of Tier I ✗ · cap = 100 % of unimpaired Tier I or USD 10 m, whichever higher ✓ · 50 % = where extra conditions start · inside the cap: Nostro ODs not adjusted within 5 days" [F30, F31] · book check S5
 
-N081 · Above fifty percent of Tier One, banks need a Board policy, twelve percent C-R-A-R, and three-year maturity; export-credit loans sit outside.
+N081 · Above fifty percent of Tier One, banks need a Board policy, twelve percent C-R-A-R — Capital to Risk-weighted Assets Ratio — and three-year maturity; export-credit loans sit outside.
 > 1 N: ">50% Tier I: Board policy + 12% CRAR + 3-yr min · Export credit excluded" · M: add node "Globalisation" [F31, F32]
 
 N082 · Flows, tested. Question one: are overseas technical collaboration fees a capital-account or current-account flow?
@@ -332,7 +332,7 @@ N102 · Quick mixed check across today's traps: a bank remits royalty abroad and
 N103 · The short sale. Royalty is a current-account remittance; short sales are allowed only in Central Government securities and permitted derivatives.
 > 1 N: "Equity short sale = BARRED · Royalty = Current Account ✓" [F10, F11, F25]
 
-N104 · Now look at the blank mind map for the desk. Name all five branches we built today from memory.
+N104 · Five branches went up today. Say each one before the recap.
 > 1 S: Mind Map C with 5 blank branches around "The Desk" · H: 5 s
 
 N105 · Integration, functions, profit centre, globalisation, and forex market.
