@@ -103,6 +103,11 @@ Never a new loose doc.
   "make seamless connection between both of you")**: `handoff.py visuals <ID> <round> --pr N` + the printed
   [GEMINI-HANDOFF] email; Gemini fixes and queues notify_claude; the studio worker comments on the PR; Claude pulls →
   gate → render on 18 runners → checks → next fix list by the same email, or the cut to the owner when it passes.
+  **Roles (owner, 2026-12-13: "make Gemini work as much as it can… review the video as an audience and make the fixes
+  itself… you are the middle man between Gemini and GitHub, and the quality checker; quality matters at last"):** Gemini
+  watches each cut as a viewer, writes and fixes the code; Claude runs `tools/gemini/visuals_round.py <ID> <round> --pr N`
+  (pull → gate → render → checks → 12-frame look sheet → fix list), adds its own quality points, sends the email at
+  once. The owner sees a cut only when the checks are clean, Gemini says PASS and Claude's own look agrees.
   **Drive token:** on 2026-12-13 the cloud env held only a bare access token (`ya29.…`, ~1 h, no refresh);
   `drive.sh` and `radar.sh` use it while it lives. Owner to paste the full rclone token JSON again (with refresh_token).
 - **HANDOFF (2026-12-08, second session; branch `ccr-bbf94300-kg7f3z`). Resume here.**

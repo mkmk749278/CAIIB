@@ -176,8 +176,9 @@ between both of you"). Do the whole task on your own, start to end; where you mu
 
 ## Task
 Open Drive folder CAIIB/_gemini/visuals/. Read VISUALS_START_HERE.md and do the **fix round** for lesson {lid}:
-start from `{lid}_current_code.txt`, change only what `{lid}_fixlist.md` asks (it comes from the checks Claude ran on
-the real render), run the rulebook self-check, and save the whole file as before:
+start from `{lid}_current_code.txt`. `{lid}_fixlist.md` first asks you to **watch the latest cut as an audience** (link
+inside) and fix everything a viewer would notice, then gives the machine checks Claude ran on that cut and Claude's own
+quality points. Fix all of it in the code yourself, run the rulebook self-check, and save the whole file as before:
 CAIIB/_inbox/gemini/{lid}/{lid}_visuals (plus a short `{lid}_visuals_report`: beats added per chapter, anything you
 could not do). If your sandbox can run code, check your file compiles before saving.
 

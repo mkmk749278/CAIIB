@@ -1,25 +1,30 @@
-# A00c fix list · round 2 (Claude, 2026-12-13, from the 720p cut r1 on GitHub runners)
+# A00c fix list · round 2 (from Claude, after the checks on r1)
 
-Start from `A00c_current_code.txt` (the checked file). Change only what this list asks. Keep every picture that is
-already there: the pictures are good; the problem is **pacing**: the board sits still while the voice moves on.
+## 1. Watch the cut first, as an audience (your main job this round)
+r1: https://drive.google.com/file/d/1IWqlZW90fVnXuiEo4SEDanaXOSYrGqO_/view
+Watch it start to end as a bank officer studying on a phone in the evening. Note every moment (time + what
+you saw) that a viewer would feel: board empty or still while the voice moves on; picture not matching the
+words; text too small, cut off, overlapping or crowded; something appearing late or too early (giving an
+answer before the pause); motion that distracts; a pause card missing in a pause; a wrong number, date or
+spelling on screen; a caption error; a dull stretch. Then fix each one in the code yourself.
+If you cannot open the video, say so in the report and work from the machine list below.
 
-## The checks on r1 (31:57)
-- hard cuts: 0 ✓
-- sentences where the picture did not move within 1.5 s of the sentence starting: **247 of 577** (target: under 30)
-- stretches of more than 6 s of voice over an unchanged picture: **74** (target: 0 outside planned pause countdowns)
-- frozen screen over 4 s (not a pause countdown): **8** at 02:12.6, 03:50.4, 08:56.1, 11:39.7, 18:03.0, 22:19.3, 25:36.3, 26:48.1
-- an empty board under whole sentences, e.g. N015 (2:12): only the chapter chip shows while the puzzle is asked.
+## 2. Claude's own look at r1
+- 2:12 (N015): only the chapter chip on screen while the puzzle is asked: show the puzzle itself.
+- 3:50 (N023): the coat and pocket 1 sit unchanged for the whole pocket list: reveal each pocket's card as it is named.
+- 26:48 (N143b): the FBIL board holds still for 6 s: mark the noon window and the "real deals" as spoken.
+- Pictures, colours and timelines are good: keep them.
 
-## How to fix (rulebook: a beat for every sentence)
-- Every sentence inside a line gets its own visible change when it starts: a new card, a word highlighted with `glow`,
-  a circle / underline drawn (`sk()`), an item added to a list, a number appearing. Use the word timings in
-  `A00c_lines.json.txt` (`words`: [word, frame offset in the line]) to place each beat on its first word (`W()` / `B()`).
-- Never leave the board empty while a question or puzzle is spoken: show the question itself, or its picture.
-- A long list read aloud (e.g. N023 pockets, N052 'some to pay… some to invest… some to protect') reveals one item
-  per spoken item, not all at once and not after the list ends.
-- Do not change the timeline, the words, any fact, number or caption text. Crossfades only, no hard cuts.
+## 3. Machine checks on r1
+- sentences where the picture did not move within 1.5 s: **247** (target under 30)
+- stretches over 6 s of voice with an unchanged picture: **74** (target 0)
+- smoothness: 1. dead silences > 0.8 s: 1 14:38.4 | 2. hard cuts (diff > 18.0): 0 | 3. frozen > 4 s: 8 02:12.6(5s) 03:50.4(5s) 08:56.1(5s) 11:39.7(5s) 18:03.0(5s) 22:19.3(4s) 25:36.3(4s) 26:48.1(6s) | inside planned pause countdowns (not failed): 5 | FAIL (9 issues)
 
-## Every sentence with no beat, by line (time in the video · first words)
+Every sentence gets its own visible change on its first word (`W()` / `B()` with the `words` timings);
+never an empty board under a question; list items appear one by one as spoken. Never change the timeline,
+words, facts, numbers or caption text. Crossfades only.
+
+### Sentences with no beat, by line
 
 - **N003**: 0:09.1 "Today, we finally start the subject.…"
 - **N004**: 0:13.7 "By the end, you'll be able to…"
@@ -141,82 +146,84 @@ already there: the pictures are good; the problem is **pacing**: the board sits 
 - **N169**: 31:41.0 "One question there trips up a lot…"; 31:47.0 "Is it the bank buying or the…"
 - **N170**: 31:51.5 "Take care of yourselves and come back…"
 
-## Stretches over 6 s with an unchanged picture (time · lines)
+### Still stretches over 6 s
 
-- 0:14.0–0:20.0 (N004→N004)
-- 0:25.0–0:37.0 (N005→N005)
-- 1:12.0–1:18.0 (N008→N009)
-- 1:44.0–1:50.0 (N013→N013)
-- 2:05.0–2:11.0 (N014→N014)
-- 2:54.0–3:00.0 (N018→N018)
-- 3:14.0–3:23.0 (N020→N020)
-- 3:25.0–3:32.0 (N020→N021)
-- 3:45.0–3:56.0 (N022→N023)
-- 3:58.0–4:23.0 (N023→N024)
-- 4:43.0–4:50.0 (N027→N027)
-- 5:02.0–5:10.0 (N029→N029)
-- 5:38.0–5:46.0 (N039→N039)
-- 5:59.0–6:05.0 (N041→N041)
-- 6:23.0–6:29.0 (N033→N033)
-- 6:32.0–6:41.0 (N033a→N033a)
-- 7:25.0–7:31.0 (N035→N035)
-- 7:45.0–7:52.0 (N045→N045)
-- 8:21.0–8:35.0 (N049→N049)
-- 8:37.0–8:54.0 (N049→N052)
-- 9:31.0–9:38.0 (N056→N056)
-- 9:34.0–9:51.0 (N056→N057)
-- 11:07.0–11:14.0 (N064→N066)
-- 11:17.0–11:24.0 (N066→N066)
-- 11:26.0–11:32.0 (N067→N067)
-- 11:40.0–11:46.0 (N068→N068)
-- 11:56.0–12:04.0 (N070→N070)
-- 12:32.0–12:42.0 (N076→N076)
-- 12:55.0–13:12.0 (N075→N075)
-- 13:15.0–13:24.0 (N075a→N075a)
-- 13:43.0–13:50.0 (N079a→N079a)
-- 14:56.0–15:05.0 (N085→N085)
-- 15:23.0–15:33.0 (N086→N087)
-- 16:10.0–16:17.0 (N097→N097)
-- 16:13.0–16:27.0 (N097→N098)
-- 16:23.0–16:33.0 (N098→N099)
-- 16:40.0–16:48.0 (N100→N100)
-- 17:30.0–17:38.0 (N106→N106)
-- 17:47.0–17:53.0 (N107→N107)
-- 17:49.0–17:58.0 (N107→N108)
-- 18:00.0–18:10.0 (N108→N108)
-- 18:13.0–18:28.0 (N108→N109)
-- 18:33.0–18:39.0 (N110→N110)
-- 20:12.0–20:27.0 (N112a→N112a)
-- 20:30.0–20:38.0 (N112a→N112b)
-- 20:40.0–20:49.0 (N112b→N112b)
-- 20:51.0–20:58.0 (N112b→N112c)
-- 21:01.0–21:07.0 (N112c→N112c)
-- 21:28.0–21:34.0 (N112d→N112d)
-- 22:02.0–22:10.0 (N123→N123)
-- 22:33.0–22:42.0 (N127→N127)
-- 22:58.0–23:08.0 (N130→N130)
-- 23:10.0–23:19.0 (N130→N130)
-- 23:15.0–23:34.0 (N130→N132)
-- 23:39.0–23:47.0 (N133→N133)
-- 24:05.0–24:23.0 (N136→N136)
-- 24:32.0–24:40.0 (N137→N137b)
-- 24:46.0–24:55.0 (N137b→N137b)
-- 24:58.0–25:05.0 (N137c→N137c)
-- 25:07.0–25:18.0 (N137c→N137c)
-- 25:21.0–25:29.0 (N137a→N137a)
-- 25:31.0–25:39.0 (N137a→N137a)
-- 26:46.0–26:53.0 (N143b→N143b)
-- 27:00.0–27:06.0 (N143c→N143c)
-- 27:52.0–28:01.0 (N152→N153)
-- 28:36.0–28:42.0 (N156→N156)
-- 29:09.0–29:15.0 (N158→N158)
-- 29:22.0–29:35.0 (N159→N159)
-- 29:38.0–29:47.0 (N160→N160)
-- 30:06.0–30:17.0 (N162→N162)
-- 30:24.0–30:36.0 (N163→N163)
-- 30:44.0–30:50.0 (N164→N164)
-- 30:58.0–31:08.0 (N165→N165)
-- 31:12.0–31:19.0 (N166→N166)
+- 0:14.0–0:20.0 (N004)
+- 0:25.0–0:37.0 (N005)
+- 1:12.0–1:18.0 (N008)
+- 1:44.0–1:50.0 (N013)
+- 2:05.0–2:11.0 (N014)
+- 2:54.0–3:00.0 (N018)
+- 3:14.0–3:23.0 (N020)
+- 3:25.0–3:32.0 (N020)
+- 3:45.0–3:56.0 (N022)
+- 3:58.0–4:23.0 (N023)
+- 4:43.0–4:50.0 (N027)
+- 5:02.0–5:10.0 (N029)
+- 5:38.0–5:46.0 (N039)
+- 5:59.0–6:05.0 (N041)
+- 6:23.0–6:29.0 (N033)
+- 6:32.0–6:41.0 (N033a)
+- 7:25.0–7:31.0 (N035)
+- 7:45.0–7:52.0 (N045)
+- 8:21.0–8:35.0 (N049)
+- 8:37.0–8:54.0 (N049)
+- 9:31.0–9:38.0 (N056)
+- 9:34.0–9:51.0 (N056)
+- 11:07.0–11:14.0 (N064)
+- 11:17.0–11:24.0 (N066)
+- 11:26.0–11:32.0 (N067)
+- 11:40.0–11:46.0 (N068)
+- 11:56.0–12:04.0 (N070)
+- 12:32.0–12:42.0 (N076)
+- 12:55.0–13:12.0 (N075)
+- 13:15.0–13:24.0 (N075a)
+- 13:43.0–13:50.0 (N079a)
+- 14:56.0–15:05.0 (N085)
+- 15:23.0–15:33.0 (N086)
+- 16:10.0–16:17.0 (N097)
+- 16:13.0–16:27.0 (N097)
+- 16:23.0–16:33.0 (N098)
+- 16:40.0–16:48.0 (N100)
+- 17:30.0–17:38.0 (N106)
+- 17:47.0–17:53.0 (N107)
+- 17:49.0–17:58.0 (N107)
+- 18:00.0–18:10.0 (N108)
+- 18:13.0–18:28.0 (N108)
+- 18:33.0–18:39.0 (N110)
+- 20:12.0–20:27.0 (N112a)
+- 20:30.0–20:38.0 (N112a)
+- 20:40.0–20:49.0 (N112b)
+- 20:51.0–20:58.0 (N112b)
+- 21:01.0–21:07.0 (N112c)
+- 21:28.0–21:34.0 (N112d)
+- 22:02.0–22:10.0 (N123)
+- 22:33.0–22:42.0 (N127)
+- 22:58.0–23:08.0 (N130)
+- 23:10.0–23:19.0 (N130)
+- 23:15.0–23:34.0 (N130)
+- 23:39.0–23:47.0 (N133)
+- 24:05.0–24:23.0 (N136)
+- 24:32.0–24:40.0 (N137)
+- 24:46.0–24:55.0 (N137b)
+- 24:58.0–25:05.0 (N137c)
+- 25:07.0–25:18.0 (N137c)
+- 25:21.0–25:29.0 (N137a)
+- 25:31.0–25:39.0 (N137a)
+- 26:46.0–26:53.0 (N143b)
+- 27:00.0–27:06.0 (N143c)
+- 27:52.0–28:01.0 (N152)
+- 28:36.0–28:42.0 (N156)
+- 29:09.0–29:15.0 (N158)
+- 29:22.0–29:35.0 (N159)
+- 29:38.0–29:47.0 (N160)
+- 30:06.0–30:17.0 (N162)
+- 30:24.0–30:36.0 (N163)
+- 30:44.0–30:50.0 (N164)
+- 30:58.0–31:08.0 (N165)
+- 31:12.0–31:19.0 (N166)
 
-## Report back
-Save as before (`_inbox/gemini/A00c/A00c_visuals`) and say in the report how many beats you added per chapter.
+## 4. Report
+Save the whole file as `_inbox/gemini/A00c/A00c_visuals` and a short `A00c_visuals_report`: what you saw
+as a viewer, what you fixed, and your verdict: **FIXED** (you changed the code) or **PASS** (you watched it,
+found nothing a viewer would notice, and the machine list is empty). Then wake Claude as the request says.
