@@ -75,7 +75,23 @@ def look(lid, mp4, out):
     sheet.save(out / "look.png")
 
 
-def fixlist(lid, rnd, link, sync, smooth, gate_fail=None):
+def watch_parts(lid, rnd, mp4, out):
+    """Gemini's sandbox downloads at most 10 MB a file (2026-12-13): cut 3-minute 720p parts, each under 10 MB."""
+    w = out / "watch"
+    w.mkdir(exist_ok=True)
+    sh("ffmpeg", "-v", "error", "-y", "-i", str(mp4), "-vf", "scale=-2:720,fps=15", "-c:v", "libx264", "-crf", "26",
+       "-preset", "veryfast", "-maxrate", "700k", "-bufsize", "1400k", "-c:a", "aac", "-b:a", "48k", "-ac", "1",
+       "-f", "segment", "-segment_time", "180", "-reset_timestamps", "1", str(w / f"r{rnd}_part%02d.mp4"), timeout=1800)
+    folder = f"BFM/{lid}/renders/r{rnd}_watch"
+    links = []
+    for f in sorted(w.glob("*.mp4")):
+        mb = f.stat().st_size / 1e6
+        u = sh(DRIVE, "push", folder, str(f)).stdout.split()[-1]
+        links.append(f"- {f.name} ({mb:.1f} MB, from {int(f.stem[-2:]) * 3}:00): {u}")
+    return links
+
+
+def fixlist(lid, rnd, link, sync, smooth, gate_fail=None, parts=()):
     d = json.loads((ROOT / f"video/src/{lid.lower()}_lines.json").read_text())
     L = d["lines"]
 
@@ -98,7 +114,8 @@ def fixlist(lid, rnd, link, sync, smooth, gate_fail=None):
                 a = int(m.group(1)) * 60 + float(m.group(2))
                 stat.append(f"{m.group(1)}:{m.group(2)}–{m.group(3)}:{m.group(4)} ({line_at(a)})")
         o += [f"## 1. Watch the cut first, as an audience (your main job this round)",
-              f"r{rnd}: {link}",
+              f"r{rnd} full cut (too big for your sandbox): {link}",
+              "Watch-copies, 3 minutes each, every one under 10 MB, so you can download them all:", *parts, "",
               "Download the full cut and watch it in full motion, start to end, as a bank officer studying on a phone in the evening",
               "(then step frame by frame through any moment that looks off). Note every moment (time + what",
               "you saw) that a viewer would feel: board empty or still while the voice moves on; picture not matching the",
@@ -141,7 +158,7 @@ def main(a):
         print(g.stdout)
         if g.returncode:
             gate_fail = g.stdout
-    link, sync, smooth = "", "", ""
+    link, sync, smooth, parts = "", "", "", []
     if not gate_fail:
         sh("git", "add", f"video/src/{lid}.tsx")
         if sh("git", "diff", "--cached", "--quiet", check=False).returncode:
@@ -158,7 +175,8 @@ def main(a):
         link = sh(DRIVE, "link", f"BFM/{lid}/renders/r{rnd}_720p.mp4").stdout.split()[-1]
         sync, smooth = checks(lid, mp4, out)
         look(lid, mp4, out)
-    fl = fixlist(lid, rnd, link, sync, smooth, gate_fail)
+        parts = watch_parts(lid, rnd, mp4, out)
+    fl = fixlist(lid, rnd, link, sync, smooth, gate_fail, parts)
     (ROOT / f".cache/{lid}_fixlist.md").write_text(fl)
     (out / "fixlist.md").write_text(fl)
     print(f"\ncut: {link}\nsync: {sync.splitlines()[0] if sync else '-'}\nsmooth: {smooth.splitlines()[-1] if smooth else '-'}")
