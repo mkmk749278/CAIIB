@@ -1,7 +1,10 @@
 """Preflight: every render check, run on a cheap proxy BEFORE the real 720p render (owner, 2026-12-13: "test
 smoothness, overlaps and quality before render to optimise more").
 
-  python3 tools/video/preflight.py <COMP> [--step 1] [--keep]
+  nohup python3 tools/video/preflight.py <COMP> [--step 2] [--keep] > .cache/preflight/<COMP>.log 2>&1 &
+
+Speed on a 4-core session: about 2 min of rendering per minute of lesson for the proxy (10 fps, quarter size) plus
+the layer stills; run it detached (nohup) for a long lesson. Defaults: proxy every 3rd frame, layer frames every 2 s.
 
 1. proxy render (tools/video/proxy_render.mjs): quarter size, 15 fps, with sound; a few minutes on the session CPU
 2. smooth_audit.py on the proxy: dead silence, hard cuts, frozen screen
@@ -38,7 +41,7 @@ def run(name, cmd, cwd=ROOT, timeout=7200):
 
 def main(argv):
     comp = argv[0]
-    step = argv[argv.index("--step") + 1] if "--step" in argv else "1"
+    step = argv[argv.index("--step") + 1] if "--step" in argv else "2"
     out = ROOT / f".cache/preflight/{comp}"
     out.mkdir(parents=True, exist_ok=True)
     tl = str(tl_path(comp))
@@ -47,7 +50,7 @@ def main(argv):
     print(f"preflight {comp}", flush=True)
     results = []
     if "--keep" not in argv or not proxy.exists():
-        rc, log = run("proxy render", ["node", str(ROOT / "tools/video/proxy_render.mjs"), comp, str(proxy)], cwd=VID)
+        rc, log = run("proxy render", ["node", str(ROOT / "tools/video/proxy_render.mjs"), comp, str(proxy), "0.25", "3"], cwd=VID)
         if rc:
             print(log[-3000:])
             return 2
