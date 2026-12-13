@@ -64,7 +64,9 @@ The file is long (expect 700–1,200 lines). Write all of it; never leave "…" 
                       ("video/src/kit/look.tsx", "kit_look.txt"), ("video/src/kit/forex.tsx", "kit_forex.txt"),
                       ("video/src/kit/mindmap.tsx", "kit_mindmap.txt"),
                       ("video/src/kit/classroom.tsx", "kit_classroom.txt"), ("video/src/parts.tsx", "parts.txt"),
-                      ("video/src/theme.ts", "theme.txt")]:
+                      ("video/src/theme.ts", "theme.txt"),
+                      ("video/src/ThemeSample.tsx", "ThemeSample_reference.txt"),
+                      ("research/pedagogy/visuals_research.md", "visuals_research.md")]:
         shutil.copy(ROOT / src, OUT / name)
     cur = ROOT / f"video/src/{lid}.tsx"
     if cur.exists():  # a fix round: Gemini must start from the repo's checked file, which carries Claude's own fixes

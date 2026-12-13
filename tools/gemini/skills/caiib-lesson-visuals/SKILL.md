@@ -86,6 +86,28 @@ a word · `Scene a b` crossfading scene · `ChapterStrip` · `Notes`, `Captions`
 - Captions take the bottom: **nothing important below y 880**.
 - Pictures and cards between y 180 and 870. **Text sizes: see "Readable on a phone" below** (no text under 48 px).
 
+## Theme (owner, 2026-12-13: chose from 10 samples, `video/src/ThemeSample.tsx`, Drive `BFM/A00c/theme_samples/`)
+**Main = 5 · Midnight navy and gold. Secondary = 7 · Blueprint.** Both dark, kind to eyes in the evening.
+This section overrides every older colour rule in this file (the cream `Page`, `P.paper`, `P.ink` on paper): draw the
+page, cards and captions with these values in local components inside the lesson file.
+- **Main (navy & gold)**, every scene by default: page `#0E1A33`; text `#F8F4E9`; soft text `#B9C3D6`; cards `#16264A`
+  with a gold edge `#D4AF37`; caption bar `#07101F` with `#F8F4E9` text.
+- **Secondary (blueprint)** for "working" scenes: worked sums and key presses, timelines, diagrams of how money moves,
+  and the closing map: page `#0F3D6E` with a faint grid `#1A4B80`; text `#F0F7FF`; cards `#134A85` with `#F0F7FF`
+  edges; caption bar `#082A4D`. Switch with a slow crossfade (about 1 s) at a scene start, never mid-sentence.
+- **Highlight language (same in both themes, every lesson):**
+  - a rate or number: yellow digits `#F5C542` on a black board `#050A16` in `FT.mono`, like a bank's rate board;
+    digits roll when the rate changes;
+  - ₹ always `#2DD4BF` (teal), $ always `#7DB3FF` (blue); dates and days (T, T+1, spot) always `#7C3AED`
+    (purple) with white text;
+  - a question: a gold pill `#D4AF37` with a dark "?" disc, the question in 64 px, then the pause countdown;
+  - asked in a past exam: an orange rubber stamp `#F59E0B` "ASKED IN EXAM · <cycle>" that thumps in, ONLY where the
+    script says so (a real recalled question);
+  - trap: a solid red tag `#EF4444` "TRAP" with white text, and ✗;
+  - key term: a solid gold marker `#D4AF37` behind the word, dark text `#0E1A33` on it, drawn left to right as the word
+    is spoken;
+  - correct answer: green ✓ `#4ADE80`, always with the ✓ shape, used for nothing else.
+
 ## Readable on a phone (owner's viewer, 2026-12-13: "they need to look deep to understand letters on screen")
 Why and sources: `research/pedagogy/visuals_research.md`. A phone held sideways at about 34 cm shows the frame about
 69 mm tall: 1 mm = about 15.6 px of a 1080 frame. Reading slows once lowercase letters are under about 0.2° of view.
@@ -103,7 +125,7 @@ Why and sources: `research/pedagogy/visuals_research.md`. A phone held sideways 
   87 s). A camera move = a slow zoom (1.6–2.5× over about 1 s) into the detail being spoken: a move, not a cut.
 - **The pen is visible** while anything new is drawn.
 - **A recurring officer and customer with faces that react**, warm colours; fixed colours for ₹, $ and dates across the
-  course; text in dark ink on paper (contrast 4.5:1 or better); red / green / gold keep their single meanings.
+  course; text light on the dark page (contrast 4.5:1 or better); red / green / gold keep their single meanings.
 - **Each chapter opens with a question and ends with a visible payoff** (a stamp, a bounce, a face reacting).
 - **An exam stamp** where the lesson says a point was asked in past exams.
 - **Portrait check:** the key phrase of each scene at 96 px or more stays readable even if the phone is not turned.
