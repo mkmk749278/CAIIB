@@ -13,6 +13,7 @@ import {C07} from './C07';
 import c07tl from './c07_lines.json';
 import a00 from './a00_lines.json';
 import {S00} from './S00';
+import {ThemeSample} from './ThemeSample';
 import s00 from './s00_lines.json';
 
 const h = delayRender('fonts');
@@ -20,6 +21,7 @@ loadFonts().then(() => continueRender(h)).catch(() => continueRender(h));
 
 export const Root: React.FC = () => (
 	<>
+	<Composition id="ThemeSample" component={ThemeSample} durationInFrames={1} fps={30} width={1920} height={1080} defaultProps={{theme: 'A'}} />
 	<Composition id="A1" component={A1} durationInFrames={(lines as {durationInFrames: number}).durationInFrames} fps={30} width={1920} height={1080} />
 	<Composition id="Incoterms" component={Incoterms} durationInFrames={(inc as {durationInFrames: number}).durationInFrames} fps={30} width={1920} height={1080} />
 	<Composition id="A00" component={A00} durationInFrames={(a00 as {durationInFrames: number}).durationInFrames} fps={30} width={1920} height={1080} />
