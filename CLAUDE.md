@@ -99,8 +99,21 @@ Never a new loose doc.
   **r1 720p rendered on 18 runners (2026-12-13, ~3 min; Drive `BFM/A00c/renders/r1_720p.mp4`, 31:57)**: local preflight
   dropped (owner: 18 runners beat an hour of proxy rendering; render first, check the real cut). Checks: 0 hard cuts,
   but 247 / 577 sentences with no beat, 74 static stretches, 8 frozen > 4 s: fix list `A/A00/visuals_fixlist_r1.md`
-  pushed with the pack (`make_visuals_pack.py` now ships `.cache/<ID>_fixlist.md`). **Waiting on the owner:** tell
-  Gemini "Read VISUALS_START_HERE.md and do the fix round for lesson A00c"; then pull → gate → r2 render → checks.
+  pushed with the pack (`make_visuals_pack.py` now ships `.cache/<ID>_fixlist.md`). **Owner out of the loop (2026-12-13:
+  "make seamless connection between both of you")**: `handoff.py visuals <ID> <round> --pr N` + the printed
+  [GEMINI-HANDOFF] email; Gemini fixes and queues notify_claude; the studio worker comments on the PR; Claude pulls →
+  gate → render on 18 runners → checks → next fix list by the same email, or the cut to the owner when it passes.
+  **Roles (owner, 2026-12-13: "make Gemini work as much as it can… review the video as an audience and make the fixes
+  itself… you are the middle man between Gemini and GitHub, and the quality checker; quality matters at last"):** Gemini
+  watches each cut as a viewer, writes and fixes the code; Claude runs `tools/gemini/visuals_round.py <ID> <round> --pr N`
+  (pull → gate → render → checks → 12-frame look sheet → fix list), adds its own quality points, sends the email at
+  once. The owner sees a cut only when the checks are clean, Gemini says PASS and Claude's own look agrees.
+  **r7 720p PASSED (2026-12-13): owner to watch** (Drive `BFM/A00c/renders/r7_720p.mp4`,
+  https://drive.google.com/file/d/1zt2VmEa-7buYDzAnRmrExDP0RHKUF0td/view): rounds r1 → r7 (247 → 4 sentences with no
+  beat, 74 → 0 still stretches, 0 frozen, 0 hard cuts); Gemini watched r7 in full motion, PASS; Claude's look agrees
+  (three last edits by Claude: map leaf "econ · pipes · mood", no 1993 give-away in the N140 pause, "a common counter
+  trap"). After the owner's OK: the 1080p master (scale 1) on the runners. Never run `visuals_gate.py` after a hand
+  edit (it rewrites the tsx from the inbox copy).
   **Drive token:** on 2026-12-13 the cloud env held only a bare access token (`ya29.…`, ~1 h, no refresh);
   `drive.sh` and `radar.sh` use it while it lives. Owner to paste the full rclone token JSON again (with refresh_token).
 - **HANDOFF (2026-12-08, second session; branch `ccr-bbf94300-kg7f3z`). Resume here.**
