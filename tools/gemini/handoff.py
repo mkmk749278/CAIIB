@@ -17,6 +17,9 @@ through Termux in Be-Practical-with-Kishore; implement that here"). Same bus as 
   python3 tools/gemini/handoff.py visuals <ID> <round> --pr N    visuals fix round (2026-12-13): Gemini reads the pack +
       fix list in _gemini/visuals/, saves _inbox/gemini/<ID>/<ID>_visuals, wakes Claude; Claude renders on the runners,
       checks, and sends the next round: the owner only watches the cut that passes.
+  python3 tools/gemini/handoff.py task <NAME> <version> --file request.md --pr N   any other job (2026-12-13: the
+      recalled-questions hunt): the request file is sent as is, plus the wake-up step; Gemini answers with from_gemini*
+      in _gemini/handoff/<NAME>/; `pull <NAME> <version>` saves it to research/bfm/inbox/gemini_<NAME>_<version>.md.
 
 Gemini is a reviewer only (owner, 2026-12-08). Its notes are leads: we decide every fix ourselves.
 """
@@ -207,6 +210,24 @@ def visuals(lid, ver, pr):
     print(f"Repo: {REPO}\nLesson: {lid} ({ver})\nTask: visuals-fix\nHandoff File: {rurl}\n=== END ===")
 
 
+def task(name, ver, pr, file):
+    slug = name.lower()
+    req = Path(file).read_text(encoding="utf-8").replace("{now}", ist())
+    job = {"action": "notify_claude", "repo": REPO, "slug": slug, "task_type": "research",
+           "verdict": "DONE", "doc_url": "<Drive link of from_gemini>", "summary": "<one plain line>"}
+    if pr:
+        job["issue"] = int(pr)
+    req += WAKE.format(slug=slug, job=json.dumps(job))
+    with tempfile.TemporaryDirectory() as t:
+        rq = Path(t) / "to_gemini.md"
+        rq.write_text(req, encoding="utf-8")
+        rurl = drive("push", f"_gemini/handoff/{name}", str(rq)).split()[-1]
+    print(f"Pushed request: {rurl}\n")
+    print("=== WAKE-UP EMAIL (Gmail connector, to the owner's own Gmail, plain text) ===")
+    print(f"Subject: [GEMINI-HANDOFF] {REPO} {name} {ver} research")
+    print(f"Repo: {REPO}\nTask: {name} ({ver}) research\nHandoff File: {rurl}\n=== END ===")
+
+
 def pull(lid, ver):
     folder = f"_gemini/handoff/{lid}"
     items = json.loads(drive("rclone", "lsjson", "--files-only", f"gd:{folder}") or "[]")
@@ -228,7 +249,10 @@ def pull(lid, ver):
         text = got[0].read_text(encoding="utf-8", errors="replace").lstrip("﻿")
     if f.get("Size", 0) < 0 or got[0].suffix in (".md", ".txt") and f["Name"] == "from_gemini":  # Google Doc export
         text = "\n".join(re.sub(r"\\([-\\`*_{}\[\]()#+.!|>~=<])", r"\1", l).rstrip() for l in text.splitlines()) + "\n"
-    out = lesson_dir(lid) / f"gemini_listener_{ver}.md"
+    try:
+        out = lesson_dir(lid) / f"gemini_listener_{ver}.md"
+    except SystemExit:  # a research task, not a lesson
+        out = ROOT / f"research/bfm/inbox/gemini_{lid}_{ver}.md"
     out.write_text(text, encoding="utf-8")
     fm = {}
     for line in text.splitlines()[:25]:
@@ -242,7 +266,7 @@ def pull(lid, ver):
 
 
 def main(a):
-    if len(a) < 2 or a[0] not in ("push", "pull", "status", "visuals"):
+    if len(a) < 2 or a[0] not in ("push", "pull", "status", "visuals", "task"):
         sys.exit(__doc__)
     if a[0] == "status":
         print(drive("rclone", "lsf", "--format", "tsp", f"gd:_gemini/handoff/{a[1]}"))
@@ -253,6 +277,8 @@ def main(a):
         sys.exit(f"bad PR number {pr}")
     if a[0] == "visuals":
         return visuals(lid, ver, pr)
+    if a[0] == "task":
+        return task(lid, ver, pr, a[a.index("--file") + 1])
     push(lid, ver, pr) if a[0] == "push" else pull(lid, ver)
 
 
