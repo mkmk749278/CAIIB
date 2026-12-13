@@ -94,8 +94,9 @@ Never a new loose doc.
   `BFM/A00/voice_enhanced/part_N_fixed.wav` (+ words; the originals `part_N.wav` kept), the A00c mix in
   **`BFM/A00c/flow/mix.flac`** (not `BFM/A00/flow/`, which holds the old A00 r3 mix: render with lines = `BFM/A00c/flow`);
   local copy `video/public/audio/a00c/mix.flac` (pull it again in a new session). **Visuals pack pushed** to Drive
-  `_gemini/visuals/`. **Waiting on the owner:** tell Gemini "Read VISUALS_START_HERE.md and do it for lesson A00c"; then
-  `pull_inbox.py A00c` → `visuals_gate.py A00c --stills` → fix list → `preflight.py A00c` (nohup, ~1 h) → 720p render.
+  `_gemini/visuals/`. **Gemini v1 in (2026-12-13)**: `video/src/A00c.tsx` (1,786 lines, pulled by another session, one
+  quote fixed), gate PASS, 27 stills look right (stills sit 20 frames into a line, so half-drawn boards are normal).
+  Next: `preflight.py A00c` report → fixes → 720p render (render.yml, lines = `BFM/A00c/flow`) → owner.
   **Drive token:** on 2026-12-13 the cloud env held only a bare access token (`ya29.…`, ~1 h, no refresh);
   `drive.sh` and `radar.sh` use it while it lives. Owner to paste the full rclone token JSON again (with refresh_token).
 - **HANDOFF (2026-12-08, second session; branch `ccr-bbf94300-kg7f3z`). Resume here.**
