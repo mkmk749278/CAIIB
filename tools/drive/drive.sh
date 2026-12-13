@@ -36,6 +36,11 @@ def grab(k):
     m = re.search(k + r'"?\s*:\s*"?([^",}\s]+)', t)
     return m.group(1) if m else ""
 cid, sec = grab("client_id"), grab("client_secret")
+if t.startswith("ya29."):  # a bare access token (works about an hour, no renewal): use it as is
+    import datetime
+    exp = (datetime.datetime.now(datetime.timezone.utc).replace(tzinfo=None) + datetime.timedelta(minutes=50)).strftime("%Y-%m-%dT%H:%M:%SZ")
+    print(json.dumps({"access_token": t, "token_type": "Bearer", "expiry": exp})); print(cid); print(sec)
+    raise SystemExit(0)
 try:
     d = json.loads(t)
     d.pop("client_id", None); d.pop("client_secret", None)
