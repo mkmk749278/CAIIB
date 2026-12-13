@@ -1,5 +1,5 @@
-# C06 · "Duration, modified duration, and BPV" · CLASS EDITION (script c3, with cue sheet)
-* Status: **c2** (2026-12-06): review c1 fixes applied (warm-up answers C05 homework without giving it away; Meera's desk continues; per-rupee framing of Bond B; duration drivers; immunisation; PV01 cap deletion trimmed; new greeting / goodbye; hand-over to C07; numbers to two decimals). Re-review c2 ADOPT WITH FIXES (0 H · 1 M · 8 L), all fixed: **c3 LOCKED** (2026-12-06). **c3.1** (2026-12-07): template lines reworded for the owner's anti-sameness rule (lesson_spec "Natural, not a template"); 21 transition lines, no fact, number or line id changed.
+# C06 · "Duration, modified duration, and BPV" · CLASS EDITION (script c4, with cue sheet)
+* Status: **c4 locked (2026-12-13, batch 7)**: strict Gemini listen-and-adjust 7/7 → 9/9 (`gemini_edits_batch7.md`), every edit checked; content review `course/bfm/_batches/review_batch7.md` 0 H / 0 M / 1 L, fixed. Previous version kept as `script_class_c3.md`. Earlier: **c2** (2026-12-06): review c1 fixes applied (warm-up answers C05 homework without giving it away; Meera's desk continues; per-rupee framing of Bond B; duration drivers; immunisation; PV01 cap deletion trimmed; new greeting / goodbye; hand-over to C07; numbers to two decimals). Re-review c2 ADOPT WITH FIXES (0 H · 1 M · 8 L), all fixed: **c3 LOCKED** (2026-12-06). **c3.1** (2026-12-07): template lines reworded for the owner's anti-sameness rule (lesson_spec "Natural, not a template"); 21 transition lines, no fact, number or line id changed.
 * Plan: course/bfm/C/plans_C.md §C06 (C5.3 duration part; 4 chapters: Macaulay duration as balance point, Modified duration & % price change, BPV/PV01, Portfolio duration & 5-question case; v3 addition: RBI/2026-27/294 PV01 cap removal trap). Course order v4: C05 → C06 → C07.
 * Syllabus: C5.3 Risk measures: VaR and duration (duration, modified duration, BPV/PV01, portfolio duration; VaR part is in B09).
 * Facts: `research/bfm/facts/C5.3_C06.md`, rows cited as [F1]–[F30]. Sums: `numericals.md` (every sum solved two ways on the basic calculator). Practice: `practice.md`. Map nodes: `map_nodes.md`.
@@ -222,7 +222,7 @@ N063a · Older notes say R-B-I caps gross P-V-zero-one on rupee derivatives at z
 N064 · That cap was deleted on nineteen October twenty twenty-six. P-V-zero-one stays, but under the bank's Board-approved limits.
 > 1 N: "RBI/2026-27/294 (19 Oct 2026): para 37 deleted" [F18] · then 1 N: "Internal Board limits stay; 0.25% cap gone" [F16, F18]
 
-N066 · Try it on two desks. First: B-P-V twenty thousand and forty thousand. Rates rise ten basis points. Which loses more?
+N066 · Two quick ones. First: two desks have B-P-V of twenty thousand and forty thousand. Rates rise ten basis points. Which loses more?
 > 1 S: pause card "Ch 3 Check · Q1: Desk BPV ₹20,000 vs ₹40,000 · rates +10 bps → which loses more?" · H: 3 s
 
 N066a · Second: does R-B-I's zero point two five per cent P-V-zero-one cap apply on thirty-one December twenty twenty-six?

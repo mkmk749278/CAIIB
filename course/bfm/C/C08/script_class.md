@@ -1,5 +1,5 @@
-# C08 · "Derivatives 1: OTC vs exchange, forwards, futures, and IRFs" · CLASS EDITION (script g3, with cue sheet)
-* Status: **g3 (2026-12-08): Claude's rewrite on the base of Gemini's g2** (owner, 2026-12-08: "You do all the work; take
+# C08 · "Derivatives 1: OTC vs exchange, forwards, futures, and IRFs" · CLASS EDITION (script c4, with cue sheet)
+* Status: **c4 locked (2026-12-13, batch 7)**: strict Gemini listen-and-adjust 8/8 → 9/9 (`gemini_edits_batch7.md`), every edit checked; content review `course/bfm/_batches/review_batch7.md` 0 H / 0 M, ADOPT. Previous version kept as `script_class_c3_1.md`. Earlier: **g3 (2026-12-08): Claude's rewrite on the base of Gemini's g2** (owner, 2026-12-08: "You do all the work; take
   review from Gemini to refine it further only"). From g2 (`gemini_g2/`; content `review_g2.md` ADOPT WITH FIXES 0 H / 3 M;
   agent listener 6.5 / 5.5): M1 (a buyer-loses check instead of a repeat), M2 (every desk term with its plain meaning
   first), and the listener's structural points: Chapter 2's promise is kept (Imran's side-by-side opens Chapter 3), the

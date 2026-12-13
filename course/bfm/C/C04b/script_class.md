@@ -1,5 +1,5 @@
-# C04b · "How money and bonds actually move" · CLASS EDITION (script c3, with cue sheet)
-* Status: **c3** (2026-12-06): review c1 fixes applied (warm-up answers C04 homework at 90 %; T+1 answered; RTGS compensation at repo 6.00 %; PRB nominees; book date trap; new goodbye). Re-review c2 ADOPT (0 H · 0 M · 6 L), Lows fixed: **c3 LOCKED** (2026-12-06).
+# C04b · "How money and bonds actually move" · CLASS EDITION (script c4, with cue sheet)
+* Status: **c4 locked (2026-12-13, batch 7)**: strict Gemini listen-and-adjust 7/7 → 9/9 (`gemini_edits_batch7.md`), every edit checked; content review `course/bfm/_batches/review_batch7.md` 0 H / 0 M / 2 L, fixed. Previous version kept as `script_class_c3.md`. Earlier: **c3** (2026-12-06): review c1 fixes applied (warm-up answers C04 homework at 90 %; T+1 answered; RTGS compensation at repo 6.00 %; PRB nominees; book date trap; new goodbye). Re-review c2 ADOPT (0 H · 0 M · 6 L), Lows fixed: **c3 LOCKED** (2026-12-06).
 * Plan: course/bfm/C/plans_C.md §C04b (v4 split from C04: C4.3 Payment and settlement systems; v3 additions (1)–(4)). Course order v4: C04 → C04b → C05.
 * Syllabus: C4.3 (Payment and settlement systems: RTGS vs NEFT, INFINET/SFMS/SWIFT, NDS/NDS-OM, CCIL, FX-CLEAR, TREPS, DvP, STP, depositories, PSS Act 2007 and Payments Regulatory Board).
 * Facts: `research/bfm/facts/C4.3_C04b.md`, rows cited as [F1]–[F36]. Sums: C04b_numericals. Practice: C04b_practice.
@@ -137,7 +137,7 @@ N037 · Now the wires underneath those pipes. But first: why is an R-T-G-S payme
 N038 · Because settlement occurs directly in R-B-I's books. Good. Now, how do payment messages safely reach R-B-I from your branch?
 > 1 N: "RBI books ✓" · 2 S: secure tunnel connecting Bank A, Bank B, and RBI
 
-N039 · Over I-N-F-I-N-E-T, the Indian Financial Network. Write this down: INFINET is a private, high-speed Closed User Group M-P-L-S network for Indian banks.
+N039 · Over I-N-F-I-N-E-T, the Indian Financial Network. Write this down: INFINET is a private Closed User Group M-P-L-S network for Indian banks.
 > 1 C: card "INFINET = Indian Financial Network (Closed User Group MPLS network)" [F15] · 2 B: underline "Closed User Group"
 > 1 S: highway lane labelled "INFINET · MPLS · CUG" [F15]
 
@@ -321,7 +321,7 @@ N096a · Second: the walk-in customer with forty thousand rupees in cash?
 N097 · N-E-F-T, allowed up to fifty thousand rupees in cash. Third: a sixty crore corporate R-T-G-S needs what extra code?
 > 1 N: "2. NEFT cash (≤ ₹50,000) ✓" · H: 3 s
 
-N098 · A twenty-digit L-E-I, mandatory from fifty crore upward. Four pipes and rules carried today's payments.
+N098 · A twenty-digit L-E-I, mandatory from fifty crore upward. Today's payments ran on four things.
 > 1 N: "3. 20-digit LEI ✓" · 2 S: blank mind-map branch with 4 empty boxes
 
 N099 · Say all four aloud before I give them: the rupee pipes, the G-sec screen, the central guarantor, and the law.

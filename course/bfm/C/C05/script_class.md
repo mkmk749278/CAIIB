@@ -1,5 +1,5 @@
-# C05 · "Bonds: the family, price and yield" · CLASS EDITION (script c3, with cue sheet)
-* Status: **c2** (2026-12-06): review c1 fixes applied (warm-up answers C04b homework; Meera's desk continues from C04b; tenors 3–50 y; numbers spoken in words; FBIL-not-FIMMDA trap; new greeting / goodbye; hand-over to C06; IFR / SPPI left to C07). Re-review c2 ADOPT WITH FIXES (0 H · 1 M · 8 L), all fixed: **c3 LOCKED** (2026-12-06).
+# C05 · "Bonds: the family, price and yield" · CLASS EDITION (script c4, with cue sheet)
+* Status: **c4 locked (2026-12-13, batch 7)**: strict Gemini listen-and-adjust 7/7 → 9/9 (`gemini_edits_batch7.md`), every edit checked; content review `course/bfm/_batches/review_batch7.md` 0 H / 0 M / 2 L, fixed. Previous version kept as `script_class_c3.md`. Earlier: **c2** (2026-12-06): review c1 fixes applied (warm-up answers C04b homework; Meera's desk continues from C04b; tenors 3–50 y; numbers spoken in words; FBIL-not-FIMMDA trap; new greeting / goodbye; hand-over to C06; IFR / SPPI left to C07). Re-review c2 ADOPT WITH FIXES (0 H · 1 M · 8 L), all fixed: **c3 LOCKED** (2026-12-06).
 * Plan: course/bfm/C/plans_C.md §C05 (v3 depth pass: all 5 v3 additions folded into Chapter 1; 4 numericals + 1 your-turn sum). Course order v4: C04b → C05 → C06.
 * Syllabus: C2.3 (Securities market products — bond varieties, STRIPS, SLR vs non-SLR, primary auctions recall, demat-only holding, investment categories) and C5.3 groundwork (bond pricing, current yield, YTM approximation, clean vs dirty price, accrued interest, credit spread, yield curve shapes, bond risks).
 * Facts: `research/bfm/facts/C2.3-C5.3_C05.md`, rows cited as [F1]–[F37]. Sums: `numericals.md` (every sum solved two ways on the basic calculator). Practice: `practice.md`. Map nodes: `map_nodes.md`.
@@ -274,7 +274,7 @@ N089 · R-B-I's accounting rule: charge that seven lakh of broken-period interes
 N090 · Corporate bonds yield more than equivalent G-Secs; that extra gap is the credit spread for default and liquidity risk.
 > 1 N: "Credit Spread = Corporate Yield − Equivalent G-Sec Yield" [F32]
 
-N091 · Unquoted rated corporate bonds take at least fifty basis points over the G-sec yield. And G-sec valuation prices come from Financial Benchmarks India Limited, or F-BIL, not FIMMDA, the Fixed Income Money Market and Derivatives Association.
+N091 · Unquoted rated corporate bonds take at least fifty basis points over the G-sec yield. And G-sec valuation prices come from Financial Benchmarks India Limited, or F-BIL, not FIMMDA, the Fixed Income Money Market and Derivatives Association of India.
 > 1 N: "Unquoted rated corp bond: ≥ 50 bps over G-sec YTM (INV25 para 78) · G-sec / SDL valuation: FBIL since 31 Mar 2018 ✓ · 'FIMMDA publishes G-sec prices' ✗ (book, pre-2018)" [F32, F35]
 
 N092 · Clean and dirty, tested. First: which price is quoted on N-D-S-O-M, clean or dirty?
@@ -341,7 +341,7 @@ N110 · Above seven per cent for a discount bond, and thirty by three-sixty for 
 N111 · Three pillars held up today's bond class. Name each, and one rule under it, before we check.
 > 1 M: blank 6 o'clock branch of Mind Map C · H: 8 s
 
-N112 · Check your list: the seven bond varieties and S-L-R rules, present-value pricing on a calculator, and current yield, Y-T-M, dirty price, and the yield curve.
+N112 · Check your list: the seven bond varieties and S-L-R rules; present-value pricing and dirty price on a calculator; and current yield, Y-T-M and the yield curve.
 > 1 M: completed 6 o'clock branch (Bonds: Varieties, Price, Yield) [F1–F37]
 
 N113 · You can now sort the main treasury bonds, price cash flows on a basic calculator, and find current yield, Y-T-M and dirty price.

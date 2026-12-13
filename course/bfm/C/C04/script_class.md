@@ -1,5 +1,5 @@
-# C04 · "CRR, SLR, NDTL and monetary policy" · CLASS EDITION (script c3, with cue sheet)
-* Status: **c2** (2026-12-06): review c1 fixes applied (daily CRR 90 % from 1 Dec 2026; MPC 4 Dec 2026 rates; penal 9.25 / 11.25 %; case bonds inside time liabilities; warm-up answers C03 homework; new greeting). Re-review c2 ADOPT (2026-12-06); its 7 Lows applied: **c3 LOCKED**.
+# C04 · "CRR, SLR, NDTL and monetary policy" · CLASS EDITION (script c4, with cue sheet)
+* Status: **c4 locked (2026-12-13, batch 7)**: strict Gemini listen-and-adjust 7/7 → 9/9 (`gemini_edits_batch7.md`), every edit checked; content review `course/bfm/_batches/review_batch7.md` 0 H / 0 M / 2 L, fixed. Previous version kept as `script_class_c3.md`. Earlier: **c2** (2026-12-06): review c1 fixes applied (daily CRR 90 % from 1 Dec 2026; MPC 4 Dec 2026 rates; penal 9.25 / 11.25 %; case bonds inside time liabilities; warm-up answers C03 homework; new greeting). Re-review c2 ADOPT (2026-12-06); its 7 Lows applied: **c3 LOCKED**.
 * Plan: course/bfm/C/plans_C.md §C04 (v4 split: C04 = C4.1 — NDTL, exclusions, LTB exemption, CRR, SLR, daily minimum 90 % (99 % 16 Oct–30 Nov 2026 as a dated trap), new fortnight, penalties, MPC, M3, money multiplier, 5-part case; C4.3 payment & settlement systems moved to C04b; all 6 v3 depth additions covered). Course order v4: C03 → C04 → C04b.
 * Syllabus: C4.1 (Reserve assets: CRR and SLR).
 * Facts: C04_fact_sheet, rows cited as [F1]–[F38]. Sums: C04_numericals (verified two independent ways in Python Decimal). Practice: C04_practice. Map nodes: C04_map_nodes.
@@ -307,7 +307,7 @@ N089 · Its time liabilities include ₹2,500 crore of seven-year infra bonds, a
 N090 · Part 2: at 3%, required CRR is ₹1,200 crore, and the 90% daily floor is ₹1,080 crore, branch cash excluded.
 > 1 N: "Q2: CRR ₹1,200 cr · 90% daily floor ₹1,080 cr (branch cash OUT)" [F18, F20]
 
-N091 · Part 3: SLR at 18% is ₹7,200 crore. Now check which assets qualify toward that SLR requirement.
+N091 · Part 3: SLR at 18% is ₹7,200 crore. Your turn: pick the assets that qualify and add them up.
 > 1 S: asset list "Branch cash 150 · Excess CRR 30 · SDF 120 · Bullion 200 · Unenc G-secs 6,900 · Encumbered 400 · Dev-bank bonds 300" · H: 5 s
 
 N092 · Drop the ₹400 crore encumbered securities and ₹300 crore development-bank bonds. Eligible SLR totals ₹7,400 crore — a ₹200 crore surplus.
@@ -336,10 +336,10 @@ N098 · Branch cash and SDF balances count for SLR only, and corporate-bond repo
 N099 · Four parts made up today's Reserves map. Say them before the recap does.
 > 1 M: blank mind map branch "Reserves and payments" (4 empty boxes) · H: 5 s
 
-N100 · Slot one: NDTL with thirteen exclusions and the long-term bond formula. Slot two: CRR at 3% and 90% daily.
+N100 · Part one: NDTL with thirteen exclusions and the long-term bond formula. Part two: CRR at 3% and 90% daily.
 > 1 M: fill nodes 1 "NDTL" and 2 "CRR" [F1, F18, F20]
 
-N101 · Slot three: SLR at 18% across cash, bullion, and unencumbered sovereign securities. Slot four: MPC, policy corridor, M3, and the money multiplier.
+N101 · Part three: SLR at 18% across cash, bullion, and unencumbered sovereign securities. Part four: MPC, policy corridor, M3, and the money multiplier.
 > 1 M: fill nodes 3 "SLR" and 4 "MPC" [F22, F33–F37]
 
 N102 · You can now handle NDTL, CRR, SLR, penalties, and the MPC.
