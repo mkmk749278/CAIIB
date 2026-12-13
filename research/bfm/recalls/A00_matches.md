@@ -18,3 +18,11 @@ Recollections are candidates' memory, not IIBF papers: say "has come up in past 
 
 Not found in recalls (so no "asked" line; "the exam loves this" only if importance_map backs it): the FEMA definition
 s. 2(n), the three pockets, 1993 / LERMS / regime history, FBIL reference-rate times, PPP, Bretton Woods.
+
+## Termux captions check (2026-12-13)
+58 videos' captions fetched by the owner's phone (Drive `BFM/_downloads/recall_captions/`, timestamped text in
+`recall_captions_txt/`). Claude's own check of the Dec 2026 Shift 1 analysis (https://youtu.be/i0xcMQiQoOM, JAIIB CAIIB
+Wallah): forex numericals included a cross rate (GBP / USD to INR), a forward-points question and "one more margin"
+question, and the teacher tells the next shift that questions are framed around the direct quote with bid / ask.
+This supports the c15 lines N033a (direct / indirect, Dec 2026) and N063 (interbank + margin). Full extraction of all
+58 files: Gemini RECALLS r2 (`task_RECALLS_r2.md`).
