@@ -126,6 +126,20 @@ Never a new loose doc.
   on the best explainer visuals → a rulebook rewrite → A00c rebuilt as the pilot, owner judges before any other lesson.
   **Drive token:** on 2026-12-13 the cloud env held only a bare access token (`ya29.…`, ~1 h, no refresh);
   `drive.sh` and `radar.sh` use it while it lives. Owner to paste the full rclone token JSON again (with refresh_token).
+- **NOW (owner, 2026-12-13 night): visuals PAUSED; narration first, then voices, then visuals with a new setup.**
+  "This many times of loop is purely time and usage wastage; need to get visuals finalised in one or two renders; optimise
+  the set-up first." A00c stopped at r13 (Drive `BFM/A00c/renders/r13_720p.mp4`; theme 5 navy and gold + 7 Blueprint
+  locked, `size_check.py` gate, 0 sizes under 48 px, all machine checks clean; layout faults left in
+  `A/A00/visuals_fixlist_r14.md`, r14 cancelled). Order now: (1) **gather all recalls first** ("after having full data
+  then only content covering and finalising narration"): Gemini RECALLS r1 (535 rows), r2 (1,137 rows from 58 Termux
+  caption videos, `research/bfm/recalls/recalls_r2.csv`; spot-check 8 / 12 exact, rest seconds off), r3 (61 more videos,
+  2020–2024 and per module, pending); (2) **past-question pass on every lesson** (owner: "cover all previous questions
+  related to that lesson content and check our content really covers them"): map every recall to its lesson, check the
+  script teaches each answer and fix gaps; narration style (owner's choice): "has come up in past exams" lines only at the
+  2–4 most-asked points, plus a short **past-exam round** near the end (recalled questions in our own words, pause,
+  answer); one content review per batch; (3) voice pages for all of A, C, D (D05–D07b, A07 included), **then Module B in
+  this session** (owner: B02–B10 unwritten, B11b–B14b unreviewed); (4) owner voices every lesson into Drive; (5) visuals
+  with an optimised setup (layout checks before any render) aiming at one or two renders a lesson.
 - **HANDOFF (2026-12-08, second session; branch `ccr-bbf94300-kg7f3z`). Resume here.**
   - **C07 c11.2 and C07b c8.1 LOCKED (2026-12-08).** Owner's Gemini: C07 c9 6 / 4.5 → c11.1 7 / 6; C07b c5 6 / 5 → c7.1
     6 / 5 ("each fact with its own bucket"). Owner chose exam cards (lesson_spec "Heard, not read"), then "fold C07b, then
