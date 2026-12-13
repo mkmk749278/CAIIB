@@ -1,5 +1,5 @@
-# C02 · "The money-market ladder" · CLASS EDITION (script c3, with cue sheet)
-* Status: **c3 locked**, 2026-12-06: re-review `review_c2.md` ADOPT WITH FIXES (0 H, 2 M, 3 L), all applied (warm-up answers the C01b homework; numericals date; map; headers); no further round. **c2**, 2026-12-06: review `review_c1.md` ADOPT WITH FIXES (2 H, 6 M, 9 L) applied: Chapter 1 rewritten to the RBI (Call, Notice and Term Money Markets) Directions, 2026 (30 Nov 2026); bill rediscounting re-based on Credit Facilities Directions para 154; re-review c2 pending. Earlier: **c1 GEMINI DRAFT, gate PASS (after Gemini cut it from about 3,300 words), full review pending** (owner, 2026-11-24: "save as drafts, check later"). Not locked: do not voice until reviewed.
+# C02 · "The money-market ladder" · CLASS EDITION (script c4, with cue sheet)
+* Status: **c4 locked (2026-12-13, batch 6)**: strict Gemini listen-and-adjust 7/8 → 9/9 (`gemini_edits_batch6.md`), every edit checked; content review `course/bfm/_batches/review_batch6.md` 0 H / 1 M, fixed (N049 participants vs excluded). Previous version kept as `script_class_c3.md`. Earlier: **c3 locked**, 2026-12-06: re-review `review_c2.md` ADOPT WITH FIXES (0 H, 2 M, 3 L), all applied (warm-up answers the C01b homework; numericals date; map; headers); no further round. **c2**, 2026-12-06: review `review_c1.md` ADOPT WITH FIXES (2 H, 6 M, 9 L) applied: Chapter 1 rewritten to the RBI (Call, Notice and Term Money Markets) Directions, 2026 (30 Nov 2026); bill rediscounting re-based on Credit Facilities Directions para 154; re-review c2 pending. Earlier: **c1 GEMINI DRAFT, gate PASS (after Gemini cut it from about 3,300 words), full review pending** (owner, 2026-11-24: "save as drafts, check later"). Not locked: do not voice until reviewed.
 * Plan: course/bfm/C/plans_C.md §C02 (v4 split: C02 = C2.2 money-market instruments; C02b = C4.2 LAF corridor & C2.4 domestic vs global; C03 = T-Bill/CMB auctions & yield sums; v3 additions: CP/CD fine print, call-money prudential limits, repo fine print, OMO line, bill rediscounting).
 * Syllabus: C2.2 (Money market products: Call, Notice, Term Money; Market Repo & TREPS; Commercial Paper; Certificate of Deposit; Bill Rediscounting Scheme; OMO link).
 * Facts: C02_fact_sheet, rows cited as [F1]–[F45]. Sums: C02_numericals. Practice: C02_practice.
@@ -86,7 +86,7 @@ N023b · And N-B-F-Cs may borrow in Term Money up to two hundred per cent of N-O
 > 1 N: "NBFCs incl. HFCs (Term): ≤ 200 % of NOF · AIFIs: Board limits within DoR norms" [F9]
 
 N024 · What about lending? R-B-I sets no fixed lending percentage; each Board sets limits within exposure norms.
-> 1 N: "Lending: Board-approved within DoR exposure norms" [F10]
+> 1 N: "Lending: Board-approved within DoR exposure norms" [F10] · H: 3 s
 
 N025 · Calculator check, worked in full. A Regional Rural Bank holds capital funds of eight hundred crore rupees.
 > 1 S: calculator panel "RRB capital funds = ₹800 cr (illustrative)" [F6]
@@ -106,7 +106,7 @@ N029 · Your turn. A standalone Primary Dealer has Net Owned Fund of four hundre
 N030 · Nine hundred crore. Four hundred times two twenty-five per cent, or times two point two five.
 > 1 S: keys "400 × 225 % = 900" · 2 N: "₹900 cr ✓"
 
-N031 · Three quick rules close chapter one. Deals not done on N-D-S Call are reported there within fifteen minutes.
+N031 · Three quick rules close chapter one. Deals not done on N-D-S Call — the Negotiated Dealing System for Call Money — are reported there within fifteen minutes.
 > 1 N: "NDS-CALL membership for all · OTC deals reported ≤ 15 min" [F13]
 
 N032 · Deals rarely cancel. Notice or Term deals may end early at an agreed price; Term only after fourteen days.
@@ -144,7 +144,7 @@ N041 · Under Section forty-five U of the RBI Act, a repo is borrowing by sellin
 N042 · The buy-back price includes interest. Mirror rule: one side's repo is always the counterparty's reverse repo, which is lending.
 > 1 N: "Borrower = Repo · Lender = Reverse Repo" [F18]
 
-N043 · Market repos follow RBI's November twenty-twenty-five Repo Directions, excluding RBI's L-A-F and M-S-F windows.
+N043 · Market repos follow RBI's November twenty-twenty-five Repo Directions, excluding RBI's Liquidity Adjustment Facility, L-A-F, and Marginal Standing Facility, M-S-F, windows.
 > 1 N: "Repo MD 2025 (11 Nov 2025) · excl. LAF/MSF" [F19]
 
 N044 · Tenor is one day to one year. First leg settles on T plus zero or T plus one, always Delivery versus Payment.
@@ -162,7 +162,7 @@ N047 · Watch the big repo trap. Can a bank borrow in repo by pledging listed bo
 N048 · Never. No participant may borrow against its own securities or a related entity's securities — holding, subsidiary, or associate.
 > 1 B: strike thought bubble · 2 C: rule card "Own / related-entity corporate bonds BARRED (para 3(1)(b))" [F21]
 
-N049 · Participants are regulated entities excluding individuals and H-U-Fs, listed corporates, and five A-I-F-Is, including NaBFID.
+N049 · Participants are regulated entities, listed corporates, and five A-I-F-Is, including NaBFID. Individuals and Hindu Undivided Families, or H-U-Fs, are kept out.
 > 1 N: "Regulated entities, listed corporates, 5 AIFIs (+NaBFID)" [F22]
 
 N050 · Calculator check. Deccan Bank pledges two hundred crore of Municipal Debt Securities at the two per cent minimum haircut.
@@ -183,7 +183,7 @@ N054 · Now meet TREPS: the Triparty Repo Dealing System. Here a third party man
 N055 · Clearcorp runs the screen, while C-C-I-L acts as Central Counterparty and Tri-Party Agent.
 > 1 S: triangle "Borrower ↔ CCIL (CCP + Agent) ↔ Lender" [F27]
 
-N056 · TREPS replaced the old C-B-L-O on five November twenty-eighteen, with a five-lakh minimum lot against eligible government securities.
+N056 · TREPS replaced the old C-B-L-O — Collateralised Borrowing and Lending Obligation — on five November twenty-eighteen, with a five-lakh minimum lot against eligible government securities.
 > 1 N: "TREPS replaced CBLO (5 Nov 2018) · min ₹5 lakh" [F28] · 2 M: node "Repo & TREPS"
 
 N057 · Repo, tested. One. Can a listed firm borrow in repo against its subsidiary's bonds?
@@ -233,7 +233,7 @@ N070 · That rule belonged to the superseded twenty-seventeen Directions. RBI dr
 N071 · Every C-P needs an Issuing and Paying Agent, or I-P-A, which must now be a Scheduled Commercial Bank.
 > 1 N: "IPA = Scheduled Commercial Bank (2024)" [F33]
 
-N072 · The issuer funds the I-P-A by three P-M, with no grace period; the I-P-A checks documents and reports on F-TRAC.
+N072 · The issuer funds the I-P-A by three P-M, with no grace period; the I-P-A checks documents and reports on F-TRAC, F-I-M-M-D-A's trade reporting platform.
 > 1 N: "IPA verifies · funds by 3 PM · no grace" [F33]
 
 N073 · Second twenty-twenty-four trap: C-P buyback. Old notes say thirty days; today buyback is allowed after seven days.
@@ -255,7 +255,7 @@ N079 · Your turn. Godavari Textiles issues forty crore of C-P. Maximum allocati
 > 1 S: data "CP ₹40 cr · 25% cap · lot ₹5 lakh" [F31, F36] · H: 15 s
 
 N080 · Ten crore, or two hundred lots. Forty times twenty-five per cent; one thousand lakh divided by five.
-> 1 S: keys "40 × 25 % = 10 · 1000 ÷ 5 = 200" · 2 N: "₹10 cr = 200 lots ✓"
+> 1 S: keys "40 × 25 % = 10 · 1000 ÷ 5 = 200" · 2 N: "₹10 cr = 200 lots ✓" · H: 3 s
 
 N081 · Now Certificates of Deposit. Only Scheduled Commercial Banks, Regional Rural Banks, and Small Finance Banks issue bank C-Ds.
 > 1 C: CD card "Banks: SCBs, RRBs, SFBs · AIFIs under 2025 MD" [F37]
@@ -336,7 +336,7 @@ N104 · Notice Money. Two. Which instrument needs a Scheduled Commercial Bank I-
 N105 · Commercial Paper. Three. Can an A-I-F-I buy back its own C-D before maturity?
 > 1 N: "Commercial Paper ✓" · 2 S: mixed check "Q3: AIFI CD buyback?" · H: 3 s
 
-N106 · No, only issuing banks may buy back C-Ds after seven days. Now fill the blank ladder from memory.
+N106 · No, only issuing banks may buy back C-Ds after seven days. Now recall every rung of the money-market ladder from memory.
 > 1 N: "No ✓" · 2 S: blank tenor ladder (6 rungs) · H: 5 s
 
 N107 · Call overnight, Notice two to fourteen, Term fifteen to a year, Repo and TREPS up to a year.

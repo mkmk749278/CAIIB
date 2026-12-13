@@ -1,5 +1,5 @@
-# C03 · "T-Bills, CMBs, CP and CD: auctions and the sums" · CLASS EDITION (script c1, with cue sheet)
-* Status: **c3 locked**, 2026-12-06: re-review `review_c2.md` ADOPT (0 H, 0 M, 4 L); Lows applied. **c2**, 2026-12-06: review `review_c1.md` ADOPT WITH FIXES (1 H, 5 M, 10 L) applied (CRR 90 % preview; warm-up answers C02b homework; CD loans voiced; greeting; N101; T-Bill calendar; traps); fact-sheet table rebuilt as a c2 section. Re-review c2 pending. Earlier: **c1 GEMINI DRAFT, gate PASS (after Gemini cut it from about 3,300 words), full review pending** (owner, 2026-11-24: "save as drafts, check later"). Not locked: do not voice until reviewed.
+# C03 · "T-Bills, CMBs, CP and CD: auctions and the sums" · CLASS EDITION (script c4, with cue sheet)
+* Status: **c4 locked (2026-12-13, batch 6)**: strict Gemini listen-and-adjust 7/7 → 9/9 (`gemini_edits_batch6.md`), every edit checked; content review `course/bfm/_batches/review_batch6.md` 0 H / 1 M, fixed (N089 cue 'Sum 4'); Claude moved Gemini's inline holds into the cues (quizzes hold 8 s). Previous version kept as `script_class_c3.md`. Earlier: **c3 locked**, 2026-12-06: re-review `review_c2.md` ADOPT (0 H, 0 M, 4 L); Lows applied. **c2**, 2026-12-06: review `review_c1.md` ADOPT WITH FIXES (1 H, 5 M, 10 L) applied (CRR 90 % preview; warm-up answers C02b homework; CD loans voiced; greeting; N101; T-Bill calendar; traps); fact-sheet table rebuilt as a c2 section. Re-review c2 pending. Earlier: **c1 GEMINI DRAFT, gate PASS (after Gemini cut it from about 3,300 words), full review pending** (owner, 2026-11-24: "save as drafts, check later"). Not locked: do not voice until reviewed.
 * Plan: course/bfm/C/plans_C.md §C03 (v3 depth pass; both v3 additions covered: C2.2 T-Bill auction/CMB features and C2.3 G-sec auction methods taught here once). Course order v4: C02b → C03 → C04.
 * Syllabus: C2.2 (Money market products — T-Bills, CMBs, CP & CD discount/yield sums and auction rules), C2.3 (Securities market products — G-sec auction methods, taught here once and recalled later in bond valuation).
 * Facts: C03_fact_sheet, rows cited as [F1]–[F30]. Sums: C03_numericals (verified two independent ways in Python Decimal). Practice: C03_practice.
@@ -106,7 +106,7 @@ N027 · Three quick ones on the bills. Pause and answer.
 > 1 S: Pause Check 1 card (3 questions)
 
 N028 · One: which three T-Bill tenors are auctioned? Two: minimum T-Bill bid? Three: are C-M-Bs S-L-R eligible?
-> 1 N: "Q1: Auction tenors? · Q2: Min bid? · Q3: CMB SLR-eligible?" · H: 6 s
+> 1 N: "Q1: Auction tenors? · Q2: Min bid? · Q3: CMB SLR-eligible?" · H: 8 s
 
 N029 · One: 91, 182, and 364 days, since 14-day bills are non-marketable. Two: ten thousand rupees, not twenty-five thousand.
 > 1 N: "A1: 91, 182, 364 days ✓ · A2: ₹10,000 ✓" [F3, F4, F6]
@@ -128,7 +128,7 @@ N033 · No, competitive only. Now look at the two lanes on R-B-I's E-Kuber aucti
 N034 · Competitive bidders — banks, Primary Dealers, mutual funds, insurers — quote exact prices or yields and may submit multiple bids.
 > 1 N: "Competitive = institutions · quote price/yield · multiple bids" [F14]
 
-N035 · Non-competitive retail investors without an S-G-L account bid for amount only, via an aggregator or R-B-I Retail Direct.
+N035 · Non-competitive retail investors without a Subsidiary General Ledger, S-G-L, account bid for amount only, via an aggregator or R-B-I Retail Direct.
 > 1 N: "Non-Competitive (NCB) = retail · amount only · 1 bid (min ₹10,000)" [F15]
 
 N036 · Retail Direct also offers a mobile app with U-P-I payment.
@@ -158,7 +158,7 @@ N043 · Now two auction pairs examiners mix up. First: yield-based versus price-
 N044 · A yield-based auction issues a new dated G-Sec, where the cut-off yield becomes the coupon rate.
 > 1 N: "Yield-based = NEW dated G-Sec (cut-off yield = coupon)" [F19]
 
-N045 · A price-based auction re-issues an existing G-Sec with a fixed coupon, and auctions all T-Bills. New F-R-Bs are spread-based.
+N045 · A price-based auction re-issues an existing G-Sec with a fixed coupon, and auctions all T-Bills. New Floating Rate Bonds, F-R-Bs, are spread-based.
 > 1 N: "Price-based = RE-ISSUE dated G-Sec & all T-Bills · New FRB = spread-based" [F19]
 
 N046 · Second pair: Uniform Price versus Multiple Price. In Uniform Price, every winning bidder pays the same cut-off price.
@@ -171,7 +171,7 @@ N048 · Write this down. Older classes still teach the July 2021 split where ben
 > 1 C: Trap card "OLD (Jul 2021): 2–14 yr G-Secs = Uniform Price" [F21]
 
 N049 · From 1 April 2024, R-B-I reversed that. All GoI market borrowing securities — dated G-Secs and T-Bills — use Multiple Price.
-> 1 C: Trap card right side "CURRENT (from 1 Apr 2024): ALL GoI borrowing = Multiple Price" · B: strike "Uniform Price" [F21]
+> 1 C: Trap card right side "CURRENT (from 1 Apr 2024): ALL GoI borrowing = Multiple Price" · B: strike "Uniform Price" [F21] · H: 3 s
 
 N050 · Quick auction sum. Cut-off on a 91-day T-Bill is ninety-eight forty, illustrative.
 > 1 S: auction sum box "Cut-off = ₹98.40 | Face Value = ₹10 cr each (illustrative)"
@@ -185,14 +185,14 @@ N052 · Under Multiple Price, Bank A pays nine point eight five crore; Bank B pa
 N053 · Under Uniform Price, both would pay nine point eight four crore. Overbidding costs real money in Multiple Price.
 > 1 N: "If Uniform: both pay ₹9.84 cr" [F20]
 
-N054 · Primary auctions settle T plus one directly in R-B-I books; C-C-I-L clears secondary trades on DvP-three.
+N054 · Primary auctions settle T plus one directly in R-B-I books; C-C-I-L clears secondary trades on Delivery versus Payment Three, DvP-three.
 > 1 N: "Primary: T+1 at RBI | Secondary: T+1 DvP-III via CCIL" [F13]
 
 N055 · Auctions, tested. Three quick questions.
 > 1 S: Pause Check 2 card (3 questions)
 
 N056 · One: what price do N-C-B bidders pay? Two: basis for a re-issued G-Sec? Three: method for 10-year G-Secs today?
-> 1 N: "Q1: NCB price? · Q2: Re-issue basis? · Q3: 10-yr G-Sec method?" · H: 6 s
+> 1 N: "Q1: NCB price? · Q2: Re-issue basis? · Q3: 10-yr G-Sec method?" · H: 8 s
 
 N057 · One: weighted average price or yield. Two: price-based, since the coupon is fixed.
 > 1 N: "A1: Weighted average ✓ · A2: Price-based ✓" [F18, F19]
@@ -235,7 +235,7 @@ N068 · Watch the traps: dividing by 100 gives 5.0137%, and using 360 days gives
 N069 · Now flip it: price equals 100 divided by one plus yield times days over 36,500.
 > 1 N: "Price = 100 ÷ [1 + (Y × D) ÷ 36500]" [F24]
 
-N070 · Sum two, faded — press alongside me. Target yield is 6.50% on a 182-day T-Bill, illustrative.
+N070 · Sum two — press alongside me. Target yield is 6.50% on a 182-day T-Bill, illustrative.
 > 1 N: "Sum 2 (182d, Y=6.50%): 6.50 × 182 ÷ 36500 = ?" · H: 5 s
 
 N071 · Press 6.50 times 182, divided by 36,500 — zero point zero three two four one one. Add one: 1.032411.
@@ -260,7 +260,7 @@ N077 · Two quick sums, no calculator needed.
 > 1 S: Pause Check 3 card (2 questions)
 
 N078 · One: if T-Bill price rises, does yield rise or fall? Two: in a leap year, what denominator do we still use?
-> 1 N: "Q1: Price ↑ → Yield? · Q2: Leap year denominator?" · H: 5 s
+> 1 N: "Q1: Price ↑ → Yield? · Q2: Leap year denominator?" · H: 8 s
 
 N079 · One: yield falls, because the discount shrinks on a larger base. Two: three sixty-five, because Actual over three sixty-five fixes the year.
 > 1 N: "A1: Yield falls ✓ · A2: 365 (fixed) ✓" [F22, F23]
@@ -295,10 +295,10 @@ N087a · And no bank may lend against a C-D, unless R-B-I permits.
 > 1 B: underline "no loans against CDs" [F30]
 
 N088 · All India Financial Institutions issue C-Ds for 1 to 3 years, and under November 2025 Directions cannot buy back their own C-Ds.
-> 1 B: box "AIFI CD: 1–3 yrs · Buyback PROHIBITED · No loans against any CD" [F30]
+> 1 B: box "AIFI CD: 1–3 yrs · Buyback PROHIBITED · No loans against any CD" [F30] · H: 3 s
 
-N089 · Sum five, worked. A company issues a 90-day C-P of ₹50 lakh face value at 7.30%, illustrative.
-> 1 S: Sum 5 box "90-day CP · FV = ₹50,00,000 · Y = 7.30% (illustrative)" [F24, F25]
+N089 · Sum four, worked. A company issues a 90-day C-P of ₹50 lakh face value at 7.30%, illustrative.
+> 1 S: Sum 4 box "90-day CP · FV = ₹50,00,000 · Y = 7.30% (illustrative)" [F24, F25]
 
 N090 · Press 7.30 times 90, divided by 36,500 — 0.018, exact. Add one: 1.018.
 > 1 N: "7.30 × 90 ÷ 36500 = 0.018 → 1 + 0.018 = 1.018" [F24]
@@ -313,7 +313,7 @@ N093 · Same calculator routine, no new formula. Two questions.
 > 1 S: Pause Check 4 card (2 questions)
 
 N094 · One: after how many days can a company buy back its C-P? Two: can an A-I-F-I buy back its C-D?
-> 1 N: "Q1: CP buyback after ___ days? · Q2: AIFI CD buyback?" · H: 5 s
+> 1 N: "Q1: CP buyback after ___ days? · Q2: AIFI CD buyback?" · H: 8 s
 
 N095 · One: after 7 days under the 2024 Direction, not 30. Two: no, A-I-F-I buyback is barred, though banks may buy back after 7 days.
 > 1 N: "A1: 7 days ✓ · A2: No (banks yes after 7d, AIFIs no) ✓" [F28, F30]
@@ -327,21 +327,21 @@ N097 · Mixed check across the whole class — three rapid questions.
 > 1 S: Mixed Check card (3 questions)
 
 N098 · One: which bill has no non-competitive window? Two: current GoI auction method? Three: can a bank lend against a C-D?
-> 1 N: "Q1: No NCB? · Q2: Current GoI method? · Q3: Loan against CD?" · H: 6 s
+> 1 N: "Q1: No NCB? · Q2: Current GoI method? · Q3: Loan against CD?" · H: 8 s
 
 N099 · One: Cash Management Bills. Two: Multiple Price since 1 April 2024. Three: no, loans against C-Ds are prohibited unless R-B-I permits.
 > 1 N: "A1: CMB ✓ · A2: Multiple Price ✓ · A3: No ✓" [F11, F21, F30]
 
-N100 · Close your notes. On our blank Money Market branch, name the two nodes we added and three facts under each.
+N100 · Close your notes. Name the two topics we added today, with three facts under each.
 > 1 M: blank Money Market branch (2 empty slots) · H: 5 s
 
-N101 · Reveal: T-Bill auction, with E-Kuber, Multiple Price, and five percent retail at weighted average. And T-Bill yield: Actual over three sixty-five, divided by price.
+N101 · Here they are: T-Bill auction, with E-Kuber, Multiple Price, and five percent retail at weighted average. And T-Bill yield: Actual over three sixty-five, divided by price.
 > 1 M: reveal "T-Bill auction" and "T-Bill yield" with key tags; card note "no non-competitive window for CMBs" [F11, F16, F18, F21, F22, F23]
 
 N102 · You can now decode any T-Bill or G-Sec auction and compute yield or price for T-Bills, C-M-Bs, C-Ps, and C-Ds.
 > 1 C: "You can now" checklist (C2.2, C2.3)
 
-N103 · Dated bond pricing, accrued interest, and Y-T-M come later in this module, where we will recall these auction rules once.
+N103 · Dated bond pricing, accrued interest, and Yield to Maturity, Y-T-M, come later in this module, where we will recall these auction rules once.
 > 1 N: "Scope: Dated bond YTM & accrued interest → later in Module C"
 
 N104 · Homework: a bank issues a 146-day C-D of ₹10 lakh at 7.50%, illustrative. Find price per hundred and proceeds.
