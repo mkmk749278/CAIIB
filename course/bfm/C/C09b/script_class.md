@@ -84,7 +84,7 @@ N025 · Before any deal, a retail user must be told the mid-market mark, the fai
 N026 · Non-retail users may also write covered options and take structured products; leveraged ones, as you saw last class, are barred for all.
 > 1 N: "Retail: plain vanilla; options bought only · Non-retail: + covered options, structured · leveraged derivatives: barred (RMIBD 2.2(ii)–(iii))" [F6]
 
-N027 · Insurers, mutual funds, pension funds and A-I-Fs deal only as far as their own regulators allow.
+N027 · Insurers, mutual funds, pension funds, and Alternative Investment Funds, or A-I-Fs, deal only as far as their own regulators allow.
 > 1 N: "Insurers / MFs / pension funds / AIFs: within their own regulator's permission (IRDAI, SEBI, PFRDA)" [F13]
 
 N028 · Credit default swaps on corporate bonds are allowed too, but never for individuals, and never on a related company.
@@ -131,7 +131,7 @@ N040 · Tabs three and four. Before them: can an individual take a credit defaul
 N041 · No. Market-makers can't offer credit default swaps or total return swaps to individuals.
 > 1 N: "Recall ✓ no CDS / TRS for individuals" [F14]
 
-N042 · Tab three: documents. To control legal risk, R-B-I expects standard contracts, such as the I-S-D-A Master Agreement.
+N042 · Tab three: documents. To control legal risk, R-B-I expects standard contracts, such as the Master Agreement of I-S-D-A, the International Swaps and Derivatives Association.
 > 1 S: tab 3 "Documents" · N: "Legal risk → standard documentation, e.g. ISDA Master Agreement (MM-OTC 6.6)" [F15]
 
 N043 · The I-S-D-A chain has three layers: the printed Master Agreement, the negotiated Schedule, and each trade's Confirmation.
@@ -152,16 +152,16 @@ N047 · That analogy stops at one trade: a Confirmation overrides the Schedule o
 N048 · Now tab four: three market bodies, FEDAI, FIMMDA and F-B-I-L.
 > 1 S: tab 4 "Market bodies" · N: "FEDAI · FIMMDA · FBIL"
 
-N049 · FEDAI, set up in nineteen fifty-eight, is the self-regulatory body of India's forex market and its authorised dealers.
+N049 · FEDAI — the Foreign Exchange Dealers' Association of India — set up in nineteen fifty-eight, is the self-regulatory body of India's forex market and its authorised dealers.
 > 1 N: "FEDAI (1958): forex SRO · rules for inter-bank & customer forex, broker accreditation" [F18]
 
-N050 · FIMMDA, for bonds, money markets and derivatives, came forty years later, in nineteen ninety-eight. Not fifty-eight.
+N050 · FIMMDA — the Fixed Income Money Market and Derivatives Association of India — for bonds, money markets and derivatives, came forty years later, in nineteen ninety-eight. Not fifty-eight.
 > 1 C: trap card "FEDAI = 1958 · FIMMDA = 1998 (4 May), not 1958" [F19]
 
 N051 · FIMMDA sets market conventions for bonds and rupee derivatives, and accredits brokers in those markets.
 > 1 N: "FIMMDA (1998): bond / money market / derivatives association · conventions, broker accreditation" [F19]
 
-N052 · F-B-I-L was set up in December twenty fourteen by FIMMDA, FEDAI and the Indian Banks' Association, to run benchmarks independently.
+N052 · F-B-I-L, Financial Benchmarks India Limited, was set up in December twenty fourteen by FIMMDA, FEDAI and the Indian Banks' Association, to run benchmarks independently.
 > 1 N: "FBIL (Dec 2014): FIMMDA + FEDAI + IBA · independent benchmark administrator" [F20]
 
 N053 · R-B-I regulates it, and its six significant benchmarks include Overnight MIBOR, Modified MIFOR and the dollar-rupee reference rate.
@@ -214,7 +214,7 @@ N066 · So Meera has to say no. What's still allowed is rolling a contract over 
 N067 · The same circular set the no-proof limit at five million dollars, not a hundred million, and added an undertaking against double hedging.
 > 1 C: trap card "Old USD 100 m ✗ → USD 5 m (10 Oct 2026): OTC across all ADs; exchanges, a separate limit across all exchanges · undertaking: not hedged with another AD · documents kept ≥ 2 years (A.P. (DIR) 25)" · B: strike "100 m" [F28, F29]
 
-N071 · Rupee non-deliverable contracts go only through banks' I-F-S-C units or standalone primary dealers.
+N071 · Rupee non-deliverable contracts go only through banks' International Financial Services Centre, or I-F-S-C, units or standalone primary dealers.
 > 1 N: "INR NDDCs: AD Cat-I banks with an IBU + SPDs (AD Cat-III) only (RMIBD 2.2(vi)) · banks' IBUs in offshore NDFs since 1 Jun 2020 (A.P. (DIR) 23, 27 Mar 2020)" [F23, F38]
 
 N072 · And since twelve October twenty twenty-six, non-residents may use them only for hedging.
@@ -224,7 +224,7 @@ N073 · Since twenty April twenty twenty-six, banks can't do rupee forex derivat
 > 1 N: "20 Apr 2026 (A.P. (DIR) 07): related-party bar, Ind AS 24 meaning (RMIBD 2.4(vii)(a))" [F24]
 
 N074 · Two exceptions: cancelling or rolling over existing deals, and back-to-back deals for unrelated non-resident users.
-> 1 N: "Exceptions: (1) cancel / roll over existing · (2) back-to-back with non-related non-resident users" [F24]
+> 1 N: "Exceptions: (1) cancel / roll over existing · (2) back-to-back with non-related non-resident users" [F24] · H: 2 s
 
 N075 · For reporting, a twenty-character Legal Entity Identifier is already compulsory for every non-individual's O-T-C deal.
 > 1 N: "LEI (20 characters): live for all non-individual OTC deals (G-secs, money market, FX, derivatives; non-derivative FX ≥ USD 1 m)" [F25]
@@ -242,7 +242,7 @@ N078 · And since twenty-two September, novation, handing a deal to a new counte
 > 1 N: "Novation (RBI/2026-27/263, 22 Sep 2026): transferor & transferee = market-makers · remaining party = user / market-maker / CCP · no user-to-user" [F35]
 
 N079 · It needs the remaining party's consent, the mark-to-market paid upfront, a three-way agreement, and a report to the trade repository.
-> 1 N: "Consent + MTM upfront + tripartite agreement + CCIL-TR" [F36]
+> 1 N: "Consent + MTM upfront + tripartite agreement + CCIL-TR" [F36] · H: 2 s
 
 N080 · Now write this down: the big numerical of this autumn, the Foreign Exchange Risk Reserve, or F-E-R-R.
 > 1 S: reserve jar at RBI labelled "FERR" [F30]
@@ -333,7 +333,7 @@ N105 · Three: on thirty-one December twenty twenty-six, is the Unique Transacti
 N106 · Not yet. It starts on one January twenty twenty-seven, while the Legal Entity Identifier is already live.
 > 1 N: "✓ Coming 1 Jan 2027 (LEI live)" [F25, F26]
 
-N107 · Blank branch on our map. Four seconds: name the two nodes we added today.
+N107 · Two new nodes joined the map in this class. Which two? Say them before I fill them in.
 > 1 M: blank branch on the Module C map · H: 4 s
 
 N108 · First, Derivatives: rules. User classes, the thirteen-month exemption, I-S-D-A precedence, and FEDAI, FIMMDA and F-B-I-L.

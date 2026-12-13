@@ -123,7 +123,7 @@ N035 · Now moneyness. But first: what is the maximum amount an option seller ca
 N036 · Only the premium received upfront. Now compare spot price against strike price — called moneyness.
 > 1 N: "Seller max gain = Premium ✓" [F4] · 2 S: scale "Spot (S) vs Strike (K)"
 
-N037 · Start with a call, the right to buy at K. When is a call immediately valuable?
+N037 · Start with a call, the right to buy at strike price K. When is a call immediately valuable?
 > 1 S: Call moneyness ladder · H: 3 s
 
 N038 · When spot exceeds strike. For a call: spot above strike is In-the-Money, equal is At-the-Money, below is Out-of-the-Money.
@@ -132,7 +132,7 @@ N038 · When spot exceeds strike. For a call: spot above strike is In-the-Money,
 N039 · Watch the classic exam trap. Many assume a put is also In-the-Money when spot exceeds strike.
 > 1 C: trap card "Wrong: Put ITM when S > K" [F10]
 
-N040 · Flip it. A put is the right to sell at K. Selling at five hundred when market is four eighty wins.
+N040 · Flip it. A put is the right to sell at strike price K. Selling at five hundred when market is four eighty wins.
 > 1 B: strike through wrong line · 2 N: "Put = right to SELL high" [F3, F10]
 
 N041 · So a put is the mirror: spot below strike is In-the-Money, equal is At-the-Money, above is Out-of-the-Money.
@@ -200,7 +200,7 @@ N063 · Now guard against the second big misconception: confusing gross payoff w
 N064 · Payoff ignores upfront premium. Buyer net profit is Payoff minus Premium; seller net profit is Premium minus Payoff.
 > 1 N: "Buyer Profit = Payoff − Premium · Seller Profit = Premium − Payoff" [F17] · 2 B: box formula
 
-N065 · Picture four hockey-stick lines: Long Call, Long Put, Short Call, and Short Put.
+N065 · Picture four hockey-stick payoff lines — Long means buyer, Short means seller: Long Call, Long Put, Short Call, and Short Put.
 > 1 S: 2×2 grid of four hockey-stick payoff diagrams [F18–F21]
 
 N066 · Long Call breaks even at strike plus premium; loss caps at premium, profit is unlimited.
@@ -236,7 +236,7 @@ N076 · Commonest error: stopping at twelve thousand rupees, which is gross payo
 N076a · That's the importer's hedge: a dollar call caps his rupee cost. An exporter does the mirror and buys a dollar put.
 > 1 C: card "Importer (pays USD) → buys USD call · Exporter (receives USD) → buys USD put · a USD put is also an INR call · upside kept, premium paid" [F2, F3, F23]
 
-N077 · Sum three, faded: a put on one hundred shares, strike five hundred, premium eighteen, expiry spot four sixty-five.
+N077 · Sum three, with fewer hints: a put on one hundred shares, strike five hundred, premium eighteen, expiry spot four sixty-five. Find the buyer's net profit.
 > 1 S: Sum 3 data card "Long Put (illustrative): 100 shares · K = ₹500 · Prem = ₹18 · S_T = ₹465" · H: 8 s
 
 N078 · Five hundred minus four sixty-five equals thirty-five payoff. Minus eighteen equals seventeen, times one hundred equals one thousand seven hundred rupees.
@@ -307,10 +307,10 @@ N098a · Net profit is five hundred rupees; the premium cushioned the drop down 
 N099 · Now one regulatory line from R-B-I: plain-vanilla versus structured options.
 > 1 C: compare card "Generic (plain-vanilla) vs structured derivatives (Market-makers in OTC Derivatives Directions 2021, 2.1(xxiii))" [F27]
 
-N100 · Plain-vanilla European calls and puts, and interest rate caps and floors, are generic. Retail users may only buy options.
+N100 · Plain-vanilla European calls and puts, and interest rate caps and floors — options that cap or floor a floating rate — are generic. Retail users may only buy options.
 > 1 N: "Generic: European FX & IR calls/puts, caps, floors (+ forwards, swaps, FRAs, CDS, bond forwards) · Retail: buy only (FX calls, puts, call/put spreads, RMIBD 2.2(ii); IR options, caps, floors; collars only with no net premium received, RIRD 5.3(i))" [F27, F28, F29] · C: card "Cap = series of IR call options (caplets) · Floor = series of IR puts · Collar = buy cap + sell floor · Swaption = option on an IRS (non-retail only) (RIRD 2.1(xi)–(xiii), (xvi), 5.3(ii))" [F29]
 
-N101 · Anything else, like barriers or digitals, is structured: only for non-retail users, after enhanced due diligence.
+N101 · Anything else, like barrier or digital options that trigger on a set price level, is structured: only for non-retail users, after enhanced due diligence.
 > 1 N: "Structured = any OTC derivative other than generic · enhanced due diligence first (MM-OTC 5.1.3(iv)) · non-retail only: RMIBD 2.2(iii), RIRD 5.3(ii) (incl. swaptions)" [F26, F27, F28]
 
 N102 · Leveraged derivatives, paying more than the notional, are barred for users. And callable or putable bonds carry options inside the debt.
@@ -339,8 +339,11 @@ N108 · Is it In-the-Money, what is net profit per dollar, and could the buyer e
 N109 · In-the-Money, because spot is below strike; net profit is zero, one minus one; and no early exercise, because it is European.
 > 1 N: "ITM ✓ · Net profit = ₹0 (breakeven) ✓ · No (European) ✓" [F7, F10, F19]
 
-N110 · Blank map on screen. Five seconds: name our four branches before they appear.
-> 1 M: blank Options branch · H: 5 s · M: full branch reveals "Styles · Moneyness & premium · Four payoffs · Hedging & structures"
+N110 · Four branches grew on our options map today. Name them before you hear them.
+> 1 M: blank Options branch · M: full branch reveals "Styles · Moneyness & premium · Four payoffs · Hedging & structures" · H: 5 s
+
+N110a · One: calls, puts, and European style. Two: moneyness and premium split. Three: payoffs and profit. Four: hedging strategies and RBI's vanilla-versus-structured rule.
+> 1 M: each branch label lights up as it is named
 
 N111 · You can now read calls and puts, split a premium, solve payoffs and covered calls, and tell vanilla from structured.
 > 1 N: "C6.3 & C5.4 Options complete · Scope: RBI rules & 2026 changes in next class"

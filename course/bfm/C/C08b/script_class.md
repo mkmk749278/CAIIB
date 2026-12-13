@@ -100,7 +100,7 @@ N026 · Fixed rate is six point five zero; reference fixes at seven point three 
 N026a · Twenty crore, times zero point eight zero per cent, times ninety-one, divided by three sixty-five.
 > 1 S: keys "200000000 × 0.80 % × 91 ÷ 365 = 398904.11"
 
-N027 · Three lakh, ninety-eight thousand, nine hundred four rupees. Now the discount factor: one plus seven point three per cent for ninety-one days.
+N027 · Three lakh, ninety-eight thousand, nine hundred four rupees. Now find the discount factor: one plus seven point three per cent, times ninety-one, divided by three sixty-five, which gives about one point zero one eight two.
 > 1 S: keys "0.073 × 91 ÷ 365 = 0.0182 · + 1 = 1.0182"
 
 N028 · Divide the first answer by that factor.
@@ -112,7 +112,7 @@ N029 · Three lakh, ninety-one thousand, seven hundred seventy-three rupees, eig
 N030 · Beyond plain fixed-for-floating, a basis swap exchanges one floating rate for another floating rate in the same currency.
 > 1 C: names-first card "Basis swap = floating vs floating" [F6]
 
-N031 · An Overnight Indexed Swap, or O-I-S, swaps a fixed rate against a daily compounded overnight benchmark—Overnight MY-bor or S-O-R-R.
+N031 · An Overnight Indexed Swap, or O-I-S, swaps a fixed rate against a daily compounded overnight benchmark: Overnight MY-bor, the Mumbai Interbank Outright Rate, or S-O-R-R, the Secured Overnight Rupee Rate.
 > 1 C: names-first card "OIS = fixed vs compounded overnight rate (MIBOR / SORR)" [F7]
 
 N032 · Who publishes these benchmarks? F-B-I-L, Financial Benchmarks India, authorised by R-B-I as a benchmark administrator.
@@ -136,7 +136,7 @@ N037 · One myth to break. Some classes say only banks can use MY-bor swaps, not
 N038 · False. Any resident—including corporates—can enter MY-bor or S-O-R-R swaps. Retail users hedge only.
 > 1 B: strike through myth · 2 N: "Any resident may use MIBOR/SORR · Retail = hedge only" [F11]
 
-N038a · Non-retail firms face no purpose limit, except Modified MIFOR swaps: hedging only, for everyone.
+N038a · Non-retail firms face no purpose limit, except Modified MIFOR swaps, a rupee rate built from the dollar rate and the dollar-rupee forward premium, which are hedging only, for everyone.
 > 1 N: "Non-retail (₹500 cr NW or ₹1,000 cr turnover): no purpose limit · retail: hedging only · Modified MIFOR: SCBs / AD SPDs only, hedging only · traps: 'MIFOR = LIBOR-based, interbank-only' ✗ (ceased 30 Jun 2023) · 'corporates hedge only / plain vanilla only' ✗ old [F10, F11, F17]"
 
 N040 · F-R-A, tested. First: why do we discount an F-R-A payoff?
@@ -180,7 +180,7 @@ N051 · Write this down—our one notebook rule today. Position times rate view 
 N052 · Rising rates? Pay fixed, receive floating—for a floating liability, a negative gap, or a fixed-rate bond book.
 > 1 N: "Rates RISING (floating liability / neg gap / bond book) → PAY FIXED, REC FLOATING" [F25]
 
-N053 · Why a bond book? Rising yields cut bond prices; paying fixed, or shorting an I-R-F, offsets that loss.
+N053 · Why a bond book? Rising yields cut bond prices; paying fixed, or shorting an Interest Rate Future, I-R-F, offsets that loss.
 > 1 S: bond-book hedge card "Bond book + rising yields → Pay Fixed IRS OR Short IRF" [F25]
 
 N054 · Falling rates? Flip it. Receive fixed, pay floating—to lock yields on a floating asset, a positive gap, or a fixed liability.
@@ -248,10 +248,10 @@ N074 · She sells the dollars spot at eighty-five, raising eight crore fifty lak
 N075 · At day ninety she owes the lender principal plus interest: one million, times four point five zero per cent, times ninety over three sixty-five.
 > 1 S: keys "1000000 × 4.50 % × 90 ÷ 365 = 11095.89 · + 1000000 = USD 1,011,095.89" · N: "far leg covers principal + interest (strictly: a USD 1 m swap + a forward for the interest)"
 
-N076 · So she buys one million, eleven thousand and ninety-six dollars forward, at eighty-five point four five.
+N076 · So she buys one million, eleven thousand and ninety-six dollars forward, at eighty-five point four five. Multiply that on your calculator to find her rupee outflow.
 > 1 S: keys "1011095.89 × 85.45 = 86398143.80" · H: 5 s
 
-N077 · Take away the eight crore fifty lakh she raised: the rupee cost is about thirteen lakh, ninety-eight thousand.
+N077 · That outflow is about eight crore sixty-three lakh, ninety-eight thousand rupees. Take away the eight crore fifty lakh she raised: the rupee cost is about thirteen lakh, ninety-eight thousand.
 > 1 S: keys "86398143.80 − 85000000 = ₹13,98,143.80"
 
 N078 · Farhan in Mid-Office annualises it: divide by eight crore fifty lakh, times three sixty-five, divided by ninety, times a hundred.
@@ -294,7 +294,7 @@ N087 · No. It's non-retail, so MY-bor swaps are open for any purpose, but Modif
 
 ## Close
 
-N090 · Pull our four map nodes back from memory on a blank screen. Name them before they appear.
+N090 · Four parts make up today's swaps map. Say all four out loud, then check them against mine.
 > 1 S: blank Module C mind map (Derivatives branch) · H: 4 s
 
 N091 · One: F-R-A, one discounted period. Two: I-R-S, many net periods, no principal; plus basis swaps and O-I-S.
