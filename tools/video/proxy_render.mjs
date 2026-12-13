@@ -20,6 +20,8 @@ await renderMedia({
 	scale: Number(scaleArg ?? 0.25), everyNthFrame: Number(nthArg ?? 2),
 	concurrency: Math.min(Number(process.env.RENDER_CONCURRENCY ?? 4), os.cpus().length),
 	crf: 28,
+	...(process.env.FRAMES ? {frameRange: process.env.FRAMES.split('-').map(Number)} : {}),
+	onProgress: ({progress}) => { const p = Math.floor(progress * 20); if (p !== globalThis.__p) { globalThis.__p = p; console.log(`${comp}: ${p * 5}%`); } },
 });
 await browser.close({silent: true});
 console.log(`${comp}: proxy ${(composition.durationInFrames / composition.fps).toFixed(0)} s of lesson in ${((Date.now() - t0) / 1000).toFixed(0)} s`);
