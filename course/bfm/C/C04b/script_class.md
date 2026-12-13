@@ -1,5 +1,5 @@
-# C04b · "How money and bonds actually move" · CLASS EDITION (script c3, with cue sheet)
-* Status: **c3** (2026-12-06): review c1 fixes applied (warm-up answers C04 homework at 90 %; T+1 answered; RTGS compensation at repo 6.00 %; PRB nominees; book date trap; new goodbye). Re-review c2 ADOPT (0 H · 0 M · 6 L), Lows fixed: **c3 LOCKED** (2026-12-06).
+# C04b · "How money and bonds actually move" · CLASS EDITION (script c4, with cue sheet)
+* Status: **c4 locked (2026-12-13, batch 7)**: strict Gemini listen-and-adjust 7/7 → 9/9 (`gemini_edits_batch7.md`), every edit checked; content review `course/bfm/_batches/review_batch7.md` 0 H / 0 M / 2 L, fixed. Previous version kept as `script_class_c3.md`. Earlier: **c3** (2026-12-06): review c1 fixes applied (warm-up answers C04 homework at 90 %; T+1 answered; RTGS compensation at repo 6.00 %; PRB nominees; book date trap; new goodbye). Re-review c2 ADOPT (0 H · 0 M · 6 L), Lows fixed: **c3 LOCKED** (2026-12-06).
 * Plan: course/bfm/C/plans_C.md §C04b (v4 split from C04: C4.3 Payment and settlement systems; v3 additions (1)–(4)). Course order v4: C04 → C04b → C05.
 * Syllabus: C4.3 (Payment and settlement systems: RTGS vs NEFT, INFINET/SFMS/SWIFT, NDS/NDS-OM, CCIL, FX-CLEAR, TREPS, DvP, STP, depositories, PSS Act 2007 and Payments Regulatory Board).
 * Facts: `research/bfm/facts/C4.3_C04b.md`, rows cited as [F1]–[F36]. Sums: C04b_numericals. Practice: C04b_practice.
@@ -91,12 +91,12 @@ N023 · Both offer a free beneficiary name look-up before sending, and use an el
 > 1 C: card "IFSC (11 chars): 4 bank + 0 + 6 branch · free name look-up" [F7, F13]
 
 N024 · R-B-I waived its processing fee in July two thousand nineteen; online N-E-F-T is free for savings bank account holders.
-> 1 N: "RBI fee waived: 1 Jul 2019 · online NEFT for SB: free (1 Jan 2020)" [F5, F12]
+> 1 N: "RBI fee waived: 1 Jul 2019 · online NEFT for SB: free (1 Jan 2020)" [F5, F12] · H: 2 s
 
-N025 · For large transfers, any non-individual R-T-G-S or N-E-F-T of fifty crore or more requires a twenty-digit L-E-I.
+N025 · For large transfers, any non-individual R-T-G-S or N-E-F-T of fifty crore or more requires a twenty-digit Legal Entity Identifier, or L-E-I.
 > 1 C: card "LEI (20-digit): mandatory for non-individuals ≥ ₹50 crore (RTGS/NEFT, eff. 1 Apr 2021)" [F14] · 2 B: box "₹50 crore"
 
-N026 · In India, L-E-I is issued by L-E-I-L, a C-C-I-L subsidiary. Remember R-T-G-S uses a twenty-two-character U-T-R code.
+N026 · In India, L-E-I is issued by Legal Entity Identifier India Limited, or L-E-I-L, a subsidiary of the Clearing Corporation of India Limited, C-C-I-L. Remember R-T-G-S uses a twenty-two-character Unique Transaction Reference, or U-T-R, code.
 > 1 N: "LEI issuer in India: LEIL · RTGS UTR = 22 chars · NEFT confirm = N10" [F7, F13, F14]
 
 N027 · Under R-T-G-S, banks must credit within thirty minutes, or return uncreditable funds within one hour, or before end of day, whichever is earlier.
@@ -137,11 +137,11 @@ N037 · Now the wires underneath those pipes. But first: why is an R-T-G-S payme
 N038 · Because settlement occurs directly in R-B-I's books. Good. Now, how do payment messages safely reach R-B-I from your branch?
 > 1 N: "RBI books ✓" · 2 S: secure tunnel connecting Bank A, Bank B, and RBI
 
-N039 · Over I-N-F-I-N-E-T, the Indian Financial Network. Write this down: INFINET is a Closed User Group M-P-L-S network for Indian banks.
+N039 · Over I-N-F-I-N-E-T, the Indian Financial Network. Write this down: INFINET is a private Closed User Group M-P-L-S network for Indian banks.
 > 1 C: card "INFINET = Indian Financial Network (Closed User Group MPLS network)" [F15] · 2 B: underline "Closed User Group"
 > 1 S: highway lane labelled "INFINET · MPLS · CUG" [F15]
 
-N041 · It was built in nineteen ninety-nine by I-D-R-B-T in Hyderabad, and is now operated round the clock by I-F-T-A-S.
+N041 · It was built in nineteen ninety-nine by the Institute for Development and Research in Banking Technology, I-D-R-B-T, in Hyderabad, and is now operated round the clock by I-F-T-A-S, Indian Financial Technology and Allied Services.
 > 1 N: "Built by: IDRBT (1999) · Operated by: IFTAS (wholly owned RBI subsidiary)" [F15] · then 1 C: card "IFTAS = Indian Financial Technology & Allied Services · wholly owned RBI subsidiary · runs INFINET & SFMS 24x7" [F15, F16]
 
 N043 · If INFINET is the private road, what are the locked envelopes travelling on it? S-F-M-S, Structured Financial Messaging System.
@@ -188,7 +188,7 @@ N055 · Orders match strictly on price-time priority: best price first, and earl
 N056 · Under R-B-I's current Directions, three access routes exist for N-D-S-O-M today.
 > 1 C: card "NDS-OM Access (2025 MD, upd. 27 Apr 2026): 1 Direct · 2 Indirect · 3 Stock Broker Connect" [F20]
 
-N057 · Direct Access covers banks, primary dealers, N-B-F-Cs, AIFIs, mutual funds, insurers, and pension funds holding S-G-L and C-C-I-L membership.
+N057 · Direct Access covers banks, primary dealers, N-B-F-Cs, All India Financial Institutions, mutual funds, insurers, and pension funds holding a Subsidiary General Ledger, or S-G-L, account and C-C-I-L membership.
 > 1 N: "Direct: SGL with RBI + RBI/DSB current a/c + CCIL membership (apply on PRAVAAH)" [F20]
 
 N058 · Indirect Access goes through a direct member, while Stock Broker Connect lets retail demat investors reach N-D-S-O-M via a broker.
@@ -200,7 +200,7 @@ N059 · The moment Meera's order matches, Straight Through Processing, or S-T-P,
 N060 · Is C-C-I-L a market regulator like R-B-I or S-E-B-I? Plenty of officers assume so. It is not.
 > 1 C: trap card "'CCIL is a regulator' ✗" [F21]
 
-N061 · It is not. C-C-I-L is an authorised payment system and Central Counterparty, regulated by R-B-I under the P-S-S Act.
+N061 · C-C-I-L is an authorised payment system and Central Counterparty, regulated by R-B-I under the Payment and Settlement Systems Act, or P-S-S Act.
 > 1 C: card "CCIL (operations from 15 Feb 2002) = Central Counterparty (CCP), NOT a regulator ✓" [F21]
 
 N062 · Through novation, C-C-I-L steps in the middle: it becomes buyer to every seller and seller to every buyer.
@@ -209,7 +209,7 @@ N062 · Through novation, C-C-I-L steps in the middle: it becomes buyer to every
 N063 · It guarantees settlement using a Settlement Guarantee Fund, initial and mark-to-market margins, and committed bank credit lines.
 > 1 N: "CCIL guarantee: novation + Settlement Guarantee Fund (SGF) + margins" [F21]
 
-N064 · Remember Clearcorp's platforms: N-D-S-O-M for G-secs, TREPS for triparty repo, CROMS for repo, F-X-CLEAR for dollar-rupee, and ASTROID for O-I-S.
+N064 · Remember Clearcorp's platforms: N-D-S-O-M for G-secs, TREPS for triparty repo, CROMS for repo, F-X-CLEAR for dollar-rupee, and ASTROID for Overnight Indexed Swaps, or O-I-S.
 > 1 C: card "Clearcorp platforms: NDS-OM (G-sec) · TREPS (triparty repo) · CROMS (repo) · FX-CLEAR (USD-INR) · ASTROID (OIS)" [F22] · 2 M: map node "CCIL"
 
 N065 · Next, how does C-C-I-L prevent Meera from paying cash without receiving bonds? Through Delivery versus Payment, or D-v-P.
@@ -234,7 +234,7 @@ N070 · Next, sell inflow: one eighty times one hundred one divided by one hundr
 > 1 S: keys "180 × 101 ÷ 100 = 181.8" · 2 N: "Outflow ₹300 cr − Inflow ₹181.80 cr" [F23]
 
 N071 · Subtract from three hundred crore: Meera's bank pays one hundred eighteen point two zero crore net, not three hundred crore gross.
-> 1 S: keys "300 − 181.8 = 118.2" · 2 B: box "Net cash paid: ₹118.20 cr" [F23]
+> 1 S: keys "300 − 181.8 = 118.2" · 2 B: box "Net cash paid: ₹118.20 cr" [F23] · H: 2 s
 
 N072 · Cross-border forex is harder: dollars settle in New York hours after rupees in Mumbai, so a mid-day failure leaves principal risk.
 > 1 C: card "FX time-zone gap → principal/settlement risk (no automatic DvP across currencies)" [F24]
@@ -265,7 +265,7 @@ N079 · Last, the law behind every pipe. Is C-C-I-L a regulator or a regulated e
 N080 · Regulated, as an authorised payment system. The governing law is the Payment and Settlement Systems Act, two thousand seven.
 > 1 N: "Regulated ✓" · 2 C: card "PSS Act, 2007: assent 20 Dec 2007 · effective 12 Aug 2008" [F27]
 
-N081 · Assented in December two thousand seven, it took effect on twelve August two thousand eight. Remember four core sections.
+N081 · Assented in December two thousand seven, it took effect on twelve August two thousand eight. Remember the key sections.
 > 1 S: four-rung law ladder "s. 3 · s. 4 · s. 23 · s. 25" [F27, F28, F30, F31]
 
 N082 · Section three makes R-B-I the designated regulator. Section four forbids operating any payment system without R-B-I authorisation.
@@ -283,7 +283,7 @@ N085 · Section twenty-three gives statutory finality to both gross and net sett
 N086 · Section twenty-five makes dishonour of an electronic fund transfer for insufficient funds a criminal offence, just like a bounced cheque.
 > 1 N: "s. 25: EFT dishonour = criminal offence · ss. 17–18: RBI directions · s. 24: dispute adjudication" [F30, F31]
 
-N087 · Now the biggest twenty twenty-five update. Many old books still name B-P-S-S as the oversight board.
+N087 · Now the biggest twenty twenty-five update. Many old books still name B-P-S-S — the old Board for Regulation and Supervision of Payment and Settlement Systems — as the oversight board.
 > 1 C: trap card "OLD: BPSS (Committee of RBI Central Board) ✗" [F32]
 
 N088 · On nine May two thousand twenty-five, the Payments Regulatory Board, or P-R-B, replaced B-P-S-S under amended section three.
@@ -321,10 +321,10 @@ N096a · Second: the walk-in customer with forty thousand rupees in cash?
 N097 · N-E-F-T, allowed up to fifty thousand rupees in cash. Third: a sixty crore corporate R-T-G-S needs what extra code?
 > 1 N: "2. NEFT cash (≤ ₹50,000) ✓" · H: 3 s
 
-N098 · A twenty-digit L-E-I, mandatory from fifty crore upward. Now look at the blank branch on your mind map.
+N098 · A twenty-digit L-E-I, mandatory from fifty crore upward. Today's payments ran on four things.
 > 1 N: "3. 20-digit LEI ✓" · 2 S: blank mind-map branch with 4 empty boxes
 
-N099 · Say all four nodes aloud before I reveal them: the rupee pipes, the G-sec screen, the central guarantor, and the law.
+N099 · Say all four aloud before I give them: the rupee pipes, the G-sec screen, the central guarantor, and the law.
 > 1 S: four blank slots glow one by one · H: 5 s
 
 N100 · R-T-G-S and N-E-F-T, N-D-S-O-M, C-C-I-L, and the P-S-S Act with P-R-B. You can now put every payment and bond trade on its right pipe.

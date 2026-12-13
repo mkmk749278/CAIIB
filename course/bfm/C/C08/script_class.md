@@ -1,5 +1,5 @@
-# C08 · "Derivatives 1: OTC vs exchange, forwards, futures, and IRFs" · CLASS EDITION (script g3, with cue sheet)
-* Status: **g3 (2026-12-08): Claude's rewrite on the base of Gemini's g2** (owner, 2026-12-08: "You do all the work; take
+# C08 · "Derivatives 1: OTC vs exchange, forwards, futures, and IRFs" · CLASS EDITION (script c4, with cue sheet)
+* Status: **c4 locked (2026-12-13, batch 7)**: strict Gemini listen-and-adjust 8/8 → 9/9 (`gemini_edits_batch7.md`), every edit checked; content review `course/bfm/_batches/review_batch7.md` 0 H / 0 M, ADOPT. Previous version kept as `script_class_c3_1.md`. Earlier: **g3 (2026-12-08): Claude's rewrite on the base of Gemini's g2** (owner, 2026-12-08: "You do all the work; take
   review from Gemini to refine it further only"). From g2 (`gemini_g2/`; content `review_g2.md` ADOPT WITH FIXES 0 H / 3 M;
   agent listener 6.5 / 5.5): M1 (a buyer-loses check instead of a repeat), M2 (every desk term with its plain meaning
   first), and the listener's structural points: Chapter 2's promise is kept (Imran's side-by-side opens Chapter 3), the
@@ -26,8 +26,8 @@
 N001 · [warmly] Okay, everyone, let's get going. Last class ended on a promise: today the bank starts using derivatives.
 > 0 C: rule-version card (as at 31 Dec 2026) · 1 S: notebook page; title "Derivatives 1: OTC vs exchange, forwards, futures, IRFs"
 
-N002 · First, last class's homework. South Bank's Held-to-Maturity book opened the year at eight thousand crore, and three hundred crore is already sold.
-> 1 S: recall card "Opening HTM ₹8,000 cr · already sold ₹300 cr"
+N002 · First, last class's homework. South Bank's Held-to-Maturity book opened the year at eight thousand crore, and three hundred crore is already sold. How much more can it sell without RBI's approval?
+> 1 S: recall card "Opening HTM ₹8,000 cr · already sold ₹300 cr" · H: 4 s
 
 N003 · Without RBI's approval, a bank may sell at most five per cent of that opening book in a year: four hundred crore.
 > 1 S: keys "8000 × 5 % = 400" · 2 N: "Yearly HTM sale cap = 5 % = ₹400 crore"
@@ -143,7 +143,7 @@ N040 · Why does the group matter? A retail user may use these contracts only to
 N041 · A non-retail user may take rupee interest-rate positions without any exposure.
 
 N042 · But in a rupee forex deal where real currency changes hands, every user needs a real exposure.
-> 1 N: "Non-retail: rupee IRD, no purpose limit · deliverable INR FX: exposure needed for all" [F9] · 2 M: node "who and why"
+> 1 N: "Non-retail: rupee IRD, no purpose limit · deliverable INR FX: exposure needed for all" [F9] · 2 M: node "who and why" · H: 2 s
 
 N043 · Check yourself. A company has four hundred crore net worth and twelve hundred crore turnover. Retail or non-retail?
 > 1 S: check card "Net worth ₹400 cr · Turnover ₹1,200 cr → retail or non-retail?" · H: 5 s
@@ -308,7 +308,7 @@ N097 · The final price is the Reserve Bank's daily reference rate, published by
 > 1 N: "Final settlement price = FBIL Reference Rate" [F23]
 
 N098 · Daily mark-to-market cash moves on T plus one. The final settlement at expiry moves on T plus two. Two different clocks.
-> 1 B: box "Daily M2M = T+1 · Final settlement = T+2" [F12, F22]
+> 1 B: box "Daily M2M = T+1 · Final settlement = T+2" [F12, F22] · H: 2 s
 
 N099 · Deccan Tools buys twenty lots at eighty-four point four zero. Buying a future is called going long.
 > 1 S: sum card "Deccan Tools · Long 20 lots @ ₹84.4000 · illustrative" [F22, F23]
@@ -396,14 +396,14 @@ N126 · She sells five hundred lots at one hundred and one rupees fifty paise, t
 N127 · Rates rise. Her bonds and the future both fall to one hundred rupees twenty-five paise, a drop of one rupee twenty-five paise on every hundred.
 > 1 S: keys "101.50 − 100.25 = 1.25" · 2 N: "Drop = ₹1.25 per ₹100 = 1.25 %" [F30]
 
-N128 · One point two five per cent of ten crore: her bonds lose twelve lakh fifty thousand rupees.
+N128 · One rupee twenty-five paise on every hundred of ten crore face value: her bonds lose twelve lakh fifty thousand rupees.
 > 1 S: keys "100000000 × 1.25 % = 1250000" · 2 N: "Bond loss = −₹12,50,000.00" [F30]
 
 N129 · On the future, one rupee twenty-five times two thousand bonds is two thousand five hundred rupees a lot.
 > 1 S: keys "1.25 × 2000 = 2500" [F28, F30]
 
 N130 · Two thousand five hundred times five hundred lots: twelve lakh fifty thousand rupees gained. Loss and gain cancel.
-> 1 S: keys "2500 × 500 = 1250000" · 2 N: "Short IRF gain = +₹12,50,000.00 · Net = ₹0 ✓" [F28, F30] · 2 M: node "IRF"
+> 1 S: keys "2500 × 500 = 1250000" · 2 N: "Short IRF gain = +₹12,50,000.00 · Net = ₹0 ✓" [F28, F30] · 2 M: node "IRF" · H: 2 s
 
 N131 · That evening, a pension fund client calls Meera.
 
@@ -447,7 +447,7 @@ N144 · That is the story. Before Farhan's audit, three questions clients really
 N145 · Your exam follows the rules in force on thirty-one December twenty twenty-six.
 > 1 C: rule-date card "Rules in force on 31 December 2026"
 
-N146 · Card one. Kaveri Cottons asks: do I have to show papers every time I hedge?
+N146 · Rule one. Kaveri Cottons asks: do I have to show papers every time I hedge?
 > 1 C: exam card 1 "No-proof limit (10 Oct 2026)" [F15]
 
 N147 · Since the tenth of October twenty twenty-six, a user may hedge up to five million dollars without showing documents, though the exposure must really exist.
@@ -467,7 +467,7 @@ N151 · It may only roll a contract over when it matures.
 N152 · And a bank may set its exchange trades against its O-T-C deals, within its open position limit: the most foreign currency it may leave uncovered.
 > 1 N: "ADs may offset ETCD vs OTC within NOPL" [F13]
 
-N153 · Card two. South Bank asks: can we trade on the currency exchange as a member, instead of through a broker like any client?
+N153 · Rule two. South Bank asks: can we trade on the currency exchange as a member, instead of through a broker like any client?
 > 1 C: exam card 2 "Bank membership, currency derivatives segment" [F14]
 
 N154 · A bank with a full forex licence needs four things. One: five hundred crore net worth.
@@ -486,12 +486,12 @@ N158 · Older books say ten per cent capital adequacy for this; the rule now say
 N159 · Miss any one, and the bank can join only as a client.
 > 1 C: trap card "'10 % CRAR' ✗ old wording · min capital incl. CCB ✓ · fails any → client · own and client deals kept separate" [F14]
 
-N160 · Card three. Meera asks: can foreign funds trade Interest Rate Futures beside us?
+N160 · Rule three. Meera asks: can foreign funds trade Interest Rate Futures beside us?
 
 N161 · Yes. Foreign Portfolio Investors, funds from abroad that buy Indian bonds and shares, may.
 > 1 C: exam card 3 "FPIs in IRFs (Rupee IRD Directions 2025, eff. 1 Mar 2026)" [F29]
 
-N162 · All of them together may hold more futures bought than sold only up to five thousand crore rupees.
+N162 · Together, all Foreign Portfolio Investors may hold a net long position — futures bought minus futures sold — of at most five thousand crore rupees.
 
 N163 · And each one may sell short only up to the bonds and bought futures it already holds.
 > 1 N: "All FPIs: net long ≤ ₹5,000 cr · each FPI: gross short ≤ long G-secs + long IRFs" [F29]

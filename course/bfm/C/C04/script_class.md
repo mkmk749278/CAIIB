@@ -1,5 +1,5 @@
-# C04 · "CRR, SLR, NDTL and monetary policy" · CLASS EDITION (script c3, with cue sheet)
-* Status: **c2** (2026-12-06): review c1 fixes applied (daily CRR 90 % from 1 Dec 2026; MPC 4 Dec 2026 rates; penal 9.25 / 11.25 %; case bonds inside time liabilities; warm-up answers C03 homework; new greeting). Re-review c2 ADOPT (2026-12-06); its 7 Lows applied: **c3 LOCKED**.
+# C04 · "CRR, SLR, NDTL and monetary policy" · CLASS EDITION (script c4, with cue sheet)
+* Status: **c4 locked (2026-12-13, batch 7)**: strict Gemini listen-and-adjust 7/7 → 9/9 (`gemini_edits_batch7.md`), every edit checked; content review `course/bfm/_batches/review_batch7.md` 0 H / 0 M / 2 L, fixed. Previous version kept as `script_class_c3.md`. Earlier: **c2** (2026-12-06): review c1 fixes applied (daily CRR 90 % from 1 Dec 2026; MPC 4 Dec 2026 rates; penal 9.25 / 11.25 %; case bonds inside time liabilities; warm-up answers C03 homework; new greeting). Re-review c2 ADOPT (2026-12-06); its 7 Lows applied: **c3 LOCKED**.
 * Plan: course/bfm/C/plans_C.md §C04 (v4 split: C04 = C4.1 — NDTL, exclusions, LTB exemption, CRR, SLR, daily minimum 90 % (99 % 16 Oct–30 Nov 2026 as a dated trap), new fortnight, penalties, MPC, M3, money multiplier, 5-part case; C4.3 payment & settlement systems moved to C04b; all 6 v3 depth additions covered). Course order v4: C03 → C04 → C04b.
 * Syllabus: C4.1 (Reserve assets: CRR and SLR).
 * Facts: C04_fact_sheet, rows cited as [F1]–[F38]. Sums: C04_numericals (verified two independent ways in Python Decimal). Practice: C04_practice. Map nodes: C04_map_nodes.
@@ -88,16 +88,16 @@ N021 · Scheduled banks are also exempt from CRR on net domestic inter-bank liab
 N022 · Answering our whiteboard: thirteen items are excluded from both CRR and SLR under paragraph 19.
 > 1 C: "13 Exclusions (Para 19 · out of both CRR & SLR)" [F8, F9]
 
-N023 · Group one is own funds and refinance: paid-up capital, reserves, Tier 1 borrowings, profit balance, and refinance from RBI, NABARD, SIDBI, NHB, EXIM, NaBFID.
+N023 · Group one is own funds and refinance: paid-up capital, reserves, Tier 1 borrowings, profit balance, and refinance from RBI and Development Finance Institutions, or DFIs, such as NABARD, SIDBI, NHB, EXIM, and NaBFID.
 > 1 N: "OUT (1): Capital, reserves, T1/AT1, P&L, RBI/DFI refinance" [F8]
 
 N024 · Group two is third-party claims and tax: net income-tax provision, pending DICGC, ECGC, and NCGTC claim receipts, Court Receiver funds, and ad-hoc insurance receipts.
 > 1 N: "OUT (2): Net tax prov, DICGC/ECGC/NCGTC, Court Receiver" [F9]
 
 N025 · Group three is special items: Bankers Acceptance Facility, NABARD rural godown subsidy, 0% government subsidy deposits, unrealised trading derivative gains, advance fees, rediscounted bills.
-> 1 N: "OUT (3): BAF, govt/NABARD subsidy, unrealised derivs, rediscounted bills" [F9]
+> 1 N: "OUT (3): BAF, govt/NABARD subsidy, unrealised derivs, rediscounted bills" [F9] · H: 2 s
 
-N026 · Next come exempted categories under paragraph 20: ACU dollar balances and OBU liabilities are exempt from CRR; IBU liabilities and G-sec repo from both.
+N026 · Next come exempted categories under paragraph 20: Asian Clearing Union, or ACU, dollar balances and Offshore Banking Unit, or OBU, liabilities are exempt from CRR; IFSC Banking Unit, or IBU, liabilities and G-sec repo are exempt from both.
 > 1 N: "Exempt: ACU/OBU (CRR) · IBU & G-sec repo (CRR+SLR)" [F10]
 
 N027 · Watch one trap: corporate-bond repo is NOT exempt; only government-security repo is exempt.
@@ -174,7 +174,7 @@ N047b · In the exam, answer by today's rule. If the options show only ninety-ni
 N048 · Let us work a shortfall sum on ₹40,000 crore NDTL. Press 40,000 times 3%.
 > 1 S: calculator display 40000 × 3 % = 1200 · N: "Required CRR = ₹1,200 cr" [F18]
 
-N049 · Required CRR is ₹1,200 crore. Press 1,200 times 90% for the daily floor.
+N049 · Required CRR is ₹1,200 crore. Press 1,200 times 90% for the daily floor: ₹1,080 crore.
 > 1 S: calculator display 1200 × 90 % = 1080 · N: "Daily floor ₹1,080 cr (Oct–Nov 99 % gave ₹1,188 cr)" [F20]
 
 N050 · Day 1 RBI balance is ₹1,040 crore, a ₹40 crore shortfall below ₹1,080 crore.
@@ -210,10 +210,10 @@ N059 · Watch two traps: branch cash and SDF count for SLR, never CRR; mandatory
 N060 · Eligible SLR securities are GoI dated securities, Treasury Bills including Cash Management Bills, and State Government Securities. Development-bank bonds do not automatically qualify.
 > 1 N: "SLR secs: G-secs, T-Bills/CMBs, SGS · Dev-bank bonds OUT" [F26]
 
-N061 · Securities pledged for market borrowing are encumbered and excluded, but securities carved out under MSF up to 2% of NDTL still count.
+N061 · Securities pledged for market borrowing are encumbered and excluded, but securities carved out under the Marginal Standing Facility, or MSF, up to 2% of NDTL still count.
 > 1 N: "Encumbered OUT · MSF (up to 2% NDTL) & FALLCR stay IN" [F27]
 
-N062 · From 15 December 2025, banks file one single electronic Form A on CIMS within 5 days, with no provisional or final split.
+N062 · From 15 December 2025, banks file one single electronic Form A on CIMS — RBI's Centralised Information Management System — within 5 days, with no provisional or final split.
 > 1 N: "Form A (CRR): single CIMS filing within 5 days" [F28]
 
 N063 · Monthly Form VIII for SLR goes on CIMS before the 20th of next month; SLR default carries identical penal rates and licence risk.
@@ -248,7 +248,7 @@ N071 · Recall from Chapter 2: what statutory ceiling applies to SLR under secti
 N072 · 40% of NDTL, while the statutory floor was removed in 2007. Now let us see who sets policy rates.
 > 1 N: "SLR statutory ceiling = 40%, no floor ✓" [F21]
 
-N073 · Under RBI Act section 45ZA, India follows flexible inflation targeting: 4% CPI inflation with a plus-or-minus 2% tolerance band.
+N073 · Under RBI Act section 45ZA, India follows flexible inflation targeting: 4% Consumer Price Index, or CPI, inflation with a plus-or-minus 2% tolerance band.
 > 1 N: "s.45ZA: CPI target 4% ± 2% (2%–6%)" · M: Reserves & payments → MPC [F33]
 
 N074 · On 25 March 2026, Government retained that 4% target through 31 March 2031.
@@ -307,7 +307,7 @@ N089 · Its time liabilities include ₹2,500 crore of seven-year infra bonds, a
 N090 · Part 2: at 3%, required CRR is ₹1,200 crore, and the 90% daily floor is ₹1,080 crore, branch cash excluded.
 > 1 N: "Q2: CRR ₹1,200 cr · 90% daily floor ₹1,080 cr (branch cash OUT)" [F18, F20]
 
-N091 · Part 3: SLR at 18% is ₹7,200 crore. Pause 5 seconds; sum eligible SLR assets.
+N091 · Part 3: SLR at 18% is ₹7,200 crore. Your turn: pick the assets that qualify and add them up.
 > 1 S: asset list "Branch cash 150 · Excess CRR 30 · SDF 120 · Bullion 200 · Unenc G-secs 6,900 · Encumbered 400 · Dev-bank bonds 300" · H: 5 s
 
 N092 · Drop the ₹400 crore encumbered securities and ₹300 crore development-bank bonds. Eligible SLR totals ₹7,400 crore — a ₹200 crore surplus.
@@ -333,13 +333,13 @@ N098 · Branch cash and SDF balances count for SLR only, and corporate-bond repo
 
 ## Close
 
-N099 · Look at our blank Reserves branch. Pause 5 seconds and name all four nodes.
+N099 · Four parts made up today's Reserves map. Say them before the recap does.
 > 1 M: blank mind map branch "Reserves and payments" (4 empty boxes) · H: 5 s
 
-N100 · Slot one: NDTL with thirteen exclusions and the long-term bond formula. Slot two: CRR at 3% and 90% daily.
+N100 · Part one: NDTL with thirteen exclusions and the long-term bond formula. Part two: CRR at 3% and 90% daily.
 > 1 M: fill nodes 1 "NDTL" and 2 "CRR" [F1, F18, F20]
 
-N101 · Slot three: SLR at 18% across cash, bullion, and unencumbered sovereign securities. Slot four: MPC, policy corridor, M3, and the money multiplier.
+N101 · Part three: SLR at 18% across cash, bullion, and unencumbered sovereign securities. Part four: MPC, policy corridor, M3, and the money multiplier.
 > 1 M: fill nodes 3 "SLR" and 4 "MPC" [F22, F33–F37]
 
 N102 · You can now handle NDTL, CRR, SLR, penalties, and the MPC.
