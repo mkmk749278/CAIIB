@@ -2,12 +2,13 @@
 
 ## 1. Watch the cut first, as an audience (your main job this round)
 r1: https://drive.google.com/file/d/1IWqlZW90fVnXuiEo4SEDanaXOSYrGqO_/view
-Watch it start to end as a bank officer studying on a phone in the evening. Note every moment (time + what
+Download the full cut and watch it in full motion, start to end, as a bank officer studying on a phone in the evening
+(then step frame by frame through any moment that looks off). Note every moment (time + what
 you saw) that a viewer would feel: board empty or still while the voice moves on; picture not matching the
 words; text too small, cut off, overlapping or crowded; something appearing late or too early (giving an
 answer before the pause); motion that distracts; a pause card missing in a pause; a wrong number, date or
 spelling on screen; a caption error; a dull stretch. Then fix each one in the code yourself.
-If you cannot open the video, say so in the report and work from the machine list below.
+Also check motion itself: jerky or too-fast moves, things popping in without a fade, flicker, two cards crossing.
 
 ## 2. Claude's own look at r1
 - 2:12 (N015): only the chapter chip on screen while the puzzle is asked: show the puzzle itself.
