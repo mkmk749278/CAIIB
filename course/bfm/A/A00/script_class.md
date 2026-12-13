@@ -1,4 +1,4 @@
-# A00 · "The market behind the counter" · CLASS EDITION (script c14.2, LOCKED, with cue sheet)
+# A00 · "The market behind the counter" · CLASS EDITION (script c15 draft: three past-exam lines, with cue sheet)
 
 - **Why this file**: owner, 2026-11-21, after watching A00 r3: "narration still not like a class feel; injecting the
   concept into the student's mind is important… do another video with these fixes, then we can understand which is
@@ -9,6 +9,7 @@
   ways, the wrong belief broken, a worked example, a pause check and "the one thing"; value dates get their own
   chapter; a mixed round; the closing map is filled from memory first; the learner answers the opening customer as
   the officer; a "you can now" self-check.
+- **c15 draft (2026-12-13)**: real viewer feedback (owner): saying a question was asked in past exams earns trust and attention. Three lines name the exam cycles where candidates recalled matching questions (`research/bfm/recalls/A00_matches.md`, links checked): N089 value dates (Jun 2023, Dec 2024, Jun 2026), N063 counter rate = interbank + margin (Dec 2025, Jun 2026), N033a direct vs indirect quotes in cross-rate sums (Dec 2026). Only these three lines change; the owner re-records them and `flow_voice.py --replace` swaps them in. Old copy `script_class_c14.md`.
 - **c14.2 LOCKED (2026-12-12)**: final content review `review_c14.md` ADOPT WITH FIXES (0 H / 1 M / 6 L): M1 "devalued in two rounds" (N133); L2 cue "steps dim"; L3 holiday rule added to the chapter habit line (N093); L4 fact sheet row 20a; L5 "the next year" (N137b); L6 Saturday card keeps the individual-deals exception; L1 (LC / bill named before pocket two) left as is: Gemini c14 marked it a momentary flicker, defined 30 s later. Locked on Gemini listener c14 PASS (9 / 8 / 9 / 9) + this content review.
 - **c14.1 (2026-12-12)**: Gemini c14 PASS (`gemini_listener_c14.md`: clarity 9, flow 8, exam prep 9, keep watching 9; no STOPS); polish: a signpost before the players and motives (N049), current-account caps vs capital limits told apart (N137c), the branch-three recap tightened (N163). "Japan's rainfall" kept on purpose (every agent listener named it a highlight).
 - **c14 (2026-12-12)**: first hands-free Gemini listener (`gemini_listener_c13.md`: clarity 8, flow 7, exam prep 9) with the agent c13 listener (8 / 7.5): parity opens with the short version ("the extra interest is taken back in the forward rate") and spells out the discount flip ("bigger number, premium? Careful: more rupees for the same dollar = each rupee worth less later"); the road in two stretches (controlled years to 1991; four reform steps 1991–94, 1994 as step four); notebook lines become "pause the video if you want to jot them down" (2 s); the holiday rule gets its reason (time to plan → back; no time → forward); buyers / sellers instead of wanting / offering side; "Count with me"; LC / bill forward promise dropped; FBIL benchmark line tightened. Old copy `script_class_c13.md`.
@@ -157,7 +158,7 @@ N042 · [seriously] So that's the coat: the foreign money itself, and three pock
 N033 · Now that we know what foreign exchange is, the second of our four things: where is it traded, and at what price? Price first. The exchange rate is simply the price of one currency in another. In India, we say it as so many rupees for one dollar.
 > 1 S: chapter title "2 · The price, the market and its players" · 2 S: price tag "₹ per 1 USD" [F6]
 
-N033a · This way of quoting, the home currency's price for one unit of the foreign one, is called a direct quote. The other way round, dollars for one rupee, is called an indirect quote. India uses the direct quote.
+N033a · This way of quoting, the home currency's price for one unit of the foreign one, is called a direct quote. The other way round, dollars for one rupee, is called an indirect quote. India uses the direct quote. Exam sums have mixed direct and indirect quotes, as recently as the December 2026 paper, so hold on to this one.
 > 1 N: "direct quote = ₹ for 1 unit of FCY"
 
 N101 · So here's a question to think about. If you need more rupees to buy one dollar, has the rupee become stronger, or weaker?
@@ -220,8 +221,8 @@ N061 · Compound, because three currencies are involved. And this one. Your bran
 N062 · Merchant. A bank dealing with a customer.
 > 1 S: answer "✓ merchant"
 
-N063 · [seriously] Remember this one: your counter rate is the interbank rate, plus a margin. We'll need it when we answer our customer.
-> 1 B: the "+ margin" arrow pulses · 2 M: map node 2 "price · market · players" · H: 1 s
+N063 · [seriously] Remember this one: your counter rate is the interbank rate, plus a margin. Exam sums on exactly this, a counter rate from the interbank rate and the margin, came up in December 2025 and June 2026. We'll need it when we answer our customer.
+> 0 X: exam stamp "ASKED IN EXAM · Dec 2025 · Jun 2026" on "Exam sums" · 1 B: the "+ margin" arrow pulses · 2 M: map node 2 "price · market · players" · H: 1 s
 
 ## Chapter 3 · When the money moves
 
@@ -288,8 +289,8 @@ N083 · Now you do it. A deal on Thursday, spot. Friday is working day one. Whic
 N084 · Monday. Saturday and Sunday don't count.
 > 1 S: box "SPOT = Mon"
 
-N089 · Dates are where marks slip, so here's a harder one. A deal on Wednesday, spot, and Thursday is a holiday. Which day?
-> 1 C: check card "a harder one" · 2 S: calendar Wed deal, Thu struck · H: 4 s
+N089 · Dates are where marks slip. Value-date questions like this have come up in past exams, in June 2023, December 2024 and again in June 2026. So here's a harder one. A deal on Wednesday, spot, and Thursday is a holiday. Which day?
+> 0 X: exam stamp "ASKED IN EXAM · Jun 2023 · Dec 2024 · Jun 2026" on "past exams" (recalls: `research/bfm/recalls/A00_matches.md`) · 1 C: check card "a harder one" · 2 S: calendar Wed deal, Thu struck · H: 4 s
 
 N092 · Monday. The Thursday holiday doesn't count, so Friday is day one. Saturday and Sunday don't count either. Monday is day two.
 > 1 S: answer "✓ Mon" with the count 1 Fri · 2 Mon
