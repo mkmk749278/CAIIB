@@ -42,6 +42,12 @@ try:
     tok = json.dumps(d)
 except ValueError:
     rt = grab("refresh_token")
+    if not rt and t.startswith("ya29."):
+        # 2026-12-13: the env field kept only a bare access token (lives ~1 h, no refresh). Use it while it lasts.
+        import datetime as dt
+        exp = (dt.datetime.now(dt.timezone.utc) + dt.timedelta(minutes=55)).strftime("%Y-%m-%dT%H:%M:%SZ")
+        print(json.dumps({"access_token": t, "token_type": "Bearer", "expiry": exp})); print(""); print("")
+        raise SystemExit(0)
     if not rt:
         raise SystemExit("GDRIVE_RCLONE_TOKEN has no refresh_token; run rclone authorize again")
     tok = json.dumps({"access_token": "", "token_type": "Bearer",

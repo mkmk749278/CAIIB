@@ -30,6 +30,10 @@ try:
     json.loads(t); print(t)
 except ValueError:  # the app's environment field can strip parts of the JSON
     rt = re.search(r'refresh_token"?\s*:\s*"?([^",}\s]+)', t)
+    if not rt and t.startswith("ya29."):  # bare access token (~1 h, no refresh), as in tools/drive/drive.sh
+        import datetime as dt
+        exp = (dt.datetime.now(dt.timezone.utc) + dt.timedelta(minutes=55)).strftime("%Y-%m-%dT%H:%M:%SZ")
+        print(json.dumps({"access_token": t, "token_type": "Bearer", "expiry": exp})); raise SystemExit(0)
     if not rt: raise SystemExit("GDRIVE_RCLONE_TOKEN has no refresh_token")
     print(json.dumps({"access_token": "", "token_type": "Bearer", "refresh_token": rt.group(1),
                       "expiry": "2000-01-01T00:00:00Z"}))
