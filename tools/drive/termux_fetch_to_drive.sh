@@ -30,11 +30,16 @@ if ! rclone listremotes | grep -q "^creator:$"; then
 fi
 REMOTE="creator,root_folder_id=$CAIIB_FOLDER_ID:"
 
-# A playlist URL is expanded into its videos first, so each video is fetched (and retried) on its own with a pause
+# A search term (ytsearchN:words) or a playlist URL is expanded into its videos first, so each video is fetched (and retried) on its own with a pause
 # between, instead of one burst (2026-11-21: a whole playlist in one go got 429 at once).
 urls=()
 for u in "$@"; do
-  if [[ "$u" == *list=* ]]; then
+  if [[ "$u" == ytsearch* ]]; then
+    # A search ("ytsearch30:CAIIB BFM memory based questions"): its videos, newest first, without repeats.
+    mapfile -t ids < <(yt-dlp --js-runtimes node --flat-playlist --no-warnings -q --print "%(id)s" "$u")
+    echo "Search '${u#*:}': ${#ids[@]} videos"
+    for id in "${ids[@]}"; do [[ " ${urls[*]-} " == *"youtu.be/$id "* ]] || urls+=("https://youtu.be/$id"); done
+  elif [[ "$u" == *list=* ]]; then
     mapfile -t ids < <(yt-dlp --js-runtimes node --flat-playlist --no-warnings -q --print "%(id)s" "$u")
     echo "Playlist: ${#ids[@]} videos"
     for id in "${ids[@]}"; do urls+=("https://youtu.be/$id"); done
