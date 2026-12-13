@@ -1,12 +1,12 @@
-# A22 · "The paper trail goes digital" · CLASS EDITION (script c3, with cue sheet)
+# A22 · "The paper trail goes digital" · CLASS EDITION (script c4, with cue sheet)
 
 
-- **Status**: **c3 LOCKED (2026-12-06)**: review c1 (ADOPT WITH FIXES, 2 H, 6 M, 10 L) → c2 author pass → re-review c2 (ADOPT WITH FIXES, 0 H, 1 M, 7 L) → c3 applies all eight; the reviewer cleared c3 to lock without another round. Voice page: `voice_page_class.html` (2 parts: 9,014 · 4,561 chars) https://claude.ai/artifact/KKZiXyXJvz2zH8wqJYeBFr
+- **Status**: **c4 locked (2026-12-13, batch 5)**: strict Gemini listen-and-adjust 7/8 → 9/9 (`gemini_edits_batch5.md`), every edit checked; content review `course/bfm/_batches/review_batch5.md` 0 H / 0 M / 4 L, fixed (new goodbye; N089 ReBIT wording). Previous version kept as `script_class_c3.md`. Earlier: **c3 LOCKED (2026-12-06)**: review c1 (ADOPT WITH FIXES, 2 H, 6 M, 10 L) → c2 author pass → re-review c2 (ADOPT WITH FIXES, 0 H, 1 M, 7 L) → c3 applies all eight; the reviewer cleared c3 to lock without another round. Voice page: `voice_page_class.html` (2 parts: 9,014 · 4,561 chars) https://claude.ai/artifact/KKZiXyXJvz2zH8wqJYeBFr
 - **Plan**: `course/bfm/A/plans_A.md` §A22 (new in v3; all 7 v3 additions covered). Course order v4: A21 → **A22** → AR.
 - **Syllabus**: A10.1 (digitisation overview and evolution), A10.2 (benefits and limitations), A10.3 (digital platforms), A10.4 (fintech and evolution), A10.5 (delivery channels under fintech), A10.6 (sample process of international trade using blockchain), A10.7 (challenges in fintech).
 - **Facts**: `research/bfm/facts/A10.1-A10.7_A22.md`, rows cited as [F1]–[F57]. Numericals: `numericals.md` (none). Practice: `practice.md`.
 - **Rule version (opening card)**: "Swift CBPR+ ISO 20022 (coexistence ended 22 Nov 2025; SR 2026) · Swift GPI · ICC eUCP 2.1, eURC 1.1, URDTT 1.0 · UK Electronic Trade Documents Act 2023 · RBI (TReDS) Directions, 2026 (23 Jun 2026) · RBI Regulatory Sandbox Framework (28 Feb 2024) · RBI Payment Aggregators MD (15 Sep 2025) · RBI Payment Systems Report (Dec 2025, pub. May 2026) · RBI FX-Retail (A.P. (DIR), 20 Jun 2019) · BIS CPMI G20 Roadmap · as at 31 December 2026".
-- **Greeting / goodbye** (new, verified unused in `course/bfm/greetings.md`): greeting "Hello everyone, glad to have you with me. Today, the courier envelope turns into data, and we see what really changes."; goodbye "That wraps up our final topic in this module. Step away from the screen, rest well, and I'll see you in the revision class."
+- **Greeting / goodbye** (new, verified unused in `course/bfm/greetings.md`): greeting "Hello everyone, glad to have you with me. Today, the courier envelope turns into data, and we see what really changes."; goodbye "That wraps up our final topic in this module. Close the laptop for today, and I'll see you in the revision class."
 - **Story**: Meena, a Tiruppur garment exporter (illustrative, continuing the export thread from A07–A08). Last year her export documents travelled by courier and her letter of credit took days to check. This year her bank offers the same letter of credit on a permissioned shared ledger. All names, shipments, and amounts are illustrative.
 - **Not settled**: IBBIC (2021, 15 banks) is secondary-only and omitted from spoken script (listed under Facts needed); UNCITRAL MLETR full page and eUCP 2.1 exact effective date on verify list.
 - **Holds**: questions at least 3 s; pause-check items 3–5 s; blank-map recall 5 s.
@@ -68,7 +68,7 @@ N012 · From telex to structured data and electronic documents.
 > 1 S: chapter title "1 · From telex to ISO 20022 & e-documents" · 2 S: horizontal timeline pipe
 
 
-N013 · For decades, cross-border banks sent M-T messages over SWIFT, a Belgian member-owned cooperative linking thousands of banks in over two hundred countries.
+N013 · For decades, cross-border banks sent M-T — Message Type — messages over SWIFT, a Belgian member-owned cooperative linking thousands of banks in over two hundred countries.
 > 1 S: timeline node 1 "Telex → SWIFT MT (MT103)" · 2 C: card "SWIFT: Belgian cooperative (1973) · 200+ countries · lead overseer NBB · RBI on SWIFT Oversight Forum" [F2] [F1, F5]
 
 
@@ -151,7 +151,7 @@ N034 · Which SWIFT g-p-i feature lets a bank halt a fraudulent or erroneous pay
 > 1 S: recall card "SWIFT gpi halt feature?" · H: 3 s
 
 
-N035 · Stop and Recall. Good. Now let us map India's banking platforms on our hub picture.
+N035 · Stop and Recall. Good. Now let us take India's banking platforms one by one.
 > 1 N: "Stop and Recall ✓" [F9] · 2 S: central platform hub diagram · 3 M: node "platforms"
 
 N035a · Start with what customers see: bank portals for online inward and outward remittances, trade finance, and live forex dealing.
@@ -162,7 +162,7 @@ N035b · Behind them sit R-B-I's reporting platforms: E-D-P-M-S for exports, I-D
 > 1 N: "RBI platforms: EDPMS (exports) · IDPMS (imports) · FIRMS (FDI)" [F51] · 2 C: trap card "Services not in EDPMS / IDPMS ✗ (old book) → services in EDPMS; service imports > ₹10 lakh by importers other than resident individuals in IDPMS" [F51]
 
 
-N036 · Next, S-F-M-S, India's domestic financial messaging system over INFINET, with four tiers, carrying R-T-G-S and N-E-F-T.
+N036 · Next, S-F-M-S, the Structured Financial Messaging System, India's domestic messaging network over INFINET, the Indian Financial Network, with four tiers, carrying R-T-G-S and N-E-F-T.
 > 1 C: names-first card "SFMS over INFINET · 4-tier · carries RTGS & NEFT" [F17]
 
 
@@ -170,7 +170,7 @@ N037 · Many officers think I-D-R-B-T still runs S-F-M-S. Is that still true?
 > 1 N: thought bubble "IDRBT operates SFMS?" · H: 3 s
 
 
-N038 · No. I-D-R-B-T, a society R-B-I set up in nineteen ninety-six, built S-F-M-S. R-B-I's subsidiary I-F-T-A-S runs it today.
+N038 · No. I-D-R-B-T, the Institute for Development and Research in Banking Technology, a society R-B-I set up in nineteen ninety-six, built S-F-M-S. R-B-I's subsidiary I-F-T-A-S, Indian Financial Technology and Allied Services, runs it today.
 > 1 B: strike thought bubble · 2 C: trap card "Built by: IDRBT (1996, a society; RBI subsidiary ✗) | Run 24×7 by: IFTAS (wholly owned RBI subsidiary ✓)" [F15, F16, F57]
 
 
@@ -186,16 +186,16 @@ N042 · R-B-I's June twenty twenty-six T-ReDS Directions need an operator net wo
 > 1 N: "Min net worth: ₹25 cr · Sellers, buyers, financiers, insurers, CGFSF" [F19]
 
 
-N043 · Crucial rule: Factoring Units discounted on T-ReDS are strictly without recourse to M-S-M-E sellers, with assignments filed on CERSAI.
+N043 · Crucial rule: Factoring Units discounted on T-ReDS are strictly without recourse to M-S-M-E sellers, with assignments filed on the central registry, CERSAI.
 > 1 C: card "TReDS: without recourse to seller · no buyer set-offs · CERSAI filing" [F20]
 
 
-N044 · For cross-border receivables at GIFT City, I-F-S-C-A regulates I-T-F-S platforms under revised guidelines issued in December twenty twenty-four.
+N044 · For cross-border receivables at GIFT City, I-F-S-C-A regulates I-T-F-S, International Trade Financing Services, platforms under revised guidelines issued in December twenty twenty-four.
 > 1 N: "IFSCA ITFS (GIFT IFSC, rev. Dec 2024): global factoring, forfaiting, LC discounting" [F21]
 
 
-N045 · For small customers, R-B-I's F-X Retail platform, run by C-C-I-L since August twenty nineteen, lets them buy or sell dollars at live market rates.
-> 1 N: "FX-Retail (CCIL, live 5 Aug 2019): individuals & MSMEs buy or sell USD at market rates" [F53]
+N045 · For small customers, R-B-I's F-X Retail platform, run by C-C-I-L, the Clearing Corporation of India Limited, since August twenty nineteen, lets them buy or sell dollars at live market rates.
+> 1 N: "FX-Retail (CCIL, live 5 Aug 2019): individuals & MSMEs buy or sell USD at market rates" [F53] · H: 3 s
 
 
 N046 · Now fintech. RBI groups FinTech into five areas: payments, lending, market provisioning, investment management, and data analytics, built on India Stack.
@@ -221,7 +221,7 @@ N049 · Many assume Sandbox entry grants legal waivers. Does RBI allow that?
 > 1 N: thought bubble "Sandbox = legal waiver?" · H: 3 s
 
 
-N050 · Never. RBI grants no legal waivers. Crypto services are excluded, while K-Y-C, A-M-L, local data storage, and D-P-D-P Act twenty twenty-three stay mandatory.
+N050 · Never. RBI grants no legal waivers. Crypto services are excluded, while K-Y-C, A-M-L, local data storage, and the Digital Personal Data Protection Act, D-P-D-P Act twenty twenty-three, stay mandatory.
 > 1 B: strike thought bubble · 2 C: trap card "No legal waivers · Crypto excluded · KYC/AML & DPDP Act 2023 mandatory" [F31]
 
 
@@ -229,7 +229,7 @@ N051 · Under RBI's September twenty twenty-five Master Direction, Payment Aggre
 > 1 C: card "PA-CB (15 Sep 2025 MD): ₹15 cr → ₹25 cr net worth · ₹25 lakh/txn cap" [F32]
 
 
-N052 · Key delivery channels include mobile and internet banking, A-P-I-linked third-party apps on U-P-I, interoperable Q-R codes, and B-B-P-S cross-border bill payments.
+N052 · Key delivery channels include mobile and internet banking, A-P-I-linked third-party apps on U-P-I, interoperable Q-R codes, and B-B-P-S, Bharat Bill Payment System, cross-border bill payments.
 > 1 N: "Channels: mobile/web · APIs/TPAPs · UPI/Bharat QR · BBPS cross-border" [F33]
 
 N052a · Behind these channels sit four engines: artificial intelligence, big data analytics, robotic process automation, and blockchain.
@@ -291,7 +291,7 @@ N062 · I-D-R-B-T. Now let us define two terms cleanly before running Meena's tr
 > 1 N: "IDRBT ✓" [F23] · 2 M: node "blockchain trade"
 
 
-N063 · Distributed Ledger Technology is a shared database updated by consensus. Blockchain is a linear chain of hashed blocks: every blockchain is D-L-T, not vice versa.
+N063 · Distributed Ledger Technology, D-L-T, is a shared database updated by consensus. Blockchain is a linear chain of hashed blocks: every blockchain is D-L-T, not vice versa.
 > 1 C: names-first card "All blockchains are DLT; not all DLTs are blockchains" [F38, F39]
 
 
@@ -391,14 +391,14 @@ N086 · Technology brings accuracy, speed, lower cost, fewer staff hours, better
 
 
 N086a · On a shared ledger, one bill of lading cannot be financed twice, and regulators see key documents in real time.
-> 1 N: "DLT: no double financing of one BL · regulators' real-time view" [F56]
+> 1 N: "DLT: no double financing of one BL · regulators' real-time view" [F56] · H: 3 s
 
 
 N088 · Now the right pan. Infrastructure costs, technical glitches, customers who need training, and rising cybercrime and fraud.
 > 1 S: right pan lowers "Limits: infrastructure cost · glitches · customer awareness · cybercrime" [F56]
 
 
-N089 · Challenge one: cyber security. Banks rely on SWIFT's security programme, ReBIT and annual audits; central banks test quantum-safe cryptography in B-I-S Project Leap.
+N089 · Challenge one: cyber security. Banks rely on SWIFT's security programme and annual audits, under R-B-I's cyber watch with its arm ReBIT; central banks test quantum-safe cryptography in B-I-S Project Leap.
 > 1 N: "1 · Cyber risk (SWIFT CSP, ReBIT, audits) · Quantum (BIS Project Leap, Dec 2025)" [F2, F47]
 
 
@@ -452,7 +452,7 @@ N100 · No, crypto is on the negative list, while permissioned blockchain and sm
 > 1 N: "Excluded (negative list) ✓" [F28, F31]
 
 
-N101 · Blank mind map check. Under Pipes and Plumbing, our Technology branch has six nodes. Name them before I show them.
+N101 · Today's technology topic has six parts. Try all six before I list them.
 > 1 M: blank map with 6 empty slots under "Pipes and plumbing → Technology" · H: 5 s
 
 
@@ -468,7 +468,7 @@ N105 · Next class is our module revision. Before we meet, note three recent rul
 > 1 C: preview card "Next: Module A full revision"
 
 
-N106 · [warmly] That wraps up our final topic in this module. Step away from the screen, rest well, and I'll see you in the revision class.
+N106 · [warmly] That wraps up our final topic in this module. Close the laptop for today, and I'll see you in the revision class.
 > 1 S: notebook closes gently
 
 

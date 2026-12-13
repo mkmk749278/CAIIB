@@ -1,5 +1,5 @@
-# A19c · "The paper trail of foreign investment" · CLASS EDITION (script c2, with cue sheet)
-* Status: **c2 locked**, 2026-12-02: independent review `review_c1.md` ADOPT WITH FIXES (2 H, 4 M, 7 L); every High and Medium fixed (ECB 2 event-based recall; next class = A20; BR Act s. 19(2) both 30 % limbs; chapter 2 split into forms and late fee, now four chapters; pre-incorporation cap "whichever is less" + 30 days / 1 year; counter documents for receipt and refund as bank practice) and the Lows applied (N076 'different signer' and N027 'five documents' dropped as unread). c1 = Gemini draft, 2026-11-24.
+# A19c · "The paper trail of foreign investment" · CLASS EDITION (script c3, with cue sheet)
+* Status: **c3 locked (2026-12-13, batch 5)**: strict Gemini listen-and-adjust 7/7 → 9/9 (`gemini_edits_batch5.md`), every edit checked; content review `course/bfm/_batches/review_batch5.md` 0 H / 1 M / 1 L, fixed (N097 recall no longer names the trays before the pause). Previous version kept as `script_class_c2.md`. Earlier: **c2 locked**, 2026-12-02: independent review `review_c1.md` ADOPT WITH FIXES (2 H, 4 M, 7 L); every High and Medium fixed (ECB 2 event-based recall; next class = A20; BR Act s. 19(2) both 30 % limbs; chapter 2 split into forms and late fee, now four chapters; pre-incorporation cap "whichever is less" + 30 days / 1 year; counter documents for receipt and refund as bank practice) and the Lows applied (N076 'different signer' and N027 'five documents' dropped as unread). c1 = Gemini draft, 2026-11-24.
 * Plan: course/bfm/A/plans_A.md §A19b/A19c (v4 split: A19c = A6.10, A6.11, A6.13, A6.14; v3 additions (8)–(11) = 4 additions). Course order v4: A19 → A19b → A19c → A20.
 * Syllabus: A6.10 (rules governing pledge of shares), A6.11 (operational guidelines: reporting forms & LSF), A6.13 (documents for obtaining foreign investment), A6.14 (documents for refund of foreign investment).
 * Facts: A19c_fact_sheet (rows [F1]–[F43]). Sums: A19c_numericals. Practice: A19c_practice.
@@ -85,7 +85,7 @@ N020 · Strict fence: the loan is for genuine business abroad only, never for in
 N021 · Route four: pledge to an R-B-I-registered N-B-F-C for bona-fide credit to the Indian investee company.
 > 1 C: card "Route 4 · RBI-registered NBFC (for Indian company's bona-fide credit)" [F8]
 
-N022 · Twin checks for N-B-F-Cs: a Board resolution before the loan, an auditor's certificate after use, and SEBI disclosures.
+N022 · Three checks for N-B-F-Cs: a Board resolution before the loan, an auditor's certificate after use, and SEBI disclosures.
 > 1 N: "NBFC: ex-ante Board resolution · ex-post Statutory Auditor cert · SEBI norms" [F9]
 
 N023 · If invocation makes an N-B-F-C breach credit concentration norms, how many days does it get to sell and cure the breach?
@@ -123,7 +123,7 @@ N032 · Second tray: reporting and late fees. From the first tray: what is a ban
 N033 · The lower of thirty per cent of the company's paid-up capital, and thirty per cent of the bank's own capital and reserves.
 > 1 N: "BR Act s. 19(2): 30% lower of the two ✓" [F5] · 2 M: "FIRMS / SMF & FLAIR reporting"
 
-N034 · Transactional foreign investment returns sit inside the Single Master Form—S-M-F—on R-B-I's F-I-R-M-S portal, covering nine forms.
+N034 · Transactional foreign investment returns sit inside the Single Master Form—S-M-F—on R-B-I's F-I-R-M-S portal, the Foreign Investment Reporting and Management System, covering nine forms.
 > 1 C: names-first card "FIRMS (firms.rbi.org.in) · Single Master Form (SMF) = 9 forms" [F14]
 
 N035 · First, the company registers its Entity Master, with one Entity User per entity.
@@ -138,7 +138,7 @@ N037 · Since four January twenty twenty-three, S-M-F forms are auto-acknowledge
 N038 · Now split the reporting table into two buckets: thirty-day forms and sixty-day forms.
 > 1 S: two-column table "30-day forms" vs "60-day forms"
 
-N039 · Thirty days: Form F-C-G-P-R by the Indian company from issue of F-D-I equity instruments—merging the old Advance Reporting Form.
+N039 · Thirty days: Form F-C-G-P-R, Foreign Currency Gross Provisional Return, by the Indian company from issue of F-D-I equity instruments—merging the old Advance Reporting Form.
 > 1 N: "FC-GPR · Company · 30d from issue (merged old ARF + FC-GPR)" [F17]
 
 N040 · Also thirty days: Form E-S-O-P by the company on grant; Form D-R-R by the domestic custodian from close of a D-R issue.
@@ -153,7 +153,7 @@ N042 · Also thirty days: Form C-N by a startup on issue, and by the resident pa
 N043 · And Form D-I for downstream investment: notify D-P-I-I-T in thirty days of investment, and file Form D-I in thirty days of allotment.
 > 1 N: "DI: notify DPIIT (30d investment) + Form DI to RBI (30d allotment)" [F25]
 
-N044 · Sixty days: Form F-C-T-R-S for transfers between a repatriable non-resident and a resident, or a non-repatriable non-resident.
+N044 · Sixty days: Form F-C-T-R-S, Foreign Currency Transfer of Shares, for transfers between a repatriable non-resident and a resident, or a non-repatriable non-resident.
 > 1 N: "FC-TRS · Resident (or non-repat PROI) · 60d from transfer OR payment (earlier)" [F18]
 
 N045 · File F-C-T-R-S within sixty days of transfer or payment, whichever is earlier—onus sits on the resident party.
@@ -163,22 +163,22 @@ N046 · Two F-C-T-R-S traps: a sale between a non-repatriable non-resident and a
 > 1 C: trap card "FC-TRS: Non-repat PROI ↔ Resident sale = EXEMPT · Deferred (25%/18m) = per tranche" [F19]
 
 N047 · Second sixty-day form: Form L-L-P Two, filed by the resident transferor or transferee within sixty days of receiving funds.
-> 1 N: "LLP(II) · Resident transferor/transferee · 60d from receipt of funds" [F23]
+> 1 N: "LLP(II) · Resident transferor/transferee · 60d from receipt of funds" [F23] · H: 3 s
 
 N048 · On stock exchanges, A-D banks file L-E-C F-I-I for F-P-Is, and, since June twenty twenty-six, Form L-E-C I-F-I for individual foreign investors.
 > 1 C: trap card "Old: LEC (NRI) → New (13 Jun 2026): Form LEC (IFI) for all individual PROIs" [F27] · 2 B: circle "LEC (IFI)"
 
-N049 · Annually, companies, L-L-Ps, and A-I-Fs with FDI or ODI file the F-L-A Return on F-L-A-I-R by fifteen July.
+N049 · Annually, companies, L-L-Ps, and A-I-Fs with FDI or ODI file the F-L-A Return — Foreign Liabilities and Assets — on F-L-A-I-R by fifteen July.
 > 1 C: card "FLA Return · FLAIR portal · Due 15 July · Companies, LLPs, AIFs with FDI/ODI" [F28]
 
 N050 · Unaudited accounts? File provisional figures by fifteen July and revise after audit with R-B-I approval. No balance sheet is attached.
 > 1 N: "FLA: unaudited ok, revise post-audit · Only share-app money or non-repat = EXEMPT · IFSC → IFSCA" [F29]
 
-N051 · Entities holding only share application money or only non-repatriable shares skip F-L-A; I-F-S-C entities file with I-F-S-C-A.
+N051 · Entities holding only share application money or only non-repatriable shares skip F-L-A; I-F-S-C entities file with I-F-S-C-A, the International Financial Services Centres Authority.
 > 1 G: "only share-app money = exempt" [F29]
 
 N051a · Forms and windows, tested. Window for F-C-G-P-R versus F-C-T-R-S? And who files Form D-R-R?
-> 1 S: Pause Check 2 · H: 3 s
+> 1 S: Pause Check 2 · H: 8 s
 
 N051b · Thirty days and sixty days. The domestic custodian files D-R-R. An easy hook: thirty-day issue forms, sixty-day transfer forms.
 > 1 N: "FC-GPR 30 d · FC-TRS 60 d · DRR: domestic custodian ✓" [F17, F18]
@@ -219,13 +219,13 @@ N060 · Press five crore times zero point zero two five per cent: twelve thousan
 > 1 S: keys "50000000 × 0.025 % = 12500 × 0.5 = 6250"
 
 N061 · Add seven thousand five hundred: thirteen thousand seven hundred fifty. Don't stop there. Round up to the hundred: thirteen thousand eight hundred rupees.
-> 1 S: keys "+ 7500 = 13750 → round UP to ₹100 → ₹13,800" · 2 N: "Trap: ₹13,750 forgets round-up · Correct = ₹13,800 ✓" [F32]
+> 1 S: keys "+ 7500 = 13750 → round UP to ₹100 → ₹13,800" · 2 N: "Trap: ₹13,750 forgets round-up · Correct = ₹13,800 ✓" [F32] · H: 3 s
 
-N062 · Faded sum: an L-L-P files L-L-P One for two crore rupees three months and ten days late. What is n?
+N062 · Try another: an L-L-P files L-L-P One for two crore rupees three months and ten days late. What is n?
 > 1 C: numerical card "Q2 (faded): LLP(I) ₹2,00,00,000 · 3 months 10 days late" · H: 3 s
 
 N063 · Round up to four months: four over twelve is zero point three three. Two crore times zero point zero two five per cent?
-> 1 S: keys "4 ÷ 12 = 0.33 · 20000000 × 0.025 % = 5000 × 0.33 = 1650"
+> 1 S: keys "4 ÷ 12 = 0.33 · 20000000 × 0.025 % = 5000 × 0.33 = 1650" · H: 4 s
 
 N064 · Five thousand. Times zero point three three gives sixteen fifty; add seven thousand five hundred for nine thousand one fifty—rounded up, nine thousand two hundred.
 > 1 S: keys "+ 7500 = 9150 → ₹9,200" · 2 N: "Q2 = ₹9,200 ✓" [F31, F32]
@@ -268,10 +268,10 @@ N075 · Now open the document checklist for obtaining foreign investment and fil
 N076 · One, portal onboarding: an Authority Letter on company letterhead, plus the user's own P-A-N.
 > 1 N: "1. Onboarding: Authority Letter + user's own PAN" [F34]
 
-N077 · Two, payment proof: F-I-R-C and investor K-Y-C from the overseas remitting bank—or a debit statement for repatriable accounts.
+N077 · Two, payment proof: F-I-R-C, Foreign Inward Remittance Certificate, and investor K-Y-C from the overseas remitting bank—or a debit statement for repatriable accounts.
 > 1 N: "2. Payment proof: FIRC + remitting-bank KYC (or Debit Statement)" [F35]
 
-N077a · At the counter, the bank usually also takes the company's declaration that shares will be issued within sixty days, and a copy of its M-O-A.
+N077a · At the counter, the bank usually also takes the company's declaration that shares will be issued within sixty days, and a copy of its Memorandum of Association, M-O-A.
 > 1 N: "usually (bank practice): declaration: shares within 60 days · copy of MOA" [F39, bank practice]
 
 N078 · Three, Valuation Certificate from a C-A, SEBI Merchant Banker, or practicing Cost Accountant—at most ninety days old on the investment date.
@@ -287,7 +287,7 @@ N080a · It needs a Statutory Auditor certificate, and reporting within thirty d
 > 1 N: "report 30 d of issue, ≤ 1 yr from incorporation · auditor cert" [F38]
 
 N081 · F-C-T-R-S adds transfer-agreement extracts and buyer-seller consent letters; excess inflow needs a note stating prior use, future use, or refund.
-> 1 N: "FC-TRS: transfer agreement + consent · Excess inflow: utilization/refund note" [F38]
+> 1 N: "FC-TRS: transfer agreement + consent · Excess inflow: utilization/refund note" [F38] · H: 3 s
 
 N082 · Now refunds. Shares must be allotted within sixty days of receiving the money.
 > 1 S: clock icon "60 days allot + 15 days refund" · 2 C: card "Allotment: 60 days from receipt (partly paid: 60d per call)" [F39]
@@ -339,10 +339,10 @@ N095 · Mixed check. A company refunds on Day eighty with interest, and files F-
 N096 · Day eighty is a FEMA contravention despite interest, and a four-year reporting delay exceeds three years, so it needs compounding.
 > 1 N: "Mixed check: Day 80 = FEMA contravention · 4 yrs late = compounding (>3 yrs) ✓" [F32, F42]
 
-N097 · Look at the blank mind map. Pause and recall the three trays: pledge routes, reporting with L-S-F, and inflow-refund documents.
+N097 · Now pause. From memory, name the three trays we filled today, and one rule from each.
 > 1 S: blank paper-trail mind map (3 empty branches) · H: 5 s
 
-N098 · The full map: pledge routes; thirty- and sixty-day forms, fifteen July F-L-A, uniform L-S-F; and receipt and refund documents.
+N098 · Here is the full recap: pledge routes; thirty- and sixty-day forms, fifteen July F-L-A, uniform L-S-F; and receipt and refund documents.
 > 1 S: full mind map illuminates · 2 N: "You can now handle: A6.10 Pledge · A6.11 Reporting & LSF · A6.13 Inflow Docs · A6.14 Refund Docs"
 
 N099 · Homework: a company allots eight crore rupees of equity shares and files F-C-G-P-R nine months late. Calculate L-S-F on your calculator.
