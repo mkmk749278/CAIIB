@@ -321,7 +321,7 @@ N057 · Now change one fact. Suppose the security, after the cut and costs, woul
 > 1 C: card "Same file · realisable security falls to ₹4 L"
 
 
-N058 · The rule compares that with the loan outstanding, sixty lakh. Ten per cent of sixty is six lakh, and four is below it.
+N058 · The rule compares that with the gross loan outstanding, sixty lakh. Ten per cent of sixty is six lakh, and four is below it.
 > 1 S: keys "60 × 10 % = 6" · 2 N: "₹4 L < ₹6 L (10 % of the outstanding, IRACP 68(2))" [F8, F38]
 
 
@@ -467,7 +467,7 @@ N080b · Old notes say one hundred eighty plus ninety, two hundred seventy days.
 
 
 N081 · The code was amended again in April twenty twenty-six. Its parts start in stages, so keep to these basics for the exam.
-> 1 C: card "IBC (Amendment) Act, 2026 (Act 6 of 2026, assent 6 Apr 2026): commencement in stages · re-check at the freeze" [F31, F42]
+> 1 C: card "IBC (Amendment) Act, 2026 (Act 6 of 2026, assent 6 Apr 2026): commencement in stages · re-check at the freeze" [F31, F42] · H: 2 s
 
 
 N082 · Road three: sell the bad loan. An A-R-C, an asset reconstruction company, buys bad loans from banks and works to recover them.
@@ -539,7 +539,7 @@ N093 · Suspense first, then security, then cover. And no: a plain N-P-A needs e
 > 1 N: "Suspense → security → ECGC · entire arrears / monitoring period" [F15, F16, F20, F22]
 
 
-N094 · Now explain today to Sahana as if she missed it: the case steps, then the three roads. Say it aloud before the map fills.
+N094 · Now explain today to Sahana as if she missed it: the case steps, then the three roads. Pause five seconds and say it aloud before I recap.
 > 1 S: Module D mind map, asset-quality branch with 3 empty boxes · 2 H: 5 s
 
 

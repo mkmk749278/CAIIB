@@ -37,7 +37,7 @@ N004 · Last class ended on a question: short deposits, long loans, so who manag
 > 1 C: card "Short deposits · long loans · who manages the mismatch?"
 
 
-N005 · ALCO questions come up in this exam again and again, and near the end there is a margin to split, so keep a pen close.
+N005 · Questions on ALCO — the Asset Liability Management Committee — come up in this exam again and again, and near the end there is a margin to split, so keep a pen close.
 > 1 N: "Exam note: ALCO & ALM asked repeatedly" · 2 S: small calculator icon in corner
 
 
@@ -184,7 +184,7 @@ N037 · Third is ALCO, the Asset Liability Management Committee, headed by the c
 > 1 G: ALCO tier · 2 M: node "ALCO" [F19]
 
 
-N038 · Its members are the heads of investment, credit, treasury, international banking, risk and economic research, helped by an A-L-M support group.
+N038 · Its members are the heads of investment, credit, treasury, international banking, risk and economic research; and fourth, an A-L-M support group helps them.
 > 1 S: ALCO table between the two shelves; Support Group desk beside it [F19, F22]
 
 N038a · Farhan's Mid-Office numbers from our treasury classes feed straight into this table.
@@ -244,7 +244,7 @@ N049a · Careful: I-R-S here is the swap. The I-R-S statement from earlier is th
 > 1 C: "IRS = Interest Rate Swap (tool) · IRS statement = Interest Rate Sensitivity (ladder)"
 
 
-N050 · Two quick ones before we look at the policies. Who heads ALCO?
+N050 · Three quick ones before we look at the policies. One: who heads ALCO?
 > 1 S: question card · H: 3 s
 
 
@@ -303,7 +303,7 @@ N061c · They are not ALCO's. ALCO looks after cash and interest rates.
 
 
 N062 · The transfer pricing policy, decided by ALCO within the Board's risk tolerance, sets how money is priced between the bank's own units.
-> 1 G: FTP folder [F28, F31]
+> 1 G: FTP folder [F28, F31] · H: 2 s
 
 
 N063 · Who approves the main risk policies, and how often must the Board review them?
@@ -321,7 +321,7 @@ N065a · And FEDAI's, the Foreign Exchange Dealers' Association of India, for fo
 > 1 G: FEDAI badge [F34]
 
 
-N066 · Quick one on the folders: how often must the Board look at the liquidity policy and the cash-crunch plan?
+N066 · Two quick ones on the folders. One: how often must the Board look at the liquidity policy and the cash-crunch plan?
 > 1 S: question card · H: 3 s
 
 

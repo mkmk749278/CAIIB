@@ -127,7 +127,7 @@ N024 · A Central Government guarantee keeps a loan out of N-P-A until the Gover
 > 1 C: trap card "Central Govt: NPA only on repudiation when invoked · State Govt: normal 90 days" [F10]
 
 
-N025 · When several banks lend together, a consortium, each goes by the money it actually received. If the lead bank holds back its share: N-P-A.
+N025 · When several banks lend together, a consortium, each goes by the money it actually received. If the lead bank collects money but holds back another bank's share, that bank marks the loan N-P-A.
 > 1 N: "Consortium: each bank's own recovery" [F11]
 
 
@@ -168,7 +168,7 @@ N031 · The bank cannot book the old unpaid interest when it takes one over. Any
 
 
 N032 · Money actually received from it goes to other income, in the year it arrives.
-> 1 N: "SNFA receipts = other income (year realised)" [F15]
+> 1 N: "SNFA receipts = other income (year realised)" [F15] · H: 2 s
 
 
 N033 · Before Prakash opens the next file, two for you. A borrower's housing loan is standard; his car loan is N-P-A. Status of both?
@@ -321,7 +321,7 @@ N068 · Sugarcane's season here is eighteen months. Unpaid seven months, Subba R
 > 1 G: folder 1 (Subba Rao) stamped "STANDARD" in green [F22]
 
 
-N068a · When would it turn N-P-A? Only if still unpaid one full season after its due date: eighteen months after thirty-first August.
+N068a · Seven months before thirty-first March was thirty-first August. So it turns N-P-A only if still unpaid one full season after that due date: eighteen months after thirty-first August.
 > 1 C: card "Long crop: NPA after 1 season overdue · cane 18 m → 31 Aug + 18 m" [F22]
 
 
@@ -402,7 +402,7 @@ N084a · Credit bureaus keep everyone's loan record. Still, the ninety days coun
 
 
 N085 · So Prakash was right: two. Krishna Hardware and Mr. Ravi are N-P-As on thirty-first March; Subba Rao's cane loan is still standard.
-> 1 S: 3 folders: sugarcane green · cash credit red · card red [F22, F24, F29]
+> 1 S: 3 folders: sugarcane green · cash credit red · card red [F22, F24, F29] · H: 2 s
 
 
 N086 · To climb back to standard, an N-P-A must clear all overdue interest and principal, on every loan the borrower has.
@@ -514,7 +514,7 @@ N109 · Press four divided by fifty equals: zero point zero eight. Eight per cen
 > 1 N: "4 ÷ 50 = 0.08 (8% < 10%) → straightaway LOSS" [F36]
 
 
-N110 · One rule issued, coming. RBI's Expected Credit Loss Directions, E-C-L, were issued on twenty-seventh April twenty twenty-six; they start on first April twenty twenty-seven.
+N110 · One more rule is already issued and coming soon. RBI's Expected Credit Loss Directions, E-C-L, were issued on twenty-seventh April twenty twenty-six; they start on first April twenty twenty-seven.
 > 1 C: "ISSUED, COMING" card "Asset Classification, Provisioning and Income Recognition Directions 2026 (ECL): issued 27 Apr 2026 · in force 1 Apr 2027" [F38]
 
 
@@ -551,7 +551,7 @@ N119 · Paddy is standard: it needs two seasons. The card is N-P-A. And security
 > 1 N: "1. Standard · 2. NPA · 3. Straightaway loss" [F22, F29, F36]
 
 
-N120 · Picture the asset quality branch of our balance-sheet map, three boxes still empty. Tell Sahana what goes in each.
+N120 · Sahana's year-end notes need three headings from today. Give them to her before I fill the boxes.
 > 1 M: asset quality branch with 3 empty boxes · 2 H: 5 s
 
 

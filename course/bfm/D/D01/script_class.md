@@ -126,7 +126,7 @@ N027 · Banks still follow the older Accounting Standards; Ind AS, India's versi
 > 1 N: "Companies AS Rules apply · Ind AS deferred" [F8]
 
 
-N028 · Here is the whole map on one screen; copy it down.
+N028 · Here is the whole schedule map; jot it down.
 > 1 S: full one-screen map of Schedules 1–16 + 17 / 18 [F10]
 
 
@@ -229,7 +229,7 @@ N050a · Inter-office adjustments are money in transit between the bank's own br
 > 1 N: "Sch 5: bills payable · inter-office (net credit) · interest accrued" [F17]
 
 N050b · Standard asset provisions are a small cushion kept even on good loans. And provision for tax also sits here.
-> 1 N: "Sch 5: standard asset provisions · tax provision" [F17]
+> 1 N: "Sch 5: standard asset provisions · tax provision" [F17] · H: 2 s
 
 
 N051 · Now the right shelf, Uses of Funds. Schedule six is cash in hand and balances with RBI.
@@ -314,7 +314,10 @@ N066c · Forty-six thousand crore. The guarantees sit on the dotted shelf, below
 > 1 N: "500 + 1500 + 40000 + 3000 + 1000 = 46000 ✓ · 46000 + 9000 = 55000 ✗" · B: box round "46,000"
 
 N066d · Check the right shelf: cash and RBI two thousand, banks fifteen hundred, investments twelve thousand, advances twenty-eight thousand, fixed eight hundred, other seventeen hundred.
-> 1 N: "2000 + 1500 + 12000 + 28000 + 800 + 1700 = 46000 ✓ same total" · H: 3 s
+> 1 N: "2000 + 1500 + 12000 + 28000 + 800 + 1700 = ?" · H: 3 s
+
+N066e · Add those six and you get the exact same forty-six thousand crore: both shelves balance.
+> 1 N: "= 46,000 ✓ same total as the left shelf" · B: tick both totals
 
 ## Chapter 3 · Placement Traps
 
@@ -527,7 +530,7 @@ N111 · Overdue fixed deposit is Schedule three, Demand Deposits; corporate debe
 > 1 N: "Sch 3(I) · Sch 8(I)(iv) · Sch 16(XI) ✓" [F26, F30, F37]
 
 
-N112 · Look at our blank Module D mind map. Fill in today's three branches from memory before I reveal them.
+N112 · Three branches grew on the Module D map today. Can you name all three before I do?
 > 1 S: blank Mind Map D (two shelves centre, 3 empty branches) · H: 5 s
 
 
