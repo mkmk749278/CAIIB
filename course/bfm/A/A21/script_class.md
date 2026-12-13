@@ -68,7 +68,7 @@ N014 · Actually, exchange control started earlier, on three September nineteen 
 > 1 B: strike "1947?" · 2 N: "3 Sep 1939 · Defence of India Rules (wartime)" [F1] · 3 S: timeline ribbon starts at "1939"
 
 
-N016 · Statutory backing arrived with F-E-R-A nineteen forty-seven, then the strict F-E-R-A nineteen seventy-three, a criminal law, from one January nineteen seventy-four.
+N016 · Statutory backing arrived with F-E-R-A, the Foreign Exchange Regulation Act, nineteen forty-seven, then the strict F-E-R-A nineteen seventy-three, a criminal law, from one January nineteen seventy-four.
 > 1 N: "1947: FERA 1947 → 1 Jan 1974: FERA 1973 (conserve forex; criminal)" [F2, F3] · 2 G: "conserve · criminal" on timeline
 
 
@@ -147,14 +147,14 @@ N034 · Who makes F-E-M-A Rules and who makes Regulations? Pause three seconds a
 
 
 N035 · Section forty-six gives the Central Government power to make Rules; section forty-seven gives R-B-I power to make Regulations.
-> 1 N: "s. 46 Central Govt = Rules · s. 47 RBI = Regulations ✓" [F13]
+> 1 N: "s. 46 Central Govt = Rules · s. 47 RBI = Regulations ✓" [F13] · H: 3 s
 
 
 N036 · Now compounding under the twenty twenty-four Rules and R-B-I's October twenty twenty-six Master Direction.
 > 1 S: Compounding card "Rules 2024 + MD Oct 2026" [F14]
 
 
-N037 · Application fee is ten thousand rupees plus eighteen percent G-S-T, filed physically or on R-B-I's P-R-A-V-A-A-H portal.
+N037 · Application fee is ten thousand rupees plus eighteen percent G-S-T, filed physically or on R-B-I's online licensing portal, P-R-A-V-A-A-H.
 > 1 N: "Fee: ₹10,000 + 18% GST · PRAVAAH or physical" [F14]
 
 
@@ -162,7 +162,7 @@ N038 · Authorities must pass the order within one hundred eighty days, and the 
 > 1 N: "Order ≤ 180 days · Payment ≤ 15 days" [F14]
 
 
-N039 · R-B-I compounds all contraventions except section three-a, with raised ceilings: A-G-M sixty lakh, D-G-M two point five crore.
+N039 · R-B-I compounds all contraventions except section three-a — unauthorised forex dealing — with raised ceilings: A-G-M sixty lakh, D-G-M two point five crore.
 > 1 N: "RBI ceilings: AGM ≤₹60L · DGM ≤₹2.5Cr · GM ≤₹5Cr · CGM >₹5Cr" [F15]
 
 
@@ -187,7 +187,7 @@ N048 · Three quick ones on the history. One: what exact year did exchange contr
 
 
 N049 · Two: who makes F-E-M-A Regulations, and under which section? Three: who compounds a section three-a contravention?
-> 1 C: "Q1 Year? | Q2 Regulations section? | Q3 s. 3(a) compounding?" · H: 5 s
+> 1 C: "Q1 Year? | Q2 Regulations section? | Q3 s. 3(a) compounding?" · H: 8 s
 
 
 N050 · Answers: nineteen thirty-nine under Defence of India Rules; R-B-I under section forty-seven; Enforcement Directorate for section three-a.
@@ -215,7 +215,7 @@ N055 · From six May twenty twenty-six, fresh authorisations via P-R-A-V-A-A-H c
 > 1 B: strike "1–5 yr renewal" · 2 N: "Valid until revoked or surrendered · 3 fresh categories via PRAVAAH" [F19, F25] · M: Referees → AD categories
 
 
-N056 · No fresh money-changer licences, but existing F-F-M-Cs stay as a fourth category and can renew.
+N056 · No fresh money-changer licences, but existing Full-Fledged Money Changers, F-F-M-Cs, stay as a fourth category and can renew.
 > 1 N: "No fresh FFMC licences · existing FFMCs renewable" [F19, F24]
 
 
@@ -260,7 +260,7 @@ N066 · Only A-D One or Two can appoint Forex Correspondents, as their agents, a
 
 
 N067 · Old franchisees could only buy forex, not sell it; Forex Correspondents can do both, recorded in the principal's books.
-> 1 C: compare card "Old Franchisee (buy only) vs FxC (buy & sell)" [F26, F27]
+> 1 C: compare card "Old Franchisee (buy only) vs FxC (buy & sell)" [F26, F27] · H: 3 s
 
 
 N068 · Let us run three quick sums on our basic calculator. Worked example: a firm contravenes F-E-M-A by forty lakh rupees.
@@ -279,7 +279,7 @@ N071 · Common mistake: applying the two-lakh cap instead of three times when th
 > 1 C: error card "Trap: ₹2L applies ONLY when amount is NOT quantifiable" [F12]
 
 
-N072 · Faded check: an Authorised Person ignores an R-B-I direction for fifteen extra days under section eleven, sub-section three.
+N072 · Try another: an Authorised Person ignores an R-B-I direction for fifteen extra days under section eleven, sub-section three.
 > 1 S: Calculator panel "Faded Q2: s. 11(3) AP penalty (15 extra days)" · H: 8 s
 
 
@@ -300,7 +300,7 @@ N076 · The licence ladder, tested. One: what is A-D Category-Two's per-transact
 
 
 N077 · Two: can an F-F-M-C appoint a Forex Correspondent? Three: by when must existing franchisees wind down?
-> 1 C: "Q1 AD-II trade cap? | Q2 FFMC appoint FxC? | Q3 Franchisee end?" · H: 5 s
+> 1 C: "Q1 AD-II trade cap? | Q2 FFMC appoint FxC? | Q3 Franchisee end?" · H: 8 s
 
 
 N078 · Answers: twenty-five lakh rupees; no, only A-D One or Two can; six May twenty twenty-eight.
@@ -320,7 +320,7 @@ N081 · Section twelve. Keep that in mind because many bankers confuse F-E-D-A-I
 > 1 N: "RBI inspects under FEMA s. 12 ✓" [F11] · M: Referees → FEDAI
 
 
-N082 · F-E-D-A-I began in nineteen fifty-eight as an association of banks dealing in forex; today it is a not-for-profit company.
+N082 · F-E-D-A-I, the Foreign Exchange Dealers' Association of India, began in nineteen fifty-eight as an association of banks dealing in forex; today it is a not-for-profit company.
 > 1 N: "FEDAI: 1958 association · now a not-for-profit company · members: ADs" [F29]
 
 
@@ -359,7 +359,7 @@ N088c · Every deal confirmation carries the clause "subject to F-E-D-A-I rules"
 > 1 G: "Subject to the Rules & Regulations of FEDAI" [F40]
 
 
-N088d · Rule eight: a bank that delivers interbank funds late pays two percent over that currency's overnight benchmark, such as SOFR.
+N088d · Rule eight: a bank that delivers interbank funds late pays two percent over that currency's overnight benchmark, such as S-O-F-R, the Secured Overnight Financing Rate for U-S dollars.
 > 1 N: "Rule 8: late interbank delivery → overnight ARR + 2%" · 2 C: trap card "Old benchmarks (Barclays base, Citibank prime) ✗ · overnight ARRs ✓" [F41]
 
 
@@ -387,11 +387,11 @@ N089 · On the last working day of each month, F-E-D-A-I publishes revaluation r
 > 1 N: "Month-end Revaluation Rates → uniform closing rate for all banks" [F34]
 
 
-N090 · Do not mix it up: F-B-I-L, not F-E-D-A-I, has published the daily reference rate since twenty eighteen.
+N090 · Do not mix it up: F-B-I-L, Financial Benchmarks India Limited, not F-E-D-A-I, has published the daily reference rate since twenty eighteen.
 > 1 C: split card "FBIL: daily reference rate (2018) | FEDAI: month-end revaluation" [F34]
 
 
-N091 · Finally, four global referees. One: B-I-S in Basel, Switzerland, opened nineteen thirty.
+N091 · Finally, four global referees. One: B-I-S, the Bank for International Settlements, in Basel, Switzerland, opened nineteen thirty.
 > 1 S: Global Bodies card (4 pins on world map) · 2 N: "BIS: Basel (1930) · bank for central banks · hosts BCBS (1974)" [F35] · M: Referees → international bodies
 
 
@@ -407,12 +407,12 @@ N094 · Three: SWIFT in La Hulpe, Belgium, founded nineteen seventy-three — a 
 > 1 N: "SWIFT: La Hulpe, Belgium (1973) · messaging only" [F37]
 
 
-N095 · Four: the World Bank in Washington, D-C, conceived in nineteen forty-four, with five group institutions led by I-B-R-D and I-D-A.
+N095 · Four: the World Bank in Washington, D-C, conceived in nineteen forty-four, with five group institutions led by its main lending arms, I-B-R-D and I-D-A.
 > 1 N: "World Bank: Washington, D.C. (1944) · 5 institutions (IBRD, IDA, IFC, MIGA, ICSID)" [F38]
 
 
 N096 · The referees, tested. One: who represents India at the I-C-C? Two: how many rules are in F-E-D-A-I's tenth edition?
-> 1 S: Pause Check 3 card (Q1–Q3) · H: 4 s
+> 1 S: Pause Check 3 card (Q1–Q3) · H: 8 s
 
 
 N097 · Three: where is the Basel Committee on Banking Supervision headquartered?
@@ -448,7 +448,7 @@ N104 · Answers: no, A-D Two's trade cap is twenty-five lakh per transaction; an
 > 1 N: "1: No (>₹25L cap) ✓ · 2: ED only ✓" [F15, F22]
 
 
-N105 · Blank mind map on screen. Five seconds to name all five referee nodes from memory.
+N105 · Five referee groups. Say them aloud before the recap.
 > 1 S: blank mind map "Referees" (5 empty branches) · H: 5 s
 
 

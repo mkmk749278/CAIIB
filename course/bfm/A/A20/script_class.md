@@ -62,8 +62,8 @@ N012 · Under Section eighteen of the S-E-Z Act, two thousand five, Government a
 N013 · Under FEMA's I-F-S-C regulations, every permitted I-F-S-C financial institution is treated as a person resident outside India.
 > 1 N: "FEMA 339/2015 Reg 3: IFSC unit = person resident outside India" [F2] · B: box "resident outside India"
 
-N014 · An I-F-S-C sits outside India for every Indian law? Not quite.
-> 1 C: misconception card "Outside India for all laws?"
+N014 · Does an I-F-S-C sit outside India for every Indian law?
+> 1 C: misconception card "Outside India for all laws?" · H: 2 s
 
 N015 · Not true. It is non-resident only for FEMA; domestic Indian laws still apply unless specifically exempted.
 > 1 B: strike misconception · 2 N: "Non-resident for FEMA only; domestic laws apply unless exempted" [F4]
@@ -75,7 +75,7 @@ N016 · India's first I-F-S-C sits at GIFT City in Gandhinagar, Gujarat.
 N018 · Date trap: some classes say GIFT City started in twenty nineteen. When did it actually begin?
 > 1 C: trap card "Start date: 2019 vs ?" · H: 3 s
 
-N019 · Twenty fifteen. FEMA's I-F-S-C rules came in March twenty fifteen, and R-B-I's I-B-U rules in April.
+N019 · Twenty fifteen. FEMA's I-F-S-C rules came in March twenty fifteen, and R-B-I's I-B-U — I-F-S-C Banking Unit — rules in April.
 > 1 N: "Notified & operational: 2015 (not 2019)" [F6]
 
 N020 · Why build it? To onshore international business routed through Singapore, Dubai, London, and Hong Kong.
@@ -85,7 +85,7 @@ N021 · It also acts as a testing ground for reforms, letting banks test global 
 > 1 N: "Purpose: onshore offshore business + testing ground for reforms" [F7]
 
 N022 · Picture six shops inside the fence: banking, capital markets, fund management, insurance, leasing and bullion, and fintech hubs.
-> 1 S: six labelled shops inside GIFT fence: "Banking · Capital Markets · Funds · Insurance · Aircraft/Ship Leasing & Bullion · FinTech & Universities" [F8]
+> 1 S: six labelled shops inside GIFT fence: "Banking · Capital Markets · Funds · Insurance · Aircraft/Ship Leasing & Bullion · FinTech & Universities" [F8] · H: 3 s
 
 N023 · Tax reliefs are given by the Finance Acts and the Income-tax Act, twenty twenty-five, effective April twenty twenty-six.
 > 1 N: "Tax reliefs: Income-tax Act, 2025 (w.e.f. 1 Apr 2026) & Finance Acts" [F9]
@@ -137,7 +137,7 @@ N036 · That ended in twenty twenty. Today one unified regulator governs I-F-S-C
 N037 · Set up on twenty-seven April twenty twenty under the I-F-S-C-A Act, twenty nineteen, it sits at GIFT City, Gandhinagar.
 > 1 N: "IFSCA: est. 27 Apr 2020 (IFSCA Act 2019, s. 4) · HQ: GIFT City, Gandhinagar" [F13]
 
-N038 · Watch four badges merge into one: I-F-S-C-A took over the powers of R-B-I, S-E-B-I, I-R-D-A-I, and P-F-R-D-A from October twenty twenty.
+N038 · Watch four badges merge into one: I-F-S-C-A took over the powers of R-B-I, S-E-B-I, and the insurance and pension regulators, I-R-D-A-I and P-F-R-D-A, from October twenty twenty.
 > 1 S: four badges (RBI, SEBI, IRDAI, PFRDA) merging into one IFSCA badge · 2 N: "Replaced RBI, SEBI, IRDAI, PFRDA inside IFSC (1 Oct 2020)" [F14] · G: glow "four"
 
 N039 · In November twenty twenty, I-F-S-C-A's Banking Regulations superseded R-B-I's twenty fifteen I-B-U circular.
@@ -149,13 +149,13 @@ N040 · So I-F-S-C-A—not R-B-I—licenses I-B-Us and approves I-B-U derivative
 N041 · An I-B-U follows I-F-S-C-A's Banking Handbook plus its parent's home-regulator norms, unless I-F-S-C-A specifies otherwise.
 > 1 N: "Framework: IFSCA Banking Handbook + Home Regulator norms" [F16]
 
-N042 · Every Banking Unit follows I-F-S-C-A's twenty twenty-two A-M-L, C-F-T, and K-Y-C Guidelines under P-M-L-A.
+N042 · Every Banking Unit follows I-F-S-C-A's twenty twenty-two Anti-Money Laundering, Counter-Financing of Terrorism, and K-Y-C Guidelines under P-M-L-A.
 > 1 N: "AML/CFT/KYC: IFSCA Guidelines 2022 strictly apply" [F17]
 
 N043 · Catch two safety-net traps. First, Lender of Last Resort support from R-B-I is not available.
 > 1 N: "NO RBI Lender of Last Resort (LOLR) support" [F18] · B: box "NO RBI LOLR"
 
-N044 · Second, are I-B-U deposits insured by D-I-C-G-C up to five lakh rupees like domestic branch deposits?
+N044 · Second, are I-B-U deposits insured by D-I-C-G-C — the Deposit Insurance and Credit Guarantee Corporation — up to five lakh rupees like domestic branch deposits?
 > 1 C: trap card "IBU deposits insured by DICGC?" · H: 3 s
 
 N045 · Older rules said no deposit insurance at all. Today I-F-S-C-A says they are insured only where the D-I-C-G-C Act applies, so never assume cover.
@@ -188,10 +188,10 @@ N052 · Recall from Chapter two: does an I-B-U follow only I-F-S-C-A rules, or a
 N053 · Both: I-F-S-C-A norms plus its home regulator's directions unless I-F-S-C-A specifies otherwise.
 > 1 N: "IFSCA + Home Regulator ✓" [F16]
 
-N054 · Now let us set up Deccan Bank's I-B-U. Indian banks, excluding co-operative banks, and foreign banks apply via S-W-I-T.
+N054 · Now let us set up Deccan Bank's I-B-U. Indian banks, excluding co-operative banks, and foreign banks apply via S-W-I-T, the Single Window I-T System.
 > 1 N: "Eligible: Indian banks (no co-op) & Foreign banks via SWIT" [F21] · 2 M: node "IBU"
 
-N055 · Since July twenty twenty-three, a bank may open an I-B-U branch or an I-B-C subsidiary company.
+N055 · Since July twenty twenty-three, a bank may open an I-B-U branch or an I-B-C — I-F-S-C Banking Company — subsidiary.
 > 1 N: "IBU = branch · IBC = subsidiary (added Jul 2023)" [F22]
 
 N056 · Write this down: minimum regulatory capital is twenty million dollars for an I-B-U at parent level, and fifty million for an I-B-C.
@@ -212,7 +212,7 @@ N060 · By contrast, an I-B-C subsidiary must maintain statutory reserves under 
 N061 · For individual deposits, an I-B-U maintains a daily Retail Deposit Reserve Ratio, or R-D-R-R, at three percent of previous-day balances.
 > 1 N: "RDRR = 3% daily on individual deposits (prev. working day)" [F27] · G: glow "3%"
 
-N062 · L-C-R and N-S-F-R apply, and with I-F-S-C-A's prior approval, both may be maintained at parent level.
+N062 · Liquidity Coverage Ratio, L-C-R, and Net Stable Funding Ratio, N-S-F-R, apply, and with I-F-S-C-A's prior approval, both may be maintained at parent level.
 > 1 N: "LCR & NSFR: IBU level, or parent level with IFSCA approval" [F28]
 
 N063 · Older books give exposure limits of five and ten percent of the parent's Tier one. Today they follow I-F-S-C-A's directions and the parent's home rules.
@@ -228,7 +228,7 @@ N064 · Worked sum: Deccan Bank's I-B-U holds twelve million corporate deposits 
 N065 · Corporate deposits are exempt from R-D-R-R. Key four point five million times three percent equals one hundred thirty-five thousand dollars.
 > 1 N: "4500000 × 3 % = USD 135,000 ✓ (Trap: 3% of 16.5M = 495,000 wrong)" [F27]
 
-N066 · Faded check: resident individuals two point five million, plus one point five million from N-R-Is. R-D-R-R?
+N066 · Try another: resident individuals two point five million, plus one point five million from N-R-Is. R-D-R-R?
 > 1 S: faded sum card "Individuals USD 2.5M + NRIs USD 1.5M · RDRR (3%)?" · H: 8 s
 
 N067 · Four million times three percent: one hundred twenty thousand dollars.
@@ -238,7 +238,7 @@ N068 · Your turn, fifteen seconds. Individual deposits eight million, corporate
 > 1 S: your-turn card "Indiv = USD 8M · Corp = USD 20M · Find RDRR" · H: 15 s
 
 N069 · Corporate deposits are exempt, so eight million times three percent: two hundred forty thousand dollars.
-> 1 N: "8000000 × 3 % = USD 240,000 ✓ (corporate 20M exempt)" [F27]
+> 1 N: "8000000 × 3 % = USD 240,000 ✓ (corporate 20M exempt)" [F27] · H: 3 s
 
 N070 · Now the I-B-U can and cannot table. I-B-Us operate in fifteen specified foreign currencies—expanded from eleven in July twenty twenty-four.
 > 1 S: Can / Cannot table · 2 N: "CAN: 15 specified FCYs (added SEK, NOK, NZD, DKK on 4 Jul 2024); reports in USD" [F30]
@@ -288,7 +288,7 @@ N083 · Fifteen, after adding the Swedish, Norwegian and Danish crowns and the N
 N084 · Now the F-P-I relaxations card. I-F-S-C exchanges trade for most of the day and night.
 > 1 S: FPI Relaxations Card · 2 M: node "FPIs at GIFT" · 3 N: "IFSC exchanges: long trading hours" [F36]
 
-N085 · F-P-Is trade non-agri commodity derivatives, equity and currency derivatives, and Masala Bonds with zero S-T-T, C-T-T, and capital gains tax.
+N085 · F-P-Is trade non-agri commodity derivatives, equity and currency derivatives, and Masala Bonds with zero securities or commodities transaction tax — S-T-T and C-T-T — and zero capital gains tax.
 > 1 N: "Non-agri commodity derivatives · 0% STT/CTT/capital gains" [F10, F12, F36]
 
 N086 · Onboarding is lighter, and foreign investors can trade through a nominee account structure.
@@ -330,13 +330,13 @@ N096 · Up to three months from receipt under the October twenty twenty-five FEM
 N097 · Deccan Bank's case is settled: I-F-S-C-A licenses its I-B-U with twenty million capital, and FEMA treats it as non-resident.
 > 1 S: opening card resolved: "License: IFSCA ✓ · FEMA: Non-resident ✓ · capital USD 20M ✓" [F2, F15, F24]
 
-N098 · Mixed check: can an A-D Category-One bank with an I-B-U offer a speculative rupee N-D-D-C to a non-resident now?
+N098 · Mixed check: can an A-D Category-One bank with an I-B-U offer a speculative rupee non-deliverable derivative contract, N-D-D-C, to a non-resident now?
 > 1 S: mixed check card "Speculative INR NDDC to non-resident in Nov 2026?" · H: 4 s
 
 N099 · No. Since October twenty twenty-six, R-B-I allows rupee N-D-D-Cs to non-residents only for hedging.
 > 1 N: "No — hedging only since 12 Oct 2026 ✓" [F41]
 
-N100 · Look at our blank mind map for five seconds and name today's four nodes from memory.
+N100 · Four topics today. Name them to yourself before I say them.
 > 1 M: blank Module A IFSC branch (4 empty slots) · H: 5 s
 
 N101 · Special zone I-F-S-C, I-F-S-C-A replacing four regulators, I-B-U with twenty million capital, and F-P-Is at GIFT City.
@@ -351,5 +351,5 @@ N103 · Homework: an I-B-U holds six point two million dollars of individual dep
 N104 · Next class, back onshore: an airport money-changer, a bank branch, and a travel agent sell dollars—who allowed each one?
 > 1 S: preview card "Next class: RBI, FEMA, 2026 AD Categories & FEDAI"
 
-N105 · [warmly] That is our tour of the special zone complete. Close the map, rest well, and I will meet you in the next class.
+N105 · [warmly] That is our tour of the special zone complete. Rest well, and I will meet you in the next class.
 > 1 S: closing card "See you next class"

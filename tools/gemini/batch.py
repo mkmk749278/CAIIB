@@ -206,6 +206,9 @@ def apply(lid, name):
     s = script.read_text(encoding="utf-8")
     head, body = s.split("\n---\n", 1)
     paras = body.split("\n\n")
+    # some scripts space lines with an extra blank line: keep those newlines aside so line ids still match
+    pre = [len(x) - len(x.lstrip("\n")) for x in paras]
+    paras = [x.lstrip("\n") for x in paras]
     idx = {}
     for i, p in enumerate(paras):
         mm = SPOKEN.match(p.split("\n")[0])
@@ -286,7 +289,7 @@ def apply(lid, name):
             cue += f" · H: {hold} s" if hold else ""
             block.append(f"{nid} · {text}\n{cue}")
         paras[idx[i]] = (base or "") + ("\n\n" if base else "") + "\n\n".join(block)
-    out = head + "\n---\n" + "\n\n".join(p for p in paras if p is not None)
+    out = head + "\n---\n" + "\n\n".join("\n" * pre[k] + p for k, p in enumerate(paras) if p is not None)
     script.write_text(out, encoding="utf-8")
     print(f"{lid}: {len(repl)} lines replaced or deleted, {sum(len(v) for v in adds.values())} added")
     for w in warn:
