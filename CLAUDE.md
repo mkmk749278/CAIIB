@@ -108,6 +108,12 @@ Never a new loose doc.
   watches each cut as a viewer, writes and fixes the code; Claude runs `tools/gemini/visuals_round.py <ID> <round> --pr N`
   (pull → gate → render → checks → 12-frame look sheet → fix list), adds its own quality points, sends the email at
   once. The owner sees a cut only when the checks are clean, Gemini says PASS and Claude's own look agrees.
+  **r7 720p PASSED (2026-12-13): owner to watch** (Drive `BFM/A00c/renders/r7_720p.mp4`,
+  https://drive.google.com/file/d/1zt2VmEa-7buYDzAnRmrExDP0RHKUF0td/view): rounds r1 → r7 (247 → 4 sentences with no
+  beat, 74 → 0 still stretches, 0 frozen, 0 hard cuts); Gemini watched r7 in full motion, PASS; Claude's look agrees
+  (three last edits by Claude: map leaf "econ · pipes · mood", no 1993 give-away in the N140 pause, "a common counter
+  trap"). After the owner's OK: the 1080p master (scale 1) on the runners. Never run `visuals_gate.py` after a hand
+  edit (it rewrites the tsx from the inbox copy).
   **Drive token:** on 2026-12-13 the cloud env held only a bare access token (`ya29.…`, ~1 h, no refresh);
   `drive.sh` and `radar.sh` use it while it lives. Owner to paste the full rclone token JSON again (with refresh_token).
 - **HANDOFF (2026-12-08, second session; branch `ccr-bbf94300-kg7f3z`). Resume here.**
