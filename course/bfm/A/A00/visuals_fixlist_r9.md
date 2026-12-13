@@ -4,6 +4,12 @@ r7 passed every check and your watch, but the owner showed it to a real viewer. 
 satisfactory; they need to look deep to understand the letters on screen." This is the first video of the course: a
 viewer decides on the whole course from it. Quality matters more than speed.
 
+## 0. Sizes updated after research (Claude, 2026-12-13, read this first)
+The research came back stricter than the numbers below: **nothing under 48 px; picture labels 56; card body 64–72;
+key phrase 96–140; handwriting 80 px+ and 4 words at most (it draws a third smaller); 12 words on screen outside the
+caption; labels on the thing they name; a slow camera zoom or new setting every 20–60 s; captions 56 in a local copy.**
+Where this list says 40 / 44 / 52 / 56, use these. The skill's "Readable on a phone" section has the full rule.
+
 ## 1. Watch r7 on a phone-sized screen first
 r7: https://drive.google.com/file/d/1zt2VmEa-7buYDzAnRmrExDP0RHKUF0td/view (watch copies in BFM/A00c/renders/r7_watch/).
 Watch it at about 14 cm wide, as a viewer on a phone held sideways. Note every frame where you have to lean in to read.

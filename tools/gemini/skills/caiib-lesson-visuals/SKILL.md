@@ -84,23 +84,31 @@ a word · `Scene a b` crossfading scene · `ChapterStrip` · `Notes`, `Captions`
 ## Layout (1920 × 1080)
 - Safe area x 120–1800. Top band y 70–170 is for notes; the chapter strip sits top-right (y 26–100).
 - Captions take the bottom: **nothing important below y 880**.
-- Pictures and cards between y 180 and 870. **Text sizes: see "Readable on a phone" below** (no text under 40 px).
+- Pictures and cards between y 180 and 870. **Text sizes: see "Readable on a phone" below** (no text under 48 px).
 
 ## Readable on a phone (owner's viewer, 2026-12-13: "they need to look deep to understand letters on screen")
-The viewer watches on a phone held sideways: the 1920-px frame is about 14 cm wide, so 30 px text is about 2 mm tall,
-too small to read at a glance. A viewer who has to squint stops watching. So:
-- **No text under 40 px**, anywhere (tags like `illustrative` and axis ticks included). Labels inside pictures 44 px
-  or more; card body 52–64 px; card titles and the one key phrase of a scene 64–96 px; key strips 52 px or more.
-- **Handwritten notes (`FT.hand`)** only for a few words (5 at most), 56 px or more; never a full sentence or a list
-  in handwriting: lists and rules are in `FT.sans`.
-- **Few words on screen**: about 15 words visible at once outside the caption, a card 8 words at most. If a card
-  needs more, it is two cards one after the other, or a picture with one label.
-- **One idea fills the page**: the picture of the idea being spoken takes most of the page (at least half the width),
-  not a row of small boxes. Three small boxes side by side become one big box at a time, or a picture.
-- **Strong contrast**: text in `P.ink` on light paper; no grey text for anything the viewer must read (dimmed only
-  for things already finished).
-- No two text elements may overlap at any moment (Claude's overlap check renders the scene, notes and caption
-  layers separately and fails any overlap). When a new card comes, the old one leaves (`q={out(...)}`).
+Why and sources: `research/pedagogy/visuals_research.md`. A phone held sideways at about 34 cm shows the frame about
+69 mm tall: 1 mm = about 15.6 px of a 1080 frame. Reading slows once lowercase letters are under about 0.2° of view.
+- **Sizes (FT.sans):** nothing under **48 px** (tags, ticks, the opening card's rules line included); labels on pictures
+  **56**; card body and key strips **64–72**; the one key phrase or title of a scene **96–140**.
+- **Handwriting (FT.hand) draws its letters a third smaller** (x-height 0.36 vs 0.55): **80 px or more, 4 words at
+  most**, never a sentence or a list.
+- **Words on screen:** the caption carries the sentence. Outside it: one key phrase (6 words at most) plus up to 3
+  labels, **12 words in all**. No third text stream: drop "a note on every sentence"; a note only for a new term, a
+  number or date, or a trap.
+- **Labels sit on the thing they name**, not in the top band.
+- **One big object that changes** (the coat fills, the see-saw tips, the rate rolls, the road pans) instead of rows of
+  small cards; the idea being spoken fills at least half the page.
+- **A real change on every sentence, and a new setting or a slow camera move every 20–60 s** (A00c r7 had one scene per
+  87 s). A camera move = a slow zoom (1.6–2.5× over about 1 s) into the detail being spoken: a move, not a cut.
+- **The pen is visible** while anything new is drawn.
+- **A recurring officer and customer with faces that react**, warm colours; fixed colours for ₹, $ and dates across the
+  course; text in dark ink on paper (contrast 4.5:1 or better); red / green / gold keep their single meanings.
+- **Each chapter opens with a question and ends with a visible payoff** (a stamp, a bounce, a face reacting).
+- **An exam stamp** where the lesson says a point was asked in past exams.
+- **Portrait check:** the key phrase of each scene at 96 px or more stays readable even if the phone is not turned.
+- Kit parts with smaller text (captions 42, chapter strip 34/26, pause-card labels, map leaves): use local copies at
+  these sizes in the lesson file until the kit is updated (captions 56).
 
 ## Hard rules (the gate fails the file if any is broken)
 1. One file, `<ID>.tsx`, exporting `const <ID>`. Strict TypeScript: it must compile with `tsc --noEmit` (strict).
@@ -112,7 +120,7 @@ too small to read at a glance. A viewer who has to squint stops watching. So:
 6. Every card, key strip and number copied exactly from the cue sheet. Nothing invented. No AI images.
 7. No lesson code spoken or shown except the title card (`C07` may appear in the opening card's small header only).
 8. The opening card (first scene): small header `CAIIB · BFM · MODULE C · <ID>`, the lesson title, a one-line
-   subtitle, one 30 px line "Rules as at <cut-off date> · RBI Directions and circulars" (the full source list stays
+   subtitle, one 48 px line "Rules as at <cut-off date> · RBI Directions and circulars" (the full source list stays
    in the script, not on screen), and "Names and numbers are illustrative".
 
 ## Lessons from the C07 pilot (2026-12-07): each one was a real bug in a render
@@ -132,7 +140,7 @@ too small to read at a glance. A viewer who has to squint stops watching. So:
   of the page (y 380–600), not at the top over an empty page.
 - **The mind map** renders only in its own scenes (never faintly behind another scene), and its branch text fits
   x 120–1800.
-- Labels inside pictures are at least 44 px; card text at least 52 px (see "Readable on a phone").
+- Labels inside pictures at least 56 px; card text at least 64 px (see "Readable on a phone").
 - **Same place, one at a time**: a card, note or picture coming in where another is leaving starts only after the old
   one is gone (old out time + `XF`). Crossfade only things in different parts of the page (C07 v4: the Governance
   card faded in on top of the two forex limit cards).
@@ -153,8 +161,9 @@ Claude to check. Claude checks every claim and number again; your review is a le
 6. Any red or green used for something that is not risk/wrong or correct?
 7. Every rule in "Lessons from the C07 pilot" above: captions, kit labels, pause cards, highlight boxes, bars,
    empty cards, text-only stretches, mind map, label sizes?
-8. Readable on a phone: any text under 40 px, a handwritten sentence, more than about 15 words on screen, a card over
-   8 words, or an idea drawn small in a row of boxes?
+8. Readable on a phone: any text under 48 px, handwriting under 80 px or over 4 words, more than 12 words on screen
+   outside the caption, labels away from their picture, an idea drawn small in a row of boxes, a scene longer than
+   60 s with no camera move or new setting?
 
 ## Save
 - Save the code as a Google Doc named `<ID>_visuals` in Drive folder `CAIIB/_inbox/gemini/<ID>/` (create the folder
