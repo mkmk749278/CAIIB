@@ -14,6 +14,9 @@ through Termux in Be-Practical-with-Kishore; implement that here"). Same bus as 
   python3 tools/gemini/handoff.py push <ID> <version> --pr N     e.g. push A00 c13 --pr 195
   python3 tools/gemini/handoff.py pull <ID> <version>
   python3 tools/gemini/handoff.py status <ID>
+  python3 tools/gemini/handoff.py visuals <ID> <round> --pr N    visuals fix round (2026-12-13): Gemini reads the pack +
+      fix list in _gemini/visuals/, saves _inbox/gemini/<ID>/<ID>_visuals, wakes Claude; Claude renders on the runners,
+      checks, and sends the next round: the owner only watches the cut that passes.
 
 Gemini is a reviewer only (owner, 2026-12-08). Its notes are leads: we decide every fix ourselves.
 """
@@ -166,6 +169,43 @@ def push(lid, ver, pr):
         print(f"\nThen: subscribe_pr_activity on PR #{pr}, and one send_later check-in about 15 min from now.")
 
 
+VISUALS = """# [GEMINI-HANDOFF] {repo} {lid} {ver} visuals-fix · from Claude, {now}
+
+You and Claude work this loop together without the owner in between (owner, 2026-12-13: "make seamless connection
+between both of you"). Do the whole task on your own, start to end; where you must choose, pick the safest option.
+
+## Task
+Open Drive folder CAIIB/_gemini/visuals/. Read VISUALS_START_HERE.md and do the **fix round** for lesson {lid}:
+start from `{lid}_current_code.txt`, change only what `{lid}_fixlist.md` asks (it comes from the checks Claude ran on
+the real render), run the rulebook self-check, and save the whole file as before:
+CAIIB/_inbox/gemini/{lid}/{lid}_visuals (plus a short `{lid}_visuals_report`: beats added per chapter, anything you
+could not do). If your sandbox can run code, check your file compiles before saving.
+
+Claude then pulls it, runs the gate, renders the next cut on GitHub's runners, runs the same checks and either sends
+you the next fix list the same way or sends the cut to the owner.
+"""
+
+
+def visuals(lid, ver, pr):
+    slug = lid.lower()
+    req = VISUALS.format(repo=REPO, lid=lid, ver=ver, now=ist())
+    job = {"action": "notify_claude", "repo": REPO, "slug": slug, "task_type": "visuals-fix",
+           "verdict": "DONE", "doc_url": "<Drive link of " + lid + "_visuals>", "summary": "<one plain line>"}
+    if pr:
+        job["issue"] = int(pr)
+    req += WAKE.replace("After saving from_gemini and sending the [GEMINI-RESULT] email",
+                        "After saving " + lid + "_visuals").format(slug=slug, job=json.dumps(job))
+    folder = f"_gemini/handoff/{lid}"
+    with tempfile.TemporaryDirectory() as t:
+        rq = Path(t) / "to_gemini.md"
+        rq.write_text(req, encoding="utf-8")
+        rurl = drive("push", folder, str(rq)).split()[-1]
+    print(f"Pushed request: {rurl}\n")
+    print("=== WAKE-UP EMAIL (Gmail connector, to the owner's own Gmail, plain text) ===")
+    print(f"Subject: [GEMINI-HANDOFF] {REPO} {lid} {ver} visuals-fix")
+    print(f"Repo: {REPO}\nLesson: {lid} ({ver})\nTask: visuals-fix\nHandoff File: {rurl}\n=== END ===")
+
+
 def pull(lid, ver):
     folder = f"_gemini/handoff/{lid}"
     items = json.loads(drive("rclone", "lsjson", "--files-only", f"gd:{folder}") or "[]")
@@ -201,7 +241,7 @@ def pull(lid, ver):
 
 
 def main(a):
-    if len(a) < 2 or a[0] not in ("push", "pull", "status"):
+    if len(a) < 2 or a[0] not in ("push", "pull", "status", "visuals"):
         sys.exit(__doc__)
     if a[0] == "status":
         print(drive("rclone", "lsf", "--format", "tsp", f"gd:_gemini/handoff/{a[1]}"))
@@ -210,6 +250,8 @@ def main(a):
     pr = a[a.index("--pr") + 1] if "--pr" in a else None
     if pr and not pr.isdigit():
         sys.exit(f"bad PR number {pr}")
+    if a[0] == "visuals":
+        return visuals(lid, ver, pr)
     push(lid, ver, pr) if a[0] == "push" else pull(lid, ver)
 
 
