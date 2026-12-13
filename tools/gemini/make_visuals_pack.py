@@ -46,7 +46,7 @@ kit_forex.txt · kit_mindmap.txt · kit_classroom.txt · parts.txt · theme.txt.
 
 ## The task
 **Fix round?** If `{lid}_current_code.txt` is in this folder, it is the checked file from the repo, with Claude's
-own fixes in it: start from it, not from your earlier doc, and change only what the fix list asks.
+own fixes in it: start from it, not from your earlier doc, and change only what the fix list `{lid}_fixlist.md` asks.
 
 Write `video/src/{lid}.tsx` by THE RULEBOOK below, run its self-check, fix every No, save as it says, and report.
 The file is long (expect 700–1,200 lines). Write all of it; never leave "…" or "add the rest here".
@@ -69,6 +69,9 @@ The file is long (expect 700–1,200 lines). Write all of it; never leave "…" 
     cur = ROOT / f"video/src/{lid}.tsx"
     if cur.exists():  # a fix round: Gemini must start from the repo's checked file, which carries Claude's own fixes
         shutil.copy(cur, OUT / f"{lid}_current_code.txt")
+    fix = ROOT / f".cache/{lid}_fixlist.md"  # written by Claude from the checks on the last render
+    if fix.exists():
+        shutil.copy(fix, OUT / f"{lid}_fixlist.md")
     print(f"pack: {OUT.relative_to(ROOT)} ({len(list(OUT.iterdir()))} files)")
     if push:
         r = subprocess.run([str(ROOT / "tools/drive/drive.sh"), "sync", "_gemini/visuals", str(OUT)],
