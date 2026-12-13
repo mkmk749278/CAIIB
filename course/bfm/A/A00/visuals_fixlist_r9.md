@@ -1,4 +1,4 @@
-# A00c fix list for r8: readable on a phone (owner's viewer feedback, 2026-12-13)
+# A00c fix list for r9: readable on a phone (owner's viewer feedback, 2026-12-13)
 
 r7 passed every check and your watch, but the owner showed it to a real viewer. Their words: "feels generic, not so
 satisfactory; they need to look deep to understand the letters on screen." This is the first video of the course: a
