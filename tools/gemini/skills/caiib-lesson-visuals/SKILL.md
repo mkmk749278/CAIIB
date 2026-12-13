@@ -84,7 +84,21 @@ a word · `Scene a b` crossfading scene · `ChapterStrip` · `Notes`, `Captions`
 ## Layout (1920 × 1080)
 - Safe area x 120–1800. Top band y 70–170 is for notes; the chapter strip sits top-right (y 26–100).
 - Captions take the bottom: **nothing important below y 880**.
-- Pictures and cards between y 180 and 870. Text at least 30 px; card body 38–52 px; key strips 40 px or more.
+- Pictures and cards between y 180 and 870. **Text sizes: see "Readable on a phone" below** (no text under 40 px).
+
+## Readable on a phone (owner's viewer, 2026-12-13: "they need to look deep to understand letters on screen")
+The viewer watches on a phone held sideways: the 1920-px frame is about 14 cm wide, so 30 px text is about 2 mm tall,
+too small to read at a glance. A viewer who has to squint stops watching. So:
+- **No text under 40 px**, anywhere (tags like `illustrative` and axis ticks included). Labels inside pictures 44 px
+  or more; card body 52–64 px; card titles and the one key phrase of a scene 64–96 px; key strips 52 px or more.
+- **Handwritten notes (`FT.hand`)** only for a few words (5 at most), 56 px or more; never a full sentence or a list
+  in handwriting: lists and rules are in `FT.sans`.
+- **Few words on screen**: about 15 words visible at once outside the caption, a card 8 words at most. If a card
+  needs more, it is two cards one after the other, or a picture with one label.
+- **One idea fills the page**: the picture of the idea being spoken takes most of the page (at least half the width),
+  not a row of small boxes. Three small boxes side by side become one big box at a time, or a picture.
+- **Strong contrast**: text in `P.ink` on light paper; no grey text for anything the viewer must read (dimmed only
+  for things already finished).
 - No two text elements may overlap at any moment (Claude's overlap check renders the scene, notes and caption
   layers separately and fails any overlap). When a new card comes, the old one leaves (`q={out(...)}`).
 
@@ -118,7 +132,7 @@ a word · `Scene a b` crossfading scene · `ChapterStrip` · `Notes`, `Captions`
   of the page (y 380–600), not at the top over an empty page.
 - **The mind map** renders only in its own scenes (never faintly behind another scene), and its branch text fits
   x 120–1800.
-- Labels inside pictures are at least 26 px; card text at least 30 px.
+- Labels inside pictures are at least 44 px; card text at least 52 px (see "Readable on a phone").
 - **Same place, one at a time**: a card, note or picture coming in where another is leaving starts only after the old
   one is gone (old out time + `XF`). Crossfade only things in different parts of the page (C07 v4: the Governance
   card faded in on top of the two forex limit cards).
@@ -139,6 +153,8 @@ Claude to check. Claude checks every claim and number again; your review is a le
 6. Any red or green used for something that is not risk/wrong or correct?
 7. Every rule in "Lessons from the C07 pilot" above: captions, kit labels, pause cards, highlight boxes, bars,
    empty cards, text-only stretches, mind map, label sizes?
+8. Readable on a phone: any text under 40 px, a handwritten sentence, more than about 15 words on screen, a card over
+   8 words, or an idea drawn small in a row of boxes?
 
 ## Save
 - Save the code as a Google Doc named `<ID>_visuals` in Drive folder `CAIIB/_inbox/gemini/<ID>/` (create the folder

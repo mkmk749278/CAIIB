@@ -114,6 +114,16 @@ Never a new loose doc.
   (three last edits by Claude: map leaf "econ · pipes · mood", no 1993 give-away in the N140 pause, "a common counter
   trap"). After the owner's OK: the 1080p master (scale 1) on the runners. Never run `visuals_gate.py` after a hand
   edit (it rewrites the tsx from the inbox copy).
+  **Real viewer feedback on r7 (owner, 2026-12-13), r7 ON HOLD, no 1080p master ("first video is most important…
+  they decide our full course based on this"):** (1) **narration**: saying a question "was asked in a past exam" earns
+  trust and attention, so A00c gets such lines too (owner will re-record the changed parts), but only where a recalled
+  question really matches (only 2 of our 453 recalls touch A00 topics); "the exam loves this" / "a common exam trap" only
+  where the importance map backs it. **Collect every recall first**: Gemini (`handoff.py task RECALLS r1`, real URLs
+  only), the owner's phone (Termux script now takes `ytsearchN:<words>`, captions to `BFM/_downloads/recall_captions/`),
+  and Claude (web). (2) **visuals**: "feels generic… they need to look deep to understand letters on screen": the
+  rulebook now has "Readable on a phone" (no text under 40 px, cards 52–64, handwriting ≤ 5 words, ~15 words on
+  screen, the idea fills the page); A00c r8 = that fix by Gemini (local kit copies, kit unchanged), plus deep research
+  on the best explainer visuals → a rulebook rewrite → A00c rebuilt as the pilot, owner judges before any other lesson.
   **Drive token:** on 2026-12-13 the cloud env held only a bare access token (`ya29.…`, ~1 h, no refresh);
   `drive.sh` and `radar.sh` use it while it lives. Owner to paste the full rclone token JSON again (with refresh_token).
 - **HANDOFF (2026-12-08, second session; branch `ccr-bbf94300-kg7f3z`). Resume here.**
