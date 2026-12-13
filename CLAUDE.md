@@ -409,7 +409,7 @@ spliced in at the pauses →
 `tools/video/flow_voice.py` (continuous voice, planned holds only, re-generated lines
 swapped in) + music bed ducked → `mix.flac` in Drive `BFM/<video>/flow/` → timeline JSON → Remotion composition on
 the shared kit (`video/src/kit/`: notebook page, journey road, rule cards, growing map) with a beat for every
-sentence (`sk()`, `B()`, `W()`, glow on named things, crossfades only) → render on Modal (720p review cut, then the 1080p master; never 4K; never GitHub's runners) → checks `smooth_audit.py`, `sentence_sync.py`,
+sentence (`sk()`, `B()`, `W()`, glow on named things, crossfades only) → **preflight first** (`tools/video/preflight.py <COMP>`, nohup: proxy render + every check below + `layout_check.py`; fix what it lists before any real render; its card sheet is a look, not a gate; PLAYBOOK §5e 2026-12-13) → render (720p review cut, then the 1080p master; never 4K) → checks `smooth_audit.py`, `sentence_sync.py`,
 `overlap_check.mjs/.py`, `sync_sheet.py` → fix what they list → only then to the owner.
 
 ## Owner and setup

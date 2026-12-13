@@ -53,8 +53,10 @@ ink_frac, changes = [], []
 for i, s in enumerate(scene):
     t = i * step
     sink = s < 120
+    if notes:
+        sink = sink | (notes[i] < 150)  # what the eye sees above the caption: scene and handwritten notes together
     ink_frac.append(sink[: int(H * 0.84)].mean())  # caption strip excluded
-    for name, layer in (("scene", sink), ("notes", notes[i] < 150 if notes else None)):
+    for name, layer in (("scene", s < 120), ("notes", notes[i] < 150 if notes else None)):
         if layer is None:
             continue
         edge = layer[:pad].sum() + layer[-pad:].sum() + layer[:, :pad].sum() + layer[:, -pad:].sum()
@@ -65,7 +67,8 @@ for i, s in enumerate(scene):
         if len(rows) and rows[-1] - rows[0] > H * 0.16:
             fails["caption"].append((t, f"caption {100 * (rows[-1] - rows[0]) / H:.0f}% of the height"))
     if i:
-        changes.append(((scene[i - 1] < 120) != sink).mean())
+        prev = (scene[i - 1] < 120) | ((notes[i - 1] < 150) if notes else False)
+        changes.append((prev != sink).mean())
 
 ink_frac = np.array(ink_frac)
 
