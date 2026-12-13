@@ -1,5 +1,5 @@
-# C09b · "The rulebook on the desk: RBI's derivative rules and 2026 changes" · CLASS EDITION (script c3, with cue sheet)
-* Status: **c3 (2026-12-07): reviews c1 (REWORK, fixed in place), c2 (ADOPT WITH FIXES), fixes applied; LOCKED.**
+# C09b · "The rulebook on the desk: RBI's derivative rules and 2026 changes" · CLASS EDITION (script c4, with cue sheet)
+* Status: **c4 locked (13 Dec 2026, batch 8)**: strict Gemini listen-and-adjust 7/7 → 9/9 (`gemini_edits_batch8.md`), every edit checked (MIBOR = Mumbai Interbank Outright Rate; recall lines varied); content review `course/bfm/_batches/review_batch8.md` 0 H / 0 M / 1 L fixed. Previous version kept as `script_class_c3.md`. Earlier: **c3 (2026-12-07): reviews c1 (REWORK, fixed in place), c2 (ADOPT WITH FIXES), fixes applied; LOCKED.**
 * Plan: course/bfm/C/plans_C.md §C09b (v4 split: C6.5 RBI's derivative rules and Indian market developments; v3 additions (1)–(4)). Course order v4: C09 → C09b → D01.
 * Syllabus: C6.5 (Developments in Indian markets and RBI guidelines on risk exposure).
 * Facts: `research/bfm/facts/C6.5_C09b.md`, rows [F1]–[F39] by position. Sums, practice, map: `numericals.md`, `practice.md`, `map_nodes.md`.
@@ -161,7 +161,7 @@ N050 · FIMMDA — the Fixed Income Money Market and Derivatives Association of 
 N051 · FIMMDA sets market conventions for bonds and rupee derivatives, and accredits brokers in those markets.
 > 1 N: "FIMMDA (1998): bond / money market / derivatives association · conventions, broker accreditation" [F19]
 
-N052 · F-B-I-L, Financial Benchmarks India Limited, was set up in December twenty fourteen by FIMMDA, FEDAI and the Indian Banks' Association, to run benchmarks independently.
+N052 · F-B-I-L, Financial Benchmarks India Private Limited, was set up in December twenty fourteen by FIMMDA, FEDAI and the Indian Banks' Association, to run benchmarks independently.
 > 1 N: "FBIL (Dec 2014): FIMMDA + FEDAI + IBA · independent benchmark administrator" [F20]
 
 N053 · R-B-I regulates it, and its six significant benchmarks include Overnight MIBOR, Modified MIFOR and the dollar-rupee reference rate.
@@ -214,7 +214,7 @@ N066 · So Meera has to say no. What's still allowed is rolling a contract over 
 N067 · The same circular set the no-proof limit at five million dollars, not a hundred million, and added an undertaking against double hedging.
 > 1 C: trap card "Old USD 100 m ✗ → USD 5 m (10 Oct 2026): OTC across all ADs; exchanges, a separate limit across all exchanges · undertaking: not hedged with another AD · documents kept ≥ 2 years (A.P. (DIR) 25)" · B: strike "100 m" [F28, F29]
 
-N071 · Rupee non-deliverable contracts go only through banks' International Financial Services Centre, or I-F-S-C, units or standalone primary dealers.
+N071 · Rupee non-deliverable contracts go only through banks' units in the International Financial Services Centre, the I-F-S-C, or standalone primary dealers.
 > 1 N: "INR NDDCs: AD Cat-I banks with an IBU + SPDs (AD Cat-III) only (RMIBD 2.2(vi)) · banks' IBUs in offshore NDFs since 1 Jun 2020 (A.P. (DIR) 23, 27 Mar 2020)" [F23, F38]
 
 N072 · And since twelve October twenty twenty-six, non-residents may use them only for hedging.

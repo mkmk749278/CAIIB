@@ -1,5 +1,5 @@
-# C09 · "Options: choice, premium, and payoff" · CLASS EDITION (script c3, with cue sheet)
-* Status: **c3 (2026-12-07): reviews c1, c2 (ADOPT WITH FIXES), fixes applied; LOCKED.**
+# C09 · "Options: choice, premium, and payoff" · CLASS EDITION (script c4, with cue sheet)
+* Status: **c4 locked (13 Dec 2026, batch 8)**: strict Gemini listen-and-adjust 7/7 → 9/9 (`gemini_edits_batch8.md`), every edit checked (MIBOR = Mumbai Interbank Outright Rate; recall lines varied); content review `course/bfm/_batches/review_batch8.md` 0 H / 1 M / 2 L fixed (recall reveal moved after the hold). Previous version kept as `script_class_c3.md`. Earlier: **c3 (2026-12-07): reviews c1, c2 (ADOPT WITH FIXES), fixes applied; LOCKED.**
 * Plan: course/bfm/C/plans_C.md §C09 (v4 split: C08 = basics/forwards/futures; C08b = FRAs/swaps; C09 = options; C09b = RBI derivative rules & 2025–26 changes; v3 additions: premium = intrinsic + time value & drivers, structured vs vanilla & embedded options, option basics incl. max loss, moneyness for calls & puts separately, European vs American incl. India's exchange style, option payoff case set incl. covered call).
 * Syllabus: C6.3 (Options: calls, puts, European vs American, moneyness, intrinsic & time value, pricing drivers, payoff vs profit, four positions, vanilla vs structured, embedded options) and C5.4 (hedging with options keeps the upside: protective put, covered call).
 * Facts: `research/bfm/facts/C6.3_C09.md`, rows [F1]–[F32] by position. Sums: `numericals.md`. Practice: `practice.md`. Map nodes: `map_nodes.md`.
@@ -307,10 +307,10 @@ N098a · Net profit is five hundred rupees; the premium cushioned the drop down 
 N099 · Now one regulatory line from R-B-I: plain-vanilla versus structured options.
 > 1 C: compare card "Generic (plain-vanilla) vs structured derivatives (Market-makers in OTC Derivatives Directions 2021, 2.1(xxiii))" [F27]
 
-N100 · Plain-vanilla European calls and puts, and interest rate caps and floors — options that cap or floor a floating rate — are generic. Retail users may only buy options.
+N100 · Plain-vanilla European calls and puts, and interest rate caps and floors — options that pay out when a floating rate goes above a ceiling or below a floor — are generic. Retail users may only buy options.
 > 1 N: "Generic: European FX & IR calls/puts, caps, floors (+ forwards, swaps, FRAs, CDS, bond forwards) · Retail: buy only (FX calls, puts, call/put spreads, RMIBD 2.2(ii); IR options, caps, floors; collars only with no net premium received, RIRD 5.3(i))" [F27, F28, F29] · C: card "Cap = series of IR call options (caplets) · Floor = series of IR puts · Collar = buy cap + sell floor · Swaption = option on an IRS (non-retail only) (RIRD 2.1(xi)–(xiii), (xvi), 5.3(ii))" [F29]
 
-N101 · Anything else, like barrier or digital options that trigger on a set price level, is structured: only for non-retail users, after enhanced due diligence.
+N101 · Anything else, like a barrier option that switches on or off at a set price, or a digital option that pays a fixed sum or nothing, is structured: only for non-retail users, after enhanced due diligence.
 > 1 N: "Structured = any OTC derivative other than generic · enhanced due diligence first (MM-OTC 5.1.3(iv)) · non-retail only: RMIBD 2.2(iii), RIRD 5.3(ii) (incl. swaptions)" [F26, F27, F28]
 
 N102 · Leveraged derivatives, paying more than the notional, are barred for users. And callable or putable bonds carry options inside the debt.
@@ -340,10 +340,10 @@ N109 · In-the-Money, because spot is below strike; net profit is zero, one minu
 > 1 N: "ITM ✓ · Net profit = ₹0 (breakeven) ✓ · No (European) ✓" [F7, F10, F19]
 
 N110 · Four branches grew on our options map today. Name them before you hear them.
-> 1 M: blank Options branch · M: full branch reveals "Styles · Moneyness & premium · Four payoffs · Hedging & structures" · H: 5 s
+> 1 M: blank Options branch · H: 5 s
 
 N110a · One: calls, puts, and European style. Two: moneyness and premium split. Three: payoffs and profit. Four: hedging strategies and RBI's vanilla-versus-structured rule.
-> 1 M: each branch label lights up as it is named
+> 1 M: full branch reveals "Styles · Moneyness & premium · Four payoffs · Hedging & structures", each label lighting up as it is named
 
 N111 · You can now read calls and puts, split a premium, solve payoffs and covered calls, and tell vanilla from structured.
 > 1 N: "C6.3 & C5.4 Options complete · Scope: RBI rules & 2026 changes in next class"

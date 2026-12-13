@@ -1,5 +1,5 @@
-# C08b · "Swapping the risk: FRAs, IRS and currency swaps" · CLASS EDITION (script c3, with cue sheet)
-* Status: **c3 (2026-12-07): reviews c1, c2 (ADOPT WITH FIXES), fixes applied; LOCKED.**
+# C08b · "Swapping the risk: FRAs, IRS and currency swaps" · CLASS EDITION (script c4, with cue sheet)
+* Status: **c4 locked (13 Dec 2026, batch 8)**: strict Gemini listen-and-adjust 7/7 → 9/9 (`gemini_edits_batch8.md`), every edit checked (MIBOR = Mumbai Interbank Outright Rate; recall lines varied); content review `course/bfm/_batches/review_batch8.md` 0 H / 0 M / 3 L fixed. Previous version kept as `script_class_c3.md`. Earlier: **c3 (2026-12-07): reviews c1, c2 (ADOPT WITH FIXES), fixes applied; LOCKED.**
 * Plan: course/bfm/C/plans_C.md §C08b (v4 split from C08: FRAs, IRS, currency swaps, swaps in ALM, USD/INR FX swap funding; all 7 v3 additions covered). Course order v4: C08 → C08b → C09.
 * Syllabus: C6.3 (FRA), C6.4 (interest rate and currency swaps; FBIL benchmarks), C5.4 (use of derivatives in risk management: decision grid, bond-book hedge), C7.2 (derivatives in ALM), C2.1 (FX swap used to fund a rupee need).
 * Facts: `research/bfm/facts/C6.3-C7.2_C08b.md`, rows cited as [F1]–[F41]. Sums: `numericals.md`. Practice: `practice.md`. Map nodes: `map_nodes.md`.
@@ -100,7 +100,7 @@ N026 · Fixed rate is six point five zero; reference fixes at seven point three 
 N026a · Twenty crore, times zero point eight zero per cent, times ninety-one, divided by three sixty-five.
 > 1 S: keys "200000000 × 0.80 % × 91 ÷ 365 = 398904.11"
 
-N027 · Three lakh, ninety-eight thousand, nine hundred four rupees. Now find the discount factor: one plus seven point three per cent, times ninety-one, divided by three sixty-five, which gives about one point zero one eight two.
+N027 · Three lakh, ninety-eight thousand, nine hundred four rupees. Now find the discount factor: seven point three per cent, times ninety-one, divided by three sixty-five, plus one. That gives about one point zero one eight two.
 > 1 S: keys "0.073 × 91 ÷ 365 = 0.0182 · + 1 = 1.0182"
 
 N028 · Divide the first answer by that factor.
@@ -136,7 +136,7 @@ N037 · One myth to break. Some classes say only banks can use MY-bor swaps, not
 N038 · False. Any resident—including corporates—can enter MY-bor or S-O-R-R swaps. Retail users hedge only.
 > 1 B: strike through myth · 2 N: "Any resident may use MIBOR/SORR · Retail = hedge only" [F11]
 
-N038a · Non-retail firms face no purpose limit, except Modified MIFOR swaps, a rupee rate built from the dollar rate and the dollar-rupee forward premium, which are hedging only, for everyone.
+N038a · Non-retail firms face no purpose limit, with one exception. Modified MIFOR is a rupee rate built from the dollar overnight rate and the dollar-rupee forward premium; swaps on it are hedging only, for everyone.
 > 1 N: "Non-retail (₹500 cr NW or ₹1,000 cr turnover): no purpose limit · retail: hedging only · Modified MIFOR: SCBs / AD SPDs only, hedging only · traps: 'MIFOR = LIBOR-based, interbank-only' ✗ (ceased 30 Jun 2023) · 'corporates hedge only / plain vanilla only' ✗ old [F10, F11, F17]"
 
 N040 · F-R-A, tested. First: why do we discount an F-R-A payoff?
@@ -249,7 +249,7 @@ N075 · At day ninety she owes the lender principal plus interest: one million, 
 > 1 S: keys "1000000 × 4.50 % × 90 ÷ 365 = 11095.89 · + 1000000 = USD 1,011,095.89" · N: "far leg covers principal + interest (strictly: a USD 1 m swap + a forward for the interest)"
 
 N076 · So she buys one million, eleven thousand and ninety-six dollars forward, at eighty-five point four five. Multiply that on your calculator to find her rupee outflow.
-> 1 S: keys "1011095.89 × 85.45 = 86398143.80" · H: 5 s
+> 1 S: keys "1011095.89 × 85.45 = 86398143.80" · H: 8 s
 
 N077 · That outflow is about eight crore sixty-three lakh, ninety-eight thousand rupees. Take away the eight crore fifty lakh she raised: the rupee cost is about thirteen lakh, ninety-eight thousand.
 > 1 S: keys "86398143.80 − 85000000 = ₹13,98,143.80"
