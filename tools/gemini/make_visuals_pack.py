@@ -17,9 +17,13 @@ ROOT = pathlib.Path(__file__).resolve().parents[2]
 OUT = ROOT / ".cache/gemini_visuals"
 
 
+# composition id -> lesson folder, where a new edition gets its own composition (A00 = old v3 build, kept as the example)
+FOLDER = {"A00c": "A00"}
+
+
 def lesson_dir(lid):
     for p in (ROOT / "course/bfm").glob("*/*/script_class.md"):
-        if p.parent.name == lid:
+        if p.parent.name == FOLDER.get(lid, lid):
             return p.parent
     raise SystemExit(f"no lesson folder for {lid}")
 
