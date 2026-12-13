@@ -321,7 +321,7 @@ N096a · Second: the walk-in customer with forty thousand rupees in cash?
 N097 · N-E-F-T, allowed up to fifty thousand rupees in cash. Third: a sixty crore corporate R-T-G-S needs what extra code?
 > 1 N: "2. NEFT cash (≤ ₹50,000) ✓" · H: 3 s
 
-N098 · A twenty-digit L-E-I, mandatory from fifty crore upward. Now recall the four parts of today's payment-pipes map from memory.
+N098 · A twenty-digit L-E-I, mandatory from fifty crore upward. Four pipes and rules carried today's payments.
 > 1 N: "3. 20-digit LEI ✓" · 2 S: blank mind-map branch with 4 empty boxes
 
 N099 · Say all four aloud before I give them: the rupee pipes, the G-sec screen, the central guarantor, and the law.
