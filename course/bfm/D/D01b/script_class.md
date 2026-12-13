@@ -1,5 +1,5 @@
-# D01b · "ALM, ALCO, treasury and transfer pricing" · CLASS EDITION (script c3, locked, with cue sheet)
-* Status: c4, 2026-12-07: N018a NIM base aligned with D05 (average total assets; review D05 c2 M1). Earlier: c3 locked, 2026-12-07 (review_c2 ADOPT WITH FIXES: M1 homework answer with both homes, M2 six policies taught as the usual bank framework with the RBI reason credit / operational risk sit outside ALCO; L1–L4 applied). Earlier: c2, 2026-12-07 (c1 Gemini draft 2026-11-24; review_c1 ADOPT WITH FIXES, 2 H + 9 M fixed: plain words and confusion points, sameness lines, six policies under one integrated risk policy with credit / operational risk outside ALCO, opening question answered, story to South Bank (Divya; Mr. Venkat, treasury head; Farhan nod), warm-up answers D01 homework and preview, derivatives recalled not previewed, Board approves new products, ALCO vs Treasury on FTP, IRS two meanings, new greeting / goodbye). Lessons up to 18–20 min (owner, 2026-12-07).
+# D01b · "ALM, ALCO, treasury and transfer pricing" · CLASS EDITION (script c4, locked, with cue sheet)
+* Status: **c4 locked (13 Dec 2026, batch 9)**: strict Gemini listen-and-adjust → 9/9 (`gemini_edits_batch9.md`), every edit checked; content review `course/bfm/_batches/review_batch9.md` 0 H / 0 M / 1 L fixed. Previous version kept as `script_class_c3.md`. Earlier: c4, 2026-12-07: N018a NIM base aligned with D05 (average total assets; review D05 c2 M1). Earlier: c3 locked, 2026-12-07 (review_c2 ADOPT WITH FIXES: M1 homework answer with both homes, M2 six policies taught as the usual bank framework with the RBI reason credit / operational risk sit outside ALCO; L1–L4 applied). Earlier: c2, 2026-12-07 (c1 Gemini draft 2026-11-24; review_c1 ADOPT WITH FIXES, 2 H + 9 M fixed: plain words and confusion points, sameness lines, six policies under one integrated risk policy with credit / operational risk outside ALCO, opening question answered, story to South Bank (Divya; Mr. Venkat, treasury head; Farhan nod), warm-up answers D01 homework and preview, derivatives recalled not previewed, Board approves new products, ALCO vs Treasury on FTP, IRS two meanings, new greeting / goodbye). Lessons up to 18–20 min (owner, 2026-12-07).
 * Plan: course/bfm/D/plans_D.md §D01b (v4 split from D01; covers all 19 v3 additions). Course order v4: D01 → D01b → D02.
 * Syllabus: D1.2 (what is ALM; significance; purpose and objectives), D1.3 (ALM as co-ordinated balance sheet management), C7.1 (meaning of ALM; liquidity risk and interest rate risk), C7.2 (role of treasury in ALM; use of derivatives in ALM), C7.4 (transfer pricing), C7.5 (policy environment).
 * Facts: research/bfm/facts/D1.2-D1.3_D01b.md ([F1]–[F39]). Sums: numericals.md. Practice: practice.md.
@@ -180,11 +180,11 @@ N036 · Below the Board sits the Risk Management Committee, evaluating liquidity
 > 1 G: RMC tier [F18]
 
 
-N037 · Third is ALCO, the Asset Liability Management Committee, headed by the chief executive, the chairman and managing director, or an executive director.
+N037 · Third is ALCO, headed by the chief executive, the chairman and managing director, or an executive director.
 > 1 G: ALCO tier · 2 M: node "ALCO" [F19]
 
 
-N038 · Its members are the heads of investment, credit, treasury, international banking, risk and economic research; and fourth, an A-L-M support group helps them.
+N038 · Its members are the heads of investment, credit, treasury, international banking, risk and economic research. Fourth, an A-L-M support group prepares the reports and forecasts that ALCO works from.
 > 1 S: ALCO table between the two shelves; Support Group desk beside it [F19, F22]
 
 N038a · Farhan's Mid-Office numbers from our treasury classes feed straight into this table.
