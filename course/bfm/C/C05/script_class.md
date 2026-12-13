@@ -105,10 +105,10 @@ N030 · Corporate bonds, debentures, and special securities like oil or fertilis
 N033 · Banks must hold all securities — G-Secs or corporate debt, listed or privately placed — strictly in dematerialised form.
 > 1 N: "Mandatory demat-only holding (SGL / CSGL / NSDL / CDSL)" [F18]
 
-N034 · Now break a major trap. Outdated books still teach three equal buckets: H-T-M, A-F-S, and H-F-T.
+N034 · Now break a major trap. Outdated books still teach three equal buckets: Held to Maturity, or H-T-M; Available for Sale, or A-F-S; and Held for Trading, or H-F-T.
 > 1 C: trap card "OLD: HTM / AFS / HFT vs NEW: HTM / AFS / FVTPL (HFT inside)" [F20]
 
-N035 · Under R-B-I's consolidated twenty twenty-five directions, the three categories are H-T-M, A-F-S, and F-V-T-P-L, with H-F-T inside F-V-T-P-L.
+N035 · Under R-B-I's consolidated twenty twenty-five directions, the three categories are H-T-M, A-F-S, and Fair Value Through Profit and Loss, or F-V-T-P-L, with H-F-T inside F-V-T-P-L.
 > 1 N: "Current: HTM · AFS · FVTPL (HFT = sub-category) · 'IFR 2 %' ✗ discontinued 18 May 2026 (detail in C07)" [F20, F23]
 
 N038 · Bonds and S-L-R, tested. First: do corporate bonds ever count toward a bank's S-L-R?
@@ -137,7 +137,7 @@ N044 · Recall from chapter one: what are today's three investment categories?
 N045 · H-T-M, A-F-S and F-V-T-P-L, with H-F-T as a sub-category inside F-V-T-P-L.
 > 1 N: "HTM · AFS · FVTPL (HFT inside FVTPL) ✓" [F20, F21]
 
-N046 · Now we solve Meera's puzzle. A bond's fair price equals the present value of all future cash flows, discounted at Y-T-M.
+N046 · Now we solve Meera's puzzle. A bond's fair price equals the present value of all future cash flows, discounted at Yield to Maturity, or Y-T-M.
 > 1 N: "Price = Sum of PV of coupons + PV of face value (at YTM)" [F24]
 
 N047 · Quick JAIIB refresher: to discount without a power key, divide repeatedly by one plus the rate.
@@ -164,7 +164,7 @@ N053 · Year two: divide by one point zero nine twice. About sixty-seven point t
 N054 · Year three pays one thousand and eighty. Divide by one point zero nine three times: about eight hundred thirty-three point nine six.
 > 1 N: "Y3: 1080 ÷ 1.09 ÷ 1.09 ÷ 1.09 = ₹833.9582" [F24] · keys "1080 ÷ 1.09 ÷ 1.09 ÷ 1.09 = 833.9582"
 
-N055 · Add the three on your calculator: the price is nine hundred seventy-four rupees, sixty-nine paise.
+N055 · Add the three on your calculator, keeping full decimals: the price is nine hundred seventy-four rupees, sixty-nine paise.
 > 1 B: box "₹974.69" [F24] · N: "73.3945 + 67.3344 + 833.9582 = 974.69 · PVAF check ₹974.6871 ✓"
 
 N057 · Now the classic exam trap: Indian dated G-Secs pay coupons half-yearly, not annually.
@@ -191,7 +191,7 @@ N062 · Add all four: ninety-eight rupees nineteen paise. Forget to halve, and y
 N063 · Your turn, fifteen seconds: a one-year bond, face value one hundred, eight per cent coupon half-yearly, Y-T-M ten per cent.
 > 1 S: Your Turn card "FV ₹100 · C 8% (₹4/half-yr) · YTM 10% (5%/half-yr) · 2 periods" · H: 15 s
 
-N064 · Period one: four divided by one point zero five. Period two: one hundred four, divided by one point zero five twice.
+N064 · Period one: four divided by one point zero five is about three point eight one. Period two: one hundred four, divided by one point zero five twice, is about ninety-four point three three.
 > 1 N: "P1 ₹3.8095 + P2 ₹94.3311 = ₹98.1406" [F25] · keys "4 ÷ 1.05 = 3.8095 · 104 ÷ 1.05 ÷ 1.05 = 94.3311"
 
 N065 · Add them: ninety-eight rupees fourteen paise. If you matched that, your calculator rhythm is solid.
@@ -265,7 +265,7 @@ N086 · Accrued interest per hundred: seven point two, times seventy, divided by
 N087 · Add it to the clean price: one-oh-one forty plus one forty is a dirty price of one-oh-two eighty.
 > 1 N: "Dirty Price = 101.40 + 1.40 = ₹102.8000" [F29]
 
-N088 · Five crore times one-oh-two eighty, divided by hundred: Meera pays five crore fourteen lakh.
+N088 · Five crore times one-oh-two eighty, divided by hundred: Meera pays five crore fourteen lakh. Out of that, one rupee forty per hundred on five crore is seven lakh of broken-period interest.
 > 1 B: box "₹5,14,00,000 (₹5.07 cr clean + ₹7 lakh AI)" [F29]
 
 N089 · R-B-I's accounting rule: charge that seven lakh of broken-period interest to Profit and Loss, never capitalise it into cost.
@@ -274,7 +274,7 @@ N089 · R-B-I's accounting rule: charge that seven lakh of broken-period interes
 N090 · Corporate bonds yield more than equivalent G-Secs; that extra gap is the credit spread for default and liquidity risk.
 > 1 N: "Credit Spread = Corporate Yield − Equivalent G-Sec Yield" [F32]
 
-N091 · Unquoted rated corporate bonds take at least fifty basis points over the G-sec yield. And G-sec valuation prices come from F-BIL, not FIMMDA.
+N091 · Unquoted rated corporate bonds take at least fifty basis points over the G-sec yield. And G-sec valuation prices come from Financial Benchmarks India Limited, or F-BIL, not FIMMDA, the Fixed Income Money Market and Derivatives Association.
 > 1 N: "Unquoted rated corp bond: ≥ 50 bps over G-sec YTM (INV25 para 78) · G-sec / SDL valuation: FBIL since 31 Mar 2018 ✓ · 'FIMMDA publishes G-sec prices' ✗ (book, pre-2018)" [F32, F35]
 
 N092 · Clean and dirty, tested. First: which price is quoted on N-D-S-O-M, clean or dirty?
@@ -338,16 +338,16 @@ N109 · Mixed final check: a discount G-Sec has a seven per cent coupon. Is Y-T-
 N110 · Above seven per cent for a discount bond, and thirty by three-sixty for G-Sec accrued interest.
 > 1 N: "YTM > 7% · Day count 30/360 ✓" [F26, F28, F30]
 
-N111 · Look at the blank six o'clock branch of our trading-desk map. Fill all three nodes: varieties, price, and yield.
-> 1 M: blank 6 o'clock branch of Mind Map C · H: 5 s
+N111 · Three pillars held up today's bond class. Name each, and one rule under it, before we check.
+> 1 M: blank 6 o'clock branch of Mind Map C · H: 8 s
 
-N112 · Now compare with the completed branch.
+N112 · Check your list: the seven bond varieties and S-L-R rules, present-value pricing on a calculator, and current yield, Y-T-M, dirty price, and the yield curve.
 > 1 M: completed 6 o'clock branch (Bonds: Varieties, Price, Yield) [F1–F37]
 
 N113 · You can now sort the main treasury bonds, price cash flows on a basic calculator, and find current yield, Y-T-M and dirty price.
 > 1 C: "You can now" card (C2.3 complete; C5.3 groundwork complete)
 
-N113a · Duration and B-P-V, how much a price moves, wait for next class.
+N113a · Duration and Basis Point Value, or B-P-V — how much a price moves — wait for next class.
 > 1 C: scope card "Next class: duration · BPV"
 
 N114 · Homework: a seven point two per cent G-sec quotes one-oh-one twenty, ninety days after its coupon. Find its dirty price.

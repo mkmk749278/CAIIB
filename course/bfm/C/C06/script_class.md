@@ -79,7 +79,7 @@ N019a · Two more levers: a longer maturity lengthens duration, and a higher yie
 N020 · Now Bond A's exact duration, by the table method: face value one hundred, coupon and yield both eight per cent.
 > 1 S: 4-column table "Year | Cash Flow | PV at 8% | t × PV" · 2 N: "Bond A: FV ₹100, c = 8%, y = 8%, Price = ₹100" · then 1 S: calculator keypad showing "÷ 1.08"
 
-N022 · Year one pays eight rupees. Eight divided by one point zero eight: about seven point four one.
+N022 · Year one pays eight rupees. Eight divided by one point zero eight: about seven point four one. Weighted by year one, it stays seven point four one.
 > 1 S: keys "8 ÷ 1.08 = 7.4074" · 2 N: row 1 "1 | 8 | 7.4074 | 7.4074"
 
 N023 · Year two pays eight again. Divide by one point zero eight twice: about six point eight six.
@@ -148,7 +148,7 @@ N041 · Back to Meera's two bonds, then. Per rupee invested, Bond B falls more: 
 N042 · Now the exam's favourite trap. Write this down: for half-yearly G-secs, divide the yield by two inside the bracket.
 > 1 C: trap card "Wrong: D ÷ (1 + y) | Right: D ÷ (1 + y/2)" [F7, F23]
 
-N043 · Let's do a faded sum together. A semi-annual G-sec has Macaulay duration four point two years and seven per cent Y-T-M.
+N043 · Let's work through a guided sum together. A semi-annual G-sec has Macaulay duration four point two years and seven per cent Y-T-M.
 > 1 S: data card "Semi-annual G-sec · D = 4.20 yrs · YTM = 7.00% · Yield rises 40 bps"
 
 N044 · First, what is one plus y by two? Half of seven per cent is three point five per cent, so one point zero three five.
@@ -222,7 +222,7 @@ N063a · Older notes say R-B-I caps gross P-V-zero-one on rupee derivatives at z
 N064 · That cap was deleted on nineteen October twenty twenty-six. P-V-zero-one stays, but under the bank's Board-approved limits.
 > 1 N: "RBI/2026-27/294 (19 Oct 2026): para 37 deleted" [F18] · then 1 N: "Internal Board limits stay; 0.25% cap gone" [F16, F18]
 
-N066 · Try it on two desks: B-P-V twenty thousand and forty thousand. Rates rise ten basis points. Which loses more?
+N066 · Try it on two desks. First: B-P-V twenty thousand and forty thousand. Rates rise ten basis points. Which loses more?
 > 1 S: pause card "Ch 3 Check · Q1: Desk BPV ₹20,000 vs ₹40,000 · rates +10 bps → which loses more?" · H: 3 s
 
 N066a · Second: does R-B-I's zero point two five per cent P-V-zero-one cap apply on thirty-one December twenty twenty-six?
@@ -251,7 +251,7 @@ N071 · And portfolio B-P-V is simply the sum of each bond's B-P-V, a quick doub
 N072 · Let's walk through a five-question exam case on Meera's ten-crore G-sec desk. Bond X: five crore, M-D two point four.
 > 1 S: case table "Desk total ₹10 cr · X: ₹5 cr, MD 2.40 · Y: ₹3 cr, MD 5.00 · Z: ₹2 cr, MD 8.00"
 
-N073 · Bond Y: three crore, M-D five. Bond Z: two crore, M-D eight. The weights are half, three-tenths and one-fifth.
+N073 · Bond Y: three crore, M-D five. Bond Z: two crore, M-D eight. Question one, the weights: five, three and two out of ten crore give half, three-tenths and one-fifth.
 > 1 S: "Case Q1: weights" · N: "Q1: weights 0.50 · 0.30 · 0.20 ✓"
 
 N075 · Question two: compute portfolio modified duration. Multiply each weight by its M-D and add. Take eight seconds.
@@ -289,13 +289,16 @@ N083 · That's how desks cut risk before a rate hike. R-B-I's market-risk capita
 
 ## Close
 
-N084 · Mixed check before we close. One: semi-annual, D six, Y-T-M ten per cent. What divides six? Two: a four-year zero's duration?
-> 1 S: mixed-check card "1) Semi-annual D=6, YTM=10% → divisor? 2) Zero-coupon 4-yr → D?" · H: 5 s
+N084 · Mixed check before we close. One: a semi-annual bond with Macaulay duration six and Y-T-M ten per cent. What divides six?
+> 1 S: mixed-check card "1) Semi-annual D=6, YTM=10% → divisor? 2) Zero-coupon 4-yr → D?" · H: 4 s
+
+N084a · Two: a four-year zero-coupon bond's Macaulay duration?
+> 1 S: mixed-check card highlights "2) Zero-coupon 4-yr → D?" · H: 4 s
 
 N085 · One point zero five, and four years. Three: B-P-V measures a move of how many basis points?
 > 1 N: "1) 1.05 ✓ [F7] · 2) 4 years ✓ [F4]" · 2 S: "3) BPV = ? bps" · H: 3 s
 
-N086 · One basis point. Now explain today to a new colleague in four terms, before the map fills them in.
+N086 · One basis point. Now explain today to a new colleague in four terms; say them before I do.
 > 1 S: blank Mind Map C branch 6 (4 empty slots) · H: 5 s
 
 N087 · Macaulay duration, modified duration, B-P-V, and portfolio duration. You can now measure a bond's risk in years, in per cent, and in rupees.
