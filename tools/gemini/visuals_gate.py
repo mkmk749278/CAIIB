@@ -55,7 +55,7 @@ def main(argv):
     code = clean(src.read_text())
     tl = json.loads((VID / f"src/{lid.lower()}_lines.json").read_text())
     ids = {l["id"] for l in tl["lines"]}
-    script = next((ROOT / "course/bfm").glob(f"*/{lid}/script_class.md")).read_text()
+    script = next((ROOT / "course/bfm").glob(f"*/{ {'A00c': 'A00'}.get(lid, lid)}/script_class.md")).read_text()
     out = VID / f"src/{lid}.tsx"
     fails, notes = [], []
 
