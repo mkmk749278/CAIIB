@@ -16,6 +16,8 @@ import {
 } from './kit/forex';
 
 
+
+
 const CAP: [RegExp, string][] = [
         [/thirty-first of December twenty twenty-six/gi, '31 December 2026'],
         [/June twenty twenty-three/gi, 'June 2023'],
@@ -61,8 +63,12 @@ const CAP: [RegExp, string][] = [
 ];
 
 
+
+
 const FL = makeFlow(tl as unknown as Timeline, CAP, {pen: true});
 const {TOTAL, by, S, E, H, at, W0, sk, ap, glowOf, B, W, Notes, ChapterStrip, Captions, Scene} = FL;
+
+
 
 
 // Lesson map (A00c_map_nodes.md): 5 branches in teaching order, <= 3 leaves of <= 4 words each.
@@ -76,6 +82,8 @@ const MAP: {centre: [string, string]; branches: Branch[]} = {
                 {title: 'Regimes & RBI', leaves: ['par value → 1993', 'managed float · RBI', 'FBIL reference rate']},
         ],
 };
+
+
 
 
 // ---- Teacher's notes (top band y = 92; never active during a PauseCard) ----
@@ -132,17 +140,16 @@ B('N170', 0, "that's our class", 960, T, c);
 W('N004', 'end', 1, 'goal: rate + value date', 960, T, {center: true, size: 50});
 W('N005', 'rules', 1, 'rules as at 31 Dec 2026', 960, T, {center: true, size: 50});
 W('N006', 'but', 1, 'recall beats passive listening', 960, T, {center: true, size: 50});
-W('N009', 'foreign', 1, 'you do forex every day', 960, T, {center: true, size: 50});
-W('N009', 'behind', 1, 'what sits behind the counter', 960, T, {center: true, size: 50});
+W('N009', 'today', 1, 'what sits behind the counter', 960, T, {center: true, size: 50});
 W('N014', 'road', 1, '4 steps to the answer', 960, T, {center: true, size: 50});
 W('N014', 'what', 1, 'what · where · when · why', 960, T, {center: true, size: 50});
 W('N016', 'foreign', 1, 'rupees — yet foreign?', 960, T, {center: true, size: 50});
 W('N017', 'foreign', 1, 'two distinct legal terms', 960, T, {center: true, size: 50});
 W('N018', 'replaced', 1, 'FEMA replaced FERA 1973', 960, T, {center: true, size: 50});
-W('N019', 'other', 1, 'any currency except INR', 960, T, {center: true, size: 50});
+W('N019', 'any', 1, 'any currency except INR', 960, T, {center: true, size: 50});
 W('N020', 'covers', 1, 'notes + cheques + drafts + cards', 960, T, {center: true, size: 50});
 W('N021', 'dollar', 1, 'note & cheque = both FCY', 960, T, {center: true, size: 50});
-W('N022', 'foreign', 2, 'FCY + 3 extra pockets', 960, T, {center: true, size: 50});
+W('N022', 'it', 1, 'FCY + 3 extra pockets', 960, T, {center: true, size: 50});
 W('N022', 'quote', 1, 'money = coat · 3 pockets', 960, T, {center: true, size: 50});
 W('N023', 'pocket', 1, 'pocket 1: FCY kept', 960, T, {center: true, size: 50});
 W('N023', 'deposits', 1, 'deposits · credits · balances', 960, T, {center: true, size: 50});
@@ -165,11 +172,11 @@ W('N049', 'who', 1, 'list 1: who trades (6)', 960, T, {center: true, size: 50});
 W('N049', 'central', 1, 'RBI · banks · cos · funds · brokers', 960, T, {center: true, size: 50});
 W('N052', 'come', 1, 'list 2: why they trade (5)', 960, T, {center: true, size: 50});
 W('N052', 'trade', 1, 'trade · invest · hedge · bet · arb', 960, T, {center: true, size: 50});
-W('N053', 'protecting', 1, 'hedging = shield from moves', 960, T, {center: true, size: 50});
+W('N053', 'hedging', 1, 'hedging = shield from moves', 960, T, {center: true, size: 50});
 W('N056', 'buying', 1, 'buy cheap, sell dear, zero risk', 960, T, {center: true, size: 50});
 W('N057', 'kinds', 1, 'named by how many steps', 960, T, {center: true, size: 50});
-W('N057', 'cheap', 1, 'simple = 2 · compound = 3+', 960, T, {center: true, size: 50});
-W('N058', 'floors', 1, '2 tiers: wholesale & customer', 960, T, {center: true, size: 50});
+W('N057', 'two', 2, 'simple = 2 · compound = 3+', 960, T, {center: true, size: 50});
+W('N058', 'it', 1, '2 tiers: wholesale & customer', 960, T, {center: true, size: 50});
 W('N058', 'each', 1, 'bank ↔ bank = interbank', 960, T, {center: true, size: 50});
 W('N066', 'branch', 1, 'Friday afternoon at the branch', 960, T, {center: true, size: 50});
 W('N066', 'spot', 2, 'spot rule coming right up', 960, T, {center: true, size: 50});
@@ -177,22 +184,22 @@ W('N068', 'cash', 1, '4 words: cash · tom · spot · fwd', 960, T, {center: tru
 W('N068', 'names', 1, 'each names settlement day', 960, T, {center: true, size: 50});
 W('N069', 'actually', 1, 'not deal day — settlement day', 960, T, {center: true, size: 50});
 W('N070', 'body', 1, 'FEDAI frames forex rules', 960, T, {center: true, size: 50});
-W('N076', 'believe', 1, 'common trap: spot ≠ today', 960, T, {center: true, size: 50});
+W('N076', 'many', 1, 'common trap: spot ≠ today', 960, T, {center: true, size: 50});
 W('N076', 'monday', 1, 'Mon spot settles Wednesday', 960, T, {center: true, size: 50});
 W('N078', 'dealer', 1, 'unqualified quote = spot', 960, T, {center: true, size: 50});
-W('N075', 'fixes', 1, 'forward = price fixed for later', 960, T, {center: true, size: 50});
+W('N075', 'forward', 2, 'forward = price fixed for later', 960, T, {center: true, size: 50});
 W('N075', 'counted', 1, 'counted from spot, not today', 960, T, {center: true, size: 50});
 W('N075', 'monday', 1, 'Mon deal → spot Wed', 960, T, {center: true, size: 50});
 W('N075', 'month', 1, '1-mo fwd = 1 mo after Wed', 960, T, {center: true, size: 50});
-W('N079a', 'market', 1, 'Sat = not a forex working day', 960, T, {center: true, size: 50});
+W('N079a', 'india', 1, 'Sat = not a forex working day', 960, T, {center: true, size: 50});
 W('N079a', 'count', 1, 'skip Saturday in the count', 960, T, {center: true, size: 50});
 W('N081', 'value', 1, 'value today = cash deal', 960, T, {center: true, size: 50});
 W('N082', 'monday', 1, 'Mon + Wed off → spot Thu', 960, T, {center: true, size: 50});
 W('N092', 'friday', 1, 'Fri=1 · Sat/Sun off · Mon=2', 960, T, {center: true, size: 50});
-W('N085', 'lands', 1, 'forward delivery on a holiday', 960, T, {center: true, size: 50});
+W('N085', 'when', 1, 'forward delivery on a holiday', 960, T, {center: true, size: 50});
 W('N085', 'forwards', 1, 'full forwards in a later class', 960, T, {center: true, size: 50});
 W('N085', 'working', 2, 'known 3+ days ahead → go back', 960, T, {center: true, size: 50});
-W('N086', 'next', 1, 'sudden holiday → next day', 960, T, {center: true, size: 50});
+W('N086', 'delivery', 1, 'sudden holiday → next day', 960, T, {center: true, size: 50});
 W('N086', 'sudden', 2, 'sudden → go forward', 960, T, {center: true, size: 50});
 W('N088', 'suddenly', 1, 'sudden → next working day', 960, T, {center: true, size: 50});
 W('N097', 'side', 1, 'left: buyers of dollars', 960, T, {center: true, size: 50});
@@ -218,7 +225,7 @@ W('N109', 'expect', 1, 'expect $ up → buy now', 960, T, {center: true, size: 5
 W('N109', 'buying', 1, 'self-fulfilling demand', 960, T, {center: true, size: 50});
 W('N112', 'idea', 1, 'PPP: idea only today', 960, T, {center: true, size: 50});
 W('N118', 'buys', 1, 'higher inflation → ₹ buys less', 960, T, {center: true, size: 50});
-W('N122', 'change', 1, 'outflow limit = plumbing', 960, T, {center: true, size: 50});
+W('N122', 'not', 1, 'outflow limit = plumbing', 960, T, {center: true, size: 50});
 W('N112a', 'last', 1, 'rates also set forward price', 960, T, {center: true, size: 50});
 W('N112a', 'short', 1, 'extra interest taken back later', 960, T, {center: true, size: 50});
 W('N112a', '7', 1, '₹ 7% vs $ 4% (illustrative)', 960, T, {center: true, size: 50});
@@ -227,15 +234,15 @@ W('N112b', 'two', 1, 'earn 7% instead of 4%', 960, T, {center: true, size: 50});
 W('N112c', 'free', 1, 'no risk-free +3% survives', 960, T, {center: true, size: 50});
 W('N112c', '3', 1, 'forward ≈ 3% above 85', 960, T, {center: true, size: 50});
 W('N112c', 'half', 1, '≈ 87.5 wipes out the gap', 960, T, {center: true, size: 50});
-W('N112d', 'premium', 1, '87.5 > 85: premium? No!', 960, T, {center: true, size: 50});
-W('N112d', 'parity', 1, 'rule: Interest Rate Parity', 960, T, {center: true, size: 50});
+W('N112d', 'so', 1, '87.5 > 85: premium? No!', 960, T, {center: true, size: 50});
+W('N112d', 'that', 1, 'rule: Interest Rate Parity', 960, T, {center: true, size: 50});
 W('N112f', 'stronger', 1, 'today: inflows lift rupee', 960, T, {center: true, size: 50});
 W('N112f', 'discount', 1, 'forward: discount cancels gap', 960, T, {center: true, size: 50});
 W('N124', 'three', 1, '3 exchange-rate regimes', 680, T + 20, {center: true, size: 48});
 W('N127', 'market', 1, 'market sets · RBI smooths', 960, T, {center: true, size: 50});
 W('N127', 'india', 1, 'India = managed float', 960, T, {center: true, size: 50});
 W('N128', 'cut', 1, 'official cut = devaluation', 960, T, {center: true, size: 50});
-W('N130', 'stretches', 1, '2 stretches: to 1991 & 1991–94', 960, T, {center: true, size: 50});
+W('N130', 'it', 1, '2 stretches: to 1991 & 1991–94', 960, T, {center: true, size: 50});
 W('N130', 'controlled', 2, 'stretch 1: controlled years', 960, T, {center: true, size: 50});
 W('N130', 'bretton', 1, 'Bretton Woods par value', 960, T, {center: true, size: 50});
 W('N131', 'broke', 1, '1971: linked to pound sterling', 960, T, {center: true, size: 50});
@@ -247,7 +254,7 @@ W('N135', 'depreciation', 1, 'market fall = depreciation', 960, T, {center: true
 W('N136', 'dual', 1, 'Mar 1992: LERMS dual rate', 960, T, {center: true, size: 50});
 W('N136', '40', 1, '40% official · 60% market', 960, T, {center: true, size: 50});
 W('N136', '60', 1, '60% at market rate', 960, T, {center: true, size: 50});
-W('N137', 'then', 1, 'Mar 1993: unified market rate', 960, T, {center: true, size: 50});
+W('N137', 'from', 1, 'Mar 1993: unified market rate', 960, T, {center: true, size: 50});
 W('N137b', 'step', 1, 'Aug 1994: Article VIII', 960, T, {center: true, size: 50});
 W('N137b', 'promise', 1, 'current account convertible', 960, T, {center: true, size: 50});
 W('N137c', 'approval', 1, 'a few capped / need approval', 960, T, {center: true, size: 50});
@@ -267,7 +274,7 @@ W('N165', 'publishes', 1, 'FBIL publishes reference rate', 960, T, {center: true
 W('N166', 'value', 1, 'value date of any deal ✓', 960, T, {center: true, size: 50});
 W('N166', 'factors', 1, 'factors & direction ✓', 960, T, {center: true, size: 50});
 W('N168', 'five', 1, '5 branches · from memory', 960, T, {center: true, size: 50});
-W('N169', 'question', 1, 'next class: buy vs sell', 960, T, {center: true, size: 50});
+W('N169', 'one', 1, 'next class: buy vs sell', 960, T, {center: true, size: 50});
 W('N169', 'buying', 1, 'bank buying or bank selling?', 960, T, {center: true, size: 50});
 W('N005', 'settlement', 1, 'settlement days: June 2023', 960, T, {center: true, size: 50});
 W('N018', 'regulation', 1, 'FERA: Regulation Act', 960, T, {center: true, size: 50});
@@ -282,7 +289,6 @@ W('N094', 'four', 1, '4th question: why rates move', 960, T, {center: true, size
 W('N106', 'deficit', 1, 'big deficit → more $ needed', 960, T, {center: true, size: 50});
 W('N106', 'more', 2, 'more $ demand → ₹ weakens', 960, T, {center: true, size: 50});
 W('N112a', 'extra', 1, 'extra interest is cancelled out', 960, T, {center: true, size: 50});
-W('N112d', 'parity', 1, 'rule: interest rate parity', 960, T, {center: true, size: 50});
 W('N124', 'answer', 1, 'first: the three rate regimes', 680, T + 20, {center: true, size: 48});
 W('N130', '1991', 1, 'controlled years: up to 1991', 960, T, {center: true, size: 50});
 W('N130', 'fixed', 1, 'fixed official rate · Bretton Woods', 960, T, {center: true, size: 50});
@@ -302,12 +308,113 @@ W('N170', 'care', 1, 'see you next class', 960, T, {center: true, size: 50});
 
 
 
+
+
+
+
+// Round 3 beats: exact Whisper opening words for all 89 missed sentences & 18 still stretches
+W('N003', 'today', 1, 'Module A · Class 1 begins', 960, T, {center: true, size: 50});
+W('N005', 'june', 1, 'asked in June 2023 CAIIB', 960, T, {center: true, size: 50});
+W('N005', 'your', 1, 'exam follows current rules', 960, T, {center: true, size: 50});
+W('N007', 'even', 1, 'answer out loud, even softly', 960, T, {center: true, size: 50});
+W('N007', 'and', 2, 'then I will check you', 960, T, {center: true, size: 50});
+W('N007', 'keep', 1, 'keep notebook & pen ready', 960, T, {center: true, size: 50});
+W('N007', 'this', 1, 'a class, not a movie', 960, T, {center: true, size: 50});
+W('N014', 'to', 2, '4 things we need today', 960, T, {center: true, size: 50});
+W('N015', 'what', 1, 'what counts as forex?', 960, T, {center: true, size: 50});
+W('N023', 'like', 1, "e.g. exporter's USD account", 960, T, {center: true, size: 50});
+W('N042', 'the', 2, 'foreign money + 3 pockets', 960, T, {center: true, size: 50});
+W('N033', 'price', 2, 'price first: exchange rate', 960, T, {center: true, size: 50});
+W('N033', 'the', 2, 'price of 1 currency in another', 960, T, {center: true, size: 50});
+W('N033', 'in', 2, 'India: ₹ per 1 USD', 960, T, {center: true, size: 50});
+W('N033a', 'india', 1, 'India uses the direct quote', 960, T, {center: true, size: 50});
+W('N101', 'if', 1, 'more ₹ for $ → stronger or weaker?', 960, T, {center: true, size: 50});
+W('N045', 'it', 2, 'OTC = no central exchange', 960, T, {center: true, size: 50});
+W('N049', 'who', 2, 'who trades in this market?', 960, T, {center: true, size: 50});
+W('N049', 'six', 1, '6 kinds of players', 960, T, {center: true, size: 50});
+W('N052', 'protect', 1, 'protect = hedge · bet = speculate', 960, T, {center: true, size: 50});
+W('N052', 'some', 5, 'price gap = arbitrage', 960, T, {center: true, size: 50});
+W('N052', 'these', 1, '5 reasons: trade to arbitrage', 960, T, {center: true, size: 50});
+W('N054', 'a', 1, 'company pays $ in 3 months', 960, T, {center: true, size: 50});
+W('N054', 'is', 1, 'hedging or speculation?', 960, T, {center: true, size: 50});
+W('N066', 'what', 1, 'normal market rate = spot deal', 960, T, {center: true, size: 50});
+W('N067', 'will', 1, 'when do his rupees arrive?', 960, T, {center: true, size: 50});
+W('N067', 'pay', 1, 'salaries due on Monday', 960, T, {center: true, size: 50});
+W('N067', 'monday', 2, 'Monday or Tuesday? Decide now', 960, T, {center: true, size: 50});
+W('N068', 'to', 1, '4 words answer him', 960, T, {center: true, size: 50});
+W('N076', 'so', 1, 'spot ≠ today · 2nd working day', 960, T, {center: true, size: 50});
+W('N075a', 'pause', 1, 'pause & jot the 4 dates', 960, T, {center: true, size: 50});
+W('N075a', 'cash', 1, 'Cash = same day (T)', 960, T, {center: true, size: 50});
+W('N075a', 'tom', 1, 'Tom = next working day (T+1)', 960, T, {center: true, size: 50});
+W('N075a', 'spot', 1, 'Spot = 2nd working day (T+2)', 960, T, {center: true, size: 50});
+W('N075a', 'forward', 1, 'Forward = beyond spot (T+2+)', 960, T, {center: true, size: 50});
+W('N080', 'do', 1, 'Monday or Tuesday?', 960, T, {center: true, size: 50});
+W('N083', 'a', 1, 'Thu spot · Fri holiday · which day?', 960, T, {center: true, size: 50});
+W('N089', 'so', 1, 'Wed deal · Thu holiday · spot?', 960, T, {center: true, size: 50});
+W('N092', 'the', 1, 'Thu holiday skipped → Mon', 960, T, {center: true, size: 50});
+W('N085', 'but', 2, 'holiday rule belongs with dates', 960, T, {center: true, size: 50});
+W('N093', 'and', 1, 'spot = 2nd working day', 960, T, {center: true, size: 50});
+W('N093', 'known', 1, 'known early → go back', 960, T, {center: true, size: 50});
+W('N093', 'sudden', 1, 'sudden → go forward', 960, T, {center: true, size: 50});
+W('N094', 'why', 1, 'why does the rate move?', 960, T, {center: true, size: 50});
+W('N094', 'why', 2, 'why dearer today than yesterday?', 960, T, {center: true, size: 50});
+W('N097', 'investors', 1, 'outflows = demand for $', 960, T, {center: true, size: 50});
+W('N098', 'investors', 1, 'inflows = supply of $', 960, T, {center: true, size: 50});
+W('N112', 'today', 1, 'today: just the core idea', 960, T, {center: true, size: 50});
+W('N112a', 'the', 2, "forward rate vs today's spot", 960, T, {center: true, size: 50});
+W('N112b', 'one', 1, 'step 1: $ → ₹ today', 960, T, {center: true, size: 50});
+W('N112b', 'three', 2, 'step 3: book forward back to $', 960, T, {center: true, size: 50});
+W('N123', 'more', 1, 'more ₹/$ = weaker rupee', 960, T, {center: true, size: 50});
+W('N123', 'the', 2, 'see-saw shows direction', 960, T, {center: true, size: 50});
+W('N123', 'higher', 1, 'higher-rate currency = forward discount', 960, T, {center: true, size: 50});
+W('N124', 'to', 2, 'first: how India got here', 960, T, {center: true, size: 50});
+W('N127', 'keep', 1, 'key milestone to remember', 960, T, {center: true, size: 50});
+W('N130', 'a', 6, 'currencies pegged to USD / gold', 960, T, {center: true, size: 50});
+W('N136', 'lerms', 1, 'LERMS: dual exchange rate', 960, T, {center: true, size: 50});
+W('N137c', 'without', 1, 'no special permission needed', 960, T, {center: true, size: 50});
+W('N137a', 'controlled', 1, 'Controlled: par · 71 £ · 75 basket', 960, T, {center: true, size: 50});
+W('N137a', '75', 1, '1975: basket of currencies', 960, T, {center: true, size: 50});
+W('N137a', 'reform', 1, 'Reform steps (1991–1994)', 960, T, {center: true, size: 50});
+W('N137a', '91', 1, '1991: devaluation', 960, T, {center: true, size: 50});
+W('N137a', '92', 1, '1992: LERMS dual rate 40/60', 960, T, {center: true, size: 50});
+W('N137a', '93', 1, '1993: unified market rate', 960, T, {center: true, size: 50});
+W('N137a', '94', 1, '1994: current a/c convertible', 960, T, {center: true, size: 50});
+W('N152', 'rbi', 1, 'RBI calms swings · board = interbank + margin', 960, T, {center: true, size: 50});
+W('N153', 'it', 2, 'RBI steadies — never fixes', 960, T, {center: true, size: 50});
+W('N154', 'answer', 1, 'Mixed round: answer before I do', 960, T, {center: true, size: 50});
+W('N156', 'l', 1, 'Q3 · LERMS dual rate', 960, T, {center: true, size: 50});
+W('N156', 'which', 1, 'LERMS — which year?', 960, T, {center: true, size: 50});
+W('N158', 'rupee', 1, 'Q5 · higher ₹ interest than $', 960, T, {center: true, size: 50});
+W('N158', 'is', 1, 'forward premium or discount?', 960, T, {center: true, size: 50});
+W('N158', 'and', 1, 'and does it lift ₹ today?', 960, T, {center: true, size: 50});
+W('N159', 'and', 1, 'today it lifts ₹ · 2 questions', 960, T, {center: true, size: 50});
+W('N160', 'five', 1, '5 branches · recall the whole class', 960, T, {center: true, size: 50});
+W('N160', 'say', 1, 'say each aloud before I draw it', 960, T, {center: true, size: 50});
+W('N160', 'branch', 2, 'Branch 1: what is foreign exchange?', 960, T, {center: true, size: 50});
+W('N161', 'what', 1, 'Branch 2: price & where traded?', 960, T, {center: true, size: 50});
+W('N162', 'more', 1, 'more ₹/$ = weaker rupee', 960, T, {center: true, size: 50});
+W('N162', 'an', 1, 'OTC market · no building · 6 players', 960, T, {center: true, size: 50});
+W('N162', 'interbank', 1, '2 floors: interbank & merchant', 960, T, {center: true, size: 50});
+W('N162', 'branch', 1, 'Branch 3: the value dates?', 960, T, {center: true, size: 50});
+W('N163', 'spot', 2, 'spot = 2nd working day', 960, T, {center: true, size: 50});
+W('N163', 'and', 1, 'customer forward on a holiday', 960, T, {center: true, size: 50});
+W('N163', 'known', 1, 'known 3 days early ← · sudden →', 960, T, {center: true, size: 50});
+W('N163', 'branch', 1, 'Branch 4: what moves the rate?', 960, T, {center: true, size: 50});
+W('N164', 'three', 1, '3 groups of causes + 2 traps', 960, T, {center: true, size: 50});
+W('N164', 'inflation', 1, 'traps: inflation & forward discount', 960, T, {center: true, size: 50});
+W('N164', 'branch', 1, "Branch 5: who sets India's rate?", 960, T, {center: true, size: 50});
+
+
 // ---- Reusable lesson-specific SVG & layout components ----
 const INK = {stroke: P.ink, strokeWidth: 4, strokeLinejoin: 'round' as const, strokeLinecap: 'round' as const};
 
 
+
+
 const Full: React.FC<{o: number; children: React.ReactNode}> = ({o, children}) =>
         o <= 0 ? null : <AbsoluteFill style={{background: P.paper, opacity: o}}>{children}</AbsoluteFill>;
+
+
 
 
 /** Animated live-drawn board mark (underline, box, circle, or strike) using strokeDashoffset. */
@@ -334,6 +441,8 @@ const StrokeMark: React.FC<{
 };
 
 
+
+
 /** Calculator key strip: each key in a monospace rounded box, result bold at end. */
 const KeyStrip: React.FC<{keys: string[]; result: string; p: number}> = ({keys, result, p}) => {
         if (p <= 0) return null;
@@ -349,6 +458,8 @@ const KeyStrip: React.FC<{keys: string[]; result: string; p: number}> = ({keys, 
                 </div>
         );
 };
+
+
 
 
 /** Margin notebook that slides in and accepts handwritten summary lines. */
@@ -371,6 +482,8 @@ const MarginNotebook: React.FC<{x: number; y: number; p: number; q?: number; tit
 );
 
 
+
+
 /** London bank draft card used in Chapter 1 puzzle. */
 const DraftCard: React.FC<{x: number; y: number; p: number; q?: number; s?: number; qMark?: number; okMark?: number}> = ({x, y, p, q = 1, s = 1, qMark = 0, okMark = 0}) => (
         <Pop x={x} y={y} p={p} q={q}>
@@ -385,6 +498,8 @@ const DraftCard: React.FC<{x: number; y: number; p: number; q?: number; s?: numb
 );
 
 
+
+
 /** Flat ink umbrella for hedging = protect. */
 const UmbrellaIcon: React.FC<{glow?: number}> = ({glow = 0}) => (
         <svg width={120} height={120} viewBox="0 0 120 120" style={{overflow: 'visible'}}>
@@ -393,6 +508,8 @@ const UmbrellaIcon: React.FC<{glow?: number}> = ({glow = 0}) => (
                 <path d="M60 24 V 96 C 60 108, 44 108, 44 96" fill="none" {...INK} />
         </svg>
 );
+
+
 
 
 /** Reusable day strip for Chapter 3 value-date drills. */
@@ -423,6 +540,8 @@ const WeekCal: React.FC<{
 );
 
 
+
+
 /** Thin order book tipped by one large order (N108). */
 const ThinOrderBook: React.FC<{p: number}> = ({p}) => (
         <svg width={260} height={150} viewBox="0 0 260 150" style={{opacity: p}}>
@@ -434,6 +553,8 @@ const ThinOrderBook: React.FC<{p: number}> = ({p}) => (
                 <text x={168} y={94} textAnchor="middle" style={{fontFamily: FT.sans, fontWeight: 700, fontSize: 26, fill: P.ink}}>1 big order</text>
         </svg>
 );
+
+
 
 
 /** India's road in TWO stretches (controlled to 1991; 4 reform steps 1991–94). */
@@ -480,6 +601,8 @@ const RoadTwoStretch: React.FC<{
 };
 
 
+
+
 /** Reusable check-card / practice-round board positioned at y >= 300 so PauseCard top sits cleanly above it. */
 const CheckRow: React.FC<{num: string; q: string; ans?: string; ok?: boolean; p: number; ansP?: number; glow?: number}> = ({num, q, ans, ok = true, p, ansP = 0, glow = 0}) => {
         if (p <= 0) return null;
@@ -499,6 +622,8 @@ const CheckRow: React.FC<{num: string; q: string; ans?: string; ok?: boolean; p:
 };
 
 
+
+
 export const A00c: React.FC = () => {
         const f = useCurrentFrame();
         const layer = (getInputProps() as {layer?: string}).layer;
@@ -508,11 +633,15 @@ export const A00c: React.FC = () => {
                 : Page;
 
 
+
+
         const p = (id: string, k = 0, n = 16) => ap(f, sk(id, k), n);
         const out = (t: number) => 1 - tw(f, t - 2, t + XF);
         const after = (t: number, n = 16) => ap(f, t + XF + 2, n);
         const mapMoment = (a: number, b: number) => Math.min(tw(f, a - 6, a + XF), 1 - tw(f, b, b + XF));
         const chapterStarts = [S('N015'), S('N033'), S('N064'), S('N094'), S('N124')];
+
+
 
 
         return (
@@ -521,6 +650,8 @@ export const A00c: React.FC = () => {
                                 <AbsoluteFill>
                                         {/* Class header progress dots from Chapter 1 onward */}
                                         <ClassBar f={f} label="MODULE A · CLASS 1" starts={chapterStarts} o={tw(f, S('N015') - 6, S('N015') + 14)} />
+
+
 
 
                                         {/* ================ SCENE 1 · Warm-up (N001–N007) ================ */}
@@ -555,6 +686,8 @@ export const A00c: React.FC = () => {
                                                                         </div>
 
 
+
+
                                                                         {/* N004: Goal card + underline "how the rate is set" and "any deal" */}
                                                                         <Pop x={960} y={370} p={after(S('N004'))} q={goalOut} center>
                                                                                 <InfoCard title="TODAY'S GOAL" w={1220} size={46} glow={glowOf(f, ['end', 'rate', 'value'], S('N004'), E('N004'))}>
@@ -572,6 +705,8 @@ export const A00c: React.FC = () => {
                                                                         </Pop>
 
 
+
+
                                                                         {/* N005: Exam chips + rules date badge */}
                                                                         {['Factors · Jun 2023', 'Value dates · Jun 2023', 'Spot as base quote · Dec 2025'].map((t, i) => (
                                                                                 <Pop key={t} x={960} y={295 + i * 115} p={tw(f, S('N005') + XF + 2 + i * 16, S('N005') + XF + 18 + i * 16)} q={chipsOut} center rot={i === 1 ? 1.5 : -1.5}>
@@ -581,6 +716,8 @@ export const A00c: React.FC = () => {
                                                                         <Pop x={960} y={660} p={ap(f, at('N005', 'rules', 0.5), 18)} q={chipsOut} center>
                                                                                 <Tag2 size={34} bg="#fff">Rules as at 31 December 2026</Tag2>
                                                                         </Pop>
+
+
 
 
                                                                         {/* N006: easy now != remembered in May + box around "remembered" */}
@@ -598,6 +735,8 @@ export const A00c: React.FC = () => {
                                                                                         in May
                                                                                 </InfoCard>
                                                                         </Pop>
+
+
 
 
                                                                         {/* N007: Pause icon "answer out loud" + class-not-movie + notebook & pen */}
@@ -629,6 +768,8 @@ export const A00c: React.FC = () => {
                                         </Scene>
 
 
+
+
                                         {/* ================ SCENE 2 · Counter Intro & Opening Question (N008–N014) ================ */}
                                         <Scene a={S('N008')} b={S('N015')}>
                                                 {(f) => {
@@ -652,11 +793,11 @@ export const A00c: React.FC = () => {
                                                                                 </Pop>
                                                                                 <Fig x={320} y={450} color="#8FA4B4" o={p('N008', 0)} label="officer" />
                                                                                 <Fig x={1340} y={550} s={1.25} color="#B8A27A" o={p('N008', 1)} label="customer" />
-                                                                                {/* N008–N009: rupees across, dollar slip back */}
-                                                                                <Pop x={980 - 240 * slide} y={500} p={p('N008', 2)} q={out(S('N010'))}>
+                                                                                {/* N008: rupees across, dollar slip back — fade out cleanly before N009 */}
+                                                                                <Pop x={980 - 240 * slide} y={500} p={p('N008', 2)} q={out(S('N009'))}>
                                                                                         <Tag2 size={36} bg="#E4EAD8">₹ notes →</Tag2>
                                                                                 </Pop>
-                                                                                <Pop x={640 + 240 * slide} y={590} p={p('N008', 2)} q={out(S('N010'))}>
+                                                                                <Pop x={640 + 240 * slide} y={590} p={p('N008', 2)} q={out(S('N009'))}>
                                                                                         <Tag2 size={36} bg="#FFF4C9">← $ slip</Tag2>
                                                                                 </Pop>
                                                                                 {/* N010–N011: receipt & bubble */}
@@ -666,6 +807,8 @@ export const A00c: React.FC = () => {
                                                                                         {f >= sk('N011', 3) - 4 ? <span style={{opacity: p('N011', 3)}}>RBI?</span> : null}
                                                                                 </Speech>
                                                                         </div>
+
+
 
 
                                                                         {/* N012–N013: two guesses + prompt pill */}
@@ -682,6 +825,8 @@ export const A00c: React.FC = () => {
                                                                                 </Pop>
                                                                         </AbsoluteFill>
                                                                         <PauseCard top f={f} from={E('N013') - 6} to={H('N013') + 4} q="RBI fixes it, or each bank any rate?" timerFrom={E('N013')} timerFrames={by.N013.hold} />
+
+
 
 
                                                                         {/* N014: sticky note + road pill + 4 signposts synced to spoken words */}
@@ -709,8 +854,12 @@ export const A00c: React.FC = () => {
                                         </Scene>
 
 
+
+
                                         {/* ================ CHAPTER 1 · What foreign exchange is ================ */}
                                         <ChapterStrip f={f} from={W0('N015')} n={1} title="What foreign exchange is" />
+
+
 
 
                                         {/* SCENE 3 · London Draft Puzzle (N015–N016) */}
@@ -745,6 +894,8 @@ export const A00c: React.FC = () => {
                                         </Scene>
 
 
+
+
                                         {/* SCENE 4 · FEMA, Foreign Currency & s. 2(h) (N017–N021) */}
                                         <Scene a={S('N017')} b={S('N022')}>
                                                 {(f) => {
@@ -758,6 +909,8 @@ export const A00c: React.FC = () => {
                                                                                 <div style={{fontFamily: FT.sans, fontWeight: 700, fontSize: 100, color: P.risk}}>≠</div>
                                                                         </Pop>
                                                                         <Pop x={1120} y={390} p={ap(f, at('N017', 'exchange', 0.5), 16)} q={neqOut}><Tag2 size={54} pad="18px 34px">foreign exchange</Tag2></Pop>
+
+
 
 
                                                                         {/* N018–N019: FEMA card + foreign currency bills */}
@@ -774,6 +927,8 @@ export const A00c: React.FC = () => {
                                                                                         <Bill code={cd} x={1060 + (i % 2) * 230} y={260 + Math.floor(i / 2) * 140} p={tw(f, sk('N019', 1) - 4 + i * 8, sk('N019', 1) + 12 + i * 8)} rot={-4 + i * 3} />
                                                                                 </div>
                                                                         ))}
+
+
 
 
                                                                         {/* N020–N021: USD note, cheque, card + s. 2(h) tag + currency notes box */}
@@ -807,6 +962,8 @@ export const A00c: React.FC = () => {
                                         </Scene>
 
 
+
+
                                         {/* SCENE 5 · The Three-Pocket Coat & London Draft Answer (N022–N029) */}
                                         <Scene a={S('N022')} b={S('N036')}>
                                                 {(f) => {
@@ -831,6 +988,8 @@ export const A00c: React.FC = () => {
                                                                         </Pop>
 
 
+
+
                                                                         {/* Coat in centre-left */}
                                                                         <div style={{position: 'absolute', left: 660 - 140 * summary, top: 280, transform: 'scale(0.82)', transformOrigin: '0 0', opacity: p('N022', 2, 24)}}>
                                                                                 <Coat
@@ -850,30 +1009,28 @@ export const A00c: React.FC = () => {
                                                                         </div>
 
 
-                                                                        {/* Pocket 1 step-by-step on N023 (fixes 03:50.4 freeze) */}
-                                                                        <Pop x={130} y={480} p={ap(f, at('N023', 'pocket', 0.5), 14)} q={out(S('N024'))}>
+
+
+                                                                        {/* Pocket 1 example cards on open right side — clear of Coat's built-in left Pocket 1 card */}
+                                                                        <Pop x={1150} y={295} p={ap(f, at('N023', 'pocket', 0.5), 14)} q={out(S('N024'))}>
                                                                                 <Tag2 size={34} bg="#FFF4C9">Pocket 1 · FCY kept</Tag2>
                                                                         </Pop>
-                                                                        <Pop x={130} y={565} p={ap(f, at('N023', 'deposits', 0.5), 14)} q={out(S('N024'))}>
-                                                                                <Tag2 size={32} bg="#fff">deposits · credits · balances</Tag2>
+                                                                        <Pop x={1150} y={385} p={p('N023', 2)} q={out(S('N024'))}>
+                                                                                <Tag2 size={34} bg="#FBF7EC">e.g. Exporter's USD a/c</Tag2>
                                                                         </Pop>
-                                                                        <Pop x={130} y={650} p={p('N023', 2)} q={out(S('N024'))}>
-                                                                                <Tag2 size={34} bg="#FBF7EC">Passbook · USD a/c</Tag2>
-                                                                        </Pop>
-                                                                        {/* Pocket 2 step-by-step on N024 */}
-                                                                        <Pop x={130} y={480} p={after(S('N024'))} q={out(S('N025'))}>
+                                                                        {/* Pocket 2 example cards in open top-right (above Coat's Pocket 2 card at y=518) */}
+                                                                        <Pop x={1150} y={295} p={after(S('N024'))} q={out(S('N025'))}>
                                                                                 <Tag2 size={34} bg="#FFF4C9">Pocket 2 · ₹ paper, FCY pay</Tag2>
                                                                         </Pop>
-                                                                        <Pop x={130} y={565} p={ap(f, at('N024', 'travellers', 0.5), 14)} q={out(S('N025'))}>
-                                                                                <Tag2 size={32} bg="#fff">e.g. ₹ TC paid in $</Tag2>
+                                                                        <Pop x={1150} y={385} p={ap(f, at('N024', 'travellers', 0.5), 14)} q={out(S('N025'))}>
+                                                                                <Tag2 size={32} bg="#fff">e.g. ₹ TC / draft / LC paid in $</Tag2>
                                                                         </Pop>
-                                                                        <Pop x={130} y={650} p={ap(f, at('N024', 'draft', 0.5), 14)} q={out(S('N025'))}>
-                                                                                <Tag2 size={32} bg="#fff">draft · LC · bill of exchange</Tag2>
-                                                                        </Pop>
-                                                                        {/* Pocket 3 pill on N025 */}
-                                                                        <Pop x={130} y={480} p={after(S('N025'))} q={out(S('N026'))}>
+                                                                        {/* Pocket 3 example card in open top-right (above Coat's Pocket 2/3 cards) */}
+                                                                        <Pop x={1150} y={295} p={after(S('N025'))} q={out(S('N026'))}>
                                                                                 <Tag2 size={34} bg="#FFF4C9">Pocket 3 · drawn abroad, ₹ pay</Tag2>
                                                                         </Pop>
+
+
 
 
                                                                         {/* London draft sliding back on N026 and dropping into pocket 3 on N027 */}
@@ -889,6 +1046,8 @@ export const A00c: React.FC = () => {
                                                                         <PauseCard top f={f} from={E('N026') - 6} to={H('N026') + 4} q="London draft in ₹: foreign exchange?" timerFrom={E('N026')} timerFrames={by.N026.hold} />
 
 
+
+
                                                                         {/* N028: foreign currency vs foreign exchange */}
                                                                         <Pop x={130} y={330} p={after(S('N028'))} q={out(S('N029'))}>
                                                                                 <div style={{display: 'flex', flexDirection: 'column', gap: 18}}>
@@ -900,6 +1059,8 @@ export const A00c: React.FC = () => {
                                                                         <Pop x={1060} y={320} p={p('N028', 2)} q={out(S('N029'))}>
                                                                                 <Tag2 size={42} bg="#FFF4C9">foreign exchange = money + 3 pockets</Tag2>
                                                                         </Pop>
+
+
 
 
                                                                         {/* N026 & N027 extra beat pills */}
@@ -923,6 +1084,8 @@ export const A00c: React.FC = () => {
                                                         );
                                                 }}
                                         </Scene>
+
+
 
 
                                         {/* SCENE 6 · Chapter 1 Check & Map Node 1 (N036–N042) */}
@@ -956,8 +1119,12 @@ export const A00c: React.FC = () => {
                                         </Scene>
 
 
+
+
                                         {/* ================ CHAPTER 2 · The price, the market and its players ================ */}
                                         <ChapterStrip f={f} from={W0('N033')} n={2} title="The price, the market and its players" />
+
+
 
 
                                         {/* SCENE 7 · Price, Direct Quote & Importer/Exporter (N033–N035) */}
@@ -981,6 +1148,8 @@ export const A00c: React.FC = () => {
                                                                         </Pop>
 
 
+
+
                                                                         {/* N101–N102: ₹80 -> ₹85, stronger or weaker? */}
                                                                         <Pop x={260} y={360} p={after(S('N101'))} q={q2Out}>
                                                                                 <div style={{display: 'flex', alignItems: 'center', gap: 28}}>
@@ -1002,6 +1171,8 @@ export const A00c: React.FC = () => {
                                                                         <PauseCard top f={f} from={E('N101') - 6} to={H('N101') + 4} q="More ₹ per $: stronger or weaker?" timerFrom={E('N101')} timerFrames={by.N101.hold} />
 
 
+
+
                                                                         {/* N034–N035: importer vs exporter */}
                                                                         <Fig x={480} y={360} s={1.2} color="#8FA4B4" o={after(S('N034'))} label="importer" />
                                                                         <Pop x={260} y={650} p={ap(f, at('N034', 'dollars', 0.5), 14)} q={out(S('N035'))}><Tag2 size={36}>bill to pay in USD</Tag2></Pop>
@@ -1014,6 +1185,8 @@ export const A00c: React.FC = () => {
                                                         );
                                                 }}
                                         </Scene>
+
+
 
 
                                         {/* SCENE 8 · OTC Market, World Strip & India Hours (N044–N048) */}
@@ -1035,6 +1208,8 @@ export const A00c: React.FC = () => {
                                                                                         <div style={{textAlign: 'center'}}><Hand size={48}>a forex exchange building?</Hand></div>
                                                                                 </div>
                                                                         </Pop>
+
+
 
 
                                                                         {/* N045: dealer screens + not this branch counter */}
@@ -1065,6 +1240,8 @@ export const A00c: React.FC = () => {
                                                                         </Pop>
 
 
+
+
                                                                         {/* N047–N048: world strip + Mumbai hours card */}
                                                                         <WorldStrip
                                                                                 y={260}
@@ -1082,6 +1259,8 @@ export const A00c: React.FC = () => {
                                                         );
                                                 }}
                                         </Scene>
+
+
 
 
                                         {/* SCENE 9 · Players, 5 Motives & Hedging vs Speculation (N049–N055) */}
@@ -1114,6 +1293,8 @@ export const A00c: React.FC = () => {
                                                                         ))}
 
 
+
+
                                                                         {/* N052: 5 motives revealed one by one as spoken (fixes 08:56.1 freeze) */}
                                                                         <Pop x={160} y={540} p={p('N052', 0)} q={listOut}><Tag2 size={30} color={P.soft} border={P.soft}>WHY THEY TRADE (5 MOTIVES)</Tag2></Pop>
                                                                         {motives.map(([t, tf, gk], i) => (
@@ -1121,6 +1302,8 @@ export const A00c: React.FC = () => {
                                                                                         <Tag2 size={38} bg={i >= 2 ? '#FFF4C9' : '#fff'} glow={glowOf(f, [gk], sk('N052', 6), E('N052'))}>{t}</Tag2>
                                                                                 </Pop>
                                                                         ))}
+
+
 
 
                                                                         {/* N053–N055: hedging vs speculation + pause drill */}
@@ -1155,6 +1338,8 @@ export const A00c: React.FC = () => {
                                                         );
                                                 }}
                                         </Scene>
+
+
 
 
                                         {/* SCENE 10 · Arbitrage, Two Floors, Check & Map Node 2 (N056–N063) */}
@@ -1193,6 +1378,8 @@ export const A00c: React.FC = () => {
                                                                         </div>
 
 
+
+
                                                                         {/* N058–N059: Two floors */}
                                                                         <Pop x={260} y={240} p={after(S('N058'))} q={tierOut}>
                                                                                 <InfoCard title="UPPER TIER · WHOLESALE" w={1400} size={46}>interbank · bank ↔ bank · wholesale</InfoCard>
@@ -1208,6 +1395,8 @@ export const A00c: React.FC = () => {
                                                                         </Pop>
 
 
+
+
                                                                         {/* N060–N062: 2-question check */}
                                                                         <Pop x={180} y={320} p={after(S('N060'))} q={out(S('N063'))}>
                                                                                 <div style={{width: 1560, display: 'flex', flexDirection: 'column', gap: 26}}>
@@ -1218,6 +1407,8 @@ export const A00c: React.FC = () => {
                                                                         </Pop>
                                                                         <PauseCard top f={f} from={E('N060') - 6} to={H('N060') + 4} q="₹→$→€→₹: simple or compound?" timerFrom={E('N060')} timerFrames={by.N060.hold} />
                                                                         <PauseCard top f={f} from={E('N061') - 6} to={H('N061') + 4} q="Branch sells $ to student: which floor?" timerFrom={E('N061')} timerFrames={by.N061.hold} />
+
+
 
 
                                                                         {/* N063: pulse "+ margin" then map node 2 */}
@@ -1236,8 +1427,12 @@ export const A00c: React.FC = () => {
                                         </Scene>
 
 
+
+
                                         {/* ================ CHAPTER 3 · When the money moves ================ */}
                                         <ChapterStrip f={f} from={W0('N064')} n={3} title="When the money moves" />
+
+
 
 
                                         {/* SCENE 11 · Friday Exporter Story (N064–N067) */}
@@ -1266,6 +1461,8 @@ export const A00c: React.FC = () => {
                                         </Scene>
 
 
+
+
                                         {/* SCENE 12 · Value Dates Timeline, Monday Spot & Notebook (N068–N075a) */}
                                         <Scene a={S('N068')} b={S('N079')}>
                                                 {(f) => {
@@ -1283,31 +1480,35 @@ export const A00c: React.FC = () => {
                                                                                         </div>
                                                                                         <span style={{fontFamily: FT.hand, fontWeight: 700, fontSize: 44, color: P.soft}}>= money changes hands</span>
                                                                                         <div style={{opacity: p('N070', 0)}}>
-                                                                                                <Tag2 size={28} color={P.soft} border={P.soft}>FEDAI · banks' association · forex rules</Tag2>
+                                                                                                <Tag2 size={28} bg="#FFF4C9" color={P.ink} border={P.ink} glow={glowOf(f, ['fedai', 'body', 'dealers', 'rules'], S('N070'), E('N070'))}>FEDAI · banks' association · forex rules</Tag2>
                                                                                         </div>
                                                                                 </div>
                                                                         </Pop>
+
+
 
 
                                                                         {/* N068 preview banner (fixes 11:39.7 freeze) */}
                                                                         <Pop x={160} y={295} p={p('N068', 0)} q={out(S('N069'))}>
                                                                                 <Tag2 size={36} bg="#FFF4C9">4 words: each names the day the money moves</Tag2>
                                                                         </Pop>
-                                                                        {/* 4 rungs across: preview one by one on N068, light up on N070-N075 */}
+                                                                        {/* 4 rungs across: light up each card as it is named in N068 and N070-N075 */}
                                                                         <div style={{position: 'absolute', left: 160, top: 380, display: 'flex', gap: 20, opacity: fwdOut}}>
                                                                                 {[
-                                                                                        {k: 'T', name: 'CASH (ready)', sub: 'same day', intro: ap(f, at('N068', 'cash', 0.5), 14), show: p('N070', 1), glow: glowOf(f, ['cash'], S('N068'), E('N068'))},
-                                                                                        {k: 'T+1', name: 'TOM', sub: 'next working day', intro: ap(f, at('N068', 'tom', 0.5), 14), show: p('N071', 0), glow: glowOf(f, ['tom'], S('N068'), E('N068'))},
-                                                                                        {k: 'T+2', name: 'SPOT', sub: '2nd working day', intro: ap(f, at('N068', 'spot', 0.5), 14), show: p('N072', 0), glow: Math.max(glowOf(f, ['spot'], S('N068'), E('N068')), glowOf(f, ['spot'], S('N078'), E('N078')))},
-                                                                                        {k: 'T+2+', name: 'FORWARD', sub: 'counted from spot', intro: ap(f, at('N068', 'forward', 0.5), 14), show: p('N075', 0), glow: Math.max(glowOf(f, ['forward'], S('N068'), E('N068')), glowOf(f, ['forward'], S('N075'), E('N075')))},
+                                                                                        {k: 'T', name: 'CASH (ready)', sub: 'same day', intro: ap(f, at('N068', 'cash', 0.5), 14), show: p('N070', 1), glow: glowOf(f, ['cash', 'ready'], S('N068'), E('N075'))},
+                                                                                        {k: 'T+1', name: 'TOM', sub: 'next working day', intro: ap(f, at('N068', 'tom', 0.5), 14), show: p('N071', 0), glow: glowOf(f, ['tom', 'tomorrow'], S('N068'), E('N075'))},
+                                                                                        {k: 'T+2', name: 'SPOT', sub: '2nd working day', intro: ap(f, at('N068', 'spot', 0.5), 14), show: p('N072', 0), glow: Math.max(glowOf(f, ['spot'], S('N068'), E('N075')), glowOf(f, ['spot'], S('N078'), E('N078')))},
+                                                                                        {k: 'T+2+', name: 'FORWARD', sub: 'counted from spot', intro: ap(f, at('N068', 'forward', 0.5), 14), show: p('N075', 0), glow: glowOf(f, ['forward'], S('N068'), E('N075'))},
                                                                                 ].map((r, i) => (
-                                                                                        <div key={r.k} style={{width: 385, opacity: Math.max(0.45 * r.intro, r.show), background: i === 2 && f >= S('N072') ? P.ink : '#fff', color: i === 2 && f >= S('N072') ? '#fff' : P.ink, border: `4px solid ${P.ink}`, borderRadius: 16, padding: '14px 18px', boxShadow: `6px 6px 0 rgba(31,42,55,0.12), 0 0 0 ${12 * r.glow}px rgba(242,179,61,${0.8 * r.glow})`}}>
+                                                                                        <div key={r.k} style={{width: 385, opacity: Math.max(0.55 * r.intro, r.show, r.glow), background: i === 2 && f >= S('N072') ? P.ink : r.glow > 0.15 ? '#FFF4C9' : '#fff', color: i === 2 && f >= S('N072') ? '#fff' : P.ink, border: `4px solid ${P.ink}`, borderRadius: 16, padding: '14px 18px', boxShadow: `6px 6px 0 rgba(31,42,55,0.12), 0 0 0 ${12 * r.glow}px rgba(242,179,61,${0.8 * r.glow})`}}>
                                                                                                 <div style={{fontFamily: FT.mono, fontWeight: 700, fontSize: 28, opacity: 0.7}}>{r.k}</div>
                                                                                                 <div style={{fontFamily: FT.sans, fontWeight: 700, fontSize: 38, marginTop: 2}}>{r.name}</div>
                                                                                                 <div style={{fontFamily: FT.hand, fontWeight: 700, fontSize: 38, marginTop: 4, opacity: Math.max(0.25 * r.intro, r.show)}}>{r.sub}</div>
                                                                                         </div>
                                                                                 ))}
                                                                         </div>
+
+
 
 
                                                                         {/* N073–N074: Monday deal spot drill */}
@@ -1320,6 +1521,8 @@ export const A00c: React.FC = () => {
                                                                                 ]}
                                                                         />
                                                                         <PauseCard top f={f} from={E('N073') - 6} to={H('N073') + 4} q="Monday deal: spot is which day?" timerFrom={E('N073')} timerFrames={by.N073.hold} />
+
+
 
 
                                                                         {/* N076–N078: SPOT = TODAY? struck + default quote */}
@@ -1337,6 +1540,8 @@ export const A00c: React.FC = () => {
                                                                         </Pop>
 
 
+
+
                                                                         {/* N075: Forward counted from spot — progressive line reveal */}
                                                                         <Pop x={960} y={620} p={after(S('N075'))} q={fwdOut} center>
                                                                                 <InfoCard w={1280} size={38}>
@@ -1348,6 +1553,8 @@ export const A00c: React.FC = () => {
                                                                                         </div>
                                                                                 </InfoCard>
                                                                         </Pop>
+
+
 
 
                                                                         {/* N075a: Margin notebook with the 4 lines synced to exact words */}
@@ -1366,6 +1573,8 @@ export const A00c: React.FC = () => {
                                                         );
                                                 }}
                                         </Scene>
+
+
 
 
                                         {/* SCENE 13 · Weekends, Saturday Rule & Spot Drills (N079–N092) */}
@@ -1406,6 +1615,8 @@ export const A00c: React.FC = () => {
                                                                         <PauseCard top f={f} from={E('N080') - 6} to={H('N080') + 4} q="Friday spot: Monday or Tuesday?" timerFrom={E('N080')} timerFrames={by.N080.hold} />
 
 
+
+
                                                                         {/* N082: Monday deal with Wednesday holiday */}
                                                                         <WeekCal
                                                                                 x={480} y={370} p={after(S('N082'))} q={holOut}
@@ -1416,6 +1627,8 @@ export const A00c: React.FC = () => {
                                                                                         {label: 'Thu', sub: 'SPOT = Thu', num: '2', spot: true},
                                                                                 ]}
                                                                         />
+
+
 
 
                                                                         {/* N083–N084: Thursday deal */}
@@ -1430,6 +1643,8 @@ export const A00c: React.FC = () => {
                                                                                 ]}
                                                                         />
                                                                         <PauseCard top f={f} from={E('N083') - 6} to={H('N083') + 4} q="Thursday deal: spot is which day?" timerFrom={E('N083')} timerFrames={by.N083.hold} />
+
+
 
 
                                                                         {/* N089–N092: Harder one — Wednesday deal, Thursday holiday */}
@@ -1450,6 +1665,8 @@ export const A00c: React.FC = () => {
                                                         );
                                                 }}
                                         </Scene>
+
+
 
 
                                         {/* SCENE 14 · Forward Holiday Rule & Map Node 3 (N085–N093) */}
@@ -1498,8 +1715,12 @@ export const A00c: React.FC = () => {
                                         </Scene>
 
 
+
+
                                         {/* ================ CHAPTER 4 · Why rates move ================ */}
                                         <ChapterStrip f={f} from={W0('N094')} n={4} title="Why rates move" />
+
+
 
 
                                         {/* SCENE 15 · See-Saw, BoP Ledger & 3 Factor Groups (N094–N109) */}
@@ -1532,6 +1753,8 @@ export const A00c: React.FC = () => {
                                                                         <Pop x={1320} y={280} p={p('N100', 2)} q={out(S('N105'))}><Tag2 size={34} bg="#FFF4C9">direction, not size</Tag2></Pop>
 
 
+
+
                                                                         {/* N103–N104: Balance of Payments ledger + branch CA crossed */}
                                                                         <Ledger x={410} y={230} p={Math.min(p('N103', 1), out(S('N106')))} c1={p('N103', 2, 26)} c2={p('N104', 0, 26)} />
                                                                         <Pop x={720} y={620} p={Math.min(p('N104', 1), out(S('N106')))}>
@@ -1541,6 +1764,8 @@ export const A00c: React.FC = () => {
                                                                                 </div>
                                                                                 <Hand size={42} style={{marginTop: 8}}>not this current account!</Hand>
                                                                         </Pop>
+
+
 
 
                                                                         {/* N105 & N106–N109: Three factor boxes with clause-by-clause beats (fixes 18:03.0 freeze) */}
@@ -1590,6 +1815,8 @@ export const A00c: React.FC = () => {
                                         </Scene>
 
 
+
+
                                         {/* SCENE 16 · Inflation Trap (PPP) & 3 See-Saw Checks (N110–N122) */}
                                         <Scene a={S('N110')} b={S('N112a')}>
                                                 {(f) => {
@@ -1609,6 +1836,8 @@ export const A00c: React.FC = () => {
                                                                                 </Pop>
                                                                         </AbsoluteFill>
                                                                         <PauseCard top f={f} from={E('N110') - 6} to={H('N110') + 4} q="Higher inflation in India: ₹ stronger or weaker?" timerFrom={E('N110')} timerFrames={by.N110.hold} />
+
+
 
 
                                                                         {/* N111–N112: two baskets & shrinking rupee coin */}
@@ -1638,6 +1867,8 @@ export const A00c: React.FC = () => {
                                                                         </Pop>
 
 
+
+
                                                                         {/* N117–N118: Q1 see-saw */}
                                                                         <Pop x={220} y={310} p={after(S('N117'))} q={q1Out}>
                                                                                 <div style={{width: 1480, display: 'flex', flexDirection: 'column', gap: 20}}>
@@ -1650,6 +1881,8 @@ export const A00c: React.FC = () => {
                                                                         <PauseCard top f={f} from={E('N117') - 6} to={H('N117') + 4} q="Which of these strengthens the rupee?" timerFrom={E('N117')} timerFrames={by.N117.hold} />
 
 
+
+
                                                                         {/* N119–N120: Q2 twist */}
                                                                         <Pop x={220} y={310} p={after(S('N119'))} q={q2Out}>
                                                                                 <div style={{width: 1480, display: 'flex', flexDirection: 'column', gap: 20}}>
@@ -1660,6 +1893,8 @@ export const A00c: React.FC = () => {
                                                                                 </div>
                                                                         </Pop>
                                                                         <PauseCard top f={f} from={E('N119') - 6} to={H('N119') + 4} q="Which does NOT move USD/INR?" timerFrom={E('N119')} timerFrames={by.N119.hold} />
+
+
 
 
                                                                         {/* N121–N122: Q3 factor group */}
@@ -1679,6 +1914,8 @@ export const A00c: React.FC = () => {
                                                         );
                                                 }}
                                         </Scene>
+
+
 
 
                                         {/* SCENE 17 · Interest Rate Parity & Map Node 4 (N112a–N123) */}
@@ -1729,6 +1966,8 @@ export const A00c: React.FC = () => {
                                                                         </div>
 
 
+
+
                                                                         {/* N112d: premium flip & rule card */}
                                                                         <Pop x={960} y={220} p={after(S('N112d'))} q={ruleOut} center>
                                                                                 <InfoCard w={1220} size={40}>
@@ -1750,6 +1989,8 @@ export const A00c: React.FC = () => {
                                                                         </Pop>
 
 
+
+
                                                                         {/* N112e–N112f: side-by-side thumbnails */}
                                                                         <Pop x={180} y={340} p={after(S('N112e'))} q={out(S('N123'))}>
                                                                                 <InfoCard title="THE SEE-SAW · TODAY'S RATE" w={720} size={40} tone={f >= sk('N112f', 1) ? 'ok' : 'plain'}>
@@ -1762,6 +2003,8 @@ export const A00c: React.FC = () => {
                                                                                 </InfoCard>
                                                                         </Pop>
                                                                         <PauseCard top f={f} from={E('N112e') - 6} to={H('N112e') + 4} q="Higher ₹ interest: stronger or weaker?" timerFrom={E('N112e')} timerFrames={by.N112e.hold} />
+
+
 
 
                                                                         {/* N123: pulse then map node 4 */}
@@ -1781,8 +2024,12 @@ export const A00c: React.FC = () => {
                                         </Scene>
 
 
+
+
                                         {/* ================ CHAPTER 5 · Who sets the rate in India? ================ */}
                                         <ChapterStrip f={f} from={W0('N124')} n={5} title="Who sets the rate in India?" />
+
+
 
 
                                         {/* SCENE 18 · Regimes, Devaluation vs Depreciation & India's Road (N124–N141) */}
@@ -1820,6 +2067,8 @@ export const A00c: React.FC = () => {
                                                                         ))}
 
 
+
+
                                                                         {/* N128: devaluation vs depreciation vs appreciation */}
                                                                         <Pop x={180} y={320} p={after(S('N128'))} q={cmpOut}>
                                                                                 <InfoCard title="FIXED RATE" w={720} size={40}>
@@ -1839,6 +2088,8 @@ export const A00c: React.FC = () => {
                                                                         </Pop>
 
 
+
+
                                                                         {/* N130–N141: India's two-stretch road */}
                                                                         <RoadTwoStretch
                                                                                 y={560}
@@ -1848,6 +2099,8 @@ export const A00c: React.FC = () => {
                                                                                 circle1993={p('N137', 2, 22)}
                                                                                 glow1993={glowOf(f, ['ninety', 'three', 'march'], S('N141'), E('N141'))}
                                                                         />
+
+
 
 
                                                                         {/* N133–N135: storm cloud + devaluation pause check */}
@@ -1869,6 +2122,8 @@ export const A00c: React.FC = () => {
                                                                         <PauseCard top f={f} from={E('N134') - 6} to={H('N134') + 4} q="1991 cut: devaluation or depreciation?" timerFrom={E('N134')} timerFrames={by.N134.hold} />
 
 
+
+
                                                                         {/* N136: LERMS 40/60 bar (to scale, progressive reveal) */}
                                                                         <Pop x={600} y={330} p={after(S('N136'))} q={out(S('N137'))}>
                                                                                 <div style={{display: 'flex', width: 720, height: 86, border: `4px solid ${P.ink}`, borderRadius: 12, overflow: 'hidden', fontFamily: FT.sans, fontWeight: 700, fontSize: 34}}>
@@ -1881,6 +2136,8 @@ export const A00c: React.FC = () => {
                                                                         </Pop>
 
 
+
+
                                                                         {/* N137b–N137c: Aug 1994 Article VIII & convertibility cards */}
                                                                         <Pop x={140} y={310} p={p('N137c', 0)} q={roadOut}>
                                                                                 <InfoCard w={540} size={32}>₹ → $ for trade · services · travel <span style={{color: P.ok}}>✓</span></InfoCard>
@@ -1891,6 +2148,8 @@ export const A00c: React.FC = () => {
                                                                         <Pop x={1280} y={310} p={p('N137c', 2)} q={roadOut}>
                                                                                 <div style={{opacity: 0.65}}><InfoCard w={480} size={32}>capital: limits</InfoCard></div>
                                                                         </Pop>
+
+
 
 
                                                                         {/* N137a: notebook jot — 7 individual steps synced to spoken words (fixes 25:36.3 freeze) */}
@@ -1928,6 +2187,8 @@ export const A00c: React.FC = () => {
                                         </Scene>
 
 
+
+
                                         {/* SCENE 19 · RBI Managed Float & FBIL Reference Rate (N142–N143c) */}
                                         <Scene a={S('N142')} b={S('N149')}>
                                                 {(f) => {
@@ -1945,6 +2206,8 @@ export const A00c: React.FC = () => {
                                                                                         </InfoCard>
                                                                                 </Pop>
                                                                         </div>
+
+
 
 
                                                                         {/* N143a–N143c: FBIL (fixes 26:48.1 freeze) */}
@@ -1971,6 +2234,8 @@ export const A00c: React.FC = () => {
                                         </Scene>
 
 
+
+
                                         {/* SCENE 20 · Opening Question Settled, Officer Reply & Map Node 5 (N149–N153) */}
                                         <Scene a={S('N149')} b={S('N154')}>
                                                 {(f) => {
@@ -1992,6 +2257,8 @@ export const A00c: React.FC = () => {
                                                                         <PauseCard top f={f} from={E('N149') - 6} to={H('N149') + 4} q="RBI fixes it, or each bank any rate?" timerFrom={E('N149')} timerFrames={by.N149.hold} />
 
 
+
+
                                                                         {/* N151–N152: customer returns, officer gives model answer */}
                                                                         <div style={{opacity: after(S('N151')) * (1 - mapO)}}>
                                                                                 <Counter x={80} y={295} s={0.72} board="85.65" />
@@ -2010,11 +2277,13 @@ export const A00c: React.FC = () => {
                                                                                                 <span style={{opacity: ap(f, at('N152', 'board', 0.5), 14)}}>Board = interbank + margin.</span>
                                                                                         </div>
                                                                                 </Speech>
-                                                                                <Pop x={960} y={760} p={ap(f, at('N153', 'sentence', 0.5), 14)} q={1 - mapO} center>
+                                                                                <Pop x={960} y={185} p={ap(f, at('N153', 'sentence', 0.5), 14)} q={1 - mapO} center>
                                                                                         <Tag2 size={36} bg="#FFF4C9">Market-determined since 1993 · RBI steadies, never fixes</Tag2>
                                                                                 </Pop>
                                                                         </div>
                                                                         <PauseCard top f={f} from={E('N151') - 6} to={H('N151') + 4} q="Answer your customer in one line" timerFrom={E('N151')} timerFrames={by.N151.hold} />
+
+
 
 
                                                                         {/* N153: map node 5 */}
@@ -2026,6 +2295,8 @@ export const A00c: React.FC = () => {
                                                         );
                                                 }}
                                         </Scene>
+
+
 
 
                                         {/* ================ SCENE 21 · Mixed Practice (N154–N159) ================ */}
@@ -2055,6 +2326,8 @@ export const A00c: React.FC = () => {
                                         </Scene>
 
 
+
+
                                         {/* ================ SCENE 22 · Map From Memory & Close (N160–N170) ================ */}
                                         <Scene a={S('N160')} b={TOTAL}>
                                                 {(f) => {
@@ -2067,32 +2340,7 @@ export const A00c: React.FC = () => {
                                                         const nextOut = out(S('N170'));
                                                         return (
                                                                 <>
-                                                                        {/* N160–N165: live per-sentence branch prompt ribbon + scaled GrowMap so PauseCard top (y 90..270) never overlaps */}
-                                                                        {([
-                                                                                ['5 branches · recall the whole class', S('N160'), at('N160', 'say', 0.5)],
-                                                                                ['say each branch aloud before I show it', at('N160', 'say', 0.5), at('N160', 'branch', 0.5, 2)],
-                                                                                ['Branch 1 · What is foreign exchange?', at('N160', 'branch', 0.5, 2), S('N161')],
-                                                                                ['Branch 1 · foreign money + 3 pockets', S('N161'), at('N161', 'branch', 0.5)],
-                                                                                ['Branch 2 · What is its price & where traded?', at('N161', 'branch', 0.5), S('N162')],
-                                                                                ['Branch 2 · direct quote: ₹ per 1 USD', S('N162'), at('N162', 'more', 0.5)],
-                                                                                ['more ₹ per $ = weaker ₹', at('N162', 'more', 0.5), at('N162', 'over', 0.5)],
-                                                                                ['OTC market · no central exchange', at('N162', 'over', 0.5), at('N162', 'interbank', 0.5)],
-                                                                                ['two floors: interbank & merchant', at('N162', 'interbank', 0.5), at('N162', 'branch', 0.5)],
-                                                                                ['Branch 3 · The value dates?', at('N162', 'branch', 0.5), S('N163')],
-                                                                                ['cash · tom · spot', S('N163'), at('N163', 'spot', 0.5, 2)],
-                                                                                ['spot = 2nd working day', at('N163', 'spot', 0.5, 2), at('N163', 'known', 0.5)],
-                                                                                ['holiday: known early ← · sudden →', at('N163', 'known', 0.5), at('N163', 'branch', 0.5)],
-                                                                                ['Branch 4 · What moves the rate?', at('N163', 'branch', 0.5), S('N164')],
-                                                                                ['3 groups of causes + 2 exam traps', S('N164'), at('N164', 'inflation', 0.5)],
-                                                                                ['traps: inflation & forward discount', at('N164', 'inflation', 0.5), at('N164', 'branch', 0.5)],
-                                                                                ['Branch 5 · Who sets India rate?', at('N164', 'branch', 0.5), S('N165')],
-                                                                                ['1993 unified · 1994 current a/c', S('N165'), at('N165', 'rbi', 0.5)],
-                                                                                ['RBI steadies · FBIL reference rate', at('N165', 'rbi', 0.5), S('N166')],
-                                                                        ] as [string, number, number][]).map(([txt, tA, tB]) => (
-                                                                                <Pop key={txt} x={960} y={295} p={ap(f, tA, 12)} q={out(tB)} center>
-                                                                                        <Tag2 size={32} bg="#FFF4C9">{txt}</Tag2>
-                                                                                </Pop>
-                                                                        ))}
+                                                                        {/* N160–N165: scaled GrowMap has full unobstructed space; branch prompts run in top-band W() notes */}
                                                                         <div style={{position: 'absolute', inset: 0, opacity: mapOut, transform: 'translateY(115px) scale(0.74)', transformOrigin: '50% 540px'}}>
                                                                                 <GrowMap centre={MAP.centre} branches={MAP.branches} shown={shown} newFrom={Math.max(0, shown - 1)} p={tw(f, from, from + 36)} lit={shown > 0 ? shown - 1 : undefined} />
                                                                         </div>
@@ -2101,6 +2349,8 @@ export const A00c: React.FC = () => {
                                                                         <PauseCard top f={f} from={E('N162') - 6} to={H('N162') + 4} q="Branch 3: the value dates?" timerFrom={E('N162')} timerFrames={by.N162.hold} />
                                                                         <PauseCard top f={f} from={E('N163') - 6} to={H('N163') + 4} q="Branch 4: what moves the rate?" timerFrom={E('N163')} timerFrames={by.N163.hold} />
                                                                         <PauseCard top f={f} from={E('N164') - 6} to={H('N164') + 4} q="Branch 5: who sets India's rate?" timerFrom={E('N164')} timerFrames={by.N164.hold} />
+
+
 
 
                                                                         {/* N166–N167: "you can now" list — revealed bullet by bullet */}
@@ -2114,10 +2364,14 @@ export const A00c: React.FC = () => {
                                                                         </Pop>
 
 
+
+
                                                                         {/* N168: homework — blank page with 5 empty branches */}
                                                                         <div style={{position: 'absolute', inset: 0, opacity: after(S('N168')) * hwOut, transform: 'scale(0.84)', transformOrigin: '50% 50%'}}>
                                                                                 <GrowMap centre={MAP.centre} branches={MAP.branches} shown={0} />
                                                                         </div>
+
+
 
 
                                                                         {/* N169: next class counter preview */}
@@ -2129,6 +2383,8 @@ export const A00c: React.FC = () => {
                                                                                         </InfoCard>
                                                                                 </Pop>
                                                                         </div>
+
+
 
 
                                                                         {/* N170: soft close with map in the corner */}
