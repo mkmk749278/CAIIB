@@ -1,16 +1,18 @@
 // A00c · "The market behind the counter" · Class Edition (script c14.2, LOCKED).
-// Built on the shared CAIIB notebook kit: cream squared paper, ink drawings built step by step,
+// Round 10: Midnight Navy & Gold (main) + Blueprint (working scenes), phone-readable (>= 48 px everywhere).
 // handwritten top-band notes, pause checks on every hold, and the 5-branch lesson map.
 import React from 'react';
 import {AbsoluteFill, Audio, getInputProps, interpolate, staticFile, useCurrentFrame} from 'remotion';
 import tl from './a00c_lines.json';
 import {tw} from './theme';
-import {Page, Thoughts, P, FT} from './kit/look';
+import {FT} from './kit/look';
 import {Branch} from './kit/mindmap';
 import {makeFlow, XF, Timeline} from './kit/flow';
 import {
         Pop, Speech, Cross, Tick, Bill, CENTRES, Hand2, Coin,
 } from './kit/forex';
+
+
 
 
 const CAP: [RegExp, string][] = [
@@ -58,355 +60,824 @@ const CAP: [RegExp, string][] = [
 ];
 
 
+
+
 const FL = makeFlow(tl as unknown as Timeline, CAP, {pen: true});
-const {TOTAL, by, S, E, H, at, W0, sk, ap, glowOf, ChapterStrip, Captions, Scene, SENT} = FL;
+const {TOTAL, by, S, E, H, at, W0, sk, ap, glowOf, Scene, SENT} = FL;
 
 
-// ---- Phone-readable local kit overrides (>= 40 px everywhere, high contrast P.ink, no handwritten lists) ----
-const sans = (size: number, color: string = P.ink, weight: number = 700): React.CSSProperties => ({
-        fontFamily: FT.sans, fontWeight: weight, fontSize: Math.max(40, size), color, lineHeight: 1.18,
-});
-const wordCount = (s: string) => s.trim().split(/\s+/).filter((w) => /[A-Za-z0-9₹$£€%]/.test(w)).length;
-const envLocal = (f: number, a: number, b: number, fade = 8) => Math.min(tw(f, a, a + fade), 1 - tw(f, b - fade, b));
 
 
-const PauseCard: React.FC<{f: number; from: number; to: number; q: string; timerFrom: number; timerFrames: number; top?: boolean}> = ({f, from, to, q, timerFrom, timerFrames, top}) => {
-        const o = envLocal(f, from, to, 8);
-        if (o <= 0) return null;
-        const prog = interpolate(f, [timerFrom, timerFrom + timerFrames], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
-        const R = 48, L = 2 * Math.PI * R;
+// ---- Owner's Theme (5: Midnight Navy & Gold + 7: Blueprint) & Phone-Readable Local Kit (r10) ----
+// Zero cream/paper; all text >= 48 px; handwriting >= 80 px (<= 4 words); never scale text < 1.
+const P = {
+        bg: '#0E1A33',
+        paper: '#0E1A33',
+        grid: '#1A4B80',
+        ink: '#F8F4E9',
+        soft: '#B9C3D6',
+        card: '#16264A',
+        cardEdge: '#D4AF37',
+        inr: '#2DD4BF',
+        usd: '#7DB3FF',
+        time: '#7C3AED',
+        q: '#D4AF37',
+        qInk: '#0E1A33',
+        trap: '#EF4444',
+        ok: '#4ADE80',
+        mark: '#D4AF37',
+        markInk: '#0E1A33',
+        board: '#050A16',
+        boardInk: '#F5C542',
+        cap: '#07101F',
+        capInk: '#F8F4E9',
+        // Legacy aliases mapped to Midnight Navy & Gold
+        yellow: '#D4AF37',
+        box: '#16264A',
+        faint: '#263B63',
+        risk: '#EF4444',
+        roof: '#D4AF37',
+        sea: '#1B4965',
+        steel: '#94A3B8',
+        gold: '#F5C542',
+        blue: '#7DB3FF',
+        red: '#EF4444',
+        green: '#4ADE80',
+        accent: '#D4AF37',
+        muted: '#B9C3D6',
+        line: '#2B3E66',
+};
+
+
+const BLUE = {
+        bg: '#0F3D6E',
+        grid: '#1A4B80',
+        ink: '#F0F7FF',
+        soft: '#BFD7F0',
+        card: '#134A85',
+        cardEdge: '#F0F7FF',
+        cap: '#082A4D',
+};
+
+
+const envLocal = (f: number, a: number, b: number, fade = 14) =>
+        Math.min(tw(f, a, a + fade), 1 - tw(f, b - fade, b));
+
+
+const formatCaptionText = (raw: string): string => {
+        let out = raw;
+        for (const [rx, rep] of CAP) out = out.replace(rx, rep);
+        return out;
+};
+
+
+// Smooth 1-second crossfade between Midnight Navy & Gold (main) and Blueprint (working scenes)
+const blueMixAt = (f: number, ranges: [number, number][]): number => {
+        let m = 0;
+        for (const [a, b] of ranges) {
+                const v = Math.min(tw(f, a - 10, a + 20), 1 - tw(f, b - 10, b + 20));
+                if (v > m) m = v;
+        }
+        return m;
+};
+
+
+const ThemePage: React.FC<{f: number; blueRanges: [number, number][]; children: React.ReactNode}> = ({f, blueRanges, children}) => {
+        const bm = blueMixAt(f, blueRanges);
         return (
-                <div style={{position: 'absolute', left: 160, right: 160, ...(top ? {top: 84} : {bottom: 150}), height: 196, opacity: o, transform: `translateY(${(1 - tw(f, from, from + 12)) * 36}px)`, background: '#FFFFFF', border: `4px solid ${P.ink}`, borderRadius: 28, boxShadow: '8px 8px 0 #F2B33D', display: 'flex', alignItems: 'center', padding: '0 36px', gap: 32}}>
-                        <svg width={120} height={120} viewBox="0 0 120 120" style={{flexShrink: 0}}>
-                                <circle cx={60} cy={60} r={R} fill="none" stroke={P.grid} strokeWidth={10} />
-                                <circle cx={60} cy={60} r={R} fill="none" stroke={P.ink} strokeWidth={10} strokeDasharray={L} strokeDashoffset={L * prog} transform="rotate(-90 60 60)" strokeLinecap="round" />
-                                <rect x={44} y={40} width={11} height={40} rx={3} fill={P.ink} />
-                                <rect x={65} y={40} width={11} height={40} rx={3} fill={P.ink} />
-                        </svg>
-                        <div>
-                                <div style={{fontFamily: FT.sans, fontWeight: 700, fontSize: 40, letterSpacing: 2, color: P.ink}}>PAUSE · YOUR ANSWER?</div>
-                                <div style={{fontFamily: FT.sans, fontWeight: 700, fontSize: 54, color: P.ink, lineHeight: 1.15}}>{q}</div>
-                        </div>
-                </div>
+                <AbsoluteFill style={{background: P.bg, color: P.ink, fontFamily: FT.sans, overflow: 'hidden'}}>
+                        {/* Subtle radial depth on Midnight Navy */}
+                        <div style={{position: 'absolute', inset: 0, background: 'radial-gradient(circle at 50% 35%, rgba(212,175,55,0.08), transparent 68%)', pointerEvents: 'none'}} />
+                        {/* Blueprint layer with 64px technical grid — crossfades smoothly over 1 s */}
+                        {bm > 0.001 ? (
+                                <div style={{
+                                        position: 'absolute', inset: 0, opacity: bm, pointerEvents: 'none',
+                                        backgroundColor: BLUE.bg,
+                                        backgroundImage: `linear-gradient(${BLUE.grid} 2px, transparent 2px), linear-gradient(90deg, ${BLUE.grid} 2px, transparent 2px)`,
+                                        backgroundSize: '64px 64px',
+                                }} />
+                        ) : null}
+                        {children}
+                </AbsoluteFill>
         );
 };
 
 
-const ClassBar: React.FC<{f: number; label: string; starts: number[]; o?: number}> = ({f, label, starts, o = 1}) => {
-        const cur = starts.filter((t) => f >= t).length - 1;
+// Slow camera push-in wrapper (always scale >= 1.0 so text only grows larger, never smaller)
+const Camera: React.FC<{
+        f: number;
+        a: number;
+        b: number;
+        zoom?: number;
+        ox?: string;
+        oy?: string;
+        children: React.ReactNode;
+}> = ({f, a, b, zoom = 1.12, ox = '50%', oy = '48%', children}) => {
+        const dur = Math.max(30, b - a);
+        const t = interpolate(f, [a, a + dur * 0.45, b - 18, b], [0, 1, 1, 0], {
+                extrapolateLeft: 'clamp', extrapolateRight: 'clamp',
+        });
+        const sc = 1 + (Math.max(1, zoom) - 1) * t;
         return (
-                <div style={{position: 'absolute', left: 120, top: 20, display: 'flex', alignItems: 'center', gap: 18, opacity: o, fontFamily: FT.sans, fontWeight: 700, fontSize: 40, letterSpacing: 1, color: P.ink}}>
-                        <span>{label}</span>
-                        <span style={{display: 'flex', gap: 12}}>
-                                {starts.map((t, i) => {
-                                        const fill = tw(f, t - 6, t + 14);
-                                        return <span key={i} style={{width: 22, height: 22, borderRadius: 11, border: `3px solid ${P.ink}`, background: `rgba(31,42,55,${fill})`, boxShadow: i === cur ? `0 0 0 5px ${P.gold}` : undefined}} />;
-                                })}
-                        </span>
-                </div>
-        );
-};
-
-
-const MAP_CX = 960, MAP_CY = 475, MAP_RX = 510, MAP_RY = 310;
-const MAP_POS = [0, 2, 10, 4, 8, 6];
-const GrowMap: React.FC<{centre: [string, string]; branches: Branch[]; shown: number; lit?: number; p?: number; newFrom?: number}> = ({centre, branches, shown, lit, p = 1, newFrom}) => (
-        <svg width={1920} height={1080} style={{position: 'absolute', inset: 0}}>
-                {branches.slice(0, shown).map((b, i) => {
-                        const a = (MAP_POS[i] / 12) * 2 * Math.PI;
-                        const bx = MAP_CX + MAP_RX * Math.sin(a), by = MAP_CY - MAP_RY * Math.cos(a) - (Math.cos(a) < -0.99 ? 70 : 0);
-                        const right = Math.sin(a) > 0.1, left = Math.sin(a) < -0.1, mid = !right && !left;
-                        const q = i >= (newFrom ?? shown - 1) ? p : 1;
-                        const dimmed = lit !== undefined && lit !== i;
-                        const mx = (MAP_CX + bx) / 2 + (right ? -55 : left ? 55 : 70), my = (MAP_CY + by) / 2 + 36;
-                        const pillW = 380;
-                        const px = mid ? bx - pillW / 2 : right ? Math.min(bx, 1800 - pillW) : Math.max(bx - pillW, 120);
-                        const top = mid && Math.cos(a) > 0;
-                        const bottom = mid && !top;
-                        const leaves = bottom ? [b.leaves.slice(0, 2).join(' · '), ...b.leaves.slice(2)] : b.leaves;
-                        const lx = top ? px + pillW + 22 : bottom ? bx : right ? px + 16 : px + pillW - 16;
-                        const ly0 = top ? by + 14 - ((leaves.length - 1) * 52) / 2 : by + 92;
-                        const isLit = lit === i;
-                        return (
-                                <g key={i} opacity={dimmed ? 0.45 : 1}>
-                                        <path d={`M${MAP_CX} ${MAP_CY} Q ${mx} ${my} ${bx} ${by}`} stroke={isLit ? P.ink : P.branch} strokeWidth={12} fill="none" strokeLinecap="round" pathLength={1} strokeDasharray={1} strokeDashoffset={1 - Math.min(1, q * 1.6)} />
-                                        <g opacity={Math.max(0, q * 2 - 0.6)}>
-                                                <rect x={px} y={by - 40} width={pillW} height={80} rx={40} fill={isLit ? P.ink : '#fff'} stroke={P.ink} strokeWidth={4} />
-                                                <text x={px + pillW / 2} y={by + 15} textAnchor="middle" fontFamily={FT.sans} fontWeight={700} fontSize={42} fill={isLit ? '#fff' : P.ink}>{b.title}</text>
-                                                {leaves.map((t, k) => (
-                                                        <text key={k} x={lx} y={ly0 + k * 52} textAnchor={top || right ? 'start' : bottom ? 'middle' : 'end'} fontFamily={FT.sans} fontWeight={700} fontSize={42} fill={P.ink} opacity={Math.max(0, Math.min(1, q * 3 - 1.4 - k * 0.15))}>{t}</text>
-                                                ))}
-                                        </g>
-                                </g>
-                        );
-                })}
-                <ellipse cx={MAP_CX} cy={MAP_CY} rx={255} ry={130} fill="#fff" stroke={P.ink} strokeWidth={6} />
-                <text x={MAP_CX} y={MAP_CY - 8} textAnchor="middle" fontFamily={FT.sans} fontWeight={700} fontSize={54} fill={P.ink}>{centre[0]}</text>
-                <text x={MAP_CX} y={MAP_CY + 52} textAnchor="middle" fontFamily={FT.sans} fontWeight={700} fontSize={42} fill={P.ink}>{centre[1]}</text>
-        </svg>
-);
-
-
-const Tag2: React.FC<{children: React.ReactNode; size?: number; color?: string; bg?: string; border?: string; pad?: string; glow?: number}> = ({children, size = 44, color = P.ink, bg = '#fff', border = P.ink, pad = '10px 22px', glow = 0}) => (
-        <div style={{display: 'inline-block', background: bg, border: `3px solid ${border}`, borderRadius: 16, padding: pad, ...sans(Math.max(40, size), color), whiteSpace: 'nowrap', boxShadow: `5px 5px 0 rgba(31,42,55,0.12), 0 0 0 ${10 * glow}px rgba(242,179,61,${0.8 * glow})`}}>{children}</div>
-);
-
-
-const Hand: React.FC<{size?: number; color?: string; children: React.ReactNode; style?: React.CSSProperties}> = ({size = 56, color = P.ink, children, style}) => {
-        const isShort = typeof children === 'string' && wordCount(children) <= 5;
-        return (
-                <div style={{fontFamily: isShort ? FT.hand : FT.sans, fontWeight: 700, fontSize: isShort ? Math.max(56, size) : Math.max(46, size), color, whiteSpace: 'nowrap', lineHeight: 1.15, ...style}}>
+                <div style={{position: 'absolute', inset: 0, transform: `scale(${sc.toFixed(4)})`, transformOrigin: `${ox} ${oy}`}}>
                         {children}
                 </div>
         );
 };
 
 
-const Fig: React.FC<{x: number; y: number; s?: number; color?: string; o?: number; label?: string}> = ({x, y, s = 1, color = '#B8A27A', o = 1, label}) => (
-        <div style={{position: 'absolute', left: x, top: y, opacity: o, transform: 'translate(-50%, 0)'}}>
-                <svg width={150 * s} height={240 * s} viewBox="0 0 150 240">
-                        <circle cx={75} cy={46} r={34} fill="#F3DFC1" stroke={P.ink} strokeWidth={4} />
-                        <circle cx={63} cy={42} r={4} fill={P.ink} />
-                        <circle cx={87} cy={42} r={4} fill={P.ink} />
-                        <path d="M62 60 Q75 72 88 60" fill="none" stroke={P.ink} strokeWidth={4} strokeLinecap="round" />
-                        <path d="M30 220 C30 120, 120 120, 120 220 Z" fill={color} stroke={P.ink} strokeWidth={4} strokeLinejoin="round" />
-                </svg>
-                {label ? <div style={{...sans(44, P.ink), textAlign: 'center', marginTop: 4}}>{label}</div> : null}
-        </div>
-);
-
-
-const InfoCard: React.FC<{title?: string; tone?: 'plain' | 'ink' | 'trap' | 'ok'; w?: number; children: React.ReactNode; glow?: number; size?: number}> = ({title, tone = 'plain', w = 560, children, glow = 0, size = 48}) => {
-        const bg = tone === 'ink' ? P.ink : tone === 'trap' ? '#FFF4C9' : '#fff';
-        const fg = tone === 'ink' ? '#fff' : P.ink;
-        const titleColor = tone === 'ink' ? '#FFE399' : tone === 'trap' ? '#7C4700' : P.ink;
+// Local 56 px Captions bar (Midnight Navy / Blueprint styled, active word in gold)
+const Captions: React.FC<{f: number; blueRanges?: [number, number][]}> = ({f, blueRanges = []}) => {
+        const lines = (tl as unknown as {lines: {id: string; text: string; start: number; dur: number; hold?: number; words?: [string, number][]}[]}).lines;
+        const active = lines.find((ln) => f >= ln.start && f <= ln.start + ln.dur + 8);
+        if (!active) return null;
+        const fade = Math.min(tw(f, active.start, active.start + 6), 1 - tw(f, active.start + active.dur, active.start + active.dur + 8));
+        if (fade <= 0.01) return null;
+        const full = formatCaptionText(active.text);
+        const words = full.split(/\s+/);
+        // Chunk into readable ~10-word windows synced to progress so caption stays 1-2 lines at 56 px
+        const prog = interpolate(f, [active.start, active.start + Math.max(1, active.dur)], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
+        const wIdx = Math.min(words.length - 1, Math.floor(prog * words.length));
+        const chunkSize = 10;
+        const cStart = Math.floor(wIdx / chunkSize) * chunkSize;
+        const visible = words.slice(cStart, cStart + chunkSize);
+        const bm = blueMixAt(f, blueRanges);
+        const bg = bm > 0.5 ? BLUE.cap : P.cap;
         return (
-                <div style={{width: w, background: bg, border: `4px solid ${P.ink}`, borderLeft: tone === 'trap' ? `16px solid ${P.gold}` : `4px solid ${P.ink}`, borderRadius: 20, padding: '18px 26px', boxShadow: `7px 7px 0 ${tone === 'ok' ? P.ok : 'rgba(31,42,55,0.15)'}, 0 0 0 ${12 * glow}px rgba(242,179,61,${0.8 * glow})`}}>
-                        {title ? <div style={{...sans(40, titleColor), letterSpacing: 2, marginBottom: 8}}>{title}</div> : null}
-                        <div style={{...sans(Math.max(44, size), fg), whiteSpace: 'normal'}}>{children}</div>
-                </div>
-        );
-};
-
-
-const Counter: React.FC<{x?: number; y?: number; s?: number; board?: string; boardP?: number; boardGlow?: number; window?: number}> = ({x = 0, y = 0, s = 1, board, boardP = 1, boardGlow = 0, window: win = 1}) => {
-        const f = useCurrentFrame();
-        const pulse = boardGlow > 0.1 ? 1 + 0.03 * Math.sin(f * 0.35) : 1;
-        return (
-                <div style={{position: 'absolute', left: x, top: y, transform: `scale(${s})`, transformOrigin: '0 0'}}>
-                        <svg width={1080} height={580} viewBox="0 0 1080 580" style={{overflow: 'visible'}}>
-                                <g opacity={win}>
-                                        <rect x={40} y={24} width={450} height={330} rx={18} fill="#DCE8EE" stroke={P.ink} strokeWidth={5} />
-                                        <line x1={265} y1={24} x2={265} y2={354} stroke={P.ink} strokeWidth={4} />
-                                        <line x1={40} y1={189} x2={490} y2={189} stroke={P.ink} strokeWidth={4} />
-                                        <circle cx={140} cy={100} r={34} fill="#F8E1A0" stroke={P.ink} strokeWidth={3} />
-                                        <path d="M60 280 L160 190 L240 280 M220 280 L340 165 L470 280" fill="#B9C8D0" stroke={P.ink} strokeWidth={3} />
-                                        <rect x={78} y={292} width={374} height={52} rx={12} fill="#FFFDF6" stroke={P.ink} strokeWidth={3} />
-                                        <text x={265} y={331} textAnchor="middle" style={{fontFamily: FT.sans, fontWeight: 700, fontSize: 40, fill: P.ink}}>the market, outside</text>
-                                </g>
-                                {board ? (
-                                        <g transform={`translate(560, 32) scale(${pulse})`} opacity={boardP}>
-                                                {boardGlow > 0 ? <rect x={-14} y={-14} width={448} height={248} rx={26} fill={P.gold} opacity={0.65 * boardGlow} /> : null}
-                                                <rect x={0} y={0} width={420} height={220} rx={20} fill={P.ink} stroke={P.ink} strokeWidth={5} />
-                                                <text x={28} y={58} style={{fontFamily: FT.mono, fontWeight: 700, fontSize: 42, fill: '#FFE399', letterSpacing: 2}}>USD / INR</text>
-                                                <text x={210} y={176} textAnchor="middle" style={{fontFamily: FT.mono, fontWeight: 700, fontSize: 96, fill: '#FFD27A'}}>{board}</text>
-                                        </g>
-                                ) : null}
-                                <rect x={20} y={388} width={1040} height={156} rx={16} fill="#D5B88E" stroke={P.ink} strokeWidth={5} />
-                                <rect x={10} y={372} width={1060} height={36} rx={10} fill="#B89364" stroke={P.ink} strokeWidth={5} />
-                        </svg>
-                </div>
-        );
-};
-
-
-const Receipt: React.FC<{x: number; y: number; p: number; q?: number; s?: number; rate: string; when: string; stamp?: number}> = ({x, y, p, q = 1, s = 1, rate, when, stamp = 0}) => (
-        <Pop x={x} y={y} p={p} q={q}>
-                <div style={{position: 'relative', transform: `scale(${s})`, transformOrigin: '0 0', background: '#FFFDF7', border: `4px solid ${P.ink}`, borderRadius: 16, padding: '18px 28px', boxShadow: '8px 8px 0 rgba(31,42,55,0.14)', minWidth: 380}}>
-                        <div style={sans(40, P.ink)}>USD/INR</div>
-                        <div style={{fontFamily: FT.mono, fontWeight: 700, fontSize: 68, color: P.ink, margin: '4px 0'}}>{rate}</div>
-                        <div style={sans(40, P.ink, 600)}>{when} · illustrative</div>
-                        {stamp > 0 ? <div style={{position: 'absolute', right: -26, top: -24, opacity: stamp, transform: `rotate(12deg) scale(${0.6 + 0.4 * stamp})`, background: P.risk, color: '#fff', border: `4px solid ${P.ink}`, borderRadius: 12, padding: '6px 16px', ...sans(40, '#fff')}}>PAID</div> : null}
-                </div>
-        </Pop>
-);
-
-
-const Coat: React.FC<{x: number; y: number; lit?: number; fill?: number; texts: string[]; glow?: number[]; globe?: number}> = ({x, y, lit = 0, fill = 0, texts, glow = [0, 0, 0], globe = 0}) => {
-        const pockets = [[118, 224], [326, 224], [222, 376]];
-        const callouts = [[560, 110], [560, 290], [560, 470]];
-        return (
-                <div style={{position: 'absolute', left: x, top: y, width: 1220, height: 610}}>
-                        <svg width={560} height={600} viewBox="0 0 560 600">
-                                <path d="M160 56 L224 24 L280 96 L336 24 L400 56 L510 176 L456 236 L418 196 L432 560 L128 560 L142 196 L104 236 L50 176 Z" fill="#C9B38C" stroke={P.ink} strokeWidth={5} strokeLinejoin="round" />
-                                <path d="M224 24 L280 144 L336 24" fill="none" stroke={P.ink} strokeWidth={5} />
-                                {pockets.map(([px, py], i) => {
-                                        const on = lit > i ? 1 : 0;
-                                        const g = glow[i] ?? 0;
-                                        const coinDrop = Math.max(0, Math.min(1, fill - i));
+                <div style={{
+                        position: 'absolute', left: 100, right: 100, bottom: 36, opacity: fade,
+                        background: bg, border: `3px solid ${bm > 0.5 ? BLUE.cardEdge : P.cardEdge}`,
+                        borderRadius: 20, padding: '14px 32px', textAlign: 'center',
+                        boxShadow: '0 8px 24px rgba(0,0,0,0.45)', pointerEvents: 'none',
+                }}>
+                        <div style={{fontFamily: FT.sans, fontWeight: 700, fontSize: 56, lineHeight: 1.2, color: P.capInk}}>
+                                {visible.map((w, i) => {
+                                        const absI = cStart + i;
+                                        const isNow = absI === wIdx;
                                         return (
-                                                <g key={i}>
-                                                        {g > 0 ? <rect x={px - 10} y={py - 10} width={140} height={134} rx={22} fill={P.gold} opacity={0.75 * g} /> : null}
-                                                        {coinDrop > 0 && coinDrop < 1 ? (
-                                                                <g transform={`translate(${px + 60}, ${py - 44 + coinDrop * 60})`} opacity={1 - coinDrop * 0.6}>
-                                                                        <circle cx={0} cy={0} r={24} fill={P.gold} stroke={P.ink} strokeWidth={4} />
-                                                                        <text x={0} y={10} textAnchor="middle" fontFamily={FT.sans} fontWeight={700} fontSize={40} fill={P.ink}>$</text>
-                                                                </g>
-                                                        ) : null}
-                                                        <rect x={px} y={py} width={120} height={114} rx={16} fill={on ? '#FFF4C9' : '#E8DBC2'} stroke={P.ink} strokeWidth={5} />
-                                                        <text x={px + 60} y={py + 76} textAnchor="middle" style={{...sans(52, P.ink)}}>{i + 1}</text>
-                                                </g>
+                                                <span key={absI} style={{color: isNow ? P.boardInk : P.capInk}}>
+                                                        {i > 0 ? ' ' : ''}{w}
+                                                </span>
                                         );
                                 })}
-                                {globe > 0 ? (
-                                        <g opacity={globe} transform="translate(465, 72)">
-                                                <circle cx={0} cy={0} r={44} fill="#CFE3EC" stroke={P.ink} strokeWidth={4} />
-                                                <ellipse cx={0} cy={0} rx={20} ry={44} fill="none" stroke={P.ink} strokeWidth={3} />
-                                                <line x1={-44} y1={0} x2={44} y2={0} stroke={P.ink} strokeWidth={3} />
-                                        </g>
-                                ) : null}
-                        </svg>
-                        {texts.map((t, i) => {
-                                const op = Math.max(0, Math.min(1, fill - i));
-                                const pos = callouts[i];
-                                const g = glow[i] ?? 0;
-                                return (
-                                        <div key={i} style={{position: 'absolute', left: pos[0], top: pos[1], width: 650, opacity: op, transform: `translateY(${(1 - op) * 18}px)`, background: g > 0.15 ? '#FFF4C9' : '#fff', border: `4px solid ${P.ink}`, borderRadius: 18, padding: '14px 22px', boxShadow: `6px 6px 0 rgba(31,42,55,0.14), 0 0 0 ${10 * g}px rgba(242,179,61,${0.8 * g})`}}>
-                                                <div style={{...sans(40, P.ink), letterSpacing: 1}}>POCKET {i + 1}</div>
-                                                <div style={{...sans(44, P.ink), marginTop: 4}}>{t}</div>
-                                        </div>
-                                );
-                        })}
+                        </div>
                 </div>
         );
 };
 
 
-const WorldStrip: React.FC<{y: number; lit: number; sun: number; glow?: number[]; o?: number}> = ({y, lit, sun, glow = [], o = 1}) => (
-        <svg width={1920} height={310} style={{position: 'absolute', left: 0, top: y, opacity: o, overflow: 'visible'}}>
-                <line x1={130} y1={145} x2={1790} y2={145} stroke={P.ink} strokeWidth={6} strokeLinecap="round" />
-                <circle cx={1720 - sun * 1500} cy={52} r={34} fill={P.gold} stroke={P.ink} strokeWidth={4} />
-                {CENTRES.map((c, i) => {
-                        const v = Math.max(0, Math.min(1, lit - i));
-                        const g = glow[i] ?? 0;
-                        return (
-                                <g key={c.n}>
-                                        {g > 0 ? <circle cx={c.x} cy={145} r={34} fill={P.gold} opacity={0.75 * g} /> : null}
-                                        <circle cx={c.x} cy={145} r={18} fill={v > 0.2 ? P.ink : '#fff'} stroke={P.ink} strokeWidth={4} />
-                                        <text x={c.x} y={222} textAnchor="middle" style={{...sans(42, P.ink)}} opacity={0.35 + 0.65 * v}>{c.n}</text>
-                                </g>
-                        );
-                })}
-                <text x={140} y={282} style={{...sans(40, P.ink)}}>west</text>
-                <text x={1780} y={282} textAnchor="end" style={{...sans(40, P.ink)}}>east</text>
-        </svg>
-);
-
-
-const SeeSaw: React.FC<{x: number; y: number; s?: number; tilt: number; left?: string; right?: string; lp?: number; rp?: number; dial?: number; dialText?: string; glow?: number; leftItems?: string[]; rightItems?: string[]; li?: number; ri?: number}> = ({x, y, s = 1, tilt, left, right, lp = 1, rp = 1, dial = 1, dialText = '₹ per $', glow = 0, leftItems = [], rightItems = [], li = 0, ri = 0}) => {
-        const ang = -tilt * 11;
+// Local Chapter Strip — Gold question/chapter pill (64 px)
+const ChapterStrip: React.FC<{f: number; from: number; n: number; title: string}> = ({f, from, n, title}) => {
+        const o = envLocal(f, from - 6, from + 108, 12);
+        if (o <= 0.01) return null;
         return (
-                <div style={{position: 'absolute', left: x, top: y, transform: `scale(${s})`, transformOrigin: '0 0'}}>
-                        <svg width={1240} height={540} viewBox="0 0 1240 540" style={{overflow: 'visible'}}>
-                                {dial > 0 ? (
-                                        <g transform="translate(620, 128)" opacity={dial}>
-                                                <path d="M-130 0 A 130 130 0 0 1 130 0" fill="#fff" stroke={P.ink} strokeWidth={5} />
-                                                <text x={-146} y={48} textAnchor="middle" style={{...sans(40, P.ink)}}>₹ stronger</text>
-                                                <text x={146} y={48} textAnchor="middle" style={{...sans(40, P.ink)}}>₹ weaker</text>
-                                                <line x1={0} y1={0} x2={Math.sin((-tilt * 45 * Math.PI) / 180) * 102} y2={-Math.cos((-tilt * 45 * Math.PI) / 180) * 102} stroke={P.risk} strokeWidth={8} strokeLinecap="round" />
-                                                <circle cx={0} cy={0} r={12} fill={P.ink} />
-                                                <text x={0} y={-146} textAnchor="middle" style={{...sans(44, P.ink)}}>{dialText}</text>
-                                        </g>
-                                ) : null}
-                                <polygon points="620,305 552,438 688,438" fill="#D5B88E" stroke={P.ink} strokeWidth={5} strokeLinejoin="round" />
-                                <g transform={`rotate(${ang} 620 305)`}>
-                                        {glow > 0 ? <rect x={90} y={288} width={1060} height={36} rx={18} fill={P.gold} opacity={0.7 * glow} /> : null}
-                                        <rect x={100} y={295} width={1040} height={22} rx={11} fill={P.ink} />
-                                        <g opacity={lp}>
-                                                <rect x={80} y={190} width={340} height={96} rx={18} fill="#FFF4C9" stroke={P.ink} strokeWidth={5} />
-                                                <text x={250} y={254} textAnchor="middle" style={{...sans(48, P.ink)}}>want $</text>
-                                                {leftItems.map((t, i) => (
-                                                        <text key={t} x={250} y={358 + i * 48} textAnchor="middle" style={{...sans(40, P.ink)}} opacity={Math.max(0, Math.min(1, li - i))}>{t}</text>
-                                                ))}
-                                                {left ? <text x={250} y={506} textAnchor="middle" style={{...sans(44, P.ink)}}>{left}</text> : null}
-                                        </g>
-                                        <g opacity={rp}>
-                                                <rect x={820} y={190} width={340} height={96} rx={18} fill="#E4EAD8" stroke={P.ink} strokeWidth={5} />
-                                                <text x={990} y={254} textAnchor="middle" style={{...sans(48, P.ink)}}>offer $</text>
-                                                {rightItems.map((t, i) => (
-                                                        <text key={t} x={990} y={358 + i * 48} textAnchor="middle" style={{...sans(40, P.ink)}} opacity={Math.max(0, Math.min(1, ri - i))}>{t}</text>
-                                                ))}
-                                                {right ? <text x={990} y={506} textAnchor="middle" style={{...sans(44, P.ink)}}>{right}</text> : null}
-                                        </g>
-                                </g>
-                        </svg>
+                <div style={{
+                        position: 'absolute', left: 120, right: 120, top: 82, opacity: o,
+                        display: 'flex', justifyContent: 'center', pointerEvents: 'none', zIndex: 20,
+                }}>
+                        <div style={{
+                                display: 'inline-flex', alignItems: 'center', gap: 24,
+                                background: P.q, color: P.qInk, borderRadius: 999,
+                                padding: '14px 44px 14px 20px', boxShadow: '0 10px 28px rgba(0,0,0,0.45)',
+                        }}>
+                                <div style={{
+                                        width: 78, height: 78, borderRadius: 39, background: P.qInk, color: P.q,
+                                        fontFamily: FT.sans, fontWeight: 700, fontSize: 48,
+                                        display: 'flex', alignItems: 'center', justifyContent: 'center', flexShrink: 0,
+                                }}>
+                                        {n}
+                                </div>
+                                <div style={{fontFamily: FT.sans, fontWeight: 700, fontSize: 60, lineHeight: 1.1}}>
+                                        {title}
+                                </div>
+                        </div>
                 </div>
         );
 };
 
 
-const Ledger: React.FC<{x: number; y: number; p: number; q?: number; c1: number; c2: number}> = ({x, y, p, q = 1, c1, c2}) => (
-        <Pop x={x} y={y} p={p} q={q}>
-                <div style={{width: 1120, background: '#FFFDF7', border: `4px solid ${P.ink}`, borderRadius: 20, overflow: 'hidden', boxShadow: '9px 9px 0 rgba(31,42,55,0.14)'}}>
-                        <div style={{...sans(46, P.ink), padding: '16px 28px', borderBottom: `4px solid ${P.ink}`, background: '#F7EFE0'}}>Balance of payments · India ↔ world</div>
-                        <div style={{display: 'flex'}}>
-                                {[
-                                        {h: 'CURRENT ACCOUNT', t: 'goods, services, remittances', v: c1},
-                                        {h: 'CAPITAL ACCOUNT', t: 'investments, loans, flows', v: c2},
-                                ].map((col, i) => (
-                                        <div key={col.h} style={{flex: 1, padding: '22px 28px', borderRight: i === 0 ? `4px solid ${P.ink}` : undefined}}>
-                                                <div style={{...sans(42, P.ink), opacity: Math.min(1, col.v * 2)}}>{col.h}</div>
-                                                <div style={{...sans(46, P.ink, 600), marginTop: 12, opacity: Math.max(0, col.v * 2 - 1), whiteSpace: 'normal'}}>{col.t}</div>
+// Local Thoughts — Gold question pill in top band (replaces cream-theme Thoughts)
+const Thoughts: React.FC<{
+        f?: number; a?: number; b?: number; x?: number; y?: number;
+        text?: string; lines?: string[];
+        left?: string; right?: string; wrong?: 'left' | 'right'; crossAt?: number;
+}> = ({f = 0, a = 0, b = 10, x = 140, y = 260, text, lines = [], left, right, wrong, crossAt}) => {
+        const p1 = tw(f, a, a + 16);
+        const p2 = tw(f, b, b + 16);
+        if (p1 <= 0.005 && p2 <= 0.005) return null;
+        const crossP = crossAt !== undefined ? tw(f, crossAt, crossAt + 18) : 0;
+        if (left || right) {
+                return (
+                        <div style={{position: 'absolute', left: 120, top: 270, width: 1680, display: 'flex', justifyContent: 'space-between', gap: 36}}>
+                                {left ? (
+                                        <div style={{flex: 1, position: 'relative', opacity: p1, background: P.card, border: `4px solid ${wrong === 'left' && crossP > 0.3 ? P.trap : P.gold}`, borderRadius: 24, padding: '24px 30px', fontFamily: FT.sans, fontWeight: 700, fontSize: 52, color: P.ink}}>
+                                                {left}
+                                                {wrong === 'left' && crossP > 0 ? <Cross x={10} y={10} w={740} h={110} p={crossP} /> : null}
                                         </div>
+                                ) : null}
+                                {right ? (
+                                        <div style={{flex: 1, position: 'relative', opacity: p2, background: P.card, border: `4px solid ${wrong === 'right' && crossP > 0.3 ? P.trap : P.ok}`, borderRadius: 24, padding: '24px 30px', fontFamily: FT.sans, fontWeight: 700, fontSize: 52, color: P.ink}}>
+                                                {right}
+                                                {wrong === 'right' && crossP > 0 ? <Cross x={10} y={10} w={740} h={110} p={crossP} /> : null}
+                                        </div>
+                                ) : null}
+                        </div>
+                );
+        }
+        return (
+                <div style={{position: 'absolute', left: x, top: y, opacity: p1, background: P.card, border: `4px solid ${P.gold}`, borderRadius: 24, padding: '22px 30px', fontFamily: FT.sans, fontWeight: 700, fontSize: 52, color: P.ink}}>
+                        {text}
+                        {lines.map((ln, i) => <div key={i}>{ln}</div>)}
+                </div>
+        );
+};
+// Gold Question Pill PauseCard (60 px question + countdown ring)
+const PauseCard: React.FC<{f: number; from: number; to: number; q: string; timerFrom: number; timerFrames: number; top?: boolean}> = ({f, from, to, q, timerFrom, timerFrames, top}) => {
+        const o = envLocal(f, from, to, 10);
+        if (o <= 0.01) return null;
+        const prog = interpolate(f, [timerFrom, timerFrom + Math.max(1, timerFrames)], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
+        const R = 48, L = 2 * Math.PI * R;
+        return (
+                <div style={{
+                        position: 'absolute', left: 120, right: 120, ...(top ? {top: 78} : {bottom: 185}), minHeight: 170,
+                        opacity: o, transform: `translateY(${(1 - tw(f, from, from + 12)) * 28}px)`,
+                        background: P.q, color: P.qInk, border: `5px solid ${P.ink}`, borderRadius: 999,
+                        boxShadow: '0 12px 32px rgba(0,0,0,0.5)',
+                        display: 'flex', alignItems: 'center', padding: '18px 44px 18px 26px', gap: 30, zIndex: 30,
+                }}>
+                        <svg width={116} height={116} viewBox="0 0 120 120" style={{flexShrink: 0}}>
+                                <circle cx={60} cy={60} r={54} fill={P.qInk} />
+                                <circle cx={60} cy={60} r={R} fill="none" stroke="rgba(212,175,55,0.28)" strokeWidth={9} />
+                                <circle cx={60} cy={60} r={R} fill="none" stroke={P.q} strokeWidth={9} strokeDasharray={L} strokeDashoffset={L * prog} transform="rotate(-90 60 60)" strokeLinecap="round" />
+                                <text x={60} y={76} textAnchor="middle" fill={P.q} fontSize={56} fontWeight={700} fontFamily={FT.sans}>?</text>
+                        </svg>
+                        <div style={{flex: 1}}>
+                                <div style={{fontFamily: FT.sans, fontWeight: 700, fontSize: 48, letterSpacing: 1, color: P.qInk, opacity: 0.85}}>PAUSE · YOUR ANSWER</div>
+                                <div style={{fontFamily: FT.sans, fontWeight: 700, fontSize: 60, color: P.qInk, lineHeight: 1.15}}>{q}</div>
+                        </div>
+                </div>
+        );
+};
+
+
+// Top-left Class progress bar (>= 48 px)
+const ClassBar: React.FC<{f: number; label: string; starts: number[]; o?: number}> = ({f, label, starts, o = 1}) => {
+        if (o <= 0.01) return null;
+        const cur = starts.reduce((acc, s, i) => (f >= s ? i + 1 : acc), 0);
+        return (
+                <div style={{position: 'absolute', left: 56, top: 20, opacity: o, display: 'flex', alignItems: 'center', gap: 18, zIndex: 10}}>
+                        <span style={{fontFamily: FT.sans, fontWeight: 700, fontSize: 48, letterSpacing: 1, color: P.gold}}>{label}</span>
+                        <div style={{display: 'flex', gap: 10, alignItems: 'center'}}>
+                                {starts.map((_, i) => (
+                                        <div key={i} style={{
+                                                width: 24, height: 24, borderRadius: 12,
+                                                background: i + 1 === cur ? P.gold : i + 1 < cur ? P.ok : 'transparent',
+                                                border: `4px solid ${i + 1 === cur ? P.gold : P.ink}`,
+                                        }} />
                                 ))}
                         </div>
                 </div>
-        </Pop>
-);
+        );
+};
 
 
-const ClockBand: React.FC<{x: number; y: number; p: number; slice: number}> = ({x, y, p, slice}) => (
-        <Pop x={x} y={y} p={p}>
-                <svg width={940} height={210} viewBox="0 0 940 210" style={{overflow: 'visible'}}>
-                        <rect x={40} y={64} width={860} height={54} rx={14} fill="#fff" stroke={P.ink} strokeWidth={5} />
-                        <rect x={40 + 2 * 215} y={64} width={215} height={54} rx={10} fill={P.gold} stroke={P.ink} strokeWidth={4} opacity={slice} />
-                        <text x={40} y={172} textAnchor="middle" style={{...sans(44, P.ink)}}>11.30</text>
-                        <text x={470} y={172} textAnchor="middle" style={{...sans(44, P.ink)}}>12.00</text>
-                        <text x={900} y={172} textAnchor="middle" style={{...sans(44, P.ink)}}>12.30</text>
-                        <text x={40 + 2.5 * 215} y={42} textAnchor="middle" style={{...sans(44, P.ink)}} opacity={slice}>random 15 min</text>
-                </svg>
-        </Pop>
-);
-
-
-const PriceTag: React.FC<{text?: string; sub?: string}> = ({text = '₹ per 1 USD', sub}) => (
-        <div style={{display: 'inline-flex', alignItems: 'center', gap: 20, background: '#FFF4C9', border: `4px solid ${P.ink}`, borderRadius: 20, padding: '16px 30px', boxShadow: '7px 7px 0 rgba(31,42,55,0.14)'}}>
-                <div style={{width: 24, height: 24, borderRadius: 12, background: '#fff', border: `4px solid ${P.ink}`}} />
-                <div>
-                        <div style={{...sans(50, P.ink)}}>{text}</div>
-                        {sub ? <div style={{...sans(42, P.ink, 600), marginTop: 4}}>{sub}</div> : null}
+// Mind Map — NEVER scaled below 1!
+// shown < 5: ONE active branch huge (72 px title, 56 px leaves).
+// shown >= 5 (closing full map on Blueprint): all 5 branches at 1:1 scale, every leaf >= 48 px!
+const GrowMap: React.FC<{centre: [string, string]; branches: Branch[]; shown: number; lit?: number; p?: number; newFrom?: number}> = ({centre, branches, shown, lit = 0, p = 1}) => {
+        if (shown < 5) {
+                const idx = Math.max(0, Math.min(branches.length - 1, (lit > 0 ? lit : shown) - 1));
+                const b = branches[idx];
+                return (
+                        <div style={{position: 'absolute', inset: 0, display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', opacity: p, paddingBottom: 110}}>
+                                <div style={{
+                                        background: P.q, color: P.qInk, borderRadius: 999, padding: '10px 34px',
+                                        fontFamily: FT.sans, fontWeight: 700, fontSize: 48, marginBottom: 24,
+                                }}>
+                                        MAP · BRANCH {idx + 1} OF {branches.length}
+                                </div>
+                                <div style={{
+                                        width: 1380, background: P.card, border: `6px solid ${P.cardEdge}`, borderRadius: 32,
+                                        padding: '44px 56px', boxShadow: '0 14px 36px rgba(0,0,0,0.45)', textAlign: 'center',
+                                }}>
+                                        <div style={{fontFamily: FT.sans, fontWeight: 700, fontSize: 80, color: P.gold, lineHeight: 1.15, marginBottom: 28}}>
+                                                {b.title}
+                                        </div>
+                                        <div style={{display: 'flex', flexDirection: 'column', gap: 18, alignItems: 'center'}}>
+                                                {b.leaves.map((twg, i) => (
+                                                        <div key={i} style={{
+                                                                fontFamily: FT.sans, fontWeight: 700, fontSize: 58, color: P.ink,
+                                                                background: 'rgba(255,255,255,0.06)', borderRadius: 16, padding: '12px 32px', width: '100%',
+                                                        }}>
+                                                                {twg}
+                                                        </div>
+                                                ))}
+                                        </div>
+                                </div>
+                        </div>
+                );
+        }
+        // Closing full map — 1:1 scale, ZERO downscaling, every single leaf >= 48 px!
+        const shortLeaf = (s: string) => s.length > 24 ? s.slice(0, 22) + '..' : s;
+        const cards = branches.slice(0, 5);
+        return (
+                <div style={{position: 'absolute', left: 48, right: 48, top: 88, bottom: 185, opacity: p, display: 'flex', flexDirection: 'column', justifyContent: 'space-between'}}>
+                        {/* Top row: Branch 1 & Branch 2 */}
+                        <div style={{display: 'flex', justifyContent: 'space-between', gap: 28}}>
+                                {[cards[0], cards[1]].map((b, i) => {
+                                        const active = lit === i + 1;
+                                        return (
+                                                <div key={i} style={{
+                                                        flex: 1, background: active ? P.q : BLUE.card, color: active ? P.qInk : BLUE.ink,
+                                                        border: `5px solid ${active ? P.ink : BLUE.cardEdge}`, borderRadius: 24, padding: '18px 26px',
+                                                }}>
+                                                        <div style={{fontFamily: FT.sans, fontWeight: 700, fontSize: 52, color: active ? P.qInk : P.gold, lineHeight: 1.1}}>{i + 1}. {b.title}</div>
+                                                        <div style={{fontFamily: FT.sans, fontWeight: 700, fontSize: 48, marginTop: 8, lineHeight: 1.15}}>{shortLeaf(b.leaves[0] ?? '')}</div>
+                                                </div>
+                                        );
+                                })}
+                        </div>
+                        {/* Middle row: Centre Hub + Branch 3 */}
+                        <div style={{display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: 28}}>
+                                <div style={{
+                                        flex: 1, background: P.board, border: `6px solid ${P.gold}`, borderRadius: 999,
+                                        padding: '20px 36px', textAlign: 'center',
+                                }}>
+                                        <div style={{fontFamily: FT.sans, fontWeight: 700, fontSize: 54, color: P.gold, lineHeight: 1.1}}>{centre[0]} {centre[1]}</div>
+                                </div>
+                                {(() => {
+                                        const b = cards[2];
+                                        const active = lit === 3;
+                                        return (
+                                                <div style={{
+                                                        flex: 1, background: active ? P.q : BLUE.card, color: active ? P.qInk : BLUE.ink,
+                                                        border: `5px solid ${active ? P.ink : BLUE.cardEdge}`, borderRadius: 24, padding: '18px 26px',
+                                                }}>
+                                                        <div style={{fontFamily: FT.sans, fontWeight: 700, fontSize: 52, color: active ? P.qInk : P.gold, lineHeight: 1.1}}>3. {b.title}</div>
+                                                        <div style={{fontFamily: FT.sans, fontWeight: 700, fontSize: 48, marginTop: 8, lineHeight: 1.15}}>{shortLeaf(b.leaves[0] ?? '')}</div>
+                                                </div>
+                                        );
+                                })()}
+                        </div>
+                        {/* Bottom row: Branch 4 & Branch 5 */}
+                        <div style={{display: 'flex', justifyContent: 'space-between', gap: 28}}>
+                                {[cards[3], cards[4]].map((b, i) => {
+                                        const num = i + 4;
+                                        const active = lit === num;
+                                        return (
+                                                <div key={num} style={{
+                                                        flex: 1, background: active ? P.q : BLUE.card, color: active ? P.qInk : BLUE.ink,
+                                                        border: `5px solid ${active ? P.ink : BLUE.cardEdge}`, borderRadius: 24, padding: '18px 26px',
+                                                }}>
+                                                        <div style={{fontFamily: FT.sans, fontWeight: 700, fontSize: 52, color: active ? P.qInk : P.gold, lineHeight: 1.1}}>{num}. {b.title}</div>
+                                                        <div style={{fontFamily: FT.sans, fontWeight: 700, fontSize: 48, marginTop: 8, lineHeight: 1.15}}>{shortLeaf(b.leaves[0] ?? '')}</div>
+                                                </div>
+                                        );
+                                })}
+                        </div>
                 </div>
-        </div>
-);
+        );
+};
 
 
+// Tag2 — Midnight Navy & Gold pill (>= 48 px)
+const Tag2: React.FC<{
+        bg?: string; border?: string; color?: string; size?: number; glow?: number;
+        pad?: string; style?: React.CSSProperties; children: React.ReactNode;
+}> = ({bg = P.card, border = P.cardEdge, color, size = 48, glow = 0, pad = '10px 22px', style, children}) => {
+        const isGold = bg === P.q || bg === P.gold || bg === '#D4AF37';
+        const isOk = bg === P.ok || bg === '#4ADE80';
+        const textColor = color ?? (isGold || isOk ? P.qInk : P.ink);
+        return (
+                <div style={{
+                        display: 'inline-block',
+                        background: bg,
+                        color: textColor,
+                        border: `3px solid ${border}`,
+                        borderRadius: 16,
+                        padding: pad,
+                        fontFamily: FT.sans,
+                        fontWeight: 800,
+                        fontSize: Math.max(48, size),
+                        lineHeight: 1.15,
+                        boxShadow: glow > 0 ? `0 0 28px rgba(212,175,55,${0.55 * glow}), 0 8px 24px rgba(0,0,0,0.45)` : '0 8px 20px rgba(0,0,0,0.35)',
+                        ...style,
+                }}>
+                        {children}
+                </div>
+        );
+};
+// Hand — strictly >= 80 px and <= 4 words; longer text automatically uses FT.sans 56 px
+const wordCount = (s: string) => s.trim().split(/\s+/).filter((w) => /[A-Za-z0-9₹$£€%]/.test(w)).length;
+const Hand: React.FC<{children: React.ReactNode; size?: number; color?: string; style?: React.CSSProperties}> = ({children, size = 80, color = P.gold, style}) => {
+        const txt = typeof children === 'string' ? children : '';
+        const useHand = txt !== '' && wordCount(txt) <= 4;
+        return (
+                <div style={{
+                        fontFamily: useHand ? FT.hand : FT.sans,
+                        fontWeight: 700,
+                        fontSize: useHand ? Math.max(80, size) : Math.max(56, size),
+                        color,
+                        lineHeight: 1.15,
+                        ...style,
+                }}>
+                        {children}
+                </div>
+        );
+};
 
 
-// Local non-overlapping top-note engine: every note fades to 0 completely before the next note or PauseCard enters.
-type NoteBeat = {at: [string, number]; word?: [string, number]; text: string; x: number; y: number; size?: number; color?: string; stack?: string; until?: [string, number]; center?: boolean};
+// Fig — Recurring Human (Officer / Customer) with reactive face (smile, raised brows, gentle nod)
+const Fig: React.FC<{
+        x?: number; y?: number; s?: number; role?: 'officer' | 'customer';
+        mood?: 'calm' | 'smile' | 'think' | 'nod' | 'question'; label?: string;
+        color?: string; o?: number; p?: number; q?: number;
+}> = ({x = 0, y = 0, s = 1, role = 'customer', mood = 'calm', label, color, o = 1, p = 1, q = 1}) => {
+        const alpha = Math.min(o, p, q);
+        if (alpha <= 0.005) return null;
+        const sc = Math.max(1, s);
+        const coatFill = color ?? (role === 'officer' ? '#1E3A5F' : '#26453E');
+        if (mood === 'question') mood = 'think';
+        const mouth = mood === 'smile'
+                ? 'M 40 50 Q 50 60 60 50'
+                : mood === 'think'
+                ? 'M 42 52 Q 50 49 58 53'
+                : 'M 42 52 Q 50 56 58 52';
+        const browY = mood === 'think' ? 32 : 35;
+        const nodY = mood === 'nod' ? 4 : 0;
+        return (
+                <div style={{position: 'absolute', left: x, top: y, opacity: alpha, transform: `scale(${sc})`, transformOrigin: '50% 50%'}}>
+                        <svg width={120} height={150} viewBox="0 0 100 130" style={{overflow: 'visible'}}>
+                                <g transform={`translate(0, ${nodY})`}>
+                                        <circle cx={50} cy={42} r={24} fill="#E6C29F" stroke={P.ink} strokeWidth={3.5} />
+                                        <path d={`M 38 ${browY} Q 43 ${browY - 3} 47 ${browY}`} fill="none" stroke="#1E293B" strokeWidth={3} strokeLinecap="round" />
+                                        <path d={`M 53 ${browY} Q 57 ${browY - 3} 62 ${browY}`} fill="none" stroke="#1E293B" strokeWidth={3} strokeLinecap="round" />
+                                        <circle cx={42} cy={42} r={3} fill="#1E293B" />
+                                        <circle cx={58} cy={42} r={3} fill="#1E293B" />
+                                        <path d={mouth} fill="none" stroke="#1E293B" strokeWidth={3.2} strokeLinecap="round" />
+                                </g>
+                                <path d="M 18 122 C 18 82, 82 82, 82 122 Z" fill={coatFill} stroke={P.ink} strokeWidth={3.5} />
+                                {role === 'officer' ? <path d="M 50 86 L 44 108 L 50 118 L 56 108 Z" fill={P.gold} /> : null}
+                        </svg>
+                        {label ? (
+                                <div style={{marginTop: 6, textAlign: 'center', fontFamily: FT.sans, fontWeight: 700, fontSize: 48, color: P.ink, whiteSpace: 'nowrap', background: 'rgba(14,26,51,0.85)', border: `2px solid ${P.cardEdge}`, borderRadius: 12, padding: '4px 14px'}}>
+                                        {label}
+                                </div>
+                        ) : null}
+                </div>
+        );
+};
+// InfoCard — Midnight Navy & Gold / Trap / OK card (>= 56 px body, >= 48 px title)
+const InfoCard: React.FC<{title?: string; tone?: 'plain' | 'ink' | 'trap' | 'ok'; w?: number; children: React.ReactNode; size?: number; glow?: number; style?: React.CSSProperties}> = ({title, tone = 'plain', w = 680, children, size = 60, glow = 0, style}) => {
+        const bg = tone === 'ink' ? P.board : tone === 'trap' ? '#3B1117' : tone === 'ok' ? '#0E3326' : P.card;
+        const edge = tone === 'trap' ? P.trap : tone === 'ok' ? P.ok : P.cardEdge;
+        const titleBg = tone === 'trap' ? P.trap : tone === 'ok' ? P.ok : P.q;
+        const titleColor = tone === 'trap' ? '#FFFFFF' : P.qInk;
+        return (
+                <div style={{
+                        width: w, background: bg, border: `5px solid ${edge}`, borderRadius: 26,
+                        padding: '26px 36px', color: P.ink,
+                        boxShadow: `0 12px 28px rgba(0,0,0,0.45), 0 0 0 ${12 * glow}px rgba(212,175,55,${0.75 * glow})`,
+                        ...style,
+                }}>
+                        {title ? (
+                                <div style={{marginBottom: 16, display: 'inline-flex', alignItems: 'center', gap: 12}}>
+                                        <span style={{
+                                                background: titleBg, color: titleColor, borderRadius: 12, padding: '4px 20px',
+                                                fontFamily: FT.sans, fontWeight: 700, fontSize: 48, letterSpacing: 1,
+                                        }}>
+                                                {tone === 'trap' ? `TRAP · ${title}` : tone === 'ok' ? `✓ ${title}` : title}
+                                        </span>
+                                </div>
+                        ) : null}
+                        <div style={{fontFamily: FT.sans, fontWeight: 700, fontSize: Math.max(54, size), color: P.ink, lineHeight: 1.24}}>
+                                {children}
+                        </div>
+                </div>
+        );
+};
+
+
+// Counter — Fixed label position ("the market, outside" ABOVE window, clear of officer's face!),
+// reactive faces, and rolling Theme-E black LED rate board
+const Counter: React.FC<{
+        x?: number; y?: number; s?: number; board?: string; boardP?: number; boardGlow?: number;
+        windowP?: number; officer?: number; customer?: number; officerMood?: 'smile' | 'question' | 'nod';
+        customerMood?: 'smile' | 'question' | 'nod';
+}> = ({x = 120, y = 260, board = '85.65', boardP = 1, boardGlow = 0, windowP = 1, officer = 1, customer = 1, officerMood = 'smile', customerMood = 'question'}) => {
+        const f = useCurrentFrame();
+        const rollOffset = (1 - Math.min(1, boardP)) * 24;
+        const nodO = Math.sin(f * 0.08) * 2;
+        const nodC = Math.sin(f * 0.09 + 1) * 2;
+        return (
+                <div style={{position: 'absolute', left: x, top: y, width: 1680, height: 560}}>
+                        {/* Window on upper-left — "the market, outside" badge cleanly ABOVE the window */}
+                        {windowP > 0.01 ? (
+                                <div style={{position: 'absolute', left: 30, top: 0, opacity: windowP}}>
+                                        <div style={{
+                                                display: 'inline-block', background: P.board, border: `4px solid ${P.gold}`,
+                                                borderRadius: 14, padding: '6px 22px', marginBottom: 12,
+                                                fontFamily: FT.sans, fontWeight: 700, fontSize: 48, color: P.gold,
+                                        }}>
+                                                the market, outside
+                                        </div>
+                                        <svg width={440} height={190} viewBox="0 0 440 190" style={{display: 'block'}}>
+                                                <rect x={4} y={4} width={432} height={182} rx={18} fill="#122B4F" stroke={P.gold} strokeWidth={5} />
+                                                <circle cx={96} cy={62} r={26} fill={P.gold} opacity={0.9} />
+                                                <polyline points="20,164 130,96 220,136 330,68 420,118" fill="none" stroke={P.inr} strokeWidth={6} strokeLinecap="round" strokeLinejoin="round" />
+                                                <line x1={220} y1={4} x2={220} y2={186} stroke={P.gold} strokeWidth={3} opacity={0.4} />
+                                        </svg>
+                                </div>
+                        ) : null}
+
+
+                        {/* Rate Board — Theme E black LED board (#050A16) with rolling yellow FT.mono digits (#F5C542) */}
+                        {boardP > 0.01 ? (
+                                <div style={{
+                                        position: 'absolute', left: 530, top: 10, opacity: boardP,
+                                        background: P.board, border: `6px solid ${P.gold}`, borderRadius: 24,
+                                        padding: '18px 40px', minWidth: 480, textAlign: 'center',
+                                        boxShadow: `0 12px 30px rgba(0,0,0,0.55), 0 0 0 ${14 * boardGlow}px rgba(245,197,66,${0.75 * boardGlow})`,
+                                }}>
+                                        <div style={{fontFamily: FT.sans, fontWeight: 700, fontSize: 48, color: P.soft, letterSpacing: 2}}>
+                                                <span style={{color: P.usd}}>USD</span> / <span style={{color: P.inr}}>INR</span> RATE
+                                        </div>
+                                        <div style={{
+                                                fontFamily: FT.mono, fontWeight: 700, fontSize: 96, color: P.boardInk,
+                                                lineHeight: 1.05, transform: `translateY(${rollOffset.toFixed(1)}px)`,
+                                        }}>
+                                                {board}
+                                        </div>
+                                </div>
+                        ) : null}
+
+
+                        {/* Counter desk */}
+                        <div style={{
+                                position: 'absolute', left: 20, top: 375, width: 980, height: 96,
+                                background: '#1E335A', border: `5px solid ${P.gold}`, borderRadius: 18,
+                                boxShadow: '0 10px 24px rgba(0,0,0,0.45)',
+                        }} />
+
+
+                        {/* Officer behind counter (head at top=265, completely clear of window!) */}
+                        {officer > 0.01 ? (
+                                <div style={{position: 'absolute', left: 230, top: 315 + nodO, opacity: officer}}>
+                                        <Fig x={0} y={0} role="officer" mood={officerMood} label="officer" />
+                                </div>
+                        ) : null}
+
+
+                        {/* Customer on right */}
+                        {customer > 0.01 ? (
+                                <div style={{position: 'absolute', left: 1320, top: 345 + nodC, opacity: customer}}>
+                                        <Fig x={0} y={0} role="customer" mood={customerMood} label="customer" />
+                                </div>
+                        ) : null}
+                </div>
+        );
+};
+
+
+// Receipt — dark card with gold border (>= 48 px)
+const Receipt: React.FC<{x?: number; y?: number; p?: number; q?: number; rate?: string; when?: string; stamp?: number; s?: number; lines?: string[]; glow?: number}> = ({x = 0, y = 0, p = 1, q = 1, rate, when, stamp = 0, lines = [], glow = 0}) => {
+        const alpha = Math.min(p, q);
+        if (alpha <= 0.005) return null;
+        return (
+                <div style={{position: 'absolute', left: x, top: y, opacity: alpha, background: P.card, border: `4px solid ${P.gold}`, borderRadius: 20, padding: '18px 28px', minWidth: 340, boxShadow: glow > 0 ? `0 0 28px rgba(212,175,55,${0.55 * glow})` : '0 12px 28px rgba(0,0,0,0.45)'}}>
+                        {when ? <div style={{fontFamily: FT.sans, fontWeight: 700, fontSize: 48, color: P.soft}}>{when}</div> : null}
+                        {rate ? <div style={{fontFamily: FT.mono, fontWeight: 800, fontSize: 64, color: P.gold, marginTop: 4}}>₹ {rate}</div> : null}
+                        {lines.map((ln, i) => <div key={i} style={{fontFamily: FT.sans, fontWeight: 700, fontSize: 48, color: P.ink, marginTop: 4}}>{ln}</div>)}
+                        {stamp > 0.1 ? <div style={{marginTop: 8, opacity: stamp, display: 'inline-block', padding: '4px 14px', borderRadius: 10, border: `3px solid ${P.ok}`, fontFamily: FT.sans, fontWeight: 800, fontSize: 48, color: P.ok}}>SETTLED</div> : null}
+                </div>
+        );
+};
+// Coat — Scale 1.0, animated coins dropping into Pockets 1/2/3, and ONE active pocket card on the right (ZERO overlap!)
+const Coat: React.FC<{x: number; y: number; lit?: number; fill?: number; texts: string[]; glow?: number[]; globe?: number}> = ({x, y, lit = 3, fill = 0, texts, glow = [0, 0, 0], globe = 0}) => {
+        const activePocket = fill > 2.05 ? 2 : fill > 1.05 ? 1 : fill > 0.05 ? 0 : -1;
+        const pocketTitles = ['POCKET 1 · FCY KEPT', 'POCKET 2 · ₹ PAPER, FCY PAY', 'POCKET 3 · DRAWN ABROAD, ₹ PAY'];
+        const coinDrop = (idx: number) => {
+                const local = Math.max(0, Math.min(1, fill - idx));
+                return local;
+        };
+        return (
+                <div style={{position: 'absolute', left: x, top: y, width: 1560, height: 620}}>
+                        {/* Large Coat SVG on left (1:1 scale) */}
+                        <svg width={560} height={600} viewBox="0 0 560 600" style={{position: 'absolute', left: 0, top: 0}}>
+                                {/* Coat body */}
+                                <path d="M 180 30 L 105 95 L 40 205 L 115 245 L 145 185 L 145 565 L 415 565 L 415 185 L 445 245 L 520 205 L 455 95 L 380 30 L 280 125 Z"
+                                        fill="#1B325E" stroke={P.gold} strokeWidth={7} strokeLinejoin="round" />
+                                {/* Pocket 1, 2, 3 rectangles + animated dropping coins */}
+                                {[
+                                        {idx: 0, px: 165, py: 250, label: '1'},
+                                        {idx: 1, px: 305, py: 250, label: '2'},
+                                        {idx: 2, px: 235, py: 405, label: '3'},
+                                ].map((pk) => {
+                                        const isLit = lit >= pk.idx + 0.5;
+                                        const isAct = activePocket === pk.idx || (glow[pk.idx] ?? 0) > 0.2;
+                                        const cd = coinDrop(pk.idx);
+                                        return (
+                                                <g key={pk.idx}>
+                                                        {/* Dropping gold coin into pocket */}
+                                                        {cd > 0.02 && cd < 0.98 ? (
+                                                                <g transform={`translate(${pk.px + 45}, ${pk.py - 85 + cd * 110})`}>
+                                                                        <circle cx={0} cy={0} r={24} fill={P.gold} stroke={P.ink} strokeWidth={4} />
+                                                                        <text x={0} y={14} textAnchor="middle" fill={P.qInk} fontSize={48} fontWeight={700} fontFamily={FT.sans}>
+                                                                                {pk.idx === 0 ? '$' : '₹'}
+                                                                        </text>
+                                                                </g>
+                                                        ) : null}
+                                                        <rect x={pk.px} y={pk.py} width={96} height={104} rx={16}
+                                                                fill={isAct ? P.q : isLit ? '#223B6E' : '#122244'}
+                                                                stroke={isAct ? P.ink : P.gold} strokeWidth={isAct ? 7 : 5} />
+                                                        <text x={pk.px + 48} y={pk.py + 70} textAnchor="middle"
+                                                                fill={isAct ? P.qInk : P.gold} fontSize={56} fontWeight={700} fontFamily={FT.sans}>
+                                                                {pk.label}
+                                                        </text>
+                                                </g>
+                                        );
+                                })}
+                                {/* Globe badge near Pocket 3 when foreign-drawn */}
+                                {globe > 0.1 ? (
+                                        <g opacity={globe} transform="translate(430, 445)">
+                                                <circle cx={0} cy={0} r={34} fill="#0F3D6E" stroke={P.usd} strokeWidth={5} />
+                                                <ellipse cx={0} cy={0} rx={16} ry={34} fill="none" stroke={P.usd} strokeWidth={3} />
+                                                <line x1={-34} y1={0} x2={34} y2={0} stroke={P.usd} strokeWidth={3} />
+                                        </g>
+                                ) : null}
+                        </svg>
+
+
+                        {/* ONE active pocket spotlight card on the right — ZERO overlap! */}
+                        {activePocket >= 0 ? (
+                                <div style={{position: 'absolute', left: 610, top: 150, width: 920}}>
+                                        <InfoCard title={pocketTitles[activePocket]} w={920} size={62} glow={glow[activePocket] ?? 0}>
+                                                {texts[activePocket]}
+                                        </InfoCard>
+                                </div>
+                        ) : null}
+                </div>
+        );
+};
+
+
+// WorldStrip — 24-hour market centres (all text >= 48 px)
+const WorldStrip: React.FC<{x?: number; y?: number; p?: number; q?: number; o?: number; sun?: number; lit?: number; glow?: number}> = ({x = 120, y = 260, p = 1, q = 1, o = 1, sun = 0, lit = -1, glow = 0}) => {
+        const alpha = Math.min(p, q, o);
+        if (alpha <= 0.005) return null;
+        const hubs = ['TOKYO', 'SINGAPORE', 'MUMBAI', 'LONDON', 'NEW YORK'];
+        return (
+                <div style={{position: 'absolute', left: x, top: y, width: 1680, opacity: alpha}}>
+                        <div style={{display: 'flex', justifyContent: 'space-between', gap: 16}}>
+                                {hubs.map((h, i) => {
+                                        const active = lit === i || Math.abs(sun * 4 - i) < 0.8;
+                                        return (
+                                                <div key={h} style={{flex: 1, textAlign: 'center', background: active ? P.gold : P.card, color: active ? P.qInk : P.ink, border: `4px solid ${active ? P.ink : P.usd}`, borderRadius: 20, padding: '18px 12px', fontFamily: FT.sans, fontWeight: 800, fontSize: 48, boxShadow: active && glow > 0 ? `0 0 28px rgba(212,175,55,${0.65 * glow})` : '0 10px 24px rgba(0,0,0,0.4)'}}>
+                                                        {h}
+                                                </div>
+                                        );
+                                })}
+                        </div>
+                </div>
+        );
+};
+// SeeSaw — Big dynamic tilting beam (buyers vs sellers) with >= 52 px labels
+const SeeSaw: React.FC<{
+        x: number; y: number; tilt?: number; s?: number;
+        leftLabel?: string; rightLabel?: string;
+        leftItems?: string[]; rightItems?: string[];
+        lp?: number; rp?: number; li?: number; ri?: number;
+        p?: number; q?: number;
+}> = ({x, y, tilt = 0, leftLabel = 'BUY $', rightLabel = 'SELL $', leftItems = [], rightItems = [], lp = 1, rp = 1, li = 3, ri = 3, p = 1, q = 1}) => {
+        const alpha = Math.min(p, q);
+        if (alpha <= 0.005) return null;
+        const deg = Math.max(-12, Math.min(12, tilt * 12));
+        return (
+                <div style={{position: 'absolute', left: x, top: y, width: 980, opacity: alpha}}>
+                        <svg width={980} height={240} viewBox="0 0 980 240" style={{overflow: 'visible'}}>
+                                <polygon points="490,145 430,225 550,225" fill={P.gold} stroke={P.ink} strokeWidth={4} />
+                                <g transform={`rotate(${deg} 490 145)`}>
+                                        <rect x={80} y={132} width={820} height={22} rx={11} fill={P.card} stroke={P.gold} strokeWidth={4} />
+                                        <g opacity={lp}>
+                                                <rect x={90} y={48} width={300} height={74} rx={16} fill={P.card} stroke={P.usd} strokeWidth={4} />
+                                                <text x={240} y={98} textAnchor="middle" style={{fontFamily: FT.sans, fontWeight: 800, fontSize: 48, fill: P.usd}}>{leftLabel}</text>
+                                        </g>
+                                        <g opacity={rp}>
+                                                <rect x={590} y={48} width={300} height={74} rx={16} fill={P.card} stroke={P.inr} strokeWidth={4} />
+                                                <text x={740} y={98} textAnchor="middle" style={{fontFamily: FT.sans, fontWeight: 800, fontSize: 48, fill: P.inr}}>{rightLabel}</text>
+                                        </g>
+                                </g>
+                        </svg>
+                        {(leftItems.length > 0 || rightItems.length > 0) ? (
+                                <div style={{display: 'flex', justifyContent: 'space-between', gap: 24, marginTop: 12}}>
+                                        <div style={{flex: 1, display: 'flex', flexDirection: 'column', gap: 8}}>
+                                                {leftItems.map((it, idx) => (
+                                                        <div key={idx} style={{opacity: Math.max(0, Math.min(1, li - idx)), background: P.card, border: `3px solid ${P.usd}`, borderRadius: 14, padding: '8px 18px', fontFamily: FT.sans, fontWeight: 700, fontSize: 48, color: P.ink}}>
+                                                                {it}
+                                                        </div>
+                                                ))}
+                                        </div>
+                                        <div style={{flex: 1, display: 'flex', flexDirection: 'column', gap: 8}}>
+                                                {rightItems.map((it, idx) => (
+                                                        <div key={idx} style={{opacity: Math.max(0, Math.min(1, ri - idx)), background: P.card, border: `3px solid ${P.inr}`, borderRadius: 14, padding: '8px 18px', fontFamily: FT.sans, fontWeight: 700, fontSize: 48, color: P.ink}}>
+                                                                {it}
+                                                        </div>
+                                                ))}
+                                        </div>
+                                </div>
+                        ) : null}
+                </div>
+        );
+};
+// Ledger — Balance of Payments dark book (>= 52 px)
+const Ledger: React.FC<{
+        x: number; y: number; p?: number; q?: number;
+        c1?: number; c2?: number;
+        leftTitle?: string; rightTitle?: string;
+        leftItems?: string[]; rightItems?: string[];
+}> = ({x, y, p = 1, q = 1, c1 = 1, c2 = 1, leftTitle = 'INFLOWS (exports)', rightTitle = 'OUTFLOWS (imports)', leftItems = ['goods & services', 'remittances'], rightItems = ['oil & imports', 'overseas fees']}) => {
+        const alpha = Math.min(p, q);
+        if (alpha <= 0.005) return null;
+        return (
+                <div style={{position: 'absolute', left: x, top: y, width: 1100, background: P.card, border: `4px solid ${P.gold}`, borderRadius: 24, padding: '24px 30px', opacity: alpha, boxShadow: '0 14px 36px rgba(0,0,0,0.45)'}}>
+                        <div style={{fontFamily: FT.sans, fontWeight: 800, fontSize: 52, color: P.gold, marginBottom: 16, textAlign: 'center'}}>BALANCE OF PAYMENTS (COUNTRY LEDGER)</div>
+                        <div style={{display: 'flex', gap: 28}}>
+                                <div style={{flex: 1, opacity: c1, borderRight: `3px solid ${P.grid}`, paddingRight: 20}}>
+                                        <div style={{fontFamily: FT.sans, fontWeight: 800, fontSize: 48, color: P.ok, marginBottom: 10}}>{leftTitle}</div>
+                                        {leftItems.map((it, i) => <div key={i} style={{fontFamily: FT.sans, fontWeight: 700, fontSize: 48, color: P.ink, marginTop: 6}}>+ {it}</div>)}
+                                </div>
+                                <div style={{flex: 1, opacity: c2}}>
+                                        <div style={{fontFamily: FT.sans, fontWeight: 800, fontSize: 48, color: P.trap, marginBottom: 10}}>{rightTitle}</div>
+                                        {rightItems.map((it, i) => <div key={i} style={{fontFamily: FT.sans, fontWeight: 700, fontSize: 48, color: P.ink, marginTop: 6}}>- {it}</div>)}
+                                </div>
+                        </div>
+                </div>
+        );
+};
+// ClockBand — India market hours (9 a.m. to 5 p.m.) at >= 52 px
+const ClockBand: React.FC<{x?: number; y?: number; p?: number; q?: number; slice?: number; label?: string}> = ({x = 140, y = 420, p = 1, q = 1, slice = 1, label = '15-minute window · FBIL'}) => {
+        const alpha = Math.min(p, q);
+        if (alpha <= 0.005) return null;
+        return (
+                <div style={{position: 'absolute', left: Math.max(140, x), top: Math.max(360, y), width: 1560, background: P.card, border: `4px solid ${P.gold}`, borderRadius: 24, padding: '24px 32px', opacity: alpha}}>
+                        <div style={{fontFamily: FT.sans, fontWeight: 800, fontSize: 52, color: P.gold, marginBottom: 14}}>{label}</div>
+                        <div style={{position: 'relative', height: 54, background: P.board, borderRadius: 14, border: `3px solid ${P.usd}`, overflow: 'hidden'}}>
+                                <div style={{position: 'absolute', left: '34%', width: `${Math.round(28 * Math.max(0.2, slice))}%`, top: 0, bottom: 0, background: P.gold, opacity: 0.85}} />
+                        </div>
+                        <div style={{display: 'flex', justifyContent: 'space-between', marginTop: 12, fontFamily: FT.mono, fontWeight: 700, fontSize: 48, color: P.ink}}>
+                                <span>11:30 AM</span>
+                                <span style={{color: P.gold}}>random 15m</span>
+                                <span>12:30 PM</span>
+                        </div>
+                </div>
+        );
+};
+// PriceTag — Theme E rate board pill (>= 64 px)
+const PriceTag: React.FC<{x?: number; y?: number; rate?: string; text?: string; sub?: string; p?: number; q?: number; glow?: number}> = ({x = 0, y = 0, rate, text, sub, p = 1, q = 1, glow = 0}) => {
+        const alpha = Math.min(p, q);
+        if (alpha <= 0.005) return null;
+        const main = text ?? rate ?? '₹ per 1 USD';
+        return (
+                <div style={{position: x || y ? 'absolute' : 'relative', left: x || undefined, top: y || undefined, opacity: alpha, background: P.card, border: `4px solid ${P.gold}`, borderRadius: 24, padding: '24px 36px', boxShadow: glow > 0 ? `0 0 32px rgba(212,175,55,${0.6 * glow})` : '0 12px 30px rgba(0,0,0,0.4)'}}>
+                        <div style={{fontFamily: FT.mono, fontWeight: 800, fontSize: 64, color: P.gold}}>{main}</div>
+                        {sub ? <div style={{fontFamily: FT.sans, fontWeight: 700, fontSize: 48, color: P.ink, marginTop: 8}}>{sub}</div> : null}
+                </div>
+        );
+};
+type NoteBeat = {
+        at: [string, number];
+        word?: [string, number];
+        text: string;
+        x: number;
+        y: number;
+        center?: boolean;
+        size?: number;
+        tone?: 'ink' | 'trap' | 'ok';
+        dur?: number;
+        stack?: string | number;
+        until?: [string, number];
+        color?: string;
+};
+
+
+const sans = (size: number, color: string, weight = 700): React.CSSProperties => ({fontFamily: FT.sans, fontWeight: weight, fontSize: size, color, lineHeight: 1.15});
 const NOTE_BEATS: NoteBeat[] = [];
 const B = (id: string, k: number, text: string, x: number, y: number, o: Partial<NoteBeat> = {}) => { NOTE_BEATS.push({at: [id, k], text, x, y, ...o}); };
 const W = (id: string, word: string, nth: number, text: string, x: number, y: number, o: Partial<NoteBeat> = {}) => { NOTE_BEATS.push({at: [id, 0], word: [word, nth], text, x, y, ...o}); };
 
 
+
+
 const NotePen: React.FC<{left: string; size: number}> = ({left, size}) => (
         <svg width={size * 1.2} height={size * 1.2} viewBox="0 0 60 60" style={{position: 'absolute', left, top: size * 0.15, transform: 'translate(-6px, -70%)', overflow: 'visible', pointerEvents: 'none'}}>
                 <g transform="rotate(35 10 50)">
-                        <path d="M6 54 L14 40 L22 44 Z" fill="#1F2A37" />
-                        <rect x={13} y={-6} width={10} height={48} rx={3} fill="#2F7FE0" stroke="#1F2A37" strokeWidth={2.5} transform="rotate(26 18 40)" />
+                        <path d="M6 54 L14 40 L22 44 Z" fill="#F8F4E9" />
+                        <rect x={13} y={-6} width={10} height={48} rx={3} fill="#2F7FE0" stroke="#D4AF37" strokeWidth={2.5} transform="rotate(26 18 40)" />
                 </g>
         </svg>
 );
+
+
 
 
 const CleanNotes: React.FC<{f: number}> = ({f}) => {
@@ -445,6 +916,8 @@ const CleanNotes: React.FC<{f: number}> = ({f}) => {
 };
 
 
+
+
 // Lesson map (A00c_map_nodes.md): 5 branches in teaching order, <= 3 leaves of <= 4 words each.
 const MAP: {centre: [string, string]; branches: Branch[]} = {
         centre: ['The market', 'behind the counter'],
@@ -456,6 +929,8 @@ const MAP: {centre: [string, string]; branches: Branch[]} = {
                 {title: 'Regimes & RBI', leaves: ['par value → 1993', 'managed float · RBI', 'FBIL reference rate']},
         ],
 };
+
+
 
 
 // ---- Teacher's notes (top band y = 92; never active during a PauseCard) ----
@@ -500,7 +975,7 @@ B('N112d', 6, 'sums: the forward-rate class', 960, T, c);
 B('N112f', 0, 'today vs forward: two questions', 960, T, c);
 B('N128', 0, 'devaluation vs depreciation', 960, T, c);
 B('N136', 5, 'no official rate today', 960, T, {center: true, size: 50});
-B('N141', 1, '91 cut · 92 dual · 93', 960, T, {center: true, size: 46});
+B('N141', 1, '91 cut · 92 dual · 93', 960, T, {center: true, size: 48});
 B('N143a', 2, 'FBIL since 10 Jul 2018', 960, T, {center: true, size: 48});
 B('N143c', 0, 'benchmark, not imposed', 960, T, c);
 B('N150', 0, 'neither! market + margin', 960, T, c);
@@ -644,8 +1119,8 @@ W('N165', 'publishes', 1, 'FBIL publishes reference rate', 960, T, {center: true
 W('N166', 'value', 1, 'any deal value date ✓', 960, T, {center: true, size: 50});
 W('N166', 'factors', 1, 'factors & direction ✓', 960, T, {center: true, size: 50});
 W('N168', 'five', 1, '5 branches · from memory', 960, T, {center: true, size: 50});
-W('N169', 'one', 1, 'next class: buy vs sell', 1220, 44, {center: true, size: 44});
-W('N169', 'buying', 1, 'bank buying or bank selling?', 1220, 44, {center: true, size: 44});
+W('N169', 'one', 1, 'next class: buy vs sell', 1220, 44, {center: true, size: 48});
+W('N169', 'buying', 1, 'bank buying or bank selling?', 1220, 44, {center: true, size: 48});
 W('N005', 'settlement', 1, 'settlement days: June 2023', 960, T, {center: true, size: 50});
 W('N018', 'regulation', 1, 'FERA: Regulation Act', 960, T, {center: true, size: 50});
 W('N024', 'bill', 1, 'draft · bill · promissory note', 960, T, {center: true, size: 50});
@@ -671,6 +1146,8 @@ W('N087', 'forward', 1, '1 month notice → back', 960, T, {center: true, size: 
 W('N170', 'care', 1, 'see you next class', 960, T, {center: true, size: 50});
 
 
+
+
 // Round 3 beats: exact Whisper opening words for all 89 missed sentences & 18 still stretches
 W('N003', 'today', 1, 'Module A · Class 1 begins', 960, T, {center: true, size: 50});
 W('N005', 'june', 1, 'asked in June 2023 CAIIB', 960, T, {center: true, size: 50});
@@ -682,9 +1159,9 @@ W('N007', 'this', 1, 'a class, not a movie', 960, T, {center: true, size: 50});
 W('N014', 'to', 2, '4 things we need today', 960, T, {center: true, size: 50});
 W('N015', 'what', 1, 'what counts as forex?', 960, T, {center: true, size: 50});
 W('N023', 'like', 1, "e.g. exporter's USD account", 960, T, {center: true, size: 50});
-W('N042', 'the', 2, 'foreign money + 3 pockets', 1460, 30, {center: true, size: 40});
+W('N042', 'the', 2, 'foreign money + 3 pockets', 1460, 30, {center: true, size: 48});
 W('N033', 'where', 1, '2 · where & what price?', 960, T, {center: true, size: 50});
-W('N033', 'price', 2, 'price first: exchange rate = price', 960, T, {center: true, size: 46});
+W('N033', 'price', 2, 'price first: exchange rate = price', 960, T, {center: true, size: 48});
 W('N033', 'in', 2, 'India: ₹ per 1 USD', 960, T, {center: true, size: 50});
 W('N033a', 'india', 1, 'India uses the direct quote', 960, T, {center: true, size: 50});
 W('N101', 'if', 1, 'more ₹ for $ → stronger', 960, T, {center: true, size: 50});
@@ -712,9 +1189,9 @@ W('N083', 'a', 1, 'Thu deal · spot = which day?', 960, T, {center: true, size: 
 W('N089', 'so', 1, 'Wed deal · Thu holiday · spot?', 960, T, {center: true, size: 50});
 W('N092', 'the', 1, 'Thu holiday skipped → Mon', 960, T, {center: true, size: 50});
 W('N085', 'but', 2, 'holiday rule belongs with dates', 960, T, {center: true, size: 50});
-W('N093', 'and', 1, 'spot = 2nd working day', 1460, 30, {center: true, size: 40});
-W('N093', 'known', 1, 'known early → go back', 1460, 30, {center: true, size: 40});
-W('N093', 'sudden', 1, 'sudden → go forward', 1460, 30, {center: true, size: 40});
+W('N093', 'and', 1, 'spot = 2nd working day', 1460, 30, {center: true, size: 48});
+W('N093', 'known', 1, 'known early → go back', 1460, 30, {center: true, size: 48});
+W('N093', 'sudden', 1, 'sudden → go forward', 1460, 30, {center: true, size: 48});
 W('N094', 'why', 1, 'why does the rate move?', 960, T, {center: true, size: 50});
 W('N094', 'why', 2, 'why dearer today than yesterday?', 960, T, {center: true, size: 50});
 W('N097', 'investors', 1, 'outflows = demand for $', 960, T, {center: true, size: 50});
@@ -723,9 +1200,9 @@ W('N112', 'today', 1, 'today: just the core idea', 960, T, {center: true, size: 
 W('N112a', 'the', 2, "forward rate vs today's spot", 960, T, {center: true, size: 50});
 W('N112b', 'one', 1, 'step 1: $ → ₹ today', 960, T, {center: true, size: 50});
 W('N112b', 'three', 2, 'step 3: book forward back', 960, T, {center: true, size: 50});
-W('N123', 'more', 1, 'more ₹/$ = weaker rupee', 1460, 30, {center: true, size: 40});
-W('N123', 'the', 2, 'see-saw shows direction', 1460, 30, {center: true, size: 40});
-W('N123', 'higher', 1, 'higher-rate = forward discount', 1460, 30, {center: true, size: 40});
+W('N123', 'more', 1, 'more ₹/$ = weaker rupee', 1460, 30, {center: true, size: 48});
+W('N123', 'the', 2, 'see-saw shows direction', 1460, 30, {center: true, size: 48});
+W('N123', 'higher', 1, 'higher-rate = forward discount', 1460, 30, {center: true, size: 48});
 W('N124', 'to', 2, 'first: how India got here', 960, T, {center: true, size: 50});
 W('N127', 'keep', 1, 'key milestone to remember', 960, T, {center: true, size: 50});
 W('N130', 'a', 6, 'currencies pegged to USD / gold', 960, T, {center: true, size: 50});
@@ -739,7 +1216,7 @@ W('N137a', '92', 1, '1992: LERMS dual rate 40/60', 960, T, {center: true, size: 
 W('N137a', '93', 1, '1993: unified market rate', 960, T, {center: true, size: 50});
 W('N137a', '94', 1, '1994: current a/c convertible', 960, T, {center: true, size: 50});
 W('N152', 'rbi', 1, 'RBI calms swings · board = interbank', 960, T, {center: true, size: 50});
-W('N153', 'it', 2, 'RBI steadies — never fixes', 1460, 30, {center: true, size: 40});
+W('N153', 'it', 2, 'RBI steadies — never fixes', 1460, 30, {center: true, size: 48});
 W('N154', 'answer', 1, 'Mixed round: answer before I', 960, T, {center: true, size: 50});
 W('N156', 'l', 1, 'Q3 · LERMS dual rate', 960, T, {center: true, size: 50});
 W('N156', 'which', 1, 'LERMS — which year?', 960, T, {center: true, size: 50});
@@ -764,12 +1241,18 @@ W('N164', 'inflation', 1, 'traps: inflation & forward discount', 960, T, {center
 W('N164', 'branch', 1, "Branch 5: who sets India's rate?", 960, T, {center: true, size: 50});
 
 
+
+
 // ---- Reusable lesson-specific SVG & layout components ----
 const INK = {stroke: P.ink, strokeWidth: 4, strokeLinejoin: 'round' as const, strokeLinecap: 'round' as const};
 
 
+
+
 const Full: React.FC<{o: number; children: React.ReactNode}> = ({o, children}) =>
         o <= 0 ? null : <AbsoluteFill style={{background: P.paper, opacity: o}}>{children}</AbsoluteFill>;
+
+
 
 
 /** Animated live-drawn board mark (underline, box, circle, or strike) using strokeDashoffset. */
@@ -796,12 +1279,14 @@ const StrokeMark: React.FC<{
 };
 
 
+
+
 /** Calculator key strip: each key in a monospace rounded box, result bold at end. */
 const KeyStrip: React.FC<{keys: string[]; result: string; p: number}> = ({keys, result, p}) => {
         if (p <= 0) return null;
         return (
-                <div style={{display: 'inline-flex', alignItems: 'center', gap: 12, opacity: p, background: '#fff', border: `4px solid ${P.ink}`, borderRadius: 18, padding: '14px 24px', boxShadow: '6px 6px 0 rgba(31,42,55,0.12)'}}>
-                        <span style={{fontFamily: FT.sans, fontWeight: 700, fontSize: 40, letterSpacing: 1, color: P.ink, marginRight: 6}}>KEYS</span>
+                <div style={{display: 'inline-flex', alignItems: 'center', gap: 12, opacity: p, background: P.card, border: `4px solid ${P.ink}`, borderRadius: 18, padding: '14px 24px', boxShadow: '6px 6px 0 rgba(31,42,55,0.12)'}}>
+                        <span style={{fontFamily: FT.sans, fontWeight: 700, fontSize: 48, letterSpacing: 1, color: P.ink, marginRight: 6}}>KEYS</span>
                         {keys.map((k, i) => (
                                 <span key={i} style={{fontFamily: FT.mono, fontWeight: 700, fontSize: 52, color: P.ink, background: '#F4EEE1', border: `3px solid ${P.ink}`, borderRadius: 12, padding: '6px 16px'}}>
                                         {k}
@@ -813,18 +1298,20 @@ const KeyStrip: React.FC<{keys: string[]; result: string; p: number}> = ({keys, 
 };
 
 
+
+
 /** Margin notebook that slides in and accepts handwritten summary lines. */
 const MarginNotebook: React.FC<{x: number; y: number; p: number; q?: number; title: string; lines: {text: string; p: number}[]}> = ({x, y, p, q = 1, title, lines}) => (
         <Pop x={x} y={y} p={p} q={q}>
-                <div style={{width: 600, background: '#FBF7EC', border: `4px solid ${P.ink}`, borderLeft: `14px solid ${P.roof}`, borderRadius: 16, padding: '20px 26px', boxShadow: '8px 8px 0 rgba(31,42,55,0.14)'}}>
+                <div style={{width: 600, background: P.card, border: `4px solid ${P.ink}`, borderLeft: `14px solid ${P.roof}`, borderRadius: 16, padding: '20px 26px', boxShadow: '8px 8px 0 rgba(31,42,55,0.14)'}}>
                         <div style={{display: 'flex', justifyContent: 'space-between', alignItems: 'center', borderBottom: `3px solid ${P.grid}`, paddingBottom: 10, marginBottom: 12}}>
-                                <span style={{fontFamily: FT.sans, fontWeight: 700, fontSize: 40, letterSpacing: 1, color: P.ink}}>{title}</span>
+                                <span style={{fontFamily: FT.sans, fontWeight: 700, fontSize: 48, letterSpacing: 1, color: P.ink}}>{title}</span>
                                 <svg width={40} height={40} viewBox="0 0 36 36">
                                         <path d="M6 30 L12 14 L26 4 L32 10 L22 24 Z" fill={P.gold} stroke={P.ink} strokeWidth={2.5} strokeLinejoin="round" />
                                 </svg>
                         </div>
                         {lines.map((ln, i) => (
-                                <div key={i} style={{fontFamily: FT.sans, fontWeight: 700, fontSize: 44, lineHeight: 1.25, color: P.ink, opacity: ln.p, marginTop: 8}}>
+                                <div key={i} style={{fontFamily: FT.sans, fontWeight: 700, fontSize: 48, lineHeight: 1.25, color: P.ink, opacity: ln.p, marginTop: 8}}>
                                         {ln.text}
                                 </div>
                         ))}
@@ -833,18 +1320,22 @@ const MarginNotebook: React.FC<{x: number; y: number; p: number; q?: number; tit
 );
 
 
+
+
 /** London bank draft card used in Chapter 1 puzzle. */
 const DraftCard: React.FC<{x: number; y: number; p: number; q?: number; s?: number; qMark?: number; okMark?: number}> = ({x, y, p, q = 1, s = 1, qMark = 0, okMark = 0}) => (
         <Pop x={x} y={y} p={p} q={q}>
-                <div style={{transform: `scale(${s})`, transformOrigin: '0 0', width: 560, background: '#FBF7EC', border: `4px solid ${P.ink}`, borderRadius: 18, padding: '22px 28px', boxShadow: '8px 8px 0 rgba(31,42,55,0.15)', position: 'relative'}}>
-                        <div style={{fontFamily: FT.mono, fontWeight: 700, fontSize: 40, letterSpacing: 2, color: P.ink}}>BANK DRAFT</div>
+                <div style={{transform: `scale(${Math.max(1, s)})`, transformOrigin: '0 0', width: 560, background: P.card, border: `4px solid ${P.ink}`, borderRadius: 18, padding: '22px 28px', boxShadow: '8px 8px 0 rgba(31,42,55,0.15)', position: 'relative'}}>
+                        <div style={{fontFamily: FT.mono, fontWeight: 700, fontSize: 48, letterSpacing: 2, color: P.ink}}>BANK DRAFT</div>
                         <div style={{fontFamily: FT.sans, fontWeight: 700, fontSize: 52, color: P.ink, marginTop: 8}}>drawn in London</div>
                         <div style={{fontFamily: FT.sans, fontWeight: 700, fontSize: 52, color: P.ink, marginTop: 4}}>payable in ₹</div>
-                        {qMark > 0 ? <div style={{position: 'absolute', right: -24, top: -24, opacity: qMark, width: 68, height: 68, borderRadius: 34, background: P.gold, border: `4px solid ${P.ink}`, display: 'flex', alignItems: 'center', justifyContent: 'center', fontFamily: FT.sans, fontWeight: 700, fontSize: 42, color: P.ink}}>?</div> : null}
-                        {okMark > 0 ? <div style={{position: 'absolute', right: -24, top: -24, opacity: okMark, width: 68, height: 68, borderRadius: 34, background: P.ok, border: `4px solid ${P.ink}`, display: 'flex', alignItems: 'center', justifyContent: 'center', fontFamily: FT.sans, fontWeight: 700, fontSize: 42, color: '#fff'}}>✓</div> : null}
+                        {qMark > 0 ? <div style={{position: 'absolute', right: -24, top: -24, opacity: qMark, width: 68, height: 68, borderRadius: 34, background: P.gold, border: `4px solid ${P.ink}`, display: 'flex', alignItems: 'center', justifyContent: 'center', fontFamily: FT.sans, fontWeight: 700, fontSize: 48, color: P.qInk}}>?</div> : null}
+                        {okMark > 0 ? <div style={{position: 'absolute', right: -24, top: -24, opacity: okMark, width: 68, height: 68, borderRadius: 34, background: P.ok, border: `4px solid ${P.ink}`, display: 'flex', alignItems: 'center', justifyContent: 'center', fontFamily: FT.sans, fontWeight: 700, fontSize: 48, color: P.qInk}}>✓</div> : null}
                 </div>
         </Pop>
 );
+
+
 
 
 /** Flat ink umbrella for hedging = protect. */
@@ -857,6 +1348,8 @@ const UmbrellaIcon: React.FC<{glow?: number}> = ({glow = 0}) => (
 );
 
 
+
+
 /** Reusable day strip for Chapter 3 value-date drills. */
 const WeekCal: React.FC<{
         x: number; y: number; p: number; q?: number;
@@ -867,10 +1360,10 @@ const WeekCal: React.FC<{
                         {days.map((d, i) => {
                                 const vis = d.p ?? 1;
                                 return (
-                                        <div key={i} style={{position: 'relative', minWidth: 235, opacity: vis, background: d.spot ? P.ink : '#fff', color: d.spot ? '#fff' : P.ink, border: `4px solid ${d.spot ? P.ok : P.ink}`, borderRadius: 18, padding: '14px 16px', textAlign: 'center', boxShadow: '6px 6px 0 rgba(31,42,55,0.12)'}}>
-                                                <div style={{fontFamily: FT.sans, fontWeight: 700, fontSize: 44}}>{d.label}</div>
-                                                {d.sub ? <div style={{fontFamily: FT.sans, fontWeight: 700, fontSize: 40, color: d.spot ? '#FFE399' : P.ink, marginTop: 4}}>{d.sub}</div> : null}
-                                                {d.num ? <div style={{fontFamily: FT.mono, fontWeight: 700, fontSize: 46, color: d.spot ? '#fff' : P.ink, marginTop: 6}}>{d.num}</div> : null}
+                                        <div key={i} style={{position: 'relative', minWidth: 235, opacity: vis, background: d.spot ? P.gold : P.card, color: d.spot ? P.qInk : P.ink, border: `4px solid ${d.spot ? P.ok : P.cardEdge}`, borderRadius: 18, padding: '14px 16px', textAlign: 'center', boxShadow: '6px 6px 0 rgba(31,42,55,0.12)'}}>
+                                                <div style={{fontFamily: FT.sans, fontWeight: 700, fontSize: 48}}>{d.label}</div>
+                                                {d.sub ? <div style={{fontFamily: FT.sans, fontWeight: 700, fontSize: 48, color: d.spot ? P.qInk : P.soft, marginTop: 4}}>{d.sub}</div> : null}
+                                                {d.num ? <div style={{fontFamily: FT.mono, fontWeight: 700, fontSize: 48, color: d.spot ? P.qInk : P.gold, marginTop: 6}}>{d.num}</div> : null}
                                                 {d.struck ? (
                                                         <svg style={{position: 'absolute', inset: 0}} width={220} height={130}>
                                                                 <line x1={18} y1={18} x2={202} y2={112} stroke={d.struck === 'red' ? P.risk : P.faint} strokeWidth={8} strokeLinecap="round" />
@@ -885,17 +1378,21 @@ const WeekCal: React.FC<{
 );
 
 
+
+
 /** Thin order book tipped by one large order (N108). */
 const ThinOrderBook: React.FC<{p: number}> = ({p}) => (
         <svg width={440} height={210} viewBox="0 0 440 210" style={{opacity: p}}>
-                <rect x={10} y={12} width={420} height={186} rx={16} fill="#FBF7EC" {...INK} />
-                <text x={220} y={58} textAnchor="middle" style={{fontFamily: FT.sans, fontWeight: 700, fontSize: 40, fill: P.ink}}>THIN ORDER BOOK</text>
+                <rect x={10} y={12} width={420} height={186} rx={16} fill="#16264A" {...INK} />
+                <text x={220} y={58} textAnchor="middle" style={{fontFamily: FT.sans, fontWeight: 700, fontSize: 48, fill: P.ink}}>THIN ORDER BOOK</text>
                 <rect x={30} y={90} width={74} height={26} rx={6} fill={P.steel} />
                 <rect x={30} y={132} width={92} height={26} rx={6} fill={P.steel} />
                 <rect x={156} y={86} width={250} height={78} rx={12} fill={P.gold} stroke={P.ink} strokeWidth={4} />
-                <text x={281} y={139} textAnchor="middle" style={{fontFamily: FT.sans, fontWeight: 700, fontSize: 42, fill: P.ink}}>1 big order</text>
+                <text x={281} y={139} textAnchor="middle" style={{fontFamily: FT.sans, fontWeight: 700, fontSize: 48, fill: P.qInk}}>1 big order</text>
         </svg>
 );
+
+
 
 
 /** India's road in TWO stretches (controlled to 1991; 4 reform steps 1991–94). */
@@ -914,9 +1411,9 @@ const RoadTwoStretch: React.FC<{
         return (
                 <svg style={{position: 'absolute', left: 0, top: y - 30, opacity: p, overflow: 'visible'}} width={1920} height={350} viewBox="0 0 1920 350">
                         <rect x={120} y={236} width={670} height={42} rx={21} fill="#CFC3A6" stroke={P.ink} strokeWidth={4} />
-                        <text x={455} y={322} textAnchor="middle" style={{fontFamily: FT.sans, fontWeight: 700, fontSize: 40, fill: P.ink}}>CONTROLLED · TO 1991</text>
+                        <text x={455} y={322} textAnchor="middle" style={{fontFamily: FT.sans, fontWeight: 700, fontSize: 48, fill: P.ink}}>CONTROLLED · TO 1991</text>
                         <rect x={820} y={236} width={980} height={42} rx={21} fill={P.sea} stroke={P.ink} strokeWidth={4} />
-                        <text x={1310} y={322} textAnchor="middle" style={{fontFamily: FT.sans, fontWeight: 700, fontSize: 40, fill: P.ink}}>REFORM STEPS · 1991–94</text>
+                        <text x={1310} y={322} textAnchor="middle" style={{fontFamily: FT.sans, fontWeight: 700, fontSize: 48, fill: P.ink}}>REFORM STEPS · 1991–94</text>
                         {posts.map((po, i) => {
                                 const v = Math.max(0, Math.min(1, revealed - i));
                                 if (v <= 0) return null;
@@ -928,9 +1425,9 @@ const RoadTwoStretch: React.FC<{
                                         <g key={po.t} opacity={v * alpha} transform={`translate(${po.x}, ${-12 * (1 - v)})`}>
                                                 {is1993 && glow1993 > 0 ? <rect x={-124} y={boxY - 10} width={248} height={132} rx={20} fill={P.gold} opacity={0.85 * glow1993} /> : null}
                                                 <line x1={0} y1={boxY + 112} x2={0} y2={236} stroke={P.ink} strokeWidth={5} />
-                                                <rect x={-114} y={boxY} width={228} height={112} rx={14} fill={hi ? P.ink : '#fff'} {...INK} />
-                                                <text x={0} y={boxY + 50} textAnchor="middle" style={{fontFamily: FT.sans, fontWeight: 700, fontSize: 44, fill: hi ? '#fff' : P.ink}}>{po.t}</text>
-                                                <text x={0} y={boxY + 96} textAnchor="middle" style={{fontFamily: FT.sans, fontWeight: 700, fontSize: 40, fill: hi ? '#FFE399' : P.ink}}>{po.s}</text>
+                                                <rect x={-114} y={boxY} width={228} height={112} rx={14} fill={hi ? P.gold : P.card} {...INK} />
+                                                <text x={0} y={boxY + 50} textAnchor="middle" style={{fontFamily: FT.sans, fontWeight: 700, fontSize: 48, fill: hi ? P.qInk : P.ink}}>{po.t}</text>
+                                                <text x={0} y={boxY + 96} textAnchor="middle" style={{fontFamily: FT.sans, fontWeight: 700, fontSize: 48, fill: hi ? P.qInk : P.soft}}>{po.s}</text>
                                                 {is1993 && circle1993 > 0 ? (
                                                         <ellipse cx={0} cy={boxY + 56} rx={126} ry={68} fill="none" stroke={P.gold} strokeWidth={7} pathLength={1} strokeDasharray={1} strokeDashoffset={1 - circle1993} />
                                                 ) : null}
@@ -942,17 +1439,19 @@ const RoadTwoStretch: React.FC<{
 };
 
 
+
+
 /** Reusable check-card / practice-round board positioned at y >= 300 so PauseCard top sits cleanly above it. */
 const CheckRow: React.FC<{num: string; q: string; ans?: string; ok?: boolean; p: number; ansP?: number; glow?: number}> = ({num, q, ans, ok = true, p, ansP = 0, glow = 0}) => {
         if (p <= 0) return null;
         return (
-                <div style={{display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: 20, background: glow > 0.15 ? '#FFF9E6' : '#fff', border: `4px solid ${ansP > 0.5 ? (ok ? P.ok : P.risk) : P.ink}`, borderRadius: 16, padding: '12px 24px', opacity: p, boxShadow: `5px 5px 0 rgba(31,42,55,0.10), 0 0 0 ${10 * glow}px rgba(242,179,61,${0.75 * glow})`}}>
+                <div style={{display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: 20, background: glow > 0.15 ? '#203764' : P.card, border: `4px solid ${ansP > 0.5 ? (ok ? P.ok : P.risk) : P.ink}`, borderRadius: 16, padding: '12px 24px', opacity: p, boxShadow: `5px 5px 0 rgba(31,42,55,0.10), 0 0 0 ${10 * glow}px rgba(242,179,61,${0.75 * glow})`}}>
                         <div style={{display: 'flex', alignItems: 'baseline', gap: 16}}>
-                                <span style={{fontFamily: FT.mono, fontWeight: 700, fontSize: 44, color: P.ink}}>{num}</span>
-                                <span style={{fontFamily: FT.sans, fontWeight: 700, fontSize: 44, color: P.ink}}>{q}</span>
+                                <span style={{fontFamily: FT.mono, fontWeight: 700, fontSize: 48, color: P.ink}}>{num}</span>
+                                <span style={{fontFamily: FT.sans, fontWeight: 700, fontSize: 48, color: P.ink}}>{q}</span>
                         </div>
                         {ans ? (
-                                <div style={{fontFamily: FT.sans, fontWeight: 700, fontSize: 44, color: ok ? P.ok : P.risk, opacity: ansP, whiteSpace: 'nowrap'}}>
+                                <div style={{fontFamily: FT.sans, fontWeight: 700, fontSize: 48, color: ok ? P.ok : P.risk, opacity: ansP, whiteSpace: 'nowrap'}}>
                                         {ans}
                                 </div>
                         ) : null}
@@ -961,13 +1460,22 @@ const CheckRow: React.FC<{num: string; q: string; ans?: string; ok?: boolean; p:
 };
 
 
+
+
 export const A00c: React.FC = () => {
         const f = useCurrentFrame();
         const layer = (getInputProps() as {layer?: string}).layer;
         const voice = (tl as unknown as {voice?: string}).voice;
+        const blueRanges: [number, number][] = [
+                [S('N068'), S('N094')],
+                [S('N112a'), S('N142')],
+                [S('N160'), TOTAL],
+        ];
         const Root: React.FC<{children: React.ReactNode}> = layer
-                ? ({children}) => <AbsoluteFill style={{background: '#fff'}}>{children}</AbsoluteFill>
-                : Page;
+                ? ({children}) => <AbsoluteFill style={{background: P.bg}}>{children}</AbsoluteFill>
+                : ({children}) => <ThemePage f={f} blueRanges={blueRanges}>{children}</ThemePage>;
+
+
 
 
         const p = (id: string, k = 0, n = 16) => ap(f, sk(id, k), n);
@@ -977,12 +1485,16 @@ export const A00c: React.FC = () => {
         const chapterStarts = [S('N015'), S('N033'), S('N064'), S('N094'), S('N124')];
 
 
+
+
         return (
                 <Root>
                         {!layer || layer === 'scene' ? (
-                                <AbsoluteFill>
+                                <AbsoluteFill style={{transform: `scale(${(1 + 0.045 * (0.5 - 0.5 * Math.cos((f / 1200) * Math.PI * 2))).toFixed(4)})`, transformOrigin: '50% 48%'}}>
                                         {/* Class header progress dots from Chapter 1 onward */}
                                         <ClassBar f={f} label="MODULE A · CLASS 1" starts={chapterStarts} o={tw(f, S('N015') - 6, S('N015') + 14)} />
+
+
 
 
                                         {/* ================ SCENE 1 · Warm-up (N001–N007) ================ */}
@@ -996,30 +1508,32 @@ export const A00c: React.FC = () => {
                                                                 <>
                                                                         {/* Opening title card (Hard Rule 8) */}
                                                                         <div style={{position: 'absolute', inset: 0, opacity: titleOut}}>
-                                                                                <div style={{position: 'absolute', top: 190, width: '100%', textAlign: 'center', fontFamily: FT.sans, fontWeight: 700, fontSize: 40, letterSpacing: 4, color: P.ink, opacity: tw(f, 0, 18)}}>
+                                                                                <div style={{position: 'absolute', top: 190, width: '100%', textAlign: 'center', fontFamily: FT.sans, fontWeight: 700, fontSize: 48, letterSpacing: 4, color: P.ink, opacity: tw(f, 0, 18)}}>
                                                                                         CAIIB · BFM · MODULE A · A00c
                                                                                 </div>
                                                                                 <div style={{position: 'absolute', top: 245, width: '100%', textAlign: 'center', fontFamily: FT.sans, fontWeight: 700, fontSize: 112, color: P.ink, opacity: tw(f, 4, 22)}}>
                                                                                         The market behind the counter
                                                                                 </div>
-                                                                                <div style={{position: 'absolute', top: 390, width: '100%', textAlign: 'center', fontFamily: FT.hand, fontWeight: 700, fontSize: 72, color: P.ink, opacity: tw(f, 12, 30)}}>
+                                                                                <div style={{position: 'absolute', top: 390, width: '100%', textAlign: 'center', fontFamily: FT.sans, fontWeight: 700, fontSize: 50, color: P.ink, opacity: tw(f, 12, 30)}}>
                                                                                         <span style={{position: 'relative', display: 'inline-block'}}>
-                                                                                                who moves the rupee's rate?
+                                                                                                who moves the rupee?
                                                                                                 <StrokeMark kind="underline" x={-4} y={70} w={680} h={16} p={ap(f, at('N003', 'today', 0.5), 20)} />
                                                                                         </span>
                                                                                 </div>
-                                                                                <div style={{position: 'absolute', top: 530, left: 360, width: 1200, textAlign: 'center', background: '#fff', border: `3px solid ${P.ink}`, borderRadius: 16, padding: '14px 26px', fontFamily: FT.sans, fontWeight: 500, fontSize: 40, color: P.ink, opacity: tw(f, 18, 36)}}>
+                                                                                <div style={{position: 'absolute', top: 530, left: 360, width: 1200, textAlign: 'center', background: P.card, border: `3px solid ${P.ink}`, borderRadius: 16, padding: '14px 26px', fontFamily: FT.sans, fontWeight: 500, fontSize: 48, color: P.ink, opacity: tw(f, 18, 36)}}>
                                                                                         Rules as at 31 December 2026 · RBI Directions and circulars
                                                                                 </div>
-                                                                                <div style={{position: 'absolute', top: 650, width: '100%', textAlign: 'center', fontFamily: FT.sans, fontWeight: 500, fontSize: 40, color: P.ink, opacity: tw(f, 24, 42)}}>
+                                                                                <div style={{position: 'absolute', top: 650, width: '100%', textAlign: 'center', fontFamily: FT.sans, fontWeight: 500, fontSize: 48, color: P.ink, opacity: tw(f, 24, 42)}}>
                                                                                         Names and numbers are illustrative
                                                                                 </div>
                                                                         </div>
 
 
+
+
                                                                         {/* N004: Goal card + underline "how the rate is set" and "any deal" */}
                                                                         <Pop x={960} y={370} p={after(S('N004'))} q={goalOut} center>
-                                                                                <InfoCard title="TODAY'S GOAL" w={1220} size={46} glow={glowOf(f, ['end', 'rate', 'value'], S('N004'), E('N004'))}>
+                                                                                <InfoCard title="TODAY'S GOAL" w={1220} size={48} glow={glowOf(f, ['end', 'rate', 'value'], S('N004'), E('N004'))}>
                                                                                         today:{' '}
                                                                                         <span style={{position: 'relative', display: 'inline-block'}}>
                                                                                                 how the rate is set
@@ -1034,15 +1548,19 @@ export const A00c: React.FC = () => {
                                                                         </Pop>
 
 
+
+
                                                                         {/* N005: Exam chips + rules date badge */}
                                                                         {['Factors · Jun 2023', 'Value dates · Jun 2023', 'Spot as base quote · Dec 2025'].map((t, i) => (
                                                                                 <Pop key={t} x={960} y={295 + i * 115} p={tw(f, S('N005') + XF + 2 + i * 16, S('N005') + XF + 18 + i * 16)} q={chipsOut} center rot={i === 1 ? 1.5 : -1.5}>
-                                                                                        <Tag2 size={44} bg="#FFF4C9">{t}</Tag2>
+                                                                                        <Tag2 size={48} bg="#D4AF37">{t}</Tag2>
                                                                                 </Pop>
                                                                         ))}
                                                                         <Pop x={960} y={660} p={ap(f, at('N005', 'rules', 0.5), 18)} q={chipsOut} center>
-                                                                                <Tag2 size={42} bg="#fff">Rules as at 31 December 2026</Tag2>
+                                                                                <Tag2 size={48} bg="#16264A">Rules as at 31 December 2026</Tag2>
                                                                         </Pop>
+
+
 
 
                                                                         {/* N006: easy now != remembered in May + box around "remembered" */}
@@ -1062,11 +1580,13 @@ export const A00c: React.FC = () => {
                                                                         </Pop>
 
 
+
+
                                                                         {/* N007: Pause icon "answer out loud" + class-not-movie + notebook & pen */}
                                                                         <Pop x={240} y={350} p={after(S('N007'))}>
-                                                                                <div style={{display: 'flex', alignItems: 'center', gap: 28, background: '#fff', border: `4px solid ${P.ink}`, borderRadius: 24, padding: '24px 36px', boxShadow: `8px 8px 0 rgba(31,42,55,0.12), 0 0 0 ${12 * glowOf(f, ['when', 'answer', 'loud'], S('N007'), E('N007'))}px rgba(242,179,61,${0.8 * glowOf(f, ['when', 'answer', 'loud'], S('N007'), E('N007'))})`}}>
+                                                                                <div style={{display: 'flex', alignItems: 'center', gap: 28, background: P.card, border: `4px solid ${P.ink}`, borderRadius: 24, padding: '24px 36px', boxShadow: `8px 8px 0 rgba(31,42,55,0.12), 0 0 0 ${12 * glowOf(f, ['when', 'answer', 'loud'], S('N007'), E('N007'))}px rgba(242,179,61,${0.8 * glowOf(f, ['when', 'answer', 'loud'], S('N007'), E('N007'))})`}}>
                                                                                         <svg width={96} height={96} viewBox="0 0 96 96">
-                                                                                                <circle cx={48} cy={48} r={42} fill="#FFF4C9" stroke={P.ink} strokeWidth={5} />
+                                                                                                <circle cx={48} cy={48} r={42} fill="#D4AF37" stroke={P.ink} strokeWidth={5} />
                                                                                                 <rect x={32} y={28} width={11} height={40} rx={3} fill={P.ink} />
                                                                                                 <rect x={53} y={28} width={11} height={40} rx={3} fill={P.ink} />
                                                                                         </svg>
@@ -1074,7 +1594,7 @@ export const A00c: React.FC = () => {
                                                                                 </div>
                                                                         </Pop>
                                                                         <Pop x={240} y={550} p={ap(f, at('N007', 'movie', 0.5), 16)}>
-                                                                                <Tag2 size={44} bg="#FFF4C9">a class, not a movie</Tag2>
+                                                                                <Tag2 size={48} bg="#D4AF37">a class, not a movie</Tag2>
                                                                         </Pop>
                                                                         <MarginNotebook
                                                                                 x={1160} y={340} p={ap(f, at('N007', 'when', 0.5), 18)}
@@ -1089,6 +1609,8 @@ export const A00c: React.FC = () => {
                                                         );
                                                 }}
                                         </Scene>
+
+
 
 
                                         {/* ================ SCENE 2 · Counter Intro & Opening Question (N008–N014) ================ */}
@@ -1108,18 +1630,18 @@ export const A00c: React.FC = () => {
                                                                                 />
                                                                                 <Pop x={120} y={160} p={p('N010', 0)}>
                                                                                         <div style={{display: 'flex', gap: 14}}>
-                                                                                                <Tag2 size={40} color={P.ink} border={P.soft}>illustrative</Tag2>
-                                                                                                <Tag2 size={40} color={P.ink}>11:00 a.m.</Tag2>
+                                                                                                <Tag2 size={48} color={P.ink} border={P.soft}>illustrative</Tag2>
+                                                                                                <Tag2 size={48} color={P.ink}>11:00 a.m.</Tag2>
                                                                                         </div>
                                                                                 </Pop>
                                                                                 <Fig x={320} y={450} color="#8FA4B4" o={p('N008', 0)} label="officer" />
                                                                                 <Fig x={1340} y={550} s={1.25} color="#B8A27A" o={p('N008', 1)} label="customer" />
                                                                                 {/* N008: rupees across, dollar slip back — fade out cleanly before N009 */}
                                                                                 <Pop x={980 - 240 * slide} y={500} p={p('N008', 2)} q={out(S('N009'))}>
-                                                                                        <Tag2 size={42} bg="#E4EAD8">₹ notes →</Tag2>
+                                                                                        <Tag2 size={48} bg="#E4EAD8">₹ notes →</Tag2>
                                                                                 </Pop>
                                                                                 <Pop x={640 + 240 * slide} y={590} p={p('N008', 2)} q={out(S('N009'))}>
-                                                                                        <Tag2 size={42} bg="#FFF4C9">← $ slip</Tag2>
+                                                                                        <Tag2 size={48} bg="#D4AF37">← $ slip</Tag2>
                                                                                 </Pop>
                                                                                 {/* N010–N011: receipt & bubble */}
                                                                                 <Receipt x={1480} y={330} p={p('N010', 1)} rate="85.20" when="yesterday" />
@@ -1128,6 +1650,8 @@ export const A00c: React.FC = () => {
                                                                                         {f >= sk('N011', 3) - 4 ? <span style={{opacity: p('N011', 3)}}>RBI?</span> : null}
                                                                                 </Speech>
                                                                         </div>
+
+
 
 
                                                                         {/* N012–N013: two guesses + prompt pill */}
@@ -1140,20 +1664,22 @@ export const A00c: React.FC = () => {
                                                                                         right="each bank sets any rate"
                                                                                 />
                                                                                 <Pop x={960} y={660} p={ap(f, at('N013', 'which', 0.5), 16)} center>
-                                                                                        <Tag2 size={40} bg="#FFF4C9">Pick one — we'll test it</Tag2>
+                                                                                        <Tag2 size={48} bg="#D4AF37">Pick one — we'll test it</Tag2>
                                                                                 </Pop>
                                                                         </AbsoluteFill>
                                                                         <PauseCard top f={f} from={E('N013') - 6} to={H('N013') + 4} q="RBI fixes it, or each bank any rate?" timerFrom={E('N013')} timerFrames={by.N013.hold} />
 
 
+
+
                                                                         {/* N014: sticky note + road pill + 4 signposts synced to spoken words */}
                                                                         <Pop x={960} y={240} p={after(S('N014'))} center>
-                                                                                <InfoCard title="OUR QUESTION" tone="trap" w={920} size={42}>
+                                                                                <InfoCard title="OUR QUESTION" tone="trap" w={920} size={48}>
                                                                                         RBI fixes it every morning · or each bank sets any rate?
                                                                                 </InfoCard>
                                                                         </Pop>
                                                                         <Pop x={960} y={445} p={ap(f, at('N014', 'road', 0.5), 16)} center>
-                                                                                <Tag2 size={42} bg="#FFF4C9">4 steps on the road to the answer</Tag2>
+                                                                                <Tag2 size={48} bg="#D4AF37">4 steps on the road to the answer</Tag2>
                                                                         </Pop>
                                                                         {([
                                                                                 ['1 · what', at('N014', 'what', 0.5)],
@@ -1162,7 +1688,7 @@ export const A00c: React.FC = () => {
                                                                                 ['4 · why', at('N014', 'moves', 0.5)],
                                                                         ] as [string, number][]).map(([lbl, t], i) => (
                                                                                 <Pop key={lbl} x={240 + i * 380} y={560} p={ap(f, t, 14)}>
-                                                                                        <Tag2 size={42} bg="#fff">{lbl}</Tag2>
+                                                                                        <Tag2 size={48} bg="#16264A">{lbl}</Tag2>
                                                                                 </Pop>
                                                                         ))}
                                                                 </>
@@ -1171,8 +1697,12 @@ export const A00c: React.FC = () => {
                                         </Scene>
 
 
+
+
                                         {/* ================ CHAPTER 1 · What foreign exchange is ================ */}
                                         <ChapterStrip f={f} from={W0('N015')} n={1} title="What foreign exchange is" />
+
+
 
 
                                         {/* SCENE 3 · London Draft Puzzle (N015–N016) */}
@@ -1182,10 +1712,10 @@ export const A00c: React.FC = () => {
                                                         return (
                                                                 <>
                                                                         <Pop x={960} y={295} p={p('N015', 0)} q={out(S('N016'))} center>
-                                                                                <Tag2 size={44} bg="#FFF4C9">1 · What counts as foreign exchange?</Tag2>
+                                                                                <Tag2 size={48} bg="#D4AF37">1 · What counts as foreign exchange?</Tag2>
                                                                         </Pop>
                                                                         <Pop x={960} y={390} p={ap(f, at('N015', 'puzzle', 0.5), 14)} q={out(sk('N015', 2))} center>
-                                                                                <Tag2 size={44} bg="#fff">A puzzle</Tag2>
+                                                                                <Tag2 size={48} bg="#16264A">A puzzle</Tag2>
                                                                         </Pop>
                                                                         <DraftCard
                                                                                 x={700 + 520 * move}
@@ -1195,10 +1725,10 @@ export const A00c: React.FC = () => {
                                                                                 qMark={ap(f, at('N016', 'foreign', 0.5), 16)}
                                                                         />
                                                                         <Pop x={260} y={440} p={ap(f, at('N016', 'rupees', 0.5), 14)} q={out(sk('N016', 2))}>
-                                                                                <Tag2 size={44} bg="#FFF4C9">payable in ₹ — foreign?</Tag2>
+                                                                                <Tag2 size={48} bg="#D4AF37">payable in ₹ — foreign?</Tag2>
                                                                         </Pop>
                                                                         <Pop x={260} y={460} p={after(sk('N016', 2))}>
-                                                                                <Tag2 size={44} bg="#fff">keep it parked → we'll answer shortly</Tag2>
+                                                                                <Tag2 size={48} bg="#16264A">keep it parked → we'll answer shortly</Tag2>
                                                                         </Pop>
                                                                         <PauseCard top f={f} from={E('N015') - 6} to={H('N015') + 4} q="London draft payable in ₹: forex?" timerFrom={E('N015')} timerFrames={by.N015.hold} />
                                                                 </>
@@ -1207,13 +1737,15 @@ export const A00c: React.FC = () => {
                                         </Scene>
 
 
+
+
                                         {/* SCENE 4 · FEMA, Foreign Currency & s. 2(h) (N017–N021) */}
                                         <Scene a={S('N017')} b={S('N022')}>
                                                 {(f) => {
                                                         const neqOut = out(S('N018'));
                                                         const notesOut = out(S('N020'));
                                                         return (
-                                                                <>
+                                                                <Camera f={f} a={S('N018')} b={E('N018')} zoom={1.14} ox={'50%'} oy={'45%'}>
                                                                         {/* N017: two tiles + != */}
                                                                         <Pop x={340} y={390} p={ap(f, at('N017', 'currency', 0.5), 16)} q={neqOut}><Tag2 size={54} pad="18px 34px">foreign currency</Tag2></Pop>
                                                                         <Pop x={960} y={375} p={tw(f, at('N017', 'different', 0.4) - 4, at('N017', 'different', 0.4) + 18)} q={neqOut} center>
@@ -1222,11 +1754,13 @@ export const A00c: React.FC = () => {
                                                                         <Pop x={1120} y={390} p={ap(f, at('N017', 'exchange', 0.5), 16)} q={neqOut}><Tag2 size={54} pad="18px 34px">foreign exchange</Tag2></Pop>
 
 
+
+
                                                                         {/* N018–N019: FEMA card + foreign currency bills */}
                                                                         <Pop x={160} y={200} p={after(S('N018'))}>
-                                                                                <InfoCard title="THE LAW" w={780} size={42}>
-                                                                                        FEMA 1999 <span style={{fontSize: 40, fontWeight: 500, color: P.ink}}>(replaced FERA 1973)</span>
-                                                                                        <div style={{opacity: p('N019', 0), fontSize: 42, marginTop: 14}}>
+                                                                                <InfoCard title="THE LAW" w={780} size={48}>
+                                                                                        FEMA 1999 <span style={{fontSize: 48, fontWeight: 500, color: P.ink}}>(replaced FERA 1973)</span>
+                                                                                        <div style={{opacity: p('N019', 0), fontSize: 48, marginTop: 14}}>
                                                                                                 s. 2(m) foreign currency = any currency other than Indian
                                                                                         </div>
                                                                                 </InfoCard>
@@ -1238,9 +1772,11 @@ export const A00c: React.FC = () => {
                                                                         ))}
 
 
+
+
                                                                         {/* N020–N021: USD note, cheque, card + s. 2(h) tag + currency notes box */}
                                                                         <Pop x={160} y={510} p={after(S('N020'))}>
-                                                                                <InfoCard w={840} size={42}>
+                                                                                <InfoCard w={840} size={48}>
                                                                                         s. 2(h) currency: notes · cheques · drafts · TCs · LCs · bills · cards
                                                                                         <div style={{marginTop: 14, position: 'relative', display: 'inline-block', padding: '4px 12px', opacity: p('N020', 2)}}>
                                                                                                 currency notes = notes and coins only
@@ -1251,22 +1787,24 @@ export const A00c: React.FC = () => {
                                                                         <Pop x={1080} y={250} p={after(S('N020'))}>
                                                                                 <div style={{position: 'relative', width: 640, height: 390, padding: 24}}>
                                                                                         <div style={{display: 'flex', gap: 28, alignItems: 'center'}}>
-                                                                                                <div style={{width: 240, height: 120, background: '#E4EAD8', border: `4px solid ${P.ink}`, borderRadius: 10, display: 'flex', alignItems: 'center', justifyContent: 'center', fontFamily: FT.mono, fontWeight: 700, fontSize: 40, opacity: ap(f, at('N020', 'currency', 0.5), 14)}}>USD NOTE</div>
-                                                                                                <div style={{width: 280, height: 120, background: '#FBF7EC', border: `4px solid ${P.ink}`, borderRadius: 10, display: 'flex', alignItems: 'center', justifyContent: 'center', fontFamily: FT.sans, fontWeight: 700, fontSize: 42, opacity: ap(f, at('N020', 'checks', 0.5), 14)}}>USD CHEQUE</div>
+                                                                                                <div style={{width: 240, height: 120, background: '#E4EAD8', border: `4px solid ${P.ink}`, borderRadius: 10, display: 'flex', alignItems: 'center', justifyContent: 'center', fontFamily: FT.mono, fontWeight: 700, fontSize: 48, opacity: ap(f, at('N020', 'currency', 0.5), 14)}}>USD NOTE</div>
+                                                                                                <div style={{width: 280, height: 120, background: P.card, border: `4px solid ${P.ink}`, borderRadius: 10, display: 'flex', alignItems: 'center', justifyContent: 'center', fontFamily: FT.sans, fontWeight: 700, fontSize: 48, opacity: ap(f, at('N020', 'checks', 0.5), 14)}}>USD CHEQUE</div>
                                                                                         </div>
-                                                                                        <div style={{marginTop: 28, width: 240, height: 130, background: '#DDE7EA', border: `4px solid ${P.ink}`, borderRadius: 14, padding: '16px 20px', fontFamily: FT.mono, fontWeight: 700, fontSize: 40, opacity: ap(f, at('N020', 'cards', 0.5), 14)}}>
+                                                                                        <div style={{marginTop: 28, width: 240, height: 130, background: '#DDE7EA', border: `4px solid ${P.ink}`, borderRadius: 14, padding: '16px 20px', fontFamily: FT.mono, fontWeight: 700, fontSize: 48, opacity: ap(f, at('N020', 'cards', 0.5), 14)}}>
                                                                                                 CARD · USD
                                                                                         </div>
                                                                                         <StrokeMark kind="box" x={8} y={8} w={584} h={160} p={ap(f, at('N021', 'dollar', 0.5), 20)} color={P.ink} strokeWidth={5} />
                                                                                         <Pop x={290} y={210} p={p('N021', 1)}>
-                                                                                                <Tag2 size={44} bg="#FFF4C9">the money itself</Tag2>
+                                                                                                <Tag2 size={48} bg="#D4AF37">the money itself</Tag2>
                                                                                         </Pop>
                                                                                 </div>
                                                                         </Pop>
-                                                                </>
+                                                                </Camera>
                                                         );
                                                 }}
                                         </Scene>
+
+
 
 
                                         {/* SCENE 5 · The Three-Pocket Coat & London Draft Answer (N022–N029) */}
@@ -1280,10 +1818,10 @@ export const A00c: React.FC = () => {
                                                         const g2 = glowOf(f, ['two', 'paper'], S('N029'), E('N029'));
                                                         const g3 = Math.max(glowOf(f, ['three'], S('N025'), E('N025')), glowOf(f, ['three', 'abroad'], S('N029'), E('N029')));
                                                         return (
-                                                                <>
+                                                                <Camera f={f} a={S('N024')} b={E('N024')} zoom={1.12} ox={'42%'} oy={'48%'}>
                                                                         {/* FEMA s. 2(n) card (leaves cleanly before PauseCard on N026) */}
                                                                         <Pop x={130} y={295} p={p('N022', 0)} q={out(S('N026'))}>
-                                                                                <InfoCard title="FEMA s. 2(n)" w={500} size={42}>
+                                                                                <InfoCard title="FEMA s. 2(n)" w={500} size={48}>
                                                                                         foreign exchange = foreign currency +{' '}
                                                                                         <span style={{position: 'relative', display: 'inline-block'}}>
                                                                                                 includes
@@ -1293,8 +1831,10 @@ export const A00c: React.FC = () => {
                                                                         </Pop>
 
 
+
+
                                                                         {/* Coat in centre-left */}
-                                                                        <div style={{position: 'absolute', left: 660 - 140 * summary, top: 280, transform: 'scale(0.82)', transformOrigin: '0 0', opacity: p('N022', 2, 24)}}>
+                                                                        <div style={{position: 'absolute', left: 170 - 60 * summary, top: 250, opacity: p('N022', 2, 24)}}>
                                                                                 <Coat
                                                                                         x={0} y={0} lit={lit} fill={fill * (1 - summary)}
                                                                                         glow={[g1, g2, g3]}
@@ -1312,24 +1852,6 @@ export const A00c: React.FC = () => {
                                                                         </div>
 
 
-                                                                        {/* Pocket 1 example cards on open right side — clear of Coat's built-in left Pocket 1 card */}
-                                                                        <Pop x={1150} y={295} p={ap(f, at('N023', 'pocket', 0.5), 14)} q={out(S('N024'))}>
-                                                                                <Tag2 size={42} bg="#FFF4C9">Pocket 1 · FCY kept</Tag2>
-                                                                        </Pop>
-                                                                        <Pop x={1150} y={385} p={p('N023', 2)} q={out(S('N024'))}>
-                                                                                <Tag2 size={42} bg="#FBF7EC">e.g. Exporter's USD a/c</Tag2>
-                                                                        </Pop>
-                                                                        {/* Pocket 2 example cards in open top-right (above Coat's Pocket 2 card at y=518) */}
-                                                                        <Pop x={1150} y={295} p={after(S('N024'))} q={out(S('N025'))}>
-                                                                                <Tag2 size={42} bg="#FFF4C9">Pocket 2 · ₹ paper, FCY pay</Tag2>
-                                                                        </Pop>
-                                                                        <Pop x={1150} y={385} p={ap(f, at('N024', 'travellers', 0.5), 14)} q={out(S('N025'))}>
-                                                                                <Tag2 size={40} bg="#fff">e.g. ₹ TC / draft / LC paid in $</Tag2>
-                                                                        </Pop>
-                                                                        {/* Pocket 3 example card in open top-right (above Coat's Pocket 2/3 cards) */}
-                                                                        <Pop x={1150} y={295} p={after(S('N025'))} q={out(S('N026'))}>
-                                                                                <Tag2 size={42} bg="#FFF4C9">Pocket 3 · drawn abroad, ₹ pay</Tag2>
-                                                                        </Pop>
 
 
                                                                         {/* London draft sliding back on N026 and dropping into pocket 3 on N027 */}
@@ -1338,32 +1860,36 @@ export const A00c: React.FC = () => {
                                                                                 y={350 + 240 * drop}
                                                                                 p={p('N026', 0)}
                                                                                 q={out(S('N028'))}
-                                                                                s={0.78 - 0.3 * drop}
+                                                                                s={1}
                                                                                 qMark={1 - drop}
                                                                                 okMark={drop}
                                                                         />
                                                                         <PauseCard top f={f} from={E('N026') - 6} to={H('N026') + 4} q="London draft in ₹: foreign exchange?" timerFrom={E('N026')} timerFrames={by.N026.hold} />
 
 
+
+
                                                                         {/* N028: foreign currency vs foreign exchange */}
                                                                         <Pop x={130} y={330} p={after(S('N028'))} q={out(S('N029'))}>
                                                                                 <div style={{display: 'flex', flexDirection: 'column', gap: 18}}>
-                                                                                        <div style={{width: 240, height: 100, background: '#E4EAD8', border: `4px solid ${P.ink}`, borderRadius: 10, display: 'flex', alignItems: 'center', justifyContent: 'center', fontFamily: FT.mono, fontWeight: 700, fontSize: 42}}>USD</div>
-                                                                                        <Tag2 size={42}>foreign currency</Tag2>
-                                                                                        <Hand size={56}>= the money itself</Hand>
+                                                                                        <div style={{width: 240, height: 100, background: '#E4EAD8', border: `4px solid ${P.ink}`, borderRadius: 10, display: 'flex', alignItems: 'center', justifyContent: 'center', fontFamily: FT.mono, fontWeight: 700, fontSize: 48}}>USD</div>
+                                                                                        <Tag2 size={48}>foreign currency</Tag2>
+                                                                                        <Hand size={82}>= the money itself</Hand>
                                                                                 </div>
                                                                         </Pop>
                                                                         <Pop x={1060} y={320} p={p('N028', 2)} q={out(S('N029'))}>
-                                                                                <Tag2 size={42} bg="#FFF4C9">foreign exchange = money + 3 pockets</Tag2>
+                                                                                <Tag2 size={48} bg="#D4AF37">foreign exchange = money + 3 pockets</Tag2>
                                                                         </Pop>
+
+
 
 
                                                                         {/* N026 & N027 extra beat pills */}
                                                                         <Pop x={130} y={420} p={ap(f, at('N026', 'london', 0.5), 14)} q={out(S('N027'))}>
-                                                                                <Tag2 size={42} bg="#FFF4C9">London draft · payable in ₹?</Tag2>
+                                                                                <Tag2 size={48} bg="#D4AF37">London draft · payable in ₹?</Tag2>
                                                                         </Pop>
                                                                         <Pop x={130} y={420} p={ap(f, at('N027', 'outside', 0.5), 14)} q={out(S('N028'))}>
-                                                                                <Tag2 size={42} bg="#E6F5EC" border={P.ok} color={P.ok}>✓ drawn abroad → Pocket 3</Tag2>
+                                                                                <Tag2 size={48} bg="#123B34" border={P.ok} color={P.ok}>✓ drawn abroad → Pocket 3</Tag2>
                                                                         </Pop>
                                                                         {/* N029: margin notebook gets the three short pocket names synced to exact words */}
                                                                         <MarginNotebook
@@ -1375,10 +1901,12 @@ export const A00c: React.FC = () => {
                                                                                         {text: '3. Drawn abroad, ₹ pay', p: ap(f, at('N029', 'three', 0.5), 14)},
                                                                                 ]}
                                                                         />
-                                                                </>
+                                                                </Camera>
                                                         );
                                                 }}
                                         </Scene>
+
+
 
 
                                         {/* SCENE 6 · Chapter 1 Check & Map Node 1 (N036–N042) */}
@@ -1389,13 +1917,13 @@ export const A00c: React.FC = () => {
                                                                 <>
                                                                         <Pop x={180} y={300} p={p('N036', 0)} q={out(S('N042'))}>
                                                                                 <div style={{width: 1560, display: 'flex', flexDirection: 'column', gap: 20}}>
-                                                                                        <Tag2 size={40} color="#fff" bg={P.ink}>CHECK · POCKETS</Tag2>
+                                                                                        <Tag2 size={48} color={P.qInk} bg={P.gold}>CHECK · POCKETS</Tag2>
                                                                                         <CheckRow num="Q1" q="Indian exporter's USD deposit — forex? Which pocket?" ans="✓ pocket 1 · balances" p={p('N036', 1)} ansP={p('N037', 0)} glow={glowOf(f, ['which', 'pocket'], S('N036'), E('N036'))} />
                                                                                         <CheckRow num="Q2" q="₹ draft issued in Chennai, payable in Mumbai — forex?" ans="✗ not forex" ok={false} p={p('N038', 0)} ansP={p('N039', 0)} glow={glowOf(f, ['compare', 'london', 'rupees'], S('N039'), E('N039'))} />
                                                                                         <CheckRow num="Q3" q="Under FEMA, is a USD cheque foreign currency?" ans="✓ both (note & cheque)" p={p('N040', 1)} ansP={p('N041', 0)} glow={glowOf(f, ['narrower', 'notes'], S('N041'), E('N041'))} />
                                                                                         <div style={{opacity: p('N041', 1), marginTop: 4, display: 'flex', gap: 18, alignItems: 'center'}}>
-                                                                                                <Tag2 size={40} glow={glowOf(f, ['currency', 'cheques'], S('N041'), E('N041'))}>s. 2(h) currency: notes · cheques · drafts · TCs · LCs · bills · cards</Tag2>
-                                                                                                <div style={{opacity: ap(f, at('N041', 'narrower', 0.5), 14)}}><Tag2 size={40} bg="#FFF4C9">currency notes = notes & coins</Tag2></div>
+                                                                                                <Tag2 size={48} glow={glowOf(f, ['currency', 'cheques'], S('N041'), E('N041'))}>s. 2(h) currency: notes · cheques · drafts · TCs · LCs · bills · cards</Tag2>
+                                                                                                <div style={{opacity: ap(f, at('N041', 'narrower', 0.5), 14)}}><Tag2 size={48} bg="#D4AF37">currency notes = notes & coins</Tag2></div>
                                                                                         </div>
                                                                                 </div>
                                                                         </Pop>
@@ -1404,8 +1932,8 @@ export const A00c: React.FC = () => {
                                                                         <PauseCard top f={f} from={E('N040') - 6} to={H('N040') + 4} q="Is a USD cheque foreign currency?" timerFrom={E('N040')} timerFrames={by.N040.hold} />
                                                                         <Full o={mapO}>
                                                                                 <GrowMap {...MAP} shown={1} newFrom={0} p={tw(f, S('N042'), E('N042') - 12)} lit={0} />
-                                                                                <div style={{position: 'absolute', left: 140, top: 86}}><Tag2 size={42} color="#fff" bg={P.ok} border={P.ok}>✓ chapter 1</Tag2></div>
-                                                                                <div style={{position: 'absolute', left: 140, top: 162, opacity: ap(f, at('N042', 'foreign', 0.5), 14)}}><Tag2 size={40} bg="#FFF4C9">foreign money + 3 pockets</Tag2></div>
+                                                                                <div style={{position: 'absolute', left: 140, top: 86}}><Tag2 size={48} color={P.qInk} bg={P.ok} border={P.ok}>✓ chapter 1</Tag2></div>
+                                                                                <div style={{position: 'absolute', left: 140, top: 162, opacity: ap(f, at('N042', 'foreign', 0.5), 14)}}><Tag2 size={48} bg="#D4AF37">foreign money + 3 pockets</Tag2></div>
                                                                         </Full>
                                                                 </>
                                                         );
@@ -1413,8 +1941,12 @@ export const A00c: React.FC = () => {
                                         </Scene>
 
 
+
+
                                         {/* ================ CHAPTER 2 · The price, the market and its players ================ */}
                                         <ChapterStrip f={f} from={W0('N033')} n={2} title="The price, the market and its players" />
+
+
 
 
                                         {/* SCENE 7 · Price, Direct Quote & Importer/Exporter (N033–N035) */}
@@ -1426,31 +1958,33 @@ export const A00c: React.FC = () => {
                                                                 <>
                                                                         {/* N033–N033a: price tag & direct quote */}
                                                                         <Pop x={960} y={215} p={ap(f, at('N033', 'price', 0.5, 2), 14)} q={q1Out} center>
-                                                                                <Tag2 size={42} bg="#FFF4C9" glow={glowOf(f, ['price', 'currency'], S('N033'), E('N033'))}>exchange rate = price of 1 currency in another</Tag2>
+                                                                                <Tag2 size={48} bg="#D4AF37" glow={glowOf(f, ['price', 'currency'], S('N033'), E('N033'))}>exchange rate = price of 1 currency in another</Tag2>
                                                                         </Pop>
                                                                         <Pop x={960} y={310} p={p('N033', 0)} q={q1Out} center>
                                                                                 <PriceTag text="₹ per 1 USD" sub="the price of one currency in another" />
                                                                         </Pop>
                                                                         <Pop x={960} y={495} p={p('N033a', 0)} q={q1Out} center>
-                                                                                <InfoCard w={920} size={40} glow={glowOf(f, ['direct', 'other'], S('N033a'), E('N033a'))}>
+                                                                                <InfoCard w={920} size={48} glow={glowOf(f, ['direct', 'other'], S('N033a'), E('N033a'))}>
                                                                                         <b>Direct quote:</b> ₹ for 1 unit of foreign currency (India)
-                                                                                        <div style={{opacity: ap(f, at('N033a', 'other', 0.5), 16), fontSize: 42, color: P.ink, marginTop: 10}}>
+                                                                                        <div style={{opacity: ap(f, at('N033a', 'other', 0.5), 16), fontSize: 48, color: P.ink, marginTop: 10}}>
                                                                                                 Indirect quote: $ for 1 rupee
                                                                                         </div>
                                                                                 </InfoCard>
                                                                         </Pop>
 
 
+
+
                                                                         {/* N101–N102: ₹80 -> ₹85, stronger or weaker? */}
                                                                         <Pop x={260} y={360} p={after(S('N101'))} q={q2Out}>
                                                                                 <div style={{display: 'flex', alignItems: 'center', gap: 28}}>
-                                                                                        <Tag2 size={46}>₹80 per $</Tag2>
+                                                                                        <Tag2 size={48}>₹80 per $</Tag2>
                                                                                         <span style={{fontFamily: FT.sans, fontWeight: 700, fontSize: 54, opacity: ap(f, at('N101', 'more', 0.5), 14)}}>→</span>
-                                                                                        <div style={{opacity: ap(f, at('N101', 'more', 0.5), 14)}}><Tag2 size={46} bg="#FFF4C9">₹85 per $</Tag2></div>
+                                                                                        <div style={{opacity: ap(f, at('N101', 'more', 0.5), 14)}}><Tag2 size={48} bg="#D4AF37">₹85 per $</Tag2></div>
                                                                                 </div>
                                                                         </Pop>
                                                                         <Pop x={260} y={500} p={p('N102', 0)} q={q2Out}>
-                                                                                <InfoCard w={880} size={42}>
+                                                                                <InfoCard w={880} size={48}>
                                                                                         85.20 → 85.65 · more ₹ per $ ={' '}
                                                                                         <span style={{position: 'relative', display: 'inline-block', color: P.risk}}>
                                                                                                 weaker ₹
@@ -1462,18 +1996,22 @@ export const A00c: React.FC = () => {
                                                                         <PauseCard top f={f} from={E('N101') - 6} to={H('N101') + 4} q="More ₹ per $: stronger or weaker?" timerFrom={E('N101')} timerFrames={by.N101.hold} />
 
 
+
+
                                                                         {/* N034–N035: importer vs exporter */}
                                                                         <Fig x={480} y={360} s={1.2} color="#8FA4B4" o={after(S('N034'))} label="importer" />
-                                                                        <Pop x={260} y={650} p={ap(f, at('N034', 'dollars', 0.5), 14)} q={out(S('N035'))}><Tag2 size={42}>bill to pay in USD</Tag2></Pop>
-                                                                        <Pop x={660} y={650} p={ap(f, at('N034', 'strong', 0.5), 14)} q={out(E('N034') - 6)}><Tag2 size={42} bg="#FFF4C9">strong ₹ or weak ₹?</Tag2></Pop>
-                                                                        <Pop x={240} y={650} p={after(S('N035'))}><Tag2 size={44} bg="#FFF4C9">pays $ · wants strong ₹</Tag2></Pop>
+                                                                        <Pop x={260} y={650} p={ap(f, at('N034', 'dollars', 0.5), 14)} q={out(S('N035'))}><Tag2 size={48}>bill to pay in USD</Tag2></Pop>
+                                                                        <Pop x={660} y={650} p={ap(f, at('N034', 'strong', 0.5), 14)} q={out(E('N034') - 6)}><Tag2 size={48} bg="#D4AF37">strong ₹ or weak ₹?</Tag2></Pop>
+                                                                        <Pop x={240} y={650} p={after(S('N035'))}><Tag2 size={48} bg="#D4AF37">pays $ · wants strong ₹</Tag2></Pop>
                                                                         <Fig x={1420} y={360} s={1.2} color="#B8A27A" o={p('N035', 2)} label="exporter" />
-                                                                        <Pop x={1180} y={650} p={p('N035', 2)}><Tag2 size={44} bg="#FFF4C9">gets $ · likes weak ₹</Tag2></Pop>
+                                                                        <Pop x={1180} y={650} p={p('N035', 2)}><Tag2 size={48} bg="#D4AF37">gets $ · likes weak ₹</Tag2></Pop>
                                                                         <PauseCard top f={f} from={E('N034') - 6} to={H('N034') + 4} q="Importer pays $: strong or weak ₹?" timerFrom={E('N034')} timerFrames={by.N034.hold} />
                                                                 </>
                                                         );
                                                 }}
                                         </Scene>
+
+
 
 
                                         {/* SCENE 8 · OTC Market, World Strip & India Hours (N044–N048) */}
@@ -1492,9 +2030,11 @@ export const A00c: React.FC = () => {
                                                                                                 {[0, 1, 2].map((i) => <rect key={i} x={110 + i * 80} y={180} width={40} height={180} fill="none" stroke={P.ink} strokeWidth={4} strokeDasharray="10 10" />)}
                                                                                         </svg>
                                                                                         <Cross x={50} y={50} w={280} h={280} p={p('N044', 2, 22)} />
-                                                                                        <div style={{textAlign: 'center'}}><Hand size={58}>a forex exchange building?</Hand></div>
+                                                                                        <div style={{textAlign: 'center'}}><Hand size={82}>a forex building?</Hand></div>
                                                                                 </div>
                                                                         </Pop>
+
+
 
 
                                                                         {/* N045: dealer screens + not this branch counter */}
@@ -1503,7 +2043,7 @@ export const A00c: React.FC = () => {
                                                                                         <Counter x={0} y={0} s={0.28} board="" />
                                                                                         <Cross x={10} y={10} w={260} h={190} p={p('N045', 3, 22)} />
                                                                                 </div>
-                                                                                <Tag2 size={42} color={P.risk} border={P.risk}>not this counter</Tag2>
+                                                                                <Tag2 size={48} color={P.risk} border={P.risk}>not this counter</Tag2>
                                                                         </Pop>
                                                                         <Pop x={660} y={250} p={after(S('N045'))} q={otcOut}>
                                                                                 <svg width={1040} height={500} viewBox="0 0 1000 520">
@@ -1516,13 +2056,15 @@ export const A00c: React.FC = () => {
                                                                                         ))}
                                                                                         {[[120, 80, 'bank'], [560, 40, 'bank'], [800, 250, 'dealer'], [300, 320, 'bank'], [620, 400, 'dealer']].map(([x, y, t], i) => (
                                                                                                 <g key={i} transform={`translate(${x},${y})`}>
-                                                                                                        <rect width={180} height={110} rx={10} fill="#fff" stroke={P.ink} strokeWidth={4} />
+                                                                                                        <rect width={180} height={110} rx={10} fill="#16264A" stroke={P.ink} strokeWidth={4} />
                                                                                                         <rect x={14} y={14} width={152} height={56} rx={4} fill="#DDE7EA" />
-                                                                                                        <text x={90} y={98} textAnchor="middle" style={{fontFamily: FT.sans, fontWeight: 700, fontSize: 40, fill: P.ink}}>{t as string}</text>
+                                                                                                        <text x={90} y={98} textAnchor="middle" style={{fontFamily: FT.sans, fontWeight: 700, fontSize: 48, fill: P.ink}}>{t as string}</text>
                                                                                                 </g>
                                                                                         ))}
                                                                                 </svg>
                                                                         </Pop>
+
+
 
 
                                                                         {/* N047–N048: world strip + Mumbai hours card */}
@@ -1531,10 +2073,10 @@ export const A00c: React.FC = () => {
                                                                                 o={after(S('N047'))}
                                                                                 lit={lit}
                                                                                 sun={tw(f, sk('N047', 1) - 4, sk('N047', 2), (x) => x)}
-                                                                                glow={CENTRES.map((cc) => (cc.n === 'Mumbai' ? glowOf(f, ['india'], S('N048'), E('N048')) : 0))}
+                                                                                glow={glowOf(f, ['india'], S('N048'), E('N048'))}
                                                                         />
                                                                         <Pop x={960} y={590} p={p('N048', 0)} center>
-                                                                                <InfoCard title="INDIA · NORMAL HOURS" w={980} size={42}>
+                                                                                <InfoCard title="INDIA · NORMAL HOURS" w={980} size={48}>
                                                                                         9 a.m. to 5 p.m. IST · Mon–Fri · FEDAI Rule 1.1
                                                                                 </InfoCard>
                                                                         </Pop>
@@ -1542,6 +2084,8 @@ export const A00c: React.FC = () => {
                                                         );
                                                 }}
                                         </Scene>
+
+
 
 
                                         {/* SCENE 9 · Players, 5 Motives & Hedging vs Speculation (N049–N055) */}
@@ -1566,26 +2110,30 @@ export const A00c: React.FC = () => {
                                                         return (
                                                                 <>
                                                                         {/* N049: 6 players revealed one by one */}
-                                                                        <Pop x={160} y={200} p={p('N049', 0)} q={listOut}><Tag2 size={40} color={P.ink} border={P.soft} glow={glowOf(f, ['who', 'six'], S('N049'), E('N049'))}>WHO TRADES (6 PLAYERS)</Tag2></Pop>
+                                                                        <Pop x={160} y={200} p={p('N049', 0)} q={listOut}><Tag2 size={48} color={P.ink} border={P.soft} glow={glowOf(f, ['who', 'six'], S('N049'), E('N049'))}>WHO TRADES (6 PLAYERS)</Tag2></Pop>
                                                                         {players.map(([t, tf], i) => (
                                                                                 <Pop key={t} x={160 + (i % 3) * 540} y={280 + Math.floor(i / 3) * 110} p={ap(f, tf, 14)} q={listOut}>
-                                                                                        <Tag2 size={44}>{t}</Tag2>
+                                                                                        <Tag2 size={48}>{t}</Tag2>
                                                                                 </Pop>
                                                                         ))}
+
+
 
 
                                                                         {/* N052: 5 motives revealed one by one as spoken (fixes 08:56.1 freeze) */}
-                                                                        <Pop x={160} y={540} p={p('N052', 0)} q={listOut}><Tag2 size={40} color={P.ink} border={P.soft}>WHY THEY TRADE (5 MOTIVES)</Tag2></Pop>
+                                                                        <Pop x={160} y={540} p={p('N052', 0)} q={listOut}><Tag2 size={48} color={P.ink} border={P.soft}>WHY THEY TRADE (5 MOTIVES)</Tag2></Pop>
                                                                         {motives.map(([t, tf, gk], i) => (
                                                                                 <Pop key={t} x={160 + i * 330} y={625} p={ap(f, tf, 14)} q={listOut}>
-                                                                                        <Tag2 size={44} bg={i >= 2 ? '#FFF4C9' : '#fff'} glow={glowOf(f, [gk], sk('N052', 6), E('N052'))}>{t}</Tag2>
+                                                                                        <Tag2 size={48} bg={i >= 2 ? P.q : P.card} glow={glowOf(f, [gk], sk('N052', 6), E('N052'))}>{t}</Tag2>
                                                                                 </Pop>
                                                                         ))}
+
+
 
 
                                                                         {/* N053–N055: hedging vs speculation + pause drill */}
                                                                         <Pop x={180} y={320} p={after(S('N053'))}>
-                                                                                <InfoCard title="HEDGING" w={720} size={42} glow={glowOf(f, ['hedging'], S('N055'), E('N055'))}>
+                                                                                <InfoCard title="HEDGING" w={720} size={48} glow={glowOf(f, ['hedging'], S('N055'), E('N055'))}>
                                                                                         <div style={{display: 'flex', alignItems: 'center', gap: 24}}>
                                                                                                 <UmbrellaIcon glow={glowOf(f, ['hedging'], S('N055'), E('N055'))} />
                                                                                                 <div>
@@ -1599,12 +2147,12 @@ export const A00c: React.FC = () => {
                                                                                 </InfoCard>
                                                                         </Pop>
                                                                         <Pop x={1020} y={320} p={p('N053', 2)}>
-                                                                                <InfoCard title="SPECULATION" w={720} size={42}>
+                                                                                <InfoCard title="SPECULATION" w={720} size={48}>
                                                                                         speculation = bet on a move
                                                                                 </InfoCard>
                                                                         </Pop>
                                                                         <Pop x={960} y={580} p={p('N054', 0)} center>
-                                                                                <InfoCard w={1020} size={40} tone={f >= S('N055') ? 'ok' : 'plain'} glow={glowOf(f, ['fixes', 'hedging', 'speculation'], S('N054'), E('N054'))}>
+                                                                                <InfoCard w={1020} size={48} tone={f >= S('N055') ? 'ok' : 'plain'} glow={glowOf(f, ['fixes', 'hedging', 'speculation'], S('N054'), E('N054'))}>
                                                                                         pay $ in 3 months ·{' '}
                                                                                         <span style={{opacity: ap(f, at('N054', 'fixes', 0.5), 14)}}>rate fixed today</span>
                                                                                         {f >= S('N055') ? <span style={{color: P.ok, marginLeft: 28, opacity: p('N055', 0)}}>✓ hedging</span> : null}
@@ -1615,6 +2163,8 @@ export const A00c: React.FC = () => {
                                                         );
                                                 }}
                                         </Scene>
+
+
 
 
                                         {/* SCENE 10 · Arbitrage, Two Floors, Check & Map Node 2 (N056–N063) */}
@@ -1631,11 +2181,11 @@ export const A00c: React.FC = () => {
                                                                                 <Pop x={150} y={200} p={p('N056', 0)}><InfoCard title="RULE CARD" tone="ink" w={460} size={48}>Arbitrage</InfoCard></Pop>
                                                                                 <Pop x={150} y={390} p={ap(f, at('N056', 'buying', 0.5), 16)}>
                                                                                         <div style={{display: 'flex', alignItems: 'center', gap: 22}}>
-                                                                                                <InfoCard title="CENTRE A" w={290} size={44}>{(85.2 + 0.05 * close).toFixed(2)}</InfoCard>
+                                                                                                <InfoCard title="CENTRE A" w={290} size={48}>{(85.2 + 0.05 * close).toFixed(2)}</InfoCard>
                                                                                                 <svg width={150} height={56}><path d="M10 28 H124" stroke={P.ink} strokeWidth={7} /><path d="M114 10 L144 28 L114 46 Z" fill={P.ink} /></svg>
-                                                                                                <InfoCard title="CENTRE B" w={290} size={44}>{(85.3 - 0.05 * close).toFixed(2)}</InfoCard>
+                                                                                                <InfoCard title="CENTRE B" w={290} size={48}>{(85.3 - 0.05 * close).toFixed(2)}</InfoCard>
                                                                                         </div>
-                                                                                        <div style={{marginTop: 18, opacity: ap(f, at('N057', 'two', 0.5), 14)}}><Tag2 size={42} glow={glowOf(f, ['two', 'cheap'], S('N057'), E('N057'))}>simple: 2 (centres or currencies)</Tag2></div>
+                                                                                        <div style={{marginTop: 18, opacity: ap(f, at('N057', 'two', 0.5), 14)}}><Tag2 size={48} glow={glowOf(f, ['two', 'cheap'], S('N057'), E('N057'))}>simple: 2 (centres or currencies)</Tag2></div>
                                                                                 </Pop>
                                                                                 <Pop x={1180} y={240} p={p('N057', 2)}>
                                                                                         <svg width={500} height={390} viewBox="0 0 520 420">
@@ -1647,31 +2197,35 @@ export const A00c: React.FC = () => {
                                                                                                         </g>
                                                                                                 ))}
                                                                                         </svg>
-                                                                                        <Tag2 size={42}>compound: 3 or more</Tag2>
+                                                                                        <Tag2 size={48}>compound: 3 or more</Tag2>
                                                                                 </Pop>
-                                                                                <Pop x={150} y={710} p={p('N057', 3)}><Tag2 size={42} bg="#FFF4C9">gap closes → prices stay close</Tag2></Pop>
+                                                                                <Pop x={150} y={710} p={p('N057', 3)}><Tag2 size={48} bg="#D4AF37">gap closes → prices stay close</Tag2></Pop>
                                                                         </div>
+
+
 
 
                                                                         {/* N058–N059: Two floors */}
                                                                         <Pop x={260} y={240} p={after(S('N058'))} q={tierOut}>
-                                                                                <InfoCard title="UPPER TIER · WHOLESALE" w={1400} size={46}>interbank · bank ↔ bank · wholesale</InfoCard>
+                                                                                <InfoCard title="UPPER TIER · WHOLESALE" w={1400} size={48}>interbank · bank ↔ bank · wholesale</InfoCard>
                                                                         </Pop>
                                                                         <Pop x={260} y={530} p={p('N059', 0)} q={tierOut}>
-                                                                                <InfoCard title="LOWER TIER" w={1400} size={46}>merchant · bank ↔ any customer</InfoCard>
+                                                                                <InfoCard title="LOWER TIER" w={1400} size={48}>merchant · bank ↔ any customer</InfoCard>
                                                                         </Pop>
                                                                         <Pop x={820} y={425} p={p('N059', 2)} q={tierOut}>
                                                                                 <div style={{display: 'flex', alignItems: 'center', gap: 18}}>
                                                                                         <svg width={54} height={92}><path d="M27 0 V70" stroke={P.ink} strokeWidth={8} /><path d="M9 62 L27 90 L45 62 Z" fill={P.ink} /></svg>
-                                                                                        <Tag2 size={42} bg="#FFF4C9">+ margin → counter board</Tag2>
+                                                                                        <Tag2 size={48} bg="#D4AF37">+ margin → counter board</Tag2>
                                                                                 </div>
                                                                         </Pop>
+
+
 
 
                                                                         {/* N060–N062: 2-question check */}
                                                                         <Pop x={180} y={320} p={after(S('N060'))} q={out(S('N063'))}>
                                                                                 <div style={{width: 1560, display: 'flex', flexDirection: 'column', gap: 26}}>
-                                                                                        <Tag2 size={40} color="#fff" bg={P.ink}>CHECK · 2 QUESTIONS</Tag2>
+                                                                                        <Tag2 size={48} color={P.qInk} bg={P.gold}>CHECK · 2 QUESTIONS</Tag2>
                                                                                         <CheckRow num="Q1" q="₹ → $ → € → ₹ for a profit: simple or compound?" ans="✓ compound" p={p('N060', 1)} ansP={p('N061', 0)} />
                                                                                         <CheckRow num="Q2" q="Your branch sells $ to a student: interbank or merchant?" ans="✓ merchant" p={p('N061', 2)} ansP={p('N062', 0)} glow={glowOf(f, ['interbank', 'merchant'], S('N061'), E('N061'))} />
                                                                                 </div>
@@ -1680,15 +2234,17 @@ export const A00c: React.FC = () => {
                                                                         <PauseCard top f={f} from={E('N061') - 6} to={H('N061') + 4} q="Branch sells $ to student: which floor?" timerFrom={E('N061')} timerFrames={by.N061.hold} />
 
 
+
+
                                                                         {/* N063: pulse "+ margin" then map node 2 */}
                                                                         <Pop x={960} y={390} p={after(S('N063'))} q={1 - mapO} center>
-                                                                                <InfoCard tone="ink" w={1180} size={46} glow={glowOf(f, ['margin', 'interbank'], S('N063'), E('N063'))}>
+                                                                                <InfoCard tone="ink" w={1180} size={48} glow={glowOf(f, ['margin', 'interbank'], S('N063'), E('N063'))}>
                                                                                         counter rate = interbank rate + margin
                                                                                 </InfoCard>
                                                                         </Pop>
                                                                         <Full o={mapO}>
                                                                                 <GrowMap {...MAP} shown={2} newFrom={1} p={tw(f, sk('N063', 1), sk('N063', 1) + 40)} lit={1} />
-                                                                                <div style={{position: 'absolute', left: 140, top: 86}}><Tag2 size={42} color="#fff" bg={P.ok} border={P.ok}>✓ chapter 2</Tag2></div>
+                                                                                <div style={{position: 'absolute', left: 140, top: 86}}><Tag2 size={48} color={P.qInk} bg={P.ok} border={P.ok}>✓ chapter 2</Tag2></div>
                                                                         </Full>
                                                                 </>
                                                         );
@@ -1696,8 +2252,12 @@ export const A00c: React.FC = () => {
                                         </Scene>
 
 
+
+
                                         {/* ================ CHAPTER 3 · When the money moves ================ */}
                                         <ChapterStrip f={f} from={W0('N064')} n={3} title="When the money moves" />
+
+
 
 
                                         {/* SCENE 11 · Friday Exporter Story (N064–N067) */}
@@ -1705,25 +2265,27 @@ export const A00c: React.FC = () => {
                                                 {(f) => (
                                                         <>
                                                                 <Pop x={960} y={295} p={p('N064', 0)} q={out(S('N066'))} center>
-                                                                        <Tag2 size={40} bg="#FFF4C9">3 · When does the money actually move?</Tag2>
+                                                                        <Tag2 size={48} bg="#D4AF37">3 · When does the money actually move?</Tag2>
                                                                 </Pop>
                                                                 <div style={{opacity: after(S('N066'))}}><Counter x={100} y={295} s={0.72} board="SPOT" boardP={p('N066', 2)} boardGlow={glowOf(f, ['spot'], S('N066'), E('N066'))} /></div>
                                                                 <Fig x={1220} y={530} s={1.15} color="#B8A27A" o={p('N066', 2)} label="exporter" />
                                                                 <Pop x={980} y={310} p={p('N066', 1)}>
                                                                         <div style={{display: 'flex', gap: 18, alignItems: 'center'}}>
-                                                                                <Tag2 size={40} bg="#FFF4C9">Fri · spot deal</Tag2>
-                                                                                <div style={{opacity: ap(f, at('N067', 'salaries', 0.5), 14)}}><Tag2 size={44} glow={glowOf(f, ['monday'], S('N067'), E('N067'))}>Mon?</Tag2></div>
-                                                                                <div style={{opacity: ap(f, at('N067', 'tuesday', 0.5), 14)}}><Tag2 size={44} glow={glowOf(f, ['tuesday'], S('N067'), E('N067'))}>Tue?</Tag2></div>
+                                                                                <Tag2 size={48} bg="#D4AF37">Fri · spot deal</Tag2>
+                                                                                <div style={{opacity: ap(f, at('N067', 'salaries', 0.5), 14)}}><Tag2 size={48} glow={glowOf(f, ['monday'], S('N067'), E('N067'))}>Mon?</Tag2></div>
+                                                                                <div style={{opacity: ap(f, at('N067', 'tuesday', 0.5), 14)}}><Tag2 size={48} glow={glowOf(f, ['tuesday'], S('N067'), E('N067'))}>Tue?</Tag2></div>
                                                                         </div>
                                                                 </Pop>
                                                                 <Speech x={1020} y={400} w={660} p={p('N067', 0)} tail="left">
                                                                         When do the rupees reach me?
-                                                                        <div style={{fontSize: 44, marginTop: 6, opacity: ap(f, at('N067', 'salaries', 0.5), 14)}}>I pay salaries on Monday!</div>
+                                                                        <div style={{fontSize: 48, marginTop: 6, opacity: ap(f, at('N067', 'salaries', 0.5), 14)}}>I pay salaries on Monday!</div>
                                                                 </Speech>
                                                                 <PauseCard top f={f} from={E('N067') - 6} to={H('N067') + 4} q="Friday spot deal: Monday or Tuesday?" timerFrom={E('N067')} timerFrames={by.N067.hold} />
                                                         </>
                                                 )}
                                         </Scene>
+
+
 
 
                                         {/* SCENE 12 · Value Dates Timeline, Monday Spot & Notebook (N068–N075a) */}
@@ -1738,20 +2300,22 @@ export const A00c: React.FC = () => {
                                                                         <Pop x={160} y={295} p={p('N069', 0)} q={fwdOut}>
                                                                                 <div style={{display: 'flex', alignItems: 'center', gap: 28}}>
                                                                                         <div style={{position: 'relative', display: 'inline-block', padding: '4px 14px'}}>
-                                                                                                <span style={{fontFamily: FT.sans, fontWeight: 700, fontSize: 44}}>value date</span>
+                                                                                                <span style={{fontFamily: FT.sans, fontWeight: 700, fontSize: 48}}>value date</span>
                                                                                                 <StrokeMark kind="box" x={0} y={0} w={214} h={56} p={p('N069', 0, 20)} />
                                                                                         </div>
-                                                                                        <span style={{fontFamily: FT.sans, fontWeight: 700, fontSize: 44, color: P.ink}}>= money changes hands</span>
+                                                                                        <span style={{fontFamily: FT.sans, fontWeight: 700, fontSize: 48, color: P.ink}}>= money changes hands</span>
                                                                                         <div style={{opacity: p('N070', 0)}}>
-                                                                                                <Tag2 size={40} bg="#FFF4C9" color={P.ink} border={P.ink} glow={glowOf(f, ['fedai', 'body', 'dealers', 'rules'], S('N070'), E('N070'))}>FEDAI · banks' association · forex rules</Tag2>
+                                                                                                <Tag2 size={48} bg="#D4AF37" color={P.ink} border={P.ink} glow={glowOf(f, ['fedai', 'body', 'dealers', 'rules'], S('N070'), E('N070'))}>FEDAI · banks' association · forex rules</Tag2>
                                                                                         </div>
                                                                                 </div>
                                                                         </Pop>
 
 
+
+
                                                                         {/* N068 preview banner (fixes 11:39.7 freeze) */}
                                                                         <Pop x={160} y={295} p={p('N068', 0)} q={out(S('N069'))}>
-                                                                                <Tag2 size={42} bg="#FFF4C9">4 words: each names the day the money moves</Tag2>
+                                                                                <Tag2 size={48} bg="#D4AF37">4 words: each names the day the money moves</Tag2>
                                                                         </Pop>
                                                                         {/* Compact 40px progress pills + ONE big centered spotlight card for the active value date */}
                                                                         {(() => {
@@ -1766,22 +2330,32 @@ export const A00c: React.FC = () => {
                                                                                         <>
                                                                                                 <div style={{position: 'absolute', left: 160, top: 378, display: 'flex', gap: 18, opacity: fwdOut}}>
                                                                                                         {rungs.map((r, i) => (
-                                                                                                                <div key={r.k} style={{padding: '10px 24px', borderRadius: 16, border: `4px solid ${P.ink}`, background: r.active || (i === 2 && f >= S('N072') && f < S('N075')) ? P.ink : r.glow > 0.15 ? '#FFF4C9' : '#fff', color: r.active || (i === 2 && f >= S('N072') && f < S('N075')) ? '#fff' : P.ink, opacity: r.active || r.glow > 0.15 ? 1 : Math.max(0.35 * r.intro, 0.35), fontFamily: FT.sans, fontWeight: 700, fontSize: 40, boxShadow: `5px 5px 0 rgba(31,42,55,0.12), 0 0 0 ${10 * r.glow}px rgba(242,179,61,${0.8 * r.glow})`}}>
+                                                                                                                <div key={r.k} style={{padding: '10px 24px', borderRadius: 16, border: `4px solid ${P.ink}`, background: r.active || (i === 2 && f >= S('N072') && f < S('N075')) ? P.gold : r.glow > 0.15 ? '#203764' : P.card, color: r.active || (i === 2 && f >= S('N072') && f < S('N075')) ? P.qInk : P.ink, opacity: r.active || r.glow > 0.15 ? 1 : Math.max(0.35 * r.intro, 0.35), fontFamily: FT.sans, fontWeight: 700, fontSize: 48, boxShadow: `5px 5px 0 rgba(31,42,55,0.12), 0 0 0 ${10 * r.glow}px rgba(242,179,61,${0.8 * r.glow})`}}>
                                                                                                                         {r.k} · {r.name.split(' ')[0]}
                                                                                                                 </div>
                                                                                                         ))}
                                                                                                 </div>
-                                                                                                {curRung && f < S('N075') ? (
-                                                                                                        <Pop x={960} y={485} p={1} q={out(S('N073'))} center>
-                                                                                                                <InfoCard title={`${curRung.k} · VALUE DATE`} tone={curRung.k === 'T+2' ? 'ink' : 'plain'} w={1060} size={58} glow={curRung.glow}>
-                                                                                                                        <div style={{fontSize: 64, fontWeight: 700}}>{curRung.name}</div>
-                                                                                                                        <div style={{fontSize: 48, marginTop: 10}}>{curRung.sub}</div>
-                                                                                                                </InfoCard>
-                                                                                                        </Pop>
-                                                                                                ) : null}
+                                                                                                {[
+                                                                                                         {k: 'T', name: 'CASH (ready)', sub: 'same day', a: S('N070'), b: S('N071'), tone: 'plain' as const, glow: rungs[0].glow},
+                                                                                                         {k: 'T+1', name: 'TOM', sub: 'next working day', a: S('N071'), b: S('N072'), tone: 'plain' as const, glow: rungs[1].glow},
+                                                                                                         {k: 'T+2', name: 'SPOT', sub: '2nd working day', a: S('N072'), b: S('N073'), tone: 'ink' as const, glow: rungs[2].glow},
+                                                                                                 ].map((card) => {
+                                                                                                         const op = envLocal(f, card.a - 6, card.b + 6, 14);
+                                                                                                         if (op <= 0.01) return null;
+                                                                                                         return (
+                                                                                                                 <div key={card.k} style={{position: 'absolute', left: 960, top: 520, transform: 'translate(-50%, 0)', opacity: op}}>
+                                                                                                                         <InfoCard title={`${card.k} · VALUE DATE`} tone={card.tone} w={1100} size={60} glow={card.glow}>
+                                                                                                                                 <div style={{fontSize: 72, fontWeight: 700, color: card.k === 'T+2' ? P.gold : P.ink}}>{card.name}</div>
+                                                                                                                                 <div style={{fontSize: 54, marginTop: 12, color: P.soft}}>{card.sub}</div>
+                                                                                                                         </InfoCard>
+                                                                                                                 </div>
+                                                                                                         );
+                                                                                                 })}
                                                                                         </>
                                                                                 );
                                                                         })()}
+
+
 
 
                                                                         {/* N073–N074: Monday deal spot drill */}
@@ -1796,9 +2370,11 @@ export const A00c: React.FC = () => {
                                                                         <PauseCard top f={f} from={E('N073') - 6} to={H('N073') + 4} q="Monday deal: spot is which day?" timerFrom={E('N073')} timerFrames={by.N073.hold} />
 
 
+
+
                                                                         {/* N076–N078: SPOT = TODAY? struck + default quote */}
                                                                         <Pop x={240} y={630} p={after(S('N076'))} q={trapOut}>
-                                                                                <InfoCard title="⚠ TRAP" tone="trap" w={720} size={42}>
+                                                                                <InfoCard title="⚠ TRAP" tone="trap" w={720} size={48}>
                                                                                         <span style={{position: 'relative', display: 'inline-block'}}>
                                                                                                 SPOT = TODAY?
                                                                                                 <StrokeMark kind="strike" x={-4} y={4} w={310} h={46} p={p('N076', 2, 20)} color={P.risk} strokeWidth={9} />
@@ -1807,21 +2383,25 @@ export const A00c: React.FC = () => {
                                                                                 </InfoCard>
                                                                         </Pop>
                                                                         <Pop x={1060} y={640} p={p('N078', 0)} q={trapOut}>
-                                                                                <Tag2 size={42} bg="#FFF4C9">default quote = spot</Tag2>
+                                                                                <Tag2 size={48} bg="#D4AF37">default quote = spot</Tag2>
                                                                         </Pop>
+
+
 
 
                                                                         {/* N075: Forward counted from spot — progressive line reveal */}
                                                                         <Pop x={960} y={620} p={after(S('N075'))} q={fwdOut} center>
-                                                                                <InfoCard w={1280} size={44}>
+                                                                                <InfoCard w={1280} size={48}>
                                                                                         <div>Forward: fixes price today, settles beyond spot</div>
-                                                                                        <div style={{opacity: ap(f, at('N075', 'counted', 0.5), 14), fontSize: 40, color: P.ink, marginTop: 6}}>counted from the spot date, not today</div>
+                                                                                        <div style={{opacity: ap(f, at('N075', 'counted', 0.5), 14), fontSize: 48, color: P.ink, marginTop: 6}}>counted from the spot date, not today</div>
                                                                                         <div style={{opacity: ap(f, at('N075', 'monday', 0.5), 14), marginTop: 6}}>
                                                                                                 Mon deal → spot Wed{' '}
                                                                                                 <span style={{opacity: ap(f, at('N075', 'month', 0.5), 14)}}>→ 1-month forward = 1 month after Wed</span>
                                                                                         </div>
                                                                                 </InfoCard>
                                                                         </Pop>
+
+
 
 
                                                                         {/* N075a: Margin notebook with the 4 lines synced to exact words */}
@@ -1840,6 +2420,8 @@ export const A00c: React.FC = () => {
                                                         );
                                                 }}
                                         </Scene>
+
+
 
 
                                         {/* SCENE 13 · Weekends, Saturday Rule & Spot Drills (N079–N092) */}
@@ -1862,22 +2444,24 @@ export const A00c: React.FC = () => {
                                                                                 ]}
                                                                         />
                                                                         <Pop x={960} y={530} p={p('N079a', 0)} q={out(S('N080'))} center>
-                                                                                <InfoCard title="SATURDAY RULE" tone="trap" w={1280} size={42}>
+                                                                                <InfoCard title="SATURDAY RULE" tone="trap" w={1280} size={48}>
                                                                                         Saturday · not a forex working day · a few individual deals only (FEDAI 1.2) · never in the count
                                                                                 </InfoCard>
                                                                         </Pop>
                                                                         <Pop x={960} y={560} p={after(S('N080'))} q={friOut} center>
                                                                                 <div style={{display: 'flex', gap: 36, alignItems: 'center'}}>
                                                                                         <div style={{position: 'relative'}}>
-                                                                                                <Tag2 size={44}>Mon?</Tag2>
+                                                                                                <Tag2 size={48}>Mon?</Tag2>
                                                                                                 <StrokeMark kind="strike" x={-4} y={4} w={155} h={58} p={p('N081', 0, 20)} color={P.risk} strokeWidth={9} />
                                                                                         </div>
-                                                                                        <Tag2 size={44} bg={f >= S('N081') ? '#E6F5EC' : '#fff'} border={f >= S('N081') ? P.ok : P.ink} color={f >= S('N081') ? P.ok : P.ink}>
+                                                                                        <Tag2 size={48} bg={f >= S('N081') ? P.ok : P.card} border={f >= S('N081') ? P.ok : P.cardEdge} color={f >= S('N081') ? P.qInk : P.ink}>
                                                                                                 {f >= S('N081') ? '✓ Tue · 2nd working day' : 'Tue?'}
                                                                                         </Tag2>
                                                                                 </div>
                                                                         </Pop>
                                                                         <PauseCard top f={f} from={E('N080') - 6} to={H('N080') + 4} q="Friday spot: Monday or Tuesday?" timerFrom={E('N080')} timerFrames={by.N080.hold} />
+
+
 
 
                                                                         {/* N082: Monday deal with Wednesday holiday */}
@@ -1890,6 +2474,8 @@ export const A00c: React.FC = () => {
                                                                                         {label: 'Thu', sub: 'SPOT = Thu', num: '2', spot: true},
                                                                                 ]}
                                                                         />
+
+
 
 
                                                                         {/* N083–N084: Thursday deal */}
@@ -1906,8 +2492,10 @@ export const A00c: React.FC = () => {
                                                                         <PauseCard top f={f} from={E('N083') - 6} to={H('N083') + 4} q="Thursday deal: spot is which day?" timerFrom={E('N083')} timerFrames={by.N083.hold} />
 
 
+
+
                                                                         {/* N089–N092: Harder one — Wednesday deal, Thursday holiday */}
-                                                                        <Pop x={360} y={310} p={after(S('N089'))}><Tag2 size={40} color="#fff" bg={P.ink} glow={glowOf(f, ['which', 'day'], S('N089'), E('N089'))}>A HARDER ONE · WED DEAL, THU HOLIDAY</Tag2></Pop>
+                                                                        <Pop x={360} y={310} p={after(S('N089'))}><Tag2 size={48} color={P.qInk} bg={P.gold} glow={glowOf(f, ['which', 'day'], S('N089'), E('N089'))}>A HARDER ONE · WED DEAL, THU HOLIDAY</Tag2></Pop>
                                                                         <WeekCal
                                                                                 x={250} y={400} p={after(S('N089'))}
                                                                                 days={[
@@ -1926,6 +2514,8 @@ export const A00c: React.FC = () => {
                                         </Scene>
 
 
+
+
                                         {/* SCENE 14 · Forward Holiday Rule & Map Node 3 (N085–N093) */}
                                         <Scene a={S('N085')} b={S('N094')}>
                                                 {(f) => {
@@ -1933,20 +2523,20 @@ export const A00c: React.FC = () => {
                                                         return (
                                                                 <>
                                                                         <Pop x={960} y={310} p={p('N085', 1)} q={1 - mapO} center>
-                                                                                <Tag2 size={42}>merchant forward contract · fixed delivery date on a holiday</Tag2>
+                                                                                <Tag2 size={48}>merchant forward contract · fixed delivery date on a holiday</Tag2>
                                                                         </Pop>
                                                                         <Pop x={160} y={410} p={p('N085', 3)} q={1 - mapO}>
-                                                                                <InfoCard title="KNOWN 3+ WORKING DAYS AHEAD" w={760} size={42}>
+                                                                                <InfoCard title="KNOWN 3+ WORKING DAYS AHEAD" w={760} size={48}>
                                                                                         ← known 3+ working days → working day before
                                                                                 </InfoCard>
                                                                         </Pop>
                                                                         <Pop x={1000} y={410} p={p('N086', 0)} q={1 - mapO}>
-                                                                                <InfoCard title="SUDDEN HOLIDAY" w={760} size={42}>
+                                                                                <InfoCard title="SUDDEN HOLIDAY" w={760} size={48}>
                                                                                         sudden → next working day · FEDAI 1.4, 5.2
                                                                                 </InfoCard>
                                                                         </Pop>
                                                                         <Pop x={960} y={620} p={p('N086', 1)} q={1 - mapO} center>
-                                                                                <InfoCard title="HOOK · FORWARD DELIVERY" tone="trap" w={1220} size={42} glow={Math.max(glowOf(f, ['holiday', 'month'], S('N087'), E('N087')), glowOf(f, ['early', 'sudden'], S('N093'), E('N093')))}>
+                                                                                <InfoCard title="HOOK · FORWARD DELIVERY" tone="trap" w={1220} size={48} glow={Math.max(glowOf(f, ['holiday', 'month'], S('N087'), E('N087')), glowOf(f, ['early', 'sudden'], S('N093'), E('N093')))}>
                                                                                         known 3+ working days ahead →{' '}
                                                                                         <span style={{position: 'relative', display: 'inline-block'}}>
                                                                                                 back
@@ -1956,21 +2546,21 @@ export const A00c: React.FC = () => {
                                                                                 </InfoCard>
                                                                         </Pop>
                                                                         <Pop x={960} y={770} p={ap(f, at('N087', 'forward', 0.5), 14)} q={out(S('N088'))} center>
-                                                                                <Tag2 size={42} bg="#FFF4C9">
+                                                                                <Tag2 size={48} bg="#D4AF37">
                                                                                         Example: forward due on a holiday
                                                                                         <span style={{opacity: ap(f, at('N087', 'announced', 0.5), 14)}}> · announced 1 month ago</span>
                                                                                 </Tag2>
                                                                         </Pop>
                                                                         <Pop x={960} y={770} p={ap(f, at('N093', 'working', 0.5), 14)} q={1 - mapO} center>
-                                                                                <Tag2 size={42} bg="#E6F5EC" border={P.ok} color={P.ok}>working days only · spot = 2nd · early ← · sudden →</Tag2>
+                                                                                <Tag2 size={48} bg="#123B34" border={P.ok} color={P.ok}>working days only · spot = 2nd · early ← · sudden →</Tag2>
                                                                         </Pop>
                                                                         <PauseCard top f={f} from={E('N087') - 6} to={H('N087') + 4} q="Holiday known a month ago: before or after?" timerFrom={E('N087')} timerFrames={by.N087.hold} />
                                                                         <Full o={mapO}>
                                                                                 <GrowMap {...MAP} shown={3} newFrom={2} p={tw(f, sk('N093', 1), E('N093') - 10)} lit={2} />
-                                                                                <div style={{position: 'absolute', left: 140, top: 86}}><Tag2 size={42} color="#fff" bg={P.ok} border={P.ok}>✓ chapter 3</Tag2></div>
+                                                                                <div style={{position: 'absolute', left: 140, top: 86}}><Tag2 size={48} color={P.qInk} bg={P.ok} border={P.ok}>✓ chapter 3</Tag2></div>
                                                                                 <div style={{position: 'absolute', left: 140, top: 162, display: 'flex', flexDirection: 'column', gap: 10}}>
-                                                                                        <div style={{opacity: ap(f, at('N093', 'spot', 0.5), 14)}}><Tag2 size={40} bg="#FFF4C9">spot = 2nd working day</Tag2></div>
-                                                                                        <div style={{opacity: ap(f, at('N093', 'sudden', 0.5), 14)}}><Tag2 size={40} bg="#E6F5EC" border={P.ok} color={P.ok}>early ← · sudden →</Tag2></div>
+                                                                                        <div style={{opacity: ap(f, at('N093', 'spot', 0.5), 14)}}><Tag2 size={48} bg="#D4AF37">spot = 2nd working day</Tag2></div>
+                                                                                        <div style={{opacity: ap(f, at('N093', 'sudden', 0.5), 14)}}><Tag2 size={48} bg="#123B34" border={P.ok} color={P.ok}>early ← · sudden →</Tag2></div>
                                                                                 </div>
                                                                         </Full>
                                                                 </>
@@ -1979,8 +2569,12 @@ export const A00c: React.FC = () => {
                                         </Scene>
 
 
+
+
                                         {/* ================ CHAPTER 4 · Why rates move ================ */}
                                         <ChapterStrip f={f} from={W0('N094')} n={4} title="Why rates move" />
+
+
 
 
                                         {/* SCENE 15 · See-Saw, BoP Ledger & 3 Factor Groups (N094–N109) */}
@@ -1993,12 +2587,12 @@ export const A00c: React.FC = () => {
                                                         const led = Math.min(tw(f, S('N103') - 6, S('N103') + 16), out(S('N106')));
                                                         const seesawO = p('N097', 0, 24) * (1 - 0.9 * led);
                                                         return (
-                                                                <>
+                                                                <Camera f={f} a={S('N107')} b={E('N107')} zoom={1.14} ox={'50%'} oy={'46%'}>
                                                                         <Pop x={960} y={320} p={p('N094', 0)} q={out(S('N097'))} center>
-                                                                                <Tag2 size={42} bg="#FFF4C9" glow={glowOf(f, ['why', 'dearer'], S('N094'), E('N094'))}>4 · Why does the rate itself change?</Tag2>
+                                                                                <Tag2 size={48} bg="#D4AF37" glow={glowOf(f, ['why', 'dearer'], S('N094'), E('N094'))}>4 · Why does the rate itself change?</Tag2>
                                                                         </Pop>
                                                                         <Receipt x={140} y={180} p={p('N094', 1)} q={out(S('N105'))} rate="85.65" when="today" s={0.68} />
-                                                                        <div style={{position: 'absolute', inset: 0, opacity: seesawO, transform: `translate(${240 * small}px, ${-140 * small}px) scale(${1 - 0.42 * small})`, transformOrigin: '360px 300px'}}>
+                                                                        <div style={{position: 'absolute', inset: 0, opacity: seesawO, transform: `translate(${240 * small}px, ${-140 * small}px) scale(1)`, transformOrigin: '360px 300px'}}>
                                                                                 <SeeSaw
                                                                                         x={360} y={290} tilt={tilt}
                                                                                         lp={ap(f, at('N097', 'side', 0.5), 16)} rp={ap(f, at('N098', 'side', 0.5), 16)}
@@ -2008,20 +2602,24 @@ export const A00c: React.FC = () => {
                                                                                         rightItems={['exporters', 'remittances', 'money coming in']}
                                                                                 />
                                                                         </div>
-                                                                        <Pop x={1320} y={190} p={p('N099', 1)} q={out(S('N100'))}><Tag2 size={44} color={P.risk} border={P.risk}>buyers &gt; sellers → ₹ weaker</Tag2></Pop>
-                                                                        <Pop x={1320} y={190} p={p('N100', 0)} q={out(S('N105'))}><Tag2 size={44} color={P.ok} border={P.ok}>sellers &gt; buyers → ₹ stronger</Tag2></Pop>
-                                                                        <Pop x={1320} y={280} p={p('N100', 2)} q={out(S('N105'))}><Tag2 size={42} bg="#FFF4C9">direction, not size</Tag2></Pop>
+                                                                        <Pop x={1320} y={190} p={p('N099', 1)} q={out(S('N100'))}><Tag2 size={48} color={P.risk} border={P.risk}>buyers &gt; sellers → ₹ weaker</Tag2></Pop>
+                                                                        <Pop x={1320} y={190} p={p('N100', 0)} q={out(S('N105'))}><Tag2 size={48} color={P.ok} border={P.ok}>sellers &gt; buyers → ₹ stronger</Tag2></Pop>
+                                                                        <Pop x={1320} y={280} p={p('N100', 2)} q={out(S('N105'))}><Tag2 size={48} bg="#D4AF37">direction, not size</Tag2></Pop>
+
+
 
 
                                                                         {/* N103–N104: Balance of Payments ledger + branch CA crossed */}
                                                                         <Ledger x={410} y={230} p={Math.min(p('N103', 1), out(S('N106')))} c1={p('N103', 2, 26)} c2={p('N104', 0, 26)} />
                                                                         <Pop x={720} y={620} p={Math.min(p('N104', 1), out(S('N106')))}>
                                                                                 <div style={{position: 'relative', display: 'inline-block'}}>
-                                                                                        <Tag2 size={44}>branch passbook · CA</Tag2>
+                                                                                        <Tag2 size={48}>branch passbook · CA</Tag2>
                                                                                         <Cross x={0} y={0} w={390} h={60} p={p('N104', 1, 22)} />
                                                                                 </div>
-                                                                                <Hand size={56} style={{marginTop: 8}}>not this current account!</Hand>
+                                                                                <Hand size={82} style={{marginTop: 8}}>not this account!</Hand>
                                                                         </Pop>
+
+
 
 
                                                                         {/* N105 & N106–N109: Top selector strip + ONE big centered spotlight card per factor group */}
@@ -2068,7 +2666,7 @@ export const A00c: React.FC = () => {
                                                                                         <>
                                                                                                 <div style={{position: 'absolute', left: 160, top: 315, display: 'flex', gap: 22, opacity: showFactors}}>
                                                                                                         {groups.map((g, i) => (
-                                                                                                                <div key={g.short} style={{padding: '12px 28px', borderRadius: 16, border: `4px solid ${P.ink}`, background: g.active ? P.ink : g.glow > 0.15 ? '#FFF4C9' : '#fff', color: g.active ? '#fff' : P.ink, opacity: g.active || activeIdx === -1 ? 1 : 0.4, fontFamily: FT.sans, fontWeight: 700, fontSize: 42, boxShadow: `5px 5px 0 rgba(31,42,55,0.12), 0 0 0 ${10 * g.glow}px rgba(242,179,61,${0.8 * g.glow})`}}>
+                                                                                                                <div key={g.short} style={{padding: '12px 28px', borderRadius: 16, border: `4px solid ${P.ink}`, background: g.active ? P.gold : g.glow > 0.15 ? '#203764' : P.card, color: g.active ? P.qInk : P.ink, opacity: g.active || activeIdx === -1 ? 1 : 0.4, fontFamily: FT.sans, fontWeight: 700, fontSize: 48, boxShadow: `5px 5px 0 rgba(31,42,55,0.12), 0 0 0 ${10 * g.glow}px rgba(242,179,61,${0.8 * g.glow})`}}>
                                                                                                                         {g.short}
                                                                                                                 </div>
                                                                                                         ))}
@@ -2078,7 +2676,7 @@ export const A00c: React.FC = () => {
                                                                                                                 <div style={{display: 'flex', alignItems: 'center', gap: 36}}>
                                                                                                                         <InfoCard title={groups[activeIdx].t} w={activeIdx === 1 && f >= at('N108', 'quiet', 0.5) - 6 ? 1080 : 1520} size={48} glow={groups[activeIdx].glow}>
                                                                                                                                 {groups[activeIdx].lines.map(([txt, op]) => (
-                                                                                                                                        <div key={txt} style={{fontFamily: FT.sans, fontWeight: 700, fontSize: 46, color: P.ink, marginTop: 12, opacity: op}}>{txt}</div>
+                                                                                                                                        <div key={txt} style={{fontFamily: FT.sans, fontWeight: 700, fontSize: 48, color: P.ink, marginTop: 12, opacity: op}}>{txt}</div>
                                                                                                                                 ))}
                                                                                                                         </InfoCard>
                                                                                                                         {activeIdx === 1 && f >= at('N108', 'quiet', 0.5) - 6 ? <ThinOrderBook p={ap(f, at('N108', 'quiet', 0.5), 16)} /> : null}
@@ -2088,10 +2686,12 @@ export const A00c: React.FC = () => {
                                                                                         </>
                                                                                 ) : null;
                                                                         })()}
-                                                                </>
+                                                                </Camera>
                                                         );
                                                 }}
                                         </Scene>
+
+
 
 
                                         {/* SCENE 16 · Inflation Trap (PPP) & 3 See-Saw Checks (N110–N122) */}
@@ -2109,10 +2709,12 @@ export const A00c: React.FC = () => {
                                                                                 <Thoughts f={f} a={sk('N110', 1) - 10} b={sk('N110', 2) - 6} left="inflation India > US → ₹ stronger" right="→ ₹ weaker" wrong="left" crossAt={sk('N111', 0)} />
                                                                                 <Tick x={1500} y={370} s={1.3} p={p('N111', 0, 20)} />
                                                                                 <Pop x={960} y={845} p={ap(f, at('N110', 'inflation', 0.5), 14)} q={clOut} center>
-                                                                                        <Tag2 size={42} bg="#FFF4C9">higher inflation in India → prices rise faster</Tag2>
+                                                                                        <Tag2 size={48} bg="#D4AF37">higher inflation in India → prices rise faster</Tag2>
                                                                                 </Pop>
                                                                         </AbsoluteFill>
                                                                         <PauseCard top f={f} from={E('N110') - 6} to={H('N110') + 4} q="Higher inflation in India: ₹ stronger or weaker?" timerFrom={E('N110')} timerFrames={by.N110.hold} />
+
+
 
 
                                                                         {/* N111–N112: two baskets & shrinking rupee coin */}
@@ -2124,7 +2726,7 @@ export const A00c: React.FC = () => {
                                                                                                                 <path d="M30 80 H270 L240 190 H60 Z" fill={P.box} stroke={P.ink} strokeWidth={4} />
                                                                                                                 <path d="M80 80 Q150 0 220 80" fill="none" stroke={P.ink} strokeWidth={5} />
                                                                                                         </svg>
-                                                                                                        <Tag2 size={44}>{n} · {Math.round(v as number)}</Tag2>
+                                                                                                        <Tag2 size={48}>{n} · {Math.round(v as number)}</Tag2>
                                                                                                 </div>
                                                                                         ))}
                                                                                 </div>
@@ -2138,14 +2740,16 @@ export const A00c: React.FC = () => {
                                                                                 <div style={{...sans(44, P.ink), marginTop: 14}}>each ₹ buys less → worth less vs $</div>
                                                                         </Pop>
                                                                         <Pop x={960} y={640} p={p('N112', 0)} q={baskOut} center>
-                                                                                <Tag2 size={44} bg="#FFF4C9" glow={glowOf(f, ['idea', 'purchasing'], S('N112'), E('N112'))}>Purchasing Power Parity (PPP) · idea only today</Tag2>
+                                                                                <Tag2 size={48} bg="#D4AF37" glow={glowOf(f, ['idea', 'purchasing'], S('N112'), E('N112'))}>Purchasing Power Parity (PPP) · idea only today</Tag2>
                                                                         </Pop>
+
+
 
 
                                                                         {/* N117–N118: Q1 see-saw */}
                                                                         <Pop x={220} y={310} p={after(S('N117'))} q={q1Out}>
                                                                                 <div style={{width: 1480, display: 'flex', flexDirection: 'column', gap: 20}}>
-                                                                                        <Tag2 size={40} color="#fff" bg={P.ink} glow={glowOf(f, ['which', 'strengthens'], S('N117'), E('N117'))}>SEE-SAW CHECK · WHICH STRENGTHENS THE ₹?</Tag2>
+                                                                                        <Tag2 size={48} color={P.qInk} bg={P.gold} glow={glowOf(f, ['which', 'strengthens'], S('N117'), E('N117'))}>SEE-SAW CHECK · WHICH STRENGTHENS THE ₹?</Tag2>
                                                                                         <CheckRow num="1" q="A bigger current account deficit" ans="✗ weakens" ok={false} p={p('N117', 2)} ansP={p('N118', 1)} />
                                                                                         <CheckRow num="2" q="Higher inflation in India than in the US" ans="✗ weakens" ok={false} p={p('N117', 3)} ansP={p('N118', 1)} />
                                                                                         <CheckRow num="3" q="More foreign investment coming in" ans="✓ strengthens" p={p('N117', 4)} ansP={p('N118', 0)} />
@@ -2154,10 +2758,12 @@ export const A00c: React.FC = () => {
                                                                         <PauseCard top f={f} from={E('N117') - 6} to={H('N117') + 4} q="Which of these strengthens the rupee?" timerFrom={E('N117')} timerFrames={by.N117.hold} />
 
 
+
+
                                                                         {/* N119–N120: Q2 twist */}
                                                                         <Pop x={220} y={310} p={after(S('N119'))} q={q2Out}>
                                                                                 <div style={{width: 1480, display: 'flex', flexDirection: 'column', gap: 20}}>
-                                                                                        <Tag2 size={40} color="#fff" bg={P.ink}>TWIST · WHICH DOES NOT MOVE USD/INR?</Tag2>
+                                                                                        <Tag2 size={48} color={P.qInk} bg={P.gold}>TWIST · WHICH DOES NOT MOVE USD/INR?</Tag2>
                                                                                         <CheckRow num="1" q="India's inflation" ans="moves USD/INR" ok={false} p={p('N119', 2)} ansP={p('N120', 1)} />
                                                                                         <CheckRow num="2" q="US interest rates" ans="moves USD/INR" ok={false} p={p('N119', 3)} ansP={p('N120', 1)} />
                                                                                         <CheckRow num="3" q="Japan's rainfall" ans="✓ not a factor" p={p('N119', 4)} ansP={p('N120', 0)} />
@@ -2166,15 +2772,17 @@ export const A00c: React.FC = () => {
                                                                         <PauseCard top f={f} from={E('N119') - 6} to={H('N119') + 4} q="Which does NOT move USD/INR?" timerFrom={E('N119')} timerFrames={by.N119.hold} />
 
 
+
+
                                                                         {/* N121–N122: Q3 factor group */}
                                                                         <Pop x={220} y={310} p={after(S('N121'))}>
                                                                                 <div style={{width: 1480, display: 'flex', flexDirection: 'column', gap: 24}}>
-                                                                                        <Tag2 size={40} color="#fff" bg={P.ink}>WHICH GROUP?</Tag2>
+                                                                                        <Tag2 size={48} color={P.qInk} bg={P.gold}>WHICH GROUP?</Tag2>
                                                                                         <CheckRow num="Q3" q="A government limit on how much money can flow out" ans="✓ technical" p={p('N121', 1)} ansP={p('N122', 0)} glow={glowOf(f, ['fundamental', 'technical', 'speculative'], S('N121'), E('N121'))} />
                                                                                         <div style={{display: 'flex', gap: 28, marginTop: 12}}>
-                                                                                                <Tag2 size={44}>fundamental (economy)</Tag2>
-                                                                                                <Tag2 size={44} glow={glowOf(f, ['technical', 'plumbing'], S('N122'), E('N122'))} bg={f >= S('N122') ? '#FFF4C9' : '#fff'}>technical (plumbing)</Tag2>
-                                                                                                <Tag2 size={44}>speculative (mood)</Tag2>
+                                                                                                <Tag2 size={48}>fundamental (economy)</Tag2>
+                                                                                                <Tag2 size={48} glow={glowOf(f, ['technical', 'plumbing'], S('N122'), E('N122'))} bg={f >= S('N122') ? P.q : P.card}>technical (plumbing)</Tag2>
+                                                                                                <Tag2 size={48}>speculative (mood)</Tag2>
                                                                                         </div>
                                                                                 </div>
                                                                         </Pop>
@@ -2183,6 +2791,8 @@ export const A00c: React.FC = () => {
                                                         );
                                                 }}
                                         </Scene>
+
+
 
 
                                         {/* SCENE 17 · Interest Rate Parity & Map Node 4 (N112a–N123) */}
@@ -2196,21 +2806,21 @@ export const A00c: React.FC = () => {
                                                                         {/* N112a–N112c: progressive intro, jars, 3 steps, key strip */}
                                                                         <div style={{opacity: parOut}}>
                                                                                 <Pop x={160} y={200} p={p('N112a', 0)} q={out(at('N112a', 'round', 0.5))}>
-                                                                                        <InfoCard title="INTEREST RATES & THE FORWARD RATE" w={1560} size={44}>
+                                                                                        <InfoCard title="INTEREST RATES & THE FORWARD RATE" w={1560} size={48}>
                                                                                                 <div style={{opacity: ap(f, at('N112a', 'later', 0.5), 14)}}>Interest rates also set the price for a later date (the forward rate)</div>
                                                                                                 <div style={{opacity: ap(f, at('N112a', 'short', 0.5), 14), marginTop: 12, color: P.ink}}>Short version: extra interest one currency pays is taken back in its forward rate</div>
                                                                                         </InfoCard>
                                                                                 </Pop>
                                                                                 <Pop x={160} y={200} p={ap(f, at('N112a', 'today', 0.5, 2), 14)}>
                                                                                         <div style={{display: 'flex', gap: 24, alignItems: 'center'}}>
-                                                                                                <Tag2 size={42}>today ₹85 | 1 year</Tag2>
-                                                                                                <div style={{opacity: ap(f, at('N112a', '7', 0.5), 14)}}><Tag2 size={42} bg="#FFF4C9">₹ 7%</Tag2></div>
-                                                                                                <div style={{opacity: ap(f, at('N112a', 'deposits', 0.5, 2), 14)}}><Tag2 size={42} bg="#DDE7EA">$ 4%</Tag2></div>
-                                                                                                <Tag2 size={40} color={P.ink} border={P.soft}>illustrative</Tag2>
+                                                                                                <Tag2 size={48}>today ₹85 | 1 year</Tag2>
+                                                                                                <div style={{opacity: ap(f, at('N112a', '7', 0.5), 14)}}><Tag2 size={48} bg="#D4AF37">₹ 7%</Tag2></div>
+                                                                                                <div style={{opacity: ap(f, at('N112a', 'deposits', 0.5, 2), 14)}}><Tag2 size={48} bg="#DDE7EA">$ 4%</Tag2></div>
+                                                                                                <Tag2 size={48} color={P.ink} border={P.soft}>illustrative</Tag2>
                                                                                         </div>
                                                                                 </Pop>
                                                                                 <Pop x={160} y={310} p={p('N112b', 0)}>
-                                                                                        <InfoCard title="3-STEP ROUND TRIP" w={920} size={42}>
+                                                                                        <InfoCard title="3-STEP ROUND TRIP" w={920} size={48}>
                                                                                                 <div style={{opacity: ap(f, at('N112b', 'one', 0.5), 14)}}>1. $ → ₹ today</div>
                                                                                                 <div style={{opacity: ap(f, at('N112b', 'two', 0.5), 14), marginTop: 8}}>2. earn 7% not 4%</div>
                                                                                                 <div style={{opacity: ap(f, at('N112b', 'three', 0.5, 2), 14), marginTop: 8}}>3. back to $ at the forward booked today</div>
@@ -2218,7 +2828,7 @@ export const A00c: React.FC = () => {
                                                                                 </Pop>
                                                                                 <Pop x={1140} y={320} p={p('N112b', 4)}>
                                                                                         <div style={{position: 'relative'}}>
-                                                                                                <InfoCard title="IF FORWARD = 85" tone="trap" w={580} size={40}>
+                                                                                                <InfoCard title="IF FORWARD = 85" tone="trap" w={580} size={48}>
                                                                                                         +3% free <span style={{color: P.risk}}>?</span>
                                                                                                 </InfoCard>
                                                                                                 <Cross x={20} y={20} w={540} h={110} p={ap(f, at('N112c', 'free', 0.5), 20)} />
@@ -2226,58 +2836,64 @@ export const A00c: React.FC = () => {
                                                                                 </Pop>
                                                                                 <Pop x={160} y={620} p={p('N112c', 1)}>
                                                                                         <div style={{display: 'flex', flexDirection: 'column', gap: 16}}>
-                                                                                                <Tag2 size={44} bg="#FFF4C9">forward ≈ ₹87.45 (illustration)</Tag2>
+                                                                                                <Tag2 size={48} bg="#D4AF37">forward ≈ ₹87.45 (illustration)</Tag2>
                                                                                                 <KeyStrip keys={['85', '×', '1.07', '=', '÷', '1.04', '=']} result="87.45" p={ap(f, at('N112c', 'half', 0.5), 18)} />
                                                                                         </div>
                                                                                 </Pop>
                                                                         </div>
 
 
+
+
                                                                         {/* N112d: premium flip & rule card */}
                                                                         <Pop x={960} y={220} p={after(S('N112d'))} q={ruleOut} center>
-                                                                                <InfoCard w={1220} size={40}>
+                                                                                <InfoCard w={1220} size={48}>
                                                                                         87.5 &gt; 85 → premium?
-                                                                                        <div style={{opacity: p('N112d', 2), color: P.ink, fontSize: 42, marginTop: 10}}>
+                                                                                        <div style={{opacity: p('N112d', 2), color: P.ink, fontSize: 48, marginTop: 10}}>
                                                                                                 more ₹ per $ = each ₹ worth less later
                                                                                         </div>
                                                                                 </InfoCard>
                                                                         </Pop>
                                                                         <Pop x={960} y={470} p={p('N112d', 3)} q={ruleOut} center>
-                                                                                <InfoCard title="INTEREST RATE PARITY" tone="ink" w={1260} size={44}>
+                                                                                <InfoCard title="INTEREST RATE PARITY" tone="ink" w={1260} size={48}>
                                                                                         higher interest → forward{' '}
                                                                                         <span style={{position: 'relative', display: 'inline-block', color: P.gold}}>
                                                                                                 DISCOUNT
                                                                                                 <StrokeMark kind="circle" x={-10} y={-8} w={258} h={66} p={p('N112d', 3, 20)} color={P.gold} />
                                                                                         </span>
-                                                                                        <div style={{opacity: ap(f, at('N112d', 'fetches', 0.5), 14), fontSize: 42, marginTop: 10}}>₹ forward discount · $ forward premium</div>
+                                                                                        <div style={{opacity: ap(f, at('N112d', 'fetches', 0.5), 14), fontSize: 48, marginTop: 10}}>₹ forward discount · $ forward premium</div>
                                                                                 </InfoCard>
                                                                         </Pop>
+
+
 
 
                                                                         {/* N112e–N112f: side-by-side thumbnails */}
                                                                         <Pop x={180} y={340} p={after(S('N112e'))} q={out(S('N123'))}>
-                                                                                <InfoCard title="THE SEE-SAW · TODAY'S RATE" w={720} size={40} tone={f >= sk('N112f', 1) ? 'ok' : 'plain'}>
+                                                                                <InfoCard title="THE SEE-SAW · TODAY'S RATE" w={720} size={48} tone={f >= sk('N112f', 1) ? 'ok' : 'plain'}>
                                                                                         {f >= sk('N112f', 1) ? 'today: money in → stronger ₹' : 'today: stronger or weaker?'}
                                                                                 </InfoCard>
                                                                         </Pop>
                                                                         <Pop x={1020} y={340} p={after(S('N112e'))} q={out(S('N123'))}>
-                                                                                <InfoCard title="PARITY · FORWARD RATE" w={720} size={40} tone={f >= sk('N112f', 2) ? 'ok' : 'plain'}>
+                                                                                <InfoCard title="PARITY · FORWARD RATE" w={720} size={48} tone={f >= sk('N112f', 2) ? 'ok' : 'plain'}>
                                                                                         {f >= sk('N112f', 2) ? 'forward: discount' : 'later date: premium or discount?'}
                                                                                 </InfoCard>
                                                                         </Pop>
                                                                         <PauseCard top f={f} from={E('N112e') - 6} to={H('N112e') + 4} q="Higher ₹ interest: stronger or weaker?" timerFrom={E('N112e')} timerFrames={by.N112e.hold} />
 
 
+
+
                                                                         {/* N123: pulse then map node 4 */}
                                                                         <Pop x={960} y={360} p={after(S('N123'))} q={1 - mapO} center>
-                                                                                <InfoCard tone="ink" w={1320} size={42} glow={glowOf(f, ['more', 'seesaw', 'weaker', 'discount'], S('N123'), E('N123'))}>
+                                                                                <InfoCard tone="ink" w={1320} size={48} glow={glowOf(f, ['more', 'seesaw', 'weaker', 'discount'], S('N123'), E('N123'))}>
                                                                                         <div>more ₹ per $ = weaker ₹</div>
                                                                                         <div style={{opacity: ap(f, at('N123', 'seesaw', 0.5), 14), marginTop: 10}}>see-saw = direction · higher interest → forward discount</div>
                                                                                 </InfoCard>
                                                                         </Pop>
                                                                         <Full o={mapO}>
                                                                                 <GrowMap {...MAP} shown={4} newFrom={3} p={tw(f, at('N123', 'discount', 0.5), at('N123', 'discount', 0.5) + 40)} lit={3} />
-                                                                                <div style={{position: 'absolute', left: 140, top: 86}}><Tag2 size={42} color="#fff" bg={P.ok} border={P.ok}>✓ chapter 4</Tag2></div>
+                                                                                <div style={{position: 'absolute', left: 140, top: 86}}><Tag2 size={48} color={P.qInk} bg={P.ok} border={P.ok}>✓ chapter 4</Tag2></div>
                                                                         </Full>
                                                                 </>
                                                         );
@@ -2285,8 +2901,12 @@ export const A00c: React.FC = () => {
                                         </Scene>
 
 
+
+
                                         {/* ================ CHAPTER 5 · Who sets the rate in India? ================ */}
                                         <ChapterStrip f={f} from={W0('N124')} n={5} title="Who sets the rate in India?" />
+
+
 
 
                                         {/* SCENE 18 · Regimes, Devaluation vs Depreciation & India's Road (N124–N141) */}
@@ -2300,12 +2920,12 @@ export const A00c: React.FC = () => {
                                                                 p('N133', 1), p('N136', 0), p('N137', 0), p('N137b', 1),
                                                         ].reduce((a, v) => a + v, 0);
                                                         return (
-                                                                <>
+                                                                <Camera f={f} a={S('N130')} b={E('N130')} zoom={1.12} ox={'50%'} oy={'46%'}>
                                                                         {/* N124 intro banner (fixes 22:19.3 empty-board freeze) */}
                                                                         <Pop x={960} y={330} p={p('N124', 0)} q={out(S('N126'))} center>
-                                                                                <InfoCard title="5 · WHO SETS THE RATE IN INDIA?" tone="ink" w={1220} size={44}>
+                                                                                <InfoCard title="5 · WHO SETS THE RATE IN INDIA?" tone="ink" w={1220} size={48}>
                                                                                         <div>Answering our customer's real question</div>
-                                                                                        <div style={{opacity: ap(f, at('N124', 'three', 0.5), 14), fontSize: 42, color: P.gold, marginTop: 14}}>
+                                                                                        <div style={{opacity: ap(f, at('N124', 'three', 0.5), 14), fontSize: 48, color: P.gold, marginTop: 14}}>
                                                                                                 First: 3 exchange-rate systems a country can choose
                                                                                         </div>
                                                                                 </InfoCard>
@@ -2323,7 +2943,7 @@ export const A00c: React.FC = () => {
                                                                                         <>
                                                                                                 <div style={{position: 'absolute', left: 160, top: 230, display: 'flex', gap: 20, opacity: regOut}}>
                                                                                                         {regs.map((r) => (
-                                                                                                                <div key={r.t} style={{padding: '10px 26px', borderRadius: 16, border: `4px solid ${P.ink}`, background: r.active ? P.ink : '#fff', color: r.active ? '#fff' : P.ink, opacity: r.active ? 1 : r.pp * 0.4, fontFamily: FT.sans, fontWeight: 700, fontSize: 40}}>
+                                                                                                                <div key={r.t} style={{padding: '10px 26px', borderRadius: 16, border: `4px solid ${P.ink}`, background: r.active ? P.gold : P.card, color: r.active ? P.qInk : P.ink, opacity: r.active ? 1 : r.pp * 0.4, fontFamily: FT.sans, fontWeight: 700, fontSize: 48}}>
                                                                                                                         {r.t}
                                                                                                                 </div>
                                                                                                         ))}
@@ -2340,9 +2960,11 @@ export const A00c: React.FC = () => {
                                                                         })()}
 
 
+
+
                                                                         {/* N128: devaluation vs depreciation vs appreciation */}
                                                                         <Pop x={180} y={320} p={after(S('N128'))} q={cmpOut}>
-                                                                                <InfoCard title="FIXED RATE" w={720} size={40}>
+                                                                                <InfoCard title="FIXED RATE" w={720} size={48}>
                                                                                         devaluation ={' '}
                                                                                         <span style={{position: 'relative', display: 'inline-block'}}>
                                                                                                 official
@@ -2352,11 +2974,13 @@ export const A00c: React.FC = () => {
                                                                                 </InfoCard>
                                                                         </Pop>
                                                                         <Pop x={1000} y={320} p={p('N128', 2)} q={cmpOut}>
-                                                                                <InfoCard title="FLOATING RATE" w={720} size={40}>
+                                                                                <InfoCard title="FLOATING RATE" w={720} size={48}>
                                                                                         depreciation = market fall
                                                                                         <div style={{opacity: p('N128', 3), marginTop: 10}}>appreciation = market rise</div>
                                                                                 </InfoCard>
                                                                         </Pop>
+
+
 
 
                                                                         {/* N130–N141: India's two-stretch road */}
@@ -2370,14 +2994,16 @@ export const A00c: React.FC = () => {
                                                                         />
 
 
+
+
                                                                         {/* N133–N135: storm cloud + devaluation pause check */}
                                                                         <Pop x={340} y={310} p={p('N133', 0)} q={out(S('N136'))}>
-                                                                                <InfoCard title="JUL 1991 CRISIS" tone="trap" w={540} size={42}>
+                                                                                <InfoCard title="JUL 1991 CRISIS" tone="trap" w={540} size={48}>
                                                                                         devalued in 2 rounds · ≈ 18%
                                                                                 </InfoCard>
                                                                         </Pop>
                                                                         <Pop x={960} y={310} p={p('N134', 0)} q={out(S('N136'))}>
-                                                                                <InfoCard title="COMPARE" w={720} size={42}>
+                                                                                <InfoCard title="COMPARE" w={720} size={48}>
                                                                                         devaluation ={' '}
                                                                                         <span style={{position: 'relative', display: 'inline-block'}}>
                                                                                                 official
@@ -2389,19 +3015,23 @@ export const A00c: React.FC = () => {
                                                                         <PauseCard top f={f} from={E('N134') - 6} to={H('N134') + 4} q="1991 cut: devaluation or depreciation?" timerFrom={E('N134')} timerFrames={by.N134.hold} />
 
 
+
+
                                                                         {/* N136: LERMS 40/60 bar (to scale, progressive reveal) */}
                                                                         <Pop x={960} y={248} p={ap(f, at('N136', 'lerms', 0.5), 14)} q={out(S('N137'))} center>
-                                                                                <Tag2 size={42} bg="#FFF4C9" glow={glowOf(f, ['lerms', 'liberalized', 'dual'], S('N136'), E('N136'))}>LERMS · Liberalised Exchange Rate Management System</Tag2>
+                                                                                <Tag2 size={48} bg="#D4AF37" glow={glowOf(f, ['lerms', 'liberalized', 'dual'], S('N136'), E('N136'))}>LERMS · Liberalised Exchange Rate Management System</Tag2>
                                                                         </Pop>
                                                                         <Pop x={600} y={330} p={after(S('N136'))} q={out(S('N137'))}>
-                                                                                <div style={{display: 'flex', width: 720, height: 86, border: `4px solid ${P.ink}`, borderRadius: 12, overflow: 'hidden', fontFamily: FT.sans, fontWeight: 700, fontSize: 42}}>
+                                                                                <div style={{display: 'flex', width: 720, height: 86, border: `4px solid ${P.ink}`, borderRadius: 12, overflow: 'hidden', fontFamily: FT.sans, fontWeight: 700, fontSize: 48}}>
                                                                                         <div style={{width: '40%', background: '#D9C9A5', display: 'flex', alignItems: 'center', justifyContent: 'center', opacity: ap(f, at('N136', 'dual', 0.5), 14)}}>40% official</div>
-                                                                                        <div style={{width: '60%', background: '#fff', display: 'flex', alignItems: 'center', justifyContent: 'center', opacity: ap(f, at('N136', '60', 0.5), 14)}}>60% market</div>
+                                                                                        <div style={{width: '60%', background: P.card, display: 'flex', alignItems: 'center', justifyContent: 'center', opacity: ap(f, at('N136', '60', 0.5), 14)}}>60% market</div>
                                                                                 </div>
                                                                         </Pop>
                                                                         <Pop x={960} y={445} p={ap(f, at('N136', 'today', 0.5), 14)} q={out(S('N137'))} center>
-                                                                                <Tag2 size={42} bg="#FFF4C9">Today: RBI sets no official rate</Tag2>
+                                                                                <Tag2 size={48} bg="#D4AF37">Today: RBI sets no official rate</Tag2>
                                                                         </Pop>
+
+
 
 
                                                                         {/* N137b–N137c: Aug 1994 Article VIII & convertibility cards — large sequential beats */}
@@ -2413,7 +3043,7 @@ export const A00c: React.FC = () => {
                                                                                                 <span style={{opacity: ap(f, at('N137c', 'services', 0.5), 12)}}> · services</span>
                                                                                                 <span style={{opacity: ap(f, at('N137c', 'travel', 0.5), 12)}}> · travel <span style={{color: P.ok}}>✓</span></span>
                                                                                         </div>
-                                                                                        <div style={{opacity: ap(f, at('N137c', 'without', 0.5), 14), marginTop: 10, fontSize: 44}}>no special permission needed</div>
+                                                                                        <div style={{opacity: ap(f, at('N137c', 'without', 0.5), 14), marginTop: 10, fontSize: 48}}>no special permission needed</div>
                                                                                 </InfoCard>
                                                                         </Pop>
                                                                         <Pop x={960} y={240} p={after(sk('N137c', 1))} q={out(sk('N137c', 2))} center>
@@ -2424,39 +3054,43 @@ export const A00c: React.FC = () => {
                                                                         </Pop>
 
 
+
+
                                                                         {/* N137a: notebook jot — 7 individual steps synced to spoken words (fixes 25:36.3 freeze) */}
                                                                         <Pop x={160} y={300} p={after(S('N137a'))} q={out(S('N140'))}>
-                                                                                <div style={{width: 1600, background: '#FBF7EC', border: `4px solid ${P.ink}`, borderLeft: `14px solid ${P.roof}`, borderRadius: 16, padding: '18px 28px', boxShadow: '8px 8px 0 rgba(31,42,55,0.14)'}}>
-                                                                                        <div style={{fontFamily: FT.sans, fontWeight: 700, fontSize: 40, letterSpacing: 1, color: P.ink, borderBottom: `3px solid ${P.grid}`, paddingBottom: 8, marginBottom: 14}}>INDIA'S ROAD · JOT DOWN</div>
+                                                                                <div style={{width: 1600, background: P.card, border: `4px solid ${P.ink}`, borderLeft: `14px solid ${P.roof}`, borderRadius: 16, padding: '18px 28px', boxShadow: '8px 8px 0 rgba(31,42,55,0.14)'}}>
+                                                                                        <div style={{fontFamily: FT.sans, fontWeight: 700, fontSize: 48, letterSpacing: 1, color: P.ink, borderBottom: `3px solid ${P.grid}`, paddingBottom: 8, marginBottom: 14}}>INDIA'S ROAD · JOT DOWN</div>
                                                                                         <div style={{display: 'flex', gap: 44}}>
                                                                                                 <div style={{flex: 1}}>
-                                                                                                        <div style={{fontFamily: FT.sans, fontWeight: 700, fontSize: 40, color: P.ink, opacity: ap(f, at('N137a', 'controlled', 0.5), 14)}}>CONTROLLED YEARS</div>
-                                                                                                        <div style={{fontFamily: FT.sans, fontWeight: 700, fontSize: 42, color: P.ink, marginTop: 10, opacity: ap(f, at('N137a', 'par', 0.5), 14)}}>• par value (Bretton Woods)</div>
-                                                                                                        <div style={{fontFamily: FT.sans, fontWeight: 700, fontSize: 42, color: P.ink, marginTop: 10, opacity: ap(f, at('N137a', 'sterling', 0.5), 14)}}>• 1971 · linked to £</div>
-                                                                                                        <div style={{fontFamily: FT.sans, fontWeight: 700, fontSize: 42, color: P.ink, marginTop: 10, opacity: ap(f, at('N137a', 'basket', 0.5), 14)}}>• 1975 · basket peg</div>
+                                                                                                        <div style={{fontFamily: FT.sans, fontWeight: 700, fontSize: 48, color: P.ink, opacity: ap(f, at('N137a', 'controlled', 0.5), 14)}}>CONTROLLED YEARS</div>
+                                                                                                        <div style={{fontFamily: FT.sans, fontWeight: 700, fontSize: 48, color: P.ink, marginTop: 10, opacity: ap(f, at('N137a', 'par', 0.5), 14)}}>• par value (Bretton Woods)</div>
+                                                                                                        <div style={{fontFamily: FT.sans, fontWeight: 700, fontSize: 48, color: P.ink, marginTop: 10, opacity: ap(f, at('N137a', 'sterling', 0.5), 14)}}>• 1971 · linked to £</div>
+                                                                                                        <div style={{fontFamily: FT.sans, fontWeight: 700, fontSize: 48, color: P.ink, marginTop: 10, opacity: ap(f, at('N137a', 'basket', 0.5), 14)}}>• 1975 · basket peg</div>
                                                                                                 </div>
                                                                                                 <div style={{flex: 1}}>
-                                                                                                        <div style={{fontFamily: FT.sans, fontWeight: 700, fontSize: 40, color: P.ink, opacity: ap(f, at('N137a', 'reform', 0.5), 14)}}>REFORM STEPS (1991–94)</div>
-                                                                                                        <div style={{fontFamily: FT.sans, fontWeight: 700, fontSize: 42, color: P.ink, marginTop: 10, opacity: ap(f, at('N137a', 'devaluation', 0.5), 14)}}>• 1991 · devaluation</div>
-                                                                                                        <div style={{fontFamily: FT.sans, fontWeight: 700, fontSize: 42, color: P.ink, marginTop: 10, opacity: ap(f, at('N137a', 'dual', 0.5), 14)}}>• 1992 · dual rate (40/60)</div>
-                                                                                                        <div style={{fontFamily: FT.sans, fontWeight: 700, fontSize: 42, color: P.ink, marginTop: 10, opacity: ap(f, at('N137a', 'unified', 0.5), 14)}}>• 1993 · unified</div>
-                                                                                                        <div style={{fontFamily: FT.sans, fontWeight: 700, fontSize: 42, color: P.ink, marginTop: 10, opacity: ap(f, at('N137a', 'convertible', 0.5), 14)}}>• 1994 · CA convertible</div>
+                                                                                                        <div style={{fontFamily: FT.sans, fontWeight: 700, fontSize: 48, color: P.ink, opacity: ap(f, at('N137a', 'reform', 0.5), 14)}}>REFORM STEPS (1991–94)</div>
+                                                                                                        <div style={{fontFamily: FT.sans, fontWeight: 700, fontSize: 48, color: P.ink, marginTop: 10, opacity: ap(f, at('N137a', 'devaluation', 0.5), 14)}}>• 1991 · devaluation</div>
+                                                                                                        <div style={{fontFamily: FT.sans, fontWeight: 700, fontSize: 48, color: P.ink, marginTop: 10, opacity: ap(f, at('N137a', 'dual', 0.5), 14)}}>• 1992 · dual rate (40/60)</div>
+                                                                                                        <div style={{fontFamily: FT.sans, fontWeight: 700, fontSize: 48, color: P.ink, marginTop: 10, opacity: ap(f, at('N137a', 'unified', 0.5), 14)}}>• 1993 · unified</div>
+                                                                                                        <div style={{fontFamily: FT.sans, fontWeight: 700, fontSize: 48, color: P.ink, marginTop: 10, opacity: ap(f, at('N137a', 'convertible', 0.5), 14)}}>• 1994 · CA convertible</div>
                                                                                                 </div>
                                                                                         </div>
                                                                                 </div>
                                                                         </Pop>
                                                                         <Pop x={960} y={320} p={ap(f, at('N140', 'since', 0.5), 14)} q={out(S('N141'))} center>
-                                                                                <Tag2 size={40} bg="#fff">1991 · 1992 · 1993 · 1994</Tag2>
+                                                                                <Tag2 size={48} bg="#16264A">1991 · 1992 · 1993 · 1994</Tag2>
                                                                         </Pop>
                                                                         <Pop x={960} y={320} p={after(S('N141'))} center>
-                                                                                <Tag2 size={40} bg="#E6F5EC" border={P.ok} color={P.ok} glow={glowOf(f, ['ninety', 'three', 'march'], S('N141'), E('N141'))}>✓ March 1993 · unified (not 1991, not 1992)</Tag2>
+                                                                                <Tag2 size={48} bg="#123B34" border={P.ok} color={P.ok} glow={glowOf(f, ['ninety', 'three', 'march'], S('N141'), E('N141'))}>✓ March 1993 · unified (not 1991, not 1992)</Tag2>
                                                                         </Pop>
                                                                         <PauseCard top f={f} from={E('N137a') - 6} to={H('N137a') + 4} q="Pause to jot India's road" timerFrom={E('N137a')} timerFrames={by.N137a.hold} />
                                                                         <PauseCard top f={f} from={E('N140') - 6} to={H('N140') + 4} q="Market-determined since which year?" timerFrom={E('N140')} timerFrames={by.N140.hold} />
-                                                                </>
+                                                                </Camera>
                                                         );
                                                 }}
                                         </Scene>
+
+
 
 
                                         {/* SCENE 19 · RBI Managed Float & FBIL Reference Rate (N142–N143c) */}
@@ -2471,28 +3105,30 @@ export const A00c: React.FC = () => {
                                                                                 <SeeSaw x={300} y={360} s={0.88} tilt={wob} lp={1} rp={1} />
                                                                                 <Hand2 x={865} y={160} p={p('N142', 1, 24)} />
                                                                                 <Pop x={1220} y={200} p={p('N142', 2)}>
-                                                                                        <InfoCard title="RBI ANNUAL REPORT 2025-26" w={580} size={42}>
+                                                                                        <InfoCard title="RBI ANNUAL REPORT 2025-26" w={580} size={48}>
                                                                                                 orderly · contain excessive volatility · no fixed target
                                                                                         </InfoCard>
                                                                                 </Pop>
                                                                         </div>
 
 
+
+
                                                                         {/* N143a–N143c: FBIL (fixes 26:48.1 freeze) */}
                                                                         <Pop x={160} y={220} p={after(S('N143a'))}>
-                                                                                <InfoCard title="NOTICE BOARD" tone="ink" w={620} size={46} glow={glowOf(f, ['reference', 'fbil'], S('N143a'), E('N143a'))}>FBIL reference rate</InfoCard>
+                                                                                <InfoCard title="NOTICE BOARD" tone="ink" w={620} size={48} glow={glowOf(f, ['reference', 'fbil'], S('N143a'), E('N143a'))}>FBIL reference rate</InfoCard>
                                                                         </Pop>
                                                                         <Pop x={860} y={210} p={p('N143b', 0)}>
                                                                                 <ClockBand x={0} y={0} p={1} slice={ap(f, at('N143b', '15', 0.5), 36)} />
                                                                         </Pop>
                                                                         <Pop x={860} y={430} p={ap(f, at('N143b', '15', 0.5), 14)}>
-                                                                                <Tag2 size={42} bg="#FFF4C9">random 15-min slice · 11.30–12.30</Tag2>
+                                                                                <Tag2 size={48} bg="#D4AF37">random 15-min slice · 11.30–12.30</Tag2>
                                                                         </Pop>
                                                                         <Pop x={860} y={530} p={p('N143b', 1)}>
-                                                                                <Tag2 size={42}>≈ 1.30 p.m. · Mumbai business days · € £ ¥ via cross rates</Tag2>
+                                                                                <Tag2 size={48}>≈ 1.30 p.m. · Mumbai business days · € £ ¥ via cross rates</Tag2>
                                                                         </Pop>
                                                                         <Pop x={160} y={450} p={p('N143c', 0)}>
-                                                                                <InfoCard title="REPORT SHEET" w={620} size={42} glow={glowOf(f, ['force', 'benchmark'], S('N143c'), E('N143c'))}>
+                                                                                <InfoCard title="REPORT SHEET" w={620} size={48} glow={glowOf(f, ['force', 'benchmark'], S('N143c'), E('N143c'))}>
                                                                                         ₹ conversion · benchmark, not imposed
                                                                                 </InfoCard>
                                                                         </Pop>
@@ -2500,6 +3136,8 @@ export const A00c: React.FC = () => {
                                                         );
                                                 }}
                                         </Scene>
+
+
 
 
                                         {/* SCENE 20 · Opening Question Settled, Officer Reply & Map Node 5 (N149–N153) */}
@@ -2515,12 +3153,14 @@ export const A00c: React.FC = () => {
                                                                                 <Cross x={330} y={330} w={520} h={230} p={p('N150', 0, 20)} />
                                                                                 <Cross x={1130} y={330} w={520} h={230} p={p('N150', 0, 24)} />
                                                                                 <Pop x={960} y={640} p={p('N150', 2)} center>
-                                                                                        <InfoCard tone="ok" w={1180} size={40}>
+                                                                                        <InfoCard tone="ok" w={1180} size={48}>
                                                                                                 moves with the market · board = interbank + margin
                                                                                         </InfoCard>
                                                                                 </Pop>
                                                                         </AbsoluteFill>
                                                                         <PauseCard top f={f} from={E('N149') - 6} to={H('N149') + 4} q="RBI fixes it, or each bank any rate?" timerFrom={E('N149')} timerFrames={by.N149.hold} />
+
+
 
 
                                                                         {/* N151–N152: customer returns, officer gives model answer */}
@@ -2532,31 +3172,35 @@ export const A00c: React.FC = () => {
                                                                                         Who changed it? <span style={{opacity: ap(f, at('N151', 'rbi', 0.5), 12)}}>RBI?</span>
                                                                                 </Speech>
                                                                                 <Pop x={1120} y={480} p={ap(f, at('N151', 'answer', 0.5), 14)} q={out(E('N151') - 6)}>
-                                                                                        <Tag2 size={42} bg="#FFF4C9">Answer out loud in one line</Tag2>
+                                                                                        <Tag2 size={48} bg="#D4AF37">Answer out loud in one line</Tag2>
                                                                                 </Pop>
                                                                                 <Speech x={860} y={295} w={880} p={after(S('N152'))} tail="left">
                                                                                         The market rate has moved since yesterday, sir.
-                                                                                        <div style={{fontSize: 44, marginTop: 8, opacity: p('N152', 2)}}>
+                                                                                        <div style={{fontSize: 48, marginTop: 8, opacity: p('N152', 2)}}>
                                                                                                 RBI only calms wild swings.{' '}
                                                                                                 <span style={{opacity: ap(f, at('N152', 'board', 0.5), 14)}}>Board = interbank + margin.</span>
                                                                                         </div>
                                                                                 </Speech>
                                                                                 <Pop x={960} y={185} p={ap(f, at('N153', 'sentence', 0.5), 14)} q={1 - mapO} center>
-                                                                                        <Tag2 size={42} bg="#FFF4C9">Market-determined since 1993 · RBI steadies, never fixes</Tag2>
+                                                                                        <Tag2 size={48} bg="#D4AF37">Market-determined since 1993 · RBI steadies, never fixes</Tag2>
                                                                                 </Pop>
                                                                         </div>
                                                                         <PauseCard top f={f} from={E('N151') - 6} to={H('N151') + 4} q="Answer your customer in one line" timerFrom={E('N151')} timerFrames={by.N151.hold} />
 
 
+
+
                                                                         {/* N153: map node 5 */}
                                                                         <Full o={mapO}>
                                                                                 <GrowMap {...MAP} shown={5} newFrom={4} p={tw(f, at('N153', 'steadies', 0.5), at('N153', 'steadies', 0.5) + 40)} lit={4} />
-                                                                                <div style={{position: 'absolute', left: 140, top: 86}}><Tag2 size={42} color="#fff" bg={P.ok} border={P.ok}>✓ chapter 5</Tag2></div>
+                                                                                <div style={{position: 'absolute', left: 140, top: 86}}><Tag2 size={48} color={P.qInk} bg={P.ok} border={P.ok}>✓ chapter 5</Tag2></div>
                                                                         </Full>
                                                                 </>
                                                         );
                                                 }}
                                         </Scene>
+
+
 
 
                                         {/* ================ SCENE 21 · Mixed Practice (N154–N159) ================ */}
@@ -2566,8 +3210,8 @@ export const A00c: React.FC = () => {
                                                                 <Pop x={160} y={295} p={p('N154', 0)}>
                                                                         <div style={{width: 1600, display: 'flex', flexDirection: 'column', gap: 14}}>
                                                                                 <div style={{display: 'flex', justifyContent: 'space-between', alignItems: 'center'}}>
-                                                                                        <Tag2 size={40} color="#fff" bg={P.ink} glow={glowOf(f, ['answer'], S('N154'), E('N154'))}>MIXED ROUND · 5 QUESTIONS</Tag2>
-                                                                                        <div style={{opacity: ap(f, at('N159', 'score', 0.5), 14)}}><Tag2 size={40} bg="#FFF4C9" glow={glowOf(f, ['four', 'five', 'fewer', 'rewatch'], S('N159'), E('N159'))}>4–5: ready · fewer: rewatch tonight</Tag2></div>
+                                                                                        <Tag2 size={48} color={P.qInk} bg={P.gold} glow={glowOf(f, ['answer'], S('N154'), E('N154'))}>MIXED ROUND · 5 QUESTIONS</Tag2>
+                                                                                        <div style={{opacity: ap(f, at('N159', 'score', 0.5), 14)}}><Tag2 size={48} bg="#D4AF37" glow={glowOf(f, ['four', 'five', 'fewer', 'rewatch'], S('N159'), E('N159'))}>4–5: ready · fewer: rewatch tonight</Tag2></div>
                                                                                 </div>
                                                                                 <CheckRow num="1" q="TC worded in ₹, paid in $ — forex? Which pocket?" ans="✓ pocket 2 (₹ paper, FCY pay)" p={p('N154', 3)} ansP={p('N155', 0)} glow={Math.max(glowOf(f, ['which', 'pocket'], S('N154'), E('N154')), glowOf(f, ['pocket', 'rupee'], S('N155'), at('N155', 'two', 0.5, 2)))} />
                                                                                 <CheckRow num="2" q="A deal on Friday, tom — which day?" ans="✓ Monday" p={ap(f, at('N155', 'friday', 0.5), 14)} ansP={p('N156', 0)} glow={glowOf(f, ['tom', 'monday'], S('N156'), at('N156', 'three', 0.5))} />
@@ -2586,6 +3230,8 @@ export const A00c: React.FC = () => {
                                         </Scene>
 
 
+
+
                                         {/* ================ SCENE 22 · Map From Memory & Close (N160–N170) ================ */}
                                         <Scene a={S('N160')} b={TOTAL}>
                                                 {(f) => {
@@ -2597,13 +3243,13 @@ export const A00c: React.FC = () => {
                                                         const hwOut = out(S('N169'));
                                                         const nextOut = out(S('N170'));
                                                         return (
-                                                                <>
+                                                                <Camera f={f} a={S('N159')} b={E('N159')} zoom={1.14} ox={'50%'} oy={'48%'}>
                                                                         {/* N160–N165: scaled GrowMap has full unobstructed space; branch prompts run in top-band W() notes */}
-                                                                        <div style={{position: 'absolute', inset: 0, opacity: mapOut, transform: 'translateY(115px) scale(0.74)', transformOrigin: '50% 540px'}}>
+                                                                        <div style={{position: 'absolute', inset: 0, opacity: mapOut, transform: 'translateY(115px) scale(1)', transformOrigin: '50% 540px'}}>
                                                                                 <GrowMap centre={MAP.centre} branches={MAP.branches} shown={shown} newFrom={Math.max(0, shown - 1)} p={tw(f, from, from + 36)} lit={shown > 0 ? shown - 1 : undefined} />
                                                                         </div>
                                                                         <Pop x={960} y={240} p={ap(f, at('N160', 'fill', 0.5), 14)} q={out(E('N160') - 6)} center>
-                                                                                <Tag2 size={42} bg="#FFF4C9">Your turn · 5 branches (4 topics + customer answer)</Tag2>
+                                                                                <Tag2 size={48} bg="#D4AF37">Your turn · 5 branches (4 topics + customer answer)</Tag2>
                                                                         </Pop>
                                                                         <PauseCard top f={f} from={E('N160') - 6} to={H('N160') + 4} q="Branch 1: what is foreign exchange?" timerFrom={E('N160')} timerFrames={by.N160.hold} />
                                                                         <PauseCard top f={f} from={E('N161') - 6} to={H('N161') + 4} q="Branch 2: price and where traded?" timerFrom={E('N161')} timerFrames={by.N161.hold} />
@@ -2612,9 +3258,11 @@ export const A00c: React.FC = () => {
                                                                         <PauseCard top f={f} from={E('N164') - 6} to={H('N164') + 4} q="Branch 5: who sets India's rate?" timerFrom={E('N164')} timerFrames={by.N164.hold} />
 
 
+
+
                                                                         {/* N166–N167: "you can now" list — revealed bullet by bullet */}
                                                                         <Pop x={960} y={290} p={after(S('N166'))} q={canOut} center>
-                                                                                <InfoCard title="YOU CAN NOW" tone="ok" w={1280} size={40}>
+                                                                                <InfoCard title="YOU CAN NOW" tone="ok" w={1280} size={48}>
                                                                                         <div>✓ define forex under FEMA</div>
                                                                                         <div style={{opacity: ap(f, at('N166', 'value', 0.5), 14), marginTop: 12}}>✓ name the value date of any deal</div>
                                                                                         <div style={{opacity: ap(f, at('N166', 'factors', 0.5), 14), marginTop: 12}}>✓ tell which factors push the rupee each way</div>
@@ -2623,38 +3271,44 @@ export const A00c: React.FC = () => {
                                                                         </Pop>
 
 
+
+
                                                                         {/* N168: homework — blank page with 5 empty branches */}
-                                                                        <div style={{position: 'absolute', inset: 0, opacity: after(S('N168')) * hwOut, transform: 'scale(0.84)', transformOrigin: '50% 50%'}}>
+                                                                        <div style={{position: 'absolute', inset: 0, opacity: after(S('N168')) * hwOut, transform: 'scale(1)', transformOrigin: '50% 50%'}}>
                                                                                 <GrowMap centre={MAP.centre} branches={MAP.branches} shown={0} />
                                                                         </div>
+
+
 
 
                                                                         {/* N169: next class counter preview */}
                                                                         <div style={{opacity: after(S('N169')) * nextOut}}>
                                                                                 <Counter x={560} y={310} s={0.76} board="?" />
                                                                                 <Pop x={960} y={190} p={p('N169', 2)} center>
-                                                                                        <InfoCard tone="ink" w={1320} size={46} glow={glowOf(f, ['buying', 'selling'], S('N169'), E('N169'))}>
+                                                                                        <InfoCard tone="ink" w={1320} size={48} glow={glowOf(f, ['buying', 'selling'], S('N169'), E('N169'))}>
                                                                                                 At a forex counter, is the bank buying, or selling?
                                                                                         </InfoCard>
                                                                                 </Pop>
                                                                                 <Pop x={960} y={760} p={ap(f, at('N169', 'trips', 0.5), 14)} center>
-                                                                                        <Tag2 size={42} bg="#FFF4C9">next class · a common counter trap</Tag2>
+                                                                                        <Tag2 size={48} bg="#D4AF37">next class · a common counter trap</Tag2>
                                                                                 </Pop>
                                                                         </div>
 
 
+
+
                                                                         {/* N170: soft close with map in the corner */}
-                                                                        <div style={{position: 'absolute', inset: 0, opacity: after(S('N170')), transform: 'scale(0.62)', transformOrigin: '50% 58%'}}>
+                                                                        <div style={{position: 'absolute', inset: 0, opacity: after(S('N170')), transform: 'scale(1)', transformOrigin: '50% 50%'}}>
                                                                                 <GrowMap {...MAP} shown={5} lit={0} />
                                                                         </div>
-                                                                </>
+                                                                </Camera>
                                                         );
                                                 }}
                                         </Scene>
                                 </AbsoluteFill>
                         ) : null}
                         {!layer || layer === 'notes' ? <CleanNotes f={f} /> : null}
-                        {!layer || layer === 'caption' ? <Captions f={f} /> : null}
+                        {!layer || layer === 'caption' ? <Captions f={f} blueRanges={blueRanges} /> : null}
                         {!layer && voice ? <Audio src={staticFile(voice)} /> : null}
                 </Root>
         );
