@@ -376,7 +376,7 @@ first. Longer lessons are fine (owner). Its 30-item reviewer checklist is part o
   robotic"), except where the plain letters read as a word (AS, FAR, US; `keep_spelled` in `say_it_right.json`).
   Never hand-edit a voice file. **No voice page goes to the owner unless `python3 tools/voice/voice_lint.py --fresh`
   exits 0.** After a table or tool change: `tools/voice/rebuild_class_voice.py`, `tools/drive/sync_narration.sh`, then
-  re-publish the pages (all A and C pages in one artifact: https://claude.ai/artifact/9DLn48uikfREzmkgghaqNg).
+  re-publish the pages (all A, C and D pages in one artifact, pinned in the owner's claude.ai sidebar: https://claude.ai/artifact/9DLn48uikfREzmkgghaqNg; owner, 2026-12-13: "add voices artifacts to my Claude account, update it as you're doing now": every lock or rebuild publishes `<ID>.html` there and updates its index row; B pages join it when Module B locks).
 - **Sameness is the main problem (owner).** Do the teaching moves in words that belong to the lesson, never a named
   slot ("Pause check for chapter two", "One thing to remember from chapter one", "Many of you think", "see you in the
   next class"). Depth follows confusion: one line for what officers already know, spoon-feed what confuses them.
