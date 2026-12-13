@@ -96,7 +96,11 @@ Never a new loose doc.
   local copy `video/public/audio/a00c/mix.flac` (pull it again in a new session). **Visuals pack pushed** to Drive
   `_gemini/visuals/`. **Gemini v1 in (2026-12-13)**: `video/src/A00c.tsx` (1,786 lines, pulled by another session, one
   quote fixed), gate PASS, 27 stills look right (stills sit 20 frames into a line, so half-drawn boards are normal).
-  Next: `preflight.py A00c` report → fixes → 720p render (render.yml, lines = `BFM/A00c/flow`) → owner.
+  **r1 720p rendered on 18 runners (2026-12-13, ~3 min; Drive `BFM/A00c/renders/r1_720p.mp4`, 31:57)**: local preflight
+  dropped (owner: 18 runners beat an hour of proxy rendering; render first, check the real cut). Checks: 0 hard cuts,
+  but 247 / 577 sentences with no beat, 74 static stretches, 8 frozen > 4 s: fix list `A/A00/visuals_fixlist_r1.md`
+  pushed with the pack (`make_visuals_pack.py` now ships `.cache/<ID>_fixlist.md`). **Waiting on the owner:** tell
+  Gemini "Read VISUALS_START_HERE.md and do the fix round for lesson A00c"; then pull → gate → r2 render → checks.
   **Drive token:** on 2026-12-13 the cloud env held only a bare access token (`ya29.…`, ~1 h, no refresh);
   `drive.sh` and `radar.sh` use it while it lives. Owner to paste the full rclone token JSON again (with refresh_token).
 - **HANDOFF (2026-12-08, second session; branch `ccr-bbf94300-kg7f3z`). Resume here.**
