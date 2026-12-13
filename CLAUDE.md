@@ -133,7 +133,11 @@ Never a new loose doc.
   `A/A00/visuals_fixlist_r14.md`, r14 cancelled). Order now: (1) **gather all recalls first** ("after having full data
   then only content covering and finalising narration"): Gemini RECALLS r1 (535 rows), r2 (1,137 rows from 58 Termux
   caption videos, `research/bfm/recalls/recalls_r2.csv`; spot-check 8 / 12 exact, rest seconds off), r3 (61 more videos,
-  2020–2024 and per module, pending); (2) **past-question pass on every lesson** (owner: "cover all previous questions
+  2020–2024 and per module, pending), and **the examiner's pattern** (owner, 2026-12-13: "understand the pattern of the
+  examiner, how the way of asking is changing; tell that to students in narration"): Gemini PATTERN r1
+  (`research/bfm/recalls/task_PATTERN_r1.md`: forms per cycle, option-less questions, case studies, traps, trends, each
+  with link + time mark); it goes into narration in the 00 syllabus video and A00, and per lesson as "the exam now asks
+  this as …" where the evidence backs it; (2) **past-question pass on every lesson** (owner: "cover all previous questions
   related to that lesson content and check our content really covers them"): map every recall to its lesson, check the
   script teaches each answer and fix gaps; narration style (owner's choice): "has come up in past exams" lines only at the
   2–4 most-asked points, plus a short **past-exam round** near the end (recalled questions in our own words, pause,
