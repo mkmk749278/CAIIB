@@ -173,7 +173,7 @@ const MAP: {centre: [string, string]; branches: Branch[]} = {
                 {title: 'What forex is', leaves: ['money + 3 pockets', 'FEMA s. 2(m), 2(n)']},
                 {title: 'Price & market', leaves: ['₹ per 1 USD', 'OTC · 6 players', 'interbank + margin']},
                 {title: 'Deal dates', leaves: ['cash · tom · spot', 'spot = 2nd day', 'early ← · sudden →']},
-                {title: 'Why rates move', leaves: ['one see-saw', 'eco · tech · mood', 'PPP · fwd discount']},
+                {title: 'Why rates move', leaves: ['one see-saw', 'econ · pipes · mood', 'PPP · fwd discount']},
                 {title: 'Regimes & RBI', leaves: ['par value → 1993', 'managed float · RBI', 'FBIL reference rate']},
         ],
 };
@@ -3161,7 +3161,7 @@ export const A00c: React.FC = () => {
                                                                                 p={f >= S('N140') ? after(S('N140')) : after(S('N130')) * roadOut}
                                                                                 revealed={f >= S('N140') ? 7 : roadRevealed}
                                                                                 dimSteps={f >= S('N140') && f < S('N141') ? 1 : 0}
-                                                                                circle1993={p('N137', 2, 22)}
+                                                                                circle1993={f >= S('N140') && f < S('N141') ? 0 : p('N137', 2, 22)}
                                                                                 glow1993={glowOf(f, ['ninety', 'three', 'march'], S('N141'), E('N141'))}
                                                                         />
 
@@ -3630,7 +3630,7 @@ export const A00c: React.FC = () => {
                                                                                         </InfoCard>
                                                                                 </Pop>
                                                                                 <Pop x={960} y={760} p={ap(f, at('N169', 'trips', 0.5), 14)} center>
-                                                                                        <Tag2 size={36} bg="#FFF4C9">next class · the #1 counter trap</Tag2>
+                                                                                        <Tag2 size={36} bg="#FFF4C9">next class · a common counter trap</Tag2>
                                                                                 </Pop>
                                                                         </div>
 

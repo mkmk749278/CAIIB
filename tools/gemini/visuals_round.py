@@ -6,6 +6,8 @@ itself… be a middle man between Gemini and GitHub, also as quality checker; qu
   python3 tools/gemini/visuals_round.py <ID> <round> --pr N [--no-pull]
 
 1. pull Gemini's newest <ID>_visuals from Drive (skip with --no-pull for round 1's code already in the repo)
+   (--no-pull also for Claude's own hand edits: never run visuals_gate.py after a hand edit, it rewrites
+   video/src/<ID>.tsx from the inbox copy and the edit is lost)
 2. gate (TypeScript, rules); a gate failure skips the render and goes straight back to Gemini
 3. commit + push video/src/<ID>.tsx, render r<round>_720p on 18 GitHub runners, wait
 4. pull the cut, run smooth_audit + sentence_sync, pull 12 frames for Claude's own look
