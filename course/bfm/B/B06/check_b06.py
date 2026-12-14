@@ -28,5 +28,5 @@ eq("case loan", loan, 35); eq("case lc", lc, 5); eq("case fg", fg, 10)
 tot = loan + lc + fg
 eq("case total", tot, 50); eq("case 9", tot * 0.09, 4.5); eq("case 11.5", tot * 0.115, 5.75)
 # round
-eq("Q1", 250 * 0.20 * 0.09, 4.5); eq("Q6", 80 * 0.75, 60); eq("Q8", 120 * 1 + 80 * 0.5 + 50 * 0, 160)
+eq("Q1 second lowest", sorted([30, 50, 100])[1], 50); eq("dollar RWA", 47.2 - 41.2, 6.0); eq("Q6", 80 * 0.75, 60); eq("Q8", 120 * 1 + 80 * 0.5 + 50 * 0, 160)
 print("ALL CHECKS PASSED" if ok else "FAILURES"); raise SystemExit(0 if ok else 1)
