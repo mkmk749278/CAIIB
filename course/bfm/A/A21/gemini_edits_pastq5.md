@@ -16,45 +16,28 @@
 ## Edits
 
 ```
-N028 + | Under section ten, sub-section four, every Authorised Person must strictly follow RBI's general or special directions and never undertake any transaction outside its authorisation without prior RBI permission. [FACT?]
-N028 + | Under section ten, sub-section five, before putting through any foreign exchange transaction for a customer, an AD Category-I bank must obtain a written declaration and supporting information to satisfy itself that the deal will not contravene FEMA. [FACT?]
-N028 + | If the customer refuses to give that declaration or the explanation looks doubtful, the bank must refuse the transaction in writing and report suspected contraventions to RBI; alongside this, AD Category-I branches must maintain KYC and AML checks, concurrent audit of forex operations, and timely statutory returns such as R-Returns and BAL statements. [FACT?]
-N028 + | Regulatory compliance duties of AD Category-I banks came up in the December 2023 exam.
-N028 + | Earlier papers asked direct one-line section numbers, whereas recent exams wrap FEMA compliance into branch scenarios and NOT-type statement lists, tempting you to think a branch can process a remittance on a customer's verbal assurance without a section ten, sub-section five declaration.
-N057 + | Authorised Dealer categories and AD Category-I eligibility criteria have appeared across both the July 2024 and December 2024 exams.
-N057 + | Keep one distinction crystal clear: an AD Category-I licence lets a scheduled commercial bank handle all permissible current and capital account transactions, whereas becoming a Trading and Clearing Member in the exchange-traded currency derivatives or currency options segment of a SEBI-recognised stock exchange requires four extra RBI prudential conditions. [FACT?]
-N057 + | First, minimum net worth of 500 crore rupees. [FACT?]
-N057 + | Second, minimum Capital to Risk-Weighted Assets Ratio, CRAR, of 10 percent. [FACT?]
-N057 + | Third, Net Non-Performing Assets, Net NPA, not exceeding 3 percent. [FACT?]
-N057 + | Fourth, a net profit in each of the last 3 consecutive years, backed by Board-approved guidelines for trading, clearing, and risk management. [FACT?]
-N057 + | In recent multi-statement and NOT-type questions, the examiner plants two sharp traps on these four norms: raising the CRAR floor to 15 percent to make that statement false when the true floor is 10 percent, or tempting you to drop the 3-year net profit rule even though all four conditions are mandatory.
-N079 + | Now try a realistic branch-and-treasury case study in recent exam style, where you derive each ratio before checking eligibility. Deccan Commercial Bank, illustrative, an AD Category-I bank, wants to apply for Trading and Clearing Membership in the currency options segment of a SEBI-recognised stock exchange. Its latest audited balance sheet shows paid-up capital of 240 crore rupees, free reserves and surplus of 310 crore rupees, intangible assets to deduct of 20 crore rupees, total regulatory capital of 660 crore rupees, and total risk-weighted assets of 6,000 crore rupees.
-N079 + | The bank also reports Net Advances of 5,000 crore rupees, Gross NPAs of 260 crore rupees, NPA provisions held of 135 crore rupees, and audited net profits of 42 crore, 38 crore, and 55 crore rupees over the last 3 financial years.
-N079 + | Step one: derive the bank's net worth and check whether it clears RBI's minimum floor for exchange membership. [hold 8s]
-N079 + | On your 12-digit calculator, press two hundred forty, plus three hundred ten, minus twenty, equals five hundred thirty crore rupees. That clears the 500 crore rupee minimum net worth floor. [FACT?]
-N079 + | Step two: compute the bank's CRAR and check whether it passes RBI's currency-exchange membership rule. [hold 8s]
-N079 + | Press six hundred sixty, divided by six thousand, times one hundred, equals eleven percent. Because RBI's floor is 10 percent and not the exam-trap figure of 15 percent, 11 percent passes comfortably. [FACT?]
-N079 + | Step three: derive Net NPA amount and Net NPA percentage, and decide whether Deccan Commercial Bank qualifies overall for Trading and Clearing Membership. [hold 10s]
-N079 + | Press two hundred sixty, minus one hundred thirty-five, equals one hundred twenty-five crore rupees of Net NPA; now press one hundred twenty-five, divided by five thousand, times one hundred, equals two point five percent. Since 2.5 percent is within the 3 percent cap and the bank posted net profits for all 3 consecutive years, it meets all four prudential conditions and qualifies, subject to Board-approved risk guidelines. [FACT?]
-N079 + | Step four, compliance twist with no options: during pre-application audit, a branch uncovers a quantifiable FEMA contravention of 18 lakh rupees that continued unrectified for 8 extra days. Calculate the maximum penalty under FEMA section thirteen, sub-section one. [hold 10s]
-N079 + | Press eighteen lakh, times three, equals fifty-four lakh rupees; then press eight, times five thousand, equals forty thousand rupees; add them to get fifty-four lakh forty thousand rupees. Watch the classic trap: never pick the 2 lakh rupee cap when the contravened amount is clearly quantifiable.
-N082 + | Direct acronym full-form questions on bodies such as FEDAI turned up in the June 2023 paper.
-N082 + | Earlier papers stopped at full forms like FEDAI, whereas recent shifts test subtle role swaps, such as calling FEDAI a statutory bank supervisor instead of RBI, or crediting FEDAI with the daily reference rate instead of FBIL.
-N104 + | Before our closing map, let us run a quick seven-question past-exam round in recent exam styles.
-N104 + | Question one, statement check: for an AD Category-I bank to become a Trading and Clearing Member on currency options exchanges, consider three statements. Statement one: minimum net worth of 500 crore rupees. Statement two: minimum CRAR of 15 percent. Statement three: Net NPA not exceeding 3 percent and net profit for the last 3 years. Which statements are correct? [hold 8s]
-N104 + | Statements one and three only. RBI's minimum CRAR floor is 10 percent, not 15 percent, while net worth, Net NPA, and 3-year profit are all mandatory. [FACT?]
-N104 + | Question two, NOT-type: which of the following is NOT valid compliance for an AD Category-I bank under FEMA? A, obtaining a customer declaration under section ten, sub-section five before remitting forex. B, refusing a deal and reporting to RBI when customer details raise contravention doubts. C, executing a transaction outside its authorisation on a verbal promise from an exporter. D, filing statutory forex returns on time. [hold 8s]
-N104 + | Option C. Under section ten, sub-sections four and five, an Authorised Person can never step outside its authorisation or bypass customer declarations. [FACT?]
-N104 + | Question three, mini-case: under the May 2026 Regulations, an AD Category-II NBFC with 12 crore rupee net worth is asked by an importer to settle a 22 lakh rupee trade bill, and also wants to appoint a local travel agency as a Forex Correspondent. Are both permitted? [hold 8s]
-N104 + | Yes, both are permitted. AD Category-II can handle trade transactions up to 25 lakh rupees per transaction and, alongside AD Category-I, can appoint Forex Correspondents.
-N104 + | Question four, no options: an AD Category-I bank fails to comply with an RBI direction under FEMA section eleven, sub-section three, and the default continues for 9 extra days. What is the maximum penalty in rupees? [hold 8s]
-N104 + | Twenty-eight thousand rupees. Press nine, times two thousand, equals eighteen thousand, plus ten thousand fixed equals twenty-eight thousand rupees.
-N104 + | Question five, statement check: Statement one: FEDAI stands for Foreign Exchange Dealers' Association of India. Statement two: after RBI's January 2026 SRO recognition, FEDAI now supervises commercial banks alongside RBI. Statement three: FEDAI publishes month-end revaluation rates while FBIL publishes the daily reference rate. Which statements are correct? [hold 8s]
-N104 + | Statements one and three only. Even as a recognised SRO, FEDAI never supervises banks; statutory supervision stays strictly with RBI.
-N104 + | Question six, single-correct: which of the following contraventions can RBI compound under FEMA? A, a repeat contravention within 3 years. B, a section three-a unauthorised forex dealing breach. C, a first-time quantifiable late-reporting contravention of 35 lakh rupees. D, an unquantifiable contravention. [hold 8s]
-N104 + | Option C only. Repeat breaches within 3 years and unquantifiable amounts are non-compoundable, and section three-a breaches are compounded exclusively by the Enforcement Directorate.
-N104 + | Question seven, no options: funds move between Vostro accounts at two Indian banks, and Form A-three reaches the beneficiary bank 11 working days after the transfer, with the claim lodged on day 14. What penalty does the remitting bank pay under FEDAI Rule four point six? [hold 8s]
-N104 + | Six thousand rupees. Press eleven, minus five, equals six; times one thousand, equals six thousand rupees, and the claim arrived within the 15-day window so the 10,000 rupee late-claim cap does not apply.
+N028 + | Two duties sit on every Authorised Person. Section ten-four: follow R-B-I's directions and never step outside its authorisation. Section ten-five: before a customer's deal, take a declaration that it will not break F-E-M-A. If the customer won't give it, the bank refuses in writing and, if it suspects a breach, reports to R-B-I.
+N028 + | December twenty twenty-three asked about exactly these compliance duties of A-D Category-One banks. Newer papers wrap them in a branch scene, and the trap is a deal put through on the customer's word alone.
+N057 + | The A-D categories came up in July twenty twenty-four, and December twenty twenty-four asked what an A-D Category-One bank needs to become a trading and clearing member on an exchange's currency segment.
+N057 + | Four things: net worth of at least five hundred crore rupees, the minimum prescribed capital, net N-P-A of three per cent or less, and a net profit in each of the last three years. Older lists say "C-R-A-R of ten per cent"; today's text asks for the minimum prescribed capital, buffer included.
+N082 + | The full form of F-E-D-A-I was itself a June twenty twenty-three question. Newer papers go further and swap roles: F-E-D-A-I called a bank supervisor, or given F-B-I-L's daily reference rate.
+N104 + | Before the round, one branch file in today's style. A customer at a South Bank branch in Mysuru wants to send money abroad, but refuses to sign the section ten-five declaration. What must the branch do? [hold 8s]
+N104 + | Refuse the deal in writing, and report to R-B-I if it suspects a breach. No declaration, no deal.
+N104 + | Step two: an audit at the same bank finds a late-reporting contravention of one crore twenty lakh rupees, its first. Who can compound it, and at what level? [hold 8s]
+N104 + | R-B-I, because it is not a section three-a case. One crore twenty lakh is above sixty lakh and within two point five crore, so a Deputy General Manager.
+N104 + | Step three: what does the application cost, and how fast must the money be paid once the order comes? [hold 8s]
+N104 + | Ten thousand rupees plus eighteen per cent G-S-T: eleven thousand eight hundred. The order comes within one hundred eighty days, and the sum must be paid within fifteen days of it.
+N104 + | Step four: two years later, the same kind of breach happens again. Can it be compounded? [hold 6s]
+N104 + | No. A similar contravention repeated within three years cannot be compounded; it goes to adjudication.
+N104 + | Now the past-exam round: four questions in today's forms.
+N104 + | Question one, three statements on a bank becoming a trading and clearing member in the exchange currency segment. One: net worth of at least five hundred crore rupees. Two: net N-P-A up to five per cent. Three: a net profit in each of the last three years. Which are correct? [hold 10s]
+N104 + | One and three. Net N-P-A must be three per cent or less.
+N104 + | Question two, the negative form. Which is NOT valid conduct for an A-D Category-One bank: taking the section ten-five declaration, refusing a doubtful deal and reporting it, putting through a deal outside its authorisation on an exporter's promise, or filing its returns on time? [hold 8s]
+N104 + | The deal outside its authorisation. Section ten-four never allows that.
+N104 + | Question three: under the twenty twenty-six regulations, a non-bank A-D Category-Two with twelve crore rupees of net worth is asked to settle a twenty-two lakh rupee import bill, and wants to appoint a travel agency as its Forex Correspondent. Are both allowed? [hold 8s]
+N104 + | Yes, both. Twenty-two lakh is within the twenty-five lakh limit per trade transaction, and A-D Two may appoint Forex Correspondents.
+N104 + | Question four, three statements. One: F-E-D-A-I is the Foreign Exchange Dealers' Association of India. Two: since its recognition as an S-R-O, F-E-D-A-I supervises banks alongside R-B-I. Three: F-E-D-A-I publishes month-end revaluation rates, while F-B-I-L publishes the daily reference rate. Which are correct? [hold 10s]
+N104 + | One and three. Supervision stays with R-B-I.
 ```
 
 ## Facts to add
