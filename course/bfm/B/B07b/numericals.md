@@ -1,5 +1,5 @@
 # B07b · Numericals (c1, 2026-11-26)
-All names, amounts, and figures are illustrative (Deccan Commercial Bank). Every sum has been verified two independent ways in Python (Decimal exact arithmetic and IIBF 8-function basic calculator key presses: + − × ÷ % √, 12 digits, no scientific keys); both methods match exactly. Rupees to 2 decimals where fractional, ratios to 2 decimals.
+All names, amounts, and figures are illustrative (South Bank). Every sum has been verified two independent ways in Python (Decimal exact arithmetic and IIBF 8-function basic calculator key presses: + − × ÷ % √, 12 digits, no scientific keys); both methods match exactly. Rupees to 2 decimals where fractional, ratios to 2 decimals.
 ________________
 Warm-up Recall · Last Class Homework (N003–N004)
 * Data: Market Risk Capital Charge = ₹32 crore. Find Market Risk RWA.
@@ -7,7 +7,7 @@ Warm-up Recall · Last Class Homework (N003–N004)
 * Method 2 (Independent check — divide by 8%): 32 ÷ 0.08 = → ₹400.00 crore. Both match.
 ________________
 Sum 1 (Worked, Full) · Gross Income from Net Profit (N016–N020)
-* Data (illustrative P&L of Deccan Commercial Bank, ₹ crore):
+* Data (illustrative P&L of South Bank, ₹ crore):
 * Net Profit = 140
 * Provisions & Contingencies (including tax) = 90
 * Operating Expenses (Schedule 16, including ₹12 cr outsourcing fees paid) = 170
@@ -52,7 +52,7 @@ Sum 3 (Worked, Faded) · TSA Single-Year Capital Charge with Negative Business L
    * Total: 24 + 18 + 9 = ₹51.00 crore; RWA = 51 ÷ 0.08 = ₹637.50 crore. Both match.
 ________________
 Sum 4 ("Your Turn", H: 15 s) · Full CRAR & Capital Adequacy Check (N062–N068)
-   * Data (illustrative Deccan Commercial Bank, ₹ crore):
+   * Data (illustrative South Bank, ₹ crore):
    * Credit Risk RWA = 7,850; Market Risk RWA = 1,400; Operational Risk RWA = 750 (from Sum 2).
    * CET1 Capital = 820; AT1 Capital = 130; Eligible Tier 2 Capital = 220.
    * (Trap item on screen: Investment Fluctuation Reserve of ₹20 crore — excluded from Tier 2 since 18 May 2026!) [F30]

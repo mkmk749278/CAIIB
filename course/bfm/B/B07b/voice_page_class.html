@@ -1,0 +1,150 @@
+<title>B07b Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>B07b voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>Say: "C-R-A-R" (not "crar"); "R-W-A"; "B-I-A"; "T-S-A"; "A-M-A"; "B-I-C" and "I-L-M"; "C-E-T-one", "A-T-one", "C-C-B", "I-F-R"; "H-T-M" and "A-F-S"; "Schedule sixteen"; "twelve point five"; "eight thousand crore"; "two lakh forty thousand crore". Never speak lesson codes aloud.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/bfm/B/B07b/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Warm-up & Opening Branch Moment + Chapter 1 · Gross Income Built from a P&L + Chapter 2 · Basic Indicator Approach and the 12.5 Multiplier + Chapter 3 · TSA Business Lines, AMA, and the Coming April 2027 Standardised Approach (N001–N069)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N069", "text": "Hello everyone, welcome back to your study desk. Today we add the last risk bucket, and test the full CRAR. Every sum today works on the eight keys of a basic calculator, so keep it beside you. First, last class's sum. The market-risk capital charge was thirty-six crore. What's the market-risk RWA? Four hundred and fifty crore. Thirty-six times twelve point five. A clean start. One recall from our capital tiers class. With the Capital Conservation Buffer included, what is India's minimum CET-one ratio? Eight percent. Five point five percent minimum plus two point five percent buffer. Keep that number close. Why does today matter? Operational RWA and the full CRAR came up in six of the last seven exam cycles, often as five-mark cases. By the end, you'll work out gross income, operational RWA, and every capital ratio from scratch. Picture South Bank again, with illustrative figures. Inspectors write three risk numbers on the board and ask: are you adequately capitalised? Total CRAR exceeds eleven point five percent, yet one officer says the bank still fails. Who is right? Is the officer wrong? Or do the layers inside capital tell a different story? Keep your guess. The last sum of today settles it. Let's start with gross income, from a profit and loss account. But first, how do RBI's twenty twenty-five Directions define operational risk? Loss from failed internal processes, people, systems, or external events. It includes legal risk, but excludes strategic and reputational risk. Look at India's Pillar one approaches on thirty-one December twenty twenty-six. Credit uses Standardised Approach; market uses Standardised Duration Method. For operational risk, Basic Indicator Approach. BIA. Is India's sole mandatory Pillar one method. Neither TSA nor AMA is live here. BIA uses Gross Income. From JAIIB accounts, bank P&L takes net interest plus other income, less opex and provisions. Gross Income equals Net Interest Income plus Net Non-Interest Income, kept gross of provisions, write-offs, and all operating expenses. From Net Profit, add back Provisions and Contingencies including tax, add back Schedule sixteen Operating Expenses, then subtract six excluded items. Here's a trap. Should outsourcing fees paid to vendors be deducted from gross income? Plenty of officers say yes. True or false? False. Gross Income stays gross of operating expenses including outsourcing fees paid, because outsourcing never erases operational risk. The six exclusions, first three: prior-year provision reversals, profit on property disposal, and realised gains or losses on banking-book HTM securities. Next three exclusions: legal settlement income in the bank's favour, extraordinary or irregular items, and insurance income or claims. One-off windfalls and insurance payouts do not show ongoing business scale, so RBI excludes them. Sum one for South Bank. Net profit one hundred and forty crore. Provisions and tax ninety. Operating expenses one hundred and seventy, including twelve crore of outsourcing fees. Also inside the P&L: twenty-five crore realised HTM bond profit, fifteen crore insurance claim, and ten crore prior-year provision reversal. Key presses: one forty, plus ninety, plus one seventy, minus twenty-five, minus fifteen, minus ten, equals three hundred and fifty crore. Notice we left the twelve crore outsourcing fee inside one seventy. Gross Income is three hundred fifty crore. Two quick ones on gross income. One. Does operational risk include strategic risk? Two. Are realised HTM bond gains part of gross income? Answers: one, no. It includes legal risk, not strategic or reputational risk. Two, no. Banking-book realised security gains are excluded. So build gross income from net profit: add back provisions and operating expenses, then strip out the six exclusions. Now we turn gross income into operational RWA. But first. Do we subtract outsourcing fees paid when we work out gross income? No. Outsourcing fees stay inside operating expenses. Now, how does BIA convert Gross Income into a capital charge? Under BIA, the bank holds fifteen percent. Called alpha. Of average positive annual Gross Income over the last three completed years. Write this down: if any year has zero or negative Gross Income, drop that year from both numerator and denominator. It's a three-year average, so surely we still divide by three? Most people do. Let's test that on South Bank. Three-year Gross Income is three fifty crore in year one, minus sixty crore in year two, and four fifty in year three. Year two is negative, so cross it out completely. Two positive years remain, so n equals two, not three. Key presses: three fifty plus four fifty equals eight hundred. Divide by two: four hundred crore average Gross Income. Multiply by alpha: four hundred times fifteen percent equals sixty crore. That's South Bank's operational risk capital charge. Two classic wrong answers: dividing eight hundred by three gives forty crore; including minus sixty gives thirty-seven crore. Both fail. Why drop negative years? A loss year should never shrink your capital cushion; if negative income distorts Pillar one, Pillar two applies. Now convert sixty crore capital charge into Operational Risk RWA. Multiply by twelve point five, or by one hundred divided by nine? Always multiply by twelve point five. Even though India's minimum CRAR is nine percent, RBI and Basel prescribe twelve point five. Key presses: sixty times twelve point five equals seven hundred fifty crore. That fills the third RWA bucket on our board. Two quick ones. One. What is alpha under BIA? Two. If one year has zero gross income, is n three, or two? Answers: one, fifteen percent. Two, n equals two. Both zero and negative years drop from numerator and denominator. So under BIA, drop zero or negative years from both the top and the bottom, then multiply by twelve point five. Now TSA, AMA, and the April twenty twenty-seven shift. But first: which multiplier turns an operational capital charge into RWA? Twelve point five. Never eleven point one one. Although India uses BIA today, the exam still tests Basel two's TSA. TSA splits bank activities into eight business lines across three beta rates: eighteen percent, fifteen percent, and twelve percent. Eighteen percent. The highest risk trio: Corporate Finance, Trading and Sales, and Payment and Settlement. Three lines, all eighteen percent. Fifteen percent. The middle pair: Commercial Banking and Agency Services. Just two lines sit at fifteen percent. Twelve percent. The retail and fund trio: Retail Banking, Asset Management, and Retail Brokerage. Three plus two plus three equals eight. Mapping exception: any activity that cannot be mapped to a business line goes to the highest beta. Eighteen percent. Now the sharpest BIA versus TSA trap. Under TSA, what happens when a whole year's combined charge across eight lines is negative? Most people guess: drop it, as in BIA. No. Negative lines offset positive lines within the year. A negative year becomes zero, and the denominator stays three. A TSA drill, and you do more of it. Retail banking two hundred at twelve percent. Commercial banking one hundred and twenty at fifteen percent. Trading and sales one hundred at eighteen percent. Add one twist: Corporate Finance is minus fifty crore at eighteen percent. Take eight seconds to find the year's total charge. Twenty-four plus eighteen plus eighteen minus nine equals fifty-one crore. Corporate Finance's minus nine offset the positive lines in that year. Quick pointer to AMA, Advanced Measurement Approach: internal model with supervisory approval, ninety-nine point nine percent confidence over one year, and four data elements. Insurance relief under AMA is capped at twenty percent. We cover AMA's four elements fully in our operational risk class. Now the major update. Issued, coming one April twenty twenty-seven. RBI replaces BIA with one Basel three Standardised Approach, no parallel run. The formula is BIC times ILM. Business Indicator sums Interest-Lease-Dividend, Services, and Financial components, averaged over three years. Know RBI's rupee buckets, not euro buckets: up to eight thousand crore at twelve percent; up to two lakh forty thousand crore at fifteen. Bucket three above two lakh forty thousand crore attracts eighteen percent. Bucket one sets ILM to one; Buckets two and three use ten-year net losses. Note that Credit SA, Market Risk SSA, CVA, and this operational approach are all issued, coming one April twenty twenty-seven. Two questions on TSA and what's coming. One. What beta applies to agency services under TSA? Two. What is RBI's bucket one rupee ceiling for twenty twenty-seven? Answers: one, fifteen percent. Paired with Commercial Banking. Two, eight thousand crore rupees at twelve percent, with ILM equal to one. So TSA keeps three in the denominator on negative years, and BIC times ILM starts in April twenty twenty-seven."}]}, {"file": "part_2.mp3", "section": "Chapter 4 · Total RWA, Full CRAR, and Capital Guardrails + Close (N070–N096)", "turns": [{"speaker": "Teacher", "first": "N070", "last": "N096", "text": "Now we pour all three buckets into the jar and check the full CRAR. But first: which three TSA lines carry an eighteen percent beta? Corporate finance, trading and sales, and payment and settlement. Now bring back South Bank's whiteboard and its capital stack. Total RWA equals Credit RWA plus Market RWA plus Operational RWA. Every capital ratio divides a capital tier by this same Total RWA. Check all three ratios with the two point five percent CCB: CET-one at least eight, Tier one nine point five, total CRAR eleven point five. Clear three outdated traps before calculating. First: Tier three capital is gone under Basel three; only CET-one, A-T-one, and Tier two exist. Second: within the nine percent minimum CRAR, Tier two caps at two percent of RWA. Not the old hundred percent of Tier one rule. Third, a fresh May twenty twenty-six rule: RBI's Sixth Amendment on eighteen May twenty twenty-six removed Investment Fluctuation Reserve from commercial banks' Tier two capital. If an exam sum slips IFR into a commercial bank's sheet, leave it out of Tier two. Your turn now. Fifteen seconds. South Bank has credit RWA seven thousand eight hundred and fifty, market RWA one thousand four hundred, and operational RWA seven hundred and fifty crore. Capital is CET-one eight hundred and twenty, A-T-one one hundred and thirty, eligible Tier two two hundred and twenty, plus twenty crore of IFR. Check all three ratios, and the surplus. Check your calculator. Total RWA: seven thousand eight fifty plus one thousand four hundred plus seven fifty equals ten thousand crore. CET-one ratio: eight twenty divided by ten thousand times hundred equals eight point two zero percent. Passes eight percent. Tier one capital: eight twenty plus one thirty equals nine fifty crore. Nine point five zero percent, right on the nine point five line. Ignore the twenty crore IFR: total capital is nine fifty plus two twenty, one thousand one hundred seventy crore. CRAR eleven point seven zero percent. Required capital at eleven point five percent is one thousand one hundred and fifty crore, leaving a twenty crore surplus. South Bank is adequately capitalised. Now the officer's point from the start. Even if CRAR beats eleven point five percent, CET-one below eight percent still fails. Always check all three layers. Two questions on the jar. One. Does IFR count in a commercial bank's Tier two capital? Two. What caps general provisions in Tier two? Answers: one, no. Removed on eighteen May twenty twenty-six. Two, one point two five percent of total Credit RWA. So check CET-one, Tier one and total CRAR separately, with no Tier three and no IFR. Now three traps mixed together. One. A BIA year with zero gross income. Divide by two or three? Two. A TSA year with a negative total. Divide by two or three? Three: operational capital charge to RWA. Twelve point five or eleven point one one? Answers: two for BIA, three for TSA, and twelve point five. Now the mind map. Name today's two new nodes, and the three ratios inside the second one. Operational RWA. Gross Income, BIA fifteen percent, twelve point five, TSA, coming BIC. And Full CRAR: eight, nine point five, eleven point five. You can now handle operational risk capital, operational risk quantification, and full CRAR checks under rules as at thirty-one December twenty twenty-six. Homework for tonight. Three years of gross income: two hundred and forty crore, zero, and three hundred and sixty crore. Find the BIA charge and the operational RWA. Next class, we work a full exam case study, and see what happens when RWA jumps twenty-five percent overnight. All three risk buckets are in the jar, and every ratio is checked. Rest well, and we'll solve the full case next class."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

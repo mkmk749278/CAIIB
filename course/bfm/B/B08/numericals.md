@@ -22,7 +22,7 @@ Ch 1 Pause Check · Q1 (N023–N024)
 * Data: Operational Risk Capital Charge = Rs 80 cr.
 * Method 1: 80 x 12.5 = -> Rs 1,000.00 crore.
 * Method 2: 80 / 0.08 = Rs 1,000.00 crore. Both match.
-Main 5-Question Case · Deccan Commercial Bank (Non-D-SIB, N030–N055)
+Main 5-Question Case · South Bank (Non-D-SIB, N030–N055)
 * Data: Credit RWA = Rs 15,000 cr; Market Risk Charge = Rs 200 cr; Operational Risk Charge = Rs 200 cr; CET1 = Rs 1,500 cr; AT1 = Rs 200 cr; Tier 2 = Rs 500 cr; PAT = Rs 300 cr; Net NPA = Rs 100 cr.
 Q1 · Total RWA (N032–N034)
 * Method 1:

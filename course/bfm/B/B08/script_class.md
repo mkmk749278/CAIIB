@@ -5,7 +5,7 @@
 * Facts: B08_fact_sheet (39 rows, [F1]–[F39]). Sums: B08_numericals (all solved two independent ways on 8-function calculator). Practice: B08_practice.
 * Rule version (opening card): "RBI (Commercial Banks – Prudential Norms on Capital Adequacy) Directions, 2025 (updated to 7 Oct 2026) · Fifth Amendment (8 May 2026) · Fourth Amendment (27 Apr 2026, coming 1 Apr 2027) · Eleventh Amendment (23 Oct 2026, coming 1 Apr 2027) · Dividend Directions 2026 (10 Mar 2026, eff. FY 2026-27) · RBI 2026 D-SIB List (23 Nov 2026) · CCyB Review (18 May 2026) · IFR Discontinuation (18 May 2026) · BCBS Basel III · as at 31 December 2026".
 * Greeting / goodbye (unique, checked against greetings.md): greeting "Welcome back to the desk, everyone. Keep your calculator handy; today we solve a full capital case."; goodbye "That's the capital case solved end to end. Put the calculator down, rest well, and I'll meet you next class."
-* Story: Illustrative bank Deccan Commercial Bank (non-D-SIB): Credit RWA Rs 15,000 crore, Market Risk Charge Rs 200 crore, Operational Risk Charge Rs 200 crore; CET1 Rs 1,500 crore, AT1 Rs 200 crore, Tier 2 Rs 500 crore; PAT Rs 300 crore, Net NPA Rs 100 crore; Total Exposure Measure Rs 40,000 crore. All names and numbers are illustrative and labelled so on screen.
+* Story: Illustrative bank South Bank (non-D-SIB): Credit RWA Rs 15,000 crore, Market Risk Charge Rs 200 crore, Operational Risk Charge Rs 200 crore; CET1 Rs 1,500 crore, AT1 Rs 200 crore, Tier 2 Rs 500 crore; PAT Rs 300 crore, Net NPA Rs 100 crore; Total Exposure Measure Rs 40,000 crore. All names and numbers are illustrative and labelled so on screen.
 * Holds: questions at least 3 s; one-step sums 8 s; "your turn" 15 s; blank-map recall 5 s.
 * Say it right: "C-R-A-R" (not "crar"); "R-W-A"; "C-E-T-one"; "A-T-one"; "C-C-B"; "C-C-y-B"; "D-SIB" ("dee-sib"); "S-R-E-P"; "I-F-R"; "P-A-T"; "N-P-A"; "fifteen thousand crore"; "seven point five zero per cent"; "twelve point five".
 * Not in this video: detailed credit risk weight tables and CRM haircuts (credit RWA class); duration-method disallowances (market-risk capital class); BIA/TSA gross-income build-up (operational-risk capital class); Basel history and Pillar 3 templates (Basel framework classes).
@@ -17,27 +17,27 @@
 
 ## Warm-up
 
-N001 · [warmly] Welcome back to the desk, everyone. Keep your calculator handy; today we solve a full capital case.
+N001 · Welcome back to the desk, everyone. Keep your calculator handy. Today we solve a full capital case.
 > 0 C: rule-version card (as at 31 Dec 2026) · 1 S: notebook page; title "Capital adequacy case study, exam style"
 
 
-N002 · Put your phone on silent. First, let us check last class's homework.
-> 1 S: homework card "Credit RWA Rs 6,000 cr · Market RWA Rs 800 cr · Op Risk Charge Rs 96 cr" (illustrative)
+N002 · First, last class's sum. Three years of gross income: two hundred and forty crore, zero, and three hundred and sixty crore. The B-I-A charge, and the operational R-W-A?
+> 1 S: homework card "GI: ₹240 cr · 0 · ₹360 cr → BIA charge? Op RWA?" · H: 8 s
 
 
-N003 · Credit R-W-A six thousand, market eight hundred, operational charge ninety-six crore. What is total R-W-A?
-> 1 N: "Total RWA = ?" · H: 8 s
+N003 · Drop the zero year from both the top and the bottom. Two hundred and forty plus three hundred and sixty is six hundred. Divide by two, three hundred. Fifteen per cent of that is forty-five crore.
+> 1 S: keys "240 + 360 = 600 ÷ 2 = 300 × 15 % = 45" · 2 B: cross out the zero year
 
 
-N004 · Multiply ninety-six by twelve point five, never divide by nine per cent. That gives one thousand two hundred crore.
-> 1 N: "96 x 12.5 = 1,200 cr" · B: box "12.5" [F12]
+N004 · And forty-five times twelve point five is five hundred and sixty-two point five crore of operational R-W-A. If you divided by three, you got thirty crore. That's the trap.
+> 1 S: keys "45 × 12.5 = 562.5" · 2 C: trap card "÷ 3 → ₹30 cr ✗"
 
 
-N005 · Add six thousand, eight hundred, and one thousand two hundred. Total R-W-A is eight thousand crore.
-> 1 N: "6,000 + 800 + 1,200 = Rs 8,000 cr" · B: underline "Rs 8,000 cr" [F1]
+N005 · Last class also promised a case where R-W-A jumps twenty-five per cent overnight. It's in today's set.
+> 1 N: "today: RWA +25 % overnight" [F1]
 
 
-N006 · Quick check from earlier classes. How big is India's capital conservation buffer, and which tier fills it?
+N006 · One more from earlier. How big is India's capital conservation buffer, and which tier fills it?
 > 1 N: "CCB = ? · Tier = ?" · H: 4 s
 
 
@@ -45,24 +45,24 @@ N007 · Two point five per cent of R-W-A, filled only by C-E-T-one, sitting abov
 > 1 N: "CCB: 2.5% · CET1 only · above 9%" [F17]
 
 
-N008 · Capital adequacy cases appeared in six of seven recent exam cycles. Today you master the full five-question case.
+N008 · Capital adequacy cases came up in six of the last seven exam cycles. Today we work the full five-question case.
 > 1 C: exam-signal badge "6 of 7 cycles" · 2 N: goal "5-question case + 4 variants + leverage ratio"
 
 ## Opening branch moment
 
-N009 · Look at Deccan Commercial Bank on screen, illustrative figures. Headline C-R-A-R is eleven per cent, well above nine.
-> 1 S: balance sheet & risk table "Deccan Commercial Bank (illustrative)" · 2 N: "CRAR = 11.00%"
+N009 · Look at South Bank on screen, illustrative figures again. Its headline C-R-A-R is eleven per cent, well above nine.
+> 1 S: balance sheet & risk table "South Bank (illustrative)" · 2 N: "CRAR = 11.00%"
 
 
-N010 · Many officers see eleven per cent and assume this bank can pay a full equity dividend.
+N010 · See eleven per cent, and you'd assume the bank can pay a full equity dividend.
 > 1 C: speech bubble "11% > 9% -> Pay full dividend?"
 
 
-N011 · Pause and decide. Can Deccan Commercial Bank declare an equity dividend this year, yes or no?
+N011 · Decide now. Can South Bank declare an equity dividend this year? Yes or no?
 > 1 C: two-option card "A: Yes · B: No" · H: 4 s
 
 
-N012 · Hold your answer. By chapter two's end, the rules settle this cleanly.
+N012 · Keep your answer. Question five of the case settles it.
 > 1 S: park question card in corner
 
 ## Chapter 1 · Read the case: the 60-second checklist
@@ -79,7 +79,7 @@ N015 · Under India's capital adequacy directions, every market or operational c
 > 1 N: "Charge x 12.5 = Notional RWA" · G: "12.5" [F11, F12]
 
 
-N016 · Many of you are thinking, India's minimum is nine per cent, so should we divide by nine per cent?
+N016 · India's minimum is nine per cent. So should we divide by nine per cent instead? That's what many officers think.
 > 1 C: trap card "Wrong: / 9% (x 11.11) · Right: x 12.5"
 
 
@@ -107,7 +107,7 @@ N022 · Third, spot the bank type: D-SIB or regular commercial bank. That change
 > 1 N: "3. Bank type: Non-D-SIB vs D-SIB" [F27, F37]
 
 
-N023 · Pause check, chapter one. First: operational risk charge is eighty crore. What is operational R-W-A?
+N023 · Two quick ones on the checks. First. The operational risk charge is eighty crore. What is operational R-W-A?
 > 1 S: pause-check card · 2 N: "Q1: Op charge Rs 80 cr -> Op RWA?" · H: 6 s
 
 
@@ -115,7 +115,7 @@ N024 · Eighty times twelve point five equals one thousand crore, using R-B-I's 
 > 1 N: "80 x 12.5 = Rs 1,000 cr" [F12]
 
 
-N025 · Second, with a twist: a commercial bank shows forty crore of old I-F-R. How much enters Tier two?
+N025 · Second, and this one catches people. A commercial bank shows forty crore of old I-F-R. How much enters Tier two?
 > 1 N: "Q2: IFR Rs 40 cr -> Tier 2?" · H: 4 s
 
 
@@ -123,16 +123,16 @@ N026 · Zero. I-F-R ended on eighteen May twenty twenty-six and moved below the 
 > 1 N: "Rs 0 (discontinued 18 May 2026)" [F14]
 
 
-N027 · One thing to remember: scan charge versus R-W-A, clean the capital stack, and spot bank type first.
+N027 · So before any case: charge or R-W-A, clean the capital stack, and spot the bank type.
 > 1 C: summary strip "Scan: x12.5 · Clean stack · Bank type"
 
 ## Chapter 2 · The five-question capital case
 
-N028 · Recall from chapter one: which two items never enter a commercial bank's regulatory capital today?
-> 1 S: chapter-2 header "5-Question Case: Deccan Commercial Bank" · H: 4 s
+N028 · Now the case itself. But first: which two items never enter a commercial bank's regulatory capital today?
+> 1 S: chapter-2 header "5-Question Case: South Bank" · H: 4 s
 
 
-N029 · Tier three capital and Investment Fluctuation Reserve. Now let us work Deccan Commercial Bank's five questions.
+N029 · Tier three capital and the investment fluctuation reserve. Now let's work South Bank's five questions.
 > 1 S: three RWA buckets + capital stack (illustrative) [F4, F14]
 
 
@@ -144,7 +144,7 @@ N031 · Capital after deductions: C-E-T-one one thousand five hundred, A-T-one t
 > 1 N: "CET1: 1,500 · AT1: 200 · Tier 2: 500 (Rs cr) · Non-D-SIB"
 
 
-N032 · Question one. What is Deccan Commercial Bank's total R-W-A? Pause and key it in.
+N032 · Question one. What is South Bank's total R-W-A? Pause and key it in.
 > 1 N: "Q1: Total RWA = ?" · H: 8 s
 
 
@@ -172,7 +172,7 @@ N038 · Total capital is two thousand two hundred divided by twenty thousand tim
 > 1 N: "2,200 / 20,000 x 100 = 11.00%" [F7]
 
 
-N039 · Question three. Does Deccan pass all three Pillar one minimums — five point five, seven, and nine per cent?
+N039 · Question three. Does South Bank pass all three Pillar one minimums: five point five, seven, and nine per cent?
 > 1 N: "Q3: Pillar 1 pass? (5.5% / 7.0% / 9.0%)" · H: 4 s
 
 
@@ -204,7 +204,7 @@ N046 · Under Table forty-six, C-E-T-one above seven point three seven five up t
 > 1 N: "Table 46: >7.375%–8.0% -> Conserve 40% (max 60% payout)" [F20]
 
 
-N047 · Question five — remember my opening question? Under the twenty twenty-six Dividend Directions, equity dividend rules are stricter.
+N047 · Question five, and it answers the opening question. Under the twenty twenty-six Dividend Directions, the equity dividend rules are stricter.
 > 1 S: recall opening question card · 2 C: card "2026 Dividend Directions (eff. FY 2026-27)" [F30]
 
 
@@ -224,7 +224,7 @@ N051 · Here z is strictly the bank's applicable D-SIB buffer. For any non-D-SIB
 > 1 N: "z = D-SIB buffer (0 for non-D-SIB)" · G: "z" [F33]
 
 
-N052 · Deccan's C-E-T-one is seven point five per cent, inside Bucket B-one up to eight per cent. Dividend allowed is zero.
+N052 · South Bank's C-E-T-one is seven point five per cent, inside bucket B-one, up to eight per cent. Dividend allowed: zero.
 > 1 N: "7.50% <= 8.0% (B1) -> 0% dividend" · B: box "Rs 0" [F32, F33]
 
 
@@ -240,7 +240,7 @@ N055 · Also check the aggregate cap: total equity dividend can never exceed sev
 > 1 N: "Aggregate cap <= 75% of PAT (75% x 300 = Rs 225 cr)" [F34]
 
 
-N056 · Pause check, chapter two. First: in the twenty twenty-six Dividend Directions, what does z mean?
+N056 · Two questions on the case. First. In the twenty twenty-six Dividend Directions, what does z mean?
 > 1 S: pause-check card · 2 N: "Q1: What is 'z'?" · H: 4 s
 
 
@@ -248,7 +248,7 @@ N057 · The applicable D-SIB buffer, zero for non-D-SIBs; C-C-B is already insid
 > 1 N: "z = D-SIB buffer (CCB already in 8%)" [F33]
 
 
-N058 · Second: a parent bank has solo C-E-T-one seven point eight and consolidated six point five per cent. Which governs C-C-B?
+N058 · Second. A parent bank has solo C-E-T-one of seven point eight per cent and consolidated six point five per cent. Which governs the C-C-B?
 > 1 N: "Q2: Solo 7.8% vs Consolidated 6.5%?" · H: 4 s
 
 
@@ -256,16 +256,16 @@ N059 · The lower one, six point five per cent, requiring eighty per cent earnin
 > 1 N: "Lower ratio (6.5%) -> Conserve 80%" [F20, F21]
 
 
-N060 · One thing to remember: check minimums first, buffers next, and separate C-C-B conservation from twenty twenty-six dividend buckets.
+N060 · So check minimums first, buffers next, and keep C-C-B conservation separate from the twenty twenty-six dividend buckets.
 > 1 C: summary strip "Minimums -> CCB Table 46 -> 2026 Dividend Table 1"
 
 ## Chapter 3 · Four exam variants IIBF loves
 
-N061 · Quick recall: if C-E-T-one is seven point five per cent, does a bank breach Pillar one minimums?
+N061 · Now four twists the exam likes. But first. If C-E-T-one is seven point five per cent, does a bank breach the Pillar one minimums?
 > 1 S: chapter-3 header "4 Exam Variants" · H: 3 s
 
 
-N062 · No, it passes five point five and only dips into C-C-B. Now watch four exam twists.
+N062 · No. It passes five point five and only dips into the C-C-B. Now the four twists.
 > 1 N: "4 Variants: Growth · Pillar 2 · Wrong statement · D-SIB" [F5, F19]
 
 
@@ -277,7 +277,7 @@ N064 · Divide two thousand two hundred crore by twenty-five thousand. New C-R-A
 > 1 N: "2,200 / 25,000 x 100 = 8.80% (< 9% breach)" · B: circle "8.80%" [F7]
 
 
-N065 · That breaches the nine per cent Pillar one minimum, while C-E-T-one drops to six per cent — hundred per cent conservation.
+N065 · That breaches the nine per cent Pillar one minimum, while C-E-T-one drops to six per cent. Hundred per cent conservation.
 > 1 N: "CET1: 1,500 / 25,000 = 6.00% -> 100% conservation" [F5, F20]
 
 
@@ -293,7 +293,7 @@ N068 · Variant three: statement trap. A bank has C-E-T-one five per cent, A-T-o
 > 1 N: "V3: CET1 5.0% · AT1 1.5% · Tier 2 3.0% -> Total 9.5%"
 
 
-N069 · One option claims, "Total capital is nine point five per cent, so Pillar one is met." Many candidates tick that.
+N069 · One option claims: total capital is nine point five per cent, so Pillar one is met. Many candidates tick that.
 > 1 C: trap card "Wrong: 9.5% total passes · Right: FAILS CET1 & Tier 1"
 
 
@@ -321,7 +321,7 @@ N075 · And C-C-y-B? Its range is zero to two point five per cent, but R-B-I con
 > 1 N: "CCyB: 0–2.5% framework · Status: 0% (not activated)" [F23, F24]
 
 
-N076 · Pause check, chapter three. First: what is H-D-F-C Bank's total C-E-T-one requirement including C-C-B and D-SIB?
+N076 · Two questions on the twists. First. What is H-D-F-C Bank's total C-E-T-one requirement, including the C-C-B and the D-SIB surcharge?
 > 1 S: pause-check card · 2 N: "Q1: HDFC total CET1 (min + CCB + D-SIB)?" · H: 5 s
 
 
@@ -337,12 +337,12 @@ N079 · Hundred per cent. All nine per cent C-E-T-one fills the nine per cent mi
 > 1 N: "9% used for min -> 0% CCB -> 100% conservation" [F18]
 
 
-N080 · One thing to remember: C-E-T-one fills minimums before buffers, Tier two never rescues Tier one, and D-SIB adds on top.
+N080 · So C-E-T-one fills minimums before buffers, Tier two never rescues Tier one, and the D-SIB surcharge sits on top.
 > 1 C: summary strip "CET1 -> Minimums first · No T2 rescue · + D-SIB"
 
 ## Chapter 4 · Leverage ratio both ways
 
-N081 · Recall from chapter three: which three Indian banks are on R-B-I's twenty twenty-six D-SIB list?
+N081 · Now the leverage ratio. But first: which three Indian banks are on R-B-I's twenty twenty-six D-SIB list?
 > 1 S: chapter-4 header "Leverage Ratio: Both Ways" · H: 3 s
 
 
@@ -354,7 +354,7 @@ N083 · The Basel three leverage ratio is Tier one capital divided by total expo
 > 1 N: "Leverage Ratio = Tier 1 / Exposure Measure x 100" · G: "Tier 1" [F36]
 
 
-N084 · It is a non-risk-based backstop using gross balance-sheet, derivative, S-F-T, and off-balance-sheet values — no risk weights, no collateral deduction.
+N084 · It is a non-risk-based backstop using gross balance-sheet, derivative, S-F-T, and off-balance-sheet values. No risk weights, no collateral deduction.
 > 1 C: trap card "No risk weights · No collateral · No loan-deposit netting" [F36, F38]
 
 
@@ -362,7 +362,7 @@ N085 · Minimum leverage ratio is four per cent for D-SIBs and three point five 
 > 1 N: "Minimum: D-SIB = 4.0% · Other banks = 3.5%" · B: box "4.0% / 3.5%" [F37]
 
 
-N086 · Way one: find the ratio. Deccan has Tier one of one thousand seven hundred crore and exposure of forty thousand crore.
+N086 · Way one: find the ratio. South Bank has Tier one of one thousand seven hundred crore and an exposure of forty thousand crore.
 > 1 N: "Way 1: Tier 1 Rs 1,700 cr · Exposure Rs 40,000 cr"
 
 
@@ -370,7 +370,7 @@ N087 · Press one thousand seven hundred divided by forty thousand times one hun
 > 1 N: "1,700 / 40,000 x 100 = 4.25% (>= 3.5% OK)" [F36, F37]
 
 
-N088 · Since Deccan is a non-D-SIB needing three point five per cent, four point two five per cent passes easily.
+N088 · South Bank is a non-D-SIB needing three point five per cent, so four point two five per cent passes easily.
 > 1 B: underline "4.25%" [F37]
 
 
@@ -390,7 +390,7 @@ N092 · Rule note: R-B-I's Eleventh Amendment of twenty-three October twenty twe
 > 1 C: badge "Issued, coming 1 Apr 2027: Leverage Ratio 2017 Standard (4% / 3.5% unchanged)" [F39]
 
 
-N093 · Pause check, chapter four. First: does collateral or a guarantee reduce the leverage ratio exposure measure?
+N093 · Two questions on leverage. First. Does collateral or a guarantee reduce the leverage ratio's exposure measure?
 > 1 S: pause-check card · 2 N: "Q1: Does collateral reduce Exposure Measure?" · H: 4 s
 
 
@@ -406,12 +406,12 @@ N096 · Disclosed on a quarter-end basis, and met at all times.
 > 1 N: "Disclosed: quarter-end · Met: at all times" [F37]
 
 
-N097 · One thing to remember: leverage uses Tier one over gross exposure — four per cent for D-SIBs, three point five for others.
+N097 · So leverage is Tier one over gross exposure. Four per cent for D-SIBs, three point five for others.
 > 1 C: summary strip "Tier 1 / Gross Exposure · 4.0% D-SIB / 3.5% others"
 
 ## Close
 
-N098 · Mixed check. A non-D-SIB has C-R-A-R eleven, C-E-T-one seven point nine, and leverage three point six per cent. Which rule restricts it?
+N098 · Now mix it all, the exam way. A non-D-SIB has C-R-A-R of eleven, C-E-T-one of seven point nine, and leverage of three point six per cent. Which rule restricts it?
 > 1 S: mixed-check card "CRAR 11% · CET1 7.9% · LR 3.6% · Non-D-SIB" · H: 6 s
 
 
@@ -419,7 +419,7 @@ N099 · C-C-B and the twenty twenty-six Dividend Directions. Minimums and levera
 > 1 N: "Minimums OK · LR OK · CCB 40% conserve · Dividend 0%" [F17, F20, F32, F37]
 
 
-N100 · Look at our blank capital branch on the Module B mind map. Name the four nodes from memory before they appear.
+N100 · Now the capital branch of the Module B mind map. Name its four nodes before they appear.
 > 1 S: Mind Map B with blank capital-sums & rulebook nodes · H: 5 s
 
 
@@ -431,17 +431,17 @@ N102 · You can now solve a full capital case, spot statement traps, apply D-SIB
 > 1 C: "You can now" card (D2.2; practice B3.7–B3.16)
 
 
-N103 · Tonight's homework. First: a non-D-SIB has Tier one of two thousand one hundred crore. Maximum leverage exposure?
+N103 · Homework for tonight. First. A non-D-SIB has Tier one of two thousand one hundred crore. Its maximum leverage exposure?
 > 1 N: "HW1: Non-D-SIB · Tier 1 Rs 2,100 cr · Max exposure?"
 
 
-N104 · Second: a Bucket one D-SIB has C-E-T-one ten point five per cent, Adjusted P-A-T four hundred, P-A-T five hundred crore. Max dividend?
+N104 · Second. A bank's C-E-T-one is six point nine per cent. What share of its earnings must the C-C-B conserve?
 > 1 N: "HW2: Bucket 1 D-SIB (z=0.20%) · CET1 10.5% · Adj PAT Rs 400 cr · PAT Rs 500 cr"
 
 
-N105 · Next class we enter the dealing room: a dealer holds one hundred crore of bonds — what is our worst loss tomorrow?
+N105 · Next class we enter the dealing room. Who watches a dealer's bond book, and who sets the limits?
 > 1 S: preview card "Next class: Market risk & the dealing room"
 
 
-N106 · [warmly] That's the capital case solved end to end. Put the calculator down, rest well, and I'll meet you next class.
+N106 · That's the capital case solved, end to end. Put the calculator down, rest well, and we'll meet in the dealing room.
 > 1 S: closing card

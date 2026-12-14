@@ -5,7 +5,7 @@
 * Facts: B05_fact_sheet (F1–F29). Sums: B05_numericals. Practice: B05_practice.
 * Rule version (opening card): "RBI (Commercial Banks – Prudential Norms on Capital Adequacy) Directions, 2025 (updated Oct 2026) · Fifth Amendment (8 May 2026, quarterly profits) · Sixth Amendment & Investment Portfolio Second Amendment (18 May 2026, IFR discontinued) · Fourth Amendment (27 Apr 2026, ECL Tier 2, coming 1 Apr 2027) · Eleventh Amendment (23 Oct 2026, Leverage Ratio 2017 Standard, coming 1 Apr 2027) · Dividend Directions 2026 (10 Mar 2026, from FY 2026-27) · CCyB Review (18 May 2026) · 2026 D-SIB List (23 Nov 2026) · BCBS CAP10 / SCO40 / RBC40 / LEV20 · as at 31 December 2026".
 * Greeting / goodbye (new, checked against greetings.md): greeting "Welcome back, everyone. Today we stack the bricks that keep a bank standing when losses hit."; goodbye "That's the capital stack, brick by brick. Put the notebook away, rest up, and I'll see you in the next class."
-* Story: Two illustrative Indian commercial banks—Deccan Bank and Kaveri Bank—both report 12% CRAR on 31 March. Deccan Bank pays a cash dividend; Kaveri Bank is blocked from paying one. All bank names and figures are illustrative.
+* Story: Two illustrative Indian commercial banks—South Bank and Coastal Bank—both report 12% CRAR on 31 March. South Bank pays a cash dividend; Coastal Bank is blocked from paying one. All bank names and figures are illustrative.
 * Holds: questions at least 3 s; one-step sums 8 s; "your turn" 15 s; map 3–5 s per node.
 * Say it right: "C-E-T-one" for CET1; "A-T-one" for AT1; "C-R-A-R"; "C-C-B"; "C-C-y-B"; "D-SIB" ("dee-sib"), "G-SIB" ("gee-sib"); "P-O-N-V"; "I-F-R"; "P-A-T".
 * Not in this video: Basel I/II history, ICAAP, SREP, Pillar 3 (previous two classes); credit RWA, risk weights, CCFs, CRM (next class); market and operational risk capital charges and full CRAR case drill (later classes); LCR and NSFR (later liquidity classes).
@@ -17,20 +17,20 @@
 
 ## Warm-up
 
-N001 · [warmly] Welcome back, everyone. Today we stack the bricks that keep a bank standing when losses hit.
+N001 · Welcome back, everyone. Today we stack the bricks that keep a bank standing when losses hit.
 > 0 C: rule-version card (as at 31 December 2026) · 1 S: notebook page; title "The capital stack"
 
 
-N002 · Keep your calculator close. First, two quick checks from earlier classes.
-> 1 S: small calculator icon in margin
+N002 · Keep your calculator close. First, last class's card. Did you get the four S-R-P principles and the three quarterly D-F tables down from memory?
+> 1 S: homework card "4 SRP principles · 3 quarterly DF tables" · H: 4 s
 
 
-N003 · Last class, we split Pillar two. Who writes the I-C-A-A-P, and who runs the S-R-E-P?
-> 1 S: recall card "ICAAP = ? · SREP = ?" · H: 3 s
+N003 · Check yourself. Principles one and three are the bank's job, two and four are R-B-I's. And the quarterly tables are D-F two, three and four. Now the question I left you with. Inside India's nine per cent, how much must be Common Equity Tier one?
+> 1 N: "P1, P3 = bank · P2, P4 = RBI · DF2, DF3, DF4 quarterly ✓" · 2 S: question card "inside 9 % → CET1 = ?" · H: 3 s
 
 
-N004 · The bank writes I-C-A-A-P; R-B-I runs S-R-E-P. Good start.
-> 1 N: "ICAAP = bank · SREP = RBI ✓"
+N004 · Five and a half per cent. Hold that number. By the end of today you'll see where it sits, and what stacks on top of it.
+> 1 N: "CET1 minimum 5.5 % ✓"
 
 
 N005 · Reach further back. When unexpected losses hit a bank, what absorbs them—provisions or capital?
@@ -42,20 +42,20 @@ N006 · Capital. Provisions cover expected loss; capital absorbs unexpected loss
 
 ## Opening
 
-N007 · Picture two Indian commercial banks on thirty-first March: Deccan Bank and Kaveri Bank. Both illustrative.
-> 1 S: two cards "Deccan Bank · CRAR 12% (illustrative)" and "Kaveri Bank · CRAR 12% (illustrative)"
+N007 · Picture two banks on thirty-first March: South Bank and Coastal Bank. Both illustrative.
+> 1 S: two cards "South Bank · CRAR 12% (illustrative)" and "Coastal Bank · CRAR 12% (illustrative)"
 
 
-N008 · Both report twelve per cent C-R-A-R and positive profit. Yet Deccan pays a dividend, while Kaveri cannot pay a rupee.
-> 1 G: "CRAR 12%" glows green · 2 S: green tick on Deccan's tap; red lock on Kaveri's tap
+N008 · Both report twelve per cent C-R-A-R and a profit. Yet South Bank pays a dividend, while Coastal Bank can't pay a rupee.
+> 1 G: "CRAR 12%" glows green · 2 S: green tick on South Bank's tap; red lock on Coastal Bank's tap
 
 
-N009 · Same twelve per cent C-R-A-R. How can one bank pay while the other cannot? Lock your guess.
+N009 · Same twelve per cent C-R-A-R. How can one bank pay while the other can't? Make a guess, and keep it.
 > 1 B: circle both 12% figures · H: 3 s
 
 ## Chapter 1 · What counts as capital?
 
-N010 · Chapter one: what counts as capital. Commercial banks meet capital norms at both solo and consolidated levels.
+N010 · Let's start with what counts as capital. Commercial banks meet capital norms at both solo and consolidated levels.
 > 1 S: chapter title "1 · What counts as capital?" · 2 N: "solo + consolidated levels" [F1]
 
 
@@ -71,7 +71,7 @@ N013 · Tier two is gone-concern capital. It absorbs losses only in liquidation 
 > 1 N: "Tier 2 = gone-concern (liquidation)" · 2 B: underline "liquidation" [F3]
 
 
-N014 · Many of you remember Tier three from older books. Where does Tier three sit today?
+N014 · If you studied from older books, you'll remember Tier three. Where does Tier three sit today?
 > 1 N: thought bubble "Tier 3 for market risk?" · H: 3 s
 
 
@@ -119,7 +119,7 @@ N025 · Both A-T-one and Tier two carry a Point of Non-Viability clause, letting
 > 1 N: "PONV: RBI write-off / conversion before public bailout" [F6]
 
 
-N026 · Pause check for chapter one. One. Which capital tier absorbs losses while the bank stays open?
+N026 · Three questions on the bricks. One. Which capital tier absorbs losses while the bank stays open?
 > 1 S: card "Q1: absorbs losses while running?" · H: 3 s
 
 
@@ -127,7 +127,7 @@ N027 · Tier one—going-concern capital. Two. What is India's A-T-one write-dow
 > 1 N: "Tier 1 ✓" · 2 S: card "Q2: India AT1 trigger?" · H: 3 s
 
 
-N028 · Six point one two five per cent C-E-T-one. Three, the twist. Does three-year subordinated debt qualify for Tier two?
+N028 · Six point one two five per cent C-E-T-one. Three, and this one catches people. Does three-year subordinated debt qualify for Tier two?
 > 1 N: "6.125% ✓" · 2 S: card "Q3: 3-year subordinated debt → Tier 2?" · H: 3 s
 
 
@@ -135,12 +135,12 @@ N029 · No: Tier two debt needs at least five years original maturity.
 > 1 N: "No (min 5 yrs) ✓" [F8]
 
 
-N030 · [seriously] One thing from chapter one: Tier one keeps the bank alive, Tier two cushions liquidation, and Tier three is gone.
+N030 · So Tier one keeps the bank alive, Tier two cushions a liquidation, and Tier three is gone.
 > 1 S: chapter-one bricks dim slightly
 
 ## Chapter 2 · India's minimums and the Capital Conservation Buffer
 
-N031 · Chapter two: minimums and the buffer. Quick recall: which two parts make up Tier one?
+N031 · Now the minimums and the first buffer. But first: which two parts make up Tier one?
 > 1 S: chapter title "2 · Minimums and the CCB" · H: 3 s
 
 
@@ -164,7 +164,7 @@ N036 · Now add the Capital Conservation Buffer, or C-C-B: two point five per ce
 > 1 S: blue CCB brick "2.5% CET1" drops onto the stack [F12]
 
 
-N037 · Many of you wonder: is C-C-B already inside the nine per cent minimum?
+N037 · Here's a question officers often get wrong. Is the C-C-B already inside the nine per cent minimum?
 > 1 N: thought bubble "CCB inside 9%?" · H: 3 s
 
 
@@ -196,23 +196,23 @@ N044 · Up to seven point three seven five: sixty per cent. Up to eight per cent
 > 1 N: ">6.75%–7.375% → 60% · >7.375%–8.0% → 40% · >8.0% → 0%" [F14]
 
 
-N045 · Back to our opening puzzle. Deccan Bank holds nine per cent C-E-T-one, one A-T-one, and two Tier two—above eight per cent.
-> 1 S: Deccan stack "CET1 9% + AT1 1% + T2 2% = 12% ✓" [F12, F14]
+N045 · Back to our opening puzzle. South Bank holds nine per cent C-E-T-one, one A-T-one, and two Tier two. After meeting every minimum, it has three per cent of C-E-T-one to spare. That's more than the whole buffer.
+> 1 S: South Bank stack "CET1 9% + AT1 1% + T2 2% = 12% ✓" [F12, F14]
 
 
-N046 · Kaveri Bank holds six per cent C-E-T-one, one A-T-one, and five Tier two. Same twelve per cent total, yet locked at full conservation.
-> 1 S: Kaveri stack "CET1 6% + AT1 1% + T2 5% = 12%" · 2 G: "6% → 100% locked" [F14]
+N046 · Coastal Bank holds six per cent C-E-T-one, one A-T-one, and five Tier two. Same twelve per cent total. But its C-E-T-one is all used up meeting the minimums, so its buffer is empty, and the dividend tap is fully shut.
+> 1 S: Coastal Bank stack "CET1 6% + AT1 1% + T2 5% = 12%" · 2 G: "6% → 100% locked" [F14]
 
 
 N047 · C-C-B applies at both solo and consolidated levels; the lower C-E-T-one ratio governs the band.
 > 1 N: "solo vs consolidated → LOWER CET1 governs" [F15]
 
 
-N048 · Pause check for chapter two. One. Minimum C-E-T-one plus C-C-B in India?
+N048 · Two questions on the buffer. One. Minimum C-E-T-one plus C-C-B in India?
 > 1 S: card "Q1: CET1 + CCB = ?" · H: 3 s
 
 
-N049 · Eight per cent. Two, the twist. Solo C-E-T-one is seven per cent; consolidated is six point five. Which conservation band applies?
+N049 · Eight per cent. Two, and this one catches people. Solo C-E-T-one is seven per cent; consolidated is six point five. Which conservation band applies?
 > 1 N: "8.0% ✓" · 2 S: card "Q2: solo 7.0%, consolidated 6.5%" · H: 3 s
 
 
@@ -220,12 +220,12 @@ N050 · Eighty per cent, because the lower ratio—six point five—governs.
 > 1 N: "80% conserved (6.5% governs) ✓" [F14, F15]
 
 
-N051 · [seriously] One thing from chapter two: five-five, seven, nine, plus two-five C-C-B equals eight and eleven-five—and C-E-T-one unlocks the dividend tap.
+N051 · So, five and a half, seven, nine, plus two and a half of C-C-B gives eight and eleven and a half. And spare C-E-T-one is what opens the dividend tap.
 > 1 S: chapter-two cards dim to grey
 
 ## Chapter 3 · CCyB and Systemically Important Banks
 
-N052 · Chapter three: two extra buffers above C-C-B. Recall: which capital funds C-C-B?
+N052 · Now two extra buffers above the C-C-B. But first: which capital funds the C-C-B?
 > 1 S: chapter title "3 · CCyB and SIFIs" · H: 3 s
 
 
@@ -305,7 +305,7 @@ N071 · Exception for foreign bank branches: if both G-SIB and D-SIB apply, the 
 > 1 N: "G-SIB + D-SIB branch → HIGHER of the two" [F22]
 
 
-N072 · Pause check for chapter three. One. Upper credit-to-G-D-P gap threshold for C-C-y-B?
+N072 · Two questions on these buffers. One. The upper credit-to-G-D-P gap threshold for the C-C-y-B?
 > 1 S: card "Q1: CCyB upper gap threshold?" · H: 3 s
 
 
@@ -317,12 +317,12 @@ N074 · H-D-F-C Bank, at eight point four zero per cent—five-five plus two-fiv
 > 1 N: "HDFC Bank · 8.40% ✓" [F21]
 
 
-N075 · [seriously] One thing from chapter three: C-C-y-B is three to fifteen points and currently zero; S-B-I, H-D-F-C, and I-C-I-C-I add zero-eight, zero-four, and zero-two.
+N075 · So the C-C-y-B works on a three to fifteen point gap and is zero today. And S-B-I, H-D-F-C Bank and I-C-I-C-I Bank add point eight, point four and point two.
 > 1 S: chapter-three cards dim to grey
 
 ## Chapter 4 · Leverage ratio and 2026 rule updates
 
-N076 · Chapter four: leverage ratio and twenty twenty-six updates. Recall: what sits in the numerator of C-R-A-R?
+N076 · Now the leverage ratio, and this year's changes. First: what sits in the numerator of C-R-A-R?
 > 1 S: chapter title "4 · Leverage ratio and 2026 updates" · H: 3 s
 
 
@@ -330,7 +330,7 @@ N077 · Total capital. By contrast, the leverage ratio puts only Tier one in the
 > 1 S: plain wooden ruler "Leverage Ratio = Tier 1 ÷ Total Exposure × 100" [F23]
 
 
-N078 · Many assume the denominator uses risk weights. It does not—leverage ratio is a non-risk-based backstop.
+N078 · Does the leverage ratio's denominator use risk weights? Many assume so. It doesn't. The leverage ratio is a backstop that ignores risk.
 > 1 C: trap card "denominator = Total Exposure (NO risk weights) ✓" [F23]
 
 
@@ -402,7 +402,7 @@ N095 · Payouts apply to Adjusted P-A-T—profit after tax minus fifty per cent 
 > 1 N: "Adjusted PAT = PAT − 50% Net NPA · aggregate cap 75% PAT" [F29]
 
 
-N096 · Pause check for chapter four. One. Minimum leverage ratio for a D-SIB in India?
+N096 · Three questions on leverage and the changes. One. Minimum leverage ratio for a D-SIB in India?
 > 1 S: card "Q1: D-SIB minimum leverage ratio?" · H: 3 s
 
 
@@ -410,7 +410,7 @@ N097 · Four per cent. Two. Does I-F-R count in a commercial bank's Tier two cap
 > 1 N: "4.0% ✓" · 2 S: card "Q2: IFR in Tier 2 (Dec 2026)?" · H: 3 s
 
 
-N098 · No—discontinued eighteenth May twenty twenty-six. Three, the twist. In the twenty twenty-six dividend bands, what is z?
+N098 · No. Discontinued on the eighteenth of May, twenty twenty-six. Three, and this one catches people. In the twenty twenty-six dividend bands, what is z?
 > 1 N: "No (ended 18 May 2026) ✓" · 2 S: card "Q3: what is 'z' in (8 + z)%?" · H: 3 s
 
 
@@ -418,12 +418,12 @@ N099 · The bank's applicable D-SIB buffer—zero for non-D-SIBs.
 > 1 N: "z = D-SIB buffer ✓" [F29]
 
 
-N100 · [seriously] One thing from chapter four: leverage is Tier one over unweighted exposure—four per cent D-SIB, three-five others—and I-F-R is gone for commercial banks.
+N100 · So leverage is Tier one over unweighted exposure, four per cent for D-SIBs and three and a half for others. And the I-F-R is gone for commercial banks.
 > 1 S: chapter-four cards dim to grey
 
 ## Close
 
-N101 · Quick mixed check. One. A bank's C-E-T-one is six point five per cent. What share of earnings must C-C-B conserve?
+N101 · Now mix them, the way the exam does. One. A bank's C-E-T-one is six point five per cent. What share of earnings must the C-C-B conserve?
 > 1 S: mixed-check card "1 · CET1 6.5% → CCB conservation?" · H: 5 s
 
 
@@ -439,7 +439,7 @@ N104 · One point two five per cent of credit risk-weighted assets.
 > 1 N: "1.25% of credit RWA ✓" [F27]
 
 
-N105 · Now fill our mind map from memory. Branch three, Basel. First node: capital stack.
+N105 · Now the mind map. Say each node before I reveal it. First node: the capital stack.
 > 1 M: Mind Map B branch "the rulebook: Basel"; nodes "capital stack · buffers · D-SIBs · leverage ratio" empty (amber) · H: 4 s
 
 
@@ -459,7 +459,7 @@ N109 · Tier one over unweighted exposure—four per cent D-SIBs, three-five oth
 > 1 M: node "leverage ratio" fills; branch completes
 
 
-N110 · Homework tonight: a non-D-SIB has Tier one capital of five thousand two hundred fifty crore. Find its maximum total exposure.
+N110 · Homework for tonight. A non-D-SIB has Tier one capital of five thousand two hundred and fifty crore. Find its maximum total exposure.
 > 1 S: homework card "Non-D-SIB (3.5%) · Tier 1 = ₹5,250 cr · Max exposure = ? (illustrative)"
 
 
@@ -467,5 +467,5 @@ N111 · Next class, we build the denominator of C-R-A-R: turning loans, letters 
 > 1 S: card face down "Next class: Credit RWA"
 
 
-N112 · [warmly] That's the capital stack, brick by brick. Put the notebook away, rest up, and I'll see you in the next class.
+N112 · That's the capital stack, brick by brick. Put the notebook away, rest up, and next class we weigh the loan book.
 > 1 S: the notebook light dims

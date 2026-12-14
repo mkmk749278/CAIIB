@@ -7,7 +7,7 @@ Warm-up · Previous class homework check (N002–N003)
    * Total Capital + CCB: 9 + 2.5 = → 11.5%
 * Method 2 (Independent check): 11.5 − 8.0 = 3.5% (equals max AT1 1.5% + max Tier 2 2.0%). Both match.
 Sum 1 · Opening corporate customer: loan + trade LC + financial guarantee (Full worked, N079–N084)
-* Data: Kaveri Cables (illustrative), domestic corporate rated A (risk weight 50% [F12]).
+* Data: Vizag Cables (illustrative), domestic corporate rated A (risk weight 50% [F12]).
    1. Drawn term loan: ₹100 crore (on-balance sheet).
    2. Short-term self-liquidating documentary trade LC: ₹50 crore (CCF 20% [F30]).
    3. Financial guarantee for a credit facility: ₹40 crore (CCF 100% [F28]).

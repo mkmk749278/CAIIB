@@ -1,0 +1,150 @@
+<title>B05 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>B05 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>Say: "C-E-T-one" for CET1; "A-T-one" for AT1; "C-R-A-R"; "C-C-B"; "C-C-y-B"; "D-SIB" ("dee-sib"), "G-SIB" ("gee-sib"); "P-O-N-V"; "I-F-R"; "P-A-T".</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/bfm/B/B05/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Warm-up + Opening + Chapter 1 · What counts as capital? + Chapter 2 · India's minimums and the Capital Conservation Buffer + Chapter 3 · CCyB and Systemically Important Banks (N001–N075)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N075", "text": "Welcome back, everyone. Today we stack the bricks that keep a bank standing when losses hit. Keep your calculator close. First, last class's card. Did you get the four SRP principles and the three quarterly DF tables down from memory? Check yourself. Principles one and three are the bank's job, two and four are RBI's. And the quarterly tables are DF two, three and four. Now the question I left you with. Inside India's nine per cent, how much must be Common Equity Tier one? Five and a half per cent. Hold that number. By the end of today you'll see where it sits, and what stacks on top of it. Reach further back. When unexpected losses hit a bank, what absorbs them: provisions or capital? Capital. Provisions cover expected loss; capital absorbs unexpected loss. Buffers, leverage, and D-SIBs appear across nearly every exam cycle. Picture two banks on thirty-first March: South Bank and Coastal Bank. Both illustrative. Both report twelve per cent CRAR and a profit. Yet South Bank pays a dividend, while Coastal Bank can't pay a rupee. Same twelve per cent CRAR. How can one bank pay while the other can't? Make a guess, and keep it. Let's start with what counts as capital. Commercial banks meet capital norms at both solo and consolidated levels. Under Basel three in India, regulatory capital has three layers only: CET-one, A-T-one, and Tier two. CET-one and A-T-one together form Tier one, called going-concern capital. It absorbs losses while the bank keeps running. Tier two is gone-concern capital. It absorbs losses only in liquidation or at non-viability. If you studied from older books, you'll remember Tier three. Where does Tier three sit today? Nowhere. Basel three abolished Tier three completely. Only CET-one, A-T-one, and Tier two remain. Inside CET-one: paid-up equity shares, share premium, statutory reserves, free reserves, and previous-year profit balance. It also takes AFS reserve, revaluation reserves at fifty-five per cent discount, and foreign currency translation reserve at twenty-five per cent discount. From CET-one, banks deduct goodwill, intangibles, loss deferred tax assets, own shares, and Level three unrealised gains. Next brick: A-T-one. Two instruments qualify: Perpetual Non-Cumulative Preference Shares and Perpetual Debt Instruments. A-T-one has no maturity, no put option, and no step-up. Call is allowed only after five years with RBI approval. Banks may cancel A-T-one coupons anytime without default. If CET-one hits six point one two five per cent, A-T-one converts or writes down. Overseas A-T-one perpetual bonds are capped at one point five per cent of risk-weighted assets. Top brick: Tier two. It holds subordinated debt and dated or cumulative preference shares, minimum five-year maturity, plus general provisions. Over their last five years, Tier two bonds take a progressive discount: twenty, forty, sixty, eighty, and one hundred per cent. Both A-T-one and Tier two carry a Point of Non-Viability clause, letting RBI write them off before public funds enter. Three questions on the bricks. One. Which capital tier absorbs losses while the bank stays open? Tier one: going-concern capital. Two. What is India's A-T-one write-down trigger? Six point one two five per cent CET-one. Three, and this one catches people. Does three-year subordinated debt qualify for Tier two? No: Tier two debt needs at least five years original maturity. So Tier one keeps the bank alive, Tier two cushions a liquidation, and Tier three is gone. Now the minimums and the first buffer. But first: which two parts make up Tier one? CET-one and A-T-one. India sets every Pillar one minimum one percentage point higher than global Basel three. Write this down: minimum CET-one is five point five per cent; Tier one is seven; total CRAR is nine. Within seven per cent Tier one, A-T-one can fill at most one point five per cent. Within nine per cent total capital, Tier two can fill at most two per cent. Excess CET-one can always fill higher layers. Now add the Capital Conservation Buffer, or CCB: two point five per cent of risk-weighted assets, held only in CET-one. Here's a question officers often get wrong. Is the CCB already inside the nine per cent minimum? No. CCB sits above the minimums. CET-one plus CCB equals eight per cent; total capital plus CCB equals eleven point five. Watch this priority rule: CET-one must first meet five-five, seven, and nine per cent before any spare CET-one counts as CCB. So a bank with nine per cent CET-one and zero A-T-one or Tier two has zero CCB and faces a hundred per cent payout lock. Dipping into CCB during stress does not halt operations, but closes a tap on dividends, buybacks, A-T-one coupons, and staff bonuses. The buffer splits into four bands of zero point six two five per cent. Five-five to six point one two five per cent CET-one: conserve one hundred per cent. Up to six point seven five: eighty per cent. Up to seven point three seven five: sixty per cent. Up to eight per cent: forty per cent. Above eight: zero restriction. Back to our opening puzzle. South Bank holds nine per cent CET-one, one A-T-one, and two Tier two. After meeting every minimum, it has three per cent of CET-one to spare. That's more than the whole buffer. Coastal Bank holds six per cent CET-one, one A-T-one, and five Tier two. Same twelve per cent total. But its CET-one is all used up meeting the minimums, so its buffer is empty, and the dividend tap is fully shut. CCB applies at both solo and consolidated levels; the lower CET-one ratio governs the band. Two questions on the buffer. One. Minimum CET-one plus CCB in India? Eight per cent. Two, and this one catches people. Solo CET-one is seven per cent; consolidated is six point five. Which conservation band applies? Eighty per cent, because the lower ratio, six point five, governs. So, five and a half, seven, nine, plus two and a half of CCB gives eight and eleven and a half. And spare CET-one is what opens the dividend tap. Now two extra buffers above the CCB. But first: which capital funds the CCB? Only CET-one. Both buffers in this chapter are also funded solely in CET-one. First is the Countercyclical Capital Buffer, or CC-y-B: built in credit booms, released in downturns. CC-y-B ranges from zero to two point five per cent of risk-weighted assets: never above two point five. RBI's main indicator is the credit-to-G-D-P gap, read alongside gross NPA growth and supplementary credit indicators. Below three percentage points, CC-y-B is zero. Between three and fifteen percentage points, it rises gradually to two point five per cent. RBI normally gives four quarters' notice to build CC-y-B, and can release it all at once in stress. Is CC-y-B active in India on our December twenty twenty-six cut-off? Not activated. In its eighteenth May twenty twenty-six review, RBI kept CC-y-B at zero. Second extra brick: Systemically Important Banks: banks whose failure would shake the wider economy. Globally, Basel scores G-SIBs across five equal twenty per cent categories: cross-jurisdictional activity, size, interconnectedness, substitutability, and complexity. G-SIB surcharges run from one per cent in bucket one to two-five in bucket four, with an empty bucket five at three-five. In India, RBI screens banks with exposure of at least two per cent of GDP using four categories. Size carries forty per cent weight; interconnectedness, substitutability, and complexity carry twenty per cent each. D-SIB buckets step up by zero point two zero: bucket one zero point two zero, up to empty bucket five at one per cent. On twenty-third November twenty twenty-six, RBI named three D-SIBs: SBI in bucket four at zero point eight zero per cent. HDFC Bank sits in bucket two at zero point four zero; ICICI Bank sits in bucket one at zero point two zero. Quick D-SIB sum: what is SBI's total minimum CET-one ratio including CCB and its surcharge? Press five point five plus two point five plus zero point eight: eight point eight zero per cent. Total capital with buffers: twelve point three. Exception for foreign bank branches: if both G-SIB and D-SIB apply, the branch holds the higher surcharge, never both. Two questions on these buffers. One. The upper credit-to-G-D-P gap threshold for the CC-y-B? Fifteen percentage points. Two. Which bank sits in D-SIB bucket two, and what is its total CET-one floor? HDFC Bank, at eight point four zero per cent: five-five plus two-five plus zero-four. So the CC-y-B works on a three to fifteen point gap and is zero today. And SBI, HDFC Bank and ICICI Bank add point eight, point four and point two."}]}, {"file": "part_2.mp3", "section": "Chapter 4 · Leverage ratio and 2026 rule updates + Close (N076–N112)", "turns": [{"speaker": "Teacher", "first": "N076", "last": "N112", "text": "Now the leverage ratio, and this year's changes. First: what sits in the numerator of CRAR? Total capital. By contrast, the leverage ratio puts only Tier one in the numerator. Does the leverage ratio's denominator use risk weights? Many assume so. It doesn't. The leverage ratio is a backstop that ignores risk. Total exposure sums on-balance-sheet assets, derivatives, securities financing, and off-balance-sheet items, with no collateral relief and no loan-deposit netting. Global Basel minimum is three per cent. India requires four per cent for D-SIBs and three point five for other banks, at all times. Worked sum: a non-D-SIB has four thousand two hundred crore Tier one and one lakh crore exposure. Press four two zero zero divided by one zero zero zero zero zero times one hundred equals four point two zero per cent: compliant. Your turn: reverse it. A D-SIB holds twelve thousand crore Tier one. What is its maximum allowed exposure? Press twelve thousand divided by zero point zero four equals three lakh crore. Never multiply: multiplying gives four hundred eighty crore. On twenty-third October twenty twenty-six, RBI issued the Eleventh Amendment adopting Basel's twenty-seventeen exposure measure and a G-SIB branch buffer. Mark it issued, coming on first April twenty twenty-seven: not yet in force at year-end, though four and three-five stay unchanged. Now four twenty twenty-six changes in force by December. First: quarterly profits in CET-one, amended eighth May twenty twenty-six. RBI dropped the twenty-five per cent NPA deviation test. After quarterly audit or limited review, deduct a quarter of three-year average dividend per quarter. Second: general provisions for unidentified losses enter Tier two up to one point two five per cent of credit risk-weighted assets. Its ECL Stage one and two wording is issued, coming on first April twenty twenty-seven; the cap stays one point two five. Third, big trap: Investment Fluctuation Reserve. From eighteenth May twenty twenty-six, RBI ended IFR for commercial banks and deleted it from Tier two. Existing IFR balances moved below the line into statutory reserve, general reserve, or profit and loss. Fourth: the tenth March twenty twenty-six Dividend Directions, effective financial year twenty twenty-six twenty-seven. Keep this separate from CCB. Equity dividend ceilings follow previous-year CET-one bands above eight plus z per cent, where z is the bank's D-SIB buffer. Payouts apply to Adjusted PAT, profit after tax minus fifty per cent of net NPA, capped overall at seventy-five per cent of PAT. Three questions on leverage and the changes. One. Minimum leverage ratio for a D-SIB in India? Four per cent. Two. Does IFR count in a commercial bank's Tier two capital in December twenty twenty-six? No. Discontinued on the eighteenth of May, twenty twenty-six. Three, and this one catches people. In the twenty twenty-six dividend bands, what is z? The bank's applicable D-SIB buffer: zero for non-D-SIBs. So leverage is Tier one over unweighted exposure, four per cent for D-SIBs and three and a half for others. And the IFR is gone for commercial banks. Now mix them, the way the exam does. One. A bank's CET-one is six point five per cent. What share of earnings must the CCB conserve? Eighty per cent. Two. What is India's current CC-y-B rate? Zero, not activated. Three. Maximum general provisions allowed in Tier two? One point two five per cent of credit risk-weighted assets. Now the mind map. Say each node before I reveal it. First node: the capital stack. Tier one going-concern, Tier two gone-concern, Tier three abolished; minimums five-five, seven, nine. Second node: buffers. CCB two-five in CET-one with four bands; CC-y-B zero to two-five on credit-to-G-D-P gap, currently zero. Third node: D-SIBs. SBI zero-eight, HDFC zero-four, ICICI zero-two: all CET-one above CCB. Fourth node: leverage ratio. Tier one over unweighted exposure: four per cent D-SIBs, three-five others, twenty-seventeen measure coming first April twenty twenty-seven. Homework for tonight. A non-D-SIB has Tier one capital of five thousand two hundred and fifty crore. Find its maximum total exposure. Next class, we build the denominator of CRAR: turning loans, letters of credit, and collateral into credit risk-weighted assets. That's the capital stack, brick by brick. Put the notebook away, rest up, and next class we weigh the loan book."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

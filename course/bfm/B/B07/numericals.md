@@ -26,7 +26,7 @@ Method 2 · Total Credit Equivalent × Risk Weight
 
 Verification: Method 1 (50.0000) = Method 2 (50.0000). Exact match.
 Sum 1 · Duration-Weighted Position & Vertical Disallowance (Chapter 3, Worked in Full)
-Data (illustrative — Officer Priya at Deccan Commercial Bank)
+Data (illustrative — Priya at South Bank)
    * Time band in Zone 2 (> 1.9 to 2.8 years), prescribed assumed yield change Δy = 0.80% [F16]
    * Long bond (trading book): Market Value = ₹500.00 crore, Modified Duration = 2.50
    * Short Central Government bond (trading book): Market Value = ₹300.00 crore, Modified Duration = 2.50
