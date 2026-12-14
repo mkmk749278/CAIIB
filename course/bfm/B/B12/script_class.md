@@ -9,7 +9,7 @@
 
 ## Warm-up & Opening
 
-N001 · [warmly] Hello everyone, and welcome in. An ATM outage, forged cheque, and flooded server room all trigger one risk type.
+N001 · Hello everyone, and welcome in. An A-T-M outage, a forged cheque and a flooded server room all trigger one kind of risk.
 > [S | notebook page; title card "B12 · Operational risk" · N: rule-version badge "RBI Rules as at 31 December 2026"]
 
 
@@ -21,7 +21,7 @@ N003 · CDS moves credit risk alone; TRS moves credit plus market risk; CLN is f
 > 1 G: checkmark across all four rows ✓
 
 
-N004 · Notifications off and notebook open. Operational risk appears in four out of seven recent BFM papers—especially event types, business lines, and capital approaches.
+N004 · Operational risk came up in four of the last seven papers, especially the event types, the business lines and the capital approaches.
 > 1 S: phone "silent" icon + exam weight badge "Seen 4/7"
 
 
@@ -30,7 +30,7 @@ N005 · Picture Monday morning at head office. One branch reports a forged chequ
 
 ## Chapter 1 · Definition, classifications, seven event types, and eight business lines
 
-N006 · Chapter one. Many of you think operational risk means only fraud, or that legal risk sits outside it.
+N006 · Let's start with what it is. Does operational risk mean only fraud? And does legal risk sit outside it? Many officers think so.
 > 1 S: chapter title "1 · What operational risk is and how it is classified" · 2 N: thought bubble "Op risk = fraud only? Legal out?"
 
 
@@ -86,11 +86,11 @@ N019 · Cause is people and process; effect is regulatory penalty or restitution
 > 1 N: "Cause: People/Process → Effect: Penalty → Event: Execution → Line: Commercial banking ✓"
 
 
-N020 · Pause check. One: is legal risk inside operational risk, or outside?
+N020 · Three questions on the definition. One. Is legal risk inside operational risk, or outside?
 > 1 S: card "Q1: Legal risk inside or outside?" · H: 3 s
 
 
-N021 · Inside—strategic and reputational risk are outside. Two: which business line holds project finance?
+N021 · Inside. Strategic and reputational risk are outside. Two: which business line holds project finance?
 > 1 N: "Inside ✓" · 2 S: card "Q2: Where does project finance sit?" · H: 3 s
 
 
@@ -99,7 +99,7 @@ N022 · Commercial banking at fifteen per cent. Remember one line: cause leads t
 
 ## Chapter 2 · Principles and organisation structure
 
-N023 · Chapter two. Quick recall: which two risks are excluded from Basel's definition of operational risk?
+N023 · Now who manages it. But first: which two risks are left out of Basel's definition of operational risk?
 > 1 S: chapter title "2 · Principles & Organisation" · 2 N: recall prompt "Which 2 risks excluded?" · H: 3 s
 
 
@@ -111,7 +111,7 @@ N025 · In March twenty-twenty-one, Basel revised its Principles for Sound Manag
 > 1 S: principle comparison card "BCBS (Mar 2021): 12 Principles" [F8]
 
 
-N026 · RBI's Guidance Note on Operational Risk Management and Operational Resilience, updated October twenty-twenty-six, sets seventeen principles across three pillars.
+N026 · RBI's Guidance Note on Operational Risk Management and Operational Resilience, updated October twenty twenty-six, sets seventeen principles across three pillars.
 > 1 N: "RBI Guidance Note (updated Oct 2026): 17 Principles · 3 Pillars" [F8]
 
 
@@ -135,10 +135,10 @@ N031 · Line two is the independent Operational Risk Management Department, or O
 > 1 N: "Line 2: Independent ORMD / OORF + Compliance" [F9]
 
 
-N032 · Line three is Internal Audit. Many of you think internal audit manages operational risk—wrong. Audit gives independent assurance and never runs the risk.
+N032 · Line three is internal audit. Does internal audit manage operational risk? It's a common belief, and it's wrong. Audit gives independent assurance and never runs the risk.
 
 
-N033 · Pause check. One: how many principles are in RBI's updated Guidance Note on operational risk and resilience?
+N033 · Questions on the set-up. One. How many principles are in R-B-I's updated guidance note on operational risk and resilience?
 > 1 S: card "Q1: Principles in RBI Guidance Note?" · H: 3 s
 
 
@@ -151,7 +151,7 @@ N035 · The second line of defence. Remember: business units manage risk, ORMD c
 
 ## Chapter 3 · Tools: mapping, RCSA, loss data, and KRIs
 
-N036 · Chapter three. Quick recall: does internal audit manage operational risk or only assure the framework?
+N036 · Now the tools. But first: does internal audit manage operational risk, or only give assurance on the framework?
 > 1 S: chapter title "3 · Identification, Monitoring & Tools" · 2 N: recall prompt "Does Audit manage op risk?" · H: 3 s
 
 
@@ -175,7 +175,7 @@ N041 · Banks plot every loss event on a frequency versus severity grid to separ
 > 1 S: 2×2 grid "Frequency (how often) × Severity (₹ impact)" [F12]
 
 
-N042 · Tool four is Key Risk Indicators, or KRIs—early-warning numbers tied to controls, like failed transaction counts, staff turnover, or pending reconciliations.
+N042 · Tool four is Key Risk Indicators, or KRIs. Early-warning numbers tied to controls, like failed transaction counts, staff turnover, or pending reconciliations.
 > 1 S: dashboard dials "KRIs: failed trades · downtime · turnover · reconciliations" [F13]
 
 
@@ -190,7 +190,7 @@ N045 · Tool five is scenario analysis, where experts stress-test rare, severe t
 > 1 S: card "Scenario analysis: low-probability, high-severity tail events" [F14]
 
 
-N046 · Pause check. One: which tool measures a bank's live early-warning trends against limits—RCSA or KRIs?
+N046 · Questions on the tools. One. Which tool tracks a bank's live early-warning trends against limits? R-C-S-A, or K-R-Is?
 > 1 S: card "Q1: Live early-warning trends → RCSA or KRIs?" · H: 3 s
 
 
@@ -203,11 +203,11 @@ N048 · To capture rare, severe events that have not yet appeared in internal hi
 
 ## Chapter 4 · Measurement, mitigation, and operational resilience
 
-N049 · Chapter four. Quick recall: which two dimensions classify every loss event in a loss database?
+N049 · Now measuring and reducing it. But first: which two dimensions classify every loss event in a loss database?
 > 1 S: chapter title "4 · Measurement, Mitigation & Resilience" · 2 N: recall prompt "2 loss dimensions?" · H: 3 s
 
 
-N050 · Frequency and severity. Now let's check how operational risk capital is measured as at thirty-one December twenty-twenty-six.
+N050 · Frequency and severity. Now let's check how operational risk capital is measured as at thirty-one December twenty twenty-six.
 > 1 N: "Frequency × Severity ✓"
 
 
@@ -215,7 +215,7 @@ N051 · Under RBI's in-force rules, Indian banks use the Basic Indicator Approac
 > 1 S: in-force badge "IN FORCE (31 Dec 2026): BIA = 15% × 3-yr avg positive GI" [F15]
 
 
-N052 · What about the new Basel Three Standardised Approach? RBI issued the final amendment in October twenty-twenty-six, effective from one April twenty-twenty-seven.
+N052 · What about the new Basel Three Standardised Approach? RBI issued the final amendment in October twenty twenty-six, effective from one April twenty twenty-seven.
 > 1 S: badge "ISSUED, COMING (1 Apr 2027): Basel III SA (BI = ILDC+SC+FC)" [F16]
 
 
@@ -241,12 +241,48 @@ N057 · Finally, operational resilience assumes disruptions will occur. Banks ma
 
 N058 · Recovery Time Objective sets how fast systems return; Recovery Point Objective sets maximum acceptable data loss.
 > 1 N: "RTO (recovery time) · RPO (max data loss)" [F19]
+
+N058a · Check back with me: which business line holds project finance, and at what beta?
+> [H | Question-back: "Which business line holds project finance and at what beta?" | F7]
+
+N058b · Commercial banking at fifteen percent.
+> [N | Answer: Commercial banking at 15% | F7]
+
+
+N058c · Pause and check: what is the insurance recognition cap under Basel's Advanced Measurement Approach?
+> [H | Ch4 End Pause Q1 (3s): "What is the Basel AMA insurance recognition cap?" | F18]
+
+N058d · Twenty percent under Basel AMA, and remember it does not apply under India's Basic Indicator Approach.
+> [N | Answer: 20% under Basel AMA (not an Indian BIA rule) | F18]
+
+
+N058e · Next question: what does Recovery Time Objective measure in business continuity planning?
+> [H | Ch4 End Pause Q2 (3s): "What does RTO stand for in Business Continuity Planning?" | F19]
+
+N058f · The maximum acceptable downtime before critical operations must resume.
+> [N | Answer: Maximum acceptable downtime to restore critical operations | F19]
+
+
+N058g · Pause and commit: does Internal Audit manage day-to-day operational risk controls?
+> [H | Misconception Check (3s): "Does Internal Audit manage Line 1 operational controls?" | F9]
+
+N058h · No. Business units own daily controls in Line one, while Internal Audit provides independent Line three assurance.
+> [N | Break Misconception: No—Line 1 business units own risk; Audit is Line 3 assurance | F9]
+
+
+N058i · Final check: what does Recovery Point Objective measure during a disaster recovery test?
+> [H | Check Q (3s): "What does RPO measure in disaster recovery?" | F19]
+
+N058j · The maximum acceptable age of data loss before systems recover.
+> [N | Answer: Maximum acceptable data loss window | F19]
+
+
 Trap Cards & Practice
-N059 · Two trap cards. Trap one: Project finance—many put it in corporate finance at eighteen per cent. Wrong: Basel puts it in commercial banking at fifteen.
+N059 · Two trap cards. Trap one: Project finance. Many put it in corporate finance at eighteen per cent. Wrong: Basel puts it in commercial banking at fifteen.
 > 1 S: Trap Card 1 "Wrong: Project finance = 18% · Right: Commercial banking = 15%" [F7]
 
 
-N060 · Trap two: "Which capital approach is active in India at thirty-one December twenty-twenty-six?" BIA is active; Basel Three SA comes one April twenty-twenty-seven.
+N060 · Trap two: "Which capital approach is active in India at thirty-one December twenty twenty-six?" BIA is active; Basel Three SA comes one April twenty twenty-seven.
 > 1 S: Trap Card 2 "Active Dec 2026: BIA (15%) · Coming Apr 2027: Basel III SA" [F15][F16]
 
 
@@ -258,7 +294,7 @@ N062 · Business disruption and system failures. Two: which tool tracks live war
 > 1 N: "Q1: Business disruption & system failures ✓" · 2 S: Practice Q2 "Live warning signals against a limit?" · H: 4 s
 
 
-N063 · Key Risk Indicators, or KRIs. Three: which operational risk capital approach is in force for Indian banks at December twenty-twenty-six?
+N063 · Key Risk Indicators, or KRIs. Three: which operational risk capital approach is in force for Indian banks at December twenty twenty-six?
 > 1 N: "Q2: KRIs ✓" · 2 S: Practice Q3 "In-force approach at Dec 2026?" · H: 4 s
 
 
@@ -277,11 +313,11 @@ N067 · Governance and tools: seventeen RBI principles, three lines of defence, 
 > 1 G: branches 2 & 3 glow
 
 
-N068 · Measurement and resilience: BIA at fifteen per cent in force, Basel Three SA coming April twenty-twenty-seven, plus controls and BCP.
+N068 · Measurement and resilience: BIA at fifteen per cent in force, Basel Three SA coming April twenty twenty-seven, plus controls and BCP.
 > 1 G: branch 4 glows
 
 
-N069 · Tonight's homework: list all seven Basel event types from memory and write one bank example beside each.
+N069 · Homework for tonight. List all seven Basel event types from memory, with one bank example beside each.
 > 1 S: homework card "List 7 event types + 1 bank example each"
 
 
@@ -289,46 +325,5 @@ N070 · Next class we enter liquidity risk: a rumour on WhatsApp, a Monday morni
 > 1 N: next-class teaser "Next: Liquidity Risk (flows, stress tests & CFP)"
 
 
-N071 · [warmly] That's operational risk—from cause and event to resilience. Take a good break, and I'll see you in the next class.
+N071 · That's operational risk, from cause and event to resilience. Take a good break, and we'll meet liquidity risk next class.
 > 1 S: close card "B12 complete"
-Expanded Teaching, Key Lines 3 Ways & Blank-Map Close
-N072 · Easy listening fades before May, so test yourself now: does operational risk include legal risk?
-> [S | P11 Pause-Honesty Card & Early Win (3s) | F1]
-N073 · Yes, legal risk is inside operational risk, while strategic and reputational risk stay outside.
-> [N | Answer: Yes—legal risk is in, strategic and reputation are out | F1]
-N074 · Keep five terms crisp: beta weight is the fixed multiplier on a business line's gross income.
-> [S | Names-First Gloss: Beta Weight, BI, ILM, TSA, AMA, Fourth-Party | F6, F15–F19]
-N075 · Business Indicator measures bank scale, Internal Loss Multiplier adjusts for ten-year losses, and fourth-party means your vendor's vendor.
-> [N | Gloss continued: BI, ILM, TSA, AMA, Fourth-Party | F16–F19]
-N076 · Operational risk covers people, process, systems, and external events, with project finance sitting in commercial banking at fifteen percent.
-> [N | Key Line 3 Ways — Ch1 & Ch2 | F1, F7, F9]
-N077 · Check back with me: which business line holds project finance, and at what beta?
-> [H | Question-back: "Which business line holds project finance and at what beta?" | F7]
-N078 · Commercial banking at fifteen percent.
-> [N | Answer: Commercial banking at 15% | F7]
-N079 · Today banks use the fifteen percent Basic Indicator Approach, while the Basel Three Standardised Approach arrives one April 2027.
-> [N | Key Line 3 Ways — Ch3 & Ch4 | F11–F16]
-N080 · Pause and check: what is the insurance recognition cap under Basel's Advanced Measurement Approach?
-> [H | Ch4 End Pause Q1 (3s): "What is the Basel AMA insurance recognition cap?" | F18]
-N081 · Twenty percent under Basel AMA, and remember it does not apply under India's Basic Indicator Approach.
-> [N | Answer: 20% under Basel AMA (not an Indian BIA rule) | F18]
-N082 · Next question: what does Recovery Time Objective measure in business continuity planning?
-> [H | Ch4 End Pause Q2 (3s): "What does RTO stand for in Business Continuity Planning?" | F19]
-N083 · The maximum acceptable downtime before critical operations must resume.
-> [N | Answer: Maximum acceptable downtime to restore critical operations | F19]
-N084 · One thing to remember from chapter four: Basic Indicator Approach applies today, while Business Continuity keeps critical services running.
-> [N | One thing to remember — Ch4 | F15–F19]
-N085 · Pause and commit: does Internal Audit manage day-to-day operational risk controls?
-> [H | Misconception Check (3s): "Does Internal Audit manage Line 1 operational controls?" | F9]
-N086 · No—business units own daily controls in Line one, while Internal Audit provides independent Line three assurance.
-> [N | Break Misconception: No—Line 1 business units own risk; Audit is Line 3 assurance | F9]
-N087 · Look at our blank operational risk map for five seconds and recall all four branches from memory.
-> [B | Blank-Map Recall (Hold 5s) | —]
-N088 · You can now classify losses by cause, effect, and event type, map three lines of defence, and compare BIA against April 2027 rules.
-> [S | You Can Now + Scope Statement (B6.1–B6.5) | —]
-N089 · Remember that The Standardised Approach uses eight business-line betas, while Advanced Measurement Approach uses internal loss models.
-> [S | Gloss: TSA & AMA | F17]
-N090 · Final check: what does Recovery Point Objective measure during a disaster recovery test?
-> [H | Check Q (3s): "What does RPO measure in disaster recovery?" | F19]
-N091 · The maximum acceptable age of data loss before systems recover.
-> [N | Answer: Maximum acceptable data loss window | F19]

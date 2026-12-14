@@ -1,0 +1,150 @@
+<title>B12 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>B12 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/bfm/B/B12/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Warm-up & Opening + Chapter 1 · Definition, classifications, seven event types, and eight business lines + Chapter 2 · Principles and organisation structure + Chapter 3 · Tools: mapping, RCSA, loss data, and KRIs + Chapter 4 · Measurement, mitigation, and operational resilience (N001–N071)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N071", "text": "Hello everyone, and welcome in. An ATM outage, a forged cheque and a flooded server room all trigger one kind of risk. First, let's check last class's homework: the two-by-two table comparing credit derivatives. CDS moves credit risk alone; TRS moves credit plus market risk; CLN is funded with double risk; a spread option hedges widening spreads. Operational risk came up in four of the last seven papers, especially the event types, the business lines and the capital approaches. Picture Monday morning at head office. One branch reports a forged cheque; another reports an ATM network outage; a data centre floods. Let's start with what it is. Does operational risk mean only fraud? And does legal risk sit outside it? Many officers think so. Both are wrong. Operational risk is loss from failed internal processes, people, and systems, or from external events. Write this down: legal risk is inside operational risk, while strategic risk and reputational risk are excluded. Transaction risk and compliance risk are also treated as forms of operational risk. Look at the two ways to classify a loss. First, by four causes: people, process, systems, and external events, including key-person dependency. Second, by six effects: legal liability, regulatory penalty, asset damage, customer restitution, loss of recourse, and write-downs. Now picture seven doors for Basel's seven event types: internal fraud, external fraud, and employment practices and workplace safety. Doors four to seven: clients, products and business practices; physical asset damage; system failures; and execution, delivery, and process management. Next, picture eight shelves for Basel's eight business lines and their beta weights. Three lines carry eighteen per cent: corporate finance, trading and sales, and payment and settlement. Two carry fifteen per cent: commercial banking and agency services. Three carry twelve per cent: retail banking, asset management, and retail brokerage. Watch the classic exam trap: project finance sits on the commercial banking shelf at fifteen per cent, not corporate finance at eighteen. Let's map one case quickly. A data-entry clerk types an extra zero on a corporate wire, causing a penalty. Cause is people and process; effect is regulatory penalty or restitution; event type is execution and delivery; business line is commercial banking. Three questions on the definition. One. Is legal risk inside operational risk, or outside? Inside. Strategic and reputational risk are outside. Two: which business line holds project finance? Commercial banking at fifteen per cent. Remember one line: cause leads to event and effect, across seven event doors and eight shelves. Now who manages it. But first: which two risks are left out of Basel's definition of operational risk? Strategic risk and reputational risk. Now let's look at the principles and who runs them. In March twenty-twenty-one, Basel revised its Principles for Sound Management of Operational Risk to twelve principles. RBI's Guidance Note on Operational Risk Management and Operational Resilience, updated October twenty twenty-six, sets seventeen principles across three pillars. Those three pillars are Prepare and Protect, Build Resilience, and Learn and Adapt. Inside the bank, governance uses three lines of defence under the Board and its Risk Management Committee. The Operational Risk Management Committee, or ORMC, coordinates risk policies across all business units. Line one is Business Unit Management: branch and product teams own their daily operational risks and controls. Line two is the independent Operational Risk Management Department, or ORMD, plus Compliance: they set policy, challenge line one, and track metrics. Line three is internal audit. Does internal audit manage operational risk? It's a common belief, and it's wrong. Audit gives independent assurance and never runs the risk. Questions on the set-up. One. How many principles are in RBI's updated guidance note on operational risk and resilience? Seventeen principles across three pillars, building on Basel's twelve principles of twenty-twenty-one. Two: which line of defence does ORMD sit in? The second line of defence. Remember: business units manage risk, ORMD challenges them, and audit checks independently. Now the tools. But first: does internal audit manage operational risk, or only give assurance on the framework? It only provides independent assurance. Now, how does a bank spot operational risk before losses hit? Tool one is business process mapping: charting every step of a workflow to spot bottlenecks and control gaps. Tool two is Risk and Control Self-Assessment, or RCSA, often paired with scorecards. Teams score inherent risk, control strength, and residual risk. Tool three is operational risk event and loss data, including near misses and outsourced agent losses. Banks plot every loss event on a frequency versus severity grid to separate routine small errors from rare catastrophic shocks. Tool four is Key Risk Indicators, or KRIs. Early-warning numbers tied to controls, like failed transaction counts, staff turnover, or pending reconciliations. Notice the difference: RCSA is a periodic self-check of controls, while KRIs are live early-warning dials that flash before a loss happens. Think of RCSA as your annual health checkup, and KRIs as your smartwatch heart-rate alert. Tool five is scenario analysis, where experts stress-test rare, severe tail events and benchmark them against internal and external loss data. Questions on the tools. One. Which tool tracks a bank's live early-warning trends against limits? RCSA, or KRIs? KRIs. Two: why do banks run scenario analysis alongside historical loss data? To capture rare, severe events that have not yet appeared in internal history. Remember: map, self-assess, log losses, watch KRIs, test scenarios. Now measuring and reducing it. But first: which two dimensions classify every loss event in a loss database? Frequency and severity. Now let's check how operational risk capital is measured as at thirty-one December twenty twenty-six. Under RBI's in-force rules, Indian banks use the Basic Indicator Approach, or BIA: fifteen per cent alpha times three-year average positive gross income. What about the new Basel Three Standardised Approach? RBI issued the final amendment in October twenty twenty-six, effective from one April twenty twenty-seven. It replaces BIA using a Business Indicator across twelve, fifteen, and eighteen per cent buckets, scaled by an Internal Loss Multiplier. For Basel knowledge, remember TSA uses eight business-line betas, and AMA uses internal models with four inputs including external data and scenarios. Beware this exam trap: Basel's AMA allowed up to twenty per cent capital relief for insurance, but that is not an Indian BIA rule. In India, insurance is a complement to internal controls like segregation of duties and dual control, never a substitute. Finally, operational resilience assumes disruptions will occur. Banks map critical operations and fourth-party vendor chains, and test business continuity plans. Recovery Time Objective sets how fast systems return; Recovery Point Objective sets maximum acceptable data loss. Check back with me: which business line holds project finance, and at what beta? Commercial banking at fifteen percent. Pause and check: what is the insurance recognition cap under Basel's Advanced Measurement Approach? Twenty percent under Basel AMA, and remember it does not apply under India's Basic Indicator Approach. Next question: what does Recovery Time Objective measure in business continuity planning? The maximum acceptable downtime before critical operations must resume. Pause and commit: does Internal Audit manage day-to-day operational risk controls? No. Business units own daily controls in Line one, while Internal Audit provides independent Line three assurance. Final check: what does Recovery Point Objective measure during a disaster recovery test? The maximum acceptable age of data loss before systems recover. Trap two: Which capital approach is active in India at thirty-one December twenty twenty-six? BIA is active; Basel Three SA comes one April twenty twenty-seven. Pause now for three quick practice questions. One: a bank's core banking system crashes for six hours. Which Basel event type is this? Business disruption and system failures. Two: which tool tracks live warning signals like rising failed-payment counts against a limit? Key Risk Indicators, or KRIs. Three: which operational risk capital approach is in force for Indian banks at December twenty twenty-six? The Basic Indicator Approach, BIA. Map Recap & Close N065 · Let's read our finished map. Operational risk has four branches. Definition and classification: legal in, strategic and reputational out; four causes, six effects, seven event doors, eight business-line shelves. Governance and tools: seventeen RBI principles, three lines of defence, RCSA, loss data, KRIs, and scenario analysis. Measurement and resilience: BIA at fifteen per cent in force, Basel Three SA coming April twenty twenty-seven, plus controls and BCP. Homework for tonight. List all seven Basel event types from memory, with one bank example beside each. Next class we enter liquidity risk: a rumour on WhatsApp, a Monday morning branch queue, and why a profitable bank can still fail. That's operational risk, from cause and event to resilience. Take a good break, and we'll meet liquidity risk next class."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

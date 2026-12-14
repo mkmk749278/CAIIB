@@ -1,0 +1,150 @@
+<title>B14 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>B14 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/bfm/B/B14/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Warm-up & Homework Check (0:00 – 1:15) + Opening & Branch Moment (1:15 – 2:30) + Chapter 1 · Formula, Stress Scenario & HQLA Features (2:30 – 5:15) + Chapter 2 · HQLA Levels, Haircuts, Caps & FALLCR/MSF (5:15 – 9:30) + Chapter 3 · Run-off Rates (1 Apr 2026) & 75% Inflow Cap (9:30 – 13:00) + Chapter 4 · Breach Procedure, Stress Use & Traps (13:00 – 15:00) (N001–N072)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N072", "text": "Welcome back, everyone. Today, Basel three's thirty-day liquidity shield. Last session, I asked you to list the four cumulative mismatch limits and the periodicity of all five structural liquidity parts. Five, ten, fifteen, and twenty percent cumulatively; Parts A-one to A-three fortnightly in seven days, B monthly in fifteen, and C quarterly in twenty-one. Today we cover the Liquidity Coverage Ratio, which shows up repeatedly in numericals and April twenty twenty-six update questions. Picture a treasury head facing thirty days of acute funding stress with markets freezing overnight. How much unencumbered liquid buffer must the bank hold to survive thirty calendar days? Basel Three answers with one ratio: High-Quality Liquid Assets divided by thirty-day net cash outflows must equal at least one hundred percent. Watch this trap: you divide by net cash outflows after capping inflows at seventy-five percent, never by gross outflows. The thirty-day scenario blends bank-specific and market-wide shocks simultaneously. It models retail deposit runs, lost wholesale funding, rating-downgrade collateral calls, wider haircuts, and sudden credit-line drawdowns. Not every bond qualifies as High-Quality Liquid Assets. First and foremost, the asset must be unencumbered. Never pledged as collateral elsewhere. It must also carry low risk, easy valuation, an active liquid market, and central-bank eligibility. Quick exam check: if thirty-day net cash outflows are five hundred and fifty crore, what minimum HQLA is required at one hundred percent? Exactly five hundred and fifty crore, because HQLA divided by five hundred and fifty crore equals one hundred percent. Pause and check: can a government bond already pledged under a repo count inside your HQLA stock? No. Only unencumbered securities qualify as HQLA. So the LCR needs one hundred percent cover over thirty days, using only unencumbered high-quality liquid assets. Commit before I speak: gross outflows are one thousand crore and inflows are nine hundred crore. What is net outflow? Two hundred and fifty crore, because inflows cap at seventy-five percent or seven hundred and fifty crore, never one hundred crore. Now the levels of HQLA. But first: name any three features that make an asset high-quality and liquid. Unencumbered, low risk, and traded in an active market. HQLA sits in three jars: Level one, Level two-A, and Level two-B. Level one holds cash, excess CRR above the statutory requirement, overnight Standing Deposit Facility balances, and excess SLR securities. Careful here: mandatory statutory CRR does not count. Only excess CRR above the minimum counts as Level one. RBI also allows an eighteen percent carve-out from mandatory SLR: two percent under MSF plus sixteen percent under FALLCR. Write this down: FALLCR is an SLR carve-out counted in Level one, not a separate standalone borrowing window. From one April twenty twenty-six, Level one government securities must also reflect RBI's LAF and MSF margin haircuts. Level two-A assets, like AA-minus corporate bonds, take a fifteen percent haircut; Level two-B assets take a fifty percent haircut in India. Two caps sit on the jars: total Level two cannot exceed forty percent, and Level two-B cannot exceed fifteen percent of adjusted HQLA. Let's test the forty percent cap with six hundred crore Level one, three hundred and fifty crore Level two-A, and one hundred crore Level two-B. With six hundred crore of Level one, total Level two is capped at two-thirds of six hundred crore, which is four hundred crore. Since actual Level two is four hundred and fifty crore, we deduct the fifty crore excess, leaving one thousand crore adjusted HQLA. Pause and check: how much of NDTL can banks carve out of mandatory SLR using MSF and FALLCR combined? Eighteen percent of NDTL. Two percent MSF plus sixteen percent FALLCR. So only excess CRR and the eighteen percent carve-out enter Level one, and the Level two caps stay at forty and fifteen percent. Commit before I speak: is FALLCR a separate standalone RBI borrowing window outside SLR? No. FALLCR is a sixteen percent SLR carve-out counted inside Level one HQLA. Second check: four thousand crore mandatory CRR and two hundred crore excess CRR. How much enters Level one? Only two hundred crore of excess CRR enters Level one HQLA. Now the outflows. But first: what haircut applies to Level two-A assets? Fifteen percent. Now look closely at RBI's the twenty-first of April, twenty twenty-five amendment effective from one April twenty twenty-six. Retail and small-business deposits enabled with Internet and Mobile Banking, including UPI, attract an extra two point five percent run-off. So digital stable deposits move from five to seven point five percent, and less stable deposits move from ten to twelve point five percent. Meanwhile, unsecured funding from non-financial entities like trusts, partnerships, and LLPs drops from one hundred percent to forty percent. On the inflow side, performing thirty-day inflows are capped at seventy-five percent of total gross cash outflows. Let's calculate outflows on one thousand crore digital stable deposits at seven point five percent plus eight hundred crore less stable at twelve point five percent. Outflows equal seventy-five rupees plus one hundred rupees, or one hundred and seventy-five crore; subtracting one hundred and twenty crore inflows. Below the one hundred and thirty-one point two five crore cap. Leaves fifty-five crore net outflows. Because money moves at UPI speed now, RBI raised digital run-off buffers to match real life. Pause and check: what is the run-off factor for IMB-enabled less stable retail deposits from one April twenty twenty-six? Twelve point five percent. So from the first of April, twenty twenty-six, digital deposits carry run-offs of seven point five and twelve point five percent. Third check: a non-SBC corporate trust places one hundred crore. What run-off applies from one April twenty twenty-six? Forty percent, or forty crore. Now breaches and traps. But first: at what share of gross cash outflows are cash inflows capped? Seventy-five percent of gross cash outflows. Can a bank dip below one hundred percent LCR during real stress? Yes, HQLA is meant to be used. However, the bank must immediately report the breach to RBI's Department of Supervision with a restoration plan, and disclose LCR annually. Watch three classic exam traps side by side: first, only excess CRR counts as Level one HQLA, never mandatory CRR. Second, FALLCR is an SLR carve-out inside HQLA, not a standalone loan facility. Third, always apply the seven point five, twelve point five, and forty percent rates from one April twenty twenty-six, never the outdated pre-twenty twenty-six table. Remember that FALLCR carries an interest cost of the LAF repo rate plus two hundred basis points for up to ninety days. And banks may borrow against FALLCR only after exhausting every other eligible High-Quality Liquid Asset, including the two percent MSF carve-out. Notice also the seven point five crore threshold for Small Business Customers: deposits up to that limit follow retail run-off rules. Under the April twenty twenty-six rules, if a non-callable fixed deposit is pledged as loan collateral, treat it as callable for LCR. Keep your asset list clean: AA-minus corporate bonds sit in Level two-A, whereas A-plus to BBB-minus bonds and index equities sit in Level two-B. In practice, scheduled commercial banks track LCR daily and maintain at least one hundred percent at both solo and consolidated levels. Treasury teams must also periodically monetise a small sample of HQLA in the market to prove genuine liquidity access. Never count contingent credit facilities or central bank lines as expected thirty-day cash inflows inside the denominator. Check back with me: what is the combined SLR carve-out percentage of NDTL? Eighteen percent. Two percent MSF plus sixteen percent FALLCR. Pause and check from chapter four: can a bank draw HQLA below one hundred percent during genuine stress? Yes, provided it informs RBI's Department of Supervision immediately with a restoration plan. Next check: how is a non-callable fixed deposit treated under LCR if pledged as loan collateral? Treated as callable for LCR purposes. Inflows cap at seven hundred and fifty crore, making net outflows two hundred and fifty crore; six hundred and sixty crore divided by two hundred and fifty crore equals two hundred sixty-four percent. Question two: what haircut applies to Level two-B assets in India? Fifty percent. Question three: a non-financial trust places a one hundred crore wholesale deposit. What run-off applies from one April twenty twenty-six? Forty percent, or forty crore. On our Module B map, LCR is now locked in: HQLA levels, caps, FALLCR, April twenty twenty-six run-offs, and the seventy-five percent inflow cap. Next class finishes liquidity and Module B with the one-year Net Stable Funding Ratio, the five monitoring tools, and Basel Three returns. Your homework: write out the April twenty twenty-six run-off table and both Level two HQLA caps from memory. Check the inflow cap before you divide, every time. Rest well, and we'll finish liquidity, and Module B, next class."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>
