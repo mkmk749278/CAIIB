@@ -20,55 +20,46 @@ repo: CAIIB id: A15b rows: 16 covered_before: 6 partly_before: 3 missing_before:
 - Row 16 (2024-07 · EXIM Bank initiative granting rupee loans for strategic vendor development plans — Export Vendor Development Lending Programme): MISSING — Duplicate recall of Rows 12 and 13; not mentioned in the lesson.
 
 ```
-N009 | E-C-G-C and EXIM Bank keep turning up: EXIM Bank drew four to five questions in June 2026 and returned in December 2026.
-N022 + | Watch how the exam frames this: it mixes up sixty-six and two-thirds per cent, seventy-five per cent, and ninety per cent across different covers, or slips in old names like export performance guarantee instead of surety cover.
-N022 + | Always check two things first — whether the question is about pre-shipment or post-shipment, and whether it is an individual cover or a whole-turnover cover for a small exporter.
-N046a + | E-C-G-C claims and which authority governs E-C-G-C both came up in July 2024.
-N046a + | A favourite trap here is swapping the bank's four-month reporting deadline with the exporter's four-month waiting period, or forgetting that recovery expenses are deducted first before splitting any recovery with E-C-G-C.
-N059a + | Keep E-C-G-C and EXIM Bank cleanly separated by who governs them. E-C-G-C is a Government-owned company registered with I-R-D-A-I under the Ministry of Commerce, whereas EXIM Bank is a statutory corporation under the Ministry of Finance, regulated by R-B-I as an All India Financial Institution.
-N059a + | And watch the founding-year trap: E-C-G-C began in 1957 to insure export credit, while EXIM Bank was created by its 1981 Act and started operations in 1982 to lend. [FACT?]
-N059a + | If a question mentions 1957 and export credit insurance, the answer is E-C-G-C, never EXIM Bank. [FACT?]
-N065 + | Alongside buyer's credit sits supplier's credit, and examiners like swapping who receives the loan. [FACT?]
-N065 + | Under buyer's credit, EXIM Bank lends directly to the overseas buyer so the Indian exporter gets cash with no recourse. Under supplier's credit, EXIM Bank extends credit to the Indian exporter — the supplier — so she can offer deferred payment terms to the overseas buyer. [FACT?]
-N065 + | Keep the direction straight: the overseas buyer gets time to pay in both, but EXIM Bank's borrower is the overseas buyer in buyer's credit and the Indian exporter in supplier's credit. [FACT?]
-N068 + | Another targeted domestic scheme is the Export Vendor Development Lending Programme. [FACT?]
-N068 + | Under this initiative, EXIM Bank grants rupee loans to Indian exporters to implement strategic vendor development plans, helping them upgrade and expand their domestic supplier base. [FACT?]
-N068a | The Act also lets it refinance banks, give guarantees, open L-Cs, and run export marketing advisory services and research on trade.
-N068b + | Do not confuse that statutory Export Development Fund with the older World Bank-funded Export Marketing Fund, E-M-F.
-N068b + | The Export Marketing Fund also operated under EXIM Bank to help Indian exporters develop overseas markets, and examiners still ask which institution runs E-M-F.
-N068b + | Both the Export Marketing Fund and the vendor development programme have surfaced in recent papers, in July 2024 and June 2026.
-N070a + | Expect two question styles on EXIM Bank: multi-statement one-two-three checklists on its functions, and negative NOT or EXCEPT questions that slip in export credit insurance or short-term deposits under twelve months as the wrong item.
-N070a + | In December 2025, a multi-statement question checked EXIM Bank's functions and supplier credit, and June 2026 carried a full case study on EXIM Bank.
-N072 + | Let's walk through a branch case study in today's exam style, combining EXIM Bank and E-C-I-B. A Pune engineering exporter wins a forty crore rupee machinery contract with a foreign government utility on deferred payment terms.
-N072 + | First, check your side of the counter. EXIM Bank steps in with Buyer's Credit under N-E-I-A at the standard ceiling of eighty-five per cent of the contract value. Who is EXIM Bank's borrower, and how much is the loan?
-N072 + | Type 40, multiply by 85, divide by 100. [hold 8s]
-N072 + | Thirty-four crore rupees. The foreign government utility is EXIM Bank's borrower, and our Pune exporter gets paid in cash without recourse.
-N072 + | Second, suppose the same forty crore rupee contract were financed instead under a Government of India Line of Credit under IDEAS. What is the minimum value of goods and services that must be sourced from India?
-N072 + | Type 40, multiply by 75, divide by 100. [hold 6s]
-N072 + | Thirty crore rupees, because GoI lines under IDEAS require at least seventy-five per cent Indian sourcing.
-N072 + | Third, move to the commercial bank's side of the counter before shipment. The exporter's bank grants an eighteen crore rupee packing credit limit under E-C-I-B Individual Packing Credit cover. In October, her highest daily outstanding hits fifteen crore rupees. What is the bank's October premium at twelve paise per hundred rupees?
-N072 + | Convert fifteen crore to rupees: 150000000, divide by 100, multiply by 0.12. [hold 10s]
-N072 + | One lakh eighty thousand rupees, or one point eight zero lakh. Notice we used the fifteen crore highest daily outstanding, not the eighteen crore sanctioned limit, and typed zero point one two rupees for twelve paise.
-N072 + | Fourth, the exporter later defaults, leaving an eligible packing credit loss of twelve crore rupees. What does E-C-G-C pay under the Individual Packing Credit cover?
-N072 + | Type 12, multiply by 2, divide by 3. [hold 8s]
-N072 + | Eight crore rupees — sixty-six and two-thirds per cent of twelve crore — while the bank bears four crore.
-N072 + | Finally, the bank recovers three crore rupees later, after spending thirty lakh rupees — zero point three zero crore — on recovery expenses. How much of this recovery goes to E-C-G-C? Remember: recovery expenses are a first charge before sharing. Type 3, minus 0.30, equals 2.70; then multiply by 2, divide by 3. [hold 10s]
-N072 + | One point eight zero crore rupees to E-C-G-C, and zero point nine zero crore to the bank. Expenses come off the top first; only the net two point seven zero crore is shared in the two-thirds to one-third loss ratio.
-N077 + | EXIM Bank. Before we map the whole class, let's run a seven-question past-exam round in your own exam hall rhythm.
-N077 + | One. Under which Indian institution did the World Bank-funded Export Marketing Fund, E-M-F, operate? [hold 5s]
-N077 + | EXIM Bank, separate from its statutory Export Development Fund.
-N077 + | Two. Under which EXIM Bank initiative are exporters granted rupee loans to implement strategic vendor development plans? [hold 5s]
-N077 + | The Export Vendor Development Lending Programme. [FACT?]
-N077 + | Three, statement check. Consider three statements about EXIM Bank. One: it extends lines of credit to foreign governments and overseas financial institutions. Two: it provides export marketing advisory and trade research. Three: it underwrites export credit insurance policies for Indian exporters. Which statements are correct? [hold 8s]
-N077 + | Only one and two. Export credit insurance belongs to E-C-G-C, not EXIM Bank.
-N077 + | Four, NOT true. Which of these is NOT true about E-C-G-C and EXIM Bank? A: E-C-G-C is under the Ministry of Commerce and registered with I-R-D-A-I. B: EXIM Bank was set up by a 1981 Act and is regulated by R-B-I as an All India Financial Institution. C: EXIM Bank accepts savings accounts and six-month fixed deposits from exporters. D: E-C-G-C began in 1957, earlier than EXIM Bank. [hold 8s]
-N077 + | C is not true. EXIM Bank can accept deposits only for twelve months or more, with no savings or current accounts.
-N077 + | Five, spot the borrower. An Indian pump maker wants to give a Kenyan buyer two years to pay, and asks EXIM Bank for finance under Supplier's Credit. Who is EXIM Bank's direct borrower — the Indian exporter or the Kenyan buyer? [hold 6s]
-N077 + | The Indian exporter. Under Supplier's Credit, EXIM Bank finances the Indian supplier so she can offer deferred terms, whereas under Buyer's Credit EXIM Bank lends directly to the overseas buyer. [FACT?]
-N077 + | Six, no options. A bank holds an Individual Post-Shipment cover on an exporter who has her own whole-turnover E-C-G-C policy, and the overseas buyer is not an associate. On an eligible loss of twenty-four lakh rupees, E-C-G-C pays its share. Later, eight lakh rupees is recovered with zero recovery expenses. Type E-C-G-C's share of the recovery, in lakh rupees. [hold 10s]
-N077 + | Six lakh rupees. With a policyholder exporter and a non-associate buyer, Individual Post-Shipment cover is seventy-five per cent, so E-C-G-C receives seventy-five per cent of eight lakh: eight times seventy-five divided by one hundred equals six lakh.
-N077 + | Seven, no options. A packing credit falls due on 10 June, and the bank recalls the advance on 20 August. What is the last date to file the Report of Default with E-C-G-C? [hold 8s]
-N077 + | 20 September. One month from the 20 August recall is 20 September, which comes earlier than four months from the 10 June due date, 10 October.
+N009 | E-C-G-C came up in four of the last seven exams. EXIM Bank drew four to five questions in one June twenty twenty-six shift, and came back in December twenty twenty-six.
+N022 + | Watch how the exam frames this. It mixes sixty-six and two-thirds, seventy-five and ninety per cent across covers, or slips in an old name like export performance guarantee where today's name is surety cover.
+N022 + | So check two things first: is the advance before or after shipment, and is the cover for one exporter or the bank's whole turnover?
+N046a + | A favourite trap swaps these two four-month clocks. Another forgets that recovery expenses come off first, before any recovery is shared with E-C-G-C.
+N059a + | Keep the two apart by who they answer to. E-C-G-C is a Government-owned company, registered with I-R-D-A-I as an insurer, under the Ministry of Commerce. EXIM Bank is a statutory corporation under the Ministry of Finance, regulated by R-B-I.
+N059a + | July twenty twenty-four asked exactly this: which authority governs E-C-G-C.
+N059a + | And the founding-year trap. E-C-G-C began in nineteen fifty-seven, to insure export credit. EXIM Bank came from the nineteen eighty-one Act and started work in nineteen eighty-two, to lend.
+N059a + | So nineteen fifty-seven with export credit insurance points to E-C-G-C, never EXIM Bank.
+N065 + | And a second pair the examiner likes to swap: buyer's credit and supplier's credit. The question is always, who gets the loan?
+N065 + | In buyer's credit, EXIM Bank lends to the overseas buyer, and our exporter is paid in cash. In supplier's credit, the Indian exporter, the supplier, gives the buyer time to pay, and it is the exporter who is financed for that.
+N065 + | Both give the buyer time. The borrower changes: the buyer in buyer's credit, the Indian supplier in supplier's credit.
+N068 + | Recalls from July twenty twenty-four name one more scheme: rupee loans to exporters for building up their vendors, called the Export Vendor Development Lending Programme. If that name comes up, the answer is EXIM Bank.
+N068a | The Act also lets it refinance banks, give guarantees, open L-Cs, and run research on trade. Its site adds marketing advisory services for exporters.
+N068b + | Don't mix that fund with the older Export Marketing Fund, E-M-F, which the World Bank funded and EXIM Bank ran to help exporters open markets abroad.
+N068b + | June twenty twenty-six asked it straight: under which institution did E-M-F operate? EXIM Bank.
+N070a + | Expect two styles on EXIM Bank. A three-statement check on its functions, or a NOT question that slips in export credit insurance or a six-month deposit as the odd one out.
+N072 + | Now a case in today's style, the kind June twenty twenty-six set on EXIM Bank. A Pune engineering exporter, banking with South Bank, wins a forty crore rupee machinery contract from a foreign government utility, on deferred payment.
+N072 + | First, EXIM Bank steps in with buyer's credit under N-E-I-A, at the usual ceiling of eighty-five per cent of the contract value. Who is EXIM Bank's borrower, and how much is the loan? [hold 8s]
+N072 + | Forty, times eighty-five, divided by a hundred: thirty-four crore rupees. The foreign government utility is the borrower, and our Pune exporter is paid in cash, without recourse.
+N072 + | Second, suppose the same contract came under a Government of India line of credit, under the scheme called IDEAS. What is the least value that must be sourced from India? [hold 6s]
+N072 + | At least seventy-five per cent: forty, times seventy-five, divided by a hundred, thirty crore rupees.
+N072 + | Third, back to South Bank before shipment. It gives the exporter an eighteen crore rupee packing credit limit under the Individual Packing Credit cover. In October, the highest amount outstanding on any day is fifteen crore. What is the bank's October premium, at twelve paise per hundred rupees? [hold 10s]
+N072 + | Fifteen crore is fifteen followed by seven zeros. Divide by a hundred, times zero point one two: one lakh eighty thousand rupees. The fifteen crore highest outstanding, not the eighteen crore limit.
+N072 + | Fourth, the exporter defaults, and the eligible packing credit loss is twelve crore. What does E-C-G-C pay? [hold 8s]
+N072 + | Two-thirds of twelve: eight crore rupees. South Bank bears four crore.
+N072 + | Finally, South Bank later recovers three crore, after spending thirty lakh on recovery. How much of that goes to E-C-G-C? [hold 10s]
+N072 + | Expenses come off first: three minus zero point three, two point seven crore. Two-thirds of that, one point eight crore, goes to E-C-G-C, and zero point nine crore stays with South Bank.
+N077 + | EXIM Bank. Before we map the whole class, a past-exam round of six, in exam-hall rhythm.
+N077 + | One. The World Bank-funded Export Marketing Fund, E-M-F: under which Indian institution did it operate? [hold 5s]
+N077 + | EXIM Bank. And it is not the same as the Export Development Fund in EXIM Bank's Act.
+N077 + | Two, a statement check on EXIM Bank. One: it gives lines of credit to foreign governments and institutions abroad. Two: it gives marketing advisory and trade research. Three: it sells export credit insurance policies to Indian exporters. Which hold true? [hold 8s]
+N077 + | One and two only. Export credit insurance belongs to E-C-G-C.
+N077 + | Three, a NOT question. Which is NOT true? A: E-C-G-C is under the Ministry of Commerce and registered with I-R-D-A-I. B: EXIM Bank came from a nineteen eighty-one Act and is regulated by R-B-I. C: EXIM Bank takes savings accounts and six-month deposits from exporters. D: E-C-G-C began in nineteen fifty-seven, before EXIM Bank. [hold 8s]
+N077 + | C. EXIM Bank takes deposits only for twelve months or more, and has no savings or current accounts.
+N077 + | Four, spot the borrower. An Indian pump maker gives a Kenyan buyer two years to pay, on supplier's credit. Who is being financed: the Indian exporter or the Kenyan buyer? [hold 6s]
+N077 + | The Indian exporter. In supplier's credit the supplier gives the time and is financed for it; in buyer's credit the overseas buyer borrows.
+N077 + | Five, no options. South Bank holds an Individual Post-shipment cover on an exporter who has her own whole-turnover E-C-G-C policy, and the buyer is not an associate. After the claim, eight lakh rupees is recovered, with no expenses. Type E-C-G-C's share, in lakh. [hold 10s]
+N077 + | Six lakh. The cover here is seventy-five per cent, so recoveries are shared the same way: eight times seventy-five, divided by a hundred, six lakh.
+N077 + | Six, no options. A packing credit falls due on ten June, and the bank recalls the advance on twenty August. What is the last date to file the Report of Default? [hold 8s]
+N077 + | Twenty September. One month from the recall comes before four months from the due date, which is ten October.
 N078 | Your turn to rebuild the picture, piece by piece. First node: bank covers.
 ```
 
