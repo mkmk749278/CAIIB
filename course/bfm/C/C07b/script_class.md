@@ -101,6 +101,9 @@ N029 · Your turn. A convertible bond can be turned into shares later. Can it go
 N030 · No. Because it can become shares, it does not promise only interest and principal, so it fails the test. It goes to F-V-T-P-L.
 > 1 N: "Convertible → fails SPPI → FVTPL ✓" [F28, F31] · 2 M: node "SPPI test"
 
+N030a · One more point that option lists like to use: a bank's own subsidiaries, joint ventures and associates sit outside all three buckets. They are held on their own.
+> 1 N: "Own subsidiaries / JVs / associates → outside HTM · AFS · FVTPL" [F27]
+
 ## Chapter 2 · How often each bucket is checked, and where the change goes
 
 N031 · Now, how each bucket is valued, and where a rise or fall goes.
@@ -143,6 +146,12 @@ N044 · For example, selling to RBI when it buys in the market, into a governmen
 N044a · But a sale because the bank needs cash still counts.
 > 1 C: card "Not counted: RBI market purchases · Government buybacks · issuer calls · non-SLR sales after a downgrade or default · stressed-asset resolution · RBI-permitted · repo is not a sale" [F29]
 
+N044b · The full list of excluded sales is seven: R-B-I's market purchases, Central and State government buybacks or switches, an issuer buying back or calling a company bond, a company bond sold after a downgrade or default, a sale under a stressed-loan resolution plan, and any sale R-B-I permits.
+> 1 C: card "7 exclusions: RBI OMO · GoI / State buyback-switch · issuer call · downgrade / default sale · resolution-plan sale · RBI-permitted" [F29]
+
+N044c · And a repo using H-T-M bonds is not a sale at all; the bonds come back. In an except question, the one that counts is usually the plain sale for cash.
+> 1 N: "Repo from HTM = not a sale · cash sale counts" [F29]
+
 N045 · And if the bank sells an H-T-M bond at a profit? It may, but it cannot spend that gain freely.
 > 1 S: a rupee coin moving along three boxes
 
@@ -182,6 +191,9 @@ N058 · When such a share is sold, its gain or loss leaves the A-F-S Reserve for
 
 N059 · So inside A-F-S, a bond's gain ends in profit, and a long-term share's gain ends in the Capital Reserve.
 
+N059a · One more line on that reserve. The A-F-S Reserve counts in the bank's core capital, but its unrealised gains can never be paid out as dividend.
+> 1 N: "AFS Reserve: counts in core capital · unrealised gains ✗ dividend" [F30]
+
 N060 · Then F-V-T-P-L. It too is checked at least every quarter, but here every rise or fall goes straight into profit.
 > 1 C: card "FVTPL: market price, at least quarterly → straight to profit" [F31] · 2 S: needle at "quarterly → profit"
 
@@ -212,6 +224,9 @@ N070 · That is why the answer is no.
 
 N071 · A move needs the Board's approval and RBI's prior approval, and it is allowed only rarely, when the bank's business truly changes.
 > 1 C: trap card "'Move every April' ✗ · Board + prior RBI approval, rare ✓" [F32] · 2 M: node "destinations"
+
+N071a · And a move takes effect only from the first day of the next reporting period, never backwards. Board approval alone is not enough.
+> 1 C: card "Reclassification: Board + RBI (DoS) · from next reporting period · never backwards" [F32]
 
 ## Chapter 3 · The trading drawer, and the capital behind it
 
@@ -277,6 +292,30 @@ N091 · RBI has also issued new market-risk rules that start on one April twenty
 N092 · They start after your exam's cut-off, and they keep this same method anyway.
 > 1 C: card "Issued, coming 1 Apr 2027: Market Risk Directions 2026 · duration method carries on" [F22, F26]
 
+N092a · Let's put the buckets to work on one case, with a number you must ignore. South Bank opens the year with H-T-M bonds of fifteen thousand crore, inside a total investment book of fifty thousand crore.
+> 1 S: case board "South Bank · opening HTM ₹15,000 cr · total book ₹50,000 cr" [F29]
+
+N092b · During the year it sells four hundred fifty crore to R-B-I in its market purchases, three hundred crore of a company bond after a downgrade, and five hundred twenty crore of government bonds to raise cash. It also gives four hundred crore of H-T-M bonds in a repo.
+> 1 N: "Sales: RBI OMO 450 · downgrade 300 · cash 520 · repo 400" [F29]
+
+N092c · Step one: how much more H-T-M can it sell this year without R-B-I's approval?
+> 1 N: "Headroom left?" · H: 10 s [F29]
+
+N092d · Two hundred thirty crore. Five per cent of the opening fifteen thousand is seven hundred fifty; the fifty thousand is the distractor. The R-B-I sale and the downgrade sale are excluded, the repo is not a sale, so only five hundred twenty counts. Seven fifty minus five twenty.
+> 1 N: "15,000 × 5% = 750 − 520 = ₹230 cr ✓ (50,000 = distractor)" [F29]
+
+N092e · Step two: at the quarter end, prices fall twenty-five crore in H-T-M, eighteen in A-F-S, seven in mutual fund units in F-V-T-P-L, and twelve in the H-F-T drawer. How much hits this quarter's profit?
+> 1 N: "Falls: HTM 25 · AFS 18 · FVTPL MFs 7 · HFT 12 · hits profit?" · H: 8 s [F30, F31]
+
+N092f · Nineteen crore. The H-T-M fall is not booked, the A-F-S fall waits in its reserve, and seven plus twelve hits profit.
+> 1 N: "7 + 12 = ₹19 cr ✓ · HTM not booked · AFS → reserve" [F31]
+
+N092g · Step three: the bank's open forex position is one hundred twenty crore in the dealing room and eighty crore in the branches. Capital at nine per cent?
+> 1 N: "Forex NOP: dealing room 120 + branches 80 · capital at 9%?" · H: 8 s [F26]
+
+N092h · Eighteen crore. Forex capital covers the whole bank, so it is two hundred crore, times nine per cent.
+> 1 N: "200 × 9% = ₹18 cr ✓ (whole bank)" [F26]
+
 N093 · Card four: the Investment Fluctuation Reserve, I-F-R, which you may see in older books.
 
 N094 · Banks used to build it out of profits, as a cushion for falls in A-F-S and F-V-T-P-L investments.
@@ -298,6 +337,30 @@ N099 · Check yourself. Today, must a Regional Rural Bank keep I-F-R? And a larg
 
 N100 · The Regional Rural Bank, yes. The private bank, a commercial bank, no.
 > 1 N: "RRB keeps IFR ✓ · commercial bank no ✓" [F34] · 2 M: node "IFR removed"
+
+N100a · Now four questions in the forms the papers use for these buckets. Question one, three statements. One: a bank's investment in its own subsidiary sits in H-T-M. Two: investments are held only in demat form. Three: a move from A-F-S to H-T-M needs the Board and R-B-I, and applies only from the next reporting period. Which are correct?
+> 1 S: board "Past-exam forms" · 2 N: "1 subsidiary in HTM · 2 demat only · 3 move: Board + RBI, prospective" · H: 8 s [F27, F32]
+
+N100b · Two and three. Subsidiaries sit outside the three buckets.
+> 1 N: "2 and 3 ✓" [F27]
+
+N100c · Question two, an except question. Which of these counts in the five per cent H-T-M limit: a sale into a State government switch, a company bond sold after a downgrade, a repo of H-T-M bonds, or a sale for quarter-end cash?
+> 1 N: "Counts in 5%? State switch · downgrade sale · HTM repo · cash sale" · H: 6 s [F29]
+
+N100d · The sale for cash. The switch and the downgrade sale are excluded, and a repo is not a sale.
+> 1 N: "Cash sale ✓" [F29]
+
+N100e · Question three, two statements. One: unrealised gains in the A-F-S Reserve can fund dividends. Two: when a long-term share chosen into A-F-S is sold, its gain goes to the Capital Reserve. Which is correct?
+> 1 N: "1 AFS Reserve gains fund dividend · 2 AFS share gain → Capital Reserve" · H: 6 s [F30]
+
+N100f · Only two. Unrealised gains in that reserve never fund dividends.
+> 1 N: "Only 2 ✓" [F30]
+
+N100g · Question four, type the answer. A bank holds fifty thousand units of an unlisted REIT, bought at a hundred rupees each. The trust has not declared its value. At what total does the bank carry them?
+> 1 N: "50,000 unlisted REIT units · no value declared · carry at?" · H: 6 s [F33]
+
+N100h · Fifty thousand rupees, one rupee a unit.
+> 1 N: "₹1 a unit = ₹50,000 ✓" [F33]
 
 ## Close
 
