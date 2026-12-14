@@ -93,6 +93,9 @@ N022 · Next three exclusions: legal settlement income in the bank's favour, ext
 N023 · One-off windfalls and insurance payouts do not show ongoing business scale, so R-B-I excludes them.
 > 1 G: glow on the six exclusions list on "one-off windfalls" [F7]
 
+N023a · Watch how examiners frame Gross Income traps: multi-statement questions often slip in outsourcing fees as a deduction, when outsourcing fees stay inside operating expenses while realised HTM gains and insurance claims are stripped out.
+> 1 C: trap card "Outsourcing fees: not deducted · HTM gains, insurance claims: out"
+
 N024 · Sum one for South Bank. Net profit one hundred and forty crore. Provisions and tax ninety. Operating expenses one hundred and seventy, including twelve crore of outsourcing fees.
 > 1 S: calculator card "NP 140 · Prov 90 · Opex 170 (incl. 12 outsourcing)" on "one forty crore" [F31]
 
@@ -129,6 +132,9 @@ N032 · No. Outsourcing fees stay inside operating expenses. Now, how does B-I-A
 N033 · Under B-I-A, the bank holds fifteen percent. Called alpha. Of average positive annual Gross Income over the last three completed years.
 > 1 N: term "Alpha (α) = 15%" · 2 B: box "KBIA = [∑(positive GI × 15%)] ÷ n" on "fifteen percent" [F9]
 
+N033a · The fifteen percent BIA alpha and three-year positive Gross Income rule have come up in every exam cycle since December twenty twenty-three.
+> 1 C: badge "Asked: every cycle since Dec 2023"
+
 N034 · Write this down: if any year has zero or negative Gross Income, drop that year from both numerator and denominator.
 > 1 B: underline "DROP ≤ 0 years from BOTH numerator & denominator" on "Write this down" [F10]
 
@@ -153,11 +159,17 @@ N040 · Two classic wrong answers: dividing eight hundred by three gives forty c
 N041 · Why drop negative years? A loss year should never shrink your capital cushion; if negative income distorts Pillar one, Pillar two applies.
 > 1 N: "Loss year ≠ lower capital · Pillar 2 backup" on "Pillar two" [F10]
 
+N041a · What if a data breach or major fraud pushes operational risk up? To protect capital adequacy, a bank strengthens internal controls and risk management systems, reduces operational RWA, or adds eligible capital.
+> 1 N: "Op risk up → better controls · lower op RWA · more capital"
+
 N042 · Now convert sixty crore capital charge into Operational Risk R-W-A. Multiply by twelve point five, or by one hundred divided by nine?
 > 1 C: trap prompt "Charge → RWA: × 12.5 or × 100/9 (11.11)?" on "twelve point five" [F12] · H: 3 s
 
 N043 · Always multiply by twelve point five. Even though India's minimum C-R-A-R is nine percent, R-B-I and Basel prescribe twelve point five.
 > 1 C: side-by-side trap card "Wrong: × 100/9 (11.11) → ₹666.67 cr | Right: × 12.5 → ₹750 cr" on "twelve point five" [F12, F31]
+
+N043a · Watch the multiplier trap: the factor is twelve point five, never one hundred over nine, which is eleven point one one, even though India's minimum CRAR is nine percent. Options often show both.
+> 1 C: trap card "12.5 ✓ · 11.11 ✗"
 
 N044 · Key presses: sixty times twelve point five equals seven hundred fifty crore. That fills the third R-W-A bucket on our board.
 > 1 N: "60 × 12.5 = ₹750 cr Op RWA ✓" on "seven hundred fifty" [F12, F31] · 2 M: map node "Operational RWA" appears on Branch 4
@@ -186,6 +198,12 @@ N049 · Twelve point five. Never eleven point one one. Although India uses B-I-A
 N050 · T-S-A splits bank activities into eight business lines across three beta rates: eighteen percent, fifteen percent, and twelve percent.
 > 1 S: 3-column beta table (18% | 15% | 12%) on "eight business lines" [F13]
 
+N050a · TSA business lines and their twelve, fifteen, and eighteen percent beta factors have come up in five cycles, from December twenty twenty-three to December twenty twenty-six.
+> 1 C: badge "Asked: Dec 2023 → Dec 2026"
+
+N050b · Alongside the eight business lines, Basel classifies operational risk losses into seven event types: internal fraud, external fraud, employment practices and workplace safety, clients products and business practices, damage to physical assets, business disruption and system failures, and execution delivery and process management.
+> 1 N: "Seven event types" (list)
+
 N051 · Eighteen percent. The highest risk trio: Corporate Finance, Trading and Sales, and Payment and Settlement. Three lines, all eighteen percent.
 > 1 N: "18%: Corp Finance · Trading & Sales · Payment & Settlement" on "Corporate Finance" [F14]
 
@@ -195,8 +213,17 @@ N052 · Fifteen percent. The middle pair: Commercial Banking and Agency Services
 N053 · Twelve percent. The retail and fund trio: Retail Banking, Asset Management, and Retail Brokerage. Three plus two plus three equals eight.
 > 1 N: "12%: Retail Banking · Asset Mgmt · Retail Brokerage" on "Retail Banking" [F16]
 
+N053a · Examiners also map branch activities to these eight lines: escrow accounts and corporate agency mandates sit in Agency Services at fifteen percent, mergers and underwriting sit in Corporate Finance at eighteen percent, and clearing and settlement sit in Payment and Settlement at eighteen percent.
+> 1 N: "Escrow, agency → Agency 15 % · M&A → Corp Finance 18 % · clearing → Payment 18 %"
+
+N053b · Corporate, project, and export lending sit in Commercial Banking at fifteen percent, while retail loans, deposits, and cards sit in Retail Banking at twelve percent.
+> 1 N: "Corporate lending → Commercial 15 % · retail → Retail 12 %"
+
 N054 · Mapping exception: any activity that cannot be mapped to a business line goes to the highest beta. Eighteen percent.
 > 1 N: "Unmappable activity → 18% (highest)" on "eighteen percent" [F18]
+
+N054a · Watch for without-option questions that ask for a single beta or the gap between two lines, such as Corporate Finance at eighteen percent minus Retail Banking at twelve percent giving six percentage points.
+> 1 S: "18 − 12 = 6 points"
 
 N055 · Now the sharpest B-I-A versus T-S-A trap. Under T-S-A, what happens when a whole year's combined charge across eight lines is negative?
 > 1 C: trap prompt "TSA negative year total: drop from denominator?" on "combined charge" [F17] · H: 3 s
@@ -213,11 +240,17 @@ N058 · Add one twist: Corporate Finance is minus fifty crore at eighteen percen
 N059 · Twenty-four plus eighteen plus eighteen minus nine equals fifty-one crore. Corporate Finance's minus nine offset the positive lines in that year.
 > 1 N: "24 + 18 + 18 − 9 = ₹51 cr ✓" on "fifty-one crore" [F17, F31]
 
+N059a · To turn a TSA capital charge into Operational RWA, apply the same twelve point five multiplier, so fifty-one crore times twelve point five equals six hundred and thirty-seven point five crore.
+> 1 S: "51 × 12.5 = 637.5"
+
 N060 · Quick pointer to A-M-A, Advanced Measurement Approach: internal model with supervisory approval, ninety-nine point nine percent confidence over one year, and four data elements.
 > 1 C: pointer card "AMA (detail in Op Risk class): 99.9%/1-yr · 4 elements · 20% ins. cap · not live" on "ninety-nine point nine" [F19]
 
 N061 · Insurance relief under A-M-A is capped at twenty percent. We cover A-M-A's four elements fully in our operational risk class.
 > 1 N: "AMA insurance cap = 20% (not live in India)" on "twenty percent" [F19]
+
+N061a · Also watch NOT or EXCEPT traps on the three legacy Basel II operational risk approaches, BIA, TSA, and AMA,: examiners routinely plant Foundation Internal Ratings-Based Approach, or F-IRB, as the wrong option because F-IRB is a credit risk method.
+> 1 C: trap card "F-IRB = credit risk, not op risk"
 
 N062 · Now the major update. Issued, coming one April twenty twenty-seven. R-B-I replaces B-I-A with one Basel three Standardised Approach, no parallel run.
 > 1 C: "ISSUED, COMING 1 APR 2027" card: "Basel III SA: ORC = BIC × ILM (replaces BIA, no parallel run)" on "one April twenty twenty-seven" [F4, F20]
@@ -258,8 +291,14 @@ N071 · Corporate finance, trading and sales, and payment and settlement. Now br
 N072 · Total R-W-A equals Credit R-W-A plus Market R-W-A plus Operational R-W-A. Every capital ratio divides a capital tier by this same Total R-W-A.
 > 1 B: box "Total RWA = Credit RWA + Market RWA + Op RWA" on "Total R-W-A" [F24]
 
+N072a · Examiners often mix units in one prompt by giving Credit RWA alongside Market Risk and Operational Risk capital charges: use Total RWA equals Credit RWA plus twelve point five times the sum of Market Risk capital charge and Operational Risk capital charge. Never add a raw capital charge directly to Credit RWA.
+> 1 S: formula board "Total RWA = credit RWA + 12.5 × (market + op charge)"
+
 N073 · Check all three ratios with the two point five percent C-C-B: C-E-T-one at least eight, Tier one nine point five, total C-R-A-R eleven point five.
 > 1 N: "With CCB (2.5% CET1): CET1 ≥ 8.0% · Tier 1 ≥ 9.5% · CRAR ≥ 11.5%" on "eleven point five" [F27]
+
+N073a · Full CRAR, CET1 with CCB, and AT1 capital from Total RWA have come up in past exams in December twenty twenty-three, June twenty twenty-five, and June twenty twenty-six.
+> 1 C: badge "Asked: Dec 2023 · Jun 2025 · Jun 2026"
 
 N074 · Clear three outdated traps before calculating. First: Tier three capital is gone under Basel three; only C-E-T-one, A-T-one, and Tier two exist.
 > 1 C: trap card 1 "Tier 3 is GONE · Only CET1, AT1, Tier 2 exist" on "Tier three" [F25]
@@ -297,6 +336,39 @@ N084 · Required capital at eleven point five percent is one thousand one hundre
 N085 · Now the officer's point from the start. Even if C-R-A-R beats eleven point five percent, C-E-T-one below eight percent still fails. Always check all three layers.
 > 1 G: glow on all three ratio checks on "Remember my opening question?" [F27]
 
+N085a · Now try a full exam-style branch case where you derive every intermediate figure before checking capital adequacy.
+> 1 C: title card "Case: Coastal Bank"
+
+N085b · Coastal Bank reports Credit RWA twelve thousand seven hundred crore and Market Risk capital charge sixty-four crore. Three-year Gross Income is six hundred crore in year one, minus one hundred and twenty crore in year two, and one thousand crore in year three. Capital held is CET1 one thousand one hundred and seventy crore, AT1 two hundred and seventy crore and eligible Tier two three hundred crore.
+> 1 N: "Credit RWA 12,700 · market charge 64 · GI 600 / −120 / 1,000 · CET1 1,170 · AT1 270 · T2 300"
+
+N085c · Step one: find the BIA operational risk capital charge. Drop negative year two, add six hundred plus one thousand, divide by two, then multiply by fifteen percent.
+> 1 C: card "Step 1: BIA charge?" · H: 6 s
+
+N085d · Six hundred plus one thousand equals one thousand six hundred; divided by two equals eight hundred crore average Gross Income; eight hundred times fifteen percent equals one hundred and twenty crore operational risk capital charge.
+> 1 S: "1,600 ÷ 2 = 800 × 15 % = 120"
+
+N085e · Step two: convert both Market and Operational capital charges to RWA using twelve point five, and find Total RWA.
+> 1 C: card "Step 2: total RWA?" · H: 6 s
+
+N085f · Market RWA is sixty-four times twelve point five equals eight hundred crore. Operational RWA is one hundred and twenty times twelve point five equals one thousand five hundred crore. Total RWA is twelve thousand seven hundred plus eight hundred plus one thousand five hundred equals fifteen thousand crore.
+> 1 S: "800 + 1,500 + 12,700 = 15,000"
+
+N085g · Step three: check the CET1 ratio against the eight percent CET1 plus CCB floor, and find any surplus or shortfall in rupees.
+> 1 C: card "Step 3: CET1 vs 8 %?" · H: 6 s
+
+N085h · One thousand one hundred and seventy divided by fifteen thousand times one hundred equals seven point eight zero percent. Required CET1 with CCB is fifteen thousand times eight percent equals one thousand two hundred crore, leaving a thirty crore CET1 shortfall.
+> 1 S: "7.80 % · need 1,200 · short 30"
+
+N085i · Step four: check Tier one against nine point five percent and Total CRAR against eleven point five percent.
+> 1 C: card "Step 4: Tier 1, CRAR?" · H: 6 s
+
+N085j · Tier one is one thousand one hundred and seventy plus two hundred and seventy equals one thousand four hundred and forty crore; one thousand four hundred and forty divided by fifteen thousand times one hundred equals nine point six zero percent, which passes nine point five percent.
+> 1 S: "Tier 1 9.60 % ✓"
+
+N085k · Total capital is one thousand four hundred and forty plus three hundred equals one thousand seven hundred and forty crore; one thousand seven hundred and forty divided by fifteen thousand times one hundred equals eleven point six zero percent, which beats eleven point five percent, yet Coastal Bank still fails because CET1 is thirty crore short of eight percent.
+> 1 S: "CRAR 11.60 % ✓ · still fails on CET1"
+
 N086 · Two questions on the jar. One. Does I-F-R count in a commercial bank's Tier two capital? Two. What caps general provisions in Tier two?
 > 1 S: pause card "Ch 4 Check (2 Qs)" on "Pause check" · H: 4 s
 
@@ -317,6 +389,42 @@ N089 · Now three traps mixed together. One. A B-I-A year with zero gross income
 
 N090 · Three: operational capital charge to R-W-A. Twelve point five or eleven point one one? Answers: two for B-I-A, three for T-S-A, and twelve point five.
 > 1 N: "1. ÷2 (BIA) · 2. ÷3 (TSA) · 3. ×12.5 ✓" on "Answers" [F10, F12, F17]
+
+N090a · Past-exam round, six rewritten questions. One, no options: three years of Gross Income are five hundred and twenty crore, zero, and four hundred and forty crore. Find the BIA capital charge and Operational RWA.
+> 1 C: title card "Past-exam round · 6 questions" · 2 C: "Q1: GI 520 / 0 / 440" · H: 8 s
+
+N090b · seventy-two crore charge and nine hundred crore Operational RWA: drop zero, average five hundred and twenty plus four hundred and forty divided by two equals four hundred and eighty, times fifteen percent equals seventy-two, times twelve point five equals nine hundred.
+> 1 S: answer "✓ 72 · 900"
+
+N090c · Two, multi-statement: I. Outsourcing fees paid are deducted from Gross Income. II. Realised banking-book HTM gains are excluded from Gross Income. III. Insurance claim receipts are excluded from Gross Income. Which statements are correct?
+> 1 C: card "Q2: Gross Income statements" · H: 6 s
+
+N090d · Statements II and III only: outsourcing fees stay inside operating expenses and are never deducted from Gross Income.
+> 1 S: answer "✓ II and III"
+
+N090e · Three, no options: under TSA, what is the difference in percentage points between the beta factor for Payment and Settlement and the beta factor for Asset Management?
+> 1 C: card "Q3: Payment vs Asset Mgmt beta gap?" · H: 5 s
+
+N090f · Six percentage points: Payment and Settlement carries eighteen percent and Asset Management carries twelve percent.
+> 1 S: answer "✓ 6 points"
+
+N090g · Four, branch scenario: a bank earns fee income from escrow accounts and corporate agency services. Which TSA business line and beta factor apply?
+> 1 C: card "Q4: escrow and agency fees?" · H: 5 s
+
+N090h · Agency Services at fifteen percent beta, paired with Commercial Banking in the middle tier.
+> 1 S: answer "✓ Agency Services 15 %"
+
+N090i · Five, NOT question: which of these is NOT one of the three legacy Basel II operational risk approaches: BIA, TSA, F-IRB, or AMA?
+> 1 C: card "Q5: NOT an op-risk approach?" · H: 5 s
+
+N090j · F-IRB, because Foundation Internal Ratings-Based Approach is a credit risk method, and remember AMA is withdrawn under Basel III finalisation.
+> 1 S: answer "✓ F-IRB"
+
+N090k · Six, no options: Credit RWA is eight thousand crore, Market Risk capital charge is one hundred and sixty crore, and Operational Risk capital charge is two hundred and forty crore. Using twelve point five, find Total RWA.
+> 1 C: card "Q6: credit 8,000 · charges 160 + 240" · H: 8 s
+
+N090l · thirteen thousand crore: one hundred and sixty plus two hundred and forty equals four hundred crore combined charge, times twelve point five equals five thousand crore, plus eight thousand crore Credit RWA equals thirteen thousand crore.
+> 1 S: answer "✓ 13,000"
 
 N091 · Now the mind map. Name today's two new nodes, and the three ratios inside the second one.
 > 1 S: blank Mind Map B Branch 4 with two empty boxes on "blank Module B" · H: 5 s

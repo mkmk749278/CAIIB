@@ -33,7 +33,7 @@ N004 · Five and a half per cent. Hold that number. By the end of today you'll s
 > 1 N: "CET1 minimum 5.5 % ✓"
 
 
-N005 · Reach further back. When unexpected losses hit a bank, what absorbs them—provisions or capital?
+N005 · Reach further back. When unexpected losses hit a bank, what absorbs them. Provisions or capital?
 > 1 S: recall card "unexpected loss → provisions or capital?" · H: 3 s
 
 
@@ -86,6 +86,12 @@ N016 · Inside C-E-T-one: paid-up equity shares, share premium, statutory reserv
 N017 · It also takes A-F-S reserve, revaluation reserves at fifty-five per cent discount, and foreign currency translation reserve at twenty-five per cent discount.
 > 1 N: "AFS reserve · revaluation (55% discount) · FCTR (25% discount)" [F4]
 
+N017a · Watch an old-versus-new trap on revaluation reserves: a fifty-five per cent discount means forty-five per cent is counted, and under Basel three in India it sits in C-E-T-one. Not Tier two as in older Basel one and two textbooks.
+> 1 C: trap card "Revaluation reserve: 45 % counted, in CET1 (not Tier 2)"
+
+N017b · Also remember that undisclosed reserves, once listed under Tier two in older global Basel texts, are not permitted in India's Basel three capital.
+> 1 C: trap card "Undisclosed reserves ✗ in India"
+
 
 N018 · From C-E-T-one, banks deduct goodwill, intangibles, loss deferred tax assets, own shares, and Level three unrealised gains.
 > 1 S: red minus arrow "deduct: goodwill · intangibles · loss DTAs · own shares · Level 3 gains" [F9]
@@ -123,7 +129,7 @@ N026 · Three questions on the bricks. One. Which capital tier absorbs losses wh
 > 1 S: card "Q1: absorbs losses while running?" · H: 3 s
 
 
-N027 · Tier one—going-concern capital. Two. What is India's A-T-one write-down trigger?
+N027 · Tier one. Going-concern capital. Two. What is India's A-T-one write-down trigger?
 > 1 N: "Tier 1 ✓" · 2 S: card "Q2: India AT1 trigger?" · H: 3 s
 
 
@@ -147,6 +153,9 @@ N031 · Now the minimums and the first buffer. But first: which two parts make u
 N032 · C-E-T-one and A-T-one. India sets every Pillar one minimum one percentage point higher than global Basel three.
 > 1 S: side-by-side table "Basel global: 4.5 / 6.0 / 8.0 · India: 5.5 / 7.0 / 9.0" [F10]
 
+N032a · Memorise the global Basel three minimums alongside India's: global C-E-T-one is four point five per cent, Tier one is six per cent, total C-R-A-R is eight per cent, and total capital with C-C-B is ten point five per cent. Each exactly one percentage point below India.
+> 1 N: table "Global 4.5 / 6 / 8 / 10.5 · India 5.5 / 7 / 9 / 11.5"
+
 
 N033 · Write this down: minimum C-E-T-one is five point five per cent; Tier one is seven; total C-R-A-R is nine.
 > 1 N: "CET1 ≥ 5.5% · Tier 1 ≥ 7.0% · CRAR ≥ 9.0%" · 2 B: box all three [F10]
@@ -159,6 +168,12 @@ N034 · Within seven per cent Tier one, A-T-one can fill at most one point five 
 N035 · Within nine per cent total capital, Tier two can fill at most two per cent. Excess C-E-T-one can always fill higher layers.
 > 1 N: "max Tier 2 within min CRAR = 2.0%" [F11]
 
+N035a · Here is the core formula: C-R-A-R equals Total Capital divided by Total Risk-Weighted Assets, where Total Risk-Weighted Assets sums Credit R-W-A, Market R-W-A, and Operational R-W-A.
+> 1 S: formula board "CRAR = total capital ÷ (credit + market + op RWA)"
+
+N035b · Examiner trap on mixed units: when a problem gives Credit R-W-A as an asset figure but gives Market Risk and Operational Risk as capital charges, convert those charges into R-W-A first: multiply by twelve point five, never by a hundred over nine, even though India's minimum is nine per cent rule.
+> 1 C: trap card "Charge × 12.5 → RWA · 100/9 ✗"
+
 
 N036 · Now add the Capital Conservation Buffer, or C-C-B: two point five per cent of risk-weighted assets, held only in C-E-T-one.
 > 1 S: blue CCB brick "2.5% CET1" drops onto the stack [F12]
@@ -170,6 +185,15 @@ N037 · Here's a question officers often get wrong. Is the C-C-B already inside 
 
 N038 · No. C-C-B sits above the minimums. C-E-T-one plus C-C-B equals eight per cent; total capital plus C-C-B equals eleven point five.
 > 1 B: strike bubble · 2 C: trap card "CET1 + CCB = 8.0% · Total + CCB = 11.5% ✓" [F12]
+
+N038a · Add the middle combined floor too: minimum Tier one plus C-C-B equals nine point five per cent. Seven plus two point five. Giving three clean combined Indian floors: eight, nine point five, and eleven point five per cent.
+> 1 N: "Floors with CCB: CET1 8 · Tier 1 9.5 · total 11.5"
+
+N038b · Minimum C-E-T-one, C-C-B, and these combined floors have come up in nearly every exam cycle since June twenty twenty-three.
+> 1 C: badge "Asked: nearly every cycle since Jun 2023"
+
+N038c · Watch for planted distractors in projected-R-W-A questions: if the question asks only for the minimum required C-E-T-one plus C-C-B or total capital on future R-W-A, ignore any old Tier one or Tier two balances printed in the table.
+> 1 C: trap card "Projected RWA: old capital balances = distractor"
 
 
 N039 · Watch this priority rule: C-E-T-one must first meet five-five, seven, and nine per cent before any spare C-E-T-one counts as C-C-B.
@@ -216,7 +240,7 @@ N049 · Eight per cent. Two, and this one catches people. Solo C-E-T-one is seve
 > 1 N: "8.0% ✓" · 2 S: card "Q2: solo 7.0%, consolidated 6.5%" · H: 3 s
 
 
-N050 · Eighty per cent, because the lower ratio—six point five—governs.
+N050 · Eighty per cent, because the lower ratio. Six point five. Governs.
 > 1 N: "80% conserved (6.5% governs) ✓" [F14, F15]
 
 
@@ -237,12 +261,18 @@ N054 · First is the Countercyclical Capital Buffer, or C-C-y-B: built in credit
 > 1 S: amber brick "CCyB: 0% to 2.5% CET1" hovers above CCB [F16]
 
 
-N055 · C-C-y-B ranges from zero to two point five per cent of risk-weighted assets—never above two point five.
+N055 · C-C-y-B ranges from zero to two point five per cent of risk-weighted assets. Never above two point five.
 > 1 C: trap card "CCyB range: 0% to 2.5% RWA (in CET1) ✓" [F16]
 
 
 N056 · R-B-I's main indicator is the credit-to-G-D-P gap, read alongside gross N-P-A growth and supplementary credit indicators.
 > 1 N: "main indicator: credit-to-GDP gap + GNPA growth" [F17]
+
+N056a · C-C-y-B's zero-to-two-point-five range, C-E-T-one funding, and credit-to-G-D-P gap indicator have come up in past exams from December twenty twenty-three to December twenty twenty-six.
+> 1 C: badge "Asked: Dec 2023 → Dec 2026"
+
+N056b · Examiner trap: check wording carefully. The main indicator is the credit-to-G-D-P gap, not merely the raw ratio, and any statement claiming a one per cent buffer below a three percentage point gap is false because below three points C-C-y-B stays zero.
+> 1 C: trap card "Credit-to-GDP gap, not ratio · gap < 3 → CCyB 0"
 
 
 N057 · Below three percentage points, C-C-y-B is zero. Between three and fifteen percentage points, it rises gradually to two point five per cent.
@@ -261,7 +291,7 @@ N060 · Not activated. In its eighteenth May twenty twenty-six review, R-B-I kep
 > 1 N: "status (18 May 2026): NOT ACTIVATED (0%) ✓" [F18]
 
 
-N061 · Second extra brick: Systemically Important Banks—banks whose failure would shake the wider economy.
+N061 · Second extra brick: Systemically Important Banks. Banks whose failure would shake the wider economy.
 > 1 S: purple brick "D-SIB / G-SIB surcharge (CET1)" drops onto stack [F19, F20]
 
 
@@ -292,6 +322,15 @@ N067 · On twenty-third November twenty twenty-six, R-B-I named three D-SIBs: S-
 N068 · H-D-F-C Bank sits in bucket two at zero point four zero; I-C-I-C-I Bank sits in bucket one at zero point two zero.
 > 1 N: "HDFC Bank: B2 (0.40%) · ICICI Bank: B1 (0.20%)" [F21]
 
+N068a · D-SIB names, buckets, and which-bank-is-not-a-D-SIB questions have come up in nearly every exam cycle since June twenty twenty-three.
+> 1 C: badge "Asked: nearly every cycle since Jun 2023"
+
+N068b · Old-versus-new bucket trap: older twenty twenty-three questions placed S-B-I in bucket three at zero point six zero per cent and H-D-F-C Bank in bucket one at zero point two zero per cent. Do not carry those forward; today S-B-I is bucket four at zero point eight zero and H-D-F-C Bank is bucket two at zero point four zero.
+> 1 C: trap card "Now: SBI bucket 4 (0.80 %) · HDFC Bank bucket 2 (0.40 %)"
+
+N068c · On a NOT question, only S-B-I, H-D-F-C Bank, and I-C-I-C-I Bank are Indian D-SIBs, so any fourth name such as Axis Bank or Punjab National Bank is the non-D-SIB answer.
+> 1 N: "D-SIBs: SBI · HDFC Bank · ICICI Bank only"
+
 
 N069 · Quick D-SIB sum: what is S-B-I's total minimum C-E-T-one ratio including C-C-B and its surcharge?
 > 1 S: sum card "SBI total CET1 = 5.50% + 2.50% + 0.80%" · H: 8 s
@@ -313,7 +352,7 @@ N073 · Fifteen percentage points. Two. Which bank sits in D-SIB bucket two, and
 > 1 N: "15 pp ✓" · 2 S: card "Q2: Bucket 2 bank & total CET1?" · H: 5 s
 
 
-N074 · H-D-F-C Bank, at eight point four zero per cent—five-five plus two-five plus zero-four.
+N074 · H-D-F-C Bank, at eight point four zero per cent. Five-five plus two-five plus zero-four.
 > 1 N: "HDFC Bank · 8.40% ✓" [F21]
 
 
@@ -341,20 +380,26 @@ N079 · Total exposure sums on-balance-sheet assets, derivatives, securities fin
 N080 · Global Basel minimum is three per cent. India requires four per cent for D-SIBs and three point five for other banks, at all times.
 > 1 N: "India: 4.0% D-SIB · 3.5% others (global 3.0%)" [F24]
 
+N080a · R-B-I's four per cent D-SIB and three point five per cent non-D-SIB leverage ratio floors have come up in nearly every exam cycle since June twenty twenty-three, sometimes with no options at all.
+> 1 C: badge "Asked: nearly every cycle since Jun 2023"
+
+N080b · Read the qualifier twice: when a question asks for banks other than D-SIBs or except D-SIBs, the answer is three point five per cent, not four. And both figures are minimum floors, never maximum ceilings.
+> 1 C: trap card "Other than D-SIBs → 3.5 % · floors, not ceilings"
+
 
 N081 · Worked sum: a non-D-SIB has four thousand two hundred crore Tier one and one lakh crore exposure.
 > 1 S: sum card "Tier 1 ₹4,200 cr · Exposure ₹1,00,000 cr · non-D-SIB (illustrative)" [F24]
 
 
-N082 · Press four two zero zero divided by one zero zero zero zero zero times one hundred equals four point two zero per cent—compliant.
+N082 · Press four two zero zero divided by one zero zero zero zero zero times one hundred equals four point two zero per cent. Compliant.
 > 1 S: keys "4200 ÷ 100000 × 100 = 4.2" · 2 B: box "4.20% ≥ 3.5% ✓" [numericals Q2]
 
 
-N083 · Your turn—reverse it. A D-SIB holds twelve thousand crore Tier one. What is its maximum allowed exposure?
+N083 · Your turn. Reverse it. A D-SIB holds twelve thousand crore Tier one. What is its maximum allowed exposure?
 > 1 S: "Your turn" card "D-SIB (4%) · Tier 1 = ₹12,000 cr · Max exposure = ?" · H: 15 s
 
 
-N084 · Press twelve thousand divided by zero point zero four equals three lakh crore. Never multiply—multiplying gives four hundred eighty crore.
+N084 · Press twelve thousand divided by zero point zero four equals three lakh crore. Never multiply. Multiplying gives four hundred eighty crore.
 > 1 S: keys "12000 ÷ 0.04 = 300000" · 2 B: box "₹3,00,000 cr" · 3 N: "trap: × 0.04 ✗" [F24] [numericals Q3]
 
 
@@ -362,7 +407,7 @@ N085 · On twenty-third October twenty twenty-six, R-B-I issued the Eleventh Ame
 > 1 C: amber card "ISSUED, COMING 1 Apr 2027 · Leverage Ratio 2017 Standard" [F25]
 
 
-N086 · Mark it "issued, coming" on first April twenty twenty-seven—not yet in force at year-end, though four and three-five stay unchanged.
+N086 · Mark it "issued, coming" on first April twenty twenty-seven. Not yet in force at year-end, though four and three-five stay unchanged.
 > 1 G: "1 Apr 2027" pulses once [F25]
 
 
@@ -382,7 +427,7 @@ N090 · Its E-C-L Stage one and two wording is "issued, coming" on first April t
 > 1 N: "ECL Stage 1/2 wording: issued, coming 1 Apr 2027" [F27]
 
 
-N091 · Third—big trap: Investment Fluctuation Reserve. From eighteenth May twenty twenty-six, R-B-I ended I-F-R for commercial banks and deleted it from Tier two.
+N091 · Third. Big trap: Investment Fluctuation Reserve. From eighteenth May twenty twenty-six, R-B-I ended I-F-R for commercial banks and deleted it from Tier two.
 > 1 C: trap card "'IFR in Tier 2' ✗ discontinued 18 May 2026 ✓" [F28]
 
 
@@ -398,7 +443,7 @@ N094 · Equity dividend ceilings follow previous-year C-E-T-one bands above eigh
 > 1 S: card "B1 ≤(8+z)% = 0% · B2 → 20% … B10 >(20+z)% = 100% of Adjusted PAT" [F29]
 
 
-N095 · Payouts apply to Adjusted P-A-T—profit after tax minus fifty per cent of net N-P-A—capped overall at seventy-five per cent of P-A-T.
+N095 · Payouts apply to Adjusted P-A-T. Profit after tax minus fifty per cent of net N-P-A. Capped overall at seventy-five per cent of P-A-T.
 > 1 N: "Adjusted PAT = PAT − 50% Net NPA · aggregate cap 75% PAT" [F29]
 
 
@@ -414,12 +459,54 @@ N098 · No. Discontinued on the eighteenth of May, twenty twenty-six. Three, and
 > 1 N: "No (ended 18 May 2026) ✓" · 2 S: card "Q3: what is 'z' in (8 + z)%?" · H: 3 s
 
 
-N099 · The bank's applicable D-SIB buffer—zero for non-D-SIBs.
+N099 · The bank's applicable D-SIB buffer. Zero for non-D-SIBs.
 > 1 N: "z = D-SIB buffer ✓" [F29]
 
 
 N100 · So leverage is Tier one over unweighted exposure, four per cent for D-SIBs and three and a half for others. And the I-F-R is gone for commercial banks.
 > 1 S: chapter-four cards dim to grey
+
+N100a · Now let's solve a five-step branch case in today's exam style, where you derive every intermediate figure yourself. Meet Coastal Bank, an illustrative non-D-SIB.
+> 1 C: title card "Case: Coastal Bank (non-D-SIB)"
+
+N100b · Its books show paid-up equity one thousand eight hundred crore, statutory and free reserves one thousand two hundred crore, revaluation reserves four hundred crore before discount, and goodwill one hundred eighty crore.
+> 1 N: "Equity 1,800 · reserves 1,200 · reval 400 · goodwill 180"
+
+N100c · It also holds A-T-one P-N-C-P-S of six hundred crore, eligible Tier two subordinated bonds of six hundred crore, and general provisions of five hundred crore.
+> 1 N: "AT1 600 · Tier 2 bonds 600 · general provisions 500"
+
+N100d · On the risk side, Credit R-W-A is thirty-two thousand crore, market risk capital charge is four hundred crore, and operational risk capital charge is two hundred and forty crore.
+> 1 N: "Credit RWA 32,000 · market charge 400 · op charge 240"
+
+N100e · Step one: compute Coastal Bank's eligible C-E-T-one capital. Remember the fifty-five per cent discount on revaluation reserves and the goodwill deduction.
+> 1 C: card "Step 1: CET1?" · H: 10 s
+
+N100f · Press four hundred times zero point four five equals one hundred eighty crore eligible revaluation reserve. Now press one thousand eight hundred plus one thousand two hundred plus one hundred eighty minus one hundred eighty equals three thousand crore C-E-T-one.
+> 1 S: "400 × 0.45 = 180 · 1,800 + 1,200 + 180 − 180 = 3,000"
+
+N100g · Step two: compute Tier one, eligible Tier two, and Total Capital. Watch the one point two five per cent Credit R-W-A cap on general provisions.
+> 1 C: card "Step 2: Tier 1, Tier 2, total?" · H: 10 s
+
+N100h · Tier one is three thousand plus six hundred equals three thousand six hundred crore. For general provisions, press thirty-two thousand times one point two five per cent equals four hundred crore cap. So only four hundred of the five hundred crore qualifies. Tier two is six hundred plus four hundred equals one thousand crore, and Total Capital is three thousand six hundred plus one thousand equals four thousand six hundred crore.
+> 1 S: "Tier 1 3,600 · provisions cap 400 · Tier 2 1,000 · total 4,600"
+
+N100i · Step three: convert the market and operational capital charges into R-W-A, and find total R-W-A.
+> 1 C: card "Step 3: total RWA?" · H: 10 s
+
+N100j · Press four hundred times twelve point five, five thousand crore of market R-W-A. Two hundred and forty times twelve point five, three thousand crore of operational R-W-A. Press thirty-two thousand plus five thousand plus three thousand equals forty thousand crore Total R-W-A.
+> 1 S: "400 × 12.5 = 5,000 · 240 × 12.5 = 3,000 · total 40,000"
+
+N100k · Step four: find C-R-A-R.
+> 1 C: card "Step 4: CRAR?" · H: 10 s
+
+N100l · Press four thousand six hundred divided by forty thousand times one hundred: eleven point five per cent. Exactly the total with the buffer, with nothing to spare. Now look at the common equity alone.
+> 1 S: "4,600 ÷ 40,000 = 11.5 %"
+
+N100m · Step five: compute Coastal Bank's C-E-T-one shortfall against the combined eight per cent C-E-T-one-plus-C-C-B requirement on forty thousand crore R-W-A.
+> 1 C: card "Step 5: CET1 shortfall vs 8 %?" · H: 8 s
+
+N100n · Press forty thousand times eight per cent equals three thousand two hundred crore required, minus three thousand crore actual equals a two hundred crore C-E-T-one shortfall.
+> 1 S: "3,200 − 3,000 = 200 short"
 
 ## Close
 
@@ -431,12 +518,51 @@ N102 · Eighty per cent. Two. What is India's current C-C-y-B rate?
 > 1 N: "80% ✓" · 2 S: card "2 · CCyB today?" · H: 4 s
 
 
-N103 · Zero—not activated. Three. Maximum general provisions allowed in Tier two?
+N103 · Zero. Not activated. Three. Maximum general provisions allowed in Tier two?
 > 1 N: "0% ✓" · 2 S: card "3 · General provisions cap?" · H: 4 s
 
 
 N104 · One point two five per cent of credit risk-weighted assets.
 > 1 N: "1.25% of credit RWA ✓" [F27]
+
+N104a · Now a six-question past-exam round with fresh numbers and mixed exam formats.
+> 1 C: title card "Past-exam round · 6 questions"
+
+N104b · One, statement check. Consider three statements on India's C-C-y-B: One, the lower credit-to-G-D-P gap threshold is three percentage points; Two, the upper threshold is fifteen percentage points; Three, below a three-point gap banks must still hold one per cent C-C-y-B. Which statements are correct?
+> 1 C: card "Q1: CCyB statements" · H: 6 s
+
+N104c · Statements one and two only, because below a three percentage point gap the C-C-y-B stays at zero.
+> 1 S: answer "✓ 1 and 2 only"
+
+N104d · Two, NOT question. Which of the following banks is NOT designated as a D-SIB in India. S-B-I, H-D-F-C Bank, I-C-I-C-I Bank, or Axis Bank?
+> 1 C: card "Q2: NOT a D-SIB?" · H: 4 s
+
+N104e · Axis Bank, because only S-B-I, H-D-F-C Bank, and I-C-I-C-I Bank are Indian D-SIBs.
+> 1 S: answer "✓ Axis Bank"
+
+N104f · Three, no-options numerical. A non-D-SIB has Tier one capital of seven thousand seven hundred crore and a leverage ratio of four point four per cent. Compute its total exposure measure in crore.
+> 1 C: card "Q3: Tier 1 7,700 · leverage 4.4 %" · H: 10 s
+
+N104g · One lakh seventy-five thousand crore: press seven thousand seven hundred divided by zero point zero four four equals one seven five zero zero zero.
+> 1 S: answer "✓ 1,75,000 cr"
+
+N104h · Four, projected-R-W-A case with distractor. A bank's R-W-A of eighty thousand crore is projected to grow by twenty-five per cent; its existing Tier one is six thousand crore and Tier two is one thousand eight hundred crore. What is the minimum Tier one capital including C-C-B required on the projected R-W-A?
+> 1 C: card "Q4: RWA 80,000 + 25 % · Tier 1 with CCB?" · H: 10 s
+
+N104i · Nine thousand five hundred crore: projected R-W-A is eighty thousand times one point two five equals one lakh crore, times nine point five per cent equals nine thousand five hundred crore. The old capital balances are distractors.
+> 1 S: answer "✓ 1,00,000 × 9.5 % = 9,500"
+
+N104j · Five, no-options direct figure. Under R-B-I's Basel three framework, what is the minimum leverage ratio for Indian banks other than D-SIBs?
+> 1 C: card "Q5: leverage floor, non-D-SIB?" · H: 4 s
+
+N104k · Three point five per cent. Four per cent applies only to D-SIBs.
+> 1 S: answer "✓ 3.5 %"
+
+N104l · Six, branch compliance check. Three non-D-SIBs report ratios as follows: Bank X has C-E-T-one six per cent and total C-R-A-R eight point five per cent; Bank Y has C-E-T-one eight point two per cent and total C-R-A-R twelve per cent; Bank Z has C-E-T-one six point eight per cent and total C-R-A-R eleven point six per cent. Which bank clears both minimum C-E-T-one and minimum total C-R-A-R yet still faces a C-C-B payout restriction?
+> 1 C: card "Q6: Banks X · Y · Z" · H: 8 s
+
+N104m · Bank Z, because it clears five point five per cent C-E-T-one and nine per cent C-R-A-R, yet its six point eight per cent C-E-T-one falls short of the eight per cent C-E-T-one-plus-C-C-B floor.
+> 1 S: answer "✓ Bank Z (CET1 6.8 < 8)"
 
 
 N105 · Now the mind map. Say each node before I reveal it. First node: the capital stack.
@@ -451,11 +577,11 @@ N107 · C-C-B two-five in C-E-T-one with four bands; C-C-y-B zero to two-five on
 > 1 M: node "buffers" fills · H: 4 s
 
 
-N108 · S-B-I zero-eight, H-D-F-C zero-four, I-C-I-C-I zero-two—all C-E-T-one above C-C-B. Fourth node: leverage ratio.
+N108 · S-B-I zero-eight, H-D-F-C zero-four, I-C-I-C-I zero-two. All C-E-T-one above C-C-B. Fourth node: leverage ratio.
 > 1 M: node "D-SIBs" fills · H: 4 s
 
 
-N109 · Tier one over unweighted exposure—four per cent D-SIBs, three-five others, twenty-seventeen measure coming first April twenty twenty-seven.
+N109 · Tier one over unweighted exposure. Four per cent D-SIBs, three-five others, twenty-seventeen measure coming first April twenty twenty-seven.
 > 1 M: node "leverage ratio" fills; branch completes
 
 

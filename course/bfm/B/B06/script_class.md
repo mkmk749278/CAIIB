@@ -39,7 +39,7 @@ N005 · Credit, market, and operational risk. Together, those three give a bank'
 > 1 N: "RWAs = Credit + Market + Operational ✓" [F2]
 
 
-N006 · Today we cover the biggest bucket: credit RWA. It appeared in all seven recent exam cycles, with nineteen sums recalled.
+N006 · Today we cover the biggest bucket: credit RWA. It has come up in every exam cycle from June twenty twenty-three to December twenty twenty-six, with nineteen sums recalled.
 > 1 C: signal card "7/7 cycles · 19 sums recalled" · 2 G: "credit RWA"
 
 
@@ -75,6 +75,15 @@ N013 · Commercial banks in India use the Standardised Approach. RWA equals expo
 
 N014 · Start with the safest borrower: the Central Government. Both direct loans and Central Government guarantees, in rupees, carry zero per cent.
 > 1 N: "Central Govt (direct & guaranteed): 0%" [F3]
+
+N014a · Cash in hand and balances with RBI also carry zero per cent risk weight because there is no counterparty default risk.
+> 1 N: "Cash · balances with RBI: 0 %"
+
+N014b · Cash items in the process of collection, such as demand drafts and cheques purchased or sent for collection, carry a twenty per cent risk weight for transit and settlement risk.
+> 1 N: "Cash items in collection (DDs, cheques): 20 %"
+
+N014c · For example, ten crore vault cash adds zero RWA, while ten crore of demand drafts in collection adds two crore RWA.
+> 1 S: "10 cash → 0 · 10 DDs → 2"
 
 
 N015 · Watch the State Government trap. Direct loans or State bonds carry zero per cent. What about a loan guaranteed by a State Government?
@@ -123,6 +132,15 @@ N025 · RBI reversed that November twenty twenty-three add-on from the first of 
 
 N026 · Which rating agencies count? Write this down once: RBI accredits seven domestic agencies and four international agencies.
 > 1 C: names-first card "7 Domestic ECAIs · 4 International ECAIs" [F23, F25]
+
+N026a · RBI accredits these external credit rating agencies specifically for capital adequacy purposes, so banks can map ratings to Standardised Approach risk weights.
+> 1 N: "RBI accredits rating agencies for capital"
+
+N026b · Accredited credit rating agencies and why RBI appoints them have come up in December twenty twenty-three and July twenty twenty-four.
+> 1 C: badge "Asked: Dec 2023 · Jul 2024"
+
+N026c · Watch the NOT trap: questions mix Standard and Poor's, Moody's or Fitch in with CRISIL, CARE and ICRA. The first three are international agencies; CRISIL, CARE and ICRA are domestic.
+> 1 C: trap card "S&P · Moody's · Fitch international · CRISIL · CARE · ICRA domestic"
 
 
 N027 · Domestic: Acuité, Brickwork, CARE, CRISIL, ICRA, India Ratings, and INFOMERICS. Brickwork restrictions ended in June twenty twenty-five.
@@ -182,7 +200,7 @@ N040 · Now the second tray, items off the balance sheet. But first: what risk w
 > 1 S: chapter header "2 · Off-balance sheet: CCFs" · 2 G: Tray 2 · H: 3 s
 
 
-N041 · Fifty per cent. Now let's look at guarantees, letters of credit, and undrawn limits—contingent items sitting off the balance sheet.
+N041 · Fifty per cent. Now let's look at guarantees, letters of credit, and undrawn limits. Contingent items sitting off the balance sheet.
 > 1 N: "A-rated corporate = 50% ✓" [F12] · 2 M: "Off-balance-sheet CCF"
 
 
@@ -202,11 +220,17 @@ N045 · A Credit Conversion Factor, or CCF, converts an off-balance-sheet amount
 > 1 N: "CCF → Credit Equivalent Amount (CEA)" [F27]
 
 
-N046 · Three headline CCFs. Financial guarantees—direct credit substitutes like loan guarantees and acceptances—carry one hundred per cent.
+N046 · Three headline CCFs. Financial guarantees. Direct credit substitutes like loan guarantees and acceptances. Carry one hundred per cent.
 > 1 N: "Financial guarantee / direct credit substitute: 100% CCF" [F28]
 
+N046a · Deferred Payment Guarantees, or DPGs, are also direct credit substitutes and carry a one hundred per cent CCF, because the bank backs deferred instalments like a funded loan.
+> 1 N: "DPG = direct credit substitute · CCF 100 %"
 
-N047 · Performance guarantees—bid bonds, performance bonds, and earnest-money guarantees—carry fifty per cent.
+N046b · For example, a thirty crore DPG for an A-rated corporate converts at one hundred per cent CCF to thirty crore CEA, then at fifty per cent risk weight to fifteen crore RWA.
+> 1 S: "30 × 100 % × 50 % = 15"
+
+
+N047 · Performance guarantees. Bid bonds, performance bonds, and earnest-money guarantees. Carry fifty per cent.
 > 1 N: "Performance guarantee / bid bond: 50% CCF" [F29]
 
 
@@ -216,6 +240,12 @@ N048 · Short-term self-liquidating trade LCs, backed by goods, carry twenty per
 
 N049 · Classic exam trap: trade LC is twenty per cent, performance guarantee is fifty per cent, and financial guarantee is one hundred per cent.
 > 1 C: trap card "Trade LC 20% · Performance BG 50% · Financial BG 100%" [F28, F29, F30]
+
+N049a · Credit Conversion Factors for bid bonds, guarantees, and multi-company cases have come up in December twenty twenty-five, June twenty twenty-six, and December twenty twenty-six.
+> 1 C: badge "Asked: Dec 2025 · Jun 2026 · Dec 2026"
+
+N049b · Watch the no-options trap: CCF items frequently appear as typed answers, so lock in one hundred per cent for financial guarantees and DPGs, fifty per cent for performance guarantees and bid bonds, and twenty per cent for self-liquidating trade LCs.
+> 1 N: table "100 % fin. guarantee, DPG · 50 % performance, bid bond · 20 % trade LC"
 
 
 N050 · Undrawn commitments: original maturity up to one year is twenty per cent; over one year is fifty per cent; unconditionally cancellable is zero per cent.
@@ -234,7 +264,7 @@ N053 · Two twenty twenty-six rules to lock in. First, an Irrevocable Payment Co
 > 1 N: "IPC (Mar 2026 rev.): 100% CCF · capital on CME only · 125% RW" [F35]
 
 
-N054 · Capital applies only on its Capital Market Exposure—thirty per cent on T plus one intraday, fifty per cent on T plus two overnight—at one hundred and twenty-five per cent risk weight.
+N054 · Capital applies only on its Capital Market Exposure. Thirty per cent on T plus one intraday, fifty per cent on T plus two overnight. At one hundred and twenty-five per cent risk weight.
 > 1 N: "CME = 30% (T+1) / 50% (T+2) × 125% RW" [F35]
 
 
@@ -294,6 +324,12 @@ N067 · Now the Comprehensive Approach formula. E-star equals exposure scaled up
 N068 · Think of the three haircuts as cushions. He pushes volatile exposure up; Hc pulls collateral down; Hfx adds eight per cent for currency mismatch.
 > 1 N: "He = exposure up · Hc = collateral down · Hfx = 8% currency mismatch" [F41]
 
+N068a · Collateral haircuts and the eight per cent currency-mismatch haircut have come up in December twenty twenty-three, July twenty twenty-four, and December twenty twenty-six.
+> 1 C: badge "Asked: Dec 2023 · Jul 2024 · Dec 2026"
+
+N068b · Watch the exposure-haircut trap: on a standard cash loan, He is zero per cent, so take one hundred per cent of the loan exposure as-is without adding an exposure haircut.
+> 1 C: trap card "Cash loan: He = 0"
+
 
 N069 · For a normal cash loan, He is zero per cent because principal is not marked to market. For repo securities lending, He applies.
 > 1 N: "Cash loan: He = 0% · Securities lent (repo): He > 0%" [F42]
@@ -306,8 +342,26 @@ N070 · Ten-day haircuts: cash, own FDs, NSC, KVP, and LIC surrender value are z
 N071 · Domestic AAA to AA debt is one per cent, four per cent, and eight per cent by maturity; gold is fifteen per cent. Equities are not eligible in India.
 > 1 N: "AAA–AA debt: 1% / 4% / 8% · Gold: 15% · Equities: not eligible" [F43]
 
+N071a · Lock in the three residual maturity bands for those ten-day haircuts: up to one year, above one year up to five years, and above five years.
+> 1 N: "Bands: ≤ 1 y · 1–5 y · > 5 y"
 
-N072 · With two collaterals, adjust each for Hc and Hfx separately, then add them—same as a weighted basket.
+N071b · Government securities take point five per cent up to one year, two per cent for above one to five years, and four per cent above five years, while AAA to AA corporate bonds take one per cent, four per cent, and eight per cent across the same three bands.
+> 1 N: table "Govt 0.5 / 2 / 4 · AAA–AA corporate 1 / 4 / 8"
+
+N071c · When collateral matures earlier than the loan, maturity mismatch applies: the collateral is eligible only if its original maturity is at least one year and its residual maturity is at least three months, or point two five years.
+> 1 N: "Mismatch: original ≥ 1 y · residual ≥ 3 months"
+
+N071d · Scale down the haircut-adjusted collateral P by multiplying by t minus point two five and dividing by T minus point two five, where t is collateral residual maturity and T is exposure residual maturity capped at five years.
+> 1 S: formula board "Pa = P × (t − 0.25) ÷ (T − 0.25), T ≤ 5"
+
+N071e · For example, forty crore adjusted collateral with two years left against a four-year loan scales by one point seven five divided by three point seven five, giving eighteen point six seven crore eligible collateral.
+> 1 S: "40 × 1.75 ÷ 3.75 = 18.67"
+
+N071f · Watch the maturity-mismatch trap: forgetting to subtract point two five from both numerator and denominator, or forgetting to cap T at five years on a longer loan, overstates collateral relief.
+> 1 C: trap card "−0.25 both sides · cap T at 5"
+
+
+N072 · With two collaterals, adjust each for Hc and Hfx separately, then add them. Same as a weighted basket.
 > 1 N: "Multiple collaterals: adjust each (Hc + Hfx), then sum" [F44]
 
 
@@ -355,8 +409,14 @@ N082 · Forty crore financial guarantee, one hundred per cent CCF: forty times o
 N083 · Total RWA: fifty plus five plus twenty equals seventy-five crore. At nine per cent CRAR, minimum capital is six point seven five crore.
 > 1 B: box "Total RWA = ₹75 cr · Min capital (9%) = ₹6.75 cr" [F1]
 
+N083a · One more calculation from recent exams is projecting multi-year RWA growth by compounding: future RWA equals current RWA times one plus the annual growth rate, repeated for each year.
+> 1 S: formula board "RWA × (1 + g) each year"
 
-N084 · Watch the commonest error: skipping the twenty per cent CCF on the LC gives ninety-five crore RWA—twenty crore too high.
+N083b · For example, if eighty thousand crore RWA grows at twenty per cent per year for two years, press eighty thousand, times, one point two zero, equals, times, one point two zero, equals, giving one lakh fifteen thousand two hundred crore, which needs ten thousand three hundred and sixty-eight crore capital at nine per cent CRAR.
+> 1 S: "80,000 × 1.2 × 1.2 = 1,15,200 · × 9 % = 10,368"
+
+
+N084 · Watch the commonest error: skipping the twenty per cent CCF on the LC gives ninety-five crore RWA. Twenty crore too high.
 > 1 C: trap card "Error: 50 × 50% = ₹25 cr (forgot 20% CCF)"
 
 
@@ -396,7 +456,7 @@ N093 · One hundred and two minus eighty-four equals eighteen crore E-star, time
 > 1 B: box "E* = 102 − 84 = ₹18 cr · RWA = ₹18 cr" [F41]
 
 
-N094 · Sum four, your turn—a twenty twenty-six book. Fifty crore to an AA NBFC; twenty crore retail MSME loan under ECLGS five point zero.
+N094 · Sum four, your turn. A twenty twenty-six book. Fifty crore to an AA NBFC; twenty crore retail MSME loan under ECLGS five point zero.
 > 1 S: Sum 4 board "1) ₹50 cr AA NBFC · 2) ₹20 cr ECLGS 5.0 MSME (75% RW)" [F7, F15]
 
 
@@ -410,6 +470,42 @@ N096 · AA NBFC: fifty times thirty per cent is fifteen crore. ECLGS five point 
 
 N097 · QCCP: one hundred times two per cent is two crore. IPC CME: ten times one hundred per cent times one hundred and twenty-five per cent is twelve point five zero crore. Total: thirty-three point two five crore.
 > 1 B: box "15 + 3.75 + 2 + 12.50 = ₹33.25 cr ✓" [F35, F36] · 2 M: "2026 updates & 1 Apr 2027 coming"
+
+N097a · Now a branch case in today's exam style, where you derive intermediate figures across three companies before computing CRAR. Company A is AAA-rated with an eighty crore term loan and a fifty crore Deferred Payment Guarantee; Company B is BBB-rated with a sixty crore bid bond and a forty crore self-liquidating documentary trade LC; Company C is an unrated corporate with a fifty crore four-year rupee term loan backed by thirty crore of two-year Government of India bonds; your bank holds twelve crore eligible capital for these accounts.
+> 1 C: title card "Case: Companies A · B · C"
+
+N097b · Step one: compute Company A's credit RWA at twenty per cent risk weight.
+> 1 C: card "Step 1: Company A RWA?" · H: 8 s
+
+N097c · Term loan: press eighty, times, twenty, per cent, equals sixteen crore. DPG takes one hundred per cent CCF: press fifty, times, one hundred, per cent, times, twenty, per cent, equals ten crore. Company A RWA is sixteen plus ten, equals twenty-six crore.
+> 1 S: "16 + 10 = 26"
+
+N097d · Step two: compute Company B's credit RWA at one hundred per cent risk weight.
+> 1 C: card "Step 2: Company B RWA?" · H: 8 s
+
+N097e · Bid bond takes fifty per cent CCF: press sixty, times, fifty, per cent, equals thirty crore CEA, times one hundred per cent equals thirty crore RWA. Trade LC takes twenty per cent CCF: press forty, times, twenty, per cent, equals eight crore CEA, times one hundred per cent equals eight crore RWA. Company B RWA is thirty plus eight, equals thirty-eight crore.
+> 1 S: "30 + 8 = 38"
+
+N097f · Step three: for Company C, apply the two per cent haircut on two-year GoI bonds and then adjust for the two-year versus four-year maturity mismatch.
+> 1 C: card "Step 3: Company C collateral?" · H: 10 s
+
+N097g · First apply Hc of two per cent: press thirty, times, point nine eight, equals twenty-nine point four zero crore. Next subtract point two five from both maturities: two minus point two five equals one point seven five, and four minus point two five equals three point seven five. Press twenty-nine point four zero, times, one point seven five, divide, three point seven five, equals thirteen point seven two crore adjusted collateral.
+> 1 S: "30 × 0.98 = 29.40 · × 1.75 ÷ 3.75 = 13.72"
+
+N097h · Step four: find Company C's net exposure E-star and RWA at one hundred per cent risk weight, remembering He is zero per cent on a cash loan.
+> 1 C: card "Step 4: E* and RWA?" · H: 5 s
+
+N097i · Press fifty, minus, thirteen point seven two, equals thirty-six point two eight crore E-star; times one hundred per cent gives thirty-six point two eight crore RWA.
+> 1 S: "50 − 13.72 = 36.28"
+
+N097j · Step five: total RWA across all three companies, find minimum capital at nine per cent CRAR, and compute actual CRAR on twelve crore eligible capital.
+> 1 C: card "Step 5: total RWA, capital, CRAR?" · H: 10 s
+
+N097k · Total RWA: press twenty-six, plus, thirty-eight, plus, thirty-six point two eight, equals one hundred point two eight crore. Minimum capital: press one hundred point two eight, times, nine, per cent, equals nine point zero three crore. Actual CRAR: press twelve, divide, one hundred point two eight, times, one hundred, equals eleven point nine seven per cent.
+> 1 S: "100.28 · 9.03 · 11.97 %"
+
+N097l · Notice the trap: skipping the maturity mismatch step leaves collateral at twenty-nine point four zero crore instead of thirteen point seven two crore, understating Company C's RWA by fifteen point six eight crore.
+> 1 C: trap card "Skip mismatch → RWA understated by 15.68"
 
 
 N098 · One vital card before closing: RBI issued new Credit Risk Standardised Approach Directions in April twenty twenty-six, taking effect on the first of April, twenty twenty-seven.
@@ -429,23 +525,65 @@ N101 · Mixed check, two rapid ones. One: a corporate pledges its own parent's A
 > 1 C: mixed-check card "Q1: Parent's AAA bonds as CRM?" · H: 3 s
 
 
-N102 · No—positive correlation disqualifies group securities. Two: State-guaranteed loan versus Central-guaranteed loan, both standard in rupees. Risk weights?
+N102 · No. Positive correlation disqualifies group securities. Two: State-guaranteed loan versus Central-guaranteed loan, both standard in rupees. Risk weights?
 > 1 N: "Ineligible (correlation) ✓" [F39] · 2 C: "Q2: State vs Central guarantee RW?" · H: 3 s
 
 
 N103 · Twenty per cent for State, zero per cent for Central.
 > 1 N: "20% vs 0% ✓" [F3, F4]
 
+N103a · Now a seven-question past-exam round with fresh numbers and formats. One, statement form: which of these statements are correct? I: RBI accredits credit rating agencies for capital adequacy purposes. II: A State Government guaranteed loan carries zero per cent risk weight. III: A Deferred Payment Guarantee carries one hundred per cent CCF.
+> 1 C: title card "Past-exam round" · 2 C: "Q1: three statements" · H: 8 s
+
+N103b · Only I and III are correct, because a State Government guarantee carries twenty per cent risk weight, not zero per cent.
+> 1 S: answer "✓ I and III · State Govt guarantee 20 %"
+
+N103c · Two, NOT form: which of the following is NOT a domestic Indian credit rating agency accredited by RBI: Acuité, CARE, INFOMERICS, or Fitch?
+> 1 C: card "Q2: NOT a domestic agency?" · H: 5 s
+
+N103d · Fitch, because Fitch is one of the four international agencies, not a domestic Indian agency.
+> 1 S: answer "✓ Fitch"
+
+N103e · Three, no-options numerical: a bank holds two hundred and fifty crore of AAA-rated corporate bonds at twenty per cent risk weight. Calculate the minimum capital required at nine per cent CRAR.
+> 1 C: card "Q3: 250 AAA bonds, capital at 9 %?" · H: 8 s
+
+N103f · Four point five zero crore, because two hundred and fifty times twenty per cent gives fifty crore RWA, and fifty times nine per cent gives four point five zero crore.
+> 1 S: answer "✓ 4.50 cr"
+
+N103g · Four, no-options numerical: an individual takes a twenty-eight lakh housing loan on a thirty-two lakh flat. What risk weight applies?
+> 1 C: card "Q4: ₹28 lakh loan, ₹32 lakh flat" · H: 8 s
+
+N103h · Fifty per cent, because LTV is twenty-eight divide thirty-two times one hundred, which is eighty-seven point five per cent, falling in the eighty to ninety per cent slab for loans up to thirty lakh.
+> 1 S: answer "✓ LTV 87.5 % → 50 %"
+
+N103i · Five, multiplier trap: which factor turns a market-risk capital charge into RWA, with options eight, nine, eleven point one one and twelve point five?
+> 1 C: card "Q5: charge → RWA factor?" · H: 5 s
+
+N103j · Twelve point five, which is one hundred divided by eight. Eleven point one one, a hundred over nine, is the old trap, even though India's minimum is nine per cent.
+> 1 S: answer "✓ 12.5 · 11.11 ✗"
+
+N103k · Six, growth projection: a bank's RWA on the thirty-first of March, twenty twenty-four is two lakh crore and grows at ten per cent per year for three years. What is its RWA on the thirty-first of March, twenty twenty-seven?
+> 1 C: card "Q6: 2 lakh cr + 10 % a year × 3" · H: 10 s
+
+N103l · Two lakh sixty-six thousand two hundred crore, because two lakh times one point one zero times one point one zero times one point one zero equals two lakh sixty-six thousand two hundred crore.
+> 1 S: answer "✓ 2,66,200 cr"
+
+N103m · Seven, mini-case: a branch holds fifteen crore vault cash, twenty-five crore demand drafts in collection, and a sixty crore rupee loan to an unrated corporate backed by forty crore of euro cash collateral. Find total credit RWA.
+> 1 C: card "Q7: cash 15 · DDs 25 · loan 60 vs EUR cash 40" · H: 12 s
+
+N103n · Twenty-eight point two zero crore: vault cash is zero; demand drafts are twenty-five times twenty per cent equals five crore; euro cash loses eight per cent Hfx to thirty-six point eight zero crore, leaving sixty minus thirty-six point eight zero equals twenty-three point two zero crore RWA; five plus twenty-three point two zero equals twenty-eight point two zero crore.
+> 1 S: answer "✓ 0 + 5 + 23.20 = 28.20"
+
 
 N104 · Blank map on screen. Pause three seconds and name the three trays we weighed today.
 > 1 S: blank Module B credit-RWA map · H: 3 s
 
 
-N105 · On-balance-sheet risk weights, off-balance-sheet CCFs, and Credit Risk Mitigation with haircuts—plus our twenty twenty-six updates and the twenty twenty-seven coming card.
+N105 · On-balance-sheet risk weights, off-balance-sheet CCFs, and Credit Risk Mitigation with haircuts. Plus our twenty twenty-six updates and the twenty twenty-seven coming card.
 > 1 S: full credit-RWA map fills in: 4 branches glow [M]
 
 
-N106 · You can now turn any loan book, off-balance-sheet limit, and collateral into credit RWA—covering all Pillar one credit-risk syllabus topics.
+N106 · You can now turn any loan book, off-balance-sheet limit, and collateral into credit RWA. Covering all Pillar one credit-risk syllabus topics.
 > 1 C: checklist card "B2.4 · B3.7 · B3.8 · B5.7 · D2.2 (credit) ✓"
 
 

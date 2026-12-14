@@ -86,6 +86,12 @@ N016 · India's minimum is nine per cent. So should we divide by nine per cent i
 N017 · No. R-B-I explicitly prescribes twelve point five for both market risk and operational risk notional R-W-A.
 > 1 B: strike "/ 9%" · 2 B: circle "x 12.5" [F11, F12]
 
+N017a · Why twelve point five? Because under Basel, twelve point five is one hundred divided by the eight per cent global minimum.
+> 1 S: "12.5 = 100 ÷ 8"
+
+N017b · Watch the exam trap here: options often plant both figures side by side, one using twelve point five and one dividing by nine per cent. Stick to twelve point five; dividing by nine per cent is the old trap.
+> 1 C: trap card "12.5 ✓ · ÷ 9 % ✗"
+
 
 N018 · Second, check the capital stack. Basel three has two tiers: going-concern Tier one and gone-concern Tier two.
 > 1 N: "2. Capital Stack: Tier 1 (CET1 + AT1) + Tier 2" [F2, F3]
@@ -101,6 +107,15 @@ N020 · Watch for Investment Fluctuation Reserve too. R-B-I discontinued I-F-R f
 
 N021 · Never add I-F-R to Tier two for commercial banks. General provisions stay capped at one point two five per cent of credit R-W-A.
 > 1 N: "Gen. provisions <= 1.25% of Credit RWA" [F13, F14]
+
+N021a · Under the Standardised Approach for credit risk, general provisions and general loss reserves enter Tier two capital, capped at one point two five per cent of credit RWA.
+> 1 N: "General provisions → Tier 2, cap 1.25 % of credit RWA"
+
+N021b · For example, if credit RWA is ten thousand crore, the one point two five per cent cap is one hundred and twenty-five crore. If the bank holds one hundred and sixty crore of general loss reserves, only one hundred and twenty-five crore enters Tier two and the extra thirty-five crore is excluded.
+> 1 S: "10,000 × 1.25 % = 125 · 160 held → 125 counts"
+
+N021c · The common trap is applying one point two five per cent to total RWA instead of credit RWA alone.
+> 1 C: trap card "1.25 % of credit RWA, not total RWA"
 
 
 N022 · Third, spot the bank type: D-SIB or regular commercial bank. That changes buffers and leverage floors.
@@ -154,6 +169,15 @@ N033 · Market R-W-A: two hundred times twelve point five equals two thousand fi
 
 N034 · Add fifteen thousand plus two thousand five hundred plus two thousand five hundred. Total R-W-A is twenty thousand crore.
 > 1 N: "15,000 + 2,500 + 2,500 = Rs 20,000 cr" · B: box "Rs 20,000 cr" [F1]
+
+N034a · Notice which three risks build that total RWA: credit risk, market risk, and operational risk. Pillar one CRAR specifically captures only these three risks.
+> 1 N: "Pillar 1 = credit · market · operational"
+
+N034b · Risks such as strategic risk, reputation risk, concentration risk and interest rate risk in the banking book are not captured by Pillar one CRAR; they go to Pillar two.
+> 1 N: "Strategic · reputation · concentration · IRRBB → Pillar 2"
+
+N034c · Expect a NOT or EXCEPT question here: the exam mixes strategic risk with credit, market and operational risk and asks which ones Pillar one CRAR does not capture.
+> 1 C: trap card "NOT in Pillar 1: strategic"
 
 
 N035 · Question two. Find C-E-T-one ratio, Tier one ratio, and total C-R-A-R. Take ten seconds.
@@ -255,6 +279,18 @@ N058 · Second. A parent bank has solo C-E-T-one of seven point eight per cent a
 N059 · The lower one, six point five per cent, requiring eighty per cent earnings conservation under Table forty-six.
 > 1 N: "Lower ratio (6.5%) -> Conserve 80%" [F20, F21]
 
+N059a · One more exam pattern to prepare for is the reverse-calculation case, where the prompt withholds CET1 or Total RWA and makes you work backwards.
+> 1 N: "Reverse case: work backwards"
+
+N059b · First, CET1 equals Tier one minus AT1. If Tier one is one thousand one hundred crore and AT1 is two hundred crore, CET1 is nine hundred crore.
+> 1 S: "CET1 = Tier 1 − AT1 · 1,100 − 200 = 900"
+
+N059c · Second, Total RWA equals Capital divided by the ratio in decimal form. If Tier one is one thousand one hundred crore and Tier one ratio is eleven per cent, divide one thousand one hundred by point one one to get Total RWA of ten thousand crore.
+> 1 S: "RWA = capital ÷ ratio · 1,100 ÷ 0.11 = 10,000"
+
+N059d · Watch for a planted distractor like Total Assets in reverse cases: CRAR and Tier one ratios always divide by Total RWA, never by Total Assets.
+> 1 C: trap card "Total assets ✗ · total RWA ✓"
+
 
 N060 · So check minimums first, buffers next, and keep C-C-B conservation separate from the twenty twenty-six dividend buckets.
 > 1 C: summary strip "Minimums -> CCB Table 46 -> 2026 Dividend Table 1"
@@ -280,6 +316,12 @@ N064 · Divide two thousand two hundred crore by twenty-five thousand. New C-R-A
 N065 · That breaches the nine per cent Pillar one minimum, while C-E-T-one drops to six per cent. Hundred per cent conservation.
 > 1 N: "CET1: 1,500 / 25,000 = 6.00% -> 100% conservation" [F5, F20]
 
+N065a · That twenty-five per cent RWA shock is a simple example of stress testing. Stress testing checks whether a bank's capital adequacy can survive extreme but plausible worst-case shocks, such as a sharp spike in NPAs or a sudden jump in RWA.
+> 1 N: "Stress test: extreme but plausible shocks"
+
+N065b · In theory questions, watch the wording trap: stress testing targets extreme but plausible tail scenarios, never routine daily fluctuations or historical averages.
+> 1 C: trap card "Routine fluctuations ✗"
+
 
 N066 · Variant two: Pillar two add-on. Under S-R-E-P, R-B-I may prescribe a higher minimum for risks like concentration or I-R-R-B-B.
 > 1 N: "V2: Pillar 2 SREP add-on (e.g., +1.0%)" [F22]
@@ -303,6 +345,18 @@ N070 · Wrong. C-E-T-one fails five point five, Tier one at six point five fails
 
 N071 · Excess Tier two can never fill a Tier one hole. Going-concern equity always comes first.
 > 1 B: strike "Excess Tier 2 fills Tier 1" [F8]
+
+N071a · Look at the AT1 cap inside the seven per cent Tier one minimum as well: because CET1 must be at least five point five per cent, Additional Tier one can contribute at most one point five per cent of total RWA toward that minimum.
+> 1 N: "AT1 ≤ 1.5 % of RWA inside 7 % Tier 1"
+
+N071b · For example, if Credit RWA is sixty thousand crore, Market RWA is eight thousand crore, and Operational RWA is twelve thousand crore, Total RWA is eighty thousand crore. Maximum AT1 for the Tier one minimum is one point five per cent of eighty thousand crore, which is one thousand two hundred crore.
+> 1 S: "80,000 × 1.5 % = 1,200"
+
+N071c · Two traps to avoid: never take one point five per cent of Credit RWA alone before adding Market and Operational RWA, and do not confuse the one point five per cent AT1 cap with the two per cent Tier two cap.
+> 1 C: trap card "Total RWA, not credit RWA · AT1 1.5 vs Tier 2 2"
+
+N071d · Pillar one risk coverage and maximum AT1 capital calculations have come up in past exams in December twenty twenty-three and June twenty twenty-six.
+> 1 C: badge "Asked: Dec 2023 · Jun 2026"
 
 
 N072 · Variant four: D-SIB banks. Under R-B-I's November twenty twenty-six list, S-B-I is in Bucket four at zero point eight zero per cent.
@@ -409,6 +463,33 @@ N096 · Disclosed on a quarter-end basis, and met at all times.
 N097 · So leverage is Tier one over gross exposure. Four per cent for D-SIBs, three point five for others.
 > 1 C: summary strip "Tier 1 / Gross Exposure · 4.0% D-SIB / 3.5% others"
 
+N097a · Now let us solve an integrated branch case in today's multi-step style, where you derive the intermediate inputs first. South Bank is a non-D-SIB commercial bank. Its three-year positive gross income is six hundred crore, eight hundred crore, and one thousand crore. Credit RWA is thirteen thousand five hundred crore, and Market risk capital charge is eighty crore. Tier one capital is one thousand three hundred and forty-four crore, which includes AT1 of one hundred and ninety-two crore, Tier two is three hundred and thirty-six crore, and total leverage exposure is thirty-five thousand crore.
+> 1 C: title card "Case: South Bank (non-D-SIB)"
+
+N097b · Step one: derive the BIA operational risk capital charge, convert both capital charges to RWA using RBI's twelve point five factor, and find Total RWA.
+> 1 C: card "Step 1: total RWA?" · H: 10 s
+
+N097c · Press six hundred plus eight hundred plus one thousand divided by three to get average gross income of eight hundred crore. Press eight hundred times fifteen per cent for a BIA operational risk charge of one hundred and twenty crore. Multiply one hundred and twenty times twelve point five to get one thousand five hundred crore of operational RWA, and eighty times twelve point five to get one thousand crore of market RWA. Add thirteen thousand five hundred plus one thousand plus one thousand five hundred: Total RWA is sixteen thousand crore.
+> 1 S: "GI avg 800 · op 120 → 1,500 · market 1,000 · total 16,000"
+
+N097d · Step two: derive CET1 capital from Tier one and AT1, then compute CET1 ratio, Tier one ratio, and Total CRAR.
+> 1 C: card "Step 2: ratios?" · H: 10 s
+
+N097e · Press one thousand three hundred and forty-four minus one hundred and ninety-two to get CET1 of one thousand one hundred and fifty-two crore. Press one thousand one hundred and fifty-two divided by sixteen thousand times one hundred: CET1 ratio is seven point two zero per cent. Press one thousand three hundred and forty-four divided by sixteen thousand times one hundred: Tier one ratio is eight point four zero per cent. Add one thousand three hundred and forty-four plus three hundred and thirty-six to get total capital of one thousand six hundred and eighty crore, then press one thousand six hundred and eighty divided by sixteen thousand times one hundred: Total CRAR is ten point five zero per cent.
+> 1 S: "CET1 7.20 % · Tier 1 8.40 % · CRAR 10.50 %"
+
+N097f · Step three: calculate the rupee shortfall against CET1 plus CCB, and state the share of earnings it must conserve.
+> 1 C: card "Step 3: shortfall, conservation?" · H: 8 s
+
+N097g · Press sixteen thousand times eight per cent for required CET1 plus CCB of one thousand two hundred and eighty crore. Press one thousand two hundred and eighty minus one thousand one hundred and fifty-two: the shortfall is one hundred and twenty-eight crore. Because seven point two zero per cent sits above six point seven five up to seven point three seven five per cent, South Bank must conserve sixty per cent of earnings.
+> 1 S: "Short 128 · conserve 60 %"
+
+N097h · Step four: calculate South Bank's leverage ratio and check whether it meets the non-D-SIB minimum.
+> 1 C: card "Step 4: leverage?" · H: 6 s
+
+N097i · Press one thousand three hundred and forty-four divided by thirty-five thousand times one hundred: the leverage ratio is three point eight four per cent, which passes the three point five zero per cent floor for non-D-SIBs.
+> 1 S: "3.84 % ≥ 3.5 % ✓"
+
 ## Close
 
 N098 · Now mix it all, the exam way. A non-D-SIB has C-R-A-R of eleven, C-E-T-one of seven point nine, and leverage of three point six per cent. Which rule restricts it?
@@ -417,6 +498,51 @@ N098 · Now mix it all, the exam way. A non-D-SIB has C-R-A-R of eleven, C-E-T-o
 
 N099 · C-C-B and the twenty twenty-six Dividend Directions. Minimums and leverage pass, but C-E-T-one below eight triggers forty per cent conservation and zero equity dividend.
 > 1 N: "Minimums OK · LR OK · CCB 40% conserve · Dividend 0%" [F17, F20, F32, F37]
+
+N099a · Before we close with the mind map, let us run a seven-question past-exam round with fresh numbers and mixed formats.
+> 1 C: title card "Past-exam round · 7 questions"
+
+N099b · Question one, no options: a bank reports a market risk capital charge of sixty-four crore. Type its notional market RWA in crore.
+> 1 C: card "Q1: charge 64 → RWA?" · H: 6 s
+
+N099c · Answer: eight hundred crore. Multiply sixty-four times twelve point five under RBI's prescribed factor to convert a market risk charge into RWA.
+> 1 S: answer "✓ 800"
+
+N099d · Question two: which of the following risks is NOT specifically captured under Pillar one CRAR: credit risk, market risk, operational risk, or strategic risk?
+> 1 C: card "Q2: NOT in Pillar 1?" · H: 5 s
+
+N099e · Answer: strategic risk. Pillar one CRAR captures only credit, market, and operational risk, while strategic risk sits outside Pillar one.
+> 1 S: answer "✓ strategic risk"
+
+N099f · Question three, statement check: One, general provisions and loss reserves sit in Tier two under the Standardised Approach. Two, they are capped at one point two five per cent of credit RWA. Three, any excess above the cap enters CET1. Which statements are correct?
+> 1 C: card "Q3: general provisions statements" · H: 6 s
+
+N099g · Answer: one and two only. General loss reserves are capped at one point two five per cent of credit RWA in Tier two, and any excess is excluded completely.
+> 1 S: answer "✓ 1 and 2"
+
+N099h · Question four, no options: a bank has Credit RWA of forty-two thousand crore, Market RWA of six thousand crore, and Operational RWA of twelve thousand crore. Type the maximum AT1 capital in crore that can count toward the seven per cent Tier one minimum.
+> 1 C: card "Q4: RWA 42,000 + 6,000 + 12,000 · max AT1?" · H: 8 s
+
+N099i · Answer: nine hundred crore. Total RWA is sixty thousand crore, and one point five per cent of sixty thousand crore equals nine hundred crore.
+> 1 S: answer "✓ 900"
+
+N099j · Question five, reverse case: a bank shows Total Assets of ninety thousand crore, Tier one capital of four thousand eight hundred crore, AT1 of six hundred crore, and a Tier one ratio of twelve per cent. Find CET1 capital and Total RWA.
+> 1 C: card "Q5: reverse case" · H: 8 s
+
+N099k · Answer: CET1 is four thousand two hundred crore and Total RWA is forty thousand crore. Subtract six hundred from four thousand eight hundred for CET1, and divide four thousand eight hundred by point one two for Total RWA, ignoring Total Assets.
+> 1 S: answer "✓ CET1 4,200 · RWA 40,000"
+
+N099l · Question six: a bank's risk committee models whether CRAR stays above nine per cent if corporate defaults triple in a severe recession. What supervisory tool is this?
+> 1 C: card "Q6: defaults triple · CRAR above 9 %?" · H: 5 s
+
+N099m · Answer: stress testing. Stress testing assesses capital adequacy under extreme but plausible worst-case scenarios rather than normal averages.
+> 1 S: answer "✓ stress testing"
+
+N099n · Question seven, no options: an Indian D-SIB holds Tier one capital of five thousand six hundred crore. Type its maximum permissible leverage exposure in crore.
+> 1 C: card "Q7: D-SIB Tier 1 5,600" · H: 8 s
+
+N099o · Answer: one lakh forty thousand crore. Because D-SIBs face a four per cent leverage floor, divide five thousand six hundred by point zero four to get one lakh forty thousand crore.
+> 1 S: answer "✓ 1,40,000 cr"
 
 
 N100 · Now the capital branch of the Module B mind map. Name its four nodes before they appear.

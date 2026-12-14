@@ -17,7 +17,7 @@
 
 ## Warm-up
 
-N001 · Good to have you with us, everyone. Keep your basic calculator beside you, because today we step onto the trading desk.
+N001 · Good to have you with us, everyone. Today we step onto the trading desk, where prices move every minute.
 > 0 C: rule-version card (as at 31 Dec 2026) · 1 S: notebook page; title "Market-Risk Capital: The Duration Method"
 
 
@@ -121,6 +121,15 @@ N025 · Do large Indian commercial banks use the internal models approach, I-M-A
 
 N026 · They do not. Commercial banks in India use only the Standardised Duration Method for Pillar one interest-rate risk.
 > 1 B: box "India Pillar 1 Market Risk: Standardised Duration Method ONLY (No IMA)" [F6]
+
+N026a · Which approach RBI prescribes for market-risk capital has come up repeatedly in past exams, including December twenty twenty-three.
+> 1 C: badge "Asked: Dec 2023 (which approach)"
+
+N026b · The exam often calls this the Standardised Duration Approach rather than Method, and plants Standardised Maturity Method or Internal Models Approach as distractors.
+> 1 C: trap card "Duration ✓ · Maturity ✗ · Internal Models ✗"
+
+N026c · Watch the date trap too: on the thirty-first of December, twenty twenty-six India still uses the Standardised Duration Approach, not the Simplified Standardised Approach taking effect from the first of April, twenty twenty-seven.
+> 1 C: trap card "31 Dec 2026: duration method · SSA from 1 Apr 2027"
 
 
 N027 · Keep all three Pillar one approaches on one card as at the thirty-first of December, twenty twenty-six.
@@ -280,6 +289,18 @@ N064 · RBI mandated the Duration Method over Basel's Maturity Method because du
 N065 · Step one: compute each bond's weighted position as Market Value times Modified Duration times assumed yield change.
 > 1 B: box "Weighted Position = MV × Modified Duration × Δy" [F15]
 
+N065a · Notice the textbook price-sensitivity formula behind this step: percentage price sensitivity equals minus Modified Duration times assumed change in yield.
+> 1 S: formula board "% price change = − MD × Δy"
+
+N065b · The minus sign is there because bond prices move opposite to yields. When yields rise, bond price falls.
+> 1 N: "Yield ↑ → price ↓"
+
+N065c · Take a quick example: a bond with Modified Duration three point zero and an assumed yield rise of point seven zero per cent has price sensitivity of minus two point one zero per cent; on a one hundred crore bond, that is a two point one zero crore weighted position.
+> 1 S: "3.0 × 0.70 = 2.10 % → ₹2.10 cr on ₹100 cr"
+
+N065d · Examiners check whether you spot that minus sign in the formula, and often plant positive-sign or face-value distractors.
+> 1 C: trap card "Plus sign ✗ · face value ✗"
+
 
 N066 · Step two: slot positions into three zones and fifteen time bands, with assumed yield shifts from point six zero per cent to one point zero zero per cent.
 > 1 S: 3 Zones / 15 Time Bands shelf appears [F16]
@@ -299,6 +320,12 @@ N069 · Remember Priya's first question? Do a long and short bond in the same ba
 
 N070 · No. Basis risk remains inside each band, so RBI charges a five per cent vertical disallowance on the smaller matched amount.
 > 1 B: box "Vertical Disallowance = 5% of matched (Duration Method)" [F17]
+
+N070a · The definition of vertical disallowance as a small proportion of matched positions in each time band has come up in past exams, including December twenty twenty-four.
+> 1 C: badge "Asked: Dec 2024"
+
+N070b · Expect examiners to ask for that exact phrasing under the four components of general market risk, while trying to bait you with the ten per cent Maturity Method rate or horizontal disallowance.
+> 1 N: "Vertical = small share of matched positions in a band"
 
 
 N071 · Watch the neighbour trap: Basel's Maturity Method charges ten per cent vertical disallowance, whereas India's Duration Method charges five per cent.
@@ -344,6 +371,12 @@ N080 · Write this down: within Zone one is forty per cent, within Zone two is t
 N081 · Adjacent zones, one with two, or two with three, carry forty per cent. The far zones, one with three, carry a hundred per cent, because short bills barely hedge long bonds.
 > 1 B: box "Adjacent (1–2, 2–3) = 40% · Far (1–3) = 100%" [F19]
 
+N081a · Horizontal disallowance calculations under the duration ladder have come up in past exams as full case studies, including June twenty twenty-three.
+> 1 C: badge "Asked: Jun 2023 (full case)"
+
+N081b · In multi-step cases, examiners hand you band-level figures so you must clear vertical and within-zone disallowances first before offsetting across zones, and may omit options in typed-answer numericals.
+> 1 N: "Order: vertical → within zone → across zones"
+
 
 N082 · Each significant currency uses a separate duration ladder, with no offsetting across different currencies.
 > 1 N: "Separate ladder per currency — NO cross-currency offset" [F20]
@@ -371,6 +404,39 @@ N087 · Total horizontal disallowance is twelve point eight crore. Add the net o
 
 N088 · Trap: using forty per cent instead of one hundred per cent on Zones one and three understates the charge by four point eight zero crore.
 > 1 C: error-analysis card "Trap: Z1–Z3 is 100%, NOT 40%" [F19]
+
+N088a · Now work a full treasury branch case from band level to final charge, deriving every intermediate figure yourself.
+> 1 C: title card "Case: South Bank's duration ladder"
+
+N088b · South Bank's treasury desk holds rupee bonds across three zones: in Zone one Band one, where assumed yield change is one point zero zero per cent, it has a one thousand crore long bond and a four hundred crore short Central Government bond, both with Modified Duration point five zero; in Zone one Band two, its net weighted position is minus one point zero zero crore; Zone two's net position is minus five point zero zero crore; Zone three's net position is plus four point zero zero crore.
+> 1 N: "Zone 1 Band 1: long 1,000 · short 400 · MD 0.50 · Δy 1 %"
+
+N088c · Step one: compute Band one's weighted long, weighted short, vertical disallowance at five per cent, and net position carried forward.
+> 1 C: card "Step 1: Band 1" · H: 8 s
+
+N088d · Press one thousand times point five zero times one per cent equals plus five point zero zero crore long, and four hundred times point five zero times one per cent equals minus two point zero zero crore short; the matched two point zero zero crore times five per cent equals point one zero crore vertical disallowance, and five point zero zero minus two point zero zero leaves plus three point zero zero crore in Band one.
+> 1 S: "+5.00 · −2.00 · vertical 0.10 · net +3.00"
+
+N088e · Step two: now clear within-Zone one horizontal disallowance between Band one's plus three point zero zero crore and Band two's minus one point zero zero crore at forty per cent, and find Zone one's net position.
+> 1 C: card "Step 2: within Zone 1" · H: 6 s
+
+N088f · Matched within Zone one is one point zero zero crore; press one times forty per cent equals point four zero crore within-zone disallowance, and three point zero zero minus one point zero zero leaves plus two point zero zero crore for Zone one.
+> 1 S: "1.00 × 40 % = 0.40 · Zone 1 +2.00"
+
+N088g · Step three: offset adjacent Zones one and two, then offset whatever remains in Zone two against Zone three, both at forty per cent, and find the remaining net open position.
+> 1 C: card "Step 3: across zones" · H: 8 s
+
+N088h · Zones one and two match two point zero zero crore. Press two times forty per cent equals point eight zero crore, clearing Zone one and leaving minus three point zero zero crore in Zone two; Zones two and three match three point zero zero crore. Press three times forty per cent equals one point two zero crore, clearing Zone two and leaving plus one point zero zero crore in Zone three.
+> 1 S: "2 × 40 % = 0.80 · 3 × 40 % = 1.20 · net +1.00"
+
+N088i · Step four: add the net open position, vertical disallowance, and all three horizontal disallowances to get the total general market risk capital charge.
+> 1 C: card "Step 4: total charge" · H: 6 s
+
+N088j · Horizontal disallowance totals point four zero plus point eight zero plus one point two zero equals two point four zero crore; add one point zero zero crore net open position plus point one zero crore vertical disallowance plus two point four zero crore horizontal disallowance equals three point five zero crore total charge.
+> 1 S: "1.00 + 0.10 + 2.40 = 3.50"
+
+N088k · Classic exam trap on this case: jumping straight to cross-zone offsets without charging within-zone disallowance, or forgetting to add the final one point zero zero crore net open position.
+> 1 C: trap card "Skip within-zone ✗ · forget net position ✗"
 
 
 N089 · Two questions on the ladder. One. What is India's vertical disallowance rate under the duration method?
@@ -429,6 +495,9 @@ N101 · Now answer Priya's second opening question: how do we convert total Mark
 N102 · Multiply by twelve point five. Never a hundred over nine. That old eleven point one one factor comes from an outdated circular, and it's a classic trap.
 > 1 B: box "Market Risk RWA = Market Risk Capital Charge × 12.5 (NOT 100/9)" [F24]
 
+N102a · Examiners routinely plant both the twelve point five multiplier answer and the outdated one hundred over nine answer side by side, or ask for Market Risk RWA as a no-options numerical where you must remember twelve point five without a hint.
+> 1 C: trap card "12.5 ✓ · 100/9 ✗"
+
 
 N103 · Two capital traps retired: Tier three is gone under Basel III, and commercial-bank IFR was removed on the eighteenth of May, twenty twenty-six.
 > 1 C: trap card "Tier 3 GONE · Commercial-bank IFR REMOVED (18 May 2026)" [F25]
@@ -469,6 +538,48 @@ N111 · Mixed check: vertical rate in India, charge-to-RWA multiplier, and wheth
 
 N112 · Five percent, multiply by twelve point five, and no. Simplified Standardised Approach is issued and coming on the first of April, twenty twenty-seven.
 > 1 N: "5% · × 12.5 · Issued, coming 1 Apr 2027 ✓" [F17, F24, F26]
+
+N112a · Past-exam round, seven questions across today's exam patterns. One: as at the thirty-first of December, twenty twenty-six, which Pillar one approach does RBI prescribe for market-risk capital adequacy in Indian commercial banks. Standardised Maturity Method, Standardised Duration Approach, Internal Models Approach, or Simplified Standardised Approach?
+> 1 C: title card "Past-exam round · 7 questions" · 2 C: "Q1: approach on 31 Dec 2026?" · H: 5 s
+
+N112b · Standardised Duration Approach, also called Standardised Duration Method, because IMA is not permitted for Pillar one in India and Simplified Standardised Approach starts on the first of April, twenty twenty-seven.
+> 1 S: answer "✓ Standardised Duration"
+
+N112c · Two, an EXCEPT question: all of the following attract market-risk capital in an Indian bank EXCEPT which one. Held for Trading corporate bonds, banking-book foreign exchange open positions, trading-book equities, or Held to Maturity government bonds?
+> 1 C: card "Q2: EXCEPT" · H: 6 s
+
+N112d · Held to Maturity government bonds, because interest-rate instruments attract market-risk capital only in the trading book, whereas foreign exchange attracts it across the entire bank.
+> 1 S: answer "✓ HTM government bonds"
+
+N112e · Three, check statements one, two, and three on specific risk: statement one, Central and State Government securities carry zero specific risk; statement two, two bonds of the same company with different maturities can offset each other; statement three, interest-rate swaps carry no specific-risk charge. Which statements are correct?
+> 1 C: card "Q3: specific-risk statements" · H: 7 s
+
+N112f · Statements one and three only, because specific-risk offsetting is permitted strictly within the identical issue, not across different maturities of the same issuer.
+> 1 S: answer "✓ 1 and 3"
+
+N112g · Four: under the four components of general market risk capital charge, what does vertical disallowance represent, and what percentage applies in India?
+> 1 C: card "Q4: vertical disallowance?" · H: 5 s
+
+N112h · A small proportion, five per cent, of matched long and short positions within each time band, charged to cover basis risk before any horizontal offsetting.
+> 1 S: answer "✓ 5 % of matched, per band"
+
+N112i · Five: under the Standardised Duration Method, a trading-book bond has Modified Duration of four point zero and an assumed yield increase of point seven five per cent. Using the price-sensitivity formula, what is the percentage price change, and why does the formula carry a minus sign?
+> 1 C: card "Q5: MD 4.0 · Δy 0.75 %" · H: 6 s
+
+N112j · Minus three point zero zero per cent. Press four times point seven five per cent equals three point zero zero per cent with a minus sign, because bond prices fall when market yields rise.
+> 1 S: answer "✓ −3.00 %"
+
+N112k · Six, a no-options numerical: after vertical offsetting, a bank has net zone positions of plus fifteen crore in Zone one, zero in Zone two, and minus nine crore in Zone three. Type the total general market risk capital charge in crore, ignoring vertical disallowance.
+> 1 C: card "Q6: zones +15 · 0 · −9" · H: 8 s
+
+N112l · Fifteen crore: Zones one and three match nine crore at one hundred per cent horizontal disallowance, giving nine crore, plus the remaining six crore net open position equals fifteen crore.
+> 1 S: answer "✓ 9 + 6 = 15"
+
+N112m · Seven, a short treasury case without options: a bank's interest-rate market-risk charge is twelve crore, gross trading-book equities are twenty crore, actual FX net open position is forty-five crore, and the approved FX limit is thirty-five crore. Compute the total Market Risk RWA in crore.
+> 1 C: card "Q7: IRR 12 · equity 20 · FX 45 vs limit 35" · H: 10 s
+
+N112n · Two hundred and fifty-one point two five crore: equity charge is twenty times twenty point two five per cent equals four point zero five crore, FX takes the higher actual forty-five times nine per cent equals four point zero five crore, total charge is twelve plus four point zero five plus four point zero five equals twenty point one zero crore, and twenty point one zero times twelve point five equals two hundred and fifty-one point two five crore.
+> 1 S: answer "✓ 20.10 × 12.5 = 251.25"
 
 
 N113 · Now the mind map. Say the three nodes we added to the capital-sums branch before I reveal them.
