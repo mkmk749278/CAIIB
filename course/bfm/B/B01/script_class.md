@@ -49,7 +49,7 @@ N002 · Long day at the branch? Then you already know today's subject. Everythin
 N003 · Here's my promise. By the end of this class, you'll name every risk the exam asks about, and you'll put any investment in the right book.
 > 1 C: goal card "today: name every risk · put any investment in the right book" · 2 B: underline "every risk"
 
-N004 · And this is asked. Questions on risk types came up in six of the last seven exam cycles. Basis risk alone came up in five.
+N004 · And this is asked. Questions on risk types have come up in every exam cycle since June twenty twenty-three.
 > 1 S: exam chips stamp in: "Risk types · 6 of 7 cycles", "Basis risk · 5 cycles" [fact sheet, exam evidence]
 
 N005 · These are mostly definitions. So they feel easy while you watch. But in the exam, two of them will look the same.
@@ -194,13 +194,19 @@ N049 · And a close cousin, settlement risk. You pay away the currency you sold,
 > 1 S: two currency arrows: "USD out ✓" and "EUR in ✗" [F13] · 2 N: "full value at risk"
 
 N049a · And it's two risks at once. A credit risk, because the full value can be lost. And a liquidity risk, because cash you counted on today isn't there.
-> 1 S: two tags on the arrows "credit: full value" · "liquidity: today's cash missing" [F13a]
+> 1 S: two tags on the arrows "credit: full value" · "liquidity: today's cash missing" [F13a, F51]
 
 N050 · It's also called Herstatt risk, after a German bank, Bankhaus Herstatt. It was closed in nineteen seventy-four, before it had paid its side of the day's deals.
 > 1 S: a tag "Herstatt risk · 1974" [F13] · 2 B: underline "1974"
 
+N050a · Why does this happen in foreign exchange? Because the two legs settle in different countries, often in different time zones, so a bank can pay away the currency it sold hours before the currency it bought arrives.
+> 1 S: two clocks "Frankfurt · New York"; the sold leg leaves first, the bought leg arrives hours later [F13, F51]
+
 N051 · So how do you tell the two apart? Counterparty risk lives while the deal is still open, on its changing value. Settlement risk strikes on the payment day, on the full amount, after you have paid.
 > 1 S: a timeline "deal open → payment day"; "counterparty" over the open part, "settlement" on the payment day [F12, F13]
+
+N051a · While a deal is still open, before settlement day, this risk is also called pre-settlement risk, or replacement cost risk: if the other side fails, you must replace the deal at today's market rate.
+> 1 N: "before settlement = pre-settlement / replacement cost risk" [F13a]
 
 N052 · Quick one. You've paid your dollars, and the other bank collapses before your euros arrive. Counterparty risk in general, or settlement risk?
 > 1 S: the two arrows, small · H: 3 s
@@ -257,6 +263,15 @@ N064 · Settlement risk, and capital. Good. Now, the market door. Basel defines 
 
 N065 · And it covers positions on and off the balance sheet. Which prices? Interest rates, exchange rates, equity prices and commodity prices.
 > 1 S: four price tags hang on the door: "interest · FX · equity · commodity" [F16] · 2 B: underline "on and off"
+
+N065c · Watch a favourite statement trap. In Basel's market-risk rules, the charges for interest rate and equity risk apply to the trading book, but foreign exchange risk and commodity risk are charged across the whole bank, banking book and trading book.
+> 1 C: trap card "Basel 1996: interest rate + equity → trading book · FX + commodity → whole bank" [F49]
+
+N065d · So if an exam statement claims foreign exchange and commodity risk are confined only to the trading book, mark that statement false.
+> 1 B: strike on "FX only in trading book"
+
+N065e · Basel also splits the price risk of a bond or share in two: general market risk, from moves of the whole market, and specific risk, from a move in one security's price for reasons to do with its issuer alone, such as a company's weak results.
+> 1 S: one share price line splits: "general: the whole market moves" · "specific: this issuer only" [F50]
 
 N065a · And here's where our house simplifies. R-B-I's nineteen ninety-nine note lists five forms of market risk. Liquidity risk, interest rate risk, foreign exchange risk, commodity price risk and equity price risk.
 > 1 S: a bracket opens from the market door over the liquidity and interest doors: "RBI 1999: forms of market risk" [F16] · 2 B: circle "liquidity" and "interest rate"
@@ -368,6 +383,9 @@ N088 · Second. Loans and deposits of equal amounts reset on the same day. Loans
 N089 · Yield curve risk. Two different maturities moved differently. Careful, R-B-I's yield curve paragraph also lists benchmarks, like T-bill yields, deposit rates and call money. The test is maturity.
 > 1 S: answer "✓ yield curve" · 2 G: the sorting card · 3 N: "test = maturity (RBI 9.3.4 lists benchmarks too)"
 
+N089a · Examiner trap: when a prompt says asset and liability rates do not change by the same magnitude, pick basis risk; pick yield curve risk only when different maturities move unevenly, and gap risk when amounts or reset dates mismatch.
+> 1 C: trap card "same amounts, same dates, rates move unevenly → basis · different maturities → yield curve · amounts or dates mismatch → gap"
+
 N090 · Third. Rates fall, and many home-loan borrowers prepay. Which interest-rate risk?
 > 1 S: Q3 · H: 3 s
 
@@ -412,23 +430,50 @@ N101 · Now, the weather around the house. These risks don't come through one do
 N102 · Reputational risk. Customers, investors, markets or the regulator start to see the bank badly. Then it loses business, and even its access to funding.
 > 1 S: a cloud "reputational: negative perception → business and funding" [F30] · 2 B: underline "access to funding"
 
+N102a · Negative publicity and reputational risk came up in June twenty twenty-three and December twenty twenty-four.
+> 1 S: exam chips "Jun 2023 · Dec 2024" [recalls]
+
 N103 · And reputation can pull in other risks. A run of withdrawals becomes liquidity risk. That's why it's watched under Pillar two, which you'll meet in the Basel classes.
 > 1 S: arrow from the cloud to the liquidity door [F30] · 2 N: "Pillar 2: B04b"
 
 N104 · Strategic risk. Loss from wrong business decisions, or from carrying them out badly. Entering the wrong market. A product nobody wants.
 > 1 S: a signpost pointing the wrong way, "strategic: wrong decisions" [F31]
 
+N104a · Strategic risk came up in July twenty twenty-four, December twenty twenty-five, June twenty twenty-six, and December twenty twenty-six.
+> 1 S: exam chips "Jul 2024 · Dec 2025 · Jun 2026 · Dec 2026" [recalls]
+
+N104b · Watch for branch cues like launching digital lending without a market study, weak execution, or failing to adapt to a changing business environment All of those point to strategic risk.
+> 1 N: "no market study · weak execution · not adapting → strategic"
+
 N105 · Systemic risk. One bank's failure spreads to others, and the whole system shakes. Think of dominoes.
 > 1 S: a row of small houses falling like dominoes, "systemic: contagion" [F32]
 
+N105a · Don't confuse systemic risk with systematic risk. The words look alike, and exam statements play on that.
+> 1 S: two words side by side "systemic" · "systematic" · 2 B: circle the different letters
+
+N105b · Systemic risk is the domino effect, one failing institution pulling down others. Systematic risk is a finance idea: the market-wide risk that no diversification removes, such as a global slowdown hurting even a fully diversified portfolio.
+> 1 S: dominoes "systemic: contagion" · a whole-market wave "systematic: cannot diversify away" [F32, F52]
+
+N105c · Its opposite, unsystematic risk, belongs to one company or one sector, and spreading your money across industries and places reduces it.
+> 1 S: one small wave on one company "unsystematic: diversify it away" [F52]
+
+N105d · One more pair. Inherent risk is the raw risk in an activity before any controls. Residual risk is what remains after the controls are in place.
+> 1 S: two bars "inherent: before controls" · "residual: after controls" [F52]
+
 N106 · Model risk. Banks run on models, for ratings, prices and limits. A model can be wrong, used for the wrong job, or out of date. R-B-I has issued draft guidance on it.
 > 1 S: a gear icon "model risk: wrong · misused · out of date" [F33] · 2 N: "RBI draft guidance, 2026"
+
+N106a · Where does it come from? R-B-I's draft lists errors in the model itself, using a model the wrong way, and a model that no longer fits because the world has changed. A credit-scoring model built only on boom years, then used in a recession, is the last kind.
+> 1 S: three tags "error in the model · used the wrong way · no longer fits" [F33] · 2 N: "boom-years model in a recession" (illustrative)
 
 N107 · And climate risk, in two kinds. Physical risk, which is acute, like floods, heatwaves and storms, or chronic, slow changes like rising seas. And transition risk, from the move to a low-carbon economy.
 > 1 S: rain and sun over the house: "physical: acute · chronic" [F34] · 2 S: a factory chimney with a "policy change" tag: "transition"
 
 N108 · Transition means new climate rules, new technology and customers changing what they buy. These are from R-B-I's draft disclosure framework. And climate risk hits through the old doors. A flooded borrower is a credit loss.
 > 1 S: three tags under "transition": "rules · technology · customer choices" · 2 S: an arrow from the rain to the credit door [F34]
+
+N108a · Examiner trap: if a climate policy change or subsidy shift causes a borrower's rating downgrade, that is climate transition risk landing as credit downgrade risk, not compliance risk unless the bank broke a law.
+> 1 S: arrow "subsidy shift → borrower downgraded" = "transition risk, landing as credit risk" · 2 B: strike on "compliance"
 
 N109 · Now, remember our morning? The flooded factory, the falling bond, the cash shortage, the viral story. Name them. How many risks?
 > 1 S: the "our morning" sticky note opens; the four events return · H: 6 s
@@ -519,6 +564,12 @@ N136 · So the two shelves side by side. Write this card. Banking book: hold, ac
 N137 · Trading book: trade, valued daily, mainly market risk, a market-risk charge. Intention decides the shelf.
 > 1 S: column 2 writes as spoken [F44] · H: 5 s
 
+N137a · Banking book versus trading book has come up in June twenty twenty-three, July twenty twenty-four, December twenty twenty-five, and December twenty twenty-six.
+> 1 S: exam chips "Jun 2023 · Jul 2024 · Dec 2025 · Dec 2026" [recalls]
+
+N137b · Examiner trap: statement questions often slip long-term strategic investments or A-F-S bonds into the trading book. Reject both, because since the first of April, twenty twenty-four only H-F-T sits in the trading book for capital.
+> 1 C: trap card "AFS or strategic stakes in the trading book? ✗ · only HFT since 1 Apr 2024" [F41]
+
 N138 · Quick one. A bank buys government bonds to trade on next week's rate move. Which shelf?
 > 1 S: a bond tag "trade next week" · H: 3 s
 
@@ -561,6 +612,33 @@ N150 · Call risk. A contingent liability has crystallised.
 N151 · The shelves in one line: the bank's intention decides the shelf, and today the trading book is H-F-T only.
 > 1 B: the "trading book = HFT" box pulses · 2 M: lesson-map node 6 "two books and the promises" · H: 1 s
 
+N151a · Now a case in today's exam style, where you work out the in-between numbers yourself. A bank holds three government bond lots: four hundred crore rupees in H-T-M down three per cent in market price, three hundred crore rupees in A-F-S down two per cent, and two hundred crore rupees in H-F-T down one point five per cent. On the same day, its one thousand crore rupee retail loan book has an average expected loss of one point two per cent, but severe regional floods push actual total loan losses to twenty-seven crore rupees.
+> 1 C: case card "HTM ₹400 cr −3 % · AFS ₹300 cr −2 % · HFT ₹200 cr −1.5 % · loans ₹1,000 cr, EL 1.2 %, actual loss ₹27 cr" (illustrative)
+
+N151b · Step one: what is the bank's trading book value for capital today, and how many crore rupees of bond valuation loss hit the profit and loss account?
+> 1 S: case card, step 1 highlighted · H: 5 s
+
+N151c · Under R-B-I's rule from the first of April, twenty twenty-four, only H-F-T is in the trading book, so the trading book value is two hundred crore rupees, while H-T-M and A-F-S sit in the banking book. For the profit and loss hit on H-F-T, press two hundred times one point five per cent equals three crore rupees; H-T-M stays at cost, and A-F-S does not pass through profit and loss.
+> 1 C: keys "200 × 1.5 % = 3" · 2 N: "trading book = HFT ₹200 cr · P&L hit ₹3 cr" [F41, F44]
+
+N151d · Step two: how many crore rupees of valuation loss go to the A-F-S reserve?
+> 1 S: case card, step 2 highlighted · H: 4 s
+
+N151e · Press three hundred times two per cent equals six crore rupees. That six crore rupee mark-to-market fall is booked in the A-F-S reserve, not in profit and loss.
+> 1 C: keys "300 × 2 % = 6" · 2 N: "₹6 cr → AFS reserve, not P&L" [F38]
+
+N151f · Step three: on the one thousand crore rupee loan book, derive the expected loss covered by pricing and provisions, and then the unexpected loss that capital must absorb.
+> 1 S: case card, step 3 highlighted · H: 5 s
+
+N151g · First, expected loss: press one thousand times one point two per cent equals twelve crore rupees, which is covered by pricing and provisions. Next, unexpected loss: press twenty-seven minus twelve equals fifteen crore rupees, which must be absorbed by capital.
+> 1 C: keys "1000 × 1.2 % = 12" · "27 − 12 = 15" · 2 N: "EL ₹12 cr: pricing + provisions · UL ₹15 cr: capital"
+
+N151h · Step four: what is the combined hit in crore rupees to profit and loss and capital from the H-F-T loss and unexpected loan loss, and which risk triggered the flood loss?
+> 1 S: case card, step 4 highlighted · H: 4 s
+
+N151i · Press three plus fifteen equals eighteen crore rupees combined. The flood is acute physical climate risk landing through the credit door as a loan loss.
+> 1 C: keys "3 + 15 = 18" · 2 N: "flood = acute physical climate risk → credit loss" [F34]
+
 ## Mixed practice
 
 N152 · Last stretch now. Five questions, then the map, and we're done. Mixed, like the exam mixes them. Answer each before I do. One. Negative publicity about a bank. Which risk?
@@ -580,6 +658,45 @@ N156 · Strategic risk. Legal risk is included, and failed systems is in the def
 
 N157 · The A-F-S reserve. Not through profit and loss. That's H-F-T and the rest of F-V-T-P-L. Count your score. Four or five, you're ready. Fewer, rewatch the chapter you missed, tonight.
 > 1 S: ✓ Q5 · 2 N: "4–5: ready · fewer: rewatch the chapter you missed"
+
+N157a · Before the closing map, six questions in the way recent papers ask them, with fresh situations.
+> 1 C: practice card "Past-exam round · 6"
+
+N157b · Question one, multi-statement. Statement one: market risk covers both on-balance-sheet and off-balance-sheet positions. Statement two: interest rate and equity risk charges apply to the trading book. Statement three: foreign exchange and commodity risk apply only to the trading book. Which statements are correct?
+> 1 S: Q1 with three statements · H: 5 s
+
+N157c · Statements one and two only. Foreign exchange and commodity risk apply across the entire bank, in both banking and trading books.
+> 1 S: answer "✓ 1 and 2"
+
+N157d · Question two, multi-statement. Statement one: model risk can come from an error inside the model. Statement two: it can come from using a model for a job it was not built for. Statement three: a model that worked well once cannot become a risk later. Which statements are correct?
+> 1 S: Q2 with three statements · H: 5 s
+
+N157e · One and two only. A model that fitted yesterday's world can stop fitting today's, and that is model risk too.
+> 1 S: answer "✓ 1 and 2"
+
+N157f · Question three, negative wording. Which of the following is NOT included in Basel's definition of operational risk: failed internal processes, external fraud, regulatory fines under legal risk, or damage to reputation from negative publicity?
+> 1 S: Q3 with four options · H: 4 s
+
+N157g · Damage to reputation from negative publicity. Basel includes legal risk such as fines, but explicitly excludes reputational and strategic risk.
+> 1 S: answer "✓ reputation"
+
+N157h · Question four, a branch scenario. A bank enters digital lending without a market study and executes it badly. At the same time a global recession pulls down its fully diversified investment portfolio. Name both risks in order.
+> 1 S: Q4 scenario · H: 5 s
+
+N157i · Strategic risk first, then systematic risk. Weak business planning and execution are strategic risk, while an undiversifiable economy-wide downturn is systematic risk.
+> 1 S: answer "✓ strategic · systematic"
+
+N157j · Question five, matching. A counterparty fails a week before settlement on an open currency swap. On a separate spot deal, a bank pays rupees in Mumbai hours before its dollars arrive in New York. Name the first risk, then the second.
+> 1 S: Q5, two deals · H: 5 s
+
+N157k · Pre-settlement, or counterparty, risk first. Settlement, or Herstatt, risk second.
+> 1 S: answer "✓ pre-settlement · Herstatt"
+
+N157l · Question six, multi-statement. Statement one: H-F-T investments are marked to market daily through profit and loss. Statement two: since the first of April, twenty twenty-four, A-F-S bonds are part of the trading book for capital. Statement three: long-term strategic equity investments belong in the banking book. Which statements are correct?
+> 1 S: Q6 with three statements · H: 5 s
+
+N157m · Statements one and three only. Since the first of April, twenty twenty-four, only H-F-T forms the trading book for capital, while A-F-S sits in the banking book.
+> 1 S: answer "✓ 1 and 3"
 
 ## The map, from memory
 
@@ -609,7 +726,7 @@ N163 · Intention decides. Trading book is H-F-T, since twenty twenty-four. H-T-
 N164 · So now you can tell expected from unexpected loss, and say what covers each. You can name each credit risk, market risk's forms, the three liquidity forms and the seven interest-rate types.
 > 1 C: "you can now" list: "EL vs UL · credit family · market and liquidity · IRR types" (B1.1, B2.1, B2.5)
 
-N165 · You can give Basel's operational-risk definition and what it leaves out. And you can put any investment in the right book. That covers the syllabus on risk types and the two books. No sums today. They start in B-zero-three.
+N165 · You can give Basel's operational-risk definition and what it leaves out. And you can put any investment in the right book, and work out which loss hits profit and loss. That covers the syllabus on risk types and the two books.
 > 1 C: list adds "op-risk definition · the weather · banking vs trading book · off-balance sheet" (B1.1, B2.1–B2.3, B2.5 fully; B1.2 and B2.4 begin here, finish in B02 and B06) · 2 N: "no sums today; they start in B03"
 
 N166 · If any line made you hesitate, rewatch that chapter. Small homework. Tonight, redraw the house from memory. Five doors, the weather, two shelves. Two minutes.

@@ -1,6 +1,7 @@
-# B03 · "Statistics on a basic calculator" · CLASS EDITION (script c2, with cue sheet)
+# B03 · "Statistics on a basic calculator" · CLASS EDITION (script c3, with cue sheet)
 
 - **c2 (2026-12-14)**: file renamed `script_class.md`; sameness pass (template slots rewritten as lesson transitions, no fact or number changed). Never reviewed before: the Module B batch-1 content review covers the whole script; then the past-question pass.
+- **c3 (2026-12-14)**: past-question pass pastqB1 (Gemini audit, every edit checked by Claude): probability-weighted mean and variance N045a–i [F19], C-V and scaling exam mentions and traps (N055a–b, N085a–b), variance-vs-S-D trap N032a–b, volatility defined N071a–b, a branch case N092a–l just before the round, seven recent-paper questions N098a–n (twelve in all). Dropped: an unsourced "sensitivity × instability" definition of volatility and a round statement that repeated the N090 check. Case and round sums checked by hand twice (Alpha 20/25/5, Beta 25/49/7, Gamma 12, C-V 0.25/0.28/0.30; 3 % → 9 %; 10 % / 24; 0.8 %; 14 %; 0.33 vs 0.40; 93.2).
 
 - **Syllabus**: B4.3 (the measurement part; VaR itself in B09 and B09b); prepares C5.3. **Facts**:
   `research/bfm/facts/B4.3_B03.md`; rows cited as [F12]. Every sum is in `numericals.md` and checked two ways by
@@ -34,7 +35,7 @@ N001 · Hi everyone. Pen, notebook and calculator, please. This one is a working
 N002 · Last two classes were words. Today is numbers. By the end, you'll find a standard deviation with just these keys, and you'll scale volatility from one day to a year, and back.
 > 1 C: goal card "today: SD on a basic calculator · volatility over time, both ways" · 2 B: underline "both ways"
 
-N003 · And this is asked. Variance, standard deviation and volatility came up in five of the last seven exam cycles. In the last one, a variance case study and two mean-variance questions.
+N003 · Mean, variance, standard deviation, and volatility have come up in every exam cycle from June twenty twenty-three through December twenty twenty-six, including five-mark case studies in June twenty twenty-six and December twenty twenty-six.
 > 1 S: exam chips "Statistics · 5 of 7 cycles" · "Jun 2026: variance case · mean-variance ×2" [fact sheet, exam evidence]
 
 N004 · Keep the calculator next to you, and a pen. When I say try it, pause the video and press the keys yourself. Watching isn't the same as doing.
@@ -130,6 +131,12 @@ N031 · And as a question. If the shortfalls are in thousands of rupees, what's 
 N032 · Thousands of rupees, squared. Rupees squared means nothing at the branch. Some of you were about to say "two thousand rupees". That's the trap. Variance is in squared units.
 > 1 S: blank fills "(₹ thousand)²" [F3] · 2 B: strike on "₹2,000" · 3 N: "variance = squared units"
 
+N032a · Watch how the examiner frames this: one favourite trap is asking for the definition of variance and slipping the words "square root" into an option, or asking for the typical swing in rupees when only variance is given.
+> 1 C: trap card "Variance = ? · options slip in 'square root'" · 2 B: underline "square root"
+
+N032b · Remember: variance has no square root and sits in squared units; standard deviation takes the square root and comes back to rupees or percent.
+> 1 S: two-column card "Variance: no root · squared units" | "S-D: root · ₹ or %" · 2 B: box "S-D"
+
 N033 · So we take the square root to come back to rupees. That's the standard deviation, S-D, also called sigma. Two, then press root.
 > 1 C: rule card "SD (σ) = √variance" [F4] · 2 S: the calculator "2 √ = 1.41421356…"
 
@@ -169,6 +176,33 @@ N044 · A shortcut, for when the mean isn't a round number. Variance equals the 
 N045 · Try it on the bond. Squares of the values: nine, four, sixteen, one, one. They add to thirty-one. Divide by five, six point two. Minus the mean squared, one. Five point two. Same answer.
 > 1 S: the calculator "9 + 4 + 16 + 1 + 1 = 31 ÷ 5 = 6.2 − 1 = 5.2" · 2 B: box "5.2 ✓ same"
 
+N045a · One more form, because it came up in June twenty twenty-six: returns with probabilities, instead of equal-weight observations.
+> 1 C: past-exam tag "June 2026" · 2 S: title card "Returns with probabilities"
+
+N045b · When outcomes have probabilities that add up to one, expected return is the sum of each return multiplied by its probability, and variance is the sum of each squared deviation multiplied by its probability.
+> 1 S: formula card "E(R) = Σ p × R" · 2 S: "Variance = Σ p × (R − E)²" · 3 B: underline "p"
+
+N045c · Why? A likely scenario should pull the average and the spread more than a rare one, so we weight by probability instead of dividing by n.
+> 1 S: two scenario bars, a tall "likely" and a short "rare" · 2 B: strike "÷ n"
+
+N045d · Example: an investment earns eighteen percent in a boom with probability zero point two, and eight percent in a slowdown with probability zero point eight.
+> 1 S: table "Boom 18% · p 0.2" / "Slowdown 8% · p 0.8"
+
+N045e · Expected return: eighteen times zero point two is three point six, plus eight times zero point eight is six point four, total ten percent.
+> 1 S: the calculator "18 × 0.2 = 3.6 · 8 × 0.8 = 6.4" · 2 S: answer box "E(R) = 10%"
+
+N045f · Deviations from ten are plus eight and minus two; their squares are sixty-four and four.
+> 1 S: table column "R − E: +8, −2" · 2 S: "squares: 64, 4"
+
+N045g · Variance: sixty-four times zero point two is twelve point eight, plus four times zero point eight is three point two, giving sixteen percent squared; press root for an S-D of four percent.
+> 1 S: the calculator "64 × 0.2 = 12.8 · 4 × 0.8 = 3.2 · sum 16 √ = 4" · 2 S: answer box "Variance 16 · S-D 4%"
+
+N045h · Watch the trap: do not divide by two after multiplying by probabilities, because the probabilities already sum to one.
+> 1 C: trap card "÷ 2 after weighting ✗" · 2 B: "0.2 + 0.8 = 1" circled
+
+N045i · The same table method works whether the exam gives monthly bond returns, yearly cash inflows, or a table of daily stock prices.
+> 1 S: three small tables "monthly bond returns · yearly inflows · daily prices" · 2 B: one tick over all three
+
 N046 · Try two on your own. A set has a variance of nine percent squared. What's the S-D?
 > 1 C: check card "Chapter 2 · 2 questions" · 2 S: Q1 · H: 4 s
 
@@ -200,6 +234,12 @@ N054 · The coefficient of variation is S-D divided by mean. Risk per unit of re
 
 N055 · Lower is better. P carries less risk for each unit of return. So, the rules. Same mean, pick the lower S-D. Same S-D, pick the higher mean. Both different, compare the C-V.
 > 1 S: answer "✓ P (0.5 < 0.6)" · 2 C: rule card "same mean → lower σ · same σ → higher mean · both differ → lower CV" [F8]
+
+N055a · Choosing the best portfolio by the coefficient of variation came up in June twenty twenty-six.
+> 1 C: past-exam tag "June 2026" · 2 S: "pick by C-V"
+
+N055b · Examiner trap: some candidates flip the fraction to mean divided by S-D and pick the higher number; always keep S-D on top, mean on the bottom, and pick the lower C-V.
+> 1 C: trap card "mean ÷ S-D ✗" · 2 S: "C-V = S-D ÷ mean · lower wins" · 3 B: box "S-D on top"
 
 N056 · Quick one. Two funds, both with an S-D of six. One earns eight percent, the other twelve. Which do you pick?
 > 1 S: two small cards "σ 6 · 8%" "σ 6 · 12%" · H: 3 s
@@ -251,6 +291,12 @@ N070 · Ninety-five percent. And variance is in what kind of units?
 N071 · Squared units. Now, volatility is simply the S-D of returns over a period. A day, a month, a year.
 > 1 C: rule card "volatility = σ of returns over a period" [F12]
 
+N071a · In risk management, volatility means how widely a value swings around its average, and statistically we measure it by the standard deviation.
+> 1 S: a line swinging around a dashed average · 2 S: label "volatility → measured by S-D"
+
+N071b · So a share that moves between five hundred, five hundred and fifty and four hundred and sixty is more volatile than one that moves between five hundred, five hundred and five and four hundred and ninety-eight. Its values sit farther from the mean.
+> 1 S: two price strips "500 · 550 · 460" and "500 · 505 · 498" · 2 B: wider band around the first
+
 N072 · Here's the question. A share's daily volatility is one percent. What's its volatility over a year of two hundred and fifty trading days? Some of you are saying: two hundred and fifty percent. Others: something smaller. Lock it.
 > 1 S: clouds "Some of you": "1% × 250 = 250%" · "Others": "smaller" · 2 C: pause card · H: 4 s
 
@@ -293,6 +339,12 @@ N084 · And the one the exam has asked: from many days down to one. A forty-nine
 N085 · Forty-nine, root, seven. Thirty-five divided by seven, five percent. Not thirty-five divided by forty-nine.
 > 1 S: the calculator "49 √ = 7 · 35 ÷ 7 = 5" [N6] · 2 S: answer box "1-day σ = 5%"
 
+N085a · Scaling multi-day volatility down to one-day volatility has come up in June twenty twenty-three, December twenty twenty-four, and December twenty twenty-six, and scaling daily volatility up to multi-day volatility came up in December twenty twenty-five and June twenty twenty-six.
+> 1 C: past-exam tags "Jun 2023 · Dec 2024 · Dec 2026" and "Dec 2025 · Jun 2026" · 2 S: arrows "down ÷ √T" · "up × √T"
+
+N085b · Examiner trap: these sums now appear without options where you type the answer yourself, so never divide by the days directly and never force two hundred and fifty-two days when the question already gives the horizon like twenty-five or sixty-four days.
+> 1 C: trap card "typed answer, no options" · 2 B: strike "÷ days" · 3 B: strike "always 252"
+
 N086 · So the three moves. Short to long, multiply by the root of the days. Long to short, divide by the root. And one year to n days, multiply by the root of n over the days in the year.
 > 1 C: card "short → long: × √T · long → short: ÷ √T · year → n days: × √(n ÷ days in year)" [F14]
 
@@ -314,6 +366,42 @@ N091 · True, when the days move independently.
 N092 · Volatility scales with the square root of time. Root first, then multiply or divide.
 > 1 B: the √T card pulses · 2 M: lesson-map node 4 "volatility over time" · H: 1 s
 
+N092a · Before the mixed round, a full case in today's exam style. You work out each figure yourself.
+> 1 C: case card "Branch case · today's style" · H: 1 s
+
+N092b · A borrower at your branch submits four-quarter cash inflows in lakh rupees for two units, plus summary data for a third.
+> 1 S: borrower file "Units Alpha, Beta, Gamma · inflows ₹ lakh"
+
+N092c · Unit Alpha's inflows are thirteen, nineteen, twenty-one, and twenty-seven lakh. Unit Beta's are fourteen, twenty-four, thirty, and thirty-two lakh. Unit Gamma has a mean inflow of forty lakh and a variance of one hundred and forty-four lakh squared.
+> 1 S: table "Alpha 13 · 19 · 21 · 27" / "Beta 14 · 24 · 30 · 32" / "Gamma mean 40 · variance 144"
+
+N092d · Step one: find Unit Alpha's mean, variance, and S-D.
+> 1 S: step card "1 · Alpha: mean, variance, S-D" · H: 15 s
+
+N092e · Press thirteen plus nineteen plus twenty-one plus twenty-seven equals eighty; divide by four equals twenty lakh mean. Deviations are minus seven, minus one, plus one, plus seven; squares are forty-nine, one, one, forty-nine, adding to one hundred. One hundred divided by four is twenty-five lakh squared variance; press root for five lakh S-D.
+> 1 S: the calculator "13 + 19 + 21 + 27 = 80 ÷ 4 = 20" · 2 S: "squares 49, 1, 1, 49 = 100 ÷ 4 = 25 √ = 5" · 3 S: answer box "Alpha: 20 · 25 · 5"
+
+N092f · Step two: find Unit Beta's mean, variance, and S-D.
+> 1 S: step card "2 · Beta: mean, variance, S-D" · H: 15 s
+
+N092g · Fourteen plus twenty-four plus thirty plus thirty-two equals one hundred; divide by four equals twenty-five lakh mean. Deviations are minus eleven, minus one, plus five, plus seven; squares are one hundred and twenty-one, one, twenty-five, forty-nine, adding to one hundred and ninety-six. Divide by four equals forty-nine lakh squared variance; press root for seven lakh S-D.
+> 1 S: the calculator "14 + 24 + 30 + 32 = 100 ÷ 4 = 25" · 2 S: "squares 121, 1, 25, 49 = 196 ÷ 4 = 49 √ = 7" · 3 S: answer box "Beta: 25 · 49 · 7"
+
+N092h · Step three: derive Unit Gamma's S-D, compute the C-V for all three units, and pick the unit with the lowest risk per rupee of inflow.
+> 1 S: step card "3 · Gamma S-D, then C-V for all three" · H: 15 s
+
+N092i · For Gamma, one hundred and forty-four, press root, equals twelve lakh S-D. Now divide S-D by mean: Alpha is five divided by twenty equals zero point two five; Beta is seven divided by twenty-five equals zero point two eight; Gamma is twelve divided by forty equals zero point three zero. Unit Alpha wins with the lowest C-V, zero point two five.
+> 1 S: the calculator "144 √ = 12" · 2 S: C-V row "Alpha 0.25 · Beta 0.28 · Gamma 0.30" · 3 B: circle "Alpha"
+
+N092j · Step four: the borrower also pledges shares with a twenty-five-day volatility of fifteen percent. Find the one-day volatility, then scale it to a nine-day period.
+> 1 S: step card "4 · shares: 25-day σ 15% → 1-day → 9-day" · H: 12 s
+
+N092k · Press twenty-five, then root, equals five; fifteen divided by five equals three percent one-day volatility. For nine days, press nine, then root, equals three; three times three equals nine percent.
+> 1 S: the calculator "25 √ = 5 · 15 ÷ 5 = 3" · 2 S: "9 √ = 3 · 3 × 3 = 9" · 3 S: answer box "1-day 3% · 9-day 9%"
+
+N092l · Notice the exam trap in step three: Gamma has the highest mean at forty lakh, but its variance is given in lakh squared, so you must take the square root before dividing by the mean.
+> 1 C: trap card "highest mean ≠ least risk" · 2 B: underline "variance 144 → root first"
+
 ## Mixed practice
 
 N093 · Last stretch. Five mixed ones, then the map. Use your calculator. One. Values two, four, six. Mean?
@@ -331,8 +419,50 @@ N096 · Two point six six six seven, root, one point six three. Four. A thirty-s
 N097 · Thirty-six, root, six. Eighteen divided by six, three percent. Five, the trap one. A set of values in rupees has a variance of twenty-five. Is the typical swing twenty-five rupees?
 > 1 S: ✓ Q4 "18 ÷ 6 = 3%" · 2 S: Q5 · H: 4 s
 
-N098 · No. Twenty-five is in rupees squared. The typical swing is the S-D, five rupees. Count your score. Four or five, you're ready. Fewer, redo the sums in the chapter you missed.
-> 1 S: ✓ Q5 "σ = √25 = 5" · 2 N: "4–5: ready · fewer: redo that chapter's sums"
+N098 · No. Twenty-five is in rupees squared. The typical swing is the S-D, five rupees. Keep your score. Seven more are coming, in the forms recent papers use.
+> 1 S: ✓ Q5 "σ = √25 = 5" · 2 N: "score so far · 7 more"
+
+N098a · Six, statement form. Statement one: volatility is measured by the standard deviation. Statement two: standard deviation is in the same units as the data. Statement three: the coefficient of variation is the mean divided by the standard deviation. Which statements are correct?
+> 1 C: practice card "Recent-paper forms · 7" · 2 S: Q6, three statements · H: 10 s
+
+N098b · One and two only. The coefficient of variation is the other way up: standard deviation divided by the mean.
+> 1 S: ✓ Q6 "1 and 2" · 2 B: strike statement 3 "C-V = S-D ÷ mean"
+
+N098c · Seven, which of these is NOT true? A, deviations from the mean always add to zero. B, variance is in squared units. C, the standard deviation is always smaller than the variance. D, dividing by n minus one gives the sample variance.
+> 1 S: Q7, options A to D · H: 10 s
+
+N098d · C is not true. When the variance is between zero and one, say zero point two five, its root, zero point five, is larger than the variance.
+> 1 S: ✓ Q7 "C" · 2 S: the calculator "0.25 √ = 0.5"
+
+N098e · Eight, a typed answer with no options. A treasury bond earns fourteen percent with probability zero point six and four percent with probability zero point four. Type its expected return and its variance.
+> 1 S: Q8 table "14% · p 0.6" / "4% · p 0.4" · 2 N: "type both" · H: 15 s
+
+N098f · Expected return ten percent, variance twenty-four. Fourteen times zero point six plus four times zero point four is ten. Deviations plus four and minus six, squares sixteen and thirty-six. Sixteen times zero point six plus thirty-six times zero point four is twenty-four.
+> 1 S: the calculator "14 × 0.6 + 4 × 0.4 = 10" · 2 S: "16 × 0.6 + 36 × 0.4 = 24" · 3 S: ✓ Q8 "10% · 24"
+
+N098g · Nine, typed. A bond's yearly volatility is twelve percent, and the question sets the year at two hundred and twenty-five trading days. Type its daily volatility.
+> 1 S: Q9 "annual σ 12% · 225 days → 1-day" · H: 12 s
+
+N098h · Zero point eight percent. Two hundred and twenty-five, root, fifteen. Twelve divided by fifteen, zero point eight.
+> 1 S: the calculator "225 √ = 15 · 12 ÷ 15 = 0.8" · 2 S: ✓ Q9 "0.8%"
+
+N098i · Ten, typed. An equity index has a daily volatility of one point four percent. Type its one-hundred-day volatility.
+> 1 S: Q10 "daily σ 1.4% → 100-day" · H: 10 s
+
+N098j · Fourteen percent. One hundred, root, ten. One point four times ten, fourteen.
+> 1 S: the calculator "100 √ = 10 × 1.4 = 14" · 2 S: ✓ Q10 "14%"
+
+N098k · Eleven, two funds. Fund M averages eighteen percent with a variance of thirty-six. Fund N averages twenty-five percent with an S-D of ten percent. Which carries less risk per unit of return?
+> 1 S: Q11 "M: mean 18 · variance 36" / "N: mean 25 · S-D 10" · H: 12 s
+
+N098l · Fund M. Its S-D is root thirty-six, six percent, so its C-V is six divided by eighteen, about zero point three three. Fund N's is ten divided by twenty-five, zero point four.
+> 1 S: the calculator "36 √ = 6 · 6 ÷ 18 = 0.33" · 2 S: "10 ÷ 25 = 0.40" · 3 S: ✓ Q11 "Fund M"
+
+N098m · Twelve, a desk case. A trading desk's daily profit and loss averages zero, with a daily S-D of forty lakh rupees. At ninety-nine percent, one tail, using two point three three S-Ds, what is the one-day loss line?
+> 1 S: Q12 "mean 0 · S-D ₹40 lakh · 99% one tail · 2.33" · H: 10 s
+
+N098n · Ninety-three point two lakh rupees. Two point three three times forty. Now count all twelve. Nine or more, you're ready. Fewer, redo the sums in the chapter you missed.
+> 1 S: the calculator "2.33 × 40 = 93.2" · 2 S: ✓ Q12 "₹93.2 lakh" · 3 N: "9–12: ready · fewer: redo that chapter's sums"
 
 ## The map, from memory
 
