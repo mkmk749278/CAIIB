@@ -1,5 +1,6 @@
 # A00 · "The market behind the counter" · CLASS EDITION (script c15 draft: three past-exam lines, with cue sheet)
 
+- **pq1 (2026-12-14) LOCKED: past-question pass, batch 1** (owner: "cover all previous questions… tell traps, how the examiner asks, how it was asked earlier… case studies"): recalls `research/bfm/recalls/bank_mapped.csv` audited by Gemini (`gemini_edits_pastq1.md`), every edit checked by Claude (out-of-lesson additions dropped and their rows remapped, [FACT?] lines verified or dropped, round questions made new), past-exam mentions only for cycles in the rows, a today's-style case and a past-exam round; content review `course/bfm/_batches/review_pastq1.md` ADOPT WITH FIXES, 2 H / 13 M / 14 L, all fixed.
 - **Why this file**: owner, 2026-11-21, after watching A00 r3: "narration still not like a class feel; injecting the
   concept into the student's mind is important… do another video with these fixes, then we can understand which is
   good". The same lesson, facts and pictures as `script.md` (v3, locked), rewritten with the teaching method in
@@ -161,14 +162,14 @@ N033 · Now that we know what foreign exchange is, the second of our four things
 N033a · This way of quoting, the home currency's price for one unit of the foreign one, is called a direct quote. The other way round, dollars for one rupee, is called an indirect quote. India uses the direct quote. Direct and indirect quotes, along with inverse rates, have come up in December 2024 and again in December 2026, so hold on to this one.
 > 1 N: "direct quote = ₹ for 1 unit of FCY"
 
-N033b · To convert a direct quote into an indirect quote—also called the inverse exchange rate—you simply take one and divide it by the given rate. Try it with eighty-five rupees per dollar. On your calculator, press one, divide, eighty-five, equals: you get zero point zero one one seven six, which rounds to zero point zero one one eight US dollars per rupee.
+N033b · To convert a direct quote into an indirect quote—also called the inverse exchange rate—you simply take one and divide it by the given rate. Try it with eighty-five rupees per dollar. On your calculator, press one, divide, eighty-five, equals: you get zero point zero one one seven six four seven, which rounds to zero point zero one one eight US dollars per rupee.
 > 1 S: "₹85 = $1" → calculator keys "1 ÷ 85 =" → "0.0118 $ per ₹" · 2 B: box "inverse = 1 ÷ rate"
 
 N033c · Notice how recent papers test this: forex rates are now often asked as typed answers with no options, up to four decimal places, so you cannot back-solve from choices—keep your rounding sharp.
 > 1 C: exam card "typed answer · no options · 4 decimals"
 
-N033d · One more exam favourite on indirect quotes: internationally against the US dollar, four currencies are quoted on an indirect basis—the British pound, the euro, the Australian dollar, and the New Zealand dollar. That means they are quoted as US dollars for one pound, one euro, one Australian dollar, or one New Zealand dollar.
-> 1 S: four chips "GBP · EUR · AUD · NZD" with "$ per 1 unit" · 2 B: underline "indirect vs USD"
+N033d · One more exam favourite. Four currencies are quoted the other way round against the US dollar: the British pound, the euro, the Australian dollar and the New Zealand dollar. The market quotes US dollars for one pound, one euro, one Australian or one New Zealand dollar. Seen from Britain or Europe, that's foreign money for one unit of home money, so the exam calls these indirect quotes.
+> 1 S: four chips "GBP · EUR · AUD · NZD" with "$ per 1 unit" · 2 B: note "from the UK / euro side: indirect" [F60]
 
 N033e · And what if you need a rate between two currencies that aren't quoted against each other? Dealers build it through a third, common currency, usually the US dollar. That's called a cross rate, and we work full cross-rate sums in the cross-rates class ahead.
 > 1 S: two currencies with a dashed link through "USD" in the middle, label "cross rate → cross-rates class"
@@ -194,7 +195,7 @@ N045 · The main foreign exchange market has no building at all. It's what we ca
 N047 · And because it lives on screens, it follows the sun. The day starts in Sydney and Tokyo and ends in New York. So on weekdays, somewhere in the world, the market is always open.
 > 1 S: the world strip; centres light east to west as the sun moves · 2 N: "round the clock, weekdays"
 
-N048 · In India, the normal hours for onshore F-C-Y to I-N-R deals—where F-C-Y simply stands for foreign currency—are nine in the morning to five in the evening, Monday to Friday. Both these market hours and the meaning of F-C-Y came up repeatedly in July 2024.
+N048 · In India, the normal hours for onshore F-C-Y to I-N-R deals—where F-C-Y simply stands for foreign currency—are nine in the morning to five in the evening, Monday to Friday.
 > 1 G: Mumbai · 2 C: "9 a.m. to 5 p.m. IST · Mon–Fri · FEDAI Rule 1.1" [F9]
 
 N049 · So that's where the market lives. For the exam, keep two short lists about it: who trades here, and why. Who first. Six kinds of players, and you know most of them already. The central bank, that is R-B-I. Banks. Companies. Investors and funds. Brokers, who bring buyers and sellers together. And individuals, like your customer.
@@ -206,17 +207,11 @@ N052 · And why do they come to this market? Some to pay for trade. Some to inve
 N053 · Two of them get mixed up. Hedging means protecting yourself from a rate change. Speculation means taking a risk on purpose, to profit from a rate change.
 > 1 S: "hedging = protect" with an umbrella · 2 S: "speculation = bet on a move" · 3 B: underline "protect" only
 
-N053a · That rate movement itself has a formal name you should know: foreign exchange risk, or forex risk. It is the risk that a bank or customer suffers a loss from adverse exchange rate movements on open spot or forward foreign currency positions.
-> 1 C: rule card "forex risk = loss from adverse rate moves on open positions"
-
 N054 · Here's one for you. A company has to pay dollars in three months. It fixes its rate with the bank today. Is that hedging or speculation?
 > 1 S: a small calendar "pay $ in 3 months · rate fixed today" · H: 3 s
 
 N055 · Hedging. It's protecting itself from a rise in the dollar, not betting on one.
 > 1 S: the umbrella glows; "✓ hedging"
-
-N055a · In the exam, foreign exchange risk is also split into three types. Transaction risk is the cash-flow loss on an actual trade bill or loan payment already contracted in foreign currency. Translation risk is the accounting loss when a company restates its overseas branch or foreign-currency balance sheet into home currency at period end. And economic risk is the longer-term hit to future earning power when lasting exchange rate shifts weaken a firm's competitiveness.
-> 1 S: three boxes "transaction · translation · economic" with one-word tags "cash flow · books · competitiveness"
 
 N056 · The last motive is arbitrage: buying where something is cheap and selling where it is costly, at the same moment, to lock in a sure gain.
 > 1 C: rule card "Arbitrage" [F14] · 2 S: two centres, an arrow cheap → dear · 3 S: "simple: 2"
@@ -226,6 +221,12 @@ N057 · Arbitrage comes in two kinds, named by how many centres or currencies ar
 
 N057a · Let's work a quick simple-arbitrage profit on your calculator so the idea is concrete. Suppose a dealer buys US dollars ten thousand in one centre at eighty-four rupees twenty paise and sells them at the exact same moment in another centre at eighty-four rupees thirty-five paise. Press eighty-four point three five, minus, eighty-four point two zero, equals: zero point one five rupees gain per dollar. Now press multiply, ten thousand, equals: one thousand five hundred rupees of locked-in arbitrage profit.
 > 1 S: two centres "buy 84.20" → "sell 84.35" · 2 S: keys "84.35 − 84.20 = 0.15 × 10,000 = ₹1,500"
+
+N053a · The risk behind all these deals has a formal name you should know: foreign exchange risk, or forex risk. It is the risk that a bank or customer suffers a loss from adverse exchange rate movements on open spot or forward foreign currency positions.
+> 1 C: rule card "forex risk = loss from adverse rate moves on open positions"
+
+N055a · In the exam, foreign exchange risk is also split into three types. Transaction risk is the cash-flow loss on an actual trade bill or loan payment already contracted in foreign currency. Translation risk is the accounting loss when a company restates its overseas branch or foreign-currency balance sheet into home currency at period end. And economic risk is the longer-term hit to future earning power when lasting exchange rate shifts weaken a firm's competitiveness.
+> 1 S: three boxes "transaction · translation · economic" with one-word tags "cash flow · books · competitiveness"
 
 N058 · One last idea about the market. It has two floors. When banks deal with each other, that's the interbank market, the wholesale floor.
 > 1 S: upper tier "interbank · bank ↔ bank · wholesale" [F10]
@@ -289,7 +290,7 @@ N078 · Spot is also the normal deal of the market. So when a dealer gives you a
 N075 · And forward is any date beyond spot. A forward deal fixes its price today, called the forward rate, for money that moves on that later date. The date is counted from the spot date, not from today. So for a Monday deal, spot is Wednesday, and a one-month forward falls one month after that Wednesday.
 > 1 S: open arrow past T+2, "FORWARD · counted from spot" [F13a] · 2 B: underline "from the spot date" · 3 S: calendar "Mon deal → spot Wed → 1 month after Wed"
 
-N075a · If you want these in your notebook, pause the video and jot them down with the shorthand the exam uses. Cash, same day, or T plus zero. Tom, next working day, or T plus one. Spot, second working day, or T plus two. Forward, beyond spot.
+N075a · If you want these in your notebook, pause the video and jot them down with the shorthand the exam uses. Cash, also called ready, same day, or T plus zero. Tom, next working day, or T plus one. Spot, second working day, or T plus two. Forward, beyond spot.
 > 1 S: the margin notebook gets the four lines as each is spoken · H: 2 s
 
 N079 · Now, the word working. Count with me. A deal on Friday, spot. Saturday doesn't count. Sunday doesn't count. Monday is working day one. Tuesday is working day two.
@@ -320,7 +321,7 @@ N084 · Monday. Saturday and Sunday don't count.
 > 1 S: box "SPOT = Mon"
 
 N089 · Dates are where marks slip. Value-date questions like this have come up in June 2023, July 2024, December 2024, and again in June 2026. So here's a harder one. A deal on Wednesday, spot, and Thursday is a holiday. Which day?
-> 0 X: exam stamp "ASKED IN EXAM · Jun 2023 · Dec 2024 · Jun 2026" on "past exams" (recalls: `research/bfm/recalls/A00_matches.md`) · 1 C: check card "a harder one" · 2 S: calendar Wed deal, Thu struck · H: 4 s
+> 0 X: exam stamp "ASKED IN EXAM · Jun 2023 · Jul 2024 · Dec 2024 · Jun 2026" on "past exams" (recalls: `research/bfm/recalls/A00_matches.md`) · 1 C: check card "a harder one" · 2 S: calendar Wed deal, Thu struck · H: 4 s
 
 N092 · Monday. The Thursday holiday doesn't count, so Friday is day one. Saturday and Sunday don't count either. Monday is day two.
 > 1 S: answer "✓ Mon" with the count 1 Fri · 2 Mon
@@ -337,13 +338,13 @@ N087 · Apply it. A customer's forward contract falls due on a holiday announced
 N088 · Before. It was known early, so go back. If it had been declared suddenly, the next working day.
 > 1 B: circle "back" on the hook card
 
-N088a · Before we wrap up this chapter, let's work one short branch case study in today's exam style, where you derive each step yourself on a basic calculator. Picture Friday, thirteenth of March 2026 at your branch. An importer books a TOM deal to buy US dollars one lakh fifty thousand at eighty-four rupees forty paise per dollar; Monday is an ordinary working day in both Mumbai and New York. Later that morning, a corporate client asks you two quick things: first, the inverse quote—how many US dollars one rupee buys at eighty-four point four zero—to four decimal places, typed with no options; and second, how many rupees its subsidiary needs to pay five thousand British pounds at one hundred and eight rupees twenty paise per pound.
+N088a · Before we wrap up this chapter, let's work one short branch case study in today's exam style, where you derive each step yourself on a basic calculator. Picture Friday, thirteenth of March 2026 at your branch. An importer books a Tom deal to buy US dollars one lakh fifty thousand at eighty-four rupees forty paise per dollar; Monday is an ordinary working day in both Mumbai and New York. Later that morning, a corporate client asks you two quick things: first, the inverse quote—how many US dollars one rupee buys at eighty-four point four zero—to four decimal places, typed with no options; and second, how many rupees its subsidiary needs to pay five thousand British pounds at one hundred and eight rupees twenty paise per pound.
 > 1 C: case card "Fri 13 Mar 2026 · TOM · buy $1,50,000 @ 84.40 · inverse? · £5,000 @ 108.20"
 
-N088b · Step one: on which date does the importer's TOM deal settle? Think carefully about the weekend.
+N088b · Step one: on which date does the importer's Tom deal settle? Think carefully about the weekend.
 > 1 S: Q1 "TOM settles?" · H: 4 s
 
-N088c · Monday, sixteenth of March 2026. TOM is T plus one, the next working day, and Saturday and Sunday do not count.
+N088c · Monday, sixteenth of March 2026. Tom is T plus one, the next working day, and Saturday and Sunday do not count.
 > 1 S: calendar Fri 13 → Sat–Sun ✗ → Mon 16 Mar ✓
 
 N088d · Step two: how many rupees must the importer pay for US dollars one lakh fifty thousand at eighty-four point four zero? Pick up your calculator: press one five zero zero zero zero, multiply, eight four point four zero, equals.
@@ -444,17 +445,17 @@ N112c · Markets don't leave free money lying around. So the one-year forward ra
 N112d · Eighty-seven and a half is a bigger number than eighty-five, so is the rupee at a premium? Careful. More rupees for the same dollar means each rupee is worth less later. So the rupee, the currency with the higher interest rate, is at a forward discount. The dollar, which now fetches more rupees, is at a forward premium. That rule is called interest rate parity. The full method and the sums come in the class on forward rates.
 > 1 S: "87.5 > 85 → premium?" with a question mark; then "more ₹ per $ = each ₹ worth less later" · 2 C: rule card "interest rate parity · higher interest → forward DISCOUNT · ₹ discount ⇄ $ premium" [F20] · 3 B: circle "discount" on the word · 4 N: "sums: the forward-rate class"
 
-N112g · And what determines that interest rate differential in the first place? In the exam, remember it is driven by all three of these: R-B-I's policy rates, domestic market demand and supply conditions, and prevailing global interest rates.
-> 1 S: three arrows into "interest gap": "RBI policy rates · market demand-supply · global rates"
-
-N112h · One more rule that catches officers out on forward quotes: under a direct quotation, when the forward foreign currency is at a discount, that discount is deducted from both the buying rate and the selling rate—never from just one side.
-> 1 C: rule card "direct quote, forward at discount → deduct from BOTH buying and selling"
-
 N112e · So does a higher rupee interest rate make the rupee stronger, or weaker? Think before I answer.
 > 1 S: see-saw thumbnail and timeline thumbnail side by side · H: 3 s
 
 N112f · It depends on the question. Today's rate: stronger, because the higher rate pulls money in. The price fixed for a later date: a discount, to cancel the extra interest. Both are true.
 > 1 S: see-saw thumbnail "today: money in → stronger" · 2 S: timeline thumbnail "forward: discount" [F21]
+
+N112g · And what determines that interest rate differential in the first place? In the exam, remember it is driven by all three of these: R-B-I's policy rates, domestic market demand and supply conditions, and prevailing global interest rates.
+> 1 S: three arrows into "interest gap": "RBI policy rates · market demand-supply · global rates"
+
+N112h · One more rule that catches officers out on forward quotes: under a direct quotation, when the forward foreign currency is at a discount, that discount is deducted from both the buying rate and the selling rate—never from just one side.
+> 1 C: rule card "direct quote, forward at discount → deduct from BOTH buying and selling"
 
 N123 · [seriously] If the see-saw stays in your head, you're set: more rupees per dollar means a weaker rupee, the see-saw tells you which way it will go, and the higher-interest currency sits at a forward discount.
 > 1 B: dial and "more ₹ per $ = weaker ₹" pulse · 2 M: map node 4 "why rates move" · H: 1 s
@@ -560,25 +561,25 @@ N158 · Speculative, the mood. Five, the trap. Rupee interest rates are higher t
 > 1 S: ✓ Q4 · 2 S: Q5 · H: 4 s
 
 N159 · A forward discount, because the rupee already pays more interest. And yes, today it lifts the rupee, by pulling money in: two different questions. [warmly] Count your score. Four or five, you're doing well. Fewer, rewatch the part you missed tonight. Before we draw the map, let's run a quick past-exam round: six questions in the shapes recent papers use: statement checks, a NOT question, and a typed numerical with no options.
-> 1 S: ✓ Q5 · 2 N: "4–5: ready · fewer: rewatch the part you missed"
+> 1 S: ✓ Q5 · 2 N: "4–5: doing well · fewer: rewatch the part you missed"
 
-N159a · Past-exam question one, statement check. Which of these determine interest rate differentials in the forex market? Statement one: R-B-I policy rates. Statement two: market demand and supply conditions. Statement three: prevailing global interest rates. Is it only one and two, or all three?
+N159a · Past-exam question one, a statement check. Which of these move the gap between two countries' interest rates? Statement one: R-B-I's policy rates. Statement two: demand and supply in the money market. Statement three: interest rates around the world. Only one and two, or all three?
 > 1 C: card "past-exam round · 6 questions" · 2 S: Q1 statements 1–3 · H: 5 s
 
 N159b · All three. Each one moves either domestic or foreign interest rates and therefore shifts the gap between them.
 > 1 S: answer "all three ✓"
 
-N159c · Question two, watch the word NOT. Which of these statements is NOT true about exchange rate quotations? One: India uses the direct quotation method. Two: under a direct quote, a forward discount is deducted only from the buying rate. Three: a higher rupee-per-dollar rate means a weaker rupee.
+N159c · Question two, watch the word NOT. Which of these statements is NOT true about exchange rate quotations? One: India uses the direct quotation method. Two: when the forward dollar is at a discount, you take it off the buying rate but not the selling rate. Three: a higher rupee-per-dollar rate means a weaker rupee.
 > 1 S: Q2 three statements, "NOT" boxed · H: 5 s
 
 N159d · Statement two is NOT true. Under a direct quote, a forward discount is deducted from both the buying rate and the selling rate.
 > 1 S: answer "statement 2 ✗: deduct from both"
 
-N159e · Question three. Internationally against the US dollar, which of these currencies are quoted on an indirect basis: the British pound, the euro, the Australian dollar, and the New Zealand dollar—only the pound and euro, or all four?
-> 1 S: Q3 chips "GBP · EUR · AUD · NZD" · H: 4 s
+N159e · Question three. On world markets, which is quoted as US dollars per one unit: the Japanese yen, the Swiss franc, or the Australian dollar?
+> 1 S: Q3 "JPY · CHF · AUD → $ per unit?"
 
-N159f · All four. The pound, euro, Australian dollar, and New Zealand dollar are all quoted as US dollars per unit of those currencies.
-> 1 S: answer "all four ✓"
+N159f · The Australian dollar. It's one of the four, with the pound, the euro and the New Zealand dollar. The yen and the franc are quoted per dollar.
+> 1 S: answer "AUD ✓ (with GBP · EUR · NZD)"
 
 N159g · Question four, holiday trap. A dollar-rupee spot deal is struck on a Thursday. Friday is a holiday in the United States only, and the following Monday is a holiday in Japan. What is the settlement day?
 > 1 S: Q4 calendar "Thu deal · Fri US holiday · Mon Japan holiday" · H: 5 s
@@ -592,7 +593,7 @@ N159i · Question five. An Indian company's foreign subsidiary shows a lower rup
 N159j · Translation risk, because it arises from restating foreign-currency accounts into home-currency books rather than settling a cash payment.
 > 1 S: answer "translation ✓ (books, no cash flow)"
 
-N159k · Question six, typed numerical with no options. On Friday, twenty-seventh of March 2026, a bank enters a TOM deal for US dollars two lakh at eighty-three rupees fifty paise per dollar, with no public holiday on Monday. Work out the settlement date and the exact rupee amount on your calculator.
+N159k · Question six, typed numerical with no options. On Friday, twenty-seventh of March 2026, a bank enters a Tom deal for US dollars two lakh at eighty-three rupees fifty paise per dollar, with no public holiday on Monday. Work out the settlement date and the exact rupee amount on your calculator.
 > 1 S: Q6 "Fri 27 Mar 2026 · TOM · $2,00,000 @ 83.50 · date + ₹?" · H: 6 s
 
 N159l · Settlement date is Monday, thirtieth of March 2026, skipping the weekend; and two lakh multiplied by eighty-three point five zero equals one crore sixty-seven lakh rupees.

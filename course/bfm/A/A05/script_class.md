@@ -1,5 +1,6 @@
 # A05 · "Today's price for a later date" · CLASS EDITION (script c3, with cue sheet)
 
+- **pq1 (2026-12-14) LOCKED: past-question pass, batch 1** (owner: "cover all previous questions… tell traps, how the examiner asks, how it was asked earlier… case studies"): recalls `research/bfm/recalls/bank_mapped.csv` audited by Gemini (`gemini_edits_pastq1.md`), every edit checked by Claude (out-of-lesson additions dropped and their rows remapped, [FACT?] lines verified or dropped, round questions made new), past-exam mentions only for cycles in the rows, a today's-style case and a past-exam round; content review `course/bfm/_batches/review_pastq1.md` ADOPT WITH FIXES, 2 H / 13 M / 14 L, all fixed.
 - **Status**: **c4 locked (2026-12-12, batch 1)**: strict Gemini listen-and-adjust 6/7 → 9/8 (`gemini_edits_batch1.md`), every edit checked (give-aways and "real" removed, cues tidied); content review `course/bfm/_batches/review_batch1.md` ADOPT, 0 H / 0 M / 2 L, fixed; N045 now gives both bids so the date choice stays a test. Previous version kept as `script_class_c3.md`. Earlier: **c3 locked, 2026-11-21**: re-review `review_c2.md` ADOPT WITH FIXES (0 H, 2 M, 4 L), all applied; no further re-review needed. If the measured take runs over 15:00, cut in order: merge N014–N015; merge N029b into N029a; drop N019's "one thing" sentence. c2, 2026-11-21: every High and Medium of the three c1 reviews fixed (`review_ack_c1.md`). c1,
   2026-11-21. Standard style (`course/spec/lesson_spec.md`): teaching plus sums.
 - **Plan**: `course/bfm/A/plans_A.md` §A05. Course order v4: A04 → **A05** → A06.
@@ -142,20 +143,17 @@ N029b · A quarter of four and a half is one point one two five percent. One dol
 N029c · Forward equals spot, times the rupee growth, divided by the dollar growth.
 > 1 C: card "F = S × (1 + ₹ rate × t) ÷ (1 + $ rate × t)" [F11]
 
-N029d · One habit to lock in before we press keys: exam tables give annual per-annum interest rates, so always scale both rates by months divided by twelve—three over twelve for three months, six over twelve for six months, and the full annual rate for twelve months. For example, for six months with spot eighty-five point eight five, India at six percent a year, and the U-S at two percent a year, half of six is three percent and half of two is one percent. Press eighty-five point eight five, times, one point zero three, divided by, one point zero one, equals—eighty-seven point five five.
-> 1 S: "6% × 6/12 = 3% · 2% × 6/12 = 1%" → "85.85 × 1.03 ÷ 1.01 = 87.55"
-
 N030 · Eighty-five point six, times one point zero one six two five, divided by one point zero one one two five, equals.
 > 1 S: keys 85.60 × 1.01625 ÷ 1.01125 = · H: 10 s
 
 N030a · Eighty-six point zero two three two.
 > 1 B: box "3m forward 86.0232" [F11]
 
+N029d · Now the same habit for six months. Exam tables give per-annum rates, so scale both by the months over twelve. Spot eighty-five point eight five, India six percent a year, the U-S two percent: for six months that's three percent and one percent. Eighty-five point eight five, times one point zero three, divided by one point zero one, equals eighty-seven point five five.
+> 1 S: "6% × 6/12 = 3% · 2% × 6/12 = 1%" → "85.85 × 1.03 ÷ 1.01 = 87.55"
+
 N031 · Dollar at a premium means the rupee, the higher-interest currency, is at a discount.
 > 1 C: trap card "premium = forecast ✗ · = volatility ✗ · = interest gap ✓" [F10] · H: 2 s
-
-N031h · Interest rate parity sums showed up in February 2022 and returned in June 2025—and notice how the exam twists them now. Earlier papers stuck mostly to dollar-rupee premiums, but recent shifts also use a non-dollar pair like Saudi Riyal against the rupee where the foreign currency pays more. Say spot Riyal is twenty-two point nine zero, rupee interest is five point seven five percent a year, and Riyal interest is six point five zero percent a year, for three months. Scale both by one-fourth: rupee growth is one point zero one four three seven five, Riyal growth is one point zero one six two five. Press twenty-two point nine zero, times, one point zero one four three seven five, divided by, one point zero one six two five, equals twenty-two point eight five seven seven, or twenty-two point eight six. The forward is lower than spot—a forward discount—precisely because the Riyal carries the higher interest rate. Also watch what the question asks: if it asks for the twelve-month forward premium in rupees rather than percent, find the forward rate and subtract spot. For instance, spot eighty-five point eight five with India at six point two five percent and U-S at two point two five percent for twelve months gives eighty-five point eight five, times, one point zero six two five, divided by, one point zero two two five, equals eighty-nine point two zero eight four; minus eighty-five point eight five gives a rupee premium of three point three six.
-> 1 C: chip "past exams: Feb 2022 · Jun 2025" · 2 S: "SAR 22.90 · ₹ 5.75% · SAR 6.50% → 22.86 · discount"
 
 N031a · How big a premium, per year? Forward minus spot, divided by spot. Then times twelve over the months, times a hundred.
 > 1 C: card "annual % = (F − S) ÷ S × 12/months × 100" [F11]
@@ -165,6 +163,15 @@ N031b · Eighty-six point zero two three two, minus eighty-five point six. Divid
 
 N031f · One point nine eight percent. Right around the two percent interest gap.
 > 1 B: box "≈ 1.98% a year ≈ 6.5% − 4.5%" · H: 2 s
+
+N031h · Parity sums have come up in past exams, in February 2022 and again in June 2025, and both times one used a non-dollar pair: the Saudi riyal, where the foreign currency pays the higher interest.
+> 1 C: chip "past exams: Feb 2022 · Jun 2025 · SAR/INR"
+
+N031i · Try it. Spot riyal, twenty-two point nine zero. Rupee interest five point seven five percent a year, riyal six point five zero, for three months. A quarter of each: the rupee grows to one point zero one four three seven five, the riyal to one point zero one six two five. Twenty-two point nine zero, times one point zero one four three seven five, divided by one point zero one six two five, equals twenty-two point eight five seven seven, or twenty-two point eight six. Lower than spot: a forward discount, because the riyal carries the higher rate.
+> 1 S: "22.90 × 1.014375 ÷ 1.01625 = 22.8577 → 22.86 · discount (riyal pays more)"
+
+N031j · And read what the question asks. If it wants the twelve-month premium in rupees, not percent, find the forward and subtract spot. Spot eighty-five point eight five, India six point two five percent, the U-S two point two five: eighty-five point eight five, times one point zero six two five, divided by one point zero two two five, equals eighty-nine point two zero eight four. Minus spot: a premium of three rupees thirty-six paise.
+> 1 S: "85.85 × 1.0625 ÷ 1.0225 = 89.2084 − 85.85 = ₹3.36"
 
 N031c · Exams also run it backwards, with no options. Say spot is eighty-three point five zero, and the premium is two point four percent a year, for two months. Two point four, divided by twelve, times two, equals.
 > 1 S: label "No options · 4 decimals" · card "spot 83.50 · premium 2.4% p.a. · 2 months" (illustrative) · 2 S: keys 2.4 ÷ 12 × 2 = · H: 6 s
@@ -207,14 +214,14 @@ N039 · So, if the bank is selling dollars at a premium, it charges the premium 
 N040 · If the bank is buying dollars at a premium, it gives the premium only to the first date. The lowest rate. That's the exam convention, not an F-E-D-A-I rule.
 > 1 B: arrow to the window's start "purchase + premium → first date" [F12] · 2 N: "(exam convention)"
 
-N040a · Let's finish all four cases so no option-period question can trip you. Selling at a premium, use the last date; buying at a premium, the first date; buying at a discount, the last date; and selling at a discount, the first date—because a smaller discount leaves the bank with a higher selling rate. Don't fall for an option that says use the mid-point; banks price at the date that favours the bank, while the customer holds the option of choosing the delivery day inside the window in every merchant contract except non-deliverable derivative contracts.
-> 1 S: 2×2 grid "buy/sell × premium/discount → first or last date" · 2 B: strike "mid-point ✗"
-
 N041 · Our importer doesn't know the day. So the bank sells him dollars, delivery any day in the second month. Premium, so which date? Pause.
 > 1 S: importer card "bank sells USD · option: 2nd month" · H: 5 s
 
 N042 · The last date, end of month two. Two-month ask, eighty-six point zero one. Plus the T-T selling margin, point one two percent.
 > 1 B: box "2m ask 86.01" · 2 S: margin card "TT selling + 0.12%" (illustrative)
+
+N040a · Now all four cases, so no option-period question can trip you. Selling at a premium, use the last date; buying at a premium, the first date; buying at a discount, the last date; and selling at a discount, the first date—because a smaller discount leaves the bank with a higher selling rate. Don't fall for an option that says use the mid-point; banks price at the date that favours the bank, while the customer holds the option of choosing the delivery day inside the window in every merchant contract except non-deliverable derivative contracts.
+> 1 S: 2×2 grid "buy/sell × premium/discount → first or last date" · 2 B: strike "mid-point ✗"
 
 N043 · Eighty-six point zero one, times one point zero zero one two, equals. Eighty-six point one one three two. That's his rate.
 > 1 S: keys 86.01 × 1.0012 = · H: 6 s (after "equals") · 2 B: box "86.1132"

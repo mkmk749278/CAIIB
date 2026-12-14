@@ -185,7 +185,7 @@ video gave, form); `_facts.md` = our fact sheet (the checked rules and figures f
   "was tested" or "IIBF asked"; at most 4 mentions in a lesson.
 - Stock phrases the course's lint refuses: "calculator ready / out / handy", "pause check", "see you in the next class",
   "let's put everything together". Write the transition in words that belong to this lesson.
-- Line ids: at most 20 new lines after any one line; start the case and the round after different lines.
+- Line ids: at most 20 new lines after any one line (ids starting R or M are other voices: never use them); start the case and the round after different lines.
 
 ## Edit format (exactly this, inside one fenced block marked edits)
 ```edits
@@ -461,11 +461,11 @@ def apply(lid, name):
                     used.add(nid)
                     idx[nid] = -1
                     break
-            else:  # 26 letters used up after one line: continue as R-ids (voice tools accept N, M and R)
-                k = 1
-                while f"R{k:03d}" in used:
+            else:  # 26 letters used up after one line: continue as N9xx ids (never R or M: those are other speakers)
+                k = 901
+                while f"N{k}" in used:
                     k += 1
-                nid = f"R{k:03d}"
+                nid = f"N{k}"
                 used.add(nid)
                 idx[nid] = -1
             if moved:

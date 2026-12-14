@@ -1,5 +1,6 @@
 # A06 · "When the plan changes" · CLASS EDITION (script c3, with cue sheet)
 
+- **pq1 (2026-12-14) LOCKED: past-question pass, batch 1** (owner: "cover all previous questions… tell traps, how the examiner asks, how it was asked earlier… case studies"): recalls `research/bfm/recalls/bank_mapped.csv` audited by Gemini (`gemini_edits_pastq1.md`), every edit checked by Claude (out-of-lesson additions dropped and their rows remapped, [FACT?] lines verified or dropped, round questions made new), past-exam mentions only for cycles in the rows, a today's-style case and a past-exam round; content review `course/bfm/_batches/review_pastq1.md` ADOPT WITH FIXES, 2 H / 13 M / 14 L, all fixed.
 - **Status**: **c5 locked (2026-12-12, batch 1)**: strict Gemini listen-and-adjust 7/7 → 9/9 (`gemini_edits_batch1.md`), every edit checked (give-aways and "real" removed, cues tidied); content review `course/bfm/_batches/review_batch1.md` 0 H / 0 M / 2 L, fixed; new goodbye in greetings.md. Previous version kept as `script_class_c4.1.md`. Earlier: **c4 locked**. c4 (2026-12-06): book-check fixes: N047a added (a forward hedges *transaction* exposure) with a card naming the three kinds of exposure (transaction, translation, economic / operating; in full at C07; F17); trap card on N047 "hedge on past performance ✗ · separate USD 100,000 route for individuals ✗ (replaced by the 2020 framework, in force 1 Sep 2020) · today a real exposure, or up to USD 5 m without proving it ✓" (cue only; A.P. (DIR) 29/2020, 31/2020; F18); practice P9; `c4_changes.md`; voice page https://claude.ai/artifact/5sxhou2foTTHNamCNvfmZg (2 parts). c3 locked, 2026-11-21: re-review `review_c2.md` ADOPT (0 H, 0 M, 4 L), all Lows applied. If a take runs over 15:00, cut N036a, then N048, then N046. c2, 2026-11-21: every High and Medium of the three c1 reviews fixed (`review_ack_c1.md`). c1,
   2026-11-21. Standard style (`course/spec/lesson_spec.md`): teaching plus sums.
 - **Plan**: `course/bfm/A/plans_A.md` §A06. Course order v4: A05 → **A06** → A07.
@@ -110,8 +111,8 @@ N017a · A sale contract is the mirror. Cancellation rate below the contract rat
 N018 · Many of you will use T-T selling here, because he bought dollars. That's the trap. The bank cancels by buying back. T-T buying.
 > 1 C: trap card "sale contract at TT selling 85.9230 ✗ · at TT buying 85.7314 ✓" [F8]
 
-N018a · Notice how the examiner sets this up now compared to earlier papers. Earlier exams often asked the opposite-rate rule as a quick one-liner; recent papers wrap it inside a multi-step export-cancellation sum, call it an exporter's forward sale to bait you into picking the buying rate, and even print a one-month forward premium as a distractor when the cancellation is on maturity. And with fifteen to twenty typed-answer questions now appearing without options, you must compute the four-decimal rate cleanly without leaning on choices.
-> 1 S: then "one-liner" → now "multi-step case · 'forward sale' bait · distractor premium · typed answers"
+N018a · Notice how the examiner asks this now. In June 2023 it was a one-liner: which rate cancels a forward? In December 2025 it was a five-question case: the spot rate, the cancellation rate with margin, the loss per dollar, the total, and a rebooking rate. And with fifteen to twenty typed-answer questions in recent papers, you must work out the four-decimal rate cleanly, without leaning on choices.
+> 1 S: "Jun 2023: one-liner" → "Dec 2025: five-question case" · 2 C: chip "typed answers · 4 decimals"
 
 N019 · And before maturity? The same opposite deal. Today's rate for the maturity date is the forward T-T rate.
 > 1 C: card "cancelled before maturity → forward TT rate" [F8] · 2 N: "e.g. 1 month left: (86.40 + 0.20) × 1.0012 = 86.7039"
@@ -237,7 +238,7 @@ N046a · The limit was a hundred million dollars. Now, how much?
 N047 · Five million dollars, across all banks. And the bank takes an undertaking that the same exposure isn't hedged elsewhere.
 > 1 C: card "USD 5 million (all ADs together) · undertaking: not hedged with another AD" [F14] · 2 N: "some study material still prints 100 million: old" · 3 C: trap card "hedge on past performance ✗ · a separate USD 100,000 forward route for individuals ✗ (old; replaced from 1 Sep 2020) · today: hedge a real exposure, or up to USD 5 m without proving it ✓" [F18]
 
-N047b · The same five-million-dollar limit applies to exchange-traded currency derivatives, across all exchanges. And watch two old textbook figures the examiner still plants: a hundred million dollars without proving the exposure, and the pre-2020 past-performance route, with its separate one-lakh-dollar route for individuals. Both were replaced.
+N047b · A separate limit of five million dollars applies to exchange-traded currency derivatives, across all exchanges. And watch two old textbook figures the examiner still plants: a hundred million dollars without proving the exposure, and the pre-2020 past-performance route, with its separate one-lakh-dollar route for individuals. Both were replaced.
 > 1 C: trap card "USD 100 m without proof ✗ → USD 5 m · past-performance / USD 1 lakh route ✗ (2020)" [F14]
 
 N047a · And why book forwards at all? To cover transaction exposure: a known payment in dollars, on a known date.
@@ -302,11 +303,11 @@ N058e · Step one. If she had delivered on maturity as originally planned, how m
 N058f · One crore, twenty-nine lakh, sixty thousand rupees. Straightforward maturity settlement: dollar amount times contracted forward rate.
 > 1 S: answer "₹1,29,60,000"
 
-N058g · Step two. To settle the maturing contract for the rollover, which interbank spot rate applies, and what is the cancellation rate to four decimal places? Remember, an exporter's forward sale is the bank's purchase contract, so you settle at T-T selling from the ask. Press eighty-six point one six, times one point zero zero one five, equals.
-> 1 S: Q2 keys "86.16 × 1.0015 =" · H: 8 s
+N058g · Step two. To settle the maturing contract before the rollover, which rate applies, and what is the cancellation rate to four decimal places?
+> 1 S: Q2 "which rate? cancellation rate?" · H: 8 s
 
-N058h · Ask rate eighty-six point one six, giving eighty-six point two eight nine two four, rounded to eighty-six point two eight nine two. Key that four-decimal figure in fresh.
-> 1 S: "86.28924 → 86.2892"
+N058h · T-T selling. Her forward sale is the bank's purchase, so the bank undoes it by selling, from the ask: eighty-six point one six, times one point zero zero one five, equals eighty-six point two eight nine two four. Rounded, eighty-six point two eight nine two. Key that four-decimal figure in fresh.
+> 1 S: "bank's purchase → undo by selling · 86.16 × 1.0015 = 86.28924 → 86.2892"
 
 N058i · Step three. What is the exchange difference per dollar, and who pays—the exporter or the bank? Press eighty-six point four zero, minus eighty-six point two eight nine two, equals.
 > 1 S: Q3 keys "86.40 − 86.2892 =" · H: 6 s
@@ -341,17 +342,17 @@ N058r · Question two, spot the NOT. Which of the following is NOT permitted und
 N058s · B. Under R-B-I's 10 October 2026 directions, a cancelled rupee forward contract cannot be rebooked with any bank.
 > 1 S: answer "B ✗: no rebooking since 10 Oct 2026"
 
-N058t · Question three, no options—type the exact rupee amount. An importer books a six-month forward purchase of eighty thousand dollars from the bank at eighty-seven point two five. How many rupees are payable at maturity? Press eighty thousand, times eighty-seven point two five, equals.
+N058t · Question three, no options—type the exact rupee amount. An importer books a six-month forward purchase of eighty thousand dollars from the bank at eighty-seven point two five. How many rupees are payable at maturity?
 > 1 S: Q3 keys "80000 × 87.25 =" · H: 6 s
 
 N058u · Sixty-nine lakh, eighty thousand rupees. Dollar amount times the contracted forward rate.
 > 1 S: answer "₹69,80,000"
 
-N058v · Question four, no options—four decimal places. An exporter cancels a forward sale on maturity when interbank spot is eighty-five point four zero, eighty-five point four six, and the bank's T-T selling margin is zero point two zero percent. What is the cancellation rate? Press eighty-five point four six, times one point zero zero two, equals.
-> 1 S: Q4 keys "85.46 × 1.002 =" · H: 8 s
+N058v · Question four, no options, four decimal places. An exporter cancels a forward sale on maturity when interbank spot is eighty-five point four zero, eighty-five point four six, and the bank's T-T margin is zero point two zero percent. What is the cancellation rate?
+> 1 S: Q4 "85.40 / 85.46 · margin 0.20% · exporter cancels → rate?" · H: 8 s
 
-N058w · Eighty-five point six three zero nine. Take the ask rate eighty-five point four six, add zero point two zero percent margin to get eighty-five point six three zero nine two, and round to four places.
-> 1 S: answer "85.6309"
+N058w · Eighty-five point six three zero nine. The bank undoes its purchase by selling: the ask, eighty-five point four six, times one point zero zero two, gives eighty-five point six three zero nine two.
+> 1 S: answer "85.46 × 1.002 = 85.63092 → 85.6309"
 
 N058x · Question five. In a forex swap arranged for early delivery of an export forward, the bank sells dollars at spot today and buys them back forward. What are those two legs called?
 > 1 S: Q5 swap "spot sale today · forward purchase later → names?" · H: 4 s
@@ -362,22 +363,22 @@ N058y · The first leg, or near leg, is the spot sale today; the second leg, als
 N058z · Question six. What two components make up a bank's counterparty credit exposure on an over-the-counter forex forward contract?
 > 1 S: Q6 "bank's exposure on an OTC forward = ? + ?" · H: 5 s
 
-R001 · Current replacement exposure plus potential future exposure.
+N201 · Current replacement exposure plus potential future exposure.
 > 1 S: answer "replacement cost + potential future exposure"
 
-R002 · Question seven. A customer books an option-period forward sale contract where the bank sells dollars at a forward premium for delivery any time in month three. Does the bank price the start of month three or the end of month three?
+N202 · Question seven. A customer books an option-period forward sale contract where the bank sells dollars at a forward premium for delivery any time in month three. Does the bank price the start of month three or the end of month three?
 > 1 S: Q7 "bank sells at premium · any time in month 3 → start or end?" · H: 5 s
 
-R003 · The end of month three. On a bank sale at a premium, the higher end-of-period rate is best for the bank.
+N203 · The end of month three. On a bank sale at a premium, the higher end-of-period rate is best for the bank.
 > 1 S: answer "end of month 3"
 
-R004 · Question eight, mini-case. An importer's sale contract for forty thousand dollars at eighty-six point five zero matures with no instructions. Two working days later, the bank cancels it automatically at a T-T buying rate of eighty-six point eight zero. Who gets the twelve-thousand-rupee difference?
+N204 · Question eight, mini-case. An importer's sale contract for forty thousand dollars at eighty-six point five zero matures with no instructions. Two working days later, the bank cancels it automatically at a T-T buying rate of eighty-six point eight zero. Who gets the twelve-thousand-rupee difference?
 > 1 S: Q8 "importer · $40,000 @ 86.50 · auto-cancel @ 86.80 · ₹12,000 → who?" · H: 6 s
 
-R005 · The bank keeps it. Thirty paise times forty thousand dollars is twelve thousand rupees—normally a gain for an importer when the cancellation rate exceeds the contract rate, but because he defaulted past maturity, the gain stays with the bank.
+N205 · The bank keeps it. Thirty paise times forty thousand dollars is twelve thousand rupees—normally a gain for an importer when the cancellation rate exceeds the contract rate, but because he defaulted past maturity, the gain stays with the bank.
 > 1 S: answer "the bank keeps it" [F12]
 
-R006 · That wraps our past-exam round. Now let's close the loop on our opening story.
+N206 · That wraps our past-exam round. Now let's close the loop on our opening story.
 > 1 N: back to the opening story
 
 ## Close

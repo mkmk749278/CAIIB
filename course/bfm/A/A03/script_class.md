@@ -1,5 +1,6 @@
 # A03 · "Four rates in two minutes" · CLASS EDITION (script c3, with cue sheet) · DRILL (N)
 
+- **pq1 (2026-12-14) LOCKED: past-question pass, batch 1** (owner: "cover all previous questions… tell traps, how the examiner asks, how it was asked earlier… case studies"): recalls `research/bfm/recalls/bank_mapped.csv` audited by Gemini (`gemini_edits_pastq1.md`), every edit checked by Claude (out-of-lesson additions dropped and their rows remapped, [FACT?] lines verified or dropped, round questions made new), past-exam mentions only for cycles in the rows, a today's-style case and a past-exam round; content review `course/bfm/_batches/review_pastq1.md` ADOPT WITH FIXES, 2 H / 13 M / 14 L, all fixed.
 - **Status**: **c5 locked (2026-12-12, batch 1)**: strict Gemini listen-and-adjust 7/6 → 9/9 (`gemini_edits_batch1.md`), every edit checked (give-aways and "real" removed, cues tidied); content review `course/bfm/_batches/review_batch1.md` 0 H / 1 M / 3 L, M and Ls fixed except L3 (N030 rewording, kept: it names quote and margin, the learner still builds the rate). Previous version kept as `script_class_c4.md`. Earlier: **c4 (2026-12-06, exam test v1)**: cue-only note on N021a's card: FEDAI Rule 5.8 leaves rounding of the rupee amount to bank policy; our sums use 4-decimal rates (F14; `c4_changes.md`); spoken lines unchanged. Earlier **c3 locked, 2026-11-21**: re-review `review_c2.md` ADOPT WITH FIXES (0 H, 1 M, 6 L), all applied; no further re-review needed. c2, 2026-11-21: all High and Medium findings of the three c1 reviews fixed (`review_ack_c1.md`). c1, 2026-11-21. Standard style, drill format: the time goes to sums (`course/spec/lesson_spec.md`).
 - **Plan**: `course/bfm/A/plans_A.md` §A03. Course order v4: A02 → **A03** → A04.
 - **Syllabus**: A1.6 (FEDAI merchant-rate rules), A1.7 (forex arithmetic).
@@ -153,7 +154,7 @@ N028 · Now, did anyone get one fourteen point eight five nine three? Then you a
 N029 · In the exam, both numbers may be in the options. The two-step answer is right, unless the question says the margin is on the market rate.
 > 1 B: underline "two steps"
 
-N029a · Remember the override rule too: if the customer already has a booked forward contract, that contract rate overrides the card rate in every case.
+N029a · Remember the override rule too: if the customer already has a booked forward contract, that booked rate applies, not the card.
 > 1 C: rule card "booked forward contract → contract rate beats the card"
 
 N029b · Watch the trap here: the examiner may give an extra rate you do not need—such as a spot bid when you are retiring an import bill—or plant both the one-step and two-step numbers in the options.
@@ -268,23 +269,23 @@ N053 · If you forgot to divide by a hundred, you got a crore-sized answer. Alwa
 N053a · Now let's work a full branch case study in today's exam style. Multi-question forex cases have come up in past exams in almost every cycle since February 2022. Today's cases rarely hand you the intermediate rate—you derive each one yourself and ignore distractor data.
 > 1 C: case card "today's style · derive every step"
 
-N053b · Here is the branch desk for the day. Interbank dollar is eighty-four point four zero zero zero, eighty-four point four four zero zero. The R-B-I repo rate is six point five zero percent. For clean T-T remittances, the branch applies a flat margin of twenty-five paise. For bills, the branch applies a T-T selling margin of point one zero percent, a bill selling margin of point one five percent on T-T selling, and a bill buying margin of point one five percent on the spot bid.
-> 1 S: desk "84.4000 / 84.4400 · repo 6.50% · TT flat 25 paise · TT sell 0.10% · bill sell 0.15% · bill buy 0.15%"
+N053b · Here is the branch desk for the day. Interbank dollar is eighty-four point four zero zero zero, eighty-four point four four zero zero. The case also gives the R-B-I repo rate, six percent. The branch's margins: T-T buying, point one zero percent off the bid; T-T selling, point one zero percent on the ask; bill selling, a further point one five percent on T-T selling; bill buying, point one five percent off the bid.
+> 1 S: desk "84.4000 / 84.4400 · repo 6.00% · TT buy −0.10% · TT sell +0.10% · bill sell +0.15% on TT sell · bill buy −0.15%"
 
-N053c · Notice that repo rate of six point five zero percent? Pure distractor data—ignore it completely.
+N053c · Notice that repo rate? Pure distractor data. Ignore it completely.
 > 1 B: strike "repo 6.50%: distractor"
 
 N053d · Case question one. An exporter receives an inward remittance of fifteen thousand dollars. Find the T-T buying rate and the rupees credited to the exporter's account. Press along.
 > 1 S: Q1 "$15,000 in → TT buying? ₹?" · H: 8 s
 
-N053e · Inward remittance means T-T buying, from the bid, with the flat twenty-five paise margin. Press eighty-four point four zero zero zero, minus point two five, equals eighty-four point one five zero zero. Now press fifteen thousand, times eighty-four point one five zero zero, equals twelve lakh, sixty-two thousand, two hundred fifty rupees.
-> 1 S: "84.4000 − 0.25 = 84.1500 × 15000 = ₹12,62,250"
+N053e · Inward remittance means T-T buying, from the bid, less point one zero percent. Press eighty-four point four zero zero zero, times point nine nine nine, equals eighty-four point three one five six. Now press fifteen thousand, times eighty-four point three one five six, equals twelve lakh, sixty-four thousand, seven hundred thirty-four rupees.
+> 1 S: "84.4000 × 0.999 = 84.3156 × 15000 = ₹12,64,734"
 
 N053f · Case question two—no options, key in the rate to four decimals. A corporate client remits twelve thousand dollars abroad for software licensing. Key in the T-T selling rate to four decimal places, and find the rupee debit.
 > 1 S: Q2 "$12,000 out → TT selling? ₹?" · H: 8 s
 
-N053g · Outward remittance means T-T selling, from the ask, with the flat twenty-five paise margin. Press eighty-four point four four zero zero, plus point two five, equals eighty-four point six nine zero zero. Now press twelve thousand, times eighty-four point six nine zero zero, equals ten lakh, sixteen thousand, two hundred eighty rupees.
-> 1 S: "84.4400 + 0.25 = 84.6900 × 12000 = ₹10,16,280"
+N053g · Outward remittance means T-T selling, from the ask, plus point one zero percent. Press eighty-four point four four zero zero, times one point zero zero one, equals eighty-four point five two four four four, which rounds to eighty-four point five two four four. Now press twelve thousand, times eighty-four point five two four four, equals ten lakh, fourteen thousand, two hundred ninety-two rupees and eighty paise.
+> 1 S: "84.4400 × 1.001 = 84.5244 × 12000 = ₹10,14,292.80"
 
 N053h · Case question three—again, no options. An importer retires a sight import bill of ten thousand dollars with no forward cover. Key in the bill selling rate to four decimals, and find the rupees debited.
 > 1 S: Q3 "import bill $10,000 → bill selling? ₹?" · H: 10 s
@@ -292,10 +293,10 @@ N053h · Case question three—again, no options. An importer retires a sight im
 N053i · Import bill without cover means bill selling, in two steps from the ask. Press eighty-four point four four zero zero, times one point zero zero one zero, equals eighty-four point five two four four four. Keep that full figure on your screen, and press times one point zero zero one five, equals eighty-four point six five one two two six six six. Rounded to four decimals, eighty-four point six five one two. If you added point two five percent in one step, you got eighty-four point six five one one—one digit off, and wrong in a typed box. Now multiply by the rounded rate: ten thousand, times eighty-four point six five one two, equals eight lakh, forty-six thousand, five hundred twelve rupees.
 > 1 S: "84.44 × 1.0010 = 84.52444 × 1.0015 = 84.6512" → "₹8,46,512" · 2 B: strike "84.6511 one-step ✗"
 
-N053j · Case question four. An export bill of eight thousand dollars bought earlier comes back unpaid before crystallisation. Using the branch's percentage T-T selling margin of point one zero percent, which rate applies, and how many rupees do you recover before interest and foreign bank charges?
+N053j · Case question four. An export bill of eight thousand dollars, bought earlier, comes back unpaid. Which rate applies, and how many rupees do you recover before interest and foreign bank charges?
 > 1 S: Q4 "export bill $8,000 unpaid → rate? ₹?" · H: 8 s
 
-N053k · Returned export bill means undo and flip—to T-T selling. Press eighty-four point four four zero zero, times one point zero zero one zero, equals eighty-four point five two four four four, which rounds to eighty-four point five two four four. Now press eight thousand, times eighty-four point five two four four, equals six lakh, seventy-six thousand, one hundred ninety-five rupees and twenty paise.
+N053k · Returned export bill means undo and flip, to T-T selling: the same eighty-four point five two four four you built for the remittance. Press eight thousand, times eighty-four point five two four four, equals six lakh, seventy-six thousand, one hundred ninety-five rupees and twenty paise.
 > 1 S: "flip → TT selling 84.5244 × 8000 = ₹6,76,195.20"
 
 N053l · Now, before we close, a quick past-exam round: six questions drawn from the patterns of past papers, in mixed exam forms. Calculators ready.

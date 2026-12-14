@@ -1,5 +1,6 @@
 # A02 · "Where the dollar actually sits" · CLASS EDITION (script c7.2, with cue sheet)
 
+- **pq1 (2026-12-14) LOCKED: past-question pass, batch 1** (owner: "cover all previous questions… tell traps, how the examiner asks, how it was asked earlier… case studies"): recalls `research/bfm/recalls/bank_mapped.csv` audited by Gemini (`gemini_edits_pastq1.md`), every edit checked by Claude (out-of-lesson additions dropped and their rows remapped, [FACT?] lines verified or dropped, round questions made new), past-exam mentions only for cycles in the rows, a today's-style case and a past-exam round; content review `course/bfm/_batches/review_pastq1.md` ADOPT WITH FIXES, 2 H / 13 M / 14 L, all fixed.
 - **c7.2 (2026-12-12) LOCKED**: content review `review_c7.md` ADOPT WITH FIXES (1 H / 4 M / 9 L), all fixed: H1 S-R-V-A "made for trade in rupees", not "only" (N061, N066; F20 any permitted transaction); M1 FEDAI exchange-loss compensation spoken again (N059); M2 a branch abroad opens its S-R-V-A with its own bank back home (N061); M3 MT103 "to the university, at its bank" (N032a); M4 investment card points to the NR Debt Directions 2026, list to re-check at the freeze; L1–L9 (reconcile card, "it should", "advise and confirm", FX deal confirmations, "from the Italian", "euro payment system", N034 card, closing pair reworded, header fragment). Gate: strict Gemini c7 9 / 8 / 9 / 9.
 - **c7.1 (2026-12-12)**: strict Gemini c7 PASS (9 / 8 / 9 / 9, `gemini_listener_c7.md`) polish: "First, R-T-G-S" (N041, no doubled "at home"), "Now compare the ordinary rupee Vostro" (N062b), "the university's bank" (N032a).
 - **c7 (2026-12-12)**: strict Gemini c6 (`gemini_listener_c6.md`: 7 / 6, FIX, 3 STOPS): SWIFT glossed at first use (N008a, "reimbursing" glossed too); shell bank defined where named (N020; FATF after, N021); the payment systems split: a recap and check after the four foreign ones, then "come home" (N040a–b), Indian recap names who runs vs who built (N043b); breather and bridge before the rupee trade (N059–N060); S-R-V-A vs ordinary Vostro said plainly, with "authorised bank" glossed (N061, N066); mirror account tied to reconciliation (N057); "ISO two zero zero two two"; "sent back abroad"; goodbye without "Go well"; stray hold after N048 removed, map hold 7 s. Old copy `script_class_c6.md`.
@@ -130,10 +131,10 @@ N027 · So the account is there in New York. Now, how does your bank tell New Yo
 > 1 S: chapter title "2 · Messages, not money" · H: 3 s
 
 N029 · SWIFT, the Society for Worldwide Interbank Financial Telecommunication, is a cooperative owned by its member financial institutions, incorporated in Belgium in 1973, with its head office in La Hulpe, Belgium. And here's the trap: SWIFT carries messages. It does not move money.
-> 1 C: card "SWIFT: members' cooperative, Belgium, since 1973" [F26]
+> 1 C: card "SWIFT: members' cooperative, La Hulpe, Belgium, since 1973" [F26] · 2 B: box "messages, NOT money"
 
 N029a · Watch out for one origin trap as well: when asked where SWIFT started or is headquartered, many candidates pick Basel, Switzerland, mixing up SWIFT with the Bank for International Settlements—keep them separate, because SWIFT is in Belgium, not Switzerland.
-> 1 B: box "messages, NOT money"  (moved from the question line: check)
+> 1 C: trap card "SWIFT: Belgium ✓ · Basel, Switzerland = BIS ✗" [F42]
 
 N030 · The money moves when the New York bank debits your Nostro, and credits the other bank. The message is the instruction.
 > 1 S: the envelope opens; New York ledger: Nostro debited, the payee's bank credited
@@ -144,8 +145,8 @@ N031 · Each message has a number. M-T one-oh-three, a customer's payment. M-T t
 N032 · For cross-border payments, the old M-T and ISO two zero zero two two coexistence ended in November 2025—so M-T one-oh-three moved to pacs dot zero zero eight, and M-T two-oh-two moved to pacs dot zero zero nine—though the M-T numbers still appear in exam questions.
 > 1 N: "payments: ISO 20022 only, since 22 Nov 2025 (end of MT coexistence) (MT103 → pacs.008 · MT202 → pacs.009)" [F27]
 
-N032b · For trade, M-T seven hundred sits in SWIFT's category seven messages: the issuing bank sends it to the advising bank to carry the full terms of a documentary credit, and any later change goes under M-T seven-oh-seven, never M-T seven hundred. SWIFT's full form and M-T seven hundred came up repeatedly across June 2023, December 2023, July 2024, and June 2026—often as statement one, two, three questions where the examiner slips in one false line claiming SWIFT settles the funds or that M-T seven hundred handles amendments.
-> 1 S: "MT700 issuing → advising: LC terms" · 2 S: "MT707 = amendment" · 3 C: chip "past exams: 2023 · 2024 · 2026"
+N032b · For trade, M-T seven hundred goes from the issuing bank to the advising bank with the full terms of the credit; a change goes as M-T seven-oh-seven. SWIFT's full form and M-T seven hundred have come up in past exams, in June 2023, December 2023 and June 2026, once as a statement one, two, three question.
+> 1 S: "MT700 issuing → advising: LC terms · MT707 = change" · 2 C: chip "past exams: Jun 2023 · Dec 2023 · Jun 2026"
 
 N032a · So, back to the father. His bank sends one payment message through SWIFT to its bank in New York, the kind the exam still calls an M-T one-oh-three: pay eighteen thousand dollars to the university, at its bank. The New York bank takes the money out of the Nostro, and pays the university's bank. That's all that happens. The dollars were in New York all along; only the balance changed hands.
 > 1 S: father's card "$18,000" → SWIFT envelope "MT103 (now pacs.008)" → New York ledger: Nostro −18,000, university's bank +18,000 [F10] [F27]
@@ -180,9 +181,6 @@ N040 · In Britain, CHAPS, run by the Bank of England: sterling, gross. In Europ
 N040c · One legacy name still pops up from older textbooks: R-T-G-S-plus, which was Germany's former hybrid euro real-time gross settlement system run by the Deutsche Bundesbank before Europe moved to TARGET2 and then to today's live platform, T-two, in March 2023.
 > 1 S: timeline "RTGSplus (Germany) → TARGET2 → T2, Mar 2023"
 
-N040d · In recent exams, payment-system traps are usually single-word swaps inside statement questions—calling CHAPS a net system, tying CHIPS to the Federal Reserve, or slipping "day-end net settlement" into an R-T-G-S statement.
-> 1 C: trap card "CHAPS net ✗ · CHIPS = Fed ✗ · RTGS day-end net ✗"
-
 N040a · Hold those four foreign systems for a moment. Fedwire: the Fed, gross. CHIPS: private, net. CHAPS: the Bank of England, gross. T-two: the euro system, gross. Quick check: which one is private, and net?
 > 1 C: four-box strip Fedwire · CHIPS · CHAPS · T2 (who · gross/net) [F28]–[F31] · H: 3 s
 
@@ -203,6 +201,9 @@ N043a · Now a trap. Who built R-T-G-S? I-D-R-B-T, the Institute for Development
 
 N043b · So, at home: R-B-I runs both R-T-G-S and N-E-F-T, S-F-M-S carries their messages, and I-D-R-B-T only built them.
 > 1 C: summary table "system · who runs it · gross/net · currency" (Fedwire · CHIPS · CHAPS · T2 · RTGS · NEFT) [F28]–[F33] · 2 C: trap strip "CHAPS net ✗ · gross ✓ (Bank of England RTGS)" [F30] · H: 2 s
+
+N040d · Payment-system traps are often one-word swaps inside a statement: calling CHAPS a net system, tying CHIPS to the Federal Reserve, or slipping day-end net settlement into an R-T-G-S statement.
+> 1 C: trap card "CHAPS net ✗ · CHIPS = Fed ✗ · RTGS day-end net ✗"
 
 N044 · One R-T-G-S rule to know. The receiving bank must credit the customer within thirty minutes. If it can't, it returns the money within one hour.
 > 1 B: box "credit within 30 min · else return within 1 hour (or by end of RTGS day, if earlier)" [F32]
@@ -245,12 +246,6 @@ N054 · With a bill bought, the bank pays the rupees today. But the dollars reac
 N055 · So the bill rate carries a wider margin, for the risk and work of paying first. And the days of waiting are charged as interest, separately. That's the answer to last class.
 > 1 B: box "bill rate: wider margin (pays first) · waiting days: interest (A12)" · 2 N: margin question ticked
 
-N055a · So whenever an inward remittance—or an export collection—has already been credited to your bank's Nostro account, your bank is buying foreign currency from the customer with zero waiting time, and the T-T Buying rate applies.
-> 1 S: Nostro already credited → "bank buys · TT buying"
-
-N055b · That exact inward-remittance rule came up in June 2025. Remember the direction trap: buy low, sell high—for an inward remittance, the bank buys dollars, so you pick the lower interbank buying quote and subtract the T-T margin; picking T-T Selling or adding the margin costs the mark, especially now that recent papers include option-less questions where you type a four-decimal rate without choices.
-> 1 C: chip "past exams: Jun 2025" · 2 B: underline "buy low: bid − margin"
-
 N056 · So time in the Nostro costs money. That's why R-B-I now pushes banks to pass inward money on fast. Under its rules on inward payments, in force since October twenty twenty-six, a bank must tell the customer as soon as the payment message arrives. If it comes after hours, at the start of the next business day.
 > 1 C: card "inward payment: tell the customer at once · after hours → start of next business day" [F16]
 
@@ -283,6 +278,9 @@ N059f · Step three: now connect the R-T-G-S rule. Your branch sends those thirt
 
 N059g · First derive the compensation rate: repo rate plus two percent gives six plus two, which is eight percent per annum. On your calculator, type three three six four six three two, press multiply, type eight, press percent, press multiply, type three, press divide, type three six five, press equals: two thousand two hundred twelve rupees and thirty-six paise, credited automatically without Mr. Rao asking.
 > 1 S: "6% + 2% = 8%" → keys "3364632 × 8 % × 3 ÷ 365 =" → "₹2,212.36"
+
+N055b · That inward-remittance rule has come up in past exams, in June 2025. The direction trap: the bank buys, so start from the lower buying quote and take the margin off.
+> 1 C: chip "past exams: Jun 2025" · 2 B: underline "bank buys: lower quote, margin off"
 
 N060 · That's the speed rule for dollars. Now a different idea. There's one more way to cut the waiting and the dollar risk: don't use dollars at all. Trade in rupees. For that there's a special account, the Special Rupee Vostro Account, S-R-V-A.
 > 1 S: a rupee symbol on a Vostro ledger, "SRVA" [F19]
@@ -335,7 +333,7 @@ N070 · CHAPS. Three. Who approves a new correspondent relationship first?
 > 1 N: "CHAPS ✓" · H: 3 s
 
 N071 · Senior management. The Board, after.
-> 1 N: "senior management, then Board ✓" · 2 M: map branch "Pipes and plumbing", node 1 empty · H: 5 s
+> 1 N: "senior management, then Board ✓" · H: 2 s
 
 N071a · Four. A bank in Frankfurt opens a rupee account with your branch in Mumbai. Your head office also keeps a euro account with that Frankfurt bank, and keeps a copy of it in its own books in Mumbai. Name both accounts.
 > 1 S: Q4 "Frankfurt's ₹ account with you · your copy of your € account" · H: 5 s
@@ -349,11 +347,11 @@ N071c · Five, a statement check on M-T seven hundred. Statement one: the issuin
 N071d · Only statement one. An amendment goes as M-T seven-oh-seven, and SWIFT carries messages, never money.
 > 1 S: answer "1 ✓ · 2 ✗ (MT707) · 3 ✗ (messages only)"
 
-N071e · Six, watch the word NOT. Which of these is NOT a member of the Asian Clearing Union: Iran, Myanmar, Maldives, or Afghanistan?
-> 1 S: Q6 "Iran · Myanmar · Maldives · Afghanistan", NOT boxed · H: 4 s
+N071e · Six, watch the word NOT. Which of these is NOT a member of the Asian Clearing Union: Iran, Myanmar, Maldives, or Thailand?
+> 1 S: Q6 "Iran · Myanmar · Maldives · Thailand", NOT boxed · H: 4 s
 
-N071f · Afghanistan. Iran, Myanmar and Maldives are all among its nine members.
-> 1 S: answer "Afghanistan ✗"
+N071f · Thailand. Iran, Myanmar and Maldives are all among its nine members.
+> 1 S: answer "Thailand ✗"
 
 N071g · Seven. Older questions name R-T-G-S-plus, a German euro settlement system. Which platform runs euro real-time gross settlement today?
 > 1 S: Q7 "RTGSplus → today?" · H: 4 s
