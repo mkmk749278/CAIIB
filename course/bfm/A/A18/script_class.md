@@ -57,6 +57,12 @@ N010 · Many think "one-eighty-two days" settles FEMA residency. Wrong. Two inte
 N011 · Going abroad under section two-v-one-A: leave for employment, business, or an uncertain period, and you become non-resident on Day one.
 > 1 N: "Leaving (job/business/uncertain) → NR Day 1" [F2]
 
+N011a · That uncertain-period limb also covers Indian students going abroad to study: under FEMA, they are non-resident from the day they leave.
+> 1 C: card "student going abroad to study → non-resident from day one (FEMA)" [A17 F, Circ. 45 of 2003]
+
+N011b · December twenty twenty-six set a case on exactly this: a son working in the U-S and a daughter going there to study.
+> 1 C: past-exam tag "Dec 2026 · son working in US, daughter studying there"
+
 N012 · Returning to India under section two-v-one-B: come back for employment, business, or an uncertain period, and you become resident on Day one.
 > 1 N: "Returning (job/business/uncertain) → Resident Day 1" [F3]
 
@@ -99,6 +105,12 @@ N023 · Unlike FEMA, Income-tax ignores intention and counts current tax-year ph
 N024 · Test A: one-eighty-two days in that tax year. Test B: sixty days plus three-sixty-five days in four preceding tax years.
 > 1 N: "s. 6(2)(b): ≥60d + ≥365d in 4 prior yrs" [F6]
 
+N024a · Watch how newer papers frame it: not a straight definition, but "Test A or Test B" against "both A and B". Meeting either one makes you resident.
+> 1 C: trap card "'both A and B' ✗ · either test ✓" [F6]
+
+N024b · And don't mix the two doors. FEMA counts more than one-eighty-two days in the preceding financial year. Income-tax counts one-eighty-two days or more in the current tax year.
+> 1 S: two doors "FEMA: > 182 days, preceding FY" | "Income-tax: ≥ 182 days, current tax year" [F6]
+
 N025 · Two exceptions drop the sixty-day test, leaving only one-eighty-two days: an Indian citizen leaving for employment or Indian ship crew, section six-three.
 > 1 N: "s. 6(3): leaving for job / ship crew → 182d only" [F7]
 
@@ -111,6 +123,15 @@ N027 · If that visitor has non-foreign income above fifteen lakh, one-twenty da
 N028 · Meet Deemed Resident, section six-seven — formerly six-one-A: Indian citizen, Indian income above fifteen lakh, not liable to tax elsewhere.
 > 1 C: names-first card "Deemed Resident (s. 6(7)): Indian citizen · >₹15L · stateless tax · 0 days!" [F9]
 
+N028a · One carve-out, section six-eight: a person already resident under the normal tests is not called deemed resident.
+> 1 C: card "s. 6(8): already resident → not deemed resident" [F9]
+
+N028b · Deemed Resident came up again and again in June twenty twenty-five.
+> 1 C: past-exam tag "Jun 2025 · Deemed Resident"
+
+N028c · The examiner now splits the income: Indian rent, profit from a business controlled in India, and a foreign salary. You add only the Indian streams yourself, and compare with fifteen lakh.
+> 1 B: write "Indian rent + India-controlled business profit (+) · foreign salary (−) → compare with ₹15 lakh" [F9, F11]
+
 N029 · Zero days in India required! And remember the trap: never cite the repealed nineteen-sixty-one section numbers — cite six-two, six-five, six-seven, and six-thirteen.
 > 1 C: trap card "OLD 1961: s. 6(1), 6(1A), 6(6)" vs "NEW 2025: s. 6(2)-(5), 6(7), 6(13)" [F6, F9, F10] · H: 3 s
 
@@ -119,6 +140,12 @@ N030 · Next: R-N-O-R, section six-thirteen. Four ways in: non-resident nine of 
 
 N031 · Ways three and four: a high-income visitor staying one-twenty to one-eighty-one days under six-five, OR a Deemed Resident under six-seven. Both are automatically R-N-O-R!
 > 1 B: underline "120–181d visitor & Deemed Resident = RNOR" [F10]
+
+N031a · R-N-O-R conditions came up in December twenty twenty-four and June twenty twenty-five.
+> 1 C: past-exam tag "Dec 2024 · Jun 2025 · RNOR"
+
+N031b · Two favourite traps in NOT or EXCEPT questions. "Stayed outside India more than one-eighty-two days" is not an R-N-O-R condition at all. And "seven-twenty-nine days or less" is often written as "less than seven hundred and thirty days": the same thing.
+> 1 C: trap card "'outside India > 182 days': not an RNOR condition ✗ · '≤ 729 days' = 'less than 730 days'" [F10]
 
 N032 · Why does R-N-O-R matter? Under section five, an R-O-R pays tax on global income; an N-R pays only on Indian income.
 > 1 N: "s. 5: ROR = global · NR = Indian only" [F11]
@@ -152,6 +179,9 @@ N040 · Now loans to N-R-Is. But first: how many days in seven preceding years k
 
 N041 · Seven-twenty-nine days or less. Loans against N-R-E and F-C-N-R-B in India carry no regulatory ceiling, covering fund and non-fund facilities with usual margin.
 > 1 N: "≤729d ✓" · 2 N: "Loans vs NRE/FCNR(B): no cap · usual margin · FB & NFB" [F12]
+
+N041a · Loans against F-C-N-R-B deposits, overdrafts included, were asked in December twenty twenty-three.
+> 1 C: past-exam tag "Dec 2023 · loans and overdrafts against FCNR(B)"
 
 N042 · Two deposit-lien bars: never mark a lien on N-R-E savings deposits, and never lend against term deposits held at another bank.
 > 1 N: "No lien on NRE SB · no loan vs other bank's TD" [F12]
@@ -290,11 +320,68 @@ N071 · Question five: Vikram takes an eighty-lakh-flat housing loan while N-R-I
 N072 · Yes — rent from the acquired property is an expressly permitted repayment source, up to his sixty-lakh maximum loan at seventy-five percent L-T-V.
 > 1 N: "Q5: Yes, rent permitted · max ₹60L (75% LTV) ✓" [F18, F20, F23]
 
+N072a · Now a second branch case, in today's style, where you work out every figure yourself.
+> 1 S: case board "South Bank · second case"
+
+N072b · Meet Mrs Farida, an Indian citizen living in Dubai, with no days in India this tax year and no tax to pay anywhere else. She earns nine point five lakh rent from a Bengaluru house, eleven point five lakh profit from a consulting firm controlled from India, and forty-five lakh salary in Dubai.
+> 1 B: write "Mrs Farida · Dubai · 0 days · rent ₹9.5 L · India-controlled consulting ₹11.5 L · Dubai salary ₹45 L"
+
+N072c · Step one. What is her Indian-source income, her Income-tax status, and the income India taxes?
+> 1 N: "Step 1: Indian income? status? taxed?" · H: 6 s
+
+N072d · Nine point five plus eleven point five: twenty-one lakh. Above fifteen lakh, and she isn't resident under the normal tests, so she is a Deemed Resident under section six-seven, and so R-N-O-R. India taxes the twenty-one lakh; the Dubai salary stays outside.
+> 1 S: keys "9.5 + 11.5 = 21" · 2 N: "₹21 L > ₹15 L → Deemed Resident → RNOR ✓ · Dubai salary out" [F9, F10, F11]
+
+N072e · Step two. Her brother Rahul, an Indian citizen working in Singapore, visits India for forty-five days, then fifty, then forty, all in this tax year. In the four years before, he spent ninety-five, one hundred and ten, eighty-five and one hundred and five days here. His Indian income is seventeen point five lakh. His status?
+> 1 N: "Step 2: Rahul · 45 + 50 + 40 days · prior 95, 110, 85, 105 · ₹17.5 L" · H: 8 s
+
+N072f · This year: forty-five plus fifty plus forty, one hundred and thirty-five days. Four years before: ninety-five plus one-ten plus eighty-five plus one-oh-five, three hundred and ninety-five. His Indian income is above fifteen lakh, so the one-twenty-day test applies, and he meets it: resident. And with under one-eighty-two days, he is R-N-O-R.
+> 1 S: keys "45 + 50 + 40 = 135 · 95 + 110 + 85 + 105 = 395" · 2 N: "120-day test met → resident · < 182 → RNOR ✓" [F8, F10]
+
+N072g · Step three. Mrs Farida buys a Bengaluru flat for sixty-eight lakh, plus four point seven six lakh stamp duty and registration. At South Bank's lending desk: the largest housing loan, the margin, and her total cash outlay?
+> 1 N: "Step 3: flat ₹68 L + ₹4.76 L stamp duty" · H: 8 s
+
+N072h · Stamp duty stays out. Sixty-eight lakh is in the eighty per cent slab: sixty-eight times eighty per cent, fifty-four point four lakh. Margin: sixty-eight minus fifty-four point four, thirteen point six lakh. Add the stamp duty she pays herself: eighteen point three six lakh in cash.
+> 1 S: keys "68 × 80 % = 54.4 · 68 − 54.4 = 13.6 · 13.6 + 4.76 = 18.36" · 2 N: "loan ₹54.4 L · margin ₹13.6 L · cash ₹18.36 L ✓" [F18]
+
+N072i · Step four. She pays her share and the E-M-Is from her N-R-E account, and later sells this, her first flat. Can the sale money go abroad, and is there a ten-year lock-in?
+> 1 N: "Step 4: repatriate the sale? lock-in?" · H: 5 s
+
+N072j · Yes, up to the foreign exchange she paid, E-M-Is from N-R-E included, for up to two homes. And no lock-in.
+> 1 N: "yes, up to forex paid (NRE EMIs count) · up to 2 homes · no lock-in ✓" [F27]
+
 
 ## Close
 
 N073 · Back to our opening question: Vikram is resident under FEMA on one November, not automatically under Income-tax, so his N-R-E converts immediately.
 > 1 S: opening button resolves: "Resident under FEMA only ✓" [F3, F22]
+
+N073a · Before the mixed check, a past-exam round of four.
+> 1 S: past-exam round board "four questions"
+
+N073b · One, a mini-case. Priya, an Indian citizen, leaves for Munich on a two-year scholarship for her master's. Her status under FEMA the day she leaves?
+> 1 N: "Q1 · student to Munich" · H: 4 s
+
+N073c · Non-resident. A student going abroad to study is non-resident from the day of departure.
+> 1 N: "non-resident from day one ✓"
+
+N073d · Two. An Indian working in Dubai comes back for good to take up a job in Chennai. Under FEMA, from when is he resident?
+> 1 N: "Q2 · back for a job in Chennai" · H: 4 s
+
+N073e · From the day he arrives. Coming back for a job makes him resident on day one, whatever his days last year.
+> 1 N: "resident on arrival ✓" [F, s. 2(v)(i)(B)]
+
+N073f · Three, a mini-case. Rohan, an Indian citizen, stays one hundred and ninety-five days in India this tax year. He was non-resident in nine of the last ten years, but spent seven hundred and eighty days here in the last seven. R-O-R, R-N-O-R, or non-resident?
+> 1 N: "Q3 · Rohan · 195 days · NR 9 of 10 · 780 days" · H: 5 s
+
+N073g · R-N-O-R. The ways in are joined by OR: nine of ten years non-resident is enough, even though seven-eighty is above seven-twenty-nine.
+> 1 N: "RNOR ✓ (OR, not AND)" [F10]
+
+N073h · Four, a statement check. One: there is no regulatory ceiling on loans in India against F-C-N-R-B deposits. Two: a bank's branch abroad may lend there against an N-R-O deposit in Mumbai. Three: rent from the flat bought may repay an N-R-I housing loan. Which hold true?
+> 1 N: "Q4 · statements 1, 2, 3" · H: 5 s
+
+N073i · One and three. Loans abroad are allowed against N-R-E and F-C-N-R-B deposits, never against N-R-O.
+> 1 N: "1 and 3 ✓ · NRO: no loans abroad" [F17, F20]
 
 N074 · Mixed check. One: under Income-tax Act twenty twenty-five, which section defines R-N-O-R?
 > 1 S: mixed-check card · H: 4 s
