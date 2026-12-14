@@ -447,6 +447,13 @@ def apply(lid, name):
                     used.add(nid)
                     idx[nid] = -1
                     break
+            else:  # 26 letters used up after one line: continue as R-ids (voice tools accept N, M and R)
+                k = 1
+                while f"R{k:03d}" in used:
+                    k += 1
+                nid = f"R{k:03d}"
+                used.add(nid)
+                idx[nid] = -1
             if moved:
                 cue = "> " + " · ".join(f"{n} {x}" for n, x in enumerate(moved, 1)) + "  (moved from the question line: check)"
                 moved = []

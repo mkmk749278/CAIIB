@@ -30,6 +30,9 @@ N001 · [warmly] Good to see you, everyone. Today, plans change, and we find out
 N002 · First, last class's homework. A bank sale at a discount, delivery in the second month. Which date? The first date, the bank's best. Eighty-five point four two, before the margin.
 > 1 N: "sale + discount → first date · 85.62 − 0.20 = 85.42 ✓" · H: 3 s after "Which date?"
 
+N002a · Remember the full rule for an option delivery period: the bank always prices the date that is best for the bank. When the bank buys at a premium or sells at a discount, it uses the start of the option period; when it buys at a discount or sells at a premium, it uses the end.
+> 1 S: 2×2 grid "buy/sell × premium/discount → start or end"
+
 N003 · Forex sums came in all seven exam cycles we studied. And one recent paper asked straight out: at which rate is a forward contract cancelled?
 > 1 N: "forex: 7 of 7 cycles · Dec 2025: cancellation rate" [importance_map A-FXNUM; fullpaper Q40]
 
@@ -55,6 +58,12 @@ N008 · Here's the picture. Cancelling is doing the opposite deal, at today's ra
 
 N009 · A contract where the bank buys dollars is a purchase contract. Our exporter sold the bank dollars, so for the bank, hers is a purchase contract.
 > 1 C: card "customer sells USD → bank's purchase contract · customer buys USD → bank's sale contract"
+
+N009b · Pause on that wording, because exams love to twist it: when a question says an exporter booked a forward sale, that is the bank's purchase contract; and when an importer books a forward purchase, that is the bank's sale contract.
+> 1 S: "exporter's forward sale = bank's purchase" · "importer's forward purchase = bank's sale"
+
+N009c · On a normal maturity with no changes, settlement is simple: multiply the dollar amount by the contracted forward rate. An importer paying one lakh dollars at eighty-seven point five five pays eighty-seven lakh, fifty-five thousand rupees.
+> 1 S: "1,00,000 × 87.55 = ₹87,55,000"
 
 N009a · To cancel a purchase contract, the bank sells the dollars back. At its T-T selling rate.
 > 1 C: card "purchase contract → cancelled at TT selling" [F8]
@@ -86,6 +95,9 @@ N015b · Forty-five thousand, three hundred seventy rupees.
 N015a · Why him? He must buy the dollars back dearer than he sold them. So the rule. Purchase contract: cancellation rate above the contract rate, the customer pays. Below it, the bank pays him.
 > 1 C: card "purchase contract: cancel rate > contract → customer pays · < contract → bank pays" [F7, F16]
 
+N015c · Questions on picking the opposite T-T rate and working out the cancellation amount came up in June 2023, December 2025, and June 2026.
+> 1 C: chip "past exams: Jun 2023 · Dec 2025 · Jun 2026"
+
 N016 · Your turn. An importer's sale contract, fifty thousand dollars at eighty-six point two zero. Cancelled on maturity. Spot eighty-five point eight zero, eighty-five point eight two. T-T buying margin, point zero eight percent. Pause.
 > 1 S: card "sale contract USD 50,000 @ 86.20 · spot 85.80 / 85.82 · TT buying −0.08%" (illustrative) · H: 20 s
 
@@ -97,6 +109,9 @@ N017a · A sale contract is the mirror. Cancellation rate below the contract rat
 
 N018 · Many of you will use T-T selling here, because he bought dollars. That's the trap. The bank cancels by buying back. T-T buying.
 > 1 C: trap card "sale contract at TT selling 85.9230 ✗ · at TT buying 85.7314 ✓" [F8]
+
+N018a · Notice how the examiner sets this up now compared to earlier papers. Earlier exams often asked the opposite-rate rule as a quick one-liner; recent papers wrap it inside a multi-step export-cancellation sum, call it an exporter's forward sale to bait you into picking the buying rate, and even print a one-month forward premium as a distractor when the cancellation is on maturity. And with fifteen to twenty typed-answer questions now appearing without options, you must compute the four-decimal rate cleanly without leaning on choices.
+> 1 S: then "one-liner" → now "multi-step case · 'forward sale' bait · distractor premium · typed answers"
 
 N019 · And before maturity? The same opposite deal. Today's rate for the maturity date is the forward T-T rate.
 > 1 C: card "cancelled before maturity → forward TT rate" [F8] · 2 N: "e.g. 1 month left: (86.40 + 0.20) × 1.0012 = 86.7039"
@@ -127,6 +142,12 @@ N026 · Here's the problem. When the bank bought her dollars forward, it sold th
 N027 · But her dollars came today. So the bank does a swap. It sells today's dollars at spot, and buys dollars forward, to meet its market sale on the original date.
 > 1 S: two arrows "sell spot today → buy forward for the original date" [F2] · 2 B: box "swap"
 
+N027a · Know the names of those two sides of a forex swap. The spot deal today is the first leg, or near leg; the opposite forward deal on the original maturity date is the second leg, also called the far leg or forward leg.
+> 1 S: swap bar "first / near leg: spot" → "second / far / forward leg: original date"
+
+N027b · Questions asking you to name the first leg, the second leg and the forward leg of a swap have come up in past exams, in December 2026.
+> 1 C: chip "past exams: Dec 2026"
+
 N028 · With the dollar at a premium, buying forward costs more than selling spot. That gap is the swap cost. The customer pays it, even if the bank does no actual swap.
 > 1 C: card "swap cost: recovered in all cases, even if no actual swap is done" [F3]
 
@@ -135,6 +156,9 @@ N029 · Press along. Interbank spot, eighty-five point seven zero, eighty-five p
 
 N030 · In the market, the bank sells at the bid, eighty-five point seven zero. It buys forward at the ask: eighty-five point seven two plus point three nine. Eighty-six point one one.
 > 1 B: boxes "sell spot 85.70 (bid)" · "buy 2m forward 86.11 (ask)"
+
+N030a · Notice the basic formula we just used: forward exchange rate equals spot rate plus forward premium, or spot rate minus forward discount when the dollar is at a discount.
+> 1 C: rule card "forward = spot + premium · spot − discount"
 
 N031 · Eighty-six point one one, minus eighty-five point seven, times a lakh, equals.
 > 1 S: keys 85.72 + 0.39 = − 85.70 = × 100000 = · H: 6 s
@@ -201,6 +225,9 @@ N044 · What's still allowed? A rollover, done on the maturity date itself. He m
 N045 · So F-E-D-A-I's method is still how a rollover is priced, and exams ask it. What's gone is cancelling, then booking again, with any bank.
 > 1 C: card "FEDAI 6.3 method = rollover pricing ✓ · rebook after cancelling ✗ (any AD, since 10 Oct 2026)" · H: 3 s
 
+N045a · A December 2025 paper asked students to calculate a one-month rebooking rate after cancelling a forward contract—that was before the 10 October 2026 rule change. Today, an option allowing rebooking after cancellation is a trap; the same forward-rate arithmetic applies only to a rollover done on maturity.
+> 1 C: trap card "rebook after cancelling ✗ (since 10 Oct 2026) · rollover on maturity ✓" [F6] · 2 N: "Dec 2025 paper: old rule"
+
 N046 · Same circular, one more number. A customer can fix a forward rate without showing papers for the real trade behind it. That's hedging without proving the underlying.
 > 1 N: "hedge = fix a rate · underlying = the real trade behind it"
 
@@ -210,8 +237,14 @@ N046a · The limit was a hundred million dollars. Now, how much?
 N047 · Five million dollars, across all banks. And the bank takes an undertaking that the same exposure isn't hedged elsewhere.
 > 1 C: card "USD 5 million (all ADs together) · undertaking: not hedged with another AD" [F14] · 2 N: "some study material still prints 100 million: old" · 3 C: trap card "hedge on past performance ✗ · a separate USD 100,000 forward route for individuals ✗ (old; replaced from 1 Sep 2020) · today: hedge a real exposure, or up to USD 5 m without proving it ✓" [F18]
 
+N047b · The same five-million-dollar limit applies to exchange-traded currency derivatives, across all exchanges. And watch two old textbook figures the examiner still plants: a hundred million dollars without proving the exposure, and the pre-2020 past-performance route, with its separate one-lakh-dollar route for individuals. Both were replaced.
+> 1 C: trap card "USD 100 m without proof ✗ → USD 5 m · past-performance / USD 1 lakh route ✗ (2020)" [F14]
+
 N047a · And why book forwards at all? To cover transaction exposure: a known payment in dollars, on a known date.
 > 1 C: card "three kinds of currency exposure: transaction (a known payment on a known date) → a forward hedges this ✓ · translation (foreign accounts restated in rupees) · economic / operating (future earnings and competitiveness) · in full: C07" [F17]
+
+N047c · And what credit risk does the bank itself carry on an over-the-counter forward contract? Counterparty credit exposure, which has two parts: current replacement exposure—the cost of replacing the contract at today's rate if the customer defaults right now—plus potential future exposure, the extra loss if exchange rates move further before maturity.
+> 1 S: "counterparty exposure = replacement cost today + potential future exposure"
 
 N048 · One line for later. For some contracts, the bank now keeps twenty percent of the rupee value in cash with R-B-I. We'll work that later, in the derivatives rulebook class.
 > 1 N: "FERR: 20% of notional, cash with RBI · users buying foreign currency to hedge current-account exposures: any size for contracts after 3 Dec 2026, MSEs exempt (A.P. (DIR) 30); above USD 2 m only for contracts 10 Oct – 3 Dec 2026 (C09b)" [F15]
@@ -250,6 +283,102 @@ N057a · One question on silence. No instructions after maturity. Within how man
 
 N058 · Three working days. The cost of silence: the bank cancels, you pay the loss, and you don't get the gain.
 > 1 N: "3 working days ✓" · 2 S: finished parts dim to grey
+
+N058a · Watch the two favourite examiner traps on automatic cancellation: the window is within three working business days after maturity—not on the maturity date itself and not fifteen days later—and even if the market moved in the customer's favour, a defaulting customer gets no gain unless the bank is satisfied the delay was beyond his control.
+> 1 C: trap card "auto-cancel: within 3 working days after maturity · not on the date · not 15 days · gain kept by the bank" [F11, F12]
+
+N058b · Full case studies on forward contracts have come up repeatedly, including in December 2023, December 2024, and December 2025. Let's work one together in today's multi-step style, where you derive each figure yourself.
+> 1 C: chip "past exams: Dec 2023 · Dec 2024 · Dec 2025"
+
+N058c · Picture a textile exporter in Surat who booked a three-month forward sale with your branch for one lakh fifty thousand dollars at eighty-six point four zero. On the maturity date, her overseas buyer delays shipment by a month, so she requests a one-month rollover on maturity—remember, rollover on maturity is allowed, whereas cancelling and rebooking is barred after 10 October 2026.
+> 1 C: case "Surat exporter · forward sale $1,50,000 @ 86.40 · rollover 1 month on maturity"
+
+N058d · Here is your branch desk's market data on maturity. Interbank spot is eighty-six point one zero, eighty-six point one six. One-month forward premium is zero point two zero, zero point two four. Your bank's T-T selling margin is zero point one five percent, and T-T buying margin is zero point one zero percent.
+> 1 S: desk "spot 86.10 / 86.16 · 1M 0.20 / 0.24 · TT sell 0.15% · TT buy 0.10%"
+
+N058e · Step one. If she had delivered on maturity as originally planned, how many rupees would she have received? Press one lakh fifty thousand, times eighty-six point four zero, equals.
+> 1 S: Q1 keys "150000 × 86.40 =" · H: 6 s
+
+N058f · One crore, twenty-nine lakh, sixty thousand rupees. Straightforward maturity settlement: dollar amount times contracted forward rate.
+> 1 S: answer "₹1,29,60,000"
+
+N058g · Step two. To settle the maturing contract for the rollover, which interbank spot rate applies, and what is the cancellation rate to four decimal places? Remember, an exporter's forward sale is the bank's purchase contract, so you settle at T-T selling from the ask. Press eighty-six point one six, times one point zero zero one five, equals.
+> 1 S: Q2 keys "86.16 × 1.0015 =" · H: 8 s
+
+N058h · Ask rate eighty-six point one six, giving eighty-six point two eight nine two four, rounded to eighty-six point two eight nine two. Key that four-decimal figure in fresh.
+> 1 S: "86.28924 → 86.2892"
+
+N058i · Step three. What is the exchange difference per dollar, and who pays—the exporter or the bank? Press eighty-six point four zero, minus eighty-six point two eight nine two, equals.
+> 1 S: Q3 keys "86.40 − 86.2892 =" · H: 6 s
+
+N058j · Zero point one one zero eight rupees per dollar, and the bank pays the exporter. Because the T-T selling cancellation rate of eighty-six point two eight nine two is below her contract rate of eighty-six point four zero, she has a gain—and since she requested the rollover on maturity, she gets that gain.
+> 1 S: "0.1108 per $ · bank pays her"
+
+N058k · Step four. What is the total rupee gain your branch pays her on this settlement? Press zero point one one zero eight, times one lakh fifty thousand, equals.
+> 1 S: Q4 keys "0.1108 × 150000 =" · H: 6 s
+
+N058l · Sixteen thousand, six hundred twenty rupees.
+> 1 S: answer "₹16,620"
+
+N058m · Step five. Now price her new one-month forward purchase contract for the rollover, to four decimal places. The bank is buying dollars one month forward, so take the spot bid, add the one-month bid premium, and deduct the zero point one zero percent T-T buying margin. Press eighty-six point one zero, plus zero point two zero, equals eighty-six point three zero; then times zero point nine nine nine, equals.
+> 1 S: Q5 "86.10 + 0.20 = 86.30 × 0.999 =" · H: 8 s
+
+N058n · Eighty-six point two one three seven. Notice how every single step fed the next, with no intermediate figures handed to you.
+> 1 S: answer "86.2137"
+
+N058o · Now let's run an eight-question past-exam round in mixed exam formats. Keep your calculator handy.
+> 1 C: card "past-exam round · 8 questions"
+
+N058p · Question one, statement check. Statement one: when an exporter cancels his forward sale, the bank undoes its purchase at its T-T selling rate. Statement two: if a forward contract is cancelled before maturity, the bank applies the appropriate forward T-T rate. Statement three: on automatic cancellation after maturity, any exchange gain must be passed to the customer. Which statements are correct?
+> 1 S: Q1 statements 1–3 · H: 6 s
+
+N058q · Statements one and two only. Statement three is wrong because after maturity, a defaulting customer is not entitled to an exchange gain unless the bank records that the delay was beyond the customer's control.
+> 1 S: answer "1 ✓ 2 ✓ 3 ✗"
+
+N058r · Question two, spot the NOT. Which of the following is NOT permitted under current R-B-I and F-E-D-A-I rules? A: rolling over a rupee forward contract on its maturity date at the current rate. B: rebooking a cancelled rupee forward contract with another bank the next day. C: recovering a cancellation loss in uniform quarterly instalments up to original maturity. D: hedging up to five million dollars across all banks without submitting underlying documents.
+> 1 S: Q2 options A–D, NOT boxed · H: 6 s
+
+N058s · B. Under R-B-I's 10 October 2026 directions, a cancelled rupee forward contract cannot be rebooked with any bank.
+> 1 S: answer "B ✗: no rebooking since 10 Oct 2026"
+
+N058t · Question three, no options—type the exact rupee amount. An importer books a six-month forward purchase of eighty thousand dollars from the bank at eighty-seven point two five. How many rupees are payable at maturity? Press eighty thousand, times eighty-seven point two five, equals.
+> 1 S: Q3 keys "80000 × 87.25 =" · H: 6 s
+
+N058u · Sixty-nine lakh, eighty thousand rupees. Dollar amount times the contracted forward rate.
+> 1 S: answer "₹69,80,000"
+
+N058v · Question four, no options—four decimal places. An exporter cancels a forward sale on maturity when interbank spot is eighty-five point four zero, eighty-five point four six, and the bank's T-T selling margin is zero point two zero percent. What is the cancellation rate? Press eighty-five point four six, times one point zero zero two, equals.
+> 1 S: Q4 keys "85.46 × 1.002 =" · H: 8 s
+
+N058w · Eighty-five point six three zero nine. Take the ask rate eighty-five point four six, add zero point two zero percent margin to get eighty-five point six three zero nine two, and round to four places.
+> 1 S: answer "85.6309"
+
+N058x · Question five. In a forex swap arranged for early delivery of an export forward, the bank sells dollars at spot today and buys them back forward. What are those two legs called?
+> 1 S: Q5 swap "spot sale today · forward purchase later → names?" · H: 4 s
+
+N058y · The first leg, or near leg, is the spot sale today; the second leg, also called the far leg or forward leg, is the forward purchase.
+> 1 S: answer "first / near leg · second / far / forward leg"
+
+N058z · Question six. What two components make up a bank's counterparty credit exposure on an over-the-counter forex forward contract?
+> 1 S: Q6 "bank's exposure on an OTC forward = ? + ?" · H: 5 s
+
+R001 · Current replacement exposure plus potential future exposure.
+> 1 S: answer "replacement cost + potential future exposure"
+
+R002 · Question seven. A customer books an option-period forward sale contract where the bank sells dollars at a forward premium for delivery any time in month three. Does the bank price the start of month three or the end of month three?
+> 1 S: Q7 "bank sells at premium · any time in month 3 → start or end?" · H: 5 s
+
+R003 · The end of month three. On a bank sale at a premium, the higher end-of-period rate is best for the bank.
+> 1 S: answer "end of month 3"
+
+R004 · Question eight, mini-case. An importer's sale contract for forty thousand dollars at eighty-six point five zero matures with no instructions. Two working days later, the bank cancels it automatically at a T-T buying rate of eighty-six point eight zero. Who gets the twelve-thousand-rupee difference?
+> 1 S: Q8 "importer · $40,000 @ 86.50 · auto-cancel @ 86.80 · ₹12,000 → who?" · H: 6 s
+
+R005 · The bank keeps it. Thirty paise times forty thousand dollars is twelve thousand rupees—normally a gain for an importer when the cancellation rate exceeds the contract rate, but because he defaulted past maturity, the gain stays with the bank.
+> 1 S: answer "the bank keeps it" [F12]
+
+R006 · That wraps our past-exam round. Now let's close the loop on our opening story.
+> 1 N: back to the opening story
 
 ## Close
 
