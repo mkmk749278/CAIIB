@@ -1,423 +1,463 @@
-# D07 · "Profit planning, risk aggregation, and capital allocation" · CLASS EDITION (script c1, with cue sheet)
-* Status: c1, 2026-11-24 (drafted, linted, and self-checked against teaching_method.md §7, lesson_spec.md, greetings.md, module_D.md §D07, and D07_fact_sheet; ready for independent audit).
-* Plan: course/bfm/D/plans_D.md §D07 (v3 depth pass; all 7 depth/D additions covered). Course order v4: D06b → D07 → D07b.
-* Syllabus: D6.1 (profit planning), D6.2 (risk aggregation and capital allocation), D6.3 concept half (economic vs regulatory capital).
-* Facts: D07_fact_sheet, rows cited as [F1]–[F32]. Sums: D07_numericals (verified two independent ways in Python Decimal). Practice: D07_practice.
-* Rule version (opening card): "Banking Regulation Act, 1949 (s. 29, s. 17(1)) · RBI Commercial Banks – Financial Statements Directions, 2025 (Updated 1 Jul 2026) · RBI Commercial Banks – Prudential Norms on Capital Adequacy Directions, 2025 (Updated 9 Jan 2026) · RBI Small Finance Banks – Licensing Guidelines, 2025 (Updated 10 Jan 2026) & PSL Circular (20 Jun 2025) · RBI Payments Banks Licensing Guidelines (2014, balance cap updated 8 Apr 2021) · NaBFID Act, 2021 & RBI AIFI Capital Adequacy Directions, 2025 (Updated 7 Oct 2026) · BCBS Explanatory Note (2005), CAD10 (Jan 2026) & SRP30 · as at 31 December 2026".
-* Greeting / goodbye (new, verified unused in greetings.md and C08): greeting "Hello everyone, good to have you with me. Keep your notebook and basic calculator handy, because today we connect profit with risk."; goodbye "That is profit planning and economic capital mapped out. Close the notebook, get some rest, and I will see you next class."
-* Story: Two regional heads report the same ₹40 crore annual profit (illustrative). One earned steady interest and fee income; the other booked a one-time treasury gain during a falling-rate year. Two officers at head office debate which profit belongs in next year's plan. All names and rupee figures are illustrative.
-* Holds: questions 3–5 s; one-step sums 8 s; "your turn" numerical 15 s; blank mind map 5 s.
-* Say it right: "P-and-L" for Profit and Loss; "S-F-B" for Small Finance Bank; "P-S-L" for Priority Sector Lending; "A-N-B-C"; "C-E-O-B-E"; "C-R-A-R"; "N-P-A"; "D-F-I"; "A-I-F-I"; "Nab-fid" for NaBFID; "P-S-B"; "I-C-A-A-P" as "eye-cap"; "P-D", "E-A-D", "L-G-D"; "V-a-R" as "value at risk"; "R-A-R-O-C" as "rah-rock"; "rho" for correlation.
-* Not in this video: RAROC formula calculations, hurdle-rate project choice, two-desk RAPM sums, CAPM, WACC, and EVA sums (next class); full Pillar 1 RWA arithmetic (risk module); detailed Third Schedule placement drill (earlier in this module).
-* Length: 1,984 spoken words across 100 lines (exact count verified by linter; 0 lines > 25 words; 0 spoken lesson codes; 0 exclamation marks) + ~2.5 min of holds ≈ 14.5 min at 150 wpm. Chapters: warm-up (~1.1 min) · opening (~0.6 min) · Ch 1 Profit planning and the six levers (~3.5 min) · Ch 2 The Indian banking landscape (~2.5 min) · Ch 3 Expected loss, unexpected loss, and economic capital (~3.0 min) · Ch 4 Risk aggregation, concentration, and capital allocation (~3.0 min) · close (~0.8 min).
-* Cue sheet: S scene · N note · G glow · M map · C card · B board mark · H hold. Stable picture: the P&L shelf with six levers (three income, three expense) on the left, and the loss distribution curve (EL covered by pricing/provisions; UL covered by capital) on the right.
+# D07 · "Profit planning, the banking landscape and economic capital" · CLASS EDITION (script c2, with cue sheet)
+* Status: c2, 2026-12-14: rewritten by Claude from the c1 Gemini draft (2026-11-24, never reviewed; kept as `script_class_c1.md`) with the past-question pass (pastq10: Gemini audit + edits checked by Claude). Content review: `course/bfm/_batches/review_pastq10.md`.
+* Plan: course/bfm/D/plans_D.md §D07 (v4 split: D07 = profit planning, landscape, EL / UL, economic capital and aggregation, RAROC as an idea; D07b = RAROC sums, risk-based pricing, RAPM, CAPM / WACC / EVA). Course order v4: D06b → D07 → D07b.
+* Syllabus: D6.1 (profit planning), D6.2 (risk aggregation and capital allocation), D6.3 concept half (economic vs regulatory capital; why RAROC).
+* Facts: research/bfm/facts/D6.1-D6.3_D07.md, rows [F1]–[F35] (F33–F35 added in pastq10: RAROC / RORAC names and the two recalled properties: verify at review). D06b's homework cites D06b's fact sheet F22.
+* Rule version (opening card): "Banking Regulation Act, 1949 (s. 17, s. 29, Third Schedule) · Financial Statements Directions, 2025 · Capital Adequacy Directions, 2025 · SFB Licensing Guidelines, 2025 and SFB PSL circular (20 Jun 2025) · Payments Banks Guidelines (2014; ₹2 lakh from 8 Apr 2021) · NaBFID Act, 2021 · as at 31 December 2026".
+* Greeting / goodbye (new, checked against greetings.md): greeting "Hello, everyone. The rate story is done; today South Bank asks a bigger question: how much profit is good profit?" goodbye "Profit you can repeat, a loss curve with two halves, and capital that adds up by its square root. Next class, every rupee of it gets a return."
+* Story: South Bank's planning meeting, Bengaluru (illustrative; continues D05–D06b). Mr. Venkat (treasury head) sits in; Sahana (new officer) asks. Two regions report the same profit: Guntur (steady interest and fees) and Vizag (half from one-time bond gains in a falling-rate year). A zonal office with two desks for the closing case. All names and figures are illustrative.
+* Confusion points (spoon-fed): (a) treasury gains are not repeatable profit (N012–N020, N028–N029); (b) safe bonds and reckless lending both hurt the plan; the NPA double hit (N021–N027); (c) differentiated banks: what SFBs and Payments Banks may and may not do, and the old-versus-new PSL figure (N036–N048); (d) expected loss is a cost, capital is for unexpected loss (N052–N062); (e) capitals do not simply add: the square-root rule and the correlation (N066–N082).
+* Holds: questions at least 3 s; one-step sums 8 s; "your turn" 15 s; map 5 s.
+* Say it right: short forms written hyphenated (S-F-B, P-S-L, A-N-B-C, C-E-O-B-E, C-R-A-R, N-P-A, A-I-F-I, P-D, E-A-D, L-G-D, R-O-A, R-O-E, E-L, U-L); say_it_right.py writes them plain. NaBFID said "Nab-fid"; ICAAP said "eye-cap"; RAROC said "ra-rock"; RORAC said "ro-rack"; "rho" for correlation.
+* Not in this video: RAROC sums, hurdle rate, risk-based loan pricing, two-desk RAPM, CAPM, WACC and EVA (D07b); Pillar 1 RWA arithmetic (Module B); Third Schedule line drill (D01).
+* Cue sheet: S scene · N note · G glow · B board mark · M map · C card · H hold. Picture: the P&L shelf with six levers (three income, three cost); a bank-models shelf; the loss curve (EL at the average, UL in the tail); two capital blocks joined by a "√" bridge.
 
 
 ---
 
 ## Warm-up
 
-N001 · [warmly] Hello everyone, good to have you with me. Keep your notebook and basic calculator handy, because today we connect profit with risk.
-> 0 C: rule-version card (as at 31 Dec 2026) · 1 S: notebook page; title "Profit Planning, Risk Aggregation & Capital Allocation"
+N001 · Bengaluru, South Bank's planning room. The year's results are on the table, and two regional heads are waiting their turn.
+> 0 C: rule-version card (BR Act s. 17, s. 29 · Financial Statements Directions 2025 · Capital Adequacy Directions 2025 · SFB Guidelines 2025 · Payments Banks Guidelines · NaBFID Act 2021 · as at 31 Dec 2026) [F2, F13, F16, F27] · 1 S: planning room, results on the table
 
 
-N002 · Quick recall from last class: when a bank is liability-sensitive and market interest rates rise, does Net Interest Income rise or fall?
-> 1 S: recall card "Last class: Liability-sensitive + Rates ↑ → NII ?" · H: 4 s
+N001a · [warmly] Hello, everyone. The rate story is done; today South Bank asks a bigger question: how much profit is good profit?
+> 1 S: notebook page; title "Profit planning, the banking landscape and economic capital"
 
 
-N003 · It falls, because liabilities reprice faster at higher rates than assets do.
-> 1 N: "Liability-sensitive + Rates ↑ → NII ↓ ✓"
+N002 · First, the homework. A duration gap of one point five, R-S-A six thousand crore, equity six hundred crore, and the standard shock. The per cent fall?
+> 1 C: homework card "MDG 1.5 · RSA 6,000 · equity 600 · +200 bps → % fall? outlier?" · 2 H: 8 s
 
 
-N004 · One more recall from earlier in this module: when an advance turns non-performing, does the bank keep accruing interest income on it?
-> 1 S: recall card "Earlier recall: NPA → Accrue interest?" · H: 3 s
+N003 · One point five, times six thousand, times two per cent: one hundred eighty crore. Over six hundred: thirty per cent. Past twenty, so an outlier.
+> 1 C: keys "1.5 × 6000 × 2 % = 180 · 180 ÷ 600 × 100 = 30" · 2 N: "−30 % > 20 % → outlier ✓" (D06b fact sheet F22)
 
 
-N005 · No. Under Accounting Standard nine and R-B-I norms, interest recognition stops on non-performing advances.
-> 1 N: "NPA → Stop interest accrual (AS-9) ✓" [F6]
+N004 · And last class's question. Two regions report the same profit, forty crore each. Guntur earned it on steady interest and fees. Vizag made half of it selling bonds when yields fell.
+> 1 S: two region cards "Guntur ₹40 cr: interest + fees" · "Vizag ₹40 cr: half from bond sales" (illustrative)
 
 
-N006 · Good start. Profit planning, economic capital, and risk-adjusted return appeared across three recent exam cycles from June twenty twenty-three to June twenty twenty-five.
-> 1 C: Evidence badge "Profit planning & RAROC: Jun 2023 · Jul 2024 · Jun 2025"
+N005 · Which forty crore would you put in next year's plan?
+> 1 C: card "Same ₹40 cr: which one goes in next year's plan?" · 2 H: 4 s
 
 
-N007 · By the close, you will read the six profit levers, compare bank models, separate expected from unexpected loss, and aggregate economic capital.
-> 1 S: stable picture — Six P&L levers (left) + Loss curve EL/UL (right)
+N006 · Keep that thought. The profit and loss account shows what a bank actually plans.
+> 1 N: goal bar "Six levers → Bank models → EL vs UL → Capital that adds up"
 
-## Opening
 
-N008 · Picture two regional heads at annual review, each reporting an illustrative profit of forty crore rupees.
-> 1 S: branch card — "Region A: ₹40 cr · Region B: ₹40 cr (illustrative)"
+## Chapter 1 · The six levers of profit
 
+N007 · Under section twenty-nine of the Banking Regulation Act, every bank prepares its profit and loss account in Form B, which you built in the first class of this module.
+> 1 S: P&L shelf "Form B" [F2]
 
-N009 · Region A earned steady interest and fee income from diversified retail and small business loans.
-> 1 N: "Region A: Steady interest + fee income"
 
+N008 · Six levers sit on it. Three to grow: interest earned, schedule thirteen; fees and commission; and treasury gains. Both of the last two sit in schedule fourteen, other income.
+> 1 S: P&L shelf, income side "Interest earned (Sch 13) · Fees and commission (Sch 14) · Treasury gains (Sch 14)" [F2, F3]
 
-N010 · Region B made half its profit from one-time bond sales when market yields fell sharply.
-> 1 N: "Region B: One-time treasury gain (falling yields)"
 
+N009 · Three to control: interest paid, schedule fifteen; staff costs; and other operating expenses, both in schedule sixteen.
+> 1 S: P&L shelf, cost side "Interest expended (Sch 15) · Staff costs (Sch 16) · Other operating expenses (Sch 16)" [F2, F3]
 
-N011 · Some of you would plan next year on forty crore from both; others would trust only Region A. Which profit is repeatable?
-> 1 C: two-choice card "Plan on both ₹40 cr / Trust Region A" · H: 4 s
 
+N010 · Is profit planning just pushing income up and cutting every cost?
+> 1 C: card "Profit planning = maximise income, cut every cost?" · 2 H: 3 s
 
-N012 · Hold that choice. Let us open the Profit and Loss Account and see how a bank actually plans profit.
-> 1 S: transition to Chapter 1
 
-## Chapter 1 · Profit planning and the six levers
+N011 · No. The levers pull against each other, and chasing yield blindly adds risk. Profit planning means profit that lasts, at a level of risk the Board accepts.
+> 1 B: box "Sustainable profit at an acceptable level of risk" [F4]
 
-N013 · Under section twenty-nine of the Banking Regulation Act, every commercial bank prepares its Profit and Loss Account in Form B.
-> 1 N: "BR Act s. 29 → Form B (Third Schedule)" [F1]
 
+N012 · So, Vizag. Treasury gains move with interest rates. When yields rise, the same line turns into a loss on sale, shown as a deduction in schedule fourteen.
+> 1 S: treasury line flips from "+ profit on sale" to "− loss on sale (deduction, Sch 14)" [F5]
 
-N014 · Look at the P-and-L shelf: six operating levers sit on it, three for income and three for expenses.
-> 1 S: six-lever board on P&L shelf · 2 M: "Profit planning — Six P&L levers" [F2]
 
+N013 · That is why Guntur's steady interest and fees go in the core plan, and Vizag's bond gain does not.
+> 1 G: "Guntur" · 2 N: "Core plan: repeatable spread and fees ✓ · one-time treasury gain ✗" [F4, F5]
 
-N015 · On the income side sit interest earned under Schedule thirteen, fee and commission income under Schedule fourteen, and treasury trading gains.
-> 1 N: "Income: (1) Interest Sch 13 · (2) Fees Sch 14(I) · (3) Treasury Sch 14(II)–(V)" [F1, F2]
 
+N014 · A bank could play safe: lend little and hold extra Government securities beyond its S-L-R, the statutory liquidity ratio. What happens to profit?
+> 1 C: card "Extra G-secs beyond SLR → profit?" · 2 H: 3 s
 
-N016 · On the expense side sit interest expended under Schedule fifteen, staff costs under Schedule sixteen, and other operating expenses.
-> 1 N: "Expense: (4) Interest Sch 15 · (5) Staff Sch 16(I) · (6) Other Opex Sch 16(II)–(XII)" [F1, F2]
 
+N015 · Government securities carry zero credit risk weight, so they are safe and easy to sell. But they yield less than loans, so profit stays thin.
+> 1 N: "G-secs: 0 % risk weight · safe, liquid · lower yield than loans" [F6]
 
-N017 · Many of you are thinking profit planning simply means pushing income to the maximum and cutting every cost to the bone.
-> 1 C: misconception card "Wrong belief: Profit planning = maximum profit"
 
+N016 · Now the opposite: lend recklessly, and the bad loans hit twice.
+> 1 S: two hammers on the P&L shelf
 
-N018 · That fails in banking, because the six levers pull against one another and risk grows when you chase yield blindly.
-> 1 B: strike "maximum profit" · 2 M: "Profit at acceptable risk" [F3]
 
+N017 · First, interest on an N-P-A, a non-performing asset, stops being booked. Second, provisions are charged before net profit, cutting profit and Tier one capital.
+> 1 N: "NPA double hit: (1) interest recognition stops (2) provisions above the line → profit ↓, Tier 1 ↓" [F7]
 
-N019 · Profit planning means earning sustainable profit at an acceptable level of risk aligned with the Board's risk tolerance.
-> 1 N: "Rule: Sustainable profit at acceptable risk (Board risk tolerance)" [F3]
 
+N018 · And the part of an N-P-A that is unsecured, after provisions, can carry a risk weight as high as one hundred fifty per cent.
+> 1 N: "Net unsecured NPA: risk weight up to 150 %" [F7]
 
-N020 · Remember my opening question about Region B? Treasury gains under Schedule fourteen are volatile and reverse into deductions when yields rise.
-> 1 G: "Treasury Sch 14" · 2 N: "Net trading loss = deduction in Sch 14" [F4]
 
+N019 · One rule builds capital from profit. The Act asks for twenty per cent of net profit to the reserve fund; R-B-I asks banks for at least twenty-five per cent to the statutory reserve.
+> 1 C: card "BR Act s. 17(1): 20 % · RBI: at least 25 % to Statutory Reserve" [F8]
 
-N021 · So Region A's recurring spread and fee income belongs in the core plan, not Region B's lucky bond gain.
-> 1 B: circle "Region A"
 
+N020 · Examiners offer twenty as the R-B-I figure. Twenty is the Act's minimum; twenty-five is what R-B-I asks of commercial banks.
+> 1 C: trap card "20 % = Act's minimum · RBI asks 25 %" [F8]
 
-N022 · What if a bank avoids lending completely and parks heavy funds in Government securities beyond its statutory liquidity requirement?
-> 1 S: balance-sheet scale "G-Secs (0% RW) vs Advances" · H: 4 s
 
+N021 · Quick check. A net loss on selling investments: where does it show in Form B?
+> 1 C: card "Net loss on sale of investments → where in Form B?" · 2 H: 3 s
 
-N023 · Central and State Government securities carry zero per cent credit risk weight, so they are safe and liquid, but yield less than loans.
-> 1 N: "G-Secs: 0% RW, safe & liquid, lower yield" [F5]
 
+N022 · As a deduction in schedule fourteen, other income. And provisions sit above the line, before net profit.
+> 1 N: "Deduction in Sch 14 ✓ · provisions above the line" [F5, F7]
 
-N024 · Now look at the opposite trap: lending recklessly creates non-performing assets, which deliver a double hit to the bank.
-> 1 N: "NPA double hit:" [F6]
 
+## Chapter 2 · Who competes for that profit
 
-N025 · First, interest income stops on the account. Second, provisions hit the P-and-L above the line, cutting net profit and Tier one capital.
-> 1 N: "1) Interest stops · 2) Provisions above the line → profit & CET1 ↓" [F6]
+N023 · How did Indian banks get here? After nineteen ninety-one, the Narasimham Committee reforms, the first in nineteen ninety-one and the second in nineteen ninety-eight.
+> 1 S: timeline "1991 Narasimham I · 1998 Narasimham II" [F11]
 
 
-N026 · Worse still, the net unsecured portion of an N-P-A still attracts up to one hundred fifty per cent risk weight.
-> 1 N: "Unsecured net NPA: up to 150% RW (if prov < 20%)" [F6]
+N024 · They cut the money locked away: S-L-R from thirty-eight and a half per cent, and C-R-R, the cash reserve ratio, from fifteen. Interest rates were freed, and prudential norms came in.
+> 1 N: "SLR from 38.5 % · CRR from 15 % · rates deregulated · prudential norms · new private banks" [F11]
 
 
-N027 · And remember one capital-building rule: R-B-I directs commercial banks to transfer at least twenty-five per cent of net profit to Statutory Reserve.
-> 1 C: trap card "BR Act s. 17(1) floor: 20% · RBI direction: ≥ 25% to Statutory Reserve" [F7]
+N025 · Today, universal banks share the field with differentiated banks: small finance banks and payments banks.
+> 1 S: bank-models shelf "Universal · Small finance bank · Payments bank · DFI" [F12]
 
 
-N028 · Pause check for Chapter one. Question one: where does a net loss on sale of investments appear in Form B?
-> 1 S: pause check Ch 1 · H: 4 s
+N026 · A small finance bank, an S-F-B, serves small businesses, small and marginal farmers and micro units. It must keep a capital ratio of at least fifteen per cent.
+> 1 C: card "SFB: small business, small farmers, micro units · CRAR ≥ 15 %" [F12, F13]
 
 
-N029 · As a deduction under Schedule fourteen, Other Income. Question two: do provisions sit above the line or below the line?
-> 1 N: "Q1: Sch 14 deduction ✓" [F4] · H: 4 s
+N027 · Its minimum paid-up equity is now three hundred crore, up from two hundred. An urban co-operative bank converting starts at one hundred fifty and reaches three hundred within five years.
+> 1 N: "SFB equity ₹300 cr (was ₹200 cr) · UCB route ₹150 cr → ₹300 cr in 5 years" [F13]
 
 
-N030 · Above the line, before arriving at net profit. One thing to remember: accounting profit is not value created when risk is ignored.
-> 1 N: "Q2: Above the line ✓ · Key: Profit at acceptable risk" [F3, F6]
+N028 · From twenty twenty-five twenty-six, its priority sector target fell from seventy-five per cent to sixty per cent of A-N-B-C, adjusted net bank credit, or the off-balance-sheet equivalent, whichever is higher.
+> 1 C: card "SFB PSL: 75 % → 60 % of ANBC or CEOBE, whichever higher (from FY 2025-26)" [F14]
 
-## Chapter 2 · The Indian banking landscape
 
-N031 · Quick recall from Chapter one: why does holding excess Government securities hurt a bank's profit plan?
-> 1 S: recall card "Ch 1 recall: Excess G-Secs → ?" · H: 3 s
+N029 · Old and new figures sit side by side in the options. Seventy-five is the old one; sixty is today's.
+> 1 C: trap card "75 % ✗ (old) · 60 % ✓ (today)" [F14]
 
 
-N032 · Because zero-risk-weight sovereign bonds earn lower yields than commercial advances. Now let us see who competes for that profit in India.
-> 1 N: "Excess G-Secs → lower asset yield ✓" [F5] · 2 S: Chapter 2 landscape board
+N030 · And at least half its loan book must be loans of up to twenty-five lakh per borrower.
+> 1 N: "≥ 50 % of loans: up to ₹25 lakh per borrower" [F15]
 
 
-N033 · Modern bank profit planning began after the nineteen ninety-one and nineteen ninety-eight Narasimham Committee reforms.
-> 1 M: "Banking landscape — Reforms, SFB/PB, NaBFID, PSBs" · 2 N: "Narasimham I (1991) & II (1998)" [F10]
+N031 · A payments bank needs one hundred crore of equity, a fifteen per cent capital ratio and a leverage ratio of at least three per cent.
+> 1 C: card "Payments bank: ₹100 cr equity · CRAR 15 % · leverage ≥ 3 %" [F16]
 
 
-N034 · Those reforms cut S-L-R from thirty-eight point five per cent and C-R-R from fifteen per cent, deregulated rates, and brought prudential norms.
-> 1 N: "Cut SLR (38.5%) & CRR (15%) · Deregulated rates · IRAC & CRAR · Private banks" [F10]
+N032 · It takes only current and savings deposits, up to two lakh per customer. It cannot lend, and it cannot issue credit cards.
+> 1 C: card "Demand deposits only · ≤ ₹2 lakh per customer · no lending · no credit cards" [F17]
 
 
-N035 · Today, universal banks also compete alongside differentiated banks: Small Finance Banks and Payments Banks.
-> 1 N: "Differentiated banks: SFBs & Payments Banks" [F11, F15]
+N033 · After C-R-R, at least seventy-five per cent of its deposits go into Government securities of up to one year.
+> 1 N: "≥ 75 % of demand deposits → SLR G-secs / T-Bills ≤ 1 year · ≤ 25 % in deposits with banks" [F18]
 
 
-N036 · Small Finance Banks serve small businesses, small farmers, and micro units, and must keep a minimum capital ratio of fifteen per cent.
-> 1 N: "SFBs: Financial inclusion · Min CRAR 15% (Tier 1 ≥ 7.5%)" [F11, F12]
+N034 · Which of these may a payments bank do: give a gold loan, issue a credit card, or open a savings account?
+> 1 C: card "Payments bank may: gold loan? credit card? savings account?" · 2 H: 4 s
 
 
-N037 · Watch two fresh rule updates on Small Finance Banks as at thirty-one December twenty twenty-six.
-> 1 C: trap card "SFB updates (31 Dec 2026): Old vs Current" [F12, F13]
+N035 · Only the savings account. The other two are lending.
+> 1 N: "Savings account ✓ · gold loan ✗ · credit card ✗" [F17]
 
 
-N038 · First, minimum paid-up voting equity is now three hundred crore rupees, up from two hundred crore, with U-C-B transition at one hundred fifty crore.
-> 1 N: "SFB min equity: ₹300 cr (old ₹200 cr) · UCB transition ₹150 cr → ₹300 cr" [F12]
+N036 · For long-term infrastructure, Parliament set up Nab-fid, the National Bank for Financing Infrastructure and Development, under a twenty twenty-one Act.
+> 1 C: names-first card "NaBFID: NaBFID Act, 2021 · infrastructure finance" [F19]
 
 
-N039 · Second, from financial year twenty twenty-five twenty-six, S-F-B priority sector lending fell from seventy-five per cent to sixty per cent.
-> 1 N: "SFB PSL: 60% of ANBC/CEOBE (40% + 20%) · Old trap: 75%" [F13]
+N037 · It is one of five all-India financial institutions regulated by R-B-I, with EXIM Bank, NABARD, the National Housing Bank and SIDBI. Its authorised capital: one lakh crore.
+> 1 N: "Five AIFIs: EXIM · NABARD · NHB · SIDBI · NaBFID · authorised capital ₹1 lakh cr" [F20]
 
 
-N040 · Also, at least fifty per cent of an S-F-B's loan book must be loans up to twenty-five lakh rupees per borrower.
-> 1 N: "SFB: ≥ 50% loans ≤ ₹25 lakh · ≥ 25% rural outlets · No subsidiaries" [F14]
+N038 · Does Nab-fid take fixed deposits from the public, like a bank?
+> 1 C: card "NaBFID: retail public deposits?" · 2 H: 3 s
 
 
-N041 · Payments Banks need one hundred crore rupees equity, fifteen per cent capital ratio, and at least three per cent leverage ratio.
-> 1 N: "Payments Banks: ₹100 cr equity · 15% CRAR · ≥ 3% leverage" [F15]
+N039 · No. It raises money through bonds and loans from Government, banks and institutions, never deposits from the public.
+> 1 N: "Bonds, debentures, institutional loans ✓ · retail public deposits ✗ (s. 17)" [F21]
 
 
-N042 · They take only demand deposits up to two lakh rupees per customer, cannot lend, and cannot issue credit cards.
-> 1 C: trap card "PB cap: ₹2 lakh (old ₹1 lakh) · No lending · No credit cards" [F16]
+N040 · And for scale, on the first of April twenty twenty, ten public sector banks merged into four, leaving twelve.
+> 1 N: "1 Apr 2020: 10 PSBs → 4 · 12 PSBs today" [F22]
 
 
-N043 · After C-R-R, Payments Banks must put at least seventy-five per cent of demand deposits in short-term S-L-R Government securities.
-> 1 N: "PB deployment: ≥ 75% SLR G-Secs/T-Bills (≤ 1 yr) · ≤ 25% SCB deposits" [F17]
+## Chapter 3 · Expected loss, unexpected loss, and capital
 
+N041 · Back to risk. Every loan book loses something on average each year. That average is the expected loss, E-L.
+> 1 S: loss curve, a marker at the average "EL" [F24]
 
-N044 · For long-term infrastructure, Parliament created Nab-fid under the twenty twenty-one Act with one lakh crore rupees authorised capital.
-> 1 N: "NaBFID Act 2021 · DFI / 1 of 5 AIFIs · Auth cap ₹1,00,000 cr (GoI ≥ 26%)" [F18, F19]
 
+N042 · Expected loss equals P-D, the probability of default, times E-A-D, the exposure at default, times L-G-D, the loss given default.
+> 1 B: box "EL = PD × EAD × LGD" [F24]
 
-N045 · Many of you think Nab-fid takes retail fixed deposits like a bank. Does it?
-> 1 C: misconception card "Does NaBFID accept public deposits?" · H: 3 s
 
+N043 · Take a book of two hundred crore, a one per cent chance of default, and forty per cent lost if it defaults.
+> 1 N: "EAD ₹200 cr · PD 1 % · LGD 40 %" (illustrative) [F24]
 
-N046 · No. Under section seventeen, Nab-fid raises wholesale bonds and institutional borrowings, never retail public deposits, and is one of five A-I-F-Is.
-> 1 B: strike "public deposits" · 2 N: "NaBFID s. 17: Wholesale funding only · No public deposits" [F19, F20]
 
+N044 · Key in two hundred, times, one, per cent: two. Times forty, per cent: zero point eight crore. That is eighty lakh.
+> 1 C: keys "200 × 1 % = 2 × 40 % = 0.8" · 2 N: "EL = ₹0.80 cr = ₹80 lakh" [F24]
 
-N047 · Finally, Public Sector Bank mergers on one April twenty twenty merged ten banks into four, leaving twelve Public Sector Banks for scale.
-> 1 N: "1 Apr 2020: 10 PSBs → 4 (PNB, UBI, Canara, Indian) · Total: 12 PSBs" [F21]
 
+N045 · Is bank capital kept to absorb expected loss?
+> 1 C: card "Capital absorbs expected loss?" · 2 H: 3 s
 
-N048 · Pause check for Chapter two. Question one: what is the current priority sector target for Small Finance Banks?
-> 1 S: pause check Ch 2 · H: 3 s
 
+N046 · No. Expected loss is a cost of doing business. Loan pricing and provisions cover it, never capital.
+> 1 B: box "EL → pricing and provisions" [F24]
 
-N049 · Sixty per cent of A-N-B-C or C-E-O-B-E, reduced from seventy-five per cent. Question two: can a Payments Bank lend?
-> 1 N: "Q1: 60% ✓" [F13] · H: 3 s
 
+N047 · In a bad year, losses spike far above the average. That tail is the unexpected loss, U-L, and capital exists to absorb it, up to a chosen confidence level.
+> 1 S: loss curve tail shaded "UL → capital (e.g. 99.9 %)" [F25]
 
-N050 · No, Payments Banks cannot lend. One thing to remember: each bank model earns profit inside its own regulatory boundary.
-> 1 N: "Q2: No lending ✓ · Key: Model sets profit boundary" [F16]
 
-## Chapter 3 · Expected loss, unexpected loss, and economic capital
+N048 · Examiners swap the two in statement questions, or say capital covers expected loss. Pricing and provisions for E-L; capital for U-L.
+> 1 C: trap card "Capital for EL ✗ · EL → pricing / provisions · UL → capital ✓" [F24, F25]
 
-N051 · Quick recall from Chapter two: how many Public Sector Banks operate in India after the twenty twenty mergers?
-> 1 S: recall card "Ch 2 recall: Number of PSBs?" · H: 3 s
 
+N049 · Risk is the spread of losses around E-L. Two books with the same E-L can need very different capital.
+> 1 N: "Risk = variability around EL · same EL ≠ same UL" [F26]
 
-N052 · Twelve Public Sector Banks. Now let us move from the P-and-L shelf to the loss curve on the right side of our board.
-> 1 N: "12 PSBs ✓" [F21] · 2 S: loss distribution curve (EL + UL)
 
+N050 · Large corporate loans tied to one business cycle fall together; many small retail loans do not. The corporate book has the wider tail.
+> 1 S: two curves "Corporate: wide tail · Retail: narrow tail" [F26]
 
-N053 · Every lending portfolio suffers some average loss every year. We call that average loss Expected Loss, or E-L.
-> 1 N: "Expected Loss (EL) = PD × EAD × LGD" · 2 M: "EL / UL" [F23]
 
+N051 · Two capital numbers are easy to mix up. Regulatory capital is R-B-I's floor: nine per cent C-R-A-R, the capital to risk-weighted assets ratio, plus a two and a half per cent buffer, eleven and a half in all.
+> 1 C: card "Regulatory capital: CRAR 9 % + CCB 2.5 % = 11.5 %" [F27]
 
-N054 · Expected Loss equals probability of default times exposure at default times loss given default.
-> 1 G: "PD × EAD × LGD" [F23]
 
+N052 · Economic capital is the bank's own estimate of what it needs to absorb unexpected losses across all its material risks. The two are not the same number.
+> 1 C: card "Economic capital: bank's own estimate for UL across all risks ≠ regulatory floor" [F27, F28]
 
-N055 · Many of you are thinking bank capital is held to absorb Expected Loss. Is that right?
-> 1 C: misconception card "Wrong belief: Capital covers Expected Loss" · H: 4 s
 
+N053 · Return on assets, R-O-A, and return on equity, R-O-E, ignore this link between risk and capital.
+> 1 N: "ROA, ROE: no risk adjustment" [F35]
 
-N056 · No. Write this down: Expected Loss is a cost of doing business, covered by loan pricing and provisions, never by capital.
-> 1 B: box "EL → Pricing & Provisions (NOT capital)" [F23]
 
+N054 · That is why banks use RAROC, risk-adjusted return on capital: a return measured against the capital that the risk needs.
+> 1 C: names-first card "RAROC = Risk-Adjusted Return on Capital" [F33]
 
-N057 · What happens in a bad year when losses spike far above the average? That tail loss above E-L is Unexpected Loss, or U-L.
-> 1 N: "Unexpected Loss (UL) = Peak loss above EL up to VaR" [F24]
 
+N055 · Do not mix it with RORAC, return on risk-adjusted capital. In RAROC the return is adjusted for risk; in RORAC the capital is.
+> 1 C: trap card "RAROC: return adjusted · RORAC: capital adjusted" [F33]
 
-N058 · Bank capital exists specifically to absorb Unexpected Loss up to a chosen confidence level, such as ninety-nine point nine per cent in Basel.
-> 1 B: underline "absorb Unexpected Loss" · 2 N: "Capital → Absorbs UL" [F24]
 
+N056 · The full forms and that difference came in June twenty twenty-three.
+> 1 C: past-exam badge "Jun 2023: RAROC vs RORAC full forms"
 
-N059 · Risk is measured by the variability of losses around E-L. Two portfolios with the exact same E-L can have very different U-L.
-> 1 S: two loss curves (same EL; wide corporate curve vs narrow retail curve) [F25]
 
+N057 · Two statements about RAROC keep coming back, July twenty twenty-four among them. It puts every business line on an equal footing, and it matches revenue, cost and risk over one period.
+> 1 C: past-exam badge "Jul 2024 and later: RAROC statements" · 2 N: "Equal footing for all business lines · revenue, cost and risk matched over one period" [F34]
 
-N060 · Large cyclical corporate loans move together in a downturn, creating wide variability and high U-L, whereas granular retail loans show lower correlation.
-> 1 N: "High correlation (corporate) → wider UL · Low correlation (retail) → narrower UL" [F25]
 
+N058 · And why is it better than R-O-A, R-O-E or return on capital? That came in July and December twenty twenty-four. Because it accounts for the risk taken to earn the return.
+> 1 C: past-exam badge "Jul & Dec 2024: why RAROC beats ROA / ROE / ROC" [F35]
 
-N061 · Now compare two capital numbers that candidates often mix up: regulatory capital and economic capital.
-> 1 C: comparison card "Regulatory Capital vs Economic Capital" · 2 M: "Economic capital" [F26, F27]
 
+N059 · A quick picture. Corporate earns twelve crore on one hundred crore of capital; retail earns nine crore on fifty. Profit favours corporate; per rupee of capital, retail earns eighteen paise to corporate's twelve.
+> 1 C: card "Corporate 12 ÷ 100 = 12 % · Retail 9 ÷ 50 = 18 %" (illustrative) [F35]
 
-N062 · Regulatory capital is R-B-I's mandatory Pillar one floor: nine per cent C-R-A-R plus two point five per cent buffer, totalling eleven point five per cent.
-> 1 N: "Regulatory: RBI Pillar 1 floor (9% + 2.5% CCB = 11.5%)" [F26]
 
+N060 · The full RAROC sums come next class.
+> 1 M: node "RAROC → next class"
 
-N063 · Economic capital is the bank's internal estimate of capital needed to absorb unexpected losses across all material risks.
-> 1 N: "Economic: Internal all-risk estimate (incl. concentration, IRRBB)" [F27]
 
+## Chapter 4 · Capital that adds up by its square root
 
-N064 · They are not the same number. Traditional Return on Assets and Return on Equity also ignore this risk-capital link.
-> 1 N: "Regulatory ≠ Economic · ROA & ROE ignore risk" [F8, F27]
+N061 · South Bank measures economic capital separately for corporate lending and retail lending. Can it just add the two?
+> 1 S: two capital blocks "Corporate" and "Retail" · 2 C: card "Add them?" · 2 H: 3 s
 
 
-N065 · Pause check for Chapter three. Question one: what covers Expected Loss, and what covers Unexpected Loss?
-> 1 S: pause check Ch 3 · H: 4 s
+N062 · Only if both always hit their worst losses together: a correlation, rho, of plus one. Otherwise the total is smaller.
+> 1 N: "Simple sum only if rho = +1" [F30]
 
 
-N066 · Pricing and provisions cover Expected Loss; capital absorbs Unexpected Loss. Question two: if two portfolios share the same E-L, must they hold identical capital?
-> 1 N: "Q1: EL = pricing/provisions · UL = capital ✓" [F23, F24] · H: 4 s
+N063 · To combine them properly, the bank first uses the same horizon and confidence level for both, then allows for the correlation between them.
+> 1 N: "Same horizon + same confidence level → then correlation" [F29]
 
 
-N067 · No, higher correlation widens loss variability and requires more capital. One thing to remember: capital is for unexpected loss, never expected loss.
-> 1 N: "Q2: No, higher correlation → higher UL ✓" [F25]
+N064 · The rule: total capital is the square root of, first squared, plus second squared, plus two times rho times first times second.
+> 1 B: box "EC = √(EC₁² + EC₂² + 2 × ρ × EC₁ × EC₂)" [F30]
 
-## Chapter 4 · Risk aggregation, concentration, and capital allocation
 
-N068 · Quick recall from Chapter three: which capital number is set internally by the bank across all material risks — regulatory or economic?
-> 1 S: recall card "Ch 3 recall: Internal all-risk capital?" · H: 3 s
+N065 · Corporate needs sixty crore, retail eighty. With rho plus one, sixty plus eighty: one hundred forty crore.
+> 1 C: keys "60 + 80 = 140" (illustrative) [F30]
 
 
-N069 · Economic capital. Now suppose a bank measures economic capital separately for Corporate Lending and Retail Lending. Can it simply add them?
-> 1 N: "Economic capital ✓" [F27] · 2 M: "Aggregation & allocation" · H: 4 s
+N066 · Now rho zero; the last term drops out. Sixty times sixty, three thousand six hundred. Eighty times eighty, six thousand four hundred.
+> 1 C: keys "60 × 60 = 3600 · 80 × 80 = 6400" [F30]
 
 
-N070 · Only if both desks always hit peak losses together, meaning correlation rho equals plus one.
-> 1 N: "If ρ = +1 → Simple sum: EC1 + EC2 (no diversification)" [F28, F29]
+N067 · Add them: ten thousand. Press the square root key: one hundred crore.
+> 1 C: keys "3600 + 6400 = 10000 · √ = 100" · 2 B: box "EC = ₹100 cr" [F30]
 
 
-N071 · To aggregate economic capital properly, a bank harmonises the time horizon and confidence level, then uses correlation across business lines.
-> 1 N: "Formula: EC_total = √(EC1² + EC2² + 2 × ρ × EC1 × EC2)" [F28, F29]
+N068 · One hundred forty minus one hundred: forty crore saved. That is the diversification benefit.
+> 1 B: box "Diversification benefit = ₹40 cr" [F30]
 
 
-N072 · Let us work a full sum on the basic calculator. Corporate needs sixty crore rupees economic capital, and Retail needs eighty crore, both illustrative.
-> 1 S: calculator board — "EC1 = ₹60 cr · EC2 = ₹80 cr (illustrative)"
+N069 · Two slips: forgetting the square root key, and averaging sixty and eighty to get seventy.
+> 1 C: trap card "No √ ✗ · average 70 ✗ · √ ✓" [F30]
 
 
-N073 · First, with no diversification, correlation plus one: press sixty plus eighty equals one hundred forty crore rupees.
-> 1 N: "Case 1 (ρ = +1): 60 + 80 = → ₹140.00 cr" [F29]
+N070 · Now the two books overlap in the same sectors, and rho rises to zero point five. Profit stays the same.
+> 1 N: "rho 0.5 · same profit" [F31]
 
 
-N074 · Second, suppose the two desks are uncorrelated, so rho equals zero. The cross term vanishes, leaving sixty squared plus eighty squared under the root.
-> 1 N: "Case 2 (ρ = 0): √(60² + 80²)" [F29]
+N071 · Two, times zero point five, times sixty, times eighty: four thousand eight hundred. Add to ten thousand: fourteen thousand eight hundred. Square root: one hundred twenty-one point six six crore.
+> 1 C: keys "2 × 0.5 × 60 × 80 = 4800 · 10000 + 4800 = 14800 · √ = 121.66" [F30, F31]
 
 
-N075 · Press sixty times sixty equals three thousand six hundred. Press eighty times eighty equals six thousand four hundred.
-> 1 N: "60 × 60 = 3,600 · 80 × 80 = 6,400"
+N072 · Same profit, yet concentration pushed capital from one hundred to one hundred twenty-one point six six.
+> 1 G: "100 → 121.66" · 2 N: "Concentration → correlation ↑ → capital ↑" [F31]
 
 
-N076 · Add them to get ten thousand, then press the square root key: exactly one hundred crore rupees.
-> 1 N: "3600 + 6400 = 10000 → √ → ₹100.00 cr" · 2 B: box "₹100.00 cr"
+N073 · And in a stress test, banks often drop the benefit altogether and simply add, because in a crisis correlations jump.
+> 1 N: "Stress test: assume additive (benefit dropped)" [F30]
 
 
-N077 · One hundred forty minus one hundred equals forty crore rupees. That forty crore saving is the diversification benefit.
-> 1 N: "Diversification benefit = 140 − 100 = ₹40.00 cr" [F29]
+N074 · Your turn. Agriculture needs thirty crore, M-S-M-E lending, to micro, small and medium enterprises, forty crore, rho zero. Total capital?
+> 1 C: card "30 and 40 · rho 0 → EC?" · 2 H: 15 s
 
 
-N078 · Watch the common mistake: never forget the square root key, and never average sixty and eighty to get seventy.
-> 1 C: error card "Common trap: Forgetting √ or taking average ₹70 cr"
+N075 · Fifty crore. Nine hundred plus sixteen hundred is two thousand five hundred, and its square root is fifty. Twenty crore saved.
+> 1 C: keys "900 + 1600 = 2500 · √ = 50" · 2 N: "EC = ₹50 cr · benefit ₹20 cr ✓" [F30]
 
 
-N079 · Now a faded twist: suppose sector overlap raises correlation to plus zero point five while profit stays unchanged.
-> 1 N: "Faded (ρ = +0.5): Cross term = 2 × 0.5 × 60 × 80 = 4,800" [F30]
+N076 · Where does this sit in the rules? In Pillar two: every bank keeps a Board-approved eye-cap, its internal capital adequacy assessment, covering risks beyond Pillar one.
+> 1 C: card "ICAAP: Board-approved · Pillar 2 · risks beyond Pillar 1 (concentration, banking-book rate risk)" [F32]
 
 
-N080 · Add four thousand eight hundred to ten thousand to get fourteen thousand eight hundred. Press square root: one hundred twenty-one point six six crore.
-> 1 N: "10000 + 4800 = 14800 → √ → ₹121.66 cr" [F29, F30]
+N077 · Quick check. As rho moves towards plus one, does the diversification benefit grow or shrink?
+> 1 C: card "rho → +1: benefit grows or shrinks?" · 2 H: 3 s
 
 
-N081 · Profit stayed unchanged, yet concentration pushed required capital from one hundred to one hundred twenty-one point six six crore.
-> 1 G: "₹121.66 cr" · 2 N: "Concentration ↑ → Capital ↑ (profit unchanged) → RAROC ↓" [F30]
+N078 · It shrinks to nothing, because the losses arrive together.
+> 1 N: "Shrinks to zero ✓" [F30]
 
-
-N082 · That is why banks conservatively drop diversification in stress tests, assuming additive losses when correlations spike in a crisis.
-> 1 N: "Stress tests often assume ρ = +1 (additive)" [F29]
-
-
-N083 · Your turn on the basic calculator: Agriculture needs thirty crore economic capital and M-S-M-E needs forty crore. Find aggregated capital at rho equal to zero.
-> 1 S: your-turn card "EC1 = ₹30 cr · EC2 = ₹40 cr · ρ = 0 (illustrative)" · H: 15 s
-
-
-N084 · Nine hundred plus one thousand six hundred equals two thousand five hundred; its square root is fifty crore, saving twenty crore.
-> 1 N: "√(900 + 1600) = √2500 = ₹50.00 cr · Benefit = 70 − 50 = ₹20.00 cr ✓" [F29]
-
-
-N085 · How does this connect to Pillar two? Under R-B-I's capital adequacy directions, every bank runs a Board-approved eye-cap reviewed at least annually.
-> 1 N: "Pillar 2 ICAAP: Board-approved · Annual review · Solo & consolidated" [F31]
-
-
-N086 · Eye-cap captures risks beyond Pillar one, including concentration and banking-book interest rate risk, and allocates capital by risk contribution rather than asset size.
-> 1 N: "Allocate by risk contribution (not asset size) · Linked to hurdle rate" [F31, F32]
-
-
-N087 · Pause check for Chapter four. Question one: if correlation rises toward plus one, does the diversification benefit grow or shrink?
-> 1 S: pause check Ch 4 · H: 4 s
-
-
-N088 · It shrinks toward zero, because losses occur together. Question two: who approves a bank's eye-cap, and how often is it reviewed?
-> 1 N: "Q1: Shrinks ✓" [F29] · H: 4 s
-
-
-N089 · The Board approves it and reviews it yearly. One thing to remember: concentration raises capital even when profit stays unchanged.
-> 1 N: "Q2: Board · At least yearly ✓ · Key: Concentration raises capital" [F30, F31]
 
 ## Close
 
-N090 · Let us do a quick mixed check across today's whole class. Question one: does Nab-fid accept retail public deposits?
-> 1 S: mixed-check card · H: 3 s
+N079 · Now one full case, the way today's papers set it. A zonal office has two desks and a planted distractor.
+> 1 S: case folder "Zonal office (illustrative)"
 
 
-N091 · No, Nab-fid funds itself through wholesale bonds and institutional borrowings. Question two: which loss is covered by bank capital — expected or unexpected?
-> 1 N: "Mix 1: No public deposits ✓" [F20] · H: 3 s
+N079a · Desk A, corporate: exposure five hundred crore, P-D two per cent, L-G-D fifty per cent, economic capital forty-five crore. Desk B, retail: four hundred crore, one and a half per cent, forty per cent, capital sixty crore. And one hundred crore in Government securities.
+> 1 N: "A: EAD 500 · PD 2 % · LGD 50 % · EC 45 | B: EAD 400 · PD 1.5 % · LGD 40 % · EC 60 | G-secs 100 (0 % RW)" [F24, F30]
 
 
-N092 · Unexpected loss. Question three: if two uncorrelated desks need thirty crore and forty crore capital, why is total capital fifty crore instead of seventy?
-> 1 N: "Mix 2: Unexpected loss ✓" [F24] · H: 4 s
+N079b · Step one: total expected loss.
+> 1 C: step card "1. EL of A + B?" · 2 H: 12 s
 
 
-N093 · Because imperfect correlation creates a twenty crore diversification benefit.
-> 1 N: "Mix 3: Diversification benefit ₹20 cr ✓" [F29]
+N079c · Leave the Government securities out. A: five hundred, times two per cent, times fifty per cent, five crore. B: four hundred, times one and a half per cent, times forty per cent, two point four. Total, seven point four crore.
+> 1 C: keys "500 × 2 % × 50 % = 5 · 400 × 1.5 % × 40 % = 2.4 · 5 + 2.4 = 7.4" · 2 N: "EL = ₹7.40 cr (pricing and provisions)" [F24]
 
 
-N094 · Now look at the blank ten o'clock branch of our balance-sheet mind map. Name its four nodes from memory before they appear.
-> 1 S: blank Module D Mind Map (Branch 10 o'clock empty) · H: 5 s
+N079d · Step two: total capital at rho zero, and the benefit.
+> 1 C: step card "2. EC at rho 0? Benefit?" · 2 H: 12 s
 
 
-N095 · Profit planning and the six levers; the Indian banking landscape; E-L, U-L, and economic capital; and risk aggregation, concentration, and eye-cap allocation.
-> 1 M: fill all 4 nodes on Branch 10 o'clock
+N079e · Forty-five squared, two thousand twenty-five; sixty squared, three thousand six hundred. Five thousand six hundred twenty-five; square root, seventy-five. One hundred five minus seventy-five: thirty crore saved.
+> 1 C: keys "2025 + 3600 = 5625 · √ = 75 · 105 − 75 = 30" [F30]
 
 
-N096 · You can now map the six profit levers, spot updated S-F-B, Payments Bank, and Nab-fid rules, separate E-L from U-L, and aggregate economic capital.
-> 1 C: "You can now" card (D6.1, D6.2, D6.3 concept)
+N079f · Step three: a slowdown lifts rho to zero point five. How much more capital?
+> 1 C: step card "3. rho 0.5 → extra capital?" · 2 H: 15 s
 
 
-N097 · Remember our scope: we kept all R-A-R-O-C, two-desk performance, and economic value added formulas for the next class.
-> 1 N: "Scope: RAROC, RAPM, CAPM/WACC & EVA sums → next class"
+N079g · Two, times zero point five, times forty-five, times sixty: two thousand seven hundred. Eight thousand three hundred twenty-five; square root, ninety-one point two four. Sixteen point two four crore more.
+> 1 C: keys "2 × 0.5 × 45 × 60 = 2700 · 5625 + 2700 = 8325 · √ = 91.24 · 91.24 − 75 = 16.24" [F30, F31]
 
 
-N098 · Your small homework tonight: draw the E-L and U-L loss curve from memory, and rework the thirty-and-forty crore sum at correlation zero point five.
-> 1 C: homework card "1) Draw EL/UL curve · 2) Compute EC for ₹30 cr & ₹40 cr at ρ = +0.5"
+N079h · Step four: to compare the two desks fairly once capital is allocated, R-O-A, R-O-E or RAROC?
+> 1 C: step card "4. Fair comparison: ROA, ROE or RAROC?" · 2 H: 4 s
 
 
-N099 · One question to carry forward: once you allocate economic capital to a business line, how do you test whether its profit beats the hurdle rate?
-> 1 C: next-class preview card "Allocated capital → Does profit beat the hurdle rate?"
+N079i · RAROC: each desk's return against the capital its risk needs.
+> 1 N: "RAROC ✓" [F35]
 
 
-N100 · That is profit planning and economic capital mapped out. Close the notebook, get some rest, and I will see you next class.
-> 1 S: closing card
+N080 · Now seven questions the way past papers put them: full forms, statements, a which-is-not, and sums with no options.
+> 1 C: round card "Past-paper round · 7 questions"
+
+
+N081 · One. Expand RAROC and RORAC, and say what each adjusts.
+> 1 C: card "RAROC? RORAC? What is adjusted?" · 2 H: 5 s
+
+
+N082 · Risk-adjusted return on capital adjusts the return. Return on risk-adjusted capital adjusts the capital.
+> 1 N: "RAROC: return adjusted · RORAC: capital adjusted ✓" [F33]
+
+
+N083 · Two. Which are correct about RAROC? It treats all business lines on an equal footing. It matches revenue, cost and risk over a period. It ignores allocated economic capital.
+> 1 C: card "(i) equal footing (ii) revenue, cost, risk matched (iii) ignores economic capital" · 2 H: 6 s
+
+
+N084 · One and two. Economic capital is its denominator.
+> 1 N: "(i) ✓ (ii) ✓ · (iii) ✗" [F34]
+
+
+N085 · Three. Which is not permitted for a payments bank? Demand deposits up to two lakh; seventy-five per cent in short Government securities; credit cards for salaried customers.
+> 1 C: card "NOT permitted: (a) deposits ≤ ₹2 lakh (b) 75 % in short G-secs (c) credit cards" · 2 H: 5 s
+
+
+N086 · The credit cards. A payments bank cannot lend.
+> 1 N: "(c) ✓" [F17]
+
+
+N087 · Four, with no options. Exposure fifty crore, P-D two per cent, L-G-D sixty per cent. Expected loss, in lakh?
+> 1 C: card "EAD ₹50 cr · PD 2 % · LGD 60 % → EL in lakh? (no options)" · 2 H: 10 s
+
+
+N088 · Sixty lakh. Fifty, times two per cent, is one; times sixty per cent, zero point six crore, which is sixty lakh.
+> 1 C: keys "50 × 2 % = 1 × 60 % = 0.6 cr = ₹60 lakh" [F24]
+
+
+N089 · Five, with no options. Desk X needs fifty crore of capital, desk Y one hundred twenty, rho zero. Total capital?
+> 1 C: card "50 and 120 · rho 0 → EC? (no options)" · 2 H: 12 s
+
+
+N090 · One hundred thirty crore. Two thousand five hundred plus fourteen thousand four hundred is sixteen thousand nine hundred; its square root, one hundred thirty. Forty saved.
+> 1 C: keys "2500 + 14400 = 16900 · √ = 130" [F30]
+
+
+N091 · Six. A small finance bank's priority sector target today?
+> 1 C: card "SFB PSL target today?" · 2 H: 4 s
+
+
+N092 · Sixty per cent of A-N-B-C or the off-balance-sheet equivalent, whichever is higher. Seventy-five was the old figure.
+> 1 N: "60 % ✓ · 75 % old" [F14]
+
+
+N093 · Seven. A borrower turns N-P-A mid-year. Does interest keep being booked, and where does a net loss on bond sales go?
+> 1 C: card "NPA: keep booking interest? Net loss on bond sale → where?" · 2 H: 6 s
+
+
+N094 · Booking stops on the N-P-A. The bond loss is a deduction in schedule fourteen, other income.
+> 1 N: "Interest recognition stops ✓ · deduction in Sch 14 ✓" [F5, F7]
+
+
+N095 · Four boxes on today's branch are empty. Say what goes in each before they fill.
+> 1 M: branch with 4 empty boxes · 2 H: 5 s
+
+
+N096 · Six levers and sustainable profit; the bank models and their limits; expected loss against unexpected loss; and capital that adds up by its square root.
+> 1 M: fill "Six levers · Bank models · EL vs UL · Aggregation" · 2 C: card "You can now: judge a profit plan · place each bank model · price EL · add economic capital"
+
+
+N097 · For homework: desk capitals of thirty and forty crore, with rho zero point five. Total capital?
+> 1 C: homework card "30 and 40 · rho 0.5 → EC?" [F30]
+
+
+N098 · And for next class: once capital is allocated to a business line, how do we test whether its profit beats the hurdle?
+> 1 C: preview card "Allocated capital → does profit beat the hurdle?"
+
+
+N099 · [warmly] Profit you can repeat, a loss curve with two halves, and capital that adds up by its square root. Next class, every rupee of it gets a return.
+> 1 S: notebook closes
