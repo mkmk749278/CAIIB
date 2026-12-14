@@ -67,6 +67,9 @@ N016 · No. In an interest rate swap, the notional principal is never exchanged.
 N016a · One name to know: the fixed-rate payer is the swap's buyer, and the fixed receiver its seller. An F-R-A buyer pays fixed too.
 > 1 C: card "Swap BUYER = pays fixed · SELLER = receives fixed · FRA buyer pays the FRA rate (market convention) [F40]"
 
+N016b · Swaps keep coming. June twenty twenty-six asked what an interest rate swap is for, and December twenty twenty-six set a five-mark case on its fixed and floating legs.
+> 1 C: card "Jun 2026: IRS purpose · Dec 2026: 5-mark case, fixed + floating legs"
+
 N017 · Let's solve our first sum. Bank A enters a fifty-crore rupee I-R-S, paying six point four zero per cent fixed.
 > 1 S: two crossing arrows between Bank A and Bank B; "Notional ₹50 cr · Fixed 6.40% · 182/365 · Act/365 · illustrative" [F4, F7]
 
@@ -120,6 +123,12 @@ N032 · Who publishes these benchmarks? F-B-I-L, Financial Benchmarks India, aut
 
 N033 · Since August twenty twenty-five, Overnight MY-bor uses the first three hours of call trades and publishes at twelve forty-five.
 > 1 C: card "Overnight MIBOR (FBIL, from 4 Aug 2025): NDS-CALL trades 9 AM–12 Noon · published by 12:45 PM (old: 9–10 AM, 10:45 AM) · trap: 'polled rate announced by NSE ~9:50 AM' ✗ old [F18]"
+
+N033a · Two older book lines are now traps: MY-bor polled by the stock exchange around nine fifty, and the one-hour window from nine to ten. Both are gone.
+> 1 C: trap card "MIBOR polled by NSE ~9:50 ✗ · 9–10 AM window ✗ · today: NDS-CALL 9–12, out 12:45" [F18]
+
+N033b · And the old MIFOR linked to LIBOR stopped after thirty June twenty twenty-three. Only Modified MIFOR is live today.
+> 1 N: "LIBOR-MIFOR ended after 30 Jun 2023 · Modified MIFOR live" [F17]
 
 N034 · S-O-R-R, F-B-I-L's secured overnight rate from a few classes back, now has its own O-I-S too.
 > 1 N: "SORR (FBIL, since 7 Jul 2025): Basket Repo + TREPS · SORR-OIS (FIMMDA, 18 Dec 2025): T+1, Act/365, compounded daily [F19, F7]"
@@ -239,6 +248,12 @@ N071 · Here are the five swap types on one card: Interest Rate, Currency, Basis
 N072 · Third sum: raising rupees with an F-X swap. Principal only: sell dollars today, buy them back on a forward date.
 > 1 C: names-first card "FX swap = principal only: near leg (spot) + reverse far leg (forward) · no coupons · RMIBD 1(i)(18) · recall A06: early delivery = sell spot, buy forward [F35]"
 
+N072a · December twenty twenty-six asked about the first and second legs of a forex swap. The first leg, the near one, settles now; the second, the far one, reverses it on a fixed future date.
+> 1 C: card "Dec 2026: FX swap legs · first (near) = now · second (far) = reversal"
+
+N072b · Name the swap by what happens to the dollar first. Meera's is a sell-buy swap: sell dollars now for rupees, buy them back later. A bank with spare rupees would do the opposite, a buy-sell swap.
+> 1 N: "Sell-buy: sell $ now, buy back later (raise ₹) · buy-sell: the opposite (spare ₹)"
+
 N073 · Meera's desk has one million dollars, borrowed abroad at four point five zero per cent, and needs rupees for ninety days.
 > 1 S: FX swap bridge "USD 1,000,000 borrowed @ 4.50% · Spot ₹85.0000 · 90d Fwd ₹85.4500 · 90/365 · illustrative [F36]"
 
@@ -275,6 +290,30 @@ N082 · No—an F-X swap exchanges principal only on its near and far legs.
 N082a · Match P-O-S, C-O-S, or full swap to the exact cash flows at risk.
 > 1 M: map adds "Currency swaps" [F31]
 
+N082b · Now a full swap case, like the five-mark one in December twenty twenty-six. Coastal Bank has one hundred fifty crore of five-year fixed loans earning nine point two zero per cent, funded by six-month deposits that move with a floating benchmark.
+> 1 S: case board "Coastal Bank · ₹150 cr fixed loans @ 9.20% · floating 6-month deposits" [F24]
+
+N082c · Rates are expected to rise. It enters a one-hundred-fifty-crore swap at seven point one zero per cent fixed against that benchmark, on an actual by three sixty-five basis.
+> 1 N: "IRS ₹150 cr · 7.10% fixed vs benchmark · Act/365" [F25]
+
+N082d · Step one: which side does Coastal Bank take?
+> 1 N: "Side?" · H: 6 s [F25]
+
+N082e · It pays fixed and receives floating. Its gap is negative, so rising rates hurt, and the floating it receives covers its deposit cost.
+> 1 N: "Pay fixed, receive floating ✓ (negative gap, rates up)" [F24, F25]
+
+N082f · Step two: after one hundred eighty days the benchmark fixes at seven point six zero per cent. Who pays whom, and how much? Fifty basis points on one fifty crore, times one eighty, over three sixty-five.
+> 1 N: "Benchmark 7.60% · 180 days · who pays? how much?" · H: 10 s
+
+N082g · The other side pays Coastal Bank thirty-six lakh, ninety-eight thousand, six hundred thirty rupees and fourteen paise.
+> 1 N: "150 cr × 0.50% × 180 ÷ 365 = ₹36,98,630.14 to Coastal ✓"
+
+N082h · Step three: what spread has it locked in, and does the one hundred fifty crore ever change hands?
+> 1 N: "Spread locked? notional moves?" · H: 6 s
+
+N082i · Two point one zero per cent, nine point two zero minus seven point one zero. And no: only the net interest moves, never the notional.
+> 1 N: "9.20 − 7.10 = 2.10% ✓ · notional never moves"
+
 ## Chapter 4 · Mixed Case Check
 
 N083 · Two quick calls from Meera's desk, mixing everything.
@@ -291,6 +330,36 @@ N086 · Call two. A company with six hundred crore net worth wants a Modified MI
 
 N087 · No. It's non-retail, so MY-bor swaps are open for any purpose, but Modified MIFOR is hedging only, for everyone.
 > 1 N: "Non-retail ✓ · MIBOR: any purpose ✓ · MMIFOR: hedging only ✗ trading [F10, F11]"
+
+N087a · Now five questions in the forms the papers use. Question one, three statements. One: in a rupee swap, the notional is exchanged at maturity. Two: an O-I-S is settled against a daily compounded overnight rate. Three: any resident company may use a MY-bor O-I-S to hedge. Which are correct?
+> 1 S: board "Past-exam forms" · 2 N: "1 notional exchanged · 2 OIS vs daily compounded overnight · 3 any resident firm, MIBOR OIS hedge" · H: 8 s [F11]
+
+N087b · Two and three. The notional never moves.
+> 1 N: "2 and 3 ✓" [F11]
+
+N087c · Question two, type the answer. A bank has spare rupees for fifteen days and can lend them at five per cent. Instead it buys dollars spot at eighty, invests them abroad at two point eight zero per cent, and sells them fifteen days forward at eighty point one two. Its gain a year, to two decimals?
+> 1 N: "₹ lend 5% · or $ spot 80, invest 2.80%, sell 15 days fwd 80.12 · gain p.a.?" · H: 12 s
+
+N087d · One point four five per cent. Twelve paise over eighty, times three sixty-five over fifteen, times a hundred, is three point six five. Add two point eight zero, take away five. A sum just like this came in July twenty twenty-four.
+> 1 N: "0.12 ÷ 80 × 365 ÷ 15 × 100 = 3.65 + 2.80 − 5.00 = 1.45% ✓ (Jul 2024)"
+
+N087e · Question three: a ninety-day sell-buy dollar-rupee swap. What happens on each leg?
+> 1 N: "90-day sell-buy swap: each leg?" · H: 6 s
+
+N087f · The first leg sells dollars now for rupees; the second buys the dollars back on day ninety.
+> 1 N: "Leg 1 sell $ now · leg 2 buy $ back day 90 ✓"
+
+N087g · Question four, type the answer. Bank X is the swap seller at six point eight zero per cent fixed on twenty-five crore, for one hundred eighty-two days. Floating resets at seven point two zero. Who pays, and how much?
+> 1 N: "Seller @ 6.80% · ₹25 cr · 182 days · floating 7.20% · who pays, how much?" · H: 12 s [F25]
+
+N087h · Bank X pays four lakh, ninety-eight thousand, six hundred thirty rupees and fourteen paise. The seller receives fixed and pays floating, and floating is forty basis points higher.
+> 1 N: "Bank X pays 25 cr × 0.40% × 182 ÷ 365 = ₹4,98,630.14 ✓"
+
+N087i · Question five: which is false? R-B-I bars banks from swapping their Tier two rupee bonds into foreign-currency liabilities; standard rupee rate swaps are reported to C-C-I-L within thirty minutes; banks may swap Tier two bonds freely.
+> 1 N: "False? Tier 2 swap barred · CCIL report in 30 min · Tier 2 swaps free" · H: 6 s [F12]
+
+N087j · The last. Banks cannot swap their Tier one or Tier two bonds that way.
+> 1 N: "'Tier 2 swaps free' ✗" [F12]
 
 ## Close
 

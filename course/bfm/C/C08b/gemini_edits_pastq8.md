@@ -9,52 +9,29 @@ Row 1 · PARTLY · N072, N082 · Mentioned near/far legs only; added explicit fi
 ## Edits
 
 ```
-N016a + | Interest rate swaps and their core hedging purpose showed up in June 2026, and fixed-and-floating legs returned as a full five-mark case in December 2026.
-N016a + | Earlier papers settled for direct definitions, but recent papers bundle swaps into multi-step cases and option-less typed sums where confusing the fixed payer with the fixed receiver flips your sign.
-N033 | Since 4 August 2025, Overnight MY-bor uses the first three hours of call trades on NDS-CALL, from nine to twelve noon, and publishes by twelve forty-five.
-N033 + | Watch out for two outdated textbook traps: the old NSE-polled MY-bor announced around nine fifty, and the earlier one-hour window published at ten forty-five—both are gone.
-N033 + | Similarly, old LIBOR-linked MIFOR ceased after 30 June 2023; only Modified MIFOR is live today.
-N038a + | To tell a non-retail corporate from a retail one: a resident firm with at least five hundred crore net worth or one thousand crore turnover counts as non-retail, along with regulated financial entities.
-N038a + | Every standard over-the-counter rupee interest rate derivative must be reported to C-C-I-L's Trade Repository within thirty minutes.
-N072 + | The first and second legs of a forex swap came up in December 2026.
-N072 + | In a dollar-rupee F-X swap, you enter two simultaneous opposite deals in the same currency pair: the first leg, or near leg, settles spot, and the second leg, or far leg, reverses it on a pre-agreed forward date with no interim interest.
-N072 + | Name the swap by the dollar side: a Sell-Buy swap sells dollars on the first leg to raise rupees and buys dollars back on the second leg; a Buy-Sell swap buys dollars on the first leg to deploy surplus rupees and sells dollars forward on the second leg.
-N072 + | Under R-B-I's 2025 A-L-M Directions, Buy-Sell swap funds up to one year sit under Volatile Liabilities, while Sell-Buy swap funds up to one year sit under Temporary Assets.
-N079a + | Now flip the counter. Swapping surplus rupees into dollars for a short deposit and comparing the annualised gain against local lending appeared in July 2024.
-N079a + | Say a desk has surplus rupees for ten days and can lend locally at five point zero zero per cent a year. Instead, it does a Buy-Sell F-X swap: buys dollars spot at eighty-four, invests them abroad at two point five zero per cent, and sells ten days forward at eighty-four point zero nine.
-N079a + | First find the annualised swap yield on a three-sixty-five-day year. On your calculator, press zero point zero nine, divided by eighty-four, times three sixty-five, divided by ten, times one hundred, equals. What percentage do you get? [hold 5s]
-N079a + | Three point nine one per cent. Now add the two point five zero per cent foreign dollar deposit rate: your total swapped return is six point four one per cent.
-N079a + | Subtract the five point zero zero per cent local rupee lending rate. What is the net annualised arbitrage gain? [hold 3s]
-N079a + | One point four one per cent a year. Watch two traps: always use a three-sixty-five-day year, and never forget to subtract the domestic lending rate at the end.
-N079a + | In live interbank markets, active swap pricing enforces covered interest parity so risk-free arbitrage rarely lasts, but the formula still comes up as an exam numerical.
-N082a + | Swaps have turned into multi-question cases both in June 2023 and again in December 2026, often asking you to work out intermediate figures without options.
-N082a + | Try a full treasury case. Deccan Commercial Bank holds one hundred fifty crore rupees of five-year fixed corporate loans earning nine point two zero per cent, funded by one hundred fifty crore of six-month deposits linked directly to a floating benchmark.
-N082a + | Rates are expected to climb, so Deccan enters a one hundred fifty crore plain-vanilla rupee I-R-S with a market-maker at seven point one zero per cent fixed against that floating benchmark, on an Actual over three-sixty-five basis.
-N082a + | Step one: is Deccan's six-month repricing gap positive or negative, and should Deccan act as the swap buyer paying fixed or the swap seller receiving fixed? [hold 4s]
-N082a + | Rate-sensitive liabilities exceed rate-sensitive assets, so the gap is negative. To protect against rising rates, Deccan becomes the swap buyer: pay seven point one zero per cent fixed and receive floating.
-N082a + | Step two: at the end of a one-hundred-and-eighty-day reset period, the floating benchmark fixes at seven point six zero per cent. Who pays whom, and by how many basis points? [hold 4s]
-N082a + | Floating is higher than fixed by zero point five zero per cent, or fifty basis points, so the market-maker pays Deccan.
-N082a + | Step three, no options: calculate Deccan's exact net rupee receipt for the one-hundred-and-eighty-day period. Press one fifty crore, times zero point five zero, per cent, times one eighty, divided by three sixty-five, equals. [hold 8s]
-N082a + | Thirty-six lakh, ninety-eight thousand, six hundred thirty rupees and fourteen paise.
-N082a + | Step four: because Deccan's floating swap receipt cancels its floating deposit cost, what net interest spread has Deccan locked in? [hold 4s]
-N082a + | Two point one zero per cent: nine point two zero per cent loan yield minus seven point one zero per cent fixed swap rate.
-N082a + | Step five: at maturity, does Deccan wire the one hundred fifty crore principal to the market-maker? [hold 3s]
-N082a + | Never. An interest rate swap exchanges only net interest; notional principal never changes hands.
-N087 + | Before we close, run a seven-question exam drill mixing statements, negative traps, mini-cases, and option-less sums.
-N087 + | Question one, statements. Statement one: in a rupee I-R-S, notional principal is exchanged at maturity. Statement two: an O-I-S settles against a daily compounded overnight rate like F-B-I-L Overnight MY-bor or S-O-R-R. Statement three: any resident corporate can use a MY-bor O-I-S to hedge. Which statements are correct? [hold 5s]
-N087 + | Two and three only: notional principal is never exchanged in an interest rate swap.
-N087 + | Question two, spot the exception. Under R-B-I's 2025 Rupee Interest Rate Derivatives Directions, which of these is NOT permitted: A, a scheduled bank warehousing a swap without underlying risk; B, a firm with twelve hundred crore turnover trading a MY-bor swap without an underlying exposure; C, that same firm entering a Modified MIFOR swap for trading without an underlying exposure; or D, a retail firm hedging a loan with a S-O-R-R O-I-S? [hold 5s]
-N087 + | Option C: Modified MIFOR swaps are hedging only for every user, even non-retail firms.
-N087 + | Question three, no options. A bank has surplus rupees for fifteen days and can lend locally at five point zero zero per cent. Or it buys dollars spot at eighty, invests abroad at two point eight zero per cent, and sells fifteen days forward at eighty point one two. On a three-sixty-five-day year, what is the annualised arbitrage gain in per cent, to two decimal places? [hold 10s]
-N087 + | One point four five per cent: swap yield is zero point one two divided by eighty, times three sixty-five over fifteen, times one hundred, which is three point six five per cent; add two point eight zero per cent and subtract five point zero zero per cent.
-N087 + | Question four, legs and balance sheet. A bank runs a ninety-day dollar-rupee Sell-Buy F-X swap to raise rupees. What happens on the first leg and the second leg, and where does it sit under R-B-I's 2025 A-L-M stock ratios? [hold 5s]
-N087 + | First leg sells dollars spot for rupees, second leg buys dollars forward to return rupees, and under 2025 A-L-M rules a Sell-Buy swap up to one year counts under Temporary Assets.
-N087 + | Question five, mini-case. An Indian importer takes a five-year euro loan at a fixed rate and wants to hedge only the final bullet principal repayment, leaving periodic interest unhedged. Which currency swap fits? [hold 4s]
-N087 + | A Principal-Only Swap, or P-O-S, which removes principal currency risk while leaving coupon risk open.
-N087 + | Question six, no options and watch the counter. Bank X enters a twenty-five-crore rupee I-R-S as the swap seller at six point eight zero per cent fixed for one hundred eighty-two days on an Actual over three-sixty-five basis. Floating resets at seven point two zero per cent. Who pays whom, and how much? [hold 10s]
-N087 + | Bank X pays four lakh, ninety-eight thousand, six hundred thirty rupees and fourteen paise: the swap seller receives fixed and pays floating, so when floating exceeds fixed by zero point four zero per cent, Bank X pays.
-N087 + | Question seven, find the false statement. A, F-B-I-L publishes Overnight MY-bor by twelve forty-five from the first three hours of NDS-CALL trades; B, old LIBOR-linked MIFOR ended after 30 June 2023; C, a bank may swap its fixed rupee Tier two bonds into a floating foreign-currency liability; D, standard OTC rupee I-R-D trades are reported to C-C-I-L within thirty minutes. Which one is false? [hold 5s]
-N087 + | Statement C is false: R-B-I bars banks from swapping Innovative Tier one or Tier two rupee bonds into floating foreign-currency liabilities.
+N016a + | Swaps keep coming. June twenty twenty-six asked what an interest rate swap is for, and December twenty twenty-six set a five-mark case on its fixed and floating legs.
+N033 + | Two older book lines are now traps: MY-bor polled by the stock exchange around nine fifty, and the one-hour window from nine to ten. Both are gone.
+N033 + | And the old MIFOR linked to LIBOR stopped after thirty June twenty twenty-three. Only Modified MIFOR is live today.
+N072 + | December twenty twenty-six asked about the first and second legs of a forex swap. The first leg, the near one, settles now; the second, the far one, reverses it on a fixed future date.
+N072 + | Name the swap by what happens to the dollar first. Meera's is a sell-buy swap: sell dollars now for rupees, buy them back later. A bank with spare rupees would do the opposite, a buy-sell swap.
+N082a + | Now a full swap case, like the five-mark one in December twenty twenty-six. Coastal Bank has one hundred fifty crore of five-year fixed loans earning nine point two zero per cent, funded by six-month deposits that move with a floating benchmark.
+N082a + | Rates are expected to rise. It enters a one-hundred-fifty-crore swap at seven point one zero per cent fixed against that benchmark, on an actual by three sixty-five basis.
+N082a + | Step one: which side does Coastal Bank take?
+N082a + | It pays fixed and receives floating. Its gap is negative, so rising rates hurt, and the floating it receives covers its deposit cost.
+N082a + | Step two: after one hundred eighty days the benchmark fixes at seven point six zero per cent. Who pays whom, and how much? Fifty basis points on one fifty crore, times one eighty, over three sixty-five.
+N082a + | The other side pays Coastal Bank thirty-six lakh, ninety-eight thousand, six hundred thirty rupees and fourteen paise.
+N082a + | Step three: what spread has it locked in, and does the one hundred fifty crore ever change hands?
+N082a + | Two point one zero per cent, nine point two zero minus seven point one zero. And no: only the net interest moves, never the notional.
+N087 + | Now five questions in the forms the papers use. Question one, three statements. One: in a rupee swap, the notional is exchanged at maturity. Two: an O-I-S is settled against a daily compounded overnight rate. Three: any resident company may use a MY-bor O-I-S to hedge. Which are correct?
+N087 + | Two and three. The notional never moves.
+N087 + | Question two, type the answer. A bank has spare rupees for fifteen days and can lend them at five per cent. Instead it buys dollars spot at eighty, invests them abroad at two point eight zero per cent, and sells them fifteen days forward at eighty point one two. Its gain a year, to two decimals?
+N087 + | One point four five per cent. Twelve paise over eighty, times three sixty-five over fifteen, times a hundred, is three point six five. Add two point eight zero, take away five. A sum just like this came in July twenty twenty-four.
+N087 + | Question three: a ninety-day sell-buy dollar-rupee swap. What happens on each leg?
+N087 + | The first leg sells dollars now for rupees; the second buys the dollars back on day ninety.
+N087 + | Question four, type the answer. Bank X is the swap seller at six point eight zero per cent fixed on twenty-five crore, for one hundred eighty-two days. Floating resets at seven point two zero. Who pays, and how much?
+N087 + | Bank X pays four lakh, ninety-eight thousand, six hundred thirty rupees and fourteen paise. The seller receives fixed and pays floating, and floating is forty basis points higher.
+N087 + | Question five: which is false? R-B-I bars banks from swapping their Tier two rupee bonds into foreign-currency liabilities; standard rupee rate swaps are reported to C-C-I-L within thirty minutes; banks may swap Tier two bonds freely.
+N087 + | The last. Banks cannot swap their Tier one or Tier two bonds that way.
 ```
 
 ## Facts to add
