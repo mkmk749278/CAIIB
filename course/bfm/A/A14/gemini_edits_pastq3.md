@@ -48,48 +48,43 @@ repo: CAIIB id: A14 rows: 44 covered_before: 17 partly_before: 13 missing_before
 - Row 44 (2025) — Match 4 Basel operational-risk business lines (Corporate Finance, Trading & Sales, Retail Banking, Commercial Banking) to core activities: `MISMAPPED → Module B (Operational Risk / TSA)` (Basel III operational-risk business-line mapping is not taught in A14; no line added).
 
 ```
-N024a + | This committee name came up in December 2023 as a direct one-liner. Watch how the examiner frames it: factoring in India always maps to C. S. Kalyanasundaram, often planted alongside other R-B-I committees as distractors.
-N059 | In December 2024, papers carried questions on whether a status holder can self write-off ten per cent of its bills.
-N060 | That was the old rule: ten per cent of exports realised in the preceding calendar year for status holders and S-E-Z units, five per cent for other exporters, on a cumulative basis, and ten per cent for an authorised dealer bank — never fifteen per cent [FACT?].
-N060 + | Examiners turned those old limits into multi-statement checklists and slipped fifteen per cent into the bank write-off line as the trap.
-N060 + | Those fixed write-off ceilings were superseded on 1 October 2026. Today, your bank may allow a reduction in realisation for good reasons under its policy.
-N065 + | Any person resident in India — an individual, a firm, or a company — can open an E-E-F-C account with an authorised dealer bank here, and credit up to one hundred per cent of eligible foreign-exchange earnings.
-N065 + | That covers export proceeds, export advances, and professional earnings, but not foreign loans or investments, and not E-C-G-C claims paid in rupees.
-N066 + | Monthly accruals in an E-E-F-C account must be converted to rupees by the last day of the next month, after setting aside approved uses and forward commitments — it is a short-term trade parking account, not a permanent foreign-currency hoard.
-N066 + | In December 2024, multi-statement questions paired resident eligibility with that one hundred per cent credit rule, and tried to slip savings interest in as a false statement.
-N067a + | What if an exporter opens a temporary foreign currency account abroad just for an international exhibition? That account must be closed and the balance repatriated to India within one month from the close of the exhibition [FACT?].
-N068 | Diamond and gold jewellery exporters — dealing in rough, cut, or polished diamonds or studded jewellery — have their own account: the Diamond Dollar Account.
-N068 + | To qualify, the firm needs at least a three-year track record and an average annual export turnover of at least three crore rupees over the preceding three licensing years.
-N068 + | Notice the word average: a slower year is fine so long as the three-year average hits three crore. And watch the date trap: older books and earlier papers said a two-year track record, which the foreign-exchange rules raised to three years in April 2025. Go with three years today unless the options offer only two.
-N068 + | A firm can hold up to five Diamond Dollar Accounts in total across all authorised dealer banks combined — not five per bank [FACT?]. Each account is strictly a non-interest-bearing U-S dollar current account, subject to C-R-R and S-L-R, with no daily forced conversion into rupees [FACT?].
+N024a + | That name came up in December 2023 as a direct one-liner, planted among other R-B-I committees. Factoring in India: Kalyanasundaram.
+N059 | In December 2024, papers asked whether a status holder can write off ten per cent of its bills itself. Today?
+N060 | That was the old rule: ten per cent of the previous calendar year's realisations for status holders, five per cent for others.
+N060 + | Those old limits still turn up in multi-statement questions, sometimes with a wrong percentage slipped in.
+N060 + | They were superseded on 1 October 2026. Today, the bank may allow a reduction for good reasons, under its policy.
+N065 + | Any person resident in India, an individual, a firm or a company, can open one with an authorised dealer here, and credit up to one hundred per cent of eligible foreign-exchange earnings.
+N065 + | Export proceeds, export advances, professional earnings: yes. Foreign loans or investments, and E-C-G-C claims paid in rupees: no.
+N066 + | And a month's credits must be converted to rupees by the last day of the next month, after approved uses and forward commitments. It is a parking place for trade money, not a permanent dollar store.
+N066 + | Multi-statement questions pair who can open it with the hundred per cent rule, and slip in savings interest as the false one.
+N068 | Diamond traders have their own: the Diamond Dollar Account, for firms dealing in rough, cut or polished diamonds, or diamond and gold jewellery.
+N068 + | To qualify: a three-year track record, and an average annual turnover of at least three crore rupees over the preceding three licensing years.
+N068 + | Notice the word average: one slow year is fine if the three-year average reaches three crore. And the date trap: older books say a two-year track record; the foreign-exchange rules made it three years in April 2025.
+N068 + | A firm can hold up to five Diamond Dollar Accounts in all. Each is a U-S dollar current account: no interest, and the bank keeps C-R-R and S-L-R on it.
 N068 + | A Diamond Dollar Account holder cannot maintain other foreign currency accounts, except an E-E-F-C account.
-N068 + | Diamond Dollar Account rules have shown up repeatedly, including in June 2025 and December 2026. The favourite traps are asking whether a bank can make it an interest-bearing deposit — always no — asking how many more accounts a firm with four existing ones can open, or hiding the three-year average behind three separate yearly turnovers.
-N072 + | Let's walk through a branch case in today's exam style. You are at a Surat forex desk. Kaveri Gems, a four-year-old diamond exporter, wants to open two new Diamond Dollar Accounts with your bank — one of them as an interest-bearing dollar deposit — and also wants to park a four hundred thousand dollar export receipt in an E-E-F-C account.
+N068 + | Diamond Dollar Account questions came up in June 2025 and again and again in December 2026. The favourite traps: can the bank make it an interest-bearing deposit, how many more accounts a firm can open, and three yearly turnovers in place of the average.
+N072 + | Now a branch case in today's style. You are at South Bank's Surat forex desk. Surat Star Gems, a four-year-old diamond exporter, wants to open two new Diamond Dollar Accounts with your bank one of them as an interest-bearing dollar deposit, and also wants to park a four hundred thousand dollar export receipt in an E-E-F-C account.
 N072 + | They already hold four Diamond Dollar Accounts with another bank. Their export turnover for the last three licensing years was two point four crore, three point one crore, and three point eight crore rupees.
-N072 + | Step one: check turnover eligibility by finding the three-year average yourself. On a basic calculator: two point four, plus, three point one, plus, three point eight, equals, divided by, three, equals. [hold 10s]
-N072 + | Nine point three divided by three gives three point one zero crore rupees. That clears the three crore floor, and four years clears the three-year track record, so Kaveri Gems qualifies.
+N072 + | Step one: do they pass the turnover test? [hold 10s]
+N072 + | Two point four, plus three point one, plus three point eight: nine point three. Divided by three: three point one crore. Above three crore, and four years clears the track record. They qualify.
 N072 + | Step two: they already hold four Diamond Dollar Accounts elsewhere and want two more. How many can your branch actually open? [hold 6s]
-N072 + | Only one. The cap of five applies across all authorised dealer banks combined, not per bank.
-N072 + | Step three, from the bank's side of the counter: can your branch accept their request to keep that new Diamond Dollar Account as an interest-bearing deposit? [hold 5s]
-N072 + | No. A Diamond Dollar Account can only be a non-interest-bearing U-S dollar current account, and your branch must also factor in C-R-R and S-L-R on the balance.
+N072 + | Only one. Five is the limit in all, wherever the accounts are held.
+N072 + | Step three: can your branch accept their request to keep that new Diamond Dollar Account as an interest-bearing deposit? [hold 5s]
+N072 + | No. It can only be a dollar current account with no interest, and your branch keeps C-R-R and S-L-R on the balance.
 N072 + | Step four: on the four hundred thousand dollar export receipt, how much can go into their E-E-F-C account, and can your branch sanction a rupee overdraft against that balance? [hold 6s]
-N072 + | All four hundred thousand dollars — one hundred per cent — can be credited, with unspent monthly accruals converted to rupees by the end of the next month. And no overdraft: banks cannot extend fund-based or non-fund-based credit facilities against E-E-F-C balances.
+N072 + | All four hundred thousand, one hundred per cent, with unused credits converted by the end of the next month. And no overdraft: no fund-based or non-fund-based credit against E-E-F-C balances.
 N076 | No.
-N076 + | Before the closing map, here is a quick seven-question round built from past-exam patterns, with fresh numbers and mixed formats.
+N076 + | Before the closing map, five past-exam questions, fresh numbers, mixed formats.
 N076 + | One, direct fact. Which R-B-I study group of 1988 recommended introducing factoring services in India? [hold 5s]
-N076 + | The C. S. Kalyanasundaram committee — the foundational report for factoring in India.
-N076 + | Two, no options — work out the exact number. A diamond house already holds two Diamond Dollar Accounts with Bank X and one with Bank Y. What is the maximum number of additional Diamond Dollar Accounts it can open with Bank Z? [hold 6s]
-N076 + | Two. Five is the ceiling across all authorised dealer banks combined, so three already open leaves room for two more.
-N076 + | Three, a short numerical check. A jewellery exporter recorded turnovers of two point five crore, two point eight crore, and three point four crore rupees over the last three licensing years. Does it meet the Diamond Dollar Account turnover test? [hold 10s]
-N076 + | No. Two point five plus two point eight plus three point four is eight point seven; divided by three is two point nine zero crore, below the three crore average floor.
-N076 + | Four, statement check. Consider three statements on an E-E-F-C account. Statement one: resident individuals, firms, and companies may open one. Statement two: up to one hundred per cent of eligible foreign-exchange earnings can be credited. Statement three: the bank pays savings interest on the balance. Which statements are correct? [hold 8s]
+N076 + | The C. S. Kalyanasundaram study group.
+N076 + | Two, no options, the exact number. A diamond house already holds two Diamond Dollar Accounts with Bank X and one with Bank Y. What is the maximum number of additional Diamond Dollar Accounts it can open with Bank Z? [hold 6s]
+N076 + | Two. Five in all; three are open, so two more.
+N076 + | Three, statement check. Consider three statements on an E-E-F-C account. Statement one: resident individuals, firms, and companies may open one. Statement two: up to one hundred per cent of eligible foreign-exchange earnings can be credited. Statement three: the bank pays savings interest on the balance. Which statements are correct? [hold 8s]
 N076 + | One and two only. An E-E-F-C account is strictly non-interest-bearing.
-N076 + | Five, spot the exception. Which of the following is NOT true of a Diamond Dollar Account: it is maintained in U-S dollars only; balances must be converted to rupees every day; it is a non-interest-bearing current account; or it is subject to C-R-R and S-L-R? [hold 8s]
-N076 + | Daily conversion to rupees is not true. A Diamond Dollar Account holds U-S dollars as a non-interest-bearing current account subject to C-R-R and S-L-R, with no daily rupee sweep.
-N076 + | Six, old rule versus new rule. Under the October 2026 export regulations, up to what amount per shipping bill can an exporter settle non-realisation on self-declaration alone, and what was the older self write-off percentage for status holders? [hold 8s]
-N076 + | Ten lakh rupees per shipping bill today; under the superseded rule it was ten per cent of the preceding calendar year's realisations for status holders, and five per cent for others.
-N076 + | Seven, timeframe check. An exporter opens a temporary foreign currency account abroad for an international exhibition. Within what period after the exhibition closes must the account be closed and the balance repatriated to India? [hold 6s]
-N076 + | Within one month from the close of the exhibition — because it is a single-event account, not a standing export account abroad [FACT?].
+N076 + | Four, spot the exception. Which is NOT true of a Diamond Dollar Account: it is held in U-S dollars only; it can be opened in any foreign currency the firm earns; it pays no interest; or the bank keeps C-R-R and S-L-R on it? [hold 8s]
+N076 + | Any foreign currency: not true. It is U-S dollars only.
+N076 + | Five, old rule versus new rule. Under the October 2026 export regulations, up to what amount per shipping bill can an exporter settle non-realisation on self-declaration alone, and what was the older self write-off percentage for status holders? [hold 8s]
+N076 + | Ten lakh rupees per shipping bill today. The old rule: ten per cent of the previous calendar year's realisations for status holders, five for others.
 N076 + | Now lay out the toolkit yourself from memory. First node: factoring.
 ```
 
