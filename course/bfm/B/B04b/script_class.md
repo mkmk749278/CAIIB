@@ -2,6 +2,7 @@
 
 - **c1 (2026-12-14)**: first full script, written by Claude from the fact sheet, with the past-question pass built in
   (four past-exam mentions, a case just before the round, a past-exam round of eight). Module B batch 2.
+- **LOCKED c1.1 (2026-12-14)**: `_batches/review_B2.md` (0 H / 2 M / 5 L) fixed: N016 cycles (Dec 2023 "how many", Jun 2023 "which not"); round wording the lesson's own (N074, N082); N036 statement, N072 "no room"; L3–L4 freeze items in F34.
 
 - **Syllabus**: B3.11, B3.12, D2.3, D2.4. **Facts**: `research/bfm/facts/B3.11-B3.12-D2.3-D2.4_B04b.md`; rows cited as
   [F12]. B04 facts as [B04 F#].
@@ -74,8 +75,8 @@ N014 · Principle four: the supervisor should step in early, before capital fall
 N015 · Here's a neat way to hold them, and it's R-B-I's own split. Principles one and three are what's expected of the bank. Principles two and four are the supervisor's job.
 > 1 S: slots 1 and 3 tinted "bank" · slots 2 and 4 tinted "supervisor" [F18] · 2 B: brackets "1 + 3 → bank · 2 + 4 → supervisor"
 
-N016 · The four principles came up twice in December twenty twenty-three: once as "how many principles", and once as "which of these is not one of them".
-> 1 C: past-exam tags "Dec 2023 · how many? · which is NOT?"
+N016 · The four principles have come up in two forms: 'how many principles', in December twenty twenty-three, and 'which of these is not one of them', in June twenty twenty-three.
+> 1 C: past-exam tags "Dec 2023 · how many?" · "Jun 2023 · which is NOT?"
 
 N017 · Why run above the minimum, under principle three? Because ratios move as business moves, raising capital in a hurry is costly, and falling below the line is serious. So a cushion is simply sense.
 > 1 S: a ratio line wobbling above the minimum · 2 C: card "why a cushion: ratios move · capital is costly in a hurry · breach is serious" [F10]
@@ -136,7 +137,7 @@ N034 · Stress testing depth depends on size. R-B-I sorts banks by risk-weighted
 N035 · Reverse stress test: start from the result, the bank's capital wiped out, and ask what would have to happen to get there. The big banks must do it regularly.
 > 1 S: an arrow drawn backwards from "capital gone" to "what would cause it?" [F26]
 
-N036 · Then the paper. The I-C-A-A-P document, approved by the Board, goes to R-B-I every year. By when? It must reach R-B-I by the end of the first quarter of the financial year, that is, by the end of June.
+N036 · Then the paper. The I-C-A-A-P document, approved by the Board, goes to R-B-I every year, and it must reach R-B-I by the end of the first quarter of the financial year, that is, by the end of June.
 > 1 C: rule card "ICAAP document · Board-approved · reaches R-B-I by end of Q1 (April–June)" [F23, F25] · 2 B: circle "end of June"
 
 N037 · It has eight sections, from the executive summary to how the bank uses the I-C-A-A-P inside its own decisions. That last one matters: R-B-I wants it used for real, in capital allocation, pricing and budgets, not filed away.
@@ -250,7 +251,7 @@ N070 · Twenty-two thousand five hundred divided by one lakh eighty thousand, ze
 N071 · Step three. Its I-C-A-A-P finds a heavy concentration in one industry, with no Pillar One charge for it. In S-R-E-P, R-B-I sets it a ratio one percentage point higher. How much room is left now?
 > 1 S: step card "3 · Pillar 2 add-on +1 point · room?" · H: 12 s
 
-N072 · None. The add-on takes the whole one point. The bank is exactly at its new line, so it needs more capital or less risk. The bank found the risk; R-B-I set the add-on.
+N072 · None. The add-on takes the whole one point. The bank sits exactly on its new line, with no room to grow, so to lend more it needs more capital or less risk. The bank found the risk; R-B-I set the add-on.
 > 1 S: the room bar shrinks to zero · 2 N: "ICAAP found it (bank) · add-on set in SREP (R-B-I)" [F18, F19]
 
 N073 · Two traps in that case. Dividing by one thousand instead of one hundred to get billions. And saying the bank set its own add-on.
@@ -258,7 +259,7 @@ N073 · Two traps in that case. Dividing by one thousand instead of one hundred 
 
 ## Past-exam round
 
-N074 · Now eight questions in the forms past papers have used. Keep score. One. Give the full form of I-C-A-A-P.
+N074 · Eight questions now, the way the papers have put Pillars Two and Three. Mark each one. One. Give the full form of I-C-A-A-P.
 > 1 C: practice card "Past-exam round · 8" · 2 S: Q1 · H: 4 s
 
 N075 · Internal Capital Adequacy Assessment Process. Two. How many key principles did Basel lay down for the supervisory review process?
@@ -282,8 +283,8 @@ N080 · By the end of the first quarter of the financial year: the end of June. 
 N081 · Two and three only. External audit isn't required unless specified. Eight. Which stress test must the largest banks, Group A, run regularly, that a small bank need not?
 > 1 S: ✓ Q7 "2 and 3" · 2 S: Q8 · H: 4 s
 
-N082 · The reverse stress test: start from capital wiped out and work back to what could cause it. Count your score. Six or more, you're ready. Fewer, go back to the chapter that tripped you.
-> 1 S: ✓ Q8 "reverse stress test" · 2 N: "6–8: ready · fewer: redo that chapter"
+N082 · The reverse stress test: start from capital wiped out and work back to what could cause it. Six or more right, and both mirrors and the window are clear to you. Fewer, and the chapter you slipped on is the one to replay.
+> 1 S: ✓ Q8 "reverse stress test" · 2 N: "6–8: clear · fewer: replay that chapter"
 
 ## Rebuilding it
 

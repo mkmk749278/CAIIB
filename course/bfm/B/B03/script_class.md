@@ -462,7 +462,7 @@ N098l · Fund M. Same mean, so compare the S-Ds: three against root sixteen, fou
 N098m · Twelve, a desk case. A trading desk's daily profit and loss averages zero, with a daily S-D of forty lakh rupees. At ninety-nine percent, one tail, using two point three three S-Ds, what is the one-day loss line?
 > 1 S: Q12 "mean 0 · S-D ₹40 lakh · 99% one tail · 2.33" · H: 10 s
 
-N098n · Ninety-three point two lakh rupees. Two point three three times forty. Now count all twelve. Nine or more, you're ready. Fewer, redo the sums in the chapter you missed.
+N098n · Ninety-three point two lakh rupees. Two point three three times forty. Now add up all twelve. Nine or more, and your calculator hand is set. Fewer, and the sums in that chapter are the ones to redo.
 > 1 S: the calculator "2.33 × 40 = 93.2" · 2 S: ✓ Q12 "₹93.2 lakh" · 3 N: "9–12: ready · fewer: redo that chapter's sums"
 
 ## The map, from memory
