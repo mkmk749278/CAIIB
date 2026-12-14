@@ -156,8 +156,12 @@ Never a new loose doc.
 - **HANDOFF (2026-12-14, Module B session closed; resume here on "continue").** Branch `claude/module-b-1797260192`,
   PR #214 open (subscribe to it). **pqB1 (B01–B04b) LOCKED** (`review_pastqB1.md` 1 H / 10 M / 20 L fixed).
   **pqB2 (B05–B08), pqB3 (B09–B11b), pqB4 (B12–B14b) applied, cues written, voices rebuilt, B lint 0 failing, NOT
-  locked**: their three content reviews must be (re-)run, one fresh agent per batch, with
-  `course/bfm/_batches/review_prompt_pastqB.md` → `review_pastqB2/3/4.md` → fix every High / Medium (and the Lows) with
+  locked.** Reviews written for pqB2 (`review_pastqB2.md`: 9 H / 23 M / 22 L, mostly inserted lines giving away round
+  answers; B05 N017a revaluation reserves wrong: CET1 or Tier 2 at 55 % discount) and pqB3 (`review_pastqB3.md`:
+  3 H / 19 M / 23 L: B09b N026–N027 glued block, B10 Altman basics missing, B11b round inside the map recap; B11
+  ₹3 crore is the CRILC reporting level, not a red-flag threshold): only the fixes remain. pqB4's review was still
+  running at close: re-run it with `course/bfm/_batches/review_prompt_pastqB.md` (fresh agent, diff commit 8a4ebf0) →
+  `review_pastqB4.md`. Then fix every High / Medium (and the Lows) of all three with
   `tools/gemini/pq_helpers/` → spell_numbers, template_lines, voice_blocks, `voice_lint.py --fresh course/bfm/B` → lock
   line in `course/bfm/B/STATUS.md`. Then: publish the 20 B voice pages into the combined artifact
   (https://claude.ai/artifact/9DLn48uikfREzmkgghaqNg, public: pass shared_live "public" and artifact_title; rename to

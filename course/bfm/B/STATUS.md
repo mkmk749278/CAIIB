@@ -90,8 +90,8 @@ pulled yet.
   glued draft line fixed (B09b, B11b–B14b); `voice_lint.py --fresh course/bfm/B` 0 failing.
 - **pqB2–pqB4 APPLIED, NOT LOCKED (2026-12-14, session closed mid-review; PR #214, branch `claude/module-b-1797260192`).**
   All 20 B scripts have the past-question pass applied (Gemini edits curated, cues written, template_lines clean, voices
-  rebuilt, `voice_lint.py --fresh course/bfm/B` 0 failing). pqB2 (B05–B08) and pqB3 (B09–B11b) content reviews were
-  running when the session closed and wrote nothing: re-run them. pqB4 (B12–B14b): curated (÷0.09 → ×12.5 in B12,
+  rebuilt, `voice_lint.py --fresh course/bfm/B` 0 failing). pqB2 and pqB3 reviews written
+  (`_batches/review_pastqB2.md` 9 H / 23 M / 22 L; `review_pastqB3.md` 3 H / 19 M / 23 L): fix them. pqB4 (B12–B14b): curated (÷0.09 → ×12.5 in B12,
   unsupported cycles cut, B13 N033a ALCO without credit risk, B14 LCR disclosed annually, covered bonds dropped, old
   short rounds deleted in B14 / B14b so one seven-question round each), review not yet written: run it. Prompt:
   `course/bfm/_batches/review_prompt_pastqB.md`; helpers `tools/gemini/pq_helpers/`.
