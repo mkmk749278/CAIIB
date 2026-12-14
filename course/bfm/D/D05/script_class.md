@@ -1,5 +1,6 @@
 # D05 · "Interest rate risk 1: sources, gap, NII, NIM" · CLASS EDITION (script c3 locked, 2026-12-07, with cue sheet)
 * Status: c3 locked, 2026-12-07 (review_c2 ADOPT WITH FIXES: M1 NIM base aligned in D01b c4; L1 two situations; L2 guarantee question / answer; L3 Treasury Bill and principal plain lines; L4 borrowings spoken; L5 fact sheet; L6 practice A2 / C5 stretch, NIM and IRR added to keep_spelled; greeting "Head Office"). Earlier: c2, 2026-12-07 (c1 Gemini draft 2026-11-24; review_c1 ADOPT WITH FIXES, 1 H + 12 M fixed: H1 plain words (short forms hyphenated with full forms, every term one plain line, five confusion points, the provisioning rules and S-N-F-A dropped from speech, "earnings at risk" always in full); M1 warm-up answers D04's homework (₹90 crore cash, ₹510 crore security receipts) and its preview (rates up one per cent, one bank gains, one loses); M2 story to South Bank's treasury, Bengaluru (Mr. Venkat, Sahana; rival Coastal Bank; Kaveri, Meera, Godavari removed); M3 basis-risk sum (N102a–N102f); M4 NIM denominator described honestly (RBI statistics use average total assets; some books use earning assets); M5 current deposits non-sensitive, behavioural study without the unconfirmed three-year figure; M6 next-reset bucket question (N061–N062a), "all the buckets up to one year"; M7 SNFA line cut; M8 template lines replaced; M9 new greeting / goodbye, "tonight" dropped; M10 no digits, dashes or symbols spoken; M11 fact sheet repaired (F1–F32 rebuilt as tables, F33–F39 added); M12 length and header. Lows: L1 exam signal to a badge; L2 rule-version card; L3 trap "IRRBB from April 2019 ✗" (N110a); L4 N109 split; L5 coverage D5.5 → D06b; L6 practice reformatted, basis and next-reset items added; L7 numericals renamed and extended; L8 map_nodes; L9 embedded losses written, then cut for length (practice.md item C5 carries it); L10 claims.csv skipped as D01–D04 (the repaired fact sheet carries every source), review_pending.md deleted, voice files rebuilt). Lessons up to 18–20 min (owner, 2026-12-07).
+- **pq10 (2026-12-14) LOCKED: past-question pass, batch 10** (Gemini audit + edits checked by Claude; `course/bfm/_batches/review_pastq10.md` 1 H / 7 M / 17 L fixed).
 * Plan: course/bfm/D/plans_D.md §D05 (v3 additions: six sources + net interest position risk; "which risk?" set; history line; gap blind spots; earnings at risk; techniques ladder; NIM with N-P-A reversal; denominator trap). IRRBB detail and sound practices sit in D06b. Course order v4: D04 → D05 → D06.
 * Syllabus: D5.1 (essentials, sources and effects of interest rate risk), D5.2 (measurement: gap and earnings perspective; duration gap in D06). D5.5 (IRRBB) one line only (N110), taught in D06b.
 * Facts: research/bfm/facts/D5.1-D5.2_D05.md, rows cited as [F1]–[F39] (F33–F39 added at c2); D04's homework cites D04's fact sheet research/bfm/facts/D3.1-D3.2_D04.md. Sums: numericals.md, each solved two ways. Practice: practice.md. Map nodes: map_nodes.md.
@@ -190,11 +191,11 @@ N035 · Basis risk: the same period, but different benchmarks moving by differen
 N038 · Keep the look-alikes apart. Same period, different benchmarks: basis risk. Different periods on a bending curve: yield curve risk.
 > 1 G: "basis risk" · 2 G: "yield curve risk" [F5, F7]
 
-N038a · One recalled paper funded assets on the three-hundred-sixty-four-day Treasury Bill rate with liabilities on the one-hundred-eighty-two-day rate, the two moving unequally. The expected answer: basis risk.
-> 1 C: card "Assets on 364-day T-Bill · liabilities on 182-day T-Bill, moving unequally → basis risk ✓" [F5]
+N038a · One recalled paper priced assets on the three-hundred-sixty-four-day Treasury Bill and liabilities on the one-hundred-eighty-two-day bill. R-B-I's own text puts two benchmarks of different maturities under yield curve risk.
+> 1 C: card "364-day vs 182-day T-Bill (different maturities) → yield curve risk (RBI 9.3.4) · same period, different magnitude → basis risk" [F5, F7]
 
-N038b · If the question stresses the shape of the curve changing, flattening or steepening, pick yield curve risk instead.
-> 1 N: "Curve shape changes (flatten / steepen) → yield curve risk" [F7]
+N038b · Pick basis risk only when the question stresses the same period and rates moving by different magnitudes.
+> 1 N: "Same period + different magnitudes → basis risk" [F5]
 
 ## Chapter 2 · Building the repricing gap
 
@@ -297,8 +298,8 @@ N055c · Just subtract. Total assets twelve thousand crore, minus nine hundred c
 N055d · Total liabilities twelve thousand, minus fifteen hundred not sensitive: ten thousand five hundred of R-S-L. The gap is plus six hundred crore.
 > 1 C: keys "12000 − 1500 = 10500 · 11100 − 10500 = 600" · 2 B: box "Gap = +₹600 cr" [F17]
 
-N055e · One distractor in the options: R-S-A minus R-S-L is the repricing gap, not the liquidity gap. A liquidity gap compares cash coming in with cash going out.
-> 1 C: trap card "RSA − RSL = repricing gap ✓ · liquidity gap ✗ (cash in vs cash out)" [F17]
+N055e · R-S-A minus R-S-L is the repricing, or interest rate sensitivity, gap; pick that when it is offered. Strictly, a liquidity gap compares cash coming in with cash going out.
+> 1 C: trap card "RSA − RSL = repricing / rate-sensitivity gap ✓ · liquidity gap = cash in vs cash out (one recalled key printed 'liquidity gap (repricing gap)')" [F17]
 
 
 N056 · The usual slip: counting the six hundred crore of current deposits. The gap drops to zero, and the bank looks safe when it is not.
@@ -483,8 +484,8 @@ N090 · Divide by ten thousand, times one hundred: two point five per cent. That
 N091 · Skip the reversal and you get two point eight. Divide by earning assets and you get two point nine four. Both wrong.
 > 1 C: trap card "No reversal → 2.80 % ✗ · earning assets → 2.94 % ✗ · correct → 2.50 % ✓" [F24, F25]
 
-N091a · Five-mark cases on N-I-I and N-I-M came in June twenty twenty-five and in both twenty twenty-six papers, many of them with no options, just a box to type the figure.
-> 1 C: past-exam badge "NII / NIM five-mark cases: Jun 2025 · Jun & Dec 2026 · often typed answers"
+N091a · N-I-I and N-I-M sums came in June twenty twenty-five, and as five-mark cases in both twenty twenty-six papers, the December ones often with no options, just a box to type the figure.
+> 1 C: past-exam badge "NII / NIM sums: Jun 2025 · five-mark cases Jun & Dec 2026 · Dec often typed answers"
 
 N091b · So watch the units, crore against lakh. With no options, you cannot work backwards from the choices.
 > 1 C: trap card "crore vs lakh · no options to work back from"
@@ -665,11 +666,11 @@ N120k · Two traps avoided: the forty crore came out first, and because the ques
 N120l · Now seven questions the way past papers put them: statements to judge, a which-is-not, and numericals with no options.
 > 1 C: round card "Past-paper round · 7 questions"
 
-N120m · One. Which statements on basis risk are true? It covers off-balance-sheet items too. It arises when benchmarks move by different magnitudes. A favourable shift expands N-I-I.
-> 1 C: card "Basis risk: (i) off-balance-sheet too (ii) unequal magnitudes (iii) favourable shift → NII ↑. True?" · 2 H: 6 s
+N120m · One. Which statements on basis risk are true? It covers off-balance-sheet items too. It arises when benchmarks move by different magnitudes. Basis risk arises only when assets and liabilities have different maturities.
+> 1 C: card "Basis risk: (i) off-balance-sheet too (ii) unequal magnitudes (iii) only when maturities differ. True?" · 2 H: 6 s
 
-N120n · All three are true.
-> 1 N: "(i) ✓ (ii) ✓ (iii) ✓" [F5]
+N120n · The first two. Different maturities point to gap or yield curve risk, not basis risk.
+> 1 N: "(i) ✓ (ii) ✓ · (iii) ✗" [F4, F5, F7]
 
 N120o · Two. Which of these is not rate-sensitive in a one-year gap table: a six-month Treasury Bill, a cash credit loan on a floating rate, a one-year term deposit, or a current deposit?
 > 1 C: card "NOT rate-sensitive: 6-month T-Bill · floating CC loan · 1-year term deposit · current deposit?" · 2 H: 5 s

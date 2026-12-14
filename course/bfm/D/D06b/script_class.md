@@ -1,5 +1,6 @@
 # D06b · "Interest rate risk 3: strategies, controls and IRRBB" · CLASS EDITION (script c2, with cue sheet)
 * Status: c2, 2026-12-14: rewritten by Claude from the c1 Gemini draft (2026-11-24, never reviewed; kept as `script_class_c1.md`) with the past-question pass (pastq10: Gemini audit + edits checked by Claude). Content review: `course/bfm/_batches/review_pastq10.md`.
+- **pq10 (2026-12-14) LOCKED: past-question pass, batch 10** (Gemini audit + edits checked by Claude; c2 full rewrite of the unreviewed c1 draft, whole script reviewed; `course/bfm/_batches/review_pastq10.md` 1 H / 7 M / 17 L fixed).
 * Plan: course/bfm/D/plans_D.md §D06b (v4 split from D05 / D06). Course order v4: D05 → D06 → D06b → D07.
 * Syllabus: D5.3 (strategies for controlling interest rate risk), D5.4 (controls and supervision; sound practices), D5.5 (RBI guidelines on IRRBB).
 * Facts: research/bfm/facts/D5.3-D5.5_D06b.md, rows [F1]–[F29] (ids repaired at c2). D06's homework cites D06's fact sheet F5–F6; the HTM five per cent rule is taught in C07b (recalled here).
@@ -21,7 +22,7 @@ N001 · Bengaluru, South Bank's treasury floor. Mr. Venkat is printing last clas
 > 0 C: rule-version card (ALM Directions 2025 · PV01 cap deleted 19 Oct 2026 · Rupee IRD Directions 2025 · Investment Directions 2025 · IRRBB: issued, coming · as at 31 Dec 2026) [F10, F20, F24] · 1 S: treasury floor, printer, Mr. Venkat
 
 
-N001a · [warmly] Hello again, everyone. Last class put a price on South Bank's gap; today the Board asks what we do about it.
+N001a · [warmly] Welcome back to the treasury floor, everyone. Last class put a price on South Bank's gap; today the Board asks what we do about it.
 > 1 S: notebook page; title "Interest rate risk 3: strategies, controls and IRRBB"
 
 
@@ -155,7 +156,7 @@ N033 · Put together, that is a four-box table: the gap's sign against the expec
 > 1 B: 2 × 2 table "+gap & ↑: gain · +gap & ↓: defend · −gap & ↑: defend · −gap & ↓: gain" [F6]
 
 
-N034 · One old limit has gone. Older books cap the P-V-zero-one of rupee derivatives at zero point two five per cent of net worth.
+N034 · One old limit has gone. Older books cap the P-V-zero-one, the change in value for a one-basis-point move, of rupee derivatives at zero point two five per cent of net worth.
 > 1 C: trap card "PV01 ≤ 0.25 % of net worth" [F10]
 
 
@@ -163,8 +164,8 @@ N035 · R-B-I deleted that cap on the nineteenth of October twenty twenty-six. T
 > 1 C: trap card "PV01 cap: deleted 19 Oct 2026 ✗ · HTM 5 % rule: stays ✓" [F3, F10]
 
 
-N036 · Examiners plant the deleted cap as if it still stood, and give both opening and closing H-T-M figures to see which one you use. The opening one.
-> 1 N: "Exam traps: deleted PV01 cap as valid ✗ · 5 % of closing HTM ✗ · opening ✓" [F3, F10]
+N036 · Examiners plant the deleted cap as if it still stood.
+> 1 N: "Exam trap: deleted PV01 cap offered as valid ✗" [F10]
 
 
 ## Chapter 2 · Who decides, and who checks
@@ -267,7 +268,7 @@ N060 · Only after it starts will the old gap and duration methods be phased out
 > 1 N: right column "TGA / DGA phase out only after start · quarterly ΔEVE and ΔNII returns now" [F24, F25]
 
 
-N061 · When it starts: nineteen time buckets, and six shock tests for economic value: parallel up and down, steeper, flatter, short rates up, short rates down.
+N061 · When it starts: nineteen time buckets, and six shock tests for economic value: parallel up and down, steeper, flatter, short rates up, short rates down. For N-I-I, two parallel shocks.
 > 1 N: right column "19 buckets · 6 shocks: parallel ↑ ↓ · steepener · flattener · short ↑ · short ↓" [F26]
 
 
@@ -374,7 +375,7 @@ N078 · Three, with no options. An H-T-M book opened the year at eighteen thousa
 
 
 N079 · Nine hundred crore: five per cent of the opening eighteen thousand. The closing figure is the distractor.
-> 1 C: keys "18000 × 5 % = 900" [F3]
+> 1 C: keys "18000 × 5 % = 900 · trap: 5 % of closing 20,000 ✗" [F3]
 
 
 N080 · Four. Which is not correct today? A swap on an H-T-M bond keeps it H-T-M. Rupee derivatives are capped at a P-V-zero-one of zero point two five per cent of net worth. Hedges can cover a portfolio.

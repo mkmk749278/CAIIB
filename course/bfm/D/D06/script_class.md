@@ -1,5 +1,6 @@
 # D06 · "Interest rate risk 2: duration gap, MCLR and EBLR" · CLASS EDITION (script c2, with cue sheet)
 * Status: c2, 2026-12-14: rewritten by Claude from the c1 Gemini draft (2026-11-24, never reviewed; kept as `script_class_c1.md`) with the past-question pass (pastq10: Gemini audit + edits checked by Claude). Content review: `course/bfm/_batches/review_pastq10.md`.
+- **pq10 (2026-12-14) LOCKED: past-question pass, batch 10** (Gemini audit + edits checked by Claude; c2 full rewrite of the unreviewed c1 draft, whole script reviewed; `course/bfm/_batches/review_pastq10.md` 1 H / 7 M / 17 L fixed).
 * Plan: course/bfm/D/plans_D.md §D06 (v4 split: D06 = duration gap, change in equity, Base Rate, MCLR, EBLR, case; D06b = strategies, controls, IRRBB). Course order v4: D05 → D06 → D06b.
 * Syllabus: D5.2 (measurement: the duration part); loan pricing benchmarks (Base Rate, MCLR, EBLR) placed under D5 interest-rate topics on recalled exam evidence.
 * Facts: research/bfm/facts/D5.2_D06.md, rows [F1]–[F32] (ids repaired at c2; F31–F32 added in pastq10). Policy rate: repo 6.00 % after the MPC of 2–4 Dec 2026 (research/bfm/regulatory_updates.md row 120). D05's homework cites D05's fact sheet F20.
@@ -89,7 +90,7 @@ N015 · December twenty twenty-three asked which method R-B-I uses for the sensi
 > 1 C: past-exam badge "Dec 2023: method for MVE sensitivity → DGA"
 
 
-N016 · In statement questions the examiner swaps the two. Earnings and N-I-I: the repricing gap. Net worth and M-V-E: the duration gap.
+N016 · In statement questions the examiner swaps the two. Earnings and N-I-I: the repricing gap. Net worth and M-V-E, the market value of equity: the duration gap.
 > 1 C: trap card "NII → repricing gap (TGA) · MVE → duration gap (DGA) · swapped ✗" [F1]
 
 
@@ -153,8 +154,8 @@ N031 · Thirteen fifty over fifteen hundred: zero point nine. Times one and a ha
 > 1 C: keys "1350 ÷ 1500 = 0.9 × 1.5 = 1.35 · 2 − 1.35 = 0.65" · 2 N: "DGAP = 0.65 y" [F31]
 
 
-N032 · The duration gap formula, with its weight, came more than once in the June twenty twenty-six papers. If a case prints both sets, use what the question names.
-> 1 C: past-exam badge "Jun 2026: D-Gap formula and cases" · 2 N: "RSA / RSL and total A / L both printed → follow the question's words" [F31]
+N032 · The duration gap formula, with its weight, came more than once in the June twenty twenty-six papers. When a case printed both, with total assets and liabilities next to the durations, the recalled key used total liabilities over total assets.
+> 1 C: past-exam badge "Jun 2026: D-Gap formula and cases" · 2 N: "Both printed + durations given with total A / L → recalled key used L ÷ A" [F31]
 
 
 N033 · Your turn. R-S-A eight thousand crore, M-D-A two point eight zero; R-S-L seven thousand two hundred, M-D-L one point two zero. The gap?
@@ -228,7 +229,7 @@ N049 · No. The banking book is held at cost, not marked to market. This is a fa
 
 
 N050 · You met the outlier line last class: a two-hundred-basis-point shock that cuts the banking book's value by more than twenty per cent of net worth.
-> 1 C: card "Outlier: 200 bps shock → banking-book value −20 % of net worth or more" [F10]
+> 1 C: card "Outlier: 200 bps shock → banking-book value falls > 20 % of MVE" [F10]
 
 
 N051 · R-B-I allows book values for a simple version, though market values are better. Where an item's duration is not worked out, the middle of its time bucket stands in.
@@ -281,7 +282,7 @@ N061a · The Base Rate. It ran from July twenty ten until M-C-L-R took over in A
 > 1 N: "Base Rate ✓" [F15]
 
 
-N062 · M-C-L-R has four parts: marginal cost of funds, negative carry on C-R-R, the cash reserve ratio, operating costs, and a tenor premium.
+N062 · M-C-L-R has four parts: marginal cost of funds; negative carry on C-R-R, the cash reserve ratio; operating costs; and a tenor premium.
 > 1 C: names-first card "MCLR = MCF + negative carry on CRR + operating costs + tenor premium" · 2 M: node "MCLR: four parts" [F16]
 
 
@@ -447,7 +448,7 @@ N089k · Two hundred fifty times twenty-nine point four per cent: seventy-three 
 > 1 C: keys "250 × 29.4 % = 73.5 · 1.96 × 2500 × 1.5 % = 73.5" · 2 B: box "ΔE = −₹73.50 cr" [F6, F32]
 
 
-N089l · At the two-hundred-basis-point shock, nineteen point six times two is thirty-nine point two per cent, past the twenty per cent outlier line. Still a fall in value, not a booked loss.
+N089l · If this were its banking book, at the two-hundred-basis-point shock, nineteen point six times two is thirty-nine point two per cent, past the twenty per cent outlier line. Still a fall in value, not a booked loss.
 > 1 C: card "19.6 × 2 = 39.2 % > 20 % → outlier · economic, not accounting" [F9, F10]
 
 
@@ -497,20 +498,20 @@ N100 · The first two. Since October twenty twenty-five, other spread parts may 
 > 1 N: "(i) ✓ (ii) ✓ (iii) ✗" [F16, F25, F26]
 
 
-N101 · Six. Which of these must follow a benchmark? A fixed-rate loan for five years, a loan against the customer's own deposit, a floating home loan, or a loan to a staff member.
-> 1 C: card "Must be benchmark-linked: fixed 5-year · own-deposit loan · floating home loan · staff loan?" · 2 H: 5 s
+N101 · Six. Which of these must be priced over an external benchmark? A fixed-rate loan for five years, a loan against the customer's own deposit, a floating-rate loan to a medium enterprise, or a loan to a staff member.
+> 1 C: card "External benchmark needed: fixed 5-year · own-deposit loan · floating loan to a medium enterprise · staff loan?" · 2 H: 5 s
 
 
-N102 · The floating home loan, and its benchmark must be external. The other three are exempt.
-> 1 N: "Floating home loan ✓ (EBLR) · others exempt" [F23, F28]
+N102 · The floating loan to the medium enterprise, on an external benchmark since April twenty twenty. The other three are exempt.
+> 1 N: "Medium enterprise floating loan ✓ (EBLR from 1 Apr 2020) · others exempt" [F23, F28]
 
 
-N103 · Seven. Banks must publish M-C-L-R every month. For which periods?
-> 1 C: card "MCLR published monthly for which tenors?" · 2 H: 5 s
+N103 · Seven. Which is not a period for which M-C-L-R must be published: overnight, three months, one year, or three years?
+> 1 C: card "NOT a mandatory MCLR tenor: overnight · 3 m · 1 y · 3 y?" · 2 H: 5 s
 
 
-N104 · Overnight, one month, three months, six months and one year. Longer ones are optional.
-> 1 N: "Overnight · 1 m · 3 m · 6 m · 1 y ✓ (longer optional)" [F20]
+N104 · Three years. The five required are overnight, one month, three months, six months and one year; longer ones are optional.
+> 1 N: "3 years ✓ (optional) · required: overnight, 1 m, 3 m, 6 m, 1 y" [F20]
 
 
 N105 · Four boxes on today's branch are empty. Say what goes in each before they fill.

@@ -1,5 +1,6 @@
 # D07b · "RAROC, risk-adjusted performance and EVA: the sums" · CLASS EDITION (script c2, with cue sheet)
 * Status: c2, 2026-12-14: rewritten by Claude from the c1 Gemini draft (2026-11-24, never reviewed; kept as `script_class_c1.md`) with the past-question pass (pastq10: Gemini audit + edits checked by Claude). Content review: `course/bfm/_batches/review_pastq10.md`.
+- **pq10 (2026-12-14) LOCKED: past-question pass, batch 10** (Gemini audit + edits checked by Claude; c2 full rewrite of the unreviewed c1 draft, whole script reviewed; `course/bfm/_batches/review_pastq10.md` 1 H / 7 M / 17 L fixed).
 * Plan: course/bfm/D/plans_D.md §D07b (v4 split from D07). Course order v4: D07 → D07b → DR (Module D revision).
 * Syllabus: D6.3 (economic capital and RAROC: the sums), with RAPM, risk-based pricing, CAPM, WACC and EVA.
 * Facts: research/bfm/facts/D6.3_D07b.md, rows [F1]–[F28] (ids repaired at c2). D07's homework and RAROC / RORAC recall cite D07's fact sheet F30, F33.
@@ -21,7 +22,7 @@ N001 · Bengaluru, South Bank's credit desk. Sahana has two loan files open, and
 > 0 C: rule-version card (Interest Rates on Advances Directions 2025 · ALM Directions 2025 · as at 31 Dec 2026) [F15, F22, F27] · 1 S: credit desk, two files
 
 
-N001a · [warmly] Hi, everyone. Capital got allocated last class; today every rupee of it has to earn its keep.
+N001a · [warmly] Last lesson of Module D, everyone. Capital got allocated last class; today every rupee of it has to earn its keep.
 > 1 S: notebook page; title "RAROC, risk-adjusted performance and EVA: the sums"
 
 
@@ -37,7 +38,7 @@ N004 · And one name from last class. RAROC or RORAC: in which is the return adj
 > 1 C: card "Return adjusted: RAROC or RORAC?" · 2 H: 3 s
 
 
-N005 · RAROC, risk-adjusted return on capital. RORAC adjusts the capital instead.
+N005 · RAROC, risk-adjusted return on capital: expected loss comes off the return, then it is divided by economic capital. RORAC divides an ordinary return by risk-adjusted capital.
 > 1 N: "RAROC: return adjusted ✓ · RORAC: capital adjusted" (D07 fact sheet F33)
 
 
@@ -151,7 +152,7 @@ N031 · So the same ten per cent hides thirty-five against thirteen point seven 
 > 1 G: "35 %" vs "13.75 %" · 2 N: "Riskier: EL ↑ (numerator ↓) · EC ↑ (denominator ↑)" [F16]
 
 
-N032 · Then what rate should Loan B carry? Four parts: funding and running cost, expected loss, and a charge for the capital it ties up.
+N032 · Then what rate should Loan B carry? Four parts: funding cost, running cost, expected loss, and a charge for the capital it ties up.
 > 1 B: box "Minimum rate = cost + EL % + (EC % × hurdle)" [F13, F14]
 
 
@@ -239,7 +240,7 @@ N052 · Short E-V-A numericals came in July twenty twenty-four and again in Dece
 > 1 C: past-exam badge "Jul 2024 · Dec 2026: EVA numericals"
 
 
-N053 · Where does the cost of capital come from? Two refreshers from JAIIB. The cost of equity, by C-A-P-M, the capital asset pricing model.
+N053 · Where does the cost of capital come from? Two quick refreshers. The cost of equity, by C-A-P-M, the capital asset pricing model.
 > 1 C: names-first card "CAPM: cost of equity" [F21]
 
 
@@ -271,8 +272,8 @@ N060 · Zero point four times fourteen point five: five point eight. Zero point 
 > 1 C: keys "0.4 × 14.5 = 5.8 · 0.6 × 6 = 3.6 · 5.8 + 3.6 = 9.4" · 2 B: box "WACC 9.40 %" [F23]
 
 
-N061 · Your turn. Profit after tax eighty-five crore on that thousand crore. E-V-A?
-> 1 C: card "PAT ₹85 cr · capital ₹1,000 cr · WACC 9.4 % → EVA?" · 2 H: 15 s
+N061 · Your turn. Operating profit after tax, before interest, eighty-five crore on that thousand crore. E-V-A?
+> 1 C: card "NOPAT ₹85 cr · capital ₹1,000 cr · WACC 9.4 % → EVA?" · 2 H: 15 s
 
 
 N062 · One thousand times nine point four per cent: ninety-four crore charge. Eighty-five minus ninety-four: minus nine crore.
@@ -283,8 +284,8 @@ N063 · Eighty-five crore of profit, yet nine crore of value destroyed. Accounti
 > 1 N: "Profit counts debt cost only · EVA counts debt + equity" [F25]
 
 
-N064 · And if profit after tax is given, do not take off interest again. It is already after interest and tax.
-> 1 N: "PAT is already after interest and tax" [F24]
+N064 · Match the pieces. With the weighted cost of all capital, use profit before interest. If the profit given is already after interest, charge only the equity, at its cost.
+> 1 N: "WACC × all capital ↔ profit before interest (NOPAT) · profit after interest ↔ equity × Ke" [F24]
 
 
 N065 · One contrast exams like: earnings at risk is this year's possible rupee loss in N-I-I, net interest income, from rate moves. RAROC is return on economic capital, in per cent.
@@ -295,7 +296,7 @@ N066 · Quick check. A loan's RAROC exactly equals its hurdle. Its E-V-A?
 > 1 C: card "RAROC = hurdle → EVA?" · 2 H: 3 s
 
 
-N067 · Zero. The return just covers the capital charge.
+N067 · Zero, when E-V-A is charged on that loan's capital at the hurdle rate: the return just covers the capital charge.
 > 1 N: "EVA = 0 ✓" [F26]
 
 
@@ -305,8 +306,8 @@ N068 · Now one full case, the way today's papers set it. South Bank's corporate
 > 1 S: case folder "Corporate desk (illustrative)"
 
 
-N068a · Capital eight hundred crore, half equity, half debt. The bank's C-R-A-R is twelve per cent. The desk's profit after tax, eighty-six crore.
-> 1 N: "Capital ₹800 cr · 50 / 50 · CRAR 12 % (distractor) · PAT ₹86 cr"
+N068a · Capital eight hundred crore, half equity, half debt. The bank's C-R-A-R is twelve per cent. The desk's operating profit after tax, before interest, eighty-six crore.
+> 1 N: "Capital ₹800 cr · 50 / 50 · CRAR 12 % (distractor) · NOPAT ₹86 cr"
 
 
 N068b · Risk-free six per cent, market twelve, beta one point two. Debt costs ten per cent before tax; tax is thirty per cent.

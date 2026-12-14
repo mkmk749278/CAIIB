@@ -1,5 +1,6 @@
 # D07 · "Profit planning, the banking landscape and economic capital" · CLASS EDITION (script c2, with cue sheet)
 * Status: c2, 2026-12-14: rewritten by Claude from the c1 Gemini draft (2026-11-24, never reviewed; kept as `script_class_c1.md`) with the past-question pass (pastq10: Gemini audit + edits checked by Claude). Content review: `course/bfm/_batches/review_pastq10.md`.
+- **pq10 (2026-12-14) LOCKED: past-question pass, batch 10** (Gemini audit + edits checked by Claude; c2 full rewrite of the unreviewed c1 draft, whole script reviewed; `course/bfm/_batches/review_pastq10.md` 1 H / 7 M / 17 L fixed).
 * Plan: course/bfm/D/plans_D.md §D07 (v4 split: D07 = profit planning, landscape, EL / UL, economic capital and aggregation, RAROC as an idea; D07b = RAROC sums, risk-based pricing, RAPM, CAPM / WACC / EVA). Course order v4: D06b → D07 → D07b.
 * Syllabus: D6.1 (profit planning), D6.2 (risk aggregation and capital allocation), D6.3 concept half (economic vs regulatory capital; why RAROC).
 * Facts: research/bfm/facts/D6.1-D6.3_D07.md, rows [F1]–[F35] (F33–F35 added in pastq10: RAROC / RORAC names and the two recalled properties: verify at review). D06b's homework cites D06b's fact sheet F22.
@@ -21,7 +22,7 @@ N001 · Bengaluru, South Bank's planning room. The year's results are on the tab
 > 0 C: rule-version card (BR Act s. 17, s. 29 · Financial Statements Directions 2025 · Capital Adequacy Directions 2025 · SFB Guidelines 2025 · Payments Banks Guidelines · NaBFID Act 2021 · as at 31 Dec 2026) [F2, F13, F16, F27] · 1 S: planning room, results on the table
 
 
-N001a · [warmly] Hello, everyone. The rate story is done; today South Bank asks a bigger question: how much profit is good profit?
+N001a · [warmly] Right then, everyone. The rate story is done; today South Bank asks a bigger question: how much profit is good profit?
 > 1 S: notebook page; title "Profit planning, the banking landscape and economic capital"
 
 
@@ -92,7 +93,7 @@ N017 · First, interest on an N-P-A, a non-performing asset, stops being booked.
 
 
 N018 · And the part of an N-P-A that is unsecured, after provisions, can carry a risk weight as high as one hundred fifty per cent.
-> 1 N: "Net unsecured NPA: risk weight up to 150 %" [F7]
+> 1 N: "Net unsecured NPA: risk weight up to 150 % (provisions < 20 %)" [F7; Capital Adequacy Directions 2025, NPA risk weights]
 
 
 N019 · One rule builds capital from profit. The Act asks for twenty per cent of net profit to the reserve fund; R-B-I asks banks for at least twenty-five per cent to the statutory reserve.
@@ -243,16 +244,16 @@ N054 · That is why banks use RAROC, risk-adjusted return on capital: a return m
 > 1 C: names-first card "RAROC = Risk-Adjusted Return on Capital" [F33]
 
 
-N055 · Do not mix it with RORAC, return on risk-adjusted capital. In RAROC the return is adjusted for risk; in RORAC the capital is.
-> 1 C: trap card "RAROC: return adjusted · RORAC: capital adjusted" [F33]
+N055 · Do not mix it with RORAC, return on risk-adjusted capital. RAROC takes expected loss off the return, then divides by economic capital. RORAC divides an ordinary return by risk-adjusted capital.
+> 1 C: trap card "RAROC: (return − EL) ÷ economic capital · RORAC: plain return ÷ risk-adjusted capital" [F33]
 
 
 N056 · The full forms and that difference came in June twenty twenty-three.
 > 1 C: past-exam badge "Jun 2023: RAROC vs RORAC full forms"
 
 
-N057 · Two statements about RAROC keep coming back, July twenty twenty-four among them. It puts every business line on an equal footing, and it matches revenue, cost and risk over one period.
-> 1 C: past-exam badge "Jul 2024 and later: RAROC statements" · 2 N: "Equal footing for all business lines · revenue, cost and risk matched over one period" [F34]
+N057 · Two statements about RAROC came in July twenty twenty-four, in more than one shift. It puts every business line on an equal footing, and it matches revenue, cost and risk over one period.
+> 1 C: past-exam badge "Jul 2024 (several shifts): RAROC statements" · 2 N: "Equal footing for all business lines · revenue, cost and risk matched over one period" [F34]
 
 
 N058 · And why is it better than R-O-A, R-O-E or return on capital? That came in July and December twenty twenty-four. Because it accounts for the risk taken to earn the return.
@@ -329,8 +330,8 @@ N075 · Fifty crore. Nine hundred plus sixteen hundred is two thousand five hund
 > 1 C: keys "900 + 1600 = 2500 · √ = 50" · 2 N: "EC = ₹50 cr · benefit ₹20 cr ✓" [F30]
 
 
-N076 · Where does this sit in the rules? In Pillar two: every bank keeps a Board-approved eye-cap, its internal capital adequacy assessment, covering risks beyond Pillar one.
-> 1 C: card "ICAAP: Board-approved · Pillar 2 · risks beyond Pillar 1 (concentration, banking-book rate risk)" [F32]
+N076 · Where does this sit in the rules? In Pillar two: every bank keeps a Board-approved eye-cap, its internal capital adequacy assessment, reviewed at least once a year. It covers risks beyond Pillar one and allocates capital by each line's risk, not its size.
+> 1 C: card "ICAAP: Board-approved · reviewed ≥ yearly · Pillar 2 · risks beyond Pillar 1 · capital by risk, not size" [F32]
 
 
 N077 · Quick check. As rho moves towards plus one, does the diversification benefit grow or shrink?
@@ -387,20 +388,20 @@ N080 · Now seven questions the way past papers put them: full forms, statements
 > 1 C: round card "Past-paper round · 7 questions"
 
 
-N081 · One. Expand RAROC and RORAC, and say what each adjusts.
-> 1 C: card "RAROC? RORAC? What is adjusted?" · 2 H: 5 s
+N081 · One. Which full form is wrong? RAROC, risk-adjusted return on capital. RORAC, return on risk-adjusted capital. R-A-P-M, risk-adjusted pricing model.
+> 1 C: card "Wrong full form: RAROC · RORAC · RAPM = risk-adjusted pricing model?" · 2 H: 5 s
 
 
-N082 · Risk-adjusted return on capital adjusts the return. Return on risk-adjusted capital adjusts the capital.
-> 1 N: "RAROC: return adjusted · RORAC: capital adjusted ✓" [F33]
+N082 · R-A-P-M. It stands for risk-adjusted performance measurement, which you meet next class.
+> 1 N: "RAPM ✗ = risk-adjusted performance measurement" [F33]
 
 
-N083 · Two. Which are correct about RAROC? It treats all business lines on an equal footing. It matches revenue, cost and risk over a period. It ignores allocated economic capital.
-> 1 C: card "(i) equal footing (ii) revenue, cost, risk matched (iii) ignores economic capital" · 2 H: 6 s
+N083 · Two. Which are correct about RAROC? It treats all business lines on an equal footing. It matches revenue, cost and risk over a period. A desk with higher RAROC but lower rupee profit can still be the better desk.
+> 1 C: card "(i) equal footing (ii) revenue, cost, risk matched (iii) higher RAROC, lower profit, still better" · 2 H: 6 s
 
 
-N084 · One and two. Economic capital is its denominator.
-> 1 N: "(i) ✓ (ii) ✓ · (iii) ✗" [F34]
+N084 · All three. Return is judged against the capital its risk needs, not by rupee size.
+> 1 N: "(i) ✓ (ii) ✓ (iii) ✓" [F34, F35]
 
 
 N085 · Three. Which is not permitted for a payments bank? Demand deposits up to two lakh; seventy-five per cent in short Government securities; credit cards for salaried customers.
