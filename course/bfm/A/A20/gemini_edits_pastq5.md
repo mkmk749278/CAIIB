@@ -9,48 +9,34 @@ Row 1 · COVERED · N037, N037+ · IFSCA Act 2019 sets up regulator; Act trap sh
 ## Edits
 
 ```
-N006 | This topic has appeared in every exam cycle from June 2023 through December 2026, most often on the unified regulator, minimum capital, and ring-fencing rules.
-N037 + | Catch the Act trap: an I-F-S-C itself is approved under Section 18 of the S-E-Z Act, 2005, whereas the unified regulator I-F-S-C-A was created under the I-F-S-C-A Act, 2019.
-N037 + | I-F-S-C-A's Authority consists of nine members with a three-year tenure, headquartered in Gandhinagar. [FACT?]
-N040 + | Questions on I-F-S-C-A as the unified regulator and licensing authority have shown up repeatedly across June 2023, December 2023, July 2024, December 2024, June 2026, and December 2026.
-N040 + | In earlier papers, candidates often saw simple one-line questions naming the regulator; from 2024 to 2026, examiners pair I-F-S-C-A licensing with older R-B-I permission statements inside multi-statement checklists.
-N054 + | Both public sector and private sector Indian banks authorised to deal in foreign exchange, along with wholly owned subsidiaries of foreign banks in India and foreign banks, are eligible—only co-operative banks are excluded.
-N054 + | Watch the recurring statement trap in 2024 and 2025 papers claiming private sector banks cannot open an I-B-U; that statement is always false.
-N054 + | Keep the names straight too: I-B-U stands for I-F-S-C Banking Unit—never International Business Unit—and tax and S-E-Z rules often refer to the same unit as an Offshore Banking Unit, or O-B-U.
-N056 + | That twenty million dollar parent capital floor for an I-B-U has turned up in nearly every cycle since June 2023, including July 2024, December 2024, and June 2026.
-N057 + | Watch out: older exam questions and recall notes still claim a parent bank can open only one I-B-U per I-F-S-C—that was the old rule until 6 July 2023, so treat it as an outdated exam trap.
-N058 + | Do not confuse the licence with the N-O-C: I-F-S-C-A grants the I-B-U licence, while R-B-I only issues the home-regulator No Objection Letter for Indian banks—older pre-2020 questions that say prior R-B-I permission reflect the superseded 2015 circular.
-N063a + | In December 2023, that superseded five percent single-borrower rule even appeared as a numerical on a parent bank's Tier one capital; remember today's rule leaves exposure limits to I-F-S-C-A directions and home-regulator norms, so only fall back to five percent single or ten percent group if an old-rule prompt explicitly gives those percentages.
-N072 + | If a multi-statement question says I-B-Us cannot open savings accounts for anyone, that reflects the superseded pre-2020 R-B-I rule—today, individuals can hold savings accounts, and only corporates and non-individuals are restricted to current and term deposits.
-N073 | An I-B-U opens no domestic rupee customer accounts, keeps separate Nostro accounts from its parent's domestic branches, and may maintain one Special Non-Resident Rupee Account funded solely from specified foreign currencies to pay administrative and statutory expenses.
-N074 + | The ban on entering Indian domestic money markets came up repeatedly in December 2023 as the wrong statement in multi-statement checks on I-B-Us.
-N074 + | Examiners love framing this as a which-statement-is-incorrect or NOT question, hiding domestic money-market access right beside true points like C-R-R and S-L-R exemption.
-N090 | July 2024: R-B-I allowed resident individuals to remit under L-R-S—within the overall two hundred fifty thousand dollar per financial year ceiling—into I-F-S-C foreign-currency accounts for all permissible L-R-S purposes, while keeping resident-to-resident domestic settlements barred.
-N096 + | Now let us work a realistic multi-step branch case study in the 2025 to 2026 exam style, where you derive intermediate figures first.
-N096 + | Konkan Overseas Bank runs a GIFT City I-B-U. At yesterday's close, its deposit book holds eighteen million dollars in corporate term deposits, seven million dollars in inter-bank foreign currency borrowings, eight point four million dollars in N-R-I individual savings and term deposits, and three point six million dollars in resident individual L-R-S deposits.
-N096 + | Step one: which deposits attract the daily three percent R-D-R-R, and what is today's required R-D-R-R amount? [hold 10s]
-N096 + | Corporate term deposits and inter-bank borrowings are exempt from C-R-R, S-L-R, and R-D-R-R. Only individual deposits count. On your twelve-digit calculator, key eight point four, plus, three point six, equals, twelve million dollars; then key times, three, percent, equals, zero point three six million, which is three hundred sixty thousand dollars.
-N096 + | Step two: the I-B-U currently holds two hundred ninety-five thousand dollars in eligible specified foreign-currency Nostro balances and investment-grade sovereign Treasury bills toward R-D-R-R. What shortfall must the treasury desk top up today? [hold 8s]
-N096 + | Key three hundred sixty thousand, minus, two hundred ninety-five thousand, equals, sixty-five thousand dollars to top up before close.
-N096 + | Step three: the parent bank currently allocates twenty-four million dollars of capital to this I-B-U and now plans to convert it into an I-B-C subsidiary with I-F-S-C-A's prior approval. How much additional capital must the parent bring in, and what changes on statutory reserves? [hold 8s]
-N096 + | An I-B-C requires fifty million dollars of minimum capital. Key fifty, minus, twenty-four, equals, twenty-six million dollars of additional capital. Once converted into an I-B-C subsidiary, it loses the I-B-U reserve exemption and must maintain statutory reserves under the Banking Regulation Act and R-B-I Act.
-N096 + | Step four: one Indian exporter client holds one point five million dollars of export proceeds in a Foreign Currency Account at this I-B-U and pays six hundred twenty thousand dollars for raw-material imports. What unutilised balance remains, and within how many months from receipt must it be repatriated? [hold 8s]
-N096 + | Key one million five hundred thousand, minus, six hundred twenty thousand, equals, eight hundred eighty thousand dollars. Under the October 2025 FEMA amendment, an exporter's I-F-S-C Foreign Currency Account gets three months from receipt to repatriate unused balances, instead of the end of the next month in other foreign jurisdictions.
-N099 + | Before we wrap up, here is a seven-question past-exam round in recent exam styles.
-N099 + | Question one: consider three statements on setting up an I-B-U. One: an I-F-S-C is approved under Section 18 of the S-E-Z Act, 2005. Two: private sector Indian banks authorised to deal in foreign exchange cannot open an I-B-U. Three: a parent bank is restricted to only one I-B-U per I-F-S-C. Which statements are correct? [hold 8s]
-N099 + | Only statement one is correct. Both public and private sector Indian banks are eligible, and the one-I-B-U limit was removed in July 2023.
-N099 + | Question two: which of the following is NOT permitted for an I-B-U—underwriting overseas rupee bonds, opening an individual savings account, lending in Mumbai's domestic call money market, or keeping one Special Non-Resident Rupee Account for administrative expenses? [hold 6s]
-N099 + | Lending in Mumbai's domestic call money market is not permitted, because I-B-Us are ring-fenced from domestic money, forex, and payment systems.
-N099 + | Question three, no options—work out the exact dollar figure. An I-B-U closes yesterday with fourteen million dollars in corporate term deposits, five point five million dollars in N-R-I individual deposits, and one point five million dollars in resident individual L-R-S deposits. What daily R-D-R-R must it maintain today? [hold 10s]
-N099 + | Two hundred ten thousand dollars. Corporate deposits are exempt, so total individual deposits are seven million dollars, and three percent of seven million is two hundred ten thousand dollars.
-N099 + | Question four: a branch officer says that for an Indian public sector bank's GIFT City I-B-U, R-B-I grants the licence, provides Lender of Last Resort support, and D-I-C-G-C automatically covers deposits up to five lakh rupees. How many of those three claims are right? [hold 8s]
-N099 + | Zero—all three are wrong. I-F-S-C-A grants the licence while R-B-I only gives the home-regulator N-O-C, Lender of Last Resort support is unavailable, and D-I-C-G-C cover applies only where the D-I-C-G-C Act applies.
-N099 + | Question five: consider three statements on GIFT City in 2026. One: an I-F-S-C unit gets a hundred percent income-tax deduction for any twenty consecutive years out of twenty-five. Two: a GIFT City F-P-I regulated by I-F-S-C-A may accept up to one hundred percent aggregate N-R-I, O-C-I, and resident corpus on meeting S-E-B-I's conditions. Three: foreign-currency trades on recognised I-F-S-C exchanges attract Securities Transaction Tax. Which statements are correct? [hold 8s]
-N099 + | Statements one and two are correct; statement three is false because eligible foreign-currency trades on I-F-S-C exchanges carry zero S-T-T and C-T-T.
-N099 + | Question six, no options: an Indian bank wants to set up a new I-F-S-C Banking Company subsidiary in GIFT City rather than an I-B-U branch. What minimum regulatory capital in million dollars is required? [hold 5s]
-N099 + | Fifty million dollars, compared with twenty million dollars at parent level for an I-B-U branch.
-N099 + | Question seven: in November 2026, an overseas fund asks an A-D Category-One bank with an I-B-U to sell it a rupee non-deliverable derivative contract purely to speculate on the rupee. Can the bank execute this deal? [hold 6s]
-N099 + | No. Under R-B-I's October 2026 circular, A-D Category-One banks with an I-B-U may offer rupee non-deliverable derivative contracts to non-residents only for hedging.
+N006 | Today's topic has come up in almost every exam cycle since June twenty twenty-three, most often as who licenses an I-B-U, its minimum capital, and what it may not do.
+N037 + | Keep two Acts apart, because options mix them. An I-F-S-C itself is approved under section eighteen of the S-E-Z Act, twenty oh five; the regulator, I-F-S-C-A, was created by the I-F-S-C-A Act, twenty nineteen.
+N037 + | December twenty twenty-six even asked how the Authority is made up: nine members, a chairperson, one each from R-B-I, S-E-B-I, I-R-D-A-I and P-F-R-D-A, two from the Finance Ministry and two more, each for a term of three years.
+N040 + | Who licenses an I-B-U came up in June twenty twenty-three, December twenty twenty-four and December twenty twenty-six. The older papers asked it in one line; the newer ones hide "prior R-B-I permission" inside a set of statements, so read each one.
+N054 + | So public and private sector Indian banks that deal in foreign exchange can both apply, and so can foreign banks; only co-operative banks are left out. A statement saying private banks cannot open an I-B-U is false.
+N054 + | And keep the name straight: I-B-U means I-F-S-C Banking Unit, not "International Business Unit", as one recalled paper put it.
+N056 + | That twenty million dollar figure is the single most asked point here: July twenty twenty-four, December twenty twenty-four, and several shifts in June twenty twenty-six.
+N057 + | Some recall answers still pick "only one I-B-U per bank". That was the old rule, before July twenty twenty-three; don't fall for it.
+N058 + | So the licence comes from I-F-S-C-A; R-B-I, as the home regulator of an Indian bank, gives only the No Objection Letter. A statement asking for "prior R-B-I permission" reflects the old twenty fifteen circular.
+N074 + | In December twenty twenty-three this was the wrong statement in a "which is incorrect" question, hidden next to true points like the C-R-R and S-L-R exemption.
+N099 + | Before the round, one branch file in today's style. Deccan Bank's I-B-U closed yesterday with eighteen million dollars of corporate term deposits, seven million of inter-bank borrowings, eight point four million of N-R-I individual deposits, and three point six million of resident individuals' L-R-S deposits.
+N099 + | Step one: which deposits attract the three per cent R-D-R-R, and how much must it hold today? [hold 10s]
+N099 + | Only deposits from individuals. Eight point four plus three point six is twelve million dollars; twelve times three per cent is zero point three six million, three hundred sixty thousand dollars.
+N099 + | Step two: it now holds two hundred ninety-five thousand dollars in eligible foreign-currency Nostro balances and investment-grade sovereign bills. What must the treasury add before close? [hold 8s]
+N099 + | Three hundred sixty thousand minus two hundred ninety-five thousand: sixty-five thousand dollars.
+N099 + | Step three: Deccan Bank wants to turn this I-B-U into an I-F-S-C Banking Company subsidiary. If twenty-four million dollars of capital is allocated today, how much more must it bring, and what changes on reserves? [hold 10s]
+N099 + | An I-B-C needs fifty million: fifty minus twenty-four is twenty-six million dollars more. And as a subsidiary it loses the I-B-U's C-R-R and S-L-R exemption: statutory reserves apply under the Banking Regulation Act and the R-B-I Act.
+N099 + | Step four: an Indian exporting company asks the I-B-U for a savings account. Can it have one? [hold 6s]
+N099 + | No. Companies and other entities get current and term deposits only; savings accounts are for individuals.
+N099 + | Now the past-exam round: four questions in today's forms.
+N099 + | Question one, three statements. One: an I-F-S-C is approved under section eighteen of the S-E-Z Act. Two: private sector Indian banks cannot open an I-B-U. Three: a bank may open only one I-B-U per I-F-S-C. Which are correct? [hold 10s]
+N099 + | Only one. Private banks are eligible, and the one-I-B-U limit went in July twenty twenty-three.
+N099 + | Question two, the negative form. Which is NOT allowed for an I-B-U: underwriting overseas rupee bonds, an individual's savings account, lending in Mumbai's call money market, or one Special Non-Resident Rupee account for its expenses? [hold 8s]
+N099 + | Lending in the call money market. I-B-Us are kept out of domestic money, forex and payment systems.
+N099 + | Question three: an officer says that for an Indian bank's I-B-U, R-B-I grants the licence, R-B-I stands as lender of last resort, and D-I-C-G-C insures its deposits up to five lakh rupees. How many of the three are right? [hold 8s]
+N099 + | None. I-F-S-C-A grants the licence, there is no lender-of-last-resort support, and D-I-C-G-C cover does not reach I-B-U deposits.
+N099 + | Question four, three statements. One: an I-F-S-C unit may deduct all its eligible income for twenty consecutive years of its choice out of twenty-five. Two: an I-B-U keeps C-R-R and S-L-R on deposits from companies. Three: eligible foreign-currency trades on I-F-S-C exchanges pay no Securities Transaction Tax. Which are correct? [hold 10s]
+N099 + | One and three. Only individuals' deposits carry a reserve at an I-B-U, the three per cent R-D-R-R.
 ```
 
 ## Facts to add
