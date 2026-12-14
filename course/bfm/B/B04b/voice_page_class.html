@@ -1,0 +1,150 @@
+<title>B04b Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>B04b voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>Say: "Pillar One / Two / Three"; numbers in words; acronyms hyphenated here (say_it_right writes them plain).</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/bfm/B/B04b/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Warm-up + Chapter 1 · Pillar Two: the four principles + Chapter 2 · The bank's own mirror: ICAAP + Chapter 3 · R-B-I's mirror: SREP (N001–N050)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N050", "text": "Welcome back, everyone. Last class ended with two mirrors facing each other; today we find out who looks into each one. First, the homework. Pillar One gives capital for three risks. Which three? Credit risk, market risk and operational risk. Now the harder half. A risk your branch faces that none of those three covers. What did you write? Here are some good answers. Too many loans to one industry, which is concentration risk. Interest rates moving against the bank's loans and deposits, which is interest rate risk in the banking book. Running short of cash. A bad business decision. A bad name in the papers. Each one real, and none with a Pillar One charge. So who makes sure the bank holds capital for those? That's Pillar Two. And who makes sure the public can see it all? Pillar Three. Today, both. Start with the purpose. Pillar One is a minimum, for three risks. Pillar Two's job, in Basel's words, is to make sure banks have enough capital for all the risks in their business, and to push them to manage risk better. In India RBI calls it the Supervisory Review and Evaluation Process, SREP. Hold on to that name; it comes back in chapter three. Pillar Two looks at three kinds of gap. Risks Pillar One counts, but not fully, like concentration. Risks Pillar One doesn't count at all, like interest rate risk in the banking book, or strategic risk. And things outside the bank, like the business cycle. Now a trap. Some coaching keys say Pillar Two needs capital for credit, market and operational risk. That's Pillar One's list. Pillar Two's answer is all material risks, those three and everything Pillar One misses. And one more idea people miss. More capital is not the only answer to more risk. Basel says a bank can also tighten limits, raise provisions, and fix its controls. Capital can't stand in for a broken process. Basel set down four principles for this review. Try to guess the first. Who should check the bank's capital first, before anyone else? The bank itself. Principle one: a bank should have a process for judging its overall capital against its risk profile, and a strategy for keeping its capital there. Principle two: the supervisor reviews and evaluates that process, and acts if it isn't satisfied. Principle three: the supervisor should expect banks to run above the minimum, and be able to demand more than the minimum. Principle four: the supervisor should step in early, before capital falls below the minimum, and demand quick repair if it does. Here's a neat way to hold them, and it's RBI's own split. Principles one and three are what's expected of the bank. Principles two and four are the supervisor's job. The four principles came up twice in December twenty twenty-three: once as how many principles, and once as which of these is not one of them. Why run above the minimum, under principle three? Because ratios move as business moves, raising capital in a hurry is costly, and falling below the line is serious. So a cushion is simply sense. And what can the supervisor do early, under principle four? Watch the bank more closely, stop its dividends, ask for a plan to rebuild capital, or demand new capital at once. Check. Which two of the four principles describe the supervisor's job? Two and four. And in one word, which risks does Pillar Two want capital for? All. All material risks, not just Pillar One's three. That's the frame for everything else today. Recall. Principle one asks the bank for a process. What do you think that process is called? The Internal Capital Adequacy Assessment Process, ICAAP. Say it slowly once; you'll be asked for the full form. Internal, Capital, Adequacy, Assessment, Process. Under it, the bank makes its own assessment of all its risks and holds enough capital for them, on top of its Pillar One calculation. ICAAP questions came in every shift of July twenty twenty-four, and again in December twenty twenty-six, on who approves it and on the ICAAP document. So who must have one? Every bank. And at two levels: solo, for each bank in the group, and consolidated, for the group as a whole. Even a foreign bank's branches here, for their Indian business. Who's responsible for it? Pause. Is it the risk department? The Board of Directors. The ultimate responsibility for designing and running it is the Board's. For a foreign bank's branches, it's the chief executive officer. The Board approves its structure, and at least once a year it checks and records whether the process is doing its job. Under the Board sits the risk function and its chief risk officer, the CRO, from our second class. Independent of business, reporting straight to the top. And the Board needs a management information system, MIS, that tells it the whole risk picture, on time, including what's off the balance sheet. What goes into it? All material risks. RBI's own list has fifteen examples. You don't need all fifteen word for word; know the big ones. Interest rate risk in the banking book, concentration, liquidity, settlement, reputation, strategic, model risk, and the newer ones, cyber and outsourcing. And one RBI adds by name: currency-induced credit risk. A borrower with an unhedged foreign currency loan can't repay when the rupee falls. That becomes the bank's credit loss, so the ICAAP must measure it. Does a small bank need a complex model? No. The rule is proportionality: the sophistication matches the bank's size and complexity. A simple bank can start from its biggest losses of the last three to five years and a short list of its main risks. But every ICAAP must look forward, not just back, must be reviewed independently, and must include stress tests, the what-if tests from our second class. Stress testing depth depends on size. RBI sorts banks by risk-weighted assets. Group A, above two thousand billion rupees, runs the full programme, including reverse stress tests. Group C, below five hundred billion, at least simple sensitivity tests. Group B sits between. Reverse stress test: start from the result, the bank's capital wiped out, and ask what would have to happen to get there. The big banks must do it regularly. Then the paper. The ICAAP document, approved by the Board, goes to RBI every year. By when? It must reach RBI by the end of the first quarter of the financial year, that is, by the end of June. It has eight sections, from the executive summary to how the bank uses the ICAAP inside its own decisions. That last one matters: RBI wants it used for real, in capital allocation, pricing and budgets, not filed away. Check. Who bears the ultimate responsibility for a bank's ICAAP? The Board of Directors. And at what levels must it be prepared? Solo and consolidated. The bank's own mirror: its own assessment, every risk, the Board in charge, a document every year. Recall. What's Pillar Two called in India? SREP, the Supervisory Review and Evaluation Process. This is the second mirror. The bank looks at itself through the ICAAP. RBI looks at the bank's look through the SREP. So here's the exam's favourite pair. ICAAP is done by the bank. SREP is done by RBI. If an option says the bank conducts the SREP, cross it out. RBI runs it as part of its risk-based supervision, which you met in our second class, using the bank's returns and its ICAAP document. What does RBI check? Whether the ICAAP is good enough for the bank's size and risks, and whether the capital it arrives at is enough. Notice something: RBI does not try to make the Pillar One ratio and the ICAAP number match. They cover different risks. And if RBI isn't satisfied? It can expect capital above the minimum, and set a higher ratio for that bank. That's a Pillar Two add-on, and it sits on top of the buffers you'll meet next class. It can also talk directly with top management, and bring in outside experts to review the ICAAP. Check. Who conducts the SREP? RBI. And can RBI ask one bank to hold more than the minimum ratio? Yes, under Pillar Two. Two mirrors: the bank looks at itself, RBI looks at the bank's look, and RBI can ask for more."}]}, {"file": "part_2.mp3", "section": "Chapter 4 · Pillar Three: the shop window + A branch case + Past-exam round + Rebuilding it + Close (N051–N091)", "turns": [{"speaker": "Teacher", "first": "N051", "last": "N091", "text": "Recall. What's Pillar Three about? Disclosure. The idea is market discipline. If depositors, investors and analysts can see a bank's capital and risks, they reward the careful bank and punish the careless one. So the bank behaves better. It complements the other two pillars; it doesn't replace them. And it isn't marketing or a way to raise capital. It's information, in fixed formats. What counts as material, worth disclosing? Basel and RBI use a user test: if leaving it out could change a reader's decision, it's material. No fixed rupee threshold. The Board approves a formal disclosure policy. And the disclosures must be checked, but they need not be audited by an external auditor, unless RBI says so. Now the question that's asked. How often? At least every half year. But three tables, capital adequacy, credit risk in general, and credit risk under the standardised approach, at least every quarter. Their table numbers are DF two, DF three and DF four. Disclosure frequency, with exactly those three tables, was asked in December twenty twenty-six. Where? With the financial results, or at least on the website, in a Regulatory Disclosures Section linked from the home page, with three years of archive. And a bank that isn't listed must disclose too. At what level? The top consolidated level of the group. A bank that isn't the top of its group discloses on its own. And if a bank doesn't disclose? RBI can penalise it, including a money penalty. Basel sets five guiding principles for these disclosures. They should be clear, comprehensive, meaningful to users, consistent over time, and comparable across banks. The number five was asked in December twenty twenty-three. One exception Basel allows. If a detail is truly proprietary or confidential, a bank may hold it back, but it must give the general picture and say that it held something back, and why. Check. Name the Pillar Three tables that go out every quarter. Capital adequacy and the two credit risk tables, DF two, three and four. And how many guiding principles does Basel set for Pillar Three? Five. A shop window, opened at least twice a year, some panes every quarter. Before the round, one case in today's exam style. You work out each step yourself. A bank, figures illustrative. Risk-weighted assets one lakh eighty thousand crore rupees. Capital twenty-two thousand five hundred crore. Step one. Which stress-testing group is it in? Remember, one billion is one hundred crore. One lakh eighty thousand divided by one hundred, one thousand eight hundred billion. Between five hundred and two thousand. Group B. Step two. Its capital ratio, and its room above eleven point five percent, the minimum with the buffer, from our second class. Twenty-two thousand five hundred divided by one lakh eighty thousand, zero point one two five. Twelve point five percent. Room, one percentage point. One percent of one lakh eighty thousand is one thousand eight hundred crore. Step three. Its ICAAP finds a heavy concentration in one industry, with no Pillar One charge for it. In SREP, RBI sets it a ratio one percentage point higher. How much room is left now? None. The add-on takes the whole one point. The bank is exactly at its new line, so it needs more capital or less risk. The bank found the risk; RBI set the add-on. Two traps in that case. Dividing by one thousand instead of one hundred to get billions. And saying the bank set its own add-on. Now eight questions in the forms past papers have used. Keep score. One. Give the full form of ICAAP. Internal Capital Adequacy Assessment Process. Two. How many key principles did Basel lay down for the supervisory review process? Four. Three, statement form. One: Pillar Two needs capital only for credit, market and operational risk. Two: under principle three, supervisors can require capital above the minimum. Three: Pillar Two can be met with better controls, not only capital. Which are correct? Two and three only. Pillar Two is about all material risks. Four. A bank's Pillar Three report sits on its website, but there's no link from the home page, and only last year's report is kept. Which two rules are broken? The home-page link to the Regulatory Disclosures Section, and the three-year archive. Five. Name any four risks RBI lists for the ICAAP that Pillar One doesn't fully capture. Any four of these: interest rate risk in the banking book, concentration, liquidity, settlement, reputation, strategic, model, cyber, outsourcing. Six. By when must the ICAAP document reach RBI? By the end of the first quarter of the financial year: the end of June. Seven, statement form. One: Pillar Three disclosures must be audited by an external auditor. Two: an unlisted bank must also make Pillar Three disclosures. Three: Pillar Three applies at the top consolidated level. Which are correct? Two and three only. External audit isn't required unless specified. Eight. Which stress test must the largest banks, Group A, run regularly, that a small bank need not? The reverse stress test: start from capital wiped out and work back to what could cause it. Count your score. Six or more, you're ready. Fewer, go back to the chapter that tripped you. Let's rebuild the whole lesson without looking. Say each part before I draw it. Pillar Two: why does it exist? Capital for all material risks, and better risk management. Four principles: one and three for the bank, two and four for the supervisor. The bank's mirror? ICAAP. Every bank, solo and consolidated, the Board in charge, all risks, stress tests, a document by the end of June. RBI's mirror? SREP. Done by RBI, inside risk-based supervision, and it can add capital. The shop window? Pillar Three. Disclosure for market discipline, at least half-yearly, three tables quarterly, five principles. That's the map. So now you can say what Pillar Two asks for and why, tell the ICAAP from the SREP, and say what a bank must disclose, how often and where. Homework. Last class you met Basel One's Tier One: equity, some preference shares, disclosed reserves. Which part of that do you think Basel Three wants most of, and why? Coming up: the layers of capital, which ones count most, and the buffers that sit on top. That's the bank's mirror, the regulator's mirror and the shop window. Rest now, and next class we build the capital stack itself."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>
