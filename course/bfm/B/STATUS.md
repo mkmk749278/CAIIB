@@ -12,7 +12,7 @@ voice page. This session edits only `course/bfm/B/**`, `research/bfm/facts/B*`, 
 | B03 | done (`B4.3_B03.md`, row 19) | **c3.1 LOCKED (2026-12-14)** | pastqB1 full review fixed | `B03/voice_page_class.html` (3 parts) | #215 |
 | B04 | done (`B3.1-B3.6-D2.1_B04.md`, F1–F32) | **c1.1 LOCKED (2026-12-14)** | `_batches/review_B2.md` fixed | `B04/voice_page_class.html` (3 parts) | #216 |
 | B04b | done (`B3.11-B3.12-D2.3-D2.4_B04b.md`, F1–F34) | **c1.1 LOCKED (2026-12-14)** | `_batches/review_B2.md` fixed | `B04b/voice_page_class.html` (2 parts) | #216 |
-| B05 | | | | | |
+| B05 | done (`B3.13-B3.16-D2.1-D2.2_B05.md`, F1–F42) | **c1.1 LOCKED (2026-12-14)** | `_batches/review_B3.md` fixed | `B05/voice_page_class.html` (3 parts) | #217 |
 | B06 | | | | | |
 | B07 | | | | | |
 | B07b | | | | | |
