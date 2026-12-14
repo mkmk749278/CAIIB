@@ -2,6 +2,7 @@
 
 - **c2 (2026-12-14)**: file renamed `script_class.md`; sameness pass (template slots rewritten as lesson transitions, no fact or number changed). Never reviewed before: the Module B batch-1 content review covers the whole script; then the past-question pass.
 - **c3 (2026-12-14)**: past-question pass pastqB1 (Gemini audit, every edit checked by Claude): probability-weighted mean and variance N045a–i [F19], C-V and scaling exam mentions and traps (N055a–b, N085a–b), variance-vs-S-D trap N032a–b, volatility defined N071a–b, a branch case N092a–l just before the round, seven recent-paper questions N098a–n (twelve in all). Dropped: an unsourced "sensitivity × instability" definition of volatility and a round statement that repeated the N090 check. Case and round sums checked by hand twice (Alpha 20/25/5, Beta 25/49/7, Gamma 12, C-V 0.25/0.28/0.30; 3 % → 9 %; 10 % / 24; 0.8 %; 14 %; 0.33 vs 0.40; 93.2).
+- **LOCKED c3.1 (2026-12-14)**: `_batches/review_pastqB1.md` (0 H / 3 M / 6 L) fixed: N098f keys one product at a time (basic calculator works left to right); N003 "seven of the last eight cycles", December 2026 five-mark cases; round Q4 (68 % range) and Q11 (same mean, compare S-D) replaced; L1–L6 done (`check_b03.py` now covers every c3 sum; template "some of you / others" lines rewritten; C-V short form; Basel 1996 past tense; N085b wording; N012 no longer gives the answers).
 
 - **Syllabus**: B4.3 (the measurement part; VaR itself in B09 and B09b); prepares C5.3. **Facts**:
   `research/bfm/facts/B4.3_B03.md`; rows cited as [F12]. Every sum is in `numericals.md` and checked two ways by
@@ -35,8 +36,8 @@ N001 · Hi everyone. Pen, notebook and calculator, please. This one is a working
 N002 · Last two classes were words. Today is numbers. By the end, you'll find a standard deviation with just these keys, and you'll scale volatility from one day to a year, and back.
 > 1 C: goal card "today: SD on a basic calculator · volatility over time, both ways" · 2 B: underline "both ways"
 
-N003 · Mean, variance, standard deviation, and volatility have come up in every exam cycle from June twenty twenty-three through December twenty twenty-six, including five-mark case studies in June twenty twenty-six and December twenty twenty-six.
-> 1 S: exam chips "Statistics · 5 of 7 cycles" · "Jun 2026: variance case · mean-variance ×2" [fact sheet, exam evidence]
+N003 · Mean, variance, standard deviation and volatility have come up in seven of the last eight exam cycles, and in December twenty twenty-six as five-mark case studies.
+> 1 S: exam chips "Statistics · 7 of 8 cycles" · "Dec 2026: 5-mark cases" [fact sheet, exam evidence]
 
 N004 · Keep the calculator next to you, and a pen. When I say try it, pause the video and press the keys yourself. Watching isn't the same as doing.
 > 1 S: the pause icon "your turn = pause and press" · 2 N: "watching ≠ doing" · H: 2 s
@@ -64,8 +65,8 @@ N010 · Now picture two branches over five days. Same average shortfall, five th
 N011 · Branch B's days are one, nine, two, ten and three thousand. Same average, five. So which branch is riskier? Same average, so same risk?
 > 1 S: Branch B: dots "1 9 2 10 3", far from the line · 2 S: cloud "Some of you": "same average = same risk" · 3 S: cloud "Others": "B swings more" · H: 4 s
 
-N012 · Others are saying: Branch B, it swings more. You're right, and in ten minutes you'll put a number on it. Branch A will come out at about one point four. Branch B, about three point seven.
-> 1 S: the "Others" cloud gets a small "?" for now · 2 N: "a number for the swing: coming in chapter 2"
+N012 · If you said Branch B, because it swings more, you're right, and in ten minutes you'll put a number on it. Branch B's number will come out more than twice as big as A's.
+> 1 S: the "B swings more" cloud gets a small tick · 2 N: "a number for the swing: coming in chapter 2"
 
 ## Chapter 1 · Mean and deviation
 
@@ -229,7 +230,7 @@ N052 · Four. Now a case, the kind the exam likes. Portfolio P earns ten percent
 N053 · Q earns more, P swings less. Here neither rule is enough, since both mean and S-D differ. So we divide.
 > 1 S: clouds "Q: earns more" · "P: swings less" · 2 N: "both differ → divide"
 
-N054 · The coefficient of variation is S-D divided by mean. Risk per unit of return. For P, five divided by ten, point five. For Q, nine divided by fifteen, point six.
+N054 · The coefficient of variation, C-V for short, is S-D divided by mean. Risk per unit of return. For P, five divided by ten, point five. For Q, nine divided by fifteen, point six.
 > 1 C: rule card "CV = σ ÷ mean" [F7] · 2 S: the calculator "5 ÷ 10 = 0.5" · "9 ÷ 15 = 0.6"
 
 N055 · Lower is better. P carries less risk for each unit of return. So, the rules. Same mean, pick the lower S-D. Same S-D, pick the higher mean. Both different, compare the C-V.
@@ -265,7 +266,7 @@ N062 · Two S-Ds is four. Five minus four, one. Five plus four, nine. So between
 N063 · One more idea, and we'll use it fully later in Module B. Risk managers care about one side only, the losses. That's one tail.
 > 1 S: the left tail of the curve shades red, "one tail = losses"
 
-N064 · In the exam you'll be given the number of S-Ds for one tail. About one point six five for ninety-five percent, and two point three three for ninety-nine percent. Basel's value at risk uses ninety-nine percent, one-tailed.
+N064 · In the exam you'll be given the number of S-Ds for one tail. About one point six five for ninety-five percent, and two point three three for ninety-nine percent. Basel's nineteen ninety-six value-at-risk standard uses ninety-nine percent, one-tailed.
 > 1 S: two tags on the left tail "1.65σ · 95% one-tailed" · "2.33σ · 99% one-tailed" [F10, F11] · 2 N: "VaR: B09"
 
 N065 · Two on the bell and the choice. About what share of outcomes lies within one S-D of the mean?
@@ -297,11 +298,11 @@ N071a · In risk management, volatility means how widely a value swings around i
 N071b · So a share that moves between five hundred, five hundred and fifty and four hundred and sixty is more volatile than one that moves between five hundred, five hundred and five and four hundred and ninety-eight. Its values sit farther from the mean.
 > 1 S: two price strips "500 · 550 · 460" and "500 · 505 · 498" · 2 B: wider band around the first
 
-N072 · Here's the question. A share's daily volatility is one percent. What's its volatility over a year of two hundred and fifty trading days? Some of you are saying: two hundred and fifty percent. Others: something smaller. Lock it.
-> 1 S: clouds "Some of you": "1% × 250 = 250%" · "Others": "smaller" · 2 C: pause card · H: 4 s
+N072 · Here's the question. A share's daily volatility is one percent. Over a year of two hundred and fifty trading days, is it two hundred and fifty percent, or something smaller? Lock it.
+> 1 S: two answer cards "1% × 250 = 250%?" · "smaller?" · 2 C: pause card · H: 4 s
 
 N073 · Smaller. Much smaller. Volatility doesn't grow with time. It grows with the square root of time.
-> 1 S: "Some of you" cloud crossed · 2 C: rule card "σ(T) = σ(1 day) × √T" [F13] · 3 B: circle "√T"
+> 1 S: the "250%" card crossed · 2 C: rule card "σ(T) = σ(1 day) × √T" [F13] · 3 B: circle "√T"
 
 N074 · Why? Good days and bad days partly cancel. So the swings don't simply pile up. If the days move independently, the variance adds up day by day, and the S-D grows with the root.
 > 1 S: the "√ stairs": steps that rise more slowly each time · 2 N: "variance adds up · σ grows with √T (if days are independent)" [F13]
@@ -342,7 +343,7 @@ N085 · Forty-nine, root, seven. Thirty-five divided by seven, five percent. Not
 N085a · Scaling multi-day volatility down to one-day volatility has come up in June twenty twenty-three, December twenty twenty-four, and December twenty twenty-six, and scaling daily volatility up to multi-day volatility came up in December twenty twenty-five and June twenty twenty-six.
 > 1 C: past-exam tags "Jun 2023 · Dec 2024 · Dec 2026" and "Dec 2025 · Jun 2026" · 2 S: arrows "down ÷ √T" · "up × √T"
 
-N085b · Examiner trap: these sums now appear without options where you type the answer yourself, so never divide by the days directly and never force two hundred and fifty-two days when the question already gives the horizon like twenty-five or sixty-four days.
+N085b · Examiner trap: these sums now appear without options, where you type the answer yourself. So never divide by the days themselves, and never bring in two hundred and fifty-two trading days when the question only asks you to go from sixty-four days to one day: you need just the root of sixty-four.
 > 1 C: trap card "typed answer, no options" · 2 B: strike "÷ days" · 3 B: strike "always 252"
 
 N086 · So the three moves. Short to long, multiply by the root of the days. Long to short, divide by the root. And one year to n days, multiply by the root of n over the days in the year.
@@ -351,7 +352,7 @@ N086 · So the three moves. Short to long, multiply by the root of the days. Lon
 N087 · Which number of days? The one the question gives. Often two hundred and fifty, or two hundred and fifty-two, sometimes three hundred and sixty-five. Never guess it.
 > 1 N: "days in the year = what the question says" [F15]
 
-N088 · And this rule isn't just for the exam. Basel's market-risk rules let banks work out a short-period value at risk and scale it up to ten days by the square root of time.
+N088 · And this rule isn't just for the exam. Basel's nineteen ninety-six market-risk rules let banks work out a short-period value at risk and scale it up to ten days by the square root of time.
 > 1 S: a tag "Basel 1996 B.4: shorter holding period → 10 days by √time" [F16] · 2 N: "VaR: B09"
 
 N089 · Two on scaling. Daily volatility point eight percent. Sixteen-day volatility?
@@ -413,11 +414,11 @@ N094 · Four. Two. Their variance? Deviations minus two, zero, plus two.
 N095 · Squares four, zero, four. Sum eight. Divide by three, two point six six six seven. Three. And the S-D, to two decimals?
 > 1 S: ✓ Q2 "8 ÷ 3 = 2.6667" · 2 S: Q3 · H: 8 s
 
-N096 · Two point six six six seven, root, one point six three. Four. A thirty-six-day volatility is eighteen percent. One-day volatility?
-> 1 S: ✓ Q3 "√2.6667 = 1.63" · 2 S: Q4 · H: 12 s
+N096 · Two point six six six seven, root, one point six three. Four. Mean return eight percent, S-D three. Between what returns do about sixty-eight percent of outcomes lie?
+> 1 S: ✓ Q3 "√2.6667 = 1.63" · 2 S: Q4 "mean 8 · S-D 3 · 68%?" · H: 8 s
 
-N097 · Thirty-six, root, six. Eighteen divided by six, three percent. Five, the trap one. A set of values in rupees has a variance of twenty-five. Is the typical swing twenty-five rupees?
-> 1 S: ✓ Q4 "18 ÷ 6 = 3%" · 2 S: Q5 · H: 4 s
+N097 · Five to eleven percent. Eight minus three, eight plus three. Five, the trap one. A set of values in rupees has a variance of twenty-five. Is the typical swing twenty-five rupees?
+> 1 S: ✓ Q4 "8 − 3 = 5 · 8 + 3 = 11" · 2 S: Q5 · H: 4 s
 
 N098 · No. Twenty-five is in rupees squared. The typical swing is the S-D, five rupees. Keep your score. Seven more are coming, in the forms recent papers use.
 > 1 S: ✓ Q5 "σ = √25 = 5" · 2 N: "score so far · 7 more"
@@ -437,8 +438,8 @@ N098d · C is not true. When the variance is between zero and one, say zero poin
 N098e · Eight, a typed answer with no options. A treasury bond earns fourteen percent with probability zero point six and four percent with probability zero point four. Type its expected return and its variance.
 > 1 S: Q8 table "14% · p 0.6" / "4% · p 0.4" · 2 N: "type both" · H: 15 s
 
-N098f · Expected return ten percent, variance twenty-four. Fourteen times zero point six plus four times zero point four is ten. Deviations plus four and minus six, squares sixteen and thirty-six. Sixteen times zero point six plus thirty-six times zero point four is twenty-four.
-> 1 S: the calculator "14 × 0.6 + 4 × 0.4 = 10" · 2 S: "16 × 0.6 + 36 × 0.4 = 24" · 3 S: ✓ Q8 "10% · 24"
+N098f · Expected return ten percent, variance twenty-four. Fourteen times zero point six is eight point four; four times zero point four is one point six; together, ten. Deviations plus four and minus six, squares sixteen and thirty-six. Sixteen times zero point six is nine point six, thirty-six times zero point four is fourteen point four; together, twenty-four.
+> 1 S: the calculator "14 × 0.6 = 8.4 · 4 × 0.4 = 1.6 · 8.4 + 1.6 = 10" · 2 S: "16 × 0.6 = 9.6 · 36 × 0.4 = 14.4 · 9.6 + 14.4 = 24" · 3 S: ✓ Q8 "10% · 24"
 
 N098g · Nine, typed. A bond's yearly volatility is twelve percent, and the question sets the year at two hundred and twenty-five trading days. Type its daily volatility.
 > 1 S: Q9 "annual σ 12% · 225 days → 1-day" · H: 12 s
@@ -452,11 +453,11 @@ N098i · Ten, typed. An equity index has a daily volatility of one point four pe
 N098j · Fourteen percent. One hundred, root, ten. One point four times ten, fourteen.
 > 1 S: the calculator "100 √ = 10 × 1.4 = 14" · 2 S: ✓ Q10 "14%"
 
-N098k · Eleven, two funds. Fund M averages eighteen percent with a variance of thirty-six. Fund N averages twenty-five percent with an S-D of ten percent. Which carries less risk per unit of return?
-> 1 S: Q11 "M: mean 18 · variance 36" / "N: mean 25 · S-D 10" · H: 12 s
+N098k · Eleven, two funds. Fund M averages twelve percent with an S-D of three. Fund N averages twelve percent with a variance of sixteen. Which is less risky, and do you need the C-V?
+> 1 S: Q11 "M: mean 12 · S-D 3" / "N: mean 12 · variance 16" · H: 10 s
 
-N098l · Fund M. Its S-D is root thirty-six, six percent, so its C-V is six divided by eighteen, about zero point three three. Fund N's is ten divided by twenty-five, zero point four.
-> 1 S: the calculator "36 √ = 6 · 6 ÷ 18 = 0.33" · 2 S: "10 ÷ 25 = 0.40" · 3 S: ✓ Q11 "Fund M"
+N098l · Fund M. Same mean, so compare the S-Ds: three against root sixteen, four. No C-V needed.
+> 1 S: the calculator "16 √ = 4 · 3 < 4" · 2 S: ✓ Q11 "Fund M"
 
 N098m · Twelve, a desk case. A trading desk's daily profit and loss averages zero, with a daily S-D of forty lakh rupees. At ninety-nine percent, one tail, using two point three three S-Ds, what is the one-day loss line?
 > 1 S: Q12 "mean 0 · S-D ₹40 lakh · 99% one tail · 2.33" · H: 10 s

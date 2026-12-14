@@ -1,6 +1,7 @@
 # B02 · "Managing risk: the framework" · CLASS EDITION (script c2, with cue sheet)
 
 - **c2 (2026-12-14)**: the v1 reviews' High and Medium findings fixed (`review_v1_beginner.md` H1–H2, M1–M9; `review_v1_examiner.md` H1, M1, M3; what was done in `review_ack_v1.md`); file renamed `script_class.md`; sameness pass (no template slots); then the past-question pass with Module B batch 1.
+- **LOCKED c3 (2026-12-14)**: pastqB1 applied and `_batches/review_pastqB1.md` (0 H / 5 M / 6 L) fixed: N076c folded into N082; concurrent audit per the 2026 Directions (F35); past-exam mentions cut to four (N004); Apex case re-based on the 11.5 % floor (minimum + buffer: 1,200 / 8,000 = 15 %, alarm 14 %, stressed 12.5 %); rounds de-duplicated (N108a, N147a–d, N147g, N147k–l); L1–L4 done (S-O-P-S labelled IIBF book / classes in F20; CAMELS opened up); L5–L6 no change (L6 → D05 plan).
 
 - **Syllabus**: B1.2 (with B01), B1.3, B3.17, B6.6. **Facts**: `research/bfm/facts/B1.3-B3.17-B6.6_B02.md` only;
   rows cited as [F12] in the cue sheet. B01 facts recalled in the opener cite `B1.1-B2.5_B01.md` as [B01 F#].
@@ -36,8 +37,8 @@ N002 · Last class, we named everything that can go wrong. Today, we ask who sto
 N003 · My promise. By the end, you'll know who does what in a bank's risk set-up, the three lines of defence, and the what-if test with its two kinds.
 > 1 C: goal card "today: who does what · three lines · the stress test and its two kinds" · 2 B: underline "who does what"
 
-N004 · And it's asked. Enterprise risk management and COSO have come up in five exam cycles since June twenty twenty-three, and stress, scenario and sensitivity tests in three.
-> 1 S: exam chips "ERM / COSO · Dec 2023, Jul 2024" · "stress · scenario · sensitivity · Jul 2024, Dec 2025, Jun 2026" [fact sheet, exam evidence]
+N004 · And it's asked. Committees, enterprise risk management and the what-if tests turn up in almost every paper.
+> 1 S: exam chips "committees · ERM · stress tests" [fact sheet, exam evidence]
 
 N005 · Notebook ready? Same deal as before. I ask, you answer out loud, then I check you.
 > 1 S: the pause icon "answer out loud"; the notebook slides in at the margin · H: 2 s
@@ -186,7 +187,7 @@ N044c · Who approves the bank's risk management policy has come up in past exam
 N044d · Watch the trap here. The options will name a Board committee, the chief risk officer, or the managing director as the one who approves. It is always the Board of Directors that approves the policy, and senior management that carries it out.
 > 1 C: trap card "who approves risk policy? the Board · RMCB / CRO / MD & CEO = distractors" [F3, F8]
 
-N044a · A quick refresher from JAIIB, because the next rules use these words. Executive directors work full time in the bank, like the managing director and C-E-O.
+N044a · A quick refresher from JAIIB, because the next rules use these words. Executive directors work full time in the bank, like the managing director and chief executive officer, the M-D and C-E-O.
 > 1 S: three figures: "executive: works full time in the bank (MD & CEO)" (JAIIB refresher)
 
 N044b · Non-executive directors don't work in the bank day to day. And an independent director is a non-executive with no ties to the bank. Every independent director is non-executive, but not every non-executive is independent.
@@ -317,14 +318,12 @@ N075 · The second line is an independent risk management function, led by the C
 N076 · The third line is audit. It gives the Board independent assurance that the whole system works. And its staff don't run any of the risk processes themselves. The walls are roles, not buildings: one department can't stand on two walls.
 > 1 S: wall 3 "audit · independent assurance to the Board" [F17] · 2 N: "audit staff don't run risk processes"
 
-N076a · Audit here means internal audit, and in most banks concurrent audit too, which checks the big branches and the treasury while the transactions are happening. Above them sits R-B-I's own inspection.
-> 1 S: under wall 3: "internal audit · concurrent audit (checks as it happens) · RBI inspection above" [F35]
+N076a · Audit here means internal audit, and under it concurrent audit, which R-B-I's directions ask commercial banks to run. It examines transactions soon after they happen, in areas like loans, treasury and foreign exchange, as an early warning. Above them sits R-B-I's own inspection.
+> 1 S: under wall 3: "internal audit · concurrent audit (soon after the transaction) · RBI inspection above" [F35]
 
 N076b · And R-B-I's operational-risk note says it takes a principle-based and proportionate approach. Banks of different size, complexity and risk profile apply the same principles to different depths.
 > 1 N: "op-risk note: principle-based, proportionate (size · complexity · risk profile)" [F36]
 
-N076c · Watch the exam trap on the three lines: when a branch spots a fraud gap and tightens its own check, candidates often pick the second line by mistake, but front-line business units are always the first line.
-> 1 C: trap card "branch tightens its own check → first line, not second"
 
 N077 · Say them with me. Business. Risk and compliance. Audit.
 > 1 G: walls 1, 2, 3 in rhythm
@@ -341,8 +340,8 @@ N080 · So if you thought the risk department owns risk, that's a natural guess.
 N081 · Quick one. Your branch finds a new fraud pattern in its own accounts and tightens its checks. Which line is acting?
 > 1 S: a branch with a magnifier · H: 3 s
 
-N082 · The first line. The business is managing its own risk.
-> 1 G: wall 1
+N082 · The first line. The business is managing its own risk. Many pick the second line here, because fraud sounds like a risk-department job. It isn't, when the branch fixes its own check.
+> 1 G: wall 1 · 2 C: trap card "branch tightens its own check → first line, not second"
 
 N083 · And once more as a question. Where does the compliance function usually sit?
 > 1 S: the three walls, labels hidden · H: 3 s
@@ -442,8 +441,8 @@ N107 · The five. Governance and culture. Strategy and objective setting. Perfor
 N108 · So the trap. Eight components belong to two thousand four. Five components belong to twenty seventeen. If a question says eight, it means the older one.
 > 1 C: trap card "8 components = COSO 2004 · 5 components = COSO 2017" · 2 B: box around the two years
 
-N108a · A favourite exam format is a NOT or EXCEPT question listing three valid COSO two thousand four components alongside a distractor such as expected top-line growth or capital planning, or swapping the four objectives with the eight components.
-> 1 C: trap card "NOT a COSO 2004 component: growth target, capital planning · don't swap the 4 objectives and the 8 components"
+N108a · A favourite exam format is a NOT or EXCEPT question: three real COSO two thousand four components and one business-sounding item that is not on the list, or the four objectives swapped with the eight components.
+> 1 C: trap card "NOT a COSO 2004 component? check it against the eight · don't swap the 4 objectives and the 8 components"
 
 N109 · Three on COSO, the part people mix up most. Under COSO two thousand four, is "reporting" an objective or a component?
 > 1 C: check card "Chapter 4 · 3 questions" · 2 S: Q1 · H: 4 s
@@ -483,7 +482,7 @@ N119 · Here's R-B-I's own split. Stress tests check how the bank would stand up
 N119a · Put in exam language, stress testing looks forward. It asks how the bank's capital and liquidity would stand up to unlikely but plausible shocks, to find weak spots before they hit.
 > 1 N: "stress test = forward-looking · unlikely but plausible shocks" [F26]
 
-N119b · It is never just a regulatory formality: management uses it to check whether capital and liquidity can survive a combined credit and market shock.
+N119b · And it isn't a box-ticking exercise: R-B-I wants the findings used, as you'll see in a minute.
 > 1 B: strike on "just a formality"
 
 N120 · So a scenario test, also called scenario analysis, is one kind of stress test. Not the same thing, not a separate thing. One family, two members. Banks may run them separately or together.
@@ -528,7 +527,7 @@ N129 · R-B-I updated its stress-testing guidelines in twenty thirteen, in line 
 N130 · One more idea, from R-B-I's side of the table. How does R-B-I decide how often to inspect a bank? By its size?
 > 1 S: a big bank and a small bank, an inspector between · H: 3 s
 
-N131 · Not exactly. R-B-I moved to risk-based supervision, after a high-level committee recommended it in twenty twelve. The old way was compliance-based, with the CAMELS rating.
+N131 · Not exactly. R-B-I moved to risk-based supervision, after a high-level committee recommended it in twenty twelve. The old way was compliance-based, with the CAMELS rating, a score on capital, asset quality, management, earnings, liquidity and systems.
 > 1 C: card "risk-based supervision (recommended by a 2012 committee) vs compliance-based, CAMELS" [F29, F34]
 
 N132 · The old way looked at a bank's position on one date, a snapshot. The committee called that a stock. Risk-based supervision is a flow. It looks forward, at the risks the bank will face as it carries out its plans.
@@ -570,8 +569,8 @@ N141 · Sensitivity moves one variable, a scenario moves many, and R-B-I supervi
 N141a · Now a case in today's exam style. You work out each in-between number yourself.
 > 1 C: practice card "Case"
 
-N141b · Apex Bank holds one thousand crore rupees of regulatory capital against eight thousand crore rupees of risk-weighted assets. Its risk capacity floor is a nine per cent capital ratio, its Board-set risk appetite is twelve per cent, and its tolerance band is plus or minus one per cent around appetite.
-> 1 C: case card "Apex Bank (illustrative): capital ₹1,000 cr · RWA ₹8,000 cr · capacity floor 9 % · appetite 12 % · tolerance ±1 %"
+N141b · Apex Bank holds one thousand two hundred crore rupees of regulatory capital against eight thousand crore rupees of risk-weighted assets. Its risk capacity floor is an eleven point five percent capital ratio, the regulator's minimum with its buffer. Its Board-set risk appetite is fifteen percent, and its tolerance band is plus or minus one percent around appetite.
+> 1 C: case card "Apex Bank (illustrative): capital ₹1,200 cr · RWA ₹8,000 cr · capacity floor 11.5 % · appetite 15 % · tolerance ±1 %"
 
 N141c · The A-L-M support group runs a single-variable sensitivity stress test on the bank's two thousand five hundred crore rupee government-bond book: yields jump by two hundred basis points, which is two per cent, and bond values drop four per cent for every one per cent rise in yields.
 > 1 S: case card adds "bond book ₹2,500 cr · yields +200 bps · −4 % per 1 % rise"
@@ -579,8 +578,8 @@ N141c · The A-L-M support group runs a single-variable sensitivity stress test 
 N141d · Step one: find Apex Bank's current capital ratio and its lower tolerance alarm percentage.
 > 1 S: case card, step 1 highlighted · H: 5 s
 
-N141e · Keys: one thousand divided by eight thousand times one hundred equals twelve point five per cent current capital ratio. For the lower tolerance alarm, type twelve minus one equals eleven per cent.
-> 1 C: keys "1000 ÷ 8000 × 100 = 12.5" · "12 − 1 = 11" · 2 N: "12.5 % now · alarm at 11 %"
+N141e · Keys: one thousand two hundred divided by eight thousand times one hundred equals fifteen percent current capital ratio. For the lower tolerance alarm, type fifteen minus one equals fourteen percent.
+> 1 C: keys "1200 ÷ 8000 × 100 = 15" · "15 − 1 = 14" · 2 N: "15 % now · alarm at 14 %"
 
 N141f · Step two: find the rupee stress loss on the two thousand five hundred crore bond portfolio.
 > 1 S: case card, step 2 highlighted · H: 5 s
@@ -591,13 +590,13 @@ N141g · First scale the sensitivity: type four times two equals eight per cent 
 N141h · Step three: find the stressed capital and the stressed capital ratio on the same eight thousand crore risk-weighted assets.
 > 1 S: case card, step 3 highlighted · H: 5 s
 
-N141i · Type one thousand minus two hundred equals eight hundred crore rupees stressed capital. Then type eight hundred divided by eight thousand times one hundred equals ten per cent stressed capital ratio.
-> 1 C: keys "1000 − 200 = 800" · "800 ÷ 8000 × 100 = 10" · 2 N: "stressed ratio 10 %"
+N141i · Type one thousand two hundred minus two hundred equals one thousand crore rupees stressed capital. Then type one thousand divided by eight thousand times one hundred equals twelve point five percent stressed capital ratio.
+> 1 C: keys "1200 − 200 = 1000" · "1000 ÷ 8000 × 100 = 12.5" · 2 N: "stressed ratio 12.5 %"
 
 N141j · Step four: has Apex Bank breached its risk capacity or its risk tolerance, and who must get this finding at once?
-> 1 S: the dial: needle at 10 %, alarm 11 %, red line 9 % · H: 4 s
+> 1 S: the dial: needle at 12.5 %, alarm 14 %, red line 11.5 % · H: 4 s
 
-N141k · At ten per cent, it stays above the nine per cent risk capacity floor, but it breaches the eleven per cent risk tolerance alarm. Under R-B-I rules, the weakness goes to the Board for an immediate action plan, while A-L-C-O reviews the limits.
+N141k · At twelve point five percent, it stays above the eleven point five percent capacity floor, but it breaches the fourteen percent tolerance alarm. Under R-B-I rules, the weakness goes to the Board for an immediate action plan, while A-L-C-O reviews the limits.
 > 1 S: needle below the tolerance band, above the red line · 2 N: "weakness → Board → action plan · ALCO reviews limits" [F28]
 
 ## Mixed practice
@@ -620,17 +619,17 @@ N146 · Capital planning. It's not on the list. Five, the trap one. A test imagi
 N147 · A hypothetical scenario test. Many variables, and not from history. Count your score. Four or five, you're ready. Fewer, rewatch that chapter tonight.
 > 1 S: ✓ Q5 · 2 N: "4–5: ready · fewer: rewatch the chapter you missed"
 
-N147a · Now six questions the way recent papers ask them. Question one, statement form. Statement one: stress testing looks forward, at unlikely but plausible shocks. Statement two: it is run only as a regulatory formality. Statement three: weaknesses it finds go to the Board for an action plan. Which statements are correct?
+N147a · Now six questions the way recent papers ask them. Question one, statement form. Statement one: stress testing looks forward, at unlikely but plausible shocks. Statement two: it is run only as a regulatory formality. Statement three: a sensitivity test moves several variables together. Which statements are correct?
 > 1 C: practice card "Past-exam round · 6" · 2 S: Q1 with three statements · H: 5 s
 
-N147b · Statements one and three only. Stress testing uncovers real vulnerabilities across risks for Board action, not just to tick a regulatory box.
-> 1 S: answer "✓ 1 and 3"
+N147b · Statement one only. Stress testing uncovers real weaknesses for the Board to act on, and a sensitivity test moves one variable; several together is a scenario.
+> 1 S: answer "✓ 1 only"
 
-N147c · Question two, EXCEPT form. All of the following are among the eight components of the COSO two thousand four enterprise risk management framework EXCEPT one: internal environment, risk assessment, expected top-line growth, monitoring. Which is the odd one out?
+N147c · Question two, EXCEPT form. All of these are COSO two thousand four objective categories EXCEPT one: strategic, operations, monitoring, compliance. Which is the odd one out?
 > 1 S: Q2 with four options · H: 4 s
 
-N147d · Expected top-line growth. It is a business target, not one of COSO two thousand four's eight components.
-> 1 S: answer "✓ growth target"
+N147d · Monitoring. It is one of the eight components. The fourth objective is reporting.
+> 1 S: answer "✓ monitoring (a component) · 4th objective = reporting"
 
 N147e · Question three, a branch case. A treasury dealer books a foreign-exchange deal, and the same desk also values it at the end of the day and settles it. Which control is broken, and which office should track the risk on its own?
 > 1 S: Q3 scenario · H: 5 s
@@ -638,7 +637,7 @@ N147e · Question three, a branch case. A treasury dealer books a foreign-exchan
 N147f · Front, middle, and back office separation is broken. An independent middle office must track market risk in real time apart from treasury dealers.
 > 1 S: answer "✓ front / middle / back split · middle office"
 
-N147g · Question four, statement form. Statement one: the Board of Directors approves the bank's risk management policy. Statement two: the R-M-C-B has a majority of executive directors. Statement three: the C-R-O cannot also serve as chief financial officer. Which statements are correct?
+N147g · Question four, statement form. Statement one: the Board of Directors approves the bank's risk management policy. Statement two: the R-M-C-B has a majority of executive directors. Statement three: moving the C-R-O out before the end of the tenure needs the Board's approval and is reported to R-B-I. Which statements are correct?
 > 1 S: Q4 with three statements · H: 5 s
 
 N147h · Statements one and three only. Statement two is false because the R-M-C-B must have a majority of non-executive directors.
@@ -650,11 +649,11 @@ N147i · Question five, a case. A bank pays for the small, frequent losses from 
 N147j · Accept, also called risk retention. The bank self-bears small, predictable expected losses through reserves or provisions.
 > 1 S: answer "✓ accept = risk retention"
 
-N147k · Question six, no options. Give the full form of P-C-A, and name the four parts of integrated risk management.
+N147k · Question six, no options. Give the full form of P-C-A. Then name the audit that examines transactions soon after they happen, as an early warning.
 > 1 S: Q6 · H: 5 s
 
-N147l · Prompt Corrective Action. And the four parts: strategy, organisation, process and systems.
-> 1 S: answer "✓ Prompt Corrective Action · S-O-P-S"
+N147l · Prompt Corrective Action. And that's concurrent audit, part of the third line.
+> 1 S: answer "✓ Prompt Corrective Action · concurrent audit" [F35]
 
 ## The map, from memory
 

@@ -7,6 +7,7 @@
 - **v2 (2026-11-21)**: all High and Medium findings of the three v1 reviews fixed (`review_v1_expert.md`,
   `review_v1_examiner.md`, `review_v1_beginner.md`; what was done and why not in `review_ack_v1.md`). Chapter 3 split
   in two (market and liquidity · the interest-rate door), so the lesson has six chapters.
+- **LOCKED c4.1 (2026-12-14)**: pastqB1 applied and `_batches/review_pastqB1.md` (0 H / 4 M / 8 L) fixed: model-risk guidance final 3 Dec 2026 (N106–N106a); case trading book = the HFT lot, AFS reserve is CET1 (N151j, fact row 53); transition-risk trap moved after its check (N118a); round Q4 and Q6 replaced; L1–L4, L7 done; L5, L6 noted (fact row 51), coverage gaps left (DvP is C04b).
 
 - **Syllabus**: B1.1, B1.2 (with B02), B2.1, B2.2, B2.3, B2.4 (with B06), B2.5. **Facts**:
   `research/bfm/facts/B1.1-B2.5_B01.md` only; rows cited as [F12] in the cue sheet. Nothing is taught that is not on
@@ -50,7 +51,7 @@ N003 · Here's my promise. By the end of this class, you'll name every risk the 
 > 1 C: goal card "today: name every risk · put any investment in the right book" · 2 B: underline "every risk"
 
 N004 · And this is asked. Questions on risk types have come up in every exam cycle since June twenty twenty-three.
-> 1 S: exam chips stamp in: "Risk types · 6 of 7 cycles", "Basis risk · 5 cycles" [fact sheet, exam evidence]
+> 1 S: exam chips stamp in: "Risk types · every cycle, Jun 2023 – Dec 2026" [fact sheet, exam evidence]
 
 N005 · These are mostly definitions. So they feel easy while you watch. But in the exam, two of them will look the same.
 > 1 N: "easy to watch · hard to tell apart" · 2 B: box around "tell apart"
@@ -200,7 +201,7 @@ N050 · It's also called Herstatt risk, after a German bank, Bankhaus Herstatt. 
 > 1 S: a tag "Herstatt risk · 1974" [F13] · 2 B: underline "1974"
 
 N050a · Why does this happen in foreign exchange? Because the two legs settle in different countries, often in different time zones, so a bank can pay away the currency it sold hours before the currency it bought arrives.
-> 1 S: two clocks "Frankfurt · New York"; the sold leg leaves first, the bought leg arrives hours later [F13, F51]
+> 1 S: two clocks "Germany · New York"; the sold leg leaves first, the bought leg arrives hours later [F13, F51]
 
 N051 · So how do you tell the two apart? Counterparty risk lives while the deal is still open, on its changing value. Settlement risk strikes on the payment day, on the full amount, after you have paid.
 > 1 S: a timeline "deal open → payment day"; "counterparty" over the open part, "settlement" on the payment day [F12, F13]
@@ -442,7 +443,7 @@ N104 · Strategic risk. Loss from wrong business decisions, or from carrying the
 N104a · Strategic risk came up in July twenty twenty-four, December twenty twenty-five, June twenty twenty-six, and December twenty twenty-six.
 > 1 S: exam chips "Jul 2024 · Dec 2025 · Jun 2026 · Dec 2026" [recalls]
 
-N104b · Watch for branch cues like launching digital lending without a market study, weak execution, or failing to adapt to a changing business environment All of those point to strategic risk.
+N104b · Watch for branch cues like launching digital lending without a market study, weak execution, or failing to adapt to a changing business environment. All of those point to strategic risk.
 > 1 N: "no market study · weak execution · not adapting → strategic"
 
 N105 · Systemic risk. One bank's failure spreads to others, and the whole system shakes. Think of dominoes.
@@ -460,10 +461,10 @@ N105c · Its opposite, unsystematic risk, belongs to one company or one sector, 
 N105d · One more pair. Inherent risk is the raw risk in an activity before any controls. Residual risk is what remains after the controls are in place.
 > 1 S: two bars "inherent: before controls" · "residual: after controls" [F52]
 
-N106 · Model risk. Banks run on models, for ratings, prices and limits. A model can be wrong, used for the wrong job, or out of date. R-B-I has issued draft guidance on it.
-> 1 S: a gear icon "model risk: wrong · misused · out of date" [F33] · 2 N: "RBI draft guidance, 2026"
+N106 · Model risk. Banks run on models, for ratings, prices and limits. A model can be wrong, used for the wrong job, or out of date. R-B-I issued its guidance on managing model risk in December, twenty twenty-six.
+> 1 S: a gear icon "model risk: wrong · misused · out of date" [F33] · 2 N: "RBI guidance, 3 Dec 2026"
 
-N106a · Where does it come from? R-B-I's draft lists errors in the model itself, using a model the wrong way, and a model that no longer fits because the world has changed. A credit-scoring model built only on boom years, then used in a recession, is the last kind.
+N106a · Where does it come from? R-B-I's guidance lists three sources: errors in the model itself, using a model the wrong way, and a model that no longer fits because the world has changed. A credit-scoring model built only on boom years, then used in a recession, is the last kind.
 > 1 S: three tags "error in the model · used the wrong way · no longer fits" [F33] · 2 N: "boom-years model in a recession" (illustrative)
 
 N107 · And climate risk, in two kinds. Physical risk, which is acute, like floods, heatwaves and storms, or chronic, slow changes like rising seas. And transition risk, from the move to a low-carbon economy.
@@ -472,8 +473,6 @@ N107 · And climate risk, in two kinds. Physical risk, which is acute, like floo
 N108 · Transition means new climate rules, new technology and customers changing what they buy. These are from R-B-I's draft disclosure framework. And climate risk hits through the old doors. A flooded borrower is a credit loss.
 > 1 S: three tags under "transition": "rules · technology · customer choices" · 2 S: an arrow from the rain to the credit door [F34]
 
-N108a · Examiner trap: if a climate policy change or subsidy shift causes a borrower's rating downgrade, that is climate transition risk landing as credit downgrade risk, not compliance risk unless the bank broke a law.
-> 1 S: arrow "subsidy shift → borrower downgraded" = "transition risk, landing as credit risk" · 2 B: strike on "compliance"
 
 N109 · Now, remember our morning? The flooded factory, the falling bond, the cash shortage, the viral story. Name them. How many risks?
 > 1 S: the "our morning" sticky note opens; the four events return · H: 6 s
@@ -504,6 +503,9 @@ N117 · Third. A government brings in new carbon rules, and a borrower's coal bu
 
 N118 · Transition risk. It comes from the move to a low-carbon economy, not from the weather itself.
 > 1 S: answer "✓ transition"
+
+N118a · And the exam twists this one. If a subsidy shift gets a borrower downgraded, that is transition risk landing as credit downgrade risk. It is compliance risk only if the bank itself broke a rule.
+> 1 S: arrow "subsidy shift → borrower downgraded" = "transition risk, landing as credit risk" · 2 B: strike on "compliance"
 
 N119 · So the operational door is processes, people, systems and external events. Legal is in. Strategic and reputational stay outside.
 > 1 B: the op-risk card pulses · 2 M: lesson-map node 5 "op risk and the weather" · H: 1 s
@@ -564,11 +566,11 @@ N136 · So the two shelves side by side. Write this card. Banking book: hold, ac
 N137 · Trading book: trade, valued daily, mainly market risk, a market-risk charge. Intention decides the shelf.
 > 1 S: column 2 writes as spoken [F44] · H: 5 s
 
-N137a · Banking book versus trading book has come up in June twenty twenty-three, July twenty twenty-four, December twenty twenty-five, and December twenty twenty-six.
+N137a · The banking book and the trading book have come up in June twenty twenty-three, July twenty twenty-four, December twenty twenty-five, and December twenty twenty-six.
 > 1 S: exam chips "Jun 2023 · Jul 2024 · Dec 2025 · Dec 2026" [recalls]
 
-N137b · Examiner trap: statement questions often slip long-term strategic investments or A-F-S bonds into the trading book. Reject both, because since the first of April, twenty twenty-four only H-F-T sits in the trading book for capital.
-> 1 C: trap card "AFS or strategic stakes in the trading book? ✗ · only HFT since 1 Apr 2024" [F41]
+N137b · Examiner trap: statement questions often slip long-term strategic investments, like a stake in the bank's own subsidiary, into the trading book. Reject that: they are banking book.
+> 1 C: trap card "strategic stakes in the trading book? ✗" [F41]
 
 N138 · Quick one. A bank buys government bonds to trade on next week's rate move. Which shelf?
 > 1 S: a bond tag "trade next week" · H: 3 s
@@ -615,11 +617,11 @@ N151 · The shelves in one line: the bank's intention decides the shelf, and tod
 N151a · Now a case in today's exam style, where you work out the in-between numbers yourself. A bank holds three government bond lots: four hundred crore rupees in H-T-M down three per cent in market price, three hundred crore rupees in A-F-S down two per cent, and two hundred crore rupees in H-F-T down one point five per cent. On the same day, its one thousand crore rupee retail loan book has an average expected loss of one point two per cent, but severe regional floods push actual total loan losses to twenty-seven crore rupees.
 > 1 C: case card "HTM ₹400 cr −3 % · AFS ₹300 cr −2 % · HFT ₹200 cr −1.5 % · loans ₹1,000 cr, EL 1.2 %, actual loss ₹27 cr" (illustrative)
 
-N151b · Step one: what is the bank's trading book value for capital today, and how many crore rupees of bond valuation loss hit the profit and loss account?
+N151b · Step one: which lot makes up the trading book for capital today, and how many crore rupees of bond valuation loss hit the profit and loss account?
 > 1 S: case card, step 1 highlighted · H: 5 s
 
-N151c · Under R-B-I's rule from the first of April, twenty twenty-four, only H-F-T is in the trading book, so the trading book value is two hundred crore rupees, while H-T-M and A-F-S sit in the banking book. For the profit and loss hit on H-F-T, press two hundred times one point five per cent equals three crore rupees; H-T-M stays at cost, and A-F-S does not pass through profit and loss.
-> 1 C: keys "200 × 1.5 % = 3" · 2 N: "trading book = HFT ₹200 cr · P&L hit ₹3 cr" [F41, F44]
+N151c · Under R-B-I's rule from the first of April, twenty twenty-four, only H-F-T is in the trading book, so the trading book is the two hundred crore rupee H-F-T lot, while H-T-M and A-F-S sit in the banking book. For the profit and loss hit on H-F-T, press two hundred times one point five percent equals three crore rupees; H-T-M stays at cost, and A-F-S does not pass through profit and loss.
+> 1 C: keys "200 × 1.5 % = 3" · 2 N: "trading book = the HFT lot · P&L hit ₹3 cr" [F41, F44]
 
 N151d · Step two: how many crore rupees of valuation loss go to the A-F-S reserve?
 > 1 S: case card, step 2 highlighted · H: 4 s
@@ -633,11 +635,14 @@ N151f · Step three: on the one thousand crore rupee loan book, derive the expec
 N151g · First, expected loss: press one thousand times one point two per cent equals twelve crore rupees, which is covered by pricing and provisions. Next, unexpected loss: press twenty-seven minus twelve equals fifteen crore rupees, which must be absorbed by capital.
 > 1 C: keys "1000 × 1.2 % = 12" · "27 − 12 = 15" · 2 N: "EL ₹12 cr: pricing + provisions · UL ₹15 cr: capital"
 
-N151h · Step four: what is the combined hit in crore rupees to profit and loss and capital from the H-F-T loss and unexpected loan loss, and which risk triggered the flood loss?
+N151h · Step four: what is the combined hit in crore rupees from the H-F-T loss in profit and loss and the unexpected loan loss that capital absorbs, and which risk triggered the flood loss?
 > 1 S: case card, step 4 highlighted · H: 4 s
 
 N151i · Press three plus fifteen equals eighteen crore rupees combined. The flood is acute physical climate risk landing through the credit door as a loan loss.
 > 1 C: keys "3 + 15 = 18" · 2 N: "flood = acute physical climate risk → credit loss" [F34]
+
+N151j · One more link. The A-F-S reserve counts as part of the bank's core capital, so that six crore rupee fall also trims capital, even though it never touches profit and loss.
+> 1 C: card "AFS reserve is part of CET1 · ₹6 cr trims capital, not P&L" [F53]
 
 ## Mixed practice
 
@@ -680,10 +685,10 @@ N157f · Question three, negative wording. Which of the following is NOT include
 N157g · Damage to reputation from negative publicity. Basel includes legal risk such as fines, but explicitly excludes reputational and strategic risk.
 > 1 S: answer "✓ reputation"
 
-N157h · Question four, a branch scenario. A bank enters digital lending without a market study and executes it badly. At the same time a global recession pulls down its fully diversified investment portfolio. Name both risks in order.
+N157h · Question four, a branch scenario. A bank opens forty branches in a region without checking demand, and the branches lose money. In the same year a world-wide recession pulls down every part of its well-spread investment book. Name both risks in order.
 > 1 S: Q4 scenario · H: 5 s
 
-N157i · Strategic risk first, then systematic risk. Weak business planning and execution are strategic risk, while an undiversifiable economy-wide downturn is systematic risk.
+N157i · Strategic risk first, then systematic risk. A poor business decision is strategic risk, while an economy-wide downturn that spreading can't remove is systematic risk.
 > 1 S: answer "✓ strategic · systematic"
 
 N157j · Question five, matching. A counterparty fails a week before settlement on an open currency swap. On a separate spot deal, a bank pays rupees in Mumbai hours before its dollars arrive in New York. Name the first risk, then the second.
@@ -692,10 +697,10 @@ N157j · Question five, matching. A counterparty fails a week before settlement 
 N157k · Pre-settlement, or counterparty, risk first. Settlement, or Herstatt, risk second.
 > 1 S: answer "✓ pre-settlement · Herstatt"
 
-N157l · Question six, multi-statement. Statement one: H-F-T investments are marked to market daily through profit and loss. Statement two: since the first of April, twenty twenty-four, A-F-S bonds are part of the trading book for capital. Statement three: long-term strategic equity investments belong in the banking book. Which statements are correct?
+N157l · Question six, multi-statement. Statement one: H-F-T investments are valued every day through profit and loss. Statement two: H-T-M bonds are marked to market every quarter. Statement three: a bank's investment in its own subsidiary sits in the banking book. Which statements are correct?
 > 1 S: Q6 with three statements · H: 5 s
 
-N157m · Statements one and three only. Since the first of April, twenty twenty-four, only H-F-T forms the trading book for capital, while A-F-S sits in the banking book.
+N157m · Statements one and three only. H-T-M is kept at cost and not marked to market.
 > 1 S: answer "✓ 1 and 3"
 
 ## The map, from memory
