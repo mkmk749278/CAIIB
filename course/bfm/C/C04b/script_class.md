@@ -1,5 +1,6 @@
 # C04b · "How money and bonds actually move" · CLASS EDITION (script c4, with cue sheet)
 * Status: **c4 locked (2026-12-13, batch 7)**: strict Gemini listen-and-adjust 7/7 → 9/9 (`gemini_edits_batch7.md`), every edit checked; content review `course/bfm/_batches/review_batch7.md` 0 H / 0 M / 2 L, fixed. Previous version kept as `script_class_c3.md`. Earlier: **c3** (2026-12-06): review c1 fixes applied (warm-up answers C04 homework at 90 %; T+1 answered; RTGS compensation at repo 6.00 %; PRB nominees; book date trap; new goodbye). Re-review c2 ADOPT (0 H · 0 M · 6 L), Lows fixed: **c3 LOCKED** (2026-12-06).
+- **pq7 (2026-12-14) LOCKED: past-question pass, batch 7** (Gemini audit + edits checked by Claude; `course/bfm/_batches/review_pastq7.md` 0 H / 6 M / 14 L fixed).
 * Plan: course/bfm/C/plans_C.md §C04b (v4 split from C04: C4.3 Payment and settlement systems; v3 additions (1)–(4)). Course order v4: C04 → C04b → C05.
 * Syllabus: C4.3 (Payment and settlement systems: RTGS vs NEFT, INFINET/SFMS/SWIFT, NDS/NDS-OM, CCIL, FX-CLEAR, TREPS, DvP, STP, depositories, PSS Act 2007 and Payments Regulatory Board).
 * Facts: `research/bfm/facts/C4.3_C04b.md`, rows cited as [F1]–[F36]. Sums: C04b_numericals. Practice: C04b_practice.
@@ -66,16 +67,16 @@ N014 · Remember the limits. R-T-G-S carries a minimum of two lakh rupees, and n
 N014a · It settles interbank payments and customer payments alike, each one in real time, with no netting at any point of the day.
 > 1 N: "RTGS: interbank + customer · each one, real time · zero netting" [F3]
 
-N014b · In July twenty twenty-four this came as a three-statement question, and the false statement said R-T-G-S settles on a day-end net basis. That is N-E-F-T's style, not R-T-G-S.
-> 1 C: card "Jul 2024: 3 statements · trap = 'day-end net settlement' (that is NEFT)" [F3]
+N014b · In July twenty twenty-four this came as a three-statement question, and one of the statements said R-T-G-S settles on a day-end net basis. Hold on to that; we will judge it at the end of class.
+> 1 C: card "Jul 2024: 3 statements on RTGS · one says 'day-end net' (judge it later)" [F3]
 
 N015 · It began on twenty-six March two thousand four, and runs twenty-four by seven since fourteen December two thousand twenty.
 > 1 C: card "RTGS live: 26 Mar 2004 (4 banks) · customer transfers 29 Apr 2004 · IIBF book: 'fully activated Oct 2004' · 24x7: 14 Dec 2020 · ISO 20022" [F3, F35]
 
-N015a · Watch a date trap here. R-B-I's live date is twenty-six March two thousand four, with customer transfers from twenty-nine April. Some older study material says fully activated in October two thousand four; go by the March date.
-> 1 C: trap card "RTGS live 26 Mar 2004 ✓ · 'fully activated Oct 2004' = old book date ✗" [F35]
+N015a · Watch a date trap here. R-B-I's live date is twenty-six March two thousand four, with customer transfers from twenty-nine April. The I-I-B-F book says fully activated in October two thousand four. So if a question asks when R-T-G-S was fully activated, it wants October; if it asks when it began, March.
+> 1 C: trap card "RTGS began 26 Mar 2004 · customer transfers 29 Apr 2004 · 'fully activated' (IIBF book) = Oct 2004" [F35]
 
-N015b · Keep apart who runs R-T-G-S and who built its wires. R-B-I owns and operates R-T-G-S. In July twenty twenty-four, papers asked which institution developed R-T-G-S, and candidates recall the expected answer as I-D-R-B-T, the bank technology institute in Hyderabad. You will meet it in a minute.
+N015b · Keep apart who runs R-T-G-S and who built its wires. R-B-I owns and operates R-T-G-S. In July twenty twenty-four, papers asked which institution developed R-T-G-S, and candidates recall the expected answer as I-D-R-B-T, the bank technology institute in Hyderabad. You will meet it in the next chapter.
 > 1 N: "RBI owns + operates RTGS · 'who developed RTGS?' (Jul 2024 recall) → IDRBT, Hyderabad" [F15]
 
 N016 · Now look at N-E-F-T, National Electronic Funds Transfer. Does it settle each transfer individually? Most officers guess yes.
@@ -230,8 +231,8 @@ N063 · It guarantees settlement using a Settlement Guarantee Fund, initial and 
 N064 · Remember Clearcorp's six platforms: N-D-S-O-M for G-secs, N-D-S-CALL for call and notice money, TREPS for triparty repo, CROMS for market repo, F-X-CLEAR for interbank dollar-rupee, and ASTROID for Overnight Indexed Swaps, or O-I-S.
 > 1 C: card "Clearcorp platforms: NDS-OM (G-sec) · TREPS (triparty repo) · CROMS (repo) · FX-CLEAR (USD-INR) · ASTROID (OIS)" [F22] · 2 M: map node "CCIL"
 
-N064a · F-X-CLEAR has been asked more than once: who developed it, R-B-I, C-C-I-L or S-E-B-I? C-C-I-L, through Clearcorp.
-> 1 N: "FX-CLEAR: developed by CCIL (via Clearcorp) · not RBI, not SEBI" [F22]
+N064a · F-X-CLEAR has been asked more than once: who developed it, R-B-I, C-C-I-L or S-E-B-I? C-C-I-L launched it, and Clearcorp runs it today.
+> 1 N: "FX-CLEAR: launched by CCIL · run by Clearcorp today · not RBI, not SEBI" [F22]
 
 N065 · Next, how does C-C-I-L prevent Meera from paying cash without receiving bonds? Through Delivery versus Payment, or D-v-P.
 > 1 N: "DvP = simultaneous transfer of funds and securities (eliminates principal risk)" [F23]
@@ -363,7 +364,7 @@ N098e · Step two: the net cash. Buy outflow: two four zero, times, nine eight p
 N098f · Eighty-seven crore sixty lakh. The buy costs two hundred thirty-six crore forty lakh, the sale brings one hundred forty-eight crore eighty lakh, and only the difference moves.
 > 1 N: "236.40 − 148.80 = ₹87.60 cr paid ✓" [F23]
 
-N098g · Six questions the papers have used, in their own forms. Question one, three statements on R-T-G-S. One: it settles on a day-end net basis. Two: it settles interbank and customer transfers instantly. Three: its minimum is two lakh rupees with no upper ceiling. Which are correct?
+N098g · Six questions the papers have used, in their own forms. Question one, the July twenty twenty-four statements on R-T-G-S. One: it settles on a day-end net basis. Two: it settles interbank and customer transfers instantly. Three: its minimum is two lakh rupees with no upper ceiling. Which are correct?
 > 1 S: board "Past-exam round" · 2 N: "1 day-end net · 2 instant, interbank + customer · 3 min ₹2 lakh, no cap" · H: 6 s [F3]
 
 N098h · Two and three only. Day-end net is N-E-F-T's batching, never R-T-G-S.

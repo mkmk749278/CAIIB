@@ -1,5 +1,6 @@
 # C04 · "CRR, SLR, NDTL and monetary policy" · CLASS EDITION (script c4, with cue sheet)
 * Status: **c4 locked (2026-12-13, batch 7)**: strict Gemini listen-and-adjust 7/7 → 9/9 (`gemini_edits_batch7.md`), every edit checked; content review `course/bfm/_batches/review_batch7.md` 0 H / 0 M / 2 L, fixed. Previous version kept as `script_class_c3.md`. Earlier: **c2** (2026-12-06): review c1 fixes applied (daily CRR 90 % from 1 Dec 2026; MPC 4 Dec 2026 rates; penal 9.25 / 11.25 %; case bonds inside time liabilities; warm-up answers C03 homework; new greeting). Re-review c2 ADOPT (2026-12-06); its 7 Lows applied: **c3 LOCKED**.
+- **pq7 (2026-12-14) LOCKED: past-question pass, batch 7** (Gemini audit + edits checked by Claude; `course/bfm/_batches/review_pastq7.md` 0 H / 6 M / 14 L fixed).
 * Plan: course/bfm/C/plans_C.md §C04 (v4 split: C04 = C4.1 — NDTL, exclusions, LTB exemption, CRR, SLR, daily minimum 90 % (99 % 16 Oct–30 Nov 2026 as a dated trap), new fortnight, penalties, MPC, M3, money multiplier, 5-part case; C4.3 payment & settlement systems moved to C04b; all 6 v3 depth additions covered). Course order v4: C03 → C04 → C04b.
 * Syllabus: C4.1 (Reserve assets: CRR and SLR).
 * Facts: C04_fact_sheet, rows cited as [F1]–[F38]. Sums: C04_numericals (verified two independent ways in Python Decimal). Practice: C04_practice. Map nodes: C04_map_nodes.
@@ -177,8 +178,8 @@ N046 · Reserves for 16 to the thirty-first of December rest on NDTL of the thir
 N046a · In a multi-fortnight table, trace each fortnight back one step: the first to the fifteenth of March rests on the fifteenth of February, and the second half of March rests on the last day of February.
 > 1 C: "1–15 Mar ← 15 Feb · 16–31 Mar ← last day of Feb" [F19]
 
-N046b · One wording trap. Older questions still say "the second preceding Friday". That was the calendar before the fifteenth of December twenty twenty-five; today the base is the last day of the second preceding fortnight.
-> 1 T: "'Second preceding Friday' ✗ (pre-15 Dec 2025)" [F19]
+N046b · One wording point. Older questions, and some recent ones, still say "the second preceding Friday". That was the calendar before the fifteenth of December twenty twenty-five; the lag is the same one fortnight. If it is the only option that fits, pick it; today's wording is the last day of the second preceding fortnight.
+> 1 C: card "'Second preceding Friday' = old wording, same one-fortnight lag · today: last day of 2nd preceding fortnight" [F19]
 
 N047 · Now a dated trap. From the sixteenth of October twenty twenty-six the daily minimum rose to ninety-nine percent. From the first of December, it is back to ninety.
 > 1 C: trap card "99 % only 16 Oct–30 Nov 2026 (RBI/2026-27/290) · 90 % from 1 Dec 2026 (RBI/2026-27/310)" · G: glow "90%" [F20]
@@ -370,7 +371,7 @@ N096b · Step 1: which ledger supplies the NDTL for this fortnight?
 N096c · The fifteenth of December twenty twenty-six, the last day of the second preceding fortnight.
 > 1 N: "15 Dec 2026" [F19]
 
-N096d · Step 2: on that date, liabilities total ₹63,000 crore. Inside them sit ₹3,500 crore of capital and reserves, ₹1,500 crore of SIDBI refinance, and ₹4,000 crore of seven-year infra bonds against ₹3,000 crore of eligible infra loans. Inter-bank assets exceed inter-bank liabilities by ₹500 crore. What is adjusted NDTL?
+N096d · Step 2: on that date, liabilities to others total ₹63,000 crore, with inter-bank items kept aside. Inside them sit ₹3,500 crore of capital and reserves, ₹1,500 crore of SIDBI refinance, and ₹4,000 crore of seven-year infra bonds against ₹3,000 crore of eligible infra loans. Inter-bank assets exceed inter-bank liabilities by ₹500 crore. What is adjusted NDTL?
 > 1 C: "₹63,000 cr · capital + reserves 3,500 · SIDBI 1,500 · infra bonds 4,000 vs loans 3,000 · inter-bank assets +500" · H: 8 s
 
 N096e · Key 63,000 minus 3,500 minus 1,500 minus 3,000: ₹55,000 crore. Capital and refinance go out, the excess inter-bank assets stop at zero, and only the lower figure, ₹3,000 crore, comes off for the infra bonds.
@@ -391,13 +392,13 @@ N096i · Days 3 and 4. Day 3 is short by ₹25 crore, day 4 by ₹50 crore. Days
 N096j · Step 5, no options: the penal interest for day 3, the first short day.
 > 1 N: "Step 5: day-3 penal interest?" · H: 8 s
 
-N096k · Key 250000000 times 9.25%, divided by 365: ₹63,356.16.
+N096k · Key twenty-five crore, that is 25 followed by seven zeros, times 9.25%, divided by 365: ₹63,356.16.
 > 1 N: "25 cr × 9.25% ÷ 365 = ₹63,356.16" [F30]
 
 N096l · Step 6: day 4 is the second short day in a row. Its penal interest, and the total for both days?
 > 1 N: "Step 6: day 4? total?" · H: 8 s
 
-N096m · Now Bank Rate plus 5%, 11.25%. Key 500000000 times 11.25%, divided by 365: ₹1,54,109.59. Add ₹63,356.16: ₹2,17,465.75 in all.
+N096m · Now Bank Rate plus 5%, 11.25%. Key fifty crore, 50 followed by seven zeros, times 11.25%, divided by 365: ₹1,54,109.59. Add ₹63,356.16: ₹2,17,465.75 in all.
 > 1 N: "50 cr × 11.25% ÷ 365 = ₹1,54,109.59 · total ₹2,17,465.75" [F30]
 
 N097 · Mixed check: two SLR-only items, and which repo counts inside NDTL?
