@@ -9,49 +9,37 @@ Row 1 · PARTLY · N017, N043, N066 · strike defined; added reverse strike-pric
 ## Edits
 
 ```
-N007 | Calls, puts, moneyness, and option payoffs show up in almost every exam sitting, both as quick checks and full case sets.
-N041 + | Moneyness classifications for calls and puts came up in December 2023, July 2024, and December 2026.
-N041 + | Watch a sharp trap from recent papers: the question lists spot, strike, and premium together and asks whether the option is In-the-Money, At-the-Money, or Out-of-the-Money. Ignore the premium completely when judging moneyness, because moneyness compares only spot against strike.
-N041 + | Keep In-the-Money separate from breakeven too: a call is In-the-Money the moment spot rises even one paise above strike, whereas the buyer only breaks even once spot reaches strike plus premium.
-N048 + | Intrinsic value and time value have appeared repeatedly in July 2024, June 2025, December 2025, and December 2026.
-N048 + | Earlier papers mostly gave spot and strike and asked for intrinsic value directly, whereas recent 2026 papers also flip the formula and ask you to work out the strike price.
-N048 + | For an In-the-Money call, strike equals spot minus intrinsic value, or breakeven minus premium; for an In-the-Money put, strike equals spot plus intrinsic value, or breakeven plus premium.
-N051 + | Indian exchanges use the Black-Scholes model with these five inputs, and the direction of each driver matters.
-N051 + | A higher spot price lifts a call premium but lowers a put premium, so underlying price and put option value move in opposite directions — a strong negative correlation.
-N051 + | A higher strike price does the reverse: it lowers a call premium and lifts a put premium. Longer time to expiry lifts both, and a higher domestic interest rate raises a call premium while lowering a put premium.
-N067 | Long Put breaks even at strike minus premium; loss caps at premium, and maximum profit is strike minus premium if the underlying falls to zero.
-N068a + | Option payoffs, breakeven, and maximum profit or loss came up across June 2023, June 2025, and December 2026, including typed no-options currency questions.
-N068a + | Read carefully whether the question asks about the buyer or the seller: on a put option, the seller's maximum gain is only the premium, while the buyer's maximum profit is strike minus premium.
-N068a + | Also separate a short put from a forward sale: if you sell a dollar forward at seventy-seven and expiry spot hits seventy-nine, you lose two rupees per dollar; if you sell a dollar put at strike seventy-seven and spot hits seventy-nine, the put lapses Out-of-the-Money and you keep the premium with zero payoff loss.
-N076 + | Watch a second numerical trap: check whether the question gives premium per unit or total premium for the whole contract. If total premium is given for a lot of one hundred shares, compute gross payoff across all shares first and deduct that total premium once — never multiply a total premium by the lot size.
-N080 + | Now work through a full branch treasury case in today's exam style, where you derive each step yourself without relying on answer choices.
-N080 + | South Bank's forex desk tracks two European exchange-traded currency options expiring on Friday. Client A, an importer, buys twenty lots of pound-rupee calls — one thousand pounds per lot, so twenty thousand pounds total — at strike one hundred eight point five zero and premium one point two five rupees per pound.
-N080 + | Client B, an exporter, buys fifteen lots of dollar-rupee puts — fifteen thousand dollars total — at strike eighty-six point four zero, paying a total contract premium of twelve thousand rupees. On expiry day, F-B-I-L fixes pound-rupee at one hundred ten point six zero and dollar-rupee at eighty-five point two zero.
-N080 + | Step one: is Client A's pound-rupee call In-the-Money, and what exact expiry rate does Client A need to break even? [hold 8s]
-N080 + | Yes, it is In-the-Money because spot one hundred ten point six zero exceeds strike one hundred eight point five zero. For breakeven, press one zero eight point five zero, plus, one point two five, equals one hundred nine point seven five rupees per pound.
-N080 + | Step two: find Client A's net profit across all twenty lots, and the option writer's result. [hold 10s]
-N080 + | First find unit payoff: press one one zero point six zero, minus, one zero eight point five zero, equals two point one zero rupees. Subtract premium: minus, one point two five, equals zero point eight five rupees per pound. Now multiply by two zero zero zero zero, equals seventeen thousand rupees net profit for Client A, and a seventeen thousand rupee loss for the writer.
-N080 + | Step three: does Client B exercise the dollar-rupee put, and what is Client B's net profit? Watch the total premium here. [hold 10s]
-N080 + | Spot eighty-five point two zero is below strike eighty-six point four zero, so the put is In-the-Money and exercised. Press eight six point four zero, minus, eight five point two zero, equals one point two zero rupees per dollar. Multiply by one five zero zero zero, equals eighteen thousand rupees gross payoff. Subtract total premium once: minus, one two zero zero zero, equals six thousand rupees net profit.
-N080 + | Notice that dividing twelve thousand by fifteen thousand gives zero point eight zero rupees premium per dollar, so Client B's breakeven was eighty-five point six zero.
-N080 + | Step four: suppose dollar-rupee had fixed at eighty-seven point one zero instead. What would Client B lose, and what would the put writer earn? [hold 8s]
-N080 + | At eighty-seven point one zero, spot sits above strike eighty-six point four zero, so the put lapses Out-of-the-Money. Client B loses only the twelve thousand rupee premium, and the put writer keeps twelve thousand rupees — unlike a forward sale at eighty-six point four zero, which would have lost seventy paise per dollar.
-N109 + | Before we map the lesson, run a quick seven-question past-exam round across the formats you will face on screen.
-N109 + | Question one, statements I, II, and III: a trader buys a call at strike six hundred, premium fifty, with spot at six thirty-five. Statement I: intrinsic value is thirty-five. Statement II: time value is fifteen. Statement III: maximum loss is six hundred. Which statements are correct? [hold 8s]
-N109 + | Only statements I and II are correct: intrinsic value is six thirty-five minus six hundred, thirty-five; time value is fifty minus thirty-five, fifteen; and maximum loss is the fifty-rupee premium, not the strike.
-N109 + | Question two, no options: an In-the-Money call option has a spot rate of ninety-two point four zero and an intrinsic value of one point six five. Type the exact strike price. [hold 8s]
-N109 + | Ninety point seven five, because for an In-the-Money call, strike equals spot minus intrinsic value: ninety-two point four zero minus one point six five.
-N109 + | Question three: which of the following is NOT true about option pricing and moneyness? A, higher volatility raises both call and put premiums; B, spot price and put value move in opposite directions; C, a higher premium turns an Out-of-the-Money call into an In-the-Money call; D, time value drops to zero at expiry. [hold 8s]
-N109 + | Option C is NOT true, because moneyness depends only on spot versus strike and never on the premium.
-N109 + | Question four, no options: a pound-rupee call has strike one hundred four point two five, premium one point one five, and spot one hundred four point eight zero. What expiry spot rate does the buyer need to break even? [hold 8s]
-N109 + | One hundred five point four zero, which is strike one hundred four point two five plus premium one point one five; at one hundred four point eight zero the call is already In-the-Money, but not yet at breakeven.
-N109 + | Question five, mini-case: South Bank holds a block of corporate shares and wants to guard against a price fall without giving up gains if the market rallies. Which option position should it take? [hold 6s]
-N109 + | Buy a put option — a protective put — which sets a downside floor while keeping upside open.
-N109 + | Question six: a put option carries a strike of four hundred and a premium of twenty-two rupees. What is the maximum profit for the put buyer, and what is the maximum gain for the put seller? [hold 8s]
-N109 + | Three hundred seventy-eight rupees for the buyer, strike minus premium if the price falls to zero, and twenty-two rupees for the seller, capped at the premium received.
-N109 + | Question seven: a dealer buys a call on two hundred shares at strike three hundred ten, paying a total premium of two thousand six hundred rupees. If expiry spot is three hundred thirty-two, find net profit. [hold 10s]
-N109 + | One thousand eight hundred rupees: gross payoff is twenty-two times two hundred, four thousand four hundred, minus the two thousand six hundred total premium deducted once.
-N113 | And next class opens R-B-I's derivative rulebook: an exporter cancels a forward in November 2026. Can the bank rebook it?
+N007 | Calls, puts, moneyness and option payoffs come up in almost every sitting we have recalls for, as quick checks and as full case sets.
+N041 + | Moneyness was asked in December twenty twenty-three, July twenty twenty-four and many times in December twenty twenty-six.
+N041 + | Those papers print spot, strike and premium together and ask in, at or out of the money. The premium is a distractor; moneyness compares only spot with strike.
+N041 + | And keep in the money apart from breakeven. A call is in the money as soon as spot passes strike, but its buyer breaks even only at strike plus premium.
+N048 + | Intrinsic value was asked in July twenty twenty-four, December twenty twenty-five and December twenty twenty-six. The newest papers also turn it round and ask for the strike.
+N048 + | For a call in the money, strike is spot minus intrinsic value. For a put in the money, strike is spot plus intrinsic value.
+N051 + | The direction of each driver matters too. A higher spot lifts a call and lowers a put, so a put's value moves against the share price. A higher strike does the reverse. More time to expiry lifts both.
+N067 | Long Put breaks even at strike minus premium; loss caps at premium, and the most it can make is strike minus premium, if the price falls to zero.
+N068a + | Read whether the question asks about the buyer or the seller. On a put, the seller's best case is the premium; the buyer's best case is strike minus premium.
+N068a + | And do not mix a forward with an option. Sell dollars forward at seventy-seven, and if spot ends at seventy-nine you lose two rupees a dollar. Buy a put at seventy-seven instead, and it simply lapses; you lose only the premium.
+N076 + | One more trap: check whether the premium is given per unit or as a total. If it is the total for the whole contract, find the payoff on all the units first, then take the total premium away once.
+N109 + | Now one case with two clients, the way recent papers set it. At South Bank, Client A, an importer, buys pound-rupee calls on twenty thousand pounds, strike one hundred eight fifty, premium one rupee twenty-five a pound.
+N109 + | Client B, an exporter, buys dollar-rupee puts on fifteen thousand dollars, strike eighty-six forty, paying twelve thousand rupees in all as premium. At expiry, F-B-I-L fixes the pound at one hundred ten sixty and the dollar at eighty-five twenty.
+N109 + | Step one: is Client A's call in the money, and where does it break even?
+N109 + | In the money, because spot is above strike. Breakeven is one hundred eight fifty plus one twenty-five: one hundred nine seventy-five.
+N109 + | Step two: Client A's net profit?
+N109 + | One hundred ten sixty minus one hundred eight fifty is two rupees ten; less one twenty-five premium is eighty-five paise; times twenty thousand pounds: seventeen thousand rupees. The writer loses the same.
+N109 + | Step three: Client B's net profit? Watch the premium.
+N109 + | Eighty-six forty minus eighty-five twenty is one rupee twenty, times fifteen thousand dollars: eighteen thousand. Take the total premium away once: six thousand rupees.
+N109 + | Step four: if the dollar had fixed at eighty-seven ten instead, what would Client B lose?
+N109 + | Only the twelve thousand rupees of premium; the put lapses. A forward sale at eighty-six forty would have lost seventy paise on every dollar.
+N109 + | Now five questions in the forms the papers use. Question one, three statements. A call has strike six hundred, premium fifty, spot six thirty-five. One: intrinsic value is thirty-five. Two: time value is fifteen. Three: the buyer's maximum loss is six hundred. Which are correct?
+N109 + | One and two. The buyer can lose only the fifty-rupee premium.
+N109 + | Question two, type the answer. A call in the money has spot ninety-two forty and intrinsic value one rupee sixty-five. The strike?
+N109 + | Ninety rupees seventy-five paise: spot minus intrinsic value.
+N109 + | Question three: which is not true? Higher volatility raises both premiums; spot and put value move in opposite directions; a higher premium turns a call from out of the money to in the money.
+N109 + | The last. Moneyness depends only on spot and strike.
+N109 + | Question four: a put has strike four hundred and premium twenty-two. The buyer's maximum profit, and the seller's?
+N109 + | The buyer, three hundred seventy-eight, if the price falls to zero. The seller, twenty-two, the premium.
+N109 + | Question five, type the answer. A dealer buys a call on two hundred shares at strike three hundred ten, paying two thousand six hundred rupees in all. Expiry spot is three hundred thirty-two. Net profit?
+N109 + | One thousand eight hundred rupees. Twenty-two times two hundred is four thousand four hundred, less the total premium once.
 ```
 
 ## Facts to add

@@ -35,7 +35,7 @@ N005 · And from two classes back: does a futures buyer hold a right, or an obli
 N006 · An obligation, and the seller has one too. Today's tool gives one side a right instead.
 > 1 N: "Futures: both sides obliged (daily margin) · Option: buyer's right ✓"
 
-N007 · Calls, puts, moneyness, and option payoffs were tested across four recent exam cycles, including case sets.
+N007 · Calls, puts, moneyness and option payoffs come up in almost every sitting we have recalls for, as quick checks and as full case sets.
 > 1 C: exam-signal badge "Tested Jun 2023–Dec 2025: calls, puts, ITM/ATM/OTM, covered call"
 
 N008 · Today: read calls and puts, split a premium, work out payoff and profit, and hedge but keep the upside.
@@ -138,6 +138,15 @@ N040 · Flip it. A put is the right to sell at strike price K. Selling at five h
 N041 · So a put is the mirror: spot below strike is In-the-Money, equal is At-the-Money, above is Out-of-the-Money.
 > 1 C: mirror card "Put: S < K (ITM) · S = K (ATM) · S > K (OTM) · ITM = strike better than market" [F10] · 2 B: box "Put ITM: S < K"
 
+N041a · Moneyness was asked in December twenty twenty-three, July twenty twenty-four and many times in December twenty twenty-six.
+> 1 C: card "Moneyness asked: Dec 2023 · Jul 2024 · Dec 2026 (many)"
+
+N041b · Those papers print spot, strike and premium together and ask in, at or out of the money. The premium is a distractor; moneyness compares only spot with strike.
+> 1 C: trap card "Premium printed = distractor · moneyness = spot vs strike only" [F2]
+
+N041c · And keep in the money apart from breakeven. A call is in the money as soon as spot passes strike, but its buyer breaks even only at strike plus premium.
+> 1 N: "Call ITM: spot > strike · breakeven: strike + premium"
+
 N042 · Now split option premium into two blocks. Write this down: Premium equals Intrinsic Value plus Time Value.
 > 1 S: two-colour bar "Premium = Intrinsic Value + Time Value" [F11]
 
@@ -156,6 +165,12 @@ N047 · Quick sum one. An illustrative call: spot five twenty-five, strike five 
 N048 · Five two five minus five one zero equals fifteen rupees intrinsic value. Twenty-two minus fifteen equals seven rupees time value.
 > 1 N: "525 − 510 = ₹15 (IV) · 22 − 15 = ₹7 (TV)" [F11, F12] · 2 G: bar splits ₹15 / ₹7
 
+N048a · Intrinsic value was asked in July twenty twenty-four, December twenty twenty-five and December twenty twenty-six. The newest papers also turn it round and ask for the strike.
+> 1 C: card "Intrinsic value: Jul 2024 · Dec 2025 · Dec 2026 · now also 'find the strike'"
+
+N048b · For a call in the money, strike is spot minus intrinsic value. For a put in the money, strike is spot plus intrinsic value.
+> 1 N: "Call ITM: K = spot − IV · Put ITM: K = spot + IV"
+
 N049 · As expiry nears, time value melts away, and it's zero on expiry day. It's highest when the option is At-the-Money.
 > 1 N: "Time decay → TV = 0 at expiry · TV highest at ATM · ITM costs more than OTM · longer expiry costs more" [F13, F31]
 
@@ -164,6 +179,9 @@ N050 · Five things drive the premium: spot, strike, time to expiry, volatility,
 
 N051 · Higher volatility lifts both call and put premiums, because wider swings raise payoff odds while losses stay capped.
 > 1 N: "Volatility ↑ → Call ↑ AND Put ↑ (positive Vega)" [F14, F16, F31]
+
+N051a · The direction of each driver matters too. A higher spot lifts a call and lowers a put, so a put's value moves against the share price. A higher strike does the reverse. More time to expiry lifts both.
+> 1 N: "Spot ↑: call ↑ put ↓ · strike ↑: call ↓ put ↑ · time ↑: both ↑" [F14]
 
 N052 · Now a trap: is an option premium worked out like a forward premium, from the interest difference alone?
 > 1 C: trap card "Option premium = forward premium? ✗" · H: 3 s
@@ -206,7 +224,7 @@ N065 · Picture four hockey-stick payoff lines — Long means buyer, Short means
 N066 · Long Call breaks even at strike plus premium; loss caps at premium, profit is unlimited.
 > 1 G: Long Call hockey stick · 2 N: "Long Call BE = K + P · Max Loss = P · Max Gain = Unlimited" [F18]
 
-N067 · Long Put breaks even at strike minus premium; loss caps at premium, profit rises as price falls.
+N067 · Long Put breaks even at strike minus premium; loss caps at premium, and the most it can make is strike minus premium, if the price falls to zero.
 > 1 G: Long Put hockey stick · 2 N: "Long Put BE = K − P · Max Loss = P · Max Gain = K − P" [F19]
 
 N068 · Short Call and Short Put flip below the line: the writer's gain caps at the premium.
@@ -214,6 +232,12 @@ N068 · Short Call and Short Put flip below the line: the writer's gain caps at 
 
 N068a · A short call's loss is unlimited. A short put's loss is large, but it stops at strike minus premium.
 > 1 C: trap card "'An option seller's loss is always unlimited' ✗ · short call: unlimited · short put: max loss K − P (price can't go below zero) · exchanges: buyer pays premium (T+1), writer posts margin" [F20, F21, F32] · B: underline "stops"
+
+N068b · Read whether the question asks about the buyer or the seller. On a put, the seller's best case is the premium; the buyer's best case is strike minus premium.
+> 1 N: "Put: seller best = premium · buyer best = strike − premium"
+
+N068c · And do not mix a forward with an option. Sell dollars forward at seventy-seven, and if spot ends at seventy-nine you lose two rupees a dollar. Buy a put at seventy-seven instead, and it simply lapses; you lose only the premium.
+> 1 C: trap card "Forward sold @ 77, spot 79 → −₹2/$ · put @ 77 → lapses, lose premium only" [F15]
 
 N070 · Sum two, full worked. An importer client of South Bank buys an exchange dollar-rupee call: ten lots, ten thousand dollars.
 > 1 S: Sum 2 data card "Importer hedge (illustrative): Long USD-INR call · 10 lots = USD 10,000 · K = ₹84.0000 · Prem = ₹0.6000 · S_T (FBIL) = ₹85.2000"
@@ -232,6 +256,9 @@ N074 · Multiply by ten thousand dollars: buyer gains six thousand rupees; selle
 
 N076 · Commonest error: stopping at twelve thousand rupees, which is gross payoff before deducting six thousand premium.
 > 1 C: error-analysis note "Common wrong answer: ₹12,000 (forgot ₹6,000 premium)" [F17]
+
+N076b · One more trap: check whether the premium is given per unit or as a total. If it is the total for the whole contract, find the payoff on all the units first, then take the total premium away once.
+> 1 C: trap card "Total premium? → payoff on all units first, minus total premium once"
 
 N076a · That's the importer's hedge: a dollar call caps his rupee cost. An exporter does the mirror and buys a dollar put.
 > 1 C: card "Importer (pays USD) → buys USD call · Exporter (receives USD) → buys USD put · a USD put is also an INR call · upside kept, premium paid" [F2, F3, F23]
@@ -338,6 +365,66 @@ N108 · Is it In-the-Money, what is net profit per dollar, and could the buyer e
 
 N109 · In-the-Money, because spot is below strike; net profit is zero, one minus one; and no early exercise, because it is European.
 > 1 N: "ITM ✓ · Net profit = ₹0 (breakeven) ✓ · No (European) ✓" [F7, F10, F19]
+
+N109a · Now one case with two clients, the way recent papers set it. At South Bank, Client A, an importer, buys pound-rupee calls on twenty thousand pounds, strike one hundred eight fifty, premium one rupee twenty-five a pound.
+> 1 S: case board "South Bank · A: importer, GBP calls £20,000 · K 108.50 · prem 1.25/£"
+
+N109b · Client B, an exporter, buys dollar-rupee puts on fifteen thousand dollars, strike eighty-six forty, paying twelve thousand rupees in all as premium. At expiry, F-B-I-L fixes the pound at one hundred ten sixty and the dollar at eighty-five twenty.
+> 1 N: "B: exporter, USD puts $15,000 · K 86.40 · total prem ₹12,000 · expiry £ 110.60 · $ 85.20"
+
+N109c · Step one: is Client A's call in the money, and where does it break even?
+> 1 N: "A: ITM? breakeven?" · H: 8 s
+
+N109d · In the money, because spot is above strike. Breakeven is one hundred eight fifty plus one twenty-five: one hundred nine seventy-five.
+> 1 N: "ITM ✓ · 108.50 + 1.25 = 109.75"
+
+N109e · Step two: Client A's net profit?
+> 1 N: "A: net profit?" · H: 10 s
+
+N109f · One hundred ten sixty minus one hundred eight fifty is two rupees ten; less one twenty-five premium is eighty-five paise; times twenty thousand pounds: seventeen thousand rupees. The writer loses the same.
+> 1 N: "(110.60 − 108.50 − 1.25 = 0.85) × 20,000 = ₹17,000 ✓"
+
+N109g · Step three: Client B's net profit? Watch the premium.
+> 1 N: "B: net profit?" · H: 10 s
+
+N109h · Eighty-six forty minus eighty-five twenty is one rupee twenty, times fifteen thousand dollars: eighteen thousand. Take the total premium away once: six thousand rupees.
+> 1 N: "1.20 × 15,000 = 18,000 − 12,000 = ₹6,000 ✓"
+
+N109i · Step four: if the dollar had fixed at eighty-seven ten instead, what would Client B lose?
+> 1 N: "$ fixes 87.10: B's loss?" · H: 6 s
+
+N109j · Only the twelve thousand rupees of premium; the put lapses. A forward sale at eighty-six forty would have lost seventy paise on every dollar.
+> 1 N: "Lapses → lose ₹12,000 premium only · forward: −0.70/$"
+
+N109k · Now five questions in the forms the papers use. Question one, three statements. A call has strike six hundred, premium fifty, spot six thirty-five. One: intrinsic value is thirty-five. Two: time value is fifteen. Three: the buyer's maximum loss is six hundred. Which are correct?
+> 1 S: board "Past-exam forms" · 2 N: "K 600 · prem 50 · spot 635 · 1 IV 35 · 2 TV 15 · 3 max loss 600" · H: 8 s
+
+N109l · One and two. The buyer can lose only the fifty-rupee premium.
+> 1 N: "1 and 2 ✓ · max loss = premium 50"
+
+N109m · Question two, type the answer. A call in the money has spot ninety-two forty and intrinsic value one rupee sixty-five. The strike?
+> 1 N: "Call ITM · spot 92.40 · IV 1.65 · K = ?" · H: 8 s
+
+N109n · Ninety rupees seventy-five paise: spot minus intrinsic value.
+> 1 N: "92.40 − 1.65 = 90.75 ✓"
+
+N109o · Question three: which is not true? Higher volatility raises both premiums; spot and put value move in opposite directions; a higher premium turns a call from out of the money to in the money.
+> 1 N: "Not true? vol ↑ both · spot vs put opposite · premium changes moneyness" · H: 6 s [F14]
+
+N109p · The last. Moneyness depends only on spot and strike.
+> 1 N: "Premium changes moneyness ✗"
+
+N109q · Question four: a put has strike four hundred and premium twenty-two. The buyer's maximum profit, and the seller's?
+> 1 N: "Put K 400 · prem 22 · buyer max? seller max?" · H: 6 s
+
+N109r · The buyer, three hundred seventy-eight, if the price falls to zero. The seller, twenty-two, the premium.
+> 1 N: "Buyer 378 · seller 22 ✓"
+
+N109s · Question five, type the answer. A dealer buys a call on two hundred shares at strike three hundred ten, paying two thousand six hundred rupees in all. Expiry spot is three hundred thirty-two. Net profit?
+> 1 N: "Call · 200 shares · K 310 · total prem ₹2,600 · spot 332 · net?" · H: 10 s
+
+N109t · One thousand eight hundred rupees. Twenty-two times two hundred is four thousand four hundred, less the total premium once.
+> 1 N: "22 × 200 = 4,400 − 2,600 = ₹1,800 ✓"
 
 N110 · Four branches grew on our options map today. Name them before you hear them.
 > 1 M: blank Options branch · H: 5 s
