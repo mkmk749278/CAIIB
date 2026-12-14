@@ -616,7 +616,7 @@ N145 · No. That's dual hatting, and it's not allowed. Four. Which of these is N
 N146 · Capital planning. It's not on the list. Five, the trap one. A test imagines a sharp downturn that has never happened, with many variables moving together. Which kind of test?
 > 1 S: ✓ Q4 · 2 S: Q5 · H: 4 s
 
-N147 · A hypothetical scenario test. Many variables, and not from history. Count your score. Four or five, you're ready. Fewer, rewatch that chapter tonight.
+N147 · A hypothetical scenario test. Many variables, and not from history. Four or five right, and the framework holds. Fewer, and that chapter deserves a second pass.
 > 1 S: ✓ Q5 · 2 N: "4–5: ready · fewer: rewatch the chapter you missed"
 
 N147a · Now six questions the way recent papers ask them. Question one, statement form. Statement one: stress testing looks forward, at unlikely but plausible shocks. Statement two: it is run only as a regulatory formality. Statement three: a sensitivity test moves several variables together. Which statements are correct?

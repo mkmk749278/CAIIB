@@ -661,7 +661,7 @@ N155 · Market risk. The price moves with interest rates. Four. Which of these i
 N156 · Strategic risk. Legal risk is included, and failed systems is in the definition itself. Five, the trap one. A bank's A-F-S bonds fall in value. Where does the loss go, profit and loss or the A-F-S reserve?
 > 1 S: ✓ Q4 · 2 S: Q5 · H: 4 s
 
-N157 · The A-F-S reserve. Not through profit and loss. That's H-F-T and the rest of F-V-T-P-L. Count your score. Four or five, you're ready. Fewer, rewatch the chapter you missed, tonight.
+N157 · The A-F-S reserve. Not through profit and loss. That's H-F-T and the rest of F-V-T-P-L. Four or five right, and the family of risks is yours. Fewer, and that chapter is worth one more look.
 > 1 S: ✓ Q5 · 2 N: "4–5: ready · fewer: rewatch the chapter you missed"
 
 N157a · Before the closing map, six questions in the way recent papers ask them, with fresh situations.

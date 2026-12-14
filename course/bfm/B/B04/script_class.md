@@ -2,6 +2,7 @@
 
 - **c1 (2026-12-14)**: first full script, written by Claude from the fact sheet, with the past-question pass built in
   (four past-exam mentions, a case just before the round, a past-exam round of eight). Module B batch 2.
+- **LOCKED c1.1 (2026-12-14)**: `_batches/review_B2.md` (0 H / 6 M / 8 L) fixed: Core Principles 29 since 2012 (N027, F8); Basel III scope as 2013 history + today SFBs / payments banks on their own rules (N090, F29); Q5 no longer gives away Q8; latent revaluation reserves 55 % (N042) and round Q1 asks it; N023 exam framing dropped (four mentions); round wording made the lesson's own (N105, N113); L1–L8 done (factor never below three; RBI kept 9 %; "rules of the day"; op-risk callback N073).
 
 - **Syllabus**: B3.1, B3.2, B3.3, B3.4, B3.5, B3.6 (with B05), D2.1 (with B05). Pillars 2 and 3 in depth: B04b.
   Today's Indian capital stack and buffers: B05. **Facts**: `research/bfm/facts/B3.1-B3.6-D2.1_B04.md`; rows cited
@@ -99,7 +100,7 @@ N021 · So regulators moved to risk-based rules: the more risk a bank takes, the
 N022 · Now the rule-writers. The committee sits at the B-I-S in Basel, Switzerland. Its aim, in its own words, is to make banking supervision better worldwide, so the financial system is stable. It began with ten countries; today it has forty-five member institutions from twenty-eight jurisdictions.
 > 1 S: building "B-I-S · Basel" · 2 S: membership count "G10 → 45 institutions · 28 jurisdictions" [F5]
 
-N023 · Papers have asked simply where the B-I-S has its head office. Basel, Switzerland. Easy marks, if you've linked the name to the town.
+N023 · Basel, Switzerland. Link the name to the town once, and that mark is yours.
 > 1 S: map pin "Basel" pulses · 2 N: "B-I-S → Basel"
 
 N024 · Now a belief many officers carry. When the Basel Committee announces a rule, is it law in India from that day?
@@ -111,8 +112,8 @@ N025 · No. The committee has no power of law. Its standards are minimums, which
 N026 · Two more names. In nineteen seventy-five came the Basel Concordat. It settles how the home supervisor, where a bank's head office is, and the host supervisor, where its branch abroad is, share the job of supervising it.
 > 1 S: milestone "1975 · Concordat" · 2 S: two flags joined by a bridge "home ⇄ host" [F6]
 
-N027 · And in nineteen ninety-seven, the Core Principles for Effective Banking Supervision: twenty-five principles then, twenty-nine since the April twenty twenty-four revision. These are the rules for supervisors, not for banks.
-> 1 C: card "Core Principles · 1997: 25 · Apr 2024: 29" · 2 B: underline "for supervisors" [F8]
+N027 · And in nineteen ninety-seven, the Core Principles for Effective Banking Supervision: twenty-five principles then, and twenty-nine since the twenty twelve revision, a number the April twenty twenty-four update kept. These are the rules for supervisors, not for banks.
+> 1 C: card "Core Principles · 1997: 25 · 2012: 29 · Apr 2024 update: still 29" · 2 B: underline "for supervisors" [F8]
 
 N028 · Your turn. A new Basel standard comes out in Basel today. Does it bind your bank tomorrow?
 > 1 S: question card · H: 4 s
@@ -140,7 +141,7 @@ N034 · Notice what it measured: credit risk only, the risk that a borrower does
 N035 · Now, risk-weighted. What does that mean? A rupee lent to the government and a rupee lent to a company don't carry the same risk. So each asset is put on a shelf with a weight.
 > 1 S: the weights shelf appears, four empty slots · H: 2 s
 
-N036 · Cash, and claims on central governments and central banks, zero percent. Short claims on other banks, twenty percent. Loans fully secured by a mortgage on a home, fifty percent. Loans to companies and everything else, one hundred percent.
+N036 · Cash, and claims on central governments and central banks, zero percent. Claims on other banks, the short ones at least, twenty percent. Loans fully secured by a mortgage on a home, fifty percent. Loans to companies and everything else, one hundred percent.
 > 1 S: shelf fills "0% cash, governments, central banks · 20% banks (short claims) · 50% home mortgages · 100% companies, others" · 2 N: "Basel One weights, simplified" [F10]
 
 N037 · The ratio is capital divided by risk-weighted assets. You know it as C-R-A-R, the capital to risk-weighted assets ratio. Some books call it the Cooke ratio, after the committee's chairman of the time. Learn the formula as it stands: capital on top.
@@ -158,8 +159,8 @@ N040 · Now the ratio. Fourteen divided by one hundred and forty, zero point one
 N041 · But capital isn't one block. Tier One is the core: paid-up equity, perpetual non-cumulative preference shares, and disclosed reserves. Tier Two is the supplement: revaluation reserves, general provisions, hybrid instruments and subordinated debt.
 > 1 S: two stacked blocks "Tier 1: equity · perpetual non-cumulative preference · disclosed reserves" / "Tier 2: revaluation reserves · general provisions · hybrids · subordinated debt" [F11]
 
-N042 · And Tier Two was capped. Total Tier Two no more than Tier One. Subordinated debt no more than half of Tier One. General provisions no more than one point two five percentage points of risk assets. And revaluation reserves taken at a fifty-five percent discount.
-> 1 C: limits card "Tier 2 ≤ Tier 1 · sub debt ≤ 50% of Tier 1 · general provisions ≤ 1.25 points · revaluation reserves −55%" · 2 B: box "Tier 2 ≤ Tier 1" [F11]
+N042 · And Tier Two was capped. Total Tier Two no more than Tier One. Subordinated debt no more than half of Tier One. General provisions no more than one point two five percentage points of risk assets. And unrealised gains on securities held at old cost, the latent revaluation reserves, counted only after a fifty-five percent discount. You'll meet that fifty-five percent again in today's Indian rules, in a later class.
+> 1 C: limits card "Tier 2 ≤ Tier 1 · sub debt ≤ 50% of Tier 1 · general provisions ≤ 1.25 points · latent revaluation reserves −55%" · 2 B: box "Tier 2 ≤ Tier 1" [F11]
 
 N043 · Your try. Same bank, risk-weighted assets one hundred and forty crore. But now Tier One is six crore and Tier Two is eight crore. What's the C-R-A-R? Pause and press.
 > 1 S: data card "R-W-A 140 · Tier 1 = 6 · Tier 2 = 8" · H: 20 s
@@ -208,8 +209,8 @@ N056 · Times the root of ten. The root-of-time rule from last class.
 N057 · Now the charge itself. Each day the bank holds the higher of two numbers: yesterday's value at risk, or the average of the last sixty business days, times a multiplication factor.
 > 1 C: formula card "charge = higher of (yesterday's VaR, 60-day average × factor)" · 2 B: box "higher of" [F16]
 
-N058 · The supervisor sets the factor, at least three. It can add up to one more if back-testing shows the model has been missing too often. So between three and four.
-> 1 C: card "factor ≥ 3 · plus 0 to 1 from back-testing" [F16]
+N058 · The supervisor sets the factor, at least three. It adds a plus of up to one if back-testing shows the model has been missing too often. So never below three.
+> 1 C: card "factor ≥ 3 (supervisor) + plus 0 to 1 (back-testing)" [F16]
 
 N059 · Then multiply the charge by twelve point five, which is one divided by eight percent, to turn it into risk-weighted assets that sit next to the credit ones.
 > 1 S: the calculator "1 ÷ 0.08 = 12.5" · 2 N: "charge × 12.5 = notional R-W-A" [F17]
@@ -255,7 +256,7 @@ N071 · Basel Two stands on three pillars. Pillar One, minimum capital. Pillar T
 N072 · The three pillars came up in December twenty twenty-four and again in June twenty twenty-six. Learn the order: capital, review, disclosure.
 > 1 C: past-exam tags "Dec 2024 · Jun 2026" · 2 B: number the pillars 1 · 2 · 3
 
-N073 · Pillar One now covers three risks. Credit risk, market risk from nineteen ninety-six, and a new one: operational risk.
+N073 · Pillar One now covers three risks. Credit risk, market risk from nineteen ninety-six, and a new one: operational risk, the risk from failed processes, people, systems or outside events, which, as you saw in our first class, leaves out strategic and reputational risk.
 > 1 S: three boxes "credit ✓ · market ✓ · operational ✓ (new)" [F22]
 
 N074 · For each risk there's a menu, from simple to sophisticated. Credit risk first. The Standardised Approach uses external credit ratings. The Internal Ratings Based approach, I-R-B, uses the bank's own rating system, only with the supervisor's approval.
@@ -270,7 +271,7 @@ N076 · Foundation I-R-B: the bank estimates only P-D itself; the supervisor giv
 N077 · Operational risk has its own menu. Basic Indicator Approach, the simplest. Then the Standardised Approach. Then the Advanced Measurement Approaches, the bank's own model. Market risk keeps the nineteen ninety-six choice: standardised or internal model.
 > 1 S: menu card "Operational: Basic Indicator → Standardised → Advanced Measurement · Market: standardised or internal model" [F22]
 
-N078 · Now home and host again. Basel Two said the home supervisor must lead an even closer cooperation between home and host supervisors to make it work. In December twenty twenty-three several shifts asked which accord demanded that. The Basel Two text says it; if Basel Two is an option, pick it.
+N078 · Now home and host again. Basel Two said the home supervisor must lead an even closer cooperation between home and host supervisors to make it work. In December twenty twenty-three the paper asked which accord demanded that. The Basel Two text says it; if Basel Two is an option, pick it.
 > 1 S: the home ⇄ host bridge from chapter 1, now thicker · 2 C: past-exam tag "Dec 2023" · 3 B: circle "Basel Two" [F23]
 
 N079 · And whom does it apply to? A banking group, on a consolidated basis: the bank and its financial group taken together, so the same capital isn't counted twice. Each bank is also tested on its own, stand-alone. Investments in insurance subsidiaries are, in principle, deducted from capital.
@@ -279,7 +280,7 @@ N079 · And whom does it apply to? A banking group, on a consolidated basis: the
 N080 · India adopted Basel Two in two steps. Foreign banks here, and Indian banks with branches abroad, from the thirty-first of March, two thousand eight. All other commercial banks by the thirty-first of March, two thousand nine. Local area banks and regional rural banks were left out.
 > 1 S: milestone "2008 · 2009 India" · 2 C: card "31 Mar 2008: foreign banks, Indian banks abroad · 31 Mar 2009: all other commercial banks · not L-A-Bs, R-R-Bs" [F27]
 
-N081 · They started at the simple end: Standardised Approach for credit risk, Basic Indicator for operational risk. And R-B-I set the minimum C-R-A-R at nine percent, one point above Basel's eight.
+N081 · They started at the simple end: Standardised Approach for credit risk, Basic Indicator for operational risk. And R-B-I kept its minimum C-R-A-R at nine percent, one point above Basel's eight.
 > 1 C: card "India start: Standardised (credit) · Basic Indicator (operational) · C-R-A-R ≥ 9%" · 2 B: circle "9%" [F27, F28]
 
 N082 · Check. Which pillar is disclosure?
@@ -296,8 +297,8 @@ N084 · All of them: P-D, L-G-D, E-A-D, and it works out M. Three pillars, a men
 N085 · Recall. Every accord answers a failure. What failure do you think Basel Three answers?
 > 1 S: milestone "2010 · Basel Three", its failure tag blank · H: 4 s
 
-N086 · The global financial crisis of two thousand seven to two thousand nine. Banks that met Basel Two still failed. Their capital was too thin and too weak in quality, and they ran out of cash.
-> 1 S: the tag fills "crisis 2007–09" · 2 S: a bank "met Basel Two" with a crack [F25]
+N086 · The global financial crisis of two thousand seven to two thousand nine. Banks that met the capital rules of the day still failed. Their capital was too thin and too weak in quality, and they ran out of cash.
+> 1 S: the tag fills "crisis 2007–09" · 2 S: a bank "met the rules of the day" with a crack [F25]
 
 N087 · So Basel Three, from two thousand ten, finished in two thousand seventeen, fixed both. Better quality capital, that absorbs losses while the bank is still running. More of it. A leverage ratio, a simple cap on borrowing whatever the risk weights say.
 > 1 S: milestones "2010" and "2017 · finalised" · 2 C: list "better quality · more capital · leverage ratio" [F25, F26]
@@ -308,8 +309,8 @@ N088 · Buffers, built up in good times and drawn down in bad ones. An extra buf
 N089 · Notice: Basel Three did not throw away the pillars. It built on Basel Two. The three pillars stand; Basel Three made what sits on them stronger.
 > 1 S: the three pillars from chapter 4, a thicker roof added · 2 B: strike "Basel Three replaced the pillars" [F26]
 
-N090 · In India, Basel Three applies from the first of April, twenty thirteen, phased in over the years after. It covers all scheduled commercial banks, except local area banks and regional rural banks.
-> 1 S: milestone "1 Apr 2013 · India" · 2 C: card "Basel Three in India · from 1 Apr 2013, phased · all scheduled commercial banks except L-A-Bs, R-R-Bs" [F29]
+N090 · In India, Basel Three applies from the first of April, twenty thirteen, phased in over the years after. It began with all scheduled commercial banks except local area banks and regional rural banks. Today small finance banks and payments banks follow their own capital rules too.
+> 1 S: milestone "1 Apr 2013 · India" · 2 C: card "from 1 Apr 2013, phased · 2013: all SCBs except L-A-Bs, R-R-Bs · today: SFBs, payments banks under their own rules" [F29]
 
 N091 · And R-B-I applies the capital rules at two levels. Solo, the bank on its own. And consolidated, the bank with its group's financial companies. As in Basel, insurance and non-financial subsidiaries are kept out of the consolidated capital sum.
 > 1 S: two boxes "solo: bank alone" · "consolidated: bank + financial group" · 2 B: strike "insurance, non-financial subsidiaries" [F30]
@@ -357,11 +358,11 @@ N104 · Two traps in that case. Adding all sixteen of Tier Two. And forgetting t
 
 ## Past-exam round
 
-N105 · Now eight questions in the forms past papers have used. Keep score. One. Where is the B-I-S headquartered?
+N105 · Let's see how much of the road stayed with you. Eight questions, each in a shape the papers have really used. Tally as you go. One. Under Basel One, at what discount did latent revaluation reserves count in Tier Two?
 > 1 C: practice card "Past-exam round · 8" · 2 S: Q1 · H: 3 s
 
-N106 · Basel, Switzerland. Two. Which risk did the nineteen ninety-six amendment bring into the accord?
-> 1 S: ✓ Q1 "Basel" · 2 S: Q2 · H: 3 s
+N106 · Fifty-five percent. Two. Which risk did the nineteen ninety-six amendment bring into the accord?
+> 1 S: ✓ Q1 "55%" · 2 S: Q2 · H: 3 s
 
 N107 · Market risk. Three. Under foundation I-R-B, which input does the bank estimate itself?
 > 1 S: ✓ Q2 "market risk" · 2 S: Q3 · H: 4 s
@@ -372,7 +373,7 @@ N108 · P-D, probability of default, alone. The supervisor gives the others. Fou
 N109 · Basel Two. Five, statement form. One: Basel One, as issued, covered credit risk only. Two: operational risk entered with Basel Two. Three: Tier Three capital could cover credit risk. Which are correct?
 > 1 S: ✓ Q4 "Basel Two" · 2 S: Q5, three statements · H: 10 s
 
-N110 · One and two only. Tier Three was for market risk alone, and it's gone now. Six. From which date did Basel Three apply in India?
+N110 · One and two only. Tier Three was for market risk alone. Six. From which date did Basel Three apply in India?
 > 1 S: ✓ Q5 "1 and 2" · 2 S: Q6 · H: 3 s
 
 N111 · The first of April, twenty thirteen, phased in. Seven, a typed answer with no options. Yesterday's value at risk nine crore, sixty-day average four crore, factor three point two. Type the market-risk charge and its risk-weighted assets.
@@ -381,8 +382,8 @@ N111 · The first of April, twenty thirteen, phased in. Seven, a typed answer wi
 N112 · Charge twelve point eight crore: four times three point two is twelve point eight, higher than nine. Risk-weighted assets, twelve point eight times twelve point five, one hundred and sixty crore. Eight. Which of these is not part of Basel Three? A, a leverage ratio. B, the liquidity coverage ratio. C, Tier Three capital. D, a buffer built in good times.
 > 1 S: the calculator "4 × 3.2 = 12.8 · 12.8 × 12.5 = 160" · 2 S: ✓ Q7 "₹12.8 cr · ₹160 cr" · 3 S: Q8, options A to D · H: 5 s
 
-N113 · C. Basel Three removed Tier Three. Count your score. Six or more, you're ready. Fewer, go back to the chapter that tripped you.
-> 1 S: ✓ Q8 "C" · 2 N: "6–8: ready · fewer: redo that chapter"
+N113 · C. Basel Three removed Tier Three. Six or more right, and the Basel road is yours. Fewer, and the chapter you slipped on is the one to replay.
+> 1 S: ✓ Q8 "C" · 2 N: "6–8: the road is yours · fewer: replay that chapter"
 
 ## The map, from memory
 
@@ -412,7 +413,7 @@ N120 · So now you can say why banks are regulated, what each Basel accord added
 N121 · Homework, a thinking one. Pillar One gives capital for three risks. Name them. Then name one risk your own branch faces that none of the three covers.
 > 1 S: homework card "1) Pillar One's three risks · 2) one risk none of them covers" · 2 N: "answers next class"
 
-N122 · Next class, we open Pillar Two. Here's the question to carry. If the bank checks its own capital, who checks the bank's check?
+N122 · Here's the question to carry till then. If the bank checks its own capital, who checks the bank's check?
 > 1 S: two mirrors facing each other · 2 S: the question written large
 
 N123 · That's fifty years of Basel on one road. Let the timeline settle, and next class we open Pillars Two and Three.
