@@ -79,7 +79,7 @@ N009 · L-R-S came up in every one of the last seven exams. The limit, the gift,
 N010 · FEMA, the foreign exchange law, sorts every payment abroad into two lanes. Current account, and capital account.
 > 1 S: chapter title "1 · Current or capital" · 2 S: a gate "FEMA" with two lanes "current" · "capital"
 
-N011 · Capital account: it changes a resident's assets or liabilities outside India, or a non-resident's in India. Like buying shares abroad.
+N011 · Capital account: it changes a resident's assets or liabilities, contingent ones included, outside India, or a non-resident's in India. Like buying shares abroad.
 > 1 C: card "capital account = changes assets or liabilities (incl. contingent) of a resident outside India, or of a non-resident in India (s. 2(e))" [F1] · 2 B: underline "outside India"
 
 N011a · Or opening a bank account abroad. Both leave her owning something outside India.
@@ -108,6 +108,12 @@ N018 · Schedule one. Many of you thought one means permitted. No: one is prohib
 
 N019 · On it: lottery winnings, lottery tickets, racing income, and call-back phone services.
 > 1 C: card "Schedule I (banned): lottery winnings and tickets · racing / hobby income · sweepstakes, banned magazines · call-back services · NRSR interest · some export commissions" [F8]
+
+N019a · Also on it: banned magazines, football pools, sweepstakes, interest on N-R-S-R accounts, dividends under dividend balancing, and some export commissions.
+> 1 C: card "Schedule I also: banned magazines · football pools · sweepstakes · NRSR interest · dividend balancing · some export commissions" [F8]
+
+N019b · In statement questions the examiner swaps the schedules. Schedule one bans; Schedule three is the list L-R-S works under.
+> 1 C: trap card "Schedule I = banned · Schedule III = the LRS list · swapped in statements ✗" [F7]
 
 N020 · Schedule two needs a Government ministry's approval. Like sports prize money above a hundred thousand dollars.
 > 1 C: card "Schedule II: a named Ministry's approval · e.g. sports prize money above USD 100,000 (not by sports bodies)" [F10]
@@ -141,14 +147,29 @@ N022 · Two lakh fifty thousand dollars per financial year, April to March. Per 
 N023 · One jar for both lanes. Current and capital purposes share the same two lakh fifty thousand.
 > 1 C: card "one limit for current + capital together · no cap on the number of remittances" [F4, F21]
 
+N023a · So if she has already sent one lakh eighty thousand dollars this financial year, what's left? Two lakh fifty thousand minus one lakh eighty thousand: seventy thousand dollars.
+> 1 S: keys "250000 − 180000 = 70000" · 2 N: "USD 70,000 left ✓"
+
+N023b · And it is per financial year, not per trip or per course. The jar fills again each April. Investment abroad under L-R-S sits in this same jar too.
+> 1 B: underline "per financial year" · 2 N: "refills each April · ODI / OPI in the same jar" [F13]
+
 N024 · Who can use it? Resident individuals, minors too. For a minor, the natural guardian countersigns the form.
 > 1 C: card "who: resident individuals, incl. minors (natural guardian countersigns Form A2)" [F16] · 2 B: box "individuals only"
 
 N024a · Not companies, partnership firms, H-U-Fs — Hindu Undivided Families — or trusts. A sole proprietor sending from his firm's account? That's his own jar.
 > 1 C: card "not: companies, firms, HUFs, trusts · sole proprietor: his own jar" · 2 N: "LLP paying a partner's studies: the LLP's payment, outside his LRS" [F16, F17, F18]
 
+N024b · December twenty twenty-three put it as a statement: a sole proprietorship gets its own second jar. False. Owner and proprietorship are one person in law, so one jar.
+> 1 C: past-exam tag "Dec 2023 · proprietorship's own jar? false" [F17]
+
+N024c · And an N-R-I visiting India who asks to send dollars abroad under L-R-S, from his N-R-E account? No. L-R-S is only for residents.
+> 1 C: trap card "NRI, even from NRE: no LRS · residents only" [F16]
+
 N025 · What can she send it for? Almost any current purpose: travel, studies, medical treatment, gifts, and support for relatives abroad.
 > 1 C: card "travel · studies · medical · gift or donation · relatives' maintenance · employment, emigration · business trips" [F33]
+
+N025a · Medical travel includes an attendant who goes with the patient, up to two lakh fifty thousand dollars a financial year. December twenty twenty-three asked exactly this, against a distractor about a company's expenses for a branch abroad, which is a company's business, never L-R-S.
+> 1 C: card "attendant to a patient: up to USD 250,000 a FY ✓ · company's branch expenses abroad: not LRS" [F38] · 2 C: past-exam tag "Dec 2023"
 
 N026 · Now our opening. Can she gift her son's friend a lakh of rupees?
 > 1 S: the buttons from N008 · H: 3 s
@@ -159,6 +180,12 @@ N027 · Yes. A gift under L-R-S can go to any person abroad. The relative rule i
 N028 · One gift that can't go. Her sister lives in Chennai, so she's a resident, and she holds a U-S bank account. Mrs Lakshmi can't use L-R-S to gift dollars into another resident's account abroad.
 > 1 C: trap card "resident → another resident's account abroad: not allowed under LRS" [F12]
 
+N028a · Now the reverse: a rupee gift from a resident to an N-R-I or P-I-O relative. That's allowed inside the donor's two lakh fifty thousand dollars, by crossed cheque or electronic transfer, and it goes to the relative's N-R-O account, never N-R-E.
+> 1 S: arrow "resident → NRI / PIO relative · rupees · crossed cheque / e-transfer → NRO ✓ (not NRE)" [F35]
+
+N028b · Relative here means the Companies Act list: spouse, parents, children, son's wife, daughter's husband, brothers and sisters, and H-U-F members. NOT-correct questions love swapping N-R-O for N-R-E.
+> 1 C: card "relative (Companies Act s. 2(77)): spouse · parents · children · son's wife · daughter's husband · siblings · HUF members" [F40] · 2 C: trap card "NRE ✗ · NRO ✓"
+
 N029 · Money I bring back frees up the limit again. Does it?
 > 1 S: a hand pours coins back into the jar · H: 3 s
 
@@ -168,11 +195,20 @@ N029a · No. What's sent is counted. Bring it back, and the jar stays used for t
 N030 · What's barred even inside the limit? Margin money or margin calls to exchanges abroad, forex trading abroad, and Schedule one items.
 > 1 C: card "never under LRS: Schedule I, II items · margins abroad · forex trading abroad · FATF non-co-operative countries (capital)" [F12] · H: 3 s
 
+N030a · Also barred: buying Indian companies' F-C-C-Bs in the overseas secondary market, capital remittances to countries F-A-T-F calls non-co-operative, and anything to persons on terror lists.
+> 1 C: card "also barred: FCCBs bought in the overseas secondary market · capital remittances to FATF non-co-operative countries · terror-listed persons" [F12]
+
 N031 · And above two lakh fifty thousand? Three cases go higher, without R-B-I: medical treatment, studies, and emigration.
 > 1 C: card "above USD 250,000 without RBI: medical treatment · studies · emigration" [F36] · 2 B: box "medical · studies · emigration"
 
 N032 · The bank releases on an estimate: from the hospital, or the university. Falls sick while abroad? The bank can still release.
 > 1 C: card "medical, studies: on the estimate · sick abroad: no RBI approval needed" · 2 N: "attendant: up to USD 250,000" [F36, F38]
+
+N032b · Up to two lakh fifty thousand dollars, no estimate is needed. Above it, the estimate does the work. December twenty twenty-five asked about a resident needing three lakh fifteen thousand dollars for surgery in the U-S, on a doctor's estimate: the bank can release it all, without R-B-I.
+> 1 C: past-exam tag "Dec 2025 · USD 315,000 surgery on estimate → release, no RBI" [F36]
+
+N032c · Emigration is narrower. The bank releases what the country of emigration prescribes, and any more only for incidental expenses there, never to buy bonds, land or a business to earn immigration points.
+> 1 C: card "emigration: amount the country prescribes · excess only for incidental expenses · never to earn points" [F36]
 
 N032a · Any other purpose above the limit needs R-B-I.
 > 1 N: "other purposes above the limit: RBI approval" [F33]
@@ -215,11 +251,17 @@ N041 · Can her bank lend her the money to send?
 N042 · It depends on the lane. For capital uses, like U-S shares, no bank credit at all. For current ones, like fees, a loan is fine.
 > 1 C: trap card "capital uses: no bank credit · current uses (e.g. education loan): banks may lend" [F28] · 2 B: underline "depends on the lane"
 
+N042a · A short fact question may simply say: banks cannot give credit for L-R-S remittances. That's the capital-use bar; an education loan for fees stays allowed.
+> 1 B: underline "capital-use bar" · 2 N: "education loan for fees ✓"
+
 N043 · And family? Each member has a jar. They can club them, add jars together: Mrs Lakshmi and her husband, for his fees.
 > 1 S: two jars "mother" · "father" · 2 C: card "family may club · capital uses: co-owners only" [F29]
 
 N043a · For a capital use, like a joint account abroad, only co-owners can club.
 > 1 B: circle "only co-owners"
+
+N043b · For current uses, a family of two adults and two minor children can club four jars: four times two lakh fifty thousand, one million dollars a financial year, with the natural guardian signing for each minor.
+> 1 S: four jars "2 adults + 2 minors = 4 × 250000 = USD 1,000,000" · 2 N: "guardian signs for each minor" [F16, F29]
 
 N044 · The paperwork, tested. One. A remittance of five hundred dollars: is PAN needed?
 > 1 S: card "USD 500: PAN?" · H: 3 s
@@ -259,8 +301,20 @@ N051a · And this T-C-S is only on L-R-S, so only on individuals. A company payi
 N052 · A tour package bought from a tour operator is separate: two per cent from the first rupee, collected by the tour operator.
 > 1 C: card "overseas tour package: 2 % from the first rupee, collected by the seller · no PAN: 2 × rate or 5 %, higher" [F45, F50]
 
-N053 · Careful with dates. In twenty twenty-five to twenty-six, education was five per cent above ten lakh. Until March twenty twenty-five, the line was seven lakh.
+N052a · No PAN? The rate becomes twice the normal rate or five per cent, whichever is higher, capped at twenty per cent. So two per cent becomes five, and twenty stays twenty. In practice, an L-R-S remittance can't go without PAN anyway.
+> 1 C: card "no PAN: higher of 2 × rate or 5 %, cap 20 % · 2 % → 5 % · 20 % → 20 %" [F50]
+
+N052b · And no double collection: if the tour operator has already collected on the package, the bank does not collect on that amount again.
+> 1 C: card "tour operator collected → bank does not collect again" [F48]
+
+N053 · Careful with dates. T-C-S came up in June twenty twenty-five and December twenty twenty-six, and old and new rates can both sit in the options, so answer by the year the question names. In twenty twenty-five to twenty-six, education or medical from own funds was five per cent above ten lakh. Until March twenty twenty-five, the line was seven lakh, and loan-funded education paid half a per cent above it.
 > 1 C: trap card "FY 2025-26: 5 % education / medical, 20 % other, above ₹10 lakh · to 31 Mar 2025: line ₹7 lakh (loan-funded education 0.5 %)" [F52]
+
+N053a · In that same year, twenty twenty-five to twenty-six, a tour package was five per cent up to ten lakh and twenty per cent above. From April twenty twenty-six, education or medical dropped to two per cent above ten lakh, and a tour package to a flat two per cent.
+> 1 C: trap card "FY 2025-26 tour package: 5 % up to ₹10 lakh, 20 % above · from Apr 2026: education / medical 2 % above ₹10 lakh, tour package 2 % flat" [F45, F52]
+
+N053b · One more trap. When the remittance is in dollars with a two-way quote, convert to rupees first, then compare with ten lakh. Money is going out, so the bank sells dollars: use the higher, selling rate.
+> 1 B: write "USD × selling rate → ₹ → compare with ₹10 lakh"
 
 N054 · So answer by the year the question names. If none, use today's rates.
 > 1 B: underline "the year the question names"
@@ -286,6 +340,27 @@ N060 · One lakh rupees. Five lakh above the line, at twenty per cent.
 N061 · Did you get three lakh? That's twenty per cent of the full fifteen. The first ten lakh is free.
 > 1 C: trap card "1500000 × 20 % = 300000 ✗ · only the part above ₹10 lakh ✓" 
 
+N061a · Now a three-step case in today's style, where you work out every figure yourself. The year is twenty twenty-six to twenty-seven. Mr Rao, a resident with PAN on file, comes to South Bank's forex branch. Dollar-rupee is eighty-four point four zero, eighty-four point five zero.
+> 1 S: case board "FY 2026-27 · Mr Rao · South Bank forex branch · USD/INR 84.40 / 84.50"
+
+N061b · Step one. In June, he sends ten thousand dollars from his savings for his daughter's tuition abroad. Which side of the counter are you on, what is the rupee value, and what is the T-C-S?
+> 1 N: "Step 1: USD 10,000 tuition, own funds" · H: 10 s
+
+N061c · Money is going out, so you sell dollars at the higher rate, eighty-four fifty. Ten thousand, times eighty-four point five: eight lakh forty-five thousand rupees. Under ten lakh, so T-C-S is nil.
+> 1 S: keys "10000 × 84.50 = 845000" · 2 N: "sell at 84.50 · under ₹10 lakh → nil ✓"
+
+N061d · Step two. In September, he sends another ten thousand dollars from savings, a gift to his brother in Singapore, at the same quote. What is the T-C-S on this gift?
+> 1 N: "Step 2: USD 10,000 gift" · H: 12 s
+
+N061e · Again eight lakh forty-five thousand. The year's total: eight forty-five thousand plus eight forty-five thousand, sixteen lakh ninety thousand. Minus ten lakh: six lakh ninety thousand above the line. A gift is an other purpose, at twenty per cent: one lakh thirty-eight thousand rupees.
+> 1 S: keys "845000 + 845000 = 1690000 − 1000000 = 690000 × 20 % = 138000" · 2 N: "₹1,38,000 ✓"
+
+N061f · Step three. In January, his daughter needs five thousand dollars more for tuition, paid from a bank education loan, and Mr Rao buys a four lakh rupee overseas tour package from a tour operator. What is the T-C-S on each?
+> 1 N: "Step 3: USD 5,000 loan-funded tuition · ₹4 lakh tour package" · H: 10 s
+
+N061g · On the loan-funded tuition, nil. On the tour package, two per cent from the first rupee: four lakh times two per cent, eight thousand rupees, collected by the tour operator.
+> 1 S: keys "400000 × 2 % = 8000" · 2 N: "loan: nil · package: ₹8,000 (tour operator) ✓"
+
 N062 · The chart, tested. One. T-C-S on fees paid from a bank education loan?
 > 1 S: card "loan-funded fees: TCS?" · H: 3 s
 
@@ -303,7 +378,46 @@ N064 · Back to our opening. Can she send all ten lakh, gift included?
 N065 · Yes, all of it. Gifts can go to anyone abroad, within her jar. And at ten lakh, no T-C-S.
 > 1 G: "all of it" ✓ · 2 S: the jar shows a thin layer; the meter at zero
 
-N066 · Quick mix. One. Buying shares abroad: which lane?
+N065a · Before the map, a past-exam round of six, in mixed forms.
+> 1 S: past-exam round board "six questions"
+
+N065b · One, a branch scenario. An N-R-I visiting Pune asks your branch to send fifty thousand dollars from his N-R-E account to Europe under L-R-S. Allow it?
+> 1 N: "Q1 · NRI, NRE, LRS?" · H: 5 s
+
+N065c · No. L-R-S is only for resident individuals.
+> 1 N: "no ✓ · residents only"
+
+N065d · Two, a NOT-correct question. A resident's rupee gift to an N-R-I relative: one, it counts within the donor's two lakh fifty thousand dollars; two, it goes by crossed cheque or electronic transfer; three, it is credited to the N-R-E account. Which is NOT correct?
+> 1 N: "Q2 · NOT correct?" · H: 6 s
+
+N065e · Three. It goes to the N-R-O account.
+> 1 N: "three ✓ · NRO"
+
+N065f · Three, which is correct? One: buying a flat in London is a current account deal. Two: travel to Bhutan is allowed within the L-R-S limit. Three: lottery tickets and call-back phone services are on Schedule one.
+> 1 N: "Q3 · which is correct?" · H: 6 s
+
+N065g · Only three. A flat abroad is capital account, and travel to Nepal or Bhutan gets no foreign exchange at all.
+> 1 N: "only three ✓"
+
+N065h · Four, a short case. A resident emigrating to Canada asks for three lakh dollars more than Canada prescribes, to buy land there and earn immigration points. Can the bank release it?
+> 1 N: "Q4 · emigration, land for points" · H: 6 s
+
+N065i · No. Only what the country of emigration prescribes, plus incidental expenses there; never money to earn immigration points.
+> 1 N: "no ✓"
+
+N065j · Five, no options. Two parents and one minor child, no remittances yet this year. Their combined L-R-S limit, in dollars?
+> 1 N: "Q5 · 2 parents + 1 minor" · H: 6 s
+
+N065k · Seven lakh fifty thousand dollars. Three residents, the minor included, each two lakh fifty thousand.
+> 1 S: keys "3 × 250000 = 750000" · 2 N: "USD 7,50,000 ✓"
+
+N065l · Six, no options. A resident sent one lakh ninety thousand dollars this year for foreign shares, then sold them and brought sixty thousand back. How much limit is left?
+> 1 N: "Q6 · sent 190,000 · 60,000 back" · H: 6 s
+
+N065m · Sixty thousand dollars. Money brought back doesn't refill the jar: two lakh fifty thousand minus one lakh ninety thousand.
+> 1 S: keys "250000 − 190000 = 60000" · 2 N: "USD 60,000 ✓ · no refill"
+
+N066 · And three quick ones of our own. One. Buying shares abroad: which lane?
 > 1 S: story card · H: 6 s
 
 N067 · Capital. Two. Schedule two: what's needed?
