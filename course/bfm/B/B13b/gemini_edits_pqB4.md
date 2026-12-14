@@ -16,21 +16,20 @@ repo: CAIIB id: B13b rows: 12 covered_before: 5 partly_before: 4 missing_before:
 12. PARTLY (N029, N065): Behavioural studies mentioned, but default SB 10%/90% and Current 15%/85% bucket splits are missing.
 
 ```
-N011 + | As an illustrative industry average benchmark, banks target core deposits to total assets of at least fifty percent. [FACT?]
-N011 + | Staying at or above fifty percent means at least half the balance sheet is funded by sticky retail deposits that resist sudden runs. [FACT?]
-N011 + | For example, a bank with 600 crore of core deposits on 1,000 crore of total assets sits at sixty percent, comfortably above the benchmark, whereas 420 crore gives forty-two percent and signals heavier reliance on volatile funding. [FACT?]
-N011 + | This fifty percent benchmark for core deposits to total assets has come up in past exams, including December 2024.
+N011 + | For core deposits to total assets, the exam's answer for the industry average is fifty percent. That is a study-table average, not an RBI floor; each bank's Board sets its own tolerance, and higher is safer.
+N011 + | For example, a bank with 600 crore of core deposits on 1,000 crore of total assets sits at sixty percent, comfortably above the benchmark, whereas 420 crore gives forty-two percent and signals heavier reliance on volatile funding.
+N011 + | This fifty percent figure has come up in past exams, including December 2024.
 N015 + | In exams, expect direction-flip traps that swap higher-is-safer with lower-is-safer, or pair temporary assets to volatile liabilities below 1.0 against above 1.0 to check whether you read the threshold correctly.
-N028 + | Think of the Structural Liquidity Statement as a maturity ladder: a time-bucketed cash-flow table that lines up expected inflows against expected outflows in each bucket, computes the net bucket mismatch as inflows minus outflows, and adds them progressively to get the cumulative mismatch. [FACT?]
-N028 + | The maturity ladder matters because it pinpoints the exact future window where cash outflows will outrun inflows, giving treasury time to arrange funding before a crunch hits. [FACT?]
-N028 + | For example, if Day 1 has a negative mismatch of 20 crore and Days 2 to 7 have a negative mismatch of 30 crore, the maturity ladder shows a cumulative negative mismatch of 50 crore by Day 7. [FACT?]
+N028 + | Think of the Structural Liquidity Statement as a maturity ladder: a time-bucketed cash-flow table that lines up expected inflows against expected outflows in each bucket, computes the net bucket mismatch as inflows minus outflows, and adds them progressively to get the cumulative mismatch.
+N028 + | The maturity ladder matters because it pinpoints the exact future window where cash outflows will outrun inflows, giving treasury time to arrange funding before a crunch hits.
+N028 + | For example, if Day 1 has a negative mismatch of 20 crore and Days 2 to 7 have a negative mismatch of 30 crore, the maturity ladder shows a cumulative negative mismatch of 50 crore by Day 7.
 N028 + | Maturity ladder and cash-flow bucket problems have come up in past exams, including June 2026 and December 2026.
-N029 + | When a bank has not completed its own behavioural study, RBI's default rule splits Savings Bank deposits into ten percent volatile in the 1 to 14 day bucket and ninety percent core in the over 1 to 3 year bucket. [FACT?]
-N029 + | For Current deposits, the default split puts fifteen percent volatile in the 1 to 14 day bucket and eighty-five percent core in the over 1 to 3 year bucket. [FACT?]
-N029 + | Current accounts carry a higher volatile share because businesses churn working-capital balances daily; for example, on 400 crore of current deposits, 60 crore sits in 1 to 14 days and 340 crore sits in over 1 to 3 years. [FACT?]
-N029 + | Watch the classic exam swap trap: options frequently interchange Savings Bank 10 and 90 percent with Current 15 and 85 percent, or shift core CASA into the 3 to 5 year bucket instead of over 1 to 3 years. [FACT?]
-N032 + | Beyond the first four short-term buckets, the full eleven-bucket RBI structural liquidity ladder continues through 31 days to 2 months, over 2 to 3 months, over 3 to 6 months, over 6 months to 1 year, over 1 to 3 years, over 3 to 5 years, and over 5 years. [FACT?]
-N032 + | Early buckets are sliced tightly in days because liquidity stress drains cash within the first month, while beyond 30 days each bank sets its own Board-approved internal mismatch limits. [FACT?]
+N029 + | Where a bank has no behavioural study of its own, the RBI guidelines split Savings Bank deposits into ten percent volatile in the 1 to 14 day bucket and ninety percent core in the over 1 to 3 year bucket.
+N029 + | For Current deposits, the default split puts fifteen percent volatile in the 1 to 14 day bucket and eighty-five percent core in the over 1 to 3 year bucket.
+N029 + | Current accounts carry a higher volatile share because businesses churn working-capital balances daily; for example, on 400 crore of current deposits, 60 crore sits in 1 to 14 days and 340 crore sits in over 1 to 3 years.
+N029 + | Watch the classic exam swap trap: options frequently interchange Savings Bank 10 and 90 percent with Current 15 and 85 percent, or shift core CASA into the 3 to 5 year bucket instead of over 1 to 3 years.
+N032 + | Beyond the first four short-term buckets, the full eleven-bucket RBI structural liquidity ladder continues through 31 days to 2 months, over 2 to 3 months, over 3 to 6 months, over 6 months to 1 year, over 1 to 3 years, over 3 to 5 years, and over 5 years.
+N032 + | Early buckets are sliced tightly in days because liquidity stress drains cash within the first month, while beyond 30 days each bank sets its own Board-approved internal mismatch limits.
 N032 + | These cumulative negative mismatch limits across time buckets have come up in past exams, including July 2024.
 N032 + | Expect option-less typed questions on the 8 to 14 day or 15 to 30 day cap, plus numerical traps that show the standalone bucket percentage alongside the cumulative percentage or tempt you to divide by inflows instead of cumulative outflows.
 N034 + | Now let us solve a full multi-bucket cash-flow branch case in today's exam style, where you derive every intermediate figure step by step.
@@ -47,20 +46,20 @@ N034 + | Step five: roll forward to 14 days by adding the third bucket. Enter 18
 N034 + | Cumulative 14-day mismatch is 330 crore on 2,400 crore of cumulative outflows, which equals 13.75 percent, safely inside the fifteen percent cap even though the standalone 8 to 14 day bucket looked high at 16.67 percent.
 N055 + | The reporting frequency of these five Structural Liquidity Statement parts has come up in past exams, including December 2023.
 N055 + | Examiners often frame this as an incorrect-statement or EXCEPT question claiming Part B overseas operations are filed fortnightly instead of monthly.
-N068 | Now let us run a seven-question past-exam round with fresh numbers and mixed formats. Question one: a bank has total assets of 800 crore and core deposits of 360 crore; what is its core deposits to total assets ratio, and how does it sit against the industry average benchmark? [hold 5s]
-N069 | Forty-five percent, which is below the fifty percent industry average benchmark, signalling weaker stable funding. [FACT?]
+N068 | Now a past-exam round of seven, with fresh numbers and mixed formats. Question one: a bank has total assets of 800 crore and core deposits of 360 crore; what is its core deposits to total assets ratio, and how does it sit against the fifty percent industry average? [hold 5s]
+N069 | Forty-five percent, which is below the fifty percent industry average, so its stable funding base is weaker.
 N070 | Question two, no options: a bank holds 270 crore of temporary assets against 300 crore of volatile liabilities; compute the ratio and state whether liquidity cover is strong or strained. [hold 5s]
 N071 | Zero point nine zero, which is strained because any reading below 1.0 means liquid assets cannot fully cover volatile short-term liabilities.
 N072 | Question three: which of the following statements is NOT correct regarding the reporting frequency of the Structural Liquidity Statement? A, Part A-one domestic Indian operations are filed fortnightly; B, Part A-two foreign currency Indian operations are filed fortnightly; C, Part B overseas branch operations are filed fortnightly; D, Part A-three combined Indian operations are filed fortnightly. [hold 5s]
 N072 + | C is NOT correct, because Part B for overseas branch operations is submitted monthly within fifteen days, not fortnightly.
 N072 + | Question four: consider three statements. Statement one: under RBI default rules, ten percent of Savings Bank deposits sit in the 1 to 14 day bucket as volatile. Statement two: eighty-five percent of Current deposits sit in the over 1 to 3 year bucket as core. Statement three: a US dollar maturity deficit may be netted against a rupee surplus in combined Indian operations. Which statements are correct? [hold 6s]
-N072 + | Only statements one and two are correct; statement three is false because inter-currency netting of maturity gaps is strictly forbidden. [FACT?]
+N072 + | Only statements one and two are correct; statement three is false because inter-currency netting of maturity gaps is strictly forbidden.
 N072 + | Question five, no options: a bank's Day 1 outflows are 400 crore with a negative mismatch of 16 crore, and Days 2 to 7 outflows are 600 crore with a negative mismatch of 94 crore; type the cumulative 7-day negative mismatch percentage and state whether it breaches RBI's limit. [hold 6s]
 N072 + | Eleven percent, breaching the ten percent 2 to 7 day cap by one percentage point, because cumulative negative mismatch of 110 crore divided by cumulative outflows of 1,000 crore equals eleven percent.
 N072 + | Question six, branch case: a bank has Net Worth of 500 crore and CRAR of twelve percent, with 1,200 crore in domestic inter-bank borrowings plus 200 crore in collateralised TREPS borrowings; is it within RBI's inter-bank liability cap? [hold 5s]
 N072 + | Yes: with CRAR at or above 11.25 percent, the ceiling is 300 percent of Net Worth or 1,500 crore, and TREPS is excluded, leaving 1,200 crore safely inside the cap.
 N072 + | Question seven: under RBI structural liquidity guidelines, what is the maximum cumulative negative mismatch allowed in the 15 to 30 day bucket, and which time bucket immediately follows 15 to 30 days on the maturity ladder? [hold 5s]
-N072 + | Twenty percent of cumulative cash outflows, and the next time bucket is 31 days to 2 months. [FACT?]
+N072 + | Twenty percent of cumulative cash outflows, and the next time bucket is 31 days to 2 months.
 ```
 
 ## Facts to add

@@ -28,32 +28,31 @@ repo: CAIIB id: B14b rows: 24 covered_before: 14 partly_before: 7 missing_before
 24. COVERED (N009, N032, N064 cover direct ASF divided by RSF percentage calculation).
 
 ```
-N009 + | The goal of NSFR is to maintain a stable funding profile over one year and reduce, not increase, over-reliance on short-term wholesale funding; unlike CRR or SLR, it is never a percentage of DTL or NDTL. [FACT?]
+N009 + | The goal of NSFR is to maintain a stable funding profile over one year and reduce, not increase, over-reliance on short-term wholesale funding; unlike CRR or SLR, it is never a percentage of DTL or NDTL.
 N009 + | The NSFR formula, its 100 percent minimum, and direct ASF-by-RSF calculations have come up repeatedly in past exams, including December 2023, December 2024, and June 2025.
 N009 + | Watch for two exam traps here: multi-statement questions flip reduce to increase on wholesale reliance or swap RSF for NDTL, and no-options numericals expect exact rounding to two decimal places.
-N016 + | Note an important boundary: borrowings from financial institutions, including refinance institutions like NABARD, SIDBI, or NHB, receive 50 percent ASF when residual maturity is six months to under one year, zero percent under six months, and 100 percent at one year or more. [FACT?]
+N016 + | Note an important boundary: borrowings from financial institutions, including refinance institutions like NABARD, SIDBI, or NHB, receive 50 percent ASF when residual maturity is six months to under one year, zero percent under six months, and 100 percent at one year or more.
 N016 + | The 50 percent ASF weight on 6-to-12-month borrowings from financial institutions like NABARD has come up in past exams, including December 2024.
 N016 + | Examiners plant an eight-month NABARD or inter-bank loan to see if you wrongly apply the under-six-month zero percent rule; always check the residual maturity first.
-N022 + | Specifically, RSF is determined by both the liquidity characteristics and the residual maturity of a bank's on-balance-sheet assets and off-balance-sheet exposures, never by regulatory capital alone. [FACT?]
+N022 + | Specifically, RSF is determined by both the liquidity characteristics and the residual maturity of a bank's on-balance-sheet assets and off-balance-sheet exposures, never by regulatory capital alone.
 N022 + | In incorrect-statement questions, a classic distractor claims RSF depends solely on capital without looking at asset liquidity or maturity.
-N026 + | Also put all loans granted to other financial institutions with residual maturity of one year or more, such as an 18-month inter-bank or NBFC term loan, in the 100 percent RSF bucket because long-term financial-sector lending is treated as illiquid structural exposure. [FACT?]
+N026 + | Also put all loans granted to other financial institutions with residual maturity of one year or more, such as an 18-month inter-bank or NBFC term loan, in the 100 percent RSF bucket because long-term financial-sector lending is treated as illiquid structural exposure.
 N026 + | Identifying which assets carry a 100 percent RSF weight, including loans of one year or more to financial institutions, has come up in past exams, including June 2025.
 N026 + | Do not confuse a 1-year-plus loan to a financial institution at 100 percent RSF with a 1-year-plus performing loan to a non-financial corporate at 85 percent RSF.
 N029a | DELETE
 N032 | Required Stable Funding totals ten crore plus three hundred and ninety crore plus two hundred crore plus ten crore, or six hundred and ten crore. Giving an NSFR of one hundred thirty-five point two five percent, which complies with the one hundred percent minimum.
 N035b + | Let us now work through a full branch case study in today's exam style, where you derive ASF and RSF from raw balance-sheet lines before checking compliance.
-N035b + | Horizon Bank reports 450 crore of regulatory capital over one year, 1,200 crore of less stable retail deposits under one year, a 300 crore 9-month refinance loan from SIDBI, and 250 crore of 3-month inter-bank deposits.
+N035b + | Coastal Bank reports 450 crore of regulatory capital over one year, 1,200 crore of less stable retail deposits under one year, a 300 crore 9-month refinance loan from SIDBI, and 250 crore of 3-month inter-bank deposits.
 N035b + | On the asset side, it holds 180 crore of total CRR with RBI, 400 crore of unencumbered Level 1 government securities, 1,000 crore of 2-year performing corporate loans at 100 percent risk weight, a 500 crore 18-month loan to an NBFC, and 300 crore of off-balance-sheet trade letters of credit.
-N035b + | Step one: compute Horizon Bank's Available Stable Funding in crore. [hold 5s]
+N035b + | Step one: compute Coastal Bank's Available Stable Funding in crore. [hold 5s]
 N035b + | On your basic calculator, type 1200 multiply 90 percent for 1080, and 300 multiply 50 percent for 150; the 3-month inter-bank deposit gets zero percent; now add 450 plus 1080 plus 150 plus 0 to get 1,680 crore ASF.
-N035b + | Step two: compute Horizon Bank's Required Stable Funding in crore, remembering total CRR gets zero percent and the 18-month NBFC loan gets 100 percent. [hold 5s]
+N035b + | Step two: compute Coastal Bank's Required Stable Funding in crore, remembering total CRR gets zero percent and the 18-month NBFC loan gets 100 percent. [hold 5s]
 N035b + | Type 400 multiply 5 percent for 20, 1000 multiply 85 percent for 850, and 300 multiply 3 percent for 9; add 0 plus 20 plus 850 plus 500 plus 9 to get 1,379 crore RSF.
-N035b + | Step three: calculate Horizon Bank's NSFR to two decimal places and state whether it complies. [hold 4s]
+N035b + | Step three: calculate Coastal Bank's NSFR to two decimal places and state whether it complies. [hold 4s]
 N035b + | Type 1680 divide 1379 multiply 100 to get 121.83 percent, which complies with the 100 percent minimum.
-N035b + | Step four: suppose Horizon Bank replaces 400 crore of less stable retail deposits with 400 crore of 3-month inter-bank funding; compute the new NSFR and compliance status. [hold 5s]
+N035b + | Step four: suppose Coastal Bank replaces 400 crore of less stable retail deposits with 400 crore of 3-month inter-bank funding; compute the new NSFR and compliance status. [hold 5s]
 N035b + | Type 400 multiply 90 percent for 360 lost ASF, subtract 1680 minus 360 to get 1,320 crore new ASF, then type 1320 divide 1379 multiply 100 to get 95.72 percent, which breaches the 100 percent minimum with a 59 crore shortfall.
-N062f + | Question one: a bank has four hundred crore in stable retail deposits, one hundred crore in regulatory capital, and four hundred and fifty crore in Required Stable Funding. What is its NSFR? [hold 4s]
-N068 + | Before we close Module B, here is a seven-question past-exam round. Question one: which statements about NSFR are incorrect? Statement one: NSFR promotes a stable funding profile over a one-year horizon. Statement two: NSFR is calculated as a percentage of Net Demand and Time Liabilities. Statement three: NSFR encourages banks to increase reliance on short-term wholesale funding. [hold 5s]
+N068 + | Before we close Module B, the past-exam round: seven questions. Question one: which statements about NSFR are incorrect? Statement one: NSFR promotes a stable funding profile over a one-year horizon. Statement two: NSFR is calculated as a percentage of Net Demand and Time Liabilities. Statement three: NSFR encourages banks to increase reliance on short-term wholesale funding. [hold 5s]
 N068 + | Statements two and three are incorrect, because NSFR divides ASF by RSF and is designed to reduce, not increase, over-reliance on short-term wholesale funding.
 N068 + | Question two: a bank borrows 240 crore from NHB with a residual maturity of seven months. What ASF factor applies, and how much ASF does it contribute? [hold 4s]
 N068 + | Fifty percent ASF, contributing 120 crore, because financial-institution borrowings with six to twelve months residual maturity receive a 50 percent weight.

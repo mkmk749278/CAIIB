@@ -45,6 +45,15 @@ N008 · Yes. Which is why Basel Three added the Net Stable Funding Ratio.
 N009 · Available Stable Funding divided by Required Stable Funding must reach at least one hundred percent.
 > [N | Minimum threshold: >= 100% | F1]
 
+N009a · The goal of NSFR is to maintain a stable funding profile over one year and reduce, not increase, over-reliance on short-term wholesale funding; unlike CRR or SLR, it is never a percentage of DTL or NDTL.
+> 1 N: "NSFR: stable funding over 1 year · not a % of NDTL"
+
+N009b · The NSFR formula, its one hundred percent minimum, and direct ASF-by-RSF calculations have come up repeatedly in past exams, including December twenty twenty-three, December twenty twenty-four, and June twenty twenty-five.
+> 1 C: badge "Asked: Dec 2023 · Dec 2024 · Jun 2025"
+
+N009c · Watch for two exam traps here: multi-statement questions flip reduce to increase on wholesale reliance or swap RSF for NDTL, and no-options numericals expect exact rounding to two decimal places.
+> 1 C: trap card "Increase ✗ reduce ✓ · RSF ↔ NDTL swapped · 2 decimals"
+
 
 N010 · Remember this exam trap: RBI deferred NSFR due to COVID-19 and implemented it in India from one October twenty twenty-one, not twenty eighteen.
 > [N | Date Card: India Effective Date = 1 October 2021 (after COVID deferrals) | F2]
@@ -73,6 +82,15 @@ N015 · Unsecured corporate funding under one year, operational deposits, sovere
 
 N016 · Short-term funding under six months from financial institutions or RBI receives zero percent ASF. It is treated as unstable.
 > [S | ASF 0% Tier: Financial Institutions / RBI <6m + Net Derivative Liabilities | F5]
+
+N016a · Note an important boundary: borrowings from financial institutions, including refinance institutions like NABARD, SIDBI, or NHB, receive fifty percent ASF when residual maturity is six months to under one year, zero percent under six months, and one hundred percent at one year or more.
+> 1 N: "FI borrowings: < 6 m 0 % · 6–12 m 50 % · ≥ 1 y 100 %"
+
+N016b · The fifty percent ASF weight on six-to-twelve-month borrowings from financial institutions like NABARD has come up in past exams, including December twenty twenty-four.
+> 1 C: badge "Asked: Dec 2024"
+
+N016c · Examiners plant an eight-month NABARD or inter-bank loan to see if you wrongly apply the under-six-month zero percent rule; always check the residual maturity first.
+> 1 C: trap card "8-month NABARD loan = 50 %, not 0 %"
 
 
 N017 · Pause and check: a bank places a nine-month wholesale deposit with you. Is its ASF factor zero or fifty percent?
@@ -107,6 +125,12 @@ N021 · One October twenty twenty-one.
 N022 · Required Stable Funding flips the lens onto assets: the less liquid an asset, the higher the stable funding required.
 > [S | RSF Scale: Assets weighted by illiquidity — Cash/CRR 0% to NPAs/Fixed Assets 100% | F6–F7]
 
+N022a · Specifically, RSF is determined by both the liquidity characteristics and the residual maturity of a bank's on-balance-sheet assets and off-balance-sheet exposures, never by regulatory capital alone.
+> 1 N: "RSF = liquidity + residual maturity of assets and off-balance sheet"
+
+N022b · In incorrect-statement questions, a classic distractor claims RSF depends solely on capital without looking at asset liquidity or maturity.
+> 1 C: trap card "RSF from capital alone ✗"
+
 
 N023 · Cash, total CRR, and RBI claims under six months get zero percent RSF; unencumbered Level one bonds get five percent.
 > [S | RSF 0% & 5%: Cash, Total CRR, RBI <6m = 0%; Unencumbered L1 = 5% | F6]
@@ -123,6 +147,15 @@ N025 · Level two-B and loans under one year take fifty percent; qualifying low-
 N026 · Higher-risk-weight performing loans, gold, and CCP margins take eighty-five percent, while NPAs, fixed assets, and encumbered assets take one hundred percent.
 > [S | RSF 85% & 100%: Performing >=1yr RW>35% / CCP margin / Gold = 85%; NPAs / Fixed Assets = 100% | F7]
 
+N026a · Also put all loans granted to other financial institutions with residual maturity of one year or more, such as an eighteen-month inter-bank or NBFC term loan, in the one hundred percent RSF bucket because long-term financial-sector lending is treated as illiquid structural exposure.
+> 1 N: "Loans to FIs ≥ 1 year → 100 % RSF"
+
+N026b · Identifying which assets carry a one hundred percent RSF weight, including loans of one year or more to financial institutions, has come up in past exams, including June twenty twenty-five.
+> 1 C: badge "Asked: Jun 2025"
+
+N026c · Do not confuse a one-year-plus loan to a financial institution at one hundred percent RSF with a one-year-plus performing loan to a non-financial corporate at eighty-five percent RSF.
+> 1 C: trap card "FI loan ≥ 1 y 100 % · corporate loan ≥ 1 y 85 %"
+
 
 N027 · Do not ignore off-balance-sheet items: credit and liquidity facilities carry five percent RSF, while trade-finance guarantees carry three percent.
 > [S | OBS RSF Card: Credit/Liquidity facilities = 5%; Trade-finance LCs/Guarantees = 3% | F8]
@@ -134,9 +167,6 @@ N028 · Let's compute NSFR on a balance sheet with two hundred crore capital, fi
 N029 · Available Stable Funding equals two hundred crore plus four hundred and seventy-five crore plus one hundred and fifty crore, giving eight hundred and twenty-five crore.
 > [N | Calc ASF: 200(100%) + 500(95%) + 300(50%) = 200 + 475 + 150 = ₹825 cr | F4–F5]
 
-N029a · Available Stable Funding equals two hundred crore plus four hundred and seventy-five crore plus one hundred and fifty crore, giving eight hundred and twenty-five crore.
-> [N | Calc ASF: 200(100%) + 500(95%) + 300(50%) = 200 + 475 + 150 = ₹825 cr | F4–F5]
-
 
 N030 · Now sum Required Stable Funding across one hundred crore cash, two hundred crore Level one, and six hundred crore low-risk mortgages.
 > [N | Calc RSF Part 1: Cash ₹100(0%) + L1 ₹200(5%) + Mortgages ₹600(65%) | F6–F7]
@@ -146,7 +176,7 @@ N031 · Add two hundred crore fixed assets at one hundred percent and two hundre
 > [N | Calc RSF Part 2: Fixed Assets ₹200(100%) + OBS Credit ₹200(5%) | F7–F8]
 
 
-N032 · Required Stable Funding totals ten rupees plus three hundred and ninety rupees plus two hundred rupees plus ten rupees, or six hundred and ten crore. Giving an NSFR of one hundred thirty-five point two five percent.
+N032 · Required Stable Funding totals ten crore plus three hundred and ninety crore plus two hundred crore plus ten crore, or six hundred and ten crore. Giving an NSFR of one hundred thirty-five point two five percent, which complies with the one hundred percent minimum.
 > [N | RSF Total = 0 + 10 + 390 + 200 + 10 = ₹610 cr -> NSFR = 825 ÷ 610 = 135.25% | F6–F8]
 
 
@@ -167,6 +197,39 @@ N035a · Second check: what RSF factor applies to unencumbered residential mortg
 
 N035b · Sixty-five percent RSF.
 > [N | Answer: 65% RSF | F7]
+
+N035c · Let us now work through a full branch case study in today's exam style, where you derive ASF and RSF from raw balance-sheet lines before checking compliance.
+> 1 C: title card "Case: Coastal Bank NSFR"
+
+N035d · Coastal Bank reports four hundred and fifty crore of regulatory capital over one year, one thousand two hundred crore of less stable retail deposits under one year, a three hundred crore nine-month refinance loan from SIDBI, and two hundred and fifty crore of three-month inter-bank deposits.
+> 1 S: "Capital 450 · retail 1,200 · SIDBI 9 m 300 · inter-bank 3 m 250"
+
+N035e · On the asset side, it holds one hundred and eighty crore of total CRR with RBI, four hundred crore of unencumbered Level one government securities, one thousand crore of two-year performing corporate loans at one hundred percent risk weight, a five hundred crore eighteen-month loan to an NBFC, and three hundred crore of off-balance-sheet trade letters of credit.
+> 1 S: "CRR 180 · L1 400 · corporate 1,000 · NBFC 18 m 500 · LCs 300"
+
+N035f · Step one: compute Coastal Bank's Available Stable Funding in crore.
+> 1 S: "Step 1: ASF?" · H: 5 s
+
+N035g · On your basic calculator, type one thousand two hundred multiply ninety percent for one thousand and eighty, and three hundred multiply fifty percent for one hundred and fifty; the three-month inter-bank deposit gets zero percent; now add four hundred and fifty plus one thousand and eighty plus one hundred and fifty plus zero to get one thousand six hundred and eighty crore ASF.
+> 1 N: "450 + 1,080 + 150 + 0 = 1,680"
+
+N035h · Step two: compute Coastal Bank's Required Stable Funding in crore, remembering total CRR gets zero percent and the eighteen-month NBFC loan gets one hundred percent.
+> 1 S: "Step 2: RSF?" · H: 5 s
+
+N035i · Type four hundred multiply five percent for twenty, one thousand multiply eighty-five percent for eight hundred and fifty, and three hundred multiply three percent for nine; add zero plus twenty plus eight hundred and fifty plus five hundred plus nine to get one thousand three hundred and seventy-nine crore RSF.
+> 1 N: "0 + 20 + 850 + 500 + 9 = 1,379"
+
+N035j · Step three: calculate Coastal Bank's NSFR to two decimal places and state whether it complies.
+> 1 S: "Step 3: NSFR?" · H: 4 s
+
+N035k · Type one thousand six hundred and eighty divide one thousand three hundred and seventy-nine multiply one hundred to get one hundred and twenty-one point eight three percent, which complies with the one hundred percent minimum.
+> 1 N: "1,680 ÷ 1,379 = 121.83 % ✓"
+
+N035l · Step four: suppose Coastal Bank replaces four hundred crore of less stable retail deposits with four hundred crore of three-month inter-bank funding; compute the new NSFR and compliance status.
+> 1 S: "Step 4: swap 400 retail for 3-month inter-bank" · H: 5 s
+
+N035m · Type four hundred multiply ninety percent for three hundred and sixty lost ASF, subtract one thousand six hundred and eighty minus three hundred and sixty to get one thousand three hundred and twenty crore new ASF, then type one thousand three hundred and twenty divide one thousand three hundred and seventy-nine multiply one hundred to get ninety-five point seven two percent, which breaches the one hundred percent minimum with a fifty-nine crore shortfall.
+> 1 N: "1,320 ÷ 1,379 = 95.72 % ✗ · short 59"
 
 
 ## Chapter 3 · Five Monitoring Tools & Basel III Returns (BLR-1 to BLR-7) (9:30 – 13:15)
@@ -317,28 +380,48 @@ N062f · Total CRR, covering both mandatory and excess balances.
 
 ## Practice, Module B Wrap-up & Homework (14:45 – 16:30)
 
-N063 · Question one, no options: a bank has four hundred crore stable retail deposits and one hundred crore capital, with four hundred and fifty crore RSF. Compute NSFR.
-> [H | Practice Q1 (no options, pause 3s): "Bank has ₹400 cr stable retail deposits (<1yr), ₹100 cr capital; RSF = ₹450 cr. Find NSFR." | F4–F7]
 
+N068a · Before we close Module B, the past-exam round: seven questions. Question one: which statements about NSFR are incorrect? Statement one: NSFR promotes a stable funding profile over a one-year horizon. Statement two: NSFR is calculated as a percentage of Net Demand and Time Liabilities. Statement three: NSFR encourages banks to increase reliance on short-term wholesale funding.
+> 1 C: title card "Past-exam round · Q1: which are incorrect?" · H: 5 s
 
-N064 · Four hundred times ninety-five percent plus one hundred equals four hundred and eighty crore ASF; divided by four hundred and fifty crore gives one hundred six point six seven percent.
-> [N | Answer Q1: ASF = 380 + 100 = ₹480 cr -> NSFR = 480 ÷ 450 = 106.67% | F4–F7]
+N068b · Statements two and three are incorrect, because NSFR divides ASF by RSF and is designed to reduce, not increase, over-reliance on short-term wholesale funding.
+> 1 N: "2 and 3"
 
+N068c · Question two: a bank borrows two hundred and forty crore from NHB with a residual maturity of seven months. What ASF factor applies, and how much ASF does it contribute?
+> 1 S: "Q2: NHB 240, 7 months" · H: 4 s
 
-N065 · Question two: which asset raises RSF the most per one hundred crore. Level one bonds, low-risk mortgages, or NPAs?
-> [H | Practice Q2 (pause 3s): "Which asset raises RSF most per ₹100 cr: Level 1 bonds, RW<=35% mortgages, or NPAs?" | F6–F7]
+N068d · Fifty percent ASF, contributing one hundred and twenty crore, because financial-institution borrowings with six to twelve months residual maturity receive a fifty percent weight.
+> 1 N: "50 % → 120 cr"
 
+N068e · Question three: which asset does NOT attract a one hundred percent RSF factor: a non-performing loan, bank premises, a fifteen-month loan to another bank, or a two-year performing corporate loan at one hundred percent risk weight?
+> 1 S: "Q3: NOT 100 % RSF?" · H: 4 s
 
-N066 · Non-Performing Assets, which carry a one hundred percent RSF factor.
-> [N | Answer Q2: NPAs (100% RSF vs 65% and 5%) | F7]
+N068f · The two-year performing corporate loan, which carries an eighty-five percent RSF factor, whereas NPAs, fixed assets, and loans of one year or more to financial institutions all carry one hundred percent.
+> 1 N: "2-year performing corporate loan (85 %)"
 
+N068g · Question four, no-options numerical: a bank reports Available Stable Funding of nine hundred and twenty crore and Required Stable Funding of eight hundred crore. Type its NSFR to two decimal places and compliance status.
+> 1 S: "Q4: ASF 920 · RSF 800" · H: 4 s
 
-N067 · Question three: what is the periodicity and submission deadline for BLR-seven?
-> [H | Practice Q3 (pause 3s): "What is the periodicity and due date for BLR-7?" | F12]
+N068h · One hundred and fifteen point zero zero percent, compliant; type nine hundred and twenty divide eight hundred multiply one hundred to get one hundred and fifteen percent, meeting the one hundred percent minimum.
+> 1 N: "115.00 % ✓"
 
+N068i · Question five: which statement about Required Stable Funding is incorrect? A: RSF reflects both liquidity characteristics and residual maturity of assets. B: Off-balance-sheet commitments can carry RSF weights. C: RSF is determined solely by regulatory capital without considering asset liquidity or maturity.
+> 1 S: "Q5: RSF, which is incorrect?" · H: 4 s
 
-N068 · Quarterly, within twenty-one days of quarter-end.
-> [N | Answer Q3: Quarterly, within 21 days | F12]
+N068j · Statement C is incorrect, because RSF depends on the liquidity characteristics and residual maturity of assets and off-balance-sheet exposures, not capital alone.
+> 1 N: "C"
+
+N068k · Question six, mini-case: a branch holds six hundred crore of stable retail deposits, one hundred and forty crore of ten-month corporate funding, and seven hundred crore of Required Stable Funding. Compute its NSFR to two decimal places.
+> 1 S: "Q6: stable 600 · corporate 10 m 140 · RSF 700" · H: 5 s
+
+N068l · Ninety-one point four three percent, non-compliant; six hundred multiply ninety-five percent is five hundred and seventy, one hundred and forty multiply fifty percent is seventy, total ASF is six hundred and forty crore, and six hundred and forty divide seven hundred multiply one hundred equals ninety-one point four three percent.
+> 1 N: "640 ÷ 700 = 91.43 % ✗"
+
+N068m · Question seven: which statement is NOT true about Basel Three liquidity returns and NSFR? A: BLR-seven is filed quarterly within twenty-one days. B: BLR-four defines a significant currency at five percent of total liabilities. C: NSFR took effect in India on the first of January, twenty eighteen and applies zero percent RSF only to excess CRR.
+> 1 S: "Q7: NOT true?" · H: 4 s
+
+N068n · Statement C is not true, because NSFR took effect in India on the first of October, twenty twenty-one and assigns zero percent RSF to total CRR, covering both mandatory and excess balances.
+> 1 N: "C · India 1 Oct 2021 · 0 % on all CRR"
 
 
 N069 · Congratulations. Every branch of Module B is now complete, from risk types and capital stacks to liquidity ratios and returns.
