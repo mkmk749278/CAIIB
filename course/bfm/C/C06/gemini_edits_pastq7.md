@@ -9,50 +9,36 @@ Row 1 · COVERED · N056–N061 · BPV formula Price times MD times 0.0001 taugh
 ## Edits
 
 ```
-N006 | Why today matters: duration or B-P-V came up in every exam cycle from February 2022 through December 2026, including multiple case studies in June 2026.
-N027 + | What if the bond pays coupons half-yearly, like Indian dated G-secs? Halve the annual coupon, halve the annual Y-T-M, and double the number of periods.
-N027 + | Discount each half-yearly cash flow at y by two, weight each present value by period numbers one, two, three and so on, and divide the weighted sum by the bond's price.
-N027 + | That gives Macaulay duration in half-year periods; one final step divides that number by two to bring it back into years.
-N027 + | Semi-annual duration tables have shown up repeatedly in past sittings, including June 2023, June 2025, and December 2025.
-N027 + | Earlier papers often handed you Macaulay duration directly, whereas 2025 and 2026 papers make you build the half-yearly table from scratch before asking for modified duration.
-N030 + | One quick note on STRIPS: Separate Trading of Registered Interest and Principal of Securities splits each half-yearly coupon and the final principal of a G-sec into standalone zero-coupon bonds.
-N030 + | Because a STRIP pays no interim coupons, it carries zero reinvestment risk and its Macaulay duration equals its maturity; those pieces can also be recombined into the original G-sec through reconstitution. [FACT?]
-N041 + | Modified duration sums have appeared in almost every recent sitting, from June 2023 right through December 2026.
-N041 + | Watch a subtle distractor: examiners often print both the coupon rate and the Y-T-M side by side. Always put Y-T-M in the denominator of modified duration, never the coupon rate.
-N049 + | Equally, when yields drop sharply on an option-free bond, actual price gains are a little larger than duration predicts. And remember, modified duration assumes a parallel shift of the yield curve, so it misses non-parallel twists.
-N058 + | The same formula works for a single bond, not just a crore-scale desk: always multiply modified duration by the bond's current market price, never its face value, and then by zero point zero zero zero one.
-N061 + | B-P-V numericals showed up across July 2024, June 2025, December 2025, June 2026, and December 2026.
-N061 + | Sometimes the exam flips the question: it gives you the rupee drop in value and the yield rise, and asks for B-P-V without giving modified duration.
-N061 + | Just divide the rupee change by the number of basis points moved—equivalently, multiply the rupee change by zero point zero one and divide by the percentage yield change.
-N061 + | Watch the unit trap here: zero point two five per cent is twenty-five basis points, not zero point two five basis points.
-N067a + | Before we scale up to a whole portfolio, let's solve a realistic four-step semi-annual G-sec case in today's exam style, where you derive the price and duration yourself.
-N067a + | Meera holds one standard market lot—five crore face value—of a two-year Indian dated G-sec paying an eight per cent annual coupon half-yearly, trading at six per cent Y-T-M.
-N067a + | Step one: set the half-yearly inputs. Per hundred face value, the half-yearly coupon is four rupees, the half-yearly yield is three per cent, and there are four half-year periods.
-N067a + | Now find the bond's market price per hundred on your basic calculator. Press four divided by one point zero three equals for period one, then divide by one point zero three again for period two, again for period three, and discount one hundred and four four times for period four. What price do you get? [hold 10s]
-N067a + | Three point eight eight, plus three point seven seven, plus three point six six, plus ninety-two point four zero: one hundred and three rupees seventy-two paise per hundred.
-N067a + | Step two: find Macaulay duration in years. Multiply those four present values by periods one, two, three and four, add them up, divide by one hundred and three point seven two, and then divide by two. What do you get? [hold 10s]
-N067a + | The weighted sum is three hundred ninety-two point zero two. Dividing by one hundred and three point seven two gives three point seven eight half-year periods; dividing by two gives one point eight nine years.
-N067a + | Step three: compute modified duration. Remember it is a half-yearly G-sec, so which number divides one point eight nine? Calculate modified duration to two decimals. [hold 6s]
-N067a + | Divide by one point zero three, not one point zero six: one point eight nine divided by one point zero three equals one point eight three. Dividing by one point zero six would wrongly give one point seven eight.
-N067a + | Step four: find the desk's B-P-V on this five-crore face value lot and the approximate rupee loss if yields rise forty basis points. Remember to use market value, not face value. [hold 10s]
-N067a + | At one hundred and three point seven one seven one per hundred, the market value is about five crore eighteen lakh fifty-eight thousand five hundred and forty-nine rupees.
-N067a + | Multiply that market value by one point eight three four eight and by zero point zero zero zero one: B-P-V is about nine thousand five hundred and fifteen rupees per basis point.
-N067a + | For a forty basis point rise, multiply nine thousand five hundred and fifteen by forty: an approximate loss of three lakh eighty thousand six hundred rupees—and thanks to convexity, the actual fall will be slightly smaller.
-N083 + | Before we wrap up, let's run a seven-question past-exam round in the mix of formats seen in 2025 and 2026 papers, including typed no-options sums.
-N083 + | Question one, no options: a bank's bond book falls by thirty-six thousand rupees when yields rise by zero point two zero per cent. Type its B-P-V in rupees. [hold 6s]
-N083 + | One thousand eight hundred rupees. Zero point two zero per cent is twenty basis points, and thirty-six thousand divided by twenty equals one thousand eight hundred.
-N083 + | Question two, no options: an annual bond has a nine per cent coupon, ten per cent Y-T-M, and Macaulay duration of four point four years. Type its modified duration. [hold 6s]
-N083 + | Four. Divide four point four by one point one zero using Y-T-M, ignoring the nine per cent coupon distractor.
-N083 + | Question three, statements one, two, and three. Statement one: stripping a G-sec splits its coupons and principal into separate zero-coupon bonds. Statement two: a zero-coupon STRIP carries zero reinvestment risk. Statement three: a coupon bond's Macaulay duration can exceed its remaining maturity. Which statements are correct? [hold 6s]
-N083 + | Only statements one and two. Macaulay duration is always less than or equal to maturity, never above it.
-N083 + | Question four, watch the negative wording: which statement is NOT true as on 31 December 2026? A: B-P-V and P-V-zero-one both measure rupee change for a one basis point yield shift. B: For a large yield rise on an option-free bond, actual price falls less than duration predicts. C: R-B-I caps gross P-V-zero-one on non-option rupee derivatives at zero point two five per cent of net worth. D: Modified duration assumes a small, parallel shift of the yield curve. [hold 6s]
-N083 + | Option C is not true. R-B-I deleted the zero point two five per cent net worth P-V-zero-one cap effective 19 October 2026.
-N083 + | Question five, no options: a single bond has face value one thousand rupees, current market price nine hundred and fifty rupees, and modified duration four. Type its B-P-V in rupees to two decimals. [hold 6s]
-N083 + | Zero point three eight rupees. Multiply market price nine hundred and fifty—not face value—by four and by zero point zero zero zero one.
-N083 + | Question six, mini-case: a semi-annual G-sec has Macaulay duration five point two zero years and Y-T-M eight per cent. If yields fall by twenty-five basis points, what is the approximate percentage price rise? [hold 8s]
-N083 + | Plus one point two five per cent. Modified duration is five point two zero divided by one point zero four, which equals five; multiply five by zero point two five per cent for a one point two five per cent gain.
-N083 + | Question seven: a treasury holds six crore market value of a bond with modified duration three and four crore of a bond with modified duration five point five. What is the portfolio modified duration, and why is a plain average of four point two five wrong? [hold 8s]
-N083 + | Four. Weight zero point six times three is one point eight, plus zero point four times five point five is two point two; portfolio duration is always market-value-weighted, never a plain average.
+N006 | Why today matters: duration or B-P-V has come up in every exam cycle we know of, from February twenty twenty-two to December twenty twenty-six, often as a case study.
+N027 + | Indian dated G-secs pay half-yearly, and papers set the table that way too. Halve the coupon, halve the yield, and count half-year periods: one, two, three, four.
+N027 + | Discount and weight each half-year flow the same way, divide by the price, and you get duration in half-years. Divide that by two for years.
+N027 + | That half-yearly table was a five-mark sum in June twenty twenty-three, and came back as a case in December twenty twenty-five. We will build one before the class ends.
+N041 + | One distractor to expect: papers often print the coupon right next to the Y-T-M. Only the Y-T-M goes into modified duration; the coupon is there to tempt you.
+N049 + | The same curve works the other way: when yields fall sharply, the actual gain is a little larger than duration predicts. And duration assumes the whole curve shifts in parallel.
+N058 + | For a single bond, use the bond's market price, not its face value, times M-D times zero point zero zero zero one.
+N061 + | Papers also turn this round. In June twenty twenty-five, a book lost twenty-five thousand rupees when yields rose zero point two five per cent. What was its B-P-V?
+N061 + | Zero point two five per cent is twenty-five basis points, not zero point two five. Twenty-five thousand divided by twenty-five: one thousand rupees per basis point.
+N083 + | Now a case in today's style, the half-yearly way. Meera holds five crore face value of a two-year G-sec, eight per cent coupon paid half-yearly, priced to yield six per cent.
+N083 + | Step one: per hundred, the half-year coupon is four, the half-year yield three per cent, and there are four periods. Discount each flow by one point zero three. What is the price?
+N083 + | Three point eight eight, three point seven seven, three point six six, and ninety-two point four zero for the last flow of one hundred four. Price: one hundred three rupees seventy-two paise.
+N083 + | Step two: weight those by one, two, three and four, add, divide by the price, then halve. Macaulay duration in years?
+N083 + | The weighted sum is about three hundred ninety-two. Divided by one hundred three point seven two, that is three point seven eight half-years, or one point eight nine years.
+N083 + | Step three: modified duration. Which number divides one point eight nine?
+N083 + | One point zero three, half the yield: modified duration one point eight three. Divide by one point zero six and you get one point seven eight, the trap answer.
+N083 + | Step four: B-P-V on her lot, and the loss if yields rise forty basis points. Use market value, not face value.
+N083 + | Market value is about five crore eighteen lakh. Times one point eight three, times zero point zero zero zero one: about nine thousand five hundred rupees per basis point. Forty basis points cost about three lakh eighty thousand.
+N083 + | Now a past-exam round. Question one, type the answer. A bond book falls thirty-six thousand rupees when yields rise zero point two zero per cent. Its B-P-V?
+N083 + | One thousand eight hundred rupees. Zero point two zero per cent is twenty basis points; thirty-six thousand divided by twenty.
+N083 + | Question two, type the answer. An annual bond: coupon nine per cent, Y-T-M ten per cent, Macaulay duration four point four years. Modified duration?
+N083 + | Four. Four point four divided by one point one zero. The nine per cent coupon is the distractor.
+N083 + | Question three, three statements. One: a zero-coupon bond's duration equals its maturity. Two: a higher coupon gives a longer duration. Three: a coupon bond's duration can exceed its maturity. Which are correct?
+N083 + | Only statement one. A higher coupon shortens duration, and a coupon bond's duration always stays below its maturity.
+N083 + | Question four, type the answer. A single bond: face value one thousand rupees, market price nine hundred fifty, modified duration four. Its B-P-V?
+N083 + | Thirty-eight paise. Nine hundred fifty, the market price, times four, times zero point zero zero zero one.
+N083 + | Question five, a mini-case. A half-yearly G-sec has Macaulay duration five point two zero years and yields eight per cent. Yields fall twenty-five basis points. The approximate price change?
+N083 + | A rise of one point two five per cent. Five point two zero divided by one point zero four is five; five times zero point two five per cent.
+N083 + | Question six. A desk holds six crore of a bond with M-D three, and four crore with M-D five point five. Portfolio M-D?
+N083 + | Four. Point six times three is one point eight, plus point four times five point five, two point two. A plain average, four point two five, is the trap.
 ```
 
 ## Facts to add
