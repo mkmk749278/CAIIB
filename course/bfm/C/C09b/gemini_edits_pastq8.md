@@ -9,48 +9,28 @@ Row 1 · MISSING · N017, N028 · Credit derivative market-makers absent; added 
 ## Edits
 
 ```
-N017 + | Who may act as a market-maker depends on the segment. For forex derivatives, Authorised Dealer Category-I banks and Standalone Primary Dealers authorised as AD Category-III make markets.
-N017 + | For rupee interest rate derivatives, market-makers are Scheduled Banks, Standalone Primary Dealers, NBFC Upper Layer, and five All India Financial Institutions: EXIM Bank, NABARD, NHB, SIDBI, and NaBFID.
-N017 + | In credit derivatives, eligible market-makers include Scheduled Commercial Banks (excluding regional rural banks, small finance banks, payments banks, and local area banks), Standalone Primary Dealers, eligible NBFCs including housing finance companies, and All India Financial Institutions such as EXIM Bank, NABARD, NHB, SIDBI, and NaBFID. [FACT?]
-N017 + | Who qualifies as a market-maker in credit derivatives came up directly in the December 2023 exam, with NABARD as the key institutional name.
-N017 + | Earlier papers like December 2023 asked this as a straight one-liner picking NABARD from a list alongside regulators like RBI and SEBI, whereas recent 2025 and 2026 papers wrap participant eligibility into multi-statement or EXCEPT checklists where one swapped institution flips the answer.
-N017 + | Keep the clean rule in mind: regulators like RBI, SEBI, and IRDAI never act as market-makers, while All India Financial Institutions like NABARD, NHB, SIDBI, and EXIM Bank do. [FACT?]
-N020 + | Institutional non-retail users automatically include All India Financial Institutions, NBFCs including Standalone Primary Dealers and housing finance companies, IRDAI insurers, PFRDA pension funds, SEBI mutual funds and Alternative Investment Funds, plus non-resident non-individuals.
-N028 + | Under RBI's Credit Derivatives Directions, 2026, single-name credit default swaps, total return swaps, and credit index credit default swaps are permitted on eligible dematerialised corporate bonds and money-market debt instruments, excluding asset-backed securities and structured obligations.
-N028 + | Retail non-individual users may buy protection only for hedging, non-retail users have no purpose restriction, and insurers, mutual funds, pension funds, and Alternative Investment Funds may sell protection only with their sectoral regulator's approval.
-N028 + | That distinction between eligible credit derivative market-makers such as NABARD or Scheduled Commercial Banks and regulators like RBI or SEBI showed up in December 2023. [FACT?]
-N050 + | Watch for a classic examiner trap here: swapping 1958 for FEDAI and 1998 for FIMMDA inside a multi-statement question, or flipping ISDA Section 1(b) so the Schedule appears to override the Confirmation.
-N084 + | It is maintained in the Authorised Dealer's current account with RBI from the next working day until one day after termination, and reported daily on CIMS by 5 PM.
-N084 + | Capital-account hedges and current-account outflows arising from capital-account deals, such as ECB interest, bond coupons, or dividends, are also outside FERR for user contracts.
-N084 + | In 2025 and 2026 shifts, the examiner pairs option-less numericals with distractor deals and outdated cut-offs, so always check the contract date against 3 December 2026, the user's side of the counter, and MSE status before touching the keys.
-N093 + | Now let's run a realistic treasury desk case in today's exam style, where you filter the blotter before you calculate.
-N093 + | On 15 December 2026, a bank's Mumbai forex desk books four dollar-rupee forward contracts, all at 86.50 rupees per dollar.
-N093 + | Deal A: a non-MSE manufacturer with 620 crore net worth buys 1.8 million dollars forward to pay for imported raw materials. Deal B: a registered Micro and Small Enterprise buys 2.4 million dollars forward for machinery imports.
-N093 + | Deal C: a large software exporter sells 3.5 million dollars forward against export receivables. Deal D: the bank's own treasury buys 1.2 million dollars forward to hedge a foreign-currency borrowing on its own balance sheet.
-N093 + | Step one: which of these four deals attract FERR, and what is the total eligible dollar notional? [hold 8s]
-N093 + | Only Deal A and Deal D. Deal A is a post-3 December 2026 current-account import by a non-MSE buying dollars, so the old 2 million dollar floor is gone. Deal B is exempt because it is an MSE, and Deal C is exempt because the exporter is selling dollars, not buying them.
-N093 + | Deal D is included because the bank is buying foreign currency to hedge its own balance sheet, not taking a trading position. Adding Deal A's 1.8 million and Deal D's 1.2 million gives 3 million dollars of eligible notional.
-N093 + | Step two: calculate the combined rupee notional on a basic 12-digit calculator. [hold 6s]
-N093 + | Press one point eight, plus, one point two, equals, to confirm three million dollars. Now press multiply, eighty-six point five, equals, to get 259.5 million rupees, which is 25 crore 95 lakh rupees.
-N093 + | Step three: calculate the total daily FERR cash deposit required with RBI. [hold 6s]
-N093 + | With 259.5 on the screen, press multiply, zero point two, equals, to get 51.9 million rupees, which is 5 crore 19 lakh rupees. Cross-check: 20 percent of 3 million dollars is 6 lakh dollars; multiply by 86.50 and you again get 5 crore 19 lakh rupees.
-N093 + | Step four: when must the bank hold this 5 crore 19 lakh rupees, and can it count toward CRR or HQLA? [hold 5s]
-N093 + | It is held in cash in the bank's RBI current account from the next working day, 16 December 2026, earns zero interest, sits over and above CRR, does not count as HQLA, and is reported daily on CIMS by 5 PM.
-N106 + | Before we close the map, let's do a seven-question past-exam round in the formats you face on exam day.
-N106 + | Question one, direct institution check: among RBI, SEBI, IRDAI, and NABARD, which institution is eligible to act as a market-maker in credit derivatives? [hold 4s]
-N106 + | NABARD. Regulators like RBI, SEBI, and IRDAI do not make markets; All India Financial Institutions like NABARD, NHB, SIDBI, EXIM Bank, and NaBFID do alongside eligible Scheduled Commercial Banks, SPDs, and NBFCs. [FACT?]
-N106 + | Question two, multi-statement check: statement one, a non-retail user may freely opt down to retail classification; statement two, suitability due diligence is mandatory for a nine-month plain-vanilla dollar-rupee forward; statement three, retail users must receive the mid-market mark before an FX deal. Which statements are correct? [hold 6s]
-N106 + | Only statements one and three are correct. Plain-vanilla FX forwards and European FX options up to 13 months are exempt from mandatory suitability and appropriateness checks.
-N106 + | Question three, EXCEPT check: under RBI's rules as on 31 December 2026, all of the following are exempt from FERR EXCEPT — an exporter selling dollars forward, a user hedging ECB interest payments, an MSE importing goods on 20 December 2026, or a large non-MSE company buying 1 million dollars forward for an import on 20 December 2026? [hold 6s]
-N106 + | The large non-MSE company buying 1 million dollars forward on 20 December 2026. After 3 December 2026, FERR applies to non-MSE current-account import hedges of any size, while exporters selling foreign currency, capital-account-linked outflows like ECB interest, and MSEs are exempt.
-N106 + | Question four, mini-case: a mid-sized company cancels its contracted dollar-rupee forward on 14 November 2026 and asks its bank to rebook at a better rate, while another firm wants to hedge 6 million dollars of contracted exposure without submitting underlying documents. What must the bank say to each? [hold 6s]
-N106 + | No to both. Since 10 October 2026, cancelled INR FX derivatives cannot be rebooked (only rolled over on maturity), and the no-proof limit is 5 million dollars across all Authorised Dealers with a user undertaking against double hedging.
-N106 + | Question five, no-options numerical: on 18 December 2026, a large non-MSE importer buys 2.2 million dollars forward at 85 rupees per dollar for an import payment. Type the exact FERR amount in crore rupees. [hold 10s]
-N106 + | 3.74 crore rupees. Multiply 2.2 million by 85 to get 18.70 crore rupees notional, then multiply by 20 percent to get 3.74 crore rupees.
-N106 + | Question six, multi-statement check on documents and bodies: statement one, under ISDA Section 1(b), the Schedule overrides a trade Confirmation; statement two, FIMMDA was set up in 1958; statement three, FBIL is regulated by RBI and publishes the USD-INR reference rate. Which statement is correct? [hold 6s]
-N106 + | Only statement three is correct. For a specific trade, the Confirmation overrides the Schedule under ISDA Section 1(b), and FIMMDA was incorporated in 1998; 1958 is FEDAI's founding year.
-N106 + | Question seven, NOT check on 2026 operational rules: which of the following is NOT permitted as on 31 December 2026 — novating an OTC swap from one market-maker to another with remaining-party consent, a bank doing a back-to-back INR FX derivative with a related party for an unrelated non-resident user, two corporate users novating a swap directly between themselves, or holding a gross PV01 above 0.25 percent of net worth under an internal Board limit? [hold 6s]
-N106 + | Two corporate users novating a swap directly between themselves is not permitted. Since 22 September 2026, novation is strictly market-maker to market-maker, whereas the back-to-back related-party exception is allowed and the 0.25 percent PV01 cap was deleted on 19 October 2026.
+N017 + | Credit derivatives have their own market-makers: scheduled commercial banks, standalone primary dealers, eligible N-B-F-Cs, and all-India institutions such as NABARD, N-H-B, SIDBI and EXIM Bank. Regulators like R-B-I or S-E-B-I never make markets.
+N017 + | December twenty twenty-three asked exactly this, again and again: who can be a market-maker in credit derivatives? The answer wanted was NABARD, set beside R-B-I and S-E-B-I.
+N050 + | A favourite trap swaps the years: FEDAI is nineteen fifty-eight, FIMMDA nineteen ninety-eight.
+N084 + | It sits in the bank's current account with R-B-I from the next working day until a day after the contract ends, and is reported to R-B-I by five in the evening.
+N084 + | Hedges on the capital account stay outside it, and so do outflows that come from them, such as interest on a foreign loan or a dividend.
+N093 + | Now one blotter in today's style: sort first, then calculate. On fifteen December twenty twenty-six, South Bank's forex desk books four dollar forwards, all at eighty-six fifty.
+N093 + | Deal A: a large manufacturer, not a small enterprise, buys one point eight million dollars for raw-material imports. Deal B: a registered micro and small enterprise buys two point four million for a machine import.
+N093 + | Deal C: a software exporter sells three point five million against its receipts. Deal D: South Bank itself buys one point two million to hedge its own foreign-currency borrowing.
+N093 + | Step one: which deals carry the reserve, and on how many dollars?
+N093 + | A and D, three million dollars. A is a buyer of dollars, booked after the third of December, so any size counts. B is a small enterprise, exempt. C sells dollars, outside it. D is the bank's own balance-sheet hedge, which carries it.
+N093 + | Step two: the reserve?
+N093 + | Three million times eighty-six fifty is twenty-five crore ninety-five lakh. Twenty per cent of that: five crore nineteen lakh rupees, kept from the next working day.
+N106 + | Now five questions in the forms the papers use. Question one: among R-B-I, S-E-B-I, a regulator of insurance, and NABARD, who may be a market-maker in credit derivatives?
+N106 + | NABARD. Regulators do not make markets.
+N106 + | Question two, two statements. One: a non-retail user may choose to be treated as retail. Two: a nine-month plain-vanilla dollar forward needs a full suitability check. Which is correct?
+N106 + | Only one. Plain-vanilla forwards and European options up to thirteen months are exempt from that check.
+N106 + | Question three, an except question. All of these are outside the reserve except one: an exporter selling dollars forward, a hedge of interest on a foreign loan, a small enterprise's import, and a large company buying one million dollars for an import on twenty December.
+N106 + | The large company's import hedge. After the third of December, every size counts.
+N106 + | Question four, type the answer. On eighteen December, a large importer buys two point two million dollars forward at eighty-five. The reserve, in crore?
+N106 + | Three point seven four crore. Two point two million times eighty-five is eighteen crore seventy lakh; twenty per cent of it.
+N106 + | Question five, three statements. One: under the I-S-D-A master agreement, the Schedule overrides a trade's Confirmation. Two: FIMMDA was set up in nineteen fifty-eight. Three: F-B-I-L publishes the dollar-rupee reference rate. Which is correct?
+N106 + | Only three. The Confirmation wins for its own trade, and nineteen fifty-eight is FEDAI.
 ```
 
 ## Facts to add
