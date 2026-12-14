@@ -5,69 +5,69 @@
 * Facts: B10_fact_sheet, rows cited as [F1]–[F41]. Sums: B10_numericals. Practice: B10_practice.
 * Rule version (opening card): "RBI (Commercial Banks – Credit Risk Management) Directions, 2025 (updated 1 Oct 2026) · RBI Guidance Note on Credit Risk Management (12 Oct 2002) · RBI (Commercial Banks – Governance) Directions, 2025 (updated 1 Oct 2026) · RBI MD Interest Rate on Advances (updated 1 Oct 2025) · BCBS Credit Risk Principles (30 Apr 2025) & Basel Framework CRE32/CRE35 · ECL Directions 2026 & Credit Risk SA Directions 2026 (issued 27 Apr 2026, effective 1 Apr 2027: issued, coming) · as at 31 December 2026".
 * Greeting / goodbye (new, checked against course/bfm/greetings.md): greeting "Good to see you back, everyone. Today we leave the dealing room and step to the credit desk."; goodbye "That's credit risk measured, from the boardroom down to the score. Rest well tonight, and I'll see you in the next class."
-* Story: Two mid-corporate borrowers at a busy branch, both asking for a ₹20 crore term loan (all names, amounts, and ratios illustrative): Kaveri Precision Tools (strong rating, 1% PD, 40% LGD) and Deccan Infra Builders (weaker rating, 5% PD, 60% LGD); plus listed manufacturer Southern Gears Ltd (₹100 crore assets) for the Altman Z-score case.
+* Story: Two mid-corporate borrowers at a busy branch, both asking for a ₹20 crore term loan (all names, amounts, and ratios illustrative): Hosur Precision Tools (strong rating, 1% PD, 40% LGD) and Krishnapatnam Infra Builders (weaker rating, 5% PD, 60% LGD); plus listed manufacturer Southern Gears Ltd (₹100 crore assets) for the Altman Zed-score case.
 * Holds: questions at least 3 s; one-step sums 8 s; "your turn" 15 s; map 5 s.
-* Say it right: "R-M-C-B" (Risk Management Committee of the Board), "C-R-M-C" (Credit Risk Management Committee), "C-R-M-D" (Credit Risk Management Department), "C-R-O" (Chief Risk Officer), "C-R-F" (Credit-risk Rating Framework), "P-D", "L-G-D", "E-A-D", "E-L", "U-L", "I-R-B", "E-D-F", "R-A-R-O-C", "E-C-L", "E-B-I-T", "Z-score" (Zed-score).
+* Say it right: "R-M-C-B" (Risk Management Committee of the Board), "C-R-M-C" (Credit Risk Management Committee), "C-R-M-D" (Credit Risk Management Department), "C-R-O" (Chief Risk Officer), "C-R-F" (Credit-risk Rating Framework), "P-D", "L-G-D", "E-A-D", "E-L", "U-L", "I-R-B", "E-D-F", "R-A-R-O-C", "E-C-L", "E-B-I-T", "Zed-score" (Zed-score).
 * Not in this video: Transaction-level controls, monitoring, SMA/NPA, LRM (next class); CRM, securitisation, credit derivatives (following class); SA risk-weight tables (earlier in this module).
 * Length: 1,887 spoken words (119 lines, 0 lines over 25 words) + ~2.4 min of holds ≈ 14.9 min at 150 wpm.
-* Cue sheet: S scene · N note · G glow · M map · C card · B board mark · H hold. Picture: a four-tier governance pyramid in Ch. 1; a 9-rung rating ladder with migration arrows in Ch. 2; a loss bar split into EL (pricing/provisions) and UL (capital) in Ch. 3; a Z-score thermometer with three zones in Ch. 4.
+* Cue sheet: S scene · N note · G glow · M map · C card · B board mark · H hold. Picture: a four-tier governance pyramid in Ch. 1; a 9-rung rating ladder with migration arrows in Ch. 2; a loss bar split into EL (pricing/provisions) and UL (capital) in Ch. 3; a Zed-score thermometer with three zones in Ch. 4.
 
 
 ---
 
 ## Warm-up
 
-N001 · [warmly] Good to see you back, everyone. Today we leave the dealing room and step to the credit desk.
+N001 · Good to see you back, everyone. Today we leave the dealing room and step to the credit desk.
 > 0 C: rule-version card (as at 31 Dec 2026) · 1 S: notebook page; title "Credit risk measured"
 
 
-N002 · Notifications on silent, calculator nearby. First, one recall from last class.
-> 1 S: calculator icon in margin
+N002 · First, last class's sum. Fifty crore of bonds, daily volatility one percent, ninety-nine percent confidence. One-day and four-day V-a-R?
+> 1 S: homework card "₹50 cr · σ 1 % · 99 % → 1-day, 4-day VaR?" · H: 6 s
 
 
-N003 · How does one-day VaR scale to ten days: times ten, or times square root of ten?
-> 1 C: recall card "1-day VaR → 10-day VaR: × 10 or × √10?" · H: 3 s
+N003 · One-day: fifty, times one percent, times two point three three. One point one six five crore. Four-day: times the root of four, which is two. Two point three three crore.
+> 1 S: keys "50 × 1 % × 2.33 = 1.165 · × √4 = 2.33" · 2 N: "1-day ₹1.165 cr · 4-day ₹2.33 cr ✓"
 
 
-N004 · Square root of ten. And from earlier in this module, under Foundation I-R-B, who supplies L-G-D?
-> 1 N: "× √10 ✓" · 2 C: recall card "Foundation IRB: who supplies LGD?" · H: 3 s
+N004 · Good. Now one from earlier in this module. Under foundation I-R-B, who supplies L-G-D?
+> 1 C: recall card "Foundation IRB: who supplies LGD?" · H: 3 s
 
 
 N005 · The regulator. The bank estimates only P-D. Good, you remember.
 > 1 N: "regulator supplies LGD ✓" [F23]
 
 
-N006 · Today's unit matters. Expected Loss, Altman Zed-score, and CreditMetrics appear repeatedly in recent B-F-M papers.
+N006 · Today's unit matters. Expected loss, Altman's Zed-score and CreditMetrics come up again and again in recent papers.
 > 1 N: "Exam signal: EL, Altman Z, CreditMetrics (Jun 2023, Dec 2024, Jun 2026)"
 
 
-N007 · No heavy theory, stay with me. By the end, you will map governance, compute Expected Loss, and score a borrower.
+N007 · By the end, you'll map who runs credit risk in a bank, work out expected loss, and score a borrower.
 > 1 N: "Goal: governance · rating · EL vs UL · models"
 
 ## Opening
 
 N008 · Picture a mid-corporate branch on Monday morning. Two companies ask for a twenty crore term loan.
-> 1 S: branch credit desk; two files "Kaveri Precision Tools · ₹20 cr" and "Deccan Infra Builders · ₹20 cr" (illustrative)
+> 1 S: branch credit desk; two files "Hosur Precision Tools · ₹20 cr" and "Krishnapatnam Infra Builders · ₹20 cr" (illustrative)
 
 
-N009 · Kaveri Precision Tools has a one per cent default chance. Deccan Infra has five per cent.
-> 1 N: "Kaveri: PD 1%" · 2 N: "Deccan: PD 5%"
+N009 · Hosur Precision Tools has a one per cent chance of default. Krishnapatnam Infra has five per cent.
+> 1 N: "Hosur: PD 1%" · 2 N: "Krishnapatnam: PD 5%"
 
 
 N010 · Same loan size, very different average expected losses. Here is my question.
 > 1 G: both ₹20 cr labels glow
 
 
-N011 · Should the bank cover that average loss from bank capital, or from pricing and provisions? Lock your answer.
+N011 · Should the bank cover that average loss from its capital, or from pricing and provisions? Make your choice.
 > 1 S: two buttons "Bank capital" · "Pricing & provisions" · H: 3 s
 
 ## Chapter 1 · What credit risk is, where it lives, and who runs it
 
-N012 · Chapter one. Credit risk is the chance of loss when a borrower's credit quality falls.
+N012 · Let's start with what credit risk is. It's the chance of loss when a borrower's credit quality falls.
 > 1 S: chapter title "1 · What credit risk is & who runs it" · 2 C: card "Credit risk = loss from falling credit quality" [F1]
 
 
-N013 · Many of you think credit risk lives only in loans. That feels obvious, yet it is wrong.
+N013 · Does credit risk live only in loans? That feels obvious. But it's wrong.
 > 1 C: trap card "'Credit risk = loans only' ✗" · 2 B: strike through "loans only"
 
 
@@ -95,7 +95,7 @@ N019 · R-B-I's twenty twenty-five Credit Risk Directions require every commerci
 > 1 N: "CRMD 2025 para 6 → Guidance Note 2002 mandatory" [F4]
 
 
-N020 · Its framework has four stages—identify, measure, monitor, mitigate—built on Policy, Organisation, and Systems.
+N020 · Its framework has four stages. Identify, measure, monitor, mitigate. Built on Policy, Organisation, and Systems.
 > 1 N: "4 stages: identify → measure → monitor/control → mitigate" [F5] · 2 N: "3 blocks: Policy · Organisation · Systems" [F5]
 
 
@@ -119,7 +119,7 @@ N025 · Tier three is the executive Credit Risk Management Committee, or C-R-M-C
 > 1 S: tier 3 lights "CRMC (Executive committee)" [F10]
 
 
-N026 · Watch this classic exam trap. Who decides prudential limits on large credit exposures—Credit Department, or C-R-M-C?
+N026 · Watch this classic exam trap. Who decides prudential limits on large credit exposures. Credit Department, or C-R-M-C?
 > 1 C: trap card "Who sets prudential limits on large exposures?" · H: 3 s
 
 
@@ -139,7 +139,7 @@ N030 · If the C-R-O reports to the M-D, R-M-C-B meets the C-R-O quarterly witho
 > 1 N: "RMCB meets CRO quarterly alone" [F12] · 2 M: node "Credit risk: organisation"
 
 
-N031 · Pause check. One: a bank issues a performance guarantee. Does that carry credit risk?
+N031 · Three questions on the set-up. One. A bank issues a performance guarantee. Does that carry credit risk?
 > 1 S: pause card "Ch. 1 check (1/3): performance guarantee → credit risk?" · H: 3 s
 
 
@@ -147,7 +147,7 @@ N032 · Yes, upon crystallisation. Two: a corporate bond falls after a downgrade
 > 1 N: "1. Yes (non-fund) ✓" [F3] · 2 S: card "2/3: bond value drops after downgrade" · H: 3 s
 
 
-N033 · Downgrade or credit-spread risk. Three, the twist: can the C-R-O also serve as Chief Financial Officer?
+N033 · Downgrade or credit-spread risk. Three, and this one catches people. Can the C-R-O also serve as Chief Financial Officer?
 > 1 N: "2. Downgrade / spread risk ✓" [F2] · 2 S: card "3/3: CRO + CFO dual role?" · H: 3 s
 
 
@@ -155,12 +155,12 @@ N034 · No. R-B-I strictly bars dual hatting for the C-R-O.
 > 1 N: "3. No — dual hatting barred ✓" [F12]
 
 
-N035 · [seriously] Remember one thing from chapter one: credit risk reaches beyond loans, and C-R-M-C sets prudential limits while C-R-M-D enforces them.
+N035 · So credit risk reaches beyond loans, and the C-R-M-C sets prudential limits while the C-R-M-D enforces them.
 > 1 C: summary bar "Beyond loans · Board → RMCB → CRMC (limits) → CRMD (enforces)"
 
 ## Chapter 2 · Identifying and rating the borrower
 
-N036 · Chapter two. Recall from chapter one: who approves credit risk appetite—the Board, or C-R-M-C?
+N036 · Now, how a bank spots credit risk. But first: who approves the credit risk appetite? The Board, or the C-R-M-C?
 > 1 S: chapter title "2 · Identifying & rating the borrower" · 2 C: recall card "Who approves credit risk appetite?" · H: 3 s
 
 
@@ -180,7 +180,7 @@ N040 · Next is the Credit-risk Rating Framework, or C-R-F. Instead of "good" or
 > 1 S: 9-rung rating ladder "1 (lowest risk) to 9 (highest risk)" [F16, F17]
 
 
-N041 · R-B-I advises a scale distinct from external triple-A grades—say, one to nine—to avoid confusion.
+N041 · R-B-I advises a scale distinct from external triple-A grades. Say, one to nine. To avoid confusion.
 > 1 N: "1–5 acceptable · 6–9 unacceptable (illustrative)" [F17]
 
 
@@ -208,7 +208,7 @@ N047 · Credit scoring. Retail and small business use statistical scorecards; la
 > 1 N: "Retail → scoring (statistical) · Corporate → rating (ratios + judgement)" [F21]
 
 
-N048 · Banks use segment-wise models—real estate needs its own—and track rating migration across grades over time.
+N048 · Banks use segment-wise models. Real estate needs its own. And track rating migration across grades over time.
 > 1 S: arrows moving up and down the 9-rung ladder "Rating migration" [F20, F22]
 
 
@@ -216,7 +216,7 @@ N049 · Credit risk measurement follows three routes: internal rating, external 
 > 1 C: card "3 routes: Internal CRF · External ECAI · Regulatory RWA (SA / IRB)" [F23] · 2 M: node "Credit risk: rating"
 
 
-N050 · Pause check. One: name the four corporate rating-parameter families.
+N050 · Three questions on rating. One. Name the four corporate rating-parameter families.
 > 1 S: pause card "Ch. 2 check (1/3): four rating families?" · H: 3 s
 
 
@@ -224,7 +224,7 @@ N051 · Financial, business, industry, and management. Two: tracking borrowers m
 > 1 N: "1. Financial, business, industry, management ✓" [F19] · 2 S: card "2/3: grade 2 → grade 5 tracking?" · H: 3 s
 
 
-N052 · Rating migration. Three, the twist: can the relationship manager who originates a loan approve its final risk rating?
+N052 · Rating migration. Three, and this one catches people. Can the relationship manager who brings in a loan approve its final risk rating?
 > 1 N: "2. Rating migration ✓" [F22] · 2 S: card "3/3: RM approves own rating?" · H: 3 s
 
 
@@ -232,20 +232,20 @@ N053 · No. Assigning and approving ratings must be segregated.
 > 1 N: "3. No — segregated ✓" [F18]
 
 
-N054 · [seriously] Remember one thing from chapter two: rate all exposures across four families, keep scoring for retail, and track migration.
+N054 · So rate all exposures across four families, keep scoring for retail, and track migration.
 > 1 C: summary bar "All exposures · 4 families · Rating ≠ Scoring · Track migration"
 
 ## Chapter 3 · Expected Loss, Unexpected Loss, and Risk-Based Pricing
 
-N055 · Chapter three. Recall from chapter two: do a steel plant and a real-estate developer share one rating model?
+N055 · Now the numbers. But first: do a steel plant and a real-estate developer share one rating model?
 > 1 S: chapter title "3 · EL, UL & Risk-Based Pricing" · 2 C: recall card "Same rating model for steel & real estate?" · H: 3 s
 
 
-N056 · No, peculiar sectors need segment-wise models. Now remember my opening question on Kaveri and Deccan?
+N056 · No. Sectors that behave differently need their own models. Now back to the opening question about Hosur and Krishnapatnam.
 > 1 N: "Segment-wise models ✓" [F20]
 
 
-N057 · Many of you said capital covers average loss. That is the biggest exam trap in this unit.
+N057 · If you said capital covers the average loss, you've hit the biggest exam trap in this unit.
 > 1 C: trap card "'Capital covers Expected Loss' ✗" · 2 B: strike through "Expected Loss"
 
 
@@ -273,19 +273,19 @@ N063 · E-A-D is rupee exposure at default: drawn balance plus undrawn commitmen
 > 1 N: "EAD = drawn + undrawn × CCF" [F26]
 
 
-N064 · Solve Kaveri Precision Tools in full. E-A-D twenty crore, P-D one per cent, L-G-D forty per cent.
-> 1 S: calculator display; data "Kaveri: EAD ₹20 cr · PD 1% · LGD 40% (illustrative)"
+N064 · Let's solve Hosur Precision Tools in full. E-A-D twenty crore, P-D one per cent, L-G-D forty per cent.
+> 1 S: calculator display; data "Hosur: EAD ₹20 cr · PD 1% · LGD 40% (illustrative)"
 
 
-N065 · Press twenty, times one per cent, times forty per cent, equals. Zero point zero eight crore—eight lakh.
+N065 · Press twenty, times one per cent, times forty per cent, equals. Zero point zero eight crore. Eight lakh.
 > 1 N: "Keys: 20 × 1 % × 40 % = 0.08 → ₹0.08 cr (₹8 lakh)" [F27]
 
 
-N066 · Now Deccan Infra: twenty crore, P-D five per cent, L-G-D sixty per cent. Press twenty, times five per cent, times sixty per cent.
+N066 · Now Krishnapatnam Infra: twenty crore, P-D five per cent, L-G-D sixty per cent. Press twenty, times five per cent, times sixty per cent.
 > 1 N: "Keys: 20 × 5 % × 60 % = 0.60 → ₹0.60 cr (₹60 lakh)" [F27]
 
 
-N067 · Sixty lakh—over seven times higher on the same loan size. So Deccan pays a higher credit risk premium.
+N067 · Sixty lakh. Over seven times higher, on the same loan size. So Krishnapatnam pays a higher credit risk premium.
 > 1 G: ₹60 lakh vs ₹8 lakh side by side
 
 
@@ -333,7 +333,7 @@ N078 · Both start on one April twenty twenty-seven. As at thirty-one December t
 > 1 N: "Rule date 31 Dec 2026: IRACP 2025 & CA 2025 still govern" [F39, F40] · 2 M: node "Credit risk: EL/UL"
 
 
-N079 · Pause check. One: what absorbs Unexpected Loss—provisions, or capital?
+N079 · Three questions on expected loss. One. What absorbs unexpected loss: provisions, or capital?
 > 1 S: pause card "Ch. 3 check (1/3): UL absorbed by?" · H: 3 s
 
 
@@ -341,7 +341,7 @@ N080 · Capital. Two: E-A-D ten crore, P-D three per cent, L-G-D fifty per cent.
 > 1 N: "1. Capital ✓" [F28] · 2 S: card "2/3: ₹10 cr · PD 3% · LGD 50%" · H: 8 s
 
 
-N081 · Fifteen lakh. Three, the twist: can a bank hike an existing borrower's credit spread when market costs rise?
+N081 · Fifteen lakh. Three, and this one catches people. Can a bank raise an existing borrower's credit spread when market costs rise?
 > 1 N: "2. ₹0.15 cr (₹15 lakh) ✓" [F27] · 2 S: card "3/3: hike credit spread on market cost?" · H: 3 s
 
 
@@ -349,12 +349,12 @@ N082 · No. Credit risk premium rises only when the borrower's credit profile de
 > 1 N: "3. No — only on credit deterioration ✓" [F30]
 
 
-N083 · [seriously] Remember one thing from chapter three: E-L equals P-D times L-G-D times E-A-D, covered by pricing and provisions; capital covers U-L.
+N083 · So expected loss is P-D times L-G-D times E-A-D, covered by pricing and provisions, and capital covers the unexpected loss.
 > 1 C: summary bar "EL = PD × LGD × EAD (pricing/provisions) · UL (capital)"
 
 ## Chapter 4 · Credit Risk Models: CreditMetrics, KMV, and Altman Z-Score
 
-N084 · Chapter four. Recall from chapter three: if recovery rate is seventy per cent, what is L-G-D?
+N084 · Now the models. But first: if the recovery rate is seventy per cent, what is L-G-D?
 > 1 S: chapter title "4 · Models: CreditMetrics, KMV, Altman Z" · 2 C: recall card "Recovery 70% → LGD = ?" · H: 3 s
 
 
@@ -366,7 +366,7 @@ N086 · First is CreditMetrics, by J-P Morgan in nineteen ninety-seven. It is a 
 > 1 C: card "CreditMetrics (J.P. Morgan, 1997): mark-to-market rating migration" [F32]
 
 
-N087 · CreditMetrics does not wait for default. It uses a transition matrix of rating migrations—upgrades, downgrades, and default.
+N087 · CreditMetrics does not wait for default. It uses a transition matrix of rating migrations. Upgrades, downgrades, and default.
 > 1 S: transition matrix grid + arrows "Rating migration → forward spreads → portfolio correlation" [F33]
 
 
@@ -382,12 +382,12 @@ N090 · From share volatility, K-M-V computes Distance to Default and maps it to
 > 1 N: "Default if asset value < default point" [F34]
 
 
-N091 · Third is Edward Altman's Zed-score from nineteen sixty-eight—a statistical model for listed manufacturing firms.
-> 1 S: Z-score thermometer with three coloured zones [F35, F37]
+N091 · Third is Edward Altman's Zed-score from nineteen sixty-eight. A statistical model for listed manufacturing firms.
+> 1 S: Zed-score thermometer with three coloured zones [F35, F37]
 
 
-N092 · Many think a high Zed-score means high risk, like a high fever. Actually, it is the exact opposite.
-> 1 C: trap card "'High Z-score = high risk' ✗ · High Z-score = SAFER ✓" [F37] · 2 B: strike through "high risk"
+N092 · Does a high Zed-score mean high risk, like a high fever? Many think so. It's the exact opposite.
+> 1 C: trap card "'High Zed-score = high risk' ✗ · High Zed-score = SAFER ✓" [F37] · 2 B: strike through "high risk"
 
 
 N093 · Every weight is positive, so a higher score means healthier ratios and lower default risk.
@@ -406,7 +406,7 @@ N095a · Plus zero point six X-four, plus one point zero X-five.
 > 1 G: second half of formula card glows [F35]
 
 
-N096 · X-one is working capital over assets; X-two, retained earnings over assets; X-three, E-B-I-T over assets—heaviest weight, three point three.
+N096 · X-one is working capital over assets; X-two, retained earnings over assets; X-three, E-B-I-T over assets. Heaviest weight, three point three.
 > 1 N: "X1 WC/TA · X2 RE/TA · X3 EBIT/TA (highest weight 3.3)" [F36]
 
 
@@ -434,7 +434,7 @@ N101 · Zed equals two point six one. Which zone does Southern Gears fall into?
 > 1 G: pointer lands at 2.61 on thermometer · H: 3 s
 
 
-N102 · The Grey Zone—between one point eight one and two point nine nine. Not failing yet, but it needs closer scrutiny.
+N102 · The Grey Zone. Between one point eight one and two point nine nine. Not failing yet, but it needs closer scrutiny.
 > 1 N: "2.61 → Grey Zone (1.81–2.99)" [F37]
 
 
@@ -442,15 +442,15 @@ N103 · Watch the commonest mistake: typing fifteen instead of zero point one fi
 > 1 C: trap card "Use decimals (0.15) with 1.2, 1.4, 3.3, 0.6 — NOT 15" [F35] · 2 M: node "Credit risk: models"
 
 
-N104 · Pause check. One: which model uses a transition matrix to capture downgrades and defaults?
+N104 · Three questions on the models. One. Which model uses a transition matrix to capture downgrades and defaults?
 > 1 S: pause card "Ch. 4 check (1/3): transition matrix model?" · H: 3 s
 
 
 N105 · CreditMetrics. Two: which ratio carries the highest weight in Altman's Zed-score?
-> 1 N: "1. CreditMetrics ✓" [F32, F33] · 2 S: card "2/3: highest weight ratio in Z-score?" · H: 3 s
+> 1 N: "1. CreditMetrics ✓" [F32, F33] · 2 S: card "2/3: highest weight ratio in Zed-score?" · H: 3 s
 
 
-N106 · X-three, E-B-I-T over assets, at three point three. Three, the twist: Z equals one point six zero. Which zone?
+N106 · X-three, E-B-I-T over assets, at three point three. Three. Zed equals one point six zero. Which zone?
 > 1 N: "2. X3 (EBIT/TA, 3.3) ✓" [F36] · 2 S: card "3/3: Z = 1.60 → zone?" · H: 3 s
 
 
@@ -458,16 +458,16 @@ N107 · Distress Zone, below one point eight one.
 > 1 N: "3. Distress Zone (< 1.81) ✓" [F37]
 
 
-N108 · [seriously] Remember one thing from chapter four: CreditMetrics tracks migration, K-M-V uses equity options, and higher Altman Zed means safer.
-> 1 C: summary bar "CreditMetrics = migration · KMV = call option · Altman Z = higher is safer"
+N108 · So CreditMetrics tracks migration, K-M-V uses equity as an option, and a higher Altman Zed means safer.
+> 1 C: summary bar "CreditMetrics = migration · KMV = call option · Altman Zed = higher is safer"
 
 ## Close
 
-N109 · Final mixed check. One: does bank capital cover Expected Loss or Unexpected Loss?
+N109 · Now mix them, the exam way. One. Does bank capital cover expected loss, or unexpected loss?
 > 1 S: mixed check card "1. Capital covers EL or UL?" · H: 3 s
 
 
-N110 · Unexpected Loss. Two: who sets prudential limits on large exposures—C-R-M-C or Credit Department?
+N110 · Unexpected Loss. Two: who sets prudential limits on large exposures. C-R-M-C or Credit Department?
 > 1 N: "1. UL ✓" [F28] · 2 S: card "2. Prudential limits: CRMC or Credit Dept?" · H: 3 s
 
 
@@ -475,7 +475,7 @@ N111 · C-R-M-C. Three: which model treats equity as a call option on firm asset
 > 1 N: "2. CRMC ✓" [F10] · 2 S: card "3. Equity as call option?" · H: 3 s
 
 
-N112 · K-M-V. Now look at the blank mind map. Name all four credit-risk nodes from memory.
+N112 · K-M-V. Now the mind map. Name the four credit-risk nodes before I reveal them.
 > 1 N: "3. KMV ✓" [F34] · 2 S: blank mind map with 4 empty boxes · H: 5 s
 
 
@@ -487,13 +487,13 @@ N114 · You can now map credit governance, distinguish rating from scoring, comp
 > 1 C: "You can now" card (B5.1 & B5.2)
 
 
-N115 · Tonight's homework: compute Zed for the five ratios on screen and name its zone.
+N115 · Homework for tonight. Work out Zed for these five ratios, and name its zone. X-one, point zero five. X-two, point one zero. X-three, point zero five. X-four, point five zero. X-five, point nine zero.
 > 1 C: homework card "X1=0.05 · X2=0.10 · X3=0.05 · X4=0.50 · X5=0.90 → Z & zone?"
 
 
-N116 · Next class, we control credit risk. A reviewer opens a loan file six months after sanction—what warning signs come first?
+N116 · Next class, we control credit risk. A reviewer opens a loan file six months after sanction. What warning signs come first?
 > 1 S: preview card "Next class: Credit risk controlled, monitoring & LRM"
 
 
-N117 · [warmly] That's credit risk measured, from the boardroom down to the score. Rest well tonight, and I'll see you in the next class.
+N117 · That's credit risk measured, from the boardroom down to the score. Rest well, and we'll open the loan files next class.
 > 1 S: closing card; map stays visible

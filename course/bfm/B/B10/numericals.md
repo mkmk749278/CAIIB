@@ -9,12 +9,12 @@ Rules used:
 * Loss Given Default: LGD = 1 − Recovery Rate [F25].
 * Portfolio Expected Loss: Total EL = sum of individual exposures' ELs [F27].
 * Altman Z-score (1968 / 2000 decimal form): Z = 1.2 X1 + 1.4 X2 + 3.3 X3 + 0.6 X4 + 1.0 X5 (original 1968 X5 weight = 0.999; zones: > 2.99 Safe, 1.81–2.99 Grey, < 1.81 Distress) [F35, F36, F37].
-Sum 1a · Single-loan Expected Loss — Kaveri Precision Tools (N064–N065)
+Sum 1a · Single-loan Expected Loss — Hosur Precision Tools (N064–N065)
 * Data: EAD = ₹20 crore, PD = 1%, LGD = 40% (illustrative).
 * Method 1 (direct on basic calculator): Keys: 20 × 1 % × 40 % = → 0.08 → ₹0.08 crore (₹8.00 lakh).
 * Method 2 (EL rate first, then apply to EAD): EL rate = 1 × 40 ÷ 100 = 0.40%; EL = 20 × 0.40 % = ₹0.08 crore (₹8.00 lakh).
 * Match: Both methods give ₹0.08 crore (₹8.00 lakh).
-Sum 1b · Single-loan Expected Loss — Deccan Infra Builders (N066–N067)
+Sum 1b · Single-loan Expected Loss — Krishnapatnam Infra Builders (N066–N067)
 * Data: EAD = ₹20 crore, PD = 5%, LGD = 60% (illustrative).
 * Method 1 (direct on basic calculator): Keys: 20 × 5 % × 60 % = → 0.60 → ₹0.60 crore (₹60.00 lakh).
 * Method 2 (EL rate first): EL rate = 5 × 60 ÷ 100 = 3.00%; EL = 20 × 3 % = ₹0.60 crore (₹60.00 lakh).

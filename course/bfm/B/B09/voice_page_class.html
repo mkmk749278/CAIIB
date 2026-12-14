@@ -1,0 +1,150 @@
+<title>B09 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>B09 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>Say: HFT (H-F-T); FVTPL (F-V-T-P-L); RMC / RMCB (R-M-C / R-M-C-B); ALCO (AL-co); CRO (C-R-O); PTM (P-T-M); MTM (M-T-M); PVBP (P-V-B-P); VaR (var); NOOPL (noo-pul); AGL (A-G-L); HQLA (H-Q-L-A); SSA (S-S-A); IMA (I-M-A).</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/bfm/B/B09/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Warm-up + Opening moment (~0.5 min) + Chapter 1 · Market risk: four factors and trading-book credit risk (~3 min) + Chapter 2 · Organisation and governance: who sets, trades, and checks (~3.5 min) + Chapter 3 · Limits, breaches, model validation, and reporting (~3.5 min) (N001–N084)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N084", "text": "Hello everyone, good to have you with me. Today we step behind the dealing-room glass and see who controls market risk. First, last class's two sums. A non-D-SIB with Tier one of two thousand one hundred crore. Its maximum leverage exposure? Sixty thousand crore. Two one zero zero, divide, point zero three five. And the second. CET-one at six point nine per cent. How much must the buffer conserve? Sixty per cent. Six point nine sits between six point seven five and seven point three seven five, the sixty per cent band. Second check, from earlier: can Indian banks use internal VaR models for Pillar one market-risk capital? No. India uses the Standardised Duration Method, never internal VaR models, for Pillar one capital. Market risk controls come up across recent exams. Today you learn who sets, watches, limits and hedges a desk's risk. Picture Rohan, a dealer on South Bank's treasury desk, illustrative as always. He holds one hundred crore of corporate bonds for short-term trading. Overnight, yields jump and the bond issuer's rating slips. Losses climb fast. Who checks Rohan's loss limit? His head dealer, or an independent team outside the desk? Keep your choice in mind. We settle it once we've defined market risk and met the people. Market risk is the risk of losses in on- and off-balance-sheet positions arising from movements in market prices. Simply put, market risk is price risk hitting both earnings and capital. Four risk factors drive it: interest rates, equity prices, foreign exchange rates, and commodity prices, plus their volatilities. A quick exam check. Do all four factors apply only to the trading book? No. Interest rate and equity cover the trading book; foreign exchange and commodities span both books. Remember one basic link: when market yields rise, fixed-rate bond prices fall, scaled roughly by modified duration. Under RBI's twenty twenty-five Investment Portfolio Directions, trading instruments sit in Held for Trading, a sub-category inside FVTPL. HFT holds instruments for short-term resale, price gains, or arbitrage, with no bar on selling. Every HFT security is fair-valued daily, and every gain or loss hits Profit and Loss immediately. Does a trading-book bond carry only interest-rate risk, and no credit risk? Many officers think so. That costs marks. Traded corporate bonds carry two market-risk layers: general market risk and specific risk. General risk is a broad yield shift; specific risk is an issuer downgrade or default. Even without default, a downgrade widens the credit spread and cuts daily mark-to-market value. RBI requires internal credit ratings and quarterly or half-yearly migration tracking, even for rated bonds. Once overdue past ninety days as an NPI, a bond shifts to credit-risk capital. One issued, coming update: RBI's the twenty-first of September, twenty twenty-six Market Risk Capital Directions take effect on the first of April, twenty twenty-seven. They align the trading book to HFT under the Simplified Standardised Approach. Still no internal VaR capital. Two quick ones before we meet the people. First. Name the four market risk factors. Interest rates, equity prices, foreign exchange rates, and commodity prices. Now one that catches people. Yields stay flat, yet Rohan's bond drops three per cent on a downgrade. General or specific risk? Specific risk. Driven by an issuer downgrade, not a broad yield move. So market risk spans four price factors, and traded bonds carry issuer downgrade risk too. Now the people. But first: how often must a bank fair-value its held-for-trading book? Daily, with gains and losses routed straight to Profit and Loss. Note the current rule: RBI's the twenty-eighth of November, twenty twenty-five Guidance Note on Market Risk Management repealed the old two thousand and two Guidance Note. Four governance tiers: Board, Risk Management Committee, ALCO, and Market Risk Group or Middle Office. Tier one, the Board, holds overall responsibility. Approving consolidated policy, measurement systems, and aggregate risk limits. Tier two, the RMC, approves market risk limits and stop-losses annually and oversees model certification. RMC meets quarterly with quorum three, chaired by an independent director chairing no other committee. Tier three, ALCO, headed by the CEO or E-D, enforces Board limits and sets transfer pricing. Tier four, Middle Office, measures, simulates, and reports risk to ALCO. Independent of treasury. The Chief Risk Officer reports to the CEO or RMC, with no business targets and no dual-hatting. Risk-control and back-office pay favours fixed pay, keeping short-term trading profits out of their judgement. Now zoom into the dealing floor. RBI's cardinal rule is strict separation into Front Office, Middle Office, and Back Office. Front Office executes trades within RMC discretionary limits; dealers sign FEDAI and FIMMDA codes and take two-week continuous leave. Back Office handles confirmations, Nostro reconciliation, brokerage bills, and dual-control payouts; treasury undergoes monthly concurrent audit. Now break our opening trap: who sources market prices to revalue Rohan's one hundred crore bonds and check his limits? Never the dealing room. All valuation and VaR rates must come independently from external sources. So the answer to our opening question: the independent team. Farhan in the middle office tracks Rohan's limits. A referee can't play striker. One last pair here: the market risk product programme, and the product transaction memorandum, or PTM. Standard products need an approved Market Risk Product Programme defining procedures, limits, controls, and risk measurement. New products may run temporarily under a PTM while the full programme is built, with limits and controls. Two questions on the people. First. Who approves market risk limits and stop-loss triggers every year? The RMC approves them annually; ALCO ensures day-to-day adherence to Board and RMC limits. Second: can a bank run a new derivative permanently under a PTM? No. A PTM is strictly temporary until the full Market Risk Product Programme is approved. So: four governance tiers, three separate offices, independent valuation rates, and a PTM only as a temporary bridge. Now the limits board. But first: which office alone issues and receives deal confirmations? Back Office only. Dealers never sign or control confirmations. On Farhan's limits board sit four families of limits: position, sensitivity, V-a-R, and stop-loss limits. First, position limits. In forex, banks set daylight and overnight limits. Which is larger, and why? Daylight limits are larger because markets are open for hedging and client flows; overnight limits stay tighter. The Board fixes NOOPL, max twenty-five per cent of total capital, and AGL, max six times total capital, notifying RBI. Quick calculator check: an illustrative bank has twelve thousand crore total capital. What is its maximum NOOPL? Key twelve thousand times twenty-five per cent equals three thousand crore. Check by dividing by four: twelve thousand divided by four equals three thousand crore. Both match. Common trap: using Tier I alone. Both NOOPL and AGL ceilings use total capital, Tier I plus Tier II. Next: daily sensitivity limits like PVBP, and desk-wise VaR limits at ninety-five to ninety-nine per cent confidence. Write this down: RMC-approved stop-loss limits, or action triggers, are mandatory for all mark-to-market trading activities. Back to Rohan's one hundred crore bonds. His stop-loss is one crore, and prices drop one point five per cent. What is his loss? One hundred times one point five per cent is one point five crore. That's half a crore past his stop-loss. Limits cannot be shifted between desks; every breach escalates promptly to senior management for ratification and elimination. And any breach of a regulatory limit must be reported promptly to the Reserve Bank of India. To keep numbers honest, RBI requires three checks: independent rate reasonability, independent model validation, and periodic stress testing. Rate reasonability checks independently that trades execute and revalue at prevailing market rates. Valuation and VaR models need documentation, independent certification outside the build team, and annual assumption reviews. Stress tests run preferably quarterly for both books, or sooner whenever ALCO sees conditions shift. Finally, RBI lists five qualities for senior-management risk reports, in order of importance. Reports must be timely, reasonably accurate, highlight concentrations, add written commentary, and stay concise. Two questions on the limits. First. Why is a daylight forex limit higher than an overnight limit? Markets are open for active hedging and client flows; overnight positions face closure uncertainty. Second: how often are model assumptions reviewed, and how often should stress tests run? Model assumptions are reviewed annually; stress tests run preferably quarterly, or sooner if ALCO decides conditions changed. So marked-to-market books need stop-loss limits, breaches escalate, models are checked independently, and reports stay timely and concise."}]}, {"file": "part_2.mp3", "section": "Chapter 4 · Trading liquidity and market risk mitigation (~3 min) + Close (N085–N119)", "turns": [{"speaker": "Teacher", "first": "N085", "last": "N119", "text": "Now the last part, liquidity and hedging. But first. If a desk breaches a regulatory limit, who must be told promptly, besides senior management? The Reserve Bank of India must be informed promptly. Now suppose Farhan tells Rohan to sell his one hundred crore of bonds after the stop-loss trips, but no buyer quotes a fair price. That is market liquidity risk: inability to exit a position at prevailing prices due to thin depth or disruption. Funding liquidity risk is failing to meet cash or collateral due. In stress, both feed each other. Trading liquidity risk has two forms: asset-specific liquidity risk and market-wide liquidity risk. Asset-specific risk sits in one security, like a thinly traded bond with a wide bid-ask spread. Market-wide risk hits the whole system: buyers vanish across markets, depth collapses, and haircuts spike. Add leverage, and losses accelerate. Volatility triggers sudden variation-margin calls and collateral demands on leveraged desks. Needing cash fast forces fire-sale dumps into thin markets, locking in deep realised losses. Banks therefore use liquidity-adjusted VaR and hold unencumbered High-Quality Liquid Assets as buffers. How do banks mitigate market risk? Four tools: factor-matched hedges, sensitivity-based sizing, diversification, and cutting positions. Match each hedge to its risk factor; full derivative rules come later in Treasury. For interest rate risk: Interest Rate Swaps, Forward Rate Agreements, Interest Rate Futures, and interest rate options, caps, floors, or collars. For foreign exchange risk: FX forwards, currency futures, FX or currency swaps, money-market hedges, and currency options. For equity: permitted equity derivatives, since cash short-selling is banned. For bond credit risk: CDS or total return swaps. Second, size hedges using duration, PVBP, delta, and correlation. Not just face values. Third, diversify across issuers and maturities. Fourth, cut positions on stop-loss breaches and hold HQLA buffers. Two questions on trading liquidity. First. A thinly traded bond shows a wide bid-ask spread on a calm Tuesday. Asset-specific or market-wide? Asset-specific liquidity risk, because the thin depth belongs to that single bond rather than a market-wide freeze. Second: why does leverage worsen trading liquidity risk during a drop? Three seconds. Margin calls and higher haircuts force leveraged desks to sell into thin markets at fire-sale discounts. So trading liquidity is asset-specific or market-wide, leverage forces fire sales, and each hedge matches its risk factor. Now three mixed, the exam way. One. Who approves market risk limits every year? The Risk Management Committee of the Board, never the dealing room. Two: what temporary document covers a new product before its full Product Programme is ready? A Product Transaction Memorandum, or PTM, setting out procedures, limits, and controls. Three: which two market risk factors apply across both trading and banking books? Foreign exchange risk, including precious metals, and commodity risk apply across both books. Now the mind map. Name today's four boxes before I reveal them. Here is our branch: Market risk. Organisation, Limits, Trading liquidity, and Mitigation. You can now define market and specific risk, map governance and three offices, apply limits and reporting, and match liquidity and hedges. Homework for tonight. A bank holds six thousand four hundred crore of Tier one and one thousand six hundred crore of Tier two capital. Can its Board approve a two thousand two hundred crore NOOPL? Next class, we stay with Rohan's one hundred crore bond book and work out one-day and ten-day V-a-R on the calculator. That's market risk control, wall to wall. Give your eyes a break, and we'll put numbers on it next class."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>
