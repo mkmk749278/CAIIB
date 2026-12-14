@@ -1,0 +1,150 @@
+<title>B03 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>B03 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>Say: "sigma" for σ; "root" for √; numbers in words; "point" for decimals.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/bfm/B/B03/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Warm-up + Opening + Chapter 1 · Mean and deviation + Chapter 2 · Variance and standard deviation, on the calculator + Chapter 3 · Choosing on mean and variance, and the bell curve (N001–N068)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N068", "text": "Hi everyone. Pen, notebook and calculator, please. This one is a working class. Last two classes were words. Today is numbers. By the end, you'll find a standard deviation with just these keys, and you'll scale volatility from one day to a year, and back. And this is asked. Variance, standard deviation and volatility came up in five of the last seven exam cycles. In the last one, a variance case study and two mean-variance questions. Keep the calculator next to you, and a pen. When I say try it, pause the video and press the keys yourself. Watching isn't the same as doing. Two quick ones from last class. A test moves only interest rates, nothing else. Sensitivity or scenario? Sensitivity. One variable. And from two classes back. What covers the unexpected loss, provisions or capital? Capital. Hold on to that. To size the unexpected, a bank needs to know how much things swing. That's today. An easy one to start. Your branch had cash shortfalls of four and six thousand rupees on two days. Average? Five thousand. Four plus six is ten, divided by two is five. You've just done the first step of everything today. Now picture two branches over five days. Same average shortfall, five thousand rupees a day, in both. Branch A's days are four, six, five, three and seven thousand. Branch B's days are one, nine, two, ten and three thousand. Same average, five. So which branch is riskier? Same average, so same risk? Others are saying: Branch B, it swings more. You're right, and in ten minutes you'll put a number on it. Branch A will come out at about one point four. Branch B, about three point seven. The first step is the mean, and how far each value sits from it. What is the mean of four, six, five, three and seven? Five. Watch the keys. Four, plus six, plus five, plus three, plus seven, equals twenty-five. Divide by five, equals five. The mean is just the sum divided by how many values there are. We call that count n. Here, n is five. Now, each value's distance from the mean is its deviation. Value minus mean. Let's build a table in your notebook. Three columns. Value, deviation, square. Four minus five is minus one. Six minus five, plus one. Five minus five, zero. Three minus five, minus two. Seven minus five, plus two. Now a question. Add up those deviations. What do you get? Zero. Minus one, plus one, zero, minus two, plus two. Always zero. The pluses and minuses cancel. That's true for every set of numbers. So we can't just average the deviations to measure the swing. We'd always get zero. The fix is to square them. A square is never negative. Two quick ones before we square anything. Mean of ten, twenty and thirty? Twenty. Sixty divided by three. Second. The deviations of any set of values add up to what? Zero. Always. Deviation is value minus mean, and the deviations always add to zero. That zero is why we need the next step. So, squaring. First, remind me: why can't we just average the deviations? Because they always add to zero. So now we square. Back to Branch A's table. Minus one squared? One. On the calculator, one times one equals one. Even for minus one, you square it as one times one. The sign goes away. Next, one times one, one. Zero. Two times two, four. And two times two again, four. Now add the squares. One plus one plus zero plus four plus four? Ten. Write it at the bottom of the column. Now the key idea. Variance is the average of the squared deviations. So ten divided by n, five, equals two. Once more, slower. Variance… is the average… of the squared deviations. And as a question. If the shortfalls are in thousands of rupees, what's the unit of this variance, two? Thousands of rupees, squared. Rupees squared means nothing at the branch. Some of you were about to say two thousand rupees. That's the trap. Variance is in squared units. So we take the square root to come back to rupees. That's the standard deviation, SD, also called sigma. Two, then press root. One point four one four two. So Branch A's shortfall typically swings about one point four thousand rupees from its average. Now Branch B, and I'll go faster. Mean is five. Deviations: minus four, plus four, minus three, plus five, minus two. Squares: sixteen, sixteen, nine, twenty-five, four. You finish it. Add them, divide by five, then press root. Pause and press. The squares add to seventy. Seventy divided by five is fourteen, the variance. Fourteen, root, three point seven four one seven. Now, remember my question? Same average, five. Which branch is riskier? Branch B's SD is three point seven four, Branch A's one point four one. B swings more than twice as much. That's why SD measures risk. It's the typical size of the swing around the average. Now your turn, alone. A bond's returns over five months, in percent. Three, minus two, four, one, minus one. Find the mean, the variance and the SD. Pause, and use the table. Check. Sum is five, mean one. Deviations: two, minus three, three, zero, minus two. Squares: four, nine, nine, zero, four. Sum twenty-six. Divide by five, variance five point two. Root, SD two point two eight zero four percent. Got two point two eight? Well done. If you got two point five five, you divided by four, not five. That's the sample formula, n minus one. It's used when your numbers are only a sample. The exam usually gives the full set and expects n. Divide by n minus one only if the question says sample. A shortcut, for when the mean isn't a round number. Variance equals the mean of the squares, minus the square of the mean. Try it on the bond. Squares of the values: nine, four, sixteen, one, one. They add to thirty-one. Divide by five, six point two. Minus the mean squared, one. Five point two. Same answer. Try two on your own. A set has a variance of nine percent squared. What's the SD? Three percent. Nine, root, three. Second. Two portfolios have the same average return. One has an SD of four, the other six. Which is less risky? The one with an SD of four. Same return, smaller swing. Variance is the average of squared deviations, and SD is its root, back in the real units. Stretch your fingers. Halfway. Now, choosing between two portfolios. Warm-up: variance is sixteen. SD? Four. Now a case, the kind the exam likes. Portfolio P earns ten percent on average, with an SD of five. Portfolio Q earns fifteen, with an SD of nine. Which one gives less risk for each unit of return? Q earns more, P swings less. Here neither rule is enough, since both mean and SD differ. So we divide. The coefficient of variation is SD divided by mean. Risk per unit of return. For P, five divided by ten, point five. For Q, nine divided by fifteen, point six. Lower is better. P carries less risk for each unit of return. So, the rules. Same mean, pick the lower SD. Same SD, pick the higher mean. Both different, compare the CV. Quick one. Two funds, both with an SD of six. One earns eight percent, the other twelve. Which do you pick? Twelve. Same risk, higher return. Now the picture behind all of this. Many returns follow a bell shape, the normal curve. Most values sit near the mean, fewer far out, and it's the same on both sides. Here are three numbers to remember. About sixty-eight percent of outcomes fall within one SD of the mean. About ninety-five percent within two. About ninety-nine point seven within three. Say them with me. One, sixty-eight. Two, ninety-five. Three, ninety-nine point seven. Try it. Branch C's daily shortfall averages five thousand rupees with an SD of two. In about ninety-five percent of days, the shortfall lies between what and what? Two SDs is four. Five minus four, one. Five plus four, nine. So between one and nine thousand rupees, on about ninety-five days in a hundred. One more idea, and we'll use it fully later in Module B. Risk managers care about one side only, the losses. That's one tail. In the exam you'll be given the number of SDs for one tail. About one point six five for ninety-five percent, and two point three three for ninety-nine percent. Basel's value at risk uses ninety-nine percent, one-tailed. Two on the bell and the choice. About what share of outcomes lies within one SD of the mean? About sixty-eight percent. Second. Fund X: mean twenty, SD eight. Fund Y: mean ten, SD five. Which has less risk per unit of return? Fund X. Eight divided by twenty is point four. Five divided by ten is point five. Point four is lower. When both mean and SD differ, compare SD divided by mean, and the lower one wins."}]}, {"file": "part_2.mp3", "section": "Chapter 4 · Volatility over time: the square root + Mixed practice + The map, from memory + Close (N069–N108)", "turns": [{"speaker": "Teacher", "first": "N069", "last": "N108", "text": "Now the most asked sum of the lesson: volatility over time. First, two from the bell. Within two SDs of the mean lie about what share of outcomes? Ninety-five percent. And variance is in what kind of units? Squared units. Now, volatility is simply the SD of returns over a period. A day, a month, a year. Here's the question. A share's daily volatility is one percent. What's its volatility over a year of two hundred and fifty trading days? Some of you are saying: two hundred and fifty percent. Others: something smaller. Lock it. Smaller. Much smaller. Volatility doesn't grow with time. It grows with the square root of time. Why? Good days and bad days partly cancel. So the swings don't simply pile up. If the days move independently, the variance adds up day by day, and the SD grows with the root. So for one percent a day: two hundred and fifty, root, fifteen point eight one. Times one. About fifteen point eight percent a year. Not two hundred and fifty. Once more, slower. Multiply by the square root… of the number of days. And as a question. Over four days, does volatility double, or go up four times? It doubles. The root of four is two. Worked example. Daily volatility one point two percent. Two hundred and fifty trading days. Annual volatility? Watch. Two hundred and fifty, root, fifteen point eight one one four. Times one point two, equals eighteen point nine seven three seven. Now backwards. Annual volatility twenty percent, two hundred and fifty days. What's the ten-day volatility? I'll start, you finish. Ten days is ten out of two hundred and fifty of the year. Ten divided by two hundred and fifty is point zero four. Now press root, then times twenty. Pause and press. Point zero four, root, point two. Times twenty, four percent. Another way: two hundred and fifty divided by ten is twenty-five, root five, and twenty divided by five is four. Same. If you got zero point eight, you divided twenty by twenty-five. That's dividing by the days, not by their root. Always take the root first. And the one the exam has asked: from many days down to one. A forty-nine-day volatility of thirty-five percent. What's the one-day volatility? Your turn, alone. Forty-nine, root, seven. Thirty-five divided by seven, five percent. Not thirty-five divided by forty-nine. So the three moves. Short to long, multiply by the root of the days. Long to short, divide by the root. And one year to n days, multiply by the root of n over the days in the year. Which number of days? The one the question gives. Often two hundred and fifty, or two hundred and fifty-two, sometimes three hundred and sixty-five. Never guess it. And this rule isn't just for the exam. Basel's market-risk rules let banks work out a short-period value at risk and scale it up to ten days by the square root of time. Two on scaling. Daily volatility point eight percent. Sixteen-day volatility? Three point two percent. Sixteen, root, four. Four times point eight. Second. True or false: variance grows with time, and SD with the root of time. True, when the days move independently. Volatility scales with the square root of time. Root first, then multiply or divide. Last stretch. Five mixed ones, then the map. Use your calculator. One. Values two, four, six. Mean? Four. Two. Their variance? Deviations minus two, zero, plus two. Squares four, zero, four. Sum eight. Divide by three, two point six six six seven. Three. And the SD, to two decimals? Two point six six six seven, root, one point six three. Four. A thirty-six-day volatility is eighteen percent. One-day volatility? Thirty-six, root, six. Eighteen divided by six, three percent. Five, the trap one. A set of values in rupees has a variance of twenty-five. Is the typical swing twenty-five rupees? No. Twenty-five is in rupees squared. The typical swing is the SD, five rupees. Count your score. Four or five, you're ready. Fewer, redo the sums in the chapter you missed. Now the map. You fill it first. Four branches. Say each before I draw it. Branch one. Mean and deviation? Mean is sum over n. Deviation is value minus mean, and deviations add to zero. Branch two. Variance and SD? Variance is the average of squared deviations, in squared units. SD is its root. Divide by n, unless it says sample. Branch three. Choosing, and the bell? Same mean, lower SD. Both differ, lower CV, SD over mean. Sixty-eight, ninety-five, ninety-nine point seven. Branch four. Volatility over time? Times root T to go longer, divide by root T to go shorter, root first. And use the days the question gives. That's the whole map. So now you can find a mean, a variance and an SD with just the basic keys. You can choose between two portfolios on mean and SD. And you can scale volatility from a day to a year and back. That's the statistics this syllabus needs for market risk. Value at risk builds on it in B-zero-nine. If any sum went wrong, redo it from the table. Homework. Two sums, tonight. The SD of eight, ten and twelve. And the yearly volatility of half a percent a day, over two hundred and fifty days. Next class, a big story. How did banks end up needing capital for every risk? We start with Basel one. Here's a question. Why would bank regulators from many countries meet in a small Swiss town? That's the numbers class done. Two more sums on your own tonight, and we meet again next class."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

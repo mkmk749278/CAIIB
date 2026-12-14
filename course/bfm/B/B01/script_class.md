@@ -1,4 +1,6 @@
-# B01 · "The family of risks" · script v3 (class edition, with cue sheet)
+# B01 · "The family of risks" · CLASS EDITION (script c4, with cue sheet)
+
+- **c4 (2026-12-14)**: file renamed `script_class.md`; sameness pass (template slots rewritten as lesson transitions, no fact changed); K-Y-C spoken with its full form; then the past-question pass with Module B batch 1.
 
 - **v3 (2026-11-21)**: the v2 re-review Mediums fixed (basis vs yield curve test, N088, five doors); see `review_ack_v1.md`.
 
@@ -19,7 +21,7 @@
 - **Say it right**: H-T-M, A-F-S, F-V-T-P-L, H-F-T, N-I-I, R-B-I, RAROC "ray-rock", Herstatt "HAIR-shtat".
   Numbers and years in words.
 - **Greeting and goodbye** (checked against `course/bfm/greetings.md`): "Hello and welcome, everyone. Today we open a
-  new module." / "That's Module B begun. Rest well, and I'll see you in the next class."
+  new module." / "That's Module B begun, the whole house drawn. Rest well, and next time we meet the people who guard it."
 - **Picture (Module B)**: the bank drawn as a house. The big risks are five doors (credit, market, liquidity, interest
   rate, operational);
   the other risks are the weather around the house; inside, two shelves (banking book, trading book); on the front
@@ -79,10 +81,10 @@ N012 · Ten o'clock. The treasury desk says a bond the bank holds has fallen in 
 N013 · Eleven. The cashier's cash is short by twenty thousand rupees. And by lunch, a story about the bank is spreading on social media.
 > 1 S: clock 11.00, a cash tray "₹20,000 short" · 2 S: a phone with a story spreading
 
-N014 · So, how many different risks hit this bank before lunch? Some of you are thinking: four events, four risks.
+N014 · So, how many different risks hit this bank before lunch? Count the events: four. Is it four risks, then?
 > 1 S: cloud "Some of you": "4 events = 4 risks"
 
-N015 · Others are thinking: it's all just loss, one risk. Which is it? Lock your answer.
+N015 · Or is it all just one thing, loss? Make your guess now, and keep it.
 > 1 S: cloud "Others": "all loss = 1 risk" · 2 C: pause card "How many risks before lunch?" · H: 5 s
 
 N016 · Hold on to it. By chapter five you'll name each one. And the answer is bigger than four.
@@ -90,7 +92,7 @@ N016 · Hold on to it. By chapter five you'll name each one. And the answer is b
 
 ## Chapter 1 · What risk is, and why capital
 
-N017 · Chapter one. What risk is. Let me ask you first. Is risk the same as loss?
+N017 · We start with the word itself, because the exam does. Is risk the same as loss?
 > 1 S: chapter title "1 · What risk is" · 2 S: two tiles "risk" "loss" with a "?" between · H: 3 s
 
 N018 · No. Risk is the uncertainty. The chance that what actually happens is different from what you expected. Mostly, the chance of a loss.
@@ -141,7 +143,7 @@ N032 · So why manage risk at all? Write these four in your notebook. Protect de
 N033 · And R-B-I's four verbs for it: identify, measure, monitor and control. We'll build that framework in the next class.
 > 1 S: four verbs write on the house's door frame [F6] · 2 N: "framework: B02"
 
-N034 · Pause check for chapter one. Two questions. First. The average yearly loss on a loan book. Expected or unexpected loss? And who covers it?
+N034 · Two quick tests on that word before we open the first door. The average yearly loss on a loan book. Expected or unexpected loss? And who covers it?
 > 1 C: check card "Chapter 1 · 2 questions" · 2 S: Q1 · H: 4 s
 
 N035 · Expected loss. Covered by pricing and provisions. Second. Is risk the same as loss?
@@ -150,18 +152,18 @@ N035 · Expected loss. Covered by pricing and provisions. Second. Is risk the sa
 N036 · No. Risk is the uncertainty, the chance the outcome differs from what you expected. A loss is one result of it.
 > 1 S: answer "✓ risk = uncertainty"
 
-N037 · If you remember one thing from chapter one: provisions cover the expected loss, capital covers the unexpected one. Stretch for a second.
+N037 · Provisions for the loss you expect, capital for the one you don't. Stretch for a second.
 > 1 B: the cushion under the spike pulses; everything else dims · 2 M: lesson-map node 1 "risk and capital" · H: 1 s
 
 ## Chapter 2 · The credit door
 
-N038 · Chapter two. The first door of the house, credit. Before we start. What does capital cover?
+N038 · Now the first door of the house, credit. Before we step in: what does capital cover?
 > 1 S: chapter title "2 · The credit door"; the house with five doors drawn, one lit · H: 3 s
 
 N039 · The unexpected loss. Good. Now, here's a question for the credit door. Can a bank lose money on a loan or bond when nobody defaults?
 > 1 S: the bond from the morning story, small · H: 3 s
 
-N040 · Most of you will say no. No default, no credit loss. Keep that answer. We'll test it in a minute.
+N040 · Most officers say no. No default, no credit loss. Keep that answer. We'll test it in a minute.
 > 1 N: "no default → no credit loss?" · 2 S: the bond moves to the margin with a "?" tag
 
 N041 · Credit risk, in R-B-I's words, is the inability or unwillingness of a customer or counterparty to meet commitments. Counterparty just means the other side of a deal.
@@ -218,7 +220,7 @@ N055 · That's transfer risk. And lending to a foreign government itself is sove
 N055a · And if a government takes over the borrower's assets, nationalisation, that's political risk. R-B-I also names cross-border risk, a borrower living in a different country from where the loan is booked. And currency risk, exchange rates changing what you get back.
 > 1 S: the country card adds "political (nationalisation) · cross-border · currency" [F14]
 
-N056 · Pause check for chapter two. Four questions. First. A borrower's bond is downgraded and its price falls. No default. Is it still credit risk?
+N056 · Let's see what's behind the credit door, in four cases. A borrower's bond is downgraded and its price falls. No default. Is it still credit risk?
 > 1 C: check card "Chapter 2 · 4 questions" · 2 S: Q1 · H: 4 s
 
 N057 · Yes. Downgrade, or migration, risk. A loss from worse credit quality, without default.
@@ -242,12 +244,12 @@ N061a · Fourth, a case. A loan in US dollars to a company abroad, at a floating
 N061b · Credit risk, he may not pay. Interest rate risk, the rate floats. Foreign exchange risk, it's in dollars. And country risk, his country may block payments. One loan, many risks. That's R-B-I's point.
 > 1 S: four tags land on the loan card "credit · interest rate · FX · country" [F8]
 
-N062 · If you remember one thing from chapter two: credit risk is more than default. Downgrade, counterparty, settlement and country risk all live behind this door.
+N062 · So credit risk is more than default. Downgrade, counterparty, settlement and country risk all live behind this one door.
 > 1 B: the credit door pulses with its four tags · 2 M: lesson-map node 2 "credit door" · H: 1 s
 
 ## Chapter 3 · Market and liquidity
 
-N063 · Chapter three. Two more doors, market and liquidity. First, from chapter two. What's Herstatt risk? And from chapter one, what covers the unexpected loss?
+N063 · Two more doors next, market and liquidity. But first, from the credit door: what's Herstatt risk? And from the start: what covers the unexpected loss?
 > 1 S: chapter title "3 · Market and liquidity"; the house with its doors · H: 4 s
 
 N064 · Settlement risk, and capital. Good. Now, the market door. Basel defines market risk as losses from movements in market prices.
@@ -280,7 +282,7 @@ N070 · Call risk. A contingent liability crystallises, that is, becomes a real 
 N071 · So the hook. Funding risk, the liability side. Time risk, the asset side. Call risk, the off-balance-sheet side. Say it with me. Funding, deposits. Time, loans. Call, guarantees.
 > 1 G: slots 1, 2, 3 in turn, each with its side label "liabilities · assets · off-balance sheet"
 
-N073a · Pause check for chapter three. Two questions. First. As per R-B-I's nineteen ninety-nine note, is liquidity risk a form of market risk?
+N073a · Before we open the next door, test the liquidity door. As per R-B-I's nineteen ninety-nine note, is liquidity risk a form of market risk?
 > 1 C: check card "Chapter 3 · 2 questions" · 2 S: Q1 · H: 3 s
 
 N073b · Yes. Market risk takes five forms there: liquidity, interest rate, foreign exchange, commodity and equity price risk.
@@ -292,12 +294,12 @@ N073c · Second. A good loan turns non-performing and its instalments stop. Fund
 N073d · Time risk. Expected inflows that don't come.
 > 1 S: answer "✓ time risk"
 
-N073e · If you remember one thing from chapter three: funding is deposits, time is loans, call is guarantees. Stretch for a second.
+N073e · So, three liquidity words, three places the money fails to show up: funding is deposits, time is loans, call is guarantees. Stretch for a second.
 > 1 B: the three slots pulse · 2 M: lesson-map node 3 "market and liquidity" · H: 1 s
 
 ## Chapter 4 · The interest-rate door
 
-N073f · Chapter four. The most asked definitions of the lesson are here, so stay sharp. Quick one first. A guarantee is invoked. Which liquidity risk?
+N073f · Now the interest-rate door. The most asked definitions of the lesson sit behind it, so stay sharp. But first, from the last door: a guarantee is invoked. Which liquidity risk?
 > 1 S: chapter title "4 · The interest-rate door" · 2 N: "most asked: basis risk" · H: 3 s
 
 N073g · Call risk. Now the interest-rate door. Interest rate risk is the effect of unexpected rate changes on the bank's net interest income, N-I-I, or on the market value of its equity.
@@ -315,7 +317,7 @@ N075 · First, one word. Reprice means the rate is reset, like a floating loan o
 N076 · One. Gap, or mismatch, risk. Assets and liabilities of different amounts, or that mature or reprice on different dates. When the level of rates moves, the mismatch hurts.
 > 1 S: rung 1 "gap / mismatch: different amounts or dates" [F19] · 2 B: underline "amounts or dates"
 
-N077 · Two. Basis risk. Now, some of you think basis risk is just interest rate risk in general. Others think it has its own meaning. Decide.
+N077 · Two. Basis risk. A lot of officers file basis risk as just another name for interest rate risk. Is it, or does it have its own meaning? Decide.
 > 1 S: cloud "Some of you": "basis = IRR in general" · 2 S: cloud "Others": "its own meaning" · H: 3 s
 
 N078 · Its own meaning. Basis risk is when the rates of different instruments change by different amounts over the same time, even when they reset on the same day.
@@ -354,7 +356,7 @@ N085c · R-B-I adds that a large float is a natural hedge against changes in int
 N085d · Gap. Basis. Embedded option. Yield curve. Price. Reinvestment. Net interest position. Write them in your notebook now.
 > 1 S: rungs sharpen one by one as named; the margin notebook gets the seven · H: 10 s
 
-N086 · Pause check for chapter four. Three questions. First. Loans and deposits of equal amounts both reprice on the first of April. But the deposit rate, on a different benchmark of the same maturity, rises more than the loan rate. Which risk?
+N086 · Let's see if the seven stick when they come dressed as cases. Loans and deposits of equal amounts both reprice on the first of April. But the deposit rate, on a different benchmark of the same maturity, rises more than the loan rate. Which risk?
 > 1 C: check card "Chapter 4 · 3 questions" · 2 S: Q1 · H: 5 s
 
 N087 · Basis risk. The amounts match and the dates match, so there's no gap. The two benchmark rates moved by different amounts. If you said gap, remember gap is a mismatch of amounts or dates.
@@ -372,12 +374,12 @@ N090 · Third. Rates fall, and many home-loan borrowers prepay. Which interest-r
 N091 · Embedded option risk. The customer used his option to prepay.
 > 1 S: answer "✓ embedded option"
 
-N092 · If you remember one thing from chapter four: gap is a mismatch, basis is two rates, yield curve is two maturities.
+N092 · Three that people mix up, in one breath: gap is a mismatch, basis is two rates, yield curve is two maturities.
 > 1 B: the sorting card pulses · 2 M: lesson-map node 4 "the interest-rate door" · H: 1 s
 
 ## Chapter 5 · The last door, and the weather
 
-N093 · Chapter five. Two from earlier. From chapter four: short and long rates move differently. Which risk?
+N093 · Now the weather around the house. Before we step outside, two from the interest-rate door. Short and long rates move differently. Which risk?
 > 1 S: chapter title "5 · The last door, and the weather" · H: 3 s
 
 N094 · Yield curve risk. And from chapter two: transfer risk is the core of which bigger risk?
@@ -395,7 +397,7 @@ N097 · Then Basel adds one sentence, and the exam loves it. It includes legal r
 N097a · Legal risk here includes exposure to fines, penalties or punitive damages. Keep that word, fines. It comes back in a minute.
 > 1 S: a small tag under "+ legal": "fines · penalties · damages" [F27a]
 
-N098 · Some of you are thinking: reputation can be lost through a fraud, so reputational risk must be operational. Others: it's outside. Which is it, by Basel's definition?
+N098 · Now a fraud hits the papers. Money is lost, and the bank's name is dragged through the news. Is that damage to its name operational risk, by Basel's definition, or outside it?
 > 1 S: cloud "Some of you": "reputation → operational" · 2 S: cloud "Others": "outside" · 3 C: pause card · H: 4 s
 
 N099 · Outside. A fraud is an operational loss. The damage to the bank's name after it is reputational risk, and Basel keeps that out of its definition.
@@ -440,13 +442,13 @@ N111 · The cash shortage: operational risk, a failed process or a person. The s
 N112 · So the four-risks camp was close, but it's more. Each event brought one risk, and some brought two or three. The one-risk camp missed that each is a different risk. And they're linked, just as R-B-I said.
 > 1 S: both clouds from the opening return; "more than 4 · linked" ticks · 2 G: the arrows between boxes from chapter one
 
-N113 · Pause check for chapter five. Three questions. First. By Basel's definition, is strategic risk part of operational risk?
+N113 · Three cases from the weather, then the house's inside. By Basel's definition, is strategic risk part of operational risk?
 > 1 C: check card "Chapter 5 · 3 questions" · 2 S: Q1 · H: 3 s
 
 N114 · No. Excluded, along with reputational risk. Legal risk is included.
 > 1 S: answer "✓ excluded"
 
-N115 · Second. A bank breaks K-Y-C rules. It's fined, it loses money, and its name suffers. Which risk names that whole danger?
+N115 · Second. A bank breaks the K-Y-C rules, know your customer. It is fined, it loses money, and its name suffers. Which risk names that whole danger?
 > 1 S: Q2 · H: 3 s
 
 N116 · Compliance risk. Sanctions, loss and a bad name from not complying. The fine itself is counted as an operational loss, under legal risk.
@@ -458,12 +460,12 @@ N117 · Third. A government brings in new carbon rules, and a borrower's coal bu
 N118 · Transition risk. It comes from the move to a low-carbon economy, not from the weather itself.
 > 1 S: answer "✓ transition"
 
-N119 · If you remember one thing from chapter five: operational risk is processes, people, systems and external events. Legal is in. Strategic and reputational are out.
+N119 · So the operational door is processes, people, systems and external events. Legal is in. Strategic and reputational stay outside.
 > 1 B: the op-risk card pulses · 2 M: lesson-map node 5 "op risk and the weather" · H: 1 s
 
 ## Chapter 6 · Two shelves, and the promises outside
 
-N120 · Chapter six. Last one. Two quick ones first. Gap risk, in a few words?
+N120 · Last stop, inside the house, on the two shelves. Two quick ones before we go in. Gap risk, in a few words?
 > 1 S: chapter title "6 · Two shelves" · H: 3 s
 
 N121 · A mismatch of amounts or dates. And legal risk. Inside Basel's operational risk, or outside?
@@ -499,7 +501,7 @@ N130 · F-V-T-P-L is what doesn't fit the first two, like most shares and mutual
 N131 · And H-F-T, the trading part. Bought to sell in the short term, for price profits or arbitrage. Valued every day, straight through profit and loss.
 > 1 S: HFT tag "short-term trading · daily · P&L" [F40] · 2 B: circle "every day"
 
-N132 · Now the question that trips people. Which of these four make up the trading book, for capital? Some of you are thinking: A-F-S and H-F-T, both. Others: only H-F-T.
+N132 · Now the question that trips people. Which of these four make up the trading book, for capital? A-F-S and H-F-T together, or only H-F-T?
 > 1 S: cloud "Some of you": "AFS + HFT" · 2 S: cloud "Others": "HFT only" · 3 C: pause card · H: 5 s
 
 N133 · Only H-F-T. Since the first of April, twenty twenty-four, the trading book for capital is the held-for-trading sub-category. H-T-M, A-F-S and the rest of F-V-T-P-L are banking book.
@@ -538,7 +540,7 @@ N143 · Credit risk, because the customer may not repay the bank. And call risk,
 N144 · How these promises get a capital charge, we do in B-zero-six.
 > 1 N: "capital on these: B06" [F48]
 
-N145 · Pause check for chapter six. Three questions. First. A bond in the A-F-S category. Trading book or banking book, for capital, today?
+N145 · Now put the shelves to work. A bond in the A-F-S category. Trading book or banking book, for capital, today?
 > 1 C: check card "Chapter 6 · 3 questions" · 2 S: Q1 · H: 4 s
 
 N146 · Banking book. Only H-F-T is the trading book today. If you said trading, that's the old rule.
@@ -556,7 +558,7 @@ N149 · Third. A letter of credit devolves on the bank. Which liquidity risk is 
 N150 · Call risk. A contingent liability has crystallised.
 > 1 S: answer "✓ call risk"
 
-N151 · If you remember one thing from chapter six: intention decides the shelf, and today the trading book is H-F-T.
+N151 · The shelves in one line: the bank's intention decides the shelf, and today the trading book is H-F-T only.
 > 1 B: the "trading book = HFT" box pulses · 2 M: lesson-map node 6 "two books and the promises" · H: 1 s
 
 ## Mixed practice
@@ -616,5 +618,5 @@ N166 · If any line made you hesitate, rewatch that chapter. Small homework. Ton
 N167 · And next class, we ask who manages all this inside a bank. The risk department, or the people who make the loans? Think about it.
 > 1 S: two figures "risk department?" "the branch?" · 2 S: the question written large
 
-N168 · That's Module B begun. Rest well, and I'll see you in the next class.
+N168 · That's Module B begun, the whole house drawn. Rest well, and next time we meet the people who guard it.
 > 1 N: "that's our class" · 2 S: the page closes softly; map B in the corner with its first branch lit
