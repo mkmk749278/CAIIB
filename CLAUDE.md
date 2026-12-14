@@ -141,7 +141,16 @@ Never a new loose doc.
   related to that lesson content and check our content really covers them"): map every recall to its lesson, check the
   script teaches each answer and fix gaps; narration style (owner's choice): "has come up in past exams" lines only at the
   2–4 most-asked points, plus a short **past-exam round** near the end (recalled questions in our own words, pause,
-  answer); one content review per batch; (3) voice pages for all of A, C, D (D05–D07b, A07 included), **then Module B in
+  answer); one content review per batch. **Go given (owner, 2026-12-14): "don't cap length, cover all the content; case
+  studies became important; tell the traps, how the examiner may ask, how it was asked earlier, so users pay attention
+  and trust it is not a generic course; cover everything needed for today's level of exams."** Pipeline: Gemini MAP r1
+  puts every bank row under its lesson (`research/bfm/recalls/lessons_catalog.md`; result `bank_mapped.csv`, NO-LESSON =
+  syllabus gap, OUTDATED = trap) → per batch `batch.py push <NAME> <IDs…> --task pastq --pr N` (Gemini audits each
+  recall row COVERED / PARTLY / MISSING / OUTDATED against the spoken lesson, writes edits that fill every gap, 2–4
+  past-exam mentions, examiner-style and trap lines, at least one today's-style case where the topic is numerical, a
+  past-exam round of 6–12 questions; new facts flagged `[FACT?]`) → `batch.py pull` / `apply` (CHECK lines list every
+  `[FACT?]`: verify in the primary text or drop) → cues for new lines → lint → one content review per batch → lock,
+  voice pages rebuilt. Batch 1 = A00–A06; (3) voice pages for all of A, C, D (D05–D07b, A07 included), **then Module B in
   this session** (owner: B02–B10 unwritten, B11b–B14b unreviewed); (4) owner voices every lesson into Drive; (5) visuals
   with an optimised setup (layout checks before any render) aiming at one or two renders a lesson.
 - **HANDOFF (2026-12-08, second session; branch `ccr-bbf94300-kg7f3z`). Resume here.**
