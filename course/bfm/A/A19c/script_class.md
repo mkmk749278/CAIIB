@@ -1,5 +1,6 @@
 # A19c · "The paper trail of foreign investment" · CLASS EDITION (script c3, with cue sheet)
 * Status: **c3 locked (2026-12-13, batch 5)**: strict Gemini listen-and-adjust 7/7 → 9/9 (`gemini_edits_batch5.md`), every edit checked; content review `course/bfm/_batches/review_batch5.md` 0 H / 1 M / 1 L, fixed (N097 recall no longer names the trays before the pause). Previous version kept as `script_class_c2.md`. Earlier: **c2 locked**, 2026-12-02: independent review `review_c1.md` ADOPT WITH FIXES (2 H, 4 M, 7 L); every High and Medium fixed (ECB 2 event-based recall; next class = A20; BR Act s. 19(2) both 30 % limbs; chapter 2 split into forms and late fee, now four chapters; pre-incorporation cap "whichever is less" + 30 days / 1 year; counter documents for receipt and refund as bank practice) and the Lows applied (N076 'different signer' and N027 'five documents' dropped as unread). c1 = Gemini draft, 2026-11-24.
+- **pq4 (2026-12-14) LOCKED: past-question pass, batch 4** (Gemini audit + edits checked by Claude; `course/bfm/_batches/review_pastq4.md` 0 H / 5 M / 13 L fixed).
 * Plan: course/bfm/A/plans_A.md §A19b/A19c (v4 split: A19c = A6.10, A6.11, A6.13, A6.14; v3 additions (8)–(11) = 4 additions). Course order v4: A19 → A19b → A19c → A20.
 * Syllabus: A6.10 (rules governing pledge of shares), A6.11 (operational guidelines: reporting forms & LSF), A6.13 (documents for obtaining foreign investment), A6.14 (documents for refund of foreign investment).
 * Facts: A19c_fact_sheet (rows [F1]–[F43]). Sums: A19c_numericals. Practice: A19c_practice.
@@ -103,9 +104,6 @@ N026 · The rules in force at creation of the pledge—not the invocation date. 
 N027 · Any other pledge needs R-B-I's prior approval.
 > 1 N: "other pledges: prior RBI approval" [F13]
 
-N027a · Examiners test pledges with statements or an EXCEPT question. Three favourite flips: an overseas-bank pledge said to fund an Indian subsidiary, "whichever is less" in section nineteen-two turned into "whichever is higher", and invocation-date rules put in place of creation-date rules.
-> 1 C: trap card 'Flips: overseas bank → Indian subsidiary ✗ · 19(2) whichever is LESS · creation-date rules' [F5, F7, F12]
-
 N028 · The pledge tray, tested. First: can a non-resident pledge Indian shares to an overseas bank to fund an Indian subsidiary?
 > 1 S: Pause Check 1 (Q1) · H: 3 s
 
@@ -125,6 +123,9 @@ N032 · Second tray: reporting and late fees. From the first tray: what is a ban
 
 N033 · The lower of thirty per cent of the company's paid-up capital, and thirty per cent of the bank's own capital and reserves.
 > 1 N: "BR Act s. 19(2): 30% lower of the two ✓" [F5] · 2 M: "FIRMS / SMF & FLAIR reporting"
+
+N033a · Examiners test pledges with statements or an EXCEPT question. Three favourite flips: an overseas-bank pledge said to fund an Indian subsidiary, "whichever is less" in section nineteen-two turned into "whichever is higher", and invocation-date rules put in place of creation-date rules.
+> 1 C: trap card 'Flips: overseas bank → Indian subsidiary ✗ · 19(2) whichever is LESS · creation-date rules' [F5, F7, F12]
 
 N034 · Transactional foreign investment returns sit inside the Single Master Form—S-M-F—on R-B-I's F-I-R-M-S portal, the Foreign Investment Reporting and Management System, covering nine forms.
 > 1 C: names-first card "FIRMS (firms.rbi.org.in) · Single Master Form (SMF) = 9 forms" [F14]
@@ -180,7 +181,7 @@ N050 · Unaudited accounts? File provisional figures by fifteen July and revise 
 N051 · Entities holding only share application money or only non-repatriable shares skip F-L-A; I-F-S-C entities file with I-F-S-C-A, the International Financial Services Centres Authority.
 > 1 G: "only share-app money = exempt" [F29]
 
-N051e · In reporting statements, watch three flips: the F-C-T-R-S duty put on the non-resident instead of the resident party, a non-repatriable seller's sale to a resident called reportable, and an entity with only share application money dragged into the F-L-A Return.
+N050a · In reporting statements, watch three flips: the F-C-T-R-S duty put on the non-resident instead of the resident party, a non-repatriable seller's sale to a resident called reportable, and an entity with only share application money dragged into the F-L-A Return.
 > 1 C: trap card 'Flips: FC-TRS onus = resident party · non-repat PROI ↔ resident = exempt · share-app money only = no FLA' [F18, F19, F29]
 
 N051a · Forms and windows, tested. Window for F-C-G-P-R versus F-C-T-R-S? And who files Form D-R-R?
@@ -378,17 +379,17 @@ N096i · Yes. It holds repatriable F-D-I shares. Only entities with just share a
 N096j · Now the past-exam round: four questions in today's forms.
 > 1 S: 'Past-exam round · 4 questions'
 
-N096k · Question one, three statements. One: a non-resident may pledge Indian shares to an overseas bank to fund an Indian subsidiary. Two: under section nineteen-two of the Banking Regulation Act, a bank's holding, even as pledgee, is capped at thirty per cent of the company's paid-up capital or thirty per cent of its own paid-up capital and reserves, whichever is less. Three: on invocation, the caps and pricing rules of the pledge creation date apply. Which are correct?
-> 1 S: Q1 statements '1 overseas-bank pledge → Indian subsidiary · 2 s. 19(2) 30%, whichever less · 3 creation-date rules' · H: 10 s
+N096k · Question one, three statements. One: a promoter may pledge shares of the borrowing company to secure its E-C-B. Two: that pledge may run beyond the E-C-B's maturity. Three: under section nineteen-two of the Banking Regulation Act, a bank's holding, even as pledgee, is capped at thirty per cent of the company's paid-up capital or thirty per cent of its own paid-up capital and reserves, whichever is less. Which are correct?
+> 1 S: Q1 statements '1 promoter ECB pledge · 2 runs beyond ECB maturity · 3 s. 19(2) 30%, whichever less' · H: 10 s
 
-N096l · Two and three. An overseas-bank pledge is only for genuine business abroad, never for investment in India.
-> 1 N: '2 and 3 ✓ · 1 ✗ (genuine business abroad only)' [F5, F7, F12]
+N096l · One and three. A promoter's E-C-B pledge must be co-terminus with the E-C-B's maturity.
+> 1 N: '1 and 3 ✓ · 2 ✗ (co-terminus)' [F1, F2, F5]
 
-N096m · Question two, the EXCEPT form. All of these are thirty-day forms EXCEPT one: Form F-C-G-P-R, Form L-L-P One, Form C-N on a convertible-note transfer, Form F-C-T-R-S. Which one?
-> 1 S: Q2 'EXCEPT: FC-GPR · LLP-I · CN transfer · FC-TRS' · H: 8 s
+N096m · Question two, the EXCEPT form. All of these are thirty-day forms EXCEPT one: Form F-C-G-P-R, Form L-L-P One, Form C-N on a convertible-note transfer, Form L-L-P Two. Which one?
+> 1 S: Q2 'EXCEPT: FC-GPR · LLP-I · CN transfer · LLP-II' · H: 8 s
 
-N096n · Form F-C-T-R-S. It is a sixty-day transfer form.
-> 1 N: 'FC-TRS = 60 days' [F17, F18, F22, F26]
+N096n · Form L-L-P Two. Like F-C-T-R-S, it is a sixty-day transfer form.
+> 1 N: 'LLP-II = 60 days' [F17, F22, F23, F26]
 
 N096o · Question three: a non-resident who holds Indian shares on a non-repatriable basis sells them to a resident. Who files Form F-C-T-R-S?
 > 1 S: Q3 'Non-repat PROI sells to resident · FC-TRS?' · H: 6 s

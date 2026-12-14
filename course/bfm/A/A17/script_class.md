@@ -1,5 +1,6 @@
 # A17 · "NRE, NRO, FCNR(B), SNRR: one table you will never forget" · CLASS EDITION (script c3, with cue sheet)
 * Status: **c3 locked (2026-12-12, batch 4)**: strict Gemini listen-and-adjust 7/8 → 9/9 (`gemini_edits_batch4.md`), every edit checked; content review `course/bfm/_batches/review_batch4.md` 0 H / 0 M / 1 L (S-N-R-R left for N031, where it is spelled out). Previous version kept as `script_class_c2.md`. Earlier: **c2 locked**, 2026-11-24: Gemini draft c1 (Gemini 4 Neon with the `caiib-bfm-lesson` skill and Deep Research), cross-model review by Claude (`review_c1.md`: every key row checked in the RBI text, 6 fixes applied). c1, 2026-11-24.
+- **pq4 (2026-12-14) LOCKED: past-question pass, batch 4** (Gemini audit + edits checked by Claude; `course/bfm/_batches/review_pastq4.md` 0 H / 5 M / 13 L fixed).
 * Plan: course/bfm/A/plans_A.md §A17 (all 9 v3 depth additions covered: RFC/RFC(D), POA limits, Forms 145/146 [formerly 15CA/15CB], FCNR(B) interest conventions, SNRR 2025–2026 rules, PIO/OCI, OCBs, NDI Rules Sch. III/IV investments, Ch. IX immovable property). Course order: A16b → A17 → A18.
 * Syllabus: A3.4 (NRI banking), A3.5 (NRI accounts: rupee and foreign currency accounts), A3.6 (Facilities to NRIs — investments and property headlines; loans in A18).
 * Facts: `research/bfm/facts/A3.4-A3.6_A17.md`, rows cited as [F1]–[F34]. Sums: `numericals.md` (re-solved by Claude, all match). Practice: `practice.md`.
@@ -28,7 +29,7 @@ N003 · One hundred thousand dollars. One more from last class: maximum cash all
 > 1 N: "USD 100,000 left ✓" · 2 S: card "travel forex cash limit?" · H: 3 s
 
 N004 · Below fifty thousand rupees per journey. Today matters: N-R-I accounts have come up in almost every recent paper, December twenty twenty-six most of all.
-> 1 N: "< ₹50,000 ✓" · 2 C: Importance Map badge "6/7 cycles · 21 mentions"
+> 1 N: "< ₹50,000 ✓" · 2 C: Importance Map badge "asked almost every cycle · most in Dec 2026"
 
 N005 · By the end, you'll fill the whole four-account table from memory. No heavy jargon, just one cabinet.
 > 1 S: four-drawer cabinet outline appears on the notebook page

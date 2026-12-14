@@ -1,5 +1,6 @@
 # A19 · "Borrowing from abroad: ECB, depository receipts, and overseas bonds" · CLASS EDITION (script c3, with cue sheet)
 * Status: **c3 locked (2026-12-12, batch 4)**: strict Gemini listen-and-adjust 7/7 → 9/9 (`gemini_edits_batch4.md`), every edit checked; content review `course/bfm/_batches/review_batch4.md` 0 H / 0 M / 1 L, fixed (N073 recall line); Claude moved Gemini's inline holds into the cues (two-question checks hold 8 s). Previous version kept as `script_class_c2.md`. Earlier: **c2 locked**, 2026-11-24: Gemini draft c1 (skill + Deep Research, gate PASS, 18 primary links), cross-model review by Claude (`review_c1.md`). c1, 2026-11-24.
+- **pq4 (2026-12-14) LOCKED: past-question pass, batch 4** (Gemini audit + edits checked by Claude; `course/bfm/_batches/review_pastq4.md` 0 H / 5 M / 13 L fixed).
 * Plan: course/bfm/A/plans_A.md §A19 (all 10 v3 depth additions covered). Course order v4: A18 → A19 → A19b.
 * Syllabus: A6.1 (ECB: concepts), A6.2 (ECB: other operational concepts), A6.3 (Reporting requirements), A6.4 (Conversion of ECB into equity), A8.5 (Short notes: ECB, ADR/GDR, FCCB; also syllabus C3.2, C3.3, C3.4, C3.6).
 * Facts: A19_fact_sheet, rows cited as [F1]–[F28]. Sums: A19_numericals (verified two ways in Python Decimal). Practice: A19_practice.
@@ -75,14 +76,14 @@ N015 · Third booth: borrowing limit. Write this down: the limit is the higher o
 N016 · Three hundred percent covers total external plus domestic debt on the last audited standalone balance sheet. Financial-sector regulated borrowers are exempt from this cap.
 > 1 N: '300% = external + domestic debt · Regulated FIs exempt' [F5]
 
-N016a · If a question gives a bank's Tier One and Tier Two capital, it is asking the bank's own overseas borrowing limit which the money-market lessons teach: one hundred percent of unimpaired Tier One, or ten million dollars, whichever is higher. Tier Two is only a distractor.
+N016a · If a question gives a bank's Tier One and Tier Two capital, it is most likely asking the bank's own overseas borrowing limit which the money-market lessons teach: one hundred percent of unimpaired Tier One, or ten million dollars, whichever is higher. Tier Two is only a distractor.
 > 1 C: trap card 'Bank's own overseas borrowing: 100% unimpaired Tier 1 or USD 10M, higher · Tier 2 = distractor' (C01)
 
 N017 · Notice the trap: the old seven-fifty-million per financial year cap and seven-to-one equity ratio are gone. Let's work a limit sum together.
 > 1 C: trap card 'OLD: USD 750M/FY & 7:1 → NEW: Higher of USD 1B or 300% NW' [F5, F14]
 
-N017a · Both caps are old-paper favourites: seven-fifty-million came up in July twenty twenty-four and again in June twenty twenty-six, and the seven-to-one ratio, which applied to loans from a foreign equity holder, in July twenty twenty-four. So read every limit question against today's rule.
-> 1 N: 'Asked: 750M/FY (Jul 2024, Jun 2026) · 7:1 foreign equity holder (Jul 2024)' [F14]
+N017a · Both caps are old-paper favourites. The borrowing limit was asked in July twenty twenty-four, and an option of seven-fifty-million was still on offer in June twenty twenty-six; the seven-to-one ratio, which applied to loans from a foreign equity holder, came up in July twenty twenty-four. So read every limit question against today's rule.
+> 1 N: 'Asked: limit Jul 2024 · 750M option Jun 2026 · 7:1 foreign equity holder Jul 2024' [F14]
 
 N018 · A manufacturer has audited standalone net worth of four hundred fifty million dollars, and existing domestic loans of two hundred fifty million. Maximum E-C-B?
 > 1 S: sum card 'NW USD 450M · Domestic debt USD 250M (illustrative)' [F25]
@@ -108,7 +109,7 @@ N024 · Fourth booth: Minimum Average Maturity Period, called M-A-M-P. Standard 
 N025 · One key exception: manufacturing companies may borrow for one to three years, capped at one hundred fifty million dollars outstanding—replacing the old fifty-million annual cap.
 > 1 N: 'Manufacturing 1–3 yrs ≤ USD 150M outstanding (old: 50M/FY)' [F6, F14] · H: 3 s
 
-N025a · The old maturity table was asked as a case in July twenty twenty-four: five, seven or ten years by purpose, and one year for a manufacturer up to fifty million dollars a year. All of that gave way to one three-year rule with the manufacturing carve-out.
+N025a · The old maturity table was asked as a case in July twenty twenty-four: five, seven or ten years by purpose, and one year for a manufacturer up to fifty million dollars a year. Those purpose tiers have gone: three years is now the rule for all, with the manufacturing carve-out.
 > 1 C: trap card 'OLD MAMP: 5/7/10 yrs by purpose · 1 yr mfg ≤ 50M/FY → NEW: 3 yrs + mfg 1–3 yrs ≤ 150M' [F6, F14]
 
 N026 · Fifth booth: cost of borrowing. Many think the old fixed all-in-cost ceiling still applies. Wrong: R-B-I removed fixed ceilings for three-year-plus E-C-Bs.
@@ -132,14 +133,14 @@ N031 · Notice what moved off the negative list: ordinary working capital and ge
 N032 · Entities regulated by R-B-I—banks, All-India Financial Institutions or A-I-F-Is, and N-B-F-Cs—cannot issue any guarantee, standby L-C, Letter of Undertaking, or Letter of Comfort for E-C-Bs. So Deccan Precision's standby L-C request fails.
 > 1 N: 'RBI-RE guarantee bar: NO bank guarantee/SBLC/LoU/LoC' [F8] · 2 B: underline 'NO'
 
-N032a · When a question mixes E-C-B with a Letter of Credit, as one did in December twenty twenty-five, ask what the L-C does. A standby L-C that backs the foreign loan is a guarantee, so an Indian bank cannot issue it.
-> 1 N: 'ECB + LC (Dec 2025): SBLC backing the loan = guarantee ✗' [F8]
-
 N033 · Two at the first booth. One: can a regulated N-B-F-C exceed the three-hundred-percent net-worth E-C-B cap? Two: can an Indian bank issue an E-C-B guarantee?
 > 1 S: Pause Check 1 (2 questions) · H: 8 s
 
 N034 · One: yes, regulated financial borrowers are exempt. Two: no, R-B-I entities face a blanket guarantee bar. Remember: higher of one billion or three hundred percent.
 > 1 N: '1. Yes (FI exempt) [F5] · 2. No (blanket bar) [F8]' · 2 M: node 'ECB (borrow)' added
+
+N034a · When a question mixes E-C-B with a Letter of Credit, as one did in December twenty twenty-five, ask what the L-C does. A standby L-C that backs the foreign loan is a guarantee, so an Indian bank cannot issue it.
+> 1 N: 'ECB + LC (Dec 2025): SBLC backing the loan = guarantee ✗' [F8]
 
 
 ## Chapter 2 · Reporting, late fees, operations, and conversion
@@ -274,7 +275,7 @@ N072 · The Domestic Custodian, within thirty days of close. Three: does an Indi
 > 1 N: '2. Domestic Custodian, 30 days ✓' [F15] · H: 4 s
 
 N073 · No—outside the sectoral cap until converted into equity.
-> 1 N: '3. No, outside cap till conversion ✓' [F17] · H: 4 s
+> 1 N: '3. No, outside cap till conversion ✓' [F17]
 
 N073a · Before the round, one branch case built the way recent papers build them: you derive a figure first, then use it.
 > 1 S: case card 'Branch case · derive, then use'
@@ -337,7 +338,7 @@ N073t · One and three. I-D-Rs are in rupees only.
 > 1 N: '1 and 3 ✓ · IDR = rupees only' [F15, F18]
 
 N073u · Now say this bridge back to me, lane by lane. First: E-C-B.
-> 1 M: blank branch 'Borrowing from abroad' (4 empty nodes)
+> 1 M: blank branch 'Borrowing from abroad' (4 empty nodes) · H: 4 s
 
 N074 · Higher of one billion or three hundred percent net worth, three-year M-A-M-P, market cost, guarantee bar, seven-day event E-C-B Two. Second: A-D-R, G-D-R, I-D-R.
 > 1 M: node 'ECB (borrow, report, convert)' fills · H: 4 s

@@ -1,5 +1,6 @@
 # A18 · "Residency and loans to NRIs: case" · CLASS EDITION (script c5, with cue sheet)
 * Status: **c5 locked (2026-12-12, batch 4)**: strict Gemini listen-and-adjust 7/8 → 9/9 (`gemini_edits_batch4.md`), every edit checked; content review `course/bfm/_batches/review_batch4.md` 0 H / 0 M / 2 L, fixed (N062 'this tax year'; N077 'three topics'). Previous version kept as `script_class_c4.md`. Earlier: **c4 locked**, 2026-12-06: IIBF-book check: new Chapter 4 (NRI property, debt routes, firm capital, don'ts; F26–F33), independent review `review_c4.md` ADOPT WITH FIXES, Medium and Lows applied (`c4_changes.md`). **c2 locked**, 2026-11-24: Gemini draft c1 (skill + Deep Research), cross-model review by Claude (`review_c1.md`: key rows checked in the RBI text, fixes applied). c1, 2026-11-24.
+- **pq4 (2026-12-14) LOCKED: past-question pass, batch 4** (Gemini audit + edits checked by Claude; `course/bfm/_batches/review_pastq4.md` 0 H / 5 M / 13 L fixed).
 * Plan: course/bfm/A/plans_A.md §A18 (all 7 v3 depth additions covered: barred end-uses incl. TDR, no repatriation, no FX benefit on third-party loans, repayment sources, no early withdrawal of pledged deposit, housing loan repayment incl. rent & no NRE/FCNR credit / stage-linked disbursal, and Income-tax Act 2025 residency citations). Course order: A17 → A18 → A19.
 * Syllabus: A3.4 (residency), A3.6 (with A17; property and investment routes in Chapter 4 from c4), A3.7 (Advances to non-residents against non-resident deposits), A3.8 (Housing loans to non-resident Indians).
 * Facts: `research/bfm/facts/A3.4-A3.8_A18.md`, rows cited as [F1]–[F25]. Sums: `numericals.md` (re-solved by Claude). Practice: `practice.md`.
@@ -144,8 +145,8 @@ N031 · Ways three and four: a high-income visitor staying one-twenty to one-eig
 N031a · R-N-O-R conditions came up in December twenty twenty-four and June twenty twenty-five.
 > 1 C: past-exam tag "Dec 2024 · Jun 2025 · RNOR"
 
-N031b · Two favourite traps in NOT or EXCEPT questions. "Stayed outside India more than one-eighty-two days" is not an R-N-O-R condition at all. And "seven-twenty-nine days or less" is often written as "less than seven hundred and thirty days": the same thing.
-> 1 C: trap card "'outside India > 182 days': not an RNOR condition ✗ · '≤ 729 days' = 'less than 730 days'" [F10]
+N031b · Two favourite traps in NOT or EXCEPT questions. "Stayed outside India more than one-eighty-two days" is not an R-N-O-R condition at all. Read each condition word by word.
+> 1 C: trap card "'outside India > 182 days': not an RNOR condition ✗" [F10]
 
 N032 · Why does R-N-O-R matter? Under section five, an R-O-R pays tax on global income; an N-R pays only on Indian income.
 > 1 N: "s. 5: ROR = global · NR = Indian only" [F11]
@@ -335,7 +336,7 @@ N072d · Nine point five plus eleven point five: twenty-one lakh. Above fifteen 
 N072e · Step two. Her brother Rahul, an Indian citizen working in Singapore, visits India for forty-five days, then fifty, then forty, all in this tax year. In the four years before, he spent ninety-five, one hundred and ten, eighty-five and one hundred and five days here. His Indian income is seventeen point five lakh. His status?
 > 1 N: "Step 2: Rahul · 45 + 50 + 40 days · prior 95, 110, 85, 105 · ₹17.5 L" · H: 8 s
 
-N072f · This year: forty-five plus fifty plus forty, one hundred and thirty-five days. Four years before: ninety-five plus one-ten plus eighty-five plus one-oh-five, three hundred and ninety-five. His Indian income is above fifteen lakh, so the one-twenty-day test applies, and he meets it: resident. And with under one-eighty-two days, he is R-N-O-R.
+N072f · This year: forty-five plus fifty plus forty, one hundred and thirty-five days. Four years before: ninety-five plus one-ten plus eighty-five plus one-oh-five, three hundred and ninety-five, which clears three hundred and sixty-five. His Indian income is above fifteen lakh, so the one-twenty-day test applies, and he meets it: resident. And with under one-eighty-two days, he is R-N-O-R.
 > 1 S: keys "45 + 50 + 40 = 135 · 95 + 110 + 85 + 105 = 395" · 2 N: "120-day test met → resident · < 182 → RNOR ✓" [F8, F10]
 
 N072g · Step three. Mrs Farida buys a Bengaluru flat for sixty-eight lakh, plus four point seven six lakh stamp duty and registration. At South Bank's lending desk: the largest housing loan, the margin, and her total cash outlay?
@@ -359,8 +360,8 @@ N073 · Back to our opening question: Vikram is resident under FEMA on one Novem
 N073a · Before the mixed check, a past-exam round of four.
 > 1 S: past-exam round board "four questions"
 
-N073b · One, a mini-case. Priya, an Indian citizen, leaves for Munich on a two-year scholarship for her master's. Her status under FEMA the day she leaves?
-> 1 N: "Q1 · student to Munich" · H: 4 s
+N073b · One, a mini-case. Priya, an Indian citizen, leaves for Toronto on a one-year diploma course. Her status under FEMA the day she leaves?
+> 1 N: "Q1 · student to Toronto" · H: 4 s
 
 N073c · Non-resident. A student going abroad to study is non-resident from the day of departure.
 > 1 N: "non-resident from day one ✓"
@@ -369,7 +370,7 @@ N073d · Two. An Indian working in Dubai comes back for good to take up a job in
 > 1 N: "Q2 · back for a job in Chennai" · H: 4 s
 
 N073e · From the day he arrives. Coming back for a job makes him resident on day one, whatever his days last year.
-> 1 N: "resident on arrival ✓" [F, s. 2(v)(i)(B)]
+> 1 N: "resident on arrival ✓" [F3]
 
 N073f · Three, a mini-case. Rohan, an Indian citizen, stays one hundred and ninety-five days in India this tax year. He was non-resident in nine of the last ten years, but spent seven hundred and eighty days here in the last seven. R-O-R, R-N-O-R, or non-resident?
 > 1 N: "Q3 · Rohan · 195 days · NR 9 of 10 · 780 days" · H: 5 s
@@ -377,11 +378,11 @@ N073f · Three, a mini-case. Rohan, an Indian citizen, stays one hundred and nin
 N073g · R-N-O-R. The ways in are joined by OR: nine of ten years non-resident is enough, even though seven-eighty is above seven-twenty-nine.
 > 1 N: "RNOR ✓ (OR, not AND)" [F10]
 
-N073h · Four, a statement check. One: there is no regulatory ceiling on loans in India against F-C-N-R-B deposits. Two: a bank's branch abroad may lend there against an N-R-O deposit in Mumbai. Three: rent from the flat bought may repay an N-R-I housing loan. Which hold true?
+N073h · Four, a statement check. One: there is no regulatory ceiling on loans in India against F-C-N-R-B deposits. Two: a bank's branch abroad may lend there against an N-R-O deposit in Mumbai. Three: an N-R-I housing loan may be credited to the borrower's N-R-E account. Which hold true?
 > 1 N: "Q4 · statements 1, 2, 3" · H: 5 s
 
-N073i · One and three. Loans abroad are allowed against N-R-E and F-C-N-R-B deposits, never against N-R-O.
-> 1 N: "1 and 3 ✓ · NRO: no loans abroad" [F17, F20]
+N073i · Only one. Loans abroad are allowed against N-R-E and F-C-N-R-B deposits, never against N-R-O; and a loan to an N-R-I is never credited to N-R-E or F-C-N-R-B.
+> 1 N: "1 ✓ · NRO: no loans abroad · loan ≠ NRE/FCNR credit" [F17, F20]
 
 N074 · Mixed check. One: under Income-tax Act twenty twenty-five, which section defines R-N-O-R?
 > 1 S: mixed-check card · H: 4 s

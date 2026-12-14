@@ -1,5 +1,6 @@
 # A19b · "Foreign investment: who, into what, how" · CLASS EDITION (script c3, with cue sheet)
 * Status: **c3 locked (2026-12-12, batch 4)**: strict Gemini listen-and-adjust 7/8 → 9/9 (`gemini_edits_batch4.md`), every edit checked; content review `course/bfm/_batches/review_batch4.md` 0 H / 1 M / 2 L, fixed (N048 Press Note Three: land-border entity, citizen, or beneficial owner from such a country). Previous version kept as `script_class_c2.md`. Earlier: **c2 locked**, 2026-11-24: Gemini draft c1 (skill + Deep Research, gate PASS), cross-model review by Claude (`review_c1.md`). c1, 2026-11-24. Standard style (lesson_spec.md): one question per idea, one pause check per chapter, at most one light line per chapter, plain words; ~14 min.
+- **pq4 (2026-12-14) LOCKED: past-question pass, batch 4** (Gemini audit + edits checked by Claude; `course/bfm/_batches/review_pastq4.md` 0 H / 5 M / 13 L fixed).
 * Plan: course/bfm/A/plans_A.md §A19b (v4 split: A19b = A6.5, A6.6, A6.7, A6.8, A6.9, A6.12; A19c = A6.10, A6.11, A6.13, A6.14; v3 additions (1)–(7), (12)–(14) = 10 additions). Course order v4: A19 → A19b → A19c → A20.
 * Syllabus: A6.5 (key concepts), A6.6 (eligible foreign investors), A6.7 (eligible investee entities), A6.8 (eligible investment instruments), A6.9 (prohibited sectors), A6.12 (snapshot of NDI Rules).
 * Facts: `research/bfm/facts/A6.5-A6.12_A19b.md` (rows [F1]–[F47]). Sums: A19b_numericals. Practice: A19b_practice.
@@ -197,9 +198,6 @@ N057 · N-R-I and O-C-I non-repatriation investments under Schedule Four have no
 
 N058 · Institutions: F-P-Is under SEBI's twenty nineteen regulations—not twenty fourteen—and Foreign Venture Capital Investors, F-V-C-Is, under SEBI's two thousand rules.
 > 1 C: card "FPI: SEBI 2019 (Cat I/II; SWAGAT-FI Jun 2026) · FVCI: 10 sectors + any startup; mutual pricing" [F26, F27]
-
-N058a · One June twenty twenty-three question asked what horizon F-P-Is may invest for. The expected answer was both short term and long term: portfolio money is not limited to quick trades.
-> 1 N: 'Asked Jun 2023: FPI horizon = short and long term'
 
 N059 · F-V-C-Is invest in ten specified sectors, startups in any sector, and Category-One A-I-Fs, at mutually agreed prices.
 > 1 N: "FVCI: 10 sectors + startups (any sector) + Cat-I AIF · exempt from NDI pricing" [F27]
@@ -413,11 +411,11 @@ N112i · No. A foreign-owned company's investment in the subsidiary is indirect 
 N112j · Now the past-exam round: five questions in today's forms.
 > 1 S: 'Past-exam round · 5 questions'
 
-N112k · Question one. Three statements on downstream investment. One: it is investment by an Indian entity that has foreign investment into another Indian entity. Two: if the investing entity is more than fifty per cent foreign owned, or foreign controlled, the stake is indirect foreign investment. Three: a foreign-owned Indian company may fund it with a domestic bank loan. Which are correct?
-> 1 S: Q1 statements '1 FI entity → Indian entity · 2 > 50% FOCC = indirect FI · 3 domestic bank loan OK' · H: 10 s
+N112k · Question one. Three statements on downstream investment. One: it is investment by an Indian entity that has foreign investment into another Indian entity. Two: if the investing entity is more than fifty per cent foreign owned, or foreign controlled, the stake is indirect foreign investment. Three: Schedule Four non-repatriation money from N-R-Is counts as indirect foreign investment. Which are correct?
+> 1 S: Q1 statements '1 FI entity → Indian entity · 2 > 50% FOCC = indirect FI · 3 Sch IV NRI money = indirect FI' · H: 10 s
 
-N112l · One and two only. Statement three is the planted error.
-> 1 N: '1 and 2 ✓ · 3 ✗' [F33]
+N112l · One and two only. Schedule Four money is treated as domestic, so statement three is the planted error.
+> 1 N: '1 and 2 ✓ · 3 ✗ (Sch IV = domestic)' [F33, F26]
 
 N112m · Question two, the negative form. Which is NOT an equity instrument under the N-D-I Rules: partly paid equity shares, compulsorily convertible debentures, share warrants, or optionally convertible preference shares?
 > 1 S: Q2 'NOT equity: partly paid · CCDs · warrants · OCPS' · H: 8 s
@@ -425,11 +423,11 @@ N112m · Question two, the negative form. Which is NOT an equity instrument unde
 N112n · Optionally convertible preference shares. Anything optionally or partly convertible is a debt instrument.
 > 1 N: 'OCPS ✗ (optionally/partly convertible = debt)' [F4, F35]
 
-N112o · Question three. An N-R-I in Dubai wants to join a State-authorised chit fund in Kerala on a non-repatriation basis. A Bangladesh citizen wants to put forty lakh rupees into a startup's convertible note. Which one is allowed?
-> 1 S: Q3 'NRI → Kerala chit fund (non-rep) · Bangladesh citizen → ₹40L convertible note' · H: 8 s
+N112o · Question three. A Bangladesh citizen wants to put forty lakh rupees into a startup's convertible note. Forty lakh clears the twenty-five lakh minimum. Is it allowed?
+> 1 S: Q3 'Bangladesh citizen → ₹40L convertible note?' · H: 8 s
 
-N112p · Only the N-R-I's chit fund. Chit funds are closed to F-D-I, but N-R-Is and O-C-Is may subscribe on a non-repatriation basis. Bangladesh and Pakistan investors are barred from convertible notes, whatever the amount.
-> 1 N: 'NRI chit fund ✓ (non-rep) · Bangladesh/Pakistan convertible notes ✗' [F47, F22, F40]
+N112p · No. Bangladesh and Pakistan investors are barred from convertible notes, whatever the amount.
+> 1 N: 'Bangladesh/Pakistan → convertible notes ✗' [F22, F40]
 
 N112q · Question four. A Singapore F-P-I wants to know: does a holding of nine point nine per cent of a listed company's diluted capital make it an F-D-I investor?
 > 1 S: Q4 'FPI at 9.9% diluted · FDI?' · H: 6 s
@@ -437,7 +435,7 @@ N112q · Question four. A Singapore F-P-I wants to know: does a holding of nine 
 N112r · No. Below ten per cent it stays portfolio investment. Ten per cent or more is the line.
 > 1 N: 'No: < 10% = FPI · ≥ 10% = FDI' [F7]
 
-N112s · Question five, three statements. One: since June twenty twenty-six, any individual non-resident may buy listed shares on a repatriation basis, below ten per cent each and twenty-four per cent in all. Two: the regular startup turnover cap is one hundred crore rupees. Three: insurance companies allow one hundred per cent foreign investment under the automatic route. Which are correct?
+N112s · Question five, three statements. One: since June twenty twenty-six, any individual non-resident may buy listed shares on a repatriation basis, below ten per cent each and twenty-four per cent in all. Two: the regular startup turnover cap is one hundred crore rupees. Three: Indian insurance companies allow one hundred per cent foreign investment under the automatic route. Which are correct?
 > 1 S: Q5 statements '1 any PROI <10%/24% (Jun 2026) · 2 startup cap ₹100 cr · 3 insurance 100% automatic' · H: 10 s
 
 N112t · One and three. One hundred crore is the old cap; since February twenty twenty-six it is two hundred crore.
