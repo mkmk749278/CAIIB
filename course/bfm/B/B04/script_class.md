@@ -87,6 +87,12 @@ N016 · Then came nineteen seventy-four. Bankhaus Herstatt in West Germany colla
 N017 · At the end of nineteen seventy-four, G-ten central bank Governors founded the Basel Committee on Banking Supervision.
 > 1 N: "BCBS founded: end-1974 (G10 Governors)" [F3] · 2 N: "first meeting: Feb 1975" [F4]
 
+N017a · Today the Committee has grown well beyond the founding G-10, to forty-five members, central banks and banking supervisors, from twenty-eight jurisdictions, including India through R-B-I since two thousand and nine.
+> 1 N: "BCBS today: 45 members · 28 jurisdictions · India since 2009"
+
+N017b · That broader membership matters because emerging banking systems like India now sit inside the rule-making room rather than merely copying G-10 rules.
+> 1 N: "India inside the rule-making room"
+
 
 N018 · First named the Committee on Banking Regulations and Supervisory Practices, it met in February nineteen seventy-five.
 > 1 C: card "45 institutions · 28 jurisdictions (incl. India/RBI)" [F4]
@@ -94,6 +100,15 @@ N018 · First named the Committee on Banking Regulations and Supervisory Practic
 
 N019 · Its permanent Secretariat sits at the Bank for International Settlements in Basel, Switzerland, reporting to Governors and Heads of Supervision.
 > 1 S: badge "Secretariat: BIS, Basel · oversight: GHOS" [F5]
+
+N019a · The Bank for International Settlements itself was established in nineteen thirty, making it the world's oldest international financial institution.
+> 1 N: "BIS: 1930 · Basel · oldest international financial institution"
+
+N019b · The headquarters of the B-I-S in Basel, Switzerland came up repeatedly in past exams in July twenty twenty-four.
+> 1 C: badge "Asked: Jul 2024 (BIS headquarters)"
+
+N019c · Watch the distractor trap: options often plant Geneva or Zurich next to Basel, or mix up the B-I-S founding year nineteen thirty with the Basel Committee's nineteen seventy-four founding year.
+> 1 C: trap card "Geneva ✗ Zurich ✗ · BIS 1930 vs BCBS 1974"
 
 
 N020 · Inside it, permanent Groups run ongoing work, while Task Forces handle specific jobs for a limited time.
@@ -122,6 +137,12 @@ N025 · The Concordat splits supervision of foreign branches and subsidiaries be
 
 N026 · Second, the Core Principles for Effective Banking Supervision. Twenty-five principles in nineteen ninety-seven, expanded to twenty-nine in twenty-twelve, revised April twenty twenty-four.
 > 1 C: card "Core Principles: 25 (1997) → 29 (2012) → revised Apr 2024" [F9]
+
+N026a · Within those twenty-nine Core Principles, Principle thirteen specifically governs home-host relationships for cross-border banks, while Principle three covers cooperation and collaboration among supervisors.
+> 1 N: "Core Principles: 13 home-host · 3 cooperation"
+
+N026b · For example, when an Indian bank runs a London branch, Principle thirteen ensures R-B-I and the U-K regulator share supervisory information and crisis plans.
+> 1 S: "London branch: RBI ⇄ UK supervisor"
 
 
 N027 · Three quick ones on the Committee. One. Which nineteen seventy-four bank failure led to the Basel Committee?
@@ -160,8 +181,14 @@ N034 · After the Latin American debt crisis eroded capital, Basel one set a flo
 N035 · Basel one focused on credit risk, requiring at least eight per cent capital to risk-weighted assets.
 > 1 C: card "Basel I min CRAR = 8% · Tier 1 ≥ 4% (≥ 50% of total)" [F11] · 2 B: circle "8%"
 
+N035a · That ratio, eligible capital divided by total risk-weighted assets, times one hundred, is called C-R-A-R. It is also known as the Cooke Ratio, after Peter Cooke, who chaired the Basel Committee when Basel one was agreed.
+> 1 S: formula board "CRAR = eligible capital ÷ total RWA × 100 (Cooke ratio)"
 
-N036 · Tier one core capital—equity and published reserves—had to be at least four per cent, half the total.
+N035b · If a bank holds ninety crore of eligible capital against one thousand crore of risk-weighted assets, its C-R-A-R or Cooke Ratio is ninety divided by one thousand times one hundred, which equals nine per cent.
+> 1 S: "90 ÷ 1,000 × 100 = 9 %"
+
+
+N036 · Tier one core capital. Equity and published reserves. Had to be at least four per cent, half the total.
 > 1 N: "Tier 1 (core) ≥ 4%" [F11]
 
 
@@ -289,9 +316,27 @@ N066 · False. Under Foundation I-R-B, the bank estimates P-D only. The supervis
 N067 · Under Advanced I-R-B, the bank estimates all four: P-D, L-G-D, E-A-D, and M. One word separates them: Foundation means P-D only.
 > 1 C: card "AIRB: bank = PD, LGD, EAD, M" [F21] · 2 B: box "FIRB = PD only"
 
+N067a · The split of I-R-B risk parameters between Foundation and Advanced I-R-B came up in past exams in December twenty twenty-six.
+> 1 C: badge "Asked: Dec 2026 (FIRB vs AIRB)"
+
+N067b · Watch the classic distractor: options often claim a bank estimates both P-D and L-G-D under Foundation I-R-B. Reject it immediately because Foundation means P-D only.
+> 1 C: trap card "FIRB: bank estimates PD only"
+
 
 N068 · For operational risk, Basel two offered three rungs: Basic Indicator Approach, Standardised Approach across eight business lines, and Advanced Measurement Approaches.
 > 1 S: three rungs "OpRisk: BIA → TSA (8 lines) → AMA" [F22]
+
+N068a · Under the Basel Committee's definition, operational risk is the risk of loss resulting from inadequate or failed internal processes, people, and systems, or from external events.
+> 1 N: "Op risk: processes · people · systems · external events"
+
+N068b · Crucially, this definition includes legal risk, such as regulatory fines or court damages, but explicitly excludes strategic risk and reputational risk.
+> 1 N: "Includes legal ✓ · excludes strategic ✗ reputational ✗"
+
+N068c · For example, a core-banking outage or branch teller fraud is operational risk, whereas losing market share from a poor business strategy is strategic risk and sits outside the definition.
+> 1 S: "CBS outage / teller fraud = op risk · lost market share = strategic"
+
+N068d · Which risks are excluded from the Basel Committee's operational risk definition came up in past exams in July twenty twenty-four and December twenty twenty-four, usually framed with NOT or EXCEPT wording. So always spot strategic risk and reputational risk.
+> 1 C: badge "Asked: Jul 2024 · Dec 2024 (NOT / EXCEPT)"
 
 
 N069 · Watch the June two thousand six data-history rules. For I-R-B, P-D needs at least five years of data.
@@ -338,6 +383,12 @@ N078 · Why was Basel three needed? The two thousand seven to nine global crisis
 N079 · So Basel three put Common Equity Tier one at the core, abolished Tier three, and added capital buffers, leverage, liquidity ratios, and S-I-B surcharges.
 > 1 C: card "Basel III toolkit: CET1 · CCB · CCyB · Leverage Ratio · LCR/NSFR · G-SIB/D-SIB · Tier 3 abolished" [F25]
 
+N079a · Basel two, with its own models and approvals for banks that work in many countries, demanded an even greater degree of cooperation between home and host supervisors.
+> 1 N: "Basel II: more home-host cooperation"
+
+N079b · Which Basel accord demanded greater home-host supervisory cooperation came up in past exams in December twenty twenty-three. The answer is Basel two; do not get trapped by Basel one, Basel three or the nineteen seventy-five Concordat.
+> 1 C: badge "Asked: Dec 2023" · trap card "Basel I ✗ · Basel III ✗ · Concordat ✗"
+
 
 N080 · In December twenty seventeen, Basel finalised post-crisis reforms to cut excessive R-W-A variability, adding a seventy-two point five per cent output floor.
 > 1 S: milestone "Dec 2017 · Finalisation (72.5% output floor)" · 2 N: "RCAP (2012): monitors adoption & consistency" [F26, F27]
@@ -350,12 +401,18 @@ N081 · Since twenty twelve, R-C-A-P peer-reviews countries for timely, consiste
 N082 · Now India. As at thirty-first December twenty twenty-six, R-B-I's twenty twenty-five Capital Adequacy Directions govern banks.
 > 1 S: two-level scope frame draws "India: RBI Capital Adequacy Directions, 2025 (updated 7 Oct 2026)" [F28] · 2 M: node "Basel: scope" turns solid
 
+N082a · Historically, R-B-I began implementing Basel three in India from the first of April, twenty thirteen in phases, building up to today's full framework.
+> 1 N: "Basel III in India: from 1 Apr 2013, in phases"
+
+N082b · Watch the date trap: twenty ten is when the Basel Committee published Basel three globally, whereas the first of April, twenty thirteen is when Basel three implementation started in India.
+> 1 C: trap card "2010 published · 2013 India start"
+
 
 N083 · Who do these commercial-bank directions cover? Scheduled commercial banks, excluding small finance banks, local area banks, payments banks, and regional rural banks.
 > 1 C: card "Applies to: Commercial Banks · Excludes: SFBs, LABs, PBs, RRBs (separate directions)" [F29]
 
 
-N084 · Every covered bank must hold at least nine per cent Pillar one C-R-A-R—stricter than Basel's eight—using the Standardised Approach for credit risk.
+N084 · Every covered bank must hold at least nine per cent Pillar one C-R-A-R. Stricter than Basel's eight. Using the Standardised Approach for credit risk.
 > 1 N: "India Pillar 1 min CRAR = 9% (vs Basel 8%) · Credit: Standardised" [F33]
 
 
@@ -402,6 +459,33 @@ N094 · Excluded from consolidation and fully deducted from Solo and Consolidate
 N095 · So India's nine per cent rule runs Solo and Consolidated, and leaves out insurance and non-financial subsidiaries.
 > 1 G: chapter 4 card pulses; panel dims
 
+N095a · Let us apply India's Basel three scope to a three-step branch case where you derive every intermediate figure.
+> 1 C: title card "Case: South Bank's Solo CRAR"
+
+N095b · Suppose South Bank has Solo eligible capital of one thousand one hundred and twenty crore before deductions, including forty crore of equity invested in its insurance subsidiary.
+> 1 N: "Capital 1,120 · incl. 40 in insurance subsidiary"
+
+N095c · Its credit R-W-A is eight thousand crore, market risk R-W-A two thousand crore and operational risk R-W-A one thousand crore.
+> 1 N: "RWA: credit 8,000 · market 2,000 · op 1,000"
+
+N095d · Step one: find adjusted Solo eligible capital after the Indian scope deduction. Press one thousand one hundred and twenty minus forty.
+> 1 C: card "Step 1: adjusted capital?" · keys "1120 − 40" · H: 5 s
+
+N095e · One thousand and eighty crore. An insurance subsidiary is kept out of consolidation, and the bank's equity in it is deducted from capital.
+> 1 S: "1,080 · insurance sub deducted"
+
+N095f · Step two: find total R-W-A. Press eight thousand plus two thousand plus one thousand.
+> 1 C: card "Step 2: total RWA?" · H: 6 s
+
+N095g · Eleven thousand crore. All three risks must be in R-W-A before you divide; never divide capital by credit R-W-A alone.
+> 1 S: "11,000 · never credit RWA alone"
+
+N095h · Step three: find Solo C-R-A-R. Press one thousand and eighty divided by eleven thousand times one hundred.
+> 1 C: card "Step 3: CRAR?" · keys "1080 ÷ 11000 × 100" · H: 6 s
+
+N095i · Nine point eight two per cent. That clears R-B-I's nine per cent minimum C-R-A-R, but watch the buffers on top before calling it comfortable.
+> 1 S: "9.82 % ≥ 9 % · buffers on top"
+
 ## Close
 
 N096 · Now mix it all up, the way the exam does. One. Which accord first allowed internal V-A-R models for market risk?
@@ -416,19 +500,61 @@ N098 · The supervisor. Three: a foreign bank opens a Wholly Owned Subsidiary in
 > 1 N: "Supervisor ✓" [F21] · 2 S: mixed-check card "3 · Foreign bank WOS CRAR?" · H: 3 s
 
 
-N099 · Ten per cent, plus buffers. Now the mind map. Three branches. Say each one out loud before I reveal it.
+N099 · Ten per cent, plus buffers.
 > 1 N: "10% ✓" [F32] · 2 M: blank skeleton with 3 empty nodes · H: 5 s
 
+N099a · Now a six-question past-exam round in today's mixed formats, including no-options numericals.
+> 1 C: title card "Past-exam round · 6 questions"
 
-N100 · Branch one: Basel timeline—seventy-four Herstatt, eighty-eight credit, ninety-six market, two thousand four pillars, twenty-ten Basel three.
+N099b · Question one, a NOT trap: which of the following is NOT included in the Basel Committee's definition of operational risk. Legal risk, external fraud, system failure, or reputational risk?
+> 1 C: card "Q1: NOT in op risk?" · H: 5 s
+
+N099c · Reputational risk. The Basel Committee includes legal risk in operational risk, while excluding both strategic risk and reputational risk.
+> 1 S: answer "✓ reputational risk"
+
+N099d · Question two, statement check: Statement one, the Bank for International Settlements was established in nineteen thirty in Basel, Switzerland. Statement two, Basel Committee standards become binding law in India the day they are published. Statement three, the Basel Committee has forty-five members across twenty-eight jurisdictions including R-B-I. Which statements are correct?
+> 1 C: card "Q2: three statements" · H: 6 s
+
+N099e · Only Statements one and three are correct. Basel Committee decisions have no legal force in India until R-B-I adopts them into Indian directions.
+> 1 S: answer "✓ 1 and 3"
+
+N099f · Question three, no-options numerical: under the nineteen ninety-six Market Risk Amendment, previous day V-A-R is eighteen crore, sixty-day average V-A-R is five point five crore, and the multiplier is three point four. Type the daily market risk capital requirement in crore.
+> 1 C: card "Q3: prev 18 · avg 5.5 × 3.4" · H: 8 s
+
+N099g · Eighteen point seven zero crore. Press five point five times three point four to get eighteen point seven zero crore, then take the higher of eighteen crore and eighteen point seven zero crore.
+> 1 S: answer "✓ 18.70 cr"
+
+N099h · Question four: which Basel accord demanded an even greater degree of cooperation between home and host supervisors? And from which date did R-B-I begin Basel three in India?
+> 1 C: card "Q4: home-host accord? India start?" · H: 6 s
+
+N099i · Basel two demanded the closer home-host cooperation. Basel three began in India on the first of April, twenty thirteen, in phases.
+> 1 S: answer "✓ Basel II · 1 Apr 2013"
+
+N099j · Question five, no-options numerical: a bank holds four hundred and fifty crore of eligible capital, three thousand five hundred crore of credit R-W-A, and one thousand crore of market and operational R-W-A together. Type its C-R-A-R in per cent.
+> 1 C: card "Q5: capital 450 · RWA 3,500 + 1,000" · H: 8 s
+
+N099k · Ten per cent. Add three thousand five hundred and one thousand to get four thousand five hundred crore total R-W-A, then press four hundred and fifty divided by four thousand five hundred times one hundred.
+> 1 S: answer "✓ 10 %"
+
+N099l · Question six, an application check: a commercial bank uses Foundation I-R-B for corporate loans and holds an insurance subsidiary plus overseas branches. Which risk parameter does the bank estimate itself under Foundation I-R-B, and which entity is excluded from Group C-R-A-R consolidation in India?
+> 1 C: card "Q6: FIRB parameter? excluded entity?" · H: 6 s
+
+N099m · The bank estimates only P-D under Foundation I-R-B, while the insurance subsidiary is excluded from consolidation and overseas branches remain in both Solo and Consolidated C-R-A-R.
+> 1 S: answer "✓ PD · insurance subsidiary"
+
+N099n · Now the mind map. Three branches. Say each one out loud before I reveal it.
+> 1 N: map title "Three branches"
+
+
+N100 · Branch one: Basel timeline. Seventy-four Herstatt, eighty-eight credit, ninety-six market, two thousand four pillars, twenty-ten Basel three.
 > 1 M: node "Basel: timeline" fills solid
 
 
-N101 · Branch two: Basel pillars—Pillar one minimum capital, Pillar two supervisory review, Pillar three market discipline.
+N101 · Branch two: Basel pillars. Pillar one minimum capital, Pillar two supervisory review, Pillar three market discipline.
 > 1 M: node "Basel: pillars" fills solid
 
 
-N102 · Branch three: Basel scope in India—Commercial Banks, Solo and Consolidated, excluding insurance and non-financial subsidiaries.
+N102 · Branch three: Basel scope in India. Commercial Banks, Solo and Consolidated, excluding insurance and non-financial subsidiaries.
 > 1 M: node "Basel: scope" fills solid; full map glows once
 
 

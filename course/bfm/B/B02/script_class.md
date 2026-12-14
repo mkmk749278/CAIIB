@@ -34,7 +34,7 @@ N002 · Last class, we named everything that can go wrong. Today, we ask who sto
 N003 · My promise. By the end, you'll know who does what in a bank's risk set-up, the three lines of defence, and the three kinds of what-if test.
 > 1 C: goal card "today: who does what · three lines · three what-if tests" · 2 B: underline "who does what"
 
-N004 · And it's asked. COSO and enterprise risk management came up in two recent cycles, and stress, scenario and sensitivity tests in three.
+N004 · And these ideas show up in the exam again and again, especially who approves policy, COSO's enterprise risk framework, and the what-if tests.
 > 1 S: exam chips "ERM / COSO · Dec 2023, Jul 2024" · "stress · scenario · sensitivity · Jul 2024, Dec 2025, Jun 2026" [fact sheet, exam evidence]
 
 N005 · Notebook ready? Same deal as before. I ask, you answer out loud, then I check you.
@@ -77,6 +77,9 @@ N015 · Identify, measure, monitor and control. R-B-I's newer operational-risk n
 N016 · Mitigate just means reduce the harm. And R-B-I's nineteen ninety-nine note adds what a good set-up needs. Let me give you the main pieces.
 > 1 N: "mitigate = reduce the harm"
 
+N016a · Because Indian banks vary hugely in size, R-B-I's operational-risk guidance note uses a principle-based, proportionate approach tailored to each entity's size, complexity, and risk profile.
+> 1 N: "Op-risk guidance note: proportionate to size and complexity"
+
 N017 · A clear organisation. Board-approved policies that match the bank's strategy and capital. Limits. Good information systems. And a risk function independent of the operating departments.
 > 1 S: five blocks stack under the chain: "organisation · policies · limits · MIS · independent risk function" [F2] · 2 B: underline "independent"
 
@@ -100,6 +103,12 @@ N023 · Share, also called transfer. Pass part of it to someone else. Insurance 
 
 N024 · Accept. Keep the risk, because it's small or well paid for. Every bank accepts some.
 > 1 S: box 4 "accept: small or well paid" · 2 N: "COSO: avoid · reduce · share · accept"
+
+N024a · Accepting risk is also called risk retention: the bank self-bears small, frequent expected losses through its own reserves or provisions rather than paying an outsider to insure them.
+> 1 N: "Accept = risk retention (own provisions)"
+
+N024b · Watch the exam wording trap: if a question describes setting aside internal provisions for minor routine losses, the answer is risk retention, not transfer.
+> 1 C: trap card "Provisions for small losses = retention, not transfer"
 
 N025 · Quick one. A bank insures its cash in transit. Avoid, reduce, share or accept?
 > 1 S: a cash van with an insurance tag · H: 3 s
@@ -163,6 +172,12 @@ N043 · Most of you will guess executives. Keep that guess. We'll check it in a 
 N044 · Let's build the tree. At the top, the Board. R-B-I says the Board carries the main responsibility. It understands the risks and sets the limits by looking at how much risk the bank can bear.
 > 1 S: under the roof, a box "Board" draws [F8] · 2 B: underline "main responsibility"
 
+N044a · Who approves the bank's overall risk management policy and risk appetite has come up in past exams, including December twenty twenty-three.
+> 1 C: badge "Asked: Dec 2023"
+
+N044b · Watch the trap: the Board of Directors approves the policy and sets risk appetite, while senior management and executive committees implement it, so never pick the C-E-O or risk department as the approving authority.
+> 1 C: trap card "Board approves · management implements"
+
 N045 · Under the Board sits its risk committee. R-M-C-B, the Risk Management Committee of the Board.
 > 1 S: a branch to "RMCB" [F9]
 
@@ -183,6 +198,9 @@ N050 · Once a quarter. Now, below the Board's committee, the bank runs executiv
 
 N051 · Under it work the committees for credit, market and operational risk, and one for the balance sheet. R-B-I says the risk committee's members include the C-E-O and the heads of the credit, market and operational risk committees.
 > 1 S: four branches draw: "credit · market · operational · balance sheet (ALCO)" [F10]
+
+N051a · In exam questions, the operational risk committee is often shortened to O-R-M-C, alongside C-R-M-C for credit and A-L-C-O for the balance sheet.
+> 1 N: "ORMC (op) · CRMC (credit) · ALCO (balance sheet)"
 
 N052 · The credit one is the C-R-M-C, the Credit Risk Management Committee. It's headed by the chairman, C-E-O or an executive director. It puts the Board's credit policy into practice and watches credit risk across the bank.
 > 1 S: branch 1 "CRMC · headed by Chairman / CEO / ED · implements credit policy" [F11]
@@ -317,6 +335,7 @@ N093 · So banks manage all risks together. That's integrated risk management, o
 N094 · The trend is to centralise it, R-B-I says. Then the bank sees its total exposure, nets one risk against another, and reports easily to the top.
 > 1 S: the rooms' arrows run to one central desk [F19]
 
+
 N095 · Is it easy? No. Three challenges. Data from every business in one place. Business pressure to stretch the limits. And a risk culture across the whole bank.
 > 1 S: three hurdles "data · business pressure · culture" [F20]
 
@@ -328,6 +347,9 @@ N097 · Now, the exam asks about one famous framework. COSO. It stands for the C
 
 N098 · COSO defines E-R-M in two thousand four. A process, run by the board, management and staff, applied in setting strategy and across the business. It spots events that may affect the firm, and keeps risk within its appetite.
 > 1 C: card "COSO 2004: ERM = a process · board, management, staff · strategy setting · within risk appetite" [F21]
+
+N098a · The goal of that ongoing process, run by people at every level, is to provide reasonable assurance that the entity achieves its objectives.
+> 1 N: "Goal: reasonable assurance on objectives"
 
 N099 · Before the lists, a quick one. Do you think COSO's framework has a fixed number of parts that the exam can ask?
 > 1 S: a list frame with blank lines · H: 3 s
@@ -358,6 +380,12 @@ N107 · The five. Governance and culture. Strategy and objective setting. Perfor
 
 N108 · So the trap. Eight components belong to two thousand four. Five components belong to twenty seventeen. If a question says eight, it means the older one.
 > 1 C: trap card "8 components = COSO 2004 · 5 components = COSO 2017" · 2 B: box around the two years
+
+N108a · COSO's four objectives and eight components have come up repeatedly in past exams, across June twenty twenty-three, July twenty twenty-four and June twenty twenty-five.
+> 1 C: badge "Asked: Jun 2023 · Jul 2024 · Jun 2025"
+
+N108b · Watch how the examiner sets traps here: NOT or EXCEPT questions slip business targets like expected top-line growth or capital planning into the eight-component list, or mix the four objectives with the eight components.
+> 1 C: trap card "Top-line growth / capital planning ✗ not COSO components"
 
 N109 · Three questions on COSO, because the exam mixes its lists. First. Under COSO two thousand four, is reporting an objective or a component?
 > 1 C: check card "Chapter 4 · 3 questions" · 2 S: Q1 · H: 4 s
@@ -421,6 +449,12 @@ N127 · Scenario, historical. Many variables, from a past event.
 N128 · And these tests aren't for a drawer. R-B-I's A-L-M Directions say any weakness found goes to the Board. The Board makes sure there's a plan of action at once.
 > 1 S: an arrow from the dials to the Board box "weakness → Board → action plan" [F28]
 
+N128a · Stress testing, sensitivity analysis, and scenario analysis have come up in past exams in July twenty twenty-four, December twenty twenty-five, and June twenty twenty-six.
+> 1 C: badge "Asked: Jul 2024 · Dec 2025 · Jun 2026"
+
+N128b · In multi-statement questions, watch for the classic false statement that stress testing is merely a regulatory formality: it is a forward-looking tool that uncovers vulnerabilities for Board action.
+> 1 C: trap card "Stress test = 'formality' ✗ · forward-looking tool ✓"
+
 N129 · R-B-I updated its stress-testing guidelines in twenty thirteen, in line with Basel's principles, and every bank must at least run the shocks R-B-I lays down.
 > 1 N: "RBI 2013 guidelines · minimum shocks prescribed" [F27]
 
@@ -442,6 +476,10 @@ N134 · So a bank with low risk and low impact may be inspected only once in two
 N135 · The rating looks at the bank's inherent risks, its controls and its capital, to judge its chance of failure. Then the bank gets a risk mitigation plan. And what passes between R-B-I and the bank stays confidential.
 > 1 S: three inputs "inherent risk · controls · capital" → "chance of failure" → "mitigation plan" [F32] · 2 N: "confidential"
 
+N135a · Because risk-based supervision catches incipient weaknesses early, it enables P-C-A, which stands for Prompt Corrective Action.
+> 1 N: "RBS spots weakness early → PCA (Prompt Corrective Action)"
+
+
 N136 · It needs good data, sent to R-B-I without manual handling, so off-site checks can be trusted.
 > 1 N: "needs a robust off-site system" [F33]
 
@@ -459,6 +497,33 @@ N140 · A stock, the position on one date. Risk-based is the flow.
 
 N141 · So sensitivity moves one variable, a scenario moves many, and R-B-I supervises by risk and impact, not size.
 > 1 B: the two dials and the "risk × impact" box pulse · 2 M: lesson-map node 5 "what if · RBS" · H: 1 s
+
+N141a · Now let's work through a bank-level case in today's exam style, where you derive the figures step by step. A bank holds a five hundred crore rupee bond book and a one hundred crore rupee forex book, backed by eighty crore rupees of total capital.
+> 1 C: title card "Case: bond book 500 · forex book 100 · capital 80"
+
+N141b · The Board sets risk appetite at ten percent of capital, allows a risk tolerance buffer of two percent of capital above appetite, and faces a regulatory risk capacity limit at fifteen percent of capital.
+> 1 N: "Appetite 10 % · tolerance +2 % · capacity 15 %"
+
+N141c · Step one: find the risk appetite limit in crore rupees. On a basic calculator, press eighty, multiply, ten, percent.
+> 1 C: card "Step 1: appetite in ₹ cr?" · keys "80 × 10 %" · H: 4 s
+
+N141d · Eight crore rupees. Next, find the tolerance ceiling: eighty, multiply, two, percent gives one point six crore; press eight, plus, one point six, equals.
+> 1 S: "Appetite 8 · tolerance 8 + 1.6" · H: 4 s
+
+N141e · Nine point six crore rupees. And risk capacity at fifteen percent of eighty crore: eighty, multiply, fifteen, percent gives twelve crore rupees.
+> 1 S: "Ceiling 9.6 · capacity 12"
+
+N141f · Step two: first, interest rates jump and cut bond values by one point five percent while forex stays unchanged. Which test is this, and what is the loss? Press five hundred, multiply, one point five, percent.
+> 1 C: card "Step 2: bonds −1.5 %, forex flat" · H: 5 s
+
+N141g · A sensitivity test, since only one variable moves, and the loss is seven point five crore rupees, safely inside the eight crore risk appetite.
+> 1 S: answer "✓ sensitivity · 7.5 < 8"
+
+N141h · Step three: now model an unseen regional shock where bonds drop one point five percent and forex drops three percent together. Which test is this, and what is the combined loss? Press one hundred, multiply, three, percent for three crore, then seven point five, plus, three, equals.
+> 1 C: card "Step 3: bonds −1.5 % and forex −3 %" · H: 5 s
+
+N141i · A hypothetical scenario test, with a combined loss of ten point five crore rupees. That breaches the nine point six crore tolerance ceiling while staying inside the twelve crore capacity, so the second line of defence escalates the weakness straight to the Board for immediate action.
+> 1 S: answer "✓ scenario · 10.5 > 9.6 (tolerance breached) < 12"
 
 ## Mixed practice
 
@@ -479,6 +544,43 @@ N146 · Capital planning. It's not on the list. Five, the trap one. A test repla
 
 N147 · A hypothetical scenario test. Many variables, and not from history. Count your score. Four or five, you're ready. Fewer, rewatch that chapter tonight.
 > 1 S: ✓ Q5 · 2 N: "4–5: ready · fewer: rewatch the chapter you missed"
+
+N147a · Now for a six-question past-exam style round. One, statements on stress testing: I, it assesses severe but plausible shocks; II, it uncovers vulnerabilities across risks for Board action; III, it is only a regulatory formality. Which are correct?
+> 1 C: title card "Past-exam round" · 2 C: "Q1: stress-test statements" · H: 5 s
+
+N147b · Statements I and II only. Stress testing is forward-looking and drives Board action, never a tick-box formality.
+> 1 S: answer "✓ I and II only"
+
+N147c · Two. Which of these is NOT one of COSO two thousand and four's eight components: internal environment, event identification, expected top-line growth, or monitoring?
+> 1 C: card "Q2: NOT a COSO component?" · H: 4 s
+
+N147d · Expected top-line growth. That is a business revenue target, not a COSO two thousand and four component.
+> 1 S: answer "✓ expected top-line growth"
+
+N147e · Three. When a bank breaches regulatory capital norms, R-B-I may place it under P-C-A. What is the full form of P-C-A?
+> 1 C: card "Q3: PCA full form?" · H: 4 s
+
+N147f · Prompt Corrective Action.
+> 1 S: answer "✓ Prompt Corrective Action"
+
+
+N147i · Four. A branch creates internal provisions to absorb frequent small cash-shortage losses, and internal audit later reviews those controls. Name the risk response and audit's line of defence.
+> 1 C: card "Q4: provisions for small losses; who audits?" · H: 5 s
+
+N147j · Risk retention, also called acceptance, for self-bearing small expected losses, and the third line of defence for internal audit.
+> 1 S: answer "✓ retention · third line"
+
+N147k · Five. Who approves a bank's overall risk management policy and risk appetite, and what is the minimum meeting frequency of the R-M-C-B?
+> 1 C: card "Q5: who approves policy? RMCB meets how often?" · H: 5 s
+
+N147l · The Board of Directors approves policy and appetite, and the R-M-C-B must meet at least once every quarter.
+> 1 S: answer "✓ Board · at least quarterly"
+
+N147m · Six, no-options numerical. A bank has two hundred and fifty crore rupees of capital and sets risk appetite at six percent of capital. A single-variable rate shock cuts its three hundred and fifty crore bond book by four percent. By how many crore rupees is the shock loss below risk appetite?
+> 1 C: card "Q6: capital 250, appetite 6 %, loss 350 × 4 %" · H: 6 s
+
+N147n · One crore rupees. Risk appetite is two hundred and fifty multiply six percent, which is fifteen crore; the sensitivity loss is three hundred and fifty multiply four percent, which is fourteen crore; and fifteen minus fourteen equals one crore.
+> 1 S: answer "✓ 15 vs 14 → 1 cr headroom"
 
 ## The map, from memory
 

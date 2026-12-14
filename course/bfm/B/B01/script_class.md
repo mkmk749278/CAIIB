@@ -105,6 +105,12 @@ N020 · R-B-I says banks face financial and non-financial risks. Roughly, the fi
 N021 · And non-financial risks, like legal, regulatory, reputational and operational. And R-B-I adds: they're linked. One event can set off others.
 > 1 S: the non-financial box fills · 2 S: arrows draw between boxes, "linked" [F2]
 
+N021a · Exams also group risks into direct and indirect risks. Direct risks hit the bank straight on, like credit, market, liquidity, and operational risk.
+> 1 N: two columns "Direct: credit · market · liquidity · operational"
+
+N021b · Indirect risks, like reputational and strategic risk, often grow out of those direct risks when something goes wrong, such as a big fraud hurting the bank's name.
+> 1 N: "Indirect: reputational · strategic" · arrow from Direct "grows out of"
+
 N022 · Now, losses come in two kinds. Every year a bank expects some loans to go bad. On average, about the same each year. That's the expected loss.
 > 1 S: a bar chart of yearly losses draws; a dashed average line across it · 2 N: "expected loss (EL) = the average" [F3]
 
@@ -197,8 +203,20 @@ N049a · And it's two risks at once. A credit risk, because the full value can b
 N050 · It's also called Herstatt risk, after a German bank, Bankhaus Herstatt. It was closed in nineteen seventy-four, before it had paid its side of the day's deals.
 > 1 S: a tag "Herstatt risk · 1974" [F13] · 2 B: underline "1974"
 
+N050a · Why does Herstatt risk happen? Time-zone differences between two countries mean you pay out one currency hours before the other market opens to pay you back.
+> 1 S: two clocks "Pay EUR 9:00 → receive USD hours later"
+
+N050b · How do banks remove this principal or Herstatt risk? Through Delivery versus Payment, or D-v-P, which links both legs so the asset transfers if and only if the matching payment happens.
+> 1 N: "D-v-P: both legs or neither" [Herstatt]
+
+N050c · Remember the three D-v-P models: Model one settles both securities and funds gross trade by trade, Model two settles securities gross and funds net, and Model three settles both securities and funds on a net basis.
+> 1 N: table "Model 1 gross/gross · Model 2 sec gross, funds net · Model 3 net/net"
+
 N051 · So how do you tell the two apart? Counterparty risk lives while the deal is still open, on its changing value. Settlement risk strikes on the payment day, on the full amount, after you have paid.
 > 1 S: a timeline "deal open → payment day"; "counterparty" over the open part, "settlement" on the payment day [F12, F13]
+
+N051a · In matching questions, counterparty risk while a trade is still open is also called pre-settlement risk, because the loss is replacing the contract before payment day, whereas settlement risk strikes on payment day for the full principal.
+> 1 N: "Open trade, counterparty fails = pre-settlement risk"
 
 N052 · Quick one. You've paid your dollars, and the other bank collapses before your euros arrive. Counterparty risk in general, or settlement risk?
 > 1 S: the two arrows, small · H: 3 s
@@ -255,6 +273,12 @@ N064 · Settlement risk, and capital. Good. Now, the market door. Basel defines 
 
 N065 · And it covers positions on and off the balance sheet. Which prices? Interest rates, exchange rates, equity prices and commodity prices.
 > 1 S: four price tags hang on the door: "interest · FX · equity · commodity" [F16] · 2 B: underline "on and off"
+
+N065c · Watch one classic trap in multi-statement questions on market risk. Interest-rate and equity market-risk charges apply to the trading book, whereas foreign exchange and commodity price risk apply across the entire bank, both banking book and trading book.
+> 1 C: trap card "Rates & equity: trading book · FX & commodity: whole bank"
+
+N065d · If a statement claims foreign exchange or commodity risk is confined only to the trading book, mark that statement false.
+> 1 C: trap card "FX / commodity 'trading book only' ✗"
 
 N065a · And here's where our house simplifies. R-B-I's nineteen ninety-nine note lists five forms of market risk. Liquidity risk, interest rate risk, foreign exchange risk, commodity price risk and equity price risk.
 > 1 S: a bracket opens from the market door over the liquidity and interest doors: "RBI 1999: forms of market risk" [F16] · 2 B: circle "liquidity" and "interest rate"
@@ -395,6 +419,12 @@ N097 · Then Basel adds one sentence, and the exam loves it. It includes legal r
 N097a · Legal risk here includes exposure to fines, penalties or punitive damages. Keep that word, fines. It comes back in a minute.
 > 1 S: a small tag under "+ legal": "fines · penalties · damages" [F27a]
 
+N097b · Legal risk also covers unenforceable contracts and missing or defective documentation.
+> 1 N: "Legal risk: unenforceable contract · missing documents"
+
+N097c · For example, if an exporter fails to submit mandatory shipping or compliance documents and the bank cannot enforce its claim, that is legal risk, which sits inside operational risk.
+> 1 S: "Exporter's papers missing → claim fails = legal risk (inside op risk)"
+
 N098 · Here's a tricky one. Reputation can be lost through a fraud. So is reputational risk part of operational risk? Or does it sit outside? By Basel's definition, which?
 > 1 S: cloud "Some of you": "reputation → operational" · 2 S: cloud "Others": "outside" · 3 C: pause card · H: 4 s
 
@@ -410,23 +440,53 @@ N101 · Now, the weather around the house. These risks don't come through one do
 N102 · Reputational risk. Customers, investors, markets or the regulator start to see the bank badly. Then it loses business, and even its access to funding.
 > 1 S: a cloud "reputational: negative perception → business and funding" [F30] · 2 B: underline "access to funding"
 
+N102a · Negative publicity and reputational risk came up in June twenty twenty-three and December twenty twenty-four.
+> 1 C: badge "Asked: Jun 2023 · Dec 2024"
+
 N103 · And reputation can pull in other risks. A run of withdrawals becomes liquidity risk. That's why it's watched under Pillar two, which you'll meet in the Basel classes.
 > 1 S: arrow from the cloud to the liquidity door [F30] · 2 N: "Pillar 2: B04b"
+
+N103a · In multi-statement questions, reputational risk is described as an indirect risk that often arises when direct risks like credit, market, or operational risk crystallise, exposing the bank to litigation, financial loss, and a fall in its customer base.
+> 1 N: "Reputational = indirect, after credit / market / op risk crystallises"
 
 N104 · Strategic risk. Loss from wrong business decisions, or from carrying them out badly. Entering the wrong market. A product nobody wants.
 > 1 S: a signpost pointing the wrong way, "strategic: wrong decisions" [F31]
 
+N104a · It also includes failing to adapt to a changing business environment, for example launching digital lending without a market study and suffering weak execution and missed growth targets.
+> 1 N: "Strategic: digital lending, no market study → loss"
+
+N104b · Strategic risk came up in July twenty twenty-four, June twenty twenty-six and December twenty twenty-six.
+> 1 C: badge "Asked: Jul 2024 · Jun 2026 · Dec 2026"
+
 N105 · Systemic risk. One bank's failure spreads to others, and the whole system shakes. Think of dominoes.
 > 1 S: a row of small houses falling like dominoes, "systemic: contagion" [F32]
 
+N105a · Watch the spelling trap here: do not mix up systemic risk with systematic risk. Systemic risk is contagion, a ripple effect where one institution's failure triggers defaults across the system.
+> 1 C: trap card "Systemic = contagion (one fails, others follow)"
+
+N105b · Systematic risk is broad market-wide risk, like a global economic slowdown or inflation shock, that stays even in a fully diversified portfolio across sectors and countries.
+> 1 C: trap card "Systematic = market-wide, not diversifiable"
+
+N105c · By contrast, unsystematic risk is specific to one company or industry and can be reduced by diversification. If a diversified portfolio still loses money in a global slowdown, choose systematic risk, not systemic risk.
+> 1 N: "Unsystematic = one firm / industry, diversifiable"
+
 N106 · Model risk. Banks run on models, for ratings, prices and limits. A model can be wrong, used for the wrong job, or out of date. R-B-I has issued draft guidance on it.
 > 1 S: a gear icon "model risk: wrong · misused · out of date" [F33] · 2 N: "RBI draft guidance, 2026"
+
+N106a · In multi-statement questions, model risk shows up as a gap between what the model predicts and what is actually observed, caused by incorrect assumptions, flawed statistical techniques, or insufficient historical data.
+> 1 N: "Model risk = predicted vs observed gap (assumptions · data · method)"
 
 N107 · And climate risk, in two kinds. Physical risk, which is acute, like floods, heatwaves and storms, or chronic, slow changes like rising seas. And transition risk, from the move to a low-carbon economy.
 > 1 S: rain and sun over the house: "physical: acute · chronic" [F34] · 2 S: a factory chimney with a "policy change" tag: "transition"
 
 N108 · Transition means new climate rules, new technology and customers changing what they buy. These are from R-B-I's draft disclosure framework. And climate risk hits through the old doors. A flooded borrower is a credit loss.
 > 1 S: three tags under "transition": "rules · technology · customer choices" · 2 S: an arrow from the rain to the credit door [F34]
+
+N108a · Alongside physical and transition risk, some frameworks name a third channel, liability risk, where parties sue for compensation over climate-related damage.
+> 1 N: "Climate: physical · transition · (liability)"
+
+N108b · Watch how climate questions mix labels: if a government shifts a subsidy or tightens carbon rules and a borrower's rating is downgraded, that is transition risk landing through the credit door, not a compliance breach unless the bank itself broke a rule.
+> 1 C: trap card "Carbon rule → rating cut = transition risk"
 
 N109 · Now, remember our morning? The flooded factory, the falling bond, the cash shortage, the viral story. Name them. How many risks?
 > 1 S: the "our morning" sticky note opens; the four events return · H: 6 s
@@ -505,8 +565,17 @@ N132 · Now the question that trips people. Which of these four make up the trad
 N133 · Only H-F-T. Since the first of April, twenty twenty-four, the trading book for capital is the held-for-trading sub-category. H-T-M, A-F-S and the rest of F-V-T-P-L are banking book.
 > 1 S: "Some of you" cloud crossed · 2 S: HFT lifts onto the top shelf; HTM, AFS, FVTPL (non-HFT) on the lower shelf [F41] · 3 B: box "trading book = HFT · since 1 Apr 2024"
 
+N133a · Long-term strategic investments, including shares in a bank's own subsidiaries, joint ventures, and associates, also stay in the banking book and never go into the trading book.
+> 1 N: "Strategic stakes (subsidiary · JV · associate) = banking book"
+
 N134 · The old rule put A-F-S in the trading book too. That's out of date. Don't let an old note catch you.
 > 1 S: a faded card "old: HFT + AFS" with a red strike [F43]
+
+N134a · The difference between the banking book and the trading book came up in June twenty twenty-three, July twenty twenty-four, December twenty twenty-five, and December twenty twenty-six.
+> 1 C: badge "Asked: Jun 2023 · Jul 2024 · Dec 2025 · Dec 2026"
+
+N134b · In multi-statement questions, watch for two planted distractors: calling A-F-S part of the trading book under today's rules, or placing long-term strategic investments inside the trading book.
+> 1 C: trap card "AFS in trading book ✗ · strategic stakes in trading book ✗"
 
 N135 · And what's coming? New market-risk directions from the first of April, twenty twenty-seven. They keep the same line, trading book means H-F-T. What changes is how the capital is worked out. That comes when we reach market-risk capital.
 > 1 S: a tag "issued, coming · 1 Apr 2027 · same line, new capital method" [F42] · 2 N: "B07"
@@ -559,6 +628,33 @@ N150 · Call risk. A contingent liability has crystallised.
 N151 · So intention decides the shelf, and today the trading book is H-F-T.
 > 1 B: the "trading book = HFT" box pulses · 2 M: lesson-map node 6 "two books and the promises" · H: 1 s
 
+N151a · Before mixed practice, let's walk through one four-part branch case in today's exam style. Picture one corporate branch handling four events in a single week.
+> 1 C: title card "Case: one branch, four events"
+
+N151b · Part one. An importer's letter of credit devolves on the bank because the importer cannot pay on the due date, forcing the bank to arrange funds immediately. Which credit risk and which liquidity risk hit the bank?
+> 1 C: card "Part 1: LC devolves, importer can't pay" · H: 4 s
+
+N151c · Credit risk on the crystallised exposure, and call risk on the liquidity side, because a contingent liability turned into an immediate cash outflow.
+> 1 S: answer "✓ credit risk + call risk"
+
+N151d · Part two. An overseas buyer in another country has enough local currency to pay an Indian exporter, but his central bank freezes foreign exchange remittances. Which specific risk is this?
+> 1 C: card "Part 2: buyer can pay, remittance frozen" · H: 4 s
+
+N151e · Transfer risk, which is the core of country risk, because the borrower is willing and able locally but blocked from remitting foreign currency.
+> 1 S: answer "✓ transfer risk (core of country risk)"
+
+N151f · Part three. The bank's head office rushes a new unsecured digital lending app into the market without a market study or proper execution plan, causing heavy losses and missed targets. Which risk is this?
+> 1 C: card "Part 3: rushed digital app, heavy loss" · H: 4 s
+
+N151g · Strategic risk, because the loss stems from a flawed business decision and poor implementation.
+> 1 S: answer "✓ strategic risk"
+
+N151h · Part four. The treasury desk pays out euros in a euro-dollar trade, and the foreign bank fails before the United States market opens to deliver the dollars. Name the risk and the settlement mechanism that eliminates it.
+> 1 C: card "Part 4: euros paid, counterparty fails before USD" · H: 4 s
+
+N151i · Settlement risk, also called Herstatt risk, and Delivery versus Payment eliminates it by linking both legs of the trade.
+> 1 S: answer "✓ settlement (Herstatt) risk · cure: D-v-P"
+
 ## Mixed practice
 
 N152 · Last stretch now. Five questions, then the map, and we're done. Mixed, like the exam mixes them. Answer each before I do. One. Negative publicity about a bank. Which risk?
@@ -578,6 +674,48 @@ N156 · Strategic risk. Legal risk is included, and failed systems is in the def
 
 N157 · The A-F-S reserve. Not through profit and loss. That's H-F-T and the rest of F-V-T-P-L. Count your score. Four or five, you're ready. Fewer, rewatch the chapter you missed, tonight.
 > 1 S: ✓ Q5 · 2 N: "4–5: ready · fewer: rewatch the chapter you missed"
+
+N157a · Now a seven-question exam round in today's mixed styles. Question one, three statements on market risk. Statement one: it covers losses on both on-balance-sheet and off-balance-sheet positions. Statement two: interest-rate and equity market-risk charges apply to the trading book. Statement three: foreign exchange and commodity price risk apply only to the trading book. Which statements are correct?
+> 1 C: title card "Past-exam round · 7 questions" · 2 C: "Q1: market risk statements" · H: 5 s
+
+N157b · Statements one and two only. Foreign exchange and commodity price risk apply across the entire bank, both banking book and trading book.
+> 1 S: answer "✓ 1 and 2 only"
+
+N157c · Question two, a NOT question. Which of the following does NOT belong in a bank's trading book under today's rules: treasury bills bought for a two-week rate move, bonds classified as available for sale, or short-term arbitrage positions?
+> 1 C: card "Q2: NOT in the trading book?" · H: 4 s
+
+N157d · Bonds classified as available for sale. Since April twenty twenty-four, only held-for-trading sits in the trading book, while available-for-sale is banking book.
+> 1 S: answer "✓ AFS bonds · trading book = HFT only (Apr 2024)"
+
+N157e · Question three, three statements on model risk. Statement one: it reflects a gap between model-predicted and observed values. Statement two: it can arise from incorrect assumptions. Statement three: it can stem from flawed statistical techniques or insufficient data. Which are correct?
+> 1 C: card "Q3: model risk statements" · H: 5 s
+
+N157f · All three statements are correct. Model risk covers errors in predictions, assumptions, data, and statistical methods.
+> 1 S: answer "✓ all three"
+
+N157g · Question four. An investor diversifies across forty companies in ten countries, yet still suffers losses when a global recession hits. Is this systemic risk, systematic risk, or unsystematic risk?
+> 1 C: card "Q4: 40 firms, 10 countries, still lose" · H: 4 s
+
+N157h · Systematic risk. Macro-level market risk cannot be removed by diversification, whereas systemic risk is contagion from one institution failing.
+> 1 S: answer "✓ systematic risk"
+
+N157i · Question five. An exporter fails to furnish required shipping and regulatory documents, leaving the bank unable to enforce its claim. Which risk is this, and does Basel place it inside or outside operational risk?
+> 1 C: card "Q5: shipping documents missing" · H: 5 s
+
+N157j · Legal risk, and Basel includes it inside operational risk. Missing or defective documentation creates legal exposure.
+> 1 S: answer "✓ legal risk, inside op risk"
+
+N157k · Question six. Which settlement mechanism removes principal or Herstatt risk, and how does Model three settle securities and funds?
+> 1 C: card "Q6: removes Herstatt risk? Model 3?" · H: 5 s
+
+N157l · Delivery versus Payment, and Model three settles both securities and funds on a net basis.
+> 1 S: answer "✓ D-v-P · Model 3 net / net"
+
+N157m · Question seven, three statements on reputational risk. Statement one: it is an indirect risk that can arise when credit, market, or operational risks crystallise. Statement two: negative public perception can expose the bank to litigation and customer loss. Statement three: it is included inside Basel's operational risk definition. Which statements are correct?
+> 1 C: card "Q7: reputational risk statements" · H: 5 s
+
+N157n · Statements one and two only. Basel explicitly excludes reputational risk from operational risk and covers it under Pillar two.
+> 1 S: answer "✓ 1 and 2 only · outside op risk, Pillar 2"
 
 ## The map, from memory
 
