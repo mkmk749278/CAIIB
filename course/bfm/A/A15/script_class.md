@@ -88,6 +88,18 @@ N013 · Then risks from outside the deal. Country risk: events in the buyer's co
 N014 · Transport risk: the goods are lost at sea. That's for cargo insurance. Legal risk: the contract can't be enforced there.
 > 1 C: card "transport risk → marine / cargo insurance (A07: the Incoterm decides who) · legal risk · documentary / operational risk (errors in documents)" [F2]
 
+N014b · Exams often call transport risk shipping risk or shipment risk: loss, damage, or delay to goods in transit, covered by marine or cargo insurance, never by E-C-G-C.
+> 1 C: card "Shipping (transport) risk: loss · damage · delay in transit → marine / cargo insurance · not ECGC"
+
+N014c · Who bears shipping risk? Whoever carries risk of loss under the agreed Incoterm, so a statement claiming it is always solely the importer's responsibility is false.
+> 1 B: underline "agreed Incoterm" · 2 C: trap card "always the importer's ✗"
+
+N014d · The trap is war along a sea lane. Physical damage or delay to the cargo is shipping risk, for the marine insurer. Extra freight from a forced diversion of the voyage, outside India, is a political risk under E-C-G-C.
+> 1 S: ship on a sea lane, war cloud · 2 C: card "cargo damaged / delayed → shipping risk (marine insurer) · extra freight from diversion outside India → political risk (ECGC)"
+
+N014e · Shipping risk has come up in both December 2025 and June 2026, often as a multi-statement check or a war-diversion story.
+> 1 C: past-exam tag "Dec 2025 · Jun 2026"
+
 N014a · Insurers group them in two. The buyer's side is commercial risk. The country's side is political risk.
 > 1 C: card "commercial risk = the buyer's side (insolvency, non-payment) · political risk = the country's side (transfer block, war, import ban)" [F17, F18] · 2 B: box "commercial" and "political"
 
@@ -96,6 +108,12 @@ N015 · Remember payment methods? With advance payment, who carries the risk?
 
 N016 · The importer. With open account or collection, the exporter. With an L-C, the issuing bank's promise stands in between.
 > 1 S: backpack moves along the ladder: "advance → importer · LC → issuing bank's undertaking · D/P, D/A, open account → exporter" [F3]
+
+N016a · Take that one step further for an irrevocable confirmed L-C: when a bank in India confirms the L-C, it shields the exporter from buyer risk, issuing-bank risk, and country risk.
+> 1 S: confirming bank in India shields the exporter · 2 B: tick "buyer · issuing bank · country"
+
+N016b · One risk still stays with the exporter: exchange risk. The rate can move before she converts.
+> 1 B: circle "exchange risk" left outside the shield
 
 N017 · An old, honest buyer, so no risk. Is that right?
 > 1 S: a handshake, "10 years with this buyer" · H: 3 s
@@ -125,6 +143,9 @@ N022 · Our case has a special name. The buyer can pay, and wants to pay. The go
 
 N023 · Transfer risk. One kind of country risk. And if the borrower is the government itself and doesn't pay, sovereign risk.
 > 1 C: card "transfer risk = buyer able and willing, but can't convert or send the money out · sovereign risk = the government itself defaults · both are kinds of country risk" [F4] · 2 B: box "transfer risk ⊂ country risk"
+
+N023a · The example papers love is Greece's debt crisis. In December 2024 it came as: which risk is this? Country risk.
+> 1 C: past-exam tag "Dec 2024 · Greece debt crisis → country risk"
 
 N024 · So every transfer-risk loss is a country-risk loss. Not the other way round: a war is country risk, but not transfer risk.
 > 1 C: trap card "'country risk = transfer risk' ✗ · transfer risk is one part of country risk ✓"
@@ -164,6 +185,12 @@ N035a · For watching a country, count everything: funded, like loans; non-funde
 
 N036 · But the hard rules use net funded exposure only: loans, deposits, investments; not L-Cs. They start at one per cent of total assets.
 > 1 C: card "net funded exposure ≥ 1 % of total assets → full policy, own country rating, provisions · LCs and guarantees: not in the 1 % test or the provision" [F10, F13] · 2 B: underline "net funded only"
+
+N036a · Two traps here. R-B-I places country risk inside credit risk, not market or operational risk. And the trigger is one per cent of total assets, on net funded exposure.
+> 1 C: trap card "country risk ⊂ credit risk ✓ · market / operational ✗ · trigger: net funded ≥ 1 % of total assets"
+
+N036b · Also, never confuse R-B-I's graded country-risk table of point two five to one hundred per cent with the flat standard-asset provision on ordinary loans.
+> 1 C: trap card "0.25–100 % by grade (country risk) ≠ standard-asset provision"
 
 N037 · Second, the bank rates countries itself, at least yearly, never better than an international rating agency. Until then, it may use E-C-G-C's seven grades.
 > 1 C: card "own rating, reviewed at least yearly · not better than an international agency's · until then: ECGC's 7 categories · exposure monitored in real time" [F12]
@@ -207,6 +234,33 @@ N047 · Nil. Fifteen hundred over two lakh is point seven five per cent: below o
 N047a · The bank still watches that exposure. The provision just doesn't start yet.
 > 1 B: underline "still watches"
 
+N047b · Now a full bank-level case in today's style, where you strip out the distractors yourself.
+> 1 S: case board "South Bank · full bank case"
+
+N047c · Suppose a commercial bank has total assets of two lakh fifty thousand crore rupees. Across domestic and overseas branches, its gross exposure to Country M, a C-one country, is four thousand six hundred crore rupees.
+> 1 B: write "total assets ₹2,50,000 cr · Country M (C1) gross ₹4,600 cr"
+
+N047d · That four thousand six hundred crore includes one thousand crore of non-funded L-Cs and guarantees, and three thousand six hundred crore of net funded loans and bills. Of the net funded portion, one thousand two hundred crore matures in under a hundred eighty days.
+> 1 B: split "4,600 = 1,000 non-funded + 3,600 net funded (1,200 under 180 days)"
+
+N047e · The same bank also holds eight thousand crore of net funded exposure in India. Step one: which figure do we test against the one per cent trigger for Country M, and what percentage of total assets is it?
+> 1 B: write "India: net funded ₹8,000 cr" · 2 N: "Step 1: which figure? what %?"
+
+N047f · Net funded only, so the one thousand crore of L-Cs and guarantees comes out: three thousand six hundred. Divided by two lakh fifty thousand, times one hundred: one point four four per cent. Above one per cent, so provisions apply.
+> 1 B: strike "1,000 non-funded" · 2 S: keys "3600 ÷ 250000 × 100 = 1.44" · 3 N: "1.44 % > 1 % ✓"
+
+N047g · Step two: grade C-one carries twenty-five per cent, and exposure under a hundred and eighty days may carry twenty-five per cent of the normal requirement. The total provision for Country M?
+> 1 N: "Step 2: C1 25 % · under 180 days: 25 % of that" · H: 6 s
+
+N047h · Long-term: three thousand six hundred minus one thousand two hundred, two thousand four hundred; at twenty-five per cent, six hundred crore. Short-term: one thousand two hundred, times twenty-five per cent, times twenty-five per cent: seventy-five crore. Total: six hundred and seventy-five crore rupees.
+> 1 S: keys "3600 − 1200 = 2400 · 2400 × 25 % = 600 · 1200 × 25 % × 25 % = 75" · 2 N: "₹675 cr ✓"
+
+N047i · Step three: what country-risk provision does the bank hold on its eight thousand crore net funded exposure in India, which is three point two per cent of total assets?
+> 1 N: "Step 3: India ₹8,000 cr = 3.2 %" · H: 5 s
+
+N047j · Nil. No country-risk provision on the home country, India, however large the exposure.
+> 1 N: "home country: nil ✓"
+
 N048 · Country grades, tested. One. How many grades in E-C-G-C's list?
 > 1 S: card "ECGC grades?" · H: 3 s
 
@@ -245,6 +299,12 @@ N056 · Three jobs. Policies to exporters. Covers to banks, so exporters get fin
 N056a · Note the words. To an exporter, a policy. To a bank, a cover.
 > 1 C: card "exporter → policy · bank → cover / guarantee" [F27]
 
+N056b · Alongside those three jobs, E-C-G-C also publishes country ratings, shares buyer credit-worthiness information, and helps exporters recover bad debts.
+> 1 B: add to ECGC box "country ratings · buyer information · debt recovery help"
+
+N056c · A trap from all three shifts of July 2024: E-C-G-C protects Indian exporters and Indian banks against foreign buyers. It never insures a foreign exporter or seller.
+> 1 C: trap card "ECGC covers Indian exporters and banks · never a foreign exporter / seller" · 2 C: past-exam tag "Jul 2024, all three shifts"
+
 N057 · What does the policy cover? Commercial risks: the buyer goes insolvent, or simply doesn't pay within four months of the due date.
 > 1 C: card "commercial: buyer insolvent · buyer doesn't pay within 4 months of due date (protracted default) · buyer doesn't accept the goods (conditions) · LC opening bank insolvent / doesn't pay" [F17]
 
@@ -259,6 +319,9 @@ N033 · How much political cover for each country? For most, open cover: no limi
 
 N058a · Not covered: quality disputes, the exporter's own fault, exchange-rate losses, and damage to goods.
 > 1 C: card "NOT covered: commercial / quality disputes (unless a court decree abroad) · exporter's own default · exchange fluctuation · goods' loss or damage · agent's or collecting bank's default · buyer's failure to get import or exchange permits" [F19] · 2 N (c4, cue only): "old 'Exchange Fluctuation Risk Cover' (book) ✗ · not on ECGC's 2026 list · hedge with a forward ✓" [F37]
+
+N058c · Older study material sometimes mentions an Exchange Fluctuation Risk Cover, but it is not on E-C-G-C's product list today; currency risk stays excluded and is hedged with a forward contract.
+> 1 C: trap card "Exchange Fluctuation Risk Cover: not on ECGC's list today ✗ · hedge with a forward"
 
 N058b · And two sly ones. The buyer fails to get his own import permit: not covered. The collecting bank or agent defaults: not covered.
 > 1 C: trap card "new import ban by the government ✓ covered · buyer fails to get his own permit ✗ · collecting bank / agent defaults ✗" [F18, F19] · H: 3 s
@@ -287,6 +350,9 @@ N063 · Seventy-two thousand from E-C-G-C. Eight thousand she bears.
 N063a · Her side of the deal: declare every shipment by the fifteenth of the next month, and report bills overdue by thirty days.
 > 1 C: card "declare shipments monthly by the 15th · report bills unpaid 30 days after due date · claim within 360 days of due date or 540 days of policy expiry, earlier (A15b) · no-claim bonus 5 % a year, max 50 %" [F28]
 
+N063b · A few more Standard Policy rules that get asked: it runs for twelve months, shipments under an L-C may be excluded, claims must be filed within three hundred sixty days of the due date or five hundred forty days of policy expiry, whichever is earlier, and claim-free exporters earn a five per cent annual no-claim bonus up to fifty per cent.
+> 1 C: card "SCR: 12 months · LC shipments may be excluded · claim within 360 days of due date or 540 days of policy expiry, earlier · no-claim bonus 5 % a year, up to 50 %"
+
 N064 · And the cover starts at shipment. Before shipment, say the buyer cancels? Not under the standard policy. Exams call this pre-shipment and post-shipment risk.
 > 1 C: card "shipment risk: post-shipment → SCR covers from the date of shipment · pre-shipment (contract cancelled, import ban, buyer insolvent before shipment) → separate add-on (manufacturer exporters, under MBEP, 80 %)" [F21] · 2 B: circle "from shipment"
 
@@ -295,6 +361,9 @@ N065 · The rest of the shelf, one line each. Exports up to five crore: the Smal
 
 N065a · And richer cover: ninety-five per cent for commercial losses, a hundred for political. The one policy on this shelf that can pay in full.
 > 1 C: card "SEP (ECGC FAQ): 95 % commercial · 100 % political · standard policy: 90 % both" [F29] · 2 B: circle "100 % political, SEP only"
+
+N065b · Specifically, S-E-P halves the waiting period from four months to two months, gives sixty days instead of thirty to report overdues, caps maximum liability at two crore rupees, and starts at a five thousand rupee minimum premium.
+> 1 C: card "SEP: waiting 4 → 2 months · overdues reported at 60 days (not 30) · maximum liability ₹2 cr · minimum premium ₹5,000"
 
 N066 · Very small exporters, up to one crore: M-E-P, the micro exporters' policy. Large ones, twenty lakh premium or more: the Export Turnover Policy.
 > 1 S: shelf boxes "MEP (ECGC's menu: 'SME policy'): ≤ ₹100 lakh, 90 %" · "ETP: premium ≥ ₹20 lakh a year, whole turnover, 90 %" [F30, F33] · H: 3 s
@@ -307,6 +376,9 @@ N068 · Many shipments to one buyer: the Buyer Exposure Policy. Many buyers: the
 
 N069 · And policies for consignment exports, services, software, and construction projects abroad.
 > 1 S: shelf boxes "Consignment Exports (Stockholding Agent) · Services · IT-enabled services · Software Project · Construction Works · Supply Contract" [F35]
+
+N069a · One to know by name: the IT-Enabled Services Policy, for an exporter of IT-enabled services to a single overseas customer. Papers have named it.
+> 1 B: add to shelf "IT-Enabled Services Policy (single customer)"
 
 N070 · The policies, tested. One. E-C-G-C's original name?
 > 1 S: card "1957 name?" · H: 3 s
@@ -334,8 +406,50 @@ N075 · Political. Two. A bank's net funded exposure to a D country, all long-te
 N076 · One hundred per cent. Three. Who decides a country's grade for E-C-G-C cover: R-B-I or E-C-G-C?
 > 1 N: "100 % ✓" · H: 6 s
 
-N077 · E-C-G-C. Now sketch the risk map yourself. First node: risks in trade.
-> 1 N: "ECGC ✓" · 2 M: branch "Insurance and risk", nodes "trade risks · country risk · ECGC · ECGC policies" empty (amber) · H: 4 s
+N077 · E-C-G-C.
+> 1 N: "ECGC ✓"
+
+N077a · Before we sketch the closing map, six past-exam questions, fresh numbers, mixed formats.
+> 1 S: past-exam round board "six questions"
+
+N077b · One, a three-statement check on shipping risk. Statement one: it covers loss, damage, or delay to goods in transit. Statement two: it is insured through marine or cargo insurance, not E-C-G-C. Statement three: it is always solely the importer's responsibility. Which of the three hold true?
+> 1 N: "Q1 · statements 1, 2, 3" · H: 8 s
+
+N077c · Statements one and two only. Statement three is wrong because transit risk follows the agreed Incoterm, not automatically the importer.
+> 1 N: "1 and 2 only ✓"
+
+N077d · Two, a scenario. War breaks out along a sea lane, forcing a vessel to divert, delaying delivery and damaging goods inside the containers. Which trade risk is this?
+> 1 N: "Q2 · war, diversion, damaged cargo" · H: 6 s
+
+N077e · Shipping risk. Physical loss, delay, or damage to cargo in transit belongs to shipping risk and the marine insurer, distinct from E-C-G-C's political cover for extra unrecoverable freight.
+> 1 N: "shipping risk ✓"
+
+N077f · Three, an except question. An Indian exporter ships under an irrevocable confirmed L-C confirmed by a bank in India. This protects the exporter from all of the following EXCEPT: buyer risk, issuing-bank risk, country risk, or exchange risk?
+> 1 N: "Q3 · confirmed LC: EXCEPT?" · H: 7 s
+
+N077g · Exchange risk. The confirming bank absorbs buyer, issuing-bank, and country risk, while currency movement before conversion stays with the exporter.
+> 1 N: "exchange risk ✓"
+
+N077h · Four, a no-options numerical. A bank has total assets of one lakh fifty thousand crore rupees and net funded exposure of two thousand four hundred crore rupees to a B-one country, all long-term. Type the country-risk provision in crore rupees.
+> 1 N: "Q4 · ₹1,50,000 cr assets · ₹2,400 cr B1" · H: 10 s
+
+N077i · One hundred twenty crore rupees. Two thousand four hundred divided by one lakh fifty thousand is one point six per cent, above the one per cent trigger, and five per cent of two thousand four hundred is one hundred twenty.
+> 1 S: keys "2400 ÷ 150000 × 100 = 1.6 · 2400 × 5 % = 120" · 2 N: "₹120 cr ✓"
+
+N077j · Five, another except question. Which of these is NOT covered under E-C-G-C's Standard Policy: buyer insolvency, a war blocking payment transfer, a quality dispute raised by the buyer, or a buyer's protracted default after four months?
+> 1 N: "Q5 · NOT covered?" · H: 7 s
+
+N077k · A quality dispute raised by the buyer. Commercial disputes, exchange-rate losses, collecting-bank default, and foreign sellers are all outside E-C-G-C's standard cover.
+> 1 N: "quality dispute ✓"
+
+N077l · Six, a quick policy case without options. A small exporter with annual turnover of three crore rupees buys the Small Exporters Policy and suffers a sixty thousand dollar commercial loss when the buyer turns insolvent. How many dollars does E-C-G-C pay?
+> 1 N: "Q6 · SEP · USD 60,000 loss" · H: 8 s
+
+N077m · Fifty-seven thousand dollars. Turnover up to five crore qualifies for S-E-P, which pays ninety-five per cent on commercial losses, and ninety-five per cent of sixty thousand is fifty-seven thousand.
+> 1 S: keys "60000 × 95 % = 57000" · 2 N: "USD 57,000 ✓"
+
+N077n · Now sketch the risk map yourself. First node: risks in trade.
+> 1 M: branch "Insurance and risk", nodes "trade risks · country risk · ECGC · ECGC policies" empty (amber) · H: 4 s
 
 N078 · Buyer risk to the exporter, seller risk to the importer; commercial and political; transport to the cargo insurer. Second: country risk.
 > 1 M: node "trade risks" fills · H: 4 s
