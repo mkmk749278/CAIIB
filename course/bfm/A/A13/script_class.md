@@ -1,5 +1,6 @@
 # A13 · "The importer's side of the counter" · CLASS EDITION (script c3, with cue sheet)
 
+- **pq3 (2026-12-14) LOCKED: past-question pass, batch 3** (Gemini audit + edits checked by Claude; `course/bfm/_batches/review_pastq3.md` 0 H / 11 M / 11 L fixed).
 - **Status**: **c4 locked (2026-12-12, batch 3)**: strict Gemini listen-and-adjust 7/7 → 9/9 (`gemini_edits_batch3.md`), every edit checked; content review `course/bfm/_batches/review_batch3.md` ADOPT, 0 H / 0 M / 2 L, fixed (N063 split; EDI kept spelled). Previous version kept as `script_class_c3.md`. Earlier: **c3 locked**, 2026-11-22: re-review c2 ADOPT (0 H, 0 M, 7 L), Lows applied (`review_c2.md`). c2: every High and Medium of the three c1 reviews fixed (`review_ack_c1.md`). c1,
   2026-11-22. Standard style (`course/spec/lesson_spec.md`): one question per idea, one pause check per chapter, at most
   one light line per chapter, plain words; 12–15 min.
@@ -181,14 +182,11 @@ N033 · Your turn. Another bill of twenty thousand dollars, on a day when interb
 N034 · Eighty-six point one five two one. Seventeen lakh twenty-three thousand and forty-two rupees.
 > 1 S: keys "85.92 × 1.0012 = × 1.0015 = 86.1521 · 20000 × 86.1521 = 1723042" · 2 B: box "₹17,23,042" [numericals V]
 
-N034a · Both the meaning of retiring an import bill and four-decimal bill-selling calculations without options came up in June 2026.
+N034a · Both the meaning of retiring an import bill and four-decimal bill-selling calculations without options came up in June twenty twenty-six.
 > 1 S: badges "Jun 2026: retiring a bill · no-option bill selling sums (4 decimals)"
 
-N034b · With no options to eliminate, two traps cost marks: picking the lower buying rate instead of the higher selling rate, and adding the two margins together instead of multiplying one after the other.
+N034b · With no options to eliminate, the trap that costs marks is starting from the lower buying rate instead of the higher selling rate.
 > 1 S: trap card "buying rate ✗ · adding the two margins ✗ → selling side, margins one after the other"
-
-N034c · Keep the full display after the T-T selling margin, apply the bill selling margin next, and round to four decimals only at the end.
-> 1 N: keys "× TT margin = (keep display) × bill margin = → round to 4 decimals"
 
 N035 · Now, the hospital doesn't pay. The bank paid abroad under its L-C on the fifth of April. What does it do?
 > 1 S: calendar strip; pin "Mon 5 Apr 2027 · documents arrive; bank pays abroad"; the hospital's chair is empty · H: 3 s
@@ -270,7 +268,7 @@ N052a · The operating cycle is the time from buying the material to getting pai
 N052b · One sector exception: for shipyards and shipbuilders, non-capital goods trade credit can run up to three years.
 > 1 N: small tag "shipyards / shipbuilders: non-capital goods up to 3 years"
 
-N052c · Non-capital goods tenure and buyer's versus supplier's credit showed up in December 2023.
+N052c · Non-capital goods tenure and buyer's versus supplier's credit showed up in December twenty twenty-three.
 > 1 S: badge "Dec 2023: non-capital tenure · buyer's vs supplier's credit"
 
 N052d · The trap in the options: one year or the operating cycle, whichever is less. Never whichever is more, and never a flat three hundred and sixty days.
@@ -303,39 +301,6 @@ N056c · Second, on currency change: foreign-currency trade credit can be switch
 N057 · Don't mix it with EXIM Bank's buyer's credit: that lends to a foreign buyer of Indian exports.
 > 1 C: trap card "import buyers' credit (lends to the Indian importer) ≠ EXIM Bank buyer's credit (lends to an overseas buyer of Indian exports)" [Leads]
 
-N057a · Trade credit ran as a five-mark case in July 2024. So, a branch case through all four checks.
-> 1 S: badge "Jul 2024: 5-mark trade credit case" · title "Branch case · four checks"
-
-N057b · An auto-parts maker in Pune, a South Bank customer, imports special steel sheets worth twelve million dollars, with a one-hundred-and-fifty-day operating cycle, plus a robotic press worth forty-five million dollars.
-> 1 S: case card "steel sheets USD 12 m · cycle 150 days · robotic press USD 45 m"
-
-N057c · A Tokyo bank offers dollar buyer's credit at a six-month benchmark of four point five per cent plus a spread of three point two, and asks South Bank for a Letter of Comfort. Another lender offers rupee trade credit at the matching G-sec yield of six point eight per cent plus two point two five, with an option to switch into dollars later.
-> 1 N: two offers "Tokyo USD: 4.50 + 3.20 · asks Letter of Comfort" | "INR: G-sec 6.80 + 2.25 · switch to USD later"
-
-N057d · Check one: from the shipment date, what is the maximum permissible tenure for the steel sheets and for the robotic press?
-> 1 S: "Check 1: maximum tenure, sheets and press?" · H: 8 s
-
-N057e · Steel sheets are raw materials, so one hundred and fifty days, the lesser of one year and the operating cycle. The press is a capital good: up to three years.
-> 1 N: "sheets: 150 days (lesser) · press: capital good, 3 years"
-
-N057f · Check two: does the forty-five-million-dollar press fit the automatic-route limit?
-> 1 S: "Check 2: USD 45 m within the limit?" · H: 5 s
-
-N057g · Yes. Outside oil and gas, airlines and shipping, the cap is fifty million dollars per import transaction.
-> 1 N: "≤ USD 50 m ✓"
-
-N057h · Check three: test the all-in-cost ceiling on both offers.
-> 1 S: "Check 3: all-in cost within the ceiling?" · H: 10 s
-
-N057i · Dollar credit: benchmark plus three hundred basis points, so the cap is seven point five per cent. Tokyo's seven point seven breaches it: not permitted. Rupee credit: G-sec plus two hundred and fifty, so nine point three. The offer at nine point zero five is within it.
-> 1 N: "USD: 4.50 + 3.00 = 7.50 cap · 7.70 ✗" · "INR: 6.80 + 2.50 = 9.30 cap · 9.05 ✓"
-
-N057j · Check four: can the Indian branch issue a Letter of Comfort, and can the rupee trade credit be converted into dollars later?
-> 1 S: "Check 4: Letter of Comfort? INR → USD switch?" · H: 6 s
-
-N057k · No to both. Letters of Undertaking and Comfort are not allowed for trade credit, only a bank guarantee. And rupee trade credit cannot be converted into foreign currency.
-> 1 N: "LoC ✗ (guarantee only) · INR → FCY ✗"
-
 N058 · Trade credit, tested. One. Raw material, a ninety-day operating cycle. The longest trade credit?
 > 1 S: card "non-capital · operating cycle 90 days" · H: 3 s
 
@@ -356,7 +321,7 @@ N061 · Three. Now, money has left India. How does the bank know the machine rea
 N062 · The bill of entry: the importer's declaration to Customs when goods land. That's the proof of import.
 > 1 C: card "bill of entry = importer's declaration to Customs (home consumption or warehousing) = evidence of import" [F24]
 
-N062a · The bill of entry as the evidence that goods actually entered India came up twice in December 2025.
+N062a · The bill of entry as the evidence that goods actually entered India came up twice in December twenty twenty-five.
 > 1 S: badge "Dec 2025 ×2: evidence of import"
 
 N062b · Don't confuse it with the bill of lading. The bill of lading is the shipping line's receipt for the goods; the bill of entry is the importer's declaration to Customs.
@@ -398,6 +363,39 @@ N069a · The bill of entry. Two, a small one. A bill of entry for eight lakh rup
 N070 · On the importer's declaration. The principle: no money out without a bill of entry to match it.
 > 1 N: "importer's declaration ✓ (≤ ₹10 lakh)" · 2 S: chapter-four parts dim to grey
 
+N057a · Before the round, a branch case: trade credit ran as a five-mark case in July twenty twenty-four. Four checks.
+> 1 S: badge "Jul 2024: 5-mark trade credit case" · title "Branch case · four checks"
+
+N057b · An auto-parts maker in Pune, a South Bank customer, imports special steel sheets worth twelve million dollars, with a one-hundred-and-fifty-day operating cycle, plus a robotic press worth forty-five million dollars.
+> 1 S: case card "steel sheets USD 12 m · cycle 150 days · robotic press USD 45 m"
+
+N057c · A Tokyo bank offers dollar buyer's credit at a six-month benchmark of four point five per cent plus a spread of three point two, and asks South Bank for a Letter of Comfort. Another lender offers rupee trade credit at the matching G-sec yield of six point eight per cent plus two point two five, with an option to switch into dollars later.
+> 1 N: two offers "Tokyo USD: 4.50 + 3.20 · asks Letter of Comfort" | "INR: G-sec 6.80 + 2.25 · switch to USD later"
+
+N057d · Check one: from the shipment date, what is the maximum permissible tenure for the steel sheets and for the robotic press?
+> 1 S: "Check 1: maximum tenure, sheets and press?" · H: 8 s
+
+N057e · Steel sheets are raw materials, so one hundred and fifty days, the lesser of one year and the operating cycle. The press is a capital good: up to three years.
+> 1 N: "sheets: 150 days (lesser) · press: capital good, 3 years"
+
+N057f · Check two: does the forty-five-million-dollar press fit the automatic-route limit?
+> 1 S: "Check 2: USD 45 m within the limit?" · H: 5 s
+
+N057g · Yes. Outside oil and gas, airlines and shipping, the cap is fifty million dollars per import transaction.
+> 1 N: "≤ USD 50 m ✓"
+
+N057h · Check three: test the all-in-cost ceiling on both offers.
+> 1 S: "Check 3: all-in cost within the ceiling?" · H: 10 s
+
+N057i · Dollar credit: benchmark plus three hundred basis points, so the cap is seven point five per cent. Tokyo's seven point seven breaches it: not permitted. Rupee credit: G-sec plus two hundred and fifty, so nine point three. The offer at nine point zero five is within it.
+> 1 N: "USD: 4.50 + 3.00 = 7.50 cap · 7.70 ✗" · "INR: 6.80 + 2.50 = 9.30 cap · 9.05 ✓"
+
+N057j · Check four: can the Indian branch issue a Letter of Comfort, and can the rupee trade credit be converted into dollars later?
+> 1 S: "Check 4: Letter of Comfort? INR → USD switch?" · H: 6 s
+
+N057k · No to both. Letters of Undertaking and Comfort are not allowed for trade credit, only a bank guarantee. And rupee trade credit cannot be converted into foreign currency.
+> 1 N: "LoC ✗ (guarantee only) · INR → FCY ✗"
+
 N070a · Before we wrap up, seven past-exam questions, fresh numbers, mixed formats.
 > 1 S: title "Past-exam round · 7 questions"
 
@@ -425,17 +423,17 @@ N070h · Four, no options, four decimals. An importer retires a forty-thousand-d
 N070i · Eighty-four point eight four six two. From the selling side, eighty-four point five five, times one point zero zero one five, times one point zero zero two. Times forty thousand: thirty-three lakh ninety-three thousand eight hundred and forty-eight rupees.
 > 1 N: keys "84.55 × 1.0015 × 1.002 = 84.8462 · × 40000 = 33,93,848"
 
-N070j · Five, short scenario. A pharma firm imports chemical raw materials on supplier's credit, with a two-hundred-and-ten-day operating cycle. What is the maximum permissible trade credit period from the date of shipment?
-> 1 S: Q5 card "raw materials · supplier's credit · cycle 210 days" · H: 6 s
+N070j · Five, short scenario. A shipbuilder imports steel plates, a non-capital good, on supplier's credit. The longest trade credit from the date of shipment?
+> 1 S: Q5 card "shipbuilder · steel plates (non-capital)" · H: 6 s
 
-N070k · Two hundred and ten days: one year or the operating cycle, whichever is less.
-> 1 N: "210 days"
+N070k · Up to three years. Shipyards and shipbuilders are the one exception to a year or the operating cycle.
+> 1 N: "shipbuilder: non-capital up to 3 years ✓" [F18]
 
-N070l · Six, no-options numerical. An airline raises a dollar buyer's credit where the six-month benchmark is four point eight five per cent. The maximum all-in cost?
-> 1 S: Q6 card "airline · USD buyer's credit · benchmark 4.85 %" · H: 6 s
+N070l · Six, no options. An airline imports engines worth one hundred and twenty million dollars on trade credit. Within the automatic route?
+> 1 S: Q6 card "airline · USD 120 m" · H: 5 s
 
-N070m · Seven point eight five per cent: benchmark plus three hundred basis points.
-> 1 N: "4.85 + 3.00 = 7.85 %"
+N070m · Yes. Oil and gas refining and marketing, airline and shipping companies may go up to one hundred and fifty million dollars per import transaction; others fifty.
+> 1 N: "≤ USD 150 m for airlines ✓" [F16]
 
 N070n · Seven, branch trap. An importer holds a forward contract at eighty-six point one zero for a sight L-C bill, and fails to pay on the bank's crystallisation day, when bill selling is eighty-six point eight and T-T selling eighty-six point six five. Which rate applies?
 > 1 S: Q7 card "forward 86.10 · bill selling 86.80 · TT selling 86.65" · H: 6 s

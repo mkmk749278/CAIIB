@@ -1,5 +1,6 @@
 # A16 · "Money out of India, by the rules" · CLASS EDITION (script c3, with cue sheet)
 
+- **pq3 (2026-12-14) LOCKED: past-question pass, batch 3** (Gemini audit + edits checked by Claude; `course/bfm/_batches/review_pastq3.md` 0 H / 11 M / 11 L fixed).
 - **Status**: **c5 locked (2026-12-12, batch 3)**: strict Gemini listen-and-adjust 7/7 → 9/9 (`gemini_edits_batch3.md`), every edit checked; content review `course/bfm/_batches/review_batch3.md` 0 H / 1 M / 2 L, fixed (N028: no LRS gift into another resident's account abroad). Previous version kept as `script_class_c4.md`. Earlier: **c4 locked**, 2026-12-06: IIBF-book check (`c4_changes.md`: N040 card wording only; voice page unchanged). **c3 locked**, 2026-11-22: re-review c2 ADOPT (0 H, 0 M, 7 L); Lows applied (ack at the end of
   `review_c2.md`). c2: every High and Medium of the three c1 reviews fixed, main Lows applied
   (`review_ack_c1.md`). c1, 2026-11-22. Standard style (`course/spec/lesson_spec.md`): one question per idea, one pause
@@ -162,9 +163,6 @@ N024a · Not companies, partnership firms, H-U-Fs — Hindu Undivided Families �
 N024b · December twenty twenty-three put it as a statement: a sole proprietorship gets its own second jar. False. Owner and proprietorship are one person in law, so one jar.
 > 1 C: past-exam tag "Dec 2023 · proprietorship's own jar? false" [F17]
 
-N024c · And an N-R-I visiting India who asks to send dollars abroad under L-R-S, from his N-R-E account? No. L-R-S is only for residents.
-> 1 C: trap card "NRI, even from NRE: no LRS · residents only" [F16]
-
 N025 · What can she send it for? Almost any current purpose: travel, studies, medical treatment, gifts, and support for relatives abroad.
 > 1 C: card "travel · studies · medical · gift or donation · relatives' maintenance · employment, emigration · business trips" [F33]
 
@@ -183,8 +181,8 @@ N028 · One gift that can't go. Her sister lives in Chennai, so she's a resident
 N028a · Now the reverse: a rupee gift from a resident to an N-R-I or P-I-O relative. That's allowed inside the donor's two lakh fifty thousand dollars, by crossed cheque or electronic transfer, and it goes to the relative's N-R-O account, never N-R-E.
 > 1 S: arrow "resident → NRI / PIO relative · rupees · crossed cheque / e-transfer → NRO ✓ (not NRE)" [F35]
 
-N028b · Relative here means the Companies Act list: spouse, parents, children, son's wife, daughter's husband, brothers and sisters, and H-U-F members. NOT-correct questions love swapping N-R-O for N-R-E.
-> 1 C: card "relative (Companies Act s. 2(77)): spouse · parents · children · son's wife · daughter's husband · siblings · HUF members" [F40] · 2 C: trap card "NRE ✗ · NRO ✓"
+N028b · Relative here means the Companies Act list: spouse, parents, children, son's wife, daughter's husband, brothers and sisters, and H-U-F members.
+> 1 C: card "relative (Companies Act s. 2(77)): spouse · parents · children · son's wife · daughter's husband · siblings · HUF members" [F40]
 
 N029 · Money I bring back frees up the limit again. Does it?
 > 1 S: a hand pours coins back into the jar · H: 3 s
@@ -206,9 +204,6 @@ N032 · The bank releases on an estimate: from the hospital, or the university. 
 
 N032b · Up to two lakh fifty thousand dollars, no estimate is needed. Above it, the estimate does the work. December twenty twenty-five asked about a resident needing three lakh fifteen thousand dollars for surgery in the U-S, on a doctor's estimate: the bank can release it all, without R-B-I.
 > 1 C: past-exam tag "Dec 2025 · USD 315,000 surgery on estimate → release, no RBI" [F36]
-
-N032c · Emigration is narrower. The bank releases what the country of emigration prescribes, and any more only for incidental expenses there, never to buy bonds, land or a business to earn immigration points.
-> 1 C: card "emigration: amount the country prescribes · excess only for incidental expenses · never to earn points" [F36]
 
 N032a · Any other purpose above the limit needs R-B-I.
 > 1 N: "other purposes above the limit: RBI approval" [F33]
@@ -260,9 +255,6 @@ N043 · And family? Each member has a jar. They can club them, add jars together
 N043a · For a capital use, like a joint account abroad, only co-owners can club.
 > 1 B: circle "only co-owners"
 
-N043b · For current uses, a family of two adults and two minor children can club four jars: four times two lakh fifty thousand, one million dollars a financial year, with the natural guardian signing for each minor.
-> 1 S: four jars "2 adults + 2 minors = 4 × 250000 = USD 1,000,000" · 2 N: "guardian signs for each minor" [F16, F29]
-
 N044 · The paperwork, tested. One. A remittance of five hundred dollars: is PAN needed?
 > 1 S: card "USD 500: PAN?" · H: 3 s
 
@@ -307,7 +299,7 @@ N052a · No PAN? The rate becomes twice the normal rate or five per cent, whiche
 N052b · And no double collection: if the tour operator has already collected on the package, the bank does not collect on that amount again.
 > 1 C: card "tour operator collected → bank does not collect again" [F48]
 
-N053 · Careful with dates. T-C-S came up in June twenty twenty-five and December twenty twenty-six, and old and new rates can both sit in the options, so answer by the year the question names. In twenty twenty-five to twenty-six, education or medical from own funds was five per cent above ten lakh. Until March twenty twenty-five, the line was seven lakh, and loan-funded education paid half a per cent above it.
+N053 · Careful with dates. T-C-S came up in June twenty twenty-five and December twenty twenty-six and old and new rates can both sit in the options. In twenty twenty-five to twenty-six, education or medical from own funds was five per cent above ten lakh. Until March twenty twenty-five, the line was seven lakh, and loan-funded education paid half a per cent above it.
 > 1 C: trap card "FY 2025-26: 5 % education / medical, 20 % other, above ₹10 lakh · to 31 Mar 2025: line ₹7 lakh (loan-funded education 0.5 %)" [F52]
 
 N053a · In that same year, twenty twenty-five to twenty-six, a tour package was five per cent up to ten lakh and twenty per cent above. From April twenty twenty-six, education or medical dropped to two per cent above ten lakh, and a tour package to a flat two per cent.
@@ -340,27 +332,6 @@ N060 · One lakh rupees. Five lakh above the line, at twenty per cent.
 N061 · Did you get three lakh? That's twenty per cent of the full fifteen. The first ten lakh is free.
 > 1 C: trap card "1500000 × 20 % = 300000 ✗ · only the part above ₹10 lakh ✓" 
 
-N061a · Now a three-step case in today's style, where you work out every figure yourself. The year is twenty twenty-six to twenty-seven. Mr Rao, a resident with PAN on file, comes to South Bank's forex branch. Dollar-rupee is eighty-four point four zero, eighty-four point five zero.
-> 1 S: case board "FY 2026-27 · Mr Rao · South Bank forex branch · USD/INR 84.40 / 84.50"
-
-N061b · Step one. In June, he sends ten thousand dollars from his savings for his daughter's tuition abroad. Which side of the counter are you on, what is the rupee value, and what is the T-C-S?
-> 1 N: "Step 1: USD 10,000 tuition, own funds" · H: 10 s
-
-N061c · Money is going out, so you sell dollars at the higher rate, eighty-four fifty. Ten thousand, times eighty-four point five: eight lakh forty-five thousand rupees. Under ten lakh, so T-C-S is nil.
-> 1 S: keys "10000 × 84.50 = 845000" · 2 N: "sell at 84.50 · under ₹10 lakh → nil ✓"
-
-N061d · Step two. In September, he sends another ten thousand dollars from savings, a gift to his brother in Singapore, at the same quote. What is the T-C-S on this gift?
-> 1 N: "Step 2: USD 10,000 gift" · H: 12 s
-
-N061e · Again eight lakh forty-five thousand. The year's total: eight forty-five thousand plus eight forty-five thousand, sixteen lakh ninety thousand. Minus ten lakh: six lakh ninety thousand above the line. A gift is an other purpose, at twenty per cent: one lakh thirty-eight thousand rupees.
-> 1 S: keys "845000 + 845000 = 1690000 − 1000000 = 690000 × 20 % = 138000" · 2 N: "₹1,38,000 ✓"
-
-N061f · Step three. In January, his daughter needs five thousand dollars more for tuition, paid from a bank education loan, and Mr Rao buys a four lakh rupee overseas tour package from a tour operator. What is the T-C-S on each?
-> 1 N: "Step 3: USD 5,000 loan-funded tuition · ₹4 lakh tour package" · H: 10 s
-
-N061g · On the loan-funded tuition, nil. On the tour package, two per cent from the first rupee: four lakh times two per cent, eight thousand rupees, collected by the tour operator.
-> 1 S: keys "400000 × 2 % = 8000" · 2 N: "loan: nil · package: ₹8,000 (tour operator) ✓"
-
 N062 · The chart, tested. One. T-C-S on fees paid from a bank education loan?
 > 1 S: card "loan-funded fees: TCS?" · H: 3 s
 
@@ -378,7 +349,28 @@ N064 · Back to our opening. Can she send all ten lakh, gift included?
 N065 · Yes, all of it. Gifts can go to anyone abroad, within her jar. And at ten lakh, no T-C-S.
 > 1 G: "all of it" ✓ · 2 S: the jar shows a thin layer; the meter at zero
 
-N065a · Before the map, a past-exam round of six, in mixed forms.
+N061a · Now a three-step case in today's style, where you work out every figure yourself. The year is twenty twenty-six to twenty-seven. Mr Rao, a resident with PAN on file, comes to South Bank's forex branch. Dollar-rupee is eighty-four point four zero, eighty-four point five zero.
+> 1 S: case board "FY 2026-27 · Mr Rao · South Bank forex branch · USD/INR 84.40 / 84.50"
+
+N061b · Step one. In June, he sends ten thousand dollars from his savings for his daughter's tuition abroad. Which side of the counter are you on, what is the rupee value, and what is the T-C-S?
+> 1 N: "Step 1: USD 10,000 tuition, own funds" · H: 10 s
+
+N061c · Money is going out, so you sell dollars at the higher rate, eighty-four fifty. Ten thousand, times eighty-four point five: eight lakh forty-five thousand rupees. Under ten lakh, so T-C-S is nil.
+> 1 S: keys "10000 × 84.50 = 845000" · 2 N: "sell at 84.50 · under ₹10 lakh → nil ✓"
+
+N061d · Step two. In September, he sends another ten thousand dollars from savings, a gift to his brother in Singapore, at the same quote. What is the T-C-S on this gift?
+> 1 N: "Step 2: USD 10,000 gift" · H: 12 s
+
+N061e · Again eight lakh forty-five thousand. The year's total: eight lakh forty-five thousand plus eight lakh forty-five thousand, sixteen lakh ninety thousand. Minus ten lakh: six lakh ninety thousand above the line. A gift is an other purpose, at twenty per cent: one lakh thirty-eight thousand rupees.
+> 1 S: keys "845000 + 845000 = 1690000 − 1000000 = 690000 × 20 % = 138000" · 2 N: "₹1,38,000 ✓"
+
+N061f · Step three. In January, his daughter needs five thousand dollars more for tuition, paid from a bank education loan, and Mr Rao buys a four lakh rupee overseas tour package from a tour operator. What is the T-C-S on each?
+> 1 N: "Step 3: USD 5,000 loan-funded tuition · ₹4 lakh tour package" · H: 10 s
+
+N061g · On the loan-funded tuition, nil. On the tour package, two per cent from the first rupee: four lakh times two per cent, eight thousand rupees, collected by the tour operator.
+> 1 S: keys "400000 × 2 % = 8000" · 2 N: "loan: nil · package: ₹8,000 (tour operator) ✓"
+
+N065a · Now the past-exam round: six, in mixed forms.
 > 1 S: past-exam round board "six questions"
 
 N065b · One, a branch scenario. An N-R-I visiting Pune asks your branch to send fifty thousand dollars from his N-R-E account to Europe under L-R-S. Allow it?

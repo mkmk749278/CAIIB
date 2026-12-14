@@ -1,5 +1,6 @@
 # A15b · "Who covers the lender?" · CLASS EDITION (script c3, with cue sheet)
 
+- **pq3 (2026-12-14) LOCKED: past-question pass, batch 3** (Gemini audit + edits checked by Claude; `course/bfm/_batches/review_pastq3.md` 0 H / 11 M / 11 L fixed).
 - **Status**: **c5 locked (2026-12-12, batch 3)**: strict Gemini listen-and-adjust 7/6 → 9/9 (`gemini_edits_batch3.md`), every edit checked; content review `course/bfm/_batches/review_batch3.md` 1 H / 0 M / 1 L, fixed (N019a: no cover on an associate buyer without a policy; Gemini's edit had said 60 %). Previous version kept as `script_class_c4.md`. Earlier: **c4 (2026-12-06, exam test v1 Q87)**: N042 claim clock corrected to "within six months of the Report of Default" (ECGC WT-PC / WT-PS pages; WT-PS cover cl. 12(c), proviso (d)); card, F40; `c4_changes.md`. Earlier **c4 locked**, 2026-12-02: IIBF-book check (`research/bfm/depth/book_check_A7.md`): old 'WTPS 90–95 %' on the ECIB trap card (S2); cue sheet only, spoken lines and voice page unchanged. **c3**, 2026-11-22: re-review c2 ADOPT (0 H, 0 M, 7 L); Lows applied (ack at the end of
   `review_c2.md`). c2: every High and Medium of the three c1 reviews fixed, most Lows applied
   (`review_ack_c1.md`). c1, 2026-11-22. Standard style (`course/spec/lesson_spec.md`): one question per idea, one pause
@@ -73,7 +74,7 @@ N008 · Her policy? Or nobody, the bank carries it alone? Keep your answer.
 > 1 S: two buttons "her policy" · "nobody: the bank alone" · H: 3 s
 
 N009 · E-C-G-C came up in four of the last seven exams. EXIM Bank drew four to five questions in one June twenty twenty-six shift, and came back in December twenty twenty-six.
-> 1 N: "asked: ECGC in 4 of the last 7 exams (2023–26) · EXIM Bank, EXIM Bank EMF, EXIM case study, 'which facility can't EXIM Bank give' Jun 2026" [Leads]
+> 1 N: "asked: ECGC in 4 of the last 7 exams (2023–26) · EXIM Bank, EXIM Bank EMF, EXIM case study, 'which facility can't EXIM Bank give' Jun 2026 · back in Dec 2026" [Leads]
 
 ## Chapter 1 · ECGC's covers for banks
 
@@ -300,14 +301,14 @@ N064 · Next, buyer's credit: a loan to one overseas buyer, so he pays our expor
 N065 · Careful. This isn't the import buyer's credit from our imports class, where an Indian importer borrows abroad. Same name, opposite direction.
 > 1 C: trap card "EXIM buyer's credit: TO a foreign buyer · import buyer's credit (A13): Indian importer borrows FROM abroad" [F54] · 2 B: circle "opposite direction"
 
-N065a · And a second pair the examiner likes to swap: buyer's credit and supplier's credit. The question is always, who gets the loan?
+N065a · And a second pair the examiner likes to swap: buyer's credit and supplier's credit. The question is always: who gives the credit, and to whom?
 > 1 B: write "buyer's credit vs supplier's credit: who gets the loan?"
 
-N065b · In buyer's credit, EXIM Bank lends to the overseas buyer, and our exporter is paid in cash. In supplier's credit, the Indian exporter, the supplier, gives the buyer time to pay, and it is the exporter who is financed for that.
-> 1 S: two arrows "buyer's credit: EXIM → overseas buyer · exporter paid in cash" | "supplier's credit: exporter gives time → exporter financed"
+N065b · In buyer's credit, EXIM Bank lends to the overseas buyer, and our exporter is paid in cash. In supplier's credit, the Indian exporter, the supplier, extends the credit himself: the overseas buyer gets time to pay, and the exporter may then raise finance from his bank or EXIM Bank against that deferred receivable.
+> 1 S: two arrows "buyer's credit: bank → overseas buyer · exporter paid in cash" | "supplier's credit: exporter gives the buyer time → may raise finance on the receivable"
 
-N065c · Both give the buyer time. The borrower changes: the buyer in buyer's credit, the Indian supplier in supplier's credit.
-> 1 C: card "both: buyer gets time · borrower: buyer (buyer's credit) · Indian supplier (supplier's credit)"
+N065c · So the credit goes to the overseas buyer either way. What changes is who extends it: a bank in buyer's credit, the supplier in supplier's credit.
+> 1 C: card "credit to: overseas buyer (both) · extended by: bank (buyer's credit) · supplier (supplier's credit)"
 
 N066 · For big projects, EXIM Bank gives buyer's credit to foreign governments, backed by the National Export Insurance Account, N-E-I-A, run by E-C-G-C.
 > 1 C: card "BC-NEIA (since Apr 2011): EXIM lends to foreign governments or government-owned entities · NEIA cover · generally ≤ 85 % of contract" [F43, F44] · H: 3 s
@@ -319,7 +320,7 @@ N068 · And for small firms with promise, a programme called Ubharte Sitaare: mo
 > 1 C: card "Ubharte Sitaare: finance + handholding · Trade Assistance Programme: credit support for risky new markets" [F57]
 
 N068c · Recalls from July twenty twenty-four name one more scheme: rupee loans to exporters for building up their vendors, called the Export Vendor Development Lending Programme. If that name comes up, the answer is EXIM Bank.
-> 1 C: card "Export Vendor Development Lending Programme (name in recalls, Jul 2024) → EXIM Bank"
+> 1 C: card "EVDLP: name in Jul 2024 recalls → EXIM Bank (not on EXIM's 2026 product page)"
 
 N068a · The Act also lets it refinance banks, give guarantees, open L-Cs, and run research on trade. Its site adds marketing advisory services for exporters.
 > 1 C: card "s. 10(2): refinance banks · guarantees · LCs · discount bills · lines of credit · JV loans · research" [F48]
@@ -330,9 +331,6 @@ N068b · And it keeps an Export Development Fund, for loans banks wouldn't ordin
 N068d · Don't mix that fund with the older Export Marketing Fund, E-M-F, which the World Bank funded and EXIM Bank ran to help exporters open markets abroad.
 > 1 C: trap card "Export Development Fund (Act) ≠ Export Marketing Fund (EMF, World Bank-funded, history)" [F50]
 
-N068e · June twenty twenty-six asked it straight: under which institution did E-M-F operate? EXIM Bank.
-> 1 C: past-exam tag "Jun 2026 · EMF → EXIM Bank"
-
 N069 · An exam favourite: which facility can't EXIM Bank give? Guarantees? Export credit insurance?
 > 1 S: two buttons "guarantees" · "export credit insurance" · H: 3 s
 
@@ -341,9 +339,6 @@ N070 · Guarantees, it gives: the Act says so. Export credit insurance, it can't
 
 N070a · And two limits in its Act. Deposits only for twelve months or more, no savings or current accounts. And no loans against its own bonds.
 > 1 C: card "deposits only ≥ 12 months (s. 12(1)(d)) · no loans against its own bonds (s. 10(4))" · 2 N: "EXIM: Finance Ministry · ECGC: Commerce" [F49, F58, F59]
-
-N070b · Expect two styles on EXIM Bank. A three-statement check on its functions, or a NOT question that slips in export credit insurance or a six-month deposit as the odd one out.
-> 1 C: card "EXIM question styles: 3-statement check · NOT question (insurance / 6-month deposit = odd one out)"
 
 N071 · EXIM Bank, tested. One. Its Act is of which year?
 > 1 S: card "EXIM Bank Act: year?" · H: 3 s
@@ -410,8 +405,8 @@ N077a · EXIM Bank. Before we map the whole class, a past-exam round of six, in 
 N077b · One. The World Bank-funded Export Marketing Fund, E-M-F: under which Indian institution did it operate?
 > 1 N: "Q1 · EMF: which institution?" · H: 5 s
 
-N077c · EXIM Bank. And it is not the same as the Export Development Fund in EXIM Bank's Act.
-> 1 N: "EXIM Bank ✓"
+N077c · EXIM Bank: June twenty twenty-six asked exactly this. And it is not the same as the Export Development Fund in EXIM Bank's Act.
+> 1 N: "EXIM Bank ✓" · 2 C: past-exam tag "Jun 2026"
 
 N077d · Two, a statement check on EXIM Bank. One: it gives lines of credit to foreign governments and institutions abroad. Two: it gives marketing advisory and trade research. Three: it sells export credit insurance policies to Indian exporters. Which hold true?
 > 1 N: "Q2 · statements 1, 2, 3" · H: 8 s
@@ -425,11 +420,11 @@ N077f · Three, a NOT question. Which is NOT true? A: E-C-G-C is under the Minis
 N077g · C. EXIM Bank takes deposits only for twelve months or more, and has no savings or current accounts.
 > 1 N: "C ✓ · deposits ≥ 12 months only"
 
-N077h · Four, spot the borrower. An Indian pump maker gives a Kenyan buyer two years to pay, on supplier's credit. Who is being financed: the Indian exporter or the Kenyan buyer?
-> 1 N: "Q4 · supplier's credit: who is financed?" · H: 6 s
+N077h · Four, spot the parties. An Indian pump maker gives a Kenyan buyer two years to pay, on supplier's credit. To whom is the credit extended, and by whom?
+> 1 N: "Q4 · supplier's credit: to whom? by whom?" · H: 6 s
 
-N077i · The Indian exporter. In supplier's credit the supplier gives the time and is financed for it; in buyer's credit the overseas buyer borrows.
-> 1 N: "Indian exporter ✓"
+N077i · To the Kenyan buyer, by the Indian supplier. In buyer's credit, a bank lends to the buyer instead. A question like this came up in December twenty twenty-five.
+> 1 N: "to: Kenyan buyer · by: Indian supplier ✓" · 2 C: past-exam tag "Dec 2025"
 
 N077j · Five, no options. South Bank holds an Individual Post-shipment cover on an exporter who has her own whole-turnover E-C-G-C policy, and the buyer is not an associate. After the claim, eight lakh rupees is recovered, with no expenses. Type E-C-G-C's share, in lakh.
 > 1 N: "Q5 · IN-PS 75 % · recovered ₹8 lakh" · H: 10 s
