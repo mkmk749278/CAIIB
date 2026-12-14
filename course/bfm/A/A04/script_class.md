@@ -133,8 +133,8 @@ N021b · By market convention, euro, pound, Australian dollar, and New Zealand d
 N021c · Pound-rupee and euro-rupee cross sums have come up in past exams again and again: December 2024, June 2025, December 2025, June 2026, and December 2026.
 > 1 C: chip "past exams: Dec 2024 → Dec 2026, every cycle"
 
-N021d · Notice how the examiner asks this now compared with earlier papers. Earlier exams gave neat two-decimal quotes with well-spaced options; recent shifts give four-decimal quotes with near-identical four-decimal options, or no options at all where you type the four-decimal rate into a box.
-> 1 S: then "2-decimal quotes, spaced options" → now "4 decimals · near-identical options · or no options"
+N021d · Notice how the examiner asks it. In December 2024 the pound-rupee bid came with four-decimal quotes and no options at all: you typed the rate. Other papers use round figures with close options. Either way, the side decides the mark.
+> 1 S: "Dec 2024: 4 decimals · no options · typed" · "others: round figures, close options"
 
 N021e · So never round either leg before you multiply. Key all four decimals into your twelve-digit calculator, multiply straight through, and round only the final cross rate to four decimal places.
 > 1 C: rule card "never round a leg · round only the final cross rate"
