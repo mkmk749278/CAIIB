@@ -14,7 +14,7 @@ videos running.
 | A04 | "Hello again, everyone. Good to see you back, calculator in hand." | "That's all for today. Practise one cross rate tonight. Until next class." |
 | A05 | "Hi, everyone. Today we look a little ahead, at rates for money that moves later." | "Thank you for staying till the end. Keep that calendar in mind, and we'll meet again soon." |
 | A06 | "Good to see you, everyone. Today, plans change, and we find out what it costs." | "That's the class. Well done on the sums today; we'll pick up the next one together." |
-| A07 | "Hello everyone, good evening, and welcome to the class." | "Okay, good night everyone, go and rest. See you in the next class." |
+| A07 | "Hello, everyone. Today, three letters on a contract decide who loses a ship's cargo." | "Good night, everyone; keep the baton and the blue line in your head." |
 | A08 | "Hi there, everyone. Today we follow the paper, not the goods." | "That's our class. Rest easy, and we'll follow the documents again next time." |
 | A09 | "Hello, everyone. Diaries open, please; today we count days." | "That's today's class. Count your days carefully; the calendar is where marks leak." |
 | A10 | "Here we are again, everyone. Today, no new rules; we use them." | "Well worked, everyone. Sleep on the case; it'll look simpler tomorrow." |
