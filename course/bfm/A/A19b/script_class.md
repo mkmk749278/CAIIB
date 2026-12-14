@@ -112,6 +112,9 @@ N030 · Your turn. Sixty lakh equity shares plus fifteen lakh compulsorily conve
 N031 · Sixty plus fifteen is seventy-five lakh. Eight over seventy-five times one hundred is ten point six seven per cent—F-D-I.
 > 1 S: keys "60 + 15 = 75 · 8 ÷ 75 × 100 = 10.67 %" · 2 N: "10.67% ≥ 10% → FDI ✓" [F6, F7]
 
+N031a · Recent papers ask this with no options: you type the percentage yourself. So build the fully diluted base first. The classic slip is dividing by today's equity shares alone and forgetting the convertibles or warrants.
+> 1 C: trap card 'Base = equity + all convertibles/warrants (fully diluted) · not equity alone' [F7, F8]
+
 N032 · Once an investment is F-D-I, it stays F-D-I forever, even if it later drops below ten per cent.
 > 1 C: card "Once FDI, always FDI · cannot hold both FDI and FPI in same company" [F8]
 
@@ -195,6 +198,9 @@ N057 · N-R-I and O-C-I non-repatriation investments under Schedule Four have no
 N058 · Institutions: F-P-Is under SEBI's twenty nineteen regulations—not twenty fourteen—and Foreign Venture Capital Investors, F-V-C-Is, under SEBI's two thousand rules.
 > 1 C: card "FPI: SEBI 2019 (Cat I/II; SWAGAT-FI Jun 2026) · FVCI: 10 sectors + any startup; mutual pricing" [F26, F27]
 
+N058a · One June twenty twenty-three question asked what horizon F-P-Is may invest for. The expected answer was both short term and long term: portfolio money is not limited to quick trades.
+> 1 N: 'Asked Jun 2023: FPI horizon = short and long term'
+
 N059 · F-V-C-Is invest in ten specified sectors, startups in any sector, and Category-One A-I-Fs, at mutually agreed prices.
 > 1 N: "FVCI: 10 sectors + startups (any sector) + Cat-I AIF · exempt from NDI pricing" [F27]
 
@@ -219,11 +225,23 @@ N065 · From February twenty twenty-six, startup turnover doubled to two hundred
 N066 · Downstream investment is when a foreign-invested Indian entity invests in another Indian entity.
 > 1 C: card "Downstream (r. 23): Indirect FI if investor is FOCC (>50% foreign owned or controlled)" [F32] · 2 M: "Startup & downstream"
 
+N066a · Downstream investment came up in June twenty twenty-three and again in June twenty twenty-six. Keep the direction straight, because options love to flip it: the money goes out from an Indian entity that has foreign investment, into another Indian entity.
+> 1 N: 'Asked: Jun 2023, Jun 2026' · 2 S: arrow 'Foreign-invested Indian entity → another Indian entity' [F33]
+
 N067 · If foreign owned or controlled, that stake is indirect foreign investment—no domestic borrowings allowed.
 > 1 N: "FOCC downstream: overseas funds or internal accruals only (no domestic loans)" [F32]
 
+N067a · "Owned" means more than fifty per cent of the equity, or for an L-L-P more than fifty per cent of the capital with a majority profit share. "Controlled" means the right to appoint a majority of directors, or to control management or policy.
+> 1 N: 'Owned: > 50% equity (LLP: > 50% capital + majority profit) · Controlled: appoint majority directors / control policy' [F33]
+
+N067b · The same rule applies when an Investment Vehicle's sponsor or manager is foreign owned or controlled. The idea behind it: what cannot be done directly shall not be done indirectly. So downstream investment meets the sector's route, cap and pricing, and Schedule Four non-repatriation money from N-R-Is and O-C-Is stays outside it.
+> 1 N: 'IV sponsor/manager FOCC → same rule · not directly = not indirectly · Sch IV NRI/OCI excluded' [F33, F26]
+
 N068 · Bank shares acquired through loan restructuring or defaults are exempt; only strategic subsidiaries or joint ventures count.
 > 1 N: "Bank CDR/default shares = exempt; strategic subs/JVs = counted" [F32]
+
+N068a · Older papers asked a one-line definition here. Newer ones give three statements with one wrong detail planted, so read each statement against the rule, word by word.
+> 1 N: 'Then: one-line definition → Now: 3 statements, one wrong detail'
 
 N069 · Also note foreign technology collaboration: it means foreign technology transfer, including franchise, trademark, brand-name, or management-contract licensing.
 > 1 C: card "Foreign technology collaboration = franchise, trademark, brand name, management contract" [F33]
@@ -274,6 +292,9 @@ N083 · Only a D-P-I-I-T startup, for at least twenty-five lakh single tranche, 
 
 N084 · Thirty lakh clears the twenty-five lakh floor—and remember, Pakistan and Bangladesh investors are barred from convertible notes.
 > 1 S: Sahyadri card "₹30L ≥ ₹25L ✓" [F39]
+
+N084a · Papers also plant an old figure next to the new one. For convertible notes, the old tenor was five years; since April twenty twenty-two it is ten. Anchor to the current figure.
+> 1 C: trap card 'Convertible note tenor: OLD 5 yrs → 10 yrs since Apr 2022' [F40]
 
 N085 · Four other issue modes: bonus, rights, employee stock options, and equity swaps.
 > 1 C: card "Other modes: Bonus · Rights · ESOP/Sweat/SBEB · Equity swaps" [F40, F41, F42]
@@ -361,6 +382,66 @@ N111 · Mixed check. A land-border investor buys fifteen per cent of a listed co
 
 N112 · Fifteen per cent is F-D-I under Government route; warrants need twenty-five per cent upfront, balance in eighteen months.
 > 1 N: "Mixed check: FDI + Govt route (PN3) + warrants 25% upfront / 18 months ✓" [F6, F19, F36]
+
+N112a · Before the round, one branch case in today's style, four steps. Deccan Mobility Limited is a listed auto-parts company in a one-hundred-per-cent automatic sector. It has forty lakh equity shares and ten lakh compulsorily convertible debentures, converting one for one.
+> 1 S: case card 'Deccan Mobility (listed, 100% automatic) · 40L equity + 10L CCDs 1:1 (illustrative)'
+
+N112b · Step one. Orchid Global Fund, a Mauritius F-P-I, holds four point five lakh shares and buys one lakh more on the exchange. On a fully diluted basis, what is its holding, and is it still F-P-I?
+> 1 S: 'Step 1 · Orchid FPI 4.5L + 1L = 5.5L shares · % diluted?' · H: 10 s
+
+N112c · Forty plus ten is fifty lakh. Five point five divided by fifty times one hundred is eleven per cent. Ten per cent or more, so it has crossed into F-D-I territory.
+> 1 S: keys '40 + 10 = 50 · 5.5 ÷ 50 × 100 = 11 %' · 2 N: '11% ≥ 10% → FDI territory' [F7, F8]
+
+N112d · Step two. Orchid never took Deccan Mobility's concurrence before the trade. Can it now reclassify the whole eleven per cent as F-D-I within the five-trading-day window?
+> 1 S: 'Step 2 · no prior concurrence · reclassify?' · H: 8 s
+
+N112e · No. Under R-B-I's November twenty twenty-four framework, the investee's concurrence, and Government approval where needed, must come before the ten per cent line is crossed. Without them, Orchid must sell the excess within five trading days of settlement.
+> 1 C: trap card 'Concurrence (+ Govt approval) BEFORE 10% · else divest in 5 trading days' [F11, F12]
+
+N112f · Step three. Deccan Mobility issues four lakh share warrants to a U-K investor at two hundred rupees each. How much must reach the company upfront, and by when must the rest arrive?
+> 1 S: 'Step 3 · 4L warrants × ₹200 · upfront?' · H: 10 s
+
+N112g · Four lakh times two hundred is eight crore rupees. Twenty-five per cent of that, two crore, upfront; the other six crore within eighteen months.
+> 1 S: keys '4 × 200 = 800 lakh = ₹8 cr · 8 × 25 % = ₹2 cr' · 2 N: 'Balance ₹6 cr within 18 months' [F37]
+
+N112h · Step four. Years later Deccan Mobility is fifty-five per cent foreign owned, and asks South Bank for a ten crore term loan to put into a new Indian subsidiary. Can the branch lend for that?
+> 1 S: 'Step 4 · 55% foreign owned · ₹10 cr South Bank loan for subsidiary?' · H: 8 s
+
+N112i · No. A foreign-owned company's investment in the subsidiary is indirect foreign investment, and that must come from overseas funds or internal accruals, never a domestic loan.
+> 1 N: 'FOCC downstream: overseas funds / internal accruals · domestic loan ✗' [F33]
+
+N112j · Now the past-exam round: five questions in today's forms.
+> 1 S: 'Past-exam round · 5 questions'
+
+N112k · Question one. Three statements on downstream investment. One: it is investment by an Indian entity that has foreign investment into another Indian entity. Two: if the investing entity is more than fifty per cent foreign owned, or foreign controlled, the stake is indirect foreign investment. Three: a foreign-owned Indian company may fund it with a domestic bank loan. Which are correct?
+> 1 S: Q1 statements '1 FI entity → Indian entity · 2 > 50% FOCC = indirect FI · 3 domestic bank loan OK' · H: 10 s
+
+N112l · One and two only. Statement three is the planted error.
+> 1 N: '1 and 2 ✓ · 3 ✗' [F33]
+
+N112m · Question two, the negative form. Which is NOT an equity instrument under the N-D-I Rules: partly paid equity shares, compulsorily convertible debentures, share warrants, or optionally convertible preference shares?
+> 1 S: Q2 'NOT equity: partly paid · CCDs · warrants · OCPS' · H: 8 s
+
+N112n · Optionally convertible preference shares. Anything optionally or partly convertible is a debt instrument.
+> 1 N: 'OCPS ✗ (optionally/partly convertible = debt)' [F4, F35]
+
+N112o · Question three. An N-R-I in Dubai wants to join a State-authorised chit fund in Kerala on a non-repatriation basis. A Bangladesh citizen wants to put forty lakh rupees into a startup's convertible note. Which one is allowed?
+> 1 S: Q3 'NRI → Kerala chit fund (non-rep) · Bangladesh citizen → ₹40L convertible note' · H: 8 s
+
+N112p · Only the N-R-I's chit fund. Chit funds are closed to F-D-I, but N-R-Is and O-C-Is may subscribe on a non-repatriation basis. Bangladesh and Pakistan investors are barred from convertible notes, whatever the amount.
+> 1 N: 'NRI chit fund ✓ (non-rep) · Bangladesh/Pakistan convertible notes ✗' [F47, F22, F40]
+
+N112q · Question four. A Singapore F-P-I wants to know: does a holding of nine point nine per cent of a listed company's diluted capital make it an F-D-I investor?
+> 1 S: Q4 'FPI at 9.9% diluted · FDI?' · H: 6 s
+
+N112r · No. Below ten per cent it stays portfolio investment. Ten per cent or more is the line.
+> 1 N: 'No: < 10% = FPI · ≥ 10% = FDI' [F7]
+
+N112s · Question five, three statements. One: since June twenty twenty-six, any individual non-resident may buy listed shares on a repatriation basis, below ten per cent each and twenty-four per cent in all. Two: the regular startup turnover cap is one hundred crore rupees. Three: insurance companies allow one hundred per cent foreign investment under the automatic route. Which are correct?
+> 1 S: Q5 statements '1 any PROI <10%/24% (Jun 2026) · 2 startup cap ₹100 cr · 3 insurance 100% automatic' · H: 10 s
+
+N112t · One and three. One hundred crore is the old cap; since February twenty twenty-six it is two hundred crore.
+> 1 N: '1 and 3 ✓ · startup cap ₹200 cr since Feb 2026' [F25, F32, F16]
 
 N113 · Now recall the four branches from memory: concepts, who and into what, instruments, and prohibited sectors.
 > 1 S: blank equity-lane mind map (4 empty branches) · H: 6 s
