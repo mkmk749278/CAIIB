@@ -172,6 +172,20 @@ video gave, form); `_facts.md` = our fact sheet (the checked rules and figures f
   no emojis, no "Haha". Do not repeat the same past-exam sentence shape in every lesson: vary it.
 - Keep every quiz answer correct; never give an answer away before its pause; keep counts right.
 - Numbers in spoken lines as a person says them; calculator keys in words where the student must press them.
+- **Stay inside the lesson** (learned in batch 1): a row whose topic another lesson teaches (see the catalogue line in
+  the row's `note`, or the lesson titles) is **not** taught here. Mark it `MISMAPPED → <lesson id>` in the audit and add
+  no line for it, not even a "signpost" or a "quick bridge". Batch 1 lost a third of its edits this way (travel cash
+  limits, options, futures and cross rates pasted into counter-rate lessons).
+- **Round questions are new**: never reuse a worked example's numbers or scenario in the past-exam round; change the
+  figures and the situation. A round of 6 good questions beats 8 with repeats.
+- **Check the side of the counter** in every sum (who buys, who sells, which rung, which leg). A video's claimed answer
+  can be on the wrong side (batch 1: a "rebooking" sum priced an exporter's sale on the selling side); if the row's
+  answer is wrong, teach the right one and say so under "Facts to check".
+- Years in digits ("June 2025"), not words; a mention says "has come up in past exams" in varied words, never
+  "was tested" or "IIBF asked"; at most 4 mentions in a lesson.
+- Stock phrases the course's lint refuses: "calculator ready / out / handy", "pause check", "see you in the next class",
+  "let's put everything together". Write the transition in words that belong to this lesson.
+- Line ids: at most 20 new lines after any one line; start the case and the round after different lines.
 
 ## Edit format (exactly this, inside one fenced block marked edits)
 ```edits
