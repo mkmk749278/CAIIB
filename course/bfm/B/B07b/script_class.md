@@ -2,6 +2,11 @@
 
 - **c1 (2026-12-14)**: first full script, written by Claude from the fact sheet, with the past-question pass built in
   (four past-exam mentions, a case just before the round, a past-exam round of eight). Module B batch 6.
+- **LOCKED c1.1 (2026-12-14)**: `_batches/review_B6.md` (0 H / 5 M / 9 L) fixed: M1 business-line mapping (N039a–b:
+  project finance → commercial banking, escrow → agency, unmappable → highest charge); M2 charge = component × loss
+  multiplier, multiplier 1 when losses equal the component (N051–N051a); M3 "gross of" vs "excludes provisions"
+  wording trap (N016a); M4 round Q1, Q2, Q3, Q6 replaced; M5 round opener and goodbye; L1, L2, L5, L6, L7 applied (L4
+  RBI's 2011 AMA ₹50,000 threshold → freeze; L9 B12 overlap → STATUS).
 
 - **Syllabus**: B3.10; B6.4 (quantification; management is B12); D2.2 (operational part and the CRAR). **Facts**:
   `research/bfm/facts/B3.10-B6.4-D2.2_B07b.md`; rows cited as [F12]. B05 / B07 facts as [B05 F#] / [B07 F#].
@@ -16,10 +21,9 @@
 - **Calculator**: the IIBF-allowed basic calculator (+ − × ÷ % √). Key presses spoken and shown, one operation at a time.
 - **Holds**: as "H: n s". Pause questions at least 3 s; calculator tries 15–30 s; chapter ends 1 s.
 - **Say it right**: numbers in words; acronyms hyphenated here (say_it_right writes them plain).
-- **Greeting and goodbye** (checked against `course/bfm/greetings.md`): "Evening, everyone. Today's risk has no
-  market price and no borrower: just people, systems, and now and then a flood." / "That's all three jars poured into
-  one, and the ratios read off it. Take a short walk, and next class we work a full capital case the way the paper sets
-  it."
+- **Greeting and goodbye** (checked against `course/bfm/greetings.md`): "Settle in, everyone. Today's risk has no market
+  price and no borrower: just people, systems, and now and then a flood." / "Three jars, one ratio ruler, and a bank
+  that just missed its buffer by fifty crore. Bring that bank with you; next time it sits a full exam paper."
 - **Picture**: three jars labelled "credit · market · operational", the third empty at the start; a profit and loss
   statement with lines that slide in and out of a "gross income" box; a three-year bar chart with a red negative bar
   struck out; eight business-line tiles with beta tags; a staircase of three slabs for the new approach; the capital
@@ -34,7 +38,7 @@
 
 ## Warm-up
 
-N001 · Evening, everyone. Today's risk has no market price and no borrower: just people, systems, and now and then a flood.
+N001 · Settle in, everyone. Today's risk has no market price and no borrower: just people, systems, and now and then a flood.
 > 1 S: notebook page opens; the rule-version card · 2 S: three jars "credit · market · operational", the third empty · 3 N: "Module B · class 9"
 
 N002 · Your three numbers from last class: three hundred, three hundred and sixty, four hundred and twenty crore of gross income. The average?
@@ -84,6 +88,9 @@ N015 · Add back: one hundred and twenty plus ninety, two hundred and ten; plus 
 N016 · Notice the bonds. Held to maturity is the banking book, so that profit goes out. A profit from bonds held for trading would stay in. Which items to take out of gross income was asked in December twenty twenty-six.
 > 1 C: trap card "banking-book sale profit → out · trading-book (H-F-T) profit → stays in" [F4] · 2 C: past-exam tag "Dec 2026 · gross income: what is excluded"
 
+N016a · Watch the wording in the options. "Gross of provisions" means provisions were never taken off; they stay added back. Some options say gross income "excludes provisions and operating expenses" in that same sense: nothing deducted for them. What is truly taken out is the one-off list.
+> 1 C: trap card "gross OF provisions and operating expenses = not deducted ✓ · the one-offs = taken out ✓ · 'net of provisions' ✗" [F4]
+
 N017 · So, a fine paid to a regulator: inside operational risk or not?
 > 1 S: question card "fine paid to a regulator?" · H: 3 s
 
@@ -113,7 +120,7 @@ N024 · Three sixty times fifteen percent: fifty-four crore. And as with market 
 N025 · Now a year that went wrong. Gross income four hundred, then minus forty, then five hundred. What happens to the bad year?
 > 1 S: a bar chart "400 · −40 · 500", the middle bar red · H: 4 s
 
-N026 · It's thrown out, from the top and the bottom. Only positive years count, and you divide by the number of positive years. Here, two.
+N026 · It's thrown out: out of the total and out of the count. Only positive years count, and you divide by the number of positive years. Here, two.
 > 1 S: the red bar struck out · 2 C: rule card "negative or zero years: out of the sum and out of the count" [F3]
 
 N027 · So fifteen percent of four hundred, sixty. Fifteen percent of five hundred, seventy-five. Sixty plus seventy-five, a hundred and thirty-five, divided by two: sixty-seven point five crore.
@@ -157,13 +164,19 @@ N038 · Two at fifteen: commercial banking and agency services.
 N039 · And three at twelve: retail banking, asset management and retail brokerage. Many small, steady accounts.
 > 1 S: three tiles tagged "12 %": "retail banking · asset management · retail brokerage" [F8] · 2 C: card "18: corporate finance, trading, payments · 15: commercial, agency · 12: retail banking, asset management, retail brokerage"
 
+N039a · What sits in each line? Corporate finance is deal work: mergers, underwriting, public issues. Commercial banking is lending to businesses, and that includes project finance, trade finance, factoring and guarantees. Agency services is acting for a customer: custody, escrow accounts, paying agent for a company's bonds.
+> 1 C: card "corporate finance: M&A, underwriting, IPOs · commercial banking: project finance, trade finance, factoring, leasing, guarantees · agency services: custody, escrow, issuer and paying agents · payment and settlement: funds transfer, clearing" [F8a] · 2 C: trap card "project finance → corporate finance ✗ → commercial banking ✓ (15 %)"
+
+N039b · And an activity that fits nowhere goes to the line with the highest charge. Basel won't let a bank park it somewhere cheap.
+> 1 C: card "can't be mapped → the line giving the highest charge" [F8a]
+
 N040 · Try one year. Retail banking gross income five hundred crore, commercial banking four hundred, trading and sales one hundred. That year's charge?
 > 1 S: try card "retail 500 · commercial 400 · trading 100 · that year's charge?" · H: 25 s
 
 N041 · Retail: five hundred times twelve percent, sixty. Commercial: four hundred times fifteen percent, sixty. Trading: a hundred times eighteen percent, eighteen. Together, a hundred and thirty-eight crore for that year. The charge itself is the average of three such years.
 > 1 S: the calculator "500 × 12 % = 60 · 400 × 15 % = 60 · 100 × 18 % = 18 · 60 + 60 = 120 · 120 + 18 = 138" · 2 S: answer box "₹138 cr that year · charge = 3-year average" [F8, F9]
 
-N042 · One rule differs from B-I-A. Inside a year, a loss in one line can offset profits in others. And if a whole year's total comes out negative, that year counts as zero, but it still stays in the three.
+N042 · One rule differs from B-I-A. Inside a year, a line with negative income gives a negative charge, and that can offset the other lines' charges in full. And if a whole year's total comes out negative, that year counts as zero, but it still stays in the three.
 > 1 C: card "T-S-A: lines offset within a year · negative year total → zero, still ÷ 3" [F9]
 
 N043 · Payment and settlement against agency services: how far apart are their betas? That gap was asked in December twenty twenty-five.
@@ -172,8 +185,11 @@ N043 · Payment and settlement against agency services: how far apart are their 
 N044 · Eighteen against fifteen: three percentage points.
 > 1 S: answer "18 % − 15 % = 3 points" [F8]
 
-N045 · The third Basel Two method is the Advanced Measurement Approach, A-M-A. The bank builds its own model from its own loss history, and uses it only with the supervisor's approval. It must hold up at ninety-nine point nine percent confidence over one year, and insurance can cut the charge by up to twenty percent. Lesson B-twelve picks this up with the loss data itself.
-> 1 C: card "A-M-A: own internal model · supervisor's approval · 99.9 % over one year · internal and external data, scenarios, control factors · 5 years of loss data · insurance up to 20 %" [F10] · 2 N: "loss events and their management → B12"
+N045 · The third Basel Two method is the Advanced Measurement Approach, A-M-A. The bank builds its own model from its own loss history, and uses it only with the supervisor's approval.
+> 1 C: card "A-M-A: own internal model · supervisor's approval" [F10]
+
+N045a · The model must hold up at ninety-nine point nine percent confidence over one year. And insurance can cut the charge by up to twenty percent. Lesson B-twelve picks this up with the loss data itself.
+> 1 C: card "A-M-A: 99.9 % over one year · internal and external data, scenarios, control factors · 5 years of loss data · insurance up to 20 %" [F10] · 2 N: "loss events and their management → B12"
 
 N046 · Now the one coming. From April twenty twenty-seven, R-B-I replaces B-I-A with Basel Three's new standardised approach, with no trial period alongside. It applies to commercial banks, but not small finance banks, local area banks, payments banks or regional rural banks.
 > 1 C: card "issued, coming 1 Apr 2027: Basel III standardised approach replaces B-I-A · no parallel run · not for SFBs, LABs, payments banks, RRBs" [F12]
@@ -190,8 +206,11 @@ N049 · A bank with a business indicator of ten thousand crore. Its business ind
 N050 · Eight thousand times twelve percent, nine hundred and sixty. The next two thousand times fifteen percent, three hundred. Together, one thousand two hundred and sixty crore. Like income tax, only the part above each line pays the higher rate.
 > 1 S: the calculator "8000 × 12 % = 960 · 10000 − 8000 = 2000 · 2000 × 15 % = 300 · 960 + 300 = 1260" · 2 S: answer box "₹1,260 cr" [F15] · 3 C: trap card "whole ₹10,000 cr × 15 % ✗"
 
-N051 · Then the bank's own losses step in, through an internal loss multiplier. A bank with heavy past losses pays more; a clean one, less. Banks in the first slab, and banks without five years of good loss data, just hold the component. The charge then goes times twelve point five, as before.
-> 1 C: card "internal loss multiplier: from 10 years of losses (loss component = 15 × average annual loss) · slab 1, or < 5 years of data → charge = the component · × 12.5" [F16, F17]
+N051 · Then the bank's own losses step in. The charge is the component times an internal loss multiplier. The multiplier comes from ten years of the bank's losses: if its loss figure equals the component, the multiplier is one; heavier losses push it above one, a clean record below.
+> 1 C: formula card "charge = business indicator component × internal loss multiplier · loss component = 15 × average annual loss, net of recoveries, 10 years · losses = component → multiplier 1 · smallest loss recorded ₹1 lakh" [F13, F16, F17]
+
+N051a · Banks in the first slab, and bigger banks without five years of good loss data, just hold the component. The charge then goes times twelve point five, as before.
+> 1 C: card "slab 1, or < 5 years of data → charge = the component · × 12.5" [F17]
 
 N052 · For exams on rules up to December twenty twenty-six: B-I-A, fifteen percent.
 > 1 C: trap card "new approach as today's ✗ · today: B-I-A 15 %" [F12]
@@ -263,7 +282,7 @@ N072 · Common equity: seven fifty over ten thousand, seven and a half percent. 
 N073 · Step three. Does the bank meet the minimums, and the buffer? If not, by how much?
 > 1 S: step card "3 · minimums? buffer? shortfall?" · H: 20 s
 
-N074 · The minimums, yes: seven and a half is above five and a half, nine above seven, eleven above nine. With the buffer, no: each ratio is half a percent short. Half a percent of ten thousand crore: fifty crore of common equity needed.
+N074 · The minimums, yes: seven and a half is above five and a half, nine above seven, eleven above nine. With the buffer, no: each ratio is half a percent short. Half a percent of ten thousand crore: fifty crore of common equity needed. All three gaps are the same here because the A-T 1 and Tier Two sit exactly at what counts; when the gaps differ, the largest one decides, and next class shows it.
 > 1 S: the ruler "7.5 vs 8 · 9 vs 9.5 · 11 vs 11.5" · 2 S: the calculator "10000 × 0.5 % = 50" · 3 S: answer box "minimums met · buffer short by 0.5 % · ₹50 cr of C-E-T 1" [F18, F19]
 
 N075 · Two traps in that case. Reading eleven percent as "comfortably above nine" and stopping there. And trying to fill the buffer gap with Tier Two; it has to be common equity.
@@ -271,26 +290,26 @@ N075 · Two traps in that case. Reading eleven percent as "comfortably above nin
 
 ## Past-exam round
 
-N076 · Eight to finish, built the way the paper builds them. Write each answer down first. One. Reputational risk: part of operational risk?
-> 1 C: practice card "Past-exam round · 8" · 2 S: Q1 · H: 3 s
+N076 · The paper has asked about this risk from every side. Eight of its favourite angles; answers on paper before I give mine. One. Gross income over three years: two hundred crore, zero, and three hundred. The B-I-A charge?
+> 1 C: practice card "Past-exam round · 8" · 2 S: Q1 "200 · 0 · 300" · H: 15 s
 
-N077 · No: reputational and strategic risk are left out. Two. Average gross income two hundred crore, operational charge thirty crore. The alpha?
-> 1 S: ✓ Q1 "no" · 2 S: Q2 · H: 8 s
+N077 · Thirty-seven and a half crore: two hundred plus three hundred, five hundred, over the two good years, two hundred and fifty, times fifteen percent. Two. Under T-S-A, commercial banking gross income two hundred and forty crore. That line's charge?
+> 1 S: ✓ Q1 "200 + 300 = 500 · 500 ÷ 2 = 250 · 250 × 15 % = 37.5" · 2 S: Q2 · H: 8 s
 
-N078 · Fifteen percent: thirty over two hundred. Three. Under T-S-A, the beta for retail brokerage?
-> 1 S: ✓ Q2 "30 ÷ 200 = 0.15" · 2 S: Q3 · H: 3 s
+N078 · Thirty-six crore: fifteen percent of it. Three. A bank finances a power project. Which business line, and its beta?
+> 1 S: ✓ Q2 "240 × 15 % = 36" · 2 S: Q3 · H: 4 s
 
-N079 · Twelve percent. Four. How many business lines does T-S-A use?
-> 1 S: ✓ Q3 "12 %" · 2 S: Q4 · H: 3 s
+N079 · Commercial banking, fifteen percent; project finance is lending. Four. How many business lines does T-S-A use?
+> 1 S: ✓ Q3 "commercial banking · 15 %" · 2 S: Q4 · H: 3 s
 
 N080 · Eight. Five. Under A-M-A, the confidence level the model must meet?
 > 1 S: ✓ Q4 "8" · 2 S: Q5 · H: 3 s
 
-N081 · Ninety-nine point nine percent, over one year. Six. A bank sells bonds held for trading at a profit. Does that profit stay in gross income?
+N081 · Ninety-nine point nine percent, over one year. Six. An insurance claim the bank received after a branch fire: in gross income?
 > 1 S: ✓ Q5 "99.9 %" · 2 S: Q6 · H: 4 s
 
-N082 · Yes. Only banking-book sale profits come out. Seven. Under T-S-A, one year's total across all lines is negative. How does that year count in the average?
-> 1 S: ✓ Q6 "yes, stays in" · 2 S: Q7 · H: 4 s
+N082 · No, insurance claims come out. Seven. Under T-S-A, one year's total across all lines is negative. How does that year count in the average?
+> 1 S: ✓ Q6 "no, taken out" · 2 S: Q7 · H: 4 s
 
 N083 · As zero, and it still stays in the three years. Eight. From April twenty twenty-seven, what replaces B-I-A in India?
 > 1 S: ✓ Q7 "zero, still ÷ 3" · 2 S: Q8 · H: 3 s
@@ -326,5 +345,5 @@ N091 · Homework. Take today's year-end bank: capital of eleven hundred crore on
 N092 · Coming up: one bank's figures on a single page, five questions in a row, and every trap from these last four classes.
 > 1 S: a case sheet with five question boxes
 
-N093 · That's all three jars poured into one, and the ratios read off it. Take a short walk, and next class we work a full capital case the way the paper sets it.
+N093 · Three jars, one ratio ruler, and a bank that just missed its buffer by fifty crore. Bring that bank with you; next time it sits a full exam paper.
 > 1 N: "that's our class" · 2 S: the page closes; map B with branches 1, 2, 3, 4 and 5 lit

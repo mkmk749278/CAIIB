@@ -15,7 +15,7 @@ voice page. This session edits only `course/bfm/B/**`, `research/bfm/facts/B*`, 
 | B05 | done (`B3.13-B3.16-D2.1-D2.2_B05.md`, F1–F42) | **c1.1 LOCKED (2026-12-14)** | `_batches/review_B3.md` fixed | `B05/voice_page_class.html` (3 parts) | #217 |
 | B06 | done (`B2.4-B3.7-B3.8-B5.7-D2.2_B06.md`, F1–F33) | **c1.1 LOCKED (2026-12-14)** | `_batches/review_B4.md` fixed | `B06/voice_page_class.html` (3 parts) | #218 |
 | B07 | done (`B3.9-D2.2_B07.md`, F1–F34) | **c1.1 LOCKED (2026-12-14)** | `_batches/review_B5.md` fixed | `B07/voice_page_class.html` (2 parts) | #219 |
-| B07b | done (`B3.10-B6.4-D2.2_B07b.md`, F1–F19) | c1 written (2026-12-14) | review pending | `B07b/voice_page_class.html` (2 parts) | |
+| B07b | done (`B3.10-B6.4-D2.2_B07b.md`, F1–F19, F8a) | **c1.1 LOCKED (2026-12-14)** | `_batches/review_B6.md` fixed | `B07b/voice_page_class.html` (2 parts) | #220 |
 | B08 | | | | | |
 | B09 | | | | | |
 | B09b | | | | | |
@@ -60,6 +60,9 @@ pulled yet.
   (`course/bfm/B/B03/check_b03.py`) instead of `tools/check/`; move it there if the Module A session prefers.
 
 ## Notes for other Module B lessons
+- B12 (draft, at its review): B07b now teaches BIA 15 %, TSA's eight lines and betas, AMA (99.9 %, insurance 20 %) and the
+  Basel III SA (slabs, ILM) in full. B12 should recall them in one line and keep its own job (event types, KRIs, BCP).
+- B08: its warm-up answers B07b's homework: ₹1,100 cr on R-W-A ₹12,500 cr = 8.8 %, below 9 %.
 - B10: its homework must be the Z-score set B11's warm-up checks: X1 0.05 · X2 0.10 · X3 0.05 · X4 0.50 · X5 0.90 (Z = 1.565, distress).
 
 ## Fact-freeze items (January 2027)

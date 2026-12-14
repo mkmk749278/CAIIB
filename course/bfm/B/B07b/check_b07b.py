@@ -22,6 +22,7 @@ eq("total RWA try", 5000 + 12.5 * (20 + 40), 5750); eq("alt", 5000 + 12.5 * 20 +
 rwa = 8750 + 12.5 * (40 + 60); eq("case RWA", rwa, 10000)
 eq("CET1", 750 / rwa, 0.075); eq("T1", 900 / rwa, 0.09); eq("total", 1100 / rwa, 0.11)
 eq("shortfall", (0.08 - 0.075) * rwa, 50); eq("shortfall T1", (0.095 - 0.09) * rwa, 50); eq("shortfall tot", (0.115 - 0.11) * rwa, 50)
-eq("Q2 alpha", 30 / 200, 0.15)
+eq("Q1 zero year", bia([200, 0, 300]), 37.5); eq("Q1 alt", (200 + 300) / 2 * .15, 37.5)
+eq("Q2 commercial", 240 * .15, 36)
 eq("HW", 1100 / (10000 * 1.25), 0.088)
 print("ALL CHECKS PASSED" if ok else "FAILURES"); raise SystemExit(0 if ok else 1)
