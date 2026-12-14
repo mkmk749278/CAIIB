@@ -1,5 +1,6 @@
 # C02 · "The money-market ladder" · CLASS EDITION (script c4, with cue sheet)
 * Status: **c4 locked (2026-12-13, batch 6)**: strict Gemini listen-and-adjust 7/8 → 9/9 (`gemini_edits_batch6.md`), every edit checked; content review `course/bfm/_batches/review_batch6.md` 0 H / 1 M, fixed (N049 participants vs excluded). Previous version kept as `script_class_c3.md`. Earlier: **c3 locked**, 2026-12-06: re-review `review_c2.md` ADOPT WITH FIXES (0 H, 2 M, 3 L), all applied (warm-up answers the C01b homework; numericals date; map; headers); no further round. **c2**, 2026-12-06: review `review_c1.md` ADOPT WITH FIXES (2 H, 6 M, 9 L) applied: Chapter 1 rewritten to the RBI (Call, Notice and Term Money Markets) Directions, 2026 (30 Nov 2026); bill rediscounting re-based on Credit Facilities Directions para 154; re-review c2 pending. Earlier: **c1 GEMINI DRAFT, gate PASS (after Gemini cut it from about 3,300 words), full review pending** (owner, 2026-11-24: "save as drafts, check later"). Not locked: do not voice until reviewed.
+- **pq6 (2026-12-14) LOCKED: past-question pass, batch 6** (Gemini audit + edits checked by Claude; `course/bfm/_batches/review_pastq6.md` 1 H / 5 M / 9 L fixed).
 * Plan: course/bfm/C/plans_C.md §C02 (v4 split: C02 = C2.2 money-market instruments; C02b = C4.2 LAF corridor & C2.4 domestic vs global; C03 = T-Bill/CMB auctions & yield sums; v3 additions: CP/CD fine print, call-money prudential limits, repo fine print, OMO line, bill rediscounting).
 * Syllabus: C2.2 (Money market products: Call, Notice, Term Money; Market Repo & TREPS; Commercial Paper; Certificate of Deposit; Bill Rediscounting Scheme; OMO link).
 * Facts: C02_fact_sheet, rows cited as [F1]–[F45]. Sums: C02_numericals. Practice: C02_practice.
@@ -74,7 +75,7 @@ N019a · Call limits were asked in July twenty twenty-four, and many recall answ
 > 1 N: "Past exam: Jul 2024 · call limits (recall answers quote the old rule)"
 
 N019b · So if an option says a commercial bank's call borrowing is capped at one hundred per cent of capital funds, that is the old rule, not today's.
-> 1 T: "SCB call borrowing capped at 100% of capital funds ✗ (old rule; own Board limits since 30 Nov 2026)"
+> 1 T: "SCB call borrowing capped at 100% of capital funds ✗ (old rule; Board limits since 8 Jun 2023)"
 
 N020 · Payments Banks and Regional Rural Banks keep that cap, across all three markets.
 > 1 C: limits table "PBs & RRBs (all 3): 100 % of capital funds, fortnightly daily average · 125 % on any day" [F6]
@@ -242,8 +243,8 @@ N067 · Issuers: companies, N-B-F-Cs, InvITs, R-E-I-Ts, A-I-F-Is, plus co-ops an
 N068 · General trusts are not listed, and every fund-based facility from banks, A-I-F-Is, and N-B-F-Cs must be Standard.
 > 1 N: "Facilities (banks/AIFIs/NBFCs) = Standard" [F30]
 
-N068a · Old notes still list a four-crore tangible net worth and a working-capital limit for C-P issuers. Today's rules have no such floor for companies: the hundred-crore net worth applies only to co-ops and L-L-Ps, and every fund-based facility must be Standard.
-> 1 T: "CP issuer needs ₹4 cr TNW + WC limit ✗ (old) · ₹100 cr net worth only co-ops / LLPs"
+N068a · Old notes still list a four-crore tangible net worth and a working-capital limit for C-P issuers. Today's rules have no such floor for companies: the hundred-crore net worth applies to co-ops, L-L-Ps and some other bodies, and every fund-based facility must be Standard.
+> 1 T: "CP issuer needs ₹4 cr TNW + WC limit ✗ (old) · ₹100 cr net worth: co-ops / LLPs / other bodies, not companies"
 
 N069 · Minimum rating is A-three. Watch this twenty-twenty-four trap: old notes teach dual rating when a year's issues reach one thousand crore, taking the lower rating.
 > 1 S: trap card "CP Dual Rating (≥ ₹1,000 cr)" [F32]
@@ -284,8 +285,8 @@ N080a · One C-P sum the examiner pairs with theory: the yield on a discount C-P
 N080b · Quick check. A ninety-day C-P at ninety-eight rupees forty paise: one point six zero over ninety-eight point four, times three sixty-five over ninety, times one hundred, is six point five nine per cent a year.
 > 1 N: "1.60 ÷ 98.40 × 365 ÷ 90 × 100 = 6.59%"
 
-N081 · Now Certificates of Deposit. Only Scheduled Commercial Banks, Regional Rural Banks, and Small Finance Banks issue bank C-Ds.
-> 1 C: CD card "Banks: SCBs, RRBs, SFBs · AIFIs under 2025 MD" [F37]
+N081 · Now Certificates of Deposit: negotiable, unsecured promissory notes. Only Scheduled Commercial Banks, Regional Rural Banks, and Small Finance Banks issue bank C-Ds.
+> 1 C: CD card "Negotiable · unsecured · Banks: SCBs, RRBs, SFBs · AIFIs under 2025 MD" [F37]
 
 N082 · Bank C-Ds run seven days to one year; A-I-F-I C-Ds run one to three years.
 > 1 N: "Tenor: Banks 7d–1yr · AIFIs 1–3 yrs" [F37, F38]
@@ -302,8 +303,8 @@ N085 · Here is tonight's sharpest trap. Many teachers say issuers can never buy
 N086 · Issuing banks may buy back C-Ds after seven days, offered to all investors at market price. A-I-F-Is are strictly barred from CD buyback.
 > 1 N: "Banks: allowed ≥ 7 days · AIFIs: PROHIBITED" [F40] · 2 M: node "CP & CD"
 
-N086a · C-P and C-D features, the five-lakh minimum, the tenors and buyback, have come up in almost every cycle from February twenty twenty-two to June twenty twenty-six. Read every qualifier: thirty days or seven, one lakh or five, bank or A-I-F-I. The old figure is often sitting in the options.
-> 1 N: "Past exam: CP / CD features, Feb 2022 → Jun 2026 · 30 or 7 · ₹1 or 5 lakh · bank or AIFI"
+N086a · C-P and C-D features, the five-lakh minimum, the tenors and buyback, came up in five exam cycles between February twenty twenty-two and June twenty twenty-six. Read every qualifier: thirty days or seven, one lakh or five, bank or A-I-F-I. The old figure is often sitting in the options.
+> 1 N: "Past exam: CP / CD features, 5 cycles, Feb 2022 → Jun 2026 · 30 or 7 · ₹1 or 5 lakh · bank or AIFI"
 
 N087 · Paper, tested. One. Godavari Textiles is A-three rated, but one N-B-F-C loan is substandard. Can it issue a C-P?
 > 1 C: pause Q1 "A3 firm · substandard NBFC loan → CP?" · H: 3 s
@@ -355,7 +356,7 @@ N101 · No, both are barred. Three. To absorb durable liquidity via an O-M-O, do
 N102 · It sells outright. Remember: rediscounting takes only genuine usance trade bills held by other banks, never accommodation bills.
 > 1 N: "Sells ✓" · 2 S: chapter summary card fills [F41, F42, F45]
 
-N102a · Now one case, the way the December paper set its repo blocks: each step builds on your own answer. Friday afternoon at Deccan Bank's treasury, three deals. One: a fourteen-day market repo, borrowing against one hundred sixty crore of listed C-P at six point five zero per cent, with the one point five per cent haircut. Two: one hundred eighty crore borrowed overnight in Call Money at five point eight five per cent. Three: buying a sixty-day C-P at ninety-eight rupees eighty paise.
+N102a · Now one case, the way the December twenty twenty-six papers set their repo blocks: each step builds on your own answer. Friday afternoon at Deccan Bank's treasury, three deals. One: a fourteen-day market repo, borrowing against one hundred sixty crore of C-P at six point five zero per cent, with the one point five per cent haircut. Two: one hundred eighty crore borrowed overnight in Call Money at five point eight five per cent. Three: buying a sixty-day C-P at ninety-eight rupees eighty paise.
 > 1 C: "Case · Deccan Bank · repo ₹160 cr CP · 14 days · 6.50% · haircut 1.5% · call ₹180 cr @ 5.85% · 60-day CP @ ₹98.80"
 
 N102b · Step one: how much cash does Deccan Bank get on the first leg of the repo?
@@ -373,7 +374,7 @@ N102e · Key one five seven point six, times six point five, per cent, times fou
 N102f · Step three: one day's interest on the call borrowing, and when it is repaid.
 > 1 N: "Step 3: one day's call interest? repaid when?" · H: 15 s
 
-N102g · One eight zero, times five point eight five, per cent, divided by three six five: zero point zero two eight eight four nine crore, which is two lakh eighty-eight thousand four hundred ninety-three rupees. It is repaid on the next working day: Monday, if Saturday is a holiday.
+N102g · One eight zero, times five point eight five, per cent, divided by three six five: zero point zero two eight eight four nine crore, which is two lakh eighty-eight thousand four hundred ninety-three rupees. It is repaid on the next working day: Monday, if Saturday is a holiday, and then the interest runs for three days.
 > 1 N: "180 × 5.85% ÷ 365 = ₹2,88,493 · next working day"
 
 N102h · Step four: the yearly yield on the sixty-day C-P.
@@ -388,7 +389,7 @@ N102j · Now a past-exam round in our own words: statements, a mini-case, and ty
 N102k · Question one, three statements. One: call money is repaid on the next working day. Two: a commercial bank's call borrowing is still capped by R-B-I at one hundred per cent of capital funds. Three: F-B-I-L publishes overnight MIBOR from N-D-S Call trades. Which are correct? A, one and two. B, one and three. C, two and three. D, all three.
 > 1 C: "Q1 · 1 call repaid next working day · 2 SCB call cap 100% · 3 FBIL MIBOR from NDS-Call" · H: 8 s
 
-N102l · B, one and three. Since the November twenty twenty-six rules, commercial banks set their own Board limits; statement two is the old rule.
+N102l · B, one and three. Commercial banks have set their own Board limits since June twenty twenty-three; statement two is the old rule.
 > 1 N: "Q1 → B (1 and 3)"
 
 N102m · Question two, no options, to two decimals. A company issues a one-hundred-eighty-day C-P at ninety-six rupees forty paise. What is its yearly yield?
@@ -397,11 +398,11 @@ N102m · Question two, no options, to two decimals. A company issues a one-hundr
 N102n · Seven point five seven per cent. Three point six zero over ninety-six point four, times three sixty-five over one hundred eighty, times one hundred.
 > 1 N: "3.60 ÷ 96.40 × 365 ÷ 180 × 100 = 7.57%"
 
-N102o · Question three, a mini-case. Krishna Foods has a net worth of three crore, an A-three rating, and every bank and N-B-F-C loan Standard. Can it issue a ninety-day C-P today, and after how many days can it buy the paper back?
-> 1 C: "Q3 · net worth ₹3 cr · A3 · all loans Standard: issue CP? buyback after?" · H: 10 s
+N102o · Question three, a mini-case. Krishna Foods has a net worth of three crore, an A-three rating, and every bank and N-B-F-C loan Standard. Can it issue a ninety-day C-P today?
+> 1 C: "Q3 · net worth ₹3 cr · A3 · all loans Standard: issue CP?" · H: 8 s
 
-N102p · Yes, and after seven days. Today's rules set no four-crore floor for companies, and the old thirty-day buyback lock-in is gone.
-> 1 N: "Q3 → yes · 7 days"
+N102p · Yes. Today's rules set no four-crore floor for companies. It has the A-three rating, and every fund-based facility is Standard.
+> 1 N: "Q3 → yes (no ₹4 cr floor)"
 
 N102q · Question four, no options. An eligible N-B-F-C has net owned fund of six hundred fifty crore. What is its maximum Term Money borrowing, in crore?
 > 1 C: "Q4 · typed · NBFC NOF ₹650 cr: Term Money borrowing cap?" · H: 10 s

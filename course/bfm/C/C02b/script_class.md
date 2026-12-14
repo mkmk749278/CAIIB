@@ -1,5 +1,6 @@
 # C02b · "Steering the call rate, and linking to the world" · CLASS EDITION (script c4, with cue sheet)
 * Status: **c4 locked (2026-12-13, batch 6)**: strict Gemini listen-and-adjust 7/8 → 9/9 (`gemini_edits_batch6.md`), every edit checked; content review `course/bfm/_batches/review_batch6.md` 0 H / 0 M / 0 L, ADOPT. Previous version kept as `script_class_c3.md`. Earlier: **c3 locked**, 2026-12-06: re-review `review_c2.md` ADOPT WITH FIXES (0 H, 4 M, 5 L), all applied (N063 wording, cues N010 / N066 / N085 / N086, cites, N064a compare line, numericals, practice header); no further round. **c2**, 2026-12-06: review `review_c1.md` ADOPT WITH FIXES (3 H, 4 M, 9 L) applied: rates after the MPC of 4 Dec 2026 (repo 6.00 / SDF 5.75 / MSF 6.25); FPI debt per the Directions of 4 Dec 2026 (Single Access Route, Voluntary Retention Route closed); warm-up answers C02 homework; ADR sum spoken in full; FIMMDA trap. Re-review c2 pending. Earlier: **c1 GEMINI DRAFT, gate PASS (after Gemini cut it from about 3,300 words), full review pending** (owner, 2026-11-24: "save as drafts, check later"). Not locked: do not voice until reviewed.
+- **pq6 (2026-12-14) LOCKED: past-question pass, batch 6** (Gemini audit + edits checked by Claude; `course/bfm/_batches/review_pastq6.md` 1 H / 5 M / 9 L fixed).
 * Plan: course/bfm/C/plans_C.md §C02b (C4.2 RBI liquidity tools and C2.4 domestic vs global markets; v3 additions 1–8).
 * Syllabus: C4.2 (Liquidity adjustment facility (LAF)), C2.4 (Domestic and global markets).
 * Facts: C02b_fact_sheet, rows cited as [F1]–[F42]. Sums: C02b_numericals. Practice: C02b_practice.
@@ -380,11 +381,11 @@ N104 · The overseas A-D-R holder, because the underlying shares are in rupees.
 N104a · Before the recap, a short past-exam round in our own words.
 > 1 C: "Past-exam round"
 
-N104b · Question one: what is the full form of S-O-F-R, who publishes it, and is it secured or unsecured?
-> 1 C: "Q1 · SOFR: full form · publisher · secured?" · H: 5 s
+N104b · Question one: what is the full form of S-O-F-R, and who publishes it?
+> 1 C: "Q1 · SOFR: full form · publisher?" · H: 5 s
 
-N104c · Secured Overnight Financing Rate, published by the Federal Reserve Bank of New York, and secured by Treasury repo.
-> 1 N: "Secured Overnight Financing Rate · NY Fed · secured"
+N104c · Secured Overnight Financing Rate, published by the Federal Reserve Bank of New York.
+> 1 N: "Secured Overnight Financing Rate · NY Fed"
 
 N104d · Question two: which of these overnight rates is NOT unsecured? S-O-N-I-A, euro-S-T-R, T-O-N-A, or S-A-R-O-N?
 > 1 C: "Q2 · NOT unsecured? SONIA · €STR · TONA · SARON" · H: 5 s

@@ -1,5 +1,6 @@
 # C03 · "T-Bills, CMBs, CP and CD: auctions and the sums" · CLASS EDITION (script c4, with cue sheet)
 * Status: **c4 locked (2026-12-13, batch 6)**: strict Gemini listen-and-adjust 7/7 → 9/9 (`gemini_edits_batch6.md`), every edit checked; content review `course/bfm/_batches/review_batch6.md` 0 H / 1 M, fixed (N089 cue 'Sum 4'); Claude moved Gemini's inline holds into the cues (quizzes hold 8 s). Previous version kept as `script_class_c3.md`. Earlier: **c3 locked**, 2026-12-06: re-review `review_c2.md` ADOPT (0 H, 0 M, 4 L); Lows applied. **c2**, 2026-12-06: review `review_c1.md` ADOPT WITH FIXES (1 H, 5 M, 10 L) applied (CRR 90 % preview; warm-up answers C02b homework; CD loans voiced; greeting; N101; T-Bill calendar; traps); fact-sheet table rebuilt as a c2 section. Re-review c2 pending. Earlier: **c1 GEMINI DRAFT, gate PASS (after Gemini cut it from about 3,300 words), full review pending** (owner, 2026-11-24: "save as drafts, check later"). Not locked: do not voice until reviewed.
+- **pq6 (2026-12-14) LOCKED: past-question pass, batch 6** (Gemini audit + edits checked by Claude; `course/bfm/_batches/review_pastq6.md` 1 H / 5 M / 9 L fixed).
 * Plan: course/bfm/C/plans_C.md §C03 (v3 depth pass; both v3 additions covered: C2.2 T-Bill auction/CMB features and C2.3 G-sec auction methods taught here once). Course order v4: C02b → C03 → C04.
 * Syllabus: C2.2 (Money market products — T-Bills, CMBs, CP & CD discount/yield sums and auction rules), C2.3 (Securities market products — G-sec auction methods, taught here once and recalled later in bond valuation).
 * Facts: C03_fact_sheet, rows cited as [F1]–[F30]. Sums: C03_numericals (verified two independent ways in Python Decimal). Practice: C03_practice.
@@ -33,7 +34,7 @@ N005 · The gap is thirteen thousand six hundred ninety-nine rupees a day. Today
 > 1 N: "gap ₹13,698.63 a day ✓"
 
 N006 · Solid start. T-Bill sums appeared in July twenty twenty-four and June twenty twenty-six, and Cash Management Bills came up in four cycles, from June twenty twenty-three to June twenty twenty-six.
-> 1 C: Evidence badge "T-Bill sums: Jul 2024, Jun 2026 · CMBs: 5 cycles"
+> 1 C: Evidence badge "T-Bill sums: Jul 2024, Jun 2026 · CMBs: 4 cycles (Jun 2023 → Jun 2026)"
 
 N007 · By the close, you will decode any government auction and compute discount-bill yields and prices in under two minutes.
 > 1 S: stable picture — discount bar (Price → ₹100 Par) beside auction board
@@ -330,7 +331,7 @@ N095 · One: after 7 days under the twenty twenty-four Direction, not 30. Two: n
 N096 · One formula prices T-Bills, C-M-Bs, C-P and C-D, and seven days is the buyback floor for C-P and Bank C-Ds.
 > 1 M: highlight node "T-Bill yield" [F23, F28, F30]
 
-N096a · Now a desk case in that style, where you work out the in-between figures first. Your Mumbai treasury compares two Wednesday quotes. Quote A: a one-hundred-eighty-two-day T-Bill, twenty-five crore face value, for a total cost of twenty-four point two two crore. Quote B: a sixty-day C-P rated A-three, twenty-five lakh face value, at ninety-eight rupees ninety paise.
+N096a · Now a desk case like the June twenty twenty-six one, where you work out the in-between figures first. Your Mumbai treasury compares two Wednesday quotes. Quote A: a one-hundred-eighty-two-day T-Bill, twenty-five crore face value, for a total cost of twenty-four point two two crore. Quote B: a sixty-day C-P rated A-three, twenty-five lakh face value, at ninety-eight rupees ninety paise.
 > 1 C: "Case · A: 182-day T-Bill ₹25 cr for ₹24.22 cr · B: 60-day CP A3 ₹25 lakh @ ₹98.90"
 
 N096b · Step one: the T-Bill's price per hundred, and its yearly yield.
@@ -377,11 +378,11 @@ N099f · Question three: which is NOT true of Cash Management Bills? A, maturity
 N099g · C. They count for S-L-R; C-R-R is held only in cash with R-B-I.
 > 1 N: "Q3 → C"
 
-N099h · Question four, a mini-case. A retail investor puts in a five-lakh non-competitive bid in a one-hundred-eighty-two-day T-Bill auction. The cut-off price is ninety-six point seven zero, and the weighted average of successful bids is ninety-six point seven eight. What price does the investor pay, and what method do the competitive winners pay under?
-> 1 C: "Q4 · NCB ₹5 lakh · cut-off 96.70 · weighted average 96.78: price? method?" · H: 8 s
+N099h · Question four, a mini-case. In a one-hundred-eighty-two-day T-Bill auction, the successful competitive bids are six hundred crore at ninety-six point eight zero and four hundred crore at the cut-off, ninety-six point seven zero. A retail investor put in a five-lakh non-competitive bid. What price does the investor pay, and how much cash?
+> 1 C: "Q4 · competitive 600 cr @ 96.80 + 400 cr @ 96.70 (cut-off) · NCB ₹5 lakh: price? cash?" · H: 12 s
 
-N099i · Ninety-six point seven eight, the weighted average. Competitive winners pay their own bids: every Government auction is Multiple Price since April twenty twenty-four.
-> 1 N: "₹96.78 · Multiple Price (since 1 Apr 2024)"
+N099i · Ninety-six point seven six, the weighted average, not the cut-off. Six hundred times ninety-six point eight, plus four hundred times ninety-six point seven, divided by one thousand. Five lakh times ninety-six point seven six per cent is four lakh eighty-three thousand eight hundred rupees.
+> 1 N: "(600 × 96.80 + 400 × 96.70) ÷ 1,000 = 96.76 · ₹4,83,800"
 
 N099j · Question five, no options. A bank issues a seventy-three-day C-D of twenty lakh face value at a seven per cent yield. Find the price per hundred, to four decimals, and the proceeds.
 > 1 C: "Q5 · typed · 73-day CD ₹20 lakh @ 7%: price? proceeds?" · H: 15 s

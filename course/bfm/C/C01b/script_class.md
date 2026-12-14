@@ -1,5 +1,6 @@
 # C01b · "Organising the treasury and the dealing room" · CLASS EDITION (script c4, with cue sheet)
 * Status: **c4 locked (2026-12-13, batch 6)**: strict Gemini listen-and-adjust 7/8 → 9/9 (`gemini_edits_batch6.md`), every edit checked; content review `course/bfm/_batches/review_batch6.md` 0 H / 0 M / 2 L, fixed. Previous version kept as `script_class_c3.md`. Earlier: **c3 locked**, 2026-12-06: re-review `review_c2.md` ADOPT WITH FIXES (0 H, 3 M, 6 L): Mediums and L1, L2, L4, L5, L6 applied; L3 (cue F-numbers off by one against the sheet) recorded, the new exclusion row added. **c2**, 2026-12-06: independent review `review_c1.md` ADOPT WITH FIXES (2 H, 6 M, 9 L); all fixed (see its acknowledgement). Re-review c2 pending before lock. Earlier: **c1 GEMINI DRAFT, spot-checked, full review pending** (owner, 2026-11-24: "save as drafts, check later"). Not locked: do not voice until reviewed.
+- **pq6 (2026-12-14) LOCKED: past-question pass, batch 6** (Gemini audit + edits checked by Claude; `course/bfm/_batches/review_pastq6.md` 1 H / 5 M / 9 L fixed).
 * Plan: course/bfm/C/plans_C.md §C01b (v4 split: C01 = C1.1–C1.3, C2.1, C2.4; C01b = C1.4, A1.4, C5.1 dealer level; all 9 v3 depth additions covered: 3 from depth/C + 6 from depth/A). Course order v4: C01 → C01b → C02.
 * Syllabus: C1.4 (Organisation of treasury), A1.4 (Foreign exchange dealing room operations), C5.1 (Supervision and control of treasury — dealer level).
 * Facts: C01b_fact_sheet, rows cited as [F1]–[F39]. Sums: C01b_numericals (verified two independent ways in Python Decimal). Practice: C01b_practice.
@@ -113,8 +114,8 @@ N028 · Front Office is the dealing room: dealers execute trades and primary-auc
 N028a · Who heads the Front Office? In most banks, the chief dealer, who runs the dealers and their limits day to day.
 > 1 N: "Front Office head = chief dealer (usual practice)"
 
-N028b · Dealing-room roles, and who heads the Front Office, came up in several shifts in December twenty twenty-five and again in June twenty twenty-six.
-> 1 N: "Past exam: Dec 2025 (several shifts) · Jun 2026"
+N028b · Dealing-room roles, and who heads the Front Office, came up more than once in December twenty twenty-five, and again in June twenty twenty-six.
+> 1 N: "Past exam: Dec 2025 · Jun 2026"
 
 N029 · Deals go on serially numbered deal slips or automated systems straight to Back Office; dealers never touch accounting or settlement.
 > 1 N: "Front: deal slip → Back · NO accounting, NO settlement" [F6]
@@ -398,11 +399,11 @@ N098d · Question two: in a bank's treasury dealing room, who generally heads th
 N098e · The chief dealer, working within Board-approved limits, apart from the Mid and Back Offices.
 > 1 N: "Q2 → chief dealer"
 
-N098f · Question three: which is NOT part of the Mid Office's job? A, monitoring stop-loss limits. B, tracking regulatory compliance. C, reporting to the Head of Treasury. D, sending risk M-I-S to A-L-C-O.
-> 1 C: "Q3 · NOT Mid Office? A stop-loss · B compliance · C report to Head of Treasury · D MIS to ALCO" · H: 5 s
+N098f · Question three: which is NOT part of the Mid Office's job? A, monitoring stop-loss limits. B, tracking regulatory compliance. C, confirming deals with counterparties. D, sending risk M-I-S to A-L-C-O.
+> 1 C: "Q3 · NOT Mid Office? A stop-loss · B compliance · C counterparty confirmation · D MIS to ALCO" · H: 5 s
 
-N098g · C. The Mid Office reports outside the trading line, so its checks stay unbiased.
-> 1 N: "Q3 → C"
+N098g · C. Confirming deals is the Back Office's job; the Mid Office watches risk, limits and compliance.
+> 1 N: "Q3 → C (Back Office confirms)"
 
 N098h · Question four, no options. A bank with total capital of one thousand two hundred crore closes long ninety-five crore in dollars, long forty-five crore in Swiss francs, short one hundred ten crore in euros, and short sixty-five crore in yen. Type its shorthand open position and its maximum Board limit, in crore.
 > 1 C: "Q4 · typed · capital ₹1,200 cr · USD +95 · CHF +45 · EUR −110 · JPY −65" · H: 10 s
@@ -410,11 +411,11 @@ N098h · Question four, no options. A bank with total capital of one thousand tw
 N098i · One hundred seventy-five crore, and three hundred crore. Longs are one hundred forty, shorts one hundred seventy-five, so the higher side is one hundred seventy-five; twenty-five per cent of one thousand two hundred is three hundred.
 > 1 N: "Longs 140 · shorts 175 → NOOP ₹175 cr · cap ₹300 cr"
 
-N098j · Question five: which is NOT true? A, payment-versus-payment removes Herstatt risk. B, I-S-D-A and I-F-E-M-A cut legal risk. C, L-R-S margin remittances to overseas forex platforms are banned. D, a platform missing from R-B-I's Alert List must be authorised.
-> 1 C: "Q5 · NOT true? A PvP · B ISDA / IFEMA · C LRS margin ban · D not on Alert List = authorised" · H: 5 s
+N098j · Question five: which is NOT true? A, payment-versus-payment removes Herstatt risk. B, I-S-D-A and I-F-E-M-A cut legal risk. C, L-R-S margin remittances to overseas forex platforms are banned. D, settlement risk is only the replacement cost of the deal.
+> 1 C: "Q5 · NOT true? A PvP · B ISDA / IFEMA · C LRS margin ban · D settlement risk = replacement cost" · H: 5 s
 
-N098k · D. The Alert List is not complete; check authorisation only on R-B-I's own authorised lists.
-> 1 N: "Q5 → D"
+N098k · D. Replacement cost is pre-settlement risk; settlement, or Herstatt, risk can lose the full principal.
+> 1 N: "Q5 → D (settlement = full principal)"
 
 N099 · Four branches on the dealing desk today. See how many come back to you.
 > 1 M: blank Mind Map C branch "The desk" (4 empty slots) · H: 5 s

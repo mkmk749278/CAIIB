@@ -1,5 +1,6 @@
 # C01 · "Integrated treasury: what it is, why it pays, and the world it trades in" · CLASS EDITION (script c4, with cue sheet)
 * Status: **c4 locked (2026-12-13, batch 6)**: strict Gemini listen-and-adjust 7/7 → 9/9 (`gemini_edits_batch6.md`), every edit checked; content review `course/bfm/_batches/review_batch6.md` 0 H / 0 M / 1 L (no change: N052 rounding keeps N053's profit). Previous version kept as `script_class_c3.md`. Earlier: **c3 locked**, 2026-12-06: re-review `review_c2.md` ADOPT WITH FIXES (0 H, 1 M, 5 L), all applied (fact-sheet summary, F33, cues, header; "overseas gold borrowing" dropped from the N080a card, not confirmed in 5(a)); no further round. **c2**, 2026-12-06: independent review `review_c1.md` ADOPT WITH FIXES (2 H, 4 M, 9 L); every High and Medium fixed and Lows 7–15 applied (CRR daily minimum back to 90 % from 1 Dec 2026; overseas borrowing "whichever is higher" + trap "50 % ✗"; trims). Re-review c2 pending before lock. c1 Gemini draft, 2026-11-24.
+- **pq6 (2026-12-14) LOCKED: past-question pass, batch 6** (Gemini audit + edits checked by Claude; `course/bfm/_batches/review_pastq6.md` 1 H / 5 M / 9 L fixed).
 * Plan: course/bfm/C/plans_C.md §C01 (v4 split: C01 = C1.1, C1.2, C1.3, C2.1 market features & FC surplus, C2.4 overseas borrowing ceiling, plus A1.4 integrated treasury scope; C1.4 & rest of A1.4 in C01b; all 16 v3 depth additions covered). Course order v4: Module B → C01 → C01b → C02.
 * Syllabus: C1.1 (The concept; functions of integrated treasury), C1.2 (The process of globalisation), C1.3 (Evolving role of treasury as profit centre), C2.1 (Products of foreign exchange markets — features, FC surplus, nostro), C2.4 (Domestic and global markets — overseas borrowing ceiling).
 * Facts: C01_fact_sheet, rows cited as [F1]–[F36]. Sums: C01_numericals (verified two independent ways in Python Decimal). Practice: C01_practice. Map nodes: C01_map_nodes.
@@ -230,8 +231,8 @@ N058a · For short tenors like seven or fourteen days, the exam asks the same ar
 N058b · Two traps here. A three-hundred-sixty-day year shifts the answer by a few basis points. And since June twenty twenty-three, some numericals come with no options: you type the figure, so the rounding must be right.
 > 1 T: "360-day year ✗ · typed answers since Jun 2023: round to 2 decimals"
 
-N058c · Let us work one the way the July twenty twenty-four paper set it, as a treasury case. South Bank's Mumbai treasury has ten crore rupees spare for fourteen days. It can lend rupees here at five point five zero per cent a year, or buy dollars spot, place them abroad for fourteen days at four point two zero per cent, and sell the dollars fourteen days forward. Interbank spot is eighty-three point four eight, eighty-three point five zero; fourteen-day forward is eighty-three point six two, eighty-three point six five.
-> 1 C: "Case · South Bank · ₹10 cr · 14 days · INR 5.50% · USD 4.20% · Spot 83.48/83.50 · 14d fwd 83.62/83.65"
+N058c · Let us work one the way the July twenty twenty-four paper set it, as a treasury case. Kaveri Commercial Bank's Mumbai treasury has ten crore rupees spare for fourteen days. It can lend rupees here at six point zero zero per cent a year, or buy dollars spot, place them abroad for fourteen days at four point two zero per cent, and sell the dollars fourteen days forward. Interbank spot is eighty-three point four eight, eighty-three point five zero; fourteen-day forward is eighty-three point six two, eighty-three point six five.
+> 1 C: "Case · Kaveri Commercial Bank · ₹10 cr · 14 days · INR 6.00% · USD 4.20% · Spot 83.48/83.50 · 14d fwd 83.62/83.65"
 
 N058d · Step one: which spot rate does the bank pay for its dollars, which forward rate does it get when it sells them, and what is the forward premium in rupees?
 > 1 N: "Step 1: buy spot at? sell forward at? premium?" · H: 8 s
@@ -248,8 +249,8 @@ N058g · Key zero point one two, divide by eighty-three point five, times three 
 N058h · Step three: what does the covered dollar route earn in all, and how much better is it than lending rupees here?
 > 1 N: "Step 3: covered yield? gain over INR?" · H: 8 s
 
-N058i · Three point seven four six eight plus four point two equals seven point nine four six eight, about seven point nine five per cent. Minus five point five gives two point four four six eight: a gain of two point four five per cent a year. A three-hundred-sixty-day year would have given two point four zero, a wrong option the examiner loves.
-> 1 N: "3.7468 + 4.20 = 7.9468 · − 5.50 = 2.4468 → 2.45% (360-day ✗ 2.40)"
+N058i · Three point seven four six eight plus four point two equals seven point nine four six eight, about seven point nine five per cent. Minus six gives one point nine four six eight: a gain of one point nine five per cent a year. A three-hundred-sixty-day year would have given one point nine zero, a wrong option the examiner loves.
+> 1 N: "3.7468 + 4.20 = 7.9468 · − 6.00 = 1.9468 → 1.95% (360-day ✗ 1.90)"
 
 N058j · Step four: which of the three books holds this deal, and is it arbitrage or speculation?
 > 1 N: "Step 4: which book? arbitrage or speculation?" · H: 6 s
@@ -419,11 +420,11 @@ N101h · Question four, no options, type the answer to two decimals. A bank can 
 N101i · Two point zero six per cent. The premium, zero point zero seven over eighty, times three sixty-five over seven, times one hundred, is four point five six two five. Add one point five: six point zero six two five. Take away four: two point zero six.
 > 1 N: "0.07 ÷ 80 × 365 ÷ 7 × 100 = 4.5625 · + 1.50 − 4.00 = 2.06%"
 
-N101j · Question five, a mini-case. On Monday the forex desk buys dollars for settlement on Wednesday, the second working day; the global desk arranges an E-C-B; and the securities desk buys State Development Loans. Name the value date for the dollar deal, and the markets for the other two.
-> 1 C: "Q5 · Mon → Wed dollar deal · ECB · SDLs: value date + markets?" · H: 8 s
+N101j · Question five, a mini-case. On Monday the forex desk buys dollars for settlement on Wednesday; the global desk arranges an E-C-B; and the securities desk buys Government securities for its S-L-R. Name the value date for the dollar deal, and the markets for the other two.
+> 1 C: "Q5 · Mon → Wed dollar deal · ECB · G-secs for SLR: value date + markets?" · H: 8 s
 
-N101k · Spot, in the forex market. The E-C-B is the global market. The State Development Loans are S-L-R securities, in the securities market.
-> 1 N: "Spot (Forex) · Global · Securities (SLR)"
+N101k · Spot, in the forex market. The E-C-B is the global market. The Government securities are S-L-R securities, in the securities market.
+> 1 N: "Spot (Forex) · Global · Securities (G-secs, SLR)"
 
 N101l · Question six, no options. A bank's unimpaired Tier One capital is eight hundred crore rupees. Up to what amount, in crore, can it borrow foreign currency abroad for non-export purposes before the extra conditions start?
 > 1 C: "Q6 · typed · Tier 1 ₹800 cr · borrow up to? before extra conditions" · H: 10 s
