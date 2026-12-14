@@ -22,7 +22,7 @@ eq("reval 600", 600 * 0.45, 600 - 600 * 0.55)
 eq("reval 600 =270", 600 * 0.45, 270)
 # N028 gaps
 eq("AT1 max", 7 - 5.5, 1.5); eq("T2 max", 9 - 7, 2)
-eq("CET1+CCB", 5.5 + 2.5, 8); eq("CRAR+CCB", 9 + 2.5, 11.5)
+eq("CET1+CCB", 5.5 + 2.5, 8); eq("T1+CCB", 7 + 2.5, 9.5); eq("CRAR+CCB", 9 + 2.5, 11.5)
 eq("Basel total+CCB", 8 + 2.5, 10.5)
 eq("India one point more", (5.5 - 4.5, 7 - 6, 9 - 8) == (1, 1, 1), True)
 # N038 band width
@@ -46,7 +46,7 @@ eq("max exp 4", 4200 / 4 * 100, 105000); eq("max exp 4 check", 105000 * 0.04, 42
 rwa, c1, at1, t2, exp = 50000, 3500, 750, 1000, 115000
 eq("case CET1", c1 / rwa, 0.07); eq("case T1", (c1 + at1) / rwa, 0.085); eq("case CRAR", (c1 + at1 + t2) / rwa, 0.105)
 eq("case AT1 1.5", at1 / rwa, 0.015); eq("case T2 2", t2 / rwa, 0.02)
-eq("case keep", band(7.0), 60)
+eq("case keep", band(7.0), 60); eq("exactly 8 still 40", band(8.0), 40); eq("case dividend nil (<=8)", 7.0 <= 8 + 0, True)
 eq("case extra CET1", rwa * 0.08 - c1, 500); eq("case extra 2", rwa * 0.01, 500)
 lev = (c1 + at1) / exp
 eq("case lev ~3.7", round(lev * 100, 1), 3.7)
