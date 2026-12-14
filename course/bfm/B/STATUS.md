@@ -88,3 +88,10 @@ pulled yet.
   High: Herstatt risk in currency deals is cured by P-v-P, D-v-P is for securities). 22 Altman rows remapped B03 → B10
   in `bank_mapped.csv`; coverage B3.11, B3.12, D2.3, D2.4 → B04b. Module B voice files: bare section headings and a
   glued draft line fixed (B09b, B11b–B14b); `voice_lint.py --fresh course/bfm/B` 0 failing.
+- **pqB2–pqB4 APPLIED, NOT LOCKED (2026-12-14, session closed mid-review; PR #214, branch `claude/module-b-1797260192`).**
+  All 20 B scripts have the past-question pass applied (Gemini edits curated, cues written, template_lines clean, voices
+  rebuilt, `voice_lint.py --fresh course/bfm/B` 0 failing). pqB2 (B05–B08) and pqB3 (B09–B11b) content reviews were
+  running when the session closed and wrote nothing: re-run them. pqB4 (B12–B14b): curated (÷0.09 → ×12.5 in B12,
+  unsupported cycles cut, B13 N033a ALCO without credit risk, B14 LCR disclosed annually, covered bonds dropped, old
+  short rounds deleted in B14 / B14b so one seven-question round each), review not yet written: run it. Prompt:
+  `course/bfm/_batches/review_prompt_pastqB.md`; helpers `tools/gemini/pq_helpers/`.
