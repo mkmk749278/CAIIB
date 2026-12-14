@@ -65,3 +65,5 @@ pulled yet.
 
 ## Open questions
 - (none for the owner yet)
+
+- 2026-12-14 (from the Module D past-question pass, review_pastq9 M5): D01b now teaches the SLS negative-mismatch caps (5 / 10 / 15 / 20 % of cumulative outflows). The Module B liquidity lesson should recall them, not re-teach them as new.

@@ -1,5 +1,6 @@
 # D03 · "Putting a rupee price on credit risk" · CLASS EDITION (script c3 locked, 2026-12-07, with cue sheet)
 * Status: **c4 locked (13 Dec 2026, batch 9)**: strict Gemini listen-and-adjust → 9/9 (`gemini_edits_batch9.md`), every edit checked; content review `course/bfm/_batches/review_batch9.md` 0 H / 0 M / 1 L fixed (UFCE band cut-offs now spoken). Previous version kept as `script_class_c3.md`. Earlier: c3 locked, 2026-12-07 (review_c2 ADOPT WITH FIXES, 1 M + 6 L fixed: M1 C-R-E-R-H spoken as C-R-E residential housing; L1 ten-basis-point option only without currency data (CRM 58(7)); L2 N016; L3 fact sheet F21 / F49; L4 N072 "Suppose"; L5 thirty-day review period; L6 assets charged to the bank. c2: c1 Gemini draft 2026-11-24; review_c1 ADOPT WITH FIXES, 1 H + 12 M fixed: H1 plain words (short forms hyphenated with full forms, every term one plain line, five confusion points); M1 branch-moment opening, D02 homework answered, Krishna Hardware's day-one provision (N046c); M2 story to South Bank's Guntur branch (Divya, Sahana, Prakash; Ongole Granites, Tenali Paper Mills, Mangalagiri Tools); M3 ageing by time in doubtful with a date sum (N055a–N055d, N062, N070a); M4 the two ten-per-cent tests (N047a–N047c); M5 wilful default defined, twenty-five lakh kept off the provision (N067–N068); M6 book traps on cards and N070b–N070c; M7 delayed plans, countercyclical buffer, floating provisions, E-C-L cut to two lines, N074 cut (card kept on N069); M8 retail, card, paddy lines and "rates are minimums"; M9 template lines replaced; M10 new greeting / goodbye; M11 practice Q4 moved to FY 2025-26; M12 fact sheet repaired. Lows: L1 no digits or dashes spoken; L2 header; L3 via H1; L4 via N060 / N060a; L5 leased-asset card on N047; L6 card on N058a; L7 map_nodes, numericals and practice updated. Skipped: L8 claims.csv (D01–D02 c3 carry none; the repaired fact sheet holds every source); L9 done (review_pending.md deleted, voice files rebuilt). Fraud lines moved to the start of Chapter 3 so Chapter 2 stays near six minutes). Lessons up to 18–20 min (owner, 2026-12-07).
+- **pq9 (2026-12-14) LOCKED: past-question pass, batch 9** (Gemini audit + edits checked by Claude; `course/bfm/_batches/review_pastq9.md` 0 H / 5 M / 13 L fixed).
 * Plan: course/bfm/D/plans_D.md §D03 (v3 depth additions (1)–(4): full standard-asset table by sector; infrastructure-escrow sub-standard rate; definition of "unsecured exposure"; UFCE incremental provisioning card). Course order v4: D02 → D03 → D04.
 * Syllabus: D3.2 (Provisioning norms).
 * Facts: research/bfm/facts/D3.2_D03.md, rows cited as [F1]–[F49] (F43–F49 added at c2). Sums: numericals.md, each solved two ways. Practice: practice.md. Map nodes: map_nodes.md.
@@ -323,8 +324,8 @@ N051 · Doubtful means twelve months in sub-standard. On the secured part, the r
 N051a · D-two, one to three years, forty per cent. D-three, beyond three years, one hundred per cent even on the secured part.
 > 1 N: "D2 (1–3 yrs) 40% · D3 (> 3 yrs) 100%" [F24]
 
-N051b · Full portfolio cases that mix standard, sub-standard, doubtful and loss came in July twenty twenty-four, June twenty twenty-five and June twenty twenty-six.
-> 1 C: badge "Portfolio cases: Jul 2024 · Jun 2025 · Jun 2026"
+N051b · Full portfolio cases that mix standard, sub-standard, doubtful and loss came in December twenty twenty-three, July twenty twenty-four, and June and December twenty twenty-six.
+> 1 C: badge "Portfolio cases: Dec 2023 · Jul 2024 · Jun 2026 · Dec 2026"
 
 
 N052 · Let us work one in full. Tenali Paper Mills owes eighty lakh, doubtful for two years, with security that would fetch fifty lakh.
@@ -658,11 +659,11 @@ N092q · Two, the odd one out: which does not go into the top line of P-C-R? Spe
 N092r · Provisions on standard loans. They never enter P-C-R.
 > 1 N: "Standard-loan provisions ✓" [F39]
 
-N092s · Three, with no options: a standard C-R-E loan of sixty crore, possible currency loss eighty per cent of E-B-I-D. What total provision rate applies, and what happens to the risk weight?
-> 1 N: "Q3: CRE ₹60 cr · loss 80 % of EBID → rate? risk weight?" · H: 8 s
+N092s · Three, with no options: a standard Medium Enterprise loan of thirty crore, possible currency loss twenty-five per cent of E-B-I-D. Total provision?
+> 1 N: "Q3: ME ₹30 cr · loss 25 % of EBID → total provision?" · H: 8 s
 
-N092t · One point eight zero per cent: one per cent for C-R-E plus eighty basis points. And the risk weight rises by twenty-five percentage points.
-> 1 N: "1 % + 0.80 % = 1.80 % · RW +25 pp ✓" [F15]
+N092t · Eighteen lakh. Zero point four zero plus twenty basis points is zero point six zero per cent of thirty crore.
+> 1 N: "0.40 % + 0.20 % = 0.60 % × 30 cr = 18 L ✓" [F4, F15]
 
 N092u · Four: an unsecured infrastructure loan with an escrow, to a company with a repeat-wilful-defaulter director, N-P-A for four months. What rate?
 > 1 N: "Q4: unsecured infra + escrow · repeat-WD director · NPA 4 m → rate?" · H: 6 s

@@ -1,5 +1,6 @@
 # D01 · "The bank's balance sheet and P&L" · CLASS EDITION (script c4, locked, with cue sheet)
 * Status: **c4 locked (13 Dec 2026, batch 9)**: strict Gemini listen-and-adjust → 9/9 (`gemini_edits_batch9.md`), every edit checked; content review `course/bfm/_batches/review_batch9.md` 0 H / 0 M / 1 L fixed. Previous version kept as `script_class_c3.md`. Earlier: c3 locked, 2026-12-07 (review_c2 ADOPT WITH FIXES: M1 Sch 7 = balances with banks + call / short notice ≤ 14 days, M2 net credit / debit inter-office explained, lows applied, N014 cut). Earlier: c2, 2026-12-07 (c1 Gemini draft 2026-11-24; review_c1 ADOPT WITH FIXES, all H/M fixed: plain words + confusion points, warm-up answers C09b homework, story to South Bank (Divya, Sahana), new greeting/goodbye, rule card, s. 29 "last working day", Sch 17/18, 46,000 add-up, sameness lines, accrued interest / reverse repo / Bills for Collection placements).
+- **pq9 (2026-12-14) LOCKED: past-question pass, batch 9** (Gemini audit + edits checked by Claude; `course/bfm/_batches/review_pastq9.md` 0 H / 5 M / 13 L fixed).
 * Plan: course/bfm/D/plans_D.md §D01 (v4 split: D01 = D1.1; D1.2, D1.3, C7 move to D01b; all 6 v3 additions covered). Course order v4: C09b → D01 → D01b → D02.
 * Syllabus: D1.1 (Components of a bank's balance sheet — Third Schedule Form A and Form B, Schedules 1–16, behaviour of each item, placement traps, P&L heads drill, call/notice/term money tenors, contingent liabilities).
 * Facts: D01_fact_sheet, rows cited as [F1]–[F40]. Sums: D01_numericals (no exam numericals per plan; illustrative identity and P&L verification sums checked two ways in Python Decimal). Practice: D01_practice. Map nodes: D01_map_nodes.
@@ -182,8 +183,8 @@ N037 · Sahana's first doubt, and yours: does Form A split current and non-curre
 N038 · No, the Third Schedule Form A has no current versus non-current split.
 > 1 N: "No current/non-current split ✓" [F7]
 
-N038a · So a company's current ratio, current assets over current liabilities, and its liquid ratio, quick assets over current liabilities, do not fit a bank's own balance sheet. You use them when you appraise a borrower; a bank's own liquidity is watched through C-R-R, S-L-R and the liquidity coverage ratio.
-> 1 N: "Current / liquid ratio = borrower appraisal · bank's own liquidity: CRR · SLR · LCR"
+N038a · Form A gives no current versus non-current split, so a company's current ratio, current assets over current liabilities, and its liquid ratio, quick assets over current liabilities, are tools for appraising a borrower. If a case still asks for them, use those formulas on the figures it gives; a bank's own liquidity rules are C-R-R, S-L-R and the liquidity coverage ratio.
+> 1 N: "Current ratio = CA ÷ CL · liquid ratio = quick assets ÷ CL · borrower tools; bank liquidity: CRR · SLR · LCR" [F7, F45]
 
 
 N039 · Now we answer Divya's question with two shelves, Sources left, Uses right. They always balance: every rupee raised sits in some asset.
@@ -215,7 +216,7 @@ N045 · Also, RBI scrapped the Investment Fluctuation Reserve, a cushion against
 N045a · Put capital and the free reserves together and you get the bank's net worth, also called owned funds: paid-up capital, free reserves, share premium and any profit balance, minus accumulated losses and intangible assets.
 > 1 S: formula board "Net worth = paid-up capital + free reserves + share premium + P&L credit − accumulated losses − intangibles" [F41]
 
-N045b · A revaluation reserve stays out. So does anything in Schedules four and five, and anything below the total. Net worth came as a plain question in June twenty twenty-six and as a five-mark case in December twenty twenty-six.
+N045b · A revaluation reserve stays out. So does anything in Schedules four and five, and anything below the total. Net worth came up in June twenty twenty-six, and as a five-mark case in December twenty twenty-six.
 > 1 C: trap card "Revaluation reserve ✗ · Sch 4 / Sch 5 ✗ · Sch 12 ✗" · badge "Asked: Jun 2026 · Dec 2026 (5 marks)" [F41]
 
 
@@ -538,7 +539,7 @@ N108 · Municipal tax goes under Schedule sixteen Rent, Taxes and Lighting, whil
 N109 · If the profit account leaves you one line: provisions stand outside operating expenses, deducted on their own before net profit.
 > 1 C: takeaway bar "Sch 13 + 14 − Sch 15 − Sch 16 − Provisions = Net Profit" [F38, F39]
 
-N109a · One ratio joins the two forms: return on assets, net profit divided by total assets, times one hundred. It sets the year's profit against the book value of the assets that earned it.
+N109a · One ratio joins the two forms: return on assets, net profit divided by total assets, or the year's average if the question gives it, times one hundred. It sets the year's profit against the book value of the assets that earned it.
 > 1 S: formula board "ROA = net profit ÷ total assets × 100" [F43]
 
 N109b · Take only the balance-sheet total; guarantees in Schedule twelve sit below it and never go into the sum. July twenty twenty-four asked this twice, as the ratio that adjusts profit for the book value of assets.
@@ -592,11 +593,11 @@ N111l · Second, match two items to their place: credit card dues a customer has
 N111m · Credit card dues are advances in Schedule nine, unsecured. The guarantee sits below the total, in Schedule twelve.
 > 1 N: "Card dues → Sch 9 unsecured · guarantee → Sch 12 ✓" [F42]
 
-N111n · Third, which one is not true? Form A has no current versus non-current split. Schedule twelve sits below the total. A bank's own liquidity is judged by the company-style current ratio.
+N111n · Third, which one is not true? Form A has no current versus non-current split. Schedule twelve sits below the total. Schedule twelve items are added to the balance-sheet total.
 > 1 N: "Q3: which is NOT true?" · H: 6 s
 
-N111o · The third. With no current split, a bank's liquidity is watched through C-R-R, S-L-R and the liquidity coverage ratio.
-> 1 N: "3rd ✗: bank liquidity = CRR · SLR · LCR"
+N111o · The third. Schedule twelve sits below the total and is never added.
+> 1 N: "3rd ✗: Sch 12 below the total, never added" [F10]
 
 N111p · Fourth, with no options: net profit four hundred and fifty crore, balance-sheet total thirty-six thousand crore, guarantees four thousand crore. What is the return on assets?
 > 1 N: "Q4: profit 450 · total 36,000 · guarantees 4,000 → ROA?" · H: 8 s
@@ -604,8 +605,8 @@ N111p · Fourth, with no options: net profit four hundred and fifty crore, balan
 N111q · One point two five per cent. Four fifty, divide, thirty-six thousand, multiply, one hundred. The guarantees play no part.
 > 1 N: "450 ÷ 36,000 × 100 = 1.25 % ✓" [F43]
 
-N111r · Fifth: Kaveri Commercial Bank has paid-up capital six hundred, free reserves fourteen hundred, revaluation reserve three hundred, and accumulated losses two hundred, in crore. What is its net worth?
-> 1 N: "Q5: Kaveri: capital 600 · free res. 1,400 · reval. 300 · losses 200 → net worth?" · H: 8 s
+N111r · Fifth: Godavari Bank has paid-up capital six hundred, free reserves fourteen hundred, revaluation reserve three hundred, and accumulated losses two hundred, in crore. What is its net worth?
+> 1 N: "Q5: Godavari: capital 600 · free res. 1,400 · reval. 300 · losses 200 → net worth?" · H: 8 s
 
 N111s · Eighteen hundred crore. Six hundred plus fourteen hundred, minus the two hundred of losses; the revaluation reserve stays out.
 > 1 N: "600 + 1,400 − 200 = 1,800 ✓" [F41]

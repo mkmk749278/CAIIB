@@ -1,5 +1,6 @@
 # D02 · "The 90-day clock, the crop calendar, and the drawing-power line" · CLASS EDITION (script c4, locked, with cue sheet)
 * Status: **c4 locked (13 Dec 2026, batch 9)**: strict Gemini listen-and-adjust → 9/9 (`gemini_edits_batch9.md`), every edit checked; content review `course/bfm/_batches/review_batch9.md` 0 H / 0 M / 1 L fixed. Previous version kept as `script_class_c3.md`. Earlier: c3 locked, 2026-12-07 (review_c2 ADOPT; L1–L5 applied: greeting tail dropped, N118 denominator, N084a link, Divya helps with the Guntur year-end review, F1 cites the 1991 report). Earlier: c2, 2026-12-07 (c1 Gemini draft 2026-11-24; review_c1 ADOPT WITH FIXES, 1 H + 10 M fixed: H1 plain words (short forms hyphenated with full forms, every term one plain line, five confusion points); M1 warm-up answers D01b homework and preview; M2 story to South Bank's Guntur branch (Divya, Sahana, officer Prakash; Subba Rao, Krishna Hardware, Mr. Ravi); M3 erosion jumps only for an account already N-P-A; M4 cane-loan N-P-A date and ageing by dates; M5 "lower of limit and drawing power"; M6 borrower-wise covers the borrower's bonds the bank holds; M7 guarantee shelters the shelf, not the income, and S-M-A two below C-R-I-L-C size; M8 template lines replaced; M9 new greeting / goodbye, provision preview; M10 fact sheet repaired. Lows: L1 book trap card + line N028b; L2 card at N045; L3 no digits spoken; L4 rule card named in full, no dashes in N111; L5 leased-asset card at N028a; L6 card at N081; L7 homework moved to a 31 May due date, practice Q9–Q10 added; L8 header and map_nodes. No Low skipped). Lessons up to 18–20 min (owner, 2026-12-07).
+- **pq9 (2026-12-14) LOCKED: past-question pass, batch 9** (Gemini audit + edits checked by Claude; `course/bfm/_batches/review_pastq9.md` 0 H / 5 M / 13 L fixed).
 * Plan: course/bfm/D/plans_D.md §D02 (v3 additions (1)–(3)). Course order v4: D01b → D02 → D03 → D04.
 * Syllabus: D3.1 (Asset classification, with the income-recognition part of the IRACP Directions).
 * Facts: research/bfm/facts/D3.1_D02.md ([F1]–[F39], with a-rows F6a, F13a, F14a, F15a, F36a). Sums: numericals.md, each solved two ways. Practice: practice.md. Map nodes: map_nodes.md.
@@ -333,7 +334,7 @@ N066 · Short-duration crops, season up to one year, like paddy: N-P-A after two
 N066a · Crop seasons came up in December twenty twenty-three, July twenty twenty-four and June twenty twenty-six. The July paper gave dates: a paddy loan given on first June twenty twenty-three, falling due at harvest on first June twenty twenty-four.
 > 1 C: badge "Crop seasons: Dec 2023 · Jul 2024 · Jun 2026" · 2 S: timeline "Loan 1 Jun 2023 → due 1 Jun 2024" [F22]
 
-N066b · Two seasons overdue after that is first June twenty twenty-six: N-P-A thirty-six months after the loan was given. Count from the due date, never from the day of the loan.
+N066b · With the one-year season that paper set, two seasons overdue after that is first June twenty twenty-six: N-P-A thirty-six months after the loan was given. Count from the due date, never from the day of the loan.
 > 1 S: timeline adds "+2 seasons → NPA 1 Jun 2026 (36 months from loan)" · N: "count from due date" [F22]
 
 
@@ -619,11 +620,11 @@ N119k · Two, which are true? One: bills under a letter of credit stay out of N-
 N119l · Two and three. For bills, it is the issuing bank's assurance that counts, not any bank's confirmation.
 > 1 N: "2 and 3 ✓ · LC: issuing bank's assurance, not any confirmation" [F10, F12]
 
-N119m · Three, the odd one out: which of these is not shielded from the borrower-wise rule even with good margin: term deposits, Kisan Vikas Patras, gold ornaments, or life insurance policies?
-> 1 N: "Q3: odd one out — TD · KVP · gold · LIC policy" · H: 5 s
+N119m · Three, the odd one out: which one is judged loan by loan, not borrower-wise: a car loan, a loan to a village society for re-lending to farmers, a gold loan, or a cash credit?
+> 1 N: "Q3: which is judged loan by loan?" · H: 5 s
 
-N119n · Gold ornaments. Loans against gold, and against Government securities, follow the normal ninety-day rule.
-> 1 N: "Gold ✓ (gold and G-secs: normal 90-day rule)" [F10]
+N119n · The village society loan. Loans to such societies for re-lending to farmers go facility by facility.
+> 1 N: "Village society (PACS) on-lending → facility-wise ✓" [F10]
 
 N119o · Four: a project loan has an eighteen-month interest moratorium, with interest capitalised. When does interest first fall due, and if the loan later turns N-P-A, is that capitalised interest reversed?
 > 1 N: "Q4: 18-month interest moratorium → due when? reverse capitalised interest?" · H: 6 s
@@ -631,7 +632,7 @@ N119o · Four: a project loan has an eighteen-month interest moratorium, with in
 N119p · It falls due when the moratorium ends, and the capitalised moratorium interest is not reversed.
 > 1 N: "Due after moratorium · not reversed ✓" [F40, F13]
 
-N119q · Five: an N-P-A borrower owes twelve lakh principal and three lakh interest; he pays ten lakh and the bank technically writes off five. On the same day the bank takes another borrower's building in settlement, with two lakh of old interest never received. Can the loan be upgraded, and can the bank book the two lakh as income?
+N119q · Five: an N-P-A borrower owes twelve lakh principal and three lakh interest. He pays ten lakh, and the bank technically writes off five. Can the loan be upgraded? And separately: the bank takes another borrower's building in settlement, with two lakh of old interest never received. Can it book the two lakh as income?
 > 1 N: "Q5: pays 10 L + 5 L written off · SNFA with ₹2 L old interest → upgrade? income?" · H: 8 s
 
 N119r · No to both. The upgrade needs every rupee of arrears paid, and a write-off does not count. And from first October twenty twenty-six, old unrealised interest is never booked when a bank takes such an asset.
