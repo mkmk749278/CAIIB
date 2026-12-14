@@ -1,0 +1,6 @@
+# B07b · Mind Map Nodes
+Module mind map: Mind Map B — "Everything that can go wrong" (centre: the bank drawn as a house; colour code: blue = capital, red = risk, green = the ratio).
+Branch updated by this lesson: Branch 4 — Capital sums (building on Credit RWA from B06 and Market RWA from B07).
+Nodes Added (in order of appearance)
+1. Operational RWA (red → green conversion) - Gross Income (GI): NII + Net Non-Interest Income = Net Profit + Provisions + Opex − 6 exclusions [F5–F8] - BIA (sole Indian Pillar 1 method, 31 Dec 2026): $\alpha = 15\%$ on 3-year positive GI average; drop  years from both [F2, F9–F10] - Multiplier × 12.5:  (trap: not 100/9) [F12] - TSA (8 lines, betas 18% / 15% / 12%) & AMA (pointer): negative year floors at 0 in numerator, denominator stays 3 [F13–F19] - Coming 1 Apr 2027 (Basel III SA): ; INR buckets ≤₹8,000 cr (12%), ₹8,000–₹2,40,000 cr (15%), >₹2,40,000 cr (18%) [F20–F23]
+2. Full CRAR (green = capital ÷ total RWA) - Total RWA: Credit RWA + Market RWA + Operational RWA [F24] - Three checks (with CCB 2.5%): CET1 ≥ 8.0%, Tier 1 ≥ 9.5%, Total CRAR ≥ 11.5% [F26–F27] - Stack guardrails: Tier 2 max 2.0% within 9% min (general provisions ≤ 1.25% Credit RWA); Tier 3 gone; IFR removed 18 May 2026 [F25, F28–F30]

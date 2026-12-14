@@ -58,15 +58,15 @@ N009 · Five thousand. Four plus six is ten, divided by two is five. You've just
 N010 · Now picture two branches over five days. Same average shortfall, five thousand rupees a day, in both. Branch A's days are four, six, five, three and seven thousand.
 > 1 S: Branch A: five dots "4 6 5 3 7" round a line at 5; "illustrative · ₹ thousand"
 
-N011 · Branch B's days are one, nine, two, ten and three thousand. Same average, five. So which branch is riskier? Some of you are thinking: same average, same risk.
+N011 · Branch B's days are one, nine, two, ten and three thousand. Same average, five. So which branch is riskier? Same average, so the same risk?
 > 1 S: Branch B: dots "1 9 2 10 3", far from the line · 2 S: cloud "Some of you": "same average = same risk" · 3 S: cloud "Others": "B swings more" · H: 4 s
 
-N012 · Others are saying: Branch B, it swings more. You're right, and in ten minutes you'll put a number on it. Branch A will come out at about one point four. Branch B, about three point seven.
+N012 · Or Branch B, because it swings more? Branch B is right, and in ten minutes you'll put a number on it. Branch A will come out at about one point four. Branch B, about three point seven.
 > 1 S: the "Others" cloud gets a small "?" for now · 2 N: "a number for the swing: coming in chapter 2"
 
 ## Chapter 1 · Mean and deviation
 
-N013 · Chapter one. The mean, and how far each value sits from it. First, a question. What is the mean of four, six, five, three and seven?
+N013 · Let's start with the mean, and how far each value sits from it. First, a question. What is the mean of four, six, five, three and seven?
 > 1 S: chapter title "1 · Mean and deviation" · 2 S: the Branch A dots · H: 5 s
 
 N014 · Five. Watch the keys. Four, plus six, plus five, plus three, plus seven, equals twenty-five. Divide by five, equals five.
@@ -90,7 +90,7 @@ N019 · Zero. Minus one, plus one, zero, minus two, plus two. Always zero. The p
 N020 · So we can't just average the deviations to measure the swing. We'd always get zero. The fix is to square them. A square is never negative.
 > 1 N: "average of deviations = 0 always → square them"
 
-N021 · Pause check for chapter one. Two questions. First. Mean of ten, twenty and thirty?
+N021 · Two quick ones before we square anything. First. Mean of ten, twenty and thirty?
 > 1 C: check card "Chapter 1 · 2 questions" · 2 S: Q1 · H: 5 s
 
 N022 · Twenty. Sixty divided by three. Second. The deviations of any set of values add up to what?
@@ -99,12 +99,12 @@ N022 · Twenty. Sixty divided by three. Second. The deviations of any set of val
 N023 · Zero. Always.
 > 1 S: answer "✓ 0"
 
-N024 · If you remember one thing from chapter one: deviation is value minus mean, and the deviations always add to zero.
+N024 · So, deviation is value minus mean, and the deviations always add to zero.
 > 1 B: the deviation column pulses · 2 M: lesson-map node 1 "mean and deviation" · H: 1 s
 
 ## Chapter 2 · Variance and standard deviation, on the calculator
 
-N025 · Chapter two. First, from chapter one. Why can't we average the deviations?
+N025 · Which leaves a puzzle. Why can't we just average the deviations?
 > 1 S: chapter title "2 · Variance and SD" · H: 3 s
 
 N026 · Because they always add to zero. So now we square. Back to Branch A's table. Minus one squared?
@@ -167,7 +167,7 @@ N044 · A shortcut, for when the mean isn't a round number. Variance equals the 
 N045 · Try it on the bond. Squares of the values: nine, four, sixteen, one, one. They add to thirty-one. Divide by five, six point two. Minus the mean squared, one. Five point two. Same answer.
 > 1 S: the calculator "9 + 4 + 16 + 1 + 1 = 31 ÷ 5 = 6.2 − 1 = 5.2" · 2 B: box "5.2 ✓ same"
 
-N046 · Pause check for chapter two. Two questions. First. A set has a variance of nine percent squared. What's the S-D?
+N046 · Two questions to check the root. First. A set has a variance of nine percent squared. What's the S-D?
 > 1 C: check card "Chapter 2 · 2 questions" · 2 S: Q1 · H: 4 s
 
 N047 · Three percent. Nine, root, three. Second. Two portfolios have the same average return. One has an S-D of four, the other six. Which is less risky?
@@ -176,7 +176,7 @@ N047 · Three percent. Nine, root, three. Second. Two portfolios have the same a
 N048 · The one with an S-D of four. Same return, smaller swing.
 > 1 S: answer "✓ SD 4"
 
-N049 · If you remember one thing from chapter two: variance is the average of squared deviations, and S-D is its root, back in the real units.
+N049 · So variance is the average of squared deviations, and S-D is its root, back in the real units.
 > 1 B: the two rule cards pulse · 2 M: lesson-map node 2 "variance and SD" · H: 1 s
 
 N050 · Stretch your fingers. Halfway.
@@ -184,13 +184,13 @@ N050 · Stretch your fingers. Halfway.
 
 ## Chapter 3 · Choosing on mean and variance, and the bell curve
 
-N051 · Chapter three. From chapter two, quick. Variance is sixteen. S-D?
+N051 · Quick one before the case. Variance is sixteen. S-D?
 > 1 S: chapter title "3 · Mean, variance, and the bell" · H: 3 s
 
 N052 · Four. Now a case, the kind the exam likes. Portfolio P earns ten percent on average, with an S-D of five. Portfolio Q earns fifteen, with an S-D of nine. Which one gives less risk for each unit of return?
 > 1 S: two cards "P: mean 10% · σ 5%" · "Q: mean 15% · σ 9%" (illustrative) · H: 4 s
 
-N053 · Some of you are thinking Q, because it earns more. Others, P, because it swings less. Here, neither rule is enough, since both mean and S-D differ. So we divide.
+N053 · Q, because it earns more? Or P, because it swings less? Here, neither rule is enough, since both mean and S-D differ. So we divide.
 > 1 S: clouds "Q: earns more" · "P: swings less" · 2 N: "both differ → divide"
 
 N054 · The coefficient of variation is S-D divided by mean. Risk per unit of return. For P, five divided by ten, point five. For Q, nine divided by fifteen, point six.
@@ -226,7 +226,7 @@ N063 · One more idea, and we'll use it fully later in Module B. Risk managers c
 N064 · In the exam you'll be given the number of S-Ds for one tail. About one point six five for ninety-five percent, and two point three three for ninety-nine percent. Basel's value at risk uses ninety-nine percent, one-tailed.
 > 1 S: two tags on the left tail "1.65σ · 95% one-tailed" · "2.33σ · 99% one-tailed" [F10, F11] · 2 N: "VaR: B09"
 
-N065 · Pause check for chapter three. Two questions. First. About what share of outcomes lies within one S-D of the mean?
+N065 · Two questions on the bell and the ratio. First. About what share of outcomes lies within one S-D of the mean?
 > 1 C: check card "Chapter 3 · 2 questions" · 2 S: Q1 · H: 3 s
 
 N066 · About sixty-eight percent. Second. Fund X: mean twenty, S-D eight. Fund Y: mean ten, S-D five. Which has less risk per unit of return?
@@ -235,12 +235,12 @@ N066 · About sixty-eight percent. Second. Fund X: mean twenty, S-D eight. Fund 
 N067 · Fund X. Eight divided by twenty is point four. Five divided by ten is point five. Point four is lower.
 > 1 S: the calculator "8 ÷ 20 = 0.4 · 5 ÷ 10 = 0.5" · 2 S: answer "✓ X"
 
-N068 · If you remember one thing from chapter three: when both mean and S-D differ, compare S-D divided by mean, and lower wins.
+N068 · So when both mean and S-D differ, compare S-D divided by mean, and lower wins.
 > 1 B: the CV card pulses · 2 M: lesson-map node 3 "mean–variance and the bell" · H: 1 s
 
 ## Chapter 4 · Volatility over time: the square root
 
-N069 · Chapter four, the most asked sum of the lesson. First, two from earlier. Within two S-Ds of the mean lie about what share of outcomes?
+N069 · Now the most asked sum of the lesson. First, two from earlier. Within two S-Ds of the mean lie about what share of outcomes?
 > 1 S: chapter title "4 · Volatility over time" · 2 N: "most asked" · H: 3 s
 
 N070 · Ninety-five percent. And variance is in what kind of units?
@@ -300,7 +300,7 @@ N087 · Which number of days? The one the question gives. Often two hundred and 
 N088 · And this rule isn't just for the exam. Basel's market-risk rules let banks work out a short-period value at risk and scale it up to ten days by the square root of time.
 > 1 S: a tag "Basel 1996 B.4: shorter holding period → 10 days by √time" [F16] · 2 N: "VaR: B09"
 
-N089 · Pause check for chapter four. Two questions. First. Daily volatility point eight percent. Sixteen-day volatility?
+N089 · Two questions on scaling. First. Daily volatility point eight percent. Sixteen-day volatility?
 > 1 C: check card "Chapter 4 · 2 questions" · 2 S: Q1 · H: 15 s
 
 N090 · Three point two percent. Sixteen, root, four. Four times point eight. Second. True or false: variance grows with time, and S-D with the root of time.
@@ -309,7 +309,7 @@ N090 · Three point two percent. Sixteen, root, four. Four times point eight. Se
 N091 · True, when the days move independently.
 > 1 S: answer "✓ true"
 
-N092 · If you remember one thing from chapter four: volatility scales with the square root of time. Root first, then multiply or divide.
+N092 · So volatility scales with the square root of time. Root first, then multiply or divide.
 > 1 B: the √T card pulses · 2 M: lesson-map node 4 "volatility over time" · H: 1 s
 
 ## Mixed practice
@@ -354,7 +354,7 @@ N103 · Times root T to go longer, divide by root T to go shorter, root first. A
 N104 · So now you can find a mean, a variance and an S-D with just the basic keys. You can choose between two portfolios on mean and S-D.
 > 1 C: "you can now" list: "mean · variance · SD on the basic calculator · mean–variance choice" (B4.3)
 
-N105 · And you can scale volatility from a day to a year and back. That's the statistics this syllabus needs for market risk. Value at risk builds on it in B-zero-nine.
+N105 · And you can scale volatility from a day to a year and back. That is the statistics this syllabus needs for market risk, and value at risk is built on it.
 > 1 C: list adds "volatility × or ÷ √T" · 2 N: "VaR: B09, B09b"
 
 N106 · If any sum went wrong, redo it from the table. Homework. Two sums, tonight. The S-D of eight, ten and twelve. And the yearly volatility of half a percent a day, over two hundred and fifty days.
