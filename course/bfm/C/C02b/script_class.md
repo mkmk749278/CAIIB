@@ -190,6 +190,9 @@ N055 · Twelve thousand crore goes to Bank C at six point zero four, the cut-off
 N056 · Trap: Bank A still pays six point zero eight, and Bank B six point zero six, because the auction is multiple-price.
 > 1 G: highlight "A pays 6.08%, B pays 6.06%" [F17, F40]
 
+N056a · In statement questions, watch for two swaps: multiple-price allotment turned into uniform-price, and the two sort orders flipped between V-R-R and V-triple-R.
+> 1 T: "Multiple-price → uniform-price ✗ · VRR descending / VRRR ascending, flipped ✗"
+
 N057 · For durable liquidity, RBI keeps Open Market Operations, long-term V-R-R or V-triple-R beyond fourteen days, and forex swap auctions.
 > 1 N: "Durable tools: OMOs · LT VRR/VRRR (>14d) · FX swaps" [F15]
 
@@ -207,6 +210,30 @@ N061 · O-M-Os, long-term V-R-R or V-triple-R beyond a fortnight, and forex swap
 
 N062 · How auctions work now: seven-day auctions lead transient liquidity, and multiple-price means highest wins V-R-R, lowest wins V-triple-R.
 > 1 S: chapter 2 summary bar locks
+
+N062a · Now a desk case, the way recent papers build one: you work out each figure yourself. A commercial bank in Mumbai is short of cash on a Friday evening. Its N-D-T-L at the end of the second preceding fortnight is thirty-six thousand crore. Repo is six per cent, S-D-F five point seven five, M-S-F six point two five.
+> 1 C: "Case · NDTL ₹36,000 cr · repo 6.00 · SDF 5.75 · MSF 6.25"
+
+N062b · That morning it bid five hundred crore at six point zero five per cent in a seven-day V-R-R auction. The cut-off was six point zero five, and bids at the cut-off got forty per cent pro-rata. By evening it still needs nine hundred crore overnight, and it holds no S-L-R above the minimum.
+> 1 C: "7-day VRR bid ₹500 cr @ 6.05 · cut-off 6.05 · 40% pro-rata · evening need ₹900 cr · no excess SLR"
+
+N062c · Step one: how much did the bank get in the morning auction, and at what rate?
+> 1 N: "Step 1: allotted? at what rate?" · H: 8 s
+
+N062d · Five hundred times forty per cent: two hundred crore, at its own bid, six point zero five per cent.
+> 1 N: "500 × 40% = ₹200 cr @ 6.05% (own bid)"
+
+N062e · Step two: the most it can borrow overnight under M-S-F by dipping into S-L-R, and how much of the nine hundred crore is still not covered.
+> 1 N: "Step 2: MSF dip? gap left?" · H: 10 s
+
+N062f · Thirty-six thousand times two per cent: seven hundred twenty crore. Nine hundred minus seven twenty leaves one hundred eighty crore uncovered. The old three-per-cent dip would wrongly give one thousand eighty and hide the gap.
+> 1 N: "36,000 × 2% = ₹720 cr · 900 − 720 = ₹180 cr uncovered (3% ✗ 1,080)"
+
+N062g · Step three: if it borrows the full seven hundred twenty crore under M-S-F for one night, what is the interest, in lakh, to two decimals?
+> 1 N: "Step 3: one night's MSF interest, lakh?" · H: 12 s
+
+N062h · Seven hundred twenty crore is seventy-two thousand lakh. Times six point two five, divided by one hundred, divided by three six five: twelve point three three lakh. M-S-F is charged at six point two five; the six per cent repo rate, a distractor, would give eleven point eight four.
+> 1 N: "72,000 lakh × 6.25 ÷ 100 ÷ 365 = ₹12.33 lakh (6% ✗ 11.84)"
 
 ## Chapter 3 · Domestic and global links
 
@@ -293,8 +320,11 @@ N086 · The Single Access Route. Now, older textbooks still mention LIBOR — th
 N087 · LIBOR is permanently gone. Panel dollar LIBOR and MIFOR — the Mumbai Interbank Forward Outright Rate — ceased after thirty June twenty twenty-three; synthetic dollar LIBOR ended thirty September twenty twenty-four.
 > 1 C: trap card "Old: USD LIBOR & MIFOR" vs "Gone: 30 Jun 2023 / 30 Sep 2024" [F32]
 
-N088 · Five overnight Alternative Reference Rates replaced it. S-O-F-R anchors dollars, secured by Treasury repo, run by the New York Fed.
+N088 · Five overnight Alternative Reference Rates replaced it. S-O-F-R, the Secured Overnight Financing Rate, anchors dollars. It is secured by Treasury repo and published by the Federal Reserve Bank of New York, part of the U-S Federal Reserve.
 > 1 N: "USD → SOFR (secured, NY Fed)" [F33]
+
+N088a · That one came up in June twenty twenty-six as a straight one-mark question: what S-O-F-R stands for, and who publishes it.
+> 1 N: "Past exam: Jun 2026 · SOFR full form + publisher"
 
 N089 · S-O-N-I-A for pounds, euro-S-T-R for euros, T-O-N-A for yen—all unsecured—and S-A-R-O-N for Swiss francs, secured by repo.
 > 1 N: "GBP SONIA · EUR €STR · JPY TONA · CHF SARON (secured)" [F33]
@@ -346,6 +376,33 @@ N103 · Highest bids, paying their own rate. Three: who bears exchange-rate risk
 
 N104 · The overseas A-D-R holder, because the underlying shares are in rupees.
 > 1 N: "Overseas holder ✓"
+
+N104a · Before the recap, a short past-exam round in our own words.
+> 1 C: "Past-exam round"
+
+N104b · Question one: what is the full form of S-O-F-R, who publishes it, and is it secured or unsecured?
+> 1 C: "Q1 · SOFR: full form · publisher · secured?" · H: 5 s
+
+N104c · Secured Overnight Financing Rate, published by the Federal Reserve Bank of New York, and secured by Treasury repo.
+> 1 N: "Secured Overnight Financing Rate · NY Fed · secured"
+
+N104d · Question two: which of these overnight rates is NOT unsecured? S-O-N-I-A, euro-S-T-R, T-O-N-A, or S-A-R-O-N?
+> 1 C: "Q2 · NOT unsecured? SONIA · €STR · TONA · SARON" · H: 5 s
+
+N104e · S-A-R-O-N. Like S-O-F-R, the Swiss franc rate is secured by repo; the other three are unsecured.
+> 1 N: "Q2 → SARON"
+
+N104f · Question three, three statements. One: overnight MIBOR is now published at twelve forty-five P-M from a three-hour morning window. Two: S-O-R-R is built from basket repo and TREPS trades. Three: synthetic dollar LIBOR is still published. Which are correct?
+> 1 C: "Q3 · 1 MIBOR 12:45 PM, 3-h window · 2 SORR from basket repo + TREPS · 3 synthetic USD LIBOR still published" · H: 8 s
+
+N104g · One and two. Synthetic dollar LIBOR ended in September twenty twenty-four.
+> 1 N: "Q3 → 1 and 2"
+
+N104h · Question four: which is NOT true? A, the Fully Accessible Route has no ceiling on specified Central G-secs. B, F-P-I corporate bond money uses the Single Access Route with no issue-wise limit. C, FIMMDA administers India's six significant benchmarks. D, F-B-I-L launched S-O-R-R in July twenty twenty-five.
+> 1 C: "Q4 · NOT true? A FAR no ceiling · B SAR no issue-wise limit · C FIMMDA runs benchmarks · D FBIL SORR Jul 2025" · H: 8 s
+
+N104i · C. FIMMDA is a market body; F-B-I-L administers the significant benchmarks.
+> 1 N: "Q4 → C"
 
 N105 · Four topics joined the money-market branch today. Recall them before the recap.
 > 1 S: Mind Map C with 4 blank slots on Money Market branch · H: 5 s

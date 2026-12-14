@@ -32,7 +32,7 @@ N004 · At M-S-F, six point two five percent, it pays one lakh seventy-one thous
 N005 · The gap is thirteen thousand six hundred ninety-nine rupees a day. Today's bills give a treasury another place to park spare cash and earn.
 > 1 N: "gap ₹13,698.63 a day ✓"
 
-N006 · Solid start. T-Bill sums appeared in July twenty twenty-four and June twenty twenty-six, and Cash Management Bills came up across five exam cycles.
+N006 · Solid start. T-Bill sums appeared in July twenty twenty-four and June twenty twenty-six, and Cash Management Bills came up in four cycles, from June twenty twenty-three to June twenty twenty-six.
 > 1 C: Evidence badge "T-Bill sums: Jul 2024, Jun 2026 · CMBs: 5 cycles"
 
 N007 · By the close, you will decode any government auction and compute discount-bill yields and prices in under two minutes.
@@ -95,6 +95,9 @@ N023 · Government of India issues C-M-Bs for temporary cash flow mismatches, wi
 
 N024 · Like T-Bills, C-M-Bs are discounted, settle on T plus one, qualify for repo, and count as S-L-R securities.
 > 1 N: "CMB: discount · T+1 · repo-eligible · SLR-eligible (BR Act s. 24)" [F8, F10]
+
+N024a · One trap the examiner keeps planting: C-M-Bs count for S-L-R, never for C-R-R. C-R-R is held only as cash with R-B-I, so "eligible for C-R-R" is the wrong option.
+> 1 T: "CMB eligible for CRR ✗ · SLR only (CRR = cash with RBI)"
 
 N025 · Exam favourite exception: can a retail investor place a non-competitive bid for a Cash Management Bill?
 > 1 G: "CMB" · H: 3 s
@@ -232,6 +235,9 @@ N067 · Times 365, divided by 91, times 100, equals — five point zero seven se
 N068 · Watch the traps: dividing by 100 gives 5.0137%, and using 360 days gives 5.0077%. Both are wrong.
 > 1 C: Error card "÷ 100 → 5.0137% (✗) | 360 days → 5.0077% (✗)" [F22, F23]
 
+N068a · Since June twenty twenty-three, some of these sums come with no options: you type the answer. Divide by one hundred instead of the price, and nothing on the screen rescues you.
+> 1 N: "Typed answers since Jun 2023 · ÷ price, never ÷ 100"
+
 N069 · Now flip it: price equals 100 divided by one plus yield times days over 36,500.
 > 1 N: "Price = 100 ÷ [1 + (Y × D) ÷ 36500]" [F24]
 
@@ -285,6 +291,9 @@ N084 · Both C-P and C-D are demat only, in multiples of five lakh rupees — th
 N085 · C-P runs 7 days to 1 year, needs a Scheduled Commercial Bank as I-P-A, and carries minimum rating A-three.
 > 1 N: "CP: 7d–1y · IPA = Scheduled Commercial Bank · min rating A3" [F25, F26, F27]
 
+N085a · A five-mark Commercial Paper case came up in June twenty twenty-six, mixing these features with a yield sum.
+> 1 N: "Past exam: Jun 2026 · five-mark CP case"
+
 N086 · Two twenty twenty-four C-P changes: mandatory dual rating above 1,000 crore ended, and buyback is allowed after 7 days — not 30.
 > 1 B: box "CP (eff. 1 Apr 2024): 1 CRA mandatory · Buyback after 7 days (not 30)" [F27, F28]
 
@@ -321,6 +330,21 @@ N095 · One: after 7 days under the twenty twenty-four Direction, not 30. Two: n
 N096 · One formula prices T-Bills, C-M-Bs, C-P and C-D, and seven days is the buyback floor for C-P and Bank C-Ds.
 > 1 M: highlight node "T-Bill yield" [F23, F28, F30]
 
+N096a · Now a desk case in that style, where you work out the in-between figures first. Your Mumbai treasury compares two Wednesday quotes. Quote A: a one-hundred-eighty-two-day T-Bill, twenty-five crore face value, for a total cost of twenty-four point two two crore. Quote B: a sixty-day C-P rated A-three, twenty-five lakh face value, at ninety-eight rupees ninety paise.
+> 1 C: "Case · A: 182-day T-Bill ₹25 cr for ₹24.22 cr · B: 60-day CP A3 ₹25 lakh @ ₹98.90"
+
+N096b · Step one: the T-Bill's price per hundred, and its yearly yield.
+> 1 N: "Step 1: T-Bill price? yield?" · H: 15 s
+
+N096c · Twenty-four point two two divided by twenty-five, times one hundred: ninety-six point eight eight, so the discount is three point one two. Then three point one two divided by ninety-six point eight eight, times three six five, divided by one eight two, times one hundred: six point four five eight seven, about six point four six per cent. Divided by the price, never by one hundred.
+> 1 N: "24.22 ÷ 25 × 100 = 96.88 · 3.12 ÷ 96.88 × 365 ÷ 182 × 100 = 6.46%"
+
+N096d · Step two: the C-P's yearly yield, and the cash your bank pays today.
+> 1 N: "Step 2: CP yield? cash today?" · H: 15 s
+
+N096e · One hundred minus ninety-eight point nine is one point one. Divided by ninety-eight point nine, times three six five, divided by sixty, times one hundred: six point seven six six one, about six point seven seven per cent, thirty-one basis points above the T-Bill. The cash today: twenty-five lakh times ninety-eight point nine per cent, twenty-four lakh seventy-two thousand five hundred rupees, and twenty-five lakh comes back at maturity.
+> 1 N: "1.1 ÷ 98.9 × 365 ÷ 60 × 100 = 6.77% (+31 bps) · ₹24,72,500 today"
+
 ## Close
 
 N097 · Mixed check across the whole class — three rapid questions.
@@ -331,6 +355,45 @@ N098 · One: which bill has no non-competitive window? Two: current GoI auction 
 
 N099 · One: Cash Management Bills. Two: Multiple Price since the first of April twenty twenty-four. Three: no, loans against C-Ds are prohibited unless R-B-I permits.
 > 1 N: "A1: CMB ✓ · A2: Multiple Price ✓ · A3: No ✓" [F11, F21, F30]
+
+N099a · Before the recap, a past-exam round in our own words: statements, a NOT question, a mini-case and typed answers.
+> 1 C: "Past-exam round"
+
+N099b · Question one, three statements. One: T-Bills are money-market instruments the Central Government issues for short-term borrowing. Two: State Governments auction ninety-one-day T-Bills every Wednesday. Three: T-Bills are issued at a discount and redeemed at par. Which are correct?
+> 1 C: "Q1 · 1 Centre issues T-Bills · 2 States auction 91-day · 3 discount, redeemed at par" · H: 8 s
+
+N099c · One and three. Only the Central Government issues marketable T-Bills, through R-B-I.
+> 1 N: "Q1 → 1 and 3"
+
+N099d · Question two, no options, to two decimals. A ninety-one-day T-Bill is bought at ninety-eight rupees thirty-five paise. What is its yearly yield?
+> 1 C: "Q2 · typed · 91-day T-Bill @ ₹98.35: yield?" · H: 12 s
+
+N099e · Six point seven three per cent. The discount, one point six five, divided by ninety-eight point three five, times three sixty-five over ninety-one, times one hundred: six point seven two nine two.
+> 1 N: "1.65 ÷ 98.35 × 365 ÷ 91 × 100 = 6.73%"
+
+N099f · Question three: which is NOT true of Cash Management Bills? A, maturity under ninety-one days. B, issued for temporary mismatches in the Government's cash. C, eligible for C-R-R. D, eligible as S-L-R securities.
+> 1 C: "Q3 · NOT true of CMBs? A < 91 days · B cash mismatch · C CRR · D SLR" · H: 8 s
+
+N099g · C. They count for S-L-R; C-R-R is held only in cash with R-B-I.
+> 1 N: "Q3 → C"
+
+N099h · Question four, a mini-case. A retail investor puts in a five-lakh non-competitive bid in a one-hundred-eighty-two-day T-Bill auction. The cut-off price is ninety-six point seven zero, and the weighted average of successful bids is ninety-six point seven eight. What price does the investor pay, and what method do the competitive winners pay under?
+> 1 C: "Q4 · NCB ₹5 lakh · cut-off 96.70 · weighted average 96.78: price? method?" · H: 8 s
+
+N099i · Ninety-six point seven eight, the weighted average. Competitive winners pay their own bids: every Government auction is Multiple Price since April twenty twenty-four.
+> 1 N: "₹96.78 · Multiple Price (since 1 Apr 2024)"
+
+N099j · Question five, no options. A bank issues a seventy-three-day C-D of twenty lakh face value at a seven per cent yield. Find the price per hundred, to four decimals, and the proceeds.
+> 1 C: "Q5 · typed · 73-day CD ₹20 lakh @ 7%: price? proceeds?" · H: 15 s
+
+N099k · Ninety-eight point six one nine three, and about nineteen lakh seventy-two thousand three hundred eighty-six rupees. Seven times seventy-three, over thirty-six thousand five hundred, is zero point zero one four; one hundred divided by one point zero one four gives the price; scale it to twenty lakh.
+> 1 N: "100 ÷ 1.014 = 98.6193 · ≈ ₹19,72,386"
+
+N099l · Question six, no options, to two decimals. A bank buys a fifty-six-day Cash Management Bill at ninety-nine rupees ten paise. What is its yearly yield?
+> 1 C: "Q6 · typed · 56-day CMB @ ₹99.10: yield?" · H: 12 s
+
+N099m · Five point nine two per cent. Zero point nine zero divided by ninety-nine point one, times three sixty-five over fifty-six, times one hundred: five point nine one nine three.
+> 1 N: "0.90 ÷ 99.10 × 365 ÷ 56 × 100 = 5.92%"
 
 N100 · Close your notes. Name the two topics we added today, with three facts under each.
 > 1 M: blank Money Market branch (2 empty slots) · H: 5 s
