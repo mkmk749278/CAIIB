@@ -9,47 +9,34 @@ Row 1 · PARTLY · N091–N094, N101 · C07 covers the NOOPL 25% total-capital c
 ## Edits
 
 ```
-N070 + | Stop-loss limits came up as a full five-mark case across all three shifts in December 2025.
-N070 + | Earlier papers asked simple one-liners on who fixes a stop-loss, whereas recent papers give a bond book's size and modified duration and expect you to derive BPV first before finding the basis-point trigger, planting 0.1 per cent instead of 0.01 per cent or swapping RMC with ALCO as traps.
-N094 + | NOOP and NOOPL came up repeatedly in December 2026, including short numericals and fill-in-the-blank questions without options.
-N094 + | To calculate NOOP across multiple currencies, RBI uses the shorthand method: convert each currency's net open position into rupees, add all net long positions together, add all net short positions together, and take whichever total is higher.
-N094 + | Watch the exam trap here: never subtract shorts from longs, and never add the two totals together; the shorthand method always picks the higher of total net longs or total net shorts.
-N094 + | On that overall net open position, the bank holds a market-risk capital charge of nine per cent, and this forex capital rule applies across the whole bank, covering both trading and banking books.
-N094 + | Keep one 2026 update ready as well: from April 2026, authorised dealer banks must keep their onshore deliverable rupee open position, called NOP-INR, within one hundred million US dollars at the end of each business day, while hedged positions under RBI's FCNR(B), ECB, and OFCB swap facilities are excluded from both this cap and NOOP.
-N102a + | Aggregate Gap Limit also turned up as a maturity-bucket case in December 2026.
-N102a + | Rather than stopping at the six-times-capital ceiling, recent papers list foreign currency inflows and outflows across buckets from overnight to monthly tenors, and ask you to find each bucket's net mismatch and add their sizes up ignoring the plus or minus sign. [FACT?]
-N102a + | Also note that under RBI rules, a bank with stronger risk systems may replace AGL with tenor-wise PV01 and VaR limits approved by its Board and communicated immediately to RBI.
-N106 + | Daylight limit and daylight loss appeared in December 2025.
-N106 + | Because a dealer's daylight limit is larger than the overnight limit, a sharp intraday rate move can still build up a heavy daylight loss before the market closes.
-N106 + | That is why intraday trading is policed by Board-approved stop-loss triggers, so any daylight loss blows the fuse and forces the dealer to cut the position or escalate before it grows further.
-N129 + | That simultaneous swap of two currencies is called Payment versus Payment, or PvP. For bonds and other securities, the twin safeguard is Delivery versus Payment, or DvP, where securities move to the buyer if and only if funds move to the seller, wiping out principal settlement risk. [FACT?]
-N129 + | Exams often pair PvP against the three DvP models: DvP I settles both securities and funds gross, deal by deal; DvP II settles securities gross and funds net; and DvP III settles both securities and funds on a net basis. [FACT?]
-N190 + | Before we close, let's work one full treasury desk case in the multi-step style of recent papers. Coastal Bank has total capital of 800 crore rupees, a Board-approved NOOPL of 20 per cent of total capital, and a Board-approved AGL of 5 times total capital.
-N190 + | First, its G-sec desk holds a 60 crore bond book with a modified duration of 4 and a Board-approved stop-loss of 1.20 crore. Find the desk's BPV in lakh rupees. [hold 10s]
-N190 + | Sixty crore is 6,000 lakh; on a basic calculator, press 6000, into, 4, divide by, 10000, equals, 2.4 lakh rupees per basis point.
-N190 + | Next, how many basis points can yields rise before Coastal Bank's 1.20 crore stop-loss is triggered? [hold 10s]
-N190 + | One point two zero crore is 120 lakh; press 120, divide by, 2.4, equals, 50 basis points.
-N190 + | Now walk over to Coastal Bank's forex desk at closing time. Its open currency positions in rupee terms are US dollar long 95 crore, euro short 60 crore, British pound long 45 crore, and Japanese yen short 50 crore. Using the shorthand method, what is the NOOP, and is it within the bank's Board NOOPL? [hold 12s]
-N190 + | Add the longs: press 95, plus, 45, equals, 140 crore. Add the shorts: press 60, plus, 50, equals, 110 crore. Taking the higher total gives a NOOP of 140 crore. Board NOOPL is 20 per cent of 800 crore: press 800, into, 20, per cent, equals, 160 crore, safely inside RBI's 25 per cent cap of 200 crore, so the desk is within limit.
-N190 + | What is the 9 per cent market-risk capital charge on that 140 crore NOOP? [hold 8s]
-N190 + | Press 140, into, 9, per cent, equals, 12.60 crore rupees.
-N190 + | Finally, look at Coastal Bank's foreign currency maturity buckets: overnight has inflows of 400 crore and outflows of 250 crore; one-month has inflows of 900 crore and outflows of 1,300 crore; three-month has inflows of 1,500 crore and outflows of 1,000 crore; six-month has inflows of 800 crore and outflows of 1,150 crore. Find the Aggregate Gap and check it against Coastal Bank's Board AGL. [hold 15s]
-N190 + | The four bucket mismatches are plus 150 crore, minus 400 crore, plus 500 crore, and minus 350 crore. Ignoring signs, press 150, plus, 400, plus, 500, plus, 350, equals, 1,400 crore. Board AGL is 5 times 800 crore, or 4,000 crore, inside RBI's 6-times cap of 4,800 crore, so the gap is comfortably within limit.
-N195 + | Now let's run a brisk seven-question past-exam round mixing statement checks, NOT questions, mini-cases, and no-options numericals.
-N195 + | Question one, check which of these three statements are right. Statement one: NOOPL and AGL require prior RBI approval before taking effect. Statement two: the Board's Risk Management Committee approves market-risk limits, and ALCO monitors adherence. Statement three: the Mid-Office reports independently to ALCO rather than to the treasury head. [hold 10s]
-N195 + | Statements two and three are right, while statement one is wrong: the Board fixes NOOPL and AGL within RBI ceilings and informs RBI immediately, with no prior approval needed.
-N195 + | Question two, no options on this one. A bank with total capital of 1,200 crore ends the day with US dollar long 110 crore, British pound long 70 crore, euro short 135 crore, and Swiss franc short 65 crore. Type the NOOP and the 9 per cent market-risk capital charge. [hold 12s]
-N195 + | Total longs are 180 crore and total shorts are 200 crore, so the shorthand NOOP is the higher figure, 200 crore, which is within the 300 crore RBI ceiling, and 9 per cent of 200 crore is 18 crore rupees.
-N195 + | Question three: which of the following statements about daylight and overnight limits is NOT true? A: daylight limits are kept higher than overnight limits because dealers are at their screens during market hours. B: intraday daylight losses are policed through stop-loss triggers. C: overnight limits are kept higher than daylight limits because global markets stay open at night. D: open positions carry market risk rather than credit risk. [hold 10s]
-N195 + | Option C is NOT true: because global markets move while the local desk is closed, overnight limits are kept stricter and lower than daylight limits.
-N195 + | Question four, another no-options numerical. A treasury holds a 50 crore government bond portfolio with a modified duration of 6 and a stop-loss limit of 75 lakh rupees. How many basis points of yield rise will trigger the stop-loss? [hold 10s]
-N195 + | Twenty-five basis points: 50 crore is 5,000 lakh, so BPV is 5000 into 6 divided by 10000, which equals 3 lakh rupees per basis point, and 75 lakh divided by 3 lakh equals 25 basis points.
-N195 + | Question five, check which statements are right. Statement one: CLS uses Payment versus Payment to eliminate FX settlement risk. Statement two: under DvP I, securities settle gross while funds settle net. Statement three: under DvP III, both securities and funds settle on a net basis. [hold 10s]
-N195 + | Statements one and three are right, while statement two is wrong: DvP I is gross-gross, whereas gross securities with net funds is DvP II. [FACT?]
-N195 + | Question six, a short branch-treasury case. Your bank contracted to buy 2 million US dollars forward at 84 rupees per dollar. Before settlement day, the counterparty defaults when the replacement rate is 85.50 rupees. What is the pre-settlement credit loss, and what would the loss have been if default happened on settlement day after your bank paid rupees? [hold 12s]
-N195 + | Pre-settlement loss is the replacement cost of 1.50 rupees per dollar on 2 million dollars, or 30 lakh rupees; on settlement day, the full principal paid, 2 million into 84, or 16.80 crore rupees, is at risk.
-N195 + | Question seven: which statement on current 2026 treasury rules is NOT true? A: from April 2026, onshore deliverable NOP-INR is capped at 100 million US dollars end-of-day. B: hedged positions under RBI's FCNR(B), ECB, and OFCB swap facilities are excluded from the NOP-INR cap and NOOP. C: a bank may replace AGL with tenor-wise PV01 and VaR limits approved by its Board. D: Primary Dealers are subject to the 5 per cent annual individual broker cap. [hold 10s]
-N195 + | Option D is NOT true: Primary Dealers trade as principals in government securities and are exempt from the 5 per cent broker cap.
+N070 + | Stop-loss came as a five-mark case in all three shifts of December twenty twenty-five. Papers give the book size and modified duration, so you find the B-P-V first, then the trigger.
+N094 + | How is the open position measured when the desk holds many currencies? Convert each to rupees. Add all the net longs, add all the net shorts, and take the higher of the two totals.
+N094 + | Never subtract one from the other, and never add both. A December twenty twenty-six paper asked this as a sum with no options. On that figure the bank holds capital of nine per cent.
+N102a + | Add the gaps by size, ignoring plus or minus: a gap of one hundred and a gap of minus one hundred make two hundred, not zero.
+N102a + | A bank with stronger risk measures may set tenor-wise P-V-zero-one and VaR limits in place of this gap limit. In December twenty twenty-six, the gap limit came as a case with buckets from overnight to a few months.
+N106 + | A December twenty twenty-five paper asked about the daylight limit and daylight loss. A larger daylight limit still lets a loss build up within the day, and the stop-loss is what cuts it off.
+N129 + | For bonds the same idea is called D-v-P, delivery versus payment, which you met with C-C-I-L: the bond moves only if the money moves. A December twenty twenty-six paper asked D-v-P and its three models.
+N190 + | Now a full desk case in the style of recent papers. Coastal Bank has total capital of eight hundred crore. Its Board's overnight limit is twenty per cent of capital, and its gap limit five times capital.
+N190 + | Step one: its bond desk holds sixty crore with modified duration four, and a stop-loss of one crore twenty lakh. What is the B-P-V?
+N190 + | Sixty crore times four times zero point zero zero zero one: two lakh forty thousand rupees per basis point.
+N190 + | Step two: how many basis points before the stop-loss blows?
+N190 + | One crore twenty lakh divided by two lakh forty thousand: fifty basis points.
+N190 + | Step three: at close, the forex desk is dollars long ninety-five crore, euros short sixty, pounds long forty-five, yen short fifty. The open position, and is it within the Board's limit?
+N190 + | Longs add to one hundred forty, shorts to one hundred ten; take the higher, one hundred forty crore. The Board's limit is one hundred sixty crore, so it is within.
+N190 + | Step four: the capital on that position, at nine per cent?
+N190 + | Twelve crore sixty lakh.
+N190 + | Step five: the dollar gaps by bucket are plus one fifty, minus four hundred, plus five hundred and minus three fifty crore. The aggregate gap, and is it within the Board's limit?
+N190 + | Add them by size: one thousand four hundred crore. The Board's limit is five times eight hundred, four thousand crore, so it is well within.
+N195 + | Now a past-exam round. Question one, three statements. One: the overnight and gap limits need R-B-I's prior approval. Two: the Board's Risk Management Committee approves market-risk limits and A-L-C-O sees they are kept. Three: the Mid-Office reports to A-L-C-O independently of the treasury. Which are correct?
+N195 + | Two and three. The Board fixes the limits within R-B-I's ceilings and only informs R-B-I.
+N195 + | Question two, type the answer. Total capital twelve hundred crore. At close: dollars long one hundred ten crore, pounds long seventy, euros short one hundred thirty-five, Swiss francs short sixty-five. The open position, and the capital at nine per cent?
+N195 + | Longs one hundred eighty, shorts two hundred: the open position is two hundred crore, inside the ceiling of three hundred. Capital: eighteen crore.
+N195 + | Question three, type the answer. A fifty-crore bond book has modified duration six and a stop-loss of seventy-five lakh. How many basis points trigger it?
+N195 + | Twenty-five. The B-P-V is three lakh, and seventy-five lakh divided by three lakh is twenty-five.
+N195 + | Question four, three statements. One: C-L-S uses payment versus payment. Two: under D-v-P One, bonds settle gross and money net. Three: under D-v-P Three, both settle net. Which are correct?
+N195 + | One and three. D-v-P One is gross for both; gross bonds with net money is D-v-P Two.
+N195 + | Question five. Gaps of plus two hundred, minus three hundred and plus one hundred crore. The aggregate gap?
+N195 + | Six hundred crore, added by size. Zero, from netting the signs, is the trap.
 ```
 
 ## Facts to add

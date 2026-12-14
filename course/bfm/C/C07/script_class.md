@@ -213,6 +213,9 @@ N069 · Remember, a basis point is zero point zero one per cent.
 N070 · Notice one more thing. The bigger the B-P-V, the fewer basis points before the stop-loss is reached.
 > 1 N: "Bigger BPV → stop-loss reached sooner" · 2 M: node "stop-loss"
 
+N070a · Stop-loss came as a five-mark case in all three shifts of December twenty twenty-five. Papers give the book size and modified duration, so you find the B-P-V first, then the trigger.
+> 1 C: card "Dec 2025: stop-loss = 5-mark case, all 3 shifts · book + MD → BPV → trigger" [F5]
+
 N071 · So the first part of our question is answered.
 
 N072 · The Board's committee fixes the stop-loss, Farhan watches it, and for Meera the number is forty basis points.
@@ -280,6 +283,12 @@ N093 · If an overnight position goes wrong, that cushion takes the hit, so a bi
 N094 · The overnight limit can be at most twenty-five per cent of total capital: a quarter.
 > 1 C: card "NOOPL ≤ 25 % of total capital" [F8] · 2 B: box "¼"
 
+N094a · How is the open position measured when the desk holds many currencies? Convert each to rupees. Add all the net longs, add all the net shorts, and take the higher of the two totals.
+> 1 N: "Shorthand: Σ net longs vs Σ net shorts (in ₹) → take the higher" [F8]
+
+N094b · Never subtract one from the other, and never add both. A December twenty twenty-six paper asked this as a sum with no options. On that figure the bank holds capital of nine per cent.
+> 1 C: trap card "longs − shorts ✗ · longs + shorts ✗ · higher of the two ✓ · capital 9%" [F8]
+
 N095 · Imran's open dollars are tonight's problem. The second limit looks further ahead, at dollars the bank will receive and pay on future dates.
 > 1 C: card "Aggregate Gap Limit" [F9]
 
@@ -302,6 +311,12 @@ N102 · But the gaps across the coming months may add up to six thousand crore.
 N102a · A gap is a smaller risk. The bank both receives and pays those dollars; only the dates differ.
 > 1 B: box "¼ overnight position · 6 × gaps"
 
+N102b · Add the gaps by size, ignoring plus or minus: a gap of one hundred and a gap of minus one hundred make two hundred, not zero.
+> 1 N: "Aggregate gap = Σ |gaps| · +100 and −100 → 200, not 0" [F9]
+
+N102c · A bank with stronger risk measures may set tenor-wise P-V-zero-one and VaR limits in place of this gap limit. In December twenty twenty-six, the gap limit came as a case with buckets from overnight to a few months.
+> 1 N: "Stronger banks: tenor-wise PV01 + VaR in place of AGL · Dec 2026: AGL bucket case" [F9]
+
 N103 · These are RBI's outer ceilings. Inside them, the bank's own Board fixes its actual figures, and informs RBI straight away.
 
 N103a · RBI's prior approval is not needed.
@@ -315,6 +330,9 @@ N105 · Which would you make larger, his daylight limit or his overnight limit?
 
 N106 · The daylight limit. During the day, Imran is at his screen and can close a position in minutes. At night, nobody can.
 > 1 C: card "Daylight limit > overnight limit ✓" [F7] · 2 M: node "forex limits"
+
+N106a · A December twenty twenty-five paper asked about the daylight limit and daylight loss. A larger daylight limit still lets a loss build up within the day, and the stop-loss is what cuts it off.
+> 1 C: card "Dec 2025: daylight limit + daylight loss · stop-loss cuts it" [F7]
 
 N107 · So before he leaves, Imran sells enough dollars to bring his open position within his overnight share.
 
@@ -385,6 +403,9 @@ N128 · Ever since, settlement risk has also been called Herstatt risk.
 
 N129 · The cure is a system called C-L-S, Continuous Linked Settlement. It pays both currencies together, or neither, so nobody pays first.
 > 1 C: card "CLS: both legs together, or neither · netting reduces it · G-secs already settle delivery-versus-payment" [F18]
+
+N129a · For bonds the same idea is called D-v-P, delivery versus payment, which you met with C-C-I-L: the bond moves only if the money moves. A December twenty twenty-six paper asked D-v-P and its three models.
+> 1 N: "Bonds: DvP (bond moves only if money moves) · Dec 2026: DvP models" [F18]
 
 N130 · And the control that keeps any one failure small?
 
@@ -567,6 +588,39 @@ N189 · Because over ten days, bad days and good days partly cancel out, so the 
 N190 · So Meera's one crore becomes about three point one six crore over ten days.
 > 1 S: keys "3.1623 × 1 = 3.1623" · 2 N: "1-day ₹1 cr → 10-day ≈ ₹3.16 cr" [F20]
 
+N190a · Now a full desk case in the style of recent papers. Coastal Bank has total capital of eight hundred crore. Its Board's overnight limit is twenty per cent of capital, and its gap limit five times capital.
+> 1 S: case board "Coastal Bank · capital ₹800 cr · Board overnight limit 20% · gap limit 5×" [F8, F9]
+
+N190b · Step one: its bond desk holds sixty crore with modified duration four, and a stop-loss of one crore twenty lakh. What is the B-P-V?
+> 1 N: "Bond desk ₹60 cr · MD 4 · stop-loss ₹1.20 cr · BPV?" · H: 10 s [F5]
+
+N190c · Sixty crore times four times zero point zero zero zero one: two lakh forty thousand rupees per basis point.
+> 1 N: "60 cr × 4 × 0.0001 = ₹2.40 lakh per bp ✓"
+
+N190d · Step two: how many basis points before the stop-loss blows?
+> 1 N: "bps to trigger?" · H: 8 s
+
+N190e · One crore twenty lakh divided by two lakh forty thousand: fifty basis points.
+> 1 N: "120 ÷ 2.4 = 50 bps ✓"
+
+N190f · Step three: at close, the forex desk is dollars long ninety-five crore, euros short sixty, pounds long forty-five, yen short fifty. The open position, and is it within the Board's limit?
+> 1 N: "USD +95 · EUR −60 · GBP +45 · JPY −50 (₹ cr) · NOOP? within?" · H: 12 s [F8]
+
+N190g · Longs add to one hundred forty, shorts to one hundred ten; take the higher, one hundred forty crore. The Board's limit is one hundred sixty crore, so it is within.
+> 1 N: "Longs 140 · shorts 110 → NOOP 140 · Board limit 160 ✓" [F8]
+
+N190h · Step four: the capital on that position, at nine per cent?
+> 1 N: "Capital at 9%?" · H: 6 s
+
+N190i · Twelve crore sixty lakh.
+> 1 N: "140 × 9% = ₹12.60 cr ✓"
+
+N190j · Step five: the dollar gaps by bucket are plus one fifty, minus four hundred, plus five hundred and minus three fifty crore. The aggregate gap, and is it within the Board's limit?
+> 1 N: "Gaps +150 · −400 · +500 · −350 · aggregate? within?" · H: 10 s [F9]
+
+N190k · Add them by size: one thousand four hundred crore. The Board's limit is five times eight hundred, four thousand crore, so it is well within.
+> 1 N: "150 + 400 + 500 + 350 = 1,400 · Board limit 4,000 ✓" [F9]
+
 ## Close
 
 N191 · Let's test the whole day with one audit. Three things happened at South Bank this month.
@@ -582,6 +636,36 @@ N194 · How many of these are control failures?
 
 N195 · All three. A limit was broken, the broker cap was crossed without written reasons, and the Back Office was bypassed.
 > 1 N: "All 3 ✓" [F3, F8, F11]
+
+N195a · Before we close the desk, five questions in the forms the examiner uses. Question one, three statements. One: the overnight and gap limits need R-B-I's prior approval. Two: the Board's Risk Management Committee approves market-risk limits and A-L-C-O sees they are kept. Three: the Mid-Office reports to A-L-C-O independently of the treasury. Which are correct?
+> 1 S: board "Past-exam round" · 2 N: "1 RBI prior approval · 2 RMC approves, ALCO keeps · 3 Mid-Office → ALCO" · H: 8 s [F3, F5]
+
+N195b · Two and three. The Board fixes the limits within R-B-I's ceilings and only informs R-B-I.
+> 1 N: "2 and 3 ✓ · 1 ✗ (Board fixes, informs RBI)" [F5, F8]
+
+N195c · Question two, type the answer. Total capital twelve hundred crore. At close: dollars long one hundred ten crore, pounds long seventy, euros short one hundred thirty-five, Swiss francs short sixty-five. The open position, and the capital at nine per cent?
+> 1 N: "Capital 1,200 · +110 · +70 · −135 · −65 · NOOP? capital?" · H: 12 s [F8]
+
+N195d · Longs one hundred eighty, shorts two hundred: the open position is two hundred crore, inside the ceiling of three hundred. Capital: eighteen crore.
+> 1 N: "Longs 180 · shorts 200 → NOOP 200 (ceiling 300) · 9% = ₹18 cr ✓" [F8]
+
+N195e · Question three, type the answer. A fifty-crore bond book has modified duration six and a stop-loss of seventy-five lakh. How many basis points trigger it?
+> 1 N: "₹50 cr · MD 6 · stop-loss ₹75 lakh · bps?" · H: 10 s [F5]
+
+N195f · Twenty-five. The B-P-V is three lakh, and seventy-five lakh divided by three lakh is twenty-five.
+> 1 N: "BPV ₹3 lakh · 75 ÷ 3 = 25 bps ✓"
+
+N195g · Question four, three statements. One: C-L-S uses payment versus payment. Two: under D-v-P One, bonds settle gross and money net. Three: under D-v-P Three, both settle net. Which are correct?
+> 1 N: "1 CLS = PvP · 2 DvP-I: gross bonds, net money · 3 DvP-III: net-net" · H: 8 s [F18]
+
+N195h · One and three. D-v-P One is gross for both; gross bonds with net money is D-v-P Two.
+> 1 N: "1 and 3 ✓ · DvP-I = gross-gross · 2 = DvP-II" [F18]
+
+N195i · Question five. Gaps of plus two hundred, minus three hundred and plus one hundred crore. The aggregate gap?
+> 1 N: "Gaps +200 · −300 · +100 · aggregate?" · H: 6 s [F9]
+
+N195j · Six hundred crore, added by size. Zero, from netting the signs, is the trap.
+> 1 N: "600 ✓ · 0 (netted) ✗" [F9]
 
 N196 · Now say three things to yourself: who fixes the stop-loss, the two settlement losses, and what VaR is. Pause me if you need longer.
 > 1 S: Mind Map C branch "Risk control" with blank twigs · H: 15 s

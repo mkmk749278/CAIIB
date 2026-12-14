@@ -311,7 +311,7 @@ N082a · One more use. To protect a two-year holding, keep the portfolio's durat
 N083 · That's how desks cut risk before a rate hike. R-B-I's market-risk capital uses the same modified-duration idea, which we meet next class.
 > 1 N: "Duration method: 15 time bands · 3 zones · yield shifts 0.6–1.0 pp · 5 % vertical disallowance · today Capital Adequacy Directions 2025 Ch IV Sec D · from 1 Apr 2027 Market Risk Directions 2026 paras 47–50" [F21]
 
-N083a · Now a case in today's style, the half-yearly way. Meera holds five crore face value of a two-year G-sec, eight per cent coupon paid half-yearly, priced to yield six per cent.
+N083a · Time to build that half-yearly table, as promised. Meera holds five crore face value of a two-year G-sec, eight per cent coupon paid half-yearly, priced to yield six per cent.
 > 1 S: case board "Meera · ₹5 cr FV · 2-yr G-sec · 8% half-yearly · YTM 6%" [F3, F23]
 
 N083b · Step one: per hundred, the half-year coupon is four, the half-year yield three per cent, and there are four periods. Discount each flow by one point zero three. What is the price?
@@ -338,7 +338,7 @@ N083h · Step four: B-P-V on her lot, and the loss if yields rise forty basis po
 N083i · Market value is about five crore eighteen lakh. Times one point eight three, times zero point zero zero zero one: about nine thousand five hundred rupees per basis point. Forty basis points cost about three lakh eighty thousand.
 > 1 N: "MV ≈ ₹5.18 cr × 1.83 × 0.0001 ≈ ₹9,500 per bp · × 40 ≈ ₹3.8 lakh" [F14]
 
-N083j · Now a past-exam round. Question one, type the answer. A bond book falls thirty-six thousand rupees when yields rise zero point two zero per cent. Its B-P-V?
+N083j · Last stretch: six questions shaped like the ones IIBF has set. Question one, type the answer. A bond book falls thirty-six thousand rupees when yields rise zero point two zero per cent. Its B-P-V?
 > 1 S: board "Past-exam round" · 2 N: "Loss ₹36,000 · yield +0.20% · BPV = ?" · H: 6 s [F14]
 
 N083k · One thousand eight hundred rupees. Zero point two zero per cent is twenty basis points; thirty-six thousand divided by twenty.

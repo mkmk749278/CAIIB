@@ -345,7 +345,7 @@ N097 · N-E-F-T, allowed up to fifty thousand rupees in cash. Third: a sixty cro
 N098 · A twenty-digit L-E-I, mandatory from fifty crore upward.
 > 1 N: "3. 20-digit LEI ✓" · 2 S: blank mind-map branch with 4 empty boxes
 
-N098a · Now one case in today's style, where you build each number yourself. On a Monday, South Bank's treasury does two outright trades in the same G-sec on N-D-S-O-M.
+N098a · One more trade, and this time you build every number yourself. On a Monday, South Bank's treasury does two outright trades in the same G-sec on N-D-S-O-M.
 > 1 S: case board "South Bank treasury · Monday · two NDS-OM trades, same G-sec" [F19, F23]
 
 N098b · Meera buys two hundred forty crore face value at ninety-eight rupees fifty paise per hundred. Later she sells one hundred fifty crore face value at ninety-nine rupees twenty paise.
@@ -363,7 +363,7 @@ N098e · Step two: the net cash. Buy outflow: two four zero, times, nine eight p
 N098f · Eighty-seven crore sixty lakh. The buy costs two hundred thirty-six crore forty lakh, the sale brings one hundred forty-eight crore eighty lakh, and only the difference moves.
 > 1 N: "236.40 − 148.80 = ₹87.60 cr paid ✓" [F23]
 
-N098g · Now a past-exam round, in the forms the papers use. Question one, three statements on R-T-G-S. One: it settles on a day-end net basis. Two: it settles interbank and customer transfers instantly. Three: its minimum is two lakh rupees with no upper ceiling. Which are correct?
+N098g · Six questions the papers have used, in their own forms. Question one, three statements on R-T-G-S. One: it settles on a day-end net basis. Two: it settles interbank and customer transfers instantly. Three: its minimum is two lakh rupees with no upper ceiling. Which are correct?
 > 1 S: board "Past-exam round" · 2 N: "1 day-end net · 2 instant, interbank + customer · 3 min ₹2 lakh, no cap" · H: 6 s [F3]
 
 N098h · Two and three only. Day-end net is N-E-F-T's batching, never R-T-G-S.

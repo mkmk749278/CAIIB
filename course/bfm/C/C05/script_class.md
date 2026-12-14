@@ -363,7 +363,7 @@ N107 · Answers: one, lower, because an inverted curve slopes downward; two, zer
 N108 · Sovereign bonds still carry rate, reinvestment and liquidity risk, and the curve maps rates across time.
 > 1 M: Mind Map C (6 o'clock) → "Bonds → Yield Curve & Risks" [F33, F34]
 
-N108a · Now a case in today's style, each number feeding the next. Meera buys ten crore face value of an eight point one zero per cent G-sec, half-yearly, two years left, at a clean price of ninety-eight, forty days after its last coupon.
+N108a · Let's give Meera one more purchase, where each number feeds the next. Meera buys ten crore face value of an eight point one zero per cent G-sec, half-yearly, two years left, at a clean price of ninety-eight, forty days after its last coupon.
 > 1 S: case board "Meera · ₹10 cr FV · 8.10% G-sec · half-yearly · 2 y left · clean 98.00 · 40 days after coupon" [F28, F30]
 
 N108b · Step one: its current yield?
@@ -393,7 +393,7 @@ N108i · Step four: what does South Bank pay, and where does the broken-period i
 N108j · Nine crore eighty-nine lakh in all. Nine lakh of it is broken-period interest, charged to Profit and Loss, never added to cost.
 > 1 N: "₹9.89 cr paid · ₹9 lakh BPI → P&L, not cost ✓" [F31]
 
-N108k · Now a past-exam round. Question one: which of these is not an approved S-L-R security: Central dated G-secs, Cash Management Bills, STRIPS, or the Government's oil and fertiliser special bonds?
+N108k · Six questions from past papers, rebuilt with our numbers. Question one: which of these is not an approved S-L-R security: Central dated G-secs, Cash Management Bills, STRIPS, or the Government's oil and fertiliser special bonds?
 > 1 S: board "Past-exam round" · 2 N: "Not SLR? dated G-secs · CMBs · STRIPS · oil / fertiliser bonds" · H: 5 s [F14]
 
 N108l · The oil and fertiliser bonds. Special securities, like corporate bonds, are non-S-L-R.
