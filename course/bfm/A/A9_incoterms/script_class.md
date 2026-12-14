@@ -1,6 +1,6 @@
 # A07 · "Whose ship is it?" (Incoterms) · CLASS EDITION (script c1, with cue sheet)
 
-- **pq (2026-12-14): past-question pass, own pass** (old `script.md` converted to the class edition; recall rows in `research/bfm/recalls/bank_mapped.csv` audited: 11 rules / 4 groups, DDP most for seller and best deal for buyer, CIF cost / insurance / freight = seller, 110 % cover all COVERED; Dec 2023 case and Dec 2025 / Dec 2026 forms added as mentions, a branch case and a 5-question round). Content review pending (with batch pastq5).
+- **pq (2026-12-14): past-question pass, own pass** (old `script.md` converted to the class edition; recall rows in `research/bfm/recalls/bank_mapped.csv` audited: 11 rules / 4 groups, DDP most for seller and best deal for buyer, CIF cost / insurance / freight = seller, 110 % cover all COVERED; Dec 2023 case and Dec 2025 / Dec 2026 forms added as mentions, a branch case and a 5-question round). **LOCKED 2026-12-14**: content review `course/bfm/_batches/review_pastq5.md` (with A20–A22) 0 H / 7 M / 12 L fixed (A07: L12 case figure).
 - **Old version**: `script.md` (the locked template sample, r5 render); its facts stay in `claims.csv`.
 - **Syllabus**: Incoterms part of A4 (trade documents and terms). Course order v4: A06 → **A07** → A08.
 - **Facts**: `claims.csv` (ICC Incoterms 2020 pages and publication 723E; UCP 600 Arts. 5, 28).
@@ -143,7 +143,7 @@ N30 · And customs is simple. Export clearance is the seller's job in every rule
 N31 · Easy way to remember the four groups: E for exit, the goods leave from the seller's door. F for free, the seller is free of the main freight. C for carriage paid, but the risk has already gone. And D for delivered, right there at the destination.
 > 1 C: card 'E exit · F free · C carriage paid · D delivered' · 2 M: node 'The road (E F C D)'
 
-N31a · Try the road on a new rule. Under C-P-T, where does the risk pass? Some of you will say at the destination, because carriage is paid till there. Others will say when the goods go to the carrier. Which is it?
+N31a · Try the road on a new rule. Under C-P-T, where does the risk pass: at the destination, because carriage is paid till there, or when the goods go to the carrier?
 > 1 N: bubbles 'destination' / 'first carrier' · H: 5 s
 
 N32 · When it's handed to the first carrier. It's a C rule: the seller pays the carriage, but the baton has already gone. Same story as C-I-F.
@@ -240,17 +240,17 @@ N57 · One lakh twenty-five thousand four hundred, into one point one. One lakh 
 N57a · Before the round, one branch file in today's style. A Coimbatore pump maker ships a container to Hamburg on C-I-P Hamburg, Incoterms twenty twenty, under an L-C from the buyer's bank. The container is handed to the carrier at an inland container depot.
 > 1 S: case card 'Pump maker · CIP Hamburg · container handed over at ICD · LC (illustrative)'
 
-N57b · Step one: her price to the carrier is thirty thousand euros, the carriage to Hamburg one thousand eight hundred, the insurance premium two hundred. What is her C-I-P price?
-> 1 S: 'Step 1 · 30,000 + 1,800 + 200 = ?' · H: 8 s
+N57b · Step one: her price to the carrier is thirty-one thousand euros, the carriage to Hamburg one thousand eight hundred, the insurance premium two hundred. What is her C-I-P price?
+> 1 S: 'Step 1 · 31,000 + 1,800 + 200 = ?' · H: 8 s
 
-N57c · Thirty thousand plus one thousand eight hundred plus two hundred: thirty-two thousand euros.
-> 1 S: keys '30000 + 1800 + 200 = 32000' · 2 N: 'CIP price €32,000'
+N57c · Thirty-one thousand plus one thousand eight hundred plus two hundred: thirty-three thousand euros.
+> 1 S: keys '31000 + 1800 + 200 = 33000' · 2 N: 'CIP price €33,000'
 
 N57d · Step two: the L-C says nothing about the insurance amount. What minimum cover, and what kind of cover, does C-I-P ask for?
 > 1 S: 'Step 2 · cover amount and kind?' · H: 8 s
 
-N57e · Thirty-two thousand into one point one: thirty-five thousand two hundred euros. And under C-I-P, wide cover: Institute Cargo Clauses A, unless the parties agree otherwise.
-> 1 S: keys '32000 × 1.1 = 35200' · 2 N: '€35,200 · Clauses A (CIP)'
+N57e · Thirty-three thousand into one point one: thirty-six thousand three hundred euros. And under C-I-P, wide cover: Institute Cargo Clauses A, unless the parties agree otherwise.
+> 1 S: keys '33000 × 1.1 = 36300' · 2 N: '€36,300 · Clauses A (CIP)'
 
 N57f · Step three: a forklift drops the container at the depot after the carrier has taken charge. Whose risk?
 > 1 S: 'Step 3 · damage at the ICD, after handover?' · H: 6 s

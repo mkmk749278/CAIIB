@@ -1,5 +1,6 @@
 # A21 · "Who sets the rules: RBI, FEMA, AD categories, FEDAI" · CLASS EDITION (script c5, with cue sheet)
 * Status: **c5 locked (2026-12-13, batch 5)**: strict Gemini listen-and-adjust 7/7 → 9/9 (`gemini_edits_batch5.md`), every edit checked; content review `course/bfm/_batches/review_batch5.md` 0 H / 0 M / 3 L, fixed (N072 asks its question; Claude moved Gemini's inline holds into the cues, checks hold 8 s). Previous version kept as `script_class_c4.md`. Earlier: **c4 (2026-12-06): FEDAI Rule 4.6 added (Vostro-to-Vostro Form A3: 5 working days, ₹1,000 a day, ₹10,000 cap on late claims; N088f–j, one sum); N085 folded into N084 for time; voice page rebuilt, 2 parts 8,374 · 4,703 chars (artifact below is still c3: re-publish); `c4_changes.md`.** Before: **c3 LOCKED (2026-12-06)**: review c1 (ADOPT WITH FIXES) → c2 author pass → re-review c2 (ADOPT WITH FIXES, 0 H, 1 M, 5 L) → c3 applies all six; the reviewer cleared c3 to lock without another round. Voice page: `voice_page_class.html` (2 parts: 8,374 · 4,100 chars) https://claude.ai/artifact/H5RFFdcYiH6FaT6ChtWZpK
+- **pq5 (2026-12-14) LOCKED: past-question pass, batch 5** (Gemini audit + edits checked by Claude; `course/bfm/_batches/review_pastq5.md` 0 H / 7 M / 12 L fixed).
 * Plan: course/bfm/A/plans_A.md §A21 (v3 depth pass; all 6 v3 additions covered; technology moved to A22). Course order v4: A20 → A21 → A22.
 * Syllabus: A1.6 (RBI / FEDAI guidelines — with A01, A03, A06), A8.2 (RBI: role and exchange control regulations in India), A8.3 (FEMA 1999), A8.4 (Role of FEDAI and FEDAI rules).
 * Facts: A21_fact_sheet, rows cited as [F1]–[F45]. Sums: A21_numericals (verified two independent ways in Python Decimal). Practice: A21_practice.
@@ -121,8 +122,8 @@ N028 · Sections ten to twelve cover Authorised Persons: R-B-I licenses them, is
 N028a · Two duties sit on every Authorised Person. Section ten-four: follow R-B-I's directions and never step outside its authorisation. Section ten-five: before a customer's deal, take a declaration that it will not break F-E-M-A. If the customer won't give it, the bank refuses in writing and, if it suspects a breach, reports to R-B-I.
 > 1 N: 's. 10(4): follow RBI directions, stay inside authorisation · s. 10(5): customer declaration → refuse in writing + report' [F11]
 
-N028b · December twenty twenty-three asked about exactly these compliance duties of A-D Category-One banks. Newer papers wrap them in a branch scene, and the trap is a deal put through on the customer's word alone.
-> 1 N: 'Asked Dec 2023: AD Cat-I compliance' · 2 C: trap card 'deal on customer's word alone ✗'
+N028b · December twenty twenty-three asked about exactly these compliance duties of A-D Category-One banks. Keep the order clear: the bank's authorisation comes first. A customer's declaration never lets a bank do a deal outside it.
+> 1 N: 'Asked Dec 2023: AD Cat-I compliance' · 2 C: trap card 'declaration ≠ permission to go outside authorisation' [F11]
 
 
 N029 · Under section eleven, sub-section three, R-B-I can fine a non-compliant Authorised Person ten thousand rupees plus two thousand daily.
@@ -335,7 +336,7 @@ N081 · Section twelve. Keep that in mind because many bankers confuse F-E-D-A-I
 N082 · F-E-D-A-I, the Foreign Exchange Dealers' Association of India, began in nineteen fifty-eight as an association of banks dealing in forex; today it is a not-for-profit company.
 > 1 N: "FEDAI: 1958 association · now a not-for-profit company · members: ADs" [F29]
 
-N082a · The full form of F-E-D-A-I was itself a June twenty twenty-three question. Newer papers go further and swap roles: F-E-D-A-I called a bank supervisor, or given F-B-I-L's daily reference rate.
+N082a · The full form of F-E-D-A-I was itself a June twenty twenty-three question. Expect it next to the roles it does not have: bank supervisor, or the daily reference rate, which is F-B-I-L's.
 > 1 N: 'Asked Jun 2023: FEDAI full form' · 2 C: trap card 'FEDAI ≠ supervisor · daily reference rate = FBIL' [F32, F34]
 
 
@@ -483,7 +484,7 @@ N104f · Ten thousand rupees plus eighteen per cent G-S-T: eleven thousand eight
 N104g · Step four: two years later, the same kind of breach happens again. Can it be compounded?
 > 1 S: 'Step 4 · same breach again in 2 years?' · H: 6 s
 
-N104h · No. A similar contravention repeated within three years cannot be compounded; it goes to adjudication.
+N104h · No. A similar contravention repeated within three years cannot be compounded again.
 > 1 N: 'Repeat within 3 years: not compoundable' [F16]
 
 N104i · Now the past-exam round: four questions in today's forms.

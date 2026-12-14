@@ -1,5 +1,6 @@
 # A20 · "IFSC, GIFT City, IBUs, IFSCA" · CLASS EDITION (script c4, with cue sheet)
 * Status: **c4 locked (2026-12-13, batch 5)**: strict Gemini listen-and-adjust 7/8 → 9/9 (`gemini_edits_batch5.md`), every edit checked; content review `course/bfm/_batches/review_batch5.md` 0 H / 0 M / 4 L, fixed (N015 'No.', new goodbye). Previous version kept as `script_class_c3.md`. Earlier: **c3 LOCKED (2026-12-06)**: review c1 (ADOPT WITH FIXES, 3 H, 8 M, 8 L) → c2 author pass → re-review c2 (ADOPT WITH FIXES, 0 H, 2 M, 5 L) → c3 applies all seven word for word; the reviewer cleared c3 to lock without another round. Finance Act 2026 s. 147(2) (20 of 25): re-check the enacted text at the freeze. Voice page: `voice_page_class.html` (2 parts: 8,753 · 2,706 chars) https://claude.ai/artifact/M4Vibwf9qALKo6RaT2d3ji
+- **pq5 (2026-12-14) LOCKED: past-question pass, batch 5** (Gemini audit + edits checked by Claude; `course/bfm/_batches/review_pastq5.md` 0 H / 7 M / 12 L fixed).
 * Plan: course/bfm/A/plans_A.md §A20 (all 9 v3 depth additions covered). Course order v4: A19c → A20 → A21.
 * Syllabus: A9.1 (Scope of IFSC in India), A9.2 (Opportunities at GIFT City), A9.3 (Guidelines for setting up IBUs), A9.4 (Role of IFSCA), A9.5 (Regulatory framework), A9.6 (Permissible activities at IBUs), A9.7 (Relaxations for FPI entities at GIFT City).
 * Facts: `research/bfm/facts/A9.1-A9.6_A20.md`, rows cited as [F1]–[F42]. Sums: `numericals.md` (two ways each). Practice: `practice.md`.
@@ -137,10 +138,10 @@ N036 · That ended in twenty twenty. Today one unified regulator governs I-F-S-C
 N037 · Set up on twenty-seven April twenty twenty under the I-F-S-C-A Act, twenty nineteen, it sits at GIFT City, Gandhinagar.
 > 1 N: "IFSCA: est. 27 Apr 2020 (IFSCA Act 2019, s. 4) · HQ: GIFT City, Gandhinagar" [F13]
 
-N037a · Keep two Acts apart, because options mix them. An I-F-S-C itself is approved under section eighteen of the S-E-Z Act, twenty oh five; the regulator, I-F-S-C-A, was created by the I-F-S-C-A Act, twenty nineteen.
+N037a · Keep two Acts apart, because options mix them. An I-F-S-C itself is approved under section eighteen of the S-E-Z Act, two thousand five; the regulator, I-F-S-C-A, was created by the I-F-S-C-A Act, twenty nineteen.
 > 1 C: trap card 'IFSC: SEZ Act 2005 s. 18 · IFSCA: IFSCA Act 2019' [F1, F13]
 
-N037b · December twenty twenty-six even asked how the Authority is made up: nine members, a chairperson, one each from R-B-I, S-E-B-I, I-R-D-A-I and P-F-R-D-A, two from the Finance Ministry and two more, each for a term of three years.
+N037b · December twenty twenty-six even asked how the Authority is made up: nine members, a chairperson, one each from R-B-I, S-E-B-I, I-R-D-A-I and P-F-R-D-A, two from the Finance Ministry and two more. The chairperson and the members who are not ex-officio serve three years.
 > 1 N: 'Asked Dec 2026: 9 members (Chair + RBI, SEBI, IRDAI, PFRDA + 2 Finance Ministry + 2 more) · 3-year term' [F13a]
 
 N038 · Watch four badges merge into one: I-F-S-C-A took over the powers of R-B-I, S-E-B-I, and the insurance and pension regulators, I-R-D-A-I and P-F-R-D-A, from October twenty twenty.
@@ -218,8 +219,8 @@ N056a · That twenty million dollar figure is the single most asked point here: 
 N057 · Note that the old one-I-B-U-per-bank limit was omitted in July twenty twenty-three.
 > 1 N: "Old 'one IBU per bank' cap omitted Jul 2023" [F23]
 
-N057a · Some recall answers still pick "only one I-B-U per bank". That was the old rule, before July twenty twenty-three; don't fall for it.
-> 1 C: trap card '"only one IBU" = old rule, omitted 6 Jul 2023' [F23]
+N057a · Some recall answers still pick "only one I-B-U per I-F-S-C". That was the old rule, before July twenty twenty-three; don't fall for it.
+> 1 C: trap card '"only one IBU per IFSC" = old rule, omitted 6 Jul 2023' [F23]
 
 N058 · The parent bank must submit a home-regulator No Objection Letter and a Letter of Comfort promising liquidity support.
 > 1 N: "Required: Home Regulator NOC + Parent Letter of Comfort" [F25]
@@ -399,17 +400,17 @@ N099k · Question one, three statements. One: an I-F-S-C is approved under secti
 N099l · Only one. Private banks are eligible, and the one-I-B-U limit went in July twenty twenty-three.
 > 1 N: '1 only ✓' [F1, F21, F23]
 
-N099m · Question two, the negative form. Which is NOT allowed for an I-B-U: underwriting overseas rupee bonds, an individual's savings account, lending in Mumbai's call money market, or one Special Non-Resident Rupee account for its expenses?
-> 1 S: Q2 'NOT allowed: overseas rupee bonds · individual savings · call money · SNRR account' · H: 8 s
+N099m · Question two, the negative form. Which is NOT allowed for an I-B-U: underwriting overseas rupee bonds, an individual's savings account, joining an Indian payment system such as R-T-G-S, or one Special Non-Resident Rupee account for its expenses?
+> 1 S: Q2 'NOT allowed: overseas rupee bonds · individual savings · RTGS membership · SNRR account' · H: 8 s
 
-N099n · Lending in the call money market. I-B-Us are kept out of domestic money, forex and payment systems.
-> 1 N: 'Call money ✗ (ring-fenced)' [F32]
+N099n · Joining R-T-G-S. I-B-Us are kept out of domestic money, forex and payment systems.
+> 1 N: 'Domestic payment systems ✗ (ring-fenced)' [F32]
 
 N099o · Question three: an officer says that for an Indian bank's I-B-U, R-B-I grants the licence, R-B-I stands as lender of last resort, and D-I-C-G-C insures its deposits up to five lakh rupees. How many of the three are right?
 > 1 S: Q3 'RBI licence? RBI LOLR? DICGC cover?' · H: 8 s
 
-N099p · None. I-F-S-C-A grants the licence, there is no lender-of-last-resort support, and D-I-C-G-C cover does not reach I-B-U deposits.
-> 1 N: 'None ✓ · IFSCA licence · no LOLR · no DICGC' [F15, F18, F19]
+N099p · None. I-F-S-C-A grants the licence, there is no lender-of-last-resort support, and deposit cover can never be assumed: it applies only where the D-I-C-G-C Act applies.
+> 1 N: 'None ✓ · IFSCA licence · no LOLR · DICGC only where its Act applies' [F15, F18, F19]
 
 N099q · Question four, three statements. One: an I-F-S-C unit may deduct all its eligible income for twenty consecutive years of its choice out of twenty-five. Two: an I-B-U keeps C-R-R and S-L-R on deposits from companies. Three: eligible foreign-currency trades on I-F-S-C exchanges pay no Securities Transaction Tax. Which are correct?
 > 1 S: Q4 statements '1 tax 20 of 25 yrs · 2 CRR/SLR on company deposits · 3 no STT on IFSC exchanges' · H: 10 s

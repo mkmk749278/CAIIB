@@ -1,5 +1,6 @@
 # A22 · "The paper trail goes digital" · CLASS EDITION (script c4, with cue sheet)
 
+- **pq5 (2026-12-14) LOCKED: past-question pass, batch 5** (Gemini audit + edits checked by Claude; `course/bfm/_batches/review_pastq5.md` 0 H / 7 M / 12 L fixed).
 
 - **Status**: **c4 locked (2026-12-13, batch 5)**: strict Gemini listen-and-adjust 7/8 → 9/9 (`gemini_edits_batch5.md`), every edit checked; content review `course/bfm/_batches/review_batch5.md` 0 H / 0 M / 4 L, fixed (new goodbye; N089 ReBIT wording). Previous version kept as `script_class_c3.md`. Earlier: **c3 LOCKED (2026-12-06)**: review c1 (ADOPT WITH FIXES, 2 H, 6 M, 10 L) → c2 author pass → re-review c2 (ADOPT WITH FIXES, 0 H, 1 M, 7 L) → c3 applies all eight; the reviewer cleared c3 to lock without another round. Voice page: `voice_page_class.html` (2 parts: 9,014 · 4,561 chars) https://claude.ai/artifact/KKZiXyXJvz2zH8wqJYeBFr
 - **Plan**: `course/bfm/A/plans_A.md` §A22 (new in v3; all 7 v3 additions covered). Course order v4: A21 → **A22** → AR.
@@ -183,7 +184,7 @@ N039 · Write this down: I-D-R-B-T initiated Indian banking blockchain work with
 > 1 C: card "IDRBT Jan 2017: Blockchain White Paper & sight-LC PoC · Jan 2019 Blueprint" [F23] · 2 B: box "IDRBT Jan 2017"
 
 N039a · June twenty twenty-six went one step further and asked who carries this work into practice: a company owned by a group of leading Indian banks, the Indian Banks' Blockchain Infrastructure Company, set up to put inland L-Cs on blockchain. So: I-D-R-B-T began the research; the banks' own company runs it.
-> 1 N: 'Asked Jun 2023 → Jun 2026: IDRBT researched · banks' own company (IBBIC) runs inland LCs on blockchain' [F25]
+> 1 N: 'Asked Jun 2026: IDRBT researched · banks' own company (IBBIC) runs inland LCs on blockchain' [F25]
 
 
 N041 · Next platform: T-ReDS, Trade Receivables Discounting System, an RBI-authorised electronic network under the Payment and Settlement Systems Act for M-S-M-E invoices.
@@ -262,8 +263,8 @@ N052d · Robotic process automation hands repetitive work, like data collection 
 N052e · R-B-I's sandbox lists A-I, machine learning and data analytics among the technologies it may test.
 > 1 N: "Sandbox para 6.1.3.2: AI/ML · data analytics · blockchain · APIs" [F52]
 
-N052f · Keep the line between R-P-A and A-I sharp. R-P-A follows fixed rules and cannot make a judgment call such as a credit decision; A-I learns from data and spots patterns. June twenty twenty-six tested exactly this contrast in a set of statements.
-> 1 C: trap card 'RPA: fixed rules, no judgment ✗ credit calls · AI: learns, spots patterns' · 2 N: 'Asked Jun 2026'
+N052f · Keep the line between R-P-A and A-I sharp. R-P-A follows fixed rules and cannot make a judgment call such as a credit decision; A-I learns from data and spots patterns. Papers test exactly this contrast in a set of statements.
+> 1 C: trap card 'RPA: fixed rules, no judgment ✗ credit calls · AI: learns, spots patterns'
 
 
 N053 · Abroad, N-P-C-I International linked U-P-I with Singapore's PayNow in February twenty twenty-three, and U-P-I now works in more than ten countries.
@@ -312,8 +313,8 @@ N063 · Distributed Ledger Technology, D-L-T, is a shared database updated by co
 N064 · Each block stores the previous block's hash. Change one character and the hash breaks, while private keys sign entries and public keys verify them.
 > 1 S: chain of blocks; changing one letter turns hash red · 2 N: "Private key signs · Public key verifies" [F39]
 
-N064a · Papers love to give these three traits as statements: a ledger spread across many nodes, records that cannot be changed quietly, and entries protected by encryption. When all three are listed, all three are true.
-> 1 N: 'Three traits: distributed ledger · tamper-resistant · encrypted → all true' [F38, F39]
+N064a · Papers love to give these three traits as statements: a ledger spread across many nodes, records that cannot be changed quietly, and entries protected by cryptography. All three are true. Watch for the twisted version: one central ledger, or records the owner can quietly edit.
+> 1 N: 'Three true traits: distributed · tamper-resistant · cryptography · ✗ central ledger / editable' [F38, F39]
 
 
 N065 · Many think blockchain means Bitcoin, making Meena's invoice price visible to everyone online. True or false?
@@ -486,50 +487,44 @@ N100d · Job two: an overseas online buyer wants to pay her thirty-two thousand 
 N100e · Thirty-two thousand times eighty-five is twenty-seven lakh twenty thousand rupees. The per-transaction cap is twenty-five lakh, so no: it is two lakh twenty thousand over.
 > 1 S: keys '32000 × 85 = 2720000' · 2 N: '> ₹25 L per transaction ✗' [F32]
 
-N100f · Job three: she wants to discount an accepted invoice from an Indian buyer on T-ReDS, but fears the financier will come back to her if the buyer defaults. What do you tell her?
-> 1 S: 'Job 3 · TReDS: recourse to Meena?' · H: 6 s
+N100f · Job three: she discounts an accepted invoice from an Indian buyer on T-ReDS. Can the financier charge her the insurance premium?
+> 1 S: 'Job 3 · TReDS: insurance premium on Meena?' · H: 6 s
 
-N100g · T-ReDS discounting is without recourse to the M-S-M-E seller. If the buyer defaults, the financier cannot come back to her.
-> 1 N: 'Without recourse to the MSME seller' [F20]
+N100g · No. Insurance premiums cannot be levied on the M-S-M-E seller.
+> 1 N: 'No premium on the MSME seller' [F20]
 
-N100h · Job four: an inward payment is late, and the buyer sends a thirty-six-character code from field one-two-one of the payment message. What is it, and may a bank in between change it?
-> 1 S: 'Job 4 · 36-character code, field 121?' · H: 6 s
+N100h · Job four: an inward payment is late, and the buyer quotes a thirty-six-character tracking code. In which field of the payment message does it travel?
+> 1 S: 'Job 4 · 36-character code: which field?' · H: 6 s
 
-N100i · The U-E-T-R, the Unique End-to-end Transaction Reference. Every bank in the chain must pass it on unchanged, so the payment can be tracked.
-> 1 N: 'UETR · passed on unchanged' [F10]
+N100i · Field one-two-one. It is the U-E-T-R, the Unique End-to-end Transaction Reference.
+> 1 N: 'UETR · field 121' [F10]
 
-N100j · Now the past-exam round: five questions in today's forms.
-> 1 S: 'Past-exam round · 5 questions'
+N100j · Now the past-exam round: four questions in today's forms.
+> 1 S: 'Past-exam round · 4 questions'
 
-N100k · Question one, three statements. One: R-P-A handles rule-based, repetitive tasks. Two: R-P-A makes its own judgment on corporate credit. Three: A-I learns from data and recognises patterns. Which are correct?
-> 1 S: Q1 statements '1 RPA rule-based · 2 RPA judges credit · 3 AI learns' · H: 8 s
+N100k · Question one, three statements. One: R-P-A handles rule-based, repetitive tasks. Two: A-I can only follow fixed rules the bank writes. Three: an R-P-A bot can approve a corporate loan on its own judgment. Which are correct?
+> 1 S: Q1 statements '1 RPA rule-based · 2 AI only fixed rules · 3 RPA approves loans on judgment' · H: 8 s
 
-N100l · One and three. A judgment call is beyond R-P-A.
-> 1 N: '1 and 3 ✓'
+N100l · Only one. A-I learns from data; judgment is beyond R-P-A.
+> 1 N: '1 only ✓'
 
-N100m · Question two, the negative form, on R-B-I's regulatory sandbox. Which is NOT true: each cohort ordinarily finishes in about nine months; the applicant needs a net worth of at least twenty-five lakh rupees; crypto services are excluded; the data protection law still applies?
-> 1 S: Q2 'Sandbox NOT true: 9-month cohort · NW ≥ ₹25 L · crypto excluded · data law applies' · H: 10 s
+N100m · Question two, the negative form, on R-B-I's regulatory sandbox. Which is NOT true: cohorts ordinarily finish in about nine months; the applicant needs at least ten lakh rupees of net worth; the cross-border payments cohort closed for good in twenty twenty-one; crypto services are excluded?
+> 1 S: Q2 'Sandbox NOT true: 9-month cohort · NW ≥ ₹10 L · cross-border cohort closed 2021 · crypto excluded' · H: 10 s
 
-N100n · The twenty-five lakh net worth. Today it is ten lakh rupees.
-> 1 N: 'NW ₹25 L ✗ → ₹10 L' [F29]
+N100n · The closed cohort. It has been open on tap since September twenty twenty-two.
+> 1 N: 'On tap since Sep 2022' [F30]
 
-N100o · Question three, three statements on blockchain in Indian banks' international business. One: it digitises trade finance documents. Two: it speeds up cross-border payments. Three: Indian banks use it only for domestic K-Y-C. Which are correct?
-> 1 S: Q3 statements '1 trade documents · 2 cross-border payments · 3 only domestic KYC' · H: 8 s
+N100o · Question three, three statements on blockchain in Indian banks' international business. One: it digitises trade finance documents. Two: it speeds up cross-border payments. Three: it replaces SWIFT and the payment rails. Which are correct?
+> 1 S: Q3 statements '1 trade documents · 2 cross-border payments · 3 replaces SWIFT and rails' · H: 8 s
 
-N100p · One and two.
+N100p · One and two. The rails still settle the money.
 > 1 N: '1 and 2 ✓'
 
-N100q · Question four: which body began Indian banking's blockchain work, with a white paper in January twenty seventeen?
-> 1 S: Q4 'Who began it: Jan 2017 white paper?' · H: 5 s
+N100q · Question four, no options: in which fortnightly return does a bank report its foreign exchange transactions to R-B-I?
+> 1 S: Q4 'Fortnightly forex-transactions return?' · H: 6 s
 
-N100r · I-D-R-B-T, the Institute for Development and Research in Banking Technology.
-> 1 N: 'IDRBT' [F23]
-
-N100s · Question five, no options. A resident has received twelve inward remittances this calendar year under the Money Transfer Service Scheme, each of two thousand two hundred dollars. Is each within the cap, and how many more may she receive this year?
-> 1 S: Q5 'MTSS: 12 × USD 2,200 · within cap? how many more?' · H: 10 s
-
-N100t · Yes: the cap is two thousand five hundred dollars a remittance. Thirty a year are allowed, so thirty minus twelve: eighteen more.
-> 1 S: keys '30 − 12 = 18' · 2 N: 'Cap USD 2,500 · 30 a year' [F33]
+N100r · FETERS, the Foreign Exchange Transactions Electronic Reporting System.
+> 1 N: 'FETERS' [F58]
 
 
 N101 · Today's technology topic has six parts. Try all six before I list them.
