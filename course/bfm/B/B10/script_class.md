@@ -495,5 +495,5 @@ N116 · Next class, we control credit risk. A reviewer opens a loan file six mon
 > 1 S: preview card "Next class: Credit risk controlled, monitoring & LRM"
 
 
-N117 · That's credit risk measured, from the boardroom down to the score. Rest well, and we'll open the loan files next class.
+N117 · That's credit risk measured, from the boardroom down to the score. Enjoy your evening, and we'll open the loan files next class.
 > 1 S: closing card; map stays visible

@@ -487,5 +487,5 @@ N116 · Next class, we pour the third bucket, operational risk, into the same R-
 > 1 S: preview card "Next class: Operational Risk & Full CRAR"
 
 
-N117 · That's market-risk capital and the duration ladder complete. Rest well, and we'll take on operational risk next class.
+N117 · That's market-risk capital and the duration ladder complete. Stretch your shoulders, and we'll take on operational risk next class.
 > 1 S: end card; calm fade out

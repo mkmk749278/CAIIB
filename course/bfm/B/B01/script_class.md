@@ -616,5 +616,5 @@ N166 · If any line made you hesitate, rewatch that chapter. Small homework. Ton
 N167 · And next class, we ask who manages all this inside a bank. The risk department, or the people who make the loans? Think about it.
 > 1 S: two figures "risk department?" "the branch?" · 2 S: the question written large
 
-N168 · That's Module B begun. Rest well, and we'll meet in the next class.
+N168 · That's Module B begun. Sleep on the five doors, and we'll meet in the next class.
 > 1 N: "that's our class" · 2 S: the page closes softly; map B in the corner with its first branch lit

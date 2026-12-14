@@ -289,5 +289,5 @@ N074 · Next class, we tackle Basel Three's thirty-day survival test: the Liquid
 N075 · Your homework: write the four cumulative mismatch limits and the periodicity of all five SLS parts from memory.
 > [S | Homework card | —]
 
-N076 · Keep those ratios sharp. Rest well, and we'll take on the thirty-day survival test next class.
+N076 · Keep those ratios sharp. Grab a cup of tea, and we'll take on the thirty-day survival test next class.
 > [S | Goodbye card | —]

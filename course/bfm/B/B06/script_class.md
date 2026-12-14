@@ -457,5 +457,5 @@ N108 · Next class, we move to the trading desk. When yields move on your bank's
 > 1 N: next-class preview "Trading book: duration → market-risk capital?"
 
 
-N109 · That's credit risk weights, from loan to collateral. Put the pen down, rest well, and we'll meet on the trading desk.
+N109 · That's credit risk weights, from loan to collateral. Put the pen down, and we'll meet on the trading desk.
 > 1 S: notebook closes gently

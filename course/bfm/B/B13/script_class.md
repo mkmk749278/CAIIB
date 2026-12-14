@@ -363,5 +363,5 @@ N078 · Your homework before next class: write down the three stress-test scenar
 > [S | Homework card | —]
 
 
-N079 · Keep your maturity ladders clean. Rest well, and we'll open R-B-I's liquidity rulebook next class.
+N079 · Keep your maturity ladders clean. Go easy on yourself tonight, and we'll open R-B-I's liquidity rulebook next class.
 > [S | Goodbye card | —]

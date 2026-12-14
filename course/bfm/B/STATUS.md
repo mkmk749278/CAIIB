@@ -39,6 +39,20 @@ review with the IIBF-book check, fix until ADOPT, lock, then voice page. **Gemin
 lesson per turn; c2 Docs replace c1 (old ones moved to `<ID>/_c1/`), plus `<ID>_fix_report`. B04–B10 Gemini folders also sit in the Drive inbox, not
 pulled yet.
 
+
+## 2026-12-14: Module B joins the past-question pipeline (main session; Module B is now done in the main session)
+- B04–B10 Gemini drafts (2026-11-26, never reviewed) imported from Drive `_inbox/gemini/` into their folders; fact sheets
+  `research/bfm/facts/B3.1-B3.6-D2.1_B04.md` … `B5.1-B5.2_B10.md`.
+- B01–B03 `script.md` renamed `script_class.md` (batch tools read that name); old B01 / B11 voice pages replaced by
+  `voice_class.md` / `voice_page_class.html`.
+- Claude cleanup pass on all 20 scripts: template lines rewritten, homework chain B03 → B14b repaired (every warm-up now
+  answers the previous homework), illustrative names (South Bank / Coastal Bank / Godavari Bank; Priya, Rohan, Farhan;
+  no Kaveri / Deccan / Narmada), digits and symbols spoken as words (`tools/voice/spell_numbers.py`), review tails after
+  the goodbye in B11b–B14b folded into their chapters or dropped, goodbyes varied.
+- Gemini past-question batches pushed: pqB1 (B01 B02 B03 B04 B04b), pqB2 (B05 B06 B07 B07b B08), pqB3 (B09 B09b B10
+  B11 B11b), pqB4 (B12 B13 B13b B14 B14b). Then per batch: apply, cues, one full content review (B02–B14b never had a
+  full review), fix, lock, voice pages into the combined artifact.
+
 ## Changes wanted in shared files (for the Module A session to apply)
 - `research/bfm/coverage.csv` row C7.3 (Module C row) still names B11; the credit-derivatives comparison is taught in B11b.
   D4.2 names B13;B14 (B14b also touches it). Module A/C/D sessions please update.

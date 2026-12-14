@@ -368,5 +368,5 @@ N110 · Homework for tonight. Write the four S-R-P principles and the three quar
 N111 · And a question for next class. Inside India's nine percent minimum C-R-A-R, how much must be Common Equity Tier one?
 > 1 S: teaser card "Next class: How much of 9% CRAR must be CET1?"
 
-N112 · That's Pillars two and three done. Close your notes, rest well, and we'll stack the capital bricks next class.
+N112 · That's Pillars two and three done. Close your notes, and we'll stack the capital bricks next class.
 > 1 S: notebook closes gently

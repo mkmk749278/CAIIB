@@ -352,5 +352,5 @@ N071 · Your homework: write the seven BLR returns with their cycles and deadlin
 > [S | Homework card | —]
 
 
-N072 · That's Module B, every branch of it. Be proud of that. Rest well, and we'll pull the whole module together in the revision class.
+N072 · That's Module B, every branch of it. Be proud of that. Take tonight off, and we'll pull the whole module together in the revision class.
 > [S | Goodbye card | —]

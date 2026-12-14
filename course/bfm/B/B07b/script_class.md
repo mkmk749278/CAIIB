@@ -333,5 +333,5 @@ N094 · Homework for tonight. Three years of gross income: two hundred and forty
 N095 · Next class, we work a full exam case study, and see what happens when R-W-A jumps twenty-five percent overnight.
 > 1 C: preview card "Next class: 5-question Capital Adequacy case study + Leverage Ratio" on "Next class"
 
-N096 · All three risk buckets are in the jar, and every ratio is checked. Rest well, and we'll solve the full case next class.
+N096 · All three risk buckets are in the jar, and every ratio is checked. Well done; the full case is waiting next class.
 > 1 S: notebook closes gently; Mind Map B Branch 4 complete on "All three risk buckets"

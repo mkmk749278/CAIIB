@@ -288,5 +288,5 @@ N070 · Next class finishes liquidity and Module B with the one-year Net Stable 
 N071 · Your homework: write out the April twenty twenty-six run-off table and both Level two HQLA caps from memory.
 > [S | Homework card | —]
 
-N072 · Check the inflow cap before you divide, every time. Rest well, and we'll finish liquidity, and Module B, next class.
+N072 · Check the inflow cap before you divide, every time. That's it for today; we'll finish liquidity, and Module B, next class.
 > [S | Goodbye card | —]
