@@ -33,7 +33,7 @@ N002 · Last two classes were words. Today is numbers. By the end, you'll find a
 > 1 C: goal card "today: SD on a basic calculator · volatility over time, both ways" · 2 B: underline "both ways"
 
 N003 · And this is asked a lot. Mean, variance, standard deviation and volatility came up in seven of the last eight exam cycles, from June twenty twenty-three to December twenty twenty-six.
-> 1 S: exam chips "Statistics · 5 of 7 cycles" · "Jun 2026: variance case · mean-variance ×2" [fact sheet, exam evidence]
+> 1 S: exam chips "Statistics · 7 of 8 cycles" · "Jun 2026: variance case · mean-variance ×2"
 
 N004 · Keep the calculator next to you, and a pen. When I say try it, pause the video and press the keys yourself. Watching isn't the same as doing.
 > 1 S: the pause icon "your turn = pause and press" · 2 N: "watching ≠ doing" · H: 2 s
@@ -61,7 +61,7 @@ N010 · Now picture two branches over five days. Same average shortfall, five th
 N011 · Branch B's days are one, nine, two, ten and three thousand. Same average, five. So which branch is riskier? Same average, so the same risk?
 > 1 S: Branch B: dots "1 9 2 10 3", far from the line · 2 S: cloud "Some of you": "same average = same risk" · 3 S: cloud "Others": "B swings more" · H: 4 s
 
-N012 · Or Branch B, because it swings more? Branch B is right, and in ten minutes you'll put a number on it. Branch A will come out at about one point four. Branch B, about three point seven.
+N012 · Or Branch B, because it swings more? Branch B is right, and in ten minutes you'll put a number on it.
 > 1 S: the "Others" cloud gets a small "?" for now · 2 N: "a number for the swing: coming in chapter 2"
 
 ## Chapter 1 · Mean and deviation
@@ -176,8 +176,8 @@ N044 · A shortcut, for when the mean isn't a round number. Variance equals the 
 N045 · Try it on the bond. Squares of the values: nine, four, sixteen, one, one. They add to thirty-one. Divide by five, six point two. Minus the mean squared, one. Five point two. Same answer.
 > 1 S: the calculator "9 + 4 + 16 + 1 + 1 = 31 ÷ 5 = 6.2 − 1 = 5.2" · 2 B: box "5.2 ✓ same"
 
-N045a · Sometimes the exam gives future market scenarios with probabilities instead of past months, and this format has come up in past exams, in December twenty twenty-four.
-> 1 C: badge "Asked: Dec 2024 (probability scenarios)"
+N045a · Sometimes the exam gives future market scenarios with probabilities instead of past months. This format came up in June twenty twenty-six.
+> 1 C: badge "Asked: Jun 2026 (probability scenarios)"
 
 N045b · Because scenarios may not have equal weight, you cannot simply add the returns and divide by the count; each return must be weighted by its probability.
 > 1 C: trap card "Unequal chances: don't add and ÷ count"
@@ -288,8 +288,8 @@ N071a · In textbook and statement questions, volatility is defined in two ways:
 N071b · For example, a share moving between four hundred ninety-five and five hundred five has lower volatility than one swinging between four hundred sixty and five hundred fifty, because wider swings create larger dispersion around the mean.
 > 1 S: two price bands "495–505 (calm) · 460–550 (volatile)"
 
-N071c · In multi-statement questions, both statements are correct, so do not reject the sensitivity-plus-instability description just because you only remember standard deviation.
-> 1 C: trap card "Both definitions ✓"
+N071c · So when a question describes volatility either way, both descriptions are right.
+> 1 N: "Both descriptions ✓"
 
 N072 · Here's the question. A share's daily volatility is one percent. What's its volatility over a year of two hundred and fifty trading days? Some of you are saying: two hundred and fifty percent. Others: something smaller. Lock it.
 > 1 S: clouds "Some of you": "1% × 250 = 250%" · "Others": "smaller" · 2 C: pause card · H: 4 s
@@ -431,17 +431,17 @@ N098c · Question two, no options: a bond portfolio has daily volatility of zero
 N098d · Three percent. Twenty-five, press square root, five; zero point six times five equals three percent.
 > 1 S: answer "✓ 0.6 × 5 = 3 %"
 
-N098e · Question three, statements: Statement one, volatility is a statistical measure of dispersion around the average. Statement two, volatility combines sensitivity of a target variable with instability of underlying parameters. Statement three, variance equals the square root of standard deviation. Which statements are correct?
+N098e · Question three, statements: Statement one, volatility is a statistical measure of dispersion around the average. Statement two, volatility is usually quoted in the same units as the returns, such as percent. Statement three, variance equals the square root of standard deviation. Which statements are correct?
 > 1 C: card "Q3: three statements on volatility" · H: 8 s
 
 N098f · Statements one and two only. Statement three flips the relation: standard deviation is the square root of variance, while variance is standard deviation squared.
 > 1 S: answer "✓ 1 and 2 only"
 
-N098g · Question four: which of the following is NOT true about variance and volatility? A, variance is expressed in squared units. B, variance grows proportionally with time under independent daily moves. C, volatility grows proportionally with time under independent daily moves. D, Basel's ten-day VaR may be scaled from shorter periods by the square root of time.
+N098g · Question four: which of the following is NOT true? A, variance is expressed in squared units. B, a twenty-five-day volatility is twenty-five times the daily volatility. C, Basel's ten-day VaR may be scaled from shorter periods by the square root of time.
 > 1 C: card "Q4: NOT true?" · H: 8 s
 
-N098h · Option C is not true. Volatility grows with the square root of time, not proportionally with time.
-> 1 S: answer "✓ C · volatility ∝ √time"
+N098h · Option B is not true. Twenty-five days means the square root of twenty-five, so five times the daily volatility, not twenty-five times.
+> 1 S: answer "✓ B · √25 = 5 times"
 
 N098i · Question five, case: a debt fund returns fifteen percent in a boom with probability zero point five and five percent in a slowdown with probability zero point five. Find its expected return and variance.
 > 1 C: card "Q5: 15 % (0.5) · 5 % (0.5)" · H: 10 s

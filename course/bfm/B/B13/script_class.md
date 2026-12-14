@@ -318,7 +318,8 @@ N067f · At least annually, alongside regular operational drills.
 > [N | Answer: At least annually | F14]
 
 
-Practice, Map Recap & Homework (15:00 – 16:30)
+## Practice, Map Recap & Homework (15:00 – 16:30)
+
 N068 · Notice how every piece connects: governance sets the minimum survival horizon, while behavioural ladders and diversified funding keep you inside it.
 > [S | Strategy & Concentration Recap | F8–F9]
 

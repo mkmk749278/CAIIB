@@ -71,7 +71,7 @@ N013 · Or you might say the people who make the loans own the risk. Keep your a
 N014 · Let's start with the job itself. Last class, I gave you R-B-I's four verbs for managing risk. Can you say them?
 > 1 S: chapter title "1 · The process and the dial" · H: 4 s
 
-N015 · Identify, measure, monitor and control. R-B-I's newer operational-risk note spells out the full chain. Identify, measure and assess, monitor and control, mitigate, and report to the Board.
+N015 · Identify, measure, monitor and control. Banks also price each deal for its risk. R-B-I's newer operational-risk note spells out the full chain. Identify, measure and assess, monitor and control, mitigate, and report to the Board.
 > 1 S: a chain of five links draws as each is said [F1] · 2 B: box around "report to the Board"
 
 N016 · Mitigate just means reduce the harm. And R-B-I's nineteen ninety-nine note adds what a good set-up needs. Let me give you the main pieces.
@@ -107,7 +107,7 @@ N024 · Accept. Keep the risk, because it's small or well paid for. Every bank a
 N024a · Accepting risk is also called risk retention: the bank self-bears small, frequent expected losses through its own reserves or provisions rather than paying an outsider to insure them.
 > 1 N: "Accept = risk retention (own provisions)"
 
-N024b · Watch the exam wording trap: if a question describes setting aside internal provisions for minor routine losses, the answer is risk retention, not transfer.
+N024b · Watch the wording trap: keeping a risk and paying for it from the bank's own funds is retention, not transfer.
 > 1 C: trap card "Provisions for small losses = retention, not transfer"
 
 N025 · Quick one. A bank insures its cash in transit. Avoid, reduce, share or accept?
@@ -226,7 +226,7 @@ N058 · Now the key person. The Chief Risk Officer, the C-R-O. Who should the C-
 N059 · The top. The C-R-O reports directly to the M-D and C-E-O, or to the R-M-C-B. And if it's to the M-D and C-E-O, the R-M-C-B must meet the C-R-O alone, without the M-D, at least once a quarter.
 > 1 S: the business arrow crossed; the top arrow drawn [F14] · 2 S: a small meeting "RMCB + CRO, no MD · quarterly"
 
-N060 · Why? Independence. The C-R-O has no reporting line to any business vertical, and gets no business targets. No dual hatting either. The C-R-O can't also be the C-F-O, the C-O-O, the head of audit, or anything else.
+N060 · Why? Independence. The C-R-O has no reporting line to any business vertical, and gets no business targets. No dual hatting either. The C-R-O can't also be the C-F-O, the chief financial officer, the C-O-O, the chief operating officer, the head of audit, or anything else.
 > 1 C: rule card "CRO: no business line · no business targets · no dual hatting" [F14] · 2 B: box around "no business targets"
 
 N061 · The C-R-O is appointed for a fixed tenure, with the Board's approval. Moved or removed early only with the Board's approval, and that's reported to R-B-I's Department of Supervision.
@@ -339,6 +339,9 @@ N094 · The trend is to centralise it, R-B-I says. Then the bank sees its total 
 N095 · Is it easy? No. Three challenges. Data from every business in one place. Business pressure to stretch the limits. And a risk culture across the whole bank.
 > 1 S: three hurdles "data · business pressure · culture" [F20]
 
+N095a · Exams also name four building blocks of integrated risk management. Strategy, what risks the bank chooses. Organisation, who does what. Process, how risks are found, measured and controlled. And systems, the data and technology that hold it together.
+> 1 N: "Integrated RM: Strategy · Organisation · Process · Systems"
+
 N096 · R-B-I itself said, back in nineteen ninety-nine, that banks' information systems needed substantial upgrading. Without good data, there's no single view.
 > 1 N: "RBI 1999: MIS needs upgrading" [F20]
 
@@ -384,7 +387,7 @@ N108 · So the trap. Eight components belong to two thousand four. Five componen
 N108a · COSO's four objectives and eight components have come up repeatedly in past exams, across June twenty twenty-three, July twenty twenty-four and June twenty twenty-five.
 > 1 C: badge "Asked: Jun 2023 · Jul 2024 · Jun 2025"
 
-N108b · Watch how the examiner sets traps here: NOT or EXCEPT questions slip business targets like expected top-line growth or capital planning into the eight-component list, or mix the four objectives with the eight components.
+N108b · Watch how the examiner sets traps here: NOT or EXCEPT questions slip a business target into the eight-component list, or mix the four objectives with the eight components.
 > 1 C: trap card "Top-line growth / capital planning ✗ not COSO components"
 
 N109 · Three questions on COSO, because the exam mixes its lists. First. Under COSO two thousand four, is reporting an objective or a component?
@@ -461,7 +464,7 @@ N129 · R-B-I updated its stress-testing guidelines in twenty thirteen, in line 
 N130 · Now the last idea. How does R-B-I supervise banks? You might guess: the bigger the bank, the more often R-B-I inspects it.
 > 1 S: a big bank and a small bank, an inspector between · H: 3 s
 
-N131 · Not exactly. R-B-I moved to risk-based supervision, after a high-level committee recommended it in twenty twelve. The old way was compliance-based, with the CAMELS rating.
+N131 · Not exactly. R-B-I moved to risk-based supervision, after a high-level committee recommended it in twenty twelve. The old way was compliance-based, with the CAMELS rating, a score on capital, assets, management, earnings, liquidity and systems.
 > 1 C: card "RBS (from HLSC 2012) vs compliance-based, CAMELS" [F29, F34]
 
 N132 · The old way looked at a bank's position on one date, a snapshot. The committee called that a stock. Risk-based supervision is a flow. It looks forward, at the risks the bank will face as it carries out its plans.
@@ -476,8 +479,8 @@ N134 · So a bank with low risk and low impact may be inspected only once in two
 N135 · The rating looks at the bank's inherent risks, its controls and its capital, to judge its chance of failure. Then the bank gets a risk mitigation plan. And what passes between R-B-I and the bank stays confidential.
 > 1 S: three inputs "inherent risk · controls · capital" → "chance of failure" → "mitigation plan" [F32] · 2 N: "confidential"
 
-N135a · Because risk-based supervision catches incipient weaknesses early, it enables P-C-A, which stands for Prompt Corrective Action.
-> 1 N: "RBS spots weakness early → PCA (Prompt Corrective Action)"
+N135a · And when a bank's capital, asset quality or leverage crosses R-B-I's trigger lines, a separate framework, Prompt Corrective Action, P-C-A, puts limits on it.
+> 1 N: "PCA: separate framework · triggers on capital, asset quality, leverage"
 
 
 N136 · It needs good data, sent to R-B-I without manual handling, so off-site checks can be trusted.
@@ -501,8 +504,8 @@ N141 · So sensitivity moves one variable, a scenario moves many, and R-B-I supe
 N141a · Now let's work through a bank-level case in today's exam style, where you derive the figures step by step. A bank holds a five hundred crore rupee bond book and a one hundred crore rupee forex book, backed by eighty crore rupees of total capital.
 > 1 C: title card "Case: bond book 500 · forex book 100 · capital 80"
 
-N141b · The Board sets risk appetite at ten percent of capital, allows a risk tolerance buffer of two percent of capital above appetite, and faces a regulatory risk capacity limit at fifteen percent of capital.
-> 1 N: "Appetite 10 % · tolerance +2 % · capacity 15 %"
+N141b · The Board sets risk appetite at ten percent of capital, allows a risk tolerance buffer of two percent of capital above appetite, and estimates its risk capacity at fifteen percent of capital.
+> 1 N: "Appetite 10 % · tolerance +2 % · capacity (own estimate) 15 %"
 
 N141c · Step one: find the risk appetite limit in crore rupees. On a basic calculator, press eighty, multiply, ten, percent.
 > 1 C: card "Step 1: appetite in ₹ cr?" · keys "80 × 10 %" · H: 4 s
@@ -539,11 +542,11 @@ N144 · Share, or transfer. Three. A C-R-O is also made the bank's Chief Financi
 N145 · No. That's dual hatting, and it's not allowed. Four. Which of these is NOT one of COSO two thousand four's eight components? Event identification. Risk response. Capital planning. Monitoring.
 > 1 S: ✓ Q3 · 2 S: Q4 with four options · H: 5 s
 
-N146 · Capital planning. It's not on the list. Five, the trap one. A test replays a sharp downturn that hasn't happened yet, moving many variables. Which kind of test?
-> 1 S: ✓ Q4 · 2 S: Q5 · H: 4 s
+N146 · Capital planning. It's not on the list. Five, the trap one. A test moves interest rates, the rupee and share prices together, exactly as they moved in the two thousand eight crisis. Which kind of test?
+> 1 C: card "Q5: rates, rupee, shares move as in 2008" · H: 4 s
 
-N147 · A hypothetical scenario test. Many variables, and not from history. Count your score. Four or five, you're ready. Fewer, rewatch that chapter tonight.
-> 1 S: ✓ Q5 · 2 N: "4–5: ready · fewer: rewatch the chapter you missed"
+N147 · A historical scenario test. Many variables, and it really happened. Count your score. Four or five, you're ready. Fewer, rewatch that chapter.
+> 1 S: answer "✓ historical scenario"
 
 N147a · Now for a six-question past-exam style round. One, statements on stress testing: I, it assesses severe but plausible shocks; II, it uncovers vulnerabilities across risks for Board action; III, it is only a regulatory formality. Which are correct?
 > 1 C: title card "Past-exam round" · 2 C: "Q1: stress-test statements" · H: 5 s
@@ -557,11 +560,11 @@ N147c · Two. Which of these is NOT one of COSO two thousand and four's eight co
 N147d · Expected top-line growth. That is a business revenue target, not a COSO two thousand and four component.
 > 1 S: answer "✓ expected top-line growth"
 
-N147e · Three. When a bank breaches regulatory capital norms, R-B-I may place it under P-C-A. What is the full form of P-C-A?
-> 1 C: card "Q3: PCA full form?" · H: 4 s
+N147e · Three. Before risk-based supervision, R-B-I's approach was compliance-based. Which rating did that older approach use?
+> 1 C: card "Q3: older supervision rating?" · H: 4 s
 
-N147f · Prompt Corrective Action.
-> 1 S: answer "✓ Prompt Corrective Action"
+N147f · The CAMELS rating.
+> 1 S: answer "✓ CAMELS"
 
 
 N147i · Four. A branch creates internal provisions to absorb frequent small cash-shortage losses, and internal audit later reviews those controls. Name the risk response and audit's line of defence.
@@ -570,11 +573,11 @@ N147i · Four. A branch creates internal provisions to absorb frequent small cas
 N147j · Risk retention, also called acceptance, for self-bearing small expected losses, and the third line of defence for internal audit.
 > 1 S: answer "✓ retention · third line"
 
-N147k · Five. Who approves a bank's overall risk management policy and risk appetite, and what is the minimum meeting frequency of the R-M-C-B?
-> 1 C: card "Q5: who approves policy? RMCB meets how often?" · H: 5 s
+N147k · Five. Which committee puts the Board's credit policy into practice, and who heads it?
+> 1 C: card "Q5: who runs credit policy? who heads it?" · H: 5 s
 
-N147l · The Board of Directors approves policy and appetite, and the R-M-C-B must meet at least once every quarter.
-> 1 S: answer "✓ Board · at least quarterly"
+N147l · The Credit Risk Management Committee, C-R-M-C, headed by the chairman, the C-E-O or an executive director.
+> 1 S: answer "✓ CRMC · chairman / CEO / ED"
 
 N147m · Six, no-options numerical. A bank has two hundred and fifty crore rupees of capital and sets risk appetite at six percent of capital. A single-variable rate shock cuts its three hundred and fifty crore bond book by four percent. By how many crore rupees is the shock loss below risk appetite?
 > 1 C: card "Q6: capital 250, appetite 6 %, loss 350 × 4 %" · H: 6 s

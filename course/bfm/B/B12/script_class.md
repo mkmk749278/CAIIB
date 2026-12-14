@@ -277,7 +277,8 @@ N058j · The maximum acceptable age of data loss before systems recover.
 > [N | Answer: Maximum acceptable data loss window | F19]
 
 
-Trap Cards & Practice
+## Trap Cards & Practice
+
 N059 · Two trap cards. Trap one: Project finance. Many put it in corporate finance at eighteen per cent. Wrong: Basel puts it in commercial banking at fifteen.
 > 1 S: Trap Card 1 "Wrong: Project finance = 18% · Right: Commercial banking = 15%" [F7]
 
@@ -300,7 +301,9 @@ N063 · Key Risk Indicators, or KRIs. Three: which operational risk capital appr
 
 N064 · The Basic Indicator Approach, BIA.
 > 1 N: "Q3: Basic Indicator Approach (BIA) ✓"
-Map Recap & Close
+
+## Map Recap & Close
+
 N065 · Let's read our finished map. Operational risk has four branches.
 > 1 S: full mind map B12
 

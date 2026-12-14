@@ -8,7 +8,7 @@ cycle,exam_date,shift,source_url,source_type,timestamp,question,numbers_given,cl
 2026-12,2026-12-12,1,https\://www.youtube.com/watch?v=Pcth6tVCd8c,youtube,00:10:55,5-mark case study on Net Interest Margin (NIM) calculation using NII and average earning assets,,(Interest Earned - Interest Expense) / Average Earning Assets x 100,D,medium,r1,D05,,case,
 2026-12,2026-12-12,1,https\://www.youtube.com/watch?v=Pcth6tVCd8c,youtube,00:12:35,Question on accelerated provisioning norms for wilful defaulters/non-cooperative borrowers and fraud,,Sub-standard 25% (40% unsecured); D1 40%; D2 100%; fraud 100% over max 4 quarters,D,medium,r1,D03,,fact,
 2026-12,2026-12-12,1,https\://www.youtube.com/watch?v=Pcth6tVCd8c,youtube,00:14:35,Question on STRIPS (Separate Trading of Registered Interest and Principal of Securities) and reconstitution in G-Secs,,Splits coupon and principal into zero-coupon bonds with zero reinvestment risk,C,medium,r1,C05,,fact,
-2026-12,2026-12-12,1,https\://www.youtube.com/watch?v=Pcth6tVCd8c,youtube,00:15:55,Question on Altman Z-Score model ratios and distress/safe zone thresholds,Safe >2.99; Distress <1.81,Z = 1.2X1 + 1.4X2 + 3.3X3 + 0.6X4 + 1.0X5,B,medium,r1,B03,,fact,
+2026-12,2026-12-12,1,https\://www.youtube.com/watch?v=Pcth6tVCd8c,youtube,00:15:55,Question on Altman Z-Score model ratios and distress/safe zone thresholds,Safe >2.99; Distress <1.81,Z = 1.2X1 + 1.4X2 + 3.3X3 + 0.6X4 + 1.0X5,B,medium,r1,B10,,fact,REMAP B03→B10 (pqB1 review)
 2026-12,2026-12-12,1,https\://www.youtube.com/watch?v=Pcth6tVCd8c,youtube,00:17:35,Question on NPA classification (>90 days overdue) and secured/unsecured provisioning rates,,Sub-standard 15% secured / 25% unsecured; D1 25%; D2 40%; D3 100%,D,medium,r1,D03,D02,fact,
 2026-12,2026-12-12,1,https\://www.youtube.com/watch?v=Pcth6tVCd8c,youtube,00:18:55,"Case study on Basel III minimum capital ratios (CET-1, Tier 1, CRAR, CCB, Tier 2) and deductions",,CET-1 5.5%; Tier 1 7%; CRAR 9%; CCB 2.5% (total 11.5%); max Tier 2 2%,B,medium,r1,B05,,case,
 2026-12,2026-12-12,1,https\://www.youtube.com/watch?v=Pcth6tVCd8c,youtube,00:20:35,Question on operational risk capital charge under Basic Indicator Approach (BIA) and Standardized Approach (TSA),,BIA = 15% of 3-yr avg positive gross income (excluding zero/negative years),B,medium,r1,B07b,,fact,
@@ -169,9 +169,9 @@ cycle,exam_date,shift,source_url,source_type,timestamp,question,numbers_given,cl
 2023-06,2023-06-18,?,https\://www.youtube.com/watch?v=1OVGsMqtrYg,youtube,28:36,Impact on bank liquidity and profitability when central bank increases CRR,CRR raised from 4% to 6%,Decreases both liquidity and profitability,D,high,r1,C04,,fact,
 2023-06,2023-06-18,?,https\://www.youtube.com/watch?v=1OVGsMqtrYg,youtube,29:35,Requirements for a bank to obtain an International Banking Unit (IBU) licence in India,Min net worth INR 500 cr; parent capital USD 20 million,"Prior RBI permission, forex-dealing bank, USD 20M parent capital, foreign currency ops only",A,high,r1,A20,,fact,
 2023-06,2023-06-18,?,https\://www.youtube.com/watch?v=1OVGsMqtrYg,youtube,32:02,Meaning and formula of RAROC,,Risk-Adjusted Return on Capital (expected profit divided by risk-adjusted capital),B,high,r1,D07b,,fact,
-2023-06,2023-06-18,?,https\://www.youtube.com/watch?v=1OVGsMqtrYg,youtube,32:36,Forecast horizon period for which Altman Z-score predicts bankruptcy,,12 months,B,high,r1,B03,,fact,
+2023-06,2023-06-18,?,https\://www.youtube.com/watch?v=1OVGsMqtrYg,youtube,32:36,Forecast horizon period for which Altman Z-score predicts bankruptcy,,12 months,B,high,r1,B10,,fact,REMAP B03→B10 (pqB1 review)
 2023-06,2023-06-18,?,https\://www.youtube.com/watch?v=1OVGsMqtrYg,youtube,35:04,What PD stands for in credit risk,,Probability of Default,B,high,r1,B10,,definition,
-2023-06,,all,https\://www.youtube.com/watch?v=aBkGPL4Nm8M,youtube,03:20,Altman Z-score forecasts company bankruptcy within how many months,,12 months,B,high,r1,B03,,fact,
+2023-06,,all,https\://www.youtube.com/watch?v=aBkGPL4Nm8M,youtube,03:20,Altman Z-score forecasts company bankruptcy within how many months,,12 months,B,high,r1,B10,,fact,REMAP B03→B10 (pqB1 review)
 2023-06,,all,https\://www.youtube.com/watch?v=aBkGPL4Nm8M,youtube,05:32,Features of Cash Management Bills (CMBs),,Maturity less than 3 months (91 days),C,high,r1,B11b,,fact,
 2023-06,,all,https\://www.youtube.com/watch?v=aBkGPL4Nm8M,youtube,06:18,Difference between Banking Book and Trading Book,,,C,medium,r1,B01,,fact,
 2023-06,,all,https\://www.youtube.com/watch?v=aBkGPL4Nm8M,youtube,06:51,Forex case study on Packing Credit Loan (PCL) for an exporter,"5 marks; PCL 48,000 mentioned at 16:42",,A,medium,r1,A11b,,case,
@@ -324,7 +324,7 @@ cycle,exam_date,shift,source_url,source_type,timestamp,question,numbers_given,cl
 2026-12,2026-12-12,?,https\://ambitiousbaba.com/caiib-bfm-memory-based-paper-12th-december-2026/,web,,Repo rate case study,,,C,medium,r1,C03,,case,"REMAP C02→C03 (pastq6, Gemini)"
 2026-12,2026-12-12,?,https\://ambitiousbaba.com/caiib-bfm-memory-based-paper-12th-december-2026/,web,,Balance sheet match-the-answers question,,,D,medium,r1,D01,,fact,
 2026-12,2026-12-12,?,https\://ambitiousbaba.com/caiib-bfm-memory-based-paper-12th-december-2026/,web,,Leverage ratio question,,,B,medium,r1,B05,,fact,
-2026-12,2026-12-12,?,https\://ambitiousbaba.com/caiib-bfm-memory-based-paper-12th-december-2026/,web,,Altman Z-score question,,,B,medium,r1,B03,,fact,
+2026-12,2026-12-12,?,https\://ambitiousbaba.com/caiib-bfm-memory-based-paper-12th-december-2026/,web,,Altman Z-score question,,,B,medium,r1,B10,,fact,REMAP B03→B10 (pqB1 review)
 2026-12,2026-12-12,?,https\://ambitiousbaba.com/caiib-bfm-memory-based-paper-12th-december-2026/,web,,LCR formula,,,D,medium,r1,B14,,fact,
 2026-12,2026-12-12,?,https\://ambitiousbaba.com/caiib-bfm-memory-based-paper-12th-december-2026/,web,,Diamond Dollar Account (DDA) turnover requirement,,,A,medium,r1,A14,,fact,"REMAP A11→A14 (pastq2, Gemini)"
 2026-12,2026-12-12,?,https\://ambitiousbaba.com/caiib-bfm-memory-based-paper-12th-december-2026/,web,,Two optionless numerical questions on Net Overnight Open Position Limit (NOOPL),2 questions,,A,medium,r1,C07,,numerical-with-options,
@@ -597,7 +597,7 @@ unknown,00,000 export bill given spot rate, forward premium, and exchange margin
 2026-12,,Shift 1,https://youtu.be/6zZSTvj1y60,youtube,[6:34],Questions on Liquidity Coverage Ratio (LCR) and High Quality Liquid Assets (HQLA).,,,D,medium,r2,B14,,fact,
 2026-12,,Shift 1,https://youtu.be/6zZSTvj1y60,youtube,[7:05],Question on Domestic Systemically Important Banks (D-SIBs).,,,B,medium,r2,B05,,other,
 2026-12,,Shift 1,https://youtu.be/6zZSTvj1y60,youtube,[7:05],Question on STRIPS (Separate Trading of Registered Interest and Principal of Securities).,,,C,medium,r2,C05,,fact,
-2026-12,,Shift 1,https://youtu.be/6zZSTvj1y60,youtube,[7:05],Question on Altman Z-score concept.,,,B,medium,r2,B03,,other,
+2026-12,,Shift 1,https://youtu.be/6zZSTvj1y60,youtube,[7:05],Question on Altman Z-score concept.,,,B,medium,r2,B10,,other,REMAP B03→B10 (pqB1 review)
 2026-12,,Shift 1,https://youtu.be/6zZSTvj1y60,youtube,[7:05],Multi-step numerical on CRR and SLR requiring calculation of NDTL first.,,,D,high,r2,C04,,numerical-with-options,
 2026-12,,Shift 1,https://youtu.be/6zZSTvj1y60,youtube,[7:05],Question on bond sensitivity and analysis.,,,C,medium,r2,C06,,other,
 2026-12,,Shift 1,https://youtu.be/6zZSTvj1y60,youtube,[7:05],Case study on Basel III.,,,B,medium,r2,B04,,case,
@@ -672,7 +672,7 @@ unknown,00,000 export bill given spot rate, forward premium, and exchange margin
 2026-12,,Shift 2,https://youtu.be/l--UmfsMGfM,youtube,[21:49],Question on Diamond Dollar Account (DDA).,,,A,medium,r2,A14,,other,"REMAP A11→A14 (pastq2, Gemini)"
 2026-12,,Shift 2,https://youtu.be/l--UmfsMGfM,youtube,[23:24],Question on how much External Commercial Borrowing (ECB) can be raised given Tier 1 and Tier 2 capital.,,,A,medium,r2,A19,,numerical-with-options,
 2026-12,,Shift 2,https://youtu.be/l--UmfsMGfM,youtube,[24:25],One-liner on Treasury Management.,,,C,medium,r2,C01,,fact,
-2026-12,,Shift 2,https://youtu.be/l--UmfsMGfM,youtube,[24:25],Question on Altman Z-score.,,,B,medium,r2,B03,,other,
+2026-12,,Shift 2,https://youtu.be/l--UmfsMGfM,youtube,[24:25],Question on Altman Z-score.,,,B,medium,r2,B10,,other,REMAP B03→B10 (pqB1 review)
 2026-12,,Shift 2,https://youtu.be/l--UmfsMGfM,youtube,[25:58],"Questions on futures, options, and Asset Liability Management (ALM).",,,C,low,r2,D01b,,fact,
 2026-12,,Shift 1,https://youtu.be/nr1qlD76gak,youtube,[0:40],Case study on calculating net cash outflow for Liquidity Coverage Ratio (LCR).,,,D,high,r2,B14,,case,
 2026-12,,Shift 1,https://youtu.be/nr1qlD76gak,youtube,[2:10],"Case study on NPA provisioning covering standard (agri/MSME 0.25%, CRE 1%, CRE-RH 0.75%, others 0.4%), sub-standard, D1/D2/D3, and loss assets.",,"Standard: 0.25% agri/MSME, 0.75% CRE-RH, 1% CRE, 0.4% others; Sub-standard: 15% secured / 25% unsecured; D1: 25%/100%; D2: 40%/100%; D3/Loss: 100%",D,high,r2,D04,D03,case,
@@ -695,7 +695,7 @@ unknown,00,000 export bill given spot rate, forward premium, and exchange margin
 2026-12,,Shift 1,https://youtu.be/nr1qlD76gak,youtube,[24:43],Forex question involving USD/INR and GBP/INR conversion.,,,A,medium,r2,A04,,fact,
 2026-12,,Shift 1,https://youtu.be/nr1qlD76gak,youtube,[25:46],Case study on market repo operations.,,,C,medium,r2,C02,,case,
 2026-12,,Shift 1,https://youtu.be/nr1qlD76gak,youtube,[27:12],Question on time limit for submitting documents under an LC.,,21 calendar days,A,high,r2,A09,,fact,"REMAP A08→A09 (pastq2, Gemini)"
-2026-12,,Shift 1,https://youtu.be/nr1qlD76gak,youtube,[27:46],Case study / match-the-following on Altman Z-score safe and distress zones.,,Below 1.8 is risky/distress; above 3 is safe,B,high,r2,B03,,case,
+2026-12,,Shift 1,https://youtu.be/nr1qlD76gak,youtube,[27:46],Case study / match-the-following on Altman Z-score safe and distress zones.,,Below 1.8 is risky/distress; above 3 is safe,B,high,r2,B10,,case,REMAP B03→B10 (pqB1 review)
 2026-12,,Shift 1,https://youtu.be/nr1qlD76gak,youtube,[28:21],5-mark case study on swaps involving fixed and floating legs.,5 marks,,C,high,r2,C08b,,case,
 2026-12,,Shift 1,https://youtu.be/nr1qlD76gak,youtube,[28:52],Theory question on core Treasury functions.,,"Linking banking to international markets, liquidity/ALM management, and forex management",C,high,r2,D01b,,fact,
 2026-12,,Shift 1,https://youtu.be/nr1qlD76gak,youtube,[29:22],Case study on haircut applied to exposure (when collateral haircut is separate).,,0% haircut on exposure (100% of loan exposure taken as-is),B,high,r2,B06,,case,
@@ -747,7 +747,7 @@ unknown,00,000 export bill given spot rate, forward premium, and exchange margin
 2026-12,2026-12-12,Shift 1,https://youtu.be/Pcth6tVCd8c,youtube,[10:43],Five-mark case study on Net Interest Margin (NIM) and Net Interest Income (NII).,5 marks,NIM = (NII / Average Earning Assets) x 100,D,high,r2,D05,,case,
 2026-12,2026-12-12,Shift 1,https://youtu.be/Pcth6tVCd8c,youtube,[12:17],"Question on accelerated provisioning norms for willful defaulters, non-cooperative borrowers, and fraud.",,Sub-standard 25% secured / 40% unsecured; D1 40%; D2 100%; Fraud 100% immediately or over max 4 quarters,D,high,r2,D03,,fact,
 2026-12,2026-12-12,Shift 1,https://youtu.be/Pcth6tVCd8c,youtube,[14:19],Question on STRIPS (Separate Trading of Registered Interest and Principal of Securities) in G-Secs and reconstitution.,,Splits coupon and principal into zero-coupon bonds; zero reinvestment risk; duration equals maturity,C,high,r2,C05,C06,fact,
-2026-12,2026-12-12,Shift 1,https://youtu.be/Pcth6tVCd8c,youtube,[15:53],"Question on Altman Z-score formula, ratios, and safe vs distress zones.",Z > 2.99 safe; Z < 1.81 distress,,B,high,r2,B03,,fact,
+2026-12,2026-12-12,Shift 1,https://youtu.be/Pcth6tVCd8c,youtube,[15:53],"Question on Altman Z-score formula, ratios, and safe vs distress zones.",Z > 2.99 safe; Z < 1.81 distress,,B,high,r2,B10,,fact,REMAP B03→B10 (pqB1 review)
 2026-12,2026-12-12,Shift 1,https://youtu.be/Pcth6tVCd8c,youtube,[17:30],"Question on NPA classification (>90 days overdue) and provisioning percentages across sub-standard, D1, D2, and D3 categories.",90 days overdue; 12 months sub-standard,Sub-standard 15% secured / 25% unsecured; D1 25%/100%; D2 40%/100%; D3 100%,D,high,r2,D03,D02,fact,
 2026-12,2026-12-12,Shift 1,https://youtu.be/Pcth6tVCd8c,youtube,[18:32],"Case study on Basel III capital adequacy ratios (CET1, Tier 1, CRAR, CCB, Tier 2, and deductions like DTA/goodwill).",CET1 5.5%; Tier 1 7%; CRAR 9%; CCB 2.5%; Total 11.5%,,B,high,r2,B05,,case,
 2026-12,2026-12-12,Shift 1,https://youtu.be/Pcth6tVCd8c,youtube,[20:03],Case study on Forex arithmetic.,,,A,medium,r2,A03,,case,
@@ -831,7 +831,7 @@ unknown,00,000 export bill given spot rate, forward premium, and exchange margin
 2026-12,,Shift 1,https://youtu.be/evOrA31afsE,youtube,[5:52],Five-mark case study on Letter of Credit (LC).,5 marks,,A,high,r2,A10,A08,case,
 2026-12,,Shift 1,https://youtu.be/evOrA31afsE,youtube,[6:23],Theory and numerical questions on derivatives (call option and put option).,,,C,high,r2,C09,,numerical-with-options,
 2026-12,,Shift 1,https://youtu.be/evOrA31afsE,youtube,[6:56],Theory question on Risk-Adjusted Return on Capital (RAROC).,,,B,high,r2,D07,,fact,
-2026-12,,Shift 1,https://youtu.be/evOrA31afsE,youtube,[6:56],Theory question on Altman Z-score (interpreting whether a higher Z-score is safer).,,Higher Z-score indicates safer financial position,B,high,r2,B03,,fact,
+2026-12,,Shift 1,https://youtu.be/evOrA31afsE,youtube,[6:56],Theory question on Altman Z-score (interpreting whether a higher Z-score is safer).,,Higher Z-score indicates safer financial position,B,high,r2,B10,,fact,REMAP B03→B10 (pqB1 review)
 2026-12,,Shift 1,https://youtu.be/evOrA31afsE,youtube,[6:56],Five to six question case study on haircut calculation involving maturity mismatch (2 years).,5-6 questions; 2 years,,B,high,r2,B06,,case,
 2026-12,,Shift 1,https://youtu.be/evOrA31afsE,youtube,[7:27],Question on bonds.,,,C,medium,r2,C05,,other,
 2026-12,,Shift 1,https://youtu.be/evOrA31afsE,youtube,[7:57],Question on EXIM Bank.,,,A,medium,r2,A15b,,other,
@@ -983,7 +983,7 @@ unknown,00,000 export bill given spot rate, forward premium, and exchange margin
 2026-06,,Shift 2,https://youtu.be/oZckHgio9t4,youtube,[20:23],LC document rules regarding actual shipment date vs. Bill of Lading date and insurance date,,,A,medium,r2,A09,,fact,"REMAP A08→A09 (pastq2, Gemini)"
 2026-06,,Shift 2,https://youtu.be/oZckHgio9t4,youtube,[24:14],Provisioning in substandard accounts for wilful defaulters,,,D,medium,r2,D03,,fact,
 2026-06,,Shift 2,https://youtu.be/oZckHgio9t4,youtube,[25:56],Case study on types of risk,,,B,low,r2,B01,,case,
-2026-06,,Shift 2,https://youtu.be/oZckHgio9t4,youtube,[27:26],One question on Altman Z-score,,,B,low,r2,B03,,fact,
+2026-06,,Shift 2,https://youtu.be/oZckHgio9t4,youtube,[27:26],One question on Altman Z-score,,,B,low,r2,B10,,fact,REMAP B03→B10 (pqB1 review)
 2026-06,,Shift 2,https://youtu.be/oZckHgio9t4,youtube,[29:54],"Question on EDPMS (Export Data Processing and Monitoring System) functions such as BRC, Bill of Lading reporting, and advance remittance",,,A,medium,r2,A11,,fact,"REMAP A08→A13 (pastq2, Gemini) REMAP A13→A11 (pastq3, Gemini)"
 2026-06,,Shift 2,https://youtu.be/oZckHgio9t4,youtube,[30:25],Question on LCR with 110% cash flow and accelerated provisioning,110%,,D,medium,r2,B14,,fact,
 2026-06,,Shift 2,https://youtu.be/oZckHgio9t4,youtube,[30:25],Question on the pillars of Basel III,,,B,low,r2,B04,,other,
@@ -1410,10 +1410,10 @@ unknown,00,000 export bill given spot rate, forward premium, and exchange margin
 2024-12,2024-12-01,,https://youtu.be/flplM7-m6QM,youtube,[6:39],How is volatility statistically defined/measured in risk management?,,Standard deviation,B,high,r2,B03,,fact,
 2024-12,2024-12-01,,https://youtu.be/flplM7-m6QM,youtube,[7:10],"If 64-day volatility is 56%, calculate the daily volatility (no options given).",64 days; 56% volatility,7%,B,high,r2,B03,,numerical-no-options,
 2024-12,2024-12-01,,https://youtu.be/flplM7-m6QM,youtube,[8:13],What is the main indicator used in the Countercyclical Capital Buffer (CCCB) framework?,,Credit-to-GDP gap,D,high,r2,B05,,fact,
-2024-12,2024-12-01,,https://youtu.be/flplM7-m6QM,youtube,[9:16],Over what time horizon does the Altman Z-score forecast the likelihood of a company going bankrupt?,,12 months,B,high,r2,B03,,fact,
+2024-12,2024-12-01,,https://youtu.be/flplM7-m6QM,youtube,[9:16],Over what time horizon does the Altman Z-score forecast the likelihood of a company going bankrupt?,,12 months,B,high,r2,B10,,fact,REMAP B03→B10 (pqB1 review)
 2024-12,2024-12-01,,https://youtu.be/flplM7-m6QM,youtube,[10:19],"Within the minimum 7% Tier 1 capital ratio, what is the maximum Additional Tier 1 (AT1) capital component?",Minimum Tier 1 = 7%; Total CRAR = 9%,1.5%,D,high,r2,B05,,fact,
 2024-12,2024-12-01,,https://youtu.be/flplM7-m6QM,youtube,[11:21],By what factor is the capital charge for market risk multiplied to obtain equivalent risk-weighted assets (when 11.11 is not in options)?,,12.5 (using 8% international CRAR),B,high,r2,B06,,fact,
-2024-12,2024-12-01,,https://youtu.be/flplM7-m6QM,youtube,[12:53],How many financial ratios are used in the Altman Z-score model?,,5 ratios,B,high,r2,B03,,fact,
+2024-12,2024-12-01,,https://youtu.be/flplM7-m6QM,youtube,[12:53],How many financial ratios are used in the Altman Z-score model?,,5 ratios,B,high,r2,B10,,fact,REMAP B03→B10 (pqB1 review)
 2024-12,2024-12-01,,https://youtu.be/flplM7-m6QM,youtube,[13:24],What is the method of determining the exchange rate between two currencies through the medium of a third currency called?,,Chain rule (or cross rate),A,high,r2,A04,,fact,
 2024-12,2024-12-01,,https://youtu.be/flplM7-m6QM,youtube,[14:26],Which banks authorised to deal in foreign exchange are eligible to set up an IFSC Banking Unit (IBU)?,,Both public sector banks and private sector banks,A,high,r2,A20,,fact,
 2024-12,2024-12-01,,https://youtu.be/flplM7-m6QM,youtube,[15:26],Which condition is NOT applicable for qualifying as a Resident but Not Ordinarily Resident (RNOR)?,Non-resident in 9 of 10 years; <=729/730 days in 7 years; deemed resident with Indian income > Rs 15 lakh; >182 days outside India,Stayed outside India for more than 182 days (this is an NRI condition),A,high,r2,A18,,fact,
@@ -1757,7 +1757,7 @@ unknown,,,https://youtu.be/hLkB870djrQ,youtube,[97:52],"For bank finance to indu
 2023-06,,,https://youtu.be/5O1pPvSy96A,youtube,[19:42],Question on Value at Risk (VaR).,,,B,medium,r3,B09,,other,
 2023-06,,,https://youtu.be/5O1pPvSy96A,youtube,[22:18],Question on LCR and NSFR (30-day stress survival period for HQLA).,30 days,,B,high,r3,B14b,B14,fact,
 2023-06,,,https://youtu.be/5O1pPvSy96A,youtube,[23:26],Who grants the license to open an IFSC Banking Unit (IBU) and who gives the NOC?,,License by IFSCA; NOC from RBI,A,high,r3,A20,,fact,
-2023-06,,,https://youtu.be/5O1pPvSy96A,youtube,[23:59],Question on Altman Z-Score.,,,B,high,r3,B03,,other,
+2023-06,,,https://youtu.be/5O1pPvSy96A,youtube,[23:59],Question on Altman Z-Score.,,,B,high,r3,B10,,other,REMAP B03→B10 (pqB1 review)
 2023-06,,,https://youtu.be/5O1pPvSy96A,youtube,[23:59],"Case study on Futures, Forwards, and Options.",,,C,high,r3,C08,,case,
 2023-12,2023-12-03,Shift 1,https://youtu.be/HPy8psv7lxs,youtube,[1:18],Case study on Provisioning and Provisioning Coverage Ratio (PCR).,,,D,high,r3,D04,D03,case,
 2023-12,2023-12-03,Shift 1,https://youtu.be/HPy8psv7lxs,youtube,[1:48],Case study on Interest Rate Sensitivity.,,,D,high,r3,D05,,case,
@@ -1856,7 +1856,7 @@ unknown,,,https://youtu.be/hLkB870djrQ,youtube,[97:52],"For bank finance to indu
 2023-06,,Shift 1,https://youtu.be/qlYO-OkFtWk,youtube,[4:45],What is the full form of SWIFT?,,,A,high,r3,A02,,definition,
 2023-06,,Shift 1,https://youtu.be/qlYO-OkFtWk,youtube,[5:20],Question on Cash Management Bills (CMBs) maturity and SLR eligibility.,Maturity < 91 days,Issued by RBI on behalf of GoI; <91 days; eligible for SLR,C,high,r3,B11b,,fact,
 2023-06,,Shift 1,https://youtu.be/qlYO-OkFtWk,youtube,[6:23],Which type of risk arises when a bank faces negative publicity?,,Reputation Risk,B,high,r3,B01,,fact,
-2023-06,,Shift 1,https://youtu.be/qlYO-OkFtWk,youtube,[6:53],Question on Altman Z-Score (predicting default/bankruptcy within 12 months).,12 months,,B,high,r3,B03,,fact,
+2023-06,,Shift 1,https://youtu.be/qlYO-OkFtWk,youtube,[6:53],Question on Altman Z-Score (predicting default/bankruptcy within 12 months).,12 months,,B,high,r3,B10,,fact,REMAP B03→B10 (pqB1 review)
 2023-06,,Shift 1,https://youtu.be/qlYO-OkFtWk,youtube,[7:55],Settlement date numerical on a Tom deal executed on 4th May between India and USA with holidays.,4th May Tom deal,,A,high,r3,A00,,numerical-with-options,
 2023-06,,Shift 1,https://youtu.be/qlYO-OkFtWk,youtube,[8:59],Without-options fill-in-the-blank question on SMA-2 overdue day range (and SMA-1 31-60 days).,61 to 90 days,61 (typed in box),D,high,r3,D02,,fact,
 2023-06,,Shift 1,https://youtu.be/qlYO-OkFtWk,youtube,[11:06],Question on the difference between NRO and NRE accounts (where INR income vs foreign currency is deposited).,,INR income in NRO; foreign currency in NRE,A,high,r3,A17,,fact,
@@ -1955,7 +1955,7 @@ unknown,,,https://youtu.be/hLkB870djrQ,youtube,[97:52],"For bank finance to indu
 2023-12,,Shift 1,https://youtu.be/MQD1F0-OHW8,youtube,[23:41],Which statement is NOT correct about gifts under LRS?,Max USD 2.5 lakh,Gift can be given to relatives only (implied distractor),A,high,r3,A16,,statement,
 2023-12,,Shift 1,https://youtu.be/MQD1F0-OHW8,youtube,[24:20],Which statements are true regarding loans given to NRIs?,,Cannot be used for agriculture or real estate; credited to NRO account,A,high,r3,A18,,fact,"REMAP A17→A18 (pastq4, Gemini)"
 2023-12,,Shift 1,https://youtu.be/MQD1F0-OHW8,youtube,[37:07],"Case study/numerical: Calculate Additional Tier 1 (AT1) capital given Credit RWA 75,000 Cr, Market RWA 10,000 Cr, and Operational RWA 15,000 Cr.","Credit 75,000 Cr; Market 10,000 Cr; Operational 15,000 Cr","1.5% of (75,000 + 10,000 + 15,000) = 1,500 Cr",B,high,r3,B08,B07b,case,
-2023-06,,,https://youtu.be/aBkGPL4Nm8M,youtube,[3:18],Altman Z-Score predicts bankruptcy within how many months?,,12 months,B,high,r3,B03,,fact,
+2023-06,,,https://youtu.be/aBkGPL4Nm8M,youtube,[3:18],Altman Z-Score predicts bankruptcy within how many months?,,12 months,B,high,r3,B10,,fact,REMAP B03→B10 (pqB1 review)
 2023-06,,,https://youtu.be/aBkGPL4Nm8M,youtube,[5:07],Question on features of Cash Management Bills (CMBs) with 4-5 options.,Maturity < 91 days (3 months),,C,high,r3,B11b,,fact,
 2023-06,,,https://youtu.be/aBkGPL4Nm8M,youtube,[6:18],Question on the difference between Banking Book and Trading Book.,,,C,high,r3,B01,,fact,
 2023-06,,,https://youtu.be/aBkGPL4Nm8M,youtube,[6:51],"Five-mark Forex case study on Packing Credit Limit (PCL) for an exporter (amount 48,000).","5 marks; 48,000 PCL",,A,high,r3,A11b,,case,
@@ -2036,7 +2036,7 @@ unknown,,,https://youtu.be/hLkB870djrQ,youtube,[97:52],"For bank finance to indu
 2023-06,2023-06-11,Shift 1,https://youtu.be/ucwOuzl8aaY,youtube,[6:16],Minimum Retention Requirement (MRR) in securitization for RMBS/mortgage-backed securities and NBFCs,5% for RMBS / tenure < 2 years; 10% for tenure > 2 years,5% (RMBS or <=2 yrs); 10% (>2 yrs),C,high,r3,B11b,,fact,
 2023-06,2023-06-11,Shift 1,https://youtu.be/ucwOuzl8aaY,youtube,[7:17],LRS remittance limit allowed for Hajj Committee pilgrimage,"USD 250,000","Full USD 250,000 allowed",A,high,r3,A16b,,fact,"REMAP A16→A16b (pastq3, Gemini)"
 2023-06,2023-06-11,Shift 1,https://youtu.be/ucwOuzl8aaY,youtube,[8:46],Five-mark case study on Packing Credit Limit (PCL),5 marks,,A,high,r3,A11b,,case,
-2023-06,2023-06-11,Shift 1,https://youtu.be/ucwOuzl8aaY,youtube,[8:46],Number of financial ratios included in Altman Z-score model and its prediction horizon,5 ratios; 12 months,5 ratios; 12 months (corrected at [49:35]),B,high,r3,B03,,fact,
+2023-06,2023-06-11,Shift 1,https://youtu.be/ucwOuzl8aaY,youtube,[8:46],Number of financial ratios included in Altman Z-score model and its prediction horizon,5 ratios; 12 months,5 ratios; 12 months (corrected at [49:35]),B,high,r3,B10,,fact,REMAP B03→B10 (pqB1 review)
 2023-06,2023-06-11,Shift 1,https://youtu.be/ucwOuzl8aaY,youtube,[10:21],Five-mark case study calculating Operational Risk RWA and capital charge using gross income / beta factor,5 marks; 15% GI; 9% CRAR,,B,high,r3,B08,B06,case,
 2023-06,2023-06-11,Shift 1,https://youtu.be/ucwOuzl8aaY,youtube,[11:22],Case study on NRO and NRE accounts,,,A,medium,r3,A17,,case,
 2023-06,2023-06-11,Shift 1,https://youtu.be/ucwOuzl8aaY,youtube,[11:53],Three-mark question set on Market Risk and Treasury Operations,3 marks,,C,medium,r3,B09,,fact,
@@ -2149,7 +2149,7 @@ unknown,,,https://youtu.be/hLkB870djrQ,youtube,[97:52],"For bank finance to indu
 2024-07,,Shift 2&3,https://youtu.be/OB-7oyn1p7E,youtube,[17:01],Definitions of Basis Risk and Liquidity Risk,,,B,medium,r3,B13,,fact,
 2024-07,,Shift 2&3,https://youtu.be/OB-7oyn1p7E,youtube,[17:38],"Questions on IFSC/IBU, Credit Risk Mitigation, Haircut, and Basis Point Value (BPV)",,,B,medium,r3,A20,,fact,
 2024-07,,Shift 2&3,https://youtu.be/OB-7oyn1p7E,youtube,[18:40],Default period for export loans,,,A,medium,r3,A11b,,fact,
-2024-07,,Shift 2&3,https://youtu.be/OB-7oyn1p7E,youtube,[19:11],"Questions on Altman Z-score, RAROC theory, and Yield Curve Risk",,,D,medium,r3,B03,,fact,
+2024-07,,Shift 2&3,https://youtu.be/OB-7oyn1p7E,youtube,[19:11],"Questions on Altman Z-score, RAROC theory, and Yield Curve Risk",,,D,medium,r3,B10,,fact,REMAP B03→B10 (pqB1 review)
 2024-07,,Shift 2&3,https://youtu.be/OB-7oyn1p7E,youtube,[20:48],Combined minimum CET1 plus Capital Conservation Buffer (CCB) under Basel III,CET1 5.5%; CCB 2.5%,8%,B,high,r3,B05,,fact,
 2024-07,,Shift 2&3,https://youtu.be/OB-7oyn1p7E,youtube,[21:18],Case study on Treasury Bills,,,C,medium,r3,C03,,case,
 2024-07,,Shift 2&3,https://youtu.be/OB-7oyn1p7E,youtube,[22:31],"Full form of SLA, COSO model, Trading Book vs Banking Book, and World Bank EMF (Export Marketing Fund) / EXIM Bank",,,B,medium,r3,A15b,,definition,
@@ -2444,10 +2444,10 @@ unknown,,,https://youtu.be/hLkB870djrQ,youtube,[97:52],"For bank finance to indu
 2024-12,2024-12-01,Shift 1,https://youtu.be/dp6jVmrmDb0,youtube,[6:16],Calculate daily volatility given 64-day volatility of 56%,64 days; 56% volatility,7% (56 / sqrt(64)),B,high,r3,B03,,numerical-with-options,
 2024-12,2024-12-01,Shift 1,https://youtu.be/dp6jVmrmDb0,youtube,[6:59],Define/express variance in terms of standard deviation,,Standard deviation = sqrt(variance),B,high,r3,B03,,fact,
 2024-12,2024-12-01,Shift 1,https://youtu.be/dp6jVmrmDb0,youtube,[7:31],Main indicator used for activating the Countercyclical Capital Buffer (CCCB),,Credit-to-GDP ratio,B,high,r3,B05,,fact,
-2024-12,2024-12-01,Shift 1,https://youtu.be/dp6jVmrmDb0,youtube,[8:03],Time horizon over which Altman Z-score forecasts corporate bankruptcy probability,,12 months,B,high,r3,B03,,fact,
+2024-12,2024-12-01,Shift 1,https://youtu.be/dp6jVmrmDb0,youtube,[8:03],Time horizon over which Altman Z-score forecasts corporate bankruptcy probability,,12 months,B,high,r3,B10,,fact,REMAP B03→B10 (pqB1 review)
 2024-12,2024-12-01,Shift 1,https://youtu.be/dp6jVmrmDb0,youtube,[9:05],Maximum Additional Tier 1 (AT1) capital given minimum Tier 1 ratio,,,B,medium,r3,B05,,fact,
 2024-12,2024-12-01,Shift 1,https://youtu.be/dp6jVmrmDb0,youtube,[9:36],Multiplier applied to market risk capital charge to compute Risk-Weighted Assets (RWA),,12.5,B,high,r3,B06,,fact,
-2024-12,2024-12-01,Shift 1,https://youtu.be/dp6jVmrmDb0,youtube,[10:37],Objective of Altman Z-score's five financial ratios,5 ratios,Evaluate borrower's financial health / bankruptcy risk,B,high,r3,B03,,fact,
+2024-12,2024-12-01,Shift 1,https://youtu.be/dp6jVmrmDb0,youtube,[10:37],Objective of Altman Z-score's five financial ratios,5 ratios,Evaluate borrower's financial health / bankruptcy risk,B,high,r3,B10,,fact,REMAP B03→B10 (pqB1 review)
 2024-12,2024-12-01,Shift 1,https://youtu.be/dp6jVmrmDb0,youtube,[11:07],Question on Diamond Dollar Account (DDA) rules/eligibility,2-year track record; Rs 3 cr turnover; max 5 accounts,,A,medium,r3,A14,,other,"REMAP A11→A14 (pastq2, Gemini)"
 2024-12,2024-12-01,Shift 1,https://youtu.be/dp6jVmrmDb0,youtube,[12:09],Rule for fixing exchange rate between two currencies through a third intermediary currency,,Chain rule,A,high,r3,A04,,fact,
 2024-12,2024-12-01,Shift 1,https://youtu.be/dp6jVmrmDb0,youtube,[12:41],Maximum maturity period of an FCNR(B) deposit,,5 years,A,high,r3,A17,,fact,
@@ -2465,12 +2465,12 @@ unknown,,,https://youtu.be/hLkB870djrQ,youtube,[97:52],"For bank finance to indu
 2024-12,2024-12-01,Shift 1,https://youtu.be/dp6jVmrmDb0,youtube,[25:28],Question on Capital Conservation Buffer (CCB),,,B,low,r3,B05,,other,
 2024-12,2024-12-01,Shift 1,https://youtu.be/dp6jVmrmDb0,youtube,[25:59],Which type of risk was exemplified by the Greece sovereign crisis?,,Country risk,B,high,r3,A15,,fact,
 2024-12,2024-12-01,Shift 1,https://youtu.be/dp6jVmrmDb0,youtube,[26:29],Question on functions of ALCO,,,D,medium,r3,D01b,,other,
-2024-12,2024-12-01,Shift 1,https://youtu.be/dp6jVmrmDb0,youtube,[27:30],Case study / numerical on Altman Z-score,,,B,medium,r3,B03,,case,
+2024-12,2024-12-01,Shift 1,https://youtu.be/dp6jVmrmDb0,youtube,[27:30],Case study / numerical on Altman Z-score,,,B,medium,r3,B10,,case,REMAP B03→B10 (pqB1 review)
 2024-12,2024-12-01,Shift 1,https://youtu.be/dp6jVmrmDb0,youtube,[29:34],Case study on forward contracts,,,A,medium,r3,A06,,case,
 2024-12,2024-12-01,Shift 1,https://youtu.be/dp6jVmrmDb0,youtube,[33:42],Question on the three pillars of Basel norms,,,B,medium,r3,B04,,other,
 2024-12,,,https://youtu.be/e-OTXWVXZVQ,youtube,[0:31],"Multi-statement question on characteristics of reputation risk (crystallization of credit/market/op risk, indirect risk, negative public opinion, litigation/loss/customer decline)",4 statements,"All of the above (1, 2, 3, and 4)",B,high,r3,B01,,fact,"REMAP A12→B01 (pastq2, Gemini)"
 2024-12,,,https://youtu.be/e-OTXWVXZVQ,youtube,[4:35],"Multi-statement question on export write-off limits (5% regular self write-off, 10% SEZ/status holder self write-off, 15% AD bank write-off, cumulative basis)","5%, 10%, 15%","Statements 1, 2, and 4 only (15% AD bank statement incorrect)",A,high,r3,A14,,statement,
-2024-12,,,https://youtu.be/e-OTXWVXZVQ,youtube,[9:43],"Multi-statement question on Altman Z-score (12-month bankruptcy forecast, 5 financial ratios, subjective measure, designed for individual borrowers)",12 months; 5 ratios,Statements 1 and 2 only,B,high,r3,B03,,statement,
+2024-12,,,https://youtu.be/e-OTXWVXZVQ,youtube,[9:43],"Multi-statement question on Altman Z-score (12-month bankruptcy forecast, 5 financial ratios, subjective measure, designed for individual borrowers)",12 months; 5 ratios,Statements 1 and 2 only,B,high,r3,B10,,statement,REMAP B03→B10 (pqB1 review)
 2024-12,,,https://youtu.be/e-OTXWVXZVQ,youtube,[14:20],Factor by which market risk capital charge is multiplied to calculate RWA,8% CAR,12.5,B,high,r3,B08,B06,numerical-with-options,
 2024-12,,,https://youtu.be/e-OTXWVXZVQ,youtube,[16:22],"Multi-statement question on Chain Rule in exchange rate determination (indirect via intermediary, produces cross rate, used when direct quote absent, always involves 3+ currencies)",4 statements,"Statements 1, 2, and 3 only",A,high,r3,A04,,statement,
 2024-12,,,https://youtu.be/e-OTXWVXZVQ,youtube,[18:26],Which individuals qualify as Resident but Not Ordinarily Resident (RNOR) under Income Tax rules?,9/10 yrs; <730 days/7 yrs; >Rs 15 lakh; 120/365 days,All of the above,A,high,r3,A18,,fact,
@@ -2564,7 +2564,7 @@ unknown,,,https://youtu.be/hLkB870djrQ,youtube,[97:52],"For bank finance to indu
 2025 (month?),,,https://youtu.be/m-IckaywY34,youtube,[57:11],Calculate net profit or loss for a dealer holding a long call option on 100 shares.,100 shares; strike Rs 725; spot Rs 750; total premium Rs 800,"Rs 1,700 profit",C,medium,r3,C09,,numerical-with-options,
 2025 (month?),,,https://youtu.be/m-IckaywY34,youtube,[59:15],Compute 50-day volatility from daily volatility using the square-root-of-time rule (practised without options).,Daily volatility = 2%; T = 50 days,14.14%,B,medium,r3,B03,,numerical-no-options,
 2025-06,,,https://youtu.be/m-IckaywY34,youtube,[60:23],What is the primary indicator in India's Countercyclical Capital Buffer (CCCB) framework?,,Credit-to-GDP gap,B,high,r3,B05,,fact,
-2025 (month?),,,https://youtu.be/m-IckaywY34,youtube,[61:56],"Identify Altman Z-score distress, grey, and safe zones and its 5-ratio formula.",<1.8 distress; 1.8–2.99 grey; >3 safe,1.2A + 1.4B + 3.3C + 0.6D + 1.0E,B,low,r3,B03,,fact,
+2025 (month?),,,https://youtu.be/m-IckaywY34,youtube,[61:56],"Identify Altman Z-score distress, grey, and safe zones and its 5-ratio formula.",<1.8 distress; 1.8–2.99 grey; >3 safe,1.2A + 1.4B + 3.3C + 0.6D + 1.0E,B,low,r3,B10,,fact,REMAP B03→B10 (pqB1 review)
 2025 (month?),,,https://youtu.be/m-IckaywY34,youtube,[65:03],"Match Basel III capital components (CCB, CET1+CCB, AT1, Tier 2) with their required RBI minimum percentages.",CCB 2.5%; CET1+CCB 8%; AT1 1.5%; Tier 2 2%,"CCB=2.5%, CET1+CCB=8%, AT1=1.5%, Tier 2=2%",B,medium,r3,B05,,fact,
 2025 (month?),,,https://youtu.be/m-IckaywY34,youtube,[66:45],Calculate Exposure Measure given Leverage Ratio and Tier 1 Capital.,"Leverage ratio 4.5%; Tier 1 capital Rs 11,550","Rs 2,56,666.67",B,medium,r3,B05,,numerical-with-options,
 2025 (month?),,,https://youtu.be/m-IckaywY34,youtube,[68:56],Calculate HQLA given Liquidity Coverage Ratio (LCR) and 30-day net cash outflows.,LCR 110%; 30-day net cash outflows Rs 550 cr,Rs 605 cr (speaker audio/caption misreads 605 as 65),B,medium,r3,B14,,numerical-with-options,

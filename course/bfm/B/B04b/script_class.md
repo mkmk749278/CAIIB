@@ -59,7 +59,7 @@ N012 · Twelve point five beats the minimum, so is it safe? Or do the concentrat
 N013 · That worry is why Basel built Pillar Two and Pillar Three beside Pillar One.
 > 1 S: three pillars supporting roof "Safe Bank"; Pillar 2 and Pillar 3 light up [F1]
 
-N013a · Keep all three Basel pillars together in one line: Pillar One is Minimum Capital Requirements, Pillar Two is the Supervisory Review Process, which Basel Three calls the Enhanced Supervisory Review Process, and Pillar Three is Market Discipline through disclosures.
+N013a · Keep all three Basel pillars together in one line: Pillar One is Minimum Capital Requirements. Pillar Two is the Supervisory Review Process, which some exam papers call the enhanced supervisory review process under Basel three. And Pillar Three is Market Discipline through disclosures.
 > 1 N: three pillars "1 Minimum capital · 2 Supervisory review · 3 Market discipline"
 
 N013b · They work as three legs of one stool: Pillar One sets the floor, Pillar Two catches gaps like Godavari Bank's textile concentration and rate mismatch, and Pillar Three lets investors and depositors see the true risk profile.
@@ -131,7 +131,7 @@ N030 · Add two specific Indian items: unhedged foreign currency exposure, and f
 N031 · Category three: external factors outside the bank, such as economic downturns and business-cycle effects.
 > 1 N: "3. External factors: Business cycle / macro shocks" [F6]
 
-N031a · Watch a classic scope trap on Pillar Two risks: when options contrast Credit, Market, and Operational risk alone against all material risks beyond Pillar One, pick all material risks, because Pillar Two catches both Pillar One gaps and Pillar Two-only risks.
+N031a · Watch a classic scope trap on Pillar Two risks: when options contrast credit, market and operational risk alone against all material risks beyond Pillar One, pick all material risks, because Pillar Two catches both Pillar One gaps and Pillar Two-only risks. If all material risks is not offered, pick the option that goes beyond Pillar One's three.
 > 1 C: trap card "Pillar 2 = all material risks"
 
 N032 · Write down two Pillar Two benchmarks RBI specifies. First, interest rate risk in the banking book, or I-R-R-B-B.
@@ -209,7 +209,7 @@ N052 · No material risk is dropped; hard-to-quantify risks like reputation and 
 N053 · Annex Four stress tests run at least half-yearly, with annual framework review, across Baseline, Medium, and Severe shocks.
 > 1 N: "Stress tests: half-yearly · Framework review: annual" [F19]
 
-N054 · RBI groups banks by total RWA: Group A above two thousand billion rupees, Group B five hundred to two thousand, Group C below.
+N054 · RBI groups banks by total risk-weighted assets, R-W-A: Group A above two thousand billion rupees, Group B five hundred to two thousand, Group C below.
 > 1 C: card "Group A >₹2,000 bn (reverse stress test) · Group B ₹500–2,000 bn · Group C <₹500 bn" [F19]
 
 N055 · RBI's illustrative ICAAP Document has eight sections: Executive summary, Background, Financial and capital projections, Capital adequacy.
@@ -251,13 +251,13 @@ N065 · RBI runs SREP inside Risk-Based Supervision, combining off-site returns,
 N066 · If risks are unmitigated, RBI can order tighter controls, exposure cuts, or a bank-specific Pillar Two capital add-on.
 > 1 C: SREP powers card "Controls · Exposure cut · Pillar 2 capital add-on (above CCB/CCCB)" [F23]
 
-N067 · That Pillar Two add-on sits over and above the Capital Conservation Buffer and Countercyclical Buffer.
+N067 · That Pillar Two add-on sits over and above the capital conservation buffer and the countercyclical buffer, two extra layers of capital we build next class.
 > 1 B: box "Add-on sits above CCB & CCCB" [F23]
 
 N068 · Falling below minimum capital breaches the Banking Regulation Act and can trigger Prompt Corrective Action. Principle Four in action.
 > 1 N: "Breach → BR Act & PCA (dividends, promoter capital, branch/capex curbs)" [F23, F24]
 
-N069 · Inside the bank, Pillar Two demands three anchors: firm-wide MIS, an independent Chief Risk Officer, and independent audit.
+N069 · Inside the bank, Pillar Two demands three anchors: firm-wide M-I-S, the management information system, an independent Chief Risk Officer, and independent audit.
 > 1 S: 3-block governance strip "MIS · Independent CRO · Independent Audit" [F25, F26, F27]
 
 N070 · Firm-wide MIS delivers timely aggregate risk data across banking and trading books and escalates limit breaches promptly.
@@ -353,7 +353,7 @@ N088 · External audit is NOT required unless specified, though disclosures must
 N089 · As at thirty-one December twenty twenty-six, Pillar Three disclosures run at least half-yearly, whether audited or not.
 > 1 N: "Frequency (current): Half-yearly" [F34]
 
-N090 · Three tables are quarterly: D-F two capital adequacy, D-F three general credit risk, and D-F four standardised credit risk.
+N090 · Three tables, called disclosure formats, are quarterly: D-F two capital adequacy, D-F three general credit risk, and D-F four standardised credit risk.
 > 1 B: underline "Quarterly: DF-2, DF-3, DF-4" [F34]
 
 N090a · Pillar Three market discipline and the quarterly frequency of tables D-F two, D-F three, and D-F four came up in past exams in December twenty twenty-three and December twenty twenty-six.
@@ -419,11 +419,11 @@ N105 · The bank, Board-approved, by end of quarter one. Three: can an unlisted 
 N106 · No. All commercial banks must publish on their websites.
 > 1 N: "No — all banks ✓" [F33]
 
-N106a · Now a seven-question exam-style round using fresh numbers and mixed question forms. Question one, statement check: statement one, Pillar One is Minimum Capital Requirements; statement two, Basel Three calls Pillar Two the Enhanced Supervisory Review Process; statement three, unlisted commercial banks are exempt from Pillar Three. Which statements are correct?
+N106a · Now a seven-question exam-style round using fresh numbers and mixed question forms. Question one, statement check: statement one, Pillar One is Minimum Capital Requirements; statement two, Pillar Two is the Supervisory Review Process; statement three, Pillar Three disclosures must be audited by an external auditor. Which statements are correct?
 > 1 C: title card "Past-exam round" · 2 C: "Q1: three statements" · H: 6 s
 
-N106b · Answer: only statements one and two. R-B-I mandates Pillar Three disclosures for all commercial banks, whether listed or unlisted.
-> 1 S: answer "✓ 1 and 2 only"
+N106b · Answer: only statements one and two. External audit is not required; the disclosures must be checked against the audited accounts.
+> 1 S: answer "✓ 1 and 2 · no external audit"
 
 N106c · Question two, EXCEPT form: all of the following are Supervisory Review Process principles EXCEPT: banks assess overall capital adequacy against their risk profile, banks operate above minimum ratios, R-B-I intervenes early before capital breaches minima, or every bank must run one R-B-I-mandated econometric model.
 > 1 C: card "Q2: NOT an SRP principle?" · H: 6 s
@@ -437,11 +437,11 @@ N106e · Question three, no options: under a two hundred basis-point shock, a ba
 N106f · Answer: twenty-two percent, and yes, it breaches the trigger. The drop is five hundred and fifty crore, and five hundred and fifty divided by two thousand five hundred times one hundred equals twenty-two percent, above the twenty percent benchmark.
 > 1 S: answer "✓ 22 % · breach"
 
-N106g · Question four, branch governance case: a bank appoints its Chief Financial Officer as acting Chief Risk Officer and schedules its Board-approved I-CAAP Document submission to R-B-I for September. Identify the two breaches.
-> 1 C: card "Q4: CFO as CRO · ICAAP in September" · H: 6 s
+N106g · Question four, branch governance case: a bank's Board last reviewed its I-CAAP two years ago, and its stress tests run once a year. Identify the two breaches.
+> 1 C: card "Q4: Board review 2 yrs ago · stress tests yearly" · H: 6 s
 
-N106h · Answer: dual hatting and late submission. R-B-I bars the C-F-O from holding C-R-O charge, and the Board-approved I-CAAP Document must reach R-B-I latest by the end of quarter one, April to June.
-> 1 S: answer "✓ dual hatting · late (by end of Q1)"
+N106h · Answer: the Board must review I-CAAP at least once a year, and Annex Four stress tests must run at least half-yearly.
+> 1 S: answer "✓ review yearly · stress tests half-yearly"
 
 N106i · Question five, no options: a bank has capital funds of one thousand five hundred crore and aggregate large-borrower exposures of eleven thousand four hundred crore. Find the aggregate concentration percentage and state whether it stays within R-B-I's cap.
 > 1 C: card "Q5: capital 1,500 · large 11,400" · H: 8 s
@@ -449,17 +449,17 @@ N106i · Question five, no options: a bank has capital funds of one thousand fiv
 N106j · Answer: seven hundred and sixty percent, and yes, it stays within the cap. Dividing eleven thousand four hundred by one thousand five hundred and multiplying by one hundred gives seven hundred and sixty percent, below the eight hundred percent ceiling.
 > 1 S: answer "✓ 760 % · within"
 
-N106k · Question six, direct fact: how many guiding principles did the Basel Committee lay down for Pillar Three disclosures, and which three D-F tables must Indian banks publish quarterly today?
-> 1 C: card "Q6: principles? quarterly tables?" · H: 6 s
+N106k · Question six, direct fact: how many guiding principles did the Basel Committee lay down for Pillar Three disclosures, and how long must the website archive be kept today?
+> 1 C: card "Q6: principles? archive?" · H: 6 s
 
-N106l · Answer: five guiding principles, and tables D-F two, D-F three, and D-F four. The five principles are clear, comprehensive, meaningful, consistent, and comparable, while those three tables run quarterly alongside half-yearly general disclosures.
-> 1 S: answer "✓ five · DF-2, 3, 4"
+N106l · Answer: five guiding principles: clear, comprehensive, meaningful, consistent and comparable. The archive is three years today, and five years from the first of April, twenty twenty-seven.
+> 1 S: answer "✓ five · 3 yrs now, 5 yrs from 1 Apr 2027"
 
-N106m · Question seven, short case: a bank holds twelve point two percent C-R-A-R against a nine percent minimum and two point five percent Capital Conservation Buffer when R-B-I imposes a one point two five percent Pillar Two add-on. Can the bank absorb the add-on inside its conservation buffer, and is external audit mandatory for its Pillar Three website disclosures?
+N106m · Question seven, short case: a bank holds twelve point two percent C-R-A-R against a nine percent minimum and a two point five percent capital conservation buffer, when R-B-I imposes a one point two five percent Pillar Two add-on. Can the bank absorb the add-on inside its conservation buffer?
 > 1 C: card "Q7: 12.2 % CRAR, add-on 1.25 %" · H: 6 s
 
-N106n · Answer: no to both. The Pillar Two add-on sits over and above the conservation buffer, raising required C-R-A-R to twelve point seven five percent, and Pillar Three disclosures require validation against audited accounts rather than mandatory external audit.
-> 1 S: answer "✓ no · no (12.75 %)"
+N106n · Answer: no. The Pillar Two add-on sits over and above the conservation buffer, raising required C-R-A-R to twelve point seven five percent, so twelve point two falls short.
+> 1 S: answer "✓ no · need 12.75 %"
 
 N107 · Now the mind map. Say the three blocks under Pillars two and three before I reveal them.
 > 1 M: blank branch "Pillars 2 & 3" with 3 empty boxes · H: 4 s

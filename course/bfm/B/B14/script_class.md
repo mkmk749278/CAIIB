@@ -260,7 +260,8 @@ N062f · Treated as callable for LCR purposes.
 > [N | Answer: Treated as callable | F10]
 
 
-Practice, Map Recap & Homework (15:00 – 16:30)
+## Practice, Map Recap & Homework (15:00 – 16:30)
+
 N063 · Question one, no options: HQLA is six hundred and sixty crore, gross outflows are one thousand crore, and inflows are eight hundred and fifty crore. Compute LCR.
 > [H | Practice Q1 (no options, pause 3s): "HQLA = ₹660 cr, Gross Outflows = ₹1,000 cr, Inflows = ₹850 cr. Find LCR." | F1, F11]
 

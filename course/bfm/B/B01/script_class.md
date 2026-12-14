@@ -105,7 +105,7 @@ N020 · R-B-I says banks face financial and non-financial risks. Roughly, the fi
 N021 · And non-financial risks, like legal, regulatory, reputational and operational. And R-B-I adds: they're linked. One event can set off others.
 > 1 S: the non-financial box fills · 2 S: arrows draw between boxes, "linked" [F2]
 
-N021a · Exams also group risks into direct and indirect risks. Direct risks hit the bank straight on, like credit, market, liquidity, and operational risk.
+N021a · Some exam papers also group risks into direct and indirect. Direct risks hit the bank straight on, like credit, market, liquidity and operational risk.
 > 1 N: two columns "Direct: credit · market · liquidity · operational"
 
 N021b · Indirect risks, like reputational and strategic risk, often grow out of those direct risks when something goes wrong, such as a big fraud hurting the bank's name.
@@ -206,8 +206,8 @@ N050 · It's also called Herstatt risk, after a German bank, Bankhaus Herstatt. 
 N050a · Why does Herstatt risk happen? Time-zone differences between two countries mean you pay out one currency hours before the other market opens to pay you back.
 > 1 S: two clocks "Pay EUR 9:00 → receive USD hours later"
 
-N050b · How do banks remove this principal or Herstatt risk? Through Delivery versus Payment, or D-v-P, which links both legs so the asset transfers if and only if the matching payment happens.
-> 1 N: "D-v-P: both legs or neither" [Herstatt]
+N050b · How is this principal risk removed? In securities deals, by Delivery versus Payment, D-v-P. It links the two legs, so the security moves if, and only if, the matching payment is made. In currency deals the same idea is called Payment versus Payment, P-v-P: both currencies settle together, or neither does.
+> 1 N: "D-v-P: securities ↔ cash · P-v-P: currency ↔ currency · both legs or neither"
 
 N050c · Remember the three D-v-P models: Model one settles both securities and funds gross trade by trade, Model two settles securities gross and funds net, and Model three settles both securities and funds on a net basis.
 > 1 N: table "Model 1 gross/gross · Model 2 sec gross, funds net · Model 3 net/net"
@@ -422,8 +422,8 @@ N097a · Legal risk here includes exposure to fines, penalties or punitive damag
 N097b · Legal risk also covers unenforceable contracts and missing or defective documentation.
 > 1 N: "Legal risk: unenforceable contract · missing documents"
 
-N097c · For example, if an exporter fails to submit mandatory shipping or compliance documents and the bank cannot enforce its claim, that is legal risk, which sits inside operational risk.
-> 1 S: "Exporter's papers missing → claim fails = legal risk (inside op risk)"
+N097c · For example, a guarantee deed is found unenforceable in court because a page was never stamped. That is legal risk, inside operational risk.
+> 1 S: "Unstamped guarantee deed → can't enforce = legal risk (inside op risk)"
 
 N098 · Here's a tricky one. Reputation can be lost through a fraud. So is reputational risk part of operational risk? Or does it sit outside? By Basel's definition, which?
 > 1 S: cloud "Some of you": "reputation → operational" · 2 S: cloud "Others": "outside" · 3 C: pause card · H: 4 s
@@ -467,7 +467,7 @@ N105a · Watch the spelling trap here: do not mix up systemic risk with systemat
 N105b · Systematic risk is broad market-wide risk, like a global economic slowdown or inflation shock, that stays even in a fully diversified portfolio across sectors and countries.
 > 1 C: trap card "Systematic = market-wide, not diversifiable"
 
-N105c · By contrast, unsystematic risk is specific to one company or industry and can be reduced by diversification. If a diversified portfolio still loses money in a global slowdown, choose systematic risk, not systemic risk.
+N105c · By contrast, unsystematic risk is specific to one company or industry, and diversification can reduce it.
 > 1 N: "Unsystematic = one firm / industry, diversifiable"
 
 N106 · Model risk. Banks run on models, for ratings, prices and limits. A model can be wrong, used for the wrong job, or out of date. R-B-I has issued draft guidance on it.
@@ -643,21 +643,21 @@ N151d · Part two. An overseas buyer in another country has enough local currenc
 N151e · Transfer risk, which is the core of country risk, because the borrower is willing and able locally but blocked from remitting foreign currency.
 > 1 S: answer "✓ transfer risk (core of country risk)"
 
-N151f · Part three. The bank's head office rushes a new unsecured digital lending app into the market without a market study or proper execution plan, causing heavy losses and missed targets. Which risk is this?
-> 1 C: card "Part 3: rushed digital app, heavy loss" · H: 4 s
+N151f · Part three. A bank keeps lending only on paper files while its rivals move online, and its market share falls year after year. Which risk is this?
+> 1 C: card "Part 3: paper-only lending, share falls" · H: 4 s
 
-N151g · Strategic risk, because the loss stems from a flawed business decision and poor implementation.
+N151g · Strategic risk: failing to adapt to a changing business environment.
 > 1 S: answer "✓ strategic risk"
 
-N151h · Part four. The treasury desk pays out euros in a euro-dollar trade, and the foreign bank fails before the United States market opens to deliver the dollars. Name the risk and the settlement mechanism that eliminates it.
+N151h · Part four. The treasury desk pays out euros in a euro-dollar trade, and the foreign bank fails before the United States market opens to deliver the dollars. Name the risk, and the settlement method that removes it.
 > 1 C: card "Part 4: euros paid, counterparty fails before USD" · H: 4 s
 
-N151i · Settlement risk, also called Herstatt risk, and Delivery versus Payment eliminates it by linking both legs of the trade.
-> 1 S: answer "✓ settlement (Herstatt) risk · cure: D-v-P"
+N151i · Settlement risk, also called Herstatt risk. It is removed by Payment versus Payment, where both currencies settle together. For securities, the same idea is Delivery versus Payment.
+> 1 S: answer "✓ Herstatt risk · cure: P-v-P"
 
 ## Mixed practice
 
-N152 · Last stretch now. Five questions, then the map, and we're done. Mixed, like the exam mixes them. Answer each before I do. One. Negative publicity about a bank. Which risk?
+N152 · Last stretch now. Five quick ones first, then an exam round, then the map. Mixed, like the exam mixes them. Answer each before I do. One. Negative publicity about a bank. Which risk?
 > 1 C: practice card "Mixed round · 5" · 2 S: Q1 · H: 3 s
 
 N153 · Reputational risk. Two. A guarantee is invoked, and the bank needs cash at once. Funding, time or call risk?
@@ -672,7 +672,7 @@ N155 · Market risk. The price moves with interest rates. Four. Which of these i
 N156 · Strategic risk. Legal risk is included, and failed systems is in the definition itself. Five, the trap one. A bank's A-F-S bonds fall in value. Where does the loss go, profit and loss or the A-F-S reserve?
 > 1 S: ✓ Q4 · 2 S: Q5 · H: 4 s
 
-N157 · The A-F-S reserve. Not through profit and loss. That's H-F-T and the rest of F-V-T-P-L. Count your score. Four or five, you're ready. Fewer, rewatch the chapter you missed, tonight.
+N157 · The A-F-S reserve. Not through profit and loss. That's H-F-T and the rest of F-V-T-P-L.
 > 1 S: ✓ Q5 · 2 N: "4–5: ready · fewer: rewatch the chapter you missed"
 
 N157a · Now a seven-question exam round in today's mixed styles. Question one, three statements on market risk. Statement one: it covers losses on both on-balance-sheet and off-balance-sheet positions. Statement two: interest-rate and equity market-risk charges apply to the trading book. Statement three: foreign exchange and commodity price risk apply only to the trading book. Which statements are correct?
@@ -681,11 +681,11 @@ N157a · Now a seven-question exam round in today's mixed styles. Question one, 
 N157b · Statements one and two only. Foreign exchange and commodity price risk apply across the entire bank, both banking book and trading book.
 > 1 S: answer "✓ 1 and 2 only"
 
-N157c · Question two, a NOT question. Which of the following does NOT belong in a bank's trading book under today's rules: treasury bills bought for a two-week rate move, bonds classified as available for sale, or short-term arbitrage positions?
+N157c · Question two, a NOT question. Which of these does NOT belong in the trading book under today's rules: treasury bills bought for a two-week rate move, the bank's shares in its own insurance subsidiary, or short-term arbitrage positions?
 > 1 C: card "Q2: NOT in the trading book?" · H: 4 s
 
-N157d · Bonds classified as available for sale. Since April twenty twenty-four, only held-for-trading sits in the trading book, while available-for-sale is banking book.
-> 1 S: answer "✓ AFS bonds · trading book = HFT only (Apr 2024)"
+N157d · The shares in its own subsidiary. Strategic stakes in subsidiaries, joint ventures and associates stay in the banking book.
+> 1 S: answer "✓ shares in own subsidiary → banking book"
 
 N157e · Question three, three statements on model risk. Statement one: it reflects a gap between model-predicted and observed values. Statement two: it can arise from incorrect assumptions. Statement three: it can stem from flawed statistical techniques or insufficient data. Which are correct?
 > 1 C: card "Q3: model risk statements" · H: 5 s
@@ -696,7 +696,7 @@ N157f · All three statements are correct. Model risk covers errors in predictio
 N157g · Question four. An investor diversifies across forty companies in ten countries, yet still suffers losses when a global recession hits. Is this systemic risk, systematic risk, or unsystematic risk?
 > 1 C: card "Q4: 40 firms, 10 countries, still lose" · H: 4 s
 
-N157h · Systematic risk. Macro-level market risk cannot be removed by diversification, whereas systemic risk is contagion from one institution failing.
+N157h · Systematic risk. Market-wide risk cannot be removed by diversification; some papers call it non-diversifiable risk. Systemic risk is contagion from one institution failing.
 > 1 S: answer "✓ systematic risk"
 
 N157i · Question five. An exporter fails to furnish required shipping and regulatory documents, leaving the bank unable to enforce its claim. Which risk is this, and does Basel place it inside or outside operational risk?
@@ -705,8 +705,8 @@ N157i · Question five. An exporter fails to furnish required shipping and regul
 N157j · Legal risk, and Basel includes it inside operational risk. Missing or defective documentation creates legal exposure.
 > 1 S: answer "✓ legal risk, inside op risk"
 
-N157k · Question six. Which settlement mechanism removes principal or Herstatt risk, and how does Model three settle securities and funds?
-> 1 C: card "Q6: removes Herstatt risk? Model 3?" · H: 5 s
+N157k · Question six. In securities settlement, which mechanism removes principal risk, and how does Model three settle securities and funds?
+> 1 C: card "Q6: securities principal risk? Model 3?" · H: 5 s
 
 N157l · Delivery versus Payment, and Model three settles both securities and funds on a net basis.
 > 1 S: answer "✓ D-v-P · Model 3 net / net"
@@ -714,7 +714,7 @@ N157l · Delivery versus Payment, and Model three settles both securities and fu
 N157m · Question seven, three statements on reputational risk. Statement one: it is an indirect risk that can arise when credit, market, or operational risks crystallise. Statement two: negative public perception can expose the bank to litigation and customer loss. Statement three: it is included inside Basel's operational risk definition. Which statements are correct?
 > 1 C: card "Q7: reputational risk statements" · H: 5 s
 
-N157n · Statements one and two only. Basel explicitly excludes reputational risk from operational risk and covers it under Pillar two.
+N157n · Statements one and two only. Basel leaves reputational risk out of operational risk and covers it under Pillar two. Count your score on both rounds. Most of them right, you're ready. Fewer, rewatch the chapter you missed.
 > 1 S: answer "✓ 1 and 2 only · outside op risk, Pillar 2"
 
 ## The map, from memory

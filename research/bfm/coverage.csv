@@ -106,8 +106,8 @@ B3.7,B,B3 Risk Regulations in Banking Industry,Capital charge for credit risk,B0
 B3.8,B,B3 Risk Regulations in Banking Industry,Credit risk mitigation,B06,assigned,
 B3.9,B,B3 Risk Regulations in Banking Industry,Capital charge for market risk,B07,assigned,
 B3.10,B,B3 Risk Regulations in Banking Industry,Capital charge for operational risk,B07,assigned,
-B3.11,B,B3 Risk Regulations in Banking Industry,Pillar 2: supervisory review process,B04,assigned,
-B3.12,B,B3 Risk Regulations in Banking Industry,Pillar 3: market discipline,B04,assigned,
+B3.11,B,B3 Risk Regulations in Banking Industry,Pillar 2: supervisory review process,B04b,assigned,taught in B04b (pqB1 review 2026-12-14)
+B3.12,B,B3 Risk Regulations in Banking Industry,Pillar 3: market discipline,B04b,assigned,taught in B04b (pqB1 review 2026-12-14)
 B3.13,B,B3 Risk Regulations in Banking Industry,Capital conservation buffer,B05,assigned,
 B3.14,B,B3 Risk Regulations in Banking Industry,Leverage ratio,B05,assigned,
 B3.15,B,B3 Risk Regulations in Banking Industry,Countercyclical capital buffer,B05,assigned,
@@ -180,8 +180,8 @@ D1.2,D,D1 Components of Assets and Liabilities in a Bank's Balance Sheet and the
 D1.3,D,D1 Components of Assets and Liabilities in a Bank's Balance Sheet and their Management,ALM as co-ordinated balance sheet management,D01b,assigned,
 D2.1,D,D2 Capital Adequacy: Basel Norms,Scope of application,B04;B05,assigned,
 D2.2,D,D2 Capital Adequacy: Basel Norms,Pillar 1: minimum capital requirements,B05;B06;B07;B08,assigned,
-D2.3,D,D2 Capital Adequacy: Basel Norms,Pillar 2: supervisory review process,B04,assigned,
-D2.4,D,D2 Capital Adequacy: Basel Norms,Pillar 3: market discipline,B04,assigned,
+D2.3,D,D2 Capital Adequacy: Basel Norms,Pillar 2: supervisory review process,B04b,assigned,taught in B04b (pqB1 review 2026-12-14)
+D2.4,D,D2 Capital Adequacy: Basel Norms,Pillar 3: market discipline,B04b,assigned,taught in B04b (pqB1 review 2026-12-14)
 D3.1,D,D3 Asset Classification and Provisioning Norms,Asset classification,D02,assigned,
 D3.2,D,D3 Asset Classification and Provisioning Norms,Provisioning norms,D03;D04,assigned,
 D4.1,D,D4 Liquidity Management,Definition; dimensions and role of liquidity risk management,B13,assigned,

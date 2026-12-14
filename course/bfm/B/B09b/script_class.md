@@ -144,10 +144,7 @@ N025 · Banks still compute VaR daily for internal limits because it turns diver
 
 
 N026 · Three methods calculate VaR: variance–covariance, historical simulation, and Monte Carlo simulation.
-> 1 C: 3-column card "1 Variance–Covariance | 2 Historical | 3 Monte Carlo" [F15
-]
-	N027 · Variance–covariance, or parametric VaR, plugs volatilities and correlations into a formula.
-	
+> 1 C: 3-column card "1 Variance–Covariance | 2 Historical | 3 Monte Carlo" [F15]
 
 N026a · Variance-covariance, or parametric VaR, plugs volatilities and correlations into a formula.
 > 1 N: "Variance-covariance = parametric (formula)"

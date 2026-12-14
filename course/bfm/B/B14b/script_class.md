@@ -315,7 +315,8 @@ N062f · Total CRR, covering both mandatory and excess balances.
 > [N | Answer: Total CRR (both mandatory and excess) | F6]
 
 
-Practice, Module B Wrap-up & Homework (14:45 – 16:30)
+## Practice, Module B Wrap-up & Homework (14:45 – 16:30)
+
 N063 · Question one, no options: a bank has four hundred crore stable retail deposits and one hundred crore capital, with four hundred and fifty crore RSF. Compute NSFR.
 > [H | Practice Q1 (no options, pause 3s): "Bank has ₹400 cr stable retail deposits (<1yr), ₹100 cr capital; RSF = ₹450 cr. Find NSFR." | F4–F7]
 

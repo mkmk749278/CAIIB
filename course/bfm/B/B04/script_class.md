@@ -1,5 +1,5 @@
 # B04 · "From Herstatt to Basel III: the timeline and scope" · CLASS EDITION (script c1, with cue sheet)
-* Status: c1, 2026-11-26. Standard style (course/spec/lesson_spec.md): one question per idea, one pause check per chapter, at most one light line per chapter, plain words; 12–15 min.
+* Status: c1, 2026-11-26. Standard style (course/spec/lesson_spec.md): one question per idea, one pause check per chapter, at most one light line per chapter, plain words.
 * Plan: course/bfm/B/plans_B.md §B04 (v4 split: B04 = B3.1, B3.2, B3.3, B3.4, B3.5, B3.6 (intro/motives), D2.1; v3 additions (1)–(8); Pillars 2 & 3 in detail belong to split lesson B04b). Course order v4: B03 → B04 → B04b → B05.
 * Syllabus: B3.1 (regulation of banking: necessities and goals), B3.2 (need for risk-based regulation; BCBS), B3.3 (Basel I), B3.4 (1996 Market Risk Amendment), B3.5 (Basel II), B3.6 (towards Basel III, motives/elements), D2.1 (scope of application in India).
 * Facts: B04_fact_sheet (rows [F1]–[F34]). Sums: B04_numericals. Practice: B04_practice.
@@ -11,7 +11,7 @@
 * Holds: questions at least 3 s; one-step sums 8 s; "your turn" 15 s; map 3–5 s per node.
 * Say it right: "Basel" as "BAH-zel"; "B-C-B-S"; "B-I-S"; "C-R-A-R"; "VaR" as "V-A-R" or "value at risk"; "F-I-R-B" and "A-I-R-B"; "P-D", "L-G-D", "E-A-D"; "B-I-A", "T-S-A", "A-M-A"; "R-C-A-P"; "C-E-T-1"; "W-O-S"; "N-O-F-H-C".
 * Not in this video: Pillars 2 and 3 in detail — four SRP principles, ICAAP, SREP, Pillar 3 disclosures (next class, B04b); Basel III capital stack percentages, CCB, CCyB, Leverage Ratio, D-SIBs (B05); credit, market, and operational risk RWA calculations (B06–B08).
-* Length: 1,891 spoken words + ~2.4 min of holds ≈ 14.5 min at 150 wpm (measured in self-check). Chapters: Warm-up (~1.2 min) · Ch 1 Why regulate & BCBS (~3.3 min) · Ch 2 Basel I & 1996 Amendment (~3.9 min) · Ch 3 Basel II (~3.3 min) · Ch 4 Basel III motives & scope in India (~3.1 min) · Close (~1.5 min).
+* Length: no target (owner, 2026-12-08).
 * Cue sheet: S scene · N note · G glow · M map · C card · B board mark · H hold. Picture: a Basel timeline road with milestones (1974 → 1988 → 1996 → 2004/06 → 2010/17 → India 2025/27); three pillars holding a roof labelled "safe bank"; a two-level scope frame (Solo vs Consolidated Group).
 
 
@@ -19,7 +19,7 @@
 
 ## Warm-up
 
-N001 · [warmly] Good to see you here today. Put the calculator aside for a minute; today we trace the rules that keep banks standing.
+N001 · Good to see you here today. Put the calculator aside for a minute; today we trace the rules that keep banks standing.
 > 0 C: rule-version card "BCBS texts & RBI Capital Adequacy Directions, 2025 (updated 7 Oct 2026) · as at 31 December 2026" · 1 S: notebook page; title "Basel I → 1996 → II → III & Scope in India"
 
 
@@ -39,7 +39,7 @@ N005 · About seven point nine percent. Two hundred and fifty, root, fifteen poi
 > 1 S: keys "250 √ = 15.81 × 0.5 = 7.9%" · 2 N: "root first ✓" · 3 G: a small Swiss-town pin on the timeline road
 
 
-N006 · This story matters for marks. Basel questions came up in all seven recent exam cycles, about thirty times in all.
+N006 · This story matters for marks. Basel questions came up in nearly every recent exam cycle, about thirty times in all.
 > 1 N: "Basel norms: 7/7 recent cycles · 30 mentions"
 
 
@@ -84,7 +84,7 @@ N016 · Then came nineteen seventy-four. Bankhaus Herstatt in West Germany colla
 > 1 S: milestone "1974 · Bankhaus Herstatt" lands on timeline road [F3]
 
 
-N017 · At the end of nineteen seventy-four, G-ten central bank Governors founded the Basel Committee on Banking Supervision.
+N017 · At the end of nineteen seventy-four, the central bank Governors of the G-ten, ten leading economies, founded the Basel Committee on Banking Supervision.
 > 1 N: "BCBS founded: end-1974 (G10 Governors)" [F3] · 2 N: "first meeting: Feb 1975" [F4]
 
 N017a · Today the Committee has grown well beyond the founding G-10, to forty-five members, central banks and banking supervisors, from twenty-eight jurisdictions, including India through R-B-I since two thousand and nine.
@@ -200,7 +200,7 @@ N038 · How did Basel I weight assets? Only five buckets: zero, ten, twenty, fif
 > 1 S: five buckets draw "0% · 10% · 20% · 50% · 100%" [F13]
 
 
-N039 · Cash and O-E-C-D governments sat at zero. O-E-C-D banks at twenty. Home mortgages at fifty. Every private corporate sat at one hundred.
+N039 · Cash and O-E-C-D governments sat at zero. O-E-C-D is the club of rich countries. Their banks sat at twenty. Home mortgages at fifty. Every private corporate sat at one hundred.
 > 1 N: "0% cash/OECD govt · 20% OECD banks · 50% mortgages · 100% all corporates" [F13]
 
 
@@ -301,7 +301,7 @@ N063 · For credit risk, Basel two offered the Standardised Approach with extern
 > 1 S: branch "Credit Risk: Standardised (external ratings) vs IRB (FIRB / AIRB)" [F20]
 
 
-N064 · Inside I-R-B sit four risk inputs: P-D, L-G-D, E-A-D, and effective maturity, M. Who estimates which?
+N064 · Inside I-R-B sit four inputs. P-D, the probability of default, the chance the borrower fails. L-G-D, loss given default, the share lost if he does. E-A-D, exposure at default, how much is owed then. And M, effective maturity. Who estimates which?
 > 1 C: card "4 IRB inputs: PD · LGD · EAD · M" [F21]
 
 
@@ -326,17 +326,8 @@ N067b · Watch the classic distractor: options often claim a bank estimates both
 N068 · For operational risk, Basel two offered three rungs: Basic Indicator Approach, Standardised Approach across eight business lines, and Advanced Measurement Approaches.
 > 1 S: three rungs "OpRisk: BIA → TSA (8 lines) → AMA" [F22]
 
-N068a · Under the Basel Committee's definition, operational risk is the risk of loss resulting from inadequate or failed internal processes, people, and systems, or from external events.
-> 1 N: "Op risk: processes · people · systems · external events"
-
-N068b · Crucially, this definition includes legal risk, such as regulatory fines or court damages, but explicitly excludes strategic risk and reputational risk.
-> 1 N: "Includes legal ✓ · excludes strategic ✗ reputational ✗"
-
-N068c · For example, a core-banking outage or branch teller fraud is operational risk, whereas losing market share from a poor business strategy is strategic risk and sits outside the definition.
-> 1 S: "CBS outage / teller fraud = op risk · lost market share = strategic"
-
-N068d · Which risks are excluded from the Basel Committee's operational risk definition came up in past exams in July twenty twenty-four and December twenty twenty-four, usually framed with NOT or EXCEPT wording. So always spot strategic risk and reputational risk.
-> 1 C: badge "Asked: Jul 2024 · Dec 2024 (NOT / EXCEPT)"
+N068a · And remember from the first class: Basel's operational-risk definition includes legal risk, and leaves out strategic and reputational risk. That came up in July and December twenty twenty-four.
+> 1 C: recall card "Op risk: legal ✓ · strategic ✗ · reputational ✗" · badge "Asked: Jul 2024 · Dec 2024"
 
 
 N069 · Watch the June two thousand six data-history rules. For I-R-B, P-D needs at least five years of data.
@@ -380,21 +371,21 @@ N078 · Why was Basel three needed? The two thousand seven to nine global crisis
 > 1 S: milestone "Dec 2010 / Jun 2011 · Basel III" on timeline · 2 N: "Crisis gaps: leverage · capital quality · liquidity" [F24]
 
 
-N079 · So Basel three put Common Equity Tier one at the core, abolished Tier three, and added capital buffers, leverage, liquidity ratios, and S-I-B surcharges.
+N079 · So Basel three put Common Equity Tier one at the core, abolished Tier three, and added capital buffers, leverage, liquidity ratios, and extra capital for systemically important banks.
 > 1 C: card "Basel III toolkit: CET1 · CCB · CCyB · Leverage Ratio · LCR/NSFR · G-SIB/D-SIB · Tier 3 abolished" [F25]
 
-N079a · Basel two, with its own models and approvals for banks that work in many countries, demanded an even greater degree of cooperation between home and host supervisors.
+N079a · Basel two, with banks using their own models across many countries, called for an even greater degree of cooperation between home and host supervisors. The Basel Committee said this in two thousand three, and Basel three kept and widened it.
 > 1 N: "Basel II: more home-host cooperation"
 
-N079b · Which Basel accord demanded greater home-host supervisory cooperation came up in past exams in December twenty twenty-three. The answer is Basel two; do not get trapped by Basel one, Basel three or the nineteen seventy-five Concordat.
-> 1 C: badge "Asked: Dec 2023" · trap card "Basel I ✗ · Basel III ✗ · Concordat ✗"
+N079b · This came up in December twenty twenty-three. The Committee's own text ties it to Basel two. Some answer keys gave Basel three, which carried the same idea forward. If only one of them is in the options, pick it.
+> 1 C: badge "Asked: Dec 2023" · note "BCBS text: Basel II · some keys: Basel III"
 
 
 N080 · In December twenty seventeen, Basel finalised post-crisis reforms to cut excessive R-W-A variability, adding a seventy-two point five per cent output floor.
 > 1 S: milestone "Dec 2017 · Finalisation (72.5% output floor)" · 2 N: "RCAP (2012): monitors adoption & consistency" [F26, F27]
 
 
-N081 · Since twenty twelve, R-C-A-P peer-reviews countries for timely, consistent adoption.
+N081 · Since twenty twelve, R-C-A-P, Basel's review of how each country adopts the rules, peer-reviews countries for timely, consistent adoption.
 > 1 G: RCAP note glows [F27]
 
 
@@ -432,7 +423,7 @@ N088 · Three quick Indian rules to keep handy. A foreign bank Wholly Owned Subs
 > 1 N: "Foreign bank WOS: 10% CRAR for initial 3 yrs" [F32]
 
 
-N089 · Group-level rules also cover an N-O-F-H-C, and foreign-bank branch-mode N-B-F-Cs are consolidated line by line under A-S twenty-one.
+N089 · Group-level rules also cover a non-operative financial holding company, N-O-F-H-C. And a foreign bank's N-B-F-Cs in India are consolidated line by line under the accounting standard A-S twenty-one.
 > 1 N: "NOFHC covered · Foreign-bank NBFCs consolidated (AS 21)" [F32]
 
 
@@ -462,8 +453,8 @@ N095 · So India's nine per cent rule runs Solo and Consolidated, and leaves out
 N095a · Let us apply India's Basel three scope to a three-step branch case where you derive every intermediate figure.
 > 1 C: title card "Case: South Bank's Solo CRAR"
 
-N095b · Suppose South Bank has Solo eligible capital of one thousand one hundred and twenty crore before deductions, including forty crore of equity invested in its insurance subsidiary.
-> 1 N: "Capital 1,120 · incl. 40 in insurance subsidiary"
+N095b · Suppose South Bank has Solo eligible capital of one thousand one hundred and twenty crore before deductions, including forty crore of equity in a non-financial subsidiary, a software company it owns.
+> 1 N: "Capital 1,120 · incl. 40 in a non-financial subsidiary"
 
 N095c · Its credit R-W-A is eight thousand crore, market risk R-W-A two thousand crore and operational risk R-W-A one thousand crore.
 > 1 N: "RWA: credit 8,000 · market 2,000 · op 1,000"
@@ -471,8 +462,8 @@ N095c · Its credit R-W-A is eight thousand crore, market risk R-W-A two thousan
 N095d · Step one: find adjusted Solo eligible capital after the Indian scope deduction. Press one thousand one hundred and twenty minus forty.
 > 1 C: card "Step 1: adjusted capital?" · keys "1120 − 40" · H: 5 s
 
-N095e · One thousand and eighty crore. An insurance subsidiary is kept out of consolidation, and the bank's equity in it is deducted from capital.
-> 1 S: "1,080 · insurance sub deducted"
+N095e · One thousand and eighty crore. A non-financial subsidiary is kept out of consolidation, and the bank's equity in it is deducted from Common Equity Tier one.
+> 1 S: "1,080 · non-financial sub deducted from CET1"
 
 N095f · Step two: find total R-W-A. Press eight thousand plus two thousand plus one thousand.
 > 1 C: card "Step 2: total RWA?" · H: 6 s
@@ -506,13 +497,13 @@ N099 · Ten per cent, plus buffers.
 N099a · Now a six-question past-exam round in today's mixed formats, including no-options numericals.
 > 1 C: title card "Past-exam round · 6 questions"
 
-N099b · Question one, a NOT trap: which of the following is NOT included in the Basel Committee's definition of operational risk. Legal risk, external fraud, system failure, or reputational risk?
-> 1 C: card "Q1: NOT in op risk?" · H: 5 s
+N099b · Question one: which risk did the nineteen ninety-six amendment add to Basel one?
+> 1 C: card "Q1: what did 1996 add?" · H: 5 s
 
-N099c · Reputational risk. The Basel Committee includes legal risk in operational risk, while excluding both strategic risk and reputational risk.
-> 1 S: answer "✓ reputational risk"
+N099c · Market risk. And with it came banks' own V-A-R models for that risk.
+> 1 S: answer "✓ market risk"
 
-N099d · Question two, statement check: Statement one, the Bank for International Settlements was established in nineteen thirty in Basel, Switzerland. Statement two, Basel Committee standards become binding law in India the day they are published. Statement three, the Basel Committee has forty-five members across twenty-eight jurisdictions including R-B-I. Which statements are correct?
+N099d · Question two, statement check: Statement one, the Bank for International Settlements was established in nineteen thirty. Statement two, Basel Committee standards become binding law in India the day they are published. Statement three, the Basel Committee's secretariat sits at the B-I-S in Basel. Which statements are correct?
 > 1 C: card "Q2: three statements" · H: 6 s
 
 N099e · Only Statements one and three are correct. Basel Committee decisions have no legal force in India until R-B-I adopts them into Indian directions.
@@ -524,11 +515,11 @@ N099f · Question three, no-options numerical: under the nineteen ninety-six Mar
 N099g · Eighteen point seven zero crore. Press five point five times three point four to get eighteen point seven zero crore, then take the higher of eighteen crore and eighteen point seven zero crore.
 > 1 S: answer "✓ 18.70 cr"
 
-N099h · Question four: which Basel accord demanded an even greater degree of cooperation between home and host supervisors? And from which date did R-B-I begin Basel three in India?
-> 1 C: card "Q4: home-host accord? India start?" · H: 6 s
+N099h · Question four: from which date did R-B-I begin Basel three in India, and in what manner?
+> 1 C: card "Q4: Basel III in India from?" · H: 6 s
 
-N099i · Basel two demanded the closer home-host cooperation. Basel three began in India on the first of April, twenty thirteen, in phases.
-> 1 S: answer "✓ Basel II · 1 Apr 2013"
+N099i · The first of April, twenty thirteen, in phases.
+> 1 S: answer "✓ 1 Apr 2013, in phases"
 
 N099j · Question five, no-options numerical: a bank holds four hundred and fifty crore of eligible capital, three thousand five hundred crore of credit R-W-A, and one thousand crore of market and operational R-W-A together. Type its C-R-A-R in per cent.
 > 1 C: card "Q5: capital 450 · RWA 3,500 + 1,000" · H: 8 s
@@ -536,11 +527,11 @@ N099j · Question five, no-options numerical: a bank holds four hundred and fift
 N099k · Ten per cent. Add three thousand five hundred and one thousand to get four thousand five hundred crore total R-W-A, then press four hundred and fifty divided by four thousand five hundred times one hundred.
 > 1 S: answer "✓ 10 %"
 
-N099l · Question six, an application check: a commercial bank uses Foundation I-R-B for corporate loans and holds an insurance subsidiary plus overseas branches. Which risk parameter does the bank estimate itself under Foundation I-R-B, and which entity is excluded from Group C-R-A-R consolidation in India?
-> 1 C: card "Q6: FIRB parameter? excluded entity?" · H: 6 s
+N099l · Question six: under Advanced I-R-B, which of P-D, L-G-D, E-A-D and M does the bank estimate itself?
+> 1 C: card "Q6: AIRB: which inputs?" · H: 6 s
 
-N099m · The bank estimates only P-D under Foundation I-R-B, while the insurance subsidiary is excluded from consolidation and overseas branches remain in both Solo and Consolidated C-R-A-R.
-> 1 S: answer "✓ PD · insurance subsidiary"
+N099m · All four. Under Foundation, only P-D.
+> 1 S: answer "✓ all four · FIRB: PD only"
 
 N099n · Now the mind map. Three branches. Say each one out loud before I reveal it.
 > 1 N: map title "Three branches"

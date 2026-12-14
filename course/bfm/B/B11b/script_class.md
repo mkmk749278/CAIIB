@@ -371,7 +371,9 @@ N069 · [lightly] That thirty-minute CCIL clock runs faster than a branch tea br
 
 N070 · So: individuals are out, S-F-Bs aren't market-makers, and A-B-S or convertibles can't be reference assets.
 > 1 S: chapter card "No individuals · No SFB market-makers · No ABS/convertibles"
-Trap Cards & Practice
+
+## Trap Cards & Practice
+
 N071 · Two trap cards before practice. Trap one: twenty-year housing loans in RMBS.
 > 1 S: Trap Card 1 "20-year RMBS?"
 
@@ -398,7 +400,9 @@ N076 · No, Small Finance Banks are excluded. Three: which of these cannot be a 
 
 N077 · The convertible bond is excluded; callable corporate bonds are permitted.
 > 1 N: "Q3: Convertible bond excluded ✓"
-Map Recap & Close
+
+## Map Recap & Close
+
 N078 · Let's read our finished map from top to bottom. Credit risk passed on has four branches.
 > 1 S: full mind map B11b
 

@@ -261,7 +261,8 @@ N066h · The preceding working day.
 > [N | Answer: Preceding working day | F15]
 
 
-Practice, Map Recap & Homework (14:15 – 15:45)
+## Practice, Map Recap & Homework (14:15 – 15:45)
+
 N067 · Question one: which ratio should be higher for better liquidity. Illiquid assets to total assets, or core deposits to total assets?
 > [H | Practice Q1 (pause 3s): "Which ratio should be HIGHER for better liquidity: (Loans+SLR+CRR)/Total Assets or Core Deposits/Total Assets?" | F2–F3]
 

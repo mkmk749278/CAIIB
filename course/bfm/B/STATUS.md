@@ -81,3 +81,10 @@ pulled yet.
 - (none for the owner yet)
 
 - 2026-12-14 (from the Module D past-question pass, review_pastq9 M5): D01b now teaches the SLS negative-mismatch caps (5 / 10 / 15 / 20 % of cumulative outflows). The Module B liquidity lesson should recall them, not re-teach them as new.
+
+- **pqB1 LOCKED 2026-12-14 (B01 B02 B03 B04 B04b):** Gemini past-question pass (all PASS 9/9) curated by Claude
+  (other-lesson topics and unsupported cycles dropped; ÷0.09 conversion replaced by ×12.5; "Basel three" home-host
+  claim corrected to Basel two), cues written, `course/bfm/_batches/review_pastqB1.md` 1 H / 10 M / 20 L fixed (the
+  High: Herstatt risk in currency deals is cured by P-v-P, D-v-P is for securities). 22 Altman rows remapped B03 → B10
+  in `bank_mapped.csv`; coverage B3.11, B3.12, D2.3, D2.4 → B04b. Module B voice files: bare section headings and a
+  glued draft line fixed (B09b, B11b–B14b); `voice_lint.py --fresh course/bfm/B` 0 failing.
