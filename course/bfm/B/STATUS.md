@@ -8,8 +8,8 @@ voice page. This session edits only `course/bfm/B/**`, `research/bfm/facts/B*`, 
 | Video | Fact sheet | Script | Reviews | Voice page | PR |
 |---|---|---|---|---|---|
 | B01 | done (`research/bfm/facts/B1.1-B2.5_B01.md`) | v3 locked | v1 ×3, v2, v3, v4: all ADOPT | `B01/voice_page.html` (3 parts: 8,580 · 8,891 · 8,723 chars; 4,424 words) | this PR |
-| B02 | | | | | |
-| B03 | | | | | |
+| B02 | done (`B1.3-B3.17-B6.6_B02.md`, F35 added 2026-12-14, to verify) | c2 (2026-12-14, v1 review fixes) | v1 beginner REWORK + examiner ADOPT WITH FIXES, fixed (`review_ack_v1.md`); pastqB1 pending | built for lint only | #215 |
+| B03 | done (`B4.3_B03.md`) | c2 (2026-12-14, sameness pass) | none yet; pastqB1 + full content review pending | built for lint only | #215 |
 | B04 | | | | | |
 | B04b | | | | | |
 | B05 | | | | | |
