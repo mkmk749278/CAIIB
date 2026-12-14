@@ -1,5 +1,6 @@
 # D01 · "The bank's balance sheet and P&L" · CLASS EDITION (script c4, locked, with cue sheet)
 * Status: **c4 locked (13 Dec 2026, batch 9)**: strict Gemini listen-and-adjust → 9/9 (`gemini_edits_batch9.md`), every edit checked; content review `course/bfm/_batches/review_batch9.md` 0 H / 0 M / 1 L fixed. Previous version kept as `script_class_c3.md`. Earlier: c3 locked, 2026-12-07 (review_c2 ADOPT WITH FIXES: M1 Sch 7 = balances with banks + call / short notice ≤ 14 days, M2 net credit / debit inter-office explained, lows applied, N014 cut). Earlier: c2, 2026-12-07 (c1 Gemini draft 2026-11-24; review_c1 ADOPT WITH FIXES, all H/M fixed: plain words + confusion points, warm-up answers C09b homework, story to South Bank (Divya, Sahana), new greeting/goodbye, rule card, s. 29 "last working day", Sch 17/18, 46,000 add-up, sameness lines, accrued interest / reverse repo / Bills for Collection placements).
+- **pq9 (2026-12-14) LOCKED: past-question pass, batch 9** (Gemini audit + edits checked by Claude; `course/bfm/_batches/review_pastq9.md` 0 H / 5 M / 13 L fixed).
 * Plan: course/bfm/D/plans_D.md §D01 (v4 split: D01 = D1.1; D1.2, D1.3, C7 move to D01b; all 6 v3 additions covered). Course order v4: C09b → D01 → D01b → D02.
 * Syllabus: D1.1 (Components of a bank's balance sheet — Third Schedule Form A and Form B, Schedules 1–16, behaviour of each item, placement traps, P&L heads drill, call/notice/term money tenors, contingent liabilities).
 * Facts: D01_fact_sheet, rows cited as [F1]–[F40]. Sums: D01_numericals (no exam numericals per plan; illustrative identity and P&L verification sums checked two ways in Python Decimal). Practice: D01_practice. Map nodes: D01_map_nodes.
@@ -130,8 +131,11 @@ N028 · Here is the whole schedule map; jot it down.
 > 1 S: full one-screen map of Schedules 1–16 + 17 / 18 [F10]
 
 
-N029 · Form A has twelve schedules: Schedules one to five are Sources of Funds, Schedules six to eleven are Uses.
+N029 · Form A has twelve schedules: Schedules one to five are Sources of Funds, and Schedules six to eleven are Uses, also called Application of Funds.
 > 1 N: "Sch 1–5: Capital & Liabilities · Sch 6–11: Assets" [F10] · B: box around 1–5 and 6–11
+
+N029a · This map is asked again and again. In twenty twenty-three it came one item at a time: is this a source or an application? In the December twenty twenty-six papers it came as a match-the-answers table and as full balance-sheet cases.
+> 1 C: card "Sources vs Application: Dec 2023 one-liners → Dec 2026 match tables + cases"
 
 
 N030 · Below the total sits Schedule twelve, Contingent Liabilities, then Bills for Collection, with no schedule number.
@@ -179,6 +183,9 @@ N037 · Sahana's first doubt, and yours: does Form A split current and non-curre
 N038 · No, the Third Schedule Form A has no current versus non-current split.
 > 1 N: "No current/non-current split ✓" [F7]
 
+N038a · Form A gives no current versus non-current split, so a company's current ratio, current assets over current liabilities, and its liquid ratio, quick assets over current liabilities, are tools for appraising a borrower. If a case still asks for them, use those formulas on the figures it gives; a bank's own liquidity rules are C-R-R, S-L-R and the liquidity coverage ratio.
+> 1 N: "Current ratio = CA ÷ CL · liquid ratio = quick assets ÷ CL · borrower tools; bank liquidity: CRR · SLR · LCR" [F7, F45]
+
 
 N039 · Now we answer Divya's question with two shelves, Sources left, Uses right. They always balance: every rupee raised sits in some asset.
 > 1 S: two-shelf diagram filling item by item · N: "Total Capital & Liabilities = Total Assets" · M: node "Components" [F10]
@@ -205,6 +212,12 @@ N044 · Watch two Reserve rules. Section seventeen sets a twenty per cent floor,
 
 N045 · Also, RBI scrapped the Investment Fluctuation Reserve, a cushion against falling bond prices, on eighteen May twenty twenty-six.
 > 1 C: 2026 update badge "IFR discontinued 18 May 2026; deleted from Sch 2(IV)" [F14]
+
+N045a · Put capital and the free reserves together and you get the bank's net worth, also called owned funds: paid-up capital, free reserves, share premium and any profit balance, minus accumulated losses and intangible assets.
+> 1 S: formula board "Net worth = paid-up capital + free reserves + share premium + P&L credit − accumulated losses − intangibles" [F41]
+
+N045b · A revaluation reserve stays out. So does anything in Schedules four and five, and anything below the total. Net worth came up in June twenty twenty-six, and as a five-mark case in December twenty twenty-six.
+> 1 C: trap card "Revaluation reserve ✗ · Sch 4 / Sch 5 ✗ · Sch 12 ✗" · badge "Asked: Jun 2026 · Dec 2026 (5 marks)" [F41]
 
 
 N046 · Schedule three is Deposits: Demand, Savings Bank, and Term Deposits, split by India and outside India.
@@ -303,6 +316,9 @@ N065 · The period: Call is overnight, Notice is two to fourteen days, and Term 
 
 N066 · Each shelf is a trade-off: on the left, cost and stability; on the right, liquidity, yield and risk.
 > 1 C: takeaway bar "Left = cost & stability · Right = liquidity, yield & risk" [F10–F25]
+
+N066f · And one line on growth: regulators limit how fast a balance sheet can grow through three norms, capital, liquidity and leverage. You will meet each of them properly in Module B.
+> 1 N: "Growth limited by: capital · liquidity · leverage (Module B)" [F44]
 
 N066a · Sahana adds up South Bank's left shelf, in crore rupees: capital five hundred, reserves fifteen hundred, deposits forty thousand.
 > 1 S: left shelf with figures (illustrative, ₹ crore)
@@ -403,6 +419,9 @@ N083 · Unsecured. Rights, licences, and authorisations are not tangible securit
 
 N084 · Also watch staff loans: interest-bearing staff loans sit in Schedule nine, while non-interest-bearing staff loans sit in Schedule eleven.
 > 1 N: "Staff loans: interest-bearing → Sch 9 · non-interest-bearing → Sch 11" [F32]
+
+N084a · And credit card dues: what a cardholder owes the bank is a loan, so it sits in Schedule nine Advances, as unsecured, never in Other Assets. Which instrument counts as a loan or advance was asked in June twenty twenty-three.
+> 1 N: "Credit card dues → Sch 9 Advances, unsecured" · badge "Asked Jun 2023" [F42]
 
 
 N085 · Your turn before we open the profit account. Where do an overdue fixed deposit and NABARD refinance go?
@@ -520,6 +539,12 @@ N108 · Municipal tax goes under Schedule sixteen Rent, Taxes and Lighting, whil
 N109 · If the profit account leaves you one line: provisions stand outside operating expenses, deducted on their own before net profit.
 > 1 C: takeaway bar "Sch 13 + 14 − Sch 15 − Sch 16 − Provisions = Net Profit" [F38, F39]
 
+N109a · One ratio joins the two forms: return on assets, net profit divided by total assets, or the year's average if the question gives it, times one hundred. It sets the year's profit against the book value of the assets that earned it.
+> 1 S: formula board "ROA = net profit ÷ total assets × 100" [F43]
+
+N109b · Take only the balance-sheet total; guarantees in Schedule twelve sit below it and never go into the sum. July twenty twenty-four asked this twice, as the ratio that adjusts profit for the book value of assets.
+> 1 C: trap card "Guarantees (Sch 12) never in the denominator" · badge "Asked Jul 2024 ×2" [F43]
+
 ## Close
 
 N110 · Mixed check across the lesson: name the exact schedule for overdue fixed deposit, corporate debenture, and DICGC premium.
@@ -528,6 +553,63 @@ N110 · Mixed check across the lesson: name the exact schedule for overdue fixed
 
 N111 · Overdue fixed deposit is Schedule three, Demand Deposits; corporate debenture is Schedule eight, Investments; and the D-I-C-G-C premium is Schedule sixteen.
 > 1 N: "Sch 3(I) · Sch 8(I)(iv) · Sch 16(XI) ✓" [F26, F30, F37]
+
+N111a · Now a full case, the kind the December papers set. Coastal Bank, all figures in crore rupees. Paid-up capital eight hundred, share premium and free reserves eighteen hundred, revaluation reserve four hundred.
+> 1 S: case board "Coastal Bank (₹ cr): capital 800 · premium + free reserves 1,800 · revaluation 400"
+
+N111b · Deposits forty-two thousand, borrowings four thousand, other liabilities and provisions one thousand, and that thousand already includes a hundred and fifty of standard asset provisions. Guarantees outstanding: sixty-five hundred. Intangible assets inside Other Assets: one hundred.
+> 1 S: case board adds "deposits 42,000 · borrowings 4,000 · other liab. 1,000 (incl. std prov. 150) · guarantees 6,500 · intangibles 100"
+
+N111c · Step one: what is Coastal Bank's balance-sheet total?
+> 1 N: "Step 1: balance-sheet total?" · H: 8 s
+
+N111d · Fifty thousand crore. Eight hundred, plus eighteen hundred, plus four hundred, plus forty-two thousand, plus four thousand, plus one thousand. The guarantees stay below the total, and the standard asset provision is already inside the one thousand, so it is not added again.
+> 1 N: "800 + 1,800 + 400 + 42,000 + 4,000 + 1,000 = 50,000 ✓ · guarantees ✗ · std prov. inside"
+
+N111e · Step two: what is Coastal Bank's net worth?
+> 1 N: "Step 2: net worth?" · H: 8 s
+
+N111f · Twenty-five hundred crore. Eight hundred plus eighteen hundred, minus the hundred of intangibles. The revaluation reserve stays out.
+> 1 N: "800 + 1,800 − 100 = 2,500 ✓ · revaluation ✗" [F41]
+
+N111g · Step three: on the right shelf, cash and RBI twenty-five hundred, banks fifteen hundred, investments thirteen thousand, fixed assets one thousand, other assets two thousand. What are the advances?
+> 1 N: "Step 3: cash 2,500 · banks 1,500 · inv. 13,000 · fixed 1,000 · other 2,000 → advances?" · H: 8 s
+
+N111h · Thirty thousand crore. The five known shelves add to twenty thousand; fifty thousand minus twenty thousand leaves thirty thousand in Schedule nine.
+> 1 N: "50,000 − 20,000 = 30,000 (Sch 9) ✓"
+
+N111i · Before the map, five quick questions in the forms the recent papers use.
+> 1 C: round title "Five questions · recent forms"
+
+N111j · First: which ratio sets profit against the book value of a bank's assets, and which three norms limit balance-sheet growth?
+> 1 N: "Q1: profit vs book value of assets? three growth norms?" · H: 6 s
+
+N111k · Return on assets; and capital, liquidity and leverage.
+> 1 N: "ROA · capital, liquidity, leverage ✓" [F43, F44]
+
+N111l · Second, match two items to their place: credit card dues a customer has run up, and a guarantee the bank has given for a customer.
+> 1 N: "Q2: credit card dues · guarantee given → where?" · H: 6 s
+
+N111m · Credit card dues are advances in Schedule nine, unsecured. The guarantee sits below the total, in Schedule twelve.
+> 1 N: "Card dues → Sch 9 unsecured · guarantee → Sch 12 ✓" [F42]
+
+N111n · Third, which one is not true? Form A has no current versus non-current split. Schedule twelve sits below the total. Schedule twelve items are added to the balance-sheet total.
+> 1 N: "Q3: which is NOT true?" · H: 6 s
+
+N111o · The third. Schedule twelve sits below the total and is never added.
+> 1 N: "3rd ✗: Sch 12 below the total, never added" [F10]
+
+N111p · Fourth, with no options: net profit four hundred and fifty crore, balance-sheet total thirty-six thousand crore, guarantees four thousand crore. What is the return on assets?
+> 1 N: "Q4: profit 450 · total 36,000 · guarantees 4,000 → ROA?" · H: 8 s
+
+N111q · One point two five per cent. Four fifty, divide, thirty-six thousand, multiply, one hundred. The guarantees play no part.
+> 1 N: "450 ÷ 36,000 × 100 = 1.25 % ✓" [F43]
+
+N111r · Fifth: Godavari Bank has paid-up capital six hundred, free reserves fourteen hundred, revaluation reserve three hundred, and accumulated losses two hundred, in crore. What is its net worth?
+> 1 N: "Q5: Godavari: capital 600 · free res. 1,400 · reval. 300 · losses 200 → net worth?" · H: 8 s
+
+N111s · Eighteen hundred crore. Six hundred plus fourteen hundred, minus the two hundred of losses; the revaluation reserve stays out.
+> 1 N: "600 + 1,400 − 200 = 1,800 ✓" [F41]
 
 
 N112 · Three branches grew on the Module D map today. Can you name all three before I do?

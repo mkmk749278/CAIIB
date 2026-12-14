@@ -1,415 +1,534 @@
-# D06 · "Duration gap, MCLR, and EBLR" · CLASS EDITION (script c1, with cue sheet)
-* Status: c1, 2026-11-24. Standard style (course/spec/lesson_spec.md): one question per idea, one pause check per chapter, at most one light line per chapter, plain words; 12–15 min.
-* Plan: course/bfm/D/plans_D.md §D06 (v4 split active: D06 = duration gap, ΔEVE, Base Rate, MCLR, EBLR, case; D06b = strategies, controls, IRRBB). Course order v4: D05 → D06 → D06b.
-* Syllabus: D5.2 (Measurement and measurement techniques — duration part); loan pricing benchmarks (Base Rate, MCLR, EBLR) placed under D5 interest-rate topics per recalled exam evidence (Jul 2024, Jun 2026).
-* Facts: D06_fact_sheet, rows cited as [F1]–[F30]. Sums: D06_numericals (solved two independent ways on basic 8-function calculator). Practice: D06_practice.
-* Rule version (opening card): "RBI (Commercial Banks – Asset Liability Management) Directions, 2025 (28 Nov 2025) · RBI (Commercial Banks – Interest Rates on Advances) Directions, 2025 (28 Nov 2025) · Interest Rate on Advances (Amendment Directions), 2025 (w.e.f. 1 Oct 2025) · Reset of Floating Interest Rate on EMI-based Personal Loans (updated 1 Oct 2025) · Policy Repo Rate 5.50% (7 Oct 2026) · BCBS SRP98 (effective 1 Jan 2026, reference only) · as at 31 December 2026".
-* Greeting / goodbye (checked against greetings.md, unused): greeting "Good to see you here today. Keep your calculator beside you, because today we measure what rate moves do to a bank's net worth."; goodbye "That wraps up duration gap and lending benchmarks. Close the notebook for tonight, and I'll see you in the next class."
-* Story: Branch manager Meera reviews two illustrative borrowers after an RBI repo rate cut: Ramesh (home loan on repo-linked EBLR, quarterly reset) and Priya (corporate term loan on 1-year MCLR, annual reset). For balance-sheet duration gap sums, illustrative Bank A and Bank B are used. All names, amounts, rates, and dates are illustrative.
-* Holds: questions at least 3 s; one-step sums 8 s; "your turn" 15 s; map 3–5 s per node.
-* Say it right: "M-D-G" for Modified Duration Gap; "M-V-E" for Market Value of Equity; "M-D-O-E" for Modified Duration of Equity; "R-S-A" and "R-S-L"; "B-P-L-R"; "M-C-L-R"; "E-B-L-R"; "C-R-R"; "F-B-I-L"; "two hundred basis points" on first use, then "two hundred bps".
-* Not in this video: six sources of IRR, Traditional Gap Analysis, ΔNII, NIM, EaR (previous class); IRR hedging strategies, controls, PV01 cap removal, full IRRBB framework (next class); bond duration derivation (Module C bond class).
-* Length: 1,867 spoken words + ~2.4 min of holds ≈ 14.8 min at 150 wpm. Chapters: warm-up (~1.3 min) · opening (~0.7 min) · 1 Duration gap (~3.2 min) · 2 Change in equity value (~3.0 min) · 3 Base rate, MCLR, EBLR (~3.4 min) · 4 Branch case (~1.8 min) · close (~1.4 min).
-* Cue sheet: S scene · N note · G glow · M map · C card · B board mark · H hold. Picture: the balance sheet shelves with the duration see-saw (Ch 1–2) and the rate-transmission dial (Repo → EBLR / MCLR → Loan rate, Ch 3–4).
+# D06 · "Interest rate risk 2: duration gap, MCLR and EBLR" · CLASS EDITION (script c2, with cue sheet)
+* Status: c2, 2026-12-14: rewritten by Claude from the c1 Gemini draft (2026-11-24, never reviewed; kept as `script_class_c1.md`) with the past-question pass (pastq10: Gemini audit + edits checked by Claude). Content review: `course/bfm/_batches/review_pastq10.md`.
+- **pq10 (2026-12-14) LOCKED: past-question pass, batch 10** (Gemini audit + edits checked by Claude; c2 full rewrite of the unreviewed c1 draft, whole script reviewed; `course/bfm/_batches/review_pastq10.md` 1 H / 7 M / 17 L fixed).
+* Plan: course/bfm/D/plans_D.md §D06 (v4 split: D06 = duration gap, change in equity, Base Rate, MCLR, EBLR, case; D06b = strategies, controls, IRRBB). Course order v4: D05 → D06 → D06b.
+* Syllabus: D5.2 (measurement: the duration part); loan pricing benchmarks (Base Rate, MCLR, EBLR) placed under D5 interest-rate topics on recalled exam evidence.
+* Facts: research/bfm/facts/D5.2_D06.md, rows [F1]–[F32] (ids repaired at c2; F31–F32 added in pastq10). Policy rate: repo 6.00 % after the MPC of 2–4 Dec 2026 (research/bfm/regulatory_updates.md row 120). D05's homework cites D05's fact sheet F20.
+* Rule version (opening card): "RBI (Commercial Banks – Asset Liability Management) Directions, 2025 (28 Nov 2025) · RBI (Commercial Banks – Interest Rates on Advances) Directions, 2025 (28 Nov 2025; amended w.e.f. 1 Oct 2025) · EMI reset rules (updated 1 Oct 2025) · Draft Interest Rates on Loans and Advances Directions, 2026: draft only · policy repo 6.00 % (MPC, 2–4 Dec 2026) · as at 31 December 2026".
+* Greeting / goodbye (new, checked against greetings.md): greeting "Back on the treasury floor, everyone. Mr. Venkat promised a number on net worth, and he has it ready." (picks up D05's goodbye); goodbye "A rate move now has two price tags: one on net worth, one on every floating loan. Next, Mr. Venkat decides what to do about them."
+* Story: South Bank's treasury floor, Bengaluru (illustrative; continues D05). Mr. Venkat (treasury head) and Sahana (new officer from the Guntur branch). The real December 2026 repo rise is the trigger; two illustrative Guntur borrowers: Mrs. Lakshmi (home loan on the repo-linked EBLR, quarterly reset) and Nellore Rice Mills (term loan on one-year MCLR, annual reset). Coastal Bank (illustrative rival) for the closing case. All names, amounts, durations and spreads are illustrative.
+* Confusion points (spoon-fed): (a) the weight: liability duration is multiplied by liabilities over assets, never plain MDA − MDL; exam cases may give total assets and total liabilities instead (N022–N032); (b) sign and units of the equity change: positive gap + rate rise = net worth falls; 150 bps = 1.5 %, not 15 (N035–N047); (c) economic value, not an accounting loss (N048–N049); (d) which benchmark, which period, which reset: BPLR → Base Rate → MCLR → EBLR (N056–N061); (e) why an EBLR loan moves within three months and an MCLR loan waits for its reset (N080–N089).
+* Holds: questions at least 3 s; one-step sums 8 s; "your turn" 15 s; map 5 s.
+* Say it right: short forms written hyphenated (M-D-A, M-D-L, M-D-G, M-D-O-E, M-V-E, R-S-A, R-S-L, D-G-A, N-I-I, B-P-L-R, M-C-L-R, E-B-L-R, C-R-R, F-B-I-L, E-M-I); say_it_right.py writes them plain. Basis points spoken in full (cards may keep bps).
+* Not in this video: six sources of IRR, repricing gap, ΔNII, NIM, earnings at risk, the outlier test in full (D05: recalled here in one line); hedging strategies, gap strategy matrix, controls, IRRBB (D06b); bond duration derivation and convexity (C06).
+* Cue sheet: S scene · N note · G glow · B board mark · M map · C card · H hold. Picture: the balance-sheet see-saw (assets left, liabilities right, net worth as the cushion) for chapters 1–2; the rate-transmission dial (repo → benchmark → loan rate) for chapters 3–4.
 
 
 ---
 
 ## Warm-up
 
-N001 · [warmly] Good to see you here today. Keep your calculator beside you, because today we measure what rate moves do to a bank's net worth.
-> 1 S: notebook page; opening rule-version card "RBI ALM & Interest Rates on Advances Directions, 2025 · as at 31 Dec 2026" · 2 N: title "Duration gap, MCLR, and EBLR"
+N001 · Bengaluru, South Bank's treasury floor. The December policy has just come out, and Mr. Venkat has two questions on his screen.
+> 0 C: rule-version card (ALM Directions 2025 · Interest Rates on Advances Directions 2025, amended 1 Oct 2025 · repo 6.00 % after MPC 2–4 Dec 2026 · as at 31 Dec 2026) [F1, F13, F24] · 1 S: treasury floor, Mr. Venkat at a wide screen
 
 
-N002 · Phone on silent, take a breath, and let's start with two quick recalls.
-> 1 S: calm desk icon; "calculator ready" badge
+N001a · [warmly] Back on the treasury floor, everyone. Mr. Venkat promised a number on net worth, and he has it ready.
+> 1 S: notebook page; title "Interest rate risk 2: duration gap, MCLR and EBLR"
 
 
-N003 · First, from last class. A bank has six thousand crore rate-sensitive assets and four thousand eight hundred crore rate-sensitive liabilities.
-> 1 N: "RSA = ₹6,000 cr · RSL = ₹4,800 cr (illustrative)" · 2 N: "Δi = +0.50%"
+N002 · First, last class's homework. R-S-A, rate-sensitive assets, three thousand two hundred crore; R-S-L, rate-sensitive liabilities, four thousand crore; rates fall one per cent. The gap?
+> 1 C: homework card "RSA ₹3,200 cr · RSL ₹4,000 cr · Δr −1 % → Gap? ΔNII?" · 2 H: 8 s
 
 
-N004 · If interest rates rise by half a percent, what happens to Net Interest Income? Lock your number.
-> 1 B: underline "Net Interest Income" · H: 3 s
+N003 · Minus eight hundred crore: three thousand two hundred minus four thousand. More liabilities reprice than assets.
+> 1 C: keys "3200 − 4000 = −800" · 2 B: box "Gap = −₹800 cr" (D05 fact sheet F17)
 
 
-N005 · Gap is plus one thousand two hundred crore, so NII rises by six crore. Positive gap helps earnings when rates climb.
-> 1 N: "Gap = +₹1,200 cr · ΔNII = +₹6.00 cr ✓"
+N004 · And the change in N-I-I, net interest income: minus eight hundred times minus one per cent, plus eight crore. A negative gap gains when rates fall.
+> 1 C: keys "800 × 1 % = 8" · 2 N: "(−) × (−) → ΔNII = +₹8 cr ✓" (D05 fact sheet F20)
 
 
-N006 · Second recall, from our bond class earlier. When market yields rise, what happens to the market price of a fixed-rate bond?
-> 1 S: see-saw icon (yield up, price ?) · H: 3 s
+N005 · One more, from the bond classes. Market yields rise. What happens to a bond's price, and which bond falls more?
+> 1 C: card "Yields ↑ → price? Which bond falls more?" · 2 H: 4 s
 
 
-N007 · The price falls, and a longer duration makes that price drop sharper. Keep that see-saw in your head today.
-> 1 S: see-saw tilts: "yield ↑ → price ↓ (steeper with longer duration)"
+N006 · The price falls, and the bond with the longer duration falls more. Keep that see-saw in mind; today a whole bank sits on it.
+> 1 S: see-saw "yield ↑ · price ↓ · longer duration → bigger fall"
 
 
-N008 · Duration gap, MCLR, and EBLR appear repeatedly in recent exams, including repo-move cases.
-> 1 C: exam-signal tag "recalled Jul 2024, Jun 2026 (MCLR & repo cases)"
+## Opening · One rate rise, two questions
 
+N007 · In the first week of December twenty twenty-six, R-B-I's Monetary Policy Committee raised the repo rate by half a per cent, to six per cent.
+> 1 N: "MPC, 2–4 Dec 2026: repo 5.50 % → 6.00 %" [F24]
 
-N009 · Today you'll compute duration gap, find the equity drop, and trace policy rates to borrowers.
-> 1 N: goal strip "1 Duration gap · 2 ΔMVE · 3 Benchmarks · 4 Case"
 
-## Opening
+N008 · Mr. Venkat's first question: what does this rise do to the value of South Bank itself, its net worth?
+> 1 S: see-saw with "Net worth?" in the middle
 
-N010 · Picture branch manager Meera on a Monday morning. RBI has just cut the policy repo rate by twenty-five basis points.
-> 1 S: branch desk; Meera with two loan files (all names and numbers illustrative)
 
+N009 · His second comes from Sahana. Two borrowers at her Guntur branch have already called to ask when their rates go up.
+> 1 S: phone icons "Mrs. Lakshmi · home loan" and "Nellore Rice Mills · term loan" (illustrative)
 
-N011 · Two borrowers call her before lunch. Ramesh has a home loan on EBLR. Priya has a corporate term loan on one-year MCLR.
-> 1 S: split card "Ramesh: home loan (EBLR)" · 2 S: "Priya: term loan (1-year MCLR)"
 
+N010 · Mrs. Lakshmi's home loan follows the repo rate. Nellore Rice Mills has a term loan on South Bank's own one-year lending rate, the M-C-L-R. Whose rate moves first?
+> 1 C: card "Repo-linked home loan vs one-year MCLR term loan: whose rate moves first?" · 2 H: 4 s
 
-N012 · Ramesh sees his interest rate fall within the next quarter. Priya's rate does not move at all for months.
-> 1 N: "Ramesh: rate falls next quarter" · 2 N: "Priya: rate unchanged"
 
+N011 · Keep your guess. The net worth question comes first; the borrowers get their answer in chapter four.
+> 1 N: goal bar "Duration gap → Change in net worth → Benchmarks → Two borrowers"
 
-N013 · Why does the same RBI rate cut reach Ramesh quickly, while Priya waits? Hold your guess as we build the whole picture.
-> 1 B: circle "Why?" between both files · H: 3 s
 
-## Chapter 1 · Duration gap: weighting both sides of the balance sheet
+## Chapter 1 · From profit to net worth: the duration gap
 
-N014 · Chapter one. Last class tracked short-term earnings. Today we measure long-term economic value.
-> 1 S: chapter title "1 · Duration gap" · 2 N: "TGA → short-term NII · DGA → long-term MVE" [F1]
+N012 · Last class measured this year's profit, with the repricing gap. That is the earnings view.
+> 1 M: Module D map, branch "Interest rate risk" with "Earnings view: gap, NII" filled [F1]
 
 
-N015 · Under RBI's twenty-twenty-five ALM Directions, banks must run both TGA and Duration Gap Analysis globally.
-> 1 C: rule card "RBI Commercial Banks ALM Directions, 2025: run BOTH TGA & DGA globally" [F1, F2]
+N013 · Today, the economic value view: what the bank is worth at today's rates. Its tool is duration gap analysis, D-G-A.
+> 1 M: add node "Economic value view: DGA → MVE" [F1]
 
 
-N016 · Any currency at five percent or more of global assets or liabilities gets its own DGA.
-> 1 N: "Separate DGA/TGA if currency ≥ 5% of global assets or liabilities" [F2]
+N014 · R-B-I asks every commercial bank to run both, on its whole balance sheet, branches abroad included.
+> 1 N: "Both TGA and DGA · global balance sheet (domestic + overseas)" [F1, F2]
 
 
-N017 · First, one term: Modified Duration is the approximate percentage value change for a one-hundred-basis-point rate move.
-> 1 C: names-first tile "Modified Duration (MD) = approx. % value change for 100 bps (1%) rate move" [F3]
+N014a · And any currency that is five per cent or more of the bank's assets or liabilities gets its own separate analysis.
+> 1 N: "Currency ≥ 5 % of assets or liabilities → its own DGA / TGA" [F2]
 
 
-N018 · Now put the balance sheet on our see-saw. Assets sit on one shelf with weighted Modified Duration called MDA.
-> 1 S: balance sheet shelves on see-saw · 2 N: "MDA = weighted MD of RSA" [F4]
+N015 · December twenty twenty-three asked which method R-B-I uses for the sensitivity of the market value of equity. Duration gap analysis.
+> 1 C: past-exam badge "Dec 2023: method for MVE sensitivity → DGA"
 
 
-N019 · Liabilities sit on the other shelf with weighted Modified Duration called MDL. Rate-sensitive off-balance-sheet items join their respective sides too.
-> 1 N: "MDL = weighted MD of RSL (incl. rate-sensitive OBS)" [F4]
+N016 · In statement questions the examiner swaps the two. Earnings and N-I-I: the repricing gap. Net worth and M-V-E, the market value of equity: the duration gap.
+> 1 C: trap card "NII → repricing gap (TGA) · MVE → duration gap (DGA) · swapped ✗" [F1]
 
 
-N020 · Many of you think duration gap is simply MDA minus MDL.
-> 1 N: thought bubble "MDG = MDA − MDL?"
+N017 · The measuring stick is modified duration: roughly how many per cent a value changes when rates move one per cent, a hundred basis points.
+> 1 C: names-first card "Modified duration = approx. % change in value for a 1 % rate move" [F3]
 
 
-N021 · That is the number-one exam trap. Why? Because a bank's liabilities are smaller than its assets—equity fills the rest.
-> 1 B: strike through "MDA − MDL?" · 2 S: shelves show Assets = Liabilities + Equity
+N018 · A bond with a modified duration of four loses about four per cent of its value if rates rise one per cent.
+> 1 N: "MD 4 → rates +1 % → value ≈ −4 %" (illustrative) [F3]
 
 
-N022 · So RBI weights liability duration by RSL over RSA. Write this down once.
-> 1 C: formula box "MDG = MDA − (RSL ÷ RSA) × MDL" [F5] · 2 B: box "(RSL ÷ RSA)"
+N019 · From the bond class: modified duration is Macaulay duration divided by one plus the yield.
+> 1 N: "MD = Macaulay D ÷ (1 + y)" [F3]
 
 
-N023 · Read that formula plain: Modified Duration Gap equals MDA minus W times MDL, where W is RSL divided by RSA.
-> 1 N: "W = RSL ÷ RSA" [F5] · 2 G: "MDG" glows
+N020 · Now put the bank on the see-saw. On the left, its assets, with their average modified duration: M-D-A, the modified duration of assets.
+> 1 S: see-saw, left pan "Assets · MDA" [F4]
 
 
-N024 · Key rule: MDG is MDA minus W times MDL, never plain MDA minus MDL.
-> 1 G: "(RSL ÷ RSA)" pulses once [F5]
+N021 · On the right, its liabilities, with M-D-L, the modified duration of liabilities. Rate-sensitive items off the balance sheet, like swaps, join the side they belong to.
+> 1 S: right pan "Liabilities · MDL" · 2 N: "+ rate-sensitive off-balance-sheet items on their side" [F4]
 
 
-N025 · Let's solve Bank A together on the basic calculator. RSA is ten thousand crore, MDA is three point two zero years.
-> 1 S: calculator & notebook table "Bank A (illustrative): RSA ₹10,000 cr · MDA 3.20"
+N022 · So the duration gap is just M-D-A minus M-D-L. Is it?
+> 1 C: card "Duration gap = MDA − MDL?" · 2 H: 3 s
 
 
-N026 · RSL is nine thousand crore, MDL is one point five zero years, and Net Worth is one thousand crore.
-> 1 N: "RSL ₹9,000 cr · MDL 1.50 · Equity ₹1,000 cr"
+N023 · Not quite. Liabilities are smaller than assets; net worth fills the rest. So liability duration is first weighted by R-S-L over R-S-A.
+> 1 S: see-saw, right pan smaller, gap filled by "Net worth" · 2 B: underline "weighted by RSL ÷ RSA" [F5]
 
 
-N027 · Step one: press nine thousand, divide by ten thousand, times one point five zero, equals.
-> 1 S: calculator keys 9000 ÷ 10000 × 1.50 = → 1.35
+N024 · Duration gap equals M-D-A, minus R-S-L over R-S-A times M-D-L. R-B-I calls it the modified duration gap, M-D-G.
+> 1 B: box "MDG = MDA − (RSL ÷ RSA) × MDL" [F5]
 
 
-N028 · You get one point three five. Step two: press three point two zero, minus one point three five, equals.
-> 1 S: calculator keys 3.20 − 1.35 = → 1.85
+N025 · South Bank's figures. R-S-A ten thousand crore, M-D-A three point two zero years. R-S-L nine thousand crore, M-D-L one point five zero years.
+> 1 N: "RSA ₹10,000 cr · MDA 3.20 y · RSL ₹9,000 cr · MDL 1.50 y · net worth ₹1,000 cr" (illustrative)
 
 
-N029 · Bank A's Modified Duration Gap is one point eight five years. Forgetting W would give one point seven zero—wrong.
-> 1 N: "MDG = 1.85 years ✓" · 2 C: trap card "Wrong: 3.20 − 1.50 = 1.70 (forgot W = 0.90)" [F5]
+N026 · Key in nine thousand, divide, ten thousand: zero point nine. Times one point five zero: one point three five.
+> 1 C: keys "9000 ÷ 10000 = 0.9 × 1.50 = 1.35"
 
 
-N030 · Now your turn with Bank B. RSA eight thousand crore, MDA two point eight zero. RSL seven thousand two hundred, MDL one point two zero.
-> 1 S: card "Your turn · Bank B (illustrative): RSA ₹8,000 cr, MDA 2.80 · RSL ₹7,200 cr, MDL 1.20" · H: 15 s
+N027 · Three point two zero minus one point three five: one point eight five years. That is South Bank's duration gap.
+> 1 C: keys "3.20 − 1.35 = 1.85" · 2 B: box "MDG = 1.85 years" [F5]
 
 
-N031 · Check: seven thousand two hundred divided by eight thousand is zero point nine zero; times one point two gives one point zero eight.
-> 1 S: keys 7200 ÷ 8000 × 1.20 = 1.08
+N028 · Skip the weight and you get one point seven zero. That wrong answer is always waiting among the options.
+> 1 C: trap card "3.20 − 1.50 = 1.70 ✗ (weight skipped) · 1.85 ✓" [F5]
 
 
-N032 · Two point eight zero minus one point zero eight equals one point seven two years. If you got one point six zero, you skipped W.
-> 1 N: "Bank B MDG = 1.72 years ✓"
+N029 · Some exam cases print total assets and total liabilities instead. Then the weight is total liabilities over total assets; the method is the same.
+> 1 N: "Case gives total assets (A) and liabilities (L) → weight = L ÷ A · DGAP = DA − (L ÷ A) × DL" [F31]
 
 
-N033 · Pause check for chapter one. Two quick questions. One: what does Modified Duration measure for a hundred-basis-point rate move?
-> 1 S: pause card "Q1: MD measures ___ for a 100 bps move?" · H: 3 s
+N030 · Total assets fifteen hundred crore, liabilities thirteen hundred fifty, asset duration two years, liability duration one and a half.
+> 1 N: "A ₹1,500 cr · L ₹1,350 cr · DA 2.0 y · DL 1.5 y" [F31]
 
 
-N034 · The approximate percentage change in the asset or liability's value. Two: in the MDG formula, which side gets multiplied by W?
-> 1 N: "Approx. % change in value ✓" [F3] · 2 S: card "Q2: W multiplies MDA or MDL?" · H: 3 s
+N031 · Thirteen fifty over fifteen hundred: zero point nine. Times one and a half: one point three five. Two minus one point three five: zero point six five years.
+> 1 C: keys "1350 ÷ 1500 = 0.9 × 1.5 = 1.35 · 2 − 1.35 = 0.65" · 2 N: "DGAP = 0.65 y" [F31]
 
 
-N035 · MDL, the liability duration, because W is RSL divided by RSA. One thing to remember: always weight liability duration by RSL over RSA.
-> 1 N: "MDL ✓" [F5] · 2 M: map node "Duration gap: MDG = MDA − (RSL/RSA) × MDL"
+N032 · The duration gap formula, with its weight, came more than once in the June twenty twenty-six papers. When a case printed both, with total assets and liabilities next to the durations, the recalled key used total liabilities over total assets.
+> 1 C: past-exam badge "Jun 2026: D-Gap formula and cases" · 2 N: "Both printed + durations given with total A / L → recalled key used L ÷ A" [F31]
 
-## Chapter 2 · Change in Market Value of Equity
 
-N036 · Chapter two. Recall Bank A: positive Modified Duration Gap of one point eight five years.
-> 1 S: chapter title "2 · Change in equity value" · 2 N: "Recall · Bank A: MDG = +1.85 · RSA = ₹10,000 cr · Equity = ₹1,000 cr"
+N033 · Your turn. R-S-A eight thousand crore, M-D-A two point eight zero; R-S-L seven thousand two hundred, M-D-L one point two zero. The gap?
+> 1 C: card "RSA 8,000 · MDA 2.80 · RSL 7,200 · MDL 1.20 → MDG?" · 2 H: 15 s
 
 
-N037 · Assets have longer duration than liabilities. If rates rise, does Bank A's equity rise or fall?
-> 1 S: see-saw tilts · H: 3 s
+N034 · One point seven two years. Seven thousand two hundred over eight thousand is zero point nine; times one point two zero, one point zero eight; two point eight zero minus that.
+> 1 C: keys "7200 ÷ 8000 = 0.9 × 1.20 = 1.08 · 2.80 − 1.08 = 1.72" · 2 N: "MDG = 1.72 y ✓ · 1.60 if the weight is skipped ✗" [F5]
 
 
-N038 · It falls. Assets lose more market value than liabilities do, so the cushion between them—equity—shrinks.
-> 1 N: "Positive MDG + Rates ↑ → MVE ↓" [F6]
+## Chapter 2 · What the gap does to net worth
 
+N035 · South Bank's gap is plus one point eight five: its assets last longer than its liabilities. Rates rise. Does net worth rise or fall?
+> 1 C: card "MDG +1.85 · rates ↑ → net worth?" · 2 H: 3 s
 
-N039 · RBI's formula for the rupee change in equity is: delta E equals minus MDG, times RSA, times delta i.
-> 1 C: formula box "ΔE = −MDG × RSA × Δi" [F6]
 
+N036 · It falls. Long assets lose more value than short liabilities, so the cushion between them, the equity, shrinks.
+> 1 S: see-saw tips: assets pan drops more than liabilities; cushion "Net worth" thins [F6]
 
-N040 · Here equity means Net Worth, and delta i is the rate change as a decimal: one percent is zero point zero one.
-> 1 N: "Equity = Net Worth · +200 bps = +0.02" [F6]
 
+N037 · R-B-I's formula: the change in equity is minus the duration gap, times R-S-A, times the change in rate.
+> 1 B: box "ΔE = −MDG × RSA × Δi" [F6]
 
-N041 · Test a two-hundred-basis-point rise. Press one point eight five, times ten thousand, times two percent, equals.
-> 1 S: keys 1.85 × 10000 × 2 % = → 370 [F6]
 
+N038 · Equity here means net worth. The rate change goes in as a per cent: two hundred basis points is two per cent.
+> 1 N: "E = net worth · Δi: 200 bps = 2 %" [F6]
 
-N042 · With the minus sign, delta E is minus three hundred seventy crore. Bank A's equity value drops by three hundred seventy crore.
-> 1 N: "ΔE = −₹370.00 cr" [F6]
 
+N039 · Try the standard shock, two hundred basis points up. Key in one point eight five, times, ten thousand, times, two, per cent: three hundred seventy.
+> 1 C: keys "1.85 × 10000 × 2 % = 370" [F6]
 
-N043 · As a share of one-thousand-crore equity: three hundred seventy divided by one thousand equals thirty-seven percent.
-> 1 S: keys 370 ÷ 1000 × 100 = 37% · 2 N: "MVE fall = 37.00%"
 
+N040 · With the minus sign, South Bank's net worth loses three hundred seventy crore of value. Out of one thousand crore, that is thirty-seven per cent.
+> 1 B: box "ΔE = −₹370 cr · 370 ÷ 1000 = 37 %" [F6]
 
-N044 · Second check: Modified Duration of Equity, or MDOE, equals MDG times leverage—RSA over equity.
-> 1 C: names-first tile "MDOE = MDG × (RSA ÷ Equity)" [F7]
 
+N041 · A second route gives the same answer. Modified duration of equity, M-D-O-E, is the duration gap times leverage, and leverage is R-S-A over equity.
+> 1 B: box "MDOE = MDG × (RSA ÷ Equity)" [F7]
 
-N045 · For Bank A, leverage is ten thousand divided by one thousand, which is ten. One point eight five times ten gives eighteen point five.
-> 1 N: "Leverage = 10 · MDOE = 18.50" [F7]
 
+N042 · Ten thousand over one thousand: leverage ten. One point eight five times ten: eighteen point five. Times two per cent: thirty-seven per cent again.
+> 1 C: keys "10000 ÷ 1000 = 10 · 1.85 × 10 = 18.5 · 18.5 × 2 = 37" · 2 N: "Both routes: −37 % ✓" [F7]
 
-N046 · Multiply eighteen point five by a two percent shock: thirty-seven percent fall. Both methods match to the last rupee.
-> 1 N: "18.50 × 2% = 37.00% = ₹370 cr ✓" [F7]
 
+N043 · So, for a per cent answer, minus M-D-O-E times the rate change. For rupees, take that per cent of net worth.
+> 1 N: "% ΔMVE = −MDOE × Δi · ₹ ΔE = that % × equity" [F32]
 
-N047 · Now watch two crucial RBI rules. First, does that three-hundred-seventy-crore drop hit Bank A's profit and loss account immediately?
-> 1 N: thought bubble "Immediate P&L loss?" · H: 3 s
 
+N044 · Exams often call it M-D-E, modified duration of equity. If the case gives total assets, leverage is total assets over equity; the steps do not change.
+> 1 N: "MDE = DGAP × (total assets ÷ equity)" [F31, F32]
 
-N048 · No. The banking book is not marked to market, so this is an economic impact, not an accounting loss.
-> 1 B: strike through "P&L loss?" · 2 C: rule card "Economic impact only — NOT an accounting loss" [F9]
 
+N045 · Say M-D-E is nine point four five and rates rise one hundred fifty basis points. Nine point four five times one point five: fourteen point one eight per cent down.
+> 1 C: keys "9.45 × 1.5 = 14.175 ≈ 14.18" · 2 N: "MVE ≈ −14.18 %" [F32]
 
-N049 · Second: under Pillar Two, a banking-book drop over twenty percent of MVE at two hundred bps marks an outlier.
-> 1 C: rule card "Banking book drop > 20% of MVE at 200 bps = Pillar II outlier" [F10]
 
+N046 · Watch two slips. One hundred fifty basis points is one point five per cent, never fifteen. And check the direction: a rate fall with a positive gap lifts net worth.
+> 1 C: trap card "150 bps = 1.5 % ✓ · 15 % ✗ · +gap & rates ↓ → MVE ↑" [F6, F32]
 
-N050 · One limit of our see-saw analogy: Modified Duration works only for small, parallel yield-curve shifts, ignoring convexity and prepayment options.
-> 1 N: "Limit: marginal parallel shifts only (no convexity/options)" [F12]
 
+N047 · Five-mark cases chaining the gap, leverage, M-D-E and the rupee hit to equity came in the June twenty twenty-six papers.
+> 1 C: past-exam badge "Jun 2026: five-mark DGAP → leverage → MDE → ΔE cases"
 
-N051 · Pause check for chapter two. One: if MDG is positive and rates fall, does MVE rise or fall?
-> 1 S: pause card "Q1: Positive MDG + rates ↓ → MVE?" · H: 3 s
 
+N048 · Does that three-hundred-seventy-crore fall hit South Bank's profit and loss account this year?
+> 1 C: card "−₹370 cr: a loss in this year's P&L?" · 2 H: 3 s
 
-N052 · It rises, because asset values climb faster than liability values. Two: what is RBI's Pillar Two outlier trigger under a two-hundred-bps shock?
-> 1 N: "MVE rises ✓" [F6] · 2 S: card "Q2: Outlier trigger % of MVE?" · H: 3 s
 
+N049 · No. The banking book is held at cost, not marked to market. This is a fall in economic value, not an accounting loss.
+> 1 N: "No ✓ · economic impact on value, not an accounting loss" [F9]
 
-N053 · A drop exceeding twenty percent of MVE on the banking book. One thing to remember: delta E is economic impact, not an accounting loss.
-> 1 N: "> 20% of MVE ✓" [F10] · 2 M: map node "ΔE = −MDG × RSA × Δi · 20% outlier"
 
-## Chapter 3 · Loan pricing benchmarks: Base Rate, MCLR, and EBLR
+N050 · You met the outlier line last class: a two-hundred-basis-point shock that cuts the banking book's value by more than twenty per cent of net worth.
+> 1 C: card "Outlier: 200 bps shock → banking-book value falls > 20 % of MVE" [F10]
 
-N054 · Chapter three. How fast do loans reprice when repo moves? That depends on the benchmark.
-> 1 S: chapter title "3 · Base rate, MCLR, EBLR" · 2 S: rate-transmission dial Repo → Benchmark → Spread → Loan rate
 
+N051 · R-B-I allows book values for a simple version, though market values are better. Where an item's duration is not worked out, the middle of its time bucket stands in.
+> 1 N: "Book values allowed (market better) · bucket mid-point as proxy maturity" [F8, F11]
 
-N055 · Under RBI's twenty-twenty-five Advances Directions, banks cannot lend below the linked benchmark rate.
-> 1 C: rule card "Actual rate = Benchmark + Spread · No lending below benchmark" [F13]
 
+N052 · One limit. Modified duration is a straight-line estimate, good for small, parallel moves. Big shocks, curve twists and early repayments slip past it.
+> 1 C: card "MD misses: big shocks (convexity) · curve twists · prepayments" [F12]
 
-N056 · Let's trace the regimes in order. Before July two thousand ten, banks used BPLR—only legacy loans remain on it today.
-> 1 N: timeline "BPLR (up to 30 Jun 2010)" [F14]
 
+N053 · Quick check. A positive duration gap, and rates fall. What happens to net worth?
+> 1 C: card "+MDG · rates ↓ → MVE?" · 2 H: 3 s
 
-N057 · From July two thousand ten to March two thousand sixteen came Base Rate: one single Base Rate per bank, reviewed at least quarterly.
-> 1 N: "Base Rate (1 Jul 2010 – 31 Mar 2016) · 1 per bank · quarterly review" [F15]
 
+N054 · It rises. Asset values climb more than liability values.
+> 1 N: "MVE ↑ ✓" [F6]
 
-N058 · From first April two thousand sixteen, floating rupee loans moved to MCLR—Marginal Cost of Funds based Lending Rate.
-> 1 C: names-first tile "MCLR (w.e.f. 1 Apr 2016) · internal benchmark" [F16]
 
+## Chapter 3 · How a repo move reaches a borrower
 
-N059 · MCLR has four parts: marginal cost of funds, negative carry on CRR, operating costs, and tenor premium.
-> 1 N: "4 parts: MCF + Negative Carry on CRR + Operating Costs + Tenor Premium" [F16]
+N055 · Now Sahana's borrowers. How fast a rate move reaches a loan depends on its benchmark: the reference rate the loan is priced over.
+> 1 S: rate dial "Repo → benchmark → loan rate" [F13]
 
 
-N060 · Marginal cost of funds weights borrowings at ninety-two percent and return on net worth at eight percent—matching the eight percent CET1 requirement.
-> 1 N: "MCF = 92% Borrowings + 8% Return on Net Worth" [F17]
+N056 · A floating rate is the benchmark plus a spread. And no loan linked to a benchmark may be priced below it.
+> 1 B: box "Loan rate = benchmark + spread · never below the benchmark" [F13]
 
 
-N061 · Because CRR earns zero interest, negative carry on CRR equals required CRR times marginal cost of funds, divided by one minus CRR.
-> 1 C: formula box "Negative Carry on CRR = CRR × MCF ÷ (1 − CRR)" [F18]
+N057 · Four benchmarks, in order. B-P-L-R, the benchmark prime lending rate, for loans up to June twenty ten. Only old loans still sit on it.
+> 1 S: timeline, first block "BPLR · to 30 Jun 2010 · legacy loans only" [F14]
 
 
-N062 · Tenor premium is uniform across loan types. Banks publish five MCLR tenors monthly: overnight, one, three, six, twelve months.
-> 1 N: "5 mandatory tenors: O/N, 1M, 3M, 6M, 1Y · published monthly" [F19, F20]
+N058 · Base Rate, from July twenty ten to March twenty sixteen. One base rate per bank, reviewed at least every quarter.
+> 1 S: timeline, second block "Base Rate · 1 Jul 2010 – 31 Mar 2016 · one per bank · review ≥ quarterly" [F15]
 
 
-N063 · Now check MCLR reset and spread. Reset period is one year or lower, matching the linked MCLR tenor, anchored to first disbursement.
-> 1 N: "Reset ≤ 1 yr (matches MCLR tenor) · anchored to first disbursement" [F22]
+N059 · M-C-L-R, the marginal cost of funds based lending rate, for floating rupee loans from April twenty sixteen.
+> 1 S: timeline, third block "MCLR · from 1 Apr 2016" [F16]
 
 
-N064 · MCLR spread has two parts—business strategy and credit risk premium—never negative, and cannot rise for existing borrowers unless credit risk deteriorates.
-> 1 N: "MCLR spread: Business strategy + Credit risk premium (≥ 0)" [F21]
+N060 · And E-B-L-R, the external benchmark based lending rate, from October twenty nineteen for retail and small business loans.
+> 1 S: timeline, fourth block "EBLR · from 1 Oct 2019 (retail, MSE) · 1 Apr 2020 (medium)" [F23]
 
 
-N065 · Still, MCLR depended on each bank's own deposit costs, so RBI rate cuts passed slowly. That brought EBLR—External Benchmark Based Lending Rate.
-> 1 C: names-first tile "EBLR · mandatory retail & MSE (1 Oct 2019), Medium (1 Apr 2020)" [F23]
+N061 · A floating loan sanctioned in May twenty fifteen. Which benchmark priced it?
+> 1 C: card "Floating loan, May 2015 → benchmark?" · 2 H: 4 s
 
 
-N066 · All floating personal or retail loans and all MSME floating loans must link to one of four external benchmarks.
-> 1 N: "4 choices: RBI Repo (5.50%) · FBIL 3M T-Bill · FBIL 6M T-Bill · other FBIL rate" [F24]
+N061a · The Base Rate. It ran from July twenty ten until M-C-L-R took over in April twenty sixteen.
+> 1 N: "Base Rate ✓" [F15]
 
 
-N067 · A bank must use one uniform external benchmark within a loan category, and reset EBLR rates at least once in three months.
-> 1 B: box "Reset: at least once in 3 months" [F24, F25]
+N062 · M-C-L-R has four parts: marginal cost of funds; negative carry on C-R-R, the cash reserve ratio; operating costs; and a tenor premium.
+> 1 C: names-first card "MCLR = MCF + negative carry on CRR + operating costs + tenor premium" · 2 M: node "MCLR: four parts" [F16]
 
 
-N068 · Many think EBLR resets daily, or spreads stay locked three years. Both are wrong.
-> 1 N: thought bubble "Daily reset? No spread cut for 3 yrs?" · 2 B: strike through both
+N063 · Marginal cost of funds weights the cost of borrowings at ninety-two per cent and the return on net worth at eight.
+> 1 B: box "MCF = 92 % × cost of borrowings + 8 % × return on net worth" [F17]
 
 
-N069 · Under EBLR, credit risk premium changes only on a substantial change in credit assessment. Other spread components change once in three years.
-> 1 C: rule card "EBLR spread: Credit risk = substantial change · Other = once in 3 yrs" [F26]
+N064 · Why eight? It matches the common equity a bank holds with its conservation buffer: five and a half plus two and a half per cent.
+> 1 N: "8 % = CET1 5.5 % + capital conservation buffer 2.5 %" [F17]
 
 
-N070 · October twenty-twenty-five update: banks may cut other spread components before three years for customer retention.
-> 1 C: trap card "Old: no change < 3 yrs · New (1 Oct 2025): MAY REDUCE earlier for retention" [F26]
+N065 · Cash kept with R-B-I as C-R-R earns nothing, so the bank adds a negative carry: required C-R-R times the marginal cost of funds, divided by one minus C-R-R.
+> 1 B: box "Negative carry = CRR × MCF ÷ (1 − CRR)" [F18]
 
 
-N071 · Also from October twenty-twenty-five: fixed-rate switch on EMI personal loans is optional; no negative amortisation stays mandatory.
-> 1 C: rule card "EMI personal loans (1 Oct 2025): fixed switch optional · no negative amortisation · quarterly statement" [F29]
+N066 · Operating costs leave out services charged separately. The tenor premium pays for a longer commitment, and it is the same for every kind of loan.
+> 1 N: "Operating costs: not services charged separately · tenor premium: uniform across loan types" [F19]
 
 
-N072 · Also note exemptions: fixed-rate loans above three years, loans against own deposits, and staff loans are exempt from benchmark floor rules.
-> 1 N: "Exempt: fixed > 3 yrs · own-deposit loans · staff/CEO loans" [F28]
+N067 · Banks publish M-C-L-R every month for five periods: overnight, one month, three months, six months and one year.
+> 1 N: "Monthly · overnight, 1 m, 3 m, 6 m, 1 y" [F20]
 
 
-N073 · Pause check for chapter three. One: how often must EBLR loans reset?
-> 1 S: pause card "Q1: EBLR reset frequency?" · H: 3 s
+N068 · On top sits a spread: business strategy plus a credit risk premium, neither below zero.
+> 1 N: "Spread = business strategy + credit risk premium · neither negative" [F21]
 
 
-N074 · At least once in three months. Two: which four components build MCLR?
-> 1 N: "At least once in 3 months ✓" [F25] · 2 S: card "Q2: Four parts of MCLR?" · H: 3 s
+N069 · For an existing borrower, the spread can rise only if the borrower's credit profile worsens, after a full review. Market moves are no reason.
+> 1 C: trap card "Raise an existing borrower's spread: only on credit deterioration ✓ · market rates rose ✗" [F21]
 
 
-N075 · Marginal cost of funds, negative carry on CRR, operating costs, and tenor premium. Three, the twist: can a bank cut EBLR spread after eighteen months?
-> 1 N: "MCF + CRR carry + OpCost + Tenor ✓" [F16] · 2 S: card "Q3: Cut EBLR spread at 18 months?" · H: 3 s
+N070 · The reset period is one year or less, matching the M-C-L-R period. The rate on the first disbursement date holds until the next reset.
+> 1 N: "Reset ≤ 1 year = MCLR tenor · rate fixed at first disbursement till next reset" [F22]
 
 
-N076 · Yes—since October twenty-twenty-five, cutting other spread components early for customer retention is allowed. Remember: MCLR resets up to yearly; EBLR resets at least quarterly.
-> 1 N: "Yes (reduction allowed from 1 Oct 2025) ✓" [F26] · 2 M: map node "MCLR (internal, monthly pub, ≤1y reset) · EBLR (external, ≥quarterly reset)"
+N071 · But M-C-L-R follows each bank's own funding costs, so R-B-I's moves reached borrowers slowly. That is why E-B-L-R came.
+> 1 S: dial: MCLR needle lags the repo needle
 
-## Chapter 4 · Branch case: Meera's two borrowers
 
-N077 · Chapter four. Remember my opening question about Meera's two borrowers when RBI cuts the policy repo rate by twenty-five basis points?
-> 1 S: chapter title "4 · Branch case" · 2 S: Ramesh and Priya cards side by side
+N072 · All floating personal and retail loans, and floating loans to micro and small enterprises, from October twenty nineteen; medium enterprises from April twenty twenty.
+> 1 N: "EBLR compulsory: floating retail / personal · MSE (1 Oct 2019) · medium (1 Apr 2020)" [F23]
 
 
-N078 · Start with Ramesh's EBLR home loan. Policy repo rate is five point five zero percent, and his spread is two point six five percent.
-> 1 N: "Ramesh (illustrative): Repo 5.50% + Spread 2.65% = 8.15%" [F24]
+N073 · Four external benchmarks: the repo rate, the three-month or six-month Treasury Bill yield, or another market rate published by F-B-I-L, Financial Benchmarks India.
+> 1 C: card "Repo · 3-month T-Bill · 6-month T-Bill · other FBIL rate" [F24]
 
 
-N079 · Repo drops twenty-five bps to five point two five. Add spread two point six five.
-> 1 S: keys 5.25 + 2.65 = 7.90%
+N074 · One benchmark for one loan category in a bank, and a reset at least once in three months. Not daily, not yearly.
+> 1 B: box "One benchmark per category · reset at least once in 3 months" · 2 C: trap card "daily ✗ · yearly ✗" [F24, F25]
 
 
-N080 · Ramesh's rate drops straight to seven point nine zero percent at his next quarterly reset—within three months. That answers why his EMI falls quickly.
-> 1 N: "Ramesh new rate = 7.90% within 3 months ✓" [F25]
+N075 · The credit risk premium changes only on a big change in the borrower's credit assessment. Other parts of the spread change once in three years.
+> 1 N: "Credit risk premium: only on substantial change · other spread parts: once in 3 years" [F26]
 
 
-N081 · Now Priya's one-year MCLR loan. Borrowings cost six point two zero percent; return on net worth is twelve.
-> 1 S: notebook table "Priya's bank (illustrative): MCB 6.20% · RoNW 12% · CRR 3% · OpCost 0.55% · Tenor 0.30%"
+N076 · Since October twenty twenty-five, a bank may cut those other parts earlier, to keep a customer.
+> 1 N: "From 1 Oct 2025: may reduce other spread parts before 3 years (retention)" [F26]
 
 
-N082 · Marginal cost of funds: ninety-two percent of six point two zero plus eight percent of twelve equals six point six six four.
-> 1 S: keys 0.92 × 6.20 = 5.704 · 0.08 × 12 = 0.96 · 5.704 + 0.96 = 6.664% [F17]
+N077 · Some loans need no benchmark at all: loans against the customer's own deposits, loans to the bank's own staff, and fixed-rate loans above three years, among others.
+> 1 C: card "Exempt: own-deposit loans · staff loans · fixed rate > 3 years · Government schemes · restructuring WCTL / FITL" [F28]
 
 
-N083 · At three percent CRR, negative carry is three times six point six six four over ninety-seven: zero point two zero six one.
-> 1 S: keys 3 × 6.664 ÷ 97 = 0.2061% [F18]
+N078 · At a reset on a personal loan paid by E-M-I, equated monthly instalments, the borrower chooses a higher E-M-I, a longer tenor, both, or prepaying. The loan must never grow unpaid.
+> 1 N: "Choices: higher EMI · longer tenor · both · prepay · no negative amortisation" [F29]
 
 
-N084 · Add operating cost zero point five five and tenor premium zero point three zero: one-year MCLR is seven point seven two percent.
-> 1 S: keys 6.664 + 0.2061 + 0.55 + 0.30 = 7.7201% → 7.72% [F16]
+N078a · Offering a switch to a fixed rate at reset became optional from October twenty twenty-five.
+> 1 N: "Fixed-rate switch at reset: optional from 1 Oct 2025" [F29]
 
 
-N085 · Priya's loan was disbursed on first April at seven point seven two plus spread one point two eight—nine percent.
-> 1 N: "Priya: 7.72% + 1.28% = 9.00% (disbursed 1 Apr)"
+N079 · Old M-C-L-R or base rate borrowers may move to E-B-L-R, paying only reasonable costs, at the rate a new loan of that kind would get.
+> 1 N: "Switch to EBLR: no fee beyond reasonable costs · same rate as a new loan" [F27]
 
 
-N086 · Even if the bank cuts MCLR in July, Priya stays at nine percent until her annual reset next April. That explains why she waits.
-> 1 N: "Rate fixed till next 1 Apr reset ✓" [F22]
+N079a · In August twenty twenty-six, R-B-I proposed simpler rules for loan rates. That is a draft only; today's rules stand.
+> 1 N: "Draft Interest Rates on Loans and Advances Directions, 2026: draft only" [F30]
 
 
-N087 · Pause check, mixed across the whole lesson. One: can Meera raise Priya's MCLR spread next month just because market rates rose?
-> 1 S: mixed pause card "Q1: Raise Priya's MCLR spread on market move?" · H: 3 s
+## Chapter 4 · The two borrowers, and one full case
 
+N080 · Back to the opening question. Mrs. Lakshmi's home loan is the repo rate plus a spread of two point six five per cent, reset every quarter.
+> 1 S: Mrs. Lakshmi's loan card "Repo + 2.65 % · quarterly reset" (illustrative)
 
-N088 · No—only on credit-profile deterioration after a full review. Two: if a bank has positive MDG and repo rises, does MVE rise or fall?
-> 1 N: "No — credit deterioration only ✓" [F21] · 2 S: card "Q2: Positive MDG + repo ↑ → MVE?" · H: 3 s
 
+N081 · Repo was five point five zero, so she paid eight point one five. Now repo is six: eight point six five per cent from her next reset, within three months.
+> 1 C: keys "5.50 + 2.65 = 8.15 · 6.00 + 2.65 = 8.65" · 2 N: "+0.50 % within 3 months" [F24, F25]
 
-N089 · MVE falls, as asset value drops faster. Remember: EBLR resets quarterly; MCLR waits for contractual reset.
-> 1 N: "MVE falls ✓" [F6] · 2 G: dial and see-saw align
+
+N082 · Nellore Rice Mills is on South Bank's one-year M-C-L-R. Borrowings cost South Bank six point two zero per cent; return on net worth, twelve.
+> 1 N: "Cost of borrowings 6.20 % · return on net worth 12 %" (illustrative)
+
+
+N083 · Key in six point two, times, ninety-two, per cent: five point seven zero four. Twelve, times, eight, per cent: zero point nine six. Marginal cost of funds: six point six six four.
+> 1 C: keys "6.2 × 92 % = 5.704 · 12 × 8 % = 0.96 · 5.704 + 0.96 = 6.664" [F17]
+
+
+N084 · C-R-R is three per cent. Negative carry: three, times, six point six six four, divide, ninety-seven: zero point two one.
+> 1 C: keys "3 × 6.664 = 19.992 ÷ 97 = 0.206" [F18]
+
+
+N085 · Add operating costs, zero point five five, and the tenor premium, zero point three zero. One-year M-C-L-R: seven point seven two per cent.
+> 1 C: keys "6.664 + 0.206 + 0.55 + 0.30 = 7.72" · 2 B: box "1-year MCLR = 7.72 %" [F16, F19]
+
+
+N086 · The loan was first disbursed on the first of April at seven point seven two plus a spread of one point two eight: nine per cent.
+> 1 N: "Disbursed 1 Apr · 7.72 + 1.28 = 9.00 %" [F22]
+
+
+N087 · Even if South Bank raises its M-C-L-R this month, Nellore Rice Mills stays at nine per cent until its reset next April.
+> 1 S: calendar, rate locked "9.00 % till 1 Apr reset" [F22]
+
+
+N088 · So repo-linked loans feel R-B-I's move within three months; M-C-L-R loans wait for their reset date.
+> 1 G: "within 3 months" vs "next reset" · 2 M: node "EBLR: reset ≤ 3 months · MCLR: reset ≤ 1 year" [F22, F25]
+
+
+N089 · Now one full case, the way today's papers set it: every middle figure is yours to find.
+> 1 S: case folder "Coastal Bank (illustrative)"
+
+
+N089a · Coastal Bank: total assets two thousand five hundred crore, total liabilities two thousand two hundred fifty. Asset duration three point four zero years, liability duration one point six zero. Rates rise one hundred fifty basis points.
+> 1 N: "A ₹2,500 cr · L ₹2,250 cr · DA 3.40 · DL 1.60 · Δi +150 bps (equity not given)" [F31]
+
+
+N089b · Step one: equity, and the weight.
+> 1 C: step card "1. Equity? Weight L ÷ A?" · 2 H: 5 s
+
+
+N089c · Two thousand five hundred minus two thousand two hundred fifty: equity two hundred fifty crore. Two thousand two hundred fifty over two thousand five hundred: zero point nine.
+> 1 C: keys "2500 − 2250 = 250 · 2250 ÷ 2500 = 0.9" [F31]
+
+
+N089d · Step two: the duration gap.
+> 1 C: step card "2. DGAP?" · 2 H: 6 s
+
+
+N089e · Zero point nine times one point six zero: one point four four. Three point four zero minus one point four four: one point nine six years. One point eight zero means the weight was skipped.
+> 1 C: keys "0.9 × 1.60 = 1.44 · 3.40 − 1.44 = 1.96" · 2 N: "DGAP = 1.96 y ✓ · 1.80 ✗" [F31]
+
+
+N089f · Step three: leverage, and M-D-E.
+> 1 C: step card "3. Leverage? MDE?" · 2 H: 5 s
+
+
+N089g · Two thousand five hundred over two hundred fifty: leverage ten. One point nine six times ten: M-D-E nineteen point six.
+> 1 C: keys "2500 ÷ 250 = 10 · 1.96 × 10 = 19.6" [F31, F32]
+
+
+N089h · Step four: the per cent change in equity value.
+> 1 C: step card "4. % change in MVE at +150 bps?" · 2 H: 5 s
+
+
+N089i · Nineteen point six times one point five: twenty-nine point four. A positive gap and a rise: equity value falls twenty-nine point four per cent.
+> 1 C: keys "19.6 × 1.5 = 29.4" · 2 N: "MVE −29.40 %" [F32]
+
+
+N089j · Step five: the fall in rupees, checked a second way.
+> 1 C: step card "5. ₹ change in equity? Cross-check" · 2 H: 6 s
+
+
+N089k · Two hundred fifty times twenty-nine point four per cent: seventy-three point five crore down. Check: one point nine six, times two thousand five hundred, times one point five per cent, the same seventy-three point five.
+> 1 C: keys "250 × 29.4 % = 73.5 · 1.96 × 2500 × 1.5 % = 73.5" · 2 B: box "ΔE = −₹73.50 cr" [F6, F32]
+
+
+N089l · If this were its banking book, at the two-hundred-basis-point shock, nineteen point six times two is thirty-nine point two per cent, past the twenty per cent outlier line. Still a fall in value, not a booked loss.
+> 1 C: card "19.6 × 2 = 39.2 % > 20 % → outlier · economic, not accounting" [F9, F10]
+
 
 ## Close
 
-N090 · Let's fill our mind map branch from memory before I reveal it. Say the three nodes we added today.
-> 1 S: blank mind-map branch under "Interest rate risk" (3 empty slots) · H: 5 s
+N090 · Now seven questions the way past papers put them: a which-is-not, numericals with no options, a short case and statements to judge.
+> 1 C: round card "Past-paper round · 7 questions"
 
 
-N091 · Node one: Duration gap—MDA minus RSL over RSA times MDL, and delta E equals minus MDG times RSA times delta i.
-> 1 M: node 1 fills "Duration gap & ΔMVE (20% Pillar II outlier)" · H: 3 s
+N091 · One. Which is not true of duration gap analysis? It measures economic value. It weights liability duration. It captures big shocks and early repayments well. A positive gap means net worth falls when rates rise.
+> 1 C: card "NOT true of DGA? (a) economic value (b) weights liability duration (c) captures convexity & prepayments (d) +gap: rates ↑ → MVE ↓" · 2 H: 6 s
 
 
-N092 · Node two: MCLR—internal benchmark, four components, monthly review, reset up to one year anchored to first disbursement.
-> 1 M: node 2 fills "MCLR (4 parts · monthly · ≤1y reset)" · H: 3 s
+N092 · The third. Modified duration holds for small, parallel moves; it misses big shocks and early repayments.
+> 1 N: "(c) ✓ not true" [F12]
 
 
-N093 · Node three: EBLR—external benchmark for retail and MSMEs, quarterly reset, and early spread reduction allowed from October twenty-twenty-five.
-> 1 M: node 3 fills "EBLR (retail & MSME · ≥quarterly · Oct 2025 spread rule)" · H: 3 s
+N093 · Two, with no options. Total assets four thousand crore, total liabilities three thousand six hundred, asset duration two point five zero, liability duration one point two zero. The duration gap?
+> 1 C: card "A 4,000 · L 3,600 · DA 2.50 · DL 1.20 → DGAP? (no options)" · 2 H: 10 s
 
 
-N094 · You can now compute MDG and MVE shock, compare all benchmarks, and solve reset cases.
-> 1 C: self-check card "You can now: compute MDG · compute ΔMVE & MDOE · compare benchmarks · solve reset cases"
+N094 · One point four two years. Three thousand six hundred over four thousand, zero point nine; times one point two zero, one point zero eight; two point five zero minus that.
+> 1 C: keys "3600 ÷ 4000 = 0.9 × 1.20 = 1.08 · 2.50 − 1.08 = 1.42" [F31]
 
 
-N095 · This lesson fully covered duration measurement and loan benchmarks. If any step made you hesitate, replay that chapter tonight.
-> 1 N: scope card "Covered: D5.2 (duration) + Base Rate / MCLR / EBLR"
+N095 · Three, with no options. M-D-E eight point four zero, and rates jump one hundred twenty-five basis points. The per cent fall in equity value?
+> 1 C: card "MDE 8.40 · +125 bps → % fall in MVE? (no options)" · 2 H: 8 s
 
 
-N096 · Homework: redraw this map and find MDG for RSA five thousand, RSL four thousand, MDA three, MDL one.
-> 1 N: homework card "1. Redraw map · 2. MDG for RSA 5000, RSL 4000, MDA 3.0, MDL 1.0"
+N096 · Ten point five per cent. One hundred twenty-five basis points is one point two five per cent, and eight point four times one point two five is ten point five.
+> 1 C: keys "8.4 × 1.25 = 10.5" · 2 N: "MVE −10.50 % ✓" [F32]
 
 
-N097 · Next class question: once a bank sees a huge duration gap, should it reshape its balance sheet, or hedge with derivatives?
-> 1 S: teaser card "Next class: reshape the book, or hedge it?"
+N097 · Four, a short case. Total assets sixteen hundred crore, liabilities fourteen hundred, duration gap one point five zero. Rates fall one hundred basis points. The rupee change in equity?
+> 1 C: card "A 1,600 · L 1,400 · DGAP 1.50 · Δi −100 bps → ₹ ΔE?" · 2 H: 10 s
 
 
-N098 · [warmly] That wraps up duration gap and lending benchmarks. Close the notebook for tonight, and I'll see you in the next class.
-> 1 S: notebook closes cleanly
+N098 · Plus twenty-four crore. Equity two hundred; leverage eight; M-D-E twelve; a one per cent fall lifts equity twelve per cent, twenty-four crore.
+> 1 C: keys "1600 − 1400 = 200 · 1600 ÷ 200 = 8 · 1.5 × 8 = 12 · 200 × 12 % = 24" · 2 N: "ΔE = +₹24 cr ✓" [F31, F32]
+
+
+N099 · Five. Which are correct? M-C-L-R has four parts, negative carry on C-R-R among them. E-B-L-R loans reset at least once in three months. A bank may never cut other E-B-L-R spread parts before three years.
+> 1 C: card "(i) MCLR four parts incl. negative carry (ii) EBLR reset ≤ 3 months (iii) other spread never cut before 3 years" · 2 H: 6 s
+
+
+N100 · The first two. Since October twenty twenty-five, other spread parts may be cut early to keep a customer.
+> 1 N: "(i) ✓ (ii) ✓ (iii) ✗" [F16, F25, F26]
+
+
+N101 · Six. Which of these must be priced over an external benchmark? A fixed-rate loan for five years, a loan against the customer's own deposit, a floating-rate loan to a medium enterprise, or a loan to a staff member.
+> 1 C: card "External benchmark needed: fixed 5-year · own-deposit loan · floating loan to a medium enterprise · staff loan?" · 2 H: 5 s
+
+
+N102 · The floating loan to the medium enterprise, on an external benchmark since April twenty twenty. The other three are exempt.
+> 1 N: "Medium enterprise floating loan ✓ (EBLR from 1 Apr 2020) · others exempt" [F23, F28]
+
+
+N103 · Seven. Which is not a period for which M-C-L-R must be published: overnight, three months, one year, or three years?
+> 1 C: card "NOT a mandatory MCLR tenor: overnight · 3 m · 1 y · 3 y?" · 2 H: 5 s
+
+
+N104 · Three years. The five required are overnight, one month, three months, six months and one year; longer ones are optional.
+> 1 N: "3 years ✓ (optional) · required: overnight, 1 m, 3 m, 6 m, 1 y" [F20]
+
+
+N105 · Four boxes on today's branch are empty. Say what goes in each before they fill.
+> 1 M: rate-risk branch with 4 empty boxes · 2 H: 5 s
+
+
+N106 · Duration gap with its weight; the change in equity, in per cent and rupees; M-C-L-R's four parts and yearly reset; E-B-L-R's external benchmark and three-month reset.
+> 1 M: fill "DGAP · ΔE / MDE · MCLR · EBLR" · 2 C: card "You can now: find the duration gap · price a rate shock on net worth · build an MCLR · say when a loan rate moves"
+
+
+N107 · For homework: R-S-A five thousand crore, M-D-A three years; R-S-L four thousand crore, M-D-L one year. Find the duration gap, and the change in equity if rates rise one per cent.
+> 1 C: homework card "RSA 5,000 · MDA 3 · RSL 4,000 · MDL 1 · Δi +1 % → MDG? ΔE?" [F5, F6]
+
+
+N108 · And for next class: South Bank's gap is too wide. Does it reshape its balance sheet, or hedge with derivatives?
+> 1 C: preview card "Gap too wide → reshape or hedge?"
+
+
+N109 · [warmly] A rate move now has two price tags: one on net worth, one on every floating loan. Next, Mr. Venkat decides what to do about them.
+> 1 S: notebook closes

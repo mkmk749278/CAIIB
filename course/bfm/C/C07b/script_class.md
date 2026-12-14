@@ -1,5 +1,6 @@
 # C07b · "Every bond in its bucket, and the capital behind the trading book" · CLASS EDITION (script c8, with cue sheet)
 * Status: **c8.1 LOCKED (2026-12-08; owner: "lock both"; content review_c3 ADOPT WITH FIXES: M1–M3, L1–L9 fixed).**  c8 = c7.1 folded (owner, 2026-12-08, after Gemini on c7.1: clarity 6, flow 5, "each fact with its own bucket"; `listener_gemini_c7.1.md`): rulebook and demat open chapter 1; HTM sales not counted and the HTM profit route (₹10 cr example) sit with HTM; the long-term share sits with AFS as the SPPI exception; the in-chapter bucket summaries cut (said once in the check and once in the recall); four cards remain (InvIT / REIT, forex and gold, duration method idea, IFR "you may see in older books") with one IFR check; "Here it is again" dropped; why HTM sales happen at all. Next: content review, then lock (owner's choice). c7.1 was: c7.1 = c7 plus listener_C07b_c7 (clarity 7, flow 6; story part "8 or 9", cards a list): broker homework restated, 8 s; capital turn without relying on last class; "story" said once; cards introduced as "facts the exam asks around these same buckets"; HTM profit route with a ₹10 crore example and its reason; excluded sales reason; forex / gold "capital against every position"; card seven cut to the idea (figures on screen and in B07); 2027 line says "after the cut-off"; one check on the cards (HTM profit → Capital Reserve); recall answers in the order asked. c7 was: c7 = c6.1 with an **exam-cards segment** (owner, 2026-12-08: "Exam-cards segment", after the listener reviews held at clarity 7 / flow 6): the story (homework → April question → three buckets → SPPI → speeds and destinations → the April answer → trading book and capital) carries the main ideas; eight labelled cards follow: the rulebook and demat; HTM sales not counted; where HTM sale profit goes; the long-term AFS share (the SPPI exception); InvIT / REIT; forex and gold; the duration method (idea only, figures on screen, sums in B07; the 2027 rules); IFR. Rule date once, at the cards. Recall now asks buckets, destinations, trading book. c6.1 was: c6.1 = c6 plus listener_C07b_c6 (clarity 7, flow 6): "keep the broker five per cent apart"; the long-term AFS share said as an exception to SPPI (no contradiction); the HTM profit route "may sell, cannot spend freely", Capital Reserve kept from dividends; excluded sales = "pushed, not choosing"; FVTPL name unpacked; InvIT / REIT as "the tricky ones to price"; capital turn from the HFT daily hit; forex and gold as "one exception"; duration: "just the idea", rice-shop recall for short, horizontal said in full (30 or 40 inside a zone, 40 neighbouring, 100 shortest-longest); Maturity Method as an option to reject; fewer signposts; "older books" once; convertible hold 6 s; homework ends "next class opens with the answer". c6 was: c6 is a restructure (c5.1 kept as `script_class_c5.md`) after the owner's Gemini listener review of c5 (`listener_gemini_c5.md`: clarity 6, flow 5) and listener_C07b_c5: one warm-up, not two (homework first, tied to how bonds arrive, then the April question with "April = start of the financial year"); "investments" said as "not loans, more than bonds"; SPPI said as reading what the security promises, no dangling "exception in a few minutes"; carrying value tied to cost; the 25 % trap after "no cap today"; why some HTM sales are not counted (sales the bank did not set out to make); HTM profit followed as one rupee in three steps; the long-term AFS share told as "a special kind of share" with a one-line contrast; InvIT / REIT moved inside FVTPL valuation (no side note); the April answer now says why: falling bonds would be moved into HTM, where the fall disappears; capital bridged from C07's closing question; specific / general named; the duration skeleton told with one long-and-short example (vertical 5 %, horizontal 30–40 % to 100 %); the 2027 line after the method; IFR framed as "the cushion older books mention", money moved not lost; the redundant SFB check dropped; retell 10 s with "pause me". Nothing testable dropped. c5.1 history: see `script_class_c5.md`.
+- **pq8 (2026-12-14) LOCKED: past-question pass, batch 8** (Gemini audit + edits checked by Claude; `course/bfm/_batches/review_pastq8.md` 0 H / 5 M / 11 L fixed).
 * Plan: course/bfm/C/plans_C.md §C07b. Course order v5: C07 → C07b → C08. C08's warm-up answers this lesson's homework (HTM: ₹8,000 cr × 5 % = ₹400 cr, less ₹300 cr sold = ₹100 cr; owner 2026-12-08 chose a homework on today's topic) and its opening is the exporter and the bank.
 * Syllabus: C2.3 (investment classification, valuation and IFR, as placed in the plan); C5.2 market-risk capital (duration method and disallowances).
 * Facts: `research/bfm/facts/C5.1-C5.3_C07.md` rows F11, F15, F20, F22–F34 (the shared C07 sheet). Sums: `numericals.md`. Practice: `practice.md`. Map nodes: `map_nodes.md`.
@@ -101,6 +102,9 @@ N029 · Your turn. A convertible bond can be turned into shares later. Can it go
 N030 · No. Because it can become shares, it does not promise only interest and principal, so it fails the test. It goes to F-V-T-P-L.
 > 1 N: "Convertible → fails SPPI → FVTPL ✓" [F28, F31] · 2 M: node "SPPI test"
 
+N030a · One more point that option lists like to use: a bank's own subsidiaries, joint ventures and associates sit outside all three buckets. They are held on their own.
+> 1 N: "Own subsidiaries / JVs / associates → outside HTM · AFS · FVTPL" [F27]
+
 ## Chapter 2 · How often each bucket is checked, and where the change goes
 
 N031 · Now, how each bucket is valued, and where a rise or fall goes.
@@ -143,6 +147,12 @@ N044 · For example, selling to RBI when it buys in the market, into a governmen
 N044a · But a sale because the bank needs cash still counts.
 > 1 C: card "Not counted: RBI market purchases · Government buybacks · issuer calls · non-SLR sales after a downgrade or default · stressed-asset resolution · RBI-permitted · repo is not a sale" [F29]
 
+N044b · The full list of excluded sales is seven: R-B-I's market purchases; Central government buybacks or switches; State government buybacks or switches; an issuer buying back or calling a company bond; a company bond sold after a downgrade or default; a sale under a stressed-loan resolution plan; and any sale R-B-I permits.
+> 1 C: card "7 exclusions: RBI OMO · GoI buyback/switch · State buyback/switch · issuer call · downgrade / default sale · resolution-plan sale · RBI-permitted" [F29]
+
+N044c · And a repo using H-T-M bonds is not a sale at all; the bonds come back.
+> 1 N: "Repo from HTM = not a sale" [F29]
+
 N045 · And if the bank sells an H-T-M bond at a profit? It may, but it cannot spend that gain freely.
 > 1 S: a rupee coin moving along three boxes
 
@@ -182,6 +192,9 @@ N058 · When such a share is sold, its gain or loss leaves the A-F-S Reserve for
 
 N059 · So inside A-F-S, a bond's gain ends in profit, and a long-term share's gain ends in the Capital Reserve.
 
+N059a · One more line on that reserve. The A-F-S Reserve counts in the bank's core capital, but its unrealised gains can never be paid out as dividend.
+> 1 N: "AFS Reserve: counts in core capital · unrealised gains ✗ dividend" [F30]
+
 N060 · Then F-V-T-P-L. It too is checked at least every quarter, but here every rise or fall goes straight into profit.
 > 1 C: card "FVTPL: market price, at least quarterly → straight to profit" [F31] · 2 S: needle at "quarterly → profit"
 
@@ -212,6 +225,9 @@ N070 · That is why the answer is no.
 
 N071 · A move needs the Board's approval and RBI's prior approval, and it is allowed only rarely, when the bank's business truly changes.
 > 1 C: trap card "'Move every April' ✗ · Board + prior RBI approval, rare ✓" [F32] · 2 M: node "destinations"
+
+N071a · And a move takes effect only from the first day of the next reporting period, never backwards. Board approval alone is not enough.
+> 1 C: card "Reclassification: Board + RBI (DoS) · from next reporting period · never backwards" [F32]
 
 ## Chapter 3 · The trading drawer, and the capital behind it
 
@@ -298,6 +314,54 @@ N099 · Check yourself. Today, must a Regional Rural Bank keep I-F-R? And a larg
 
 N100 · The Regional Rural Bank, yes. The private bank, a commercial bank, no.
 > 1 N: "RRB keeps IFR ✓ · commercial bank no ✓" [F34] · 2 M: node "IFR removed"
+
+N100a · Let's put the buckets to work on one case, with a number you must ignore. South Bank opens the year with H-T-M bonds of fifteen thousand crore, inside a total investment book of fifty thousand crore.
+> 1 S: case board "South Bank · opening HTM ₹15,000 cr · total book ₹50,000 cr" [F29]
+
+N100b · During the year it sells four hundred fifty crore to R-B-I in its market purchases, three hundred crore of a company bond after a downgrade, and five hundred twenty crore of government bonds to raise cash. It also gives four hundred crore of H-T-M bonds in a repo.
+> 1 N: "Sales: RBI OMO 450 · downgrade 300 · cash 520 · repo 400" [F29]
+
+N100c · Step one: how much more H-T-M can it sell this year without R-B-I's approval?
+> 1 N: "Headroom left?" · H: 10 s [F29]
+
+N100d · Two hundred thirty crore. Five per cent of the opening fifteen thousand is seven hundred fifty; the fifty thousand is the distractor. The R-B-I sale and the downgrade sale are excluded, the repo is not a sale, so only five hundred twenty counts. Seven fifty minus five twenty.
+> 1 N: "15,000 × 5% = 750 − 520 = ₹230 cr ✓ (50,000 = distractor)" [F29]
+
+N100e · Step two: at the quarter end, prices fall twenty-five crore in H-T-M, eighteen in A-F-S, seven in mutual fund units in F-V-T-P-L, and twelve in the H-F-T drawer. How much hits this quarter's profit?
+> 1 N: "Falls: HTM 25 · AFS 18 · FVTPL MFs 7 · HFT 12 · hits profit?" · H: 8 s [F30, F31]
+
+N100f · Nineteen crore. The H-T-M fall is not booked, the A-F-S fall waits in its reserve, and seven plus twelve hits profit.
+> 1 N: "7 + 12 = ₹19 cr ✓ · HTM not booked · AFS → reserve" [F31]
+
+N100g · Step three: the bank is long in dollars by one hundred twenty crore in the dealing room and long by eighty crore in the branches. Capital at nine per cent?
+> 1 N: "Forex NOP: dealing room 120 + branches 80 · capital at 9%?" · H: 8 s [F26]
+
+N100h · Eighteen crore. Forex capital covers the whole bank, so it is two hundred crore, times nine per cent.
+> 1 N: "200 × 9% = ₹18 cr ✓ (whole bank)" [F26]
+
+N100i · Before the summary, four exam-shaped questions on the buckets. Question one, three statements. One: a bank's investment in its own subsidiary sits in H-T-M. Two: investments are held only in demat form. Three: a move from A-F-S to H-T-M needs the Board and R-B-I, and applies only from the next reporting period. Which are correct?
+> 1 S: board "Past-exam forms" · 2 N: "1 subsidiary in HTM · 2 demat only · 3 move: Board + RBI, prospective" · H: 8 s [F27, F32]
+
+N100j · Two and three. Subsidiaries sit outside the three buckets.
+> 1 N: "2 and 3 ✓" [F27]
+
+N100k · Question two, an except question. Which of these counts in the five per cent H-T-M limit: a sale into a State government switch, a company bond sold after a downgrade, a repo of H-T-M bonds, or a sale for quarter-end cash?
+> 1 N: "Counts in 5%? State switch · downgrade sale · HTM repo · cash sale" · H: 6 s [F29]
+
+N100l · The sale for cash. The switch and the downgrade sale are excluded, and a repo is not a sale.
+> 1 N: "Cash sale ✓" [F29]
+
+N100m · Question three, two statements. One: unrealised gains in the A-F-S Reserve can fund dividends. Two: when a long-term share chosen into A-F-S is sold, its gain goes to the Capital Reserve. Which is correct?
+> 1 N: "1 AFS Reserve gains fund dividend · 2 AFS share gain → Capital Reserve" · H: 6 s [F30]
+
+N100n · Only two. Unrealised gains in that reserve never fund dividends.
+> 1 N: "Only 2 ✓" [F30]
+
+N100o · Question four, type the answer. A bank holds fifty thousand units of an unlisted REIT, bought at a hundred rupees each. The trust has not declared its value. At what total does the bank carry them?
+> 1 N: "50,000 unlisted REIT units · no value declared · carry at?" · H: 6 s [F33]
+
+N100p · Fifty thousand rupees, one rupee a unit.
+> 1 N: "₹1 a unit = ₹50,000 ✓" [F33]
 
 ## Close
 

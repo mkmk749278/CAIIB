@@ -1,5 +1,6 @@
 # C04b · "How money and bonds actually move" · CLASS EDITION (script c4, with cue sheet)
 * Status: **c4 locked (2026-12-13, batch 7)**: strict Gemini listen-and-adjust 7/7 → 9/9 (`gemini_edits_batch7.md`), every edit checked; content review `course/bfm/_batches/review_batch7.md` 0 H / 0 M / 2 L, fixed. Previous version kept as `script_class_c3.md`. Earlier: **c3** (2026-12-06): review c1 fixes applied (warm-up answers C04 homework at 90 %; T+1 answered; RTGS compensation at repo 6.00 %; PRB nominees; book date trap; new goodbye). Re-review c2 ADOPT (0 H · 0 M · 6 L), Lows fixed: **c3 LOCKED** (2026-12-06).
+- **pq7 (2026-12-14) LOCKED: past-question pass, batch 7** (Gemini audit + edits checked by Claude; `course/bfm/_batches/review_pastq7.md` 0 H / 6 M / 14 L fixed).
 * Plan: course/bfm/C/plans_C.md §C04b (v4 split from C04: C4.3 Payment and settlement systems; v3 additions (1)–(4)). Course order v4: C04 → C04b → C05.
 * Syllabus: C4.3 (Payment and settlement systems: RTGS vs NEFT, INFINET/SFMS/SWIFT, NDS/NDS-OM, CCIL, FX-CLEAR, TREPS, DvP, STP, depositories, PSS Act 2007 and Payments Regulatory Board).
 * Facts: `research/bfm/facts/C4.3_C04b.md`, rows cited as [F1]–[F36]. Sums: C04b_numericals. Practice: C04b_practice.
@@ -63,8 +64,20 @@ N013 · Because settlement happens directly in R-B-I's own books, every R-T-G-S 
 N014 · Remember the limits. R-T-G-S carries a minimum of two lakh rupees, and no upper ceiling set by R-B-I.
 > 1 N: "RTGS min: ₹2,00,000 · max: no RBI ceiling" [F4] · 2 B: box "₹2,00,000"
 
+N014a · It settles interbank payments and customer payments alike, each one in real time, with no netting at any point of the day.
+> 1 N: "RTGS: interbank + customer · each one, real time · zero netting" [F3]
+
+N014b · In July twenty twenty-four this came as a three-statement question, and one of the statements said R-T-G-S settles on a day-end net basis. Hold on to that; we will judge it at the end of class.
+> 1 C: card "Jul 2024: 3 statements on RTGS · one says 'day-end net' (judge it later)" [F3]
+
 N015 · It began on twenty-six March two thousand four, and runs twenty-four by seven since fourteen December two thousand twenty.
 > 1 C: card "RTGS live: 26 Mar 2004 (4 banks) · customer transfers 29 Apr 2004 · IIBF book: 'fully activated Oct 2004' · 24x7: 14 Dec 2020 · ISO 20022" [F3, F35]
+
+N015a · Watch a date trap here. R-B-I's live date is twenty-six March two thousand four, with customer transfers from twenty-nine April. The I-I-B-F book says fully activated in October two thousand four. So if a question asks when R-T-G-S was fully activated, it wants October; if it asks when it began, March.
+> 1 C: trap card "RTGS began 26 Mar 2004 · customer transfers 29 Apr 2004 · 'fully activated' (IIBF book) = Oct 2004" [F35]
+
+N015b · Keep apart who runs R-T-G-S and who built its wires. R-B-I owns and operates R-T-G-S. In July twenty twenty-four, papers asked which institution developed R-T-G-S, and candidates recall the expected answer as I-D-R-B-T, the bank technology institute in Hyderabad. You will meet it in the next chapter.
+> 1 N: "RBI owns + operates RTGS · 'who developed RTGS?' (Jul 2024 recall) → IDRBT, Hyderabad" [F15]
 
 N016 · Now look at N-E-F-T, National Electronic Funds Transfer. Does it settle each transfer individually? Most officers guess yes.
 > 1 S: lower pipe "NEFT" glows · 2 C: trap card "'NEFT settles individually' ✗" [F9]
@@ -144,6 +157,9 @@ N039 · Over I-N-F-I-N-E-T, the Indian Financial Network. Write this down: INFIN
 N041 · It was built in nineteen ninety-nine by the Institute for Development and Research in Banking Technology, I-D-R-B-T, in Hyderabad, and is now operated round the clock by I-F-T-A-S, Indian Financial Technology and Allied Services.
 > 1 N: "Built by: IDRBT (1999) · Operated by: IFTAS (wholly owned RBI subsidiary)" [F15] · then 1 C: card "IFTAS = Indian Financial Technology & Allied Services · wholly owned RBI subsidiary · runs INFINET & SFMS 24x7" [F15, F16]
 
+N041a · So three names, three jobs. I-D-R-B-T built the wires, I-F-T-A-S runs them today, and R-B-I owns and operates R-T-G-S itself.
+> 1 C: card "IDRBT built · IFTAS runs · RBI owns + operates RTGS" [F15, F16]
+
 N043 · If INFINET is the private road, what are the locked envelopes travelling on it? S-F-M-S, Structured Financial Messaging System.
 > 1 S: sealed envelope labelled "SFMS" driving along the INFINET road [F16]
 
@@ -179,8 +195,11 @@ N052 · On N-D-S-O-M, Negotiated Dealing System – Order Matching. First, clear
 N053 · R-B-I launched N-D-S on fifteen February two thousand two, and launched N-D-S-O-M on one August two thousand five.
 > 1 C: card "NDS: 15 Feb 2002 · NDS-OM: 1 Aug 2005 (NOT 2022/2025) ✓" [F18, F19] · 2 B: box "2002 · 2005"
 
-N054 · Owned by R-B-I and managed by Clearcorp, N-D-S-O-M is screen-based, anonymous, and purely order-driven for secondary G-sec trading.
+N054 · Owned by R-B-I and managed by Clearcorp, a wholly owned subsidiary of C-C-I-L, N-D-S-O-M is screen-based, anonymous, and purely order-driven for secondary G-sec trading.
 > 1 N: "NDS-OM: RBI-owned, Clearcorp-managed · anonymous · order-driven" [F19]
+
+N054a · A June twenty twenty-three paper asked exactly this as a one-liner: who operates the N-D-S platform on behalf of R-B-I? Clearcorp.
+> 1 C: card "Jun 2023: 'who operates NDS for RBI?' → Clearcorp" [F22]
 
 N055 · Orders match strictly on price-time priority: best price first, and earliest order first when two orders quote the same price.
 > 1 N: "Matching: strict price-time priority · counterparty hidden" [F19]
@@ -209,8 +228,11 @@ N062 · Through novation, C-C-I-L steps in the middle: it becomes buyer to every
 N063 · It guarantees settlement using a Settlement Guarantee Fund, initial and mark-to-market margins, and committed bank credit lines.
 > 1 N: "CCIL guarantee: novation + Settlement Guarantee Fund (SGF) + margins" [F21]
 
-N064 · Remember Clearcorp's platforms: N-D-S-O-M for G-secs, TREPS for triparty repo, CROMS for repo, F-X-CLEAR for dollar-rupee, and ASTROID for Overnight Indexed Swaps, or O-I-S.
+N064 · Remember Clearcorp's six platforms: N-D-S-O-M for G-secs, N-D-S-CALL for call and notice money, TREPS for triparty repo, CROMS for market repo, F-X-CLEAR for interbank dollar-rupee, and ASTROID for Overnight Indexed Swaps, or O-I-S.
 > 1 C: card "Clearcorp platforms: NDS-OM (G-sec) · TREPS (triparty repo) · CROMS (repo) · FX-CLEAR (USD-INR) · ASTROID (OIS)" [F22] · 2 M: map node "CCIL"
+
+N064a · F-X-CLEAR has been asked more than once: who developed it, R-B-I, C-C-I-L or S-E-B-I? C-C-I-L launched it, and Clearcorp runs it today.
+> 1 N: "FX-CLEAR: launched by CCIL · run by Clearcorp today · not RBI, not SEBI" [F22]
 
 N065 · Next, how does C-C-I-L prevent Meera from paying cash without receiving bonds? Through Delivery versus Payment, or D-v-P.
 > 1 N: "DvP = simultaneous transfer of funds and securities (eliminates principal risk)" [F23]
@@ -321,10 +343,64 @@ N096a · Second: the walk-in customer with forty thousand rupees in cash?
 N097 · N-E-F-T, allowed up to fifty thousand rupees in cash. Third: a sixty crore corporate R-T-G-S needs what extra code?
 > 1 N: "2. NEFT cash (≤ ₹50,000) ✓" · H: 3 s
 
-N098 · A twenty-digit L-E-I, mandatory from fifty crore upward. Today's payments ran on four things.
+N098 · A twenty-digit L-E-I, mandatory from fifty crore upward.
 > 1 N: "3. 20-digit LEI ✓" · 2 S: blank mind-map branch with 4 empty boxes
 
-N099 · Say all four aloud before I give them: the rupee pipes, the G-sec screen, the central guarantor, and the law.
+N098a · One more trade, and this time you build every number yourself. On a Monday, South Bank's treasury does two outright trades in the same G-sec on N-D-S-O-M.
+> 1 S: case board "South Bank treasury · Monday · two NDS-OM trades, same G-sec" [F19, F23]
+
+N098b · Meera buys two hundred forty crore face value at ninety-eight rupees fifty paise per hundred. Later she sells one hundred fifty crore face value at ninety-nine rupees twenty paise.
+> 1 N: "Buy ₹240 cr FV @ 98.50 · Sell ₹150 cr FV @ 99.20" [F23]
+
+N098c · Step one: what net face value of bonds does South Bank receive under D-v-P Three, and on which day?
+> 1 N: "Net bonds? Settles when?" · H: 6 s [F23, F34]
+
+N098d · Ninety crore face value, two hundred forty minus one hundred fifty, settling on Tuesday, T plus one.
+> 1 N: "240 − 150 = ₹90 cr FV received · T+1 = Tuesday ✓" [F23, F34]
+
+N098e · Step two: the net cash. Buy outflow: two four zero, times, nine eight point five, divide by one zero zero. Sell inflow: one five zero, times, nine nine point two, divide by one zero zero. Subtract. What does South Bank pay on Tuesday?
+> 1 N: "Keys: 240 × 98.5 ÷ 100 = · 150 × 99.2 ÷ 100 = · subtract" · H: 12 s [F23]
+
+N098f · Eighty-seven crore sixty lakh. The buy costs two hundred thirty-six crore forty lakh, the sale brings one hundred forty-eight crore eighty lakh, and only the difference moves.
+> 1 N: "236.40 − 148.80 = ₹87.60 cr paid ✓" [F23]
+
+N098g · Six questions the papers have used, in their own forms. Question one, the July twenty twenty-four statements on R-T-G-S. One: it settles on a day-end net basis. Two: it settles interbank and customer transfers instantly. Three: its minimum is two lakh rupees with no upper ceiling. Which are correct?
+> 1 S: board "Past-exam round" · 2 N: "1 day-end net · 2 instant, interbank + customer · 3 min ₹2 lakh, no cap" · H: 6 s [F3]
+
+N098h · Two and three only. Day-end net is N-E-F-T's batching, never R-T-G-S.
+> 1 N: "2 and 3 only ✓ · 1 ✗ (NEFT style)" [F3]
+
+N098i · Question two: which institution in Hyderabad built INFINET and S-F-M-S, and is the answer papers expected when they asked who developed R-T-G-S?
+> 1 N: "Built INFINET + SFMS? 'Developed RTGS' in recalls?" · H: 4 s [F15, F16]
+
+N098j · I-D-R-B-T. Not I-F-T-A-S, which runs the wires today, and not R-B-I, which owns and operates R-T-G-S.
+> 1 N: "IDRBT ✓ · IFTAS runs · RBI owns + operates" [F15]
+
+N098k · Question three, an except question. Clearcorp operates all of these except one: F-X-CLEAR, TREPS, ASTROID, SWIFT.
+> 1 N: "Clearcorp operates all EXCEPT: FX-CLEAR · TREPS · ASTROID · SWIFT" · H: 5 s [F22]
+
+N098l · SWIFT. It is the global messaging network; the other three are Clearcorp platforms.
+> 1 N: "SWIFT ✓ (global messages, not Clearcorp)" [F22]
+
+N098m · Question four, a scenario. A startup launches a retail payment app without R-B-I's authorisation, saying clearing corporations are outside the Act. Is it right?
+> 1 N: "Payment app, no RBI authorisation: valid?" · H: 6 s
+
+N098n · No. Section four needs R-B-I's authorisation for any payment system. Section thirty-four leaves out only stock exchanges and the clearing corporations set up under them.
+> 1 C: card "PSS Act s.4: authorisation needed ✓ · s.34: only stock exchanges + their clearing corporations outside"
+
+N098o · Question five: a bank holds equities, corporate bonds, Commercial Paper and G-secs. Which one is not in a demat account with N-S-D-L or C-D-S-L?
+> 1 N: "Not in NSDL / CDSL demat: equities · corporate bonds · CP · G-secs?" · H: 5 s
+
+N098p · The G-secs. A bank holds them in R-B-I's S-G-L; the other three sit in demat under S-E-B-I.
+> 1 N: "G-secs → RBI's SGL ✓ · rest → demat (SEBI)"
+
+N098q · Question six, no options, type the answer. A client sends thirty-six lakh fifty thousand rupees by R-T-G-S to a closed account, and the return is four days late. Repo Rate is six per cent. What compensation is due?
+> 1 N: "₹36,50,000 · RTGS · 4 days late · repo 6% · type ₹?" · H: 12 s [F6]
+
+N098r · Three thousand two hundred rupees exactly. Repo plus two is eight per cent; thirty-six lakh fifty thousand, times eight per cent, times four, divided by three hundred sixty-five.
+> 1 N: "36,50,000 × 8% × 4 ÷ 365 = ₹3,200 ✓" [F6]
+
+N099 · Today's payments ran on four things. Say all four aloud before I give them: the rupee pipes, the G-sec screen, the central guarantor, and the law.
 > 1 S: four blank slots glow one by one · H: 5 s
 
 N100 · R-T-G-S and N-E-F-T, N-D-S-O-M, C-C-I-L, and the P-S-S Act with P-R-B. You can now put every payment and bond trade on its right pipe.

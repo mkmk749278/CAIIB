@@ -1,5 +1,6 @@
 # C01b · "Organising the treasury and the dealing room" · CLASS EDITION (script c4, with cue sheet)
 * Status: **c4 locked (2026-12-13, batch 6)**: strict Gemini listen-and-adjust 7/8 → 9/9 (`gemini_edits_batch6.md`), every edit checked; content review `course/bfm/_batches/review_batch6.md` 0 H / 0 M / 2 L, fixed. Previous version kept as `script_class_c3.md`. Earlier: **c3 locked**, 2026-12-06: re-review `review_c2.md` ADOPT WITH FIXES (0 H, 3 M, 6 L): Mediums and L1, L2, L4, L5, L6 applied; L3 (cue F-numbers off by one against the sheet) recorded, the new exclusion row added. **c2**, 2026-12-06: independent review `review_c1.md` ADOPT WITH FIXES (2 H, 6 M, 9 L); all fixed (see its acknowledgement). Re-review c2 pending before lock. Earlier: **c1 GEMINI DRAFT, spot-checked, full review pending** (owner, 2026-11-24: "save as drafts, check later"). Not locked: do not voice until reviewed.
+- **pq6 (2026-12-14) LOCKED: past-question pass, batch 6** (Gemini audit + edits checked by Claude; `course/bfm/_batches/review_pastq6.md` 1 H / 5 M / 9 L fixed).
 * Plan: course/bfm/C/plans_C.md §C01b (v4 split: C01 = C1.1–C1.3, C2.1, C2.4; C01b = C1.4, A1.4, C5.1 dealer level; all 9 v3 depth additions covered: 3 from depth/C + 6 from depth/A). Course order v4: C01 → C01b → C02.
 * Syllabus: C1.4 (Organisation of treasury), A1.4 (Foreign exchange dealing room operations), C5.1 (Supervision and control of treasury — dealer level).
 * Facts: C01b_fact_sheet, rows cited as [F1]–[F39]. Sums: C01b_numericals (verified two independent ways in Python Decimal). Practice: C01b_practice.
@@ -110,11 +111,20 @@ N027 · Back Office only files paperwork? Mid Office places trades? Both beliefs
 N028 · Front Office is the dealing room: dealers execute trades and primary-auction bids strictly within delegated limits.
 > 1 G: glow Ring 1 "Front Office: deals & primary bids only" [F6]
 
+N028a · Who heads the Front Office? In most banks, the chief dealer, who runs the dealers and their limits day to day.
+> 1 N: "Front Office head = chief dealer (usual practice)"
+
+N028b · Dealing-room roles, and who heads the Front Office, came up more than once in December twenty twenty-five, and again in June twenty twenty-six.
+> 1 N: "Past exam: Dec 2025 · Jun 2026"
+
 N029 · Deals go on serially numbered deal slips or automated systems straight to Back Office; dealers never touch accounting or settlement.
 > 1 N: "Front: deal slip → Back · NO accounting, NO settlement" [F6]
 
-N030 · Mid Office tracks limits, stop-loss triggers, mark-to-market valuation, accounting policies, and M-I-S for management and A-L-C-O.
+N030 · Mid Office is the independent risk and compliance watch: it tracks limits, stop-loss triggers, mark-to-market valuation, accounting policies, and M-I-S for management and A-L-C-O.
 > 1 G: glow Ring 2 "Mid Office: risk, limits, stop-loss, MTM, MIS" [F7]
+
+N030a · And stop-loss? The Board approves the risk policy; Mid Office administers the stop-loss limits, watches the triggers, and escalates a breach on its own. So when the exam asks who handles stop-loss limits, the answer is the Mid Office.
+> 1 C: "Stop-loss: Board approves policy → Mid Office administers, watches, escalates"
 
 N031 · Favourite exam trap: should the Mid Office report to the Head of Treasury? Pause and decide.
 > 1 C: Trap question "Does Mid Office report to Treasury Head?" · H: 3 s
@@ -133,6 +143,12 @@ N035 · Back Office handles independent counterparty confirmation, value-date se
 
 N036 · Remember this trap card: Back Office confirms deals independently, and Mid or Back Office values positions — never the dealer.
 > 1 C: Trap card "Confirm = Back Office (never dealer) · Value = Mid/Back" [F7, F9]
+
+N036a · The Front-versus-Back-Office line was asked as early as June twenty twenty-three, and in December twenty twenty-five it came back as a full dealing-room case study.
+> 1 N: "Past exam: Jun 2023 · Dec 2025 dealing-room case study"
+
+N036b · Today the examiner mostly hides these duties inside statements. Watch for one swapped word: trade confirmation or Nostro reconciliation given to the Front Office, or trade execution given to the Mid Office.
+> 1 T: "Confirmation / Nostro reconciliation → Front ✗ · execution → Mid ✗"
 
 N037 · Remember Arjun at Kaveri Commercial Bank? His dealing-room manager signed confirmations, placing Front and Back Office under one boss.
 > 1 S: case diagram "Arjun (Front) + Confirmations (Back) → same manager ✗" [F9, F11]
@@ -266,6 +282,39 @@ N076 · The Board fixes it, capped at twenty-five percent of total capital. Ques
 N077 · Over two years, while credits over three years move to Blocked Account. Remember: Board sets limits within R-B-I caps, and daily controls catch breaches.
 > 1 N: "Q3: >2 years ✓" · B: box "Board sets within RBI caps · daily controls" [F14, F16, F19, F31]
 
+N077a · Now a full dealing-room case, the way recent papers set it. Kaveri Commercial Bank, illustrative, has total capital of one thousand six hundred crore rupees and a specialised treasury branch in Mumbai. Chief dealer Mohan heads its Front Office; the Mid Office reports to the Chief Risk Officer; the Back Office handles confirmations and Nostros.
+> 1 C: "Case · Kaveri Commercial Bank · capital ₹1,600 cr · Front: chief dealer Mohan · Mid → CRO · Back: confirmations"
+
+N077b · The day opens overbought six million dollars. The desk buys fourteen million from exporters, sells eleven million to importers, and sells five million two months forward. The closing dollar rate is eighty-five. The desk also closes oversold three million euros at ninety, and oversold two million pounds at one hundred ten.
+> 1 C: "Open +6 m USD · buy 14 · sell 11 · fwd sell 5 · ₹85 · EUR −3 m @ 90 · GBP −2 m @ 110"
+
+N077c · Just before close, a dealer breaches his dollar stop-loss by twelve lakh rupees, and asks Mohan to sign the counterparty confirmation himself so the deal settles before the cut-off.
+> 1 C: "Stop-loss breach ₹12 lakh · dealer asks chief dealer to sign confirmation"
+
+N077d · Step one: the closing dollar position, in million dollars and in crore rupees.
+> 1 N: "Step 1: closing USD position? in crore?" · H: 8 s
+
+N077e · Six plus fourteen minus eleven minus five: plus four million dollars, overbought. Four times eighty-five, divided by ten, gives thirty-four crore, because ten million make one crore. And the forward sale counts.
+> 1 N: "6 + 14 − 11 − 5 = +4 m · × 85 ÷ 10 = ₹34 cr"
+
+N077f · Step two: the overall net open position by the shorthand method, the Board's maximum limit, and the nine per cent capital charge.
+> 1 N: "Step 2: shorthand NOOP · cap · 9% charge?" · H: 10 s
+
+N077g · Longs: thirty-four crore. Shorts: three times ninety over ten is twenty-seven crore in euros, two times one hundred ten over ten is twenty-two crore in pounds; together forty-nine crore. Take the higher side, with no netting: forty-nine crore. The cap is twenty-five per cent of one thousand six hundred, four hundred crore, so the bank is well inside. The charge is forty-nine times zero point zero nine: four point four one crore.
+> 1 N: "Longs 34 · shorts 27 + 22 = 49 → NOOP ₹49 cr · cap ₹400 cr · charge ₹4.41 cr"
+
+N077h · Step three: who handles the twelve lakh stop-loss breach, and can Mohan waive it?
+> 1 N: "Step 3: who handles the breach? can the chief dealer waive it?" · H: 5 s
+
+N077i · The Mid Office records the breach and escalates it outside the treasury line. Mohan heads the Front Office; he cannot waive or bury a Mid Office report.
+> 1 N: "Mid Office escalates · chief dealer cannot waive"
+
+N077j · Step four: can Mohan sign the confirmation to beat the cut-off?
+> 1 N: "Step 4: chief dealer signs the confirmation?" · H: 5 s
+
+N077k · No. Only the independent Back Office confirms deals, except those matched through C-C-I-L. No dealer, chief dealer included, signs a confirmation.
+> 1 T: "Dealer / chief dealer signs confirmation ✗ (Back Office; CCIL-matched exempt)"
+
 
 ## Chapter 4 · Risks in forex dealing and the RBI Alert List
 
@@ -334,6 +383,39 @@ N097 · Fifty crore — five percent of brokered turnover only, excluding direct
 
 N098 · The mandatory two-week continuous annual leave rule under R-B-I's Internal Control Guidelines, meant to uncover concealed positions.
 > 1 N: "2: Compulsory 2-week continuous leave breached ✓" [F24, F27]
+
+N098a · Before the recap, a past-exam round in our own words: statements, a NOT question, and a typed answer.
+> 1 C: "Past-exam round"
+
+N098b · Question one, three statements. One: the Front Office executes trades within delegated limits. Two: the Mid Office monitors risk, compliance and stop-loss limits. Three: the Back Office confirms, settles and reconciles Nostros. Which are correct?
+> 1 C: "Q1 · Front executes · Mid monitors risk / stop-loss · Back confirms + reconciles: which correct?" · H: 5 s
+
+N098c · All three. R-B-I's internal control rules split dealing, independent oversight, and settlement across the three offices.
+> 1 N: "Q1 → all three"
+
+N098d · Question two: in a bank's treasury dealing room, who generally heads the Front Office?
+> 1 C: "Q2 · who heads the Front Office?" · H: 4 s
+
+N098e · The chief dealer, working within Board-approved limits, apart from the Mid and Back Offices.
+> 1 N: "Q2 → chief dealer"
+
+N098f · Question three: which is NOT part of the Mid Office's job? A, monitoring stop-loss limits. B, tracking regulatory compliance. C, confirming deals with counterparties. D, sending risk M-I-S to A-L-C-O.
+> 1 C: "Q3 · NOT Mid Office? A stop-loss · B compliance · C counterparty confirmation · D MIS to ALCO" · H: 5 s
+
+N098g · C. Confirming deals is the Back Office's job; the Mid Office watches risk, limits and compliance.
+> 1 N: "Q3 → C (Back Office confirms)"
+
+N098h · Question four, no options. A bank with total capital of one thousand two hundred crore closes long ninety-five crore in dollars, long forty-five crore in Swiss francs, short one hundred ten crore in euros, and short sixty-five crore in yen. Type its shorthand open position and its maximum Board limit, in crore.
+> 1 C: "Q4 · typed · capital ₹1,200 cr · USD +95 · CHF +45 · EUR −110 · JPY −65" · H: 10 s
+
+N098i · One hundred seventy-five crore, and three hundred crore. Longs are one hundred forty, shorts one hundred seventy-five, so the higher side is one hundred seventy-five; twenty-five per cent of one thousand two hundred is three hundred.
+> 1 N: "Longs 140 · shorts 175 → NOOP ₹175 cr · cap ₹300 cr"
+
+N098j · Question five: which is NOT true? A, payment-versus-payment removes Herstatt risk. B, I-S-D-A and I-F-E-M-A cut legal risk. C, L-R-S margin remittances to overseas forex platforms are banned. D, settlement risk is only the replacement cost of the deal.
+> 1 C: "Q5 · NOT true? A PvP · B ISDA / IFEMA · C LRS margin ban · D settlement risk = replacement cost" · H: 5 s
+
+N098k · D. Replacement cost is pre-settlement risk; settlement, or Herstatt, risk can lose the full principal.
+> 1 N: "Q5 → D (settlement = full principal)"
 
 N099 · Four branches on the dealing desk today. See how many come back to you.
 > 1 M: blank Mind Map C branch "The desk" (4 empty slots) · H: 5 s

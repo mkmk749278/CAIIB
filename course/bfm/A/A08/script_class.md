@@ -1,5 +1,6 @@
 # A08 · "Paper you can trust" · CLASS EDITION (script c2, with cue sheet)
 
+- **pq2 (2026-12-14) LOCKED: past-question pass, batch 2** (Gemini audit + edits checked by Claude; `course/bfm/_batches/review_pastq2.md` 0 H / 10 M / 12 L fixed).
 - **Status**: **c4 locked (2026-12-12, batch 1)**: strict Gemini listen-and-adjust 7/7 → 9/9 (`gemini_edits_batch1.md`), every edit checked (give-aways and "real" removed, cues tidied); content review `course/bfm/_batches/review_batch1.md` ADOPT, 0 H / 0 M / 1 L, fixed. Previous version kept as `script_class_c3.md`. Earlier: **c3 locked**, 2026-11-21: re-review c2 ADOPT (`review_c2.md`), its Lows 1, 3–12 applied (Low 2 left out for length). c2, 2026-11-21: every High and Medium of the three c1 reviews fixed (`review_ack_c1.md`). c1,
   2026-11-21. Standard style (`course/spec/lesson_spec.md`): concepts and stories, no sums.
 - **Plan**: `course/bfm/A/plans_A.md` §A08. Course order v4: A07 → **A08** → A09.
@@ -57,6 +58,12 @@ N009 · In between, two rungs where banks handle the documents. Quick one. Which
 N010 · The letter of credit. In a collection, banks only pass the documents; the buyer may still refuse. In an L-C, a bank promises to pay.
 > 1 S: rung 2 "letter of credit: a bank promises" · rung 3 "collection: banks pass documents only"
 
+N010a · A documentary collection comes in two forms: D-P, documents against payment, where the buyer gets the shipping papers only after paying, and D-A, documents against acceptance, where he signs a usance bill and pays later. Collections follow a separate I-C-C rule book called U-R-C five twenty-two.
+> 1 N: ladder rung "collection" splits: "D/P = pay, then papers" · "D/A = accept bill, pay later" · rule tag "URC 522"
+
+N010b · Notice the risk trap on this ladder: advance payment puts maximum risk on the importer, while open account puts maximum risk on the exporter.
+> 1 N: arrow along the ladder: "advance → importer bears risk" ··· "open account → exporter bears risk"
+
 N011 · Here's the promise in one line. An L-C is the issuing bank's definite promise to pay, against documents that comply.
 > 1 C: card "LC = issuing bank's definite undertaking to honour a complying presentation" [F4]
 
@@ -68,6 +75,9 @@ N012 · U-C-P six hundred is the rule book for L-Cs from the I-C-C, the Internat
 
 N012a · Irrevocable means it can't be cancelled or changed without the exporter agreeing. There is no revocable credit.
 > 1 C: trap card "revocable LC ✗" [F3, F11]
+
+N012b · Older papers still contrast the two. Under the older rules, U-C-P five hundred, a revocable credit could be amended or cancelled by the issuing bank at any moment, without notice to the beneficiary. U-C-P six hundred dropped revocable credits altogether.
+> 1 S: card "UCP 500: revocable = cancel any time, no notice" · stamp "UCP 600: gone ✗"
 
 N013 · And two ideas carry the whole subject. First, the L-C is separate from the sale contract. The bank isn't bound by what buyer and seller agreed.
 > 1 C: card "Art. 4: LC independent of the sale contract" [F5]
@@ -98,8 +108,17 @@ N020 · On the left, the buyer. He asks his bank to open the L-C. He's the appli
 N021 · His bank is the issuing bank. It makes the promise, and it is bound from the moment it issues the L-C.
 > 1 S: figure 2 "issuing bank: makes the promise · bound from issue" [F2, F8] · 2 G: a promise badge pins on figure 2 on "promise"
 
+N021a · You will also see it called the opening bank in exam options; opening bank and issuing bank mean the exact same bank.
+> 1 N: label beside issuing bank "= opening bank"
+
 N022 · The issuing bank sends the L-C to a bank in India, near the exporter. That's the advising bank.
 > 1 S: figure 3 "advising bank (India)" [F2]
+
+N022a · How does that credit travel from the issuing bank to the advising bank? Over SWIFT, using message type M-T seven hundred, the standard code for issuing a documentary letter of credit.
+> 1 N: arrow issuing → advising labelled "SWIFT MT700"
+
+N022b · This code has come up repeatedly in past exams, including June twenty twenty-three, July twenty twenty-four, and June twenty twenty-six.
+> 1 S: badge "past exams: Jun 2023 · Jul 2024 · Jun 2026"
 
 N023 · And on the right, our exporter, in whose favour the L-C is opened. She's the beneficiary.
 > 1 S: figure 4 "beneficiary (the exporter, Tiruppur)" [F2]
@@ -142,6 +161,15 @@ N029 · Negotiation means the nominated bank buys her documents, paying her befo
 
 N030 · Sometimes a third bank pays the nominated bank, for the issuing bank. That's the reimbursing bank, more on it next class. And that's the whole cast of banks.
 > 1 N: "reimbursing bank → URR 725 (A09)" · H: 3 s
+
+N030a · Watch the negative trap that has come up in past exams, in July twenty twenty-four and December twenty twenty-six: questions asking which party is NOT part of a letter of credit.
+> 1 S: card "Which is NOT a party?" · badge "Jul 2024 · Dec 2026"
+
+N030b · A collecting bank and a remitting bank belong to documentary collections under U-R-C five twenty-two, not to an L-C, and a trade agent is not a party either.
+> 1 N: outside the relay: "collecting bank", "remitting bank" (URC 522), "agent" · each crossed ✗
+
+N030c · Do not get tripped up on the buyer: the buyer is the applicant, and the applicant is definitely a party to the credit.
+> 1 N: circle "buyer = applicant ✓ party"
 
 N031 · Who can change the L-C? Not the buyer and his bank alone. To amend or cancel, three must agree: issuing bank, confirming bank if any, and beneficiary.
 > 1 C: card "amend / cancel: issuing bank + confirming bank (if any) + beneficiary" [F11]
@@ -213,11 +241,20 @@ N042a · Negotiation. Now, stories. A buyer reorders the same goods every month.
 N042b · No. One L-C that refills itself after each use. A revolving L-C.
 > 1 S: "→ revolving LC (by time or value)" [F17]
 
+N042c · It can refill by time, such as every month, or by value after each drawing, and it may be cumulative, where an unused balance carries forward, or non-cumulative, where it lapses.
+> 1 N: revolving wheel: "by time" · "by value" · "cumulative: unused carries" · "non-cumulative: lapses"
+
 N043 · She needs cash to buy cotton before she ships. Can the L-C help?
 > 1 S: story card "cash before shipment?" · H: 3 s
 
 N043a · Yes. A red clause lets the bank advance her money before shipment. If that advance is secured by goods warehoused in the bank's name, it's a green clause.
 > 1 C: card "red = advance before shipment · green = advance against goods warehoused in the bank's name" [F17]
+
+N043b · Under a green clause credit, the exporter must show the goods stored in a warehouse, usually in the bank's name, with a warehouse receipt, before drawing the advance.
+> 1 N: green clause box + warehouse icon "receipt, bank's name"
+
+N043c · Red clause and green clause credits have come up in past exams from June twenty twenty-three right through December twenty twenty-six, often as a short story about an advance before shipment. Keep the dividing line: no warehouse receipt, red clause; warehouse receipt, green clause.
+> 1 S: card "no receipt → RED · receipt → GREEN" · badge "Jun 2023 → Dec 2026"
 
 N045 · Who carries the risk if she takes the red-clause advance and never ships? Think.
 > H: 3 s
@@ -239,6 +276,9 @@ N047b · The transfer may cut the amount, the unit price and the dates. Only the
 
 N048 · The mill's invoice is cheaper. So the trader replaces it with his own invoice, and keeps the difference. That's his margin.
 > 1 N: "first beneficiary substitutes his invoice → keeps the margin" [F14]
+
+N048a · Even when a credit is not marked transferable, the beneficiary can still assign the proceeds to someone else; that passes only the right to receive the money, never the right to ship or perform.
+> 1 N: side note "not transferable? assign the PROCEEDS (Art. 39): money only, not the shipment"
 
 N049 · Or, his own bank opens a second, new L-C for the mill, backed by the Dubai one. That's back-to-back. Two separate credits.
 > 1 C: trap card "transferable = one credit, passed on · back-to-back = two separate credits" [F16] · H: 3 s
@@ -267,6 +307,42 @@ N054 · Green clause. Three, two credits at once. Separate credits, one backing 
 N055 · Back-to-back. That's the method: read the story, then name the L-C. Each type answers one need.
 > 1 N: "back-to-back ✓" · 2 S: finished parts dim to grey
 
+N055a · Now let's work through a branch case in today's multi-step style, where you derive the middle numbers yourself.
+> 1 S: title "Branch case · transferable L-C"
+
+N055b · A Dubai importer opens an irrevocable, transferable letter of credit through his bank in Dubai for one hundred fifty thousand dollars, covering ten thousand cotton shirts at fifteen dollars each, with partial shipments allowed, advised by South Bank in Mumbai. The Mumbai trader asks South Bank to transfer part of the credit to two Coimbatore mills: Mill A for six thousand shirts at twelve dollars each, and Mill B for four thousand shirts at eleven point five dollars each.
+> 1 N: diagram Dubai importer → Dubai bank → South Bank Mumbai → trader → Mill A (6,000 × $12), Mill B (4,000 × $11.5) · card "$150,000 · 10,000 shirts × $15"
+
+N055c · Step one: who is the applicant, and who is the first beneficiary?
+> 1 S: "Step 1: applicant? first beneficiary?" · H: 5 s
+
+N055d · The Dubai importer is the applicant, and the Mumbai trader is the first beneficiary; the Dubai bank is the issuing bank, and South Bank is the advising bank.
+> 1 N: labels "applicant", "issuing", "advising", "first beneficiary" on the diagram
+
+N055e · Step two: find the total dollar value transferred to both mills. For Mill A, enter six thousand, times, twelve, equals; for Mill B, enter four thousand, times, eleven point five, equals; then add the two totals.
+> 1 S: "Step 2: total transferred?" · keys "6000 × 12 =" · "4000 × 11.5 =" · "+" · H: 8 s
+
+N055f · Seventy-two thousand dollars for Mill A, plus forty-six thousand dollars for Mill B, equals one hundred eighteen thousand dollars transferred in total.
+> 1 N: "72,000 + 46,000 = $118,000"
+
+N055g · Step three: when both mills ship and the Mumbai trader substitutes his own invoice for one hundred fifty thousand dollars, what is his margin? Enter one hundred fifty thousand, minus, one hundred eighteen thousand, equals.
+> 1 S: "Step 3: trader's margin?" · keys "150000 − 118000 =" · H: 6 s
+
+N055h · Thirty-two thousand dollars. Notice how the question makes you compute both mill totals first before you can reach the margin.
+> 1 N: "$32,000 margin" boxed
+
+N055i · Step four: Mill A now asks to transfer twenty thousand dollars of its share to a cotton yarn supplier. Should the bank allow it?
+> 1 S: "Step 4: Mill A → yarn supplier $20,000?" · H: 5 s
+
+N055j · No. Splitting between two second beneficiaries is allowed because partial shipments are permitted, but a second beneficiary can never transfer the credit onward to a third party. Mill A could only give it back to the trader, the first beneficiary.
+> 1 N: two mills ✓ (partial shipments allowed) · onward ✗ · back to the trader ✓ (Art. 38(d))
+
+N055k · Step five: before shipment, the Dubai importer hears a rumour of stitching defects and tells the Dubai bank to cancel the credit at once. Can the Dubai bank cancel it?
+> 1 S: "Step 5: importer says cancel, rumour of defects" · H: 5 s
+
+N055l · No. Under U-C-P six hundred every credit is irrevocable, so cancellation needs the agreement of the issuing bank, confirming bank if any, and beneficiary, and banks deal in documents, not goods.
+> 1 N: three signatures "issuing · confirming · beneficiary" needed · stamp "documents, not goods"
+
 ## Chapter 5 · What can go wrong
 
 N056 · Last stretch: risks and disputes. Transferable: how many times?
@@ -280,6 +356,9 @@ N058 · Second, the issuing bank or its country may fail, or block payments. Tha
 
 N059 · Third, disputes over bad goods. The goods were bad, so surely the buyer can stop payment? No. Courts stop it only in rare cases: clear fraud the bank knows of, or harm that can't be undone. That's the fraud exception.
 > 1 S: row 3 "fraud exception: narrow (case law) · until shown, applicant and issuing bank bear it" [F22] · 2 N: "legal risk: local law vs UCP → A10"
+
+N059a · Watch one operational twist if a dispute does reach court and the court actually issues a stay order: the issuing bank cannot ignore a court injunction; it must hold payment and wait for further court orders.
+> 1 N: gavel icon "court stay order → hold payment"
 
 N060 · Fourth, a red-clause advance that is never repaid. The issuing bank, and its buyer, bear that.
 > 1 S: row 4 "red-clause advance not repaid → issuing bank / applicant" [F17] · 2 N: "details in A10's case"
@@ -297,6 +376,45 @@ N061a · No. Documents, not goods. Everything in this lesson points one way: an 
 
 N062 · Back to Tiruppur. Ship first, or money first? Neither. A third way: ask the buyer for an L-C. And since she doesn't know his bank, a confirmed one.
 > 1 S: the exporter card; the third button fills "confirmed LC" · 2 G: the confirmation badge
+
+N062a · Before we draw the closing map, six past-exam questions in mixed formats.
+> 1 S: title "Past-exam round · 6 questions"
+
+N062b · Question one: which of these four banks is NOT a party to a letter of credit: issuing bank, confirming bank, reimbursing bank, or collecting bank?
+> 1 S: Q1 card four banks: issuing · confirming · reimbursing · collecting · H: 5 s
+
+N062c · Collecting bank; it belongs to a documentary collection under U-R-C five twenty-two, not a letter of credit.
+> 1 N: "collecting ✗ (URC 522)"
+
+N062d · Question two, no options: which SWIFT message code does an issuing bank use to transmit a newly opened documentary letter of credit?
+> 1 S: Q2 card "SWIFT code to issue an L-C?" · H: 5 s
+
+N062e · M-T seven hundred, the standard SWIFT message for issuing a documentary credit.
+> 1 N: "MT700"
+
+N062f · Question three, statement check: one, a deferred payment credit pays on a specified future date; two, it requires a usance draft drawn on the buyer; three, honouring it is the issuing bank's definite undertaking. Which statements are correct?
+> 1 S: Q3 card three statements, deferred payment · H: 7 s
+
+N062g · Only one and three; deferred payment uses no draft at all, and an L-C can never call for a draft drawn on the applicant.
+> 1 N: ticks on 1 and 3, cross on 2 "no draft; never drawn on the applicant"
+
+N062h · Question four, short case without options: a Surat textile exporter receives an irrevocable credit for ninety thousand dollars allowing a fifteen percent pre-shipment advance with no warehouse receipt required. Name the credit type, and the maximum advance in dollars.
+> 1 S: Q4 card "$90,000 · 15 % advance · no receipt" · H: 8 s
+
+N062i · Red clause letter of credit, and thirteen thousand five hundred dollars; there is no warehouse receipt, so it is red clause rather than green clause.
+> 1 N: "Red clause" · keys "90000 × 15 % = 13,500"
+
+N062j · Question five, branch scenario: a Pune exporter's credit is not transferable. Can she still let her Nashik supplier receive part of the money?
+> 1 S: Q5 card "not transferable · supplier to get part of the money?" · H: 6 s
+
+N062k · Yes, by assigning the proceeds, Article thirty-nine: money only, not the right to ship.
+> 1 N: "assignment of proceeds (Art. 39) ✓ · money only"
+
+N062l · Question six, branch scenario: a Chennai importer finds faulty bearings in imported machinery, though all shipping documents comply with the credit, and asks his issuing bank to stop payment with no court order. What must the bank do?
+> 1 S: Q6 card "faulty bearings, documents comply, no court order" · H: 6 s
+
+N062m · Honour the complying documents; banks deal in documents, not goods, and stop payment only if a court issues a stay order for established fraud or irretrievable injustice.
+> 1 N: "pay ✓ · documents, not goods · only a court stays it"
 
 N063 · Now, name the L-C. One. A buyer imports chemicals every month, the same amount.
 > 1 S: story card · H: 8 s

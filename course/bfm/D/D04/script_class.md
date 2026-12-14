@@ -1,5 +1,6 @@
 # D04 · "Three bad files, one total, and the road after an NPA" · CLASS EDITION (script c3 locked, 2026-12-07, with cue sheet)
 * Status: **c4 locked (13 Dec 2026, batch 9)**: strict Gemini listen-and-adjust → 9/9 (`gemini_edits_batch9.md`), every edit checked; content review `course/bfm/_batches/review_batch9.md` 0 H / 1 M / 1 L fixed (10 % test: 'outstanding', not 'gross'). Previous version kept as `script_class_c3.md`. Earlier: c3 locked, 2026-12-07 (review_c2 ADOPT, 7 L applied: L1 SARFAESI split N078b / N078c with the N-P-A precondition; L2 N010; L3 N079; L4 security for collateral; L5 N075a; L6 EBID / CIRP / NARCL added to keep_spelled in say_it_right.json (D03 voice rebuilt); L7 fact sheet F40 / F41. c2: c1 Gemini draft 2026-11-24; review_c1 ADOPT WITH FIXES, 1 H + 11 M + 9 L fixed: H1 plain words (short forms hyphenated with full forms, every term one plain line, five confusion points, I-R-A-C-P dropped from speech, "the committee of creditors" in words, SARFAESI explained, triple B minus explained); M1 warm-up answers D03's homework (₹0.70 crore) and its preview (security first, then cover); M2 story to South Bank's Guntur branch (Divya, Sahana, Prakash; Chilakaluripet Castings replaces Deccan Precision Works; Krishna Hardware in the upgrade hook); M3 ECGC counts only when doubtful, CGTMSE at any NPA stage, with a sub-standard CGTMSE sum (N045–N045d); M4 the loss test on the outstanding, why cover now runs on the whole balance, no ECGC on a loss asset (N058–N060a); M5 haircut is case data, not a rule (N050a); M6 NARCL is itself an RBI-registered ARC; security receipts, ARC explained (N082–N086a, N090–N091); M7 IBC 2026 Amendment as "parts start in stages" (N081 + card), trap "270 days ✗" (N080b), specified-period default wording and the 10 % / 20 % contrast (N075–N075d); M8 template lines replaced; M9 new greeting / goodbye, "tonight" dropped; M10 length to the 18–20 min rule, Chapter 4 split into 4 (restructuring) and 5 (IBC and NARCL); M11 fact sheet repaired (ids F1–F35 in the first column, Sources rebuilt, F36–F43 added). Lows: L1 no dashes or digits spoken; L2 header; L3 N038 split (N038 / N038a); L4 N095 reworded; L5 coverage.csv D3.1 row is for the Module D session's coverage pass (noted, not edited here); L6 map_nodes updated; L7 numericals and practice renamed, M1 / M3 sums added, haircut note, 270-day distractor; L8 claims.csv skipped (D01–D03 c3 carry none; the repaired fact sheet holds every source); L9 review_pending.md deleted, voice files rebuilt). Lessons up to 18–20 min (owner, 2026-12-07).
+- **pq9 (2026-12-14) LOCKED: past-question pass, batch 9** (Gemini audit + edits checked by Claude; `course/bfm/_batches/review_pastq9.md` 0 H / 5 M / 13 L fixed).
 * Plan: course/bfm/D/plans_D.md §D04 (v3 additions (1)–(5): multi-borrower total-provision case; loss-asset case with haircut, legal costs, ECGC / CGTMSE cover and interest suspense; restructured-account upgrade; IBC CIRP basics; NARCL structure; no LGD in an IRACP sum). Course order v4: D03 → D04 → D05.
 * Syllabus: D3.1 (Asset classification, case form), D3.2 (Provisioning norms, case form).
 * Facts: research/bfm/facts/D3.1-D3.2_D04.md, rows cited as [F1]–[F43] (F36–F43 added at c2); D03's homework sum cites D03's fact sheet research/bfm/facts/D3.2_D03.md. Sums: numericals.md, each solved two ways. Practice: practice.md. Map nodes: map_nodes.md.
@@ -187,6 +188,12 @@ N034a · A quick second one. A D-one loan of sixty lakh, with forty lakh securit
 N034b · Twenty lakh unsecured in full, plus forty times twenty-five per cent, ten. Thirty lakh, not fifteen.
 > 1 N: "60 − 40 = 20 · 40 × 25 % = 10 · 20 + 10 = 30 (60 × 25 % = 15 ✗)" [F10, F11]
 
+N034c · Splitting a doubtful loan into its secured and unsecured parts came up in December twenty twenty-three and again in December twenty twenty-six.
+> 1 C: badge "Doubtful split asked: Dec 2023 · Dec 2026" [F10, F11]
+
+N034d · And July twenty twenty-four gave the date a loan turned N-P-A, not its shelf, so working out the age was part of the sum.
+> 1 C: card "Jul 2024: NPA date given → work out the age first" [F3]
+
 
 N035 · Fourth question: Chitra, the forty lakh loss asset still in the books. What rate?
 > 1 C: card "Loss asset in the books: rate?" · 2 H: 3 s
@@ -207,6 +214,12 @@ N038 · Gross N-P-A means all bad loans before provisions: two hundred forty lak
 N038a · P-C-R, the provisioning coverage ratio, is provisions divided by gross N-P-A. One forty-two over two forty: about fifty-nine per cent.
 > 1 S: keys "142 ÷ 240 × 100 = 59.1666" · 2 N: "PCR ≈ 59.17 %" [F13]
 
+N038b · One boundary to guard: provisions on standard loans sit in Schedule five, under other liabilities and provisions. They are never taken off gross N-P-A for net N-P-A, and never added to the top of P-C-R.
+> 1 C: trap card "Standard provisions (Sch 5): not off gross NPA · not in PCR" [F13]
+
+N038c · Gross N-P-A, net N-P-A and P-C-R were asked in December twenty twenty-three, July twenty twenty-four and December twenty twenty-six.
+> 1 C: badge "Gross / net NPA · PCR: Dec 2023 · Jul 2024 · Dec 2026"
+
 
 N039 · Two for you now, answers aloud.
 > 1 C: card (Q1–Q2)
@@ -224,7 +237,7 @@ N042 · And does RBI demand a minimum P-C-R of seventy per cent today?
 > 1 N: "Q2: 70 % PCR compulsory?" · 2 H: 4 s
 
 
-N043 · No. There is no minimum now; each bank decides its own coverage.
+N043 · No. There is no minimum now; each bank decides its own coverage. Seventy per cent was a one-time target for September twenty ten; in the options, it is the trap.
 > 1 N: "No regulatory minimum (IRACP 121) · 70 % = one-time target, Sep 2010 (D03)" [F13] · 2 N: board summary "Doubtful: split first · unsecured 100 % · secured by time in doubtful"
 
 ## Chapter 3 · Suspense, security, then cover
@@ -537,6 +550,72 @@ N092 · One mixed question. A D-two loan has interest suspense, security and E-C
 
 N093 · Suspense first, then security, then cover. And no: a plain N-P-A needs every overdue rupee paid; a restructured one needs its watch.
 > 1 N: "Suspense → security → ECGC · entire arrears / monitoring period" [F15, F16, F20, F22]
+
+N093a · Now Divya's last file is the kind the papers set most: December twenty twenty-three, and over and over in December twenty twenty-six, standard and bad loans in one table. South Bank's Guntur branch, thirty-first March twenty twenty-six, in crore.
+> 1 S: case board "South Bank Guntur · 31 Mar 2026 · ₹ cr" · badge "Dec 2023 · Dec 2026 (many)"
+
+N093b · Standard loans: farm credit and individual housing, two hundred; small and micro enterprises, one hundred; medium enterprises, fifty; C-R-E residential housing, forty; ordinary C-R-E, sixty.
+> 1 S: case board adds "Standard: farm + housing 200 · small/micro 100 · medium 50 · CRE-RH 40 · CRE 60"
+
+N093c · Step one: the total standard provision. Mind the medium enterprises.
+> 1 N: "Step 1: total standard provision?" · H: 12 s
+
+N093d · One point eight five crore. Farm and housing, two hundred times zero point two five per cent, zero point five zero. Small and micro, one hundred times zero point two five, zero point two five. Medium, fifty times zero point four zero, zero point two zero. C-R-E residential, forty times zero point seven five, zero point three zero. C-R-E, sixty times one per cent, zero point six zero.
+> 1 N: "0.50 + 0.25 + 0.20 + 0.30 + 0.60 = 1.85 cr ✓ · medium = 0.40 %" [D03 F3–F5]
+
+N093e · Now the bad loans, given by dates, not labels. Loan one: twenty crore, N-P-A since thirtieth September twenty twenty-five, with no security from the start. Loan two: forty crore, N-P-A since thirty-first March twenty twenty-three, security fifteen crore. Loan three: ten crore, N-P-A since thirty-first March twenty twenty-one, security six crore.
+> 1 S: case board adds "L1: 20, NPA 30 Sep 2025, no security ab initio · L2: 40, NPA 31 Mar 2023, sec. 15 · L3: 10, NPA 31 Mar 2021, sec. 6"
+
+N093f · Step two: put each loan on its shelf before any rupee.
+> 1 N: "Step 2: shelves?" · H: 10 s
+
+N093g · Loan one, six months: sub-standard, unsecured from the start, twenty-five per cent. Loan two: one year sub-standard to March twenty twenty-four, then two years doubtful: D-two. Loan three: four years doubtful: D-three.
+> 1 N: "L1 sub-std unsecured 25 % · L2 D2 · L3 D3" [F2, F3, F9]
+
+N093h · Step three: the provision on each, and the total.
+> 1 N: "Step 3: provisions?" · H: 12 s
+
+N093i · Forty-six crore. Loan one: twenty times twenty-five per cent, five. Loan two: twenty-five unsecured in full, plus fifteen times forty per cent, six; thirty-one. Loan three: D-three takes all of it, ten.
+> 1 N: "5 + (25 + 6) + 10 = 46 cr ✓" [F9, F10, F11]
+
+N093j · Step four: gross N-P-A, net N-P-A and P-C-R.
+> 1 N: "Step 4: gross · net · PCR?" · H: 10 s
+
+N093k · Gross seventy crore. Net, seventy minus forty-six, twenty-four crore; the one point eight five of standard provision stays out. P-C-R: forty-six, divide, seventy, times one hundred, sixty-five point seven one per cent.
+> 1 N: "Gross 70 · net 24 · PCR 46 ÷ 70 = 65.71 % ✓" [F13]
+
+N093l · Then five, all from Divya's kind of files.
+> 1 C: round title "Five from the case files"
+
+N093m · One, with no options: an export loan of ninety lakh, interest suspense six lakh, doubtful for nine months, security thirty-four lakh, E-C-G-C cover sixty per cent. Total provision?
+> 1 N: "Q1: export loan 90 L · suspense 6 · D1 · security 34 · ECGC 60 % → provision?" · H: 12 s
+
+N093n · Twenty-eight and a half lakh. Suspense off: eighty-four. Security off: fifty unsecured. Cover takes sixty per cent, thirty, leaving twenty at one hundred per cent. Plus thirty-four times twenty-five per cent, eight and a half.
+> 1 N: "84 − 34 = 50 · cover 30 → 20 @ 100 % + 34 × 25 % = 8.5 → 28.5 L ✓" [F15, F16, F36]
+
+N093o · Two, with no options: an M-S-M-E loan of forty lakh, interest suspense four lakh, C-G-T-M-S-E cover seventy-five per cent, security now worth three lakh. Provision?
+> 1 N: "Q2: MSME 40 L · suspense 4 · CGTMSE 75 % · security 3 L → provision?" · H: 10 s
+
+N093p · Nine lakh. Three lakh is under ten per cent of the loan, so it is a loss asset and the security is ignored. Thirty-six after suspense; the cover takes twenty-seven; nine is provided in full.
+> 1 N: "3 < 10 % → loss · 36 − 27 = 9 L ✓" [F8, F38, F17, F37]
+
+N093q · Three: a loan turned N-P-A on thirty-first December twenty twenty-two. On thirty-first March twenty twenty-six, which shelf?
+> 1 N: "Q3: NPA 31 Dec 2022 → shelf on 31 Mar 2026?" · H: 6 s
+
+N093r · D-two. Sub-standard to December twenty twenty-three, then two years and three months in doubtful.
+> 1 N: "Sub-std to Dec 2023 · 27 m doubtful → D2 ✓" [F3, F11]
+
+N093s · Four, with no options: gross N-P-As two hundred fifty crore, specific provisions one hundred fifty, standard provisions twenty. P-C-R?
+> 1 N: "Q4: gross 250 · specific 150 · standard 20 → PCR?" · H: 6 s
+
+N093t · Sixty per cent. One fifty over two fifty; the twenty of standard provisions stays out.
+> 1 N: "150 ÷ 250 = 60 % ✓" [F13]
+
+N093u · Five: a one-hundred-fifty-crore loan was restructured. Fourteen months after the first repayment began, twelve per cent of it is repaid, no default, and one agency rates it double B plus. Can it be upgraded?
+> 1 N: "Q5: ₹150 cr restructured · 12 % repaid · 14 m · BB+ → upgrade?" · H: 6 s
+
+N093v · No. From one hundred crore, the rating must be investment grade, triple B minus or better. Double B plus is below that.
+> 1 N: "No · ≥ ₹100 cr needs BBB− or better ✓" [F22, F24]
 
 
 N094 · Now explain today to Sahana as if she missed it: the case steps, then the three roads. Say it aloud before I recap.

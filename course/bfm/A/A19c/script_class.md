@@ -1,5 +1,6 @@
 # A19c · "The paper trail of foreign investment" · CLASS EDITION (script c3, with cue sheet)
 * Status: **c3 locked (2026-12-13, batch 5)**: strict Gemini listen-and-adjust 7/7 → 9/9 (`gemini_edits_batch5.md`), every edit checked; content review `course/bfm/_batches/review_batch5.md` 0 H / 1 M / 1 L, fixed (N097 recall no longer names the trays before the pause). Previous version kept as `script_class_c2.md`. Earlier: **c2 locked**, 2026-12-02: independent review `review_c1.md` ADOPT WITH FIXES (2 H, 4 M, 7 L); every High and Medium fixed (ECB 2 event-based recall; next class = A20; BR Act s. 19(2) both 30 % limbs; chapter 2 split into forms and late fee, now four chapters; pre-incorporation cap "whichever is less" + 30 days / 1 year; counter documents for receipt and refund as bank practice) and the Lows applied (N076 'different signer' and N027 'five documents' dropped as unread). c1 = Gemini draft, 2026-11-24.
+- **pq4 (2026-12-14) LOCKED: past-question pass, batch 4** (Gemini audit + edits checked by Claude; `course/bfm/_batches/review_pastq4.md` 0 H / 5 M / 13 L fixed).
 * Plan: course/bfm/A/plans_A.md §A19b/A19c (v4 split: A19c = A6.10, A6.11, A6.13, A6.14; v3 additions (8)–(11) = 4 additions). Course order v4: A19 → A19b → A19c → A20.
 * Syllabus: A6.10 (rules governing pledge of shares), A6.11 (operational guidelines: reporting forms & LSF), A6.13 (documents for obtaining foreign investment), A6.14 (documents for refund of foreign investment).
 * Facts: A19c_fact_sheet (rows [F1]–[F43]). Sums: A19c_numericals. Practice: A19c_practice.
@@ -123,6 +124,9 @@ N032 · Second tray: reporting and late fees. From the first tray: what is a ban
 N033 · The lower of thirty per cent of the company's paid-up capital, and thirty per cent of the bank's own capital and reserves.
 > 1 N: "BR Act s. 19(2): 30% lower of the two ✓" [F5] · 2 M: "FIRMS / SMF & FLAIR reporting"
 
+N033a · Examiners test pledges with statements or an EXCEPT question. Three favourite flips: an overseas-bank pledge said to fund an Indian subsidiary, "whichever is less" in section nineteen-two turned into "whichever is higher", and invocation-date rules put in place of creation-date rules.
+> 1 C: trap card 'Flips: overseas bank → Indian subsidiary ✗ · 19(2) whichever is LESS · creation-date rules' [F5, F7, F12]
+
 N034 · Transactional foreign investment returns sit inside the Single Master Form—S-M-F—on R-B-I's F-I-R-M-S portal, the Foreign Investment Reporting and Management System, covering nine forms.
 > 1 C: names-first card "FIRMS (firms.rbi.org.in) · Single Master Form (SMF) = 9 forms" [F14]
 
@@ -177,6 +181,9 @@ N050 · Unaudited accounts? File provisional figures by fifteen July and revise 
 N051 · Entities holding only share application money or only non-repatriable shares skip F-L-A; I-F-S-C entities file with I-F-S-C-A, the International Financial Services Centres Authority.
 > 1 G: "only share-app money = exempt" [F29]
 
+N050a · In reporting statements, watch three flips: the F-C-T-R-S duty put on the non-resident instead of the resident party, a non-repatriable seller's sale to a resident called reportable, and an entity with only share application money dragged into the F-L-A Return.
+> 1 C: trap card 'Flips: FC-TRS onus = resident party · non-repat PROI ↔ resident = exempt · share-app money only = no FLA' [F18, F19, F29]
+
 N051a · Forms and windows, tested. Window for F-C-G-P-R versus F-C-T-R-S? And who files Form D-R-R?
 > 1 S: Pause Check 2 · H: 8 s
 
@@ -211,6 +218,9 @@ N057 · L-S-F caps at one hundred per cent of A, rounds upwards to the nearest h
 
 N058 · L-S-F works up to three years from the due date. Beyond three years, delays go to FEMA compounding.
 > 1 B: box "≤ 3 yrs = LSF · > 3 yrs = compounding" [F32]
+
+N058a · Late-fee sums now often come with no options, so you cannot work back from the choices. The marks go on three slips: not rounding the months up, not rounding the fee up to the next hundred, and a zero lost between crore and lakh.
+> 1 N: 'No options → no back-solving · round months UP · fee UP to ₹100 · crore/lakh zeros' [F31]
 
 N059 · Worked sum: suppose a company files F-C-G-P-R for five crore rupees six months late, so n is zero point five zero.
 > 1 C: numerical card "Q1 (worked): FC-GPR ₹5,00,00,000 · 6 months late (n = 0.50)" [F31, F32]
@@ -338,6 +348,60 @@ N095 · Mixed check. A company refunds on Day eighty with interest, and files F-
 
 N096 · Day eighty is a FEMA contravention despite interest, and a four-year reporting delay exceeds three years, so it needs compounding.
 > 1 N: "Mixed check: Day 80 = FEMA contravention · 4 yrs late = compounding (>3 yrs) ✓" [F32, F42]
+
+N096a · Before the round, one branch file in today's style. Nilgiri Precision Limited, an unlisted company, banks with South Bank in Bengaluru. It receives three crore rupees of F-D-I equity money from Kestrel Holdings of Singapore.
+> 1 S: case card 'Nilgiri Precision (unlisted) · South Bank Bengaluru · ₹3 cr FDI from Kestrel, Singapore (illustrative)'
+
+N096b · Step one: Nilgiri allots the shares on day forty-nine. In time?
+> 1 S: 'Step 1 · allot on day 49?' · H: 4 s
+
+N096c · Yes. Allotment is due within sixty days of receiving the money, so day forty-nine is inside.
+> 1 N: 'Day 49 ≤ 60 ✓' [F39]
+
+N096d · Step two: Nilgiri files Form F-C-G-P-R four months and five days after its due date. Find the Late Submission Fee, no options given.
+> 1 S: 'Step 2 · FC-GPR 4 m 5 d late · A = ₹3 cr · LSF?' · H: 12 s
+
+N096e · Four months and five days rounds up to five months: five divided by twelve is zero point four two, to two decimals. Three crore times zero point zero two five per cent is seven thousand five hundred; times zero point four two is three thousand one hundred fifty; plus seven thousand five hundred is ten thousand six hundred fifty. Rounded up to the next hundred: ten thousand seven hundred rupees.
+> 1 S: keys '5 ÷ 12 = 0.42 · 30000000 × 0.025 % = 7500 × 0.42 = 3150 + 7500 = 10650' · 2 N: 'Round UP → ₹10,700' [F31]
+
+N096f · Step three: two years later Kestrel sells some shares to a resident buyer in India. Which form, who files, and within how many days?
+> 1 S: 'Step 3 · Kestrel sells to a resident · form, who, when?' · H: 8 s
+
+N096g · Form F-C-T-R-S, filed by the resident party, within sixty days of the transfer or the payment, whichever is earlier.
+> 1 N: 'FC-TRS · resident party · 60 days (transfer or payment, earlier)' [F18]
+
+N096h · Step four: must Nilgiri file the F-L-A Return by fifteen July?
+> 1 S: 'Step 4 · FLA by 15 July?' · H: 4 s
+
+N096i · Yes. It holds repatriable F-D-I shares. Only entities with just share application money, or just non-repatriable shares, skip it.
+> 1 N: 'Yes: repatriable FDI shares · exempt only share-app / non-repat' [F28, F29]
+
+N096j · Now the past-exam round: four questions in today's forms.
+> 1 S: 'Past-exam round · 4 questions'
+
+N096k · Question one, three statements. One: a promoter may pledge shares of the borrowing company to secure its E-C-B. Two: that pledge may run beyond the E-C-B's maturity. Three: under section nineteen-two of the Banking Regulation Act, a bank's holding, even as pledgee, is capped at thirty per cent of the company's paid-up capital or thirty per cent of its own paid-up capital and reserves, whichever is less. Which are correct?
+> 1 S: Q1 statements '1 promoter ECB pledge · 2 runs beyond ECB maturity · 3 s. 19(2) 30%, whichever less' · H: 10 s
+
+N096l · One and three. A promoter's E-C-B pledge must be co-terminus with the E-C-B's maturity.
+> 1 N: '1 and 3 ✓ · 2 ✗ (co-terminus)' [F1, F2, F5]
+
+N096m · Question two, the EXCEPT form. All of these are thirty-day forms EXCEPT one: Form F-C-G-P-R, Form L-L-P One, Form C-N on a convertible-note transfer, Form L-L-P Two. Which one?
+> 1 S: Q2 'EXCEPT: FC-GPR · LLP-I · CN transfer · LLP-II' · H: 8 s
+
+N096n · Form L-L-P Two. Like F-C-T-R-S, it is a sixty-day transfer form.
+> 1 N: 'LLP-II = 60 days' [F17, F22, F23, F26]
+
+N096o · Question three: a non-resident who holds Indian shares on a non-repatriable basis sells them to a resident. Who files Form F-C-T-R-S?
+> 1 S: Q3 'Non-repat PROI sells to resident · FC-TRS?' · H: 6 s
+
+N096p · Nobody. That sale is exempt from F-C-T-R-S.
+> 1 N: 'Exempt' [F19]
+
+N096q · Question four, three statements. One: the A-D bank verifies an S-M-F form within five working days. Two: a Valuation Certificate may be up to one hundred eighty days old on the investment date. Three: a company with unaudited accounts on fifteen July files provisional F-L-A figures and revises them after audit with R-B-I approval. Which are correct?
+> 1 S: Q4 statements '1 SMF verify 5 working days · 2 Valuation ≤ 180 days · 3 provisional FLA' · H: 10 s
+
+N096r · One and three. The Valuation Certificate can be at most ninety days old.
+> 1 N: '1 and 3 ✓ · Valuation ≤ 90 days' [F16, F29, F36]
 
 N097 · Now pause. From memory, name the three trays we filled today, and one rule from each.
 > 1 S: blank paper-trail mind map (3 empty branches) · H: 5 s

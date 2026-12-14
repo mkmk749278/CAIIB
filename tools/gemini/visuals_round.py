@@ -57,6 +57,8 @@ def checks(lid, mp4, out):
     tl = f"video/src/{lid.lower()}_lines.json"
     sync = sh("python3", "tools/video/sentence_sync.py", str(mp4), tl, check=False, timeout=2400).stdout
     smooth = sh("python3", "tools/video/smooth_audit.py", str(mp4), tl, check=False, timeout=2400).stdout
+    # phone legibility (2026-12-13): literal sizes under 48 px / handwriting under 80 px count as a failure
+    smooth += "\n" + sh("python3", "tools/gemini/size_check.py", lid, check=False).stdout
     (out / "sync.txt").write_text(sync)
     (out / "smooth.txt").write_text(smooth)
     return sync, smooth

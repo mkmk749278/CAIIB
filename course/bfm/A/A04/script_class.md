@@ -1,5 +1,6 @@
 # A04 · "Rates through a third currency" · CLASS EDITION (script c3, with cue sheet) · DRILL (N)
 
+- **pq1 (2026-12-14) LOCKED: past-question pass, batch 1** (owner: "cover all previous questions… tell traps, how the examiner asks, how it was asked earlier… case studies"): recalls `research/bfm/recalls/bank_mapped.csv` audited by Gemini (`gemini_edits_pastq1.md`), every edit checked by Claude (out-of-lesson additions dropped and their rows remapped, [FACT?] lines verified or dropped, round questions made new), past-exam mentions only for cycles in the rows, a today's-style case and a past-exam round; content review `course/bfm/_batches/review_pastq1.md` ADOPT WITH FIXES, 2 H / 13 M / 14 L, all fixed.
 - **Status**: **c5 locked (2026-12-12, batch 1)**: strict Gemini listen-and-adjust 7/7 → 9/9 (`gemini_edits_batch1.md`), every edit checked (give-aways and "real" removed, cues tidied); content review `course/bfm/_batches/review_batch1.md` 0 H / 0 M / 3 L, fixed (N040f id left: file order is what counts). Previous version kept as `script_class_c4.md`. Earlier: **c4 locked**. c4 (2026-12-06): book-check fix: a Vostro-funding sum added to chapter 4 (N046h–N046k: a London bank funds its ₹50 lakh Vostro by paying USD into our Nostro → the bank buys USD at TT buying 85.5315 → USD 58,458.00; traps ask and no-margin; F14 (FEDAI 4.4 by analogy: FEDAI has no Vostro-funding rule); numericals Q13; practice P9; checker); N046c "Last one" → "Now one"; `c4_changes.md`. c3 locked, 2026-11-21: re-review `review_c2.md` ADOPT WITH FIXES (0 H, 2 M, 7 L), all applied; no further re-review needed. c2, 2026-11-21: every High and Medium of the three c1 reviews fixed (`review_ack_c1.md`). c1, Voice page: https://claude.ai/artifact/DDf4adcT4qQnwWdtrHrCeQ
   2026-11-21. Standard style, drill format (`course/spec/lesson_spec.md`).
 - **Plan**: `course/bfm/A/plans_A.md` §A04. Course order v4: A03 → **A04** → A05.
@@ -70,6 +71,12 @@ N010 · And remember the two sides. The bid is where the bank buys the base curr
 N011 · Now the word for today. A cross rate is the rate between two currencies, fixed through a third. Usually the dollar.
 > 1 C: card "cross rate = rate between two currencies through a third (usually USD)" [F4]; second line "FBIL crosses its EUR, GBP, JPY rates through USD/INR · JPY per 100" [F5] · 2 B: box "through a third"
 
+N011a · Keep two names straight right from the start. Cross rate is the exchange rate you get between two currencies through a third currency when no direct market quote exists; chain rule is the arithmetic method used to work out that cross rate.
+> 1 C: card "cross rate = the result · chain rule = the method"
+
+N011b · You see this in India every working day. Around one-thirty in the afternoon, FBIL publishes reference rates for dollar-rupee, euro-rupee, pound-rupee, and yen-rupee—and those last three are crossed through dollar-rupee, with yen quoted per hundred to two decimals and the others to four, while merchant and exam cross rates go to four decimals.
+> 1 S: clock "~1:30 pm" FBIL board "USD · EUR · GBP · JPY (per 100)", arrows from USD/INR [F5]
+
 N012a · Quick, before the sums. One. In pound-dollar, which is the base?
 > 1 S: card "GBP/USD: base = ?" · H: 3 s
 
@@ -120,6 +127,18 @@ N021 · Many of you will multiply the euro-dollar bid by the dollar-rupee ask. T
 N021a · A cross rate's spread, in percent, is about the two spreads added. So a cross costs a little more.
 > 1 N: "EUR/USD 0.046% + USD/INR 0.023% ≈ EUR/INR 0.069%"
 
+N021b · By market convention, euro, pound, Australian dollar, and New Zealand dollar are quoted with the dollar on the right, so they always multiply with dollar-rupee.
+> 1 S: chips "EUR · GBP · AUD · NZD: $ on the right → multiply" [F6]
+
+N021c · Pound-rupee and euro-rupee cross sums have come up in past exams again and again: December twenty twenty-four, June twenty twenty-five, December twenty twenty-five, June twenty twenty-six, and December twenty twenty-six.
+> 1 C: chip "past exams: Dec 2024 → Dec 2026, every cycle"
+
+N021d · Notice how the examiner asks it. In December twenty twenty-four the pound-rupee bid came with four-decimal quotes and no options at all: you typed the rate. Other papers use round figures with close options. Either way, the side decides the mark.
+> 1 S: "Dec 2024: 4 decimals · no options · typed" · "others: round figures, close options"
+
+N021e · So never round either leg before you multiply. Key all four decimals into your twelve-digit calculator, multiply straight through, and round only the final cross rate to four decimal places.
+> 1 C: rule card "never round a leg · round only the final cross rate"
+
 N022 · Your turn. Pound-dollar: bid one point two six five zero, ask one point two six six zero. Same dollar-rupee: eighty-five point six zero, eighty-five point six two. Find pound-rupee, bid and ask. Pause.
 > 1 S: card "GBP/USD 1.2650 / 1.2660 · USD/INR 85.60 / 85.62" (illustrative) · H: 15 s
 
@@ -162,6 +181,9 @@ N030a · Look. That bid is above that ask. That can't be. So always check: is my
 N030b · Same side works on the right too. Euro-dollar and pound-dollar: the dollar is the quote currency in both. Divide, and cross the sides, for euro-pound.
 > 1 S: "EUR/GBP bid 1.0850 ÷ 1.2660 = 0.8570 · ask 1.0855 ÷ 1.2650 = 0.8581" (illustrative) [F8]
 
+N030c · Two classic traps sit right here: dividing bid by bid instead of crossing sides, and forgetting to multiply by a hundred for yen, which leaves you with a per-one-yen figure a hundred times too small.
+> 1 C: trap card "bid ÷ bid ✗ · yen: × 100 forgotten ✗"
+
 N031 · Can you choose the operation? One. Euro-dollar and dollar-rupee: multiply or divide?
 > 1 S: card "EUR/USD & USD/INR → ?" · H: 3 s
 
@@ -177,13 +199,22 @@ N034 · The yen ask, the bigger one. So the bid comes out smaller.
 N035 · [seriously] The whole trick in two lines. Dollar on opposite sides, multiply, like with like. Dollar on the same side, divide, and cross the sides.
 > 1 S: the two rule cards; finished parts dim to grey
 
+N035a · One quick bridge before we move on. If an exam gives you forward quotes instead of spot quotes for both legs, the exact same two rules apply once you have each leg's forward bid and ask—we will learn how to build those forward legs in our next class.
+> 1 N: "forward legs? same two rules → next class"
+
 ## Chapter 3 · The chain rule
 
 N036 · Longer chains next.
 > 1 S: chapter title "3 · The chain rule"
 
-N037 · Sometimes a question gives three or four links. That's the chain rule. Think of rings, each holding the next.
+N037 · Whether a question has two links through the dollar or three or four links across several currencies, the arithmetic method behind it is the chain rule. Think of rings, each holding the next.
 > 1 S: a chain of rings [F10]
+
+N037a · The chain rule came up in June twenty twenty-three, December twenty twenty-three, and December twenty twenty-four, including a multi-statement question. Remember what is true about it: it derives an exchange rate indirectly through an intermediary currency, it produces a cross rate, and it is used when a direct quote is absent.
+> 1 C: chip "past exams: Jun 2023 · Dec 2023 · Dec 2024" · 2 S: three true lines "indirect · gives a cross rate · no direct quote"
+
+N037b · The trap in a multi-statement question is claiming the chain rule always requires more than three currencies or three-plus links—that is false, because even a two-link pound-to-dollar-to-rupee cross rate uses the chain rule.
+> 1 B: strike "needs more than three currencies ✗"
 
 N038 · How many rupees for one pound? On another day's rates: one pound is one point one seven euro. One euro is one point zero eight five dollars. One dollar is eighty-five point six zero rupees.
 > 1 S: rings fill: "1 GBP = 1.17 EUR" · "1 EUR = 1.085 USD" · "1 USD = 85.60 INR" (illustrative, a different day's rates)
@@ -276,6 +307,87 @@ N046j · Interbank bid eighty-five point six zero, less point zero eight percent
 
 N046k · Fifty-eight thousand, four hundred fifty-eight dollars. Divide by the ask, and you'd ask for fewer dollars. Wrong side: the bank is buying.
 > 1 B: box "USD 58,458.00 debited to the London bank" · 2 C: trap card "÷ 85.62 (ask) → USD 58,397.57 ✗ · ÷ 85.60 (no margin) → USD 58,411.21 ✗" [F14] · 3 N: "check: 58458 × 85.5315 = ₹50,00,000.43 ≈ ₹50 lakh"
+
+N046l · Now let's work through a branch case in today's exam style, where you derive the cross rates yourself before touching the customer's amount.
+> 1 C: case card "today's style · derive the cross rates first"
+
+N046m · Picture an afternoon at your branch. A garment exporter in Ludhiana brings in an export remittance of eighty thousand pounds. At the same desk, a machine-parts importer needs to remit fifteen lakh yen to Tokyo.
+> 1 S: Ludhiana exporter "£80,000 in" · Tokyo importer "¥15,00,000 out"
+
+N046n · Your dealing room screen shows three interbank quotes: dollar-rupee eighty-three point two four zero zero, eighty-three point two six zero zero; pound-dollar one point two six seven zero, one point two six eight zero; and dollar-yen one hundred fifty-four point four zero, one hundred fifty-four point six zero. The bank charges an exchange margin of point one zero percent on both deals.
+> 1 S: screen "USD/INR 83.2400 / 83.2600 · GBP/USD 1.2670 / 1.2680 · USD/JPY 154.40 / 154.60 · margin 0.10%"
+
+N046o · Step one. Find the interbank pound-rupee buying rate, rounded to four decimal places. Keep all digits unrounded while multiplying.
+> 1 S: Q1 "GBP/INR bid?" · H: 12 s
+
+N046p · The dollar sits on opposite sides in pound-dollar and dollar-rupee, so multiply bid with bid. Key one point two six seven zero, times, eighty-three point two four zero zero, equals. Your calculator shows one hundred five point four six five zero eight. Rounded to four decimals, that is one hundred five point four six five one.
+> 1 S: keys "1.2670 × 83.2400 = 105.46508" → "105.4651"
+
+N046q · Step two. Apply the point one zero percent buying margin to get the customer T-T buying rate, and find the exact rupee amount credited to the Ludhiana exporter for eighty thousand pounds.
+> 1 S: Q2 "TT buying? ₹ for £80,000?" · H: 15 s
+
+N046r · On a buying deal, the bank deducts its margin. Key one hundred five point four six five one, minus, point one zero, percent, equals—or times point nine nine nine, equals. That gives one hundred five point three five nine six three four nine, which rounds to one hundred five point three five nine six. Now key one hundred five point three five nine six, times, eighty thousand, equals: eighty-four lakh, twenty-eight thousand, seven hundred sixty-eight rupees.
+> 1 S: "105.4651 × 0.999 = 105.3596" → "× 80000 = ₹84,28,768"
+
+N046s · Step three. Now for the Tokyo importer who needs fifteen lakh yen. First find the interbank yen-rupee selling rate per hundred yen to four decimals, then add the point one zero percent selling margin, and calculate the rupee amount debited.
+> 1 S: Q3 "JPY/INR selling per 100? ₹ for ¥15 lakh?" · H: 18 s
+
+N046t · The dollar is on the left in both dollar-rupee and dollar-yen, so divide and cross the sides. For the selling rate, put the higher dollar-rupee ask on top and the lower dollar-yen bid below. Key eighty-three point two six, divided by, one fifty-four point four, times, one hundred, equals. That gives fifty-three point nine two four eight seven, which rounds to fifty-three point nine two four nine per hundred yen.
+> 1 S: keys "83.26 ÷ 154.40 × 100 = 53.9249" · 2 B: "ask on top, bid below"
+
+N046u · Now add the selling margin. Key fifty-three point nine two four nine, plus, point one zero, percent, equals—or times one point zero zero one, equals. That gives fifty-three point nine seven eight eight two, which rounds to fifty-three point nine seven eight eight. Fifteen lakh yen is fifteen thousand hundreds. Key fifteen thousand, times, fifty-three point nine seven eight eight, equals: eight lakh, nine thousand, six hundred eighty-two rupees.
+> 1 S: "53.9249 × 1.001 = 53.9788" → "× 15000 = ₹8,09,682"
+
+N201 · Eight past-exam questions on cross rates now, in the forms recent papers use.
+> 1 C: card "past-exam round · 8 questions"
+
+N202 · Question one, concept check. When no direct quote is available between two currencies, what is the arithmetic method used to work out their exchange rate through a third intermediary currency called?
+> 1 S: Q1 "method through a third currency?" · H: 4 s
+
+N203 · The chain rule—and the exchange rate it produces is called a cross rate.
+> 1 S: answer "chain rule → cross rate"
+
+N204 · Question two, statements. One: the chain rule finds a rate through a third currency. Two: it can be used even when a direct quote is available. Three: two links through the dollar are enough for it. Which are correct?
+> 1 S: Q2 statements 1–3 · H: 6 s
+
+N205 · One and three. Statement two is the trap: the chain rule is for when there's no direct quote.
+> 1 S: answer "1 ✓ 2 ✗ 3 ✓"
+
+N206 · Question three, NOT question. Which of the following statements is NOT correct? A: in an indirect quote, the bank buys high and sells low. B: when the dollar sits on opposite sides, you multiply bid with bid and ask with ask. C: when the dollar is the base in both quotes, you divide bid by bid to get the cross bid. D: a valid cross bid must always be lower than the cross ask.
+> 1 S: Q3 options A–D, NOT boxed · H: 6 s
+
+N207 · Option C is NOT correct. When the dollar is the base in both quotes, you cross the sides and divide the rupee bid by the foreign ask so the cross bid comes out smallest.
+> 1 S: answer "C ✗: cross the sides"
+
+N208 · Question four, no options—type to four decimal places. Dollar-rupee is eighty-two point five four four five, eighty-two point six zero two five. Pound-dollar is one point two two one two, one point two four one three. What is the pound-rupee bid rate?
+> 1 S: Q4 "82.5445 / 82.6025 · 1.2212 / 1.2413 → GBP/INR bid?" · H: 12 s
+
+N209 · One hundred point eight zero three three. Multiply one point two two one two by eighty-two point five four four five without rounding early—that gives one hundred point eight zero three three four three four, which rounds to one hundred point eight zero three three.
+> 1 S: "1.2212 × 82.5445 = 100.8033"
+
+N210 · Question five, spot the trap. Dollar-rupee is eighty-four point one zero zero zero, eighty-four point two zero zero zero. Pound-dollar is one point two five zero zero, one point two five two zero. One student gets one hundred five point two five zero zero for the pound-rupee bid, and another gets one hundred five point one two five zero. Which one is right, and why?
+> 1 S: Q5 "105.2500 or 105.1250?" · H: 10 s
+
+N211 · One hundred five point one two five zero is right—that is bid times bid, one point two five times eighty-four point one zero. One hundred five point two five zero zero is the bid-times-ask trap.
+> 1 S: answer "105.1250 ✓ bid × bid · 105.2500 ✗ bid × ask"
+
+N212 · Question six, branch deal. A customer sells one lakh pounds to your branch. Pound-dollar is one point two six five zero, one point two six seven zero, and dollar-rupee is eighty-three point two zero, eighty-three point three zero. Ignore margin. What cross rate applies, and how many rupees does the customer receive?
+> 1 S: Q6 "£1,00,000 sold · 1.2650 / 1.2670 · 83.20 / 83.30" · H: 12 s
+
+N213 · The bank is buying pounds, so use the bid cross rate: one point two six five times eighty-three point two zero equals one hundred five point two four eight zero. Times one lakh pounds gives one crore, five lakh, twenty-four thousand, eight hundred rupees.
+> 1 S: "1.265 × 83.20 = 105.2480" → "₹1,05,24,800"
+
+N214 · Question seven, mini-case. An importer needs ten lakh yen. Dollar-rupee is eighty-four point zero zero, eighty-four point one zero, and dollar-yen is one fifty point zero zero, one fifty point two zero. Ignore margin. What yen-rupee selling rate per hundred yen applies, and how many rupees are debited?
+> 1 S: Q7 "¥10 lakh · 84.00 / 84.10 · 150.00 / 150.20" · H: 15 s
+
+N215 · Divide dollar-rupee ask by dollar-yen bid and multiply by a hundred: eighty-four point one zero divided by one fifty equals point five six zero six six seven, times a hundred equals fifty-six point zero six six seven per hundred yen. Ten lakh yen is ten thousand hundreds, so five lakh, sixty thousand, six hundred sixty-seven rupees.
+> 1 S: "84.10 ÷ 150 × 100 = 56.0667" → "₹5,60,667"
+
+N216 · Question eight, last one, no options. Pound-dollar is one point two eight zero zero, one point two eight two zero, and dollar-rupee is eighty-three point zero zero, eighty-three point one zero. What is the pound-rupee bid cross rate?
+> 1 S: Q8 "1.2800 / 1.2820 · 83.00 / 83.10 → bid?" · H: 10 s
+
+N217 · One hundred six point two four zero zero. Dollar is on opposite sides, so multiply bid with bid: one point two eight times eighty-three equals one hundred six point two four.
+> 1 S: answer "106.2400"
 
 ## Close
 

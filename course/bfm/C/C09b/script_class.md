@@ -1,5 +1,6 @@
 # C09b · "The rulebook on the desk: RBI's derivative rules and 2026 changes" · CLASS EDITION (script c4, with cue sheet)
 * Status: **c4 locked (13 Dec 2026, batch 8)**: strict Gemini listen-and-adjust 7/7 → 9/9 (`gemini_edits_batch8.md`), every edit checked (MIBOR = Mumbai Interbank Outright Rate; recall lines varied); content review `course/bfm/_batches/review_batch8.md` 0 H / 0 M / 1 L fixed. Previous version kept as `script_class_c3.md`. Earlier: **c3 (2026-12-07): reviews c1 (REWORK, fixed in place), c2 (ADOPT WITH FIXES), fixes applied; LOCKED.**
+- **pq8 (2026-12-14) LOCKED: past-question pass, batch 8** (Gemini audit + edits checked by Claude; `course/bfm/_batches/review_pastq8.md` 0 H / 5 M / 11 L fixed).
 * Plan: course/bfm/C/plans_C.md §C09b (v4 split: C6.5 RBI's derivative rules and Indian market developments; v3 additions (1)–(4)). Course order v4: C09 → C09b → D01.
 * Syllabus: C6.5 (Developments in Indian markets and RBI guidelines on risk exposure).
 * Facts: `research/bfm/facts/C6.5_C09b.md`, rows [F1]–[F39] by position. Sums, practice, map: `numericals.md`, `practice.md`, `map_nodes.md`.
@@ -68,6 +69,12 @@ N016 · Section forty-five V of the R-B-I Act: an O-T-C derivative is valid only
 
 N017 · You met the two camps in the futures class: market-makers quote prices and need no underlying; everyone else is a user.
 > 1 N: "Recall: market-maker = quotes prices, no underlying needed · FX: AD Cat-I banks + SPDs as AD Cat-III · Rupee IRD: Scheduled Banks, SPDs, NBFC-UL, EXIM / NABARD / NHB / SIDBI / NaBFID (RIRD 5.1(i)) · everyone else = user" [F2, F3]
+
+N017a · Credit derivatives have their own market-makers: scheduled commercial banks, except small finance, payments, local area and regional rural banks; standalone primary dealers; upper and middle layer N-B-F-Cs, housing finance companies included; and EXIM Bank, NABARD, N-H-B, SIDBI and NaBFID. Regulators like R-B-I or S-E-B-I never make markets.
+> 1 N: "CD market-makers: SCBs (not SFB / PB / LAB / RRB) · SPDs · NBFC-UL / ML incl. HFCs · EXIM, NABARD, NHB, SIDBI, NaBFID · regulators ✗" [F40]
+
+N017b · December twenty twenty-three asked exactly this, again and again: who can be a market-maker in credit derivatives? The answer wanted was NABARD. A commercial bank qualifies too; a regulator never does.
+> 1 C: card "Dec 2023 (many shifts): CD market-maker? → NABARD ✓ · commercial bank also ✓ · RBI / SEBI ✗" [F40]
 
 N020 · Every user then goes into one of two buckets, retail or non-retail, using the thresholds you just recalled.
 > 1 N: "Users → Retail vs Non-retail · non-retail also: AIFIs, NBFCs, insurers, pension funds, MFs, AIFs, non-resident non-individuals (RMIBD 2.1(ii))" [F4]
@@ -157,6 +164,9 @@ N049 · FEDAI — the Foreign Exchange Dealers' Association of India — set up 
 
 N050 · FIMMDA — the Fixed Income Money Market and Derivatives Association of India — for bonds, money markets and derivatives, came forty years later, in nineteen ninety-eight. Not fifty-eight.
 > 1 C: trap card "FEDAI = 1958 · FIMMDA = 1998 (4 May), not 1958" [F19]
+
+N050a · A favourite trap swaps the years: FEDAI is nineteen fifty-eight, FIMMDA nineteen ninety-eight.
+> 1 C: trap card "FEDAI 1958 · FIMMDA 1998" [F18, F19]
 
 N051 · FIMMDA sets market conventions for bonds and rupee derivatives, and accredits brokers in those markets.
 > 1 N: "FIMMDA (1998): bond / money market / derivatives association · conventions, broker accreditation" [F19]
@@ -265,6 +275,12 @@ N083 · Banks also keep it on hedges of their own balance sheet where they buy f
 N084 · F-E-R-R earns no interest, sits on top of C-R-R, doesn't count as high-quality liquid assets, and is reported daily.
 > 1 N: "0 % interest · over and above CRR (same current account) · not HQLA · daily CIMS report by 5 PM" [F33]
 
+N084a · It sits in the bank's current account with R-B-I from the next working day until a day after the contract ends, and is reported to R-B-I by five in the evening.
+> 1 N: "FERR: RBI current a/c · T+1 → a day after termination · reported daily by 5 PM" [F33]
+
+N084b · A user's hedges on the capital account stay outside it, and so do the outflows that come from them, such as interest on a foreign loan or a dividend.
+> 1 N: "Outside FERR: a user's capital-account hedges + their outflows (ECB interest, dividends)" [F32]
+
 N085 · And an exporter selling dollars is outside it altogether: the user has to be buying foreign currency.
 > 1 C: trap card "Exporter SELLING USD = no FERR · the user must BUY FC" [F32]
 
@@ -291,6 +307,27 @@ N092 · Your turn: an importer buys four million dollars at eighty-five fifty fo
 
 N093 · Thirty-four crore twenty lakh notional, so the reserve is six crore eighty-four lakh rupees.
 > 1 N: "4000000 × 85.5 = 342000000 × 20 % = 68400000 → ₹6,84,00,000 ✓"
+
+N093a · Now one blotter in today's style: sort first, then calculate. On fifteen December twenty twenty-six, South Bank's forex desk books four dollar forwards, all at eighty-six fifty.
+> 1 S: blotter "15 Dec 2026 · South Bank · 4 USD forwards @ 86.50" [F30]
+
+N093b · Deal A: a large manufacturer, not a small enterprise, buys one point eight million dollars for raw-material imports. Deal B: a registered micro and small enterprise buys two point four million for a machine import.
+> 1 N: "A: large importer buys $1.8 m · B: MSE buys $2.4 m" [F30, F32]
+
+N093c · Deal C: a software exporter sells three point five million against its receipts. Deal D: South Bank itself buys one point two million to hedge its own foreign-currency borrowing.
+> 1 N: "C: exporter sells $3.5 m · D: South Bank own hedge buys $1.2 m" [F31, F32]
+
+N093d · Step one: which deals carry the reserve, and on how many dollars?
+> 1 N: "Which deals? how many $?" · H: 10 s
+
+N093e · A and D, three million dollars. A is a buyer of dollars, booked after the third of December, so any size counts. B is a small enterprise, exempt. C sells dollars, outside it. D is the bank's own balance-sheet hedge, which carries it. The capital-account exclusion is for users, not for the bank's own hedges.
+> 1 N: "A + D = $3 m ✓ · B MSE exempt · C sells $ · D: bank's own hedge carries FERR (user exclusion ≠ own hedge)" [F30, F31, F32]
+
+N093f · Step two: the reserve?
+> 1 N: "Reserve?" · H: 8 s
+
+N093g · Three million times eighty-six fifty is twenty-five crore ninety-five lakh. Twenty per cent of that: five crore nineteen lakh rupees, kept from the next working day.
+> 1 N: "3 m × 86.50 = ₹25.95 cr × 20% = ₹5.19 cr ✓" [F30]
 
 N094 · The new rules, tested. Two quick questions.
 > 1 C: pause-check card "Ch 3 Check (2 Qs)"
@@ -332,6 +369,36 @@ N105 · Three: on thirty-one December twenty twenty-six, is the Unique Transacti
 
 N106 · Not yet. It starts on one January twenty twenty-seven, while the Legal Entity Identifier is already live.
 > 1 N: "✓ Coming 1 Jan 2027 (LEI live)" [F25, F26]
+
+N106a · Rulebook drill: five questions in the shapes the examiner likes. Question one: among R-B-I, S-E-B-I, a regulator of insurance, and NABARD, who may be a market-maker in credit derivatives?
+> 1 S: board "Past-exam forms" · 2 N: "CD market-maker? RBI · SEBI · IRDAI · NABARD" · H: 5 s [F40]
+
+N106b · NABARD. Regulators do not make markets.
+> 1 N: "NABARD ✓"
+
+N106c · Question two, two statements. One: a non-retail user may choose to be treated as retail. Two: a nine-month plain-vanilla dollar forward needs a full suitability check. Which is correct?
+> 1 N: "1 non-retail may opt to retail · 2 9-month vanilla forward needs suitability check" · H: 6 s [F5, F11]
+
+N106d · Only one. Plain-vanilla forwards and European options up to thirteen months are exempt from that check.
+> 1 N: "Only 1 ✓ · vanilla ≤ 13 months exempt" [F11]
+
+N106e · Question three, an except question. All of these are outside the reserve except one: an exporter selling dollars forward, a hedge of interest on a foreign loan, a small enterprise's import, and a large company buying one million dollars for an import on twenty December.
+> 1 N: "FERR except: exporter sells · ECB interest hedge · MSE import · large co. buys $1 m (20 Dec)" · H: 6 s [F32]
+
+N106f · The large company's import hedge. After the third of December, every size counts.
+> 1 N: "Large co. import ✓ (any size after 3 Dec)" [F30]
+
+N106g · Question four, type the answer. On eighteen December, a large importer buys two point two million dollars forward at eighty-five. The reserve, in crore?
+> 1 N: "$2.2 m @ 85 · reserve in ₹ cr?" · H: 10 s [F30]
+
+N106h · Three point seven four crore. Two point two million times eighty-five is eighteen crore seventy lakh; twenty per cent of it.
+> 1 N: "2.2 m × 85 = ₹18.70 cr × 20% = ₹3.74 cr ✓"
+
+N106i · Question five, three statements. One: under the I-S-D-A master agreement, the Schedule overrides a trade's Confirmation. Two: FIMMDA was set up in nineteen fifty-eight. Three: F-B-I-L publishes the dollar-rupee reference rate. Which is correct?
+> 1 N: "1 Schedule beats Confirmation · 2 FIMMDA 1958 · 3 FBIL publishes USD-INR rate" · H: 6 s [F17, F19]
+
+N106j · Only three. The Confirmation wins for its own trade, and nineteen fifty-eight is FEDAI.
+> 1 N: "Only 3 ✓" [F17, F18]
 
 N107 · Two new nodes joined the map in this class. Which two? Say them before I fill them in.
 > 1 M: blank branch on the Module C map · H: 4 s

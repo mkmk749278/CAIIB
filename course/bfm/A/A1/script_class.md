@@ -1,5 +1,6 @@
 # A01 · "Which side of the counter?" · CLASS EDITION (script c9.2, with cue sheet)
 
+- **pq1 (2026-12-14) LOCKED: past-question pass, batch 1** (owner: "cover all previous questions… tell traps, how the examiner asks, how it was asked earlier… case studies"): recalls `research/bfm/recalls/bank_mapped.csv` audited by Gemini (`gemini_edits_pastq1.md`), every edit checked by Claude (out-of-lesson additions dropped and their rows remapped, [FACT?] lines verified or dropped, round questions made new), past-exam mentions only for cycles in the rows, a today's-style case and a past-exam round; content review `course/bfm/_batches/review_pastq1.md` ADOPT WITH FIXES, 2 H / 13 M / 14 L, all fixed.
 - **c9.2 (2026-12-12) LOCKED**: content review `review_c9.md` ADOPT WITH FIXES, 0 H / 0 M / 5 L: L1 header refs fixed; L2 sale-contract cancellation asked in the map (N079–N080); L3 A01 N082 joins only A02 c5 (A02 c5 must lock before A01 is voiced); L4 left (optional, as review_c4); L5 "all seven recent exams" to re-check against `items_tagged.csv` at the freeze. Gate: strict Gemini c9 9 / 8 PASS; blind Claude listener on c6–c7 recorded in `listener_A01_c6.md`.
 - **c9.1 (2026-12-12)**: strict Gemini c9 PASS (9 / 8 / 9 / 9, `gemini_listener_c9.md`) polish: "Two quick checks on the ladder" (N044), key-press holds 6 s (N036, N038), "living expenses", "before any import bill arrives" (N053, N071).
 - **c9 (2026-12-12)**: strict Gemini listener c8 (`gemini_listener_c8.md`: 7 / 7, FIX, 3 STOPS): forward-contract rule no longer "study it later" then taught (N061 says the cancelling rule comes in a minute); cancellation states the bank's side first, "the bank had agreed to buy his dollars… undoes its purchase" (N067), importer walked through before any quiz (N067a), a 3 s breather before it (N066); export vs import crystallisation side by side (N070); key-press holds before each answer (N036, N038–N038a, N042–N042a), 5 s to note margins (N035); bill-selling base check moved to the start of chapter 3 as spaced recall (N049–N049a; N046–N047a trimmed); fresh quiz items (N017 medical, N053 son's living costs, N072 late proceeds after crystallisation); "eighty-five thirty" (N073). Old copy `script_class_c8.md`.
@@ -121,6 +122,9 @@ N024 · The lower one, eighty-five forty. That is called the bid, the price at w
 N025 · The gap between them is called the spread. Here, just two paise.
 > 1 B: a bracket between the two numbers, label "spread 0.02" [F7]
 
+N025a · In an exam sum, the spread is just the ask minus the bid, nothing more. A short case on a direct quote and its spread has come up in past exams, in June twenty twenty-three, so keep this simple subtraction ready.
+> 1 S: "85.42 − 85.40 = 0.02 → spread 2 paise" · 2 C: chip "past exams: Jun 2023"
+
 N026 · Your counter is different: it's the merchant market, a bank dealing with its customer. Here the bank adds its own margin. Its selling rates go up from the ask, and its buying rates come down from the bid. Picture a ladder with the market rate in the middle: selling rungs above it, buying rungs below it.
 > 1 S: the ladder draws: middle rung "interbank 85.40 / 85.42"; arrows up "selling", down "buying" [F10]
 
@@ -180,6 +184,9 @@ N042 · So take the full T-T selling figure you wrote down, eighty-five point fi
 
 N042a · Eighty-five point six three three seven. If you got eighty-five point five four eight one, you added it to the ask. And if an exam question names a different base, simply follow the question.
 > 1 B: box "bill selling 85.6337" · 2 N: "85.5481? → margin put on the ask ✗"
+
+N042b · Sums like this one, an ask rate with a margin and then the rupee total, have come up in past exams; one June twenty twenty-six paper had about eight forex sums. So the order you just used, T-T selling first and the bill margin on top, is worth real marks.
+> 1 C: exam card "ask + margin → ₹ total · ~8 such sums, Jun 2026"
 
 N043 · Now look. These four numbers are exactly the board the father and the exporter saw on Monday morning.
 > 1 S: the four boxes slide onto the board; they match · Music bed in
@@ -301,6 +308,75 @@ N076a · Bill buying. On our board, eighty-five point two seven one nine. How ma
 
 N076b · Thirty-four lakh, ten thousand, eight hundred seventy-six rupees, before the interest for the waiting days.
 > 1 S: "40,000 × 85.2719 = ₹34,10,876.00 (before transit interest)"
+
+N076c · Now one full case in today's exam style. The paper gives you the screen and the margins, and you build every middle rate yourself. Calculators out.
+> 1 C: case card "today's style · build every middle rate"
+
+N076d · An importer comes to retire his import bill for twenty-five thousand US dollars. He has no forward contract. The interbank screen shows eighty-four point six zero, eighty-four point six four. Your bank's margins: T-T selling, point one five percent. Bill selling, point two zero percent. T-T buying, point zero five percent.
+> 1 S: case "import bill $25,000 · no forward · screen 84.60 / 84.64 · TT sell +0.15% · bill sell +0.20% · TT buy −0.05%"
+
+N076e · Step one. Which side of the counter, and which rung?
+> 1 S: Q1 "side? rung?" · H: 4 s
+
+N076f · Dollars go out, so the bank sells. It's an import bill, so bill selling. And the T-T buying margin? Not needed. The examiner adds it on purpose, to see if you'll use it.
+> 1 S: arrow out → "bank sells · bill selling" · 2 B: strike "TT buy −0.05%: distractor"
+
+N076g · Step two. T-T selling first: the ask, plus point one five percent. Press eighty-four point six four, times one point zero zero one five, equals.
+> 1 S: keys "84.64 × 1.0015 =" · H: 6 s
+
+N076h · Eighty-four point seven six six nine six. Keep the full figure on your display.
+> 1 S: display "84.76696"
+
+N076i · Step three. Now the bill margin on top of that: point two zero percent. Press times one point zero zero two, equals, and round to four decimals.
+> 1 S: keys "× 1.002 =" → round 4 decimals · H: 6 s
+
+N076j · Eighty-four point nine three six five. If you got eighty-four point eight zero nine three, you added the bill margin straight to the ask: that's the option the examiner plants.
+> 1 S: answer "84.9365 ✓" · 2 B: strike "84.8093 = ask + bill margin ✗"
+
+N076k · Step four. How many rupees for twenty-five thousand dollars? Press two five zero zero zero, times eighty-four point nine three six five, equals.
+> 1 S: keys "25000 × 84.9365 =" · H: 6 s
+
+N076l · Twenty-one lakh, twenty-three thousand, four hundred twelve rupees and fifty paise. Each step fed the next. That's how today's cases are built.
+> 1 S: answer "₹21,23,412.50"
+
+N076m · Now six past-exam questions on the ladder, asked the way recent papers ask them. Answer in the pause, before I do.
+> 1 C: card "past-exam round · 6 questions"
+
+N076n · One, watch the word NOT. Which of these is NOT correct? A: an export bill sent on collection is converted at T-T buying, once the dollars reach the Nostro. B: an unpaid import bill under a letter of credit is crystallised without flipping sides. C: FEDAI fixes the margin banks must charge. D: a booked forward contract beats the board rate.
+> 1 S: Q1 four options A–D, "NOT" boxed · H: 6 s
+
+N076o · C. FEDAI says which rate applies to which deal. Each bank sets its own margin.
+> 1 S: answer "C ✗ · FEDAI: which rate · bank: margin"
+
+N076p · Two, a statement check. Statement one: T-T rates sit closer to the market than bill rates. Statement two: bill buying is the lowest rate on the board. Statement three: in the exam, bill selling is the ask plus the bill margin. Which are correct?
+> 1 S: Q2 statements 1–3 · H: 6 s
+
+N076q · One and two. Statement three is the trap: bill selling is built on T-T selling, not on the ask.
+> 1 S: answer "1 ✓ 2 ✓ 3 ✗ (built on TT selling)"
+
+N076r · Three. An exporter booked a forward contract to sell his dollars to the bank. On the due date, he cancels it. At which rate does the bank undo the deal?
+> 1 S: Q3 "exporter's forward cancelled on due date → ?" · H: 4 s
+
+N076s · T-T selling. The bank had agreed to buy, so it undoes the purchase by selling, on the T-T rung.
+> 1 S: answer "TT selling: undo a purchase"
+
+N076t · Four, typed answer, no options. The interbank screen shows eighty-four point six zero, eighty-four point six four, and the T-T buying margin is point zero five percent. A customer receives a remittance of ten thousand dollars. How many rupees does he get?
+> 1 S: Q4 "84.60 / 84.64 · TT buy −0.05% · $10,000 in → ₹?" · H: 8 s
+
+N076u · Eight lakh, forty-five thousand, five hundred seventy-seven rupees. Eighty-four point six zero, times point nine nine nine five, gives eighty-four point five five seven seven; then times ten thousand.
+> 1 S: keys "84.60 × 0.9995 = 84.5577 × 10000" → "₹8,45,577"
+
+N076v · Five. A bank negotiates an exporter's bill today, and the dollars will reach its Nostro weeks later. Which rate?
+> 1 S: Q5 "bill negotiated today, $ later → ?" · H: 4 s
+
+N076w · Bill buying. The bank pays now and waits for the money.
+> 1 S: answer "bill buying"
+
+N076x · Six. The bill selling margin is point two zero percent. What do you multiply the T-T selling rate by?
+> 1 S: Q6 "bill margin 0.20% → multiply TT selling by ?" · H: 4 s
+
+N076y · One point zero zero two. Adding a percentage is multiplying by one plus that percentage.
+> 1 S: answer "× 1.002"
 
 N077 · Now build the whole map yourself. Say each answer before I show it. Step one. What do you ask first, at any counter?
 > 1 M: map branch "Rates" (12 o'clock), node 1 empty · H: 5 s

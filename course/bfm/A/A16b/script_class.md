@@ -1,5 +1,6 @@
 # A16b · "Owning abroad, lending home, and the travel counter" · CLASS EDITION (script c5, with cue sheet)
 
+- **pq3 (2026-12-14) LOCKED: past-question pass, batch 3** (Gemini audit + edits checked by Claude; `course/bfm/_batches/review_pastq3.md` 0 H / 11 M / 11 L fixed).
 - **Status**: **c5 locked (2026-12-12, batch 4)**: strict Gemini listen-and-adjust 8/8 → 9/9 (`gemini_edits_batch4.md`), every edit checked; content review `course/bfm/_batches/review_batch4.md` 0 H / 0 M / 0 L, ADOPT. Previous version kept as `script_class_c4.md`. Earlier: **c4 locked**, 2026-12-02: IIBF-book check (`research/bfm/depth/book_check_A2.md`): trap '60 days ✗ · 90 days ✓' for ODI proceeds (S4); the cash 'below ₹50,000' trap was already there (S5); cue sheet only, spoken lines and voice page unchanged. **c3**, 2026-11-22: re-review c2 ADOPT WITH FIXES (0 H, 1 M, 8 L); the Medium and Lows applied (ack at
   the end of `review_c2.md`); the re-review said no further review is needed after the M1 fix. c2, 2026-11-22: every Medium of the three c1 reviews fixed (expert 3, examiner 3, beginner 9) and the
   main Lows applied (`review_ack_c1.md`); for re-review. c1, 2026-11-22. Standard style (`course/spec/lesson_spec.md`): one
@@ -136,8 +137,20 @@ N025 · The Government. Now, what can Mrs Lakshmi own abroad under L-R-S? Guess 
 N026 · Four. An account with a bank abroad. Property abroad. Investments abroad. And a loan to a relative who lives abroad.
 > 1 S: the jar grows four drawers "account · property · investment · loan to NRI relative" [F13] · 2 B: box "four"
 
+N026a · Why are all four capital account? Because each one creates or changes something she owns, or is owed, outside India. That is FEMA's test.
+> 1 C: card "capital account (FEMA s. 2(e)): changes assets or liabilities outside India · all four uses do"
+
 N027 · All four share her one jar of two lakh fifty thousand dollars. And no bank credit for any of them.
 > 1 C: card "capital uses: inside USD 250,000 · no bank credit" [F13; A16 F28]
+
+N027a · Compare the current side. Medical treatment and studies can go above two lakh fifty thousand dollars on an estimate, emigration on what the country prescribes. A capital use like O-D-I never can.
+> 1 S: two columns "current: medical / studies on an estimate · emigration: what the country prescribes" | "capital (ODI etc.): never above USD 250,000"
+
+N027b · July twenty twenty-four asked both: is buying a foreign company's shares capital account, and can a bank lend for it?
+> 1 C: past-exam tag "Jul 2024 · foreign shares · bank loan"
+
+N027c · The trap options: a bank loan for investment abroad, or the old joint-venture wording where the twenty twenty-two rules say O-D-I.
+> 1 C: trap card "bank loan for investment abroad ✗ · old 'JV / WOS' wording → ODI (2022 rules)" [F16]
 
 N028 · Investments come in two kinds. Portfolio: a few shares of a listed U-S company. That's Overseas Portfolio Investment, O-P-I.
 > 1 C: card "OPI = Overseas Portfolio Investment: listed shares, fund units" [F16]
@@ -213,8 +226,14 @@ N046 · One year. Now a puzzle. She sends money through two banks. How does the 
 N047 · Daily reporting. Every bank uploads each L-R-S remittance to R-B-I by close of the next working day. Nothing that day? A nil report.
 > 1 S: a daily ledger goes up a pipe to one central book · 2 C: card "LRS daily return to RBI: each remittance · by close of the next working day · nil report on a day with none" [F35]
 
+N047a · The return goes on R-B-I's reporting system, C-I-M-S. And from the first of January twenty twenty-six, Category-two dealers and money changers file it directly too, so each of them can see a customer's PAN-wise total before the next remittance.
+> 1 C: card "LRS daily return (R010) on CIMS · from 1 Jan 2026: AD Cat-II and money changers file directly · PAN-wise total visible" [F35, F36]
+
+N047b · Old answers to know. The monthly L-R-S return ended in September twenty twenty-four. July twenty twenty-four recalls answer X-B-R-L, an older reporting format, for the platform. Today it is the daily return on C-I-M-S.
+> 1 C: trap card "monthly LRS return: ended Sep 2024 ✗ · 'XBRL' (old recalls) ✗ · today: daily on CIMS ✓" [F35, F38] · 2 C: past-exam tag "Jul 2024"
+
 N048 · Why daily? The limit is per person across all banks. Only one central record, by PAN, keeps the jar honest.
-> 1 C: card "why: one USD 250,000 per person, all sources in India → central PAN-wise record" [F37] · 2 B: underline "across all banks" · 3 C: card "from 1 Jan 2026: AD Cat-II and money changers file directly; see her PAN-wise total" [F36] · 4 N: "monthly LRS return dropped from the Sep 2024 report" [F35, F38] (cards only: N049 voice cut, c3)
+> 1 C: card "why: one USD 250,000 per person, all sources in India → central PAN-wise record" [F37] · 2 B: underline "across all banks"
 
 N050 · Now, money outside L-R-S. Karthik's father goes to a conference in Boston, and his employer pays. Whose jar?
 > 1 S: a conference badge "Boston · paid by employer" · H: 3 s
@@ -263,8 +282,11 @@ N061 · Up to three thousand dollars in notes per trip. The rest on a forex card
 N062 · Three exceptions. Iraq or Libya: up to five thousand. Iran, Russia and the former Soviet states, the C-I-S: the whole amount, in notes.
 > 1 C: card "Iraq, Libya: USD 5,000 · Iran, Russia, CIS: full amount" [F51] · 2 B: circle "5,000"
 
-N063 · And Haj or Umrah pilgrims: the cash limit the Haj Committee of India sets.
+N063 · And Haj or Umrah pilgrims: either the full entitlement in cash, or up to the cash limit the Haj Committee of India sets.
 > 1 C: card "Haj / Umrah: full entitlement, or the Haj Committee's cash limit" [F51]
+
+N063a · These limits are asked often: Iraq, Libya and Haj in December twenty twenty-four, Russia in July twenty twenty-four.
+> 1 C: past-exam tag "Dec 2024 · Iraq, Libya, Haj · Jul 2024 · Russia" [F51]
 
 N064 · How can he pay? Cash only below fifty thousand rupees for the whole trip. Fifty thousand or more: cheque, transfer, draft or card.
 > 1 C: card "cash: below ₹50,000 per trip · ₹50,000 or more: cheque, transfer, DD, own card" [F52]
@@ -302,6 +324,9 @@ N072 · The other six hundred he must surrender, that is, sell to a bank or mone
 N073 · Older books say ninety days for notes. Today that's only for firms and companies. For an individual: one hundred and eighty.
 > 1 C: trap card "'notes: 90 days' ✗ for individuals · resident individual: 180 days ✓" [F56]
 
+N073a · June twenty twenty-six asked this one hundred and eighty days again. Watch two things: add the notes and traveller's cheques together before you take off the two thousand, and ignore the old ninety days among the options.
+> 1 C: past-exam tag "Jun 2026 · 180 days" · 2 B: write "notes + TCs − 2,000 = surrender" [F54, F55, F56]
+
 N074 · Notes and cash, tested. One. Notes for a trip to Dubai: at most?
 > 1 S: card "Dubai: notes?" · H: 3 s
 
@@ -328,8 +353,77 @@ N080 · Up to three times the sum. Two. Idle money in her GIFT City account: bac
 N081 · One hundred and eighty days, unless reinvested. Three. Notes for a trip to Libya?
 > 1 N: "180 days ✓" · H: 6 s
 
-N082 · Up to five thousand dollars. Now say the four parts back to me from memory. First: FEMA sections.
-> 1 N: "USD 5,000 ✓" · 2 M: branch "People who send money" (A16 nodes filled); new nodes "FEMA sections · capital uses · reporting and beyond LRS · travel forex" empty (amber) · H: 4 s
+N082 · Up to five thousand dollars.
+> 1 N: "USD 5,000 ✓"
+
+N078a · Now a full branch case, built the way today's paper builds it.
+> 1 S: case board "South Bank forex counter · Oct 2026"
+
+N078b · October twenty twenty-six, South Bank's forex counter. Mr Rajesh, a resident, sent eighty-five thousand dollars in May for his daughter's university fees. In July he lent his N-R-I brother thirty-four lakh rupees, when the dollar was eighty-five rupees.
+> 1 B: write "May: USD 85,000 fees · Jul: ₹34 lakh loan to NRI brother @ ₹85"
+
+N078c · Today he wants to put seventy thousand dollars into an unlisted software company in Singapore, and buy six thousand five hundred dollars for a business trip to Baghdad, Iraq, as much as possible in notes.
+> 1 B: write "today: USD 70,000 ODI (Singapore, unlisted) · USD 6,500 Baghdad trip"
+
+N078d · Step one. After both new deals, how much of his jar is left?
+> 1 N: "Step 1: jar left?" · H: 10 s
+
+N078e · First the loan in dollars: thirty-four lakh divided by eighty-five, forty thousand. Used so far: eighty-five thousand plus forty thousand, one lakh twenty-five thousand. Add seventy thousand and six thousand five hundred: two lakh one thousand five hundred. Left: forty-eight thousand five hundred dollars.
+> 1 S: keys "3400000 ÷ 85 = 40000 · 85000 + 40000 + 70000 + 6500 = 201500 · 250000 − 201500 = 48500" · 2 N: "USD 48,500 ✓" [F27, F13]
+
+N078f · The Singapore stake is O-D-I in an operating, non-financial company: fine from his own money, with a U-I-N before the remittance, and no bank credit.
+> 1 C: card "ODI: operating, non-financial · own funds · UIN first · no bank credit" [F21]
+
+N078g · Step two. Of the six thousand five hundred for Baghdad, how much can you give in notes? And can he pay you in cash for any part of it?
+> 1 N: "Step 2: notes for Iraq? any cash?" · H: 8 s
+
+N078h · Iraq allows five thousand in notes, so one thousand five hundred goes on a forex card or traveller's cheques. The whole trip's forex is six thousand five hundred times eighty-five, five lakh fifty-two thousand five hundred rupees: fifty thousand or more for one journey, so no cash at all, not even for a part. A cheque, transfer, draft or his own card.
+> 1 S: keys "6500 × 85 = 552500" · 2 N: "notes USD 5,000 + 1,500 card / TCs · ≥ ₹50,000 per journey → no cash, no splitting ✓" [F51, F52]
+
+N078i · Step three. He comes back with two thousand nine hundred dollars in notes, four hundred and fifty in traveller's cheques, and twenty in coins. What must he surrender, and how do you pay him when he sells it?
+> 1 N: "Step 3: back with notes 2,900 · TCs 450 · coins 20" · H: 8 s
+
+N078j · Notes plus cheques: three thousand three hundred and fifty. He keeps two thousand and all the coins, and surrenders one thousand three hundred and fifty within one hundred and eighty days.
+> 1 S: keys "2900 + 450 = 3350 − 2000 = 1350" · 2 N: "surrender USD 1,350 in 180 days ✓" [F54, F55]
+
+N078k · And when a resident sells forex back, rupee cash is allowed only up to one thousand dollars a transaction. One thousand three hundred and fifty is more, so pay by account-payee cheque, draft or transfer.
+> 1 C: card "resident selling forex back: rupee cash up to USD 1,000 a transaction · above: cheque, DD, transfer" [F57]
+
+N082a · Before we rebuild the map, a past-exam round of five.
+> 1 S: past-exam round board "five questions"
+
+N082b · One, a direct fact. A resident lends his N-R-I sister five lakh rupees under L-R-S. What interest may he charge, and what is the shortest maturity?
+> 1 N: "Q1 · rupee loan to NRI relative: interest? maturity?" · H: 5 s
+
+N082c · None: it must be interest-free, for at least one year, paid into her N-R-O account.
+> 1 N: "interest-free · minimum 1 year · NRO ✓" [F27]
+
+N082d · Two, a statement check. One: buying a foreign company's shares is capital account. Two: a resident can take a bank loan for O-D-I under L-R-S. Three: medical treatment abroad can go above two lakh fifty thousand dollars on a hospital estimate. Which hold true?
+> 1 N: "Q2 · statements 1, 2, 3" · H: 6 s
+
+N082e · One and three. No bank credit for capital uses.
+> 1 N: "1 and 3 ✓"
+
+N082f · Three, a NOT question. Which traveller is NOT held to three thousand dollars in notes: a tourist to London, a visitor to Tokyo, a consultant flying to Moscow, or a family going to Singapore?
+> 1 N: "Q3 · NOT held to USD 3,000?" · H: 5 s
+
+N082g · The consultant to Moscow. Russia, Iran and the C-I-S states may get the whole amount in notes.
+> 1 N: "Moscow ✓"
+
+N082h · Four. A pilgrim going for Haj: how much foreign currency may he carry in cash?
+> 1 N: "Q4 · Haj cash?" · H: 5 s
+
+N082i · Either the full entitlement in cash, or up to the cash limit the Haj Committee of India sets.
+> 1 N: "full entitlement or Haj Committee limit ✓"
+
+N082j · Five. Where and how often do banks report L-R-S deals today: monthly on X-B-R-L, monthly on C-I-M-S, or daily on C-I-M-S?
+> 1 N: "Q5 · where, how often?" · H: 5 s
+
+N082k · Daily on C-I-M-S, by the close of the next working day, with a nil report if none.
+> 1 N: "daily on CIMS ✓"
+
+N082l · Now say the four parts back to me from memory. First: FEMA sections.
+> 1 M: branch "People who send money" (A16 nodes filled); new nodes "FEMA sections · capital uses · reporting and beyond LRS · travel forex" empty (amber) · H: 4 s
 
 N083 · Four bans, six permits, ten-five declares, ten-six catches misuse, eleven fines banks, thirteen fines anyone, fifteen settles. Second: capital uses.
 > 1 M: node "FEMA sections" fills · H: 4 s

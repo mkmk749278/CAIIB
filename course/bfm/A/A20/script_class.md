@@ -1,5 +1,6 @@
 # A20 · "IFSC, GIFT City, IBUs, IFSCA" · CLASS EDITION (script c4, with cue sheet)
 * Status: **c4 locked (2026-12-13, batch 5)**: strict Gemini listen-and-adjust 7/8 → 9/9 (`gemini_edits_batch5.md`), every edit checked; content review `course/bfm/_batches/review_batch5.md` 0 H / 0 M / 4 L, fixed (N015 'No.', new goodbye). Previous version kept as `script_class_c3.md`. Earlier: **c3 LOCKED (2026-12-06)**: review c1 (ADOPT WITH FIXES, 3 H, 8 M, 8 L) → c2 author pass → re-review c2 (ADOPT WITH FIXES, 0 H, 2 M, 5 L) → c3 applies all seven word for word; the reviewer cleared c3 to lock without another round. Finance Act 2026 s. 147(2) (20 of 25): re-check the enacted text at the freeze. Voice page: `voice_page_class.html` (2 parts: 8,753 · 2,706 chars) https://claude.ai/artifact/M4Vibwf9qALKo6RaT2d3ji
+- **pq5 (2026-12-14) LOCKED: past-question pass, batch 5** (Gemini audit + edits checked by Claude; `course/bfm/_batches/review_pastq5.md` 0 H / 7 M / 12 L fixed).
 * Plan: course/bfm/A/plans_A.md §A20 (all 9 v3 depth additions covered). Course order v4: A19c → A20 → A21.
 * Syllabus: A9.1 (Scope of IFSC in India), A9.2 (Opportunities at GIFT City), A9.3 (Guidelines for setting up IBUs), A9.4 (Role of IFSCA), A9.5 (Regulatory framework), A9.6 (Permissible activities at IBUs), A9.7 (Relaxations for FPI entities at GIFT City).
 * Facts: `research/bfm/facts/A9.1-A9.6_A20.md`, rows cited as [F1]–[F42]. Sums: `numericals.md` (two ways each). Practice: `practice.md`.
@@ -32,8 +33,8 @@ N004 · And from three classes back: under twenty twenty-six E-C-B rules, what i
 N005 · Three years, with one to three years allowed for manufacturing borrowers under conditions.
 > 1 N: "ECB standard MAM = 3 years ✓" [F42]
 
-N006 · Today's topic appeared in five of seven exam cycles with fifteen recalls, including capital and regulator traps.
-> 1 C: Importance Map badge "5/7 cycles · 15 recalls"
+N006 · Today's topic has come up in almost every exam cycle since June twenty twenty-three, most often as who licenses an I-B-U, its minimum capital, and what it may not do.
+> 1 C: Importance Map badge "almost every cycle since Jun 2023 · licence, capital, ring-fence"
 
 N007 · Today we cover I-F-S-C scope, GIFT City, I-F-S-C-A, I-B-U rules, and F-P-I relaxations.
 > 1 S: four-step path "1. IFSC & GIFT · 2. IFSCA · 3. IBUs · 4. FPIs & Updates"
@@ -137,6 +138,12 @@ N036 · That ended in twenty twenty. Today one unified regulator governs I-F-S-C
 N037 · Set up on twenty-seven April twenty twenty under the I-F-S-C-A Act, twenty nineteen, it sits at GIFT City, Gandhinagar.
 > 1 N: "IFSCA: est. 27 Apr 2020 (IFSCA Act 2019, s. 4) · HQ: GIFT City, Gandhinagar" [F13]
 
+N037a · Keep two Acts apart, because options mix them. An I-F-S-C itself is approved under section eighteen of the S-E-Z Act, two thousand five; the regulator, I-F-S-C-A, was created by the I-F-S-C-A Act, twenty nineteen.
+> 1 C: trap card 'IFSC: SEZ Act 2005 s. 18 · IFSCA: IFSCA Act 2019' [F1, F13]
+
+N037b · December twenty twenty-six even asked how the Authority is made up: nine members, a chairperson, one each from R-B-I, S-E-B-I, I-R-D-A-I and P-F-R-D-A, two from the Finance Ministry and two more. The chairperson and the members who are not ex-officio serve three years.
+> 1 N: 'Asked Dec 2026: 9 members (Chair + RBI, SEBI, IRDAI, PFRDA + 2 Finance Ministry + 2 more) · 3-year term' [F13a]
+
 N038 · Watch four badges merge into one: I-F-S-C-A took over the powers of R-B-I, S-E-B-I, and the insurance and pension regulators, I-R-D-A-I and P-F-R-D-A, from October twenty twenty.
 > 1 S: four badges (RBI, SEBI, IRDAI, PFRDA) merging into one IFSCA badge · 2 N: "Replaced RBI, SEBI, IRDAI, PFRDA inside IFSC (1 Oct 2020)" [F14] · G: glow "four"
 
@@ -145,6 +152,9 @@ N039 · In November twenty twenty, I-F-S-C-A's Banking Regulations superseded R-
 
 N040 · So I-F-S-C-A—not R-B-I—licenses I-B-Us and approves I-B-U derivatives. One desk, one rulebook, no regulatory ping-pong.
 > 1 C: trap card "Older books: RBI regulates IBUs ✗ · Right: IFSCA regulates IBUs & derivatives" [F15, F34]
+
+N040a · Who licenses an I-B-U came up in June twenty twenty-three, December twenty twenty-four and December twenty twenty-six. The older papers asked it in one line; the newer ones hide "prior R-B-I permission" inside a set of statements, so read each one.
+> 1 N: 'Asked: Jun 2023, Dec 2024, Dec 2026' · 2 C: trap card '"prior RBI permission" ✗ (old 2015 circular)'
 
 N041 · An I-B-U follows I-F-S-C-A's Banking Handbook plus its parent's home-regulator norms, unless I-F-S-C-A specifies otherwise.
 > 1 N: "Framework: IFSCA Banking Handbook + Home Regulator norms" [F16]
@@ -191,23 +201,38 @@ N053 · Both: I-F-S-C-A norms plus its home regulator's directions unless I-F-S-
 N054 · Now let us set up Deccan Bank's I-B-U. Indian banks, excluding co-operative banks, and foreign banks apply via S-W-I-T, the Single Window I-T System.
 > 1 N: "Eligible: Indian banks (no co-op) & Foreign banks via SWIT" [F21] · 2 M: node "IBU"
 
+N054a · So public and private sector Indian banks that deal in foreign exchange can both apply, and so can foreign banks; only co-operative banks are left out. A statement saying private banks cannot open an I-B-U is false.
+> 1 N: 'Eligible: public + private AD banks, foreign banks · co-operative banks ✗' [F21]
+
+N054b · And keep the name straight: I-B-U means I-F-S-C Banking Unit, not "International Business Unit", as one recalled paper put it.
+> 1 C: trap card 'IBU = IFSC Banking Unit (not International Business Unit)' [F22]
+
 N055 · Since July twenty twenty-three, a bank may open an I-B-U branch or an I-B-C — I-F-S-C Banking Company — subsidiary.
 > 1 N: "IBU = branch · IBC = subsidiary (added Jul 2023)" [F22]
 
 N056 · Write this down: minimum regulatory capital is twenty million dollars for an I-B-U at parent level, and fifty million for an I-B-C.
 > 1 N: "Min capital: IBU = USD 20M (parent level) · IBC = USD 50M" [F24] · B: box "USD 20M"
 
+N056a · That twenty million dollar figure is the single most asked point here: July twenty twenty-four, December twenty twenty-four, and several shifts in June twenty twenty-six.
+> 1 N: 'Most asked: USD 20M (Jul 2024, Dec 2024, Jun 2026)' [F24]
+
 N057 · Note that the old one-I-B-U-per-bank limit was omitted in July twenty twenty-three.
 > 1 N: "Old 'one IBU per bank' cap omitted Jul 2023" [F23]
+
+N057a · Some recall answers still pick "only one I-B-U per I-F-S-C". That was the old rule, before July twenty twenty-three; don't fall for it.
+> 1 C: trap card '"only one IBU per IFSC" = old rule, omitted 6 Jul 2023' [F23]
 
 N058 · The parent bank must submit a home-regulator No Objection Letter and a Letter of Comfort promising liquidity support.
 > 1 N: "Required: Home Regulator NOC + Parent Letter of Comfort" [F25]
 
+N058a · So the licence comes from I-F-S-C-A; R-B-I, as the home regulator of an Indian bank, gives only the No Objection Letter. A statement asking for "prior R-B-I permission" reflects the old twenty fifteen circular.
+> 1 N: 'Licence: IFSCA · RBI: home-regulator NOC only' [F15, F25]
+
 N059 · An I-B-U's non-individual liabilities are exempt from C-R-R and S-L-R.
-> 1 N: "IBU non-individual liabilities: NO CRR, NO SLR" [F26]
+> 1 N: "IBU non-individual liabilities: NO CRR, NO SLR" [F26, F32]
 
 N060 · By contrast, an I-B-C subsidiary must maintain statutory reserves under the Banking Regulation Act and R-B-I Act.
-> 1 N: "IBC subsidiary: BR Act / RBI Act reserves apply" [F26]
+> 1 N: "IBC subsidiary: BR Act / RBI Act reserves apply" [F26, F32]
 
 N061 · For individual deposits, an I-B-U maintains a daily Retail Deposit Reserve Ratio, or R-D-R-R, at three percent of previous-day balances.
 > 1 N: "RDRR = 3% daily on individual deposits (prev. working day)" [F27] · G: glow "3%"
@@ -254,6 +279,9 @@ N073 · An I-B-U keeps a separate Nostro account and one Special Non-Resident Ru
 
 N074 · It cannot enter Indian domestic call, notice, term money, domestic forex, or Indian payment systems.
 > 1 N: "CANNOT: domestic call/money/forex markets or Indian payment systems" [F32]
+
+N074a · The December twenty twenty-three paper used this as the wrong statement in a "which is incorrect" question, hidden next to true points like the C-R-R and S-L-R exemption.
+> 1 N: 'Asked Dec 2023: the incorrect statement · next to true CRR/SLR exemption' [F32]
 
 N075 · Permitted business includes E-C-Bs, trade finance, factoring, forfaiting, aircraft leasing, A-D-R escrow, derivatives, and underwriting overseas rupee bonds.
 > 1 N: "CAN: ECB, trade finance, factoring/forfaiting, leasing, ADR/GDR escrow, derivatives, rupee bond underwriting" [F33, F34]
@@ -335,6 +363,60 @@ N098 · Mixed check: can an A-D Category-One bank with an I-B-U offer a speculat
 
 N099 · No. Since October twenty twenty-six, R-B-I allows rupee N-D-D-Cs to non-residents only for hedging.
 > 1 N: "No — hedging only since 12 Oct 2026 ✓" [F41]
+
+N099a · Before the round, one branch file in today's style. Deccan Bank's I-B-U closed yesterday with eighteen million dollars of corporate term deposits, seven million of inter-bank borrowings, eight point four million of N-R-I individual deposits, and three point six million of resident individuals' L-R-S deposits.
+> 1 S: case card 'Deccan Bank IBU · corporate TD 18M · interbank 7M · NRI individuals 8.4M · resident LRS 3.6M (illustrative)'
+
+N099b · Step one: which deposits attract the three per cent R-D-R-R, and how much must it hold today?
+> 1 S: 'Step 1 · RDRR today?' · H: 10 s
+
+N099c · Only deposits from individuals. Eight point four plus three point six is twelve million dollars; twelve times three per cent is zero point three six million, three hundred sixty thousand dollars.
+> 1 S: keys '8.4 + 3.6 = 12 · 12 × 3 % = 0.36' · 2 N: 'RDRR USD 360,000 (individuals only)' [F27]
+
+N099d · Step two: it now holds two hundred ninety-five thousand dollars in eligible foreign-currency Nostro balances and investment-grade sovereign bills. What must the treasury add before close?
+> 1 S: 'Step 2 · holds 295,000 · top-up?' · H: 8 s
+
+N099e · Three hundred sixty thousand minus two hundred ninety-five thousand: sixty-five thousand dollars.
+> 1 S: keys '360000 − 295000 = 65000' · 2 N: 'Add USD 65,000' [F27]
+
+N099f · Step three: Deccan Bank wants to turn this I-B-U into an I-F-S-C Banking Company subsidiary. If twenty-four million dollars of capital is allocated today, how much more must it bring, and what changes on reserves?
+> 1 S: 'Step 3 · IBU → IBC · capital 24M today?' · H: 10 s
+
+N099g · An I-B-C needs fifty million: fifty minus twenty-four is twenty-six million dollars more. And as a subsidiary it loses the I-B-U's C-R-R and S-L-R exemption: statutory reserves apply under the Banking Regulation Act and the R-B-I Act.
+> 1 S: keys '50 − 24 = 26' · 2 N: 'USD 26M more · IBC: statutory reserves (BR Act, RBI Act)' [F24, F26]
+
+N099h · Step four: an Indian exporting company asks the I-B-U for a savings account. Can it have one?
+> 1 S: 'Step 4 · exporting company wants a savings account?' · H: 6 s
+
+N099i · No. Companies and other entities get current and term deposits only; savings accounts are for individuals.
+> 1 N: 'No: companies = current + term only' [F31]
+
+N099j · Now the past-exam round: four questions in today's forms.
+> 1 S: 'Past-exam round · 4 questions'
+
+N099k · Question one, three statements. One: an I-F-S-C is approved under section eighteen of the S-E-Z Act. Two: private sector Indian banks cannot open an I-B-U. Three: a bank may open only one I-B-U per I-F-S-C. Which are correct?
+> 1 S: Q1 statements '1 SEZ Act s. 18 · 2 private banks barred · 3 one IBU only' · H: 10 s
+
+N099l · Only one. Private banks are eligible, and the one-I-B-U limit went in July twenty twenty-three.
+> 1 N: '1 only ✓' [F1, F21, F23]
+
+N099m · Question two, the negative form. Which is NOT allowed for an I-B-U: underwriting overseas rupee bonds, an individual's savings account, joining an Indian payment system such as R-T-G-S, or one Special Non-Resident Rupee account for its expenses?
+> 1 S: Q2 'NOT allowed: overseas rupee bonds · individual savings · RTGS membership · SNRR account' · H: 8 s
+
+N099n · Joining R-T-G-S. I-B-Us are kept out of domestic money, forex and payment systems.
+> 1 N: 'Domestic payment systems ✗ (ring-fenced)' [F32]
+
+N099o · Question three: an officer says that for an Indian bank's I-B-U, R-B-I grants the licence, R-B-I stands as lender of last resort, and D-I-C-G-C insures its deposits up to five lakh rupees. How many of the three are right?
+> 1 S: Q3 'RBI licence? RBI LOLR? DICGC cover?' · H: 8 s
+
+N099p · None. I-F-S-C-A grants the licence, there is no lender-of-last-resort support, and deposit cover can never be assumed: it applies only where the D-I-C-G-C Act applies.
+> 1 N: 'None ✓ · IFSCA licence · no LOLR · DICGC only where its Act applies' [F15, F18, F19]
+
+N099q · Question four, three statements. One: an I-F-S-C unit may deduct all its eligible income for twenty consecutive years of its choice out of twenty-five. Two: an I-B-U keeps C-R-R and S-L-R on deposits from companies. Three: eligible foreign-currency trades on I-F-S-C exchanges pay no Securities Transaction Tax. Which are correct?
+> 1 S: Q4 statements '1 tax 20 of 25 yrs · 2 CRR/SLR on company deposits · 3 no STT on IFSC exchanges' · H: 10 s
+
+N099r · One and three. Only individuals' deposits carry a reserve at an I-B-U, the three per cent R-D-R-R.
+> 1 N: '1 and 3 ✓ · reserve only on individuals (RDRR 3%)' [F26, F27]
 
 N100 · Four topics today. Name them to yourself before I say them.
 > 1 M: blank Module A IFSC branch (4 empty slots) · H: 5 s

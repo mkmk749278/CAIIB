@@ -1,5 +1,6 @@
 # A19 · "Borrowing from abroad: ECB, depository receipts, and overseas bonds" · CLASS EDITION (script c3, with cue sheet)
 * Status: **c3 locked (2026-12-12, batch 4)**: strict Gemini listen-and-adjust 7/7 → 9/9 (`gemini_edits_batch4.md`), every edit checked; content review `course/bfm/_batches/review_batch4.md` 0 H / 0 M / 1 L, fixed (N073 recall line); Claude moved Gemini's inline holds into the cues (two-question checks hold 8 s). Previous version kept as `script_class_c2.md`. Earlier: **c2 locked**, 2026-11-24: Gemini draft c1 (skill + Deep Research, gate PASS, 18 primary links), cross-model review by Claude (`review_c1.md`). c1, 2026-11-24.
+- **pq4 (2026-12-14) LOCKED: past-question pass, batch 4** (Gemini audit + edits checked by Claude; `course/bfm/_batches/review_pastq4.md` 0 H / 5 M / 13 L fixed).
 * Plan: course/bfm/A/plans_A.md §A19 (all 10 v3 depth additions covered). Course order v4: A18 → A19 → A19b.
 * Syllabus: A6.1 (ECB: concepts), A6.2 (ECB: other operational concepts), A6.3 (Reporting requirements), A6.4 (Conversion of ECB into equity), A8.5 (Short notes: ECB, ADR/GDR, FCCB; also syllabus C3.2, C3.3, C3.4, C3.6).
 * Facts: A19_fact_sheet, rows cited as [F1]–[F28]. Sums: A19_numericals (verified two ways in Python Decimal). Practice: A19_practice.
@@ -57,6 +58,9 @@ N010 · Old loans with a Loan Registration Number, L-R-N, before sixteen Februar
 N011 · Any non-individual Indian entity formed or registered under a Central or State Act, if its Act permits E-C-B. So Deccan Precision easily qualifies.
 > 1 N: 'Eligible: non-individual under Central/State Act ✓' [F2] · 2 B: tick on Deccan Precision
 
+N011a · Older papers asked this as an "all three" statement: F-D-I-eligible entities, Port Trusts and recognised startups. Today's rule is wider, so treat that old shortlist as history, not a limit.
+> 1 C: trap card 'OLD list: FDI-eligible · Port Trusts · startups → NEW: any Central/State Act entity' [F2, F14]
+
 N012 · Firms under insolvency or restructuring may borrow if their plan permits. Pending FEMA investigations do not bar borrowing once disclosed in Form E-C-B One.
 > 1 N: 'CIRP/restructuring: if plan permits · Investigation: disclose' [F2]
 
@@ -72,8 +76,14 @@ N015 · Third booth: borrowing limit. Write this down: the limit is the higher o
 N016 · Three hundred percent covers total external plus domestic debt on the last audited standalone balance sheet. Financial-sector regulated borrowers are exempt from this cap.
 > 1 N: '300% = external + domestic debt · Regulated FIs exempt' [F5]
 
+N016a · If a question gives a bank's Tier One and Tier Two capital, it is most likely asking the bank's own overseas borrowing limit which the money-market lessons teach: one hundred percent of unimpaired Tier One, or ten million dollars, whichever is higher. Tier Two is only a distractor.
+> 1 C: trap card 'Bank's own overseas borrowing: 100% unimpaired Tier 1 or USD 10M, higher · Tier 2 = distractor' (C01)
+
 N017 · Notice the trap: the old seven-fifty-million per financial year cap and seven-to-one equity ratio are gone. Let's work a limit sum together.
 > 1 C: trap card 'OLD: USD 750M/FY & 7:1 → NEW: Higher of USD 1B or 300% NW' [F5, F14]
+
+N017a · Both caps are old-paper favourites. The borrowing limit was asked in July twenty twenty-four, and an option of seven-fifty-million was still on offer in June twenty twenty-six; the seven-to-one ratio, which applied to loans from a foreign equity holder, came up in July twenty twenty-four. So read every limit question against today's rule.
+> 1 N: 'Asked: limit Jul 2024 · 750M option Jun 2026 · 7:1 foreign equity holder Jul 2024' [F14]
 
 N018 · A manufacturer has audited standalone net worth of four hundred fifty million dollars, and existing domestic loans of two hundred fifty million. Maximum E-C-B?
 > 1 S: sum card 'NW USD 450M · Domestic debt USD 250M (illustrative)' [F25]
@@ -98,6 +108,9 @@ N024 · Fourth booth: Minimum Average Maturity Period, called M-A-M-P. Standard 
 
 N025 · One key exception: manufacturing companies may borrow for one to three years, capped at one hundred fifty million dollars outstanding—replacing the old fifty-million annual cap.
 > 1 N: 'Manufacturing 1–3 yrs ≤ USD 150M outstanding (old: 50M/FY)' [F6, F14] · H: 3 s
+
+N025a · The old maturity table was asked as a case in July twenty twenty-four: five, seven or ten years by purpose, and one year for a manufacturer up to fifty million dollars a year. Those purpose tiers have gone: three years is now the rule for all, with the manufacturing carve-out.
+> 1 C: trap card 'OLD MAMP: 5/7/10 yrs by purpose · 1 yr mfg ≤ 50M/FY → NEW: 3 yrs + mfg 1–3 yrs ≤ 150M' [F6, F14]
 
 N026 · Fifth booth: cost of borrowing. Many think the old fixed all-in-cost ceiling still applies. Wrong: R-B-I removed fixed ceilings for three-year-plus E-C-Bs.
 > 1 S: Toll Booth 5 'Cost & Currency' · 2 C: trap card 'OLD: +500/+450 bps → NEW: Market conditions' [F7, F14]
@@ -125,6 +138,9 @@ N033 · Two at the first booth. One: can a regulated N-B-F-C exceed the three-hu
 
 N034 · One: yes, regulated financial borrowers are exempt. Two: no, R-B-I entities face a blanket guarantee bar. Remember: higher of one billion or three hundred percent.
 > 1 N: '1. Yes (FI exempt) [F5] · 2. No (blanket bar) [F8]' · 2 M: node 'ECB (borrow)' added
+
+N034a · When a question mixes E-C-B with a Letter of Credit, as one did in December twenty twenty-five, ask what the L-C does. A standby L-C that backs the foreign loan is a guarantee, so an Indian bank cannot issue it.
+> 1 N: 'ECB + LC (Dec 2025): SBLC backing the loan = guarantee ✗' [F8]
 
 
 ## Chapter 2 · Reporting, late fees, operations, and conversion
@@ -171,6 +187,9 @@ N046 · That gives twenty thousand rupees. Add seven thousand five hundred fixed
 N047 · Operational rules: rupee proceeds reach the A-D bank by next month-end and park in unencumbered fixed deposits up to one year. Same one-year cap abroad.
 > 1 N: 'Parking: unencumbered FD ≤ 1 yr (INR: next month-end; abroad: no rating floor)' [F9]
 
+N047a · Examiners like this as a scene: E-C-B drawn in June, money needed only in December. Rupee use: bring it to the A-D bank by next month-end and park it in unencumbered fixed deposits. Foreign-currency use: park it abroad in deposits or short debt instruments. Either way, at most one year.
+> 1 S: scene 'Drawn June · needed December' · 2 N: 'INR: AD bank by next month-end → unencumbered FD · FCY: abroad, deposit/short debt · ≤ 1 yr' [F9]
+
 N048 · The old seventy-percent mandatory hedging rule for infrastructure borrowers is gone. Security may cover immovable, movable, financial, or intangible assets with domestic lender N-O-C.
 > 1 N: '70% hedging removed [F9] · Security: assets + NOC; no foreign land acquisition [F12]'
 
@@ -197,6 +216,9 @@ N054 · Seven thousand five hundred rupees. Now look at American and Global Depo
 
 N055 · An Indian company deposits shares with a Domestic Custodian in India; a Foreign Depository issues receipts abroad. Both sponsored and unsponsored D-Rs are permitted.
 > 1 N: 'DR Scheme 2014 · Sponsored & unsponsored · Equity DR = NDI' [F15]
+
+N055a · In plain words, a G-D-R lets an Indian company raise foreign currency, usually dollars or euros, from overseas investors through an international depository bank, without listing its own shares abroad. G-D-R questions came up in June twenty twenty-three and in several June twenty twenty-six shifts.
+> 1 N: 'GDR = FCY from overseas investors via depository · no own listing abroad' [F15] · 2 N: 'Asked: Jun 2023, Jun 2026' 
 
 N056 · The Domestic Custodian files Form D-R-R within thirty days of issue close and monitors two-way fungibility—re-issuing D-Rs within headroom without breaching sectoral caps.
 > 1 N: 'Form DRR: 30 days · Limited two-way fungibility (Headroom)' [F15, F16]
@@ -252,8 +274,71 @@ N071 · Yes, two-way conversion is permitted. Two: who files Form D-R-R, and wit
 N072 · The Domestic Custodian, within thirty days of close. Three: does an Indian company's F-C-C-B count inside the F-D-I sectoral cap before conversion?
 > 1 N: '2. Domestic Custodian, 30 days ✓' [F15] · H: 4 s
 
-N073 · No—outside the sectoral cap until converted into equity. Now say this bridge back to me, lane by lane. First: E-C-B.
-> 1 N: '3. No, outside cap till conversion ✓' [F17] · 2 M: blank branch 'Borrowing from abroad' (4 empty nodes) · H: 4 s
+N073 · No—outside the sectoral cap until converted into equity.
+> 1 N: '3. No, outside cap till conversion ✓' [F17]
+
+N073a · Before the round, one branch case built the way recent papers build them: you derive a figure first, then use it.
+> 1 S: case card 'Branch case · derive, then use'
+
+N073b · Godavari Forgings Limited, an auto-axle maker in Pune, banks with South Bank. Its last audited standalone balance sheet shows paid-up equity of one hundred twenty million dollars, free reserves of one hundred eighty million, and domestic term loans of one hundred forty million. No E-C-B yet.
+> 1 S: case card 'Godavari Forgings · South Bank · equity USD 120M · reserves 180M · domestic loans 140M · ECB nil (illustrative)'
+
+N073c · Step one: find its net worth, then its maximum E-C-B.
+> 1 S: 'Step 1 · Net worth → max ECB?' · H: 12 s
+
+N073d · Net worth: one-two-zero plus one-eight-zero equals three hundred million dollars. Three-zero-zero times three-zero-zero percent equals nine hundred million total debt; minus one-four-zero leaves seven hundred sixty million. The other limb is one billion, so the higher figure, one billion dollars, is the limit.
+> 1 S: keys '120 + 180 = 300 · 300 × 300 % = 900 − 140 = 760' · 2 N: 'Higher of 1,000 and 760 → USD 1,000M' [F5]
+
+N073e · Step two: Godavari wants one hundred twenty million dollars for two years to buy machinery, and asks your branch for a standby L-C in favour of the foreign lender. Does the maturity work, and can you issue the standby?
+> 1 S: 'Step 2 · USD 120M, 2 yrs, machinery + SBLC?' · H: 8 s
+
+N073f · The maturity works: a manufacturer may borrow for one to three years up to one hundred fifty million dollars outstanding, within the Trade Credit cost ceiling. The standby, no: the guarantee bar covers every R-B-I-regulated bank.
+> 1 N: 'Mfg 1–3 yrs ≤ 150M ✓ (Trade Credit ceiling) · SBLC ✗ guarantee bar' [F6, F7, F8]
+
+N073g · Step three: Godavari files a Form E-C-B Two three months late, on a flow of twenty-five crore rupees. What is the Late Submission Fee?
+> 1 S: 'Step 3 · ECB 2 late 3 months · A = ₹25 cr · LSF?' · H: 15 s
+
+N073h · Three months is three divided by twelve, zero point two five of a year. Twenty-five crore times zero point zero two five percent times zero point two five gives fifteen thousand six hundred twenty-five rupees; plus seven thousand five hundred makes twenty-three thousand one hundred twenty-five.
+> 1 S: keys '3 ÷ 12 = 0.25 · 250000000 × 0.025 % × 0.25 = 15625 + 7500 = 23125' [F11]
+
+N073i · And the last trap: the fee is rounded up to the next hundred, never down. So South Bank's advice to Godavari reads twenty-three thousand two hundred rupees.
+> 1 C: trap card 'LSF rounds UP to next ₹100 → ₹23,200' [F11]
+
+N073j · Now the past-exam round: five questions in today's forms.
+> 1 S: 'Past-exam round · 5 questions'
+
+N073k · Question one: an option says "seven hundred fifty million dollars per financial year under the automatic route". For a new E-C-B today, do you pick it?
+> 1 S: Q1 'Option: USD 750M per FY (automatic route) · pick it?' · H: 6 s
+
+N073l · No. That is the pre-twenty-twenty-six cap. Today it is the higher of one billion dollars outstanding or three hundred percent of net worth.
+> 1 N: 'No: old cap · today higher of USD 1B or 300% NW' [F5, F14]
+
+N073m · Question two, three statements on E-C-Bs after sixteen February twenty twenty-six. One: any non-individual Indian entity under a Central or State Act that permits E-C-B is eligible. Two: the lender must be from an F-A-T-F or I-O-S-C-O compliant country. Three: working capital is now a permitted use. Which are correct?
+> 1 S: Q2 statements '1 Central/State Act entity · 2 FATF/IOSCO lender · 3 working capital allowed' · H: 10 s
+
+N073n · One and three. The lender-country rule went with the old framework.
+> 1 N: '1 and 3 ✓' [F2, F3, F8]
+
+N073o · Question three, the negative form: which one is NOT a permitted use of a three-year E-C-B today: working capital, general corporate purposes, capital expenditure, or repaying a domestic rupee loan that has turned N-P-A?
+> 1 S: Q3 'NOT permitted: WC · GCP · capex · repay NPA rupee loan' · H: 8 s
+
+N073p · Repaying the N-P-A rupee loan. Regulation three-A still bars it.
+> 1 N: 'Repay NPA rupee loan ✗ (Reg. 3A)' [F8]
+
+N073q · Question four: a borrower had no drawdown, no repayment and no change in balance in June. Must it file Form E-C-B Two for June?
+> 1 S: Q4 'No flows, no balance change in June · ECB 2?' · H: 6 s
+
+N073r · No. E-C-B Two is event-based now, so there are no nil returns.
+> 1 N: 'No: event-based, no nil returns' [F10]
+
+N073s · Question five, three statements. One: a G-D-R lets an Indian company raise foreign currency abroad without listing its shares there. Two: I-D-Rs are issued in U-S dollars. Three: I-D-Rs are issued by foreign companies through a Domestic Depository in India. Which are true?
+> 1 S: Q5 statements '1 GDR raises FCY abroad · 2 IDR in USD · 3 IDR by foreign co. via Domestic Depository' · H: 8 s
+
+N073t · One and three. I-D-Rs are in rupees only.
+> 1 N: '1 and 3 ✓ · IDR = rupees only' [F15, F18]
+
+N073u · Now say this bridge back to me, lane by lane. First: E-C-B.
+> 1 M: blank branch 'Borrowing from abroad' (4 empty nodes) · H: 4 s
 
 N074 · Higher of one billion or three hundred percent net worth, three-year M-A-M-P, market cost, guarantee bar, seven-day event E-C-B Two. Second: A-D-R, G-D-R, I-D-R.
 > 1 M: node 'ECB (borrow, report, convert)' fills · H: 4 s

@@ -114,8 +114,45 @@ Never a new loose doc.
   (three last edits by Claude: map leaf "econ · pipes · mood", no 1993 give-away in the N140 pause, "a common counter
   trap"). After the owner's OK: the 1080p master (scale 1) on the runners. Never run `visuals_gate.py` after a hand
   edit (it rewrites the tsx from the inbox copy).
+  **Real viewer feedback on r7 (owner, 2026-12-13), r7 ON HOLD, no 1080p master ("first video is most important…
+  they decide our full course based on this"):** (1) **narration**: saying a question "was asked in a past exam" earns
+  trust and attention, so A00c gets such lines too (owner will re-record the changed parts), but only where a recalled
+  question really matches (only 2 of our 453 recalls touch A00 topics); "the exam loves this" / "a common exam trap" only
+  where the importance map backs it. **Collect every recall first**: Gemini (`handoff.py task RECALLS r1`, real URLs
+  only), the owner's phone (Termux script now takes `ytsearchN:<words>`, captions to `BFM/_downloads/recall_captions/`),
+  and Claude (web). (2) **visuals**: "feels generic… they need to look deep to understand letters on screen": the
+  rulebook now has "Readable on a phone" (no text under 40 px, cards 52–64, handwriting ≤ 5 words, ~15 words on
+  screen, the idea fills the page); A00c r8 = that fix by Gemini (local kit copies, kit unchanged), plus deep research
+  on the best explainer visuals → a rulebook rewrite → A00c rebuilt as the pilot, owner judges before any other lesson.
   **Drive token:** on 2026-12-13 the cloud env held only a bare access token (`ya29.…`, ~1 h, no refresh);
   `drive.sh` and `radar.sh` use it while it lives. Owner to paste the full rclone token JSON again (with refresh_token).
+- **NOW (owner, 2026-12-13 night): visuals PAUSED; narration first, then voices, then visuals with a new setup.**
+  "This many times of loop is purely time and usage wastage; need to get visuals finalised in one or two renders; optimise
+  the set-up first." A00c stopped at r13 (Drive `BFM/A00c/renders/r13_720p.mp4`; theme 5 navy and gold + 7 Blueprint
+  locked, `size_check.py` gate, 0 sizes under 48 px, all machine checks clean; layout faults left in
+  `A/A00/visuals_fixlist_r14.md`, r14 cancelled). Order now: (1) **gather all recalls first** ("after having full data
+  then only content covering and finalising narration"): Gemini RECALLS r1 (535 rows), r2 (1,137 rows from 58 Termux
+  caption videos, `research/bfm/recalls/recalls_r2.csv`; spot-check 8 / 12 exact, rest seconds off), r3 (61 more videos,
+  2020–2024 and per module, pending), and **the examiner's pattern** (owner, 2026-12-13: "understand the pattern of the
+  examiner, how the way of asking is changing; tell that to students in narration"): Gemini PATTERN r1
+  (`research/bfm/recalls/task_PATTERN_r1.md`: forms per cycle, option-less questions, case studies, traps, trends, each
+  with link + time mark); it goes into narration in the 00 syllabus video and A00, and per lesson as "the exam now asks
+  this as …" where the evidence backs it; (2) **past-question pass on every lesson** (owner: "cover all previous questions
+  related to that lesson content and check our content really covers them"): map every recall to its lesson, check the
+  script teaches each answer and fix gaps; narration style (owner's choice): "has come up in past exams" lines only at the
+  2–4 most-asked points, plus a short **past-exam round** near the end (recalled questions in our own words, pause,
+  answer); one content review per batch. **Go given (owner, 2026-12-14): "don't cap length, cover all the content; case
+  studies became important; tell the traps, how the examiner may ask, how it was asked earlier, so users pay attention
+  and trust it is not a generic course; cover everything needed for today's level of exams."** Pipeline: Gemini MAP r1
+  puts every bank row under its lesson (`research/bfm/recalls/lessons_catalog.md`; result `bank_mapped.csv`, NO-LESSON =
+  syllabus gap, OUTDATED = trap) → per batch `batch.py push <NAME> <IDs…> --task pastq --pr N` (Gemini audits each
+  recall row COVERED / PARTLY / MISSING / OUTDATED against the spoken lesson, writes edits that fill every gap, 2–4
+  past-exam mentions, examiner-style and trap lines, at least one today's-style case where the topic is numerical, a
+  past-exam round of 6–12 questions; new facts flagged `[FACT?]`) → `batch.py pull` / `apply` (CHECK lines list every
+  `[FACT?]`: verify in the primary text or drop) → cues for new lines → lint → one content review per batch → lock,
+  voice pages rebuilt. **pq batch 1 (A00–A06) LOCKED 2026-12-14** (`review_pastq1.md` 2 H / 13 M / 14 L fixed): MAP r1 done (`bank_mapped.csv`, 2,639 rows; misfit rows remapped with a REMAP note); a third of Gemini's edits dropped as other lessons' topics (rule now in its prompt); line ids starting R or M are other voices (R = Ravi): never use them for teacher lines. **pq2 batch 2 (A08–A12) LOCKED 2026-12-14** (`review_pastq2.md` 0 H / 10 M / 12 L fixed; main faults: inserted trap lines that answered a later question, round questions repeating another lesson's; unsourced claims dropped). **pq3 batch 3 (A13–A16b) LOCKED 2026-12-14** (`review_pastq3.md` 0 H / 11 M / 11 L fixed; again inserted lines and cases answered later quizzes: put a new case just before the round; supplier's credit = credit TO the buyer BY the supplier; the ₹50,000 cash rule is per journey). **pq4 batch 4 (A17–A19c) LOCKED 2026-12-14** (`review_pastq4.md` 0 H / 5 M / 13 L fixed; again round items answered by the case just before them: check every round question against the case and the checks; recall-only claims dropped). **pq5 batch 5 (A20–A22) LOCKED 2026-12-14** (`review_pastq5.md` 0 H / 7 M / 12 L fixed; IFSCA composition F13a and FETERS checked; MTSS lines dropped as untaught); **spoken years swept into words** in 18 scripts (digits read badly); **pq6 batch 6 (C01–C03) LOCKED 2026-12-14** (`review_pastq6.md` 1 H / 5 M / 9 L fixed; the High: commercial banks have set their own call limits since 8 Jun 2023, only SFBs moved on 30 Nov 2026; round questions again repeated the lessons' own checks); **pq7 batch 7 (C04 C04b C05 C06 C07) LOCKED 2026-12-14** (`review_pastq7.md` 0 H / 6 M / 14 L fixed; the aggregate-gap "sum ignoring signs" rule had no source and was dropped; IDRBT "developed RTGS" taught as the recalled answer (IDRBT site); "fully activated" = Oct 2004 (book), began = Mar 2004); **pq8 batch 8 (C07b C08 C08b C09 C09b) LOCKED 2026-12-14** (`review_pastq8.md` 0 H / 5 M / 11 L fixed; C07b's seven HTM exclusions spoken as seven; C09b credit-derivative market-makers per Credit Derivatives Directions 2026 para 4.2.1(i), fact F40; a new case goes just before its round); **pq9 batch 9 (D01 D01b D02 D03 D04) LOCKED 2026-12-14** (`review_pastq9.md` 0 H / 5 M / 13 L fixed; Gemini's risk-pricing, EER-in-D01 and FX-limit lines dropped as other lessons' topics; D01b now teaches the SLS caps (Module B / D05 recall them); the phone worker's notify failed but `batch.py pull` read Drive directly); **pq10 batch 10 (D05 D06 D06b D07 D07b) LOCKED 2026-12-14** (`review_pastq10.md` 1 H / 7 M / 17 L fixed; D06–D07b were unreviewed Gemini drafts, rewritten by Claude as c2 class editions (South Bank story, repo 6.00 %, homework chain D05 → D07b) and reviewed in full; the High: a recalled coaching key (364- vs 182-day T-Bill = basis risk) contradicts RBI RMS 9.3.4 (yield curve risk), so recall keys are leads, not answers; EVA with WACC on all capital needs profit before interest; fact-sheet ids repaired in D06, D06b, D07, D07b). **Module D done: every lesson D01–D07b ready to voice.**; **A07 converted to the class edition and LOCKED with pq5** (`A/A9_incoterms/script_class.md` c1 with cue sheet + past-question pass; old `script.md` kept; content review goes with pastq5); Incoterm codes CIF CIP FOB FAS DAP DAT added to `keep_spelled` (A09, A10, A11b, A12 and the D drafts rebuilt), A20–A22 + A07, C, D; (3) voice pages for all of A, C, D (D05–D07b, A07 included), **then Module B in
+  this session** (owner: B02–B10 unwritten, B11b–B14b unreviewed); (4) owner voices every lesson into Drive; (5) visuals
+  with an optimised setup (layout checks before any render) aiming at one or two renders a lesson.
 - **HANDOFF (2026-12-08, second session; branch `ccr-bbf94300-kg7f3z`). Resume here.**
   - **C07 c11.2 and C07b c8.1 LOCKED (2026-12-08).** Owner's Gemini: C07 c9 6 / 4.5 → c11.1 7 / 6; C07b c5 6 / 5 → c7.1
     6 / 5 ("each fact with its own bucket"). Owner chose exam cards (lesson_spec "Heard, not read"), then "fold C07b, then

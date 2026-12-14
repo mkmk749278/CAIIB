@@ -1,525 +1,423 @@
-# D07b · "RAROC, risk-adjusted performance and EVA: the sums" · CLASS EDITION (script c1, with cue sheet)
-* Status: c1, 2026-11-24 (drafted, linted, and self-checked against teaching_method.md §7, lesson_spec.md, greetings.md, module_D.md §D07b, and D07b_fact_sheet; ready for independent audit).
-* Plan: course/bfm/D/plans_D.md §D07b (v4 split from D07; all 6 v3 additions covered; 5 numericals + homework). Course order v4: D07 → D07b → DR.
-* Syllabus: D6.3 (Economic capital and RAROC — three-step RAROC method, hurdle rate, ROA/ROE vs RAROC, project choice & risk-based loan pricing, two-desk RAPM, CAPM, WACC, EVA, EaR vs RAROC).
-* Facts: D07b_fact_sheet, rows cited as [F1]–[F28]. Sums: D07b_numericals (all 5 script sums + homework + 3 practice sums verified two independent ways in Python Decimal). Practice: D07b_practice. Map nodes: D07b_map_nodes.
-* Rule version (opening card): "RBI Guidance Note on Credit Risk Management (Ch. 9 RAROC Pricing) · RBI Master Direction – Interest Rate on Advances Directions, 2016 (updated 1 Oct 2025) · RBI Commercial Banks – ALM Directions, 2025 (28 Nov 2025) · RBI Commercial Banks – Prudential Norms on Capital Adequacy Directions, 2025 (updated 7 Oct 2026) · BCBS IRB Explanatory Note & Economic Capital Frameworks · BIS & ECB Performance Measurement Papers · Standard Normal Quantiles (NIST) · as at 31 December 2026".
-* Greeting / goodbye (new, verified unused in greetings.md): greeting "Welcome back to the desk, everyone. Keep your basic calculator close, because today we put risk and return on the same scale."; goodbye "That is risk-adjusted return and economic value done. Rest well tonight, and I will meet you in the next class for our full module revision."
-* Story: Officer Meera at the corporate credit desk of Kaveri Commercial Bank (illustrative) compares two ₹50 crore loans, both priced at 10% interest, to see which one actually creates value after risk and capital charges. All bank names, desks, loans, rates, and figures are illustrative.
-* Holds: recall and pause-check questions 3–5 s; one-step sums 8 s; "your turn" numericals 15 s; blank mind map 5 s.
-* Say it right: "RAROC" as "RAY-rok"; "RAPM" as "R-A-P-M"; "EVA" as "E-V-A"; "CAPM" as "CAP-em"; "WACC" as "wak"; "ROA", "ROE", "EaR", "NII", "NOPAT", "PAT"; "EL" and "UL"; "two point three three" for 2.33; "ten point three six percent" for 10.36%; "forty-one point nine four" for 41.94.
-* Not in this video: six profit-planning variables, Indian banking landscape, and portfolio risk aggregation (previous class); Traditional and Duration Gap calculations and MCLR/EBLR reset mechanics (earlier interest-rate risk classes); regulatory CRAR weights and ICAAP document details (Module B).
-* Length: 1855 spoken words across 125 lines + ~2.4 min of holds ≈ 14.8 min at 150 wpm (exact count verified by linter; max 25 words/line; 0 lines > 25 words; 0 exclamation marks; 0 spoken lesson codes).
-* Cue sheet: S scene · N note · G glow · M map · C card · B board mark · H hold. Stable picture: a balance scale with risk-adjusted return on the left pan and economic capital at risk on the right pan (continuing the loss curve from the previous class).
+# D07b · "RAROC, risk-adjusted performance and EVA: the sums" · CLASS EDITION (script c2, with cue sheet)
+* Status: c2, 2026-12-14: rewritten by Claude from the c1 Gemini draft (2026-11-24, never reviewed; kept as `script_class_c1.md`) with the past-question pass (pastq10: Gemini audit + edits checked by Claude). Content review: `course/bfm/_batches/review_pastq10.md`.
+- **pq10 (2026-12-14) LOCKED: past-question pass, batch 10** (Gemini audit + edits checked by Claude; c2 full rewrite of the unreviewed c1 draft, whole script reviewed; `course/bfm/_batches/review_pastq10.md` 1 H / 7 M / 17 L fixed).
+* Plan: course/bfm/D/plans_D.md §D07b (v4 split from D07). Course order v4: D07 → D07b → DR (Module D revision).
+* Syllabus: D6.3 (economic capital and RAROC: the sums), with RAPM, risk-based pricing, CAPM, WACC and EVA.
+* Facts: research/bfm/facts/D6.3_D07b.md, rows [F1]–[F28] (ids repaired at c2). D07's homework and RAROC / RORAC recall cite D07's fact sheet F30, F33.
+* Rule version (opening card): "RBI (Commercial Banks – Interest Rates on Advances) Directions, 2025 (credit risk premium; CAPM for cost of equity, Annex) · RBI (Commercial Banks – Asset Liability Management) Directions, 2025 (earnings at risk) · as at 31 December 2026". Formulas are standard finance (sources in the fact sheet).
+* Greeting / goodbye (new, checked against greetings.md): greeting "Hi, everyone. Capital got allocated last class; today every rupee of it has to earn its keep." goodbye "Return against risk, a fair price, and value after every cost: that completes Module D. The revision puts the whole map in one place."
+* Story: South Bank, Bengaluru (illustrative; continues D05–D07). Sahana, now on the credit desk, has two fifty-crore loan proposals at the same rate; Mr. Venkat compares two treasury desks; the corporate desk's year for the closing case. All names and figures are illustrative.
+* Confusion points (spoon-fed): (a) RAROC: take expected loss off the top, divide by economic capital, never by the loan (N013–N030); (b) same rate, different RAROC, and the price a risky loan needs (N031–N050); (c) equal rupee profit, unequal risk capital; the z-value (N051–N066); (d) EVA in rupees: the cost of capital multiplies capital, not profit; profit can be positive while EVA is negative (N067–N090).
+* Holds: questions at least 3 s; one-step sums 8 s; "your turn" 15 s; map 5 s.
+* Say it right: RAROC said "ra-rock", RORAC "ro-rack", RAPM "R-A-P-M", EVA "E-V-A", CAPM "cap-M", WACC "wack"; short forms hyphenated (P-D, L-G-D, E-L, R-O-A, R-O-E, C-R-A-R, P-A-T); "z" said "zed". Spoken numbers in words; cards keep digits.
+* Not in this video: EL / UL and capital aggregation, RAROC vs RORAC full forms (D07, recalled); MCLR and EBLR spreads (D06); earnings at risk in full (D05).
+* Cue sheet: S scene · N note · G glow · B board mark · M map · C card · H hold. Picture: a RAROC fraction bar (risk-adjusted return over economic capital) against a hurdle line; two desks on scales; an EVA bar (profit minus capital charge).
 
 
 ---
 
 ## Warm-up
 
-N001 · [warmly] Welcome back to the desk, everyone. Keep your basic calculator close, because today we put risk and return on the same scale.
-> 0 C: rule-version card (as at 31 Dec 2026) · 1 S: notebook page; title "RAROC, RAPM and EVA: The Sums"
+N001 · Bengaluru, South Bank's credit desk. Sahana has two loan files open, and both promise exactly the same interest rate.
+> 0 C: rule-version card (Interest Rates on Advances Directions 2025 · ALM Directions 2025 · as at 31 Dec 2026) [F15, F22, F27] · 1 S: credit desk, two files
 
 
-N002 · Put your phone on silent. Let us start with two quick recall questions.
-> 1 S: desk icon + 8-function basic calculator icon
+N001a · [warmly] Last lesson of Module D, everyone. Capital got allocated last class; today every rupee of it has to earn its keep.
+> 1 S: notebook page; title "RAROC, risk-adjusted performance and EVA: the sums"
 
 
-N003 · From last class: which loss is covered by pricing and provisions, and which by capital?
-> 1 S: recall card "Pricing/provisions vs Capital?" · H: 3 s
+N002 · First, the homework. Desk capitals of thirty and forty crore, rho zero point five. Total capital?
+> 1 C: homework card "30 and 40 · rho 0.5 → EC?" · 2 H: 8 s
 
 
-N004 · Expected loss is covered by pricing and provisions, while unexpected loss is absorbed by economic capital.
-> 1 N: "EL → pricing & provisions | UL → capital ✓" [F1, F2]
+N003 · Thirty squared, nine hundred; forty squared, sixteen hundred; two times zero point five times thirty times forty, twelve hundred. Three thousand seven hundred; square root, sixty point eight three crore.
+> 1 C: keys "900 + 1600 + 1200 = 3700 · √ = 60.83" · 2 N: "EC = ₹60.83 cr (₹70 cr if simply added)" (D07 fact sheet F30)
 
 
-N005 · Reach back earlier: what does Earnings at Risk measure over one year?
-> 1 S: recall card "What does EaR measure?" · H: 3 s
+N004 · And one name from last class. RAROC or RORAC: in which is the return adjusted for risk?
+> 1 C: card "Return adjusted: RAROC or RORAC?" · 2 H: 3 s
 
 
-N006 · Earnings at Risk measures the potential loss in Net Interest Income under interest-rate scenarios over one year.
-> 1 N: "EaR = 1-year NII loss under rate shocks ✓" [F27]
+N005 · RAROC, risk-adjusted return on capital: expected loss comes off the return, then it is divided by economic capital. RORAC divides an ordinary return by risk-adjusted capital.
+> 1 N: "RAROC: return adjusted ✓ · RORAC: capital adjusted" (D07 fact sheet F33)
 
 
-N007 · RAROC, RAPM, and EVA appeared across three recent exam cycles and full papers.
-> 1 C: exam-signal badge "Tested across 3 recent cycles & full papers"
+## Opening · Two loans, one rate
 
+N006 · Sahana's files. Two loans of fifty crore each, both at ten per cent, both with the same funding and running cost of seven per cent.
+> 1 N: "Loan A ₹50 cr · Loan B ₹50 cr · both 10 % · cost 7 %" (illustrative)
 
-N008 · Today you will compute RAROC, price a loan for risk, compare two trading desks, and solve CAPM, WACC, and EVA.
-> 1 N: goal bar "RAROC → Pricing → RAPM → CAPM / WACC / EVA"
 
-## Opening Branch Moment
+N007 · Loan A goes to a strong double-A borrower. Loan B goes to a weaker double-B borrower.
+> 1 S: two borrower cards "AA" and "BB"
 
-N009 · Picture Officer Meera at Kaveri Commercial Bank, an illustrative desk, reviewing two ₹50 crore loans.
-> 1 S: credit desk screen (illustrative) showing Loan A (₹50 cr, 10%) and Loan B (₹50 cr, 10%)
 
+N008 · Both seem to earn three per cent over cost. Are they equally good for the bank?
+> 1 C: card "Same 10 %, same 3 % spread → equally good?" · 2 H: 4 s
 
-N010 · Both loans charge 10% interest and carry the same 7% funding and operating cost.
-> 1 N: "Loan A & Loan B: ₹50 cr · Rate 10% · Cost 7%"
 
+N009 · Keep your answer; chapter two settles it with numbers.
+> 1 N: goal bar "RAROC → Pricing for risk → Two desks → EVA"
 
-N011 · Loan A goes to a strong AA borrower, while Loan B goes to a riskier BB borrower.
-> 1 N: "Loan A = AA (low risk) · Loan B = BB (high risk)"
 
+## Chapter 1 · RAROC in three steps
 
-N012 · Some think both earn 3%; others think Loan A earns far more.
-> 1 S: balance scale with "?" over Loan A vs Loan B · H: 3 s
+N010 · Every RAROC follows three steps. One, measure the risk, from the spread of possible losses.
+> 1 S: step 1 "Measure risk" [F4]
 
 
-N013 · Hold your answer. Chapter two will settle Meera's choice.
-> 1 G: highlight balance scale
+N011 · Two, allocate economic capital for that risk, at a confidence level and a horizon, say ninety-nine per cent over one year.
+> 1 S: step 2 "Allocate economic capital (e.g. 99 %, 1 year)" [F4]
 
-## Chapter 1 · The Three-Step RAROC Method, Hurdle Rate, and ROA / ROE
 
-N014 · Every RAROC calculation follows three clear steps.
-> 1 S: three-step ladder on notebook page · 2 M: node "RAROC" [F4]
+N012 · Three, measure performance: the risk-adjusted return divided by that capital.
+> 1 S: step 3 "Measure: return ÷ capital" [F4]
 
 
-N015 · Step one: measure risk via loss distribution or return volatility.
-> 1 N: "Step 1: Measure risk (EL, UL, volatility)" [F4]
+N013 · The formula: revenue, minus costs, minus expected loss, all divided by economic capital.
+> 1 B: box "RAROC = (Revenue − Costs − EL) ÷ Economic capital" [F5]
 
 
-N016 · Step two: allocate economic capital at a confidence level and horizon, like 99% over one year.
-> 1 N: "Step 2: Allocate Economic Capital (confidence & 1-yr horizon)" [F2, F4]
+N014 · Some books write it shorter: expected profit over risk-adjusted capital. Three crore of expected profit on twenty crore of capital is fifteen per cent.
+> 1 N: "Short form: expected profit ÷ risk-adjusted capital · 3 ÷ 20 = 15 %" [F5]
 
 
-N017 · Step three: measure performance by dividing risk-adjusted return by economic capital.
-> 1 N: "Step 3: Measure performance = Return ÷ Economic Capital" [F4, F5]
+N015 · The meaning and formula of RAROC came in June twenty twenty-three.
+> 1 C: past-exam badge "Jun 2023: RAROC meaning and formula"
 
 
-N018 · Write this down: RAROC equals Revenue minus Costs minus Expected Loss, divided by Economic Capital.
-> 1 N: "RAROC = (Revenue − Costs − EL) ÷ Economic Capital" · B: box formula [F5]
+N016 · The hurdle rate is the least return the bank accepts on capital, tied to its cost of equity. Above the hurdle, value is created; below it, value is destroyed.
+> 1 B: hurdle line "RAROC > hurdle → value created · < hurdle → destroyed" [F8, F9]
 
 
-N019 · Many of you ask: why not divide by loan size or check ROE?
-> 1 S: trap card "Loan amount / ROE?" · H: 3 s
+N017 · Sum one. A hundred-crore loan earns eleven point five crore, and costs eight point two crore.
+> 1 N: "Loan ₹100 cr · revenue ₹11.50 cr · costs ₹8.20 cr" (illustrative)
 
 
-N020 · Dividing by loan size treats safe and risky loans alike, ignoring risk capital.
-> 1 C: trap card "Wrong: ÷ Loan amount | Right: ÷ Economic Capital" [F6]
+N018 · P-D, probability of default, one per cent; L-G-D, loss given default, fifty per cent. Economic capital, ten crore. Hurdle, fifteen per cent.
+> 1 N: "PD 1 % · LGD 50 % · EC ₹10 cr · hurdle 15 %"
 
 
-N021 · Traditional ROA divides net income by average total assets, and ROE divides net income by average total equity.
-> 1 N: "ROA = Net Income ÷ Avg Assets | ROE = Net Income ÷ Avg Equity" [F10]
+N019 · Expected loss first. Key in one hundred, times, one, per cent, times, fifty, per cent: zero point five crore.
+> 1 C: keys "100 × 1 % × 50 % = 0.5" [F1]
 
 
-N022 · Neither adjusts for risk; higher leverage inflates ROE while hiding asset and solvency risk.
-> 1 C: comparison card "ROA/ROE (backward, leverage-distorted) vs RAROC (risk-adjusted)" [F11, F12]
+N020 · Eleven point five minus eight point two minus zero point five: two point eight crore.
+> 1 C: keys "11.5 − 8.2 − 0.5 = 2.8" [F5]
 
 
-N023 · The hurdle rate is the minimum acceptable return on capital, anchored to cost of equity.
-> 1 N: "Hurdle rate = minimum acceptable return on capital" [F8]
+N021 · Divide by ten, times one hundred: twenty-eight per cent. Above the fifteen per cent hurdle, so the loan is accepted.
+> 1 C: keys "2.8 ÷ 10 × 100 = 28" · 2 B: box "RAROC 28 % > 15 % → accept" [F5, F9]
 
 
-N024 · RAROC above hurdle creates value; RAROC below hurdle destroys value.
-> 1 N: "RAROC > Hurdle → Accept | RAROC < Hurdle → Reject/Reprice" [F9]
+N022 · Two slips. Leave out expected loss and you get thirty-three per cent. Divide by the loan, not the capital, and you get two point eight.
+> 1 C: trap card "No EL → 33 % ✗ · ÷ loan → 2.8 % ✗ · 28 % ✓" [F6, F7]
 
 
-N025 · Let us work Sum one on the basic calculator.
-> 1 S: calculator panel opens beside notebook
+N023 · Two more. Check crore against lakh before dividing. And ignore planted figures like the bank's C-R-A-R, its capital to risk-weighted assets ratio, or its total assets: RAROC uses the capital allocated to this risk.
+> 1 C: trap card "crore vs lakh · CRAR and total assets are distractors · ÷ allocated EC" [F6]
 
 
-N026 · An illustrative ₹100 crore loan earns ₹11.50 crore, with ₹8.20 crore costs.
-> 1 N: "Sum 1 (illustrative): Loan ₹100 cr · Rev ₹11.50 cr · Cost ₹8.20 cr"
+N024 · Quick check. A bank lifts its R-O-E, return on equity, by cutting equity and borrowing more. Is its risk-adjusted performance better?
+> 1 C: card "ROE up through more leverage → better risk-adjusted performance?" · 2 H: 3 s
 
 
-N027 · PD is 1%, LGD 50%, economic capital ₹10 crore, and hurdle rate 15%.
-> 1 N: "PD 1% · LGD 50% · EC ₹10 cr · Hurdle 15%"
+N025 · No. Leverage lifts R-O-E without charging for the extra risk. RAROC charges for it through capital.
+> 1 N: "No ✓ · leverage inflates ROE · RAROC charges risk via EC" [F11, F12]
 
 
-N028 · Expected loss: 100 × 1 % × 50 % = ₹0.50 crore.
-> 1 N: "EL = 100 × 1% × 50% = ₹0.50 cr" [F1]
+## Chapter 2 · Same rate, different return, and the right price
 
+N026 · Back to Sahana's loans. Revenue, five crore each; cost, three and a half crore each. The hurdle is sixteen per cent.
+> 1 N: "Revenue ₹5 cr · cost ₹3.5 cr · hurdle 16 %" (illustrative)
 
-N029 · Numerator: 11.5 − 8.2 − 0.5 = ₹2.80 crore.
-> 1 N: "Keys: 11.5 − 8.2 − 0.5 = ₹2.80 cr" [F5, F7]
 
+N027 · Loan A: expected loss zero point one crore, economic capital four crore. Loan B: expected loss zero point four, capital eight.
+> 1 N: "A: EL 0.1 · EC 4 | B: EL 0.4 · EC 8"
 
-N030 · Divide by capital: 2.8 ÷ 10 × 100 = 28.00% RAROC.
-> 1 N: "Keys: 2.8 ÷ 10 × 100 = 28.00%" · B: box "28.00%" [F5]
 
+N028 · Loan A. Five minus three point five minus zero point one: one point four. Over four: thirty-five per cent.
+> 1 C: keys "5 − 3.5 − 0.1 = 1.4 · 1.4 ÷ 4 × 100 = 35" [F5]
 
-N031 · Common errors: omitting EL gives 33%; dividing by loan size gives 2.80%.
-> 1 C: error card "Forgot EL → 33% | ÷ Loan → 2.80% (both wrong)" [F6, F7]
 
+N029 · Your turn: Loan B.
+> 1 C: card "Loan B: RAROC?" · 2 H: 15 s
 
-N032 · 28.00% beats the 15% hurdle, so the bank accepts the loan.
-> 1 N: "28.00% > 15.00% → Value created (Accept)" [F9]
 
+N030 · Five minus three point five minus zero point four: one point one. Over eight: thirteen point seven five per cent. Below the sixteen per cent hurdle.
+> 1 C: keys "5 − 3.5 − 0.4 = 1.1 · 1.1 ÷ 8 × 100 = 13.75" · 2 N: "13.75 % < 16 % ✗" [F5, F9]
 
-N033 · Pause now for two quick checks on chapter one.
-> 1 S: pause-check banner (Ch 1)
 
+N031 · So the same ten per cent hides thirty-five against thirteen point seven five. The riskier loan has more expected loss on top and needs more capital below.
+> 1 G: "35 %" vs "13.75 %" · 2 N: "Riskier: EL ↑ (numerator ↓) · EC ↑ (denominator ↑)" [F16]
 
-N034 · First, what sits in the RAROC denominator: total loan size or allocated economic capital?
-> 1 S: Q1 card "RAROC denominator?" · H: 3 s
 
+N032 · Then what rate should Loan B carry? Four parts: funding cost, running cost, expected loss, and a charge for the capital it ties up.
+> 1 B: box "Minimum rate = cost + EL % + (EC % × hurdle)" [F13, F14]
 
-N035 · Allocated economic capital, because RAROC measures return per rupee of capital supporting unexpected loss.
-> 1 N: "Q1: Economic capital ✓" [F5, F6]
 
+N033 · Loan B's capital is eight crore on fifty: sixteen per cent of the loan. Times the sixteen per cent hurdle: two point five six per cent.
+> 1 C: keys "8 ÷ 50 × 100 = 16 · 16 × 16 ÷ 100 = 2.56" [F14]
 
-N036 · Second, a bank boosts ROE by cutting equity and adding debt; does that prove better risk-adjusted performance?
-> 1 S: Q2 card "Higher ROE via leverage = better?" · H: 4 s
 
+N034 · Expected loss is zero point four on fifty: zero point eight per cent. Seven plus zero point eight plus two point five six: ten point three six per cent.
+> 1 C: keys "0.4 ÷ 50 × 100 = 0.8 · 7 + 0.8 + 2.56 = 10.36" · 2 B: box "Minimum rate 10.36 %" [F14]
 
-N037 · No, because ROE is not risk-sensitive and rewards leverage risk without charging for unexpected loss or cost of equity.
-> 1 N: "Q2: No — ROE ignores leverage & risk ✓" [F11]
 
+N035 · At ten per cent, Loan B is underpriced by thirty-six basis points.
+> 1 N: "10.36 − 10.00 = 0.36 % = 36 bps short" [F14]
 
-N038 · One thing to remember from chapter one: always subtract expected loss on top, and divide by economic capital below.
-> 1 G: glow RAROC formula box
 
-## Chapter 2 · Project Choice and Risk-Based Loan Pricing
+N036 · R-B-I's lending-rate rules say the same in their own words: the credit risk premium must reflect the borrower's rating and expected loss.
+> 1 N: "Credit risk premium: from a rating / scoring model · reflects expected loss" [F15]
 
-N039 · Quick recall: what happens when a loan's RAROC falls below the hurdle rate?
-> 1 S: recall card "RAROC < Hurdle → ?" · H: 3 s
 
+## Chapter 3 · Two desks, equal profit
 
-N040 · It destroys shareholder value, so the bank must reject the proposal or reprice it upward.
-> 1 N: "RAROC < Hurdle → Reject or reprice ✓" [F9]
+N037 · Mr. Venkat has two treasury desks. Each made six crore this year. Did they perform equally?
+> 1 S: two desks on a scale, each "₹6 cr" · 2 C: card "Equal profit → equal performance?" · 2 H: 3 s
 
 
-N041 · Back to Meera's two ₹50 crore loans at 10%: ₹5.00 crore revenue, ₹3.50 crore cost.
-> 1 S: two-column table "Loan A (AA) vs Loan B (BB)" (illustrative)
+N038 · Not until we see the risk. Risk-adjusted performance measurement, R-A-P-M, divides profit by the risk capital each desk needs.
+> 1 B: box "RAPM = profit ÷ risk capital × 100" [F17, F19]
 
 
-N042 · The hurdle rate is 16%. Loan A has ₹0.10 crore expected loss and ₹4.00 crore economic capital.
-> 1 N: "Loan A: Rev ₹5.00 · Cost ₹3.50 · EL ₹0.10 · EC ₹4.00 cr"
+N039 · On a trading desk, risk capital is z, the confidence multiplier, times the position, times the volatility of its returns.
+> 1 B: box "Risk capital = z × position × volatility" [F18]
 
 
-N043 · Loan B, the BB borrower, has ₹0.40 crore expected loss and ₹8.00 crore economic capital.
-> 1 N: "Loan B: Rev ₹5.00 · Cost ₹3.50 · EL ₹0.40 · EC ₹8.00 cr"
+N040 · z is one point six four five at ninety-five per cent, and two point three three at ninety-nine. Keep both in memory in case a question gives only the confidence level.
+> 1 C: card "z: 95 % → 1.645 · 99 % → 2.33" [F20]
 
 
-N044 · Compute Loan A first: 5 − 3.5 − 0.1 = ₹1.40 crore risk-adjusted return.
-> 1 N: "Loan A Net: 5 − 3.5 − 0.1 = ₹1.40 cr" [F5]
+N041 · The foreign exchange desk: a two-hundred-crore book, six per cent volatility, ninety-nine per cent confidence.
+> 1 N: "FX desk: ₹200 cr · σ 6 % · z 2.33" (illustrative)
 
 
-N045 · Divide by ₹4 crore economic capital: 1.4 ÷ 4 × 100 = 35.00% RAROC, well above the 16% hurdle.
-> 1 N: "Loan A RAROC: 1.4 ÷ 4 × 100 = 35.00% > 16% ✓" [F9, F16]
+N042 · Two hundred, times, six, per cent: twelve crore. Times two point three three: twenty-seven point nine six crore of risk capital.
+> 1 C: keys "200 × 6 % = 12 · 12 × 2.33 = 27.96" [F18]
 
 
-N046 · Now try Loan B with me: 5 − 3.5 − 0.4 = ₹1.10 crore.
-> 1 N: "Loan B Net: 5 − 3.5 − 0.4 = ₹1.10 cr" · H: 5 s
+N043 · Six over twenty-seven point nine six, times one hundred: twenty-one point four six per cent.
+> 1 C: keys "6 ÷ 27.96 × 100 = 21.46" · 2 N: "FX RAPM 21.46 %" [F19]
 
 
-N047 · Divide by ₹8 crore economic capital: press 1.1 ÷ 8 × 100 = to get 13.75%.
-> 1 N: "Keys: 1.1 ÷ 8 × 100 = 13.75%" · B: circle "13.75%" [F5, F16]
+N044 · Your turn: the bond desk. One hundred fifty crore, twelve per cent volatility, the same six crore profit, the same confidence.
+> 1 C: card "Bond desk: ₹150 cr · σ 12 % · ₹6 cr · z 2.33 → RAPM?" · 2 H: 15 s
 
 
-N048 · Remember my opening question? Both charged 10%, yet Loan A earns 35.00% and Loan B earns 13.75%.
-> 1 C: answer card "Loan A: 35.00% (Accept) | Loan B: 13.75% < 16% (Reject)" [F16]
+N045 · One hundred fifty times twelve per cent: eighteen. Times two point three three: forty-one point nine four. Six over that: fourteen point three one per cent.
+> 1 C: keys "150 × 12 % = 18 · 18 × 2.33 = 41.94 · 6 ÷ 41.94 × 100 = 14.31" [F18, F19]
 
 
-N049 · Many think 10% on Loan B works because it covers 7% cost and 0.80% EL.
-> 1 S: trap card "Cost 7% + EL 0.8% = 7.8% < 10% → safe?" · H: 3 s
+N046 · Skip z and the bond desk shows thirty-three point three three per cent, two point three three times too high.
+> 1 C: trap card "No z → 33.33 % ✗ · 14.31 % ✓" [F18]
 
 
-N050 · That misses the capital charge. Pricing that ignores expected loss and the capital charge underprices risk and erodes capital.
-> 1 N: "Break-even Rate = Cost + EL + (EC % × Hurdle)" [F13, F14]
+N047 · Same rupee profit, but the foreign exchange desk earned more per rupee of risk capital.
+> 1 G: "21.46 % vs 14.31 %" [F17]
 
 
-N051 · Under RBI's Interest Rate on Advances Directions, the credit risk premium must reflect rating, expected losses, and collateral.
-> 1 N: "RBI: Credit risk premium reflects rating, EL & collateral" [F15]
+N048 · Quick check. A desk's volatility doubles; profit and position stay the same. Its R-A-P-M?
+> 1 C: card "Volatility × 2 → RAPM?" · 2 H: 3 s
 
 
-N052 · Let us price Loan B for the 16% hurdle. Its economic capital is 16% of ₹50 crore.
-> 1 N: "Loan B EC% = 8 ÷ 50 = 16% | Hurdle = 16%"
+N049 · Halves. Risk capital doubles below the line.
+> 1 N: "RAPM ÷ 2 ✓" [F19]
 
 
-N053 · Capital charge: 16 × 16 ÷ 100 = 2.56%.
-> 1 N: "Capital Charge = 16% × 16% = 2.56%" [F14]
+## Chapter 4 · EVA: value after every cost
 
+N050 · RAROC is a per cent. Economic value added, E-V-A, is a rupee figure: profit after tax, minus capital times the cost of capital.
+> 1 B: box "EVA = PAT − (capital × cost of capital)" [F24]
 
-N054 · Add 7.00 + 0.80 + 2.56 = 10.36% minimum rate.
-> 1 N: "Min Rate = 7.00 + 0.80 + 2.56 = 10.36%" · B: box "10.36%" [F14]
 
+N051 · The cost of capital multiplies the capital, never the profit. Profit sixty crore, capital twenty, cost ten per cent: E-V-A is sixty minus two, fifty-eight.
+> 1 C: keys "20 × 10 % = 2 · 60 − 2 = 58" · 2 C: trap card "10 % of profit → 54 ✗ · 10 % of capital → 58 ✓" [F24, F25]
 
-N055 · At 10%, Loan B was underpriced by 36 basis points. That is risk-based loan pricing in action.
-> 1 N: "10.36% − 10.00% = 36 bps underpricing" [F13, F14]
 
+N052 · Short E-V-A numericals came in July twenty twenty-four and again in December twenty twenty-six.
+> 1 C: past-exam badge "Jul 2024 · Dec 2026: EVA numericals"
 
-N056 · Pause now for two quick checks on chapter two.
-> 1 S: pause-check banner (Ch 2)
 
+N053 · Where does the cost of capital come from? Two quick refreshers. The cost of equity, by C-A-P-M, the capital asset pricing model.
+> 1 C: names-first card "CAPM: cost of equity" [F21]
 
-N057 · First, what four components make up a loan's minimum risk-based interest rate?
-> 1 S: Q1 card "4 blocks of break-even rate?" · H: 4 s
 
+N054 · Cost of equity is the risk-free rate, plus beta times the market return minus the risk-free rate.
+> 1 B: box "Ke = Rf + β × (Rm − Rf)" [F21]
 
-N058 · Funding cost, operating cost, expected loss, and the capital charge equal to economic capital percentage times the hurdle rate.
-> 1 N: "Q1: Funding + Operating + EL + Capital Charge ✓" [F13, F14]
 
+N055 · R-B-I's lending-rate directions themselves name C-A-P-M as a way for a bank to set its cost of equity.
+> 1 N: "Interest Rates on Advances Directions, Annex: CAPM for cost of equity" [F22]
 
-N059 · Second, under RBI's external benchmark rules, when may a bank raise an existing borrower's credit risk premium?
-> 1 S: Q2 card "When can credit risk premium change?" · H: 3 s
 
+N056 · Then the weighted average cost of capital, W-A-C-C, blends equity and debt, with debt after tax: debt interest saves tax, equity returns do not.
+> 1 B: box "WACC = We × Ke + Wd × Kd × (1 − t)" [F23]
 
-N060 · Only when the borrower's credit assessment undergoes a substantial change, as agreed in the loan contract.
-> 1 N: "Q2: Only on substantial credit-assessment change ✓" [F15]
 
+N057 · A bank with one thousand crore of capital. Risk-free seven per cent, market thirteen, beta one point two five.
+> 1 N: "Capital ₹1,000 cr · Rf 7 % · Rm 13 % · β 1.25" (illustrative)
 
-N061 · One thing to remember from chapter two: identical interest rates hide very different RAROCs once expected loss and capital enter.
-> 1 G: glow "10.36%" box
 
-## Chapter 3 · Two Desks, Equal Profit, Different Volatility: RAPM
+N058 · Thirteen minus seven: six. Times one point two five: seven point five. Plus seven: cost of equity fourteen point five per cent.
+> 1 C: keys "13 − 7 = 6 × 1.25 = 7.5 + 7 = 14.5" [F21]
 
-N062 · Quick recall from chapter two: if two loans earn equal spread, why does the riskier loan show lower RAROC?
-> 1 S: recall card "Why lower RAROC for riskier loan?" · H: 3 s
 
+N059 · Equity forty per cent, debt sixty, debt cost eight per cent before tax, tax twenty-five per cent. Eight times zero point seven five: six per cent after tax.
+> 1 C: keys "8 × 0.75 = 6" [F23]
 
-N063 · Because it carries higher expected loss in the numerator and demands more economic capital in the denominator.
-> 1 N: "Higher EL ↓ numerator · Higher EC ↑ denominator ✓" [F16]
 
+N060 · Zero point four times fourteen point five: five point eight. Zero point six times six: three point six. W-A-C-C: nine point four per cent.
+> 1 C: keys "0.4 × 14.5 = 5.8 · 0.6 × 6 = 3.6 · 5.8 + 3.6 = 9.4" · 2 B: box "WACC 9.40 %" [F23]
 
-N064 · Now onto the treasury floor. Risk-Adjusted Performance Measurement, or RAPM, compares desks with different risk profiles.
-> 1 S: treasury floor with FX Desk & Bond Desk · 2 M: node "RAPM" [F17]
 
+N061 · Your turn. Operating profit after tax, before interest, eighty-five crore on that thousand crore. E-V-A?
+> 1 C: card "NOPAT ₹85 cr · capital ₹1,000 cr · WACC 9.4 % → EVA?" · 2 H: 15 s
 
-N065 · Suppose both desks report ₹6 crore profit. Many assume both performed equally.
-> 1 C: trap card "Equal profit ₹6 cr = equal performance?" · H: 3 s
 
+N062 · One thousand times nine point four per cent: ninety-four crore charge. Eighty-five minus ninety-four: minus nine crore.
+> 1 C: keys "1000 × 9.4 % = 94 · 85 − 94 = −9" · 2 N: "EVA = −₹9 cr" [F24, F25]
 
-N066 · Not under RAPM. Higher return volatility requires more risk capital, which pulls risk-adjusted performance down.
-> 1 N: "Higher volatility → higher Risk Capital → lower RAPM" [F17, F19]
 
+N063 · Eighty-five crore of profit, yet nine crore of value destroyed. Accounting profit charges only for debt; E-V-A charges for equity too.
+> 1 N: "Profit counts debt cost only · EVA counts debt + equity" [F25]
 
-N067 · On a trading desk, risk capital equals the confidence multiplier z times notional position times return volatility.
-> 1 N: "Risk Capital = z × Notional × Volatility" · B: box formula [F18]
 
+N064 · Match the pieces. With the weighted cost of all capital, use profit before interest. If the profit given is already after interest, charge only the equity, at its cost.
+> 1 N: "WACC × all capital ↔ profit before interest (NOPAT) · profit after interest ↔ equity × Ke" [F24]
 
-N068 · Standard normal one-tailed z is 1.645 at 95% and 2.326, or 2.33, at 99%.
-> 1 C: z-value reference card "95%: 1.645 | 99%%: 2.326 (≈2.33) | 99.9%: 3.090" [F20
-]
-	N069 · With only a basic calculator allowed, the exam always gives you z.
-	
 
-> 1 N: "Basic calculator only → z is always given in exam" [F20]
+N065 · One contrast exams like: earnings at risk is this year's possible rupee loss in N-I-I, net interest income, from rate moves. RAROC is return on economic capital, in per cent.
+> 1 C: card "EaR: 1-year ₹ NII loss from rate moves · RAROC: % return on EC" [F27, F28]
 
 
+N066 · Quick check. A loan's RAROC exactly equals its hurdle. Its E-V-A?
+> 1 C: card "RAROC = hurdle → EVA?" · 2 H: 3 s
 
-N070 · Compare two illustrative desks, each earning ₹6 crore at 99% confidence, z equals 2.33.
-> 1 S: two-desk table "FX Desk vs Bond Desk" (illustrative)
 
+N067 · Zero, when E-V-A is charged on that loan's capital at the hurdle rate: the return just covers the capital charge.
+> 1 N: "EVA = 0 ✓" [F26]
 
-N071 · FX Desk runs a ₹200 crore notional book at 6% annual volatility.
-> 1 N: "FX Desk: Profit ₹6 cr · Notional ₹200 cr · Vol 6% · z = 2.33"
-
-
-N072 · Watch the key presses: 200 × 6 % = ₹12.00 crore one-standard-deviation loss.
-> 1 N: "FX 1-SD: 200 × 6 % = ₹12.00 cr" [F18]
-
-
-N073 · Multiply by z: 12 × 2.33 = ₹27.96 crore of required risk capital.
-> 1 N: "FX Risk Capital: 12 × 2.33 = ₹27.96 cr" [F18]
-
-
-N074 · Divide profit by risk capital: 6 ÷ 27.96 × 100 = 21.46% RAPM for FX Desk.
-> 1 N: "FX RAPM: 6 ÷ 27.96 × 100 = 21.46%" · B: circle "21.46%" [F19]
-
-
-N075 · Your turn on Bond Desk: ₹150 crore notional, 12% volatility, ₹6 crore profit, z equals 2.33. Pause and solve.
-> 1 S: "Your Turn" card (Bond Desk: ₹150 cr, 12% vol, ₹6 cr profit, z = 2.33) · H: 15 s
-
-
-N076 · Check your calculator: 150 × 12 % = ₹18 crore, then 18 × 2.33 = ₹41.94 crore risk capital.
-> 1 N: "Bond Risk Capital: 150 × 12 % × 2.33 = ₹41.94 cr" [F18]
-
-
-N077 · Now divide profit by risk capital: 6 ÷ 41.94 × 100 = 14.31% RAPM for Bond Desk.
-> 1 N: "Bond RAPM: 6 ÷ 41.94 × 100 = 14.31%" · B: box "14.31%" [F19]
-
-
-N078 · Watch the trap: skipping z gives 33.33% for Bond Desk, overstating RAPM by 2.33 times.
-> 1 C: error card "Forgetting z = 2.33 overstates RAPM by 2.33×" [F18]
-
-
-N079 · Both earned ₹6 crore, yet FX Desk beat Bond Desk by over seven points.
-> 1 N: "FX 21.46% vs Bond 14.31% on identical ₹6 cr profit" [F17, F19]
-
-
-N080 · Pause now for two quick checks on chapter three.
-> 1 S: pause-check banner (Ch 3)
-
-
-N081 · First, if a desk's volatility doubles while profit and notional stay unchanged, what happens to its RAPM?
-> 1 S: Q1 card "Volatility doubles → RAPM?" · H: 3 s
-
-
-N082 · Its RAPM drops by half, because required risk capital in the denominator doubles.
-> 1 N: "Q1: RAPM halves (Risk Capital doubles) ✓" [F18, F19]
-
-
-N083 · Second, when two desks earn equal rupee profit, which desk creates more value per rupee of risk capital?
-> 1 S: Q2 card "Equal profit → which desk wins?" · H: 3 s
-
-
-N084 · The desk with lower risk capital, meaning lower volatility-scaled exposure, because its RAPM is higher.
-> 1 N: "Q2: Lower risk capital → higher RAPM ✓" [F17, F19]
-
-
-N085 · One thing to remember from chapter three: equal rupee profit never proves equal performance until you divide by z-scaled risk capital.
-> 1 G: glow "Risk Capital = z × Notional × Vol"
-
-## Chapter 4 · CAPM, WACC, EVA, and Earnings at Risk vs RAROC
-
-N086 · Quick recall from chapter three: in a two-desk RAPM sum, why must the exam supply the z-value?
-> 1 S: recall card "Why is z given in exam?" · H: 3 s
-
-
-N087 · Because IIBF allows only a basic eight-function calculator without statistical distribution keys.
-> 1 N: "Basic 8-function calculator only → z is supplied ✓" [F20]
-
-
-N088 · RAROC gave us a percentage rate. Now we turn to Economic Value Added, called EVA, an absolute rupee figure.
-> 1 S: EVA scale card · 2 M: node "EVA" [F24, F26]
-
-
-N089 · EVA, developed by Stern and Stewart, equals Profit After Tax minus Invested Capital multiplied by Cost of Capital.
-> 1 N: "EVA = PAT (or NOPAT) − (Capital × Cost of Capital)" · B: box formula [F24]
-
-
-N090 · Quick JAIIB refresher on building Cost of Capital via CAPM and WACC.
-> 1 S: JAIIB AFM refresher badge "CAPM + WACC"
-
-
-N091 · Under CAPM, Cost of Equity equals risk-free rate plus beta times market return minus risk-free rate.
-> 1 N: "CAPM: Ke = Rf + β × (Rm − Rf)" [F21]
-
-
-N092 · RBI's Interest Rate on Advances Directions explicitly recognise CAPM for estimating a bank's minimum desired cost of equity.
-> 1 N: "RBI recognises CAPM for bank Cost of Equity" [F22]
-
-
-N093 · WACC blends equity and after-tax debt: equity weight times Ke, plus debt weight times after-tax Kd.
-> 1 N: "WACC = (We × Ke) + [Wd × Kd × (1 − t)]" [F23]
-
-
-N094 · Let us solve CAPM and WACC for an illustrative ₹1,000 crore bank.
-> 1 S: calculator panel (Sum 4, illustrative)
-
-
-N095 · Take risk-free rate 7%, market return 13%, and bank beta 1.25.
-> 1 N: "Rf = 7% · Rm = 13% · β = 1.25"
-
-
-N096 · Press 13 − 7 = 6% market premium, then × 1.25 = 7.50%.
-> 1 N: "Keys: 13 − 7 = 6 × 1.25 = 7.50%" [F21]
-
-
-N097 · Add back the 7% risk-free rate: Cost of Equity equals 14.50%.
-> 1 N: "Keys: 7.5 + 7 = Ke 14.50%" · B: circle "14.50%" [F21]
-
-
-N098 · Now build WACC: equity is 40%, debt is 60%, pre-tax debt cost is 8%, and tax rate is 25%.
-> 1 N: "We 40% · Wd 60% · Kd 8% · Tax 25%"
-
-
-N099 · First adjust debt for tax: 8 × 0.75 = 6.00% after-tax cost of debt.
-> 1 N: "After-tax Kd: 8 × 0.75 = 6.00%" [F23]
-
-
-N100 · Weight both parts: 0.40 × 14.50 = 5.80%, and 0.60 × 6.00 = 3.60%.
-> 1 N: "0.40 × 14.50 = 5.80% | 0.60 × 6.00 = 3.60%" [F23]
-
-
-N101 · Add them together: 5.80 + 3.60 = 9.40% WACC.
-> 1 N: "WACC = 5.80 + 3.60 = 9.40%" · B: box "9.40%" [F23]
-
-
-N102 · Your turn on EVA: capital is ₹1,000 crore, WACC is 9.40%, and Profit After Tax is ₹85 crore. Pause and solve.
-> 1 S: "Your Turn" card (Capital ₹1,000 cr, WACC 9.40%, PAT ₹85 cr) · H: 15 s
-
-
-N103 · Check your screen: capital charge is 1000 × 9.4 % = ₹94.00 crore.
-> 1 N: "Capital Charge: 1000 × 9.4 % = ₹94.00 cr" [F24]
-
-
-N104 · Subtract ₹94 crore from ₹85 crore: EVA equals minus ₹9.00 crore.
-> 1 N: "EVA: 85 − 94 = −₹9.00 cr" · B: box "−₹9.00 cr" [F24, F25]
-
-
-N105 · ₹85 crore profit looks good, yet negative EVA proves ₹9 crore of wealth was destroyed.
-> 1 C: trap card "PAT +₹85 cr (debt interest only) ≠ EVA −₹9 cr (full capital charge)" [F25]
-
-
-N106 · Accounting profit deducts debt interest only; EVA deducts the full cost of debt and equity.
-> 1 N: "Accounting profit ignores cost of equity; EVA deducts full WACC" [F25]
-
-
-N107 · One final contrast exams love: Earnings at Risk versus RAROC.
-> 1 C: comparison card "EaR vs RAROC" [F27, F28]
-
-
-N108 · EaR measures one-year rupee NII loss from rate shifts; RAROC measures percentage return on economic capital.
-> 1 N: "EaR = 1-yr NII shock (₹, IRR) | RAROC = Return ÷ EC (%, all risks)" [F27, F28]
-
-
-N109 · Pause now for two quick checks on chapter four.
-> 1 S: pause-check banner (Ch 4)
-
-
-N110 · First, in WACC, why do we multiply debt cost by one minus tax rate, but not equity cost?
-> 1 S: Q1 card "Why (1 − t) on debt only?" · H: 4 s
-
-
-N111 · Because debt interest is tax-deductible, whereas equity returns and dividends do not carry a tax shield.
-> 1 N: "Q1: Debt interest is tax-deductible; equity is not ✓" [F23]
-
-
-N112 · Second, a bank posts ₹40 crore profit after tax against a ₹45 crore capital charge; did it create or destroy value?
-> 1 S: Q2 card "PAT ₹40 cr vs Charge ₹45 cr?" · H: 3 s
-
-
-N113 · It destroyed ₹5 crore of economic value, because EVA is minus ₹5 crore.
-> 1 N: "Q2: Destroyed value (EVA = −₹5 cr) ✓" [F24, F25]
-
-
-N114 · One thing to remember from chapter four: positive accounting profit still means negative EVA when it fails to cover WACC.
-> 1 G: glow "EVA = −₹9.00 cr" box
 
 ## Close
 
-N115 · Before we close, one mixed check combining our tools. Pause and answer both together.
-> 1 S: mixed-check card (2 items)
+N068 · Now one full case, the way today's papers set it. South Bank's corporate desk.
+> 1 S: case folder "Corporate desk (illustrative)"
 
 
-N116 · One: if a loan's RAROC equals its hurdle rate, what is its EVA? Two: does EaR replace RAROC for loan pricing?
-> 1 S: Q1 "RAROC = Hurdle → EVA?" · Q2 "Does EaR replace RAROC?" · H: 5 s
+N068a · Capital eight hundred crore, half equity, half debt. The bank's C-R-A-R is twelve per cent. The desk's operating profit after tax, before interest, eighty-six crore.
+> 1 N: "Capital ₹800 cr · 50 / 50 · CRAR 12 % (distractor) · NOPAT ₹86 cr"
 
 
-N117 · First, EVA is zero, because return matches the capital charge. Second, no, EaR tracks interest-rate NII loss, not capital-adjusted loan pricing.
-> 1 N: "Mixed Check: (1) EVA = ₹0 ✓ | (2) No — EaR is 1-yr IRR NII ✓" [F26, F28]
+N068b · Risk-free six per cent, market twelve, beta one point two. Debt costs ten per cent before tax; tax is thirty per cent.
+> 1 N: "Rf 6 % · Rm 12 % · β 1.2 · Kd 10 % · t 30 %"
 
 
-N118 · Now look at the blank balance-sheet map for today's branch. Name our three new nodes from memory before they appear.
-> 1 S: blank branch on Mind Map D (3 empty boxes) · H: 5 s
+N068c · Step one: the cost of equity.
+> 1 C: step card "1. Ke?" · 2 H: 6 s
 
 
-N119 · Node one: RAROC, covering the three-step method, hurdle rate, ROA/ROE contrast, and risk-based loan pricing.
-> 1 M: fill "RAROC" [F4, F5, F11, F13]
+N068d · Twelve minus six: six. Times one point two: seven point two. Plus six: thirteen point two per cent. The twelve per cent C-R-A-R plays no part.
+> 1 C: keys "12 − 6 = 6 × 1.2 = 7.2 + 6 = 13.2" · 2 N: "Ke 13.2 % · CRAR ignored" [F21]
 
 
-N120 · Node two: RAPM, comparing desks on equal profit using z-scaled risk capital.
-> 1 M: fill "RAPM" [F17, F18, F19]
+N068e · Step two: debt after tax, and the W-A-C-C.
+> 1 C: step card "2. Kd after tax? WACC?" · 2 H: 8 s
 
 
-N121 · Node three: EVA, combining CAPM and WACC to measure absolute rupee value creation, distinct from Earnings at Risk.
-> 1 M: fill "EVA" [F21, F23, F24, F28]
+N068f · Ten times zero point seven: seven per cent. Half of thirteen point two, six point six; half of seven, three point five. W-A-C-C ten point one per cent.
+> 1 C: keys "10 × 0.7 = 7 · 0.5 × 13.2 = 6.6 · 0.5 × 7 = 3.5 · 6.6 + 3.5 = 10.1" [F23]
 
 
-N122 · You can now solve RAROC, risk-based pricing, two-desk RAPM, CAPM, WACC, and EVA.
-> 1 C: "You can now" checklist (D6.3)
+N068g · Step three: the desk's E-V-A.
+> 1 C: step card "3. EVA?" · 2 H: 6 s
 
 
-N123 · Homework tonight: ₹500 crore capital, 10% WACC, ₹62 crore PAT. Compute EVA two ways.
-> 1 C: homework card "Capital ₹500 cr · WACC 10% · PAT ₹62 cr → EVA?"
+N068h · Eight hundred times ten point one per cent: eighty point eight crore. Eighty-six minus eighty point eight: plus five point two crore. Value created.
+> 1 C: keys "800 × 10.1 % = 80.8 · 86 − 80.8 = 5.2" · 2 N: "EVA +₹5.20 cr" [F24]
 
 
-N124 · Next class, we pull the entire balance-sheet map together for a complete Module D revision.
-> 1 S: preview card "Next class: Module D Revision"
+N068i · Step four: a new loan of one hundred twenty crore earns thirteen point two crore, costs nine point six. P-D one and a half per cent, L-G-D forty, capital fifteen crore. The hurdle is the cost of equity. Accept?
+> 1 C: step card "4. ₹120 cr loan: revenue 13.2 · costs 9.6 · PD 1.5 % · LGD 40 % · EC 15 · hurdle 13.2 % → RAROC?" · 2 H: 12 s
 
 
-N125 · [warmly] That is risk-adjusted return and economic value done. Rest well tonight, and I will meet you in the next class for our full module revision.
-> 1 S: closing card with complete Mind Map D
+N068j · Expected loss: one hundred twenty, times one and a half per cent, times forty per cent, zero point seven two. Thirteen point two minus nine point six minus zero point seven two: two point eight eight.
+> 1 C: keys "120 × 1.5 % × 40 % = 0.72 · 13.2 − 9.6 − 0.72 = 2.88" [F1, F5]
+
+
+N068k · Over fifteen: nineteen point two per cent, six points above the hurdle. Accept.
+> 1 C: keys "2.88 ÷ 15 × 100 = 19.2" · 2 N: "19.2 % > 13.2 % → accept" [F9]
+
+
+N069 · Now seven questions the way past papers put them: sums with no options, a which-is-not, and statements to judge.
+> 1 C: round card "Past-paper round · 7 questions"
+
+
+N070 · One, with no options. Profit after tax one hundred forty crore, capital two hundred fifty, cost of capital twelve per cent. E-V-A?
+> 1 C: card "PAT 140 · capital 250 · k 12 % → EVA? (no options)" · 2 H: 6 s
+
+
+N071 · One hundred ten crore. The charge is two hundred fifty times twelve per cent, thirty.
+> 1 C: keys "250 × 12 % = 30 · 140 − 30 = 110" [F24]
+
+
+N072 · Two, with no options. An eighty-crore loan earns nine point two crore, costs six point four. P-D two per cent, L-G-D fifty, capital eight crore. RAROC?
+> 1 C: card "₹80 cr · revenue 9.2 · costs 6.4 · PD 2 % · LGD 50 % · EC 8 → RAROC?" · 2 H: 8 s
+
+
+N073 · Twenty-five per cent. Expected loss zero point eight; return two; two over eight.
+> 1 C: keys "80 × 2 % × 50 % = 0.8 · 9.2 − 6.4 − 0.8 = 2 · 2 ÷ 8 × 100 = 25" [F5]
+
+
+N074 · Three. Which is not true? RAROC takes off expected loss. RAROC divides by allocated capital. More leverage improves RAROC just as it improves R-O-E. RAROC below the hurdle destroys value.
+> 1 C: card "NOT true: (a) EL deducted (b) ÷ allocated EC (c) leverage improves RAROC like ROE (d) below hurdle destroys value" · 2 H: 6 s
+
+
+N075 · The third. Leverage flatters R-O-E; RAROC charges for the risk.
+> 1 N: "(c) ✓ not true" [F11, F12]
+
+
+N076 · Four. Which are correct about E-V-A? It is a rupee figure. Positive profit means positive E-V-A. It charges for both debt and equity.
+> 1 C: card "(i) rupee figure (ii) profit > 0 → EVA > 0 (iii) charges debt and equity" · 2 H: 6 s
+
+
+N077 · One and three. Profit can be positive while E-V-A is negative.
+> 1 N: "(i) ✓ (iii) ✓ · (ii) ✗" [F25]
+
+
+N078 · Five, with no options. Funding cost six point five per cent, running cost one point one, expected loss zero point six, capital twelve per cent of the loan, hurdle fifteen. The minimum rate?
+> 1 C: card "6.5 + 1.1 + 0.6 + (12 % × 15 %) → minimum rate?" · 2 H: 8 s
+
+
+N079 · Ten per cent. The capital charge is twelve times fifteen over one hundred, one point eight.
+> 1 C: keys "12 × 15 ÷ 100 = 1.8 · 6.5 + 1.1 + 0.6 + 1.8 = 10" [F14]
+
+
+N080 · Six. An equity desk: one hundred crore, eight per cent volatility, profit four point nine five crore, z one point six five. R-A-P-M?
+> 1 C: card "₹100 cr · σ 8 % · profit 4.95 · z 1.65 → RAPM?" · 2 H: 8 s
+
+
+N081 · Thirty-seven and a half per cent. Risk capital, thirteen point two crore; four point nine five over that.
+> 1 C: keys "100 × 8 % × 1.65 = 13.2 · 4.95 ÷ 13.2 × 100 = 37.5" [F18, F19]
+
+
+N082 · Seven. Risk-free six and a half per cent, market eleven and a half, beta one point four. Equity thirty per cent, debt seventy at nine per cent, tax thirty. W-A-C-C?
+> 1 C: card "Rf 6.5 · Rm 11.5 · β 1.4 · 30 / 70 · Kd 9 · t 30 → WACC?" · 2 H: 10 s
+
+
+N083 · Eight point four six per cent. Cost of equity thirteen point five; debt after tax six point three; four point zero five plus four point four one.
+> 1 C: keys "6.5 + 1.4 × 5 = 13.5 · 9 × 0.7 = 6.3 · 0.3 × 13.5 = 4.05 · 0.7 × 6.3 = 4.41 · 8.46" [F21, F23]
+
+
+N084 · Three boxes on today's branch are empty. Say what goes in each before they fill.
+> 1 M: branch with 3 empty boxes · 2 H: 5 s
+
+
+N085 · RAROC: three steps, expected loss off the top, capital below, against the hurdle, and the price a risky loan needs. R-A-P-M: profit over z-scaled risk capital. E-V-A: profit minus capital times its cost.
+> 1 M: fill "RAROC · RAPM · EVA" · 2 C: card "You can now: work a RAROC · price a loan for risk · compare two desks · find EVA"
+
+
+
+N086 · [warmly] Return against risk, a fair price, and value after every cost: that completes Module D. The revision puts the whole map in one place.
+> 1 S: notebook closes

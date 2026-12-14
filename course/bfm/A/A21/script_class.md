@@ -1,5 +1,6 @@
 # A21 · "Who sets the rules: RBI, FEMA, AD categories, FEDAI" · CLASS EDITION (script c5, with cue sheet)
 * Status: **c5 locked (2026-12-13, batch 5)**: strict Gemini listen-and-adjust 7/7 → 9/9 (`gemini_edits_batch5.md`), every edit checked; content review `course/bfm/_batches/review_batch5.md` 0 H / 0 M / 3 L, fixed (N072 asks its question; Claude moved Gemini's inline holds into the cues, checks hold 8 s). Previous version kept as `script_class_c4.md`. Earlier: **c4 (2026-12-06): FEDAI Rule 4.6 added (Vostro-to-Vostro Form A3: 5 working days, ₹1,000 a day, ₹10,000 cap on late claims; N088f–j, one sum); N085 folded into N084 for time; voice page rebuilt, 2 parts 8,374 · 4,703 chars (artifact below is still c3: re-publish); `c4_changes.md`.** Before: **c3 LOCKED (2026-12-06)**: review c1 (ADOPT WITH FIXES) → c2 author pass → re-review c2 (ADOPT WITH FIXES, 0 H, 1 M, 5 L) → c3 applies all six; the reviewer cleared c3 to lock without another round. Voice page: `voice_page_class.html` (2 parts: 8,374 · 4,100 chars) https://claude.ai/artifact/H5RFFdcYiH6FaT6ChtWZpK
+- **pq5 (2026-12-14) LOCKED: past-question pass, batch 5** (Gemini audit + edits checked by Claude; `course/bfm/_batches/review_pastq5.md` 0 H / 7 M / 12 L fixed).
 * Plan: course/bfm/A/plans_A.md §A21 (v3 depth pass; all 6 v3 additions covered; technology moved to A22). Course order v4: A20 → A21 → A22.
 * Syllabus: A1.6 (RBI / FEDAI guidelines — with A01, A03, A06), A8.2 (RBI: role and exchange control regulations in India), A8.3 (FEMA 1999), A8.4 (Role of FEDAI and FEDAI rules).
 * Facts: A21_fact_sheet, rows cited as [F1]–[F45]. Sums: A21_numericals (verified two independent ways in Python Decimal). Practice: A21_practice.
@@ -118,6 +119,12 @@ N027 · Remember section six's split: R-B-I regulates debt capital instruments, 
 N028 · Sections ten to twelve cover Authorised Persons: R-B-I licenses them, issues directions, and inspects their books.
 > 1 N: "ss. 10–12: AP licence (10) · Directions & AP fine (11) · Inspection (12)" [F11]
 
+N028a · Two duties sit on every Authorised Person. Section ten-four: follow R-B-I's directions and never step outside its authorisation. Section ten-five: before a customer's deal, take a declaration that it will not break F-E-M-A. If the customer won't give it, the bank refuses in writing and, if it suspects a breach, reports to R-B-I.
+> 1 N: 's. 10(4): follow RBI directions, stay inside authorisation · s. 10(5): customer declaration → refuse in writing + report' [F11]
+
+N028b · December twenty twenty-three asked about exactly these compliance duties of A-D Category-One banks. Keep the order clear: the bank's authorisation comes first. A customer's declaration never lets a bank do a deal outside it.
+> 1 N: 'Asked Dec 2023: AD Cat-I compliance' · 2 C: trap card 'declaration ≠ permission to go outside authorisation' [F11]
+
 
 N029 · Under section eleven, sub-section three, R-B-I can fine a non-compliant Authorised Person ten thousand rupees plus two thousand daily.
 > 1 N: "s. 11(3) AP penalty: up to ₹10,000 + ₹2,000/day" [F11]
@@ -222,6 +229,12 @@ N056 · No fresh money-changer licences, but existing Full-Fledged Money Changer
 N057 · Let us walk the four categories. A-D Category-One is an R-B-I-licensed bank handling all permissible current and capital transactions.
 > 1 N: "AD Cat-I: RBI-licensed bank → all permissible current & capital" [F20]
 
+N057a · The A-D categories came up in July twenty twenty-four, and December twenty twenty-four asked what an A-D Category-One bank needs to become a trading and clearing member on an exchange's currency segment.
+> 1 N: 'Asked: AD categories Jul 2024 · exchange membership Dec 2024'
+
+N057b · Four things: net worth of at least five hundred crore rupees, the minimum prescribed capital, net N-P-A of three per cent or less, and a net profit in each of the last three years. Older lists say "C-R-A-R of ten per cent"; today's text asks for the minimum prescribed capital, buffer included.
+> 1 C: card 'Exchange TCM: NW ≥ ₹500 cr · minimum prescribed capital (incl. CCB) · net NPA ≤ 3% · profit 3 yrs' · 2 C: trap card 'OLD wording: CRAR 10%' [C08 fact sheet, para 64]
+
 
 N058 · A-D Category-Two covers banks, N-B-F-Cs, or two-year F-F-M-Cs and Forex Correspondents averaging fifty crore annual forex turnover.
 > 1 N: "AD Cat-II: min net worth ₹10 Cr · ₹50 Cr turnover (2 yrs)" [F21]
@@ -322,6 +335,9 @@ N081 · Section twelve. Keep that in mind because many bankers confuse F-E-D-A-I
 
 N082 · F-E-D-A-I, the Foreign Exchange Dealers' Association of India, began in nineteen fifty-eight as an association of banks dealing in forex; today it is a not-for-profit company.
 > 1 N: "FEDAI: 1958 association · now a not-for-profit company · members: ADs" [F29]
+
+N082a · The full form of F-E-D-A-I was itself a June twenty twenty-three question. Expect it next to the roles it does not have: bank supervisor, or the daily reference rate, which is F-B-I-L's.
+> 1 N: 'Asked Jun 2023: FEDAI full form' · 2 C: trap card 'FEDAI ≠ supervisor · daily reference rate = FBIL' [F32, F34]
 
 
 N083 · On fourteen January twenty twenty-six, R-B-I recognised F-E-D-A-I as the self-regulatory body for all Authorised Dealers.
@@ -446,6 +462,57 @@ N103 · Two: an Indian firm wants to compound a section three-a breach. Does it 
 
 N104 · Answers: no, A-D Two's trade cap is twenty-five lakh per transaction; and section three-a goes only to E-D.
 > 1 N: "1: No (>₹25L cap) ✓ · 2: ED only ✓" [F15, F22]
+
+N104a · Before the round, one branch file in today's style. A customer at a South Bank branch in Mysuru wants to send money abroad, but refuses to sign the section ten-five declaration. What must the branch do?
+> 1 S: case card 'South Bank, Mysuru · customer refuses s. 10(5) declaration (illustrative)' · 2 S: 'Step 1 · what now?' · H: 8 s
+
+N104b · Refuse the deal in writing, and report to R-B-I if it suspects a breach. No declaration, no deal.
+> 1 N: 'Refuse in writing · report to RBI if a breach is suspected' [F11]
+
+N104c · Step two: an audit at the same bank finds a late-reporting contravention of one crore twenty lakh rupees, its first. Who can compound it, and at what level?
+> 1 S: 'Step 2 · first contravention ₹1.2 cr · who compounds?' · H: 8 s
+
+N104d · R-B-I, because it is not a section three-a case. One crore twenty lakh is above sixty lakh and within two point five crore, so a Deputy General Manager.
+> 1 N: 'RBI (not s. 3(a)) · > ₹60 L, ≤ ₹2.5 cr → DGM' [F15]
+
+N104e · Step three: what does the application cost, and how fast must the money be paid once the order comes?
+> 1 S: 'Step 3 · fee and timelines?' · H: 8 s
+
+N104f · Ten thousand rupees plus eighteen per cent G-S-T: eleven thousand eight hundred. The order comes within one hundred eighty days, and the sum must be paid within fifteen days of it.
+> 1 S: keys '10000 + 18 % = 11800' · 2 N: 'Order ≤ 180 days · pay ≤ 15 days' [F14]
+
+N104g · Step four: two years later, the same kind of breach happens again. Can it be compounded?
+> 1 S: 'Step 4 · same breach again in 2 years?' · H: 6 s
+
+N104h · No. A similar contravention repeated within three years cannot be compounded again.
+> 1 N: 'Repeat within 3 years: not compoundable' [F16]
+
+N104i · Now the past-exam round: four questions in today's forms.
+> 1 S: 'Past-exam round · 4 questions'
+
+N104j · Question one, three statements on a bank becoming a trading and clearing member in the exchange currency segment. One: net worth of at least five hundred crore rupees. Two: net N-P-A up to five per cent. Three: a net profit in each of the last three years. Which are correct?
+> 1 S: Q1 statements '1 NW ≥ ₹500 cr · 2 net NPA ≤ 5% · 3 profit 3 years' · H: 10 s
+
+N104k · One and three. Net N-P-A must be three per cent or less.
+> 1 N: '1 and 3 ✓ · net NPA ≤ 3%'
+
+N104l · Question two, the negative form. Which is NOT valid conduct for an A-D Category-One bank: taking the section ten-five declaration, refusing a doubtful deal and reporting it, putting through a deal outside its authorisation on an exporter's promise, or filing its returns on time?
+> 1 S: Q2 'NOT valid: s. 10(5) declaration · refuse + report · deal outside authorisation · returns on time' · H: 8 s
+
+N104m · The deal outside its authorisation. Section ten-four never allows that.
+> 1 N: 'Outside authorisation ✗ (s. 10(4))' [F11]
+
+N104n · Question three: under the twenty twenty-six regulations, a non-bank A-D Category-Two with twelve crore rupees of net worth is asked to settle a twenty-two lakh rupee import bill, and wants to appoint a travel agency as its Forex Correspondent. Are both allowed?
+> 1 S: Q3 'AD-II, NW ₹12 cr · ₹22 L import bill · appoint FxC?' · H: 8 s
+
+N104o · Yes, both. Twenty-two lakh is within the twenty-five lakh limit per trade transaction, and A-D Two may appoint Forex Correspondents.
+> 1 N: 'Both ✓ · ≤ ₹25 L per trade txn · AD-II may appoint FxCs' [F21, F22, F27]
+
+N104p · Question four, three statements. One: F-E-D-A-I is the Foreign Exchange Dealers' Association of India. Two: since its recognition as an S-R-O, F-E-D-A-I supervises banks alongside R-B-I. Three: F-E-D-A-I publishes month-end revaluation rates, while F-B-I-L publishes the daily reference rate. Which are correct?
+> 1 S: Q4 statements '1 FEDAI full form · 2 FEDAI supervises banks · 3 FEDAI revaluation, FBIL reference' · H: 10 s
+
+N104q · One and three. Supervision stays with R-B-I.
+> 1 N: '1 and 3 ✓ · supervision = RBI' [F29, F32, F34]
 
 
 N105 · Our map has five referee branches. Say them aloud before the recap.

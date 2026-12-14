@@ -1,5 +1,6 @@
 # A15b · "Who covers the lender?" · CLASS EDITION (script c3, with cue sheet)
 
+- **pq3 (2026-12-14) LOCKED: past-question pass, batch 3** (Gemini audit + edits checked by Claude; `course/bfm/_batches/review_pastq3.md` 0 H / 11 M / 11 L fixed).
 - **Status**: **c5 locked (2026-12-12, batch 3)**: strict Gemini listen-and-adjust 7/6 → 9/9 (`gemini_edits_batch3.md`), every edit checked; content review `course/bfm/_batches/review_batch3.md` 1 H / 0 M / 1 L, fixed (N019a: no cover on an associate buyer without a policy; Gemini's edit had said 60 %). Previous version kept as `script_class_c4.md`. Earlier: **c4 (2026-12-06, exam test v1 Q87)**: N042 claim clock corrected to "within six months of the Report of Default" (ECGC WT-PC / WT-PS pages; WT-PS cover cl. 12(c), proviso (d)); card, F40; `c4_changes.md`. Earlier **c4 locked**, 2026-12-02: IIBF-book check (`research/bfm/depth/book_check_A7.md`): old 'WTPS 90–95 %' on the ECIB trap card (S2); cue sheet only, spoken lines and voice page unchanged. **c3**, 2026-11-22: re-review c2 ADOPT (0 H, 0 M, 7 L); Lows applied (ack at the end of
   `review_c2.md`). c2: every High and Medium of the three c1 reviews fixed, most Lows applied
   (`review_ack_c1.md`). c1, 2026-11-22. Standard style (`course/spec/lesson_spec.md`): one question per idea, one pause
@@ -72,8 +73,8 @@ N007 · Last class, her E-C-G-C policy protected her if the buyer didn't pay. No
 N008 · Her policy? Or nobody, the bank carries it alone? Keep your answer.
 > 1 S: two buttons "her policy" · "nobody: the bank alone" · H: 3 s
 
-N009 · E-C-G-C came up in four of the last seven exams, and EXIM Bank had several questions in June twenty twenty-six.
-> 1 N: "asked: ECGC in 4 of the last 7 exams (2023–26) · EXIM Bank, EXIM Bank EMF, EXIM case study, 'which facility can't EXIM Bank give' Jun 2026" [Leads]
+N009 · E-C-G-C came up in four of the last seven exams. EXIM Bank drew four to five questions in one June twenty twenty-six shift, and came back in December twenty twenty-six.
+> 1 N: "asked: ECGC in 4 of the last 7 exams (2023–26) · EXIM Bank, EXIM Bank EMF, EXIM case study, 'which facility can't EXIM Bank give' Jun 2026 · back in Dec 2026" [Leads]
 
 ## Chapter 1 · ECGC's covers for banks
 
@@ -121,6 +122,12 @@ N021 · And for eligible small exporters' accounts, whole turnover now offers ni
 
 N022 · So when a question says "E-C-I-B pays", ask: which cover, which account? Two-thirds, seventy-five and ninety each belong to one.
 > 1 C: trap card "'ECIB pays 75 %' as a rule ✗ · ask: which cover, which account ✓" [F12] · 2 S: the cover table glows · 3 N: "older books: 'WTPS 90–95 % for policyholders, 50–75 % for others' ✗ · today: WT-PC 50–75 %, WT-PS 50–95 %" [F9, F10] (c4, book check S2)
+
+N022a · Watch how the exam frames this. It mixes sixty-six and two-thirds, seventy-five and ninety per cent across covers, or slips in an old name like export performance guarantee where today's name is surety cover.
+> 1 C: trap card "66⅔ % · 75 % · 90 %: one cover each · old name 'export performance guarantee' → today's surety cover" [F4, F12]
+
+N022b · So check two things first: is the advance before or after shipment, and is the cover for one exporter or the bank's whole turnover?
+> 1 B: two questions "before or after shipment? · one exporter or whole turnover?"
 
 N023 · Premium is in paise per hundred rupees per month. Individual packing credit: twelve paise, on the highest amount outstanding that month.
 > 1 C: card "IN-PC premium: 12 paise per ₹100 per month · on the highest amount outstanding on any day · WT covers: on the average daily product" [F7, F19]
@@ -205,6 +212,9 @@ N046 · If the buyer goes insolvent, it can be sooner: one month after the debt 
 N046a · Two "four months", so don't mix them. The bank must report within four months: a deadline. Her claim waits four months: a waiting period.
 > 1 S: the two clocks side by side: "bank: report WITHIN 4 months (deadline)" · "exporter: claim AFTER 4 months (wait)" · 2 B: underline "within" and "after"
 
+N046b · A favourite trap swaps these two four-month clocks. Another forgets that recovery expenses come off first, before any recovery is shared with E-C-G-C.
+> 1 C: trap card "two 4-month clocks swapped ✗ · recovery expenses first, then share ✓" [F41]
+
 N051 · After paying, E-C-G-C steps into the insured's shoes. When it asks, she assigns it her rights, bills and securities. That's subrogation, from JAIIB insurance.
 > 1 C: card "subrogation: after paying, ECGC takes over the insured's rights against the defaulter" [F42]
 
@@ -261,6 +271,18 @@ N059 · Fully owned by the Government of India. Not a company, not a commercial 
 N059a · R-B-I regulates it as an all-India financial institution, like NABARD and SIDBI.
 > 1 C: card "RBI regulates EXIM Bank as an All India Financial Institution (AIFI), with NABARD, SIDBI, NHB, NaBFID" [F51]
 
+N059b · Keep the two apart by who they answer to. E-C-G-C is a Government-owned company, registered with I-R-D-A-I as an insurer, under the Ministry of Commerce. EXIM Bank is a statutory corporation under the Ministry of Finance, regulated by R-B-I.
+> 1 S: two columns "ECGC: Government company · IRDAI insurer · Ministry of Commerce" | "EXIM Bank: statutory corporation · Ministry of Finance · RBI (AIFI)" [F59]
+
+N059c · July twenty twenty-four asked exactly this: which authority governs E-C-G-C.
+> 1 C: past-exam tag "Jul 2024 · who governs ECGC?"
+
+N059d · And the founding-year trap. E-C-G-C began in nineteen fifty-seven, to insure export credit. EXIM Bank came from the nineteen eighty-one Act and started work in nineteen eighty-two, to lend.
+> 1 S: timeline "1957 ECGC (insure) · 1981 Act, 1982 EXIM Bank (lend)" [A15 F23, F45]
+
+N059e · So nineteen fifty-seven with export credit insurance points to E-C-G-C, never EXIM Bank.
+> 1 C: trap card "1957 + export credit insurance → ECGC, never EXIM Bank"
+
 N060 · EXIM Bank only finances exports? Look at its name again.
 > 1 S: the name "Export-Import Bank"; "Import" glows · H: 3 s
 
@@ -279,6 +301,15 @@ N064 · Next, buyer's credit: a loan to one overseas buyer, so he pays our expor
 N065 · Careful. This isn't the import buyer's credit from our imports class, where an Indian importer borrows abroad. Same name, opposite direction.
 > 1 C: trap card "EXIM buyer's credit: TO a foreign buyer · import buyer's credit (A13): Indian importer borrows FROM abroad" [F54] · 2 B: circle "opposite direction"
 
+N065a · And a second pair the examiner likes to swap: buyer's credit and supplier's credit. The question is always: who gives the credit, and to whom?
+> 1 B: write "buyer's credit vs supplier's credit: who gets the loan?"
+
+N065b · In buyer's credit, EXIM Bank lends to the overseas buyer, and our exporter is paid in cash. In supplier's credit, the Indian exporter, the supplier, extends the credit himself: the overseas buyer gets time to pay, and the exporter may then raise finance from his bank or EXIM Bank against that deferred receivable.
+> 1 S: two arrows "buyer's credit: bank → overseas buyer · exporter paid in cash" | "supplier's credit: exporter gives the buyer time → may raise finance on the receivable"
+
+N065c · So the credit goes to the overseas buyer either way. What changes is who extends it: a bank in buyer's credit, the supplier in supplier's credit.
+> 1 C: card "credit to: overseas buyer (both) · extended by: bank (buyer's credit) · supplier (supplier's credit)"
+
 N066 · For big projects, EXIM Bank gives buyer's credit to foreign governments, backed by the National Export Insurance Account, N-E-I-A, run by E-C-G-C.
 > 1 C: card "BC-NEIA (since Apr 2011): EXIM lends to foreign governments or government-owned entities · NEIA cover · generally ≤ 85 % of contract" [F43, F44] · H: 3 s
 
@@ -288,11 +319,17 @@ N067 · At home, it gives exporters packing and post-shipment credit, term loans
 N068 · And for small firms with promise, a programme called Ubharte Sitaare: money plus handholding.
 > 1 C: card "Ubharte Sitaare: finance + handholding · Trade Assistance Programme: credit support for risky new markets" [F57]
 
-N068a · The Act also lets it refinance banks, give guarantees, open L-Cs, and run research on trade.
+N068c · Recalls from July twenty twenty-four name one more scheme: rupee loans to exporters for building up their vendors, called the Export Vendor Development Lending Programme. If that name comes up, the answer is EXIM Bank.
+> 1 C: card "EVDLP: name in Jul 2024 recalls → EXIM Bank (not on EXIM's 2026 product page)"
+
+N068a · The Act also lets it refinance banks, give guarantees, open L-Cs, and run research on trade. Its site adds marketing advisory services for exporters.
 > 1 C: card "s. 10(2): refinance banks · guarantees · LCs · discount bills · lines of credit · JV loans · research" [F48]
 
 N068b · And it keeps an Export Development Fund, for loans banks wouldn't ordinarily give, each with the Government's prior approval.
 > 1 C: card "Export Development Fund (ss. 15–20): loans banks wouldn't ordinarily give · prior Central Government approval · old books' Export Marketing Fund (EMF): history" [F50]
+
+N068d · Don't mix that fund with the older Export Marketing Fund, E-M-F, which the World Bank funded and EXIM Bank ran to help exporters open markets abroad.
+> 1 C: trap card "Export Development Fund (Act) ≠ Export Marketing Fund (EMF, World Bank-funded, history)" [F50]
 
 N069 · An exam favourite: which facility can't EXIM Bank give? Guarantees? Export credit insurance?
 > 1 S: two buttons "guarantees" · "export credit insurance" · H: 3 s
@@ -312,6 +349,39 @@ N071a · Nineteen eighty-one, in force from January eighty-two; work started tha
 N072 · The foreign side: a government or bank abroad. Our exporter simply gets paid. One line for both: E-C-G-C insures, EXIM Bank lends.
 > 1 N: "overseas government / bank ✓" · 2 S: chapter-three parts dim to grey
 
+N072a · Now a case in today's style. A Pune engineering exporter, banking with South Bank, wins a forty crore rupee machinery contract from a foreign government utility, on deferred payment.
+> 1 S: case board "South Bank · Pune exporter · ₹40 cr contract · foreign government utility · deferred payment"
+
+N072b · First, EXIM Bank steps in with buyer's credit under N-E-I-A, at the usual ceiling of eighty-five per cent of the contract value. Who is EXIM Bank's borrower, and how much is the loan?
+> 1 N: "Step 1: BC-NEIA 85 % · borrower? amount?" · H: 8 s
+
+N072c · Forty, times eighty-five, divided by a hundred: thirty-four crore rupees. The foreign government utility is the borrower, and our Pune exporter is paid in cash, without recourse.
+> 1 S: keys "40 × 85 ÷ 100 = 34" · 2 N: "₹34 cr · borrower: the utility ✓" [F44]
+
+N072d · Second, suppose the same contract came under a Government of India line of credit, under the scheme called IDEAS. What is the least value that must be sourced from India?
+> 1 N: "Step 2: GoI LOC (IDEAS) · India sourcing?" · H: 6 s
+
+N072e · At least seventy-five per cent: forty, times seventy-five, divided by a hundred, thirty crore rupees.
+> 1 S: keys "40 × 75 ÷ 100 = 30" · 2 N: "≥ ₹30 cr ✓" [F53]
+
+N072f · Third, back to South Bank before shipment. It gives the exporter an eighteen crore rupee packing credit limit under the Individual Packing Credit cover. In October, the highest amount outstanding on any day is fifteen crore. What is the bank's October premium, at twelve paise per hundred rupees?
+> 1 N: "Step 3: IN-PC · limit ₹18 cr · highest outstanding ₹15 cr · 12 paise" · H: 10 s
+
+N072g · Fifteen crore is fifteen followed by seven zeros. Divide by a hundred, times zero point one two: one lakh eighty thousand rupees. The fifteen crore highest outstanding, not the eighteen crore limit.
+> 1 S: keys "150000000 ÷ 100 × 0.12 = 180000" · 2 N: "₹1,80,000 ✓ · highest outstanding, not the limit" [F7]
+
+N072h · Fourth, the exporter defaults, and the eligible packing credit loss is twelve crore. What does E-C-G-C pay?
+> 1 N: "Step 4: loss ₹12 cr · IN-PC 66⅔ %" · H: 8 s
+
+N072i · Two-thirds of twelve: eight crore rupees. South Bank bears four crore.
+> 1 S: keys "12 × 2 ÷ 3 = 8" · 2 N: "ECGC ₹8 cr · bank ₹4 cr ✓"
+
+N072j · Finally, South Bank later recovers three crore, after spending thirty lakh on recovery. How much of that goes to E-C-G-C?
+> 1 N: "Step 5: recovered ₹3 cr · expenses ₹0.30 cr" · H: 10 s
+
+N072k · Expenses come off first: three minus zero point three, two point seven crore. Two-thirds of that, one point eight crore, goes to E-C-G-C, and zero point nine crore stays with South Bank.
+> 1 S: keys "3 − 0.3 = 2.7 · 2.7 × 2 ÷ 3 = 1.8" · 2 N: "ECGC ₹1.8 cr · bank ₹0.9 cr ✓" [F41]
+
 ## Close
 
 N073 · Back to the bank manager. If she doesn't repay the packing credit, who covers it?
@@ -329,8 +399,47 @@ N076 · Surety cover. Two. Under her policy, the buyer simply doesn't pay. When 
 N077 · Four months after the due date. Three. Lines of credit to foreign governments: E-C-G-C or EXIM Bank?
 > 1 N: "4 months after due date ✓" · H: 6 s
 
-N078 · EXIM Bank. Your turn to rebuild the picture, piece by piece. First node: bank covers.
-> 1 N: "EXIM Bank ✓" · 2 M: branch "Insurance and risk", nodes "bank covers · duties · claims" empty (amber); branch "Referees", node "EXIM Bank" empty · H: 4 s
+N077a · EXIM Bank. Before we map the whole class, a past-exam round of six, in exam-hall rhythm.
+> 1 N: "EXIM Bank ✓" · 2 S: past-exam round board "six questions"
+
+N077b · One. The World Bank-funded Export Marketing Fund, E-M-F: under which Indian institution did it operate?
+> 1 N: "Q1 · EMF: which institution?" · H: 5 s
+
+N077c · EXIM Bank: June twenty twenty-six asked exactly this. And it is not the same as the Export Development Fund in EXIM Bank's Act.
+> 1 N: "EXIM Bank ✓" · 2 C: past-exam tag "Jun 2026"
+
+N077d · Two, a statement check on EXIM Bank. One: it gives lines of credit to foreign governments and institutions abroad. Two: it gives marketing advisory and trade research. Three: it sells export credit insurance policies to Indian exporters. Which hold true?
+> 1 N: "Q2 · statements 1, 2, 3" · H: 8 s
+
+N077e · One and two only. Export credit insurance belongs to E-C-G-C.
+> 1 N: "1 and 2 only ✓"
+
+N077f · Three, a NOT question. Which is NOT true? A: E-C-G-C is under the Ministry of Commerce and registered with I-R-D-A-I. B: EXIM Bank came from a nineteen eighty-one Act and is regulated by R-B-I. C: EXIM Bank takes savings accounts and six-month deposits from exporters. D: E-C-G-C began in nineteen fifty-seven, before EXIM Bank.
+> 1 N: "Q3 · NOT true?" · H: 8 s
+
+N077g · C. EXIM Bank takes deposits only for twelve months or more, and has no savings or current accounts.
+> 1 N: "C ✓ · deposits ≥ 12 months only"
+
+N077h · Four, spot the parties. An Indian pump maker gives a Kenyan buyer two years to pay, on supplier's credit. To whom is the credit extended, and by whom?
+> 1 N: "Q4 · supplier's credit: to whom? by whom?" · H: 6 s
+
+N077i · To the Kenyan buyer, by the Indian supplier. In buyer's credit, a bank lends to the buyer instead. A question like this came up in December twenty twenty-five.
+> 1 N: "to: Kenyan buyer · by: Indian supplier ✓" · 2 C: past-exam tag "Dec 2025"
+
+N077j · Five, no options. South Bank holds an Individual Post-shipment cover on an exporter who has her own whole-turnover E-C-G-C policy, and the buyer is not an associate. After the claim, eight lakh rupees is recovered, with no expenses. Type E-C-G-C's share, in lakh.
+> 1 N: "Q5 · IN-PS 75 % · recovered ₹8 lakh" · H: 10 s
+
+N077k · Six lakh. The cover here is seventy-five per cent, so recoveries are shared the same way: eight times seventy-five, divided by a hundred, six lakh.
+> 1 S: keys "8 × 75 ÷ 100 = 6" · 2 N: "₹6 lakh ✓"
+
+N077l · Six, no options. A packing credit falls due on ten June, and the bank recalls the advance on twenty August. What is the last date to file the Report of Default?
+> 1 N: "Q6 · due 10 Jun · recalled 20 Aug" · H: 8 s
+
+N077m · Twenty September. One month from the recall comes before four months from the due date, which is ten October.
+> 1 N: "20 Sep ✓ (10 Oct is later)"
+
+N078 · Your turn to rebuild the picture, piece by piece. First node: bank covers.
+> 1 M: branch "Insurance and risk", nodes "bank covers · duties · claims" empty (amber); branch "Referees", node "EXIM Bank" empty · H: 4 s
 
 N079 · E-C-I-B against the exporter's default; P-C and P-S; whole turnover or individual; two-thirds, seventy-five, ninety. Second: duties.
 > 1 M: node "bank covers" fills · H: 4 s

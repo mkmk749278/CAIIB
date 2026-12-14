@@ -1,5 +1,6 @@
 # C05 · "Bonds: the family, price and yield" · CLASS EDITION (script c4, with cue sheet)
 * Status: **c4 locked (2026-12-13, batch 7)**: strict Gemini listen-and-adjust 7/7 → 9/9 (`gemini_edits_batch7.md`), every edit checked; content review `course/bfm/_batches/review_batch7.md` 0 H / 0 M / 2 L, fixed. Previous version kept as `script_class_c3.md`. Earlier: **c2** (2026-12-06): review c1 fixes applied (warm-up answers C04b homework; Meera's desk continues from C04b; tenors 3–50 y; numbers spoken in words; FBIL-not-FIMMDA trap; new greeting / goodbye; hand-over to C06; IFR / SPPI left to C07). Re-review c2 ADOPT WITH FIXES (0 H · 1 M · 8 L), all fixed: **c3 LOCKED** (2026-12-06).
+- **pq7 (2026-12-14) LOCKED: past-question pass, batch 7** (Gemini audit + edits checked by Claude; `course/bfm/_batches/review_pastq7.md` 0 H / 6 M / 14 L fixed).
 * Plan: course/bfm/C/plans_C.md §C05 (v3 depth pass: all 5 v3 additions folded into Chapter 1; 4 numericals + 1 your-turn sum). Course order v4: C04b → C05 → C06.
 * Syllabus: C2.3 (Securities market products — bond varieties, STRIPS, SLR vs non-SLR, primary auctions recall, demat-only holding, investment categories) and C5.3 groundwork (bond pricing, current yield, YTM approximation, clean vs dirty price, accrued interest, credit spread, yield curve shapes, bond risks).
 * Facts: `research/bfm/facts/C2.3-C5.3_C05.md`, rows cited as [F1]–[F37]. Sums: `numericals.md` (every sum solved two ways on the basic calculator). Practice: `practice.md`. Map nodes: `map_nodes.md`.
@@ -35,7 +36,7 @@ N005 · Reach back two classes to reserves: what percentage of N-D-T-L must comm
 N006 · Eighteen per cent of N-D-T-L, in cash, bullion, excess C-R-R, S-D-F balances, or unencumbered approved securities.
 > 1 N: "SLR = 18% of NDTL ✓" [F14]
 
-N007 · Bonds keep coming back: a bond case in December twenty twenty-three, yield curve in July twenty twenty-four, bond yield in June twenty twenty-five.
+N007 · Bonds keep coming back: bond case studies in December twenty twenty-three, current-yield sums in July twenty twenty-four, and whole blocks on T-Bills, G-secs and STRIPS in June and December twenty twenty-six.
 > 1 C: exam-signal badge "Recalled: bond case (Dec 2023) · yield curve (Jul 2024) · bond & yield (Jun 2025) · Dec 2025 paper: 8 Qs on duration / VaR / bonds"
 
 N008 · Today: the bond family, its price on a basic calculator, and its yield and curve.
@@ -63,11 +64,23 @@ N013 · A bond is a tradable loan where the investor is a creditor, not an owner
 N014 · Sovereign Government Securities, or G-Secs, carry virtually zero default risk and are called gilt-edged securities.
 > 1 N: "G-Sec = sovereign, zero default risk (gilt-edged)" [F2]
 
-N015 · The Centre issues T-Bills and Cash Management Bills under one year, and dated securities, today from three up to fifty years.
+N015 · The Centre issues Treasury Bills of ninety-one, one hundred eighty-two and three hundred sixty-four days, Cash Management Bills of under ninety-one days, and dated securities, today from three up to fifty years.
 > 1 N: "Centre: T-Bills (91 / 182 / 364 d) · CMBs (< 91 d) · Dated: 3, 5, 7, 10, 15, 30, 40, 50 y (calendar Oct 2026–Mar 2027) · 30-y Sovereign Green Bonds" [F2, F3, F4, F36]
 
-N016 · States issue only dated bonds: State Government Securities, once called State Development Loans.
+N015a · Older guides still print five to forty years for dated G-secs; go by today's calendar of three to fifty. R-B-I's Public Debt Office keeps the register.
+> 1 C: trap card "Dated G-secs 5–40 y = old books ✗ · today 3–50 y ✓ · registry: RBI's PDO" [F3, F36]
+
+N016 · States issue only dated bonds: State Government Securities, once called State Development Loans. They too pay half-yearly coupons on a face value of one hundred rupees.
 > 1 N: "States: only dated — State Government Securities (SGS / old SDL)" [F2]
+
+N016a · A December twenty twenty-five paper put these in three statements and asked which were correct. Know the basics well enough to judge each one.
+> 1 C: card "Dec 2025: SDLs in 3 statements · judge each" [F2]
+
+N016b · R-B-I sells them all in auctions on e-Kuber, its own platform. Small investors may bid non-competitively: up to five per cent of a Central issue, ten per cent of a State issue, at the average price.
+> 1 N: "e-Kuber auctions · non-competitive: up to 5% Central · 10% State · at average price" [F17]
+
+N016c · Why does a bank hold gilt-edged paper beyond its S-L-R? It keeps the book safe and liquid, earns a steady coupon, and can be sold any day. A June twenty twenty-six paper asked exactly this.
+> 1 N: "Why gilts beyond SLR? safe + liquid · steady coupon · sellable any day (Jun 2026)" [F2]
 
 N017 · Holiday rule: a coupon falling on a holiday is paid the next working day; a redemption, the previous working day.
 > 1 N: "Coupon on holiday → NEXT working day" [F3] · then 1 N: "Maturity on holiday → PREVIOUS working day" [F3]
@@ -89,6 +102,12 @@ N024 · Do STRIPS cover only Central G-Secs? Not any more. That rule expanded on
 
 N025 · All transferable S-L-R Central G-Secs qualify, plus fixed-coupon State Government Securities up to fourteen years left, with a thousand crore outstanding.
 > 1 N: "STRIPS: Centre (any tenor) + SGS (≤14y, ≥₹1,000 cr)" [F8]
+
+N025a · The reverse step is reconstitution: the stripped pieces are put back together into the original G-sec, again on e-Kuber. STRIPS and reconstitution came up again and again in December twenty twenty-six.
+> 1 N: "Reconstitution = STRIPS put back into the original G-sec (e-Kuber) · Dec 2026, many times" [F7]
+
+N025b · A bank may strip eligible G-secs it holds in A-F-S or F-V-T-P-L, and stripping itself books no profit or loss.
+> 1 N: "Strip from AFS or FVTPL (incl. HFT) · no P&L on stripping" [F8]
 
 N026 · Fifth, callable bonds let the issuer redeem early when rates fall; putable bonds let the investor exit when rates rise.
 > 1 N: "5. Callable (issuer right, caps upside) · Putable (investor floor)" [F9] · then 1 N: "Listed corp debt: 1-yr lock-in, 21-day notice" [F9, F10]
@@ -143,8 +162,11 @@ N046 · Now we solve Meera's puzzle. A bond's fair price equals the present valu
 N047 · Quick JAIIB refresher: to discount without a power key, divide repeatedly by one plus the rate.
 > 1 S: 8-function calculator diagram "÷ (1 + r) once per period" [F24]
 
-N048 · Write this down: when yields rise, the denominator grows, every cash flow shrinks, and the bond price falls.
+N048 · Write this down: when yields rise, the denominator grows, every cash flow shrinks, and the bond price falls. When yields fall, prices rise, but the coupons that come in must now be reinvested at lower rates.
 > 1 G: "bond price falls" · S: see-saw tilts (purple Yield ↑, amber Price ↓) [F26]
+
+N048a · Do not take a one-for-one shortcut. A one per cent rise in rates does not cut every price by one per cent; how much a price falls depends on its maturity and duration, which we measure next class.
+> 1 C: trap card "Rates +1% → every price −1%? ✗ · depends on maturity / duration (next class)" [F34]
 
 N049 · That explains Meera's screen: her coupon stayed fixed, while R-B-I's hike raised the discount rate and lowered bond prices.
 > 1 N: "Meera's answer: fixed coupon discounted at higher yield = lower price ✓" [F26]
@@ -241,6 +263,18 @@ N078 · For Y-T-M, the yearly gain is forty divided by four, ten rupees. Add the
 N079 · Average price is nine eighty. Ninety-four divided by nine eighty, times hundred: about nine point five nine per cent.
 > 1 B: box "YTM approx = 9.59%" · N: "Order: 8.40% < 8.75% < 9.59% ✓" [F28] · N: "approximation; exact YTM by trial ≈ 9.65 %"
 
+N079a · Now the semi-annual trap in Y-T-M. For a half-yearly bond, use the half-year coupon over half-year periods, find the half-year yield, then double it.
+> 1 C: card "Semi-annual YTM: half coupon · double periods · half-year yield × 2" [F28]
+
+N079b · Try it: a three-year G-sec, face value one hundred, eight per cent paid half-yearly, priced at ninety-six. What is its approximate annual Y-T-M?
+> 1 N: "3-yr G-sec · 8% half-yearly · price 96 · annual YTM?" · H: 10 s [F28]
+
+N079c · Coupon per half-year is four. Gain to par is four rupees over six half-years: zero point six six six seven. Add them: four point six six six seven.
+> 1 N: "4 + (4 ÷ 6 = 0.6667) = 4.6667" [F28]
+
+N079d · Average price is ninety-eight. Divide: four point seven six per cent a half-year. Double it: nine point five two per cent a year. Stopping at four point seven six is the trap.
+> 1 N: "4.6667 ÷ 98 × 100 = 4.76% half-year × 2 = 9.52% ✓ · 4.76 = trap ✗" [F28]
+
 N080 · Now step to secondary trading between coupon dates. The quoted screen price is the clean price.
 > 1 N: "Clean Price = quoted price (excludes accrued interest)" [F29]
 
@@ -312,7 +346,7 @@ N101 · A flat curve shows similar yields across tenors; an inverted curve slope
 N102 · Desks also read a zero coupon yield curve, which avoids Y-T-M's same-rate reinvestment assumption.
 > 1 N: "ZCYC (Spot Curve): zero-coupon yields, no constant-reinvestment assumption" [F7, F33]
 
-N103 · Even default-free G-Secs carry interest-rate risk, reinvestment risk on coupons, and liquidity risk in thin papers.
+N103 · Even default-free G-secs carry interest-rate risk, larger for longer maturities; reinvestment risk on coupons when rates fall; and liquidity risk in thin papers.
 > 1 N: "G-Sec risks: Interest-rate · Reinvestment · Liquidity" [F34]
 
 N104 · Corporate bonds add credit risk, while callable bonds add call risk when falling rates trigger early redemption.
@@ -329,6 +363,72 @@ N107 · Answers: one, lower, because an inverted curve slopes downward; two, zer
 
 N108 · Sovereign bonds still carry rate, reinvestment and liquidity risk, and the curve maps rates across time.
 > 1 M: Mind Map C (6 o'clock) → "Bonds → Yield Curve & Risks" [F33, F34]
+
+N108a · Let's give Meera one more purchase, where each number feeds the next. Meera buys ten crore face value of an eight point one zero per cent G-sec, half-yearly, two years left, at a clean price of ninety-eight, forty days after its last coupon.
+> 1 S: case board "Meera · ₹10 cr FV · 8.10% G-sec · half-yearly · 2 y left · clean 98.00 · 40 days after coupon" [F28, F30]
+
+N108b · Step one: its current yield?
+> 1 N: "Step 1: current yield?" · H: 8 s [F27]
+
+N108c · Eight point one zero divided by ninety-eight, times hundred: eight point two seven per cent. Above the coupon, because the price is below par.
+> 1 N: "8.10 ÷ 98 × 100 = 8.27% ✓" [F27]
+
+N108d · Step two: its approximate annual Y-T-M, the semi-annual way?
+> 1 N: "Step 2: approx. annual YTM?" · H: 10 s [F28]
+
+N108e · Four point zero five a half-year, plus a gain of two rupees over four half-years, zero point five zero: four point five five. Divide by the average price, ninety-nine: four point five nine six per cent. Double it: about nine point one nine per cent.
+> 1 N: "4.05 + (2 ÷ 4 = 0.50) = 4.55 · ÷ 99 = 4.596% × 2 ≈ 9.19% ✓" [F28]
+
+N108f · See the order for a discount bond: Y-T-M nine point one nine, above current yield eight point two seven, above the coupon eight point one zero.
+> 1 N: "Discount bond: YTM 9.19 > CY 8.27 > coupon 8.10" [F28]
+
+N108g · Step three: accrued interest and dirty price per hundred?
+> 1 N: "Step 3: accrued + dirty per 100?" · H: 8 s [F30]
+
+N108h · Thirty by three-sixty: eight point one zero times forty, divided by three sixty, is ninety paise. Dirty price: ninety-eight rupees ninety paise.
+> 1 N: "8.10 × 40 ÷ 360 = 0.90 · dirty 98.90 ✓" [F30]
+
+N108i · Step four: what does South Bank pay, and where does the broken-period interest go?
+> 1 N: "Step 4: cash paid? BPI where?" · H: 8 s [F30, F31]
+
+N108j · Nine crore eighty-nine lakh in all. Nine lakh of it is broken-period interest, charged to Profit and Loss, never added to cost.
+> 1 N: "₹9.89 cr paid · ₹9 lakh BPI → P&L, not cost ✓" [F31]
+
+N108k · Six questions from past papers, rebuilt with our numbers. Question one: which of these is not an approved S-L-R security: Central dated G-secs, Cash Management Bills, STRIPS, or the Government's oil and fertiliser special bonds?
+> 1 S: board "Past-exam round" · 2 N: "Not SLR? dated G-secs · CMBs · STRIPS · oil / fertiliser bonds" · H: 5 s [F14]
+
+N108l · The oil and fertiliser bonds. Special securities, like corporate bonds, are non-S-L-R.
+> 1 N: "Oil / fertiliser special bonds ✓ (non-SLR)" [F14]
+
+N108m · Question two, no options, type the answer. A bond has a six point four zero per cent coupon on face value one hundred and trades at ninety-six. Its current yield to two decimals?
+> 1 N: "6.40% coupon · price 96 · CY = ?" · H: 8 s [F27]
+
+N108n · Six point six seven per cent: six point four zero divided by ninety-six, times hundred.
+> 1 N: "6.40 ÷ 96 × 100 = 6.67% ✓" [F27]
+
+N108o · Question three: market rates fall sharply while a bank holds fixed-coupon G-secs. What happens to their prices, and to reinvestment risk?
+> 1 N: "Rates fall: price? reinvestment risk?" · H: 5 s [F34]
+
+N108p · Both go up. Lower discount rates lift prices, and coupons must be reinvested at lower yields.
+> 1 N: "Price ↑ · reinvestment risk ↑ ✓" [F34]
+
+N108q · Question four: in State Government Security auctions, up to what share may go to non-competitive bidders?
+> 1 N: "SGS auction: non-competitive share?" · H: 4 s [F17]
+
+N108r · Ten per cent. Five per cent is the Central figure; that is the trap.
+> 1 N: "10% ✓ · 5% = Central ✗" [F17]
+
+N108s · Question five: what is reconstitution in G-secs?
+> 1 N: "Reconstitution = ?" · H: 4 s [F7]
+
+N108t · Putting stripped coupons and principal back together into the original bond, on e-Kuber.
+> 1 N: "STRIPS → back into the original bond (e-Kuber) ✓" [F7]
+
+N108u · Question six, type the answer. A nine per cent G-sec quotes a clean price of one hundred two fifty, sixty days after its coupon. Its dirty price per hundred?
+> 1 N: "9% G-sec · clean 102.50 · 60 days · dirty = ?" · H: 8 s [F30]
+
+N108v · One hundred four rupees. Nine times sixty, divided by three sixty, is one rupee fifty of accrued interest, added to the clean price.
+> 1 N: "9 × 60 ÷ 360 = 1.50 · dirty 104.00 ✓" [F30]
 
 ## Close
 

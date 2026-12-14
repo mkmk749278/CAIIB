@@ -409,3 +409,5 @@ D06b) · 10 profit planning and RAROC (D07, D07b). Colour code: **green = standa
   D1.1–D6.3 (D2 and D4 as links to B); trap list includes the rule-version ones (ECL coming, wilful-defaulter change
   coming, SNFA income rule, PV01 cap removed, IFR not capital, daily deposit-rate publication).
 - **Question kinds**: all seven, at least once across the ten.
+
+**pq9 note (2026-12-14):** D01b now teaches the structural-liquidity caps (next day 5 %, 2–7 d 10 %, 8–14 d 15 %, 15–30 d 20 % of cumulative outflows) and one-step gap-sign sums in its case and round. D05 and the Module B liquidity lesson recall these caps; they do not teach them as new.

@@ -1,5 +1,6 @@
 # A17 · "NRE, NRO, FCNR(B), SNRR: one table you will never forget" · CLASS EDITION (script c3, with cue sheet)
 * Status: **c3 locked (2026-12-12, batch 4)**: strict Gemini listen-and-adjust 7/8 → 9/9 (`gemini_edits_batch4.md`), every edit checked; content review `course/bfm/_batches/review_batch4.md` 0 H / 0 M / 1 L (S-N-R-R left for N031, where it is spelled out). Previous version kept as `script_class_c2.md`. Earlier: **c2 locked**, 2026-11-24: Gemini draft c1 (Gemini 4 Neon with the `caiib-bfm-lesson` skill and Deep Research), cross-model review by Claude (`review_c1.md`: every key row checked in the RBI text, 6 fixes applied). c1, 2026-11-24.
+- **pq4 (2026-12-14) LOCKED: past-question pass, batch 4** (Gemini audit + edits checked by Claude; `course/bfm/_batches/review_pastq4.md` 0 H / 5 M / 13 L fixed).
 * Plan: course/bfm/A/plans_A.md §A17 (all 9 v3 depth additions covered: RFC/RFC(D), POA limits, Forms 145/146 [formerly 15CA/15CB], FCNR(B) interest conventions, SNRR 2025–2026 rules, PIO/OCI, OCBs, NDI Rules Sch. III/IV investments, Ch. IX immovable property). Course order: A16b → A17 → A18.
 * Syllabus: A3.4 (NRI banking), A3.5 (NRI accounts: rupee and foreign currency accounts), A3.6 (Facilities to NRIs — investments and property headlines; loans in A18).
 * Facts: `research/bfm/facts/A3.4-A3.6_A17.md`, rows cited as [F1]–[F34]. Sums: `numericals.md` (re-solved by Claude, all match). Practice: `practice.md`.
@@ -27,8 +28,8 @@ N002 · Last class's homework first: sixty thousand fees, forty thousand O-D-I, 
 N003 · One hundred thousand dollars. One more from last class: maximum cash allowed when buying travel forex?
 > 1 N: "USD 100,000 left ✓" · 2 S: card "travel forex cash limit?" · H: 3 s
 
-N004 · Below fifty thousand rupees per journey. Today matters: N-R-I accounts appeared in six of seven exam cycles.
-> 1 N: "< ₹50,000 ✓" · 2 C: Importance Map badge "6/7 cycles · 21 mentions"
+N004 · Below fifty thousand rupees per journey. Today matters: N-R-I accounts have come up in almost every recent paper, December twenty twenty-six most of all.
+> 1 N: "< ₹50,000 ✓" · 2 C: Importance Map badge "asked almost every cycle · most in Dec 2026"
 
 N005 · By the end, you'll fill the whole four-account table from memory. No heavy jargon, just one cabinet.
 > 1 S: four-drawer cabinet outline appears on the notebook page
@@ -108,8 +109,14 @@ N026 · N-R-E and F-C-N-R-B are only for N-R-Is and P-I-Os or O-C-Is. N-R-O and 
 N027 · Joint holding: N-R-E and F-C-N-R-B may be joint with other N-R-Is. A resident joins only if a relative, on former-or-survivor basis.
 > 1 N: "NRE/FCNR(B) joint: resident RELATIVE · former or survivor" [F9]
 
+N027a · Watch the exact words. With a resident joint holder, it is former-or-survivor, the N-R-I as the former. Never either-or-survivor. If the resident later moves abroad and becomes an N-R-I too, the two can hold it jointly as N-R-Is.
+> 1 C: trap card "resident joint holder: former-or-survivor (NRI = former) ✓ · either-or-survivor ✗" [F9]
+
 N028 · That relative operates only via Power of Attorney during the holder's life. N-R-O allows any resident on former-or-survivor basis.
 > 1 N: "NRO joint: any resident · former or survivor" [F9]
+
+N028a · Nomination is allowed too. If the nominee lives abroad, the bank may send the balance of a deceased holder's N-R-E account to that non-resident nominee.
+> 1 C: card "nomination allowed · deceased holder's NRE balance may be remitted to a non-resident nominee" [F37]
 
 N029 · N-R-E and N-R-O are rupees: savings, current, recurring, or fixed deposits. Minimum fixed deposit: one year N-R-E, seven days N-R-O.
 > 1 N: "NRE/NRO: ₹ · SB/CA/RD/FD (min FD: 1 yr / 7 d)" [F10, F11]
@@ -129,11 +136,23 @@ N033 · From June twenty twenty-six, R-B-I dropped the business-interest and ten
 N034 · Back to Meera's salary and rent. Foreign salary goes straight into N-R-E, fully repatriable. What about her Kochi flat rent?
 > 1 S: Meera's rent arrow hovers between NRE and NRO · H: 3 s
 
+N034a · And dollar notes she brings in person on a visit? They can go into N-R-E, with a Currency Declaration Form where customs needs one.
+> 1 C: card "notes brought in person on a visit → NRE · with CDF where customs needs one" [F36]
+
 N035 · Indian income — rent, pension, or L-R-S rupee gifts — enters N-R-O. On moving abroad, your resident account becomes N-R-O.
 > 1 N: "NRO credits: Indian dues, LRS gifts · resident a/c → NRO on leaving" [F13, F16]
 
+N035a · Sale money from an inherited flat in India also goes into N-R-O, never straight into N-R-E. From there it goes out within the yearly one-million-dollar cap.
+> 1 C: card "inherited flat sale → NRO, never straight to NRE · out within USD 1 m a FY" [F14]
+
+N035b · This N-R-E versus N-R-O split has come up again and again: June twenty twenty-three, December twenty twenty-three, June twenty twenty-six and December twenty twenty-six.
+> 1 C: past-exam tag "Jun 2023 · Dec 2023 · Jun 2026 · Dec 2026: NRE vs NRO"
+
 N036 · The exception: local current income — rent, dividend, pension — may enter N-R-E if verified and tax is paid.
 > 1 B: box "NRE exception: current income if tax paid" [F12]
+
+N036a · One small N-R-E rule that got asked in June twenty twenty-six: a bank may let an N-R-E savings account run short by up to fifty thousand rupees, for at most two weeks, cleared by money from abroad or another N-R-E or F-C-N-R-B account.
+> 1 C: card "NRE savings overdrawing: up to ₹50,000 · max 2 weeks · cleared from abroad or NRE / FCNR(B)" [F35] · 2 C: past-exam tag "Jun 2026"
 
 N037 · What leaves N-R-O abroad? Current income is freely repatriable after tax. Balances and asset sales cap at one million dollars per financial year.
 > 1 N: "NRO repatriation: current income FREE + USD 1M/FY balances" [F14]
@@ -155,6 +174,9 @@ N042 · One more trap: Power of Attorney holders. Meera's brother holds her N-R-
 
 N043 · Can he gift five lakh or remit to a friend? Never. P-O-A holders cannot gift, pay third parties abroad, or transfer between N-R-E accounts.
 > 1 B: box "POA CANNOT: gift, 3rd-party remit, transfer to other NRE/NRO" [F17]
+
+N043a · Notice how the asking has changed. Earlier papers asked a one-line definition. Now joint holding and Power of Attorney sit inside a branch story or a three-statement check.
+> 1 B: write "then: one-line definitions → now: branch story · 3-statement check"
 
 N044 · Note one loan line: rupee loans against N-R-E deposits cannot be repatriated abroad. All N-R-I loans come next class.
 > 1 N: "Loan vs NRE: no repatriation (full rules A18)" [F18]
@@ -186,11 +208,17 @@ N051 · N-R-E is in rupees. If the rupee weakens before Meera converts back, she
 N052 · F-C-N-R-B is in dollars. The bank must return exact dollars whatever the rupee does. So in F-C-N-R-B, the bank bears exchange risk.
 > 1 N: "FCNR(B) → bank bears FX risk" [F19]
 
+N052a · A classic trap: dollars sent abroad from a dollar F-C-N-R-B deposit involve no conversion at all, so ignore any rupee rates planted in the question.
+> 1 C: trap card "USD out of a USD FCNR(B): no conversion · ignore planted rupee rates"
+
 N053 · Rate ceilings today: N-R-E and N-R-O rates cannot be higher than the bank's comparable domestic rupee term deposits.
 > 1 N: "NRE/NRO ceiling ≤ comparable domestic ₹ TD" [F20]
 
 N054 · F-C-N-R-B ceilings: Overnight Alternative Reference Rate, A-R-R, or Swap plus two-fifty basis points for one to under three years, plus three-fifty for three to five.
 > 1 N: "FCNR(B) ceiling: ARR/Swap +250 bps (1–<3y) · +350 bps (3–5y)" [F20]
+
+N054a · Older books quote L-I-B-O-R-based ceilings here. L-I-B-O-R has ended; today it is the overnight A-R-R or swap rate, plus two-fifty or three-fifty basis points.
+> 1 C: trap card "LIBOR-based ceilings (old books) ✗ · today ARR / swap + 250 / + 350 bps ✓" [F20, F21]
 
 N055 · Trap alert! In June twenty twenty-six, R-B-I briefly lifted three-year N-R-E and F-C-N-R-B ceilings with C-R-R, S-L-R, and swap relief.
 > 1 C: trap card "HISTORY: Dec 2024 +400/+500 (ended Mar 2025) · Jun 2026 ceiling lift (cut to 31 Aug 2026)" vs "31 DEC 2026: normal +250/+350 bps" [F21]
@@ -218,6 +246,9 @@ N062 · Now F-C-N-R-B interest rules: three-sixty days a year, compounded every 
 
 N063 · Breaking F-C-N-R-B before one year pays zero interest. Overdue deposits renewed within fourteen days earn the lower rate. Interest rounds to two decimals.
 > 1 N: "<1 yr = 0% · overdue ≤14d = lower rate · round 2 dec" [F22, F23] · H: 3 s
+
+N063a · The one-to-five-year band, and no interest below one year, came up in December twenty twenty-four, December twenty twenty-five, June twenty twenty-six and December twenty twenty-six.
+> 1 C: past-exam tag "Dec 2024 · Dec 2025 · Jun 2026 · Dec 2026: FCNR(B) 1–5 years"
 
 N064 · Worked sum, calculators out. Meera deposits twenty thousand dollars in F-C-N-R-B for one year, three-sixty-five days, at five percent. Illustrative.
 > 1 S: sum card "USD 20,000 · 365 days · 5.00% p.a. (illustrative)" [F31]
@@ -314,6 +345,57 @@ N092 · No, plantations can only be inherited. And her drawer at home: R-F-C is 
 
 N093 · Back to Meera: salary enters N-R-E; rent enters N-R-O, and enters N-R-E only when verified and tax-paid.
 > 1 S: opening buttons resolve: "Salary → NRE ✓ · Rent → NRO (or NRE if tax paid) ✓" [F12, F13]
+
+N093a · Now a branch case in today's style, where you work out each figure yourself.
+> 1 S: case board "South Bank Pune · returning NRI"
+
+N093b · Mr Suresh, an Indian citizen, has worked in London for eight years. Next month he returns home for good. He walks into South Bank's Pune branch.
+> 1 B: write "Mr Suresh · London 8 years · returns next month"
+
+N093c · First, his N-R-O fixed deposit matures today with two lakh fifty thousand rupees of interest. No surcharge, no treaty certificate. Total T-D-S, and the net interest credited?
+> 1 N: "Step 1: NRO FD interest ₹2,50,000 · TDS?" · H: 8 s
+
+N093d · Thirty per cent: seventy-five thousand. Four per cent cess on that: three thousand. Total T-D-S seventy-eight thousand rupees, thirty-one point two per cent. Net credited: one lakh seventy-two thousand.
+> 1 S: keys "250000 × 30 % = 75000 · 75000 × 4 % = 3000 · 75000 + 3000 = 78000" · 2 N: "TDS ₹78,000 · net ₹1,72,000 ✓" [F33]
+
+N093e · Second, he holds a one-year F-C-N-R-B deposit of forty thousand dollars at four point five per cent, three hundred and sixty-five days, maturing in three months. Must he break it on return, and what will it pay at maturity?
+> 1 N: "Step 2: FCNR(B) USD 40,000 · 4.5 % · 365 days" · H: 12 s
+
+N093f · No need to break it. An F-C-N-R-B deposit may run to maturity at the contracted rate, even after he returns.
+> 1 N: "runs to maturity ✓"
+
+N093g · The sum. First one hundred and eighty days: forty thousand times four point five per cent times one-eighty over three-sixty, nine hundred. Principal forty thousand nine hundred. Next one-eighty days: nine hundred and twenty point two five. Principal forty-one thousand eight hundred and twenty point two five.
+> 1 S: keys "40000 × 4.5 % × 180 ÷ 360 = 900 · 40900 × 4.5 % × 180 ÷ 360 = 920.25"
+
+N093h · Last five days: forty-one thousand eight hundred and twenty point two five, times four point five per cent, times five over three-sixty: twenty-six point one four. Maturity: forty-one thousand eight hundred and forty-six dollars and thirty-nine cents.
+> 1 S: keys "41820.25 × 4.5 % × 5 ÷ 360 = 26.14" · 2 N: "USD 41,846.39 ✓"
+
+N093i · Before the mixed check, a past-exam round of four.
+> 1 S: past-exam round board "four questions"
+
+N093j · One, a three-statement check. One: an N-R-I can add his resident father to an N-R-E account on either-or-survivor basis. Two: a resident Power of Attorney holder on an N-R-E account can pay the holder's local bills. Three: that holder can remit money abroad to the account holder himself. Which hold true?
+> 1 N: "Q1 · statements 1, 2, 3" · H: 6 s
+
+N093k · Two and three. With a resident, it is former-or-survivor only.
+> 1 N: "2 and 3 ✓"
+
+N093l · Two, a mini-case. Kavita leaves Bengaluru for a two-year master's in Munich. Her elder brother, who works in Muscat, visits Bengaluru for two months. What happens to Kavita's savings account, and to her brother's N-R-E account?
+> 1 N: "Q2 · Kavita to Munich · brother visits" · H: 6 s
+
+N093m · Kavita's becomes N-R-O: a student going abroad is a non-resident under FEMA. Her brother's N-R-E carries on: a short visit changes nothing; only a permanent return does.
+> 1 N: "Kavita: NRO ✓ · brother: NRE continues ✓"
+
+N093n · Three. How much may a bank let an N-R-E savings account run short, and for how long?
+> 1 N: "Q3 · NRE overdrawing?" · H: 5 s
+
+N093o · Up to fifty thousand rupees, for at most two weeks.
+> 1 N: "₹50,000 · 2 weeks ✓"
+
+N093p · Four. An N-R-I sells a flat he inherited in Chennai. Which account takes the sale money: N-R-E or N-R-O?
+> 1 N: "Q4 · inherited flat sale: which account?" · H: 5 s
+
+N093q · N-R-O. From there it can go abroad within one million dollars a financial year.
+> 1 N: "NRO ✓"
 
 N094 · Mixed check. One: which account pays zero interest and allows N-R-O transfers within one million dollars since June twenty twenty-six?
 > 1 S: mixed-check card · H: 4 s

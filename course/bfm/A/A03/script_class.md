@@ -1,5 +1,6 @@
 # A03 · "Four rates in two minutes" · CLASS EDITION (script c3, with cue sheet) · DRILL (N)
 
+- **pq1 (2026-12-14) LOCKED: past-question pass, batch 1** (owner: "cover all previous questions… tell traps, how the examiner asks, how it was asked earlier… case studies"): recalls `research/bfm/recalls/bank_mapped.csv` audited by Gemini (`gemini_edits_pastq1.md`), every edit checked by Claude (out-of-lesson additions dropped and their rows remapped, [FACT?] lines verified or dropped, round questions made new), past-exam mentions only for cycles in the rows, a today's-style case and a past-exam round; content review `course/bfm/_batches/review_pastq1.md` ADOPT WITH FIXES, 2 H / 13 M / 14 L, all fixed.
 - **Status**: **c5 locked (2026-12-12, batch 1)**: strict Gemini listen-and-adjust 7/6 → 9/9 (`gemini_edits_batch1.md`), every edit checked (give-aways and "real" removed, cues tidied); content review `course/bfm/_batches/review_batch1.md` 0 H / 1 M / 3 L, M and Ls fixed except L3 (N030 rewording, kept: it names quote and margin, the learner still builds the rate). Previous version kept as `script_class_c4.md`. Earlier: **c4 (2026-12-06, exam test v1)**: cue-only note on N021a's card: FEDAI Rule 5.8 leaves rounding of the rupee amount to bank policy; our sums use 4-decimal rates (F14; `c4_changes.md`); spoken lines unchanged. Earlier **c3 locked, 2026-11-21**: re-review `review_c2.md` ADOPT WITH FIXES (0 H, 1 M, 6 L), all applied; no further re-review needed. c2, 2026-11-21: all High and Medium findings of the three c1 reviews fixed (`review_ack_c1.md`). c1, 2026-11-21. Standard style, drill format: the time goes to sums (`course/spec/lesson_spec.md`).
 - **Plan**: `course/bfm/A/plans_A.md` §A03. Course order v4: A02 → **A03** → A04.
 - **Syllabus**: A1.6 (FEDAI merchant-rate rules), A1.7 (forex arithmetic).
@@ -52,6 +53,24 @@ N009 · Point nine nine eight five. And plus point one two percent?
 N010 · One point zero zero one two. Good. That's all the tools we need.
 > 1 N: "× 1.0012 ✓"
 
+N010a · One quick check on how margins are written. Sometimes the exam gives the margin not as a percent, but in flat paise—say, twenty-five paise or thirty paise.
+> 1 C: card "margin in flat paise?"
+
+N010b · Convert paise to rupees by dividing by one hundred: twenty-five paise is point two five, and thirty paise is point three zero. Then just press minus on the bid for buying, or plus on the ask for selling—never multiply by a percent.
+> 1 S: "25 paise = 0.25 · 30 paise = 0.30" · 2 S: "buying: bid − · selling: ask +"
+
+N010c · Watch the examiner's trap here: a common slip is writing thirty paise as point zero zero three zero instead of point three zero, or pressing multiply when the question gave flat paise.
+> 1 C: trap card "30 paise ≠ 0.0030 · no × %"
+
+N010d · Try one right now. Interbank dollar is eighty point zero zero two five, eighty point zero zero seven five, and the margin is twenty-five paise. What are the T-T buying and T-T selling rates?
+> 1 S: "80.0025 / 80.0075 · margin 25 paise" → TT buy? TT sell? · H: 5 s
+
+N010e · For T-T buying, press eighty point zero zero two five, minus point two five, equals seventy-nine point seven five two five. For T-T selling, press eighty point zero zero seven five, plus point two five, equals eighty point two five seven five.
+> 1 S: "80.0025 − 0.25 = 79.7525" · 2 S: "80.0075 + 0.25 = 80.2575"
+
+N010f · Flat-paise T-T rate sums like this turned up in the December twenty twenty-five exam, and margin-based exchange-rate calculations showed up again in December twenty twenty-six.
+> 1 C: chip "past exams: Dec 2025 · Dec 2026"
+
 ## Chapter 2 · Four rates from one quote
 
 N011 · Sum one, I do it with you. Press along. The interbank dollar is eighty-five point six zero, eighty-five point six two.
@@ -93,6 +112,9 @@ N018 · Bill selling. Press times one point zero zero one five, right on that fu
 N018a · Eighty-five point eight five one three.
 > 1 B: box "bill selling 85.8513"
 
+N018b · One bridge, for when a sum asks for a forward T-T or bill rate. The forward premium or discount goes onto the spot bid or ask first, and the margin comes after. We drill those in the forwards class.
+> 1 S: "spot ± premium/discount → then margin" · 2 N: "forwards class"
+
 N019 · Four rates, one quote. That's sum one. Now sum two, and you do the last step.
 > 1 S: the four boxes on the ladder · 2 N: "sum 2: you finish it"
 
@@ -104,6 +126,9 @@ N021 · Which rate? T-T buying, because the money comes in electronically. Ninet
 
 N021a · And the exam convention for every rupee amount: multiply by the rate rounded to four decimals.
 > 1 C: card "exam convention: rupees = amount × rate rounded to 4 decimals" [F1] · 2 C: small note on the card "FEDAI Rule 5.8: the rupee amount is rounded off or settled in actual paise, per the bank's own policy · rate steps (4 decimals, or e.g. 0.0025) are bank practice, not a FEDAI rule · our sums: rate to 4 decimals, rupees to paise; follow the question if it says otherwise" [F14] (c4, exam test v1)
+
+N021b · Under FEDAI Rule five point eight, each bank decides whether to round the final rupee settlement or settle in actual paise; quoting rates to four decimals is market and exam convention, so always follow any other rounding the question states.
+> 1 C: rule card "FEDAI 5.8: rupee amount rounded or in actual paise · bank's choice"
 
 N022 · Now your step. How many rupees for five thousand euros? Pause and press.
 > 1 S: blank "₹ = ?" · H: 12 s
@@ -129,6 +154,12 @@ N028 · Now, did anyone get one fourteen point eight five nine three? Then you a
 N029 · In the exam, both numbers may be in the options. The two-step answer is right, unless the question says the margin is on the market rate.
 > 1 B: underline "two steps"
 
+N029a · Remember the override rule too: if the customer already has a booked forward contract, that booked rate applies, not the card.
+> 1 C: rule card "booked forward contract → contract rate beats the card"
+
+N029b · Watch the trap here: the examiner may give an extra rate you do not need—such as a spot bid when you are retiring an import bill—or plant both the one-step and two-step numbers in the options.
+> 1 C: trap card "extra rate you don't need · one-step vs two-step bill selling in the options"
+
 N030 · Sum four, quickly. Twenty-five thousand dollars, an export bill bought at sight—meaning payable when presented—on sum one's quote: bid eighty-five point six zero, bill buying margin point one five percent. Rate first, then rupees. Pause.
 > 1 S: card "export bill USD 25,000 bought · quote of sum 1"; sum 1 answer boxes stay on screen · H: 15 s
 
@@ -146,6 +177,15 @@ N034 · The full one. Usually the answer comes out the same. But use the full fi
 
 N035 · [seriously] What your fingers should keep: buying from the bid, selling from the ask, and bill selling in two steps.
 > 1 S: the four answer boxes; finished parts dim to grey
+
+N035a · Before we test the eight branch deals, add one quick skill: picking the better quote when two banks give you rates.
+> 1 C: card "two banks: which quote is better?"
+
+N035b · Suppose a customer is remitting funds abroad. The bank sells foreign currency at T-T selling, so the better quote for the customer is the lower rupee rate—fewer rupees paid per dollar. If the customer is receiving an inward remittance, the bank buys at T-T buying, so the better quote is the higher rupee rate—more rupees received per dollar.
+> 1 S: "remit out → lower ask wins" · 2 S: "receive in → higher bid wins"
+
+N035c · That two-bank comparison has come up in past exams as far back as June twenty nineteen, and the trap is picking the lower rate for an inward remittance or mixing up T-T buying with T-T selling.
+> 1 C: chip "past exams: since Jun 2019"
 
 ## Chapter 3 · Eight deals, eight rates
 
@@ -199,7 +239,7 @@ N051 · [seriously] Every deal on that board came down to two questions. Is the 
 
 ## Chapter 4 · No options
 
-N052 · Now, some exam sums come with no options. You key in the answer. So all four decimals, and paise, must be right. Three quick ones.
+N052 · Now, some exam sums come with no options. You key in the answer. Earlier papers gave four options on every forex sum, so you could work back from them or guess. In recent papers, December twenty twenty-six most of all, candidates report fifteen to twenty questions with no options, forex rates to four decimals among them. So all four decimals, and the paise, must be right. Three quick ones.
 > 1 S: chapter title "4 · No options"; a blank answer box with a keypad · H: 3 s
 
 N052a · One. An N-R-I's F-C-N-R deposit of thirty thousand dollars matures, paid in rupees. Interbank eighty-five point four zero, eighty-five point four two. T-T buying margin point zero eight percent. Rupees? Pause.
@@ -226,6 +266,78 @@ N052g · Fifty-seven point four five, times one point zero zero one five. Fifty-
 N053 · If you forgot to divide by a hundred, you got a crore-sized answer. Always check that the rupees look sensible.
 > 1 B: box "sense check: does the rupee amount look right?"
 
+N053a · Now let's work a full branch case study in today's exam style. Multi-question forex cases have come up in past exams in almost every cycle since February twenty twenty-two. Today's cases rarely hand you the intermediate rate—you derive each one yourself and ignore distractor data.
+> 1 C: case card "today's style · derive every step"
+
+N053b · Here is the branch desk for the day. Interbank dollar is eighty-four point four zero zero zero, eighty-four point four four zero zero. The case also gives the R-B-I repo rate, six percent. The branch's margins: T-T buying, point one zero percent off the bid; T-T selling, point one zero percent on the ask; bill selling, a further point one five percent on T-T selling; bill buying, point one five percent off the bid.
+> 1 S: desk "84.4000 / 84.4400 · repo 6.00% · TT buy −0.10% · TT sell +0.10% · bill sell +0.15% on TT sell · bill buy −0.15%"
+
+N053c · Notice that repo rate? Pure distractor data. Ignore it completely.
+> 1 B: strike "repo 6.50%: distractor"
+
+N053d · Case question one. An exporter receives an inward remittance of fifteen thousand dollars. Find the T-T buying rate and the rupees credited to the exporter's account. Press along.
+> 1 S: Q1 "$15,000 in → TT buying? ₹?" · H: 8 s
+
+N053e · Inward remittance means T-T buying, from the bid, less point one zero percent. Press eighty-four point four zero zero zero, times point nine nine nine, equals eighty-four point three one five six. Now press fifteen thousand, times eighty-four point three one five six, equals twelve lakh, sixty-four thousand, seven hundred thirty-four rupees.
+> 1 S: "84.4000 × 0.999 = 84.3156 × 15000 = ₹12,64,734"
+
+N053f · Case question two—no options, key in the rate to four decimals. A corporate client remits twelve thousand dollars abroad for software licensing. Key in the T-T selling rate to four decimal places, and find the rupee debit.
+> 1 S: Q2 "$12,000 out → TT selling? ₹?" · H: 8 s
+
+N053g · Outward remittance means T-T selling, from the ask, plus point one zero percent. Press eighty-four point four four zero zero, times one point zero zero one, equals eighty-four point five two four four four, which rounds to eighty-four point five two four four. Now press twelve thousand, times eighty-four point five two four four, equals ten lakh, fourteen thousand, two hundred ninety-two rupees and eighty paise.
+> 1 S: "84.4400 × 1.001 = 84.5244 × 12000 = ₹10,14,292.80"
+
+N053h · Case question three—again, no options. An importer retires a sight import bill of ten thousand dollars with no forward cover. Key in the bill selling rate to four decimals, and find the rupees debited.
+> 1 S: Q3 "import bill $10,000 → bill selling? ₹?" · H: 10 s
+
+N053i · Import bill without cover means bill selling, in two steps from the ask. Press eighty-four point four four zero zero, times one point zero zero one zero, equals eighty-four point five two four four four. Keep that full figure on your screen, and press times one point zero zero one five, equals eighty-four point six five one two two six six six. Rounded to four decimals, eighty-four point six five one two. If you added point two five percent in one step, you got eighty-four point six five one one—one digit off, and wrong in a typed box. Now multiply by the rounded rate: ten thousand, times eighty-four point six five one two, equals eight lakh, forty-six thousand, five hundred twelve rupees.
+> 1 S: "84.44 × 1.0010 = 84.52444 × 1.0015 = 84.6512" → "₹8,46,512" · 2 B: strike "84.6511 one-step ✗"
+
+N053j · Case question four. An export bill of eight thousand dollars, bought earlier, comes back unpaid. Which rate applies, and how many rupees do you recover before interest and foreign bank charges?
+> 1 S: Q4 "export bill $8,000 unpaid → rate? ₹?" · H: 8 s
+
+N053k · Returned export bill means undo and flip, to T-T selling: the same eighty-four point five two four four you built for the remittance. Press eight thousand, times eighty-four point five two four four, equals six lakh, seventy-six thousand, one hundred ninety-five rupees and twenty paise.
+> 1 S: "flip → TT selling 84.5244 × 8000 = ₹6,76,195.20"
+
+N053l · Now, before we close, a quick past-exam round: six questions drawn from the patterns of past papers, in mixed exam forms. Calculators ready.
+> 1 C: card "past-exam round · 6 questions"
+
+N053m · Question one, no options. Interbank dollar is seventy-nine point five zero two five, seventy-nine point five zero seven five, and the T-T selling margin is thirty paise. Key in the T-T selling rate to four decimals.
+> 1 S: Q1 "79.5025 / 79.5075 · 30 paise → TT sell?" · H: 6 s
+
+N053n · Seventy-nine point eight zero seven five. Add point three zero for thirty paise directly to the ask of seventy-nine point five zero seven five.
+> 1 S: answer "79.8075"
+
+N053o · Question two. An exporter receives an inward remittance of twenty-five thousand dollars at a T-T buying rate of eighty-three point one two zero zero. How many rupees are credited?
+> 1 S: Q2 "$25,000 × 83.1200 = ?" · H: 6 s
+
+N053p · Twenty lakh, seventy-eight thousand rupees—twenty-five thousand times eighty-three point one two zero zero.
+> 1 S: answer "₹20,78,000"
+
+N053q · Question three, statements one, two, and three. Statement one: T-T buying comes down from the spot bid. Statement two: bill selling is built in two steps on the unrounded T-T selling rate. Statement three: a dishonoured export bill is recovered at bill buying. Which statements are correct: only one and two, only two and three, or all three?
+> 1 S: Q3 statements 1–3 · H: 6 s
+
+N053r · Only one and two. A returned export bill flips to T-T selling, never bill buying.
+> 1 S: answer "1 ✓ 2 ✓ 3 ✗ (TT selling)"
+
+N053s · Question four, a NOT question. Which of these is NOT settled at T-T buying: an inward remittance paid in rupees, a maturing F-C-N-R B deposit paid in rupees, a foreign cheque sent for collection after Nostro credit, or a foreign cheque purchased by the bank today?
+> 1 S: Q4 four deals, "NOT TT buying" boxed · H: 6 s
+
+N053t · A foreign cheque purchased by the bank today. Because the bank pays rupees before collecting abroad, exam sums apply bill buying.
+> 1 S: answer "cheque purchased today → bill buying"
+
+N053u · Question five. A customer must remit ten thousand dollars abroad. Bank A quotes eighty-five point four zero, eighty-five point four eight, and Bank B quotes eighty-five point three eight, eighty-five point five two, with no extra margin. Which bank gives the better rate, and what rate applies?
+> 1 S: Q5 "Bank A 85.40 / 85.48 · Bank B 85.38 / 85.52 · remit out" · H: 6 s
+
+N053v · Bank A at eighty-five point four eight. An outward remittance uses the selling ask rate, and the customer wants the lower rupee cost per dollar.
+> 1 S: answer "Bank A · 85.48"
+
+N053w · Question six. Interbank pound is one hundred ten point two zero, one hundred ten point two five. T-T selling margin is point one zero percent, and bill selling margin is point one five percent on T-T selling. What is the bill selling rate to four decimals?
+> 1 S: Q6 "£ 110.20 / 110.25 · TT sell 0.10% · bill 0.15%" · H: 8 s
+
+N053x · One hundred ten point five two five eight. Press one hundred ten point two five, times one point zero zero one zero, equals one hundred ten point three six zero two five, then times one point zero zero one five, equals one hundred ten point five two five seven nine, which rounds to one hundred ten point five two five eight.
+> 1 S: "110.25 × 1.0010 × 1.0015 = 110.5258"
+
 ## Close
 
 N054 · Now the map, built by you. Branch one. Where do buying rates start, and selling rates?
@@ -237,7 +349,7 @@ N055 · Buying from the bid, selling from the ask. Bill selling in two steps. Br
 N056 · T-T selling. Undo, flip. That's the map.
 > 1 M: node "which rate for which deal" fills; branch completes
 
-N057 · You can now build all four rates from one quote, pick the rate for eight common deals, and key in a no-options answer. If a sum went wrong, rewatch chapter two and press along.
+N057 · You can now build all four rates with percentage or flat-paise margins, compare bank quotes, pick the rate for eight common deals, work a multi-step branch case, and key in a no-options answer. If a sum went wrong, rewatch chapter two and press along.
 > 1 S: checklist ticks
 
 N058 · Homework. Take any quote you like, and build the four rates. Two minutes, on the calculator.
