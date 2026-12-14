@@ -20,34 +20,32 @@ repo: CAIIB id: B10 rows: 14 covered_before: 10 partly_before: 4 missing_before:
 ```
 N017 + | In a bank's quarterly risk report, even delayed repayments or overdue instalments from large borrowers signal credit risk before outright default happens, because cash-flow strain weakens repayment capacity. [FACT?]
 N017 + | For example, if three large textile borrowers delay their term-loan instalments by forty days, the branch flags rising credit risk immediately rather than waiting for formal default.
-N017 + | Identifying credit risk from borrower repayment delays and loan-level risk came up in past exams in June 2026 and December 2026.
+N017 + | Identifying credit risk from borrower repayment delays and loan-level risk came up in past exams, in June 2026.
 N017 + | Watch how the examiner frames this in a risk-report case: delayed repayments are buried alongside liquidity or market numbers, so link borrower payment delays directly to credit risk, not liquidity or operational risk.
 N062 | P-D, or Probability of Default, is the one-year chance of default. L-G-D, or Loss Given Default, is the loss percentage if default occurs: one minus recovery rate. [FACT?]
 N062 + | The full forms of P-D, L-G-D, and E-A-D and the Expected Loss formula came up in past exams in June 2023 and June 2026.
 N062 + | Watch two frequent traps on option-less Expected Loss numericals: multiplying by recovery rate or one minus L-G-D instead of L-G-D, and mixing up crore and lakh in the final answer.
 N073 + | Now let's work a full branch case in today's exam style across three different loan types, where you derive intermediate figures first.
-N073 + | Deccan Polymers Limited holds three facilities at your branch. Facility one is a forty crore term loan, fully drawn, P-D two per cent, recovery rate sixty per cent.
+N073 + | Krishna Polymers Limited holds three facilities at your branch. Facility one is a forty crore term loan, fully drawn, P-D two per cent, recovery rate sixty per cent.
 N073 + | Facility two is a cash credit limit with fifteen crore drawn, twenty-five crore undrawn at a twenty per cent credit conversion factor, P-D two per cent, recovery rate sixty per cent.
 N073 + | Facility three is a thirty crore performance guarantee at a fifty per cent credit conversion factor, P-D two per cent, recovery rate fifty per cent.
-N073 + | Step one, term loan Expected Loss. First find L-G-D: press one hundred, minus sixty, equals forty per cent. Now press forty, times two percent, times forty percent, equals. [hold 6s] Zero point three two crore, or thirty-two lakh.
-N073 + | Step two, cash credit E-A-D. Convert the undrawn portion first: press twenty-five, times twenty percent, equals five crore, plus fifteen drawn, equals. [hold 6s] Twenty crore E-A-D.
-N073 + | Now cash credit Expected Loss: press twenty, times two percent, times forty percent, equals. [hold 6s] Zero point one six crore, or sixteen lakh.
-N073 + | Step three, performance guarantee E-A-D. Press thirty, times fifty percent, equals. [hold 5s] Fifteen crore.
-N073 + | Guarantee L-G-D is one hundred minus fifty, which is fifty per cent. Now press fifteen, times two percent, times fifty percent, equals. [hold 6s] Zero point one five crore, or fifteen lakh.
-N073 + | Step four, total borrower Expected Loss across all three facilities. Press zero point three two, plus zero point one six, plus zero point one five, equals. [hold 5s] Zero point six three crore, or sixty-three lakh.
+N073 + | Step one, term loan Expected Loss. First find L-G-D: press one hundred, minus sixty, equals forty per cent. Now press forty, times two percent, times forty percent, equals. [hold 6s]
+N073 + | Zero point three two crore, or thirty-two lakh.
+N073 + | Step two, cash credit E-A-D. Convert the undrawn portion first: press twenty-five, times twenty percent, equals five crore, plus fifteen drawn, equals. [hold 6s]
+N073 + | Twenty crore E-A-D.
+N073 + | Now cash credit Expected Loss: press twenty, times two percent, times forty percent, equals. [hold 6s]
+N073 + | Zero point one six crore, or sixteen lakh.
+N073 + | Step three, performance guarantee E-A-D. Press thirty, times fifty percent, equals. [hold 5s]
+N073 + | Fifteen crore.
+N073 + | Guarantee L-G-D is one hundred minus fifty, which is fifty per cent. Now press fifteen, times two percent, times fifty percent, equals. [hold 6s]
+N073 + | Zero point one five crore, or fifteen lakh.
+N073 + | Step four, total borrower Expected Loss across all three facilities. Press zero point three two, plus zero point one six, plus zero point one five, equals. [hold 5s]
+N073 + | Zero point six three crore, or sixty-three lakh.
 N073 + | Notice how each facility type changes E-A-D before you ever touch the Expected Loss formula: term loans use drawn balance, working capital adds undrawn times C-C-F, and guarantees convert face value via C-C-F.
-N076 + | Let's write both formulas cleanly. R-A-R-O-C equals Risk-Adjusted Return divided by Economic Capital, where Risk-Adjusted Return is Interest Income plus Fee Income minus Operating Cost minus Expected Loss. [FACT?]
-N076 + | Economic Value Added, or E-V-A, equals Risk-Adjusted Return minus the capital charge, which is Economic Capital times Cost of Capital. [FACT?]
-N076 + | Why do both matter? Expected Loss is deducted first as a normal business cost, and E-V-A checks whether the remaining return beats the bank's cost of capital to create shareholder value.
-N076 + | Take a quick example. Interest income ninety-five crore, fee income fifteen crore, operating cost thirty crore, Expected Loss twenty crore, economic capital two hundred fifty crore, cost of capital fourteen per cent.
-N076 + | Step one, Risk-Adjusted Return: press ninety-five, plus fifteen, minus thirty, minus twenty, equals. [hold 6s] Sixty crore.
-N076 + | Step two, R-A-R-O-C: press sixty, divided by two hundred fifty, times one hundred, equals. [hold 6s] Twenty-four per cent.
-N076 + | Step three, capital charge and E-V-A: press two hundred fifty, times fourteen percent, equals thirty-five crore. Now press sixty, minus thirty-five, equals. [hold 6s] Twenty-five crore E-V-A.
-N076 + | Watch two examiner traps here: forgetting to deduct Expected Loss before dividing by economic capital, and confusing percentage R-A-R-O-C with rupee E-V-A.
-N086 + | Identifying CreditMetrics as J-P Morgan's model came up repeatedly in past exams in June 2023 and June 2026.
+N086 + | Identifying CreditMetrics as J-P Morgan's model came up in past exams, in June 2026.
 N086 + | In multi-statement and NOT questions, examiners often swap model mechanics—attributing equity-as-a-call-option to CreditMetrics when that belongs to K-M-V.
 N094 + | Watch the direction trap in statement questions: examiners sometimes state that a higher Zed-score indicates higher default risk, when higher actually means safer.
-N108 + | Past-exam round, seven fresh questions. Question one, no options: a term loan has E-A-D of eighty crore, P-D of four per cent, and recovery rate of seventy-five per cent. Type Expected Loss in lakh. [hold 10s]
+N108 + | Past-exam round, six fresh questions. Question one, no options: a term loan has E-A-D of eighty crore, P-D of four per cent, and recovery rate of seventy-five per cent. Type Expected Loss in lakh. [hold 10s]
 N108 + | Eighty lakh. L-G-D is twenty-five per cent, so eighty times four percent times twenty-five percent equals zero point eight zero crore, or eighty lakh.
 N108 + | Question two, statements one, two, and three. One: CreditMetrics was developed by J-P Morgan. Two: CreditMetrics captures only outright default, not downgrades. Three: K-M-V treats equity as a call option on firm assets. Which are correct? [hold 8s]
 N108 + | Statements one and three only. CreditMetrics is a mark-to-market model that captures upgrades, downgrades, and default through a transition matrix.
@@ -57,9 +55,7 @@ N108 + | Question four, branch case. A quarterly risk report shows three large i
 N108 + | Credit risk, and P-D stands for Probability of Default. Delayed repayments from large borrowers point to weakening credit quality and higher default probability.
 N108 + | Question five, no options. A cash credit facility has thirty crore drawn, twenty crore undrawn at a fifty per cent credit conversion factor, P-D of three per cent, and L-G-D of fifty per cent. Type Expected Loss in lakh. [hold 12s]
 N108 + | Sixty lakh. E-A-D is thirty plus ten, which is forty crore, and forty times three percent times fifty percent equals zero point six zero crore, or sixty lakh.
-N108 + | Question six, no options. A lending desk reports interest income of one hundred twenty crore, fee income of ten crore, operating cost of thirty-five crore, Expected Loss of fifteen crore, economic capital of two hundred crore, and cost of capital of fifteen per cent. Find R-A-R-O-C and E-V-A. [hold 15s]
-N108 + | R-A-R-O-C is forty per cent and E-V-A is fifty crore. Risk-adjusted return is eighty crore over two hundred crore capital, minus a thirty crore capital charge.
-N108 + | Question seven, EXCEPT question. All are true EXCEPT one: a higher Altman Zed-score means lower default risk; E-B-I-T over assets carries the highest weight at three point three; bank capital covers Expected Loss; and pricing plus provisions cover Expected Loss. [hold 8s]
+N108 + | Question six, EXCEPT question. All are true EXCEPT one: a higher Altman Zed-score means lower default risk; E-B-I-T over assets carries the highest weight at three point three; bank capital covers Expected Loss; and pricing plus provisions cover Expected Loss. [hold 8s]
 N108 + | Bank capital covers Expected Loss is false. Bank capital absorbs Unexpected Loss, while pricing and provisions absorb Expected Loss.
 ```
 

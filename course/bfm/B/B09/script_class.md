@@ -62,6 +62,12 @@ N012 · Market risk is the risk of losses in on- and off-balance-sheet positions
 N013 · Simply put, market risk is price risk hitting both earnings and capital.
 > 1 B: underline "movements in market prices" on "price risk" [F1]
 
+N013a · That link, market risk as price risk, spotted from losses on treasury securities, has come up in past exams in June twenty twenty-three, December twenty twenty-four, and June twenty twenty-six.
+> 1 C: badge "Asked: Jun 2023 · Dec 2024 · Jun 2026"
+
+N013b · Watch how the exam frames it: one recall asked for the synonym price risk with no options at all, while risk-report cases mix price losses with credit or liquidity distractors.
+> 1 C: trap card "Market risk = price risk (no options)"
+
 N014 · Four risk factors drive it: interest rates, equity prices, foreign exchange rates, and commodity prices, plus their volatilities.
 > 1 N: 4 factors: Interest rate · Equity · Forex · Commodity on "Four risk factors" [F2]
 
@@ -70,6 +76,12 @@ N015 · A quick exam check. Do all four factors apply only to the trading book?
 
 N016 · No. Interest rate and equity cover the trading book; foreign exchange and commodities span both books.
 > 1 N: IR & Equity → Trading book · FX & Commodity → Both books on "both" [F3]
+
+N016a · Watch NOT and EXCEPT traps here: interest rate and equity risk sit in the trading book, while foreign exchange and commodities hit both trading and banking books.
+> 1 C: trap card "IR & equity: trading book · FX & commodity: both books"
+
+N016b · Take a sudden global oil price surge: as a commodity shock, it pushes inflation and bond yields higher, depressing fixed-rate bond values while pressuring currency rates across desks.
+> 1 S: "Oil ↑ → inflation ↑ → yields ↑ → bond prices ↓"
 
 N017 · Remember one basic link: when market yields rise, fixed-rate bond prices fall, scaled roughly by modified duration.
 > 1 N: Yield ↑ ⇒ Bond price ↓ (Modified Duration) on "fall" [F4]
@@ -167,6 +179,12 @@ N046 · Front Office executes trades within RMC discretionary limits; dealers si
 N047 · Back Office handles confirmations, Nostro reconciliation, brokerage bills, and dual-control payouts; treasury undergoes monthly concurrent audit.
 > 1 N: Back Office: confirmations, reconciliation, brokerage, dual-control payments · monthly concurrent audit on "confirmations" [F22]
 
+N047a · Treasury operations and the split between Front, Middle, and Back Office came up as a three-mark set in June twenty twenty-three.
+> 1 C: badge "Asked: Jun 2023 (3-mark set)"
+
+N047b · Watch single-word role swaps in multi-statement questions: Front Office only executes within limits, Middle Office monitors risk independently, and Back Office alone handles confirmations and Nostro reconciliation.
+> 1 N: "Front: executes · Middle: monitors · Back: confirms, reconciles"
+
 N048 · Now break our opening trap: who sources market prices to revalue Rohan's one hundred crore bonds and check his limits?
 > 1 C: Trap card ("Wrong: Desk revalues own book · Right: Independent Middle/Back Office") on "who sources" [F21]
 
@@ -230,6 +248,9 @@ N066 · Key twelve thousand times twenty-five per cent equals three thousand cro
 N067 · Common trap: using Tier I alone. Both NOOPL and AGL ceilings use total capital, Tier I plus Tier II.
 > 1 C: Error card ("Common trap: Tier I only · Rule: Tier I + Tier II") on "Tier I plus Tier II" [F26]
 
+N067a · Watch two numerical traps together: using Tier I alone instead of Tier I plus Tier II, and confusing crore with lakh when comparing a desk's loss or open position against its limit.
+> 1 C: trap card "Tier I + Tier II · crore vs lakh"
+
 N068 · Next: daily sensitivity limits like PVBP, and desk-wise VaR limits at ninety-five to ninety-nine per cent confidence.
 > 1 N: Daily PVBP / sensitivity limits + VaR limits (95%–99% confidence) on "daily" [F25, F29]
 
@@ -247,6 +268,36 @@ N072 · Limits cannot be shifted between desks; every breach escalates promptly 
 
 N073 · And any breach of a regulatory limit must be reported promptly to the Reserve Bank of India.
 > 1 N: Regulatory limit breach → prompt report to RBI on "Reserve Bank of India" [F33]
+
+N073a · Let's work a branch treasury case in today's exam style, where you derive total capital before checking limits.
+> 1 C: title card "Case: Coastal Bank treasury"
+
+N073b · Suppose Coastal Bank holds three thousand five hundred crore of Tier I capital, one thousand five hundred crore of Tier II capital, and two hundred forty crore of HFT corporate bonds with a three crore stop-loss.
+> 1 N: "Tier I 3,500 · Tier II 1,500 · HFT bonds 240 · stop-loss 3"
+
+N073c · Step one: find total capital, then the maximum regulatory NOOPL at twenty-five per cent.
+> 1 C: card "Step 1: NOOPL at 25 %?" · H: 6 s
+
+N073d · Key three five zero zero, plus, one five zero zero, equals five thousand crore total capital. Then five zero zero zero, multiply, twenty-five, per cent, equals one thousand two hundred fifty crore.
+> 1 S: "5,000 × 25 % = 1,250"
+
+N073e · Step two: using that same five thousand crore total capital, what is the maximum Aggregate Gap Limit at six times?
+> 1 C: card "Step 2: AGL at 6×?" · H: 4 s
+
+N073f · Key five zero zero zero, multiply, six, equals thirty thousand crore. Notice how skipping Tier II would understate both ceilings.
+> 1 S: "5,000 × 6 = 30,000"
+
+N073g · Step three: bond prices drop one point seven five per cent on the two hundred forty crore book. Find the loss and how far past the three crore stop-loss it sits.
+> 1 C: card "Step 3: prices −1.75 %" · H: 6 s
+
+N073h · Key two four zero, multiply, one point seven five, per cent, equals four point two crore loss. Then four point two, minus, three, equals one point two crore past stop-loss, or one hundred twenty lakh.
+> 1 S: "Loss 4.2 · past stop-loss by 1.2 (120 lakh)"
+
+N073i · Step four: can the head dealer borrow one point two crore of unused stop-loss from another desk to avoid escalating?
+> 1 C: card "Step 4: borrow another desk's limit?" · H: 4 s
+
+N073j · No. Limits can never be shifted between desks; the breach escalates promptly to senior management for ratification and elimination.
+> 1 S: answer "✓ No · escalate"
 
 N074 · To keep numbers honest, RBI requires three checks: independent rate reasonability, independent model validation, and periodic stress testing.
 > 1 S: Model governance & reporting board · 2 N: Rate reasonability · Independent validation · Stress tests on "three checks" [F34, F35, F37]
@@ -338,6 +389,12 @@ N101 · Second, size hedges using duration, PVBP, delta, and correlation. Not ju
 N102 · Third, diversify across issuers and maturities. Fourth, cut positions on stop-loss breaches and hold HQLA buffers.
 > 1 N: Diversify + cut positions on stop-loss + hold HQLA buffers on "cut positions" [F49, F50]
 
+N102a · That diversification reaches across asset classes and sectors, not just issuers and maturities, so a sudden shock like a global oil price surge cannot knock down the entire treasury book at once.
+> 1 N: "Diversify across asset classes and sectors"
+
+N102b · Using portfolio diversification to cushion a sudden global oil price surge came up in past exams in June twenty twenty-three.
+> 1 C: badge "Asked: Jun 2023 (oil shock)"
+
 N103 · Two questions on trading liquidity. First. A thinly traded bond shows a wide bid-ask spread on a calm Tuesday. Asset-specific or market-wide?
 > 1 C: Pause check Ch. 4 (Q1) · 2 H: 3 s on "market-wide?" [F42]
 
@@ -373,6 +430,51 @@ N112 · Three: which two market risk factors apply across both trading and banki
 
 N113 · Foreign exchange risk, including precious metals, and commodity risk apply across both books.
 > 1 N: Mix 3: FX (incl. precious metals) & Commodity → both books on "Foreign exchange risk" [F3]
+
+N113a · Now a seven-question past-exam round with fresh numbers and traps before our closing map.
+> 1 C: title card "Past-exam round · 7 questions"
+
+N113b · Question one, no options: in a risk report, losses in treasury positions from security price movements point to market risk. Type the two-word synonym market risk is also known by.
+> 1 C: card "Q1: other name for market risk?" · H: 4 s
+
+N113c · Price risk. Market risk is price risk across on- and off-balance-sheet positions affecting both earnings and capital.
+> 1 S: answer "✓ price risk"
+
+N113d · Question two, which statements are correct? Statement one: HFT securities are fair-valued daily through Profit and Loss. Statement two: foreign exchange risk applies only to the trading book. Statement three: a corporate bond overdue past ninety days as an NPI shifts to credit-risk capital.
+> 1 C: card "Q2: three statements" · H: 6 s
+
+N113e · Statements one and three only. Foreign exchange and commodity risks span both trading and banking books, not just the trading book.
+> 1 S: answer "✓ 1 and 3"
+
+N113f · Question three: which of these is NOT a Back Office duty in treasury operations. Issuing deal confirmations, Nostro reconciliation, executing trades within discretionary limits, or settling brokerage bills?
+> 1 C: card "Q3: NOT a Back Office duty?" · H: 5 s
+
+N113g · Executing trades within discretionary limits. Only Front Office executes trades; Back Office handles confirmations, Nostro reconciliation, and settlements.
+> 1 S: answer "✓ executing trades"
+
+N113h · Question four: a sudden surge in global crude oil prices pushes domestic yields up and widens spreads across energy bonds; besides factor-matched hedging, which broad treasury action cushions the portfolio?
+> 1 C: card "Q4: oil shock cushion?" · H: 5 s
+
+N113i · Portfolio diversification across uncorrelated sectors, issuers, and maturities, because spreading exposures stops one commodity shock from overwhelming the book.
+> 1 S: answer "✓ diversification"
+
+N113j · Question five, no options: Godavari Bank has Tier I capital of two thousand six hundred crore and Tier II capital of one thousand four hundred crore; calculate its maximum regulatory NOOPL in crore.
+> 1 C: card "Q5: Tier I 2,600 + Tier II 1,400 · NOOPL?" · H: 6 s
+
+N113k · One thousand crore. Key two six zero zero, plus, one four zero zero, equals four thousand crore total capital; multiply twenty-five, per cent, equals one thousand crore.
+> 1 S: answer "✓ 1,000 cr"
+
+N113l · Question six, no options: a bond desk holds one hundred eighty crore of HFT bonds with a two point five crore stop-loss, and prices fall two per cent; by how many lakh does the loss breach the stop-loss?
+> 1 C: card "Q6: 180 cr bonds −2 % · stop-loss 2.5" · H: 6 s
+
+N113m · One hundred ten lakh. Key one eight zero, multiply, two, per cent, equals three point six crore; minus two point five equals one point one crore, times one hundred equals one hundred ten lakh.
+> 1 S: answer "✓ 110 lakh"
+
+N113n · Question seven: which statement is NOT true under RBI's market risk governance rules. RMC approves stop-loss limits annually, dealers take two-week continuous leave, the dealing room supplies valuation rates, or stress tests run preferably quarterly?
+> 1 C: card "Q7: NOT true?" · H: 5 s
+
+N113o · The dealing room supplies valuation rates. All valuation and VaR rates must come independently from external sources, never from Front Office.
+> 1 S: answer "✓ dealing room supplies rates ✗"
 
 N114 · Now the mind map. Name today's four boxes before I reveal them.
 > 1 S: Blank Module B Market Risk map · 2 H: 5 s on "reveal them"

@@ -24,8 +24,8 @@ N021 + | In NOT or EXCEPT questions, the examiner often slips a Front-Office dea
 N026 + | Variance-covariance, or parametric VaR, plugs volatilities and correlations into a formula.
 N033 + | Monte Carlo's random-scenario definition came up in past exams, including July 2024.
 N033 + | Watch a subtle statement trap: the examiner sometimes attaches Monte Carlo's random-path description to the correlation method, which actually refers to variance-covariance VaR.
-N045 + | Memorize 1.65 and 2.33 because no-option exam questions often omit them. However, if a question prints a specific z-score such as 2 for 95 percent or 1.93, always use the printed z-score rather than overriding it. [FACT?]
-N045 + | For example, on a Rs 60,000 position with 2 percent daily volatility, one standard deviation is Rs 1,200; using a given z-score of 2 gives Rs 2,400 one-day VaR, whereas overriding with 1.65 gives Rs 1,980 and loses the mark. [FACT?]
+N045 + | Memorize 1.65 and 2.33 because no-option exam questions often omit them. But if a question prints its own z-score, such as 2 for 95 percent, use the printed one rather than overriding it.
+N045 + | For example, on a 60,000 rupee position with 2 percent daily volatility, one standard deviation is 1,200 rupees. With a given z-score of 2, one-day VaR is 2,400 rupees; overriding with 1.65 gives 1,980 and loses the mark.
 N045 + | Watch two extra examiner twists: first, if the prompt gives share count and share price, multiply them first to get position value; second, check whether the answer is asked in crore or lakh, since 0.8842 crore equals 88.42 lakh.
 N050 + | Sometimes a question gives a security's market price, say Rs 98.50, and its one-standard-deviation daily move in paise, say 30 paise, instead of a percentage. First convert paise to rupees by dividing by 100 to get Rs 0.30. [FACT?]
 N050 + | Because multiplying by price and dividing by price cancel out, one-day VaR is simply Rs 0.30 times the z-score. At 99 percent confidence, 0.30 times 2.33 gives Rs 0.699, or about 70 paise. [FACT?]

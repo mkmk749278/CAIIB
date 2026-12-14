@@ -393,7 +393,7 @@ N090 · Three: operational capital charge to R-W-A. Twelve point five or eleven 
 N090a · Past-exam round, six rewritten questions. One, no options: three years of Gross Income are five hundred and twenty crore, zero, and four hundred and forty crore. Find the BIA capital charge and Operational RWA.
 > 1 C: title card "Past-exam round · 6 questions" · 2 C: "Q1: GI 520 / 0 / 440" · H: 8 s
 
-N090b · seventy-two crore charge and nine hundred crore Operational RWA: drop zero, average five hundred and twenty plus four hundred and forty divided by two equals four hundred and eighty, times fifteen percent equals seventy-two, times twelve point five equals nine hundred.
+N090b · Seventy-two crore charge and nine hundred crore Operational RWA: drop zero, average five hundred and twenty plus four hundred and forty divided by two equals four hundred and eighty, times fifteen percent equals seventy-two, times twelve point five equals nine hundred.
 > 1 S: answer "✓ 72 · 900"
 
 N090c · Two, multi-statement: I. Outsourcing fees paid are deducted from Gross Income. II. Realised banking-book HTM gains are excluded from Gross Income. III. Insurance claim receipts are excluded from Gross Income. Which statements are correct?
@@ -423,7 +423,7 @@ N090j · F-IRB, because Foundation Internal Ratings-Based Approach is a credit r
 N090k · Six, no options: Credit RWA is eight thousand crore, Market Risk capital charge is one hundred and sixty crore, and Operational Risk capital charge is two hundred and forty crore. Using twelve point five, find Total RWA.
 > 1 C: card "Q6: credit 8,000 · charges 160 + 240" · H: 8 s
 
-N090l · thirteen thousand crore: one hundred and sixty plus two hundred and forty equals four hundred crore combined charge, times twelve point five equals five thousand crore, plus eight thousand crore Credit RWA equals thirteen thousand crore.
+N090l · Thirteen thousand crore: one hundred and sixty plus two hundred and forty equals four hundred crore combined charge, times twelve point five equals five thousand crore, plus eight thousand crore Credit RWA equals thirteen thousand crore.
 > 1 S: answer "✓ 13,000"
 
 N091 · Now the mind map. Name today's two new nodes, and the three ratios inside the second one.

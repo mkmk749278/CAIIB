@@ -94,6 +94,18 @@ N018 · Notice the blind spot. VaR tells you how often the fence breaks, never h
 N019 · Every VaR needs three inputs: holding period, confidence level, and historical observation window.
 > 1 N: "3 inputs: holding period · confidence · history" [F4]
 
+N019a · Under the Basel Committee Market Risk Amendment to the nineteen eighty-eight Accord, internal VaR models must use a ninety-nine percent one-tailed confidence level, a ten-day holding period, and at least one year, or two hundred and fifty trading days, of historical data.
+> 1 N: "Internal VaR: 99 % one-tailed · 10 days · ≥ 1 year data"
+
+N019b · Ten days gives a bank time to unwind illiquid positions during stress, and one full year captures an entire market cycle rather than one calm month. For example, a bank computing regulatory VaR globally cannot pick a three-day horizon or six months of calm prices.
+> 1 N: "10 days to unwind · 1 year = full cycle"
+
+N019c · This Basel quantitative rule came up in past exams, including December twenty twenty-five.
+> 1 C: badge "Asked: Dec 2025"
+
+N019d · Watch the examiner trap: never mix up the ten-day holding period for Basel internal VaR with the one-day horizon used later in back-testing, or swap ninety-nine percent one-tailed with ninety-five percent.
+> 1 C: trap card "10-day (capital) vs 1-day (back-test) · 99 not 95"
+
 
 N020 · Trading securities are marked to market daily, and VaR is measured daily using rates sourced independently of dealers.
 > 1 N: "Daily MTM & VaR · independent rates" [F5]
@@ -101,6 +113,18 @@ N020 · Trading securities are marked to market daily, and VaR is measured daily
 
 N021 · VaR models need independent validation and annual assumption reviews, and ALCO must understand their shortcomings.
 > 1 N: "Independent validation · annual assumption review" [F6, F7]
+
+N021a · All of these checks sit with the Treasury Mid-Office, which handles independent risk monitoring, daily mark-to-market valuation, monitoring VaR, NOOP, AGL, and stop-loss limits, running stress tests, and reporting directly to the Chief Risk Officer.
+> 1 N: "Mid-Office: MTM · VaR · NOOP · AGL · stop-loss · stress tests → CRO"
+
+N021b · Keeping the Mid-Office separate from the dealing room ensures the people taking market bets never control the yardstick that measures their losses. For example, if bond losses hit a stop-loss limit, the Mid-Office escalates it to the CRO independently of the dealer.
+> 1 S: "Dealer ≠ measurer"
+
+N021c · Treasury Mid-Office duties came up in past exams, including December twenty twenty-six.
+> 1 C: badge "Asked: Dec 2026"
+
+N021d · In NOT or EXCEPT questions, the examiner often slips a Front-Office dealing duty or Back-Office settlement task into a list of Mid-Office functions to catch you out.
+> 1 C: trap card "Dealing / settlement duty in a Mid-Office list ✗"
 
 
 N022 · Classic exam trap. Can an Indian commercial bank use internal VaR models for regulatory market risk capital?
@@ -124,6 +148,9 @@ N026 · Three methods calculate VaR: variance–covariance, historical simulatio
 ]
 	N027 · Variance–covariance, or parametric VaR, plugs volatilities and correlations into a formula.
 	
+
+N026a · Variance-covariance, or parametric VaR, plugs volatilities and correlations into a formula.
+> 1 N: "Variance-covariance = parametric (formula)"
 
 > 1 N: "1 Parametric: formula with σ & ρ" [F16]
 
@@ -151,6 +178,12 @@ N032 · Monte Carlo simulation draws thousands of random price paths from a chos
 
 N033 · It handles complex options cleanly, but demands heavy computing power and carries model-specification risk.
 > 1 N: "Trade-off: high computing cost & model risk" [F19] · 2 M: node "Three VaR methods"
+
+N033a · Monte Carlo's random-scenario definition came up in past exams, including July twenty twenty-four.
+> 1 C: badge "Asked: Jul 2024"
+
+N033b · Watch a subtle statement trap: the examiner sometimes attaches Monte Carlo's random-path description to the correlation method, which actually refers to variance-covariance VaR.
+> 1 C: trap card "Random paths = Monte Carlo, not correlation method"
 
 
 N034 · Three questions on what V-a-R means. One. Does a ninety-nine percent V-a-R guarantee losses can't cross that rupee figure?
@@ -201,6 +234,15 @@ N044 · Two one-tailed z-scores matter. Ninety-five percent confidence uses one 
 N045 · Ninety-nine percent uses two point three three. Higher confidence always means a higher z-score.
 > 1 C: z-score card adds "99% one-tailed → z = 2.33 (2.326)" [F21] · 2 B: underline "2.33"
 
+N045a · Memorize one point six five and two point three three because no-option exam questions often omit them. But if a question prints its own z-score, such as two for ninety-five percent, use the printed one rather than overriding it.
+> 1 C: trap card "Use the printed z if given"
+
+N045b · For example, on a sixty thousand rupee position with two percent daily volatility, one standard deviation is one thousand two hundred rupees. With a given z-score of two, one-day VaR is two thousand four hundred rupees; overriding with one point six five gives one thousand nine hundred and eighty and loses the mark.
+> 1 S: "60,000 × 2 % = 1,200 · × 2 = 2,400"
+
+N045c · Watch two extra examiner twists: first, if the prompt gives share count and share price, multiply them first to get position value; second, check whether the answer is asked in crore or lakh, since point eight eight four two crore equals eighty-eight point four two lakh.
+> 1 C: trap card "Shares × price first · crore vs lakh"
+
 
 N046 · Sum one, worked in full. Rohan's desk holds one hundred crore rupees of bonds.
 > 1 S: calculator keypad + data card "Position = ₹100 cr · σ = 0.80%/day · 99% (z = 2.33)"
@@ -220,6 +262,18 @@ N049 · The screen shows one point eight six four. One point eight six crore rup
 
 N050 · Watch the classic slip: forgetting the percent key gives one hundred eighty-six crore. Bigger than the entire bond book!
 > 1 C: error note "Forgot % → ₹186.4 cr (impossible on ₹100 cr!)"
+
+N050a · Sometimes a question gives a security's market price, say ninety-eight point five zero, and its one-standard-deviation daily move in paise, say thirty paise, instead of a percentage. First convert paise to rupees by dividing by one hundred to get point three zero.
+> 1 S: "98.50 · 1 S-D = 30 paise = ₹0.30"
+
+N050b · Because multiplying by price and dividing by price cancel out, one-day VaR is simply point three zero times the z-score. At ninety-nine percent confidence, point three zero times two point three three gives point six nine nine, or about seventy paise.
+> 1 S: "0.30 × 2.33 = 0.699"
+
+N050c · If the question asks for the VaR-adjusted worst valuation at that confidence level, subtract point six nine nine from ninety-eight point five zero to get ninety-seven point eight zero.
+> 1 S: "98.50 − 0.699 = 97.80"
+
+N050d · The unit trap here is forgetting to divide paise by one hundred, which inflates your VaR by a hundred times.
+> 1 C: trap card "Paise ÷ 100"
 
 
 N051 · Sum two, and you do more of it. Same bond book, one-day V-a-R one point eight six four crore. Find the ten-day V-a-R.
@@ -284,6 +338,45 @@ N065 · Smaller, because the z-score falls from two point three three to one poi
 
 N066 · So scale days by the square root of t, and confidence by the ratio of the z-scores.
 > 1 C: chapter summary card "Days → × √t · Confidence → × (z_new ÷ z_old)" · 2 M: node "Single-position VaR sums"
+
+N066a · Now solve a multi-step branch case in today's exam style, where you derive volatility from raw returns before computing VaR. Deriving mean, variance, and standard deviation before computing VaR came up in past exams, including June twenty twenty-six.
+> 1 C: badge "Asked: Jun 2026" · title card "Case: South Bank bonds"
+
+N066b · South Bank's treasury holds four thousand corporate bonds priced at one thousand each. Over the last five trading days, daily percentage returns were plus four percent, minus two percent, plus two percent, zero percent, and plus one percent.
+> 1 N: "4,000 bonds × ₹1,000 · returns +4 −2 +2 0 +1"
+
+N066c · Step one: find the portfolio value and the mean daily return.
+> 1 C: card "Step 1: value and mean?" · H: 6 s
+
+N066d · Press four thousand, times, one thousand, equals forty lakh rupees. For the mean, press four, minus, two, plus, two, plus, zero, plus, one, equals five, divided by five, equals one percent.
+> 1 S: "₹40 lakh · mean 1 %"
+
+N066e · Step two: find the population variance of daily returns by squaring each day's deviation from the one percent mean and dividing the sum by five.
+> 1 C: card "Step 2: variance?" · H: 8 s
+
+N066f · Deviations from one are plus three, minus three, plus one, minus one, and zero. Their squares are nine, nine, one, one, and zero. Press nine, plus, nine, plus, one, plus, one, equals twenty, divided by five, equals four.
+> 1 S: "9 + 9 + 1 + 1 + 0 = 20 ÷ 5 = 4"
+
+N066g · Step three: find daily volatility, which is the standard deviation, by taking the square root of variance.
+> 1 C: card "Step 3: volatility?" · H: 5 s
+
+N066h · Press four, square root, equals two percent daily volatility.
+> 1 S: "√4 = 2 %"
+
+N066i · Step four: find the one-day VaR at ninety-nine percent confidence using z-score two point three three.
+> 1 C: card "Step 4: 1-day VaR, 99 %?" · H: 7 s
+
+N066j · Press forty lakh, times, two, percent, times, two point three three, equals one lakh eighty-six thousand four hundred.
+> 1 S: "40 lakh × 2 % × 2.33 = 1,86,400"
+
+N066k · Step five: scale that one-day VaR to a twenty-five-day holding period and state the answer in lakh rupees.
+> 1 C: card "Step 5: 25-day VaR?" · H: 7 s
+
+N066l · Press twenty-five, square root, equals five. Press five, times, one lakh eighty-six thousand four hundred, equals nine lakh thirty-two thousand, which is nine point three two lakh.
+> 1 S: "× √25 = 9.32 lakh"
+
+N066m · Notice how each step feeds the next; keep your calculator results clean and check crore versus lakh before typing an option-less answer.
+> 1 N: "Each step feeds the next"
 
 ## Chapter 3 · Two positions with correlation
 
@@ -442,6 +535,48 @@ N104 · Because VaR relies on past normal data and misses extreme tail losses an
 
 N105 · So back-testing checks V-a-R's daily accuracy, and stress testing looks at the extreme tails V-a-R can't see.
 > 1 C: chapter summary card "Back-testing = accuracy | Stress testing = extreme tails"
+
+N105a · Exam-style practice round, seven quick questions. One, no-options numerical: a desk holds two thousand shares at four hundred each, daily volatility one point five percent, ninety-nine percent confidence with z two point three three. Find the sixteen-day VaR in rupees.
+> 1 C: title card "Past-exam round" · 2 C: "Q1: 2,000 × ₹400 · 1.5 % · 16 days" · H: 10 s
+
+N105b · One lakh eleven thousand eight hundred and forty. Position is eight lakh; times one point five percent is twelve thousand; times two point three three is twenty-seven thousand nine hundred and sixty; times square root of sixteen, which is four, gives one lakh eleven thousand eight hundred and forty.
+> 1 S: answer "✓ ₹1,11,840"
+
+N105c · Two, no-options numerical: a twenty crore book has one percent daily volatility and the question gives z equal to two for ninety-five percent confidence. Find the nine-day VaR in lakh rupees.
+> 1 C: card "Q2: ₹20 cr · 1 % · z = 2 · 9 days" · H: 8 s
+
+N105d · One hundred and twenty lakh. Use the given z of two: twenty crore times one percent times two times square root of nine gives one point two zero crore, which is one hundred and twenty lakh.
+> 1 S: answer "✓ 120 lakh"
+
+N105e · Three, short case: a bond is valued at one hundred and two point five zero with a one-standard-deviation daily move of forty paise. Find one-day VaR at ninety-five percent confidence using z one point six five.
+> 1 C: card "Q3: ₹102.50 · 40 paise · 95 %" · H: 8 s
+
+N105f · Zero point six six rupees, or sixty-six paise. Convert forty paise to zero point four zero rupees and multiply by one point six five; the one hundred and two point five zero price cancels out.
+> 1 S: answer "✓ 66 paise"
+
+N105g · Four, NOT question: which is NOT a Treasury Mid-Office function: A, monitoring VaR and stop-loss limits; B, daily mark-to-market valuation; C, executing customer forex deals; or D, reporting risk breaches to the CRO?
+> 1 C: card "Q4: NOT Mid-Office?" · H: 5 s
+
+N105h · C, executing customer forex deals. Deal execution belongs to the Front Office, while the Mid-Office independently monitors risk.
+> 1 S: answer "✓ C · executing deals"
+
+N105i · Five, statement question: One, the BCBS Market Risk Amendment specifies ninety-nine percent one-tailed confidence, a ten-day holding period, and at least one year of historical data. Two, back-testing uses ten-day VaR over two hundred and fifty days. Three, Indian commercial banks use internal VaR for regulatory market risk capital. Which statements are correct: only One, One and Two, One and Three, or all three?
+> 1 C: card "Q5: three statements" · H: 7 s
+
+N105j · Only One. Back-testing uses one-day VaR, and RBI mandates the standardised approach for regulatory capital rather than internal VaR.
+> 1 S: answer "✓ only one"
+
+N105k · Six: which VaR method generates thousands of random price paths from a chosen model and revalues the portfolio on each: A, Historical simulation; B, Correlation method; C, Monte Carlo simulation; or D, Sensitivity analysis?
+> 1 C: card "Q6: random price paths?" · H: 5 s
+
+N105l · C, Monte Carlo simulation. The correlation method is another name for parametric variance-covariance VaR, not Monte Carlo.
+> 1 S: answer "✓ Monte Carlo"
+
+N105m · Seven, no-options numerical: two desks have standalone VaRs of six crore and eight crore with zero correlation. Find the combined portfolio VaR in crore rupees.
+> 1 C: card "Q7: VaR 6 and 8, ρ = 0" · H: 7 s
+
+N105n · Ten crore. At zero correlation the cross term vanishes, so square root of thirty-six plus sixty-four gives ten crore, saving four crore through diversification.
+> 1 S: answer "✓ √(36 + 64) = 10"
 
 ## Close
 

@@ -86,6 +86,18 @@ N016 · Third, treasury counterparties. Fourth, securities settlement failures. 
 N017 · Credit risk has two components. First is default risk: outright failure to pay principal or interest.
 > 1 C: card "Component 1: Default risk (outright non-payment)" [F2]
 
+N017a · In a bank's quarterly risk report, even delayed repayments or overdue instalments from large borrowers signal credit risk before outright default happens, because cash-flow strain weakens repayment capacity.
+> 1 N: "Delayed instalments → credit risk signal"
+
+N017b · For example, if three large textile borrowers delay their term-loan instalments by forty days, the branch flags rising credit risk immediately rather than waiting for formal default.
+> 1 S: "Three textile borrowers 40 days late → flag"
+
+N017c · Identifying credit risk from borrower repayment delays and loan-level risk came up in past exams, in June twenty twenty-six.
+> 1 C: badge "Asked: Jun 2026"
+
+N017d · Watch how the examiner frames this in a risk-report case: delayed repayments are buried alongside liquidity or market numbers, so link borrower payment delays directly to credit risk, not liquidity or operational risk.
+> 1 C: trap card "Payment delays = credit risk, not liquidity"
+
 
 N018 · Second is credit-spread or downgrade risk: value drops when credit quality weakens, even without default.
 > 1 C: card "Component 2: Downgrade / spread risk (value drop without default)" [F2] · 2 B: underline "without default"
@@ -265,8 +277,14 @@ N061 · Write this down. Expected Loss equals P-D times L-G-D times E-A-D.
 > 1 C: formula card "EL = PD × LGD × EAD" [F27] · 2 B: underline "PD × LGD × EAD"
 
 
-N062 · P-D is one-year default probability. L-G-D is loss percentage if default occurs: one minus recovery rate.
+N062 · P-D, or Probability of Default, is the one-year chance of default. L-G-D, or Loss Given Default, is the loss percentage if default occurs: one minus recovery rate.
 > 1 N: "PD = 1-yr default % · LGD = 1 − Recovery Rate" [F24, F25]
+
+N062a · The full forms of P-D, L-G-D, and E-A-D and the Expected Loss formula came up in past exams in June twenty twenty-three and June twenty twenty-six.
+> 1 C: badge "Asked: Jun 2023 · Jun 2026"
+
+N062b · Watch two frequent traps on option-less Expected Loss numericals: multiplying by recovery rate or one minus L-G-D instead of L-G-D, and mixing up crore and lakh in the final answer.
+> 1 C: trap card "× LGD, not recovery rate · crore vs lakh"
 
 
 N063 · E-A-D is rupee exposure at default: drawn balance plus undrawn commitment times credit conversion factor.
@@ -311,6 +329,57 @@ N072 · Add them on your calculator. Total portfolio E-L is one point zero five 
 
 N073 · Portfolio E-L simply adds up. Correlation matters for Unexpected Loss, not Expected Loss.
 > 1 N: "Portfolio EL = simple sum (no correlation needed)" [F27]
+
+N073a · Now let's work a full branch case in today's exam style across three different loan types, where you derive intermediate figures first.
+> 1 C: title card "Case: Krishna Polymers, three facilities"
+
+N073b · Krishna Polymers Limited holds three facilities at your branch. Facility one is a forty crore term loan, fully drawn, P-D two per cent, recovery rate sixty per cent.
+> 1 N: "TL 40 · PD 2 % · recovery 60 %"
+
+N073c · Facility two is a cash credit limit with fifteen crore drawn, twenty-five crore undrawn at a twenty per cent credit conversion factor, P-D two per cent, recovery rate sixty per cent.
+> 1 N: "CC 15 drawn + 25 undrawn × 20 % CCF"
+
+N073d · Facility three is a thirty crore performance guarantee at a fifty per cent credit conversion factor, P-D two per cent, recovery rate fifty per cent.
+> 1 N: "PG 30 × 50 % CCF · recovery 50 %"
+
+N073e · Step one, term loan Expected Loss. First find L-G-D: press one hundred, minus sixty, equals forty per cent. Now press forty, times two percent, times forty percent, equals.
+> 1 C: card "Step 1: term loan EL?" · H: 6 s
+
+N073f · Zero point three two crore, or thirty-two lakh.
+> 1 S: "40 × 2 % × 40 % = 0.32"
+
+N073g · Step two, cash credit E-A-D. Convert the undrawn portion first: press twenty-five, times twenty percent, equals five crore, plus fifteen drawn, equals.
+> 1 C: card "Step 2: CC EAD?" · H: 6 s
+
+N073h · Twenty crore E-A-D.
+> 1 S: "5 + 15 = 20"
+
+N073i · Now cash credit Expected Loss: press twenty, times two percent, times forty percent, equals.
+> 1 C: card "CC EL?" · H: 6 s
+
+N073j · Zero point one six crore, or sixteen lakh.
+> 1 S: "0.16"
+
+N073k · Step three, performance guarantee E-A-D. Press thirty, times fifty percent, equals.
+> 1 C: card "Step 3: guarantee EAD?" · H: 5 s
+
+N073l · Fifteen crore.
+> 1 S: "15"
+
+N073m · Guarantee L-G-D is one hundred minus fifty, which is fifty per cent. Now press fifteen, times two percent, times fifty percent, equals.
+> 1 C: card "Guarantee EL?" · H: 6 s
+
+N073n · Zero point one five crore, or fifteen lakh.
+> 1 S: "15 × 2 % × 50 % = 0.15"
+
+N073o · Step four, total borrower Expected Loss across all three facilities. Press zero point three two, plus zero point one six, plus zero point one five, equals.
+> 1 C: card "Step 4: total EL?" · H: 5 s
+
+N073p · Zero point six three crore, or sixty-three lakh.
+> 1 S: "0.63 cr = 63 lakh"
+
+N073q · Notice how each facility type changes E-A-D before you ever touch the Expected Loss formula: term loans use drawn balance, working capital adds undrawn times C-C-F, and guarantees convert face value via C-C-F.
+> 1 N: "EAD differs by facility type"
 
 
 N074 · Under R-B-I's Interest Rate on Advances Directions, the credit risk premium reflects rating, E-L, and collateral.
@@ -365,6 +434,12 @@ N085 · Thirty per cent. Now, three credit risk models appear frequently on the 
 N086 · First is CreditMetrics, by J-P Morgan in nineteen ninety-seven. It is a mark-to-market portfolio model.
 > 1 C: card "CreditMetrics (J.P. Morgan, 1997): mark-to-market rating migration" [F32]
 
+N086a · Identifying CreditMetrics as J-P Morgan's model came up in past exams, in June twenty twenty-six.
+> 1 C: badge "Asked: Jun 2026"
+
+N086b · In multi-statement and NOT questions, examiners often swap model mechanics. Attributing equity-as-a-call-option to CreditMetrics when that belongs to K-M-V.
+> 1 C: trap card "Equity as call option = KMV, not CreditMetrics"
+
 
 N087 · CreditMetrics does not wait for default. It uses a transition matrix of rating migrations. Upgrades, downgrades, and default.
 > 1 S: transition matrix grid + arrows "Rating migration → forward spreads → portfolio correlation" [F33]
@@ -396,6 +471,9 @@ N093 · Every weight is positive, so a higher score means healthier ratios and l
 
 N094 · Above two point nine nine is Safe. One point eight one to two point nine nine is Grey. Below one point eight one is Distress.
 > 1 G: three thermometer bands glow in sequence [F37]
+
+N094a · Watch the direction trap in statement questions: examiners sometimes state that a higher Zed-score indicates higher default risk, when higher actually means safer.
+> 1 C: trap card "Higher Z = safer"
 
 
 N095 · The formula: one point two X-one, plus one point four X-two, plus three point three X-three.
@@ -460,6 +538,42 @@ N107 · Distress Zone, below one point eight one.
 
 N108 · So CreditMetrics tracks migration, K-M-V uses equity as an option, and a higher Altman Zed means safer.
 > 1 C: summary bar "CreditMetrics = migration · KMV = call option · Altman Zed = higher is safer"
+
+N108a · Past-exam round, six fresh questions. Question one, no options: a term loan has E-A-D of eighty crore, P-D of four per cent, and recovery rate of seventy-five per cent. Type Expected Loss in lakh.
+> 1 C: title card "Past-exam round" · 2 C: "Q1: EAD 80 · PD 4 % · recovery 75 %" · H: 10 s
+
+N108b · Eighty lakh. L-G-D is twenty-five per cent, so eighty times four percent times twenty-five percent equals zero point eight zero crore, or eighty lakh.
+> 1 S: answer "✓ 80 lakh"
+
+N108c · Question two, statements one, two, and three. One: CreditMetrics was developed by J-P Morgan. Two: CreditMetrics captures only outright default, not downgrades. Three: K-M-V treats equity as a call option on firm assets. Which are correct?
+> 1 C: card "Q2: model statements" · H: 8 s
+
+N108d · Statements one and three only. CreditMetrics is a mark-to-market model that captures upgrades, downgrades, and default through a transition matrix.
+> 1 S: answer "✓ 1 and 3"
+
+N108e · Question three, NOT question. Which is NOT a credit risk source under R-B-I's Guidance Note: direct loans, crystallised guarantees, treasury counterparty default, or a bond price drop caused purely by a general interest-rate hike?
+> 1 C: card "Q3: NOT a credit risk source?" · H: 7 s
+
+N108f · A general interest-rate hike. That is market interest-rate risk, whereas the other three arise from borrower or counterparty credit risk.
+> 1 S: answer "✓ general rate hike"
+
+N108g · Question four, branch case. A quarterly risk report shows three large infrastructure borrowers delaying principal and interest repayments by forty-five days. Which risk does this signal, and what does P-D stand for?
+> 1 C: card "Q4: borrowers 45 days late" · H: 7 s
+
+N108h · Credit risk, and P-D stands for Probability of Default. Delayed repayments from large borrowers point to weakening credit quality and higher default probability.
+> 1 S: answer "✓ credit risk · PD = Probability of Default"
+
+N108i · Question five, no options. A cash credit facility has thirty crore drawn, twenty crore undrawn at a fifty per cent credit conversion factor, P-D of three per cent, and L-G-D of fifty per cent. Type Expected Loss in lakh.
+> 1 C: card "Q5: CC 30 + 20 × 50 % · PD 3 % · LGD 50 %" · H: 12 s
+
+N108j · Sixty lakh. E-A-D is thirty plus ten, which is forty crore, and forty times three percent times fifty percent equals zero point six zero crore, or sixty lakh.
+> 1 S: answer "✓ 60 lakh"
+
+N108k · Question six, EXCEPT question. All are true EXCEPT one: a higher Altman Zed-score means lower default risk; E-B-I-T over assets carries the highest weight at three point three; bank capital covers Expected Loss; and pricing plus provisions cover Expected Loss.
+> 1 C: card "Q6: EXCEPT" · H: 8 s
+
+N108l · Bank capital covers Expected Loss is false. Bank capital absorbs Unexpected Loss, while pricing and provisions absorb Expected Loss.
+> 1 S: answer "✓ capital covers EL ✗ (it covers UL)"
 
 ## Close
 

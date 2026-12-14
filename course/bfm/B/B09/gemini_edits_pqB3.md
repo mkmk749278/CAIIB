@@ -42,7 +42,7 @@ N047 + | Treasury operations and the split between Front, Middle, and Back Offic
 N047 + | Watch single-word role swaps in multi-statement questions: Front Office only executes within limits, Middle Office monitors risk independently, and Back Office alone handles confirmations and Nostro reconciliation.
 N067 + | Watch two numerical traps together: using Tier I alone instead of Tier I plus Tier II, and confusing crore with lakh when comparing a desk's loss or open position against its limit.
 N073 + | Let's work a branch treasury case in today's exam style, where you derive total capital before checking limits.
-N073 + | Suppose Coast Bank, illustrative, holds three thousand five hundred crore of Tier I capital, one thousand five hundred crore of Tier II capital, and two hundred forty crore of HFT corporate bonds with a three crore stop-loss.
+N073 + | Suppose Coastal Bank holds three thousand five hundred crore of Tier I capital, one thousand five hundred crore of Tier II capital, and two hundred forty crore of HFT corporate bonds with a three crore stop-loss.
 N073 + | Step one: find total capital, then the maximum regulatory NOOPL at twenty-five per cent. [hold 6s]
 N073 + | Key three five zero zero, plus, one five zero zero, equals five thousand crore total capital. Then five zero zero zero, multiply, twenty-five, per cent, equals one thousand two hundred fifty crore.
 N073 + | Step two: using that same five thousand crore total capital, what is the maximum Aggregate Gap Limit at six times? [hold 4s]
@@ -62,7 +62,7 @@ N113 + | Question three: which of these is NOT a Back Office duty in treasury op
 N113 + | Executing trades within discretionary limits. Only Front Office executes trades; Back Office handles confirmations, Nostro reconciliation, and settlements.
 N113 + | Question four: a sudden surge in global crude oil prices pushes domestic yields up and widens spreads across energy bonds; besides factor-matched hedging, which broad treasury action cushions the portfolio? [hold 5s]
 N113 + | Portfolio diversification across uncorrelated sectors, issuers, and maturities, because spreading exposures stops one commodity shock from overwhelming the book. [FACT?]
-N113 + | Question five, no options: River Bank has Tier I capital of two thousand six hundred crore and Tier II capital of one thousand four hundred crore; calculate its maximum regulatory NOOPL in crore. [hold 6s]
+N113 + | Question five, no options: Godavari Bank has Tier I capital of two thousand six hundred crore and Tier II capital of one thousand four hundred crore; calculate its maximum regulatory NOOPL in crore. [hold 6s]
 N113 + | One thousand crore. Key two six zero zero, plus, one four zero zero, equals four thousand crore total capital; multiply twenty-five, per cent, equals one thousand crore.
 N113 + | Question six, no options: a bond desk holds one hundred eighty crore of HFT bonds with a two point five crore stop-loss, and prices fall two per cent; by how many lakh does the loss breach the stop-loss? [hold 6s]
 N113 + | One hundred ten lakh. Key one eight zero, multiply, two, per cent, equals three point six crore; minus two point five equals one point one crore, times one hundred equals one hundred ten lakh.

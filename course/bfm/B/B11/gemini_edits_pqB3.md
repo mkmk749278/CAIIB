@@ -9,10 +9,9 @@ repo: CAIIB id: B11 rows: 4 covered_before: 1 partly_before: 2 missing_before: 0
 
 ```
 N027 + | Risk-based loan pricing rests on three core factors: loss probability, return on net worth, and profit margin. [FACT?]
-N027 + | A weaker borrower carries a higher chance of default and needs a larger capital buffer, so the bank charges a higher spread to protect its return on net worth and target profit margin. [FACT?]
 N027 + | For example, if an A-rated firm and a B-rated firm both borrow ten crore, the B-rated firm pays a higher rate because its higher loss probability must be priced in.
 N027 + | Risk-based pricing factors have come up in past exams, including December 2023.
-N027 + | Watch the distractor trap here: exam questions often slip operating income into the list alongside loss probability, return on net worth, and profit margin, but operating income is a bank-level earnings outcome rather than a loan-pricing input, so exclude it. [FACT?]
+N027 + | Watch the distractor trap here: exam questions often slip operating income into the list alongside loss probability, return on net worth, and profit margin, but operating income is not one of the three, so exclude it.
 N048 + | Watch two exam traps here: first, never swap the three-crore R-F-A fraud threshold with the five-crore C-R-I-L-C and L-E-I threshold, which may also be written as fifty million.
 N048 + | Second, cash credit and overdraft accounts have no S-M-A-zero bucket, so any question asking for S-M-A-zero on a C-C account is a trap.
 N064 + | Watch the old-versus-new trap in multi-statement and NOT questions: examiners still plant fifteen per cent, forty per cent, or total capital funds as distractors, whereas current L-E-F ceilings are twenty and twenty-five per cent of Tier one capital only.
@@ -26,11 +25,11 @@ N077 + | Step three: since Alpha Steel owns 60 per cent of Beta Power, find the 
 N077 + | Press 1550 plus 300 equals 1850 crore for the group, against the 25 per cent ceiling of 1750 crore. Subtract: 1850 minus 1750 equals a 100 crore breach, and 1850 divided by 7000 times 100 equals 26.43 per cent of Tier one capital.
 N077 + | Step four: find the ten per cent Large Exposure threshold and decide whether Beta Power crosses it on a standalone basis. [hold 6s]
 N077 + | Press 7000 times 10 per cent equals 700 crore. Beta Power's standalone loan of 300 crore is below 700 crore, so it is not a standalone Large Exposure, yet it pushes the connected group 100 crore over the ceiling.
-N081 + | The main objective of the Loan Review Mechanism has come up in past exams.
+N081 + | The main objective of the Loan Review Mechanism has come up in past exams too.
 N081 + | Watch how questions frame this: when asked for the primary objective of L-R-M, early detection of weakness and deterioration in loan accounts comes first, not routine sanction checking or factory visits.
 N095 + | Before we close, let's run a seven-question past-exam round across today's rules.
 N095 + | Question one, a NOT question. Which of these is NOT a factor in risk-based loan pricing: loss probability, return on net worth, profit margin, or operating income? [hold 5s]
-N095 + | Operating income. Risk-based pricing uses loss probability, return on net worth, and profit margin, whereas operating income is a bank-level earnings outcome. [FACT?]
+N095 + | Operating income. Risk-based pricing uses loss probability, return on net worth and profit margin.
 N095 + | Question two, three statements. Statement one: internal credit ratings are reviewed quarterly or half-yearly, delinked from renewal. Statement two: a bank may rely on the borrower's outside consultant for credit appraisal. Statement three: the C-R-M-D officer on an Approval Grid carries zero volume targets. Which statements are correct? [hold 6s]
 N095 + | Statements one and three only. Appraisal must be independent of the borrower's consultants, while rating reviews stay delinked from renewal and C-R-M-D carries no business targets.
 N095 + | Question three, no options, type the exact figure in crore. A bank has Tier one capital of 6,500 crore and Tier two capital of 1,500 crore. What is its normal single-counterparty Large Exposure limit? [hold 8s]
