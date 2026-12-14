@@ -331,7 +331,7 @@ N086 · Call two. A company with six hundred crore net worth wants a Modified MI
 N087 · No. It's non-retail, so MY-bor swaps are open for any purpose, but Modified MIFOR is hedging only, for everyone.
 > 1 N: "Non-retail ✓ · MIBOR: any purpose ✓ · MMIFOR: hedging only ✗ trading [F10, F11]"
 
-N087a · Now five questions in the forms the papers use. Question one, three statements. One: in a rupee swap, the notional is exchanged at maturity. Two: an O-I-S is settled against a daily compounded overnight rate. Three: any resident company may use a MY-bor O-I-S to hedge. Which are correct?
+N087a · Let's test the swaps the way the paper will: five questions. Question one, three statements. One: in a rupee swap, the notional is exchanged at maturity. Two: an O-I-S is settled against a daily compounded overnight rate. Three: any resident company may use a MY-bor O-I-S to hedge. Which are correct?
 > 1 S: board "Past-exam forms" · 2 N: "1 notional exchanged · 2 OIS vs daily compounded overnight · 3 any resident firm, MIBOR OIS hedge" · H: 8 s [F11]
 
 N087b · Two and three. The notional never moves.

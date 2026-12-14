@@ -369,7 +369,7 @@ N105 · Three: on thirty-one December twenty twenty-six, is the Unique Transacti
 N106 · Not yet. It starts on one January twenty twenty-seven, while the Legal Entity Identifier is already live.
 > 1 N: "✓ Coming 1 Jan 2027 (LEI live)" [F25, F26]
 
-N106a · Now five questions in the forms the papers use. Question one: among R-B-I, S-E-B-I, a regulator of insurance, and NABARD, who may be a market-maker in credit derivatives?
+N106a · Rulebook drill: five questions in the shapes the examiner likes. Question one: among R-B-I, S-E-B-I, a regulator of insurance, and NABARD, who may be a market-maker in credit derivatives?
 > 1 S: board "Past-exam forms" · 2 N: "CD market-maker? RBI · SEBI · IRDAI · NABARD" · H: 5 s [S4]
 
 N106b · NABARD. Regulators do not make markets.

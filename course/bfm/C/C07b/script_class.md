@@ -338,7 +338,7 @@ N099 · Check yourself. Today, must a Regional Rural Bank keep I-F-R? And a larg
 N100 · The Regional Rural Bank, yes. The private bank, a commercial bank, no.
 > 1 N: "RRB keeps IFR ✓ · commercial bank no ✓" [F34] · 2 M: node "IFR removed"
 
-N100a · Now four questions in the forms the papers use for these buckets. Question one, three statements. One: a bank's investment in its own subsidiary sits in H-T-M. Two: investments are held only in demat form. Three: a move from A-F-S to H-T-M needs the Board and R-B-I, and applies only from the next reporting period. Which are correct?
+N100a · Before the summary, four exam-shaped questions on the buckets. Question one, three statements. One: a bank's investment in its own subsidiary sits in H-T-M. Two: investments are held only in demat form. Three: a move from A-F-S to H-T-M needs the Board and R-B-I, and applies only from the next reporting period. Which are correct?
 > 1 S: board "Past-exam forms" · 2 N: "1 subsidiary in HTM · 2 demat only · 3 move: Board + RBI, prospective" · H: 8 s [F27, F32]
 
 N100b · Two and three. Subsidiaries sit outside the three buckets.

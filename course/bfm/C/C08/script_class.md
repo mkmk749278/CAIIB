@@ -545,7 +545,7 @@ N168 · All three. Rebooking a cancelled hedge is not allowed, and membership ne
 N169 · And a bond book is protected by selling Interest Rate Futures, not buying them.
 > 1 N: "All 3 stopped ✓" [F14, F16, F30]
 
-N169a · Now five questions in the forms the papers use. Question one, type the answer. An importer buys thirty lots at eighty-six twenty-five, when spot is eighty-five eighty. The final rate is eighty-five ninety. Profit or loss, and how much?
+N169a · Time for five questions cut the way IIBF cuts them. Question one, type the answer. An importer buys thirty lots at eighty-six twenty-five, when spot is eighty-five eighty. The final rate is eighty-five ninety. Profit or loss, and how much?
 > 1 S: board "Past-exam forms" · 2 N: "Long 30 lots @ 86.25 · spot 85.80 · final 85.90 · P/L?" · H: 12 s [F23]
 
 N169b · A loss of ten thousand five hundred rupees. Eighty-five ninety minus eighty-six twenty-five is minus thirty-five paise, times thirty thousand dollars. The spot rate is the distractor.

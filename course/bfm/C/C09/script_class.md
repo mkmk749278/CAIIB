@@ -396,7 +396,7 @@ N109i · Step four: if the dollar had fixed at eighty-seven ten instead, what wo
 N109j · Only the twelve thousand rupees of premium; the put lapses. A forward sale at eighty-six forty would have lost seventy paise on every dollar.
 > 1 N: "Lapses → lose ₹12,000 premium only · forward: −0.70/$"
 
-N109k · Now five questions in the forms the papers use. Question one, three statements. A call has strike six hundred, premium fifty, spot six thirty-five. One: intrinsic value is thirty-five. Two: time value is fifteen. Three: the buyer's maximum loss is six hundred. Which are correct?
+N109k · Five option questions now, each shaped like a real paper's. Question one, three statements. A call has strike six hundred, premium fifty, spot six thirty-five. One: intrinsic value is thirty-five. Two: time value is fifteen. Three: the buyer's maximum loss is six hundred. Which are correct?
 > 1 S: board "Past-exam forms" · 2 N: "K 600 · prem 50 · spot 635 · 1 IV 35 · 2 TV 15 · 3 max loss 600" · H: 8 s
 
 N109l · One and two. The buyer can lose only the fifty-rupee premium.
