@@ -117,7 +117,7 @@ N022 · The issuing bank sends the L-C to a bank in India, near the exporter. Th
 N022a · How does that credit travel from the issuing bank to the advising bank? Over SWIFT, using message type M-T seven hundred, the standard code for issuing a documentary letter of credit.
 > 1 N: arrow issuing → advising labelled "SWIFT MT700"
 
-N022b · This code has come up repeatedly in past exams, including June 2023, July 2024, and June 2026.
+N022b · This code has come up repeatedly in past exams, including June twenty twenty-three, July twenty twenty-four, and June twenty twenty-six.
 > 1 S: badge "past exams: Jun 2023 · Jul 2024 · Jun 2026"
 
 N023 · And on the right, our exporter, in whose favour the L-C is opened. She's the beneficiary.
@@ -162,7 +162,7 @@ N029 · Negotiation means the nominated bank buys her documents, paying her befo
 N030 · Sometimes a third bank pays the nominated bank, for the issuing bank. That's the reimbursing bank, more on it next class. And that's the whole cast of banks.
 > 1 N: "reimbursing bank → URR 725 (A09)" · H: 3 s
 
-N030a · Watch the negative trap that has come up in past exams, in July 2024 and December 2026: questions asking which party is NOT part of a letter of credit.
+N030a · Watch the negative trap that has come up in past exams, in July twenty twenty-four and December twenty twenty-six: questions asking which party is NOT part of a letter of credit.
 > 1 S: card "Which is NOT a party?" · badge "Jul 2024 · Dec 2026"
 
 N030b · A collecting bank and a remitting bank belong to documentary collections under U-R-C five twenty-two, not to an L-C, and a trade agent is not a party either.
@@ -253,7 +253,7 @@ N043a · Yes. A red clause lets the bank advance her money before shipment. If t
 N043b · Under a green clause credit, the exporter must show the goods stored in a warehouse, usually in the bank's name, with a warehouse receipt, before drawing the advance.
 > 1 N: green clause box + warehouse icon "receipt, bank's name"
 
-N043c · Red clause and green clause credits have come up in past exams from June 2023 right through December 2026, often as a short story about an advance before shipment. Keep the dividing line: no warehouse receipt, red clause; warehouse receipt, green clause.
+N043c · Red clause and green clause credits have come up in past exams from June twenty twenty-three right through December twenty twenty-six, often as a short story about an advance before shipment. Keep the dividing line: no warehouse receipt, red clause; warehouse receipt, green clause.
 > 1 S: card "no receipt → RED · receipt → GREEN" · badge "Jun 2023 → Dec 2026"
 
 N045 · Who carries the risk if she takes the red-clause advance and never ships? Think.

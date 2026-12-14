@@ -158,7 +158,7 @@ N031 · And a document may be dated before the L-C was issued. Never after it is
 N032 · A problem the checker finds is a discrepancy. Then the bank may refuse. But it sends one notice: every discrepancy, and what it does with the documents.
 > 1 C: card "Art. 16: one notice · every discrepancy · documents held / returned / per instructions · by day 5" [F11] · 2 N: "discrepancy = documents don't comply"
 
-N032a · Discrepant documents, waiver, and notice all live in Article sixteen, and the five-banking-day limit to send that single refusal notice is Article sixteen sub-article d. Article sixteen and Article sixteen sub-article d came up repeatedly in July 2024.
+N032a · Discrepant documents, waiver, and notice all live in Article sixteen, and the five-banking-day limit to send that single refusal notice is Article sixteen sub-article d. Article sixteen and Article sixteen sub-article d came up repeatedly in July twenty twenty-four.
 > 1 N: tag "Art. 16 · notice: 16(d), 5 banking days" · badge "Jul 2024"
 
 N033 · The issuing bank may ask its buyer to waive, that is, accept the discrepancy anyway. That doesn't stop the clock.
@@ -270,7 +270,7 @@ N064 · For a closure like that, the expiry moves to the first banking day after
 N065 · So, our opening question. For a holiday, yes, she gets more time. But one date never moves: the latest shipment date.
 > 1 N: "holiday → Art. 29 ✓ · latest shipment date: never extended" [F16]
 
-N065a · That pairing of twenty-one calendar days, five banking days, and the Article twenty-nine holiday extension showed up again in December 2026. The twin traps are counting the twenty-one days as banking days, or trying to extend the latest shipment date when it falls on a holiday.
+N065a · That pairing of twenty-one calendar days, five banking days, and the Article twenty-nine holiday extension showed up again in December twenty twenty-six. The twin traps are counting the twenty-one days as banking days, or trying to extend the latest shipment date when it falls on a holiday.
 > 1 S: card "21 calendar · 5 banking · Art. 29 extends expiry, not shipment" · badge "Dec 2026"
 
 N066 · A different story, on its own calendar. Her L-C expires on Wednesday the seventeenth. A cyclone shuts her bank from Tuesday the sixteenth to Friday the nineteenth.
@@ -300,16 +300,16 @@ N073 · Count the days with me. One. Twenty-one days: calendar or banking?
 N074 · Calendar. Two, a nasty calendar. Expiry on Sunday, Monday a holiday, so it moves to Tuesday. But on Tuesday a strike shuts the bank. More days?
 > 1 N: "calendar ✓" · 2 S: strip Sun · Mon · Tue; Tue gets a strike band · H: 6 s
 
-N075 · No. Tuesday's closure is force majeure, Article thirty-six. A version of this calendar came up in June 2025. So a holiday moves the date; force majeure doesn't.
+N075 · No. Tuesday's closure is force majeure, Article thirty-six. A version of this calendar came up in June twenty twenty-five. So a holiday moves the date; force majeure doesn't.
 > 1 N: "Art. 36: no extension ✓" · badge "Jun 2025" · 2 S: the calendar; finished parts dim to grey
 
-N075a · Now work a branch case in today's exam style. You sit on the confirming bank's side of the counter at an Indian branch. A Coimbatore garment exporter presents documents under a confirmed U-S-D two hundred thousand C-I-F credit from a Frankfurt issuing bank. The credit is silent on the presentation period and silent on the insurance percentage. The bill of lading shows shipped on board Monday, 6 October 2025. The credit expires Sunday, 26 October 2025, and Monday, 27 October 2025 is a bank holiday. Your branch shuts on Saturdays and Sundays.
+N075a · Now work a branch case in today's exam style. You sit on the confirming bank's side of the counter at an Indian branch. A Coimbatore garment exporter presents documents under a confirmed U-S-D two hundred thousand C-I-F credit from a Frankfurt issuing bank. The credit is silent on the presentation period and silent on the insurance percentage. The bill of lading shows shipped on board Monday, the sixth of October twenty twenty-five. The credit expires Sunday, the twenty-sixth of October twenty twenty-five, and Monday, the twenty-seventh of October twenty twenty-five is a bank holiday. Your branch shuts on Saturdays and Sundays.
 > 1 S: title "Branch case · confirming bank" · card "USD 200,000 CIF · shipped Mon 6 Oct 2025 · expiry Sun 26 Oct · Mon 27 holiday · Sat/Sun closed"
 
-N075b · Step one: find the exporter's last valid day to present documents. First derive the twenty-one-calendar-day limit from 6 October, compare it with the expiry date, and then check the holiday rule.
+N075b · Step one: find the exporter's last valid day to present documents. First derive the twenty-one-calendar-day limit from the sixth of October, compare it with the expiry date, and then check the holiday rule.
 > 1 S: "Step 1: last day to present?" · H: 6 s
 
-N075c · The sixth of October plus twenty-one days is 27 October. Between expiry on 26 October and the twenty-one-day limit on 27 October, the earlier date is Sunday, 26 October. Sunday and Monday the 27th are ordinary closed days, not force majeure, so Article twenty-nine extends expiry to the first following banking day: Tuesday, 28 October 2025.
+N075c · The sixth of October plus twenty-one days is the twenty-seventh of October. Between expiry on the twenty-sixth of October and the twenty-one-day limit on the twenty-seventh of October, the earlier date is Sunday, the twenty-sixth of October. Sunday and Monday the 27th are ordinary closed days, not force majeure, so Article twenty-nine extends expiry to the first following banking day: Tuesday, the twenty-eighth of October twenty twenty-five.
 > 1 N: calendar: 6 + 21 = 27 · earlier = 26 (Sun) · 27 holiday · → "Tue 28 Oct" boxed
 
 N075d · Step two: the insurance policy. The credit is silent on cover. What is the minimum insured amount in U-S dollars?
@@ -318,10 +318,10 @@ N075d · Step two: the insurance policy. The credit is silent on cover. What is 
 N075e · U-S-D two hundred and twenty thousand: one hundred and ten per cent of the C-I-F value. Two hundred thousand, times, one point one, equals. That's Article twenty-eight; anything below it is a discrepancy.
 > 1 N: keys "200000 × 1.1 = 220,000" · "110 % of CIF (Art. 28)"
 
-N075f · Step three: the exporter presents complying documents at two in the afternoon on Tuesday, 28 October 2025. What is your branch's last day to examine them and send any refusal notice? Remember you are closed on Saturdays and Sundays.
+N075f · Step three: the exporter presents complying documents at two in the afternoon on Tuesday, the twenty-eighth of October twenty twenty-five. What is your branch's last day to examine them and send any refusal notice? Remember you are closed on Saturdays and Sundays.
 > 1 S: "Step 3: presented Tue 28 Oct, 2 PM · last day to refuse?" · H: 6 s
 
-N075g · Tuesday, 4 November 2025. Counting five banking days following Tuesday the 28th: day one is Wednesday 29 October, day two Thursday 30 October, day three Friday 31 October, skip Saturday 1 November and Sunday 2 November, day four is Monday 3 November, and day five is Tuesday 4 November 2025. And note: expiry on 28 October does not shorten your five-day checking clock.
+N075g · Tuesday, the fourth of November twenty twenty-five. Counting five banking days following Tuesday the twenty-eighth: day one is Wednesday the twenty-ninth of October, day two Thursday the thirtieth of October, day three Friday the thirty-first of October, skip Saturday the first of November and Sunday the second of November, day four is Monday the third of November, and day five is Tuesday the fourth of November twenty twenty-five. And note: expiry on the twenty-eighth of October does not shorten your five-day checking clock.
 > 1 N: days 1–5: Wed 29, Thu 30, Fri 31, (Sat, Sun ✗), Mon 3, Tue 4 Nov boxed
 
 ## Chapter 5 · Getting the money back
@@ -338,7 +338,7 @@ N078 · Hamburg says: claim from my dollar account in New York. Its own Nostro, 
 N079 · That's a bank-to-bank reimbursement. Its rule book is U-R-R seven twenty-five, from the I-C-C. It applies when the authorisation says so.
 > 1 C: card "URR 725 · ICC · in force 1 Oct 2008 · applies when the authorisation says so" [F19, F20]
 
-N079a · U-R-R seven twenty-five appeared as a no-options question in December 2023 and returned in December 2026. Watch the trap when there are no options to pick from: do not write a U-C-P number or an older publication number: bank-to-bank reimbursements are governed by U-R-R seven twenty-five.
+N079a · U-R-R seven twenty-five appeared as a no-options question in December twenty twenty-three and returned in December twenty twenty-six. Watch the trap when there are no options to pick from: do not write a U-C-P number or an older publication number: bank-to-bank reimbursements are governed by U-R-R seven twenty-five.
 > 1 S: badge "no options: Dec 2023 · Dec 2026" · trap "URR 400 ✗ (a coaching slip; 400 was UCP) · URR 725 ✓"
 
 N080 · Four words. The issuing bank, Hamburg. The claiming bank, her Indian bank. The reimbursing bank, New York. And the reimbursement authorisation.
@@ -401,10 +401,10 @@ N089h · Four, no-options numerical. A credit on C-I-F terms for U-S-D one hundr
 N089i · U-S-D one hundred and sixty-five thousand: one hundred and ten per cent of one hundred and fifty thousand.
 > 1 N: "150000 × 1.1 = USD 165,000"
 
-N089j · Five, no-options date count. A branch with working hours ten to four, closed only on Sundays, receives documents at four-thirty in the afternoon on Thursday, 6 November 2025. What is the last banking day to send a refusal notice?
+N089j · Five, no-options date count. A branch with working hours ten to four, closed only on Sundays, receives documents at four-thirty in the afternoon on Thursday, the sixth of November twenty twenty-five. What is the last banking day to send a refusal notice?
 > 1 S: Q5 card "10 to 4, Sundays closed · arrives Thu 6 Nov 2025, 4:30 PM" · H: 7 s
 
-N089k · Thursday, 13 November 2025: arrival after closing hours rolls presentation to Friday 7 November under Article thirty-three, and five banking days skipping Sunday 9 November are Saturday the 8th, Monday the 10th, Tuesday the 11th, Wednesday the 12th, and Thursday the 13th.
+N089k · Thursday, the thirteenth of November twenty twenty-five: arrival after closing hours rolls presentation to Friday the seventh of November under Article thirty-three, and five banking days skipping Sunday the ninth of November are Saturday the 8th, Monday the 10th, Tuesday the 11th, Wednesday the 12th, and Thursday the 13th.
 > 1 N: presented Fri 7 · Sat 8, (Sun ✗), Mon 10, Tue 11, Wed 12, Thu 13 boxed
 
 N089l · Six, no-options recall. Which I-C-C publication governs bank-to-bank reimbursements under a letter of credit, and how many banking days does the reimbursing bank have to process a claim?

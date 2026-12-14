@@ -46,7 +46,7 @@ N002 · First, from last class. Goods invoiced in dollars, shipped on the tenth 
 N003 · The tenth of December, nine months. Last class was the rules. Today, the money that keeps her going until then.
 > 1 N: "10 Dec ✓ (9 months)" · 2 S: a money lane appears under the road, empty
 
-N004 · Why it matters: packing credit showed up in June 2023 as a five-mark limit and drawdown case, and again in December 2023 in statement questions on liquidation and tenure.
+N004 · Why it matters: packing credit showed up in June twenty twenty-three as a five-mark limit and drawdown case, and again in December twenty twenty-three in statement questions on liquidation and tenure.
 > 1 N: "asked: PC limit sum (5 marks) · drawdown case · liquidation · total period" · badges "Jun 2023 · Dec 2023"
 
 N005 · Our Tiruppur exporter has the Hamburg order: forty thousand shirts. But fabric must be bought now, and Hamburg pays months later.
@@ -179,7 +179,7 @@ N034a · For any new packing credit, it's three sixty.
 N034b · Under the current R-B-I directions there is no fixed slab. The bank fixes the period case by case to match buying, making, and shipping, and sets rupee export credit interest under its Board-approved policy.
 > 1 N: "period: case by case · interest: Board policy"
 
-N034c · Some older notes, and recalled answers from 2023, still say one-eighty days, extendable by another one-eighty to three-sixty. That split is not in today's directions.
+N034c · Some older notes, and recalled answers from twenty twenty-three, still say one-eighty days, extendable by another one-eighty to three-sixty. That split is not in today's directions.
 > 1 S: trap card "180 + 180 = 360 ✗ (old notes)"
 
 N034d · Today's rule: period case by case, three-sixty days from the advance as the outer line. And don't confuse it with three-sixty-five days, the usance cap after shipment.

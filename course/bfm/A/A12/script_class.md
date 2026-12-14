@@ -70,7 +70,7 @@ N009 · Banks use three words here. A sight bill is purchased. A usance bill is 
 N009a · In exam papers, a sight bill purchase is often shortened to E-D-B-P, Export Documentary Bills Purchased, and a usance bill discount to E-B-D, Export Bill Discounting.
 > 1 N: labels "sight bill bought = EDBP" · "usance bill discounted = EBD"
 
-N009b · Both give the exporter money now, before the overseas buyer pays. Cases on export bill rates and discounting came up in June 2023, December 2023, July 2024, as five marks, and June 2025.
+N009b · Both give the exporter money now, before the overseas buyer pays. Cases on export bill rates and discounting came up in June twenty twenty-three, December twenty twenty-three, July twenty twenty-four, as five marks, and June twenty twenty-five.
 > 1 S: badges "Jun 2023 · Dec 2023 · Jul 2024 (5 marks) · Jun 2025"
 
 N010 · All three are the same idea. The bank pays her now, and collects from Hamburg later.
@@ -230,7 +230,7 @@ N041 · Bill buying again? No. The dollars never came, and she owes them. So the
 N042 · The T-T selling rate on that day. Here, eighty-six rupees forty paise, illustrative. On her hundred thousand dollars, what's her rupee debt?
 > 1 C: card "crystallisation → TT selling rate (FEDAI 2.1(b)(iii)) · even if a forward was used at discount" [F10] · 2 S: sum card "USD 100,000 × ₹86.40" · H: 8 s
 
-N042a · Crystallisation cases came up in July 2024, and December 2025 asked the rate from a two-way spot quote and a selling margin.
+N042a · Crystallisation cases came up in July twenty twenty-four, and December twenty twenty-five asked the rate from a two-way spot quote and a selling margin.
 > 1 S: badges "crystallisation cases: Jul 2024 · Dec 2025 (two-way quote + margin)"
 
 N042b · The favourite trap is the side of the counter. On crystallisation day the bank sells dollars to the exporter, so pick the higher, selling side, and add the margin.
@@ -284,7 +284,7 @@ N052a · And her export entry in E-D-P-M-S stays open till Hamburg pays. Paying 
 N052b · E-D-P-M-S stands for Export Data Processing and Monitoring System. Under R-B-I rules, an exporter may extinguish an overdue rupee post-shipment advance from her own rupee resources to stop interest, yet the E-D-P-M-S entry stays open until actual foreign-exchange proceeds are realised.
 > 1 N: "EDPMS = Export Data Processing and Monitoring System" · "rupee payoff stops interest · entry stays open"
 
-N052c · One more branch situation from December 2025: export proceeds arrive after the same customer has defaulted on a performance guarantee the bank issued.
+N052c · One more branch situation from December twenty twenty-five: export proceeds arrive after the same customer has defaulted on a performance guarantee the bank issued.
 > 1 S: badge "Dec 2025" · card "proceeds arrive · guarantee invoked"
 
 N052d · The proceeds first realise her export bill, so its E-D-P-M-S entry can close. What she owes the bank on the invoked guarantee, the bank can then recover from those funds under its right of set-off, and it credits her the balance.

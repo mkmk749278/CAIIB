@@ -37,7 +37,7 @@ N005 · No. Under Accounting Standard nine and R-B-I norms, interest recognition
 > 1 N: "NPA → Stop interest accrual (AS-9) ✓" [F6]
 
 
-N006 · Good start. Profit planning, economic capital, and risk-adjusted return appeared across three recent exam cycles from June 2023 to June 2025.
+N006 · Good start. Profit planning, economic capital, and risk-adjusted return appeared across three recent exam cycles from June twenty twenty-three to June twenty twenty-five.
 > 1 C: Evidence badge "Profit planning & RAROC: Jun 2023 · Jul 2024 · Jun 2025"
 
 

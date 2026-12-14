@@ -130,10 +130,10 @@ N021a · A cross rate's spread, in percent, is about the two spreads added. So a
 N021b · By market convention, euro, pound, Australian dollar, and New Zealand dollar are quoted with the dollar on the right, so they always multiply with dollar-rupee.
 > 1 S: chips "EUR · GBP · AUD · NZD: $ on the right → multiply" [F6]
 
-N021c · Pound-rupee and euro-rupee cross sums have come up in past exams again and again: December 2024, June 2025, December 2025, June 2026, and December 2026.
+N021c · Pound-rupee and euro-rupee cross sums have come up in past exams again and again: December twenty twenty-four, June twenty twenty-five, December twenty twenty-five, June twenty twenty-six, and December twenty twenty-six.
 > 1 C: chip "past exams: Dec 2024 → Dec 2026, every cycle"
 
-N021d · Notice how the examiner asks it. In December 2024 the pound-rupee bid came with four-decimal quotes and no options at all: you typed the rate. Other papers use round figures with close options. Either way, the side decides the mark.
+N021d · Notice how the examiner asks it. In December twenty twenty-four the pound-rupee bid came with four-decimal quotes and no options at all: you typed the rate. Other papers use round figures with close options. Either way, the side decides the mark.
 > 1 S: "Dec 2024: 4 decimals · no options · typed" · "others: round figures, close options"
 
 N021e · So never round either leg before you multiply. Key all four decimals into your twelve-digit calculator, multiply straight through, and round only the final cross rate to four decimal places.
@@ -210,7 +210,7 @@ N036 · Longer chains next.
 N037 · Whether a question has two links through the dollar or three or four links across several currencies, the arithmetic method behind it is the chain rule. Think of rings, each holding the next.
 > 1 S: a chain of rings [F10]
 
-N037a · The chain rule came up in June 2023, December 2023, and December 2024, including a multi-statement question. Remember what is true about it: it derives an exchange rate indirectly through an intermediary currency, it produces a cross rate, and it is used when a direct quote is absent.
+N037a · The chain rule came up in June twenty twenty-three, December twenty twenty-three, and December twenty twenty-four, including a multi-statement question. Remember what is true about it: it derives an exchange rate indirectly through an intermediary currency, it produces a cross rate, and it is used when a direct quote is absent.
 > 1 C: chip "past exams: Jun 2023 · Dec 2023 · Dec 2024" · 2 S: three true lines "indirect · gives a cross rate · no direct quote"
 
 N037b · The trap in a multi-statement question is claiming the chain rule always requires more than three currencies or three-plus links—that is false, because even a two-link pound-to-dollar-to-rupee cross rate uses the chain rule.

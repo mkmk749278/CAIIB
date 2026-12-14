@@ -32,7 +32,7 @@ N004 · At M-S-F, six point two five percent, it pays one lakh seventy-one thous
 N005 · The gap is thirteen thousand six hundred ninety-nine rupees a day. Today's bills give a treasury another place to park spare cash and earn.
 > 1 N: "gap ₹13,698.63 a day ✓"
 
-N006 · Solid start. T-Bill sums appeared in July 2024 and June 2026, and Cash Management Bills came up across five exam cycles.
+N006 · Solid start. T-Bill sums appeared in July twenty twenty-four and June twenty twenty-six, and Cash Management Bills came up across five exam cycles.
 > 1 C: Evidence badge "T-Bill sums: Jul 2024, Jun 2026 · CMBs: 5 cycles"
 
 N007 · By the close, you will decode any government auction and compute discount-bill yields and prices in under two minutes.
@@ -63,10 +63,10 @@ N013 · Every bill we price today, T-Bills, C-M-Bs, C-P and C-D, is usually issu
 N014 · Treasury Bills are short-term debt issued only by the Central Government; State Governments never issue T-Bills.
 > 1 N: "T-Bills = Central Govt ONLY (no State T-Bills)" [F3]
 
-N015 · R-B-I's Internal Debt Management Department manages them under R-B-I Act Sections 20 and 21 and the Government Securities Act, 2006.
+N015 · R-B-I's Internal Debt Management Department manages them under R-B-I Act Sections 20 and 21 and the Government Securities Act, twenty oh six.
 > 1 N: "Legal basis: RBI Act ss. 20–21 · G-Sec Act 2006 · GoI Notif 26 Mar 2025" [F1, F2]
 
-N016 · Since March 2025, one consolidated General Notification covers dated G-Secs, T-Bills, and C-M-Bs together.
+N016 · Since March twenty twenty-five, one consolidated General Notification covers dated G-Secs, T-Bills, and C-M-Bs together.
 > 1 G: "GoI Notif 26 Mar 2025" [F2]
 
 N017 · Which three standard T-Bill tenors does R-B-I auction to the public every week?
@@ -87,7 +87,7 @@ N020 · Some older textbooks still print twenty-five thousand rupees as the mini
 N021 · Today, the minimum bid and multiple is ten thousand rupees, both competitive and non-competitive.
 > 1 C: Trap card right side "CURRENT (31 Dec 2026): ₹10,000 & multiples" · B: strike "₹25,000" [F6]
 
-N022 · Now meet Cash Management Bills, or C-M-Bs, announced in August 2009 and first issued in May 2010.
+N022 · Now meet Cash Management Bills, or C-M-Bs, announced in August twenty oh nine and first issued in May twenty ten.
 > 1 N: "CMB = Cash Management Bill (announced Aug 2009 · first issue May 2010)" [F9]
 
 N023 · Government of India issues C-M-Bs for temporary cash flow mismatches, with non-standard maturities under 91 days.
@@ -167,10 +167,10 @@ N046 · Second pair: Uniform Price versus Multiple Price. In Uniform Price, ever
 N047 · In Multiple Price, each winner pays the exact price they bid: bid higher, pay more. That is why overbidding hurts.
 > 1 N: "Multiple Price (French) = each winner pays own bid" [F20]
 
-N048 · Write this down. Older classes still teach the July 2021 split where benchmark G-Secs used Uniform Price.
+N048 · Write this down. Older classes still teach the July twenty twenty-one split where benchmark G-Secs used Uniform Price.
 > 1 C: Trap card "OLD (Jul 2021): 2–14 yr G-Secs = Uniform Price" [F21]
 
-N049 · From 1 April 2024, R-B-I reversed that. All GoI market borrowing securities — dated G-Secs and T-Bills — use Multiple Price.
+N049 · From the first of April twenty twenty-four, R-B-I reversed that. All GoI market borrowing securities — dated G-Secs and T-Bills — use Multiple Price.
 > 1 C: Trap card right side "CURRENT (from 1 Apr 2024): ALL GoI borrowing = Multiple Price" · B: strike "Uniform Price" [F21] · H: 3 s
 
 N050 · Quick auction sum. Cut-off on a 91-day T-Bill is ninety-eight forty, illustrative.
@@ -197,7 +197,7 @@ N056 · One: what price do N-C-B bidders pay? Two: basis for a re-issued G-Sec? 
 N057 · One: weighted average price or yield. Two: price-based, since the coupon is fixed.
 > 1 N: "A1: Weighted average ✓ · A2: Price-based ✓" [F18, F19]
 
-N058 · Three: Multiple Price, because R-B-I moved all GoI borrowing to Multiple Price from 1 April 2024.
+N058 · Three: Multiple Price, because R-B-I moved all GoI borrowing to Multiple Price from the first of April twenty twenty-four.
 > 1 N: "A3: Multiple Price (from 1 Apr 2024) ✓" [F21]
 
 N059 · Every GoI auction today is Multiple Price, and retail N-C-B gets up to five percent at weighted average.
@@ -273,19 +273,19 @@ N080 · Price up means yield down; always divide by purchase price, and always u
 N081 · Last, C-P and C-D. What day-count basis do money-market discount bills follow?
 > 1 S: CP & CD comparison board · H: 3 s
 
-N082 · Actual over 365. Under FIMMDA's 2026 Handbook, C-P and C-D use the exact same rear-ended formulas, rounded to four decimals.
+N082 · Actual over 365. Under FIMMDA's twenty twenty-six Handbook, C-P and C-D use the exact same rear-ended formulas, rounded to four decimals.
 > 1 N: "CP & CD = same Actual/365 formulas · price to 4 decimals (FIMMDA market practice; benchmarks: FBIL, e.g. the T-Bill curve)" [F22, F23, F24]
 
-N083 · Before our C-P sum, clear four 2024 to 2026 traps from older notes.
+N083 · Before our C-P sum, clear four twenty twenty-four to twenty twenty-six traps from older notes.
 > 1 S: 2-column Trap Card "CP (2024 MD) vs CD (2021 MD / 2025 AIFI)"
 
-N084 · Both C-P and C-D are demat only, in multiples of five lakh rupees — the old one-lakh C-D minimum ended in 2021.
+N084 · Both C-P and C-D are demat only, in multiples of five lakh rupees — the old one-lakh C-D minimum ended in twenty twenty-one.
 > 1 N: "CP & CD: demat only · min ₹5 lakh & multiples (old ₹1L CD gone)" [F25, F29]
 
 N085 · C-P runs 7 days to 1 year, needs a Scheduled Commercial Bank as I-P-A, and carries minimum rating A-three.
 > 1 N: "CP: 7d–1y · IPA = Scheduled Commercial Bank · min rating A3" [F25, F26, F27]
 
-N086 · Two 2024 C-P changes: mandatory dual rating above 1,000 crore ended, and buyback is allowed after 7 days — not 30.
+N086 · Two twenty twenty-four C-P changes: mandatory dual rating above 1,000 crore ended, and buyback is allowed after 7 days — not 30.
 > 1 B: box "CP (eff. 1 Apr 2024): 1 CRA mandatory · Buyback after 7 days (not 30)" [F27, F28]
 
 N087 · Commercial banks, R-R-Bs and Small Finance Banks issue C-Ds for seven days to a year, and may buy back after seven days.
@@ -294,7 +294,7 @@ N087 · Commercial banks, R-R-Bs and Small Finance Banks issue C-Ds for seven da
 N087a · And no bank may lend against a C-D, unless R-B-I permits.
 > 1 B: underline "no loans against CDs" [F30]
 
-N088 · All India Financial Institutions issue C-Ds for 1 to 3 years, and under November 2025 Directions cannot buy back their own C-Ds.
+N088 · All India Financial Institutions issue C-Ds for 1 to 3 years, and under November twenty twenty-five Directions cannot buy back their own C-Ds.
 > 1 B: box "AIFI CD: 1–3 yrs · Buyback PROHIBITED · No loans against any CD" [F30] · H: 3 s
 
 N089 · Sum four, worked. A company issues a 90-day C-P of ₹50 lakh face value at 7.30%, illustrative.
@@ -315,7 +315,7 @@ N093 · Same calculator routine, no new formula. Two questions.
 N094 · One: after how many days can a company buy back its C-P? Two: can an A-I-F-I buy back its C-D?
 > 1 N: "Q1: CP buyback after ___ days? · Q2: AIFI CD buyback?" · H: 8 s
 
-N095 · One: after 7 days under the 2024 Direction, not 30. Two: no, A-I-F-I buyback is barred, though banks may buy back after 7 days.
+N095 · One: after 7 days under the twenty twenty-four Direction, not 30. Two: no, A-I-F-I buyback is barred, though banks may buy back after 7 days.
 > 1 N: "A1: 7 days ✓ · A2: No (banks yes after 7d, AIFIs no) ✓" [F28, F30]
 
 N096 · One formula prices T-Bills, C-M-Bs, C-P and C-D, and seven days is the buyback floor for C-P and Bank C-Ds.
@@ -329,7 +329,7 @@ N097 · Mixed check across the whole class — three rapid questions.
 N098 · One: which bill has no non-competitive window? Two: current GoI auction method? Three: can a bank lend against a C-D?
 > 1 N: "Q1: No NCB? · Q2: Current GoI method? · Q3: Loan against CD?" · H: 8 s
 
-N099 · One: Cash Management Bills. Two: Multiple Price since 1 April 2024. Three: no, loans against C-Ds are prohibited unless R-B-I permits.
+N099 · One: Cash Management Bills. Two: Multiple Price since the first of April twenty twenty-four. Three: no, loans against C-Ds are prohibited unless R-B-I permits.
 > 1 N: "A1: CMB ✓ · A2: Multiple Price ✓ · A3: No ✓" [F11, F21, F30]
 
 N100 · Close your notes. Name the two topics we added today, with three facts under each.

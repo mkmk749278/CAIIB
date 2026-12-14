@@ -44,7 +44,7 @@ N007 · Reserve assets appeared in 4 of 7 recent exam cycles, often as linked ca
 N008 · By the end, NDTL, CRR, SLR, shortfall penalties and monetary policy will all sit together on one page.
 > 1 N: goal line "NDTL → CRR & SLR → 90 % daily floor → MPC & M3"
 
-N009 · Picture Deccan Commercial Bank, illustrative, facing a liability whiteboard on 30 November 2026.
+N009 · Picture Deccan Commercial Bank, illustrative, facing a liability whiteboard on the thirtieth of November twenty twenty-six.
 > 1 S: treasury whiteboard titled "Deccan Commercial Bank (illustrative) · 30 Nov 2026"
 
 N010 · Deposits, capital, NABARD refinance, and infra bonds sit there. Some include everything; others exclude half.
@@ -70,7 +70,7 @@ N015 · Time liabilities are payable later: fixed deposits, recurring deposits, 
 N016 · How are savings deposits split into demand and time? Recall the two dates.
 > 1 S: question card "Savings split dates?" · H: 3 s
 
-N017 · On 31 March and 30 September: average monthly minimum is time; the rest is demand.
+N017 · On the thirty-first of March and the thirtieth of September: average monthly minimum is time; the rest is demand.
 > 1 N: "Savings split: 31 Mar & 30 Sep (min = time, rest = demand)" [F4]
 
 N018 · We also add Other Demand and Time Liabilities, or ODTL: accrued deposit interest, bills payable, unpaid dividends, Tier 2 borrowings, and derivative cash collateral.
@@ -103,13 +103,13 @@ N026 · Next come exempted categories under paragraph 20: Asian Clearing Union, 
 N027 · Watch one trap: corporate-bond repo is NOT exempt; only government-security repo is exempt.
 > 1 C: trap card "G-sec repo = Exempt · Corporate-bond repo = IN NDTL" [F11]
 
-N028 · Are 7-year Long-Term Bonds for infrastructure and affordable housing still exempt in December 2026?
+N028 · Are 7-year Long-Term Bonds for infrastructure and affordable housing still exempt in December twenty twenty-six?
 > 1 S: question card "Infra/affordable housing LTB exemption still alive?" · H: 3 s
 
-N029 · Yes, confirmed in RBI's November 2025 Directions: deduct the lower of Eligible Credit or Long-Term Bonds.
+N029 · Yes, confirmed in RBI's November twenty twenty-five Directions: deduct the lower of Eligible Credit or Long-Term Bonds.
 > 1 N: "LTB (≥7 yr INR plain vanilla): DTL = I − Min(EC, LB)" [F13, F14]
 
-N030 · Also, the temporary 2026 reserve exemption for fresh NRE and FCNR(B) deposits closed 31 August 2026.
+N030 · Also, the temporary twenty twenty-six reserve exemption for fresh NRE and FCNR(B) deposits closed the thirty-first of August twenty twenty-six.
 > 1 N: "2026 NRE/FCNR(B) window closed 31 Aug 2026 (prior deposits keep cover)" [F12]
 
 N031 · NDTL, tested. First: is NABARD refinance included in NDTL?
@@ -144,25 +144,25 @@ N039 · No, corporate-bond repo counts inside NDTL. Now let us measure both stat
 N040 · Legal basis: CRR is RBI Act section 42(1); SLR is Banking Regulation Act section 24.
 > 1 C: legal basis card "CRR: RBI Act s.42(1) | SLR: BR Act s.24" [F16, F21]
 
-N041 · In June 2006, Parliament removed CRR's 3% to 20% band, and RBI stopped paying interest on CRR.
+N041 · In June twenty oh six, Parliament removed CRR's 3% to 20% band, and RBI stopped paying interest on CRR.
 > 1 N: "CRR: no floor, no ceiling (2006 Act); 0% interest" [F16, F17]
 
-N042 · In January 2007, Parliament removed SLR's 25% floor while keeping the 40% ceiling.
+N042 · In January twenty oh seven, Parliament removed SLR's 25% floor while keeping the 40% ceiling.
 > 1 N: "SLR: no floor (2007 Act), 40% statutory ceiling" [F21]
 
-N043 · CRR stands at 3.0% of NDTL, cut in four 25-bps steps by 29 November 2025.
+N043 · CRR stands at 3.0% of NDTL, cut in four 25-bps steps by the twenty-ninth of November twenty twenty-five.
 > 1 N: "CRR = 3.0% (4% → 3% by 29 Nov 2025)" · M: Reserves & payments → CRR [F18]
 
-N044 · Many older classes still teach 4% CRR and alternate-Friday fortnights. Both rules changed in late 2025.
+N044 · Many older classes still teach 4% CRR and alternate-Friday fortnights. Both rules changed in late twenty twenty-five.
 > 1 C: trap card "Old: 4 % / 4.5 % (older book) CRR & Fri–Fri ✗ | Now: 3 % CRR & 1–15 / 16–month end" [F18, F19]
 
-N045 · Write this down: from 15 December 2025, under the Banking Laws Amendment Act, every fortnight is 1st to 15th, or 16th to month-end.
+N045 · Write this down: from the fifteenth of December twenty twenty-five, under the Banking Laws Amendment Act, every fortnight runs from the first to the fifteenth, or from the sixteenth to month-end.
 > 1 N: "Fortnight (w.e.f. 15 Dec 2025): 1–15 & 16–month end" · B: underline date [F19]
 
-N046 · Reserves for 16 to 31 December rest on NDTL of 30 November, the last day of the second fortnight before.
+N046 · Reserves for 16 to the thirty-first of December rest on NDTL of the thirtieth of November, the last day of the second fortnight before.
 > 1 S: calendar strip "30 Nov NDTL → 16–31 Dec reserves" [F19]
 
-N047 · Now a dated trap. From 16 October 2026 the daily minimum rose to ninety-nine percent. From 1 December, it is back to ninety.
+N047 · Now a dated trap. From the sixteenth of October twenty twenty-six the daily minimum rose to ninety-nine percent. From the first of December, it is back to ninety.
 > 1 C: trap card "99 % only 16 Oct–30 Nov 2026 (RBI/2026-27/290) · 90 % from 1 Dec 2026 (RBI/2026-27/310)" · G: glow "90%" [F20]
 
 N047a · So every day you hold at least ninety percent, and the fortnight's average must still reach a full hundred.
@@ -213,7 +213,7 @@ N060 · Eligible SLR securities are GoI dated securities, Treasury Bills includi
 N061 · Securities pledged for market borrowing are encumbered and excluded, but securities carved out under the Marginal Standing Facility, or MSF, up to 2% of NDTL still count.
 > 1 N: "Encumbered OUT · MSF (up to 2% NDTL) & FALLCR stay IN" [F27]
 
-N062 · From 15 December 2025, banks file one single electronic Form A on CIMS — RBI's Centralised Information Management System — within 5 days, with no provisional or final split.
+N062 · From the fifteenth of December twenty twenty-five, banks file one single electronic Form A on CIMS — RBI's Centralised Information Management System — within 5 days, with no provisional or final split.
 > 1 N: "Form A (CRR): single CIMS filing within 5 days" [F28]
 
 N063 · Monthly Form VIII for SLR goes on CIMS before the 20th of next month; SLR default carries identical penal rates and licence risk.
@@ -245,13 +245,13 @@ N070 · CRR is 3% with a 90% daily floor, SLR is 18%, and shortfalls cost 9.25% 
 N071 · Recall from Chapter 2: what statutory ceiling applies to SLR under section 24?
 > 1 S: recall card "Statutory ceiling on SLR?" · H: 3 s
 
-N072 · 40% of NDTL, while the statutory floor was removed in 2007. Now let us see who sets policy rates.
+N072 · 40% of NDTL, while the statutory floor was removed in twenty oh seven. Now let us see who sets policy rates.
 > 1 N: "SLR statutory ceiling = 40%, no floor ✓" [F21]
 
 N073 · Under RBI Act section 45ZA, India follows flexible inflation targeting: 4% Consumer Price Index, or CPI, inflation with a plus-or-minus 2% tolerance band.
 > 1 N: "s.45ZA: CPI target 4% ± 2% (2%–6%)" · M: Reserves & payments → MPC [F33]
 
-N074 · On 25 March 2026, Government retained that 4% target through 31 March 2031.
+N074 · On the twenty-fifth of March twenty twenty-six, Government retained that 4% target through the thirty-first of March twenty thirty-one.
 > 1 N: "Retained 25 Mar 2026 for 1 Apr 2026 – 31 Mar 2031" [F33]
 
 N075 · If average CPI stays above 6% or below 2% for three consecutive quarters, RBI must report reasons and remedies to Government.
@@ -263,7 +263,7 @@ N076 · Under section 45ZB, the 6-member Monetary Policy Committee — three RBI
 N077 · Minutes publish on day 14 under section 45ZL.
 > 1 N: "s.45ZL: minutes on day 14" [F34]
 
-N077a · On 4 December 2026, the MPC raised the repo rate by fifty basis points, to 6.00%. Five voted for fifty; one, for twenty-five.
+N077a · On the fourth of December twenty twenty-six, the MPC raised the repo rate by fifty basis points, to 6.00%. Five voted for fifty; one, for twenty-five.
 > 1 N: "4 Dec 2026: Repo 6.00% | SDF 5.75% | MSF & Bank Rate 6.25% · vote 5–1 (one for +25 bps) · stance 5–1" [F34, F35]
 
 N078 · That moved S-D-F to 5.75%, M-S-F and Bank Rate to 6.25%, and the stance stayed calibrated tightening.

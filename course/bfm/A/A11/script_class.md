@@ -79,7 +79,7 @@ N012 · Step one is D-G-F-T's. No export or import of goods without an I-E-C, th
 N013 · It's a ten-character code, the same as her PAN, but issued separately by D-G-F-T, online.
 > 1 C: card "IEC: 10 characters · same as PAN · issued by DGFT online" [F3] · 2 B: circle "DGFT"
 
-N013a · Who needs an I-E-C, both importers and exporters, and its ten-character link to PAN came up again and again in July 2024.
+N013a · Who needs an I-E-C, both importers and exporters, and its ten-character link to PAN came up again and again in July twenty twenty-four.
 > 1 S: badge "Jul 2024: who needs an IEC? · 10 characters = PAN"
 
 N013b · For services, an I-E-C is required on the date of rendering services only when the exporter wants to avail Foreign Trade Policy benefits.
@@ -124,7 +124,7 @@ N022 · For an individual, at any amount. For a firm or company, if the remittan
 N023 · Who needn't declare? Many of you will remember a long exempt list from older books: samples, gifts. The new rules keep just one: a traveller's personal effects.
 > 1 C: trap card "long exempt list (old MD) ✗ superseded 1 Oct 2026 · traveller's personal effects: not an exporter ✓" [F7] · 2 N: "also gone with the old MD: EDF waiver limits (2 %; gems and jewellery ₹1 cr or 2 %) ✗ · status holders' free-of-cost limit is the FTP's own rule (later lesson)" [F14; A14 F29] (c4, book check S5)
 
-N023b · So a garment firm sending free sample shirts abroad today files the E-D-F like any other export; the old exempt list for samples and gifts is gone. Questions still pair the old exemptions against the 2026 rules: check which rule book the option belongs to.
+N023b · So a garment firm sending free sample shirts abroad today files the E-D-F like any other export; the old exempt list for samples and gifts is gone. Questions still pair the old exemptions against the twenty twenty-six rules: check which rule book the option belongs to.
 > 1 N: courier box "free samples → EDF like any export" · trap "old exempt list ✗"
 
 N024 · Before the goods move, check yourself. One. Who issues the I-E-C?
@@ -171,7 +171,7 @@ N035 · Can someone other than Hamburg pay her, say its parent company in London
 N036 · And her shipping documents? Older books say: give them to the bank within twenty-one days, the old R-B-I rule. Now her bank's own published policy sets the timeline.
 > 1 C: trap card "FEMA: documents to AD in 21 days (old MD) ✗ · AD's own policy and SOP sets timelines ✓ · (LC presentation: UCP 600's 21 days still apply)" [F20]
 
-N036a · That old twenty-one-day time limit from the date of shipment showed up as recently as December 2025, before the 2026 rules took over.
+N036a · That old twenty-one-day time limit from the date of shipment showed up as recently as December twenty twenty-five, before the twenty twenty-six rules took over.
 > 1 S: badge "Dec 2025: 21 days" (old rule)
 
 N037 · Every A-D bank must have that policy: documents, timelines, charges, on its website. And it can't charge her any fee or penalty when she's late under these regulations.
@@ -215,7 +215,7 @@ N048 · A third case. She ships to her own warehouse in Rotterdam, and sells fro
 N049 · From the date of sale from the warehouse, not the shipment. Nine months from that sale. Older books say fifteen months from shipment. Not now.
 > 1 C: card "warehouse abroad: 9 months from the date of sale ✓ · old MD: 15 months from shipment ✗" [F11]
 
-N049a · Watch the overseas warehouse trap. Older questions paired nine months for normal exports with fifteen months from shipment for warehouse exports, whereas the 2026 rules run nine months from the date of sale from the warehouse, or twelve months if invoiced or settled in rupees.
+N049a · Watch the overseas warehouse trap. Older questions paired nine months for normal exports with fifteen months from shipment for warehouse exports, whereas the twenty twenty-six rules run nine months from the date of sale from the warehouse, or twelve months if invoiced or settled in rupees.
 > 1 S: trap card "warehouse: 15 months from shipment ✗ → 9 months from sale (12 in INR)"
 
 N050 · And project exports, like building a bridge abroad, follow the contract's payment terms. There's no separate period for special economic zone units.
@@ -239,7 +239,7 @@ N056 · Many of you have fifteen in your notes. Cross it out. At our cut-off, it
 N057 · [lightly] So both answers — nine and fifteen — were right. Just not in the same year.
 > 1 G: both opening buttons; "15" greys, "9" lights
 
-N057a · Because the fifteen-month window briefly existed between November 2025 and June 2026 before flipping back to nine months, options can carry both nine and fifteen. At our December 2026 cut-off: nine months, or twelve in rupees.
+N057a · Because the fifteen-month window briefly existed between November twenty twenty-five and June twenty twenty-six before flipping back to nine months, options can carry both nine and fifteen. At our December twenty twenty-six cut-off: nine months, or twelve in rupees.
 > 1 S: timeline "9 → 15 (Nov 2025) → 9 (Jun 2026)" · stamp "Dec 2026: 9 · INR 12"
 
 N058 · Run the clock yourself. One. Software invoiced on the tenth of March, in dollars. Realise by?
@@ -328,7 +328,7 @@ N079 · Yes, group and associates, within the realisation period. And remember w
 N050a · Notice also what is not part of realising an export bill: surrendering an import or export licence with D-G-F-T. Realisation is strictly an R-B-I and A-D bank foreign-exchange process tracked in E-D-P-M-S, while D-G-F-T sits on the trade-policy side.
 > 1 N: two lanes "DGFT: trade policy, licences" | "RBI + AD: realisation, EDPMS"
 
-N050b · In December 2023, a trick statement on export bill realisation slipped in surrendering a licence with D-G-F-T as the odd one out. For example, when our Tiruppur exporter receives dollars from Hamburg, her bank checks that the deal is genuine and closes E-D-P-M-S: she never surrenders any licence to D-G-F-T to realise the bill.
+N050b · In December twenty twenty-three, a trick statement on export bill realisation slipped in surrendering a licence with D-G-F-T as the odd one out. For example, when our Tiruppur exporter receives dollars from Hamburg, her bank checks that the deal is genuine and closes E-D-P-M-S: she never surrenders any licence to D-G-F-T to realise the bill.
 > 1 S: badge "Dec 2023: odd one out" · licence surrender ✗ under "realisation"
 
 ## Close
@@ -345,7 +345,7 @@ N082 · Yes, up to ten lakh. Three. Unpaid a full year past the realisation dead
 N083 · Full advance, or an irrevocable L-C.
 > 1 N: "advance or LC ✓"
 
-N079a · Now a branch case in today's style. You sit at the forex desk of South Bank, an A-D bank, in April 2027. A garment exporter brings three export files in one morning, and you check each one under the 2026 regulations.
+N079a · Now a branch case in today's style. You sit at the forex desk of South Bank, an A-D bank, in April twenty twenty-seven. A garment exporter brings three export files in one morning, and you check each one under the twenty twenty-six regulations.
 > 1 S: title "Branch case · South Bank forex desk · three files"
 
 N079b · File one: she shipped four thousand shirts to Milan in March at two dollars fifty a shirt, and the shipping bill used eighty-five rupees a dollar. The buyer paid only nine thousand five hundred dollars, and she asks you to reduce the export value and close E-D-P-M-S on her own declaration.
@@ -357,10 +357,10 @@ N079c · First, the rupee value of the shipping bill. Is her own declaration eno
 N079d · Four thousand, times, two point five, equals: ten thousand dollars. Times eighty-five, equals: eight lakh fifty thousand rupees. That is within rupees ten lakh, so her declaration alone is enough, both for the reduction in value and for closing E-D-P-M-S.
 > 1 N: keys "4000 × 2.5 = 10,000 · × 85 = 8,50,000" · "≤ ₹10 lakh ✓ declaration"
 
-N079e · File two: she shipped twenty thousand shirts to Paris on 15 April 2027, invoiced in Indian rupees at six hundred rupees a shirt. What is her realisation due date, and if Paris short-pays by rupees five lakh, can she close the entry on her declaration alone?
+N079e · File two: she shipped twenty thousand shirts to Paris on the fifteenth of April twenty twenty-seven, invoiced in Indian rupees at six hundred rupees a shirt. What is her realisation due date, and if Paris short-pays by rupees five lakh, can she close the entry on her declaration alone?
 > 1 S: File 2 card "20,000 × ₹600 · INR invoice · shipped 15 Apr 2027 · short ₹5 lakh" · H: 8 s
 
-N079f · Invoiced in rupees, so twelve months from shipment: 15 April 2028. And twenty thousand, times, six hundred, equals: one crore twenty lakh rupees, far above ten lakh.
+N079f · Invoiced in rupees, so twelve months from shipment: the fifteenth of April twenty twenty-eight. And twenty thousand, times, six hundred, equals: one crore twenty lakh rupees, far above ten lakh.
 > 1 N: "due 15 Apr 2028 (12 months)" · keys "20000 × 600 = 1,20,00,000"
 
 N079g · So her declaration alone is not enough; she must give a reasoned request, and your bank decides whether to approve the reduction.
@@ -372,7 +372,7 @@ N079h · File three: an older Berlin bill is still unpaid more than a year after
 N079i · No. Unpaid beyond one year from the due date, the self-acting rule applies on its own: no open-account shipment. She may export only against full advance payment or an irrevocable L-C.
 > 1 N: stamp "advance or irrevocable LC only"
 
-N083a · Now seven past-exam questions, rewritten for the 2026 rules.
+N083a · Now seven past-exam questions, rewritten for the twenty twenty-six rules.
 > 1 S: title "Past-exam round · 7 questions"
 
 N083b · One, a direct fact. Who must obtain an Importer-Exporter Code from D-G-F-T for trade in goods?
@@ -384,7 +384,7 @@ N083c · Both importers and exporters. The ten-character code matches the PAN, a
 N083d · Two, statement check. Statement one: at an E-D-I port, the shipping bill counts as the E-D-F. Statement two: a resident individual exporting services is deemed to have filed the E-D-F on giving payment details to the bank, at any amount. Statement three: trade samples up to rupees ten lakh are exempt from export declaration. Which statements are correct?
 > 1 S: Q2 card three statements: EDI shipping bill · services deemed EDF · samples ₹10 lakh · H: 6 s
 
-N083e · Statements one and two only. Under the 2026 regulations, the old sample and gift exempt list is gone; only a traveller's personal effects stay outside the exporter definition.
+N083e · Statements one and two only. Under the twenty twenty-six regulations, the old sample and gift exempt list is gone; only a traveller's personal effects stay outside the exporter definition.
 > 1 N: ✓ 1, ✓ 2, ✗ 3
 
 N083f · Three, pick the incorrect statement on export bill realisation. A: proceeds are brought into India through an authorised bank. B: the A-D bank closes the E-D-P-M-S entry on verifying the receipt. C: the exporter must surrender an export licence with D-G-F-T to realise the bill. D: the A-D bank may extend the realisation period on a reasoned request.
@@ -393,13 +393,13 @@ N083f · Three, pick the incorrect statement on export bill realisation. A: proc
 N083g · C is incorrect. Realisation is an R-B-I and A-D bank process tracked in E-D-P-M-S; surrendering a licence with D-G-F-T is not part of realising an export bill.
 > 1 N: C ✗ "licence surrender: DGFT, not realisation"
 
-N083h · Four, another NOT-correct check. Under the 2026 regulations, which statement about set-off of export receivables against import payables is NOT correct? A: set-off with overseas group or associate companies is permitted. B: set-off must happen within the realisation or extended period. C: export of goods cannot be set off against import of services. D: the A-D bank may approve the set-off.
+N083h · Four, another NOT-correct check. Under the twenty twenty-six regulations, which statement about set-off of export receivables against import payables is NOT correct? A: set-off with overseas group or associate companies is permitted. B: set-off must happen within the realisation or extended period. C: export of goods cannot be set off against import of services. D: the A-D bank may approve the set-off.
 > 1 S: Q4 card A–D on set-off · H: 6 s
 
 N083i · C is NOT correct. Goods may be set off against services, and group and associate set-off is allowed, inside the realisation or extended period.
 > 1 N: C ✗ "goods vs services allowed"
 
-N083j · Five, a branch scenario. An exporter submits shipping documents to her A-D bank twenty-five days after shipment and worries about an R-B-I late penalty. Under the 2026 regulations, does R-B-I fix a twenty-one-day cap or allow the bank to charge a regulatory delay penalty?
+N083j · Five, a branch scenario. An exporter submits shipping documents to her A-D bank twenty-five days after shipment and worries about an R-B-I late penalty. Under the twenty twenty-six regulations, does R-B-I fix a twenty-one-day cap or allow the bank to charge a regulatory delay penalty?
 > 1 S: Q5 card "documents 25 days after shipment · RBI penalty?" · H: 6 s
 
 N083k · Neither. The A-D bank's own published policy sets the document timeline, and the bank cannot charge a fee or penalty for a customer's regulatory delay under these regulations.
@@ -411,10 +411,10 @@ N083l · Six, no options, the exact number. An exporter hands a paper non-E-D-I 
 N083m · Five working days. Both non-E-D-I paper E-D-Fs and services E-D-Fs must be entered in E-D-P-M-S within five working days of receipt.
 > 1 N: "5 working days"
 
-N083n · Seven, no options. Goods go to a warehouse in Dubai in February, are sold from the warehouse on 1 May, and are invoiced in dollars. From which date does the realisation period run, and how long is it?
+N083n · Seven, no options. Goods go to a warehouse in Dubai in February, are sold from the warehouse on the first of May, and are invoiced in dollars. From which date does the realisation period run, and how long is it?
 > 1 S: Q7 card "Dubai warehouse · sold 1 May · USD invoice" · H: 6 s
 
-N083o · From the date of sale, 1 May, for nine months. Not fifteen months from shipment: that was the old rule.
+N083o · From the date of sale, the first of May, for nine months. Not fifteen months from shipment: that was the old rule.
 > 1 N: "9 months from sale ✓ · 15 from shipment ✗"
 
 N083p · Now walk the shipment again as a map. First node: two regulators.

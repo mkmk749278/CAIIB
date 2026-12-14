@@ -122,7 +122,7 @@ N024 · The lower one, eighty-five forty. That is called the bid, the price at w
 N025 · The gap between them is called the spread. Here, just two paise.
 > 1 B: a bracket between the two numbers, label "spread 0.02" [F7]
 
-N025a · In an exam sum, the spread is just the ask minus the bid, nothing more. A short case on a direct quote and its spread has come up in past exams, in June 2023, so keep this simple subtraction ready.
+N025a · In an exam sum, the spread is just the ask minus the bid, nothing more. A short case on a direct quote and its spread has come up in past exams, in June twenty twenty-three, so keep this simple subtraction ready.
 > 1 S: "85.42 − 85.40 = 0.02 → spread 2 paise" · 2 C: chip "past exams: Jun 2023"
 
 N026 · Your counter is different: it's the merchant market, a bank dealing with its customer. Here the bank adds its own margin. Its selling rates go up from the ask, and its buying rates come down from the bid. Picture a ladder with the market rate in the middle: selling rungs above it, buying rungs below it.
@@ -185,7 +185,7 @@ N042 · So take the full T-T selling figure you wrote down, eighty-five point fi
 N042a · Eighty-five point six three three seven. If you got eighty-five point five four eight one, you added it to the ask. And if an exam question names a different base, simply follow the question.
 > 1 B: box "bill selling 85.6337" · 2 N: "85.5481? → margin put on the ask ✗"
 
-N042b · Sums like this one, an ask rate with a margin and then the rupee total, have come up in past exams; one June 2026 paper had about eight forex sums. So the order you just used, T-T selling first and the bill margin on top, is worth real marks.
+N042b · Sums like this one, an ask rate with a margin and then the rupee total, have come up in past exams; one June twenty twenty-six paper had about eight forex sums. So the order you just used, T-T selling first and the bill margin on top, is worth real marks.
 > 1 C: exam card "ask + margin → ₹ total · ~8 such sums, Jun 2026"
 
 N043 · Now look. These four numbers are exactly the board the father and the exporter saw on Monday morning.

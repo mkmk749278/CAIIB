@@ -121,7 +121,7 @@ N034 · Climb the ladder. One. An unsecured interbank loan for ten days belongs 
 N035 · Notice Money, up to fourteen days. Two. Who sets a Small Finance Bank's Call borrowing limit today?
 > 1 N: "Notice Money ✓" · 2 C: pause Q2 "SFB Call limit?" · H: 3 s
 
-N036 · Its own Board, within inter-bank liability norms. Three, under the new 2026 rules. Can a company borrow in Term Money?
+N036 · Its own Board, within inter-bank liability norms. Three, under the new twenty twenty-six rules. Can a company borrow in Term Money?
 > 1 N: "Board within IBL ✓" · 2 C: pause Q3 "company borrows in Term?" · H: 3 s
 
 N037 · No. A company may only lend there.

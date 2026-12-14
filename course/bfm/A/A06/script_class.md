@@ -96,7 +96,7 @@ N015b · Forty-five thousand, three hundred seventy rupees.
 N015a · Why him? He must buy the dollars back dearer than he sold them. So the rule. Purchase contract: cancellation rate above the contract rate, the customer pays. Below it, the bank pays him.
 > 1 C: card "purchase contract: cancel rate > contract → customer pays · < contract → bank pays" [F7, F16]
 
-N015c · Questions on picking the opposite T-T rate and working out the cancellation amount came up in June 2023, December 2025, and June 2026.
+N015c · Questions on picking the opposite T-T rate and working out the cancellation amount came up in June twenty twenty-three, December twenty twenty-five, and June twenty twenty-six.
 > 1 C: chip "past exams: Jun 2023 · Dec 2025 · Jun 2026"
 
 N016 · Your turn. An importer's sale contract, fifty thousand dollars at eighty-six point two zero. Cancelled on maturity. Spot eighty-five point eight zero, eighty-five point eight two. T-T buying margin, point zero eight percent. Pause.
@@ -111,7 +111,7 @@ N017a · A sale contract is the mirror. Cancellation rate below the contract rat
 N018 · Many of you will use T-T selling here, because he bought dollars. That's the trap. The bank cancels by buying back. T-T buying.
 > 1 C: trap card "sale contract at TT selling 85.9230 ✗ · at TT buying 85.7314 ✓" [F8]
 
-N018a · Notice how the examiner asks this now. In June 2023 it was a one-liner: which rate cancels a forward? In December 2025 it was a five-question case: the spot rate, the cancellation rate with margin, the loss per dollar, the total, and a rebooking rate. And with fifteen to twenty typed-answer questions in recent papers, you must work out the four-decimal rate cleanly, without leaning on choices.
+N018a · Notice how the examiner asks this now. In June twenty twenty-three it was a one-liner: which rate cancels a forward? In December twenty twenty-five it was a five-question case: the spot rate, the cancellation rate with margin, the loss per dollar, the total, and a rebooking rate. And with fifteen to twenty typed-answer questions in recent papers, you must work out the four-decimal rate cleanly, without leaning on choices.
 > 1 S: "Jun 2023: one-liner" → "Dec 2025: five-question case" · 2 C: chip "typed answers · 4 decimals"
 
 N019 · And before maturity? The same opposite deal. Today's rate for the maturity date is the forward T-T rate.
@@ -146,7 +146,7 @@ N027 · But her dollars came today. So the bank does a swap. It sells today's do
 N027a · Know the names of those two sides of a forex swap. The spot deal today is the first leg, or near leg; the opposite forward deal on the original maturity date is the second leg, also called the far leg or forward leg.
 > 1 S: swap bar "first / near leg: spot" → "second / far / forward leg: original date"
 
-N027b · Questions asking you to name the first leg, the second leg and the forward leg of a swap have come up in past exams, in December 2026.
+N027b · Questions asking you to name the first leg, the second leg and the forward leg of a swap have come up in past exams, in December twenty twenty-six.
 > 1 C: chip "past exams: Dec 2026"
 
 N028 · With the dollar at a premium, buying forward costs more than selling spot. That gap is the swap cost. The customer pays it, even if the bank does no actual swap.
@@ -226,7 +226,7 @@ N044 · What's still allowed? A rollover, done on the maturity date itself. He m
 N045 · So F-E-D-A-I's method is still how a rollover is priced, and exams ask it. What's gone is cancelling, then booking again, with any bank.
 > 1 C: card "FEDAI 6.3 method = rollover pricing ✓ · rebook after cancelling ✗ (any AD, since 10 Oct 2026)" · H: 3 s
 
-N045a · A December 2025 paper asked students to calculate a one-month rebooking rate after cancelling a forward contract—that was before the 10 October 2026 rule change. Today, an option allowing rebooking after cancellation is a trap; the same forward-rate arithmetic applies only to a rollover done on maturity.
+N045a · A December twenty twenty-five paper asked students to calculate a one-month rebooking rate after cancelling a forward contract—that was before the the tenth of October twenty twenty-six rule change. Today, an option allowing rebooking after cancellation is a trap; the same forward-rate arithmetic applies only to a rollover done on maturity.
 > 1 C: trap card "rebook after cancelling ✗ (since 10 Oct 2026) · rollover on maturity ✓" [F6] · 2 N: "Dec 2025 paper: old rule"
 
 N046 · Same circular, one more number. A customer can fix a forward rate without showing papers for the real trade behind it. That's hedging without proving the underlying.
@@ -238,7 +238,7 @@ N046a · The limit was a hundred million dollars. Now, how much?
 N047 · Five million dollars, across all banks. And the bank takes an undertaking that the same exposure isn't hedged elsewhere.
 > 1 C: card "USD 5 million (all ADs together) · undertaking: not hedged with another AD" [F14] · 2 N: "some study material still prints 100 million: old" · 3 C: trap card "hedge on past performance ✗ · a separate USD 100,000 forward route for individuals ✗ (old; replaced from 1 Sep 2020) · today: hedge a real exposure, or up to USD 5 m without proving it ✓" [F18]
 
-N047b · A separate limit of five million dollars applies to exchange-traded currency derivatives, across all exchanges. And watch two old textbook figures the examiner still plants: a hundred million dollars without proving the exposure, and the pre-2020 past-performance route, with its separate one-lakh-dollar route for individuals. Both were replaced.
+N047b · A separate limit of five million dollars applies to exchange-traded currency derivatives, across all exchanges. And watch two old textbook figures the examiner still plants: a hundred million dollars without proving the exposure, and the pre-twenty twenty past-performance route, with its separate one-lakh-dollar route for individuals. Both were replaced.
 > 1 C: trap card "USD 100 m without proof ✗ → USD 5 m · past-performance / USD 1 lakh route ✗ (2020)" [F14]
 
 N047a · And why book forwards at all? To cover transaction exposure: a known payment in dollars, on a known date.
@@ -288,10 +288,10 @@ N058 · Three working days. The cost of silence: the bank cancels, you pay the l
 N058a · Watch the two favourite examiner traps on automatic cancellation: the window is within three working business days after maturity—not on the maturity date itself and not fifteen days later—and even if the market moved in the customer's favour, a defaulting customer gets no gain unless the bank is satisfied the delay was beyond his control.
 > 1 C: trap card "auto-cancel: within 3 working days after maturity · not on the date · not 15 days · gain kept by the bank" [F11, F12]
 
-N058b · Full case studies on forward contracts have come up repeatedly, including in December 2023, December 2024, and December 2025. Let's work one together in today's multi-step style, where you derive each figure yourself.
+N058b · Full case studies on forward contracts have come up repeatedly, including in December twenty twenty-three, December twenty twenty-four, and December twenty twenty-five. Let's work one together in today's multi-step style, where you derive each figure yourself.
 > 1 C: chip "past exams: Dec 2023 · Dec 2024 · Dec 2025"
 
-N058c · Picture a textile exporter in Surat who booked a three-month forward sale with your branch for one lakh fifty thousand dollars at eighty-six point four zero. On the maturity date, her overseas buyer delays shipment by a month, so she requests a one-month rollover on maturity—remember, rollover on maturity is allowed, whereas cancelling and rebooking is barred after 10 October 2026.
+N058c · Picture a textile exporter in Surat who booked a three-month forward sale with your branch for one lakh fifty thousand dollars at eighty-six point four zero. On the maturity date, her overseas buyer delays shipment by a month, so she requests a one-month rollover on maturity—remember, rollover on maturity is allowed, whereas cancelling and rebooking is barred after the tenth of October twenty twenty-six.
 > 1 C: case "Surat exporter · forward sale $1,50,000 @ 86.40 · rollover 1 month on maturity"
 
 N058d · Here is your branch desk's market data on maturity. Interbank spot is eighty-six point one zero, eighty-six point one six. One-month forward premium is zero point two zero, zero point two four. Your bank's T-T selling margin is zero point one five percent, and T-T buying margin is zero point one zero percent.
@@ -339,7 +339,7 @@ N058q · Statements one and two only. Statement three is wrong because after mat
 N058r · Question two, spot the NOT. Which of the following is NOT permitted under current R-B-I and F-E-D-A-I rules? A: rolling over a rupee forward contract on its maturity date at the current rate. B: rebooking a cancelled rupee forward contract with another bank the next day. C: recovering a cancellation loss in uniform quarterly instalments up to original maturity. D: hedging up to five million dollars across all banks without submitting underlying documents.
 > 1 S: Q2 options A–D, NOT boxed · H: 6 s
 
-N058s · B. Under R-B-I's 10 October 2026 directions, a cancelled rupee forward contract cannot be rebooked with any bank.
+N058s · B. Under R-B-I's directions of the tenth of October twenty twenty-six, a cancelled rupee forward contract cannot be rebooked with any bank.
 > 1 S: answer "B ✗: no rebooking since 10 Oct 2026"
 
 N058t · Question three, no options—type the exact rupee amount. An importer books a six-month forward purchase of eighty thousand dollars from the bank at eighty-seven point two five. How many rupees are payable at maturity?

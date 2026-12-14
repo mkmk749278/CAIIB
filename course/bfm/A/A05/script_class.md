@@ -116,7 +116,7 @@ N025 · Small then big, so add. Bid: eighty-five point six, plus point three six
 N025a · Eighty-six point zero one.
 > 1 B: box "2m forward 85.96 / 86.01"
 
-N025b · Forward rates from spot plus or minus points, often inside a multi-tenor table, came up in December 2023, July and December 2024, and both June and December 2025. Two quick traps when you see a table like that: first, if the table also lists a cash-slash-spot line, ignore it for a forward, because forwards count from spot. Second, a margin can be a flat paise figure instead of a percentage—say five paise. For an export, the bank buys low, so take spot bid plus bid premium minus five paise; for an import, the bank sells high, so take spot ask plus ask premium plus five paise.
+N025b · Forward rates from spot plus or minus points, often inside a multi-tenor table, came up in December twenty twenty-three, July and December twenty twenty-four, and both June and December twenty twenty-five. Two quick traps when you see a table like that: first, if the table also lists a cash-slash-spot line, ignore it for a forward, because forwards count from spot. Second, a margin can be a flat paise figure instead of a percentage—say five paise. For an export, the bank buys low, so take spot bid plus bid premium minus five paise; for an import, the bank sells high, so take spot ask plus ask premium plus five paise.
 > 1 C: chip "past exams: Dec 2023 · 2024 · 2025" · 2 B: strike "cash/spot line: ignore"
 
 N026 · Now last class's question. Why is the dollar dearer later? The popular answer: the market expects the rupee to fall.
@@ -164,7 +164,7 @@ N031b · Eighty-six point zero two three two, minus eighty-five point six. Divid
 N031f · One point nine eight percent. Right around the two percent interest gap.
 > 1 B: box "≈ 1.98% a year ≈ 6.5% − 4.5%" · H: 2 s
 
-N031h · Parity sums have come up in past exams, in February 2022 and again in June 2025, and both times one used a non-dollar pair: the Saudi riyal, where the foreign currency pays the higher interest.
+N031h · Parity sums have come up in past exams, in February twenty twenty-two and again in June twenty twenty-five, and both times one used a non-dollar pair: the Saudi riyal, where the foreign currency pays the higher interest.
 > 1 C: chip "past exams: Feb 2022 · Jun 2025 · SAR/INR"
 
 N031i · Try it. Spot riyal, twenty-two point nine zero. Rupee interest five point seven five percent a year, riyal six point five zero, for three months. A quarter of each: the rupee grows to one point zero one four three seven five, the riyal to one point zero one six two five. Twenty-two point nine zero, times one point zero one four three seven five, divided by one point zero one six two five, equals twenty-two point eight five seven seven, or twenty-two point eight six. Lower than spot: a forward discount, because the riyal carries the higher rate.

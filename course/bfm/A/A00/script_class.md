@@ -54,7 +54,7 @@ N003 · Last time we talked about the paper. Today we finally start the subject.
 N004 · Here's my promise for today. By the end, you'll be able to explain how the rupee's rate is set, and you'll name the day the money moves in any deal.
 > 1 C: goal card "today: how the rate is set · the value date of any deal" · 2 B: underline "any deal"
 
-N005 · And the exam asks about this. Questions on what moves exchange rates, and on these settlement days, came up in the June 2023 exam. Your exam follows the rules in force on the thirty-first of December 2026, and that's what we teach.
+N005 · And the exam asks about this. Questions on what moves exchange rates, and on these settlement days, came up in the June twenty twenty-three exam. Your exam follows the rules in force on the thirty-first of December twenty twenty-six, and that's what we teach.
 > 1 S: exam chips stamp in: "Factors · Jun 2023", "Value dates · Jun 2023", "Spot as base quote · Dec 2025" [fact sheet blueprint; items_tagged]
 
 N006 · One thing before we begin. This class will feel easy while you watch. But easy now is not the same as remembered in May.
@@ -159,7 +159,7 @@ N042 · [seriously] So that's the coat: the foreign money itself, and three pock
 N033 · Now that we know what foreign exchange is, the second of our four things: where is it traded, and at what price? Price first. The exchange rate is simply the price of one currency in another. In India, we say it as so many rupees for one dollar.
 > 1 S: chapter title "2 · The price, the market and its players" · 2 S: price tag "₹ per 1 USD" [F6]
 
-N033a · This way of quoting, the home currency's price for one unit of the foreign one, is called a direct quote. The other way round, dollars for one rupee, is called an indirect quote. India uses the direct quote. Direct and indirect quotes, along with inverse rates, have come up in December 2024 and again in December 2026, so hold on to this one.
+N033a · This way of quoting, the home currency's price for one unit of the foreign one, is called a direct quote. The other way round, dollars for one rupee, is called an indirect quote. India uses the direct quote. Direct and indirect quotes, along with inverse rates, have come up in December twenty twenty-four and again in December twenty twenty-six, so hold on to this one.
 > 1 N: "direct quote = ₹ for 1 unit of FCY"
 
 N033b · To convert a direct quote into an indirect quote—also called the inverse exchange rate—you simply take one and divide it by the given rate. Try it with eighty-five rupees per dollar. On your calculator, press one, divide, eighty-five, equals: you get zero point zero one one seven six four seven, which rounds to zero point zero one one eight US dollars per rupee.
@@ -246,7 +246,7 @@ N062 · Merchant. A bank dealing with a customer.
 N058a · One shorthand you'll meet in interbank questions: dealers and exam papers often write U-S-D mio, M-I-O, which simply means US dollars in millions. Don't let it slow you down.
 > 1 C: shorthand chip "USD mio = USD million"
 
-N063 · [seriously] Remember this one: your counter rate is the interbank rate, plus a margin. Exam sums on a counter rate built from the interbank rate and margin came up in December 2025 and June 2026. We'll need it when we answer our customer.
+N063 · [seriously] Remember this one: your counter rate is the interbank rate, plus a margin. Exam sums on a counter rate built from the interbank rate and margin came up in December twenty twenty-five and June twenty twenty-six. We'll need it when we answer our customer.
 > 0 X: exam stamp "ASKED IN EXAM · Dec 2025 · Jun 2026" on "Exam sums" · 1 B: the "+ margin" arrow pulses · 2 M: map node 2 "price · market · players" · H: 1 s
 
 ## Chapter 3 · When the money moves
@@ -320,7 +320,7 @@ N083 · Now you do it. A deal on Thursday, spot. Friday is working day one. Whic
 N084 · Monday. Saturday and Sunday don't count.
 > 1 S: box "SPOT = Mon"
 
-N089 · Dates are where marks slip. Value-date questions like this have come up in June 2023, July 2024, December 2024, and again in June 2026. So here's a harder one. A deal on Wednesday, spot, and Thursday is a holiday. Which day?
+N089 · Dates are where marks slip. Value-date questions like this have come up in June twenty twenty-three, July twenty twenty-four, December twenty twenty-four, and again in June twenty twenty-six. So here's a harder one. A deal on Wednesday, spot, and Thursday is a holiday. Which day?
 > 0 X: exam stamp "ASKED IN EXAM · Jun 2023 · Jul 2024 · Dec 2024 · Jun 2026" on "past exams" (recalls: `research/bfm/recalls/A00_matches.md`) · 1 C: check card "a harder one" · 2 S: calendar Wed deal, Thu struck · H: 4 s
 
 N092 · Monday. The Thursday holiday doesn't count, so Friday is day one. Saturday and Sunday don't count either. Monday is day two.
@@ -338,13 +338,13 @@ N087 · Apply it. A customer's forward contract falls due on a holiday announced
 N088 · Before. It was known early, so go back. If it had been declared suddenly, the next working day.
 > 1 B: circle "back" on the hook card
 
-N088a · Before we wrap up this chapter, let's work one short branch case study in today's exam style, where you derive each step yourself on a basic calculator. Picture Friday, thirteenth of March 2026 at your branch. An importer books a Tom deal to buy US dollars one lakh fifty thousand at eighty-four rupees forty paise per dollar; Monday is an ordinary working day in both Mumbai and New York. Later that morning, a corporate client asks you two quick things: first, the inverse quote—how many US dollars one rupee buys at eighty-four point four zero—to four decimal places, typed with no options; and second, how many rupees its subsidiary needs to pay five thousand British pounds at one hundred and eight rupees twenty paise per pound.
+N088a · Before we wrap up this chapter, let's work one short branch case study in today's exam style, where you derive each step yourself on a basic calculator. Picture Friday, thirteenth of March twenty twenty-six at your branch. An importer books a Tom deal to buy US dollars one lakh fifty thousand at eighty-four rupees forty paise per dollar; Monday is an ordinary working day in both Mumbai and New York. Later that morning, a corporate client asks you two quick things: first, the inverse quote—how many US dollars one rupee buys at eighty-four point four zero—to four decimal places, typed with no options; and second, how many rupees its subsidiary needs to pay five thousand British pounds at one hundred and eight rupees twenty paise per pound.
 > 1 C: case card "Fri 13 Mar 2026 · TOM · buy $1,50,000 @ 84.40 · inverse? · £5,000 @ 108.20"
 
 N088b · Step one: on which date does the importer's Tom deal settle? Think carefully about the weekend.
 > 1 S: Q1 "TOM settles?" · H: 4 s
 
-N088c · Monday, sixteenth of March 2026. Tom is T plus one, the next working day, and Saturday and Sunday do not count.
+N088c · Monday, sixteenth of March twenty twenty-six. Tom is T plus one, the next working day, and Saturday and Sunday do not count.
 > 1 S: calendar Fri 13 → Sat–Sun ✗ → Mon 16 Mar ✓
 
 N088d · Step two: how many rupees must the importer pay for US dollars one lakh fifty thousand at eighty-four point four zero? Pick up your calculator: press one five zero zero zero zero, multiply, eight four point four zero, equals.
@@ -593,10 +593,10 @@ N159i · Question five. An Indian company's foreign subsidiary shows a lower rup
 N159j · Translation risk, because it arises from restating foreign-currency accounts into home-currency books rather than settling a cash payment.
 > 1 S: answer "translation ✓ (books, no cash flow)"
 
-N159k · Question six, typed numerical with no options. On Friday, twenty-seventh of March 2026, a bank enters a Tom deal for US dollars two lakh at eighty-three rupees fifty paise per dollar, with no public holiday on Monday. Work out the settlement date and the exact rupee amount on your calculator.
+N159k · Question six, typed numerical with no options. On Friday, twenty-seventh of March twenty twenty-six, a bank enters a Tom deal for US dollars two lakh at eighty-three rupees fifty paise per dollar, with no public holiday on Monday. Work out the settlement date and the exact rupee amount on your calculator.
 > 1 S: Q6 "Fri 27 Mar 2026 · TOM · $2,00,000 @ 83.50 · date + ₹?" · H: 6 s
 
-N159l · Settlement date is Monday, thirtieth of March 2026, skipping the weekend; and two lakh multiplied by eighty-three point five zero equals one crore sixty-seven lakh rupees.
+N159l · Settlement date is Monday, thirtieth of March twenty twenty-six, skipping the weekend; and two lakh multiplied by eighty-three point five zero equals one crore sixty-seven lakh rupees.
 > 1 S: answer "Mon 30 Mar 2026 · ₹1,67,00,000"
 
 ## The map, from memory

@@ -68,7 +68,7 @@ N010d · Try one right now. Interbank dollar is eighty point zero zero two five,
 N010e · For T-T buying, press eighty point zero zero two five, minus point two five, equals seventy-nine point seven five two five. For T-T selling, press eighty point zero zero seven five, plus point two five, equals eighty point two five seven five.
 > 1 S: "80.0025 − 0.25 = 79.7525" · 2 S: "80.0075 + 0.25 = 80.2575"
 
-N010f · Flat-paise T-T rate sums like this turned up in the December 2025 exam, and margin-based exchange-rate calculations showed up again in December 2026.
+N010f · Flat-paise T-T rate sums like this turned up in the December twenty twenty-five exam, and margin-based exchange-rate calculations showed up again in December twenty twenty-six.
 > 1 C: chip "past exams: Dec 2025 · Dec 2026"
 
 ## Chapter 2 · Four rates from one quote
@@ -184,7 +184,7 @@ N035a · Before we test the eight branch deals, add one quick skill: picking the
 N035b · Suppose a customer is remitting funds abroad. The bank sells foreign currency at T-T selling, so the better quote for the customer is the lower rupee rate—fewer rupees paid per dollar. If the customer is receiving an inward remittance, the bank buys at T-T buying, so the better quote is the higher rupee rate—more rupees received per dollar.
 > 1 S: "remit out → lower ask wins" · 2 S: "receive in → higher bid wins"
 
-N035c · That two-bank comparison has come up in past exams as far back as June 2019, and the trap is picking the lower rate for an inward remittance or mixing up T-T buying with T-T selling.
+N035c · That two-bank comparison has come up in past exams as far back as June twenty nineteen, and the trap is picking the lower rate for an inward remittance or mixing up T-T buying with T-T selling.
 > 1 C: chip "past exams: since Jun 2019"
 
 ## Chapter 3 · Eight deals, eight rates
@@ -239,7 +239,7 @@ N051 · [seriously] Every deal on that board came down to two questions. Is the 
 
 ## Chapter 4 · No options
 
-N052 · Now, some exam sums come with no options. You key in the answer. Earlier papers gave four options on every forex sum, so you could work back from them or guess. In recent papers, December 2026 most of all, candidates report fifteen to twenty questions with no options, forex rates to four decimals among them. So all four decimals, and the paise, must be right. Three quick ones.
+N052 · Now, some exam sums come with no options. You key in the answer. Earlier papers gave four options on every forex sum, so you could work back from them or guess. In recent papers, December twenty twenty-six most of all, candidates report fifteen to twenty questions with no options, forex rates to four decimals among them. So all four decimals, and the paise, must be right. Three quick ones.
 > 1 S: chapter title "4 · No options"; a blank answer box with a keypad · H: 3 s
 
 N052a · One. An N-R-I's F-C-N-R deposit of thirty thousand dollars matures, paid in rupees. Interbank eighty-five point four zero, eighty-five point four two. T-T buying margin point zero eight percent. Rupees? Pause.
@@ -266,7 +266,7 @@ N052g · Fifty-seven point four five, times one point zero zero one five. Fifty-
 N053 · If you forgot to divide by a hundred, you got a crore-sized answer. Always check that the rupees look sensible.
 > 1 B: box "sense check: does the rupee amount look right?"
 
-N053a · Now let's work a full branch case study in today's exam style. Multi-question forex cases have come up in past exams in almost every cycle since February 2022. Today's cases rarely hand you the intermediate rate—you derive each one yourself and ignore distractor data.
+N053a · Now let's work a full branch case study in today's exam style. Multi-question forex cases have come up in past exams in almost every cycle since February twenty twenty-two. Today's cases rarely hand you the intermediate rate—you derive each one yourself and ignore distractor data.
 > 1 C: case card "today's style · derive every step"
 
 N053b · Here is the branch desk for the day. Interbank dollar is eighty-four point four zero zero zero, eighty-four point four four zero zero. The case also gives the R-B-I repo rate, six percent. The branch's margins: T-T buying, point one zero percent off the bid; T-T selling, point one zero percent on the ask; bill selling, a further point one five percent on T-T selling; bill buying, point one five percent off the bid.
