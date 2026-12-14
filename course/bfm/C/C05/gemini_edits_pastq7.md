@@ -40,60 +40,44 @@
 ## Edits
 
 ```
-N004 | N-D-S in February 2002, R-T-G-S in March 2004, N-D-S-O-M in August 2005, and N-E-F-T in November 2005.
-N007 | Bonds keep coming back in past papers: bond case studies in December 2023 and December 2026, bond yield numericals in July 2024, and G-Secs and STRIPS in June 2026 and December 2026.
-N015 | The Centre issues Treasury Bills in 91-day, 182-day, and 364-day tenors at a discount redeemed at par, Cash Management Bills under 91 days, and dated securities, today from 3 up to 50 years.
-N015 + | Watch an old-textbook trap: older guides still print 5 to 40 years for dated G-Secs, whereas RBI's 2026 issuance calendar runs from 3 to 50 years, with RBI's Public Debt Office acting as registry and depository.
-N016 | States issue only dated bonds: State Government Securities, once called State Development Loans, issued through RBI e-Kuber auctions and paying half-yearly coupons on face value of 100 rupees, with a 10,000 rupee minimum bid.
-N016 + | Government securities and State Development Loans drew heavy question blocks in December 2025 and June 2026, often as multi-statement I-II-III checks rather than one-line definitions.
-N016 + | Keep primary auction basics sharp: RBI runs e-Kuber auctions as yield-based for new issues, price-based for re-issues, and spread-based for new floating-rate bonds, under uniform or multiple price, with Non-Competitive Bidding up to 5 per cent for Central dated G-Secs and 10 per cent for State Government Securities.
-N016 + | Banks also hold gilt-edged G-Secs well beyond statutory S-L-R compliance: they anchor a safe, liquid portfolio, generate steady coupon income, and allow active trading gains.
-N021 + | Add one prudential guardrail: commercial banks are barred from investing in long-term corporate zero-coupon or low-coupon bonds unless the issuer builds a sinking fund invested in liquid securities such as G-Secs.
-N024 | Do STRIPS cover only Central G-Secs? Not any more. That rule expanded on 12 June 2025.
-N025 + | STRIPS and reconstitution came up repeatedly in December 2026.
-N025 + | Reconstitution is the exact reverse: reassembling individual stripped coupons and principal back into the original G-Sec through e-Kuber, helping build a sovereign Zero Coupon Yield Curve with zero reinvestment risk.
-N025 + | Banks may strip eligible G-Secs held in A-F-S or F-V-T-P-L, including H-F-T, and no profit or loss is recognised on stripping.
-N035 | Under RBI's consolidated 2025 directions, updated in October 2026, the three categories are H-T-M, A-F-S, and Fair Value Through Profit and Loss, or F-V-T-P-L, with H-F-T inside F-V-T-P-L.
-N035 + | Watch one more 2026 regulatory trap: effective 18 May 2026, RBI discontinued the Investment Fluctuation Reserve, so any option insisting on a mandatory 2 per cent I-F-R is outdated.
-N035 + | Notice how exam framing has shifted: earlier papers tested simple bucket names, while 2025 and 2026 papers bundle demat rules, category tests, and outdated reserves into NOT or EXCEPT questions.
-N042 | Three: yes. Since 12 June 2025, eligible fixed-coupon S-G-S up to 14 years and 1,000 crore qualify.
-N048 | Write this down: when yields rise, the denominator grows, every cash flow shrinks, and the bond price falls; when yields fall, bond prices rise, though reinvestment risk increases because incoming coupons must be reinvested at lower rates.
-N048 + | Do not fall for a one-for-one shortcut: a 1 per cent rise in interest rates pushes bond price down, but the exact percentage drop depends on maturity and duration, which we measure in the next class.
-N079 + | Yield numericals on current yield and Y-T-M showed up in June 2023, July 2024, and again in December 2026, and recent papers increasingly drop multiple-choice options so you must type the exact percentage.
-N079 + | Now handle the semi-annual Y-T-M trap, which trips candidates when Indian dated G-Secs pay half-yearly coupons: use the half-yearly coupon and double the years to half-yearly periods, find the half-yearly Y-T-M, and then multiply by 2 to annualise.
-N079 + | Illustrative semi-annual check: a 3-year dated G-Sec, face value 100, 8 per cent coupon paid half-yearly, trading at 96 rupees. What is its approximate annual Y-T-M? [hold 10s]
-N079 + | Half-yearly coupon is 4 rupees across 6 half-yearly periods. Capital gain to par is 4 rupees; press 4 divided by 6 equals 0.6667 per half-year.
-N079 + | Add the 4 rupee coupon to get 4.6667. Average price is 100 plus 96, divided by 2, which is 98.
-N079 + | Press 4.6667 divided by 98 times 100 equals 4.7619 per cent per half-year; multiply by 2 to annualise and you get 9.52 per cent. Stopping at 4.76 per cent is the classic typed-answer trap.
-N096 + | Let's run a linked 5-step treasury case study in the style of 2025 and 2026 papers, where each number feeds the next on a basic 12-digit calculator.
-N096 + | On 10 September 2026, Meera at South Bank's Chennai treasury desk buys 10 crore face value of an 8.10 per cent Central G-Sec, face value 100, paying half-yearly coupons with 2 years left to maturity, at a clean price of 98.00 rupees, 40 days after its last coupon.
-N096 + | Step 1: what is this G-Sec's current yield to two decimal places? [hold 8s]
-N096 + | Press 8.10 divided by 98 times 100 equals 8.27 per cent. Because the bond trades below par, current yield already sits above the 8.10 per cent coupon.
-N096 + | Step 2: using the semi-annual approximation, what is its approximate annual Y-T-M? [hold 10s]
-N096 + | Half-yearly coupon is 4.05 across 4 half-yearly periods. Gain to par is 2 rupees; press 2 divided by 4 equals 0.50, plus 4.05 gives 4.55.
-N096 + | Average price is 99. Press 4.55 divided by 99 times 100 equals 4.5960 per cent per half-year; multiply by 2 to get 9.19 per cent annual Y-T-M. Notice the discount order holds: Y-T-M 9.19 exceeds current yield 8.27, which exceeds coupon 8.10.
-N096 + | Step 3: using the G-Sec day-count rule, what are the accrued interest per 100 face value and the dirty price? [hold 8s]
-N096 + | Dated G-Secs use 30 by 360. Press 8.10 times 40 divided by 360 equals 0.90 rupees accrued interest; add 98.00 clean price to get a dirty price of 98.90 rupees.
-N096 + | Step 4: as the buyer of 10 crore face value, how much total cash does South Bank pay, and how is the broken-period interest accounted for? [hold 8s]
-N096 + | On 1,000 lakh face value, press 1,000 times 98.90 divided by 100 equals 989 lakh, or 9.89 crore total cash outflow. Out of that, 1,000 times 0.90 divided by 100 is 9 lakh of broken-period interest, charged directly to Profit and Loss and never capitalised into cost.
-N096 + | Step 5: if South Bank books this transferable S-L-R Central G-Sec in A-F-S, can Meera strip it on e-Kuber, and does stripping create a P&L gain or loss? [hold 5s]
-N096 + | Yes, transferable S-L-R Central G-Secs held in A-F-S or F-V-T-P-L can be stripped on e-Kuber, and RBI rules recognise no profit or loss on stripping.
-N103 | Even default-free G-Secs carry interest-rate risk, which rises with longer maturity, reinvestment risk that rises when market rates fall, and liquidity risk in thin papers.
-N108 + | Before we close, try a 7-question past-exam round mixing statement checks, NOT traps, mini-cases, and option-less typed numericals.
-N108 + | Question 1: consider three statements on State Government Securities, formerly S-D-Ls — one, they are dated securities issued by state governments via RBI e-Kuber auctions; two, they pay coupons half-yearly; three, their Non-Competitive Bidding quota is 10 per cent. Which statements are correct? [hold 5s]
-N108 + | All three are correct: states issue only dated securities via e-Kuber with half-yearly coupons and a 10 per cent N-C-B quota.
-N108 + | Question 2: which of the following does NOT qualify as an approved S-L-R security — Central dated G-Secs, Cash Management Bills, STRIPS of eligible S-G-S, or Government of India oil and fertiliser special bonds? [hold 4s]
-N108 + | GoI oil and fertiliser special bonds — special securities and corporate bonds are non-S-L-R.
-N108 + | Question 3, typed numerical without options: a sovereign bond carries a 6.40 per cent coupon on face value 100 and trades at 96 rupees. What is its current yield to two decimal places? [hold 8s]
-N108 + | 6.67 per cent — press 6.40 divided by 96 times 100, because current yield divides annual coupon by market price.
-N108 + | Question 4, mini-case: a bank holds a transferable fixed-coupon State Government Security in A-F-S with 12 years left to maturity and 1,500 crore rupees outstanding. Can it be stripped and later reconstituted on e-Kuber? [hold 5s]
-N108 + | Yes — since 12 June 2025, eligible fixed-coupon S-G-S with up to 14 years residual maturity and at least 1,000 crore outstanding qualify for both stripping and reconstitution.
-N108 + | Question 5: market interest rates drop sharply while a bank holds fixed-coupon dated G-Secs. How do the bond prices and the bank's reinvestment risk move? [hold 4s]
-N108 + | Both increase: lower discount rates lift bond prices, while coupons arriving later must be reinvested at lower yields.
-N108 + | Question 6, typed numerical without options: a 9 per cent dated G-Sec quotes a clean price of 102.50, exactly 60 days after its last coupon. What is its dirty price per 100 face value? [hold 8s]
-N108 + | 104.00 rupees — on the G-Sec 30 by 360 day count, 9 times 60 divided by 360 is 1.50 accrued interest, added to 102.50 clean price.
-N108 + | Question 7: which statement is NOT true under RBI's 2025 investment directions as updated in 2026 — banks must hold all securities in demat form; banks must maintain a 2 per cent Investment Fluctuation Reserve; convertible debentures fail the S-P-P-I test; or long-term corporate zero-coupon bonds need a liquid sinking fund? [hold 5s]
-N108 + | Maintaining a 2 per cent I-F-R is false — RBI discontinued the Investment Fluctuation Reserve effective 18 May 2026.
+N007 | Bonds keep coming back: bond case studies in December twenty twenty-three, current-yield sums in July twenty twenty-four, and whole blocks on T-Bills, G-secs and STRIPS in June and December twenty twenty-six.
+N015 | The Centre issues Treasury Bills of ninety-one, one hundred eighty-two and three hundred sixty-four days, Cash Management Bills of under ninety-one days, and dated securities, today from three up to fifty years.
+N015 + | Older guides still print five to forty years for dated G-secs; go by today's calendar of three to fifty. R-B-I's Public Debt Office keeps the register.
+N016 | States issue only dated bonds: State Government Securities, once called State Development Loans. They too pay half-yearly coupons on a face value of one hundred rupees.
+N016 + | A December twenty twenty-five paper put these in three statements and asked which were correct. Know the basics well enough to judge each one.
+N016 + | R-B-I sells them all in auctions on e-Kuber, its own platform. Small investors may bid non-competitively: up to five per cent of a Central issue, ten per cent of a State issue, at the average price.
+N016 + | Why does a bank hold gilt-edged paper beyond its S-L-R? It keeps the book safe and liquid, earns a steady coupon, and can be sold any day. A June twenty twenty-six paper asked exactly this.
+N025 + | The reverse step is reconstitution: the stripped pieces are put back together into the original G-sec, again on e-Kuber. STRIPS and reconstitution came up again and again in December twenty twenty-six.
+N025 + | A bank may strip eligible G-secs it holds in A-F-S or F-V-T-P-L, and stripping itself books no profit or loss.
+N048 | Write this down: when yields rise, the denominator grows, every cash flow shrinks, and the bond price falls. When yields fall, prices rise, but the coupons that come in must now be reinvested at lower rates.
+N048 + | Do not take a one-for-one shortcut. A one per cent rise in rates does not cut every price by one per cent; how much a price falls depends on its maturity and duration, which we measure next class.
+N079 + | Now the semi-annual trap in Y-T-M. For a half-yearly bond, use the half-year coupon over half-year periods, find the half-year yield, then double it.
+N079 + | Try it: a three-year G-sec, face value one hundred, eight per cent paid half-yearly, priced at ninety-six. What is its approximate annual Y-T-M?
+N079 + | Coupon per half-year is four. Gain to par is four rupees over six half-years: zero point six six six seven. Add them: four point six six six seven.
+N079 + | Average price is ninety-eight. Divide: four point seven six per cent a half-year. Double it: nine point five two per cent a year. Stopping at four point seven six is the trap.
+N103 | Even default-free G-secs carry interest-rate risk, larger for longer maturities; reinvestment risk on coupons when rates fall; and liquidity risk in thin papers.
+N108 + | Now a case in today's style, each number feeding the next. Meera buys ten crore face value of an eight point one zero per cent G-sec, half-yearly, two years left, at a clean price of ninety-eight, forty days after its last coupon.
+N108 + | Step one: its current yield?
+N108 + | Eight point one zero divided by ninety-eight, times hundred: eight point two seven per cent. Above the coupon, because the price is below par.
+N108 + | Step two: its approximate annual Y-T-M, the semi-annual way?
+N108 + | Four point zero five a half-year, plus a gain of two rupees over four half-years, zero point five zero: four point five five. Divide by the average price, ninety-nine: four point five nine six per cent. Double it: about nine point one nine per cent.
+N108 + | See the order for a discount bond: Y-T-M nine point one nine, above current yield eight point two seven, above the coupon eight point one zero.
+N108 + | Step three: accrued interest and dirty price per hundred?
+N108 + | Thirty by three-sixty: eight point one zero times forty, divided by three sixty, is ninety paise. Dirty price: ninety-eight rupees ninety paise.
+N108 + | Step four: what does South Bank pay, and where does the broken-period interest go?
+N108 + | Nine crore eighty-nine lakh in all. Nine lakh of it is broken-period interest, charged to Profit and Loss, never added to cost.
+N108 + | Now a past-exam round. Question one: which of these is not an approved S-L-R security: Central dated G-secs, Cash Management Bills, STRIPS, or the Government's oil and fertiliser special bonds?
+N108 + | The oil and fertiliser bonds. Special securities, like corporate bonds, are non-S-L-R.
+N108 + | Question two, no options, type the answer. A bond has a six point four zero per cent coupon on face value one hundred and trades at ninety-six. Its current yield to two decimals?
+N108 + | Six point six seven per cent: six point four zero divided by ninety-six, times hundred.
+N108 + | Question three: market rates fall sharply while a bank holds fixed-coupon G-secs. What happens to their prices, and to reinvestment risk?
+N108 + | Both go up. Lower discount rates lift prices, and coupons must be reinvested at lower yields.
+N108 + | Question four: in State Government Security auctions, up to what share may go to non-competitive bidders?
+N108 + | Ten per cent. Five per cent is the Central figure; that is the trap.
+N108 + | Question five: what is reconstitution in G-secs?
+N108 + | Putting stripped coupons and principal back together into the original bond, on e-Kuber.
+N108 + | Question six, type the answer. A nine per cent G-sec quotes a clean price of one hundred two fifty, sixty days after its coupon. Its dirty price per hundred?
+N108 + | One hundred four rupees. Nine times sixty, divided by three sixty, is one rupee fifty of accrued interest, added to the clean price.
 ```
 
 ## Facts to add
