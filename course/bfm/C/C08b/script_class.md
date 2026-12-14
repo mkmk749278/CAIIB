@@ -1,5 +1,6 @@
 # C08b · "Swapping the risk: FRAs, IRS and currency swaps" · CLASS EDITION (script c4, with cue sheet)
 * Status: **c4 locked (13 Dec 2026, batch 8)**: strict Gemini listen-and-adjust 7/7 → 9/9 (`gemini_edits_batch8.md`), every edit checked (MIBOR = Mumbai Interbank Outright Rate; recall lines varied); content review `course/bfm/_batches/review_batch8.md` 0 H / 0 M / 3 L fixed. Previous version kept as `script_class_c3.md`. Earlier: **c3 (2026-12-07): reviews c1, c2 (ADOPT WITH FIXES), fixes applied; LOCKED.**
+- **pq8 (2026-12-14) LOCKED: past-question pass, batch 8** (Gemini audit + edits checked by Claude; `course/bfm/_batches/review_pastq8.md` 0 H / 5 M / 11 L fixed).
 * Plan: course/bfm/C/plans_C.md §C08b (v4 split from C08: FRAs, IRS, currency swaps, swaps in ALM, USD/INR FX swap funding; all 7 v3 additions covered). Course order v4: C08 → C08b → C09.
 * Syllabus: C6.3 (FRA), C6.4 (interest rate and currency swaps; FBIL benchmarks), C5.4 (use of derivatives in risk management: decision grid, bond-book hedge), C7.2 (derivatives in ALM), C2.1 (FX swap used to fund a rupee need).
 * Facts: `research/bfm/facts/C6.3-C7.2_C08b.md`, rows cited as [F1]–[F41]. Sums: `numericals.md`. Practice: `practice.md`. Map nodes: `map_nodes.md`.
@@ -245,14 +246,14 @@ N069 · Two guardrails: retail firms need a natural hedge to swap a rupee loan i
 N071 · Here are the five swap types on one card: Interest Rate, Currency, Basis, Zero-Coupon—one fixed lump sum at maturity—and Equity swaps.
 > 1 C: 5-swap card "1 IRS · 2 Currency · 3 Basis · 4 Zero-Coupon · 5 Equity · trap: risk-free swap arbitrage between major currencies ✗ (swap cost = rate gap) [F34, F38]"
 
-N072 · Third sum: raising rupees with an F-X swap. Principal only: sell dollars today, buy them back on a forward date.
-> 1 C: names-first card "FX swap = principal only: near leg (spot) + reverse far leg (forward) · no coupons · RMIBD 1(i)(18) · recall A06: early delivery = sell spot, buy forward [F35]"
-
 N072a · December twenty twenty-six asked about the first and second legs of a forex swap. The first leg, the near one, settles now; the second, the far one, reverses it on a fixed future date.
 > 1 C: card "Dec 2026: FX swap legs · first (near) = now · second (far) = reversal"
 
 N072b · Name the swap by what happens to the dollar first. Meera's is a sell-buy swap: sell dollars now for rupees, buy them back later. A bank with spare rupees would do the opposite, a buy-sell swap.
 > 1 N: "Sell-buy: sell $ now, buy back later (raise ₹) · buy-sell: the opposite (spare ₹)"
+
+N072 · Third sum: raising rupees with an F-X swap. Principal only: sell dollars today, buy them back on a forward date.
+> 1 C: names-first card "FX swap = principal only: near leg (spot) + reverse far leg (forward) · no coupons · RMIBD 1(i)(18) · recall A06: early delivery = sell spot, buy forward [F35]"
 
 N073 · Meera's desk has one million dollars, borrowed abroad at four point five zero per cent, and needs rupees for ninety days.
 > 1 S: FX swap bridge "USD 1,000,000 borrowed @ 4.50% · Spot ₹85.0000 · 90d Fwd ₹85.4500 · 90/365 · illustrative [F36]"
@@ -355,8 +356,8 @@ N087g · Question four, type the answer. Bank X is the swap seller at six point 
 N087h · Bank X pays four lakh, ninety-eight thousand, six hundred thirty rupees and fourteen paise. The seller receives fixed and pays floating, and floating is forty basis points higher.
 > 1 N: "Bank X pays 25 cr × 0.40% × 182 ÷ 365 = ₹4,98,630.14 ✓"
 
-N087i · Question five: which is false? R-B-I bars banks from swapping their Tier two rupee bonds into foreign-currency liabilities; standard rupee rate swaps are reported to C-C-I-L within thirty minutes; banks may swap Tier two bonds freely.
-> 1 N: "False? Tier 2 swap barred · CCIL report in 30 min · Tier 2 swaps free" · H: 6 s [F12]
+N087i · Question five: which is false? R-B-I bars banks from swapping their Tier two rupee bonds into floating foreign-currency liabilities; standard rupee rate swaps are reported to C-C-I-L within thirty minutes; banks may swap Tier two bonds freely.
+> 1 N: "False? Tier 2 swap barred · CCIL report in 30 min · Tier 2 swaps free" · H: 6 s [F33, F12]
 
 N087j · The last. Banks cannot swap their Tier one or Tier two bonds that way.
 > 1 N: "'Tier 2 swaps free' ✗" [F12]

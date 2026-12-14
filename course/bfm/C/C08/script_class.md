@@ -7,6 +7,7 @@
   card is a client's question with every old figure explained, no "clean / clear" fillers. Greeting and goodbye kept
   from c3 (in `greetings.md`). Previous locked version: `script_class_c3.md` (c3.1). Not locked: listener (agent +
   owner's Gemini) and content re-review pending.
+- **pq8 (2026-12-14) LOCKED: past-question pass, batch 8** (Gemini audit + edits checked by Claude; `course/bfm/_batches/review_pastq8.md` 0 H / 5 M / 11 L fixed).
 * Plan: course/bfm/C/plans_C.md §C08. Course order v5: C07 → C07b → C08 → C08b.
 * Syllabus: C6.1 (derivatives and the treasury), C6.2 (OTC and exchange-traded products), C6.3 (forwards, futures, IRF), C5.4 (hedging with forwards and IRFs), C2.1 (forex forward and swap recall).
 * Facts: `research/bfm/facts/C6.1-C6.3_C08.md`, rows cited as [F1]–[F30]. Sums: `numericals.md`. Practice: `practice.md`. Map nodes: `map_nodes.md`.
@@ -520,7 +521,7 @@ N163d · Step two: on the last trading day the F-B-I-L rate is eighty-five sixty
 N163e · It receives. The seller gains eighty-six ten minus eighty-five sixty-two: forty-eight paise, times seventy-five thousand dollars, thirty-six thousand rupees. The eighty-five forty spot rate plays no part.
 > 1 N: "86.10 − 85.62 = 0.48 × 75,000 = ₹36,000 received ✓ · 85.40 plays no part" [F23]
 
-N163f · Step three: its dollars now fetch less in the market. Does the hedge still work?
+N163f · Step three: its dollars now fetch less than the eighty-six ten it locked. Does the hedge still work?
 > 1 N: "Weaker dollar: does the hedge work?" · H: 6 s
 
 N163g · Yes. The thirty-six thousand rupees received makes up what the weaker dollar takes away, so Coromandel ends close to the eighty-six ten it locked.

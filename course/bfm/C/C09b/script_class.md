@@ -1,5 +1,6 @@
 # C09b · "The rulebook on the desk: RBI's derivative rules and 2026 changes" · CLASS EDITION (script c4, with cue sheet)
 * Status: **c4 locked (13 Dec 2026, batch 8)**: strict Gemini listen-and-adjust 7/7 → 9/9 (`gemini_edits_batch8.md`), every edit checked (MIBOR = Mumbai Interbank Outright Rate; recall lines varied); content review `course/bfm/_batches/review_batch8.md` 0 H / 0 M / 1 L fixed. Previous version kept as `script_class_c3.md`. Earlier: **c3 (2026-12-07): reviews c1 (REWORK, fixed in place), c2 (ADOPT WITH FIXES), fixes applied; LOCKED.**
+- **pq8 (2026-12-14) LOCKED: past-question pass, batch 8** (Gemini audit + edits checked by Claude; `course/bfm/_batches/review_pastq8.md` 0 H / 5 M / 11 L fixed).
 * Plan: course/bfm/C/plans_C.md §C09b (v4 split: C6.5 RBI's derivative rules and Indian market developments; v3 additions (1)–(4)). Course order v4: C09 → C09b → D01.
 * Syllabus: C6.5 (Developments in Indian markets and RBI guidelines on risk exposure).
 * Facts: `research/bfm/facts/C6.5_C09b.md`, rows [F1]–[F39] by position. Sums, practice, map: `numericals.md`, `practice.md`, `map_nodes.md`.
@@ -69,11 +70,11 @@ N016 · Section forty-five V of the R-B-I Act: an O-T-C derivative is valid only
 N017 · You met the two camps in the futures class: market-makers quote prices and need no underlying; everyone else is a user.
 > 1 N: "Recall: market-maker = quotes prices, no underlying needed · FX: AD Cat-I banks + SPDs as AD Cat-III · Rupee IRD: Scheduled Banks, SPDs, NBFC-UL, EXIM / NABARD / NHB / SIDBI / NaBFID (RIRD 5.1(i)) · everyone else = user" [F2, F3]
 
-N017a · Credit derivatives have their own market-makers: scheduled commercial banks, standalone primary dealers, eligible N-B-F-Cs, and all-India institutions such as NABARD, N-H-B, SIDBI and EXIM Bank. Regulators like R-B-I or S-E-B-I never make markets.
-> 1 N: "Credit derivative market-makers: SCBs · SPDs · eligible NBFCs · AIFIs (NABARD, NHB, SIDBI, EXIM) · regulators ✗" [S4]
+N017a · Credit derivatives have their own market-makers: scheduled commercial banks, except small finance, payments, local area and regional rural banks; standalone primary dealers; upper and middle layer N-B-F-Cs, housing finance companies included; and EXIM Bank, NABARD, N-H-B, SIDBI and NaBFID. Regulators like R-B-I or S-E-B-I never make markets.
+> 1 N: "CD market-makers: SCBs (not SFB / PB / LAB / RRB) · SPDs · NBFC-UL / ML incl. HFCs · EXIM, NABARD, NHB, SIDBI, NaBFID · regulators ✗" [F40]
 
-N017b · December twenty twenty-three asked exactly this, again and again: who can be a market-maker in credit derivatives? The answer wanted was NABARD, set beside R-B-I and S-E-B-I.
-> 1 C: card "Dec 2023 (many shifts): CD market-maker? → NABARD (not RBI / SEBI)" [S4]
+N017b · December twenty twenty-three asked exactly this, again and again: who can be a market-maker in credit derivatives? The answer wanted was NABARD. A commercial bank qualifies too; a regulator never does.
+> 1 C: card "Dec 2023 (many shifts): CD market-maker? → NABARD ✓ · commercial bank also ✓ · RBI / SEBI ✗" [F40]
 
 N020 · Every user then goes into one of two buckets, retail or non-retail, using the thresholds you just recalled.
 > 1 N: "Users → Retail vs Non-retail · non-retail also: AIFIs, NBFCs, insurers, pension funds, MFs, AIFs, non-resident non-individuals (RMIBD 2.1(ii))" [F4]
@@ -277,8 +278,8 @@ N084 · F-E-R-R earns no interest, sits on top of C-R-R, doesn't count as high-q
 N084a · It sits in the bank's current account with R-B-I from the next working day until a day after the contract ends, and is reported to R-B-I by five in the evening.
 > 1 N: "FERR: RBI current a/c · T+1 → a day after termination · reported daily by 5 PM" [F33]
 
-N084b · Hedges on the capital account stay outside it, and so do outflows that come from them, such as interest on a foreign loan or a dividend.
-> 1 N: "Outside FERR: capital-account hedges + their outflows (ECB interest, dividends)" [F32]
+N084b · A user's hedges on the capital account stay outside it, and so do the outflows that come from them, such as interest on a foreign loan or a dividend.
+> 1 N: "Outside FERR: a user's capital-account hedges + their outflows (ECB interest, dividends)" [F32]
 
 N085 · And an exporter selling dollars is outside it altogether: the user has to be buying foreign currency.
 > 1 C: trap card "Exporter SELLING USD = no FERR · the user must BUY FC" [F32]
@@ -319,8 +320,8 @@ N093c · Deal C: a software exporter sells three point five million against its 
 N093d · Step one: which deals carry the reserve, and on how many dollars?
 > 1 N: "Which deals? how many $?" · H: 10 s
 
-N093e · A and D, three million dollars. A is a buyer of dollars, booked after the third of December, so any size counts. B is a small enterprise, exempt. C sells dollars, outside it. D is the bank's own balance-sheet hedge, which carries it.
-> 1 N: "A + D = $3 m ✓ · B MSE exempt · C sells $" [F30, F31, F32]
+N093e · A and D, three million dollars. A is a buyer of dollars, booked after the third of December, so any size counts. B is a small enterprise, exempt. C sells dollars, outside it. D is the bank's own balance-sheet hedge, which carries it. The capital-account exclusion is for users, not for the bank's own hedges.
+> 1 N: "A + D = $3 m ✓ · B MSE exempt · C sells $ · D: bank's own hedge carries FERR (user exclusion ≠ own hedge)" [F30, F31, F32]
 
 N093f · Step two: the reserve?
 > 1 N: "Reserve?" · H: 8 s
@@ -370,7 +371,7 @@ N106 · Not yet. It starts on one January twenty twenty-seven, while the Legal E
 > 1 N: "✓ Coming 1 Jan 2027 (LEI live)" [F25, F26]
 
 N106a · Rulebook drill: five questions in the shapes the examiner likes. Question one: among R-B-I, S-E-B-I, a regulator of insurance, and NABARD, who may be a market-maker in credit derivatives?
-> 1 S: board "Past-exam forms" · 2 N: "CD market-maker? RBI · SEBI · IRDAI · NABARD" · H: 5 s [S4]
+> 1 S: board "Past-exam forms" · 2 N: "CD market-maker? RBI · SEBI · IRDAI · NABARD" · H: 5 s [F40]
 
 N106b · NABARD. Regulators do not make markets.
 > 1 N: "NABARD ✓"

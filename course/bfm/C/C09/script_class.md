@@ -1,5 +1,6 @@
 # C09 · "Options: choice, premium, and payoff" · CLASS EDITION (script c4, with cue sheet)
 * Status: **c4 locked (13 Dec 2026, batch 8)**: strict Gemini listen-and-adjust 7/7 → 9/9 (`gemini_edits_batch8.md`), every edit checked (MIBOR = Mumbai Interbank Outright Rate; recall lines varied); content review `course/bfm/_batches/review_batch8.md` 0 H / 1 M / 2 L fixed (recall reveal moved after the hold). Previous version kept as `script_class_c3.md`. Earlier: **c3 (2026-12-07): reviews c1, c2 (ADOPT WITH FIXES), fixes applied; LOCKED.**
+- **pq8 (2026-12-14) LOCKED: past-question pass, batch 8** (Gemini audit + edits checked by Claude; `course/bfm/_batches/review_pastq8.md` 0 H / 5 M / 11 L fixed).
 * Plan: course/bfm/C/plans_C.md §C09 (v4 split: C08 = basics/forwards/futures; C08b = FRAs/swaps; C09 = options; C09b = RBI derivative rules & 2025–26 changes; v3 additions: premium = intrinsic + time value & drivers, structured vs vanilla & embedded options, option basics incl. max loss, moneyness for calls & puts separately, European vs American incl. India's exchange style, option payoff case set incl. covered call).
 * Syllabus: C6.3 (Options: calls, puts, European vs American, moneyness, intrinsic & time value, pricing drivers, payoff vs profit, four positions, vanilla vs structured, embedded options) and C5.4 (hedging with options keeps the upside: protective put, covered call).
 * Facts: `research/bfm/facts/C6.3_C09.md`, rows [F1]–[F32] by position. Sums: `numericals.md`. Practice: `practice.md`. Map nodes: `map_nodes.md`.
@@ -36,7 +37,7 @@ N006 · An obligation, and the seller has one too. Today's tool gives one side a
 > 1 N: "Futures: both sides obliged (daily margin) · Option: buyer's right ✓"
 
 N007 · Calls, puts, moneyness and option payoffs come up in almost every sitting we have recalls for, as quick checks and as full case sets.
-> 1 C: exam-signal badge "Tested Jun 2023–Dec 2025: calls, puts, ITM/ATM/OTM, covered call"
+> 1 C: exam-signal badge "Tested Jun 2023–Dec 2026: calls, puts, ITM/ATM/OTM, intrinsic value, strike, covered call"
 
 N008 · Today: read calls and puts, split a premium, work out payoff and profit, and hedge but keep the upside.
 > 1 N: goal bar "Styles → Moneyness & Premium → Payoff & Profit → Hedging"
@@ -257,11 +258,11 @@ N074 · Multiply by ten thousand dollars: buyer gains six thousand rupees; selle
 N076 · Commonest error: stopping at twelve thousand rupees, which is gross payoff before deducting six thousand premium.
 > 1 C: error-analysis note "Common wrong answer: ₹12,000 (forgot ₹6,000 premium)" [F17]
 
-N076b · One more trap: check whether the premium is given per unit or as a total. If it is the total for the whole contract, find the payoff on all the units first, then take the total premium away once.
-> 1 C: trap card "Total premium? → payoff on all units first, minus total premium once"
-
 N076a · That's the importer's hedge: a dollar call caps his rupee cost. An exporter does the mirror and buys a dollar put.
 > 1 C: card "Importer (pays USD) → buys USD call · Exporter (receives USD) → buys USD put · a USD put is also an INR call · upside kept, premium paid" [F2, F3, F23]
+
+N076b · One more trap: check whether the premium is given per unit or as a total. If it is the total for the whole contract, find the payoff on all the units first, then take the total premium away once.
+> 1 C: trap card "Total premium? → payoff on all units first, minus total premium once"
 
 N077 · Sum three, with fewer hints: a put on one hundred shares, strike five hundred, premium eighteen, expiry spot four sixty-five. Find the buyer's net profit.
 > 1 S: Sum 3 data card "Long Put (illustrative): 100 shares · K = ₹500 · Prem = ₹18 · S_T = ₹465" · H: 8 s
