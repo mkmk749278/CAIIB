@@ -32,43 +32,39 @@ repo: CAIIB id: A16b rows: 28 covered_before: 16 partly_before: 4 missing_before
 - Row 28 (unknown): MISMAPPED → A17 — FCNR account status while abroad and conversion to RFC on permanent return to India are taught in A17.
 
 ```
-N026 + | Why are all four called capital account transactions? Under FEMA section 2(e), any deal that alters a resident's assets or liabilities outside India is a capital account transaction — and each of these creates or changes an asset or claim abroad.
-N027 + | Notice the sharp contrast with current account items: overseas medical treatment, studies, or emigration can cross two lakh fifty thousand dollars against a hospital or institution estimate, whereas capital uses like O-D-I stay strictly inside the two lakh fifty thousand dollar cap.
-N027 + | The capital-account classification of foreign shares and the ban on bank credit both came up in the July 2024 exam.
-N027 + | Examiners often trap students by offering a bank loan option for overseas investment, or by using the older joint-venture and wholly-owned-subsidiary wording instead of O-D-I in a foreign entity under the August 2022 rules.
-N047 + | That daily return, code R-zero-one-zero, goes on C-I-M-S — R-B-I's Centralised Information Management System — and from 1 January 2026, A-D Category-two dealers and full-fledged money changers file it directly too, checking the customer's PAN-wise total before remitting. [FACT?]
-N047 + | Watch out for two outdated traps: the older X-B-R-L reporting format has been replaced by C-I-M-S, and R-B-I discontinued the monthly L-R-S return from September 2024. [FACT?]
-N047 + | The L-R-S reporting portal showed up in July 2024 right around that transition, so unless a question explicitly asks about the legacy system, pick daily reporting on C-I-M-S.
+N026 + | Why are all four capital account? Because each one creates or changes something she owns, or is owed, outside India. That is FEMA's test.
+N027 + | Compare the current side. Medical treatment, studies or emigration can go above two lakh fifty thousand dollars on an estimate. A capital use like O-D-I never can.
+N027 + | July twenty twenty-four asked both: is buying a foreign company's shares capital account, and can a bank lend for it? Capital, and no.
+N027 + | The trap options: a bank loan for investment abroad, or the old joint-venture wording where the twenty twenty-two rules say O-D-I.
+N047 + | The return goes on R-B-I's reporting system, C-I-M-S. And from the first of January twenty twenty-six, Category-two dealers and money changers file it directly too, so each of them can see a customer's PAN-wise total before the next remittance.
+N047 + | Old answers to know. The monthly L-R-S return ended in September twenty twenty-four. July twenty twenty-four recalls answer X-B-R-L, an older reporting format, for the platform. Today it is the daily return on C-I-M-S.
 N063 | And Haj or Umrah pilgrims: either the full entitlement in cash, or up to the cash limit the Haj Committee of India sets.
-N063 + | Travel note limits for Iraq, Libya, and Haj pilgrims appeared in December 2024, and Russia's full-cash exception came up in July 2024.
-N063 + | Two classic exam traps live here: Haj questions often place full amount and Haj Committee limit in separate options with either A or B as the answer, and Russia questions name Moscow to bait you into picking three thousand dollars instead of the full amount.
-N073 + | The one-hundred-and-eighty-day surrender clock returned in June 2026; examiners love combining currency notes and traveller's cheques so you must add both before subtracting the two-thousand-dollar retention cap, and they still plant the old ninety-day figure as a distractor.
-N076 + | Before we wrap up, let's work a full branch case the way today's exam builds it — deriving the intermediate figures yourself.
-N076 + | Suppose in October 2026, Mr Rajesh walks up to your forex counter. In May 2026 he remitted eighty-five thousand dollars for his daughter's university fees, and in July 2026 he gave a rupee loan of thirty-four lakh rupees to his N-R-I brother when the rate was eighty-five rupees per dollar.
-N076 + | Today he wants to invest seventy thousand dollars in an unlisted software company in Singapore, plus buy six thousand five hundred dollars for a business visit to Baghdad, Iraq — asking for as much as allowed in currency notes, and offering cash for part of the notes.
-N076 + | Step one: check his L-R-S headroom after both new deals. On a basic calculator, divide thirty-four lakh by eighty-five to convert the loan into dollars, add eighty-five thousand, then add seventy thousand and six thousand five hundred, and subtract from two lakh fifty thousand. [hold 10s]
-N076 + | The rupee loan equals forty thousand dollars, so his earlier use is one lakh twenty-five thousand. Adding seventy thousand for O-D-I and six thousand five hundred for Baghdad brings the total to two lakh one thousand five hundred dollars, leaving forty-eight thousand five hundred dollars of headroom.
-N076 + | From your side of the counter, the unlisted Singapore software stake is O-D-I in an operating non-financial entity — permitted from his own funds, with a U-I-N registered before remittance and no bank credit.
-N076 + | Step two: out of six thousand five hundred dollars for Baghdad, how much can you hand over in currency notes, and if he tries to pay cash for six hundred dollars at eighty-five rupees, can you accept cash? Multiply six hundred by eighty-five. [hold 8s]
-N076 + | Iraq carries the five-thousand-dollar notes ceiling, so at most five thousand in notes and one thousand five hundred on a forex card or traveller's cheques. Six hundred times eighty-five is fifty-one thousand rupees — fifty thousand or more, so no cash; take a cheque, transfer, draft, or his own card.
-N076 + | Step three: he returns from Baghdad with two thousand nine hundred dollars in notes, four hundred and fifty dollars in traveller's cheques, and twenty dollars in coins. Add notes and traveller's cheques, subtract two thousand, and decide how you pay him rupees when he sells the excess back. [hold 8s]
-N076 + | Notes plus traveller's cheques total three thousand three hundred and fifty dollars. He keeps two thousand plus all twenty dollars in coins, and must surrender the excess one thousand three hundred and fifty dollars within one hundred and eighty days.
-N076 + | At the counter, a resident selling forex back can receive rupees in cash only up to one thousand dollars per transaction — since one thousand three hundred and fifty is above that, you pay by account-payee cheque, draft, or bank transfer.
-N078 + | Now a quick seven-question past-exam round — fresh numbers, mixed formats, just like the real screen.
-N078 + | One, typed answer with no options. A traveller returns from Singapore with two thousand seven hundred and fifty dollars in notes, six hundred and fifty dollars in traveller's cheques, and thirty dollars in coins. How many dollars must he surrender, and within how many days? [hold 8s]
-N078 + | One thousand four hundred dollars within one hundred and eighty days. Notes and traveller's cheques total three thousand four hundred; minus the two-thousand-dollar retention cap leaves one thousand four hundred, while coins have no limit.
-N078 + | Two, three-statement check. Statement one: buying shares of a foreign company is a capital account transaction under FEMA. Statement two: a resident can take a bank loan for O-D-I under L-R-S. Statement three: overseas medical treatment can cross two lakh fifty thousand dollars on a hospital estimate. Which statements are true? [hold 6s]
-N078 + | Statements one and three only. Foreign shares alter overseas assets so they are capital account, and medical estimates can cross the cap, whereas bank credit is never allowed under L-R-S.
-N078 + | Three, NOT question. Which traveller is NOT capped at three thousand dollars in currency notes per visit — a tourist to London, a visitor to Tokyo, a consultant flying to Moscow, or a family visiting Singapore? [hold 5s]
-N078 + | The consultant flying to Moscow. Russia, Iran, and C-I-S countries allow the entire travel entitlement in currency notes, while the other three follow the three-thousand-dollar limit.
-N078 + | Four, branch mini-case, no options. A pilgrim heading to Baghdad buys eight thousand five hundred dollars for the trip. What is the maximum in currency notes, and how much goes on a forex card or traveller's cheques? [hold 6s]
-N078 + | Five thousand dollars in notes, and three thousand five hundred on a card or traveller's cheques. Iraq and Libya allow up to five thousand in notes per visit, with the balance in non-cash form.
-N078 + | Five. For a resident travelling from India for Hajj pilgrimage, how much foreign currency may be carried in cash? [hold 5s]
-N078 + | Either the full entitlement in cash, or up to the cash limit set by the Haj Committee of India. Remember the exam loves putting those two halves in separate options with either A or B as the answer.
-N078 + | Six. On which R-B-I portal do banks now report L-R-S transactions, and how often — monthly on X-B-R-L, monthly on C-I-M-S, or daily on C-I-M-S by the next working day? [hold 5s]
-N078 + | Daily on C-I-M-S by the close of the next working day, with a nil report if none. X-B-R-L is legacy, and the monthly L-R-S return was discontinued from September 2024.
-N078 + | Seven, no options. A resident remitted one lakh fifteen thousand dollars for overseas property and forty-five thousand dollars as a gift in the same financial year, and received a ten-thousand-dollar refund from an earlier fee payment. What dollar headroom remains in his L-R-S limit? [hold 8s]
-N078 + | Ninety thousand dollars. Both remittances total one lakh sixty thousand inside the two lakh fifty thousand annual cap, leaving ninety thousand, and a refund never restores used L-R-S limit.
+N063 + | These limits are asked often: Iraq, Libya and Haj in December twenty twenty-four, Russia in July twenty twenty-four. A Russia question may name Moscow and offer three thousand dollars as the bait. The answer is the full amount.
+N073 + | June twenty twenty-six asked this one hundred and eighty days again. Watch two things: add the notes and traveller's cheques together before you take off the two thousand, and ignore the old ninety days among the options.
+N078 + | Now a full branch case, built the way today's paper builds it.
+N078 + | October twenty twenty-six, South Bank's forex counter. Mr Rajesh, a resident, sent eighty-five thousand dollars in May for his daughter's university fees. In July he lent his N-R-I brother thirty-four lakh rupees, when the dollar was eighty-five rupees.
+N078 + | Today he wants to put seventy thousand dollars into an unlisted software company in Singapore, and buy six thousand five hundred dollars for a business trip to Baghdad, Iraq, as much as possible in notes.
+N078 + | Step one. After both new deals, how much of his jar is left? [hold 10s]
+N078 + | First the loan in dollars: thirty-four lakh divided by eighty-five, forty thousand. Used so far: eighty-five thousand plus forty thousand, one lakh twenty-five thousand. Add seventy thousand and six thousand five hundred: two lakh one thousand five hundred. Left: forty-eight thousand five hundred dollars.
+N078 + | The Singapore stake is O-D-I in an operating, non-financial company: fine from his own money, with a U-I-N before the remittance, and no bank credit.
+N078 + | Step two. Of the six thousand five hundred for Baghdad, how much can you give in notes? And if he wants to pay cash for six hundred dollars at eighty-five rupees, can you take it? [hold 8s]
+N078 + | Iraq allows five thousand in notes, so one thousand five hundred goes on a forex card or traveller's cheques. Six hundred times eighty-five is fifty-one thousand rupees: fifty thousand or more, so no cash. A cheque, transfer, draft or his card.
+N078 + | Step three. He comes back with two thousand nine hundred dollars in notes, four hundred and fifty in traveller's cheques, and twenty in coins. What must he surrender, and how do you pay him when he sells it? [hold 8s]
+N078 + | Notes plus cheques: three thousand three hundred and fifty. He keeps two thousand and all the coins, and surrenders one thousand three hundred and fifty within one hundred and eighty days.
+N078 + | And when a resident sells forex back, rupee cash is allowed only up to one thousand dollars a transaction. One thousand three hundred and fifty is more, so pay by account-payee cheque, draft or transfer.
+N082 | Up to five thousand dollars.
+N082 + | Before we rebuild the map, a past-exam round of five.
+N082 + | One, a typed answer. A traveller comes back from Singapore with two thousand seven hundred and fifty dollars in notes, six hundred and fifty in traveller's cheques, and thirty in coins. How much must he surrender, and within how many days? [hold 8s]
+N082 + | One thousand four hundred dollars, within one hundred and eighty days. Notes and cheques make three thousand four hundred; take off the two thousand he keeps. Coins don't count.
+N082 + | Two, a statement check. One: buying a foreign company's shares is capital account. Two: a resident can take a bank loan for O-D-I under L-R-S. Three: medical treatment abroad can go above two lakh fifty thousand dollars on a hospital estimate. Which hold true? [hold 6s]
+N082 + | One and three. No bank credit for capital uses.
+N082 + | Three, a NOT question. Which traveller is NOT held to three thousand dollars in notes: a tourist to London, a visitor to Tokyo, a consultant flying to Moscow, or a family going to Singapore? [hold 5s]
+N082 + | The consultant to Moscow. Russia, Iran and the C-I-S states may get the whole amount in notes.
+N082 + | Four. A pilgrim going for Haj: how much foreign currency may he carry in cash? [hold 5s]
+N082 + | Either the full entitlement in cash, or up to the cash limit the Haj Committee of India sets.
+N082 + | Five. Where and how often do banks report L-R-S deals today: monthly on X-B-R-L, monthly on C-I-M-S, or daily on C-I-M-S? [hold 5s]
+N082 + | Daily on C-I-M-S, by the close of the next working day, with a nil report if none.
+N082 + | Now say the four parts back to me from memory. First: FEMA sections.
 ```
 
 ## Facts to add
