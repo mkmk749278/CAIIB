@@ -79,7 +79,7 @@ N014 · Write this down. A-L-M manages both shelves together, tying every asset,
 > 1 S: ALM hub drawn in centre connecting Assets, Liabilities, Income, Expense [F1, F8] · 2 M: node "ALM (objectives, why now)"
 
 
-N015 · It rests on three pillars: good information, a team led by top management, and a set process for measuring and managing risk.
+N015 · It rests on three named pillars: A-L-M information systems, the data; A-L-M organisation, a team led by top management; and the A-L-M process, measuring and managing risk within limits.
 > 1 N: "3 Pillars: MIS · Organisation · Process" [F2]
 
 
@@ -105,6 +105,9 @@ N019 · To hit those goals, A-L-M runs two linked strands: price matching and li
 N020 · Price matching protects your spread. Liquidity matching groups inflows and outflows by maturity so you meet cash obligations at reasonable cost.
 > 1 G: both lines on board [F5, F7]
 
+N020a · Liquidity risk itself comes in two forms. Funding liquidity risk is not finding the cash or collateral you need at a fair cost. Market liquidity risk is not being able to sell or close a position at the market price, because the market is too thin.
+> 1 N: "Funding liquidity risk: can't raise cash at fair cost · market liquidity risk: can't sell at market price" [F6]
+
 
 N021 · Notice how liquidity risk turns into interest rate risk. A deposit that matures must be replaced at whatever rate the market charges then.
 > 1 S: arrow from "Liquidity gap" to "Refinance at market rate → Rate risk" [F10]
@@ -112,6 +115,9 @@ N021 · Notice how liquidity risk turns into interest rate risk. A deposit that 
 
 N022 · And remember one shock-absorber ratio: Economic Equity Ratio equals owners' funds divided by total assets.
 > 1 C: card "Economic Equity Ratio = Owners' Funds ÷ Total Assets" [F15]
+
+N022a · Owners' funds here means net worth, exactly as last class: capital, free reserves and share premium, less losses and intangibles, with no revaluation reserve and no provisions.
+> 1 N: "Owners' funds = net worth · revaluation ✗ · provisions ✗" [F15]
 
 
 N023 · A lower ratio means more borrowed money for every rupee of owners' money: a thinner cushion against shocks.
@@ -134,6 +140,15 @@ N025 · Where does a fixed-rate loan sit in the interest rate sensitivity statem
 
 N026 · In the bucket for its residual maturity, the time it has left. Items sit by time left or next rate reset, whichever comes first.
 > 1 N: "Fixed-rate → residual maturity · Floating-rate → next repricing date" [F12]
+
+N026a · Two bucket tables matter. The rate sensitivity statement starts with a one-to-twenty-eight-day bucket and runs up to over fifteen years, with a separate non-sensitive column.
+> 1 S: bucket strip "IRS: 1–28 days … over 15 years + non-sensitive" [F13]
+
+N026b · In the structural liquidity statement, the net cumulative negative mismatch may not cross five per cent of cumulative outflows for the next day, ten per cent for two to seven days, fifteen per cent for eight to fourteen days, and twenty per cent for fifteen to thirty days.
+> 1 S: cap table "SLS negative mismatch caps: next day 5 % · 2–7 d 10 % · 8–14 d 15 % · 15–30 d 20 % of outflows" [F13]
+
+N026c · These buckets came up in the December twenty twenty-six papers, so keep the two tables apart: the twenty-eight-day bucket belongs to rates, the four caps to liquidity.
+> 1 C: card "Asked Dec 2026 · 28-day bucket = rates · 4 caps = liquidity"
 
 
 N027 · Before Divya's problem gets its answer, three quick ones for you. One: does A-L-M look at only the deposit side, or both sides?
@@ -176,7 +191,7 @@ N035 · At the top sits the Board of Directors, holding overall responsibility, 
 > 1 G: Board tier · 2 N: "Board: approves policies & limits; annual review" [F17]
 
 
-N036 · Below the Board sits the Risk Management Committee, evaluating liquidity risk and how it interacts with credit, market, and operational risks.
+N036 · Below the Board sits the Risk Management Committee: the chief executive and the heads of the credit, market and operational risk committees. It weighs liquidity risk and how it interacts with the other risks.
 > 1 G: RMC tier [F18]
 
 
@@ -195,8 +210,14 @@ N039 · The Board and ALCO get mixed up easily. The Board approves policies and 
 > 1 C: trap card "Wrong: ALCO approves policies · Right: Board approves, ALCO implements & decides pricing/mix" [F21]
 
 
-N040 · ALCO decides the desired maturity profile, funding mix, deposit and loan pricing, stress tests, meaning what-if checks for a bad day, and transfer pricing policy.
+N040 · ALCO keeps the bank inside the Board's limits and decides the desired maturity profile, funding mix, deposit and loan pricing, cash-flow projections, stress tests, meaning what-if checks for a bad day, and transfer pricing policy.
 > 1 N: "ALCO decides: maturity/funding mix · pricing · stress tests · FTP policy" [F20]
+
+N040a · ALCO's role is among the most asked points in this lesson: June twenty twenty-three, with a three-mark case, July twenty twenty-four several times, and December twenty twenty-four.
+> 1 C: badge "ALCO asked: Jun 2023 (3-mark case) · Jul 2024 ×5 · Dec 2024"
+
+N040b · Watch the swaps examiners set: Board approval passed off as ALCO's job, or credit and operational risk policies slipped into ALCO's list.
+> 1 C: trap card "Board approves · ALCO decides · credit / op-risk policy ≠ ALCO" [F20]
 
 
 N041 · One current rule on deposit pricing, from one October twenty twenty-six: banks publish their deposit rates on their website in advance.
@@ -218,8 +239,11 @@ N044 · Now meet Mr. Venkat, South Bank's treasury head. ALCO decides the strate
 > 1 S: central Treasury fund pool linking shelves and markets · 2 M: node "Treasury" [F25]
 
 
-N045 · Treasury holds the high quality liquid assets, H-Q-L-A, gives market prices for pricing, and hedges only the mismatch left after natural offsets.
+N045 · Treasury holds the high quality liquid assets, H-Q-L-A, carries out ALCO's decisions in Indian and foreign markets, gives market prices for pricing, and hedges only the mismatch left after natural offsets.
 > 1 N: "Treasury: fund pool · executes ALCO · pricing input · hedges residual risk" [F25]
+
+N045a · Treasury's core functions came as a theory question in December twenty twenty-six.
+> 1 C: badge "Treasury functions: Dec 2026" [F25]
 
 
 N046 · Should Mr. Venkat remove every maturity mismatch? Think for three seconds.
@@ -237,8 +261,11 @@ N048 · To hedge what is left beyond the limits, Treasury uses tools from our de
 > 1 S: three derivative shields on Treasury pool [F26, F27]
 
 
-N049 · An interest rate swap closes a repricing gap. Forward rate agreements and interest rate futures hedge future gaps. Currency swaps hedge foreign-currency mismatches.
+N049 · An interest rate swap closes a repricing gap over many periods. A forward rate agreement, over the counter, hedges one future period; an interest rate future does the same on an exchange, in standard sizes.
 > 1 N: "IRS → repricing gap · FRA/IRF → future gap · Currency swap → FX mismatch" [F26, F27]
+
+N049b · For foreign-currency mismatches, a bank may use currency swaps, interest rate swaps, caps, collars and forward rate agreements, under a policy top management approves, and the hedge may never be bigger or longer than what it covers.
+> 1 N: "FC mismatch: currency swap · IRS · caps / collars · FRA · hedge ≤ underlying" [F27]
 
 N049a · Careful: I-R-S here is the swap. The I-R-S statement from earlier is the ladder of buckets.
 > 1 C: "IRS = Interest Rate Swap (tool) · IRS statement = Interest Rate Sensitivity (ladder)"
@@ -354,6 +381,9 @@ N072a · Who owns it? ALCO decides the transfer pricing policy. Treasury runs it
 
 N072b · In exam options you may see either; both are right at their level.
 > 1 G: both lines
+
+N072c · Transfer pricing itself was asked in December twenty twenty-five.
+> 1 C: badge "FTP asked: Dec 2025"
 
 
 N073 · Banks usually build the transfer rate from three parts: the market rate for that tenor, liquidity and hedging costs, and the cost of reserves.
@@ -471,9 +501,86 @@ N091 · The Board approves the Liquidity Policy; ALCO decides the Transfer Prici
 N092 · Two: a fixed-rate deposit has four months left. Does it sit in the three-to-six-month bucket, or non-sensitive?
 > 1 H: 3 s
 
+N093 · Over three to six months, by time left.
+> 1 N: "3–6 months ✓" [F12]
 
-N093 · Over three to six months, by time left. Now tell Divya, in a few words each, what the five parts of today's map do.
-> 1 N: "3–6 months ✓" [F12] · 2 S: blank mind map with 5 empty slots · H: 5 s
+N093a · Now one full case, the many-step kind the recent papers set. South Bank's quarterly ALCO pack, in crore rupees: paid-up capital four hundred, free reserves six hundred, revaluation reserve two hundred, total assets twelve thousand five hundred.
+> 1 S: case board "South Bank ALCO pack (₹ cr): capital 400 · free res. 600 · reval. 200 · assets 12,500"
+
+N093b · In the one-to-twenty-eight-day rate bucket, rate sensitive assets are thirty-two hundred and rate sensitive liabilities thirty-eight hundred. In the eight-to-fourteen-day liquidity bucket, cumulative inflows are sixteen hundred and forty and cumulative outflows two thousand.
+> 1 S: case board adds "1–28 d: RSA 3,200 · RSL 3,800 · 8–14 d: inflows 1,640 · outflows 2,000"
+
+N093c · And a fresh fifty-crore book: a two-year deposit at six point four zero per cent against a two-year transfer rate of seven point one zero, and a four-year loan at nine point seven five against a four-year transfer rate of seven point nine zero.
+> 1 S: case board adds "₹50 cr book: deposit 6.40 vs FTP 7.10 · loan 9.75 vs FTP 7.90"
+
+N093d · Step one: the economic equity ratio. Watch the capital lines.
+> 1 N: "Step 1: economic equity ratio?" · H: 8 s
+
+N093e · Eight per cent. Net worth is four hundred plus six hundred, one thousand; the revaluation reserve stays out. One thousand, divide, twelve thousand five hundred, multiply, one hundred.
+> 1 N: "(400 + 600) ÷ 12,500 × 100 = 8 % ✓ · reval. ✗" [F15]
+
+N093f · Step two: the one-to-twenty-eight-day gap, and what happens to net interest income if rates rise?
+> 1 N: "Step 2: 1–28 d gap? rates ↑ → NII?" · H: 6 s
+
+N093g · Minus six hundred crore: thirty-two hundred minus thirty-eight hundred. A negative gap, so if rates rise, liabilities reprice up first and net interest income falls.
+> 1 N: "3,200 − 3,800 = −600 · rates ↑ → NII ↓ ✓" [F11]
+
+N093h · Step three: the eight-to-fourteen-day mismatch as a share of outflows. Inside the cap or not?
+> 1 N: "Step 3: 8–14 d mismatch % of outflows · within cap?" · H: 8 s
+
+N093i · Minus three hundred and sixty crore, which is eighteen per cent of two thousand. The cap is fifteen per cent, three hundred crore, so South Bank is over by sixty crore and ALCO must act.
+> 1 N: "−360 ÷ 2,000 = 18 % > 15 % (300) → breach by 60 ✓" [F13]
+
+N093j · Step four: split the fifty-crore book three ways, in per cent and in lakh rupees a year.
+> 1 N: "Step 4: three slices, % and ₹ lakh" · H: 8 s
+
+N093k · Deposit unit: seven point one zero minus six point four zero, zero point seven zero per cent, thirty-five lakh. Lending unit: nine point seven five minus seven point nine zero, one point eight five per cent, ninety-two and a half lakh. Treasury: seven point nine zero minus seven point one zero, zero point eight zero per cent, forty lakh. Check it both ways: the three slices add to three point three five per cent, the same as nine point seven five minus six point four zero, and to one hundred sixty-seven and a half lakh. Then seven questions, each in a form the papers use.
+> 1 N: "Deposit 0.70 % = 35 L · lending 1.85 % = 92.5 L · Treasury 0.80 % = 40 L · total 3.35 % = 167.5 L ✓" [F37] · 2 C: round title "Seven questions · paper forms"
+
+N093l · One, two statements and one more. Statement one: the Board approves the A-L-M policy and the overall risk tolerance. Statement two: ALCO decides product pricing and the funding mix. Statement three: ALCO approves the credit risk and operational risk policies. Which are correct?
+> 1 N: "Q1: statements 1 · 2 · 3 — which correct?" · H: 6 s
+
+N093m · One and two only. Credit and operational risk policies sit with the Board and its Risk Management Committee, not ALCO.
+> 1 N: "1 and 2 only · credit / op-risk policy: Board + RMC" [F18, F20]
+
+N093n · Two, an odd one out. Which is not a pillar of A-L-M: information systems, organisation, process, or credit rating migration?
+> 1 N: "Q2: NOT a pillar?" · H: 5 s
+
+N093o · Credit rating migration. The three pillars are information systems, organisation and process.
+> 1 N: "Credit rating migration ✗ · pillars: MIS · organisation · process" [F2]
+
+N093p · Three, with no options. Cumulative outflows in the two-to-seven-day bucket are four thousand crore. What is the largest net cumulative negative mismatch allowed?
+> 1 N: "Q3: 2–7 d outflows 4,000 → max negative mismatch?" · H: 6 s
+
+N093q · Four hundred crore: ten per cent of four thousand.
+> 1 N: "10 % × 4,000 = 400 ✓" [F13]
+
+N093r · Four, with no options. In the three-to-six-month bucket, rate sensitive assets are twenty-four fifty crore and liabilities twenty-one hundred. What is the gap, and does net interest income rise or fall if rates drop?
+> 1 N: "Q4: RSA 2,450 · RSL 2,100 → gap? rates ↓ → NII?" · H: 6 s
+
+N093s · Plus three hundred and fifty crore, and net interest income falls. With a positive gap, more assets than liabilities reprice down when rates drop.
+> 1 N: "+350 · rates ↓ → NII ↓ ✓" [F11]
+
+N093t · Five, a branch moment. A company treasurer offers five crore for a one-year deposit and asks the branch manager for a quarter per cent above the website rate. Can the manager agree?
+> 1 N: "Q5: ₹5 cr deposit, +0.25 % asked → allowed?" · H: 5 s
+
+N093u · No. Five crore is a bulk deposit, and from October twenty twenty-six its rate is the one published that morning, the same at every branch, with no negotiation.
+> 1 N: "No: bulk (≥ ₹3 cr) · published rate · uniform · no negotiation" [F23, F24]
+
+N093v · Six, which is correct? One: Treasury removes every maturity mismatch. Two: Treasury may use an exchange-traded interest rate future to hedge a standard future rupee rate gap. Three: a foreign-currency hedge may be larger than the exposure.
+> 1 N: "Q6: which is correct?" · H: 6 s
+
+N093w · Only two. Treasury hedges only what is left after natural offsets, and a foreign-currency hedge can never exceed the underlying.
+> 1 N: "Only 2 ✓ · residual only · hedge ≤ underlying" [F25, F26, F27]
+
+N093x · Seven. A three-year loan at nine point five zero per cent, three-year transfer rate seven point eight zero. What is the lending unit's spread, and which risk stays with the branch?
+> 1 N: "Q7: loan 9.50 · FTP 7.80 → lending spread? risk kept?" · H: 6 s
+
+N093y · One point seven zero per cent, and the credit risk stays with the branch. Rate and liquidity risk move to Treasury.
+> 1 N: "1.70 % · credit risk stays with the branch" [F37, F38]
+
+N093z · Now tell Divya, in a few words each, what the five parts of today's map do.
+> 1 S: blank mind map with 5 empty slots · H: 5 s
 
 
 N094 · Check your five: A-L-M's goals and why now, ALCO, Treasury, the six policies, and F-T-P.

@@ -94,6 +94,12 @@ N017 · Sahana asks what overdue means. Divya: not paid on the due date the bank
 N018 · Term loans, and bills the bank has discounted, turn N-P-A when principal or interest stays overdue for more than ninety days.
 > 1 G: 90-day clock turns red past day 90 [F6]
 
+N018a · One case needs care: a project loan with a sanctioned moratorium, or gestation period, on interest. The interest falls due only when that period ends, so it cannot be overdue before then. This was asked in December twenty twenty-four.
+> 1 N: "Moratorium / gestation: interest due only after it ends" [F40] · 2 C: badge "Asked Dec 2024"
+
+N018b · And an old-book trap: some books still say "N-P-A if a quarter's interest stays unpaid ninety days from the quarter end". Today's rule has no quarter test; it counts overdue days from the due date.
+> 1 C: trap card "Book: quarter's interest unpaid 90 days from quarter end ✗ → overdue > 90 days from due date" [F39]
+
 
 N019 · Your branch instinct says a rich guarantor keeps a loan safe. The rule ignores him.
 > 1 C: card "Strong security / rich guarantor prevents NPA? ✗" [F8]
@@ -109,6 +115,9 @@ N021 · And it is borrower-wise. If one loan turns N-P-A, every loan to that bor
 
 N022 · A few narrow exceptions stand alone: bills discounted under a letter of credit, loans to village societies for re-lending to farmers, and Central Government-guaranteed loans.
 > 1 N: card "LC bills · PACS on-lending · Central Govt · TD / NSC / KVP / LIC" [F10]
+
+N022c · The letter of credit shelter has a condition: payment must be assured by the bank that issued the letter of credit. If that bank does not pay and the borrower does not make good at once, the bill turns N-P-A too. December twenty twenty-four asked exactly when this shelter holds.
+> 1 N: "LC bills: shelter only if issuing bank assures payment · issuer fails + borrower doesn't pay → NPA" [F10] · 2 C: badge "Asked Dec 2024"
 
 
 N022a · Also loans against term deposits, National Savings Certificates, Kisan Vikas Patras and Life Insurance Corporation policies, with enough margin.
@@ -149,6 +158,9 @@ N028a · Further interest is only noted in a side register, the Memorandum accou
 
 N028b · Older books reverse only last year's interest. Today's rule: every rupee booked and never received.
 > 1 C: trap card "Book: NPA if a quarter's interest unpaid 90 days from quarter end ✗ · out of order checked on balance-sheet date ✗ → every day-end · reverse only last year's interest ✗ → entire unrealised past interest (para 128)" [F39]
+
+N028c · Uncollected fees and commission go back out the same way. One exception: interest capitalised during a sanctioned moratorium need not be reversed.
+> 1 N: "Fees / commission reversed too · capitalised moratorium interest: not reversed" [F13]
 
 
 N029 · And interest paid with a fresh loan from the same bank does not count. That is evergreening, keeping a dead loan looking alive.
@@ -206,6 +218,12 @@ N040 · Before ninety days comes an early flag. S-M-A, special mention account, 
 
 N041 · For a term loan: S-M-A zero is up to thirty days; S-M-A one, over thirty up to sixty; S-M-A two, over sixty up to ninety.
 > 1 S: 90-day clock with amber bands "SMA-0 (≤ 30 d) · SMA-1 (> 30–60 d) · SMA-2 (> 60–90 d)" [F16]
+
+N041a · These buckets are among the most asked lines in this lesson: twenty twenty, June twenty twenty-three, June twenty twenty-five and December twenty twenty-six.
+> 1 C: badge "SMA buckets asked: 2020 · Jun 2023 · Jun 2025 · Dec 2026" [F16]
+
+N041b · June twenty twenty-three asked it as a fill-in-the-blank with no options, so the exact first day of each bucket matters, not just the range.
+> 1 C: card "Jun 2023: fill the blank, no options → know the first day of each bucket"
 
 
 N042 · Now a cash credit, or an overdraft, which lets a current account go below zero. Does it have an S-M-A zero?
@@ -312,6 +330,12 @@ N065 · Farm loans run on the farmer's calendar. A crop season is the time up to
 N066 · Short-duration crops, season up to one year, like paddy: N-P-A after two crop seasons overdue.
 > 1 N: "Short duration (≤ 1 yr): 2 crop seasons overdue" [F22]
 
+N066a · Crop seasons came up in December twenty twenty-three, July twenty twenty-four and June twenty twenty-six. The July paper gave dates: a paddy loan given on first June twenty twenty-three, falling due at harvest on first June twenty twenty-four.
+> 1 C: badge "Crop seasons: Dec 2023 · Jul 2024 · Jun 2026" · 2 S: timeline "Loan 1 Jun 2023 → due 1 Jun 2024" [F22]
+
+N066b · Two seasons overdue after that is first June twenty twenty-six: N-P-A thirty-six months after the loan was given. Count from the due date, never from the day of the loan.
+> 1 S: timeline adds "+2 seasons → NPA 1 Jun 2026 (36 months from loan)" · N: "count from due date" [F22]
+
 
 N067 · Long-duration crops, season over one year, like sugarcane: N-P-A after one crop season overdue.
 > 1 N: "Long duration (> 1 yr, sugarcane): 1 crop season overdue" [F22]
@@ -364,6 +388,9 @@ N076 · Test two: the balance is within the ceiling, but no money at all comes i
 N077 · Test three: money comes in, but over the last ninety days, counting today, it is less than the interest charged.
 > 1 N: "Test 3: credits < interest debited (previous 90 d incl. today)" [F24]
 
+N077a · Another old-book line: "out of order is checked on the balance-sheet date". Today it is checked at every day-end, looking back ninety days.
+> 1 C: trap card "Book: out of order on balance-sheet date ✗ → every day-end, last 90 days" [F39]
+
 
 N078 · This applies to every overdraft, even a personal one.
 > 1 N: "Applies to ALL overdrafts" [F24]
@@ -392,6 +419,9 @@ N082a · Do it within three months of the due date. Left unreviewed for one hund
 N083 · Mr. Ravi's card. His statement shows a minimum amount due, the least he must pay. Unpaid ninety days after the due date: N-P-A.
 > 1 G: folder 3 (Mr. Ravi) stamped "NPA (106 d)" in red [F29]
 
+N083a · This card rule was asked again and again in July twenty twenty-four, and once more in December twenty twenty-five.
+> 1 C: badge "Card NPA asked: Jul 2024 (many) · Dec 2025"
+
 
 N084 · Reporting him late to the credit bureaus, or charging a late fee, must wait until he is more than three days overdue.
 > 1 N: "Card: report to CIC / late fee only when > 3 d overdue" [F29]
@@ -407,6 +437,9 @@ N085 · So Prakash was right: two. Krishna Hardware and Mr. Ravi are N-P-As on t
 
 N086 · To climb back to standard, an N-P-A must clear all overdue interest and principal, on every loan the borrower has.
 > 1 N: "Upgrade: ENTIRE arrears (interest + principal) across ALL facilities" [F30]
+
+N086a · Once every rupee of arrears is paid, the upgrade is at once; there is no waiting period. A partial or technical write-off never makes the rest standard.
+> 1 N: "All arrears paid → upgrade at once · write-off ≠ repayment" [F30]
 
 
 N087 · Restructured loans, whose repayment terms were changed, upgrade by different rules, in a later class.
@@ -549,6 +582,60 @@ N118 · Mixed check: a paddy loan one season overdue; a card unpaid ninety-five 
 
 N119 · Paddy is standard: it needs two seasons. The card is N-P-A. And security under ten per cent sends that N-P-A straight to loss.
 > 1 N: "1. Standard · 2. NPA · 3. Straightaway loss" [F22, F29, F36]
+
+N119a · Now a full case, with no options, the way June twenty twenty-six set two of them. South Bank's Guntur branch, review date thirty-first December twenty twenty-six.
+> 1 S: case board "South Bank Guntur · review 31 Dec 2026 · no options"
+
+N119b · Account one: a four-crore term loan with an instalment due on thirtieth June twenty twenty-six, still unpaid. Give the S-M-A one, S-M-A two and N-P-A dates, and say whether it goes to C-R-I-L-C.
+> 1 N: "A1: ₹4 cr term loan · due 30 Jun 2026 unpaid → SMA-1? SMA-2? NPA? CRILC?" · H: 10 s
+
+N119c · S-M-A one on thirtieth July, S-M-A two on twenty-ninth August, N-P-A on twenty-eighth September. Count thirty, sixty and ninety days from the due date. And four crore is under the five-crore C-R-I-L-C line, so it is not reported there, unless the borrower owes the bank five crore or more in all.
+> 1 S: timeline "30 Jul SMA-1 · 29 Aug SMA-2 · 28 Sep NPA" · N: "₹4 cr < ₹5 cr → not CRILC (unless aggregate ≥ ₹5 cr)" [F16, F21]
+
+N119d · Account two: a trader's cash credit, limit forty lakh, drawing power thirty-five lakh, balance steady at thirty-two lakh. In the ninety days to thirty-first December, interest debited is ninety-six thousand and credits total seventy-eight thousand. Status?
+> 1 N: "A2: CC limit 40 L · DP 35 L · balance 32 L · interest 96,000 · credits 78,000 → status?" · H: 8 s
+
+N119e · N-P-A. Ninety-six thousand minus seventy-eight thousand leaves an eighteen-thousand shortfall: the credits do not cover the interest, so the account is out of order, even though the balance stays under both ceilings.
+> 1 N: "96,000 − 78,000 = 18,000 short → out of order → NPA ✓"
+
+N119f · Account three: the same trader also has a regular fifteen-lakh car loan and a twenty-five-lakh bill discounted under a letter of credit, payment assured by the issuing bank. Which turns N-P-A?
+> 1 N: "A3: car loan 15 L · LC bill 25 L (issuer assures) → which NPA?" · H: 6 s
+
+N119g · The car loan turns N-P-A with him, borrower-wise. The bill under the letter of credit stays standard, because its issuing bank has assured payment.
+> 1 N: "Car loan → NPA (borrower-wise) · LC bill → standard" [F10]
+
+N119h · Five quick ones in exam forms before the map.
+> 1 C: round title "Five questions · exam forms"
+
+N119i · One, fill the blank: S-M-A two runs from day blank to day ninety.
+> 1 N: "Q1: SMA-2 runs from day ___ to day 90" · H: 5 s
+
+N119j · Sixty-one.
+> 1 N: "61 ✓" [F16]
+
+N119k · Two, which are true? One: bills under a letter of credit stay out of N-P-A if any reputable bank confirms them. Two: a Central Government guarantee delays the N-P-A label until the guarantee is refused, but income is still booked only when received. Three: in a consortium, if the bank receiving the money holds back a member's share, that member marks the account N-P-A.
+> 1 N: "Q2: statements 1 · 2 · 3 — which true?" · H: 8 s
+
+N119l · Two and three. For bills, it is the issuing bank's assurance that counts, not any bank's confirmation.
+> 1 N: "2 and 3 ✓ · LC: issuing bank's assurance, not any confirmation" [F10, F12]
+
+N119m · Three, the odd one out: which of these is not shielded from the borrower-wise rule even with good margin: term deposits, Kisan Vikas Patras, gold ornaments, or life insurance policies?
+> 1 N: "Q3: odd one out — TD · KVP · gold · LIC policy" · H: 5 s
+
+N119n · Gold ornaments. Loans against gold, and against Government securities, follow the normal ninety-day rule.
+> 1 N: "Gold ✓ (gold and G-secs: normal 90-day rule)" [F10]
+
+N119o · Four: a project loan has an eighteen-month interest moratorium, with interest capitalised. When does interest first fall due, and if the loan later turns N-P-A, is that capitalised interest reversed?
+> 1 N: "Q4: 18-month interest moratorium → due when? reverse capitalised interest?" · H: 6 s
+
+N119p · It falls due when the moratorium ends, and the capitalised moratorium interest is not reversed.
+> 1 N: "Due after moratorium · not reversed ✓" [F40, F13]
+
+N119q · Five: an N-P-A borrower owes twelve lakh principal and three lakh interest; he pays ten lakh and the bank technically writes off five. On the same day the bank takes another borrower's building in settlement, with two lakh of old interest never received. Can the loan be upgraded, and can the bank book the two lakh as income?
+> 1 N: "Q5: pays 10 L + 5 L written off · SNFA with ₹2 L old interest → upgrade? income?" · H: 8 s
+
+N119r · No to both. The upgrade needs every rupee of arrears paid, and a write-off does not count. And from first October twenty twenty-six, old unrealised interest is never booked when a bank takes such an asset.
+> 1 N: "No · no (SNFA rule from 1 Oct 2026)" [F30, F15]
 
 
 N120 · Sahana's year-end notes need three headings from today. Give them to her before I fill the boxes.
