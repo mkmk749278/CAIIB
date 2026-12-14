@@ -14,7 +14,7 @@ voice page. This session edits only `course/bfm/B/**`, `research/bfm/facts/B*`, 
 | B04b | done (`B3.11-B3.12-D2.3-D2.4_B04b.md`, F1–F34) | **c1.1 LOCKED (2026-12-14)** | `_batches/review_B2.md` fixed | `B04b/voice_page_class.html` (2 parts) | #216 |
 | B05 | done (`B3.13-B3.16-D2.1-D2.2_B05.md`, F1–F42) | **c1.1 LOCKED (2026-12-14)** | `_batches/review_B3.md` fixed | `B05/voice_page_class.html` (3 parts) | #217 |
 | B06 | done (`B2.4-B3.7-B3.8-B5.7-D2.2_B06.md`, F1–F33) | **c1.1 LOCKED (2026-12-14)** | `_batches/review_B4.md` fixed | `B06/voice_page_class.html` (3 parts) | #218 |
-| B07 | done (`B3.9-D2.2_B07.md`, F1–F34) | c1 written (2026-12-14) | review pending | `B07/voice_page_class.html` (2 parts) | |
+| B07 | done (`B3.9-D2.2_B07.md`, F1–F34) | **c1.1 LOCKED (2026-12-14)** | `_batches/review_B5.md` fixed | `B07/voice_page_class.html` (2 parts) | #219 |
 | B07b | | | | | |
 | B08 | | | | | |
 | B09 | | | | | |
@@ -54,6 +54,8 @@ pulled yet.
   "the charge stays nine percent of it". CA25 para 199 today: 9 % of the **limit or the actual, whichever is higher**;
   9 % of the actual shorthand NOP is the 1 Apr 2027 rule (CA25 Tenth Amendment). B07 teaches the current rule (N061–N066).
   Suggest a C01b fix: give the bank's NOOPL in the case and charge 9 % of the higher, or label the sum "from April 2027".
+- `tools/voice/say_it_right.json`: consider adding NOOPL to `keep_spelled` (B07, C01b speak N-O-O-P-L; the plain form may
+  be read as a word). C01b's and B07's voice pages would need a rebuild.
 - Shared tools: none needed so far. B03's numerical checker lives in its lesson folder
   (`course/bfm/B/B03/check_b03.py`) instead of `tools/check/`; move it there if the Module A session prefers.
 
