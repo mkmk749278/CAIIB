@@ -45,8 +45,8 @@ N002 · First, from last class. Goods invoiced in dollars, shipped on the tenth 
 N003 · The tenth of December, nine months. Last class was the rules. Today, the money that keeps her going until then.
 > 1 N: "10 Dec ✓ (9 months)" · 2 S: a money lane appears under the road, empty
 
-N004 · Why it matters: packing credit came in the papers we studied as a five-mark limit sum, a drawdown case, and liquidation questions.
-> 1 N: "asked: PC limit sum (5 marks) · drawdown case · liquidation · total period" [importance_map A-EXIMP; items_tagged 2023]
+N004 · Why it matters: packing credit showed up in June 2023 as a five-mark limit and drawdown case, and again in December 2023 in statement questions on liquidation and tenure.
+> 1 N: "asked: PC limit sum (5 marks) · drawdown case · liquidation · total period" · badges "Jun 2023 · Dec 2023"
 
 N005 · Our Tiruppur exporter has the Hamburg order: forty thousand shirts. But fabric must be bought now, and Hamburg pays months later.
 > 1 S: the order card "40,000 shirts · CIF USD 125,000 (illustrative)"; a fabric roll with a price tag; an empty wallet
@@ -134,6 +134,12 @@ N025b · Now she asks for twenty-five lakh for packing. How much can the bank gi
 N025c · Thirty-five plus twenty-eight is sixty-three lakh already drawn. Eighty-one minus sixty-three: eighteen lakh, not twenty-five. The margin is already taken; never take it twice.
 > 1 S: keys "8100000 − 3500000 − 2800000 = 1800000" · 2 B: box "available ₹18,00,000"; strike "25,00,000" [numericals S1b]
 
+N025d · Watch how the examiner frames these limit sums. You will often get a C-I-F value with freight and insurance listed separately, so your first job is stripping them out to find F-O-B.
+> 1 S: CIF card split "CIF − freight − insurance = FOB"
+
+N025e · And when a limit question comes without options, don't round halfway; carry the exact rupee figure to the end.
+> 1 N: tag "no options: carry exact rupees to the end"
+
 N026 · Now you set the limit. One. Packing credit is given before, or after, shipment?
 > 1 S: card "PC: before or after?" · H: 3 s
 
@@ -169,6 +175,15 @@ N034 · You may have read four hundred and fifty days. Banks could allow that, a
 N034a · For any new packing credit, it's three sixty.
 > 1 B: circle "360"
 
+N034b · Under the current R-B-I directions there is no fixed slab. The bank fixes the period case by case to match buying, making, and shipping, and sets rupee export credit interest under its Board-approved policy.
+> 1 N: "period: case by case · interest: Board policy"
+
+N034c · Some older notes, and recalled answers from 2023, still say one-eighty days, extendable by another one-eighty to three-sixty. That split is not in today's directions.
+> 1 S: trap card "180 + 180 = 360 ✗ (old notes)"
+
+N034d · Today's rule: period case by case, three-sixty days from the advance as the outer line. And don't confuse it with three-sixty-five days, the usance cap after shipment.
+> 1 N: three tags "PC 360 from advance" | "usance 365 from shipment"
+
 N035 · How is packing credit repaid? Not from her own pocket, normally.
 > 1 S: the hand-over point at "ship"; blue band ends, green band begins
 
@@ -183,6 +198,18 @@ N038 · Hamburg cancels part of the order. Can a bill for a Dubai order repay th
 
 N039 · Yes, for a good-record exporter, if truly unavoidable. It's called substitution of contract. But not with sister or group concerns.
 > 1 N: "substitution of contract: good record · commercially necessary · not for group concerns" [F7]
+
+N039a · Liquidation is where the statement questions live, so get every permitted route clear.
+> 1 S: title strip "liquidation routes"
+
+N039b · First, when the bank buys or discounts the export bill, those proceeds liquidate the packing credit and turn pre-shipment credit into post-shipment credit.
+> 1 N: arrow "bill bought → PC closed → post-shipment credit"
+
+N039c · Second, a good-track-record exporter can also mark off packing credit with export documents of another order on which no packing credit was drawn: after the bank checks no packing credit was taken from another bank on those bills. For example, if our Tiruppur exporter funded a separate London shipment from her own cash, her bank can let those bill proceeds close the Hamburg packing credit.
+> 1 N: London bill (no PC drawn) → closes Hamburg PC ✓ · tag "check: no PC from another bank"
+
+N039d · Two favourite traps: substitution is never allowed with sister, associate or group concerns; and repaying from E-E-F-C or rupees is allowed only to the extent exports have actually taken place.
+> 1 S: trap card "sister / group order ✗ · EEFC or rupees only to the extent exported"
 
 N040 · The repayment rules, tested. One. The outer limit for packing credit: three sixty or three sixty-five days?
 > 1 S: card "PC outer limit?" · H: 3 s
@@ -249,6 +276,36 @@ N057 · Bills bought or discounted, advance on collection bills, advance on duty
 N058 · From shipment, not from the bill date. The periods side by side: sight bills get the transit period; usance bills, up to a year from shipment.
 > 1 N: "from shipment ✓" · 2 S: the green band; chapter-three parts dim to grey
 
+N058a · Now a full branch case, pre-shipment to post-shipment, the way today's paper sets a five-mark block. A Coimbatore engineering exporter holds a confirmed irrevocable order for machine parts worth C-I-F one lakh sixty thousand dollars. Ocean freight is six thousand five hundred dollars, and marine insurance is three thousand five hundred dollars. Her domestic cost of production is one crore twenty-five lakh rupees, the bank's margin is fifteen per cent, and the notional conversion rate is eighty-four rupees per dollar.
+> 1 S: title "Branch case · 5 marks" · card "CIF $160,000 · freight $6,500 · insurance $3,500 · cost ₹1.25 cr · margin 15 % · ₹84"
+
+N058b · Step one. Derive her F-O-B value and calculate her packing credit limit.
+> 1 S: "Step 1: FOB and PC limit?" · H: 10 s
+
+N058c · Strip freight and insurance: one lakh sixty thousand, minus six thousand five hundred, minus three thousand five hundred, equals one lakh fifty thousand dollars F-O-B. Times eighty-four, equals one crore twenty-six lakh rupees. Domestic cost is one crore twenty-five lakh, the lower figure. Margin: one twenty-five, times fifteen, percent: eighteen point seven five lakh. One twenty-five minus eighteen point seven five: a limit of one hundred and six point two five lakh rupees.
+> 1 N: keys "160000 − 6500 − 3500 = 150000 · × 84 = 1,26,00,000" · lower ₹1.25 cr · "125 × 15 % = 18.75 → 106.25 lakh" boxed
+
+N058d · Step two. She draws forty-two lakh rupees for raw steel and thirty-eight lakh rupees for machining, each in a separate account. Now she requests thirty lakh rupees for export packing. How much can the branch release?
+> 1 S: "Step 2: drawn 42 + 38 · asks 30 · release?" · H: 8 s
+
+N058e · Forty-two plus thirty-eight: eighty lakh already drawn. One hundred and six point two five, minus eighty: twenty-six point two five lakh. That is the cap, not thirty, and the margin is not taken again.
+> 1 N: "106.25 − 80 = 26.25 lakh" · strike "30"
+
+N058f · Step three. She draws the full one hundred and six point two five lakh and ships the entire C-I-F one lakh sixty thousand dollar order. The branch purchases her sight bill. Interbank spot is eighty-four point three zero slash eighty-four point four zero, and the bank's bill buying margin is zero point one zero rupees. Accrued packing credit interest is two point one five lakh rupees. How much net rupee amount is credited to her current account? Check which side of the counter the bank is on.
+> 1 S: "Step 3: spot 84.30 / 84.40 · margin 0.10 · interest 2.15 lakh · net credit?" · H: 12 s
+
+N058g · She hands over dollars, so the bank buys, at the lower side, eighty-four point three zero, less its margin of ten paise: a bill buying rate of eighty-four point two zero. One lakh sixty thousand, times eighty-four point two, equals one crore thirty-four lakh seventy-two thousand rupees. Dues: one hundred and six point two five plus two point one five, equals one hundred and eight point four lakh. Proceeds minus dues: twenty-six point three two lakh. Twenty-six lakh thirty-two thousand rupees go to her account.
+> 1 N: "bank buys: 84.30 − 0.10 = 84.20" · keys "160000 × 84.2 = 1,34,72,000" · "134.72 − 108.40 = 26.32 lakh" boxed
+
+N058h · Step four. Suppose instead she fails to lodge export documents within three-sixty days from the date of advance, and the order is cancelled with zero exports. How does the branch treat the advance?
+> 1 S: "Step 4: no documents in 360 days, order cancelled" · H: 6 s
+
+N058i · It ceases to be export credit ab initio, from day one. And because no export took place, the branch charges its domestic lending rate plus penal charges under its Board-approved policy.
+> 1 N: stamp "not export credit ab initio · domestic rate + penal"
+
+N058j · That chain, F-O-B, compare with cost, staged drawals, then the buying side to liquidate, is the backbone of a packing credit case.
+> 1 N: chain "FOB → lower of cost → drawals → buying side"
+
 ## Chapter 4 · In foreign currency
 
 N059 · Last, the dollar version. A sight bill's post-shipment period is called?
@@ -271,6 +328,12 @@ N063 · After shipment, her export bill in dollars repays the P-C-F-C. Her bank 
 
 N063a · That second discount is a rediscount. The scheme is E-B-R, Export Bills Rediscounting, mainly for usance bills up to a hundred and eighty days.
 > 1 N: "EBR = rediscounting of export bills abroad · mainly usance ≤ 180 days from shipment" [F23]
+
+N063b · That one-eighty-day cap for E-B-R runs from the date of shipment, including normal transit period and grace period, and is usually with recourse, so the exporter's limit is restored only when the bill is actually realised.
+> 1 N: EBR tag "180 days from shipment, transit + grace in · usually with recourse"
+
+N063c · Keep the three ceilings separate so the examiner cannot trip you: three-sixty days for packing credit, three-sixty-five days from shipment for usance post-shipment credit, and one-eighty days from shipment for E-B-R.
+> 1 S: three ceilings "PC 360 · usance 365 · EBR 180"
 
 N064 · [lightly] Dollars in, dollars out; the rupee waits outside.
 > 1 S: the USD lane runs from order to Hamburg's payment
@@ -295,8 +358,50 @@ N069 · Rupee: domestic lending rate plus penal. P-C-F-C: T-T selling. Two. Pack
 N070 · It stops being export credit, from the start. Three. Who sets a sight bill's transit period?
 > 1 N: "not export credit ab initio ✓" · H: 6 s
 
-N071 · FEDAI. Now draw the map without looking. First node: packing credit.
-> 1 N: "FEDAI ✓" · 2 M: branch "Exporters: finance", new nodes "packing credit · how much · time and repayment · post-shipment · PCFC" empty · H: 4 s
+N071 · FEDAI.
+> 1 N: "FEDAI ✓" · H: 4 s
+
+N071a · Before we draw our closing map, six past-exam questions, fresh numbers, mixed formats.
+> 1 S: title "Past-exam round · 6 questions"
+
+N071b · Question one, statements. Statement one: purchasing or discounting the export bill liquidates packing credit and converts it into post-shipment credit. Statement two: a good-track-record exporter can mark off packing credit with export documents of another order on which no packing credit was drawn from any bank. Statement three: packing credit may be liquidated using an export order of a sister concern. Which statements are correct?
+> 1 S: Q1 card three statements on liquidation · H: 8 s
+
+N071c · Statements one and two only; substitution or cross-liquidation is never allowed with sister, associate, or group concerns.
+> 1 N: ✓ 1, ✓ 2, ✗ 3
+
+N071d · Question two, spot the false one. Which of the following is NOT true about a running account for packing credit? A, credit can be released before a firm export order arrives. B, export bills mark off drawals on a first-in, first-out basis. C, it can be granted to sub-suppliers of an export house. D, each drawal is limited to the sanction period or three-sixty days, whichever is earlier.
+> 1 S: Q2 card A–D on running account · H: 8 s
+
+N071e · C is not true; running account facility is barred for sub-suppliers, who receive packing credit against an inland L-C for the first stage of production only.
+> 1 N: C ✗ "sub-suppliers: inland LC, first stage, no running account"
+
+N071f · Question three, no options. A Moradabad brassware exporter holds a C-I-F order of eighty thousand dollars, including five thousand dollars of freight and insurance. The notional rate is eighty-two rupees per dollar, domestic cost is sixty-four lakh rupees, and margin is twenty per cent. Work out the packing credit limit in lakh rupees.
+> 1 S: Q3 card "CIF $80,000 · F+I $5,000 · ₹82 · cost ₹64 lakh · margin 20 %" · H: 10 s
+
+N071g · Forty-nine point two zero lakh rupees. F-O-B is seventy-five thousand dollars, times eighty-two equals sixty-one point five zero lakh, which is lower than sixty-four lakh; less twenty per cent margin of twelve point three zero lakh leaves forty-nine point two zero lakh.
+> 1 N: "75,000 × 82 = 61.50 lakh · − 12.30 = 49.20 lakh"
+
+N071h · Question four, no options. An exporter's sanctioned packing credit limit after margin is fifty-four lakh rupees. She has drawn nineteen lakh and twenty-three lakh in two tranches, and now asks for sixteen lakh more. What is the maximum the branch can release, in lakh rupees?
+> 1 S: Q4 card "limit ₹54 lakh · drawn 19 + 23 · asks 16" · H: 8 s
+
+N071i · Twelve lakh rupees. Nineteen plus twenty-three is forty-two lakh already drawn, leaving fifty-four minus forty-two equals twelve lakh; never deduct margin twice.
+> 1 N: "54 − 42 = 12 lakh"
+
+N071j · Question five, quick ceilings match. State the maximum period for packing credit, for post-shipment usance bills, and for Export Bills Rediscounting abroad.
+> 1 S: Q5 card "maximum periods: PC · usance · EBR?" · H: 6 s
+
+N071k · Three-sixty days for packing credit, three-sixty-five days from shipment for usance post-shipment credit, and one-eighty days from shipment for E-B-R, with normal transit period and grace included in the post-shipment caps.
+> 1 N: "360 · 365 · 180"
+
+N071l · Question six, foreign currency trap. An exporter draws P-C-F-C of fifty thousand dollars, fails to export within three-sixty days, and settles in rupees. The bank's T-T buying rate is eighty-three point nine zero and T-T selling rate is eighty-four point three five. Which rate applies, and how many rupees must she pay?
+> 1 S: Q6 card "PCFC $50,000 · no export · TT buy 83.90 / TT sell 84.35" · H: 10 s
+
+N071m · T-T selling rate of eighty-four point three five, giving forty-two lakh seventeen thousand five hundred rupees; because no export dollars arrived, she must buy dollars from the bank to repay the dollar loan.
+> 1 N: "TT selling · 50000 × 84.35 = 42,17,500"
+
+N071n · Now draw the map without looking. First node: packing credit.
+> 2 M: branch "Exporters: finance", new nodes "packing credit · how much · time and repayment · post-shipment · PCFC" empty
 
 N072 · Before shipment, against an order; running account for good records. Second node: how much.
 > 1 M: node "packing credit" fills · H: 4 s

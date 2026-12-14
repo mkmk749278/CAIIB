@@ -62,6 +62,12 @@ N006 · Start where last class ended. Banks deal in goods, or in documents?
 N007 · Documents. And the rule book for those documents is U-C-P six hundred. Uniform Customs and Practice for Documentary Credits, from the I-C-C in Paris.
 > 1 C: card "UCP 600 · ICC · in force 1 July 2007" [F1]
 
+N007a · That rule sits in Article five of U-C-P six hundred: banks deal with documents, and not with goods, services, or performance. Even if the buyer later finds the goods defective, the bank must still pay when the documents comply.
+> 1 N: stamp "Art. 5: documents, not goods"
+
+N007b · Once written into the credit, U-C-P six hundred binds every party unless the credit expressly modifies or excludes a rule.
+> 1 N: small tag "Art. 1: binding unless the credit excludes"
+
 N008 · It sounds like a law. It isn't. It applies only when the L-C itself says it is subject to U-C-P six hundred.
 > 1 C: trap card "UCP is law ✗ · applies when the LC says so ✓" [F1]
 
@@ -82,6 +88,9 @@ N013 · Thirty-four to thirty-seven, what banks aren't liable for. Thirty-eight 
 
 N013a · One quick example from that liability shelf. A bank that passes instructions to another bank isn't liable if that bank fails to act, even when it chose it. That's Article thirty-seven.
 > 1 C: card "Art. 37: instructions passed to another bank, even one it chose → not liable if that bank fails to act · at the applicant's risk" [F24]
+
+N013b · Right beside that sits Article thirty-four: banks assume no liability for the form, sufficiency, accuracy, genuineness, falsification, or legal effect of any document. A checker inspects documents on their face, not the truth behind them. So if a forged inspection certificate looks regular on its face, the bank that paid in good faith is protected.
+> 1 N: liability shelf, book "Art. 34: form · genuineness · legal effect: not the bank's risk"
 
 N014 · Today we live on three shelves: checking, documents, dates. Plus reimbursement.
 > 1 G: shelves 3, 4, 5 glow; a small tag on shelf 2 "Art. 13"
@@ -112,6 +121,9 @@ N021 · The nominated bank, where she presents, acting on its nomination. Then t
 N022 · They check the documents alone, on their face. Never the goods.
 > 1 C: card "Art. 14(a): on the documents alone · on their face" [F2]
 
+N022a · That "on their face" standard sits in Article fourteen, sub-article a: on the basis of the documents alone.
+> 1 N: label "Art. 14(a): documents alone, on their face"
+
 N023 · What are they checking against? A complying presentation. That means the L-C's terms, the U-C-P articles, and standard banking practice. 
 > 1 C: card "complying presentation = LC terms + UCP articles + international standard banking practice (Art. 2)" [F2, F21] · 2 B: underline "practice"
 
@@ -121,8 +133,17 @@ N024 · Last class I asked: how many days does each bank get? Five calendar days
 N025 · Five banking days, following the day of presentation. A banking day is a day the bank is normally open. Say hers shuts on weekends.
 > 1 C: card "Art. 14(b): max 5 banking days following the day of presentation" [F3] · 2 B: underline "banking" · 3 N: "banking day = bank regularly open at that place"
 
+N025a · That five-banking-day clock is Article fourteen sub-article b.
+> 1 N: clock tag "Art. 14(b)"
+
 N026 · Documents arrive Thursday. Friday is day one. Monday two, Tuesday three, Wednesday four, Thursday five.
 > 1 S: the clock fills Fri, Mon, Tue, Wed, Thu, one slot per word
+
+N026a · Watch the clock on closing time too. Under Article thirty-three, a bank has no obligation to accept documents outside its banking hours. If a branch works nine to five and documents arrive at half past five on Monday the second of September, the bank may treat them as presented on the next banking day, Tuesday the third. Assuming only Sundays are holidays, day one is Wednesday the fourth, day two Thursday the fifth, day three Friday the sixth, day four Saturday the seventh, skip Sunday the eighth, and day five ends on Monday the ninth.
+> 1 S: calendar Mon 2 Sep, 5:30 PM → "presented Tue 3" · days 1–5: Wed 4, Thu 5, Fri 6, Sat 7, (Sun ✗), Mon 9 · tag "Art. 33: banking hours"
+
+N026b · Two classic traps here: students count five calendar days instead of five banking days, or start the count on Monday even when documents arrived after closing hours.
+> 1 S: trap card "calendar days ✗ · counting from Monday when it came after hours ✗"
 
 N027 · And if the L-C expires inside those five days? The bank still gets all five. Expiry doesn't shorten the clock.
 > 1 N: "expiry inside the 5 days: no change" [F3]
@@ -142,11 +163,17 @@ N031 · And a document may be dated before the L-C was issued. Never after it is
 N032 · A problem the checker finds is a discrepancy. Then the bank may refuse. But it sends one notice: every discrepancy, and what it does with the documents.
 > 1 C: card "Art. 16: one notice · every discrepancy · documents held / returned / per instructions · by day 5" [F11] · 2 N: "discrepancy = documents don't comply"
 
+N032a · Discrepant documents, waiver, and notice all live in Article sixteen, and the five-banking-day limit to send that single refusal notice is Article sixteen sub-article d. Article sixteen and Article sixteen sub-article d came up repeatedly in July 2024.
+> 1 N: tag "Art. 16 · notice: 16(d), 5 banking days" · badge "Jul 2024"
+
 N033 · The issuing bank may ask its buyer to waive, that is, accept the discrepancy anyway. That doesn't stop the clock.
 > 1 N: "waive = accept it anyway · clock keeps running" [F11]
 
 N034 · A bank that misses the notice, or the five days, loses the right to refuse. The rules say it is precluded.
 > 1 N: "miss the notice → can't refuse later (precluded)" [F11]
+
+N034a · What if a negotiating bank pays against discrepant or late-presented documents anyway? It bears the risk if the issuing bank refuses. So in practice it pays under reserve, or against the exporter's indemnity: if the issuing bank rejects the documents, the branch takes the money back from the exporter. Documents one day after expiry, paid under reserve, and Hamburg refuses? The branch recovers from the exporter.
+> 1 N: arrow negotiating bank → exporter "under reserve / indemnity: money back if refused"
 
 N035 · Her bank finds the documents complying, pays her, and posts them to Hamburg. The courier loses them. Must Hamburg still pay?
 > 1 S: a courier van; the envelope vanishes · H: 3 s
@@ -173,6 +200,9 @@ N041 · Standard banking practice. Its book is I-S-B-P, International Standard B
 
 N042 · It's how checkers apply U-C-P six hundred. The syllabus calls it I-S-B-P seven forty-five; that's the name you'll see in the exam. The current edition is eight twenty-one, from twenty twenty-three.
 > 1 S: timeline "645 (2002) → 681 (2007) → 745 (2013) → 821 (2023)" · 2 B: box "745 = syllabus · 821 = current" [F21]
+
+N042a · Exams frame that contrast directly: U-C-P six hundred articles such as Article fourteen are binding rules once incorporated unless expressly excluded, while I-S-B-P seven forty-five, and the current eight twenty-one, is guidance on how bankers apply them.
+> 1 N: two columns "UCP 600: binding rules" | "ISBP 745 / 821: how to apply"
 
 N043 · Now the three main documents. First, the invoice. Quick one. Must the exporter sign it?
 > 1 S: desk card 1, blank · H: 3 s
@@ -245,6 +275,9 @@ N064 · For a closure like that, the expiry moves to the first banking day after
 N065 · So, our opening question. For a holiday, yes, she gets more time. But one date never moves: the latest shipment date.
 > 1 N: "holiday → Art. 29 ✓ · latest shipment date: never extended" [F16]
 
+N065a · That pairing of twenty-one calendar days, five banking days, and the Article twenty-nine holiday extension showed up again in December 2026. The twin traps are counting the twenty-one days as banking days, or trying to extend the latest shipment date when it falls on a holiday.
+> 1 S: card "21 calendar · 5 banking · Art. 29 extends expiry, not shipment" · badge "Dec 2026"
+
 N066 · A different story, on its own calendar. Her L-C expires on Wednesday the seventeenth. A cyclone shuts her bank from Tuesday the sixteenth to Friday the nineteenth.
 > 1 S: a new strip, 15–22 March; expiry Wed 17 boxed; storm band Tue 16 – Fri 19 "cyclone (illustrative)"
 
@@ -253,6 +286,9 @@ N067 · The bank reopens on Monday the twenty-second. Can she present then?
 
 N068 · No. That's force majeure, Article thirty-six: events nobody can control, like storms, riots, wars or strikes. A credit that expires during the closure is not honoured afterwards.
 > 1 C: card "Art. 36: force majeure → no extension · expired credit not honoured after reopening" [F17]
+
+N068a · One nasty exam trap on Article thirty-six: even if expiry first falls on a Sunday and would normally shift to Monday, if a hurricane or strike then shuts the bank Monday through Wednesday, the credit expires during force majeure and cannot be honoured when the bank reopens on Thursday.
+> 1 N: calendar Sun expiry → Mon–Wed storm ✗ · "expired in force majeure: no payment Thu"
 
 N069 · Her way out: an amendment of the expiry, agreed by the banks, and accepted by her.
 > 1 N: "remedy: amend the expiry (issuing bank · confirming bank, if any · beneficiary accepts)" [F17]
@@ -275,6 +311,27 @@ N074 · Calendar. Two, a nasty calendar. Expiry on Sunday, Monday a holiday, so 
 N075 · No. Tuesday's closure is force majeure, Article thirty-six. So a holiday moves the date; force majeure doesn't.
 > 1 N: "Art. 36: no extension ✓" · 2 S: the calendar; finished parts dim to grey
 
+N075a · Now work a branch case in today's exam style. You sit on the confirming bank's side of the counter at an Indian branch. A Coimbatore garment exporter presents documents under a confirmed U-S-D two hundred thousand C-I-F credit from a Frankfurt issuing bank. The credit is silent on the presentation period and silent on the insurance percentage. The bill of lading shows shipped on board Monday, 6 October 2025. The credit expires Sunday, 26 October 2025, and Monday, 27 October 2025 is a bank holiday. Your branch shuts on Saturdays and Sundays.
+> 1 S: title "Branch case · confirming bank" · card "USD 200,000 CIF · shipped Mon 6 Oct 2025 · expiry Sun 26 Oct · Mon 27 holiday · Sat/Sun closed"
+
+N075b · Step one: find the exporter's last valid day to present documents. First derive the twenty-one-calendar-day limit from 6 October, compare it with the expiry date, and then check the holiday rule.
+> 1 S: "Step 1: last day to present?" · H: 6 s
+
+N075c · The sixth of October plus twenty-one days is 27 October. Between expiry on 26 October and the twenty-one-day limit on 27 October, the earlier date is Sunday, 26 October. Sunday and Monday the 27th are ordinary closed days, not force majeure, so Article twenty-nine extends expiry to the first following banking day: Tuesday, 28 October 2025.
+> 1 N: calendar: 6 + 21 = 27 · earlier = 26 (Sun) · 27 holiday · → "Tue 28 Oct" boxed
+
+N075d · Step two: the insurance policy. The credit is silent on cover. What is the minimum insured amount in U-S dollars? On your basic calculator: two hundred thousand, times, one point one, equals.
+> 1 S: "Step 2: minimum cover?" · keys "200000 × 1.1 =" · H: 5 s
+
+N075e · U-S-D two hundred and twenty thousand: that is one hundred and ten per cent of the C-I-F value of two hundred thousand under Article twenty-eight. Anything below that is a discrepancy.
+> 1 N: "USD 220,000 = 110 % of CIF (Art. 28)"
+
+N075f · Step three: the exporter presents complying documents at two in the afternoon on Tuesday, 28 October 2025. What is your branch's last day to examine them and send any refusal notice? Remember you are closed on Saturdays and Sundays.
+> 1 S: "Step 3: presented Tue 28 Oct, 2 PM · last day to refuse?" · H: 6 s
+
+N075g · Tuesday, 4 November 2025. Counting five banking days following Tuesday the 28th: day one is Wednesday 29 October, day two Thursday 30 October, day three Friday 31 October, skip Saturday 1 November and Sunday 2 November, day four is Monday 3 November, and day five is Tuesday 4 November 2025. And note: expiry on 28 October does not shorten your five-day checking clock.
+> 1 N: days 1–5: Wed 29, Thu 30, Fri 31, (Sat, Sun ✗), Mon 3, Tue 4 Nov boxed
+
 ## Chapter 5 · Getting the money back
 
 N076 · Reimbursement last. Which date never moves?
@@ -288,6 +345,9 @@ N078 · Hamburg says: claim from my dollar account in New York. Its own Nostro, 
 
 N079 · That's a bank-to-bank reimbursement. Its rule book is U-R-R seven twenty-five, from the I-C-C. It applies when the authorisation says so.
 > 1 C: card "URR 725 · ICC · in force 1 Oct 2008 · applies when the authorisation says so" [F19, F20]
+
+N079a · U-R-R seven twenty-five appeared as a no-options question in December 2023 and returned in December 2026. Watch the trap when there are no options to pick from: do not write a U-C-P number or an older publication number: bank-to-bank reimbursements are governed by U-R-R seven twenty-five.
+> 1 S: badge "no options: Dec 2023 · Dec 2026" · trap "URR 400 ✗ · URR 725 ✓"
 
 N080 · Four words. The issuing bank, Hamburg. The claiming bank, her Indian bank. The reimbursing bank, New York. And the reimbursement authorisation.
 > 1 S: three labels appear "issuing · claiming · reimbursing" · 2 C: card "reimbursement authorisation" [F20]
@@ -321,6 +381,45 @@ N088 · No. Two, numbers that look alike. Days to process a claim: three or five
 
 N089 · Three under U-R-R. Five is the checking clock under U-C-P. And the reimbursing bank follows the authorisation, never the credit.
 > 1 N: "URR 3 · UCP 5 ✓" · 2 S: the Nostro picture; finished parts dim to grey
+
+N089a · Before we build the closing map, here is a six-question past-exam round, fresh numbers, mixed formats.
+> 1 S: title "Past-exam round · 6 questions"
+
+N089b · One, statement check. Consider three statements on bank protections under U-C-P six hundred. Statement one: banks examine documents on their face only. Statement two: under Article thirty-four, banks assume no liability for the genuineness or falsification of any document. Statement three: under Article thirty-seven, a bank that instructs another bank is liable if that second bank fails to act, whenever it chose that bank. Which statements are correct?
+> 1 S: Q1 card three statements: face only · Art. 34 · Art. 37 · H: 6 s
+
+N089c · Statements one and two only: Statement three is false because Article thirty-seven protects the instructing bank even when it chose the other bank.
+> 1 N: ✓ 1, ✓ 2, ✗ 3 "Art. 37 protects even if it chose the bank"
+
+N089d · Two, pick the statement that is NOT true about refusal under Article sixteen. A: the bank sends a single notice. B: the notice must list every discrepancy. C: asking the buyer for a waiver pauses the five-banking-day clock. D: missing the five-day deadline precludes the bank from refusing.
+> 1 S: Q2 card A–D on Art. 16 · H: 6 s
+
+N089e · C is NOT true: approaching the applicant for a waiver never pauses or extends the five banking days under Article sixteen.
+> 1 N: C ✗ "waiver never stops the clock"
+
+N089f · Three, branch scenario. An exporter presents documents one day after the credit's expiry date, and the negotiating bank pays anyway without any safeguard. Who bears the risk if the issuing bank refuses, and how could the negotiating bank have protected itself?
+> 1 S: Q3 card "one day after expiry, paid without safeguard" · H: 6 s
+
+N089g · The negotiating bank bears the risk; it should have negotiated under reserve so it could recover funds from the exporter upon refusal.
+> 1 N: "negotiating bank's risk · under reserve"
+
+N089h · Four, no-options numerical. A credit on C-I-F terms for U-S-D one hundred and fifty thousand says nothing about the insurance percentage. What is the minimum insurance cover in U-S dollars?
+> 1 S: Q4 card "CIF USD 150,000 · cover silent" · keys "150000 × 1.1 =" · H: 5 s
+
+N089i · U-S-D one hundred and sixty-five thousand: one hundred and ten per cent of one hundred and fifty thousand.
+> 1 N: "USD 165,000"
+
+N089j · Five, no-options date count. A branch with working hours ten to four, closed only on Sundays, receives documents at four-thirty in the afternoon on Thursday, 6 November 2025. What is the last banking day to send a refusal notice?
+> 1 S: Q5 card "10 to 4, Sundays closed · arrives Thu 6 Nov 2025, 4:30 PM" · H: 7 s
+
+N089k · Thursday, 13 November 2025: arrival after closing hours rolls presentation to Friday 7 November under Article thirty-three, and five banking days skipping Sunday 9 November are Saturday the 8th, Monday the 10th, Tuesday the 11th, Wednesday the 12th, and Thursday the 13th.
+> 1 N: presented Fri 7 · Sat 8, (Sun ✗), Mon 10, Tue 11, Wed 12, Thu 13 boxed
+
+N089l · Six, no-options recall. Which I-C-C publication governs bank-to-bank reimbursements under a letter of credit, and how many banking days does the reimbursing bank have to process a claim?
+> 1 S: Q6 card "reimbursement rules? days to process a claim?" · H: 5 s
+
+N089m · U-R-R seven twenty-five, and a maximum of three banking days following the day of receipt.
+> 1 N: "URR 725 · 3 banking days"
 
 ## Close
 

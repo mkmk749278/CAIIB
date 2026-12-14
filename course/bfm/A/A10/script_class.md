@@ -65,6 +65,12 @@ N011 · Two: name every bank, and its job. Quick one. Who is the beneficiary?
 N012 · Mei, the one who gets paid under the L-C. Anand is the applicant. Chennai issues, Singapore confirms and negotiates.
 > 1 S: the relay; four figures "Anand (applicant) · Chennai bank (issuing) · Singapore bank (confirming, negotiating) · Mei (beneficiary)" · 2 B: tick box 2
 
+N012a · One more bank role shows up often in cases: an advising bank, usually the exporter's own bank, which only passes the L-C to the beneficiary and checks its apparent authenticity, with no obligation to pay.
+> 1 N: fourth bank on the case diagram "advising bank: passes the L-C, checks it looks genuine · no duty to pay"
+
+N012b · A December 2025 case built a multi-statement question around these exact roles. The favourite traps: calling the overseas exporter the applicant, or saying the advising bank guarantees payment.
+> 1 S: badge "Dec 2025: roles case" · trap card "exporter = applicant ✗ · advising bank guarantees ✗"
+
 N013 · Three: how is it paid? By negotiation. Singapore buys her documents and pays her early.
 > 1 B: tick box 3 "negotiation, Singapore" [A08-F7]
 
@@ -91,6 +97,15 @@ N016 · Yes, the twelfth is before the fourteenth. Two, count carefully. Was her
 
 N017 · Twelve plus twenty-one is thirty-three. May has thirty-one days, so that's the second of June. Expiry is later, so the thirty-first is fine.
 > 1 S: strip 12 May → 2 Jun circled; 31 May ticked [A09-F4]
+
+N017a · Notice how the two presentation ceilings work together: documents must arrive within twenty-one calendar days of shipment, and on or before the L-C expiry date, whichever comes earlier.
+> 1 N: two ceilings "21 days from shipment" | "expiry" → "whichever is earlier"
+
+N017b · Say Mei ships on 1 June under an L-C expiring on 15 June. Twenty-one days would reach 22 June, yet presenting on 18 June is still rejected: the L-C already died on 15 June.
+> 1 S: timeline 1 Jun ship · 15 Jun expiry ✗ · 18 Jun present · 22 Jun (21 days)
+
+N017c · That exact expiry rejection came up as a full case in June 2026. Don't mix up twenty-one calendar days for presenting with five banking days for examining. And under U-C-P six hundred, an ordinary closure moves expiry to the next banking day; force majeure gives no extension at all.
+> 1 S: badge "Jun 2026: rejected for expiry" · card "21 calendar to present · 5 banking to check · closure → next banking day · force majeure → none"
 
 N018 · And Chennai got them on the third, after the second. Stale? No. She presented in time to the nominated bank. That's what counts.
 > 1 N: "presented to the nominated bank 31 May ✓ · reached the issuing bank later: not stale" [F18, A09-F4]
@@ -184,6 +199,48 @@ N039 · No. Two, who holds the pen? Who decides whether to accept a waiver: Anan
 N040 · His bank. The split to keep: the bank decides on paper, the buyer argues on goods.
 > 1 N: "the issuing bank ✓" · 2 S: the case card; finished parts dim to grey
 
+N040a · L-C case studies have come up in almost every cycle since December 2023, often five questions for five marks. December 2026 added a twist: two separate shipments under one L-C. Let's work one.
+> 1 S: badge "L-C case: almost every cycle since Dec 2023 · Dec 2026: two shipments"
+
+N040b · First, your side of the counter. You sit at the trade desk of South Bank in Pune, the issuing bank. You honour complying documents and refuse discrepant ones within five banking days.
+> 1 S: title "Branch case · South Bank Pune, issuing bank"
+
+N040c · Your branch opened an irrevocable L-C under U-C-P six hundred for one hundred and twenty thousand dollars, C-I-F Nhava Sheva, partial shipments allowed, insurance at one hundred and ten per cent of invoice value. Latest shipment: Thursday, 20 August. Expiry: Friday, 4 September.
+> 1 S: case card "USD 120,000 · CIF Nhava Sheva · partials allowed · insurance 110 % · ship by Thu 20 Aug · expiry Fri 4 Sep"
+
+N040d · Shipment one goes on board on Tuesday, 4 August, for fifty thousand dollars, with an insurance policy dated 3 August for fifty-six thousand dollars. Documents reach the nominated bank on Monday, 24 August, and your Pune desk on Wednesday, 26 August.
+> 1 N: shipment 1 row "on board Tue 4 Aug · USD 50,000 · policy 3 Aug USD 56,000 · nominated bank Mon 24 Aug"
+
+N040e · Step one: two figures. The minimum insurance on shipment one, and the L-C balance left for shipment two.
+> 1 S: "Step 1: minimum cover? balance left?" · H: 6 s
+
+N040f · Fifty thousand, times, one point one, equals: fifty-five thousand dollars minimum, so the fifty-six thousand policy, dated before shipment, passes. Then one hundred and twenty thousand, minus, fifty thousand, equals: seventy thousand dollars left for shipment two.
+> 1 N: keys "50000 × 1.1 = 55,000 ✓" · "120000 − 50000 = 70,000"
+
+N040g · Step two: shipment one's dates. Shipped 4 August, presented to the nominated bank on 24 August. Honour or refuse?
+> 1 S: "Step 2: shipment 1, honour or refuse?" · H: 5 s
+
+N040h · Honour the fifty thousand. Four plus twenty-one is 25 August, so 24 August beats both the twenty-one days and the 4 September expiry. And presentation to the nominated bank counts.
+> 1 N: "4 + 21 = 25 Aug · 24 Aug ✓ · honour USD 50,000"
+
+N040i · Shipment two goes on board on Wednesday, 19 August, for the remaining seventy thousand dollars, insured for seventy-seven thousand, policy dated 18 August. The exporter presents directly at your Pune desk on Monday, 7 September.
+> 1 N: shipment 2 row "on board Wed 19 Aug · USD 70,000 · policy 18 Aug USD 77,000 · presented Mon 7 Sep"
+
+N040j · Step three: nineteen plus twenty-one reaches 9 September, so 7 September is inside the twenty-one days. Honour or refuse shipment two?
+> 1 S: "Step 3: 19 + 21 = 9 Sep · honour or refuse?" · H: 6 s
+
+N040k · Refuse. Seven September is within twenty-one days of shipment, but the L-C expired on Friday, 4 September. Presentation must beat whichever ceiling comes first.
+> 1 N: expiry 4 Sep ✗ stamped "refuse"
+
+N040l · Step four: your bank is closed on Saturday and Sunday. By what date must your desk send its single refusal notice?
+> 1 S: "Step 4: last day for the refusal notice?" · H: 6 s
+
+N040m · Monday, 14 September. Five banking days following Monday the seventh: Tuesday 8, Wednesday 9, Thursday 10, Friday 11, Monday 14. State the late presentation in that one notice, or your branch is precluded from refusing.
+> 1 N: days Tue 8, Wed 9, Thu 10, Fri 11, (Sat, Sun ✗), Mon 14 Sep boxed
+
+N040n · So in a two-shipment case, judge each shipment on its own documents, its own twenty-one-day clock, and the shared expiry. A clean first shipment never rescues a late second one.
+> 1 N: card "each shipment: own documents · own 21 days · shared expiry"
+
 ## Chapter 3 · Two variants
 
 N041 · Now we change the facts. Complying documents: must the issuing bank honour?
@@ -228,6 +285,9 @@ N053 · Many mix this with U-C-P. U-C-P six hundred gives a hard five banking da
 N053a · One more I-S-P difference. If the bank is closed on the standby's last day, the supplier gets thirty calendar days after it reopens, unless the standby says otherwise.
 > 1 N: "ISP98 3.14: closed on last day → +30 calendar days after reopening · UCP: Art. 29 / 36" [F11]
 
+N053b · The trap here: options blend the two books. They give a standby only the next banking day on closure, or a hard seven-day window. Under I-S-P ninety-eight, three business days is always timely, beyond seven always late, and closure on the last day gives thirty calendar days after reopening.
+> 1 S: trap card "standby: next banking day ✗ · hard 7 days ✗ → ISP98: 3 timely · 7+ late · closure: 30 days"
+
 N054 · Changed facts, fresh answers. One. Transferable L-C: how many times?
 > 1 S: card "transferred how many times?" · H: 3 s
 
@@ -248,8 +308,44 @@ N058 · Quick mix. One. A confirming bank negotiated complying documents and pai
 N059 · No. Without recourse. Two. Refusal notice sent on day three. On day four, a second discrepancy turns up. Can it be added?
 > 1 N: "no ✓" · H: 8 s
 
-N060 · No. One notice, every discrepancy. Now put the map together yourself. First node: the case checklist.
-> 1 N: "no ✓" · 2 M: branch "Trade documents", new nodes "case checklist · stop payment · waiver and loss · variants" empty · H: 4 s
+N060 · No. One notice, every discrepancy.
+> 1 N: "no ✓" · H: 4 s
+
+N060a · Before we draw the map, five past-exam questions, fresh scenarios, mixed formats.
+> 1 S: title "Past-exam round · 5 questions"
+
+N060b · Question one, statement check. An Ahmedabad importer opens an L-C through its bank in favour of a German machinery exporter, routed through a Frankfurt bank that only forwards the credit. Statement one: the Ahmedabad bank is the issuing bank. Statement two: the German exporter is the applicant. Statement three: the Frankfurt bank is the advising bank with no obligation to pay. Which statements are correct?
+> 1 S: Q1 card three statements: Ahmedabad bank · German exporter · Frankfurt bank · H: 6 s
+
+N060c · Statements one and three. The German exporter is the beneficiary, not the applicant, and an advising bank only verifies apparent authenticity.
+> 1 N: ✓ 1, ✗ 2, ✓ 3
+
+N060d · Question two, no options, the exact date. Goods are shipped on board on 10 October under an L-C expiring on 28 October. What is the last calendar date to present complying documents?
+> 1 S: Q2 card "shipped 10 Oct · expiry 28 Oct" · H: 6 s
+
+N060e · 28 October. Ten plus twenty-one reaches 31 October, but the expiry comes first.
+> 1 N: "10 + 21 = 31 Oct · expiry 28 Oct first"
+
+N060f · Question three, no options, the exact figure. A C-I-F L-C asks for insurance at one hundred and ten per cent, and the invoice is for ninety thousand dollars. Minimum cover?
+> 1 S: Q3 card "CIF · 110 % · invoice USD 90,000" · keys "90000 × 1.1 =" · H: 5 s
+
+N060g · Ninety-nine thousand dollars. Ninety thousand, times, one point one, equals.
+> 1 N: "USD 99,000"
+
+N060h · Question four, short case. Discrepant documents reach the issuing bank on Tuesday, 3 November, and the bank shuts only on Saturday and Sunday. The bank writes to the applicant for a waiver on Thursday, 5 November, and hears nothing back. By what date must the bank send its refusal notice?
+> 1 S: Q4 card "arrive Tue 3 Nov · waiver asked Thu 5 Nov · Sat/Sun closed" · H: 6 s
+
+N060i · Tuesday, 10 November. Asking for a waiver never pauses the five banking days: Wednesday 4, Thursday 5, Friday 6, Monday 9, Tuesday 10.
+> 1 N: Wed 4, Thu 5, Fri 6, Mon 9, Tue 10 Nov boxed · "waiver: clock keeps running"
+
+N060j · Question five, standby twist. A standby under I-S-P ninety-eight expires on a Friday when the bank is closed, and the bank reopens on Monday, 12 October. If the standby says nothing else, how many calendar days after reopening does the beneficiary get to present?
+> 1 S: Q5 card "ISP98 standby · last day closed · reopens Mon 12 Oct" · H: 5 s
+
+N060k · Thirty calendar days after reopening. U-C-P six hundred gives the next banking day; I-S-P ninety-eight gives thirty calendar days.
+> 1 N: "UCP: next banking day · ISP98: 30 calendar days"
+
+N060l · Now put the map together yourself. First node: the case checklist.
+> 2 M: branch "Trade documents", new nodes "case checklist · stop payment · waiver and loss · variants" empty
 
 N061 · U-C-P, the banks, how paid, the dates, what's asked. Second node: stop payment.
 > 1 M: node "case checklist" fills · H: 4 s

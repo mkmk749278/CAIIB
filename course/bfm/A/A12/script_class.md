@@ -66,6 +66,12 @@ N008 · Keep your answer. We settle it in chapter three, with the rule and the n
 N009 · Banks use three words here. A sight bill is purchased. A usance bill is discounted. A bill under an L-C is negotiated.
 > 1 S: chapter title "1 · Discounting the bill" · 2 C: card "sight → purchased · usance → discounted · under LC → negotiated" [F1]
 
+N009a · In exam papers, a sight bill purchase is often shortened to E-D-B-P, Export Documentary Bills Purchased, and a usance bill discount to E-B-D, Export Bill Discounting.
+> 1 N: labels "sight bill bought = EDBP" · "usance bill discounted = EBD"
+
+N009b · Both give the exporter money now, before the overseas buyer pays. Five-mark cases on export bill rates and discounting have come up in June 2023, December 2023 and June 2025.
+> 1 S: badges "5-mark cases: Jun 2023 · Dec 2023 · Jun 2025"
+
 N010 · All three are the same idea. The bank pays her now, and collects from Hamburg later.
 > 1 S: the counter; rupees go to her now; an arrow to Hamburg marked "later"
 
@@ -92,6 +98,18 @@ N015a · Premium forty-three point seven five paise, taking it to eighty-five po
 
 N015b · Eighty-five rupees eighty paise. That's her bill buying rate.
 > 1 S: keys "85.9375 × 0.9984 = 85.8" · 2 B: box "bill buying ₹85.8000" [numericals Q1]
+
+N015c · Watch how the examiner frames these rate sums. You are usually given a two-way interbank quote, such as eighty-four seventy slash eighty-four eighty, and a percentage exchange margin.
+> 1 S: quote card "84.70 / 84.80 · margin %"
+
+N015d · Because the bank is buying dollars from the exporter, always pick the lower, buying side of the quote, and subtract the exchange margin rather than adding it.
+> 1 N: circle the lower side "bank buys → left side, minus margin"
+
+N015e · For a demand or sight bill there is no forward premium: spot buying minus the margin. For a usance bill, add the premium for the completed months first. Some papers loosely call that the ready rate plus premium.
+> 1 N: two rows "demand: spot buy − margin" | "usance: spot buy + premium (completed months) − margin"
+
+N015f · And if the question asks for it, round the rate to the nearest zero point zero zero two five.
+> 1 N: small tag "round to 0.0025 only if asked"
 
 N016 · Her rupee value? A hundred thousand times eighty-five rupees eighty paise.
 > 1 S: sum card "USD 100,000 × ₹85.80" · H: 8 s
@@ -131,6 +149,9 @@ N023a · Nobody knows when Hamburg will see the bill, so the bank assumes a date
 N024 · A bill due a fixed date after shipment needs no transit period. Its due date is already known.
 > 1 C: card "fixed due date (from shipment, from bill date) → NTP not applicable · due date never changed after discount" [F4]
 
+N024a · Under R-B-I directions, post-shipment credit on a usance bill cannot exceed three hundred and sixty-five days from the date of shipment, including the normal transit period and any grace period.
+> 1 N: tag "usance post-shipment ≤ 365 days from shipment, transit + grace in"
+
 N025 · Interest at seven point three per cent a year, illustrative, on eighty-five lakh eighty thousand, for eighty-five days. Work it out.
 > 1 S: sum card "₹85,80,000 × 7.3% × 85 ÷ 365 (illustrative)" · H: 10 s
 
@@ -157,6 +178,9 @@ N029 · What if Hamburg pays early? The bank refunds interest for the days it di
 
 N030 · Ten days early, on the eighty-five lakh eighty thousand the bank paid her: seventeen thousand one hundred sixty rupees back.
 > 1 C: card "early payment → refund interest for unexpired days · ± notional swap cost (the cost of shifting the bank's own dollar deal earlier, as for early delivery, A06)" [F8] · 2 N: "8580000 × 7.3 % × 10 ÷ 365 = 17160" [numericals early]
+
+N030a · Besides refunding interest for the unexpired days, on early realisation the bank also pays or recovers the notional swap cost, just as on early delivery of a forward contract.
+> 1 N: "early realisation: refund unexpired interest ± swap cost"
 
 N031 · Check the interest logic. One. Interest on a discounted bill is taken when?
 > 1 S: card "interest: when?" · H: 3 s
@@ -193,6 +217,9 @@ N038 · Older books gave a fixed day: thirty days after the transit period for s
 N038a · A holiday moved it to the next working day. In the exam, the case tells you the day.
 > 1 B: circle "the case gives the day"
 
+N038b · What if the buyer's country faces externalisation problems and cannot remit dollars? Under F-E-D-A-I rules, the bill is still crystallised as per the bank's policy, even if a local-currency payment advice has arrived.
+> 1 N: tag "externalisation problem → still crystallised per policy (FEDAI 2.1(b)(v))"
+
 N039 · Her bank's policy: thirty days after the due date. Twenty-fifth of May plus thirty. Which date?
 > 1 S: calendar strip; pin "crystallisation?" · H: 6 s
 
@@ -204,6 +231,12 @@ N041 · Bill buying again? No. The dollars never came, and she owes them. So the
 
 N042 · The T-T selling rate on that day. Here, eighty-six rupees forty paise, illustrative. On her hundred thousand dollars, what's her rupee debt?
 > 1 C: card "crystallisation → TT selling rate (FEDAI 2.1(b)(iii)) · even if a forward was used at discount" [F10] · 2 S: sum card "USD 100,000 × ₹86.40" · H: 8 s
+
+N042a · Crystallisation cases came up in July 2024, and December 2025 asked the rate from a two-way spot quote and a selling margin.
+> 1 S: badges "crystallisation cases: Jul 2024 · Dec 2025 (two-way quote + margin)"
+
+N042b · The favourite trap is the side of the counter. On crystallisation day the bank sells dollars to the exporter, so pick the higher, selling side, and add the margin.
+> 1 N: circle the higher side "bank sells → right side, plus margin"
 
 N043 · Eighty-six lakh forty thousand rupees. The bank's advance was eighty-five lakh eighty thousand. That sixty thousand gap is her exchange loss, for now.
 > 1 S: keys "100000 × 86.4 = 8640000" · 2 B: box "rupee debt ₹86,40,000" · 3 N: "8640000 − 8580000 = 60000: exchange loss so far" [numericals Q4]
@@ -232,6 +265,9 @@ N049 · T-T buying. At eighty-five rupees ninety-five paise, illustrative: eight
 N049a · Remember that landing date: it's when her bill is realised. Count interest to it, even if the advice reaches the branch later.
 > 1 C: card "realised = the day the proceeds are credited in the bank's Nostro (value date) · not the day the advice reaches the branch" [F24] · 2 N: "advice on 16 Jul? interest still to 14 Jul" [numericals Q5a]
 
+N049b · Contrast this with a bill sent purely for collection, where the bank made no advance. Because nothing was paid up front, nothing is crystallised; the bank simply converts the proceeds at T-T buying, or the contract rate, only after the funds credit its Nostro account.
+> 1 N: contrast box "collection: no advance → nothing to crystallise · TT buying after Nostro credit"
+
 N050 · Her debt is now in rupees, so overdue interest at the same ten point nine five per cent runs on eighty-six lakh forty thousand. Twenty days from the twenty-fourth of June to the fourteenth of July: fifty-one thousand eight hundred forty rupees.
 > 1 S: keys "8640000 × 10.95 % = 946080 × 20 = 18921600 ÷ 365 = 51840" [numericals Q5]
 
@@ -247,6 +283,15 @@ N052 · One more case: the bill comes back dishonoured before crystallisation. T
 N052a · And her export entry in E-D-P-M-S stays open till Hamburg pays. Paying the bank isn't the same as the export being paid for.
 > 1 N: "EDF / EDPMS stays open till realised" [F17]
 
+N052b · E-D-P-M-S stands for Export Data Processing and Monitoring System. Under R-B-I rules, an exporter may extinguish an overdue rupee post-shipment advance from her own rupee resources to stop interest, yet the E-D-P-M-S entry stays open until actual foreign-exchange proceeds are realised.
+> 1 N: "EDPMS = Export Data Processing and Monitoring System" · "rupee payoff stops interest · entry stays open"
+
+N052c · One more branch situation from December 2025: export proceeds arrive after the same customer has defaulted on a performance guarantee the bank issued.
+> 1 S: badge "Dec 2025" · card "proceeds arrive · guarantee invoked"
+
+N052d · The proceeds first realise her export bill, so its E-D-P-M-S entry can close. What she owes the bank on the invoked guarantee, the bank can then recover from those funds under its right of set-off, and it credits her the balance.
+> 1 N: arrows "proceeds → realise bill (EDPMS closes) → set-off guarantee dues → balance to exporter"
+
 N053 · Unpaid bills, tested. One. Crystallisation uses which rate?
 > 1 S: card "crystallisation rate?" · H: 3 s
 
@@ -255,6 +300,45 @@ N053a · T-T selling. Two, the money turns up late. After crystallisation, the d
 
 N053b · T-T buying. It flows with the money: unpaid, the bank sells; money in, the bank buys.
 > 1 N: "TT buying ✓" · 2 S: the counter; chapter-three parts dim to grey
+
+N053c · Now a full branch case in today's style, where you derive every middle number yourself.
+> 1 S: title "Branch case · usance bill to crystallisation"
+
+N053d · A Pune engineering exporter hands South Bank's Pune branch a sixty-day after-sight bill for two hundred thousand US dollars on the first of April, not under an L-C and with no forward cover.
+> 1 S: case card "$200,000 · 60 days after sight · not under LC · no cover · 1 Apr"
+
+N053e · Interbank spot is eighty-four point seven zero slash eighty-four point eight zero. Two-month forward premium is thirty paise, or zero point three zero. Bank exchange margin is zero point two zero per cent for buying, and zero point two five per cent for selling.
+> 1 N: "spot 84.70 / 84.80 · premium 0.30 · margin buy 0.20 % · sell 0.25 %"
+
+N053f · Post-shipment interest is seven point three per cent a year on a three-sixty-five-day year, normal transit period is twenty-five days, and overdue interest is ten point nine five per cent.
+> 1 N: "interest 7.3 % · NTP 25 days · overdue 10.95 % · 365-day year"
+
+N053g · Step one: the bill buying rate and the rupee value. Side of the counter: the bank receives dollars, so it buys. Eighty-four point seven zero, plus the thirty paise premium, is eighty-five. Less zero point two per cent: eighty-five, times zero point nine nine eight, equals. Then times two hundred thousand.
+> 1 S: "Step 1: buying rate? rupees?" · keys "85 × 0.998 = · × 200000 =" · H: 10 s
+
+N053h · Eighty-four point eight three, exactly. Rupee value: one crore sixty-nine lakh sixty-six thousand.
+> 1 N: "84.83 · ₹1,69,66,000" boxed
+
+N053i · Step two: find the upfront interest and net credit. Sixty days after sight plus twenty-five days normal transit period is eighty-five days. One crore sixty-nine lakh sixty-six thousand, times seven point three, percent, times eighty-five, divided by three sixty-five, equals. Subtract it from the rupee value.
+> 1 S: "Step 2: 60 + 25 = 85 days · interest? net?" · keys "16966000 × 7.3 % × 85 ÷ 365 =" · H: 10 s
+
+N053j · Interest: two lakh eighty-eight thousand four hundred and twenty-two rupees. Net credit: one crore sixty-six lakh seventy-seven thousand five hundred and seventy-eight.
+> 1 N: "interest ₹2,88,422 · net ₹1,66,77,578"
+
+N053k · Now the bill goes unpaid on its notional due date. Under bank policy, you crystallise it thirty days later, when interbank spot is eighty-five point nine zero slash eighty-six point zero zero.
+> 1 N: calendar "due date unpaid → +30 days crystallise · spot 85.90 / 86.00"
+
+N053l · Step three: derive the crystallisation rate and her rupee debt. The counter again: dollars never came, so the bank sells dollars to her. Selling side, eighty-six, plus zero point two five per cent: eighty-six, times one point zero zero two five, equals. Then times two hundred thousand.
+> 1 S: "Step 3: crystallisation rate? debt?" · keys "86 × 1.0025 = · × 200000 =" · H: 10 s
+
+N053m · T-T selling, eighty-six point two one five. Her crystallised rupee debt: one crore seventy-two lakh forty-three thousand.
+> 1 N: "86.215 · ₹1,72,43,000" boxed
+
+N053n · Step four: find her exchange loss and the thirty-day overdue interest payable on crystallisation day. Subtract the original advance from the crystallised debt, and run ten point nine five per cent for thirty days on the original advance of one crore sixty-nine lakh sixty-six thousand. One crore sixty-nine lakh sixty-six thousand, times ten point nine five, percent, times thirty, divided by three sixty-five, equals.
+> 1 S: "Step 4: exchange loss? overdue interest?" · keys "16966000 × 10.95 % × 30 ÷ 365 =" · H: 10 s
+
+N053o · Exchange loss: two lakh seventy-seven thousand. Overdue interest: one lakh fifty-two thousand six hundred and ninety-four. Total dues on crystallisation day: one crore seventy-three lakh ninety-five thousand six hundred and ninety-four rupees.
+> 1 N: "loss ₹2,77,000 · interest ₹1,52,694 · total ₹1,73,95,694"
 
 ## Chapter 4 · The packing-credit statements
 
@@ -290,6 +374,39 @@ N063a · Three sixty. Two, the dollar loan that never shipped. A P-C-F-C where e
 
 N064 · T-T selling, as she must buy dollars. And in case questions, read every word of a statement.
 > 1 N: "TT selling ✓ [A11b F22]" · 2 S: chapter-four parts dim to grey
+
+N064a · Before our closing map, five past-exam questions with fresh numbers, mixed forms.
+> 1 S: title "Past-exam round · 5 questions"
+
+N064b · Question one, no options: a demand export bill for fifty thousand US dollars arrives when interbank spot is eighty-three point four zero slash eighty-three point five zero and bank buying margin is zero point one zero per cent. Type the buying rate rounded to the nearest zero point zero zero two five.
+> 1 S: Q1 card "demand bill $50,000 · 83.40 / 83.50 · margin 0.10 % · round 0.0025" · H: 10 s
+
+N064c · Eighty-three point three one seven five. A demand bill adds no forward premium; spot buying eighty-three point four zero less zero point one zero per cent gives eighty-three point three one six six, which rounds to eighty-three point three one seven five.
+> 1 N: "83.40 × 0.999 = 83.3166 → 83.3175"
+
+N064d · Question two, no options: a negotiated export bill for eighty thousand US dollars remains unpaid and is crystallised when spot is eighty-four point nine zero slash eighty-five point zero zero and selling margin is zero point two five per cent. Type the crystallised rupee amount.
+> 1 S: Q2 card "$80,000 crystallised · 84.90 / 85.00 · sell margin 0.25 %" · H: 10 s
+
+N064e · Sixty-eight lakh seventeen thousand rupees. Crystallisation uses T-T selling, so take eighty-five point zero zero plus zero point two five per cent to get eighty-five point two one two five, times eighty thousand.
+> 1 N: "85 × 1.0025 = 85.2125 · × 80,000 = ₹68,17,000"
+
+N064f · Question three, statements one, two, and three. Statement one: export bill discounting gives the exporter immediate liquidity before the buyer pays. Statement two: a fixed-date usance bill requires adding twenty-five days of normal transit period. Statement three: paying off an overdue rupee export advance from the exporter's own rupee funds closes the E-D-P-M-S entry. Which statements are correct?
+> 1 S: Q3 card three statements · H: 8 s
+
+N064g · Only statement one. Fixed-date bills need no transit period, and extinguishing a rupee advance from rupee resources still leaves E-D-P-M-S open until export proceeds are realised.
+> 1 N: ✓ 1, ✗ 2, ✗ 3
+
+N064h · Question four, pick the one that is NOT true about crystallisation. A: each bank sets its own published crystallisation policy. B: crystallisation converts the foreign-currency debt at T-T selling. C: bills sent purely for collection are crystallised on the thirtieth day if unpaid. D: proceeds arriving after crystallisation are converted at T-T buying.
+> 1 S: Q4 card A–D on crystallisation · H: 8 s
+
+N064i · C. Collection bills involve no bank advance, so nothing is crystallised.
+> 1 N: C ✗ "collection: nothing advanced"
+
+N064j · Question five, rate sum: a ninety-day export bill is presented when spot is eighty-two point six zero slash eighty-two point seven zero, three-month forward premium is forty paise, and exchange margin is zero point one five per cent. Find the buying rate rounded to the nearest zero point zero zero two five.
+> 1 S: Q5 card "90-day bill · 82.60 / 82.70 · premium 0.40 · margin 0.15 %" · H: 10 s
+
+N064k · Eighty-two point eight seven five zero. Spot buying eighty-two point six zero plus zero point four zero is eighty-three point zero zero; less zero point one five per cent gives eighty-two point eight seven five five, rounding to eighty-two point eight seven five zero.
+> 1 N: "83.00 × 0.9985 = 82.8755 → 82.8750"
 
 ## Close
 
