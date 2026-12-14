@@ -1,0 +1,150 @@
+<title>B04 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>B04 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>Say: "Basel" as "BAH-zel"; "B-C-B-S"; "B-I-S"; "C-R-A-R"; "VaR" as "V-A-R" or "value at risk"; "F-I-R-B" and "A-I-R-B"; "P-D", "L-G-D", "E-A-D"; "B-I-A", "T-S-A", "A-M-A"; "R-C-A-P"; "C-E-T-1"; "W-O-S"; "N-O-F-H-C".</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/bfm/B/B04/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Warm-up + Chapter 1 · Why regulate banks, and the Basel Committee + Chapter 2 · Basel I and the 1996 Market Risk Amendment (N001–N057)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N057", "text": "Good to see you here today. Put the calculator aside for a minute; today we trace the rules that keep banks standing. First, last class's two sums. The SD of eight, ten and twelve. What did you get? About one point six three. The mean is ten. Deviations minus two, zero, plus two. Squares four, zero, four, total eight. Divide by three, two point six seven. Root, one point six three. Second. Half a percent a day, over two hundred and fifty days. Yearly volatility? About seven point nine percent. Two hundred and fifty, root, fifteen point eight one. Times point five. Root first, then multiply. And remember the Swiss town question? Today it gets its answer. This story matters for marks. Basel questions came up in nearly every recent exam cycle, about thirty times in all. Picture a morning huddle in a Chennai branch. Raghav, the branch manager, looks at a new corporate loan sanction. He asks: why does a German bank failing in nineteen seventy-four still decide our capital today? Are Basel rules Indian law? Keep your answer. By the end of this class, you'll trace every Basel milestone and know exactly who it binds in India. So, why regulate banks at all? And who writes the Basel rules? When a textile shop fails, its owners lose money. When a bank fails, who else gets hurt immediately? Ordinary depositors, and other banks linked to it. One bank failing can trigger contagion across the entire system. That is why the primary objective of banking supervision is promoting the safety and soundness of banks and the banking system. Again: safety and soundness of banks and the banking system. Everything else comes second. In the nineteen seventies, banking deregulated and went global. New products grew fast, so flat controls gave way to risk-based regulation. Then came nineteen seventy-four. Bankhaus Herstatt in West Germany collapsed, shaking international currency and banking markets. At the end of nineteen seventy-four, the central bank Governors of the G-ten, ten leading economies, founded the Basel Committee on Banking Supervision. Today the Committee has grown well beyond the founding G-10, to forty-five members, central banks and banking supervisors, from twenty-eight jurisdictions, including India through RBI since two thousand and nine. That broader membership matters because emerging banking systems like India now sit inside the rule-making room rather than merely copying G-10 rules. First named the Committee on Banking Regulations and Supervisory Practices, it met in February nineteen seventy-five. Its permanent Secretariat sits at the Bank for International Settlements in Basel, Switzerland, reporting to Governors and Heads of Supervision. The Bank for International Settlements itself was established in nineteen thirty, making it the world's oldest international financial institution. The headquarters of the BIS in Basel, Switzerland came up repeatedly in past exams in July twenty twenty-four. Watch the distractor trap: options often plant Geneva or Zurich next to Basel, or mix up the BIS founding year nineteen thirty with the Basel Committee's nineteen seventy-four founding year. Inside it, permanent Groups run ongoing work, while Task Forces handle specific jobs for a limited time. Back to Raghav's question. Are Basel standards binding international law? True or false? False. The Basel Committee has no formal supranational authority, and its decisions do not have legal force. Basel rules bind an Indian bank only when RBI adopts them into Indian directions. And RBI can set stricter numbers. Two early foundations matter. First, the nineteen seventy-five Concordat, revised in May nineteen eighty-three. The Concordat splits supervision of foreign branches and subsidiaries between home and host regulators, so no bank escapes oversight. Second, the Core Principles for Effective Banking Supervision. Twenty-five principles in nineteen ninety-seven, expanded to twenty-nine in twenty-twelve, revised April twenty twenty-four. Within those twenty-nine Core Principles, Principle thirteen specifically governs home-host relationships for cross-border banks, while Principle three covers cooperation and collaboration among supervisors. For example, when an Indian bank runs a London branch, Principle thirteen ensures RBI and the UK regulator share supervisory information and crisis plans. Three quick ones on the Committee. One. Which nineteen seventy-four bank failure led to the Basel Committee? Bankhaus Herstatt in West Germany. Two: how many Core Principles are there after the April twenty twenty-four revision? Twenty-nine. Three, and this one catches people. A Basel standard is published in Switzerland. Must an Indian bank follow it the next morning? No. Basel Committee decisions have no legal force until RBI adopts them locally. So hold this: Basel sets minimum standards with no legal force; RBI makes them binding in India. Now the first accord. But before it, who shares supervision under the Concordat? Home and host supervisors. Good. Now move forward to July nineteen eighty-eight. After the Latin American debt crisis eroded capital, Basel one set a floor for end-ninety-two. Basel one focused on credit risk, requiring at least eight per cent capital to risk-weighted assets. That ratio, eligible capital divided by total risk-weighted assets, times one hundred, is called CRAR. It is also known as the Cooke Ratio, after Peter Cooke, who chaired the Basel Committee when Basel one was agreed. If a bank holds ninety crore of eligible capital against one thousand crore of risk-weighted assets, its CRAR or Cooke Ratio is ninety divided by one thousand times one hundred, which equals nine per cent. Tier one core capital. Equity and published reserves. Had to be at least four per cent, half the total. Tier two could not exceed Tier one, and subordinated term debt was capped at fifty per cent of Tier one. How did Basel I weight assets? Only five buckets: zero, ten, twenty, fifty, and one hundred per cent. Cash and OECD governments sat at zero. OECD is the club of rich countries. Their banks sat at twenty. Home mortgages at fifty. Every private corporate sat at one hundred. Spot the weakness. A rock-solid triple-A company and a shaky borrower both carried the exact same one hundred per cent weight. That encouraged riskier, higher-yield loans inside one bucket. And Basel one ignored operational risk. Then in January nineteen ninety-six came the Market Risk Amendment, effective end of nineteen ninety-seven. It added capital charges for market risk across forex, traded debt, equities, commodities, and options. For the first time, banks could use internal VAR models under four rules. Write this down. Daily calculation. Ninety-nine per cent one-tailed confidence. Ten trading days holding period. And at least one year of historical data. Daily capital was the higher of yesterday's VAR, or sixty-day average VAR times a multiplier of at least three. Weak back-testing added a plus factor of zero to one, up to four. Let us work one sum. Previous VAR is twenty-four crore; sixty-day average is nine crore; multiplier three point two. Press nine times three point two. Twenty-eight point eight zero crore. Compare with twenty-four crore. Take the higher number: twenty-eight point eight zero crore. One trap here. Was ordinary subordinated debt Tier three? Right or wrong? Wrong. Ordinary subordinated debt was Tier two. Tier three was short-term subordinated debt, minimum two-year maturity, lock-in clause, for market risk only. Basel three later abolished Tier three completely. Today it appears only as history. Three questions on the first accord and its amendment. One. How many risk-weight buckets did Basel one use? Five: zero, ten, twenty, fifty, and one hundred per cent. Two: what confidence level and holding period did the ninety-six VAR rule set? Ninety-nine per cent one-tailed, and ten trading days. Three: could Tier three capital ever cover credit risk? Never. Tier three was strictly for market risk only, and Basel three abolished it. So Basel one priced credit in five buckets, and nineteen ninety-six added market risk, VAR models and Tier three."}]}, {"file": "part_2.mp3", "section": "Chapter 3 · Basel II: three pillars and the approach menu + Chapter 4 · Basel III motives and scope in India + Close (N058–N099i)", "turns": [{"speaker": "Teacher", "first": "N058", "last": "N099i", "text": "Now Basel two. But which major risk did both Basel one and the ninety-six amendment leave out? Operational risk. In June two thousand four, compiled June two thousand six, Basel two added it. Picture a roof labelled safe bank held up by three pillars. One pillar alone is not enough. Pillar one: minimum capital requirements for credit, market, and now operational risk. Pillar two: supervisory review. Pillar three: market discipline through disclosure. Next class covers Pillars two and three. Today, master Pillar one's approach menu. For credit risk, Basel two offered the Standardised Approach with external ratings, and Internal Ratings-Based, or IRB. Inside IRB sit four inputs. PD, the probability of default, the chance the borrower fails. LGD, loss given default, the share lost if he does. EAD, exposure at default, how much is owed then. And M, effective maturity. Who estimates which? Does Foundation IRB let banks estimate both PD and LGD? True or false? False. Under Foundation IRB, the bank estimates PD only. The supervisor supplies LGD, EAD, and M. Under Advanced IRB, the bank estimates all four: PD, LGD, EAD, and M. One word separates them: Foundation means PD only. The split of IRB risk parameters between Foundation and Advanced IRB came up in past exams in December twenty twenty-six. Watch the classic distractor: options often claim a bank estimates both PD and LGD under Foundation IRB. Reject it immediately because Foundation means PD only. For operational risk, Basel two offered three rungs: Basic Indicator Approach, Standardised Approach across eight business lines, and Advanced Measurement Approaches. And remember from the first class: Basel's operational-risk definition includes legal risk, and leaves out strategic and reputational risk. That came up in July and December twenty twenty-four. Watch the June two thousand six data-history rules. For IRB, PD needs at least five years of data. Corporate, sovereign, and bank LGD and EAD need seven years. Retail needs five. AMA needs five years, or three on initial transition. Three questions on Basel two. One. Under Foundation IRB for corporate loans, which single parameter does the bank supply itself? Probability of default, PD only. Two: how many business lines does the operational risk Standardised Approach divide a bank into? Eight business lines. Three: what is the minimum historical data period for corporate LGD under Advanced IRB? Seven years. Five years is for PD and retail exposures. So Basel two built three pillars, added operational risk, and Foundation IRB means PD only. Now Basel three. Did it throw away the three pillars? No. It's a common belief that Basel three replaced the three pillars. It didn't. It revised, strengthened and extended them. Why was Basel three needed? The two thousand seven to nine global crisis exposed thin capital quality, excessive leverage, and weak liquidity buffers. So Basel three put Common Equity Tier one at the core, abolished Tier three, and added capital buffers, leverage, liquidity ratios, and extra capital for systemically important banks. Basel two, with banks using their own models across many countries, called for an even greater degree of cooperation between home and host supervisors. The Basel Committee said this in two thousand three, and Basel three kept and widened it. This came up in December twenty twenty-three. The Committee's own text ties it to Basel two. Some answer keys gave Basel three, which carried the same idea forward. If only one of them is in the options, pick it. In December twenty seventeen, Basel finalised post-crisis reforms to cut excessive RWA variability, adding a seventy-two point five per cent output floor. Since twenty twelve, RCAP, Basel's review of how each country adopts the rules, peer-reviews countries for timely, consistent adoption. Now India. As at thirty-first December twenty twenty-six, RBI's twenty twenty-five Capital Adequacy Directions govern banks. Historically, RBI began implementing Basel three in India from the first of April, twenty thirteen in phases, building up to today's full framework. Watch the date trap: twenty ten is when the Basel Committee published Basel three globally, whereas the first of April, twenty thirteen is when Basel three implementation started in India. Who do these commercial-bank directions cover? Scheduled commercial banks, excluding small finance banks, local area banks, payments banks, and regional rural banks. Every covered bank must hold at least nine per cent Pillar one CRAR. Stricter than Basel's eight. Using the Standardised Approach for credit risk. Capital adequacy applies at two levels: Solo, meaning the standalone bank, and Consolidated, meaning the Group. Overseas branches sit in both. Here is the classic Indian scope trap. Are a bank's insurance and non-financial subsidiaries consolidated into its Group CRAR? No. Banking and financial subsidiaries are fully consolidated. Insurance and non-financial subsidiaries are excluded, and non-financial subsidiary equity is deducted from CET-1. Three quick Indian rules to keep handy. A foreign bank Wholly Owned Subsidiary must hold ten per cent CRAR for its first three years. Group-level rules also cover a non-operative financial holding company, NOFHC. And a foreign bank's NBFCs in India are consolidated line by line under the accounting standard A-S twenty-one. Finally, note what is issued and coming on first April twenty twenty-seven: revised credit, market, leverage-ratio, and Pillar three directions. Three questions on India's scope. One. What is India's minimum Pillar one CRAR, leaving out buffers? Nine per cent. Two: are a bank's overseas branches included in its Solo CRAR, its Consolidated CRAR, or both? Both. Three: how are equity investments in a non-financial subsidiary treated for capital adequacy in India? Excluded from consolidation and fully deducted from Solo and Consolidated CET-1 capital. So India's nine per cent rule runs Solo and Consolidated, and leaves out insurance and non-financial subsidiaries. Let us apply India's Basel three scope to a three-step branch case where you derive every intermediate figure. Suppose South Bank has Solo eligible capital of one thousand one hundred and twenty crore before deductions, including forty crore of equity in a non-financial subsidiary, a software company it owns. Its credit RWA is eight thousand crore, market risk RWA two thousand crore and operational risk RWA one thousand crore. Step one: find adjusted Solo eligible capital after the Indian scope deduction. Press one thousand one hundred and twenty minus forty. One thousand and eighty crore. A non-financial subsidiary is kept out of consolidation, and the bank's equity in it is deducted from Common Equity Tier one. Step two: find total RWA. Press eight thousand plus two thousand plus one thousand. Eleven thousand crore. All three risks must be in RWA before you divide; never divide capital by credit RWA alone. Step three: find Solo CRAR. Press one thousand and eighty divided by eleven thousand times one hundred. Nine point eight two per cent. That clears RBI's nine per cent minimum CRAR, but watch the buffers on top before calling it comfortable. Now mix it all up, the way the exam does. One. Which accord first allowed internal VAR models for market risk? The nineteen ninety-six Market Risk Amendment. Two: under Foundation IRB, who supplies LGD? The supervisor. Three: a foreign bank opens a Wholly Owned Subsidiary in India. Minimum CRAR for its first three years? Ten per cent, plus buffers. Now a six-question past-exam round in today's mixed formats, including no-options numericals. Question one: which risk did the nineteen ninety-six amendment add to Basel one? Market risk. And with it came banks' own VAR models for that risk. Question two, statement check: Statement one, the Bank for International Settlements was established in nineteen thirty. Statement two, Basel Committee standards become binding law in India the day they are published. Statement three, the Basel Committee's secretariat sits at the BIS in Basel. Which statements are correct? Only Statements one and three are correct. Basel Committee decisions have no legal force in India until RBI adopts them into Indian directions. Question three, no-options numerical: under the nineteen ninety-six Market Risk Amendment, previous day VAR is eighteen crore, sixty-day average VAR is five point five crore, and the multiplier is three point four. Type the daily market risk capital requirement in crore. Eighteen point seven zero crore. Press five point five times three point four to get eighteen point seven zero crore, then take the higher of eighteen crore and eighteen point seven zero crore. Question four: from which date did RBI begin Basel three in India, and in what manner? The first of April, twenty thirteen, in phases."}]}, {"file": "part_3.mp3", "section": "Close (N099j–N106)", "turns": [{"speaker": "Teacher", "first": "N099j", "last": "N106", "text": "Question five, no-options numerical: a bank holds four hundred and fifty crore of eligible capital, three thousand five hundred crore of credit RWA, and one thousand crore of market and operational RWA together. Type its CRAR in per cent. Ten per cent. Add three thousand five hundred and one thousand to get four thousand five hundred crore total RWA, then press four hundred and fifty divided by four thousand five hundred times one hundred. Question six: under Advanced IRB, which of PD, LGD, EAD and M does the bank estimate itself? All four. Under Foundation, only PD. Now the mind map. Three branches. Say each one out loud before I reveal it. Branch one: Basel timeline. Seventy-four Herstatt, eighty-eight credit, ninety-six market, two thousand four pillars, twenty-ten Basel three. Branch two: Basel pillars. Pillar one minimum capital, Pillar two supervisory review, Pillar three market discipline. Branch three: Basel scope in India. Commercial Banks, Solo and Consolidated, excluding insurance and non-financial subsidiaries. You can now explain bank regulation, trace every Basel accord, split FIRB and AIRB, and state India's scope. Homework for tonight. Redraw the five-date timeline from memory. And one VAR sum. Previous day twenty crore, sixty-day average six crore, multiplier three point five. Which number becomes the capital? Next class, one question awaits you. If a bank already holds nine per cent under Pillar one, can RBI still demand more capital? That is the Basel timeline, from seventy-four to today. Close the notebook, take a breath, and we'll pick up the pillars next class."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

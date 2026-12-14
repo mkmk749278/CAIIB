@@ -39,6 +39,20 @@ review with the IIBF-book check, fix until ADOPT, lock, then voice page. **Gemin
 lesson per turn; c2 Docs replace c1 (old ones moved to `<ID>/_c1/`), plus `<ID>_fix_report`. B04–B10 Gemini folders also sit in the Drive inbox, not
 pulled yet.
 
+
+## 2026-12-14: Module B joins the past-question pipeline (main session; Module B is now done in the main session)
+- B04–B10 Gemini drafts (2026-11-26, never reviewed) imported from Drive `_inbox/gemini/` into their folders; fact sheets
+  `research/bfm/facts/B3.1-B3.6-D2.1_B04.md` … `B5.1-B5.2_B10.md`.
+- B01–B03 `script.md` renamed `script_class.md` (batch tools read that name); old B01 / B11 voice pages replaced by
+  `voice_class.md` / `voice_page_class.html`.
+- Claude cleanup pass on all 20 scripts: template lines rewritten, homework chain B03 → B14b repaired (every warm-up now
+  answers the previous homework), illustrative names (South Bank / Coastal Bank / Godavari Bank; Priya, Rohan, Farhan;
+  no Kaveri / Deccan / Narmada), digits and symbols spoken as words (`tools/voice/spell_numbers.py`), review tails after
+  the goodbye in B11b–B14b folded into their chapters or dropped, goodbyes varied.
+- Gemini past-question batches pushed: pqB1 (B01 B02 B03 B04 B04b), pqB2 (B05 B06 B07 B07b B08), pqB3 (B09 B09b B10
+  B11 B11b), pqB4 (B12 B13 B13b B14 B14b). Then per batch: apply, cues, one full content review (B02–B14b never had a
+  full review), fix, lock, voice pages into the combined artifact.
+
 ## Changes wanted in shared files (for the Module A session to apply)
 - `research/bfm/coverage.csv` row C7.3 (Module C row) still names B11; the credit-derivatives comparison is taught in B11b.
   D4.2 names B13;B14 (B14b also touches it). Module A/C/D sessions please update.
@@ -67,3 +81,17 @@ pulled yet.
 - (none for the owner yet)
 
 - 2026-12-14 (from the Module D past-question pass, review_pastq9 M5): D01b now teaches the SLS negative-mismatch caps (5 / 10 / 15 / 20 % of cumulative outflows). The Module B liquidity lesson should recall them, not re-teach them as new.
+
+- **pqB1 LOCKED 2026-12-14 (B01 B02 B03 B04 B04b):** Gemini past-question pass (all PASS 9/9) curated by Claude
+  (other-lesson topics and unsupported cycles dropped; ÷0.09 conversion replaced by ×12.5; "Basel three" home-host
+  claim corrected to Basel two), cues written, `course/bfm/_batches/review_pastqB1.md` 1 H / 10 M / 20 L fixed (the
+  High: Herstatt risk in currency deals is cured by P-v-P, D-v-P is for securities). 22 Altman rows remapped B03 → B10
+  in `bank_mapped.csv`; coverage B3.11, B3.12, D2.3, D2.4 → B04b. Module B voice files: bare section headings and a
+  glued draft line fixed (B09b, B11b–B14b); `voice_lint.py --fresh course/bfm/B` 0 failing.
+- **pqB2–pqB4 APPLIED, NOT LOCKED (2026-12-14, session closed mid-review; PR #214, branch `claude/module-b-1797260192`).**
+  All 20 B scripts have the past-question pass applied (Gemini edits curated, cues written, template_lines clean, voices
+  rebuilt, `voice_lint.py --fresh course/bfm/B` 0 failing). pqB2 and pqB3 reviews written
+  (`_batches/review_pastqB2.md` 9 H / 23 M / 22 L; `review_pastqB3.md` 3 H / 19 M / 23 L): fix them. pqB4 (B12–B14b): curated (÷0.09 → ×12.5 in B12,
+  unsupported cycles cut, B13 N033a ALCO without credit risk, B14 LCR disclosed annually, covered bonds dropped, old
+  short rounds deleted in B14 / B14b so one seven-question round each), review not yet written: run it. Prompt:
+  `course/bfm/_batches/review_prompt_pastqB.md`; helpers `tools/gemini/pq_helpers/`.

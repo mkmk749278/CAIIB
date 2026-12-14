@@ -1,0 +1,150 @@
+<title>B11b Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>B11b voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/bfm/B/B11b/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Warm-up & Opening + Chapter 1 · CRM at two levels and the risks it leaves behind + Chapter 2 · Securitisation, MRR, MHP, and two sums (N001–N040)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N040", "text": "Good to have you back, everyone. Last time we controlled loans; today we pass risk on. First, let's check the homework from last class. A bank has ten thousand crore Tier One capital and lends two thousand one hundred crore. Two thousand one hundred over ten thousand is twenty-one per cent. That crosses the twenty per cent limit, so only the Board's exceptional approval, up to twenty-five per cent, allows it. Securitisation sums and credit derivative rules come up in almost every recent paper, so this one matters. Picture a bank holding a large home-loan portfolio, while a mutual fund wants steady housing returns. Can the bank sell that credit risk, walk away completely clean, and forget those loans? Keep your answer. Let's start with a belief I hear a lot. Once I take collateral or a guarantee, the credit risk is zero. It reduces credit risk, yes. But it never leaves zero risk behind. Let's see why. Banks use credit risk mitigation at two levels. At the transaction level, you take eligible collateral or net deposits against loans. You can also obtain a direct, explicit, irrevocable, and unconditional guarantee for that single exposure. When a bank takes eligible financial collateral under the Basel Three comprehensive approach, it cannot deduct full market value because asset prices and exchange rates move. Instead, the bank applies haircuts: it raises the exposure by an exposure haircut, cuts collateral value by a collateral haircut, and deducts an eight per cent currency-mismatch haircut if the loan and collateral are in different currencies. In formula terms, adjusted exposure equals exposure times one plus the exposure haircut, minus collateral times one minus the collateral haircut minus the currency-mismatch haircut, floored at zero. Take a quick example: a one hundred crore rupee loan with zero exposure haircut is backed by eighty crore of eligible rupee corporate bonds carrying a twelve per cent collateral haircut. Press eighty, multiply by twelve, per cent: nine point six crore haircut; eighty minus nine point six leaves seventy point four crore of effective collateral, so adjusted exposure drops to twenty-nine point six crore. Credit risk mitigation and collateral haircut adjustments have come up in past exams, including December twenty twenty-three and July twenty twenty-four. Watch the trap: candidates often forget to deduct the extra eight per cent currency-mismatch haircut when a rupee loan is backed by dollar collateral, or they subtract the haircut from the exposure instead of reducing the collateral. At the portfolio level, you pass pool risk to others using loan transfers, securitisation, or credit derivatives. Here is the catch: when you push credit risk out the front door, four residual risks enter through operational gaps. First, legal risk: the guarantee wording fails in court. Second, operational risk: staff miss a margin call or delay seizing the asset. Third, liquidity risk: nobody wants to buy your pledged asset during a crisis. Fourth, market risk: collateral value crashes below the loan amount. Two questions before securitisation. Answer before I do. One. Name the two levels of credit risk mitigation. Transaction level and portfolio level. Two: a borrower defaults, and the pledged shares fall forty per cent before sale. Which residual risk is that? Market risk, along with liquidity risk if you cannot sell quickly. So CRM cuts credit risk, but leaves legal, operational, liquidity and market risk behind. Now securitisation. But first: which four leftover risks must Pillar two cover when a bank uses CRM? Legal, operational, liquidity, and market risk. Now back to that bank bursting with home loans. In securitisation, the bank sells a pool of performing loans to a bankruptcy-remote Special Purpose Entity, or SPE. The SPE slices the cash flows into at least two tranches. Senior, mezzanine, and equity. And sells Asset-Backed or Mortgage-Backed Securities to investors. Not every loan can enter that basket. RBI prohibits re-securitisation, synthetic deals, credit-card pools, and restructured loans in their cooling period. Loans with residual maturity under three hundred sixty-five days are also barred from securitisation. And the bank cannot walk away empty-handed. RBI requires retained risk share, called the Minimum Retention Requirement, or MRR. Write this down, because the exam tests it every term. MRR is five per cent of book value for original maturity up to twenty-four months. It is ten per cent for original maturity over twenty-four months, and ten per cent for bullet loans. Here is the classic exception: Residential Mortgage-Backed Securities. Home loans. Need only five per cent MRR, whatever the maturity. Under RBI's September twenty twenty-one Securitisation Master Direction, these exact same five per cent and ten per cent MRR slabs apply equally to NBFCs and other regulated lending institutions acting as originators, not only commercial banks. MRR percentages for short-tenor pools, long-tenor pools, and RMBS have come up in past exams in June twenty twenty-three, December twenty twenty-three, December twenty twenty-four and June twenty twenty-five. Watch how the examiner frames this: December twenty twenty-three had a without-options typed MRR question, and RMBS stems routinely mention a twenty-year tenor or an NBFC originator to bait you into picking ten per cent instead of five per cent. One more rule on securitisation exposures: total originator exposure cannot cross twenty per cent, and an Interest-Only strip never counts toward MRR. Also, a bank may give a short-term liquidity facility for timing gaps. If drawn over ninety days, it turns NPA with full provision. What if the bank simply assigns loans directly instead of securitising? Then it must wait out the Minimum Holding Period, or MHP. MHP is three months for loans up to two years tenor, and six months for loans over two years, from CERSAI registration. Let's solve two MRR sums on the calculator. Sum one: a bank securitises four hundred crore of thirty-six-month auto loans. What is the minimum MRR? Thirty-six months exceeds twenty-four months, so MRR is ten per cent. Press four hundred, multiply by ten, per cent: forty crore. Sum two: the same bank securitises six hundred crore of twenty-year housing loans as RMBS. What is the minimum MRR now? Even though twenty years exceeds twenty-four months, RMBS takes the five per cent exception. Press six hundred, multiply by five, per cent: thirty crore. Notice how thirty crore on six hundred crore is actually less than forty crore on four hundred crore. Housing gets the break. Now let's work a full branch case in today's exam style, where you first filter out an ineligible pool and derive intermediate totals before answering. A bank's treasury desk proposes securitising one thousand five hundred crore across four pools: Pool A is four hundred fifty crore of thirty-month bullet-repayment corporate loans; Pool B is five hundred twenty crore of fifteen-year residential housing loans as RMBS; Pool C is three hundred thirty crore of eighteen-month commercial vehicle loans; and Pool D is two hundred crore of credit-card receivables. Step one: derive the total eligible securitised book value. Check every pool against RBI's exclusions before you add. Pool D is a credit-card pool, which RBI does not allow to be securitised; press four hundred fifty, plus five hundred twenty, plus three hundred thirty, equals one thousand three hundred crore of eligible loans. Step two: derive the minimum MRR for each eligible pool and find the total MRR across the transaction. Pool A is over twenty-four months and a bullet loan, so it takes ten per cent: press four hundred fifty, multiply by ten, per cent, equals forty-five crore. Pool B is RMBS, so despite the fifteen-year tenor it takes five per cent: press five hundred twenty, multiply by five, per cent, equals twenty-six crore. Pool C has eighteen-month original maturity, within twenty-four months, so it takes five per cent: press three hundred thirty, multiply by five, per cent, equals sixteen point five crore. Add all three: press forty-five, plus twenty-six, plus sixteen point five, equals eighty-seven point five crore total minimum MRR. Step three: given RBI's twenty per cent cap on total originator exposure, how much additional exposure headroom remains for a liquidity facility or credit enhancement? Press one thousand three hundred, multiply by twenty, per cent, equals two hundred sixty crore maximum exposure; press two hundred sixty, minus eighty-seven point five, equals one hundred seventy-two point five crore of remaining headroom. Notice how missing the ineligible Pool D in step one would have ruined every number that followed. Two questions on securitisation. One. A bank securitises two hundred crore of eighteen-month tractor loans. What is the MRR? Ten crore. Five per cent, because eighteen months is within twenty-four months. Two: how long is MHP for a three-year loan before assignment? Six months. So the MRR is five per cent up to twenty-four months or for RMBS, and ten per cent above."}]}, {"file": "part_2.mp3", "section": "Chapter 3 · CDS, TRS, CLN, and Credit Spread Options + Chapter 4 · Who may deal under the 2026 rules + Trap Cards & Practice + Map Recap & Close (N041–N083)", "turns": [{"speaker": "Teacher", "first": "N041", "last": "N083", "text": "Now credit derivatives. But first. If a liquidity facility in a securitisation stays drawn beyond ninety days, what happens to it? It becomes NPA with a hundred per cent provision. Now let's look at the third way to pass risk on: credit derivatives. Picture a Credit Default Swap, or CDS, as an umbrella held over a corporate bond. The protection buyer pays a regular fee in basis points. If a credit event hits. Like bankruptcy or payment default. The protection seller pays up via physical, cash, or FIMMDA-auction settlement. Does a CDS transfer market price risk too? Many officers think so. It doesn't. A CDS transfers credit risk only, and the bond stays on the books. Compare that with a Total Return Swap, or TRS. Here, the payer passes all coupons and price gains to the receiver. In return, the receiver pays a floating benchmark rate plus a spread, and absorbs any price drop or default loss. The difference between a CDS and a TRS, along with why a protection buyer enters a credit derivative, has come up in past exams, including December twenty twenty-three. Watch the phrasing trap: the protection buyer's motive in a CDS is to transfer credit risk while keeping the underlying loan and client relationship on the balance sheet, not to sell the asset or shift market price risk. Next is a Credit Linked Note, or CLN. A bond with a CDS built inside it. Because the investor pays cash upfront, there is a double trap: the buyer carries both reference entity risk and issuer risk. In India, banks cannot issue CLNs, though you still need the concept. Fourth is a Credit Spread Option, or CSO. Credit Linked Notes and how they differ from an unfunded CDS have come up in past exams, including June twenty nineteen and December twenty twenty-six. Watch the contrast trap: an unfunded CDS involves periodic basis-point fees and reference-entity risk only, whereas a funded CLN requires upfront cash and exposes the buyer to both the issuer and the reference entity. A CSO pays out when a borrower's credit spread widens beyond a strike, even before any default happens. Now compare credit derivatives with insurance, bank guarantees, and Letters of Credit. Insurance needs insurable interest and cannot be traded. Bank guarantees and LCs back a specific obligor's promise. By contrast, credit derivatives are standardised, unwindable by novation, and non-retail users need no underlying bond. Two questions on the instruments. One. Which instrument transfers both credit risk and market risk? CDS or TRS? TRS. Two: why is a Credit Linked Note riskier than an unfunded CDS for the protection seller? The CLN buyer faces issuer default risk on top of reference risk. Remember: CDS moves credit alone; TRS moves credit plus market risk. Now India's rules. But first: may an Indian bank issue credit linked notes? No, RBI does not permit Indian banks to issue CLNs. Now let's check RBI's Credit Derivatives Directions twenty twenty-six, updated in September twenty twenty-six. First big change: earlier rules only allowed single-name CDS; the twenty twenty-six rules allow both CDS and TRS, plus exchange-traded contracts. Second, who can be a market-maker? Scheduled Commercial Banks, Standalone Primary Dealers, Upper and Middle Layer NBFCs including HFCs, and AIFIs. Watch the exam trap: Small Finance Banks, Payment Banks, Local Area Banks, and Regional Rural Banks cannot act as market-makers. Third, who is a non-retail user? NBFCs, insurers, pension funds, mutual funds, AIFs, FPIs, and qualifying resident companies. A resident company qualifies with five hundred crore net worth or one thousand crore turnover. That turnover route was added in twenty twenty-six. Everyone else is retail. And individuals are completely barred from both CDS and TRS. Resident retail entities can buy protection only to hedge an existing asset, while resident non-retail users can now buy CDS or TRS for any purpose. Insurers, pension funds, mutual funds, AIFs, and FPIs may also sell CDS protection, with FPI sales capped at five per cent of corporate bond stock. Eligible reference assets are money market instruments, rated rupee corporate bonds, and unrated infra SPV bonds. Even with call or put options. Asset-backed securities, mortgage-backed securities, structured or guaranteed bonds, and convertible bonds are strictly excluded. And market-makers report OTC trades to CCIL within thirty minutes. Watch two examiner traps on India's twenty twenty-six rules: not or EXCEPT questions slip Small Finance Banks, Payment Banks, or convertible bonds into permitted lists, and old-vs-new traps ignore that TRS and the one thousand crore corporate turnover route are now allowed. Always check whether a corporate bond in the stem is callable or convertible: callable and puttable corporate bonds are eligible reference assets, while convertible bonds, ABS, and MBS are strictly barred. That thirty-minute CCIL clock runs faster than a branch tea break. So: individuals are out, SFBs aren't market-makers, and ABS or convertibles can't be reference assets. Two trap cards before practice. Trap one: twenty-year housing loans in RMBS. Some pick ten per cent MRR because twenty years exceeds twenty-four months. Wrong: RMBS is always five per cent. Trap two: Small Finance Banks as CDS market-makers. Some say yes because they are scheduled banks. Wrong: SFBs, Payment Banks, LABs, and RRBs are explicitly excluded. Pause now and test yourself on three questions. One: a bank securitises three hundred crore of thirty-month SME term loans. Find the MRR. Thirty months is over twenty-four months, so MRR is ten per cent: thirty crore. Two: can a Small Finance Bank act as a CDS market-maker? No, Small Finance Banks are excluded. Three: which of these cannot be a CDS reference obligation. A callable corporate bond or a convertible bond? The convertible bond is excluded; callable corporate bonds are permitted. Let's read our finished map from top to bottom. Credit risk passed on has four branches. Now let's run a seven-question past-exam round with fresh numbers and mixed exam formats. Question one, no options: an NBFC securitises seven hundred forty crore of twenty-five-year residential home loans as RMBS; type the exact minimum MRR in crore. Thirty-seven crore: RMBS always carries five per cent MRR regardless of maturity, and the same RBI slab applies to NBFCs, so seven hundred forty times five per cent is thirty-seven. Question two, no options: a bank securitises two hundred eighty crore of thirty-six-month bullet-repayment loans and three hundred sixty crore of fifteen-month gold-loan pools; type the total minimum MRR in crore. Forty-six crore: bullet loans require ten per cent, giving twenty-eight crore, and fifteen-month loans require five per cent, giving eighteen crore, which sums to forty-six crore. Question three, statements one, two, and three: one, a CDS transfers credit risk while the bond stays on the protection buyer's books; two, a TRS transfers both credit risk and market price risk; three, a CDS also passes coupon gains to the protection seller. Which statements are correct? Statements one and two only: a CDS transfers credit risk alone without passing coupons or market price changes, while a TRS transfers both credit and market risk. Question four: under RBI's twenty twenty-six Credit Derivatives Directions, all of the following can act as CDS market-makers EXCEPT which one. A Standalone Primary Dealer, an Upper Layer NBFC, an All India Financial Institution, or a Small Finance Bank? A Small Finance Bank: RBI explicitly excludes Small Finance Banks, Payment Banks, Local Area Banks, and Regional Rural Banks from acting as market-makers. Question five, short case: a corporate treasurer proposes buying a Credit Linked Note issued by an Indian scheduled bank to earn a higher yield than an unfunded CDS. Identify the two flaws in this plan. First, Indian banks are not permitted to issue CLNs; second, a CLN investor pays cash upfront and takes double default risk on both the reference entity and the note issuer. Question six, no options: a bank has a two hundred fifty crore rupee loan with zero exposure haircut, backed by two hundred crore of dollar-denominated bonds carrying a ten per cent collateral haircut and an eight per cent currency-mismatch haircut; type the adjusted exposure in crore. Eighty-six crore: subtracting ten per cent and eight per cent leaves eighty-two per cent of two hundred crore, which is one hundred sixty-four crore of effective collateral, and two hundred fifty minus one hundred sixty-four equals eighty-six crore. Question seven: which of the following statements about RBI securitisation rules is not true. Re-securitisation is prohibited, an Interest-Only strip counts toward MRR, a liquidity facility drawn beyond ninety days turns NPA with full provision, or MHP for a three-year assigned loan is six months? That an Interest-Only strip counts toward MRR is not true: RBI explicitly bars Interest-Only strips from counting toward the Minimum Retention Requirement. CRM at two levels with four residual risks; securitisation with SPE tranches, five and ten per cent MRR, and three or six month MHP. Credit derivatives. CDS, TRS, CLN, and spread options. Versus insurance and guarantees; and the twenty twenty-six rules on participants, excluded assets, and thirty-minute CCIL reporting. Homework for tonight. Draw a two-by-two table comparing CDS, TRS, CLN and credit spread options, on the risk transferred and whether they're funded. Next class we shift from credit risk to operational risk. From a forged cheque to an ATM outage, and how Basel classifies all seven event types. That's credit risk passed on, and the pieces that stay behind. Rest up, and we'll meet operational risk next class."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>
