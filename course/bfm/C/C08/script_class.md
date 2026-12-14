@@ -38,7 +38,7 @@ N004 · Three hundred is used, so one hundred crore of room remains.
 N005 · Selling bonds is one way to handle a rate move. Today we meet the other way: lock the price in advance with a derivative.
 > 1 B: underline "derivative"
 
-N006 · Derivatives came up in four recent exam cycles, with eight questions in one full paper, so this class pays.
+N006 · Derivatives came up in June twenty twenty-three, July twenty twenty-four, December twenty twenty-five and December twenty twenty-six, often as a block of questions, with eight in one full paper. So this class pays.
 > 1 C: badge "Derivatives: 4/7 cycles · 8 questions in Dec 2025 paper"
 
 N007 · Meet the people at South Bank, Chennai. Imran is the forex dealer that exporters call to fix a dollar rate.
@@ -333,6 +333,15 @@ N105 · And its import bill now costs fifteen thousand rupees more. The futures 
 N106 · A common slip: multiplying seventy-five paise by twenty lots. That gives fifteen rupees, a thousand times too small. Always multiply by the dollars.
 > 1 C: trap card "0.75 × 20 = ₹15 ✗ · multiply by USD 20,000 ✓" [F22]
 
+N106a · Keep the two settlement rules ready. A buyer gains the final price minus the futures price, times the dollars. A seller gains the futures price minus the final price, times the dollars.
+> 1 C: card "Long: (final − futures) × $ · Short: (futures − final) × $" [F23]
+
+N106b · And if the final price lands exactly on the futures price, the answer is no profit and no loss. December twenty twenty-five asked all three cases on one contract: above, below and exactly at the price.
+> 1 N: "final = futures → no profit, no loss · Dec 2025: above / below / at" [F23]
+
+N106c · Those papers also printed the spot rate on the day of the deal, beside the futures price. That is a distractor. Settlement compares only the futures price with the final price.
+> 1 C: trap card "Spot on the deal day = distractor · use futures vs final only" [F22, F23]
+
 N107 · One more word you will meet. Before expiry, the futures rate and the spot rate usually differ a little. That gap is called the basis.
 > 1 C: card "Basis = spot − futures" [F23]
 
@@ -496,6 +505,27 @@ N162 · Together, all Foreign Portfolio Investors may hold a net long position �
 N163 · And each one may sell short only up to the bonds and bought futures it already holds.
 > 1 N: "All FPIs: net long ≤ ₹5,000 cr · each FPI: gross short ≤ long G-secs + long IRFs" [F29]
 
+N163a · Before Farhan's evening audit, one case where you build each figure yourself. Coromandel Pharma, an exporter, expects seventy-five thousand dollars at month end. Today's spot rate is eighty-five forty. It sells month-end dollar-rupee futures at eighty-six ten.
+> 1 S: case board "Coromandel Pharma · exporter · $75,000 month-end · spot 85.40 · sells futures @ 86.10" [F22]
+
+N163b · Step one: how many lots, and why sell?
+> 1 N: "Lots? Buy or sell?" · H: 8 s [F22]
+
+N163c · Seventy-five lots, at a thousand dollars each. An exporter fears a weaker dollar, so it sells, locking the rate it will sell at.
+> 1 N: "75,000 ÷ 1,000 = 75 lots · exporter → sell (short) ✓" [F22]
+
+N163d · Step two: on the last trading day the F-B-I-L rate is eighty-five sixty-two. Does Coromandel receive or pay, and how much?
+> 1 N: "Final FBIL 85.62 · receive or pay? how much?" · H: 10 s [F22, F23]
+
+N163e · It receives. The seller gains eighty-six ten minus eighty-five sixty-two: forty-eight paise, times seventy-five thousand dollars, thirty-six thousand rupees. The eighty-five forty spot rate plays no part.
+> 1 N: "86.10 − 85.62 = 0.48 × 75,000 = ₹36,000 received ✓ · 85.40 plays no part" [F23]
+
+N163f · Step three: its dollars now fetch less in the market. Does the hedge still work?
+> 1 N: "Weaker dollar: does the hedge work?" · H: 6 s
+
+N163g · Yes. The thirty-six thousand rupees received makes up what the weaker dollar takes away, so Coromandel ends close to the eighty-six ten it locked.
+> 1 N: "₹36,000 gain offsets the weaker dollar → ≈ 86.10 locked ✓" [F23]
+
 ## Close
 
 N164 · Now Farhan's evening audit. Three requests are on his desk.
@@ -514,6 +544,36 @@ N168 · All three. Rebooking a cancelled hedge is not allowed, and membership ne
 
 N169 · And a bond book is protected by selling Interest Rate Futures, not buying them.
 > 1 N: "All 3 stopped ✓" [F14, F16, F30]
+
+N169a · Now five questions in the forms the papers use. Question one, type the answer. An importer buys thirty lots at eighty-six twenty-five, when spot is eighty-five eighty. The final rate is eighty-five ninety. Profit or loss, and how much?
+> 1 S: board "Past-exam forms" · 2 N: "Long 30 lots @ 86.25 · spot 85.80 · final 85.90 · P/L?" · H: 12 s [F23]
+
+N169b · A loss of ten thousand five hundred rupees. Eighty-five ninety minus eighty-six twenty-five is minus thirty-five paise, times thirty thousand dollars. The spot rate is the distractor.
+> 1 N: "(85.90 − 86.25) × 30,000 = −₹10,500 ✓ · spot = distractor" [F23]
+
+N169c · Question two, three statements. One: a derivative traded between banks on an electronic trading platform is still over the counter. Two: futures cash moves daily on T plus one and finally on T plus two. Three: currency futures stop trading on the last Wednesday of the month. Which are correct?
+> 1 N: "1 ETP deal = OTC · 2 daily T+1, final T+2 · 3 last Wednesday" · H: 8 s [F10, F22]
+
+N169d · One and two. The last trading day is two working days before the month ends.
+> 1 N: "1 and 2 ✓ · last trading day = 2 working days before month-end" [F10, F22]
+
+N169e · Question three, type the answer. A treasury holds four crore of ten-year G-secs and sells Interest Rate Futures at one hundred point eight zero. The futures fall to one hundred point three zero. The gain on the futures?
+> 1 N: "₹4 cr G-secs · sell IRF @ 100.80 → 100.30 · gain?" · H: 12 s
+
+N169f · Two lakh rupees. Four crore divided by two lakh is two hundred lots. Fifty paise times two thousand bonds is a thousand rupees a lot, times two hundred.
+> 1 N: "200 lots × (0.50 × 2,000 = ₹1,000) = ₹2,00,000 ✓"
+
+N169g · Question four: a regional rural bank wants to quote a bond forward on a ninety-one-day Treasury Bill to a small retail firm. How many rules does that one quote break?
+> 1 N: "RRB · bond forward on a 91-day T-Bill · retail firm · rules broken?" · H: 8 s
+
+N169h · Three. A regional rural bank cannot quote bond forwards, a Treasury Bill does not qualify, and the client must be non-retail.
+> 1 N: "3 ✓: RRB can't quote · T-Bill excluded · client must be non-retail"
+
+N169i · Question five: which is not true? A retail user may take a rupee interest-rate derivative without any exposure; a non-retail user may; a market-maker needs no exposure to quote.
+> 1 N: "Not true? retail, no exposure · non-retail · market-maker" · H: 6 s
+
+N169j · The first. A retail user may only hedge a real exposure.
+> 1 N: "Retail without exposure ✗ · hedge only"
 
 N170 · Now say three things to yourself: what derivatives protect, how an exchange differs from O-T-C, and how Meera protects her bonds.
 

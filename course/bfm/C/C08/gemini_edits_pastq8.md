@@ -28,42 +28,27 @@
 ## Edits
 
 ```
-N006 | Derivatives came up across the June 2023, July 2024, December 2025, and December 2026 exam cycles, often as multi-question blocks, so this class pays.
-N086 | You met the foreign exchange swap in the forex module: two simultaneous deals in the same currency pair, buying spot and selling forward, or selling spot and buying forward, with principal exchanged on the near date and reversed on the far date.
-N106 + | Keep two clean settlement formulas on your fingertips. For a buyer going long, payoff equals settlement price minus contracted futures price, multiplied by the total notional.
-N106 + | For a seller going short, payoff equals contracted futures price minus settlement price, multiplied by the total notional.
-N106 + | And if the settlement price on expiry lands right on the contracted futures price, the difference is zero: no profit and no loss for either side.
-N106 + | Futures payoff blocks like this showed up heavily in December 2025 and again in December 2026, including typed fill-in-the-blank questions where no options appear on screen to help you eliminate.
-N106 + | Watch for a favourite exam trap: the question often prints today's initial spot rate beside the contracted futures price to tempt you into subtracting the initial spot rate. Ignore the initial spot rate completely; final settlement depends only on the expiry settlement price versus your contracted futures price.
-N152 + | Notice how recent papers frame regulatory rules compared to older exams: instead of asking for one plain definition, they plant the old figure and the new circular side by side in the same option set, such as 100 million dollars next to the 10 October 2026 limit of 5 million dollars, or the old 10 per cent capital adequacy wording next to minimum prescribed capital with the Capital Conservation Buffer.
-N152 + | Always check whether the question refers to today's active rule before clicking, and remember that a non-retail threshold or a no-document limit never overrides the bar on rebooking a cancelled rupee forex hedge.
-N163 + | Before Farhan's evening audit, let us work through one full treasury case study in the style that appeared across June 2023, July 2024, and December 2025 papers, where you derive each intermediate figure yourself.
-N163 + | Coromandel Pharma, an Indian exporter with 380 crore rupees net worth and 1,150 crore rupees annual turnover, expects 75,000 US dollars at month-end. Today's spot rate is 85.40, and it locks a month-end USD-INR exchange futures contract at 86.10. On the last trading day, the FBIL Reference Rate is 85.62.
-N163 + | Separately, South Bank's bond desk holds 6 crore rupees face value of 10-year Government Securities priced at 99.40 per 100 rupees face value, and hedges them using 10-year G-Sec Interest Rate Futures at 99.40. Market yields rise, and both the bonds and the futures drop to 98.60.
-N163 + | Step one: Is Coromandel Pharma a retail or non-retail user, should it go long or short USD-INR futures, and how many lots cover 75,000 dollars? [hold 10s]
-N163 + | Non-retail, because its 1,150 crore turnover crosses the 1,000 crore mark even though net worth is below 500 crore. As an exporter fearing a weaker dollar, it goes short, selling futures. On your desk calculator, type 75000, press divide, type 1000, press equals: 75 lots.
-N163 + | Step two, typed-answer style with no options: Using the expiry FBIL Reference Rate of 85.62, does Coromandel Pharma receive or pay cash, and how many rupees? [hold 12s]
-N163 + | Ignore the 85.40 initial spot rate; that is a distractor. Because the dollar fell below the 86.10 contracted rate, the short seller receives cash. Type 86.10, press minus, type 85.62, press equals to get 0.48; press multiply, type 75000, press equals: 36,000 rupees received on T plus two.
-N163 + | Step three: For South Bank's 6 crore bond holding, how many Interest Rate Future lots must the desk sell short, and what is the rupee gain on the futures when the price falls from 99.40 to 98.60? [hold 12s]
-N163 + | Each IRF lot is 2 lakh rupees face value, which is 2,000 units of 100 rupees. Working in lakhs, type 600, press divide, type 2, press equals: 300 lots sold short.
-N163 + | Next, type 99.40, press minus, type 98.60, press equals to get 0.80 per 100 rupees; press multiply, type 2000, press equals to get 1,600 rupees per lot; press multiply, type 300, press equals: 4,80,000 rupees gained on the short futures, matching the 4,80,000 rupee drop on the bond book.
-N163 + | Step four: Suppose Coromandel Pharma had cancelled a separate 2 million dollar OTC rupee forward midway and asked South Bank to rebook it next week, arguing it sits inside the 5 million dollar no-document limit. May South Bank rebook it? [hold 8s]
-N163 + | No. Since 10 October 2026, rebooking any cancelled rupee forex derivative is prohibited regardless of amount; only rollover on maturity is allowed, and the 5 million dollar limit only waives upfront underlying proof.
-N169 + | Now take a quick seven-question exam round across the exact formats you will face on screen.
-N169 + | Question one, no options: An importer goes long 30 lots of USD-INR futures at 86.25 when the initial spot rate is 85.80. At expiry, the FBIL Reference Rate is 85.90. State whether it is a profit or loss, and type the exact rupee amount. [hold 12s]
-N169 + | Loss of 10,500 rupees. Ignore the 85.80 initial spot distractor; long payoff is 85.90 minus 86.25, which is minus 0.35, times 30,000 dollars.
-N169 + | Question two: Which statements are correct? One: a derivative traded on an Electronic Trading Platform between banks is still an OTC contract. Two: currency futures settle daily mark-to-market on T plus one and final expiry on T plus two. Three: Indian currency futures stop trading on the last Wednesday of the expiry month. Options: one and two only, two and three only, one and three only, or all three. [hold 10s]
-N169 + | Statements one and two only. Electronic Trading Platform deals stay OTC and the two settlement clocks are T plus one and T plus two, whereas last trading day is two working days before month-end, not last Wednesday.
-N169 + | Question three: An AD Category-One bank applies for trading and clearing membership of a recognised currency derivatives exchange. Which of these is NOT an eligibility requirement today: 500 crore rupees minimum net worth, Net NPA of 3 per cent or less, net profit in each of the last three financial years, or a flat 10 per cent capital adequacy ratio? [hold 8s]
-N169 + | A flat 10 per cent capital adequacy ratio. The current RBI direction requires minimum prescribed capital including the Capital Conservation Buffer instead of the old 10 per cent wording.
-N169 + | Question four, mini-case: A Regional Rural Bank wants to quote an OTC Bond Forward on 91-day Treasury Bills to a retail textile firm. How many RBI Bond Forward rules does this single quote break? [hold 8s]
-N169 + | Three rules. Regional Rural Banks cannot act as market-makers in Bond Forwards, Treasury Bills are excluded because only dated Government Securities qualify, and users must be non-retail.
-N169 + | Question five, no options: A treasury holds 4 crore rupees face value of 10-year Government Securities and hedges by selling 10-year G-Sec Interest Rate Futures at 100.80. If the futures price drops to 100.30, calculate the exact rupee gain on the futures hedge. [hold 12s]
-N169 + | Gain of 2,00,000 rupees. Four crore divided by 2 lakh gives 200 lots, and a 0.50 drop times 2,000 units gives 1,000 rupees per lot times 200 lots.
-N169 + | Question six: Which statement is NOT true under RBI derivative directions? One: the Reserve Bank is neither a market-maker nor a user. Two: a market-maker needs no underlying risk to quote prices. Three: a retail user may trade rupee interest-rate derivatives without an underlying exposure. Four: a foreign exchange swap combines a near exchange with a reverse far exchange in the same currency pair. [hold 10s]
-N169 + | Statement three is NOT true. Retail users may enter rupee interest-rate or rupee forex derivative contracts only to hedge a real underlying exposure.
-N169 + | Question seven: Check three statements. One: since 10 October 2026, hedging contracted forex exposure without proving underlying documents is capped at 5 million dollars across all banks and a separate 5 million dollars across all exchanges. Two: aggregate net long Interest Rate Future positions of all Foreign Portfolio Investors are capped at 5,000 crore rupees. Three: if a USD-INR future expires at the exact contracted futures price, the buyer earns the difference from the initial spot rate. Which statements are correct? [hold 10s]
-N169 + | Statements one and two only. Statement three is false because when expiry equals the contracted futures price, payoff is zero—no profit and no loss.
+N006 | Derivatives came up in June twenty twenty-three, July twenty twenty-four, December twenty twenty-five and December twenty twenty-six, often as a block of questions, with eight in one full paper. So this class pays.
+N106 + | Keep the two settlement rules ready. A buyer gains the final price minus the futures price, times the dollars. A seller gains the futures price minus the final price, times the dollars.
+N106 + | And if the final price lands exactly on the futures price, the answer is no profit and no loss. December twenty twenty-five asked all three cases on one contract: above, below and exactly at the price.
+N106 + | Those papers also printed the spot rate on the day of the deal, beside the futures price. That is a distractor. Settlement compares only the futures price with the final price.
+N163 + | Before Farhan's evening audit, one case where you build each figure yourself. Coromandel Pharma, an exporter, expects seventy-five thousand dollars at month end. Today's spot rate is eighty-five forty. It sells month-end dollar-rupee futures at eighty-six ten.
+N163 + | Step one: how many lots, and why sell?
+N163 + | Seventy-five lots, at a thousand dollars each. An exporter fears a weaker dollar, so it sells, locking the rate it will sell at.
+N163 + | Step two: on the last trading day the F-B-I-L rate is eighty-five sixty-two. Does Coromandel receive or pay, and how much?
+N163 + | It receives. The seller gains eighty-six ten minus eighty-five sixty-two: forty-eight paise, times seventy-five thousand dollars, thirty-six thousand rupees. The eighty-five forty spot rate plays no part.
+N163 + | Step three: its dollars now fetch less in the market. Does the hedge still work?
+N163 + | Yes. The thirty-six thousand rupees received makes up what the weaker dollar takes away, so Coromandel ends close to the eighty-six ten it locked.
+N169 + | Now five questions in the forms the papers use. Question one, type the answer. An importer buys thirty lots at eighty-six twenty-five, when spot is eighty-five eighty. The final rate is eighty-five ninety. Profit or loss, and how much?
+N169 + | A loss of ten thousand five hundred rupees. Eighty-five ninety minus eighty-six twenty-five is minus thirty-five paise, times thirty thousand dollars. The spot rate is the distractor.
+N169 + | Question two, three statements. One: a derivative traded between banks on an electronic trading platform is still over the counter. Two: futures cash moves daily on T plus one and finally on T plus two. Three: currency futures stop trading on the last Wednesday of the month. Which are correct?
+N169 + | One and two. The last trading day is two working days before the month ends.
+N169 + | Question three, type the answer. A treasury holds four crore of ten-year G-secs and sells Interest Rate Futures at one hundred point eight zero. The futures fall to one hundred point three zero. The gain on the futures?
+N169 + | Two lakh rupees. Four crore divided by two lakh is two hundred lots. Fifty paise times two thousand bonds is a thousand rupees a lot, times two hundred.
+N169 + | Question four: a regional rural bank wants to quote a bond forward on a ninety-one-day Treasury Bill to a small retail firm. How many rules does that one quote break?
+N169 + | Three. A regional rural bank cannot quote bond forwards, a Treasury Bill does not qualify, and the client must be non-retail.
+N169 + | Question five: which is not true? A retail user may take a rupee interest-rate derivative without any exposure; a non-retail user may; a market-maker needs no exposure to quote.
+N169 + | The first. A retail user may only hedge a real exposure.
 ```
 
 ## Facts to add
