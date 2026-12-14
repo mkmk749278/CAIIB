@@ -1,5 +1,6 @@
 # A08 · "Paper you can trust" · CLASS EDITION (script c2, with cue sheet)
 
+- **pq2 (2026-12-14) LOCKED: past-question pass, batch 2** (Gemini audit + edits checked by Claude; `course/bfm/_batches/review_pastq2.md` 0 H / 10 M / 12 L fixed).
 - **Status**: **c4 locked (2026-12-12, batch 1)**: strict Gemini listen-and-adjust 7/7 → 9/9 (`gemini_edits_batch1.md`), every edit checked (give-aways and "real" removed, cues tidied); content review `course/bfm/_batches/review_batch1.md` ADOPT, 0 H / 0 M / 1 L, fixed. Previous version kept as `script_class_c3.md`. Earlier: **c3 locked**, 2026-11-21: re-review c2 ADOPT (`review_c2.md`), its Lows 1, 3–12 applied (Low 2 left out for length). c2, 2026-11-21: every High and Medium of the three c1 reviews fixed (`review_ack_c1.md`). c1,
   2026-11-21. Standard style (`course/spec/lesson_spec.md`): concepts and stories, no sums.
 - **Plan**: `course/bfm/A/plans_A.md` §A08. Course order v4: A07 → **A08** → A09.
@@ -270,9 +271,6 @@ N047 · Two answers. If the Dubai L-C says "transferable", the trader asks his b
 N047a · It can be transferred only once. To more than one mill? Only if the L-C allows partial drawings or shipments.
 > 1 N: "transferred once" · 2 N: "more than one second beneficiary → only if partial drawings or shipments allowed" [F14]
 
-N047c · Case questions often split a transferable credit between two mills and then ask whether one mill can pass its share on to a yarn supplier. The answer is no: a second beneficiary cannot transfer the credit onward to a third party, though transferring it back to the first beneficiary is permitted.
-> 1 N: chain trader → Mill A → yarn supplier ✗ · Mill A → back to trader ✓ (UCP 600 Art. 38(d))
-
 N047b · The transfer may cut the amount, the unit price and the dates. Only the insurance percentage may go up.
 > 1 C: card "transfer may reduce: amount, unit price, expiry, presentation period, last shipment date · may increase: insurance %" [F14]
 
@@ -336,8 +334,8 @@ N055h · Thirty-two thousand dollars. Notice how the question makes you compute 
 N055i · Step four: Mill A now asks to transfer twenty thousand dollars of its share to a cotton yarn supplier. Should the bank allow it?
 > 1 S: "Step 4: Mill A → yarn supplier $20,000?" · H: 5 s
 
-N055j · No. Splitting between two second beneficiaries is allowed because partial shipments are permitted, but a second beneficiary can never transfer the credit onward to a third party.
-> 1 N: two mills ✓ (partial shipments allowed) · onward ✗
+N055j · No. Splitting between two second beneficiaries is allowed because partial shipments are permitted, but a second beneficiary can never transfer the credit onward to a third party. Mill A could only give it back to the trader, the first beneficiary.
+> 1 N: two mills ✓ (partial shipments allowed) · onward ✗ · back to the trader ✓ (Art. 38(d))
 
 N055k · Step five: before shipment, the Dubai importer hears a rumour of stitching defects and tells the Dubai bank to cancel the credit at once. Can the Dubai bank cancel it?
 > 1 S: "Step 5: importer says cancel, rumour of defects" · H: 5 s
@@ -400,17 +398,17 @@ N062f · Question three, statement check: one, a deferred payment credit pays on
 N062g · Only one and three; deferred payment uses no draft at all, and an L-C can never call for a draft drawn on the applicant.
 > 1 N: ticks on 1 and 3, cross on 2 "no draft; never drawn on the applicant"
 
-N062h · Question four, short case without options: a Surat textile exporter receives an irrevocable credit for ninety thousand dollars allowing a fifteen percent pre-shipment advance with no warehouse receipt required. Name the credit type and find the maximum advance in dollars by entering ninety thousand, times, fifteen, percent.
-> 1 S: Q4 card "$90,000 · 15 % advance · no receipt" · keys "90000 × 15 %" · H: 8 s
+N062h · Question four, short case without options: a Surat textile exporter receives an irrevocable credit for ninety thousand dollars allowing a fifteen percent pre-shipment advance with no warehouse receipt required. Name the credit type, and the maximum advance in dollars.
+> 1 S: Q4 card "$90,000 · 15 % advance · no receipt" · H: 8 s
 
 N062i · Red clause letter of credit, and thirteen thousand five hundred dollars; there is no warehouse receipt, so it is red clause rather than green clause.
-> 1 N: "Red clause · $13,500"
+> 1 N: "Red clause" · keys "90000 × 15 % = 13,500"
 
-N062j · Question five, branch scenario: a Pune exporter holds a non-transferable export credit from a London buyer and asks her Indian bank to open a separate domestic credit in favour of her Nashik supplier, backed by the London credit. What type of credit is that?
-> 1 S: Q5 card "non-transferable London L-C → new L-C for Nashik supplier?" · H: 6 s
+N062j · Question five, branch scenario: a Pune exporter's credit is not transferable. Can she still let her Nashik supplier receive part of the money?
+> 1 S: Q5 card "not transferable · supplier to get part of the money?" · H: 6 s
 
-N062k · A back-to-back letter of credit, because two separate independent credits are created rather than transferring one credit.
-> 1 N: "back-to-back: two separate credits"
+N062k · Yes, by assigning the proceeds, Article thirty-nine: money only, not the right to ship.
+> 1 N: "assignment of proceeds (Art. 39) ✓ · money only"
 
 N062l · Question six, branch scenario: a Chennai importer finds faulty bearings in imported machinery, though all shipping documents comply with the credit, and asks his issuing bank to stop payment with no court order. What must the bank do?
 > 1 S: Q6 card "faulty bearings, documents comply, no court order" · H: 6 s

@@ -1,5 +1,6 @@
 # A11b · "The money before the money" · CLASS EDITION (script c3, with cue sheet)
 
+- **pq2 (2026-12-14) LOCKED: past-question pass, batch 2** (Gemini audit + edits checked by Claude; `course/bfm/_batches/review_pastq2.md` 0 H / 10 M / 12 L fixed).
 - **Status**: **c5 locked (2026-12-12, batch 2)**: strict Gemini listen-and-adjust 7/6 → 9/9 (`gemini_edits_batch2.md`), every edit and figure checked; content review `course/bfm/_batches/review_batch2.md` 0 H / 0 M / 2 L, fixed. Previous version kept as `script_class_c4.md`. Earlier: **c4 locked**, 2026-12-02: IIBF-book check (`research/bfm/depth/book_check_A5.md`): trap 'LIBOR ✗ · ARR ✓' (S2); cue sheet only, spoken lines and voice page unchanged. **c3**, 2026-11-22: re-review c2 ADOPT WITH FIXES (0 H, 1 M), the Medium (practice key spread) and Lows applied. c2, 2026-11-22: every High and Medium of the three c1 reviews fixed (`review_ack_c1.md`). c1, 2026-11-22. Standard style (`course/spec/lesson_spec.md`): concepts plus two short sums.
 - **Plan**: `course/bfm/A/plans_A.md` §A11 (split v4: A11 rules, **A11b finance**). Course order v4: A11 → **A11b** → A12.
 - **Syllabus**: A5.3 (export finance); feeds A12 (discounting, crystallisation, the full case).
@@ -332,9 +333,6 @@ N063a · That second discount is a rediscount. The scheme is E-B-R, Export Bills
 N063b · That one-eighty-day cap for E-B-R runs from the date of shipment, including normal transit period and grace period, and is usually with recourse, so the exporter's limit is restored only when the bill is actually realised.
 > 1 N: EBR tag "180 days from shipment, transit + grace in · usually with recourse"
 
-N063c · Keep the three ceilings separate so the examiner cannot trip you: three-sixty days for packing credit, three-sixty-five days from shipment for usance post-shipment credit, and one-eighty days from shipment for E-B-R.
-> 1 S: three ceilings "PC 360 · usance 365 · EBR 180"
-
 N064 · [lightly] Dollars in, dollars out; the rupee waits outside.
 > 1 S: the USD lane runs from order to Hamburg's payment
 
@@ -359,7 +357,7 @@ N070 · It stops being export credit, from the start. Three. Who sets a sight bi
 > 1 N: "not export credit ab initio ✓" · H: 6 s
 
 N071 · FEDAI.
-> 1 N: "FEDAI ✓" · H: 4 s
+> 1 N: "FEDAI ✓"
 
 N071a · Before we draw our closing map, six past-exam questions, fresh numbers, mixed formats.
 > 1 S: title "Past-exam round · 6 questions"
@@ -401,7 +399,7 @@ N071m · T-T selling rate of eighty-four point three five, giving forty-two lakh
 > 1 N: "TT selling · 50000 × 84.35 = 42,17,500"
 
 N071n · Now draw the map without looking. First node: packing credit.
-> 2 M: branch "Exporters: finance", new nodes "packing credit · how much · time and repayment · post-shipment · PCFC" empty
+> 1 M: branch "Exporters: finance", new nodes "packing credit · how much · time and repayment · post-shipment · PCFC" empty · H: 4 s
 
 N072 · Before shipment, against an order; running account for good records. Second node: how much.
 > 1 M: node "packing credit" fills · H: 4 s

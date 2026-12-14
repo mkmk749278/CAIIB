@@ -1,5 +1,6 @@
 # A09 · "Count the days" · CLASS EDITION (script c2, with cue sheet)
 
+- **pq2 (2026-12-14) LOCKED: past-question pass, batch 2** (Gemini audit + edits checked by Claude; `course/bfm/_batches/review_pastq2.md` 0 H / 10 M / 12 L fixed).
 - **Status**: **c5 locked (2026-12-12, batch 2)**: strict Gemini listen-and-adjust 7/7 → 9/9 (`gemini_edits_batch2.md`), every edit and figure checked; content review `course/bfm/_batches/review_batch2.md` ADOPT, no findings; N052 wording fixed by Claude. Previous version kept as `script_class_c4.md`. Earlier: **c4 locked**, 2026-12-06: IIBF-book check fixes (`c4_changes.md`: N013a UCP 37, N085a URR 7 / 11(b)). **c3 locked**, 2026-11-21: re-review c2 ADOPT WITH FIXES (0 H, 2 M), both Mediums and Lows 3–8, 10 applied (mechanical; no further round, per the reviewer). c2, 2026-11-21: every High and Medium of the three c1 reviews fixed (`review_ack_c1.md`). c1,
   2026-11-21. Standard style (`course/spec/lesson_spec.md`): concepts, a date calendar, no sums.
 - **Plan**: `course/bfm/A/plans_A.md` §A09. Course order v4: A08 → **A09** → A10.
@@ -121,9 +122,6 @@ N021 · The nominated bank, where she presents, acting on its nomination. Then t
 N022 · They check the documents alone, on their face. Never the goods.
 > 1 C: card "Art. 14(a): on the documents alone · on their face" [F2]
 
-N022a · That "on their face" standard sits in Article fourteen, sub-article a: on the basis of the documents alone.
-> 1 N: label "Art. 14(a): documents alone, on their face"
-
 N023 · What are they checking against? A complying presentation. That means the L-C's terms, the U-C-P articles, and standard banking practice. 
 > 1 C: card "complying presentation = LC terms + UCP articles + international standard banking practice (Art. 2)" [F2, F21] · 2 B: underline "practice"
 
@@ -133,13 +131,10 @@ N024 · Last class I asked: how many days does each bank get? Five calendar days
 N025 · Five banking days, following the day of presentation. A banking day is a day the bank is normally open. Say hers shuts on weekends.
 > 1 C: card "Art. 14(b): max 5 banking days following the day of presentation" [F3] · 2 B: underline "banking" · 3 N: "banking day = bank regularly open at that place"
 
-N025a · That five-banking-day clock is Article fourteen sub-article b.
-> 1 N: clock tag "Art. 14(b)"
-
 N026 · Documents arrive Thursday. Friday is day one. Monday two, Tuesday three, Wednesday four, Thursday five.
 > 1 S: the clock fills Fri, Mon, Tue, Wed, Thu, one slot per word
 
-N026a · Watch the clock on closing time too. Under Article thirty-three, a bank has no obligation to accept documents outside its banking hours. If a branch works nine to five and documents arrive at half past five on Monday the second of September, the bank may treat them as presented on the next banking day, Tuesday the third. Assuming only Sundays are holidays, day one is Wednesday the fourth, day two Thursday the fifth, day three Friday the sixth, day four Saturday the seventh, skip Sunday the eighth, and day five ends on Monday the ninth.
+N026a · A different branch, a different week: watch the clock on closing time too. Under Article thirty-three, a bank has no obligation to accept documents outside its banking hours. If a branch works nine to five and documents arrive at half past five on Monday the second of September, the bank may treat them as presented on the next banking day, Tuesday the third. Assuming only Sundays are holidays, day one is Wednesday the fourth, day two Thursday the fifth, day three Friday the sixth, day four Saturday the seventh, skip Sunday the eighth, and day five ends on Monday the ninth.
 > 1 S: calendar Mon 2 Sep, 5:30 PM → "presented Tue 3" · days 1–5: Wed 4, Thu 5, Fri 6, Sat 7, (Sun ✗), Mon 9 · tag "Art. 33: banking hours"
 
 N026b · Two classic traps here: students count five calendar days instead of five banking days, or start the count on Monday even when documents arrived after closing hours.
@@ -172,7 +167,7 @@ N033 · The issuing bank may ask its buyer to waive, that is, accept the discrep
 N034 · A bank that misses the notice, or the five days, loses the right to refuse. The rules say it is precluded.
 > 1 N: "miss the notice → can't refuse later (precluded)" [F11]
 
-N034a · What if a negotiating bank pays against discrepant or late-presented documents anyway? It bears the risk if the issuing bank refuses. So in practice it pays under reserve, or against the exporter's indemnity: if the issuing bank rejects the documents, the branch takes the money back from the exporter. Documents one day after expiry, paid under reserve, and Hamburg refuses? The branch recovers from the exporter.
+N034a · What if a negotiating bank pays against discrepant documents anyway? It carries the risk if the issuing bank refuses. So in practice it pays under reserve, or against the exporter's indemnity: if the documents are refused, the branch takes the money back from the exporter.
 > 1 N: arrow negotiating bank → exporter "under reserve / indemnity: money back if refused"
 
 N035 · Her bank finds the documents complying, pays her, and posts them to Hamburg. The courier loses them. Must Hamburg still pay?
@@ -287,9 +282,6 @@ N067 · The bank reopens on Monday the twenty-second. Can she present then?
 N068 · No. That's force majeure, Article thirty-six: events nobody can control, like storms, riots, wars or strikes. A credit that expires during the closure is not honoured afterwards.
 > 1 C: card "Art. 36: force majeure → no extension · expired credit not honoured after reopening" [F17]
 
-N068a · One nasty exam trap on Article thirty-six: even if expiry first falls on a Sunday and would normally shift to Monday, if a hurricane or strike then shuts the bank Monday through Wednesday, the credit expires during force majeure and cannot be honoured when the bank reopens on Thursday.
-> 1 N: calendar Sun expiry → Mon–Wed storm ✗ · "expired in force majeure: no payment Thu"
-
 N069 · Her way out: an amendment of the expiry, agreed by the banks, and accepted by her.
 > 1 N: "remedy: amend the expiry (issuing bank · confirming bank, if any · beneficiary accepts)" [F17]
 
@@ -308,8 +300,8 @@ N073 · Count the days with me. One. Twenty-one days: calendar or banking?
 N074 · Calendar. Two, a nasty calendar. Expiry on Sunday, Monday a holiday, so it moves to Tuesday. But on Tuesday a strike shuts the bank. More days?
 > 1 N: "calendar ✓" · 2 S: strip Sun · Mon · Tue; Tue gets a strike band · H: 6 s
 
-N075 · No. Tuesday's closure is force majeure, Article thirty-six. So a holiday moves the date; force majeure doesn't.
-> 1 N: "Art. 36: no extension ✓" · 2 S: the calendar; finished parts dim to grey
+N075 · No. Tuesday's closure is force majeure, Article thirty-six. A version of this calendar came up in June 2025. So a holiday moves the date; force majeure doesn't.
+> 1 N: "Art. 36: no extension ✓" · badge "Jun 2025" · 2 S: the calendar; finished parts dim to grey
 
 N075a · Now work a branch case in today's exam style. You sit on the confirming bank's side of the counter at an Indian branch. A Coimbatore garment exporter presents documents under a confirmed U-S-D two hundred thousand C-I-F credit from a Frankfurt issuing bank. The credit is silent on the presentation period and silent on the insurance percentage. The bill of lading shows shipped on board Monday, 6 October 2025. The credit expires Sunday, 26 October 2025, and Monday, 27 October 2025 is a bank holiday. Your branch shuts on Saturdays and Sundays.
 > 1 S: title "Branch case · confirming bank" · card "USD 200,000 CIF · shipped Mon 6 Oct 2025 · expiry Sun 26 Oct · Mon 27 holiday · Sat/Sun closed"
@@ -320,11 +312,11 @@ N075b · Step one: find the exporter's last valid day to present documents. Firs
 N075c · The sixth of October plus twenty-one days is 27 October. Between expiry on 26 October and the twenty-one-day limit on 27 October, the earlier date is Sunday, 26 October. Sunday and Monday the 27th are ordinary closed days, not force majeure, so Article twenty-nine extends expiry to the first following banking day: Tuesday, 28 October 2025.
 > 1 N: calendar: 6 + 21 = 27 · earlier = 26 (Sun) · 27 holiday · → "Tue 28 Oct" boxed
 
-N075d · Step two: the insurance policy. The credit is silent on cover. What is the minimum insured amount in U-S dollars? On your basic calculator: two hundred thousand, times, one point one, equals.
-> 1 S: "Step 2: minimum cover?" · keys "200000 × 1.1 =" · H: 5 s
+N075d · Step two: the insurance policy. The credit is silent on cover. What is the minimum insured amount in U-S dollars?
+> 1 S: "Step 2: minimum cover?" · H: 5 s
 
-N075e · U-S-D two hundred and twenty thousand: that is one hundred and ten per cent of the C-I-F value of two hundred thousand under Article twenty-eight. Anything below that is a discrepancy.
-> 1 N: "USD 220,000 = 110 % of CIF (Art. 28)"
+N075e · U-S-D two hundred and twenty thousand: one hundred and ten per cent of the C-I-F value. Two hundred thousand, times, one point one, equals. That's Article twenty-eight; anything below it is a discrepancy.
+> 1 N: keys "200000 × 1.1 = 220,000" · "110 % of CIF (Art. 28)"
 
 N075f · Step three: the exporter presents complying documents at two in the afternoon on Tuesday, 28 October 2025. What is your branch's last day to examine them and send any refusal notice? Remember you are closed on Saturdays and Sundays.
 > 1 S: "Step 3: presented Tue 28 Oct, 2 PM · last day to refuse?" · H: 6 s
@@ -347,7 +339,7 @@ N079 · That's a bank-to-bank reimbursement. Its rule book is U-R-R seven twenty
 > 1 C: card "URR 725 · ICC · in force 1 Oct 2008 · applies when the authorisation says so" [F19, F20]
 
 N079a · U-R-R seven twenty-five appeared as a no-options question in December 2023 and returned in December 2026. Watch the trap when there are no options to pick from: do not write a U-C-P number or an older publication number: bank-to-bank reimbursements are governed by U-R-R seven twenty-five.
-> 1 S: badge "no options: Dec 2023 · Dec 2026" · trap "URR 400 ✗ · URR 725 ✓"
+> 1 S: badge "no options: Dec 2023 · Dec 2026" · trap "URR 400 ✗ (a coaching slip; 400 was UCP) · URR 725 ✓"
 
 N080 · Four words. The issuing bank, Hamburg. The claiming bank, her Indian bank. The reimbursing bank, New York. And the reimbursement authorisation.
 > 1 S: three labels appear "issuing · claiming · reimbursing" · 2 C: card "reimbursement authorisation" [F20]
@@ -404,10 +396,10 @@ N089g · The negotiating bank bears the risk; it should have negotiated under re
 > 1 N: "negotiating bank's risk · under reserve"
 
 N089h · Four, no-options numerical. A credit on C-I-F terms for U-S-D one hundred and fifty thousand says nothing about the insurance percentage. What is the minimum insurance cover in U-S dollars?
-> 1 S: Q4 card "CIF USD 150,000 · cover silent" · keys "150000 × 1.1 =" · H: 5 s
+> 1 S: Q4 card "CIF USD 150,000 · cover silent" · H: 5 s
 
 N089i · U-S-D one hundred and sixty-five thousand: one hundred and ten per cent of one hundred and fifty thousand.
-> 1 N: "USD 165,000"
+> 1 N: "150000 × 1.1 = USD 165,000"
 
 N089j · Five, no-options date count. A branch with working hours ten to four, closed only on Sundays, receives documents at four-thirty in the afternoon on Thursday, 6 November 2025. What is the last banking day to send a refusal notice?
 > 1 S: Q5 card "10 to 4, Sundays closed · arrives Thu 6 Nov 2025, 4:30 PM" · H: 7 s

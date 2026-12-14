@@ -1,5 +1,6 @@
 # A10 · "Read the case" · CLASS EDITION (script c2, with cue sheet) · CASE (C)
 
+- **pq2 (2026-12-14) LOCKED: past-question pass, batch 2** (Gemini audit + edits checked by Claude; `course/bfm/_batches/review_pastq2.md` 0 H / 10 M / 12 L fixed).
 - **Status**: **c4 locked (2026-12-12, batch 2)**: strict Gemini listen-and-adjust 7/7 → 9/9 (`gemini_edits_batch2.md`), every edit and figure checked; content review `course/bfm/_batches/review_batch2.md` 0 H / 1 M / 2 L, all fixed (N014 back to the checklist). Previous version kept as `script_class_c3.md`. Earlier: **c3 locked**, 2026-11-21: re-review c2 ADOPT WITH FIXES (0 H, 2 M), both Mediums and the Lows applied. c2, 2026-11-21: every High and Medium of the three c1 reviews fixed (`review_ack_c1.md`). c1,
   2026-11-21. Standard style, case format: the time goes to the case questions (`course/spec/lesson_spec.md`).
 - **Plan**: `course/bfm/A/plans_A.md` §A10. Course order v4: A09 → **A10** → A11.
@@ -10,7 +11,7 @@
 - **Greeting / goodbye** (in `course/bfm/greetings.md`): greeting "Here we are again, everyone. Today, no new rules; we
   use them."; goodbye "Well worked, everyone. Sleep on the case, and I'll see you next class."
 - **Money and dates**: trade lesson, US dollars. Names (Anand; the seller, Mei), banks, amounts and the May–June 2027
-  dates are illustrative (weekdays are real 2027 weekdays; banks shut on weekends; no holidays: said on screen).
+  dates are illustrative (weekdays are real 2027 weekdays; the pq2 case and round use real 2026 weekdays, year not spoken; banks shut on weekends; no holidays: said on screen).
 - **Holds**: questions 3 s; case questions 8 s; "look at the card" 5 s; map 3–5 s per node.
 - **Say it right**: "L-C"; "U-C-P six hundred"; "I-S-P ninety-eight"; "C-N-C".
 - **Phone layout**: the case card sits on the left third, but only the line the current question needs shows at full
@@ -98,17 +99,17 @@ N016 · Yes, the twelfth is before the fourteenth. Two, count carefully. Was her
 N017 · Twelve plus twenty-one is thirty-three. May has thirty-one days, so that's the second of June. Expiry is later, so the thirty-first is fine.
 > 1 S: strip 12 May → 2 Jun circled; 31 May ticked [A09-F4]
 
+N018 · And Chennai got them on the third, after the second. Stale? No. She presented in time to the nominated bank. That's what counts.
+> 1 N: "presented to the nominated bank 31 May ✓ · reached the issuing bank later: not stale" [F18, A09-F4]
+
 N017a · Notice how the two presentation ceilings work together: documents must arrive within twenty-one calendar days of shipment, and on or before the L-C expiry date, whichever comes earlier.
 > 1 N: two ceilings "21 days from shipment" | "expiry" → "whichever is earlier"
 
-N017b · Say Mei ships on 1 June under an L-C expiring on 15 June. Twenty-one days would reach 22 June, yet presenting on 18 June is still rejected: the L-C already died on 15 June.
-> 1 S: timeline 1 Jun ship · 15 Jun expiry ✗ · 18 Jun present · 22 Jun (21 days)
+N017b · Say another exporter ships on 1 June under an L-C expiring on 15 June. Twenty-one days would reach 22 June, yet presenting on 18 June is still refused: the L-C died on 15 June.
+> 1 S: a new strip "another exporter": 1 Jun ship · 15 Jun expiry ✗ · 18 Jun present · 22 Jun (21 days)
 
 N017c · That exact expiry rejection came up as a full case in June 2026. Don't mix up twenty-one calendar days for presenting with five banking days for examining. And under U-C-P six hundred, an ordinary closure moves expiry to the next banking day; force majeure gives no extension at all.
 > 1 S: badge "Jun 2026: rejected for expiry" · card "21 calendar to present · 5 banking to check · closure → next banking day · force majeure → none"
-
-N018 · And Chennai got them on the third, after the second. Stale? No. She presented in time to the nominated bank. That's what counts.
-> 1 N: "presented to the nominated bank 31 May ✓ · reached the issuing bank later: not stale" [F18, A09-F4]
 
 N019 · [seriously] The method that wins case questions: run the checklist before you read the options.
 > 1 S: finished parts dim to grey
@@ -235,7 +236,7 @@ N040k · Refuse. Seven September is within twenty-one days of shipment, but the 
 N040l · Step four: your bank is closed on Saturday and Sunday. By what date must your desk send its single refusal notice?
 > 1 S: "Step 4: last day for the refusal notice?" · H: 6 s
 
-N040m · Monday, 14 September. Five banking days following Monday the seventh: Tuesday 8, Wednesday 9, Thursday 10, Friday 11, Monday 14. State the late presentation in that one notice, or your branch is precluded from refusing.
+N040m · Monday, 14 September. Five banking days following Monday the seventh: Tuesday 8, Wednesday 9, Thursday 10, Friday 11, Monday 14. State the late presentation in that one notice; a bank that misses the notice risks being precluded.
 > 1 N: days Tue 8, Wed 9, Thu 10, Fri 11, (Sat, Sun ✗), Mon 14 Sep boxed
 
 N040n · So in a two-shipment case, judge each shipment on its own documents, its own twenty-one-day clock, and the shared expiry. A clean first shipment never rescues a late second one.
@@ -285,8 +286,8 @@ N053 · Many mix this with U-C-P. U-C-P six hundred gives a hard five banking da
 N053a · One more I-S-P difference. If the bank is closed on the standby's last day, the supplier gets thirty calendar days after it reopens, unless the standby says otherwise.
 > 1 N: "ISP98 3.14: closed on last day → +30 calendar days after reopening · UCP: Art. 29 / 36" [F11]
 
-N053b · The trap here: options blend the two books. They give a standby only the next banking day on closure, or a hard seven-day window. Under I-S-P ninety-eight, three business days is always timely, beyond seven always late, and closure on the last day gives thirty calendar days after reopening.
-> 1 S: trap card "standby: next banking day ✗ · hard 7 days ✗ → ISP98: 3 timely · 7+ late · closure: 30 days"
+N053b · The trap: options give a standby only the next banking day on closure, or a hard limit. I-S-P ninety-eight gives neither.
+> 1 S: trap card "standby: next banking day ✗ · hard limit ✗"
 
 N054 · Changed facts, fresh answers. One. Transferable L-C: how many times?
 > 1 S: card "transferred how many times?" · H: 3 s
@@ -309,10 +310,10 @@ N059 · No. Without recourse. Two. Refusal notice sent on day three. On day four
 > 1 N: "no ✓" · H: 8 s
 
 N060 · No. One notice, every discrepancy.
-> 1 N: "no ✓" · H: 4 s
+> 1 N: "no ✓"
 
-N060a · Before we draw the map, five past-exam questions, fresh scenarios, mixed formats.
-> 1 S: title "Past-exam round · 5 questions"
+N060a · Before we draw the map, four past-exam questions, fresh scenarios, mixed formats.
+> 1 S: title "Past-exam round · 4 questions"
 
 N060b · Question one, statement check. An Ahmedabad importer opens an L-C through its bank in favour of a German machinery exporter, routed through a Frankfurt bank that only forwards the credit. Statement one: the Ahmedabad bank is the issuing bank. Statement two: the German exporter is the applicant. Statement three: the Frankfurt bank is the advising bank with no obligation to pay. Which statements are correct?
 > 1 S: Q1 card three statements: Ahmedabad bank · German exporter · Frankfurt bank · H: 6 s
@@ -326,26 +327,20 @@ N060d · Question two, no options, the exact date. Goods are shipped on board on
 N060e · 28 October. Ten plus twenty-one reaches 31 October, but the expiry comes first.
 > 1 N: "10 + 21 = 31 Oct · expiry 28 Oct first"
 
-N060f · Question three, no options, the exact figure. A C-I-F L-C asks for insurance at one hundred and ten per cent, and the invoice is for ninety thousand dollars. Minimum cover?
-> 1 S: Q3 card "CIF · 110 % · invoice USD 90,000" · keys "90000 × 1.1 =" · H: 5 s
-
-N060g · Ninety-nine thousand dollars. Ninety thousand, times, one point one, equals.
-> 1 N: "USD 99,000"
-
-N060h · Question four, short case. Discrepant documents reach the issuing bank on Tuesday, 3 November, and the bank shuts only on Saturday and Sunday. The bank writes to the applicant for a waiver on Thursday, 5 November, and hears nothing back. By what date must the bank send its refusal notice?
+N060h · Question three, short case. Discrepant documents reach the issuing bank on Tuesday, 3 November, and the bank shuts only on Saturday and Sunday. The bank writes to the applicant for a waiver on Thursday, 5 November, and hears nothing back. By what date must the bank send its refusal notice?
 > 1 S: Q4 card "arrive Tue 3 Nov · waiver asked Thu 5 Nov · Sat/Sun closed" · H: 6 s
 
 N060i · Tuesday, 10 November. Asking for a waiver never pauses the five banking days: Wednesday 4, Thursday 5, Friday 6, Monday 9, Tuesday 10.
 > 1 N: Wed 4, Thu 5, Fri 6, Mon 9, Tue 10 Nov boxed · "waiver: clock keeps running"
 
-N060j · Question five, standby twist. A standby under I-S-P ninety-eight expires on a Friday when the bank is closed, and the bank reopens on Monday, 12 October. If the standby says nothing else, how many calendar days after reopening does the beneficiary get to present?
+N060j · Question four, standby twist. A standby under I-S-P ninety-eight expires on a Friday when the bank is closed, and the bank reopens on Monday, 12 October. If the standby says nothing else, how many calendar days after reopening does the beneficiary get to present?
 > 1 S: Q5 card "ISP98 standby · last day closed · reopens Mon 12 Oct" · H: 5 s
 
 N060k · Thirty calendar days after reopening. U-C-P six hundred gives the next banking day; I-S-P ninety-eight gives thirty calendar days.
 > 1 N: "UCP: next banking day · ISP98: 30 calendar days"
 
 N060l · Now put the map together yourself. First node: the case checklist.
-> 2 M: branch "Trade documents", new nodes "case checklist · stop payment · waiver and loss · variants" empty
+> 1 M: branch "Trade documents", new nodes "case checklist · stop payment · waiver and loss · variants" empty · H: 4 s
 
 N061 · U-C-P, the banks, how paid, the dates, what's asked. Second node: stop payment.
 > 1 M: node "case checklist" fills · H: 4 s

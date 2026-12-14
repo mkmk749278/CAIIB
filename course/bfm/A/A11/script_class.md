@@ -1,5 +1,6 @@
 # A11 · "From the first form to the last dollar" · CLASS EDITION (script c3, with cue sheet)
 
+- **pq2 (2026-12-14) LOCKED: past-question pass, batch 2** (Gemini audit + edits checked by Claude; `course/bfm/_batches/review_pastq2.md` 0 H / 10 M / 12 L fixed).
 - **Status**: **c5 locked (2026-12-12, batch 2)**: strict Gemini listen-and-adjust 7/7 → 9/9 (`gemini_edits_batch2.md`), every edit and figure checked; content review `course/bfm/_batches/review_batch2.md` ADOPT, no findings. Previous version kept as `script_class_c4.md`. Earlier: **c4 locked**, 2026-12-02: IIBF-book check (`research/bfm/depth/book_check_A5.md`): EDF-waiver note on the exempt-list trap (S5); cue sheet only, spoken lines and voice page unchanged. **c3**, 2026-11-22: re-review c2 ADOPT WITH FIXES (0 H, 1 M), the Medium (cuts) and Lows applied; N005a, N055, N073 dropped. c2, 2026-11-22: every High and Medium of the three c1 reviews fixed (`review_ack_c1.md`). c1, 2026-11-22. Standard style (`course/spec/lesson_spec.md`): concepts, one date calendar, no sums
   beyond counting months.
 - **Plan**: `course/bfm/A/plans_A.md` §A11 (split v4: A11 rules, A11b finance). Course order v4: A10 → **A11** → A11b.
@@ -123,11 +124,8 @@ N022 · For an individual, at any amount. For a firm or company, if the remittan
 N023 · Who needn't declare? Many of you will remember a long exempt list from older books: samples, gifts. The new rules keep just one: a traveller's personal effects.
 > 1 C: trap card "long exempt list (old MD) ✗ superseded 1 Oct 2026 · traveller's personal effects: not an exporter ✓" [F7] · 2 N: "also gone with the old MD: EDF waiver limits (2 %; gems and jewellery ₹1 cr or 2 %) ✗ · status holders' free-of-cost limit is the FTP's own rule (later lesson)" [F14; A14 F29] (c4, book check S5)
 
-N023a · Older books listed separate declaration forms and a long exempt list covering trade samples, gifts up to a value, ship stores, and goods for repair; the 2026 regulations superseded that Master Direction so every export uses the single E-D-F and only a traveller's personal effects stay outside the exporter definition.
-> 1 S: trap card "old forms GR/PP/SOFTEX/SDF · exempt list (samples, gifts…) ✗ → one EDF · only a traveller's personal effects outside"
-
-N023b · So a garment firm sending free sample shirts abroad today files the E-D-F like any other export; the sample exemption is gone. Questions still pair the old form names or the old gift exemption against the 2026 rules: check which rule book the option belongs to.
-> 1 N: courier box "free samples → EDF like any export"
+N023b · So a garment firm sending free sample shirts abroad today files the E-D-F like any other export; the old exempt list for samples and gifts is gone. Questions still pair the old exemptions against the 2026 rules: check which rule book the option belongs to.
+> 1 N: courier box "free samples → EDF like any export" · trap "old exempt list ✗"
 
 N024 · Before the goods move, check yourself. One. Who issues the I-E-C?
 > 1 S: card "IEC issued by?" · H: 3 s
@@ -176,9 +174,6 @@ N036 · And her shipping documents? Older books say: give them to the bank withi
 N036a · That old twenty-one-day time limit from the date of shipment showed up as recently as December 2025, before the 2026 rules took over.
 > 1 S: badge "Dec 2025: 21 days" (old rule)
 
-N036b · In options, twenty-one days is now a classic distractor. Under the 2026 regulations, the A-D bank's own published policy and standard operating procedure sets the document timeline, not a fixed R-B-I cap.
-> 1 S: trap card "21 days ✗ → AD's own policy and SOP sets the timeline"
-
 N037 · Every A-D bank must have that policy: documents, timelines, charges, on its website. And it can't charge her any fee or penalty when she's late under these regulations.
 > 1 C: card "AD policy + SOP: documents · timelines · charges" · 2 N: "on its website · no charge or penalty for her regulatory delay" [F20]
 
@@ -225,12 +220,6 @@ N049a · Watch the overseas warehouse trap. Older questions paired nine months f
 
 N050 · And project exports, like building a bridge abroad, follow the contract's payment terms. There's no separate period for special economic zone units.
 > 1 N: "project exports: per contract · no separate SEZ / EOU period" [F11]
-
-N050a · Notice also what is not part of realising an export bill: surrendering an import or export licence with D-G-F-T. Realisation is strictly an R-B-I and A-D bank foreign-exchange process tracked in E-D-P-M-S, while D-G-F-T sits on the trade-policy side.
-> 1 N: two lanes "DGFT: trade policy, licences" | "RBI + AD: realisation, EDPMS"
-
-N050b · In December 2023, a trick statement on export bill realisation slipped in surrendering a licence with D-G-F-T as the odd one out. For example, when our Tiruppur exporter receives dollars from Hamburg, her bank checks that the deal is genuine and closes E-D-P-M-S: she never surrenders any licence to D-G-F-T to realise the bill.
-> 1 S: badge "Dec 2023: odd one out" · licence surrender ✗ under "realisation"
 
 N051 · Hamburg is late. Who can give her more time: R-B-I, or her bank?
 > 1 S: two buttons "RBI" · "AD bank" · H: 3 s
@@ -300,11 +289,8 @@ N069a · Her bill is far above rupees ten lakh, so she needs that approval. Up t
 N070 · Many of you learnt: self write-off five per cent, status holders ten. That table went with the old Master Direction.
 > 1 C: trap card "self write-off 5% / status holder 10% / AD 10% (base: last calendar year's realisation) ✗ superseded 1 Oct 2026 · AD allows reduction ✓" [F14] · 2 B: cross out "5% / 10%"
 
-N070b · Under that superseded table, a regular exporter could self write-off up to five per cent of the previous calendar year's realised exports, status holders up to ten per cent, and the A-D bank up to ten per cent. The 2026 rules replaced write-off with reduction in value so the bank evaluates genuine short-realisation directly, while keeping small bills up to rupees ten lakh simple on the exporter's own declaration.
-> 1 S: old table greyed "self 5 % · status holder 10 % · AD 10 %" → "2026: reduction in value · up to ₹10 lakh on declaration"
-
-N070c · If a question quotes five per cent of previous calendar year exports, recognise it as the old Master Direction rule, not the 2026 reduction rule.
-> 1 S: trap card "5 % of last year's exports = old MD ✗"
+N070b · Under that table, a regular exporter could write off up to five per cent of last calendar year's realised exports, status holders ten, the A-D bank ten. Today it's reduction in value, decided by her bank.
+> 1 S: old table greyed "self 5 % · status holder 10 % · AD 10 %" → "2026: reduction in value"
 
 N070a · Notice ten lakh three times. Services: payment details count as the E-D-F. E-D-P-M-S: close on her word. Reduction: on her word.
 > 1 C: card "₹10 lakh: deemed EDF (services, non-individuals) · EDPMS closure on declaration · reduction on declaration" [F6, F10, F14] · H: 3 s
@@ -315,10 +301,10 @@ N071 · Another way out. She also buys fabric from Hamburg's sister company. Can
 N072 · Yes. Her bank may allow set-off against imports from the same buyer, or its group and associate companies. Within the realisation period.
 > 1 C: card "set-off: export receivable vs import payable · same party or its overseas group / associates · within the (extended) realisation period" [F15]
 
-N072a · Older books barred setting off goods exports against service imports and insisted both bills fall in the same calendar year; the 2026 regulations dropped both conditions while keeping group and associate set-off inside the realisation or extended period. For instance, our exporter can now ask her bank to set off her shirt export receivable against a design-service invoice payable to Hamburg's group company, as long as it falls within her nine-month window.
-> 1 N: set-off arrows "shirt receivable ⇄ design-service payable (group company)" ✓ · "same calendar year" ✗
+N072a · And the set-off can match goods against services. Our exporter can ask her bank to set off her shirt receivable against a design-service invoice payable to Hamburg's group company, as long as it falls inside her nine-month window.
+> 1 N: set-off arrows "shirt receivable ⇄ design-service payable (group company)" ✓ · "inside the realisation period"
 
-N072b · Watch for NOT-correct statements on set-off. Under the 2026 rules, goods-against-services set-off is no longer barred, and group-company set-off is allowed.
+N072b · Watch for NOT-correct statements on set-off: one claiming goods can't be set off against services, or that group companies are excluded. Both are wrong.
 > 1 S: trap card "goods vs services barred ✗ · group set-off ✓"
 
 N074 · And if the money never comes? A full year past her realisation deadline, still unpaid. What happens to her next exports?
@@ -338,6 +324,26 @@ N078 · Five working days. Two, a set-off. Her bill is still inside the nine mon
 
 N079 · Yes, group and associates, within the realisation period. And remember who closes the loop: every export stays open in E-D-P-M-S until her bank closes it.
 > 1 N: "group ✓ · within the (extended) realisation period" · 2 S: the EDPMS screen; chapter-four lines dim to grey
+
+N050a · Notice also what is not part of realising an export bill: surrendering an import or export licence with D-G-F-T. Realisation is strictly an R-B-I and A-D bank foreign-exchange process tracked in E-D-P-M-S, while D-G-F-T sits on the trade-policy side.
+> 1 N: two lanes "DGFT: trade policy, licences" | "RBI + AD: realisation, EDPMS"
+
+N050b · In December 2023, a trick statement on export bill realisation slipped in surrendering a licence with D-G-F-T as the odd one out. For example, when our Tiruppur exporter receives dollars from Hamburg, her bank checks that the deal is genuine and closes E-D-P-M-S: she never surrenders any licence to D-G-F-T to realise the bill.
+> 1 S: badge "Dec 2023: odd one out" · licence surrender ✗ under "realisation"
+
+## Close
+
+N080 · Quick mix. One. Goods invoiced in rupees, shipped on the fifth of April. Realise by?
+> 1 S: story card · H: 6 s
+
+N081 · The fifth of April next year: twelve months. Two. A shipping bill of rupees six lakh is paid. Can her bank close the entry on her word alone?
+> 1 N: "5 Apr next year ✓" · H: 6 s
+
+N082 · Yes, up to ten lakh. Three. Unpaid a full year past the realisation deadline. How must she export now?
+> 1 N: "declaration ✓" · H: 6 s
+
+N083 · Full advance, or an irrevocable L-C.
+> 1 N: "advance or LC ✓"
 
 N079a · Now a branch case in today's style. You sit at the forex desk of South Bank, an A-D bank, in April 2027. A garment exporter brings three export files in one morning, and you check each one under the 2026 regulations.
 > 1 S: title "Branch case · South Bank forex desk · three files"
@@ -366,21 +372,7 @@ N079h · File three: an older Berlin bill is still unpaid more than a year after
 N079i · No. Unpaid beyond one year from the due date, the self-acting rule applies on its own: no open-account shipment. She may export only against full advance payment or an irrevocable L-C.
 > 1 N: stamp "advance or irrevocable LC only"
 
-## Close
-
-N080 · Quick mix. One. Goods invoiced in rupees, shipped on the fifth of April. Realise by?
-> 1 S: story card · H: 6 s
-
-N081 · The fifth of April next year: twelve months. Two. A shipping bill of rupees six lakh is paid. Can her bank close the entry on her word alone?
-> 1 N: "5 Apr next year ✓" · H: 6 s
-
-N082 · Yes, up to ten lakh. Three. Unpaid a full year past the realisation deadline. How must she export now?
-> 1 N: "declaration ✓" · H: 6 s
-
-N083 · Full advance, or an irrevocable L-C.
-> 1 N: "advance or LC ✓" · H: 4 s
-
-N083a · Before the closing map, seven past-exam questions, rewritten for the 2026 rules.
+N083a · Now seven past-exam questions, rewritten for the 2026 rules.
 > 1 S: title "Past-exam round · 7 questions"
 
 N083b · One, a direct fact. Who must obtain an Importer-Exporter Code from D-G-F-T for trade in goods?
@@ -404,8 +396,8 @@ N083g · C is incorrect. Realisation is an R-B-I and A-D bank process tracked in
 N083h · Four, another NOT-correct check. Under the 2026 regulations, which statement about set-off of export receivables against import payables is NOT correct? A: set-off with overseas group or associate companies is permitted. B: set-off must happen within the realisation or extended period. C: export of goods cannot be set off against import of services. D: the A-D bank may approve the set-off.
 > 1 S: Q4 card A–D on set-off · H: 6 s
 
-N083i · C is NOT correct. The 2026 rules dropped the old goods-against-services bar and the same-calendar-year condition while keeping group and associate set-off inside the realisation window.
-> 1 N: C ✗ "goods vs services now allowed"
+N083i · C is NOT correct. Goods may be set off against services, and group and associate set-off is allowed, inside the realisation or extended period.
+> 1 N: C ✗ "goods vs services allowed"
 
 N083j · Five, a branch scenario. An exporter submits shipping documents to her A-D bank twenty-five days after shipment and worries about an R-B-I late penalty. Under the 2026 regulations, does R-B-I fix a twenty-one-day cap or allow the bank to charge a regulatory delay penalty?
 > 1 S: Q5 card "documents 25 days after shipment · RBI penalty?" · H: 6 s
@@ -426,7 +418,7 @@ N083o · From the date of sale, 1 May, for nine months. Not fifteen months from 
 > 1 N: "9 months from sale ✓ · 15 from shipment ✗"
 
 N083p · Now walk the shipment again as a map. First node: two regulators.
-> 2 M: branch "Exporters: rules", new nodes "regulators · declare · receive · realise · EDPMS" empty
+> 1 M: branch "Exporters: rules", new nodes "regulators · declare · receive · realise · EDPMS" empty · H: 4 s
 
 N084 · D-G-F-T and the I-E-C; R-B-I and the twenty twenty-six rules. Second node: declare.
 > 1 M: node "regulators" fills · H: 4 s
