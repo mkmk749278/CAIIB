@@ -22,33 +22,27 @@ To bring the script to full 2026 exam readiness without introducing any unverifi
 ## Edits
 
 ```
-N027 + | Watch how examiners frame pledges in statement checks or EXCEPT questions: they slip in an overseas-bank pledge funding an Indian subsidiary as allowed, swap "whichever is less" in section nineteen-two to "whichever is higher", or test invocation-date pricing instead of creation-date pricing.
-N051 + | In statement-based questions on reporting, watch three classic flips: putting F-C-T-R-S onus on the non-resident instead of the resident party, making a non-repatriable non-resident's sale to a resident reportable when it is exempt, and dragging an entity holding only share application money into the fifteen July F-L-A Return.
-N058 + | Because late-fee sums often appear as option-less typed numericals, you cannot back-solve from choices: missing the upward month round on n, forgetting to round the final fee upwards to the next hundred, or slipping a zero between crore and lakh loses the mark outright.
-N091 + | Now let's work a realistic branch case study in today's exam style. Suppose Deccan Precision Limited, an unlisted Indian company at a Bengaluru A-D bank branch, receives three crore rupees as F-D-I equity subscription from Kestrel Holdings of Singapore through a Special Rupee Vostro Account.
-N091 + | Deccan Precision allots the equity shares forty-nine days later, but files Form F-C-G-P-R four months and five days after the thirty-day due date. Meanwhile, Kestrel Holdings wants to pledge its allotted shares to an R-B-I-registered N-B-F-C for a bona-fide working capital loan to Deccan Precision. Deccan Precision holds no other foreign investment.
-N091 + | Step one: is the Special Rupee Vostro Account a permitted receipt channel, and is allotment on Day forty-nine compliant under FEMA? [hold 5s]
-N091 + | Yes on both counts. Special Rupee Vostro Accounts are allowed since January 2025, and Day forty-nine sits comfortably inside the sixty-day allotment window.
-N091 + | Step two, as an option-less numerical: compute the exact Late Submission Fee payable on the three crore rupee Form F-C-G-P-R filed four months and five days late. [hold 12s]
-N091 + | Four months and five days rounds upwards to five months, so n is five divided by twelve, which is zero point four two. On your calculator, type three crore, press times, zero point zero two five, press per cent: seven thousand five hundred. Press times, zero point four two, equals: three thousand one hundred fifty. Press plus, seven thousand five hundred, equals: ten thousand six hundred fifty. Round upwards to the nearest hundred: ten thousand seven hundred rupees, payable within thirty days.
-N091 + | Step three: can the A-D bank clear Kestrel Holdings' share pledge to the R-B-I-registered N-B-F-C without R-B-I approval, and if invocation later causes a credit concentration breach, how many days does the N-B-F-C get to sell and cure it? [hold 6s]
-N091 + | Yes—that is route four under Rule nine-eight, cleared at the A-D desk with a prior Board resolution, post-use auditor certificate, and SEBI disclosures. On a concentration breach after invocation, the N-B-F-C gets thirty days from invocation to sell and cure it.
-N091 + | Step four: must Deccan Precision file the annual F-L-A Return on F-L-A-I-R by fifteen July? [hold 4s]
-N091 + | Yes, because it holds repatriable F-D-I equity shares—only entities holding solely share application money or solely non-repatriable shares skip F-L-A.
-N091 + | One branch file, four exam-style checks—all solved directly from today's three trays.
-N096 + | Before our final recap, let's run a six-question exam-style practice round built on today's question formats.
-N096 + | Question one, statement check. Statement one: a non-resident may pledge Indian shares to an overseas bank to fund an Indian subsidiary. Statement two: under Banking Regulation Act section nineteen-two, a bank's holding even as pledgee is capped at thirty per cent of the company's paid-up capital or thirty per cent of the bank's own paid-up capital and reserves, whichever is less. Statement three: on pledge invocation, sectoral caps and pricing rules of the pledge creation date apply. Which statements are correct? [hold 7s]
-N096 + | Statements two and three only—statement one is false because overseas-bank pledge loans are strictly for genuine business abroad and never for investment in India.
-N096 + | Question two, EXCEPT format. All of the following carry a thirty-day reporting window EXCEPT one: Form F-C-G-P-R on equity issue, Form L-L-P One on receipt of consideration, Form C-N on convertible-note transfer, or Form F-C-T-R-S on share transfer. Which one is the exception? [hold 6s]
-N096 + | Form F-C-T-R-S—it is a sixty-day transfer form due within sixty days of transfer or payment, whichever is earlier, while the other three are thirty-day forms.
-N096 + | Question three, option-less numerical. A company files Form D-I for one point two crore rupees two months and twenty days late. Compute the exact Late Submission Fee payable. [hold 12s]
-N096 + | Eight thousand three hundred rupees. Two months and twenty days rounds up to three months, so n is zero point two five; one point two crore times zero point zero two five per cent is three thousand, times zero point two five is seven hundred fifty, plus seven thousand five hundred equals eight thousand two hundred fifty, which rounds upwards to eight thousand three hundred.
-N096 + | Question four, mini-case. A non-resident holding Indian shares on a non-repatriable basis sells them to a resident individual. Who must file Form F-C-T-R-S, and within how many days? [hold 6s]
-N096 + | Nobody files Form F-C-T-R-S—a transfer between a non-repatriable non-resident and a resident is exempt from F-C-T-R-S reporting.
-N096 + | Question five, branch scenario. An Indian company receives F-D-I subscription money, misses the sixty-day allotment window, and refunds on Day eighty-two with full Companies Act delayed-refund interest. Is the company free of FEMA contravention? [hold 6s]
-N096 + | No—refund must happen within fifteen days after the sixty-day window, by Day seventy-five, and paying Companies Act interest does not cure a late refund under FEMA.
-N096 + | Question six, statement check. Statement one: an A-D bank verifies an S-M-F form within five working days of auto-acknowledgement. Statement two: a Valuation Certificate for F-C-G-P-R may be up to one hundred eighty days old on the investment date. Statement three: a company with unaudited accounts on fifteen July still files provisional F-L-A figures by fifteen July and revises after audit with R-B-I approval. Which statements are correct? [hold 7s]
-N096 + | Statements one and three only—statement two is false because the Valuation Certificate can be at most ninety days old on the investment date.
+N027 + | Examiners test pledges with statements or an EXCEPT question. Three favourite flips: an overseas-bank pledge said to fund an Indian subsidiary, "whichever is less" in section nineteen-two turned into "whichever is higher", and invocation-date rules put in place of creation-date rules.
+N051 + | In reporting statements, watch three flips: the F-C-T-R-S duty put on the non-resident instead of the resident party, a non-repatriable seller's sale to a resident called reportable, and an entity with only share application money dragged into the F-L-A Return.
+N058 + | Late-fee sums now often come with no options, so you cannot work back from the choices. The marks go on three slips: not rounding the months up, not rounding the fee up to the next hundred, and a zero lost between crore and lakh.
+N096 + | Before the round, one branch file in today's style. Nilgiri Precision Limited, an unlisted company, banks with South Bank in Bengaluru. It receives three crore rupees of F-D-I equity money from Kestrel Holdings of Singapore.
+N096 + | Step one: Nilgiri allots the shares on day forty-nine. In time? [hold 4s]
+N096 + | Yes. Allotment is due within sixty days of receiving the money, so day forty-nine is inside.
+N096 + | Step two: Nilgiri files Form F-C-G-P-R four months and five days after its due date. Find the Late Submission Fee, no options given. [hold 12s]
+N096 + | Four months and five days rounds up to five months: five divided by twelve is zero point four two, to two decimals. Three crore times zero point zero two five per cent is seven thousand five hundred; times zero point four two is three thousand one hundred fifty; plus seven thousand five hundred is ten thousand six hundred fifty. Rounded up to the next hundred: ten thousand seven hundred rupees.
+N096 + | Step three: two years later Kestrel sells some shares to a resident buyer in India. Which form, who files, and within how many days? [hold 8s]
+N096 + | Form F-C-T-R-S, filed by the resident party, within sixty days of the transfer or the payment, whichever is earlier.
+N096 + | Step four: must Nilgiri file the F-L-A Return by fifteen July? [hold 4s]
+N096 + | Yes. It holds repatriable F-D-I shares. Only entities with just share application money, or just non-repatriable shares, skip it.
+N096 + | Now the past-exam round: four questions in today's forms.
+N096 + | Question one, three statements. One: a non-resident may pledge Indian shares to an overseas bank to fund an Indian subsidiary. Two: under section nineteen-two of the Banking Regulation Act, a bank's holding, even as pledgee, is capped at thirty per cent of the company's paid-up capital or thirty per cent of its own paid-up capital and reserves, whichever is less. Three: on invocation, the caps and pricing rules of the pledge creation date apply. Which are correct? [hold 10s]
+N096 + | Two and three. An overseas-bank pledge is only for genuine business abroad, never for investment in India.
+N096 + | Question two, the EXCEPT form. All of these are thirty-day forms EXCEPT one: Form F-C-G-P-R, Form L-L-P One, Form C-N on a convertible-note transfer, Form F-C-T-R-S. Which one? [hold 8s]
+N096 + | Form F-C-T-R-S. It is a sixty-day transfer form.
+N096 + | Question three: a non-resident who holds Indian shares on a non-repatriable basis sells them to a resident. Who files Form F-C-T-R-S? [hold 6s]
+N096 + | Nobody. That sale is exempt from F-C-T-R-S.
+N096 + | Question four, three statements. One: the A-D bank verifies an S-M-F form within five working days. Two: a Valuation Certificate may be up to one hundred eighty days old on the investment date. Three: a company with unaudited accounts on fifteen July files provisional F-L-A figures and revises them after audit with R-B-I approval. Which are correct? [hold 10s]
+N096 + | One and three. The Valuation Certificate can be at most ninety days old.
 ```
 
 ## Facts to add
