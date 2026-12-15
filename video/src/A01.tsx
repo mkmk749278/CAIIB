@@ -1017,7 +1017,7 @@ export const A01: React.FC<{layer?: LayerMode}> = ({layer = 'all'}) => {
                                         <StageSlot from={S('N076r')} to={S('N076t')} transition="build" f={f}>
                                                 <LadderBuild
                                                         title="PAST EXAM Q3 · EXPORTER CANCELS FORWARD CONTRACT"
-                                                        bid="BID" ask="ASK"
+                                                        bid="85.40" ask="85.42"
                                                         rungs={[
                                                                 {id: 'bs', label: 'Bill Selling', margin: 'Import bill', value: 'TOP', side: 'sell', at: S('N076r') + 20},
                                                                 {id: 'tts', label: 'TT Selling', margin: 'Same-day out', value: f >= H('N076r') ? 'ANSWER ✓' : 'TT RUNG', side: 'sell', at: S('N076r') + 40},
