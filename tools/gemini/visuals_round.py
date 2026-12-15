@@ -83,9 +83,12 @@ def watch_parts(lid, rnd, mp4, out):
     """Gemini's sandbox downloads at most 10 MB a file (2026-12-13): cut 3-minute 720p parts, each under 10 MB."""
     w = out / "watch"
     w.mkdir(exist_ok=True)
-    sh("ffmpeg", "-v", "error", "-y", "-i", str(mp4), "-vf", "scale=-2:720,fps=15", "-c:v", "libx264", "-crf", "26",
-       "-preset", "veryfast", "-maxrate", "700k", "-bufsize", "1400k", "-c:a", "aac", "-b:a", "48k", "-ac", "1",
-       "-f", "segment", "-segment_time", "180", "-reset_timestamps", "1", str(w / f"r{rnd}_part%02d.mp4"), timeout=1800)
+    # one ffmpeg per 3-minute part: Remotion's bundled ffmpeg (used on the runners) has no segment muxer
+    dur = float(sh("ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(mp4)).stdout)
+    for i in range(int(dur // 180) + (1 if dur % 180 > 1 else 0)):
+        sh("ffmpeg", "-v", "error", "-y", "-ss", str(i * 180), "-t", "180", "-i", str(mp4), "-vf", "scale=-2:720,fps=15",
+           "-c:v", "libx264", "-crf", "26", "-preset", "veryfast", "-maxrate", "700k", "-bufsize", "1400k",
+           "-c:a", "aac", "-b:a", "48k", "-ac", "1", str(w / f"r{rnd}_part{i:02d}.mp4"), timeout=1800)
     folder = f"BFM/{lid}/renders/r{rnd}_watch"
     links = []
     for f in sorted(w.glob("*.mp4")):
