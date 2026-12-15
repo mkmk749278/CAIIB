@@ -48,6 +48,9 @@ N004 · So the risk weight decides how much capital a loan eats. Today: where th
 N005 · The first rule is simple. Risk-weighted assets, R-W-A, equal the exposure times its risk weight. And the weight depends first on who the borrower is.
 > 1 C: formula card "R-W-A = exposure × risk weight" [F2] · 2 S: the scale; a tag "who is the borrower?"
 
+N005a · That covers loans on the balance sheet, and items off it, like guarantees, once they're turned into a loan-like amount. We'll do that conversion in chapter three.
+> 1 S: two trays "on balance sheet · off balance sheet → converted" [F2, F20]
+
 N006 · India uses the standardised approach. That means R-B-I gives the weights, mostly by the borrower's credit rating from an approved agency.
 > 1 C: card "standardised approach · weights from R-B-I · by approved ratings" [F1]
 
@@ -252,6 +255,9 @@ N068 · Three haircuts. On a plain loan, the exposure haircut is zero, because a
 N069 · The collateral haircuts. Government securities: half a percent up to a year, two percent up to five years, four beyond. Top-rated corporate bonds: one, four and eight. Single A to triple B: two, six and twelve. Cash: zero. Gold: fifteen.
 > 1 S: a haircut table "Govt 0.5 / 2 / 4 · AAA–AA 1 / 4 / 8 · A–BBB 2 / 6 / 12 · cash 0 · gold 15" [F29]
 
+N069a · And four with no haircut at all: National Savings Certificates, Kisan Vikas Patra, a life policy's surrender value, and the bank's own deposits.
+> 1 C: haircut table adds a row "0 %: NSC · KVP · policy surrender value · own deposits" [F29]
+
 N070 · Put numbers on it. A loan of one hundred crore to a triple B company, against Government securities worth sixty crore, with three years left. The exposure after mitigation, and the risk-weighted assets?
 > 1 S: try card "loan ₹100 cr · BBB · Govt securities ₹60 cr, 3 years · E*? · R-W-A?" · H: 25 s
 
@@ -276,7 +282,7 @@ N076 · The guaranteed thirty at twenty percent: six. The other twenty, fifty mi
 N077 · Two guarantee rules the exam likes. The guarantee must be direct, explicit, irrevocable and unconditional. And once the loan becomes an N-P-A, the guarantee no longer counts as mitigation.
 > 1 C: card "direct · explicit · irrevocable · unconditional · loan turns N-P-A → no more relief" [F31]
 
-N078 · Last, a timing problem. What if the security or guarantee runs out before the loan does? If it has three months or less left, it doesn't count at all. Otherwise, scale it down. P a equals P, times t minus a quarter, divided by T minus a quarter. P is the protection, the security or guarantee amount; P a is the part we can count. Small t is the protection's years left; capital T is the loan's, up to five.
+N078 · Last, a timing problem. What if the security or guarantee runs out before the loan does? If it ran for less than a year to begin with, or has three months or less left, it doesn't count at all. Otherwise, scale it down, after any haircut. P a equals P, times t minus a quarter, divided by T minus a quarter. P is the protection, the security or guarantee amount; P a is the part we can count. Small t is the protection's years left; capital T is the loan's, up to five.
 > 1 C: formula card "maturity mismatch · ≤ 3 months left → ignored · original maturity < 1 year → ignored · Pa = P × (t − 0.25) ÷ (T − 0.25) · T ≤ 5" [F32]
 
 N079 · A guarantee of forty crore with two years left, on a loan with four years left. On your calculator: two minus point two five, one point seven five. Four minus point two five, three point seven five. Forty times one point seven five, seventy. Seventy divided by three point seven five: about eighteen point six seven crore of protection counts.
@@ -325,8 +331,8 @@ N092 · Two traps in that case. Giving the letter of credit a hundred percent fa
 
 ## Past-exam round
 
-N093 · Now the paper's turn: eight questions built the way recent exams build them. Jot each answer. One. A company has three ratings: double A, single A and triple B. Its risk weight?
-> 1 C: practice card "Past-exam round · 8" · 2 S: Q1, three ratings "AA · A · BBB" · H: 6 s
+N093 · Now the paper's turn: ten questions built the way recent exams build them. Jot each answer. One. A company has three ratings: double A, single A and triple B. Its risk weight?
+> 1 C: practice card "Past-exam round · 10" · 2 S: Q1, three ratings "AA · A · BBB" · H: 6 s
 
 N094 · Fifty percent: the weights are thirty, fifty and a hundred; take the second lowest. Two. For what purpose has R-B-I accredited the rating agencies?
 > 1 S: ✓ Q1 "30 · 50 · 100 → second lowest = 50 %" · 2 S: Q2 · H: 4 s
@@ -349,8 +355,14 @@ N099 · Sixty lakh: eighty times seventy-five percent. Seven. The risk weight on
 N100 · Two percent. Eight. Corporate loans one hundred and twenty lakh at a hundred percent, housing loans eighty lakh at fifty, Government securities fifty lakh at zero. Total risk-weighted assets?
 > 1 S: ✓ Q7 "2 %" · 2 S: Q8 · H: 15 s
 
-N101 · One hundred and twenty, plus forty, plus nothing: one hundred and sixty lakh. Count your right ones. A miss tells you which tray to go back to: the weights, the conversion or the collateral.
-> 1 S: ✓ Q8 "120 + 40 + 0 = 160" · 2 N: "each miss → weights, conversion or collateral → replay that part"
+N101 · One hundred and twenty, plus forty, plus nothing: one hundred and sixty lakh. Nine, statement form. One: on a plain loan, the exposure haircut is zero. Two: a currency mismatch between loan and security adds eight percent. Three: a guarantee that ran for nine months to begin with still counts, scaled down. Which are correct?
+> 1 S: ✓ Q8 "120 + 40 + 0 = 160" · 2 S: Q9 three statements · H: 6 s
+
+N101a · One and two only. Protection that ran under a year from the start doesn't count. Ten, a typed answer. An unrated company, total bank exposure eighty crore, has a term loan of fifty crore with four years left, secured by thirty crore of rupee Government securities with two years left. Type the loan's risk-weighted assets.
+> 1 S: ✓ Q9 "1 and 2" · 2 C: Q10 "loan 50 · 4 y · G-sec 30 · 2 y · unrated" · H: 15 s [F29, F32]
+
+N101b · Thirty-six point two eight crore. Two years is the up-to-five band: two percent off, twenty-nine point four. Then the timing: twenty-nine point four times one point seven five, divided by three point seven five, thirteen point seven two. Fifty minus that, thirty-six point two eight, at a hundred percent. Count your right ones. A miss tells you which tray to go back to: the weights, the conversion or the collateral.
+> 1 C: keys "30 × 2 % = 0.6 → 29.4 · 29.4 × 1.75 ÷ 3.75 = 13.72 · 50 − 13.72 = 36.28" · 2 N: "each miss → weights, conversion or collateral → replay that part" · H: 2 s [F29, F32]
 
 ## Putting it on the scale
 

@@ -117,6 +117,9 @@ N023 · Back to your three-sixty. The charge, and the risk-weighted assets?
 N024 · Three sixty times fifteen percent: fifty-four crore. And as with market risk, times twelve point five: six hundred and seventy-five crore of operational risk weighted assets, R-W-A. The third jar has something in it.
 > 1 S: the calculator "360 × 15 % = 54 · 54 × 12.5 = 675" · 2 S: answer box "charge ₹54 cr · R-W-A ₹675 cr" [F3, F6] · 3 S: the third jar fills a little
 
+N024a · Why twelve point five? It's one hundred divided by eight, Basel's eight percent minimum, and R-B-I's rules use the same twelve point five.
+> 1 C: keys "100 ÷ 8 = 12.5" [F6]
+
 N025 · Now a year that went wrong. Gross income four hundred, then minus forty, then five hundred. What happens to the bad year?
 > 1 S: a bar chart "400 · −40 · 500", the middle bar red · H: 4 s
 
@@ -173,7 +176,7 @@ N039b · And an activity that fits nowhere goes to the line with the highest cha
 N040 · Try one year. Retail banking gross income five hundred crore, commercial banking four hundred, trading and sales one hundred. That year's charge?
 > 1 S: try card "retail 500 · commercial 400 · trading 100 · that year's charge?" · H: 25 s
 
-N041 · Retail: five hundred times twelve percent, sixty. Commercial: four hundred times fifteen percent, sixty. Trading: a hundred times eighteen percent, eighteen. Together, a hundred and thirty-eight crore for that year. The charge itself is the average of three such years.
+N041 · Retail: five hundred times twelve percent, sixty. Commercial: four hundred times fifteen percent, sixty. Trading: a hundred times eighteen percent, eighteen. Together, a hundred and thirty-eight crore for that year. The charge itself is the average of three such years, and it turns into R-W-A the same way, times twelve point five.
 > 1 S: the calculator "500 × 12 % = 60 · 400 × 15 % = 60 · 100 × 18 % = 18 · 60 + 60 = 120 · 120 + 18 = 138" · 2 S: answer box "₹138 cr that year · charge = 3-year average" [F8, F9]
 
 N042 · One rule differs from B-I-A. Inside a year, a line with negative income gives a negative charge, and that can offset the other lines' charges in full. And if a whole year's total comes out negative, that year counts as zero, but it still stays in the three.
@@ -190,6 +193,9 @@ N045 · The third Basel Two method is the Advanced Measurement Approach, A-M-A. 
 
 N045a · The model must hold up at ninety-nine point nine percent confidence over one year. And insurance can cut the charge by up to twenty percent. Lesson B-twelve picks this up with the loss data itself.
 > 1 C: card "A-M-A: 99.9 % over one year · internal and external data, scenarios, control factors · 5 years of loss data · insurance up to 20 %" [F10] · 2 N: "loss events and their management → B12"
+
+N045b · Two traps around these names. If an option lists foundation I-R-B next to B-I-A, T-S-A and A-M-A, remember I-R-B is a credit-risk method from our Basel class. And Basel Three's final package replaces all three operational-risk methods with one new standardised approach; papers still ask about the old three.
+> 1 C: trap card "F-I-R-B = credit risk, not operational ✗" · 2 S: three tiles "B-I-A · T-S-A · A-M-A" merging into one "Basel III S-A" [F11]
 
 N046 · Now the one coming. From April twenty twenty-seven, R-B-I replaces B-I-A with Basel Three's new standardised approach, with no trial period alongside. It applies to commercial banks, but not small finance banks, local area banks, payments banks or regional rural banks.
 > 1 C: card "issued, coming 1 Apr 2027: Basel III standardised approach replaces B-I-A · no parallel run · not for SFBs, LABs, payments banks, RRBs" [F12]
@@ -211,6 +217,9 @@ N051 · Then the bank's own losses step in. The charge is the component times an
 
 N051a · Banks in the first slab, and bigger banks without five years of good loss data, just hold the component. The charge then goes times twelve point five, as before.
 > 1 C: card "slab 1, or < 5 years of data → charge = the component · × 12.5" [F17]
+
+N051b · And under that approach, a bank records every loss event of one lakh rupees or more.
+> 1 C: card "new S-A: loss events recorded from ₹1,00,000" [F17]
 
 N052 · For exams on rules up to December twenty twenty-six: B-I-A, fifteen percent.
 > 1 C: trap card "new approach as today's ✗ · today: B-I-A 15 %" [F12]
@@ -234,6 +243,9 @@ N057 · The Basic Indicator Approach. Now pour the jars together. Total R-W-A is
 
 N058 · A trap here. Credit risk arrives as R-W-A already. Market and operational risk arrive as charges. Only the charges get multiplied.
 > 1 C: trap card "12.5 × credit R-W-A ✗ · only the two charges × 12.5" [F7]
+
+N058a · So read the label on every figure. If the paper already gives market and operational R-W-A, not charges, just add the three.
+> 1 S: two labels "charge → × 12.5" · "R-W-A → add as is" [F7]
 
 N059 · Your turn. Credit R-W-A five thousand crore. Market-risk charge twenty crore, after scaling. Operational charge forty. Total R-W-A?
 > 1 S: try card "credit R-W-A ₹5,000 cr · market charge ₹20 cr · operational charge ₹40 cr · total R-W-A?" · H: 20 s
@@ -290,8 +302,8 @@ N075 · Two traps in that case. Reading eleven percent as "comfortably above nin
 
 ## Past-exam round
 
-N076 · The paper has asked about this risk from every side. Eight of its favourite angles; answers on paper before I give mine. One. Gross income over three years: two hundred crore, zero, and three hundred. The B-I-A charge?
-> 1 C: practice card "Past-exam round · 8" · 2 S: Q1 "200 · 0 · 300" · H: 15 s
+N076 · The paper has asked about this risk from every side. Ten of its favourite angles; answers on paper before I give mine. One. Gross income over three years: two hundred crore, zero, and three hundred. The B-I-A charge?
+> 1 C: practice card "Past-exam round · 10" · 2 S: Q1 "200 · 0 · 300" · H: 15 s
 
 N077 · Thirty-seven and a half crore: two hundred plus three hundred, five hundred, over the two good years, two hundred and fifty, times fifteen percent. Two. Under T-S-A, commercial banking gross income two hundred and forty crore. That line's charge?
 > 1 S: ✓ Q1 "200 + 300 = 500 · 500 ÷ 2 = 250 · 250 × 15 % = 37.5" · 2 S: Q2 · H: 8 s
@@ -314,8 +326,14 @@ N082 · No, insurance claims come out. Seven. Under T-S-A, one year's total acro
 N083 · As zero, and it still stays in the three years. Eight. From April twenty twenty-seven, what replaces B-I-A in India?
 > 1 S: ✓ Q7 "zero, still ÷ 3" · 2 S: Q8 · H: 3 s
 
-N084 · Basel Three's new standardised approach, built on the business indicator. Tally them. Slipped on a percentage? The tiles and the slabs are in chapter three. Slipped on income? Chapter one.
-> 1 S: ✓ Q8 "Basel III standardised approach" · 2 N: "missed a % → chapter 3 · missed income → chapter 1"
+N084 · Basel Three's new standardised approach, built on the business indicator. Nine. Which of these is not one of Basel Two's operational-risk approaches: Basic Indicator, Standardised, foundation internal ratings-based, or Advanced Measurement?
+> 1 S: ✓ Q8 "Basel III standardised approach" · 2 S: Q9 four tiles · H: 5 s
+
+N084a · Foundation internal ratings-based; that's credit risk. Ten. A bank's desk acts as escrow agent and paying agent for corporate bonds, with gross income of one hundred and sixty crore. Which business line, which beta, and that desk's charge for the year?
+> 1 S: ✓ Q9 "F-I-R-B" · 2 C: Q10 "escrow + paying agent · GI 160" · H: 8 s [F11, F8]
+
+N084b · Agency services, fifteen percent, twenty-four crore. Tally them. Slipped on a percentage? The tiles and the slabs are in chapter three. Slipped on income? Chapter one.
+> 1 C: keys "160 × 15 % = 24" · 2 N: "missed a % → chapter 3 · missed income → chapter 1" [F8]
 
 ## The jars from memory
 

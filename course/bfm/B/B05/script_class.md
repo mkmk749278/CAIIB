@@ -88,6 +88,9 @@ N017 · Two and a half years is the two-to-three band: sixty percent knocked off
 N018 · Then the deductions. Some things look like capital but can't take a loss. Goodwill and other intangibles. Losses, this year's and old ones. Tax assets that exist only because of past losses. And the bank's own shares, if it holds any. All of these come out of common equity.
 > 1 S: a hand pulling bricks out "goodwill · intangibles · losses · tax assets from losses · own shares" [F10] · 2 B: arrow "out of C-E-T 1"
 
+N018a · Two more come out too. Tax assets from timing differences, beyond ten percent of common equity, or fifteen percent together with big investments in other financial companies. And cross holdings, where two banks buy each other's capital.
+> 1 S: two more bricks pulled "timing D-T-A > 10 % (15 % with significant investments) · reciprocal cross holdings" [F10]
+
 N019 · One more item people get wrong. If a bank revalues its building upward, can the gain count? Yes, but at a discount of fifty-five percent. So only forty-five percent of the gain counts, and only if two independent valuers check the value at least once every three years. The bank chooses whether to put it in common equity or in Tier Two.
 > 1 S: a branch building with a price tag rising · 2 C: rule card "property revaluation: 55 % discount → 45 % counts · 2 valuers, every 3 years · C-E-T 1 or Tier 2, bank's choice" [F4] · 3 B: circle "discount"
 
@@ -114,11 +117,20 @@ N025 · Before the numbers, back to the bricks. Which layer takes a loss first, 
 N026 · Common equity, the bottom brick. Now, how much of each does RBI want? All as a percentage of risk-weighted assets.
 > 1 S: the bottom brick glows · 2 S: a ruler beside the stack "% of R-W-A" [F13, F15]
 
+N026a · And total risk-weighted assets means all three added: credit, plus market, plus operational.
+> 1 C: sum strip "R-W-A = credit + market + operational" [F15]
+
 N027 · Common equity at least five point five percent. Tier One at least seven. Total capital, the capital to risk-weighted assets ratio or C-R-A-R, at least nine.
 > 1 C: rule card "C-E-T 1 ≥ 5.5 · Tier 1 ≥ 7 · C-R-A-R ≥ 9" [F13] · 2 S: marks on the ruler at 5.5, 7, 9
 
 N028 · Do the subtraction. Seven minus five point five: so A-T one can fill at most one point five of the minimum. Nine minus seven: Tier Two can fill at most two.
 > 1 S: the gaps on the ruler "7 − 5.5 = 1.5 (A-T 1 max) · 9 − 7 = 2 (Tier 2 max)" [F13, F14]
+
+N028a · In rupees, take risk-weighted assets of forty thousand crore. One and a half percent is six hundred crore: the most A-T one can fill inside the seven. Two percent is eight hundred crore: the most Tier Two can fill inside the nine.
+> 1 C: keys "40000 × 1.5 % = 600 (A-T 1 room)" · "40000 × 2 % = 800 (Tier 2 room)" [F13, F14]
+
+N028b · Papers also run it backwards. Tier One three thousand six hundred crore, Tier One ratio nine percent: three six zero zero, divide by nine, times one hundred, forty thousand crore of risk-weighted assets.
+> 1 C: keys "3600 ÷ 9 × 100 = 40,000" · 2 B: arrow "ratio → R-W-A" [F15]
 
 N029 · And if a bank has extra common equity? It can fill those gaps too. Extra A-T one can fill a Tier Two gap as well. But nothing can stand in for common equity.
 > 1 B: an arrow from the bottom brick up into the gaps [F14]
@@ -131,6 +143,9 @@ N031 · Now the first buffer. The capital conservation buffer, C-C-B. Two point 
 
 N032 · On top. That's the classic mistake. The nine percent is the floor; the buffer sits above it. So common equity plus the buffer: five point five plus two point five, eight. Tier One plus the buffer: seven plus two point five, nine point five. Total capital plus the buffer: nine plus two point five, eleven point five.
 > 1 C: rule card "C-C-B 2.5 % in C-E-T 1, above the 9 % · C-E-T 1 + C-C-B = 8 · Tier 1 + C-C-B = 9.5 · C-R-A-R + C-C-B = 11.5" [F13, F17] · 2 C: trap card "C-C-B inside the 9 % ✗"
+
+N032a · So in a table of banks, test each line on its own. A bank can clear nine percent in total and still fail Tier One at seven, or fail the eleven and a half with the buffer.
+> 1 S: a three-row table, ticks and crosses per column "C-E-T 1 · Tier 1 · total · total + C-C-B" [F13, F17]
 
 N033 · Basel's own worldwide numbers are lower: common equity four point five, Tier One six, total eight, plus the same two point five buffer, so ten point five in all. India asks for one point more at each step.
 > 1 S: two rulers side by side "Basel: 4.5 · 6 · 8 · +2.5 = 10.5 | India: 5.5 · 7 · 9 · +2.5 = 11.5" [F40]
@@ -323,8 +338,8 @@ N093 · Two traps in that case. Using total capital instead of Tier One for the 
 
 ## Past-exam round
 
-N094 · The papers have put the capital stack in a few set shapes. Here are eight of them; keep a tally. One. A bank revalues its premises and the reserve is six hundred crore. How much can it count as capital?
-> 1 C: practice card "Past-exam round · 8" · 2 S: Q1 · H: 8 s
+N094 · The papers have put the capital stack in a few set shapes. Here are ten of them; keep a tally. One. A bank revalues its premises and the reserve is six hundred crore. How much can it count as capital?
+> 1 C: practice card "Past-exam round · 10" · 2 S: Q1 · H: 8 s
 
 N095 · Two hundred and seventy crore: forty-five percent of six hundred. Two, statement form. One: common equity minimum five point five percent. Two: conservation buffer two point five. Three: common equity plus buffer eight. Four: Tier One minimum nine. Which is wrong?
 > 1 S: ✓ Q1 "600 × 45 % = 270" · 2 S: Q2, four statements · H: 8 s
@@ -347,8 +362,14 @@ N100 · The credit to G-D-P gap, read with gross N-P-A growth. Seven. A Tier Two
 N101 · Forty crore. One to two years left means eighty percent knocked off; twenty percent of two hundred. Eight. In the twenty twenty-six dividend rules, what does the letter z stand for?
 > 1 S: ✓ Q7 "200 × 20 % = 40" · 2 S: Q8 · H: 4 s
 
-N102 · The bank's D-S-I-B charge, zero if it isn't one. If most of those came easily, the stack is built. If the leverage or payout sums tripped you, go back to those two chapters and work them again.
-> 1 S: ✓ Q8 "z = D-S-I-B charge" · 2 N: "most right: built · sums tripped you: chapters 2 and 4 again"
+N102 · The bank's D-S-I-B charge, zero if it isn't one. Nine, a typed answer with no options. Corporate loans of six hundred crore at a hundred percent risk weight, housing loans of six hundred crore at fifty percent, common equity forty-two crore. Type the shortfall against the five and a half percent minimum.
+> 1 S: ✓ Q8 "z = D-S-I-B charge" · 2 C: Q9 "600 @ 100 % · 600 @ 50 % · C-E-T 1 42" · H: 15 s
+
+N102a · Seven and a half crore. Risk-weighted assets six hundred plus three hundred, nine hundred. Nine hundred times five point five percent, forty-nine and a half. Less forty-two. Ten. Tier One two thousand eight hundred crore, Tier One ratio eight percent. Type the risk-weighted assets, and the most A-T one can fill inside the minimum.
+> 1 C: keys "600 + 300 = 900 · 900 × 5.5 % = 49.5 · − 42 = 7.5" · 2 C: Q10 "Tier 1 2,800 · ratio 8 %" · H: 15 s [F13, F15]
+
+N102b · Thirty-five thousand crore: two eight zero zero, divide by eight, times one hundred. One and a half percent of that, five hundred and twenty-five crore. If most of those came easily, the stack is built. If the leverage or payout sums tripped you, go back to those two chapters and work them again.
+> 1 C: keys "2800 ÷ 8 × 100 = 35,000 · 35000 × 1.5 % = 525" · 2 N: "most right: built · sums tripped you: chapters 2 and 4 again" [F13, F14]
 
 ## Building it back
 
