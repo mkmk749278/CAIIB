@@ -59,8 +59,13 @@ def stills_sheet(lid):
     sheet.save(ROOT / f".cache/{lid}_stills.jpg", quality=85)
 
 
-def gate(lid, pr):
-    sh("python3", "tools/gemini/pull_inbox.py", lid)
+def gate(lid, pr, committed=False):
+    if committed:  # Claude fixed the file after Gemini: gate the committed code, not Gemini's Drive copy
+        d = ROOT / f".cache/gemini_in/{lid}"
+        d.mkdir(parents=True, exist_ok=True)
+        (d / f"{lid}_visuals.txt").write_text((ROOT / f"video/src/{lid}.tsx").read_text())
+    else:
+        sh("python3", "tools/gemini/pull_inbox.py", lid)
     g = sh("python3", "tools/gemini/visuals_gate.py", lid, "--stills", check=False, timeout=1800)
     print(g.stdout, g.stderr[-2000:])
     rnd = next_round(lid)
@@ -136,7 +141,7 @@ def report(lid, rnd, name, pr):
 def main(a):
     pr = a[a.index("--pr") + 1] if "--pr" in a else ""
     if a[0] == "gate":
-        gate(a[1], pr)
+        gate(a[1], pr, "--committed" in a)
     elif a[0] == "report":
         report(a[1], int(a[2]), a[3], pr)
     else:

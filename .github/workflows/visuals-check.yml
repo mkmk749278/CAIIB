@@ -20,6 +20,10 @@ on:
       pr:
         description: "PR number the loop reports to"
         required: true
+      committed:
+        description: "gate the committed tsx (after Claude's fixes), not Gemini's Drive copy"
+        required: false
+        default: "false"
 
 permissions:
   contents: write
@@ -80,7 +84,7 @@ jobs:
         run: cd video && npm ci --no-audit --no-fund && pip install --quiet pillow numpy
       - id: g
         name: Pull Gemini's code and gate it
-        run: python3 tools/gemini/visuals_ci.py gate "${{ steps.w.outputs.lesson }}" --pr "${{ steps.w.outputs.pr }}"
+        run: python3 tools/gemini/visuals_ci.py gate "${{ steps.w.outputs.lesson }}" --pr "${{ steps.w.outputs.pr }}" ${{ inputs.committed == 'true' && '--committed' || '' }}
       - name: Commit the gated code to the PR branch
         if: steps.g.outputs.ok == 'true'
         run: |
