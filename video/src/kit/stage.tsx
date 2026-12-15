@@ -1,4 +1,4 @@
-// Reusable CAIIB BFM 5-zone stage kit (Theme 5 dark slate-navy desk).
+// Reusable CAIIB BFM 5-zone stage kit (Theme 5 dark slate-navy desk, r2).
 // Shared across all 79 lessons: lesson files pass content and beat frames only, never free x/y inside Zone 3.
 import React from 'react';
 import {AbsoluteFill, Easing, interpolate, useCurrentFrame} from 'remotion';
@@ -45,6 +45,7 @@ export const BLUE = {
 
 
 // Proven 5-zone frame geometry (1920 x 1080, 120 px side safe margins)
+// Zone 3 inner card area keeps >= 24 px top/bottom clearance: 1680 x 566 px (cards target >= 536 x 1680 px)
 export const Z = {
         safeX: 120,
         headerTop: 0,
@@ -54,6 +55,9 @@ export const Z = {
         sceneTop: 180,
         sceneH: 614,
         sceneW: 1680,
+        scenePadY: 24,
+        cardMinH: 536,
+        cardMaxH: 566,
         dockTop: 794,
         dockH: 136,
         captionTop: 930,
@@ -86,6 +90,19 @@ export const fitFont = (text: string, base: number, maxChars: number, floor = 48
         if (len <= maxChars) return Math.max(floor, base);
         const scaled = Math.floor((base * maxChars) / len);
         return Math.max(floor, Math.min(base, scaled));
+};
+
+
+// Monotonic numeric rate roller
+const rollRate = (val: string, p: number): string => {
+        if (p >= 0.999) return val;
+        const m = val.match(/^([^0-9]*)([0-9]+\.[0-9]+)(.*)$/);
+        if (!m) return val;
+        const dec = m[2].split('.')[1].length;
+        const target = parseFloat(m[2]);
+        const start = Math.max(0, target - 0.8);
+        const cur = start + (target - start) * p;
+        return `${m[1]}${cur.toFixed(dec)}${m[3]}`;
 };
 
 
@@ -123,7 +140,7 @@ const toneColors = (tone: Tone = 'neutral') => {
 };
 
 
-// Subtle monotonic beat-progress accent bar inside any stage card header
+// Subtle monotonic beat-progress accent bar inside any stage card
 const BeatAccentBar: React.FC<{progress: number; pulse: number; color: string}> = ({progress, pulse, color}) => {
         const pct = Math.max(8, Math.min(100, Math.round((0.12 + 0.88 * progress) * 100)));
         return (
@@ -134,7 +151,7 @@ const BeatAccentBar: React.FC<{progress: number; pulse: number; color: string}> 
                                 borderRadius: 3,
                                 background: STAGE_P.borderSoft,
                                 overflow: 'hidden',
-                                marginTop: 10,
+                                flexShrink: 0,
                         }}
                 >
                         <div
@@ -149,6 +166,23 @@ const BeatAccentBar: React.FC<{progress: number; pulse: number; color: string}> 
                 </div>
         );
 };
+
+
+// Shared full-stage card shell: always >= 536 px tall (>= 87% of Zone 3) and <= 566 px (>= 24 px top/bottom clearance)
+const cardShell = (border: string, pad = '26px 36px'): React.CSSProperties => ({
+        width: '100%',
+        minHeight: Z.cardMinH,
+        maxHeight: Z.cardMaxH,
+        boxSizing: 'border-box',
+        padding: pad,
+        borderRadius: 26,
+        background: STAGE_P.surface,
+        border: `3px solid ${border}`,
+        display: 'flex',
+        flexDirection: 'column',
+        justifyContent: 'space-between',
+        overflow: 'hidden',
+});
 
 
 // ---------------------------------------------------------------------------
@@ -490,7 +524,7 @@ export const NoteLane: React.FC<NoteLaneProps> = ({notes, pauses = [], f: fProp}
         if (!activeNote) return null;
         const o = envFade(f, activeNote.from, activeNote.to, 8);
         if (o <= 0.01) return null;
-        const writeP = prog(f, activeNote.from, Math.min(28, Math.max(12, Math.floor((activeNote.to - activeNote.from) * 0.45))));
+        const writeP = prog(f, activeNote.from, Math.min(26, Math.max(12, Math.floor((activeNote.to - activeNote.from) * 0.4))));
         const revealPct = Math.round(writeP * 100);
         const col = activeNote.color ?? STAGE_P.gold;
 
@@ -512,10 +546,13 @@ export const NoteLane: React.FC<NoteLaneProps> = ({notes, pauses = [], f: fProp}
                         <div style={{position: 'relative', display: 'inline-flex', alignItems: 'center', opacity: o}}>
                                 <span
                                         style={{
+                                                display: 'inline-block',
+                                                paddingLeft: 12,
+                                                paddingRight: 32,
                                                 fontFamily: FT.hand,
                                                 fontWeight: 700,
                                                 fontSize: 84,
-                                                lineHeight: 1,
+                                                lineHeight: 1.04,
                                                 color: col,
                                                 whiteSpace: 'nowrap',
                                                 clipPath: `inset(0 ${100 - revealPct}% 0 0)`,
@@ -747,7 +784,7 @@ export const Captions: React.FC<CaptionsProps> = ({
 
 
 // ---------------------------------------------------------------------------
-// ZONE 3 WRAPPER: StageSlot (crossfade only, zero hard cuts) + SplitStage
+// ZONE 3 WRAPPER: StageSlot (crossfade only, >= 24 px top/bottom clearance) + SplitStage
 // ---------------------------------------------------------------------------
 export const StageSlot: React.FC<{
         from: number;
@@ -770,11 +807,12 @@ export const StageSlot: React.FC<{
                                 position: 'absolute',
                                 inset: 0,
                                 opacity: o,
+                                boxSizing: 'border-box',
+                                paddingTop: Z.scenePadY,
+                                paddingBottom: endScreenSafe ? 56 : Z.scenePadY,
                                 display: 'flex',
-                                alignItems: endScreenSafe ? 'flex-start' : 'center',
+                                alignItems: 'center',
                                 justifyContent: 'center',
-                                paddingTop: endScreenSafe ? 24 : 0,
-                                paddingBottom: endScreenSafe ? 90 : 0,
                         }}
                 >
                         {children}
@@ -791,20 +829,21 @@ export const SplitStage: React.FC<{
         <div
                 style={{
                         width: '100%',
+                        height: Z.cardMaxH,
                         display: 'grid',
                         gridTemplateColumns: ratio,
-                        gap: 28,
-                        alignItems: 'center',
+                        gap: 24,
+                        alignItems: 'stretch',
                 }}
         >
-                <div>{left}</div>
-                <div>{right}</div>
+                <div style={{display: 'flex', alignItems: 'stretch'}}>{left}</div>
+                <div style={{display: 'flex', alignItems: 'stretch'}}>{right}</div>
         </div>
 );
 
 
 // ---------------------------------------------------------------------------
-// STAGE PART 1: TitleCard
+// STAGE PART 1: TitleCard (fills >= 536 x 1680 with commanding typography)
 // ---------------------------------------------------------------------------
 export type TitleCardProps = {
         kicker?: string;
@@ -819,89 +858,112 @@ export type TitleCardProps = {
 export const TitleCard: React.FC<TitleCardProps> = ({kicker, title, subtitle, badge, beats, f: fProp}) => {
         const f = fProp ?? useCurrentFrame();
         const bs = getBeatState(f, beats);
-        const titleSize = fitFont(title, 84, 24, 56);
-        const subSize = subtitle ? fitFont(subtitle, 54, 42, 48) : 54;
+        const isShort = !subtitle && !badge;
+        const titleSize = isShort ? fitFont(title, 108, 22, 72) : fitFont(title, 82, 26, 58);
+        const subSize = subtitle ? fitFont(subtitle, 56, 44, 48) : 56;
 
 
         return (
                 <div
                         style={{
-                                width: '100%',
-                                padding: '44px 52px',
-                                borderRadius: 28,
-                                background: STAGE_P.surface,
-                                border: `3px solid ${bs.pulse > 0.1 ? STAGE_P.gold : STAGE_P.border}`,
-                                display: 'flex',
-                                flexDirection: 'column',
+                                ...cardShell(bs.pulse > 0.1 ? STAGE_P.gold : STAGE_P.border, isShort ? '48px 56px' : '32px 48px'),
                                 alignItems: 'center',
                                 textAlign: 'center',
-                                gap: 20,
                         }}
                 >
-                        {kicker && (
+                        {kicker ? (
                                 <div
                                         style={{
                                                 fontFamily: FT.mono,
                                                 fontWeight: 700,
-                                                fontSize: 48,
+                                                fontSize: isShort ? 56 : 48,
                                                 lineHeight: 1.05,
                                                 color: STAGE_P.gold,
-                                                letterSpacing: 1.2,
+                                                letterSpacing: 1.4,
                                         }}
                                 >
                                         {kicker}
                                 </div>
+                        ) : (
+                                <div style={{height: 8}} />
                         )}
+
+
                         <div
                                 style={{
-                                        fontFamily: FT.sans,
-                                        fontWeight: 700,
-                                        fontSize: titleSize,
-                                        lineHeight: 1.08,
-                                        color: STAGE_P.ink,
+                                        display: 'flex',
+                                        flexDirection: 'column',
+                                        alignItems: 'center',
+                                        gap: 20,
+                                        width: '100%',
                                 }}
                         >
-                                {title}
-                        </div>
-                        {subtitle && (
                                 <div
                                         style={{
                                                 fontFamily: FT.sans,
-                                                fontWeight: 500,
-                                                fontSize: subSize,
-                                                lineHeight: 1.18,
-                                                color: STAGE_P.soft,
-                                        }}
-                                >
-                                        {subtitle}
-                                </div>
-                        )}
-                        {badge && (
-                                <div
-                                        style={{
-                                                marginTop: 6,
-                                                padding: '10px 28px',
-                                                borderRadius: 16,
-                                                background: STAGE_P.blueBg,
-                                                border: `2px solid ${STAGE_P.blue}`,
-                                                fontFamily: FT.mono,
                                                 fontWeight: 700,
-                                                fontSize: 48,
-                                                lineHeight: 1.05,
-                                                color: STAGE_P.blue,
+                                                fontSize: titleSize,
+                                                lineHeight: 1.08,
+                                                color: STAGE_P.ink,
                                         }}
                                 >
-                                        {badge}
+                                        {title}
                                 </div>
+                                {isShort && (
+                                        <div
+                                                style={{
+                                                        width: 240,
+                                                        height: 8,
+                                                        borderRadius: 4,
+                                                        background: STAGE_P.gold,
+                                                }}
+                                        />
+                                )}
+                                {subtitle && (
+                                        <div
+                                                style={{
+                                                        fontFamily: FT.sans,
+                                                        fontWeight: 500,
+                                                        fontSize: subSize,
+                                                        lineHeight: 1.18,
+                                                        color: STAGE_P.soft,
+                                                }}
+                                        >
+                                                {subtitle}
+                                        </div>
+                                )}
+                                {badge && (
+                                        <div
+                                                style={{
+                                                        padding: '12px 32px',
+                                                        borderRadius: 16,
+                                                        background: STAGE_P.blueBg,
+                                                        border: `3px solid ${STAGE_P.blue}`,
+                                                        fontFamily: FT.mono,
+                                                        fontWeight: 700,
+                                                        fontSize: 48,
+                                                        lineHeight: 1.05,
+                                                        color: STAGE_P.blue,
+                                                }}
+                                        >
+                                                {badge}
+                                        </div>
+                                )}
+                        </div>
+
+
+                        {bs.count > 0 ? (
+                                <BeatAccentBar progress={bs.progress} pulse={bs.pulse} color={STAGE_P.gold} />
+                        ) : (
+                                <div style={{height: 6}} />
                         )}
-                        {bs.count > 0 && <BeatAccentBar progress={bs.progress} pulse={bs.pulse} color={STAGE_P.gold} />}
                 </div>
         );
 };
 
 
 // ---------------------------------------------------------------------------
-// STAGE PART 2: RateBoard (padded highlight frames, zero crossing ellipses)
+// STAGE PART 2: RateBoard (few rows = bigger rows; 5 rows still fit <= 566 px)
 // ---------------------------------------------------------------------------
 export type RateBoardRow = {
         id: string;
@@ -925,18 +987,6 @@ export type RateBoardProps = {
 };
 
 
-const rollRate = (val: string, p: number): string => {
-        if (p >= 0.999) return val;
-        const m = val.match(/^([^0-9]*)([0-9]+\.[0-9]+)(.*)$/);
-        if (!m) return val;
-        const dec = m[2].split('.')[1].length;
-        const target = parseFloat(m[2]);
-        const start = Math.max(0, target - 0.8);
-        const cur = start + (target - start) * p;
-        return `${m[1]}${cur.toFixed(dec)}${m[3]}`;
-};
-
-
 export const RateBoard: React.FC<RateBoardProps> = ({
         title,
         subtitle,
@@ -949,37 +999,28 @@ export const RateBoard: React.FC<RateBoardProps> = ({
 }) => {
         const f = fProp ?? useCurrentFrame();
         const bs = getBeatState(f, beats);
-        const rowCount = rows.length;
-        const rowFont = rowCount >= 5 ? 50 : 60;
-        const rowPad = rowCount >= 5 ? '10px 22px' : '16px 26px';
+        const n = rows.length;
+        const rowFont = n <= 2 ? 74 : n === 3 ? 64 : n === 4 ? 56 : 48;
+        const valFont = n <= 2 ? 92 : n === 3 ? 76 : n === 4 ? 62 : 50;
+        const rowPad = n <= 2 ? '32px 34px' : n === 3 ? '22px 28px' : n === 4 ? '14px 24px' : '7px 20px';
+        const rowGap = n <= 2 ? 22 : n === 3 ? 16 : n === 4 ? 12 : 7;
 
 
         return (
-                <div
-                        style={{
-                                width: '100%',
-                                padding: '26px 34px',
-                                borderRadius: 26,
-                                background: STAGE_P.surface,
-                                border: `3px solid ${STAGE_P.border}`,
-                                display: 'flex',
-                                flexDirection: 'column',
-                                gap: 14,
-                        }}
-                >
+                <div style={cardShell(STAGE_P.border, n >= 5 ? '18px 28px' : '24px 34px')}>
                         <div style={{display: 'flex', alignItems: 'baseline', justifyContent: 'space-between', gap: 16}}>
-                                <span style={{fontFamily: FT.sans, fontWeight: 700, fontSize: 52, lineHeight: 1.05, color: STAGE_P.gold}}>
+                                <span style={{fontFamily: FT.sans, fontWeight: 700, fontSize: n >= 5 ? 48 : 54, lineHeight: 1.05, color: STAGE_P.gold}}>
                                         {title}
                                 </span>
                                 {subtitle && (
-                                        <span style={{fontFamily: FT.mono, fontWeight: 700, fontSize: 48, lineHeight: 1.05, color: STAGE_P.dim}}>
+                                        <span style={{fontFamily: FT.mono, fontWeight: 700, fontSize: 48, lineHeight: 1.05, color: STAGE_P.dim, whiteSpace: 'nowrap'}}>
                                                 {subtitle}
                                         </span>
                                 )}
                         </div>
 
 
-                        <div style={{display: 'flex', flexDirection: 'column', gap: rowCount >= 5 ? 10 : 14}}>
+                        <div style={{display: 'flex', flexDirection: 'column', gap: rowGap, flex: 1, justifyContent: 'center'}}>
                                 {rows.map((r, i) => {
                                         const enter = r.at === undefined ? 1 : prog(f, r.at, 16);
                                         const tc = toneColors(r.tone ?? 'neutral');
@@ -993,11 +1034,11 @@ export const RateBoard: React.FC<RateBoardProps> = ({
                                                         key={r.id}
                                                         style={{
                                                                 opacity: Math.max(0.18, enter),
-                                                                transform: `translateY(${(1 - enter) * 14}px)`,
+                                                                transform: `translateY(${(1 - enter) * 12}px)`,
                                                                 display: 'flex',
                                                                 alignItems: 'center',
                                                                 justifyContent: 'space-between',
-                                                                gap: 20,
+                                                                gap: 18,
                                                                 padding: rowPad,
                                                                 borderRadius: 18,
                                                                 background: framed ? tc.bg : STAGE_P.surface2,
@@ -1041,8 +1082,8 @@ export const RateBoard: React.FC<RateBoardProps> = ({
                                                                 style={{
                                                                         fontFamily: FT.mono,
                                                                         fontWeight: 700,
-                                                                        fontSize: fitFont(r.value, rowFont + 4, 14, 48),
-                                                                        lineHeight: 1.05,
+                                                                        fontSize: fitFont(r.value, valFont, 12, 48),
+                                                                        lineHeight: 1.02,
                                                                         color: tc.fg,
                                                                         whiteSpace: 'nowrap',
                                                                 }}
@@ -1053,14 +1094,16 @@ export const RateBoard: React.FC<RateBoardProps> = ({
                                         );
                                 })}
                         </div>
-                        {bs.count > 0 && <BeatAccentBar progress={bs.progress} pulse={bs.pulse} color={STAGE_P.blue} />}
+
+
+                        {bs.count > 0 ? <BeatAccentBar progress={bs.progress} pulse={bs.pulse} color={STAGE_P.blue} /> : <div style={{height: 6}} />}
                 </div>
         );
 };
 
 
 // ---------------------------------------------------------------------------
-// STAGE PART 3: RateLadder (up to 5 rungs, formula or 5-decimal rate)
+// STAGE PART 3: RateLadder (3-rung big rows; 5-rung compact <= 566 px)
 // ---------------------------------------------------------------------------
 export type LadderRung = {
         id: string;
@@ -1074,39 +1117,35 @@ export type LadderRung = {
 
 
 export type RateLadderProps = {
-	roll?: boolean;
         title?: string;
         rungs: LadderRung[];
+        roll?: boolean;
         beats?: number[];
         f?: number;
 };
 
 
-export const RateLadder: React.FC<RateLadderProps> = ({title, rungs, beats, roll = true, f: fProp}) => {
+export const RateLadder: React.FC<RateLadderProps> = ({title, rungs, roll = true, beats, f: fProp}) => {
         const f = fProp ?? useCurrentFrame();
         const bs = getBeatState(f, beats);
-        const compact = rungs.length >= 5;
+        const n = rungs.length;
+        const compact = n >= 5;
+        const rowPad = n <= 3 ? '24px 30px' : n === 4 ? '14px 24px' : '7px 18px';
+        const rowGap = n <= 3 ? 18 : n === 4 ? 12 : 7;
 
 
         return (
-                <div
-                        style={{
-                                width: '100%',
-                                padding: compact ? '20px 30px' : '26px 34px',
-                                borderRadius: 26,
-                                background: STAGE_P.surface,
-                                border: `3px solid ${STAGE_P.border}`,
-                                display: 'flex',
-                                flexDirection: 'column',
-                                gap: compact ? 10 : 14,
-                        }}
-                >
-                        {title && (
-                                <div style={{fontFamily: FT.sans, fontWeight: 700, fontSize: 50, lineHeight: 1.05, color: STAGE_P.gold}}>
+                <div style={cardShell(STAGE_P.border, compact ? '16px 28px' : '24px 34px')}>
+                        {title ? (
+                                <div style={{fontFamily: FT.sans, fontWeight: 700, fontSize: compact ? 48 : 54, lineHeight: 1.05, color: STAGE_P.gold}}>
                                         {title}
                                 </div>
+                        ) : (
+                                <div style={{height: 4}} />
                         )}
-                        <div style={{display: 'flex', flexDirection: 'column', gap: compact ? 8 : 12}}>
+
+
+                        <div style={{display: 'flex', flexDirection: 'column', gap: rowGap, flex: 1, justifyContent: 'center'}}>
                                 {rungs.map((r, i) => {
                                         const enter = r.at === undefined ? 1 : prog(f, r.at, 14);
                                         const isLit =
@@ -1120,12 +1159,12 @@ export const RateLadder: React.FC<RateLadderProps> = ({title, rungs, beats, roll
                                                         key={r.id}
                                                         style={{
                                                                 opacity: Math.max(0.22, enter),
-                                                                transform: `translateX(${(1 - enter) * -16}px)`,
+                                                                transform: `translateX(${(1 - enter) * -14}px)`,
                                                                 display: 'grid',
-                                                                gridTemplateColumns: r.formula ? '1.2fr 1.3fr auto' : '1.4fr auto',
+                                                                gridTemplateColumns: r.formula ? '1.15fr 1.25fr auto' : '1.4fr auto',
                                                                 alignItems: 'center',
                                                                 gap: 18,
-                                                                padding: compact ? '10px 20px' : '14px 24px',
+                                                                padding: rowPad,
                                                                 borderRadius: 16,
                                                                 background: isLit ? tc.bg : STAGE_P.surface2,
                                                                 border: `3px solid ${isLit ? tc.border : STAGE_P.borderSoft}`,
@@ -1135,7 +1174,7 @@ export const RateLadder: React.FC<RateLadderProps> = ({title, rungs, beats, roll
                                                                 style={{
                                                                         fontFamily: FT.sans,
                                                                         fontWeight: 700,
-                                                                        fontSize: fitFont(r.label, compact ? 48 : 54, 18, 48),
+                                                                        fontSize: fitFont(r.label, n <= 3 ? 66 : compact ? 48 : 56, 18, 48),
                                                                         lineHeight: 1.05,
                                                                         color: STAGE_P.ink,
                                                                         whiteSpace: 'nowrap',
@@ -1162,7 +1201,7 @@ export const RateLadder: React.FC<RateLadderProps> = ({title, rungs, beats, roll
                                                                         style={{
                                                                                 fontFamily: FT.mono,
                                                                                 fontWeight: 700,
-                                                                                fontSize: fitFont(r.value, compact ? 48 : 56, 12, 48),
+                                                                                fontSize: fitFont(r.value, n <= 3 ? 74 : compact ? 48 : 58, 12, 48),
                                                                                 lineHeight: 1.05,
                                                                                 color: tc.fg,
                                                                                 textAlign: 'right',
@@ -1176,14 +1215,16 @@ export const RateLadder: React.FC<RateLadderProps> = ({title, rungs, beats, roll
                                         );
                                 })}
                         </div>
-                        {bs.count > 0 && <BeatAccentBar progress={bs.progress} pulse={bs.pulse} color={STAGE_P.gold} />}
+
+
+                        {bs.count > 0 ? <BeatAccentBar progress={bs.progress} pulse={bs.pulse} color={STAGE_P.gold} /> : <div style={{height: 6}} />}
                 </div>
         );
 };
 
 
 // ---------------------------------------------------------------------------
-// STAGE PART 4: FlowDiagram (IN / OUT arrows, desk highlight ring)
+// STAGE PART 4: FlowDiagram (IN / OUT arrows, big desk ring, full-height fill)
 // ---------------------------------------------------------------------------
 export type FlowDiagramProps = {
         title?: string;
@@ -1218,47 +1259,35 @@ export const FlowDiagram: React.FC<FlowDiagramProps> = ({
         const mainTone: Tone = direction === 'in' ? 'buy' : direction === 'out' ? 'sell' : 'blue';
         const tc = toneColors(mainTone);
         const showVerdict = verdict && f >= verdictAt;
-        const arrowText = direction === 'in' ? 'IN -> BUY' : direction === 'out' ? 'OUT -> SELL' : 'IN / OUT';
+        const arrowText = direction === 'in' ? 'IN → BUY' : direction === 'out' ? 'OUT → SELL' : 'IN / OUT';
+        const headerTitle = title ?? (direction === 'in' ? 'CURRENCY COMING IN → BANK BUYS' : direction === 'out' ? 'CURRENCY GOING OUT → BANK SELLS' : 'BANK DESK FLOW');
 
 
         return (
-                <div
-                        style={{
-                                width: '100%',
-                                padding: '32px 38px',
-                                borderRadius: 26,
-                                background: STAGE_P.surface,
-                                border: `3px solid ${STAGE_P.border}`,
-                                display: 'flex',
-                                flexDirection: 'column',
-                                gap: 24,
-                        }}
-                >
-                        {title && (
-                                <div style={{fontFamily: FT.sans, fontWeight: 700, fontSize: 52, lineHeight: 1.05, color: STAGE_P.gold}}>
-                                        {title}
-                                </div>
-                        )}
+                <div style={cardShell(STAGE_P.border, '28px 40px')}>
+                        <div style={{fontFamily: FT.sans, fontWeight: 700, fontSize: 54, lineHeight: 1.05, color: STAGE_P.gold}}>
+                                {headerTitle}
+                        </div>
 
 
                         <div
                                 style={{
                                         display: 'grid',
-                                        gridTemplateColumns: '1fr auto 1.1fr auto 1fr',
+                                        gridTemplateColumns: '1fr auto 1.2fr auto 1fr',
                                         alignItems: 'center',
-                                        gap: 18,
+                                        gap: 20,
                                 }}
                         >
                                 <div
                                         style={{
-                                                padding: '22px 20px',
-                                                borderRadius: 20,
+                                                padding: '38px 24px',
+                                                borderRadius: 22,
                                                 background: STAGE_P.surface2,
                                                 border: `3px solid ${STAGE_P.border}`,
                                                 textAlign: 'center',
                                                 fontFamily: FT.sans,
                                                 fontWeight: 700,
-                                                fontSize: fitFont(leftLabel, 54, 16, 48),
+                                                fontSize: fitFont(leftLabel, 62, 16, 48),
                                                 lineHeight: 1.1,
                                                 color: STAGE_P.ink,
                                         }}
@@ -1267,48 +1296,48 @@ export const FlowDiagram: React.FC<FlowDiagramProps> = ({
                                 </div>
 
 
-                                <div style={{textAlign: 'center', color: tc.fg, fontFamily: FT.mono, fontWeight: 700, fontSize: 56}}>
-                                        {direction === 'out' ? '<-' : '->'}
+                                <div style={{textAlign: 'center', color: tc.fg, fontFamily: FT.mono, fontWeight: 700, fontSize: 72}}>
+                                        {direction === 'out' ? '←' : '→'}
                                 </div>
 
 
                                 <div
                                         style={{
-                                                padding: '26px 24px',
-                                                borderRadius: 22,
+                                                padding: '36px 28px',
+                                                borderRadius: 24,
                                                 background: highlightDesk ? tc.bg : STAGE_P.surface2,
                                                 border: `4px solid ${highlightDesk ? tc.border : STAGE_P.border}`,
-                                                boxShadow: highlightDesk ? `0 0 0 5px ${tc.bg}` : 'none',
+                                                boxShadow: highlightDesk ? `0 0 0 6px ${tc.bg}` : 'none',
                                                 textAlign: 'center',
                                                 display: 'flex',
                                                 flexDirection: 'column',
-                                                gap: 8,
+                                                gap: 12,
                                         }}
                                 >
-                                        <span style={{fontFamily: FT.sans, fontWeight: 700, fontSize: 54, lineHeight: 1.05, color: STAGE_P.ink}}>
+                                        <span style={{fontFamily: FT.sans, fontWeight: 700, fontSize: 64, lineHeight: 1.05, color: STAGE_P.ink}}>
                                                 {centerLabel}
                                         </span>
-                                        <span style={{fontFamily: FT.mono, fontWeight: 700, fontSize: 48, lineHeight: 1.05, color: tc.fg}}>
+                                        <span style={{fontFamily: FT.mono, fontWeight: 700, fontSize: 54, lineHeight: 1.05, color: tc.fg}}>
                                                 {arrowText}
                                         </span>
                                 </div>
 
 
-                                <div style={{textAlign: 'center', color: tc.fg, fontFamily: FT.mono, fontWeight: 700, fontSize: 56}}>
-                                        {direction === 'in' ? '<-' : '->'}
+                                <div style={{textAlign: 'center', color: tc.fg, fontFamily: FT.mono, fontWeight: 700, fontSize: 72}}>
+                                        {direction === 'in' ? '←' : '→'}
                                 </div>
 
 
                                 <div
                                         style={{
-                                                padding: '22px 20px',
-                                                borderRadius: 20,
+                                                padding: '38px 24px',
+                                                borderRadius: 22,
                                                 background: STAGE_P.surface2,
                                                 border: `3px solid ${STAGE_P.border}`,
                                                 textAlign: 'center',
                                                 fontFamily: FT.sans,
                                                 fontWeight: 700,
-                                                fontSize: fitFont(rightLabel, 54, 16, 48),
+                                                fontSize: fitFont(rightLabel, 62, 16, 48),
                                                 lineHeight: 1.1,
                                                 color: STAGE_P.ink,
                                         }}
@@ -1318,53 +1347,53 @@ export const FlowDiagram: React.FC<FlowDiagramProps> = ({
                         </div>
 
 
-                        {(amount || showVerdict) && (
-                                <div style={{display: 'flex', alignItems: 'center', justifyContent: 'center', gap: 24, flexWrap: 'wrap'}}>
-                                        {amount && (
-                                                <span
-                                                        style={{
-                                                                padding: '10px 24px',
-                                                                borderRadius: 16,
-                                                                background: STAGE_P.surface2,
-                                                                border: `2px solid ${STAGE_P.border}`,
-                                                                fontFamily: FT.mono,
-                                                                fontWeight: 700,
-                                                                fontSize: 50,
-                                                                lineHeight: 1.05,
-                                                                color: STAGE_P.blue,
-                                                        }}
-                                                >
-                                                        {amount}
-                                                </span>
-                                        )}
-                                        {showVerdict && (
-                                                <span
-                                                        style={{
-                                                                opacity: prog(f, verdictAt, 14),
-                                                                padding: '10px 26px',
-                                                                borderRadius: 16,
-                                                                background: tc.bg,
-                                                                border: `3px solid ${tc.border}`,
-                                                                fontFamily: FT.sans,
-                                                                fontWeight: 700,
-                                                                fontSize: 50,
-                                                                lineHeight: 1.05,
-                                                                color: tc.fg,
-                                                        }}
-                                                >
-                                                        {verdict}
-                                                </span>
-                                        )}
-                                </div>
-                        )}
-                        {bs.count > 0 && <BeatAccentBar progress={bs.progress} pulse={bs.pulse} color={tc.fg} />}
+                        <div style={{display: 'flex', alignItems: 'center', justifyContent: 'center', gap: 24, flexWrap: 'wrap'}}>
+                                {amount && (
+                                        <span
+                                                style={{
+                                                        padding: '14px 28px',
+                                                        borderRadius: 18,
+                                                        background: STAGE_P.surface2,
+                                                        border: `3px solid ${STAGE_P.border}`,
+                                                        fontFamily: FT.mono,
+                                                        fontWeight: 700,
+                                                        fontSize: 56,
+                                                        lineHeight: 1.05,
+                                                        color: STAGE_P.blue,
+                                                }}
+                                        >
+                                                {amount}
+                                        </span>
+                                )}
+                                {showVerdict && (
+                                        <span
+                                                style={{
+                                                        opacity: prog(f, verdictAt, 14),
+                                                        padding: '14px 32px',
+                                                        borderRadius: 18,
+                                                        background: tc.bg,
+                                                        border: `3px solid ${tc.border}`,
+                                                        fontFamily: FT.sans,
+                                                        fontWeight: 700,
+                                                        fontSize: 56,
+                                                        lineHeight: 1.05,
+                                                        color: tc.fg,
+                                                }}
+                                        >
+                                                {verdict}
+                                        </span>
+                                )}
+                        </div>
+
+
+                        {bs.count > 0 ? <BeatAccentBar progress={bs.progress} pulse={bs.pulse} color={tc.fg} /> : <div style={{height: 6}} />}
                 </div>
         );
 };
 
 
 // ---------------------------------------------------------------------------
-// STAGE PART 5: DealTable (up to 6 rows, tick / cross / trap)
+// STAGE PART 5: DealTable (3 rows = tall bold rows; 6 rows still fit <= 566 px)
 // ---------------------------------------------------------------------------
 export type DealRow = {
         deal: string;
@@ -1385,28 +1414,24 @@ export type DealTableProps = {
 export const DealTable: React.FC<DealTableProps> = ({title, rows, beats, f: fProp}) => {
         const f = fProp ?? useCurrentFrame();
         const bs = getBeatState(f, beats);
-        const dense = rows.length >= 5;
+        const n = rows.length;
+        const dense = n >= 5;
+        const rowPad = n <= 3 ? '24px 26px' : n === 4 ? '14px 22px' : '5px 18px';
+        const rowGap = n <= 3 ? 18 : n === 4 ? 12 : 5;
 
 
         return (
-                <div
-                        style={{
-                                width: '100%',
-                                padding: dense ? '18px 28px' : '26px 34px',
-                                borderRadius: 26,
-                                background: STAGE_P.surface,
-                                border: `3px solid ${STAGE_P.border}`,
-                                display: 'flex',
-                                flexDirection: 'column',
-                                gap: dense ? 8 : 14,
-                        }}
-                >
-                        {title && (
-                                <div style={{fontFamily: FT.sans, fontWeight: 700, fontSize: 50, lineHeight: 1.05, color: STAGE_P.gold}}>
+                <div style={cardShell(STAGE_P.border, dense ? '14px 26px' : '24px 34px')}>
+                        {title ? (
+                                <div style={{fontFamily: FT.sans, fontWeight: 700, fontSize: dense ? 48 : 54, lineHeight: 1.05, color: STAGE_P.gold}}>
                                         {title}
                                 </div>
+                        ) : (
+                                <div style={{height: 4}} />
                         )}
-                        <div style={{display: 'flex', flexDirection: 'column', gap: dense ? 7 : 12}}>
+
+
+                        <div style={{display: 'flex', flexDirection: 'column', gap: rowGap, flex: 1, justifyContent: 'center'}}>
                                 {rows.map((r, i) => {
                                         const enter = r.at === undefined ? 1 : prog(f, r.at, 14);
                                         const isTrap = r.status === 'trap';
@@ -1424,10 +1449,10 @@ export const DealTable: React.FC<DealTableProps> = ({title, rows, beats, f: fPro
                                                                 opacity: Math.max(0.2, enter),
                                                                 transform: `translateY(${(1 - enter) * 10}px)`,
                                                                 display: 'grid',
-                                                                gridTemplateColumns: '1.5fr 1fr auto',
+                                                                gridTemplateColumns: '1.55fr 0.95fr auto',
                                                                 alignItems: 'center',
-                                                                gap: 18,
-                                                                padding: dense ? '8px 18px' : '14px 22px',
+                                                                gap: 16,
+                                                                padding: rowPad,
                                                                 borderRadius: 14,
                                                                 background: isTrap || isFocus ? tc.bg : STAGE_P.surface2,
                                                                 border: `3px solid ${isTrap || isFocus ? tc.border : STAGE_P.borderSoft}`,
@@ -1437,7 +1462,7 @@ export const DealTable: React.FC<DealTableProps> = ({title, rows, beats, f: fPro
                                                                 style={{
                                                                         fontFamily: FT.sans,
                                                                         fontWeight: 700,
-                                                                        fontSize: fitFont(r.deal, dense ? 48 : 54, 28, 48),
+                                                                        fontSize: fitFont(r.deal, n <= 3 ? 62 : dense ? 48 : 54, 28, 48),
                                                                         lineHeight: 1.05,
                                                                         color: STAGE_P.ink,
                                                                         whiteSpace: 'nowrap',
@@ -1451,7 +1476,7 @@ export const DealTable: React.FC<DealTableProps> = ({title, rows, beats, f: fPro
                                                                 style={{
                                                                         fontFamily: FT.mono,
                                                                         fontWeight: 700,
-                                                                        fontSize: fitFont(r.rate, dense ? 48 : 52, 18, 48),
+                                                                        fontSize: fitFont(r.rate, n <= 3 ? 60 : dense ? 48 : 52, 18, 48),
                                                                         lineHeight: 1.05,
                                                                         color: tc.fg,
                                                                         textAlign: 'right',
@@ -1467,24 +1492,26 @@ export const DealTable: React.FC<DealTableProps> = ({title, rows, beats, f: fPro
                                                                         fontSize: 48,
                                                                         lineHeight: 1,
                                                                         color: tc.fg,
-                                                                        minWidth: 56,
+                                                                        minWidth: 64,
                                                                         textAlign: 'center',
                                                                 }}
                                                         >
-                                                                {isTick ? 'OK' : isCross ? 'NO' : isTrap ? 'TRAP' : '->'}
+                                                                {isTick ? 'OK' : isCross ? 'NO' : isTrap ? 'TRAP' : '→'}
                                                         </span>
                                                 </div>
                                         );
                                 })}
                         </div>
-                        {bs.count > 0 && <BeatAccentBar progress={bs.progress} pulse={bs.pulse} color={STAGE_P.blue} />}
+
+
+                        {bs.count > 0 ? <BeatAccentBar progress={bs.progress} pulse={bs.pulse} color={STAGE_P.blue} /> : <div style={{height: 6}} />}
                 </div>
         );
 };
 
 
 // ---------------------------------------------------------------------------
-// STAGE PART 6: CalcStrip (never clips right edge, even with 12-digit result)
+// STAGE PART 6: CalcStrip (96 px keys + 132 px hero result strip, >= 536 px)
 // ---------------------------------------------------------------------------
 export type CalcKey = {
         label: string;
@@ -1506,29 +1533,40 @@ export type CalcStripProps = {
 export const CalcStrip: React.FC<CalcStripProps> = ({title, keys, footnote, footnoteAt = 0, beats, f: fProp}) => {
         const f = fProp ?? useCurrentFrame();
         const bs = getBeatState(f, beats);
-        const totalChars = keys.reduce((acc, k) => acc + k.label.length + 2, 0);
-        const keyFont = totalChars > 34 ? 48 : totalChars > 24 ? 54 : 62;
-        const keyPad = totalChars > 34 ? '12px 16px' : '16px 24px';
+
+
+        // Split expression keys vs result key so keys can stay huge (78-96 px) and result lands at 112-136 px!
+        const resIdx = keys.findIndex((k) => k.tone === 'result');
+        const exprKeys = resIdx >= 0 ? keys.slice(0, resIdx) : keys;
+        const resKey = resIdx >= 0 ? keys[resIdx] : null;
+        const exprChars = exprKeys.reduce((acc, k) => acc + k.label.length + 2, 0);
+        const exprFont = exprChars > 24 ? 72 : exprChars > 18 ? 84 : 96;
+        const resFont = resKey ? fitFont(resKey.label, 136, 11, 88) : 120;
+        const resEnter = resKey ? (resKey.at === undefined ? 1 : prog(f, resKey.at, 14)) : 0;
 
 
         return (
-                <div
-                        style={{
-                                width: '100%',
-                                padding: '28px 34px',
-                                borderRadius: 26,
-                                background: STAGE_P.surface,
-                                border: `3px solid ${STAGE_P.border}`,
-                                display: 'flex',
-                                flexDirection: 'column',
-                                gap: 20,
-                        }}
-                >
-                        {title && (
-                                <div style={{fontFamily: FT.sans, fontWeight: 700, fontSize: 50, lineHeight: 1.05, color: STAGE_P.gold}}>
-                                        {title}
-                                </div>
-                        )}
+                <div style={cardShell(STAGE_P.border, '28px 40px')}>
+                        <div style={{display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: 16}}>
+                                <span style={{fontFamily: FT.sans, fontWeight: 700, fontSize: 54, lineHeight: 1.05, color: STAGE_P.gold}}>
+                                        {title ?? 'CALCULATOR STEP'}
+                                </span>
+                                <span
+                                        style={{
+                                                padding: '6px 20px',
+                                                borderRadius: 12,
+                                                background: STAGE_P.blueBg,
+                                                border: `2px solid ${STAGE_P.blue}`,
+                                                fontFamily: FT.mono,
+                                                fontWeight: 700,
+                                                fontSize: 48,
+                                                lineHeight: 1,
+                                                color: STAGE_P.blue,
+                                        }}
+                                >
+                                        KEYS
+                                </span>
+                        </div>
 
 
                         <div
@@ -1537,34 +1575,33 @@ export const CalcStrip: React.FC<CalcStripProps> = ({title, keys, footnote, foot
                                         alignItems: 'center',
                                         justifyContent: 'center',
                                         flexWrap: 'wrap',
-                                        gap: totalChars > 34 ? 12 : 18,
+                                        gap: 18,
                                         width: '100%',
                                 }}
                         >
-                                {keys.map((k, i) => {
+                                {exprKeys.map((k, i) => {
                                         const enter = k.at === undefined ? 1 : prog(f, k.at, 12);
-                                        const isRes = k.tone === 'result';
                                         const isOp = k.tone === 'op' || k.tone === 'eq';
                                         const isFocus = bs.count > 0 && bs.activeIdx % keys.length === i;
-                                        const bg = isRes ? STAGE_P.goldBg : isOp ? STAGE_P.blueBg : STAGE_P.surface2;
-                                        const border = isRes || isFocus ? STAGE_P.gold : isOp ? STAGE_P.blue : STAGE_P.border;
-                                        const fg = isRes ? STAGE_P.gold : isOp ? STAGE_P.blue : STAGE_P.ink;
+                                        const bg = isOp ? STAGE_P.blueBg : STAGE_P.surface2;
+                                        const border = isFocus ? STAGE_P.gold : isOp ? STAGE_P.blue : STAGE_P.border;
+                                        const fg = isOp ? STAGE_P.blue : STAGE_P.ink;
 
 
                                         return (
                                                 <div
                                                         key={`${k.label}-${i}`}
                                                         style={{
-                                                                opacity: Math.max(0.16, enter),
+                                                                opacity: Math.max(0.18, enter),
                                                                 transform: `scale(${0.92 + 0.08 * enter})`,
-                                                                padding: keyPad,
-                                                                borderRadius: 16,
+                                                                padding: '16px 28px',
+                                                                borderRadius: 20,
                                                                 background: bg,
                                                                 border: `3px solid ${border}`,
                                                                 fontFamily: FT.mono,
                                                                 fontWeight: 700,
-                                                                fontSize: keyFont,
-                                                                lineHeight: 1.05,
+                                                                fontSize: exprFont,
+                                                                lineHeight: 1.02,
                                                                 color: fg,
                                                                 whiteSpace: 'nowrap',
                                                         }}
@@ -1576,29 +1613,54 @@ export const CalcStrip: React.FC<CalcStripProps> = ({title, keys, footnote, foot
                         </div>
 
 
-                        {footnote && f >= footnoteAt && (
+                        {resKey && (
+                                <div
+                                        style={{
+                                                opacity: Math.max(0.2, resEnter),
+                                                transform: `scale(${0.95 + 0.05 * resEnter})`,
+                                                alignSelf: 'center',
+                                                padding: '16px 48px',
+                                                borderRadius: 22,
+                                                background: STAGE_P.goldBg,
+                                                border: `4px solid ${STAGE_P.gold}`,
+                                                fontFamily: FT.mono,
+                                                fontWeight: 700,
+                                                fontSize: resFont,
+                                                lineHeight: 1.02,
+                                                color: STAGE_P.gold,
+                                                whiteSpace: 'nowrap',
+                                        }}
+                                >
+                                        {resKey.label}
+                                </div>
+                        )}
+
+
+                        {footnote && f >= footnoteAt ? (
                                 <div
                                         style={{
                                                 opacity: prog(f, footnoteAt, 14),
                                                 textAlign: 'center',
                                                 fontFamily: FT.sans,
                                                 fontWeight: 700,
-                                                fontSize: fitFont(footnote, 50, 44, 48),
+                                                fontSize: fitFont(footnote, 50, 48, 48),
                                                 lineHeight: 1.12,
                                                 color: STAGE_P.soft,
                                         }}
                                 >
                                         {footnote}
                                 </div>
-                        )}
-                        {bs.count > 0 && <BeatAccentBar progress={bs.progress} pulse={bs.pulse} color={STAGE_P.gold} />}
+                        ) : null}
+
+
+                        {bs.count > 0 ? <BeatAccentBar progress={bs.progress} pulse={bs.pulse} color={STAGE_P.gold} /> : <div style={{height: 6}} />}
                 </div>
         );
 };
 
 
 // ---------------------------------------------------------------------------
-// STAGE PART 7: CaseCard (short case with coloured INR / USD / dates)
+// STAGE PART 7: CaseCard (short case grows to 72 px; 3-line fits <= 566 px)
 // ---------------------------------------------------------------------------
 export type CaseSegment = {
         text: string;
@@ -1645,30 +1707,24 @@ const segColor = (t: CaseSegment['tone'] = 'plain') => {
 export const CaseCard: React.FC<CaseCardProps> = ({kicker, lines, summary, summaryAt = 0, beats, f: fProp}) => {
         const f = fProp ?? useCurrentFrame();
         const bs = getBeatState(f, beats);
-        const bodySize = lines.length >= 3 ? 50 : 58;
+        const n = lines.length;
+        const bodySize = n === 1 ? 72 : n === 2 ? 60 : 50;
+        const linePad = n === 1 ? '26px 26px' : n === 2 ? '18px 22px' : '12px 20px';
 
 
         return (
-                <div
-                        style={{
-                                width: '100%',
-                                padding: '32px 40px',
-                                borderRadius: 26,
-                                background: STAGE_P.surface,
-                                border: `3px solid ${STAGE_P.border}`,
-                                display: 'flex',
-                                flexDirection: 'column',
-                                gap: 18,
-                        }}
-                >
-                        {kicker && (
-                                <div style={{fontFamily: FT.mono, fontWeight: 700, fontSize: 48, lineHeight: 1.05, color: STAGE_P.gold}}>
+                <div style={cardShell(STAGE_P.border, n >= 3 ? '22px 34px' : '28px 40px')}>
+                        {kicker ? (
+                                <div style={{fontFamily: FT.mono, fontWeight: 700, fontSize: 50, lineHeight: 1.05, color: STAGE_P.gold}}>
                                         {kicker}
                                 </div>
+                        ) : (
+                                <div style={{height: 4}} />
                         )}
-                        <div style={{display: 'flex', flexDirection: 'column', gap: 14}}>
+
+
+                        <div style={{display: 'flex', flexDirection: 'column', gap: n >= 3 ? 12 : 18, flex: 1, justifyContent: 'center'}}>
                                 {lines.map((ln, i) => {
-                                        // First line is always visible with the card so a card is never empty
                                         const enter = i === 0 || ln.at === undefined ? 1 : prog(f, ln.at, 14);
                                         const isFocus = bs.count > 0 && bs.activeIdx % lines.length === i;
                                         return (
@@ -1676,14 +1732,14 @@ export const CaseCard: React.FC<CaseCardProps> = ({kicker, lines, summary, summa
                                                         key={i}
                                                         style={{
                                                                 opacity: Math.max(0.22, enter),
-                                                                padding: '10px 18px',
-                                                                borderRadius: 14,
-                                                                background: isFocus ? STAGE_P.surface2 : 'transparent',
-                                                                borderLeft: `6px solid ${isFocus ? STAGE_P.gold : STAGE_P.borderSoft}`,
+                                                                padding: linePad,
+                                                                borderRadius: 16,
+                                                                background: isFocus ? STAGE_P.surface2 : 'rgba(28, 44, 71, 0.5)',
+                                                                borderLeft: `8px solid ${isFocus ? STAGE_P.gold : STAGE_P.border}`,
                                                                 fontFamily: FT.sans,
                                                                 fontWeight: 700,
                                                                 fontSize: bodySize,
-                                                                lineHeight: 1.2,
+                                                                lineHeight: 1.18,
                                                         }}
                                                 >
                                                         {ln.parts.map((seg, j) => (
@@ -1701,32 +1757,36 @@ export const CaseCard: React.FC<CaseCardProps> = ({kicker, lines, summary, summa
                                         );
                                 })}
                         </div>
-                        {summary && f >= summaryAt && (
+
+
+                        {summary && f >= summaryAt ? (
                                 <div
                                         style={{
                                                 opacity: prog(f, summaryAt, 14),
-                                                padding: '12px 22px',
+                                                padding: '14px 26px',
                                                 borderRadius: 16,
                                                 background: STAGE_P.goldBg,
-                                                border: `2px solid ${STAGE_P.gold}`,
+                                                border: `3px solid ${STAGE_P.gold}`,
                                                 fontFamily: FT.sans,
                                                 fontWeight: 700,
-                                                fontSize: 48,
+                                                fontSize: 52,
                                                 lineHeight: 1.1,
                                                 color: STAGE_P.gold,
                                         }}
                                 >
                                         {summary}
                                 </div>
-                        )}
-                        {bs.count > 0 && <BeatAccentBar progress={bs.progress} pulse={bs.pulse} color={STAGE_P.violet} />}
+                        ) : null}
+
+
+                        {bs.count > 0 ? <BeatAccentBar progress={bs.progress} pulse={bs.pulse} color={STAGE_P.violet} /> : <div style={{height: 6}} />}
                 </div>
         );
 };
 
 
 // ---------------------------------------------------------------------------
-// STAGE PART 8: CompareColumns (2 or 3 columns)
+// STAGE PART 8: CompareColumns (title INSIDE outer card; never crosses Zone 2)
 // ---------------------------------------------------------------------------
 export type CompareCol = {
         heading: string;
@@ -1749,22 +1809,29 @@ export const CompareColumns: React.FC<CompareColumnsProps> = ({title, columns, b
         const f = fProp ?? useCurrentFrame();
         const bs = getBeatState(f, beats);
         const colCount = Math.max(2, Math.min(3, columns.length));
-        const itemSize = colCount === 3 ? 48 : 52;
+        const itemSize = colCount === 3 ? 48 : 58;
 
 
         return (
-                <div style={{width: '100%', display: 'flex', flexDirection: 'column', gap: 18}}>
-                        {title && (
-                                <div style={{fontFamily: FT.sans, fontWeight: 700, fontSize: 52, lineHeight: 1.05, color: STAGE_P.gold}}>
+                <div style={cardShell(STAGE_P.border, '20px 28px')}>
+                        {title ? (
+                                <div style={{fontFamily: FT.sans, fontWeight: 700, fontSize: 50, lineHeight: 1.05, color: STAGE_P.gold}}>
                                         {title}
                                 </div>
+                        ) : (
+                                <div style={{height: 4}} />
                         )}
+
+
                         <div
                                 style={{
                                         display: 'grid',
                                         gridTemplateColumns: `repeat(${colCount}, 1fr)`,
-                                        gap: 22,
+                                        gap: 20,
+                                        flex: 1,
                                         alignItems: 'stretch',
+                                        marginTop: 12,
+                                        marginBottom: 12,
                                 }}
                         >
                                 {columns.slice(0, 3).map((col, cIdx) => {
@@ -1774,25 +1841,25 @@ export const CompareColumns: React.FC<CompareColumnsProps> = ({title, columns, b
                                                 <div
                                                         key={col.heading}
                                                         style={{
-                                                                padding: '24px 26px',
-                                                                borderRadius: 24,
-                                                                background: STAGE_P.surface,
-                                                                border: `3px solid ${isFocus ? tc.border : STAGE_P.border}`,
+                                                                padding: '18px 22px',
+                                                                borderRadius: 20,
+                                                                background: STAGE_P.surface2,
+                                                                border: `3px solid ${isFocus ? tc.border : STAGE_P.borderSoft}`,
                                                                 boxShadow: isFocus ? `0 0 0 3px ${tc.bg}` : 'none',
                                                                 display: 'flex',
                                                                 flexDirection: 'column',
-                                                                gap: 14,
+                                                                gap: 12,
                                                         }}
                                                 >
                                                         <div
                                                                 style={{
                                                                         fontFamily: FT.sans,
                                                                         fontWeight: 700,
-                                                                        fontSize: fitFont(col.heading, 54, 18, 48),
+                                                                        fontSize: fitFont(col.heading, colCount === 2 ? 56 : 50, 18, 48),
                                                                         lineHeight: 1.08,
                                                                         color: tc.fg,
-                                                                        paddingBottom: 10,
-                                                                        borderBottom: `2px solid ${STAGE_P.borderSoft}`,
+                                                                        paddingBottom: 8,
+                                                                        borderBottom: `2px solid ${STAGE_P.border}`,
                                                                 }}
                                                         >
                                                                 {col.heading}
@@ -1807,7 +1874,7 @@ export const CompareColumns: React.FC<CompareColumnsProps> = ({title, columns, b
                                                                                         fontFamily: FT.sans,
                                                                                         fontWeight: 500,
                                                                                         fontSize: itemSize,
-                                                                                        lineHeight: 1.18,
+                                                                                        lineHeight: 1.15,
                                                                                         color: STAGE_P.ink,
                                                                                 }}
                                                                         >
@@ -1837,14 +1904,16 @@ export const CompareColumns: React.FC<CompareColumnsProps> = ({title, columns, b
                                         );
                                 })}
                         </div>
-                        {bs.count > 0 && <BeatAccentBar progress={bs.progress} pulse={bs.pulse} color={STAGE_P.blue} />}
+
+
+                        {bs.count > 0 ? <BeatAccentBar progress={bs.progress} pulse={bs.pulse} color={STAGE_P.blue} /> : <div style={{height: 6}} />}
                 </div>
         );
 };
 
 
 // ---------------------------------------------------------------------------
-// STAGE PART 9: QuizCard (answer NEVER visible before holdEnd)
+// STAGE PART 9: QuizCard (lone question 72-80 px; answer NEVER before holdEnd)
 // ---------------------------------------------------------------------------
 export type QuizOption = {
         label: string;
@@ -1881,32 +1950,22 @@ export const QuizCard: React.FC<QuizCardProps> = ({
         // Hard safety invariant: answer and correct highlight NEVER appear before holdEnd
         const revealed = f >= holdEnd;
         const revealP = revealed ? prog(f, holdEnd, 14) : 0;
-        const qSize = fitFont(question, 56, 48, 48);
+        const hasOpts = Boolean(options && options.length > 0);
+        const qSize = hasOpts ? fitFont(question, 54, 48, 48) : fitFont(question, 78, 38, 56);
 
 
         return (
-                <div
-                        style={{
-                                width: '100%',
-                                padding: '28px 36px',
-                                borderRadius: 26,
-                                background: STAGE_P.surface,
-                                border: `3px solid ${revealed ? STAGE_P.buy : STAGE_P.gold}`,
-                                display: 'flex',
-                                flexDirection: 'column',
-                                gap: 16,
-                        }}
-                >
+                <div style={cardShell(revealed ? STAGE_P.buy : STAGE_P.gold, hasOpts ? '20px 32px' : '30px 42px')}>
                         <div style={{display: 'flex', alignItems: 'center', justifyContent: 'space-between'}}>
-                                <span style={{fontFamily: FT.mono, fontWeight: 700, fontSize: 48, lineHeight: 1.05, color: STAGE_P.gold}}>
+                                <span style={{fontFamily: FT.mono, fontWeight: 700, fontSize: 50, lineHeight: 1.05, color: STAGE_P.gold}}>
                                         {kicker}
                                 </span>
                                 <span
                                         style={{
-                                                padding: '6px 18px',
-                                                borderRadius: 12,
+                                                padding: '6px 22px',
+                                                borderRadius: 14,
                                                 background: revealed ? STAGE_P.buyBg : STAGE_P.goldBg,
-                                                border: `2px solid ${revealed ? STAGE_P.buy : STAGE_P.gold}`,
+                                                border: `3px solid ${revealed ? STAGE_P.buy : STAGE_P.gold}`,
                                                 fontFamily: FT.mono,
                                                 fontWeight: 700,
                                                 fontSize: 48,
@@ -1932,12 +1991,12 @@ export const QuizCard: React.FC<QuizCardProps> = ({
                         </div>
 
 
-                        {options && options.length > 0 && (
+                        {hasOpts && options && (
                                 <div
                                         style={{
                                                 display: 'grid',
                                                 gridTemplateColumns: options.length >= 4 ? '1fr 1fr' : '1fr',
-                                                gap: 12,
+                                                gap: 10,
                                         }}
                                 >
                                         {options.map((op) => {
@@ -1951,14 +2010,14 @@ export const QuizCard: React.FC<QuizCardProps> = ({
                                                                         display: 'flex',
                                                                         alignItems: 'center',
                                                                         gap: 14,
-                                                                        padding: '10px 18px',
+                                                                        padding: '8px 16px',
                                                                         borderRadius: 14,
                                                                         background: isWin ? STAGE_P.buyBg : STAGE_P.surface2,
                                                                         border: `3px solid ${isWin ? STAGE_P.buy : STAGE_P.borderSoft}`,
                                                                         fontFamily: FT.sans,
                                                                         fontWeight: isWin ? 700 : 500,
                                                                         fontSize: 48,
-                                                                        lineHeight: 1.12,
+                                                                        lineHeight: 1.1,
                                                                         color: isWin ? STAGE_P.buy : STAGE_P.ink,
                                                                 }}
                                                         >
@@ -1973,12 +2032,12 @@ export const QuizCard: React.FC<QuizCardProps> = ({
                         )}
 
 
-                        {revealed && (
+                        {revealed ? (
                                 <div
                                         style={{
                                                 opacity: revealP,
-                                                padding: '14px 22px',
-                                                borderRadius: 16,
+                                                padding: hasOpts ? '12px 22px' : '20px 28px',
+                                                borderRadius: 18,
                                                 background: STAGE_P.buyBg,
                                                 border: `3px solid ${STAGE_P.buy}`,
                                                 display: 'flex',
@@ -1986,7 +2045,7 @@ export const QuizCard: React.FC<QuizCardProps> = ({
                                                 gap: 6,
                                         }}
                                 >
-                                        <div style={{fontFamily: FT.mono, fontWeight: 700, fontSize: 52, lineHeight: 1.08, color: STAGE_P.buy}}>
+                                        <div style={{fontFamily: FT.mono, fontWeight: 700, fontSize: hasOpts ? 48 : 60, lineHeight: 1.08, color: STAGE_P.buy}}>
                                                 {answer}
                                         </div>
                                         {explanation && (
@@ -1995,15 +2054,34 @@ export const QuizCard: React.FC<QuizCardProps> = ({
                                                 </div>
                                         )}
                                 </div>
+                        ) : (
+                                <div
+                                        style={{
+                                                padding: '16px 26px',
+                                                borderRadius: 18,
+                                                background: STAGE_P.goldBg,
+                                                border: `3px dashed ${STAGE_P.gold}`,
+                                                fontFamily: FT.sans,
+                                                fontWeight: 700,
+                                                fontSize: 50,
+                                                lineHeight: 1.1,
+                                                color: STAGE_P.gold,
+                                                textAlign: 'center',
+                                        }}
+                                >
+                                        Say your answer before the timer ends
+                                </div>
                         )}
-                        {bs.count > 0 && <BeatAccentBar progress={bs.progress} pulse={bs.pulse} color={revealed ? STAGE_P.buy : STAGE_P.gold} />}
+
+
+                        {bs.count > 0 ? <BeatAccentBar progress={bs.progress} pulse={bs.pulse} color={revealed ? STAGE_P.buy : STAGE_P.gold} /> : <div style={{height: 6}} />}
                 </div>
         );
 };
 
 
 // ---------------------------------------------------------------------------
-// STAGE PART 10: ChecklistCard
+// STAGE PART 10: ChecklistCard (3 items big; 5 items compact <= 566 px)
 // ---------------------------------------------------------------------------
 export type ChecklistItem = {
         text: string;
@@ -2023,25 +2101,20 @@ export type ChecklistCardProps = {
 export const ChecklistCard: React.FC<ChecklistCardProps> = ({title, items, beats, f: fProp}) => {
         const f = fProp ?? useCurrentFrame();
         const bs = getBeatState(f, beats);
+        const n = items.length;
+        const dense = n >= 5;
+        const itemPad = n <= 3 ? '22px 24px' : n === 4 ? '14px 20px' : '6px 18px';
+        const itemGap = n <= 3 ? 18 : n === 4 ? 12 : 7;
 
 
         return (
-                <div
-                        style={{
-                                width: '100%',
-                                padding: '28px 36px',
-                                borderRadius: 26,
-                                background: STAGE_P.surface,
-                                border: `3px solid ${STAGE_P.border}`,
-                                display: 'flex',
-                                flexDirection: 'column',
-                                gap: 16,
-                        }}
-                >
-                        <div style={{fontFamily: FT.sans, fontWeight: 700, fontSize: 52, lineHeight: 1.05, color: STAGE_P.gold}}>
+                <div style={cardShell(STAGE_P.border, dense ? '16px 28px' : '24px 36px')}>
+                        <div style={{fontFamily: FT.sans, fontWeight: 700, fontSize: dense ? 48 : 54, lineHeight: 1.05, color: STAGE_P.gold}}>
                                 {title}
                         </div>
-                        <div style={{display: 'flex', flexDirection: 'column', gap: 12}}>
+
+
+                        <div style={{display: 'flex', flexDirection: 'column', gap: itemGap, flex: 1, justifyContent: 'center'}}>
                                 {items.map((it, i) => {
                                         const enter = i === 0 || it.at === undefined ? 1 : prog(f, it.at, 14);
                                         const checked = it.checkedAt !== undefined && f >= it.checkedAt;
@@ -2054,9 +2127,9 @@ export const ChecklistCard: React.FC<ChecklistCardProps> = ({title, items, beats
                                                                 display: 'flex',
                                                                 alignItems: 'center',
                                                                 gap: 18,
-                                                                padding: '12px 20px',
+                                                                padding: itemPad,
                                                                 borderRadius: 16,
-                                                                background: checked ? STAGE_P.buyBg : isFocus ? STAGE_P.surface2 : STAGE_P.surface2,
+                                                                background: checked ? STAGE_P.buyBg : STAGE_P.surface2,
                                                                 border: `3px solid ${checked ? STAGE_P.buy : isFocus ? STAGE_P.gold : STAGE_P.borderSoft}`,
                                                         }}
                                                 >
@@ -2083,8 +2156,8 @@ export const ChecklistCard: React.FC<ChecklistCardProps> = ({title, items, beats
                                                                 style={{
                                                                         fontFamily: FT.sans,
                                                                         fontWeight: 700,
-                                                                        fontSize: fitFont(it.text, 52, 34, 48),
-                                                                        lineHeight: 1.12,
+                                                                        fontSize: fitFont(it.text, n <= 3 ? 62 : dense ? 48 : 54, 34, 48),
+                                                                        lineHeight: 1.1,
                                                                         color: checked ? STAGE_P.ink : STAGE_P.soft,
                                                                 }}
                                                         >
@@ -2094,14 +2167,16 @@ export const ChecklistCard: React.FC<ChecklistCardProps> = ({title, items, beats
                                         );
                                 })}
                         </div>
-                        {bs.count > 0 && <BeatAccentBar progress={bs.progress} pulse={bs.pulse} color={STAGE_P.buy} />}
+
+
+                        {bs.count > 0 ? <BeatAccentBar progress={bs.progress} pulse={bs.pulse} color={STAGE_P.buy} /> : <div style={{height: 6}} />}
                 </div>
         );
 };
 
 
 // ---------------------------------------------------------------------------
-// STAGE PART 11: MindMap (airy < 20% ink, recall slots fill on revealAt)
+// STAGE PART 11: MindMap (one number only; fills >= 536 x 1680 cleanly)
 // ---------------------------------------------------------------------------
 export type MapBranch = {
         label: string;
@@ -2128,20 +2203,15 @@ export const MindMap: React.FC<MindMapProps> = ({center, branches, beats, f: fPr
         return (
                 <div
                         style={{
-                                width: '100%',
-                                padding: '24px 30px',
-                                borderRadius: 26,
-                                background: 'transparent',
-                                display: 'flex',
-                                flexDirection: 'column',
+                                ...cardShell(STAGE_P.borderSoft, '20px 30px'),
+                                background: 'rgba(21, 34, 56, 0.55)',
                                 alignItems: 'center',
-                                gap: 24,
                         }}
                 >
                         <div
                                 style={{
-                                        padding: '16px 38px',
-                                        borderRadius: 22,
+                                        padding: '12px 38px',
+                                        borderRadius: 20,
                                         background: STAGE_P.goldBg,
                                         border: `3px solid ${STAGE_P.gold}`,
                                         fontFamily: FT.sans,
@@ -2160,13 +2230,19 @@ export const MindMap: React.FC<MindMapProps> = ({center, branches, beats, f: fPr
                                         width: '100%',
                                         display: 'grid',
                                         gridTemplateColumns: '1fr 1fr',
-                                        gap: 22,
+                                        gap: 20,
+                                        flex: 1,
+                                        alignItems: 'stretch',
+                                        marginTop: 16,
+                                        marginBottom: 14,
                                 }}
                         >
                                 {list.map((b, i) => {
                                         const tc = toneColors(b.tone);
                                         const revealed = f >= b.revealAt;
                                         const isFocus = bs.count > 0 && bs.activeIdx % list.length === i;
+                                        // Strip any leading "1. " from caller label so branch is NEVER numbered twice
+                                        const cleanLabel = b.label.replace(/^\s*\d+\.\s*/, '');
                                         return (
                                                 <div
                                                         key={b.label}
@@ -2177,17 +2253,18 @@ export const MindMap: React.FC<MindMapProps> = ({center, branches, beats, f: fPr
                                                                 border: `3px solid ${revealed || isFocus ? tc.border : STAGE_P.border}`,
                                                                 display: 'flex',
                                                                 flexDirection: 'column',
+                                                                justifyContent: 'center',
                                                                 gap: 10,
                                                         }}
                                                 >
-                                                        <span style={{fontFamily: FT.mono, fontWeight: 700, fontSize: 48, lineHeight: 1.05, color: tc.fg}}>
-                                                                {i + 1}. {b.label}
+                                                        <span style={{fontFamily: FT.mono, fontWeight: 700, fontSize: 50, lineHeight: 1.05, color: tc.fg}}>
+                                                                {i + 1}. {cleanLabel}
                                                         </span>
                                                         <span
                                                                 style={{
                                                                         fontFamily: FT.sans,
                                                                         fontWeight: 700,
-                                                                        fontSize: fitFont(b.detail, 50, 28, 48),
+                                                                        fontSize: fitFont(b.detail, 54, 28, 48),
                                                                         lineHeight: 1.14,
                                                                         color: revealed ? STAGE_P.ink : STAGE_P.dim,
                                                                 }}
@@ -2198,14 +2275,16 @@ export const MindMap: React.FC<MindMapProps> = ({center, branches, beats, f: fPr
                                         );
                                 })}
                         </div>
-                        {bs.count > 0 && <BeatAccentBar progress={bs.progress} pulse={bs.pulse} color={STAGE_P.gold} />}
+
+
+                        {bs.count > 0 ? <BeatAccentBar progress={bs.progress} pulse={bs.pulse} color={STAGE_P.gold} /> : <div style={{height: 6}} />}
                 </div>
         );
 };
 
 
 // ---------------------------------------------------------------------------
-// STAGE PART 12: BigNumber (140 px hero figure with label)
+// STAGE PART 12: BigNumber (140 px hero figure, >= 536 x 1680)
 // ---------------------------------------------------------------------------
 export type BigNumberProps = {
         label: string;
@@ -2221,25 +2300,18 @@ export const BigNumber: React.FC<BigNumberProps> = ({label, value, sublabel, ton
         const f = fProp ?? useCurrentFrame();
         const bs = getBeatState(f, beats);
         const tc = toneColors(tone);
-        const valSize = fitFont(value, 140, 11, 88);
+        const valSize = fitFont(value, 140, 11, 96);
 
 
         return (
                 <div
                         style={{
-                                width: '100%',
-                                padding: '44px 52px',
-                                borderRadius: 28,
-                                background: STAGE_P.surface,
-                                border: `3px solid ${bs.pulse > 0.1 ? tc.border : STAGE_P.border}`,
-                                display: 'flex',
-                                flexDirection: 'column',
+                                ...cardShell(bs.pulse > 0.1 ? tc.border : STAGE_P.border, '38px 52px'),
                                 alignItems: 'center',
                                 textAlign: 'center',
-                                gap: 18,
                         }}
                 >
-                        <div style={{fontFamily: FT.sans, fontWeight: 700, fontSize: 56, lineHeight: 1.08, color: STAGE_P.soft}}>
+                        <div style={{fontFamily: FT.sans, fontWeight: 700, fontSize: 60, lineHeight: 1.08, color: STAGE_P.soft}}>
                                 {label}
                         </div>
                         <div
@@ -2254,20 +2326,22 @@ export const BigNumber: React.FC<BigNumberProps> = ({label, value, sublabel, ton
                         >
                                 {value}
                         </div>
-                        {sublabel && (
+                        {sublabel ? (
                                 <div
                                         style={{
                                                 fontFamily: FT.sans,
                                                 fontWeight: 700,
-                                                fontSize: fitFont(sublabel, 52, 42, 48),
+                                                fontSize: fitFont(sublabel, 54, 44, 48),
                                                 lineHeight: 1.15,
                                                 color: STAGE_P.ink,
                                         }}
                                 >
                                         {sublabel}
                                 </div>
+                        ) : (
+                                <div style={{height: 8}} />
                         )}
-                        {bs.count > 0 && <BeatAccentBar progress={bs.progress} pulse={bs.pulse} color={tc.fg} />}
+                        {bs.count > 0 ? <BeatAccentBar progress={bs.progress} pulse={bs.pulse} color={tc.fg} /> : <div style={{height: 6}} />}
                 </div>
         );
 };

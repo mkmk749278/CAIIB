@@ -1,4 +1,4 @@
-// CAIIB BFM · Module A · Class 2 (A01): Merchant Forex Rates (r4 — built on ./kit/stage)
+// CAIIB BFM · Module A · Class 2 (A01): Merchant Forex Rates (r5 — built on ./kit/stage)
 // Content, beats, CAP rules, PAUSES (44 holds), and scene order only; all layout comes from ./kit/stage.
 import React from 'react';
 import {Audio, staticFile, useCurrentFrame} from 'remotion';
@@ -35,6 +35,8 @@ import {
         XF,
         makeFlow,
 } from './kit/stage';
+
+
 
 
 const CAP: [RegExp, string][] = [
@@ -90,9 +92,13 @@ const CAP: [RegExp, string][] = [
 ];
 
 
+
+
 const FL = makeFlow(tl as unknown as Timeline, CAP, {pen: true});
 const {LS, TOTAL, by, S, E, H, SENT} = FL;
 export const A01_FRAMES = TOTAL;
+
+
 
 
 // All 44 holds with Zone 2 PauseBar questions
@@ -144,6 +150,8 @@ const RAW_PAUSES: {id: string; q: string}[] = [
 ];
 
 
+
+
 const PAUSES: PauseSpec[] = RAW_PAUSES.map((p) => ({
         from: E(p.id) - 4,
         to: H(p.id) + 4,
@@ -151,6 +159,8 @@ const PAUSES: PauseSpec[] = RAW_PAUSES.map((p) => ({
         timerFrames: by[p.id].hold,
         question: p.q,
 }));
+
+
 
 
 // Concise <= 4-word handwritten teacher notes for Zone 2 (automatically yield to PauseBar)
@@ -180,12 +190,16 @@ const RAW_NOTES: [string, string, string, string?][] = [
 ];
 
 
+
+
 const NOTES: NoteItem[] = RAW_NOTES.map(([a, b, text, color]) => ({
         from: S(a),
         to: H(b),
         text,
         color,
 }));
+
+
 
 
 // Generates beats on every sentence start plus 3.5 s (105 f) subdivisions on long sentences
@@ -209,6 +223,8 @@ const beatsFor = (fromId: string, toId: string): number[] => {
 };
 
 
+
+
 const CHAPTERS: ChapterMark[] = [
         {from: S('N003'), n: 1, title: 'Bank Side: In vs Out'},
         {from: S('N021'), n: 2, title: 'Interbank & Five Rungs'},
@@ -219,9 +235,13 @@ const CHAPTERS: ChapterMark[] = [
 const CHAPTER_STARTS = CHAPTERS.map((c) => c.from);
 
 
+
+
 export const A01: React.FC<{layer?: LayerMode}> = ({layer = 'all'}) => {
         const f = useCurrentFrame();
         const blueMix = f >= S('N077') ? 1 : 0;
+
+
 
 
         return (
@@ -294,6 +314,8 @@ export const A01: React.FC<{layer?: LayerMode}> = ({layer = 'all'}) => {
                                         {layer === 'all' && tl.voice ? <Audio src={staticFile(tl.voice as string)} /> : null}
 
 
+
+
                                         {/* S1 (N001-N002): Opening Title */}
                                         <StageSlot from={S('N001')} to={S('N003')} f={f}>
                                                 <TitleCard
@@ -305,6 +327,8 @@ export const A01: React.FC<{layer?: LayerMode}> = ({layer = 'all'}) => {
                                                         f={f}
                                                 />
                                         </StageSlot>
+
+
 
 
                                         {/* S2 (N003-N007): Monday Morning Board + Two Customers */}
@@ -356,6 +380,8 @@ export const A01: React.FC<{layer?: LayerMode}> = ({layer = 'all'}) => {
                                         </StageSlot>
 
 
+
+
                                         {/* S3 (N008-N015): Bank Perspective IN = BUY / OUT = SELL */}
                                         <StageSlot from={S('N008')} to={S('N016')} f={f}>
                                                 <FlowDiagram
@@ -371,6 +397,8 @@ export const A01: React.FC<{layer?: LayerMode}> = ({layer = 'all'}) => {
                                                         f={f}
                                                 />
                                         </StageSlot>
+
+
 
 
                                         {/* S4 (N016-N020): Three Quick In/Out Checks (answers strictly after holds) */}
@@ -406,6 +434,8 @@ export const A01: React.FC<{layer?: LayerMode}> = ({layer = 'all'}) => {
                                         </StageSlot>
 
 
+
+
                                         {/* S5 (N021-N027): Interbank Screen + Spread + FEDAI */}
                                         <StageSlot from={S('N021')} to={S('N028')} f={f}>
                                                 <RateBoard
@@ -423,6 +453,8 @@ export const A01: React.FC<{layer?: LayerMode}> = ({layer = 'all'}) => {
                                         </StageSlot>
 
 
+
+
                                         {/* S6 (N028-N034): The Five-Rung Ladder */}
                                         <StageSlot from={S('N028')} to={S('N035')} f={f}>
                                                 <RateLadder
@@ -438,6 +470,8 @@ export const A01: React.FC<{layer?: LayerMode}> = ({layer = 'all'}) => {
                                                         f={f}
                                                 />
                                         </StageSlot>
+
+
 
 
                                         {/* S7 (N035-N043): Building All Four Rates Step by Step */}
@@ -529,6 +563,8 @@ export const A01: React.FC<{layer?: LayerMode}> = ({layer = 'all'}) => {
                                         </StageSlot>
 
 
+
+
                                         {/* S8 (N044-N049a): Three Ladder Concept Checks */}
                                         <StageSlot from={S('N044')} to={S('N045') + 150} f={f}>
                                                 <QuizCard
@@ -562,6 +598,8 @@ export const A01: React.FC<{layer?: LayerMode}> = ({layer = 'all'}) => {
                                         </StageSlot>
 
 
+
+
                                         {/* S9 (N050-N061): Five Real Counter Deals + Forward Contract Override */}
                                         <StageSlot from={S('N051')} to={S('N062')} f={f}>
                                                 <DealTable
@@ -578,6 +616,8 @@ export const A01: React.FC<{layer?: LayerMode}> = ({layer = 'all'}) => {
                                                         f={f}
                                                 />
                                         </StageSlot>
+
+
 
 
                                         {/* S10 (N062-N070): Unpaid Bills, Cancellations & The LC Trap */}
@@ -621,6 +661,8 @@ export const A01: React.FC<{layer?: LayerMode}> = ({layer = 'all'}) => {
                                         </StageSlot>
 
 
+
+
                                         {/* S11 (N071-N074): Three More Counter Cases */}
                                         <StageSlot from={S('N071')} to={S('N072') + 120} f={f}>
                                                 <QuizCard
@@ -652,6 +694,8 @@ export const A01: React.FC<{layer?: LayerMode}> = ({layer = 'all'}) => {
                                                         f={f}
                                                 />
                                         </StageSlot>
+
+
 
 
                                         {/* S12 (N075-N076b): Back to Father ($18,000) & Exporter ($40,000) */}
@@ -687,6 +731,8 @@ export const A01: React.FC<{layer?: LayerMode}> = ({layer = 'all'}) => {
                                                         f={f}
                                                 />
                                         </StageSlot>
+
+
 
 
                                         {/* S13 (N076c-N076l): Full Exam-Style Numerical ($25,000 Import Bill) */}
@@ -744,6 +790,8 @@ export const A01: React.FC<{layer?: LayerMode}> = ({layer = 'all'}) => {
                                                         f={f}
                                                 />
                                         </StageSlot>
+
+
 
 
                                         {/* S14 (N076m-N076y): Six Past-Exam Questions */}
@@ -815,20 +863,24 @@ export const A01: React.FC<{layer?: LayerMode}> = ({layer = 'all'}) => {
                                         </StageSlot>
 
 
+
+
                                         {/* S15 (N077-N080a): Closing Recall MindMap */}
                                         <StageSlot from={S('N077')} to={S('N082')} f={f}>
                                                 <MindMap
                                                         center="A01 · MERCHANT RATES MAP"
                                                         branches={[
-                                                                {label: '1. Bank Side', detail: 'IN = Buy Low · OUT = Sell High', tone: 'buy', revealAt: H('N077')},
-                                                                {label: '2. TT vs Bill', detail: 'Same-day = TT · Wait/Docs = Bill', tone: 'blue', revealAt: H('N078')},
-                                                                {label: '3. Undo Rule', detail: 'Cancel / Unpaid Export → Opp TT', tone: 'sell', revealAt: H('N079')},
-                                                                {label: '4. LC Trap', detail: 'Unpaid Import → Bill Selling', tone: 'violet', revealAt: S('N080')},
+                                                                {label: 'Bank Side', detail: 'IN = Buy Low · OUT = Sell High', tone: 'buy', revealAt: H('N077')},
+                                                                {label: 'TT vs Bill', detail: 'Same-day = TT · Wait/Docs = Bill', tone: 'blue', revealAt: H('N078')},
+                                                                {label: 'Undo Rule', detail: 'Cancel / Unpaid Export → Opp TT', tone: 'sell', revealAt: H('N079')},
+                                                                {label: 'LC Trap', detail: 'Unpaid Import → Bill Selling', tone: 'violet', revealAt: S('N080')},
                                                         ]}
                                                         beats={beatsFor('N077', 'N080a')}
                                                         f={f}
                                                 />
                                         </StageSlot>
+
+
 
 
                                         {/* S16 (N082-N083): End-Screen-Safe Closing (last 20 s) */}

@@ -30,8 +30,12 @@ import {
 } from './kit/stage';
 
 
+
+
 const SLOT = 90; // 3.0 s per showcase card at 30 fps
 export const KITSHEET_FRAMES = 24 * SLOT; // 2160 frames (72 s)
+
+
 
 
 type SlotMeta = {
@@ -40,6 +44,8 @@ type SlotMeta = {
         caption: string;
         pause?: string;
 };
+
+
 
 
 const SLOTS: SlotMeta[] = [
@@ -70,6 +76,8 @@ const SLOTS: SlotMeta[] = [
 ];
 
 
+
+
 export const KitSheet: React.FC<{layer?: LayerMode}> = ({layer = 'all'}) => {
         const f = useCurrentFrame();
         const idx = Math.min(SLOTS.length - 1, Math.floor(f / SLOT));
@@ -80,12 +88,16 @@ export const KitSheet: React.FC<{layer?: LayerMode}> = ({layer = 'all'}) => {
         const b3 = (i: number) => [s(i) + 12, s(i) + 38, s(i) + 64];
 
 
+
+
         const notes = SLOTS.map((m, i) => ({
                 from: s(i),
                 to: e(i),
                 text: m.note,
                 color: i % 2 === 0 ? STAGE_P.gold : STAGE_P.blue,
         }));
+
+
 
 
         const pauses = SLOTS.map((m, i) =>
@@ -99,6 +111,8 @@ export const KitSheet: React.FC<{layer?: LayerMode}> = ({layer = 'all'}) => {
                                 }
                         : null,
         ).filter((x): x is NonNullable<typeof x> => x !== null);
+
+
 
 
         return (
@@ -144,6 +158,8 @@ export const KitSheet: React.FC<{layer?: LayerMode}> = ({layer = 'all'}) => {
                                         </StageSlot>
 
 
+
+
                                         {/* 1: TitleCard LONG */}
                                         <StageSlot from={s(1)} to={e(1)} f={f}>
                                                 <TitleCard
@@ -155,6 +171,8 @@ export const KitSheet: React.FC<{layer?: LayerMode}> = ({layer = 'all'}) => {
                                                         f={f}
                                                 />
                                         </StageSlot>
+
+
 
 
                                         {/* 2: RateBoard SHORT */}
@@ -173,13 +191,15 @@ export const KitSheet: React.FC<{layer?: LayerMode}> = ({layer = 'all'}) => {
                                         </StageSlot>
 
 
+
+
                                         {/* 3: RateBoard LONG */}
                                         <StageSlot from={s(3)} to={e(3)} f={f}>
                                                 <RateBoard
                                                         title="BRANCH FOREX COUNTER BOARD"
                                                         subtitle="USD / INR · 5 DEC"
                                                         rows={[
-                                                                {id: 'bs', label: 'Bill Selling', value: '85.63370', tone: 'sell', tag: 'OUT', at: s(3) + 6},
+                                                                {id: 'bs', label: 'Bill Selling', value: '85.63368', tone: 'sell', tag: 'OUT', at: s(3) + 6},
                                                                 {id: 'tts', label: 'TT Selling', value: '85.50542', tone: 'sell', tag: 'OUT', at: s(3) + 18},
                                                                 {id: 'mkt', label: 'Interbank Mid', value: '85.41000', tone: 'blue', tag: 'MKT', at: s(3) + 30},
                                                                 {id: 'ttb', label: 'TT Buying', value: '85.35730', tone: 'buy', tag: 'IN', at: s(3) + 42},
@@ -190,6 +210,8 @@ export const KitSheet: React.FC<{layer?: LayerMode}> = ({layer = 'all'}) => {
                                                         f={f}
                                                 />
                                         </StageSlot>
+
+
 
 
                                         {/* 4: RateLadder SHORT */}
@@ -207,12 +229,14 @@ export const KitSheet: React.FC<{layer?: LayerMode}> = ({layer = 'all'}) => {
                                         </StageSlot>
 
 
+
+
                                         {/* 5: RateLadder LONG (5-row ladder with 5-decimal rates) */}
                                         <StageSlot from={s(5)} to={e(5)} f={f}>
                                                 <RateLadder
                                                         title="FIVE-RUNG MERCHANT LADDER (5-DECIMAL)"
                                                         rungs={[
-                                                                {id: 'bs', label: 'Bill Selling', formula: 'TT Sell + 0.15%', value: '85.63370', tone: 'sell', at: s(5) + 4, activeAt: s(5) + 62},
+                                                                {id: 'bs', label: 'Bill Selling', formula: 'TT Sell + 0.15%', value: '85.63368', tone: 'sell', at: s(5) + 4, activeAt: s(5) + 62},
                                                                 {id: 'tts', label: 'TT Selling', formula: 'Ask + 0.10%', value: '85.50542', tone: 'sell', at: s(5) + 14, activeAt: s(5) + 46},
                                                                 {id: 'mkt', label: 'Market Quote', formula: 'Bid / Ask', value: '85.40 / 85.42', tone: 'blue', at: s(5) + 24, activeAt: s(5) + 30},
                                                                 {id: 'ttb', label: 'TT Buying', formula: 'Bid - 0.05%', value: '85.35730', tone: 'buy', at: s(5) + 34, activeAt: s(5) + 52},
@@ -222,6 +246,8 @@ export const KitSheet: React.FC<{layer?: LayerMode}> = ({layer = 'all'}) => {
                                                         f={f}
                                                 />
                                         </StageSlot>
+
+
 
 
                                         {/* 6: FlowDiagram SHORT */}
@@ -236,6 +262,8 @@ export const KitSheet: React.FC<{layer?: LayerMode}> = ({layer = 'all'}) => {
                                                         f={f}
                                                 />
                                         </StageSlot>
+
+
 
 
                                         {/* 7: FlowDiagram LONG */}
@@ -255,6 +283,8 @@ export const KitSheet: React.FC<{layer?: LayerMode}> = ({layer = 'all'}) => {
                                         </StageSlot>
 
 
+
+
                                         {/* 8: DealTable SHORT */}
                                         <StageSlot from={s(8)} to={e(8)} f={f}>
                                                 <DealTable
@@ -268,6 +298,8 @@ export const KitSheet: React.FC<{layer?: LayerMode}> = ({layer = 'all'}) => {
                                                         f={f}
                                                 />
                                         </StageSlot>
+
+
 
 
                                         {/* 9: DealTable LONG (6-row deal table) */}
@@ -288,6 +320,8 @@ export const KitSheet: React.FC<{layer?: LayerMode}> = ({layer = 'all'}) => {
                                         </StageSlot>
 
 
+
+
                                         {/* 10: CalcStrip SHORT */}
                                         <StageSlot from={s(10)} to={e(10)} f={f}>
                                                 <CalcStrip
@@ -303,6 +337,8 @@ export const KitSheet: React.FC<{layer?: LayerMode}> = ({layer = 'all'}) => {
                                                         f={f}
                                                 />
                                         </StageSlot>
+
+
 
 
                                         {/* 11: CalcStrip LONG (12-digit result) */}
@@ -324,6 +360,8 @@ export const KitSheet: React.FC<{layer?: LayerMode}> = ({layer = 'all'}) => {
                                         </StageSlot>
 
 
+
+
                                         {/* 12: CaseCard SHORT */}
                                         <StageSlot from={s(12)} to={e(12)} f={f}>
                                                 <CaseCard
@@ -343,6 +381,8 @@ export const KitSheet: React.FC<{layer?: LayerMode}> = ({layer = 'all'}) => {
                                                         f={f}
                                                 />
                                         </StageSlot>
+
+
 
 
                                         {/* 13: CaseCard LONG (3-line case with INR / USD / dates) */}
@@ -384,6 +424,8 @@ export const KitSheet: React.FC<{layer?: LayerMode}> = ({layer = 'all'}) => {
                                         </StageSlot>
 
 
+
+
                                         {/* 14: CompareColumns SHORT */}
                                         <StageSlot from={s(14)} to={e(14)} f={f}>
                                                 <CompareColumns
@@ -414,6 +456,8 @@ export const KitSheet: React.FC<{layer?: LayerMode}> = ({layer = 'all'}) => {
                                                         f={f}
                                                 />
                                         </StageSlot>
+
+
 
 
                                         {/* 15: CompareColumns LONG (3 columns) */}
@@ -455,6 +499,8 @@ export const KitSheet: React.FC<{layer?: LayerMode}> = ({layer = 'all'}) => {
                                         </StageSlot>
 
 
+
+
                                         {/* 16: QuizCard SHORT (answer hidden until holdEnd = s(16) + 54) */}
                                         <StageSlot from={s(16)} to={e(16)} f={f}>
                                                 <QuizCard
@@ -466,6 +512,8 @@ export const KitSheet: React.FC<{layer?: LayerMode}> = ({layer = 'all'}) => {
                                                         f={f}
                                                 />
                                         </StageSlot>
+
+
 
 
                                         {/* 17: QuizCard LONG (4 options + holdEnd = s(17) + 54) */}
@@ -487,6 +535,8 @@ export const KitSheet: React.FC<{layer?: LayerMode}> = ({layer = 'all'}) => {
                                         </StageSlot>
 
 
+
+
                                         {/* 18: ChecklistCard SHORT */}
                                         <StageSlot from={s(18)} to={e(18)} f={f}>
                                                 <ChecklistCard
@@ -500,6 +550,8 @@ export const KitSheet: React.FC<{layer?: LayerMode}> = ({layer = 'all'}) => {
                                                         f={f}
                                                 />
                                         </StageSlot>
+
+
 
 
                                         {/* 19: ChecklistCard LONG */}
@@ -519,6 +571,8 @@ export const KitSheet: React.FC<{layer?: LayerMode}> = ({layer = 'all'}) => {
                                         </StageSlot>
 
 
+
+
                                         {/* 20: MindMap SHORT (slots hidden before revealAt) */}
                                         <StageSlot from={s(20)} to={e(20)} f={f}>
                                                 <MindMap
@@ -533,6 +587,8 @@ export const KitSheet: React.FC<{layer?: LayerMode}> = ({layer = 'all'}) => {
                                                         f={f}
                                                 />
                                         </StageSlot>
+
+
 
 
                                         {/* 21: MindMap LONG (all 4 filled) */}
@@ -551,6 +607,8 @@ export const KitSheet: React.FC<{layer?: LayerMode}> = ({layer = 'all'}) => {
                                         </StageSlot>
 
 
+
+
                                         {/* 22: BigNumber SHORT */}
                                         <StageSlot from={s(22)} to={e(22)} f={f}>
                                                 <BigNumber
@@ -562,6 +620,8 @@ export const KitSheet: React.FC<{layer?: LayerMode}> = ({layer = 'all'}) => {
                                                         f={f}
                                                 />
                                         </StageSlot>
+
+
 
 
                                         {/* 23: BigNumber LONG (12-digit rupee total) */}
