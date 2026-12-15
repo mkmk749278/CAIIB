@@ -65,7 +65,10 @@ N009 · Godavari's right side reads: credit R-W-A ten thousand crore; market-ris
 N010 · Eighty plus a hundred and twenty, two hundred. Times twelve point five, two thousand five hundred. Plus ten thousand: twelve thousand five hundred crore. June twenty twenty-six set exactly this kind of page: credit R-W-A, a market charge and three years of gross income, all in one case.
 > 1 S: the calculator "80 + 120 = 200 · 200 × 12.5 = 2500 · 2500 + 10000 = 12500" · 2 S: answer box "total R-W-A ₹12,500 cr" · 3 C: past-exam tag "Jun 2026 · credit + market + operational in one case"
 
-N011 · And if a coaching key in front of you shows a smaller total? It probably divided by nine percent, the old Basel One way. Today's text multiplies by twelve point five; choose that when both are offered.
+N010a · And when the operational charge isn't printed, the page gives three years of gross income instead: average them, take fifteen percent, as in the operational-risk class.
+> 1 N: "op charge missing? avg 3-yr gross income × 15 % (BIA)"
+
+N011 · And if a coaching key in front of you shows a smaller total? It probably divided by nine percent, the old Basel One way. Today's text multiplies by twelve point five; choose that when both are offered. And read every label: a table may mix ready R-W-A figures with capital charges, and only the charges are multiplied.
 > 1 C: trap card "÷ 9 % (× 11.11) → old rule ✗ · × 12.5 ✓" [F7]
 
 N012 · The green items on the left: equity shares three hundred crore, share premium two hundred and fifty, statutory reserves two hundred and eighty, other free reserves two hundred and forty-five, and goodwill of fifty. Which of these is not capital at all?
@@ -112,6 +115,9 @@ N024 · Take the specific provisions first. They're kept against loans already g
 N025 · General provisions count, but only up to one and a quarter percent of credit R-W-A. Credit R-W-A, not total. One point two five percent of ten thousand: a hundred and twenty-five. So a hundred and fifty shrinks to a hundred and twenty-five.
 > 1 C: rule card "general provisions ≤ 1.25 % of credit R-W-A" [F4] · 2 S: the calculator "10000 × 1.25 % = 125" · 3 B: underline "credit R-W-A"
 
+N025a · The paper may call this line general provisions and loss reserves. It takes in provisions on standard assets, floating provisions, provisions for unhedged foreign currency exposure and for country exposures, all inside that same one and a quarter percent.
+> 1 C: card "general provisions & loss reserves: standard-asset · floating · unhedged FX · country · (excess on NPA sale, countercyclical buffer) → cap 1.25 % of credit RWA" [F3]
+
 N026 · The bond. In its last five years it's discounted: with three to four years left, forty percent comes off, so sixty percent counts. Sixty percent of two fifty?
 > 1 C: table card "years left → discount: <1 · 100 % · 1–2 · 80 % · 2–3 · 60 % · 3–4 · 40 % · 4–5 · 20 %" [F5] · H: 8 s
 
@@ -129,6 +135,9 @@ N030 · One thousand and twenty-five over twelve thousand five hundred: eight po
 
 N031 · Lay them on the ruler. Eight point two against eight. Ten point two against nine and a half. Twelve point four against eleven and a half. Every bar is cleared, buffer included.
 > 1 S: the ruler "8.2 vs 8 ✓ · 10.2 vs 9.5 ✓ · 12.4 vs 11.5 ✓" [F1] · 2 S: three green ticks
+
+N031a · Sometimes the paper runs it backwards. It gives Tier One, the A-T 1 and the Tier One ratio, and asks for common equity and R-W-A. Common equity is Tier One minus A-T 1; R-W-A is Tier One divided by its ratio. And if total assets are printed, leave them alone: they belong to leverage, not to this ratio.
+> 1 C: reverse card "CET1 = Tier 1 − AT1 · RWA = Tier 1 ÷ Tier 1 ratio · total assets ✗"
 
 N032 · Look at the layers once more. A-T 1 is two percent of R-W-A, Tier Two two point two. Both are above the one and a half and the two that count inside the minimums. Does the extra still count?
 > 1 S: two small bars "A-T 1 2.0 % · Tier 2 2.2 %" with the 1.5 and 2 marks · H: 5 s
@@ -213,6 +222,9 @@ N057 · The bar becomes eleven and a half plus one, twelve and a half. Twelve po
 N058 · That's Pillar Two at work: the bank's own risks, judged bank by bank, raising its own bar above everyone's minimum.
 > 1 C: card "Pillar 2 add-on = R-B-I raises the bar for one bank" [F11]
 
+N058a · Pillar Two also asks for stress tests: would the capital still hold in an extreme but plausible year, say bad loans doubling? The point is to raise capital before the breach, not after.
+> 1 N: "stress test: extreme but plausible → raise capital before the breach" [F11]
+
 N059 · Third push. Suppose Godavari were a D-S-I-B, in bucket two. What's added, and where?
 > 1 C: variant card "C · D-S-I-B, bucket 2" · H: 5 s
 
@@ -263,6 +275,9 @@ N073 · Tier One over exposure: twelve seventy-five over thirty-four thousand, t
 N074 · Not a D-S-I-B: the floor is three and a half, so it passes. As a D-S-I-B, the floor is four, and it fails. Same bank, same Tier One.
 > 1 C: rule card "leverage ≥ 4 % D-S-I-B · ≥ 3.5 % others" [F17] · 2 S: "3.75 vs 3.5 ✓ · 3.75 vs 4 ✗"
 
+N074a · Watch the negative wording here: "for banks other than D-S-I-Bs" wants three and a half, not four.
+> 1 C: trap card "other than D-S-I-Bs → 3.5 % (not 4 %)"
+
 N075 · The other way round. As a D-S-I-B, how much exposure could Godavari carry on its twelve seventy-five of Tier One?
 > 1 S: "max exposure at 4 %?" · H: 15 s
 
@@ -302,6 +317,9 @@ N086 · And the reverse, in a list of settlement, credit, operational and system
 N087 · Credit and operational. December twenty twenty-five asked it both ways, in two separate questions.
 > 1 S: answer box "credit · operational" · 2 C: past-exam tag "Dec 2025 · risks the ratio captures, and those it doesn't"
 
+N087a · So read the polarity word twice, well captured or not captured; settlement risk is the planted option both ways.
+> 1 C: card "well captured / NOT captured: read twice · settlement = planted"
+
 N088 · One check before the round. The leverage ratio: which capital on top, and what below?
 > 1 S: the plain ruler, both ends blank · H: 4 s
 
@@ -328,11 +346,11 @@ N094 · Eleven thousand seven hundred and fifty. The fifteen hundred is already 
 N095 · Yes, exactly: three and a half percent. Six. A D-S-I-B in bucket one, common equity ten point one percent. Its dividend band?
 > 1 S: ✓ Q5 "700 ÷ 20000 = 0.035" · 2 S: Q6 · H: 8 s
 
-N096 · Up to twenty percent of adjusted profit. With z at point two, that band runs above eight point two and up to ten point two, and ten point one sits inside it. Seven. A bank shows common equity five percent, Tier One eight, total twelve. Which minimum fails?
-> 1 S: ✓ Q6 "8.2 < 10.1 ≤ 10.2 → 20 %" · 2 S: Q7 · H: 5 s
+N096 · Up to twenty percent of adjusted profit. With z at point two, that band runs above eight point two and up to ten point two, and ten point one sits inside it. Seven. Tier One of thirteen hundred and fifty crore, of which A-T 1 is two hundred and seventy; Tier One ratio nine percent; total assets twenty-two thousand crore. Common equity, and total R-W-A?
+> 1 S: ✓ Q6 "8.2 < 10.1 ≤ 10.2 → 20 %" · 2 S: Q7 "Tier 1 1,350 · AT1 270 · ratio 9 % · TA 22,000" · H: 12 s
 
-N097 · Common equity: five is below five and a half. Good Tier One and total figures don't hide it. Eight. Total capital of eleven hundred and fifty crore. The most R-W-A the bank can carry and still hold eleven and a half percent?
-> 1 S: ✓ Q7 "C-E-T 1 5 % < 5.5 % ✗" · 2 S: Q8 · H: 10 s
+N097 · Common equity ten eighty: thirteen fifty minus two seventy. R-W-A fifteen thousand: thirteen fifty divided by nine percent. The total assets were the decoy. Eight. Total capital of eleven hundred and fifty crore. The most R-W-A the bank can carry and still hold eleven and a half percent?
+> 1 S: ✓ Q7 "CET1 1,350 − 270 = 1,080 · RWA 1,350 ÷ 9 % = 15,000 · total assets ✗" · 2 S: Q8 · H: 10 s
 
 N098 · Ten thousand crore: eleven fifty divided by eleven and a half percent. Count your marks. A slip on the Tier Two? Chapter two. On a push or a shortfall? Chapter three. On a ruler or a band? Chapter four.
 > 1 S: ✓ Q8 "1150 ÷ 11.5 % = 10000" · 2 N: "Tier 2 → ch 2 · shortfall → ch 3 · leverage / band → ch 4"

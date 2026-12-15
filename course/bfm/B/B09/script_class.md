@@ -59,6 +59,9 @@ N006 · First, what is market risk? Before I say it, what could make Kiran's bon
 N007 · Interest rates, mostly. R-B-I's words: market risk is the risk of losses arising from movements in market prices: interest rates, securities, exchange rates, share prices. The Basel definition names four factors: interest rates, exchange rates, share prices and commodity prices.
 > 1 C: definition card "market risk = losses from movements in market prices" [F2] · 2 S: four arrows into a price "interest rates · exchange rates · shares · commodities" · 3 B: circle "four"
 
+N007a · And Basel counts positions both on and off the balance sheet, so a forward or a swap on the desk carries market risk just like a bond.
+> 1 N: "on- and off-balance-sheet positions" [F2]
+
 N008 · Not just the level, the swings too. R-B-I's text includes the volatility of those prices. A calm market and a jumpy one at the same rate carry different risk.
 > 1 S: two price lines, one calm, one jagged, ending at the same level [F2]
 
@@ -67,6 +70,9 @@ N009 · Since every one of those four reaches the bank through a price, market r
 
 N010 · Price risk. R-B-I's own note calls it that. The paper asked for this other name in June twenty twenty-three, and again in December twenty twenty-four.
 > 1 C: card "market risk = price risk" [F2] · 2 C: past-exam tag "Jun 2023 · Dec 2024 · market risk's other name: price risk"
+
+N010a · It has come without options too, so keep the two words ready: price risk. Not basis risk, not credit risk.
+> 1 C: typed-answer card "other name for market risk: _____ → price risk"
 
 N011 · Where does it live? Recall B-zero-seven: the trading book, bonds held for trading. They're bought to profit from short price moves, so price risk is the first worry there. The banking book is held for income and relationships, and there the worry is earnings and economic value.
 > 1 S: two shelves "trading book: price risk" · "banking book: earnings and economic value" [F3] · 2 N: "trading book for capital = H-F-T only (B07)"
@@ -85,6 +91,9 @@ N015 · Godavari. If the other bank fails, Godavari loses the two crore it's owe
 
 N016 · Some books say it the other way round, credit risk when the value is negative. That's a slip; positive to you means they owe you.
 > 1 C: trap card "credit risk on negative M-T-M ✗ · on positive M-T-M ✓" [F5]
+
+N016a · So when a sum lists swaps with plus and minus values, add only the plus ones. Those are what the counterparties owe the bank.
+> 1 N: "credit exposure = sum of positive MTM only" [F5]
 
 N017 · Check yourself. The four market factors in the Basel definition?
 > 1 S: four empty arrows · H: 5 s
@@ -126,6 +135,12 @@ N028 · What else does the back office own? Reconciling the bank's nostro and vo
 
 N029 · And the dealers sign up to rules too. A written undertaking to the dealing-room manual: the codes of conduct of FEDAI and FIMMDA, the bank's limits and R-B-I's, brokers only from the approved panel, no gifts from brokers, the dealing hours and the overnight cut-off.
 > 1 C: card "dealer's undertaking: FEDAI and FIMMDA codes · limits · approved brokers · no gifts · hours" [F12]
+
+N029a · Two broker rules the statements like to bend: a broker only brings the two sides together and never deals as a principal, and the broker's notes go to the back office by the close of the same day.
+> 1 C: card "broker = intermediary, never principal · notes to back office by close of business" [F12]
+
+N029b · And if the desk takes positions of its own, it does so only inside a discretionary limit that the Risk Management Committee gives it.
+> 1 N: "proprietary positions → only within RMC's discretionary limit" [F12]
 
 N030 · One rule surprises people. Dealers must take a mandatory leave, and banks rotate their staff. Why would a bank insist on that?
 > 1 S: a calendar with a block of days ringed · H: 5 s
@@ -192,6 +207,9 @@ N049 · Not the people who built them. The Risk Management Committee runs the mo
 N050 · Prices are checked too: every deal must be done and revalued at the market rate, and the rates are verified independently. And stress tests run preferably every quarter, for the trading book and the banking book alike.
 > 1 C: card "rate reasonability: market rates, verified independently · stress tests preferably quarterly, trading and banking books" [F16]
 
+N050a · R-B-I calls that price check the rate reasonability process: no dealer can book an off-market deal and hide a loss in it.
+> 1 N: "rate reasonability process" [F16]
+
 N051 · Why stress tests at all, if there's a V-a-R? V-a-R needs long history and can fail in extreme markets. A stress test asks what a big shock would do, so it complements V-a-R, never replaces it.
 > 1 C: card "V-a-R: normal markets · stress test: the shock · complements, not a substitute" [F19]
 
@@ -236,8 +254,14 @@ N063 · Now a monthly report reaches ALCO. It shows a fall in the value of the b
 N064 · Market risk, plainly. June twenty twenty-six asked exactly this inside a risk-report case.
 > 1 C: past-exam tag "Jun 2026 · treasury loss from security prices → market risk"
 
+N064a · In a risk-report case, sort by cause. Security prices fall: market risk. A borrower fails to pay: credit risk. Cash can't be raised for outflows: funding liquidity risk.
+> 1 C: three-row card "prices fall → market · borrower defaults → credit · can't fund outflows → funding liquidity"
+
 N065 · Last piece: cutting the risk. Each factor has its own tool. Rates rising against Kiran's bonds? He can sell, shorten the duration, or use a rate swap or a bond future. A currency exposure? A forward or an option. Module C shows each instrument; here, just the match.
 > 1 C: table card "rates → sell · shorten duration · swap · bond future | currency → forward · option | any → offsetting or negatively correlated positions" [F23]
+
+N065a · Across all of them, one broad defence: diversify. Hold positions that don't move together, so a gain in one cushions a loss in another.
+> 1 N: "diversification: positions that don't move together"
 
 N066 · Every hedge has a price. It cuts the upside along with the downside. An option costs a premium. And a hedge done privately with another bank brings counterparty risk; through a central counterparty, much less.
 > 1 C: card "hedge: less downside, less upside · option premium · counterparty risk (lower via a central counterparty)" [F5, F23]
