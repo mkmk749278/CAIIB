@@ -10,6 +10,7 @@ import {A00} from './A00';
 import {A00c} from './A00c';
 import a00ctl from './a00c_lines.json';
 import {A01} from './A01';
+import {KitSheet, KITSHEET_FRAMES} from './KitSheet';
 import a01tl from './a01_lines.json';
 import {C07} from './C07';
 import c07tl from './c07_lines.json';
@@ -31,6 +32,7 @@ export const Root: React.FC = () => (
 	<Composition id="S00" component={S00} durationInFrames={(s00 as {durationInFrames: number}).durationInFrames} fps={30} width={1920} height={1080} />
 	<Composition id="A00c" component={A00c} durationInFrames={(a00ctl as {durationInFrames: number}).durationInFrames} fps={30} width={1920} height={1080} />
 	<Composition id="A01" component={A01} durationInFrames={(a01tl as {durationInFrames: number}).durationInFrames} fps={30} width={1920} height={1080} />
+	<Composition id="KitSheet" component={KitSheet} durationInFrames={KITSHEET_FRAMES} fps={30} width={1920} height={1080} />
 	<Composition id="StyleFrames" component={StyleFrames} durationInFrames={6} fps={30} width={1920} height={1080} />
 	</>
 );

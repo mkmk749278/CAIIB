@@ -20,6 +20,10 @@ on:
       pr:
         description: "PR number the loop reports to"
         required: true
+      committed:
+        description: "gate the committed tsx (after Claude's fixes), not Gemini's Drive copy"
+        required: false
+        default: "false"
 
 permissions:
   contents: write
@@ -80,7 +84,7 @@ jobs:
         run: cd video && npm ci --no-audit --no-fund && pip install --quiet pillow numpy
       - id: g
         name: Pull Gemini's code and gate it
-        run: python3 tools/gemini/visuals_ci.py gate "${{ steps.w.outputs.lesson }}" --pr "${{ steps.w.outputs.pr }}"
+        run: python3 tools/gemini/visuals_ci.py gate "${{ steps.w.outputs.lesson }}" --pr "${{ steps.w.outputs.pr }}" ${{ inputs.committed == 'true' && '--committed' || '' }}
       - name: Commit the gated code to the PR branch
         if: steps.g.outputs.ok == 'true'
         run: |
@@ -125,9 +129,12 @@ jobs:
         timeout-minutes: 10
         run: |
           cd video && npm ci --no-audit --no-fund && pip install --quiet pillow numpy
-          # no apt (it hung on runners before): Remotion ships ffmpeg and ffprobe
-          mkdir -p "$HOME/bin"
-          for t in ffmpeg ffprobe; do printf '#!/bin/sh\nexec npx --prefix %s remotion %s "$@"\n' "$PWD" "$t" > "$HOME/bin/$t"; chmod +x "$HOME/bin/$t"; done
+          # no apt (it hung on runners before), and Remotion's bundled ffmpeg lacks the fps filter and segment
+          # muxer (2026-12-15): a full static build from GitHub releases
+          mkdir -p "$HOME/bin" && cd "$HOME/bin"
+          curl -sSL --retry 3 -o ff.tar.xz https://github.com/BtbN/FFmpeg-Builds/releases/download/latest/ffmpeg-master-latest-linux64-gpl.tar.xz
+          tar -xJf ff.tar.xz --strip-components=2 --wildcards '*/bin/ffmpeg' '*/bin/ffprobe' && rm ff.tar.xz
+          ./ffmpeg -version | head -1
           echo "$HOME/bin" >> "$GITHUB_PATH"
       - name: Every check, Gemini's frames, fix list and handoff to Drive
         run: >-

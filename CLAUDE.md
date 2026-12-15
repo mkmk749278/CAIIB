@@ -143,6 +143,21 @@ Never a new loose doc.
   content and beats, never x / y, fill zone 3 and change on every beat; owner approves the sheet once, then every lesson
   is content on the kit, aiming at one render. A01 r3 (Drive `BFM/A01/renders/r3_720p_silent.mp4`): 0 layout / zone
   faults, 33 no-beat sentences, 42 still stretches.
+  **HANDOFF (2026-12-15 night, PR #225 merged; resume here, say "continue A01 visuals"):** kit r4 committed
+  (`video/src/kit/stage.tsx`: PenMark, CounterScene, TimelineScene, LadderBuild, MoneyFlow, CalcPress, CarryOver,
+  `transition="build"`; motion reel `KitSheet`, Drive `BFM/_kit/renders/kitsheet_r4.mp4`; reel header still says R3, zoom
+  demo clips: fix before the owner approves). Gemini student review `A/A1/gemini_compare_r1.md`: hybrid of A00's class feel
+  and the kit's readability. **A01 voiced from the owner's raw takes** (not enhanced, test only): `video/src/a01_lines.json`
+  (118 lines, 24:29, 44 holds), mix in Drive `BFM/A01/flow/mix.flac`; `flow_voice.py` now anchors number-only lines and
+  splits by number words. **A01 r8 (Gemini + Claude tone fix) passed Claude's look**: 13 no-beat, 1 still (11 s), 0 layer
+  faults, https://drive.google.com/file/d/1W4vClq5vLqFRmwYC9GX8s-TTkpqVp7A6/view. **r9 from Gemini rendering** (run
+  49571671891, workflow_dispatch from the branch; result comment on PR #225 and Drive `BFM/A01/renders/`, maybe named r10).
+  Next: read that result; if clean, Claude's final look (screen = voice, no answer before its pause, calculator LCD = typed
+  keys, 24 frames), then the cut to the owner with "does this feel like a live class?". Then the owner approves the kit,
+  and SKILL.md gets the new rules (screen = voice; no row-cycling; LCD shows typed input, no Indian commas; mixed quiz
+  formats; quiz props `holdEnd` / `answer`). CI notes: comment-triggered runs use `main`'s workflow (r9's report failed on
+  the old ffmpeg wrapper until this merge); `inputs[committed]=true` renders the committed tsx instead of re-pulling
+  Gemini's Drive copy (use it after any Claude fix to Gemini's code; fix the inbox copy, run the gate, commit).
 - **NOW (owner, 2026-12-13 night): visuals PAUSED; narration first, then voices, then visuals with a new setup.**
   "This many times of loop is purely time and usage wastage; need to get visuals finalised in one or two renders; optimise
   the set-up first." A00c stopped at r13 (Drive `BFM/A00c/renders/r13_720p.mp4`; theme 5 navy and gold + 7 Blueprint

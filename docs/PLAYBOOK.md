@@ -755,6 +755,13 @@ never FAIL.
   (parts take content and beats, size themselves to zone 3, change on every beat), so a lesson is content on the kit.
   `layout_check.py` now reads dark-theme layers (ink = 40+ levels off the page colour); before, every pixel counted.
 
+- **2026-12-15 (kit motion, screen = voice).** The owner asked for "real motion, like a class": the kit got a motion layer
+  (pen marks, counters, timelines, ladders, money flows, a calculator that types). Gemini's code keeps making screen ≠ voice
+  faults (a different question on screen than spoken, hints inside quiz options, calculator showing ×10k and Indian
+  commas), so Claude's final look checks every card's text against the spoken line. GitHub runs `issue_comment` workflows
+  from `main`, so CI fixes must be merged before Gemini's next comment. Raw ElevenLabs takes are fine for visuals tests;
+  the aligner had to learn number-only lines (a spoken answer fell before its pause).
+
 ## 8. Drive: where media lives (2026-11-19)
 - **Why**: git is for text that changes and gets reviewed. Audio, renders and PDFs are big, binary and replaced
   whole; in git they bloat every clone forever. Cloud containers are wiped, so media must live somewhere durable that

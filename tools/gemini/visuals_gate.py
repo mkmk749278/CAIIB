@@ -25,7 +25,7 @@ ROOT = pathlib.Path(__file__).resolve().parents[2]
 VID = ROOT / "video"
 ALLOWED = {"react", "remotion", "./theme", "./parts", "./kit/look", "./kit/flow", "./kit/mindmap", "./kit/forex", "./kit/stage",
            "./kit/classroom"}
-BANNED = [(r"Math\.random", "Math.random"), (r"\bDate\b", "Date"), (r"setTimeout|setInterval", "timers"),
+BANNED = [(r"Math\.random", "Math.random"), (r"\bnew Date\b|\bDate\.now\b|\bDate\(", "Date"), (r"setTimeout|setInterval", "timers"),
           (r"\buseState\b|\buseEffect\b|\buseRef\b", "React state hooks"), (r"\bfetch\(", "fetch"),
           (r"https?://", "a URL"), (r"\bperformance\.", "performance")]
 
@@ -104,7 +104,8 @@ def main(argv):
     # 5-zone contract (owner, 2026-12-15; rulebook "Layout: the 5-zone contract")
     if re.search(r"Math\.(sin|cos)\b|ping-?pong", code, re.I):
         fails.append("Remove Math.sin / Math.cos / ping-pong sway: motion must be monotonic (5-zone contract).")
-    missing_layers = [z for z in ZONES if not re.search(rf"layer\s*===\s*['\"]{z}['\"]", code)]
+    on_kit = "./kit/stage" in code and re.search(r"<Frame\b[^>]*layer=\{layer\}", code, re.S)
+    missing_layers = [] if on_kit else [z for z in ZONES if not re.search(rf"layer\s*===\s*['\"]{z}['\"]", code)]
     if missing_layers:
         fails.append("Render each zone behind its layer name (5-zone contract); missing: "
                      + ", ".join(f"layer === '{z}'" for z in missing_layers) + ".")
@@ -116,6 +117,11 @@ def main(argv):
         fails.append(f"The file must export `const {lid}` (rule 1).")
 
     used = set(re.findall(r"['\"](N\d{3}[a-z]?)['\"]", code))
+    # kit lessons: beatsFor('N021', 'N027') puts a beat on every line in that range
+    order = [l["id"] for l in tl["lines"] if l["id"] in ids] if isinstance(tl, dict) and "lines" in tl else []
+    for a, b in re.findall(r"beatsFor\(\s*['\"](N\d{3}[a-z]?)['\"]\s*,\s*['\"](N\d{3}[a-z]?)['\"]", code):
+        if a in order and b in order:
+            used.update(order[order.index(a):order.index(b) + 1])
     bad = sorted(used - ids)
     if bad:
         fails.append("These line ids do not exist in the timeline: " + ", ".join(bad) + " (rule 5).")
