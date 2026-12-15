@@ -21,7 +21,7 @@ N001 · Good to see you back, everyone. Today we leave the dealing room and step
 > 0 C: rule-version card (as at 31 Dec 2026) · 1 S: notebook page; title "Credit risk measured"
 
 
-N002 · First, last class's sum. Fifty crore of bonds, daily volatility one percent, ninety-nine percent confidence. One-day and four-day V-a-R?
+N002 · First, last class's sum. Fifty crore of bonds, daily volatility one percent, ninety-nine percent confidence. One-day and four-day VaR?
 > 1 S: homework card "₹50 cr · σ 1 % · 99 % → 1-day, 4-day VaR?" · H: 6 s
 
 
@@ -184,7 +184,7 @@ N038 · Five tools work together: independent appraisal, K-Y-C, financials, Cred
 > 1 S: five-item checklist "Appraisal · KYC · Financials · CIR (CIC) · Industry & concentration" [F14]
 
 
-N039 · Banks cannot rely on outside consultants for appraisal. And bureau score cut-offs are bank illustrations, not R-B-I norms.
+N039 · Appraisal is the bank's own; it can't lean on a consultant's report. And bureau score cut-offs are bank illustrations, not R-B-I norms.
 > 1 C: trap card "Bureau score cut-offs = bank illustration, NOT RBI norm" [F14, F15]
 
 
@@ -208,7 +208,7 @@ N044 · Corporate rating weighs four parameter families: financial, business, in
 > 1 S: four-box grid "Financial · Business · Industry · Management" [F19]
 
 
-N045 · Financial risk checks ratios like D-S-C-R. Management risk checks integrity, track record, and governance.
+N045 · Financial risk checks ratios like the D-S-C-R, the debt service coverage ratio. Management risk checks integrity, track record, and governance.
 > 1 N: "Financial: ratios · Management: integrity & governance" [F19]
 
 
@@ -390,7 +390,7 @@ N075 · Banks cannot raise an existing borrower's credit spread unless credit qu
 > 1 N: "Spread increase allowed ONLY on credit deterioration" [F30]
 
 
-N076 · Under R-A-R-O-C pricing, banks also charge for U-L economic capital against a hurdle rate.
+N076 · Under R-A-R-O-C pricing, risk-adjusted return on capital, banks also charge for U-L economic capital against a hurdle rate. The method itself comes in Module D.
 > 1 N: "RAROC: return adjusted for UL capital vs hurdle rate" [F31]
 
 
@@ -434,7 +434,7 @@ N085 · Thirty per cent. Now, three credit risk models appear frequently on the 
 N086 · First is CreditMetrics, by J-P Morgan in nineteen ninety-seven. It is a mark-to-market portfolio model.
 > 1 C: card "CreditMetrics (J.P. Morgan, 1997): mark-to-market rating migration" [F32]
 
-N086a · Identifying CreditMetrics as J-P Morgan's model came up in past exams, in June twenty twenty-six.
+N086a · Identifying CreditMetrics as J-P Morgan's model came up in past exams, in June twenty twenty-three and June twenty twenty-six.
 > 1 C: badge "Asked: Jun 2026"
 
 N086b · In multi-statement and NOT questions, examiners often swap model mechanics. Attributing equity-as-a-call-option to CreditMetrics when that belongs to K-M-V.
@@ -460,6 +460,9 @@ N090 · From share volatility, K-M-V computes Distance to Default and maps it to
 N091 · Third is Edward Altman's Zed-score from nineteen sixty-eight. A statistical model for listed manufacturing firms.
 > 1 S: Zed-score thermometer with three coloured zones [F35, F37]
 
+N091a · It uses five ratios, and it is an objective, statistical score for companies, not individuals. In Altman's own test it flagged failing firms correctly about ninety-five percent of the time one year before failure, and about seventy-two percent two years before.
+> 1 N: "5 ratios · companies, not individuals · objective" · 2 C: card "Altman 1968: ~95 % one year before · ~72 % two years before" [F35] (coaching keys say '12 months': teach the paper's one-to-two-year figures)
+
 
 N092 · Does a high Zed-score mean high risk, like a high fever? Many think so. It's the exact opposite.
 > 1 C: trap card "'High Zed-score = high risk' ✗ · High Zed-score = SAFER ✓" [F37] · 2 B: strike through "high risk"
@@ -484,11 +487,11 @@ N095a · Plus zero point six X-four, plus one point zero X-five.
 > 1 G: second half of formula card glows [F35]
 
 
-N096 · X-one is working capital over assets; X-two, retained earnings over assets; X-three, E-B-I-T over assets. Heaviest weight, three point three.
+N096 · X-one is working capital over assets; X-two, retained earnings over assets; X-three, E-B-I-T, earnings before interest and tax, over assets. Heaviest weight, three point three.
 > 1 N: "X1 WC/TA · X2 RE/TA · X3 EBIT/TA (highest weight 3.3)" [F36]
 
 
-N097 · X-four is equity market value over total liabilities; X-five, sales over assets. Private firms use Z-prime; non-manufacturers, Z-double-prime.
+N097 · X-four is equity market value over total liabilities; X-five, sales over assets. Private firms use Zed-prime; non-manufacturers, Zed-double-prime.
 > 1 N: "X4 MVE/TL · X5 Sales/TA · Z' private · Z'' non-mfg" [F36, F38]
 
 
@@ -557,11 +560,11 @@ N108e · Question three, NOT question. Which is NOT a credit risk source under R
 N108f · A general interest-rate hike. That is market interest-rate risk, whereas the other three arise from borrower or counterparty credit risk.
 > 1 S: answer "✓ general rate hike"
 
-N108g · Question four, branch case. A quarterly risk report shows three large infrastructure borrowers delaying principal and interest repayments by forty-five days. Which risk does this signal, and what does P-D stand for?
-> 1 C: card "Q4: borrowers 45 days late" · H: 7 s
+N108g · Question four. How many ratios does the Zed-score use, and is it built for individual borrowers?
+> 1 C: card "Q4: Zed-score: how many ratios? individuals?" · H: 5 s
 
-N108h · Credit risk, and P-D stands for Probability of Default. Delayed repayments from large borrowers point to weakening credit quality and higher default probability.
-> 1 S: answer "✓ credit risk · PD = Probability of Default"
+N108h · Five ratios, and no. It scores companies, from their accounts and market value, not individual borrowers.
+> 1 S: answer "✓ 5 ratios · companies only"
 
 N108i · Question five, no options. A cash credit facility has thirty crore drawn, twenty crore undrawn at a fifty per cent credit conversion factor, P-D of three per cent, and L-G-D of fifty per cent. Type Expected Loss in lakh.
 > 1 C: card "Q5: CC 30 + 20 × 50 % · PD 3 % · LGD 50 %" · H: 12 s
@@ -577,12 +580,12 @@ N108l · Bank capital covers Expected Loss is false. Bank capital absorbs Unexpe
 
 ## Close
 
-N109 · Now mix them, the exam way. One. Does bank capital cover expected loss, or unexpected loss?
-> 1 S: mixed check card "1. Capital covers EL or UL?" · H: 3 s
+N109 · Now mix them, the exam way. One. A borrower's recovery rate is eighty percent. What L-G-D goes into the formula?
+> 1 C: mixed check "1. Recovery 80 % → LGD?" · H: 3 s
 
 
-N110 · Unexpected Loss. Two: who sets prudential limits on large exposures. C-R-M-C or Credit Department?
-> 1 N: "1. UL ✓" [F28] · 2 S: card "2. Prudential limits: CRMC or Credit Dept?" · H: 3 s
+N110 · Twenty percent. Two: who sets prudential limits on large exposures. C-R-M-C or Credit Department?
+> 1 N: "1. LGD = 100 − 80 = 20 % ✓" · 2 S: card "2. Prudential limits: CRMC or Credit Dept?" · H: 3 s
 
 
 N111 · C-R-M-C. Three: which model treats equity as a call option on firm assets?

@@ -1,15 +1,18 @@
 # B11b · "Credit risk passed on: CRM, securitisation, credit derivatives" · CLASS EDITION (script c1, with cue sheet)
-* Status: c1, 2026-12-02. Standard style (course/spec/lesson_spec.md): one question per idea, one pause check per chapter, at most one light line per chapter, plain words; 12–15 min.
+* Status: c2, 2026-12-15. c1 + past-question pass (pqB3, other session) + review_pastqB3 fixes (round moved before the map recap; haircuts recalled from B06, not re-taught; bullet rule both halves; CLN roles; CLN-issuance claim dropped (no line in Credit Derivatives Directions 2026); repeats cut; short forms expanded). No length target.
+* Syllabus: B5.7–B5.9 (credit risk mitigation, securitisation, credit derivatives), C7.3 (credit derivatives part).
+* Rule version (opening card): "RBI Securitisation of Standard Assets Directions (24 Sep 2021, as amended) · RBI (Credit Derivatives) Directions, 2026 (25 Jun 2026, updated 22 Sep 2026) · as at 31 December 2026".
+* Story: an illustrative bank with a large home-loan book and a mutual fund wanting housing returns; all figures illustrative.
 * Plan: course/bfm/B/plans_B.md §B11b (builds on B06, B11; leads to C08; v3 additions (6)–(10)).
 * Facts: B5.7-B5.9_C7.3_B11b.md only; rows cited as [F1] in the cue sheet.
-* Greeting / goodbye (unique in course): "Good to have you back, everyone. Last time we controlled the loan book; today we pass the risk on." / "That's credit risk passed on—and the pieces that stay behind. Rest up, and I'll see you in the next class."
+* Greeting / goodbye: "Evening, everyone. Last time we controlled loans; today we pass risk on." / "That's credit risk passed on, and the pieces that stay behind. Rest up, and we'll meet operational risk next class."
 
 
 ---
 
 ## Warm-up & Opening
 
-N001 · Good to have you back, everyone. Last time we controlled loans; today we pass risk on.
+N001 · Evening, everyone. Last time we controlled loans; today we pass risk on.
 > 1 S: notebook page; title card "B11b · Credit risk passed on" · 2 N: rule-version badge "RBI Rules as at 31 December 2026"
 
 
@@ -22,7 +25,7 @@ N003 · Two thousand one hundred over ten thousand is twenty-one per cent. That 
 
 
 N004 · Securitisation sums and credit derivative rules come up in almost every recent paper, so this one matters.
-> 1 S: phone "silent" icon + IIBF calculator icon
+> 1 S: IIBF calculator icon
 
 
 N005 · Picture a bank holding a large home-loan portfolio, while a mutual fund wants steady housing returns.
@@ -49,20 +52,9 @@ N009 · Banks use credit risk mitigation at two levels. At the transaction level
 N010 · You can also obtain a direct, explicit, irrevocable, and unconditional guarantee for that single exposure.
 > 1 B: highlight "direct, explicit, irrevocable, unconditional" [F2]
 
-N010a · When a bank takes eligible financial collateral under the Basel Three comprehensive approach, it cannot deduct full market value because asset prices and exchange rates move.
-> 1 N: "Collateral: haircut, not full value"
+N010a · Remember from the capital class: collateral counts only after haircuts, with eight per cent more off when the loan and the collateral are in different currencies.
+> 1 N: recall "collateral after haircuts · +8 % off if currencies differ" (B06)
 
-N010b · Instead, the bank applies haircuts: it raises the exposure by an exposure haircut, cuts collateral value by a collateral haircut, and deducts an eight per cent currency-mismatch haircut if the loan and collateral are in different currencies.
-> 1 N: "He ↑ exposure · Hc ↓ collateral · Hfx 8 %"
-
-N010c · In formula terms, adjusted exposure equals exposure times one plus the exposure haircut, minus collateral times one minus the collateral haircut minus the currency-mismatch haircut, floored at zero.
-> 1 S: formula board "E* = E(1 + He) − C(1 − Hc − Hfx), ≥ 0"
-
-N010d · Take a quick example: a one hundred crore rupee loan with zero exposure haircut is backed by eighty crore of eligible rupee corporate bonds carrying a twelve per cent collateral haircut.
-> 1 S: "Loan 100 · bonds 80 · Hc 12 %"
-
-N010e · Press eighty, multiply by twelve, per cent: nine point six crore haircut; eighty minus nine point six leaves seventy point four crore of effective collateral, so adjusted exposure drops to twenty-nine point six crore.
-> 1 S: "80 − 9.6 = 70.4 · E* = 29.6"
 
 N010f · Credit risk mitigation and collateral haircut adjustments have come up in past exams, including December twenty twenty-three and July twenty twenty-four.
 > 1 C: badge "Asked: Dec 2023 · Jul 2024"
@@ -99,7 +91,7 @@ N017 · Market risk, along with liquidity risk if you cannot sell quickly.
 > 1 N: "Market risk (+ Liquidity risk) ✓"
 
 
-N018 · So C-R-M cuts credit risk, but leaves legal, operational, liquidity and market risk behind.
+N018 · So C-R-M, credit risk mitigation, cuts credit risk, but leaves legal, operational, liquidity and market risk behind.
 > 1 S: chapter card "CRM = 2 levels · 4 residual risks (Pillar 2)"
 
 ## Chapter 2 · Securitisation, MRR, MHP, and two sums
@@ -120,12 +112,15 @@ N022 · The SPE slices the cash flows into at least two tranches. Senior, mezzan
 > 1 S: waterfall slicing pool into Senior, Mezzanine, Equity tranches (ABS/MBS) · 2 N: "Min note size = ₹1 crore" [F4][F8]
 
 
-N023 · Not every loan can enter that basket. RBI prohibits re-securitisation, synthetic deals, credit-card pools, and restructured loans in their cooling period.
+N023 · Not every loan can enter that basket. RBI prohibits re-securitisation, synthetic deals, credit-card pools and other revolving lines like cash credit, and restructured loans in their cooling period.
 > 1 S: red stamp "PROHIBITED: re-securitisation · synthetic · revolving · restructured" [F5]
 
 
 N024 · Loans with residual maturity under three hundred sixty-five days are also barred from securitisation.
 > 1 N: "Residual maturity < 365 days = PROHIBITED" [F5]
+
+N024a · And loans with a bullet payment of both principal and interest can't be securitised at all. Where only the principal is a bullet, the pool is allowed, at ten per cent M-R-R.
+> 1 C: card "Bullet principal + interest ✗ · bullet principal only ✓ at 10 % MRR"
 
 
 N025 · And the bank cannot walk away empty-handed. RBI requires retained risk share, called the Minimum Retention Requirement, or MRR.
@@ -136,7 +131,7 @@ N026 · Write this down, because the exam tests it every term. MRR is five per c
 > 1 S: MRR table row 1: "Original maturity ≤ 24 months → 5%" [F6]
 
 
-N027 · It is ten per cent for original maturity over twenty-four months, and ten per cent for bullet loans.
+N027 · It is ten per cent for original maturity over twenty-four months, and ten per cent where the principal is repaid as a bullet.
 > 1 S: MRR table row 2: "> 24 months OR bullet → 10%" [F6]
 
 
@@ -149,11 +144,11 @@ N028a · Under RBI's September twenty twenty-one Securitisation Master Direction
 N028b · MRR percentages for short-tenor pools, long-tenor pools, and RMBS have come up in past exams in June twenty twenty-three, December twenty twenty-three, December twenty twenty-four and June twenty twenty-five.
 > 1 C: badge "Asked: Jun 2023 · Dec 2023 · Dec 2024 · Jun 2025"
 
-N028c · Watch how the examiner frames this: December twenty twenty-three had a without-options typed MRR question, and RMBS stems routinely mention a twenty-year tenor or an NBFC originator to bait you into picking ten per cent instead of five per cent.
+N028c · Watch how the examiner frames this: December twenty twenty-three had a without-options typed MRR question, and an RMBS stem may name an NBFC originator to bait you into ten per cent instead of five.
 > 1 C: trap card "RMBS = 5 % even at 20 years"
 
 
-N029 · One more rule on securitisation exposures: total originator exposure cannot cross twenty per cent, and an Interest-Only strip never counts toward MRR.
+N029 · One more rule: total originator exposure cannot cross twenty per cent of the deal's securitisation exposures, with credit-enhancing interest-only strips and swaps with the SPE outside that cap. And an interest-only strip never counts toward MRR.
 > 1 N: "Originator cap ≤ 20% · IO strip / excess spread excluded from MRR" [F7][F8]
 
 
@@ -165,7 +160,7 @@ N031 · What if the bank simply assigns loans directly instead of securitising? 
 > 1 S: MHP card "Direct loan transfer (Assignment / Novation / Participation)" [F10]
 
 
-N032 · MHP is three months for loans up to two years tenor, and six months for loans over two years, from CERSAI registration.
+N032 · MHP is three months for loans up to two years tenor, and six months for loans over two years, counted from registration with CERSAI, the central registry of security interests.
 > 1 N: "Tenor ≤ 2 yrs → 3 months · Tenor > 2 yrs → 6 months (factoring ≤ 90d exempt)" [F10]
 
 
@@ -191,7 +186,7 @@ N037 · Notice how thirty crore on six hundred crore is actually less than forty
 N037a · Now let's work a full branch case in today's exam style, where you first filter out an ineligible pool and derive intermediate totals before answering.
 > 1 C: title card "Case: four pools"
 
-N037b · A bank's treasury desk proposes securitising one thousand five hundred crore across four pools: Pool A is four hundred fifty crore of thirty-month bullet-repayment corporate loans; Pool B is five hundred twenty crore of fifteen-year residential housing loans as RMBS; Pool C is three hundred thirty crore of eighteen-month commercial vehicle loans; and Pool D is two hundred crore of credit-card receivables.
+N037b · A bank's treasury desk proposes securitising one thousand five hundred crore across four pools: Pool A is four hundred fifty crore of thirty-month corporate loans with bullet repayment of principal; Pool B is five hundred twenty crore of fifteen-year residential housing loans as RMBS; Pool C is three hundred thirty crore of eighteen-month commercial vehicle loans; and Pool D is two hundred crore of credit-card receivables.
 > 1 N: "A 450 bullet 30 m · B 520 RMBS · C 330 18 m · D 200 credit cards"
 
 N037c · Step one: derive the total eligible securitised book value. Check every pool against RBI's exclusions before you add.
@@ -247,7 +242,7 @@ N043 · Picture a Credit Default Swap, or CDS, as an umbrella held over a corpor
 > 1 S: umbrella ("CDS") over a corporate bond; fee arrows from Buyer to Seller [F11]
 
 
-N044 · If a credit event hits. Like bankruptcy or payment default. The protection seller pays up via physical, cash, or FIMMDA-auction settlement.
+N044 · If a credit event hits. Like bankruptcy or payment default. The protection seller pays up via physical, cash, or an auction run by FIMMDA, the Fixed Income Money Market and Derivatives Association.
 > 1 N: "Credit event → Physical / Cash / Auction settlement (FIMMDA DC)" [F11]
 
 
@@ -273,17 +268,17 @@ N048 · Next is a Credit Linked Note, or CLN. A bond with a CDS built inside it.
 > 1 S: card "CLN = Funded note + embedded CDS" [F13]
 
 
-N049 · Because the investor pays cash upfront, there is a double trap: the buyer carries both reference entity risk and issuer risk.
+N049 · The investor pays cash upfront, and that investor is the protection seller. So there is a double risk: the reference entity can default, and so can the bank that issued the note.
 > 1 N: "Double risk: Reference entity + CLN issuer (Indian banks barred from issuing CLNs)" [F13]
 
 
-N050 · In India, banks cannot issue CLNs, though you still need the concept. Fourth is a Credit Spread Option, or CSO.
+N050 · You need the C-L-N idea for the exam even though it is less common here. Fourth is a Credit Spread Option, or CSO.
 > 1 S: card "Credit Spread Option: pays when credit spread widens past strike" [F14]
 
 N050a · Credit Linked Notes and how they differ from an unfunded CDS have come up in past exams, including June twenty nineteen and December twenty twenty-six.
 > 1 C: badge "Asked: Jun 2019 · Dec 2026"
 
-N050b · Watch the contrast trap: an unfunded CDS involves periodic basis-point fees and reference-entity risk only, whereas a funded CLN requires upfront cash and exposes the buyer to both the issuer and the reference entity.
+N050b · Watch the contrast trap: an unfunded CDS involves periodic basis-point fees and reference-entity risk only, whereas a funded CLN requires upfront cash and exposes the investor to both the issuer and the reference entity.
 > 1 N: "CDS unfunded · CLN funded, double risk"
 
 
@@ -303,28 +298,28 @@ N054 · Two questions on the instruments. One. Which instrument transfers both c
 > 1 S: card "Q1: Credit + Market risk → CDS or TRS?" · H: 3 s
 
 
-N055 · TRS. Two: why is a Credit Linked Note riskier than an unfunded CDS for the protection seller?
+N055 · TRS. Two: why does a Credit Linked Note's investor carry more risk than a protection seller in an unfunded CDS?
 > 1 N: "TRS ✓" · 2 S: card "Q2: Extra risk in CLN?" · H: 3 s
 
 
-N056 · The CLN buyer faces issuer default risk on top of reference risk. Remember: CDS moves credit alone; TRS moves credit plus market risk.
+N056 · The note investor faces the issuer's default on top of the reference risk. Remember: CDS moves credit alone; TRS moves credit plus market risk.
 > 1 N: "Issuer counterparty risk + Reference risk ✓" · 2 S: chapter card "CDS = credit · TRS = credit + market · CLN = funded (double risk)"
 
 ## Chapter 4 · Who may deal under the 2026 rules
 
-N057 · Now India's rules. But first: may an Indian bank issue credit linked notes?
-> 1 S: chapter title "4 · Credit Derivatives Rules (2026)" · 2 N: recall prompt "May Indian banks issue CLNs?" · H: 3 s
+N057 · Now India's rules. But first: in a C-D-S, what does the protection buyer pay?
+> 1 C: recall card "CDS: what does the buyer pay?" · H: 3 s
 
 
-N058 · No, RBI does not permit Indian banks to issue CLNs. Now let's check RBI's Credit Derivatives Directions twenty twenty-six, updated in September twenty twenty-six.
-> 1 N: "No ✓" · 2 S: rule card "Credit Derivatives Directions, 2026 (updated 22 Sep 2026)" [F16]
+N058 · A regular fee, in basis points. Now RBI's Credit Derivatives Directions twenty twenty-six, updated in September twenty twenty-six.
+> 1 N: "Regular fee in bps" · 2 S: rule card "RBI Credit Derivatives Directions 2026 (upd. 22 Sep 2026)"
 
 
 N059 · First big change: earlier rules only allowed single-name CDS; the twenty twenty-six rules allow both CDS and TRS, plus exchange-traded contracts.
 > 1 N: "2022: single-name CDS → 2026: CDS + TRS" [F16]
 
 
-N060 · Second, who can be a market-maker? Scheduled Commercial Banks, Standalone Primary Dealers, Upper and Middle Layer NBFCs including HFCs, and AIFIs.
+N060 · Second, who can be a market-maker? Scheduled commercial banks, standalone primary dealers, upper and middle layer NBFCs including housing finance companies, and all-India financial institutions.
 > 1 S: two-box chart · Green "Market-makers: SCBs, SPDs, UL/ML NBFCs (incl. HFCs), AIFIs" [F17]
 
 
@@ -332,7 +327,7 @@ N061 · Watch the exam trap: Small Finance Banks, Payment Banks, Local Area Bank
 > 1 S: Red box "EXCLUDED market-makers: SFBs · Payment Banks · LABs · RRBs" [F17]
 
 
-N062 · Third, who is a non-retail user? NBFCs, insurers, pension funds, mutual funds, AIFs, FPIs, and qualifying resident companies.
+N062 · Third, who is a non-retail user? NBFCs, insurers, pension funds, mutual funds, alternative investment funds, foreign portfolio investors, and qualifying resident companies.
 > 1 S: card "Non-retail companies: Net worth ≥ ₹500 cr OR Turnover ≥ ₹1,000 cr (2026 added turnover)" [F18]
 
 
@@ -344,7 +339,7 @@ N064 · Everyone else is retail. And individuals are completely barred from both
 > 1 N: "Individuals = PROHIBITED from CDS & TRS" [F19]
 
 
-N065 · Resident retail entities can buy protection only to hedge an existing asset, while resident non-retail users can now buy CDS or TRS for any purpose.
+N065 · Resident retail entities can buy protection only to hedge an existing asset, while resident non-retail users can buy CDS or TRS for any purpose.
 > 1 N: "Retail: hedging only · Non-retail: any purpose (2026 widening)" [F19]
 
 
@@ -356,7 +351,7 @@ N067 · Eligible reference assets are money market instruments, rated rupee corp
 > 1 S: reference asset box · Green "MM debt · Rated INR corp bonds · Unrated infra SPV bonds (callable/puttable OK)" [F21]
 
 
-N068 · Asset-backed securities, mortgage-backed securities, structured or guaranteed bonds, and convertible bonds are strictly excluded. And market-makers report OTC trades to CCIL within thirty minutes.
+N068 · Asset-backed securities, mortgage-backed securities, structured or guaranteed bonds, and convertible bonds are strictly excluded. And market-makers report over-the-counter trades to the trade repository of CCIL, the Clearing Corporation of India, within thirty minutes.
 > 1 S: Red "EXCLUDED: ABS/MBS · structured/guaranteed · convertibles" · 2 N: "CCIL reporting ≤ 30 min" [F21][F22]
 
 N068a · Watch two examiner traps on India's twenty twenty-six rules: NOT or EXCEPT questions slip Small Finance Banks, Payment Banks, or convertible bonds into permitted lists, and old-vs-new traps ignore that TRS and the one thousand crore corporate turnover route are now allowed.
@@ -382,7 +377,7 @@ N072 · Some pick ten per cent MRR because twenty years exceeds twenty-four mont
 > 1 N: "Wrong: 20-yr RMBS → 10% · Right: RMBS = 5% always" [F6]
 
 
-N073 · Trap two: Small Finance Banks as CDS market-makers. Some say yes because they are scheduled banks. Wrong: SFBs, Payment Banks, LABs, and RRBs are explicitly excluded.
+N073 · Trap two: Small Finance Banks as CDS market-makers. Some say yes because they are scheduled banks. Wrong: SFBs, Payment Banks, local area banks, and RRBs are explicitly excluded.
 > 1 S: Trap Card 2 "Wrong: SFB = market-maker · Right: SFBs/PBs/LABs/RRBs excluded" [F17]
 
 
@@ -390,11 +385,11 @@ N074 · Pause now and test yourself on three questions. One: a bank securitises 
 > 1 S: Practice Q1 "₹300 cr · 30-month SME loans → MRR?" · H: 5 s
 
 
-N075 · Thirty months is over twenty-four months, so MRR is ten per cent: thirty crore. Two: can a Small Finance Bank act as a CDS market-maker?
+N075 · Thirty months is over twenty-four months, so MRR is ten per cent: thirty crore. Two: can an individual buy C-D-S protection to hedge a bond she holds?
 > 1 N: "Q1: ₹30.00 crore (10%) ✓" · 2 S: Practice Q2 "Can an SFB be a CDS market-maker?" · H: 4 s
 
 
-N076 · No, Small Finance Banks are excluded. Three: which of these cannot be a CDS reference obligation. A callable corporate bond or a convertible bond?
+N076 · No, individuals are barred from both C-D-S and T-R-S. Three: which of these cannot be a CDS reference obligation. A callable corporate bond or a convertible bond?
 > 1 N: "Q2: No ✓" · 2 S: Practice Q3 "Callable bond vs Convertible bond?" · H: 4 s
 
 
@@ -403,19 +398,16 @@ N077 · The convertible bond is excluded; callable corporate bonds are permitted
 
 ## Map Recap & Close
 
-N078 · Let's read our finished map from top to bottom. Credit risk passed on has four branches.
-> 1 S: full mind map B11b
-
 N077a · Now let's run a seven-question past-exam round with fresh numbers and mixed exam formats. Question one, no options: an NBFC securitises seven hundred forty crore of twenty-five-year residential home loans as RMBS; type the exact minimum MRR in crore.
 > 1 C: title card "Past-exam round" · 2 C: "Q1: NBFC RMBS 740" · H: 5 s
 
 N077b · Thirty-seven crore: RMBS always carries five per cent MRR regardless of maturity, and the same RBI slab applies to NBFCs, so seven hundred forty times five per cent is thirty-seven.
 > 1 S: answer "✓ 37 cr"
 
-N077c · Question two, no options: a bank securitises two hundred eighty crore of thirty-six-month bullet-repayment loans and three hundred sixty crore of fifteen-month gold-loan pools; type the total minimum MRR in crore.
+N077c · Question two, no options: a bank securitises two hundred eighty crore of thirty-six-month loans with bullet repayment of principal and three hundred sixty crore of fifteen-month gold-loan pools; type the total minimum MRR in crore.
 > 1 C: card "Q2: 280 bullet 36 m + 360 15 m" · H: 6 s
 
-N077d · Forty-six crore: bullet loans require ten per cent, giving twenty-eight crore, and fifteen-month loans require five per cent, giving eighteen crore, which sums to forty-six crore.
+N077d · Forty-six crore: bullet-principal loans require ten per cent, giving twenty-eight crore, and fifteen-month loans require five per cent, giving eighteen crore, which sums to forty-six crore.
 > 1 S: answer "✓ 28 + 18 = 46"
 
 N077e · Question three, statements one, two, and three: one, a CDS transfers credit risk while the bond stays on the protection buyer's books; two, a TRS transfers both credit risk and market price risk; three, a CDS also passes coupon gains to the protection seller. Which statements are correct?
@@ -424,23 +416,23 @@ N077e · Question three, statements one, two, and three: one, a CDS transfers cr
 N077f · Statements one and two only: a CDS transfers credit risk alone without passing coupons or market price changes, while a TRS transfers both credit and market risk.
 > 1 S: answer "✓ 1 and 2"
 
-N077g · Question four: under RBI's twenty twenty-six Credit Derivatives Directions, all of the following can act as CDS market-makers EXCEPT which one. A Standalone Primary Dealer, an Upper Layer NBFC, an All India Financial Institution, or a Small Finance Bank?
-> 1 C: card "Q4: NOT a market-maker?" · H: 4 s
+N077g · Question four: which user can buy CDS protection only to hedge an asset it holds: a retail resident company, an insurer, a mutual fund, or a standalone primary dealer?
+> 1 C: card "Q4: hedge-only buyer?" · H: 5 s
 
-N077h · A Small Finance Bank: RBI explicitly excludes Small Finance Banks, Payment Banks, Local Area Banks, and Regional Rural Banks from acting as market-makers.
-> 1 S: answer "✓ Small Finance Bank"
+N077h · The retail resident company. A resident retail user buys protection only for hedging; the others are non-retail.
+> 1 S: answer "✓ retail resident company"
 
-N077i · Question five, short case: a corporate treasurer proposes buying a Credit Linked Note issued by an Indian scheduled bank to earn a higher yield than an unfunded CDS. Identify the two flaws in this plan.
-> 1 C: card "Q5: buy a bank-issued CLN?" · H: 5 s
+N077i · Question five, short case: a bond's credit spread widens sharply, but the issuer has not defaulted. Which instrument pays out: a C-D-S or a credit spread option?
+> 1 C: card "Q5: spread widens, no default: CDS or CSO pays?" · H: 5 s
 
-N077j · First, Indian banks are not permitted to issue CLNs; second, a CLN investor pays cash upfront and takes double default risk on both the reference entity and the note issuer.
-> 1 S: answer "✓ banks can't issue · double risk"
+N077j · The credit spread option. A C-D-S pays only on a credit event, and widening alone is not one.
+> 1 S: answer "✓ CSO · CDS needs a credit event"
 
-N077k · Question six, no options: a bank has a two hundred fifty crore rupee loan with zero exposure haircut, backed by two hundred crore of dollar-denominated bonds carrying a ten per cent collateral haircut and an eight per cent currency-mismatch haircut; type the adjusted exposure in crore.
-> 1 C: card "Q6: loan 250 · USD bonds 200 · Hc 10 % + Hfx 8 %" · H: 6 s
+N077k · Question six: a resident company with six hundred crore net worth wants to buy CDS protection without owning the bond. Allowed?
+> 1 C: card "Q6: net worth ₹600 cr · no bond · buy CDS?" · H: 5 s
 
-N077l · Eighty-six crore: subtracting ten per cent and eight per cent leaves eighty-two per cent of two hundred crore, which is one hundred sixty-four crore of effective collateral, and two hundred fifty minus one hundred sixty-four equals eighty-six crore.
-> 1 S: answer "✓ 86 cr"
+N077l · Yes. Above five hundred crore net worth it is a non-retail user, and non-retail users need no underlying bond.
+> 1 S: answer "✓ Yes: non-retail (≥ ₹500 cr net worth)"
 
 N077m · Question seven: which of the following statements about RBI securitisation rules is NOT true. Re-securitisation is prohibited, an Interest-Only strip counts toward MRR, a liquidity facility drawn beyond ninety days turns NPA with full provision, or MHP for a three-year assigned loan is six months?
 > 1 C: card "Q7: NOT true?" · H: 5 s
@@ -448,6 +440,9 @@ N077m · Question seven: which of the following statements about RBI securitisat
 N077n · That an Interest-Only strip counts toward MRR is NOT true: RBI explicitly bars Interest-Only strips from counting toward the Minimum Retention Requirement.
 > 1 S: answer "✓ IO strip counts toward MRR ✗"
 
+
+N078 · Let's read our finished map from top to bottom. Credit risk passed on has four branches.
+> 1 S: full mind map B11b
 
 N079 · CRM at two levels with four residual risks; securitisation with SPE tranches, five and ten per cent MRR, and three or six month MHP.
 > 1 G: branches 1 & 2 glow
@@ -457,7 +452,7 @@ N080 · Credit derivatives. CDS, TRS, CLN, and spread options. Versus insurance 
 > 1 G: branches 3 & 4 glow
 
 
-N081 · Homework for tonight. Draw a two-by-two table comparing C-D-S, T-R-S, C-L-N and credit spread options, on the risk transferred and whether they're funded.
+N081 · Homework for tonight. Draw a small table comparing C-D-S, T-R-S, C-L-N and credit spread options, on the risk transferred and whether they're funded.
 > 1 S: homework card "Draw 2×2 table: CDS vs TRS vs CLN vs CSO"
 
 

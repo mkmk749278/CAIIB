@@ -1,5 +1,5 @@
 # B11 · "Credit risk controlled: from one loan to the whole book" · CLASS EDITION (script c3, with cue sheet)
-* Status: c3 LOCKED, 2026-12-02 (review c1 fixes applied; re-review c2 ADOPT). Standard style (course/spec/lesson_spec.md): one question per idea, one pause check per chapter, at most one light line per chapter, plain words; 12–15 min.
+* Status: c4, 2026-12-15. c3 + past-question pass (pqB3, other session) + review_pastqB3 fixes (₹3 cr = RFA reporting threshold per FRM26 para 22, any account can be red-flagged; pricing factors no longer from a recall key; credit-equivalent guarantee exposure in the LEF case; round Q1/Q4 replaced). No length target.
 * Plan: course/bfm/B/plans_B.md §B11 (split: B11 controls & LRM; v3 additions (1)–(5)). Course order v4: B10 → B11 → B11b.
 * Syllabus: B5.3 (Credit risk control and monitoring), B5.4 (Credit risk policies at transaction level), B5.5 (Portfolio-level control; active portfolio management), B5.6 (Loan review mechanism).
 * Facts: B11_fact_sheet, rows cited as [F1]–[F28]. Sums: B11_numericals. Practice: B11_practice.
@@ -132,7 +132,7 @@ N026 · Actually, R-B-I requires rating reviews quarterly or half-yearly. Invari
 N027 · Assigning a rating and approving it must stay separate. Pricing follows the rating, through R-A-R-O-C: risk-adjusted return on capital.
 > 1 N: "Rating assignment ≠ approval · Risk-based pricing + RAROC" [F6, F8] · 2 M: node "Credit risk: transaction controls"
 
-N027a · Risk-based loan pricing rests on three core factors: loss probability, return on net worth, and profit margin.
+N027a · Risk-based pricing builds the rate from the chance of loss, the return the bank wants on its capital, and its profit margin, using the borrower's rating, tenor and collateral.
 > 1 N: "Pricing: loss probability · return on net worth · profit margin"
 
 N027b · For example, if an A-rated firm and a B-rated firm both borrow ten crore, the B-rated firm pays a higher rate because its higher loss probability must be priced in.
@@ -141,7 +141,7 @@ N027b · For example, if an A-rated firm and a B-rated firm both borrow ten cror
 N027c · Risk-based pricing factors have come up in past exams, including December twenty twenty-three.
 > 1 C: badge "Asked: Dec 2023"
 
-N027d · Watch the distractor trap here: exam questions often slip operating income into the list alongside loss probability, return on net worth, and profit margin, but operating income is not one of the three, so exclude it.
+N027d · A December twenty twenty-three question offered operating income beside these. It is not a pricing factor, because pricing looks at the borrower's risk and the bank's required return.
 > 1 C: trap card "Operating income ✗"
 
 
@@ -205,11 +205,11 @@ N041 · Alerts must be examined within a turnaround time. Preferably thirty days
 > 1 N: "EWS alert examination TAT ≤ 30 days" [F13]
 
 
-N042 · If E-W-S signals point to possible fraud on an exposure of three crore or more, it becomes a Red Flagged Account, or R-F-A.
+N042 · If E-W-S signals point to possible fraud, the account becomes a Red Flagged Account, or R-F-A. Any account can be red-flagged, whatever its size.
 > 1 C: card "RFA (≥ ₹3 cr): report to CRILC in 7 days · decide in 180 days" [F14]
 
 
-N043 · The bank reports it on C-R-I-L-C, R-B-I's large-credit database, within seven days, and must decide fraud or lift the flag within one hundred eighty days.
+N043 · If the exposure is three crore or more, the bank reports it on C-R-I-L-C, R-B-I's large-credit database, within seven days. And it must ordinarily decide fraud or lift the flag within one hundred eighty days.
 > 1 G: "7 days CRILC · 180 days decision" glows [F14]
 
 
@@ -232,7 +232,7 @@ N047 · No. For C-C and O-D, S-M-A starts at S-M-A-one after thirty days continu
 N048 · Borrowers at five crore and above go monthly to C-R-I-L-C, plus weekly Friday default reports. Default starts a thirty-day Review Period.
 > 1 N: "CRILC ≥ ₹5 cr (monthly SMA + Friday default) → 30-day Review Period" [F16]
 
-N048a · Watch two exam traps here: first, never swap the three-crore R-F-A fraud threshold with the five-crore C-R-I-L-C and L-E-I threshold, which may also be written as fifty million.
+N048a · Watch two exam traps here: first, never swap the three-crore R-F-A reporting threshold with the five-crore C-R-I-L-C and L-E-I threshold, which may also be written as fifty million.
 > 1 C: trap card "RFA ₹3 cr · CRILC & LEI ₹5 cr"
 
 N048b · Second, cash credit and overdraft accounts have no S-M-A-zero bucket, so any question asking for S-M-A-zero on a C-C account is a trap.
@@ -271,7 +271,7 @@ N055 · Now the whole book. But first. What's the C-R-I-L-C threshold for monthl
 > 1 S: chapter title "3 · Portfolio control & concentration" · 2 C: recall card "Monthly SMA CRILC threshold: ₹3 cr or ₹5 cr?" · H: 3 s
 
 
-N056 · Five crore. Three crore is the R-F-A fraud threshold. Now zoom out from one loan to the whole book.
+N056 · Five crore. Three crore is the R-F-A reporting threshold. Now zoom out from one loan to the whole book.
 > 1 N: "₹5 cr (SMA) vs ₹3 cr (RFA) ✓" [F14, F16]
 
 
@@ -364,7 +364,7 @@ N077 · So track migration, enforce the twenty and twenty-five per cent Tier one
 N077a · Now try a branch case in today's exam style where you derive each intermediate figure yourself. A bank has paid-up equity capital of four thousand two hundred crore, statutory and free reserves of two thousand eight hundred crore, and Tier two capital of two thousand five hundred crore.
 > 1 C: title card "Case: Alpha Steel group"
 
-N077b · It holds a one thousand one hundred crore term loan and a four hundred and fifty crore non-fund credit limit for Alpha Steel Limited, plus a three hundred crore loan to Beta Power Limited, in which Alpha Steel holds a sixty per cent controlling stake.
+N077b · It holds a one thousand one hundred crore term loan and four hundred and fifty crore of credit-equivalent exposure on guarantees, after conversion factors, for Alpha Steel Limited, plus a three hundred crore loan to Beta Power Limited, in which Alpha Steel holds a sixty per cent controlling stake.
 > 1 N: "Alpha 1,100 + 450 · Beta 300 (60 % owned by Alpha)"
 
 N077c · Step one: derive the Tier one capital base for Large Exposures limits.
@@ -476,11 +476,11 @@ N095 · So L-R-M stays independent of sanction, reviews thirty to forty per cent
 N095a · Before we close, let's run a seven-question past-exam round across today's rules.
 > 1 C: title card "Past-exam round · 7 questions"
 
-N095b · Question one, a NOT question. Which of these is NOT a factor in risk-based loan pricing: loss probability, return on net worth, profit margin, or operating income?
-> 1 C: card "Q1: NOT a pricing factor?" · H: 5 s
+N095b · Question one. An account with a total exposure of two crore throws up E-W-S fraud signals. Can it be red-flagged, and must it go on C-R-I-L-C?
+> 1 C: card "Q1: ₹2 cr account · fraud signals · RFA? CRILC?" · H: 5 s
 
-N095c · Operating income. Risk-based pricing uses loss probability, return on net worth and profit margin.
-> 1 S: answer "✓ operating income"
+N095c · Yes, it can be red-flagged; size doesn't matter for the flag. But no C-R-I-L-C return: that reporting starts at three crore.
+> 1 S: answer "✓ RFA yes · CRILC return no (from ₹3 cr)" [F14]
 
 N095d · Question two, three statements. Statement one: internal credit ratings are reviewed quarterly or half-yearly, delinked from renewal. Statement two: a bank may rely on the borrower's outside consultant for credit appraisal. Statement three: the C-R-M-D officer on an Approval Grid carries zero volume targets. Which statements are correct?
 > 1 C: card "Q2: three statements" · H: 6 s
@@ -494,11 +494,11 @@ N095f · Question three, no options, type the exact figure in crore. A bank has 
 N095g · One thousand three hundred crore. Multiply six thousand five hundred by twenty per cent to get one thousand three hundred crore, ignoring Tier two capital.
 > 1 S: answer "✓ 1,300 cr"
 
-N095h · Question four, a branch case. A cash credit account of nine crore has stayed continuously above drawing power for twenty-five days, and its latest stock statement is four months old. Which S-M-A bucket applies today, and is the drawing power valid?
-> 1 C: card "Q4: CC over DP 25 days · stock statement 4 months" · H: 6 s
+N095h · Question four. A term loan's instalment is forty days overdue. Which S-M-A bucket?
+> 1 C: card "Q4: term loan · 40 days overdue" · H: 5 s
 
-N095i · No S-M-A bucket yet, and drawing power is invalid. Cash credit has no S-M-A-zero and enters S-M-A-one only after thirty days, while stock statements older than three months make drawings irregular.
-> 1 S: answer "✓ no SMA yet · DP invalid"
+N095i · S-M-A-one, the thirty-one to sixty day bucket.
+> 1 S: answer "✓ SMA-1 (31–60 days)"
 
 N095j · Question five. What is the main objective of a Loan Review Mechanism, and what minimum share of the loan portfolio must it cover each year?
 > 1 C: card "Q5: LRM objective and coverage?" · H: 5 s
@@ -512,10 +512,10 @@ N095l · Question six, no options. A bank has twelve thousand crore in total adv
 N095m · One hundred and fifty crore. Multiply three thousand crore of smaller loans by five per cent to get one hundred and fifty crore; the nine thousand crore above cut-off is already covered in full.
 > 1 S: answer "✓ 150 cr"
 
-N095n · Question seven, an EXCEPT question. All of these statements on early stress reporting are true EXCEPT one: R-F-A fraud tagging applies at three crore and above; R-F-A must be reported on C-R-I-L-C within seven days; monthly C-R-I-L-C S-M-A reporting starts at three crore; and an unreviewed limit turns N-P-A after one hundred and eighty days. Which statement is false?
+N095n · Question seven, an EXCEPT question. All of these statements on early stress reporting are true EXCEPT one: red-flagged accounts of three crore and above are reported on C-R-I-L-C; that report is due within seven days; monthly C-R-I-L-C S-M-A reporting starts at three crore; and an unreviewed limit turns N-P-A after one hundred and eighty days. Which statement is false?
 > 1 C: card "Q7: EXCEPT" · H: 6 s
 
-N095o · Monthly C-R-I-L-C S-M-A reporting starts at three crore is false. Monthly C-R-I-L-C reporting and mandatory L-E-I start at five crore and above, whereas three crore is the R-F-A fraud threshold.
+N095o · Monthly C-R-I-L-C S-M-A reporting starts at three crore is false. Monthly C-R-I-L-C reporting and mandatory L-E-I start at five crore and above, whereas three crore is the R-F-A reporting threshold.
 > 1 S: answer "✓ CRILC monthly from ₹5 cr, not 3"
 
 

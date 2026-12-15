@@ -13,7 +13,7 @@ N001 · Hello everyone, and welcome in. An A-T-M outage, a forged cheque and a f
 > [S | notebook page; title card "B12 · Operational risk" · N: rule-version badge "RBI Rules as at 31 December 2026"]
 
 
-N002 · First, let's check last class's homework: the two-by-two table comparing credit derivatives.
+N002 · First, let's check last class's homework: the small table comparing credit derivatives.
 > 1 S: homework check table "CDS (unfunded, credit only) · TRS (unfunded, credit + market) · CLN (funded, double risk) · CSO (spread option)"
 
 

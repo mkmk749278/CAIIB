@@ -1,15 +1,14 @@
 # B09b · "VaR, back-testing and stress tests: the sums" · CLASS EDITION (script c1, with cue sheet)
-* Status: c1, 2026-11-26. Standard style (course/spec/lesson_spec.md): one question per idea, one pause check per chapter, at most one light line per chapter, plain words; 12–15 min.
+* Status: c2, 2026-12-15. c1 + past-question pass (pqB3, other session) + review_pastqB3 fixes (H1 block, middle-office recall aligned with B09 c1.1 and the 2025 Guidance Note, VaR forms, N004 claim, red-zone wording, round Q4/Q7); story moved to B09's Godavari Bank (Kiran dealer, Lata middle office). No length target.
 * Plan: course/bfm/B/plans_B.md §B09 (v4 split: B09 = market risk organisation, limits, trading liquidity, mitigation; B09b = VaR, back-testing and stress tests: the sums; v3 additions (5)–(8) and model-validation/stress-test frequency from (9)). Course order v4: B09 → B09b → B10.
 * Syllabus: B4.3 (measurement part, with B03); C5.3 (VaR part, with C06).
 * Facts: B09b_fact_sheet (35 primary rows, cited as [F1]–[F35]). Sums: B09b_numericals. Practice: B09b_practice.
 * Rule version (opening card): "RBI Guidance Note on Market Risk Management (28 Nov 2025) · RBI (Commercial Banks – Prudential Norms on Capital Adequacy) Directions, 2025 (Ch. IV Sec. D & Annex IV Stress Testing, updated 9 Jan 2026) · RBI (Commercial Banks – Minimum Capital Requirements for Market Risk) Directions, 2026 (issued 21 Sep 2026, effective 1 Apr 2027: issued, coming) · BCBS MAR99 / MAR32 / MAR33 & Stress Testing Principles (2018) · as at 31 December 2026".
-* Greeting / goodbye (checked against course/bfm/greetings.md, unused): greeting "Good to have you with me today. Calculator beside you? Today we put numbers on market risk."; goodbye "That wraps up VaR, back-testing, and stress tests. Try tonight's sum before sleep, and I'll see you in the next class."
+* Greeting / goodbye: greeting "Good evening, all. Last class ended with a promise: one number for a bad day, worked out three ways…" (picks up B09's goodbye); goodbye "That wraps up VaR, back-testing and stress tests. Try the sum before you sleep, and we'll meet at the credit desk."
 * Story: Illustrative Mumbai treasury dealing desk holding ₹100 crore of Government bonds (and later a ₹3 crore equity-VaR book alongside a ₹4 crore bond-VaR book). All names, positions, volatilities, and rates are illustrative and labelled so on screen.
 * Holds: 3 s on short recall questions, 4 s on twist questions, 15 s on the "your turn" calculator sum.
 * Say it right: "VaR" as "var" (rhymes with "car"); "z" as "zed"; "ρ" as "rho"; "σ" as "sigma"; "√t" as "square root of t"; "MTM" as "M-T-M"; "P&L" as "P and L"; "FRTB" as "F-R-T-B"; "SSA" as "S-S-A".
 * Not in this video: Market risk organisation, Product Programme vs PTM, stop-loss limits, reporting qualities, trading liquidity, mitigation (previous class); statistics derivations (earlier statistics class); Standardised Duration Method capital sums (earlier capital class); bond duration and BPV (later treasury class).
-* Spoken word count: 1,830 words (target 1,600–2,000; ~14.5 minutes with holds).
 * Cue-sheet legend: S scene · N note written on page · G glow · B board mark (circle/box/underline/strike) · M map node · C card · H hold. Stable pictures: Ch 1 bell curve with left tail cut off; Ch 2 calculator keypad & formula bar; Ch 3 two-circle correlation diagram; Ch 4 traffic-light back-testing chart & VaR-vs-Stress table.
 
 
@@ -17,18 +16,18 @@
 
 ## Warm-up
 
-N001 · Good to have you with me today. Keep your basic calculator close. Today we put numbers on market risk.
+N001 · Good evening, all. Last class ended with a promise: one number for a bad day, worked out three ways. Keep the calculator by your notebook; that number is what we build now.
 > 1 S: notebook page; opening rule-version card "as at 31 Dec 2026" [F11, F12, F13] · 2 N: title "VaR, back-testing and stress tests"
 
 
-N002 · First, last class's sum. A desk's one-day V-a-R is two crore. Its ten-day V-a-R?
-> 1 S: homework card "1-day V-a-R ₹2 cr → 10-day?" · H: 5 s
+N002 · First, last class's sum. A desk's one-day VaR is two crore. Its ten-day VaR?
+> 1 S: homework card "1-day VaR ₹2 cr → 10-day?" · H: 5 s
 
 N003 · Two times the square root of ten. Ten, square root, three point one six two three; times two: about six point three two crore. Not twenty: days go under the square root.
 > 1 S: keys "10 √ = 3.1623 · 3.1623 × 2 = 6.3246" · 2 C: trap card "× 10 = ₹20 cr ✗ · × √10 ≈ ₹6.32 cr ✓"
 
-N004 · And V-a-R sums came up in six of the last seven exam cycles. By the end, you'll solve four of them on a basic calculator, and say what V-a-R misses.
-> 1 C: exam-signal badge "VaR sums: 6/7 cycles" · 2 N: goal line "4 VaR sums + what VaR misses"
+N004 · VaR questions, theory and sums, come up in almost every recent exam cycle. By the end you'll solve four kinds of VaR sum on a basic calculator, and say what VaR misses.
+> 1 C: exam-signal badge "VaR: almost every recent cycle" · 2 N: goal line "4 VaR sums + what VaR misses"
 
 
 N005 · First, a recall from the statistics class.
@@ -44,11 +43,11 @@ N007 · Three, the square root of nine. That early win is already half of today'
 
 ## Opening
 
-N008 · Back to Rohan's desk at South Bank. He holds one hundred crore rupees of Government bonds this time. Illustrative, as before.
-> 1 S: South Bank treasury desk; bond position card "₹100 crore G-Secs (illustrative)"
+N008 · Back to Godavari Bank's trading floor, and Kiran's desk. He holds one hundred crore rupees of Government bonds this time. Illustrative, as before.
+> 1 S: Godavari Bank treasury desk; bond position card "₹100 crore G-Secs (illustrative)"
 
 
-N009 · Farhan, in the middle office, asks: what's the most we could lose tomorrow, on ninety-nine days out of a hundred?
+N009 · Lata, in the middle office, asks: what's the most we could lose tomorrow, on ninety-nine days out of a hundred?
 > 1 N: margin question "Most we lose tomorrow, 99 days in 100?"
 
 
@@ -112,17 +111,14 @@ N020 · Trading securities are marked to market daily, and VaR is measured daily
 N021 · VaR models need independent validation and annual assumption reviews, and ALCO must understand their shortcomings.
 > 1 N: "Independent validation · annual assumption review" [F6, F7]
 
-N021a · All of these checks sit with the Treasury Mid-Office, which handles independent risk monitoring, daily mark-to-market valuation, monitoring VaR, NOOP, AGL, and stop-loss limits, running stress tests, and reporting directly to the Chief Risk Officer.
-> 1 N: "Mid-Office: MTM · VaR · NOOP · AGL · stop-loss · stress tests → CRO"
+N021a · Remember Lata's middle office from last class: it values the book daily, watches VaR and the stop-loss and other limits, runs the stress tests, and reports to ALCO, the Asset Liability Committee, independent of the treasury.
+> 1 N: "Middle office: daily MTM · VaR & limits · stress tests → ALCO, not treasury"
 
-N021b · Keeping the Mid-Office separate from the dealing room ensures the people taking market bets never control the yardstick that measures their losses. For example, if bond losses hit a stop-loss limit, the Mid-Office escalates it to the CRO independently of the dealer.
-> 1 S: "Dealer ≠ measurer"
-
-N021c · Treasury Mid-Office duties came up in past exams, including December twenty twenty-six.
+N021c · Middle-office duties came up in past exams, including December twenty twenty-six.
 > 1 C: badge "Asked: Dec 2026"
 
-N021d · In NOT or EXCEPT questions, the examiner often slips a Front-Office dealing duty or Back-Office settlement task into a list of Mid-Office functions to catch you out.
-> 1 C: trap card "Dealing / settlement duty in a Mid-Office list ✗"
+N021d · In NOT or EXCEPT questions, the examiner often slips a Front-Office dealing duty or Back-Office settlement task into a list of middle-office functions to catch you out.
+> 1 C: trap card "Dealing / settlement duty in a middle-office list ✗"
 
 
 N022 · Classic exam trap. Can an Indian commercial bank use internal VaR models for regulatory market risk capital?
@@ -144,11 +140,9 @@ N025 · Banks still compute VaR daily for internal limits because it turns diver
 N026 · Three methods calculate VaR: variance–covariance, historical simulation, and Monte Carlo simulation.
 > 1 C: 3-column card "1 Variance–Covariance | 2 Historical | 3 Monte Carlo" [F15]
 
-N026a · Variance-covariance, or parametric VaR, plugs volatilities and correlations into a formula.
-> 1 N: "Variance-covariance = parametric (formula)"
 
+N027 · Variance–covariance, or parametric VaR, plugs volatilities and correlations into a formula.
 > 1 N: "1 Parametric: formula with σ & ρ" [F16]
-
 
 
 N028 · It is fast for linear trades, but assumes normal returns and misses option curves and fat tails.
@@ -181,7 +175,7 @@ N033b · Watch a subtle statement trap: the examiner sometimes attaches Monte Ca
 > 1 C: trap card "Random paths = Monte Carlo, not correlation method"
 
 
-N034 · Three questions on what V-a-R means. One. Does a ninety-nine percent V-a-R guarantee losses can't cross that rupee figure?
+N034 · Three questions on what VaR means. One. Does a ninety-nine percent VaR guarantee losses can't cross that rupee figure?
 > 1 C: pause check "Q1: Is 99% VaR the maximum possible loss?" · H: 3 s
 
 
@@ -197,7 +191,7 @@ N037 · Historical simulation, because it uses observed empirical returns direct
 > 1 N: "Q2: Historical simulation ✓" [F17]
 
 
-N038 · Three, the dated one. Under R-B-I's Market Risk Directions from the first of April, twenty twenty-seven, can commercial banks use V-a-R for regulatory capital?
+N038 · Three, the dated one. Under RBI's Market Risk Directions from the first of April, twenty twenty-seven, can commercial banks use VaR for regulatory capital?
 > 1 C: pause check "Q3 (twist): VaR for RBI regulatory capital from Apr 2027?" · H: 4 s
 
 
@@ -205,12 +199,12 @@ N039 · No, those Directions mandate the Simplified Standardised Approach, keepi
 > 1 N: "Q3: No — SSA only ✓" [F13]
 
 
-N040 · So V-a-R is a cut-off that's crossed one day in a hundred, not the worst loss, and in India it's used internally.
+N040 · So VaR is a cut-off that's crossed one day in a hundred, not the worst loss, and in India it's used internally.
 > 1 C: chapter summary card "VaR = exceedance cut-off · 3 methods · internal in India"
 
 ## Chapter 2 · Computing VaR on the calculator
 
-N041 · Now the sums. But first: which V-a-R method assumes normal returns and uses a closed formula?
+N041 · Now the sums. But first: which VaR method assumes normal returns and uses a closed formula?
 > 1 S: chapter title "2 · VaR on the calculator" · 2 C: recall card "Which method uses a direct normal formula?" · H: 3 s
 
 
@@ -239,7 +233,7 @@ N045c · Watch two extra examiner twists: first, if the prompt gives share count
 > 1 C: trap card "Shares × price first · crore vs lakh"
 
 
-N046 · Sum one, worked in full. Rohan's desk holds one hundred crore rupees of bonds.
+N046 · Sum one, worked in full. Kiran's desk holds one hundred crore rupees of bonds.
 > 1 S: calculator keypad + data card "Position = ₹100 cr · σ = 0.80%/day · 99% (z = 2.33)"
 
 
@@ -271,11 +265,11 @@ N050d · The unit trap here is forgetting to divide paise by one hundred, which 
 > 1 C: trap card "Paise ÷ 100"
 
 
-N051 · Sum two, and you do more of it. Same bond book, one-day V-a-R one point eight six four crore. Find the ten-day V-a-R.
+N051 · Sum two, and you do more of it. Same bond book, one-day VaR one point eight six four crore. Find the ten-day VaR.
 > 1 S: data card "1-day VaR = ₹1.864 cr → find 10-day VaR"
 
 
-N052 · Is ten-day V-a-R ten times the one-day figure, eighteen point six four crore? That's the usual guess.
+N052 · Is ten-day VaR ten times the one-day figure, eighteen point six four crore? That's the usual guess.
 > 1 N: thought bubble "10-day VaR = 1.864 × 10 = ₹18.64 cr?"
 
 
@@ -315,7 +309,7 @@ N061 · Getting three point four four crore meant multiplying by ninety-nine ove
 > 1 C: trap card "Wrong: × (99 ÷ 95) = ₹3.44 cr | Right: × (2.33 ÷ 1.65) = ₹4.66 cr" [F23]
 
 
-N062 · Two questions on scaling. One. If the holding period rises from one day to four days, by what factor does V-a-R rise?
+N062 · Two questions on scaling. One. If the holding period rises from one day to four days, by what factor does VaR rise?
 > 1 C: pause check "Q1: 1 day → 4 days: VaR factor?" · H: 3 s
 
 
@@ -335,9 +329,9 @@ N066 · So scale days by the square root of t, and confidence by the ratio of th
 > 1 C: chapter summary card "Days → × √t · Confidence → × (z_new ÷ z_old)" · 2 M: node "Single-position VaR sums"
 
 N066a · Now solve a multi-step branch case in today's exam style, where you derive volatility from raw returns before computing VaR. Deriving mean, variance, and standard deviation before computing VaR came up in past exams, including June twenty twenty-six.
-> 1 C: badge "Asked: Jun 2026" · title card "Case: South Bank bonds"
+> 1 C: badge "Asked: Jun 2026" · title card "Case: Godavari Bank bonds"
 
-N066b · South Bank's treasury holds four thousand corporate bonds priced at one thousand each. Over the last five trading days, daily percentage returns were plus four percent, minus two percent, plus two percent, zero percent, and plus one percent.
+N066b · Godavari Bank's treasury holds four thousand corporate bonds priced at one thousand each. Over the last five trading days, daily percentage returns were plus four percent, minus two percent, plus two percent, zero percent, and plus one percent.
 > 1 N: "4,000 bonds × ₹1,000 · returns +4 −2 +2 0 +1"
 
 N066c · Step one: find the portfolio value and the mean daily return.
@@ -361,7 +355,7 @@ N066h · Press four, square root, equals two percent daily volatility.
 N066i · Step four: find the one-day VaR at ninety-nine percent confidence using z-score two point three three.
 > 1 C: card "Step 4: 1-day VaR, 99 %?" · H: 7 s
 
-N066j · Press forty lakh, times, two, percent, times, two point three three, equals one lakh eighty-six thousand four hundred.
+N066j · Press four zero zero zero zero zero zero, times, two, percent, times, two point three three, equals one lakh eighty-six thousand four hundred.
 > 1 S: "40 lakh × 2 % × 2.33 = 1,86,400"
 
 N066k · Step five: scale that one-day VaR to a twenty-five-day holding period and state the answer in lakh rupees.
@@ -375,7 +369,7 @@ N066m · Notice how each step feeds the next; keep your calculator results clean
 
 ## Chapter 3 · Two positions with correlation
 
-N067 · Now two books together. But first. To scale one-day V-a-R to sixteen days, what do you multiply by?
+N067 · Now two books together. But first. To scale one-day VaR to sixteen days, what do you multiply by?
 > 1 S: chapter title "3 · Two positions with correlation" · 2 C: recall card "1-day → 16-day VaR: multiply by?" · H: 3 s
 
 
@@ -383,7 +377,7 @@ N068 · Four, the square root of sixteen. Now our desk holds two books together:
 > 1 S: two overlapping circles "Bond VaR₁ = ₹4 cr | Equity VaR₂ = ₹3 cr (illustrative)"
 
 
-N069 · Bond V-a-R is four crore; equity V-a-R is three crore. So is the combined V-a-R seven crore? Most people say yes.
+N069 · Bond VaR is four crore; equity VaR is three crore. So is the combined VaR seven crore? Most people say yes.
 > 1 N: thought bubble "Total VaR = 4 + 3 = ₹7 cr?"
 
 
@@ -431,7 +425,7 @@ N080 · Zero, because portfolio VaR simply equals the sum of the two VaRs.
 > 1 N: "Q1: Zero ✓" [F24]
 
 
-N081 · Two, and this one catches people. If correlation turns negative, is portfolio V-a-R above or below the zero-correlation figure?
+N081 · Two, and this one catches people. If correlation turns negative, is portfolio VaR above or below the zero-correlation figure?
 > 1 C: pause check "Q2 (twist): Negative ρ → VaR above or below ρ = 0?" · H: 4 s
 
 
@@ -439,7 +433,7 @@ N082 · Below, because the two-rho term turns negative and subtracts from varian
 > 1 N: "Q2: Below (2ρ term negative) ✓" [F24]
 
 
-N083 · So diversification cuts portfolio V-a-R whenever correlation is below plus one.
+N083 · So diversification cuts portfolio VaR whenever correlation is below plus one.
 > 1 C: chapter summary card "ρ < +1 → VaR_p < VaR₁ + VaR₂" · 2 M: node "Two-position VaR & correlation"
 
 ## Chapter 4 · Back-testing and stress tests
@@ -476,7 +470,7 @@ N091 · Yellow is five to nine: plus factor climbs from zero point four zero to 
 > 1 N: "Yellow (5–9): +0.40 to +0.85 (bank must justify)" [F29]
 
 
-N092 · Red is ten or more: automatic plus one raises multiplier from three to four, or the supervisor disallows the model.
+N092 · Red is ten or more: an automatic plus one lifts the multiplier from three to four, and the supervisor investigates; a model that stays red can be stopped.
 > 1 N: "Red (10+): +1.00 → multiplier 4.00" [F29] · 2 M: node "Back-testing & traffic lights"
 
 
@@ -484,7 +478,7 @@ N093 · Exceptions stem from four causes: broken integrity, poor precision, bad 
 > 1 N: "4 causes: integrity · precision · market shift · intraday" [F30]
 
 
-N094 · Globally, because VaR ignores tail severity, Basel FRTB replaced ninety-nine percent VaR with Expected Shortfall at ninety-seven point five percent.
+N094 · Globally, because VaR ignores tail severity, the Basel Committee's Fundamental Review of the Trading Book replaced ninety-nine percent VaR with Expected Shortfall at ninety-seven point five percent.
 > 1 N: "Global FRTB: Expected Shortfall at 97.5%" [F14]
 
 
@@ -528,7 +522,7 @@ N104 · Because VaR relies on past normal data and misses extreme tail losses an
 > 1 N: "Q2: Captures extreme tails & regime shifts ✓" [F31, F35]
 
 
-N105 · So back-testing checks V-a-R's daily accuracy, and stress testing looks at the extreme tails V-a-R can't see.
+N105 · So back-testing checks VaR's daily accuracy, and stress testing looks at the extreme tails VaR can't see.
 > 1 C: chapter summary card "Back-testing = accuracy | Stress testing = extreme tails"
 
 N105a · Exam-style practice round, seven quick questions. One, no-options numerical: a desk holds two thousand shares at four hundred each, daily volatility one point five percent, ninety-nine percent confidence with z two point three three. Find the sixteen-day VaR in rupees.
@@ -549,13 +543,13 @@ N105e · Three, short case: a bond is valued at one hundred and two point five z
 N105f · Zero point six six rupees, or sixty-six paise. Convert forty paise to zero point four zero rupees and multiply by one point six five; the one hundred and two point five zero price cancels out.
 > 1 S: answer "✓ 66 paise"
 
-N105g · Four, NOT question: which is NOT a Treasury Mid-Office function: A, monitoring VaR and stop-loss limits; B, daily mark-to-market valuation; C, executing customer forex deals; or D, reporting risk breaches to the CRO?
-> 1 C: card "Q4: NOT Mid-Office?" · H: 5 s
+N105g · Four: over the last two hundred and fifty days, a bank's VaR model was crossed three times. Which zone, and what multiplier?
+> 1 C: card "Q4: 3 exceptions in 250 days?" · H: 5 s
 
-N105h · C, executing customer forex deals. Deal execution belongs to the Front Office, while the Mid-Office independently monitors risk.
-> 1 S: answer "✓ C · executing deals"
+N105h · Green zone. Three is inside zero to four, so the plus factor is zero and the multiplier stays at three.
+> 1 S: answer "✓ Green · multiplier 3"
 
-N105i · Five, statement question: One, the BCBS Market Risk Amendment specifies ninety-nine percent one-tailed confidence, a ten-day holding period, and at least one year of historical data. Two, back-testing uses ten-day VaR over two hundred and fifty days. Three, Indian commercial banks use internal VaR for regulatory market risk capital. Which statements are correct: only One, One and Two, One and Three, or all three?
+N105i · Five, statement question: One, the Basel Committee's Market Risk Amendment specifies ninety-nine percent one-tailed confidence, a ten-day holding period, and at least one year of historical data. Two, back-testing uses ten-day VaR over two hundred and fifty days. Three, Indian commercial banks use internal VaR for regulatory market risk capital. Which statements are correct: only One, One and Two, One and Three, or all three?
 > 1 C: card "Q5: three statements" · H: 7 s
 
 N105j · Only One. Back-testing uses one-day VaR, and RBI mandates the standardised approach for regulatory capital rather than internal VaR.
@@ -567,15 +561,15 @@ N105k · Six: which VaR method generates thousands of random price paths from a 
 N105l · C, Monte Carlo simulation. The correlation method is another name for parametric variance-covariance VaR, not Monte Carlo.
 > 1 S: answer "✓ Monte Carlo"
 
-N105m · Seven, no-options numerical: two desks have standalone VaRs of six crore and eight crore with zero correlation. Find the combined portfolio VaR in crore rupees.
-> 1 C: card "Q7: VaR 6 and 8, ρ = 0" · H: 7 s
+N105m · Seven, no-options numerical: two desks have standalone VaRs of six crore and eight crore, and their correlation is minus one. Find the combined VaR in crore rupees.
+> 1 C: card "Q7: VaR 6 and 8, ρ = −1" · H: 7 s
 
-N105n · Ten crore. At zero correlation the cross term vanishes, so square root of thirty-six plus sixty-four gives ten crore, saving four crore through diversification.
-> 1 S: answer "✓ √(36 + 64) = 10"
+N105n · Two crore. At minus one the two books move exactly against each other, so the VaRs offset: eight minus six.
+> 1 S: answer "✓ 8 − 6 = ₹2 cr"
 
 ## Close
 
-N106 · Now mix them, the exam way. One. Is ten-day V-a-R ten times one-day V-a-R?
+N106 · Now mix them, the exam way. One. Is ten-day VaR ten times one-day VaR?
 > 1 C: mixed check "1: 10-day VaR = 10 × 1-day VaR?" · H: 3 s
 
 
@@ -595,11 +589,11 @@ N110 · Fill them: VaR meaning and methods, single-position sums, two-position c
 > 1 M: all 4 nodes illuminate and connect to "Market Risk Measurement"
 
 
-N111 · You can now solve all four V-a-R sums, and tell V-a-R, back-testing and stress tests apart. That's the market-risk measurement part of the syllabus.
+N111 · You can now solve all four VaR sums, and tell VaR, back-testing and stress tests apart. That's the market-risk measurement part of the syllabus.
 > 1 C: "You can now" card "B4.3 (measurement) & C5.3 (VaR) complete"
 
 
-N112 · Homework for tonight. Fifty crore of bonds, daily volatility one percent, ninety-nine percent confidence. Find the one-day and four-day V-a-R.
+N112 · Homework for tonight. Fifty crore of bonds, daily volatility one percent, ninety-nine percent confidence. Find the one-day and four-day VaR.
 > 1 C: homework card "₹50 cr · σ = 1% · z = 2.33 → 1-day & 4-day VaR"
 
 
@@ -607,5 +601,5 @@ N113 · Next class, we move to credit risk. When a corporate borrower defaults, 
 > 1 N: preview question "Credit risk: what 3 numbers give Expected Loss?"
 
 
-N114 · That wraps up V-a-R, back-testing and stress tests. Try the sum before you sleep, and we'll meet at the credit desk.
+N114 · That wraps up VaR, back-testing and stress tests. Try the sum before you sleep, and we'll meet at the credit desk.
 > 1 S: closing card fades cleanly
