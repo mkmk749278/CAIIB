@@ -54,6 +54,9 @@ N007 · In India R-B-I calls it the Supervisory Review and Evaluation Process, S
 N008 · Pillar Two looks at three kinds of gap. Risks Pillar One counts, but not fully, like concentration. Risks Pillar One doesn't count at all, like interest rate risk in the banking book, or strategic risk. And things outside the bank, like the business cycle.
 > 1 S: three gap cards "not fully counted: concentration · not counted at all: banking-book rates, strategic · outside the bank: business cycle" [F4, F15]
 
+N008a · And one more job: checking that banks using the advanced Pillar One methods keep meeting the standards for them.
+> 1 C: fourth row under the three gaps "advanced Pillar 1 methods → still meeting standards?" [F4]
+
 N009 · Now a trap. Some coaching keys say Pillar Two needs capital for credit, market and operational risk. That's Pillar One's list. Pillar Two's answer is all material risks, those three and everything Pillar One misses.
 > 1 C: trap card "Pillar 2 = credit, market, operational only ✗ · all material risks ✓" [F1, F8, F16]
 
@@ -119,6 +122,12 @@ N028 · The Board of Directors. The ultimate responsibility for designing and ru
 N029 · Under the Board sits the risk function and its chief risk officer, the C-R-O, from our second class. Independent of business, reporting straight to the top. And the Board needs a management information system, M-I-S, that tells it the whole risk picture, on time, including what's off the balance sheet.
 > 1 S: a ladder "Board ← C-R-O (independent) ← M-I-S feeds" · 2 C: card "M-I-S: whole risk picture · on time · off-balance sheet too" [F21, F22]
 
+N029a · Basel lists five main features of a rigorous process: board and senior management oversight, sound capital assessment, a full assessment of risks, monitoring and reporting, and internal control review.
+> 1 C: card "rigorous I-C-A-A-P · 5": board oversight · capital assessment · all risks · monitoring & reporting · internal control review [F6]
+
+N029b · R-B-I gives a matching five for a sound risk management system: active board oversight; policies, procedures and limits; identifying, measuring, controlling and reporting risks; good M-I-S; and full internal controls.
+> 1 C: second card "sound risk system · 5": board · policies & limits · identify-measure-report · M-I-S · internal controls [F22]
+
 N030 · What goes into it? All material risks. R-B-I's own list has fifteen examples. You don't need all fifteen word for word; know the big ones. Interest rate risk in the banking book, concentration, liquidity, settlement, reputation, strategic, model risk, and the newer ones, cyber and outsourcing.
 > 1 C: list card "ICAAP risks (examples): banking-book rates · concentration · liquidity · settlement · reputation · strategic · model · cyber / I-T · outsourcing" · 2 N: "R-B-I lists 15" [F16]
 
@@ -137,10 +146,10 @@ N034 · Stress testing depth depends on size. R-B-I sorts banks by risk-weighted
 N035 · Reverse stress test: start from the result, the bank's capital wiped out, and ask what would have to happen to get there. The big banks must do it regularly.
 > 1 S: an arrow drawn backwards from "capital gone" to "what would cause it?" [F26]
 
-N036 · Then the paper. The I-C-A-A-P document, approved by the Board, goes to R-B-I every year, and it must reach R-B-I by the end of the first quarter of the financial year, that is, by the end of June.
-> 1 C: rule card "ICAAP document · Board-approved · reaches R-B-I by end of Q1 (April–June)" [F23, F25] · 2 B: circle "end of June"
+N036 · Then the paper. The I-C-A-A-P document, approved by the Board, goes to R-B-I's Department of Supervision every year, by the end of the first quarter of the financial year, that is, by the end of June. It carries capital projections for the coming year and the plan to meet them.
+> 1 C: rule card "ICAAP document · Board-approved · reaches R-B-I (Department of Supervision) by end of Q1 (April–June) · projections for the coming year" [F23, F25, F17] · 2 B: circle "end of June"
 
-N037 · It has eight sections, from the executive summary to how the bank uses the I-C-A-A-P inside its own decisions. That last one matters: R-B-I wants it used for real, in capital allocation, pricing and budgets, not filed away.
+N037 · It has eight sections: executive summary; background; current and projected financial and capital position; capital adequacy; key sensitivities and future scenarios; aggregation and diversification; testing and adoption; and how the bank uses the I-C-A-A-P inside its own decisions. That last one matters: R-B-I wants it used for real, in capital allocation, pricing and budgets, not filed away.
 > 1 S: a document with eight tabs "summary · background · financial and capital position · capital adequacy · sensitivities and scenarios · aggregation · testing · use" [F25] · 2 B: underline "use"
 
 N038 · Check. Who bears the ultimate responsibility for a bank's I-C-A-A-P?
@@ -204,6 +213,12 @@ N055 · The Board approves a formal disclosure policy. And the disclosures must 
 N056 · Now the question that's asked. How often? At least every half year. But three tables, capital adequacy, credit risk in general, and credit risk under the standardised approach, at least every quarter. Their table numbers are D-F two, D-F three and D-F four.
 > 1 C: rule card "Pillar 3: at least half-yearly · capital adequacy + credit risk tables (D-F 2, 3, 4): at least quarterly" [F29] · 2 B: circle "quarterly"
 
+N056a · Under the Basel base rule, the qualitative summaries go out once a year.
+> 1 C: frequency strip adds "qualitative summaries · yearly" [F13]
+
+N056b · And four templates describe capital itself: D-F eleven, composition of capital; D-F twelve, the reconciliation; D-F thirteen, main features of each capital instrument; D-F fourteen, full terms. D-F thirteen is updated whenever an instrument is issued, repaid or changed, not just at the half-year.
+> 1 C: four tabs "DF-11 composition · DF-12 reconciliation · DF-13 features · DF-14 terms" · 2 B: box DF-13 "update on issue / repay / change" [F30]
+
 N057 · Disclosure frequency, with exactly those three tables, was asked in December twenty twenty-six.
 > 1 C: past-exam tag "Dec 2026 · D-F 2, 3, 4 · quarterly"
 
@@ -259,8 +274,8 @@ N073 · Two traps in that case. Dividing by one thousand instead of one hundred 
 
 ## Past-exam round
 
-N074 · Eight questions now, the way the papers have put Pillars Two and Three. Mark each one. One. Give the full form of I-C-A-A-P.
-> 1 C: practice card "Past-exam round · 8" · 2 S: Q1 · H: 4 s
+N074 · Twelve questions now, the way the papers have put Pillars Two and Three. Mark each one. One. Give the full form of I-C-A-A-P.
+> 1 C: practice card "Past-exam round · 12" · 2 S: Q1 · H: 4 s
 
 N075 · Internal Capital Adequacy Assessment Process. Two. How many key principles did Basel lay down for the supervisory review process?
 > 1 S: ✓ Q1 · 2 S: Q2 · H: 3 s
@@ -283,8 +298,20 @@ N080 · By the end of the first quarter of the financial year: the end of June. 
 N081 · Two and three only. External audit isn't required unless specified. Eight. Which stress test must the largest banks, Group A, run regularly, that a small bank need not?
 > 1 S: ✓ Q7 "2 and 3" · 2 S: Q8 · H: 4 s
 
-N082 · The reverse stress test: start from capital wiped out and work back to what could cause it. Six or more right, and both mirrors and the window are clear to you. Fewer, and the chapter you slipped on is the one to replay.
-> 1 S: ✓ Q8 "reverse stress test" · 2 N: "6–8: clear · fewer: replay that chapter"
+N082 · The reverse stress test: start from capital wiped out and work back to what could cause it. Nine, a not-true question. Which of these is not one of Basel's four principles of supervisory review? A, banks should have a process to assess their overall capital against their risk profile. B, supervisors should expect banks to operate above the minimum ratios. C, supervisors should step in early, before capital falls below the minimum. D, supervisors must make the bank's internal capital number match its Pillar One ratio.
+> 1 S: ✓ Q8 "reverse stress test" · 2 S: Q9 four statements A–D · H: 8 s
+
+N082a · D. R-B-I does not try to reconcile the two; they cover different risks. Ten, an except question. All of these are among Basel's five features of a rigorous I-C-A-A-P except one: board and senior management oversight, sound capital assessment, a complex economic-capital model, internal control review. Which one doesn't belong?
+> 1 S: ✓ Q9 "D" · 2 S: Q10 four tiles · H: 6 s [F19, F6]
+
+N082b · The complex model. The fifth feature is monitoring and reporting. Eleven, a treasury case. A bank issues a new Tier Two bond in August, between its half-yearly reports. Which disclosure table must it update, and when?
+> 1 S: ✓ Q10 "complex model ✗ · monitoring & reporting" · 2 S: Q11 "Tier 2 bond · August" · H: 6 s [F6, F30]
+
+N082c · D-F thirteen, main features of capital instruments, at once, because it changes whenever an instrument is issued, repaid or changed. Twelve, a typed answer with no options. Risk-weighted assets sixty thousand crore, total capital seven thousand eight hundred crore. After S-R-E-P, R-B-I adds two percentage points to the eleven point five percent minimum with buffer. Type the bank's ratio now, and the extra capital it needs.
+> 1 S: ✓ Q11 "DF-13 · on issue" · 2 C: Q12 "RWA 60,000 · capital 7,800 · need 11.5 + 2" · H: 15 s [F30, F17]
+
+N082d · Thirteen percent: seven thousand eight hundred divided by sixty thousand. The new line is thirteen point five, so the gap is half a point. Sixty thousand times zero point five, percent: three hundred crore. Nine or more right, and both mirrors and the window are clear to you. Fewer, and the chapter you slipped on is the one to replay.
+> 1 C: keys "7800 ÷ 60000 = 0.13" · "60000 × 0.5 % = 300" · 2 S: tally box "9+ of 12" · H: 2 s [F17]
 
 ## Rebuilding it
 

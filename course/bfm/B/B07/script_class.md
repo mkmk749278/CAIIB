@@ -142,8 +142,8 @@ N032 · Back to the homework bonds. Their specific charge?
 N033 · Zero, they're Government bonds. But their price still swings with rates, and that's what this chapter charges. A quick reminder from your J-A-I-I-B days: modified duration tells you roughly what percent a bond's price falls when its yield rises by one percentage point. The treasury module works it out in full.
 > 1 C: card "modified duration ≈ % price fall for a 1 percentage point rise in yield" (JAIIB · C06 later) [F16]
 
-N034 · So R-B-I asks: if yields rise by an assumed amount, how much would this bond lose? The charge is modified duration, times the assumed yield change, times the bond's market value.
-> 1 C: formula card "general market risk charge = modified duration × assumed yield change × market value" [F17] · 2 B: underline "assumed yield change"
+N034 · So R-B-I asks: if yields rise by an assumed amount, how much would this bond lose? As a percentage, the price change is minus the modified duration times the yield change; the minus says price falls when yield rises. Times the bond's market value, that's the rupee charge.
+> 1 C: formula card "% price change = − modified duration × Δ yield · charge = M-D × Δ yield × market value" [F17] · 2 B: underline "assumed yield change"
 
 N035 · How big is the assumed change? It depends on the bond's remaining life. Up to one year: one percent. Then it falls step by step to zero point six percent for bonds with more than seven point three years left. Long yields don't swing as wildly as short ones, and duration already counts the length.
 > 1 S: the shelf gets labels: fifteen boxes, yield changes "1.00 × 4 · 0.90 · 0.80 · 0.75 · 0.75 · 0.70 · 0.65 · 0.60 × 5" [F18]
@@ -243,7 +243,7 @@ N064a · Where does the hundred percent come in? It's only where the nine percen
 N065 · And this is on top of the credit-risk capital on those same forex deals. One covers the counterparty; this one covers the exchange rate.
 > 1 C: card "forex charge is in addition to credit-risk capital on the same deals" [F26]
 
-N066 · A change is coming. From April twenty twenty-seven, the charge will be nine percent of the actual open position only, worked out by the shorthand method: add up the currencies where the bank is long, add up those where it is short, take the bigger total, and add gold. And a bank may leave out its permanent investments abroad, like capital in a foreign branch. Until then, for exams on rules up to December twenty twenty-six: the higher of limit and actual. The open-position limit and its capital charge were asked in December twenty twenty-six.
+N066 · A change is coming. From April twenty twenty-seven, the charge will be nine percent of the actual open position only, worked out by the shorthand method: add up the currencies where the bank is long, add up those where it is short, take the bigger total, and add gold. And a bank may leave out its permanent investments abroad, like capital in a foreign branch. Until then, for exams on rules up to December twenty twenty-six: the higher of limit and actual.
 > 1 C: card "issued, coming 1 Apr 2027: 9 % of the actual net open position (shorthand) · structural positions may be excluded · exams on rules to 31 Dec 2026 → higher of limit and actual" [F27] · 2 C: past-exam tag "Dec 2026 · N-O-O-P-L: risk weight and capital charge"
 
 N067 · Now, from charges to R-W-A. Two steps. First, R-B-I scales each class up: the interest-rate charge times one point two, equity times two, forex times one point one. These scaling factors have applied since April twenty twenty-four.
@@ -301,6 +301,27 @@ N082 · Twenty-one times twelve point five: two hundred and sixty-two point five
 
 N083 · Two traps in that case. Charging forex on the sixty crore actual, when the limit is higher. And forgetting to scale before multiplying by twelve point five.
 > 1 C: trap card "forex on the actual when the limit is higher ✗ · skipping the scalars ✗"
+
+N083a · One more desk, this time the ladder itself, because the paper has set the horizontal step as a case. Vertical matching is done, and it cost zero point two seven crore. In crore, what's left: zone one, long three and a half in one band, short one and a half in another. Zone two, long one, short two point two. Zone three, long half, short one.
+> 1 C: three zone boxes "Z1 L 3.5 · S 1.5 | Z2 L 1.0 · S 2.2 | Z3 L 0.5 · S 1.0" · 2 S: tag "vertical done: 0.27" [F19, F20]
+
+N083b · Step one. Match inside each zone. The disallowances, and what each zone has left?
+> 1 S: the three zone boxes, a pencil hovering · H: 15 s [F19]
+
+N083c · Zone one matches one and a half, times forty percent, zero point six; three point five long left over is two long. Zone two matches one, times thirty, zero point three; one point two short left. Zone three matches half, times thirty, zero point one five; half short left. Together, one point zero five.
+> 1 C: keys "1.5 × 40 % = 0.60 · 1.0 × 30 % = 0.30 · 0.5 × 30 % = 0.15 · Σ 1.05" · 2 S: leftovers "Z1 +2.0 · Z2 −1.2 · Z3 −0.5" [F19, F20]
+
+N083d · Step two. Now across zones: neighbours first, then the far ends. What's matched, at what rate, and what's left?
+> 1 S: arrows Z1↔Z2 then Z1↔Z3 · H: 12 s [F19, F20]
+
+N083e · Zone one's two long meets zone two's one point two short: one point two at forty percent, zero point four eight. Zone two is now empty, so nothing between two and three. Zone one's zero point eight left meets zone three's half: half at a hundred percent, zero point five. Left over, zero point three long, charged in full.
+> 1 C: keys "1.2 × 40 % = 0.48 · 0.5 × 100 % = 0.50 · net 0.30" [F19, F20]
+
+N083f · Step three. The general market risk charge, and its R-W-A.
+> 1 S: the jar, empty · H: 12 s [F17]
+
+N083g · Horizontal, one point zero five plus zero point four eight plus zero point five, two point zero three. Add the vertical zero point two seven and the net zero point three: two point six crore. Scale by one point two, three point one two. Times twelve point five: thirty-nine crore.
+> 1 C: keys "1.05 + 0.48 + 0.50 = 2.03 · 0.27 + 2.03 + 0.30 = 2.60 · × 1.2 = 3.12 · × 12.5 = 39" · 2 B: box "₹39 cr R-W-A" [F19, F29, F28]
 
 ## Past-exam round
 
