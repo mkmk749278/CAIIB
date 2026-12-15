@@ -4,7 +4,7 @@
 * Syllabus: B5.1 (General; credit risk management framework; organisation structure), B5.2 (Risk identification and measurement).
 * Facts: B10_fact_sheet, rows cited as [F1]–[F41]. Sums: B10_numericals. Practice: B10_practice.
 * Rule version (opening card): "RBI (Commercial Banks – Credit Risk Management) Directions, 2025 (updated 1 Oct 2026) · RBI Guidance Note on Credit Risk Management (12 Oct 2002) · RBI (Commercial Banks – Governance) Directions, 2025 (updated 1 Oct 2026) · RBI MD Interest Rate on Advances (updated 1 Oct 2025) · BCBS Credit Risk Principles (30 Apr 2025) & Basel Framework CRE32/CRE35 · ECL Directions 2026 & Credit Risk SA Directions 2026 (issued 27 Apr 2026, effective 1 Apr 2027: issued, coming) · as at 31 December 2026".
-* Greeting / goodbye (new, checked against course/bfm/greetings.md): greeting "Good to see you back, everyone. Today we leave the dealing room and step to the credit desk."; goodbye "That's credit risk measured, from the boardroom down to the score. Rest well tonight, and I'll see you in the next class."
+* Greeting / goodbye (new, checked against course/bfm/greetings.md): greeting "Pull up a chair, everyone. Today we leave the dealing room and step to the credit desk."; goodbye "That's credit risk measured, from the boardroom down to the score. Rest well tonight, and I'll see you in the next class."
 * Story: Two mid-corporate borrowers at a busy branch, both asking for a ₹20 crore term loan (all names, amounts, and ratios illustrative): Hosur Precision Tools (strong rating, 1% PD, 40% LGD) and Krishnapatnam Infra Builders (weaker rating, 5% PD, 60% LGD); plus listed manufacturer Southern Gears Ltd (₹100 crore assets) for the Altman Zed-score case.
 * Holds: questions at least 3 s; one-step sums 8 s; "your turn" 15 s; map 5 s.
 * Say it right: "R-M-C-B" (Risk Management Committee of the Board), "C-R-M-C" (Credit Risk Management Committee), "C-R-M-D" (Credit Risk Management Department), "C-R-O" (Chief Risk Officer), "C-R-F" (Credit-risk Rating Framework), "P-D", "L-G-D", "E-A-D", "E-L", "U-L", "I-R-B", "E-D-F", "R-A-R-O-C", "E-C-L", "E-B-I-T", "Zed-score" (Zed-score).
@@ -17,7 +17,7 @@
 
 ## Warm-up
 
-N001 · Good to see you back, everyone. Today we leave the dealing room and step to the credit desk.
+N001 · Pull up a chair, everyone. Today we leave the dealing room and step to the credit desk.
 > 0 C: rule-version card (as at 31 Dec 2026) · 1 S: notebook page; title "Credit risk measured"
 
 
