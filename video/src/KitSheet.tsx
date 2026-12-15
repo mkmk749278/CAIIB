@@ -1,14 +1,18 @@
-// Approval sheet for the reusable CAIIB BFM stage kit (1920 x 1080, 30 fps).
-// Shows all 12 stage parts + chrome parts twice each (SHORT + LONG stress-test, 3.0 s per slot).
+// Approval sheet for the reusable CAIIB BFM stage kit r3 (1920 x 1080, 30 fps).
+// Slots 0..23: all 12 core stage parts x 2 (SHORT + LONG, 3.0 s each = 2160 f).
+// Slots 24..31: Motion Reel (8 x 6.0 s = 1440 f) showing Pen, CounterScene, TimelineScene,
+// LadderBuild, MoneyFlow, CalcPress, CarryOver + build, and Zoom + Module B/C/D accents.
 import React from 'react';
 import {useCurrentFrame} from 'remotion';
 import {
         BigNumber,
+        CalcPress,
         CalcStrip,
         Captions,
         CaseCard,
         ChecklistCard,
         CompareColumns,
+        CounterScene,
         DealTable,
         Dock,
         ExamStamp,
@@ -16,8 +20,11 @@ import {
         Frame,
         HeaderBand,
         KeyPill,
+        LadderBuild,
         LayerMode,
         MindMap,
+        ModuleKey,
+        MoneyFlow,
         NoteLane,
         QuizCard,
         RateBoard,
@@ -25,17 +32,16 @@ import {
         RulePill,
         STAGE_P,
         StageSlot,
+        TimelineScene,
         TitleCard,
         TrapTag,
 } from './kit/stage';
 
 
-
-
-const SLOT = 90; // 3.0 s per showcase card at 30 fps
-export const KITSHEET_FRAMES = 24 * SLOT; // 2160 frames (72 s)
-
-
+const SHORT_SLOTS = 24;
+const SLOT = 90; // 3.0 s per static/layout showcase card
+const MOTION_SLOT = 180; // 6.0 s per live motion-reel showcase
+export const KITSHEET_FRAMES = SHORT_SLOTS * SLOT + 8 * MOTION_SLOT; // 3600 frames (120 s)
 
 
 type SlotMeta = {
@@ -44,8 +50,6 @@ type SlotMeta = {
         caption: string;
         pause?: string;
 };
-
-
 
 
 const SLOTS: SlotMeta[] = [
@@ -73,21 +77,52 @@ const SLOTS: SlotMeta[] = [
         {label: 'MindMap · LONG', note: 'Full 4-branch map', caption: 'Completed four-branch recall map with all four rules filled from memory.'},
         {label: 'BigNumber · SHORT', note: 'Hero figure', caption: 'Single 140 px hero rate with concise label above.'},
         {label: 'BigNumber · LONG', note: '12-digit hero total', caption: 'Large twelve-digit rupee total scaling smoothly without clipping.'},
+        // Motion Reel: 8 slots of 6 s (180 f) each
+        {label: 'MOTION 1 · Teacher Pen', note: 'Live pen marks', caption: 'Hand-drawn circle, underline, box, tick, strike, and bracket appear stroke by stroke.'},
+        {label: 'MOTION 2 · CounterScene', note: 'Live bank desk', caption: 'SWIFT wire travels out of the bank desk as rupees shrink and tag flips OUT to SELL.'},
+        {label: 'MOTION 3 · TimelineScene', note: 'Unpaid bill clock', caption: 'Export bill travels from Today past Due Date to Late Day 30 and crystallises.'},
+        {label: 'MOTION 4 · LadderBuild', note: 'Rungs grow outward', caption: 'Four merchant rungs slide outward from Interbank 85.40 / 85.42 as margins grow.'},
+        {label: 'MOTION 5 · MoneyFlow', note: 'Goods, docs, money', caption: 'Goods, shipping documents, and payment travel across four counter parties in order.'},
+        {label: 'MOTION 6 · CalcPress', note: 'IIBF keypad live', caption: 'Basic IIBF calculator keys press in spoken order with a rolling 12-digit LCD.'},
+        {label: 'MOTION 7 · CarryOver', note: 'Number flies in', caption: 'TT Selling 85.50542 lifts off the board and lands directly inside Bill Selling.'},
+        {label: 'MOTION 8 · Zoom & Accents', note: 'Modules B, C, D', caption: 'Soft camera zoom highlights a key row while module accents shift across B, C, and D.'},
 ];
 
 
+const slotStartOf = (i: number) =>
+        i < SHORT_SLOTS ? i * SLOT : SHORT_SLOTS * SLOT + (i - SHORT_SLOTS) * MOTION_SLOT;
+
+
+const slotDurOf = (i: number) => (i < SHORT_SLOTS ? SLOT : MOTION_SLOT);
+const slotEndOf = (i: number) => slotStartOf(i) + slotDurOf(i);
 
 
 export const KitSheet: React.FC<{layer?: LayerMode}> = ({layer = 'all'}) => {
         const f = useCurrentFrame();
-        const idx = Math.min(SLOTS.length - 1, Math.floor(f / SLOT));
+        const idx =
+                f < SHORT_SLOTS * SLOT
+                        ? Math.floor(f / SLOT)
+                        : Math.min(SLOTS.length - 1, SHORT_SLOTS + Math.floor((f - SHORT_SLOTS * SLOT) / MOTION_SLOT));
         const meta = SLOTS[idx];
-        const slotStart = idx * SLOT;
-        const s = (i: number) => i * SLOT;
-        const e = (i: number) => (i + 1) * SLOT;
-        const b3 = (i: number) => [s(i) + 12, s(i) + 38, s(i) + 64];
+        const slotStart = slotStartOf(idx);
+        const slotDur = slotDurOf(idx);
+        const s = slotStartOf;
+        const e = slotEndOf;
+        const b3 = (i: number) => {
+                const d = slotDurOf(i);
+                return [s(i) + Math.round(d * 0.14), s(i) + Math.round(d * 0.45), s(i) + Math.round(d * 0.74)];
+        };
 
 
+        // Cycle module accents B (teal), C (violet), D (coral) during Motion Slot 8 (idx 31)
+        const activeModule: ModuleKey =
+                idx === 31
+                        ? f < s(31) + 60
+                                ? 'B'
+                                : f < s(31) + 120
+                                        ? 'C'
+                                        : 'D'
+                        : 'A';
 
 
         const notes = SLOTS.map((m, i) => ({
@@ -96,8 +131,6 @@ export const KitSheet: React.FC<{layer?: LayerMode}> = ({layer = 'all'}) => {
                 text: m.note,
                 color: i % 2 === 0 ? STAGE_P.gold : STAGE_P.blue,
         }));
-
-
 
 
         const pauses = SLOTS.map((m, i) =>
@@ -113,16 +146,16 @@ export const KitSheet: React.FC<{layer?: LayerMode}> = ({layer = 'all'}) => {
         ).filter((x): x is NonNullable<typeof x> => x !== null);
 
 
-
-
         return (
                 <Frame
                         layer={layer}
+                        module={activeModule}
                         header={
                                 <HeaderBand
-                                        lesson="CAIIB KIT SHEET"
+                                        lesson="CAIIB KIT SHEET · R3"
                                         totalFrames={KITSHEET_FRAMES}
                                         partLabel={meta.label}
+                                        module={activeModule}
                                         f={f}
                                 />
                         }
@@ -146,7 +179,7 @@ export const KitSheet: React.FC<{layer?: LayerMode}> = ({layer = 'all'}) => {
                                 <Captions
                                         sampleText={meta.caption}
                                         sampleStart={slotStart}
-                                        sampleDur={SLOT}
+                                        sampleDur={slotDur}
                                         f={f}
                                 />
                         }
@@ -156,8 +189,6 @@ export const KitSheet: React.FC<{layer?: LayerMode}> = ({layer = 'all'}) => {
                                         <StageSlot from={s(0)} to={e(0)} f={f}>
                                                 <TitleCard kicker="MODULE A · CLASS 2" title="Merchant Forex Rates" beats={b3(0)} f={f} />
                                         </StageSlot>
-
-
 
 
                                         {/* 1: TitleCard LONG */}
@@ -171,8 +202,6 @@ export const KitSheet: React.FC<{layer?: LayerMode}> = ({layer = 'all'}) => {
                                                         f={f}
                                                 />
                                         </StageSlot>
-
-
 
 
                                         {/* 2: RateBoard SHORT */}
@@ -189,8 +218,6 @@ export const KitSheet: React.FC<{layer?: LayerMode}> = ({layer = 'all'}) => {
                                                         f={f}
                                                 />
                                         </StageSlot>
-
-
 
 
                                         {/* 3: RateBoard LONG */}
@@ -212,8 +239,6 @@ export const KitSheet: React.FC<{layer?: LayerMode}> = ({layer = 'all'}) => {
                                         </StageSlot>
 
 
-
-
                                         {/* 4: RateLadder SHORT */}
                                         <StageSlot from={s(4)} to={e(4)} f={f}>
                                                 <RateLadder
@@ -227,8 +252,6 @@ export const KitSheet: React.FC<{layer?: LayerMode}> = ({layer = 'all'}) => {
                                                         f={f}
                                                 />
                                         </StageSlot>
-
-
 
 
                                         {/* 5: RateLadder LONG (5-row ladder with 5-decimal rates) */}
@@ -248,8 +271,6 @@ export const KitSheet: React.FC<{layer?: LayerMode}> = ({layer = 'all'}) => {
                                         </StageSlot>
 
 
-
-
                                         {/* 6: FlowDiagram SHORT */}
                                         <StageSlot from={s(6)} to={e(6)} f={f}>
                                                 <FlowDiagram
@@ -262,8 +283,6 @@ export const KitSheet: React.FC<{layer?: LayerMode}> = ({layer = 'all'}) => {
                                                         f={f}
                                                 />
                                         </StageSlot>
-
-
 
 
                                         {/* 7: FlowDiagram LONG */}
@@ -283,8 +302,6 @@ export const KitSheet: React.FC<{layer?: LayerMode}> = ({layer = 'all'}) => {
                                         </StageSlot>
 
 
-
-
                                         {/* 8: DealTable SHORT */}
                                         <StageSlot from={s(8)} to={e(8)} f={f}>
                                                 <DealTable
@@ -298,8 +315,6 @@ export const KitSheet: React.FC<{layer?: LayerMode}> = ({layer = 'all'}) => {
                                                         f={f}
                                                 />
                                         </StageSlot>
-
-
 
 
                                         {/* 9: DealTable LONG (6-row deal table) */}
@@ -320,8 +335,6 @@ export const KitSheet: React.FC<{layer?: LayerMode}> = ({layer = 'all'}) => {
                                         </StageSlot>
 
 
-
-
                                         {/* 10: CalcStrip SHORT */}
                                         <StageSlot from={s(10)} to={e(10)} f={f}>
                                                 <CalcStrip
@@ -337,8 +350,6 @@ export const KitSheet: React.FC<{layer?: LayerMode}> = ({layer = 'all'}) => {
                                                         f={f}
                                                 />
                                         </StageSlot>
-
-
 
 
                                         {/* 11: CalcStrip LONG (12-digit result) */}
@@ -360,8 +371,6 @@ export const KitSheet: React.FC<{layer?: LayerMode}> = ({layer = 'all'}) => {
                                         </StageSlot>
 
 
-
-
                                         {/* 12: CaseCard SHORT */}
                                         <StageSlot from={s(12)} to={e(12)} f={f}>
                                                 <CaseCard
@@ -381,8 +390,6 @@ export const KitSheet: React.FC<{layer?: LayerMode}> = ({layer = 'all'}) => {
                                                         f={f}
                                                 />
                                         </StageSlot>
-
-
 
 
                                         {/* 13: CaseCard LONG (3-line case with INR / USD / dates) */}
@@ -424,8 +431,6 @@ export const KitSheet: React.FC<{layer?: LayerMode}> = ({layer = 'all'}) => {
                                         </StageSlot>
 
 
-
-
                                         {/* 14: CompareColumns SHORT */}
                                         <StageSlot from={s(14)} to={e(14)} f={f}>
                                                 <CompareColumns
@@ -456,8 +461,6 @@ export const KitSheet: React.FC<{layer?: LayerMode}> = ({layer = 'all'}) => {
                                                         f={f}
                                                 />
                                         </StageSlot>
-
-
 
 
                                         {/* 15: CompareColumns LONG (3 columns) */}
@@ -499,8 +502,6 @@ export const KitSheet: React.FC<{layer?: LayerMode}> = ({layer = 'all'}) => {
                                         </StageSlot>
 
 
-
-
                                         {/* 16: QuizCard SHORT (answer hidden until holdEnd = s(16) + 54) */}
                                         <StageSlot from={s(16)} to={e(16)} f={f}>
                                                 <QuizCard
@@ -512,8 +513,6 @@ export const KitSheet: React.FC<{layer?: LayerMode}> = ({layer = 'all'}) => {
                                                         f={f}
                                                 />
                                         </StageSlot>
-
-
 
 
                                         {/* 17: QuizCard LONG (4 options + holdEnd = s(17) + 54) */}
@@ -535,8 +534,6 @@ export const KitSheet: React.FC<{layer?: LayerMode}> = ({layer = 'all'}) => {
                                         </StageSlot>
 
 
-
-
                                         {/* 18: ChecklistCard SHORT */}
                                         <StageSlot from={s(18)} to={e(18)} f={f}>
                                                 <ChecklistCard
@@ -550,8 +547,6 @@ export const KitSheet: React.FC<{layer?: LayerMode}> = ({layer = 'all'}) => {
                                                         f={f}
                                                 />
                                         </StageSlot>
-
-
 
 
                                         {/* 19: ChecklistCard LONG */}
@@ -571,8 +566,6 @@ export const KitSheet: React.FC<{layer?: LayerMode}> = ({layer = 'all'}) => {
                                         </StageSlot>
 
 
-
-
                                         {/* 20: MindMap SHORT (slots hidden before revealAt) */}
                                         <StageSlot from={s(20)} to={e(20)} f={f}>
                                                 <MindMap
@@ -587,8 +580,6 @@ export const KitSheet: React.FC<{layer?: LayerMode}> = ({layer = 'all'}) => {
                                                         f={f}
                                                 />
                                         </StageSlot>
-
-
 
 
                                         {/* 21: MindMap LONG (all 4 filled) */}
@@ -607,8 +598,6 @@ export const KitSheet: React.FC<{layer?: LayerMode}> = ({layer = 'all'}) => {
                                         </StageSlot>
 
 
-
-
                                         {/* 22: BigNumber SHORT */}
                                         <StageSlot from={s(22)} to={e(22)} f={f}>
                                                 <BigNumber
@@ -622,8 +611,6 @@ export const KitSheet: React.FC<{layer?: LayerMode}> = ({layer = 'all'}) => {
                                         </StageSlot>
 
 
-
-
                                         {/* 23: BigNumber LONG (12-digit rupee total) */}
                                         <StageSlot from={s(23)} to={e(23)} f={f}>
                                                 <BigNumber
@@ -632,6 +619,189 @@ export const KitSheet: React.FC<{layer?: LayerMode}> = ({layer = 'all'}) => {
                                                         sublabel="25,000 x 84.9365 (Bill Selling on TT Selling)"
                                                         tone="gold"
                                                         beats={b3(23)}
+                                                        f={f}
+                                                />
+                                        </StageSlot>
+
+
+                                        {/* ================= MOTION REEL (8 x 6 s = 1440 f) ================= */}
+
+
+                                        {/* 24: Motion 1 — Live Teacher's Pen Marks */}
+                                        <StageSlot from={s(24)} to={e(24)} transition="build" f={f}>
+                                                <RateBoard
+                                                        title="TEACHER'S PEN LAYER · LIVE MARKS"
+                                                        subtitle="STROKE BY STROKE"
+                                                        rows={[
+                                                                {id: 'bs', label: 'Bill Selling', value: '85.63368', tone: 'sell', tag: 'OUT'},
+                                                                {id: 'tts', label: 'TT Selling', value: '85.50542', tone: 'sell', tag: 'OUT'},
+                                                                {id: 'mkt', label: 'Interbank Ask', value: '85.42000', tone: 'blue', tag: 'MKT'},
+                                                                {id: 'ttb', label: 'TT Buying', value: '85.35730', tone: 'buy', tag: 'IN'},
+                                                                {id: 'bb', label: 'Bill Buying', value: '85.27190', tone: 'buy', tag: 'IN'},
+                                                        ]}
+                                                        marks={[
+                                                                {at: s(24) + 14, target: 'row:bs', kind: 'circle', label: 'TOP'},
+                                                                {at: s(24) + 42, target: 'row:tts', kind: 'underline'},
+                                                                {at: s(24) + 70, target: 'row:mkt', kind: 'strike'},
+                                                                {at: s(24) + 98, target: 'row:ttb', kind: 'tick'},
+                                                                {at: s(24) + 126, target: 'row:bb', kind: 'box'},
+                                                                {at: s(24) + 150, target: 'row:bs', kind: 'bracket'},
+                                                        ]}
+                                                        beats={b3(24)}
+                                                        f={f}
+                                                />
+                                        </StageSlot>
+
+
+                                        {/* 25: Motion 2 — CounterScene */}
+                                        <StageSlot from={s(25)} to={e(25)} transition="build" f={f}>
+                                                <CounterScene
+                                                        title="COUNTER SCENE · LIVE WIRE OUT"
+                                                        who="Father"
+                                                        worldLabel="US UNIVERSITY"
+                                                        direction="out"
+                                                        amount="$18,000"
+                                                        rate="85.5054"
+                                                        mode="swift"
+                                                        travelAt={s(25) + 22}
+                                                        flipAt={s(25) + 78}
+                                                        marks={[{at: s(25) + 115, target: 'rate', kind: 'circle'}]}
+                                                        beats={b3(25)}
+                                                        f={f}
+                                                />
+                                        </StageSlot>
+
+
+                                        {/* 26: Motion 3 — TimelineScene */}
+                                        <StageSlot from={s(26)} to={e(26)} transition="build" f={f}>
+                                                <TimelineScene
+                                                        title="TIMELINE SCENE · UNPAID EXPORT BILL"
+                                                        itemLabel="$40,000 BILL"
+                                                        travelFrom={s(26) + 18}
+                                                        travelTo={s(26) + 115}
+                                                        stages={[
+                                                                {label: 'Today', sub: 'Bill Bought', tone: 'buy', at: s(26) + 10},
+                                                                {label: 'Due Date', sub: 'Buyer Unpaid', tone: 'gold', at: s(26) + 56},
+                                                                {label: 'Late · Day 30', sub: 'Crystallised', tone: 'sell', at: s(26) + 102},
+                                                        ]}
+                                                        verdict="UNDO PURCHASE -> TT SELLING"
+                                                        verdictAt={s(26) + 124}
+                                                        marks={[{at: s(26) + 132, target: 'stage:2', kind: 'circle'}]}
+                                                        beats={b3(26)}
+                                                        f={f}
+                                                />
+                                        </StageSlot>
+
+
+                                        {/* 27: Motion 4 — LadderBuild */}
+                                        <StageSlot from={s(27)} to={e(27)} transition="build" f={f}>
+                                                <LadderBuild
+                                                        title="LADDER BUILD · FIVE RUNGS GROW OUTWARD"
+                                                        bid="85.40"
+                                                        ask="85.42"
+                                                        rungs={[
+                                                                {id: 'bs', label: 'Bill Selling', margin: '+0.15% on TT', value: '85.63368', side: 'sell', at: s(27) + 92},
+                                                                {id: 'tts', label: 'TT Selling', margin: '+0.10% Ask', value: '85.50542', side: 'sell', at: s(27) + 34},
+                                                                {id: 'ttb', label: 'TT Buying', margin: '-0.05% Bid', value: '85.35730', side: 'buy', at: s(27) + 58},
+                                                                {id: 'bb', label: 'Bill Buying', margin: '-0.15% Bid', value: '85.27190', side: 'buy', at: s(27) + 118},
+                                                        ]}
+                                                        marks={[{at: s(27) + 138, target: 'rung:bs', kind: 'circle'}]}
+                                                        beats={b3(27)}
+                                                        f={f}
+                                                />
+                                        </StageSlot>
+
+
+                                        {/* 28: Motion 5 — MoneyFlow */}
+                                        <StageSlot from={s(28)} to={e(28)} transition="build" f={f}>
+                                                <MoneyFlow
+                                                        title="MONEY FLOW · GOODS, DOCS & PAYMENT"
+                                                        nodes={[
+                                                                {id: 'exp', label: 'Exporter', tone: 'buy'},
+                                                                {id: 'ib', label: 'Indian Bank', tone: 'blue'},
+                                                                {id: 'fb', label: 'Foreign Bank', tone: 'gold'},
+                                                                {id: 'imp', label: 'Importer', tone: 'sell'},
+                                                        ]}
+                                                        flows={[
+                                                                {fromIdx: 0, toIdx: 3, label: '1. Goods shipped', kind: 'goods', at: s(28) + 14},
+                                                                {fromIdx: 0, toIdx: 1, label: '2. Export docs', kind: 'docs', at: s(28) + 52},
+                                                                {fromIdx: 1, toIdx: 2, label: '3. Bill sent', kind: 'docs', at: s(28) + 88},
+                                                                {fromIdx: 2, toIdx: 1, label: '4. USD payment', kind: 'money', at: s(28) + 122},
+                                                        ]}
+                                                        beats={b3(28)}
+                                                        f={f}
+                                                />
+                                        </StageSlot>
+
+
+                                        {/* 29: Motion 6 — CalcPress */}
+                                        <StageSlot from={s(29)} to={e(29)} transition="build" f={f}>
+                                                <CalcPress
+                                                        title="CALC PRESS · IIBF BASIC CALCULATOR"
+                                                        steps={[
+                                                                {key: '84.64', display: '84.64', at: s(29) + 16, note: 'Ask'},
+                                                                {key: '×', display: '84.64', at: s(29) + 46, note: 'Multiply'},
+                                                                {key: '1.0015', display: '1.0015', at: s(29) + 74, note: '+0.15%'},
+                                                                {key: '=', display: '84.76696', at: s(29) + 108, note: 'TT Sell'},
+                                                        ]}
+                                                        footnote="Each key depresses on the spoken beat; LCD updates live"
+                                                        footnoteAt={s(29) + 120}
+                                                        marks={[{at: s(29) + 132, target: 'display', kind: 'circle'}]}
+                                                        beats={b3(29)}
+                                                        f={f}
+                                                />
+                                        </StageSlot>
+
+
+                                        {/* 30: Motion 7 — CarryOver + build transition */}
+                                        <StageSlot from={s(30)} to={e(30)} transition="build" f={f}>
+                                                <CalcPress
+                                                        title="CARRY OVER · TT SELLING FLIES INTO BILL SELLING"
+                                                        carry={{
+                                                                value: '85.50542',
+                                                                at: s(30) + 10,
+                                                                dur: 30,
+                                                                fromX: 280,
+                                                                fromY: 80,
+                                                                toX: 820,
+                                                                toY: 210,
+                                                                accent: STAGE_P.sell,
+                                                        }}
+                                                        steps={[
+                                                                {key: '85.50542', display: '85.50542', at: s(30) + 36, note: 'Carried TT Sell'},
+                                                                {key: '×', display: '85.50542', at: s(30) + 68},
+                                                                {key: '1.0015', display: '1.0015', at: s(30) + 96, note: '+0.15%'},
+                                                                {key: '=', display: '85.6337', at: s(30) + 128, note: 'Bill Sell'},
+                                                        ]}
+                                                        footnote="Number lifts off the previous card and lands on the keypad"
+                                                        footnoteAt={s(30) + 138}
+                                                        marks={[{at: s(30) + 145, target: 'display', kind: 'box'}]}
+                                                        beats={b3(30)}
+                                                        f={f}
+                                                />
+                                        </StageSlot>
+
+
+                                        {/* 31: Motion 8 — Zoom + Module B / C / D Accents */}
+                                        <StageSlot
+                                                from={s(31)}
+                                                to={e(31)}
+                                                transition="build"
+                                                zoom={{at: s(31) + 42, until: s(31) + 140, scale: 1.08, originY: 44}}
+                                                f={f}
+                                        >
+                                                <RateBoard
+                                                        title={`ZOOM + MODULE ${activeModule} ACCENT`}
+                                                        subtitle="B TEAL · C VIOLET · D CORAL"
+                                                        variant="spotlight"
+                                                        rows={[
+                                                                {id: 'm1', label: 'Module B · Risk Mgmt', value: 'TEAL #0EA5A4', tone: 'blue'},
+                                                                {id: 'm2', label: 'Module C · Treasury', value: 'VIOLET #7C3AED', tone: 'violet'},
+                                                                {id: 'm3', label: 'Module D · Balance Sheet', value: 'CORAL #EA580C', tone: 'sell'},
+                                                        ]}
+                                                        highlightId={activeModule === 'B' ? 'm1' : activeModule === 'C' ? 'm2' : 'm3'}
+                                                        marks={[{at: s(31) + 56, target: 'row:m2', kind: 'underline'}]}
+                                                        beats={b3(31)}
                                                         f={f}
                                                 />
                                         </StageSlot>
