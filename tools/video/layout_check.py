@@ -42,6 +42,12 @@ def load(layer):
     return im, (im[0].shape[1], im[0].shape[0])
 
 
+def inked(fr, thr):
+    """Ink = dark marks on a white layer, or anything 40+ levels off the page colour on a dark one (themes 5 / 7)."""
+    bg = int(np.bincount(fr.ravel(), minlength=256).argmax())
+    return (fr < thr) if bg > 200 else (np.abs(fr.astype(np.int16) - bg) > 40)
+
+
 def mmss(t):
     return f"{int(t // 60)}:{t % 60:04.1f}"
 
@@ -56,25 +62,25 @@ pad = max(2, W // 160)
 ink_frac, changes = [], []
 for i, s in enumerate(scene):
     t = i * step
-    sink = s < 120
+    sink = inked(s, 120)
     if notes:
-        sink = sink | (notes[i] < 150)  # what the eye sees above the caption: scene and handwritten notes together
+        sink = sink | inked(notes[i], 150)  # what the eye sees above the caption: scene and handwritten notes together
     ink_frac.append(sink[: int(H * 0.84)].mean())  # caption strip excluded
-    for name, layer in (("scene", s < 120), ("notes", notes[i] < 150 if notes else None)):
+    for name, layer in (("scene", inked(s, 120)), ("notes", inked(notes[i], 150) if notes else None)):
         if layer is None:
             continue
         edge = layer[:pad].sum() + layer[-pad:].sum() + layer[:, :pad].sum() + layer[:, -pad:].sum()
         if edge > 6:
             fails["clipped"].append((t, f"{name} ink at the frame edge ({edge} px)"))
     if cap is not None:
-        rows = np.where((cap[i] < 150).any(axis=1))[0]
+        rows = np.where(inked(cap[i], 150).any(axis=1))[0]
         if len(rows) and rows[-1] - rows[0] > H * 0.16:
             fails["caption"].append((t, f"caption {100 * (rows[-1] - rows[0]) / H:.0f}% of the height"))
     for name, frames in zoned.items():
         if not frames or i >= len(frames):
             continue
         lo, hi = (round(v * H / 1080) for v in BANDS[name])
-        ink = frames[i] < 150
+        ink = inked(frames[i], 150)
         tol = max(1, H // 270)  # one proxy pixel of anti-aliasing
         out = ink[: max(0, lo - tol)].sum() + ink[min(H, hi + tol):].sum()
         if out > 4:
@@ -82,7 +88,7 @@ for i, s in enumerate(scene):
             fails["zone"].append((t, f"{name} ink outside its band y {BANDS[name][0]}-{BANDS[name][1]} "
                                      f"(drawn y {rows[0] * 1080 // H}-{rows[-1] * 1080 // H})"))
     if i:
-        prev = (scene[i - 1] < 120) | ((notes[i - 1] < 150) if notes else False)
+        prev = inked(scene[i - 1], 120) | (inked(notes[i - 1], 150) if notes else False)
         changes.append((prev != sink).mean())
 
 ink_frac = np.array(ink_frac)
