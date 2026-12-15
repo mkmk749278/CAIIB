@@ -1,0 +1,150 @@
+<title>B13b Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>B13b voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/bfm/B/B13b/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Warm-up & Homework Check (0:00 – 1:15) + Opening & Branch Moment (1:15 – 2:30) + Chapter 1 · The Seven Stock Ratios & IBL Limit (2:30 – 6:00) + Chapter 2 · Structural Liquidity Statement, Tolerance Limits & Broad Norms (6:00 – 9:15) (N001–N034h)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N034h", "text": "Hello everyone, and welcome back. Today we open RBI's liquidity rulebook. Last time, I asked you to write down the three stress-test scenarios and their minimum horizons from memory. Bank-specific stress requires at least five business days, while general market and combined stress require at least one calendar month. Today we open RBI's rulebook: stock ratios, structural liquidity buckets, broad norms, currency rules, and supervisory reporting. Imagine month-end in your bank's ALM cell, with a Dubai branch holding U-S dollars and a large rupee deposit maturing next week. Which liquidity numbers does RBI want, in which currency, and by what deadline? Each currency sits in its own water tank, because U-S dollars in Dubai cannot automatically plug a rupee gap in stress. Watch this misconception: a high loans-to-deposits ratio means less liquidity, because loans are illiquid assets. Let's start with RBI's seven stock-approach ratios. Balance-sheet snapshots that measure structural liquidity at a point in time. Ratio one takes volatile liabilities minus temporary assets, divided by earning assets minus temporary assets; lower is safer. Ratio two divides core deposits by total assets; higher is safer because stable deposits anchor the book. For core deposits to total assets, the exam's answer for the industry average is fifty percent. That is a study-table average, not an RBI floor; each bank's Board sets its own tolerance, and higher is safer. For example, a bank with six hundred crore of core deposits on one thousand crore of total assets sits at sixty percent, comfortably above the benchmark, whereas four hundred and twenty crore gives forty-two percent and signals heavier reliance on volatile funding. This fifty percent figure has come up in past exams, including December twenty twenty-four. Ratio three adds loans, mandatory SLR, mandatory CRR, and fixed assets over total assets; lower is safer. Ratio four divides those same illiquid assets by core deposits; again, lower is safer. Ratios five and six put temporary assets over total assets and over volatile liabilities; higher is safer, though holding cash has an opportunity cost. Specifically, if temporary assets divided by volatile liabilities falls below one, liquid cover is flashing red. In exams, expect direction-flip traps that swap higher-is-safer with lower-is-safer, or pair temporary assets to volatile liabilities below one point zero against above one point zero to check whether you read the threshold correctly. Holding excess temporary assets boosts safety, yet sitting on too much low-yield cash drags down net interest margin. Ratio seven divides volatile liabilities by total assets; lower is safer. Let's test a one thousand crore bank with six hundred crore core deposits, two hundred and fifty crore volatile liabilities, and two hundred crore temporary assets. Core deposits to total assets is sixty percent, while temporary assets to volatile liabilities is zero point eight. Below one, flagging tighter cover. Alongside stock ratios, RBI caps domestic inter-bank liabilities at two hundred percent of Net Worth. Banks with CRAR of eleven point two five percent or higher may borrow up to three hundred percent of Net Worth. Collateralised TREPS borrowings and NABARD or SIDBI refinance are excluded from that inter-bank ceiling. Pause and check: should core deposits to total assets be higher or lower for better liquidity? Higher is safer, because core deposits rarely run during mild shocks. So stock ratios are snapshots of the past, and inter-bank borrowing faces strict net-worth caps. Commit before I speak: temporary assets divided by volatile liabilities is zero point seven five. Strong or strained? Strained, because anything below one point zero means liquid assets cannot fully cover volatile short-term liabilities. Now the structural liquidity statement. But first: which borrowings are left out of the inter-bank liability limit? Collateralised TREPS and refinance from NABARD or SIDBI. Now let's open the Structural Liquidity Statement, which banks must prepare internally every single day for rupee operations. Think of the Structural Liquidity Statement as a maturity ladder: a time-bucketed cash-flow table that lines up expected inflows against expected outflows in each bucket, computes the net bucket mismatch as inflows minus outflows, and adds them progressively to get the cumulative mismatch. The maturity ladder matters because it pinpoints the exact future window where cash outflows will outrun inflows, giving treasury time to arrange funding before a crunch hits. For example, if Day one has a negative mismatch of twenty crore and Days two to seven have a negative mismatch of thirty crore, the maturity ladder shows a cumulative negative mismatch of fifty crore by Day seven. Maturity ladder and cash-flow bucket problems have come up in past exams, including June twenty twenty-six and December twenty twenty-six. Items without fixed maturity sit by behavioural studies, and liquid assets count only after applicable haircuts. Where a bank has no behavioural study of its own, the RBI guidelines split Savings Bank deposits into ten percent volatile in the one to fourteen day bucket and ninety percent core in the over one to three year bucket. For Current deposits, the default split puts fifteen percent volatile in the one to fourteen day bucket and eighty-five percent core in the over one to three year bucket. Current accounts carry a higher volatile share because businesses churn working-capital balances daily; for example, on four hundred crore of current deposits, sixty crore sits in one to fourteen days and three hundred and forty crore sits in over one to three years. Watch the classic exam swap trap: options frequently interchange Savings Bank ten and ninety percent with Current fifteen and eighty-five percent, or shift core CASA into the three to five year bucket instead of over one to three years. RBI caps net cumulative negative mismatches in the first four buckets against cumulative cash outflows. The cumulative caps are five percent for next day and ten percent for two to seven days. They widen to fifteen percent for eight to fourteen days and twenty percent for fifteen to thirty days. Beyond the first four short-term buckets, the full eleven-bucket RBI structural liquidity ladder continues through thirty-one days to two months, over two to three months, over three to six months, over six months to one year, over one to three years, over three to five years, and over five years. Early buckets are sliced tightly in days because liquidity stress drains cash within the first month, while beyond thirty days each bank sets its own Board-approved internal mismatch limits. These cumulative negative mismatch limits across time buckets have come up in past exams, including July twenty twenty-four. Expect option-less typed questions on the eight to fourteen day or fifteen to thirty day cap, plus numerical traps that show the standalone bucket percentage alongside the cumulative percentage or tempt you to divide by inflows instead of cumulative outflows. Suppose cumulative fourteen-day outflows are two thousand crore and cumulative inflows are one thousand six hundred and sixty crore. The cumulative negative gap is three hundred and forty crore, which equals seventeen percent of outflows. Breaching the fifteen percent cap by two percentage points. Now let us solve a full multi-bucket cash-flow branch case in today's exam style, where you derive every intermediate figure step by step. Your treasury desk reports rupee cash flows in crore across the first three buckets: Day one has inflows of four hundred and eighty and outflows of five hundred; Days two to seven have inflows of eight hundred and forty and outflows of one thousand; Days eight to fourteen have inflows of seven hundred and fifty and outflows of nine hundred. Step one: find the standalone mismatch for each bucket by subtracting outflows from inflows. On your basic calculator, enter four hundred and eighty, press minus, enter five hundred, press equals; repeat for the other two buckets. Day one mismatch is minus twenty crore; Days two to seven mismatch is minus one hundred and sixty crore; Days eight to fourteen mismatch is minus one hundred and fifty crore. Step two: check Day one against its five percent cap. Enter twenty, press divide, enter five hundred, press multiply, enter one hundred, press equals. Four percent, which is safely within the five percent Day one cap. Step three: derive the cumulative seven-day mismatch and cumulative seven-day outflows. Enter twenty, press plus, enter one hundred and sixty, press equals for the cumulative gap; then enter five hundred, press plus, enter one thousand, press equals for cumulative outflows. Cumulative seven-day negative mismatch is one hundred and eighty crore on cumulative outflows of one thousand five hundred crore."}]}, {"file": "part_2.mp3", "section": "Chapter 2 · Structural Liquidity Statement, Tolerance Limits & Broad Norms (6:00 – 9:15) + Chapter 3 · Currencies, Overseas Operations & Foreign Banks (9:15 – 11:45) + Chapter 4 · MIS, Five SLS Parts, Due Dates & Controls (11:45 – 14:15) + Practice, Map Recap & Homework (14:15 – 15:45) (N034i–N076)", "turns": [{"speaker": "Teacher", "first": "N034i", "last": "N076", "text": "Step four: compute the cumulative seven-day mismatch percentage and test the two to seven day cap. Enter one hundred and eighty, press divide, enter one thousand five hundred, press multiply, enter one hundred, press equals. Twelve percent, which breaches the ten percent tolerance limit by two percentage points and requires ALCO action. Step five: roll forward to fourteen days by adding the third bucket. Enter one hundred and eighty, press plus, enter one hundred and fifty, press equals for cumulative mismatch, and one thousand five hundred, press plus, enter nine hundred, press equals for cumulative outflows; then divide three hundred and thirty by two thousand four hundred and multiply by one hundred. Cumulative fourteen-day mismatch is three hundred and thirty crore on two thousand four hundred crore of cumulative outflows, which equals thirteen point seven five percent, safely inside the fifteen percent cap even though the standalone eight to fourteen day bucket looked high at sixteen point six seven percent. RBI's broad norms avoid voluntary exposures beyond ten years and require long-term resources above seventy percent of long-term assets. Together, long and medium-term resources must cover at least eighty percent of long and medium-term assets. Pause and check: does the fifteen percent limit apply to the eight-to-fourteen-day bucket alone, or cumulatively from day one? Write this down: the tolerance limit always applies to the net cumulative negative mismatch, not a single isolated bucket. So: five, ten, fifteen and twenty percent on cumulative outflows, backed by the broad norms. Check cumulative math: Day one gap is minus four percent, Days two to seven is minus eight. What is cumulative? Minus twelve percent cumulatively, breaching the ten percent two-to-seven-day tolerance limit. Now currencies and overseas offices. But first: under the broad norms, what minimum share of long-term assets must long-term resources cover? At least seventy percent. Across borders, controls apply separately to every currency forming ten percent or more of a bank's consolidated overseas balance sheet. Inter-currency netting of maturity gaps is forbidden, because currency swap markets can seize up during a crisis. Banks choose centralised or decentralised currency funding depending on local transfer barriers and market depth. Indian banks' overseas branches and subsidiaries follow host or home rules, whichever is more stringent. Overseas branches may lean on Head Office only in extreme stress, whereas overseas subsidiaries must remain self-reliant. Foreign bank branches operating in India must likewise stay self-reliant and build parent transfer lags into their contingency plans. Pause and check: can a bank net a U-S dollar maturity deficit against a rupee surplus? No. Inter-currency netting is strictly disallowed. So track major currencies separately, with no netting, and apply whichever rule is stricter, host or home. Now the reports RBI wants. But first: must overseas subsidiaries of Indian banks be self-reliant for liquidity? Yes. Overseas subsidiaries must be self-reliant. Returning to our ALM officer's month-end desk, RBI collects the Structural Liquidity Statement in five distinct parts. Parts A-one domestic currency, A-two foreign currency, and A-three combined Indian operations are filed fortnightly within seven days. Part B for overseas branch operations is monthly within fifteen days, and Part C consolidated is quarterly within twenty-one days. The reporting frequency of these five Structural Liquidity Statement parts has come up in past exams, including December twenty twenty-three. Examiners often frame this as an incorrect-statement or EXCEPT question claiming Part B overseas operations are filed fortnightly instead of monthly. Under supervisory return rules, Friday-linked dates shift to the preceding working day on holidays, while independent review audits MIS accuracy. That answers our ALM officer's filing panic cleanly. And keeps RBI penalties off the desk. Every day's structural liquidity output feeds into management information reports for ALCO and the Board, highlighting limit utilisation and funding trends. Meanwhile, an independent internal review checks data integrity, validates behavioural studies, and escalates any policy breaches without delay. Before we look at traps, remember how quickly a two percent breach in the fourteen-day bucket can trigger ALCO corrective action. Watch two exam traps side by side: high loans-to-assets means lower liquidity, whereas high core-deposits-to-assets means higher liquidity. Also remember limits test cumulative gaps, and Part B overseas operations are filed monthly, not fortnightly. Remember that a currency becomes significant once it reaches ten percent of the consolidated overseas balance sheet. Also remember that when placing liquid securities into early time buckets, you must apply RBI haircuts first. Core portions of savings and current accounts sit in longer buckets because customers rarely withdraw all CASA at once. Centralised treasury pooling works only when cross-border currency transfers remain unrestricted under host law. Check back with me: what is the cumulative negative mismatch cap for eight to fourteen days? Fifteen percent of cumulative cash outflows. Pause and commit: can a foreign bank's Indian branch rely solely on its overseas parent without local self-reliance? No. Foreign bank branches in India must remain self-reliant and model parent transfer lags in their contingency plans. Pause and check from chapter four: within how many days must Part A-one be filed? Within seven days from the fifteenth or last day of the month. Next check: if a Friday reference date falls on a holiday, which working day applies? The preceding working day. Question one: which ratio should be higher for better liquidity. Illiquid assets to total assets, or core deposits to total assets? Now a past-exam round of seven, with fresh numbers and mixed formats. Question one: a bank has total assets of eight hundred crore and core deposits of three hundred and sixty crore; what is its core deposits to total assets ratio, and how does it sit against the fifty percent industry average? Forty-five percent, which is below the fifty percent industry average, so its stable funding base is weaker. Question two, no options: a bank holds two hundred and seventy crore of temporary assets against three hundred crore of volatile liabilities; compute the ratio and state whether liquidity cover is strong or strained. Zero point nine zero, which is strained because any reading below one point zero means liquid assets cannot fully cover volatile short-term liabilities. Question three: which of the following statements is not correct regarding the reporting frequency of the Structural Liquidity Statement? A, Part A-one domestic Indian operations are filed fortnightly; B, Part A-two foreign currency Indian operations are filed fortnightly; C, Part B overseas branch operations are filed fortnightly; D, Part A-three combined Indian operations are filed fortnightly. C is not correct, because Part B for overseas branch operations is submitted monthly within fifteen days, not fortnightly. Question four: consider three statements. Statement one: under RBI default rules, ten percent of Savings Bank deposits sit in the one to fourteen day bucket as volatile. Statement two: eighty-five percent of Current deposits sit in the over one to three year bucket as core. Statement three: a U-S dollar maturity deficit may be netted against a rupee surplus in combined Indian operations. Which statements are correct? Only statements one and two are correct; statement three is false because inter-currency netting of maturity gaps is strictly forbidden. Question five, no options: a bank's Day one outflows are four hundred crore with a negative mismatch of sixteen crore, and Days two to seven outflows are six hundred crore with a negative mismatch of ninety-four crore; type the cumulative seven-day negative mismatch percentage and state whether it breaches RBI's limit. Eleven percent, breaching the ten percent two to seven day cap by one percentage point, because cumulative negative mismatch of one hundred and ten crore divided by cumulative outflows of one thousand crore equals eleven percent. Question six, branch case: a bank has Net Worth of five hundred crore and CRAR of twelve percent, with one thousand two hundred crore in domestic inter-bank borrowings plus two hundred crore in collateralised TREPS borrowings; is it within RBI's inter-bank liability cap? Yes: with CRAR at or above eleven point two five percent, the ceiling is three hundred percent of Net Worth or one thousand five hundred crore, and TREPS is excluded, leaving one thousand two hundred crore safely inside the cap. Question seven: under RBI structural liquidity guidelines, what is the maximum cumulative negative mismatch allowed in the fifteen to thirty day bucket, and which time bucket immediately follows fifteen to thirty days on the maturity ladder? Twenty percent of cumulative cash outflows, and the next time bucket is thirty-one days to two months. On our Module B map, we've added stock ratios, structural liquidity limits, broad norms, currency rules, and the five reporting parts. Next class, we tackle Basel Three's thirty-day survival test: the Liquidity Coverage Ratio and April twenty twenty-six run-off changes. Your homework: write the four cumulative mismatch limits and the periodicity of all five SLS parts from memory. Keep those ratios sharp. Grab a cup of tea, and we'll take on the thirty-day survival test next class."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>
