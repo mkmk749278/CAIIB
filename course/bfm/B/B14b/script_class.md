@@ -1,7 +1,7 @@
 # B14b · NSFR and the liquidity monitoring tools — Class Script
 Rule cut-off: 31 December 2026 (May/June 2027 exam).
-Target length: ~13–14 minutes (~1,221 spoken words).
-Zero spoken lesson codes; all linees <= 25 words; full cue sheet [S/N/G/B/H | visual | F#].
+* Status: LOCKED 2026-12-15 after Gemini past-question pass (pqB4, other session) and full content review `_batches/review_pastqB4.md`, review_pastqB4 fixes (H1: NDB funding < 1 y = 50 % ASF at any maturity, para 224(3); interdependent-assets line dropped; boundary block after the check; round repeats replaced). No length target.
+full cue sheet [S/N/G/B/H | visual | F#].
 |---|
 
 
@@ -9,7 +9,7 @@ Zero spoken lesson codes; all linees <= 25 words; full cue sheet [S/N/G/B/H | vi
 
 ## Warm-up & Homework Check (0:00 – 1:15)
 
-N001 · Good to see you, everyone. This is our last liquidity class, and the last class of Module B.
+N001 · Hello, everyone, and well done for getting here. This is our last liquidity class, and the last class of Module B.
 > [S | Title card: "NSFR & Liquidity Monitoring Tools" + Rule Cut-off 31 Dec 2026 | —]
 
 
@@ -83,22 +83,22 @@ N015 · Unsecured corporate funding under one year, operational deposits, sovere
 N016 · Short-term funding under six months from financial institutions or RBI receives zero percent ASF. It is treated as unstable.
 > [S | ASF 0% Tier: Financial Institutions / RBI <6m + Net Derivative Liabilities | F5]
 
-N016a · Note an important boundary: borrowings from financial institutions, including refinance institutions like NABARD, SIDBI, or NHB, receive fifty percent ASF when residual maturity is six months to under one year, zero percent under six months, and one hundred percent at one year or more.
-> 1 N: "FI borrowings: < 6 m 0 % · 6–12 m 50 % · ≥ 1 y 100 %"
-
-N016b · The fifty percent ASF weight on six-to-twelve-month borrowings from financial institutions like NABARD has come up in past exams, including December twenty twenty-four.
-> 1 C: badge "Asked: Dec 2024"
-
-N016c · Examiners plant an eight-month NABARD or inter-bank loan to see if you wrongly apply the under-six-month zero percent rule; always check the residual maturity first.
-> 1 C: trap card "8-month NABARD loan = 50 %, not 0 %"
-
-
 N017 · Pause and check: a bank places a nine-month wholesale deposit with you. Is its ASF factor zero or fifty percent?
 > [H | Pause 3s — Check Q: "What ASF factor applies to a 9-month deposit from another bank?" | F5]
 
 
 N018 · Fifty percent, because its residual maturity sits between six months and one year.
 > [N | Reveal: 50% (since maturity is 6 months to < 1 year) | F5]
+
+
+N016a · Note the boundary for borrowings: from banks and other financial institutions, and from R-B-I, zero percent under six months, fifty percent from six months to under one year, one hundred percent at one year or more. But refinance from the national development banks, NABARD, SIDBI, NHB, EXIM Bank and NaBFID, gets fifty percent for any maturity under one year.
+> 1 N: "Banks / FIs / RBI: < 6 m 0 % · 6–12 m 50 % · ≥ 1 y 100 % · NDBs (NABARD, SIDBI, NHB, EXIM, NaBFID) < 1 y: 50 %" [F5a]
+
+N016b · The fifty percent weight on an eight-month NABARD refinance has come up in past exams, including December twenty twenty-four.
+> 1 C: badge "Asked: Dec 2024"
+
+N016c · Examiners plant an eight-month inter-bank loan to test the six-month line, and a NABARD refinance to see whether you remember it is fifty percent either way.
+> 1 C: trap card "NABARD < 1 y = 50 % (any months) · inter-bank < 6 m = 0 %"
 
 
 N019 · So the N-S-F-R took effect on the first of October, twenty twenty-one, with A-S-F weights stepping down from one hundred to ninety-five, ninety, fifty and zero percent.
@@ -144,7 +144,7 @@ N025 · Level two-B and loans under one year take fifty percent; qualifying low-
 > [S | RSF 50% & 65%: Level 2B / non-HQLA <1yr = 50%; Mortgages/Loans >=1yr RW<=35% = 65% | F7]
 
 
-N026 · Higher-risk-weight performing loans, gold, and CCP margins take eighty-five percent, while NPAs, fixed assets, and encumbered assets take one hundred percent.
+N026 · Higher-risk-weight performing loans, gold, and margins posted to a central counterparty, C-C-P, take eighty-five percent, while NPAs, fixed assets, and encumbered assets take one hundred percent.
 > [S | RSF 85% & 100%: Performing >=1yr RW>35% / CCP margin / Gold = 85%; NPAs / Fixed Assets = 100% | F7]
 
 N026a · Also put all loans granted to other financial institutions with residual maturity of one year or more, such as an eighteen-month inter-bank or NBFC term loan, in the one hundred percent RSF bucket because long-term financial-sector lending is treated as illiquid structural exposure.
@@ -157,7 +157,7 @@ N026c · Do not confuse a one-year-plus loan to a financial institution at one h
 > 1 C: trap card "FI loan ≥ 1 y 100 % · corporate loan ≥ 1 y 85 %"
 
 
-N027 · Do not ignore off-balance-sheet items: credit and liquidity facilities carry five percent RSF, while trade-finance guarantees carry three percent.
+N027 · Do not ignore off-balance-sheet items: credit and liquidity facilities carry five percent R-S-F, while guarantees and letters of credit, trade or not, carry three percent.
 > [S | OBS RSF Card: Credit/Liquidity facilities = 5%; Trade-finance LCs/Guarantees = 3% | F8]
 
 
@@ -180,12 +180,12 @@ N032 · Required Stable Funding totals ten crore plus three hundred and ninety c
 > [N | RSF Total = 0 + 10 + 390 + 200 + 10 = ₹610 cr -> NSFR = 825 ÷ 610 = 135.25% | F6–F8]
 
 
-N033 · Pause and check: which off-balance-sheet item carries three percent RSF. A committed credit line or a trade-finance letter of credit?
-> [H | Pause 3s — Check Q: "Which off-balance-sheet item carries 3% RSF: a credit line or a trade-finance LC?" | F8]
+N033 · Pause and check: five percent R-S-F. Does that belong to a committed credit line, or a bank guarantee?
+> 1 S: check "5 % RSF: credit line or guarantee?" · H: 3 s
 
 
-N034 · The trade-finance letter of credit carries three percent, whereas credit lines carry five percent.
-> [N | Reveal: Trade-finance LC (3% vs 5% credit line) | F8]
+N034 · The committed credit line. Guarantees and letters of credit carry three percent.
+> 1 N: "Credit line 5 % · guarantees / LCs 3 %" [F8]
 
 
 N035 · So illiquid assets like N-P-As need one hundred percent R-S-F, while trade-finance letters of credit need just three percent.
@@ -246,7 +246,7 @@ N038 · Beyond LCR and NSFR, RBI prescribes five liquidity monitoring tools to s
 > [S | 5 Monitoring Tools Overview Card | F9]
 
 
-N039 · Tool one is Contractual Maturity Mismatch via SLS; tool two is Concentration of Funding above one percent of liabilities in BLR-two.
+N039 · Tool one is Contractual Maturity Mismatch via S-L-S; tool two is Concentration of Funding above one percent of liabilities, reported in Basel Three Liquidity Return two, B-L-R two.
 > [S | Tool 1 & 2: Contractual Maturity Mismatch (SLS) & Funding Concentration (BLR-2) | F9]
 
 
@@ -310,10 +310,6 @@ N050 · BLR-six, filed monthly within fifteen days.
 > [N | Reveal: BLR-6 (Monthly, 15 days) | F11]
 
 
-N051 · Note one rare exception: purely pass-through interdependent assets and liabilities with matching maturity and distinct counterparties can receive zero percent ASF and RSF.
-> [S | Interdependent Assets & Liabilities Note | F13]
-
-
 N052 · Watch three exam traps side by side: first, SLS uses a ten percent overseas balance-sheet threshold, whereas BLR-four uses five percent of total liabilities.
 > [N | Side-by-side Trap Card 1: 10% (SLS) vs 5% (BLR-4) Currency Threshold | F10]
 
@@ -334,7 +330,7 @@ N056 · Under BLR-three, available unencumbered assets are reported by currency 
 > [S | Unencumbered Assets Valuation | F9]
 
 
-N057 · Market-related monitoring in BLR-five tracks equity prices, credit-default swap spreads, and interbank funding rates as early stress signals.
+N057 · Market-related monitoring in BLR-five tracks the bank's own share price, the rates on its long-term bonds and certificates of deposit, and any breach of liquidity rules.
 > [S | Market-Related Early Warning | F9]
 
 
@@ -381,16 +377,16 @@ N062f · Total CRR, covering both mandatory and excess balances.
 ## Practice, Module B Wrap-up & Homework (14:45 – 16:30)
 
 
-N068a · Before we close Module B, the past-exam round: seven questions. Question one: which statements about NSFR are incorrect? Statement one: NSFR promotes a stable funding profile over a one-year horizon. Statement two: NSFR is calculated as a percentage of Net Demand and Time Liabilities. Statement three: NSFR encourages banks to increase reliance on short-term wholesale funding.
+N068a · Before we close Module B, the past-exam round: seven questions. Question one: which statements about N-S-F-R are correct? One: it measures stable funding over a one-year horizon. Two: it was implemented in India from one April twenty twenty-one. Three: its minimum is one hundred percent.
 > 1 C: title card "Past-exam round · Q1: which are incorrect?" · H: 5 s
 
-N068b · Statements two and three are incorrect, because NSFR divides ASF by RSF and is designed to reduce, not increase, over-reliance on short-term wholesale funding.
-> 1 N: "2 and 3"
+N068b · One and three. It took effect on one October twenty twenty-one.
+> 1 N: "1 and 3 · 1 Oct 2021"
 
 N068c · Question two: a bank borrows two hundred and forty crore from NHB with a residual maturity of seven months. What ASF factor applies, and how much ASF does it contribute?
 > 1 S: "Q2: NHB 240, 7 months" · H: 4 s
 
-N068d · Fifty percent ASF, contributing one hundred and twenty crore, because financial-institution borrowings with six to twelve months residual maturity receive a fifty percent weight.
+N068d · Fifty percent ASF, contributing one hundred and twenty crore, because funding from a national development bank like NHB under one year always gets fifty percent.
 > 1 N: "50 % → 120 cr"
 
 N068e · Question three: which asset does NOT attract a one hundred percent RSF factor: a non-performing loan, bank premises, a fifteen-month loan to another bank, or a two-year performing corporate loan at one hundred percent risk weight?
@@ -405,11 +401,11 @@ N068g · Question four, no-options numerical: a bank reports Available Stable Fu
 N068h · One hundred and fifteen point zero zero percent, compliant; type nine hundred and twenty divide eight hundred multiply one hundred to get one hundred and fifteen percent, meeting the one hundred percent minimum.
 > 1 N: "115.00 % ✓"
 
-N068i · Question five: which statement about Required Stable Funding is incorrect? A: RSF reflects both liquidity characteristics and residual maturity of assets. B: Off-balance-sheet commitments can carry RSF weights. C: RSF is determined solely by regulatory capital without considering asset liquidity or maturity.
-> 1 S: "Q5: RSF, which is incorrect?" · H: 4 s
+N068i · Question five: which R-S-F factor applies to gold the bank holds, and which to a performing two-year retail loan at seventy-five percent risk weight?
+> 1 S: "Q5: gold? 2-yr retail loan, 75 % RW?" · H: 4 s
 
-N068j · Statement C is incorrect, because RSF depends on the liquidity characteristics and residual maturity of assets and off-balance-sheet exposures, not capital alone.
-> 1 N: "C"
+N068j · Eighty-five percent for both.
+> 1 N: "85 % · 85 %"
 
 N068k · Question six, mini-case: a branch holds six hundred crore of stable retail deposits, one hundred and forty crore of ten-month corporate funding, and seven hundred crore of Required Stable Funding. Compute its NSFR to two decimal places.
 > 1 S: "Q6: stable 600 · corporate 10 m 140 · RSF 700" · H: 5 s
@@ -417,11 +413,11 @@ N068k · Question six, mini-case: a branch holds six hundred crore of stable ret
 N068l · Ninety-one point four three percent, non-compliant; six hundred multiply ninety-five percent is five hundred and seventy, one hundred and forty multiply fifty percent is seventy, total ASF is six hundred and forty crore, and six hundred and forty divide seven hundred multiply one hundred equals ninety-one point four three percent.
 > 1 N: "640 ÷ 700 = 91.43 % ✗"
 
-N068m · Question seven: which statement is NOT true about Basel Three liquidity returns and NSFR? A: BLR-seven is filed quarterly within twenty-one days. B: BLR-four defines a significant currency at five percent of total liabilities. C: NSFR took effect in India on the first of January, twenty eighteen and applies zero percent RSF only to excess CRR.
+N068m · Question seven: which statement is NOT true? A: BLR-seven is quarterly. B: BLR-six, intraday liquidity, is monthly. C: BLR-three, available unencumbered assets, is monthly.
 > 1 S: "Q7: NOT true?" · H: 4 s
 
-N068n · Statement C is not true, because NSFR took effect in India on the first of October, twenty twenty-one and assigns zero percent RSF to total CRR, covering both mandatory and excess balances.
-> 1 N: "C · India 1 Oct 2021 · 0 % on all CRR"
+N068n · C. BLR-three is quarterly.
+> 1 N: "C · BLR-3 quarterly"
 
 
 N069 · Congratulations. Every branch of Module B is now complete, from risk types and capital stacks to liquidity ratios and returns.

@@ -1,7 +1,7 @@
 # B13 · Liquidity risk 1: drivers, principles, governance, flow approach, stress tests & CFP — Class Script
 Rule cut-off: 31 December 2026 (May/June 2027 exam).
-Target length: ~13.5–14.5 minutes (~1,288 spoken words).
-Zero spoken lesson codes; all linees <= 25 words; full cue sheet [S/N/G/B/H | visual | F#].
+* Status: LOCKED 2026-12-15 after Gemini past-question pass (pqB4, other session) and full content review `_batches/review_pastqB4.md`, review_pastqB4 fixes (call-risk check; case moved before the round; round repeats replaced; repo vs card-rate basis example). No length target.
+full cue sheet [S/N/G/B/H | visual | F#].
 |---|
 
 
@@ -9,7 +9,7 @@ Zero spoken lesson codes; all linees <= 25 words; full cue sheet [S/N/G/B/H | vi
 
 ## Warm-up & Homework Check (0:00 – 1:15)
 
-N001 · Hello again, everyone. Today, a risk that can sink a perfectly profitable bank before lunch: liquidity risk.
+N001 · Good afternoon, everyone. Today, a risk that can sink a perfectly profitable bank before lunch: liquidity risk.
 > [S | Title card: "Liquidity Risk: Part 1" + Rule Cut-off 31 Dec 2026 | —]
 
 
@@ -21,8 +21,8 @@ N003 · Internal fraud like rogue trading, external fraud like forged cheques, e
 > [S | Reveal 7 pairs: Internal fraud, External fraud, Employment practices, Clients/products, Physical damage, System failure, Execution/delivery | —]
 
 
-N004 · Liquidity risk appears in six out of seven exam cycles, so mastering this cluster gives you a strong foundation for exam day.
-> [B | Mind-map B branch 9: "Liquidity: Managing" highlighted; badge "B-LIQ: seen 6/7 cycles" | —]
+N004 · Liquidity risk has come up in six of the last eight papers, so this cluster pays.
+> 1 B: mind-map branch "Liquidity: Managing" highlighted; badge "seen 6/8 cycles"
 
 ## Opening & Branch Moment (1:15 – 2:30)
 
@@ -136,8 +136,8 @@ N021b · Stress in raising cash or meeting outflows is liquidity risk, while ear
 N021c · Meanwhile, a trading-book price loss is market risk, a borrower defaulting on repayment is credit risk, and an internal system failure is operational risk.
 > 1 N: "Price loss = market · default = credit · system failure = operational"
 
-N021d · Watch the distractor trap: if a case mentions a benchmark mismatch like MCLR loans funded by repo-linked deposits, tag basis risk under interest rate risk, not liquidity risk.
-> 1 C: trap card "MCLR loans vs repo deposits → basis risk, not liquidity"
+N021d · Watch the distractor trap: if a case mentions loans linked to the repo rate funded by deposits priced off the bank's own card rate, two different benchmarks, tag basis risk under interest rate risk, not liquidity risk.
+> 1 C: trap card "two benchmarks (repo-linked loans vs card-rate deposits) → basis risk, not liquidity"
 
 
 N022 · Pause and check: a corporate misses a scheduled loan repayment due today. Is that funding, time, or call risk?
@@ -152,11 +152,11 @@ N024 · So solvency is net worth, liquidity is cash today, and late repayments c
 > [B | Takeaway banner: "Solvency is net worth; liquidity is cash today; time risk = late inflows" | F1–F2]
 
 
-N024a · Commit to your answer before I speak: a corporate misses today's EMI. Is that funding risk or time risk?
-> [H | Ch1 Misconception Test (3s): "If a borrower delays an EMI, is that funding risk or time risk?" | F2]
+N024a · Commit before I speak: a customer suddenly invokes a bank guarantee South Bank issued for him. Which form of liquidity risk is that?
+> 1 S: check "guarantee invoked → which form?" · H: 3 s
 
-N024b · It is time risk, because expected loan inflows stopped, whereas funding risk hits from deposit withdrawals.
-> [N | Break Misconception: Time risk (asset inflow delayed), not funding risk | F2]
+N024b · Call risk, because a contingent liability has turned into a payment the bank must make today.
+> 1 N: "Call risk: contingent → payment today"
 
 
 ## Chapter 2 · BCBS Sound Principles & Four Governance Tiers (5:45 – 9:00)
@@ -288,6 +288,120 @@ N049 · In a bank-specific crisis, inflows drop to seven hundred and twenty cror
 N050 · In a general market crisis, inflows fall to six hundred and eighty crore and outflows hit nine hundred and sixty crore, leaving a two hundred and eighty crore funding gap.
 > [N | Step 3: General market crisis numbers | F10]
 
+N051 · That is definitely not the kind of gap you fix by guessing on Monday morning.
+> [N | Light remark on crisis planning | F10]
+
+
+N052 · To prevent such gaps, banks diversify borrowing across instruments, counterparties, and geographies rather than relying on one desk.
+> [S | Market access card: Instrument, Provider, Geography diversification | F9]
+
+
+N053 · Over-reliance on a single bulk depositor or short-term market can freeze your funding overnight during market stress.
+> [S | Concentration risk warning: Never depend on one bulk lender | F9]
+
+
+N054 · Pause and check: can you count an undrawn inter-bank line with a Material Adverse Change clause as guaranteed crisis cash?
+> [H | Pause 3s — Check Q: "What if an undrawn credit line has a Material Adverse Change clause?" | F11]
+
+
+N055 · No. Lenders invoke that clause and pull the line right when you need it most.
+> [N | Reveal: No—lenders revoke it during stress | F11]
+
+
+N056 · So the flow approach maps future gaps across three scenarios, and conditional credit lines vanish in stress.
+> [B | Takeaway banner: "Flow = NFR + Market Access + CFP; MAC credit lines vanish in stress" | F9–F11]
+
+## Chapter 4 · Stress Testing & Contingency Funding Plan (12:30 – 15:00)
+
+N057 · Now stress tests and the contingency plan. But first: what are the three scenarios used in flow projections?
+> [H | Recall Q from Ch3: "Name the three scenarios in the flow approach" | F10]
+
+
+N058 · Going-concern, bank-specific crisis, and general market crisis.
+> [N | Reveal: Going-concern, Bank-specific crisis, General market crisis | F10]
+
+
+N059 · R-B-I expects extreme but plausible stress tests in three scenarios, each with a minimum stress period.
+> [S | Stress Test Horizons card: Bank-specific >=5 biz days; Market & Combined >=1 month | F12]
+
+
+N060 · Institution-specific stress must cover at least five business days, while market-wide and combined stress must cover at least one calendar month.
+> [S | Horizon breakdown: 5 business days vs 1 calendar month | F12]
+
+
+N061 · If stress tests uncover vulnerabilities, management reports them to the Board with an action plan and informs RBI's Department of Supervision immediately.
+> [S | Escalation card: Report vulnerabilities to Board + DoS, RBI immediately | F13]
+
+
+N062 · Behind those stress tests sits the Contingency Funding Plan. Your bank's liquidity fire drill.
+> [S | Fire-drill card: CFP 5 elements | F14]
+
+
+N063 · It lists emergency funding amounts, escalation triggers, asset liquidation lead times, a named crisis team with alternates, and external communication rules.
+> [S | Checklist: Emergency sources, triggers, lead times, crisis team + alternates, comms | F14]
+
+
+N064 · A Contingency Funding Plan is tested regularly for operational readiness and reviewed by the Board at least annually.
+> [S | Cycle badge: Tested regularly; reviewed by Board annually | F14]
+
+
+N065 · Watch three classic exam traps side by side. First, solvency does not guarantee liquidity.
+> [N | Side-by-side Trap Card 1: Liquidity vs Solvency | F1]
+
+
+N066 · Second, do not mix up the three operational forms. Funding, time, and call risk. With Basel's funding versus market liquidity split.
+> [N | Side-by-side Trap Card 2: Funding/Time/Call vs Funding/Market Liquidity | F2–F3]
+
+
+N067 · Third, five business days applies only to bank-specific stress, whereas market and combined stress require at least one calendar month.
+> 1 N: trap card 3 "5 business days (bank-specific) vs 1 calendar month (market, combined)" [F12]
+
+N067a · Check back with me: what is the minimum horizon for a bank-specific stress test?
+> [H | Question-back (3s): "What is the minimum horizon for a bank-specific stress test?" | F12]
+
+N067b · At least five business days.
+> [N | Answer: Five business days | F12]
+
+
+N067c · Next check: what minimum survival horizon applies to a general market crisis stress test?
+> [H | Ch4 End Pause Q2 (3s): "What is the minimum horizon for a general market crisis stress test?" | F12]
+
+N067d · At least one calendar month.
+> [N | Answer: At least one calendar month | F12]
+
+
+N067e · Pause and check from chapter four: how often must the Board review the Contingency Funding Plan?
+> [H | Ch4 End Pause Q1 (3s): "How often must the Board review the Contingency Funding Plan?" | F14]
+
+N067f · At least annually, alongside regular operational drills.
+> [N | Answer: At least annually | F14]
+
+
+## Practice, Map Recap & Homework (15:00 – 16:30)
+
+N068 · Notice how every piece connects: governance sets the minimum survival horizon, while behavioural ladders and diversified funding keep you inside it.
+> [S | Strategy & Concentration Recap | F8–F9]
+
+
+N069 · Remember also that banks must price liquidity risk directly into every loan and deposit product, not treat cash buffers as free.
+> [S | Liquidity Cost Pricing | F6]
+
+
+N072 · Two quick ones. One: expected seven-day inflows are six hundred and fifty crore and outflows are nine hundred and ten crore. What is the net funding requirement?
+> [H | Practice Q1 (pause 3s): "Inflows ₹650 crore, outflows ₹910 crore over 7 days. Find Net Funding Requirement." | F10]
+
+
+N073 · Outflows minus inflows equals a two hundred and sixty crore funding deficit.
+> [N | Answer Q1: ₹260 crore deficit | F10]
+
+
+N074 · Two: besides the Board, who must be informed immediately when stress tests reveal vulnerabilities?
+> [H | Practice Q2 (pause 3s): "Who must be informed immediately when stress tests reveal material vulnerabilities?" | F13]
+
+
+N075 · The Department of Supervision, Reserve Bank of India.
+> [N | Answer Q2: Department of Supervision, RBI | F13]
+
 N050a · Let us work a multi-step branch case study where you derive each figure yourself, just as recent exams require.
 > 1 C: title card "Case: funding gap + stressed ladder"
 
@@ -325,145 +439,23 @@ N050l · Yes, with an eight point five crore rupee cushion, because only the one
 > 1 N: "160 − 151.5 = 8.5 cushion · MAC line doesn't count"
 
 
-N051 · That is definitely not the kind of gap you fix by guessing on Monday morning.
-> [N | Light remark on crisis planning | F10]
-
-
-N052 · To prevent such gaps, banks diversify borrowing across instruments, counterparties, and geographies rather than relying on one desk.
-> [S | Market access card: Instrument, Provider, Geography diversification | F9]
-
-
-N053 · Over-reliance on a single bulk depositor or short-term market can freeze your funding overnight during market stress.
-> [S | Concentration risk warning: Never depend on one bulk lender | F9]
-
-
-N054 · Pause and check: can you count an undrawn inter-bank line with a Material Adverse Change clause as guaranteed crisis cash?
-> [H | Pause 3s — Check Q: "What if an undrawn credit line has a Material Adverse Change clause?" | F11]
-
-
-N055 · No. Lenders invoke that clause and pull the line right when you need it most.
-> [N | Reveal: No—lenders revoke it during stress | F11]
-
-
-N056 · So the flow approach maps future gaps across three scenarios, and conditional credit lines vanish in stress.
-> [B | Takeaway banner: "Flow = NFR + Market Access + CFP; MAC credit lines vanish in stress" | F9–F11]
-
-## Chapter 4 · Stress Testing & Contingency Funding Plan (12:30 – 15:00)
-
-N057 · Now stress tests and the contingency plan. But first: what are the three scenarios used in flow projections?
-> [H | Recall Q from Ch3: "Name the three scenarios in the flow approach" | F10]
-
-
-N058 · Going-concern, bank-specific crisis, and general market crisis.
-> [N | Reveal: Going-concern, Bank-specific crisis, General market crisis | F10]
-
-
-N059 · RBI requires extreme-but-plausible stress tests across three scenarios with strict minimum survival horizons.
-> [S | Stress Test Horizons card: Bank-specific >=5 biz days; Market & Combined >=1 month | F12]
-
-
-N060 · Institution-specific stress must cover at least five business days, while market-wide and combined stress must cover at least one calendar month.
-> [S | Horizon breakdown: 5 business days vs 1 calendar month | F12]
-
-
-N061 · If stress tests uncover vulnerabilities, management reports them to the Board with an action plan and informs RBI's Department of Supervision immediately.
-> [S | Escalation card: Report vulnerabilities to Board + DoS, RBI immediately | F13]
-
-
-N062 · Behind those stress tests sits the Contingency Funding Plan. Your bank's liquidity fire drill.
-> [S | Fire-drill card: CFP 5 elements | F14]
-
-
-N063 · It lists emergency funding amounts, escalation triggers, asset liquidation lead times, a named crisis team with alternates, and external communication rules.
-> [S | Checklist: Emergency sources, triggers, lead times, crisis team + alternates, comms | F14]
-
-
-N064 · A Contingency Funding Plan is tested regularly for operational readiness and reviewed by the Board at least annually.
-> [S | Cycle badge: Tested regularly; reviewed by Board annually | F14]
-
-
-N065 · Watch three classic exam traps side by side. First, solvency does not guarantee liquidity.
-> [N | Side-by-side Trap Card 1: Liquidity vs Solvency | F1]
-
-
-N066 · Second, do not mix up the three operational forms. Funding, time, and call risk. With Basel's funding versus market liquidity split.
-> [N | Side-by-side Trap Card 2: Funding/Time/Call vs Funding/Market Liquidity | F2–F3]
-
-
-N067 · Third, five business days applies only to bank-specific stress, whereas market and combined stress require at least one calendar month.
-> [N | Side-by-side Trap Card 3: MAC Credit Lines & Stress Horizons | F11–F12]
-
-N067a · Check back with me: what is the minimum horizon for a bank-specific stress test?
-> [H | Question-back (3s): "What is the minimum horizon for a bank-specific stress test?" | F12]
-
-N067b · At least five business days.
-> [N | Answer: Five business days | F12]
-
-
-N067c · Next check: what minimum survival horizon applies to a general market crisis stress test?
-> [H | Ch4 End Pause Q2 (3s): "What is the minimum horizon for a general market crisis stress test?" | F12]
-
-N067d · At least one calendar month.
-> [N | Answer: At least one calendar month | F12]
-
-
-N067e · Pause and check from chapter four: how often must the Board review the Contingency Funding Plan?
-> [H | Ch4 End Pause Q1 (3s): "How often must the Board review the Contingency Funding Plan?" | F14]
-
-N067f · At least annually, alongside regular operational drills.
-> [N | Answer: At least annually | F14]
-
-
-## Practice, Map Recap & Homework (15:00 – 16:30)
-
-N068 · Notice how every piece connects: governance sets the minimum survival horizon, while behavioural ladders and diversified funding keep you inside it.
-> [S | Strategy & Concentration Recap | F8–F9]
-
-
-N069 · Remember also that banks must price liquidity risk directly into every loan and deposit product, not treat cash buffers as free.
-> [S | Liquidity Cost Pricing | F6]
-
-
-N070 · Question one, no options: what is the minimum survival horizon RBI prescribes for a combined stress test?
-> [H | Practice Q1 (no options, pause 3s): "Minimum horizon for combined stress test under RBI ALM Directions?" | F12]
-
-
-N071 · At least one calendar month.
-> [N | Answer Q1: One calendar month | F12]
-
-
-N072 · Question two: expected seven-day inflows are six hundred and fifty crore and outflows are nine hundred and ten crore. What is the net funding requirement?
-> [H | Practice Q2 (pause 3s): "Inflows ₹650 crore, outflows ₹910 crore over 7 days. Find Net Funding Requirement." | F10]
-
-
-N073 · Outflows minus inflows equals a two hundred and sixty crore funding deficit.
-> [N | Answer Q2: ₹260 crore deficit | F10]
-
-
-N074 · Question three: besides the Board, who must be informed immediately when stress tests reveal vulnerabilities?
-> [H | Practice Q3 (pause 3s): "Who must be informed immediately when stress tests reveal material vulnerabilities?" | F13]
-
-
-N075 · The Department of Supervision, Reserve Bank of India.
-> [N | Answer Q3: Department of Supervision, RBI | F13]
-
-N075a · Now for a seven-question exam-style round. Question one, statement check: Statement one, liquidity risk tolerance must be explicitly approved by the Board of Directors; Statement two, it may be expressed as a minimum survival horizon; Statement three, the ALM Support Group approves the liquidity policy annually. Which statements are correct?
+N075a · Now for a seven-question exam-style round. Question one, statement check: Statement one: the A-L-M Support Group heads A-L-C-O. Statement two: A-L-C-O implements the Board-approved liquidity strategy. Statement three: behavioural assumptions are checked at least once in six months. Which are correct?
 > 1 C: title card "Exam round · Q1: tolerance statements" · H: 6 s
 
-N075b · Statements one and two only, because the Board approves and reviews the liquidity policy annually while the ALM Support Group compiles data and builds maturity ladders.
-> 1 N: "1 and 2 only"
+N075b · Two and three. A-L-C-O is headed by the C-E-O, the C-M-D or an Executive Director, not the support group.
+> 1 N: "2 and 3 only"
 
-N075c · Question two, NOT check: which of the following is NOT call risk. An invoked performance guarantee, an unexpected drawdown on a committed credit line, a missed profitable deal from cash shortage, or a performing term loan turning non-performing and delaying inflows?
-> 1 S: "Q2: NOT call risk?" · H: 6 s
+N075c · Question two: which of these is funding risk: a corporate's E-M-I arrives late, a bulk depositor refuses to renew a maturing deposit, or a letter of credit is invoked?
+> 1 S: "Q2: which is funding risk?" · H: 5 s
 
-N075d · The performing term loan turning non-performing, because delayed expected loan inflows create time risk whereas the other three are call risk.
-> 1 N: "Loan turning NPA → time risk"
+N075d · The bulk depositor not renewing. The late E-M-I is time risk, and the invoked L-C is call risk.
+> 1 N: "Depositor not renewing → funding risk"
 
-N075e · Question three, scenario: a bank borrows overnight in the call money market to buy fifteen-year government securities, and next morning bond market depth vanishes so the securities cannot be sold near fair value. Which specific liquidity risk has struck?
-> 1 S: "Q3: call money → 15-yr bonds → no depth" · H: 5 s
+N075e · Question three: a bank cannot meet a large R-T-G-S payment at two in the afternoon, although it will be flush by evening. Which Basel type of liquidity risk?
+> 1 S: "Q3: RTGS at 2 pm, flush by evening" · H: 5 s
 
-N075f · Market liquidity risk, because vanishing market depth prevents liquidating the bond holding near market price without fire-sale losses.
-> 1 N: "Market liquidity risk"
+N075f · Intraday liquidity risk.
+> 1 N: "Intraday liquidity risk"
 
 N075g · Question four, no options: a bank funds a six-year corporate loan of six hundred lakh rupees with a two-year fixed deposit of six hundred lakh rupees, and only forty percent of loan principal is scheduled for repayment by Year two. What is the funding shortfall in lakh rupees at deposit maturity?
 > 1 S: "Q4: 600 lakh loan · 2-yr FD · 40 % back" · H: 6 s
@@ -477,17 +469,17 @@ N075i · Question five, no options: on a fourteen-day ladder, normal inflows are
 N075j · Eighty-one crore rupees, because five hundred minus fifteen percent gives four hundred and twenty-five crore inflows, four hundred and sixty plus ten percent gives five hundred and six crore outflows, and five hundred and six minus four hundred and twenty-five equals an eighty-one crore deficit.
 > 1 N: "506 − 425 = 81 cr"
 
-N075k · Question six, risk-report case: a quarterly report flags sudden retail deposit runs straining counter cash, plus a benchmark mismatch where loans reprice on MCLR while deposits reprice on repo. Which two risks are flagged?
-> 1 S: "Q6: deposit runs + MCLR vs repo" · H: 5 s
+N075k · Question six, risk-report case: a quarterly report flags sudden retail deposit runs straining counter cash, plus loans linked to the repo rate funded by deposits priced off the bank's own card rate. Which two risks are flagged?
+> 1 S: "Q6: deposit runs + two benchmarks" · H: 5 s
 
-N075l · Funding liquidity risk for the deposit runs and basis risk, a form of interest rate risk, for the benchmark mismatch.
+N075l · Funding liquidity risk for the deposit runs, and basis risk, a form of interest rate risk, for the two benchmarks.
 > 1 N: "Funding liquidity risk + basis risk"
 
-N075m · Question seven, NOT check: which statement is NOT true under RBI liquidity rules. Institution-specific stress covers at least five business days, combined stress covers at least one calendar month, an undrawn inter-bank line with a Material Adverse Change clause counts as guaranteed crisis cash, or stress vulnerabilities go immediately to RBI's Department of Supervision?
-> 1 S: "Q7: NOT true?" · H: 6 s
+N075m · Question seven: a bank's Board sets a minimum survival horizon. What does that horizon measure?
+> 1 S: "Q7: survival horizon measures?" · H: 5 s
 
-N075n · Counting the Material Adverse Change line as guaranteed crisis cash is false, because lenders invoke that clause and pull the line during stress.
-> 1 N: "MAC line as sure cash ✗"
+N075n · The number of days the bank can meet its obligations without fresh unsecured market funding.
+> 1 N: "days without fresh unsecured funding"
 
 
 N076 · On our Module B map, branch nine is now complete: liquidity forms, drivers, principles, governance, flow ladders, stress tests, and contingency plans.

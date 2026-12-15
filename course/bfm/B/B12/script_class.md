@@ -1,5 +1,5 @@
 # B12 · "Operational risk: seven doors, eight shelves, three lines" · CLASS EDITION (script c1, with cue sheet)
-* Status: c1, 2026-12-02. Standard style (course/spec/lesson_spec.md): one question per idea, one pause check per chapter, at most one light line per chapter, plain words; 12–15 min.
+* Status: LOCKED 2026-12-15 after Gemini past-question pass (pqB4, other session) and full content review `_batches/review_pastqB4.md`, review_pastqB4 fixes (wire transfer → payment and settlement; RCSA square-root formula dropped (no RBI/Basel source); B07b content recalled, not re-taught; round repeats replaced; past-exam mentions within 4). No length target.
 * Plan: course/bfm/B/plans_B.md §B12 (covers B6.1–B6.5; v3 additions (1)–(11); sums already in B07b).
 * Facts: B6.1-B6.5_B12.md only; rows cited as [F1] in the cue sheet.
 * Greeting / goodbye (unique in course): "Hello everyone, and welcome in. An ATM network goes down, a cheque is forged, and a server room floods—three different headaches, one risk type." / "That's operational risk—from cause and event to resilience. Take a good break, and I'll see you in the next class."
@@ -17,12 +17,12 @@ N002 · First, let's check last class's homework: the small table comparing cred
 > 1 S: homework check table "CDS (unfunded, credit only) · TRS (unfunded, credit + market) · CLN (funded, double risk) · CSO (spread option)"
 
 
-N003 · CDS moves credit risk alone; TRS moves credit plus market risk; CLN is funded with double risk; a spread option hedges widening spreads.
+N003 · C-D-S and T-R-S are unfunded; C-D-S moves credit risk alone, T-R-S moves credit plus market risk; a C-L-N is funded, so the investor carries two credit risks; a spread option pays when spreads widen.
 > 1 G: checkmark across all four rows ✓
 
 
-N004 · Operational risk came up in four of the last seven papers, especially the event types, the business lines and the capital approaches.
-> 1 S: phone "silent" icon + exam weight badge "Seen 4/7"
+N004 · Operational risk has come up in seven of the last eight papers, mostly the event types, the business lines and their betas.
+> 1 S: exam weight badge "Seen 7/8"
 
 
 N005 · Picture Monday morning at head office. One branch reports a forged cheque; another reports an ATM network outage; a data centre floods.
@@ -68,8 +68,8 @@ N012 · Now picture seven doors for Basel's seven event types: internal fraud, e
 N013 · Doors four to seven: clients, products and business practices; physical asset damage; system failures; and execution, delivery, and process management.
 > 1 S: seven doors 4–7 "Clients/products · Physical assets · System failures · Execution/delivery" [F5]
 
-N013a · Under Execution, Delivery, and Process Management, a classic branch and treasury example is an execution error: a dealer instructed to buy one hundred US dollars from a customer mistakenly enters a sell order in the system.
-> 1 S: "Told BUY USD 100 → keyed SELL"
+N013a · Under Execution, Delivery, and Process Management, a classic branch example is a payment sent twice: the clerk keys the same customer transfer a second time by mistake.
+> 1 S: "One payment keyed twice"
 
 N013b · Because the mistake happens during trade entry and order execution, the error category is execution error, not external fraud or market risk.
 > 1 N: "Execution error (EDPM), not fraud, not market risk"
@@ -78,7 +78,7 @@ N013c · This treasury buy-versus-sell execution error has come up in past exams
 > 1 C: badge "Asked: Jun 2026"
 
 
-N014 · Next, picture eight shelves for Basel's eight business lines and their beta weights.
+N014 · Now recall the eight shelves from our capital class, Basel's eight business lines and their betas, because the exam asks the betas again here.
 > 1 S: eight shelves with beta tags (18%, 15%, 12%) [F6]
 
 
@@ -110,11 +110,11 @@ N018 · Let's map one case quickly. A data-entry clerk types an extra zero on a 
 > 1 S: mapping drill card "Case: Clerk extra zero on corporate wire"
 
 
-N019 · Cause is people and process; effect is regulatory penalty or restitution; event type is execution and delivery; business line is commercial banking.
-> 1 N: "Cause: People/Process → Effect: Penalty → Event: Execution → Line: Commercial banking ✓"
+N019 · Cause is people and process; effect is regulatory penalty or restitution; event type is execution, delivery and process management; business line is payment and settlement, because a funds transfer sits on that shelf.
+> 1 N: "Cause: People/Process → Effect: Penalty → Event: Execution → Line: Payment & settlement (18 %) ✓"
 
 
-N020 · Three questions on the definition. One. Is legal risk inside operational risk, or outside?
+N020 · Two questions on the definition. One. Is legal risk inside operational risk, or outside?
 > 1 S: card "Q1: Legal risk inside or outside?" · H: 3 s
 
 
@@ -139,7 +139,7 @@ N025 · In March twenty-twenty-one, Basel revised its Principles for Sound Manag
 > 1 S: principle comparison card "BCBS (Mar 2021): 12 Principles" [F8]
 
 
-N026 · RBI's Guidance Note on Operational Risk Management and Operational Resilience, updated October twenty twenty-six, sets seventeen principles across three pillars.
+N026 · R-B-I's Guidance Note on Operational Risk Management and Operational Resilience sets seventeen principles across three pillars.
 > 1 N: "RBI Guidance Note (updated Oct 2026): 17 Principles · 3 Pillars" [F8]
 
 
@@ -176,6 +176,7 @@ N031 · Line two is the independent Operational Risk Management Department, or O
 
 
 N032 · Line three is internal audit. Does internal audit manage operational risk? It's a common belief, and it's wrong. Audit gives independent assurance and never runs the risk.
+> 1 N: "Line 3: Internal audit (independent assurance only)" [F9]
 
 
 N033 · Questions on the set-up. One. How many principles are in R-B-I's updated guidance note on operational risk and resilience?
@@ -206,18 +207,6 @@ N038 · Tool one is business process mapping: charting every step of a workflow 
 N039 · Tool two is Risk and Control Self-Assessment, or RCSA, often paired with scorecards. Teams score inherent risk, control strength, and residual risk.
 > 1 N: "RCSA + Scorecards: Inherent risk − Controls = Residual risk" [F11]
 
-N039a · Some exam questions and RCSA scorecards quantify estimated residual operational risk as the square root of Probability times Impact times open bracket one minus Control Effectiveness close bracket.
-> 1 S: "Residual risk = √(P × I × (1 − control))"
-
-N039b · For example, if Probability is five, Financial Impact is eight, and Internal Control Effectiveness is fifty-five percent, first find one minus point five five equals point four five.
-> 1 S: "P 5 · I 8 · control 55 % → 1 − 0.55 = 0.45"
-
-N039c · Next multiply five times eight times point four five to get eighteen, and take the square root of eighteen to get four point two four.
-> 1 S: "5 × 8 × 0.45 = 18 → √18 = 4.24"
-
-N039d · Watch the formula trap: always subtract control effectiveness from one before multiplying, because stronger controls reduce residual risk rather than raise it.
-> 1 C: trap card "Subtract control from 1 first"
-
 
 N040 · Tool three is operational risk event and loss data, including near misses and outsourced agent losses.
 > 1 S: loss database icon "Internal losses + Near misses + External data" [F12]
@@ -235,7 +224,8 @@ N043 · Notice the difference: RCSA is a periodic self-check of controls, while 
 > 1 B: compare "RCSA (periodic self-check) vs KRIs (live warning dials)"
 
 
-N044 · [lightly] Think of RCSA as your annual health checkup, and KRIs as your smartwatch heart-rate alert.
+N044 · Think of R-C-S-A as your annual health checkup, and K-R-Is as your smartwatch heart-rate alert.
+> 1 N: light line: "RCSA = annual checkup · KRI = smartwatch alert"
 
 
 N045 · Tool five is scenario analysis, where experts stress-test rare, severe tail events and benchmark them against internal and external loss data.
@@ -275,20 +265,14 @@ N053 · It replaces BIA using a Business Indicator across twelve, fifteen, and e
 > 1 N: "Buckets: 12% (≤₹8,000 cr) · 15% · 18% (>₹2.4L cr) × ILM" [F16]
 
 
-N054 · For Basel knowledge, remember TSA uses eight business-line betas, and AMA uses internal models with four inputs including external data and scenarios.
+N054 · For Basel knowledge, recall The Standardised Approach, T-S-A, with eight business-line betas, and the Advanced Measurement Approach, A-M-A, with internal models on four inputs.
 > 1 S: historical Basel card "Basel II: TSA (8 betas) & AMA (4 inputs; not live in India)" [F17]
 
-N054a · Under TSA, you multiply each business line's gross income by its beta of twelve, fifteen, or eighteen percent, sum across all eight lines for each year, and average over three years.
-> 1 N: "TSA: GI × beta per line → sum → 3-year average"
-
-N054b · Watch the negative-year difference: BIA drops a negative gross-income year from both numerator and denominator, whereas TSA replaces a negative total annual capital charge with zero in the numerator while keeping three in the denominator.
+N054a · And recall the one T-S-A rule that differs from B-I-A: a negative year's total counts as zero, but you still divide by three.
 > 1 C: trap card "BIA: drop negative year (÷ fewer) · TSA: negative year = 0, still ÷ 3"
 
-N054c · Operational risk capital approaches and business-line beta sums on gross income have come up in past exams in December twenty twenty-three and June twenty twenty-six.
-> 1 C: badge "Asked: Dec 2023 · Jun 2026"
 
-
-N055 · Beware this exam trap: Basel's AMA allowed up to twenty per cent capital relief for insurance, but that is not an Indian BIA rule.
+N055 · Recall the trap from the capital class: Basel's A-M-A let insurance cut the charge by up to twenty per cent, but that is not an Indian B-I-A rule.
 > 1 B: highlight "20% insurance cap = Basel AMA rule ONLY (not India BIA)" [F18]
 
 
@@ -309,12 +293,6 @@ N057b · Watch the trap: do not label an improper BCP as strategic risk or liqui
 N058 · Recovery Time Objective sets how fast systems return; Recovery Point Objective sets maximum acceptable data loss.
 > 1 N: "RTO (recovery time) · RPO (max data loss)" [F19]
 
-N058a · Check back with me: which business line holds project finance, and at what beta?
-> [H | Question-back: "Which business line holds project finance and at what beta?" | F7]
-
-N058b · Commercial banking at fifteen percent.
-> [N | Answer: Commercial banking at 15% | F7]
-
 
 N058c · Pause and check: what is the insurance recognition cap under Basel's Advanced Measurement Approach?
 > [H | Ch4 End Pause Q1 (3s): "What is the Basel AMA insurance recognition cap?" | F18]
@@ -328,13 +306,6 @@ N058e · Next question: what does Recovery Time Objective measure in business co
 
 N058f · The maximum acceptable downtime before critical operations must resume.
 > [N | Answer: Maximum acceptable downtime to restore critical operations | F19]
-
-
-N058g · Pause and commit: does Internal Audit manage day-to-day operational risk controls?
-> [H | Misconception Check (3s): "Does Internal Audit manage Line 1 operational controls?" | F9]
-
-N058h · No. Business units own daily controls in Line one, while Internal Audit provides independent Line three assurance.
-> [N | Break Misconception: No—Line 1 business units own risk; Audit is Line 3 assurance | F9]
 
 
 N058i · Final check: what does Recovery Point Objective measure during a disaster recovery test?
@@ -353,17 +324,12 @@ N059 · Two trap cards. Trap one: Project finance. Many put it in corporate fina
 N060 · Trap two: "Which capital approach is active in India at thirty-one December twenty twenty-six?" BIA is active; Basel Three SA comes one April twenty twenty-seven.
 > 1 S: Trap Card 2 "Active Dec 2026: BIA (15%) · Coming Apr 2027: Basel III SA" [F15][F16]
 
-N060a · Now let's solve a four-step bank case in today's exam style, where you derive intermediate figures first.
-> 1 C: title card "Case: four steps, op-risk capital"
+N060a · Now a two-step bank case in today's exam style, where you derive the intermediate figure first.
+> 1 C: title card "Case: two steps, op-risk capital"
 
-N060b · A regional bank reports Gross Income of two hundred and forty crore in Year one, negative thirty crore in Year two, and three hundred crore in Year three.
+N060b · Godavari Bank reports Gross Income of two hundred and forty crore in Year one, negative thirty crore in Year two, and three hundred crore in Year three.
 > 1 S: "GI: Y1 240 · Y2 −30 · Y3 300"
 
-N060c · Year three's three hundred crore Gross Income comes from three lines: Commercial Banking one hundred and sixty crore, Trading and Sales eighty crore, and Retail Banking sixty crore.
-> 1 S: "Y3: Commercial 160 · Trading 80 · Retail 60"
-
-N060d · Separately, a branch scores a payment outage at Probability eight, Impact nine, and Control Effectiveness fifty percent.
-> 1 S: "Outage: P 8 · I 9 · control 50 %"
 
 N060e · Step one: find the BIA operational risk capital charge. Remember to exclude the negative Year two from both sum and count.
 > 1 S: "Step 1: BIA charge (drop Y2)" · H: 5 s
@@ -376,18 +342,6 @@ N060g · Step two: convert that forty point five crore capital charge to Operati
 
 N060h · Key in forty point five times twelve point five equals five hundred and six point two five crore. Twelve point five, never a hundred over nine.
 > 1 N: "40.5 × 12.5 = 506.25 cr"
-
-N060i · Step three: find Year three's TSA capital charge across the three lines using fifteen percent for Commercial Banking, eighteen percent for Trading and Sales, and twelve percent for Retail Banking.
-> 1 S: "Step 3: TSA, Y3 · 15 / 18 / 12 %" · H: 5 s
-
-N060j · Key in one hundred and sixty times fifteen percent equals twenty-four, eighty times eighteen percent equals fourteen point four, and sixty times twelve percent equals seven point two; twenty-four plus fourteen point four plus seven point two equals forty-five point six crore.
-> 1 N: "24 + 14.4 + 7.2 = 45.6 cr"
-
-N060k · Step four: compute the branch's RCSA residual risk score using the square root of Probability times Impact times open bracket one minus Control close bracket.
-> 1 S: "Step 4: RCSA score" · H: 5 s
-
-N060l · Key in one minus point five zero equals point five zero, then eight times nine times point five zero equals thirty-six, then press square root to get six.
-> 1 N: "8 × 9 × 0.5 = 36 → √36 = 6"
 
 
 N061 · Pause now for three quick practice questions. One: a bank's core banking system crashes for six hours. Which Basel event type is this?
@@ -405,7 +359,7 @@ N063 · Key Risk Indicators, or KRIs. Three: which operational risk capital appr
 N064 · The Basic Indicator Approach, BIA.
 > 1 N: "Q3: Basic Indicator Approach (BIA) ✓"
 
-N064a · Now let's run a seven-question past-exam round. Question one: a forex dealer instructed to sell two lakh fifty thousand euros mistakenly enters a buy order in the system; name the error type and Basel event category.
+N064a · Now let's run a six-question past-exam round. Question one: a forex dealer instructed to sell two lakh fifty thousand euros mistakenly enters a buy order in the system; name the error type and Basel event category.
 > 1 C: title card "Past-exam round · Q1: sell keyed as buy" · H: 4 s
 
 N064b · Execution error under Execution, Delivery, and Process Management, because reversing a trade direction is an internal order-execution failure.
@@ -417,11 +371,11 @@ N064c · Question two: which statements are correct? One: technology risk and cy
 N064d · Statements one and three only, because Basel explicitly excludes strategic and reputational risk from operational risk.
 > 1 N: "1 and 3 only"
 
-N064e · Question three: under RBI's Guidance Note on Operational Risk Management and Operational Resilience, operational disruptions arise from all of the following EXCEPT cyber attacks, third-party vendor failure, natural disasters, or routine poor customer service.
-> 1 S: "Q3: disruption EXCEPT…" · H: 4 s
+N064e · Question three: in R-B-I's three lines of defence, which line owns the day-to-day controls?
+> 1 S: "Q3: who owns daily controls?" · H: 4 s
 
-N064f · Routine poor customer service, because operational resilience addresses severe disruption events rather than everyday service-quality complaints.
-> 1 N: "Routine poor service"
+N064f · The first line: the business units themselves. Risk management is the second line, internal audit the third.
+> 1 N: "Line 1: business units"
 
 N064g · Question four, typed answer with no options: under Basel's Standardised Approach for Operational Risk, what is the difference in percentage points between the beta for Corporate Finance and the beta for Retail Brokerage?
 > 1 S: "Q4: Corporate Finance beta − Retail Brokerage beta" · H: 4 s
@@ -429,23 +383,18 @@ N064g · Question four, typed answer with no options: under Basel's Standardised
 N064h · Six percentage points, because Corporate Finance carries an eighteen percent beta and Retail Brokerage carries a twelve percent beta.
 > 1 N: "18 − 12 = 6 points"
 
-N064i · Question five: a bank earns fee income from Escrow Services and Proprietary Market Making; which two Level one business lines and beta weights apply?
-> 1 S: "Q5: escrow fees + market making" · H: 5 s
+N064i · Question five: a bank earns fees as paying agent on a corporate bond issue and from underwriting a public issue. Which two business lines and betas?
+> 1 S: "Q5: paying agent + underwriting" · H: 5 s
 
-N064j · Agency Services at fifteen percent for Escrow Services, and Trading and Sales at eighteen percent for Market Making.
-> 1 N: "Agency 15 % · Trading & Sales 18 %"
+N064j · Agency services at fifteen per cent for the paying agent, corporate finance at eighteen per cent for underwriting.
+> 1 N: "Agency 15 % · Corporate finance 18 %"
 
-N064k · Question six, typed answer with no options: a branch scores a cash process at Probability four, Impact nine, and Control Effectiveness seventy-five percent; find the estimated operational risk level using the RCSA square-root formula.
-> 1 S: "Q6: P 4 · I 9 · control 75 %" · H: 5 s
 
-N064l · Three, because one minus point seven five equals point two five, four times nine times point two five equals nine, and the square root of nine is three.
-> 1 N: "4 × 9 × 0.25 = 9 → √9 = 3"
+N064m · Question six: which approach must Indian banks use for operational risk capital from the first of April twenty twenty-seven?
+> 1 S: "Q6: approach from 1 Apr 2027?" · H: 4 s
 
-N064m · Question seven: under RBI's Guidance Note on Operational Risk Management and Operational Resilience, which entities are covered? One: commercial and cooperative banks. Two: All India Financial Institutions. Three: NBFCs including Housing Finance Companies.
-> 1 S: "Q7: who is covered?" · H: 4 s
-
-N064n · All three, because RBI's Guidance Note applies across all these Regulated Entities.
-> 1 N: "All three"
+N064n · The new Basel Three standardised approach, built on the business indicator.
+> 1 N: "Basel III SA (business indicator)"
 
 ## Map Recap & Close
 

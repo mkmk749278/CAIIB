@@ -58,11 +58,11 @@ order, so they stand; change A07's lines if it is ever re-voiced.
 | B10 | "Pull up a chair, everyone. Today we leave the dealing room and step to the credit desk." | "That's credit risk measured, from the boardroom down to the score. Enjoy your evening, and we'll open the loan files next class." |
 | B11 | "Welcome back, everyone. Last class we measured credit risk; today we step into the file room to control it." | "That's credit risk controlled, from one loan file to the whole book. Take a breather, and I'll see you in the next class." |
 | B11b | "Evening, everyone. Last time we controlled loans; today we pass risk on." | "That's credit risk passed on, and the pieces that stay behind. Rest up, and we'll meet operational risk next class." |
-| B12 (draft) | "Hello everyone, and welcome in. An ATM outage, forged cheque, and flooded server room all trigger one risk type." | "That's operational risk—from cause and event to resilience. Take a good break, and I'll see you in the next class." |
-| B13 (draft) | "Good afternoon, everyone, and welcome to today's liquidity risk session." | "Keep revising your maturity ladders cleanly, and I will see you in the next session. Take care." |
-| B13b (draft) | "Hello everyone, and welcome back to RBI's liquidity rulebook." | "Stay sharp on those ratios, and I will meet you in the next class. Goodbye." |
-| B14 (draft) | "Welcome back, everyone, to Basel Three's thirty-day liquidity shield." | "Keep checking those inflow caps before dividing, and I will see you in the final liquidity session. Farewell." |
-| B14b (draft) | "Good day, everyone, and welcome to our final liquidity session." | "Take pride in finishing Module B thoroughly, and I will see you in the revision session. All the best." |
+| B12 | "Hello everyone, and welcome in. An A-T-M outage, a forged cheque and a flooded server room all trigger one kind of risk." | "That's operational risk, from cause and event to resilience. Take a good break, and we'll meet liquidity risk next class." |
+| B13 | "Good afternoon, everyone. Today, a risk that can sink a perfectly profitable bank before lunch: liquidity risk." | "Keep your maturity ladders clean. Go easy on yourself tonight, and we'll open R-B-I's liquidity rulebook next class." |
+| B13b | "Good evening, everyone. Today we open R-B-I's liquidity rulebook." | "Keep those ratios sharp. Grab a cup of tea, and we'll take on the thirty-day survival test next class." |
+| B14 | "Good to have you here, everyone. Today, Basel Three's thirty-day liquidity shield." | "Check the inflow cap before you divide, every time. That's it for today; we'll finish liquidity, and Module B, next class." |
+| B14b | "Hello, everyone, and well done for getting here. This is our last liquidity class, and the last class of Module B." | "That's Module B, every branch of it. Be proud of that. Take tonight off, and we'll pull the whole module together in the revision class." |
 
 ## Module C
 

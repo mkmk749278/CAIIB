@@ -1,7 +1,7 @@
 # B13b · Liquidity risk 2: RBI's rules — Class Script
 Rule cut-off: 31 December 2026 (May/June 2027 exam).
-Target length: ~13–14 minutes (~1,241 spoken words).
-Zero spoken lesson codes; all linees <= 25 words; full cue sheet [S/N/G/B/H | visual | F#].
+* Status: LOCKED 2026-12-15 after Gemini past-question pass (pqB4, other session) and full content review `_batches/review_pastqB4.md`, review_pastqB4 fixes (10-yr / 70 % / 80 % taught as overseas broad norms; SB/CA default split dropped until Annex V is read; cumulative-gap sum fixed; case moved before the round; orphan practice question removed). No length target.
+full cue sheet [S/N/G/B/H | visual | F#].
 |---|
 
 
@@ -9,7 +9,7 @@ Zero spoken lesson codes; all linees <= 25 words; full cue sheet [S/N/G/B/H | vi
 
 ## Warm-up & Homework Check (0:00 – 1:15)
 
-N001 · Hello everyone, and welcome back. Today we open R-B-I's liquidity rulebook.
+N001 · Good evening, everyone. Today we open R-B-I's liquidity rulebook.
 > [S | Title card: "Liquidity Risk 2: RBI's Rules" + Rule Cut-off 31 Dec 2026 | —]
 
 N002 · Last time, I asked you to write down the three stress-test scenarios and their minimum horizons from memory.
@@ -32,8 +32,8 @@ N006 · Which liquidity numbers does RBI want, in which currency, and by what de
 N007 · Each currency sits in its own water tank, because US dollars in Dubai cannot automatically plug a rupee gap in stress.
 > [N | Multi-tank diagram: INR tank, USD tank, overseas branch tanks, MIS pipe to RBI | F11–F14]
 
-N008 · Watch this misconception: a high loans-to-deposits ratio means less liquidity, because loans are illiquid assets.
-> [N | Trap callout: "High loans-to-deposits ratio = LOWER liquidity, not higher" | F3]
+N008 · Watch this misconception: a high illiquid-assets-to-total-assets ratio means less liquidity, because loans and reserves are hard to turn into cash.
+> 1 N: trap callout "High illiquid assets ÷ total assets = LOWER liquidity" [F3]
 
 ## Chapter 1 · The Seven Stock Ratios & IBL Limit (2:30 – 6:00)
 
@@ -46,8 +46,8 @@ N010 · Ratio one takes volatile liabilities minus temporary assets, divided by 
 N011 · Ratio two divides core deposits by total assets; higher is safer because stable deposits anchor the book.
 > [S | Ratio 2: Core Deposits / Total Assets — HIGHER safer | F2]
 
-N011a · For core deposits to total assets, the exam's answer for the industry average is fifty percent. That is a study-table average, not an RBI floor; each bank's Board sets its own tolerance, and higher is safer.
-> 1 N: "Core deposits ÷ total assets · exam average 50 % · Board sets tolerance"
+N011a · R-B-I's twenty twelve liquidity guidelines printed banking-system averages beside each ratio; for core deposits to total assets, fifty percent. Today's Directions keep the ratios but drop that column, so it is a benchmark, not a floor; each Board sets its own limit.
+> 1 N: "Core deposits ÷ total assets · 2012 industry average 50 % (dropped in ALM 2025) · Board sets limit"
 
 N011b · For example, a bank with six hundred crore of core deposits on one thousand crore of total assets sits at sixty percent, comfortably above the benchmark, whereas four hundred and twenty crore gives forty-two percent and signals heavier reliance on volatile funding.
 > 1 S: "600 / 1,000 = 60 % ✓ · 420 / 1,000 = 42 %"
@@ -88,7 +88,7 @@ N020 · Alongside stock ratios, RBI caps domestic inter-bank liabilities at two 
 N021 · Banks with CRAR of eleven point two five percent or higher may borrow up to three hundred percent of Net Worth.
 > [S | IBL Higher Cap: 300% if CRAR >= 11.25% | F7]
 
-N022 · Collateralised TREPS borrowings and NABARD or SIDBI refinance are excluded from that inter-bank ceiling.
+N022 · Borrowings through tri-party repo, TREPS, which are collateralised, and refinance from NABARD or SIDBI are excluded from that inter-bank ceiling.
 > [S | Exclusions highlight: TREPS & refinance excluded | F7]
 
 N023 · Pause and check: should core deposits to total assets be higher or lower for better liquidity?
@@ -134,17 +134,6 @@ N028d · Maturity ladder and cash-flow bucket problems have come up in past exam
 N029 · Items without fixed maturity sit by behavioural studies, and liquid assets count only after applicable haircuts.
 > [S | Behavioural slotting & Haircuts rule | F8]
 
-N029a · Where a bank has no behavioural study of its own, the RBI guidelines split Savings Bank deposits into ten percent volatile in the one to fourteen day bucket and ninety percent core in the over one to three year bucket.
-> 1 N: "SB: 10 % → 1–14 days · 90 % → over 1–3 years"
-
-N029b · For Current deposits, the default split puts fifteen percent volatile in the one to fourteen day bucket and eighty-five percent core in the over one to three year bucket.
-> 1 N: "CA: 15 % → 1–14 days · 85 % → over 1–3 years"
-
-N029c · Current accounts carry a higher volatile share because businesses churn working-capital balances daily; for example, on four hundred crore of current deposits, sixty crore sits in one to fourteen days and three hundred and forty crore sits in over one to three years.
-> 1 S: "CA 400: 60 short · 340 core"
-
-N029d · Watch the classic exam swap trap: options frequently interchange Savings Bank ten and ninety percent with Current fifteen and eighty-five percent, or shift core CASA into the three to five year bucket instead of over one to three years.
-> 1 C: trap card "SB 10/90 ↔ CA 15/85 swapped · core in 3–5 years ✗"
 
 N030 · RBI caps net cumulative negative mismatches in the first four buckets against cumulative cash outflows.
 > [S | Tolerance Ruler: Next day 5%, 2–7d 10%, 8–14d 15%, 15–30d 20% | F9]
@@ -173,44 +162,8 @@ N033 · Suppose cumulative fourteen-day outflows are two thousand crore and cumu
 N034 · The cumulative negative gap is three hundred and forty crore, which equals seventeen percent of outflows. Breaching the fifteen percent cap by two percentage points.
 > [N | Calc: Gap ₹340 cr ÷ ₹2,000 cr = 17% > 15% limit! | F9]
 
-N034a · Now let us solve a full multi-bucket cash-flow branch case in today's exam style, where you derive every intermediate figure step by step.
-> 1 C: title card "Case: three buckets"
-
-N034b · Your treasury desk reports rupee cash flows in crore across the first three buckets: Day one has inflows of four hundred and eighty and outflows of five hundred; Days two to seven have inflows of eight hundred and forty and outflows of one thousand; Days eight to fourteen have inflows of seven hundred and fifty and outflows of nine hundred.
-> 1 S: "Day 1: 480 / 500 · 2–7: 840 / 1,000 · 8–14: 750 / 900"
-
-N034c · Step one: find the standalone mismatch for each bucket by subtracting outflows from inflows. On your basic calculator, enter four hundred and eighty, press minus, enter five hundred, press equals; repeat for the other two buckets.
-> 1 S: "Step 1: each bucket's mismatch" · H: 5 s
-
-N034d · Day one mismatch is minus twenty crore; Days two to seven mismatch is minus one hundred and sixty crore; Days eight to fourteen mismatch is minus one hundred and fifty crore.
-> 1 N: "−20 · −160 · −150"
-
-N034e · Step two: check Day one against its five percent cap. Enter twenty, press divide, enter five hundred, press multiply, enter one hundred, press equals.
-> 1 S: "Step 2: Day 1 vs 5 %" · H: 4 s
-
-N034f · Four percent, which is safely within the five percent Day one cap.
-> 1 N: "20 ÷ 500 = 4 % ✓"
-
-N034g · Step three: derive the cumulative seven-day mismatch and cumulative seven-day outflows. Enter twenty, press plus, enter one hundred and sixty, press equals for the cumulative gap; then enter five hundred, press plus, enter one thousand, press equals for cumulative outflows.
-> 1 S: "Step 3: cumulative to day 7" · H: 5 s
-
-N034h · Cumulative seven-day negative mismatch is one hundred and eighty crore on cumulative outflows of one thousand five hundred crore.
-> 1 N: "Gap 180 · outflows 1,500"
-
-N034i · Step four: compute the cumulative seven-day mismatch percentage and test the two to seven day cap. Enter one hundred and eighty, press divide, enter one thousand five hundred, press multiply, enter one hundred, press equals.
-> 1 S: "Step 4: % vs 10 %" · H: 4 s
-
-N034j · Twelve percent, which breaches the ten percent tolerance limit by two percentage points and requires ALCO action.
-> 1 N: "12 % ✗ breach by 2 points"
-
-N034k · Step five: roll forward to fourteen days by adding the third bucket. Enter one hundred and eighty, press plus, enter one hundred and fifty, press equals for cumulative mismatch, and one thousand five hundred, press plus, enter nine hundred, press equals for cumulative outflows; then divide three hundred and thirty by two thousand four hundred and multiply by one hundred.
-> 1 S: "Step 5: cumulative to day 14" · H: 6 s
-
-N034l · Cumulative fourteen-day mismatch is three hundred and thirty crore on two thousand four hundred crore of cumulative outflows, which equals thirteen point seven five percent, safely inside the fifteen percent cap even though the standalone eight to fourteen day bucket looked high at sixteen point six seven percent.
-> 1 N: "330 ÷ 2,400 = 13.75 % ✓ (bucket alone 16.67 %)"
-
-N035 · RBI's broad norms avoid voluntary exposures beyond ten years and require long-term resources above seventy percent of long-term assets.
-> [S | Broad Norms 1: <= 10 yr cap & >= 70% long-term | F10]
+N035 · For overseas operations, R-B-I adds broad norms: no voluntary exposure normally beyond ten years, and long-term resources at least seventy percent of long-term assets.
+> 1 S: card "Overseas broad norms: ≤ 10 yr · ≥ 70 % · ≥ 80 %" [F10]
 
 N036 · Together, long and medium-term resources must cover at least eighty percent of long and medium-term assets.
 > [S | Broad Norms 2: >= 80% long+medium term | F10]
@@ -225,16 +178,16 @@ N039 · So: five, ten, fifteen and twenty percent on cumulative outflows, backed
 > [B | Takeaway banner: "Cumulative caps: 5 / 10 / 15 / 20%; Broad norms: 10 yrs / 70% / 80%" | F9–F10]
 
 
-N039a · Check cumulative math: Day one gap is minus four percent, Days two to seven is minus eight. What is cumulative?
-> [H | Ch2 Bucket Accumulation Check (3s): "Day 1 gap is -4% and Days 2–7 gap is -8%; what is the cumulative gap?" | F9]
+N039a · Check the cumulative sum: next day, outflows three hundred crore and a gap of minus twelve; days two to seven, outflows nine hundred crore and a gap of minus eighty-four. Within the ten percent cap?
+> 1 S: check "next day 300 out, −12 · days 2–7 900 out, −84 · within 10 %?" · H: 5 s
 
-N039b · Minus twelve percent cumulatively, breaching the ten percent two-to-seven-day tolerance limit.
-> [N | Answer: Minus 12% cumulative gap—breaches the 10% 2–7d limit | F9]
+N039b · Yes: ninety-six crore over one thousand two hundred crore is eight percent. Add the crore gaps and the crore outflows, never the two percentages.
+> 1 N: "96 ÷ 1,200 = 8 % ✓ · add crore, not %"
 
 
 ## Chapter 3 · Currencies, Overseas Operations & Foreign Banks (9:15 – 11:45)
 
-N040 · Now currencies and overseas offices. But first: under the broad norms, what minimum share of long-term assets must long-term resources cover?
+N040 · Now currencies and overseas offices. But first: under the overseas broad norms, what minimum share of long-term assets must long-term resources cover?
 > [H | Recall Q from Ch2: "What is the minimum long-term resource cover for long-term assets?" | F10]
 
 N041 · At least seventy percent.
@@ -290,8 +243,8 @@ N055a · The reporting frequency of these five Structural Liquidity Statement pa
 N055b · Examiners often frame this as an incorrect-statement or EXCEPT question claiming Part B overseas operations are filed fortnightly instead of monthly.
 > 1 C: trap card "Part B fortnightly ✗ → monthly"
 
-N056 · Under supervisory return rules, Friday-linked dates shift to the preceding working day on holidays, while independent review audits MIS accuracy.
-> [S | Holiday Rule & MIS/Controls Card | F15–F16]
+N056 · And an independent review checks the accuracy of the liquidity M-I-S, the management information system.
+> 1 S: card "Independent review of liquidity MIS" [F16]
 
 N057 · That answers our ALM officer's filing panic cleanly. And keeps RBI penalties off the desk.
 > [N | Light remark on month-end deadlines | F15]
@@ -305,14 +258,14 @@ N059 · Meanwhile, an independent internal review checks data integrity, validat
 N060 · Before we look at traps, remember how quickly a two percent breach in the fourteen-day bucket can trigger ALCO corrective action.
 > [S | Worked SLS Check Recap | F9]
 
-N061 · Watch two exam traps side by side: high loans-to-assets means lower liquidity, whereas high core-deposits-to-assets means higher liquidity.
+N061 · Watch two exam traps side by side: high illiquid-assets-to-total-assets means lower liquidity, whereas high core-deposits-to-total-assets means higher liquidity.
 > [N | Side-by-side Trap Card 1: Ratio Direction Trap | F2–F3]
 
 N062 · Also remember limits test cumulative gaps, and Part B overseas operations are filed monthly, not fortnightly.
 > [N | Side-by-side Trap Card 2: Cumulative vs Single Bucket & Part B Cycle | F9, F14]
 
-N063 · Remember that a currency becomes significant once it reaches ten percent of the consolidated overseas balance sheet.
-> [S | Significant Currency Card | F11]
+N063 · Remember that the overseas controls run currency-wise for every currency that makes up ten percent or more of the consolidated overseas balance sheet.
+> 1 S: card "Overseas currency-wise controls: ≥ 10 % of overseas balance sheet" [F11]
 
 N064 · Also remember that when placing liquid securities into early time buckets, you must apply RBI haircuts first.
 > [S | Haircutted Liquid Assets in SLS | F8]
@@ -344,17 +297,45 @@ N066f · Within seven days from the fifteenth or last day of the month.
 > [N | Answer: Within 7 days of the 15th or last day of the month | F15]
 
 
-N066g · Next check: if a Friday reference date falls on a holiday, which working day applies?
-> [H | Ch4 End Pause Q2 (3s): "If a Friday reference date is a holiday, which day applies?" | F15]
-
-N066h · The preceding working day.
-> [N | Answer: Preceding working day | F15]
-
-
 ## Practice, Map Recap & Homework (14:15 – 15:45)
 
-N067 · Question one: which ratio should be higher for better liquidity. Illiquid assets to total assets, or core deposits to total assets?
-> [H | Practice Q1 (pause 3s): "Which ratio should be HIGHER for better liquidity: (Loans+SLR+CRR)/Total Assets or Core Deposits/Total Assets?" | F2–F3]
+
+N034a · Now let us solve a full multi-bucket cash-flow branch case in today's exam style, where you derive every intermediate figure step by step.
+> 1 C: title card "Case: three buckets"
+
+N034b · Your treasury desk reports rupee cash flows in crore across the first three buckets: Day one has inflows of four hundred and eighty and outflows of five hundred; Days two to seven have inflows of eight hundred and forty and outflows of one thousand; Days eight to fourteen have inflows of seven hundred and fifty and outflows of nine hundred.
+> 1 S: "Day 1: 480 / 500 · 2–7: 840 / 1,000 · 8–14: 750 / 900"
+
+N034c · Step one: find the standalone mismatch for each bucket by subtracting outflows from inflows. On your basic calculator, enter four hundred and eighty, press minus, enter five hundred, press equals; repeat for the other two buckets.
+> 1 S: "Step 1: each bucket's mismatch" · H: 5 s
+
+N034d · Day one mismatch is minus twenty crore; Days two to seven mismatch is minus one hundred and sixty crore; Days eight to fourteen mismatch is minus one hundred and fifty crore.
+> 1 N: "−20 · −160 · −150"
+
+N034e · Step two: check Day one against its five percent cap. Enter twenty, press divide, enter five hundred, press multiply, enter one hundred, press equals.
+> 1 S: "Step 2: Day 1 vs 5 %" · H: 4 s
+
+N034f · Four percent, which is safely within the five percent Day one cap.
+> 1 N: "20 ÷ 500 = 4 % ✓"
+
+N034g · Step three: derive the cumulative seven-day mismatch and cumulative seven-day outflows. Enter twenty, press plus, enter one hundred and sixty, press equals for the cumulative gap; then enter five hundred, press plus, enter one thousand, press equals for cumulative outflows.
+> 1 S: "Step 3: cumulative to day 7" · H: 5 s
+
+N034h · Cumulative seven-day negative mismatch is one hundred and eighty crore on cumulative outflows of one thousand five hundred crore.
+> 1 N: "Gap 180 · outflows 1,500"
+
+N034i · Step four: compute the cumulative seven-day mismatch percentage and test the two to seven day cap. Enter one hundred and eighty, press divide, enter one thousand five hundred, press multiply, enter one hundred, press equals.
+> 1 S: "Step 4: % vs 10 %" · H: 4 s
+
+N034j · Twelve percent, which breaches the ten percent tolerance limit by two percentage points and requires ALCO action.
+> 1 N: "12 % ✗ breach by 2 points"
+
+N034k · Step five: roll forward to fourteen days by adding the third bucket. Enter one hundred and eighty, press plus, enter one hundred and fifty, press equals for cumulative mismatch, and one thousand five hundred, press plus, enter nine hundred, press equals for cumulative outflows; then divide three hundred and thirty by two thousand four hundred and multiply by one hundred.
+> 1 S: "Step 5: cumulative to day 14" · H: 6 s
+
+N034l · Cumulative fourteen-day mismatch is three hundred and thirty crore on two thousand four hundred crore of cumulative outflows, which equals thirteen point seven five percent, safely inside the fifteen percent cap even though the standalone eight to fourteen day bucket looked high at sixteen point six seven percent.
+> 1 N: "330 ÷ 2,400 = 13.75 % ✓ (bucket alone 16.67 %)"
+
 
 N068 · Now a past-exam round of seven, with fresh numbers and mixed formats. Question one: a bank has total assets of eight hundred crore and core deposits of three hundred and sixty crore; what is its core deposits to total assets ratio, and how does it sit against the fifty percent industry average?
 > 1 C: title card "Past-exam round · Q1: core 360 / assets 800" · H: 5 s
@@ -368,16 +349,16 @@ N070 · Question two, no options: a bank holds two hundred and seventy crore of 
 N071 · Zero point nine zero, which is strained because any reading below one point zero means liquid assets cannot fully cover volatile short-term liabilities.
 > 1 N: "0.90 · below 1.0 → strained"
 
-N072 · Question three: which of the following statements is NOT correct regarding the reporting frequency of the Structural Liquidity Statement? A, Part A-one domestic Indian operations are filed fortnightly; B, Part A-two foreign currency Indian operations are filed fortnightly; C, Part B overseas branch operations are filed fortnightly; D, Part A-three combined Indian operations are filed fortnightly.
-> 1 S: "Q3: which SLS frequency is NOT correct?" · H: 5 s
+N072 · Question three: which part of the Structural Liquidity Statement is filed quarterly?
+> 1 S: "Q3: which SLS part is quarterly?" · H: 4 s
 
-N072a · C is NOT correct, because Part B for overseas branch operations is submitted monthly within fifteen days, not fortnightly.
-> 1 N: "C · Part B monthly, 15 days"
+N072a · Part C, the consolidated bank operations.
+> 1 N: "Part C · quarterly"
 
-N072b · Question four: consider three statements. Statement one: under RBI default rules, ten percent of Savings Bank deposits sit in the one to fourteen day bucket as volatile. Statement two: eighty-five percent of Current deposits sit in the over one to three year bucket as core. Statement three: a US dollar maturity deficit may be netted against a rupee surplus in combined Indian operations. Which statements are correct?
+N072b · Question four: consider three statements. Statement one: savings and current balances with no fixed maturity are slotted by the bank's behavioural study. Statement two: liquid securities enter the early buckets only after haircuts. Statement three: a US dollar maturity deficit may be netted against a rupee surplus. Which are correct?
 > 1 S: "Q4: three statements" · H: 6 s
 
-N072c · Only statements one and two are correct; statement three is false because inter-currency netting of maturity gaps is strictly forbidden.
+N072c · One and two. Statement three is false, because inter-currency netting of maturity gaps is not allowed.
 > 1 N: "1 and 2 · no inter-currency netting"
 
 N072d · Question five, no options: a bank's Day one outflows are four hundred crore with a negative mismatch of sixteen crore, and Days two to seven outflows are six hundred crore with a negative mismatch of ninety-four crore; type the cumulative seven-day negative mismatch percentage and state whether it breaches RBI's limit.
