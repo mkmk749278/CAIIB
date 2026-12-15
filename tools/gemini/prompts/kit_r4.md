@@ -6,6 +6,10 @@ live pen and moving real-world scenes.** This round makes that true across a who
 files in this folder (`stage_current.txt`, `KitSheet_current.txt`, `A01_current.txt` = r6), and read
 `claude_look_kit_r3.md` and, when present, `A01_fixlist_r6.md` (the machine checks of the r6 render) here.
 
+**A01 is now voiced** (the owner's takes, raw, for testing; 24:29; `a01_lines.json` re-timed from them, so every
+`S()` / `H()` moves with the voice). Watch the voiced r6 cut in Drive `CAIIB/BFM/A01/renders/` (the newest `r*_watch/`
+parts) with sound, as the student, before you change anything: the voice now decides when each thing must appear.
+
 ## A. Wrong on screen (fix first: these would teach a student the wrong thing)
 The screen must say what the voice says. Shorten, never change. A01 r6 still has:
 1. **N017**: voice "five thousand dollars abroad **for his sister's medical treatment**"; screen says "for travel".
