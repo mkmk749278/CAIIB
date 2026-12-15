@@ -144,7 +144,7 @@ N028a · Under RBI's September twenty twenty-one Securitisation Master Direction
 N028b · MRR percentages for short-tenor pools, long-tenor pools, and RMBS have come up in past exams in June twenty twenty-three, December twenty twenty-three, December twenty twenty-four and June twenty twenty-five.
 > 1 C: badge "Asked: Jun 2023 · Dec 2023 · Dec 2024 · Jun 2025"
 
-N028c · Watch how the examiner frames this: December twenty twenty-three had a without-options typed MRR question, and an RMBS stem may name an NBFC originator to bait you into ten per cent instead of five.
+N028c · Watch how the examiner frames this: one of those papers asked for the MRR as a typed figure with no options, and an RMBS stem may name an NBFC originator to bait you into ten per cent instead of five.
 > 1 C: trap card "RMBS = 5 % even at 20 years"
 
 
@@ -269,7 +269,7 @@ N048 · Next is a Credit Linked Note, or CLN. A bond with a CDS built inside it.
 
 
 N049 · The investor pays cash upfront, and that investor is the protection seller. So there is a double risk: the reference entity can default, and so can the bank that issued the note.
-> 1 N: "Double risk: Reference entity + CLN issuer (Indian banks barred from issuing CLNs)" [F13]
+> 1 N: "Double risk: reference entity + note issuer · investor = protection seller" [F13]
 
 
 N050 · You need the C-L-N idea for the exam even though it is less common here. Fourth is a Credit Spread Option, or CSO.
@@ -307,12 +307,12 @@ N056 · The note investor faces the issuer's default on top of the reference ris
 
 ## Chapter 4 · Who may deal under the 2026 rules
 
-N057 · Now India's rules. But first: in a C-D-S, what does the protection buyer pay?
-> 1 C: recall card "CDS: what does the buyer pay?" · H: 3 s
+N057 · Now India's rules. But first: in a T-R-S, who absorbs a price drop on the bond?
+> 1 C: recall card "TRS: who absorbs a price drop?" · H: 3 s
 
 
-N058 · A regular fee, in basis points. Now RBI's Credit Derivatives Directions twenty twenty-six, updated in September twenty twenty-six.
-> 1 N: "Regular fee in bps" · 2 S: rule card "RBI Credit Derivatives Directions 2026 (upd. 22 Sep 2026)"
+N058 · The total-return receiver. Now RBI's Credit Derivatives Directions twenty twenty-six, updated in September twenty twenty-six.
+> 1 N: "TRS receiver absorbs it" · 2 S: rule card "RBI Credit Derivatives Directions 2026 (upd. 22 Sep 2026)"
 
 
 N059 · First big change: earlier rules only allowed single-name CDS; the twenty twenty-six rules allow both CDS and TRS, plus exchange-traded contracts.
@@ -386,7 +386,7 @@ N074 · Pause now and test yourself on three questions. One: a bank securitises 
 
 
 N075 · Thirty months is over twenty-four months, so MRR is ten per cent: thirty crore. Two: can an individual buy C-D-S protection to hedge a bond she holds?
-> 1 N: "Q1: ₹30.00 crore (10%) ✓" · 2 S: Practice Q2 "Can an SFB be a CDS market-maker?" · H: 4 s
+> 1 N: "Q1: ₹30.00 crore (10%) ✓" · 2 S: Practice Q2 "Individual buys CDS to hedge her bond?" · H: 4 s
 
 
 N076 · No, individuals are barred from both C-D-S and T-R-S. Three: which of these cannot be a CDS reference obligation. A callable corporate bond or a convertible bond?
@@ -434,11 +434,11 @@ N077k · Question six: a resident company with six hundred crore net worth wants
 N077l · Yes. Above five hundred crore net worth it is a non-retail user, and non-retail users need no underlying bond.
 > 1 S: answer "✓ Yes: non-retail (≥ ₹500 cr net worth)"
 
-N077m · Question seven: which of the following statements about RBI securitisation rules is NOT true. Re-securitisation is prohibited, an Interest-Only strip counts toward MRR, a liquidity facility drawn beyond ninety days turns NPA with full provision, or MHP for a three-year assigned loan is six months?
+N077m · Question seven: which statement is NOT true? Re-securitisation is prohibited; a cash-credit line can be securitised; RMBS takes five per cent MRR; the originator's total exposure is capped at twenty per cent.
 > 1 C: card "Q7: NOT true?" · H: 5 s
 
-N077n · That an Interest-Only strip counts toward MRR is NOT true: RBI explicitly bars Interest-Only strips from counting toward the Minimum Retention Requirement.
-> 1 S: answer "✓ IO strip counts toward MRR ✗"
+N077n · A cash-credit line can't: revolving lines are barred from securitisation.
+> 1 S: answer "✓ cash credit can be securitised ✗"
 
 
 N078 · Let's read our finished map from top to bottom. Credit risk passed on has four branches.
@@ -453,7 +453,7 @@ N080 · Credit derivatives. CDS, TRS, CLN, and spread options. Versus insurance 
 
 
 N081 · Homework for tonight. Draw a small table comparing C-D-S, T-R-S, C-L-N and credit spread options, on the risk transferred and whether they're funded.
-> 1 S: homework card "Draw 2×2 table: CDS vs TRS vs CLN vs CSO"
+> 1 S: homework card "Draw a small table: CDS vs TRS vs CLN vs CSO"
 
 
 N082 · Next class we shift from credit risk to operational risk. From a forged cheque to an ATM outage, and how Basel classifies all seven event types.

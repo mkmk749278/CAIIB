@@ -5,7 +5,7 @@
 * Facts: B09b_fact_sheet (35 primary rows, cited as [F1]–[F35]). Sums: B09b_numericals. Practice: B09b_practice.
 * Rule version (opening card): "RBI Guidance Note on Market Risk Management (28 Nov 2025) · RBI (Commercial Banks – Prudential Norms on Capital Adequacy) Directions, 2025 (Ch. IV Sec. D & Annex IV Stress Testing, updated 9 Jan 2026) · RBI (Commercial Banks – Minimum Capital Requirements for Market Risk) Directions, 2026 (issued 21 Sep 2026, effective 1 Apr 2027: issued, coming) · BCBS MAR99 / MAR32 / MAR33 & Stress Testing Principles (2018) · as at 31 December 2026".
 * Greeting / goodbye: greeting "Good evening, all. Last class ended with a promise: one number for a bad day, worked out three ways…" (picks up B09's goodbye); goodbye "That wraps up VaR, back-testing and stress tests. Try the sum before you sleep, and we'll meet at the credit desk."
-* Story: Illustrative Mumbai treasury dealing desk holding ₹100 crore of Government bonds (and later a ₹3 crore equity-VaR book alongside a ₹4 crore bond-VaR book). All names, positions, volatilities, and rates are illustrative and labelled so on screen.
+* Story: Godavari Bank's trading floor (Kiran, dealer; Lata, middle office), as in B09; all positions and figures illustrative.
 * Holds: 3 s on short recall questions, 4 s on twist questions, 15 s on the "your turn" calculator sum.
 * Say it right: "VaR" as "var" (rhymes with "car"); "z" as "zed"; "ρ" as "rho"; "σ" as "sigma"; "√t" as "square root of t"; "MTM" as "M-T-M"; "P&L" as "P and L"; "FRTB" as "F-R-T-B"; "SSA" as "S-S-A".
 * Not in this video: Market risk organisation, Product Programme vs PTM, stop-loss limits, reporting qualities, trading liquidity, mitigation (previous class); statistics derivations (earlier statistics class); Standardised Duration Method capital sums (earlier capital class); bond duration and BPV (later treasury class).
@@ -111,11 +111,9 @@ N020 · Trading securities are marked to market daily, and VaR is measured daily
 N021 · VaR models need independent validation and annual assumption reviews, and ALCO must understand their shortcomings.
 > 1 N: "Independent validation · annual assumption review" [F6, F7]
 
-N021a · Remember Lata's middle office from last class: it values the book daily, watches VaR and the stop-loss and other limits, runs the stress tests, and reports to ALCO, the Asset Liability Committee, independent of the treasury.
-> 1 N: "Middle office: daily MTM · VaR & limits · stress tests → ALCO, not treasury"
+N021a · Remember Lata's middle office from last class: it measures the risk every day, watches VaR, the stop-loss and the other limits, prepares the what-if simulations, and reports to ALCO, the Asset Liability Committee, independent of the treasury.
+> 1 N: "Middle office: daily risk · VaR & limits · simulations → ALCO, not treasury"
 
-N021c · Middle-office duties came up in past exams, including December twenty twenty-six.
-> 1 C: badge "Asked: Dec 2026"
 
 N021d · In NOT or EXCEPT questions, the examiner often slips a Front-Office dealing duty or Back-Office settlement task into a list of middle-office functions to catch you out.
 > 1 C: trap card "Dealing / settlement duty in a middle-office list ✗"

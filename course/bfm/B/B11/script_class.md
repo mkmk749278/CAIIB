@@ -49,7 +49,6 @@ N008 · By the end, you'll control one loan file, spot stress early, and guard t
 > 1 N: "Goal: transaction · monitoring · portfolio · LRM"
 
 
-
 ## Opening
 
 
@@ -67,7 +66,6 @@ N011 · The account has not missed a ninety-day payment yet. Here is my question
 
 N012 · Should the bank wait for the ninety-day N-P-A mark, or step in before default? Make your choice.
 > 1 S: two buttons "Wait for 90 days" · "Act before default" · H: 3 s
-
 
 
 ## Chapter 1 · Transaction-level credit risk policies
@@ -138,11 +136,9 @@ N027a · Risk-based pricing builds the rate from the chance of loss, the return 
 N027b · For example, if an A-rated firm and a B-rated firm both borrow ten crore, the B-rated firm pays a higher rate because its higher loss probability must be priced in.
 > 1 S: "A-rated vs B-rated: B pays more"
 
-N027c · Risk-based pricing factors have come up in past exams, including December twenty twenty-three.
-> 1 C: badge "Asked: Dec 2023"
 
-N027d · A December twenty twenty-three question offered operating income beside these. It is not a pricing factor, because pricing looks at the borrower's risk and the bank's required return.
-> 1 C: trap card "Operating income ✗"
+N027d · A December twenty twenty-three question listed pricing factors and slipped in operating income. It is not a pricing factor, because pricing looks at the borrower's risk and the bank's required return.
+> 1 C: badge "Asked: Dec 2023" · 2 C: trap card "Operating income ✗"
 
 
 N028 · Three questions on the single loan. One. Can a bank rely on an appraisal report written by the borrower's consultant?
@@ -163,7 +159,6 @@ N031 · No. That officer must have zero volume or profit targets.
 
 N032 · So: independent appraisal, a target-free C-R-M-D voice on the committee, and ratings reviewed apart from renewal.
 > 1 C: summary bar "Independent appraisal · target-free CRMD · delinked ratings"
-
 
 
 ## Chapter 2 · Post-disbursement monitoring, EWS, and SMA
@@ -261,7 +256,6 @@ N053 · None. Cash credit has no S-M-A-zero; S-M-A-one starts after thirty days.
 
 N054 · So catch stress through stock statements, E-W-S and S-M-A. And remember, C-C has no S-M-A-zero.
 > 1 C: summary bar "Stock ≤3m · EWS ≤30d · RFA 7d · CC/OD has no SMA-0"
-
 
 
 ## Chapter 3 · Portfolio-level control, concentration, and active management
@@ -392,7 +386,6 @@ N077j · Press seven thousand times ten per cent equals seven hundred crore. Bet
 > 1 S: "700 · Beta 300 below"
 
 
-
 ## Chapter 4 · Loan Review Mechanism (LRM)
 
 
@@ -517,7 +510,6 @@ N095n · Question seven, an EXCEPT question. All of these statements on early st
 
 N095o · Monthly C-R-I-L-C S-M-A reporting starts at three crore is false. Monthly C-R-I-L-C reporting and mandatory L-E-I start at five crore and above, whereas three crore is the R-F-A reporting threshold.
 > 1 S: answer "✓ CRILC monthly from ₹5 cr, not 3"
-
 
 
 ## Close

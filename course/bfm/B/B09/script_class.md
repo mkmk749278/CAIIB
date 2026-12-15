@@ -45,8 +45,8 @@ N002 · Your homework first. Bonds worth five hundred crore, a daily volatility 
 N003 · One percent of five hundred is five crore: that's one standard deviation in rupees. Times two point three three: eleven point six five crore.
 > 1 S: the calculator "500 × 1 % = 5 · 5 × 2.33 = 11.65" · 2 S: answer box "≈ ₹11.65 cr"
 
-N004 · From the statistics class, two point three three cuts off the worst one percent of days. So on about one trading day in a hundred, this book can lose more than eleven point six five crore. That number has a name, value at risk, V-a-R, and next class builds it properly, three ways.
-> 1 S: a bell curve, the left one percent shaded · 2 C: card "₹11.65 cr = 1-day V-a-R at 99 % (B09b: the full method)" [F19]
+N004 · From the statistics class, two point three three cuts off the worst one percent of days. So on about one trading day in a hundred, this book can lose more than eleven point six five crore. That number has a name, value at risk, VaR, and next class builds it properly, three ways.
+> 1 S: a bell curve, the left one percent shaded · 2 C: card "₹11.65 cr = 1-day VaR at 99 % (B09b: the full method)" [F19]
 
 N005 · Tonight's question is a different one. Somebody at Godavari is holding those bonds right now. Who decides how much he may hold, who watches him, and who stops him?
 > 1 S: Kiran at his screen; three question marks above him · 2 C: goal card "what market risk is · who does what · limits · trading liquidity · cutting the risk"
@@ -68,7 +68,7 @@ N008 · Not just the level, the swings too. R-B-I's text includes the volatility
 N009 · Since every one of those four reaches the bank through a price, market risk has another name. What would you call it?
 > 1 S: the word "price" glowing on the screen · H: 4 s
 
-N010 · Price risk. R-B-I's own note calls it that. The paper asked for this other name in June twenty twenty-three, and again in December twenty twenty-four.
+N010 · Price risk. R-B-I's note itself speaks of price risk when it measures this. The paper asked for this other name in June twenty twenty-three, and again in December twenty twenty-four.
 > 1 C: card "market risk = price risk" [F2] · 2 C: past-exam tag "Jun 2023 · Dec 2024 · market risk's other name: price risk"
 
 N010a · It has come without options too, so keep the two words ready: price risk. Not basis risk, not credit risk.
@@ -136,7 +136,7 @@ N028 · What else does the back office own? Reconciling the bank's nostro and vo
 N029 · And the dealers sign up to rules too. A written undertaking to the dealing-room manual: the codes of conduct of FEDAI and FIMMDA, the bank's limits and R-B-I's, brokers only from the approved panel, no gifts from brokers, the dealing hours and the overnight cut-off.
 > 1 C: card "dealer's undertaking: FEDAI and FIMMDA codes · limits · approved brokers · no gifts · hours" [F12]
 
-N029a · Two broker rules the statements like to bend: a broker only brings the two sides together and never deals as a principal, and the broker's notes go to the back office by the close of the same day.
+N029a · Two broker rules the statements like to bend: a broker only brings the two sides together and never deals as a principal, and the broker's notes reach the back office before close of business that day, or, exceptionally, first thing the next.
 > 1 C: card "broker = intermediary, never principal · notes to back office by close of business" [F12]
 
 N029b · And if the desk takes positions of its own, it does so only inside a discretionary limit that the Risk Management Committee gives it.
@@ -163,14 +163,15 @@ N035 · And if Kiran wants to trade something brand new, with no programme yet?
 N036 · It may run for a while on a Product Transaction Memorandum, a P-T-M, a temporary paper with the minimum procedures, limits and controls, until the full programme is ready.
 > 1 C: rule card "new product → P-T-M (temporary) → full programme" [F14] · 2 C: trap card "P-T-M = permanent ✗"
 
+N036a · The middle office's duties came up in December twenty twenty-six: independent monitoring and measurement, checking the use of every limit, the what-if simulations, and reporting to ALCO. An option that has it reporting to the treasury head, or confirming deals, is the planted wrong one.
+> 1 C: past-exam tag "Dec 2026 · middle-office functions" · 2 C: trap card "middle office → treasury head ✗ · confirms deals ✗"
+
 N037 · A quick check. Why must the back office, and not the dealer, send the confirmations?
 > 1 S: a confirmation slip hovering between two rooms · H: 4 s
 
 N038 · So that no deal can stay unrecorded or hidden; the person who traded never checks his own trade.
 > 1 S: the slip drops into the back office · 2 M: node 2 "Board · R-M-C · ALCO · market risk group · front / middle / back · P-T-M" · H: 1 s
 
-N039 · The middle office's list of duties came up in December twenty twenty-six: independent monitoring, checking the limits, marking positions to market, stress tests and reporting.
-> 1 C: past-exam tag "Dec 2026 · middle-office functions"
 
 ## Chapter 3 · Limits, triggers and reports
 
@@ -180,23 +181,23 @@ N040 · From memory: who approves the limits and stop-losses, and who reports th
 N041 · The Risk Management Committee approves; the middle office watches and reports. Now the limits themselves. What sort of limit would you put on Kiran?
 > 1 S: the limits board beside Kiran's screen, empty · H: 5 s
 
-N042 · Three kinds. A limit on sensitivity: how much the book loses for a tiny move in rates, one-hundredth of a percent, called the basis point value. A V-a-R limit: how big a bad day may be. And a stop-loss: once losses reach a set amount, the position is cut.
-> 1 C: limits board fills "sensitivity (B-P-V) · V-a-R · stop-loss" [F15] · 2 N: "B-P-V: Module C later; V-a-R: next class"
+N042 · Three kinds. A limit on sensitivity: how much the book loses for a tiny move in rates, one-hundredth of a percent, called the basis point value. A VaR limit: how big a bad day may be. And a stop-loss: once losses reach a set amount, the position is cut.
+> 1 C: limits board fills "sensitivity (B-P-V) · VaR · stop-loss" [F15] · 2 N: "B-P-V: Module C later; VaR: next class"
 
 N043 · R-B-I's note makes the first two compulsory for every marked-to-market trading activity, measured daily, and wants a stop-loss or an action trigger, approved by top management, on each of them too.
-> 1 C: rule card "compulsory: sensitivity + V-a-R limits · measured daily · stop-loss on every M-T-M activity, approved by top management" [F15]
+> 1 C: rule card "compulsory: sensitivity + VaR limits · measured daily · stop-loss on every M-T-M activity, approved by top management" [F15]
 
 N044 · How often are the limits themselves set? Once a year, the requests go to the Risk Management Committee, which weighs the dealers' capacity, the controls, the audit ratings and the earnings.
 > 1 C: card "limits renewed annually by the R-M-C · capacity, controls, audit, revenue" [F15]
 
-N045 · And the V-a-R limit is set top down by top management: one figure for the whole trading portfolio, forex, gold and derivatives included, then split desk by desk.
-> 1 S: one big V-a-R number splitting into desk boxes "bonds · forex · derivatives" [F19]
+N045 · And the VaR limit is set top down by top management: one figure for the whole trading portfolio, forex, gold and derivatives included, then split desk by desk.
+> 1 S: one big VaR number splitting into desk boxes "bonds · forex · derivatives" [F19]
 
 N046 · Now a bad afternoon. Kiran's book is down ninety lakh rupees, and his stop-loss is one crore. Rates keep rising. By four o'clock the loss is one crore and ten lakh. What happens?
 > 1 S: the loss meter climbing past the red line "stop-loss ₹1 cr" · H: 6 s
 
-N047 · Lata's screen flags it, and she reports it upward, not to Kiran's own desk alone. The position is cut back to the limit, or a higher authority signs off on keeping it, in writing. What never happens is Kiran quietly waiting for the market to come back.
-> 1 S: Lata's flag goes up the staircase · 2 C: card "breach → reported by the independent office → cut, or approved higher up" [F11, F13, F15] · 3 C: trap card "the desk checks its own limits ✗"
+N047 · Lata's screen flags it, and she reports it upward, not to Kiran's own desk alone. Usually the position is cut, or someone above the desk decides on it. What never happens is Kiran quietly waiting for the market to come back.
+> 1 S: Lata's flag goes up the staircase · 2 C: card "breach → reported by the independent office → cut, or decided higher up" [F11, F13, F15] · 3 C: trap card "the desk checks its own limits ✗ · middle office watches stop-losses ✓, sets them ✗ (R-M-C / top management)"
 
 N048 · Who checks the computer models that price Kiran's bonds and measure his risk?
 > 1 S: a model box with gears · H: 4 s
@@ -210,8 +211,8 @@ N050 · Prices are checked too: every deal must be done and revalued at the mark
 N050a · R-B-I calls that price check the rate reasonability process: no dealer can book an off-market deal and hide a loss in it.
 > 1 N: "rate reasonability process" [F16]
 
-N051 · Why stress tests at all, if there's a V-a-R? V-a-R needs long history and can fail in extreme markets. A stress test asks what a big shock would do, so it complements V-a-R, never replaces it.
-> 1 C: card "V-a-R: normal markets · stress test: the shock · complements, not a substitute" [F19]
+N051 · Why stress tests at all, if there's a VaR? VaR needs long history and can fail in extreme markets. A stress test asks what a big shock would do, so it complements VaR, never replaces it.
+> 1 C: card "VaR: normal markets · stress test: the shock · complements, not a substitute" [F19]
 
 N052 · Then the reports, from Kiran's desk up to the C-E-O. R-B-I names five qualities a good risk report should have. How many can you name?
 > 1 S: a blank report card with five lines · H: 6 s
@@ -223,7 +224,7 @@ N054 · A check. Kiran's team wrote a new pricing model. Kiran says his colleagu
 > 1 S: a model box with a tick from "the coder" · H: 4 s
 
 N055 · No. Validation has to be independent of the people who built the model.
-> 1 S: the tick is struck out · 2 M: node 3 "limits: sensitivity · V-a-R · stop-loss · daily · breach reported independently · model checks · five report qualities" · H: 1 s
+> 1 S: the tick is struck out · 2 M: node 3 "limits: sensitivity · VaR · stop-loss · daily · breach reported independently · model checks · five report qualities" · H: 1 s
 
 ## Chapter 4 · When nobody wants to buy, and cutting the risk
 
@@ -242,8 +243,8 @@ N059 · Don't mix it with funding liquidity risk: not having the cash to meet pa
 N060 · Two shapes of it. Sometimes only one bond is stuck, an odd old issue nobody trades, while everything else trades freely. Sometimes the whole market dries up, as in a crisis. Asset-specific, and market-wide.
 > 1 S: one locked box in a busy hall · then an empty hall [F22] · 2 C: card "asset-specific · market-wide"
 
-N061 · And why does it matter for the risk numbers? The longer a position takes to sell, the longer it sits exposed to price moves. R-B-I's note lets a bank adjust its V-a-R for the liquidity of each kind of asset.
-> 1 C: card "less liquid → longer to exit → bigger risk · V-a-R adjusted for liquidity" [F21]
+N061 · And why does it matter for the risk numbers? The longer a position takes to sell, the longer it sits exposed to price moves. R-B-I's note lets a bank adjust its VaR for the liquidity of each kind of asset.
+> 1 C: card "less liquid → longer to exit → bigger risk · VaR adjusted for liquidity" [F21]
 
 N062 · So a careful desk avoids owning a big share of any one issue, thinly traded papers, odd maturities, and markets where everyone sits on the same side.
 > 1 C: list card "avoid: a large share of one issue · thinly traded papers · odd tenors · one-way markets" [F22]
@@ -277,7 +278,7 @@ N068 · Market-wide. The dusty paper alone is asset-specific.
 N069 · Here's Godavari's month-end risk report, figures illustrative, and four lines from it. Say who should act, or what it means, before I do.
 > 1 S: a report page "Godavari Bank · month-end risk report" with four lines
 
-N070 · Line one: the forex desk's V-a-R limit was crossed on three days, and the head of forex reports it himself in his own note. What's wrong?
+N070 · Line one: the forex desk's VaR limit was crossed on three days, and the head of forex reports it himself in his own note. What's wrong?
 > 1 S: line 1 highlighted · H: 6 s
 
 N071 · The report should come from the middle office, independently, not from the desk that crossed the limit.
@@ -315,23 +316,23 @@ N080 · That oil line is a favourite. A sudden surge in oil prices and how treas
 N081 · Eight short ones, the way the paper puts them. Say each answer to yourself first. One. Who sets the bank's limits for liquidity, interest rate, foreign exchange and equity price risk?
 > 1 C: practice card "Past-exam round · 8" · 2 S: Q1 · H: 4 s
 
-N082 · The Board. Two. To whom does the middle office report?
-> 1 S: ✓ Q1 "Board" · 2 S: Q2 · H: 3 s
+N082 · The Board. Two. Who may give the dealing room a discretionary limit for positions of its own?
+> 1 S: ✓ Q1 "Board" · 2 S: Q2 "discretionary limit: who?" · H: 3 s
 
-N083 · To ALCO, independently of treasury. Three. Which office issues and receives deal confirmations?
-> 1 S: ✓ Q2 "ALCO, not treasury" · 2 S: Q3 · H: 3 s
+N083 · The Risk Management Committee. Three. Treasury payments run under at least how many people's control?
+> 1 S: ✓ Q2 "R-M-C" · 2 S: Q3 · H: 3 s
 
-N084 · The back office. Four. Who sets the bank-wide V-a-R limit before it's split across the desks?
-> 1 S: ✓ Q3 "back office" · 2 S: Q4 · H: 3 s
+N084 · Two: dual control, in the back office. Four. Who sets the bank-wide VaR limit before it's split across the desks?
+> 1 S: ✓ Q3 "dual control" · 2 S: Q4 · H: 3 s
 
 N085 · Top management. Five. Under today's note, what's the fourth step of the set-up, below ALCO?
 > 1 S: ✓ Q4 "top management" · 2 S: Q5 · H: 3 s
 
-N086 · The market risk group, or middle office. Six. The risk that a bank can't sell a position at the market price because the market is thin: its name?
+N086 · The market risk group, or middle office. Six. The risk that a bank can't meet its payments as they fall due: its name?
 > 1 S: ✓ Q5 "market risk group / middle office" · 2 S: Q6 · H: 4 s
 
-N087 · Market liquidity risk. Seven. How often should stress tests preferably be run?
-> 1 S: ✓ Q6 "market liquidity risk" · 2 S: Q7 · H: 3 s
+N087 · Funding liquidity risk; market liquidity is about selling a position. Seven. How often should stress tests preferably be run?
+> 1 S: ✓ Q6 "funding liquidity" · 2 S: Q7 · H: 3 s
 
 N088 · Quarterly. Eight. Dealers sign up to the codes of conduct of which two bodies?
 > 1 S: ✓ Q7 "quarterly" · 2 S: Q8 · H: 3 s
@@ -350,7 +351,7 @@ N091 · Rates, currencies, shares, commodities; and credit, by downgrade or defa
 N092 · Board, Risk Management Committee, ALCO, market risk group; front office trades, middle office watches for ALCO, back office confirms, reconciles and pays. The limits?
 > 1 M: node 2 fills · H: 4 s
 
-N093 · Sensitivity and V-a-R limits measured daily, a stop-loss on every marked-to-market activity, breaches reported independently, models validated by others, reports timely and concise. And the last piece?
+N093 · Sensitivity and VaR limits measured daily, a stop-loss on every marked-to-market activity, breaches reported independently, models validated by others, reports timely and concise. And the last piece?
 > 1 M: node 3 fills · H: 4 s
 
 N094 · Market liquidity, asset-specific or market-wide, apart from funding liquidity; and a hedge matched to each factor, at the cost of some upside. The floor is mapped.
@@ -359,12 +360,12 @@ N094 · Market liquidity, asset-specific or market-wide, apart from funding liqu
 ## Close
 
 N095 · After tonight you can name market risk's four factors and its other name, spot credit risk inside a trading book, place every person from the Board to the back office, read a limit breach the right way, list the qualities of a risk report, and match a hedge to a risk.
-> 1 C: "you can now" list "four factors · price risk · downgrade and positive M-T-M · Board to back office · limits and breaches · report order · trading liquidity · hedges" (B4.1–B4.5)
+> 1 C: "you can now" list "four factors · price risk · downgrade and positive M-T-M · Board to back office · limits and breaches · report qualities · trading liquidity · hedges" (B4.1–B4.5)
 
-N096 · One sum to carry over. A desk's one-day V-a-R is two crore. Using the square root of time from the statistics class, what's its ten-day V-a-R?
-> 1 S: homework card "1-day V-a-R ₹2 cr → 10-day?"
+N096 · One sum to carry over. A desk's one-day VaR is two crore. Using the square root of time from the statistics class, what's its ten-day VaR?
+> 1 S: homework card "1-day VaR ₹2 cr → 10-day?"
 
-N097 · Coming next: V-a-R itself, three ways to build it, how a bank tests whether it was right, and what to do on the days it isn't.
+N097 · Coming next: VaR itself, three ways to build it, how a bank tests whether it was right, and what to do on the days it isn't.
 > 1 S: the bell curve returns, the tail shaded
 
 N098 · So the dealers trade, the middle office watches, the back office checks, and the Board draws the lines. Switch off for a while; next class we put a number on a bad day, three different ways.

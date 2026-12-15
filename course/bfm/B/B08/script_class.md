@@ -65,10 +65,10 @@ N009 · Godavari's right side reads: credit R-W-A ten thousand crore; market-ris
 N010 · Eighty plus a hundred and twenty, two hundred. Times twelve point five, two thousand five hundred. Plus ten thousand: twelve thousand five hundred crore. June twenty twenty-six set exactly this kind of page: credit R-W-A, a market charge and three years of gross income, all in one case.
 > 1 S: the calculator "80 + 120 = 200 · 200 × 12.5 = 2500 · 2500 + 10000 = 12500" · 2 S: answer box "total R-W-A ₹12,500 cr" · 3 C: past-exam tag "Jun 2026 · credit + market + operational in one case"
 
-N010a · And when the operational charge isn't printed, the page gives three years of gross income instead: average them, take fifteen percent, as in the operational-risk class.
+N010a · And when the operational charge isn't printed, the page gives three years of gross income instead: average the years with positive income, take fifteen percent, as in the operational-risk class.
 > 1 N: "op charge missing? avg 3-yr gross income × 15 % (BIA)"
 
-N011 · And if a coaching key in front of you shows a smaller total? It probably divided by nine percent, the old Basel One way. Today's text multiplies by twelve point five; choose that when both are offered. And read every label: a table may mix ready R-W-A figures with capital charges, and only the charges are multiplied.
+N011 · And if a coaching key in front of you shows a smaller total? It probably divided by nine percent, the way R-B-I's older capital rules did it. Today's text multiplies by twelve point five; choose that when both are offered. And read every label: a table may mix ready R-W-A figures with capital charges, and only the charges are multiplied.
 > 1 C: trap card "÷ 9 % (× 11.11) → old rule ✗ · × 12.5 ✓" [F7]
 
 N012 · The green items on the left: equity shares three hundred crore, share premium two hundred and fifty, statutory reserves two hundred and eighty, other free reserves two hundred and forty-five, and goodwill of fifty. Which of these is not capital at all?
@@ -100,7 +100,7 @@ N019 · Twelve thousand five hundred; goodwill comes out of common equity. Now q
 N020 · Three hundred plus two fifty, five fifty. Plus two eighty, eight thirty. Plus two forty-five, ten seventy-five. Less fifty: one thousand and twenty-five crore.
 > 1 S: the calculator "300 + 250 = 550 · 550 + 280 = 830 · 830 + 245 = 1075 · 1075 − 50 = 1025" · 2 S: answer box "C-E-T 1 ₹1,025 cr" [F6]
 
-N021 · Question two: the A-T 1. The perpetual non-cumulative preference shares are its classic instrument, so two hundred and fifty crore. Tier One is then?
+N021 · Question two: the A-T 1, Additional Tier One. The perpetual non-cumulative preference shares are its classic instrument, so two hundred and fifty crore. Tier One is then?
 > 1 S: Q-card "2 · A-T 1 and Tier 1?" · 2 C: card "P-N-C-P-S = Additional Tier 1" · H: 6 s
 
 N022 · One thousand and twenty-five plus two fifty: twelve hundred and seventy-five crore.
@@ -116,7 +116,7 @@ N025 · General provisions count, but only up to one and a quarter percent of cr
 > 1 C: rule card "general provisions ≤ 1.25 % of credit R-W-A" [F4] · 2 S: the calculator "10000 × 1.25 % = 125" · 3 B: underline "credit R-W-A"
 
 N025a · The paper may call this line general provisions and loss reserves. It takes in provisions on standard assets, floating provisions, provisions for unhedged foreign currency exposure and for country exposures, all inside that same one and a quarter percent.
-> 1 C: card "general provisions & loss reserves: standard-asset · floating · unhedged FX · country · (excess on NPA sale, countercyclical buffer) → cap 1.25 % of credit RWA" [F3]
+> 1 C: card "general provisions & loss reserves: standard-asset · floating · unhedged FX · country · (excess on NPA sale, countercyclical buffer) → cap 1.25 % of credit RWA" [F4]
 
 N026 · The bond. In its last five years it's discounted: with three to four years left, forty percent comes off, so sixty percent counts. Sixty percent of two fifty?
 > 1 C: table card "years left → discount: <1 · 100 % · 1–2 · 80 % · 2–3 · 60 % · 3–4 · 40 % · 4–5 · 20 %" [F5] · H: 8 s
@@ -136,7 +136,7 @@ N030 · One thousand and twenty-five over twelve thousand five hundred: eight po
 N031 · Lay them on the ruler. Eight point two against eight. Ten point two against nine and a half. Twelve point four against eleven and a half. Every bar is cleared, buffer included.
 > 1 S: the ruler "8.2 vs 8 ✓ · 10.2 vs 9.5 ✓ · 12.4 vs 11.5 ✓" [F1] · 2 S: three green ticks
 
-N031a · Sometimes the paper runs it backwards. It gives Tier One, the A-T 1 and the Tier One ratio, and asks for common equity and R-W-A. Common equity is Tier One minus A-T 1; R-W-A is Tier One divided by its ratio. And if total assets are printed, leave them alone: they belong to leverage, not to this ratio.
+N031a · Sometimes the paper runs it backwards. It gives Tier One, the A-T 1 and the Tier One ratio, and asks for common equity and R-W-A. Common equity is Tier One minus A-T 1; R-W-A is Tier One divided by its ratio. And if total assets are printed, leave them alone: they are not R-W-A, and they never enter this ratio.
 > 1 C: reverse card "CET1 = Tier 1 − AT1 · RWA = Tier 1 ÷ Tier 1 ratio · total assets ✗"
 
 N032 · Look at the layers once more. A-T 1 is two percent of R-W-A, Tier Two two point two. Both are above the one and a half and the two that count inside the minimums. Does the extra still count?
@@ -223,7 +223,7 @@ N058 · That's Pillar Two at work: the bank's own risks, judged bank by bank, ra
 > 1 C: card "Pillar 2 add-on = R-B-I raises the bar for one bank" [F11]
 
 N058a · Pillar Two also asks for stress tests: would the capital still hold in an extreme but plausible year, say bad loans doubling? The point is to raise capital before the breach, not after.
-> 1 N: "stress test: extreme but plausible → raise capital before the breach" [F11]
+> 1 N: "stress test: extreme but plausible → raise capital before the breach" [F20]
 
 N059 · Third push. Suppose Godavari were a D-S-I-B, in bucket two. What's added, and where?
 > 1 C: variant card "C · D-S-I-B, bucket 2" · H: 5 s
@@ -246,8 +246,8 @@ N064 · No dividend. The same bank, the same figures, and being systemically imp
 N065 · Which banks carry that z today? State Bank of India at point eight, H-D-F-C Bank at point four, I-C-I-C-I Bank at point two.
 > 1 C: card "D-S-I-Bs (list of 23 Nov 2026): SBI 0.80 · HDFC Bank 0.40 · ICICI Bank 0.20" [F12]
 
-N066 · December twenty twenty-six put a D-S-I-B straight into an R-W-A and ratio case, so expect this push on the real page.
-> 1 C: past-exam tag "Dec 2026 · D-S-I-B in an R-W-A and ratio case"
+N066 · December twenty twenty-six asked about D-S-I-Bs in the same paper as an R-W-A and capital ratio case, so be ready to bring the two together on one page.
+> 1 C: past-exam tag "Dec 2026 · D-S-I-B and an R-W-A / C-A-R case"
 
 N067 · Last push, a quick one. A colleague's sheet for Godavari shows total R-W-A of twelve thousand two hundred and twenty-two, Tier Two of four hundred and ninety, and a line "Tier Three capital, nil". Which slips can you spot?
 > 1 C: variant card "D · the colleague's sheet: R-W-A 12,222 · Tier 2 490 · 'Tier 3: nil'" · H: 15 s
@@ -259,14 +259,14 @@ N069 · One check. Of the three pushes, growth, the Pillar Two add-on and the D-
 > 1 S: three variant cards side by side · H: 6 s
 
 N070 · Growth: a hundred and seventy-five crore of common equity, against twelve and a half for the add-on and twenty-five for the bucket. Twenty percent more R-W-A hurts more than any regulator's extra bar.
-> 1 S: answer box "no: C-E-T 1 only" · 2 M: node 3 "push it: R-W-A growth · Pillar 2 add-on · D-S-I-B · largest gap in C-E-T 1" · H: 1 s
+> 1 S: answer box "growth ₹175 cr C-E-T 1 · Pillar 2 ₹12.5 cr · D-S-I-B ₹25 cr" · 2 M: node 3 "push it: R-W-A growth · Pillar 2 add-on · D-S-I-B · largest gap in C-E-T 1" · H: 1 s
 
 ## Chapter 4 · The second ruler, and what neither ruler sees
 
-N071 · Recall first. Growth of twenty percent: what was Godavari's shortfall, and in which capital?
+N071 · Recall first. Under the Pillar Two push, what was Godavari's new total-capital bar, and its shortfall?
 > 1 S: the gap rows, blank · H: 4 s
 
-N072 · A hundred and seventy-five crore, common equity. Now the page's last line: Godavari's exposure measure for the leverage ratio, thirty-four thousand crore. The ratio?
+N072 · Twelve and a half percent, twelve and a half crore short. Now the page's last line: Godavari's exposure measure for the leverage ratio, thirty-four thousand crore. The ratio?
 > 1 S: the plain ruler "Tier 1 ÷ exposure" · 2 S: line "exposure measure ₹34,000 cr" · H: 15 s
 
 N073 · Tier One over exposure: twelve seventy-five over thirty-four thousand, three point seven five percent.
@@ -290,7 +290,7 @@ N077 · And the Tier One it would need for thirty-four thousand: four percent of
 N078 · Two traps in this ruler. Its top is Tier One, never total capital. Its bottom is the exposure, never R-W-A. Put twelve thousand five hundred under it and you get ten point two, a ratio that means nothing here.
 > 1 C: trap card "total capital on top ✗ · R-W-A at the bottom ✗ · Tier 1 ÷ exposure ✓" [F17]
 
-N079 · Why two rulers at all? The capital ratio trusts the risk weights. The leverage ratio trusts nothing: every rupee of exposure counts the same. A bank can look fine on one and fail the other, as Godavari just did in its D-S-I-B version.
+N079 · Why two rulers at all? The capital ratio trusts the risk weights. The leverage ratio trusts nothing: every rupee of exposure counts the same. A bank can look comfortable on one and fail the other: Godavari's twelve point four percent total capital looks healthy, yet as a D-S-I-B its leverage falls short.
 > 1 S: the two rulers side by side, one with weights, one plain · 2 C: card "C-R-A-R trusts weights · leverage trusts none"
 
 N080 · There's a second blind spot, and it isn't about weights. The capital ratio counts only three risks. Which three?

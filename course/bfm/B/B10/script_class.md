@@ -461,7 +461,7 @@ N091 · Third is Edward Altman's Zed-score from nineteen sixty-eight. A statisti
 > 1 S: Zed-score thermometer with three coloured zones [F35, F37]
 
 N091a · It uses five ratios, and it is an objective, statistical score for companies, not individuals. In Altman's own test it flagged failing firms correctly about ninety-five percent of the time one year before failure, and about seventy-two percent two years before.
-> 1 N: "5 ratios · companies, not individuals · objective" · 2 C: card "Altman 1968: ~95 % one year before · ~72 % two years before" [F35] (coaching keys say '12 months': teach the paper's one-to-two-year figures)
+> 1 N: "5 ratios · companies, not individuals · objective" · 2 C: card "Altman 1968: ~95 % one year before · ~72 % two years before" [F37]
 
 
 N092 · Does a high Zed-score mean high risk, like a high fever? Many think so. It's the exact opposite.
@@ -580,12 +580,12 @@ N108l · Bank capital covers Expected Loss is false. Bank capital absorbs Unexpe
 
 ## Close
 
-N109 · Now mix them, the exam way. One. A borrower's recovery rate is eighty percent. What L-G-D goes into the formula?
-> 1 C: mixed check "1. Recovery 80 % → LGD?" · H: 3 s
+N109 · Now mix them, the exam way. One. A credit conversion factor changes which of the three: P-D, L-G-D or E-A-D?
+> 1 C: mixed check "1. CCF changes PD, LGD or EAD?" · H: 3 s
 
 
-N110 · Twenty percent. Two: who sets prudential limits on large exposures. C-R-M-C or Credit Department?
-> 1 N: "1. LGD = 100 − 80 = 20 % ✓" · 2 S: card "2. Prudential limits: CRMC or Credit Dept?" · H: 3 s
+N110 · E-A-D: it turns the undrawn part into exposure. Two: who sets prudential limits on large exposures. C-R-M-C or Credit Department?
+> 1 N: "1. EAD ✓" · 2 S: card "2. Prudential limits: CRMC or Credit Dept?" · H: 3 s
 
 
 N111 · C-R-M-C. Three: which model treats equity as a call option on firm assets?
