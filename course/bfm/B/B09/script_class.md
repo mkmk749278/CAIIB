@@ -1,11 +1,13 @@
 # B09 · "Who watches the dealers: market risk organised and controlled" · CLASS EDITION (script c1, with cue sheet)
 
+- **c1.1 (2026-12-15)**: re-based on RBI's Guidance Note of 28 Nov 2025 (the 2002 note is repealed): four tiers with the
+  market risk group, RMC approves limits, mandatory leave (14 days = old), five report qualities unranked; round Q4, Q5, Q8 replaced.
 - **c1 (2026-12-15)**: first full script, written by Claude from the fact sheet, with the past-question pass built in
   (four past-exam mentions, a risk-report case just before the round, a past-exam round of eight). Module B batch 7.
 
 - **Syllabus**: B4.1, B4.2, B4.3 (monitoring, control, reporting; measurement is B09b with B03), B4.4, B4.5. **Facts**:
   `research/bfm/facts/B4.1-B4.5_B09.md`; rows cited as [F12].
-- **Rule version (opening card)**: "RBI Guidance Note on Market Risk Management (12 Oct 2002, indicative) · RBI
+- **Rule version (opening card)**: "RBI Guidance Note on Market Risk Management (28 Nov 2025) · RBI
   (Commercial Banks – Asset Liability Management) Directions, 2025 · Capital Adequacy Directions, 2025 (as updated 7 Oct
   2026) · as at 31 December 2026".
 - **Method**: `research/pedagogy/teaching_method.md`: one picture (Godavari Bank's treasury floor, figures
@@ -54,8 +56,8 @@ N005 · Tonight's question is a different one. Somebody at Godavari is holding t
 N006 · First, what is market risk? Before I say it, what could make Kiran's bonds lose value by this afternoon?
 > 1 S: Kiran's screen, a bond price ticking · H: 5 s
 
-N007 · Interest rates, mostly. R-B-I's words: market risk is the possibility of loss caused by changes in market variables. And the Basel definition names four: interest rates, exchange rates, share prices and commodity prices.
-> 1 C: definition card "market risk = loss from changes in market variables" [F2] · 2 S: four arrows into a price "interest rates · exchange rates · shares · commodities" · 3 B: circle "four"
+N007 · Interest rates, mostly. R-B-I's words: market risk is the risk of losses arising from movements in market prices: interest rates, securities, exchange rates, share prices. The Basel definition names four factors: interest rates, exchange rates, share prices and commodity prices.
+> 1 C: definition card "market risk = losses from movements in market prices" [F2] · 2 S: four arrows into a price "interest rates · exchange rates · shares · commodities" · 3 B: circle "four"
 
 N008 · Not just the level, the swings too. R-B-I's text includes the volatility of those prices. A calm market and a jumpy one at the same rate carry different risk.
 > 1 S: two price lines, one calm, one jagged, ending at the same level [F2]
@@ -95,23 +97,23 @@ N018 · Interest rates, exchange rates, share prices, commodity prices. And insi
 N019 · From memory: on a swap, which side carries the credit risk?
 > 1 S: the swap picture, tags blank · H: 4 s
 
-N020 · The side the swap is worth money to. Now the people. R-B-I's market-risk Guidance Note of two thousand two lays out the set-up. R-B-I called its tools indicative, a model for banks to adapt, and the set-up it draws is the one the exam asks about.
-> 1 C: card "Guidance Note on Market Risk Management, Oct 2002 · R-B-I: 'indicative'" [F1] · 2 S: the staircase appears, steps blank
+N020 · The side the swap is worth money to. Now the people. R-B-I's Guidance Note on Market Risk Management, issued in November twenty twenty-five, lays out the set-up. It replaced the old note of two thousand two, and some of the old note's figures still float around in practice books; I'll flag them.
+> 1 C: card "Guidance Note on Market Risk Management, 28 Nov 2025 · the 2002 note repealed" [F1] · 2 S: the staircase appears, steps blank
 
-N021 · Four steps, top down. The Board. The Risk Management Committee. The Asset Liability Management Committee, ALCO. And the ALM support group. Which step do you think sets the limits?
-> 1 S: the four steps fill "Board · R-M-C · ALCO · support group" [F6] · H: 4 s
+N021 · Four steps, top down. The Board. The Risk Management Committee. The Asset Liability Management Committee, ALCO. And the market risk group, or middle office. Which step do you think sets the limits?
+> 1 S: the four steps fill "Board · R-M-C · ALCO · market risk group / middle office" [F6] · H: 4 s
 
 N022 · The Board, at the very top. It owns the risk policy and sets the limits for liquidity, interest rate, foreign exchange and equity price risk.
 > 1 C: rule card "Board: overall responsibility · risk policy · limits for liquidity, rates, FX, equity" [F7]
 
-N023 · Just below, the Risk Management Committee: a committee of the Board, with the C-E-O and the heads of credit, market and operational risk. It writes the market-risk rules, and it reviews and approves the limits, stop-losses included.
-> 1 C: rule card "R-M-C: Board sub-committee · approves limits and stop-losses · robust models · independent risk managers" [F8]
+N023 · Just below, the Risk Management Committee: a committee of the Board, with members such as the C-E-O, the chief risk officer, and the heads of credit, market and operational risk. It writes the market-risk rules, and it reviews and approves the limits, stop-losses included.
+> 1 C: rule card "R-M-C: Board sub-committee (C-E-O, C-R-O, risk heads) · approves limits and stop-losses · robust models · independent risk managers" [F8]
 
-N024 · Then ALCO, headed by the C-E-O, or the chairman and managing director, the C-M-D, or an executive director. ALCO runs the business inside the Board's limits: it prices deposits and loans, chooses the maturity mix, sets the bank's view on rates, the funding policy and transfer pricing.
-> 1 C: rule card "ALCO: keeps to the limits · pricing · maturity mix · rate view · funding · transfer pricing · headed by the C-E-O / C-M-D or E-D" [F9]
+N024 · Then ALCO, the top working committee for the balance sheet. It keeps the bank inside the Board's limits and sets the business strategy to match the bank's appetite for risk. Its usual agenda you'll meet in Module D: pricing deposits and loans, the maturity mix, the view on rates, funding, transfer pricing.
+> 1 C: rule card "ALCO: top operational unit · keeps to the Board's limits · strategy within risk appetite" [F9] · 2 N: "its agenda in detail: D01b"
 
-N025 · And the support group: operating staff who analyse the numbers, run the what-if simulations, and report to ALCO.
-> 1 C: card "ALM support group: analyse · simulate · report to ALCO" [F10]
+N025 · And the fourth step, the market risk group or middle office, we'll meet on the floor in a minute. One small trap: the liquidity rules put an A-L-M support group, an asset liability management support group, in that fourth place instead.
+> 1 C: card "market risk: 4th step = market risk group / middle office · liquidity rules: A-L-M support group" [F6, F10]
 
 N026 · Now the floor itself, three rooms. The front office is the dealing room, where Kiran trades. Here's a scene. Kiran agrees a big bond deal on the phone at four in the afternoon. Who should send the written confirmation to the other bank?
 > 1 S: the three rooms light up "front · middle · back" · 2 S: Kiran on the phone, a clock at 4 PM · H: 5 s
@@ -122,20 +124,20 @@ N027 · Not Kiran. The back office issues and receives every confirmation. If a 
 N028 · What else does the back office own? Reconciling the bank's nostro and vostro accounts promptly; taking market rates from sources outside the dealing room, so dealers don't value their own positions; reporting limit usage; and making payments under at least two people's control.
 > 1 C: list card "back office: confirmations · nostro and vostro reconciliation · independent rates · limit reports · payments under dual control" [F13]
 
-N029 · And the dealers sign up to rules too. A written undertaking to the dealing-room manual: the FEDAI code of conduct, the bank's limits and R-B-I's, brokers only from the approved panel, no gifts from brokers, the dealing hours and the overnight cut-off.
-> 1 C: card "dealer's undertaking: FEDAI code · limits · approved brokers · no gifts · hours" [F12]
+N029 · And the dealers sign up to rules too. A written undertaking to the dealing-room manual: the codes of conduct of FEDAI and FIMMDA, the bank's limits and R-B-I's, brokers only from the approved panel, no gifts from brokers, the dealing hours and the overnight cut-off.
+> 1 C: card "dealer's undertaking: FEDAI and FIMMDA codes · limits · approved brokers · no gifts · hours" [F12]
 
-N030 · One rule surprises people. Every dealer must take at least one leave of fourteen days in a row, every year. Why would a bank insist on that?
-> 1 S: a calendar with fourteen days ringed · H: 5 s
+N030 · One rule surprises people. Dealers must take a mandatory leave, and banks rotate their staff. Why would a bank insist on that?
+> 1 S: a calendar with a block of days ringed · H: 5 s
 
-N031 · Because a hidden deal needs someone to keep hiding it. Two weeks away, someone else runs the book, and anything hidden tends to surface.
-> 1 C: rule card "≥ 14 days' continuous leave a year" [F12] · 2 B: circle "14"
+N031 · Because a hidden deal needs someone to keep hiding it. With the dealer away, someone else runs the book, and anything hidden tends to surface. The old note of two thousand two put a figure on it, fourteen days in a row; today's note simply says the mandatory leave rule and the bank's rotation policy.
+> 1 C: rule card "mandatory leave + staff rotation" [F12] · 2 C: trap card "'at least 14 days' = the repealed 2002 note" [F1]
 
 N032 · The middle room is the middle office, Lata's desk. Its job: watch, measure, analyse and report market risk, independently. To whom does Lata report: the head of treasury, or ALCO?
 > 1 S: Lata's desk between the two rooms · H: 5 s
 
-N033 · To ALCO, and independently of the treasury. If she reported to the treasury head, she'd be judging her own boss's desk. Where a bank has no formal middle office, risk control must still sit in a department independent of treasury.
-> 1 C: rule card "middle office → ALCO, independent of treasury" [F11] · 2 C: trap card "middle office reports to the head of treasury ✗"
+N033 · To ALCO, and independently of the treasury. If she reported to the treasury head, she'd be judging her own boss's desk. Every day she also checks how much the book would lose for a tiny rate move against its limit.
+> 1 C: rule card "middle office → ALCO, independent of treasury · daily sensitivity check against limits" [F11] · 2 C: trap card "middle office reports to the head of treasury ✗"
 
 N034 · Where do new products come in? Every desk works inside an approved Market Risk Product Programme: the procedures, limits and controls for each product.
 > 1 C: card "Market Risk Product Programme: procedures · limits · controls, product by product" [F14]
@@ -150,7 +152,7 @@ N037 · A quick check. Why must the back office, and not the dealer, send the co
 > 1 S: a confirmation slip hovering between two rooms · H: 4 s
 
 N038 · So that no deal can stay unrecorded or hidden; the person who traded never checks his own trade.
-> 1 S: the slip drops into the back office · 2 M: node 2 "Board · R-M-C · ALCO · support group · front / middle / back · P-T-M" · H: 1 s
+> 1 S: the slip drops into the back office · 2 M: node 2 "Board · R-M-C · ALCO · market risk group · front / middle / back · P-T-M" · H: 1 s
 
 N039 · The middle office's list of duties came up in December twenty twenty-six: independent monitoring, checking the limits, marking positions to market, stress tests and reporting.
 > 1 C: past-exam tag "Dec 2026 · middle-office functions"
@@ -166,13 +168,13 @@ N041 · The Risk Management Committee approves; the middle office watches and re
 N042 · Three kinds. A limit on sensitivity: how much the book loses for a tiny move in rates, one-hundredth of a percent, called the basis point value. A V-a-R limit: how big a bad day may be. And a stop-loss: once losses reach a set amount, the position is cut.
 > 1 C: limits board fills "sensitivity (B-P-V) · V-a-R · stop-loss" [F15] · 2 N: "B-P-V: Module C later; V-a-R: next class"
 
-N043 · R-B-I's note makes the first two mandatory for trading books, measured daily, and wants a stop-loss or a management action trigger on every activity that is marked to market.
-> 1 C: rule card "mandatory: sensitivity + V-a-R limits · measured daily · stop-loss on every M-T-M book" [F15]
+N043 · R-B-I's note makes the first two compulsory for every marked-to-market trading activity, measured daily, and wants a stop-loss or an action trigger, approved by top management, on each of them too.
+> 1 C: rule card "compulsory: sensitivity + V-a-R limits · measured daily · stop-loss on every M-T-M activity, approved by top management" [F15]
 
-N044 · How often are the limits themselves set? Once a year, on the desk's request, by the bank's risk policy committee, judging the dealers' experience, the controls, audit ratings and earnings.
-> 1 C: card "limits renewed annually · judged on experience, controls, audit, revenue" [F15]
+N044 · How often are the limits themselves set? Once a year, the requests go to the Risk Management Committee, which weighs the dealers' capacity, the controls, the audit ratings and the earnings.
+> 1 C: card "limits renewed annually by the R-M-C · capacity, controls, audit, revenue" [F15]
 
-N045 · And the V-a-R limit is set top down: one figure for the whole trading portfolio, forex, gold and derivatives included, then split desk by desk.
+N045 · And the V-a-R limit is set top down by top management: one figure for the whole trading portfolio, forex, gold and derivatives included, then split desk by desk.
 > 1 S: one big V-a-R number splitting into desk boxes "bonds · forex · derivatives" [F19]
 
 N046 · Now a bad afternoon. Kiran's book is down ninety lakh rupees, and his stop-loss is one crore. Rates keep rising. By four o'clock the loss is one crore and ten lakh. What happens?
@@ -184,33 +186,33 @@ N047 · Lata's screen flags it, and she reports it upward, not to Kiran's own de
 N048 · Who checks the computer models that price Kiran's bonds and measure his risk?
 > 1 S: a model box with gears · H: 4 s
 
-N049 · Not the person who wrote them. Every model is documented, certified by someone other than its coder, validated in writing by people independent of its builders, and its assumptions are reviewed every year. Spreadsheets too.
-> 1 C: rule card "models: documented · certified by someone other than the coder · independent validation · assumptions reviewed yearly" [F17]
+N049 · Not the people who built them. The Risk Management Committee runs the model control policy; every model is fully documented, validated independently, and its assumptions are reviewed every year.
+> 1 C: rule card "models: R-M-C's control policy · documented · independent validation · assumptions reviewed yearly" [F17]
 
-N050 · Prices are checked too: every deal must be done and revalued at the market rate, and the rates are verified independently. And stress tests run preferably every quarter, for trading and accrual books alike.
-> 1 C: card "rate reasonability: market rates, verified independently · stress tests preferably quarterly" [F16]
+N050 · Prices are checked too: every deal must be done and revalued at the market rate, and the rates are verified independently. And stress tests run preferably every quarter, for the trading book and the banking book alike.
+> 1 C: card "rate reasonability: market rates, verified independently · stress tests preferably quarterly, trading and banking books" [F16]
 
 N051 · Why stress tests at all, if there's a V-a-R? V-a-R needs long history and can fail in extreme markets. A stress test asks what a big shock would do, so it complements V-a-R, never replaces it.
 > 1 C: card "V-a-R: normal markets · stress test: the shock · complements, not a substitute" [F19]
 
-N052 · Then the reports, from Kiran's desk up to the C-E-O. R-B-I lists the qualities of a senior management report in order of importance. Which would you put first?
-> 1 S: a blank report card with five lines · H: 5 s
+N052 · Then the reports, from Kiran's desk up to the C-E-O. R-B-I names five qualities a good risk report should have. How many can you name?
+> 1 S: a blank report card with five lines · H: 6 s
 
-N053 · Timely. Then reasonably accurate. Then it highlights where the risk is concentrated. Then it carries written commentary. And last, concise. A perfect report that arrives too late is useless.
-> 1 C: report card "1 timely · 2 reasonably accurate · 3 concentrations · 4 commentary · 5 concise" [F18] · 2 B: circle "1 timely"
+N053 · Timely; reasonably accurate; it highlights where the risk is concentrated; it carries written commentary; and it's concise. A perfect report that arrives too late is useless. Older books rank these in order of importance; today's note just lists them.
+> 1 C: report card "timely · reasonably accurate · concentrations · commentary · concise" [F18] · 2 C: trap card "'in order of importance' = the 2002 note" [F1]
 
 N054 · A check. Kiran's team wrote a new pricing model. Kiran says his colleague, who wrote the code, has already tested it. Enough?
 > 1 S: a model box with a tick from "the coder" · H: 4 s
 
-N055 · No. Certification has to come from someone other than the coder, and validation from people independent of the desk.
-> 1 S: the tick is struck out · 2 M: node 3 "limits: sensitivity · V-a-R · stop-loss · daily · breach reported independently · model checks · report order" · H: 1 s
+N055 · No. Validation has to be independent of the people who built the model.
+> 1 S: the tick is struck out · 2 M: node 3 "limits: sensitivity · V-a-R · stop-loss · daily · breach reported independently · model checks · five report qualities" · H: 1 s
 
 ## Chapter 4 · When nobody wants to buy, and cutting the risk
 
-N056 · From memory: the first quality of a senior management report?
+N056 · From memory: one quality a good risk report must have?
 > 1 S: the report card, blank · H: 3 s
 
-N057 · Timely. Now, imagine Kiran must sell a bond in a hurry, and nobody is bidding. The price on his screen says one thing; the deal he can actually do is far worse. What's that risk called?
+N057 · Timely, for one. Now, imagine Kiran must sell a bond in a hurry, and nobody is bidding. The price on his screen says one thing; the deal he can actually do is far worse. What's that risk called?
 > 1 S: the crowded market hall empties · H: 5 s
 
 N058 · Market liquidity risk. R-B-I's definition: the risk that a bank can't easily offset or eliminate a position at the prevailing market price, because the market lacks depth or is disrupted.
@@ -222,8 +224,8 @@ N059 · Don't mix it with funding liquidity risk: not having the cash to meet pa
 N060 · Two shapes of it. Sometimes only one bond is stuck, an odd old issue nobody trades, while everything else trades freely. Sometimes the whole market dries up, as in a crisis. Asset-specific, and market-wide.
 > 1 S: one locked box in a busy hall · then an empty hall [F22] · 2 C: card "asset-specific · market-wide"
 
-N061 · And why does it matter for the risk numbers? The longer a position takes to sell, the longer it sits exposed to price moves. R-B-I's note says the holding period depends on the liquidity of the instrument and the market, and V-a-R changes with it.
-> 1 C: card "less liquid → longer holding period → bigger risk" [F21]
+N061 · And why does it matter for the risk numbers? The longer a position takes to sell, the longer it sits exposed to price moves. R-B-I's note lets a bank adjust its V-a-R for the liquidity of each kind of asset.
+> 1 C: card "less liquid → longer to exit → bigger risk · V-a-R adjusted for liquidity" [F21]
 
 N062 · So a careful desk avoids owning a big share of any one issue, thinly traded papers, odd maturities, and markets where everyone sits on the same side.
 > 1 C: list card "avoid: a large share of one issue · thinly traded papers · odd tenors · one-way markets" [F22]
@@ -295,23 +297,23 @@ N082 · The Board. Two. To whom does the middle office report?
 N083 · To ALCO, independently of treasury. Three. Which office issues and receives deal confirmations?
 > 1 S: ✓ Q2 "ALCO, not treasury" · 2 S: Q3 · H: 3 s
 
-N084 · The back office. Four. The minimum continuous leave a dealer must take each year?
+N084 · The back office. Four. Who sets the bank-wide V-a-R limit before it's split across the desks?
 > 1 S: ✓ Q3 "back office" · 2 S: Q4 · H: 3 s
 
-N085 · Fourteen days. Five. Who heads ALCO?
-> 1 S: ✓ Q4 "14 days" · 2 S: Q5 · H: 3 s
+N085 · Top management. Five. Under today's note, what's the fourth step of the set-up, below ALCO?
+> 1 S: ✓ Q4 "top management" · 2 S: Q5 · H: 3 s
 
-N086 · The C-E-O, the C-M-D or an executive director. Six. The risk that a bank can't sell a position at the market price because the market is thin: its name?
-> 1 S: ✓ Q5 "C-E-O / C-M-D or E-D" · 2 S: Q6 · H: 4 s
+N086 · The market risk group, or middle office. Six. The risk that a bank can't sell a position at the market price because the market is thin: its name?
+> 1 S: ✓ Q5 "market risk group / middle office" · 2 S: Q6 · H: 4 s
 
 N087 · Market liquidity risk. Seven. How often should stress tests preferably be run?
 > 1 S: ✓ Q6 "market liquidity risk" · 2 S: Q7 · H: 3 s
 
-N088 · Quarterly. Eight. In R-B-I's order of qualities for a senior management risk report, which comes last?
+N088 · Quarterly. Eight. Dealers sign up to the codes of conduct of which two bodies?
 > 1 S: ✓ Q7 "quarterly" · 2 S: Q8 · H: 3 s
 
-N089 · Concise. Missed a who-does-what? Chapter two. A limit, a test or a report? Chapter three. A liquidity name? Chapter four.
-> 1 S: ✓ Q8 "concise" · 2 N: "who → ch 2 · limits / tests / reports → ch 3 · liquidity → ch 4"
+N089 · FEDAI and FIMMDA. Missed a who-does-what? Chapter two. A limit, a test or a report? Chapter three. A liquidity name? Chapter four.
+> 1 S: ✓ Q8 "FEDAI · FIMMDA" · 2 N: "who → ch 2 · limits / tests / reports → ch 3 · liquidity → ch 4"
 
 ## The floor from memory
 
@@ -321,10 +323,10 @@ N090 · From memory: the four factors, and the risk that hides inside a bond bes
 N091 · Rates, currencies, shares, commodities; and credit, by downgrade or default. The four steps, and the three rooms?
 > 1 M: node 1 fills · H: 4 s
 
-N092 · Board, Risk Management Committee, ALCO, support group; front office trades, middle office watches for ALCO, back office confirms, reconciles and pays. The limits?
+N092 · Board, Risk Management Committee, ALCO, market risk group; front office trades, middle office watches for ALCO, back office confirms, reconciles and pays. The limits?
 > 1 M: node 2 fills · H: 4 s
 
-N093 · Sensitivity and V-a-R limits measured daily, a stop-loss on every marked-to-market book, breaches reported independently, models checked by others, reports timely first. And the last piece?
+N093 · Sensitivity and V-a-R limits measured daily, a stop-loss on every marked-to-market activity, breaches reported independently, models validated by others, reports timely and concise. And the last piece?
 > 1 M: node 3 fills · H: 4 s
 
 N094 · Market liquidity, asset-specific or market-wide, apart from funding liquidity; and a hedge matched to each factor, at the cost of some upside. The floor is mapped.
@@ -332,7 +334,7 @@ N094 · Market liquidity, asset-specific or market-wide, apart from funding liqu
 
 ## Close
 
-N095 · After tonight you can name market risk's four factors and its other name, spot credit risk inside a trading book, place every person from the Board to the back office, read a limit breach the right way, rank the qualities of a risk report, and match a hedge to a risk.
+N095 · After tonight you can name market risk's four factors and its other name, spot credit risk inside a trading book, place every person from the Board to the back office, read a limit breach the right way, list the qualities of a risk report, and match a hedge to a risk.
 > 1 C: "you can now" list "four factors · price risk · downgrade and positive M-T-M · Board to back office · limits and breaches · report order · trading liquidity · hedges" (B4.1–B4.5)
 
 N096 · One sum to carry over. A desk's one-day V-a-R is two crore. Using the square root of time from the statistics class, what's its ten-day V-a-R?
