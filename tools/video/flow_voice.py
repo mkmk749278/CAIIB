@@ -52,11 +52,23 @@ def anchors(text, ids, W):
 def split_points(text, ids, W, dur):
     """cut time between each pair of lines = middle of the longest pause between them."""
     an = anchors(text, ids, W)
+    # a line of numbers only (e.g. a rate read out) has no non-number token to match: it sits between its neighbours
+    for li in range(len(ids)):
+        if li not in an and li - 1 in an and li + 1 in an and an[li + 1][0] - an[li - 1][1] >= 2:
+            an[li] = (an[li - 1][1] + 1, an[li + 1][0] - 1)
     cuts = [0.0]
     for li in range(len(ids) - 1):
         lo, hi = an[li][1], an[li + 1][0]
-        best = max(((W[k + 1]['s'] - W[k]['e'], k) for k in range(lo, hi)), default=(0, lo))
-        k = best[1]
+        # spoken numbers are not anchored, so words between two lines may be the end of one line's figure or the start
+        # of the next one's (A01 N076g: the answer after "equals" went before the pause). Share them out by the number
+        # words each side has; only when neither side has any is the cut the longest pause.
+        a_t, b_t = toks(text[ids[li]]), toks(text[ids[li + 1]])
+        nt = len(a_t) - max((i + 1 for i, t in enumerate(a_t) if not isnum(t)), default=0)
+        nl = next((i for i, t in enumerate(b_t) if not isnum(t)), len(b_t))
+        if nt or nl:
+            k = lo + round((hi - lo - 1) * nt / (nt + nl))
+        else:
+            k = max(((W[k + 1]['s'] - W[k]['e'], k) for k in range(lo, hi)), default=(0, lo))[1]
         cuts.append((W[k]['e'] + W[k + 1]['s']) / 2)
     cuts.append(dur)
     return cuts
