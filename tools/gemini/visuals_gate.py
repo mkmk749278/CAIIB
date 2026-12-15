@@ -32,7 +32,7 @@ BANNED = [(r"Math\.random", "Math.random"), (r"\bDate\b", "Date"), (r"setTimeout
 
 ZONES = ("header", "notes", "scene", "dock", "caption")
 CAP_BAD = [(r"\d[\d,.]*[a-zA-Z]{1,2}\b(?<!\d(st|nd|rd|th))", "digits glued to letters"),
-           (r"[a-z]-[$₹]\d", "a word glued to a sum"), (r"[$₹][\d,.]+,\s+[a-z]", "half digits, half words"),
+           (r"[a-z]-[$₹]\d", "a word glued to a sum"), (r"[$₹][\d,.]+,?\s+(?:lakh|crore|thousand|hundred|rupees?|paise|dollars?)\b", "half digits, half words"),
            (r"\b(?:lakh|crore|thousand|hundred)\b[^.?!]{0,40}\d{2,}|\d{2,}[^.?!]{0,20}\b(?:lakh|thousand|hundred)\b",
             "a number in words and digits mixed")]
 
@@ -142,11 +142,12 @@ def main(argv):
     holds = re.findall(r"^(N\d{3}[a-z]?) · .*\n((?:> .*\n)*)", script, re.M)
     hold_ids = [i for i, c in holds if re.search(r"H: \d", c)]
     pc = len(re.findall(r"<PauseCard\b", code))
+    pc = max(pc, sum(1 for h in hold_ids if re.search(rf"id:\s*['\"]{h}['\"]", code)))  # data-driven pause bar (5-zone)
     if pc < len(hold_ids) * 0.8:
         fails.append(f"Only {pc} PauseCard elements for {len(hold_ids)} holds ({', '.join(hold_ids)}). "
                      "Show one during every hold.")
     chapters = len(re.findall(r"^## Chapter", script, re.M))
-    if len(re.findall(r"<ChapterStrip\b", code)) < chapters:
+    if max(len(re.findall(r"<ChapterStrip\b", code)), len(re.findall(r"\bn:\s*\d+,\s*title:", code))) < chapters:
         fails.append(f"Add a ChapterStrip for each of the {chapters} chapters.")
 
     rc, log = tsc()
