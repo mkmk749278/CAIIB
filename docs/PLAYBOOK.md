@@ -731,6 +731,30 @@ never FAIL.
   the rest Hindu / South Indian. All in neutral or positive roles; every rule-breaker in the stories is unnamed. Rule
   added to lesson_spec "Voice and words" and the Gemini narration skill.
 
+- **2026-12-15 · Gemini does the work; Claude is admin, quality checker and go-between (owner: "Can we give all work to
+  Gemini? You just act as admin, quality checker and mediator between GitHub, Gemini and you").** Replaces the
+  2026-12-08 rule "You do all the work; Gemini reviews only". Why: Gemini's own audit of the Antigravity A01 cut
+  (`course/bfm/A/A1/gemini_visual_spec_r1.md`) found every collision and all three caption errors, and traced them to
+  one cause (free-placed overlays); Claude's checks confirmed each one. Writing and fixing (visuals, narration edits,
+  research hunts) go to Gemini through `handoff.py` / `batch.py`; Claude keeps what Gemini cannot do or must not
+  decide alone: the gates and checks, every fact against the primary text (Gemini's edits have carried wrong facts:
+  A15b N019a, the MIBOR gloss), the content review before a lock, renders on the runners, git, PRs and Drive. Claude
+  still fixes small things itself when a round trip would cost more than the fix. The 5-zone contract from that audit
+  is now the visuals rulebook's layout (note lane 100 px, not 81, so ≥ 80 px handwriting fits), and the gate fails a
+  layer's ink outside its band (`layout_check.py` "zone") and broken captions from the CAP table
+  (`visuals_gate.py`).
+
+- **2026-12-15 · Rounds move to GitHub, layout moves into a kit (owner: "can't we get the best output in one go, one
+  render?… are we really saving usage?").** A01 r1 → r3 showed why rounds repeat: Gemini writes ~2,400 lines it can
+  never see drawn (its sandbox has no Chromium / Node and a 10 MB download cap; r2 did not compile and its report said
+  every fix was done), the checks ran only after a full render, and every lesson re-invents its layout. Usage: Gemini
+  writing the code is a real saving, but each round of Claude carrying, checking and reading frames costs a large share
+  of writing it, so at 6–8 rounds the saving is gone. So: (1) the round runs in Actions (repo public, minutes free):
+  the worker's result comment starts gate → render → checks → fix list and Gemini's own frames back to Drive, and
+  Claude only sends the wake-up mail and does the final gate; (2) a scene kit built once and approved by the owner
+  (parts take content and beats, size themselves to zone 3, change on every beat), so a lesson is content on the kit.
+  `layout_check.py` now reads dark-theme layers (ink = 40+ levels off the page colour); before, every pixel counted.
+
 ## 8. Drive: where media lives (2026-11-19)
 - **Why**: git is for text that changes and gets reviewed. Audio, renders and PDFs are big, binary and replaced
   whole; in git they bloat every clone forever. Cloud containers are wiped, so media must live somewhere durable that

@@ -1,0 +1,143 @@
+# The Gemini visuals loop without a Claude session in the middle (owner, 2026-12-15: "proceed with the best setup;
+# that should save usage, but not lose quality; give work to Gemini where it does better").
+# Gemini saves <ID>_visuals in Drive and queues notify_claude; the owner's phone worker comments
+# "@claude [GEMINI-RESULT] CAIIB <id> visuals-fix" on the PR. That comment starts this workflow:
+#   gate   pull Gemini's code, gate it (tsc, rules, captions, zones), stills sheet, commit it to the PR branch
+#   render the cut on 18 runners (render.yml), silent until the lesson's mix.flac is in Drive
+#   report every check (sync, smoothness, sizes, 5-layer zone/layout), 12-frame sheet, watch parts; the fix list,
+#          Gemini's own frames and the next handoff request go to Drive; a short summary is commented on the PR
+# Claude then only sends the [GEMINI-HANDOFF] wake-up email, and does the final quality gate when Gemini says PASS.
+# A gate failure skips the render and sends the gate's list straight back.
+name: visuals-check
+on:
+  issue_comment:
+    types: [created]
+  workflow_dispatch:
+    inputs:
+      lesson:
+        description: "lesson / composition id (e.g. A01)"
+        required: true
+      pr:
+        description: "PR number the loop reports to"
+        required: true
+
+permissions:
+  contents: write
+  pull-requests: write
+  issues: write
+
+concurrency:
+  group: visuals-check-${{ github.event.issue.number || inputs.pr }}
+  cancel-in-progress: false
+
+env:
+  GDRIVE_RCLONE_TOKEN: ${{ secrets.GDRIVE_RCLONE_TOKEN }}
+
+jobs:
+  gate:
+    if: >-
+      github.event_name == 'workflow_dispatch' ||
+      (github.event.issue.pull_request && github.event.comment.author_association == 'OWNER' &&
+       contains(github.event.comment.body, '[GEMINI-RESULT]') && contains(github.event.comment.body, 'visuals'))
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    outputs:
+      ok: ${{ steps.g.outputs.ok }}
+      round: ${{ steps.g.outputs.round }}
+      lines: ${{ steps.g.outputs.lines }}
+      name: ${{ steps.g.outputs.name }}
+      lesson: ${{ steps.w.outputs.lesson }}
+      pr: ${{ steps.w.outputs.pr }}
+      ref: ${{ steps.w.outputs.ref }}
+      audio: ${{ steps.w.outputs.audio }}
+    steps:
+      - id: w
+        name: Which lesson and branch
+        env:
+          GH_TOKEN: ${{ github.token }}
+          BODY: ${{ github.event.comment.body }}
+        run: |
+          pr="${{ github.event.issue.number || inputs.pr }}"
+          lesson="${{ inputs.lesson }}"
+          if [ -z "$lesson" ]; then
+            lesson=$(printf '%s' "$BODY" | grep -oiE 'CAIIB +[a-d][0-9]{2}[a-z]?c?\b' | head -1 | awk '{print $2}')
+            lesson=$(printf '%s' "$lesson" | sed -E 's/^([a-dA-D])/\U\1/')
+          fi
+          [ -n "$lesson" ] || { echo "::error::no lesson id in the comment"; exit 1; }
+          ref=$(gh api "repos/${{ github.repository }}/pulls/$pr" --jq .head.ref)
+          echo "lesson=$lesson" >> "$GITHUB_OUTPUT"; echo "audio=audio/${lesson,,}" >> "$GITHUB_OUTPUT"; echo "pr=$pr" >> "$GITHUB_OUTPUT"; echo "ref=$ref" >> "$GITHUB_OUTPUT"
+          echo "lesson $lesson, PR $pr, branch $ref"
+      - uses: actions/checkout@v4.2.2
+        with:
+          ref: ${{ steps.w.outputs.ref }}
+      - uses: actions/setup-node@v4.1.0
+        with:
+          node-version: "22"
+          cache: npm
+          cache-dependency-path: video/package-lock.json
+      - name: Install
+        timeout-minutes: 10
+        run: cd video && npm ci --no-audit --no-fund && pip install --quiet pillow numpy
+      - id: g
+        name: Pull Gemini's code and gate it
+        run: python3 tools/gemini/visuals_ci.py gate "${{ steps.w.outputs.lesson }}" --pr "${{ steps.w.outputs.pr }}"
+      - name: Commit the gated code to the PR branch
+        if: steps.g.outputs.ok == 'true'
+        run: |
+          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add "video/src/${{ steps.w.outputs.lesson }}.tsx" video/src/Root.tsx
+          git diff --cached --quiet || { git commit -qm "${{ steps.w.outputs.lesson }} visuals r${{ steps.g.outputs.round }} (Gemini, gated by visuals-check)"; git push -q; }
+      - name: "Gate failed, tell the PR"
+        if: steps.g.outputs.ok != 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api "repos/${{ github.repository }}/issues/${{ steps.w.outputs.pr }}/comments" -F body=@summary.md >/dev/null
+
+  render:
+    needs: gate
+    if: needs.gate.outputs.ok == 'true'
+    uses: ./.github/workflows/render.yml
+    secrets: inherit
+    with:
+      comp: ${{ needs.gate.outputs.lesson }}
+      video: ${{ needs.gate.outputs.lesson }}
+      lines: ${{ needs.gate.outputs.lines }}
+      audio_dir: ${{ needs.gate.outputs.audio }}
+      scale: "2/3"
+      runners: "18"
+      name: ${{ needs.gate.outputs.name }}
+      ref: ${{ needs.gate.outputs.ref }}
+
+  report:
+    needs: [gate, render]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 240
+    steps:
+      - uses: actions/checkout@v4.2.2
+        with:
+          ref: ${{ needs.gate.outputs.ref }}
+      - uses: actions/setup-node@v4.1.0
+        with:
+          node-version: "22"
+          cache: npm
+          cache-dependency-path: video/package-lock.json
+      - name: Install
+        timeout-minutes: 10
+        run: |
+          cd video && npm ci --no-audit --no-fund && pip install --quiet pillow numpy
+          # no apt (it hung on runners before): Remotion ships ffmpeg and ffprobe
+          mkdir -p "$HOME/bin"
+          for t in ffmpeg ffprobe; do printf '#!/bin/sh\nexec npx --prefix %s remotion %s "$@"\n' "$PWD" "$t" > "$HOME/bin/$t"; chmod +x "$HOME/bin/$t"; done
+          echo "$HOME/bin" >> "$GITHUB_PATH"
+      - name: Every check, Gemini's frames, fix list and handoff to Drive
+        run: >-
+          python3 tools/gemini/visuals_ci.py report "${{ needs.gate.outputs.lesson }}" "${{ needs.gate.outputs.round }}"
+          "${{ needs.gate.outputs.name }}" --pr "${{ needs.gate.outputs.pr }}"
+      - name: Summary on the PR
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          [ -f summary.md ] || echo "**${{ needs.gate.outputs.lesson }} r${{ needs.gate.outputs.round }}: report step failed**, see ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}" > summary.md
+          cat summary.md >> "$GITHUB_STEP_SUMMARY"
+          gh api "repos/${{ github.repository }}/issues/${{ needs.gate.outputs.pr }}/comments" -F body=@summary.md >/dev/null

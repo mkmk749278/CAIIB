@@ -1,0 +1,699 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CAIIB BFM A01 — 5-Zone Visual System Prototype</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg-canvas: #0b1426;
+      --bg-card: #111f38;
+      --bg-card-deep: #0d182e;
+      --border-subtle: rgba(148, 163, 184, 0.22);
+      --gold: #eab308;
+      --gold-soft: rgba(234, 179, 8, 0.14);
+      --green: #22c55e;
+      --green-soft: rgba(34, 197, 94, 0.14);
+      --red: #f43f5e;
+      --red-soft: rgba(244, 63, 94, 0.14);
+      --cyan: #38bdf8;
+    }
+    body {
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      background: #060b16;
+      color: #f8fafc;
+    }
+    .font-mono-num {
+      font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+      font-variant-numeric: tabular-nums;
+    }
+    .font-hand {
+      font-family: 'Caveat', cursive;
+    }
+    /* Strict 16:9 Broadcast Stage with 5 Non-Overlapping Grid Zones */
+    .stage-frame {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      background:
+        radial-gradient(circle at 50% 0%, rgba(30, 58, 138, 0.28), transparent 60%),
+        linear-gradient(180deg, #0c172c 0%, #091224 100%);
+      background-size: 100% 100%;
+      overflow: hidden;
+      display: grid;
+      grid-template-rows: 8.5% 7.5% 58% 12.5% 13.5%;
+      border: 1px solid rgba(148, 163, 184, 0.2);
+    }
+    .stage-grid-bg {
+      position: absolute;
+      inset: 0;
+      background-image:
+        linear-gradient(rgba(148, 163, 184, 0.045) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(148, 163, 184, 0.045) 1px, transparent 1px);
+      background-size: 4% 7.11%;
+      pointer-events: none;
+    }
+    .zone {
+      position: relative;
+      z-index: 2;
+      min-height: 0;
+      min-width: 0;
+      display: flex;
+      align-items: center;
+      padding: 0 3.2%;
+      box-sizing: border-box;
+    }
+    .show-zones .zone {
+      outline: 1.5px dashed rgba(56, 189, 248, 0.65);
+      outline-offset: -2px;
+    }
+    .zone-label {
+      display: none;
+      position: absolute;
+      top: 2px;
+      right: 6px;
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      color: #38bdf8;
+      background: rgba(6, 11, 22, 0.85);
+      padding: 1px 6px;
+      border-radius: 4px;
+      pointer-events: none;
+      z-index: 20;
+    }
+    .show-zones .zone-label {
+      display: block;
+    }
+    /* Smooth monotonic transitions (zero ping-pong sway) */
+    .reveal-item {
+      opacity: 0;
+      transform: translateY(8px);
+      transition: opacity 0.42s cubic-bezier(0.22, 1, 0.36, 1), transform 0.42s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .reveal-item.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    .flow-dash {
+      stroke-dasharray: 8 6;
+      animation: dashMove 1.2s linear infinite;
+    }
+    @keyframes dashMove {
+      to { stroke-dashoffset: -28; }
+    }
+    .paused .flow-dash {
+      animation-play-state: paused;
+    }
+    .caption-word {
+      transition: color 0.12s ease;
+    }
+    .caption-word.active {
+      color: #facc15;
+    }
+    .caption-word.spoken {
+      color: #ffffff;
+    }
+    .caption-word.upcoming {
+      color: #cbd5e1;
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col items-center justify-start p-3 sm:p-5 gap-4">
+  <!-- Top Controls Header -->
+  <header class="w-full max-w-5xl flex flex-wrap items-center justify-between gap-3">
+    <div>
+      <div class="flex items-center gap-2">
+        <span class="px-2 py-0.5 text-xs font-bold uppercase tracking-wider rounded bg-amber-500/20 text-amber-300 border border-amber-400/30">CAIIB · BFM · A01</span>
+        <h1 class="text-base sm:text-lg font-bold text-slate-100">5-Zone Non-Overlapping Visual Prototype</h1>
+      </div>
+      <p class="text-xs text-slate-400 mt-0.5">Rebuilds all 5 scenes where Antigravity's cut collided — using strict flex/grid zones &amp; custom diagrams.</p>
+    </div>
+    <div class="flex items-center gap-2 flex-wrap">
+      <button id="btnPlay" class="px-3.5 py-1.5 rounded-lg bg-amber-400 hover:bg-amber-300 text-slate-950 font-semibold text-xs sm:text-sm transition cursor-pointer">Pause</button>
+      <button id="btnRestart" class="px-3 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-200 font-medium text-xs sm:text-sm border border-slate-700 transition cursor-pointer">Restart</button>
+      <button id="btnZones" class="px-3 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-sky-300 font-medium text-xs sm:text-sm border border-sky-500/40 transition cursor-pointer">Show 5-Zone Grid</button>
+    </div>
+  </header>
+
+  <!-- 16:9 Broadcast Preview Frame -->
+  <main class="w-full max-w-5xl">
+    <div id="stage" class="stage-frame rounded-xl shadow-2xl">
+      <div class="stage-grid-bg"></div>
+
+      <!-- ZONE 1: Header / Progress Bar (8.5%) -->
+      <div class="zone justify-between border-b border-slate-800/70">
+        <span class="zone-label">ZONE 1 · HEADER (8.5%)</span>
+        <div class="flex items-center gap-2.5">
+          <span class="text-amber-400 font-bold tracking-wider text-[11px] sm:text-xs md:text-sm">MODULE A · CLASS 2</span>
+          <div id="chapterDots" class="flex items-center gap-1.5"></div>
+        </div>
+        <div id="headerRight" class="flex items-center gap-2"></div>
+      </div>
+
+      <!-- ZONE 2: Dedicated Handwritten Teacher Note Lane (7.5%) -->
+      <div class="zone justify-center">
+        <span class="zone-label">ZONE 2 · TEACHER NOTE LANE (7.5%)</span>
+        <div id="noteLane" class="font-hand text-amber-300 text-lg sm:text-2xl md:text-3xl tracking-wide text-center truncate transition-opacity duration-300"></div>
+      </div>
+
+      <!-- ZONE 3: Main Visual Stage — Flex/Grid Only, Zero Absolute Overlaps (58%) -->
+      <div class="zone items-stretch py-1.5">
+        <span class="zone-label">ZONE 3 · MAIN STAGE — FLEX/GRID ONLY (58%)</span>
+        <div id="mainStage" class="w-full h-full flex items-center justify-center"></div>
+      </div>
+
+      <!-- ZONE 4: Dedicated Callout / Exam-Badge / Rule Dock (12.5%) -->
+      <div class="zone justify-center">
+        <span class="zone-label">ZONE 4 · CALLOUT &amp; EXAM BADGE DOCK (12.5%)</span>
+        <div id="calloutDock" class="w-full flex items-center justify-center gap-3"></div>
+      </div>
+
+      <!-- ZONE 5: Bottom Karaoke Caption Bar (13.5%) -->
+      <div class="zone justify-center pb-1.5">
+        <span class="zone-label">ZONE 5 · KARAOKE CAPTION BAR (13.5%)</span>
+        <div class="w-full max-w-4xl bg-slate-950/85 border border-amber-400/45 rounded-lg px-4 py-1.5 sm:py-2 text-center shadow-inner">
+          <p id="captionText" class="text-xs sm:text-sm md:text-base lg:text-lg font-semibold leading-snug tracking-tight"></p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Timeline Scrubber & Scene Tabs -->
+    <div class="mt-3 bg-slate-900/90 border border-slate-800 rounded-xl p-3 flex flex-col gap-3">
+      <div class="flex items-center gap-3">
+        <span id="timeDisplay" class="font-mono-num text-xs text-amber-300 w-24 shrink-0">00:00 / 00:45</span>
+        <input id="scrubber" type="range" min="0" max="450" value="0" class="w-full accent-amber-400 cursor-pointer h-1.5 bg-slate-700 rounded-lg" />
+      </div>
+
+      <div id="sceneTabs" class="grid grid-cols-1 sm:grid-cols-5 gap-2"></div>
+
+      <!-- Fix Comparison Strip -->
+      <div id="fixNote" class="rounded-lg bg-slate-950/70 border border-slate-800 px-3 py-2 text-xs text-slate-300 flex flex-wrap items-center justify-between gap-2"></div>
+    </div>
+  </main>
+
+  <script>
+    const SCENES = [
+      {
+        id: 0,
+        start: 0,
+        end: 9,
+        shortTitle: '1. Opening Title',
+        antigravityRef: 'Fixes 00:03–00:19 collision',
+        fixSummary: 'Moved handwritten teacher note into Zone 2 and Exam Badge into Zone 4 so nothing ever collides with "CAIIB · BFM · MODULE A · A01".',
+        chapterStep: 0,
+        beats: [
+          { t: 0.0, note: 'Remember last class?', caption: 'Hello, and welcome back. Last class, I left you with one question.' },
+          { t: 3.0, note: 'Keep your answer ready', caption: 'At a forex counter, the rate on the board: is it the bank buying, or the bank selling?' },
+          { t: 6.0, note: 'Never miss this in the exam', caption: 'Forex rate sums came up in all seven recent CAIIB exam cycles we checked.' }
+        ]
+      },
+      {
+        id: 1,
+        start: 9,
+        end: 18,
+        shortTitle: '2. Counter Flow',
+        antigravityRef: 'Fixes 02:49–02:56 avatar crash',
+        fixSummary: 'Replaced sliding smiley icon crashing through text with a real SVG counter diagram, animated flow arrows, and a clean Bank-Side highlight ring.',
+        chapterStep: 1,
+        beats: [
+          { t: 9.0, note: 'Stand on the bank side', caption: 'Ask one thing only: is the foreign currency coming into the bank, or going out?' },
+          { t: 12.2, note: 'IN = buy low · OUT = sell high', caption: 'Exporter brings $40,000 in: bank buys low. Father sends $18,000 out: bank sells high.' },
+          { t: 15.2, note: 'Always take the bank side', caption: 'If you picked buying rate for the father, you stood on the customer side. Switch to the bank side.' }
+        ]
+      },
+      {
+        id: 2,
+        start: 18,
+        end: 27,
+        shortTitle: '3. Spread & Margins',
+        antigravityRef: 'Fixes 04:50–06:55 overlap & slice',
+        fixSummary: 'Split into a 2-column flex stage + docked Zone 4 for "ASKED IN EXAM · Jun 2023" and "FEDAI fixes no margin" — zero overlapping or sliced text.',
+        chapterStep: 2,
+        beats: [
+          { t: 18.0, note: '2 paise interbank spread', caption: 'Interbank quotes 85.40 bid and 85.42 ask. The spread is ask minus bid: two paise.' },
+          { t: 21.0, note: 'Timing decides TT vs Bill', caption: 'Money moves together: TT rates. Bank pays first or handles shipping docs: Bill rates.' },
+          { t: 24.0, note: 'FEDAI fixes rule, not margin', caption: 'Each bank sets its own margin. FEDAI tells which rate applies, never the margin size.' }
+        ]
+      },
+      {
+        id: 3,
+        start: 27,
+        end: 36,
+        shortTitle: '4. Bill Calc + Trap',
+        antigravityRef: 'Fixes 11:00–11:19 3-way pileup',
+        fixSummary: 'Left column stacks Calculator + Trap cleanly via flex gap; Right column shows live 5-rung ladder; "ASKED IN EXAM · Jun 2026" docks in Zone 4.',
+        chapterStep: 2,
+        beats: [
+          { t: 27.0, note: 'Bill selling builds on TT selling', caption: 'Take the full TT selling figure, 85.50542, times 1.0015, equals 85.6337.' },
+          { t: 30.0, note: 'Watch the ask + margin trap', caption: 'If you got 85.5481, you added the bill margin straight to the ask — the planted exam trap.' },
+          { t: 33.0, note: 'Worth real marks in BFM', caption: 'One June 2026 paper had about eight forex sums built on this exact sequence.' }
+        ]
+      },
+      {
+        id: 4,
+        start: 36,
+        end: 45,
+        shortTitle: '5. 5-Deal Matrix',
+        antigravityRef: 'Fixes 13:48–14:26 buried Row 5',
+        fixSummary: 'All 5 FEDAI deals stay 100% visible in a clean right-hand table while Row 4 Trap and Top Rule dock cleanly in Zone 4 — Row 5 is never covered.',
+        chapterStep: 3,
+        beats: [
+          { t: 36.0, note: 'Export bill on collection = trap', caption: 'Row four: export bill on collection pays only after Nostro credit, so it uses TT buying.' },
+          { t: 39.0, note: 'Row 5 stays 100% visible', caption: 'Row five: an importer retires his import bill with no forward contract — Bill selling.' },
+          { t: 42.0, note: 'Booked contract beats board', caption: 'And one top rule sits above all five: a booked forward contract always overrides the card rate.' }
+        ]
+      }
+    ];
+
+    const TOTAL_DURATION = 45;
+    let currentTime = 0;
+    let isPlaying = true;
+    let showZones = false;
+    let lastTs = null;
+    let renderedSceneId = -1;
+    let rafId = null;
+
+    const stageEl = document.getElementById('stage');
+    const chapterDotsEl = document.getElementById('chapterDots');
+    const headerRightEl = document.getElementById('headerRight');
+    const noteLaneEl = document.getElementById('noteLane');
+    const mainStageEl = document.getElementById('mainStage');
+    const calloutDockEl = document.getElementById('calloutDock');
+    const captionTextEl = document.getElementById('captionText');
+    const timeDisplayEl = document.getElementById('timeDisplay');
+    const scrubberEl = document.getElementById('scrubber');
+    const sceneTabsEl = document.getElementById('sceneTabs');
+    const fixNoteEl = document.getElementById('fixNote');
+    const btnPlay = document.getElementById('btnPlay');
+    const btnRestart = document.getElementById('btnRestart');
+    const btnZones = document.getElementById('btnZones');
+
+    function formatTime(sec) {
+      const s = Math.floor(sec);
+      return `00:${String(s).padStart(2, '0')}`;
+    }
+
+    function getActiveScene(t) {
+      for (let i = SCENES.length - 1; i >= 0; i--) {
+        if (t >= SCENES[i].start) return SCENES[i];
+      }
+      return SCENES[0];
+    }
+
+    function getActiveBeat(scene, t) {
+      for (let i = scene.beats.length - 1; i >= 0; i--) {
+        if (t >= scene.beats[i].t) return { beat: scene.beats[i], idx: i };
+      }
+      return { beat: scene.beats[0], idx: 0 };
+    }
+
+    function renderChapterDots(step) {
+      const dots = [0, 1, 2].map((i) => {
+        if (i < step) return '<span class="w-2.5 h-2.5 rounded-full bg-emerald-400 inline-block"></span>';
+        if (i === step) return '<span class="w-2.5 h-2.5 rounded-full bg-amber-400 inline-block ring-2 ring-amber-400/30"></span>';
+        return '<span class="w-2.5 h-2.5 rounded-full border border-slate-500 inline-block"></span>';
+      });
+      chapterDotsEl.innerHTML = dots.join('');
+    }
+
+    function buildSceneLayout(scene) {
+      renderChapterDots(scene.chapterStep);
+      headerRightEl.innerHTML = `<span class="text-[10px] sm:text-xs font-mono-num px-2 py-0.5 rounded bg-slate-800/90 text-slate-300 border border-slate-700">${scene.antigravityRef}</span>`;
+
+      if (scene.id === 0) {
+        mainStageEl.innerHTML = `
+          <div class="w-full max-w-3xl flex flex-col items-center justify-center text-center gap-2 sm:gap-3">
+            <div class="text-amber-400 font-bold tracking-[0.18em] text-[10px] sm:text-xs uppercase">CAIIB · BFM · MODULE A · A01</div>
+            <h2 class="text-2xl sm:text-4xl md:text-5xl font-extrabold text-white tracking-tight leading-tight">Which side of the counter?</h2>
+            <p class="text-xs sm:text-base text-slate-300 font-medium">Merchant rates · FEDAI rules</p>
+            <div class="mt-1 px-4 py-2 rounded-xl bg-slate-900/90 border border-amber-400/45 text-[11px] sm:text-sm text-slate-100 font-semibold max-w-xl">
+              FEDAI Rules, 10th edition (updated to 20 Aug 2026), as at 31 December 2026
+            </div>
+            <p class="text-[10px] sm:text-xs text-slate-400">Names and numbers are illustrative</p>
+          </div>
+        `;
+      } else if (scene.id === 1) {
+        mainStageEl.innerHTML = `
+          <div class="w-full h-full grid grid-cols-12 gap-3 items-center">
+            <!-- Bank Desk -->
+            <div id="bankCard" class="col-span-3 h-full max-h-56 rounded-xl bg-slate-900/90 border-2 border-amber-400/60 p-3 flex flex-col items-center justify-center gap-2 transition-all duration-500">
+              <svg viewBox="0 0 64 64" class="w-11 h-11 sm:w-14 sm:h-14" aria-hidden="true">
+                <rect x="8" y="24" width="48" height="28" rx="4" fill="#1e293b" stroke="#eab308" stroke-width="2.5"/>
+                <polygon points="32,8 6,24 58,24" fill="#1e3a5f" stroke="#eab308" stroke-width="2.5"/>
+                <line x1="20" y1="28" x2="20" y2="48" stroke="#94a3b8" stroke-width="3"/>
+                <line x1="32" y1="28" x2="32" y2="48" stroke="#94a3b8" stroke-width="3"/>
+                <line x1="44" y1="28" x2="44" y2="48" stroke="#94a3b8" stroke-width="3"/>
+                <rect x="6" y="52" width="52" height="4" rx="2" fill="#eab308"/>
+              </svg>
+              <div class="text-xs sm:text-sm font-extrabold text-amber-300 tracking-wide">BANK SIDE</div>
+              <div id="bankBadge" class="text-[10px] sm:text-xs px-2 py-0.5 rounded-full bg-emerald-500/20 text-emerald-300 border border-emerald-400/40 font-semibold">STAND HERE ✓</div>
+            </div>
+
+            <!-- Animated Flow Diagram -->
+            <div class="col-span-6 h-full max-h-56 flex flex-col justify-center gap-3">
+              <div id="flowIn" class="rounded-xl bg-emerald-950/40 border border-emerald-500/45 p-2.5 sm:p-3 flex flex-col gap-1">
+                <div class="flex items-center justify-between text-[11px] sm:text-sm font-bold text-emerald-300">
+                  <span>← $ IN (Exporter $40,000)</span>
+                  <span class="font-mono-num">BANK BUYS · 85.2719</span>
+                </div>
+                <svg viewBox="0 0 300 18" class="w-full h-3.5" aria-hidden="true">
+                  <line x1="290" y1="9" x2="18" y2="9" stroke="#22c55e" stroke-width="3" class="flow-dash"/>
+                  <polygon points="6,9 20,3 20,15" fill="#22c55e"/>
+                </svg>
+                <div class="text-[10px] sm:text-xs text-slate-300">Direct quote (₹/$): Bank pays <span class="text-emerald-300 font-semibold">fewer rupees</span> (lower rate)</div>
+              </div>
+
+              <div id="flowOut" class="rounded-xl bg-rose-950/40 border border-rose-500/45 p-2.5 sm:p-3 flex flex-col gap-1">
+                <div class="flex items-center justify-between text-[11px] sm:text-sm font-bold text-rose-300">
+                  <span>$ OUT (Father $18,000) →</span>
+                  <span class="font-mono-num">BANK SELLS · 85.5054</span>
+                </div>
+                <svg viewBox="0 0 300 18" class="w-full h-3.5" aria-hidden="true">
+                  <line x1="10" y1="9" x2="282" y2="9" stroke="#f43f5e" stroke-width="3" class="flow-dash"/>
+                  <polygon points="294,9 280,3 280,15" fill="#f43f5e"/>
+                </svg>
+                <div class="text-[10px] sm:text-xs text-slate-300">Direct quote (₹/$): Bank takes <span class="text-rose-300 font-semibold">more rupees</span> (higher rate)</div>
+              </div>
+            </div>
+
+            <!-- Customer Desk -->
+            <div class="col-span-3 h-full max-h-56 rounded-xl bg-slate-900/70 border border-slate-700 p-3 flex flex-col items-center justify-center gap-2">
+              <svg viewBox="0 0 64 64" class="w-11 h-11 sm:w-14 sm:h-14" aria-hidden="true">
+                <circle cx="32" cy="22" r="11" fill="#1e293b" stroke="#94a3b8" stroke-width="2.5"/>
+                <path d="M12,54 C12,40 20,35 32,35 C44,35 52,40 52,54" fill="#1e293b" stroke="#94a3b8" stroke-width="2.5"/>
+              </svg>
+              <div class="text-xs sm:text-sm font-bold text-slate-300 tracking-wide">CUSTOMER</div>
+              <div class="text-[10px] sm:text-xs text-slate-400 text-center">Never name rate from this side</div>
+            </div>
+          </div>
+        `;
+      } else if (scene.id === 2) {
+        mainStageEl.innerHTML = `
+          <div class="w-full h-full grid grid-cols-12 gap-3 items-stretch">
+            <!-- Left: Interbank Spread Meter -->
+            <div class="col-span-6 rounded-xl bg-slate-900/90 border border-amber-400/50 p-3 sm:p-4 flex flex-col justify-between">
+              <div>
+                <div class="inline-block px-2 py-0.5 rounded bg-amber-400 text-slate-950 font-extrabold text-[10px] sm:text-xs uppercase">Interbank Market (Illustrative)</div>
+                <div class="mt-2 font-mono-num text-xl sm:text-2xl md:text-3xl font-bold text-amber-300">USD/INR 85.40 / 85.42</div>
+              </div>
+              <div class="grid grid-cols-2 gap-2 my-1">
+                <div class="rounded-lg bg-emerald-950/50 border border-emerald-500/40 p-2">
+                  <div class="text-[10px] text-emerald-300 font-semibold uppercase">Bid (Bank Buys)</div>
+                  <div class="font-mono-num text-base sm:text-lg font-bold text-emerald-300">85.40</div>
+                </div>
+                <div class="rounded-lg bg-rose-950/50 border border-rose-500/40 p-2">
+                  <div class="text-[10px] text-rose-300 font-semibold uppercase">Ask (Bank Sells)</div>
+                  <div class="font-mono-num text-base sm:text-lg font-bold text-rose-300">85.42</div>
+                </div>
+              </div>
+              <div class="rounded-lg bg-slate-950/80 border border-slate-700 px-3 py-1.5 flex items-center justify-between text-[11px] sm:text-xs">
+                <span class="text-slate-400">Spread = Ask − Bid</span>
+                <span class="font-mono-num font-bold text-amber-300">85.42 − 85.40 = ₹0.02 (2 paise)</span>
+              </div>
+            </div>
+
+            <!-- Right: Timing Decides the Rung -->
+            <div class="col-span-6 rounded-xl bg-slate-900/90 border border-sky-400/40 p-3 sm:p-4 flex flex-col justify-between">
+              <div class="inline-block self-start px-2 py-0.5 rounded bg-sky-400 text-slate-950 font-extrabold text-[10px] sm:text-xs uppercase">Timing Decides the Rung</div>
+              <div class="flex flex-col gap-2 my-1">
+                <div class="rounded-lg bg-slate-950/75 border border-indigo-400/40 p-2.5 flex items-start gap-2.5">
+                  <span class="px-1.5 py-0.5 rounded bg-indigo-500/25 text-indigo-300 font-bold text-[10px] shrink-0">SAME TIME</span>
+                  <div class="text-[11px] sm:text-xs text-slate-200 leading-snug"><strong class="text-white">TT Rates</strong> — ₹ at counter &amp; $ in Nostro move together. Nearest to interbank.</div>
+                </div>
+                <div class="rounded-lg bg-slate-950/75 border border-rose-400/40 p-2.5 flex items-start gap-2.5">
+                  <span class="px-1.5 py-0.5 rounded bg-rose-500/25 text-rose-300 font-bold text-[10px] shrink-0">WAITS / DOCS</span>
+                  <div class="text-[11px] sm:text-xs text-slate-200 leading-snug"><strong class="text-white">Bill Rates</strong> — Bank pays today &amp; waits weeks, or handles shipping documents.</div>
+                </div>
+              </div>
+              <div class="text-[10px] sm:text-xs text-slate-400 flex items-center justify-between border-t border-slate-800 pt-1.5">
+                <span>Export bill: ₹ today, $ weeks later</span>
+                <span class="text-amber-300 font-semibold">1 rung further out</span>
+              </div>
+            </div>
+          </div>
+        `;
+      } else if (scene.id === 3) {
+        mainStageEl.innerHTML = `
+          <div class="w-full h-full grid grid-cols-12 gap-3 items-stretch">
+            <!-- Left: Flex Stack (Trap + Calculator — ZERO overlap) -->
+            <div class="col-span-7 flex flex-col justify-between gap-2.5">
+              <div class="rounded-xl bg-rose-950/40 border border-rose-500/55 p-3 flex flex-col gap-1">
+                <div class="inline-block self-start px-2 py-0.5 rounded bg-rose-500 text-white font-extrabold text-[10px] uppercase">Trap · Exam Convention</div>
+                <p class="text-[11px] sm:text-xs md:text-sm text-slate-100 leading-snug">
+                  Bill selling = <strong class="text-amber-300">TT selling + 0.15%</strong> (not ask + margin), unless the question says otherwise.
+                </p>
+                <div class="font-mono-num text-[11px] sm:text-xs text-rose-300 font-semibold">85.5481? → margin put on ask ✗ (planted trap)</div>
+              </div>
+
+              <div class="rounded-xl bg-slate-900/95 border border-amber-400/50 p-3 flex flex-col gap-2">
+                <div class="text-[10px] sm:text-xs text-slate-400 font-semibold uppercase tracking-wide">Calculator Sequence (Keep Full Display)</div>
+                <div class="flex flex-wrap items-center gap-1.5 sm:gap-2 font-mono-num text-xs sm:text-sm md:text-base">
+                  <span class="px-2.5 py-1 rounded-lg bg-slate-800 border border-slate-600 text-white font-bold">85.50542</span>
+                  <span class="px-2 py-1 rounded-lg bg-slate-800 border border-slate-600 text-amber-300 font-bold">×</span>
+                  <span class="px-2.5 py-1 rounded-lg bg-slate-800 border border-slate-600 text-white font-bold">1.0015</span>
+                  <span class="px-2 py-1 rounded-lg bg-slate-800 border border-slate-600 text-amber-300 font-bold">=</span>
+                  <span class="px-3 py-1 rounded-lg bg-amber-400 text-slate-950 font-extrabold">85.6337 ✓</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Right: Clean 5-Rung Rate Ladder -->
+            <div class="col-span-5 flex flex-col justify-between gap-1.5 font-mono-num text-[11px] sm:text-xs md:text-sm">
+              <div class="flex items-center justify-between px-3 py-1.5 rounded-lg bg-rose-950/60 border-2 border-rose-400 shadow">
+                <span class="text-white font-bold">Bill selling</span>
+                <span class="text-rose-300 font-extrabold">85.6337</span>
+              </div>
+              <div class="flex items-center justify-between px-3 py-1.5 rounded-lg bg-rose-950/30 border border-rose-500/40">
+                <span class="text-slate-200">TT selling</span>
+                <span class="text-rose-300 font-semibold">85.5054</span>
+              </div>
+              <div class="flex items-center justify-between px-3 py-1.5 rounded-lg bg-amber-500/15 border border-amber-400/60">
+                <span class="text-amber-300 font-bold">Interbank</span>
+                <span class="text-amber-200 font-bold">85.40 / 85.42</span>
+              </div>
+              <div class="flex items-center justify-between px-3 py-1.5 rounded-lg bg-emerald-950/30 border border-emerald-500/40">
+                <span class="text-slate-200">TT buying</span>
+                <span class="text-emerald-300 font-semibold">85.3573</span>
+              </div>
+              <div class="flex items-center justify-between px-3 py-1.5 rounded-lg bg-emerald-950/30 border border-emerald-500/40">
+                <span class="text-slate-200">Bill buying</span>
+                <span class="text-emerald-300 font-semibold">85.2719</span>
+              </div>
+            </div>
+          </div>
+        `;
+      } else if (scene.id === 4) {
+        mainStageEl.innerHTML = `
+          <div class="w-full h-full grid grid-cols-12 gap-3 items-stretch">
+            <!-- Left: Compact Rate Ladder Reference -->
+            <div class="col-span-4 flex flex-col justify-between gap-1.5 font-mono-num text-[10px] sm:text-xs">
+              <div class="flex items-center justify-between px-2.5 py-1.5 rounded-lg bg-rose-950/45 border border-rose-500/50">
+                <span class="text-slate-200">Bill selling</span>
+                <span class="text-rose-300 font-bold">85.6337</span>
+              </div>
+              <div class="flex items-center justify-between px-2.5 py-1.5 rounded-lg bg-rose-950/25 border border-rose-500/35">
+                <span class="text-slate-200">TT selling</span>
+                <span class="text-rose-300">85.5054</span>
+              </div>
+              <div class="flex items-center justify-between px-2.5 py-1.5 rounded-lg bg-amber-500/15 border border-amber-400/50">
+                <span class="text-amber-300 font-bold">Interbank</span>
+                <span class="text-amber-200">85.40 / 85.42</span>
+              </div>
+              <div class="flex items-center justify-between px-2.5 py-1.5 rounded-lg bg-emerald-950/30 border border-emerald-500/40">
+                <span class="text-slate-200">TT buying</span>
+                <span class="text-emerald-300 font-bold">85.3573</span>
+              </div>
+              <div class="flex items-center justify-between px-2.5 py-1.5 rounded-lg bg-emerald-950/25 border border-emerald-500/35">
+                <span class="text-slate-200">Bill buying</span>
+                <span class="text-emerald-300">85.2719</span>
+              </div>
+            </div>
+
+            <!-- Right: All 5 FEDAI Deals — Row 5 NEVER Covered -->
+            <div class="col-span-8 flex flex-col justify-between gap-1.5 text-[11px] sm:text-xs md:text-sm">
+              <div class="flex items-center justify-between px-3 py-1.5 rounded-lg bg-slate-900/85 border border-slate-700/80">
+                <span class="text-slate-100 font-medium">1. Inward remittance</span>
+                <span class="font-mono-num text-emerald-300 font-bold">TT buying</span>
+              </div>
+              <div class="flex items-center justify-between px-3 py-1.5 rounded-lg bg-slate-900/85 border border-slate-700/80">
+                <span class="text-slate-100 font-medium">2. Outward remittance (living)</span>
+                <span class="font-mono-num text-rose-300 font-bold">TT selling</span>
+              </div>
+              <div class="flex items-center justify-between px-3 py-1.5 rounded-lg bg-slate-900/85 border border-slate-700/80">
+                <span class="text-slate-100 font-medium">3. Export bill bought / discounted</span>
+                <span class="font-mono-num text-emerald-300 font-bold">Bill buying</span>
+              </div>
+              <div class="flex items-center justify-between px-3 py-1.5 rounded-lg bg-amber-950/40 border border-amber-400/60">
+                <span class="text-white font-semibold">4. Export bill on collection</span>
+                <span class="font-mono-num text-amber-300 font-bold">TT buying (trap!)</span>
+              </div>
+              <div class="flex items-center justify-between px-3 py-1.5 rounded-lg bg-rose-950/45 border-2 border-rose-400/80">
+                <span class="text-white font-semibold">5. Import bill retired (no forward)</span>
+                <span class="font-mono-num text-rose-300 font-extrabold">Bill selling ✓</span>
+              </div>
+            </div>
+          </div>
+        `;
+      }
+    }
+
+    function updateCalloutDock(scene, beatIdx) {
+      if (scene.id === 0) {
+        calloutDockEl.innerHTML = `
+          <span class="px-3 py-1 rounded-full bg-amber-400 text-slate-950 font-extrabold text-xs sm:text-sm">? Bank: buying or selling?</span>
+          <span class="px-3 py-1 rounded-lg bg-amber-500/15 border border-amber-400/50 text-amber-300 font-bold text-[11px] sm:text-xs">ASKED IN EXAM · 7 recent cycles</span>
+        `;
+      } else if (scene.id === 1) {
+        calloutDockEl.innerHTML = `
+          <span class="px-3.5 py-1 rounded-lg bg-emerald-500/15 border border-emerald-400/50 text-emerald-200 font-bold text-xs sm:text-sm">
+            ✓ CHAPTER 1 KEY: IN = bank buys (lower ₹) · OUT = bank sells (higher ₹)
+          </span>
+        `;
+      } else if (scene.id === 2) {
+        if (beatIdx === 0) {
+          calloutDockEl.innerHTML = `
+            <span class="px-3 py-1 rounded-lg bg-amber-500/15 border border-amber-400/60 text-amber-300 font-bold text-xs sm:text-sm">
+              ASKED IN EXAM · Jun 2023 (Direct quote &amp; spread subtraction)
+            </span>
+          `;
+        } else {
+          calloutDockEl.innerHTML = `
+            <span class="px-3 py-1 rounded-lg bg-slate-800/90 border border-slate-600 text-slate-200 font-semibold text-xs sm:text-sm">
+              Margins: bank's own (FEDAI fixes none) · always given in exam sum
+            </span>
+          `;
+        }
+      } else if (scene.id === 3) {
+        calloutDockEl.innerHTML = `
+          <span class="px-3.5 py-1 rounded-lg bg-emerald-500/15 border border-emerald-400/55 text-emerald-300 font-bold text-xs sm:text-sm">
+            ✓ ASKED IN EXAM · Jun 2026: ask + margin → ₹ total (~8 such sums)
+          </span>
+        `;
+      } else if (scene.id === 4) {
+        if (beatIdx === 0) {
+          calloutDockEl.innerHTML = `
+            <span class="px-3.5 py-1 rounded-lg bg-rose-500/15 border border-rose-400/55 text-rose-200 font-bold text-xs sm:text-sm">
+              TRAP NOTE: Collection → TT buying, only after Nostro credit
+            </span>
+          `;
+        } else {
+          calloutDockEl.innerHTML = `
+            <span class="px-3.5 py-1 rounded-lg bg-emerald-500/15 border border-emerald-400/55 text-emerald-200 font-bold text-xs sm:text-sm">
+              ✓ TOP RULE: Booked forward contract overrides the card rate
+            </span>
+          `;
+        }
+      }
+    }
+
+    function updateCaption(beat, scene, t) {
+      const words = beat.caption.split(' ');
+      const beatStart = beat.t;
+      const nextBeat = scene.beats.find(b => b.t > beat.t);
+      const beatEnd = nextBeat ? nextBeat.t : scene.end;
+      const progress = Math.max(0, Math.min(0.999, (t - beatStart) / Math.max(0.2, beatEnd - beatStart)));
+      const activeWordIdx = Math.floor(progress * words.length);
+
+      captionTextEl.innerHTML = words.map((w, i) => {
+        const cls = i === activeWordIdx ? 'active' : (i < activeWordIdx ? 'spoken' : 'upcoming');
+        return `<span class="caption-word ${cls}">${w}</span>`;
+      }).join(' ');
+    }
+
+    function renderSceneTabs(activeId) {
+      sceneTabsEl.innerHTML = SCENES.map((s) => {
+        const active = s.id === activeId;
+        return `
+          <button data-scene="${s.id}" class="scene-tab text-left px-2.5 py-2 rounded-lg border transition cursor-pointer ${
+            active
+              ? 'bg-amber-400/15 border-amber-400 text-amber-200'
+              : 'bg-slate-950/60 border-slate-800 text-slate-400 hover:border-slate-600 hover:text-slate-200'
+          }">
+            <div class="text-xs font-bold truncate">${s.shortTitle}</div>
+            <div class="text-[10px] opacity-80 truncate">${s.antigravityRef}</div>
+          </button>
+        `;
+      }).join('');
+    }
+
+    function renderFrame(t) {
+      const scene = getActiveScene(t);
+      const { beat, idx } = getActiveBeat(scene, t);
+
+      if (scene.id !== renderedSceneId) {
+        renderedSceneId = scene.id;
+        buildSceneLayout(scene);
+        renderSceneTabs(scene.id);
+        fixNoteEl.innerHTML = `
+          <span><strong class="text-emerald-400">Fixed vs Antigravity:</strong> ${scene.fixSummary}</span>
+          <span class="font-mono-num text-[11px] text-slate-400">Zero absolute overlaps</span>
+        `;
+      }
+
+      noteLaneEl.textContent = beat.note;
+      updateCalloutDock(scene, idx);
+      updateCaption(beat, scene, t);
+
+      timeDisplayEl.textContent = `${formatTime(t)} / ${formatTime(TOTAL_DURATION)}`;
+      scrubberEl.value = Math.round(t * 10);
+    }
+
+    function tick(ts) {
+      if (lastTs === null) lastTs = ts;
+      const dt = (ts - lastTs) / 1000;
+      lastTs = ts;
+
+      if (isPlaying) {
+        currentTime += dt;
+        if (currentTime >= TOTAL_DURATION) {
+          currentTime = 0;
+        }
+        renderFrame(currentTime);
+      }
+      rafId = requestAnimationFrame(tick);
+    }
+
+    btnPlay.addEventListener('click', () => {
+      isPlaying = !isPlaying;
+      btnPlay.textContent = isPlaying ? 'Pause' : 'Play';
+      stageEl.classList.toggle('paused', !isPlaying);
+    });
+
+    btnRestart.addEventListener('click', () => {
+      currentTime = 0;
+      renderedSceneId = -1;
+      isPlaying = true;
+      btnPlay.textContent = 'Pause';
+      stageEl.classList.remove('paused');
+      renderFrame(currentTime);
+    });
+
+    btnZones.addEventListener('click', () => {
+      showZones = !showZones;
+      stageEl.classList.toggle('show-zones', showZones);
+      btnZones.textContent = showZones ? 'Hide 5-Zone Grid' : 'Show 5-Zone Grid';
+    });
+
+    scrubberEl.addEventListener('input', (e) => {
+      currentTime = Number(e.target.value) / 10;
+      renderFrame(currentTime);
+    });
+
+    sceneTabsEl.addEventListener('click', (e) => {
+      const btn = e.target.closest('[data-scene]');
+      if (!btn) return;
+      const idx = Number(btn.dataset.scene);
+      currentTime = SCENES[idx].start;
+      renderFrame(currentTime);
+    });
+
+    renderFrame(0);
+    rafId = requestAnimationFrame(tick);
+  </script>
+</body>
+</html>
