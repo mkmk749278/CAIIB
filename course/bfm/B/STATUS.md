@@ -79,3 +79,5 @@ pulled yet.
 - (2026-12-15) C01b's script writes "V-a-R", which `say_it_right` does not turn into "VaR" (lower-case a): please write "VaR" in C01b and rebuild its voice page. B09 had the same fault, fixed.
 
 - (2026-12-15) **Module B: every lesson B01–B14b locked.** D01b N026b teaches the SLS caps (5 / 10 / 15 / 20 %) as new; B13b now teaches them first (Module B before D), so reframe D01b N026b as recall of the Module B class when D01b is next touched. B13b dropped the SB 10/90 · CA 15/85 default slotting until ALM25 Annex V is read (phone fetch of rbidocs …/163MD28112025_AN5.pdf). Freeze re-checks: FRM Directions 2026 para 22 (₹3 cr RFA / 7 days), AMA ₹50,000.
+
+- 2026-12-15: pqB8 = Gemini listen + past-question pass for B04 B04b B05 B06 B07 B07b (the six lessons Claude wrote with no Gemini round), then one content review, then the Module B exam test.
