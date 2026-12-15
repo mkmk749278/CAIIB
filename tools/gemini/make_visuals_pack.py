@@ -74,6 +74,9 @@ The file is long (expect 700–1,200 lines). Write all of it; never leave "…" 
     fix = ROOT / f".cache/{lid}_fixlist.md"  # written by Claude from the checks on the last render
     if fix.exists():
         shutil.copy(fix, OUT / f"{lid}_fixlist.md")
+    for img in (f"{lid}_stills.jpg", f"{lid}_look.png"):  # Gemini's own frames (visuals_ci.py, 2026-12-15)
+        if (ROOT / ".cache" / img).exists():
+            shutil.copy(ROOT / ".cache" / img, OUT / img)
     print(f"pack: {OUT.relative_to(ROOT)} ({len(list(OUT.iterdir()))} files)")
     if push:
         r = subprocess.run([str(ROOT / "tools/drive/drive.sh"), "sync", "_gemini/visuals", str(OUT)],

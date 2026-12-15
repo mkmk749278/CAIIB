@@ -35,6 +35,17 @@ on:
         description: "output file name (e.g. r2_720p.mp4)"
         required: true
 
+  workflow_call:  # visuals-check.yml (2026-12-15) renders a Gemini round with the same inputs
+    inputs:
+      comp: {type: string, required: true}
+      video: {type: string, required: true}
+      lines: {type: string, required: true}
+      audio_dir: {type: string, required: true}
+      scale: {type: string, default: "2/3"}
+      runners: {type: string, default: "6"}
+      name: {type: string, required: true}
+      ref: {type: string, default: ""}
+
 permissions:
   contents: read
 
@@ -66,6 +77,8 @@ jobs:
         job: ${{ fromJson(needs.plan.outputs.jobs) }}
     steps:
       - uses: actions/checkout@v4.2.2
+        with:
+          ref: ${{ inputs.ref }}
       - uses: actions/setup-node@v4.1.0
         with:
           node-version: "22"
@@ -102,6 +115,8 @@ jobs:
     timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4.2.2
+        with:
+          ref: ${{ inputs.ref }}
       - uses: actions/setup-node@v4.1.0
         with:
           node-version: "22"

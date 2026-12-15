@@ -23,7 +23,7 @@ import sys
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 VID = ROOT / "video"
-ALLOWED = {"react", "remotion", "./theme", "./parts", "./kit/look", "./kit/flow", "./kit/mindmap", "./kit/forex",
+ALLOWED = {"react", "remotion", "./theme", "./parts", "./kit/look", "./kit/flow", "./kit/mindmap", "./kit/forex", "./kit/stage",
            "./kit/classroom"}
 BANNED = [(r"Math\.random", "Math.random"), (r"\bDate\b", "Date"), (r"setTimeout|setInterval", "timers"),
           (r"\buseState\b|\buseEffect\b|\buseRef\b", "React state hooks"), (r"\bfetch\(", "fetch"),

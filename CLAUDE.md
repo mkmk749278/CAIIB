@@ -133,7 +133,16 @@ Never a new loose doc.
   fixes small things itself only when a round trip costs more. PLAYBOOK §7 (2026-12-15). **Visuals restart on the
   5-zone contract** (rulebook "Layout: the 5-zone contract", from Gemini's A01 audit): A01 r2 sent to Gemini 2026-12-15
   (`A/A1/visuals_fixlist_r2.md`; r1 = Antigravity's cut, PR #223); gate now fails CAP caption faults and ink outside a
-  zone band.
+  zone band. **Best setup (owner, 2026-12-15: "proceed with the best setup; save usage, not quality; give Gemini the work
+  where it does better"):** (1) `.github/workflows/visuals-check.yml` runs the round on GitHub, not in a session: the
+  worker's `[GEMINI-RESULT] … visuals` comment → gate → render on 18 runners → every check incl. the 5-layer zone check
+  (`tools/gemini/visuals_ci.py`) → fix list + Gemini's own frames (`<ID>_stills.jpg`, `<ID>_look.png`) + next request
+  to Drive → a summary comment on the PR. Claude only sends the [GEMINI-HANDOFF] email, and does the final quality gate
+  (facts on screen, no answer before its pause, own look) when Gemini says PASS. (2) **Scene kit** (`video/src/kit/stage.tsx`
+  + approval sheet `KitSheet.tsx`, Gemini task `tools/gemini/prompts/kit_r1.md`, A01 r4 rebuilt on it): parts take
+  content and beats, never x / y, fill zone 3 and change on every beat; owner approves the sheet once, then every lesson
+  is content on the kit, aiming at one render. A01 r3 (Drive `BFM/A01/renders/r3_720p_silent.mp4`): 0 layout / zone
+  faults, 33 no-beat sentences, 42 still stretches.
 - **NOW (owner, 2026-12-13 night): visuals PAUSED; narration first, then voices, then visuals with a new setup.**
   "This many times of loop is purely time and usage wastage; need to get visuals finalised in one or two renders; optimise
   the set-up first." A00c stopped at r13 (Drive `BFM/A00c/renders/r13_720p.mp4`; theme 5 navy and gold + 7 Blueprint
