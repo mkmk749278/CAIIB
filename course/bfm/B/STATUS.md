@@ -16,17 +16,17 @@ voice page. This session edits only `course/bfm/B/**`, `research/bfm/facts/B*`, 
 | B06 | done (`B2.4-B3.7-B3.8-B5.7-D2.2_B06.md`, F1–F33) | **c1.1 LOCKED (2026-12-14)** | `_batches/review_B4.md` fixed | `B06/voice_page_class.html` (3 parts) | #218 |
 | B07 | done (`B3.9-D2.2_B07.md`, F1–F34) | **c1.1 LOCKED (2026-12-14)** | `_batches/review_B5.md` fixed | `B07/voice_page_class.html` (2 parts) | #219 |
 | B07b | done (`B3.10-B6.4-D2.2_B07b.md`, F1–F19, F8a) | **c1.1 LOCKED (2026-12-14)** | `_batches/review_B6.md` fixed | `B07b/voice_page_class.html` (2 parts) | #220 |
-| B08 | | | | | |
-| B09 | | | | | |
-| B09b | | | | | |
-| B10 | | | | | |
-| B11 | c3 (`research/bfm/facts/B5.3-B5.6_B11.md`, 9 primary URLs; key facts re-checked by Claude) | **c3 locked** (2026-12-02; Gemini c2 + Claude fixes; 1,885 words, 104 lines) | review c1 ADOPT WITH FIXES (H1 rejected: GN 2002 para 8.4.4 exists), re-review c2 ADOPT | `B11/voice_page.html` (2 parts: 8,936 · 3,169 chars) https://claude.ai/artifact/W19XPsbcsqRrHsqf6Q3mJ9 | PR (2026-12-02) |
-| B11b | Gemini draft (`research/bfm/facts/B5.7-B5.9-C7.3_B11b.md`) | c1 draft, NOT locked | pending (`B11b/review_pending.md`) | not built (do not voice until reviewed) | PR (2026-12-02) |
-| B12 | Gemini draft (`research/bfm/facts/B6.1-B6.5_B12.md`) | c1 draft, NOT locked | pending (`B12/review_pending.md`) | not built (do not voice until reviewed) | PR (2026-12-02) |
-| B13 | Gemini draft (`research/bfm/facts/B7.1-B7.3-B7.5_B13.md`) | c1 draft, NOT locked | pending (`B13/review_pending.md`) | not built (do not voice until reviewed) | PR (2026-12-02) |
-| B13b | Gemini draft (`research/bfm/facts/B7.4-B7.6-B7.8_B13b.md`) | c1 draft, NOT locked | pending (`B13b/review_pending.md`) | not built (do not voice until reviewed) | PR (2026-12-02) |
-| B14 | Gemini draft (`research/bfm/facts/B8.1_B14.md`) | c1 draft, NOT locked | pending (`B14/review_pending.md`) | not built (do not voice until reviewed) | PR (2026-12-02) |
-| B14b | Gemini draft (`research/bfm/facts/B8.2-B8.3_B14b.md`) | c1 draft, NOT locked | pending (`B14b/review_pending.md`) | not built (do not voice until reviewed) | PR (2026-12-02) |
+| B08 | done (`D2.2_B08.md`, F1–F20) | **c1 LOCKED (2026-12-15)** | Gemini pqB7 + `_batches/review_B7.md` fixed | `B08/voice_page_class.html` (3 parts) | #221 |
+| B09 | done (`B4.1-B4.5_B09.md`, GN25 of 28 Nov 2025) | **c1.1 LOCKED (2026-12-15)** | Gemini pqB7 + `_batches/review_B7.md` fixed | `B09/voice_page_class.html` (2 parts) | #221 |
+| B09b | done (`B4.3-C5.3_B09b.md`) | **c2 LOCKED (2026-12-15)** | pqB3 (other session) + `review_pastqB3.md` + `review_B7.md` fixed | `B09b/voice_page_class.html` (3 parts) | #221 |
+| B10 | done (`B5.1-B5.2_B10.md`) | **LOCKED (2026-12-15)** | pqB3 + `review_pastqB3.md` + `review_B7.md` fixed | `B10/voice_page_class.html` (2 parts) | #221 |
+| B11 | done (`B5.3-B5.6_B11.md`) | **c4 LOCKED (2026-12-15)** | pqB3 + `review_pastqB3.md` + `review_B7.md` fixed | `B11/voice_page_class.html` (2 parts) | #221 |
+| B11b | done (`B5.7-B5.9-C7.3_B11b.md`) | **c2 LOCKED (2026-12-15)** | pqB3 + `review_pastqB3.md` + `review_B7.md` fixed | `B11b/voice_page_class.html` (2 parts) | #221 |
+| B12 | done | **LOCKED (2026-12-15)** | pqB4 (other session) + full review `_batches/review_pastqB4.md` fixed | `B12/voice_page_class.html` | #221 |
+| B13 | done | **LOCKED (2026-12-15)** | pqB4 (other session) + full review `_batches/review_pastqB4.md` fixed | `B13/voice_page_class.html` | #221 |
+| B13b | done | **LOCKED (2026-12-15)** | pqB4 (other session) + full review `_batches/review_pastqB4.md` fixed | `B13b/voice_page_class.html` | #221 |
+| B14 | done | **LOCKED (2026-12-15)** | pqB4 (other session) + full review `_batches/review_pastqB4.md` fixed | `B14/voice_page_class.html` | #221 |
+| B14b | done | **LOCKED (2026-12-15)** | pqB4 (other session) + full review `_batches/review_pastqB4.md` fixed | `B14b/voice_page_class.html` | #221 |
 
 ## Gemini batch B11–B14b (imported 2026-12-02)
 Drafts from Drive `_inbox/gemini/` (Gemini's handoff said each passed three Gemini-run reviews). Found at import, so **not
@@ -76,3 +76,6 @@ pulled yet.
 - (none for the owner yet)
 
 - 2026-12-14 (from the Module D past-question pass, review_pastq9 M5): D01b now teaches the SLS negative-mismatch caps (5 / 10 / 15 / 20 % of cumulative outflows). The Module B liquidity lesson should recall them, not re-teach them as new.
+- (2026-12-15) C01b's script writes "V-a-R", which `say_it_right` does not turn into "VaR" (lower-case a): please write "VaR" in C01b and rebuild its voice page. B09 had the same fault, fixed.
+
+- (2026-12-15) **Module B: every lesson B01–B14b locked.** D01b N026b teaches the SLS caps (5 / 10 / 15 / 20 %) as new; B13b now teaches them first (Module B before D), so reframe D01b N026b as recall of the Module B class when D01b is next touched. B13b dropped the SB 10/90 · CA 15/85 default slotting until ALM25 Annex V is read (phone fetch of rbidocs …/163MD28112025_AN5.pdf). Freeze re-checks: FRM Directions 2026 para 22 (₹3 cr RFA / 7 days), AMA ₹50,000.

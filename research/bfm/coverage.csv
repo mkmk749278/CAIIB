@@ -115,7 +115,7 @@ B3.16,B,B3 Risk Regulations in Banking Industry,Systemically important financial
 B3.17,B,B3 Risk Regulations in Banking Industry,Risk-based supervision (RBS),B02,assigned,
 B4.1,B,B4 Market Risk,Market risk: concept; market risk in banks,B09,assigned,
 B4.2,B,B4 Market Risk,Market risk management framework; organisation structure,B09,assigned,
-B4.3,B,B4 Market Risk,"Risk identification, measurement, monitoring and control, reporting",B09;B03,assigned,
+B4.3,B,B4 Market Risk,"Risk identification, measurement, monitoring and control, reporting",B09;B09b;B03,assigned,
 B4.4,B,B4 Market Risk,Managing trading liquidity,B09,assigned,
 B4.5,B,B4 Market Risk,Risk mitigation,B09,assigned,
 B5.1,B,B5 Credit Risk,General; credit risk management framework; organisation structure,B10,assigned,
@@ -163,7 +163,7 @@ C4.2,C,C4 Funding and Regulatory Aspects,Liquidity adjustment facility (LAF),C02
 C4.3,C,C4 Funding and Regulatory Aspects,Payment and settlement systems,C04b,assigned,
 C5.1,C,C5 Treasury Risk Management,Supervision and control of treasury,C01b;C07,assigned,
 C5.2,C,C5 Treasury Risk Management,Market risk and credit risk,C07;C07b;B07,assigned,duration-method sums in B07; C07b recalls the skeleton (2026-12-08)
-C5.3,C,C5 Treasury Risk Management,Risk measures: VaR and duration,B09;C06,assigned,
+C5.3,C,C5 Treasury Risk Management,Risk measures: VaR and duration,B09;B09b;C06,assigned,
 C5.4,C,C5 Treasury Risk Management,Use of derivatives in risk management,C08;C09,assigned,
 C6.1,C,C6 Derivative Products,Derivatives and the treasury,C08,assigned,
 C6.2,C,C6 Derivative Products,OTC and exchange-traded products,C08,assigned,
@@ -172,7 +172,7 @@ C6.4,C,C6 Derivative Products,Interest rate and currency swaps,C08,assigned,
 C6.5,C,C6 Derivative Products,Developments in Indian markets and RBI guidelines on risk exposure,C09,assigned,
 C7.1,C,C7 Treasury and Asset-Liability Management,Meaning of ALM; liquidity risk and interest rate risk,D01b,assigned,
 C7.2,C,C7 Treasury and Asset-Liability Management,Role of treasury in ALM; use of derivatives in ALM,D01b,assigned,check D01 plan for the treasury's role and derivatives v4 (2026-11-21): full home D01b
-C7.3,C,C7 Treasury and Asset-Liability Management,Credit risks and credit derivatives,B11,assigned,
+C7.3,C,C7 Treasury and Asset-Liability Management,Credit risks and credit derivatives,B11b,assigned,
 C7.4,C,C7 Treasury and Asset-Liability Management,Transfer pricing,D01b,assigned,
 C7.5,C,C7 Treasury and Asset-Liability Management,Policy environment,D01b,assigned,check D01 plan v4 (2026-11-21): full home D01b
 D1.1,D,D1 Components of Assets and Liabilities in a Bank's Balance Sheet and their Management,Components of a bank's balance sheet,D01,assigned,

@@ -1,0 +1,150 @@
+<title>B14b Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>B14b voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/bfm/B/B14b/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Warm-up & Homework Check (0:00 – 1:15) + Opening & Branch Moment (1:15 – 2:30) + Chapter 1 · NSFR Formula, Applicability & ASF Factors (2:30 – 6:00) + Chapter 2 · RSF Factors & Off-Balance-Sheet Items (6:00 – 9:30) (N001–N035m)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N035m", "text": "Hello, everyone, and well done for getting here. This is our last liquidity class, and the last class of Module B. Last class, I asked you to write out the April twenty twenty-six run-off table and both Level two HQLA caps from memory. Digital retail deposits take seven point five and twelve point five percent, while non-financial entities take forty percent. On the asset side, total Level two is capped at forty percent and Level two-B at fifteen percent. Today we finish branch ten with the Net Stable Funding Ratio, the five monitoring tools, and Basel Three liquidity returns. Last time our treasury head survived thirty days. But what if funding markets stay tight for an entire year? Can a bank pass the thirty-day test while funding ten-year loans with three-month wholesale deposits? Yes. Which is why Basel Three added the Net Stable Funding Ratio. Available Stable Funding divided by Required Stable Funding must reach at least one hundred percent. The goal of NSFR is to maintain a stable funding profile over one year and reduce, not increase, over-reliance on short-term wholesale funding; unlike CRR or SLR, it is never a percentage of DTL or NDTL. The NSFR formula, its one hundred percent minimum, and direct ASF-by-RSF calculations have come up repeatedly in past exams, including December twenty twenty-three, December twenty twenty-four, and June twenty twenty-five. Watch for two exam traps here: multi-statement questions flip reduce to increase on wholesale reliance or swap RSF for NDTL, and no-options numericals expect exact rounding to two decimal places. Remember this exam trap: RBI deferred NSFR due to COVID-19 and implemented it in India from one October twenty twenty-one, not twenty eighteen. NSFR applies to scheduled commercial banks at solo and consolidated levels, plus foreign bank branches operating in India. Available Stable Funding multiplies capital and liabilities by stability weights over a one-year horizon. Regulatory capital. Excluding Tier two instruments maturing under one year. And liabilities of one year or more receive one hundred percent ASF. Under one year, stable retail and small-business deposits get ninety-five percent, while less stable retail deposits get ninety percent. Unsecured corporate funding under one year, operational deposits, sovereign funding, and six-to-twelve-month wholesale funds get fifty percent. Short-term funding under six months from financial institutions or RBI receives zero percent ASF. It is treated as unstable. Pause and check: a bank places a nine-month wholesale deposit with you. Is its ASF factor zero or fifty percent? Fifty percent, because its residual maturity sits between six months and one year. Note the boundary for borrowings: from banks and other financial institutions, and from RBI, zero percent under six months, fifty percent from six months to under one year, one hundred percent at one year or more. But refinance from the national development banks, NABARD, SIDBI, NHB, EXIM Bank and NaBFID, gets fifty percent for any maturity under one year. The fifty percent weight on an eight-month NABARD refinance has come up in past exams, including December twenty twenty-four. Examiners plant an eight-month inter-bank loan to test the six-month line, and a NABARD refinance to see whether you remember it is fifty percent either way. So the NSFR took effect on the first of October, twenty twenty-one, with ASF weights stepping down from one hundred to ninety-five, ninety, fifty and zero percent. Commit before I speak: does a four-month inter-bank deposit earn fifty percent ASF or zero percent? Zero percent, because financial-institution funding under six months receives zero stable-funding credit. Now the other side, required stable funding. But first: from what date did the NSFR apply in India? One October twenty twenty-one. Required Stable Funding flips the lens onto assets: the less liquid an asset, the higher the stable funding required. Specifically, RSF is determined by both the liquidity characteristics and the residual maturity of a bank's on-balance-sheet assets and off-balance-sheet exposures, never by regulatory capital alone. In incorrect-statement questions, a classic distractor claims RSF depends solely on capital without looking at asset liquidity or maturity. Cash, total CRR, and RBI claims under six months get zero percent RSF; unencumbered Level one bonds get five percent. Short-term financial-institution loans secured by Level one take ten percent; Level two-A assets take fifteen percent. Level two-B and loans under one year take fifty percent; qualifying low-risk-weight mortgages of one year or more take sixty-five percent. Higher-risk-weight performing loans, gold, and margins posted to a central counterparty, CCP, take eighty-five percent, while NPAs, fixed assets, and encumbered assets take one hundred percent. Also put all loans granted to other financial institutions with residual maturity of one year or more, such as an eighteen-month inter-bank or NBFC term loan, in the one hundred percent RSF bucket because long-term financial-sector lending is treated as illiquid structural exposure. Identifying which assets carry a one hundred percent RSF weight, including loans of one year or more to financial institutions, has come up in past exams, including June twenty twenty-five. Do not confuse a one-year-plus loan to a financial institution at one hundred percent RSF with a one-year-plus performing loan to a non-financial corporate at eighty-five percent RSF. Do not ignore off-balance-sheet items: credit and liquidity facilities carry five percent RSF, while guarantees and letters of credit, trade or not, carry three percent. Let's compute NSFR on a balance sheet with two hundred crore capital, five hundred crore stable retail deposits, three hundred crore corporate deposits, and one hundred crore short interbank debt. Available Stable Funding equals two hundred crore plus four hundred and seventy-five crore plus one hundred and fifty crore, giving eight hundred and twenty-five crore. Now sum Required Stable Funding across one hundred crore cash, two hundred crore Level one, and six hundred crore low-risk mortgages. Add two hundred crore fixed assets at one hundred percent and two hundred crore credit lines at five percent. Required Stable Funding totals ten crore plus three hundred and ninety crore plus two hundred crore plus ten crore, or six hundred and ten crore. Giving an NSFR of one hundred thirty-five point two five percent, which complies with the one hundred percent minimum. Pause and check: five percent RSF. Does that belong to a committed credit line, or a bank guarantee? The committed credit line. Guarantees and letters of credit carry three percent. So illiquid assets like NPAs need one hundred percent RSF, while trade-finance letters of credit need just three percent. Second check: what RSF factor applies to unencumbered residential mortgages of one year or more with risk weight up to thirty-five percent? Sixty-five percent RSF. Let us now work through a full branch case study in today's exam style, where you derive ASF and RSF from raw balance-sheet lines before checking compliance. Coastal Bank reports four hundred and fifty crore of regulatory capital over one year, one thousand two hundred crore of less stable retail deposits under one year, a three hundred crore nine-month refinance loan from SIDBI, and two hundred and fifty crore of three-month inter-bank deposits. On the asset side, it holds one hundred and eighty crore of total CRR with RBI, four hundred crore of unencumbered Level one government securities, one thousand crore of two-year performing corporate loans at one hundred percent risk weight, a five hundred crore eighteen-month loan to an NBFC, and three hundred crore of off-balance-sheet trade letters of credit. Step one: compute Coastal Bank's Available Stable Funding in crore. On your basic calculator, type one thousand two hundred multiply ninety percent for one thousand and eighty, and three hundred multiply fifty percent for one hundred and fifty; the three-month inter-bank deposit gets zero percent; now add four hundred and fifty plus one thousand and eighty plus one hundred and fifty plus zero to get one thousand six hundred and eighty crore ASF. Step two: compute Coastal Bank's Required Stable Funding in crore, remembering total CRR gets zero percent and the eighteen-month NBFC loan gets one hundred percent. Type four hundred multiply five percent for twenty, one thousand multiply eighty-five percent for eight hundred and fifty, and three hundred multiply three percent for nine; add zero plus twenty plus eight hundred and fifty plus five hundred plus nine to get one thousand three hundred and seventy-nine crore RSF. Step three: calculate Coastal Bank's NSFR to two decimal places and state whether it complies. Type one thousand six hundred and eighty divide one thousand three hundred and seventy-nine multiply one hundred to get one hundred and twenty-one point eight three percent, which complies with the one hundred percent minimum. Step four: suppose Coastal Bank replaces four hundred crore of less stable retail deposits with four hundred crore of three-month inter-bank funding; compute the new NSFR and compliance status. Type four hundred multiply ninety percent for three hundred and sixty lost ASF, subtract one thousand six hundred and eighty minus three hundred and sixty to get one thousand three hundred and twenty crore new ASF, then type one thousand three hundred and twenty divide one thousand three hundred and seventy-nine multiply one hundred to get ninety-five point seven two percent, which breaches the one hundred percent minimum with a fifty-nine crore shortfall."}]}, {"file": "part_2.mp3", "section": "Chapter 3 · Five Monitoring Tools & Basel III Returns (BLR-1 to BLR-7) (9:30 – 13:15) + Chapter 4 · Key Exam Traps & Interdependent Items (13:15 – 14:45) + Practice, Module B Wrap-up & Homework (14:45 – 16:30) (N036–N072)", "turns": [{"speaker": "Teacher", "first": "N036", "last": "N072", "text": "Now the monitoring tools and returns. But first: what RSF factor applies to non-performing assets? One hundred percent. Beyond LCR and NSFR, RBI prescribes five liquidity monitoring tools to spot early warning trends. Tool one is Contractual Maturity Mismatch via SLS; tool two is Concentration of Funding above one percent of liabilities, reported in Basel Three Liquidity Return two, BLR two. Tool three tracks Available Unencumbered Assets in BLR-three; tool four tracks LCR by Significant Currency. Defined as five percent or more of liabilities. In BLR-four. Tool five monitors market-wide, financial-sector, and bank-specific equity and credit-spread signals in BLR-five. Let's put all seven Basel Three Liquidity Returns on one screen with their exact cycles and deadlines. Five returns are filed monthly within fifteen days: BLR-one LCR, BLR-two funding concentration, BLR-four currency LCR, BLR-five market tools, and BLR-six intraday liquidity. Two returns are filed quarterly within twenty-one days: BLR-three unencumbered assets and BLR-seven NSFR. Just remember the quarterly pair is three and seven, and every other BLR return runs monthly. Pause and check: what liability threshold defines a significant currency in BLR-four? Five percent or more of aggregate liabilities. So returns three and seven are quarterly, within twenty-one days, and the other five are monthly, within fifteen. Commit before I speak: do structural liquidity overseas controls and BLR-four use the same currency threshold? No. Structural liquidity uses ten percent of overseas balance sheet, whereas BLR-four uses five percent of total liabilities. Third check: which two Basel Three Liquidity Returns are filed quarterly within twenty-one days? BLR-three for available unencumbered assets and BLR-seven for NSFR. Now the traps. But first: which BLR return tracks intraday liquidity? BLR-six, filed monthly within fifteen days. Watch three exam traps side by side: first, SLS uses a ten percent overseas balance-sheet threshold, whereas BLR-four uses five percent of total liabilities. Second, LCR counts only excess CRR, whereas NSFR assigns zero percent RSF to all CRR. Both mandatory and excess. Third, NSFR took effect in India on one October twenty twenty-one after COVID deferrals, never in twenty eighteen. Under BLR-two, banks report significant funding counterparties, instruments, and currencies exceeding one percent of total liabilities. Under BLR-three, available unencumbered assets are reported by currency and haircutted value to show borrowing headroom at central banks. Market-related monitoring in BLR-five tracks the bank's own share price, the rates on its long-term bonds and certificates of deposit, and any breach of liquidity rules. BLR-six captures daily intraday peak usage, available intraday liquidity, and total payment throughput settled through RTGS and CCIL. Remember the big picture: LCR stops a thirty-day bank run, while NSFR stops a bank from building a fragile one-year funding mismatch. Both LCR and NSFR apply equally to foreign banks operating through branches in India, ensuring local structural stability. Note that genuine operational deposits. Clearing, custody, and cash management. Carry fifty percent ASF, whereas financial-institution short-term deposits carry zero. Always submit monthly BLR returns within fifteen days and quarterly BLR returns within twenty-one days through RBI's supervisory portal. Check back with me: what RSF factor applies to trade-finance letters of credit? Three percent. Pause and check from chapter four: what threshold triggers BLR-two funding concentration reporting? Any single counterparty, instrument, or currency exceeding one percent of total liabilities. Next check: under NSFR, does zero percent RSF apply to excess CRR only or total CRR? Total CRR, covering both mandatory and excess balances. Before we close Module B, the past-exam round: seven questions. Question one: which statements about NSFR are correct? One: it measures stable funding over a one-year horizon. Two: it was implemented in India from one April twenty twenty-one. Three: its minimum is one hundred percent. One and three. It took effect on one October twenty twenty-one. Question two: a bank borrows two hundred and forty crore from NHB with a residual maturity of seven months. What ASF factor applies, and how much ASF does it contribute? Fifty percent ASF, contributing one hundred and twenty crore, because funding from a national development bank like NHB under one year always gets fifty percent. Question three: which asset does not attract a one hundred percent RSF factor: a non-performing loan, bank premises, a fifteen-month loan to another bank, or a two-year performing corporate loan at one hundred percent risk weight? The two-year performing corporate loan, which carries an eighty-five percent RSF factor, whereas NPAs, fixed assets, and loans of one year or more to financial institutions all carry one hundred percent. Question four, no-options numerical: a bank reports Available Stable Funding of nine hundred and twenty crore and Required Stable Funding of eight hundred crore. Type its NSFR to two decimal places and compliance status. One hundred and fifteen point zero zero percent, compliant; type nine hundred and twenty divide eight hundred multiply one hundred to get one hundred and fifteen percent, meeting the one hundred percent minimum. Question five: which RSF factor applies to gold the bank holds, and which to a performing two-year retail loan at seventy-five percent risk weight? Eighty-five percent for both. Question six, mini-case: a branch holds six hundred crore of stable retail deposits, one hundred and forty crore of ten-month corporate funding, and seven hundred crore of Required Stable Funding. Compute its NSFR to two decimal places. Ninety-one point four three percent, non-compliant; six hundred multiply ninety-five percent is five hundred and seventy, one hundred and forty multiply fifty percent is seventy, total ASF is six hundred and forty crore, and six hundred and forty divide seven hundred multiply one hundred equals ninety-one point four three percent. Question seven: which statement is not true? A: BLR-seven is quarterly. B: BLR-six, intraday liquidity, is monthly. C: BLR-three, available unencumbered assets, is monthly. C. BLR-three is quarterly. Congratulations. Every branch of Module B is now complete, from risk types and capital stacks to liquidity ratios and returns. Next comes our Module B rapid revision, pulling together the whole map and fifteen high-yield exam traps. Your homework: write the seven BLR returns with their cycles and deadlines on one clean index card. That's Module B, every branch of it. Be proud of that. Take tonight off, and we'll pull the whole module together in the revision class."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>
