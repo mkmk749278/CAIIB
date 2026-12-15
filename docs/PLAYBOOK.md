@@ -731,6 +731,19 @@ never FAIL.
   the rest Hindu / South Indian. All in neutral or positive roles; every rule-breaker in the stories is unnamed. Rule
   added to lesson_spec "Voice and words" and the Gemini narration skill.
 
+- **2026-12-15 · Gemini does the work; Claude is admin, quality checker and go-between (owner: "Can we give all work to
+  Gemini? You just act as admin, quality checker and mediator between GitHub, Gemini and you").** Replaces the
+  2026-12-08 rule "You do all the work; Gemini reviews only". Why: Gemini's own audit of the Antigravity A01 cut
+  (`course/bfm/A/A1/gemini_visual_spec_r1.md`) found every collision and all three caption errors, and traced them to
+  one cause (free-placed overlays); Claude's checks confirmed each one. Writing and fixing (visuals, narration edits,
+  research hunts) go to Gemini through `handoff.py` / `batch.py`; Claude keeps what Gemini cannot do or must not
+  decide alone: the gates and checks, every fact against the primary text (Gemini's edits have carried wrong facts:
+  A15b N019a, the MIBOR gloss), the content review before a lock, renders on the runners, git, PRs and Drive. Claude
+  still fixes small things itself when a round trip would cost more than the fix. The 5-zone contract from that audit
+  is now the visuals rulebook's layout (note lane 100 px, not 81, so ≥ 80 px handwriting fits), and the gate fails a
+  layer's ink outside its band (`layout_check.py` "zone") and broken captions from the CAP table
+  (`visuals_gate.py`).
+
 ## 8. Drive: where media lives (2026-11-19)
 - **Why**: git is for text that changes and gets reviewed. Audio, renders and PDFs are big, binary and replaced
   whole; in git they bloat every clone forever. Cloud containers are wiped, so media must live somewhere durable that

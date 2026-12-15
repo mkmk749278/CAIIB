@@ -21,7 +21,7 @@ through Termux in Be-Practical-with-Kishore; implement that here"). Same bus as 
       recalled-questions hunt): the request file is sent as is, plus the wake-up step; Gemini answers with from_gemini*
       in _gemini/handoff/<NAME>/; `pull <NAME> <version>` saves it to research/bfm/inbox/gemini_<NAME>_<version>.md.
 
-Gemini is a reviewer only (owner, 2026-12-08). Its notes are leads: we decide every fix ourselves.
+Gemini does the work; Claude gates, checks facts and decides what is kept (owner, 2026-12-15; was "reviewer only", 2026-12-08).
 """
 import datetime as dt
 import json

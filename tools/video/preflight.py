@@ -16,6 +16,7 @@ spoken, ready to paste to Gemini as a fix list. Exit 1 if any check fails. Only 
 """
 import os
 import pathlib
+import re
 import subprocess
 import sys
 import time
@@ -86,8 +87,10 @@ def main(argv):
     results.append(("Picture follows the voice (sentence sync)",
                     *run("sentence_sync", [sys.executable, "tools/video/sentence_sync.py", str(proxy), tl])))
     if "--keep" not in argv or not frames.exists():
-        rc, log = run("layer frames", ["node", str(ROOT / "tools/video/overlap_check.mjs"), comp, str(frames), step],
-                      cwd=VID)
+        tsx = VID / f"src/{comp}.tsx"  # 5-zone lessons (2026-12-15) render all five layers, so layout_check can band them
+        zones = tsx.exists() and re.search(r"layer\s*===\s*['\"]dock['\"]", tsx.read_text())
+        rc, log = run("layer frames", ["node", str(ROOT / "tools/video/overlap_check.mjs"), comp, str(frames), step]
+                      + (["header,notes,scene,dock,caption"] if zones else []), cwd=VID)
         if rc:
             print(log[-3000:])
             return 2

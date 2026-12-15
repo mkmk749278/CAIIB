@@ -186,7 +186,7 @@ N042a · Eighty-five point six three three seven. If you got eighty-five point f
 > 1 B: box "bill selling 85.6337" · 2 N: "85.5481? → margin put on the ask ✗"
 
 N042b · Sums like this one, an ask rate with a margin and then the rupee total, have come up in past exams; one June twenty twenty-six paper had about eight forex sums. So the order you just used, T-T selling first and the bill margin on top, is worth real marks.
-> 1 C: exam card "ask + margin → ₹ total · ~8 such sums, Jun 2026"
+> 1 C: exam card "ask + TT margin, then bill margin → ₹ total · ~8 such sums, Jun 2026"
 
 N043 · Now look. These four numbers are exactly the board the father and the exporter saw on Monday morning.
 > 1 S: the four boxes slide onto the board; they match · Music bed in

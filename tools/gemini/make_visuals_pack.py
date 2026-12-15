@@ -18,7 +18,7 @@ OUT = ROOT / ".cache/gemini_visuals"
 
 
 # composition id -> lesson folder, where a new edition gets its own composition (A00 = old v3 build, kept as the example)
-FOLDER = {"A00c": "A00"}
+FOLDER = {"A00c": "A00", "A01": "A1"}
 
 
 def lesson_dir(lid):

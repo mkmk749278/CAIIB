@@ -126,6 +126,14 @@ Never a new loose doc.
   on the best explainer visuals → a rulebook rewrite → A00c rebuilt as the pilot, owner judges before any other lesson.
   **Drive token:** on 2026-12-13 the cloud env held only a bare access token (`ya29.…`, ~1 h, no refresh);
   `drive.sh` and `radar.sh` use it while it lives. Owner to paste the full rclone token JSON again (with refresh_token).
+- **ROLES (owner, 2026-12-15; replaces "You do all the work; Gemini reviews only", 2026-12-08): "give all work to
+  Gemini; you act as admin, quality checker and mediator between GitHub, Gemini and you."** Gemini writes and fixes
+  (visuals code, narration edits, research hunts) through `handoff.py` / `batch.py`; Claude runs the gates, renders,
+  checks every fact in the primary text, does the content review before any lock, and keeps git, PRs and Drive. Claude
+  fixes small things itself only when a round trip costs more. PLAYBOOK §7 (2026-12-15). **Visuals restart on the
+  5-zone contract** (rulebook "Layout: the 5-zone contract", from Gemini's A01 audit): A01 r2 sent to Gemini 2026-12-15
+  (`A/A1/visuals_fixlist_r2.md`; r1 = Antigravity's cut, PR #223); gate now fails CAP caption faults and ink outside a
+  zone band.
 - **NOW (owner, 2026-12-13 night): visuals PAUSED; narration first, then voices, then visuals with a new setup.**
   "This many times of loop is purely time and usage wastage; need to get visuals finalised in one or two renders; optimise
   the set-up first." A00c stopped at r13 (Drive `BFM/A00c/renders/r13_720p.mp4`; theme 5 navy and gold + 7 Blueprint
