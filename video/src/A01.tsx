@@ -1,4 +1,4 @@
-// CAIIB BFM · Module A · Class 2 (A01): Merchant Forex Rates (r6 — motion layer on ./kit/stage r3)
+// CAIIB BFM · Module A · Class 2 (A01): Merchant Forex Rates (r6 — Gemini motion, timing & accuracy fix on ./kit/stage r3)
 // Content, beats, CAP rules, PAUSES (44 holds), Pen marks, and live picture parts; layout from ./kit/stage.
 import React from 'react';
 import {Audio, staticFile, useCurrentFrame} from 'remotion';
@@ -36,6 +36,8 @@ import {
         XF,
         makeFlow,
 } from './kit/stage';
+
+
 
 
 const CAP: [RegExp, string][] = [
@@ -91,9 +93,13 @@ const CAP: [RegExp, string][] = [
 ];
 
 
+
+
 const FL = makeFlow(tl as unknown as Timeline, CAP, {pen: true});
 const {LS, TOTAL, by, S, E, H, SENT} = FL;
 export const A01_FRAMES = TOTAL;
+
+
 
 
 // All 44 holds with Zone 2 PauseBar questions
@@ -145,6 +151,8 @@ const RAW_PAUSES: {id: string; q: string}[] = [
 ];
 
 
+
+
 const PAUSES: PauseSpec[] = RAW_PAUSES.map((p) => ({
         from: E(p.id) - 4,
         to: H(p.id) + 4,
@@ -154,39 +162,169 @@ const PAUSES: PauseSpec[] = RAW_PAUSES.map((p) => ({
 }));
 
 
-// Concise <= 4-word handwritten teacher notes for Zone 2 (automatically yield to PauseBar)
-const RAW_NOTES: [string, string, string, string?][] = [
-        ['N001', 'N002', 'Bank side only'],
-        ['N003', 'N007', 'Four board rates'],
-        ['N008', 'N010', 'In = Buy', STAGE_P.buy],
-        ['N011', 'N015', 'Buy low, sell high', STAGE_P.gold],
-        ['N016', 'N020', 'Check the flow'],
-        ['N021', 'N027', 'Bid vs Ask spread', STAGE_P.blue],
-        ['N028', 'N034', 'Five-rung ladder', STAGE_P.gold],
-        ['N035', 'N038', 'TT hugs market'],
-        ['N039', 'N040', 'Bill buy off bid', STAGE_P.buy],
-        ['N041', 'N043', 'Bill sell on TT', STAGE_P.sell],
-        ['N044', 'N049a', 'Bank sets margin', STAGE_P.blue],
-        ['N051', 'N060', 'Five counter deals'],
-        ['N061', 'N061', 'Contract beats board', STAGE_P.gold],
-        ['N062', 'N066', 'Undo → TT Selling', STAGE_P.sell],
-        ['N067', 'N068', 'Flip on TT rung', STAGE_P.violet],
-        ['N069', 'N070', 'LC trap: no flip', STAGE_P.violet],
-        ['N071', 'N074', 'Three quick calls'],
-        ['N075', 'N076b', 'Back to counter', STAGE_P.gold],
-        ['N076c', 'N076l', 'Four-step exam sum', STAGE_P.blue],
-        ['N076m', 'N076y', 'Six past questions', STAGE_P.gold],
-        ['N077', 'N080a', 'Build from memory', STAGE_P.buy],
-        ['N082', 'N083', 'Next: Nostro account', STAGE_P.blue],
-];
 
 
-const NOTES: NoteItem[] = RAW_NOTES.map(([a, b, text, color]) => ({
-        from: S(a),
-        to: H(b),
-        text,
-        color,
-}));
+// Per-sentence <= 4-word handwritten teacher cues for Zone 2 (spoiler-free; auto-yields to PauseBar)
+const LINE_NOTES: Record<string, {cues: string[]; color?: string}> = {
+        N001: {cues: ['Welcome back', 'One key question', 'Bank buy or sell?', 'Whose price?']},
+        N002: {cues: ['Hold your answer', 'Never miss again', '7 recent exams', 'Forex sums matter'], color: STAGE_P.gold},
+        N003: {cues: ['Monday morning counter', 'Four dollar rates', 'Two high, two low']},
+        N004: {cues: ['Two customers walk in', 'Father: $18,000 out', 'Daughter college fees', 'Exporter: $40,000 bill', 'Demand on buyer']},
+        N004a: {cues: ['Easy one first', 'Exporter dollars', 'In or out?'], color: STAGE_P.gold},
+        N004b: {cues: ['Coming IN', 'Keep that word', 'Now the harder one'], color: STAGE_P.buy},
+        N005: {cues: ['Father sends abroad', 'Higher or lower?', 'Make your choice'], color: STAGE_P.gold},
+        N006: {cues: ['Common first thought', 'Customer buying rate?'], color: STAGE_P.sell},
+        N007: {cues: ['Sounds logical', 'But wrong!', 'Here is why'], color: STAGE_P.sell},
+        N008: {cues: ['Not customer price', 'It is bank price', 'Always bank side'], color: STAGE_P.gold},
+        N009: {cues: ['Ask one thing', 'Currency IN or OUT?'], color: STAGE_P.blue},
+        N010: {cues: ['In = Bank buys', 'Out = Bank sells', 'In means buy', 'Out means sell'], color: STAGE_P.buy},
+        N011: {cues: ['Which number is which?', 'Airport money-changer', 'Buy low, sell high', 'Bank works same way', 'Bank sets margin'], color: STAGE_P.gold},
+        N012: {cues: ['India: direct quote', 'Rupees per 1 dollar', 'Bank buys: fewer ₹', 'Bank sells: more ₹', 'Buy = lower number'], color: STAGE_P.buy},
+        N013: {cues: ['Back to father', 'Dollars leaving bank', 'Going OUT', 'Bank sells', 'Pays higher rate'], color: STAGE_P.sell},
+        N014: {cues: ['Now the exporter', 'Bill brings dollars', 'Coming IN', 'Bank buys', 'Gets lower rate'], color: STAGE_P.buy},
+        N015: {cues: ['Wrong side trap', 'Customer vs bank', 'Stand on bank side'], color: STAGE_P.gold},
+        N016: {cues: ['Test IN and OUT', 'Three quick ones', 'Case 1', '$2,500 sent home', 'Buy or sell?']},
+        N017: {cues: ['Bank buying', 'Dollars come IN', 'Case 2', '$5,000 medical abroad', 'Buy or sell?'], color: STAGE_P.buy},
+        N018: {cues: ['Bank selling', 'Dollars go OUT', 'Case 3', 'Importer pays supplier', 'Buy or sell?'], color: STAGE_P.sell},
+        N019: {cues: ['Bank selling', 'Dollars leave bank', 'Not customer side', 'Always bank side'], color: STAGE_P.sell},
+        N020: {cues: ['First core rule', 'IN: Buy, OUT: Sell', 'Buy = lower number'], color: STAGE_P.gold},
+        N021: {cues: ['Two lower, two higher', 'Which buying rate?', 'Start at the source', 'Where rates begin'], color: STAGE_P.blue},
+        N023: {cues: ['Interbank market first', 'Banks trade together', 'Quote: 85.40 / 85.42', 'Which is buying?'], color: STAGE_P.blue},
+        N024: {cues: ['Lower: 85.40', 'Bid = bank buys', 'Higher: 85.42', 'Ask = bank sells'], color: STAGE_P.buy},
+        N025: {cues: ['Gap = Spread', 'Here: 2 paise'], color: STAGE_P.gold},
+        N025a: {cues: ['Spread: Ask minus Bid', 'Nothing more', 'June 2023 exam', 'Keep subtraction ready'], color: STAGE_P.gold},
+        N026: {cues: ['Merchant market counter', 'Bank + customer', 'Bank adds margin', 'Sell up from Ask', 'Buy down from Bid', 'Picture a ladder', 'Sell up, buy down'], color: STAGE_P.blue},
+        N027: {cues: ['How big is margin?', 'Each bank decides', 'FEDAI sets rules', 'Not the margin', 'Exam gives margin'], color: STAGE_P.gold},
+        N028: {cues: ['Which rung applies?', 'Depends on timing', 'Rupees at counter', 'Dollars in Nostro'], color: STAGE_P.blue},
+        N029: {cues: ['Same-moment move', 'Zero wait for bank', 'Nearest market rungs', 'TT = electronic transfer', 'Instant settlement'], color: STAGE_P.buy},
+        N029a: {cues: ['TT Buy < Bid', 'TT Sell > Ask'], color: STAGE_P.gold},
+        N030: {cues: ['More bank work', 'Pay early or docs', 'One rung further', 'These are bill rates'], color: STAGE_P.sell},
+        N031: {cues: ['Bill Buying: export', 'Bank pays ₹ today', 'Dollars arrive later', 'Bill Selling: import', 'Bank handles docs', 'Extra work priced', 'Interest charged separately'], color: STAGE_P.sell},
+        N032: {cues: ['Ladder top to bottom', '1. Bill Selling', '2. TT Selling', '3. Market Bid/Ask', '4. TT Buying', '5. Bill Buying', 'Five rungs total', 'Board shows four'], color: STAGE_P.gold},
+        N033: {cues: ['Say 5 rungs', 'Top to bottom', 'Which is highest?'], color: STAGE_P.gold},
+        N034: {cues: ['Top: Bill Selling', 'Bottom: Bill Buying', 'Bank pays first', 'Furthest out on buy'], color: STAGE_P.buy},
+        N035: {cues: ['Build the board', 'Calculators out', 'TT Sell: +0.10%', 'TT Buy: -0.05%', 'Both bills: 0.15%', 'Note margins down', 'Use a multiplier', 'Percent / 100', 'Add or subtract 1', 'Works on any calc'], color: STAGE_P.gold},
+        N036: {cues: ['TT Selling first', 'Ask + 0.10%', 'Times 1.001', '85.42 x 1.001 ='], color: STAGE_P.sell},
+        N037: {cues: ['85.50542 on screen', 'Keep full figure', 'We reuse it soon', 'Board: 85.5054'], color: STAGE_P.sell},
+        N038: {cues: ['TT Buying next', 'Bid - 0.05%', 'Times 0.9995', '85.40 x 0.9995 ='], color: STAGE_P.buy},
+        N038a: {cues: ['85.3573'], color: STAGE_P.buy},
+        N039: {cues: ['Your turn now', 'Bill Buy off Bid', 'Less 0.15%', 'What multiplier?', 'Press keys now'], color: STAGE_P.buy},
+        N040: {cues: ['85.40 x 0.9985', '85.2719'], color: STAGE_P.buy},
+        N041: {cues: ['Watch this trap', 'Sides built differently', 'Both buys off Bid', 'Import bill = outward', 'Plus extra work', 'Build on TT Sell', 'Add 0.15% there'], color: STAGE_P.sell},
+        N042: {cues: ['Use full 85.50542', 'Times 1.0015', 'Press equals now'], color: STAGE_P.sell},
+        N042a: {cues: ['85.6337', '85.5481 = Ask trap', 'Wrong base used', 'Follow exam base'], color: STAGE_P.sell},
+        N042b: {cues: ['Real exam pattern', 'Ask, margin, rupees', 'June 2026: 8 sums', 'TT Sell first', 'Worth real marks'], color: STAGE_P.gold},
+        N043: {cues: ['Look at all four', 'Exact Monday board', 'All four verified'], color: STAGE_P.gold},
+        N044: {cues: ['Two ladder checks', 'Check 1', 'TT or Bill closer?']},
+        N045: {cues: ['TT hugs market', 'Same-day movement', 'Check 2', 'Who fixes margin?'], color: STAGE_P.blue},
+        N046: {cues: ['The bank itself', 'FEDAI sets which rate', 'Not margin size'], color: STAGE_P.blue},
+        N048: {cues: ['Keep ladder clear', 'TT near, Bill out'], color: STAGE_P.gold},
+        N049: {cues: ['You know ladder', 'One quick check', 'Ask or TT Selling?']},
+        N049a: {cues: ['On TT Selling', 'Real counter deals', 'FEDAI decides each', 'Name rate first'], color: STAGE_P.gold},
+        N051: {cues: ['Deal 1', 'Inward remittance'], color: STAGE_P.blue},
+        N052: {cues: ['TT Buying', 'Already in Nostro'], color: STAGE_P.buy},
+        N053: {cues: ['Deal 2', 'Outward living cost'], color: STAGE_P.blue},
+        N054: {cues: ['TT Selling'], color: STAGE_P.sell},
+        N055: {cues: ['Deal 3', 'Export bill bought', 'Discount or negotiate', 'Bank pays now'], color: STAGE_P.blue},
+        N056: {cues: ['Bill Buying', 'Pays now, waits'], color: STAGE_P.buy},
+        N057: {cues: ['Deal 4', 'Bill on collection', 'Collects money only', 'Pays after Nostro'], color: STAGE_P.gold},
+        N058: {cues: ['Look again!', 'Pays after arrival', 'Zero waiting time', 'So: TT Buying'], color: STAGE_P.buy},
+        N059: {cues: ['Deal 5', 'Retiring import bill', 'No forward contract', 'Which rate?'], color: STAGE_P.blue},
+        N060: {cues: ['Bill Selling'], color: STAGE_P.sell},
+        N061: {cues: ['Top override rule', 'Booked forward rate', 'Contract beats board', 'Full sums later', 'Next: cancellation rule'], color: STAGE_P.gold},
+        N062: {cues: ['Deal goes wrong', 'Export bill bought', 'Buyer fails to pay', 'Turned into ₹ debt', 'Which rate?'], color: STAGE_P.gold},
+        N063: {cues: ['Bill Buying?', 'Bill Selling?', 'Neither!', 'It is TT Selling'], color: STAGE_P.sell},
+        N064: {cues: ['Think it through', 'Dollars never came', 'Exporter owes dollars', 'Bank sells to him'], color: STAGE_P.sell},
+        N065: {cues: ['No docs move', 'Plain TT Selling', 'Called crystallisation', 'Bank policy days', 'Exam gives the day'], color: STAGE_P.sell},
+        N066: {cues: ['Dollars arrive later?', 'Bank buys them now', 'Already in Nostro', 'TT Buy or contract'], color: STAGE_P.buy},
+        N067: {cues: ['Cancellation rule', 'Exporter forward', 'Was bank purchase', 'Cancelled on due date', 'Undo = sell back', 'Use TT Selling'], color: STAGE_P.violet},
+        N067a: {cues: ['Importer mirror', 'Was bank sale', 'Cancelled on due date', 'Undo = TT Buying', 'Early cancel = forward', 'Covered next class'], color: STAGE_P.violet},
+        N068: {cues: ['Undo any deal', 'Flip on TT rung'], color: STAGE_P.violet},
+        N069: {cues: ['Favourite exam trap', 'Paid under LC', 'Bank paid supplier', 'Importer is late', 'Does side flip?'], color: STAGE_P.gold},
+        N070: {cues: ['No flip!', 'Compare both cases', 'Export = undo sale', 'Import = sale stands', 'Nothing is undone', 'Use Bill Selling'], color: STAGE_P.violet},
+        N071: {cues: ['Three counter calls', 'Case 1', 'Importer advance out', 'Which rate?']},
+        N072: {cues: ['TT Selling', 'Outward remittance', 'Case 2', 'Crystallised export bill', 'Dollars arrive later', 'Which rate now?'], color: STAGE_P.sell},
+        N073: {cues: ['TT Buying', 'In Nostro now', 'Case 3', 'Forward at 85.30', 'Bill bought today', 'Which rate?'], color: STAGE_P.buy},
+        N073a: {cues: ['Contract: 85.30', 'Contract beats board'], color: STAGE_P.gold},
+        N074: {cues: ['Undo: flip on TT', 'Unpaid import: no flip'], color: STAGE_P.violet},
+        N075: {cues: ['Back to counter', 'Father: $18,000 out', 'Which rate first?'], color: STAGE_P.gold},
+        N075a: {cues: ['TT Selling', 'Board: 85.5054', '18,000 x 85.5054', 'Calculators ready'], color: STAGE_P.sell},
+        N075b: {cues: ['₹15,39,097.20'], color: STAGE_P.sell},
+        N076: {cues: ['Exporter: $40,000 bill', 'Which rate?'], color: STAGE_P.gold},
+        N076a: {cues: ['Bill Buying', 'Board: 85.2719', 'How many rupees?'], color: STAGE_P.buy},
+        N076b: {cues: ['₹34,10,876', 'Before waiting interest'], color: STAGE_P.buy},
+        N076c: {cues: ['Full exam case', 'Build every rate', 'Calculators out'], color: STAGE_P.blue},
+        N076d: {cues: ['Import bill: $25,000', 'No forward contract', 'Screen: 84.60 / 84.64', 'TT Sell: +0.15%', 'Bill Sell: +0.20%', 'TT Buy: 0.05%'], color: STAGE_P.blue},
+        N076e: {cues: ['Step 1', 'Side and rung?'], color: STAGE_P.gold},
+        N076f: {cues: ['Out = Bank sells', 'Import = Bill Selling', 'TT Buy margin?', 'Not needed!', 'Examiner decoy'], color: STAGE_P.sell},
+        N076g: {cues: ['Step 2: TT Selling', 'Ask + 0.15%', '84.64 x 1.0015 ='], color: STAGE_P.sell},
+        N076h: {cues: ['84.76696', 'Keep full display'], color: STAGE_P.sell},
+        N076i: {cues: ['Step 3: Bill margin', 'Plus 0.20%', 'x 1.002, round 4'], color: STAGE_P.sell},
+        N076j: {cues: ['84.9365', '84.8093 = Ask trap', 'Planted wrong option'], color: STAGE_P.sell},
+        N076k: {cues: ['Step 4: Rupees', 'For $25,000', '25000 x 84.9365 ='], color: STAGE_P.gold},
+        N076l: {cues: ['₹21,23,412.50', 'Each step feeds next', 'Today exam style'], color: STAGE_P.gold},
+        N076m: {cues: ['Six past questions', 'Recent exam style', 'Answer in pause'], color: STAGE_P.gold},
+        N076n: {cues: ['Q1: Watch NOT', 'Which is NOT right?', 'A: Collection, TT Buy', 'B: Import LC, stay', 'C: FEDAI fixes margin', 'D: Forward beats board'], color: STAGE_P.blue},
+        N076o: {cues: ['Answer: C', 'FEDAI sets which rate', 'Bank sets margin'], color: STAGE_P.gold},
+        N076p: {cues: ['Q2: Statement check', '1: TT near market', '2: Bill Buy lowest', '3: Ask plus margin', 'Which are correct?'], color: STAGE_P.blue},
+        N076q: {cues: ['1 and 2 only', '3 is the trap', 'Built on TT Selling'], color: STAGE_P.gold},
+        N076r: {cues: ['Q3: Cancellation', 'Exporter forward sale', 'Cancelled on due date', 'Which undo rate?'], color: STAGE_P.blue},
+        N076s: {cues: ['TT Selling', 'Undo buy by selling', 'On the TT rung'], color: STAGE_P.sell},
+        N076t: {cues: ['Q4: Typed answer', '84.60 / 84.64', 'TT Buy: -0.05%', '$10,000 inward', 'How many rupees?'], color: STAGE_P.blue},
+        N076u: {cues: ['₹8,45,577', '84.60 x 0.9995', '84.5577 x 10,000'], color: STAGE_P.buy},
+        N076v: {cues: ['Q5: Export bill', 'Negotiated today', 'Dollars arrive later', 'Which rate?'], color: STAGE_P.blue},
+        N076w: {cues: ['Bill Buying', 'Pays now, waits'], color: STAGE_P.buy},
+        N076x: {cues: ['Q6: Multiplier', 'Bill margin: 0.20%', 'Multiply TT Sell by?'], color: STAGE_P.blue},
+        N076y: {cues: ['1.002', '1 + percentage'], color: STAGE_P.gold},
+        N077: {cues: ['Build the map', 'Say before reveal', 'Step 1', 'First counter check?'], color: STAGE_P.buy},
+        N078: {cues: ['IN or OUT?', 'In = Bank buys', 'Out = Bank sells', 'Step 2', 'TT vs Bill?'], color: STAGE_P.buy},
+        N079: {cues: ['Same-day = TT', 'Wait or docs: Bill', 'Step 3: Undo', 'Importer cancels due', 'Which rate?'], color: STAGE_P.blue},
+        N080: {cues: ['Undo: TT Buying', 'Import bill: no flip', 'Whole lesson done'], color: STAGE_P.gold},
+        N080a: {cues: ['Pick side & build', 'Handle traps too', 'Review any pause', 'Ladder or cases'], color: STAGE_P.buy},
+        N081: {cues: ['Small homework', 'Draw 5-rung ladder', 'Two minutes tonight'], color: STAGE_P.gold},
+        N082: {cues: ['Next: Nostro account', 'Follow the dollars', 'What happens abroad?'], color: STAGE_P.blue},
+        N083: {cues: ['Well done today', 'Keep counter clear', 'See you soon'], color: STAGE_P.gold},
+};
+
+
+const NOTES: NoteItem[] = (() => {
+        const raw: {from: number; text: string; color?: string}[] = [];
+        for (const ln of LS) {
+                const spec = LINE_NOTES[ln.id];
+                if (!spec || spec.cues.length === 0) continue;
+                const sents = SENT[ln.id] && SENT[ln.id].length > 0 ? SENT[ln.id] : [ln.start];
+                const anchors: number[] = [];
+                for (let i = 0; i < sents.length; i++) {
+                        const s0 = ln.id === 'N001' && i === 0 ? 0 : sents[i];
+                        const s1 = i + 1 < sents.length ? sents[i + 1] : ln.start + ln.dur;
+                        anchors.push(s0);
+                        for (let t = s0 + 120; t < s1 - 28; t += 120) {
+                                anchors.push(t);
+                        }
+                }
+                for (let i = 0; i < anchors.length; i++) {
+                        let text = spec.cues[i % spec.cues.length];
+                        let from = anchors[i];
+                        if (raw.length > 0 && from - raw[raw.length - 1].from < 24) {
+                                const nextAnchor = i + 1 < anchors.length ? anchors[i + 1] : ln.start + ln.dur;
+                                if (nextAnchor - raw[raw.length - 1].from <= 140) continue;
+                                from = raw[raw.length - 1].from + 26;
+                        }
+                        if (raw.length > 0 && raw[raw.length - 1].text === text && spec.cues.length > 1) {
+                                text = spec.cues[(i + 1) % spec.cues.length];
+                        }
+                        raw.push({from, text, color: spec.color});
+                }
+        }
+        return raw.map((item, idx) => ({
+                from: item.from,
+                to: idx + 1 < raw.length ? raw[idx + 1].from - 1 : TOTAL,
+                text: item.text,
+                color: item.color,
+        }));
+})();
+
+
 
 
 // Generates beats on every sentence start plus 3.5 s (105 f) subdivisions on long sentences
@@ -210,6 +348,8 @@ const beatsFor = (fromId: string, toId: string): number[] => {
 };
 
 
+
+
 const CHAPTERS: ChapterMark[] = [
         {from: S('N003'), n: 1, title: 'Bank Side: In vs Out'},
         {from: S('N021'), n: 2, title: 'Interbank & Five Rungs'},
@@ -220,9 +360,13 @@ const CHAPTERS: ChapterMark[] = [
 const CHAPTER_STARTS = CHAPTERS.map((c) => c.from);
 
 
+
+
 export const A01: React.FC<{layer?: LayerMode}> = ({layer = 'all'}) => {
         const f = useCurrentFrame();
         const blueMix = f >= S('N077') ? 1 : 0;
+
+
 
 
         return (
@@ -245,7 +389,7 @@ export const A01: React.FC<{layer?: LayerMode}> = ({layer = 'all'}) => {
                                 <Dock>
                                         {f < S('N008') && (
                                                 <>
-                                                        <ExamStamp at={S('N001')} until={S('N008') - XF} f={f}>7 recent cycles</ExamStamp>
+                                                        <ExamStamp at={0} until={S('N008') - XF} f={f}>7 recent cycles</ExamStamp>
                                                         <RulePill at={S('N003')} until={S('N008') - XF} f={f}>Board = Bank Price</RulePill>
                                                 </>
                                         )}
@@ -263,20 +407,20 @@ export const A01: React.FC<{layer?: LayerMode}> = ({layer = 'all'}) => {
                                         )}
                                         {f >= S('N035') && f < S('N051') && (
                                                 <>
-                                                        <TrapTag at={S('N041')} until={S('N051') - XF} f={f}>Bill Sell builds on TT Sell</TrapTag>
+                                                        <TrapTag at={S('N041')} until={S('N049') - XF} f={f}>Bill Sell builds on TT Sell</TrapTag>
                                                         <KeyPill at={S('N037')} until={S('N051') - XF} f={f}>Keep 4 decimals</KeyPill>
                                                 </>
                                         )}
                                         {f >= S('N051') && f < S('N062') && (
                                                 <>
-                                                        <TrapTag at={S('N057')} until={S('N062') - XF} f={f}>Collection bill → TT Buying</TrapTag>
+                                                        <TrapTag at={H('N057')} until={S('N062') - XF} f={f}>Collection bill → TT Buying</TrapTag>
                                                         <RulePill at={S('N061')} until={S('N062') - XF} f={f}>Forward overrides board</RulePill>
                                                 </>
                                         )}
                                         {f >= S('N062') && f < S('N075') && (
                                                 <>
                                                         <RulePill at={S('N068')} until={S('N075') - XF} f={f}>Undo → Flip on TT</RulePill>
-                                                        <TrapTag at={S('N069')} until={S('N075') - XF} f={f}>Unpaid import → Bill Sell</TrapTag>
+                                                        <TrapTag at={H('N069')} until={S('N075') - XF} f={f}>Unpaid import → Bill Sell</TrapTag>
                                                 </>
                                         )}
                                         {f >= S('N075') && f < S('N077') && (
@@ -297,8 +441,10 @@ export const A01: React.FC<{layer?: LayerMode}> = ({layer = 'all'}) => {
                                         {layer === 'all' && tl.voice ? <Audio src={staticFile(tl.voice as string)} /> : null}
 
 
+
+
                                         {/* S1 (N001-N002): Opening Title */}
-                                        <StageSlot from={S('N001')} to={S('N003')} transition="crossfade" f={f}>
+                                        <StageSlot from={0} to={S('N003')} transition="crossfade" f={f}>
                                                 <TitleCard
                                                         kicker="CAIIB · BFM · MODULE A · CLASS 2"
                                                         title="Merchant Forex Rates"
@@ -308,6 +454,8 @@ export const A01: React.FC<{layer?: LayerMode}> = ({layer = 'all'}) => {
                                                         f={f}
                                                 />
                                         </StageSlot>
+
+
 
 
                                         {/* S2 (N003-N007): Monday Board + Two Customers */}
@@ -365,6 +513,8 @@ export const A01: React.FC<{layer?: LayerMode}> = ({layer = 'all'}) => {
                                         </StageSlot>
 
 
+
+
                                         {/* S3 (N008-N015): Live CounterScene — Father OUT → Exporter IN */}
                                         <StageSlot from={S('N008')} to={S('N014')} transition="build" f={f}>
                                                 <CounterScene
@@ -393,11 +543,13 @@ export const A01: React.FC<{layer?: LayerMode}> = ({layer = 'all'}) => {
                                                         mode="notes"
                                                         travelAt={S('N014') + 18}
                                                         flipAt={S('N014') + 70}
-                                                        marks={[{at: S('N015'), target: 'rate', kind: 'tick'}]}
+                                                        marks={[{at: S('N015'), target: 'rate', kind: 'underline'}]}
                                                         beats={beatsFor('N014', 'N015')}
                                                         f={f}
                                                 />
                                         </StageSlot>
+
+
 
 
                                         {/* S4 (N016-N020): Three Quick In/Out Checks (varied variants, answers after holds) */}
@@ -417,7 +569,7 @@ export const A01: React.FC<{layer?: LayerMode}> = ({layer = 'all'}) => {
                                                 <QuizCard
                                                         kicker="QUICK CHECK 2 OF 3"
                                                         variant="spotlight"
-                                                        question="A customer sends $5,000 abroad for travel. Buying or selling?"
+                                                        question="A customer sends $5,000 abroad for his sister's medical treatment. Buying or selling?"
                                                         answer="SELLING RATE — dollars go OUT of the bank"
                                                         holdEnd={H('N017')}
                                                         marks={[{at: H('N017') + 10, target: 'answer', kind: 'tick'}]}
@@ -439,15 +591,35 @@ export const A01: React.FC<{layer?: LayerMode}> = ({layer = 'all'}) => {
                                         </StageSlot>
 
 
-                                        {/* S5 (N021-N027): Interbank Screen + Spread + FEDAI */}
-                                        <StageSlot from={S('N021')} to={S('N028')} transition="build" f={f}>
+
+
+                                        {/* S5a (N021): Transition to Interbank Source */}
+                                        <StageSlot from={S('N021')} to={S('N023')} transition="build" f={f}>
+                                                <CaseCard
+                                                        kicker="TWO LOWER · TWO HIGHER"
+                                                        variant="spotlight"
+                                                        lines={[
+                                                                {parts: [{text: 'The Monday board showed ', tone: 'plain'}, {text: '2 buying', tone: 'buy'}, {text: ' and ', tone: 'plain'}, {text: '2 selling', tone: 'sell'}, {text: ' rates.', tone: 'plain'}]},
+                                                                {parts: [{text: 'Which buying rate applies?', tone: 'inr'}], at: S('N021') + 110},
+                                                                {parts: [{text: 'Start where every rate comes from: the ', tone: 'plain'}, {text: 'Interbank Market', tone: 'usd'}, {text: '.', tone: 'plain'}], at: S('N021') + 200},
+                                                        ]}
+                                                        beats={beatsFor('N021', 'N021')}
+                                                        f={f}
+                                                />
+                                        </StageSlot>
+
+
+
+
+                                        {/* S5b (N023-N027): Interbank Screen + Spread + FEDAI */}
+                                        <StageSlot from={S('N023')} to={S('N028')} transition="build" f={f}>
                                                 <RateBoard
                                                         title="INTERBANK MARKET · USD / INR"
-                                                        subtitle="SPREAD = 0.02"
+                                                        subtitle={f >= S('N025') ? 'SPREAD = 0.02' : 'USD / INR'}
                                                         variant="spotlight"
                                                         rows={[
-                                                                {id: 'bid', label: 'BID (Bank buys)', value: '85.40', tone: 'buy', tag: 'LOW', at: S('N023')},
-                                                                {id: 'ask', label: 'ASK (Bank sells)', value: '85.42', tone: 'sell', tag: 'HIGH', at: S('N023') + 30},
+                                                                {id: 'bid', label: f >= H('N023') ? 'BID (Bank buys)' : 'Lower quote', value: '85.40', tone: 'buy', tag: 'LOW', at: S('N023')},
+                                                                {id: 'ask', label: f >= H('N023') ? 'ASK (Bank sells)' : 'Higher quote', value: '85.42', tone: 'sell', tag: 'HIGH', at: S('N023') + 30},
                                                                 {id: 'fedai', label: 'Margin rule', value: 'Bank decides', tone: 'gold', tag: 'FEDAI', at: S('N027')},
                                                         ]}
                                                         highlightId={f >= H('N023') ? (f >= S('N027') ? 'fedai' : 'bid') : undefined}
@@ -456,10 +628,12 @@ export const A01: React.FC<{layer?: LayerMode}> = ({layer = 'all'}) => {
                                                                 {at: S('N024'), target: 'row:ask', kind: 'underline'},
                                                                 {at: S('N027') + 20, target: 'row:fedai', kind: 'box'},
                                                         ]}
-                                                        beats={beatsFor('N021', 'N027')}
+                                                        beats={beatsFor('N023', 'N027')}
                                                         f={f}
                                                 />
                                         </StageSlot>
+
+
 
 
                                         {/* S6 (N028-N034): Animated Five-Rung LadderBuild */}
@@ -484,6 +658,8 @@ export const A01: React.FC<{layer?: LayerMode}> = ({layer = 'all'}) => {
                                         </StageSlot>
 
 
+
+
                                         {/* S7 (N035-N043): Building All Four Rates with CalcPress + CarryOver */}
                                         <StageSlot from={S('N035')} to={S('N036')} transition="build" f={f}>
                                                 <CaseCard
@@ -492,7 +668,7 @@ export const A01: React.FC<{layer?: LayerMode}> = ({layer = 'all'}) => {
                                                         lines={[
                                                                 {parts: [{text: 'Interbank: Bid ', tone: 'plain'}, {text: '85.40', tone: 'buy'}, {text: ' / Ask ', tone: 'plain'}, {text: '85.42', tone: 'sell'}]},
                                                                 {parts: [{text: 'TT Selling ', tone: 'sell'}, {text: '+0.10% on Ask', tone: 'inr'}, {text: ' · TT Buying ', tone: 'buy'}, {text: '-0.05% on Bid', tone: 'inr'}], at: S('N035') + 180},
-                                                                {parts: [{text: 'Bill Buying ', tone: 'buy'}, {text: '-0.15% on Bid', tone: 'inr'}, {text: ' · Bill Selling ', tone: 'sell'}, {text: '+0.15% on TT Sell', tone: 'warn'}], at: S('N035') + 420},
+                                                                {parts: [{text: 'Bill Buying ', tone: 'buy'}, {text: '-0.15% on Bid', tone: 'inr'}, {text: ' · Bill Selling ', tone: 'sell'}, {text: '+0.15% margin', tone: 'warn'}], at: S('N035') + 420},
                                                         ]}
                                                         marks={[{at: S('N035') + 440, target: 'row:2', kind: 'underline'}]}
                                                         beats={beatsFor('N035', 'N035')}
@@ -524,7 +700,7 @@ export const A01: React.FC<{layer?: LayerMode}> = ({layer = 'all'}) => {
                                                                 {key: '0.9995', display: '0.9995', at: S('N038') + 140, note: '-0.05%'},
                                                                 {key: '=', display: '85.3573', at: H('N038'), note: 'TT Buy'},
                                                         ]}
-                                                        marks={[{at: H('N038') + 10, target: 'display', kind: 'tick'}]}
+                                                        marks={[{at: H('N038') + 10, target: 'display', kind: 'underline'}]}
                                                         beats={beatsFor('N038', 'N038')}
                                                         f={f}
                                                 />
@@ -538,7 +714,7 @@ export const A01: React.FC<{layer?: LayerMode}> = ({layer = 'all'}) => {
                                                                 {key: '0.9985', display: '0.9985', at: H('N039'), note: '-0.15%'},
                                                                 {key: '=', display: '85.2719', at: H('N039') + 18, note: 'Bill Buy'},
                                                         ]}
-                                                        marks={[{at: H('N039') + 24, target: 'display', kind: 'tick'}]}
+                                                        marks={[{at: H('N039') + 24, target: 'display', kind: 'underline'}]}
                                                         beats={beatsFor('N039', 'N040')}
                                                         f={f}
                                                 />
@@ -547,7 +723,6 @@ export const A01: React.FC<{layer?: LayerMode}> = ({layer = 'all'}) => {
                                                 from={S('N041')}
                                                 to={S('N043')}
                                                 transition="build"
-                                                zoom={{at: S('N042a'), until: S('N043') - 10, scale: 1.06, originY: 38}}
                                                 f={f}
                                         >
                                                 <CalcPress
@@ -587,13 +762,15 @@ export const A01: React.FC<{layer?: LayerMode}> = ({layer = 'all'}) => {
                                                                 {id: 'bb', label: 'Bill Buying', value: '85.2719', tone: 'buy'},
                                                         ]}
                                                         marks={[
-                                                                {at: S('N043') + 20, target: 'row:bs', kind: 'bracket'},
-                                                                {at: S('N043') + 45, target: 'row:bb', kind: 'tick'},
+                                                                {at: S('N043') + 20, target: 'row:bs', kind: 'underline'},
+                                                                {at: S('N043') + 45, target: 'row:bb', kind: 'underline'},
                                                         ]}
                                                         beats={beatsFor('N043', 'N043')}
                                                         f={f}
                                                 />
                                         </StageSlot>
+
+
 
 
                                         {/* S8 (N044-N049a): Three Ladder Concept Checks */}
@@ -635,6 +812,8 @@ export const A01: React.FC<{layer?: LayerMode}> = ({layer = 'all'}) => {
                                         </StageSlot>
 
 
+
+
                                         {/* S9 (N051-N061): Five Real Counter Deals + Forward Contract Override */}
                                         <StageSlot from={S('N051')} to={S('N062')} transition="build" f={f}>
                                                 <DealTable
@@ -657,6 +836,8 @@ export const A01: React.FC<{layer?: LayerMode}> = ({layer = 'all'}) => {
                                         </StageSlot>
 
 
+
+
                                         {/* S10a (N062-N066): TimelineScene — Unpaid Export Bill Crystallisation */}
                                         <StageSlot from={S('N062')} to={S('N067')} transition="build" f={f}>
                                                 <TimelineScene
@@ -667,7 +848,7 @@ export const A01: React.FC<{layer?: LayerMode}> = ({layer = 'all'}) => {
                                                         stages={[
                                                                 {label: 'Today', sub: 'Bill Buying', tone: 'buy', at: S('N062')},
                                                                 {label: 'Due Date', sub: 'Buyer Unpaid', tone: 'gold', at: S('N062') + 90},
-                                                                {label: 'Late · Crystallised', sub: f >= H('N062') ? 'TT Selling' : 'Which rate?', tone: 'sell', at: H('N062')},
+                                                                {label: 'Crystallised', sub: f >= H('N062') ? 'TT Selling' : 'Which rate?', tone: 'sell', at: H('N062')},
                                                                 {label: '$ Arrive Later', sub: f >= H('N066') ? 'TT Buying' : 'Which rate?', tone: 'blue', at: S('N066')},
                                                         ]}
                                                         verdict={f >= H('N066') ? 'CRYSTALLISE → TT SELL · LATER $ → TT BUY' : 'UNDO PURCHASE → TT SELLING'}
@@ -680,6 +861,8 @@ export const A01: React.FC<{layer?: LayerMode}> = ({layer = 'all'}) => {
                                                         f={f}
                                                 />
                                         </StageSlot>
+
+
 
 
                                         {/* S10b (N067-N070): Forward Cancellation vs Unpaid Import LC Trap */}
@@ -708,13 +891,15 @@ export const A01: React.FC<{layer?: LayerMode}> = ({layer = 'all'}) => {
                                                                 },
                                                         ]}
                                                         marks={[
-                                                                {at: S('N068'), target: 'col:0', kind: 'box'},
+                                                                {at: S('N068'), target: 'col:0', kind: 'underline'},
                                                                 {at: H('N069') + 10, target: 'col:1', kind: 'circle'},
                                                         ]}
                                                         beats={beatsFor('N067', 'N070')}
                                                         f={f}
                                                 />
                                         </StageSlot>
+
+
 
 
                                         {/* S11 (N071-N074): Three More Counter Cases */}
@@ -754,6 +939,8 @@ export const A01: React.FC<{layer?: LayerMode}> = ({layer = 'all'}) => {
                                                         f={f}
                                                 />
                                         </StageSlot>
+
+
 
 
                                         {/* S12 (N075-N076b): Back to Father ($18,000) & Exporter ($40,000) with CalcPress */}
@@ -809,6 +996,8 @@ export const A01: React.FC<{layer?: LayerMode}> = ({layer = 'all'}) => {
                                                         f={f}
                                                 />
                                         </StageSlot>
+
+
 
 
                                         {/* S13 (N076c-N076l): Full 4-Step Exam Numerical with CarryOver chain */}
@@ -907,6 +1096,8 @@ export const A01: React.FC<{layer?: LayerMode}> = ({layer = 'all'}) => {
                                         </StageSlot>
 
 
+
+
                                         {/* S14 (N076m-N076y): Six Past-Exam Questions (rotating variants) */}
                                         <StageSlot from={S('N076m')} to={S('N076p')} transition="build" f={f}>
                                                 <QuizCard
@@ -914,12 +1105,12 @@ export const A01: React.FC<{layer?: LayerMode}> = ({layer = 'all'}) => {
                                                         variant="default"
                                                         question="Which of these statements is NOT correct?"
                                                         options={[
-                                                                {label: 'A', text: 'Collection bill uses TT Buying', at: S('N076n')},
-                                                                {label: 'B', text: 'Bill Selling builds on TT Selling', at: S('N076n') + 120},
-                                                                {label: 'C', text: 'Unpaid import bill flips to Buying', correct: true, at: S('N076n') + 240},
-                                                                {label: 'D', text: 'Cancelled export forward uses TT Selling', at: S('N076n') + 360},
+                                                                {label: 'A', text: 'Export bill on collection → TT Buying', at: S('N076n') + 120},
+                                                                {label: 'B', text: 'Unpaid import (LC) → no side flip', at: S('N076n') + 333},
+                                                                {label: 'C', text: 'FEDAI fixes the margin banks charge', correct: true, at: S('N076n') + 526},
+                                                                {label: 'D', text: 'Booked forward beats board rate', at: S('N076n') + 623},
                                                         ]}
-                                                        answer="C — Unpaid import bill stays Bill Selling (not an undo)"
+                                                        answer="C — FEDAI sets which rate applies; each bank sets its own margin"
                                                         holdEnd={H('N076n')}
                                                         marks={[{at: H('N076n') + 10, target: 'opt:C', kind: 'circle'}]}
                                                         beats={beatsFor('N076m', 'N076o')}
@@ -930,7 +1121,7 @@ export const A01: React.FC<{layer?: LayerMode}> = ({layer = 'all'}) => {
                                                 <QuizCard
                                                         kicker="PAST EXAM Q2 · STATEMENTS"
                                                         variant="spotlight"
-                                                        question="1. TT sits closer to market. 2. Bank sets margin. 3. Bill Sell builds on Ask."
+                                                        question="1. TT sits closer to market. 2. Bill Buying is lowest. 3. Bill Sell = Ask + margin."
                                                         answer="1 AND 2 ONLY — Statement 3 is the trap (Bill Sell builds on TT Sell)"
                                                         holdEnd={H('N076p')}
                                                         marks={[{at: H('N076p') + 10, target: 'answer', kind: 'tick'}]}
@@ -988,6 +1179,8 @@ export const A01: React.FC<{layer?: LayerMode}> = ({layer = 'all'}) => {
                                         </StageSlot>
 
 
+
+
                                         {/* S15 (N077-N080a): Closing Recall MindMap */}
                                         <StageSlot from={S('N077')} to={S('N082')} transition="crossfade" f={f}>
                                                 <MindMap
@@ -996,12 +1189,14 @@ export const A01: React.FC<{layer?: LayerMode}> = ({layer = 'all'}) => {
                                                                 {label: 'Bank Side', detail: 'IN = Buy Low · OUT = Sell High', tone: 'buy', revealAt: H('N077')},
                                                                 {label: 'TT vs Bill', detail: 'Same-day = TT · Wait/Docs = Bill', tone: 'blue', revealAt: H('N078')},
                                                                 {label: 'Undo Rule', detail: 'Cancel / Unpaid Export → Opp TT', tone: 'sell', revealAt: H('N079')},
-                                                                {label: 'LC Trap', detail: 'Unpaid Import → Bill Selling', tone: 'violet', revealAt: S('N080')},
+                                                                {label: 'LC Trap', detail: 'Unpaid Import → Bill Selling', tone: 'violet', revealAt: SENT['N080']?.[1] ?? S('N080') + 120},
                                                         ]}
-                                                        beats={beatsFor('N077', 'N080a')}
+                                                        beats={beatsFor('N077', 'N081')}
                                                         f={f}
                                                 />
                                         </StageSlot>
+
+
 
 
                                         {/* S16 (N082-N083): End-Screen-Safe Closing (last 20 s) */}
