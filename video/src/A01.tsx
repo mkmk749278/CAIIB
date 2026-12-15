@@ -1,4 +1,4 @@
-// CAIIB BFM · Module A · Class 2 (A01): Merchant Forex Rates (r8 — viewer polish, 0 still stretches, every-sentence beats, 0 zooms)
+// CAIIB BFM · Module A · Class 2 (A01): Merchant Forex Rates (r9 — final polish: S2b fit, N065 timeline, N076n/N076c sync, 0 still stretches)
 // Content, beats, CAP rules, PAUSES (44 holds), Pen marks, and live picture parts; layout from ./kit/stage.
 import React from 'react';
 import {Audio, staticFile, useCurrentFrame} from 'remotion';
@@ -215,7 +215,7 @@ const LINE_NOTES: Record<string, {cues: string[]; color?: string}> = {
         N076: {cues: ['Exporter: $40,000 bill', 'Which rate?'], color: STAGE_P.gold},
         N076a: {cues: ['Bill Buying', 'Board: 85.2719', 'How many rupees?'], color: STAGE_P.buy},
         N076b: {cues: ['₹34,10,876', 'Before waiting interest'], color: STAGE_P.buy},
-        N076c: {cues: ['Full exam case', 'Build every rate', 'Calculators out'], color: STAGE_P.blue},
+        N076c: {cues: ['Full exam case', 'Screen + margins given', 'Build every rate', 'Calculators out'], color: STAGE_P.blue},
         N076d: {cues: ['Import bill: $25,000', 'No forward contract', 'Screen: 84.60 / 84.64', 'TT Sell: +0.15%', 'Bill Sell: +0.20%', 'TT Buy: 0.05%'], color: STAGE_P.blue},
         N076e: {cues: ['Step 1', 'Side and rung?'], color: STAGE_P.gold},
         N076f: {cues: ['Out = Bank sells', 'Import = Bill Selling', 'TT Buy margin?', 'Not needed!', 'Examiner decoy'], color: STAGE_P.sell},
@@ -226,7 +226,7 @@ const LINE_NOTES: Record<string, {cues: string[]; color?: string}> = {
         N076k: {cues: ['Step 4: Rupees', 'For $25,000', '25000 x 84.9365 ='], color: STAGE_P.gold},
         N076l: {cues: ['₹21,23,412.50', 'Each step feeds next', 'Today exam style'], color: STAGE_P.gold},
         N076m: {cues: ['Six past questions', 'Recent exam style', 'Answer in pause'], color: STAGE_P.gold},
-        N076n: {cues: ['Q1: Watch NOT', 'Which is NOT right?', 'A: Collection, TT Buy', 'B: Import LC, stay', 'C: FEDAI fixes margin', 'D: Forward beats board'], color: STAGE_P.blue},
+        N076n: {cues: ['Q1: Watch NOT', 'Which is NOT right?', 'Read A to D', 'A: Collection, TT Buy', 'B: Import LC, stay', 'C: FEDAI fixes margin', 'D: Forward beats board'], color: STAGE_P.blue},
         N076o: {cues: ['Answer: C', 'FEDAI sets which rate', 'Bank sets margin'], color: STAGE_P.gold},
         N076p: {cues: ['Q2: Statement check', '1: TT near market', '2: Bill Buy lowest', '3: Ask plus margin', 'Which are correct?'], color: STAGE_P.blue},
         N076q: {cues: ['1 and 2 only', '3 is the trap', 'Built on TT Selling'], color: STAGE_P.gold},
@@ -254,7 +254,7 @@ const sentStartsFor = (ln: typeof LS[number]): number[] => {
         if (ws && ws.length > 0) {
                 raw.push(ln.start + ws[0][1]);
                 for (let i = 0; i < ws.length - 1; i++) {
-                        if (/[.?!;:]$/.test(ws[i][0])) raw.push(ln.start + ws[i + 1][1]);
+                        if (/[.?!;:]$/.test(ws[i][0]) && !/^[A-D]\.$/.test(ws[i][0])) raw.push(ln.start + ws[i + 1][1]);
                 }
         }
         raw.sort((a, b) => a - b);
@@ -418,14 +418,14 @@ export const A01: React.FC<{layer?: LayerMode}> = ({layer = 'all'}) => {
 {/* S2b (N005-N007, 21.2s): Father & Exporter vs Board */}
                                         <StageSlot from={S('N005')} to={S('N008')} transition="build" f={f}>
                                                 <SplitStage
-                                                        ratio="1.12fr 0.88fr"
+                                                        ratio="1.15fr 0.85fr"
                                                         left={
                                                                 <CaseCard
                                                                         kicker="TWO CUSTOMERS"
                                                                         lines={[
-                                                                                {parts: [{text: 'Father: ', tone: 'plain'}, {text: '$18,000', tone: 'usd'}, {text: ' tuition', tone: 'sell'}], at: S('N005')},
-                                                                                {parts: [{text: 'Exporter: ', tone: 'plain'}, {text: '$40,000', tone: 'usd'}, {text: ' bill', tone: 'buy'}], at: S('N005') + 40},
-                                                                                {parts: [{text: 'Trap: ', tone: 'warn'}, {text: '"Buying rate?"', tone: 'plain'}], at: S('N006')},
+                                                                                {parts: [{text: 'Father: ', tone: 'plain'}, {text: '$18,000', tone: 'usd'}], at: S('N005')},
+                                                                                {parts: [{text: 'Exporter: ', tone: 'plain'}, {text: '$40,000', tone: 'usd'}], at: S('N005') + 40},
+                                                                                {parts: [{text: 'Trap: ', tone: 'warn'}, {text: 'Buying rate?', tone: 'plain'}], at: S('N006')},
                                                                         ]}
                                                                         summary="WRONG — BANK'S PRICE!"
                                                                         summaryAt={S('N007')}
@@ -476,7 +476,7 @@ export const A01: React.FC<{layer?: LayerMode}> = ({layer = 'all'}) => {
                                                         rate="85.5054"
                                                         mode="swift"
                                                         travelAt={S('N013') + 14} flipAt={S('N013') + 70}
-                                                        marks={[{at: S('N013') + 130, target: 'rate', kind: 'circle'}]}
+                                                        marks={[{at: S('N013') + 130, target: 'rate', kind: 'circle'}, {at: W('N013', /^sells/i, 211), target: 'rate', kind: 'box'}]}
                                                         beats={beatsFor('N013', 'N013')} f={f} />
                                         </StageSlot>
 {/* S3d (N014-N015, 15.9s): Exporter's Bill IN -> Bank Buys */}
@@ -488,7 +488,7 @@ export const A01: React.FC<{layer?: LayerMode}> = ({layer = 'all'}) => {
                                                         rate="85.2719"
                                                         mode="notes"
                                                         travelAt={S('N014') + 14} flipAt={S('N014') + 65}
-                                                        marks={[{at: S('N014') + 110, target: 'rate', kind: 'circle'}]}
+                                                        marks={[{at: S('N014') + 110, target: 'rate', kind: 'circle'}, {at: W('N014', /^lower/i, 201), target: 'rate', kind: 'underline'}]}
                                                         beats={beatsFor('N014', 'N015')} f={f} />
                                         </StageSlot>
 {/* S4 (N016-N020): 3 Quick In/Out Checks (N017 verified: sister's medical treatment) */}
@@ -523,7 +523,7 @@ export const A01: React.FC<{layer?: LayerMode}> = ({layer = 'all'}) => {
                                                                 {label: 'B', text: 'Selling rate (dollars go OUT)', correct: true, at: W('N018', /^three/i, 95) + 60},
                                                         ]}
                                                         holdEnd={H('N018')} answer="Selling — dollars leave the bank to pay the supplier"
-                                                        marks={[{at: W('N019', /^always/i, 210), target: 'answer', kind: 'underline'}]}
+                                                        marks={[{at: W('N019', /^those/i, 36), target: 'opt:B', kind: 'box'}, {at: W('N019', /^tempting/i, 135), target: 'answer', kind: 'underline'}]}
                                                         beats={beatsFor('N018', 'N019')} f={f} />
                                         </StageSlot>
 {/* S4b (N020, 9.6s): Core Rule #1 Recap Card */}
@@ -645,7 +645,7 @@ export const A01: React.FC<{layer?: LayerMode}> = ({layer = 'all'}) => {
                                                         title="1. TT SELLING · ASK + 0.10%"
                                                         steps={[
                                                                 {key: '85.42', display: '85.42', at: S('N036') + 30},
-                                                                {key: '×', display: '85.42', at: S('N036') + 190},
+                                                                {key: '×', display: '85.42', at: W('N036', /^adding/i, 120)},
                                                                 {key: '1.001', display: '1.001', at: S('N036') + 250},
                                                                 {key: '=', display: '85.50542', at: H('N036')},
                                                         ]}
@@ -808,22 +808,40 @@ export const A01: React.FC<{layer?: LayerMode}> = ({layer = 'all'}) => {
                                                         ]}
                                                         verdict="UNDO PURCHASE -> FLIP SIDES -> TT SELLING"
                                                         verdictAt={H('N062') + 110}
-                                                        marks={[{at: S('N064') + 60, target: 'stage:2', kind: 'circle'}]}
+                                                        marks={[{at: W('N063', /^neither/i, 124), target: 'stage:2', kind: 'box'}, {at: S('N064') + 60, target: 'stage:2', kind: 'circle'}]}
                                                         beats={beatsFor('N062', 'N064')} f={f} />
                                         </StageSlot>
-{/* S10b (N065-N066, 35.3s): No Docs Move Now -> If Buyer Pays Later = TT Buying */}
-                                        <StageSlot from={S('N065')} to={S('N067')} transition="build" f={f}>
+{/* S10b1 (N065, 18.9s): Crystallisation & Bank Policy Days Timeline */}
+                                        <StageSlot from={S('N065')} to={S('N066')} transition="build" f={f}>
+                                                <TimelineScene
+                                                        title="CRYSTALLISATION · DUE DATE + POLICY DAYS"
+                                                        itemLabel="RUPEE DEBT"
+                                                        travelFrom={S('N065') + 20} travelTo={W('N065', /^policy/i, 464)}
+                                                        stages={[
+                                                                {label: 'Due Date', sub: 'No Docs Move', tone: 'gold', at: S('N065') + 10},
+                                                                {label: '+ N Days', sub: 'Bank Policy Day', tone: 'blue', at: W('N065', /^how$/i, 332)},
+                                                                {label: 'TT Selling', sub: 'Rupee Debt', tone: 'sell', at: W('N065', /^policy/i, 464)},
+                                                        ]}
+                                                        verdict="EXAM CASE GIVES THE POLICY DAY · PLAIN TT SELLING"
+                                                        verdictAt={W('N065', /^exam$/i, 499)}
+                                                        marks={[
+                                                                {at: W('N065', /^crystalli/i, 285), target: 'stage:0', kind: 'circle'},
+                                                                {at: W('N065', /^day/i, 555), target: 'stage:2', kind: 'box'},
+                                                        ]}
+                                                        beats={beatsFor('N065', 'N065')} f={f} />
+                                        </StageSlot>
+{/* S10b2 (N066, 16.4s): If Buyer Pays Later = Fresh Inflow -> TT Buying */}
+                                        <StageSlot from={S('N066')} to={S('N067')} transition="build" f={f}>
                                                 <CounterScene
-                                                        title={f >= S('N066') ? 'IF BUYER PAYS LATER · FRESH INFLOW' : 'CRYSTALLISE · PLAIN CONVERSION'}
+                                                        title="IF BUYER PAYS LATER · FRESH INFLOW"
                                                         who="Exporter" worldLabel="FOREIGN BUYER"
-                                                        direction={f >= S('N066') ? 'in' : 'out'}
-                                                        amount={f >= S('N066') ? 'LATE $ IN' : f >= W('N065', /^policy/i, 464) ? 'POLICY DAY' : f >= W('N065', /^crystalli/i, 285) ? 'CRYSTALLISED' : 'UNDO BUY'}
-                                                        rate={f >= W('N066', /^t-?t$/i, 240) ? 'TT BUYING' : f >= S('N066') ? '?' : 'TT SELLING'}
+                                                        direction="in" amount="LATE $ IN"
+                                                        rate={f >= W('N066', /^t-?t$/i, 240) ? 'TT BUYING' : '?'}
                                                         mode="swift"
-                                                        travelAt={f >= S('N066') ? S('N066') + 30 : S('N065') + 24}
-                                                        flipAt={f >= S('N066') ? W('N066', /^t-?t$/i, 240) : S('N065') + 90}
-                                                        marks={[{at: W('N065', /^crystalli/i, 285), target: 'rate', kind: 'box'}]}
-                                                        beats={beatsFor('N065', 'N066')} f={f} />
+                                                        travelAt={S('N066') + 30}
+                                                        flipAt={W('N066', /^t-?t$/i, 240)}
+                                                        marks={[{at: W('N066', /^t-?t$/i, 240), target: 'rate', kind: 'circle'}]}
+                                                        beats={beatsFor('N066', 'N066')} f={f} />
                                         </StageSlot>
 {/* S10c (N067, 22.6s): Exporter Cancels Forward Contract -> TT Selling */}
                                         <StageSlot from={S('N067')} to={S('N067a')} transition="build" f={f}>
@@ -942,12 +960,13 @@ export const A01: React.FC<{layer?: LayerMode}> = ({layer = 'all'}) => {
                                                 <CaseCard
                                                         kicker="FULL EXAM CASE · IMPORT BILL RETIREMENT"
                                                         lines={[
+                                                                {parts: [{text: 'Screen + margins given: ', tone: 'usd'}, {text: 'build every rate', tone: 'plain'}], at: W('N076c', /^paper/i, 109)},
                                                                 {parts: [{text: 'Importer retires ', tone: 'plain'}, {text: '$25,000', tone: 'usd'}, {text: ' import bill', tone: 'sell'}], at: S('N076d')},
-                                                                {parts: [{text: 'Interbank: ', tone: 'plain'}, {text: '84.60', tone: 'buy'}, {text: ' / ', tone: 'plain'}, {text: '84.64', tone: 'sell'}], at: S('N076d') + 160},
-                                                                {parts: [{text: 'Margins: ', tone: 'plain'}, {text: 'TT Selling +0.15%', tone: 'warn'}, {text: ' · ', tone: 'plain'}, {text: 'Bill Margin +0.20%', tone: 'sell'}], at: S('N076d') + 360},
+                                                                {parts: [{text: 'Interbank: ', tone: 'plain'}, {text: '84.60', tone: 'buy'}, {text: ' / ', tone: 'plain'}, {text: '84.64', tone: 'sell'}, {text: ' · TT +0.15% · Bill +0.20%', tone: 'warn'}], at: S('N076d') + 160},
                                                         ]}
                                                         summary="FIND THE EXACT RUPEE TOTAL"
                                                         summaryAt={S('N076d') + 520}
+                                                        marks={[{at: W('N076c', /^build$/i, 200), target: 'row:0', kind: 'underline'}]}
                                                         beats={beatsFor('N076c', 'N076d')} f={f} />
                                         </StageSlot>
 {/* S13b (N076e-N076f, 19.6s): Step 1 — Counter Direction & Rung */}
@@ -955,10 +974,11 @@ export const A01: React.FC<{layer?: LayerMode}> = ({layer = 'all'}) => {
                                                 <CounterScene
                                                         title="STEP 1 · DOLLARS OUT · IMPORT BILL"
                                                         who="Importer" worldLabel="OVERSEAS SELLER"
-                                                        direction="out" amount="$25,000"
+                                                        direction="out" amount={f >= W('N076f', /^examiner/i, 244) ? 'DECOY IGNORED' : '$25,000'}
                                                         rate={f >= H('N076e') ? 'BILL SELLING' : '?'}
                                                         mode="notes"
                                                         travelAt={S('N076e') + 16} flipAt={H('N076e')}
+                                                        marks={[{at: W('N076f', /^not$/i, 213), target: 'rate', kind: 'box'}]}
                                                         beats={beatsFor('N076e', 'N076f')} f={f} />
                                         </StageSlot>
 {/* S13c (N076g-N076h, 21.7s): Step 2 — TT Selling with CarryOver of 84.64 */}
