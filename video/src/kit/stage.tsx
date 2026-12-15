@@ -8,8 +8,12 @@ import {L, Timeline, XF, makeFlow} from './flow';
 import {tw} from '../theme';
 
 
+
+
 export type {L, Timeline};
 export {XF, makeFlow};
+
+
 
 
 // Theme 5 dark slate-navy palette (high contrast on desktop and phone)
@@ -41,6 +45,8 @@ export const STAGE_P = {
 };
 
 
+
+
 export type ModuleKey = 'A' | 'B' | 'C' | 'D';
 export const MODULE_ACCENT: Record<ModuleKey, {fg: string; bg: string}> = {
         A: {fg: STAGE_P.gold, bg: STAGE_P.goldBg},
@@ -50,11 +56,15 @@ export const MODULE_ACCENT: Record<ModuleKey, {fg: string; bg: string}> = {
 };
 
 
+
+
 export const BLUE = {
         bg: '#10223D',
         surface: '#173054',
         border: '#355A8E',
 };
+
+
 
 
 export const Z = {
@@ -76,16 +86,24 @@ export const Z = {
 };
 
 
+
+
 export type LayerMode = 'all' | 'header' | 'notes' | 'scene' | 'dock' | 'caption';
 export type Tone = 'buy' | 'sell' | 'gold' | 'blue' | 'violet' | 'neutral';
 export type LayoutVariant = 'default' | 'split' | 'spotlight';
 
 
+
+
 const EASE_OUT = Easing.out(Easing.cubic);
+
+
 
 
 export const envFade = (f: number, a: number, b: number, fade = 14) =>
         Math.min(tw(f, a, a + fade), 1 - tw(f, b - fade, b));
+
+
 
 
 const prog = (f: number, a: number, dur = 16) =>
@@ -96,12 +114,16 @@ const prog = (f: number, a: number, dur = 16) =>
         });
 
 
+
+
 export const fitFont = (text: string, base: number, maxChars: number, floor = 48): number => {
         const len = text.trim().length;
         if (len <= maxChars) return Math.max(floor, base);
         const scaled = Math.floor((base * maxChars) / len);
         return Math.max(floor, Math.min(base, scaled));
 };
+
+
 
 
 const rollRate = (val: string, p: number): string => {
@@ -116,6 +138,8 @@ const rollRate = (val: string, p: number): string => {
 };
 
 
+
+
 // Seeded deterministic pseudo-random wobble (-1..1) from string/index (fully deterministic seeded hash)
 const wobble = (seed: number, salt: number): number => {
         let h = (seed * 2654435761 + salt * 1597334677) >>> 0;
@@ -123,6 +147,8 @@ const wobble = (seed: number, salt: number): number => {
         h = (h ^ (h >>> 16)) >>> 0;
         return ((h % 2001) / 1000) - 1;
 };
+
+
 
 
 const getBeatState = (f: number, beats?: number[]) => {
@@ -138,6 +164,8 @@ const getBeatState = (f: number, beats?: number[]) => {
         const progress = beats.length > 1 ? Math.max(0, activeIdx) / (beats.length - 1) : activeIdx >= 0 ? 1 : 0;
         return {activeIdx: Math.max(0, activeIdx), pulse, progress, count: beats.length};
 };
+
+
 
 
 const toneColors = (tone: Tone = 'neutral') => {
@@ -156,6 +184,8 @@ const toneColors = (tone: Tone = 'neutral') => {
                         return {fg: STAGE_P.ink, bg: STAGE_P.surface2, border: STAGE_P.border};
         }
 };
+
+
 
 
 const BeatAccentBar: React.FC<{progress: number; pulse: number; color: string}> = ({progress, pulse, color}) => {
@@ -185,6 +215,8 @@ const BeatAccentBar: React.FC<{progress: number; pulse: number; color: string}> 
 };
 
 
+
+
 const cardShell = (border: string, pad = '24px 34px'): React.CSSProperties => ({
         position: 'relative',
         width: '100%',
@@ -202,10 +234,14 @@ const cardShell = (border: string, pad = '24px 34px'): React.CSSProperties => ({
 });
 
 
+
+
 // ---------------------------------------------------------------------------
 // TEACHER'S PEN LAYER (content-addressed, stroke-by-stroke SVG, seeded wobble)
 // ---------------------------------------------------------------------------
 export type PenKind = 'circle' | 'underline' | 'box' | 'arrow' | 'tick' | 'cross' | 'strike' | 'bracket';
+
+
 
 
 export type PenMark = {
@@ -219,11 +255,25 @@ export type PenMark = {
 };
 
 
-// Inline pen ornament drawn cleanly around or beside a targeted row/value/key (never across digits)
+
+
+// Returns true when a row has a right-margin pen mark (tick/cross/bracket/arrow) so the row reserves clear gutter space
+const hasMarginMark = (marks: PenMark[] | undefined, keys: string[]): boolean =>
+        !!marks &&
+        marks.some(
+                (m) =>
+                        keys.includes(m.target) &&
+                        (m.kind === 'tick' || m.kind === 'cross' || m.kind === 'bracket' || m.kind === 'arrow'),
+        );
+
+
+// Inline pen ornament drawn cleanly around or beside a targeted row/value/key (never touching digits)
 const RowPenMark: React.FC<{marks?: PenMark[]; keys: string[]; f: number}> = ({marks, keys, f}) => {
         if (!marks || marks.length === 0) return null;
         const matched = marks.filter((m) => keys.includes(m.target) && f >= m.at);
         if (matched.length === 0) return null;
+
+
 
 
         return (
@@ -241,6 +291,8 @@ const RowPenMark: React.FC<{marks?: PenMark[]; keys: string[]; f: number}> = ({m
                                 const w2 = wobble(idx + 7, m.at + 3) * 3;
 
 
+
+
                                 if (m.kind === 'underline') {
                                         const len = 1000;
                                         return (
@@ -248,7 +300,7 @@ const RowPenMark: React.FC<{marks?: PenMark[]; keys: string[]; f: number}> = ({m
                                                         key={`${m.target}-${m.kind}-${idx}`}
                                                         viewBox="0 0 1000 16"
                                                         preserveAspectRatio="none"
-                                                        style={{position: 'absolute', left: 16, right: 16, bottom: 2, height: 12, width: 'calc(100% - 32px)', pointerEvents: 'none'}}
+                                                        style={{position: 'absolute', left: 16, right: 16, bottom: -6, height: 12, width: 'calc(100% - 32px)', pointerEvents: 'none'}}
                                                 >
                                                         <path
                                                                 d={`M 4 ${8 + w1} Q 500 ${12 + w2} 996 ${7 - w1}`}
@@ -264,6 +316,8 @@ const RowPenMark: React.FC<{marks?: PenMark[]; keys: string[]; f: number}> = ({m
                                 }
 
 
+
+
                                 if (m.kind === 'circle' || m.kind === 'box') {
                                         // Padded outer ring around the entire row — never cuts across digits
                                         const len = 2400;
@@ -276,7 +330,7 @@ const RowPenMark: React.FC<{marks?: PenMark[]; keys: string[]; f: number}> = ({m
                                                         key={`${m.target}-${m.kind}-${idx}`}
                                                         viewBox="0 0 1000 100"
                                                         preserveAspectRatio="none"
-                                                        style={{position: 'absolute', inset: -4, width: 'calc(100% + 8px)', height: 'calc(100% + 8px)', pointerEvents: 'none'}}
+                                                        style={{position: 'absolute', inset: -12, width: 'calc(100% + 24px)', height: 'calc(100% + 24px)', pointerEvents: 'none'}}
                                                 >
                                                         <path
                                                                 d={pathD}
@@ -291,6 +345,8 @@ const RowPenMark: React.FC<{marks?: PenMark[]; keys: string[]; f: number}> = ({m
                                                 </svg>
                                         );
                                 }
+
+
 
 
                                 if (m.kind === 'strike') {
@@ -316,6 +372,8 @@ const RowPenMark: React.FC<{marks?: PenMark[]; keys: string[]; f: number}> = ({m
                                 }
 
 
+
+
                                 if (m.kind === 'tick' || m.kind === 'cross') {
                                         const len = 140;
                                         const d = m.kind === 'tick' ? `M 10 34 L 28 ${52 + w1} L 62 12` : `M 12 12 L 56 56 M 56 12 L 12 56`;
@@ -325,7 +383,7 @@ const RowPenMark: React.FC<{marks?: PenMark[]; keys: string[]; f: number}> = ({m
                                                         width={68}
                                                         height={64}
                                                         viewBox="0 0 70 64"
-                                                        style={{position: 'absolute', right: 10, top: '50%', transform: 'translateY(-50%)', pointerEvents: 'none'}}
+                                                        style={{position: 'absolute', right: 14, top: '50%', transform: 'translateY(-50%)', pointerEvents: 'none'}}
                                                 >
                                                         <path
                                                                 d={d}
@@ -340,6 +398,8 @@ const RowPenMark: React.FC<{marks?: PenMark[]; keys: string[]; f: number}> = ({m
                                                 </svg>
                                         );
                                 }
+
+
 
 
                                 if (m.kind === 'bracket' || m.kind === 'arrow') {
@@ -395,11 +455,15 @@ const RowPenMark: React.FC<{marks?: PenMark[]; keys: string[]; f: number}> = ({m
                                 }
 
 
+
+
                                 return null;
                         })}
                 </>
         );
 };
+
+
 
 
 // ---------------------------------------------------------------------------
@@ -416,6 +480,8 @@ export type CarryOverProps = {
         accent?: string;
         f?: number;
 };
+
+
 
 
 export const CarryOver: React.FC<CarryOverProps> = ({
@@ -438,6 +504,8 @@ export const CarryOver: React.FC<CarryOverProps> = ({
         const arc = -280 * p * (1 - p);
         const y = fromY + (toY - fromY) * p + arc;
         const sc = 1 + 0.14 * (4 * p * (1 - p));
+
+
 
 
         return (
@@ -469,6 +537,8 @@ export const CarryOver: React.FC<CarryOverProps> = ({
 };
 
 
+
+
 // ---------------------------------------------------------------------------
 // 5-ZONE FRAME
 // ---------------------------------------------------------------------------
@@ -482,6 +552,8 @@ export type FrameProps = {
         dock?: React.ReactNode;
         caption?: React.ReactNode;
 };
+
+
 
 
 export const Frame: React.FC<FrameProps> = ({
@@ -530,10 +602,14 @@ export const Frame: React.FC<FrameProps> = ({
 };
 
 
+
+
 // ---------------------------------------------------------------------------
 // ZONE 1: HEADER BAND (supports per-module accent A/B/C/D)
 // ---------------------------------------------------------------------------
 export type ChapterMark = {from: number; n: number; title: string};
+
+
 
 
 export type HeaderBandProps = {
@@ -545,6 +621,8 @@ export type HeaderBandProps = {
         module?: ModuleKey;
         f?: number;
 };
+
+
 
 
 export const HeaderBand: React.FC<HeaderBandProps> = ({
@@ -562,6 +640,8 @@ export const HeaderBand: React.FC<HeaderBandProps> = ({
         const activeChap = chapters.find((ch) => f >= ch.from - 6 && f <= ch.from + 108);
         const chapO = activeChap ? envFade(f, activeChap.from - 6, activeChap.from + 108, 14) : 0;
         const pct = Math.max(0, Math.min(100, (f / Math.max(1, totalFrames)) * 100));
+
+
 
 
         return (
@@ -612,6 +692,8 @@ export const HeaderBand: React.FC<HeaderBandProps> = ({
                         </div>
 
 
+
+
                         {partLabel ? (
                                 <div
                                         style={{
@@ -646,6 +728,8 @@ export const HeaderBand: React.FC<HeaderBandProps> = ({
                         ) : null}
 
 
+
+
                         <div style={{position: 'absolute', left: 0, right: 0, bottom: 0, height: 4, background: STAGE_P.borderSoft}}>
                                 <div style={{width: `${pct}%`, height: '100%', background: acc}} />
                         </div>
@@ -654,11 +738,15 @@ export const HeaderBand: React.FC<HeaderBandProps> = ({
 };
 
 
+
+
 // ---------------------------------------------------------------------------
 // ZONE 2: NOTE LANE + PAUSE BAR (Caveat tail padded 32 px)
 // ---------------------------------------------------------------------------
 export type NoteItem = {from: number; to: number; text: string; color?: string};
 export type PauseSpec = {from: number; to: number; question: string; timerFrom?: number; timerFrames?: number};
+
+
 
 
 export const PauseBar: React.FC<PauseSpec & {f?: number}> = ({
@@ -679,6 +767,8 @@ export const PauseBar: React.FC<PauseSpec & {f?: number}> = ({
         const r = 28;
         const circ = 2 * Math.PI * r;
         const qFont = fitFont(question, 52, 36, 48);
+
+
 
 
         return (
@@ -735,7 +825,11 @@ export const PauseBar: React.FC<PauseSpec & {f?: number}> = ({
 };
 
 
+
+
 export type NoteLaneProps = {notes: NoteItem[]; pauses?: PauseSpec[]; f?: number};
+
+
 
 
 export const NoteLane: React.FC<NoteLaneProps> = ({notes, pauses = [], f: fProp}) => {
@@ -749,6 +843,8 @@ export const NoteLane: React.FC<NoteLaneProps> = ({notes, pauses = [], f: fProp}
         const writeP = prog(f, activeNote.from, Math.min(26, Math.max(12, Math.floor((activeNote.to - activeNote.from) * 0.4))));
         const revealPct = Math.round(writeP * 100);
         const col = activeNote.color ?? STAGE_P.gold;
+
+
 
 
         return (
@@ -788,6 +884,8 @@ export const NoteLane: React.FC<NoteLaneProps> = ({notes, pauses = [], f: fProp}
 };
 
 
+
+
 // ---------------------------------------------------------------------------
 // ZONE 4: DOCK + PILLS
 // ---------------------------------------------------------------------------
@@ -802,6 +900,8 @@ export type PillProps = {
 };
 
 
+
+
 const BasePill: React.FC<PillProps> = ({children, tone = 'neutral', prefix, at = 0, until, glow = false, f: fProp}) => {
         const f = fProp ?? useCurrentFrame();
         const enter = prog(f, at, 14);
@@ -809,6 +909,8 @@ const BasePill: React.FC<PillProps> = ({children, tone = 'neutral', prefix, at =
         const o = Math.min(enter, exit);
         if (o <= 0.01) return null;
         const tc = toneColors(tone);
+
+
 
 
         return (
@@ -839,10 +941,14 @@ const BasePill: React.FC<PillProps> = ({children, tone = 'neutral', prefix, at =
 };
 
 
+
+
 export const ExamStamp: React.FC<Omit<PillProps, 'tone' | 'prefix'>> = (props) => <BasePill {...props} tone="gold" prefix="EXAM" />;
 export const TrapTag: React.FC<Omit<PillProps, 'tone' | 'prefix'>> = (props) => <BasePill {...props} tone="violet" prefix="TRAP" />;
 export const RulePill: React.FC<Omit<PillProps, 'tone' | 'prefix'>> = (props) => <BasePill {...props} tone="blue" prefix="RULE" />;
 export const KeyPill: React.FC<Omit<PillProps, 'tone' | 'prefix'>> = (props) => <BasePill {...props} tone="buy" prefix="KEY" />;
+
+
 
 
 export const Dock: React.FC<{children?: React.ReactNode}> = ({children}) => (
@@ -865,6 +971,8 @@ export const Dock: React.FC<{children?: React.ReactNode}> = ({children}) => (
 );
 
 
+
+
 // ---------------------------------------------------------------------------
 // ZONE 5: CAPTIONS
 // ---------------------------------------------------------------------------
@@ -879,11 +987,15 @@ export type CaptionsProps = {
 };
 
 
+
+
 const applyCapFix = (raw: string, capFix: [RegExp, string][]) => {
         let s = raw;
         for (const [rx, rep] of capFix) s = s.replace(rx, rep);
         return s.replace(/\s+/g, ' ').trim();
 };
+
+
 
 
 export const Captions: React.FC<CaptionsProps> = ({
@@ -902,6 +1014,8 @@ export const Captions: React.FC<CaptionsProps> = ({
         let fade = 1;
 
 
+
+
         if (sampleText) {
                 text = applyCapFix(sampleText, capFix);
                 start = sampleStart;
@@ -917,6 +1031,8 @@ export const Captions: React.FC<CaptionsProps> = ({
         }
 
 
+
+
         if (fade <= 0.01 || !text) return null;
         const words = text.split(/\s+/);
         const p = interpolate(f, [start, start + dur], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
@@ -924,6 +1040,8 @@ export const Captions: React.FC<CaptionsProps> = ({
         const chunkSize = 10;
         const cStart = Math.floor(wIdx / chunkSize) * chunkSize;
         const visible = words.slice(cStart, cStart + chunkSize);
+
+
 
 
         return (
@@ -979,6 +1097,8 @@ export const Captions: React.FC<CaptionsProps> = ({
 };
 
 
+
+
 // ---------------------------------------------------------------------------
 // ZONE 3 WRAPPER: StageSlot (crossfade | build | zoom) + SplitStage
 // ---------------------------------------------------------------------------
@@ -988,6 +1108,8 @@ export type ZoomSpec = {
         scale?: number;
         originY?: number; // 0..100 percent
 };
+
+
 
 
 export const StageSlot: React.FC<{
@@ -1007,8 +1129,8 @@ export const StageSlot: React.FC<{
         if (o <= 0.01) return null;
 
 
-        const buildScale = transition === 'build' ? 0.95 + 0.05 * enter : 1;
-        const buildY = transition === 'build' ? (1 - enter) * 20 : 0;
+        const buildScale = transition === 'build' ? 0.96 + 0.04 * enter : 1;
+        const buildY = transition === 'build' ? (1 - enter) * 18 : 0;
 
 
         let zScale = 1;
@@ -1017,16 +1139,19 @@ export const StageSlot: React.FC<{
                 const zIn = prog(f, zoom.at, 18);
                 const zOut = prog(f, zoom.until, 18);
                 const zAmt = Math.max(0, zIn - zOut);
-                zScale = 1 + ((zoom.scale ?? 1.1) - 1) * zAmt;
+                const safeMax = Math.min(1.1, zoom.scale ?? 1.07);
+                zScale = 1 + (safeMax - 1) * zAmt;
                 zOriginY = zoom.originY ?? 50;
         }
 
 
+        // Outer wrapper enforces strict Zone 3 clipping (120..1800 x 172..852) so zoomed content never overflows
         return (
                 <div
                         style={{
                                 position: 'absolute',
                                 inset: 0,
+                                overflow: 'hidden',
                                 opacity: o,
                                 boxSizing: 'border-box',
                                 paddingTop: Z.scenePadY,
@@ -1034,14 +1159,26 @@ export const StageSlot: React.FC<{
                                 display: 'flex',
                                 alignItems: 'center',
                                 justifyContent: 'center',
-                                transform: `translateY(${buildY}px) scale(${buildScale * zScale})`,
-                                transformOrigin: `50% ${zOriginY}%`,
                         }}
                 >
-                        {children}
+                        <div
+                                style={{
+                                        width: '100%',
+                                        height: '100%',
+                                        display: 'flex',
+                                        alignItems: 'center',
+                                        justifyContent: 'center',
+                                        transform: `translateY(${buildY}px) scale(${buildScale * zScale})`,
+                                        transformOrigin: `50% ${zOriginY}%`,
+                                }}
+                        >
+                                {children}
+                        </div>
                 </div>
         );
 };
+
+
 
 
 export const SplitStage: React.FC<{left: React.ReactNode; right: React.ReactNode; ratio?: string}> = ({
@@ -1065,6 +1202,8 @@ export const SplitStage: React.FC<{left: React.ReactNode; right: React.ReactNode
 );
 
 
+
+
 // ---------------------------------------------------------------------------
 // PICTURE PART 1: CounterScene (live branch forex counter SVG)
 // ---------------------------------------------------------------------------
@@ -1082,6 +1221,8 @@ export type CounterSceneProps = {
         beats?: number[];
         f?: number;
 };
+
+
 
 
 export const CounterScene: React.FC<CounterSceneProps> = ({
@@ -1106,25 +1247,24 @@ export const CounterScene: React.FC<CounterSceneProps> = ({
         const flipP = prog(f, flipAt ?? travelAt + 18, 16);
 
 
-        // Packet travels left->right for OUT (Customer->Desk->World), right->left for IN (World->Desk->Customer)
-        const pktX = isIn ? 1360 - 1040 * travelP : 320 + 1040 * travelP;
-        const pktArc = -52 * 4 * travelP * (1 - travelP);
-        const pktY = 205 + pktArc;
-        // Rupee stack height on customer side grows on IN (bank pays INR), shrinks on OUT (customer pays INR)
-        const stackBars = isIn ? Math.max(1, Math.round(1 + 4 * travelP)) : Math.max(1, Math.round(5 - 3 * travelP));
+        // Dedicated top travel track (y = 54) well above customer / bank counter / world boxes (y >= 136)
+        const pktX = isIn ? 1360 - 1090 * travelP : 270 + 1090 * travelP;
+        const pktY = 52;
+        // Real layered INR banknote stack on customer side grows on IN (bank pays INR), shrinks on OUT (customer pays INR)
+        const stackCount = isIn ? Math.max(1, Math.round(1 + 5 * travelP)) : Math.max(1, Math.round(6 - 4 * travelP));
 
 
         return (
-                <div style={cardShell(tc.border, '20px 32px')}>
+                <div style={cardShell(tc.border, '16px 30px')}>
                         <div style={{display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: 16}}>
-                                <span style={{fontFamily: FT.sans, fontWeight: 700, fontSize: 52, lineHeight: 1.05, color: STAGE_P.gold, whiteSpace: 'nowrap'}}>
+                                <span style={{fontFamily: FT.sans, fontWeight: 700, fontSize: 50, lineHeight: 1.04, color: STAGE_P.gold, whiteSpace: 'nowrap'}}>
                                         {title ?? (isIn ? `${who.toUpperCase()} · FOREIGN CURRENCY IN` : `${who.toUpperCase()} · FOREIGN CURRENCY OUT`)}
                                 </span>
                                 {rate && (
                                         <span
                                                 style={{
                                                         position: 'relative',
-                                                        padding: '6px 20px',
+                                                        padding: '6px 22px',
                                                         borderRadius: 14,
                                                         background: tc.bg,
                                                         border: `3px solid ${tc.border}`,
@@ -1143,75 +1283,117 @@ export const CounterScene: React.FC<CounterSceneProps> = ({
                         </div>
 
 
-                        <div style={{position: 'relative', width: '100%', height: 390}}>
-                                <svg width="100%" height="100%" viewBox="0 0 1616 390" preserveAspectRatio="xMidYMid meet">
-                                        {/* Counter floor */}
-                                        <line x1={40} y1={340} x2={1576} y2={340} stroke={STAGE_P.border} strokeWidth={4} />
-
-
-                                        {/* Left: Customer + Rupee stack */}
-                                        <rect x={44} y={136} width={350} height={190} rx={22} fill={STAGE_P.surface2} stroke={STAGE_P.border} strokeWidth={3} />
-                                        <text x={219} y={208} textAnchor="middle" fill={STAGE_P.ink} fontFamily={FT.sans} fontWeight={700} fontSize={52}>
-                                                {who}
-                                        </text>
-                                        <text x={219} y={266} textAnchor="middle" fill={STAGE_P.gold} fontFamily={FT.mono} fontWeight={700} fontSize={48}>
-                                                INR {isIn ? '↑' : '↓'}
-                                        </text>
-                                        {/* Dynamic Rupee stack bars */}
-                                        {[0, 1, 2, 3, 4].map((b) => (
-                                                <rect
-                                                        key={b}
-                                                        x={66 + b * 62}
-                                                        y={292}
-                                                        width={48}
-                                                        height={18}
-                                                        rx={5}
-                                                        fill={b < stackBars ? STAGE_P.gold : STAGE_P.borderSoft}
-                                                />
-                                        ))}
-
-
-                                        {/* Center: Bank Forex Desk + flipping BUY / SELL tag */}
-                                        <rect x={608} y={76} width={400} height={250} rx={26} fill={tc.bg} stroke={tc.border} strokeWidth={4} />
-                                        <text x={808} y={154} textAnchor="middle" fill={STAGE_P.ink} fontFamily={FT.sans} fontWeight={700} fontSize={54}>
-                                                BANK DESK
-                                        </text>
-                                        <g transform={`translate(808, 246) scale(1, ${0.2 + 0.8 * flipP})`}>
-                                                <rect x={-166} y={-44} width={332} height={88} rx={18} fill={STAGE_P.bgDeep} stroke={tc.border} strokeWidth={4} />
-                                                <text x={0} y={18} textAnchor="middle" fill={tc.fg} fontFamily={FT.mono} fontWeight={700} fontSize={54}>
-                                                        {isIn ? 'IN → BUY' : 'OUT → SELL'}
-                                                </text>
-                                        </g>
-
-
-                                        {/* Right: Foreign Bank / World */}
-                                        <rect x={1222} y={136} width={350} height={190} rx={22} fill={STAGE_P.surface2} stroke={STAGE_P.border} strokeWidth={3} />
-                                        <text x={1397} y={222} textAnchor="middle" fill={STAGE_P.ink} fontFamily={FT.sans} fontWeight={700} fontSize={48}>
-                                                {worldLabel}
-                                        </text>
-                                        <text x={1397} y={284} textAnchor="middle" fill={STAGE_P.blue} fontFamily={FT.mono} fontWeight={700} fontSize={48}>
-                                                {mode === 'swift' ? 'SWIFT' : 'FX'}
-                                        </text>
-
-
-                                        {/* Guide path */}
-                                        <path
-                                                d="M 398 205 Q 808 90 1218 205"
-                                                fill="none"
+                        <div style={{position: 'relative', width: '100%', height: 406}}>
+                                <svg width="100%" height="100%" viewBox="0 0 1616 406" preserveAspectRatio="xMidYMid meet">
+                                        {/* Dedicated top track for traveling currency pill (never overlaps labels) */}
+                                        <line x1={210} y1={52} x2={1406} y2={52} stroke={STAGE_P.borderSoft} strokeWidth={8} strokeLinecap="round" />
+                                        <line
+                                                x1={isIn ? 1406 : 210}
+                                                y1={52}
+                                                x2={pktX}
+                                                y2={52}
                                                 stroke={tc.fg}
-                                                strokeWidth={5}
-                                                strokeDasharray="14 10"
-                                                opacity={0.55}
+                                                strokeWidth={8}
+                                                strokeDasharray="16 10"
+                                                strokeLinecap="round"
                                         />
-
-
-                                        {/* Traveling currency / SWIFT packet */}
+                                        {/* Direction arrow at destination */}
+                                        <polygon
+                                                points={isIn ? '200,52 226,38 226,66' : '1416,52 1390,38 1390,66'}
+                                                fill={tc.fg}
+                                        />
                                         <g transform={`translate(${pktX}, ${pktY})`}>
-                                                <rect x={-130} y={-42} width={260} height={84} rx={18} fill={STAGE_P.bgDeep} stroke={tc.fg} strokeWidth={4} />
+                                                <rect x={-146} y={-40} width={292} height={80} rx={18} fill={STAGE_P.bgDeep} stroke={tc.fg} strokeWidth={4} />
                                                 <text x={0} y={17} textAnchor="middle" fill={tc.fg} fontFamily={FT.mono} fontWeight={700} fontSize={48}>
                                                         {amount}
                                                 </text>
                                         </g>
+
+
+                                        {/* Counter floor */}
+                                        <line x1={30} y1={386} x2={1586} y2={386} stroke={STAGE_P.border} strokeWidth={5} />
+
+
+                                        {/* LEFT: Customer figure + real growing/shrinking INR banknote stack */}
+                                        <rect x={36} y={128} width={416} height={248} rx={22} fill={STAGE_P.surface2} stroke={STAGE_P.border} strokeWidth={3} />
+                                        {/* Customer silhouette */}
+                                        <circle cx={108} cy={186} r={24} fill={STAGE_P.blue} opacity={0.9} />
+                                        <path d="M 68 264 Q 68 220 108 220 Q 148 220 148 264 Z" fill={STAGE_P.blue} opacity={0.85} />
+                                        <text x={290} y={196} textAnchor="middle" fill={STAGE_P.ink} fontFamily={FT.sans} fontWeight={700} fontSize={50}>
+                                                {who}
+                                        </text>
+                                        <text x={290} y={248} textAnchor="middle" fill={STAGE_P.gold} fontFamily={FT.mono} fontWeight={700} fontSize={48}>
+                                                INR {isIn ? '↑' : '↓'}
+                                        </text>
+                                        {/* Real layered currency note stack */}
+                                        {[0, 1, 2, 3, 4, 5].map((b) => {
+                                                const active = b < stackCount;
+                                                const nx = 68 + b * 14;
+                                                const ny = 334 - b * 10;
+                                                return (
+                                                        <g key={b} opacity={active ? 1 : 0.14}>
+                                                                <rect
+                                                                        x={nx}
+                                                                        y={ny}
+                                                                        width={142}
+                                                                        height={30}
+                                                                        rx={6}
+                                                                        fill={active ? '#1E3A2A' : STAGE_P.bgDeep}
+                                                                        stroke={active ? STAGE_P.gold : STAGE_P.borderSoft}
+                                                                        strokeWidth={2.5}
+                                                                />
+                                                                <line x1={nx + 18} y1={ny + 15} x2={nx + 124} y2={ny + 15} stroke={active ? STAGE_P.gold : STAGE_P.borderSoft} strokeWidth={2} strokeDasharray="8 6" />
+                                                        </g>
+                                                );
+                                        })}
+
+
+                                        {/* CENTER: Drawn Bank Counter (wall rate board, glass window, officer silhouette, desk) */}
+                                        <rect x={516} y={118} width={584} height={258} rx={24} fill={STAGE_P.bgDeep} stroke={tc.border} strokeWidth={4} />
+                                        {/* Wall rate board behind glass */}
+                                        <rect x={542} y={132} width={220} height={64} rx={10} fill="#0A1A28" stroke={STAGE_P.border} strokeWidth={2} />
+                                        <rect x={556} y={146} width={86} height={14} rx={4} fill={STAGE_P.buy} opacity={0.85} />
+                                        <rect x={556} y={168} width={116} height={14} rx={4} fill={STAGE_P.sell} opacity={0.85} />
+                                        <rect x={662} y={146} width={84} height={14} rx={4} fill={STAGE_P.gold} opacity={0.75} />
+                                        <rect x={686} y={168} width={60} height={14} rx={4} fill={STAGE_P.gold} opacity={0.75} />
+
+
+                                        {/* Glass partition window + speak hole */}
+                                        <rect x={786} y={132} width={286} height={110} rx={12} fill="#16324A" opacity={0.55} stroke={STAGE_P.blue} strokeWidth={2.5} />
+                                        <line x1={812} y1={148} x2={848} y2={224} stroke="#FFFFFF" strokeWidth={3} opacity={0.18} />
+                                        <circle cx={928} cy={186} r={14} fill="none" stroke={STAGE_P.gold} strokeWidth={2.5} opacity={0.8} />
+                                        {/* Bank Officer silhouette behind glass */}
+                                        <circle cx={856} cy={166} r={18} fill={STAGE_P.gold} opacity={0.9} />
+                                        <path d="M 824 236 Q 824 196 856 196 Q 888 196 888 236 Z" fill={STAGE_P.gold} opacity={0.8} />
+
+
+                                        {/* Teller wooden/navy desk ledge */}
+                                        <rect x={516} y={244} width={584} height={18} rx={4} fill={STAGE_P.gold} opacity={0.75} />
+                                        <rect x={516} y={262} width={584} height={114} rx={16} fill={tc.bg} />
+
+
+                                        {/* Flipping IN -> BUY / OUT -> SELL desk placard */}
+                                        <g transform={`translate(808, 319) scale(1, ${0.2 + 0.8 * flipP})`}>
+                                                <rect x={-236} y={-40} width={472} height={80} rx={16} fill={STAGE_P.bgDeep} stroke={tc.border} strokeWidth={4} />
+                                                <text x={0} y={17} textAnchor="middle" fill={tc.fg} fontFamily={FT.mono} fontWeight={700} fontSize={50}>
+                                                        {isIn ? 'IN → BANK BUYS' : 'OUT → BANK SELLS'}
+                                                </text>
+                                        </g>
+
+
+                                        {/* RIGHT: Foreign Bank / World */}
+                                        <rect x={1164} y={128} width={416} height={248} rx={22} fill={STAGE_P.surface2} stroke={STAGE_P.border} strokeWidth={3} />
+                                        {/* Simple building/globe glyph */}
+                                        <polygon points="1372,146 1318,176 1426,176" fill={STAGE_P.blue} opacity={0.85} />
+                                        <rect x={1326} y={180} width={16} height={34} fill={STAGE_P.blue} opacity={0.75} />
+                                        <rect x={1364} y={180} width={16} height={34} fill={STAGE_P.blue} opacity={0.75} />
+                                        <rect x={1402} y={180} width={16} height={34} fill={STAGE_P.blue} opacity={0.75} />
+                                        <text x={1372} y={278} textAnchor="middle" fill={STAGE_P.ink} fontFamily={FT.sans} fontWeight={700} fontSize={fitFont(worldLabel, 48, 14, 48)}>
+                                                {worldLabel}
+                                        </text>
+                                        <text x={1372} y={338} textAnchor="middle" fill={STAGE_P.blue} fontFamily={FT.mono} fontWeight={700} fontSize={48}>
+                                                {mode === 'swift' ? 'SWIFT WIRE' : 'FX COUNTER'}
+                                        </text>
                                 </svg>
                         </div>
 
@@ -1220,6 +1402,116 @@ export const CounterScene: React.FC<CounterSceneProps> = ({
                 </div>
         );
 };
+
+
+
+
+// ---------------------------------------------------------------------------
+// SIGNATURE METAPHOR: ShopWindowScene (Two-way money-changer window: BUY LOW / SELL HIGH)
+// ---------------------------------------------------------------------------
+export type ShopWindowSceneProps = {
+        title?: string;
+        buyLabel?: string;
+        buyRate: string;
+        sellLabel?: string;
+        sellRate: string;
+        spreadText?: string;
+        caption?: string;
+        revealSellAt?: number;
+        spreadAt?: number;
+        marks?: PenMark[];
+        beats?: number[];
+        f?: number;
+};
+
+
+
+
+export const ShopWindowScene: React.FC<ShopWindowSceneProps> = ({
+        title = 'FOREX COUNTER · TWO-WAY SHOP WINDOW',
+        buyLabel = 'WE BUY LOW',
+        buyRate,
+        sellLabel = 'WE SELL HIGH',
+        sellRate,
+        spreadText = 'SPREAD = BANK PROFIT',
+        caption,
+        revealSellAt = 0,
+        spreadAt = 0,
+        marks,
+        beats,
+        f: fProp,
+}) => {
+        const f = fProp ?? useCurrentFrame();
+        const bs = getBeatState(f, beats);
+        const sellP = prog(f, revealSellAt, 18);
+        const spreadP = prog(f, spreadAt, 18);
+
+
+        return (
+                <div style={cardShell(STAGE_P.gold, '16px 30px')}>
+                        <div style={{display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: 16}}>
+                                <span style={{fontFamily: FT.sans, fontWeight: 700, fontSize: 50, lineHeight: 1.04, color: STAGE_P.gold, whiteSpace: 'nowrap'}}>
+                                        {title}
+                                </span>
+                                {caption && (
+                                        <span style={{fontFamily: FT.mono, fontWeight: 700, fontSize: 48, lineHeight: 1, color: STAGE_P.blue, whiteSpace: 'nowrap'}}>
+                                                {caption}
+                                        </span>
+                                )}
+                        </div>
+
+
+                        <div style={{position: 'relative', width: '100%', height: 406}}>
+                                <svg width="100%" height="100%" viewBox="0 0 1616 406" preserveAspectRatio="xMidYMid meet">
+                                        {/* Shop awning */}
+                                        <rect x={44} y={10} width={1528} height={54} rx={14} fill={STAGE_P.surface2} stroke={STAGE_P.gold} strokeWidth={3} />
+                                        <text x={808} y={53} textAnchor="middle" fill={STAGE_P.gold} fontFamily={FT.sans} fontWeight={700} fontSize={48}>
+                                                CURRENCY EXCHANGE COUNTER · 1 USD IN INR
+                                        </text>
+
+
+                                        {/* Left Window: WE BUY LOW */}
+                                        <rect x={60} y={86} width={660} height={224} rx={22} fill={STAGE_P.buyBg} stroke={STAGE_P.buy} strokeWidth={4} />
+                                        <text x={390} y={162} textAnchor="middle" fill={STAGE_P.buy} fontFamily={FT.sans} fontWeight={700} fontSize={52}>
+                                                {buyLabel}
+                                        </text>
+                                        <text x={390} y={262} textAnchor="middle" fill={STAGE_P.ink} fontFamily={FT.mono} fontWeight={700} fontSize={84}>
+                                                {buyRate}
+                                        </text>
+
+
+                                        {/* Right Window: WE SELL HIGH */}
+                                        <g opacity={Math.max(0.2, sellP)}>
+                                                <rect x={896} y={86} width={660} height={224} rx={22} fill={STAGE_P.sellBg} stroke={STAGE_P.sell} strokeWidth={4} />
+                                                <text x={1226} y={162} textAnchor="middle" fill={STAGE_P.sell} fontFamily={FT.sans} fontWeight={700} fontSize={52}>
+                                                        {sellLabel}
+                                                </text>
+                                                <text x={1226} y={262} textAnchor="middle" fill={STAGE_P.ink} fontFamily={FT.mono} fontWeight={700} fontSize={84}>
+                                                        {sellRate}
+                                                </text>
+                                        </g>
+
+
+                                        {/* Center divider / glass seam */}
+                                        <line x1={808} y1={86} x2={808} y2={310} stroke={STAGE_P.border} strokeWidth={4} strokeDasharray="10 8" />
+
+
+                                        {/* Bottom counter sill + Spread badge */}
+                                        <rect x={44} y={326} width={1528} height={68} rx={16} fill={STAGE_P.bgDeep} stroke={STAGE_P.gold} strokeWidth={3} opacity={Math.max(0.25, spreadP)} />
+                                        <text x={808} y={376} textAnchor="middle" fill={STAGE_P.gold} fontFamily={FT.mono} fontWeight={700} fontSize={48} opacity={Math.max(0.25, spreadP)}>
+                                                {spreadText}
+                                        </text>
+                                </svg>
+                                <RowPenMark marks={marks} keys={['shop', 'spread']} f={f} />
+                        </div>
+
+
+                        {bs.count > 0 ? <BeatAccentBar progress={bs.progress} pulse={bs.pulse} color={STAGE_P.gold} /> : <div style={{height: 6}} />}
+                </div>
+        );
+};
+
+
 
 
 // ---------------------------------------------------------------------------
@@ -1231,6 +1523,8 @@ export type TimelineStage = {
         tone?: Tone;
         at: number;
 };
+
+
 
 
 export type TimelineSceneProps = {
@@ -1245,6 +1539,8 @@ export type TimelineSceneProps = {
         beats?: number[];
         f?: number;
 };
+
+
 
 
 export const TimelineScene: React.FC<TimelineSceneProps> = ({
@@ -1266,6 +1562,8 @@ export const TimelineScene: React.FC<TimelineSceneProps> = ({
         const itemX = 180 + 1256 * trackP;
 
 
+
+
         return (
                 <div style={cardShell(STAGE_P.border, '20px 32px')}>
                         <div style={{fontFamily: FT.sans, fontWeight: 700, fontSize: 52, lineHeight: 1.05, color: STAGE_P.gold, whiteSpace: 'nowrap'}}>
@@ -1273,16 +1571,18 @@ export const TimelineScene: React.FC<TimelineSceneProps> = ({
                         </div>
 
 
+
+
                         <div style={{position: 'relative', width: '100%', height: 210}}>
                                 <svg width="100%" height="100%" viewBox="0 0 1616 210" preserveAspectRatio="xMidYMid meet">
-                                        <line x1={120} y1={130} x2={1496} y2={130} stroke={STAGE_P.border} strokeWidth={10} strokeLinecap="round" />
+                                        <line x1={120} y1={138} x2={1496} y2={138} stroke={STAGE_P.border} strokeWidth={14} strokeLinecap="round" />
                                         <line
                                                 x1={120}
-                                                y1={130}
+                                                y1={138}
                                                 x2={120 + 1376 * trackP}
-                                                y2={130}
+                                                y2={138}
                                                 stroke={STAGE_P.gold}
-                                                strokeWidth={10}
+                                                strokeWidth={14}
                                                 strokeLinecap="round"
                                         />
                                         {list.map((st, i) => {
@@ -1291,7 +1591,7 @@ export const TimelineScene: React.FC<TimelineSceneProps> = ({
                                                 const tc = toneColors(st.tone ?? 'blue');
                                                 return (
                                                         <g key={st.label}>
-                                                                <circle cx={cx} cy={130} r={22} fill={active ? tc.fg : STAGE_P.surface2} stroke={tc.border} strokeWidth={5} />
+                                                                <circle cx={cx} cy={138} r={28} fill={active ? tc.fg : STAGE_P.surface2} stroke={tc.border} strokeWidth={6} />
                                                                 <text x={cx} y={196} textAnchor="middle" fill={active ? STAGE_P.ink : STAGE_P.dim} fontFamily={FT.sans} fontWeight={700} fontSize={48}>
                                                                         {st.label}
                                                                 </text>
@@ -1300,15 +1600,19 @@ export const TimelineScene: React.FC<TimelineSceneProps> = ({
                                         })}
 
 
+
+
                                         {/* Moving bill / contract marker */}
-                                        <g transform={`translate(${itemX}, 54)`}>
-                                                <rect x={-160} y={-40} width={320} height={74} rx={16} fill={STAGE_P.goldBg} stroke={STAGE_P.gold} strokeWidth={4} />
-                                                <text x={0} y={14} textAnchor="middle" fill={STAGE_P.gold} fontFamily={FT.mono} fontWeight={700} fontSize={48}>
+                                        <g transform={`translate(${itemX}, 50)`}>
+                                                <rect x={-184} y={-42} width={368} height={82} rx={18} fill={STAGE_P.goldBg} stroke={STAGE_P.gold} strokeWidth={5} />
+                                                <text x={0} y={16} textAnchor="middle" fill={STAGE_P.gold} fontFamily={FT.mono} fontWeight={700} fontSize={48}>
                                                         {itemLabel}
                                                 </text>
                                         </g>
                                 </svg>
                         </div>
+
+
 
 
                         <div style={{display: 'grid', gridTemplateColumns: `repeat(${list.length}, 1fr)`, gap: 18}}>
@@ -1341,6 +1645,8 @@ export const TimelineScene: React.FC<TimelineSceneProps> = ({
                         </div>
 
 
+
+
                         {verdict && f >= verdictAt && (
                                 <div
                                         style={{
@@ -1362,10 +1668,14 @@ export const TimelineScene: React.FC<TimelineSceneProps> = ({
                         )}
 
 
+
+
                         {bs.count > 0 ? <BeatAccentBar progress={bs.progress} pulse={bs.pulse} color={STAGE_P.gold} /> : <div style={{height: 6}} />}
                 </div>
         );
 };
+
+
 
 
 // ---------------------------------------------------------------------------
@@ -1381,18 +1691,23 @@ export type LadderBuildRung = {
 };
 
 
+
+
 export type LadderBuildProps = {
         title: string;
         bid: string;
         ask: string;
         rungs: LadderBuildRung[]; // ordered top-to-bottom: [Bill Sell, TT Sell, TT Buy, Bill Buy]
+        highlightId?: string;
         marks?: PenMark[];
         beats?: number[];
         f?: number;
 };
 
 
-export const LadderBuild: React.FC<LadderBuildProps> = ({title, bid, ask, rungs, marks, beats, f: fProp}) => {
+
+
+export const LadderBuild: React.FC<LadderBuildProps> = ({title, bid, ask, rungs, highlightId, marks, beats, f: fProp}) => {
         const f = fProp ?? useCurrentFrame();
         const bs = getBeatState(f, beats);
         const sells = rungs.filter((r) => r.side === 'sell');
@@ -1400,37 +1715,53 @@ export const LadderBuild: React.FC<LadderBuildProps> = ({title, bid, ask, rungs,
 
 
         const renderRung = (r: LadderBuildRung) => {
-                const enter = prog(f, r.at, 18);
+                const built = f >= r.at;
+                const enter = built ? prog(f, r.at, 16) : 0;
                 const tc = toneColors(r.side);
-                const slideY = r.side === 'sell' ? (1 - enter) * 24 : (1 - enter) * -24;
+                const slideY = built ? (r.side === 'sell' ? (1 - enter) * 18 : (1 - enter) * -18) : 0;
+                const isLit = highlightId === r.id;
+                const keys = [`row:${r.label}`, `rung:${r.id}`, `value:${r.value}`];
+                const padRight = hasMarginMark(marks, keys) ? 92 : 24;
+
+
                 return (
                         <div
                                 key={r.id}
                                 style={{
                                         position: 'relative',
-                                        opacity: Math.max(0.15, enter),
+                                        opacity: built ? Math.max(0.35, enter) : 0.45,
                                         transform: `translateY(${slideY}px)`,
                                         display: 'grid',
-                                        gridTemplateColumns: '1.1fr 1.1fr auto',
+                                        gridTemplateColumns: '1.1fr 1.15fr auto',
                                         alignItems: 'center',
                                         gap: 16,
-                                        padding: '7px 22px',
+                                        padding: `7px ${padRight}px 7px 24px`,
                                         borderRadius: 14,
-                                        background: f >= r.at ? tc.bg : STAGE_P.surface2,
-                                        border: `3px solid ${f >= r.at ? tc.border : STAGE_P.borderSoft}`,
+                                        background: isLit ? STAGE_P.goldBg : built ? tc.bg : STAGE_P.surface2,
+                                        border: `3px solid ${isLit ? STAGE_P.gold : built ? tc.border : STAGE_P.borderSoft}`,
                                 }}
                         >
                                 <span style={{fontFamily: FT.sans, fontWeight: 700, fontSize: 48, lineHeight: 1.04, color: STAGE_P.ink, whiteSpace: 'nowrap'}}>
                                         {r.label}
                                 </span>
-                                <span style={{fontFamily: FT.mono, fontWeight: 700, fontSize: 48, lineHeight: 1.04, color: tc.fg, whiteSpace: 'nowrap'}}>
-                                        {r.side === 'sell' ? '↑ ' : '↓ '}
-                                        {r.margin}
+                                <span style={{fontFamily: FT.mono, fontWeight: 700, fontSize: 48, lineHeight: 1.04, color: built ? tc.fg : STAGE_P.dim, whiteSpace: 'nowrap'}}>
+                                        {built ? `${r.side === 'sell' ? '↑ ' : '↓ '}${r.margin}` : '—'}
                                 </span>
-                                <span style={{fontFamily: FT.mono, fontWeight: 700, fontSize: 48, lineHeight: 1.04, color: tc.fg, whiteSpace: 'nowrap'}}>
-                                        {rollRate(r.value, enter)}
+                                <span
+                                        style={{
+                                                fontFamily: FT.mono,
+                                                fontWeight: 700,
+                                                fontSize: 48,
+                                                lineHeight: 1.04,
+                                                color: built ? (isLit ? STAGE_P.gold : tc.fg) : STAGE_P.dim,
+                                                minWidth: 210,
+                                                textAlign: 'right',
+                                                whiteSpace: 'nowrap',
+                                        }}
+                                >
+                                        {built ? r.value : '—'}
                                 </span>
-                                <RowPenMark marks={marks} keys={[`row:${r.label}`, `rung:${r.id}`, `value:${r.value}`]} f={f} />
+                                <RowPenMark marks={marks} keys={keys} f={f} />
                         </div>
                 );
         };
@@ -1443,9 +1774,34 @@ export const LadderBuild: React.FC<LadderBuildProps> = ({title, bid, ask, rungs,
                         </div>
 
 
-                        <div style={{display: 'flex', flexDirection: 'column', gap: 7, flex: 1, justifyContent: 'center'}}>
+                        {/* Physical ladder side-rails framing the 5 rungs */}
+                        <div style={{position: 'relative', flex: 1, display: 'flex', flexDirection: 'column', gap: 7, justifyContent: 'center', padding: '4px 34px'}}>
+                                <div
+                                        style={{
+                                                position: 'absolute',
+                                                left: 8,
+                                                top: 4,
+                                                bottom: 4,
+                                                width: 12,
+                                                borderRadius: 6,
+                                                background: STAGE_P.gold,
+                                                opacity: 0.72,
+                                        }}
+                                />
+                                <div
+                                        style={{
+                                                position: 'absolute',
+                                                right: 8,
+                                                top: 4,
+                                                bottom: 4,
+                                                width: 12,
+                                                borderRadius: 6,
+                                                background: STAGE_P.gold,
+                                                opacity: 0.72,
+                                        }}
+                                />
                                 {sells.map(renderRung)}
-                                {/* Center Interbank Anchor */}
+                                {/* Center Interbank Market Middle Rung */}
                                 <div
                                         style={{
                                                 position: 'relative',
@@ -1455,11 +1811,11 @@ export const LadderBuild: React.FC<LadderBuildProps> = ({title, bid, ask, rungs,
                                                 padding: '9px 24px',
                                                 borderRadius: 16,
                                                 background: STAGE_P.blueBg,
-                                                border: `3px solid ${STAGE_P.blue}`,
+                                                border: `4px solid ${STAGE_P.blue}`,
                                         }}
                                 >
                                         <span style={{fontFamily: FT.sans, fontWeight: 700, fontSize: 48, lineHeight: 1.04, color: STAGE_P.ink}}>
-                                                Interbank Anchor
+                                                Interbank Market
                                         </span>
                                         <span style={{fontFamily: FT.mono, fontWeight: 700, fontSize: 50, lineHeight: 1.04, color: STAGE_P.blue}}>
                                                 BID {bid} / ASK {ask}
@@ -1476,6 +1832,8 @@ export const LadderBuild: React.FC<LadderBuildProps> = ({title, bid, ask, rungs,
 };
 
 
+
+
 // ---------------------------------------------------------------------------
 // PICTURE PART 4: MoneyFlow (2-4 boxes, distinct goods / docs / money flows)
 // ---------------------------------------------------------------------------
@@ -1489,6 +1847,8 @@ export type MoneyFlowEdge = {
 };
 
 
+
+
 export type MoneyFlowProps = {
         title: string;
         nodes: MoneyFlowNode[];
@@ -1498,29 +1858,110 @@ export type MoneyFlowProps = {
 };
 
 
+
+
+const FlowKindIcon: React.FC<{kind: 'goods' | 'docs' | 'money'; x: number; y: number; color: string}> = ({kind, x, y, color}) => {
+        if (kind === 'goods') {
+                // Cargo ship silhouette
+                return (
+                        <g transform={`translate(${x}, ${y})`}>
+                                <path d="M -20 4 L 20 4 L 14 16 L -14 16 Z" fill={color} />
+                                <rect x={-12} y={-8} width={12} height={10} rx={2} fill={color} opacity={0.9} />
+                                <rect x={2} y={-12} width={10} height={14} rx={2} fill={color} opacity={0.75} />
+                        </g>
+                );
+        }
+        if (kind === 'docs') {
+                // Sealed envelope
+                return (
+                        <g transform={`translate(${x}, ${y})`}>
+                                <rect x={-18} y={-12} width={36} height={24} rx={4} fill="none" stroke={color} strokeWidth={3.5} />
+                                <path d="M -17 -10 L 0 4 L 17 -10" fill="none" stroke={color} strokeWidth={3.5} strokeLinejoin="round" />
+                        </g>
+                );
+        }
+        // Money coin (pure vector glyph — no small text)
+        return (
+                <g transform={`translate(${x}, ${y})`}>
+                        <circle cx={0} cy={0} r={16} fill={STAGE_P.bgDeep} stroke={color} strokeWidth={3.5} />
+                        <path d="M 0 -10 L 0 10 M 6 -6 C 6 -9 -6 -9 -6 -4 C -6 0 6 0 6 5 C 6 9 -6 9 -6 6" fill="none" stroke={color} strokeWidth={2.8} strokeLinecap="round" />
+                </g>
+        );
+};
+
+
+
+
 export const MoneyFlow: React.FC<MoneyFlowProps> = ({title, nodes, flows, beats, f: fProp}) => {
         const f = fProp ?? useCurrentFrame();
         const bs = getBeatState(f, beats);
         const list = nodes.slice(0, 4);
-        const xs = list.map((_, i) => (list.length === 1 ? 808 : 190 + (i * 1236) / (list.length - 1)));
+
+
+        // Two-row layout: top row = INDIA SIDE (0, 1), bottom row = ABROAD SIDE (2, 3)
+        // Positions: 0=top-left, 1=top-right, 2=bottom-right, 3=bottom-left (clean clockwise trade loop)
+        const coords =
+                list.length <= 2
+                        ? [
+                                  {cx: 360, cy: 100},
+                                  {cx: 1256, cy: 100},
+                          ]
+                        : [
+                                  {cx: 360, cy: 76},
+                                  {cx: 1256, cy: 76},
+                                  {cx: 1256, cy: 360},
+                                  {cx: 360, cy: 360},
+                          ];
+
+
+        const activeFlows = flows.slice(0, 4);
 
 
         return (
-                <div style={cardShell(STAGE_P.border, '18px 30px')}>
-                        <div style={{fontFamily: FT.sans, fontWeight: 700, fontSize: 50, lineHeight: 1.05, color: STAGE_P.gold, whiteSpace: 'nowrap'}}>
-                                {title}
+                <div style={cardShell(STAGE_P.border, '14px 28px')}>
+                        <div style={{display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: 16}}>
+                                <span style={{fontFamily: FT.sans, fontWeight: 700, fontSize: 50, lineHeight: 1.04, color: STAGE_P.gold, whiteSpace: 'nowrap'}}>
+                                        {title}
+                                </span>
+                                <span style={{fontFamily: FT.mono, fontWeight: 700, fontSize: 48, lineHeight: 1, color: STAGE_P.blue, whiteSpace: 'nowrap'}}>
+                                        INDIA ↔ ABROAD
+                                </span>
                         </div>
 
 
-                        <div style={{position: 'relative', width: '100%', height: 420}}>
-                                <svg width="100%" height="100%" viewBox="0 0 1616 420" preserveAspectRatio="xMidYMid meet">
-                                        {/* Boxes */}
+                        <div style={{position: 'relative', width: '100%', height: 422}}>
+                                <svg width="100%" height="100%" viewBox="0 0 1616 422" preserveAspectRatio="xMidYMid meet">
+                                        {/* Subtle row divider between India Side (top) and Abroad Side (bottom) */}
+                                        {list.length > 2 && (
+                                                <line x1={32} y1={218} x2={1584} y2={218} stroke={STAGE_P.borderSoft} strokeWidth={3} strokeDasharray="12 10" />
+                                        )}
+
+
+                                        {/* Large crisp nodes */}
                                         {list.map((nd, i) => {
                                                 const tc = toneColors(nd.tone ?? 'blue');
+                                                const pt = coords[i];
                                                 return (
                                                         <g key={nd.id}>
-                                                                <rect x={xs[i] - 150} y={16} width={300} height={106} rx={20} fill={tc.bg} stroke={tc.border} strokeWidth={3} />
-                                                                <text x={xs[i]} y={86} textAnchor="middle" fill={STAGE_P.ink} fontFamily={FT.sans} fontWeight={700} fontSize={48}>
+                                                                <rect
+                                                                        x={pt.cx - 260}
+                                                                        y={pt.cy - 48}
+                                                                        width={520}
+                                                                        height={96}
+                                                                        rx={20}
+                                                                        fill={tc.bg}
+                                                                        stroke={tc.border}
+                                                                        strokeWidth={4}
+                                                                />
+                                                                <text
+                                                                        x={pt.cx}
+                                                                        y={pt.cy + 16}
+                                                                        textAnchor="middle"
+                                                                        fill={STAGE_P.ink}
+                                                                        fontFamily={FT.sans}
+                                                                        fontWeight={700}
+                                                                        fontSize={fitFont(nd.label, 48, 16, 48)}
+                                                                >
                                                                         {nd.label}
                                                                 </text>
                                                         </g>
@@ -1528,23 +1969,58 @@ export const MoneyFlow: React.FC<MoneyFlowProps> = ({title, nodes, flows, beats,
                                         })}
 
 
-                                        {/* Animated flows with distinct stroke styles */}
-                                        {flows.slice(0, 3).map((fl, i) => {
-                                                const p = prog(f, fl.at, 28);
-                                                const y = 185 + i * 82;
-                                                const x1 = xs[Math.min(list.length - 1, fl.fromIdx)];
-                                                const x2 = xs[Math.min(list.length - 1, fl.toIdx)];
-                                                const curX = x1 + (x2 - x1) * p;
+                                        {/* Center flow strip: up to 4 clean animated flow lanes with SVG icons & step badges */}
+                                        {activeFlows.map((fl, i) => {
+                                                const p = prog(f, fl.at, 22);
                                                 const col = fl.kind === 'goods' ? STAGE_P.gold : fl.kind === 'docs' ? STAGE_P.blue : STAGE_P.buy;
-                                                const dash = fl.kind === 'goods' ? '16 10' : fl.kind === 'docs' ? '6 6' : undefined;
+                                                const colsPerRow = activeFlows.length <= 2 ? activeFlows.length : 2;
+                                                const rowIdx = Math.floor(i / colsPerRow);
+                                                const colIdx = i % colsPerRow;
+                                                const laneW = colsPerRow === 1 ? 1520 : 756;
+                                                const lx = 44 + colIdx * (laneW + 24);
+                                                const ly = 144 + rowIdx * 78;
+                                                const arrowStart = lx + 64;
+                                                const arrowEnd = lx + laneW - 24;
+                                                const curEnd = arrowStart + (arrowEnd - arrowStart) * p;
                                                 return (
                                                         <g key={`${fl.label}-${i}`} opacity={Math.max(0.18, p)}>
-                                                                <line x1={x1} y1={y} x2={curX} y2={y} stroke={col} strokeWidth={7} strokeDasharray={dash} strokeLinecap="round" />
-                                                                <circle cx={x1} cy={y} r={22} fill={STAGE_P.bgDeep} stroke={col} strokeWidth={4} />
-                                                                <text x={x1} y={y + 15} textAnchor="middle" fill={col} fontFamily={FT.mono} fontWeight={700} fontSize={48}>
+                                                                <rect
+                                                                        x={lx}
+                                                                        y={ly}
+                                                                        width={laneW}
+                                                                        height={68}
+                                                                        rx={16}
+                                                                        fill={STAGE_P.bgDeep}
+                                                                        stroke={col}
+                                                                        strokeWidth={3.5}
+                                                                />
+                                                                {/* Animated bottom progress arrow */}
+                                                                <line
+                                                                        x1={arrowStart}
+                                                                        y1={ly + 60}
+                                                                        x2={curEnd}
+                                                                        y2={ly + 60}
+                                                                        stroke={col}
+                                                                        strokeWidth={6}
+                                                                        strokeLinecap="round"
+                                                                />
+                                                                {/* Step number badge */}
+                                                                <circle cx={lx + 34} cy={ly + 32} r={22} fill={col} />
+                                                                <text x={lx + 34} y={ly + 47} textAnchor="middle" fill={STAGE_P.bgDeep} fontFamily={FT.mono} fontWeight={700} fontSize={48}>
                                                                         {i + 1}
                                                                 </text>
-                                                                <text x={(x1 + x2) / 2} y={y - 14} textAnchor="middle" fill={col} fontFamily={FT.sans} fontWeight={700} fontSize={48}>
+                                                                {/* Distinct SVG icon (ship / envelope / coin) */}
+                                                                <FlowKindIcon kind={fl.kind} x={lx + 90} y={ly + 32} color={col} />
+                                                                {/* Flow label */}
+                                                                <text
+                                                                        x={lx + 128}
+                                                                        y={ly + 48}
+                                                                        textAnchor="start"
+                                                                        fill={STAGE_P.ink}
+                                                                        fontFamily={FT.sans}
+                                                                        fontWeight={700}
+                                                                        fontSize={48}
+                                                                >
                                                                         {fl.label}
                                                                 </text>
                                                         </g>
@@ -1560,6 +2036,8 @@ export const MoneyFlow: React.FC<MoneyFlowProps> = ({title, nodes, flows, beats,
 };
 
 
+
+
 // ---------------------------------------------------------------------------
 // PICTURE PART 5: CalcPress (live IIBF basic calculator with pressing keys)
 // ---------------------------------------------------------------------------
@@ -1569,6 +2047,8 @@ export type CalcPressStep = {
         at: number;
         note?: string;
 };
+
+
 
 
 export type CalcPressProps = {
@@ -1583,7 +2063,54 @@ export type CalcPressProps = {
 };
 
 
+
+
 const IIBF_KEYS = ['7', '8', '9', '÷', '4', '5', '6', '×', '1', '2', '3', '−', '0', '.', '%', '+', '√', '='];
+
+
+const isOpKey = (k: string): boolean => k === '×' || k === '÷' || k === '+' || k === '−' || k === '-' || k === 'x' || k === '*' || k === '/';
+
+
+const getTypedCalcState = (steps: CalcPressStep[], curIdx: number, f: number): {lcd: string; opBadge: string; pressedChar: string} => {
+        if (curIdx < 0) return {lcd: '0', opBadge: '', pressedChar: ''};
+        const st = steps[curIdx];
+        const elapsed = Math.max(0, f - st.at);
+
+
+        if (st.key === '=') {
+                return {
+                        lcd: st.display,
+                        opBadge: '=',
+                        pressedChar: elapsed < 16 ? '=' : '',
+                };
+        }
+
+
+        if (isOpKey(st.key)) {
+                const prevDisp = curIdx > 0 ? steps[curIdx - 1].display : st.display;
+                return {
+                        lcd: prevDisp,
+                        opBadge: st.key,
+                        pressedChar: elapsed < 16 ? st.key : '',
+                };
+        }
+
+
+        // Type number character-by-character (no rolling digits!)
+        const raw = st.display;
+        const framesPerChar = 3;
+        const charCount = Math.min(raw.length, Math.max(1, Math.floor(elapsed / framesPerChar) + 1));
+        const typed = raw.slice(0, charCount);
+        const stillTyping = elapsed < raw.length * framesPerChar + 6;
+        const curChar = stillTyping ? raw[Math.min(raw.length - 1, Math.floor(elapsed / framesPerChar))] : '';
+        return {
+                lcd: typed,
+                opBadge: '',
+                pressedChar: curChar,
+        };
+};
+
+
 
 
 export const CalcPress: React.FC<CalcPressProps> = ({
@@ -1605,8 +2132,7 @@ export const CalcPress: React.FC<CalcPressProps> = ({
                 if (f >= steps[i].at) curIdx = i;
         }
         const curStep = curIdx >= 0 ? steps[curIdx] : null;
-        const lcdText = curStep ? rollRate(curStep.display, prog(f, curStep.at, 14)) : '0';
-        const activeKey = curStep ? curStep.key : '';
+        const {lcd: lcdText, opBadge, pressedChar} = getTypedCalcState(steps, curIdx, f);
         const pressPulse = curStep ? envFade(f, curStep.at, curStep.at + 18, 5) : 0;
 
 
@@ -1624,25 +2150,30 @@ export const CalcPress: React.FC<CalcPressProps> = ({
 
 
                         <div style={{display: 'grid', gridTemplateColumns: '1.15fr 0.85fr', gap: 24, flex: 1, alignItems: 'center', marginTop: 10, marginBottom: 8}}>
-                                {/* Left: LCD Display + Key Sequence Tape */}
+                                {/* Left: True-Typing LCD Display + Key Sequence Tape */}
                                 <div style={{display: 'flex', flexDirection: 'column', gap: 16}}>
                                         <div
                                                 style={{
                                                         position: 'relative',
+                                                        display: 'flex',
+                                                        alignItems: 'center',
+                                                        justifyContent: 'space-between',
                                                         padding: '22px 28px',
                                                         borderRadius: 20,
                                                         background: '#08141E',
                                                         border: `4px solid ${STAGE_P.gold}`,
-                                                        textAlign: 'right',
                                                         fontFamily: FT.mono,
                                                         fontWeight: 700,
-                                                        fontSize: fitFont(lcdText, 92, 13, 60),
+                                                        fontSize: fitFont(lcdText, 90, 13, 60),
                                                         lineHeight: 1.02,
                                                         color: STAGE_P.gold,
                                                         whiteSpace: 'nowrap',
                                                 }}
                                         >
-                                                {lcdText}
+                                                <span style={{fontSize: 52, color: STAGE_P.blue, minWidth: 44, textAlign: 'left'}}>
+                                                        {opBadge}
+                                                </span>
+                                                <span style={{textAlign: 'right', flex: 1}}>{lcdText}</span>
                                                 <RowPenMark marks={marks} keys={[`value:${lcdText}`, 'display']} f={f} />
                                         </div>
 
@@ -1685,7 +2216,7 @@ export const CalcPress: React.FC<CalcPressProps> = ({
                                 </div>
 
 
-                                {/* Right: Tactile IIBF Basic Keypad */}
+                                {/* Right: Tactile IIBF Basic Keypad (lights the single digit being typed!) */}
                                 <div
                                         style={{
                                                 display: 'grid',
@@ -1698,7 +2229,7 @@ export const CalcPress: React.FC<CalcPressProps> = ({
                                         }}
                                 >
                                         {IIBF_KEYS.map((k) => {
-                                                const lit = activeKey.includes(k) && pressPulse > 0.05;
+                                                const lit = pressedChar === k;
                                                 const isEq = k === '=';
                                                 return (
                                                         <div
@@ -1732,6 +2263,8 @@ export const CalcPress: React.FC<CalcPressProps> = ({
 };
 
 
+
+
 // ---------------------------------------------------------------------------
 // EXISTING 12 STAGE PARTS (r2 polish + Pen marks + LayoutVariants + CompareColumns fix)
 // ---------------------------------------------------------------------------
@@ -1745,6 +2278,8 @@ export type TitleCardProps = {
         beats?: number[];
         f?: number;
 };
+
+
 
 
 export const TitleCard: React.FC<TitleCardProps> = ({
@@ -1766,6 +2301,8 @@ export const TitleCard: React.FC<TitleCardProps> = ({
         const alignLeft = variant === 'spotlight';
 
 
+
+
         return (
                 <div
                         style={{
@@ -1781,6 +2318,8 @@ export const TitleCard: React.FC<TitleCardProps> = ({
                         ) : (
                                 <div style={{height: 8}} />
                         )}
+
+
 
 
                         <div style={{display: 'flex', flexDirection: 'column', alignItems: alignLeft ? 'flex-start' : 'center', gap: 20, width: '100%'}}>
@@ -1807,10 +2346,14 @@ export const TitleCard: React.FC<TitleCardProps> = ({
                         </div>
 
 
+
+
                         {bs.count > 0 ? <BeatAccentBar progress={bs.progress} pulse={bs.pulse} color={acc} /> : <div style={{height: 6}} />}
                 </div>
         );
 };
+
+
 
 
 export type RateBoardRow = {id: string; label: string; value: string; tone?: Tone; tag?: string; at?: number};
@@ -1826,6 +2369,8 @@ export type RateBoardProps = {
         beats?: number[];
         f?: number;
 };
+
+
 
 
 export const RateBoard: React.FC<RateBoardProps> = ({
@@ -1850,6 +2395,8 @@ export const RateBoard: React.FC<RateBoardProps> = ({
         const isGrid = variant === 'split' && n === 4;
 
 
+
+
         return (
                 <div style={cardShell(STAGE_P.border, n >= 5 ? '18px 28px' : '20px 30px')}>
                         <div style={{display: 'flex', alignItems: 'baseline', justifyContent: 'space-between', gap: 14}}>
@@ -1862,6 +2409,8 @@ export const RateBoard: React.FC<RateBoardProps> = ({
                                         </span>
                                 )}
                         </div>
+
+
 
 
                         <div
@@ -1879,8 +2428,10 @@ export const RateBoard: React.FC<RateBoardProps> = ({
                                         const enter = r.at === undefined ? 1 : prog(f, r.at, 16);
                                         const tc = toneColors(r.tone ?? 'neutral');
                                         const isRing = ringIds.includes(r.id) || highlightId === r.id;
-                                        const isBeatFocus = bs.count > 0 && bs.activeIdx % rows.length === i && !highlightId && ringIds.length === 0;
+                                        const isBeatFocus = false;
                                         const framed = isRing || isBeatFocus;
+
+
 
 
                                         return (
@@ -1895,6 +2446,7 @@ export const RateBoard: React.FC<RateBoardProps> = ({
                                                                 justifyContent: 'space-between',
                                                                 gap: 16,
                                                                 padding: rowPad,
+                                                                paddingRight: hasMarginMark(marks, [`row:${r.id}`, `row:${r.label}`, `row:${i}`, `value:${r.value}`]) ? 96 : undefined,
                                                                 borderRadius: 18,
                                                                 background: framed ? tc.bg : STAGE_P.surface2,
                                                                 border: `3px solid ${framed ? tc.border : STAGE_P.borderSoft}`,
@@ -1934,14 +2486,20 @@ export const RateBoard: React.FC<RateBoardProps> = ({
                         </div>
 
 
+
+
                         {bs.count > 0 ? <BeatAccentBar progress={bs.progress} pulse={bs.pulse} color={STAGE_P.blue} /> : <div style={{height: 6}} />}
                 </div>
         );
 };
 
 
+
+
 export type LadderRung = {id: string; label: string; formula?: string; value?: string; tone?: Tone; at?: number; activeAt?: number};
 export type RateLadderProps = {title?: string; rungs: LadderRung[]; roll?: boolean; marks?: PenMark[]; beats?: number[]; f?: number};
+
+
 
 
 export const RateLadder: React.FC<RateLadderProps> = ({title, rungs, roll = true, marks, beats, f: fProp}) => {
@@ -1951,6 +2509,8 @@ export const RateLadder: React.FC<RateLadderProps> = ({title, rungs, roll = true
         const compact = n >= 5;
         const rowPad = n <= 3 ? '24px 30px' : n === 4 ? '14px 24px' : '7px 18px';
         const rowGap = n <= 3 ? 18 : n === 4 ? 12 : 7;
+
+
 
 
         return (
@@ -1964,11 +2524,15 @@ export const RateLadder: React.FC<RateLadderProps> = ({title, rungs, roll = true
                         )}
 
 
+
+
                         <div style={{display: 'flex', flexDirection: 'column', gap: rowGap, flex: 1, justifyContent: 'center'}}>
                                 {rungs.map((r, i) => {
                                         const enter = r.at === undefined ? 1 : prog(f, r.at, 14);
-                                        const isLit = (r.activeAt !== undefined && f >= r.activeAt) || (bs.count > 0 && bs.activeIdx % rungs.length === i);
+                                        const isLit = r.activeAt !== undefined && f >= r.activeAt;
                                         const tc = toneColors(r.tone ?? 'neutral');
+
+
 
 
                                         return (
@@ -2008,10 +2572,14 @@ export const RateLadder: React.FC<RateLadderProps> = ({title, rungs, roll = true
                         </div>
 
 
+
+
                         {bs.count > 0 ? <BeatAccentBar progress={bs.progress} pulse={bs.pulse} color={STAGE_P.gold} /> : <div style={{height: 6}} />}
                 </div>
         );
 };
+
+
 
 
 export type FlowDiagramProps = {
@@ -2027,6 +2595,8 @@ export type FlowDiagramProps = {
         beats?: number[];
         f?: number;
 };
+
+
 
 
 export const FlowDiagram: React.FC<FlowDiagramProps> = ({
@@ -2051,9 +2621,13 @@ export const FlowDiagram: React.FC<FlowDiagramProps> = ({
         const headerTitle = title ?? (direction === 'in' ? 'CURRENCY COMING IN → BANK BUYS' : direction === 'out' ? 'CURRENCY GOING OUT → BANK SELLS' : 'BANK DESK FLOW');
 
 
+
+
         return (
                 <div style={cardShell(STAGE_P.border, '28px 40px')}>
                         <div style={{fontFamily: FT.sans, fontWeight: 700, fontSize: 54, lineHeight: 1.05, color: STAGE_P.gold}}>{headerTitle}</div>
+
+
 
 
                         <div style={{display: 'grid', gridTemplateColumns: '1fr auto 1.2fr auto 1fr', alignItems: 'center', gap: 20}}>
@@ -2072,6 +2646,8 @@ export const FlowDiagram: React.FC<FlowDiagramProps> = ({
                         </div>
 
 
+
+
                         <div style={{display: 'flex', alignItems: 'center', justifyContent: 'center', gap: 24, flexWrap: 'wrap'}}>
                                 {amount && (
                                         <span style={{padding: '14px 28px', borderRadius: 18, background: STAGE_P.surface2, border: `3px solid ${STAGE_P.border}`, fontFamily: FT.mono, fontWeight: 700, fontSize: 56, lineHeight: 1.05, color: STAGE_P.blue}}>
@@ -2086,23 +2662,31 @@ export const FlowDiagram: React.FC<FlowDiagramProps> = ({
                         </div>
 
 
+
+
                         {bs.count > 0 ? <BeatAccentBar progress={bs.progress} pulse={bs.pulse} color={tc.fg} /> : <div style={{height: 6}} />}
                 </div>
         );
 };
 
 
+
+
 export type DealRow = {deal: string; rate: string; status?: 'tick' | 'cross' | 'trap' | 'neutral'; at?: number};
-export type DealTableProps = {title?: string; rows: DealRow[]; marks?: PenMark[]; beats?: number[]; f?: number};
+export type DealTableProps = {title?: string; rows: DealRow[]; highlightId?: string; marks?: PenMark[]; beats?: number[]; f?: number};
 
 
-export const DealTable: React.FC<DealTableProps> = ({title, rows, marks, beats, f: fProp}) => {
+
+
+export const DealTable: React.FC<DealTableProps> = ({title, rows, highlightId, marks, beats, f: fProp}) => {
         const f = fProp ?? useCurrentFrame();
         const bs = getBeatState(f, beats);
         const n = rows.length;
         const dense = n >= 5;
         const rowPad = n <= 3 ? '24px 26px' : n === 4 ? '14px 22px' : '5px 18px';
         const rowGap = n <= 3 ? 18 : n === 4 ? 12 : 5;
+
+
 
 
         return (
@@ -2116,6 +2700,8 @@ export const DealTable: React.FC<DealTableProps> = ({title, rows, marks, beats, 
                         )}
 
 
+
+
                         <div style={{display: 'flex', flexDirection: 'column', gap: rowGap, flex: 1, justifyContent: 'center'}}>
                                 {rows.map((r, i) => {
                                         const enter = r.at === undefined ? 1 : prog(f, r.at, 14);
@@ -2124,7 +2710,9 @@ export const DealTable: React.FC<DealTableProps> = ({title, rows, marks, beats, 
                                         const isCross = r.status === 'cross';
                                         const tone: Tone = isTrap ? 'violet' : isTick ? 'buy' : isCross ? 'sell' : 'blue';
                                         const tc = toneColors(tone);
-                                        const isFocus = bs.count > 0 && bs.activeIdx % rows.length === i;
+                                        const isFocus = highlightId !== undefined && (highlightId === r.deal || highlightId === String(i));
+
+
 
 
                                         return (
@@ -2160,14 +2748,20 @@ export const DealTable: React.FC<DealTableProps> = ({title, rows, marks, beats, 
                         </div>
 
 
+
+
                         {bs.count > 0 ? <BeatAccentBar progress={bs.progress} pulse={bs.pulse} color={STAGE_P.blue} /> : <div style={{height: 6}} />}
                 </div>
         );
 };
 
 
+
+
 export type CalcKey = {label: string; tone?: 'num' | 'op' | 'eq' | 'result'; at?: number};
 export type CalcStripProps = {title?: string; keys: CalcKey[]; footnote?: string; footnoteAt?: number; marks?: PenMark[]; beats?: number[]; f?: number};
+
+
 
 
 export const CalcStrip: React.FC<CalcStripProps> = ({title, keys, footnote, footnoteAt = 0, marks, beats, f: fProp}) => {
@@ -2182,6 +2776,8 @@ export const CalcStrip: React.FC<CalcStripProps> = ({title, keys, footnote, foot
         const resEnter = resKey ? (resKey.at === undefined ? 1 : prog(f, resKey.at, 14)) : 0;
 
 
+
+
         return (
                 <div style={cardShell(STAGE_P.border, '28px 40px')}>
                         <div style={{display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: 16}}>
@@ -2194,11 +2790,13 @@ export const CalcStrip: React.FC<CalcStripProps> = ({title, keys, footnote, foot
                         </div>
 
 
+
+
                         <div style={{display: 'flex', alignItems: 'center', justifyContent: 'center', flexWrap: 'wrap', gap: 18, width: '100%'}}>
                                 {exprKeys.map((k, i) => {
                                         const enter = k.at === undefined ? 1 : prog(f, k.at, 12);
                                         const isOp = k.tone === 'op' || k.tone === 'eq';
-                                        const isFocus = bs.count > 0 && bs.activeIdx % keys.length === i;
+                                        const isFocus = false;
                                         return (
                                                 <div
                                                         key={`${k.label}-${i}`}
@@ -2226,6 +2824,8 @@ export const CalcStrip: React.FC<CalcStripProps> = ({title, keys, footnote, foot
                         </div>
 
 
+
+
                         {resKey && (
                                 <div
                                         style={{
@@ -2251,11 +2851,15 @@ export const CalcStrip: React.FC<CalcStripProps> = ({title, keys, footnote, foot
                         )}
 
 
+
+
                         {footnote && f >= footnoteAt && (
                                 <div style={{opacity: prog(f, footnoteAt, 14), textAlign: 'center', fontFamily: FT.sans, fontWeight: 700, fontSize: fitFont(footnote, 50, 48, 48), lineHeight: 1.12, color: STAGE_P.soft}}>
                                         {footnote}
                                 </div>
                         )}
+
+
 
 
                         {bs.count > 0 ? <BeatAccentBar progress={bs.progress} pulse={bs.pulse} color={STAGE_P.gold} /> : <div style={{height: 6}} />}
@@ -2264,9 +2868,13 @@ export const CalcStrip: React.FC<CalcStripProps> = ({title, keys, footnote, foot
 };
 
 
+
+
 export type CaseSegment = {text: string; tone?: 'inr' | 'usd' | 'date' | 'warn' | 'buy' | 'sell' | 'plain'};
 export type CaseLine = {parts: CaseSegment[]; at?: number};
 export type CaseCardProps = {kicker?: string; lines: CaseLine[]; summary?: string; summaryAt?: number; variant?: LayoutVariant; marks?: PenMark[]; beats?: number[]; f?: number};
+
+
 
 
 const segColor = (t: CaseSegment['tone'] = 'plain') => {
@@ -2289,6 +2897,8 @@ const segColor = (t: CaseSegment['tone'] = 'plain') => {
 };
 
 
+
+
 export const CaseCard: React.FC<CaseCardProps> = ({kicker, lines, summary, summaryAt = 0, variant = 'default', marks, beats, f: fProp}) => {
         const f = fProp ?? useCurrentFrame();
         const bs = getBeatState(f, beats);
@@ -2298,15 +2908,19 @@ export const CaseCard: React.FC<CaseCardProps> = ({kicker, lines, summary, summa
         const accentBorder = variant === 'spotlight' ? STAGE_P.gold : STAGE_P.border;
 
 
+
+
         return (
                 <div style={cardShell(accentBorder, n >= 3 ? '20px 32px' : '24px 36px')}>
                         {kicker ? <div style={{fontFamily: FT.mono, fontWeight: 700, fontSize: 48, lineHeight: 1.05, color: STAGE_P.gold}}>{kicker}</div> : <div style={{height: 4}} />}
 
 
+
+
                         <div style={{display: 'flex', flexDirection: 'column', gap: n >= 3 ? 10 : 16, flex: 1, justifyContent: 'center'}}>
                                 {lines.map((ln, i) => {
                                         const enter = i === 0 || ln.at === undefined ? 1 : prog(f, ln.at, 14);
-                                        const isFocus = bs.count > 0 && bs.activeIdx % lines.length === i;
+                                        const isFocus = ln.at !== undefined && f >= ln.at && f < ln.at + 36;
                                         return (
                                                 <div
                                                         key={i}
@@ -2335,11 +2949,15 @@ export const CaseCard: React.FC<CaseCardProps> = ({kicker, lines, summary, summa
                         </div>
 
 
+
+
                         {summary && f >= summaryAt && (
                                 <div style={{opacity: prog(f, summaryAt, 14), padding: '12px 24px', borderRadius: 16, background: STAGE_P.goldBg, border: `3px solid ${STAGE_P.gold}`, fontFamily: FT.sans, fontWeight: 700, fontSize: 50, lineHeight: 1.08, color: STAGE_P.gold}}>
                                         {summary}
                                 </div>
                         )}
+
+
 
 
                         {bs.count > 0 ? <BeatAccentBar progress={bs.progress} pulse={bs.pulse} color={STAGE_P.violet} /> : <div style={{height: 6}} />}
@@ -2348,9 +2966,13 @@ export const CaseCard: React.FC<CaseCardProps> = ({kicker, lines, summary, summa
 };
 
 
+
+
 // CompareColumns: fixed 3-column bottom pill clipping (tight vertical budget inside 566 px)
 export type CompareCol = {heading: string; tone?: Tone; items: {text: string; at?: number}[]; footer?: string; footerAt?: number};
 export type CompareColumnsProps = {title?: string; columns: CompareCol[]; marks?: PenMark[]; beats?: number[]; f?: number};
+
+
 
 
 export const CompareColumns: React.FC<CompareColumnsProps> = ({title, columns, marks, beats, f: fProp}) => {
@@ -2358,6 +2980,8 @@ export const CompareColumns: React.FC<CompareColumnsProps> = ({title, columns, m
         const bs = getBeatState(f, beats);
         const colCount = Math.max(2, Math.min(3, columns.length));
         const itemSize = colCount === 3 ? 48 : 56;
+
+
 
 
         return (
@@ -2369,6 +2993,8 @@ export const CompareColumns: React.FC<CompareColumnsProps> = ({title, columns, m
                         ) : (
                                 <div style={{height: 4}} />
                         )}
+
+
 
 
                         <div
@@ -2385,7 +3011,7 @@ export const CompareColumns: React.FC<CompareColumnsProps> = ({title, columns, m
                         >
                                 {columns.slice(0, 3).map((col, cIdx) => {
                                         const tc = toneColors(col.tone ?? 'blue');
-                                        const isFocus = bs.count > 0 && bs.activeIdx % colCount === cIdx;
+                                        const isFocus = false;
                                         return (
                                                 <div
                                                         key={col.heading}
@@ -2438,10 +3064,14 @@ export const CompareColumns: React.FC<CompareColumnsProps> = ({title, columns, m
                         </div>
 
 
+
+
                         {bs.count > 0 ? <BeatAccentBar progress={bs.progress} pulse={bs.pulse} color={STAGE_P.blue} /> : <div style={{height: 6}} />}
                 </div>
         );
 };
+
+
 
 
 export type QuizOption = {label: string; text: string; correct?: boolean; at?: number};
@@ -2457,6 +3087,8 @@ export type QuizCardProps = {
         beats?: number[];
         f?: number;
 };
+
+
 
 
 export const QuizCard: React.FC<QuizCardProps> = ({
@@ -2480,6 +3112,8 @@ export const QuizCard: React.FC<QuizCardProps> = ({
         const centered = variant === 'spotlight' && !hasOpts;
 
 
+
+
         return (
                 <div style={{...cardShell(revealed ? STAGE_P.buy : STAGE_P.gold, hasOpts ? '20px 32px' : '30px 42px'), textAlign: centered ? 'center' : 'left'}}>
                         <div style={{display: 'flex', alignItems: 'center', justifyContent: 'space-between'}}>
@@ -2490,7 +3124,11 @@ export const QuizCard: React.FC<QuizCardProps> = ({
                         </div>
 
 
+
+
                         <div style={{fontFamily: FT.sans, fontWeight: 700, fontSize: qSize, lineHeight: 1.18, color: STAGE_P.ink}}>{question}</div>
+
+
 
 
                         {hasOpts && options && (
@@ -2528,6 +3166,8 @@ export const QuizCard: React.FC<QuizCardProps> = ({
                         )}
 
 
+
+
                         {revealed ? (
                                 <div style={{position: 'relative', opacity: revealP, padding: hasOpts ? '12px 22px' : '20px 28px', borderRadius: 18, background: STAGE_P.buyBg, border: `3px solid ${STAGE_P.buy}`, display: 'flex', flexDirection: 'column', gap: 6}}>
                                         <div style={{fontFamily: FT.mono, fontWeight: 700, fontSize: hasOpts ? 48 : 60, lineHeight: 1.08, color: STAGE_P.buy}}>{answer}</div>
@@ -2541,14 +3181,20 @@ export const QuizCard: React.FC<QuizCardProps> = ({
                         )}
 
 
+
+
                         {bs.count > 0 ? <BeatAccentBar progress={bs.progress} pulse={bs.pulse} color={revealed ? STAGE_P.buy : STAGE_P.gold} /> : <div style={{height: 6}} />}
                 </div>
         );
 };
 
 
+
+
 export type ChecklistItem = {text: string; at?: number; checkedAt?: number};
 export type ChecklistCardProps = {title: string; items: ChecklistItem[]; beats?: number[]; f?: number};
+
+
 
 
 export const ChecklistCard: React.FC<ChecklistCardProps> = ({title, items, beats, f: fProp}) => {
@@ -2560,16 +3206,20 @@ export const ChecklistCard: React.FC<ChecklistCardProps> = ({title, items, beats
         const itemGap = n <= 3 ? 18 : n === 4 ? 12 : 7;
 
 
+
+
         return (
                 <div style={cardShell(STAGE_P.border, dense ? '16px 28px' : '24px 36px')}>
                         <div style={{fontFamily: FT.sans, fontWeight: 700, fontSize: dense ? 48 : 54, lineHeight: 1.05, color: STAGE_P.gold}}>{title}</div>
+
+
 
 
                         <div style={{display: 'flex', flexDirection: 'column', gap: itemGap, flex: 1, justifyContent: 'center'}}>
                                 {items.map((it, i) => {
                                         const enter = i === 0 || it.at === undefined ? 1 : prog(f, it.at, 14);
                                         const checked = it.checkedAt !== undefined && f >= it.checkedAt;
-                                        const isFocus = bs.count > 0 && bs.activeIdx % items.length === i;
+                                        const isFocus = false;
                                         return (
                                                 <div key={i} style={{opacity: Math.max(0.22, enter), display: 'flex', alignItems: 'center', gap: 18, padding: itemPad, borderRadius: 16, background: checked ? STAGE_P.buyBg : STAGE_P.surface2, border: `3px solid ${checked ? STAGE_P.buy : isFocus ? STAGE_P.gold : STAGE_P.borderSoft}`}}>
                                                         <span style={{width: 44, height: 44, borderRadius: 12, background: checked ? STAGE_P.buy : 'transparent', border: `3px solid ${checked ? STAGE_P.buy : STAGE_P.dim}`, display: 'inline-flex', alignItems: 'center', justifyContent: 'center', flexShrink: 0}}>
@@ -2588,20 +3238,28 @@ export const ChecklistCard: React.FC<ChecklistCardProps> = ({title, items, beats
                         </div>
 
 
+
+
                         {bs.count > 0 ? <BeatAccentBar progress={bs.progress} pulse={bs.pulse} color={STAGE_P.buy} /> : <div style={{height: 6}} />}
                 </div>
         );
 };
 
 
+
+
 export type MapBranch = {label: string; detail: string; tone: Tone; revealAt: number};
 export type MindMapProps = {center: string; branches: MapBranch[]; beats?: number[]; f?: number};
+
+
 
 
 export const MindMap: React.FC<MindMapProps> = ({center, branches, beats, f: fProp}) => {
         const f = fProp ?? useCurrentFrame();
         const bs = getBeatState(f, beats);
         const list = branches.slice(0, 4);
+
+
 
 
         return (
@@ -2611,11 +3269,13 @@ export const MindMap: React.FC<MindMapProps> = ({center, branches, beats, f: fPr
                         </div>
 
 
+
+
                         <div style={{width: '100%', display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 20, flex: 1, alignItems: 'stretch', marginTop: 16, marginBottom: 14}}>
                                 {list.map((b, i) => {
                                         const tc = toneColors(b.tone);
                                         const revealed = f >= b.revealAt;
-                                        const isFocus = bs.count > 0 && bs.activeIdx % list.length === i;
+                                        const isFocus = f >= b.revealAt && f < b.revealAt + 36;
                                         const cleanLabel = b.label.replace(/^\s*\d+\.\s*/, '');
                                         return (
                                                 <div key={b.label} style={{padding: '20px 26px', borderRadius: 22, background: revealed ? tc.bg : STAGE_P.surface, border: `3px solid ${revealed || isFocus ? tc.border : STAGE_P.border}`, display: 'flex', flexDirection: 'column', justifyContent: 'center', gap: 10}}>
@@ -2631,13 +3291,19 @@ export const MindMap: React.FC<MindMapProps> = ({center, branches, beats, f: fPr
                         </div>
 
 
+
+
                         {bs.count > 0 ? <BeatAccentBar progress={bs.progress} pulse={bs.pulse} color={STAGE_P.gold} /> : <div style={{height: 6}} />}
                 </div>
         );
 };
 
 
+
+
 export type BigNumberProps = {label: string; value: string; sublabel?: string; tone?: Tone; carry?: CarryOverProps; marks?: PenMark[]; beats?: number[]; f?: number};
+
+
 
 
 export const BigNumber: React.FC<BigNumberProps> = ({label, value, sublabel, tone = 'gold', carry, marks, beats, f: fProp}) => {
@@ -2645,6 +3311,8 @@ export const BigNumber: React.FC<BigNumberProps> = ({label, value, sublabel, ton
         const bs = getBeatState(f, beats);
         const tc = toneColors(tone);
         const valSize = fitFont(value, 140, 11, 96);
+
+
 
 
         return (

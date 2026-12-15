@@ -1,45 +1,13 @@
-// CAIIB BFM · Module A · Class 2 (A01): Merchant Forex Rates (r6 — Gemini motion, timing & accuracy fix on ./kit/stage r3)
+// CAIIB BFM · Module A · Class 2 (A01): Merchant Forex Rates (r7 — KIT r4 upgrade, voiced word timing, mixed past-exam round, <=45s pacing)
 // Content, beats, CAP rules, PAUSES (44 holds), Pen marks, and live picture parts; layout from ./kit/stage.
 import React from 'react';
 import {Audio, staticFile, useCurrentFrame} from 'remotion';
 import tl from './a01_lines.json';
 import {
-        BigNumber,
-        CalcPress,
-        Captions,
-        CaseCard,
-        ChapterMark,
-        CompareColumns,
-        CounterScene,
-        DealTable,
-        Dock,
-        ExamStamp,
-        Frame,
-        HeaderBand,
-        KeyPill,
-        LadderBuild,
-        LayerMode,
-        MindMap,
-        NoteItem,
-        NoteLane,
-        PauseSpec,
-        QuizCard,
-        RateBoard,
-        RulePill,
-        STAGE_P,
-        SplitStage,
-        StageSlot,
-        Timeline,
-        TimelineScene,
-        TitleCard,
-        TrapTag,
-        XF,
-        makeFlow,
+        BigNumber, CalcPress, Captions, CaseCard, ChapterMark, ChecklistCard, CompareColumns, CounterScene, DealTable, Dock, ExamStamp, Frame,
+        HeaderBand, KeyPill, LadderBuild, LayerMode, MindMap, MoneyFlow, NoteItem, NoteLane, PauseSpec, QuizCard, RateBoard, RulePill,
+        STAGE_P, ShopWindowScene, SplitStage, StageSlot, Timeline, TimelineScene, TitleCard, TrapTag, XF, makeFlow,
 } from './kit/stage';
-
-
-
-
 const CAP: [RegExp, string][] = [
         [/Twenty-one lakh, twenty-three thousand, four hundred twelve rupees and fifty paise/gi, '₹21,23,412.50'],
         [/Fifteen lakh, thirty-nine thousand, ninety-seven rupees, twenty paise/gi, '₹15,39,097.20'],
@@ -91,17 +59,19 @@ const CAP: [RegExp, string][] = [
         [/\bT-T\b/g, 'TT'],
         [/\bU-S\b/g, 'US'],
 ];
-
-
-
-
 const FL = makeFlow(tl as unknown as Timeline, CAP, {pen: true});
 const {LS, TOTAL, by, S, E, H, SENT} = FL;
 export const A01_FRAMES = TOTAL;
-
-
-
-
+// Word-accurate frame lookup against voiced a01_lines.json words array
+const W = (id: string, pat: RegExp, fallbackOffset = 0): number => {
+        const line = by[id] as {words?: [string, number][]} | undefined;
+        const base = S(id);
+        if (!line || !line.words) return base + fallbackOffset;
+        for (let i = 0; i < line.words.length; i++) {
+                if (pat.test(line.words[i][0])) return base + line.words[i][1];
+        }
+        return base + fallbackOffset;
+};
 // All 44 holds with Zone 2 PauseBar questions
 const RAW_PAUSES: {id: string; q: string}[] = [
         {id: 'N004a', q: "Exporter's $40,000: IN or OUT?"},
@@ -149,10 +119,6 @@ const RAW_PAUSES: {id: string; q: string}[] = [
         {id: 'N078', q: 'Step 2: how do you choose TT vs bill?'},
         {id: 'N079', q: 'Step 3: importer cancels forward on due date?'},
 ];
-
-
-
-
 const PAUSES: PauseSpec[] = RAW_PAUSES.map((p) => ({
         from: E(p.id) - 4,
         to: H(p.id) + 4,
@@ -160,10 +126,6 @@ const PAUSES: PauseSpec[] = RAW_PAUSES.map((p) => ({
         timerFrames: by[p.id].hold,
         question: p.q,
 }));
-
-
-
-
 // Per-sentence <= 4-word handwritten teacher cues for Zone 2 (spoiler-free; auto-yields to PauseBar)
 const LINE_NOTES: Record<string, {cues: string[]; color?: string}> = {
         N001: {cues: ['Welcome back', 'One key question', 'Bank buy or sell?', 'Whose price?']},
@@ -285,8 +247,6 @@ const LINE_NOTES: Record<string, {cues: string[]; color?: string}> = {
         N082: {cues: ['Next: Nostro account', 'Follow the dollars', 'What happens abroad?'], color: STAGE_P.blue},
         N083: {cues: ['Well done today', 'Keep counter clear', 'See you soon'], color: STAGE_P.gold},
 };
-
-
 const NOTES: NoteItem[] = (() => {
         const raw: {from: number; text: string; color?: string}[] = [];
         for (const ln of LS) {
@@ -323,10 +283,6 @@ const NOTES: NoteItem[] = (() => {
                 color: item.color,
         }));
 })();
-
-
-
-
 // Generates beats on every sentence start plus 3.5 s (105 f) subdivisions on long sentences
 const beatsFor = (fromId: string, toId: string): number[] => {
         const a = S(fromId);
@@ -346,10 +302,6 @@ const beatsFor = (fromId: string, toId: string): number[] => {
         }
         return out;
 };
-
-
-
-
 const CHAPTERS: ChapterMark[] = [
         {from: S('N003'), n: 1, title: 'Bank Side: In vs Out'},
         {from: S('N021'), n: 2, title: 'Interbank & Five Rungs'},
@@ -358,17 +310,9 @@ const CHAPTERS: ChapterMark[] = [
         {from: S('N075'), n: 5, title: 'Exam Sums & Recall'},
 ];
 const CHAPTER_STARTS = CHAPTERS.map((c) => c.from);
-
-
-
-
 export const A01: React.FC<{layer?: LayerMode}> = ({layer = 'all'}) => {
         const f = useCurrentFrame();
         const blueMix = f >= S('N077') ? 1 : 0;
-
-
-
-
         return (
                 <Frame
                         layer={layer}
@@ -439,778 +383,728 @@ export const A01: React.FC<{layer?: LayerMode}> = ({layer = 'all'}) => {
                                 <>
                                         {/* Audio track */}
                                         {layer === 'all' && tl.voice ? <Audio src={staticFile(tl.voice as string)} /> : null}
-
-
-
-
-                                        {/* S1 (N001-N002): Opening Title */}
+{/* S1 (N001-N002, 23.6s): Opening Title */}
                                         <StageSlot from={0} to={S('N003')} transition="crossfade" f={f}>
                                                 <TitleCard
                                                         kicker="CAIIB · BFM · MODULE A · CLASS 2"
                                                         title="Merchant Forex Rates"
                                                         subtitle="Whose price is on the counter board?"
                                                         badge="ASKED IN 7 RECENT CYCLES"
-                                                        beats={beatsFor('N001', 'N002')}
-                                                        f={f}
-                                                />
+                                                        beats={beatsFor('N001', 'N002')} f={f} />
                                         </StageSlot>
-
-
-
-
-                                        {/* S2 (N003-N007): Monday Board + Two Customers */}
-                                        <StageSlot from={S('N003')} to={S('N008')} transition="build" f={f}>
+{/* S2a (N003-N004a, 38.3s): Monday Morning Rate Board */}
+                                        <StageSlot from={S('N003')} to={S('N005')} transition="build" f={f}>
+                                                <RateBoard
+                                                        title="MONDAY BOARD · 1 USD IN INR"
+                                                        subtitle="4 CUSTOMER RATES"
+                                                        rows={[
+                                                                {id: 'bs', label: 'Bill Selling', value: '85.6337', tone: 'sell', tag: 'OUT', at: S('N003') + 20},
+                                                                {id: 'tts', label: 'TT Selling', value: '85.5054', tone: 'sell', tag: 'OUT', at: S('N003') + 40},
+                                                                {id: 'ttb', label: 'TT Buying', value: '85.3573', tone: 'buy', tag: 'IN', at: S('N003') + 60},
+                                                                {id: 'bb', label: 'Bill Buying', value: '85.2719', tone: 'buy', tag: 'IN', at: S('N003') + 80},
+                                                        ]}
+                                                        highlightId={f >= S('N004a') ? 'bb' : f >= S('N004') ? 'tts' : undefined}
+                                                        beats={beatsFor('N003', 'N004a')} f={f} />
+                                        </StageSlot>
+{/* S2b (N005-N007, 21.2s): Father & Exporter vs Board */}
+                                        <StageSlot from={S('N005')} to={S('N008')} transition="build" f={f}>
                                                 <SplitStage
-                                                        ratio="1.1fr 0.9fr"
+                                                        ratio="1.05fr 0.95fr"
                                                         left={
-                                                                <RateBoard
-                                                                        title="MONDAY BOARD"
-                                                                        subtitle="USD / INR"
-                                                                        variant="default"
-                                                                        rows={[
-                                                                                {id: 'bs', label: 'Bill Selling', value: '85.6337', tone: 'sell', at: S('N003')},
-                                                                                {id: 'tts', label: 'TT Selling', value: '85.5054', tone: 'sell', at: S('N003') + 18},
-                                                                                {id: 'ttb', label: 'TT Buying', value: '85.3573', tone: 'buy', at: S('N003') + 36},
-                                                                                {id: 'bb', label: 'Bill Buying', value: '85.2719', tone: 'buy', at: S('N003') + 54},
+                                                                <CaseCard
+                                                                        kicker="TWO CUSTOMERS AT THE COUNTER"
+                                                                        lines={[
+                                                                                {parts: [{text: 'Father: ', tone: 'plain'}, {text: '$18,000', tone: 'usd'}, {text: ' tuition abroad', tone: 'sell'}], at: S('N005')},
+                                                                                {parts: [{text: 'Exporter: ', tone: 'plain'}, {text: '$40,000', tone: 'usd'}, {text: ' export bill in', tone: 'buy'}], at: S('N005') + 40},
+                                                                                {parts: [{text: 'First thought: ', tone: 'warn'}, {text: '"Father buys $ → buying rate?"', tone: 'plain'}], at: S('N006')},
                                                                         ]}
-                                                                        marks={[
-                                                                                {at: H('N005'), target: 'row:tts', kind: 'circle'},
-                                                                                {at: S('N006'), target: 'row:bb', kind: 'underline'},
-                                                                        ]}
-                                                                        beats={beatsFor('N003', 'N007')}
-                                                                        f={f}
-                                                                />
+                                                                        summary="WRONG — THE BOARD IS THE BANK'S PRICE"
+                                                                        summaryAt={S('N007')}
+                                                                        beats={beatsFor('N005', 'N007')} f={f} />
                                                         }
                                                         right={
-                                                                <CaseCard
-                                                                        kicker="TWO CUSTOMERS"
-                                                                        variant="split"
-                                                                        lines={[
-                                                                                {
-                                                                                        parts: [
-                                                                                                {text: 'Father: sends ', tone: 'plain'},
-                                                                                                {text: '$18,000', tone: 'usd'},
-                                                                                                {text: ' abroad', tone: 'plain'},
-                                                                                        ],
-                                                                                },
-                                                                                {
-                                                                                        parts: [
-                                                                                                {text: 'Exporter: ', tone: 'plain'},
-                                                                                                {text: '$40,000', tone: 'usd'},
-                                                                                                {text: ' export bill', tone: 'plain'},
-                                                                                        ],
-                                                                                        at: S('N004') + 60,
-                                                                                },
+                                                                <RateBoard
+                                                                        title="WHICH SIDE?"
+                                                                        rows={[
+                                                                                {id: 'hi', label: 'Higher Rates', value: '85.50 / 85.63', tone: 'sell'},
+                                                                                {id: 'lo', label: 'Lower Rates', value: '85.27 / 85.35', tone: 'buy'},
                                                                         ]}
-                                                                        summary={f >= H('N005') ? 'Think from the BANK side!' : undefined}
-                                                                        summaryAt={H('N005')}
-                                                                        marks={[{at: S('N005'), target: 'row:0', kind: 'box'}]}
-                                                                        beats={beatsFor('N003', 'N007')}
-                                                                        f={f}
-                                                                />
+                                                                        highlightId={f >= S('N007') ? 'hi' : undefined}
+                                                                        beats={beatsFor('N005', 'N007')} f={f} />
                                                         }
                                                 />
                                         </StageSlot>
-
-
-
-
-                                        {/* S3 (N008-N015): Live CounterScene — Father OUT → Exporter IN */}
-                                        <StageSlot from={S('N008')} to={S('N014')} transition="build" f={f}>
+{/* S3a (N008-N010, 24.3s): Bank's Counter Rule (IN=BUY / OUT=SELL) */}
+                                        <StageSlot from={S('N008')} to={S('N011')} transition="build" f={f}>
                                                 <CounterScene
-                                                        title="FATHER · $18,000 OUTWARD REMITTANCE"
-                                                        who="Father"
-                                                        worldLabel="UNIVERSITY"
-                                                        direction="out"
-                                                        amount="$18,000"
+                                                        title="BANK'S SIDE · IN = BUY · OUT = SELL"
+                                                        who="Customer" worldLabel="FOREIGN BANK"
+                                                        direction={f >= W('N010', /^going$/i, 90) ? 'out' : 'in'} amount="FX FLOW"
+                                                        mode="swift"
+                                                        travelAt={S('N009')} flipAt={S('N010')}
+                                                        beats={beatsFor('N008', 'N010')} f={f} />
+                                        </StageSlot>
+{/* S3b (N011-N012, 32.3s): SIGNATURE METAPHOR #1 — Airport Money-Changer Shop Window */}
+                                        <StageSlot from={S('N011')} to={S('N013')} transition="build" f={f}>
+                                                <ShopWindowScene
+                                                        title="AIRPORT MONEY-CHANGER · DIRECT QUOTE"
+                                                        buyLabel="BANK BUYS LOW"
+                                                        buyRate="85.40"
+                                                        sellLabel="BANK SELLS HIGH"
+                                                        sellRate="85.42"
+                                                        spreadText="DIRECT QUOTE: RUPEES PER 1 USD · BUY LOW, SELL HIGH"
+                                                        caption="INDIA = DIRECT"
+                                                        revealSellAt={W('N011', /^sells$/i, 120)}
+                                                        spreadAt={S('N012')}
+                                                        beats={beatsFor('N011', 'N012')} f={f} />
+                                        </StageSlot>
+{/* S3c (N013, 9.8s): Father's Wire OUT -> Bank Sells */}
+                                        <StageSlot from={S('N013')} to={S('N014')} transition="build" f={f}>
+                                                <CounterScene
+                                                        title="FATHER'S WIRE · DOLLARS LEAVE BANK"
+                                                        who="Father" worldLabel="US UNIVERSITY"
+                                                        direction="out" amount="$18,000"
                                                         rate="85.5054"
                                                         mode="swift"
-                                                        travelAt={S('N009')}
-                                                        flipAt={S('N010')}
-                                                        marks={[{at: S('N012'), target: 'rate', kind: 'circle'}]}
-                                                        beats={beatsFor('N008', 'N013')}
-                                                        f={f}
-                                                />
+                                                        travelAt={S('N013') + 14} flipAt={S('N013') + 70}
+                                                        marks={[{at: S('N013') + 130, target: 'rate', kind: 'circle'}]}
+                                                        beats={beatsFor('N013', 'N013')} f={f} />
                                         </StageSlot>
+{/* S3d (N014-N015, 15.9s): Exporter's Bill IN -> Bank Buys */}
                                         <StageSlot from={S('N014')} to={S('N016')} transition="build" f={f}>
                                                 <CounterScene
-                                                        title="EXPORTER · $40,000 EXPORT BILL IN"
-                                                        who="Exporter"
-                                                        worldLabel="FOREIGN BUYER"
-                                                        direction="in"
-                                                        amount="$40,000"
+                                                        title="EXPORTER'S BILL · DOLLARS ENTER BANK"
+                                                        who="Exporter" worldLabel="FOREIGN BUYER"
+                                                        direction="in" amount="$40,000"
                                                         rate="85.2719"
                                                         mode="notes"
-                                                        travelAt={S('N014') + 18}
-                                                        flipAt={S('N014') + 70}
-                                                        marks={[{at: S('N015'), target: 'rate', kind: 'underline'}]}
-                                                        beats={beatsFor('N014', 'N015')}
-                                                        f={f}
-                                                />
+                                                        travelAt={S('N014') + 14} flipAt={S('N014') + 65}
+                                                        marks={[{at: S('N014') + 110, target: 'rate', kind: 'circle'}]}
+                                                        beats={beatsFor('N014', 'N015')} f={f} />
                                         </StageSlot>
-
-
-
-
-                                        {/* S4 (N016-N020): Three Quick In/Out Checks (varied variants, answers after holds) */}
-                                        <StageSlot from={S('N016')} to={S('N017') + 120} transition="build" f={f}>
+{/* S4 (N016-N020): 3 Quick In/Out Checks (N017 verified: sister's medical treatment) */}
+                                        <StageSlot from={S('N016')} to={W('N017', /^two/i, 95)} transition="build" f={f}>
                                                 <QuizCard
                                                         kicker="QUICK CHECK 1 OF 3"
-                                                        variant="default"
-                                                        question="A family receives $2,500 sent home from abroad. Buying or selling?"
-                                                        answer="BUYING RATE — dollars come IN to the bank"
-                                                        holdEnd={H('N016')}
-                                                        marks={[{at: H('N016') + 10, target: 'answer', kind: 'tick'}]}
-                                                        beats={beatsFor('N016', 'N016')}
-                                                        f={f}
-                                                />
+                                                        question="A son abroad sends $2,500 home to his mother. Buying or selling?"
+                                                        options={[
+                                                                {label: 'A', text: 'Buying rate (dollars come IN)', correct: true, at: S('N016') + 90},
+                                                                {label: 'B', text: 'Selling rate (dollars go OUT)', at: S('N016') + 120},
+                                                        ]}
+                                                        holdEnd={H('N016')} answer="Buying — dollars come into the bank"
+                                                        beats={beatsFor('N016', 'N017')} f={f} />
                                         </StageSlot>
-                                        <StageSlot from={S('N017') + 120} to={S('N018') + 120} transition="build" f={f}>
+                                        <StageSlot from={W('N017', /^two/i, 95)} to={W('N018', /^three/i, 95)} transition="build" f={f}>
                                                 <QuizCard
                                                         kicker="QUICK CHECK 2 OF 3"
-                                                        variant="spotlight"
-                                                        question="A customer sends $5,000 abroad for his sister's medical treatment. Buying or selling?"
-                                                        answer="SELLING RATE — dollars go OUT of the bank"
-                                                        holdEnd={H('N017')}
-                                                        marks={[{at: H('N017') + 10, target: 'answer', kind: 'tick'}]}
-                                                        beats={beatsFor('N017', 'N017')}
-                                                        f={f}
-                                                />
+                                                        question="Customer sends $5,000 abroad for his sister's medical treatment. Which rate?"
+                                                        options={[
+                                                                {label: 'A', text: 'Buying rate (dollars come IN)', at: W('N017', /^two/i, 95) + 30},
+                                                                {label: 'B', text: 'Selling rate (dollars go OUT)', correct: true, at: W('N017', /^two/i, 95) + 60},
+                                                        ]}
+                                                        holdEnd={H('N017')} answer="Selling — dollars leave the bank"
+                                                        beats={beatsFor('N017', 'N018')} f={f} />
                                         </StageSlot>
-                                        <StageSlot from={S('N018') + 120} to={S('N021')} transition="build" f={f}>
+                                        <StageSlot from={W('N018', /^three/i, 95)} to={S('N021')} transition="build" f={f}>
                                                 <QuizCard
                                                         kicker="QUICK CHECK 3 OF 3"
-                                                        variant="split"
-                                                        question="An importer comes for dollars to pay his foreign supplier. Buying or selling?"
-                                                        answer="SELLING RATE — dollars leave the bank to pay the supplier"
-                                                        holdEnd={H('N018')}
-                                                        marks={[{at: H('N018') + 10, target: 'answer', kind: 'tick'}]}
-                                                        beats={beatsFor('N018', 'N020')}
-                                                        f={f}
-                                                />
+                                                        question="Importer asks for dollars to pay his overseas supplier. Which rate?"
+                                                        options={[
+                                                                {label: 'A', text: 'Buying rate (dollars come IN)', at: W('N018', /^three/i, 95) + 30},
+                                                                {label: 'B', text: 'Selling rate (dollars go OUT)', correct: true, at: W('N018', /^three/i, 95) + 60},
+                                                        ]}
+                                                        holdEnd={H('N018')} answer="Selling — dollars leave the bank to pay the supplier"
+                                                        beats={beatsFor('N018', 'N020')} f={f} />
                                         </StageSlot>
-
-
-
-
-                                        {/* S5a (N021): Transition to Interbank Source */}
+{/* S5a (N021-N022, 9.3s): Why 2 Buying and 2 Selling Rates? */}
                                         <StageSlot from={S('N021')} to={S('N023')} transition="build" f={f}>
                                                 <CaseCard
-                                                        kicker="TWO LOWER · TWO HIGHER"
-                                                        variant="spotlight"
+                                                        kicker="NEXT QUESTION"
                                                         lines={[
-                                                                {parts: [{text: 'The Monday board showed ', tone: 'plain'}, {text: '2 buying', tone: 'buy'}, {text: ' and ', tone: 'plain'}, {text: '2 selling', tone: 'sell'}, {text: ' rates.', tone: 'plain'}]},
-                                                                {parts: [{text: 'Which buying rate applies?', tone: 'inr'}], at: S('N021') + 110},
-                                                                {parts: [{text: 'Start where every rate comes from: the ', tone: 'plain'}, {text: 'Interbank Market', tone: 'usd'}, {text: '.', tone: 'plain'}], at: S('N021') + 200},
+                                                                {parts: [{text: 'Board had ', tone: 'plain'}, {text: '2 lower buying rates', tone: 'buy'}, {text: ' and ', tone: 'plain'}, {text: '2 higher selling rates', tone: 'sell'}], at: S('N021')},
+                                                                {parts: [{text: 'Which buying rate? ', tone: 'warn'}, {text: 'Look behind the counter first.', tone: 'plain'}], at: S('N021') + 95},
                                                         ]}
-                                                        beats={beatsFor('N021', 'N021')}
-                                                        f={f}
-                                                />
+                                                        beats={beatsFor('N021', 'N021')} f={f} />
                                         </StageSlot>
-
-
-
-
-                                        {/* S5b (N023-N027): Interbank Screen + Spread + FEDAI */}
-                                        <StageSlot from={S('N023')} to={S('N028')} transition="build" f={f}>
+{/* S5b (N023-N025a, 45.3s): Interbank Bid / Ask / Spread */}
+                                        <StageSlot from={S('N023')} to={S('N026')} transition="build" f={f}>
                                                 <RateBoard
-                                                        title="INTERBANK MARKET · USD / INR"
-                                                        subtitle={f >= S('N025') ? 'SPREAD = 0.02' : 'USD / INR'}
-                                                        variant="spotlight"
+                                                        title="INTERBANK MARKET · BANK TO BANK"
+                                                        subtitle="NO CUSTOMER MARGIN YET"
                                                         rows={[
-                                                                {id: 'bid', label: f >= H('N023') ? 'BID (Bank buys)' : 'Lower quote', value: '85.40', tone: 'buy', tag: 'LOW', at: S('N023')},
-                                                                {id: 'ask', label: f >= H('N023') ? 'ASK (Bank sells)' : 'Higher quote', value: '85.42', tone: 'sell', tag: 'HIGH', at: S('N023') + 30},
-                                                                {id: 'fedai', label: 'Margin rule', value: 'Bank decides', tone: 'gold', tag: 'FEDAI', at: S('N027')},
+                                                                {id: 'bid', label: 'BID (Bank Buys)', value: '85.40', tone: 'buy', tag: 'LOW', at: S('N023') + 60},
+                                                                {id: 'ask', label: 'ASK (Bank Sells)', value: '85.42', tone: 'sell', tag: 'HIGH', at: S('N023') + 95},
+                                                                {id: 'spd', label: 'SPREAD (Ask - Bid)', value: '0.02 (2 paise)', tone: 'gold', tag: 'GAP', at: S('N025')},
                                                         ]}
-                                                        highlightId={f >= H('N023') ? (f >= S('N027') ? 'fedai' : 'bid') : undefined}
-                                                        marks={[
-                                                                {at: H('N023'), target: 'row:bid', kind: 'circle'},
-                                                                {at: S('N024'), target: 'row:ask', kind: 'underline'},
-                                                                {at: S('N027') + 20, target: 'row:fedai', kind: 'box'},
-                                                        ]}
-                                                        beats={beatsFor('N023', 'N027')}
-                                                        f={f}
-                                                />
+                                                        highlightId={f >= S('N025') ? 'spd' : f >= W('N024', /^higher|^ask/i, 170) ? 'ask' : f >= S('N024') ? 'bid' : undefined}
+                                                        marks={[{at: S('N025a'), target: 'row:spd', kind: 'underline'}]}
+                                                        beats={beatsFor('N023', 'N025a')} f={f} />
                                         </StageSlot>
-
-
-
-
-                                        {/* S6 (N028-N034): Animated Five-Rung LadderBuild */}
-                                        <StageSlot from={S('N028')} to={S('N035')} transition="build" f={f}>
+{/* S6a (N026-N027, 34.5s): SIGNATURE METAPHOR #2 — Physical Ladder right on "Picture a ladder" */}
+                                        <StageSlot from={S('N026')} to={S('N028')} transition="build" f={f}>
                                                 <LadderBuild
-                                                        title="THE FIVE-RUNG FOREX LADDER"
-                                                        bid="85.40"
-                                                        ask="85.42"
+                                                        title="PICTURE A LADDER · BANK ADDS ITS OWN MARGIN"
+                                                        bid="85.40" ask="85.42"
                                                         rungs={[
-                                                                {id: 'bs', label: 'Bill Selling', margin: 'Import + docs', value: f >= H('N033') ? 'HIGHEST' : 'TOP', side: 'sell', at: S('N030')},
-                                                                {id: 'tts', label: 'TT Selling', margin: 'Same-day out', value: 'TT SELL', side: 'sell', at: S('N029')},
-                                                                {id: 'ttb', label: 'TT Buying', margin: 'Same-day in', value: 'TT BUY', side: 'buy', at: S('N029') + 24},
-                                                                {id: 'bb', label: 'Bill Buying', margin: 'Bank pays first', value: f >= H('N033') ? 'LOWEST' : 'BOTTOM', side: 'buy', at: S('N031')},
+                                                                {id: 'bs', label: 'Bill Selling', margin: 'Higher', value: 'TOP RUNG', side: 'sell', at: W('N026', /^ladder/i, 150) + 120},
+                                                                {id: 'tts', label: 'TT Selling', margin: '+ Margin', value: 'ABOVE ASK', side: 'sell', at: W('N026', /^ladder/i, 150) + 60},
+                                                                {id: 'ttb', label: 'TT Buying', margin: '- Margin', value: 'BELOW BID', side: 'buy', at: W('N026', /^ladder/i, 150) + 60},
+                                                                {id: 'bb', label: 'Bill Buying', margin: 'Lower', value: 'BOTTOM RUNG', side: 'buy', at: W('N026', /^ladder/i, 150) + 120},
                                                         ]}
-                                                        marks={[
-                                                                {at: H('N033'), target: 'rung:bs', kind: 'circle'},
-                                                                {at: S('N034'), target: 'rung:bb', kind: 'underline'},
-                                                        ]}
-                                                        beats={beatsFor('N028', 'N034')}
-                                                        f={f}
-                                                />
+                                                        marks={[{at: S('N027') + 40, target: 'row:Interbank', kind: 'box'}]}
+                                                        beats={beatsFor('N026', 'N027')} f={f} />
                                         </StageSlot>
-
-
-
-
-                                        {/* S7 (N035-N043): Building All Four Rates with CalcPress + CarryOver */}
+{/* S6b (N028-N030, 39.7s): Timing Rule -> TT Rungs vs Bill Rungs */}
+                                        <StageSlot from={S('N028')} to={S('N031')} transition="build" f={f}>
+                                                <LadderBuild
+                                                        title="TIMING RULE · SAME-DAY TT vs WAITING BILL"
+                                                        bid="85.40" ask="85.42"
+                                                        rungs={[
+                                                                {id: 'bs', label: 'Bill Selling', margin: 'Docs + work', value: 'OUTER SELL', side: 'sell', at: S('N030') + 40},
+                                                                {id: 'tts', label: 'TT Selling', margin: 'Same moment', value: 'INNER SELL', side: 'sell', at: S('N029') + 40},
+                                                                {id: 'ttb', label: 'TT Buying', margin: 'Same moment', value: 'INNER BUY', side: 'buy', at: S('N029') + 40},
+                                                                {id: 'bb', label: 'Bill Buying', margin: 'Pay & wait', value: 'OUTER BUY', side: 'buy', at: S('N030') + 40},
+                                                        ]}
+                                                        highlightId={f >= S('N030') ? 'bb' : f >= S('N029') ? 'ttb' : undefined}
+                                                        beats={beatsFor('N028', 'N030')} f={f} />
+                                        </StageSlot>
+{/* S6c (N031, 23.5s): Nostro Wait Timeline -> Why Bill Buying Sits Lowest */}
+                                        <StageSlot from={S('N031')} to={S('N032')} transition="build" f={f}>
+                                                <TimelineScene
+                                                        title="BILL BUYING · BANK PAYS TODAY & WAITS"
+                                                        itemLabel="EXPORT BILL"
+                                                        travelFrom={S('N031') + 24} travelTo={S('N031') + 380}
+                                                        stages={[
+                                                                {label: 'Today', sub: 'Rupees Paid Out', tone: 'gold', at: S('N031') + 12},
+                                                                {label: 'In Transit', sub: 'Docs Abroad', tone: 'blue', at: S('N031') + 170},
+                                                                {label: 'Weeks Later', sub: '$ Reach Nostro', tone: 'buy', at: S('N031') + 340},
+                                                        ]}
+                                                        verdict="LONGER WAIT -> BIGGER MARGIN -> LOWEST RATE"
+                                                        verdictAt={S('N031') + 430}
+                                                        beats={beatsFor('N031', 'N031')} f={f} />
+                                        </StageSlot>
+{/* S6d (N032-N034, 42.3s): Full 5-Rung Ladder Top to Bottom */}
+                                        <StageSlot from={S('N032')} to={S('N035')} transition="build" f={f}>
+                                                <LadderBuild
+                                                        title="FIVE RUNGS · TOP TO BOTTOM"
+                                                        bid="85.40" ask="85.42"
+                                                        rungs={[
+                                                                {id: 'bs', label: '1. Bill Selling', margin: 'Highest', value: '85.6337', side: 'sell', at: W('N032', /^bill/i, 50)},
+                                                                {id: 'tts', label: '2. TT Selling', margin: 'Above Ask', value: '85.5054', side: 'sell', at: W('N032', /^t-?t/i, 95)},
+                                                                {id: 'ttb', label: '4. TT Buying', margin: 'Below Bid', value: '85.3573', side: 'buy', at: S('N032') + 260},
+                                                                {id: 'bb', label: '5. Bill Buying', margin: 'Lowest', value: '85.2719', side: 'buy', at: S('N032') + 340},
+                                                        ]}
+                                                        highlightId={f >= S('N034') + 120 ? 'bb' : f >= S('N034') ? 'bs' : undefined}
+                                                        marks={[{at: S('N034'), target: 'rung:bs', kind: 'circle'}, {at: S('N034') + 130, target: 'rung:bb', kind: 'circle'}]}
+                                                        beats={beatsFor('N032', 'N034')} f={f} />
+                                        </StageSlot>
+{/* S7a (N035, 39.6s): Today's Margins Card */}
                                         <StageSlot from={S('N035')} to={S('N036')} transition="build" f={f}>
                                                 <CaseCard
-                                                        kicker="TODAY'S MARGINS · CALCULATORS OUT"
-                                                        variant="split"
+                                                        kicker="CALCULATORS OUT · TODAY'S MARGINS"
                                                         lines={[
-                                                                {parts: [{text: 'Interbank: Bid ', tone: 'plain'}, {text: '85.40', tone: 'buy'}, {text: ' / Ask ', tone: 'plain'}, {text: '85.42', tone: 'sell'}]},
-                                                                {parts: [{text: 'TT Selling ', tone: 'sell'}, {text: '+0.10% on Ask', tone: 'inr'}, {text: ' · TT Buying ', tone: 'buy'}, {text: '-0.05% on Bid', tone: 'inr'}], at: S('N035') + 180},
-                                                                {parts: [{text: 'Bill Buying ', tone: 'buy'}, {text: '-0.15% on Bid', tone: 'inr'}, {text: ' · Bill Selling ', tone: 'sell'}, {text: '+0.15% margin', tone: 'warn'}], at: S('N035') + 420},
+                                                                {parts: [{text: 'Interbank: ', tone: 'plain'}, {text: 'Bid 85.40', tone: 'buy'}, {text: ' / ', tone: 'plain'}, {text: 'Ask 85.42', tone: 'sell'}], at: S('N035') + 40},
+                                                                {parts: [{text: 'TT Selling: ', tone: 'sell'}, {text: '+0.10% on Ask', tone: 'plain'}, {text: '  |  TT Buying: ', tone: 'buy'}, {text: '-0.05% off Bid', tone: 'plain'}], at: S('N035') + 260},
+                                                                {parts: [{text: 'Bill Buying: ', tone: 'buy'}, {text: '-0.15% off Bid', tone: 'plain'}, {text: '  |  Bill Selling: ', tone: 'sell'}, {text: '+0.15% on TT Sell', tone: 'warn'}], at: S('N035') + 520},
                                                         ]}
-                                                        marks={[{at: S('N035') + 440, target: 'row:2', kind: 'underline'}]}
-                                                        beats={beatsFor('N035', 'N035')}
-                                                        f={f}
-                                                />
+                                                        summary="KEEP 5 DECIMALS UNTIL THE FINAL ANSWER"
+                                                        summaryAt={S('N035') + 780}
+                                                        beats={beatsFor('N035', 'N035')} f={f} />
                                         </StageSlot>
+{/* S7b (N036-N037, 33.8s): CalcPress TT Selling */}
                                         <StageSlot from={S('N036')} to={S('N038')} transition="build" f={f}>
                                                 <CalcPress
-                                                        title="1. TT SELLING (ASK + 0.10%)"
+                                                        title="1. TT SELLING · ASK + 0.10%"
                                                         steps={[
-                                                                {key: '85.42', display: '85.42', at: S('N036'), note: 'Ask'},
-                                                                {key: '×', display: '85.42', at: S('N036') + 90},
-                                                                {key: '1.001', display: '1.001', at: S('N036') + 140, note: '+0.10%'},
-                                                                {key: '=', display: '85.50542', at: H('N036'), note: 'TT Sell'},
+                                                                {key: '85.42', display: '85.42', at: S('N036') + 90},
+                                                                {key: '×', display: '85.42', at: S('N036') + 190},
+                                                                {key: '1.001', display: '1.001', at: S('N036') + 250},
+                                                                {key: '=', display: '85.50542', at: H('N036')},
                                                         ]}
-                                                        footnote="Keep 85.50542 for Bill Selling; board rounds to 85.5054"
-                                                        footnoteAt={S('N037')}
-                                                        marks={[{at: H('N036') + 10, target: 'display', kind: 'circle'}]}
-                                                        beats={beatsFor('N036', 'N037')}
-                                                        f={f}
-                                                />
+                                                        footnote="Write down 85.50542 — we will reuse this exact number!"
+                                                        footnoteAt={S('N037') + 90}
+                                                        marks={[{at: S('N037') + 40, target: 'display', kind: 'circle'}]}
+                                                        beats={beatsFor('N036', 'N037')} f={f} />
                                         </StageSlot>
+{/* S7c (N038, 23.8s): CalcPress TT Buying */}
                                         <StageSlot from={S('N038')} to={S('N039')} transition="build" f={f}>
                                                 <CalcPress
-                                                        title="2. TT BUYING (BID - 0.05%)"
+                                                        title="2. TT BUYING · BID - 0.05%"
                                                         steps={[
-                                                                {key: '85.40', display: '85.40', at: S('N038'), note: 'Bid'},
-                                                                {key: '×', display: '85.40', at: S('N038') + 90},
-                                                                {key: '0.9995', display: '0.9995', at: S('N038') + 140, note: '-0.05%'},
-                                                                {key: '=', display: '85.3573', at: H('N038'), note: 'TT Buy'},
+                                                                {key: '85.40', display: '85.40', at: S('N038') + 90},
+                                                                {key: '×', display: '85.40', at: S('N038') + 180},
+                                                                {key: '0.9995', display: '0.9995', at: S('N038') + 240},
+                                                                {key: '=', display: '85.3573', at: H('N038')},
                                                         ]}
-                                                        marks={[{at: H('N038') + 10, target: 'display', kind: 'underline'}]}
-                                                        beats={beatsFor('N038', 'N038')}
-                                                        f={f}
-                                                />
+                                                        footnote="Subtracting 0.05% = multiplying by 0.9995"
+                                                        footnoteAt={H('N038') + 20}
+                                                        beats={beatsFor('N038', 'N038a')} f={f} />
                                         </StageSlot>
+{/* S7d (N039-N040, 33.1s): CalcPress Bill Buying */}
                                         <StageSlot from={S('N039')} to={S('N041')} transition="build" f={f}>
                                                 <CalcPress
-                                                        title="3. BILL BUYING (BID - 0.15%)"
+                                                        title="3. BILL BUYING · BID - 0.15%"
                                                         steps={[
-                                                                {key: '85.40', display: '85.40', at: S('N039'), note: 'Bid'},
-                                                                {key: '×', display: '85.40', at: S('N039') + 120},
-                                                                {key: '0.9985', display: '0.9985', at: H('N039'), note: '-0.15%'},
-                                                                {key: '=', display: '85.2719', at: H('N039') + 18, note: 'Bill Buy'},
+                                                                {key: '85.40', display: '85.40', at: S('N039') + 80},
+                                                                {key: '×', display: '85.40', at: S('N039') + 180},
+                                                                {key: '0.9985', display: '0.9985', at: H('N039')},
+                                                                {key: '=', display: '85.2719', at: H('N039') + 75},
                                                         ]}
-                                                        marks={[{at: H('N039') + 24, target: 'display', kind: 'underline'}]}
-                                                        beats={beatsFor('N039', 'N040')}
-                                                        f={f}
-                                                />
+                                                        footnote="Both buying rates come directly off the Bid (85.40)"
+                                                        footnoteAt={S('N040') + 60}
+                                                        beats={beatsFor('N039', 'N040')} f={f} />
                                         </StageSlot>
-                                        <StageSlot
-                                                from={S('N041')}
-                                                to={S('N043')}
-                                                transition="build"
-                                                f={f}
-                                        >
+{/* S7e (N041, 21.4s): Break 4-CalcPress run -> Asymmetric Build Rule Card */}
+                                        <StageSlot from={S('N041')} to={S('N042')} transition="build" f={f}>
+                                                <CaseCard
+                                                        kicker="EXAM TRAP · TWO SIDES BUILT DIFFERENTLY"
+                                                        lines={[
+                                                                {parts: [{text: 'Buying side: ', tone: 'buy'}, {text: 'both TT & Bill come off BID (85.40)', tone: 'plain'}], at: S('N041') + 70},
+                                                                {parts: [{text: 'Selling side: ', tone: 'sell'}, {text: 'Bill Selling stacks on TT SELLING (85.50542)', tone: 'warn'}], at: S('N041') + 260},
+                                                        ]}
+                                                        summary="NEVER ADD BILL MARGIN DIRECTLY TO THE ASK"
+                                                        summaryAt={S('N041') + 420}
+                                                        beats={beatsFor('N041', 'N041')} f={f} />
+                                        </StageSlot>
+{/* S7f (N042-N042b, 43.5s): CalcPress Bill Selling with VISIBLE CarryOver Flight */}
+                                        <StageSlot from={S('N042')} to={S('N043')} transition="build" f={f}>
                                                 <CalcPress
-                                                        title="4. BILL SELLING (TT SELLING + 0.15%)"
-                                                        carry={{
-                                                                value: '85.50542',
-                                                                at: S('N041'),
-                                                                dur: 28,
-                                                                fromX: 280,
-                                                                fromY: 80,
-                                                                toX: 820,
-                                                                toY: 200,
-                                                                accent: STAGE_P.sell,
-                                                        }}
+                                                        title="4. BILL SELLING · TT SELLING + 0.15%"
+                                                        carry={{value: '85.50542', at: S('N042') + 12, dur: 34, fromX: 260, fromY: 80, toX: 820, toY: 220, accent: STAGE_P.sell,}}
                                                         steps={[
-                                                                {key: '85.50542', display: '85.50542', at: S('N041') + 26, note: 'TT Sell'},
-                                                                {key: '×', display: '85.50542', at: S('N042')},
-                                                                {key: '1.0015', display: '1.0015', at: S('N042') + 60, note: '+0.15%'},
-                                                                {key: '=', display: '85.6337', at: H('N042'), note: 'Bill Sell'},
+                                                                {key: '85.50542', display: '85.50542', at: S('N042') + 50},
+                                                                {key: '×', display: '85.50542', at: S('N042') + 130},
+                                                                {key: '1.0015', display: '1.0015', at: S('N042') + 185},
+                                                                {key: '=', display: '85.6337', at: H('N042')},
                                                         ]}
-                                                        footnote="Trap: 85.42 x 1.0015 = 85.5481 is WRONG — build on TT Selling!"
-                                                        footnoteAt={S('N042a')}
-                                                        marks={[{at: H('N042') + 10, target: 'display', kind: 'box'}]}
-                                                        beats={beatsFor('N041', 'N042b')}
-                                                        f={f}
-                                                />
+                                                        footnote="Wrong base (85.42 x 1.0015) gives 85.5481 — classic exam trap!"
+                                                        footnoteAt={S('N042a') + 95}
+                                                        marks={[{at: H('N042') + 16, target: 'display', kind: 'circle'}]}
+                                                        beats={beatsFor('N042', 'N042b')} f={f} />
                                         </StageSlot>
+{/* S7g (N043, 6.7s): Rebuilt Monday Board */}
                                         <StageSlot from={S('N043')} to={S('N044')} transition="build" f={f}>
                                                 <RateBoard
-                                                        title="BUILT BOARD = MONDAY BOARD"
-                                                        subtitle="ALL 4 VERIFIED"
-                                                        variant="default"
+                                                        title="MONDAY BOARD · BUILT FROM SCRATCH"
+                                                        subtitle="EXACT MATCH"
                                                         rows={[
-                                                                {id: 'bs', label: 'Bill Selling', value: '85.6337', tone: 'sell'},
-                                                                {id: 'tts', label: 'TT Selling', value: '85.5054', tone: 'sell'},
-                                                                {id: 'ttb', label: 'TT Buying', value: '85.3573', tone: 'buy'},
-                                                                {id: 'bb', label: 'Bill Buying', value: '85.2719', tone: 'buy'},
+                                                                {id: 'bs', label: 'Bill Selling', value: '85.6337', tone: 'sell', tag: 'OUT'},
+                                                                {id: 'tts', label: 'TT Selling', value: '85.5054', tone: 'sell', tag: 'OUT'},
+                                                                {id: 'ttb', label: 'TT Buying', value: '85.3573', tone: 'buy', tag: 'IN'},
+                                                                {id: 'bb', label: 'Bill Buying', value: '85.2719', tone: 'buy', tag: 'IN'},
                                                         ]}
-                                                        marks={[
-                                                                {at: S('N043') + 20, target: 'row:bs', kind: 'underline'},
-                                                                {at: S('N043') + 45, target: 'row:bb', kind: 'underline'},
+                                                        marks={[{at: S('N043') + 30, target: 'row:bs', kind: 'tick'}, {at: S('N043') + 60, target: 'row:bb', kind: 'tick'}]}
+                                                        beats={beatsFor('N043', 'N043')} f={f} />
+                                        </StageSlot>
+{/* S8 (N044-N050): 3 Ladder Quick Checks */}
+                                        <StageSlot from={S('N044')} to={W('N045', /^two/i, 150)} transition="build" f={f}>
+                                                <QuizCard
+                                                        kicker="LADDER CHECK 1 OF 3"
+                                                        question="TT rates or bill rates: which sit closer to the interbank market?"
+                                                        options={[
+                                                                {label: 'A', text: 'TT rates (money moves at the same time)', correct: true, at: S('N044') + 50},
+                                                                {label: 'B', text: 'Bill rates (bank waits for funds)', at: S('N044') + 90},
                                                         ]}
-                                                        beats={beatsFor('N043', 'N043')}
-                                                        f={f}
-                                                />
+                                                        holdEnd={H('N044')} answer="TT rates — no waiting period, smaller margin"
+                                                        beats={beatsFor('N044', 'N045')} f={f} />
                                         </StageSlot>
-
-
-
-
-                                        {/* S8 (N044-N049a): Three Ladder Concept Checks */}
-                                        <StageSlot from={S('N044')} to={S('N045') + 150} transition="build" f={f}>
+                                        <StageSlot from={W('N045', /^two/i, 150)} to={S('N049')} transition="build" f={f}>
                                                 <QuizCard
-                                                        kicker="LADDER CHECK 1"
-                                                        variant="spotlight"
-                                                        question="TT rates or Bill rates: which sit closer to the interbank market?"
-                                                        answer="TT RATES — money moves at the same time, zero wait"
-                                                        holdEnd={H('N044')}
-                                                        marks={[{at: H('N044') + 10, target: 'answer', kind: 'tick'}]}
-                                                        beats={beatsFor('N044', 'N044')}
-                                                        f={f}
-                                                />
-                                        </StageSlot>
-                                        <StageSlot from={S('N045') + 150} to={S('N049')} transition="build" f={f}>
-                                                <QuizCard
-                                                        kicker="LADDER CHECK 2"
-                                                        variant="default"
-                                                        question="Who decides the size of the exchange margin: FEDAI, RBI, or the bank?"
-                                                        answer="THE BANK ITSELF — FEDAI sets which rate to apply, not the margin"
-                                                        holdEnd={H('N045')}
-                                                        marks={[{at: H('N045') + 10, target: 'answer', kind: 'box'}]}
-                                                        beats={beatsFor('N045', 'N048')}
-                                                        f={f}
-                                                />
+                                                        kicker="LADDER CHECK 2 OF 3"
+                                                        question="Who fixes the exact margin a bank adds or subtracts?"
+                                                        options={[
+                                                                {label: 'A', text: 'FEDAI', at: W('N045', /^two/i, 150) + 40},
+                                                                {label: 'B', text: 'RBI', at: W('N045', /^two/i, 150) + 75},
+                                                                {label: 'C', text: 'Each bank itself', correct: true, at: W('N045', /^two/i, 150) + 110},
+                                                        ]}
+                                                        holdEnd={H('N045')} answer="Each bank sets its own margin; FEDAI sets which rate applies"
+                                                        beats={beatsFor('N045', 'N048')} f={f} />
                                         </StageSlot>
                                         <StageSlot from={S('N049')} to={S('N051')} transition="build" f={f}>
                                                 <QuizCard
-                                                        kicker="LADDER CHECK 3"
-                                                        variant="split"
-                                                        question="Bill Selling: is its margin added to the Interbank Ask or to TT Selling?"
-                                                        answer="ON TOP OF TT SELLING"
-                                                        holdEnd={H('N049')}
-                                                        marks={[{at: H('N049') + 10, target: 'answer', kind: 'circle'}]}
-                                                        beats={beatsFor('N049', 'N049a')}
-                                                        f={f}
-                                                />
+                                                        kicker="LADDER CHECK 3 OF 3"
+                                                        question="Bill selling is built on which base rate?"
+                                                        options={[
+                                                                {label: 'A', text: 'Interbank Ask + bill margin', at: S('N049') + 60},
+                                                                {label: 'B', text: 'TT Selling + bill margin', correct: true, at: S('N049') + 110},
+                                                        ]}
+                                                        holdEnd={H('N049')} answer="TT Selling + bill margin (asymmetric build)"
+                                                        beats={beatsFor('N049', 'N049a')} f={f} />
                                         </StageSlot>
-
-
-
-
-                                        {/* S9 (N051-N061): Five Real Counter Deals + Forward Contract Override */}
-                                        <StageSlot from={S('N051')} to={S('N062')} transition="build" f={f}>
+{/* S9a (N051-N056, 39.4s): Counter Deals 1-3 (voice-driven highlightId, ZERO robotic cycling) */}
+                                        <StageSlot from={S('N051')} to={S('N057')} transition="build" f={f}>
                                                 <DealTable
-                                                        title="FIVE COUNTER DEALS (FORWARD OVERRIDES ALL)"
+                                                        title="FIVE COUNTER DEALS · 1 TO 3"
                                                         rows={[
-                                                                {deal: '1. Inward remittance from abroad', rate: f >= H('N051') ? 'TT Buying' : '?', status: f >= H('N051') ? 'tick' : 'neutral', at: S('N051')},
-                                                                {deal: "2. Son's living expenses abroad", rate: f >= H('N053') ? 'TT Selling' : '?', status: f >= H('N053') ? 'tick' : 'neutral', at: S('N053')},
-                                                                {deal: '3. Export bill bought same day', rate: f >= H('N055') ? 'Bill Buying' : '?', status: f >= H('N055') ? 'tick' : 'neutral', at: S('N055')},
+                                                                {deal: '1. Inward remittance ($ in Nostro)', rate: f >= H('N051') ? 'TT Buying' : '?', status: f >= H('N051') ? 'tick' : 'neutral', at: S('N051')},
+                                                                {deal: '2. Outward TT (living expenses)', rate: f >= H('N053') ? 'TT Selling' : '?', status: f >= H('N053') ? 'tick' : 'neutral', at: S('N053')},
+                                                                {deal: '3. Export bill bought today', rate: f >= H('N055') ? 'Bill Buying' : '?', status: f >= H('N055') ? 'tick' : 'neutral', at: S('N055')},
+                                                        ]}
+                                                        highlightId={f >= S('N055') ? '2' : f >= S('N053') ? '1' : '0'}
+                                                        beats={beatsFor('N051', 'N056')} f={f} />
+                                        </StageSlot>
+{/* S9b (N057-N060, 35.1s): Counter Deals 4-5 (voice-driven highlightId) */}
+                                        <StageSlot from={S('N057')} to={S('N061')} transition="build" f={f}>
+                                                <DealTable
+                                                        title="FIVE COUNTER DEALS · 4 TO 5"
+                                                        rows={[
                                                                 {deal: '4. Export bill on collection', rate: f >= H('N057') ? 'TT Buying' : '?', status: f >= H('N057') ? 'trap' : 'neutral', at: S('N057')},
-                                                                {deal: '5. Retiring an import bill', rate: f >= H('N059') ? 'Bill Selling' : '?', status: f >= H('N059') ? 'tick' : 'neutral', at: S('N059')},
-                                                                {deal: '6. Forward contract booked', rate: 'Contract Rate', status: 'trap', at: S('N061')},
+                                                                {deal: '5. Importer retires import bill', rate: f >= H('N059') ? 'Bill Selling' : '?', status: f >= H('N059') ? 'tick' : 'neutral', at: S('N059')},
                                                         ]}
-                                                        marks={[
-                                                                {at: H('N057') + 10, target: 'row:3', kind: 'circle'},
-                                                                {at: S('N061') + 20, target: 'row:5', kind: 'box'},
-                                                        ]}
-                                                        beats={beatsFor('N051', 'N061')}
-                                                        f={f}
-                                                />
+                                                        highlightId={f >= S('N059') ? '1' : '0'}
+                                                        marks={[{at: H('N057') + 12, target: 'row:0', kind: 'circle'}]}
+                                                        beats={beatsFor('N057', 'N060')} f={f} />
                                         </StageSlot>
-
-
-
-
-                                        {/* S10a (N062-N066): TimelineScene — Unpaid Export Bill Crystallisation */}
-                                        <StageSlot from={S('N062')} to={S('N067')} transition="build" f={f}>
+{/* S9c (N061, 21.3s): Rule Above All Five — Booked Forward Beats Board */}
+                                        <StageSlot from={S('N061')} to={S('N062')} transition="build" f={f}>
+                                                <CaseCard
+                                                        kicker="RULE ABOVE ALL FIVE DEALS"
+                                                        lines={[
+                                                                {parts: [{text: 'Booked forward contract ', tone: 'usd'}, {text: 'always beats the board rate', tone: 'buy'}], at: S('N061') + 60},
+                                                                {parts: [{text: 'Board rates apply only when ', tone: 'plain'}, {text: 'no forward rate is locked in', tone: 'warn'}], at: S('N061') + 260},
+                                                        ]}
+                                                        summary="CONTRACTED RATE OVERRIDES TODAY'S BOARD"
+                                                        summaryAt={S('N061') + 420}
+                                                        beats={beatsFor('N061', 'N061')} f={f} />
+                                        </StageSlot>
+{/* S10a (N062-N064, 33.8s): Unpaid Export Bill Timeline -> Crystallised at TT Selling */}
+                                        <StageSlot from={S('N062')} to={S('N065')} transition="build" f={f}>
                                                 <TimelineScene
-                                                        title="UNPAID EXPORT BILL · CRYSTALLISATION TIMELINE"
+                                                        title="UNPAID EXPORT BILL · CRYSTALLISATION"
                                                         itemLabel="EXPORT BILL"
-                                                        travelFrom={S('N062')}
-                                                        travelTo={S('N066')}
+                                                        travelFrom={S('N062') + 24} travelTo={S('N063') + 80}
                                                         stages={[
-                                                                {label: 'Today', sub: 'Bill Buying', tone: 'buy', at: S('N062')},
-                                                                {label: 'Due Date', sub: 'Buyer Unpaid', tone: 'gold', at: S('N062') + 90},
-                                                                {label: 'Crystallised', sub: f >= H('N062') ? 'TT Selling' : 'Which rate?', tone: 'sell', at: H('N062')},
-                                                                {label: '$ Arrive Later', sub: f >= H('N066') ? 'TT Buying' : 'Which rate?', tone: 'blue', at: S('N066')},
+                                                                {label: 'Day 1', sub: 'Bank Bought Bill', tone: 'buy', at: S('N062') + 20},
+                                                                {label: 'Due Date', sub: 'Buyer Unpaid', tone: 'gold', at: S('N062') + 210},
+                                                                {label: 'Overdue', sub: 'Crystallised', tone: 'sell', at: H('N062')},
                                                         ]}
-                                                        verdict={f >= H('N066') ? 'CRYSTALLISE → TT SELL · LATER $ → TT BUY' : 'UNDO PURCHASE → TT SELLING'}
-                                                        verdictAt={H('N062')}
-                                                        marks={[
-                                                                {at: H('N062') + 12, target: 'stage:2', kind: 'circle'},
-                                                                {at: H('N066') + 12, target: 'stage:3', kind: 'tick'},
-                                                        ]}
-                                                        beats={beatsFor('N062', 'N066')}
-                                                        f={f}
-                                                />
+                                                        verdict="UNDO PURCHASE -> FLIP SIDES -> TT SELLING"
+                                                        verdictAt={H('N062') + 110}
+                                                        marks={[{at: S('N064') + 60, target: 'stage:2', kind: 'circle'}]}
+                                                        beats={beatsFor('N062', 'N064')} f={f} />
                                         </StageSlot>
-
-
-
-
-                                        {/* S10b (N067-N070): Forward Cancellation vs Unpaid Import LC Trap */}
-                                        <StageSlot from={S('N067')} to={S('N071')} transition="build" f={f}>
+{/* S10b (N065-N066, 35.3s): No Docs Move Now -> If Buyer Pays Later = TT Buying */}
+                                        <StageSlot from={S('N065')} to={S('N067')} transition="build" f={f}>
+                                                <CounterScene
+                                                        title={f >= S('N066') ? 'IF BUYER PAYS LATER · FRESH INFLOW' : 'CRYSTALLISE · PLAIN CONVERSION'}
+                                                        who="Exporter" worldLabel="FOREIGN BUYER"
+                                                        direction={f >= S('N066') ? 'in' : 'out'} amount={f >= S('N066') ? 'LATE $ IN' : 'UNDO BUY'}
+                                                        rate={f >= H('N066') ? 'TT BUYING' : f >= S('N066') ? '?' : 'TT SELLING'}
+                                                        mode="swift"
+                                                        travelAt={f >= S('N066') ? S('N066') + 30 : S('N065') + 24} flipAt={f >= S('N066') ? H('N066') : S('N065') + 90}
+                                                        beats={beatsFor('N065', 'N066')} f={f} />
+                                        </StageSlot>
+{/* S10c (N067, 22.6s): Exporter Cancels Forward Contract -> TT Selling */}
+                                        <StageSlot from={S('N067')} to={S('N067a')} transition="build" f={f}>
+                                                <CounterScene
+                                                        title="CANCEL FORWARD · EXPORTER'S SALE CONTRACT"
+                                                        who="Exporter" worldLabel="CANCELLED FWD"
+                                                        direction="out" amount="UNDO BUY"
+                                                        rate="TT SELLING"
+                                                        mode="swift"
+                                                        travelAt={S('N067') + 90} flipAt={S('N067') + 260}
+                                                        beats={beatsFor('N067', 'N067')} f={f} />
+                                        </StageSlot>
+{/* S10d (N067a-N068, 28.9s): Mirror Undo Rule (Exporter vs Importer Forward Cancel) */}
+                                        <StageSlot from={S('N067a')} to={S('N069')} transition="build" f={f}>
                                                 <CompareColumns
-                                                        title="FORWARD CANCELLED vs UNPAID IMPORT (LC)"
+                                                        title="CANCELLING FORWARD CONTRACTS · FLIP ON TT"
                                                         columns={[
-                                                                {
-                                                                        heading: 'Forward Cancelled',
-                                                                        tone: 'blue',
-                                                                        items: [
-                                                                                {text: 'Exporter cancel → TT Sell', at: S('N067')},
-                                                                                {text: 'Importer cancel → TT Buy', at: S('N067a')},
-                                                                                {text: 'Rule: flip on TT rung', at: S('N068')},
-                                                                        ],
-                                                                        footer: 'Opposite TT',
-                                                                },
-                                                                {
-                                                                        heading: 'Unpaid Import (LC)',
-                                                                        tone: 'violet',
-                                                                        items: [
-                                                                                {text: 'Bank pays foreign bank', at: S('N069')},
-                                                                                {text: 'NOT an undo — no flip!', at: H('N069')},
-                                                                        ],
-                                                                        footer: f >= H('N069') ? 'Bill Selling' : 'Does side flip?',
-                                                                },
+                                                                {heading: 'EXPORTER CANCELS', tone: 'sell', items: [{text: 'Bank had agreed to BUY', at: S('N067a')}, {text: 'Undo by SELLING', at: S('N067a') + 90}], footer: 'TT SELLING', footerAt: S('N067a') + 150},
+                                                                {heading: 'IMPORTER CANCELS', tone: 'buy', items: [{text: 'Bank had agreed to SELL', at: S('N067a') + 60}, {text: 'Undo by BUYING', at: S('N067a') + 220}], footer: 'TT BUYING', footerAt: S('N067a') + 340},
                                                         ]}
-                                                        marks={[
-                                                                {at: S('N068'), target: 'col:0', kind: 'underline'},
-                                                                {at: H('N069') + 10, target: 'col:1', kind: 'circle'},
+                                                        beats={beatsFor('N067a', 'N068')} f={f} />
+                                        </StageSlot>
+{/* S10e (N069, 22.5s): MoneyFlow — Unpaid Import LC (India Side vs Abroad Side) */}
+                                        <StageSlot from={S('N069')} to={S('N070')} transition="build" f={f}>
+                                                <MoneyFlow
+                                                        title="FAVOURITE TRAP · UNPAID IMPORT LC"
+                                                        nodes={[
+                                                                {id: 'imp', label: 'Indian Importer', tone: 'sell'},
+                                                                {id: 'ib', label: 'Indian Bank (LC)', tone: 'blue'},
+                                                                {id: 'fb', label: 'Foreign Bank', tone: 'gold'},
+                                                                {id: 'exp', label: 'Overseas Seller', tone: 'buy'},
                                                         ]}
-                                                        beats={beatsFor('N067', 'N070')}
-                                                        f={f}
-                                                />
+                                                        flows={[
+                                                                {fromIdx: 3, toIdx: 0, label: 'Goods shipped', kind: 'goods', at: S('N069') + 24},
+                                                                {fromIdx: 2, toIdx: 1, label: 'LC docs arrive', kind: 'docs', at: S('N069') + 120},
+                                                                {fromIdx: 1, toIdx: 2, label: 'Bank pays $ out', kind: 'money', at: S('N069') + 220},
+                                                                {fromIdx: 0, toIdx: 1, label: 'Importer unpaid!', kind: 'docs', at: S('N069') + 340},
+                                                        ]}
+                                                        beats={beatsFor('N069', 'N069')} f={f} />
                                         </StageSlot>
-
-
-
-
-                                        {/* S11 (N071-N074): Three More Counter Cases */}
-                                        <StageSlot from={S('N071')} to={S('N072') + 120} transition="build" f={f}>
+{/* S10f (N070, 28.0s): Side-by-Side Export Unpaid vs Import LC Unpaid */}
+                                        <StageSlot from={S('N070')} to={S('N071')} transition="build" f={f}>
+                                                <CompareColumns
+                                                        title="SIDE BY SIDE · EXPORT UNPAID vs IMPORT LC UNPAID"
+                                                        columns={[
+                                                                {heading: 'UNPAID EXPORT BILL', tone: 'buy', items: [{text: 'Bank bought $ that never came', at: S('N070') + 60}, {text: 'Flip sides to undo purchase', at: S('N070') + 190}], footer: 'TT SELLING', footerAt: S('N070') + 280},
+                                                                {heading: 'UNPAID IMPORT LC', tone: 'sell', items: [{text: 'Bank ALREADY sent $ out', at: S('N070') + 380}, {text: 'NOT an undo — still a sale!', at: S('N070') + 520}], footer: 'BILL SELLING', footerAt: S('N070') + 640},
+                                                        ]}
+                                                        marks={[{at: S('N070') + 660, target: 'col:1', kind: 'box'}]}
+                                                        beats={beatsFor('N070', 'N070')} f={f} />
+                                        </StageSlot>
+{/* S11 (N071-N074): 3 Counter Cases */}
+                                        <StageSlot from={S('N071')} to={W('N072', /^two/i, 120)} transition="build" f={f}>
                                                 <QuizCard
-                                                        kicker="COUNTER DRILL 1 OF 3"
-                                                        variant="default"
-                                                        question="An importer sends an advance remittance abroad. Which rate?"
-                                                        answer="TT SELLING — outward remittance, not an import bill"
-                                                        holdEnd={H('N071')}
-                                                        marks={[{at: H('N071') + 10, target: 'answer', kind: 'tick'}]}
-                                                        beats={beatsFor('N071', 'N071')}
-                                                        f={f}
-                                                />
+                                                        kicker="COUNTER CASE 1 OF 3"
+                                                        question="An importer sends an advance payment abroad, before any import bill arrives. Which rate?"
+                                                        options={[
+                                                                {label: 'A', text: 'TT Selling (clean remittance out)', correct: true, at: S('N071') + 70},
+                                                                {label: 'B', text: 'Bill Selling (import bill)', at: S('N071') + 120},
+                                                        ]}
+                                                        holdEnd={H('N071')} answer="TT Selling — outward remittance, not an import bill"
+                                                        beats={beatsFor('N071', 'N072')} f={f} />
                                         </StageSlot>
-                                        <StageSlot from={S('N072') + 120} to={S('N073') + 120} transition="build" f={f}>
+                                        <StageSlot from={W('N072', /^two/i, 120)} to={W('N073', /^three/i, 130)} transition="build" f={f}>
                                                 <QuizCard
-                                                        kicker="COUNTER DRILL 2 OF 3"
-                                                        variant="split"
-                                                        question="Crystallised export bill: the foreign buyer's dollars finally reach Nostro. Rate?"
-                                                        answer="TT BUYING — dollars are already in the Nostro account"
-                                                        holdEnd={H('N072')}
-                                                        marks={[{at: H('N072') + 10, target: 'answer', kind: 'tick'}]}
-                                                        beats={beatsFor('N072', 'N072')}
-                                                        f={f}
-                                                />
+                                                        kicker="COUNTER CASE 2 OF 3"
+                                                        question="Overdue export bill was crystallised. Now the foreign buyer's dollars arrive in Nostro. Which rate?"
+                                                        options={[
+                                                                {label: 'A', text: 'Bill Buying', at: W('N072', /^two/i, 120) + 50},
+                                                                {label: 'B', text: 'TT Buying (dollars already in Nostro)', correct: true, at: W('N072', /^two/i, 120) + 100},
+                                                        ]}
+                                                        holdEnd={H('N072')} answer="TT Buying — dollars are already in the Nostro"
+                                                        beats={beatsFor('N072', 'N073')} f={f} />
                                         </StageSlot>
-                                        <StageSlot from={S('N073') + 120} to={S('N075')} transition="build" f={f}>
+                                        <StageSlot from={W('N073', /^three/i, 130)} to={S('N075')} transition="build" f={f}>
                                                 <QuizCard
-                                                        kicker="COUNTER DRILL 3 OF 3"
-                                                        variant="spotlight"
-                                                        question="Exporter booked forward at 85.30; bank buys his bill today. Which rate?"
-                                                        answer="CONTRACT RATE 85.30 — forward contract overrides the board"
-                                                        holdEnd={H('N073')}
-                                                        marks={[{at: H('N073') + 10, target: 'answer', kind: 'box'}]}
-                                                        beats={beatsFor('N073', 'N074')}
-                                                        f={f}
-                                                />
+                                                        kicker="COUNTER CASE 3 OF 3"
+                                                        question="An exporter has a forward contract at 85.30. The bank buys his bill today. Which rate?"
+                                                        options={[
+                                                                {label: 'A', text: 'Bill Buying (board rate)', at: W('N073', /^three/i, 130) + 60},
+                                                                {label: 'B', text: 'His contract rate, 85.30', correct: true, at: W('N073', /^three/i, 130) + 110},
+                                                        ]}
+                                                        holdEnd={H('N073')} answer="85.30 — a booked contract beats the board"
+                                                        beats={beatsFor('N073', 'N074')} f={f} />
                                         </StageSlot>
-
-
-
-
-                                        {/* S12 (N075-N076b): Back to Father ($18,000) & Exporter ($40,000) with CalcPress */}
+{/* S12a (N075-N075b, 40.0s): Father's $18,000 Calculation */}
                                         <StageSlot from={S('N075')} to={S('N076')} transition="build" f={f}>
                                                 <CalcPress
-                                                        title="FATHER · $18,000 OUTWARD TUITION"
-                                                        carry={{
-                                                                value: '85.5054',
-                                                                at: H('N075'),
-                                                                dur: 26,
-                                                                fromX: 300,
-                                                                fromY: 80,
-                                                                toX: 820,
-                                                                toY: 200,
-                                                                accent: STAGE_P.sell,
-                                                        }}
+                                                        title="FATHER'S WIRE · $18,000 AT TT SELLING"
                                                         steps={[
-                                                                {key: '18000', display: '18,000', at: S('N075'), note: 'USD'},
-                                                                {key: '×', display: '18,000', at: S('N075a')},
-                                                                {key: '85.5054', display: '85.5054', at: H('N075') + 18, note: 'TT Sell'},
-                                                                {key: '=', display: '₹15,39,097.20', at: H('N075a'), note: 'Rupees'},
+                                                                {key: '18000', display: '18000', at: H('N075') + 30},
+                                                                {key: '×', display: '18000', at: H('N075') + 110},
+                                                                {key: '85.5054', display: '85.5054', at: H('N075') + 160},
+                                                                {key: '=', display: '1539097.2', at: H('N075a')},
                                                         ]}
-                                                        footnote="OUT → TT Selling (85.5054)"
-                                                        footnoteAt={H('N075')}
-                                                        marks={[{at: H('N075a') + 10, target: 'display', kind: 'circle'}]}
-                                                        beats={beatsFor('N075', 'N075b')}
-                                                        f={f}
-                                                />
+                                                        footnote="Father pays ₹15,39,097.20 (before bank charges & GST)"
+                                                        footnoteAt={H('N075a') + 20}
+                                                        beats={beatsFor('N075', 'N075b')} f={f} />
                                         </StageSlot>
+{/* S12b (N076-N076b, 33.0s): Exporter's $40,000 Calculation */}
                                         <StageSlot from={S('N076')} to={S('N076c')} transition="build" f={f}>
                                                 <CalcPress
-                                                        title="EXPORTER · $40,000 BILL PURCHASED"
-                                                        carry={{
-                                                                value: '85.2719',
-                                                                at: H('N076'),
-                                                                dur: 26,
-                                                                fromX: 300,
-                                                                fromY: 80,
-                                                                toX: 820,
-                                                                toY: 200,
-                                                                accent: STAGE_P.buy,
-                                                        }}
+                                                        title="EXPORTER'S BILL · $40,000 AT BILL BUYING"
                                                         steps={[
-                                                                {key: '40000', display: '40,000', at: S('N076'), note: 'USD'},
-                                                                {key: '×', display: '40,000', at: S('N076a')},
-                                                                {key: '85.2719', display: '85.2719', at: H('N076') + 18, note: 'Bill Buy'},
-                                                                {key: '=', display: '₹34,10,876', at: H('N076a'), note: 'Rupees'},
+                                                                {key: '40000', display: '40000', at: H('N076') + 20},
+                                                                {key: '×', display: '40000', at: H('N076') + 95},
+                                                                {key: '85.2719', display: '85.2719', at: H('N076') + 145},
+                                                                {key: '=', display: '3410876', at: H('N076a')},
                                                         ]}
-                                                        footnote="IN + bank pays first → Bill Buying (85.2719)"
-                                                        footnoteAt={H('N076')}
-                                                        marks={[{at: H('N076a') + 10, target: 'display', kind: 'circle'}]}
-                                                        beats={beatsFor('N076', 'N076b')}
-                                                        f={f}
-                                                />
+                                                        footnote="Exporter receives ₹34,10,876 (before commission & interest)"
+                                                        footnoteAt={H('N076a') + 20}
+                                                        beats={beatsFor('N076', 'N076b')} f={f} />
                                         </StageSlot>
-
-
-
-
-                                        {/* S13 (N076c-N076l): Full 4-Step Exam Numerical with CarryOver chain */}
-                                        <StageSlot from={S('N076c')} to={S('N076g')} transition="build" f={f}>
+{/* S13a (N076c-N076d, 32.5s): Full Exam-Style Case Brief */}
+                                        <StageSlot from={S('N076c')} to={S('N076e')} transition="build" f={f}>
                                                 <CaseCard
-                                                        kicker="EXAM CASE · IMPORT BILL RETIREMENT"
-                                                        variant="spotlight"
+                                                        kicker="FULL EXAM CASE · IMPORT BILL RETIREMENT"
                                                         lines={[
-                                                                {parts: [{text: 'Importer retires ', tone: 'plain'}, {text: '$25,000', tone: 'usd'}, {text: ' import bill (no forward).', tone: 'plain'}]},
-                                                                {parts: [{text: 'Screen: Bid ', tone: 'plain'}, {text: '84.60', tone: 'buy'}, {text: ' / Ask ', tone: 'plain'}, {text: '84.64', tone: 'sell'}], at: S('N076d') + 120},
-                                                                {parts: [{text: 'Margins: TT Sell ', tone: 'sell'}, {text: '+0.15%', tone: 'inr'}, {text: ' · Bill Sell ', tone: 'sell'}, {text: '+0.20%', tone: 'inr'}], at: S('N076d') + 260},
+                                                                {parts: [{text: 'Importer retires ', tone: 'plain'}, {text: '$25,000', tone: 'usd'}, {text: ' import bill', tone: 'sell'}], at: S('N076d')},
+                                                                {parts: [{text: 'Interbank: ', tone: 'plain'}, {text: '84.60', tone: 'buy'}, {text: ' / ', tone: 'plain'}, {text: '84.64', tone: 'sell'}], at: S('N076d') + 160},
+                                                                {parts: [{text: 'Margins: ', tone: 'plain'}, {text: 'TT Selling +0.15%', tone: 'warn'}, {text: ' · ', tone: 'plain'}, {text: 'Bill Margin +0.20%', tone: 'sell'}], at: S('N076d') + 360},
                                                         ]}
-                                                        summary={f >= H('N076e') ? 'Step 1: OUT + Import Bill → Bill Selling (off Ask 84.64)' : undefined}
-                                                        summaryAt={H('N076e')}
-                                                        marks={[{at: S('N076d') + 160, target: 'row:1', kind: 'circle'}]}
-                                                        beats={beatsFor('N076c', 'N076f')}
-                                                        f={f}
-                                                />
+                                                        summary="FIND THE EXACT RUPEE TOTAL"
+                                                        summaryAt={S('N076d') + 520}
+                                                        beats={beatsFor('N076c', 'N076d')} f={f} />
                                         </StageSlot>
+{/* S13b (N076e-N076f, 19.6s): Step 1 — Counter Direction & Rung */}
+                                        <StageSlot from={S('N076e')} to={S('N076g')} transition="build" f={f}>
+                                                <CounterScene
+                                                        title="STEP 1 · DOLLARS OUT · IMPORT BILL"
+                                                        who="Importer" worldLabel="OVERSEAS SELLER"
+                                                        direction="out" amount="$25,000"
+                                                        rate={f >= H('N076e') ? 'BILL SELLING' : '?'}
+                                                        mode="notes"
+                                                        travelAt={S('N076e') + 16} flipAt={H('N076e')}
+                                                        beats={beatsFor('N076e', 'N076f')} f={f} />
+                                        </StageSlot>
+{/* S13c (N076g-N076h, 21.7s): Step 2 — TT Selling with CarryOver of 84.64 */}
                                         <StageSlot from={S('N076g')} to={S('N076i')} transition="build" f={f}>
                                                 <CalcPress
                                                         title="STEP 2 · TT SELLING (ASK + 0.15%)"
-                                                        carry={{
-                                                                value: '84.64',
-                                                                at: S('N076g'),
-                                                                dur: 26,
-                                                                fromX: 300,
-                                                                fromY: 80,
-                                                                toX: 820,
-                                                                toY: 200,
-                                                                accent: STAGE_P.sell,
-                                                        }}
+                                                        carry={{value: '84.64', at: S('N076g') + 12, dur: 28, fromX: 260, fromY: 80, toX: 820, toY: 220, accent: STAGE_P.sell,}}
                                                         steps={[
-                                                                {key: '84.64', display: '84.64', at: S('N076g') + 24, note: 'Ask'},
-                                                                {key: '×', display: '84.64', at: S('N076g') + 60},
-                                                                {key: '1.0015', display: '1.0015', at: S('N076g') + 100, note: '+0.15%'},
-                                                                {key: '=', display: '84.76696', at: H('N076g'), note: 'TT Sell'},
+                                                                {key: '84.64', display: '84.64', at: S('N076g') + 80},
+                                                                {key: '×', display: '84.64', at: S('N076g') + 160},
+                                                                {key: '1.0015', display: '1.0015', at: S('N076g') + 210},
+                                                                {key: '=', display: '84.76696', at: H('N076g')},
                                                         ]}
-                                                        marks={[{at: H('N076g') + 10, target: 'display', kind: 'circle'}]}
-                                                        beats={beatsFor('N076g', 'N076h')}
-                                                        f={f}
-                                                />
+                                                        footnote="Keep full 84.76696 on screen — do not round yet!"
+                                                        footnoteAt={S('N076h') + 45}
+                                                        beats={beatsFor('N076g', 'N076h')} f={f} />
                                         </StageSlot>
+{/* S13d (N076i-N076j, 26.6s): Step 3 — Bill Selling with VISIBLE CarryOver of 84.76696 */}
                                         <StageSlot from={S('N076i')} to={S('N076k')} transition="build" f={f}>
                                                 <CalcPress
                                                         title="STEP 3 · BILL SELLING (TT SELL + 0.20%)"
-                                                        carry={{
-                                                                value: '84.76696',
-                                                                at: S('N076i'),
-                                                                dur: 26,
-                                                                fromX: 300,
-                                                                fromY: 80,
-                                                                toX: 820,
-                                                                toY: 200,
-                                                                accent: STAGE_P.gold,
-                                                        }}
+                                                        carry={{value: '84.76696', at: S('N076i') + 12, dur: 30, fromX: 260, fromY: 80, toX: 820, toY: 220, accent: STAGE_P.sell,}}
                                                         steps={[
-                                                                {key: '84.76696', display: '84.76696', at: S('N076i') + 24, note: 'TT Sell'},
-                                                                {key: '×', display: '84.76696', at: S('N076i') + 60},
-                                                                {key: '1.002', display: '1.002', at: S('N076i') + 100, note: '+0.20%'},
-                                                                {key: '=', display: '84.9365', at: H('N076i'), note: 'Bill Sell'},
+                                                                {key: '84.76696', display: '84.76696', at: S('N076i') + 60},
+                                                                {key: '×', display: '84.76696', at: S('N076i') + 150},
+                                                                {key: '1.002', display: '1.002', at: S('N076i') + 205},
+                                                                {key: '=', display: '84.9365', at: H('N076i')},
                                                         ]}
-                                                        footnote="Trap: 84.64 x 1.002 = 84.8093 skips TT Selling!"
-                                                        footnoteAt={S('N076j')}
-                                                        marks={[{at: H('N076i') + 10, target: 'display', kind: 'box'}]}
-                                                        beats={beatsFor('N076i', 'N076j')}
-                                                        f={f}
-                                                />
+                                                        footnote="Wrong base (84.64 x 1.002 = 84.8093) is the exam trap"
+                                                        footnoteAt={S('N076j') + 75}
+                                                        marks={[{at: H('N076i') + 16, target: 'display', kind: 'circle'}]}
+                                                        beats={beatsFor('N076i', 'N076j')} f={f} />
                                         </StageSlot>
-                                        <StageSlot
-                                                from={S('N076k')}
-                                                to={S('N076m')}
-                                                transition="build"
-                                                zoom={{at: H('N076k'), until: S('N076m') - 10, scale: 1.06, originY: 50}}
-                                                f={f}
-                                        >
-                                                <BigNumber
-                                                        label="STEP 4 · $25,000 × 84.9365"
-                                                        value={f >= H('N076k') ? '₹21,23,412.50' : '25,000 × 84.9365'}
-                                                        sublabel="Total rupees payable by the importer"
-                                                        tone="gold"
-                                                        carry={{
-                                                                value: '84.9365',
-                                                                at: S('N076k'),
-                                                                dur: 26,
-                                                                fromX: 280,
-                                                                fromY: 90,
-                                                                toX: 820,
-                                                                toY: 260,
-                                                                accent: STAGE_P.gold,
-                                                        }}
-                                                        marks={[{at: H('N076k') + 12, target: 'value', kind: 'underline'}]}
-                                                        beats={beatsFor('N076k', 'N076l')}
-                                                        f={f}
-                                                />
+{/* S13e (N076k-N076l, 24.9s): Step 4 — Rupee Total with CarryOver + ONLY Zoom in A01 */}
+                                        <StageSlot from={S('N076k')} to={S('N076m')} transition="build" zoom={{at: H('N076k'), until: S('N076m') - 30, scale: 1.07, originY: 42}} f={f}>
+                                                <CalcPress
+                                                        title="STEP 4 · TOTAL PAYABLE ($25,000)"
+                                                        carry={{value: '84.9365', at: S('N076k') + 12, dur: 28, fromX: 260, fromY: 80, toX: 820, toY: 220, accent: STAGE_P.gold,}}
+                                                        steps={[
+                                                                {key: '25000', display: '25000', at: S('N076k') + 70},
+                                                                {key: '×', display: '25000', at: S('N076k') + 150},
+                                                                {key: '84.9365', display: '84.9365', at: S('N076k') + 205},
+                                                                {key: '=', display: '2123412.5', at: H('N076k')},
+                                                        ]}
+                                                        footnote="₹21,23,412.50 — every step feeds cleanly into the next"
+                                                        footnoteAt={H('N076k') + 24}
+                                                        marks={[{at: H('N076k') + 20, target: 'display', kind: 'box'}]}
+                                                        beats={beatsFor('N076k', 'N076l')} f={f} />
                                         </StageSlot>
-
-
-
-
-                                        {/* S14 (N076m-N076y): Six Past-Exam Questions (rotating variants) */}
-                                        <StageSlot from={S('N076m')} to={S('N076p')} transition="build" f={f}>
+{/* ================= PAST-EXAM ROUND (6 MIXED FORMATS — ZERO CONSECUTIVE DUPLICATES) ================= */}
+{/* S14-intro (N076m, 7.4s): Past-Exam Round Intro */}
+                                        <StageSlot from={S('N076m')} to={S('N076n')} transition="build" f={f}>
+                                                <CaseCard
+                                                        kicker="PAST-EXAM ROUND · 6 RECENT QUESTIONS"
+                                                        lines={[
+                                                                {parts: [{text: 'Six exam-style drills ', tone: 'usd'}, {text: 'on the merchant ladder', tone: 'plain'}], at: S('N076m')},
+                                                                {parts: [{text: 'Answer during each pause ', tone: 'buy'}, {text: 'before the reveal', tone: 'warn'}], at: S('N076m') + 95},
+                                                        ]}
+                                                        beats={beatsFor('N076m', 'N076m')} f={f} />
+                                        </StageSlot>
+{/* Q1 (N076n-N076o, 38.9s): FORMAT 1 — QuizCard (options timed directly to voiced words!) */}
+                                        <StageSlot from={S('N076n')} to={S('N076p')} transition="build" f={f}>
                                                 <QuizCard
-                                                        kicker="PAST EXAM Q1 · WATCH NOT"
-                                                        variant="default"
-                                                        question="Which of these statements is NOT correct?"
+                                                        kicker="PAST EXAM Q1 · WATCH THE WORD 'NOT'"
+                                                        question="Which of these is NOT correct?"
                                                         options={[
-                                                                {label: 'A', text: 'Export bill on collection → TT Buying', at: S('N076n') + 120},
-                                                                {label: 'B', text: 'Unpaid import (LC) → no side flip', at: S('N076n') + 333},
-                                                                {label: 'C', text: 'FEDAI fixes the margin banks charge', correct: true, at: S('N076n') + 526},
-                                                                {label: 'D', text: 'Booked forward beats board rate', at: S('N076n') + 623},
+                                                                {label: 'A', text: 'Collection bill → TT buying once $ reach Nostro', at: W('N076n', /^export$/i, 120)},
+                                                                {label: 'B', text: 'Unpaid LC import bill crystallised without flipping sides', at: W('N076n', /^unpaid$/i, 320)},
+                                                                {label: 'C', text: 'FEDAI fixes the margin banks must charge', correct: true, at: W('N076n', /^fedai$/i, 520)},
+                                                                {label: 'D', text: 'Booked forward beats the board rate', at: W('N076n', /^booked$/i, 640)},
                                                         ]}
-                                                        answer="C — FEDAI sets which rate applies; each bank sets its own margin"
-                                                        holdEnd={H('N076n')}
-                                                        marks={[{at: H('N076n') + 10, target: 'opt:C', kind: 'circle'}]}
-                                                        beats={beatsFor('N076m', 'N076o')}
-                                                        f={f}
-                                                />
+                                                        holdEnd={H('N076n')} answer="C — FEDAI says which rate for which deal; each bank sets its own margin"
+                                                        beats={beatsFor('N076n', 'N076o')} f={f} />
                                         </StageSlot>
+{/* Q2 (N076p-N076q, 30.7s): FORMAT 2 — ChecklistCard (3 statements timed to voiced words!) */}
                                         <StageSlot from={S('N076p')} to={S('N076r')} transition="build" f={f}>
-                                                <QuizCard
-                                                        kicker="PAST EXAM Q2 · STATEMENTS"
-                                                        variant="spotlight"
-                                                        question="1. TT sits closer to market. 2. Bill Buying is lowest. 3. Bill Sell = Ask + margin."
-                                                        answer="1 AND 2 ONLY — Statement 3 is the trap (Bill Sell builds on TT Sell)"
-                                                        holdEnd={H('N076p')}
-                                                        marks={[{at: H('N076p') + 10, target: 'answer', kind: 'tick'}]}
-                                                        beats={beatsFor('N076p', 'N076q')}
-                                                        f={f}
-                                                />
-                                        </StageSlot>
-                                        <StageSlot from={S('N076r')} to={S('N076t')} transition="build" f={f}>
-                                                <QuizCard
-                                                        kicker="PAST EXAM Q3 · CANCELLATION"
-                                                        variant="split"
-                                                        question="Exporter cancels his forward sale contract on the due date. Rate?"
-                                                        answer="TT SELLING — bank undoes its purchase by selling on TT rung"
-                                                        holdEnd={H('N076r')}
-                                                        marks={[{at: H('N076r') + 10, target: 'answer', kind: 'box'}]}
-                                                        beats={beatsFor('N076r', 'N076s')}
-                                                        f={f}
-                                                />
-                                        </StageSlot>
-                                        <StageSlot from={S('N076t')} to={S('N076v')} transition="build" f={f}>
-                                                <QuizCard
-                                                        kicker="PAST EXAM Q4 · TYPED ANSWER"
-                                                        variant="default"
-                                                        question="Interbank 84.60 / 84.64 · TT Buy margin 0.05% · $10,000 inward → ₹?"
-                                                        answer="₹8,45,577 (keys 84.60 × 0.9995 = 84.5577 × 10000)"
-                                                        holdEnd={H('N076t')}
-                                                        marks={[{at: H('N076t') + 10, target: 'answer', kind: 'underline'}]}
-                                                        beats={beatsFor('N076t', 'N076u')}
-                                                        f={f}
-                                                />
-                                        </StageSlot>
-                                        <StageSlot from={S('N076v')} to={S('N076x')} transition="build" f={f}>
-                                                <QuizCard
-                                                        kicker="PAST EXAM Q5 · EXPORT BILL"
-                                                        variant="spotlight"
-                                                        question="Bank negotiates an exporter's bill today; dollars reach Nostro later. Rate?"
-                                                        answer="BILL BUYING — bank pays rupees first and waits for dollars"
-                                                        holdEnd={H('N076v')}
-                                                        marks={[{at: H('N076v') + 10, target: 'answer', kind: 'tick'}]}
-                                                        beats={beatsFor('N076v', 'N076w')}
-                                                        f={f}
-                                                />
-                                        </StageSlot>
-                                        <StageSlot from={S('N076x')} to={S('N077')} transition="build" f={f}>
-                                                <QuizCard
-                                                        kicker="PAST EXAM Q6 · MULTIPLIER"
-                                                        variant="split"
-                                                        question="Bill Selling margin is 0.20%. What do you multiply TT Selling by?"
-                                                        answer="1.002 (1 + 0.0020)"
-                                                        holdEnd={H('N076x')}
-                                                        marks={[{at: H('N076x') + 10, target: 'answer', kind: 'circle'}]}
-                                                        beats={beatsFor('N076x', 'N076y')}
-                                                        f={f}
-                                                />
-                                        </StageSlot>
-
-
-
-
-                                        {/* S15 (N077-N080a): Closing Recall MindMap */}
-                                        <StageSlot from={S('N077')} to={S('N082')} transition="crossfade" f={f}>
-                                                <MindMap
-                                                        center="A01 · MERCHANT RATES MAP"
-                                                        branches={[
-                                                                {label: 'Bank Side', detail: 'IN = Buy Low · OUT = Sell High', tone: 'buy', revealAt: H('N077')},
-                                                                {label: 'TT vs Bill', detail: 'Same-day = TT · Wait/Docs = Bill', tone: 'blue', revealAt: H('N078')},
-                                                                {label: 'Undo Rule', detail: 'Cancel / Unpaid Export → Opp TT', tone: 'sell', revealAt: H('N079')},
-                                                                {label: 'LC Trap', detail: 'Unpaid Import → Bill Selling', tone: 'violet', revealAt: SENT['N080']?.[1] ?? S('N080') + 120},
+                                                <ChecklistCard
+                                                        title="PAST EXAM Q2 · WHICH STATEMENTS ARE CORRECT?"
+                                                        items={[
+                                                                {text: '1. TT rates sit closer to the market than bill rates', at: W('N076p', /^closer$/i, 80), checkedAt: H('N076p')},
+                                                                {text: '2. Bill buying is the lowest rate on the board', at: W('N076p', /^lowest$/i, 240), checkedAt: H('N076p') + 24},
+                                                                {text: '3. Bill selling = ask + bill margin', at: W('N076p', /^exam/i, 360)},
                                                         ]}
-                                                        beats={beatsFor('N077', 'N081')}
-                                                        f={f}
-                                                />
+                                                        beats={beatsFor('N076p', 'N076q')} f={f} />
                                         </StageSlot>
-
-
-
-
-                                        {/* S16 (N082-N083): End-Screen-Safe Closing (last 20 s) */}
+{/* Q3 (N076r-N076s, 21.0s): FORMAT 3 — LadderBuild (TT Selling rung lit AFTER hold!) */}
+                                        <StageSlot from={S('N076r')} to={S('N076t')} transition="build" f={f}>
+                                                <LadderBuild
+                                                        title="PAST EXAM Q3 · EXPORTER CANCELS FORWARD CONTRACT"
+                                                        bid="BID" ask="ASK"
+                                                        rungs={[
+                                                                {id: 'bs', label: 'Bill Selling', margin: 'Import bill', value: 'TOP', side: 'sell', at: S('N076r') + 20},
+                                                                {id: 'tts', label: 'TT Selling', margin: 'Same-day out', value: f >= H('N076r') ? 'ANSWER ✓' : 'TT RUNG', side: 'sell', at: S('N076r') + 40},
+                                                                {id: 'ttb', label: 'TT Buying', margin: 'Same-day in', value: 'TT RUNG', side: 'buy', at: S('N076r') + 60},
+                                                                {id: 'bb', label: 'Bill Buying', margin: 'Export bill', value: 'BOTTOM', side: 'buy', at: S('N076r') + 80},
+                                                        ]}
+                                                        highlightId={f >= H('N076r') ? 'tts' : undefined}
+                                                        marks={[{at: H('N076r') + 8, target: 'rung:tts', kind: 'circle'}]}
+                                                        beats={beatsFor('N076r', 'N076s')} f={f} />
+                                        </StageSlot>
+{/* Q4 (N076t-N076u, 37.2s): FORMAT 4 — CalcPress (Typed answer, ZERO spoiler before H('N076t')!) */}
+                                        <StageSlot from={S('N076t')} to={S('N076v')} transition="build" f={f}>
+                                                <CalcPress
+                                                        title="PAST EXAM Q4 · $10,000 REMITTANCE (84.60 / 84.64 · -0.05%)"
+                                                        steps={[
+                                                                {key: '84.60', display: '84.60', at: S('N076t') + 120},
+                                                                {key: '×', display: '84.60', at: H('N076t')},
+                                                                {key: '0.9995', display: '0.9995', at: H('N076t') + 45},
+                                                                {key: '=', display: '84.5577', at: H('N076t') + 115},
+                                                                {key: '×', display: '84.5577', at: H('N076t') + 150},
+								{key: '10000', display: '10000', at: H('N076t') + 170},
+								{key: '=', display: '845577', at: H('N076t') + 185},
+                                                        ]}
+                                                        footnote="₹8,45,577 — 84.60 × 0.9995 = 84.5577 × 10000 ="
+                                                        footnoteAt={H('N076t') + 195}
+                                                        marks={[{at: H('N076t') + 200, target: 'display', kind: 'box'}]}
+                                                        beats={beatsFor('N076t', 'N076u')} f={f} />
+                                        </StageSlot>
+{/* Q5 (N076v-N076w, 15.4s): FORMAT 5 — TimelineScene (Bill Buying verdict AFTER hold!) */}
+                                        <StageSlot from={S('N076v')} to={S('N076x')} transition="build" f={f}>
+                                                <TimelineScene
+                                                        title="PAST EXAM Q5 · EXPORT BILL NEGOTIATED TODAY"
+                                                        itemLabel="EXPORT BILL"
+                                                        travelFrom={S('N076v') + 20} travelTo={H('N076v')}
+                                                        stages={[
+                                                                {label: 'Today', sub: 'Bank Pays INR', tone: 'gold', at: S('N076v') + 12},
+                                                                {label: 'Weeks Later', sub: '$ Reach Nostro', tone: 'buy', at: S('N076v') + 110},
+                                                        ]}
+                                                        verdict="BILL BUYING — BANK PAYS NOW & WAITS"
+                                                        verdictAt={H('N076v')}
+                                                        beats={beatsFor('N076v', 'N076w')} f={f} />
+                                        </StageSlot>
+{/* Q6 (N076x-N076y, 16.4s): FORMAT 6 — BigNumber Multiplier (? -> 1.002 at H('N076x')!) */}
+                                        <StageSlot from={S('N076x')} to={S('N077')} transition="build" f={f}>
+                                                <BigNumber
+                                                        label="PAST EXAM Q6 · BILL SELLING MARGIN = +0.20%"
+                                                        value={f >= H('N076x') ? '× 1.002' : '× ?'}
+                                                        sublabel={f >= H('N076x') ? 'Adding 0.20% = multiplying TT Selling by 1 + 0.002' : 'What do you multiply TT Selling by?'}
+                                                        tone="gold"
+                                                        marks={[{at: H('N076x') + 10, target: 'value:× 1.002', kind: 'circle'}]}
+                                                        beats={beatsFor('N076x', 'N076y')} f={f} />
+                                        </StageSlot>
+{/* S15a (N077-N079, 46.0s -> cap at N080, 46.0s): Whole Merchant Map MindMap */}
+                                        <StageSlot from={S('N077')} to={S('N080')} transition="crossfade" f={f}>
+                                                <MindMap
+                                                        center="MERCHANT RATES MAP"
+                                                        branches={[
+                                                                {label: '1. Bank Side', detail: 'IN = Buy · OUT = Sell', tone: 'buy', revealAt: H('N077')},
+                                                                {label: '2. Timing', detail: 'Same day = TT · Wait = Bill', tone: 'blue', revealAt: H('N078')},
+                                                                {label: '3. Undo Rule', detail: 'Flip sides on TT rung', tone: 'sell', revealAt: H('N079')},
+                                                                {label: '4. Import LC', detail: 'Unpaid -> Bill Selling', tone: 'gold', revealAt: H('N079') + 60},
+                                                        ]}
+                                                        beats={beatsFor('N077', 'N079')} f={f} />
+                                        </StageSlot>
+{/* S15b (N080-N081, 28.1s): Closing Checklist + Tonight's Homework */}
+                                        <StageSlot from={S('N080')} to={S('N082')} transition="build" f={f}>
+                                                <ChecklistCard
+                                                        title="LOCK IT IN · TONIGHT'S HOMEWORK"
+                                                        items={[
+                                                                {text: 'Cancel / Unpaid export -> Flip sides on TT rung', at: S('N080'), checkedAt: S('N080') + 80},
+                                                                {text: 'Unpaid import LC -> Still a sale -> Bill Selling', at: S('N080') + 160, checkedAt: S('N080') + 240},
+                                                                {text: 'Draw the 5-rung ladder from memory top to bottom', at: S('N081'), checkedAt: S('N081') + 70},
+                                                        ]}
+                                                        beats={beatsFor('N080', 'N081')} f={f} />
+                                        </StageSlot>
+{/* S16 (N082-N083, 15.2s): End-Screen Safe Closing Card */}
                                         <StageSlot from={S('N082')} transition="crossfade" endScreenSafe f={f}>
                                                 <TitleCard
                                                         kicker="NEXT CLASS · MODULE A · CLASS 3"
-                                                        title="Following the Father's Dollars"
-                                                        subtitle="Into the Nostro, Vostro & Loro accounts"
-                                                        beats={beatsFor('N082', 'N083')}
-                                                        f={f}
-                                                />
+                                                        title="Nostro, Vostro & Loro"
+                                                        subtitle="Following the father's dollars across the sea"
+                                                        badge="CAIIB · BFM · MODULE A"
+                                                        beats={beatsFor('N082', 'N083')} f={f} />
                                         </StageSlot>
                                 </>
                         }
                 />
         );
 };
+export default A01;

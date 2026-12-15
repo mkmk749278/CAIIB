@@ -13,6 +13,7 @@ import {
         ChecklistCard,
         CompareColumns,
         CounterScene,
+        ShopWindowScene,
         DealTable,
         Dock,
         ExamStamp,
@@ -38,10 +39,14 @@ import {
 } from './kit/stage';
 
 
+
+
 const SHORT_SLOTS = 24;
 const SLOT = 90; // 3.0 s per static/layout showcase card
 const MOTION_SLOT = 180; // 6.0 s per live motion-reel showcase
 export const KITSHEET_FRAMES = SHORT_SLOTS * SLOT + 8 * MOTION_SLOT; // 3600 frames (120 s)
+
+
 
 
 type SlotMeta = {
@@ -50,6 +55,8 @@ type SlotMeta = {
         caption: string;
         pause?: string;
 };
+
+
 
 
 const SLOTS: SlotMeta[] = [
@@ -89,12 +96,18 @@ const SLOTS: SlotMeta[] = [
 ];
 
 
+
+
 const slotStartOf = (i: number) =>
         i < SHORT_SLOTS ? i * SLOT : SHORT_SLOTS * SLOT + (i - SHORT_SLOTS) * MOTION_SLOT;
 
 
+
+
 const slotDurOf = (i: number) => (i < SHORT_SLOTS ? SLOT : MOTION_SLOT);
 const slotEndOf = (i: number) => slotStartOf(i) + slotDurOf(i);
+
+
 
 
 export const KitSheet: React.FC<{layer?: LayerMode}> = ({layer = 'all'}) => {
@@ -114,6 +127,8 @@ export const KitSheet: React.FC<{layer?: LayerMode}> = ({layer = 'all'}) => {
         };
 
 
+
+
         // Cycle module accents B (teal), C (violet), D (coral) during Motion Slot 8 (idx 31)
         const activeModule: ModuleKey =
                 idx === 31
@@ -125,12 +140,16 @@ export const KitSheet: React.FC<{layer?: LayerMode}> = ({layer = 'all'}) => {
                         : 'A';
 
 
+
+
         const notes = SLOTS.map((m, i) => ({
                 from: s(i),
                 to: e(i),
                 text: m.note,
                 color: i % 2 === 0 ? STAGE_P.gold : STAGE_P.blue,
         }));
+
+
 
 
         const pauses = SLOTS.map((m, i) =>
@@ -144,6 +163,8 @@ export const KitSheet: React.FC<{layer?: LayerMode}> = ({layer = 'all'}) => {
                                 }
                         : null,
         ).filter((x): x is NonNullable<typeof x> => x !== null);
+
+
 
 
         return (
@@ -191,6 +212,8 @@ export const KitSheet: React.FC<{layer?: LayerMode}> = ({layer = 'all'}) => {
                                         </StageSlot>
 
 
+
+
                                         {/* 1: TitleCard LONG */}
                                         <StageSlot from={s(1)} to={e(1)} f={f}>
                                                 <TitleCard
@@ -202,6 +225,8 @@ export const KitSheet: React.FC<{layer?: LayerMode}> = ({layer = 'all'}) => {
                                                         f={f}
                                                 />
                                         </StageSlot>
+
+
 
 
                                         {/* 2: RateBoard SHORT */}
@@ -218,6 +243,8 @@ export const KitSheet: React.FC<{layer?: LayerMode}> = ({layer = 'all'}) => {
                                                         f={f}
                                                 />
                                         </StageSlot>
+
+
 
 
                                         {/* 3: RateBoard LONG */}
@@ -239,6 +266,8 @@ export const KitSheet: React.FC<{layer?: LayerMode}> = ({layer = 'all'}) => {
                                         </StageSlot>
 
 
+
+
                                         {/* 4: RateLadder SHORT */}
                                         <StageSlot from={s(4)} to={e(4)} f={f}>
                                                 <RateLadder
@@ -252,6 +281,8 @@ export const KitSheet: React.FC<{layer?: LayerMode}> = ({layer = 'all'}) => {
                                                         f={f}
                                                 />
                                         </StageSlot>
+
+
 
 
                                         {/* 5: RateLadder LONG (5-row ladder with 5-decimal rates) */}
@@ -271,6 +302,8 @@ export const KitSheet: React.FC<{layer?: LayerMode}> = ({layer = 'all'}) => {
                                         </StageSlot>
 
 
+
+
                                         {/* 6: FlowDiagram SHORT */}
                                         <StageSlot from={s(6)} to={e(6)} f={f}>
                                                 <FlowDiagram
@@ -283,6 +316,8 @@ export const KitSheet: React.FC<{layer?: LayerMode}> = ({layer = 'all'}) => {
                                                         f={f}
                                                 />
                                         </StageSlot>
+
+
 
 
                                         {/* 7: FlowDiagram LONG */}
@@ -302,6 +337,8 @@ export const KitSheet: React.FC<{layer?: LayerMode}> = ({layer = 'all'}) => {
                                         </StageSlot>
 
 
+
+
                                         {/* 8: DealTable SHORT */}
                                         <StageSlot from={s(8)} to={e(8)} f={f}>
                                                 <DealTable
@@ -315,6 +352,8 @@ export const KitSheet: React.FC<{layer?: LayerMode}> = ({layer = 'all'}) => {
                                                         f={f}
                                                 />
                                         </StageSlot>
+
+
 
 
                                         {/* 9: DealTable LONG (6-row deal table) */}
@@ -335,6 +374,8 @@ export const KitSheet: React.FC<{layer?: LayerMode}> = ({layer = 'all'}) => {
                                         </StageSlot>
 
 
+
+
                                         {/* 10: CalcStrip SHORT */}
                                         <StageSlot from={s(10)} to={e(10)} f={f}>
                                                 <CalcStrip
@@ -350,6 +391,8 @@ export const KitSheet: React.FC<{layer?: LayerMode}> = ({layer = 'all'}) => {
                                                         f={f}
                                                 />
                                         </StageSlot>
+
+
 
 
                                         {/* 11: CalcStrip LONG (12-digit result) */}
@@ -371,6 +414,8 @@ export const KitSheet: React.FC<{layer?: LayerMode}> = ({layer = 'all'}) => {
                                         </StageSlot>
 
 
+
+
                                         {/* 12: CaseCard SHORT */}
                                         <StageSlot from={s(12)} to={e(12)} f={f}>
                                                 <CaseCard
@@ -390,6 +435,8 @@ export const KitSheet: React.FC<{layer?: LayerMode}> = ({layer = 'all'}) => {
                                                         f={f}
                                                 />
                                         </StageSlot>
+
+
 
 
                                         {/* 13: CaseCard LONG (3-line case with INR / USD / dates) */}
@@ -431,6 +478,8 @@ export const KitSheet: React.FC<{layer?: LayerMode}> = ({layer = 'all'}) => {
                                         </StageSlot>
 
 
+
+
                                         {/* 14: CompareColumns SHORT */}
                                         <StageSlot from={s(14)} to={e(14)} f={f}>
                                                 <CompareColumns
@@ -461,6 +510,8 @@ export const KitSheet: React.FC<{layer?: LayerMode}> = ({layer = 'all'}) => {
                                                         f={f}
                                                 />
                                         </StageSlot>
+
+
 
 
                                         {/* 15: CompareColumns LONG (3 columns) */}
@@ -502,6 +553,8 @@ export const KitSheet: React.FC<{layer?: LayerMode}> = ({layer = 'all'}) => {
                                         </StageSlot>
 
 
+
+
                                         {/* 16: QuizCard SHORT (answer hidden until holdEnd = s(16) + 54) */}
                                         <StageSlot from={s(16)} to={e(16)} f={f}>
                                                 <QuizCard
@@ -513,6 +566,8 @@ export const KitSheet: React.FC<{layer?: LayerMode}> = ({layer = 'all'}) => {
                                                         f={f}
                                                 />
                                         </StageSlot>
+
+
 
 
                                         {/* 17: QuizCard LONG (4 options + holdEnd = s(17) + 54) */}
@@ -534,6 +589,8 @@ export const KitSheet: React.FC<{layer?: LayerMode}> = ({layer = 'all'}) => {
                                         </StageSlot>
 
 
+
+
                                         {/* 18: ChecklistCard SHORT */}
                                         <StageSlot from={s(18)} to={e(18)} f={f}>
                                                 <ChecklistCard
@@ -547,6 +604,8 @@ export const KitSheet: React.FC<{layer?: LayerMode}> = ({layer = 'all'}) => {
                                                         f={f}
                                                 />
                                         </StageSlot>
+
+
 
 
                                         {/* 19: ChecklistCard LONG */}
@@ -566,6 +625,8 @@ export const KitSheet: React.FC<{layer?: LayerMode}> = ({layer = 'all'}) => {
                                         </StageSlot>
 
 
+
+
                                         {/* 20: MindMap SHORT (slots hidden before revealAt) */}
                                         <StageSlot from={s(20)} to={e(20)} f={f}>
                                                 <MindMap
@@ -580,6 +641,8 @@ export const KitSheet: React.FC<{layer?: LayerMode}> = ({layer = 'all'}) => {
                                                         f={f}
                                                 />
                                         </StageSlot>
+
+
 
 
                                         {/* 21: MindMap LONG (all 4 filled) */}
@@ -598,6 +661,8 @@ export const KitSheet: React.FC<{layer?: LayerMode}> = ({layer = 'all'}) => {
                                         </StageSlot>
 
 
+
+
                                         {/* 22: BigNumber SHORT */}
                                         <StageSlot from={s(22)} to={e(22)} f={f}>
                                                 <BigNumber
@@ -609,6 +674,8 @@ export const KitSheet: React.FC<{layer?: LayerMode}> = ({layer = 'all'}) => {
                                                         f={f}
                                                 />
                                         </StageSlot>
+
+
 
 
                                         {/* 23: BigNumber LONG (12-digit rupee total) */}
@@ -624,33 +691,37 @@ export const KitSheet: React.FC<{layer?: LayerMode}> = ({layer = 'all'}) => {
                                         </StageSlot>
 
 
+
+
                                         {/* ================= MOTION REEL (8 x 6 s = 1440 f) ================= */}
 
 
-                                        {/* 24: Motion 1 — Live Teacher's Pen Marks */}
+
+
+                                        {/* 24: Motion 1 — Pen Marks (margin-cell tick, 12px-clear circle, strike only on wrong option) */}
                                         <StageSlot from={s(24)} to={e(24)} transition="build" f={f}>
                                                 <RateBoard
-                                                        title="TEACHER'S PEN LAYER · LIVE MARKS"
-                                                        subtitle="STROKE BY STROKE"
+                                                        title="TEACHER'S PEN LAYER · CLEAR OF DIGITS"
+                                                        subtitle="MARGIN TICK · 12PX CIRCLE"
                                                         rows={[
                                                                 {id: 'bs', label: 'Bill Selling', value: '85.63368', tone: 'sell', tag: 'OUT'},
                                                                 {id: 'tts', label: 'TT Selling', value: '85.50542', tone: 'sell', tag: 'OUT'},
-                                                                {id: 'mkt', label: 'Interbank Ask', value: '85.42000', tone: 'blue', tag: 'MKT'},
                                                                 {id: 'ttb', label: 'TT Buying', value: '85.35730', tone: 'buy', tag: 'IN'},
-                                                                {id: 'bb', label: 'Bill Buying', value: '85.27190', tone: 'buy', tag: 'IN'},
+                                                                {id: 'trap', label: 'Wrong: Ask + Bill Margin', value: 'TRAP', tone: 'violet'},
                                                         ]}
+                                                        highlightId="bs"
                                                         marks={[
-                                                                {at: s(24) + 14, target: 'row:bs', kind: 'circle', label: 'TOP'},
-                                                                {at: s(24) + 42, target: 'row:tts', kind: 'underline'},
-                                                                {at: s(24) + 70, target: 'row:mkt', kind: 'strike'},
-                                                                {at: s(24) + 98, target: 'row:ttb', kind: 'tick'},
-                                                                {at: s(24) + 126, target: 'row:bb', kind: 'box'},
-                                                                {at: s(24) + 150, target: 'row:bs', kind: 'bracket'},
+                                                                {at: s(24) + 16, target: 'row:bs', kind: 'circle'},
+                                                                {at: s(24) + 52, target: 'row:tts', kind: 'underline'},
+                                                                {at: s(24) + 88, target: 'row:ttb', kind: 'tick'},
+                                                                {at: s(24) + 124, target: 'row:trap', kind: 'strike'},
                                                         ]}
                                                         beats={b3(24)}
                                                         f={f}
                                                 />
                                         </StageSlot>
+
+
 
 
                                         {/* 25: Motion 2 — CounterScene */}
@@ -670,6 +741,8 @@ export const KitSheet: React.FC<{layer?: LayerMode}> = ({layer = 'all'}) => {
                                                         f={f}
                                                 />
                                         </StageSlot>
+
+
 
 
                                         {/* 26: Motion 3 — TimelineScene */}
@@ -693,6 +766,8 @@ export const KitSheet: React.FC<{layer?: LayerMode}> = ({layer = 'all'}) => {
                                         </StageSlot>
 
 
+
+
                                         {/* 27: Motion 4 — LadderBuild */}
                                         <StageSlot from={s(27)} to={e(27)} transition="build" f={f}>
                                                 <LadderBuild
@@ -710,6 +785,8 @@ export const KitSheet: React.FC<{layer?: LayerMode}> = ({layer = 'all'}) => {
                                                         f={f}
                                                 />
                                         </StageSlot>
+
+
 
 
                                         {/* 28: Motion 5 — MoneyFlow */}
@@ -734,6 +811,8 @@ export const KitSheet: React.FC<{layer?: LayerMode}> = ({layer = 'all'}) => {
                                         </StageSlot>
 
 
+
+
                                         {/* 29: Motion 6 — CalcPress */}
                                         <StageSlot from={s(29)} to={e(29)} transition="build" f={f}>
                                                 <CalcPress
@@ -751,6 +830,8 @@ export const KitSheet: React.FC<{layer?: LayerMode}> = ({layer = 'all'}) => {
                                                         f={f}
                                                 />
                                         </StageSlot>
+
+
 
 
                                         {/* 30: Motion 7 — CarryOver + build transition */}
@@ -780,6 +861,8 @@ export const KitSheet: React.FC<{layer?: LayerMode}> = ({layer = 'all'}) => {
                                                         f={f}
                                                 />
                                         </StageSlot>
+
+
 
 
                                         {/* 31: Motion 8 — Zoom + Module B / C / D Accents */}
