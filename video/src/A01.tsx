@@ -1,4 +1,4 @@
-// CAIIB BFM · Module A · Class 2 (A01): Merchant Forex Rates (r9 — final polish: S2b fit, N065 timeline, N076n/N076c sync, 0 still stretches)
+// CAIIB BFM · Module A · Class 2 (A01): Merchant Forex Rates (r12 — zero-spoiler pauses, monotonic Zone 2 notes, N031 Bill Selling split, collision-free CalcPress/CompareColumns/CounterScene)
 // Content, beats, CAP rules, PAUSES (44 holds), Pen marks, and live picture parts; layout from ./kit/stage.
 import React from 'react';
 import {Audio, staticFile, useCurrentFrame} from 'remotion';
@@ -96,7 +96,7 @@ const RAW_PAUSES: {id: string; q: string}[] = [
         {id: 'N057', q: '4. Export bill on collection: which rate?'},
         {id: 'N059', q: '5. Import bill retired (no forward): which rate?'},
         {id: 'N062', q: 'Unpaid export bill crystallised: which rate?'},
-        {id: 'N066', q: 'Dollars arrive later after crystallisation: rate?'},
+        {id: 'N066', q: 'Fresh inflow after crystallisation = TT Buying'},
         {id: 'N069', q: 'Paid under LC, importer late: does side flip?'},
         {id: 'N071', q: '1. Importer advance abroad: which rate?'},
         {id: 'N072', q: '2. Crystallised bill, $ arrive later: rate?'},
@@ -277,13 +277,16 @@ const NOTES: NoteItem[] = (() => {
                         anchors.push(s0);
                         for (let t = s0 + 90; t < s1 - 32; t += 90) anchors.push(t);
                 }
+                let lastCueIdx = -1;
                 for (let i = 0; i < anchors.length; i++) {
-                        let text = spec.cues[i % spec.cues.length];
+                        const cueIdx = anchors.length <= 1
+                                ? 0
+                                : Math.min(spec.cues.length - 1, Math.floor((i * spec.cues.length) / anchors.length));
+                        if (cueIdx === lastCueIdx) continue;
+                        lastCueIdx = cueIdx;
+                        const text = spec.cues[cueIdx];
                         let from = anchors[i];
                         if (raw.length > 0 && from - raw[raw.length - 1].from < 10) from = raw[raw.length - 1].from + 10;
-                        if (raw.length > 0 && raw[raw.length - 1].text === text && spec.cues.length > 1) {
-                                text = spec.cues[(i + 1) % spec.cues.length];
-                        }
                         raw.push({from, text, color: spec.color});
                 }
         }
@@ -412,7 +415,7 @@ export const A01: React.FC<{layer?: LayerMode}> = ({layer = 'all'}) => {
                                                                 {id: 'ttb', label: 'TT Buying', value: '85.3573', tone: 'buy', tag: 'IN', at: S('N003') + 60},
                                                                 {id: 'bb', label: 'Bill Buying', value: '85.2719', tone: 'buy', tag: 'IN', at: S('N003') + 80},
                                                         ]}
-                                                        highlightId={f >= S('N004a') ? 'bb' : f >= S('N004') ? 'tts' : undefined}
+                                                        highlightId={f >= H('N004a') ? 'bb' : undefined}
                                                         beats={beatsFor('N003', 'N004a')} f={f} />
                                         </StageSlot>
 {/* S2b (N005-N007, 21.2s): Father & Exporter vs Board */}
@@ -423,8 +426,8 @@ export const A01: React.FC<{layer?: LayerMode}> = ({layer = 'all'}) => {
                                                                 <CaseCard
                                                                         kicker="TWO CUSTOMERS"
                                                                         lines={[
-                                                                                {parts: [{text: 'Father: ', tone: 'plain'}, {text: '$18,000', tone: 'usd'}], at: S('N005')},
-                                                                                {parts: [{text: 'Exporter: ', tone: 'plain'}, {text: '$40,000', tone: 'usd'}], at: S('N005') + 40},
+                                                                                {parts: [{text: 'Exporter: ', tone: 'plain'}, {text: '$40,000 (coming IN)', tone: 'usd'}], at: S('N005')},
+                                                                                {parts: [{text: 'Father: ', tone: 'plain'}, {text: '$18,000 (higher or lower?)', tone: 'usd'}], at: S('N005') + 35},
                                                                                 {parts: [{text: 'Trap: ', tone: 'warn'}, {text: 'Buying rate?', tone: 'plain'}], at: S('N006')},
                                                                         ]}
                                                                         summary="WRONG — BANK'S PRICE!"
@@ -592,23 +595,34 @@ export const A01: React.FC<{layer?: LayerMode}> = ({layer = 'all'}) => {
                                                         marks={[{at: W('N030', /^bill/i, 263), target: 'rung:bb', kind: 'circle'}]}
                                                         beats={beatsFor('N028', 'N030')} f={f} />
                                         </StageSlot>
-{/* S6c (N031, 23.5s): Nostro Wait Timeline -> Why Bill Buying Sits Lowest */}
-                                        <StageSlot from={S('N031')} to={S('N032')} transition="build" f={f}>
+{/* S6c1 (N031 first half): Nostro Wait Timeline -> Why Bill Buying Sits Lowest */}
+                                        <StageSlot from={S('N031')} to={W('N031', /^importer|^import/i, 360)} transition="build" f={f}>
                                                 <TimelineScene
                                                         title="BILL BUYING · BANK PAYS TODAY & WAITS"
                                                         itemLabel="EXPORT BILL"
-                                                        travelFrom={S('N031') + 24} travelTo={S('N031') + 380}
+                                                        travelFrom={S('N031') + 20} travelTo={S('N031') + 260}
                                                         stages={[
                                                                 {label: 'Today', sub: 'Rupees Paid Out', tone: 'gold', at: S('N031') + 12},
-                                                                {label: 'In Transit', sub: 'Docs Abroad', tone: 'blue', at: S('N031') + 170},
-                                                                {label: 'Weeks Later', sub: '$ Reach Nostro', tone: 'buy', at: S('N031') + 340},
+                                                                {label: 'In Transit', sub: 'Docs Abroad', tone: 'blue', at: S('N031') + 110},
+                                                                {label: 'Weeks Later', sub: '$ Reach Nostro', tone: 'buy', at: S('N031') + 210},
                                                         ]}
                                                         verdict="LONGER WAIT -> BIGGER MARGIN -> LOWEST RATE"
-                                                        verdictAt={S('N031') + 430}
-                                                        marks={[
-                                                                {at: W('N031', /^interest/i, 504), target: 'stage:2', kind: 'underline'},
-                                                                {at: W('N031', /^export/i, 662), target: 'stage:0', kind: 'circle'},
+                                                        verdictAt={S('N031') + 265}
+                                                        beats={beatsFor('N031', 'N031')} f={f} />
+                                        </StageSlot>
+{/* S6c2 (N031 second half): Bill Selling -> Importer Docs & Extra Work */}
+                                        <StageSlot from={W('N031', /^importer|^import/i, 360)} to={S('N032')} transition="build" f={f}>
+                                                <TimelineScene
+                                                        title="BILL SELLING · IMPORTER BILL & DOCS"
+                                                        itemLabel="IMPORT BILL"
+                                                        travelFrom={W('N031', /^importer|^import/i, 360) + 20} travelTo={W('N031', /^importer|^import/i, 360) + 220}
+                                                        stages={[
+                                                                {label: 'Docs Arrive', sub: 'Shipping Papers', tone: 'gold', at: W('N031', /^importer|^import/i, 360) + 12},
+                                                                {label: 'Bank Checks', sub: 'Extra Work Priced', tone: 'blue', at: W('N031', /^importer|^import/i, 360) + 100},
+                                                                {label: 'Importer Pays', sub: 'Highest Rate', tone: 'sell', at: W('N031', /^importer|^import/i, 360) + 190},
                                                         ]}
+                                                        verdict="EXTRA DOC WORK -> HIGHEST RATE (INTEREST SEPARATE)"
+                                                        verdictAt={W('N031', /^interest/i, 504)}
                                                         beats={beatsFor('N031', 'N031')} f={f} />
                                         </StageSlot>
 {/* S6d (N032-N034, 42.3s): Full 5-Rung Ladder Top to Bottom */}
@@ -675,7 +689,7 @@ export const A01: React.FC<{layer?: LayerMode}> = ({layer = 'all'}) => {
                                                         steps={[
                                                                 {key: '85.40', display: '85.40', at: S('N039') + 25},
                                                                 {key: '×', display: '85.40', at: S('N039') + 180},
-                                                                {key: '0.9985', display: '0.9985', at: H('N039')},
+                                                                {key: f >= H('N039') ? '0.9985' : '?', display: f >= H('N039') ? '0.9985' : '?', at: H('N039')},
                                                                 {key: '=', display: '85.2719', at: H('N039') + 75},
                                                         ]}
                                                         footnote="Both buying rates come directly off the Bid (85.40)"
@@ -698,9 +712,9 @@ export const A01: React.FC<{layer?: LayerMode}> = ({layer = 'all'}) => {
                                         <StageSlot from={S('N042')} to={S('N043')} transition="build" f={f}>
                                                 <CalcPress
                                                         title="4. BILL SELLING · TT SELLING + 0.15%"
-                                                        carry={{value: '85.50542', at: S('N042') + 12, dur: 34, fromX: 260, fromY: 80, toX: 820, toY: 220, accent: STAGE_P.sell,}}
+                                                        carry={{value: '85.50542', at: S('N042') + 16, dur: 32, fromX: 240, fromY: 165, toX: 780, toY: 245, accent: STAGE_P.sell,}}
                                                         steps={[
-                                                                {key: '85.50542', display: '85.50542', at: S('N042') + 50},
+                                                                {key: '85.50542', display: '85.50542', at: S('N042') + 48},
                                                                 {key: '×', display: '85.50542', at: S('N042') + 130},
                                                                 {key: '1.0015', display: '1.0015', at: S('N042') + 185},
                                                                 {key: '=', display: '85.6337', at: H('N042')},
@@ -903,7 +917,6 @@ export const A01: React.FC<{layer?: LayerMode}> = ({layer = 'all'}) => {
                                                                 {heading: 'UNPAID EXPORT BILL', tone: 'buy', items: [{text: 'Bank bought $ that never came', at: S('N070') + 60}, {text: 'Flip sides to undo purchase', at: S('N070') + 190}], footer: 'TT SELLING', footerAt: S('N070') + 280},
                                                                 {heading: 'UNPAID IMPORT LC', tone: 'sell', items: [{text: 'Bank ALREADY sent $ out', at: S('N070') + 380}, {text: 'NOT an undo — still a sale!', at: S('N070') + 520}], footer: 'BILL SELLING', footerAt: S('N070') + 640},
                                                         ]}
-                                                        marks={[{at: S('N070') + 660, target: 'col:1', kind: 'box'}]}
                                                         beats={beatsFor('N070', 'N070')} f={f} />
                                         </StageSlot>
 {/* S11 (N071-N074): 3 Counter Cases */}
@@ -943,11 +956,11 @@ export const A01: React.FC<{layer?: LayerMode}> = ({layer = 'all'}) => {
 {/* S12a (N075-N075b, 40.0s): Father's $18,000 Calculation */}
                                         <StageSlot from={S('N075')} to={S('N076')} transition="build" f={f}>
                                                 <CalcPress
-                                                        title="FATHER'S WIRE · $18,000 AT TT SELLING"
+                                                        title={f >= H('N075') ? "FATHER'S WIRE · $18,000 AT TT SELLING" : "FATHER'S WIRE · $18,000 OUT"}
                                                         steps={[
                                                                 {key: '18000', display: '18000', at: H('N075') + 30},
                                                                 {key: '×', display: '18000', at: H('N075') + 110},
-                                                                {key: '85.5054', display: '85.5054', at: H('N075') + 160},
+                                                                {key: f >= H('N075') ? '85.5054' : '?', display: f >= H('N075') ? '85.5054' : '?', at: H('N075') + 160},
                                                                 {key: '=', display: '1539097.2', at: H('N075a')},
                                                         ]}
                                                         footnote="Father pays ₹15,39,097.20 (before bank charges & GST)"
@@ -957,11 +970,11 @@ export const A01: React.FC<{layer?: LayerMode}> = ({layer = 'all'}) => {
 {/* S12b (N076-N076b, 33.0s): Exporter's $40,000 Calculation */}
                                         <StageSlot from={S('N076')} to={S('N076c')} transition="build" f={f}>
                                                 <CalcPress
-                                                        title="EXPORTER'S BILL · $40,000 AT BILL BUYING"
+                                                        title={f >= H('N076') ? "EXPORTER'S BILL · $40,000 AT BILL BUYING" : "EXPORTER'S BILL · $40,000 BILL"}
                                                         steps={[
                                                                 {key: '40000', display: '40000', at: H('N076') + 20},
                                                                 {key: '×', display: '40000', at: H('N076') + 95},
-                                                                {key: '85.2719', display: '85.2719', at: H('N076') + 145},
+                                                                {key: f >= H('N076') ? '85.2719' : '?', display: f >= H('N076') ? '85.2719' : '?', at: H('N076') + 145},
                                                                 {key: '=', display: '3410876', at: H('N076a')},
                                                         ]}
                                                         footnote="Exporter receives ₹34,10,876 (before commission & interest)"
@@ -985,9 +998,9 @@ export const A01: React.FC<{layer?: LayerMode}> = ({layer = 'all'}) => {
 {/* S13b (N076e-N076f, 19.6s): Step 1 — Counter Direction & Rung */}
                                         <StageSlot from={S('N076e')} to={S('N076g')} transition="build" f={f}>
                                                 <CounterScene
-                                                        title="STEP 1 · DOLLARS OUT · IMPORT BILL"
+                                                        title={f >= W('N076f', /^examiner/i, 244) ? 'STEP 1 · IMPORT BILL (TT BUY = DECOY)' : 'STEP 1 · DOLLARS OUT · IMPORT BILL'}
                                                         who="Importer" worldLabel="OVERSEAS SELLER"
-                                                        direction="out" amount={f >= W('N076f', /^examiner/i, 244) ? 'DECOY IGNORED' : '$25,000'}
+                                                        direction="out" amount="$25,000"
                                                         rate={f >= H('N076e') ? 'BILL SELLING' : '?'}
                                                         mode="notes"
                                                         travelAt={S('N076e') + 16} flipAt={H('N076e')}
@@ -998,9 +1011,9 @@ export const A01: React.FC<{layer?: LayerMode}> = ({layer = 'all'}) => {
                                         <StageSlot from={S('N076g')} to={S('N076i')} transition="build" f={f}>
                                                 <CalcPress
                                                         title="STEP 2 · TT SELLING (ASK + 0.15%)"
-                                                        carry={{value: '84.64', at: S('N076g') + 12, dur: 28, fromX: 260, fromY: 80, toX: 820, toY: 220, accent: STAGE_P.sell,}}
+                                                        carry={{value: '84.64', at: S('N076g') + 16, dur: 28, fromX: 240, fromY: 165, toX: 780, toY: 245, accent: STAGE_P.sell,}}
                                                         steps={[
-                                                                {key: '84.64', display: '84.64', at: S('N076g') + 80},
+                                                                {key: '84.64', display: '84.64', at: S('N076g') + 44},
                                                                 {key: '×', display: '84.64', at: S('N076g') + 160},
                                                                 {key: '1.0015', display: '1.0015', at: S('N076g') + 210},
                                                                 {key: '=', display: '84.76696', at: H('N076g')},
@@ -1013,9 +1026,9 @@ export const A01: React.FC<{layer?: LayerMode}> = ({layer = 'all'}) => {
                                         <StageSlot from={S('N076i')} to={S('N076k')} transition="build" f={f}>
                                                 <CalcPress
                                                         title="STEP 3 · BILL SELLING (TT SELL + 0.20%)"
-                                                        carry={{value: '84.76696', at: S('N076i') + 12, dur: 30, fromX: 260, fromY: 80, toX: 820, toY: 220, accent: STAGE_P.sell,}}
+                                                        carry={{value: '84.76696', at: S('N076i') + 16, dur: 28, fromX: 240, fromY: 165, toX: 780, toY: 245, accent: STAGE_P.sell,}}
                                                         steps={[
-                                                                {key: '84.76696', display: '84.76696', at: S('N076i') + 32},
+                                                                {key: '84.76696', display: '84.76696', at: S('N076i') + 44},
                                                                 {key: '×', display: '84.76696', at: S('N076i') + 150},
                                                                 {key: '1.002', display: '1.002', at: S('N076i') + 205},
                                                                 {key: '=', display: '84.9365', at: H('N076i')},
@@ -1029,9 +1042,9 @@ export const A01: React.FC<{layer?: LayerMode}> = ({layer = 'all'}) => {
                                         <StageSlot from={S('N076k')} to={S('N076m')} transition="build" f={f}>
                                                 <CalcPress
                                                         title="STEP 4 · TOTAL PAYABLE ($25,000)"
-                                                        carry={{value: '84.9365', at: S('N076k') + 12, dur: 28, fromX: 260, fromY: 80, toX: 820, toY: 220, accent: STAGE_P.gold,}}
+                                                        carry={{value: '84.9365', at: S('N076k') + 16, dur: 28, fromX: 240, fromY: 165, toX: 780, toY: 245, accent: STAGE_P.gold,}}
                                                         steps={[
-                                                                {key: '25000', display: '25000', at: S('N076k') + 32},
+                                                                {key: '25000', display: '25000', at: S('N076k') + 44},
                                                                 {key: '×', display: '25000', at: S('N076k') + 150},
                                                                 {key: '84.9365', display: '84.9365', at: S('N076k') + 205},
                                                                 {key: '=', display: '2123412.5', at: H('N076k')},
@@ -1095,11 +1108,11 @@ export const A01: React.FC<{layer?: LayerMode}> = ({layer = 'all'}) => {
 {/* Q4 (N076t-N076u, 37.2s): FORMAT 4 — CalcPress (Typed answer, ZERO spoiler before H('N076t')!) */}
                                         <StageSlot from={S('N076t')} to={S('N076v')} transition="build" f={f}>
                                                 <CalcPress
-                                                        title="PAST EXAM Q4 · $10,000 REMITTANCE (84.60 / 84.64 · -0.05%)"
+                                                        title="PAST EXAM Q4 · $10,000 INWARD"
                                                         steps={[
-                                                                {key: '84.60', display: '84.60', at: S('N076t') + 120},
-                                                                {key: '×', display: '84.60', at: H('N076t')},
-                                                                {key: '0.9995', display: '0.9995', at: H('N076t') + 45},
+                                                                {key: f >= H('N076t') ? '84.60' : '?', display: f >= H('N076t') ? '84.60' : '84.60 / 84.64', at: S('N076t') + 120},
+                                                                {key: '×', display: f >= H('N076t') ? '84.60' : '84.60 / 84.64', at: H('N076t')},
+                                                                {key: f >= H('N076t') ? '0.9995' : '?', display: '0.9995', at: H('N076t') + 45},
                                                                 {key: '=', display: '84.5577', at: H('N076t') + 115},
                                                                 {key: '×', display: '84.5577', at: H('N076t') + 150},
                                                                 {key: '10000', display: '10000', at: H('N076t') + 170},
