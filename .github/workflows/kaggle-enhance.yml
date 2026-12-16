@@ -4,9 +4,9 @@ on:
   workflow_dispatch:
     inputs:
       drive_folder:
-        description: "Google Drive folder path (e.g. CAIIB/BFM/A01/voice)"
+        description: "Google Drive folder under CAIIB (e.g. BFM/A01/voice or CAIIB/BFM/A01/voice)"
         required: true
-        default: "CAIIB/BFM/A01/voice"
+        default: "BFM/A01/voice"
       input_files:
         description: "Comma-separated filenames to combine in order (matches with or without extension)"
         required: true
@@ -32,6 +32,9 @@ on:
         required: false
         default: "0.1"
 
+env:
+  GDRIVE_RCLONE_TOKEN: ${{ secrets.GDRIVE_RCLONE_TOKEN }}
+
 jobs:
   enhance:
     runs-on: ubuntu-latest
@@ -46,46 +49,14 @@ jobs:
         with:
           python-version: "3.11"
 
-      - name: Install tools (ffmpeg, rclone, kaggle)
+      - name: Install tools (ffmpeg, jq, kaggle)
         run: |
           if ! command -v ffmpeg >/dev/null || ! command -v jq >/dev/null; then
             sudo rm -f /etc/apt/sources.list.d/microsoft*.list /etc/apt/sources.list.d/microsoft*.sources
             sudo apt-get update -qq
             sudo apt-get install -y -qq ffmpeg jq
           fi
-          if ! command -v rclone >/dev/null; then
-            curl -fsSL https://rclone.org/install.sh | sudo bash
-          fi
           pip install -q kaggle
-
-      - name: Configure rclone for Google Drive
-        env:
-          RCLONE_CONF: ${{ secrets.RCLONE_CONF }}
-          GDRIVE_RCLONE_TOKEN: ${{ secrets.GDRIVE_RCLONE_TOKEN }}
-          RCLONE_CONFIG_GDRIVE_TOKEN: ${{ secrets.RCLONE_CONFIG_GDRIVE_TOKEN }}
-        run: |
-          mkdir -p ~/.config/rclone
-          if [ -n "$RCLONE_CONF" ]; then
-            printf '%s\n' "$RCLONE_CONF" > ~/.config/rclone/rclone.conf
-          elif [ -n "$GDRIVE_RCLONE_TOKEN" ]; then
-            cat > ~/.config/rclone/rclone.conf <<EOF
-          [gdrive]
-          type = drive
-          scope = drive
-          token = $GDRIVE_RCLONE_TOKEN
-          EOF
-          elif [ -n "$RCLONE_CONFIG_GDRIVE_TOKEN" ]; then
-            cat > ~/.config/rclone/rclone.conf <<EOF
-          [gdrive]
-          type = drive
-          scope = drive
-          token = $RCLONE_CONFIG_GDRIVE_TOKEN
-          EOF
-          else
-            echo "ERROR: No rclone Drive secret found (checked RCLONE_CONF, GDRIVE_RCLONE_TOKEN, RCLONE_CONFIG_GDRIVE_TOKEN)."
-            exit 1
-          fi
-          rclone lsd gdrive: >/dev/null
 
       - name: Download and combine voice parts from Drive
         env:
@@ -93,8 +64,11 @@ jobs:
           INPUT_FILES: ${{ github.event.inputs.input_files }}
           OUTPUT_PREFIX: ${{ github.event.inputs.output_prefix }}
         run: |
+          [ -n "$GDRIVE_RCLONE_TOKEN" ] || { echo "ERROR: GDRIVE_RCLONE_TOKEN secret is missing."; exit 1; }
+          DRIVE_PATH="${DRIVE_FOLDER#CAIIB/}"
           mkdir -p work/raw work/dataset
-          rclone copy "gdrive:${DRIVE_FOLDER}" work/raw --max-depth 1
+          chmod +x tools/drive/drive.sh
+          tools/drive/drive.sh pull "$DRIVE_PATH" work/raw
 
           echo "Files in Drive folder:"
           ls -lh work/raw
@@ -105,7 +79,7 @@ jobs:
             part=$(echo "$raw_part" | xargs)
             match=$(find work/raw -maxdepth 1 -type f \( -name "${part}" -o -name "${part}.*" \) | head -n 1)
             if [ -z "$match" ]; then
-              echo "ERROR: Could not find '$part' in gdrive:${DRIVE_FOLDER}"
+              echo "ERROR: Could not find '$part' in CAIIB/${DRIVE_PATH}"
               exit 1
             fi
             echo "Adding: $match"
@@ -115,7 +89,7 @@ jobs:
 
           ffmpeg -y -f concat -safe 0 -i work/concat.txt -ar 44100 -c:a pcm_s16le "work/dataset/${OUTPUT_PREFIX}_raw.wav"
           ffmpeg -y -i "work/dataset/${OUTPUT_PREFIX}_raw.wav" -c:a libmp3lame -b:a 192k "work/${OUTPUT_PREFIX}_raw.mp3"
-          rclone copy "work/${OUTPUT_PREFIX}_raw.mp3" "gdrive:${DRIVE_FOLDER}" --progress
+          tools/drive/drive.sh push "$DRIVE_PATH" "work/${OUTPUT_PREFIX}_raw.mp3"
 
       - name: Configure Kaggle credentials
         env:
@@ -248,6 +222,7 @@ jobs:
           DRIVE_FOLDER: ${{ github.event.inputs.drive_folder }}
           OUTPUT_PREFIX: ${{ github.event.inputs.output_prefix }}
         run: |
+          DRIVE_PATH="${DRIVE_FOLDER#CAIIB/}"
           KERNEL_SLUG="${KAGGLE_USERNAME}/caiib-resemble-enhance"
           for i in $(seq 1 180); do
             status=$(kaggle kernels status "$KERNEL_SLUG" 2>&1 || true)
@@ -265,7 +240,6 @@ jobs:
           kaggle kernels output "$KERNEL_SLUG" -p work/out
           ls -lh work/out
 
-          rclone copy "work/out/${OUTPUT_PREFIX}_enhanced.mp3" "gdrive:${DRIVE_FOLDER}" --progress
-          rclone copy "work/out/${OUTPUT_PREFIX}_enhanced.wav" "gdrive:${DRIVE_FOLDER}" --progress
-          echo "Uploaded enhanced files to gdrive:${DRIVE_FOLDER}"
+          tools/drive/drive.sh push "$DRIVE_PATH" "work/out/${OUTPUT_PREFIX}_enhanced.mp3" "work/out/${OUTPUT_PREFIX}_enhanced.wav"
+          echo "Uploaded enhanced files to CAIIB/${DRIVE_PATH}"
           
