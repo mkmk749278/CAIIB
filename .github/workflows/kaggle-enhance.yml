@@ -102,9 +102,28 @@ jobs:
             exit 1
           fi
           mkdir -p ~/.kaggle
-          jq -n --arg u "$KAGGLE_USERNAME" --arg k "$KAGGLE_KEY" '{"username":$u,"key":$k}' > ~/.kaggle/kaggle.json
-          chmod 600 ~/.kaggle/kaggle.json
-          kaggle datasets list --mine -v | head -3
+          if [[ "$KAGGLE_KEY" == KGAT_* ]]; then
+            # new-style API token (kaggle.com/settings/api, 2025+): the 2.x CLI reads it from KAGGLE_API_TOKEN
+            echo "Kaggle key is a new-style API token"
+            printf '%s' "$KAGGLE_KEY" > ~/.kaggle/access_token
+            chmod 600 ~/.kaggle/access_token
+            echo "KAGGLE_API_TOKEN=$KAGGLE_KEY" >> "$GITHUB_ENV"
+            export KAGGLE_API_TOKEN="$KAGGLE_KEY"
+          else
+            # legacy key from kaggle.json: the 2.x CLI asks for a new token on uploads, 1.6.17 still takes it
+            echo "Kaggle key is a legacy kaggle.json key: using kaggle 1.6.17"
+            pip install -q "kaggle==1.6.17"
+            jq -n --arg u "$KAGGLE_USERNAME" --arg k "$KAGGLE_KEY" '{"username":$u,"key":$k}' > ~/.kaggle/kaggle.json
+            chmod 600 ~/.kaggle/kaggle.json
+          fi
+          # fail here, with a clear message, if Kaggle does not accept the credentials
+          out=$(kaggle kernels list --mine --page-size 5 2>&1 || true)
+          echo "$out" | head -8
+          if echo "$out" | grep -qiE "authentication required|401|unauthori|could not find kaggle.json"; then
+            echo "ERROR: Kaggle refused the credentials. Make a new API token at kaggle.com/settings/api and put it"
+            echo "in the repository secret KAGGLE_KEY (and your Kaggle username in KAGGLE_USERNAME)."
+            exit 1
+          fi
 
       - name: Upload combined audio as Kaggle Dataset
         env:
