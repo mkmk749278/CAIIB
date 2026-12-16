@@ -1,0 +1,265 @@
+name: Kaggle Resemble Enhance
+
+on:
+  workflow_dispatch:
+    inputs:
+      drive_folder:
+        description: "Google Drive folder path (e.g. CAIIB/BFM/A01/voice)"
+        required: true
+        default: "CAIIB/BFM/A01/voice"
+      input_files:
+        description: "Comma-separated filenames to combine in order (matches with or without extension)"
+        required: true
+        default: "b1,b2"
+      output_prefix:
+        description: "Output filename prefix"
+        required: true
+        default: "a01_combined"
+      solver:
+        description: "Resemble Enhance ODE solver (midpoint, rk4, euler)"
+        required: false
+        default: "midpoint"
+      nfe:
+        description: "Number of function evaluations (32, 64, 128)"
+        required: false
+        default: "64"
+      tau:
+        description: "Prior temperature (0.0 - 1.0)"
+        required: false
+        default: "0.5"
+      lambd:
+        description: "Denoise strength (0.0 - 1.0)"
+        required: false
+        default: "0.1"
+
+jobs:
+  enhance:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install tools (ffmpeg, rclone, kaggle)
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg rclone jq
+          pip install -q kaggle
+
+      - name: Configure rclone for Google Drive
+        env:
+          RCLONE_CONF: ${{ secrets.RCLONE_CONF }}
+          GDRIVE_RCLONE_TOKEN: ${{ secrets.GDRIVE_RCLONE_TOKEN }}
+          RCLONE_CONFIG_GDRIVE_TOKEN: ${{ secrets.RCLONE_CONFIG_GDRIVE_TOKEN }}
+        run: |
+          mkdir -p ~/.config/rclone
+          if [ -n "$RCLONE_CONF" ]; then
+            printf '%s\n' "$RCLONE_CONF" > ~/.config/rclone/rclone.conf
+          elif [ -n "$GDRIVE_RCLONE_TOKEN" ]; then
+            cat > ~/.config/rclone/rclone.conf <<EOF
+          [gdrive]
+          type = drive
+          scope = drive
+          token = $GDRIVE_RCLONE_TOKEN
+          EOF
+          elif [ -n "$RCLONE_CONFIG_GDRIVE_TOKEN" ]; then
+            cat > ~/.config/rclone/rclone.conf <<EOF
+          [gdrive]
+          type = drive
+          scope = drive
+          token = $RCLONE_CONFIG_GDRIVE_TOKEN
+          EOF
+          else
+            echo "ERROR: No rclone Drive secret found (checked RCLONE_CONF, GDRIVE_RCLONE_TOKEN, RCLONE_CONFIG_GDRIVE_TOKEN)."
+            exit 1
+          fi
+          rclone lsd gdrive: >/dev/null
+
+      - name: Download and combine voice parts from Drive
+        env:
+          DRIVE_FOLDER: ${{ github.event.inputs.drive_folder }}
+          INPUT_FILES: ${{ github.event.inputs.input_files }}
+          OUTPUT_PREFIX: ${{ github.event.inputs.output_prefix }}
+        run: |
+          mkdir -p work/raw work/dataset
+          rclone copy "gdrive:${DRIVE_FOLDER}" work/raw --max-depth 1
+
+          echo "Files in Drive folder:"
+          ls -lh work/raw
+
+          > work/concat.txt
+          IFS=',' read -ra PARTS <<< "$INPUT_FILES"
+          for raw_part in "${PARTS[@]}"; do
+            part=$(echo "$raw_part" | xargs)
+            match=$(find work/raw -maxdepth 1 -type f \( -name "${part}" -o -name "${part}.*" \) | head -n 1)
+            if [ -z "$match" ]; then
+              echo "ERROR: Could not find '$part' in gdrive:${DRIVE_FOLDER}"
+              exit 1
+            fi
+            echo "Adding: $match"
+            abs_path=$(realpath "$match")
+            echo "file '${abs_path}'" >> work/concat.txt
+          done
+
+          ffmpeg -y -f concat -safe 0 -i work/concat.txt -ar 44100 -c:a pcm_s16le "work/dataset/${OUTPUT_PREFIX}_raw.wav"
+          ffmpeg -y -i "work/dataset/${OUTPUT_PREFIX}_raw.wav" -c:a libmp3lame -b:a 192k "work/${OUTPUT_PREFIX}_raw.mp3"
+          rclone copy "work/${OUTPUT_PREFIX}_raw.mp3" "gdrive:${DRIVE_FOLDER}" --progress
+
+      - name: Configure Kaggle credentials
+        env:
+          KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
+          KAGGLE_KEY: ${{ secrets.KAGGLE_KEY }}
+        run: |
+          if [ -z "$KAGGLE_USERNAME" ] || [ -z "$KAGGLE_KEY" ]; then
+            echo "ERROR: KAGGLE_USERNAME and KAGGLE_KEY secrets are required."
+            exit 1
+          fi
+          mkdir -p ~/.kaggle
+          jq -n --arg u "$KAGGLE_USERNAME" --arg k "$KAGGLE_KEY" '{"username":$u,"key":$k}' > ~/.kaggle/kaggle.json
+          chmod 600 ~/.kaggle/kaggle.json
+
+      - name: Upload combined audio as Kaggle Dataset
+        env:
+          KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
+          OUTPUT_PREFIX: ${{ github.event.inputs.output_prefix }}
+        run: |
+          DATASET_SLUG="${KAGGLE_USERNAME}/caiib-voice-enhance-input"
+          jq -n --arg title "CAIIB Voice Enhance Input" --arg id "$DATASET_SLUG" \
+            '{"title":$title,"id":$id,"licenses":[{"name":"CC0-1.0"}]}' > work/dataset/dataset-metadata.json
+
+          if kaggle datasets status "$DATASET_SLUG" >/dev/null 2>&1; then
+            kaggle datasets version -p work/dataset -m "Update ${OUTPUT_PREFIX}_raw.wav" --dir-mode zip
+          else
+            kaggle datasets create -p work/dataset --dir-mode zip
+          fi
+
+          echo "Waiting for Kaggle dataset to become ready..."
+          for i in $(seq 1 30); do
+            status=$(kaggle datasets status "$DATASET_SLUG" 2>&1 || true)
+            echo "Dataset status ($i): $status"
+            if echo "$status" | grep -qi "ready"; then
+              break
+            fi
+            sleep 10
+          done
+
+      - name: Build and push Kaggle GPU Enhance Kernel
+        env:
+          KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
+          OUTPUT_PREFIX: ${{ github.event.inputs.output_prefix }}
+          SOLVER: ${{ github.event.inputs.solver }}
+          NFE: ${{ github.event.inputs.nfe }}
+          TAU: ${{ github.event.inputs.tau }}
+          LAMBD: ${{ github.event.inputs.lambd }}
+        run: |
+          mkdir -p work/kernel
+          DATASET_SLUG="${KAGGLE_USERNAME}/caiib-voice-enhance-input"
+          KERNEL_SLUG="${KAGGLE_USERNAME}/caiib-resemble-enhance"
+
+          cat > work/kernel/enhance.py <<PYEOF
+          import os, subprocess, glob
+          subprocess.run(["pip", "install", "-q", "resemble-enhance"], check=True)
+
+          import torch
+          import torchaudio
+          from resemble_enhance.enhancer.inference import enhance
+
+          in_wav = "/kaggle/input/caiib-voice-enhance-input/${OUTPUT_PREFIX}_raw.wav"
+          os.makedirs("/kaggle/working/chunks", exist_ok=True)
+          os.makedirs("/kaggle/working/enhanced_chunks", exist_ok=True)
+
+          subprocess.run([
+              "ffmpeg", "-y", "-i", in_wav,
+              "-f", "segment", "-segment_time", "180",
+              "-c:a", "pcm_s16le", "/kaggle/working/chunks/chunk_%03d.wav"
+          ], check=True)
+
+          device = "cuda" if torch.cuda.is_available() else "cpu"
+          print("Using device:", device)
+
+          chunks = sorted(glob.glob("/kaggle/working/chunks/chunk_*.wav"))
+          concat_list = []
+          for idx, ch in enumerate(chunks):
+              print(f"Enhancing {idx+1}/{len(chunks)}: {ch}")
+              dwav, sr = torchaudio.load(ch)
+              dwav = dwav.mean(dim=0)
+              hwav, new_sr = enhance(
+                  dwav, sr, device,
+                  nfe=int("${NFE}"),
+                  solver="${SOLVER}",
+                  lambd=float("${LAMBD}"),
+                  tau=float("${TAU}")
+              )
+              out_ch = f"/kaggle/working/enhanced_chunks/enh_{idx:03d}.wav"
+              torchaudio.save(out_ch, hwav.unsqueeze(0).cpu(), new_sr)
+              concat_list.append(out_ch)
+              if device == "cuda":
+                  torch.cuda.empty_cache()
+
+          with open("/kaggle/working/enh_concat.txt", "w") as f:
+              for p in concat_list:
+                  f.write(f"file '{p}'\n")
+
+          raw_out = "/kaggle/working/${OUTPUT_PREFIX}_enhanced_raw.wav"
+          final_wav = "/kaggle/working/${OUTPUT_PREFIX}_enhanced.wav"
+          final_mp3 = "/kaggle/working/${OUTPUT_PREFIX}_enhanced.mp3"
+
+          subprocess.run(["ffmpeg", "-y", "-f", "concat", "-safe", "0", "-i", "/kaggle/working/enh_concat.txt", "-c", "copy", raw_out], check=True)
+          subprocess.run(["ffmpeg", "-y", "-i", raw_out, "-af", "loudnorm=I=-14:TP=-1.5:LRA=11", "-ar", "44100", "-c:a", "pcm_s16le", final_wav], check=True)
+          subprocess.run(["ffmpeg", "-y", "-i", final_wav, "-c:a", "libmp3lame", "-b:a", "192k", final_mp3], check=True)
+          print("Done:", final_wav, final_mp3)
+          PYEOF
+
+          jq -n \
+            --arg id "$KERNEL_SLUG" \
+            --arg title "CAIIB Resemble Enhance" \
+            --arg ds "$DATASET_SLUG" \
+            '{
+              "id": $id,
+              "title": $title,
+              "code_file": "enhance.py",
+              "language": "python",
+              "kernel_type": "script",
+              "is_private": "true",
+              "enable_gpu": "true",
+              "enable_internet": "true",
+              "dataset_sources": [$ds],
+              "competition_sources": [],
+              "kernel_sources": []
+            }' > work/kernel/kernel-metadata.json
+
+          kaggle kernels push -p work/kernel
+
+      - name: Wait for Kaggle Kernel and upload enhanced audio to Drive
+        env:
+          KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
+          DRIVE_FOLDER: ${{ github.event.inputs.drive_folder }}
+          OUTPUT_PREFIX: ${{ github.event.inputs.output_prefix }}
+        run: |
+          KERNEL_SLUG="${KAGGLE_USERNAME}/caiib-resemble-enhance"
+          for i in $(seq 1 180); do
+            status=$(kaggle kernels status "$KERNEL_SLUG" 2>&1 || true)
+            echo "Kernel status ($i): $status"
+            if echo "$status" | grep -qi "complete"; then
+              break
+            elif echo "$status" | grep -qiE "error|cancel"; then
+              echo "ERROR: Kaggle kernel failed: $status"
+              exit 1
+            fi
+            sleep 15
+          done
+
+          mkdir -p work/out
+          kaggle kernels output "$KERNEL_SLUG" -p work/out
+          ls -lh work/out
+
+          rclone copy "work/out/${OUTPUT_PREFIX}_enhanced.mp3" "gdrive:${DRIVE_FOLDER}" --progress
+          rclone copy "work/out/${OUTPUT_PREFIX}_enhanced.wav" "gdrive:${DRIVE_FOLDER}" --progress
+          echo "Uploaded enhanced files to gdrive:${DRIVE_FOLDER}"
+          
