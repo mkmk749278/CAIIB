@@ -418,7 +418,7 @@ export const A01: React.FC<{layer?: LayerMode}> = ({layer = 'all'}) => {
 {/* S2b (N005-N007, 21.2s): Father & Exporter vs Board */}
                                         <StageSlot from={S('N005')} to={S('N008')} transition="build" f={f}>
                                                 <SplitStage
-                                                        ratio="1.15fr 0.85fr"
+                                                        ratio="1.25fr 0.75fr"
                                                         left={
                                                                 <CaseCard
                                                                         kicker="TWO CUSTOMERS"
@@ -435,8 +435,8 @@ export const A01: React.FC<{layer?: LayerMode}> = ({layer = 'all'}) => {
                                                                 <RateBoard
                                                                         title="WHICH SIDE?"
                                                                         rows={[
-                                                                                {id: 'hi', label: 'Higher Rates', value: '85.50 / 85.63', tone: 'sell'},
-                                                                                {id: 'lo', label: 'Lower Rates', value: '85.27 / 85.35', tone: 'buy'},
+                                                                                {id: 'hi', label: 'Higher', value: '85.50 / 85.63', tone: 'sell'},
+                                                                                {id: 'lo', label: 'Lower', value: '85.27 / 85.35', tone: 'buy'},
                                                                         ]}
                                                                         highlightId={f >= S('N007') ? 'hi' : undefined}
                                                                         beats={beatsFor('N005', 'N007')} f={f} />
@@ -485,10 +485,10 @@ export const A01: React.FC<{layer?: LayerMode}> = ({layer = 'all'}) => {
                                                         title="EXPORTER'S BILL · DOLLARS ENTER BANK"
                                                         who="Exporter" worldLabel="FOREIGN BUYER"
                                                         direction="in" amount="$40,000"
-                                                        rate="85.2719"
+                                                        rate={f >= W('N014', /^he$/i, 181) ? '85.2719' : undefined}
                                                         mode="notes"
                                                         travelAt={S('N014') + 14} flipAt={S('N014') + 65}
-                                                        marks={[{at: S('N014') + 110, target: 'rate', kind: 'circle'}, {at: W('N014', /^lower/i, 201), target: 'rate', kind: 'underline'}]}
+                                                        marks={[{at: W('N014', /^he$/i, 181), target: 'rate', kind: 'circle'}, {at: W('N014', /^lower/i, 201), target: 'rate', kind: 'underline'}]}
                                                         beats={beatsFor('N014', 'N015')} f={f} />
                                         </StageSlot>
 {/* S4 (N016-N020): 3 Quick In/Out Checks (N017 verified: sister's medical treatment) */}
@@ -795,21 +795,34 @@ export const A01: React.FC<{layer?: LayerMode}> = ({layer = 'all'}) => {
                                                         summaryAt={S('N061') + 420}
                                                         beats={beatsFor('N061', 'N061')} f={f} />
                                         </StageSlot>
-{/* S10a (N062-N064, 33.8s): Unpaid Export Bill Timeline -> Crystallised at TT Selling */}
-                                        <StageSlot from={S('N062')} to={S('N065')} transition="build" f={f}>
+{/* S10a (N062-N063, 24.1s): Unpaid Export Bill Timeline -> Crystallised at TT Selling */}
+                                        <StageSlot from={S('N062')} to={S('N064')} transition="build" f={f}>
                                                 <TimelineScene
                                                         title="UNPAID EXPORT BILL · CRYSTALLISATION"
                                                         itemLabel="EXPORT BILL"
-                                                        travelFrom={S('N062') + 24} travelTo={S('N063') + 80}
+                                                        travelFrom={S('N062') + 24} travelTo={W('N063', /^neither/i, 124)}
                                                         stages={[
                                                                 {label: 'Day 1', sub: 'Bank Bought Bill', tone: 'buy', at: S('N062') + 20},
                                                                 {label: 'Due Date', sub: 'Buyer Unpaid', tone: 'gold', at: S('N062') + 210},
                                                                 {label: 'Overdue', sub: 'Crystallised', tone: 'sell', at: H('N062')},
                                                         ]}
                                                         verdict="UNDO PURCHASE -> FLIP SIDES -> TT SELLING"
-                                                        verdictAt={H('N062') + 110}
-                                                        marks={[{at: W('N063', /^neither/i, 124), target: 'stage:2', kind: 'box'}, {at: S('N064') + 60, target: 'stage:2', kind: 'circle'}]}
-                                                        beats={beatsFor('N062', 'N064')} f={f} />
+                                                        verdictAt={W('N063', /^neither/i, 124)}
+                                                        marks={[{at: W('N063', /^so$/i, 38), target: 'stage:1', kind: 'box'}, {at: W('N063', /^tt$/i, 149), target: 'stage:2', kind: 'circle'}]}
+                                                        beats={beatsFor('N062', 'N063')} f={f} />
+                                        </StageSlot>
+{/* S10a2 (N064, 9.7s): Why TT Selling — Undo the Purchase Step by Step */}
+                                        <StageSlot from={S('N064')} to={S('N065')} transition="build" f={f}>
+                                                <CaseCard
+                                                        kicker="WHY TT SELLING · UNDO THE PURCHASE"
+                                                        lines={[
+                                                                {parts: [{text: 'Step 1: ', tone: 'buy'}, {text: 'Bank paid rupees for dollars that never came', tone: 'plain'}], at: S('N064') + 10},
+                                                                {parts: [{text: 'Step 2: ', tone: 'warn'}, {text: 'Exporter now owes those dollars to the bank', tone: 'plain'}], at: W('N064', /^now$/i, 146)},
+                                                                {parts: [{text: 'Step 3: ', tone: 'sell'}, {text: 'Bank sells them back — no docs move', tone: 'plain'}], at: W('N064', /^in$/i, 214)},
+                                                        ]}
+                                                        summary="FLIP SIDES -> TT SELLING"
+                                                        summaryAt={W('N064', /^sells$/i, 252)}
+                                                        beats={beatsFor('N064', 'N064')} f={f} />
                                         </StageSlot>
 {/* S10b1 (N065, 18.9s): Crystallisation & Bank Policy Days Timeline */}
                                         <StageSlot from={S('N065')} to={S('N066')} transition="build" f={f}>
@@ -1124,10 +1137,10 @@ export const A01: React.FC<{layer?: LayerMode}> = ({layer = 'all'}) => {
 {/* S15a (N077-N080): Whole Merchant Map MindMap — all 4 branches visibly bloom */}
                                         <StageSlot from={S('N077')} to={S('N080a')} transition="crossfade" f={f}>
                                                 <MindMap
-                                                        center="MERCHANT RATES MAP"
+                                                        center={f >= W('N077', /^say$/i, 82) ? '4-STEP RECALL MAP' : 'MERCHANT RATES MAP'}
                                                         branches={[
-                                                                {label: '1. Bank Side', detail: 'IN = Buy · OUT = Sell', tone: 'buy', revealAt: H('N077')},
-                                                                {label: '2. Timing', detail: 'Same day = TT · Wait = Bill', tone: 'blue', revealAt: H('N078')},
+                                                                {label: '1. Bank Side', detail: f >= W('N078', /^out/i, 134) ? 'IN = Buy · OUT = Sell' : 'IN = Bank Buys', tone: 'buy', revealAt: H('N077')},
+                                                                {label: f >= W('N078', /^tt$/i, 214) ? '2. Timing: TT or Bill?' : '2. Timing', detail: 'Same day = TT · Wait = Bill', tone: 'blue', revealAt: H('N078')},
                                                                 {label: '3. Undo Rule', detail: 'Flip sides on TT rung', tone: 'sell', revealAt: H('N079')},
                                                                 {label: '4. Import LC', detail: 'Unpaid -> Bill Selling', tone: 'gold', revealAt: W('N080', /^unpaid/i, 164)},
                                                         ]}
