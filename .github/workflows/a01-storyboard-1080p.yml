@@ -33,6 +33,7 @@ jobs:
 
       - name: Install Playwright, ffmpeg & fonts
         run: |
+          sudo rm -f /etc/apt/sources.list.d/microsoft-prod.list /etc/apt/sources.list.d/microsoft-prod.sources
           command -v ffmpeg >/dev/null || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
           mkdir -p a01_storyboard/fonts
           [ -f a01_storyboard/fonts/Caveat.ttf ] || curl -fsSL "https://github.com/google/fonts/raw/main/ofl/caveat/Caveat%5Bwght%5D.ttf" -o a01_storyboard/fonts/Caveat.ttf
@@ -64,7 +65,9 @@ jobs:
       - uses: actions/checkout@v4.2.2
 
       - name: Ensure ffmpeg
-        run: command -v ffmpeg >/dev/null || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
+        run: |
+          sudo rm -f /etc/apt/sources.list.d/microsoft-prod.list /etc/apt/sources.list.d/microsoft-prod.sources
+          command -v ffmpeg >/dev/null || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
 
       - uses: actions/download-artifact@v4
         with:
