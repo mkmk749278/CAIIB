@@ -38,7 +38,7 @@ env:
 jobs:
   enhance:
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    timeout-minutes: 120
 
     steps:
       - name: Checkout repository
@@ -56,7 +56,8 @@ jobs:
             sudo apt-get update -qq
             sudo apt-get install -y -qq ffmpeg jq
           fi
-          pip install -q kaggle
+          # the kaggle CLI imports `six` but no longer declares it (run 49769079268 failed on it)
+          pip install -q kaggle six
 
       - name: Download and combine voice parts from Drive
         env:
@@ -83,12 +84,12 @@ jobs:
               exit 1
             fi
             echo "Adding: $match"
-            abs_path=$(realpath "$match")
-            echo "file '${abs_path}'" >> work/concat.txt
+            echo "file '$(realpath "$match")'" >> work/concat.txt
           done
 
-          ffmpeg -y -f concat -safe 0 -i work/concat.txt -ar 44100 -c:a pcm_s16le "work/dataset/${OUTPUT_PREFIX}_raw.wav"
-          ffmpeg -y -i "work/dataset/${OUTPUT_PREFIX}_raw.wav" -c:a libmp3lame -b:a 192k "work/${OUTPUT_PREFIX}_raw.mp3"
+          # decode every part to the same PCM format, so mp3 / wav / m4a parts join cleanly
+          ffmpeg -v error -y -f concat -safe 0 -i work/concat.txt -ac 1 -ar 44100 -c:a pcm_s16le "work/dataset/${OUTPUT_PREFIX}_raw.wav"
+          ffmpeg -v error -y -i "work/dataset/${OUTPUT_PREFIX}_raw.wav" -c:a libmp3lame -b:a 192k "work/${OUTPUT_PREFIX}_raw.mp3"
           tools/drive/drive.sh push "$DRIVE_PATH" "work/${OUTPUT_PREFIX}_raw.mp3"
 
       - name: Configure Kaggle credentials
@@ -103,6 +104,7 @@ jobs:
           mkdir -p ~/.kaggle
           jq -n --arg u "$KAGGLE_USERNAME" --arg k "$KAGGLE_KEY" '{"username":$u,"key":$k}' > ~/.kaggle/kaggle.json
           chmod 600 ~/.kaggle/kaggle.json
+          kaggle datasets list --mine -v | head -3
 
       - name: Upload combined audio as Kaggle Dataset
         env:
@@ -110,16 +112,18 @@ jobs:
           OUTPUT_PREFIX: ${{ github.event.inputs.output_prefix }}
         run: |
           DATASET_SLUG="${KAGGLE_USERNAME}/caiib-voice-enhance-input"
+          # one file per run, so the kernel enhances only this take
           jq -n --arg title "CAIIB Voice Enhance Input" --arg id "$DATASET_SLUG" \
             '{"title":$title,"id":$id,"licenses":[{"name":"CC0-1.0"}]}' > work/dataset/dataset-metadata.json
 
           if kaggle datasets status "$DATASET_SLUG" >/dev/null 2>&1; then
-            kaggle datasets version -p work/dataset -m "Update ${OUTPUT_PREFIX}_raw.wav" --dir-mode zip
+            kaggle datasets version -p work/dataset -m "Update ${OUTPUT_PREFIX}_raw.wav"
           else
-            kaggle datasets create -p work/dataset --dir-mode zip
+            kaggle datasets create -p work/dataset
           fi
 
           echo "Waiting for Kaggle dataset to become ready..."
+          sleep 60   # the status still reads the old version for a moment after an upload
           for i in $(seq 1 30); do
             status=$(kaggle datasets status "$DATASET_SLUG" 2>&1 || true)
             echo "Dataset status ($i): $status"
@@ -128,92 +132,39 @@ jobs:
             fi
             sleep 10
           done
+          sleep 30   # Kaggle needs a moment before a new dataset version can be attached to a kernel
 
       - name: Build and push Kaggle GPU Enhance Kernel
         env:
           KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
-          OUTPUT_PREFIX: ${{ github.event.inputs.output_prefix }}
           SOLVER: ${{ github.event.inputs.solver }}
           NFE: ${{ github.event.inputs.nfe }}
           TAU: ${{ github.event.inputs.tau }}
           LAMBD: ${{ github.event.inputs.lambd }}
         run: |
           mkdir -p work/kernel
-          DATASET_SLUG="${KAGGLE_USERNAME}/caiib-voice-enhance-input"
-          KERNEL_SLUG="${KAGGLE_USERNAME}/caiib-resemble-enhance"
-
-          cat > work/kernel/enhance.py <<PYEOF
-          import os, subprocess, glob
-          subprocess.run(["pip", "install", "-q", "resemble-enhance"], check=True)
-
-          import torch
-          import torchaudio
-          from resemble_enhance.enhancer.inference import enhance
-
-          in_wav = "/kaggle/input/caiib-voice-enhance-input/${OUTPUT_PREFIX}_raw.wav"
-          os.makedirs("/kaggle/working/chunks", exist_ok=True)
-          os.makedirs("/kaggle/working/enhanced_chunks", exist_ok=True)
-
-          subprocess.run([
-              "ffmpeg", "-y", "-i", in_wav,
-              "-f", "segment", "-segment_time", "180",
-              "-c:a", "pcm_s16le", "/kaggle/working/chunks/chunk_%03d.wav"
-          ], check=True)
-
-          device = "cuda" if torch.cuda.is_available() else "cpu"
-          print("Using device:", device)
-
-          chunks = sorted(glob.glob("/kaggle/working/chunks/chunk_*.wav"))
-          concat_list = []
-          for idx, ch in enumerate(chunks):
-              print(f"Enhancing {idx+1}/{len(chunks)}: {ch}")
-              dwav, sr = torchaudio.load(ch)
-              dwav = dwav.mean(dim=0)
-              hwav, new_sr = enhance(
-                  dwav, sr, device,
-                  nfe=int("${NFE}"),
-                  solver="${SOLVER}",
-                  lambd=float("${LAMBD}"),
-                  tau=float("${TAU}")
-              )
-              out_ch = f"/kaggle/working/enhanced_chunks/enh_{idx:03d}.wav"
-              torchaudio.save(out_ch, hwav.unsqueeze(0).cpu(), new_sr)
-              concat_list.append(out_ch)
-              if device == "cuda":
-                  torch.cuda.empty_cache()
-
-          with open("/kaggle/working/enh_concat.txt", "w") as f:
-              for p in concat_list:
-                  f.write(f"file '{p}'\n")
-
-          raw_out = "/kaggle/working/${OUTPUT_PREFIX}_enhanced_raw.wav"
-          final_wav = "/kaggle/working/${OUTPUT_PREFIX}_enhanced.wav"
-          final_mp3 = "/kaggle/working/${OUTPUT_PREFIX}_enhanced.mp3"
-
-          subprocess.run(["ffmpeg", "-y", "-f", "concat", "-safe", "0", "-i", "/kaggle/working/enh_concat.txt", "-c", "copy", raw_out], check=True)
-          subprocess.run(["ffmpeg", "-y", "-i", raw_out, "-af", "loudnorm=I=-14:TP=-1.5:LRA=11", "-ar", "44100", "-c:a", "pcm_s16le", final_wav], check=True)
-          subprocess.run(["ffmpeg", "-y", "-i", final_wav, "-c:a", "libmp3lame", "-b:a", "192k", final_mp3], check=True)
-          print("Done:", final_wav, final_mp3)
+          # The job is the one tools/voice/kaggle_enhance.py uses (proven 2026-11/12): resemble-enhance in its own
+          # Python 3.11 venv (it pins torch 2.1.1), weights over the Hugging Face API (no git lfs on Kaggle), and
+          # inputs found under any Kaggle mount layout. Output: /kaggle/working/enh/<dataset>/<file>.wav (44.1 kHz).
+          python3 - <<'PYEOF'
+          import json, os, sys
+          sys.path.insert(0, "tools/voice")
+          from kaggle_enhance import JOB
+          e = os.environ
+          args = f"--solver {e.get('SOLVER') or 'midpoint'} --nfe {e.get('NFE') or '64'} " \
+                 f"--tau {e.get('TAU') or '0.5'} --lambd {e.get('LAMBD') or '0.1'}"
+          print("resemble-enhance", args)
+          open("work/kernel/enhance.py", "w").write(JOB.replace("__ARGS__", args))
+          user = e["KAGGLE_USERNAME"]
+          json.dump({"id": f"{user}/caiib-resemble-enhance", "title": "caiib-resemble-enhance",
+                     "code_file": "enhance.py", "language": "python", "kernel_type": "script",
+                     "is_private": True, "enable_gpu": True, "enable_tpu": False, "enable_internet": True,
+                     "machine_shape": "NvidiaTeslaT4",
+                     "dataset_sources": [f"{user}/caiib-voice-enhance-input"],
+                     "kernel_sources": [], "competition_sources": [], "model_sources": []},
+                    open("work/kernel/kernel-metadata.json", "w"), indent=1)
           PYEOF
-
-          jq -n \
-            --arg id "$KERNEL_SLUG" \
-            --arg title "CAIIB Resemble Enhance" \
-            --arg ds "$DATASET_SLUG" \
-            '{
-              "id": $id,
-              "title": $title,
-              "code_file": "enhance.py",
-              "language": "python",
-              "kernel_type": "script",
-              "is_private": "true",
-              "enable_gpu": "true",
-              "enable_internet": "true",
-              "dataset_sources": [$ds],
-              "competition_sources": [],
-              "kernel_sources": []
-            }' > work/kernel/kernel-metadata.json
-
+          cat work/kernel/kernel-metadata.json
           kaggle kernels push -p work/kernel
 
       - name: Wait for Kaggle Kernel and upload enhanced audio to Drive
@@ -224,22 +175,37 @@ jobs:
         run: |
           DRIVE_PATH="${DRIVE_FOLDER#CAIIB/}"
           KERNEL_SLUG="${KAGGLE_USERNAME}/caiib-resemble-enhance"
-          for i in $(seq 1 180); do
+          # Right after a push the status can still show the previous run's "complete": only trust "complete" once
+          # this run was seen queued / running, or after 5 minutes.
+          seen=0; done=0
+          for i in $(seq 1 300); do
             status=$(kaggle kernels status "$KERNEL_SLUG" 2>&1 || true)
             echo "Kernel status ($i): $status"
-            if echo "$status" | grep -qi "complete"; then
-              break
+            if echo "$status" | grep -qiE "queued|running"; then
+              seen=1
+            elif echo "$status" | grep -qi "complete"; then
+              if [ $seen = 1 ] || [ $i -gt 20 ]; then done=1; break; fi
             elif echo "$status" | grep -qiE "error|cancel"; then
+              kaggle kernels output "$KERNEL_SLUG" -p work/out >/dev/null 2>&1 || true
+              tail -c 6000 work/out/*.log 2>/dev/null || true
               echo "ERROR: Kaggle kernel failed: $status"
               exit 1
             fi
             sleep 15
           done
+          [ $done = 1 ] || { echo "ERROR: Kaggle kernel did not finish in time"; exit 1; }
 
           mkdir -p work/out
           kaggle kernels output "$KERNEL_SLUG" -p work/out
-          ls -lh work/out
+          find work/out -type f | head -50
+          enh=$(find work/out -path "*enh*" -name "${OUTPUT_PREFIX}_raw.wav" | head -n 1)
+          if [ -z "$enh" ]; then
+            tail -c 6000 work/out/*.log 2>/dev/null || true
+            echo "ERROR: no enhanced ${OUTPUT_PREFIX}_raw.wav in the kernel output"
+            exit 1
+          fi
 
-          tools/drive/drive.sh push "$DRIVE_PATH" "work/out/${OUTPUT_PREFIX}_enhanced.mp3" "work/out/${OUTPUT_PREFIX}_enhanced.wav"
+          ffmpeg -v error -y -i "$enh" -af "loudnorm=I=-14:TP=-1.5:LRA=11" -ar 44100 -c:a pcm_s16le "work/${OUTPUT_PREFIX}_enhanced.wav"
+          ffmpeg -v error -y -i "work/${OUTPUT_PREFIX}_enhanced.wav" -c:a libmp3lame -b:a 192k "work/${OUTPUT_PREFIX}_enhanced.mp3"
+          tools/drive/drive.sh push "$DRIVE_PATH" "work/${OUTPUT_PREFIX}_enhanced.mp3" "work/${OUTPUT_PREFIX}_enhanced.wav"
           echo "Uploaded enhanced files to CAIIB/${DRIVE_PATH}"
-          
