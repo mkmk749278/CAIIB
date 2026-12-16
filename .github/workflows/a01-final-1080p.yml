@@ -1,0 +1,185 @@
+# A01 1080p master from the enhanced take (kaggle-enhance.yml output a01_combined_enhanced.wav): rebuild the voice
+# with the 44 holds of video/src/a01_lines.json, mix the bed, export captions, render. Written by Gemini 2026-12-16;
+# checked by Claude: the enhanced take is exactly the timeline's speech (1,257.6 s), sync within 10 ms of the raw mix.
+name: a01-final-1080p
+on:
+  workflow_dispatch:
+    inputs:
+      runners:
+        description: "Parallel video runners (6 default, max 18)"
+        default: "6"
+      output_name:
+        description: "Output MP4 filename in BFM/A01/renders/"
+        default: "r16_1080p.mp4"
+
+permissions:
+  contents: read
+
+jobs:
+  prep-audio-and-srt:
+    runs-on: ubuntu-24.04
+    env:
+      GDRIVE_RCLONE_TOKEN: ${{ secrets.GDRIVE_RCLONE_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4.2.2
+
+      - name: Ensure ffmpeg
+        run: command -v ffmpeg >/dev/null || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
+
+      - name: Pull enhanced voice and music bed from Drive
+        run: |
+          mkdir -p work/voice work/bed work/out
+          GDRIVE_INCLUDE='a01_combined_enhanced.wav' tools/drive/drive.sh pull "BFM/A01/voice" work/voice
+          # the shared Music-Library folder; drive.sh refuses an empty path, so its root is "/"
+          GDRIVE_CAIIB_FOLDER_ID='1vVVLYt9fWexJCzaLImr-bQyU7F8ei8En' GDRIVE_INCLUDE='/bp08_flow.wav' tools/drive/drive.sh pull "/" work/bed
+          ls -la work/voice work/bed
+
+      - name: Rebuild synced voice.wav with 44 holds and generate a01.en.srt
+        run: |
+          ffmpeg -y -v error -i work/voice/a01_combined_enhanced.wav -ar 48000 -ac 1 -c:a pcm_s16le work/voice_48k.wav
+          python3 - << 'EOF'
+          import json, re, wave
+
+          with open('video/src/a01_lines.json', encoding='utf-8') as f:
+              tl = json.load(f)
+
+          fps = tl['fps']
+          total_frames = tl['durationInFrames']
+          lead_frames = tl['lines'][0]['start']
+          gaps = sorted(tl['gaps'], key=lambda g: g['start'])
+
+          SR = 48000
+          spf = SR // fps  # 1600 samples per frame at 48kHz / 30fps
+
+          with wave.open('work/voice_48k.wav', 'rb') as w:
+              assert w.getframerate() == SR and w.getnchannels() == 1 and w.getsampwidth() == 2
+              raw = w.readframes(w.getnframes())
+
+          total_in_samples = len(raw) // 2
+          chunks = [b'\x00\x00' * (lead_frames * spf)]
+          in_frame = 0
+          out_frame = lead_frames
+
+          for g in gaps:
+              speech_frames = g['start'] - out_frame
+              if speech_frames > 0:
+                  s0 = in_frame * spf * 2
+                  s1 = min(total_in_samples, (in_frame + speech_frames) * spf) * 2
+                  chunks.append(raw[s0:s1])
+                  in_frame += speech_frames
+                  out_frame += speech_frames
+              chunks.append(b'\x00\x00' * (g['dur'] * spf))
+              out_frame += g['dur']
+
+          # Remaining speech after last gap
+          s0 = in_frame * spf * 2
+          if s0 < len(raw):
+              chunks.append(raw[s0:])
+
+          pcm = b''.join(chunks)
+          target_bytes = total_frames * spf * 2
+          if len(pcm) < target_bytes:
+              pcm += b'\x00' * (target_bytes - len(pcm))
+          else:
+              pcm = pcm[:target_bytes]
+
+          with wave.open('work/out/voice.wav', 'wb') as out:
+              out.setnchannels(1)
+              out.setsampwidth(2)
+              out.setframerate(SR)
+              out.writeframes(pcm)
+
+          print(f'Wrote work/out/voice.wav ({len(pcm)//2/SR:.2f}s, target {total_frames/fps:.2f}s)')
+
+          # Export a01.en.srt using CAP rules from A01.tsx
+          cap_rules = [
+              (r'Twenty-one lakh, twenty-three thousand, four hundred twelve rupees and fifty paise', '₹21,23,412.50'),
+              (r'Fifteen lakh, thirty-nine thousand, ninety-seven rupees, twenty paise', '₹15,39,097.20'),
+              (r'Thirty-four lakh, ten thousand, eight hundred seventy-six rupees', '₹34,10,876'),
+              (r'Eight lakh, forty-five thousand, five hundred seventy-seven rupees', '₹8,45,577'),
+              (r'thirty-first of December twenty twenty-six', '31 December 2026'),
+              (r'thirty-first of December', '31 December'),
+              (r'twenty Aug twenty twenty-six', '20 Aug 2026'),
+              (r'June twenty twenty-three', 'June 2023'),
+              (r'June twenty twenty-six', 'June 2026'),
+              (r'twenty-five thousand U-?S dollars', '$25,000'),
+              (r'two thousand five hundred dollars', '$2,500'),
+              (r'twenty-five thousand dollars', '$25,000'),
+              (r'eighteen thousand dollars?', '$18,000'),
+              (r'forty thousand dollars?', '$40,000'),
+              (r'five thousand dollars', '$5,000'),
+              (r'ten thousand dollars', '$10,000'),
+              (r'two five zero zero zero', '25,000'),
+              (r'eighteen thousand', '18,000'),
+              (r'ten thousand', '10,000'),
+              (r'eighty-five point five zero five four two', '85.50542'),
+              (r'eighty-four point seven six six nine six', '84.76696'),
+              (r'eighty-five point five zero five four', '85.5054'),
+              (r'eighty-five point three five seven three', '85.3573'),
+              (r'eighty-five point two seven one nine', '85.2719'),
+              (r'eighty-five point six three three seven', '85.6337'),
+              (r'eighty-five point five four eight one', '85.5481'),
+              (r'eighty-four point nine three six five', '84.9365'),
+              (r'eighty-four point eight zero nine three', '84.8093'),
+              (r'eighty-four point five five seven seven', '84.5577'),
+              (r'eighty-five point four two', '85.42'),
+              (r'eighty-five point four zero', '85.40'),
+              (r'eighty-four point six zero', '84.60'),
+              (r'eighty-four point six four', '84.64'),
+              (r'eighty-five forty-two', '85.42'),
+              (r'eighty-five forty', '85.40'),
+              (r'eighty-five thirty', '85.30'),
+              (r'one point zero zero one five', '1.0015'),
+              (r'one point zero zero one', '1.001'),
+              (r'one point zero zero two', '1.002'),
+              (r'point nine nine nine five', '0.9995'),
+              (r'point nine nine eight five', '0.9985'),
+              (r'point zero five per ?cent', '0.05%'),
+              (r'point one five per ?cent', '0.15%'),
+              (r'point two zero per ?cent', '0.20%'),
+              (r'point one per ?cent', '0.1%'),
+              (r'\bT-T\b', 'TT'),
+              (r'\bU-S\b', 'US'),
+          ]
+
+          def fmt_ts(frame):
+              ms = round(frame * 1000 / fps)
+              h, ms = divmod(ms, 3600000)
+              m, ms = divmod(ms, 60000)
+              s, ms = divmod(ms, 1000)
+              return f'{h:02d}:{m:02d}:{s:02d},{ms:03d}'
+
+          srt = []
+          for idx, ln in enumerate(tl['lines'], 1):
+              txt = ln['text']
+              for pat, rep in cap_rules:
+                  txt = re.sub(pat, rep, txt, flags=re.I if pat not in (r'\bT-T\b', r'\bU-S\b') else 0)
+              txt = re.sub(r'\s+', ' ', txt).strip()
+              srt.append(f"{idx}\n{fmt_ts(ln['start'])} --> {fmt_ts(ln['start'] + ln['dur'])}\n{txt}\n")
+
+          with open('work/out/a01.en.srt', 'w', encoding='utf-8') as f:
+              f.write('\n'.join(srt))
+          print(f'Wrote work/out/a01.en.srt ({len(srt)} cues)')
+          EOF
+
+      - name: Mix music bed into mix.flac
+        run: python3 tools/video/mix_bed.py work/out/voice.wav work/bed/bp08_flow.wav work/out/mix.flac
+
+      - name: Push updated mix.flac and a01.en.srt to Drive
+        run: |
+          # keep the raw-take mix once (outside flow/, so render runners do not download it)
+          tools/drive/drive.sh rclone copyto --ignore-existing gd:BFM/A01/flow/mix.flac gd:BFM/A01/flow_raw/mix.flac
+          tools/drive/drive.sh push "BFM/A01/flow" work/out/mix.flac work/out/a01.en.srt
+
+  render-1080p:
+    needs: prep-audio-and-srt
+    uses: ./.github/workflows/render.yml
+    secrets: inherit
+    with:
+      comp: "A01"
+      video: "A01"
+      lines: "BFM/A01/flow"
+      audio_dir: "audio/a01"
+      scale: "1"
+      runners: ${{ inputs.runners }}
+      name: ${{ inputs.output_name }}
