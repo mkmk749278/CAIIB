@@ -1,0 +1,190 @@
+@font-face {
+  font-family: 'Caveat';
+  src: url('fonts/Caveat.ttf') format('truetype');
+  font-weight: 400 700;
+  font-style: normal;
+}
+@font-face {
+  font-family: 'DMSans';
+  src: url('fonts/DMSans.ttf') format('truetype');
+  font-weight: 400 700;
+  font-style: normal;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+html, body {
+  width: 1280px;
+  height: 720px;
+  overflow: hidden;
+  background: #12171C;
+  color: #F5F0E6;
+  font-family: 'DMSans', system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+#stage {
+  position: relative;
+  width: 1280px;
+  height: 720px;
+  overflow: hidden;
+  background:
+    radial-gradient(ellipse 900px 540px at 50% 42%, rgba(36, 48, 59, 0.72) 0%, rgba(18, 23, 28, 0.96) 72%, #0E1318 100%);
+}
+
+/* Faint 2.5% classroom grid whisper */
+#grid-overlay {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background-image:
+    linear-gradient(to right, rgba(245, 240, 230, 0.025) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(245, 240, 230, 0.025) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+/* Warm radial lamp glow */
+#lamp-glow {
+  position: absolute;
+  left: 50%;
+  top: 44%;
+  width: 780px;
+  height: 460px;
+  transform: translate(-50%, -50%);
+  background: radial-gradient(ellipse at center, rgba(232, 176, 92, 0.055) 0%, transparent 68%);
+  pointer-events: none;
+}
+
+/* Top uppercase signpost */
+#signpost {
+  position: absolute;
+  top: 28px;
+  left: 0;
+  right: 0;
+  text-align: center;
+  font-family: 'DMSans', sans-serif;
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: #8D99A6;
+  pointer-events: none;
+}
+
+/* Main dynamic canvas layer */
+#scene {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+/* Typography helpers */
+.hand {
+  font-family: 'Caveat', cursive;
+  line-height: 1.15;
+}
+.sans {
+  font-family: 'DMSans', sans-serif;
+}
+.ivory { color: #F5F0E6; }
+.amber { color: #E8B05C; }
+.sage  { color: #62C79B; }
+.coral { color: #E67A68; }
+.slate { color: #8D99A6; }
+
+/* Bottom caption pill (clean, low-glare, centered above whisper bar) */
+#caption-wrap {
+  position: absolute;
+  bottom: 44px;
+  left: 50%;
+  transform: translateX(-50%);
+  max-width: 920px;
+  text-align: center;
+  pointer-events: none;
+  z-index: 20;
+}
+#caption-pill {
+  display: inline-block;
+  padding: 6px 18px;
+  border-radius: 8px;
+  background: rgba(12, 16, 21, 0.78);
+  border: 1px solid rgba(245, 240, 230, 0.08);
+  color: #F5F0E6;
+  font-family: 'DMSans', sans-serif;
+  font-size: 20px;
+  font-weight: 500;
+  line-height: 1.35;
+  letter-spacing: 0.01em;
+}
+
+/* Quiet chapter whisper & progress bar at bottom */
+#whisper-wrap {
+  position: absolute;
+  bottom: 14px;
+  left: 40px;
+  right: 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  pointer-events: none;
+  z-index: 15;
+}
+#whisper-labels {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  font-family: 'DMSans', sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.13em;
+  text-transform: uppercase;
+}
+#whisper-cur { color: #D7C29E; }
+#whisper-next { color: rgba(141, 153, 166, 0.45); }
+#progress-track {
+  width: 100%;
+  height: 2px;
+  background: rgba(245, 240, 230, 0.08);
+  border-radius: 2px;
+  overflow: hidden;
+}
+#progress-fill {
+  height: 100%;
+  width: 0%;
+  background: linear-gradient(90deg, rgba(232, 176, 92, 0.55), rgba(232, 176, 92, 0.85));
+}
+
+/* Ladder styling (zero heavy boxes, crisp minimal rails + rungs) */
+.ladder-wrap {
+  position: absolute;
+  width: 340px;
+}
+.ladder-rung {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 18px;
+  margin: 10px 0;
+  border-radius: 10px;
+  border: 1px solid rgba(245, 240, 230, 0.14);
+  background: rgba(18, 23, 28, 0.55);
+  transition: none;
+}
+.ladder-rung.active-sage {
+  border-color: #62C79B;
+  background: rgba(98, 199, 155, 0.11);
+  box-shadow: 0 0 22px rgba(98, 199, 155, 0.16);
+}
+.ladder-rung.active-coral {
+  border-color: #E67A68;
+  background: rgba(230, 122, 104, 0.11);
+  box-shadow: 0 0 22px rgba(230, 122, 104, 0.16);
+}
+.ladder-rung.active-amber {
+  border-color: #E8B05C;
+  background: rgba(232, 176, 92, 0.11);
+  box-shadow: 0 0 22px rgba(232, 176, 92, 0.16);
+}
+.ladder-rung.dim {
+  opacity: 0.38;
+}

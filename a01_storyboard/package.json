@@ -1,0 +1,6 @@
+{
+  "name": "a01_storyboard",
+  "version": "1.0.0",
+  "description": "CAIIB BFM A01 Story-to-Chalkboard 1080p renderer",
+  "main": "render_chapter.js"
+}
