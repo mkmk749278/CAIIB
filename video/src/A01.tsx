@@ -426,8 +426,8 @@ export const A01: React.FC<{layer?: LayerMode}> = ({layer = 'all'}) => {
                                                                 <CaseCard
                                                                         kicker="TWO CUSTOMERS"
                                                                         lines={[
-                                                                                {parts: [{text: 'Exporter: ', tone: 'plain'}, {text: '$40,000 (coming IN)', tone: 'usd'}], at: S('N005')},
-                                                                                {parts: [{text: 'Father: ', tone: 'plain'}, {text: '$18,000 (higher or lower?)', tone: 'usd'}], at: S('N005') + 35},
+                                                                                {parts: [{text: 'Exporter: ', tone: 'plain'}, {text: '$40,000 (IN)', tone: 'usd'}], at: S('N005')},
+                                                                                {parts: [{text: 'Father: ', tone: 'plain'}, {text: '$18,000', tone: 'usd'}], at: S('N005') + 35},
                                                                                 {parts: [{text: 'Trap: ', tone: 'warn'}, {text: 'Buying rate?', tone: 'plain'}], at: S('N006')},
                                                                         ]}
                                                                         summary="WRONG — BANK'S PRICE!"
