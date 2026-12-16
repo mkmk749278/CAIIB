@@ -1,0 +1,93 @@
+name: a01-storyboard-1080p
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'a01_storyboard/**'
+      - '.github/workflows/a01-storyboard-1080p.yml'
+  workflow_dispatch:
+    inputs:
+      fps:
+        description: "Frame rate (30 default)"
+        default: "30"
+      output_name:
+        description: "Output MP4 filename in BFM/A01/renders/"
+        default: "A01_storyboard_1080p.mp4"
+
+permissions:
+  contents: read
+
+jobs:
+  render-chapters:
+    runs-on: ubuntu-24.04
+    strategy:
+      fail-fast: false
+      matrix:
+        chapter: [1, 2, 3, 4, 5, 6, 7, 8, 9]
+    steps:
+      - uses: actions/checkout@v4.2.2
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Install Playwright, ffmpeg & fonts
+        run: |
+          command -v ffmpeg >/dev/null || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
+          mkdir -p a01_storyboard/fonts
+          [ -f a01_storyboard/fonts/Caveat.ttf ] || curl -fsSL "https://github.com/google/fonts/raw/main/ofl/caveat/Caveat%5Bwght%5D.ttf" -o a01_storyboard/fonts/Caveat.ttf
+          [ -f a01_storyboard/fonts/DMSans.ttf ] || curl -fsSL "https://github.com/google/fonts/raw/main/ofl/dmsans/DMSans%5Bopsz%2Cwght%5D.ttf" -o a01_storyboard/fonts/DMSans.ttf
+          cd a01_storyboard
+          npm install --no-save playwright
+          npx playwright install chromium --with-deps
+
+      - name: Render Chapter ${{ matrix.chapter }} at 1080p (deviceScaleFactor 1.5)
+        run: |
+          mkdir -p out_1080p
+          node a01_storyboard/render_chapter.js \
+            --chapter ${{ matrix.chapter }} \
+            --fps "${{ inputs.fps || '30' }}" \
+            --scale 1.5 \
+            --out out_1080p/ch${{ matrix.chapter }}.mp4
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ch${{ matrix.chapter }}
+          path: out_1080p/ch${{ matrix.chapter }}.mp4
+
+  stitch-and-upload:
+    needs: render-chapters
+    runs-on: ubuntu-24.04
+    env:
+      GDRIVE_RCLONE_TOKEN: ${{ secrets.GDRIVE_RCLONE_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4.2.2
+
+      - name: Ensure ffmpeg
+        run: command -v ffmpeg >/dev/null || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
+
+      - uses: actions/download-artifact@v4
+        with:
+          path: parts
+
+      - name: Pull mix.flac from Drive
+        run: |
+          mkdir -p work/flow work/out
+          GDRIVE_INCLUDE='mix.flac' tools/drive/drive.sh pull "BFM/A01/flow" work/flow
+
+      - name: Concatenate 1080p chapters and mux enhanced audio
+        run: |
+          OUT_NAME="${{ inputs.output_name || 'A01_storyboard_1080p.mp4' }}"
+          > concat.txt
+          for i in 1 2 3 4 5 6 7 8 9; do
+            echo "file '$PWD/parts/ch${i}/ch${i}.mp4'" >> concat.txt
+          done
+          ffmpeg -y -f concat -safe 0 -i concat.txt -i work/flow/mix.flac \
+            -map 0:v:0 -map 1:a:0 -c:v copy -c:a aac -b:a 192k -movflags +faststart \
+            -shortest "work/out/${OUT_NAME}"
+          ls -lh "work/out/${OUT_NAME}"
+
+      - name: Upload 1080p master to Google Drive
+        run: |
+          OUT_NAME="${{ inputs.output_name || 'A01_storyboard_1080p.mp4' }}"
+          tools/drive/drive.sh push "BFM/A01/renders" "work/out/${OUT_NAME}"
