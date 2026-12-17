@@ -105,6 +105,33 @@ found A01 calling the importer's contract a sale contract and the exporter's con
 lakh and crore. Calculator steps key by key on the IIBF basic calculator (+ − × ÷ % √, 12 digits): convert a
 percentage to a multiplier (× 1.001, × 0.9995) rather than relying on the % key. At most three numbers in one line.
 
+## 3b. What a real lecturer does that a script does not (owner, 17 Dec 2026: "real teacher class feel, not scripted or documentary")
+
+A documentary narrates at the student. A lecturer builds the idea **with** the student, on the board, in real time. Do
+these in every lesson, in this lesson's own words:
+
+- **Repeats the key word on purpose.** The one word the idea hangs on comes back three or four times in a few lines
+  ("In. The dollars come in. In means the bank buys. So, in... buys."). Repetition that a script editor would cut is how
+  a class remembers. Repeat the key word, not whole sentences.
+- **Talks to the board.** Writes as it speaks and points back: "Let me write that here... TT selling, top side." "Look
+  at what we have on the board now." "This arrow, from the Nostro to the counter, that's the whole story." The screen
+  draws what the voice says (our cues do that), so the voice may refer to it.
+- **Connects the dots out loud.** Every new point is tied to one already on the board: "Remember the ladder? This
+  deal sits on that rung, and here's why." "So this... connects to that." Never a new point that floats alone.
+- **Builds step by step, then sums up.** Small step, check, next step; then "So what have we got so far?" and the
+  board read back in two or three short lines.
+- **Thinks aloud.** "Now, which rate would I use here? Let me think... the bank pays first. So, bill buying." The
+  student hears the reasoning, not only the answer.
+- **Slows down and stresses where it matters.** "Listen carefully to this one." "This is the line people get wrong."
+  Said at most once or twice a lesson, so it still means something.
+- **Short spoken sentences, half-sentences allowed.** "Fine. Next one." "Right, so." Real speech, not written prose.
+  But no filler on every line (um, you know, basically).
+- **Asks, waits, reacts** (section 3), and uses the class: "Some of you wrote the higher rate. Look again."
+- **Comes back at the end** to the opening moment or question and closes it.
+
+The test: read a passage aloud. If it sounds like a news reader or a documentary voice-over, rewrite it as you would
+say it standing at a board in front of thirty officers.
+
 ## 4. Banned in spoken lines
 
 - ALL-CAPS ordinary words (ALWAYS, NEVER, ONLY, BUYING). Capitals only for real short forms.
