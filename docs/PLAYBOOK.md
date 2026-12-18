@@ -553,6 +553,16 @@ never FAIL.
   re-enhancing at `--tau 0.1`, `0.3` and with more steps: only `--tau 0.0 --lambd 0.0` (or `--denoise_only`) kept them.
   Short clips mislead the checker ("cash or ready" sounds like "already" even in the raw take when cut to 4 s): check
   repairs in 8 s of context with large-v3. Owner's ear on the whole repaired take is still the last check.
+- **A batch of 24 takes (00, A00–A07), 2026-12-18.** Checking 3.4 h twice on the session CPU would take hours, so the
+  transcripts run on a Kaggle T4 (`kaggle_words.py`, `kaggle_clips.py`). Lessons: (1) a full-take transcript drops
+  whole sentences and re-spells numbers at random, so a raw-vs-enhanced diff of full takes gives hundreds of false
+  flags (about 600 here): fold numbers and formatting first (`check_words.py --norm`), then re-hear each spot as the
+  same 9 s of raw and enhanced through large-v3, then score both against the script; only 15 real swaps were left
+  (deal→day, gross→dross, rate→ray, right→rife, Chennai→chenle, baton→backing…), about one per 14 minutes.
+  (2) Re-enhancing a 12 s window at `--tau 0 --lambd 0` or `0.1` fixed most; "rung" broke at every setting and only
+  `--denoise_only` kept it (like "simply skipped" in A00). (3) Splice with `splice_fix.py` (cut at the quietest 40 ms
+  near each edge, level-matched, length unchanged). (4) Drive: a folder trashed from the phone while a session moves
+  files makes rclone create a second folder of the same name; list by folder id. Record: `course/bfm/_batches/voice_check_2026-12-18.md`.
 - **A00, the first lesson on the shared engine (2026-11-21).** The A07 timing engine (beats, notes, captions,
   scenes) now lives in `video/src/kit/flow.tsx` (`makeFlow(timeline, captionFixes)`), and Module A's pictures in
   `kit/forex.tsx` (counter, three-pocket coat, world strip, calendar boxes, see-saw, ledger, road, RBI's hand); A07
