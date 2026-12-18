@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<title>S00 Voice Parts v3</title>
+<meta name="claude:search" content="A voice-recording helper page for the narration of a course intro and syllabus video. Each part has a Copy button for pasting into a text-to-speech app and a Pasted tick to track progress. It is a narrow column of text cards, like a recording script or teleprompter.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>S00 voice · Course Intro & Syllabus</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>Say: CAIIB "C-A-I-I-B", BFM "B-F-M", IIBF "I-I-B-F", FEMA "FEE-ma", RBI "R-B-I", UCP "U-C-P", ALCO "AL-co", RAROC "RAY-rock", EVA "E-V-A".</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/bfm/00_start/S00_intro_narration_v3.md (Video 00 · Course Intro & Syllabus v3, 18 Dec 2026). Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "S00_part_1.mp3", "section": "Respecting your nine o'clock · coaching as a business · six promises (N001–N020)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N020", "text": "Nine in the evening. If you are opening this video now, you have already given a full day to the branch. Customer queues, recovery calls, compliance follow-ups, the daily closing, targets, and then your family. Choosing to study Bank Financial Management after all of that takes real grit. So let me promise you one thing first. This course will respect every single minute of that effort. Now, let us be honest about what you usually find when you start preparing for CAIIB. CAIIB coaching has become a big business. Every cycle, a huge number of bank officers need to pass, and many providers have built their whole model around that need. The pattern is familiar. A free teaser on YouTube. One chapter, a few tricks, a lot of \"join our batch\". Then the real course sits behind a separate app, and a full CAIIB bundle costs anywhere from ten thousand to seventeen thousand rupees. And what do you get for that money? Mostly, volume. Hundreds of videos for one paper. In one popular batch, Bank Financial Management alone runs past four hundred videos. Live sessions stretch for hours, and half of that time goes in greetings, chat replies, and sales pitches. Volume looks like value. But ask one simple question. Does it actually give you enough to pass? Too many officers pay, watch for months, and still fall short. Because the hard part was never taught well. Why a formula works. What the RBI rule says today. And how IIBF twists a question. A teacher reads bullet points off a crowded slide, rushes through two hundred memorised MCQs, and moves on. It feels busy. Then the exam gives you a five-mark case study, or a numerical with no options at all, and the whole thing falls apart. Some classes still teach rules that the RBI changed long ago, because the videos were recorded once and sold again and again. That one old figure costs you an easy mark. And much of it is in Hindi or Hinglish. If you think and work in English, especially here in the South, you end up translating in your head at nine at night. So here is a fair question. After a tiring day at the branch, do you need another ten-hour marathon? Or do you need clear understanding, with not one minute wasted? That is why this complete CAIIB Bank Financial Management course was built from the ground up, right here on YouTube. And here is what makes it different. Six promises. One. It is free. The entire Bank Financial Management course, all four modules and all seventy-three classes, is one hundred percent free on YouTube. No separate app, no login wall, no fee of ten or fifteen thousand rupees. And no teaser that stops just when it gets useful. Two. Enough to pass, not just enough to sell. All seventy-three classes are mapped line by line to the official IIBF syllabus. Not only the chapters a teacher likes. All of it, with not one chapter skipped. Three. Built on what IIBF really asks. We collected more than two thousand recalled questions from past exams, matched every one of them to the class that teaches it, and filled every gap we found. Wherever a topic has been asked before, the class ends with a short past-exam round. And we tell you plainly where the examiner sets traps, and how the questions are changing: more case studies, more three-statement questions, and more numericals with no options. Four. Today's rules, not old ones. Every rule and every limit is taught as at the thirty-first of December twenty twenty-six, the cut-off for the May and June twenty twenty-seven exam, straight from the RBI's own directions and the FEDAI rules. Wherever old books and recycled videos still teach an outdated figure, we put a trap card on the board, so you never lose that mark. Five. Real understanding, in plain English. Every term is explained the first time it comes, as if you have never worked at that desk. Every topic starts at a real Indian bank branch. And every numerical is worked step by step on the same basic twelve-digit calculator you are allowed in the exam hall. Six. Zero fatigue. No live-chat chatter, no cluttered slides, no ten-hour marathons. Each class is tightly scripted, calm, and built on a clean board, so your eyes and your mind stay fresh even late at night. Seventy-three focused classes, not four hundred sprawling ones. And the other CAIIB subjects? When we release them, they will sit under a small YouTube membership, just a fraction of a typical coaching fee. Bank Financial Management stays free, for everyone."}]}, {"file": "S00_part_2.mp3", "section": "The four-module roadmap · how to clear BFM in one attempt (N021–N030)", "turns": [{"speaker": "Teacher", "first": "N021", "last": "N030", "text": "Now let's put the entire four-module roadmap on the board, so you can see the full journey ahead of you. Module A is International Banking, in twenty-eight focused classes. We start at the forex counter with direct and indirect quotes, the five-rung merchant rate ladder, cross rates, forward premiums, and cancellations. Then we move through Incoterms, Letters of Credit, UCP six hundred, export and import finance, FEMA remittances, NRI accounts, External Commercial Borrowings, foreign investment, GIFT City, and international banking technology. Module B is Risk Management, in twenty focused classes. You will master risk governance, Basel One through Three, the complete capital adequacy stack, credit, market, and operational risk-weighted assets, Value at Risk, back-testing, stress testing, Large Exposures, securitisation, and the liquidity ratios, LCR and NSFR. Module C is Treasury Management, in fifteen focused classes. We walk straight onto the dealing floor. Integrated treasury, money market instruments, RBI's liquidity corridor, treasury bills, CRR and SLR, bond pricing, Modified Duration and Basis Point Value, treasury limits, currency and interest-rate derivatives, options, and the latest RBI derivative rules. Module D is Balance Sheet Management, in ten focused classes. We open a bank's actual balance sheet and profit and loss account, then master Asset Liability Management, ALCO, NPA classification, provisioning and recovery, interest-rate gap analysis, duration gap, MCLR and EBLR, profit planning, and RAROC and EVA loan pricing. Twenty-eight, twenty, fifteen, and ten. Seventy-three crisp classes, covering one hundred percent of the BFM syllabus, with no chapter skipped. Now, one simple habit will turn these classes into a first-attempt pass. Watching quietly at nine in the evening feels smooth. But smooth tonight is not the same as remembered in the exam hall. So keep a plain notebook and a basic twelve-digit calculator beside you. Whenever I pause and ask you a question, pause the video, punch the numbers yourself, and say your answer out loud before I write it on the board. Treat every past-exam round as the real exam. And each class closes with one short take-home sum, which we check at the start of the next class. If this is the course you were looking for, subscribe now, bookmark the BFM playlist, and share it with one colleague at your branch who is working just as hard as you are. It costs them nothing, and it might save them a whole attempt. Take a sip of water, grab your notebook and calculator, and I will see you in the very first class of Module A."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'v3-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>
