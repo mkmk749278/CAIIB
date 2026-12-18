@@ -18,28 +18,17 @@
 
 ## Warm-up
 
-N001 · [warmly] Nice to see you again, everyone. Last class we watched Meera's trading desk; today we open the cupboard where all the bank's bonds are kept.
-> 0 C: rule-version card (as at 31 Dec 2026) · 1 S: notebook page; title "Every Bond in Its Bucket"
+N001 · April first, the start of a new financial year. A bank's bond prices have fallen sharply, and a manager asks: can we shift those falling bonds into our Held-to-Maturity book every April so the loss disappears from this year's profit?
+> 0 C: rule-version card (as at 31 Dec 2026) · 1 S: notebook page; title "Every Bond in Its Bucket" · H: 4 s
 
-N002 · First, last class's homework on brokers, the middlemen who bring the bank many of its bonds.
+N002 · Keep your guess in mind. First, last class's broker-cap sum: the bank's brokered deals totalled four thousand crore rupees in a year. What is the most one ordinary broker may get?
+> H: 4 s
 
-N003 · The bank's brokered deals came to four thousand crore in a year. What is the most one ordinary broker may get?
-> 1 C: card "Brokered deals ₹4,000 cr · one broker at most?" · H: 8 s
-
-N004 · Two hundred crore, which is five per cent of four thousand.
+N004 · Two hundred crore rupees, five percent of four thousand.
 > 1 S: keys "4000 × 5 % = 200" [F11]
 
-N005 · So brokers bring the bonds in. Today we follow a bond after it arrives: which shelf it goes on, and why the shelf matters.
+N005 · Brokers bring the bonds in. Tonight we follow every investment after it arrives: which shelf it goes on, how losses hit profit, and why the trading drawer carries capital behind it.
 > 1 S: camera pulls back from Meera's desk to a big cupboard
-
-N006 · So think about this.
-
-N007 · Can a bank move its bonds from one book to another every April, just to show a better profit?
-> 1 C: corner card "Move bonds every April? (answer soon)" · 2 S: a bond hopping between two ledgers, a "profit ↑" sticker
-
-N008 · April matters because that is when a bank's financial year begins.
-
-N009 · Keep your guess; by the middle of the class you will know the answer, and the reason.
 
 N010 · By investments, today, we mean everything the bank buys with its spare money, apart from its loans.
 > 1 C: card "Investments = bonds · shares · mutual fund units · … (not loans)" · 2 N: "Outside the buckets: own subsidiaries, joint ventures, associates" [F27]
@@ -62,16 +51,16 @@ N015 · And on the day it buys one, it decides and records which bucket it goes 
 N016 · The choice depends on what it plans to do with it.
 > 1 C: card "Bucket decided and recorded at purchase · depends on the plan" [F27]
 
-N017 · Bucket one is Held to Maturity, H-T-M. The plan is to keep the bond till it matures, and simply collect its interest.
+N017 · Bucket one is Held to Maturity, or HTM. The plan is to keep the bond till it matures and simply collect its interest.
 > 1 S: bucket 1 labelled "HTM · keep" [F28]
 
 N018 · Think of a fixed deposit you never break. You don't care what it would fetch today, because you are not selling it.
 > 1 S: fixed-deposit receipt beside bucket 1
 
-N019 · Bucket two is Available for Sale, A-F-S. The plan is to collect the interest, but to sell if a good price comes along.
+N019 · Bucket two is Available for Sale, or AFS. The plan is to collect interest, while staying ready to sell if a good price comes along.
 > 1 S: bucket 2 labelled "AFS · keep or sell" [F30]
 
-N020 · Bucket three is Fair Value Through Profit and Loss, F-V-T-P-L.
+N020 · Bucket three is Fair Value Through Profit and Loss, or FVTPL.
 
 N021 · Fair value simply means today's market price, and through profit and loss means every change in it goes straight into profit.
 > 1 S: bucket 3 labelled "FVTPL · fair value = today's market price" [F31]
@@ -79,30 +68,30 @@ N021 · Fair value simply means today's market price, and through profit and los
 N022 · This bucket takes everything that does not fit the first two, such as most shares and mutual fund units.
 > 1 N: "FVTPL = everything else" [F31]
 
-N023 · And inside bucket three sits a small drawer called Held for Trading, H-F-T. Meera's bonds are here, because she buys them to sell quickly.
+N023 · And inside bucket three sits a small drawer called Held for Trading, or HFT. Meera, our bond dealer from South Bank's treasury, keeps her bonds here because she buys them to sell quickly.
 > 1 S: drawer inside bucket 3 labelled "HFT · Meera" [F27, F31] · 2 M: node "three buckets"
 
-N024 · The plan alone is not enough for the first two buckets, though. A bond must also pass a test called S-P-P-I.
+N024 · The plan alone is not enough for the first two buckets. A bond must also pass a cash-flow test called SPPI.
 > 1 C: card "SPPI = Solely Payments of Principal and Interest" [F28]
 
-N025 · S-P-P-I stands for Solely Payments of Principal and Interest. The bank checks this by reading what the security promises to pay.
+N025 · SPPI stands for Solely Payments of Principal and Interest. The bank checks this by reading what the security promises to pay.
 
-N026 · The test asks one plain question: does it only pay interest, and then return the money lent?
-> 1 N: "Ordinary bond: pays interest, returns principal → passes ✓" [F28]
+N026 · The test asks one plain question: does it pay only interest and return the principal lent?
+> 1 N: "Ordinary bond: pays interest, returns principal → passes ✓" [F28] · H: 3 s
 
 N027 · An ordinary bond passes. A share fails, because its dividend can change and it never promises your money back.
 > 1 N: "Share → fails SPPI" [F28]
 
-N028 · So a share never sits in Held to Maturity. Most shares go into F-V-T-P-L.
+N028 · So a share never sits in Held to Maturity. Most shares go straight into FVTPL.
 > 1 C: card "Share: never HTM · usually FVTPL" [F28, F31]
 
 N029 · Your turn. A convertible bond can be turned into shares later. Can it go into Held to Maturity?
-> 1 S: pause card "Convertible bond → HTM?" · H: 6 s
+> 1 S: pause card "Convertible bond → HTM?" · H: 4 s
 
-N030 · No. Because it can become shares, it does not promise only interest and principal, so it fails the test. It goes to F-V-T-P-L.
+N030 · No. Because it can turn into shares, it fails SPPI and goes into FVTPL.
 > 1 N: "Convertible → fails SPPI → FVTPL ✓" [F28, F31] · 2 M: node "SPPI test"
 
-N030a · One more point that option lists like to use: a bank's own subsidiaries, joint ventures and associates sit outside all three buckets. They are held on their own.
+N030a · Keep one boundary clear: a bank's own subsidiaries, joint ventures, and associates sit outside all three buckets.
 > 1 N: "Own subsidiaries / JVs / associates → outside HTM · AFS · FVTPL" [F27]
 
 ## Chapter 2 · How often each bucket is checked, and where the change goes
@@ -117,28 +106,25 @@ N033 · Market price changes are not booked at all, because the bank is not plan
 
 N034 · Even a bank that plans to keep a bond may need to sell some of it. So RBI limits how much.
 
-N035 · In a year, the bank may sell at most five per cent without RBI's approval.
+N035 · In a year, the bank may sell at most five percent without RBI's approval.
 > 1 C: card "HTM sales ≤ 5 % of opening carrying value a year (else prior RBI approval)" [F29]
 
-N036 · Five per cent of what? Of the opening carrying value.
-
-N037 · That is simply what the H-T-M bonds stand at in the books on the first day of the year.
-> 1 N: "Carrying value = book value at the start of the year" [F29]
+N036 · That five percent is measured on the opening carrying value, meaning what the HTM bonds stood at in the books on day one of the year.
 
 N038 · Since they are kept at cost, that is close to what the bank paid for them.
 
-N039 · Let's put a number on it. The opening carrying value is twelve thousand crore. How much can the bank sell this year without asking RBI?
-> 1 S: sum card "Opening HTM ₹12,000 cr · 5 % → ?" · H: 8 s
+N039 · Put a number on it: opening HTM carrying value is twelve thousand crore rupees. How much can the bank sell this year without asking RBI?
+> 1 S: sum card "Opening HTM ₹12,000 cr · 5 % → ?" · H: 5 s
 
-N040 · Six hundred crore. Twelve thousand times five per cent.
+N040 · Six hundred crore rupees: twelve thousand times five percent.
 > 1 S: keys "12000 × 5 % = 600" · 2 N: "₹600 crore ✓" [F29]
 
-N041 · Notice the limit is on selling, not on holding. Today there is no cap on how much a bank may keep in H-T-M.
+N041 · Notice the limit is on selling, not on holding. Today there is no cap on how much a bank may keep in HTM.
 > 1 C: trap card "'HTM ≤ 25 % of investments' ✗ · no percentage cap ✓" [F28]
 
-N042 · Older books say H-T-M can be at most twenty-five per cent of investments. That cap went in April twenty twenty-four.
+N042 · Older books say HTM can be at most twenty-five percent of investments. That cap ended in April twenty twenty-four.
 
-N043 · A few sales are not counted in the five per cent.
+N043 · A few sales do not count inside that five percent.
 
 N043a · They are sales that answer RBI, the government or the bond's issuer, or that follow real trouble with a company bond.
 
@@ -147,23 +133,23 @@ N044 · For example, selling to RBI when it buys in the market, into a governmen
 N044a · But a sale because the bank needs cash still counts.
 > 1 C: card "Not counted: RBI market purchases · Government buybacks · issuer calls · non-SLR sales after a downgrade or default · stressed-asset resolution · RBI-permitted · repo is not a sale" [F29]
 
-N044b · The full list of excluded sales is seven: R-B-I's market purchases; Central government buybacks or switches; State government buybacks or switches; an issuer buying back or calling a company bond; a company bond sold after a downgrade or default; a sale under a stressed-loan resolution plan; and any sale R-B-I permits.
+N044b · The full list of seven excluded sales falls into two quick groups. First, official sales: RBI's market purchases, Central Government buybacks or switches, State Government buybacks or switches, and any sale RBI specifically permits. Second, issuer or stress events: an issuer calling or buying back a corporate bond, selling a corporate bond after a downgrade or default, and a sale under a stressed-loan resolution plan.
 > 1 C: card "7 exclusions: RBI OMO · GoI buyback/switch · State buyback/switch · issuer call · downgrade / default sale · resolution-plan sale · RBI-permitted" [F29]
 
-N044c · And a repo using H-T-M bonds is not a sale at all; the bonds come back.
+N044c · And a repo using HTM bonds is not a sale at all, because the bonds come right back.
 > 1 N: "Repo from HTM = not a sale" [F29]
 
-N045 · And if the bank sells an H-T-M bond at a profit? It may, but it cannot spend that gain freely.
+N045 · Even if the bank sells an HTM bond at a profit, it cannot spend that gain freely.
 > 1 S: a rupee coin moving along three boxes
 
-N046 · Say the bank sells H-T-M bonds at a ten crore gain. First, the gain counts in this year's profit, and tax is paid on it.
+N046 · Say the bank sells HTM bonds at a ten-crore gain. First, the gain enters Profit and Loss, and tax is paid on it.
 > 1 N: "HTM sale profit → P&L first" [F29]
 
 N047 · Next, the law makes every bank set aside a share of its profit each year, in what is called the Statutory Reserve.
 
 N048 · So part of the ten crore goes there.
 
-N049 · What is left moves to the Capital Reserve. H-T-M bonds were meant to be kept, so their gain is locked away too.
+N049 · What remains moves to the Capital Reserve. HTM bonds were meant to be kept, so their gain is locked away too.
 > 1 N: "→ (net of tax & Statutory Reserve) → Capital Reserve" [F29]
 
 N050 · Think of it as a locked box, kept apart from the profit the bank can pay out as dividend.
@@ -172,84 +158,82 @@ N050 · Think of it as a locked box, kept apart from the profit the bank can pay
 N051 · Next, Available for Sale. It is checked at market price at least every quarter, but the rise or fall does not touch profit.
 > 1 C: card "AFS: market price, at least quarterly" [F30] · 2 S: needle at "quarterly"
 
-N052 · It is written in a separate account called the A-F-S Reserve.
+N052 · It is written in a separate account called the AFS Reserve.
 
-N053 · So if A-F-S bonds fall in a quarter, profit is untouched; only this reserve shrinks.
+N053 · So if AFS bonds fall in a quarter, profit is untouched; only the AFS Reserve shrinks.
 > 1 S: a second box labelled "AFS Reserve" · 2 N: "AFS fall → AFS Reserve shrinks, profit untouched" [F30]
 
-N054 · When an A-F-S bond is finally sold, its gain or loss leaves that reserve and goes into profit.
+N054 · When an AFS bond is finally sold, its gain or loss leaves that reserve and moves into Profit and Loss.
 > 1 N: "AFS bond sold → its reserve to profit" [F30]
 
-N055 · There is one exception to the S-P-P-I rule here. A share fails the test, so it normally goes to F-V-T-P-L.
+N055 · One exception to the SPPI rule here. A share fails SPPI, so it normally goes into FVTPL.
 
-N056 · But if the bank does not mean to trade a share, RBI lets it choose A-F-S on the day it buys.
+N056 · But if the bank does not plan to trade a share, RBI lets it choose AFS on the day it buys.
 
 N057 · That choice can never be undone.
 > 1 N: "Exception: AFS for a long-term share, chosen at purchase, irrevocable" [F30]
 
-N058 · When such a share is sold, its gain or loss leaves the A-F-S Reserve for the Capital Reserve, the same locked box, not profit.
+N058 · When such a share is sold, its gain or loss leaves the AFS Reserve for the Capital Reserve, the same locked box, never profit.
 > 1 C: card "AFS sold: bond → reserve to profit · share → reserve to Capital Reserve" [F30]
 
-N059 · So inside A-F-S, a bond's gain ends in profit, and a long-term share's gain ends in the Capital Reserve.
+N059 · So inside AFS, a bond's realised gain ends in profit, while a long-term share's gain ends in the Capital Reserve.
 
-N059a · One more line on that reserve. The A-F-S Reserve counts in the bank's core capital, but its unrealised gains can never be paid out as dividend.
+N059a · One more line: the AFS Reserve counts in the bank's core capital, Common Equity Tier One, but its unrealised gains can never be paid out as dividend.
 > 1 N: "AFS Reserve: counts in core capital · unrealised gains ✗ dividend" [F30]
 
-N060 · Then F-V-T-P-L. It too is checked at least every quarter, but here every rise or fall goes straight into profit.
+N060 · Then FVTPL. It too is checked at least every quarter, and every rise or fall goes straight into Profit and Loss.
 > 1 C: card "FVTPL: market price, at least quarterly → straight to profit" [F31] · 2 S: needle at "quarterly → profit"
 
-N061 · Last, the H-F-T drawer.
+N061 · Last, the HFT drawer inside FVTPL.
 
-N062 · It belongs to F-V-T-P-L, but because it is traded every day, it is checked every day, and the change goes straight into profit.
+N062 · Because HFT is traded every day, it is valued every single day, and every change hits Profit and Loss immediately.
 > 1 C: card "HFT: valued daily → profit" [F31] · 2 S: needle at "daily → profit" · 3 M: node "speeds"
 
 N063 · That is why Meera's loss showed up in the bank's books by noon.
 > 1 S: Meera's screen "−₹2 cr" beside the drawer
 
-N064 · Test yourself. An A-F-S bond and an H-F-T bond each fall one crore this quarter. Where does each fall go?
+N064 · Quick check: an AFS bond and an HFT bond each fall one crore rupees this quarter. Where does each fall go?
 > 1 S: pause card "AFS fall ₹1 cr → ? · HFT fall ₹1 cr → ?" · H: 5 s
 
-N065 · The A-F-S fall goes to the A-F-S Reserve, so profit is untouched. The H-F-T fall hits profit straight away.
+N065 · The AFS fall goes to the AFS Reserve, leaving profit untouched. The HFT fall hits profit straight away.
 > 1 N: "AFS → reserve · HFT → profit ✓" [F30, F31]
 
-N066 · Now you can answer the April question yourself.
+N066 · Now you can settle our opening April question yourself.
 
-N067 · The same fall hits profit in one bucket, waits in a reserve in another, and in H-T-M is not counted at all.
+N067 · The same fall hits profit in FVTPL or HFT, waits in a reserve in AFS, and is not booked at all in HTM.
 > 1 S: corner card "Move bonds every April?" returns
 
-N068 · So a bank that could move bonds freely would move its falling bonds into H-T-M, where the fall disappears from view.
-
-N069 · Its profit would look better than it is.
+N068 · If banks could shift bonds freely every April, they would hide falling bonds inside HTM so profit looked higher.
 
 N070 · That is why the answer is no.
 
-N071 · A move needs the Board's approval and RBI's prior approval, and it is allowed only rarely, when the bank's business truly changes.
+N071 · Reclassification needs both Board approval and RBI's prior approval, allowed only rarely when the bank's business model truly changes.
 > 1 C: trap card "'Move every April' ✗ · Board + prior RBI approval, rare ✓" [F32] · 2 M: node "destinations"
 
-N071a · And a move takes effect only from the first day of the next reporting period, never backwards. Board approval alone is not enough.
+N071a · And any move applies prospectively from the first day of the next reporting period, never backwards. Board approval alone is never enough.
 > 1 C: card "Reclassification: Board + RBI (DoS) · from next reporting period · never backwards" [F32]
 
 ## Chapter 3 · The trading drawer, and the capital behind it
 
-N072 · Now look again at H-F-T, the only place where every fall hits profit, every single day.
+N072 · Now look back at HFT, the only drawer where every fall hits profit every single day.
 
-N073 · If a fall is bigger than the profit, what takes the hit?
-> 1 S: chapter title "3 · The trading drawer and its capital" · 2 S: a loss arrow landing on a cushion "capital"
+N073 · If a trading fall is bigger than profit, what absorbs the hit?
+> 1 S: chapter title "3 · The trading drawer and its capital" · 2 S: a loss arrow landing on a cushion "capital" · H: 3 s
 
 N074 · The bank's own capital, the owners' money that stands behind every loss.
 
 N075 · So RBI makes the bank keep capital ready for that drawer, and the drawer has a name.
 > 1 S: the HFT drawer glows
 
-N076 · It is called the trading book. Since April twenty twenty-four, the trading book is the H-F-T drawer alone.
+N076 · It is called the trading book. Since April twenty twenty-four, the trading book is the HFT drawer alone.
 > 1 C: card "Trading book = HFT only" [F26]
 
-N077 · If an option says the trading book is H-F-T plus A-F-S, that is the old rule.
+N077 · If an option says the trading book is HFT plus AFS, that is the old rule.
 > 1 C: trap card "'Trading book = HFT + AFS' ✗ (old) · HFT only since 1 Apr 2024 ✓" [F26]
 
 N078 · The capital kept for the bonds and shares in that drawer is called the capital charge for market risk.
 
-N079 · That is how the buckets work, and why the trading drawer has capital behind it.
+N079 · Hold the bucket map in one line: HTM stays at cost, AFS parks swings in its reserve, and FVTPL with its daily HFT trading drawer hits profit straight away.
 
 ## Exam cards
 
@@ -259,13 +243,13 @@ N080 · Before we close, a few exam rules around these buckets that questions li
 N081 · All of today's rules are as on thirty-one December twenty twenty-six, the date your exam follows.
 > 1 C: card "Your exam: rules as at 31 Dec 2026"
 
-N082 · Card one: InvITs and REITs, infrastructure and real estate investment trusts, which own things like toll roads and office buildings. Their units sit in F-V-T-P-L.
+N082 · Card one: InvITs and REITs, infrastructure and real estate investment trusts owning assets like toll roads or office parks. Their units sit in FVTPL.
 > 1 C: card "InvIT = infrastructure investment trust · REIT = real estate investment trust · sit in FVTPL" [F31, F33]
 
-N083 · Since September twenty twenty-six, listed units take the exchange price, and other units the value the trust declares.
+N083 · Since twenty-second September twenty twenty-six, quoted units take the exchange price, and unquoted units take the Net Asset Value, or NAV, the trust declares.
 > 1 N: "Listed → exchange price · not listed → declared net asset value (NAV)" [F33]
 
-N084 · If a trust declares no value, or its units hardly ever trade, each unit counts as one rupee, so it cannot be overstated.
+N084 · If a trust declares no value, or its units barely trade, each unit is carried at just one rupee so it cannot be overstated.
 > 1 C: card "No NAV declared, or hardly traded → ₹1 per unit (from 22 Sep 2026)" [F33] · 2 B: box "₹1"
 
 N085 · Card two: forex and gold. A dollar held in the dealing room and a dollar held in a branch fall together when the rupee moves.
@@ -281,24 +265,24 @@ N088 · It has two parts: one for specific risk, one issuer's own trouble, and o
 N089 · For the general part, India uses the Standardised Duration Method. You may see a Maturity Method in an option; India does not use it.
 > 1 C: card "India: Standardised Duration Method ✓ · Maturity Method ✗" [F22] · 2 M: node "trading book & capital"
 
-N090 · Its details, fifteen time bands in three zones, with their figures, are in the Basel capital lessons of Module B and in your notes.
+N090 · Its details, fifteen maturity time bands in three zones, sit in the Basel capital lessons of Module B and your notes.
 > 1 S: a row of fifteen boxes in three coloured zones [F22] · 2 C: card "15 bands · 3 zones · vertical 5 % (same band) · horizontal (across bands): within Z1 40 % · within Z2 / Z3 30 % · neighbouring zones 40 % · Z1 vs Z3 100 %" [F24, F25]
 
-N090a · One idea from them is worth knowing now. Where a long and a short cancel, a little capital is still kept.
+N090a · One key idea from those bands: when a bond you own, a long position, offsets a bond you sold short inside the same maturity band, they do not cancel risk completely, so a little capital is still kept.
 
-N090b · It is five per cent inside one band, and more across bands, the further apart they are.
+N090b · It is five percent inside one time band, called vertical disallowance, and more across bands the further apart they sit.
 
-N091 · RBI has also issued new market-risk rules that start on one April twenty twenty-seven.
+N091 · RBI has also issued new Market Risk Directions starting first April twenty twenty-seven.
 
 N092 · They start after your exam's cut-off, and they keep this same method anyway.
 > 1 C: card "Issued, coming 1 Apr 2027: Market Risk Directions 2026 · duration method carries on" [F22, F26]
 
-N093 · Card four: the Investment Fluctuation Reserve, I-F-R, which you may see in older books.
+N093 · Card four: the Investment Fluctuation Reserve, or IFR, which you will still see in older books.
 
-N094 · Banks used to build it out of profits, as a cushion for falls in A-F-S and F-V-T-P-L investments.
+N094 · Banks used to build IFR out of profits as a cushion for falls in AFS and FVTPL investments.
 > 1 C: card "IFR = Investment Fluctuation Reserve" [F34]
 
-N095 · From eighteen May twenty twenty-six, commercial banks stopped keeping it. So did Local Area Banks, small private banks that serve a few districts.
+N095 · From eighteenth May twenty twenty-six, commercial banks stopped keeping IFR, and so did Local Area Banks, small private banks serving a few districts.
 > 1 C: trap card "'Commercial banks must keep 2 % IFR' ✗ · discontinued from 18 May 2026 ✓" [F34]
 
 N096 · The money already in that reserve was not lost. It moved to the bank's other reserves directly, without passing through that year's profit.
@@ -307,87 +291,85 @@ N096 · The money already in that reserve was not lost. It moved to the bank's o
 N097 · Smaller kinds of bank still keep it: Small Finance Banks, Payments Banks, co-operative banks and Regional Rural Banks.
 > 1 C: card "Still keep IFR: Small Finance, Payments, co-operative, Regional Rural Banks" [F34]
 
-N098 · So an option saying a commercial bank must build I-F-R today is the old rule.
+N098 · So an option saying a commercial bank must build IFR today is an outdated trap.
 
-N099 · Check yourself. Today, must a Regional Rural Bank keep I-F-R? And a large private bank?
+N099 · Quick check: today, must a Regional Rural Bank keep IFR, and must a large private bank keep it?
 > 1 S: pause card "IFR: RRB? · private bank?" · H: 5 s
 
 N100 · The Regional Rural Bank, yes. The private bank, a commercial bank, no.
 > 1 N: "RRB keeps IFR ✓ · commercial bank no ✓" [F34] · 2 M: node "IFR removed"
 
-N100a · Let's put the buckets to work on one case, with a number you must ignore. South Bank opens the year with H-T-M bonds of fifteen thousand crore, inside a total investment book of fifty thousand crore.
+N100a · Now put the buckets to work on one case, with a distractor number you must ignore. South Bank opens the year with HTM bonds of fifteen thousand crore rupees, inside a total investment book of fifty thousand crore.
 > 1 S: case board "South Bank · opening HTM ₹15,000 cr · total book ₹50,000 cr" [F29]
 
-N100b · During the year it sells four hundred fifty crore to R-B-I in its market purchases, three hundred crore of a company bond after a downgrade, and five hundred twenty crore of government bonds to raise cash. It also gives four hundred crore of H-T-M bonds in a repo.
+N100b · During the year it sells four hundred fifty crore to RBI in market purchases, three hundred crore of a corporate bond after a downgrade, and five hundred twenty crore of G-secs to raise cash. It also gives four hundred crore of HTM bonds in a repo.
 > 1 N: "Sales: RBI OMO 450 · downgrade 300 · cash 520 · repo 400" [F29]
 
-N100c · Step one: how much more H-T-M can it sell this year without R-B-I's approval?
-> 1 N: "Headroom left?" · H: 10 s [F29]
+N100c · Step one, pause if you need a pen: how much more HTM can South Bank sell this year without RBI's approval?
+> 1 N: "Headroom left?" [F29] · H: 14 s
 
-N100d · Two hundred thirty crore. Five per cent of the opening fifteen thousand is seven hundred fifty; the fifty thousand is the distractor. The R-B-I sale and the downgrade sale are excluded, the repo is not a sale, so only five hundred twenty counts. Seven fifty minus five twenty.
+N100d · Two hundred thirty crore rupees. Five percent of the opening fifteen thousand crore is seven hundred fifty crore; the fifty thousand crore total book is a distractor. The RBI sale and downgrade sale are excluded, the repo is not a sale, so only five hundred twenty crore counts: seven fifty minus five twenty leaves two thirty.
 > 1 N: "15,000 × 5% = 750 − 520 = ₹230 cr ✓ (50,000 = distractor)" [F29]
 
-N100e · Step two: at the quarter end, prices fall twenty-five crore in H-T-M, eighteen in A-F-S, seven in mutual fund units in F-V-T-P-L, and twelve in the H-F-T drawer. How much hits this quarter's profit?
-> 1 N: "Falls: HTM 25 · AFS 18 · FVTPL MFs 7 · HFT 12 · hits profit?" · H: 8 s [F30, F31]
+N100e · Step two: at quarter end, prices fall twenty-five crore in HTM, eighteen in AFS, seven in mutual fund units in FVTPL, and twelve in the HFT drawer. How much hits this quarter's profit?
+> 1 N: "Falls: HTM 25 · AFS 18 · FVTPL MFs 7 · HFT 12 · hits profit?" [F30, F31] · H: 12 s
 
-N100f · Nineteen crore. The H-T-M fall is not booked, the A-F-S fall waits in its reserve, and seven plus twelve hits profit.
+N100f · Nineteen crore rupees. HTM is not booked, AFS waits in its reserve, and seven plus twelve hits profit.
 > 1 N: "7 + 12 = ₹19 cr ✓ · HTM not booked · AFS → reserve" [F31]
 
-N100g · Step three: the bank is long in dollars by one hundred twenty crore in the dealing room and long by eighty crore in the branches. Capital at nine per cent?
-> 1 N: "Forex NOP: dealing room 120 + branches 80 · capital at 9%?" · H: 8 s [F26]
+N100g · Step three: the bank holds net long dollar positions, meaning it owns more dollars than it owes, of one hundred twenty crore in the dealing room and eighty crore in the branches. What is the capital charge at nine percent?
+> 1 N: "Forex NOP: dealing room 120 + branches 80 · capital at 9%?" [F26] · H: 8 s
 
-N100h · Eighteen crore. Forex capital covers the whole bank, so it is two hundred crore, times nine per cent.
+N100h · Eighteen crore rupees. Forex capital covers the whole bank, so two hundred crore times nine percent.
 > 1 N: "200 × 9% = ₹18 cr ✓ (whole bank)" [F26]
 
-N100i · Before the summary, four exam-shaped questions on the buckets. Question one, three statements. One: a bank's investment in its own subsidiary sits in H-T-M. Two: investments are held only in demat form. Three: a move from A-F-S to H-T-M needs the Board and R-B-I, and applies only from the next reporting period. Which are correct?
-> 1 S: board "Past-exam forms" · 2 N: "1 subsidiary in HTM · 2 demat only · 3 move: Board + RBI, prospective" · H: 8 s [F27, F32]
+N100i · Four exam-style questions before we close. Question one, three statements. One: a bank's investment in its own subsidiary sits in HTM. Two: investments are held only in demat form. Three: a move from AFS to HTM needs the Board and RBI, and applies only from the next reporting period. Which are correct?
+> 1 S: board "Past-exam forms" · 2 N: "1 subsidiary in HTM · 2 demat only · 3 move: Board + RBI, prospective" [F27, F32] · H: 9 s
 
 N100j · Two and three. Subsidiaries sit outside the three buckets.
 > 1 N: "2 and 3 ✓" [F27]
 
-N100k · Question two, an except question. Which of these counts in the five per cent H-T-M limit: a sale into a State government switch, a company bond sold after a downgrade, a repo of H-T-M bonds, or a sale for quarter-end cash?
-> 1 N: "Counts in 5%? State switch · downgrade sale · HTM repo · cash sale" · H: 6 s [F29]
+N100k · Question two: which of these counts in the five percent HTM limit: a sale into a State government switch, a corporate bond sold after a downgrade, a repo of HTM bonds, or a sale for quarter-end cash?
+> 1 N: "Counts in 5%? State switch · downgrade sale · HTM repo · cash sale" [F29] · H: 6 s
 
 N100l · The sale for cash. The switch and the downgrade sale are excluded, and a repo is not a sale.
 > 1 N: "Cash sale ✓" [F29]
 
-N100m · Question three, two statements. One: unrealised gains in the A-F-S Reserve can fund dividends. Two: when a long-term share chosen into A-F-S is sold, its gain goes to the Capital Reserve. Which is correct?
-> 1 N: "1 AFS Reserve gains fund dividend · 2 AFS share gain → Capital Reserve" · H: 6 s [F30]
+N100m · Question three, two statements. One: unrealised gains in the AFS Reserve can fund dividends. Two: when a long-term share chosen into AFS is sold, its gain goes to the Capital Reserve. Which is correct?
+> 1 N: "1 AFS Reserve gains fund dividend · 2 AFS share gain → Capital Reserve" [F30] · H: 6 s
 
 N100n · Only two. Unrealised gains in that reserve never fund dividends.
 > 1 N: "Only 2 ✓" [F30]
 
-N100o · Question four, type the answer. A bank holds fifty thousand units of an unlisted REIT, bought at a hundred rupees each. The trust has not declared its value. At what total does the bank carry them?
-> 1 N: "50,000 unlisted REIT units · no value declared · carry at?" · H: 6 s [F33]
+N100o · Question four, no options: a bank holds fifty thousand units of an unlisted REIT, bought at one hundred rupees each. The trust has not declared its value. At what total does the bank carry them?
+> 1 N: "50,000 unlisted REIT units · no value declared · carry at?" [F33] · H: 6 s
 
 N100p · Fifty thousand rupees, one rupee a unit.
 > 1 N: "₹1 a unit = ₹50,000 ✓" [F33]
 
 ## Close
 
-N101 · Now say three things to yourself: the three buckets, where a fall in each one goes, and what the trading book is.
+N101 · Say three things to yourself before closing: the three buckets, where a fall in each one goes, and what the trading book is. Pause if you need a moment.
+> H: 5 s
 
-N102 · Pause me if you need longer.
-> 1 S: Mind Map C branch "Investment buckets" with blank twigs · H: 10 s
+N103 · Here is the crisp map. Keep is HTM, at cost.
 
-N103 · Here is how I would say it. Keep is H-T-M, at cost.
-
-N104 · Keep or sell is A-F-S, into its reserve. Everything else is F-V-T-P-L, into profit.
+N104 · Keep or sell is AFS, into its reserve. Everything else is FVTPL, into profit.
 > 1 M: twigs light "three buckets · speeds"
 
-N105 · A fall in H-T-M is not booked, a fall in A-F-S waits in its reserve, and a fall in F-V-T-P-L or H-F-T hits profit.
+N105 · A fall in HTM is not booked, a fall in AFS waits in its reserve, and a fall in FVTPL or HFT hits profit.
 > 1 M: twig lights "destinations"
 
-N106 · And the trading book is the H-F-T drawer alone, with capital kept ready behind it.
+N106 · And the trading book is the HFT drawer alone, with market-risk capital behind it.
 > 1 M: twig lights "trading book & capital"
 
-N107 · For homework, one H-T-M sum. South Bank's opening H-T-M carrying value is eight thousand crore.
+N107 · One practice sum before next time: South Bank's opening HTM carrying value is eight thousand crore rupees.
 > 1 C: homework card "Opening HTM ₹8,000 cr · already sold ₹300 cr"
 
-N108 · This year it has already sold three hundred crore of H-T-M bonds, none of them excluded sales.
+N108 · This year it has already sold three hundred crore rupees of HTM bonds, none of them excluded sales.
 
-N109 · How much more can it sell this year without RBI's approval? Next class opens with the answer.
+N109 · Bring next time the exact rupee amount it can still sell this year without RBI's approval.
 > 1 C: homework card adds "→ how much more without RBI approval?"
 
-N110 · [warmly] That's every bond in its bucket, and the capital behind the trading drawer. Enjoy the evening; next class, the bank starts using derivatives.
+N110 · Every bond now has its bucket, and the trading drawer has its capital behind it. Enjoy the evening; next class, the bank starts using derivatives.
 > 1 S: full branch glows; fade out

@@ -18,16 +18,12 @@
 
 ## Warm-up
 
-N001 · Bengaluru, South Bank's treasury floor. Mr. Venkat is printing last class's number for tomorrow's ALCO meeting.
+N001 · Bengaluru, South Bank's treasury floor. Mr. Venkat is printing last class's duration gap number for tomorrow's meeting of ALCO, the Asset Liability Management Committee, where the Board has one blunt question: whether to reshape the balance sheet, or hedge it.
 > 0 C: rule-version card (ALM Directions 2025 · PV01 cap deleted 19 Oct 2026 · Rupee IRD Directions 2025 · Investment Directions 2025 · IRRBB: issued, coming · as at 31 Dec 2026) [F10, F20, F24] · 1 S: treasury floor, printer, Mr. Venkat
 
 
-N001a · [warmly] Welcome back to the treasury floor, everyone. Last class put a price on South Bank's gap; today the Board asks what we do about it.
-> 1 S: notebook page; title "Interest rate risk 3: strategies, controls and IRRBB"
-
-
-N002 · First, the homework. R-S-A five thousand crore, M-D-A three years; R-S-L four thousand crore, M-D-L one year. The duration gap?
-> 1 C: homework card "RSA 5,000 · MDA 3 · RSL 4,000 · MDL 1 · Δi +1 % → MDG? ΔE?" · 2 H: 8 s
+N002 · First, a quick warm-up from last class's practice sum, remembering asset duration minus weighted liability duration: rate-sensitive assets, RSA, five thousand crore, asset duration MDA three years; rate-sensitive liabilities, RSL, four thousand crore, liability duration MDL one year. Pause if you want to key it in: what is the duration gap?
+> 1 C: homework card "RSA 5,000 · MDA 3 · RSL 4,000 · MDL 1 · Δi +1 % → MDG? ΔE?" · 2 H: 8 s · H: 10 s
 
 
 N003 · Two point two years. Four thousand over five thousand is zero point eight; times one year, zero point eight; three minus that.
@@ -38,16 +34,16 @@ N004 · And the change in equity at plus one per cent: two point two, times five
 > 1 C: keys "2.2 × 5000 × 1 % = 110" · 2 N: "ΔE = −₹110 cr" (D06 fact sheet F6)
 
 
-N005 · Now South Bank's own figure. A duration gap of one point eight five, and the standard shock took thirty-seven per cent off its net worth's value.
+N005 · Now look at South Bank's own figure: a duration gap of one point eight five, where the standard two-hundred-basis-point shock took thirty-seven per cent off net worth.
 > 1 N: "South Bank: MDG 1.85 · 200 bps → MVE −37 % (D06)"
 
 
-N006 · The Board's question for ALCO is simple. Do we reshape the balance sheet, or hedge it?
+N006 · So the Board asks ALCO whether to reshape the balance sheet or hedge it with derivatives.
 > 1 S: ALCO table, two lever cards "Reshape" and "Hedge"
 
 
-N007 · Sahana adds her own: why not just bring the gap to zero and stop worrying?
-> 1 C: card "Gap = 0 → no rate risk at all?" · 2 H: 3 s
+N007 · Sahana adds a sharp question of her own: why not just bring the gap to zero and stop worrying?
+> 1 C: card "Gap = 0 → no rate risk at all?" · 2 H: 3 s · H: 5 s
 
 
 ## Chapter 1 · Two levers: reshape and hedge
@@ -60,7 +56,7 @@ N009 · Keep everything overnight, and value stays steady, but earnings jump wit
 > 1 S: see-saw "overnight → value steady · earnings swing" · 2 B: underline "a chosen trade-off inside Board limits" [F1]
 
 
-N010 · Lever one: reshape the balance sheet. ALCO, the asset liability committee, changes the periods and the mix of the new loans, deposits and investments it takes on.
+N010 · Lever one: reshape the balance sheet. ALCO, changes the periods and the mix of the new loans, deposits and investments it takes on.
 > 1 C: lever card "Reshape: maturity and mix of new assets and liabilities" · 2 M: node "Strategies → on the balance sheet" [F2]
 
 
@@ -68,8 +64,8 @@ N011 · It can shorten or lengthen investments, change deposit periods, fixed or
 > 1 N: "Investments shorter / longer · deposits fixed / floating, retail / wholesale · loan reset terms" [F2]
 
 
-N012 · South Bank's problem is long assets against short liabilities. Which way should each side move?
-> 1 C: card "Long assets, short liabilities: move assets ? move liabilities ?" · 2 H: 4 s
+N012 · South Bank's problem is long assets sitting against short liabilities. Which way should each side move?
+> 1 C: card "Long assets, short liabilities: move assets ? move liabilities ?" · 2 H: 4 s · H: 5 s
 
 
 N013 · Shorten the assets, or make them floating, and lengthen the liabilities. The two sides come closer, and the gap narrows.
@@ -88,7 +84,7 @@ N016 · Loans turn floating, so income resets sooner. Fixed deposits get longer,
 > 1 S: two arrows "Loans → floating (income resets sooner) · deposits → 5-year fixed (cost locked)" [F6]
 
 
-N017 · December twenty twenty-three asked the reverse: which tactic is not appropriate for lowering liability sensitivity? Read the word "not" twice.
+N017 · December twenty twenty-three asked the reverse, asking which tactic is not appropriate for lowering liability sensitivity. Always read the word not twice.
 > 1 C: past-exam badge "Dec 2023: inappropriate tactic for lowering liability sensitivity"
 
 
@@ -101,14 +97,14 @@ N019 · Lengthening fixed-rate assets helps the opposite bank: an asset-sensitiv
 
 
 N020 · Can treasury simply sell its long held-to-maturity bonds to shorten the book?
-> 1 C: card "Sell HTM bonds to cut duration?" · 2 H: 3 s
+> 1 C: card "Sell HTM bonds to cut duration?" · 2 H: 3 s · H: 5 s
 
 
-N021 · Only a little. From the investment class: sales out of H-T-M, held to maturity, are capped at five per cent of the opening carrying value a year, unless R-B-I approves.
+N021 · Only a little. From the investment class: sales out of HTM, held to maturity, are capped at five per cent of the opening carrying value a year, unless RBI approves.
 > 1 C: card "HTM sales ≤ 5 % of opening carrying value a year (else prior RBI approval)" [F3]
 
 
-N022 · Bonds a bank expects to sell for its rate management belong in A-F-S, available for sale, from the start. Moving between categories needs the Board and R-B-I.
+N022 · Bonds a bank expects to sell for rate management belong in AFS, available for sale, from the start. Moving between categories needs the Board and RBI.
 > 1 N: "ALM bonds to sell → AFS · reclassification: Board + RBI approval" [F4]
 
 
@@ -116,19 +112,19 @@ N023 · Reshaping is slow, so there is lever two: hedging off the balance sheet 
 > 1 C: lever card "Hedge: rupee interest rate derivatives" · 2 M: node "Strategies → off the balance sheet" [F7]
 
 
-N024 · R-B-I's derivatives directions, in force from March twenty twenty-six, allow a hedge for the whole balance sheet, a portfolio, or a single item.
+N024 · RBI's derivatives directions, in force from March twenty twenty-six, allow a hedge for the whole balance sheet, a portfolio, or a single item.
 > 1 N: "Hedge level: balance sheet · portfolio · single asset or liability" [F7]
 
 
-N025 · The tools you met in the treasury classes: interest rate swaps, forward rate agreements, interest rate futures, caps, floors, collars and swaptions.
+N025 · The tools you met in the treasury classes include interest rate swaps, forward rate agreements, and interest rate futures. They also include caps and floors, which set rate ceilings and floors, collars, which combine both into a band, and swaptions, which are options to enter a swap.
 > 1 C: card "IRS · FRA · IRF · caps · floors · collars · swaptions" [F8]
 
 
-N026 · And a swap that hedges an H-T-M bond does not spoil its H-T-M label. The swap is a separate deal.
+N026 · And a swap that hedges an HTM bond does not spoil its HTM label. The swap is a separate deal.
 > 1 N: "IRS hedging an HTM bond → bond stays HTM" [F9]
 
 
-N027 · Which swap? Rates are expected up and the bank is liability-sensitive. It wants to pay a fixed rate and receive a floating one.
+N027 · To pick the right swap when rates are expected up and the bank is liability-sensitive, the bank wants to pay a fixed rate and receive a floating one.
 > 1 B: box "Liability-sensitive + rates ↑ → pay fixed, receive floating" [F6]
 
 
@@ -136,15 +132,15 @@ N028 · If rates rise, the floating it receives climbs with its deposit costs, w
 > 1 S: swap arrows "pays fixed → · ← receives floating ↑" [F6]
 
 
-N029 · A positive gap, and rates expected to fall. Which swap?
-> 1 C: card "+Gap · rates ↓ expected → which swap?" · 2 H: 4 s
+N029 · Now flip it: a positive gap, and rates expected to fall. Which swap fits?
+> 1 C: card "+Gap · rates ↓ expected → which swap?" · 2 H: 4 s · H: 5 s
 
 
 N030 · Receive fixed, pay floating. The fixed receipts hold up while floating income falls.
 > 1 N: "Receive fixed, pay floating ✓" [F6]
 
 
-N031 · Two styles of using these levers. A defensive bank keeps its gap near zero, so N-I-I, net interest income, stays steady whichever way rates go.
+N031 · Two styles of using these levers. A defensive bank keeps its gap near zero, so net interest income, NII, stays steady whichever way rates go.
 > 1 C: card "Defensive: gap ≈ 0 · NII steady" [F5]
 
 
@@ -152,15 +148,15 @@ N032 · An aggressive bank takes a view. Expecting a rise, it widens a positive 
 > 1 C: card "Aggressive: rates ↑ → widen +gap · rates ↓ → widen −gap" [F5]
 
 
-N033 · Put together, that is a four-box table: the gap's sign against the expected move. In two boxes the bank gains; in two it must defend.
+N033 · Put together, that gives four clear combinations of the gap's sign against the expected rate move. Positive gap with rising rates gains automatically, while positive gap with falling rates needs protection; negative gap with falling rates gains automatically, while negative gap with rising rates must defend.
 > 1 B: 2 × 2 table "+gap & ↑: gain · +gap & ↓: defend · −gap & ↑: defend · −gap & ↓: gain" [F6]
 
 
-N034 · One old limit has gone. Older books cap the P-V-zero-one, the change in value for a one-basis-point move, of rupee derivatives at zero point two five per cent of net worth.
+N034 · One old limit has gone. Older books cap the PV zero one of rupee derivatives at zero point two five per cent of net worth, where PV zero one is the rupee change in value for a one-basis-point rate move.
 > 1 C: trap card "PV01 ≤ 0.25 % of net worth" [F10]
 
 
-N035 · R-B-I deleted that cap on the nineteenth of October twenty twenty-six. The five per cent H-T-M sale rule stays.
+N035 · RBI deleted that cap on the nineteenth of October twenty twenty-six. The five per cent HTM sale rule stays.
 > 1 C: trap card "PV01 cap: deleted 19 Oct 2026 ✗ · HTM 5 % rule: stays ✓" [F3, F10]
 
 
@@ -186,7 +182,7 @@ N040 · Then ALCO, headed by the chief executive or an executive director. It ca
 > 1 S: rung 3 "ALCO (CEO / CMD / ED): executes · keeps limits" [F11]
 
 
-N041 · At the bottom, the A-L-M Support Group, A-L-M meaning asset liability management: the staff who analyse, simulate and report to ALCO.
+N041 · At the bottom sits the ALM Support Group, ALM meaning asset liability management: the staff who analyse, simulate, and report to ALCO.
 > 1 S: rung 4 "ALM Support Group: analyse · simulate · report" [F11]
 
 
@@ -199,7 +195,7 @@ N043 · ALCO gives prior approval to the yields, assumptions, buckets and behavi
 
 
 N044 · Should the dealers who take rate positions also measure and report their own risk?
-> 1 C: card "Dealers measure their own risk?" · 2 H: 3 s
+> 1 C: card "Dealers measure their own risk?" · 2 H: 3 s · H: 5 s
 
 
 N045 · No. That is marking your own exam paper. The unit that measures and controls rate risk stays independent and reports straight to senior management and the Board.
@@ -227,7 +223,7 @@ N050 · In the exam, governance comes as three statements to judge, or a which-i
 
 
 N051 · Quick check. Who gives prior approval to the buckets and behaviour studies in the duration gap?
-> 1 C: card "Who pre-approves DGA buckets and behavioural studies?" · 2 H: 3 s
+> 1 C: card "Who pre-approves DGA buckets and behavioural studies?" · 2 H: 3 s · H: 5 s
 
 
 N052 · ALCO.
@@ -236,7 +232,7 @@ N052 · ALCO.
 
 ## Chapter 3 · R-B-I's rules: in force today, and coming
 
-N053 · Interest rate risk in the banking book, I-R-R-B-B, is the risk to a bank's capital and earnings from rate moves hitting everything outside the trading book.
+N053 · Interest rate risk in the banking book, IRRBB, is the risk to a bank's capital and earnings from rate moves hitting everything outside the trading book.
 > 1 C: names-first card "IRRBB: risk to capital and earnings · banking book" [F19]
 
 
@@ -244,11 +240,11 @@ N054 · Its three main kinds you already know: gap risk, basis risk and option r
 > 1 N: "Gap · basis · option risk" [F19]
 
 
-N055 · Sahana has read two different rulebooks. Which one is in force?
-> 1 S: two-column card "In force today | Issued, coming"
+N055 · Sahana has read two different rulebooks on this. Which one is actually in force today?
+> 1 S: two-column card "In force today | Issued, coming" · H: 5 s
 
 
-N056 · In force today: chapter seven of the A-L-M Directions, twenty twenty-five. Both the repricing gap and the duration gap, on the whole balance sheet.
+N056 · In force today is chapter seven of the ALM Directions, twenty twenty-five: both the repricing gap and the duration gap, on the whole balance sheet.
 > 1 N: left column "ALM Directions 2025, Ch. VII: TGA + DGA · global" [F20]
 
 
@@ -260,27 +256,27 @@ N058 · The shock is two hundred basis points, and the outlier line is a fall of
 > 1 N: left column "200 bps · outlier > 20 % of MVE (banking book)" [F21, F22]
 
 
-N059 · Issued, coming: the Basel-style I-R-R-B-B rules, issued in February twenty twenty-three and now in the Forthcoming Instructions Directions. The start date is not yet notified.
+N059 · Issued and coming next are the Basel-style IRRBB rules, issued in February twenty twenty-three and now in the Forthcoming Instructions Directions. The start date is not yet notified.
 > 1 N: right column "IRRBB: issued 17 Feb 2023 · Forthcoming Instructions Directions 2025, Ch. V · start date: not notified" [F24]
 
 
-N060 · Only after it starts will the old gap and duration methods be phased out. Meanwhile, banks already send R-B-I quarterly figures on the change in economic value and in N-I-I.
+N060 · Only after it starts will the old gap and duration methods be phased out. Meanwhile, banks already send RBI quarterly figures on the change in economic value and in NII.
 > 1 N: right column "TGA / DGA phase out only after start · quarterly ΔEVE and ΔNII returns now" [F24, F25]
 
 
-N061 · When it starts: nineteen time buckets, and six shock tests for economic value: parallel up and down, steeper, flatter, short rates up, short rates down. For N-I-I, two parallel shocks.
+N061 · When it starts, there are nineteen time buckets. For economic value, banks run six shock tests: parallel up and down, steeper, flatter, short rates up, and short rates down. For NII, they run two parallel shocks.
 > 1 N: right column "19 buckets · 6 shocks: parallel ↑ ↓ · steepener · flattener · short ↑ · short ↓" [F26]
 
 
-N062 · For rupees, R-B-I sets the shocks at two hundred fifty basis points parallel, three hundred for short rates, two hundred for long rates.
+N062 · For rupees, RBI sets three shock sizes: two hundred fifty basis points parallel, three hundred for short rates, and two hundred for long rates.
 > 1 N: right column "INR: parallel 250 · short 300 · long 200 bps" [F26]
 
 
-N063 · The change in economic value assumes a run-off balance sheet: today's positions simply mature, nothing replaced, and the bank's own equity left out.
+N063 · The change in economic value assumes a run-off balance sheet: today's positions simply mature, nothing is replaced, and the bank's own equity is left out.
 > 1 N: "ΔEVE: run-off balance sheet · own equity excluded" [F27]
 
 
-N064 · The change in N-I-I assumes a constant balance sheet: whatever matures is replaced like for like, over a rolling twelve months.
+N064 · The change in NII assumes a constant balance sheet: whatever matures is replaced like for like, over a rolling twelve months.
 > 1 N: "ΔNII: constant balance sheet · rolling 12 months" [F27]
 
 
@@ -288,7 +284,7 @@ N065 · Deposits with no fixed maturity are split into core and non-core using t
 > 1 N: "NMDs: core / non-core from 10 years of data · non-core → overnight" [F28]
 
 
-N066 · Core is capped: retail transactional ninety per cent and five years; retail non-transactional seventy per cent and four and a half years; wholesale fifty per cent and four years.
+N066 · Core deposits are capped in three tiers: retail transactional accounts, like active salary accounts, at ninety per cent and five years; retail non-transactional, like idle savings, at seventy per cent and four and a half years; and wholesale at fifty per cent and four years.
 > 1 C: card "Core caps: retail transactional 90 % · 5 y · retail non-transactional 70 % · 4.5 y · wholesale 50 % · 4 y" [F28]
 
 
@@ -305,10 +301,10 @@ N069 · Examiners swap the two columns: eleven buckets with nineteen, two hundre
 
 
 N070 · Under the coming rules, which balance sheet does the change in economic value assume?
-> 1 C: card "ΔEVE: run-off or constant balance sheet?" · 2 H: 3 s
+> 1 C: card "ΔEVE: run-off or constant balance sheet?" · 2 H: 3 s · H: 5 s
 
 
-N071 · Run-off, without the bank's own equity. The constant balance sheet is for N-I-I.
+N071 · Run-off, without the bank's own equity. The constant balance sheet is for NII.
 > 1 N: "Run-off ✓ · constant = ΔNII" [F27]
 
 
@@ -318,31 +314,31 @@ N072 · Now one full case, the way today's papers set it, with no options. Godav
 > 1 S: case folder "Godavari Bank (illustrative)"
 
 
-N072a · R-S-A eight thousand crore, duration three point two zero years. R-S-L six thousand crore, duration two point zero zero. Equity, twelve hundred crore. The shock: plus two hundred basis points.
+N072a · RSA eight thousand crore, duration three point two zero years; RSL six thousand crore, duration two point zero zero; equity twelve hundred crore; and a shock of plus two hundred basis points.
 > 1 N: "RSA 8,000 · MDA 3.20 · RSL 6,000 · MDL 2.00 · equity 1,200 · +200 bps" [F20]
 
 
-N072b · Step one: the duration gap.
-> 1 C: step card "1. MDG?" · 2 H: 8 s
+N072b · Step one: pause if you want to jot those figures down, then find the duration gap.
+> 1 C: step card "1. MDG?" · 2 H: 8 s · H: 12 s
 
 
 N072c · Six thousand over eight thousand: zero point seven five. Times two: one point five. Three point two zero minus one point five: one point seven zero years.
 > 1 C: keys "6000 ÷ 8000 = 0.75 × 2 = 1.5 · 3.20 − 1.5 = 1.70" [F20]
 
 
-N072d · Step two: the change in equity, and is Godavari Bank an outlier today?
-> 1 C: step card "2. ΔE? Outlier?" · 2 H: 10 s
+N072d · Step two: find the change in equity, and say whether Godavari Bank is an outlier today.
+> 1 C: step card "2. ΔE? Outlier?" · 2 H: 10 s · H: 12 s
 
 
-N072e · One point seven, times eight thousand, times two per cent: two hundred seventy-two crore down. Over twelve hundred: twenty-two point six seven per cent. Past twenty: an outlier.
+N072e · One point seven times eight thousand, times two per cent, is two hundred seventy-two crore down. Divided by twelve hundred, that is twenty-two point six seven per cent. Past twenty, so it is an outlier.
 > 1 C: keys "1.7 × 8000 × 2 % = 272 · 272 ÷ 1200 × 100 = 22.67" · 2 N: "−22.67 % > 20 % → outlier" [F22]
 
 
-N072f · Step three: a pay-fixed swap brings the gap down to one point two zero. The new fall?
-> 1 C: step card "3. MDG 1.20 → % fall?" · 2 H: 10 s
+N072f · Step three: a pay-fixed swap brings the gap down to one point two zero. What is the new percentage fall?
+> 1 C: step card "3. MDG 1.20 → % fall?" · 2 H: 10 s · H: 10 s
 
 
-N072g · One point two, times eight thousand, times two per cent: one hundred ninety-two crore. Over twelve hundred: sixteen per cent, inside the line.
+N072g · One point two times eight thousand, times two per cent, is one hundred ninety-two crore. Divided by twelve hundred, that is sixteen per cent, safely inside the line.
 > 1 C: keys "1.2 × 8000 × 2 % = 192 · 192 ÷ 1200 × 100 = 16" · 2 N: "−16 % < 20 % ✓" [F22]
 
 
@@ -350,73 +346,73 @@ N072h · Two slips cost marks: dividing by assets instead of equity, and keying 
 > 1 C: trap card "÷ equity ✓ · ÷ assets ✗ · 200 bps = 2 % ✓" [F22]
 
 
-N073 · Now six questions the way past papers ask: a which-is-not, statements to judge, and a sum with no options.
-> 1 C: round card "Past-paper round · 6 questions"
+N073 · Take a short breath. Now six quick questions in past-paper style: a which-is-not, statements to judge, and a sum with no options.
+> 1 C: round card "Past-paper round · 6 questions" · H: 3 s
 
 
-N074 · One. A bank wants to lower its liability sensitivity before rates rise. Which is not appropriate? Floating-rate loans; five-year fixed deposits; replacing two-year fixed loans with seven-year fixed loans; shorter A-F-S bonds.
-> 1 C: card "NOT appropriate: (a) floating loans (b) 5-year FDs (c) 2-year → 7-year fixed loans (d) shorter AFS bonds" · 2 H: 6 s
+N074 · First. A bank wants to lower its liability sensitivity before rates rise. Which is not appropriate: floating-rate loans, five-year fixed deposits, replacing two-year fixed loans with seven-year fixed loans, or shorter AFS bonds?
+> 1 C: card "NOT appropriate: (a) floating loans (b) 5-year FDs (c) 2-year → 7-year fixed loans (d) shorter AFS bonds" · 2 H: 6 s · H: 8 s
 
 
 N075 · The seven-year fixed loans. Longer fixed assets widen the negative gap.
 > 1 N: "(c) ✓" [F6]
 
 
-N076 · Two. Which are correct? ALCO approves the bank's risk appetite and earnings limits. Dealers must not measure their own risk. The Audit Committee of the Board vets the model auditor.
-> 1 C: card "(i) ALCO approves appetite / EaR limits (ii) dealers don't measure own risk (iii) ACB vets auditor" · 2 H: 7 s
+N076 · Second, three statements. One: ALCO approves the bank's risk appetite and earnings limits. Two: dealers must not measure their own risk. Three: the Audit Committee of the Board vets the model auditor. Which are correct?
+> 1 C: card "(i) ALCO approves appetite / EaR limits (ii) dealers don't measure own risk (iii) ACB vets auditor" · 2 H: 7 s · H: 10 s
 
 
 N077 · Two and three. The Board, or its Risk Management Committee, sets appetite and limits; ALCO carries them out.
 > 1 N: "(ii) ✓ (iii) ✓ · (i) ✗" [F11, F12, F14, F18]
 
 
-N078 · Three, with no options. An H-T-M book opened the year at eighteen thousand crore and closed at twenty thousand. The most it may sell without R-B-I's approval?
-> 1 C: card "HTM opening 18,000 · closing 20,000 → max sale without RBI approval?" · 2 H: 8 s
+N078 · Third, no options. An HTM book opened the year at eighteen thousand crore and closed at twenty thousand. What is the most it may sell without RBI's approval?
+> 1 C: card "HTM opening 18,000 · closing 20,000 → max sale without RBI approval?" · 2 H: 8 s · H: 8 s
 
 
 N079 · Nine hundred crore: five per cent of the opening eighteen thousand. The closing figure is the distractor.
 > 1 C: keys "18000 × 5 % = 900 · trap: 5 % of closing 20,000 ✗" [F3]
 
 
-N080 · Four. Which is not correct today? A swap on an H-T-M bond keeps it H-T-M. Rupee derivatives are capped at a P-V-zero-one of zero point two five per cent of net worth. Hedges can cover a portfolio.
-> 1 C: card "NOT correct: (a) IRS keeps HTM (b) PV01 ≤ 0.25 % of net worth (c) portfolio-level hedge" · 2 H: 6 s
+N080 · Fourth, three statements. One: a swap on an HTM bond keeps it HTM. Two: rupee derivatives are capped at a PV zero one of zero point two five per cent of net worth. Three: hedges can cover a portfolio. Which one is not correct today?
+> 1 C: card "NOT correct: (a) IRS keeps HTM (b) PV01 ≤ 0.25 % of net worth (c) portfolio-level hedge" · 2 H: 6 s · H: 10 s
 
 
-N081 · The P-V-zero-one cap. It was deleted in October twenty twenty-six.
+N081 · The PV zero one cap. It was deleted in October twenty twenty-six.
 > 1 N: "(b) ✓ not correct" [F10]
 
 
-N082 · Five. How many time buckets in today's gap statement, and how many under the coming I-R-R-B-B rules?
-> 1 C: card "Time buckets: today? coming?" · 2 H: 4 s
+N082 · Fifth. How many time buckets in today's gap statement, and how many under the coming IRRBB rules?
+> 1 C: card "Time buckets: today? coming?" · 2 H: 4 s · H: 6 s
 
 
 N083 · Eleven today; nineteen when the new rules start.
 > 1 N: "11 today · 19 coming ✓" [F23, F26]
 
 
-N084 · Six. On the coming framework, which are correct? Economic value uses a run-off balance sheet. The rupee parallel shock is two hundred basis points. The outlier line is fifteen per cent of Tier one.
-> 1 C: card "(i) ΔEVE run-off (ii) INR parallel 200 bps (iii) outlier 15 % of Tier 1" · 2 H: 7 s
+N084 · Sixth, three statements on the coming framework. One: economic value uses a run-off balance sheet. Two: the rupee parallel shock is two hundred basis points. Three: the outlier line is fifteen per cent of Tier one. Which are correct?
+> 1 C: card "(i) ΔEVE run-off (ii) INR parallel 200 bps (iii) outlier 15 % of Tier 1" · 2 H: 7 s · H: 10 s
 
 
 N085 · One and three. The coming rupee parallel shock is two hundred fifty; two hundred is today's.
 > 1 N: "(i) ✓ (iii) ✓ · (ii) ✗ (250 bps)" [F26, F27, F29]
 
 
-N086 · Three boxes on the rate-risk branch are empty. Say what goes in each before they fill.
-> 1 M: branch "Strategies · Controls · IRRBB" with 3 empty boxes · 2 H: 5 s
+N086 · Three core pillars anchor today's rate-risk management class. Name all three to yourself before checking mine.
+> 1 M: branch "Strategies · Controls · IRRBB" with 3 empty boxes · 2 H: 5 s · H: 5 s
 
 
-N087 · Strategies: reshape or hedge, the four-box table, no P-V-zero-one cap. Controls: the four-step ladder and an independent check. I-R-R-B-B: today's rules against the coming ones.
+N087 · Strategies: reshape or hedge, the four-box table, and no PV zero one cap. Controls: the four-step ladder and an independent check. IRRBB: today's eleven-bucket rules against the coming nineteen-bucket ones.
 > 1 M: fill the three boxes · 2 C: card "You can now: pick the right lever · name who decides · tell today's rules from the coming ones"
 
 
-N088 · For homework: a duration gap of one point five, R-S-A six thousand crore, equity six hundred crore. At plus two hundred basis points, the per cent fall, and is it an outlier?
+N088 · Before next class, try this practice sum: a duration gap of one point five, RSA six thousand crore, equity six hundred crore. At plus two hundred basis points, find the per cent fall and whether it is an outlier.
 > 1 C: homework card "MDG 1.5 · RSA 6,000 · equity 600 · +200 bps → % fall? outlier?" [F22]
 
 
 N089 · And for next class: two branches report the same profit, but one made it on treasury gains in a year of falling rates. Which profit would you plan on?
-> 1 C: preview card "Same profit · one from treasury gains → which to plan on?"
+> 1 C: preview card "Same profit · one from treasury gains → which to plan on?" · H: 4 s
 
 
-N090 · [warmly] Reshape, hedge, control, report: that is how a bank tames its rate risk. Next, we see whether the profit it earns was worth the risk.
+N090 · Reshape, hedge, control, report: that is how a bank tames its rate risk. Next, we see whether the profit it earns was worth the risk.
 > 1 S: notebook closes

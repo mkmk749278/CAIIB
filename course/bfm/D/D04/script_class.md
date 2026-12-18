@@ -19,19 +19,19 @@
 
 ## Warm-up
 
-N001 · [warmly] Here it is: Divya's full case file, three bad loans thick. Today we work it exactly the way the exam sets it.
-> 0 C: rule-version card (IRACP Directions 2025 · RSA Directions 2025 · ARC Directions 2025 · ECL Directions 2026: issued, coming, in force 1 Apr 2027 · IBC 2016 as amended · SARFAESI Act 2002 · NARCL guarantee · as at 31 Dec 2026) [F1, F19] · 1 S: Guntur branch desk; Divya drops a thick file in front of Prakash; Sahana beside him
+N001 · Thirty-first March at Prakash's desk in Guntur. Divya opens Bala Logistics: one hundred twenty lakh overdue for two and a half years, with security worth ninety lakh on paper but only fifty lakh in a sale today. Do we simply take forty per cent of one hundred twenty lakh, or split the balance into secured and unsecured first?
+> 0 C: rule-version card (IRACP Directions 2025 · RSA Directions 2025 · ARC Directions 2025 · ECL Directions 2026: issued, coming, in force 1 Apr 2027 · IBC 2016 as amended · SARFAESI Act 2002 · NARCL guarantee · as at 31 Dec 2026) [F1, F19] · 1 S: Guntur branch desk; Divya drops a thick file in front of Prakash; Sahana beside him · H: 4 s
 
 
-N002 · First, the homework: a fifty crore standard C-R-E loan, commercial real estate, and a possible currency loss of forty per cent of E-B-I-D.
+N002 · Keep your pick ready; we prove it in chapter one. First, last class's provision sum: a fifty crore standard CRE loan, commercial real estate, with a possible currency loss of forty per cent of EBID.
 > 1 C: homework card "₹50 cr CRE, standard · currency loss 40 % of EBID · total provision?"
 
 
-N002a · E-B-I-D means earnings before interest and depreciation. What is the total provision? Work it out before I answer.
-> 1 H: 8 s
+N002a · EBID means earnings before interest and depreciation. What is the total provision?
+> 1 H: 8 s · H: 8 s
 
 
-N003 · Commercial real estate takes one per cent while standard: fifty lakh. Forty per cent of E-B-I-D falls in the forty-basis-point band.
+N003 · Commercial real estate takes one per cent while standard: fifty lakh. And on unhedged foreign currency exposure, forty per cent of EBID falls in the forty-basis-point band.
 > 1 N: "CRE standard 1 % = ₹0.50 cr · UFCE 30–50 % of EBID band: +40 bps" (D03 F5, F15)
 
 
@@ -43,8 +43,8 @@ N004 · Key in fifty, times, one point four, per cent: zero point seven. Seventy
 > 1 C: keys "50 × 1.4 % = 0.7" · 2 B: box "₹0.70 cr = ₹70 lakh" (D03 F5, F15)
 
 
-N005 · And last class's question: a bad loan has both security and a guarantee. Which comes off first?
-> 1 C: card "Security first, or guarantee first?" · 2 H: 3 s
+N005 · And last class's closing question: a bad loan has both security and a guarantee. Which comes off first?
+> 1 C: card "Security first, or guarantee first?" · 2 H: 3 s · H: 4 s
 
 
 N006 · The security. The guarantee covers only the part the security cannot. In chapter three we prove it with real figures.
@@ -56,35 +56,12 @@ N008 · By the end, you will total a three-loan case, handle a guarantee with in
 
 ## Chapter 1 · Read the branch case
 
-N009 · Picture Prakash's desk on thirty-first March. Divya's file holds three overdue loans, and each one needs a provision today.
-> 1 S: chapter card "1 · Read the branch case" · 2 S: three folders "South Bank, Guntur · 31 Mar · illustrative"
 
-
-N010 · Start with the second file, Bala Logistics. It is an N-P-A, a non-performing asset: dues unpaid for more than ninety days.
-> 1 C: card "Bala Logistics (illustrative)" · 2 N: "NPA = overdue > 90 days"
-
-
-N010a · The balance is one hundred twenty lakh. The file says the security's book value is ninety lakh.
-> 1 N: "Outstanding ₹120 L · book value of security ₹90 L"
-
-
-N011 · But the valuer says a sale today would fetch only fifty lakh. And it has been an N-P-A for two and a half years.
-> 1 B: underline "realisable ₹50 L" · 2 N: "NPA age: 2 yrs 6 months"
-
-
-N011a · Book value is what the security was worth on paper when the loan was given. Realisable value is what a sale would actually fetch now.
+N011a · Notice the two security numbers in Bala Logistics: book value is what the security was worth on paper when the loan was given, while realisable value is what a sale would actually fetch now.
 > 1 S: price tag "book ₹90 L" crossed, "would fetch ₹50 L" [F10]
 
 
-N012 · Before any sum, a guess. Is Bala's provision simply forty per cent of one hundred twenty lakh?
-> 1 S: two buttons "40 % × ₹120 L = ₹48 L" · "split secured and unsecured first"
-
-
-N013 · Or do we split the balance into a secured part and an unsecured part first? Keep your answer; we settle it shortly.
-> 1 H: 3 s
-
-
-N014 · Before touching the calculator, read three things in every file: the age as N-P-A, the realisable value, and anything to deduct.
+N014 · Before touching the calculator, read three things in every file: the age as NPA, the realisable value, and anything to deduct.
 > 1 C: card "Scan: age · realisable value · deductions (suspense, cover)" [F10, F15]
 
 
@@ -92,7 +69,7 @@ N015 · Our rule date is thirty-first December, twenty twenty-six. The provision
 > 1 N: "IRACP Directions, 2025 (updated 1 Oct 2026)" [F1]
 
 
-N016 · A new system, E-C-L, expected credit loss, is already issued, but it starts only on first April, twenty twenty-seven.
+N016 · A new system, ECL, expected credit loss, is already issued, but it starts only on first April twenty twenty-seven.
 > 1 C: card "ECL Directions, 2026 · issued 27 Apr 2026 · in force 1 Apr 2027 (issued, coming)" [F1, F19]
 
 
@@ -100,8 +77,8 @@ N016a · So every sum today uses the present rules: a fixed percentage for each 
 > 1 N: "Exam sums: IRACP percentages by class"
 
 
-N017 · Sahana reads the file aloud: ninety lakh book value, fifty lakh realisable. Which figure goes into the sum?
-> 1 C: card "Book ₹90 L or realisable ₹50 L?" · 2 H: 3 s
+N017 · Sahana reads Bala's file aloud: ninety lakh book value, fifty lakh realisable. Which figure goes into the sum?
+> 1 C: card "Book ₹90 L or realisable ₹50 L?" · 2 H: 3 s · H: 4 s
 
 
 N018 · Fifty lakh, the realisable value, estimated realistically. Book value shows what the bank hoped for; realisable value shows what it can actually recover.
@@ -109,19 +86,16 @@ N018 · Fifty lakh, the realisable value, estimated realistically. Book value sh
 
 ## Chapter 2 · Three borrowers, one total
 
-N019 · Why did we set aside Bala's ninety lakh book figure?
-> 1 S: chapter card "2 · Three borrowers, one total" · 2 H: 3 s
 
-
-N020 · Because the sum uses what a sale would fetch today. Now line up all three borrowers on Divya's list.
+N020 · Now line up all three borrowers on Divya's list.
 > 1 S: provision jar + N-P-A ladder (sub-standard → D-one → D-two → D-three → loss) [F10]
 
 
-N021 · Borrower A, Aruna Textiles: balance eighty lakh, an N-P-A for six months, realisable security sixty lakh.
+N021 · Borrower A, Aruna Textiles: balance eighty lakh, an NPA for six months, realisable security sixty lakh.
 > 1 C: card "A · Aruna Textiles: ₹80 L · NPA 6 months · security ₹60 L"
 
 
-N022 · Borrower B, Bala Logistics: one hundred twenty lakh, an N-P-A for two and a half years, realisable security fifty lakh.
+N022 · Borrower B, Bala Logistics: one hundred twenty lakh, an NPA for two and a half years, realisable security fifty lakh.
 > 1 C: card "B · Bala Logistics: ₹120 L · NPA 2 yrs 6 months · security ₹50 L"
 
 
@@ -133,11 +107,11 @@ N023a · It is still sitting in the books.
 > 1 N: "Still in the books"
 
 
-N024 · First question: classify all three. Name A, B and C before I do.
-> 1 S: table "A: ? · B: ? · C: ?" · 2 H: 4 s
+N024 · First question: classify all three. Name A, B, and C before I do.
+> 1 S: table "A: ? · B: ? · C: ?" · 2 H: 4 s · H: 5 s
 
 
-N025 · A is sub-standard: an N-P-A for twelve months or less. Its security is well above ten per cent, so it counts as secured.
+N025 · A is sub-standard: an NPA for twelve months or less. If a sub-standard loan is unsecured from the start, it takes twenty-five per cent; here the security is well above ten per cent, so it counts as secured.
 > 1 N: "A: sub-standard (secured)" [F2, F6]
 
 
@@ -145,7 +119,7 @@ N026 · B spent its first year as sub-standard, then eighteen months in doubtful
 > 1 N: "B: 12 months sub-standard + 18 months doubtful → D-two (1–3 yrs)" [F3, F11]
 
 
-N026a · Keep the clock straight: the doubtful age counts from the day the loan became doubtful, not from the day it became an N-P-A.
+N026a · Keep the clock straight: the doubtful age counts from the day the loan became doubtful, not from the day it became an NPA.
 > 1 S: ladder: sub-standard (12 months) → doubtful clock starts [F3, F11]
 
 
@@ -181,8 +155,8 @@ N034 · Seventy plus twenty: Bala needs ninety lakh. That is almost double the f
 > 1 S: keys "70 + 20 = 90" · 2 B: box "B = ₹90.00 L (not ₹48 L)" [F10, F11]
 
 
-N034a · A quick second one. A D-one loan of sixty lakh, with forty lakh security: what provision?
-> 1 C: card "D-one · ₹60 L · security ₹40 L · provision?" · 2 H: 8 s
+N034a · A quick second one: a D-one loan of sixty lakh with forty lakh security, what is the provision?
+> 1 C: card "D-one · ₹60 L · security ₹40 L · provision?" · 2 H: 8 s · H: 8 s
 
 
 N034b · Twenty lakh unsecured in full, plus forty times twenty-five per cent, ten. Thirty lakh, not fifteen.
@@ -191,12 +165,12 @@ N034b · Twenty lakh unsecured in full, plus forty times twenty-five per cent, t
 N034c · Splitting a doubtful loan into its secured and unsecured parts came up in December twenty twenty-three and again in December twenty twenty-six.
 > 1 C: badge "Doubtful split asked: Dec 2023 · Dec 2026" [F10, F11]
 
-N034d · And July twenty twenty-four gave the date a loan turned N-P-A, not its shelf, so working out the age was part of the sum.
+N034d · And July twenty twenty-four gave the date a loan turned NPA, not its asset class, so working out the age was part of the sum.
 > 1 C: card "Jul 2024: NPA date given → work out the age first" [F3]
 
 
 N035 · Fourth question: Chitra, the forty lakh loss asset still in the books. What rate?
-> 1 C: card "Loss asset in the books: rate?" · 2 H: 3 s
+> 1 C: card "Loss asset in the books: rate?" · 2 H: 3 s · H: 4 s
 
 
 N036 · One hundred per cent. A loss asset should be written off; if it stays in the books, the whole forty lakh is provided.
@@ -207,17 +181,17 @@ N037 · Fifth question: the total. Twelve, plus ninety, plus forty: one hundred 
 > 1 S: keys "12 + 90 + 40 = 142" · 2 B: box "Total provision = ₹142.00 L" · 3 M: node "Asset quality: case drill" added
 
 
-N038 · Gross N-P-A means all bad loans before provisions: two hundred forty lakh here. Net N-P-A is what is left after provisions: ninety-eight lakh.
+N038 · Gross NPA means all bad loans before provisions: two hundred forty lakh here. Net NPA is what is left after provisions: ninety-eight lakh.
 > 1 S: keys "80 + 120 + 40 = 240 · 240 − 142 = 98" · 2 N: "Gross NPA ₹240 L · Net NPA ₹98 L" [F13]
 
 
-N038a · P-C-R, the provisioning coverage ratio, is provisions divided by gross N-P-A. One forty-two over two forty: about fifty-nine per cent.
+N038a · PCR, the provisioning coverage ratio, is provisions divided by gross NPA. One forty-two over two forty: about fifty-nine per cent.
 > 1 S: keys "142 ÷ 240 × 100 = 59.1666" · 2 N: "PCR ≈ 59.17 %" [F13]
 
-N038b · One boundary to guard: provisions on standard loans sit in Schedule five, under other liabilities and provisions. They are never taken off gross N-P-A for net N-P-A, and never added to the top of P-C-R.
+N038b · One boundary to guard: provisions on standard loans sit in Schedule five, under other liabilities and provisions. They are never taken off gross NPA for net NPA, and never added to the top of PCR.
 > 1 C: trap card "Standard provisions (Sch 5): not off gross NPA · not in PCR" [F13]
 
-N038c · Gross N-P-A, net N-P-A and P-C-R were asked in December twenty twenty-three, July twenty twenty-four and December twenty twenty-six.
+N038c · Gross NPA, net NPA, and PCR were asked in December twenty twenty-three, July twenty twenty-four, and December twenty twenty-six.
 > 1 C: badge "Gross / net NPA · PCR: Dec 2023 · Jul 2024 · Dec 2026"
 
 
@@ -226,39 +200,39 @@ N039 · Two for you now, answers aloud.
 
 
 N040 · If Bala had been doubtful for four years, what rate would its fifty lakh secured part take?
-> 1 N: "Q1: doubtful 4 years, secured part?" · 2 H: 4 s
+> 1 N: "Q1: doubtful 4 years, secured part?" · 2 H: 4 s · H: 4 s
 
 
 N041 · One hundred per cent. Beyond three years in doubtful is D-three, and D-three takes everything.
 > 1 N: "D-three: 100 % on both parts" [F11]
 
 
-N042 · And does RBI demand a minimum P-C-R of seventy per cent today?
-> 1 N: "Q2: 70 % PCR compulsory?" · 2 H: 4 s
+N042 · And does RBI demand a minimum PCR of seventy per cent today?
+> 1 N: "Q2: 70 % PCR compulsory?" · 2 H: 4 s · H: 4 s
 
 
-N043 · No. There is no minimum now; each bank decides its own coverage. Seventy per cent was a one-time target for September twenty ten; in the options, it is the trap.
+N043 · No. There is no minimum now; each bank decides its own coverage. Seventy per cent was a one-time target for September twenty ten; in the options, it is the trap. Hold the first rule in one line: always use realisable value, split every doubtful loan, and keep standard provisions out of PCR.
 > 1 N: "No regulatory minimum (IRACP 121) · 70 % = one-time target, Sep 2010 (D03)" [F13] · 2 N: board summary "Doubtful: split first · unsecured 100 % · secured by time in doubtful"
 
 ## Chapter 3 · Suspense, security, then cover
 
-N044 · Divya pulls out an export loan, now sub-standard. It carries cover from E-C-G-C, the Export Credit Guarantee Corporation of India.
+N044 · Divya pulls out an export loan, now sub-standard. It carries cover from ECGC, the Export Credit Guarantee Corporation of India.
 > 1 S: chapter card "3 · Suspense, security, then cover" · 2 C: card "Export loan · sub-standard · ECGC cover 50 %"
 
 
-N044a · E-C-G-C insures banks' export loans: if the exporter fails, it pays part of the loss. Does that cover cut the provision now?
-> 1 H: 3 s
+N044a · ECGC insures banks' export loans: if the exporter fails, it pays part of the loss. Does that cover cut the provision now?
+> 1 H: 3 s · H: 4 s
 
 
-N045 · No. Sub-standard takes fifteen per cent of the whole balance, with security and cover both ignored. E-C-G-C cover counts only once the loan is doubtful.
+N045 · No. Sub-standard takes fifteen per cent of the whole balance, with security and cover both ignored. ECGC cover counts only once the loan is doubtful.
 > 1 N: "Sub-standard: 15 %, no allowance for ECGC or security (IRACP 85) · ECGC deducted only for doubtful (IRACP 110(1))" [F9, F36]
 
 
-N045a · C-G-T-M-S-E cover works differently. That is the Credit Guarantee Fund Trust for Micro and Small Enterprises, a guarantee for small firms' loans.
+N045a · CGTMSE cover works differently. That is the Credit Guarantee Fund Trust for Micro and Small Enterprises, a guarantee for small firms' loans.
 > 1 C: names-first card "CGTMSE = Credit Guarantee Fund Trust for Micro and Small Enterprises" [F17]
 
 
-N045b · Once such a loan is an N-P-A, at any stage, the guaranteed part needs no provision. Only the rest is provided.
+N045b · Once such a loan is an NPA, at any stage, the guaranteed part needs no provision. Only the rest is provided.
 > 1 N: "CGTMSE / CRGFTLIH / NCGTC: no provision on the guaranteed portion once NPA (IRACP 111(1))" [F17]
 
 
@@ -266,15 +240,15 @@ N045c · So a forty lakh sub-standard loan with twenty-four lakh guaranteed: six
 > 1 S: keys "40 − 24 = 16 · 16 × 15 % = 2.4" · 2 N: "₹2.40 L (₹6.00 L without cover)" [F9, F17]
 
 
-N045d · Mix them up and you lose the mark: E-C-G-C, doubtful only; C-G-T-M-S-E, any N-P-A stage.
+N045d · Mix them up and you lose the mark: ECGC counts in doubtful only, while CGTMSE counts at any NPA stage.
 > 1 C: look-alike card "ECGC: doubtful only (para 110) · CGTMSE / CRGFTLIH / NCGTC: any NPA stage (para 111)" [F17, F36]
 
 
-N046 · Now a harder file: Chilakaluripet Castings, an M-S-M-E, from the micro, small and medium enterprises.
+N046 · Now a harder file: Chilakaluripet Castings, an MSME, a micro, small and medium enterprise.
 > 1 S: four-step waterfall · 2 C: card "Chilakaluripet Castings (illustrative) · MSME · D-two · CGTMSE 75 %"
 
 
-N046a · It is in D-two, with seventy-five per cent C-G-T-M-S-E cover.
+N046a · It is in D-two, with seventy-five per cent CGTMSE cover.
 > 1 G: "D-two" · "CGTMSE 75 %"
 
 
@@ -346,20 +320,20 @@ N060 · With security ignored, all fifty-six lakh is unsecured. Seventy-five per
 > 1 S: keys "56 × 75 % = 42 · 56 − 42 = 14" · 2 N: "Loss + CGTMSE = ₹14.00 L (without cover ₹56.00 L)" [F12, F17, F37]
 
 
-N060a · E-C-G-C would not help a loss asset: the rules allow its deduction only for doubtful loans. Then the whole balance is provided.
+N060a · ECGC would not help a loss asset: the rules allow its deduction only for doubtful loans. Then the whole balance is provided.
 > 1 C: card "Loss asset with ECGC cover: no deduction (IRACP 110(1): doubtful only) → 100 %" [F36]
 
 
-N061 · One more warning. L-G-D, loss given default, never enters today's provisioning sums.
+N061 · One more warning. LGD, loss given default, never enters today's provisioning sums.
 > 1 C: trap card "No LGD in an IRACP sum" [F19]
 
 
-N062 · L-G-D belongs to the coming E-C-L system from April twenty twenty-seven. Exam sums under today's rules never use it.
+N062 · LGD belongs to the coming ECL system from April twenty twenty-seven. Exam sums under today's rules never use it.
 > 1 N: "ECL (1 Apr 2027): stages 1 / 2 / 3, PD × LGD × EAD" [F19]
 
 
-N063 · Your turn. Eastern Spices: fifty lakh, two lakh in interest suspense, D-one, realisable security eighteen lakh, fifty per cent E-C-G-C cover.
-> 1 C: card "Eastern Spices (illustrative) · ₹50 L · suspense ₹2 L · D-one · security ₹18 L · ECGC 50 % · provision?" · 2 H: 15 s
+N063 · Your turn. Eastern Spices: fifty lakh, two lakh in interest suspense, D-one, realisable security eighteen lakh, fifty per cent ECGC cover. Work out the provision. Pause the video if you want a moment with your calculator.
+> 1 C: card "Eastern Spices (illustrative) · ₹50 L · suspense ₹2 L · D-one · security ₹18 L · ECGC 50 % · provision?" · 2 H: 15 s · H: 12 s
 
 
 N064 · Fifty minus two, forty-eight. Minus eighteen, thirty lakh unsecured. Cover takes half, so fifteen lakh is uncovered, at one hundred per cent.
@@ -370,16 +344,16 @@ N065 · Eighteen lakh secured at the D-one rate, twenty-five per cent: four poin
 > 1 S: keys "18 × 25 % = 4.5 · 15 + 4.5 = 19.5" · 2 B: box "₹19.50 L" [F11, F16]
 
 
-N066 · If you got twenty point five lakh, the suspense was left in. The order never changes: suspense, then security, then cover.
+N066 · If you got twenty point five lakh, the suspense was left in. Hold the order in one line: suspense first, then realisable security, then guarantee cover.
 > 1 C: card "₹20.50 L ✗ (suspense left in) · order: suspense → security → cover" [F15, F16] · 2 N: board summary "Suspense → security → cover"
 
 ## Chapter 4 · Fix the loan: restructuring
 
 N067 · Krishna Hardware pays half its overdue interest. Can Prakash call it standard again?
-> 1 S: chapter card "4 · Fix the loan: restructuring" · 2 S: road from the branch, first turning "Restructure" · 3 H: 3 s
+> 1 S: chapter card "4 · Fix the loan: restructuring" · 2 S: road from the branch, first turning "Restructure" · 3 H: 3 s · H: 4 s
 
 
-N068 · No. A plain N-P-A goes back to standard only when every rupee overdue, on every facility of that borrower, is paid.
+N068 · No. A plain NPA goes back to standard only when every rupee overdue, on every facility of that borrower, is paid.
 > 1 N: "Plain NPA upgrade: entire arrears, all facilities (IRACP 69, 71)" [F20]
 
 
@@ -387,11 +361,11 @@ N069 · Now suppose a borrower cannot pay everything. The bank restructures: it 
 > 1 C: card "Road 1 · Restructuring (RSA Directions, 2025)" [F21]
 
 
-N070 · A standard loan that is restructured drops to sub-standard at once. An N-P-A that is restructured keeps its class and keeps ageing.
+N070 · A standard loan that is restructured drops to sub-standard at once. An NPA that is restructured keeps its class and keeps ageing.
 > 1 N: "Standard → sub-standard on restructuring · NPA keeps its class, ageing continues (RSA 52–54)" [F21]
 
 
-N071 · When can it climb back? Not on the first payment. It must get through a watch with no default.
+N071 · It cannot climb back on the first payment; it must get through a watch with no default.
 > 1 B: underline "no default"
 
 
@@ -407,7 +381,7 @@ N073a · That is the lowest investment grade, meaning reasonably safe. From five
 > 1 G: "BBB-" · 2 N: "normal bank-loan ratings" [F24]
 
 
-N074 · Small firms, M-S-M-E loans below twenty-five crore, follow a simpler test: one year of clean payment from the first instalment.
+N074 · Small firms, MSME loans below twenty-five crore, follow a simpler test: one year of clean payment from the first instalment.
 > 1 N: "MSME < ₹25 cr: specified period = 1 year from first payment · nothing overdue > 30 days (RSA 6(14), 6(16), 59)" [F23]
 
 
@@ -419,12 +393,12 @@ N075a · A default during either watch means a fresh plan. Fifteen per cent extr
 > 1 N: "Default in the monitoring period or after upgrade before the specified period ends → fresh plan + 15 % additional at the end of the 30-day review period (RSA 61, 62, 64)" [F25, F39]
 
 
-N075b · So ten per cent repaid lets the loan go up; twenty per cent repaid ends the watch. Don't swap them.
+N075b · Hold the two watch numbers apart: ten per cent repaid plus one clean year lifts the loan, while twenty per cent repaid ends the watch.
 > 1 B: board "10 % → upgrade · 20 % → watch ends" [F22, F25]
 
 
 N075c · Quick check. A restructured loan has repaid twelve per cent in its first eight months. Can it be upgraded?
-> 1 C: card "12 % repaid · 8 months · upgrade?" · 2 H: 4 s
+> 1 C: card "12 % repaid · 8 months · upgrade?" · 2 H: 4 s · H: 4 s
 
 
 N075d · Not yet. Ten per cent is done, but one year from the first payment is not. Four more clean months first.
@@ -432,11 +406,11 @@ N075d · Not yet. Ten per cent is done, but one year from the first payment is n
 
 ## Chapter 5 · Court or sale: the code and NARCL
 
-N076 · And if restructuring fails? Road two is the Insolvency and Bankruptcy Code, twenty sixteen, the law for companies that cannot pay their debts.
+N076 · When restructuring fails, road two is the Insolvency and Bankruptcy Code, twenty sixteen, the law for companies that cannot pay their debts.
 > 1 S: chapter card "5 · Court or sale" · 2 S: road, second turning "Tribunal" · 3 C: card "Road 2 · IBC 2016" [F27]
 
 
-N077 · Three can start C-I-R-P, the corporate insolvency resolution process, at the N-C-L-T, the National Company Law Tribunal.
+N077 · Three can start CIRP, the corporate insolvency resolution process, at the NCLT, the National Company Law Tribunal.
 > 1 N: "CIRP at NCLT (appeals NCLAT; regulator IBBI)" [F27]
 
 
@@ -452,11 +426,11 @@ N078 · The tribunal should decide within fourteen days. Once it admits the case
 > 1 N: "Admission within 14 days (s. 7(4)) · s. 14 moratorium" [F28, F30]
 
 
-N078a · No new suits, no sale of the company's assets, and no action under SARFAESI either.
+N078a · No new suits, no sale of the company's assets, and no recovery action under SARFAESI either.
 > 1 C: card "Moratorium bars: suits · transfer of assets · enforcing security, incl. SARFAESI" [F30]
 
 
-N078b · SARFAESI, a law of two thousand two, lets a bank recover a secured loan that is an N-P-A without going to court.
+N078b · SARFAESI, the Securitisation and Reconstruction of Financial Assets and Enforcement of Security Interest Act of two thousand two, lets a bank recover a secured loan that is an NPA without going to court.
 > 1 C: names-first card "SARFAESI = Securitisation and Reconstruction of Financial Assets and Enforcement of Security Interest Act, 2002 · s. 13(2) 60-day notice · s. 13(4) possession, no court" [F40]
 
 N078c · First a sixty-day notice to pay. If the borrower does not, the bank takes the security and sells it.
@@ -483,23 +457,23 @@ N081 · The code was amended again in April twenty twenty-six. Its parts start i
 > 1 C: card "IBC (Amendment) Act, 2026 (Act 6 of 2026, assent 6 Apr 2026): commencement in stages · re-check at the freeze" [F31, F42] · H: 2 s
 
 
-N082 · Road three: sell the bad loan. An A-R-C, an asset reconstruction company, buys bad loans from banks and works to recover them.
+N082 · Road three: sell the bad loan. An ARC, an asset reconstruction company, buys bad loans from banks and works to recover them.
 > 1 S: road, third turning "Sale" · 2 C: card "Road 3 · sale to an ARC" [F35]
 
 
-N082a · N-A-R-C-L, the National Asset Reconstruction Company Limited, is one such A-R-C, set up for very large old loans, above five hundred crore each.
+N082a · NARCL, the National Asset Reconstruction Company Limited, is one such ARC, set up for very large old loans, above five hundred crore each.
 > 1 N: "NARCL: an RBI-registered ARC · accounts > ₹500 cr · about ₹2 lakh crore planned" [F32, F41]
 
 
-N083 · Public sector banks own fifty-one per cent of it. A partner, I-D-R-C-L, the India Debt Resolution Company Limited, does the recovery work.
+N083 · Public sector banks own fifty-one per cent of it. A partner, IDRCL, the India Debt Resolution Company Limited, does the recovery work.
 > 1 N: "NARCL: PSBs 51 % · buys · IDRCL: resolves" [F34]
 
 
-N083a · In I-D-R-C-L, public sector banks and institutions hold forty-nine per cent at most; private lenders hold the rest.
+N083a · In IDRCL, public sector banks and institutions hold forty-nine per cent at most; private lenders hold the rest.
 > 1 N: "IDRCL: PSBs / public FIs ≤ 49 % (at set-up, 2021) · private majority" [F34]
 
 
-N084 · How does N-A-R-C-L pay a bank? Fifteen per cent in cash, eighty-five per cent in security receipts.
+N084 · NARCL pays a bank fifteen per cent in cash and eighty-five per cent in security receipts.
 > 1 B: box "15 % cash + 85 % security receipts (SRs)" [F32]
 
 
@@ -515,124 +489,121 @@ N085a · If recovery falls short of a receipt's face value, the guarantee pays t
 > 1 N: "Invoked on resolution or liquidation · covers face value − realisation" [F33]
 
 
-N086 · Every A-R-C, N-A-R-C-L included, is registered with RBI, needs three hundred crore of its own funds, and must recover within five years, eight at most.
+N086 · Every ARC, NARCL included, is registered with RBI, needs three hundred crore of its own funds, and must recover within five years, eight at most.
 > 1 N: "Every ARC (NARCL too): RBI registration (SARFAESI s. 3) · NOF ₹300 cr · realise in 5 years, Board may extend to 8" [F35, F40, F41]
 
 
-N086a · The difference is the guarantee. Only N-A-R-C-L's receipts carry the government's promise; an ordinary A-R-C's receipts carry none.
+N086a · The difference is the guarantee. Only NARCL's receipts carry the government's promise; an ordinary ARC's receipts carry none.
 > 1 C: contrast card "NARCL = an ARC + GoI guarantee on its SRs · other ARCs: no guarantee" [F33, F35] · 2 M: node "Asset quality: after NPA" added
 
 
-N087 · Two quick ones on the roads after an N-P-A.
+N087 · Two quick ones on the roads after an NPA.
 > 1 C: card (Q1–Q2)
 
 
 N088 · Under which section does a bank file for insolvency, and what is the outer time limit?
-> 1 N: "Q1: section? outer limit?" · 2 H: 4 s
+> 1 N: "Q1: section? outer limit?" · 2 H: 4 s · H: 5 s
 
 
 N089 · Section seven, as a financial creditor. And three hundred thirty days, court time included.
 > 1 N: "s. 7 · 330 days ✓" [F27, F29]
 
 
-N090 · Is N-A-R-C-L outside the A-R-C rules because the government backs it?
-> 1 N: "Q2: NARCL outside the ARC rules?" · 2 H: 4 s
+N090 · Is NARCL outside the ARC rules because the government backs it?
+> 1 N: "Q2: NARCL outside the ARC rules?" · 2 H: 4 s · H: 4 s
 
 
-N091 · No. It is an A-R-C like any other, registered with RBI. Only the guarantee on its receipts sets it apart.
+N091 · No. It is an ARC like any other, registered with RBI. Only the guarantee on its receipts sets it apart. Keep all three roads straight: restructure with a watch, file under section seven with a three-hundred-thirty-day cap, or sell to an ARC.
 > 1 N: "NARCL = registered ARC ✓ · difference: GoI guarantee" [F33, F41] · 2 N: board summary "Restructure (10 % / 20 %) · tribunal (180 / 330) · sale (15 / 85)"
 
 ## Close
 
-N092 · One mixed question. A D-two loan has interest suspense, security and E-C-G-C cover. What comes off first, and can one instalment upgrade it?
-> 1 C: mixed card "1. Order? · 2. Upgrade on one instalment?" · 2 H: 4 s
+N092 · One mixed question. A D-two loan has interest suspense, security, and ECGC cover. What comes off first, and can one instalment upgrade it?
+> 1 C: mixed card "1. Order? · 2. Upgrade on one instalment?" · 2 H: 4 s · H: 5 s
 
 
-N093 · Suspense first, then security, then cover. And no: a plain N-P-A needs every overdue rupee paid; a restructured one needs its watch.
+N093 · Suspense first, then security, then cover. And no: a plain NPA needs every overdue rupee paid; a restructured one needs its watch.
 > 1 N: "Suspense → security → ECGC · entire arrears / monitoring period" [F15, F16, F20, F22]
 
 N093a · Now Divya's last file is the kind the papers set most: December twenty twenty-three, and over and over in December twenty twenty-six, standard and bad loans in one table. South Bank's Guntur branch, thirty-first March twenty twenty-six, in crore.
 > 1 S: case board "South Bank Guntur · 31 Mar 2026 · ₹ cr" · badge "Dec 2023 · Dec 2026 (many)"
 
-N093b · Standard loans: farm credit and individual housing, two hundred; small and micro enterprises, one hundred; medium enterprises, fifty; C-R-E residential housing, forty; ordinary C-R-E, sixty.
+N093b · Standard loans: farm credit and individual housing, two hundred; small and micro enterprises, one hundred; medium enterprises, fifty; CRE residential housing, forty; ordinary CRE, sixty.
 > 1 S: case board adds "Standard: farm + housing 200 · small/micro 100 · medium 50 · CRE-RH 40 · CRE 60"
 
-N093c · Step one: the total standard provision. Mind the medium enterprises.
-> 1 N: "Step 1: total standard provision?" · H: 12 s
+N093c · Step one: pause if you want to jot those five standard-loan amounts down and multiply by each category's rate, minding the medium enterprises. What is the total standard provision?
+> 1 N: "Step 1: total standard provision?" · H: 14 s
 
-N093d · One point eight five crore. Farm and housing, two hundred times zero point two five per cent, zero point five zero. Small and micro, one hundred times zero point two five, zero point two five. Medium, fifty times zero point four zero, zero point two zero. C-R-E residential, forty times zero point seven five, zero point three zero. C-R-E, sixty times one per cent, zero point six zero.
+N093d · One point eight five crore. Farm and housing, two hundred times zero point two five per cent, zero point five zero. Small and micro, one hundred times zero point two five, zero point two five. Medium, fifty times zero point four zero, zero point two zero. CRE residential, forty times zero point seven five, zero point three zero. CRE, sixty times one per cent, zero point six zero.
 > 1 N: "0.50 + 0.25 + 0.20 + 0.30 + 0.60 = 1.85 cr ✓ · medium = 0.40 %" [D03 F3–F5]
 
-N093e · Now the bad loans, given by dates, not labels. Loan one: twenty crore, N-P-A since thirtieth September twenty twenty-five, with no security from the start. Loan two: forty crore, N-P-A since thirty-first March twenty twenty-three, security fifteen crore. Loan three: ten crore, N-P-A since thirty-first March twenty twenty-one, security six crore.
+N093e · Now the bad loans, given by dates, not labels. Loan one: twenty crore, NPA since thirtieth September twenty twenty-five, with no security from the start. Loan two: forty crore, NPA since thirty-first March twenty twenty-three, security fifteen crore. Loan three: ten crore, NPA since thirty-first March twenty twenty-one, security six crore.
 > 1 S: case board adds "L1: 20, NPA 30 Sep 2025, no security ab initio · L2: 40, NPA 31 Mar 2023, sec. 15 · L3: 10, NPA 31 Mar 2021, sec. 6"
 
-N093f · Step two: put each loan on its shelf before any rupee.
-> 1 N: "Step 2: shelves?" · H: 10 s
+N093f · Step two: place each loan in its asset class before calculating any rupee.
+> 1 N: "Step 2: shelves?" · H: 8 s
 
 N093g · Loan one, six months: sub-standard, unsecured from the start, twenty-five per cent. Loan two: one year sub-standard to March twenty twenty-four, then two years doubtful: D-two. Loan three: four years doubtful: D-three.
 > 1 N: "L1 sub-std unsecured 25 % · L2 D2 · L3 D3" [F2, F3, F9]
 
-N093h · Step three: the provision on each, and the total.
-> 1 N: "Step 3: provisions?" · H: 12 s
+N093h · Step three: work out the provision on each, and the total. Pause the video if you want a moment with your calculator.
+> 1 N: "Step 3: provisions?" · H: 14 s
 
 N093i · Forty-six crore. Loan one: twenty times twenty-five per cent, five. Loan two: twenty-five unsecured in full, plus fifteen times forty per cent, six; thirty-one. Loan three: D-three takes all of it, ten.
 > 1 N: "5 + (25 + 6) + 10 = 46 cr ✓" [F9, F10, F11]
 
-N093j · Step four: gross N-P-A, net N-P-A and P-C-R.
-> 1 N: "Step 4: gross · net · PCR?" · H: 10 s
+N093j · Step four: find gross NPA, net NPA, and PCR. Pause the video if you want a moment with your calculator.
+> 1 N: "Step 4: gross · net · PCR?" · H: 12 s
 
-N093k · Gross seventy crore. Net, seventy minus forty-six, twenty-four crore; the one point eight five of standard provision stays out. P-C-R: forty-six, divide, seventy, times one hundred, sixty-five point seven one per cent.
+N093k · Gross seventy crore. Net, seventy minus forty-six, twenty-four crore; the one point eight five of standard provision stays out. PCR: forty-six, divide, seventy, times one hundred, sixty-five point seven one per cent.
 > 1 N: "Gross 70 · net 24 · PCR 46 ÷ 70 = 65.71 % ✓" [F13]
 
-N093l · Then five, all from Divya's kind of files.
-> 1 C: round title "Five from the case files"
-
-N093m · One, with no options: an export loan of ninety lakh, interest suspense six lakh, doubtful for nine months, security thirty-four lakh, E-C-G-C cover sixty per cent. Total provision?
-> 1 N: "Q1: export loan 90 L · suspense 6 · D1 · security 34 · ECGC 60 % → provision?" · H: 12 s
+N093m · Take a short breath before our five quick exam questions. First, no options: an export loan of ninety lakh, interest suspense six lakh, doubtful for nine months, security thirty-four lakh, ECGC cover sixty per cent. What is the total provision? Pause the video if you want a moment with your calculator.
+> 1 N: "Q1: export loan 90 L · suspense 6 · D1 · security 34 · ECGC 60 % → provision?" · H: 14 s
 
 N093n · Twenty-eight and a half lakh. Suspense off: eighty-four. Security off: fifty unsecured. Cover takes sixty per cent, thirty, leaving twenty at one hundred per cent. Plus thirty-four times twenty-five per cent, eight and a half.
 > 1 N: "84 − 34 = 50 · cover 30 → 20 @ 100 % + 34 × 25 % = 8.5 → 28.5 L ✓" [F15, F16, F36]
 
-N093o · Two, with no options: an M-S-M-E loan of forty lakh, interest suspense four lakh, C-G-T-M-S-E cover seventy-five per cent, security now worth three lakh. Provision?
-> 1 N: "Q2: MSME 40 L · suspense 4 · CGTMSE 75 % · security 3 L → provision?" · H: 10 s
+N093o · Two, no options: an MSME loan of forty lakh, interest suspense four lakh, CGTMSE cover seventy-five per cent, security now worth three lakh. What is the provision? Pause the video if you want a moment with your calculator.
+> 1 N: "Q2: MSME 40 L · suspense 4 · CGTMSE 75 % · security 3 L → provision?" · H: 14 s
 
 N093p · Nine lakh. Three lakh is under ten per cent of the loan, so it is a loss asset and the security is ignored. Thirty-six after suspense; the cover takes twenty-seven; nine is provided in full.
 > 1 N: "3 < 10 % → loss · 36 − 27 = 9 L ✓" [F8, F38, F17, F37]
 
-N093q · Three: a loan turned N-P-A on thirty-first December twenty twenty-two. On thirty-first March twenty twenty-six, which shelf?
+N093q · Third: a loan turned NPA on thirty-first December twenty twenty-two. On thirty-first March twenty twenty-six, which asset class is it in?
 > 1 N: "Q3: NPA 31 Dec 2022 → shelf on 31 Mar 2026?" · H: 6 s
 
 N093r · D-two. Sub-standard to December twenty twenty-three, then two years and three months in doubtful.
 > 1 N: "Sub-std to Dec 2023 · 27 m doubtful → D2 ✓" [F3, F11]
 
-N093s · Four, with no options: gross N-P-As two hundred fifty crore, specific provisions one hundred fifty, standard provisions twenty. P-C-R?
+N093s · Four, no options: gross NPAs two hundred fifty crore, specific provisions one hundred fifty, standard provisions twenty. What is PCR?
 > 1 N: "Q4: gross 250 · specific 150 · standard 20 → PCR?" · H: 6 s
 
 N093t · Sixty per cent. One fifty over two fifty; the twenty of standard provisions stays out.
 > 1 N: "150 ÷ 250 = 60 % ✓" [F13]
 
 N093u · Five: a one-hundred-fifty-crore loan was restructured. Fourteen months after the first repayment began, twelve per cent of it is repaid, no default, and one agency rates it double B plus. Can it be upgraded?
-> 1 N: "Q5: ₹150 cr restructured · 12 % repaid · 14 m · BB+ → upgrade?" · H: 6 s
+> 1 N: "Q5: ₹150 cr restructured · 12 % repaid · 14 m · BB+ → upgrade?" · H: 5 s
 
 N093v · No. From one hundred crore, the rating must be investment grade, triple B minus or better. Double B plus is below that.
 > 1 N: "No · ≥ ₹100 cr needs BBB− or better ✓" [F22, F24]
 
 
 N094 · Now explain today to Sahana as if she missed it: the case steps, then the three roads. Say it aloud before I recap.
-> 1 S: Module D mind map, asset-quality branch with 3 empty boxes · 2 H: 5 s
+> 1 S: Module D mind map, asset-quality branch with 3 empty boxes · 2 H: 5 s · H: 5 s
 
 
 N095 · Three classes, the doubtful split, suspense then security then cover; and three roads: restructure, tribunal, sale.
 > 1 M: the 3 nodes light up ("case drill · restructuring · after NPA") · 2 C: card "You can now: total a case · cover and suspense · restructuring · IBC · NARCL"
 
 
-N097 · For homework: N-A-R-C-L buys a pool of bad loans for six hundred crore. How much comes as cash, and how much as receipts?
+N097 · One practice sum before next class: NARCL buys a pool of bad loans for six hundred crore. Work out how much comes as cash, and how much as security receipts.
 > 1 C: homework card "NARCL buys for ₹600 cr: cash? SRs?"
 
 
-N098 · And a question for next class: rates rise one per cent. Why does one bank's profit rise while a bank of the same size loses?
+N098 · And one puzzle to bring with you: when interest rates rise one per cent, why one bank's profit climbs while another bank of the exact same size loses.
 > 1 C: preview card "Rates +1 %: bank A gains, bank B loses. Why?"
 
 
-N099 · [warmly] Three files, two guarantees and three roads out: that is the bad-loan story told. Mr. Venkat from treasury picks up the rate question.
+N099 · Three files, two guarantees, and three roads out: that is the bad-loan story told. Mr. Venkat from treasury picks up the rate question next.
 > 1 S: notebook closes

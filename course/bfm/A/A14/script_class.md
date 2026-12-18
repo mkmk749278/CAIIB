@@ -44,22 +44,22 @@
 
 ## Warm-up
 
-N001 · [warmly] Hello, all of you. Today our exporter sells what she's owed, and we see who keeps the risk.
+N001 · Two exporters walk into your branch on the same morning, both wanting their money today without carrying the buyer's risk. Today we see how they sell what they're owed.
 > 0 C: rule-version card · 1 S: notebook page; title "A14 · Selling what you're owed"
 
-N002 · First, homework. Bill selling eighty-six point two, fifty thousand dollars, thirty days at ten point nine five. The total?
-> 1 S: A13's homework card · H: 8 s
+N002 · First, last class's homework. Bill selling eighty-six point two, fifty thousand dollars, thirty days at ten point nine five. The total?
+> 1 S: A13's homework card · H: 6 s
 
 N003 · Forty-three lakh ten thousand, plus thirty-eight thousand seven hundred ninety. Forty-three lakh forty-eight thousand seven hundred ninety rupees.
 > 1 S: keys "50000 × 86.2 = 4310000 · × 10.95 % = × 30 = ÷ 365 = 38790 · + 4310000 = 4348790" · 2 N: "homework ✓"
 
-N004 · Now, two exporters. Our Tiruppur exporter sells shirts every month to about twenty buyers in Europe, on ninety days.
+N004 · Put both exporters on the board. First, our Tiruppur exporter sells shirts every month to about twenty buyers in Europe, on ninety days.
 > 1 S: the export road; many small invoice cards, "20 buyers · 90 days · open account · illustrative"
 
 N005 · And a machine maker in Coimbatore sells one machine to Nairobi: two million dollars, paid over five years.
 > 1 S: a single large bill "USD 2 m · 10 half-yearly notes · 5 years · illustrative"
 
-N006 · Both want their money now, and neither wants the buyer's risk. Can they sell what they're owed?
+N006 · Both want cash today, and neither wants the buyer's risk. Can they sell what they're owed?
 > 1 S: a backpack labelled "buyer's risk" on each exporter · H: 3 s
 
 N007 · Yes. Selling receivables, the money owed to you: for many small ones, factoring. For one big deferred deal, forfaiting.
@@ -68,8 +68,8 @@ N007 · Yes. Selling receivables, the money owed to you: for many small ones, fa
 N008 · Remember our export bill discounting class? The bank discounted her bill; if the buyer didn't pay, it came back to her. That's recourse.
 > 1 S: A12's discounted bill; an arrow back to the exporter, label "recourse"
 
-N008a · Forfaiting: with recourse, like that discount? Or without? Keep your answer.
-> 1 S: two buttons "with recourse" · "without recourse" · H: 3 s
+N008a · Here's your call: is forfaiting with recourse, like that bank discount, or without recourse? Hold your guess, we'll check when we reach Coimbatore.
+> 1 S: two buttons "with recourse" · "without recourse" · H: 4 s
 
 N009 · Factoring, status holders and the Diamond Dollar Account: all asked in recent papers.
 > 1 N: "asked: factoring committee Dec 2023 · DDA Dec 2023 · status-holder write-off Dec 2024" [Leads]
@@ -94,16 +94,16 @@ N013a · Collects from the buyers. And, without recourse, protects her from bad 
 N014 · With recourse, if a buyer doesn't pay, the factor comes back to the seller. Without recourse, it can't.
 > 1 S: the risk backpack: with recourse it stays on the exporter; without recourse it moves to the factor [F5]
 
-N015 · Banks may also offer limited recourse. And the bank books its exposure on whoever carries the risk.
+N015 · Banks may also offer limited recourse. And the bank books its exposure on whoever carries the risk. Hold this one line: recourse follows the risk: with recourse on seller, without on buyer.
 > 1 C: card "with recourse → exposure on the assignor (seller) · without → on the debtor (buyer) · international → on the import factor · limited → per agreement · without-recourse limits: Board-approved" [F5] · 2 B: underline "whoever carries the risk"
 
-N016 · Who may factor? Banks, without registering under the Factoring Regulation Act. And N-B-F-C factors — non-banking financial company factors — registered with R-B-I.
+N016 · Who may factor? Banks, without registering under the Factoring Regulation Act. And NBFC factors, non-banking financial company factors, registered with RBI.
 > 1 C: card "banks: departmentally or via a subsidiary, no FRA registration · NBFC-Factor: RBI CoR under FRA · NBFC-ICC with ₹1,000 cr+ assets may also be registered" [F3]
 
-N017 · An N-B-F-C factor must earn at least half its income from factoring, and keep at least half its assets in it.
+N017 · An NBFC factor must earn at least half its income from factoring, and keep at least half its assets in it.
 > 1 C: card "NBFC-Factor: factoring assets ≥ 50 % of total assets AND factoring income ≥ 50 % of gross income · NOF: ₹5 cr (old) → ₹7 cr (from 31 Mar 2025, in force at the cut-off) → ₹10 cr by 31 Mar 2027 (issued, coming)" [F4]
 
-N017a · Quick one. Is factoring only for exporters?
+N017a · Quick check: is factoring only for exporters?
 > 1 S: two buttons "only exports" · "domestic too" · H: 3 s
 
 N018 · No. Domestic factoring is common: one Indian firm selling to another. Export factoring is one kind.
@@ -115,8 +115,8 @@ N019 · For exports, two factors usually work together: the export factor here, 
 N019a · The invoice tells the buyer: pay the import factor. Under the twenty twenty-six rules, each bank's own policy covers export and import factoring.
 > 1 C: card "how it works (old Export MD A.13, superseded): invoice notation 'pay the import factor'; export factor closes the bill in EDPMS · today: AD's policy & SOP must cover export and import factoring (2026 reg 19)" [F8]
 
-N020 · Now a sum. This month she assigns sixty thousand dollars of invoices. The factor advances eighty per cent at once. How much?
-> 1 S: sum card "USD 60,000 · advance 80 % · illustrative (the share is a commercial term)" · H: 8 s
+N020 · Now a sum on the board. This month she assigns sixty thousand dollars of invoices. The factor advances eighty per cent at once. How much?
+> 1 S: sum card "USD 60,000 · advance 80 % · illustrative (the share is a commercial term)" · H: 4 s
 
 N021 · Forty-eight thousand. Now her costs. Fee: half a per cent of the invoices. Interest: seven per cent a year on the advance, for ninety days.
 > 1 S: keys "60000 × 80 % = 48000" · 2 S: sum card "fee 0.5 % × 60,000 · interest 48,000 × 7 % × 90 ÷ 360"
@@ -124,22 +124,22 @@ N021 · Forty-eight thousand. Now her costs. Fee: half a per cent of the invoice
 N021a · Note: three sixty. Dollar interest counts a year as three hundred sixty days; rupees, as in our last two classes, three sixty-five.
 > 1 C: card "US dollar (and most foreign currencies): ÷ 360 · rupee: ÷ 365 (A12, A13)" [numericals]
 
-N021b · When the buyers pay, the factor keeps its advance, fee and interest. What does she get then?
-> 1 S: the buyers' money arrives at the factor box · H: 15 s
+N021b · When the buyers pay, the factor keeps its advance, fee and interest. Pause if you need a moment on your calculator: what does she get then?
+> 1 S: the buyers' money arrives at the factor box · H: 12 s
 
 N022 · Fee, three hundred. Interest, eight hundred forty: on the advance, forty-eight thousand, not on sixty. She gets ten thousand eight hundred sixty more.
 > 1 S: keys "60000 × 0.5 % = 300 · 48000 × 7 % = × 90 = ÷ 360 = 840 · 60000 − 48000 − 300 − 840 = 10860" · 2 B: box "USD 10,860" · trap card "60,000 × 7 % × 90 ÷ 360 = 1,050 ✗ (interest on the invoice)" [numericals Q1]
 
-N023 · One Indian answer for small sellers: T-REDS, the Trade Receivables Discounting System.
+N023 · One Indian answer for small sellers: TReDS, the Trade Receivables Discounting System.
 > 1 C: card "TReDS = an electronic platform for factoring MSME sellers' receivables through many financiers · RBI TReDS Directions 2026" [F10]
 
-N024 · The seller must be an M-S-M-E. Financiers bid, the seller picks the best bid, and it's without recourse to the seller.
+N024 · The seller must be an MSME. Financiers bid, the seller picks the best bid, and it's without recourse to the seller.
 > 1 S: one invoice, three financiers bidding · 2 C: card "seller = MSME · without recourse to the seller · buyer's payment on the due date unconditional once accepted · assignment filed with CERSAI" [F10]
 
-N024a · And the idea goes back to R-B-I's study group of nineteen eighty-eight, under C. S. Kalyanasundaram.
+N024a · And the idea goes back to RBI's study group of nineteen eighty-eight, under C. S. Kalyanasundaram.
 > 1 C: card "1988 · RBI Study Group for Examining Introduction of Factoring Services in India · chair C. S. Kalyanasundaram · FRA 2011 · TReDS 2014 → Directions 2026" [F11]
 
-N024b · That name came up in December twenty twenty-three as a direct one-liner, planted among other R-B-I committees. Factoring in India: Kalyanasundaram.
+N024b · That name came up in December twenty twenty-three as a direct one-liner, planted among other RBI committees. Factoring in India: Kalyanasundaram.
 > 1 S: badge "Dec 2023: factoring committee?" · "Kalyanasundaram ✓" among other committee names greyed
 
 N025 · Who carries what, tested. One. Without recourse, on whom does the bank book its exposure?
@@ -148,15 +148,15 @@ N025 · Who carries what, tested. One. Without recourse, on whom does the bank b
 N025a · The debtor, the buyer. Two, a licensing question. Must a bank register under the Factoring Act to factor?
 > 1 N: "the debtor ✓" · H: 3 s
 
-N026 · No; banks are exempt. The word that decides the risk: recourse.
+N026 · No; banks are exempt. Hold that line again: recourse follows the risk: with recourse on seller, without on buyer.
 > 1 N: "banks exempt from FRA registration ✓" · 2 S: chapter-one parts dim to grey
 
 ## Chapter 2 · Forfaiting
 
-N027 · Now the other tools. But first: on T-REDS, who must the seller be?
+N027 · Now the other tool. First: on TReDS, who must the seller be?
 > 1 S: chapter title "2 · Forfaiting" · H: 3 s
 
-N028 · An M-S-M-E. Now Coimbatore. Two million dollars in ten promissory notes, the buyer's written promises to pay: two hundred thousand each, every six months.
+N028 · An MSME. Now Coimbatore. Two million dollars in ten promissory notes, the buyer's written promises to pay: two hundred thousand each, every six months.
 > 1 S: ten note cards in a row, "USD 200,000 each · every 6 months · 5 years"
 
 N029 · Each note carries an aval: the Nairobi buyer's bank signs on the note itself, guaranteeing payment.
@@ -174,14 +174,14 @@ N032 · So the risks leave the exporter: the buyer, the buyer's country, the int
 N033 · Usually: one big deal, about six months to five years or more, up to the full value, at a fixed rate.
 > 1 C: card "usually: one large deal (capital goods, projects) · ~6 months to 5+ years · up to 100 % · fixed rate · market practice, not RBI figures" [F14]
 
-N034 · First note, for two hundred thousand dollars, due in one hundred eighty days. Discount six point four per cent a year, three-sixty-day year. What does Coimbatore receive?
-> 1 S: sum card "USD 200,000 × 6.4 % × 180 ÷ 360" · H: 10 s
+N034 · First note, for two hundred thousand dollars, due in one hundred eighty days. Discount six point four per cent a year, three-sixty-day year. Pause if you want a moment on your calculator: what does Coimbatore receive?
+> 1 S: sum card "USD 200,000 × 6.4 % × 180 ÷ 360" · H: 12 s
 
 N035 · Discount, six thousand four hundred. It receives a hundred ninety-three thousand six hundred dollars, today, with no risk left.
 > 1 S: keys "200000 × 6.4 % = × 180 = ÷ 360 = 6400 · 200000 − 6400 = 193600" · 2 B: box "USD 193,600" [numericals Q2]
 
-N036 · Your turn. The second note, due in three hundred sixty days, same rate. Pause me if you need.
-> 1 S: sum card "USD 200,000 × 6.4 % × 360 ÷ 360" · H: 15 s
+N036 · Your turn. The second note, due in three hundred sixty days, same rate. Pause if you need a moment.
+> 1 S: sum card "USD 200,000 × 6.4 % × 360 ÷ 360" · H: 10 s
 
 N037 · Twelve thousand eight hundred off. A hundred eighty-seven thousand two hundred dollars.
 > 1 S: keys "200000 × 6.4 % = 12800 · 200000 − 12800 = 187200" · 2 B: box "USD 187,200" [numericals V]
@@ -195,10 +195,10 @@ N038 · Three charges. A commitment fee, from the promise until the notes are bo
 N039 · The deal falls through. Does Coimbatore get its commitment fee back?
 > 1 S: the commitment-fee coin; a torn contract · H: 3 s
 
-N040 · Usually not. The forfaiter kept money ready for it. [lightly] Keeping money ready isn't free.
+N040 · Usually not. The forfaiter kept money ready for it, and keeping money ready isn't free.
 > 1 C: trap card "'commitment fee refunded if the deal is cancelled' ✗ · usually not refunded ✓ (market practice)" [F15]
 
-N041 · Who forfaits in India? EXIM Bank and authorised dealer banks. The I-C-C's forfaiting rules, U-R-F eight hundred, apply only if the contract says so.
+N041 · Who forfaits in India? EXIM Bank and authorised dealer banks. The ICC's Uniform Rules for Forfaiting, URF eight hundred, apply only if the contract says so.
 > 1 C: card "EXIM Bank, AD Cat-I banks (old Export MD A.12, superseded 1 Oct 2026; business continues) · ICC URF 800 (from 1 Jan 2013): apply only if the contract says so" [F12, F16]
 
 N042 · Now the full comparison. Fill it in your head first.
@@ -216,42 +216,42 @@ N045 · Factoring versus forfaiting. One. Forfaiting: with or without recourse?
 N045a · Without. Two, the service side. Which one gives sales-ledger management?
 > 1 N: "without recourse ✓" · H: 3 s
 
-N046 · Factoring. A picture that sorts them: many small, factoring; one big avalised deal, forfaiting.
+N046 · Factoring. Write one clean rule beside it: many small is factoring, one big avalised deal is forfaiting.
 > 1 N: "factoring ✓" · 2 S: chapter-two parts dim to grey
 
 ## Chapter 3 · What exporters get: Gold Card, status, accounts
 
-N047 · Last, the exporter's privileges. The fee charged from the forfaiter's promise till the purchase?
+N047 · Last, the exporter's privileges. First: the fee charged from the forfaiter's promise till the purchase?
 > 1 S: chapter title "3 · What exporters get" · H: 3 s
 
-N048 · The commitment fee. Now, what does a bank give its best exporters? R-B-I's Gold Card scheme.
+N048 · The commitment fee. Now, what does a bank give its best exporters? RBI's Gold Card scheme.
 > 1 S: a gold card with the exporter's name · 2 C: card "Gold Card Scheme for Exporters (asked for in the Exim Policy, Jan 2004; RBI scheme, 2004) · now in Credit Facilities Directions 2025, ch. XV" [F20]
 
 N049 · Who gets one? Creditworthy exporters with a good track record, small ones included, on the bank's own criteria.
 > 1 C: card "eligible: creditworthy, good track record, incl. MSME · bank's criteria" [F17]
 
-N050 · Two are kept out. First, exporters on E-C-G-C's Specific Approval List. E-C-G-C insures export credit; this list holds exporters it covers only case by case.
+N050 · Two are kept out. First, exporters on ECGC's Specific Approval List. ECGC insures export credit; this list holds exporters it covers only case by case.
 > 1 N: "ECGC = Export Credit Guarantee Corporation of India (A15) · SAL = exporters ECGC covers only with its specific approval"
 
 N050a · Second, those with overdue bills above ten per cent of last year's turnover.
 > 1 C: card "NOT for: ECGC Specific Approval List (SAL) · overdue bills > 10 % of previous year's turnover" [F17] · 2 B: circle "10 %"
 
 N051 · The limits: in principle for three years, renewed automatically. Plus a standby. How much?
-> 1 S: limit bar "assessed limit" + a dotted extension "standby ?" · H: 3 s
+> 1 S: limit bar "assessed limit" + a dotted extension "standby ?" · H: 4 s
 
-N052 · Not less than twenty per cent of the assessed limit, for sudden orders.
+N052 · Not less than twenty per cent of the assessed limit, for sudden orders. Say it in one short line: Gold Card means three years, twenty per cent standby, clean list.
 > 1 C: card "in-principle limit 3 years, automatic renewal · standby ≥ 20 % of assessed limit · seasonal: peak / off-peak" [F18] · 2 B: underline "not less than"
 
 N053 · Speed: twenty-five days for a fresh application, fifteen for renewal, seven for an ad hoc limit.
 > 1 C: card "decide in 25 days (fresh) · 15 (renewal) · 7 (ad hoc)" [F18]
 
-N054 · And: preference for P-C-F-C, foreign currency packing credit. Collateral, and E-C-G-C's cover for the bank, may be waived.
+N054 · And: preference for PCFC, foreign currency packing credit. Collateral, and ECGC's cover for the bank, may be waived.
 > 1 C: card "preference in PCFC · priority for FCNR(B)-funded loans · collateral and ECGC's cover for the bank (ECIB) may be waived" [F18]
 
 N054a · And the rate is no higher than the bank's normal export-credit rate.
 > 1 C: card "rate ≤ bank's general export-credit rate · lower charges · FC credit cards for urgent payments" [F18] · H: 3 s
 
-N055 · Now, status holders. The government, through D-G-F-T, recognises top exporters by their export performance.
+N055 · Now, status holders. The government, through DGFT, the Directorate General of Foreign Trade, recognises top exporters by their export performance.
 > 1 C: card "status holder: recognised by DGFT under FTP 2023 · any exporter with an IEC · current + preceding 3 years (gems & jewellery: 2)" [F21]
 
 N056 · Five ranks, in million dollars: three, fifteen, fifty, two hundred, eight hundred. One Star Export House to Five Star.
@@ -269,8 +269,8 @@ N057b · And they may export goods free, to promote sales: up to one crore rupee
 N058 · Micro and small firms' exports count double, but only towards the One Star rank.
 > 1 N: "double weightage → One Star only (micro & small, ISO/BIS, North-East, J&K, Ladakh…)" [F22]
 
-N059 · In December twenty twenty-four, papers asked whether a status holder can write off ten per cent of its bills itself. Today?
-> 1 S: card "Dec 2024: status holder self write-off 10 %?" · H: 3 s
+N059 · In December twenty twenty-four, papers asked whether a status holder can write off ten per cent of its bills itself. Is that still the rule today?
+> 1 S: card "Dec 2024: status holder self write-off 10 %?" · H: 4 s
 
 N060 · That was the old rule: ten per cent of the previous calendar year's realisations for status holders, five per cent for others.
 > 1 C: trap card "'status holder self write-off 10 %, others 5 %' ✗ old Export MD" [F24]
@@ -284,19 +284,19 @@ N060a · And where the shipping bill is up to ten lakh rupees, the exporter's ow
 N064 · Now, the Hamburg buyer pays. Must our exporter convert every dollar to rupees at once?
 > 1 S: dollars arriving at the counter · H: 3 s
 
-N065 · No. She may keep it in an E-E-F-C account, the Exchange Earners' Foreign Currency account.
+N065 · No. She may keep it in an EEFC account, the Exchange Earners' Foreign Currency account.
 > 1 C: card "EEFC: 100 % of foreign-exchange earnings (export proceeds, export advances, professional fees) · not loans or investments" [F30]
 
 N065b · Any person resident in India, an individual, a firm or a company, can open one with an authorised dealer here, and credit up to one hundred per cent of eligible foreign-exchange earnings.
 > 1 N: "EEFC: any resident (individual, firm, company) · up to 100 % of eligible earnings"
 
-N065c · Export proceeds, export advances, professional earnings: yes. Foreign loans or investments, and E-C-G-C claims paid in rupees: no.
+N065c · Export proceeds, export advances, professional earnings: yes. Foreign loans or investments, and ECGC claims paid in rupees: no.
 > 1 N: two columns "✓ export proceeds, advances, professional fees" | "✗ loans, investments, ECGC claims in rupees"
 
-N065a · Does it earn interest, like a savings account?
+N065a · Does an EEFC account earn interest, like a savings account?
 > 1 S: two buttons "earns interest" · "no interest" · H: 3 s
 
-N066 · No. It pays no interest. And no loans against the balance. Rupees taken out can't be put back.
+N066 · No. It pays no interest. And no loans against the balance. Rupees taken out can't be put back. Keep this line with you: EEFC parks dollars, pays no interest, backs no loan.
 > 1 C: card "non-interest-bearing account · NO fund- or non-fund-based credit against EEFC balances · rupee withdrawals can't be put back · a month's credits converted by the end of the next month (after approved uses, forward commitments) · may repay packing credit" [F30] · 2 B: circle "no loans against it"
 
 N066a · And a month's credits must be converted to rupees by the last day of the next month, after approved uses and forward commitments. It is a parking place for trade money, not a permanent dollar store.
@@ -305,7 +305,7 @@ N066a · And a month's credits must be converted to rupees by the last day of th
 N067 · She may also keep an account abroad for export money. Use it for imports, or bring it home by the end of next month.
 > 1 C: card "exporter's FCA abroad: receive export value / advances · use for imports or repatriate by end of next month · 3 months if the bank is in an IFSC" [F31]
 
-N067a · Three months, if that bank is in an I-F-S-C, like GIFT City.
+N067a · Three months, if that bank is in an International Financial Services Centre, IFSC, like GIFT City.
 > 1 B: circle "3 months · IFSC"
 
 N068 · Diamond traders have their own: the Diamond Dollar Account, for firms dealing in rough, cut or polished diamonds, or diamond and gold jewellery.
@@ -317,10 +317,10 @@ N068a · To qualify: a three-year track record, and an average annual turnover o
 N068b · Notice the word average: one slow year is fine if the three-year average reaches three crore. And the date trap: older books say a two-year track record; the foreign-exchange rules made it three years in April twenty twenty-five. Answer three; if the options offer only two, that question was set on the old rule, so pick two.
 > 1 S: trap card "2-year track record: old (FEMA text 3 years since 29 Apr 2025) · only 2 offered → pick it" · underline "average" [F32]
 
-N068c · A firm can hold up to five Diamond Dollar Accounts in all. Each is a U-S dollar current account: no interest, and the bank keeps C-R-R and S-L-R on it.
+N068c · A firm can hold up to five Diamond Dollar Accounts in all. Each is a US dollar current account: no interest, and the bank keeps CRR and SLR on it.
 > 1 N: "up to 5 DDAs in all · USD current account · no interest · CRR + SLR"
 
-N068d · A Diamond Dollar Account holder cannot maintain other foreign currency accounts, except an E-E-F-C account.
+N068d · A Diamond Dollar Account holder cannot maintain other foreign currency accounts, except an EEFC account.
 > 1 N: tag "no other FC account, except EEFC"
 
 N068e · Diamond Dollar Account questions came up in June twenty twenty-five, and many times in December twenty twenty-six.
@@ -338,52 +338,52 @@ N070a · In the exam, answer by today's rule. If the options offer only the old 
 N071 · Privileges, tested. One. The Gold Card standby limit?
 > 1 S: card "standby?" · H: 3 s
 
-N071a · Not less than twenty per cent. Two, a near miss. A jeweller: three years' record, but two and a half crore turnover. Diamond Dollar Account?
-> 1 N: "≥ 20 % ✓" · H: 3 s
+N071a · Not less than twenty per cent. Two, a near miss. A jeweller: three years' record, but two and a half crore turnover. Does she qualify for a Diamond Dollar Account?
+> 1 N: "≥ 20 % ✓" · H: 4 s
 
-N072 · No; turnover must be at least three crore. Who gives what: Gold Card, bank; status, D-G-F-T; E-E-F-C holds, never lends.
+N072 · No; turnover must be at least three crore. Who gives what: Gold Card, bank; status, DGFT; and keep the short rule, EEFC parks dollars, pays no interest, backs no loan.
 > 1 N: "no: avg turnover < ₹3 cr ✓" · 2 S: chapter-three parts dim to grey
 
-N072a · Now a branch case in today's style. You are at South Bank's Surat forex desk. Surat Star Gems, a four-year-old diamond exporter, wants to open two new Diamond Dollar Accounts with your bank, one of them as an interest-bearing dollar deposit, and also wants to park a four hundred thousand dollar export receipt in an E-E-F-C account.
+N072a · Now a branch case in today's style. You are at South Bank's Surat forex desk. Surat Star Gems, a four-year-old diamond exporter, wants to open two new Diamond Dollar Accounts with your bank, one of them as an interest-bearing dollar deposit, and also wants to park a four hundred thousand dollar export receipt in an EEFC account.
 > 1 S: title "Branch case · South Bank Surat" · card "Surat Star Gems · 4 years · wants 2 DDAs (one interest-bearing) · EEFC for $400,000"
 
 N072b · They already hold four Diamond Dollar Accounts with another bank. Their export turnover for the last three licensing years was two point four crore, three point one crore, and three point eight crore rupees.
 > 1 N: "4 DDAs elsewhere · turnover 2.4 · 3.1 · 3.8 crore"
 
-N072c · Step one: do they pass the turnover test?
+N072c · Step one: do they pass the turnover test? Pause the video if you want a moment with your calculator.
 > 1 S: "Step 1: turnover test?" · H: 10 s
 
 N072d · Two point four, plus three point one, plus three point eight: nine point three. Divided by three: three point one crore. Above three crore, and four years clears the track record. They qualify.
 > 1 N: keys "2.4 + 3.1 + 3.8 = 9.3 ÷ 3 = 3.1" · "≥ 3 crore ✓"
 
 N072e · Step two: they already hold four Diamond Dollar Accounts elsewhere and want two more. How many can your branch actually open?
-> 1 S: "Step 2: how many can you open?" · H: 6 s
+> 1 S: "Step 2: how many can you open?" · H: 4 s
 
 N072f · Only one. Five is the limit in all, wherever the accounts are held.
 > 1 N: "4 + 1 = 5 → one"
 
 N072g · Step three: can your branch accept their request to keep that new Diamond Dollar Account as an interest-bearing deposit?
-> 1 S: "Step 3: interest-bearing DDA?" · H: 5 s
+> 1 S: "Step 3: interest-bearing DDA?" · H: 4 s
 
-N072h · No. It can only be a dollar current account with no interest, and your branch keeps C-R-R and S-L-R on the balance.
+N072h · No. It can only be a dollar current account with no interest, and your branch keeps CRR and SLR on the balance.
 > 1 N: "✗ current account, no interest · CRR + SLR"
 
-N072i · Step four: on the four hundred thousand dollar export receipt, how much can go into their E-E-F-C account, and can your branch sanction a rupee overdraft against that balance?
-> 1 S: "Step 4: how much into EEFC? overdraft?" · H: 6 s
+N072i · Step four: on the four hundred thousand dollar export receipt, how much can go into their EEFC account, and can your branch sanction a rupee overdraft against that balance?
+> 1 S: "Step 4: how much into EEFC? overdraft?" · H: 5 s
 
-N072j · All four hundred thousand, one hundred per cent, with unused credits converted by the end of the next month. And no overdraft: no fund-based or non-fund-based credit against E-E-F-C balances.
+N072j · All four hundred thousand, one hundred per cent, with unused credits converted by the end of the next month. And no overdraft: no fund-based or non-fund-based credit against EEFC balances.
 > 1 N: "$400,000 (100 %) ✓ · overdraft ✗"
 
 ## Close
 
 N073 · Quick mix. One. A machine sold on five-year avalised notes, no recourse wanted. Which product?
-> 1 S: story card · H: 6 s
+> 1 S: story card · H: 3 s
 
 N074 · Forfaiting. Two. Twenty buyers, ninety days, someone to chase them. Which product?
-> 1 N: "forfaiting ✓" · H: 6 s
+> 1 N: "forfaiting ✓" · H: 3 s
 
-N075 · Factoring. Three. An exporter on E-C-G-C's Specific Approval List. Gold Card?
-> 1 N: "factoring ✓" · H: 6 s
+N075 · Factoring. Three. An exporter on ECGC's Specific Approval List. Gold Card?
+> 1 N: "factoring ✓" · H: 3 s
 
 N076 · No.
 > 1 N: "no ✓"
@@ -391,59 +391,59 @@ N076 · No.
 N076a · Before the closing map, five past-exam questions, fresh numbers, mixed formats.
 > 1 S: title "Past-exam round · 5 questions"
 
-N076b · One, direct fact. Which R-B-I study group of nineteen eighty-eight recommended introducing factoring services in India?
-> 1 S: Q1 card "1988 study group on factoring?" · H: 5 s
+N076b · One, direct fact. Which RBI study group of nineteen eighty-eight recommended introducing factoring services in India?
+> 1 S: Q1 card "1988 study group on factoring?" · H: 4 s
 
 N076c · The C. S. Kalyanasundaram study group.
 > 1 N: "C. S. Kalyanasundaram"
 
-N076d · Two, no options. An exporter's foreign currency account is with a bank in GIFT City, an I-F-S-C. Unused export money must be used or brought home within how long?
-> 1 S: Q2 card "exporter's FCA in an IFSC: repatriate by?" · H: 5 s
+N076d · Two, no options. An exporter's foreign currency account is with a bank in GIFT City, an IFSC. Unused export money must be used or brought home within how long?
+> 1 S: Q2 card "exporter's FCA in an IFSC: repatriate by?" · H: 4 s
 
 N076e · Three months. With a bank elsewhere abroad, by the end of the next month.
 > 1 N: "IFSC: 3 months ✓ · elsewhere: end of next month" [F31]
 
-N076f · Three, statement check. Consider three statements on an E-E-F-C account. Statement one: resident individuals, firms, and companies may open one. Statement two: up to one hundred per cent of eligible foreign-exchange earnings can be credited. Statement three: the bank pays savings interest on the balance. Which statements are correct?
-> 1 S: Q3 card three statements on EEFC · H: 8 s
+N076f · Three, statement check. Consider three statements on an EEFC account. Statement one: resident individuals, firms, and companies may open one. Statement two: up to one hundred per cent of eligible foreign-exchange earnings can be credited. Statement three: the bank pays savings interest on the balance. Which statements are correct?
+> 1 S: Q3 card three statements on EEFC · H: 6 s
 
-N076g · One and two only. An E-E-F-C account is strictly non-interest-bearing.
+N076g · One and two only. An EEFC account is strictly non-interest-bearing.
 > 1 N: ✓ 1, ✓ 2, ✗ 3 "no interest"
 
-N076h · Four, spot the exception. Which is NOT true of a Diamond Dollar Account: it is held in U-S dollars only; it can be opened in any foreign currency the firm earns; it pays no interest; or the bank keeps C-R-R and S-L-R on it?
-> 1 S: Q4 card four statements on the DDA · H: 8 s
+N076h · Four, spot the exception. Which is not true of a Diamond Dollar Account: it is held in US dollars only; it can be opened in any foreign currency the firm earns; it pays no interest; or the bank keeps CRR and SLR on it?
+> 1 S: Q4 card four statements on the DDA · H: 6 s
 
-N076i · Any foreign currency: not true. It is U-S dollars only.
+N076i · Any foreign currency: not true. It is US dollars only.
 > 1 N: "any currency ✗ · USD only"
 
 N076j · Five, old rule versus new rule. Under the October twenty twenty-six export regulations, up to what amount per shipping bill can an exporter settle non-realisation on self-declaration alone, and what was the older self write-off percentage for status holders?
-> 1 S: Q5 card "new rule: self-declaration up to? · old status-holder %?" · H: 8 s
+> 1 S: Q5 card "new rule: self-declaration up to? · old status-holder %?" · H: 6 s
 
 N076k · Ten lakh rupees per shipping bill today. The old rule: ten per cent of the previous calendar year's realisations for status holders, five for others.
 > 1 N: "₹10 lakh per shipping bill · old: 10 % / 5 %"
 
-N076l · Now lay out the toolkit yourself from memory. First node: factoring.
+N076l · Now read the toolkit back off the board. First node: factoring?
 > 1 M: branch "Exporters", nodes "factoring · forfaiting · Gold Card · status holders · EEFC & accounts" empty (amber) · H: 4 s
 
-N077 · Assignor, debtor, factor; recourse decides the risk; banks and N-B-F-C factors; T-REDS for small sellers. Second: forfaiting.
+N077 · Assignor, debtor, factor; recourse follows the risk, with recourse on seller, without on buyer; banks and NBFC factors; TReDS for small sellers. Second node: forfaiting?
 > 1 M: node "factoring" fills · H: 4 s
 
-N078 · One big deal, avalised notes, without recourse; commitment fee and discount. Third: Gold Card.
+N078 · Many small is factoring, one big avalised deal is forfaiting; without recourse, commitment fee and discount. Third node: Gold Card?
 > 1 M: node "forfaiting" fills · H: 4 s
 
-N079 · Three-year limits, standby at least twenty per cent, not on E-C-G-C's Specific Approval List, overdues not above ten per cent. Fourth: status holders.
+N079 · Gold Card means three years, twenty per cent standby, clean list: not on ECGC's Specific Approval List, overdues not above ten per cent. Fourth node: status holders?
 > 1 M: node "Gold Card" fills · H: 4 s
 
-N080 · D-G-F-T, five stars, three to eight hundred million. Fifth: accounts.
+N080 · DGFT, five stars, three to eight hundred million. Fifth node: accounts?
 > 1 M: node "status holders" fills · H: 4 s
 
-N081 · E-E-F-C: no interest, no loans; D-D-A for diamonds. That's the map.
+N081 · EEFC parks dollars, pays no interest, backs no loan; Diamond Dollar Account for diamonds. That's the whole board.
 > 1 M: node "EEFC & accounts" fills; branch completes
 
-N082 · Homework. A third note for two hundred thousand dollars, due in five hundred forty days, at six point four per cent. What does Coimbatore receive?
+N082 · Homework. A third note for two hundred thousand dollars, due in five hundred forty days, at six point four per cent: work out what Coimbatore receives.
 > 1 S: notebook page; sum card "USD 200,000 · 540 days · 6.4 % · 360-day year"
 
-N083 · Next class: no one bought the bill, and the buyer's country shuts its doors. Who pays then? E-C-G-C.
+N083 · Next class: no one bought the bill, and the buyer's country shuts its doors. Who pays then? ECGC.
 > 1 S: card face down "A15"
 
-N084 · [warmly] That's the exporter's toolkit, complete. Look after yourselves; tomorrow, risk.
+N084 · That's the exporter's toolkit, complete. Look after yourselves; next time, export risk and ECGC.
 > 1 S: the two lanes fade; lights dim
