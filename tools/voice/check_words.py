@@ -7,7 +7,8 @@ Two checks per take:
          Spans where either side holds digits are left out (the recogniser writes numbers as digits, the
          script spells them), and so are 1-2 word spans (recogniser noise); longer spans are listed.
 
-Usage: python3 tools/voice/check_words.py <raw.json> [--enh <enh.json>] [--text <voice text file>]
+Usage: python3 tools/voice/check_words.py <raw.json> [--enh <enh.json> [--norm]] [--text <voice text file>]
+--norm folds numbers (digits / words) and formatting words, so only word swaps are left; check those clip by clip.
 Exit 1 if the enh check finds a difference.
 """
 import argparse, difflib, json, re, sys
@@ -15,6 +16,29 @@ import argparse, difflib, json, re, sys
 
 def toks(text):
     return re.findall(r"[a-z0-9]+", text.lower().replace("'", "").replace("’", ""))
+
+
+NUM = set("zero oh one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen "
+          "seventeen eighteen nineteen twenty thirty forty fifty sixty seventy eighty ninety hundred thousand lakh "
+          "lakhs crore crores million point".split())
+FILLER = {"x": "times", "percent": None, "per": None, "cent": None, "and": None, "a": None, "the": None,
+          "uh": None, "um": None, "s": None}
+
+
+def norm(words):
+    """Numbers (digits or words) -> one '#'; formatting words dropped. Keeps the original index for timing."""
+    out = []
+    for i, (w, t) in enumerate(words):
+        if w in FILLER:
+            w = FILLER[w]
+            if w is None:
+                continue
+        if w.isdigit() or w in NUM:
+            if out and out[-1][0] == "#":
+                continue
+            w = "#"
+        out.append((w, t))
+    return out
 
 
 def fmt(t):
@@ -40,12 +64,18 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("raw"); ap.add_argument("--enh"); ap.add_argument("--text")
     ap.add_argument("--min", type=int, default=3)
+    ap.add_argument("--norm", action="store_true", help="enh check: fold numbers and formatting words")
     a = ap.parse_args()
-    raw = json.load(open(a.raw)); rt = [w for w, _ in raw]
+    ap_norm = a.norm
+    raw = json.load(open(a.raw))
+    if ap_norm:
+        raw = norm(raw)
+    rt = [w for w, _ in raw]
     at = lambda i: raw[min(i, len(raw) - 1)][1] if raw else 0
     bad = 0
     if a.enh:
-        enh = [w for w, _ in json.load(open(a.enh))]
+        enh = json.load(open(a.enh))
+        enh = [w for w, _ in (norm(enh) if ap_norm else enh)]
         d, r = diff(rt, enh, at)
         bad = len(d)
         print(f"ENH {len(d)} difference(s), match {r:.4f}, raw {len(rt)} / enh {len(enh)} words")
