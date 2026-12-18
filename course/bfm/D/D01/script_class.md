@@ -1,4 +1,5 @@
 # D01 · "The bank's balance sheet and P&L" · CLASS EDITION (script c4, locked, with cue sheet)
+* Craft: 2026-12-18, live-lecture pass (Gemini, skill caiib-live-lecture-craft v2) checked by Claude; content review `course/bfm/_batches/craft_all/review_D.md`, all fixes applied. **LOCKED (craft).**
 * Status: **c4 locked (13 Dec 2026, batch 9)**: strict Gemini listen-and-adjust → 9/9 (`gemini_edits_batch9.md`), every edit checked; content review `course/bfm/_batches/review_batch9.md` 0 H / 0 M / 1 L fixed. Previous version kept as `script_class_c3.md`. Earlier: c3 locked, 2026-12-07 (review_c2 ADOPT WITH FIXES: M1 Sch 7 = balances with banks + call / short notice ≤ 14 days, M2 net credit / debit inter-office explained, lows applied, N014 cut). Earlier: c2, 2026-12-07 (c1 Gemini draft 2026-11-24; review_c1 ADOPT WITH FIXES, all H/M fixed: plain words + confusion points, warm-up answers C09b homework, story to South Bank (Divya, Sahana), new greeting/goodbye, rule card, s. 29 "last working day", Sch 17/18, 46,000 add-up, sameness lines, accrued interest / reverse repo / Bills for Collection placements).
 - **pq9 (2026-12-14) LOCKED: past-question pass, batch 9** (Gemini audit + edits checked by Claude; `course/bfm/_batches/review_pastq9.md` 0 H / 5 M / 13 L fixed).
 * Plan: course/bfm/D/plans_D.md §D01 (v4 split: D01 = D1.1; D1.2, D1.3, C7 move to D01b; all 6 v3 additions covered). Course order v4: C09b → D01 → D01b → D02.
@@ -20,22 +21,22 @@
 
 ## Warm-up
 
-N001 · [warmly] Hello everyone, and welcome to Module D. The fresh module I promised is here, and we begin with a bank's own accounts.
-> 0 C: rule-version card (as at 31 Dec 2026) · 1 S: notebook page; title "The Bank's Balance Sheet and P&L"
+N001 · After closing at her South Bank branch in Bengaluru, Divya opens the bank's annual report with her new officer Sahana, who has never worked in a bank before. Sahana just celebrated a big fixed deposit at the counter, so Divya asks her two plain questions: where does the bank's money come from, and where does it go?
+> 0 C: rule-version card (as at 31 Dec 2026) · 1 S: notebook page; title "The Bank's Balance Sheet and P&L" · H: 4 s
 
 
-N002 · First, last class's homework. A large importer, not a small firm, buys one and a half million dollars at eighty-seven, booked late December. Reserve?
-> 1 S: homework card "USD 1.5 m @ 87, booked late Dec 2026, not an MSE · FERR?" · H: 5 s
+N002 · First, a warm-up from last class on the foreign exchange risk reserve, FERR: a large importer, not a micro or small firm, buys one and a half million dollars at eighty-seven in late December. Pause if you want to key it in: what is the reserve?
+> 1 S: homework card "USD 1.5 m @ 87, booked late Dec 2026, not an MSE · FERR?" · H: 8 s
 
-N002a · Two crore sixty-one lakh rupees, twenty per cent of the rupee value. After third December, size no longer matters; only micro and small firms escape.
+N002a · Two crore sixty-one lakh rupees, twenty per cent of the rupee value. After third December twenty twenty-six, size no longer matters; only micro and small firms escape.
 > 1 N: "1500000 × 87 = 130500000 × 20 % = 26100000 → ₹2,61,00,000 · check 1500000 × 20 % = 300000 × 87 = 26100000 ✓ · booked after 3 Dec 2026, not MSE → FERR any size"
 
 
-N003 · One more from the treasury module. What is the Statutory Liquidity Ratio, S-L-R, today?
-> 1 S: recall card "SLR today?" · H: 3 s
+N003 · And one check from the treasury module: what is the Statutory Liquidity Ratio, SLR, today?
+> 1 S: recall card "SLR today?" · H: 4 s
 
 
-N004 · Eighteen per cent of N-D-T-L, net demand and time liabilities: mainly the deposits a bank owes the public.
+N004 · Eighteen per cent of NDTL, net demand and time liabilities, mainly the deposits a bank owes the public.
 > 1 N: "SLR = 18 % of NDTL ✓" [F21]
 
 N004a · It is kept in cash, gold, or Government Securities not pledged anywhere. Hold that; it explains Schedule eight later.
@@ -46,16 +47,6 @@ N008 · By the end, no balance-sheet item will fool you: you will know its sched
 > 1 N: goal bar "Law & Forms → Item Behaviour → Traps → P&L Drill"
 
 ## Opening Branch Moment
-
-N009 · Picture Divya, who manages a South Bank branch in Bengaluru. After closing, she opens the bank's annual report on her phone.
-> 1 S: phone screen showing South Bank annual report (illustrative)
-
-
-N010 · Her new officer, Sahana, has never worked in a bank before.
-> 1 S: Sahana at the desk, notebook open
-
-N010a · Divya asks her two plain questions: where does the bank's money come from, and where does it go?
-> 1 S: split callout "Where from?" vs "Where to?"
 
 
 N011 · Plenty of officers call deposits assets. The branch celebrates every new fixed deposit, so it feels like something we own.
@@ -96,7 +87,7 @@ N019 · Unlike a company's balance sheet, Form A has no split between current an
 
 
 N020 · Who holds the statutory power to amend the Third Schedule forms?
-> 1 S: question card "Who amends the Third Schedule?" · H: 3 s
+> 1 S: question card "Who amends the Third Schedule?" · H: 4 s
 
 
 N021 · Only the Central Government, by a formal notice in its official journal, the Gazette, after at least three months' warning.
@@ -104,7 +95,7 @@ N021 · Only the Central Government, by a formal notice in its official journal,
 
 
 N022 · Who must sign Form A and Form B before audit and publication?
-> 1 S: question card "Who signs the accounts?" · H: 3 s
+> 1 S: question card "Who signs the accounts?" · H: 4 s
 
 
 N023 · For an Indian bank, the chief executive, called the principal officer, and at least three directors, or all directors if three or fewer.
@@ -123,18 +114,18 @@ N026 · Under Section thirty-one, three copies go to RBI within three months of 
 > 1 N: "s. 31: 3 copies to RBI within 3 months (+3 mo max ext.)" [F6]
 
 
-N027 · Banks still follow the older Accounting Standards; Ind AS, India's version of the global standards, stays deferred for banks till further notice.
+N027 · Banks still follow the older Accounting Standards; Indian Accounting Standards, India's version of the global rules, stay deferred for banks till further notice.
 > 1 N: "Companies AS Rules apply · Ind AS deferred" [F8]
 
 
-N028 · Here is the whole schedule map; jot it down.
+N028 · Let us walk through the whole schedule map in order, so you can picture every shelf in your head.
 > 1 S: full one-screen map of Schedules 1–16 + 17 / 18 [F10]
 
 
 N029 · Form A has twelve schedules: Schedules one to five are Sources of Funds, and Schedules six to eleven are Uses, also called Application of Funds.
 > 1 N: "Sch 1–5: Capital & Liabilities · Sch 6–11: Assets" [F10] · B: box around 1–5 and 6–11
 
-N029a · This map is asked again and again. In twenty twenty-three it came one item at a time: is this a source or an application? In the December twenty twenty-six papers it came as a match-the-answers table and as full balance-sheet cases.
+N029a · This map comes up repeatedly: earlier papers asked one item at a time whether it is a source or an application, while December twenty twenty-six used match-the-answers tables and full balance-sheet cases.
 > 1 C: card "Sources vs Application: Dec 2023 one-liners → Dec 2026 match tables + cases"
 
 
@@ -171,19 +162,19 @@ N035 · Within three months from year-end, extendable by RBI by up to three furt
 > 1 N: "Q2: 3 months + up to 3 months extension ✓" [F6]
 
 
-N036 · So the law, not the bank, fixes the layout: Form A, Form B, their sixteen schedules, plus policies and notes.
+N036 · Hold the legal frame in one line: the law fixes the layout, Form A has twelve schedules, Form B has four, and Bills for Collection sits unnumbered below the total.
 > 1 C: takeaway bar "s. 29 → Form A (Sch 1–12) · Form B (Sch 13–16) · + Sch 17 / 18" [F1, F10]
 
 ## Chapter 2 · Each Item and Why It Behaves So
 
 N037 · Sahana's first doubt, and yours: does Form A split current and non-current assets?
-> 1 S: Chapter 2 title "Each Item and Why It Behaves So" · H: 3 s
+> 1 S: Chapter 2 title "Each Item and Why It Behaves So" · H: 4 s
 
 
 N038 · No, the Third Schedule Form A has no current versus non-current split.
 > 1 N: "No current/non-current split ✓" [F7]
 
-N038a · Form A gives no current versus non-current split, so a company's current ratio, current assets over current liabilities, and its liquid ratio, quick assets over current liabilities, are tools for appraising a borrower. If a case still asks for them, use those formulas on the figures it gives; a bank's own liquidity rules are C-R-R, S-L-R and the liquidity coverage ratio.
+N038a · Because Form A has no current versus non-current split, a company's current ratio, current assets over current liabilities, and liquid ratio, quick assets over current liabilities, are mainly for appraising a borrower. If an exam case still asks for them, just plug in the figures it gives. For a bank's own liquidity, the real norms are CRR, the Cash Reserve Ratio, SLR, and the liquidity coverage ratio, holding enough easy-to-sell assets for thirty days of stress.
 > 1 N: "Current ratio = CA ÷ CL · liquid ratio = quick assets ÷ CL · borrower tools; bank liquidity: CRR · SLR · LCR" [F7, F45]
 
 
@@ -249,7 +240,7 @@ N051 · Now the right shelf, Uses of Funds. Schedule six is cash in hand and bal
 > 1 N: "Sch 6 Cash & RBI: non-earning; CRR 3% earns zero" [F18]
 
 
-N052 · That includes C-R-R, the Cash Reserve Ratio: three per cent of N-D-T-L kept with RBI, earning nothing. Balances above it are a ready buffer.
+N052 · That includes CRR, the Cash Reserve Ratio: three per cent of NDTL kept with RBI, earning nothing. Balances above it are a ready buffer.
 > 1 G: glow on "earns nothing" [F18]
 
 
@@ -271,11 +262,11 @@ N055 · Schedule eight is Investments: Government Securities, other approved sec
 > 1 N: "Sch 8 Investments: G-Secs dominate (18% SLR + liquidity)" [F21]
 
 
-N056 · Government Securities dominate Schedule eight because of the eighteen per cent S-L-R, and because they can be pledged in a repo for quick cash.
+N056 · Government Securities dominate Schedule eight because of the eighteen per cent SLR, and because they can be pledged in a repo, meaning short-term cash borrowing against bonds, for quick cash.
 > 1 G: glow on "18% SLR + liquidity" [F21]
 
 
-N057 · Schedule nine is Advances, the loans, shown after deducting provisions for N-P-As, non-performing assets: loans unpaid for over ninety days.
+N057 · Schedule nine is Advances, the loans, shown after deducting provisions for NPAs, non-performing assets: loans unpaid for over ninety days.
 > 1 N: "Sch 9 Advances: highest return & highest credit risk (net of NPA prov.)" [F22]
 
 
@@ -287,7 +278,7 @@ N059 · Fixed assets earn nothing, and non-banking assets must be sold within se
 > 1 C: note card "BR Act s. 9: Non-banking assets held max 7 yrs (+5 yrs RBI ext.)" [F24]
 
 
-N060 · Below sits the dotted shelf, Schedule twelve: guarantees, letters of credit, forward contracts, and deposits handed to the D-E-A Fund.
+N060 · Below sits the dotted shelf, Schedule twelve: guarantees, letters of credit, forward contracts, and deposits handed to the DEA Fund.
 > 1 S: dotted shelf glowing "Sch 12 Contingent Liabilities (off-balance-sheet)" [F25]
 
 N060a · That is the Depositor Education and Awareness Fund. Deposits unclaimed for ten years go there, and the bank still owes the customer if they return.
@@ -302,7 +293,7 @@ N062 · Sahana tries two on her own. Which asset earns nothing on the money RBI 
 > 1 S: Pause Check 2 (Q1) · H: 4 s
 
 
-N063 · Schedule six, cash and C-R-R balances, earns nothing, while Schedule nine, Advances, earns the most and carries the most credit risk.
+N063 · Schedule six, cash and CRR balances, earns nothing, while Schedule nine, Advances, earns the most and carries the most credit risk.
 > 1 N: "Q1: Sch 6 zero interest; Sch 9 highest return & credit risk ✓" [F18, F22]
 
 
@@ -314,17 +305,17 @@ N065 · The period: Call is overnight, Notice is two to fourteen days, and Term 
 > 1 N: "Q2: Call 1d · Notice 2–14d · Term 15d–1yr ✓" [F20]
 
 
-N066 · Each shelf is a trade-off: on the left, cost and stability; on the right, liquidity, yield and risk.
+N066 · Hold both shelves in one line: Sources on the left balance cost and stability, Uses on the right balance liquidity, yield, and risk, and Schedule twelve stays outside the total.
 > 1 C: takeaway bar "Left = cost & stability · Right = liquidity, yield & risk" [F10–F25]
 
-N066f · And one line on growth: regulators limit how fast a balance sheet can grow through three norms, capital, liquidity and leverage. You will meet each of them properly in Module B.
+N066f · And one line on growth: regulators limit how fast a balance sheet can grow through three norms, capital, liquidity and leverage. You already met each of them properly in Module B.
 > 1 N: "Growth limited by: capital · liquidity · leverage (Module B)" [F44]
 
 N066a · Sahana adds up South Bank's left shelf, in crore rupees: capital five hundred, reserves fifteen hundred, deposits forty thousand.
 > 1 S: left shelf with figures (illustrative, ₹ crore)
 
-N066b · Borrowings three thousand, other liabilities one thousand. Guarantees outstanding: nine thousand. What is the balance-sheet total?
-> 1 S: question card "Balance-sheet total?" · H: 8 s
+N066b · Borrowings three thousand, other liabilities one thousand. Guarantees outstanding: nine thousand. What is the balance-sheet total? Stop the video here if you'd like to press the keys yourself.
+> 1 S: question card "Balance-sheet total?" · H: 10 s
 
 N066c · Forty-six thousand crore. The guarantees sit on the dotted shelf, below the total, so they are never added.
 > 1 N: "500 + 1500 + 40000 + 3000 + 1000 = 46000 ✓ · 46000 + 9000 = 55000 ✗" · B: box round "46,000"
@@ -338,7 +329,7 @@ N066e · Add those six and you get the exact same forty-six thousand crore: both
 ## Chapter 3 · Placement Traps
 
 N067 · Before the traps, one number from the reserves shelf: what share of net profit must go to Statutory Reserve?
-> 1 S: Chapter 3 title "Placement Traps" · H: 3 s
+> 1 S: Chapter 3 title "Placement Traps" · H: 4 s
 
 
 N068 · At least twenty-five per cent under RBI directions, above the twenty per cent floor in Section seventeen.
@@ -358,7 +349,7 @@ N071 · Matured or overdue term deposits stay in Schedule three Deposits, reclas
 
 
 N072 · Second trap: interest accrued on term deposits that is not yet due. Does it sit in Schedule three?
-> 1 S: Trap Card 2 "Interest accrued but not due on deposits" · H: 3 s
+> 1 S: Trap Card 2 "Interest accrued but not due on deposits" · H: 4 s
 
 
 N073 · No. Accrued interest not yet due sits under Schedule five Other Liabilities, excluded from Deposits.
@@ -369,7 +360,7 @@ N073a · Now the mirror image. Interest the bank has earned on loans or bonds bu
 
 
 N074 · Third trap: refinance from NABARD or EXIM Bank, or RBI repo borrowing. Where does it go?
-> 1 S: Trap Card 3 "NABARD / EXIM / RBI Refinance" · H: 3 s
+> 1 S: Trap Card 3 "NABARD / EXIM / RBI Refinance" · H: 4 s
 
 
 N075 · Always under Schedule four Borrowings, never Deposits, while the loans it refinanced stay at their full amount in Schedule nine, never reduced.
@@ -410,7 +401,7 @@ N081 · Sixth trap: Schedule nine splits advances by security: tangible assets y
 
 
 N082 · If an infrastructure borrower pledges project rights or licences, is that loan secured or unsecured?
-> 1 S: question card "Rights & licences as collateral?" · H: 3 s
+> 1 S: question card "Rights & licences as collateral?" · H: 4 s
 
 
 N083 · Unsecured. Rights, licences, and authorisations are not tangible security, so they sit under Unsecured in Schedule nine.
@@ -425,7 +416,7 @@ N084a · And credit card dues: what a cardholder owes the bank is a loan, so it 
 
 
 N085 · Your turn before we open the profit account. Where do an overdue fixed deposit and NABARD refinance go?
-> 1 S: Pause Check 3 (Q1) · H: 4 s
+> 1 S: Pause Check 3 (Q1) · H: 5 s
 
 
 N086 · Overdue fixed deposit goes to Schedule three Demand Deposits, and NABARD refinance goes to Schedule four Borrowings.
@@ -433,20 +424,20 @@ N086 · Overdue fixed deposit goes to Schedule three Demand Deposits, and NABARD
 
 
 N087 · Second: where do corporate debentures and a net debit inter-office balance go?
-> 1 S: Pause Check 3 (Q2) · H: 4 s
+> 1 S: Pause Check 3 (Q2) · H: 5 s
 
 
 N088 · Corporate debentures go to Schedule eight Investments, and net debit inter-office adjustments go to Schedule eleven Other Assets.
 > 1 N: "Q2: Debentures → Sch 8 · Net debit IOA → Sch 11 ✓" [F29, F30]
 
 
-N089 · The rule behind all six: place an item by what it legally is, not by what the branch calls it.
+N089 · Keep the placement rule crisp: place every item by what it legally is, not by what the branch calls it.
 > 1 C: takeaway bar "Overdue FD → Sch 3 · Refinance → Sch 4 · Debentures → Sch 8" [F26, F28, F30]
 
 ## Chapter 4 · The P&L Heads Drill (Form B)
 
-N090 · Divya turns to the profit account. But first: where did standard asset provisions sit on Form A?
-> 1 S: Chapter 4 title "The P&L Heads Drill" · H: 3 s
+N090 · Divya turns to the profit account. First: where did standard asset provisions sit on Form A?
+> 1 S: Chapter 4 title "The P&L Heads Drill" · H: 4 s
 
 
 N091 · Under Schedule five Other Liabilities and Provisions, never netted against Schedule nine Advances.
@@ -489,14 +480,14 @@ N097 · Here is the biggest profit-account trap: putting Provisions and Continge
 > 1 C: trap card Wrong "Provisions inside Sch 16 Operating Expenses ✗"
 
 
-N098 · No. Provisions and Contingencies, for N-P-As, N-P-Is, non-performing investments, meaning bonds that stopped paying, and income tax, is its own line, outside Schedule sixteen.
+N098 · No. Provisions and Contingencies, for NPAs, NPIs, meaning non-performing investments or bonds that stopped paying, and income tax, is its own line, outside Schedule sixteen.
 > 1 C: trap card Right "Provisions & Contingencies = separate line outside Sch 16 ✓" · B: circle "outside" [F38]
 
 N098a · It is still an expense, deducted before we reach net profit. Transfers to reserves come only after net profit.
 > 1 N: "Provisions: deducted before net profit · appropriations after" [F38, F39]
 
 
-N099 · Now five quick ones. Say the schedule aloud. One: the premium paid to D-I-C-G-C, the Deposit Insurance and Credit Guarantee Corporation.
+N099 · Now five quick ones; say the schedule aloud. One: the premium paid to DICGC, the Deposit Insurance and Credit Guarantee Corporation.
 > 1 S: P&L Drill item 1 "DICGC deposit insurance premium" · H: 4 s
 
 
@@ -536,7 +527,7 @@ N108 · Municipal tax goes under Schedule sixteen Rent, Taxes and Lighting, whil
 > 1 N: "5. Municipal tax → Sch 16(II) · Income tax → Provisions ✓" [F36, F38]
 
 
-N109 · If the profit account leaves you one line: provisions stand outside operating expenses, deducted on their own before net profit.
+N109 · Keep the profit-account line clear: provisions stand outside operating expenses, deducted on their own before net profit.
 > 1 C: takeaway bar "Sch 13 + 14 − Sch 15 − Sch 16 − Provisions = Net Profit" [F38, F39]
 
 N109a · One ratio joins the two forms: return on assets, net profit divided by total assets, or the year's average if the question gives it, times one hundred. It sets the year's profit against the book value of the assets that earned it.
@@ -547,11 +538,11 @@ N109b · Take only the balance-sheet total; guarantees in Schedule twelve sit be
 
 ## Close
 
-N110 · Mixed check across the lesson: name the exact schedule for overdue fixed deposit, corporate debenture, and DICGC premium.
-> 1 S: Mixed Check card (3 items) · H: 5 s
+N110 · Mixed check across the lesson: name the exact schedule for an overdue fixed deposit, a corporate debenture, and the DICGC premium.
+> 1 S: Mixed Check card (3 items) · H: 6 s
 
 
-N111 · Overdue fixed deposit is Schedule three, Demand Deposits; corporate debenture is Schedule eight, Investments; and the D-I-C-G-C premium is Schedule sixteen.
+N111 · Overdue fixed deposit is Schedule three, Demand Deposits; corporate debenture is Schedule eight, Investments; and the DICGC premium is Schedule sixteen.
 > 1 N: "Sch 3(I) · Sch 8(I)(iv) · Sch 16(XI) ✓" [F26, F30, F37]
 
 N111a · Now a full case, the kind the December papers set. Coastal Bank, all figures in crore rupees. Paid-up capital eight hundred, share premium and free reserves eighteen hundred, revaluation reserve four hundred.
@@ -560,8 +551,8 @@ N111a · Now a full case, the kind the December papers set. Coastal Bank, all fi
 N111b · Deposits forty-two thousand, borrowings four thousand, other liabilities and provisions one thousand, and that thousand already includes a hundred and fifty of standard asset provisions. Guarantees outstanding: sixty-five hundred. Intangible assets inside Other Assets: one hundred.
 > 1 S: case board adds "deposits 42,000 · borrowings 4,000 · other liab. 1,000 (incl. std prov. 150) · guarantees 6,500 · intangibles 100"
 
-N111c · Step one: what is Coastal Bank's balance-sheet total?
-> 1 N: "Step 1: balance-sheet total?" · H: 8 s
+N111c · Step one: what is Coastal Bank's balance-sheet total? Take the time you need on the calculator, and pause me if it helps.
+> 1 N: "Step 1: balance-sheet total?" · H: 14 s
 
 N111d · Fifty thousand crore. Eight hundred, plus eighteen hundred, plus four hundred, plus forty-two thousand, plus four thousand, plus one thousand. The guarantees stay below the total, and the standard asset provision is already inside the one thousand, so it is not added again.
 > 1 N: "800 + 1,800 + 400 + 42,000 + 4,000 + 1,000 = 50,000 ✓ · guarantees ✗ · std prov. inside"
@@ -572,8 +563,8 @@ N111e · Step two: what is Coastal Bank's net worth?
 N111f · Twenty-five hundred crore. Eight hundred plus eighteen hundred, minus the hundred of intangibles. The revaluation reserve stays out.
 > 1 N: "800 + 1,800 − 100 = 2,500 ✓ · revaluation ✗" [F41]
 
-N111g · Step three: on the right shelf, cash and RBI twenty-five hundred, banks fifteen hundred, investments thirteen thousand, fixed assets one thousand, other assets two thousand. What are the advances?
-> 1 N: "Step 3: cash 2,500 · banks 1,500 · inv. 13,000 · fixed 1,000 · other 2,000 → advances?" · H: 8 s
+N111g · Step three: on the right shelf, cash and RBI twenty-five hundred, banks fifteen hundred, investments thirteen thousand, fixed assets one thousand, other assets two thousand. Add those five up and subtract from the fifty-thousand-crore total: what are the advances? Work it on your own first; the pause button is yours.
+> 1 N: "Step 3: cash 2,500 · banks 1,500 · inv. 13,000 · fixed 1,000 · other 2,000 → advances?" · H: 14 s
 
 N111h · Thirty thousand crore. The five known shelves add to twenty thousand; fifty thousand minus twenty thousand leaves thirty thousand in Schedule nine.
 > 1 N: "50,000 − 20,000 = 30,000 (Sch 9) ✓"
@@ -582,25 +573,25 @@ N111i · Before the map, five quick questions in the forms the recent papers use
 > 1 C: round title "Five questions · recent forms"
 
 N111j · First: which ratio sets profit against the book value of a bank's assets, and which three norms limit balance-sheet growth?
-> 1 N: "Q1: profit vs book value of assets? three growth norms?" · H: 6 s
+> 1 N: "Q1: profit vs book value of assets? three growth norms?" · H: 5 s
 
 N111k · Return on assets; and capital, liquidity and leverage.
 > 1 N: "ROA · capital, liquidity, leverage ✓" [F43, F44]
 
 N111l · Second, match two items to their place: credit card dues a customer has run up, and a guarantee the bank has given for a customer.
-> 1 N: "Q2: credit card dues · guarantee given → where?" · H: 6 s
+> 1 N: "Q2: credit card dues · guarantee given → where?" · H: 5 s
 
 N111m · Credit card dues are advances in Schedule nine, unsecured. The guarantee sits below the total, in Schedule twelve.
 > 1 N: "Card dues → Sch 9 unsecured · guarantee → Sch 12 ✓" [F42]
 
-N111n · Third, which one is not true? Form A has no current versus non-current split. Schedule twelve sits below the total. Schedule twelve items are added to the balance-sheet total.
+N111n · Third, spot the false statement among these three. Form A has no current versus non-current split. Schedule twelve sits below the total. Schedule twelve items are added to the balance-sheet total. Which one is false?
 > 1 N: "Q3: which is NOT true?" · H: 6 s
 
 N111o · The third. Schedule twelve sits below the total and is never added.
 > 1 N: "3rd ✗: Sch 12 below the total, never added" [F10]
 
-N111p · Fourth, with no options: net profit four hundred and fifty crore, balance-sheet total thirty-six thousand crore, guarantees four thousand crore. What is the return on assets?
-> 1 N: "Q4: profit 450 · total 36,000 · guarantees 4,000 → ROA?" · H: 8 s
+N111p · Fourth, no options: net profit four hundred and fifty crore, balance-sheet total thirty-six thousand crore, guarantees four thousand crore. What is the return on assets?
+> 1 N: "Q4: profit 450 · total 36,000 · guarantees 4,000 → ROA?" · H: 12 s
 
 N111q · One point two five per cent. Four fifty, divide, thirty-six thousand, multiply, one hundred. The guarantees play no part.
 > 1 N: "450 ÷ 36,000 × 100 = 1.25 % ✓" [F43]
@@ -612,7 +603,7 @@ N111s · Eighteen hundred crore. Six hundred plus fourteen hundred, minus the tw
 > 1 N: "600 + 1,400 − 200 = 1,800 ✓" [F41]
 
 
-N112 · Three branches grew on the Module D map today. Can you name all three before I do?
+N112 · Three main ideas stood out in today's class. Name all three to yourself before checking mine.
 > 1 S: blank Mind Map D (two shelves centre, 3 empty branches) · H: 5 s
 
 
@@ -620,13 +611,13 @@ N113 · First, Form A and Form B under Section twenty-nine; second, the twelve b
 > 1 M: reveal full nodes "Form A/B" · "Components" · "P&L heads"
 
 
-N115 · For homework, sketch both shelves and the profit account with every schedule number. Then mark NABARD refinance, standard asset provisions, and the income tax provision.
+N115 · Before next time, sketch both shelves and the profit account with every schedule number, then mark NABARD refinance, standard asset provisions, and the income tax provision.
 > 1 C: homework card "Draw Sch 1–16 (+17/18) · mark Refinance, Std Asset Prov., Income Tax prov." · C: "You can now (D1.1): Read Form A & Form B · Spot traps · Classify P&L"
 
 
-N116 · Think about this for next class: if deposits are short-term and loans are long-term, how does a bank manage that mismatch?
+N116 · And one question to carry into next class: when deposits are short-term and loans are long-term, how does a bank manage that mismatch?
 > 1 S: preview card "Short deposits vs long loans — who manages the mismatch?"
 
 
-N117 · [warmly] That is a bank's balance sheet and profit account, shelf by shelf. Keep your sketch close; Divya has a harder question waiting.
+N117 · That is a bank's balance sheet and profit account, shelf by shelf. Keep your sketch close; Divya has a harder question waiting.
 > 1 S: closing card with complete two-shelf + dotted-shelf visual

@@ -1,4 +1,5 @@
 # B04b · "Two mirrors: Pillar Two and Pillar Three" · CLASS EDITION (script c1, with cue sheet)
+* Craft: 2026-12-18, live-lecture pass (Gemini, skill caiib-live-lecture-craft v2) checked by Claude; content review `course/bfm/_batches/craft_all/review_B1.md`, all fixes applied. **LOCKED (craft).**
 
 - **c1 (2026-12-14)**: first full script, written by Claude from the fact sheet, with the past-question pass built in
   (four past-exam mentions, a case just before the round, a past-exam round of eight). Module B batch 2.
@@ -28,19 +29,19 @@
 
 ## Warm-up
 
-N001 · Welcome back, everyone. Last class ended with two mirrors facing each other; today we find out who looks into each one.
+N001 · Picture a branch that meets every Pillar One ratio, yet half its loans sit in one struggling industry and interest rates jump overnight against its fixed deposits. Neither of those risks carries a Pillar One capital charge.
 > 1 S: notebook page opens; the rule-version card · 2 S: two mirrors facing each other, both blank · 3 N: "Module B · class 5"
 
-N002 · First, the homework. Pillar One gives capital for three risks. Which three?
+N002 · That takes us straight to last class's thinking exercise: Pillar One holds capital for three risks. Which three?
 > 1 S: homework card "1) Pillar One's three risks" · H: 4 s
 
-N003 · Credit risk, market risk and operational risk. Now the harder half. A risk your branch faces that none of those three covers. What did you write?
+N003 · Credit risk, market risk and operational risk. Now think of one real risk your own branch faces that none of those three covers.
 > 1 S: three boxes "credit · market · operational" [F16] · 2 S: homework card "2) a risk none of them covers" · H: 4 s
 
-N004 · Here are some good answers. Too many loans to one industry, which is concentration risk. Interest rates moving against the bank's loans and deposits, which is interest rate risk in the banking book. Running short of cash. A bad business decision. A bad name in the papers. Each one real, and none with a Pillar One charge.
+N004 · Good answers include too many loans to one borrower or industry, called concentration risk; interest rates moving against the bank's loans and deposits, called interest rate risk in the banking book; running short of cash; a poor strategic decision; or a hit to the bank's reputation. Every one is real, and none has a Pillar One charge.
 > 1 S: five sticky notes around the boxes "concentration · interest rate risk in the banking book · liquidity · strategic · reputation" [F4, F16] · 2 B: a dotted line "outside Pillar 1"
 
-N005 · So who makes sure the bank holds capital for those? That's Pillar Two. And who makes sure the public can see it all? Pillar Three. Today, both.
+N005 · That also answers last class's closing question about who checks the bank's own check: Pillar Two puts two mirrors facing each other, the bank checking itself and the regulator checking the bank, while Pillar Three opens a shop window so the market can see it all. Today we cover both.
 > 1 S: the three pillars from B04; pillars 2 and 3 glow [B04 F19] · 2 C: goal card "Pillar 2: who checks what · Pillar 3: what the public sees"
 
 ## Chapter 1 · Pillar Two: the four principles
@@ -48,146 +49,146 @@ N005 · So who makes sure the bank holds capital for those? That's Pillar Two. A
 N006 · Start with the purpose. Pillar One is a minimum, for three risks. Pillar Two's job, in Basel's words, is to make sure banks have enough capital for all the risks in their business, and to push them to manage risk better.
 > 1 C: rule card "Pillar 2 · capital for ALL risks · better risk management" [F1, F15] · 2 B: underline "all"
 
-N007 · In India R-B-I calls it the Supervisory Review and Evaluation Process, S-R-E-P. Hold on to that name; it comes back in chapter three.
+N007 · In India, RBI calls Pillar Two the Supervisory Review and Evaluation Process, SREP. Hold on to that name, because we come back to it in full shortly.
 > 1 C: term card "Pillar 2 in India = S-R-E-P · Supervisory Review and Evaluation Process" [F14]
 
-N008 · Pillar Two looks at three kinds of gap. Risks Pillar One counts, but not fully, like concentration. Risks Pillar One doesn't count at all, like interest rate risk in the banking book, or strategic risk. And things outside the bank, like the business cycle.
+N008 · Pillar Two closes three kinds of gap: risks Pillar One counts only partly, like credit concentration; risks Pillar One does not count at all, like interest rate risk in the banking book or strategic risk; and forces outside the bank, like the business cycle.
 > 1 S: three gap cards "not fully counted: concentration · not counted at all: banking-book rates, strategic · outside the bank: business cycle" [F4, F15]
 
-N009 · Now a trap. Some coaching keys say Pillar Two needs capital for credit, market and operational risk. That's Pillar One's list. Pillar Two's answer is all material risks, those three and everything Pillar One misses.
+N009 · Watch a common coaching-key slip: some notes say Pillar Two asks for capital against credit, market and operational risk. That is Pillar One's list. Pillar Two's answer is all material risks, meaning those three plus everything Pillar One misses.
 > 1 C: trap card "Pillar 2 = credit, market, operational only ✗ · all material risks ✓" [F1, F8, F16]
 
 N010 · And one more idea people miss. More capital is not the only answer to more risk. Basel says a bank can also tighten limits, raise provisions, and fix its controls. Capital can't stand in for a broken process.
 > 1 S: a toolbox "capital · limits · provisions · controls" · 2 B: strike "capital only" [F3]
 
-N011 · Basel set down four principles for this review. Try to guess the first. Who should check the bank's capital first, before anyone else?
+N011 · Basel laid down four key principles for supervisory review. Think of the first one: who should assess the bank's capital first, before anyone else steps in?
 > 1 S: four empty principle slots · H: 4 s
 
 N012 · The bank itself. Principle one: a bank should have a process for judging its overall capital against its risk profile, and a strategy for keeping its capital there.
 > 1 S: slot 1 fills "bank: own process + capital strategy" · 2 S: the left mirror gets a bank in it [F5]
 
-N013 · Principle two: the supervisor reviews and evaluates that process, and acts if it isn't satisfied. Principle three: the supervisor should expect banks to run above the minimum, and be able to demand more than the minimum.
+N013 · Principle two: the supervisor reviews and evaluates that process, and acts if it is not satisfied. Principle three: the supervisor expects banks to operate above the minimum ratios, and can require more than the minimum.
 > 1 S: slot 2 fills "supervisor: review the bank's process, act" · slot 3 fills "supervisor: expect above the minimum, can demand more" [F5]
 
 N014 · Principle four: the supervisor should step in early, before capital falls below the minimum, and demand quick repair if it does.
 > 1 S: slot 4 fills "supervisor: intervene early, rapid repair" [F5, F11]
 
-N015 · Here's a neat way to hold them, and it's R-B-I's own split. Principles one and three are what's expected of the bank. Principles two and four are the supervisor's job.
+N015 · Here is a clean way to remember them, using RBI's own split: Principles One and Three are what is expected of the bank, while Principles Two and Four are the supervisor's job.
 > 1 S: slots 1 and 3 tinted "bank" · slots 2 and 4 tinted "supervisor" [F18] · 2 B: brackets "1 + 3 → bank · 2 + 4 → supervisor"
 
-N016 · The four principles have come up in two forms: 'how many principles', in December twenty twenty-three, and 'which of these is not one of them', in June twenty twenty-three.
+N016 · Those four principles came up in two shapes in past papers: how many principles there are, in December twenty twenty-three, and which option is not one of them, in June twenty twenty-three.
 > 1 C: past-exam tags "Dec 2023 · how many?" · "Jun 2023 · which is NOT?"
 
-N017 · Why run above the minimum, under principle three? Because ratios move as business moves, raising capital in a hurry is costly, and falling below the line is serious. So a cushion is simply sense.
+N017 · Under Principle Three, banks run above the minimum because ratios move as business moves, raising fresh capital in a hurry is costly, and dropping below the line is serious. A cushion is simply practical sense.
 > 1 S: a ratio line wobbling above the minimum · 2 C: card "why a cushion: ratios move · capital is costly in a hurry · breach is serious" [F10]
 
-N018 · And what can the supervisor do early, under principle four? Watch the bank more closely, stop its dividends, ask for a plan to rebuild capital, or demand new capital at once.
+N018 · And under Principle Four, early intervention lets the supervisor watch the bank more closely, restrict its dividends, ask for a capital restoration plan, or demand fresh capital right away.
 > 1 C: card "early tools: closer watch · no dividends · capital plan · fresh capital now" [F11]
 
-N019 · Check. Which two of the four principles describe the supervisor's job?
+N019 · Pause on those four principles: which two describe the supervisor's job?
 > 1 S: question card · H: 4 s
 
-N020 · Two and four. And in one word, which risks does Pillar Two want capital for?
+N020 · Two and four.
 > 1 S: answer "✓ 2 and 4" · H: 3 s
 
-N021 · All. All material risks, not just Pillar One's three. That's the frame for everything else today.
+N021 · So hold Pillar Two cleanly: Pillar Two covers all material risks, not just Pillar One's three, with Principles One and Three on the bank and Principles Two and Four on the supervisor.
 > 1 S: answer "✓ all material risks" · 2 M: lesson-map node 1 "Pillar 2 · 4 principles · all risks" · H: 1 s
 
 ## Chapter 2 · The bank's own mirror: ICAAP
 
-N022 · Recall. Principle one asks the bank for a process. What do you think that process is called?
-> 1 S: the left mirror, label blank · H: 3 s
+N022 · Principle One asks every bank to run an internal capital assessment process. What is that process called?
+> 1 S: the left mirror, label blank · H: 4 s
 
-N023 · The Internal Capital Adequacy Assessment Process, I-C-A-A-P. Say it slowly once; you'll be asked for the full form. Internal, Capital, Adequacy, Assessment, Process.
+N023 · The Internal Capital Adequacy Assessment Process, ICAAP. Say the full form slowly once, because it is asked directly: Internal, Capital, Adequacy, Assessment, Process.
 > 1 S: the left mirror's label fills "I-C-A-A-P" · 2 C: term card "Internal Capital Adequacy Assessment Process" [F15]
 
 N024 · Under it, the bank makes its own assessment of all its risks and holds enough capital for them, on top of its Pillar One calculation.
 > 1 C: rule card "ICAAP = the bank's own assessment of all its risks · capital in addition to Pillar 1" [F17]
 
-N025 · I-C-A-A-P questions came in every shift of July twenty twenty-four, and again in December twenty twenty-six, on who approves it and on the I-C-A-A-P document.
+N025 · ICAAP questions came up in every shift of July twenty twenty-four, and again in December twenty twenty-six, especially on who approves it and on the ICAAP document itself.
 > 1 C: past-exam tags "Jul 2024 · every shift" · "Dec 2026 · who approves · the document"
 
-N026 · So who must have one? Every bank. And at two levels: solo, for each bank in the group, and consolidated, for the group as a whole. Even a foreign bank's branches here, for their Indian business.
+N026 · Every bank must maintain an ICAAP at two levels: solo, for each banking entity in the group, and consolidated, for the group as a whole. Even a foreign bank operating in branch mode here must prepare one for its Indian business.
 > 1 C: rule card "every bank · solo + consolidated · foreign bank branches too (Indian operations)" [F20]
 
-N027 · Who's responsible for it? Pause. Is it the risk department?
+N027 · Now pause on ownership: who bears ultimate responsibility for the ICAAP, the risk department or someone higher?
 > 1 S: three figures "risk department · C-E-O · Board" · H: 4 s
 
-N028 · The Board of Directors. The ultimate responsibility for designing and running it is the Board's. For a foreign bank's branches, it's the chief executive officer. The Board approves its structure, and at least once a year it checks and records whether the process is doing its job.
+N028 · The Board of Directors. Ultimate responsibility for designing and running the ICAAP belongs to the Board, or to the chief executive officer for a foreign bank in branch mode. The Board approves its structure, and at least once a year checks and documents whether it is meeting its objectives.
 > 1 B: circle "Board" · 2 C: rule card "ultimate responsibility: Board (foreign branch: C-E-O) · Board approves the structure · Board reviews at least once a year" [F21, F23]
 
-N029 · Under the Board sits the risk function and its chief risk officer, the C-R-O, from our second class. Independent of business, reporting straight to the top. And the Board needs a management information system, M-I-S, that tells it the whole risk picture, on time, including what's off the balance sheet.
+N029 · Beneath the Board sit the risk function and the Chief Risk Officer, CRO, independent of business lines and reporting straight to the top. The Board also needs a management information system, MIS, that delivers the full risk picture on time, including off-balance-sheet exposures.
 > 1 S: a ladder "Board ← C-R-O (independent) ← M-I-S feeds" · 2 C: card "M-I-S: whole risk picture · on time · off-balance sheet too" [F21, F22]
 
-N030 · What goes into it? All material risks. R-B-I's own list has fifteen examples. You don't need all fifteen word for word; know the big ones. Interest rate risk in the banking book, concentration, liquidity, settlement, reputation, strategic, model risk, and the newer ones, cyber and outsourcing.
+N030 · Every material risk goes into the ICAAP. RBI's illustrative list has fifteen items; you don't need all fifteen by heart, just know the major ones: interest rate risk in the banking book, concentration, liquidity, settlement risk when a trade fails to settle, reputational, strategic, model risk when a bank's own formula misreads risk, and the newer ones, cyber and outsourcing.
 > 1 C: list card "ICAAP risks (examples): banking-book rates · concentration · liquidity · settlement · reputation · strategic · model · cyber / I-T · outsourcing" · 2 N: "R-B-I lists 15" [F16]
 
-N031 · And one R-B-I adds by name: currency-induced credit risk. A borrower with an unhedged foreign currency loan can't repay when the rupee falls. That becomes the bank's credit loss, so the I-C-A-A-P must measure it.
+N031 · RBI also names one risk specifically for Indian borrowers: currency-induced credit risk. When a borrower holds an unhedged foreign currency loan and the rupee falls, their repayment trouble turns into the bank's credit loss, so the ICAAP must quantify it.
 > 1 S: a borrower, a falling rupee arrow, a red credit tag · 2 C: card "currency-induced credit risk must be in the ICAAP" [F16]
 
-N032 · Does a small bank need a complex model? No. The rule is proportionality: the sophistication matches the bank's size and complexity. A simple bank can start from its biggest losses of the last three to five years and a short list of its main risks.
+N032 · A small bank does not need a complex mathematical model. The rule is proportionality, meaning the sophistication matches the bank's size and complexity; a simple bank can start from its biggest losses over the last three to five years and a short list of its main risks.
 > 1 C: rule card "proportionality · complex models not mandated · simple bank: biggest losses of 3–5 years + short risk list" [F24]
 
-N033 · But every I-C-A-A-P must look forward, not just back, must be reviewed independently, and must include stress tests, the what-if tests from our second class.
+N033 · Still, every ICAAP must look forward rather than just backward, be reviewed independently, and include stress tests, the what-if tests from our second class.
 > 1 S: three ticks "forward-looking · independent review · stress tests" [F24]
 
-N034 · Stress testing depth depends on size. R-B-I sorts banks by risk-weighted assets. Group A, above two thousand billion rupees, runs the full programme, including reverse stress tests. Group C, below five hundred billion, at least simple sensitivity tests. Group B sits between.
+N034 · Stress-testing depth scales by bank size, measured by total risk-weighted assets, where one billion equals one hundred crore. Group A, above two thousand billion rupees or two lakh crore, runs the full programme including regular reverse stress tests. Group B sits between five hundred billion and two thousand billion, or fifty thousand crore to two lakh crore. Group C, below five hundred billion or fifty thousand crore, runs at least simple sensitivity tests that shock one variable at a time.
 > 1 C: card "stress groups by R-W-A: A > ₹2,000 bn (full + reverse) · B ₹500–2,000 bn · C < ₹500 bn (at least sensitivity)" [F26]
 
 N035 · Reverse stress test: start from the result, the bank's capital wiped out, and ask what would have to happen to get there. The big banks must do it regularly.
 > 1 S: an arrow drawn backwards from "capital gone" to "what would cause it?" [F26]
 
-N036 · Then the paper. The I-C-A-A-P document, approved by the Board, goes to R-B-I every year, and it must reach R-B-I by the end of the first quarter of the financial year, that is, by the end of June.
+N036 · Then comes the paper itself. The Board-approved ICAAP document goes to RBI every year, and it must reach RBI by the end of the first quarter of the financial year, meaning the end of June.
 > 1 C: rule card "ICAAP document · Board-approved · reaches R-B-I by end of Q1 (April–June)" [F23, F25] · 2 B: circle "end of June"
 
-N037 · It has eight sections, from the executive summary to how the bank uses the I-C-A-A-P inside its own decisions. That last one matters: R-B-I wants it used for real, in capital allocation, pricing and budgets, not filed away.
+N037 · It has eight sections, running from the executive summary to how the bank uses the ICAAP inside daily decisions. RBI expects it to drive real capital allocation, pricing and budgets, not sit unread in a file.
 > 1 S: a document with eight tabs "summary · background · financial and capital position · capital adequacy · sensitivities and scenarios · aggregation · testing · use" [F25] · 2 B: underline "use"
 
-N038 · Check. Who bears the ultimate responsibility for a bank's I-C-A-A-P?
-> 1 S: question card · H: 3 s
+N037a · Check. Who bears the ultimate responsibility for a bank's ICAAP, and at what levels must it be prepared?
+> 1 N: "Check Who bears the ultimate" · H: 4 s
 
-N039 · The Board of Directors. And at what levels must it be prepared?
-> 1 S: answer "✓ the Board" · H: 3 s
+N037b · The Board of Directors, and at two levels, solo and consolidated.
+> 1 N: "The Board of Directors and"
 
-N040 · Solo and consolidated. The bank's own mirror: its own assessment, every risk, the Board in charge, a document every year.
+N040 · So ICAAP is the bank's own forward-looking mirror, solo and consolidated, owned by the Board, and sent to RBI by the end of June.
 > 1 S: answer "✓ solo + consolidated" · 2 M: lesson-map node 2 "ICAAP · Board · all risks · document by end-June" · H: 1 s
 
 ## Chapter 3 · R-B-I's mirror: SREP
 
-N041 · Recall. What's Pillar Two called in India?
-> 1 S: the right mirror, label blank · H: 3 s
+N041 · Now step to the second mirror: what does RBI call Pillar Two in India?
+> 1 S: the right mirror, label blank · H: 4 s
 
-N042 · S-R-E-P, the Supervisory Review and Evaluation Process. This is the second mirror. The bank looks at itself through the I-C-A-A-P. R-B-I looks at the bank's look through the S-R-E-P.
+N042 · SREP, the Supervisory Review and Evaluation Process. The bank inspects itself through the ICAAP, and RBI inspects that self-assessment through the SREP.
 > 1 S: right mirror fills "S-R-E-P: R-B-I" · 2 S: an eye in the right mirror looking at the left mirror [F18, F19]
 
-N043 · So here's the exam's favourite pair. I-C-A-A-P is done by the bank. S-R-E-P is done by R-B-I. If an option says the bank conducts the S-R-E-P, cross it out.
+N043 · Keep that favourite exam pair sharp: ICAAP is done by the bank, while SREP is done by RBI. Any option saying the bank conducts the SREP is wrong.
 > 1 C: trap card "ICAAP → bank · SREP → R-B-I · 'bank conducts SREP' ✗" [F18, F19]
 
-N044 · R-B-I runs it as part of its risk-based supervision, which you met in our second class, using the bank's returns and its I-C-A-A-P document.
+N044 · RBI runs the SREP as part of its risk-based supervision, using the bank's off-site returns and its annual ICAAP document.
 > 1 C: card "SREP = part of R-B-I's risk-based supervision · uses returns + the ICAAP document" [F19]
 
-N045 · What does R-B-I check? Whether the I-C-A-A-P is good enough for the bank's size and risks, and whether the capital it arrives at is enough. Notice something: R-B-I does not try to make the Pillar One ratio and the I-C-A-A-P number match. They cover different risks.
+N045 · During SREP, RBI checks whether the ICAAP fits the bank's size and risks and whether the capital it arrives at is enough. RBI does not try to force the Pillar One ratio and the ICAAP number to match, because they cover different risks.
 > 1 S: two numbers side by side "Pillar 1 C-R-A-R" · "ICAAP capital", no equals sign · 2 N: "different risks, no reconciling" [F19]
 
-N046 · And if R-B-I isn't satisfied? It can expect capital above the minimum, and set a higher ratio for that bank. That's a Pillar Two add-on, and it sits on top of the buffers you'll meet next class.
+N046 · If RBI is not satisfied, it can require capital above the minimum and set a higher ratio for that bank. That Pillar Two add-on sits on top of the capital buffers you'll meet next class.
 > 1 S: a capital bar "minimum · buffers · Pillar 2 add-on" stacked · 2 C: card "R-B-I can require a bank-specific higher ratio" [F14, F19]
 
-N047 · It can also talk directly with top management, and bring in outside experts to review the I-C-A-A-P.
+N047 · RBI can also hold direct dialogue with top management and bring in independent external experts to review the ICAAP.
 > 1 S: a meeting table "R-B-I · top management" · an outside expert badge [F19]
 
-N048 · Check. Who conducts the S-R-E-P?
-> 1 S: question card · H: 3 s
+N047a · Check. Who conducts the SREP, and can RBI ask one bank to hold more than the minimum ratio?
+> 1 N: "Check Who conducts the SREP" · H: 4 s
 
-N049 · R-B-I. And can R-B-I ask one bank to hold more than the minimum ratio?
-> 1 S: answer "✓ R-B-I" · H: 3 s
+N047b · RBI conducts it, and yes, it can, under Pillar Two.
+> 1 N: "RBI conducts it and yes"
 
-N050 · Yes, under Pillar Two. Two mirrors: the bank looks at itself, R-B-I looks at the bank's look, and R-B-I can ask for more.
+N050 · Hold both mirrors side by side: ICAAP is done by the bank, SREP is done by RBI, and RBI can require a Pillar Two capital add-on above the minimum.
 > 1 S: answer "✓ yes, a bank-specific add-on" · 2 M: lesson-map node 3 "SREP · R-B-I · add-on" · H: 1 s
 
 ## Chapter 4 · Pillar Three: the shop window
 
-N051 · Recall. What's Pillar Three about?
-> 1 S: the third pillar, label blank · H: 3 s
+N051 · Now open the shop window: what is Pillar Three built around?
+> 1 S: the third pillar, label blank · H: 4 s
 
 N052 · Disclosure. The idea is market discipline. If depositors, investors and analysts can see a bank's capital and risks, they reward the careful bank and punish the careless one. So the bank behaves better.
 > 1 S: a shop window "Pillar 3" with people looking in · 2 C: rule card "Pillar 3 = disclosure → market discipline" [F12, F27]
@@ -195,123 +196,120 @@ N052 · Disclosure. The idea is market discipline. If depositors, investors and 
 N053 · It complements the other two pillars; it doesn't replace them. And it isn't marketing or a way to raise capital. It's information, in fixed formats.
 > 1 B: strike "marketing" and "raising capital" · 2 N: "complements Pillars 1 and 2" [F12, F27]
 
-N054 · What counts as material, worth disclosing? Basel and R-B-I use a user test: if leaving it out could change a reader's decision, it's material. No fixed rupee threshold.
+N054 · What counts as material, worth disclosing, follows a user test rather than a fixed rupee threshold: if leaving an item out could change a reader's economic decision, it is material.
 > 1 C: card "material = could change a user's decision (user test) · no fixed threshold" [F13, F28]
 
-N055 · The Board approves a formal disclosure policy. And the disclosures must be checked, but they need not be audited by an external auditor, unless R-B-I says so.
+N055 · The Board approves a formal disclosure policy. Disclosures must be checked and consistent with audited accounts, though they do not need to be audited by an external auditor unless RBI specifically requires it.
 > 1 C: card "Board-approved disclosure policy · checked, but no external audit needed" [F28]
 
-N056 · Now the question that's asked. How often? At least every half year. But three tables, capital adequacy, credit risk in general, and credit risk under the standardised approach, at least every quarter. Their table numbers are D-F two, D-F three and D-F four.
+N056 · Now the frequency rule that comes up often: Pillar Three disclosures go out at least half-yearly. Three disclosure format tables go out at least every quarter: capital adequacy, general credit risk, and credit risk under the standardised approach, numbered DF two, DF three and DF four.
 > 1 C: rule card "Pillar 3: at least half-yearly · capital adequacy + credit risk tables (D-F 2, 3, 4): at least quarterly" [F29] · 2 B: circle "quarterly"
 
 N057 · Disclosure frequency, with exactly those three tables, was asked in December twenty twenty-six.
 > 1 C: past-exam tag "Dec 2026 · D-F 2, 3, 4 · quarterly"
 
-N058 · Where? With the financial results, or at least on the website, in a Regulatory Disclosures Section linked from the home page, with three years of archive. And a bank that isn't listed must disclose too.
+N058 · Banks publish them with their financial results, or at least on their website in a Regulatory Disclosures Section linked prominently from the home page, keeping at least three years of archive. Unlisted banks must disclose too.
 > 1 S: a bank website, a home-page link "Regulatory Disclosures" · 2 C: card "with results or on the website · home-page link · 3-year archive · unlisted banks too" [F29, F30]
 
-N059 · At what level? The top consolidated level of the group. A bank that isn't the top of its group discloses on its own.
+N059 · As for level, Pillar Three applies at the top consolidated level of the banking group; a bank that is not the top entity discloses stand-alone.
 > 1 C: card "top consolidated level · stand-alone if not the top entity" [F29]
 
-N060 · And if a bank doesn't disclose? R-B-I can penalise it, including a money penalty.
+N060 · If a bank fails to disclose, RBI can impose penalties, including a financial penalty.
 > 1 C: card "non-compliance → penalty, incl. financial" [F27]
 
-N061 · Basel sets five guiding principles for these disclosures. They should be clear, comprehensive, meaningful to users, consistent over time, and comparable across banks. The number five was asked in December twenty twenty-three.
+N061 · Basel sets five guiding principles for Pillar Three disclosures: clear, comprehensive, meaningful to users, consistent over time, and comparable across banks. The number five itself came up in December twenty twenty-three.
 > 1 C: card "5 principles: clear · comprehensive · meaningful · consistent · comparable" [F31] · 2 C: past-exam tag "Dec 2023"
 
-N062 · One exception Basel allows. If a detail is truly proprietary or confidential, a bank may hold it back, but it must give the general picture and say that it held something back, and why.
+N062 · Basel allows one narrow exception: if a detail is genuinely proprietary or confidential, meaning commercially sensitive, a bank may withhold it, provided it gives the general picture and states that it withheld something and why.
 > 1 S: a window with one frosted pane, a note "withheld: why" [F32]
 
-N063 · Check. Name the Pillar Three tables that go out every quarter.
-> 1 S: question card · H: 4 s
+N062a · Check. Which Pillar Three tables go out every quarter, and how many guiding principles does Basel set?
+> 1 N: "Check Which Pillar Three tables" · H: 4 s
 
-N064 · Capital adequacy and the two credit risk tables, D-F two, three and four. And how many guiding principles does Basel set for Pillar Three?
-> 1 S: answer "✓ D-F 2, 3, 4" · H: 3 s
+N062b · DF two, three and four, the capital adequacy table and the two credit risk tables. And five guiding principles.
+> 1 N: "DF two three and four"
 
-N065 · Five. A shop window, opened at least twice a year, some panes every quarter.
+N065 · That is the shop window: Pillar Three is market discipline through disclosure, at least half-yearly, with DF two, three and four every quarter, and five guiding principles.
 > 1 S: answer "✓ 5" · 2 M: lesson-map node 4 "Pillar 3 · half-yearly · D-F 2–4 quarterly · 5 principles" · H: 1 s
 
 ## A branch case
 
-N066 · Before the round, one case in today's exam style. You work out each step yourself. A bank, figures illustrative. Risk-weighted assets one lakh eighty thousand crore rupees. Capital twenty-two thousand five hundred crore.
+N066 · Before the practice round, let's work one exam-style case together. Two figures for your notepad or basic calculator: a bank has risk-weighted assets of one lakh eighty thousand crore rupees, and total capital of twenty-two thousand five hundred crore rupees.
 > 1 C: case card "Coral Bank (illustrative) · R-W-A ₹1,80,000 cr · capital ₹22,500 cr" · H: 1 s
 
-N067 · Step one. Which stress-testing group is it in? Remember, one billion is one hundred crore.
-> 1 S: step card "1 · crore → billion → group?" · H: 15 s
+N067 · Step one: which RBI stress-testing group is this bank in, using one billion equals one hundred crore? Pause and convert.
+> 1 S: step card "1 · crore → billion → group?" · H: 6 s
 
-N068 · One lakh eighty thousand divided by one hundred, one thousand eight hundred billion. Between five hundred and two thousand. Group B.
+N068 · One lakh eighty thousand crore divided by one hundred gives one thousand eight hundred billion rupees. Since that sits between five hundred and two thousand billion, it is in Group B.
 > 1 S: the calculator "180000 ÷ 100 = 1800" · 2 S: answer box "₹1,800 bn → Group B" [F26]
 
-N069 · Step two. Its capital ratio, and its room above eleven point five percent, the minimum with the buffer, from our second class.
-> 1 S: step card "2 · C-R-A-R? · room above 11.5%?" · H: 20 s
+N069 · Step two: find its capital ratio, and its headroom above eleven point five per cent, India's combined minimum with the capital conservation buffer that we'll unpack next class. Pause with your calculator or follow along.
+> 1 S: step card "2 · C-R-A-R? · room above 11.5%?" · H: 10 s
 
-N070 · Twenty-two thousand five hundred divided by one lakh eighty thousand, zero point one two five. Twelve point five percent. Room, one percentage point. One percent of one lakh eighty thousand is one thousand eight hundred crore.
+N070 · Twenty-two thousand five hundred divided by one lakh eighty thousand is zero point one two five, or twelve point five per cent. That leaves one percentage point of headroom, and one per cent of one lakh eighty thousand crore is one thousand eight hundred crore rupees.
 > 1 S: the calculator "22500 ÷ 180000 = 0.125" · 2 S: "180000 × 1 % = 1800" · 3 S: answer box "12.5% · room 1 point = ₹1,800 cr"
 
-N071 · Step three. Its I-C-A-A-P finds a heavy concentration in one industry, with no Pillar One charge for it. In S-R-E-P, R-B-I sets it a ratio one percentage point higher. How much room is left now?
-> 1 S: step card "3 · Pillar 2 add-on +1 point · room?" · H: 12 s
+N071 · Step three: the bank's ICAAP flags heavy concentration in one industry with no Pillar One charge, and during SREP, RBI sets a capital ratio one percentage point higher. How much headroom is left now?
+> 1 S: step card "3 · Pillar 2 add-on +1 point · room?" · H: 5 s
 
-N072 · None. The add-on takes the whole one point. The bank sits exactly on its new line, with no room to grow, so to lend more it needs more capital or less risk. The bank found the risk; R-B-I set the add-on.
+N072 · None. The Pillar Two add-on absorbs the entire one percentage point, leaving the bank right on its required line. To grow its loan book from here, it needs fresh capital or lower risk. Notice who did what: the bank flagged the risk in its ICAAP, and RBI set the add-on in SREP.
 > 1 S: the room bar shrinks to zero · 2 N: "ICAAP found it (bank) · add-on set in SREP (R-B-I)" [F18, F19]
 
-N073 · Two traps in that case. Dividing by one thousand instead of one hundred to get billions. And saying the bank set its own add-on.
+N073 · Watch the two slips in that case: dividing by one thousand instead of one hundred when converting crore to billions, and crediting the bank instead of RBI with setting the supervisory add-on.
 > 1 C: trap card "crore ÷ 1,000 ✗ (÷ 100 ✓) · 'bank sets its add-on' ✗"
 
 ## Past-exam round
 
-N074 · Eight questions now, the way the papers have put Pillars Two and Three. Mark each one. One. Give the full form of I-C-A-A-P.
+N074 · Now eight exam-style questions on Pillars Two and Three. Tally your score as you go. Question one: what is the full form of ICAAP?
 > 1 C: practice card "Past-exam round · 8" · 2 S: Q1 · H: 4 s
 
-N075 · Internal Capital Adequacy Assessment Process. Two. How many key principles did Basel lay down for the supervisory review process?
-> 1 S: ✓ Q1 · 2 S: Q2 · H: 3 s
+N075 · Internal Capital Adequacy Assessment Process. Question two: how many key principles did Basel set for the supervisory review process?
+> 1 S: ✓ Q1 · 2 S: Q2 · H: 4 s
 
-N076 · Four. Three, statement form. One: Pillar Two needs capital only for credit, market and operational risk. Two: under principle three, supervisors can require capital above the minimum. Three: Pillar Two can be met with better controls, not only capital. Which are correct?
-> 1 S: ✓ Q2 "4" · 2 S: Q3, three statements · H: 10 s
+N076 · Four. Question three, spot the true statements. First: Pillar Two covers credit, market and operational risk only. Second: Principle Three lets supervisors require capital above the minimum. Third: better controls also answer Pillar Two, not capital alone. Which two are true?
+> 1 S: ✓ Q2 "4" · 2 S: Q3, three statements · H: 8 s
 
-N077 · Two and three only. Pillar Two is about all material risks. Four. A bank's Pillar Three report sits on its website, but there's no link from the home page, and only last year's report is kept. Which two rules are broken?
+N077 · Second and third only, because Pillar Two covers all material risks. Question four: a bank posts its Pillar Three report online with no home-page link and keeps only last year's file. Which two rules did it break?
 > 1 S: ✓ Q3 "2 and 3" · 2 S: Q4, a website with no home-page link and one old report · H: 6 s
 
-N078 · The home-page link to the Regulatory Disclosures Section, and the three-year archive. Five. Name any four risks R-B-I lists for the I-C-A-A-P that Pillar One doesn't fully capture.
+N078 · The prominent home-page link to the Regulatory Disclosures Section, and the three-year archive. Question five: name any four risks RBI lists for ICAAP that Pillar One misses or only partly covers.
 > 1 S: ✓ Q4 "home-page link · 3-year archive" · 2 S: Q5 · H: 6 s
 
-N079 · Any four of these: interest rate risk in the banking book, concentration, liquidity, settlement, reputation, strategic, model, cyber, outsourcing. Six. By when must the I-C-A-A-P document reach R-B-I?
+N079 · Any four of interest rate risk in the banking book, concentration, liquidity, settlement, reputational, strategic, model, cyber, or outsourcing risk. Question six: by when must the annual ICAAP document reach RBI?
 > 1 S: ✓ Q5, the list card from chapter 2 · 2 S: Q6 · H: 4 s
 
-N080 · By the end of the first quarter of the financial year: the end of June. Seven, statement form. One: Pillar Three disclosures must be audited by an external auditor. Two: an unlisted bank must also make Pillar Three disclosures. Three: Pillar Three applies at the top consolidated level. Which are correct?
-> 1 S: ✓ Q6 "end of June" · 2 S: Q7, three statements · H: 10 s
+N080 · By the end of the first quarter of the financial year, the end of June. Question seven, spot the true statements. First: external auditors must audit Pillar Three disclosures. Second: unlisted banks must also disclose under Pillar Three. Third: Pillar Three applies at the top consolidated level. Which two are true?
+> 1 S: ✓ Q6 "end of June" · 2 S: Q7, three statements · H: 8 s
 
-N081 · Two and three only. External audit isn't required unless specified. Eight. Which stress test must the largest banks, Group A, run regularly, that a small bank need not?
-> 1 S: ✓ Q7 "2 and 3" · 2 S: Q8 · H: 4 s
+N081 · Second and third only, because external audit is not required unless specified. Question eight: which stress test must the largest banks, Group A, run regularly that small banks need not?
+> 1 S: ✓ Q7 "2 and 3" · 2 S: Q8 · H: 5 s
 
-N082 · The reverse stress test: start from capital wiped out and work back to what could cause it. Six or more right, and both mirrors and the window are clear to you. Fewer, and the chapter you slipped on is the one to replay.
+N082 · The reverse stress test, starting from capital wiped out and working backward to see what could cause it. Six or more right means both mirrors and the shop window are clear; fewer tells you which chapter to replay.
 > 1 S: ✓ Q8 "reverse stress test" · 2 N: "6–8: clear · fewer: replay that chapter"
 
 ## Rebuilding it
 
-N083 · Let's rebuild the whole lesson without looking. Say each part before I draw it. Pillar Two: why does it exist?
+N083 · Let's rebuild the two mirrors and the shop window from memory. Say each part before I say it. Pillar Two: why does it exist, and whose job is each principle?
 > 1 M: the lesson-map skeleton, four empty nodes · H: 4 s
 
-N084 · Capital for all material risks, and better risk management. Four principles: one and three for the bank, two and four for the supervisor. The bank's mirror?
+N084 · Pillar Two reaches beyond Pillar One to cover every material risk: principles one and three for the bank, two and four for the supervisor. The bank's mirror, and RBI's?
 > 1 M: node 1 fills · H: 4 s
 
-N085 · I-C-A-A-P. Every bank, solo and consolidated, the Board in charge, all risks, stress tests, a document by the end of June. R-B-I's mirror?
+N085 · Through ICAAP, the Board steers a forward-looking self-assessment at solo and consolidated levels and sends the document to RBI by the end of June; through SREP, RBI examines that work and can require an extra capital add-on. And the shop window?
 > 1 M: node 2 fills · H: 4 s
 
-N086 · S-R-E-P. Done by R-B-I, inside risk-based supervision, and it can add capital. The shop window?
+N086 · Pillar Three: market discipline through disclosure under five guiding principles, at least every half year, with tables DF two, three and four every quarter. That's the map.
 > 1 M: node 3 fills · H: 4 s
-
-N087 · Pillar Three. Disclosure for market discipline, at least half-yearly, three tables quarterly, five principles. That's the map.
-> 1 M: node 4 fills; the map glows once; the Module B map's branch 3 adds "Pillar 2 · Pillar 3"
 
 ## Close
 
-N088 · So now you can say what Pillar Two asks for and why, tell the I-C-A-A-P from the S-R-E-P, and say what a bank must disclose, how often and where.
+N088 · You can now explain why Pillar Two exists, separate ICAAP from SREP cleanly, and state what a bank must disclose under Pillar Three, how often, and where.
 > 1 C: "you can now" list "Pillar 2 purpose · 4 principles · ICAAP vs SREP · Pillar 3: what, how often, where" (B3.11, B3.12, D2.3, D2.4)
 
-N089 · Homework. Last class you met Basel One's Tier One: equity, some preference shares, disclosed reserves. Which part of that do you think Basel Three wants most of, and why?
+N089 · One thinking prompt before next class: last class you saw Basel One's Tier One mix of paid-up equity, preference shares and disclosed reserves. Think about which part of that stack Basel Three values most, and why.
 > 1 S: homework card "Tier 1 under Basel One → which part does Basel Three want most?" · 2 N: "answers next class"
 
-N090 · Coming up: the layers of capital, which ones count most, and the buffers that sit on top.
+N090 · Next class we open the capital stack itself, see which layers count most, and place the buffers on top.
 > 1 S: a stack of blocks, unlabeled, a buffer layer on top
 
 N091 · That's the bank's mirror, the regulator's mirror and the shop window. Rest now, and next class we build the capital stack itself.

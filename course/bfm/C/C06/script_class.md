@@ -1,4 +1,5 @@
 # C06 · "Duration, modified duration, and BPV" · CLASS EDITION (script c4, with cue sheet)
+* Craft: 2026-12-18, live-lecture pass (Gemini, skill caiib-live-lecture-craft v2) checked by Claude; content review `course/bfm/_batches/craft_all/review_C2.md`, all fixes applied. **LOCKED (craft).**
 * Status: **c4 locked (2026-12-13, batch 7)**: strict Gemini listen-and-adjust 7/7 → 9/9 (`gemini_edits_batch7.md`), every edit checked; content review `course/bfm/_batches/review_batch7.md` 0 H / 0 M / 1 L, fixed. Previous version kept as `script_class_c3.md`. Earlier: **c2** (2026-12-06): review c1 fixes applied (warm-up answers C05 homework without giving it away; Meera's desk continues; per-rupee framing of Bond B; duration drivers; immunisation; PV01 cap deletion trimmed; new greeting / goodbye; hand-over to C07; numbers to two decimals). Re-review c2 ADOPT WITH FIXES (0 H · 1 M · 8 L), all fixed: **c3 LOCKED** (2026-12-06). **c3.1** (2026-12-07): template lines reworded for the owner's anti-sameness rule (lesson_spec "Natural, not a template"); 21 transition lines, no fact, number or line id changed.
 - **pq7 (2026-12-14) LOCKED: past-question pass, batch 7** (Gemini audit + edits checked by Claude; `course/bfm/_batches/review_pastq7.md` 0 H / 6 M / 14 L fixed).
 * Plan: course/bfm/C/plans_C.md §C06 (C5.3 duration part; 4 chapters: Macaulay duration as balance point, Modified duration & % price change, BPV/PV01, Portfolio duration & 5-question case; v3 addition: RBI/2026-27/294 PV01 cap removal trap). Course order v4: C05 → C06 → C07.
@@ -18,388 +19,364 @@
 
 ## Warm-up
 
-N001 · [warmly] Lovely to see you all. Last class we priced a bond; today we find out how far that price can swing.
+N001 · Two three-year bonds sit side by side on Meera's desk at South Bank, both yielding eight percent. Bond A pays an eight percent annual coupon, while Bond B is a zero-coupon bond.
 > 0 C: rule-version card · 1 S: notebook page; title "Duration, modified duration, and BPV"
 
-N002 · Before Meera's screen lights up, let's settle last class's homework: the seven point two per cent G-sec at one-oh-one twenty, ninety days on.
-> 1 S: previous-class homework card "7.20 % G-sec · clean ₹101.20 · 90 days (30/360) · dirty price?" · H: 5 s
+N002 · Suddenly, market yields jump one full percentage point. Same maturity, same yield: do both bonds fall by the same percentage, or does the zero-coupon bond drop more?
+> 1 S: previous-class homework card "7.20 % G-sec · clean ₹101.20 · 90 days (30/360) · dirty price?" · H: 4 s
 
-N003 · Accrued interest is seven point two, times ninety, over three-sixty: one rupee eighty. Add it on, and the dirty price is one hundred and three.
-> 1 S: keys "7.2 × 90 ÷ 360 = 1.8 · 101.20 + 1.80 = 103.00" · 2 N: "Dirty price = ₹103.00 ✓" [F27]
+N003 · Keep your choice in mind. First, last class's practice sum: a seven point two percent G-sec quoted at one hundred one rupees twenty paise, ninety days after its coupon. What is its dirty price?
+> 1 S: keys "7.2 × 90 ÷ 360 = 1.8 · 101.20 + 1.80 = 103.00" · 2 N: "Dirty price = ₹103.00 ✓" [F27] · H: 5 s
 
-N004 · Now reach back two classes, to the settlement pipes. When Meera buys a G-sec outright, on which day does it settle?
-> 1 S: recall card "Outright G-sec trade settles on…?" · H: 3 s
+N003a · Accrued interest is seven point two times ninety over three hundred sixty, one rupee eighty paise, so the dirty price is one hundred three rupees.
+> 1 N: "Accrued interest is seven point"
 
-N005 · T plus one, the next working day, through C-C-I-L. Keep Meera in mind; she's back today.
+N004 · And reaching back two classes to payment plumbing: when Meera buys a G-sec outright, on which day does it settle?
+> 1 S: recall card "Outright G-sec trade settles on…?" · H: 4 s
+
+N005 · T plus one, the next working day, through CCIL.
 > 1 N: "Outright G-sec: T+1 via CCIL ✓" [F28]
 
-N006 · Why today matters: duration or B-P-V came up in seven of the last nine exam cycles we have recalls for, from February twenty twenty-two to December twenty twenty-six, often as a case study.
+N006 · Duration or Basis Point Value came up in seven of the last nine exam cycles through December twenty twenty-six, often as a linked case study.
 > 1 C: exam-signal card "Duration / MD / BPV: 7 of the last 9 recalled cycles · cases Jun 2023, Dec 2025, Jun 2026"
 
-N007 · Today: duration, modified duration and B-P-V, all on your basic calculator.
+N007 · Tonight we measure bond risk in years, in percentages, and in rupees on an ordinary basic calculator.
 > 1 N: goal line "Goal: D → MD → %ΔP → BPV → Portfolio"
-
-N008 · Last class left a question hanging. Back to Meera's desk at South Bank. Two three-year bonds sit on her screen, all numbers illustrative.
-> 1 S: treasury desk screen; label "Meera · South Bank treasury, Chennai · illustrative"
-
-N009 · Bond A pays an eight per cent annual coupon. Bond B is a zero-coupon bond. Both yield eight per cent.
-> 1 C: two cards "Bond A: 3-yr, 8% coupon, YTM 8%" · "Bond B: 3-yr, 0% coupon, YTM 8%" · N: "Face value ₹100 · A price ₹100 · B price ₹79.38"
-
-N010 · Suddenly, market yields jump one full percentage point. Same maturity, same yield, so the same fall? That's the easy guess.
-> 1 S: see-saw tilts sharply; two buttons "Both fall equally" · "Bond B falls more" · H: 3 s
-
-N011 · Or does the bond that pays nothing till the end bleed more? Pick one and keep it.
-> 1 B: box around the two buttons; keep visible in corner
 
 ## Chapter 1 · Macaulay duration as a balance point
 
-N012 · Picture a plank on a pivot, with cash-flow blocks sitting along a three-year timeline. That balance point has a name: Macaulay duration.
+N012 · Picture a wooden plank balanced on a pivot, with cash-flow blocks placed along a three-year timeline. That balance point is Macaulay duration.
 > 1 S: chapter title "1 · Macaulay duration" · 2 S: timeline plank Years 1, 2, 3 with pivot underneath
 
 N013 · Macaulay duration is the present-value-weighted average time, in years, taken to recover a bond's purchase price.
 > 1 C: names-first card "Macaulay Duration (D): PV-weighted payback time in years" [F1, F2] · 2 B: underline "in years" · then 1 N: "D = balance point (years)" [F1] · 2 G: glow on "years"
 
-N015 · Most people hear duration and think maturity. Our two bonds will settle that.
+N015 · Many officers hear duration and think maturity. Our two three-year bonds settle that confusion immediately.
 > 1 S: Bond A (blocks at Yr 1, Yr 2, Yr 3) beside Bond B (single block at Yr 3)
 
-N016 · Bond B pays nothing until year three. All its present value sits at year three, so its balance point is three years.
+N016 · Bond B pays nothing until year three. All its present value sits at year three, so its balance point is exactly three years.
 > 1 N: "Zero-coupon bond: D = Maturity = 3.0000 yrs" [F4]
 
-N017 · So here's the rule the exam leans on: duration is always less than or equal to maturity, and equals maturity only for a zero-coupon bond.
+N017 · Keep this core rule close: duration is always less than or equal to maturity, and equals maturity only for a zero-coupon bond.
 > 1 C: rule card "D ≤ Maturity · D = Maturity ONLY for zero-coupon (incl. STRIPS)" [F4, F25]
 
-N018 · What about a higher coupon? Does a higher coupon make duration longer or shorter, if maturity stays the same?
-> 1 S: question card "Higher coupon → D longer or shorter?" · H: 3 s
+N018 · If maturity stays the same, does a higher coupon make duration longer or shorter?
+> 1 S: question card "Higher coupon → D longer or shorter?" · H: 4 s
 
-N019 · Shorter. Higher coupons send more cash back earlier, pulling the balance point toward today.
+N019 · Shorter. Higher coupons send more cash back earlier, pulling the balance point closer to today.
 > 1 N: "Higher coupon → shorter D" [F5] · 2 S: pivot slides left on the plank
 
-N019a · Two more levers: a longer maturity lengthens duration, and a higher yield shortens it. And the longer the duration, the bigger the price swing.
+N019a · Two more levers: a longer maturity lengthens duration, while a higher yield shortens it. And the longer the duration, the bigger the price swing.
 > 1 C: card "D ↑ when: maturity ↑ · coupon ↓ · yield ↓ · longer D → bigger price swing" [F29]
 
-N020 · Now Bond A's exact duration, by the table method: face value one hundred, coupon and yield both eight per cent.
+N020 · Now compute Bond A's exact duration by the table method: face value one hundred rupees, annual coupon and yield both eight percent.
 > 1 S: 4-column table "Year | Cash Flow | PV at 8% | t × PV" · 2 N: "Bond A: FV ₹100, c = 8%, y = 8%, Price = ₹100" · then 1 S: calculator keypad showing "÷ 1.08"
 
-N022 · Year one pays eight rupees. Eight divided by one point zero eight: about seven point four one. Weighted by year one, it stays seven point four one.
+N022 · Year one pays eight rupees. Eight divided by one point zero eight is seven point four one. Weighted by year one, it stays seven point four one.
 > 1 S: keys "8 ÷ 1.08 = 7.4074" · 2 N: row 1 "1 | 8 | 7.4074 | 7.4074"
 
-N023 · Year two pays eight again. Divide by one point zero eight twice: about six point eight six.
+N023 · Year two pays eight again. Divide by one point zero eight twice: six point eight six.
 > 1 S: keys "8 ÷ 1.08 ÷ 1.08 = 6.8587" · 2 N: row 2 PV "6.8587"
 
-N023a · Weight it by two years: about thirteen point seven two.
+N023a · Weight it by year two: thirteen point seven two.
 > 1 S: keys "6.8587 × 2 = 13.7174" · 2 N: row 2 t×PV "13.7174"
 
-N024 · Year three pays coupon plus principal, one hundred and eight. Divide by one point zero eight three times: about eighty-five point seven three.
+N024 · Year three pays coupon plus principal, one hundred eight rupees. Divide by one point zero eight three times: eighty-five point seven three.
 > 1 S: keys "108 ÷ 1.08 ÷ 1.08 ÷ 1.08 = 85.7339" · 2 N: row 3 PV "85.7339"
 
-N025 · Weight it by three years: about two hundred fifty-seven point two zero.
+N025 · Weight it by year three: two hundred fifty-seven point two zero.
 > 1 S: keys "85.7339 × 3 = 257.2017" · 2 N: row 3 t×PV "257.2017"
 
-N026 · The present values add to one hundred, the price. The weighted column adds to about two seventy-eight point three three; divide by the price.
+N026 · The present values add to one hundred, the bond price. Adding the three weighted numbers, seven point four one plus thirteen point seven two plus two hundred fifty-seven point two zero, gives two hundred seventy-eight point three three; divide by one hundred.
 > 1 S: keys "278.3265 ÷ 100 = 2.7833" · 2 N: "D = 2.7833 years" [F2] · 3 M: map node "Macaulay duration"
 
-N027 · Duration: about two point seven eight years. Bond A's coupons pulled its pivot in from three years.
+N027 · Macaulay duration is two point seven eight years. Bond A's early coupons pulled its pivot in from three years.
 > 1 S: pivot at 2.7833 on Bond A plank vs 3.0000 on Bond B plank · then 1 N: "Semi-annual table: divide period duration by 2 → years" [F3, F23]
 
-N027a · Indian dated G-secs pay half-yearly, and papers set the table that way too. Halve the coupon, halve the yield, and count half-year periods: one, two, three, four.
+N027a · Indian dated G-secs pay half-yearly, and exam papers set the table that way too: halve the coupon, halve the yield, and number the half-year periods one, two, three, four.
 > 1 C: card "Half-yearly table: coupon ÷ 2 · yield ÷ 2 · periods 1, 2, 3, 4…" [F3, F23]
 
-N027b · Discount and weight each half-year flow the same way, divide by the price, and you get duration in half-years. Divide that by two for years.
+N027b · Discount and weight each half-year cash flow the same way, divide by price to get duration in half-years, then divide by two for years.
 > 1 N: "Σ(t × PV) ÷ price = D in half-years → ÷ 2 = years" [F3]
 
-N027c · That half-yearly table was a five-mark sum in June twenty twenty-three, and came back as a case in December twenty twenty-five. We will build one before the class ends.
+N027c · That half-yearly table was a five-mark sum in June twenty twenty-three and returned as a case in December twenty twenty-five. We will build one in full shortly.
 > 1 C: card "Jun 2023: 5-mark half-yearly table · Dec 2025: case" [F3]
 
 
-N029 · Before we leave the plank, two quick ones, no options. A five-year zero-coupon STRIP: what's its Macaulay duration?
-> 1 S: pause card "Ch 1 Check · Q1: 5-yr zero-coupon STRIP → D = ?" · H: 3 s
+N029 · Two quick checks before we leave the plank. First: what is the Macaulay duration of a five-year zero-coupon STRIP, a stripped government bond with no interim coupons?
+> 1 S: pause card "Ch 1 Check · Q1: 5-yr zero-coupon STRIP → D = ?" · H: 4 s
 
-N030 · Five years. A zero has only one cash flow, so the plank balances right at maturity.
+N030 · Five years, because a zero-coupon bond has only one cash flow right at maturity.
 > 1 N: "Q1: 5 years ✓" [F4, F25]
 
-N030a · Second: between two five-year bonds paying six per cent and nine per cent coupons, which has longer duration?
-> 1 S: "Q2: 5-yr 6% vs 5-yr 9% → longer D?" · H: 3 s
+N030a · Second: between two five-year bonds paying six percent and nine percent coupons, which has the longer duration?
+> 1 S: "Q2: 5-yr 6% vs 5-yr 9% → longer D?" · H: 4 s
 
-N031 · The six per cent bond, because a lower coupon pays less cash early and pushes the balance point further out.
+N031 · The six percent bond, because a lower coupon pays less cash early and pushes the balance point further out.
 > 1 N: "Q2: 6% bond ✓" [F5]
 
-N032 · If the plank stays with you, you have it: Macaulay duration is the PV-weighted balance point in years, always at or below maturity.
+N032 · Hold the plank rule in one line: Macaulay duration is the present-value-weighted balance point in years, always at or below maturity.
 > 1 C: summary strip "Ch 1: D = PV-weighted years ≤ Maturity"
 
 ## Chapter 2 · Modified duration and percentage price change
 
-N033 · Years are useful, but Meera's boss asks in per cent. Quick: what was Bond A's balance point?
-> 1 S: chapter title "2 · Modified duration & % price change" · 2 S: blank recall box "Bond A D = ?" · H: 3 s
+N033 · Years are helpful, but Meera's boss asks for risk in percent. Quick check: what was Bond A's Macaulay duration?
+> 1 S: chapter title "2 · Modified duration & % price change" · 2 S: blank recall box "Bond A D = ?" · H: 4 s
 
-N034 · About two point seven eight years. The tempting move is to multiply that straight by the yield change.
+N034 · Two point seven eight years. The tempting shortcut is to multiply two point seven eight straight by the yield change.
 > 1 N: "Bond A D = 2.7833 yrs ✓" · 2 C: misconception card "Wrong: %ΔP = −D × Δy"
 
-N035 · Not quite. We first divide by one plus the periodic yield to get Modified Duration, written M-D.
+N035 · Not quite. First divide Macaulay duration by one plus the periodic yield to get Modified Duration, or MD.
 > 1 C: names-first card "Modified Duration: MD = D ÷ (1 + y/n)" [F6, F7] · 2 B: circle "y/n"
 
-N036 · Modified duration is the approximate per cent price change for a one per cent shift in yield.
+N036 · Modified Duration is the approximate percentage change in bond price for a one percent, or one hundred basis point, shift in yield.
 > 1 N: "MD ≈ % price change per 1% (100 bps) yield move" [F6, F9]
 
-N037 · Because bond price and yield sit on opposite ends of a see-saw, percentage price change equals minus M-D times the yield change.
+N037 · Because price and yield sit on opposite ends of a see-saw, percentage price change equals minus Modified Duration times the yield change.
 > 1 S: see-saw diagram; formula "%ΔP ≈ −MD × Δy" [F8] · 2 B: box around minus sign
 
-N038 · Bond A pays once a year, so divide its duration by one point zero eight. Its M-D is about two point five eight.
+N038 · Bond A pays annually, so divide two point seven eight three three by one point zero eight: Modified Duration is two point five eight.
 > 1 S: keys "2.7833 ÷ 1.08 = 2.5771" · 2 N: "Bond A MD = 2.5771" [F7]
 
-N039 · If yield rises one per cent, Bond A falls about two point five eight per cent, to ninety-seven rupees forty-two paise.
+N039 · If yield rises one percent, Bond A falls about two point five eight percent, to ninety-seven rupees forty-two paise.
 > 1 S: keys "100 − 2.5771 = 97.42" · 2 N: "+100 bps → −2.5771% (≈ ₹97.42)" [F8] · N: "actual price at 9 %: ₹97.47 (duration says ₹97.42; convexity softens the fall)"
 
-N040 · And Bond B? Three divided by one point zero eight gives an M-D of about two point seven eight.
+N040 · For Bond B, three divided by one point zero eight gives a Modified Duration of two point seven eight.
 > 1 S: keys "3 ÷ 1.08 = 2.7778" · 2 N: "Bond B MD = 2.7778 → −2.7778%" · 3 G: glow on "Bond B falls more"
 
-N041 · Back to Meera's two bonds, then. Per rupee invested, Bond B falls more: about two point seven eight per cent, against Bond A's two point five eight.
+N041 · That settles Meera's opening question: per rupee invested, zero-coupon Bond B falls more, two point seven eight percent versus Bond A's two point five eight percent.
 > 1 N: "Opening settled: per ₹ invested, the zero falls more ✓ (−2.78 % vs −2.58 %) · per bond held: B ₹79.38 × 2.78 % ≈ ₹2.21 < A ₹2.58" [F7, F8]
 
-N041a · One distractor to expect: papers often print the coupon right next to the Y-T-M. Only the Y-T-M goes into modified duration; the coupon is there to tempt you.
+N041a · Watch one distractor: papers often print the coupon right beside the YTM. Only YTM enters Modified Duration; the coupon is bait.
 > 1 C: trap card "MD = D ÷ (1 + YTM), never ÷ (1 + coupon)" [F7]
 
-N042 · Now the exam's favourite trap. Write this down: for half-yearly G-secs, divide the yield by two inside the bracket.
+N042 · Now the favourite exam trap: for half-yearly G-secs, always divide the yield by two inside the denominator bracket.
 > 1 C: trap card "Wrong: D ÷ (1 + y) | Right: D ÷ (1 + y/2)" [F7, F23]
 
-N043 · Let's work through a guided sum together. A semi-annual G-sec has Macaulay duration four point two years and seven per cent Y-T-M.
+N043 · Work a guided sum together: a semi-annual G-sec has Macaulay duration four point two years and seven percent YTM.
 > 1 S: data card "Semi-annual G-sec · D = 4.20 yrs · YTM = 7.00% · Yield rises 40 bps"
 
-N044 · First, what is one plus y by two? Half of seven per cent is three point five per cent, so one point zero three five.
+N044 · Half of seven percent is three point five percent, so the denominator is one point zero three five.
 > 1 S: keys "0.07 ÷ 2 = 0.035 → 1.035" · 2 N: "1 + y/2 = 1.035"
 
-N045 · Now press four point two divided by one point zero three five on your calculator. Take eight seconds.
+N045 · Key four point two divided by one point zero three five on your calculator.
 > 1 S: keys "4.2 ÷ 1.035 = ?" · H: 8 s
 
-N046 · About four point zero six. Watch the trap: divide by one point zero seven instead, and you get three point nine three, which is wrong.
+N046 · Four point zero six. Divide by one point zero seven by mistake and you land on three point nine three, the classic trap.
 > 1 S: keys "4.2 ÷ 1.035 = 4.0580" · 2 N: "MD = 4.0580 ✓ (not 3.9252)" [F7] · 3 M: map node "Modified duration"
 
-N047 · Yield rises forty basis points. Multiply M-D by zero point four: the price falls about one point six two per cent.
+N047 · If yields rise forty basis points, multiply four point zero six by zero point four zero: price falls about one point six two percent.
 > 1 S: keys "4.0580 × 0.40 = 1.6232" · 2 N: "%ΔP = −1.6232% (price falls)" [F8] · N: "−1.62 % of price may be written '162 bps of price' (book style)"
 
-N048 · One quick reality check on our see-saw analogy: the real price-yield line is curved, not straight. That curve is called convexity.
+N048 · One quick check on our straight see-saw: the real price-yield line curves, a shape called convexity.
 > 1 C: card "Convexity: price-yield is curved, not straight" [F10, F11] · N: "MD = first-order measure; convexity = second-order correction"
 
-N049 · Duration works best for small, parallel shifts; on big moves, actual price falls are a little smaller than it predicts.
+N049 · Duration works best for small, parallel yield shifts; on large hikes, actual price falls are slightly smaller than duration predicts.
 > 1 N: "Small parallel shifts only; convexity softens large drops" [F10, F11]
 
-N049a · The same curve works the other way: when yields fall sharply, the actual gain is a little larger than duration predicts. And duration assumes the whole curve shifts in parallel.
+N049a · And when yields drop sharply, actual price gains are slightly larger than duration predicts. Also remember duration assumes the entire yield curve shifts in parallel, meaning short-term and long-term rates move by the exact same amount.
 > 1 N: "Big fall in yield: actual gain > duration estimate · assumes a parallel shift" [F10, F11]
 
-N050 · Two quick ones before rupees come in. M-D is five, yield falls fifty basis points. Does price rise or fall, and by how much?
+N050 · Two quick checks. First: Modified Duration is five, and yield falls fifty basis points. Does price rise or fall, and by how much?
 > 1 S: pause card "Ch 2 Check · Q1: MD = 5, Δy = −50 bps → %ΔP?" · H: 5 s
 
-N051 · Price rises by two point five per cent: minus five times minus zero point five equals plus two point five.
+N051 · Price rises two point five percent: minus five times minus zero point five equals plus two point five.
 > 1 N: "Q1: +2.50% (price rises) ✓" [F8]
 
-N052 · Second: for a semi-annual bond yielding eight per cent, what number goes in the denominator of modified duration?
-> 1 S: "Q2: semi-annual, YTM 8% → denominator?" · H: 3 s
+N052 · Second: for a semi-annual bond yielding eight percent, what number goes in the denominator of Modified Duration?
+> 1 S: "Q2: semi-annual, YTM 8% → denominator?" · H: 4 s
 
-N053 · One point zero four, since half of eight per cent is four per cent.
+N053 · One point zero four, because half of eight percent is four percent.
 > 1 N: "Q2: 1.04 ✓" [F7]
 
-N053a · Carry one habit out of this: match the modified duration denominator to the coupon frequency.
+N053a · Keep this habit locked in: always match the Modified Duration denominator to the coupon frequency.
 > 1 C: summary strip "Ch 2: MD = D ÷ (1 + y/n); %ΔP ≈ −MD × Δy"
 
 ## Chapter 3 · BPV and PV01
 
-N054 · Per cent still isn't money. Quick: modified duration gives the price change for a move of how many basis points?
-> 1 S: chapter title "3 · BPV / PV01" · 2 S: blank recall box "MD = % change per ? bps" · H: 3 s
+N054 · Now translate percentages into rupees. Quick bridge: Modified Duration measures price change for a move of how many basis points?
+> 1 S: chapter title "3 · BPV / PV01" · 2 S: blank recall box "MD = % change per ? bps" · H: 4 s
 
-N055 · One hundred basis points, or one per cent. On a trading desk, though, Meera doesn't lose percentages; she loses rupees.
+N055 · One hundred basis points, or one percent. On a trading desk, however, Meera loses rupees, not percentages.
 > 1 N: "100 bps = 1% ✓" [F6]
 
-N056 · So desks use B-P-V, Basis Point Value, also called P-V-zero-one: the rupee change in value for a one basis point yield move.
+N056 · So desks use Basis Point Value, BPV, also called PV zero one: the rupee change in bond or portfolio value for a one basis point move in yield.
 > 1 C: names-first card "BPV / PV01: rupee value change for 1 bps (0.01%) yield move" [F12, F13]
 
-N057 · Since one basis point is one hundredth of one per cent, B-P-V equals market value times M-D times zero point zero zero zero one.
+N057 · Because one basis point is one hundredth of one percent, BPV equals market value times Modified Duration times zero point zero zero zero one.
 > 1 N: "BPV = Market Value × MD × 0.0001" [F14] · 2 B: underline "0.0001"
 
-N058 · Here is a handy desk shortcut: for every one crore of market value, B-P-V is simply one thousand rupees times M-D.
+N058 · Handy desk shortcut: for every one crore rupees of market value, BPV is simply one thousand rupees times Modified Duration.
 > 1 N: "Per ₹1 crore: BPV = ₹1,000 × MD" [F14]
 
-N058a · For a single bond, use the bond's market price, not its face value, times M-D times zero point zero zero zero one.
+N058a · For a single bond, always multiply the bond's market price, never its face value, by Modified Duration and zero point zero zero zero one.
 > 1 N: "One bond: BPV = market price × MD × 0.0001 (not face value)" [F14]
 
-N059 · Your turn on the calculator. Meera holds one crore market value of a bond with M-D four point five.
+N059 · Your turn. Hit Think it through; the pause button is yours. Meera holds one crore rupees market value of a bond with Modified Duration four point five.
 > 1 S: your-turn card "MV = ₹1 crore · MD = 4.50"
 
-N059a · Find its B-P-V and the rupee loss if yields rise twenty-five basis points. Take fifteen seconds.
+N059a · Find its BPV and the rupee loss if yields rise twenty-five basis points.
 > 1 S: add "Δy = +25 bps · Find BPV & loss" · H: 15 s
 
-N060 · Check yours. One crore times four point five times zero point zero zero zero one gives four thousand five hundred rupees per basis point.
+N060 · One crore times four point five times zero point zero zero zero one gives four thousand five hundred rupees per basis point.
 > 1 S: keys "10000000 × 4.5 × 0.0001 = 4500" · 2 N: "BPV = ₹4,500.00 ✓" [F14]
 
 N061 · Multiply four thousand five hundred by twenty-five basis points: one lakh twelve thousand five hundred rupees lost.
 > 1 S: keys "4500 × 25 = 112500" · 2 N: "Loss (+25 bps) = ₹1,12,500.00 ✓" [F14] · 3 M: map node "BPV / PV01"
 
-N061a · Papers also turn this round. In June twenty twenty-five, a book lost twenty-five thousand rupees when yields rose zero point two five per cent. What was its B-P-V?
-> 1 C: card "Jun 2025: loss ₹25,000 · yield +0.25% · BPV = ?" · H: 6 s [F14]
+N061a · Papers also reverse this. In June twenty twenty-five, a book lost twenty-five thousand rupees when yields rose zero point two five percent. What was its BPV?
+> 1 C: card "Jun 2025: loss ₹25,000 · yield +0.25% · BPV = ?" [F14] · H: 6 s
 
-N061b · Zero point two five per cent is twenty-five basis points, not zero point two five. Twenty-five thousand divided by twenty-five: one thousand rupees per basis point.
+N061b · Zero point two five percent is twenty-five basis points, not zero point two five. Divide twenty-five thousand by twenty-five: one thousand rupees per basis point.
 > 1 N: "0.25% = 25 bps · 25,000 ÷ 25 = ₹1,000 per bp ✓" [F14]
 
-N062 · Watch the commonest slip: forgetting one zero and multiplying by zero point zero zero one, which makes your answer ten times too big.
+N062 · Watch the commonest slip: dropping one zero and multiplying by zero point zero zero one makes your answer ten times too large.
 > 1 C: error-analysis note "0.0001 = 0.01% (1 bps), not 0.001 (10 bps)" [F12]
 
-N063a · Older notes say R-B-I caps gross P-V-zero-one on rupee derivatives at zero point two five per cent of net worth.
+N063a · Older notes still cite RBI's old regulatory cap limiting gross PV zero one on rupee derivatives to zero point two five percent of net worth.
 > 1 C: trap card "Rule update · 19 Oct 2026: gross PV01 ≤ 0.25 % of net worth (non-option rupee derivatives) ✗ deleted" [F17]
 
-N064 · That cap was deleted on nineteen October twenty twenty-six. P-V-zero-one stays, but under the bank's Board-approved limits.
+N064 · RBI deleted that cap on nineteenth October twenty twenty-six. PV zero one stays a core risk metric, now governed by each bank's Board-approved limits.
 > 1 N: "RBI/2026-27/294 (19 Oct 2026): para 37 deleted" [F18] · then 1 N: "Internal Board limits stay; 0.25% cap gone" [F16, F18]
 
-N066 · Two quick ones. First: two desks have B-P-V of twenty thousand and forty thousand. Rates rise ten basis points. Which loses more?
-> 1 S: pause card "Ch 3 Check · Q1: Desk BPV ₹20,000 vs ₹40,000 · rates +10 bps → which loses more?" · H: 3 s
+N066 · Quick check on BPV. Two desks have BPVs of twenty thousand and forty thousand rupees, and rates rise ten basis points. Which desk loses more?
+> 1 S: pause card "Ch 3 Check · Q1: Desk BPV ₹20,000 vs ₹40,000 · rates +10 bps → which loses more?" · H: 4 s
 
-N066a · Second: does R-B-I's zero point two five per cent P-V-zero-one cap apply on thirty-one December twenty twenty-six?
-> 1 S: add "Q2: 0.25% cap on 31 Dec 2026?" · H: 3 s
+N066a · The forty-thousand desk loses four lakh rupees against two lakh. Now, does RBI's zero point two five percent PV zero one cap still apply on thirty-first December twenty twenty-six?
+> 1 S: add "Q2: 0.25% cap on 31 Dec 2026?" · H: 4 s
 
-N067 · The forty-thousand desk: it loses four lakh against two lakh, because higher B-P-V means more rupees per basis point.
+N067 · No. RBI deleted that cap on nineteenth October twenty twenty-six.
 > 1 N: "Q1: ₹40,000 desk loses ₹4,00,000 vs ₹2,00,000 ✓ · higher BPV = more rupees per bp" [F14, F15]
-
-N067a · And no, R-B-I deleted that zero point two five per cent cap on nineteen October twenty twenty-six.
-> 1 N: "Q2: No, deleted 19 Oct 2026 ✓" [F18] · 2 C: summary strip "Ch 3: BPV = MV × MD × 0.0001"
 
 ## Chapter 4 · Portfolio duration and desk case
 
-N068 · Now the whole desk, not one bond. Warm up first: a one-crore bond with M-D of six has what B-P-V?
-> 1 S: chapter title "4 · Portfolio duration & case" · 2 S: recall box "₹1 cr, MD 6 → BPV = ?" · H: 3 s
+N068 · Now scale up from one bond to a whole portfolio. Quick warm-up: a one-crore bond with Modified Duration six has what BPV?
+> 1 S: chapter title "4 · Portfolio duration & case" · 2 S: recall box "₹1 cr, MD 6 → BPV = ?" · H: 4 s
 
-N069 · Six thousand rupees. Now, how do we find the modified duration of a whole bond portfolio?
+N069 · Six thousand rupees. Now scale up to the Modified Duration of an entire bond portfolio.
 > 1 N: "₹6,000 ✓" · 2 S: portfolio box with 3 bonds
 
-N070 · Portfolio modified duration is the market-value-weighted average of each bond's modified duration, never a plain average.
+N070 · Portfolio Modified Duration is the market-value-weighted average of each bond's Modified Duration, never a plain average.
 > 1 C: rule card "Portfolio MD = Σ (weight × MD) · weighted by Market Value" [F19] · 2 B: underline "Market Value"
 
-N071 · And portfolio B-P-V is simply the sum of each bond's B-P-V, a quick double-check.
+N071 · And portfolio BPV is simply the sum of each individual bond's BPV, which doubles as a built-in check.
 > 1 N: "Portfolio BPV = Σ individual BPVs" [F14, F19]
 
-N072 · Let's walk through a five-question exam case on Meera's ten-crore G-sec desk. Bond X: five crore, M-D two point four.
+N072 · Walk through a five-part exam case on Meera's ten-crore G-sec desk. Bond X is five crore with MD two point four.
 > 1 S: case table "Desk total ₹10 cr · X: ₹5 cr, MD 2.40 · Y: ₹3 cr, MD 5.00 · Z: ₹2 cr, MD 8.00"
 
-N073 · Bond Y: three crore, M-D five. Bond Z: two crore, M-D eight. Question one, the weights: five, three and two out of ten crore give half, three-tenths and one-fifth.
+N073 · Bond Y is three crore with MD five, and Bond Z is two crore with MD eight. Step one is already on the board: their weights out of ten crore are zero point five, zero point three, and zero point two.
 > 1 S: "Case Q1: weights" · N: "Q1: weights 0.50 · 0.30 · 0.20 ✓"
 
-N075 · Question two: compute portfolio modified duration. Multiply each weight by its M-D and add. Take eight seconds.
-> 1 S: "Case Q2: Portfolio MD = ?" · H: 8 s
+N075 · Step two: compute portfolio Modified Duration by multiplying each weight by its MD and adding. Press it through yourself first, and pause me if you're mid-way.
+> 1 S: "Case Q2: Portfolio MD = ?" · H: 12 s
 
-N076 · Four point three. Point five times two point four gives one point two; point three times five gives one point five.
+N076 · Four point three. Zero point five times two point four is one point two, and zero point three times five is one point five.
 > 1 S: keys "0.5 × 2.4 = 1.20 · 0.3 × 5 = 1.50"
 
-N076a · Add point two times eight, which is one point six. Total portfolio M-D is four point three.
+N076a · Add zero point two times eight, one point six, and total portfolio Modified Duration is four point three.
 > 1 S: keys "1.20 + 1.50 + 1.60 = 4.30" · 2 N: "Q2: Portfolio MD = 4.3000 ✓" [F19]
 
-N077 · Question three: what is the portfolio B-P-V? Ten crore times four point three times zero point zero zero zero one.
-> 1 S: "Case Q3: Portfolio BPV = ?" · H: 5 s
+N077 · Step three: compute ten crore times four point three times zero point zero zero zero one. What is portfolio BPV?
+> 1 S: "Case Q3: Portfolio BPV = ?" · H: 10 s
 
-N078 · Forty-three thousand rupees per basis point. Check: twelve, fifteen and sixteen thousand also add to forty-three thousand.
+N078 · Forty-three thousand rupees per basis point. Double-check by summing each bond's BPV: twelve thousand plus fifteen thousand plus sixteen thousand also equals forty-three thousand.
 > 1 S: keys "12000 + 15000 + 16000 = 43000" · 2 N: "Q3: Portfolio BPV = ₹43,000.00 ✓" [F14, F19]
 
-N079 · Question four: if yields jump thirty basis points across the curve, what is the approximate rupee loss?
+N079 · Step four: if yields jump thirty basis points across the curve, what is the approximate rupee loss?
 > 1 S: "Case Q4: Loss for +30 bps?" · H: 5 s
 
 N080 · Twelve lakh ninety thousand rupees: forty-three thousand times thirty.
 > 1 S: keys "43000 × 30 = 1290000" · 2 N: "Q4: Loss = ₹12,90,000.00 ✓" [F14]
 
-N081 · Question five has a sting. Meera swaps Bond Z for a ninety-one-day Treasury Bill with M-D about zero point two five. New portfolio M-D?
+N081 · Step five has a twist in the portfolio: Meera swaps Bond Z for a ninety-one-day Treasury Bill with MD zero point two five. What is the new portfolio Modified Duration?
 > 1 S: "Case Q5: Swap Z (MD 8.00) → T-bill (MD 0.25) · New MD?" · H: 8 s
 
-N082 · Two point seven five. One point two plus one point five plus zero point zero five.
+N082 · Two point seven five: Bond X keeps one point two, Bond Y keeps one point five, and the new Treasury Bill adds zero point two times zero point two five, which is zero point zero five.
 > 1 S: keys "1.20 + 1.50 + 0.05 = 2.75" · 2 N: "Q5: New MD = 2.7500 ✓" [F19] · 3 M: map node "Portfolio duration"
 
-N082a · One more use. To protect a two-year holding, keep the portfolio's duration at two years, and rebalance as time shortens it.
+N082a · One practical use: to immunise a two-year holding period, meaning shield your return against rate swings over those two years, keep portfolio duration matched at two years and rebalance as time passes.
 > 1 C: card "Immunisation: portfolio duration = holding period · rebalance as time passes" [F26, F30]
 
-N083 · That's how desks cut risk before a rate hike. R-B-I's market-risk capital uses the same modified-duration idea, which we meet next class.
+N083 · That is how desks trim risk ahead of a rate hike. RBI's market-risk capital framework builds on this exact Modified Duration logic, which we cover in our investment-buckets class ahead.
 > 1 N: "Duration method: 15 time bands · 3 zones · yield shifts 0.6–1.0 pp · 5 % vertical disallowance · today Capital Adequacy Directions 2025 Ch IV Sec D · from 1 Apr 2027 Market Risk Directions 2026 paras 47–50" [F21]
 
-N083a · Time to build that half-yearly table, as promised. Meera holds five crore face value of a two-year G-sec, eight per cent coupon paid half-yearly, priced to yield six per cent.
+N083a · Now build that promised half-yearly table. Meera holds five crore rupees face value of a two-year G-sec, eight percent coupon paid half-yearly, priced to yield six percent.
 > 1 S: case board "Meera · ₹5 cr FV · 2-yr G-sec · 8% half-yearly · YTM 6%" [F3, F23]
 
-N083b · Step one: per hundred, the half-year coupon is four, the half-year yield three per cent, and there are four periods. Discount each flow by one point zero three. What is the price?
-> 1 N: "Per 100: coupon 4 · y 3% · 4 periods · keys 4 ÷ 1.03 = (÷ 1.03 again…) · price?" · H: 10 s [F3]
+N083b · Step one: per hundred, the half-year coupon is four rupees, the half-year yield is three percent, and there are four periods. Discount each cash flow by one point zero three. Pause if you need a calculator: what is the bond price?
+> 1 N: "Per 100: coupon 4 · y 3% · 4 periods · keys 4 ÷ 1.03 = (÷ 1.03 again…) · price?" [F3] · H: 15 s
 
-N083c · Three point eight eight, three point seven seven, three point six six, and ninety-two point four zero for the last flow of one hundred four. Price: one hundred three rupees seventy-two paise.
+N083c · Three point eight eight, three point seven seven, three point six six, and ninety-two point four zero for the final one hundred four. Total price is one hundred three rupees seventy-two paise.
 > 1 N: "3.88 + 3.77 + 3.66 + 92.40 = 103.72 ✓" [F3]
 
-N083d · Step two: weight those by one, two, three and four, add, divide by the price, then halve. Macaulay duration in years?
-> 1 N: "× 1, 2, 3, 4 · add · ÷ price · ÷ 2 = ?" · H: 10 s [F3]
+N083d · Step two: multiply those four present values by one, two, three, and four, add them, divide by price, then divide by two. What is Macaulay duration in years? Run the keys once on your own; I can wait if you pause.
+> 1 N: "× 1, 2, 3, 4 · add · ÷ price · ÷ 2 = ?" [F3] · H: 15 s
 
-N083e · The weighted sum is about three hundred ninety-two. Divided by one hundred three point seven two, that is three point seven eight half-years, or one point eight nine years.
+N083e · The four weighted pieces are three point eight eight, seven point five four, ten point nine eight, and three hundred sixty-nine point six one, adding to three hundred ninety-two. Divided by one hundred three point seven two gives three point seven eight half-years, or one point eight nine years.
 > 1 N: "≈ 392 ÷ 103.72 = 3.78 half-years = 1.89 y ✓" [F3]
 
-N083f · Step three: modified duration. Which number divides one point eight nine?
-> 1 N: "MD = 1.89 ÷ ?" · H: 6 s [F7]
+N083f · Step three: for Modified Duration, which number divides one point eight nine?
+> 1 N: "MD = 1.89 ÷ ?" [F7] · H: 4 s
 
-N083g · One point zero three, half the yield: modified duration one point eight three. Divide by one point zero six and you get one point seven eight, the trap answer.
+N083g · One point zero three, half the annual yield, giving Modified Duration one point eight three. Dividing by one point zero six gives one point seven eight, the trap answer.
 > 1 N: "÷ 1.03 = 1.83 ✓ · ÷ 1.06 = 1.78 ✗" [F7]
 
-N083h · Step four: B-P-V on her lot, and the loss if yields rise forty basis points. Use market value, not face value.
-> 1 N: "BPV on the lot? loss at +40 bps?" · H: 10 s [F14]
+N083h · Step four: find BPV on her five-crore lot and the loss for a forty-basis-point hike, using market value rather than face value. Stop the video here if you'd like to press the keys yourself.
+> 1 N: "BPV on the lot? loss at +40 bps?" [F14] · H: 12 s
 
-N083i · Market value is about five crore nineteen lakh. Times one point eight three, times zero point zero zero zero one: about nine thousand five hundred rupees per basis point. Forty basis points cost about three lakh eighty thousand.
+N083i · Five crore times one hundred three point seven two over one hundred gives a market value of about five crore nineteen lakh rupees. Multiply by one point eight three and zero point zero zero zero one: about nine thousand five hundred rupees per basis point, so forty basis points cost about three lakh eighty thousand rupees.
 > 1 N: "MV ≈ ₹5.19 cr × 1.83 × 0.0001 ≈ ₹9,500 per bp · × 40 ≈ ₹3.8 lakh" [F14]
 
-N083j · Last stretch: six questions shaped like the ones IIBF has set. Question one, type the answer. A bond book falls thirty-six thousand rupees when yields rise zero point two zero per cent. Its B-P-V?
-> 1 S: board "Past-exam round" · 2 N: "Loss ₹36,000 · yield +0.20% · BPV = ?" · H: 6 s [F14]
+N083j · Six questions shaped like the ones IIBF has set. Question one, no options: a bond book drops thirty-six thousand rupees when yields rise zero point two zero percent. What is its BPV?
+> 1 S: board "Past-exam round" · 2 N: "Loss ₹36,000 · yield +0.20% · BPV = ?" [F14] · H: 8 s
 
-N083k · One thousand eight hundred rupees. Zero point two zero per cent is twenty basis points; thirty-six thousand divided by twenty.
+N083k · One thousand eight hundred rupees: zero point two zero percent is twenty basis points, and thirty-six thousand divided by twenty is one thousand eight hundred.
 > 1 N: "20 bps · 36,000 ÷ 20 = ₹1,800 ✓" [F14]
 
-N083l · Question two, type the answer. An annual bond: coupon nine per cent, Y-T-M ten per cent, Macaulay duration four point four years. Modified duration?
-> 1 N: "Annual · coupon 9% · YTM 10% · D 4.4 · MD = ?" · H: 6 s [F7]
+N083l · Question two, no options: an annual bond has a nine percent coupon, ten percent YTM, and Macaulay duration four point four years. What is its Modified Duration?
+> 1 N: "Annual · coupon 9% · YTM 10% · D 4.4 · MD = ?" [F7] · H: 8 s
 
-N083m · Four. Four point four divided by one point one zero. The nine per cent coupon is the distractor.
+N083m · Four. Four point four divided by one point one zero, ignoring the nine percent coupon distractor.
 > 1 N: "4.4 ÷ 1.10 = 4 ✓ (coupon = distractor)" [F7]
 
-N083n · Question three, three statements. One: a zero-coupon bond's duration equals its maturity. Two: a higher coupon gives a longer duration. Three: a coupon bond's duration can exceed its maturity. Which are correct?
-> 1 N: "1 zero: D = maturity · 2 higher coupon → longer D · 3 coupon bond D > maturity" · H: 6 s [F4, F5]
+N083n · Question three, three statements. One: a zero-coupon bond's duration equals its maturity. Two: a higher coupon gives a longer duration. Three: a coupon bond's duration can exceed its maturity. Which statements are correct?
+> 1 N: "1 zero: D = maturity · 2 higher coupon → longer D · 3 coupon bond D > maturity" [F4, F5] · H: 6 s
 
-N083o · Only statement one. A higher coupon shortens duration, and a coupon bond's duration always stays below its maturity.
+N083o · Only statement one. A higher coupon shortens duration, and a coupon bond's duration always stays below maturity.
 > 1 N: "Only 1 ✓" [F4, F5]
 
-N083p · Question four, type the answer. A single bond: face value one thousand rupees, market price nine hundred fifty, modified duration four. Its B-P-V?
-> 1 N: "FV 1,000 · price 950 · MD 4 · BPV = ?" · H: 6 s [F14]
+N083p · Question four, no options: a single bond has face value one thousand rupees, market price nine hundred fifty rupees, and Modified Duration four. What is its BPV?
+> 1 N: "FV 1,000 · price 950 · MD 4 · BPV = ?" [F14] · H: 10 s
 
-N083q · Thirty-eight paise. Nine hundred fifty, the market price, times four, times zero point zero zero zero one.
+N083q · Thirty-eight paise: nine hundred fifty market price times four times zero point zero zero zero one.
 > 1 N: "950 × 4 × 0.0001 = ₹0.38 ✓" [F14]
 
-N083r · Question five, a mini-case. A half-yearly G-sec has Macaulay duration five point two zero years and yields eight per cent. Yields fall twenty-five basis points. The approximate price change?
-> 1 N: "Half-yearly · D 5.20 · YTM 8% · yield −25 bps · price?" · H: 8 s [F7]
+N083r · Question five, mini-case: a half-yearly G-sec has Macaulay duration five point two zero years and yields eight percent. If yields fall twenty-five basis points, what is the approximate percentage price change? Take the time you need on the calculator, and pause me if it helps.
+> 1 N: "Half-yearly · D 5.20 · YTM 8% · yield −25 bps · price?" [F7] · H: 12 s
 
-N083s · A rise of one point two five per cent. Five point two zero divided by one point zero four is five; five times zero point two five per cent.
+N083s · A rise of one point two five percent: five point two zero divided by one point zero four is five, times zero point two five percent.
 > 1 N: "5.20 ÷ 1.04 = 5 × 0.25% = +1.25% ✓" [F7]
 
-N083t · Question six. A desk holds six crore of a bond with M-D three, and four crore with M-D five point five. Portfolio M-D?
-> 1 N: "₹6 cr @ MD 3 · ₹4 cr @ MD 5.5 · portfolio MD?" · H: 8 s [F19]
+N083t · Question six: a desk holds six crore rupees of a bond with MD three and four crore rupees with MD five point five. What is portfolio Modified Duration? Work it on your own first; the pause button is yours.
+> 1 N: "₹6 cr @ MD 3 · ₹4 cr @ MD 5.5 · portfolio MD?" [F19] · H: 10 s
 
-N083u · Four. Point six times three is one point eight, plus point four times five point five, two point two. A plain average, four point two five, is the trap.
+N083u · Four. Zero point six times three is one point eight, plus zero point four times five point five, two point two. The plain average four point two five is the trap.
 > 1 N: "0.6 × 3 + 0.4 × 5.5 = 4 ✓ · plain average 4.25 ✗" [F19]
 
 ## Close
 
-N084 · Mixed check before we close. One: a semi-annual bond with Macaulay duration six and Y-T-M ten per cent. What divides six?
-> 1 S: mixed-check card "1) Semi-annual D=6, YTM=10% → divisor? 2) Zero-coupon 4-yr → D?" · H: 4 s
-
-N084a · Two: a four-year zero-coupon bond's Macaulay duration?
-> 1 S: mixed-check card highlights "2) Zero-coupon 4-yr → D?" · H: 4 s
-
-N085 · One point zero five, and four years. Three: B-P-V measures a move of how many basis points?
-> 1 N: "1) 1.05 ✓ [F7] · 2) 4 years ✓ [F4]" · 2 S: "3) BPV = ? bps" · H: 3 s
-
-N086 · One basis point. Now explain today to a new colleague in four terms; say them before I do.
-> 1 S: blank Mind Map C branch 6 (4 empty slots) · H: 5 s
-
-N087 · Macaulay duration, modified duration, B-P-V, and portfolio duration. You can now measure a bond's risk in years, in per cent, and in rupees.
+N087 · All four risk tools now sit together: Macaulay duration in years, Modified Duration in percent with frequency matched, BPV in rupees on market value, and weighted portfolio duration.
 > 1 S: full branch 6 revealed "Bonds: duration · MD · BPV · portfolio MD" · 2 C: "You can now (C5.3): D, MD, %ΔP, BPV, Portfolio MD, immunisation"
 
-N087a · Value at Risk you met in the risk module; duration gap for the whole balance sheet comes in Module D.
+N087a · Value at Risk belongs to the risk module, and full balance-sheet duration gap waits for Module D.
 > 1 C: scope card "VaR: done in the risk module (B09) · duration gap → Module D (D06)"
 
-N088 · For homework: a ten-crore bond has M-D four point five. Yields rise ten basis points. Find its B-P-V and the rupee loss.
+N088 · One practice sum before next time: a ten-crore bond has Modified Duration four point five, and yields rise ten basis points. Find its BPV and rupee loss.
 > 1 C: homework card "Homework: ₹10 cr bond, MD 4.5, +10 bps → BPV & loss?"
 
-N089 · And a question for next class: a dealer's position is two crore down by noon. Who stops him, and at what number?
+N089 · And carry this teaser into next class: a dealer's position is two crore rupees down by noon, and we will see who stops him and at what limit.
 > 1 S: preview card "Next class: ₹2 cr down by noon · who stops the dealer, at what number?"
 
-N090 · [warmly] That's bond risk, measured in years and in rupees. Enjoy a quiet break, and we'll meet the people who set the limits next class.
+N090 · That measures bond risk in years, percent, and rupees. Take a quiet break, and bring that BPV and rupee loss with you next time.
 > 1 S: closing card; map holds 3 s · H: 3 s
