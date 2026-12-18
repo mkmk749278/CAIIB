@@ -1,4 +1,5 @@
 # B11 · "Credit risk controlled: from one loan to the whole book" · CLASS EDITION (script c3, with cue sheet)
+* Craft: 2026-12-18, live-lecture pass (Gemini, skill caiib-live-lecture-craft v2) checked by Claude; content review `course/bfm/_batches/craft_all/review_B2.md`, all fixes applied. **LOCKED (craft).**
 * Status: c4, 2026-12-15. c3 + past-question pass (pqB3, other session) + review_pastqB3 fixes (₹3 cr = RFA reporting threshold per FRM26 para 22, any account can be red-flagged; pricing factors no longer from a recall key; credit-equivalent guarantee exposure in the LEF case; round Q1/Q4 replaced). No length target.
 * Plan: course/bfm/B/plans_B.md §B11 (split: B11 controls & LRM; v3 additions (1)–(5)). Course order v4: B10 → B11 → B11b.
 * Syllabus: B5.3 (Credit risk control and monitoring), B5.4 (Credit risk policies at transaction level), B5.5 (Portfolio-level control; active portfolio management), B5.6 (Loan review mechanism).
@@ -21,8 +22,11 @@ N001 · Last class we measured credit risk on paper; tonight we walk into the br
 > 1 C: Rule-version card (as at 31 Dec 2026) · 2 S: notebook page; title "Credit risk controlled"
 
 
-N002 · First, checking the Altman Zed-score from last class: multiplying those five financial ratios by their weights and adding them up gives a Zed-score of one point five six five.
-> 1 S: calculator icon; homework data "X1=0.05 · X2=0.10 · X3=0.05 · X4=0.50 · X5=0.90"
+N002 · First, the Altman Zed-score from last class. Multiply each of those five ratios by its weight and add them up. What total do you get?
+> 1 S: calculator icon; homework data "X1=0.05 · X2=0.10 · X3=0.05 · X4=0.50 · X5=0.90" · H: 6 s
+
+N002a · The five products are zero point zero six, zero point one four, zero point one six five, zero point three, and zero point nine, and together they make one point five six five.
+> 1 N: "The five products are zero"
 
 
 N004 · Because one point five six five sits below one point eight one, that borrower lands squarely in the Distress Zone.
@@ -184,7 +188,7 @@ N039 · Check current-account discipline too: where total banking-system exposur
 > 1 N: "Exposure ≥ ₹10 cr → need ≥ 10% share for CA/OD (else collection a/c)" [F11]
 
 N039a · And on the working-capital side, once fund-based limits reach one hundred and fifty crore or more, at least sixty percent must be drawn as a working capital loan component.
-> 1 N: (cue to write: Gemini line)
+> 1 N: "And on the working-capital side"
 
 
 N040 · Next come Early Warning Signals, EWS. Under RBI's July twenty twenty-six Fraud Risk Management Directions, the Board's Risk Management Committee oversees the EWS framework and approves the alert indicators.
@@ -223,7 +227,7 @@ N048 · For borrowers with aggregate exposure of five crore and above, banks rep
 > 1 N: "CRILC ≥ ₹5 cr (monthly SMA + Friday default) → 30-day Review Period" [F16]
 
 N048c · Once default occurs, a thirty-day Review Period begins: lenders sign an Inter-Creditor Agreement, a joint resolution pact backed by seventy-five percent of lenders by value and sixty percent by number, and for large accounts of one thousand five hundred crore and above, the Resolution Plan must be implemented within one hundred and eighty days.
-> 1 N: (cue to write: Gemini line)
+> 1 N: "Once default occurs a thirty-day"
 
 N048a · Keep three rupee thresholds cleanly separated on exam day: three crore triggers seven-day CRILC reporting for Red Flagged Accounts; five crore, sometimes written as fifty million, triggers mandatory LEI and monthly or Friday CRILC SMA reporting; and ten crore triggers the ten-percent-share current-account rule.
 > 1 C: trap card "RFA ₹3 cr · CRILC & LEI ₹5 cr"
@@ -279,7 +283,7 @@ N059 · Next come portfolio ceilings: caps on aggregate exposure in lower rating
 > 1 N: "Ceilings: by rating grade · by sector · REITs ≤ 10% · CME ≤ 40%" [F19]
 
 N059a · Banks also cap exposure to REITs, Real Estate Investment Trusts, at ten percent of eligible capital, and hold aggregate Capital Market Exposure within forty percent of eligible capital, with direct investment capped at twenty percent.
-> 1 N: (cue to write: Gemini line)
+> 1 N: "Banks also cap exposure to"
 
 
 N060 · Under RBI's twenty twenty-five Concentration Risk Management Directions, the Large Exposures Framework, LEF, caps single and connected-group borrowers strictly against Tier One capital.
@@ -368,7 +372,7 @@ N077c · Step one: derive the bank's Tier One capital base for Large Exposures l
 N077d · Four thousand two hundred plus two thousand eight hundred equals seven thousand crore of Tier One capital; ignore the two thousand five hundred crore of Tier Two capital completely.
 > 1 S: "4,200 + 2,800 = 7,000"
 
-N077e · Step two: Alpha Steel has a one thousand one hundred crore term loan plus four hundred and fifty crore of guarantee exposure after conversion factors. Find Alpha Steel's total exposure and compare it with the normal twenty percent limit on seven thousand crore Tier One. Pause the video if you want a moment with your calculator.
+N077e · Step two: Alpha Steel has a one thousand one hundred crore term loan plus four hundred and fifty crore of guarantee exposure after conversion factors. Find Alpha Steel's total exposure and compare it with the normal twenty percent limit on seven thousand crore Tier One. Work it on your own first; the pause button is yours.
 > 1 C: card "Step 2: Alpha vs 20 %?" · H: 15 s
 
 N077f · Alpha Steel's total exposure is one thousand one hundred plus four hundred and fifty, or one thousand five hundred and fifty crore. Twenty percent of seven thousand is one thousand four hundred crore, so Alpha Steel sits one hundred and fifty crore above the normal limit, needing exceptional Board approval while staying inside the twenty-five percent maximum of one thousand seven hundred and fifty crore.
@@ -467,7 +471,7 @@ N094 · Every three months.
 N095 · That rounds out the fourth layer: Loan Review Mechanism runs independently of sanction, reports directly to the Board or a Board Committee, covers at least thirty to forty percent of the portfolio yearly with a five to ten percent sample of smaller loans, and audits on-site at the branch without factory visits.
 > 1 C: summary bar "Independent · 30–40% yearly · 3m/6m/1y · post-sanction scope"
 
-N095a · Take a quick breath; now seven fresh exam-style questions across tonight's rules.
+N095a · Now seven fresh questions across tonight's rules, mixed the way the paper mixes them.
 > 1 C: title card "Past-exam round · 7 questions"
 
 N095b · Question one: an account with a total exposure of two crore throws up EWS fraud signals. Can the bank red-flag it, and must it report it on CRILC?
@@ -524,21 +528,21 @@ N097 · SMA-one, since cash credit skips SMA-zero and enters SMA-one after thirt
 > 1 N: "1. SMA-1 (31–60d) ✓" · 2 S: card "2. Single counterparty LEF cap?" · H: 3 s [F15]
 
 
-N099 · Before we close the file tonight, picture the four layers of credit control in one calm sweep.
-> 1 N: "3. 5–10% ✓" · 2 S: blank mind map with 4 empty boxes · H: 5 s [F26]
+N099 · Before we close the file, four layers of credit control wait on tonight's map. Can you name them in order before I fill them in?
+> 1 N: "3. 5–10% ✓" · 2 S: blank mind map with 4 empty boxes [F26] · H: 6 s
 
 
 N100 · At sanction, appraise independently, enforce LEI from five crore, seat a target-free CRMD officer on the Approval Grid, and delink rating reviews from renewal.
 > 1 M: all 4 nodes fill: "Transaction controls · Monitoring & SMA · Portfolio · LRM"
 
 N100a · After disbursement, keep stock statements within three months, examine EWS within thirty days, report RFAs at three crore in seven days and SMA at five crore on CRILC, and remember cash credit has no SMA-zero.
-> 1 N: (cue to write: Gemini line)
+> 1 N: "After disbursement keep stock statements"
 
 N100b · Across the portfolio, watch rating migration and macro correlation while holding single borrowers to twenty percent and connected groups to twenty-five percent of Tier One capital.
-> 1 N: (cue to write: Gemini line)
+> 1 N: "Across the portfolio watch rating"
 
 N100c · And behind it all, let an independent Loan Review Mechanism audit thirty to forty percent of the book every year and report straight to the Board.
-> 1 N: (cue to write: Gemini line)
+> 1 N: "And behind it all let"
 
 
 N101 · With those four layers in place, you can police a single loan file, tag EWS and SMA accurately, compute Large Exposures limits, and outline an LRM cycle without missing a trap.
@@ -553,6 +557,6 @@ N103 · Next class we learn how banks pass credit risk on, through collateral, s
 > 1 S: preview card "Next class: CRM, securitisation & credit derivatives"
 
 
-N104 · That completes credit risk control from a single branch file to the whole portfolio. Rest up tonight, and next time we open credit risk mitigation.
+N104 · That completes credit risk control from a single branch file to the whole portfolio. Close the file for now, and next class we hand some of that risk to others.
 > 1 S: closing card; map stays visible
 

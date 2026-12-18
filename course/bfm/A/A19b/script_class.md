@@ -1,4 +1,5 @@
 # A19b · "Foreign investment: who, into what, how" · CLASS EDITION (script c3, with cue sheet)
+* Craft: 2026-12-18, live-lecture pass (Gemini, skill caiib-live-lecture-craft v2) checked by Claude; content review `course/bfm/_batches/craft_all/review_A2.md`, all fixes applied. **LOCKED (craft).**
 * Status: **c3 locked (2026-12-12, batch 4)**: strict Gemini listen-and-adjust 7/8 → 9/9 (`gemini_edits_batch4.md`), every edit checked; content review `course/bfm/_batches/review_batch4.md` 0 H / 1 M / 2 L, fixed (N048 Press Note Three: land-border entity, citizen, or beneficial owner from such a country). Previous version kept as `script_class_c2.md`. Earlier: **c2 locked**, 2026-11-24: Gemini draft c1 (skill + Deep Research, gate PASS), cross-model review by Claude (`review_c1.md`). c1, 2026-11-24. Standard style (lesson_spec.md): one question per idea, one pause check per chapter, at most one light line per chapter, plain words; ~14 min.
 - **pq4 (2026-12-14) LOCKED: past-question pass, batch 4** (Gemini audit + edits checked by Claude; `course/bfm/_batches/review_pastq4.md` 0 H / 5 M / 13 L fixed).
 * Plan: course/bfm/A/plans_A.md §A19b (v4 split: A19b = A6.5, A6.6, A6.7, A6.8, A6.9, A6.12; A19c = A6.10, A6.11, A6.13, A6.14; v3 additions (1)–(7), (12)–(14) = 10 additions). Course order v4: A19 → A19b → A19c → A20.
@@ -22,9 +23,9 @@ N001 · A Singapore venture fund wants to buy an eight per cent equity stake plu
 > 0 C: rule-version card "NDI Rules 2019 (updated 2 Sep 2026) · RBI MD Foreign Investment (15 Jun 2026) · as at 31 Dec 2026" · 1 S: notebook page; title "Foreign investment: who, into what, how"
 
 N001a · Before we dive in, check your homework number from last class: what Late Submission Fee did you get for a thirty-two crore rupee Form ECB Two delayed nine months?
-> 1 N: (cue to write: Gemini line) · H: 5 s
+> 1 N: "Before we dive in check" · H: 5 s
 
-N002 · First, last class's homework: a thirty-two crore rupee Form ECB Two delayed nine months gives a Late Submission Fee of sixty-seven thousand five hundred rupees. And quick recall: under the twenty twenty-six ECB overhaul, what is the standard minimum average maturity?
+N002 · Sixty-seven thousand five hundred rupees: thirty-two crore at zero point zero two five per cent for three quarters of a year is sixty thousand, plus the flat seven thousand five hundred. And from the same class: under the twenty twenty-six ECB overhaul, what is the standard minimum average maturity?
 > 1 S: borrowing bridge icon · H: 3 s
 
 N003 · Three years, and a ceiling of one billion dollars or three hundred per cent of net worth.
@@ -387,7 +388,7 @@ N112 · Fifteen per cent is FDI under Government route; warrants need twenty-fiv
 N112a · Before the round, one branch case in today's style, four steps. Deccan Mobility Limited is a listed auto-parts company in a one-hundred-per-cent automatic sector. It has forty lakh equity shares and ten lakh compulsorily convertible debentures, converting one for one.
 > 1 S: case card 'Deccan Mobility (listed, 100% automatic) · 40L equity + 10L CCDs 1:1 (illustrative)'
 
-N112b · Step one. Orchid Global Fund, a Mauritius FPI, holds four point five lakh shares and buys one lakh more on the exchange. On a fully diluted basis, what is its holding, and is it still FPI? Pause the video if you want a moment with your calculator.
+N112b · Step one. Orchid Global Fund, a Mauritius FPI, holds four point five lakh shares and buys one lakh more on the exchange. On a fully diluted basis, what is its holding, and is it still FPI? Give the keys a go yourself before I go on.
 > 1 S: 'Step 1 · Orchid FPI 4.5L + 1L = 5.5L shares · % diluted?' · H: 10 s
 
 N112c · Forty plus ten is fifty lakh. Five point five divided by fifty times one hundred is eleven per cent. Ten per cent or more, so it has crossed into FDI territory.
@@ -399,7 +400,7 @@ N112d · Step two. Orchid never took Deccan Mobility's concurrence before the tr
 N112e · No. Under RBI's November twenty twenty-four framework, the investee's concurrence, and Government approval where needed, must come before the ten per cent line is crossed. Without them, Orchid must sell the excess within five trading days of settlement.
 > 1 C: trap card 'Concurrence (+ Govt approval) BEFORE 10% · else divest in 5 trading days' [F11, F12]
 
-N112f · Step three. Deccan Mobility issues four lakh share warrants to a UK investor at two hundred rupees each. How much must reach the company upfront, and by when must the rest arrive? Pause the video if you want a moment with your calculator.
+N112f · Step three. Deccan Mobility issues four lakh share warrants to a UK investor at two hundred rupees each. How much must reach the company upfront, and by when must the rest arrive?
 > 1 S: 'Step 3 · 4L warrants × ₹200 · upfront?' · H: 10 s
 
 N112g · Four lakh times two hundred is eight crore rupees. Twenty-five per cent of that, two crore, upfront; the other six crore within eighteen months.

@@ -1,4 +1,5 @@
 # A14 · "Selling what you're owed" · CLASS EDITION (script c3, with cue sheet)
+* Craft: 2026-12-18, live-lecture pass (Gemini, skill caiib-live-lecture-craft v2) checked by Claude; content review `course/bfm/_batches/craft_all/review_A2.md`, all fixes applied. **LOCKED (craft).**
 
 - **pq3 (2026-12-14) LOCKED: past-question pass, batch 3** (Gemini audit + edits checked by Claude; `course/bfm/_batches/review_pastq3.md` 0 H / 11 M / 11 L fixed).
 - **Status**: **c4 locked (2026-12-12, batch 3)**: strict Gemini listen-and-adjust 7/6 → 9/9 (`gemini_edits_batch3.md`), every edit checked; content review `course/bfm/_batches/review_batch3.md` ADOPT, 0 H / 0 M / 1 L, fixed (N069 hold 4 s). Previous version kept as `script_class_c3.md`. Earlier: **c3 locked**, 2026-11-22: confirmation re-review c3 **ADOPT** (0 H, 0 M, 4 L; Lows applied, `review_c3.md`). c2 re-review ADOPT WITH FIXES (0 H, 3 M), all fixed (ack at the end of `review_c2.md`). Note ids N061–N063 were removed in c3 (chapters 3–4 merged); ids not renumbered. c2: every High and Medium of the three c1 reviews fixed (`review_ack_c1.md`); for re-review. c1, 2026-11-22. Standard style (`course/spec/lesson_spec.md`): one
@@ -68,7 +69,7 @@ N007 · Yes. Selling receivables, the money owed to you: for many small ones, fa
 N008 · Remember our export bill discounting class? The bank discounted her bill; if the buyer didn't pay, it came back to her. That's recourse.
 > 1 S: A12's discounted bill; an arrow back to the exporter, label "recourse"
 
-N008a · Here's your call: is forfaiting with recourse, like that bank discount, or without recourse? Hold your guess, we'll check when we reach Coimbatore.
+N008a · Here's your call: is forfaiting with recourse, like that bank discount, or without recourse? We'll check when we reach Coimbatore.
 > 1 S: two buttons "with recourse" · "without recourse" · H: 4 s
 
 N009 · Factoring, status holders and the Diamond Dollar Account: all asked in recent papers.
@@ -180,7 +181,7 @@ N034 · First note, for two hundred thousand dollars, due in one hundred eighty 
 N035 · Discount, six thousand four hundred. It receives a hundred ninety-three thousand six hundred dollars, today, with no risk left.
 > 1 S: keys "200000 × 6.4 % = × 180 = ÷ 360 = 6400 · 200000 − 6400 = 193600" · 2 B: box "USD 193,600" [numericals Q2]
 
-N036 · Your turn. The second note, due in three hundred sixty days, same rate. Pause if you need a moment.
+N036 · Your turn. The second note, due in three hundred sixty days, same rate. Think it through; the pause button is yours.
 > 1 S: sum card "USD 200,000 × 6.4 % × 360 ÷ 360" · H: 10 s
 
 N037 · Twelve thousand eight hundred off. A hundred eighty-seven thousand two hundred dollars.
@@ -239,7 +240,7 @@ N050a · Second, those with overdue bills above ten per cent of last year's turn
 N051 · The limits: in principle for three years, renewed automatically. Plus a standby. How much?
 > 1 S: limit bar "assessed limit" + a dotted extension "standby ?" · H: 4 s
 
-N052 · Not less than twenty per cent of the assessed limit, for sudden orders. Say it in one short line: Gold Card means three years, twenty per cent standby, clean list.
+N052 · Not less than twenty per cent of the assessed limit, for sudden orders. Say it in one short line: Gold Card means three years, twenty per cent standby, and a clean record with ECGC and on overdues.
 > 1 C: card "in-principle limit 3 years, automatic renewal · standby ≥ 20 % of assessed limit · seasonal: peak / off-peak" [F18] · 2 B: underline "not less than"
 
 N053 · Speed: twenty-five days for a fresh application, fifteen for renewal, seven for an ad hoc limit.
@@ -341,7 +342,7 @@ N071 · Privileges, tested. One. The Gold Card standby limit?
 N071a · Not less than twenty per cent. Two, a near miss. A jeweller: three years' record, but two and a half crore turnover. Does she qualify for a Diamond Dollar Account?
 > 1 N: "≥ 20 % ✓" · H: 4 s
 
-N072 · No; turnover must be at least three crore. Who gives what: Gold Card, bank; status, DGFT; and keep the short rule, EEFC parks dollars, pays no interest, backs no loan.
+N072 · No; turnover must be at least three crore. Who gives what: Gold Card, the bank; status, DGFT.
 > 1 N: "no: avg turnover < ₹3 cr ✓" · 2 S: chapter-three parts dim to grey
 
 N072a · Now a branch case in today's style. You are at South Bank's Surat forex desk. Surat Star Gems, a four-year-old diamond exporter, wants to open two new Diamond Dollar Accounts with your bank, one of them as an interest-bearing dollar deposit, and also wants to park a four hundred thousand dollar export receipt in an EEFC account.
@@ -350,7 +351,7 @@ N072a · Now a branch case in today's style. You are at South Bank's Surat forex
 N072b · They already hold four Diamond Dollar Accounts with another bank. Their export turnover for the last three licensing years was two point four crore, three point one crore, and three point eight crore rupees.
 > 1 N: "4 DDAs elsewhere · turnover 2.4 · 3.1 · 3.8 crore"
 
-N072c · Step one: do they pass the turnover test? Pause the video if you want a moment with your calculator.
+N072c · Step one: do they pass the turnover test? Work it on your own first; the pause button is yours.
 > 1 S: "Step 1: turnover test?" · H: 10 s
 
 N072d · Two point four, plus three point one, plus three point eight: nine point three. Divided by three: three point one crore. Above three crore, and four years clears the track record. They qualify.

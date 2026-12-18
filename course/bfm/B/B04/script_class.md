@@ -1,4 +1,5 @@
 # B04 · "Why banks are regulated: Basel One to Basel Three" · CLASS EDITION (script c1, with cue sheet)
+* Craft: 2026-12-18, live-lecture pass (Gemini, skill caiib-live-lecture-craft v2) checked by Claude; content review `course/bfm/_batches/craft_all/review_B1.md`, all fixes applied. **LOCKED (craft).**
 
 - **c1 (2026-12-14)**: first full script, written by Claude from the fact sheet, with the past-question pass built in
   (four past-exam mentions, a case just before the round, a past-exam round of eight). Module B batch 2.
@@ -42,11 +43,17 @@ N003 · They never came. Herstatt's New York bank froze its dollar payments, so 
 N004 · That also answers last class's closing question about why bank regulators from many countries meet in a small Swiss town: the Bank for International Settlements, BIS, the central banks' own bank, has its head office in Basel, Switzerland, and the committee meets there, so its rules carry the town's name.
 > 1 S: homework card "2) 0.5% a day · 250 days" · H: 4 s
 
-N005 · First, recall your two quick sums from last class before I read them back: the standard deviation of eight, ten and twelve comes out to one point six three.
-> 1 S: the calculator "250 √ = 15.8114 × 0.5 = 7.9057" · 2 S: answer box "≈ 7.91% a year" · 3 B: underline "root of time"
+N005 · First, your two quick sums from last class. The standard deviation of eight, ten and twelve: what did you get?
+> 1 S: the calculator "250 √ = 15.8114 × 0.5 = 7.9057" · 2 S: answer box "≈ 7.91% a year" · H: 5 s
 
-N006 · And half a per cent a day scaled over two hundred and fifty trading days comes to about seven point nine one per cent a year, using the square root of two hundred and fifty, fifteen point eight one.
-> 1 S: the question written large; a small map of Switzerland · H: 3 s
+N005a · One point six three. The mean is ten, the squared deviations four, zero and four add to eight, divide by three for two point six six six seven, and the square root is one point six three.
+> 1 B: underline "root of time"  (moved from the question line: check)
+
+N006 · And half a per cent a day, over two hundred and fifty trading days?
+> 1 S: the question written large; a small map of Switzerland · H: 5 s
+
+N006a · About seven point nine one per cent a year: the square root of two hundred and fifty is fifteen point eight one, times zero point five.
+> 1 N: "About seven point nine one"
 
 N007 · Keep that root-of-time step handy, because you'll see it again when we reach market risk.
 > 1 S: map pin "Basel, Switzerland" · 2 S: building "B-I-S · Bank for International Settlements" · 3 N: "the committee meets here" [F5]
@@ -135,7 +142,7 @@ N039 · Weight each asset. Fifty at zero per cent is zero. Eighty at fifty per c
 N040 · Now divide capital by risk-weighted assets: fourteen divided by one hundred and forty is zero point one, or ten per cent, comfortably above the eight per cent minimum.
 > 1 S: the calculator "14 ÷ 140 = 0.1" · 2 S: answer box "C-R-A-R = 10% ✓ (≥ 8%)"
 
-N041 · Capital itself sits in two layers. Tier One is the core cushion: paid-up equity, disclosed reserves, and perpetual non-cumulative preference shares, meaning preference capital with no maturity date and no overdue dividend obligation.
+N041 · Capital itself sits in two layers. Tier One is the core cushion: paid-up equity, disclosed reserves, and perpetual non-cumulative preference shares, meaning preference capital with no maturity date whose skipped dividends do not pile up for later.
 > 1 S: two stacked blocks "Tier 1: equity · perpetual non-cumulative preference · disclosed reserves" / "Tier 2: revaluation reserves · general provisions · hybrids · subordinated debt" [F11]
 
 N042 · Tier Two is the softer supplement: general provisions, hybrid instruments that mix debt and equity, revaluation reserves, and subordinated debt, which is long-term borrowing repaid only after depositors are paid in full.
@@ -343,7 +350,7 @@ N107 · Market risk. Three: under Foundation IRB, which input does the bank esti
 N108 · PD, probability of default, alone; the supervisor supplies the rest. Four: which Basel accord demanded an even greater degree of cooperation between home and host supervisors?
 > 1 S: ✓ Q3 "P-D only" · 2 S: Q4 · H: 4 s
 
-N109 · Basel Two. Five, three short statements. One: Basel One covered credit risk only. Two: Basel Two added operational risk. Three: Tier Three covered credit risk. Which are true?
+N109 · Basel Two. Five, three short statements. One: Basel One, as issued in nineteen eighty-eight, covered credit risk only. Two: Basel Two added operational risk. Three: Tier Three covered credit risk. Which are true?
 > 1 S: ✓ Q4 "Basel Two" · 2 S: Q5, three statements · H: 8 s
 
 N110 · One and two only; Tier Three was for market risk alone. Six: from which date did Basel Three apply in India?
@@ -360,16 +367,16 @@ N113 · C, because Basel Three removed Tier Three. Six or more right means the B
 
 ## The map, from memory
 
-N114 · Before we close, let the whole fifty-year road settle in one calm sweep.
+N114 · Now the whole fifty-year road from memory. Say each milestone out loud before I say it. Nineteen seventy-four?
 > 1 M: the Basel road, empty milestones · H: 4 s
 
-N115 · Nineteen seventy-four: Herstatt fails, and the Group of Ten set up BCBS at the BIS in Basel, anchoring the rule that more risk means more capital, binding an Indian bank only after RBI adopts it.
+N115 · Herstatt fails, and the Group of Ten set up BCBS at the BIS in Basel; more risk means more capital, and a Basel rule binds an Indian bank only after RBI adopts it. Nineteen eighty-eight?
 > 1 M: milestone 1974 fills · H: 4 s
 
-N116 · Nineteen eighty-eight: Basel One sets eight per cent on credit risk alone, with Tier One at least four and Tier Two capped at Tier One.
+N116 · Basel One: eight per cent on credit risk alone, with Tier One at least four and Tier Two capped at Tier One. Nineteen ninety-six?
 > 1 M: milestone 1988 fills · H: 4 s
 
-N117 · Nineteen ninety-six adds market risk at the higher of yesterday's VaR or the sixty-day average times at least three, multiplied by twelve point five for risk-weighted assets.
+N117 · Market risk joins: the higher of yesterday's VaR or the sixty-day average times at least three, multiplied by twelve point five for risk-weighted assets. Two thousand four, and then two thousand ten?
 > 1 M: milestone 1996 fills · H: 4 s
 
 N118 · Two thousand four brings Basel Two with three pillars and operational risk, reaching India in two thousand eight and nine at nine per cent; and two thousand ten brings Basel Three after the crisis, keeping the pillars while adding stronger capital, leverage, buffers, and liquidity, reaching India from twenty thirteen.

@@ -1,4 +1,5 @@
 # D07 · "Profit planning, the banking landscape and economic capital" · CLASS EDITION (script c2, with cue sheet)
+* Craft: 2026-12-18, live-lecture pass (Gemini, skill caiib-live-lecture-craft v2) checked by Claude; content review `course/bfm/_batches/craft_all/review_D.md`, all fixes applied. **LOCKED (craft).**
 * Status: c2, 2026-12-14: rewritten by Claude from the c1 Gemini draft (2026-11-24, never reviewed; kept as `script_class_c1.md`) with the past-question pass (pastq10: Gemini audit + edits checked by Claude). Content review: `course/bfm/_batches/review_pastq10.md`.
 - **pq10 (2026-12-14) LOCKED: past-question pass, batch 10** (Gemini audit + edits checked by Claude; c2 full rewrite of the unreviewed c1 draft, whole script reviewed; `course/bfm/_batches/review_pastq10.md` 1 H / 7 M / 17 L fixed).
 * Plan: course/bfm/D/plans_D.md §D07 (v4 split: D07 = profit planning, landscape, EL / UL, economic capital and aggregation, RAROC as an idea; D07b = RAROC sums, risk-based pricing, RAPM, CAPM / WACC / EVA). Course order v4: D06b → D07 → D07b.
@@ -162,7 +163,7 @@ N035 · Only the savings account. The other two are lending.
 > 1 N: "Savings account ✓ · gold loan ✗ · credit card ✗" [F17]
 
 
-N036 · That covers small finance and payments banks. Next, for long-term infrastructure, Parliament set up NaBFID, the National Bank for Financing Infrastructure and Development, under a twenty twenty-one Act.
+N036 · That covers small finance and payments banks. Next, for long-term infrastructure, Parliament set up Nab-fid, the National Bank for Financing Infrastructure and Development, under a twenty twenty-one Act.
 > 1 C: names-first card "NaBFID: NaBFID Act, 2021 · infrastructure finance" [F19]
 
 
@@ -170,7 +171,7 @@ N037 · It is one of five all-India financial institutions regulated by RBI, alo
 > 1 N: "Five AIFIs: EXIM · NABARD · NHB · SIDBI · NaBFID · authorised capital ₹1 lakh cr" [F20]
 
 
-N038 · Does NaBFID take fixed deposits from the public, like a commercial bank?
+N038 · Does Nab-fid take fixed deposits from the public, like a commercial bank?
 > 1 C: card "NaBFID: retail public deposits?" · 2 H: 3 s · H: 5 s
 
 
@@ -326,7 +327,7 @@ N075 · Fifty crore. Nine hundred plus sixteen hundred is two thousand five hund
 > 1 C: keys "900 + 1600 = 2500 · √ = 50" · 2 N: "EC = ₹50 cr · benefit ₹20 cr ✓" [F30]
 
 
-N076 · In the rules, this sits in Pillar two, the supervisory review: every bank keeps a Board-approved ICAAP, its internal capital adequacy assessment process, reviewed at least once a year. It covers risks beyond Pillar one's minimum capital and allocates capital by each line's risk, not its size.
+N076 · In the rules, this sits in Pillar two, the supervisory review: every bank keeps a Board-approved eye-cap, its internal capital adequacy assessment process, reviewed at least once a year. It covers risks beyond Pillar one's minimum capital and allocates capital by each line's risk, not its size.
 > 1 C: card "ICAAP: Board-approved · reviewed ≥ yearly · Pillar 2 · risks beyond Pillar 1 · capital by risk, not size" [F32]
 
 
@@ -348,7 +349,7 @@ N079a · Desk A, corporate: exposure five hundred crore, PD two per cent, LGD fi
 > 1 N: "A: EAD 500 · PD 2 % · LGD 50 % · EC 45 | B: EAD 400 · PD 1.5 % · LGD 40 % · EC 60 | G-secs 100 (0 % RW)" [F24, F30]
 
 
-N079b · Step one: find total expected loss. Pause the video if you want a moment with your calculator.
+N079b · Step one: find total expected loss. Your calculator, your pace; pause whenever you need to.
 > 1 C: step card "1. EL of A + B?" · 2 H: 12 s · H: 14 s
 
 
@@ -380,15 +381,15 @@ N079i · RAROC: each desk's return against the capital its risk needs.
 > 1 N: "RAROC ✓" [F35]
 
 
-N080 · Take a short breath. Now seven quick questions in past-paper style: full forms, statements, a which-is-not, and sums with no options.
+N080 · Now seven questions the way past papers put them: full forms, statements, a which-is-not, and sums with no options.
 > 1 C: round card "Past-paper round · 7 questions" · H: 3 s
 
 
-N081 · First, a quick full-form check. Which full form is wrong: RAROC as risk-adjusted return on capital, RORAC as return on risk-adjusted capital, or ANBC as average net balance capital?
+N081 · First, a full-form check. Which full form is wrong: RAROC as risk-adjusted return on capital, RORAC as return on risk-adjusted capital, or RAPM as risk-adjusted pricing model?
 > 1 C: card "Wrong full form: RAROC · RORAC · RAPM = risk-adjusted pricing model?" · 2 H: 5 s · H: 6 s
 
 
-N082 · ANBC. It stands for Adjusted Net Bank Credit.
+N082 · RAPM. It stands for risk-adjusted performance measurement, and you will work it with numbers next class.
 > 1 N: "RAPM ✗ = risk-adjusted performance measurement" [F33]
 
 
@@ -440,7 +441,7 @@ N094 · Booking stops on the NPA. The bond loss is a deduction in schedule fourt
 > 1 N: "Interest recognition stops ✓ · deduction in Sch 14 ✓" [F5, F7]
 
 
-N095 · Four core ideas anchor today's class. Name all four to yourself before checking mine.
+N095 · Four ideas went up on today's board. Say all four out loud before they light up.
 > 1 M: branch with 4 empty boxes · 2 H: 5 s · H: 5 s
 
 

@@ -1,4 +1,5 @@
 # A22 · "The paper trail goes digital" · CLASS EDITION (script c4, with cue sheet)
+* Craft: 2026-12-18, live-lecture pass (Gemini, skill caiib-live-lecture-craft v2) checked by Claude; content review `course/bfm/_batches/craft_all/review_A2.md`, all fixes applied. **LOCKED (craft).**
 
 - **pq5 (2026-12-14) LOCKED: past-question pass, batch 5** (Gemini audit + edits checked by Claude; `course/bfm/_batches/review_pastq5.md` 0 H / 7 M / 12 L fixed).
 
@@ -26,11 +27,11 @@
 N001 · A Tiruppur exporter's bank just sent her a letter of credit on a shared digital ledger instead of a courier envelope. Before we celebrate, ask one practical question: when the money actually moves, does it leave that ledger, or does it still travel over the old rails?
 > 0 C: rule-version card · 1 S: notebook page; title "Technology in international banking" · H: 3 s
 
-N001a · First, check your homework number from last class: what maximum penalty did you calculate for a twenty-five lakh rupee FEMA breach continuing six extra days?
-> 1 N: (cue to write: Gemini line) · H: 5 s
+N001a · Your homework from the referees class first: the most a twenty-five lakh rupee FEMA breach could cost if it runs six days more?
+> 1 N: "Your homework from the referees" · H: 5 s
 
 
-N002 · First, last class's homework: a twenty-five lakh rupee quantifiable FEMA breach continuing six extra days gives a maximum penalty of seventy-five lakh thirty thousand rupees. Now one quick check from last class: does FEDAI license authorised dealers, or is it a self-regulatory association?
+N002 · Seventy-five lakh thirty thousand rupees: three times twenty-five lakh, plus five thousand a day for six days. And from the same class: does FEDAI license authorised dealers, or is it a self-regulatory association?
 > 1 S: margin card "last class check: RBI vs FEDAI" · H: 3 s
 
 
@@ -198,7 +199,7 @@ N042 · RBI's June twenty twenty-six TReDS Directions need an operator net worth
 > 1 N: "Min net worth: ₹25 cr · Sellers, buyers, financiers, insurers, CGFSF" [F19]
 
 
-N043 · Watch this rule closely: Factoring Units discounted on TReDS are strictly without recourse to MSME sellers, with assignments filed on the central registry, CERSAI. Without recourse, and financiers cannot levy insurance premiums on the MSME seller. That protects the small seller.
+N043 · Watch this rule closely: Factoring Units discounted on TReDS are strictly without recourse to MSME sellers, with assignments filed on the central registry, CERSAI. Without recourse: that protects the small seller.
 > 1 C: card "TReDS: without recourse to seller · no buyer set-offs · CERSAI filing" [F20]
 
 
@@ -290,7 +291,7 @@ N058 · Strictly without recourse. Three: which engine hands repetitive complian
 > 1 N: "Without recourse ✓" · 2 S: card "Q3: which engine automates repetitive work?" · H: 3 s
 
 
-N059 · Robotic process automation. Hold this one line: IDRBT built it, IFTAS runs it, TReDS never bites the seller, and no sandbox waives the law.
+N059 · Robotic process automation. Hold this one line: IDRBT built it, IFTAS runs it, TReDS is without recourse to the seller, and no sandbox waives the law.
 > 1 N: "RPA ✓" · 2 S: chapter 2 summary card fills and dims [F16, F20, F52]
 
 
@@ -542,11 +543,11 @@ N104 · Before next time, draw the six-step blockchain flow beside a traditional
 > 1 N: "Homework: 6-step blockchain LC vs paper LC relay"
 
 
-N105 · That completes Module A. Jot down three recent rule changes that surprised you, and next class we open Module B on Risk Management.
+N105 · That completes the Module A topics. Jot down three recent rule changes that surprised you; next class is our Module A revision, the whole map in one sitting.
 > 1 C: preview card "Next: Module A full revision"
 
 
-N106 · That wraps up our final topic in Module A. Close the laptop for today, and rest well before we open Module B.
+N106 · That wraps up our final topic in Module A. Close the laptop for today, and I'll see you in the revision class.
 > 1 S: notebook closes gently
 
 

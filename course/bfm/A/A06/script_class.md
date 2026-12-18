@@ -1,4 +1,5 @@
 # A06 · "When the plan changes" · CLASS EDITION (script c3, with cue sheet)
+* Craft: 2026-12-18, live-lecture pass (Gemini, skill caiib-live-lecture-craft v2) checked by Claude; content review `course/bfm/_batches/craft_all/review_A1.md`, all fixes applied. **LOCKED (craft).**
 
 - **pq1 (2026-12-14) LOCKED: past-question pass, batch 1** (owner: "cover all previous questions… tell traps, how the examiner asks, how it was asked earlier… case studies"): recalls `research/bfm/recalls/bank_mapped.csv` audited by Gemini (`gemini_edits_pastq1.md`), every edit checked by Claude (out-of-lesson additions dropped and their rows remapped, [FACT?] lines verified or dropped, round questions made new), past-exam mentions only for cycles in the rows, a today's-style case and a past-exam round; content review `course/bfm/_batches/review_pastq1.md` ADOPT WITH FIXES, 2 H / 13 M / 14 L, all fixed.
 - **Status**: **c5 locked (2026-12-12, batch 1)**: strict Gemini listen-and-adjust 7/7 → 9/9 (`gemini_edits_batch1.md`), every edit checked (give-aways and "real" removed, cues tidied); content review `course/bfm/_batches/review_batch1.md` 0 H / 0 M / 2 L, fixed; new goodbye in greetings.md. Previous version kept as `script_class_c4.1.md`. Earlier: **c4 locked**. c4 (2026-12-06): book-check fixes: N047a added (a forward hedges *transaction* exposure) with a card naming the three kinds of exposure (transaction, translation, economic / operating; in full at C07; F17); trap card on N047 "hedge on past performance ✗ · separate USD 100,000 route for individuals ✗ (replaced by the 2020 framework, in force 1 Sep 2020) · today a real exposure, or up to USD 5 m without proving it ✓" (cue only; A.P. (DIR) 29/2020, 31/2020; F18); practice P9; `c4_changes.md`; voice page https://claude.ai/artifact/5sxhou2foTTHNamCNvfmZg (2 parts). c3 locked, 2026-11-21: re-review `review_c2.md` ADOPT (0 H, 0 M, 4 L), all Lows applied. If a take runs over 15:00, cut N036a, then N048, then N046. c2, 2026-11-21: every High and Medium of the three c1 reviews fixed (`review_ack_c1.md`). c1,
@@ -99,7 +100,7 @@ N015a · Why him? He must buy the dollars back dearer than he sold them. So the 
 N015c · Questions on picking the opposite TT rate and working out the cancellation amount came up in June twenty twenty-three, December twenty twenty-five, and June twenty twenty-six.
 > 1 C: chip "past exams: Jun 2023 · Dec 2025 · Jun 2026"
 
-N016 · Your turn on your calculator. The bank's sale contract with an importer, fifty thousand dollars at eighty-six point two zero. Cancelled on maturity. Spot eighty-five point eight zero, eighty-five point eight two. TT buying margin, point zero eight percent. Pause the video if you want a moment to work it out.
+N016 · Your turn on your calculator. The bank's sale contract with an importer, fifty thousand dollars at eighty-six point two zero. Cancelled on maturity. Spot eighty-five point eight zero, eighty-five point eight two. TT buying margin, point zero eight percent. Work it on your own first; the pause button is yours.
 > 1 S: card "sale contract USD 50,000 @ 86.20 · spot 85.80 / 85.82 · TT buying −0.08%" (illustrative) · H: 12 s
 
 N017 · TT buying, from the bid. Eighty-five point eight, times point nine nine nine two, equals. Eighty-five point seven three one four. The importer pays the difference: twenty-three thousand, four hundred thirty rupees.
@@ -273,7 +274,7 @@ N054 · It cancels the contract itself, within three working days after maturity
 N055 · On time, a cancellation gain goes to the customer. But after maturity? Say the market moved in his favour. Does he get the gain?
 > 1 S: a gain figure in green "+ ₹?" · H: 4 s
 
-N056 · No. Put one crisp line on the board: silence cancels in three days, losses stay, gains vanish. He defaulted, so the gain stays with the bank. A loss, he must pay. The bank may pass the gain only if the delay was beyond his control.
+N056 · No. He defaulted, so the gain stays with the bank. A loss, he must pay. The bank may pass the gain only if the delay was beyond his control.
 > 1 C: card "after maturity: gain → not passed · loss → recovered (gain passed only if delay beyond his control, on record)" [F12]
 
 N057 · And if a government order makes the deal impossible? The contract still stands. The customer must ask to cancel it.
@@ -282,7 +283,7 @@ N057 · And if a government order makes the deal impossible? The contract still 
 N057a · One question on silence. No instructions after maturity. Within how many days does the bank cancel?
 > 1 S: card "auto-cancel within ?" · H: 4 s
 
-N058 · Three working days. Silence cancels in three days, losses stay, gains vanish.
+N058 · Three working days. Put one crisp line on the board: silence cancels in three working days, he pays the loss, the bank keeps the gain.
 > 1 N: "3 working days ✓" · 2 S: finished parts dim to grey
 
 N058a · Watch the two common examiner traps on automatic cancellation: the window is within three working business days after maturity, not on the maturity date itself and not fifteen days later, and even if the market moved in the customer's favour, a defaulting customer gets no gain unless the bank is satisfied the delay was beyond his control.
@@ -401,7 +402,7 @@ N062 · Early delivery is a swap plus outlay interest. Branch three. Extension?
 N063 · Rollover on maturity, never cancel and rebook. Branch four. No instructions?
 > 1 M: node "extension" fills · H: 4 s
 
-N064 · Silence cancels in three days, losses stay, gains vanish. That's the whole board.
+N064 · Silence cancels in three working days, he pays the loss, the bank keeps the gain. That's the whole board.
 > 1 M: node "no instructions" fills; branch completes
 
 N065 · One drill for tonight. Take our fifty-thousand-dollar bank sale contract at eighty-six point two zero, with TT buying margin point zero eight percent, and suppose the market fell to spot eighty-five point nine zero, eighty-five point nine two. Work out who pays now, and how much.

@@ -1,4 +1,5 @@
 # A03 · "Four rates in two minutes" · CLASS EDITION (script c3, with cue sheet) · DRILL (N)
+* Craft: 2026-12-18, live-lecture pass (Gemini, skill caiib-live-lecture-craft v2) checked by Claude; content review `course/bfm/_batches/craft_all/review_A1.md`, all fixes applied. **LOCKED (craft).**
 
 - **pq1 (2026-12-14) LOCKED: past-question pass, batch 1** (owner: "cover all previous questions… tell traps, how the examiner asks, how it was asked earlier… case studies"): recalls `research/bfm/recalls/bank_mapped.csv` audited by Gemini (`gemini_edits_pastq1.md`), every edit checked by Claude (out-of-lesson additions dropped and their rows remapped, [FACT?] lines verified or dropped, round questions made new), past-exam mentions only for cycles in the rows, a today's-style case and a past-exam round; content review `course/bfm/_batches/review_pastq1.md` ADOPT WITH FIXES, 2 H / 13 M / 14 L, all fixed.
 - **Status**: **c5 locked (2026-12-12, batch 1)**: strict Gemini listen-and-adjust 7/6 → 9/9 (`gemini_edits_batch1.md`), every edit checked (give-aways and "real" removed, cues tidied); content review `course/bfm/_batches/review_batch1.md` 0 H / 1 M / 3 L, M and Ls fixed except L3 (N030 rewording, kept: it names quote and margin, the learner still builds the rate). Previous version kept as `script_class_c4.md`. Earlier: **c4 (2026-12-06, exam test v1)**: cue-only note on N021a's card: FEDAI Rule 5.8 leaves rounding of the rupee amount to bank policy; our sums use 4-decimal rates (F14; `c4_changes.md`); spoken lines unchanged. Earlier **c3 locked, 2026-11-21**: re-review `review_c2.md` ADOPT WITH FIXES (0 H, 1 M, 6 L), all applied; no further re-review needed. c2, 2026-11-21: all High and Medium findings of the three c1 reviews fixed (`review_ack_c1.md`). c1, 2026-11-21. Standard style, drill format: the time goes to sums (`course/spec/lesson_spec.md`).
@@ -130,7 +131,7 @@ N021a · And the exam convention for every rupee amount: multiply by the rate ro
 N021b · Under FEDAI Rule five point eight, each bank decides whether to round the final rupee settlement or settle in actual paise; quoting rates to four decimals is market and exam convention, so always follow any other rounding the question states.
 > 1 C: rule card "FEDAI 5.8: rupee amount rounded or in actual paise · bank's choice"
 
-N022 · Now your step. How many rupees for five thousand euros? Pause the video if you want a moment, and press the keys.
+N022 · Now your step. How many rupees for five thousand euros? Give the keys a go yourself before I go on.
 > 1 S: blank "₹ = ?" · H: 10 s
 
 N023 · Five thousand times ninety-nine point one two zero six. Four lakh, ninety-five thousand, six hundred three rupees.
@@ -160,7 +161,7 @@ N029a · Remember the override rule too: if the customer already has a booked fo
 N029b · Watch how exam cases test this: the question may hand you an extra rate you don't need, such as a spot bid when you're retiring an import bill, or place both the one-step and two-step numbers among the options.
 > 1 C: trap card "extra rate you don't need · one-step vs two-step bill selling in the options"
 
-N030 · Sum four, briskly. Twenty-five thousand dollars, an export bill bought at sight, meaning payable when presented, on sum one's quote: bid eighty-five point six zero, bill buying margin point one five percent. Rate first, then rupees. Pause if you need a few seconds.
+N030 · Sum four, briskly. Twenty-five thousand dollars, an export bill bought at sight, meaning payable when presented, on sum one's quote: bid eighty-five point six zero, bill buying margin point one five percent. Rate first, then rupees. Try it on the calculator; stop the video if you need longer.
 > 1 S: card "export bill USD 25,000 bought · quote of sum 1"; sum 1 answer boxes stay on screen · H: 15 s
 
 N031 · Bill buying, eighty-five point four seven one six. Times twenty-five thousand. Twenty-one lakh, thirty-six thousand, seven hundred ninety rupees. Before interest for the transit days, the days the bill takes to be paid.
@@ -181,7 +182,7 @@ N035 · So what we've built on the board so far: buying from the bid, selling fr
 N035a · Before we test the eight branch deals, picture a customer walking into your branch with a rate slip from a rival bank across the street, asking which bank gives him the better deal.
 > 1 C: card "two banks: which quote is better?"
 
-N035b · Suppose he is remitting funds abroad. The bank sells foreign currency at TT selling, so the better quote for the customer is the lower rupee rate, fewer rupees paid per dollar. If he is receiving an inward remittance, the bank buys at TT buying, so the better quote is the higher rupee rate, more rupees received per dollar. Keep it in five words: outward wants cheaper, inward wants richer.
+N035b · Suppose he is remitting funds abroad. The bank sells foreign currency at TT selling, so the better quote for the customer is the lower rupee rate, fewer rupees paid per dollar. If he is receiving an inward remittance, the bank buys at TT buying, so the better quote is the higher rupee rate, more rupees received per dollar. Keep it in six words: outward wants cheaper, inward wants richer.
 > 1 S: "remit out → lower ask wins" · 2 S: "receive in → higher bid wins"
 
 N035c · That two-bank comparison has come up in past exams as far back as June twenty nineteen, and the slip is picking the lower rate for an inward remittance or mixing up TT buying with TT selling.
@@ -228,7 +229,7 @@ N047 · Bill buying, as exam sums treat it. The bank pays first and collects lat
 N048 · Eighth, listen carefully to this one. An export bill the bank bought comes back unpaid, before the bank has turned it into a rupee debt. People often guess bill buying, the same rate as the purchase. Which rate is it?
 > 1 G: card 8 · H: 4 s
 
-N049 · TT selling. The bank undoes its purchase, so it flips to the bank's selling side, plus the foreign bank's charges and interest.
+N049 · TT selling. The bank undoes its purchase, so it flips to the bank's selling side. It also recovers the foreign bank's charges, plus interest.
 > 1 N: card 8 "returned unpaid (before crystallisation): bill + foreign charges at TT selling, + interest" [F7] · 2 C: memory card "undo → flip, TT rung"
 
 N050 · How many of the eight did you call before I said them? If you got six or more, well done.
@@ -242,13 +243,13 @@ N051 · Look at what all eight deals on that board boiled down to: is the foreig
 N052 · Now, some exam sums come with no options. You key in the answer. Earlier papers gave four options on every forex sum, so you could work back from them or guess. In recent papers, December twenty twenty-six most of all, candidates report fifteen to twenty questions with no options, forex rates to four decimals among them. So all four decimals, and the paise, must be right. Three quick ones.
 > 1 S: chapter title "4 · No options"; a blank answer box with a keypad · H: 3 s
 
-N052a · First, an NRI's FCNR deposit of thirty thousand dollars matures, paid in rupees. Interbank eighty-five point four zero, eighty-five point four two. TT buying margin point zero eight percent. Rupees? Pause if you want a moment.
+N052a · First, an NRI's FCNR deposit of thirty thousand dollars matures, paid in rupees. Interbank eighty-five point four zero, eighty-five point four two. TT buying margin point zero eight percent. Rupees? Stop the video if you want a few more seconds.
 > 1 S: card "FCNR(B) USD 30,000 → ₹ · 85.40 / 85.42 · TT buying 0.08%" (illustrative) · H: 12 s
 
 N052b · TT buying, eighty-five point three three one seven. Times thirty thousand, twenty-five lakh, fifty-nine thousand, nine hundred fifty-one rupees.
 > 1 S: keys 85.40 × 0.9992 = → 85.33168 · 2 B: box "₹25,59,951.00" [F9]
 
-N052c · Second, an export bill of twenty thousand dollars, bought earlier, comes back unpaid. Sum one's quote again: eighty-five point six zero, eighty-five point six two, with TT selling margin point one two percent. Which rate, and how much to recover before interest? Pause and press.
+N052c · Second, an export bill of twenty thousand dollars, bought earlier, comes back unpaid. Sum one's quote again: eighty-five point six zero, eighty-five point six two, with sum one's four margins: TT buying point zero eight percent, bill buying point one five, TT selling point one two, and bill selling another point one five on TT selling. Which rate, and how much to recover before interest? Pause and press.
 > 1 S: card "returned bill USD 20,000"; sum 1's four answer boxes on screen, none highlighted · H: 12 s
 
 N052d · TT selling, eighty-five point seven two two seven. Times twenty thousand, seventeen lakh, fourteen thousand, four hundred fifty-four rupees.

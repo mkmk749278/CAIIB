@@ -1,4 +1,5 @@
 # C04 · "CRR, SLR, NDTL and monetary policy" · CLASS EDITION (script c4, with cue sheet)
+* Craft: 2026-12-18, live-lecture pass (Gemini, skill caiib-live-lecture-craft v2) checked by Claude; content review `course/bfm/_batches/craft_all/review_C1.md`, all fixes applied. **LOCKED (craft).**
 * Status: **c4 locked (2026-12-13, batch 7)**: strict Gemini listen-and-adjust 7/7 → 9/9 (`gemini_edits_batch7.md`), every edit checked; content review `course/bfm/_batches/review_batch7.md` 0 H / 0 M / 2 L, fixed. Previous version kept as `script_class_c3.md`. Earlier: **c2** (2026-12-06): review c1 fixes applied (daily CRR 90 % from 1 Dec 2026; MPC 4 Dec 2026 rates; penal 9.25 / 11.25 %; case bonds inside time liabilities; warm-up answers C03 homework; new greeting). Re-review c2 ADOPT (2026-12-06); its 7 Lows applied: **c3 LOCKED**.
 - **pq7 (2026-12-14) LOCKED: past-question pass, batch 7** (Gemini audit + edits checked by Claude; `course/bfm/_batches/review_pastq7.md` 0 H / 6 M / 14 L fixed).
 * Plan: course/bfm/C/plans_C.md §C04 (v4 split: C04 = C4.1 — NDTL, exclusions, LTB exemption, CRR, SLR, daily minimum 90 % (99 % 16 Oct–30 Nov 2026 as a dated trap), new fortnight, penalties, MPC, M3, money multiplier, 5-part case; C4.3 payment & settlement systems moved to C04b; all 6 v3 depth additions covered). Course order v4: C03 → C04 → C04b.
@@ -122,7 +123,7 @@ N030 · Also note that the temporary twenty twenty-six reserve exemption for fre
 N031 · Quick check on NDTL. First: is NABARD refinance included in NDTL?
 > 1 S: pause check Q1 "NABARD refinance in NDTL?" · H: 4 s
 
-N032 · No, RBI and Development Financial Institution, DFI, refinance is excluded from both CRR and SLR.
+N032 · No, RBI and Development Finance Institution, DFI, refinance is excluded from both CRR and SLR.
 > 1 N: "Q1: No — excluded under Para 19(1) ✓" [F8]
 
 N033 · Second: if inter-bank assets exceed inter-bank liabilities by seven hundred crore rupees, do you subtract that seven hundred crore from public deposits?
@@ -181,7 +182,7 @@ N047 · Now a dated trap. From sixteenth October twenty twenty-six, the daily mi
 N047a · So every day you hold at least ninety percent, while the fortnight's average must still reach a full hundred percent.
 > 1 N: "Daily ≥ 90 % · Fortnight average ≥ 100 % (MD ¶10)" [F20]
 
-N047b · In the exam, answer by today's ninety percent rule. Only if the options show ninety-nine without ninety was the question set during that brief window.
+N047b · In the exam, answer by today's ninety percent rule. If the options show ninety-nine and no ninety, the question was set during that brief window, so choose ninety-nine.
 > 1 C: exam-rule card "Today's figure first · old figure only if it is the only fit"
 
 N048 · Let us work a shortfall sum on forty thousand crore rupees of NDTL. Key forty thousand times zero point zero three.
@@ -205,7 +206,7 @@ N051 · Day one penal interest is Bank Rate plus three percent. With Bank Rate a
 N052 · Key forty crore as four zero followed by seven zeros, times zero point zero nine two five, divided by three hundred sixty-five: Day one penal interest is one lakh one thousand three hundred sixty-nine rupees eighty-six paise.
 > 1 S: calculator 400000000 × 9.25 % ÷ 365 = 101369.86 · N: "Day 1 penalty = ₹1,01,369.86" [F30]
 
-N053 · Your turn. Hit pause if you need a moment. That forty crore shortfall continues on Day two. Compute Day two's penal interest.
+N053 · Your turn. Hit Stop the video if you want a few more seconds. That forty crore shortfall continues on Day two. Compute Day two's penal interest.
 > 1 S: "Your turn · Day 2 shortfall ₹40 cr · Bank Rate 6.25%" · H: 15 s
 
 N054 · On Day two, penal interest jumps to Bank Rate plus five percent, eleven point two five percent. Key forty crore times zero point one one two five, divided by three hundred sixty-five: one lakh twenty-three thousand two hundred eighty-seven rupees sixty-seven paise.
@@ -338,7 +339,7 @@ N089 · Inside time liabilities sit two thousand five hundred crore rupees of se
 N090 · Part two: at three percent, required CRR is one thousand two hundred crore rupees, and the ninety percent daily floor is one thousand eighty crore rupees, branch cash excluded.
 > 1 N: "Q2: CRR ₹1,200 cr · 90% daily floor ₹1,080 cr (branch cash OUT)" [F18, F20]
 
-N091 · Part three: SLR at eighteen percent is seven thousand two hundred crore rupees. Inside the bank's eight thousand one hundred crore asset list sit four hundred crore of encumbered securities and three hundred crore of development-bank bonds. Which two items do you drop?
+N091 · Part three: SLR at eighteen percent is seven thousand two hundred crore rupees. The bank's asset list reads: branch cash one hundred fifty crore, excess CRR thirty, SDF balances one hundred twenty, gold two hundred, unencumbered G-secs six thousand nine hundred, encumbered securities four hundred, and development-bank bonds three hundred. Which items do you drop, and what is eligible SLR?
 > 1 S: asset list "Branch cash 150 · Excess CRR 30 · SDF 120 · Bullion 200 · Unenc G-secs 6,900 · Encumbered 400 · Dev-bank bonds 300" · H: 5 s
 
 N092 · Drop the four hundred crore rupees of encumbered securities and three hundred crore rupees of development-bank bonds. Eligible SLR totals seven thousand four hundred crore rupees, a two hundred crore surplus.
@@ -371,7 +372,7 @@ N096d · Step two: on that date, liabilities to others total sixty-three thousan
 N096e · Key sixty-three thousand minus three thousand five hundred minus one thousand five hundred minus three thousand: fifty-five thousand crore rupees. Capital and refinance come out, excess inter-bank stops at zero, and only the lower three thousand crore comes off for infrastructure bonds.
 > 1 N: "63,000 − 3,500 − 1,500 − 3,000 = ₹55,000 cr" [F7, F8, F10]
 
-N096f · Step three: CRR is three percent, SLR eighteen percent, repo six percent, and Bank Rate six point two five percent. Find required CRR, the daily floor, and required SLR. Pause the video if you want a moment with your calculator.
+N096f · Step three: CRR is three percent, SLR eighteen percent, repo six percent, and Bank Rate six point two five percent. Find required CRR, the daily floor, and required SLR. Stop the video here if you'd like to press the keys yourself.
 > 1 N: "Step 3: CRR? floor? SLR?" · H: 12 s
 
 N096g · Ignore the repo rate. Fifty-five thousand times zero point zero three is one thousand six hundred fifty crore; times zero point nine zero gives the floor, one thousand four hundred eighty-five crore; fifty-five thousand times zero point one eight gives nine thousand nine hundred crore rupees of SLR.
@@ -383,7 +384,7 @@ N096h · Step four, hit pause if you like. Against the one thousand four hundred
 N096i · Days three and four. Day three is short by twenty-five crore rupees, and Day four by fifty crore rupees. Days one, two, and five sit above one thousand four hundred eighty-five crore.
 > 1 N: "Day 3 short ₹25 cr · day 4 short ₹50 cr"
 
-N096j · Step five, no options here: pause the video to key it in: what is the penal interest for Day three, the first short day?
+N096j · Step five, no options here. Pause the video to key it in: what is the penal interest for Day three, the first short day?
 > 1 N: "Step 5: day-3 penal interest?" · H: 12 s
 
 N096k · Key twenty-five crore times zero point zero nine two five, divided by three hundred sixty-five: sixty-three thousand three hundred fifty-six rupees sixteen paise.
@@ -410,7 +411,7 @@ N098d · Question two, pick the false statement today: A, CRR has had no statuto
 N098e · Option C. Only CRR held above the requirement counts toward SLR.
 > 1 N: "Q2 → C"
 
-N098f · Question three, no options: adjusted NDTL is eighty thousand crore rupees, CRR three percent, repo six percent, and today's RBI balance two thousand one hundred crore rupees. What is the shortfall below the daily floor, in crore rupees? Pause the video if you want a moment with your calculator.
+N098f · Question three, no options: adjusted NDTL is eighty thousand crore rupees, CRR three percent, repo six percent, and today's RBI balance two thousand one hundred crore rupees. What is the shortfall below the daily floor, in crore rupees? Take the time you need on the calculator, and pause me if it helps.
 > 1 C: "Q3 · typed · NDTL ₹80,000 cr · CRR 3% · repo 6% · balance ₹2,100 cr" · H: 12 s
 
 N098g · Sixty crore rupees. Required CRR is two thousand four hundred crore, the ninety percent floor is two thousand one hundred sixty crore, and two thousand one hundred sixty minus two thousand one hundred is sixty. Repo plays no part.

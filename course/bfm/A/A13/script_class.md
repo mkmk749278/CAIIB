@@ -1,4 +1,5 @@
 # A13 · "The importer's side of the counter" · CLASS EDITION (script c3, with cue sheet)
+* Craft: 2026-12-18, live-lecture pass (Gemini, skill caiib-live-lecture-craft v2) checked by Claude; content review `course/bfm/_batches/craft_all/review_A2.md`, all fixes applied. **LOCKED (craft).**
 
 - **pq3 (2026-12-14) LOCKED: past-question pass, batch 3** (Gemini audit + edits checked by Claude; `course/bfm/_batches/review_pastq3.md` 0 H / 11 M / 11 L fixed).
 - **Status**: **c4 locked (2026-12-12, batch 3)**: strict Gemini listen-and-adjust 7/7 → 9/9 (`gemini_edits_batch3.md`), every edit checked; content review `course/bfm/_batches/review_batch3.md` ADOPT, 0 H / 0 M / 2 L, fixed (N063 split; EDI kept spelled). Previous version kept as `script_class_c3.md`. Earlier: **c3 locked**, 2026-11-22: re-review c2 ADOPT (0 H, 0 M, 7 L), Lows applied (`review_c2.md`). c2: every High and Medium of the three c1 reviews fixed (`review_ack_c1.md`). c1,
@@ -138,7 +139,7 @@ N021 · Paying rules, tested. One. Who decides today how long the hospital may t
 N021a · The contract, and the bank may extend it. Two, the gold exception. An ordinary trader wants to pay for gold in advance. Yes or no?
 > 1 N: "contract + AD ✓" · H: 3 s
 
-N022 · No. Remember this clean rule: contract sets the clock, no gold advance outside IIBX. The old fixed numbers are gone; the contract and the bank's policy decide.
+N022 · No. Remember this clean rule: contract sets the clock, and no gold or silver advance outside IIBX. The old fixed numbers are gone; the contract and the bank's policy decide.
 > 1 N: "no: gold advance only via IIBX for qualified jewellers ✓" · 2 S: chapter-one parts dim to grey
 
 ## Chapter 2 · Retiring the bill
@@ -158,7 +159,7 @@ N025 · Which rate? Think about the counter. The bank sells dollars, and handles
 N026 · The bill selling rate. Or, if the hospital booked a forward sale contract with the bank, that contracted rate.
 > 1 C: card "retirement → forward contract rate if any (built in A05: ask spot + premium + margin); else bill selling" [F21]
 
-N027 · Interbank, eighty-five eighty, eighty-five eighty-two. The bank sells, so start from the higher one. TT selling margin, point one two per cent. Pause if you need a moment on your calculator, and work it out.
+N027 · Interbank, eighty-five eighty, eighty-five eighty-two. The bank sells, so start from the higher one. TT selling margin, point one two per cent. Take the time you need on the calculator, and pause me if it helps.
 > 1 S: sum card "USD/INR 85.80 / 85.82 · TT selling +0.12% · bill selling +0.15% more · illustrative" · H: 12 s
 
 N028 · Eighty-five eighty-two times one point zero zero one two. Keep the full figure. Now add the bill selling margin of point one five per cent: multiply by one point zero zero one five.
@@ -176,7 +177,7 @@ N031 · Now the rupees. Fifty thousand times eighty-six point zero five one nine
 N032 · Forty-three lakh two thousand five hundred ninety-five rupees.
 > 1 S: keys "50000 × 86.0519 = 4302595" · 2 B: box "₹43,02,595" [numericals Q1]
 
-N033 · Your turn. Another bill of twenty thousand dollars, on a day when interbank is eighty-five ninety, eighty-five ninety-two. Same margins. Pause if you need a moment.
+N033 · Your turn. Another bill of twenty thousand dollars, on a day when interbank is eighty-five ninety, eighty-five ninety-two. Same margins. Take a moment with it; pause me if you need.
 > 1 S: sum card "USD 20,000 · 85.90 / 85.92 · +0.12% · +0.15%" · H: 12 s
 
 N034 · Eighty-six point one five two one. Seventeen lakh twenty-three thousand and forty-two rupees.
@@ -227,7 +228,7 @@ N043 · Rates on the import side. One. Retiring an import bill, no forward. Whic
 N043a · Bill selling. Two, with a hedge. The hospital had a forward contract with the bank. The bill is crystallised. Which rate?
 > 1 N: "bill selling ✓" · H: 3 s
 
-N044 · The forward rate. Keep that line close: import bills never flip: bill selling to retire, bill selling to crystallise.
+N044 · The forward rate. The forward contract delivers on retirement or crystallisation, whichever comes earlier, and on the import side the bank was selling all along.
 > 1 N: "forward rate: retirement or crystallisation, whichever first ✓ [F23]" · 2 S: chapter-two parts dim to grey
 
 ## Chapter 3 · Trade credit
@@ -307,7 +308,7 @@ N058 · Trade credit, tested. One. Raw material, a ninety-day operating cycle. T
 N058a · Ninety days: the lesser of a year and the cycle. Two, the banned paper. May the bank issue a letter of comfort for it?
 > 1 N: "90 days ✓" · H: 3 s
 
-N059 · No. Remember the short rule: supplier waits, bank lends; three for capital, lesser of year or cycle.
+N059 · No. Only a bank guarantee is allowed. And keep the two names straight: supplier waits, that's suppliers' credit; bank lends, that's buyers' credit.
 > 1 N: "LoC ✗ ✓" · 2 S: chapter-three parts dim to grey
 
 ## Chapter 4 · Proof of import: IDPMS
@@ -384,7 +385,7 @@ N057f · Check two: does the forty-five-million-dollar press fit the automatic-r
 N057g · Yes. Outside oil and gas, airlines and shipping, the cap is fifty million dollars per import transaction.
 > 1 N: "≤ USD 50 m ✓"
 
-N057h · Check three: test the all-in-cost ceiling on both offers. Pause the video if you want a moment with your calculator.
+N057h · Check three: test the all-in-cost ceiling on both offers.
 > 1 S: "Check 3: all-in cost within the ceiling?" · H: 12 s
 
 N057i · Dollar credit: benchmark plus three hundred basis points, so the cap is seven point five per cent. Tokyo's seven point seven breaches it: not permitted. Rupee credit: G-sec plus two hundred and fifty, so nine point three. The offer at nine point zero five is within it.
@@ -446,7 +447,7 @@ N070o · Eighty-six point one zero, the forward rate. The forward delivers on re
 N074 · Now read the importer's side back off the board. First node: paying rules?
 > 1 N: "no advance for gold or silver (IIBX exception) ✓" · 2 M: branch "Importers", nodes "paying rules · retiring the bill · trade credit · IDPMS" empty (amber) · H: 4 s
 
-N075 · Contract sets the clock, no gold advance outside IIBX; advances on the bank's policy. Second node: retiring the bill?
+N075 · Contract sets the clock, no gold or silver advance outside IIBX; advances on the bank's policy. Second node: retiring the bill?
 > 1 M: node "paying rules" fills · H: 4 s
 
 N076 · Import bills never flip: bill selling to retire, bill selling to crystallise, or the forward; interest from the bank's payment. Third node: trade credit?

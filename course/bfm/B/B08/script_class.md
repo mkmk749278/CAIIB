@@ -1,4 +1,5 @@
 # B08 · "One bank, one page: the capital case, exam style" · CLASS EDITION (script c1, with cue sheet)
+* Craft: 2026-12-18, live-lecture pass (Gemini, skill caiib-live-lecture-craft v2) checked by Claude; content review `course/bfm/_batches/craft_all/review_B1.md`, all fixes applied. **LOCKED (craft).**
 
 - **c1 (2026-12-15)**: first full script, written by Claude from the fact sheet, with the past-question pass built in
   (four past-exam mentions, the variants just before the round, a past-exam round of eight). Module B batch 7.
@@ -172,9 +173,6 @@ N042 · Quick sanity check before we stress-test Godavari: can extra Tier Two ca
 N043 · No, because the seven percent Tier One bar requires common equity and Additional Tier One. Hold one clean rule for building the layers: goodwill out of common equity, specific provisions out of Tier Two, general provisions capped at one point two five percent of credit RWA, and last-five-year bonds discounted twenty percent per year.
 > 1 S: the brick bounces off; answer box "no" [F2, F3] · 2 M: node 2 "five answers · Tier 2 cap and discount · buffer = C-E-T 1 left · dividend band" · H: 1 s
 
-N043a · Take a five-second breather and set your calculator down for a moment before we run the stress pushes.
-> 1 N: (cue to write: Gemini line) · H: 5 s
-
 ## Chapter 3 · The same bank, pushed
 
 N044 · Now comes the examiner's favourite twist: keep Godavari Bank's exact capital of one thousand and twenty-five common equity, one thousand two hundred and seventy-five Tier One, and one thousand five hundred and fifty total, then push one variable at a time.
@@ -196,7 +194,7 @@ N050 · Start with common equity: eight percent of fifteen thousand is one thous
 > 1 S: the calculator "15000 × 8 % = 1200 · 1200 − 1025 = 175 · 15000 × 9.5 % = 1425 · 1425 − 1275 = 150 · 15000 × 11.5 % = 1725 · 1725 − 1550 = 175" · 2 S: three gaps "175 · 150 · 175"
 
 N050a · And for total capital, eleven and a half percent of fifteen thousand is one thousand seven hundred and twenty-five, minus one thousand five hundred and fifty gives one hundred and seventy-five crore.
-> 1 N: (cue to write: Gemini line)
+> 1 N: "And for total capital eleven"
 
 N051 · When gaps differ, the largest gap decides, and it must be raised in common equity because the buffer accepts only common equity. Raising one hundred and seventy-five crore of common equity lifts all three ratios back to the bar at once, since common equity counts inside Tier One and total capital too.
 > 1 C: rule card "largest gap decides · raise it as C-E-T 1 → it fills every layer" [F1, F9] · 2 S: one brick of 175 slides into all three bars
@@ -249,7 +247,7 @@ N065 · Recall the three Indian banks carrying that surcharge today: State Bank 
 N066 · December twenty twenty-six tested D-SIB surcharges in the same exam as an RWA and capital-ratio case, so be ready to combine both on one sheet.
 > 1 C: past-exam tag "Dec 2026 · D-S-I-B and an R-W-A / C-A-R case"
 
-N067 · One quick audit check. A colleague's worksheet for Godavari shows total RWA of twelve thousand two hundred and twenty-two crore, Tier Two of four hundred and ninety crore, and a row labelled Tier Three capital nil. What three slips did your colleague make? Pause the video if you want a moment with your calculator.
+N067 · One quick audit check. A colleague's worksheet for Godavari shows total RWA of twelve thousand two hundred and twenty-two crore, Tier Two of four hundred and ninety crore, and a row labelled Tier Three capital nil. What three slips did your colleague make? Press it through yourself first, and pause me if you're mid-way.
 > 1 C: variant card "D · the colleague's sheet: R-W-A 12,222 · Tier 2 490 · 'Tier 3: nil'" · H: 12 s
 
 N068 · First, twelve thousand two hundred and twenty-two came from dividing the charges by nine percent instead of multiplying by twelve point five, which gives twelve thousand five hundred. Second, four hundred and ninety counted all three Tier Two items at face value instead of two hundred and seventy-five. Third, Tier Three was abolished under Basel Three and has no place on the sheet.
@@ -326,9 +324,6 @@ N088 · Final check before the exam round: in the leverage ratio, which capital 
 N089 · Tier One on top, unweighted exposure below. Keep this closing rule crisp: leverage is Tier One over unweighted exposure, four percent for D-SIBs and three and a half for others; Pillar One covers only credit, market, and operational, leaving settlement and strategic in Pillar Two.
 > 1 S: the ruler fills · 2 M: node 4 "leverage both ways · Pillar 1's three risks · the rest in Pillar 2" · H: 1 s
 
-N089a · One quick breather before the final exam round.
-> 1 N: (cue to write: Gemini line) · H: 4 s
-
 ## Past-exam round
 
 N090 · Now an eight-question exam round with fresh figures across every trap on this page. Keep a rough tally. Question one: common equity is five hundred and twenty crore on RWA of eight thousand crore. What is the ratio, and what percentage of earnings must the bank conserve?
@@ -360,19 +355,19 @@ N098 · Ten thousand crore, from one thousand one hundred and fifty divided by z
 
 ## The page from memory
 
-N099 · Before we close tonight's rehearsal, walk calmly back across our four board rules.
+N099 · From memory first. Say each rule before I say it. Before you calculate, what four things do you read on the sheet?
 > 1 M: the lesson-map skeleton, four empty nodes · H: 4 s
 
-N100 · First, read the sheet before you calculate: sort every capital line into its layer, separate ready RWA from capital charges, confirm which bar applies, and multiply only the charges by twelve point five.
+N100 · Every capital line and its layer, ready RWA versus capital charges, which bar applies, and what is asked; then multiply only the charges by twelve point five. What keeps the layers clean?
 > 1 M: node 1 fills · H: 4 s
 
-N101 · Second, keep the layers clean: deduct goodwill from common equity, leave specific provisions out of Tier Two, cap general provisions at one point two five percent of credit RWA, and discount Tier Two bonds by twenty percent each year in their last five years.
+N101 · Goodwill out of common equity, specific provisions out of Tier Two, general provisions capped at one point two five percent of credit RWA, and Tier Two bonds discounted twenty percent each year in their last five years. When a bank is pushed?
 > 1 M: node 2 fills · H: 4 s
 
-N102 · Third, handle every stress push in rupees: whether RWA grows or a Pillar Two or D-SIB bar rises, price every layer's shortfall, let the largest gap govern, and fill any buffer shortfall only with common equity.
+N102 · Price every layer's shortfall in rupees, let the largest gap govern, and fill any buffer shortfall only with common equity; a Pillar Two add-on or a D-SIB bucket raises the bar, and zed moves the dividend bands. And the second ruler and the blind spots?
 > 1 M: node 3 fills · H: 4 s
 
-N103 · And fourth, remember the second ruler and the blind spots: leverage divides Tier One by unweighted exposure against four percent for D-SIBs and three and a half for others, while Pillar One covers only credit, market, and operational risk, leaving settlement and strategic risk in Pillar Two.
+N103 · Leverage is Tier One over unweighted exposure, four percent for D-SIBs and three and a half for others, and Pillar One covers only credit, market and operational risk, leaving settlement and strategic risk in Pillar Two.
 > 1 M: node 4 fills; the map glows once; the Module B map's branch 4 adds "the full case · shortfalls · leverage both ways"
 
 ## Close
@@ -386,5 +381,5 @@ N105 · One quick number to bring to next class. Suppose a bank holds a bond por
 N106 · Next class we step inside the dealing room: how Value at Risk measures that bad day, who watches the dealers, and the limits that stop one bad session turning into a disaster.
 > 1 S: a dealing-room door, half open
 
-N107 · One full capital page rehearsed, five linked answers locked in, and every trap spotted. Rest up tonight, and next time the dealing room opens.
+N107 · One full capital page rehearsed, five linked answers locked in, and every trap spotted. Sleep on it; next time the dealing room opens.
 > 1 S: the exam page closes; the notebook page turns

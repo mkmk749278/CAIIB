@@ -1,4 +1,5 @@
 # A16b · "Owning abroad, lending home, and the travel counter" · CLASS EDITION (script c5, with cue sheet)
+* Craft: 2026-12-18, live-lecture pass (Gemini, skill caiib-live-lecture-craft v2) checked by Claude; content review `course/bfm/_batches/craft_all/review_A2.md`, all fixes applied. **LOCKED (craft).**
 
 - **pq3 (2026-12-14) LOCKED: past-question pass, batch 3** (Gemini audit + edits checked by Claude; `course/bfm/_batches/review_pastq3.md` 0 H / 11 M / 11 L fixed).
 - **Status**: **c5 locked (2026-12-12, batch 4)**: strict Gemini listen-and-adjust 8/8 → 9/9 (`gemini_edits_batch4.md`), every edit checked; content review `course/bfm/_batches/review_batch4.md` 0 H / 0 M / 0 L, ADOPT. Previous version kept as `script_class_c4.md`. Earlier: **c4 locked**, 2026-12-02: IIBF-book check (`research/bfm/depth/book_check_A2.md`): trap '60 days ✗ · 90 days ✓' for ODI proceeds (S4); the cash 'below ₹50,000' trap was already there (S5); cue sheet only, spoken lines and voice page unchanged. **c3**, 2026-11-22: re-review c2 ADOPT WITH FIXES (0 H, 1 M, 8 L); the Medium and Lows applied (ack at
@@ -164,7 +165,7 @@ N029 · The line: unlisted shares, or ten per cent or more of a listed company, 
 N030 · Karthik's start-up: twenty per cent, unlisted. Which kind?
 > 1 S: plan-1 card · H: 3 s
 
-N031 · ODI. Can an individual do that? Yes, if the company is an operating business, not in financial services. Write one clean rule beside it: unlisted or ten per cent with control is ODI, operating non-financial only.
+N031 · ODI. Can an individual do that? Yes, if the company is an operating business, not in financial services. Write one clean rule beside it: unlisted, or ten per cent of a listed company, or control, means ODI; and an individual invests only in an operating, non-financial company.
 > 1 N: "ODI ✓" · 2 C: card "individual's ODI: operating company · not financial services" [F17]
 
 N032 · Can LRS fund a property business abroad?
@@ -297,13 +298,13 @@ N065 · Up to fifty thousand in cash? Up to, or below? One word, one mark.
 N065a · Below. Fifty thousand itself can't be cash.
 > 1 C: trap card "'up to ₹50,000 in cash' ✗ · only below ₹50,000 ✓" [F52] · 2 B: underline "below"
 
-N066 · Try it. He buys five hundred and ninety dollars at eighty-four point six zero rupees. Can he pay cash? Pause the video if you want a moment with your calculator.
+N066 · Try it. He buys five hundred and ninety dollars at eighty-four point six zero rupees. Can he pay cash? Press it through yourself first, and pause me if you're mid-way.
 > 1 S: sum card "USD 590 @ ₹84.60 · one trip · illustrative" · H: 10 s
 
 N067 · Five-nine-zero times eighty-four point six: forty-nine thousand, nine hundred and fourteen rupees. Below fifty thousand: cash is fine.
 > 1 S: keys "590 × 84.6 = 49914" · 2 B: box "₹49,914 < ₹50,000" [numericals Q1]
 
-N068 · Your turn. Next day, same trip, he buys three hundred dollars more. Cash again? Pause the video if you want a moment with your calculator.
+N068 · Your turn. Next day, same trip, he buys three hundred dollars more. Cash again?
 > 1 S: sum card "+ USD 300 · same trip · ₹84.60" · H: 10 s
 
 N069 · No. Eight hundred and ninety dollars for the trip: seventy-five thousand, two hundred and ninety-four rupees.
@@ -318,7 +319,7 @@ N070 · He comes home with two thousand six hundred dollars in notes, and some c
 N071 · He may keep up to two thousand dollars in notes and traveller's cheques, for his next trip. Coins, any amount.
 > 1 C: card "keep: notes + TCs up to USD 2,000 · coins: no limit" [F55] · 2 B: box "2,000"
 
-N072 · The other six hundred he must surrender, that is, sell to a bank or money changer, within one hundred and eighty days of coming home. When a resident sells forex back, rupee cash is allowed only up to one thousand dollars a transaction; above that, pay by account-payee cheque, draft, or transfer.
+N072 · The other six hundred he must surrender, that is, sell to a bank or money changer, within one hundred and eighty days of coming home.
 > 1 S: keys "2600 − 2000 = 600" · 2 C: card "surrender: within 180 days of return · selling back: rupee cash up to USD 1,000 a deal" [F54, F57] [numericals Q2]
 
 N073 · Older books say ninety days for notes. Today that's only for firms and companies. For an individual: one hundred and eighty.
@@ -362,13 +363,13 @@ N078e · First the loan in dollars: thirty-four lakh divided by eighty-five, for
 N078f · The Singapore stake is ODI in an operating, non-financial company: fine from his own money, with a UIN before the remittance, and no bank credit.
 > 1 C: card "ODI: operating, non-financial · own funds · UIN first · no bank credit" [F21]
 
-N078g · Step two. Of the six thousand five hundred for Baghdad, how much can you give in notes? And can he pay you in cash for any part of it? Pause the video if you want a moment with your calculator.
+N078g · Step two. Of the six thousand five hundred for Baghdad, how much can you give in notes? And can he pay you in cash for any part of it? Run the keys once on your own; I can wait if you pause.
 > 1 N: "Step 2: notes for Iraq? any cash?" · H: 10 s
 
 N078h · Iraq allows five thousand in notes, so one thousand five hundred goes on a forex card or traveller's cheques. The whole trip's forex is six thousand five hundred times eighty-five, five lakh fifty-two thousand five hundred rupees: fifty thousand or more for one journey, so no cash at all, not even for a part. A cheque, transfer, draft or his own card.
 > 1 S: keys "6500 × 85 = 552500" · 2 N: "notes USD 5,000 + 1,500 card / TCs · ≥ ₹50,000 per journey → no cash, no splitting ✓" [F51, F52]
 
-N078i · Step three. He comes back with two thousand nine hundred dollars in notes, four hundred and fifty in traveller's cheques, and twenty in coins. What must he surrender, and how do you pay him when he sells it? Pause the video if you want a moment with your calculator.
+N078i · Step three. He comes back with two thousand nine hundred dollars in notes, four hundred and fifty in traveller's cheques, and twenty in coins. What must he surrender, and how do you pay him when he sells it?
 > 1 N: "Step 3: back with notes 2,900 · TCs 450 · coins 20" · H: 10 s
 
 N078j · Notes plus cheques: three thousand three hundred and fifty. He keeps two thousand and all the coins, and surrenders one thousand three hundred and fifty within one hundred and eighty days.

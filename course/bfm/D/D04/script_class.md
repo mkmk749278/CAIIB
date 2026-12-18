@@ -1,4 +1,5 @@
 # D04 · "Three bad files, one total, and the road after an NPA" · CLASS EDITION (script c3 locked, 2026-12-07, with cue sheet)
+* Craft: 2026-12-18, live-lecture pass (Gemini, skill caiib-live-lecture-craft v2) checked by Claude; content review `course/bfm/_batches/craft_all/review_D.md`, all fixes applied. **LOCKED (craft).**
 * Status: **c4 locked (13 Dec 2026, batch 9)**: strict Gemini listen-and-adjust → 9/9 (`gemini_edits_batch9.md`), every edit checked; content review `course/bfm/_batches/review_batch9.md` 0 H / 1 M / 1 L fixed (10 % test: 'outstanding', not 'gross'). Previous version kept as `script_class_c3.md`. Earlier: c3 locked, 2026-12-07 (review_c2 ADOPT, 7 L applied: L1 SARFAESI split N078b / N078c with the N-P-A precondition; L2 N010; L3 N079; L4 security for collateral; L5 N075a; L6 EBID / CIRP / NARCL added to keep_spelled in say_it_right.json (D03 voice rebuilt); L7 fact sheet F40 / F41. c2: c1 Gemini draft 2026-11-24; review_c1 ADOPT WITH FIXES, 1 H + 11 M + 9 L fixed: H1 plain words (short forms hyphenated with full forms, every term one plain line, five confusion points, I-R-A-C-P dropped from speech, "the committee of creditors" in words, SARFAESI explained, triple B minus explained); M1 warm-up answers D03's homework (₹0.70 crore) and its preview (security first, then cover); M2 story to South Bank's Guntur branch (Divya, Sahana, Prakash; Chilakaluripet Castings replaces Deccan Precision Works; Krishna Hardware in the upgrade hook); M3 ECGC counts only when doubtful, CGTMSE at any NPA stage, with a sub-standard CGTMSE sum (N045–N045d); M4 the loss test on the outstanding, why cover now runs on the whole balance, no ECGC on a loss asset (N058–N060a); M5 haircut is case data, not a rule (N050a); M6 NARCL is itself an RBI-registered ARC; security receipts, ARC explained (N082–N086a, N090–N091); M7 IBC 2026 Amendment as "parts start in stages" (N081 + card), trap "270 days ✗" (N080b), specified-period default wording and the 10 % / 20 % contrast (N075–N075d); M8 template lines replaced; M9 new greeting / goodbye, "tonight" dropped; M10 length to the 18–20 min rule, Chapter 4 split into 4 (restructuring) and 5 (IBC and NARCL); M11 fact sheet repaired (ids F1–F35 in the first column, Sources rebuilt, F36–F43 added). Lows: L1 no dashes or digits spoken; L2 header; L3 N038 split (N038 / N038a); L4 N095 reworded; L5 coverage.csv D3.1 row is for the Module D session's coverage pass (noted, not edited here); L6 map_nodes updated; L7 numericals and practice renamed, M1 / M3 sums added, haircut note, 270-day distractor; L8 claims.csv skipped (D01–D03 c3 carry none; the repaired fact sheet holds every source); L9 review_pending.md deleted, voice files rebuilt). Lessons up to 18–20 min (owner, 2026-12-07).
 - **pq9 (2026-12-14) LOCKED: past-question pass, batch 9** (Gemini audit + edits checked by Claude; `course/bfm/_batches/review_pastq9.md` 0 H / 5 M / 13 L fixed).
 * Plan: course/bfm/D/plans_D.md §D04 (v3 additions (1)–(5): multi-borrower total-provision case; loss-asset case with haircut, legal costs, ECGC / CGTMSE cover and interest suspense; restructured-account upgrade; IBC CIRP basics; NARCL structure; no LGD in an IRACP sum). Course order v4: D03 → D04 → D05.
@@ -332,7 +333,7 @@ N062 · LGD belongs to the coming ECL system from April twenty twenty-seven. Exa
 > 1 N: "ECL (1 Apr 2027): stages 1 / 2 / 3, PD × LGD × EAD" [F19]
 
 
-N063 · Your turn. Eastern Spices: fifty lakh, two lakh in interest suspense, D-one, realisable security eighteen lakh, fifty per cent ECGC cover. Work out the provision. Pause the video if you want a moment with your calculator.
+N063 · Your turn. Eastern Spices: fifty lakh, two lakh in interest suspense, D-one, realisable security eighteen lakh, fifty per cent ECGC cover. Work out the provision. Work it on your own first; the pause button is yours.
 > 1 C: card "Eastern Spices (illustrative) · ₹50 L · suspense ₹2 L · D-one · security ₹18 L · ECGC 50 % · provision?" · 2 H: 15 s · H: 12 s
 
 
@@ -546,25 +547,25 @@ N093f · Step two: place each loan in its asset class before calculating any rup
 N093g · Loan one, six months: sub-standard, unsecured from the start, twenty-five per cent. Loan two: one year sub-standard to March twenty twenty-four, then two years doubtful: D-two. Loan three: four years doubtful: D-three.
 > 1 N: "L1 sub-std unsecured 25 % · L2 D2 · L3 D3" [F2, F3, F9]
 
-N093h · Step three: work out the provision on each, and the total. Pause the video if you want a moment with your calculator.
+N093h · Step three: work out the provision on each, and the total. Give the keys a go yourself before I go on.
 > 1 N: "Step 3: provisions?" · H: 14 s
 
 N093i · Forty-six crore. Loan one: twenty times twenty-five per cent, five. Loan two: twenty-five unsecured in full, plus fifteen times forty per cent, six; thirty-one. Loan three: D-three takes all of it, ten.
 > 1 N: "5 + (25 + 6) + 10 = 46 cr ✓" [F9, F10, F11]
 
-N093j · Step four: find gross NPA, net NPA, and PCR. Pause the video if you want a moment with your calculator.
+N093j · Step four: find gross NPA, net NPA, and PCR. Try it on the calculator; stop the video if you need longer.
 > 1 N: "Step 4: gross · net · PCR?" · H: 12 s
 
 N093k · Gross seventy crore. Net, seventy minus forty-six, twenty-four crore; the one point eight five of standard provision stays out. PCR: forty-six, divide, seventy, times one hundred, sixty-five point seven one per cent.
 > 1 N: "Gross 70 · net 24 · PCR 46 ÷ 70 = 65.71 % ✓" [F13]
 
-N093m · Take a short breath before our five quick exam questions. First, no options: an export loan of ninety lakh, interest suspense six lakh, doubtful for nine months, security thirty-four lakh, ECGC cover sixty per cent. What is the total provision? Pause the video if you want a moment with your calculator.
+N093m · Then five, all from Divya's kind of files. First, no options: an export loan of ninety lakh, interest suspense six lakh, doubtful for nine months, security thirty-four lakh, ECGC cover sixty per cent. What is the total provision? Your calculator, your pace; pause whenever you need to.
 > 1 N: "Q1: export loan 90 L · suspense 6 · D1 · security 34 · ECGC 60 % → provision?" · H: 14 s
 
 N093n · Twenty-eight and a half lakh. Suspense off: eighty-four. Security off: fifty unsecured. Cover takes sixty per cent, thirty, leaving twenty at one hundred per cent. Plus thirty-four times twenty-five per cent, eight and a half.
 > 1 N: "84 − 34 = 50 · cover 30 → 20 @ 100 % + 34 × 25 % = 8.5 → 28.5 L ✓" [F15, F16, F36]
 
-N093o · Two, no options: an MSME loan of forty lakh, interest suspense four lakh, CGTMSE cover seventy-five per cent, security now worth three lakh. What is the provision? Pause the video if you want a moment with your calculator.
+N093o · Two, no options: an MSME loan of forty lakh, interest suspense four lakh, CGTMSE cover seventy-five per cent, security now worth three lakh. What is the provision? Press it through yourself first, and pause me if you're mid-way.
 > 1 N: "Q2: MSME 40 L · suspense 4 · CGTMSE 75 % · security 3 L → provision?" · H: 14 s
 
 N093p · Nine lakh. Three lakh is under ten per cent of the loan, so it is a loss asset and the security is ignored. Thirty-six after suspense; the cover takes twenty-seven; nine is provided in full.
@@ -601,7 +602,7 @@ N097 · One practice sum before next class: NARCL buys a pool of bad loans for s
 > 1 C: homework card "NARCL buys for ₹600 cr: cash? SRs?"
 
 
-N098 · And one puzzle to bring with you: when interest rates rise one per cent, why one bank's profit climbs while another bank of the exact same size loses.
+N098 · And one puzzle to bring with you: when interest rates rise one per cent, why does one bank's profit climb while another bank of the exact same size loses?
 > 1 C: preview card "Rates +1 %: bank A gains, bank B loses. Why?"
 
 

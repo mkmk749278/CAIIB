@@ -1,4 +1,5 @@
 # A10 · "Read the case" · CLASS EDITION (script c2, with cue sheet) · CASE (C)
+* Craft: 2026-12-18, live-lecture pass (Gemini, skill caiib-live-lecture-craft v2) checked by Claude; content review `course/bfm/_batches/craft_all/review_A1.md`, all fixes applied. **LOCKED (craft).**
 
 - **pq2 (2026-12-14) LOCKED: past-question pass, batch 2** (Gemini audit + edits checked by Claude; `course/bfm/_batches/review_pastq2.md` 0 H / 10 M / 12 L fixed).
 - **Status**: **c4 locked (2026-12-12, batch 2)**: strict Gemini listen-and-adjust 7/7 → 9/9 (`gemini_edits_batch2.md`), every edit and figure checked; content review `course/bfm/_batches/review_batch2.md` 0 H / 1 M / 2 L, all fixed (N014 back to the checklist). Previous version kept as `script_class_c3.md`. Earlier: **c3 locked**, 2026-11-21: re-review c2 ADOPT WITH FIXES (0 H, 2 M), both Mediums and the Lows applied. c2, 2026-11-21: every High and Medium of the three c1 reviews fixed (`review_ack_c1.md`). c1,
@@ -25,7 +26,7 @@
 
 ## Warm-up
 
-N001 · A Chennai importer phones his branch in a panic: the eighty-thousand-dollar CNC lathe arriving from Singapore is a cheaper model than he ordered, and he tells his banker not to pay. Today, no new rules; we put the rules to work on one full case.
+N001 · A Chennai importer phones his branch in a panic: the eighty-thousand-dollar lathe arriving from Singapore is a cheaper model than he ordered, and he tells his banker not to pay. Today, no new rules; we put the rules to work on one full case.
 > 0 C: rule-version card · 1 S: notebook page; title "A10 · Read the case"
 
 N002 · First, a quick check from last class. Documents reach a bank on Thursday. How many days does it get, and what kind?
@@ -212,7 +213,7 @@ N040c · Your branch opened an irrevocable LC under UCP six hundred for one hund
 N040d · Shipment one goes on board on Tuesday, the fourth of August, for fifty thousand dollars, with an insurance policy dated the third of August for fifty-six thousand dollars. Documents reach the nominated bank on Monday, the twenty-fourth of August, and your Pune desk on Wednesday, the twenty-sixth of August.
 > 1 N: shipment 1 row "on board Tue 4 Aug · USD 50,000 · policy 3 Aug USD 56,000 · nominated bank Mon 24 Aug"
 
-N040e · Step one: two figures. Find the minimum insurance on shipment one, and the LC balance left for shipment two. Pause if you want a moment on your calculator.
+N040e · Step one: two figures. Find the minimum insurance on shipment one, and the LC balance left for shipment two. Run the keys once on your own; I can wait if you pause.
 > 1 S: "Step 1: minimum cover? balance left?" · H: 10 s
 
 N040f · Fifty thousand, times, one point one, equals: fifty-five thousand dollars minimum, so the fifty-six thousand policy, dated before shipment, passes. Then one hundred and twenty thousand, minus, fifty thousand, equals: seventy thousand dollars left for shipment two.

@@ -1,4 +1,5 @@
 # D07b · "RAROC, risk-adjusted performance and EVA: the sums" · CLASS EDITION (script c2, with cue sheet)
+* Craft: 2026-12-18, live-lecture pass (Gemini, skill caiib-live-lecture-craft v2) checked by Claude; content review `course/bfm/_batches/craft_all/review_D.md`, all fixes applied. **LOCKED (craft).**
 * Status: c2, 2026-12-14: rewritten by Claude from the c1 Gemini draft (2026-11-24, never reviewed; kept as `script_class_c1.md`) with the past-question pass (pastq10: Gemini audit + edits checked by Claude). Content review: `course/bfm/_batches/review_pastq10.md`.
 - **pq10 (2026-12-14) LOCKED: past-question pass, batch 10** (Gemini audit + edits checked by Claude; c2 full rewrite of the unreviewed c1 draft, whole script reviewed; `course/bfm/_batches/review_pastq10.md` 1 H / 7 M / 17 L fixed).
 * Plan: course/bfm/D/plans_D.md §D07b (v4 split from D07). Course order v4: D07 → D07b → DR (Module D revision).
@@ -346,7 +347,7 @@ N068k · Over fifteen: nineteen point two per cent, six points above the hurdle.
 > 1 C: keys "2.88 ÷ 15 × 100 = 19.2" · 2 N: "19.2 % > 13.2 % → accept" [F9]
 
 
-N069 · Take a short breath. Now seven quick questions in past-paper style: sums with no options, a which-is-not, and statements to judge.
+N069 · Now seven questions the way past papers put them: sums with no options, a which-is-not, and statements to judge.
 > 1 C: round card "Past-paper round · 7 questions" · H: 3 s
 
 
@@ -406,7 +407,7 @@ N083 · Eight point four six per cent. Cost of equity comes to thirteen point fi
 > 1 C: keys "6.5 + 1.4 × 5 = 13.5 · 9 × 0.7 = 6.3 · 0.3 × 13.5 = 4.05 · 0.7 × 6.3 = 4.41 · 8.46" [F21, F23]
 
 
-N084 · Three core tools wrap up today's class. Name all three to yourself before checking mine.
+N084 · Three tools came out of today's class. Name each one, and what it measures, before I do.
 > 1 M: branch with 3 empty boxes · 2 H: 5 s · H: 5 s
 
 
@@ -415,5 +416,5 @@ N085 · RAROC: three steps, expected loss off the top, capital below, judged aga
 
 
 
-N086 · Return against risk, a fair price, and value after every cost: that completes Module D and the entire CAIIB Bank Financial Management course.
+N086 · Return against risk, a fair price, and value after every cost: that completes Module D. The revision puts the whole map in one place.
 > 1 S: notebook closes

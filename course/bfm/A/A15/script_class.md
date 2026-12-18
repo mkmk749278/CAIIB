@@ -1,4 +1,5 @@
 # A15 · "When the money doesn't come" · CLASS EDITION (script c3, with cue sheet)
+* Craft: 2026-12-18, live-lecture pass (Gemini, skill caiib-live-lecture-craft v2) checked by Claude; content review `course/bfm/_batches/craft_all/review_A2.md`, all fixes applied. **LOCKED (craft).**
 
 - **pq3 (2026-12-14) LOCKED: past-question pass, batch 3** (Gemini audit + edits checked by Claude; `course/bfm/_batches/review_pastq3.md` 0 H / 11 M / 11 L fixed).
 - **Status**: **c5 locked (2026-12-12, batch 3)**: strict Gemini listen-and-adjust 7/7 → 9/9 (`gemini_edits_batch3.md`), every edit checked; content review `course/bfm/_batches/review_batch3.md` ADOPT, 0 H / 0 M / 1 L (DA kept spelled). Previous version kept as `script_class_c4.md`. Earlier: **c4 locked**, 2026-12-06: IIBF-book check (`c4_changes.md`: cue-only trap note on N058a, Exchange Fluctuation Risk Cover not offered; voice page unchanged). **c3 locked**, 2026-11-22: re-review c2 ADOPT WITH FIXES (0 H, 1 M, 9 L); M1 and the Lows applied
@@ -60,7 +61,7 @@ N004 · Put our Tiruppur exporter's shipment on the board: eighty thousand dolla
 N005 · The buyer accepts the bill. Sixty days later, Country Z's government stops all payments abroad.
 > 1 S: a gate slams across the road at Country Z's border; stamp "payments abroad stopped"
 
-N006 · The buyer is honest and has the money. It still can't reach Tiruppur. Who carries this loss: the buyer, or the exporter?
+N006 · The buyer is honest and has the money. It still can't reach Tiruppur. Who carries this loss?
 > 1 S: the risk backpack hovers between "the buyer" · "the exporter" · H: 4 s
 
 N007 · The buyer? The exporter? Keep your answer. By the end, a third name joins in.
@@ -142,7 +143,7 @@ N023 · Transfer risk. One kind of country risk. And if the borrower is the gove
 N023a · The example papers love is Greece's debt crisis. In December twenty twenty-four it came as: which risk is this? Country risk.
 > 1 C: past-exam tag "Dec 2024 · Greece debt crisis → country risk"
 
-N024 · So every transfer-risk loss is a country-risk loss. Not the other way round: a war is country risk, but not transfer risk. Note that an irrevocable LC confirmed by a bank in India shields the exporter from buyer, issuing-bank, and country risk, while exchange risk stays with the exporter.
+N024 · So every transfer-risk loss is a country-risk loss. Not the other way round: a war is country risk, but not transfer risk.
 > 1 C: trap card "'country risk = transfer risk' ✗ · transfer risk is one part of country risk ✓"
 
 N025 · How do you rate a country? Usually: how stable is its politics, how strong its economy, how much it owes abroad.
@@ -214,7 +215,7 @@ N042 · A sum on the board. Total assets two lakh crore rupees. Net funded expos
 N043 · Three thousand divided by two lakh: one point five per cent. At least one, so yes.
 > 1 S: keys "3000 ÷ 200000 × 100 = 1.5" · 2 B: tick "≥ 1 %"
 
-N044 · Of the three thousand, one thousand is short-term. Pause if you want a moment on your calculator, and work out the provision using the short-term relief.
+N044 · Of the three thousand, one thousand is short-term. Give the keys a go yourself before I go on.
 > 1 S: sum card "₹2,000 cr long-term × 20 % · ₹1,000 cr short-term (< 180 days) × 20 % × 25 %" · H: 12 s
 
 N045 · Two thousand at twenty per cent: four hundred. One thousand at twenty per cent, then twenty-five per cent of that: fifty. Four hundred fifty crore.
@@ -363,7 +364,7 @@ N065b · Specifically, SEP halves the waiting period from four months to two mon
 N066 · Very small exporters, up to one crore: MEP, the micro exporters' policy. Large ones, twenty lakh premium or more: the Export Turnover Policy.
 > 1 S: shelf boxes "MEP (ECGC's menu: 'SME policy'): ≤ ₹100 lakh, 90 %" · "ETP: premium ≥ ₹20 lakh a year, whole turnover, 90 %" [F30, F33] · H: 3 s
 
-N067 · Just one shipment? The Specific Shipment Policy, SSP. Just chosen buyers? The Export Specific Buyers Policy, BWP, buyer-wise. Both pay eighty per cent. Keep one short line on the board: whole turnover pays ninety, pick-and-choose pays eighty, small reaches a hundred.
+N067 · Just one shipment? The Specific Shipment Policy, SSP. Just chosen buyers? The Export Specific Buyers Policy, BWP, buyer-wise. Both pay eighty per cent. Keep one short line on the board: whole turnover pays ninety, pick-and-choose pays eighty, small reaches up to a hundred.
 > 1 S: shelf boxes "SSP: pick a contract or shipment, 80 %" · "BWP (Export Specific Buyers): chosen buyer(s), per shipment, 12 months, 80 %" [F31, F32]
 
 N068 · Many shipments to one buyer: the Buyer Exposure Policy. Many buyers: the Multi-Buyer Exposure Policy. Premium on the most ECGC will pay, not per shipment.
@@ -413,7 +414,7 @@ N077f · Three, an except question. An Indian exporter ships under an irrevocabl
 N077g · Exchange risk. The confirming bank absorbs buyer, issuing-bank, and country risk, while currency movement before conversion stays with the exporter.
 > 1 N: "exchange risk ✓"
 
-N077h · Four, a no-options numerical. A bank has total assets of one lakh fifty thousand crore rupees and net funded exposure of two thousand four hundred crore rupees to a B-one country, all long-term. Work out the country-risk provision in crore rupees. Pause the video if you want a moment with your calculator.
+N077h · Four, a no-options numerical. A bank has total assets of one lakh fifty thousand crore rupees and net funded exposure of two thousand four hundred crore rupees to a B-one country, all long-term. Work out the country-risk provision in crore rupees. Try it on the calculator; stop the video if you need longer.
 > 1 N: "Q4 · ₹1,50,000 cr assets · ₹2,400 cr B1" · H: 12 s
 
 N077i · One hundred twenty crore rupees. Two thousand four hundred divided by one lakh fifty thousand is one point six per cent, above the one per cent trigger, and five per cent of two thousand four hundred is one hundred twenty.
@@ -425,7 +426,7 @@ N077j · Five, another except question. Which of these is not covered under ECGC
 N077k · A quality dispute raised by the buyer. Commercial disputes, exchange-rate losses, collecting-bank default, and foreign sellers are all outside ECGC's standard cover.
 > 1 N: "quality dispute ✓"
 
-N077l · Six, a quick policy case without options. A small exporter with annual turnover of three crore rupees buys the Small Exporters Policy and suffers a sixty thousand dollar commercial loss when the buyer turns insolvent. How much does ECGC pay, in dollar terms? Pause the video if you want a moment with your calculator.
+N077l · Six, a quick policy case without options. A small exporter with annual turnover of three crore rupees buys the Small Exporters Policy and suffers a sixty thousand dollar commercial loss when the buyer turns insolvent. How much does ECGC pay, in dollar terms?
 > 1 N: "Q6 · SEP · USD 60,000 loss" · H: 10 s
 
 N077m · Fifty-seven thousand dollars' worth. Turnover up to five crore qualifies for SEP, which pays ninety-five per cent on commercial losses, and ninety-five per cent of sixty thousand is fifty-seven thousand.
@@ -443,7 +444,7 @@ N079 · Transfer risk inside it; grades by ECGC, provisions by RBI, go by the le
 N080 · Nineteen fifty-seven, ERIC; Government-owned; policies to exporters, covers to banks. Fourth node: policies?
 > 1 M: node "ECGC" fills · H: 4 s
 
-N081 · Whole turnover pays ninety per cent, pick-and-choose pays eighty, small reaches a hundred: SCR ninety per cent, SSP and BWP eighty, SEP up to a hundred. That's the full set.
+N081 · Whole turnover pays ninety per cent, pick-and-choose pays eighty, small reaches up to a hundred: SCR ninety per cent, SSP and BWP eighty, SEP ninety-five on commercial and a hundred on political. That's the full set.
 > 1 M: node "ECGC policies" fills; branch completes
 
 N082 · Homework. A loss of fifty thousand dollars under the Specific Shipment Policy: work out what ECGC pays.

@@ -1,4 +1,5 @@
 # A15b · "Who covers the lender?" · CLASS EDITION (script c3, with cue sheet)
+* Craft: 2026-12-18, live-lecture pass (Gemini, skill caiib-live-lecture-craft v2) checked by Claude; content review `course/bfm/_batches/craft_all/review_A2.md`, all fixes applied. **LOCKED (craft).**
 
 - **pq3 (2026-12-14) LOCKED: past-question pass, batch 3** (Gemini audit + edits checked by Claude; `course/bfm/_batches/review_pastq3.md` 0 H / 11 M / 11 L fixed).
 - **Status**: **c5 locked (2026-12-12, batch 3)**: strict Gemini listen-and-adjust 7/6 → 9/9 (`gemini_edits_batch3.md`), every edit checked; content review `course/bfm/_batches/review_batch3.md` 1 H / 0 M / 1 L, fixed (N019a: no cover on an associate buyer without a policy; Gemini's edit had said 60 %). Previous version kept as `script_class_c4.md`. Earlier: **c4 (2026-12-06, exam test v1 Q87)**: N042 claim clock corrected to "within six months of the Report of Default" (ECGC WT-PC / WT-PS pages; WT-PS cover cl. 12(c), proviso (d)); card, F40; `c4_changes.md`. Earlier **c4 locked**, 2026-12-02: IIBF-book check (`research/bfm/depth/book_check_A7.md`): old 'WTPS 90–95 %' on the ECIB trap card (S2); cue sheet only, spoken lines and voice page unchanged. **c3**, 2026-11-22: re-review c2 ADOPT (0 H, 0 M, 7 L); Lows applied (ack at the end of
@@ -90,7 +91,7 @@ N012 · Two words for that failing. Protracted default: she just doesn't repay b
 N013 · Does the bank's cover pay when the buyer abroad fails?
 > 1 S: two arrows "buyer fails" · "exporter fails"; which one points at the small umbrella? · H: 3 s
 
-N013a · No. Hold this one line: her policy covers her buyer, ECIB covers her.
+N013a · No. Hold this one line: her policy covers her buyer's default, ECIB covers her own default.
 > 1 C: trap card "'ECIB pays when the overseas buyer defaults' ✗ · ECIB covers the bank's own borrower: here, the exporter ✓" [F1] · 2 B: underline "her failure"
 
 N014 · And the word, from last class. To an exporter, ECGC sells a policy. To a bank?
@@ -194,7 +195,7 @@ N040 · Now the bank's clock. Her packing credit falls due, and she doesn't pay.
 N041 · Within four months of the due date, or within one month of recalling the advance, whichever is earlier.
 > 1 C: card "Report of Default: 4 months from the due date (or extended due date) · or 1 month from recall · whichever is earlier" [F34] · 2 B: box "whichever is earlier"
 
-N042 · Then it recalls the whole loan before claiming, and files its claim within six months of the Report of Default. Write one clean rule beside it: report in four or one after recall, recall before claim, claim in six.
+N042 · Then it recalls the whole loan before claiming, and files its claim within six months of the Report of Default. Write one clean rule beside it: report in four months, or one month after recall, whichever is earlier; recall before claim; claim in six.
 > 1 C: card "recall before claim · claim within 6 months of the Report of Default (ECGC may extend in writing)" [F34, F40] (c4: was "of the report's due date"; ECGC pages and the WT-PS cover wording count from the Report of Default)
 
 N043 · Claim first, paperwork later. Is that safe?
@@ -251,7 +252,7 @@ N054a · The fifteenth. Two, two dates in play. Packing credit due on the first 
 N055 · By the tenth of May. One month after recall comes before four months after the due date, the first of July.
 > 1 S: calendar marks "10 May (1 month from recall)" · "1 Jul (4 months from due date)"; 10 May circled · 2 N: "10 May ✓"
 
-N055a · Remember the short rule: report in four or one after recall, recall before claim, claim in six. And recoveries are shared.
+N055a · Remember the short rule: report in four months, or one month after recall, whichever is earlier; recall before claim; claim in six. And recoveries are shared.
 > 1 S: chapter-two parts dim to grey
 
 ## Chapter 3 · EXIM Bank
@@ -352,7 +353,7 @@ N072 · The foreign side: a government or bank abroad. Our exporter simply gets 
 N072a · Now a case in today's style. A Pune engineering exporter, banking with South Bank, wins a forty crore rupee machinery contract from a foreign government utility, on deferred payment.
 > 1 S: case board "South Bank · Pune exporter · ₹40 cr contract · foreign government utility · deferred payment"
 
-N072b · First, EXIM Bank steps in with buyer's credit under NEIA, at the usual ceiling of eighty-five per cent of the contract value. Who is EXIM Bank's borrower, and how much is the loan? Pause the video if you want a moment with your calculator.
+N072b · First, EXIM Bank steps in with buyer's credit under NEIA, at the usual ceiling of eighty-five per cent of the contract value. Who is EXIM Bank's borrower, and how much is the loan? Your calculator, your pace; pause whenever you need to.
 > 1 N: "Step 1: BC-NEIA 85 % · borrower? amount?" · H: 10 s
 
 N072c · Eighty-five per cent of forty crore: forty, times eighty-five, divided by a hundred, thirty-four crore rupees. The foreign government utility is the borrower, and our Pune exporter is paid in cash, without recourse.
@@ -364,7 +365,7 @@ N072d · Second, suppose the same contract came under a Government of India line
 N072e · At least seventy-five per cent: forty, times seventy-five, divided by a hundred, thirty crore rupees.
 > 1 S: keys "40 × 75 ÷ 100 = 30" · 2 N: "≥ ₹30 cr ✓" [F53]
 
-N072f · Third, back to South Bank before shipment. It gives the exporter an eighteen crore rupee packing credit limit under the Individual Packing Credit cover. In October, the highest amount outstanding on any day is fifteen crore. What is the bank's October premium, at twelve paise per hundred rupees? Pause the video if you want a moment with your calculator.
+N072f · Third, back to South Bank before shipment. It gives the exporter an eighteen crore rupee packing credit limit under the Individual Packing Credit cover. In October, the highest amount outstanding on any day is fifteen crore. What is the bank's October premium, at twelve paise per hundred rupees?
 > 1 N: "Step 3: IN-PC · limit ₹18 cr · highest outstanding ₹15 cr · 12 paise" · H: 12 s
 
 N072g · Fifteen crore is fifteen followed by seven zeros. Divide by a hundred, times zero point one two: one lakh eighty thousand rupees. The fifteen crore highest outstanding, not the eighteen crore limit.
@@ -376,7 +377,7 @@ N072h · Fourth, the exporter defaults, and the eligible packing credit loss is 
 N072i · Two-thirds of twelve: eight crore rupees. South Bank bears four crore.
 > 1 S: keys "12 × 2 ÷ 3 = 8" · 2 N: "ECGC ₹8 cr · bank ₹4 cr ✓"
 
-N072j · Finally, South Bank later recovers three crore, after spending thirty lakh on recovery. How much of that goes to ECGC? Pause the video if you want a moment with your calculator.
+N072j · Finally, South Bank later recovers three crore, after spending thirty lakh on recovery. How much of that goes to ECGC?
 > 1 N: "Step 5: recovered ₹3 cr · expenses ₹0.30 cr" · H: 10 s
 
 N072k · Expenses come off first: three minus zero point three, two point seven crore. Two-thirds of that, one point eight crore, goes to ECGC, and zero point nine crore stays with South Bank.
@@ -447,7 +448,7 @@ N079 · Her policy covers her buyer, ECIB covers her; PC and PS; whole turnover 
 N080 · Premium in advance, credit limits, approval before extensions, monthly declarations. Third node: claims?
 > 1 M: node "duties" fills · H: 4 s
 
-N081 · Report in four or one after recall, recall before claim, claim in six; expenses come off first, net recovery splits in the loss ratio. Fourth node: EXIM Bank?
+N081 · Report in four months, or one month after recall; recall before claim; claim in six; expenses come off first, net recovery splits in the loss ratio. Fourth node: EXIM Bank?
 > 1 M: node "claims" fills · H: 4 s
 
 N082 · ECGC insures under Commerce, EXIM lends under Finance; Act of nineteen eighty-one, RBI-regulated; lines of credit, buyer's credit, Ubharte Sitaare. That's the whole board.

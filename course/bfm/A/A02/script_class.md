@@ -1,4 +1,5 @@
 # A02 · "Where the dollar actually sits" · CLASS EDITION (script c7.2, with cue sheet)
+* Craft: 2026-12-18, live-lecture pass (Gemini, skill caiib-live-lecture-craft v2) checked by Claude; content review `course/bfm/_batches/craft_all/review_A1.md`, all fixes applied. **LOCKED (craft).**
 
 - **pq1 (2026-12-14) LOCKED: past-question pass, batch 1** (owner: "cover all previous questions… tell traps, how the examiner asks, how it was asked earlier… case studies"): recalls `research/bfm/recalls/bank_mapped.csv` audited by Gemini (`gemini_edits_pastq1.md`), every edit checked by Claude (out-of-lesson additions dropped and their rows remapped, [FACT?] lines verified or dropped, round questions made new), past-exam mentions only for cycles in the rows, a today's-style case and a past-exam round; content review `course/bfm/_batches/review_pastq1.md` ADOPT WITH FIXES, 2 H / 13 M / 14 L, all fixed.
 - **c7.2 (2026-12-12) LOCKED**: content review `review_c7.md` ADOPT WITH FIXES (1 H / 4 M / 9 L), all fixed: H1 S-R-V-A "made for trade in rupees", not "only" (N061, N066; F20 any permitted transaction); M1 FEDAI exchange-loss compensation spoken again (N059); M2 a branch abroad opens its S-R-V-A with its own bank back home (N061); M3 MT103 "to the university, at its bank" (N032a); M4 investment card points to the NR Debt Directions 2026, list to re-check at the freeze; L1–L9 (reconcile card, "it should", "advise and confirm", FX deal confirmations, "from the Italian", "euro payment system", N034 card, closing pair reworded, header fragment). Gate: strict Gemini c7 9 / 8 / 9 / 9.
@@ -33,7 +34,7 @@
 N001 · A father just paid rupees at your branch counter to wire eighteen thousand dollars abroad for his daughter's college fees, and as he folds the receipt he asks a fair question. Do those dollar notes fly to America on a plane tonight?
 > 0 C: rule-version card (see header) · 1 S: notebook page; title "A02 · Where the dollar actually sits" · H: 4 s
 
-N002 · No plane carries those notes. The dollars never leave America; only the record moves. That brings us right to the question from our last class, what actually happens inside the Nostro account when the father's dollars go out, and why money moving together earns the tighter TT rate. By the end of this class you'll trace every step yourself.
+N002 · Keep that question in mind for a minute. It brings us right to the one from our last class, what actually happens inside the Nostro account when the father's dollars go out, and why money moving together earns the tighter TT rate. By the end of this class you'll trace every step yourself.
 > 1 N: margin question "why does TT get the better rate?" · H: 3 s
 
 N003 · Let me put one dollar note on the board and follow it out of the branch. Where does it actually sit, and how does it move?
@@ -42,7 +43,7 @@ N003 · Let me put one dollar note on the board and follow it out of the branch.
 N004 · Quick check before we map the accounts: when an exporter's buyer in New York pays him, does the money arrive inside a Mumbai vault, or stay with a bank in New York?
 > 1 S: a cargo plane with a "$" crate, a question mark · H: 3 s
 
-N005 · It stays with a bank in New York. Only the record moves. Hold that picture, because questions on these accounts, on SWIFT and on RTGS came up in three of the seven recent exams we checked.
+N005 · It stays with a bank in New York, and the father's dollars never fly anywhere either. Only the record moves. Hold that picture, because questions on these accounts, on SWIFT and on RTGS came up in three of the seven recent exams we checked.
 > 1 S: a plane crossed out; a ledger line moves instead · 2 S: exam chip "Nostro · SWIFT · RTGS: 3 of 7 exams"
 
 ## Chapter 1 · One account, three names
@@ -77,13 +78,13 @@ N012 · Then a third name on the board, Loro, meaning theirs. That's when two ba
 N013 · Keep one simple hook for all three: whose account, whose mouth. Ours is Nostro, yours is Vostro, theirs is Loro. Before you pick an option, ask whose account it is and whose mouth is speaking.
 > 1 C: card "Nostro = ours · Vostro = yours · Loro = theirs: who is speaking?"
 
-N014 · Picture a junior colleague at your desk reading an email from Bank B in New York that says, your Vostro has been debited, and getting puzzled. Bank A in Mumbai keeps a dollar account with Bank B in New York. When Bank A writes to Bank B about it, what does Bank A call it?
+N014 · Picture a junior colleague at your desk reading an email from Bank B in New York about this account, and getting puzzled by the name it uses. Bank A in Mumbai keeps a dollar account with Bank B in New York. When Bank A writes to Bank B about it, what does Bank A call it?
 > 1 S: case card "Bank A (Mumbai) → USD a/c with Bank B (New York)" · H: 4 s
 
 N015 · Nostro. Its own account, over there. Now Bank B replies about that very same account. What does Bank B call it?
 > 1 N: "A says: Nostro ✓" · H: 4 s
 
-N016 · Vostro, which is why your colleague saw that word in New York's email. Now suppose Bank C in London writes to Bank B about Bank A's account. What does Bank C call it?
+N016 · Vostro, and that's the word your colleague saw in New York's email. Now suppose Bank C in London writes to Bank B about Bank A's account. What does Bank C call it?
 > 1 N: "B says: Vostro ✓" · H: 4 s
 
 N017 · Loro. Their account, a third bank speaking. If you swapped Nostro and Vostro on the first one, pause for a second and check whose mouth is speaking, and it settles straight away.
@@ -104,7 +105,7 @@ N020 · Senior management approves it first. The Board, or its committee, approv
 N021 · These rules follow the world standard, Recommendation thirteen of FATF, the Financial Action Task Force, the global body that sets the rules against money laundering.
 > 1 N: under the card "global standard: FATF Recommendation 13 · extra due diligence · senior management approval · no shell banks" [F35]
 
-N022 · Let's check what we have on the board so far, the names and the rules. Pause the video if you want an extra second. First, an Indian bank's euro account with a bank in Frankfurt. What does the Indian bank call it?
+N022 · Let's check what we have on the board so far, the names and the rules. Pause here if you'd like a little longer. First, an Indian bank's euro account with a bank in Frankfurt. What does the Indian bank call it?
 > 1 S: card "Indian bank → EUR a/c in Frankfurt" · H: 4 s
 
 N023 · Nostro, ours. Second, a Japanese bank holds a rupee account with your bank in Mumbai. What do you call it?
@@ -142,7 +143,7 @@ N030 · The money moves when the New York bank debits your Nostro, and credits t
 N031 · Each message carries a number. Message Type, MT one-oh-three, a customer's payment. MT two-oh-two, a payment between banks. MT seven hundred, a letter of credit is issued. MT seven-oh-seven, it's amended.
 > 1 S: four envelopes "MT103 customer payment · MT202 bank to bank (MT202 COV: cover) · MT700 LC issued · MT707 LC amended" [F27]
 
-N032 · For cross-border payments, the old MT codes and the newer global payment-messaging standard, ISO two zero zero two two, coexistence ended in November twenty twenty-five, so MT one-oh-three moved to pacs dot zero zero eight, and MT two-oh-two moved to pacs dot zero zero nine, though the MT numbers still appear in exam questions.
+N032 · For cross-border payments, the period when the old MT codes ran alongside the newer global payment-messaging standard, ISO two zero zero two two, ended in November twenty twenty-five. So MT one-oh-three moved to pacs dot zero zero eight, and MT two-oh-two moved to pacs dot zero zero nine, though the MT numbers still appear in exam questions.
 > 1 N: "payments: ISO 20022 only, since 22 Nov 2025 (end of MT coexistence) (MT103 → pacs.008 · MT202 → pacs.009)" [F27]
 
 N032b · For trade, MT seven hundred goes from the issuing bank to the advising bank with the full terms of the credit, and a change goes as MT seven-oh-seven. SWIFT's full form and MT seven hundred have come up in past exams, in June twenty twenty-three, December twenty twenty-three and June twenty twenty-six, once as a statement one, two, three question.
@@ -243,7 +244,7 @@ N053 · Look straight at the Nostro on the board. With a TT, the dollars land in
 N054 · With a bill bought, the bank pays the rupees today. But the dollars reach the Nostro weeks later. The bank's rupees are out, and its dollars aren't in yet.
 > 1 S: rupee clock today; Nostro clock weeks later; a gap labelled "bank's money waiting" [F18]
 
-N055 · So the bill rate carries a wider margin for the risk and work of paying first, and the waiting days are charged as interest separately. One short line locks that in: wait in the Nostro, pay on the rate. That answers our question from the last class.
+N055 · So the bill rate carries a wider margin for the risk and work of paying first, and the waiting days are charged as interest separately. One short line locks that in: the bank pays first, so the bill rate is wider. That answers our question from the last class.
 > 1 B: box "bill rate: wider margin (pays first) · waiting days: interest (A12)" · 2 N: margin question ticked
 
 N056 · Because time in the Nostro costs money, RBI pushes banks to pass inward money on quickly. Under its rules on inward payments, in force since October twenty twenty-six, a bank must inform the customer as soon as the payment message arrives. If it comes after hours, at the start of the next business day.
@@ -258,7 +259,7 @@ N058 · And it should try to credit money received in forex market hours the sam
 N059 · For export bills on collection, FEDAI, the dealers' association that frames the forex rules, has the same aim, and an outer limit: credit the exporter within two working days of the Nostro credit. If the bank is late, it pays the exporter interest at its lowest export-credit rate, and makes good any exchange loss, as its own policy sets out.
 > 1 N: "collection: aim same day · outer limit 2 working days · late → interest at the minimum export-credit rate + exchange loss per policy" [F17] · H: 3 s
 
-N059a · Now let's work a short branch case together, filtering out distractor figures as you would in the exam. Pause the video if you want a moment with your calculator and rough sheet. Mr. Rao's brother sends forty thousand US dollars from abroad, and the credit has already hit your bank's New York Nostro during forex market hours. The interbank US dollar to rupee spot quote is eighty-four point two zero zero zero buying, eighty-four point two four zero zero selling. Your bank's TT buying margin is zero point one zero percent, and its bill buying margin is zero point two zero percent.
+N059a · Now let's work a short branch case together, filtering out distractor figures as you would in the exam. Stop the video here if you'd like to press the keys yourself. Mr. Rao's brother sends forty thousand US dollars from abroad, and the credit has already hit your bank's New York Nostro during forex market hours. The interbank US dollar to rupee spot quote is eighty-four point two zero zero zero buying, eighty-four point two four zero zero selling. Your bank's TT buying margin is zero point one zero percent, and its bill buying margin is zero point two zero percent.
 > 1 C: case "Mr. Rao · $40,000 in Nostro · 84.2000 / 84.2400 · TT buy 0.10% · bill buy 0.20%" · H: 3 s
 
 N059b · Step one. Think aloud with me here. Which exchange rate applies, and which interbank base quote do we start from?
@@ -273,7 +274,7 @@ N059d · Step two. Work through these three figures one by one: first the zero p
 N059e · Let's check your screen. Zero point one zero percent is times zero point zero zero one: eighty-four point two zero zero zero times zero point zero zero one gives a margin of zero point zero eight four two. And eighty-four point two zero zero zero times zero point nine nine nine equals eighty-four point one one five eight, the net TT buying rate. Now multiply forty thousand by eighty-four point one one five eight, equals thirty-three lakh sixty-four thousand six hundred thirty-two rupees.
 > 1 S: "84.2000 − 0.0842 = 84.1158" → "40000 × 84.1158 = ₹33,64,632"
 
-N059f · Step three, connect the RTGS rule on the board. Your branch sends those thirty-three lakh sixty-four thousand six hundred thirty-two rupees to Mr. Rao's account at another bank via RTGS, eligible because it's well above the two lakh rupee minimum. Suppose the receiving bank fails to credit him within thirty minutes or return the funds within one hour, and delays the credit by three days when the illustrative repo rate given in the case is six percent. Using a three hundred sixty-five day year, what automatic delay compensation must the receiving bank pay? Pause if you want a moment to calculate.
+N059f · Step three, connect the RTGS rule on the board. Your branch sends those thirty-three lakh sixty-four thousand six hundred thirty-two rupees to Mr. Rao's account at another bank via RTGS, eligible because it's well above the two lakh rupee minimum. Suppose the receiving bank fails to credit him within thirty minutes or return the funds within one hour, and delays the credit by three days when the illustrative repo rate given in the case is six percent. Using a three hundred sixty-five day year, what automatic delay compensation must the receiving bank pay? Take the time you need on the calculator, and pause me if it helps.
 > 1 S: Q3 "RTGS ₹33,64,632 · 3 days late · repo 6%" · H: 15 s
 
 N059g · First find the compensation rate: repo rate plus two percent gives six plus two, which is eight percent per annum. On your calculator, eight percent is times zero point zero eight: type three three six four six three two, times zero point zero eight, times three, divided by three six five, equals two thousand two hundred twelve rupees and thirty-six paise, credited automatically without Mr. Rao asking.
@@ -309,7 +310,7 @@ N062e · Alongside SRVA for rupee trade, there is a regional clearing mechanism 
 N062f · Its nine member countries are Bangladesh, Bhutan, India, Iran, Maldives, Myanmar, Nepal, Pakistan, and Sri Lanka.
 > 1 S: nine flags/names in a ring
 
-N062g · ACU membership came up in June twenty twenty-three as a which country is not a member question. Watch out for Iran: officers often leave it out because they think only of South Asia, yet Iran is a founding member and hosts the headquarters in Tehran. Non-members used as distractors include Afghanistan, China, or Singapore.
+N062g · ACU membership came up in June twenty twenty-three as a which country is not a member question. Watch out for Iran: it's easy to leave it out if you think only of South Asia, yet Iran is a member, and the head office is in Tehran. Non-members used as distractors include Afghanistan, China, or Singapore.
 > 1 C: chip "past exams: Jun 2023" · 2 B: circle "Iran ✓ member"
 
 N064 · Two quick desk checks before the final round. First, an inward payment message arrives at eight at night, after the bank's hours. When must the bank inform the customer?
@@ -359,7 +360,7 @@ N071g · Seventh, older questions name RTGS plus, a German euro settlement syste
 N071h · T two, run by the Eurosystem. It replaced TARGET two in March twenty twenty-three.
 > 1 S: answer "T2 (Eurosystem) · Mar 2023"
 
-N071i · Eighth, typed answer, no options. Pause here if you want a moment with your calculator. The interbank screen shows eighty-five point zero zero, eighty-five point zero four, and the TT buying margin is point one zero percent. What is the TT buying rate, to four decimals?
+N071i · Eighth, typed answer, no options. Work it on your own first; the pause button is yours. The interbank screen shows eighty-five point zero zero, eighty-five point zero four, and the TT buying margin is point one zero percent. What is the TT buying rate, to four decimals?
 > 1 S: Q8 "85.00 / 85.04 · TT buy −0.10% · 4 decimals" · H: 12 s
 
 N071j · Eighty-four point nine one five zero. Start from the bank's buying quote, eighty-five, and take off point one zero percent by multiplying by point nine nine nine.
@@ -374,7 +375,7 @@ N072 · Nostro, Vostro, Loro. Whose account, whose mouth: ours, yours, theirs. N
 N073 · SWIFT sends the letter, never the cash. The money settles in the accounts and the payment systems: Fedwire, CHIPS, CHAPS, T two, RTGS, NEFT. And why does TT beat the bill rate?
 > 1 M: node 2 fills "SWIFT → message · systems → money" · H: 10 s
 
-N074 · Wait in the Nostro, pay on the rate. Plus the speed rules: tell the customer at once, reconcile at least once an hour, and SRVA for trade in rupees.
+N074 · The bank pays first, so the bill rate is wider, and the waiting days are charged as interest. Plus the speed rules: tell the customer at once, reconcile at least once an hour, and SRVA for trade in rupees.
 > 1 M: node 3 fills; the branch completes
 
 N075 · So the next time a father folds his remittance receipt and wonders if his dollar notes are flying abroad tonight, you know the real story: the dollars stayed in New York, SWIFT sent the instruction, and the Nostro balance moved.

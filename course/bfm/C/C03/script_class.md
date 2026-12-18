@@ -1,4 +1,5 @@
 # C03 · "T-Bills, CMBs, CP and CD: auctions and the sums" · CLASS EDITION (script c4, with cue sheet)
+* Craft: 2026-12-18, live-lecture pass (Gemini, skill caiib-live-lecture-craft v2) checked by Claude; content review `course/bfm/_batches/craft_all/review_C1.md`, all fixes applied. **LOCKED (craft).**
 * Status: **c4 locked (2026-12-13, batch 6)**: strict Gemini listen-and-adjust 7/7 → 9/9 (`gemini_edits_batch6.md`), every edit checked; content review `course/bfm/_batches/review_batch6.md` 0 H / 1 M, fixed (N089 cue 'Sum 4'); Claude moved Gemini's inline holds into the cues (quizzes hold 8 s). Previous version kept as `script_class_c3.md`. Earlier: **c3 locked**, 2026-12-06: re-review `review_c2.md` ADOPT (0 H, 0 M, 4 L); Lows applied. **c2**, 2026-12-06: review `review_c1.md` ADOPT WITH FIXES (1 H, 5 M, 10 L) applied (CRR 90 % preview; warm-up answers C02b homework; CD loans voiced; greeting; N101; T-Bill calendar; traps); fact-sheet table rebuilt as a c2 section. Re-review c2 pending. Earlier: **c1 GEMINI DRAFT, gate PASS (after Gemini cut it from about 3,300 words), full review pending** (owner, 2026-11-24: "save as drafts, check later"). Not locked: do not voice until reviewed.
 - **pq6 (2026-12-14) LOCKED: past-question pass, batch 6** (Gemini audit + edits checked by Claude; `course/bfm/_batches/review_pastq6.md` 1 H / 5 M / 9 L fixed).
 * Plan: course/bfm/C/plans_C.md §C03 (v3 depth pass; both v3 additions covered: C2.2 T-Bill auction/CMB features and C2.3 G-sec auction methods taught here once). Course order v4: C02b → C03 → C04.
@@ -46,7 +47,7 @@ N012 · Let us place the bills on the auction table first, then settle the ninet
 
 ## Chapter 1 · Discount instruments and tenors: T-Bills and CMBs
 
-N013 · Every bill we price today, Treasury Bills, Cash Management Bills, Commercial Paper, and Certificates of Deposit, is issued at a discount and redeemed at face value.
+N013 · Every bill we price today, Treasury Bills, Cash Management Bills, Commercial Paper, and Certificates of Deposit, is usually issued at a discount and redeemed at face value.
 > 1 S: discount bar diagram "Issue Price (Discount) → Maturity (₹100 Par)" · 2 N: "issued at discount · redeemed at par (CDs may also pay a fixed or floating coupon)" [F5, F10, F25, F29]
 
 N014 · Treasury Bills are short-term debt issued only by the Central Government. State Governments never issue T-Bills.
@@ -71,7 +72,7 @@ N019 · What about fourteen-day Intermediate T-Bills?
 > 1 N: "14-day ITB = non-marketable · States/UTs surplus cash only" [F4] · H: 3 s
 
 N019a · They are non-marketable, reserved strictly for State Governments and Union Territories to park surplus cash.
-> 1 N: (cue to write: Gemini line)
+> 1 N: "They are non-marketable reserved strictly"
 
 N020 · Older textbooks still print twenty-five thousand rupees as the minimum T-Bill bid. That figure is out of date.
 > 1 C: Trap card "OLD: ₹25,000" [F6]
@@ -88,7 +89,7 @@ N023 · The Government of India issues CMBs for temporary cash flow mismatches, 
 N024 · Like T-Bills, CMBs are discounted, settle on T plus one, qualify for repo, and count as SLR, Statutory Liquidity Ratio, securities.
 > 1 N: "CMB: discount · T+1 · repo-eligible · SLR-eligible (BR Act s. 24)" [F8, F10]
 
-N024a · Watch one trap the examiner keeps planting: CMBs count for SLR, never for CRR. Cash Reserve Ratio is held only as cash with RBI, so eligible for CRR is always wrong.
+N024a · Watch one trap the examiner keeps planting: CMBs count for SLR, never for CRR. Cash Reserve Ratio is held only as cash with RBI, so any option calling CMBs eligible for CRR is wrong.
 > 1 T: "CMB eligible for CRR ✗ · SLR only (CRR = cash with RBI)"
 
 N025 · Exam favourite exception: can a retail investor place a non-competitive bid for a Cash Management Bill?
@@ -144,7 +145,7 @@ N040 · And Regional Rural Banks and Co-operative Banks use non-competitive bidd
 N041 · Does a non-competitive bidder pay the cut-off price?
 > 1 C: Trap card "Cut-off price vs Weighted Average Price?" · H: 4 s
 
-N042 · No. That is the usual guess. They are always allotted at the weighted average price or yield of successful competitive bids.
+N042 · No, though that is the usual guess. They are always allotted at the weighted average price or yield of successful competitive bids.
 > 1 B: circle "Weighted Average Price / Yield (WAP/WAY)" [F18]
 
 N043 · Now separate two auction pairs that papers love to mix up. First: yield-based versus price-based.
@@ -245,7 +246,7 @@ N072 · Now one hundred divided by one point zero three two four one one: ninety
 N073 · Subtracting the discount straight from one hundred gives ninety-six point seven five eight nine rupees, which is front-ended and wrong.
 > 1 C: Error card "Front-ended 100 − 3.2411 = ₹96.7589 (✗)" [F24]
 
-N074 · Sum three, your turn. Hit pause if you need a moment. A forty-two-day Cash Management Bill is issued at ninety-nine rupees thirty paise. Compute its annualised yield.
+N074 · Sum three, your turn. Hit Press it through yourself first, and pause me if you're mid-way. A forty-two-day Cash Management Bill is issued at ninety-nine rupees thirty paise. Compute its annualised yield.
 > 1 S: "YOUR TURN: 42-day CMB · P = ₹99.30 · Find Yield (%)" · H: 12 s
 
 N075 · Check your screen: zero point seven zero divided by ninety-nine point three zero, times three hundred sixty-five, divided by forty-two, times one hundred.
@@ -271,7 +272,7 @@ N080 · Keep the math hook tight: price up means yield down, always divide by pu
 N081 · Last piece: Commercial Paper and Certificates of Deposit. Quick check: what day-count basis do money-market discount bills follow?
 > 1 S: CP & CD comparison board · H: 4 s
 
-N082 · Actual over three hundred sixty-five. Under FIMMDA's twenty twenty-six Handbook, the market body for fixed income and money markets, Commercial Paper and Certificates of Deposit use the exact same rear-ended formulas, rounded to four decimals.
+N082 · Actual over three hundred sixty-five. Under the twenty twenty-six Handbook of FIMMDA, the market body for fixed income and money markets, Commercial Paper and Certificates of Deposit use the exact same rear-ended formulas, rounded to four decimals.
 > 1 N: "CP & CD = same Actual/365 formulas · price to 4 decimals (FIMMDA market practice; benchmarks: FBIL, e.g. the T-Bill curve)" [F22, F23, F24]
 
 N083 · Before our Commercial Paper sum, clear four twenty twenty-four to twenty twenty-six traps from older notes.
@@ -331,7 +332,7 @@ N096b · Step one: find the T-Bill's price per hundred and its annualised yield.
 N096c · Twenty-four point two two divided by twenty-five, times one hundred, is ninety-six point eight eight, so the discount is three point one two. Divide three point one two by ninety-six point eight eight, times three hundred sixty-five, divided by one hundred eighty-two, times one hundred: six point four five eight seven percent, about six point four six percent.
 > 1 N: "24.22 ÷ 25 × 100 = 96.88 · 3.12 ÷ 96.88 × 365 ÷ 182 × 100 = 6.46%"
 
-N096d · Step two: pause the video if you need a moment, and find the CP's annualised yield and the exact cash your bank pays today.
+N096d · Step two: Pause here if you'd like a little longer.
 > 1 N: "Step 2: CP yield? cash today?" · H: 12 s
 
 N096e · One hundred minus ninety-eight point nine is one point one. Divide by ninety-eight point nine, times three hundred sixty-five, divided by sixty, times one hundred: six point seven six six one percent, about six point seven seven percent, thirty-one basis points above the T-Bill. Cash paid today: twenty-five lakh times zero point nine eight nine gives twenty-four lakh seventy-two thousand five hundred rupees, with twenty-five lakh coming back at maturity.
@@ -349,7 +350,7 @@ N099 · Multiple Price since the first of April twenty twenty-four. Third: can a
 > 1 N: "A1: CMB ✓ · A2: Multiple Price ✓ · A3: No ✓" [F11, F21, F30] · H: 4 s
 
 N099n · No, loans against CDs are prohibited unless RBI permits.
-> 1 N: (cue to write: Gemini line)
+> 1 N: "No loans against CDs are"
 
 N099a · Now a short exam-style round with fresh figures.
 > 1 C: "Past-exam round"
@@ -384,7 +385,7 @@ N099j · Question five, typed answer. A bank issues a seventy-three-day CD of tw
 N099k · Ninety-eight point six one nine three, and nineteen lakh seventy-two thousand three hundred eighty-six rupees. Seven times seventy-three over thirty-six thousand five hundred is zero point zero one four; one hundred divided by one point zero one four gives the price; scale it to twenty lakh.
 > 1 N: "100 ÷ 1.014 = 98.6193 · ≈ ₹19,72,386"
 
-N099l · Question six, typed answer to two decimals. A bank buys a fifty-six-day Cash Management Bill at ninety-nine rupees ten paise. What is its annualised yield? Pause the video if you want a moment with your calculator.
+N099l · Question six, typed answer to two decimals. A bank buys a fifty-six-day Cash Management Bill at ninety-nine rupees ten paise. What is its annualised yield? Run the keys once on your own; I can wait if you pause.
 > 1 C: "Q6 · typed · 56-day CMB @ ₹99.10: yield?" · H: 12 s
 
 N099m · Five point nine two percent. Zero point nine zero divided by ninety-nine point one, times three hundred sixty-five over fifty-six, times one hundred gives five point nine one nine three.

@@ -1,4 +1,5 @@
 # C08b · "Swapping the risk: FRAs, IRS and currency swaps" · CLASS EDITION (script c4, with cue sheet)
+* Craft: 2026-12-18, live-lecture pass (Gemini, skill caiib-live-lecture-craft v2) checked by Claude; content review `course/bfm/_batches/craft_all/review_C2.md`, all fixes applied. **LOCKED (craft).**
 * Status: **c4 locked (13 Dec 2026, batch 8)**: strict Gemini listen-and-adjust 7/7 → 9/9 (`gemini_edits_batch8.md`), every edit checked (MIBOR = Mumbai Interbank Outright Rate; recall lines varied); content review `course/bfm/_batches/review_batch8.md` 0 H / 0 M / 3 L fixed. Previous version kept as `script_class_c3.md`. Earlier: **c3 (2026-12-07): reviews c1, c2 (ADOPT WITH FIXES), fixes applied; LOCKED.**
 - **pq8 (2026-12-14) LOCKED: past-question pass, batch 8** (Gemini audit + edits checked by Claude; `course/bfm/_batches/review_pastq8.md` 0 H / 5 M / 11 L fixed).
 * Plan: course/bfm/C/plans_C.md §C08b (v4 split from C08: FRAs, IRS, currency swaps, swaps in ALM, USD/INR FX swap funding; all 7 v3 additions covered). Course order v4: C08 → C08b → C09.
@@ -24,8 +25,11 @@ N001 · At South Bank in Chennai, Meera's desk holds ten-year fixed-rate home lo
 N002 · Should Meera pay fixed and receive floating, or receive fixed and pay floating?
 > 1 S: homework card "Short 20 lots @ ₹84.8000 → DSP ₹84.9500 → ?" · H: 4 s
 
-N003 · Hold your side in mind while we clear one quick check from last class's futures sum: twenty lots sold at eighty-four eighty, settling next day at eighty-four ninety-five. That is a debit of three thousand rupees, fifteen paise times twenty thousand dollars, because a short loses when the rate rises.
-> 1 N: "84.95 − 84.80 = 0.15 × 20000 = 3000 · debit ✓"
+N003 · Hold your side in mind while we clear last class's futures sum: twenty lots sold at eighty-four eighty, settling next day at eighty-four ninety-five. Credit or debit, and how much?
+> 1 N: "84.95 − 84.80 = 0.15 × 20000 = 3000 · debit ✓" · H: 5 s
+
+N003a · A debit of three thousand rupees: fifteen paise times twenty thousand dollars, because a short loses when the rate rises.
+> 1 N: "A debit of three thousand"
 
 N004 · And reaching back to monetary policy: after December's policy meeting, where does the repo rate stand?
 > 1 S: recall card "Repo after the MPC of 4 Dec 2026?" · H: 4 s
@@ -282,7 +286,7 @@ N082 · No, an FX swap exchanges principal only on its near and far legs.
 N082a · Keep the currency rule clear: match POS, COS, or a full swap to the exact cash flows at risk.
 > 1 M: map adds "Currency swaps" [F31]
 
-N082b · Now a full swap case in recent exam style. Coastal Bank has one hundred fifty crore rupees of five-year fixed loans earning nine point two zero percent, funded by six-month deposits moving with a floating benchmark.
+N082b · Now a full swap case, like the five-mark one in December twenty twenty-six. Coastal Bank has one hundred fifty crore rupees of five-year fixed loans earning nine point two zero percent, funded by six-month deposits moving with a floating benchmark.
 > 1 S: case board "Coastal Bank · ₹150 cr fixed loans @ 9.20% · floating 6-month deposits" [F24]
 
 N082c · Rates are expected to rise. It enters a one-hundred-fifty-crore swap at seven point one zero percent fixed against that benchmark, on an Actual over three sixty-five basis.
@@ -294,8 +298,8 @@ N082d · Step one: which side of the swap does Coastal Bank take?
 N082e · It pays fixed and receives floating. Its gap is negative, so rising rates hurt, and the floating it receives covers its deposit cost.
 > 1 N: "Pay fixed, receive floating ✓ (negative gap, rates up)" [F24, F25]
 
-N082f · Step two: after one hundred eighty days, the benchmark fixes at seven point six zero percent. Key fifty basis points on one hundred fifty crore, times one eighty, divided by three sixty-five: pause the video if you need a moment: who pays whom, and how much?
-> 1 N: "Benchmark 7.60% · 180 days · who pays? how much?" · H: 12 s
+N082f · Step two: after one hundred eighty days, the benchmark fixes at seven point six zero percent. That is fifty basis points on one hundred fifty crore, for one hundred eighty days over three sixty-five. Who pays whom, and how much?
+> 1 N: "Benchmark 7.60% · 180 days · who pays? how much?" · H: 8 s
 
 N082g · The other side pays Coastal Bank thirty-six lakh, ninety-eight thousand, six hundred thirty rupees and fourteen paise.
 > 1 N: "150 cr × 0.50% × 180 ÷ 365 = ₹36,98,630.14 to Coastal ✓"
@@ -329,8 +333,8 @@ N087a · Five exam-style questions to close. Question one, three statements. One
 N087b · Two and three. The notional never moves.
 > 1 N: "2 and 3 ✓" [F11]
 
-N087c · Question two, no options, linking back to our forex-swap arbitrage formula: a bank has spare rupees for fifteen days and can lend them at five percent. Instead it buys dollars spot at eighty, invests abroad at two point eight zero percent, and sells fifteen days forward at eighty point one two. Pause the video to work all four steps: what is its net annual gain, to two decimals?
-> 1 N: "₹ lend 5% · or $ spot 80, invest 2.80%, sell 15 days fwd 80.12 · gain p.a.?" · H: 14 s
+N087c · Question two, no options, using the same swap-points idea: a bank has spare rupees for fifteen days and can lend them at five percent. Instead it buys dollars spot at eighty, invests abroad at two point eight zero percent, and sells fifteen days forward at eighty point one two. What is its net annual gain, to two decimals?
+> 1 N: "₹ lend 5% · or $ spot 80, invest 2.80%, sell 15 days fwd 80.12 · gain p.a.?" · H: 10 s
 
 N087d · One point four five percent. Twelve paise over eighty, times three sixty-five over fifteen, times one hundred, is three point six five percent. Add two point eight zero, subtract five. A sum just like this came in July twenty twenty-four.
 > 1 N: "0.12 ÷ 80 × 365 ÷ 15 × 100 = 3.65 + 2.80 − 5.00 = 1.45% ✓ (Jul 2024)"

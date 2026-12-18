@@ -1,4 +1,5 @@
 # A11b · "The money before the money" · CLASS EDITION (script c3, with cue sheet)
+* Craft: 2026-12-18, live-lecture pass (Gemini, skill caiib-live-lecture-craft v2) checked by Claude; content review `course/bfm/_batches/craft_all/review_A1.md`, all fixes applied. **LOCKED (craft).**
 
 - **pq2 (2026-12-14) LOCKED: past-question pass, batch 2** (Gemini audit + edits checked by Claude; `course/bfm/_batches/review_pastq2.md` 0 H / 10 M / 12 L fixed).
 - **Status**: **c5 locked (2026-12-12, batch 2)**: strict Gemini listen-and-adjust 7/6 → 9/9 (`gemini_edits_batch2.md`), every edit and figure checked; content review `course/bfm/_batches/review_batch2.md` 0 H / 0 M / 2 L, fixed. Previous version kept as `script_class_c4.md`. Earlier: **c4 locked**, 2026-12-02: IIBF-book check (`research/bfm/depth/book_check_A5.md`): trap 'LIBOR ✗ · ARR ✓' (S2); cue sheet only, spoken lines and voice page unchanged. **c3**, 2026-11-22: re-review c2 ADOPT WITH FIXES (0 H, 1 M), the Medium (practice key spread) and Lows applied. c2, 2026-11-22: every High and Medium of the three c1 reviews fixed (`review_ack_c1.md`). c1, 2026-11-22. Standard style (`course/spec/lesson_spec.md`): concepts plus two short sums.
@@ -114,7 +115,7 @@ N020 · Her order is CIF a hundred and twenty-five thousand dollars. Freight and
 N021 · A hundred and twenty thousand dollars. It's tempting to take the CIF value. Don't: freight and insurance aren't her export.
 > 1 C: trap card "use CIF ✗ · use FOB ✓" · 2 B: cross out "125,000"; box "120,000"
 
-N022 · Take a rate of eighty-five rupees, for illustration. Her domestic cost is ninety lakh, with a ten per cent margin. Pause if you want a moment on your calculator, and work out the limit.
+N022 · Take a rate of eighty-five rupees, for illustration. Her domestic cost is ninety lakh, with a ten per cent margin. Work it on your own first; the pause button is yours.
 > 1 S: sum card "FOB USD 120,000 × ₹85 (illustrative) · domestic cost ₹90 lakh = 90,00,000 · margin 10%" · H: 12 s
 
 N023 · Let's walk the board. FOB in rupees: one twenty thousand times eighty-five, one crore two lakh. Compare with her domestic cost, ninety lakh. The lower figure is ninety lakh.
@@ -280,7 +281,7 @@ N058 · From shipment, not from the bill date. The periods side by side: sight b
 N058a · Now a full branch case, pre-shipment to post-shipment, the way today's paper sets a five-mark block. A Coimbatore engineering exporter holds a confirmed irrevocable order for machine parts worth CIF one lakh sixty thousand dollars. Ocean freight is six thousand five hundred dollars, and marine insurance is three thousand five hundred dollars. Her domestic cost of production is one crore twenty-five lakh rupees, the bank's margin is fifteen per cent, and the notional conversion rate is eighty-four rupees per dollar.
 > 1 S: title "Branch case · 5 marks" · card "CIF $160,000 · freight $6,500 · insurance $3,500 · cost ₹1.25 cr · margin 15 % · ₹84"
 
-N058b · Step one. Derive her FOB value and calculate her packing credit limit. Pause if you need a moment on your calculator.
+N058b · Step one. Derive her FOB value and calculate her packing credit limit. Give the keys a go yourself before I go on.
 > 1 S: "Step 1: FOB and PC limit?" · H: 12 s
 
 N058c · Strip freight and insurance: one lakh sixty thousand, minus six thousand five hundred, minus three thousand five hundred, equals one lakh fifty thousand dollars FOB. Times eighty-four, equals one crore twenty-six lakh rupees. Domestic cost is one crore twenty-five lakh, the lower figure. Fifteen percent margin is eighteen point seven five lakh, so the bank funds eighty-five percent: press one twenty-five, times zero point eight five, equals a limit of one hundred and six point two five lakh rupees.
@@ -318,7 +319,7 @@ N060 · The normal transit period. Now, her loan could be in dollars, not rupees
 N061 · Why? Dollar loans often cost less than rupee loans. Her bank prices it on a dollar benchmark rate, and funds it from foreign currency deposits or lines abroad.
 > 1 C: card "PCFC: any convertible currency · priced on an alternative reference rate (ARR) · funded from EEFC, FCNR(B), lines of credit" [F21, F22] · 2 C: trap card "PCFC / EBR over 'LIBOR' ✗ ended (USD, 30 Jun 2023) · ARR (e.g. SOFR) ✓" [F22] (c4, book check S2)
 
-N062 · It covers domestic and imported inputs, for cash exports only, meaning regular exports paid in normal course rather than deferred-payment or project exports. Same three sixty days. Keep one short line on the board: no export on PCFC means TT selling.
+N062 · It covers domestic and imported inputs, for cash exports only. Same three sixty days. Keep one short line on the board: no export on PCFC means TT selling.
 > 1 C: card "PCFC: domestic + imported inputs (imported inputs on supplier's credit → domestic inputs only) · cash exports · max 360 days · no export → TT selling rate" [F22] · 2 B: circle "TT selling"
 
 N062a · Why selling? No dollars came in. To repay a dollar loan she must buy dollars, and the bank sells them.
@@ -362,7 +363,7 @@ N071d · Question two, spot the false one. Which of the following is not true ab
 N071e · C is not true; running account facility is barred for sub-suppliers, who receive packing credit against an inland LC for the first stage of production only.
 > 1 N: C ✗ "sub-suppliers: inland LC, first stage, no running account"
 
-N071f · Question three, no options. A Moradabad brassware exporter holds a CIF order of eighty thousand dollars, including five thousand dollars of freight and insurance. The notional rate is eighty-two rupees per dollar, domestic cost is sixty-four lakh rupees, and margin is twenty per cent. Pause the video if you need a moment, and work out the packing credit limit in lakh rupees.
+N071f · Question three, no options. A Moradabad brassware exporter holds a CIF order of eighty thousand dollars, including five thousand dollars of freight and insurance. The notional rate is eighty-two rupees per dollar, domestic cost is sixty-four lakh rupees, and margin is twenty per cent. Pause here if you'd like a little longer.
 > 1 S: Q3 card "CIF $80,000 · F+I $5,000 · ₹82 · cost ₹64 lakh · margin 20 %" · H: 12 s
 
 N071g · Forty-nine point two zero lakh rupees. FOB is seventy-five thousand dollars, times eighty-two equals sixty-one point five zero lakh, which is lower than sixty-four lakh; less twenty per cent margin of twelve point three zero lakh leaves forty-nine point two zero lakh.

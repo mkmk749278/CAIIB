@@ -1,4 +1,5 @@
 # B14 · LCR: HQLA, run-offs and the 30-day test — Class Script
+* Craft: 2026-12-18, live-lecture pass (Gemini, skill caiib-live-lecture-craft v2) checked by Claude; content review `course/bfm/_batches/craft_all/review_B2.md`, all fixes applied. **LOCKED (craft).**
 Rule cut-off: 31 December 2026 (May/June 2027 exam).
 * Status: LOCKED 2026-12-15 after Gemini past-question pass (pqB4, other session) and full content review `_batches/review_pastqB4.md`, review_pastqB4 fixes (FALLCR, MSF, SDF, LAF expanded; round repeats replaced; case moved before the round). No length target.
 full cue sheet [S/N/G/B/H | visual | F#].
@@ -89,7 +90,7 @@ N018b · Two hundred and fifty crore. If you got one hundred crore, remember inf
 > [N | Break Misconception: ₹250 cr (inflows capped at 75% = ₹750 cr), NOT ₹100 cr | F11]
 
 N018c · Hold this line for the LCR frame: thirty calendar days, one hundred percent floor, unencumbered HQLA on top, and inflows capped at seventy-five percent of gross outflows.
-> 1 N: (cue to write: Gemini line)
+> 1 N: "Hold this line for the"
 
 
 ## Chapter 2 · HQLA Levels, Haircuts, Caps & FALLCR/MSF (5:15 – 9:30)
@@ -113,7 +114,7 @@ N024 · RBI also lets banks count a carve-out of mandatory SLR government bonds 
 > [S | SLR Carve-out Card: MSF 2% + FALLCR 16% = 18% of NDTL | F5]
 
 N024a · Beside that sits sixteen percent of NDTL under FALLCR, the Facility to Avail Liquidity for Liquidity Coverage Ratio, bringing the combined SLR carve-out to eighteen percent of NDTL.
-> 1 N: (cue to write: Gemini line)
+> 1 N: "Beside that sits sixteen percent"
 
 N025 · Keep FALLCR's identity crystal clear: FALLCR is an SLR carve-out counted inside Level one HQLA, never a separate standalone borrowing window outside SLR.
 > [S | FALLCR Definition Card: SLR carve-out, NOT a separate borrowing window | F5]
@@ -175,7 +176,7 @@ N034d · Only two hundred crore of excess CRR. Mandatory CRR is excluded complet
 > [N | Answer: ₹200 cr (excess CRR only) | F4]
 
 N034e · Keep this chant for HQLA tiers: only excess CRR plus eighteen percent SLR carve-out enter Level one; haircuts run zero, fifteen, fifty; Level two caps at forty percent and Level two-B at fifteen percent.
-> 1 N: (cue to write: Gemini line)
+> 1 N: "Keep this chant for HQLA"
 
 
 ## Chapter 3 · Run-off Rates (1 Apr 2026) & 75% Inflow Cap (9:30 – 13:00)
@@ -208,7 +209,7 @@ N043 · First find gross outflows: one thousand times zero point zero seven five
 > [N | Calc: Outflows = ₹75 + ₹100 = ₹175 cr; Inflows ₹120 cr (<75% cap of ₹131.25 cr) -> Net = ₹55 cr | F9, F11]
 
 N043a · Next check the seventy-five percent inflow cap: one hundred and seventy-five times zero point seven five is one hundred and thirty-one point two five crore. Because our one hundred and twenty crore inflows sit below that cap, all one hundred and twenty crore count, leaving fifty-five crore of net outflows.
-> 1 N: (cue to write: Gemini line)
+> 1 N: "Next check the seventy-five percent"
 
 N044 · The logic is plain branch reality: because deposits can leave in seconds over UPI, RBI raised digital run-off buffers to match modern withdrawal speed.
 > [N | Light remark on digital speed | F9]
@@ -227,7 +228,7 @@ N047b · Forty percent, or forty crore, down from the old one hundred percent ra
 > [N | Answer: 40% (₹40 cr) | F10]
 
 N047j · Carry this chant for the denominator: April twenty twenty-six adds two point five for digital retail to seven point five and twelve point five, cuts non-financial entities from one hundred to forty, and caps inflows at seventy-five percent.
-> 1 N: (cue to write: Gemini line)
+> 1 N: "Carry this chant for the"
 
 N048 · Now let us cover stress breaches, FALLCR pricing, foreign-currency LCR, and key exam traps.
 > [H | Recall Q from Ch3: "What is the cash inflow cap under LCR?" | F11]
@@ -236,7 +237,7 @@ N050 · First, can a bank dip below one hundred percent LCR during genuine liqui
 > [S | Breach Protocol Card: Usable in stress + Immediate report to DoS, RBI + Restoration plan | F12] · H: 4 s
 
 N050a · Yes. HQLA is a shock absorber meant to be used during real stress, not locked in a glass case.
-> 1 N: (cue to write: Gemini line)
+> 1 N: "Yes HQLA is a shock"
 
 N051 · However, any breach below one hundred percent must be reported immediately to RBI's Department of Supervision along with a restoration plan, and banks disclose their LCR in annual financial statements under RBI's prescribed format.
 > [S | RBI Reporting & Disclosure | F12]
@@ -302,16 +303,16 @@ N062f · Treated as callable for LCR purposes.
 > [N | Answer: Treated as callable | F10]
 
 N062u · Keep this final chant for governance and traps: spend HQLA in stress but report immediately to RBI's Department of Supervision with a restoration plan, watch the five percent foreign-currency LCR trigger, and treat pledged non-callable FDs as callable.
-> 1 N: (cue to write: Gemini line)
+> 1 N: "Keep this final chant for"
 
 N047c · Now let us work a complete balance-sheet case for South Bank step by step. Feel free to jot figures down or pause whenever you want.
 > 1 C: title card "Case: South Bank LCR · Step 1: HQLA" · H: 8 s
 
 N047k · Step one, Level one HQLA: South Bank holds one thousand crore cash, two thousand five hundred crore mandatory CRR, six hundred crore excess CRR, and two thousand four hundred crore excess SLR already adjusted for margin haircuts. Drop mandatory CRR completely, and Level one totals one thousand plus six hundred plus two thousand four hundred, or four thousand crore.
-> 1 N: (cue to write: Gemini line)
+> 1 N: "Step one Level one HQLA"
 
 N047l · Now add Level two: South Bank also holds two thousand crore of double A minus Level two-A bonds and six hundred crore of A-plus Level two-B bonds. Apply the fifteen percent and fifty percent haircuts, check both caps, and find total eligible HQLA.
-> 1 N: (cue to write: Gemini line) · H: 14 s
+> 1 N: "Now add Level two South" · H: 14 s
 
 N047d · Six thousand crore. Level two-A takes a fifteen percent haircut, so multiply two thousand by zero point eight five to get one thousand seven hundred crore. Level two-B takes a fifty percent haircut, so multiply six hundred by zero point five zero to get three hundred crore. Total Level two is two thousand crore, well inside two-thirds of four thousand, and Level two-B at three hundred is well inside fifteen percent of six thousand, giving six thousand crore total HQLA.
 > 1 N: "L1 4,000 + 2A 1,700 + 2B 300 = 6,000 cr"
@@ -319,8 +320,8 @@ N047d · Six thousand crore. Level two-A takes a fifteen percent haircut, so mul
 N047e · Step two, thirty-day gross outflows under the first of April, twenty twenty-six rules. First, retail: South Bank has forty thousand crore of IMB-enabled stable retail deposits and forty thousand crore of IMB-enabled less stable retail deposits.
 > 1 S: "Step 2: outflows (1 Apr 2026 run-offs)" · H: 8 s
 
-N047m · Second, wholesale: ten thousand crore of unsecured deposits from non-financial trusts, plus thirteen thousand crore of maturing unsecured wholesale funding at one hundred percent run-off. Pause if you want a moment. What are total gross cash outflows?
-> 1 N: (cue to write: Gemini line) · H: 18 s
+N047m · Second, wholesale: ten thousand crore of unsecured deposits from non-financial trusts, plus thirteen thousand crore of maturing unsecured wholesale funding at one hundred percent run-off. Give it a few seconds; pause if it helps. What are total gross cash outflows?
+> 1 N: "Second wholesale ten thousand crore" · H: 18 s
 
 N047f · Twenty-five thousand crore. Forty thousand times zero point zero seven five gives three thousand crore; forty thousand times zero point one two five gives five thousand crore; ten thousand times zero point four zero gives four thousand crore; plus thirteen thousand crore wholesale gives twenty-five thousand crore gross outflows.
 > 1 N: "3,000 + 5,000 + 4,000 + 13,000 = 25,000"
@@ -362,13 +363,13 @@ N062m · Question four, without options: up to what aggregate funding amount is 
 N062n · Seven point five crore rupees.
 > 1 N: "₹7.5 cr"
 
-N062o · Question five, mini-case, and pause if you want a moment with your calculator: a bank holds three thousand two hundred crore of Level one cash and excess CRR, one thousand two hundred crore of Level two-A bonds, and four hundred crore of Level two-B bonds, against thirty-day net cash outflows of four thousand crore. What is its LCR percentage?
+N062o · Question five, mini-case, and Try it on the calculator; stop the video if you need longer. What is its LCR percentage?
 > 1 S: "Q5: L1 3,200 · 2A 1,200 · 2B 400 · outflows 4,000" · H: 18 s
 
 N062p · One hundred and ten point five percent. Level two-A after its fifteen percent haircut is one thousand two hundred times zero point eight five, or one thousand and twenty crore; Level two-B after its fifty percent haircut is two hundred crore. Adding three thousand two hundred gives four thousand four hundred and twenty crore of eligible HQLA, well within both caps. Dividing four thousand four hundred and twenty by four thousand times one hundred gives one hundred and ten point five percent.
 > 1 N: "4,420 ÷ 4,000 = 110.5 %"
 
-N062q · Question six, April twenty twenty-six run-off check: a bank holds five hundred crore of IMB-enabled less stable retail deposits and three hundred crore of unsecured deposits from a non-financial partnership firm. What is the combined thirty-day cash outflow? Pause the video if you want a moment with your calculator.
+N062q · Question six, April twenty twenty-six run-off check: a bank holds five hundred crore of IMB-enabled less stable retail deposits and three hundred crore of unsecured deposits from a non-financial partnership firm. What is the combined thirty-day cash outflow? Your calculator, your pace; pause whenever you need to.
 > 1 S: "Q6: less stable 500 + partnership 300" · H: 16 s
 
 N062r · One hundred and eighty-two point five crore. Five hundred times zero point one two five gives sixty-two point five crore, plus three hundred times zero point four zero gives one hundred and twenty crore, totalling one hundred and eighty-two point five crore.
@@ -380,18 +381,21 @@ N062s · Question seven: a bank with eighty thousand crore in total liabilities 
 N062t · Yes. Four thousand four hundred divided by eighty thousand times one hundred is five point five percent, which crosses the five percent significant-currency threshold.
 > 1 N: "5.5 % ≥ 5 % → yes"
 
+N062v · Before we close, say tonight's chants to yourself first: the LCR frame, the tiers and run-offs, and the governance rules. Can you get each one out before I do?
+> 1 N: "Before we close say tonight's" · H: 8 s
+
 
 ## Practice, Map Recap & Homework (15:00 – 16:30)
 
 
-N069 · Before we close, let our four chants settle cleanly. Frame: thirty calendar days, one hundred percent floor, unencumbered HQLA on top, and inflows capped at seventy-five percent of gross outflows.
+N069 · Frame: thirty calendar days, one hundred percent floor, unencumbered HQLA on top, and inflows capped at seventy-five percent of gross outflows.
 > [B | Mind-map B branch 10: LCR Formula, L1/L2A/L2B, FALLCR 16%+MSF 2%, 1 Apr 2026 Run-offs, 75% Cap | —]
 
 N069a · Tiers and run-offs: only excess CRR plus eighteen percent SLR carve-out enter Level one, haircuts run zero, fifteen, fifty, Level two caps at forty and Level two-B at fifteen; April twenty twenty-six moves digital retail to seven point five and twelve point five and cuts non-financial entities to forty percent.
-> 1 N: (cue to write: Gemini line)
+> 1 N: "Tiers and run-offs only excess"
 
 N069b · Governance: spend HQLA in stress but report immediately to RBI's Department of Supervision with a restoration plan, track any foreign currency at five percent of total liabilities, and treat pledged non-callable FDs as callable.
-> 1 N: (cue to write: Gemini line)
+> 1 N: "Governance spend HQLA in stress"
 
 N070 · Next class finishes liquidity and Module B with the one-year Net Stable Funding Ratio, the five Basel monitoring tools, and the Basel Three liquidity returns.
 > [S | Next-class teaser card: NSFR (ASF/RSF), 5 Monitoring Tools & BLR-1 to BLR-7 | —]
@@ -399,5 +403,5 @@ N070 · Next class finishes liquidity and Module B with the one-year Net Stable 
 N071 · One short exercise to carry into next class: write out the April twenty twenty-six run-off table and both Level two HQLA caps from memory.
 > [S | Homework card | —]
 
-N072 · Check the seventy-five percent inflow cap before you divide, every single time. Rest up tonight, and next time we finish Module B.
+N072 · Check the seventy-five percent inflow cap before you divide, every single time. Let the run-off table sink in, and next class Module B reaches its last page.
 > [S | Goodbye card | —]

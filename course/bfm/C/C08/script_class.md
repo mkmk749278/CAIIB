@@ -1,4 +1,5 @@
 # C08 · "Derivatives 1: OTC vs exchange, forwards, futures, and IRFs" · CLASS EDITION (script c4, with cue sheet)
+* Craft: 2026-12-18, live-lecture pass (Gemini, skill caiib-live-lecture-craft v2) checked by Claude; content review `course/bfm/_batches/craft_all/review_C2.md`, all fixes applied. **LOCKED (craft).**
 * Status: **c4 locked (2026-12-13, batch 7)**: strict Gemini listen-and-adjust 8/8 → 9/9 (`gemini_edits_batch7.md`), every edit checked; content review `course/bfm/_batches/review_batch7.md` 0 H / 0 M, ADOPT. Previous version kept as `script_class_c3_1.md`. Earlier: **g3 (2026-12-08): Claude's rewrite on the base of Gemini's g2** (owner, 2026-12-08: "You do all the work; take
   review from Gemini to refine it further only"). From g2 (`gemini_g2/`; content `review_g2.md` ADOPT WITH FIXES 0 H / 3 M;
   agent listener 6.5 / 5.5): M1 (a buyer-loses check instead of a repeat), M2 (every desk term with its plain meaning
@@ -30,8 +31,11 @@ N001 · Three desks, three headaches at South Bank, Chennai. Textile exporter Ka
 N002 · How can all three lock their price in advance, either privately with a bank or on a stock exchange, and when prices move, which side pays and how much?
 > 1 S: recall card "Opening HTM ₹8,000 cr · already sold ₹300 cr" · H: 4 s
 
-N003 · First, last class's HTM room sum: South Bank's HTM book opened at eight thousand crore rupees, and three hundred crore is already sold. Five percent of eight thousand is four hundred crore, so one hundred crore of room remains without RBI approval.
-> 1 S: keys "8000 × 5 % = 400" · 2 N: "Yearly HTM sale cap = 5 % = ₹400 crore"
+N003 · First, last class's practice sum: South Bank's HTM book opened at eight thousand crore rupees, and three hundred crore is already sold. How much more can it sell this year without RBI's approval?
+> 1 S: keys "8000 × 5 % = 400" · 2 N: "Yearly HTM sale cap = 5 % = ₹400 crore" · H: 5 s
+
+N003a · Five percent of eight thousand is four hundred crore, so one hundred crore of room remains.
+> 1 N: "Five percent of eight thousand"
 
 N005 · Selling bonds is one way to handle a rate move. Tonight we meet the other way: lock the price in advance with a derivative.
 > 1 B: underline "derivative"
@@ -56,7 +60,7 @@ N016 · A derivative works the same way: a contract settled on a future date, wh
 N017 · For Kaveri Cottons, the underlying is the dollar-rupee rate. It can also be an interest rate, a bond, a share, a credit rating, or cotton.
 > 1 C: card "Underlyings: interest rates · FX rates · bonds · shares · indices · credit ratings · commodities" [F1, F2]
 
-N018 · Two laws define a derivative: the RBI Act, in section forty-five U, and the Securities Contracts Regulation Act, in section two, sub-clause A C.
+N018 · Two laws define a derivative: the RBI Act, in section forty-five U, and the Securities Contracts Regulation Act, in section two, clause A C.
 > 1 C: card "RBI Act, 1934 s. 45U(a) · SC(R)A, 1956 s. 2(ac)" [F1, F2]
 
 N019 · People come to these markets for one of three reasons. Hedgers, like Kaveri Cottons, come to cut a risk.
@@ -534,7 +538,7 @@ N169c · Question two, three statements. One: a derivative traded between banks 
 N169d · One and two. The last trading day is two working days before the month ends.
 > 1 N: "1 and 2 ✓ · last trading day = 2 working days before month-end" [F10, F22]
 
-N169e · Question three, no options: a treasury holds four crore rupees of ten-year G-secs and sells Interest Rate Futures at one hundred point eight zero. The futures fall to one hundred point three zero. What is the gain on the futures? Pause the video if you want a moment with your calculator.
+N169e · Question three, no options: a treasury holds four crore rupees of ten-year G-secs and sells Interest Rate Futures at one hundred point eight zero. The futures fall to one hundred point three zero. What is the gain on the futures? Try it on the calculator; stop the video if you need longer.
 > 1 N: "₹4 cr G-secs · sell IRF @ 100.80 → 100.30 · gain?" · H: 12 s
 
 N169f · Two lakh rupees. Four crore divided by two lakh is two hundred lots. Fifty paise times two thousand bonds is a thousand rupees a lot, times two hundred.

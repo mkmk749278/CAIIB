@@ -1,4 +1,5 @@
 # B01 · "The family of risks" · CLASS EDITION (script c4, with cue sheet)
+* Craft: 2026-12-18, live-lecture pass (Gemini, skill caiib-live-lecture-craft v2) checked by Claude; content review `course/bfm/_batches/craft_all/review_B1.md`, all fixes applied. **LOCKED (craft).**
 
 - **c4 (2026-12-14)**: file renamed `script_class.md`; sameness pass (template slots rewritten as lesson transitions, no fact changed); K-Y-C spoken with its full form; then the past-question pass with Module B batch 1.
 
@@ -247,7 +248,7 @@ N064 · Settlement risk, and capital. Good. Now, the market door. Basel defines 
 N065 · It covers positions on and off the balance sheet, across four prices: interest rates, exchange rates, equity prices and commodity prices.
 > 1 S: four price tags hang on the door: "interest · FX · equity · commodity" [F16] · 2 B: underline "on and off"
 
-N065c · Watch a favourite statement trap. In Basel's market-risk rules, the charges for interest rate and equity risk apply to the trading book, securities held for short-term trading, while foreign exchange risk and commodity risk are charged across the whole bank, both the hold-to-maturity banking book and the trading book, which we unpack in detail shortly.
+N065c · Watch a favourite statement trap. In Basel's market-risk rules, the charges for interest rate and equity risk apply to the trading book, securities held for short-term trading, while foreign exchange risk and commodity risk are charged across the whole bank, both the banking book and the trading book, which we unpack in detail shortly.
 > 1 C: trap card "Basel 1996: interest rate + equity → trading book · FX + commodity → whole bank" [F49]
 
 N065d · So if an exam statement claims foreign exchange and commodity risk are confined only to the trading book, mark that statement false.
@@ -492,9 +493,6 @@ N118a · And the exam twists this one. If a subsidy shift gets a borrower downgr
 N119 · So the operational door is processes, people, systems and external events. Legal is in. Strategic and reputational stay outside.
 > 1 B: the op-risk card pulses · 2 M: lesson-map node 5 "op risk and the weather" · H: 1 s
 
-N119a · Take a quick breath and stretch your shoulders for a second before we open the banking book versus trading book split.
-> 1 N: (cue to write: Gemini line) · H: 3 s
-
 ## Chapter 6 · Two shelves, and the promises outside
 
 N120 · Now inside the house, on the two shelves. Two quick checks before we step in. Gap risk, in a few words?
@@ -603,7 +601,7 @@ N151a · Now a case in today's exam style, where you work out the in-between num
 > 1 C: case card "HTM ₹400 cr −3 % · AFS ₹300 cr −2 % · HFT ₹200 cr −1.5 % · loans ₹1,000 cr, EL 1.2 %, actual loss ₹27 cr" (illustrative)
 
 N151k · Second, on the same day, its one thousand crore rupee retail loan book has an average expected loss of one point two per cent, while severe regional floods push actual total loan losses to twenty-seven crore rupees.
-> 1 N: (cue to write: Gemini line)
+> 1 N: "Second on the same day"
 
 N151b · Step one: which lot makes up the trading book for capital today, and how many crore rupees of bond valuation loss hit the profit and loss account?
 > 1 S: case card, step 1 highlighted · H: 10 s

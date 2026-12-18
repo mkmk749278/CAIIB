@@ -1,4 +1,5 @@
 # C02b · "Steering the call rate, and linking to the world" · CLASS EDITION (script c4, with cue sheet)
+* Craft: 2026-12-18, live-lecture pass (Gemini, skill caiib-live-lecture-craft v2) checked by Claude; content review `course/bfm/_batches/craft_all/review_C1.md`, all fixes applied. **LOCKED (craft).**
 * Status: **c4 locked (2026-12-13, batch 6)**: strict Gemini listen-and-adjust 7/8 → 9/9 (`gemini_edits_batch6.md`), every edit checked; content review `course/bfm/_batches/review_batch6.md` 0 H / 0 M / 0 L, ADOPT. Previous version kept as `script_class_c3.md`. Earlier: **c3 locked**, 2026-12-06: re-review `review_c2.md` ADOPT WITH FIXES (0 H, 4 M, 5 L), all applied (N063 wording, cues N010 / N066 / N085 / N086, cites, N064a compare line, numericals, practice header); no further round. **c2**, 2026-12-06: review `review_c1.md` ADOPT WITH FIXES (3 H, 4 M, 9 L) applied: rates after the MPC of 4 Dec 2026 (repo 6.00 / SDF 5.75 / MSF 6.25); FPI debt per the Directions of 4 Dec 2026 (Single Access Route, Voluntary Retention Route closed); warm-up answers C02 homework; ADR sum spoken in full; FIMMDA trap. Re-review c2 pending. Earlier: **c1 GEMINI DRAFT, gate PASS (after Gemini cut it from about 3,300 words), full review pending** (owner, 2026-11-24: "save as drafts, check later"). Not locked: do not voice until reviewed.
 - **pq6 (2026-12-14) LOCKED: past-question pass, batch 6** (Gemini audit + edits checked by Claude; `course/bfm/_batches/review_pastq6.md` 1 H / 5 M / 9 L fixed).
 * Plan: course/bfm/C/plans_C.md §C02b (C4.2 RBI liquidity tools and C2.4 domestic vs global markets; v3 additions 1–8).
@@ -215,13 +216,13 @@ N062c · Step one, hit pause if you like: how much did the bank receive in the m
 N062d · Five hundred times zero point four zero gives two hundred crore rupees, at its own bid of six point zero five percent.
 > 1 N: "500 × 40% = ₹200 cr @ 6.05% (own bid)"
 
-N062e · Step two: what is the most it can borrow overnight under MSF by dipping into SLR, and how much of the nine hundred crore rupees remains uncovered? Pause the video if you want a moment with your calculator.
+N062e · Step two: what is the most it can borrow overnight under MSF by dipping into SLR, and how much of the nine hundred crore rupees remains uncovered? Give the keys a go yourself before I go on.
 > 1 N: "Step 2: MSF dip? gap left?" · H: 12 s
 
 N062f · Thirty-six thousand times zero point zero two gives seven hundred twenty crore rupees. Subtract that from nine hundred crore, and one hundred eighty crore stays uncovered. Using the old three-percent dip would wrongly give one thousand eighty crore and hide the gap.
 > 1 N: "36,000 × 2% = ₹720 cr · 900 − 720 = ₹180 cr uncovered (3% ✗ 1,080)"
 
-N062g · Step three: if the bank borrows the full seven hundred twenty crore rupees under MSF for one night, what is the interest in lakh rupees to two decimals? Pause the video if you want a moment with your calculator.
+N062g · Step three: if the bank borrows the full seven hundred twenty crore rupees under MSF for one night, what is the interest in lakh rupees to two decimals? Try it on the calculator; stop the video if you need longer.
 > 1 N: "Step 3: one night's MSF interest, lakh?" · H: 12 s
 
 N062h · Seven hundred twenty crore is seventy-two thousand lakh. Key seventy-two thousand times zero point zero six two five, divided by three hundred sixty-five: twelve point three three lakh rupees. MSF is priced at six point two five percent; using the six percent repo distractor gives eleven point eight four lakh.
@@ -259,13 +260,13 @@ N069 · Old notes still quote a fifteen percent cap for corporate bonds and list
 N070 · Both are gone. On four December twenty twenty-six, the Voluntary Retention Route closed to new money, while existing commitments simply run out their retention period.
 > 1 C: trap card "15 % corporate ✗ · Voluntary Retention Route open ✗ (closed 4 Dec 2026; existing commitments to end of retention) · Single Access Route ✓" [F25]
 
-N072 · Bridge three covers banks and equities. A bank's overseas borrowing cap is one hundred percent of unimpaired Tier One capital, its core loss-absorbing capital free of deductions, or ten million dollars, whichever is higher.
+N072 · Bridge three covers banks and equities. A bank's overseas borrowing cap is one hundred percent of unimpaired Tier One capital, or ten million dollars, whichever is higher.
 > 1 N: "AD Cat-I overseas borrowing: max(100% Tier I, USD 10m)" [F27]
 
 N073 · Borrowing above fifty percent of Tier One requires a Board policy, twelve percent Capital to Risk-weighted Assets Ratio, CRAR, and at least three-year maturity. Export-credit borrowings sit outside this cap.
 > 1 N: ">50% Tier I → 12% CRAR + 3-yr min · export credit excluded" [F27, F28]
 
-N074 · Quick sum. A bank's Tier One capital is four hundred twenty crore rupees at eighty-four rupees per dollar. Since one crore equals ten million, key four hundred twenty times ten, divided by eighty-four. Pause the video if you want a moment with your calculator.
+N074 · Quick sum. A bank's Tier One capital is four hundred twenty crore rupees at eighty-four rupees per dollar. Since one crore equals ten million, key four hundred twenty times ten, divided by eighty-four. Your calculator, your pace; pause whenever you need to.
 > 1 S: calculator pad "Tier I ₹420 cr · ₹84/USD" · H: 10 s
 
 N075 · Fifty million dollars. Fifty million beats ten million, so fifty million dollars is the borrowing ceiling.
@@ -322,7 +323,7 @@ N089 · Three other global rates are unsecured: SONIA for pounds, euro STR for e
 > 1 N: "GBP SONIA · EUR €STR · JPY TONA · CHF SARON (secured)" [F33]
 
 N089a · The fifth is SARON for Swiss francs, which like SOFR is secured by repo.
-> 1 N: (cue to write: Gemini line)
+> 1 N: "The fifth is SARON for"
 
 N090 · In India, FBIL Modified MIFOR replaced MIFOR, combining compounded Adjusted SOFR, dollar overnight rates compounded over the term, with the FBIL Forward Premia curve.
 > 1 N: "Modified MIFOR = Adjusted SOFR + FBIL Forward Premia" [F34]
@@ -334,7 +335,7 @@ N092 · FBIL administers all six Significant Benchmarks. The first three are Ove
 > 1 C: "6 Significant Benchmarks: MIBOR · USD/INR · T-Bill · G-Sec · SDL · MMIFOR" [F36]
 
 N092b · The other three are G-Sec valuation, State Development Loan valuation, and Modified MIFOR.
-> 1 N: (cue to write: Gemini line)
+> 1 N: "The other three are G-Sec"
 
 N092a · Old books name FIMMDA here. Remember: FIMMDA is a market association, while FBIL administers the benchmarks.
 > 1 C: trap card "benchmark administrator: FIMMDA ✗ · FBIL ✓" [F35, F36]

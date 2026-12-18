@@ -1,4 +1,5 @@
 # B03 · "Statistics on a basic calculator" · CLASS EDITION (script c3, with cue sheet)
+* Craft: 2026-12-18, live-lecture pass (Gemini, skill caiib-live-lecture-craft v2) checked by Claude; content review `course/bfm/_batches/craft_all/review_B1.md`, all fixes applied. **LOCKED (craft).**
 
 - **c2 (2026-12-14)**: file renamed `script_class.md`; sameness pass (template slots rewritten as lesson transitions, no fact or number changed). Never reviewed before: the Module B batch-1 content review covers the whole script; then the past-question pass.
 - **c3 (2026-12-14)**: past-question pass pastqB1 (Gemini audit, every edit checked by Claude): probability-weighted mean and variance N045a–i [F19], C-V and scaling exam mentions and traps (N055a–b, N085a–b), variance-vs-S-D trap N032a–b, volatility defined N071a–b, a branch case N092a–l just before the round, seven recent-paper questions N098a–n (twelve in all). Dropped: an unsourced "sensitivity × instability" definition of volatility and a round statement that repeated the N090 check. Case and round sums checked by hand twice (Alpha 20/25/5, Beta 25/49/7, Gamma 12, C-V 0.25/0.28/0.30; 3 % → 9 %; 10 % / 24; 0.8 %; 14 %; 0.33 vs 0.40; 93.2).
@@ -39,7 +40,7 @@ N002 · Branch B's days are one, nine, two, ten and three thousand. Same average
 N003 · If you picked Branch B because it swings wider, you're right, and in ten minutes you'll put an exact number on it using just a basic calculator, which also answers last class's closing question. Mean, variance, standard deviation and volatility have appeared in seven of the last eight exam cycles, including five-mark case studies in December twenty twenty-six.
 > 1 S: exam chips "Statistics · 7 of 8 cycles" · "Dec 2026: 5-mark cases" [fact sheet, exam evidence]
 
-N004 · Keep a pen and your basic twelve-digit calculator nearby. Whenever I ask you to try a step, pause the video and work it yourself, because watching isn't the same as pressing the keys.
+N004 · Keep a pen handy, and your basic twelve-digit calculator, the only kind the exam allows. Whenever I ask you to try a step, pause the video and work it yourself, because watching isn't the same as pressing the keys.
 > 1 S: the pause icon "your turn = pause and press" · 2 N: "watching ≠ doing" · H: 2 s
 
 N005 · First, two quick checks from earlier in Module B. A stress test moves only interest rates, nothing else. Sensitivity or scenario?
@@ -138,7 +139,7 @@ N034 · About one point four one. So Branch A's shortfall typically swings about
 N035 · Now Branch B, and I'll go faster. Mean is five. Deviations: minus four, plus four, minus three, plus five, minus two.
 > 1 S: a second table: values "1 9 2 10 3", deviations "−4 +4 −3 +5 −2"
 
-N036 · Squares: sixteen, sixteen, nine, twenty-five, four. You finish it: add them, divide by five, then press root. Pause the video if you want a moment.
+N036 · Squares: sixteen, sixteen, nine, twenty-five, four. You finish it: add them, divide by five, then press root. Try it on the calculator; stop the video if you need longer.
 > 1 S: square column "16 16 9 25 4"; sum and answer blank · H: 12 s
 
 N037 · The squares add to seventy. Seventy divided by five is fourteen, the variance. Take the square root of fourteen for an SD of about three point seven four.
@@ -313,7 +314,7 @@ N079 · Worked example: daily volatility is one point two per cent over two hund
 N080 · Now backwards: annual volatility is twenty per cent over two hundred and fifty days, and we want the ten-day volatility. I'll start, you finish.
 > 1 S: data card "annual σ 20% · 250 days · find 10-day" · H: 2 s
 
-N081 · Ten days is ten out of two hundred and fifty of the year. Ten divided by two hundred and fifty is zero point zero four. Take the square root, then multiply by twenty; pause if you need a moment.
+N081 · Ten days is ten out of two hundred and fifty of the year. Ten divided by two hundred and fifty is zero point zero four. Take the square root, then multiply by twenty; Give it a few seconds; pause if it helps.
 > 1 S: the calculator "10 ÷ 250 = 0.04" then blank · H: 10 s
 
 N082 · Point zero four, root, point two. Times twenty, four percent. Another way: two hundred and fifty divided by ten is twenty-five, root five, and twenty divided by five is four. Same.
@@ -411,14 +412,14 @@ N098c · Three, which of these is not true: A, deviations from the mean always a
 N098d · C is not true. When the variance is between zero and one, say zero point two five, its root, zero point five, is larger than the variance.
 > 1 S: ✓ Q7 "C" · 2 S: the calculator "0.25 √ = 0.5"
 
-N098e · Four, a typed answer with no options; pause if you want a moment. A treasury bond earns fourteen per cent with probability zero point six and four per cent with probability zero point four. Work out its expected return and its variance.
+N098e · Four, a typed answer with no options; Stay on it a moment; stop me if you need longer. A treasury bond earns fourteen per cent with probability zero point six and four per cent with probability zero point four. Work out its expected return and its variance.
 > 1 S: Q8 table "14% · p 0.6" / "4% · p 0.4" · 2 N: "type both" · H: 15 s
 
 N098f · First, expected return: fourteen times zero point six is eight point four, and four times zero point four is one point six, giving ten per cent.
 > 1 S: the calculator "14 × 0.6 = 8.4 · 4 × 0.4 = 1.6 · 8.4 + 1.6 = 10" · 2 S: "16 × 0.6 = 9.6 · 36 × 0.4 = 14.4 · 9.6 + 14.4 = 24" · 3 S: ✓ Q8 "10% · 24"
 
 N098o · Next, variance: deviations from ten are plus four and minus six, so the squares are sixteen and thirty-six. Sixteen times zero point six is nine point six, plus thirty-six times zero point four is fourteen point four, giving twenty-four.
-> 1 N: (cue to write: Gemini line)
+> 1 N: "Next variance deviations from ten"
 
 N098g · Five, typed. A bond's yearly volatility is twelve per cent, and the question sets the year at two hundred and twenty-five trading days. Work out its daily volatility.
 > 1 S: Q9 "annual σ 12% · 225 days → 1-day" · H: 8 s
@@ -438,7 +439,7 @@ N098k · Seven, two funds. Fund M averages twelve per cent with an SD of three; 
 N098l · Fund M. Same mean, so compare the SDs: three against the square root of sixteen, which is four. No CV needed.
 > 1 S: the calculator "16 √ = 4 · 3 < 4" · 2 S: ✓ Q11 "Fund M"
 
-N098m · Eight, a desk case. A trading desk's daily profit and loss averages zero, with a daily SD of forty lakh rupees. At ninety-nine per cent, one tail, using two point three three SDs, what is the maximum one-day loss?
+N098m · Eight, a desk case. A trading desk's daily profit and loss averages zero, with a daily SD of forty lakh rupees. At ninety-nine per cent, one tail, using two point three three SDs, what is the one-day loss line, the loss the desk crosses on only about one day in a hundred?
 > 1 S: Q12 "mean 0 · S-D ₹40 lakh · 99% one tail · 2.33" · H: 8 s
 
 N098n · Ninety-three point two lakh rupees, two point three three times forty. Six or more right out of eight, and your calculator hand is set; fewer, and redo the sums in that chapter.

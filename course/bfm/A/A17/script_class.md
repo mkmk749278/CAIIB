@@ -1,4 +1,5 @@
 # A17 · "NRE, NRO, FCNR(B), SNRR: one table you will never forget" · CLASS EDITION (script c3, with cue sheet)
+* Craft: 2026-12-18, live-lecture pass (Gemini, skill caiib-live-lecture-craft v2) checked by Claude; content review `course/bfm/_batches/craft_all/review_A2.md`, all fixes applied. **LOCKED (craft).**
 * Status: **c3 locked (2026-12-12, batch 4)**: strict Gemini listen-and-adjust 7/8 → 9/9 (`gemini_edits_batch4.md`), every edit checked; content review `course/bfm/_batches/review_batch4.md` 0 H / 0 M / 1 L (S-N-R-R left for N031, where it is spelled out). Previous version kept as `script_class_c2.md`. Earlier: **c2 locked**, 2026-11-24: Gemini draft c1 (Gemini 4 Neon with the `caiib-bfm-lesson` skill and Deep Research), cross-model review by Claude (`review_c1.md`: every key row checked in the RBI text, 6 fixes applied). c1, 2026-11-24.
 - **pq4 (2026-12-14) LOCKED: past-question pass, batch 4** (Gemini audit + edits checked by Claude; `course/bfm/_batches/review_pastq4.md` 0 H / 5 M / 13 L fixed).
 * Plan: course/bfm/A/plans_A.md §A17 (all 9 v3 depth additions covered: RFC/RFC(D), POA limits, Forms 145/146 [formerly 15CA/15CB], FCNR(B) interest conventions, SNRR 2025–2026 rules, PIO/OCI, OCBs, NDI Rules Sch. III/IV investments, Ch. IX immovable property). Course order: A16b → A17 → A18.
@@ -253,7 +254,7 @@ N063a · The one-to-five-year band, and no interest below one year, came up in D
 N064 · Worked sum. Meera deposits twenty thousand dollars in FCNR B for one year, three-sixty-five days, at five percent.
 > 1 S: sum card "USD 20,000 · 365 days · 5.00% p.a. (illustrative)" [F31]
 
-N065 · First one-eighty days: five percent is times zero point zero five, so press twenty thousand times zero point zero five times one-eighty divided by three-sixty, equals five hundred. New principal: twenty thousand five hundred.
+N065 · First one-eighty days. On the calculator: twenty thousand, times zero point zero five, times one-eighty, divided by three-sixty: five hundred. New principal: twenty thousand five hundred.
 > 1 N: "20000 × 5 % × 180 ÷ 360 = USD 500.00 → P = 20,500" [F31]
 
 N066 · Next one-eighty days at five percent: twenty thousand five hundred times zero point zero five times one-eighty divided by three-sixty equals five hundred twelve point five zero.
@@ -319,7 +320,7 @@ N084 · While RNOR, FCNR B and RFC interest stay tax-free. NRE exemption stops o
 N085 · Facility headlines. Shares on repatriation basis: since June twenty twenty-six, each NRI holds under ten percent; all together, at most twenty-four.
 > 1 N: "NDI Sch. III (12 Jun 2026): < 10 % each · ≤ 24 % all together" [F29]
 
-N086 · Old books say five and ten percent. Non-repatriation investment counts as domestic, but not in Nidhis, or mutual-benefit societies, agriculture, real estate business, or farm houses.
+N086 · Old books say five and ten percent. Non-repatriation investment counts as domestic, but not in Nidhi companies, the mutual-benefit kind, nor in agriculture, real estate business, or farm houses.
 > 1 N: "NDI Sch. IV: non-repat = deemed domestic (barred sectors apply)" [F29]
 
 N087 · Property: NRIs and OCIs may buy residential or commercial property via banking channels or NRI accounts, never traveller's cheques or notes.
@@ -352,7 +353,7 @@ N093a · Now a branch case in today's style, where you work out each figure your
 N093b · Mr Suresh, an Indian citizen, has worked in London for eight years. Next month he returns home for good. He walks into South Bank's Pune branch.
 > 1 B: write "Mr Suresh · London 8 years · returns next month"
 
-N093c · First, his NRO fixed deposit matures today with two lakh fifty thousand rupees of interest. No surcharge, no treaty certificate. Total TDS, and the net interest credited? Pause the video if you want a moment with your calculator.
+N093c · First, his NRO fixed deposit matures today with two lakh fifty thousand rupees of interest. No surcharge, no treaty certificate. Total TDS, and the net interest credited? Stop the video here if you'd like to press the keys yourself.
 > 1 N: "Step 1: NRO FD interest ₹2,50,000 · TDS?" · H: 10 s
 
 N093d · Thirty per cent: seventy-five thousand. Four per cent cess on that: three thousand. Total TDS seventy-eight thousand rupees, thirty-one point two per cent. Net credited: one lakh seventy-two thousand.

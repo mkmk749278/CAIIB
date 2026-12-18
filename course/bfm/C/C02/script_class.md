@@ -1,4 +1,5 @@
 # C02 · "The money-market ladder" · CLASS EDITION (script c4, with cue sheet)
+* Craft: 2026-12-18, live-lecture pass (Gemini, skill caiib-live-lecture-craft v2) checked by Claude; content review `course/bfm/_batches/craft_all/review_C1.md`, all fixes applied. **LOCKED (craft).**
 * Status: **c4 locked (2026-12-13, batch 6)**: strict Gemini listen-and-adjust 7/8 → 9/9 (`gemini_edits_batch6.md`), every edit checked; content review `course/bfm/_batches/review_batch6.md` 0 H / 1 M, fixed (N049 participants vs excluded). Previous version kept as `script_class_c3.md`. Earlier: **c3 locked**, 2026-12-06: re-review `review_c2.md` ADOPT WITH FIXES (0 H, 2 M, 3 L), all applied (warm-up answers the C01b homework; numericals date; map; headers); no further round. **c2**, 2026-12-06: review `review_c1.md` ADOPT WITH FIXES (2 H, 6 M, 9 L) applied: Chapter 1 rewritten to the RBI (Call, Notice and Term Money Markets) Directions, 2026 (30 Nov 2026); bill rediscounting re-based on Credit Facilities Directions para 154; re-review c2 pending. Earlier: **c1 GEMINI DRAFT, gate PASS (after Gemini cut it from about 3,300 words), full review pending** (owner, 2026-11-24: "save as drafts, check later"). Not locked: do not voice until reviewed.
 - **pq6 (2026-12-14) LOCKED: past-question pass, batch 6** (Gemini audit + edits checked by Claude; `course/bfm/_batches/review_pastq6.md` 1 H / 5 M / 9 L fixed).
 * Plan: course/bfm/C/plans_C.md §C02 (v4 split: C02 = C2.2 money-market instruments; C02b = C4.2 LAF corridor & C2.4 domestic vs global; C03 = T-Bill/CMB auctions & yield sums; v3 additions: CP/CD fine print, call-money prudential limits, repo fine print, OMO line, bill rediscounting).
@@ -129,13 +130,13 @@ N035 · Notice Money, which runs two to fourteen days.
 > 1 N: "Notice Money ✓" · 2 C: pause Q2 "SFB Call limit?" · H: 3 s
 
 N035a · Second, who sets a Small Finance Bank's Call borrowing limit today?
-> 1 N: (cue to write: Gemini line) · H: 4 s
+> 1 N: "Second who sets a Small" · H: 4 s
 
 N036 · Its own Board, within RBI's inter-bank liability norms.
 > 1 N: "Board within IBL ✓" · 2 C: pause Q3 "company borrows in Term?" · H: 3 s
 
 N036a · Third, under the November twenty twenty-six rules, can a corporate company borrow in Term Money?
-> 1 N: (cue to write: Gemini line) · H: 4 s
+> 1 N: "Third under the November twenty" · H: 4 s
 
 N037 · No. A company may only lend there.
 > 1 N: "No: lend only ✓" [F4]
@@ -144,7 +145,7 @@ N038 · Keep that unsecured rung crisp: Call is overnight, Notice two to fourtee
 > 1 S: chapter summary card fills; previous notes dim [F1–F3, F12]
 
 N038a · Commercial and Small Finance Banks set Board caps, RRBs and Payments Banks keep one hundred and one hundred and twenty-five percent, and companies may only lend in Term.
-> 1 N: (cue to write: Gemini line)
+> 1 N: "Commercial and Small Finance Banks"
 
 ## Chapter 2 · Market Repo and TREPS
 
@@ -215,15 +216,15 @@ N058 · No, related-entity securities are strictly barred.
 > 1 N: "Barred ✓" · 2 C: pause Q2 "Repo Leg 1 settlement?" · H: 3 s
 
 N058a · Second, what is the first-leg settlement cycle for a market repo?
-> 1 N: (cue to write: Gemini line) · H: 4 s
+> 1 N: "Second what is the first-leg" · H: 4 s
 
 N059 · T plus zero or T plus one, settled on Delivery versus Payment.
 > 1 N: "T+0 or T+1, DvP ✓" · 2 C: pause Q3 "TREPS replaced?" · H: 3 s
 
 N059a · Third, which older instrument did TREPS replace in twenty eighteen?
-> 1 N: (cue to write: Gemini line) · H: 4 s
+> 1 N: "Third which older instrument did" · H: 4 s
 
-N060 · CBLO. Lock that secured rung in: market repo runs one day to one year on Delivery versus Payment, never against related-entity securities, Municipal bonds carry a two percent haircut, and TREPS replaced CBLO.
+N060 · CBLO. Lock that secured rung in: market repo runs one day to one year on Delivery versus Payment, never against related-entity securities, Municipal bonds carry a minimum two percent haircut, and TREPS replaced CBLO.
 > 1 N: "CBLO ✓" · 2 S: chapter summary card fills; previous notes dim [F21, F23, F28]
 
 ## Chapter 3 · Commercial Paper and Certificate of Deposit
@@ -250,7 +251,7 @@ N067 · Eligible CP issuers include companies, NBFCs, Infrastructure and Real Es
 > 1 C: issuer card "Companies, NBFCs, InvITs, REITs, AIFIs; Co-ops/LLPs ≥ ₹100 cr NW" [F30]
 
 N067a · Co-operative societies and Limited Liability Partnerships, or LLPs, may also issue CP provided they have at least one hundred crore rupees of net worth.
-> 1 N: (cue to write: Gemini line)
+> 1 N: "Co-operative societies and Limited Liability"
 
 N068 · General trusts are not eligible, and every fund-based credit facility the issuer holds from banks, AIFIs, and NBFCs must be classified as Standard.
 > 1 N: "Facilities (banks/AIFIs/NBFCs) = Standard" [F30]
@@ -283,12 +284,12 @@ N076 · Call or put options, underwriting, and co-acceptance are barred, and rel
 > 1 N: "No options · no related-party buyers · 6-mo default ban" [F35, F36]
 
 N076a · If an issuer defaults on a CP, it cannot issue a fresh CP until full repayment or six months from default, whichever comes earlier.
-> 1 N: (cue to write: Gemini line)
+> 1 N: "If an issuer defaults on"
 
 N078 · Keep this investor cap clear: total primary CP subscription by all individuals and HUFs combined cannot exceed twenty-five percent of the issue size.
 > 1 B: box "Individuals + HUFs ≤ 25% of primary CP" [F36]
 
-N079 · Your turn on the numbers. Godavari Textiles issues forty crore rupees of Commercial Paper. What is the maximum allocation to individuals and HUFs, and how many five-lakh lots is that? Pause the video if you want a moment with your calculator.
+N079 · Your turn on the numbers. Godavari Textiles issues forty crore rupees of Commercial Paper. What is the maximum allocation to individuals and HUFs, and how many five-lakh lots is that? Stop the video here if you'd like to press the keys yourself.
 > 1 S: data "CP ₹40 cr · 25% cap · lot ₹5 lakh" [F31, F36] · H: 12 s
 
 N080 · Ten crore rupees, or two hundred lots. Twenty-five percent of forty crore is ten crore, which equals one thousand lakh; divide one thousand lakh by five lakh to get two hundred lots.
@@ -309,7 +310,7 @@ N082 · Bank CDs run seven days to one year, while All-India Financial Instituti
 N083 · Minimum denomination is five lakh rupees, not one lakh. CDs are demat only, issued at a discount or on a fixed or floating rate, and bank CDs attract CRR and SLR.
 > 1 N: "CD: min ₹5 lakh · demat · CRR/SLR applies" [F38, F39]
 
-N084 · Banks cannot grant loans against CDs unless RBI specifically permits. There is no early encashment on demand; the only early exit is an issuer buyback.
+N084 · Banks cannot grant loans against CDs unless RBI specifically permits. There is no early encashment on demand; the only early exit is a buyback by the issuing bank.
 > 1 N: "No loans against CD · no premature withdrawal" [F39, F40]
 
 N085 · Watch tonight's sharpest split on CD buyback. Many older notes claim issuers can never buy back CDs before maturity.
@@ -328,13 +329,13 @@ N088 · No, every fund-based facility from banks, AIFIs, and NBFCs must be Stand
 > 1 N: "No — must be Standard ✓" · 2 C: pause Q2 "CP buyback lock-in?" · H: 3 s
 
 N088a · Second, what is the CP buyback lock-in period today?
-> 1 N: (cue to write: Gemini line) · H: 3 s
+> 1 N: "Second what is the CP" · H: 3 s
 
 N089 · Seven days from issue.
 > 1 N: "7 days ✓" · 2 C: pause Q3 "SFB buyback CD after 10d?" · H: 3 s
 
 N089a · Third, can a Small Finance Bank buy back its own CD after ten days?
-> 1 N: (cue to write: Gemini line) · H: 4 s
+> 1 N: "Third can a Small Finance" · H: 4 s
 
 N090 · Yes, issuing banks may buy back CDs after seven days at market price offered to all investors; only AIFIs are barred.
 > 1 N: "Yes — banks allowed ≥ 7d ✓" [F40]
@@ -342,8 +343,8 @@ N090 · Yes, issuing banks may buy back CDs after seven days at market price off
 N091 · Hold the paper rung clearly: CP is corporate discount paper rated at least A-three with a bank IPA and twenty-five percent individual cap.
 > 1 S: chapter summary card fills; previous notes dim [F32, F33, F37, F39]
 
-N091a · CD is bank or AIFI paper with no loans against it; both start at five lakh, and banks may buy back after seven days while AIFIs never can.
-> 1 N: (cue to write: Gemini line)
+N091a · CD is bank or AIFI paper with no loans against it, and banks may buy back after seven days while AIFIs never can.
+> 1 N: "CD is bank or AIFI"
 
 ## Chapter 4 · Bill Rediscounting and OMOs
 
@@ -375,13 +376,13 @@ N100 · Genuine usance trade bills held by other banks.
 > 1 N: "usance bills held by other banks ✓" · 2 C: pause Q2 "Accommodation or services bill?" · H: 3 s
 
 N100a · Second, can a bank rediscount an accommodation bill or a services-sector bill?
-> 1 N: (cue to write: Gemini line) · H: 4 s
+> 1 N: "Second can a bank rediscount" · H: 4 s
 
 N101 · No, both are strictly barred.
 > 1 N: "Both barred ✓" · 2 C: pause Q3 "OMO absorb = buy or sell?" · H: 3 s
 
 N101a · Third, to absorb durable liquidity through an OMO, does RBI buy or sell government securities?
-> 1 N: (cue to write: Gemini line) · H: 4 s
+> 1 N: "Third to absorb durable liquidity" · H: 4 s
 
 N102 · It sells outright. Keep that top shelf clean: rediscounting takes only genuine usance trade bills held by other banks, never accommodation or services bills and never as repo collateral, while RBI buys bonds in OMO to inject liquidity and sells to absorb it.
 > 1 N: "Sells ✓" · 2 S: chapter summary card fills [F41, F42, F45]
@@ -390,7 +391,7 @@ N102a · Now let us work one full Friday afternoon case at Deccan Bank's treasur
 > 1 C: "Case · Deccan Bank · repo ₹160 cr CP · 14 days · 6.50% · haircut 1.5% · call ₹180 cr @ 5.85% · 60-day CP @ ₹98.80"
 
 N102u · Deal two is one hundred and eighty crore rupees borrowed overnight in Call Money at five point eight five percent. Deal three is buying a sixty-day CP at ninety-eight rupees eighty paise.
-> 1 N: (cue to write: Gemini line)
+> 1 N: "Deal two is one hundred"
 
 N102b · Step one: after the one point five percent haircut, how much cash does Deccan Bank receive on the first leg of the repo?
 > 1 N: "Step 1: leg-1 cash?" · H: 8 s
@@ -398,19 +399,19 @@ N102b · Step one: after the one point five percent haircut, how much cash does 
 N102c · One hundred and fifty-seven point six crore rupees. Key one hundred and sixty times zero point zero one five to get a two point four crore haircut, and subtract to reach one hundred and fifty-seven point six. Cross-check with one hundred and sixty times zero point nine eight five.
 > 1 N: "160 × 1.5% = 2.4 · 160 − 2.4 = ₹157.6 cr"
 
-N102d · Step two: compute the fourteen-day repo interest on that cash, and the second-leg repurchase price. Hit pause if you need a moment.
+N102d · Step two: compute the fourteen-day repo interest on that cash, and the second-leg repurchase price. Hit Stay on it a moment; stop me if you need longer.
 > 1 N: "Step 2: repo interest? leg-2 price?" · H: 15 s
 
 N102e · Key one hundred and fifty-seven point six, times zero point zero six five, times fourteen, divided by three hundred and sixty-five: that is thirty-nine lakh twenty-nine thousand rupees, or zero point three nine two nine crore. Adding it back gives a second-leg repurchase price of one hundred and fifty-seven point nine nine two nine crore, or one hundred and fifty-seven crore ninety-nine lakh twenty-nine thousand rupees.
 > 1 N: "157.6 × 6.5% × 14 ÷ 365 = 0.3929 cr · leg 2 ₹157.9929 cr"
 
-N102f · Step three: calculate one day's interest on the one hundred and eighty crore call borrowing, and state when it is repaid. Pause the video if you want a moment with your calculator.
+N102f · Step three: calculate one day's interest on the one hundred and eighty crore call borrowing, and state when it is repaid. Take the time you need on the calculator, and pause me if it helps.
 > 1 N: "Step 3: one day's call interest? repaid when?" · H: 12 s
 
 N102g · Key one hundred and eighty, times zero point zero five eight five, divided by three hundred and sixty-five: that comes to two lakh eighty-eight thousand four hundred and ninety-three rupees. It is repaid on the next working day, so if Saturday is a holiday it settles on Monday and interest runs for three days.
 > 1 N: "180 × 5.85% ÷ 365 = ₹2,88,493 · next working day"
 
-N102h · Step four: find the annualised yield on the sixty-day CP bought at ninety-eight rupees eighty paise. Pause the video if you want a moment with your calculator.
+N102h · Step four: find the annualised yield on the sixty-day CP bought at ninety-eight rupees eighty paise. Work it on your own first; the pause button is yours.
 > 1 N: "Step 4: CP yield?" · H: 12 s
 
 N102i · Discount is one hundred minus ninety-eight point eight zero, which is one point two zero. Divide one point two zero by ninety-eight point eight zero, times three hundred and sixty-five, divided by sixty, times one hundred, giving seven point three eight eight seven, or seven point three nine percent. Always divide by the issue price paid, never by one hundred.
@@ -458,10 +459,10 @@ N108 · Market repo runs up to a year on Delivery versus Payment and bars relate
 > 1 M: rungs 5–6 fill in bright ink [F31, F38, F41]
 
 N108a · CP and CD both start at five lakh rupees, and banks may buy back CDs after seven days while AIFIs never can.
-> 1 N: (cue to write: Gemini line)
+> 1 N: "CP and CD both start"
 
 N108b · And bill rediscounting accepts only genuine usance trade bills held by other banks, while OMO buys to inject liquidity and sells to absorb it.
-> 1 N: (cue to write: Gemini line)
+> 1 N: "And bill rediscounting accepts only"
 
 N109 · You can now place every money-market instrument on its exact rung. Next session adds RBI's policy corridor, followed by Treasury Bill pricing.
 > 1 C: "You can now" card (C2.2 done; corridor next class; T-Bills after)

@@ -1,4 +1,5 @@
 # C01 · "Integrated treasury: what it is, why it pays, and the world it trades in" · CLASS EDITION (script c4, with cue sheet)
+* Craft: 2026-12-18, live-lecture pass (Gemini, skill caiib-live-lecture-craft v2) checked by Claude; content review `course/bfm/_batches/craft_all/review_C1.md`, all fixes applied. **LOCKED (craft).**
 * Status: **c4 locked (2026-12-13, batch 6)**: strict Gemini listen-and-adjust 7/7 → 9/9 (`gemini_edits_batch6.md`), every edit checked; content review `course/bfm/_batches/review_batch6.md` 0 H / 0 M / 1 L (no change: N052 rounding keeps N053's profit). Previous version kept as `script_class_c3.md`. Earlier: **c3 locked**, 2026-12-06: re-review `review_c2.md` ADOPT WITH FIXES (0 H, 1 M, 5 L), all applied (fact-sheet summary, F33, cues, header; "overseas gold borrowing" dropped from the N080a card, not confirmed in 5(a)); no further round. **c2**, 2026-12-06: independent review `review_c1.md` ADOPT WITH FIXES (2 H, 4 M, 9 L); every High and Medium fixed and Lows 7–15 applied (CRR daily minimum back to 90 % from 1 Dec 2026; overseas borrowing "whichever is higher" + trap "50 % ✗"; trims). Re-review c2 pending before lock. c1 Gemini draft, 2026-11-24.
 - **pq6 (2026-12-14) LOCKED: past-question pass, batch 6** (Gemini audit + edits checked by Claude; `course/bfm/_batches/review_pastq6.md` 1 H / 5 M / 9 L fixed).
 * Plan: course/bfm/C/plans_C.md §C01 (v4 split: C01 = C1.1, C1.2, C1.3, C2.1 market features & FC surplus, C2.4 overseas borrowing ceiling, plus A1.4 integrated treasury scope; C1.4 & rest of A1.4 in C01b; all 16 v3 depth additions covered). Course order v4: Module B → C01 → C01b → C02.
@@ -55,7 +56,7 @@ N012a · Exam books group treasury products into four markets. Three are familia
 > 1 C: "Four markets: Forex · Money · Securities (SLR / non-SLR) · Global (ADR · GDR · ECB · trade credit)"
 
 N012c · The fourth is the global market: American and Global Depository Receipts, known as ADR and GDR, plus External Commercial Borrowings or ECB, and overseas trade credit.
-> 1 N: (cue to write: Gemini line)
+> 1 N: "The fourth is the global"
 
 N012b · Inside the forex market, keep the four settlement value dates sharp: cash settles the same day, tom settles the next working day, spot settles on the second working day, and forward settles anywhere beyond spot.
 > 1 C: "Value dates: Cash T+0 · Tom T+1 · Spot T+2 · Forward > spot"
@@ -106,13 +107,13 @@ N023 · Why must treasury clear a foreign-currency loan before the branch signs 
 > 1 C: "FC loan check: availability + cost of FC funds" [F5] · H: 4 s
 
 N023a · Because treasury has to verify both the availability and the cost of foreign-currency funds before the bank commits to the borrower.
-> 1 N: (cue to write: Gemini line)
+> 1 N: "Because treasury has to verify"
 
-N024 · Function four is investment and trading across RBI's three portfolio buckets: Held to Maturity or HTM for long-term bonds, and Available for Sale or AFS for flexible holdings.
+N024 · Function four is investment and trading across RBI's three portfolio buckets: Held to Maturity or HTM, for bonds the bank holds to collect their contractual cash flows, and Available for Sale or AFS, for bonds held to collect cash flows and also to sell.
 > 1 N: "4. Investments (HTM / AFS / FVTPL-HFT) & FX trading" [F6]
 
 N024a · The third bucket is Fair Value Through Profit and Loss, or FVTPL, which includes the daily-valued Held for Trading, or HFT, book.
-> 1 N: (cue to write: Gemini line)
+> 1 N: "The third bucket is Fair"
 
 N025 · Function five is risk management: hedging the bank's own balance-sheet interest-rate and currency risks using permitted derivatives.
 > 1 N: "5. Balance-sheet risk management (IRS, swaps, FRAs)" [F7]
@@ -133,7 +134,7 @@ N028 · And the three books: the ALM book for reserves and liquid assets, the me
 > 1 N: "Books: ALM (reserves/HQLA) · Merchant (clients) · Trading (HFT/FX)" · M: add nodes "Integration" & "Functions" [F9]
 
 N028a · Say that split back quietly: three roles are liquidity, trading, and risk; three books are ALM for reserves, merchant for clients, and trading for the bank's own bets; and branch admin jobs like cash-in-transit insurance stay outside the treasury door.
-> 1 N: (cue to write: Gemini line)
+> 1 N: "Say that split back quietly"
 
 N029 · Test that split right away. First, which book holds a corporate exporter's forward hedge?
 > 1 C: Pause Check Q1 "Exporter's forward hedge → which book?" · H: 4 s
@@ -232,13 +233,13 @@ N058 · Check your rupee leg first. At spot eighty-five, five lakh dollars give 
 > 1 N: "₹4,42,00,000 − ₹4,40,75,000 = ₹1,25,000 (USD 1,453.49) ✓" [F17, F18]
 
 N058l · Now check your dollar repayment: halve five percent to two point five percent, giving five lakh twelve thousand five hundred dollars, which at forward eighty-six costs four crore forty lakh seventy-five thousand rupees. Subtracting leaves a net profit of one lakh twenty-five thousand rupees.
-> 1 N: (cue to write: Gemini line)
+> 1 N: "Now check your dollar repayment"
 
 N058a · On short tenors like seven or fourteen days, we turn the small rupee forward premium into an annualised percentage on a three hundred and sixty-five day year, so we can compare it directly against domestic deposit rates.
 > 1 C: "Annualised gain = (F − S) ÷ S × 365 ÷ days × 100 + foreign rate − rupee rate"
 
 N058m · The formula is forward minus spot, divided by spot, times three hundred and sixty-five over the number of days, times one hundred; then add the foreign deposit rate and subtract the domestic rupee rate.
-> 1 N: (cue to write: Gemini line)
+> 1 N: "The formula is forward minus"
 
 N058b · Watch two traps here. Using a three hundred and sixty day year shifts the answer by several basis points. And since June twenty twenty-three, some numericals have no options at all: you type the figure directly, so your rounding to two decimal places must be exact.
 > 1 T: "360-day year ✗ · typed answers since Jun 2023: round to 2 decimals"
@@ -247,7 +248,7 @@ N058c · Let us work one the way the July twenty twenty-four paper framed it as 
 > 1 C: "Case · Kaveri Commercial Bank · ₹10 cr · 14 days · INR 6.00% · USD 4.20% · Spot 83.48/83.50 · 14d fwd 83.62/83.65"
 
 N058n · Here are the two-way interbank quotes on the screen: spot is eighty-three point four eight, eighty-three point five zero; and fourteen-day forward is eighty-three point six two, eighty-three point six five.
-> 1 N: (cue to write: Gemini line)
+> 1 N: "Here are the two-way interbank"
 
 N058d · Step one: when Kaveri Bank buys dollars spot in the interbank market, which side does it pay, which side does it receive when selling forward, and what is the forward premium in rupees?
 > 1 N: "Step 1: buy spot at? sell forward at? premium?" · H: 6 s
@@ -255,7 +256,7 @@ N058d · Step one: when Kaveri Bank buys dollars spot in the interbank market, w
 N058e · Remember how the quoting bank works: it buys low and sells high, so when we initiate the deal, we pay the higher offer and receive the lower bid. Buying dollars spot, Kaveri Bank pays eighty-three point five zero; selling forward, it receives eighty-three point six two, giving a forward premium of zero point one two rupees.
 > 1 N: "Buy spot 83.50 · sell fwd 83.62 · premium ₹0.12"
 
-N058f · Step two: turn that zero point one two rupee premium into an annualised percentage on a three hundred and sixty-five day year, rounded to two decimal places. Pause if you need a moment.
+N058f · Step two: turn that zero point one two rupee premium into an annualised percentage on a three hundred and sixty-five day year, rounded to two decimal places. Stop the video if you want a few more seconds.
 > 1 N: "Step 2: premium % p.a.?" · H: 12 s
 
 N058g · Key zero point one two, divide by eighty-three point five zero, times three hundred and sixty-five, divide by fourteen, times one hundred, equals three point seven four six eight. That rounds to three point seven five percent a year.
@@ -276,10 +277,10 @@ N058k · The trading book, because it is the bank's own deal rather than a custo
 N059 · Keep the contrast clean: arbitrage locks matched legs with near-zero market risk, whereas speculation takes an unhedged open position carrying full market risk.
 > 1 S: 4-way sorting card "Arbitrage · Merchant · Trading · Speculation" · B: underline "near-zero market risk" [F19]
 
-N059a · Tie the whole profit chapter together in one breath: match the rate to the tenor first, count three hundred and sixty-five days on short swaps, lock both legs for arbitrage, and remember equity short-selling and trading subsidiary stakes are both barred.
-> 1 N: (cue to write: Gemini line)
+N059a · Tie the whole profit chapter together in one breath: match the rate to the tenor first, count three hundred and sixty-five days on short deals, and lock both legs for arbitrage.
+> 1 N: "Tie the whole profit chapter"
 
-N060 · Merchant business earns a client spread, trading takes short-term managed positions, and RBI caps a bank's Net Overnight Open Position Limit, or N O O P L, in forex at twenty-five percent of total capital.
+N060 · Merchant business earns a client spread, trading takes short-term managed positions, and RBI caps a bank's net overnight open position limit in forex at twenty-five percent of total capital.
 > 1 N: "NOOPL ≤ 25% total capital · AGL ≤ 6× capital" · M: add node "Profit centre" [F19, F20]
 
 N061 · Check the motive. First, a dealer buys dollars overnight hoping the rupee weakens tomorrow. Arbitrage or speculation?
@@ -334,7 +335,7 @@ N073 · Sort the capital-account routes in two clean groups. First, Foreign Dire
 > 1 N: "Capital routes: FDI · FPI · ECB · ADR/GDR/FCCB · M&A" [F24]
 
 N073a · Second, depository receipts like ADR and GDR, Foreign Currency Convertible Bonds or FCCB, and cross-border mergers are all capital-account routes as well.
-> 1 N: (cue to write: Gemini line)
+> 1 N: "Second depository receipts like ADR"
 
 N074 · Now test the trap: Kaveri Bank's Bengaluru client remits four lakh dollars abroad for royalty and technical collaboration fees. Capital account or current account?
 > 1 C: trap card "Royalty & technical fees → Capital or Current?" · H: 4 s
@@ -351,7 +352,7 @@ N077 · Second, new market infrastructure arrived: the Clearing Corporation of I
 N079 · Third, the product basket widened: rupee interest-rate derivatives, interest-rate futures, credit default swaps, contracts that insure against a borrower's default, and total return swaps, which pass on both interest and price moves on corporate bonds.
 > 1 N: "Impact 3: Rupee IRDs · IRFs · CDS · TRS (2025–26 MDs)" [F29]
 
-N080 · Now note one key global borrowing limit: a bank's overseas foreign-currency borrowing is capped at one hundred percent of unimpaired Tier one capital, meaning core equity capital free of regulatory deductions, or ten million US dollars, whichever is higher.
+N080 · Now note one key global borrowing limit: a bank's overseas foreign-currency borrowing is capped at one hundred percent of its unimpaired Tier one capital, or ten million US dollars, whichever is higher.
 > 1 B: box "Overseas FC Borrowing ≤ max(100% Tier I, USD 10m)" [F30]
 
 N080a · Older textbooks still print fifty percent of Tier one as the ceiling. Today fifty percent is not the cap; it is the line where extra conditions begin.
@@ -361,7 +362,7 @@ N081 · Above fifty percent of Tier one capital, a bank needs a Board-approved p
 > 1 N: ">50% Tier I: Board policy + 12% CRAR + 3-yr min · Export credit excluded" · M: add node "Globalisation" [F31, F32]
 
 N081a · Carry this across into your exam sheet: minimum intervention is not deregulation, royalties sit on the current account, overseas borrowing caps at one hundred percent of Tier one or ten million dollars, and extra rules begin past fifty percent.
-> 1 N: (cue to write: Gemini line)
+> 1 N: "Carry this across into your"
 
 N082 · Two quick checks on cross-border flows. First, does an Indian company raising an ECB or completing a cross-border merger sit on the capital account or the current account?
 > 1 C: Pause Check Q1 "Technical collaboration fees → ?" · H: 4 s
@@ -472,16 +473,16 @@ N105 · Integration, functions, profit centre, globalisation, and the forex mark
 > 1 M: reveal full 5-branch map · 2 C: "Scope: C1.1–C1.3, C2.1 features/surplus, C2.4 ceiling"
 
 N105a · Four short lines to carry out of the room. Three roles and three books run treasury, with branch admin like cash-in-transit insurance outside the door.
-> 1 N: (cue to write: Gemini line)
+> 1 N: "Four short lines to carry"
 
-N105b · Match the rate to the tenor, count three hundred and sixty-five days on short swaps, and remember equity short sales and trading subsidiary stakes are barred.
-> 1 N: (cue to write: Gemini line)
+N105b · Match the rate to the tenor, count three hundred and sixty-five days on short deals, and remember equity short sales and trading subsidiary stakes are barred.
+> 1 N: "Match the rate to the"
 
 N105c · Globalisation means minimum intervention rather than deregulation, with fifty percent of Tier one triggering extra overseas borrowing rules.
-> 1 N: (cue to write: Gemini line)
+> 1 N: "Globalisation means minimum intervention rather"
 
 N105d · And an idle Nostro earns almost nothing until swept into overnight placements or sub-one-year paper rated double A minus or double A three.
-> 1 N: (cue to write: Gemini line)
+> 1 N: "And an idle Nostro earns"
 
 N106 · Before our next session, try one short sum on paper: borrow two lakh dollars at four percent per annum for six months, spot eighty-four rupees, rupee rate seven percent per annum, six-month forward eighty-five rupees, and find the net rupee profit.
 > 1 C: Homework card "USD 200k · 6m · 4% USD / 7% INR · Spot ₹84 · Fwd ₹85 (check: ₹48,000)"

@@ -1,4 +1,5 @@
 # B09b · "VaR, back-testing and stress tests: the sums" · CLASS EDITION (script c1, with cue sheet)
+* Craft: 2026-12-18, live-lecture pass (Gemini, skill caiib-live-lecture-craft v2) checked by Claude; content review `course/bfm/_batches/craft_all/review_B2.md`, all fixes applied. **LOCKED (craft).**
 * Status: c2, 2026-12-15. c1 + past-question pass (pqB3, other session) + review_pastqB3 fixes (H1 block, middle-office recall aligned with B09 c1.1 and the 2025 Guidance Note, VaR forms, N004 claim, red-zone wording, round Q4/Q7); story moved to B09's Godavari Bank (Kiran dealer, Lata middle office). No length target.
 * Plan: course/bfm/B/plans_B.md §B09 (v4 split: B09 = market risk organisation, limits, trading liquidity, mitigation; B09b = VaR, back-testing and stress tests: the sums; v3 additions (5)–(8) and model-validation/stress-test frequency from (9)). Course order v4: B09 → B09b → B10.
 * Syllabus: B4.3 (measurement part, with B03); C5.3 (VaR part, with C06).
@@ -224,7 +225,7 @@ N046 · Sum one, worked step by step. Kiran's desk holds one hundred crore rupee
 > 1 S: calculator keypad + data card "Position = ₹100 cr · σ = 0.80%/day · 99% (z = 2.33)"
 
 
-N047 · Find Kiran's one-day VaR at ninety-nine percent confidence, using zed equal to two point three three. Pause the video if you want a moment with your calculator.
+N047 · Find Kiran's one-day VaR at ninety-nine percent confidence, using zed equal to two point three three. Run the keys once on your own; I can wait if you pause.
 > 1 N: "1-day VaR = 100 × 0.80% × 2.33 × √1" [F20] · H: 12 s
 
 
@@ -280,7 +281,7 @@ N057 · Sum three, shifting confidence levels. Suppose one-day VaR at ninety-fiv
 > 1 S: "Your turn" card "95% VaR (z = 1.65) = ₹3.30 cr → find 99% VaR (z = 2.33)"
 
 
-N058 · Find the one-day VaR at ninety-nine percent confidence, using zed-scores one point six five and two point three three. Pause the video if you want a moment with your calculator.
+N058 · Find the one-day VaR at ninety-nine percent confidence, using zed-scores one point six five and two point three three. Stop the video here if you'd like to press the keys yourself.
 > 1 N: "Hint: scale by z-ratio, NOT 99 ÷ 95" [F23] · H: 12 s
 
 
@@ -321,7 +322,7 @@ N066a · Now let us work one multi-step branch case in today's exam style, where
 N066b · Godavari Bank's treasury holds four thousand corporate bonds priced at one thousand rupees each. Over the last five trading days, daily returns were plus four percent, minus two percent, plus two percent, zero percent, and plus one percent.
 > 1 N: "4,000 bonds × ₹1,000 · returns +4 −2 +2 0 +1"
 
-N066c · Step one: find the total portfolio value and the mean daily return across those five days. Pause if you want a moment with your calculator.
+N066c · Step one: find the total portfolio value and the mean daily return across those five days. Take the time you need on the calculator, and pause me if it helps.
 > 1 C: card "Step 1: value and mean?" · H: 12 s
 
 N066d · Four thousand times one thousand gives forty lakh rupees. For the mean, add four minus two plus two plus zero plus one, which equals five; divide by five to get one percent.
@@ -489,7 +490,7 @@ N099 · A good stress test fits current positions, covers relevant market rates,
 > 1 N: "Good test: relevant · regime shift · illiquidity · credit link" [F34]
 
 
-N100 · Its main limitation is clear: unlike VaR, stress tests attach no probabilities to outcomes, except a specialist tail-statistics tool called Extreme Value Theory, and shock choices stay subjective while demanding heavy IT aggregation.
+N100 · Its main limitation is clear: unlike VaR, stress tests attach no probabilities to outcomes, the one exception being a specialist tail-statistics method called Extreme Value Theory; shock choices also stay subjective, and pulling the data together demands heavy IT work.
 > 1 C: trap card "VaR = probability, misses tail | Stress = extreme tail, no probability" [F34, F35] · 2 M: node "Stress tests vs VaR"
 
 
@@ -512,13 +513,13 @@ N104 · Because VaR relies on past normal data and misses extreme tail losses an
 N105 · Keep this final check clear: back-testing checks one-day VaR over two hundred and fifty days into Green zero to four, Yellow five to nine, and Red ten plus; stress testing looks forward into extreme tails without probabilities.
 > 1 C: chapter summary card "Back-testing = accuracy | Stress testing = extreme tails"
 
-N105a · Take a quick breath; now an exam-style practice round with seven fresh questions. Question one, no-options numerical: two thousand shares at four hundred rupees each; daily volatility one point five percent; ninety-nine percent confidence with zed two point three three. Pause if needed and find the sixteen-day VaR in rupees.
+N105a · Now an exam-style practice round with seven fresh questions. Question one, no-options numerical: two thousand shares at four hundred rupees each; daily volatility one point five percent; ninety-nine percent confidence with zed two point three three. Pause if needed and find the sixteen-day VaR in rupees.
 > 1 C: title card "Past-exam round" · 2 C: "Q1: 2,000 × ₹400 · 1.5 % · 16 days" · H: 18 s
 
 N105b · One lakh eleven thousand eight hundred and forty rupees. Position is eight lakh; times one point five percent is twelve thousand; times two point three three is twenty-seven thousand nine hundred and sixty; times square root of sixteen, which is four, gives one lakh eleven thousand eight hundred and forty.
 > 1 S: answer "✓ ₹1,11,840"
 
-N105c · Question two, no-options numerical: a twenty-crore book has one percent daily volatility, and the question prints zed equal to two for ninety-five percent confidence. Pause the video if you want a moment, and find the nine-day VaR in lakh rupees.
+N105c · Question two, no-options numerical: a twenty-crore book has one percent daily volatility, and the question prints zed equal to two for ninety-five percent confidence. Pause here if you'd like a little longer.
 > 1 C: card "Q2: ₹20 cr · 1 % · z = 2 · 9 days" · H: 15 s
 
 N105d · One hundred and twenty lakh. Follow the printed zed of two: twenty crore times one percent is zero point two crore; times two is zero point four; times square root of nine, which is three, gives one point two zero crore, or one hundred and twenty lakh.
@@ -553,6 +554,9 @@ N105m · Question seven, no-options numerical: two desks have standalone VaRs of
 
 N105n · Two crore. At correlation minus one the two books move exactly opposite each other, so their VaRs offset directly: eight minus six.
 > 1 S: answer "✓ 8 − 6 = ₹2 cr"
+
+N105o · That closes the round, and four branches of tonight's map are still empty. Which four ideas belong there? Name them to yourself before I fill them in.
+> 1 N: "That closes the round and" · H: 6 s
 
 ## Close
 

@@ -1,4 +1,5 @@
 # B07b · "People, systems and floods: operational-risk capital and the full CRAR" · CLASS EDITION (script c1, with cue sheet)
+* Craft: 2026-12-18, live-lecture pass (Gemini, skill caiib-live-lecture-craft v2) checked by Claude; content review `course/bfm/_batches/craft_all/review_B1.md`, all fixes applied. **LOCKED (craft).**
 
 - **c1 (2026-12-14)**: first full script, written by Claude from the fact sheet, with the past-question pass built in
   (four past-exam mentions, a case just before the round, a past-exam round of eight). Module B batch 6.
@@ -73,17 +74,17 @@ N010 · Gross income is net interest income plus net non-interest income from fe
 N011 · That is why RBI gives a working formula starting from the bottom line of the profit and loss account. Take net profit, add back provisions and contingencies, add back operating expenses, and then subtract a short list of one-off items.
 > 1 C: formula card "gross income = net profit + provisions and contingencies + operating expenses − the one-off items" [F5] · 2 S: a profit and loss statement; three lines slide into a box
 
-N012 · Group those one-off exclusions in two quick threes. First, asset sales: profit from selling bank property like an old branch building, realised profit from selling banking-book securities such as held-to-maturity bonds, and earlier years' provisions written back. Second, windfalls: money won in a legal settlement, insurance payouts or claims, and any other extraordinary item.
+N012 · Group those one-off exclusions in two quick threes. First, one-off gains on the books: profit from selling bank property like an old branch building, realised profit from selling banking-book securities such as held-to-maturity bonds, and earlier years' provisions written back. Second, windfalls: money won in a legal settlement, insurance payouts or claims, and any other extraordinary item.
 > 1 C: card "take out: property sale profit · banking-book securities sale profit · write-back of earlier provisions · legal settlement won · insurance income · other extraordinary items" [F4] · 2 S: those lines slide out of the box
 
 N013 · We strip them out because they do not come from running the bank every day, so they tell you nothing about day-to-day operational scale.
 > 1 N: "one-off items ≠ size of the everyday business" [F4]
 
-N014 · Try one on your calculator in two short steps, and pause if you want a moment. First, the add-back side: net profit is one hundred and twenty crore, provisions and contingencies are ninety crore, and operating expenses are two hundred and fifty crore.
+N014 · Try one on your calculator in two short steps, and Your calculator, your pace; pause whenever you need to. First, the add-back side: net profit is one hundred and twenty crore, provisions and contingencies are ninety crore, and operating expenses are two hundred and fifty crore.
 > 1 S: try card "net profit 120 · provisions 90 · operating expenses 250 · building sale 15 · H-T-M bonds sale 25 · write-back 10 · gross income?" · H: 30 s
 
 N014a · Now the three one-offs sitting inside income to subtract: fifteen crore profit from selling an old building, twenty-five crore from selling held-to-maturity bonds, and ten crore of last year's provision written back. What is the gross income?
-> 1 N: (cue to write: Gemini line) · H: 15 s
+> 1 N: "Now the three one-offs sitting" · H: 15 s
 
 N015 · Check your figure. Add back first: one hundred and twenty plus ninety is two hundred and ten, plus two hundred and fifty gives four hundred and sixty crore. Now subtract the three one-offs, fifteen plus twenty-five plus ten, which is fifty crore. Gross income is four hundred and ten crore.
 > 1 S: the calculator "120 + 90 = 210 · 210 + 250 = 460 · 15 + 25 = 40 · 40 + 10 = 50 · 460 − 50 = 410" · 2 S: answer box "gross income ₹410 cr" [F4, F5]
@@ -165,7 +166,7 @@ N039a · Keep three frequent mapping clues clear. Corporate finance covers big a
 > 1 C: card "corporate finance: M&A, underwriting, IPOs · commercial banking: project finance, trade finance, factoring, leasing, guarantees · agency services: custody, escrow, issuer and paying agents · payment and settlement: funds transfer, clearing" [F8a] · 2 C: trap card "project finance → corporate finance ✗ → commercial banking ✓ (15 %)"
 
 N039c · And agency services covers acting as a neutral caretaker for clients: holding securities in custody, managing escrow accounts, or serving as paying agent on a company's bonds.
-> 1 N: (cue to write: Gemini line)
+> 1 N: "And agency services covers acting"
 
 N039b · If an activity cannot be mapped cleanly to any single line, it goes to the business line with the highest capital charge, so a bank cannot park it somewhere cheap.
 > 1 C: card "can't be mapped → the line giving the highest charge" [F8a]
@@ -319,19 +320,19 @@ N084 · Basel Three's new standardised approach, built on the business indicator
 
 ## The jars from memory
 
-N085 · Before we close, walk calmly back across our four board lines so they stay sharp tomorrow.
+N085 · From your memory first. Say each line before I say it. What is operational risk, and how is gross income built?
 > 1 M: the lesson-map skeleton, four empty nodes · H: 4 s
 
-N086 · First, what we are measuring: people, processes, systems, and outside events; legal stays in, strategic and reputational stay out; and gross income adds back provisions and expenses while stripping out one-offs.
+N086 · People, processes, systems, and outside events; legal stays in, strategic and reputational stay out; and gross income adds back provisions and expenses while stripping out one-offs. India's charge today?
 > 1 M: node 1 fills · H: 4 s
 
-N087 · Second, India's current BIA rule: fifteen percent of positive three-year gross income, dropping any zero or negative year from both sum and count, then times twelve point five.
+N087 · The Basic Indicator Approach: fifteen percent of positive three-year gross income, dropping any zero or negative year from both sum and count, then times twelve point five. The other rulebooks?
 > 1 M: node 2 fills · H: 4 s
 
-N088 · Third, the other rulebooks: TSA splits eight lines in a three, two, three pattern at eighteen, fifteen, and twelve; AMA runs a ninety-nine point nine percent model; and from April twenty twenty-seven, the business indicator climbs twelve, fifteen, and eighteen percent slabs.
+N088 · TSA splits eight lines in a three, two, three pattern at eighteen, fifteen, and twelve; AMA runs a ninety-nine point nine percent model; and from April twenty twenty-seven, the business indicator climbs twelve, fifteen, and eighteen percent slabs. And all three buckets together?
 > 1 M: node 3 fills · H: 4 s
 
-N089 · And fourth, pouring all three buckets together: credit is RWA already; multiply only market and operational charges by twelve point five, then measure against five and a half, seven, and nine, or eight, nine and a half, and eleven and a half with the buffer.
+N089 · Credit is RWA already; multiply only the market and operational charges by twelve point five, then measure against five and a half, seven, and nine, or eight, nine and a half, and eleven and a half with the buffer.
 > 1 M: node 4 fills; the map glows once; the Module B map's branch 4 adds "operational RWA · CRAR"
 
 ## Close
@@ -345,5 +346,5 @@ N091 · One quick sum to carry into next class. Take tonight's year-end bank: to
 N092 · Next class we put one complete bank on a single page and work five full exam-style questions in a row, combining every capital trap from these last four classes.
 > 1 S: a case sheet with five question boxes
 
-N093 · Three risk buckets, one ratio ruler, and a bank fifty crore short of its buffer. Rest up tonight, and next time we put that full capital sheet through an exam-grade drill.
+N093 · Three risk buckets, one ratio ruler, and a bank fifty crore short of its buffer. Bring that bank with you; next time it sits a full exam paper.
 > 1 N: "that's our class" · 2 S: the page closes; map B with branches 1, 2, 3, 4 and 5 lit

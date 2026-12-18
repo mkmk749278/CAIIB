@@ -1,4 +1,5 @@
 # A20 · "IFSC, GIFT City, IBUs, IFSCA" · CLASS EDITION (script c4, with cue sheet)
+* Craft: 2026-12-18, live-lecture pass (Gemini, skill caiib-live-lecture-craft v2) checked by Claude; content review `course/bfm/_batches/craft_all/review_A2.md`, all fixes applied. **LOCKED (craft).**
 * Status: **c4 locked (2026-12-13, batch 5)**: strict Gemini listen-and-adjust 7/8 → 9/9 (`gemini_edits_batch5.md`), every edit checked; content review `course/bfm/_batches/review_batch5.md` 0 H / 0 M / 4 L, fixed (N015 'No.', new goodbye). Previous version kept as `script_class_c3.md`. Earlier: **c3 LOCKED (2026-12-06)**: review c1 (ADOPT WITH FIXES, 3 H, 8 M, 8 L) → c2 author pass → re-review c2 (ADOPT WITH FIXES, 0 H, 2 M, 5 L) → c3 applies all seven word for word; the reviewer cleared c3 to lock without another round. Finance Act 2026 s. 147(2) (20 of 25): re-check the enacted text at the freeze. Voice page: `voice_page_class.html` (2 parts: 8,753 · 2,706 chars) https://claude.ai/artifact/M4Vibwf9qALKo6RaT2d3ji
 - **pq5 (2026-12-14) LOCKED: past-question pass, batch 5** (Gemini audit + edits checked by Claude; `course/bfm/_batches/review_pastq5.md` 0 H / 7 M / 12 L fixed).
 * Plan: course/bfm/A/plans_A.md §A20 (all 9 v3 depth additions covered). Course order v4: A19c → A20 → A21.
@@ -18,7 +19,7 @@
 
 ## Warm-up
 
-N001 · Deccan Commercial Bank in Mumbai wants to lend forty million dollars to an overseas Indian subsidiary from Gujarat instead of opening a branch in Singapore or Dubai. Today we step into that special financial zone right on Indian soil.
+N001 · Deccan Commercial Bank in Mumbai wants to lend forty million dollars to an Indian company's overseas subsidiary, from a desk in Gujarat instead of a branch in Singapore or Dubai. Today we step into that special financial zone right on Indian soil.
 > 0 C: rule-version card (as at 31 Dec 2026) · 1 S: notebook page; title "IFSC, GIFT City, IBUs, IFSCA"
 
 N002 · Last class's homework: eight crore allotment, Form FC-GPR nine months late. What is the late fee?
@@ -247,7 +248,7 @@ N063a · In the exam, answer by today's rule. If the options show only the old f
 > 1 C: "Answer by today's rule · only the old figure offered → pick it"
 
 
-N064 · Worked sum: Deccan Bank's IBU holds twelve million corporate deposits and four point five million individual deposits from NRI depositors like Meera.
+N064 · Worked sum: Deccan Bank's IBU holds twelve million corporate deposits, and four point five million of individual deposits from NRIs such as Meera, an engineer in Singapore.
 > 1 S: worked sum card "Corp deposits: USD 12M · Individual deposits: USD 4.5M · Daily RDRR (3%)?"
 
 N065 · Corporate deposits are exempt from RDRR. Three percent is times zero point zero three: key four point five million times zero point zero three, one hundred thirty-five thousand dollars.
@@ -349,7 +350,7 @@ N094 · Up to one hundred percent, if the FPI meets SEBI's disclosure or pooling
 N095 · Question two: how long may an Indian exporter keep unutilised export proceeds in an IFSC bank account?
 > 1 S: pause card "Q2: Exporter FCA in IFSC repatriation window?" · H: 3 s
 
-N096 · Up to three months from receipt under the October twenty twenty-five FEMA amendment. Keep this line with you: up to a hundred per cent NRI corpus in GIFT FPIs, three months for exporters, hedging-only rupee NDDCs.
+N096 · Up to three months from receipt under the October twenty twenty-five FEMA amendment. Keep this line with you: up to a hundred per cent NRI corpus in GIFT City FPIs, and three months for exporters.
 > 1 N: "Q2: 3 months (Oct 2025 update) ✓" [F40]
 
 

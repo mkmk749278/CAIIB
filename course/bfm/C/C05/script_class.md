@@ -1,4 +1,5 @@
 # C05 · "Bonds: the family, price and yield" · CLASS EDITION (script c4, with cue sheet)
+* Craft: 2026-12-18, live-lecture pass (Gemini, skill caiib-live-lecture-craft v2) checked by Claude; content review `course/bfm/_batches/craft_all/review_C2.md`, all fixes applied. **LOCKED (craft).**
 * Status: **c4 locked (2026-12-13, batch 7)**: strict Gemini listen-and-adjust 7/7 → 9/9 (`gemini_edits_batch7.md`), every edit checked; content review `course/bfm/_batches/review_batch7.md` 0 H / 0 M / 2 L, fixed. Previous version kept as `script_class_c3.md`. Earlier: **c2** (2026-12-06): review c1 fixes applied (warm-up answers C04b homework; Meera's desk continues from C04b; tenors 3–50 y; numbers spoken in words; FBIL-not-FIMMDA trap; new greeting / goodbye; hand-over to C06; IFR / SPPI left to C07). Re-review c2 ADOPT WITH FIXES (0 H · 1 M · 8 L), all fixed: **c3 LOCKED** (2026-12-06).
 - **pq7 (2026-12-14) LOCKED: past-question pass, batch 7** (Gemini audit + edits checked by Claude; `course/bfm/_batches/review_pastq7.md` 0 H / 6 M / 14 L fixed).
 * Plan: course/bfm/C/plans_C.md §C05 (v3 depth pass: all 5 v3 additions folded into Chapter 1; 4 numericals + 1 your-turn sum). Course order v4: C04b → C05 → C06.
@@ -24,8 +25,11 @@ N001 · This afternoon RBI raises the policy repo rate. Meera, South Bank's bond
 N002 · Does a fixed coupon keep a bond's value flat, or do higher interest rates push bond prices straight down?
 > 1 S: warm-up desk icon + 8-function calculator icon · 2 S: homework card "4-node map · launch years of NDS, RTGS, NDS-OM, NEFT" · H: 4 s
 
-N003 · Hold your answer. First, last class's four launch years: NDS in February two thousand two, RTGS in March two thousand four, NDS-OM in August two thousand five, and NEFT in November two thousand five.
+N003 · Keep that guess. First, last class's homework: the launch years of NDS, RTGS, NDS-OM and NEFT. Say all four before I do.
 > 1 S: blank map + four blank year boxes · H: 5 s
+
+N003a · NDS in February two thousand two, RTGS in March two thousand four, NDS-OM in August two thousand five, and NEFT in November two thousand five.
+> 1 N: "NDS in February two thousand"
 
 N004 · And reaching back two classes to reserves: what percentage of NDTL must commercial banks hold as SLR today?
 > 1 N: "NDS 15 Feb 2002 · RTGS 26 Mar 2004 · NDS-OM 1 Aug 2005 · NEFT Nov 2005 ✓ (C04b facts F3, F9, F18, F19)" · H: 4 s
@@ -192,7 +196,7 @@ N061 · Period four pays one hundred three rupees fifty paise. Divide by one poi
 N062 · Add all four: ninety-eight rupees nineteen paise. Forget to halve, and you get ninety-eight rupees twenty-two paise, the commonest wrong choice.
 > 1 B: box "₹98.19" · C: error note "Wrong (annual): ₹98.22" [F25]
 
-N063 · Your turn. Hit pause if you need a moment: a one-year bond, face value one hundred rupees, eight percent coupon paid half-yearly, YTM ten percent. Find its price.
+N063 · Your turn. Hit Take a moment with it; pause me if you need. Find its price.
 > 1 S: Your Turn card "FV ₹100 · C 8% (₹4/half-yr) · YTM 10% (5%/half-yr) · 2 periods" · H: 15 s
 
 N064 · Period one: four divided by one point zero five is three point eight one. Period two: one hundred four divided by one point zero five twice is ninety-four point three three.
@@ -290,7 +294,7 @@ N089 · RBI's accounting rule: charge that seven lakh rupees of broken-period in
 N090 · Corporate bonds yield more than equivalent G-secs; that extra gap is the credit spread for default and liquidity risk.
 > 1 N: "Credit Spread = Corporate Yield − Equivalent G-Sec Yield" [F32]
 
-N091 · Unquoted rated corporate bonds take at least fifty basis points over the equivalent G-sec yield. And remember: FBIL, Financial Benchmarks India Limited, publishes G-sec valuation prices today, not FIMMDA, the fixed-income market association.
+N091 · Unquoted rated corporate bonds take at least fifty basis points over the equivalent G-sec yield. And remember: FBIL, Financial Benchmarks India Private Limited, publishes G-sec valuation prices today, not FIMMDA, the fixed-income market association.
 > 1 N: "Unquoted rated corp bond: ≥ 50 bps over G-sec YTM (INV25 para 78) · G-sec / SDL valuation: FBIL since 31 Mar 2018 ✓ · 'FIMMDA publishes G-sec prices' ✗ (book, pre-2018)" [F32, F35]
 
 N092 · Quick check on clean and dirty price. First: which price is quoted on NDS-OM, clean or dirty?
@@ -349,7 +353,7 @@ N108 · Keep the curve rule simple: even sovereign bonds carry rate, reinvestmen
 N108a · Now give Meera one linked trade where every number feeds the next. She buys ten crore rupees face value of an eight point one zero percent G-sec, paid half-yearly, two years left, at a clean price of ninety-eight, forty days after its last coupon.
 > 1 S: case board "Meera · ₹10 cr FV · 8.10% G-sec · half-yearly · 2 y left · clean 98.00 · 40 days after coupon" [F28, F30]
 
-N108b · Step one: what is its current yield? Pause the video if you want a moment with your calculator.
+N108b · Step one: what is its current yield? Work it on your own first; the pause button is yours.
 > 1 N: "Step 1: current yield?" [F27] · H: 8 s
 
 N108c · Eight point one zero divided by ninety-eight, times one hundred: eight point two seven percent, above the coupon because it trades at a discount.
@@ -364,7 +368,7 @@ N108e · Four point zero five per half-year, plus a gain of two rupees over four
 N108f · Notice the clean order for a discount bond: YTM nine point one nine, above current yield eight point two seven, above coupon eight point one zero.
 > 1 N: "Discount bond: YTM 9.19 > CY 8.27 > coupon 8.10" [F28]
 
-N108g · Step three: find accrued interest and dirty price per hundred. Pause the video if you want a moment with your calculator.
+N108g · Step three: find accrued interest and dirty price per hundred. Give the keys a go yourself before I go on.
 > 1 N: "Step 3: accrued + dirty per 100?" [F30] · H: 12 s
 
 N108h · Thirty over three sixty: eight point one zero times forty, divided by three hundred sixty, equals ninety paise. Dirty price is ninety-eight rupees ninety paise.
@@ -376,13 +380,13 @@ N108i · Step four: how much cash does South Bank pay, and where does the broken
 N108j · Nine crore eighty-nine lakh rupees in total. Nine lakh rupees of that is broken-period interest, charged to Profit and Loss, never added to cost.
 > 1 N: "₹9.89 cr paid · ₹9 lakh BPI → P&L, not cost ✓" [F31]
 
-N108k · Six exam-style questions with fresh numbers. Question one: which of these is not an approved SLR security: Central dated G-secs, Cash Management Bills, STRIPS, or Government oil and fertiliser special bonds?
+N108k · Six questions from past papers, rebuilt with our own numbers. Question one: which of these is not an approved SLR security: Central dated G-secs, Cash Management Bills, STRIPS, or Government oil and fertiliser special bonds?
 > 1 S: board "Past-exam round" · 2 N: "Not SLR? dated G-secs · CMBs · STRIPS · oil / fertiliser bonds" [F14] · H: 5 s
 
 N108l · The oil and fertiliser special bonds. Special securities, like corporate bonds, are non-SLR.
 > 1 N: "Oil / fertiliser special bonds ✓ (non-SLR)" [F14]
 
-N108m · Question two, no options, to two decimals: a bond has a six point four zero percent coupon on face value one hundred and trades at ninety-six. What is its current yield? Pause the video if you want a moment with your calculator.
+N108m · Question two, no options, to two decimals: a bond has a six point four zero percent coupon on face value one hundred and trades at ninety-six. What is its current yield? Try it on the calculator; stop the video if you need longer.
 > 1 N: "6.40% coupon · price 96 · CY = ?" [F27] · H: 12 s
 
 N108n · Six point six seven percent: six point four zero divided by ninety-six, times one hundred.
@@ -406,7 +410,7 @@ N108s · Question five: what is reconstitution in G-secs?
 N108t · Reassembling stripped coupons and principal back into the original bond on e-Kuber.
 > 1 N: "STRIPS → back into the original bond (e-Kuber) ✓" [F7]
 
-N108u · Question six, no options: a nine percent G-sec quotes a clean price of one hundred two rupees fifty paise, sixty days after its coupon. What is its dirty price per hundred? Pause the video if you want a moment with your calculator.
+N108u · Question six, no options: a nine percent G-sec quotes a clean price of one hundred two rupees fifty paise, sixty days after its coupon. What is its dirty price per hundred? Your calculator, your pace; pause whenever you need to.
 > 1 N: "9% G-sec · clean 102.50 · 60 days · dirty = ?" [F30] · H: 12 s
 
 N108v · One hundred four rupees. Nine times sixty divided by three hundred sixty is one rupee fifty paise of accrued interest, added to clean price.
@@ -429,6 +433,6 @@ N114 · One practice sum before next time: a seven point two percent G-sec quote
 N115 · And carry this teaser into next class: two three-year bonds both yield eight percent, one with annual coupons and one with zero coupons. When rates jump one percent, we will see which one falls more.
 > 1 S: preview card "3-y 8 % coupon bond vs 3-y zero, both at 8 % · rates +1 % → which falls more?"
 
-N116 · From coupon to curve, the bond book is open. Take a breather, and bring that dirty price with you.
+N116 · From coupon to curve, the bond book is open. Stretch your legs, and bring that dirty price with you.
 > 1 S: closing notebook card · H: 2 s
 

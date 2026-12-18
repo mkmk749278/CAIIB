@@ -1,4 +1,5 @@
 # B07 · "The risk in the bank's own bonds: market-risk capital" · CLASS EDITION (script c1, with cue sheet)
+* Craft: 2026-12-18, live-lecture pass (Gemini, skill caiib-live-lecture-craft v2) checked by Claude; content review `course/bfm/_batches/craft_all/review_B1.md`, all fixes applied. **LOCKED (craft).**
 
 - **c1 (2026-12-14)**: first full script, written by Claude from the fact sheet, with the past-question pass built in
   (four past-exam mentions, a case just before the round, a past-exam round of eight). Module B batch 5.
@@ -66,7 +67,7 @@ N008 · Now separate what gets charged where. Interest-rate instruments, mainly 
 N009 · So RBI tracks three market-risk classes: interest rate, equity, and foreign exchange with gold tucked inside it.
 > 1 S: three bins "interest rate · equity · forex + gold" [F6]
 
-N010 · Notice how often the bank must meet this charge: not just once a quarter, but continuously at the close of every business day, with trading positions marked to market every single day.
+N010 · Notice how often the bank must meet this charge: not just once a quarter, but at the close of every business day, with trading positions marked to market every single day.
 > 1 C: card "capital met at close of each business day · trading book marked to market daily" [F4]
 
 N011 · One sharp edge case. Suppose a bond has matured and the issuer has not paid. Does it still carry a market-risk charge?
@@ -110,7 +111,7 @@ N023 · Investment-grade corporate bonds, rated triple A down to triple B, follo
 N024 · Add one quick line for foreign sovereigns and bad-loan paper: foreign governments rated triple A or double A take zero, double B to single B take nine percent, and below B or unrated take thirteen and a half percent. Security receipts, the paper an asset reconstruction company issues when it buys bad loans from a bank, also carry thirteen and a half percent.
 > 1 C: card "foreign governments: AAA–AA 0 · A–BBB three steps · BB–B 9 · below B / unrated 13.5 · security receipts 13.5 %" [F10, F13]
 
-N025 · Your turn on the calculator, and feel free to pause if you want a moment. The trading desk holds fifty crore of a State-guaranteed bond with three years left. What is its specific risk charge?
+N025 · Your turn on the calculator, and feel free to Try it on the calculator; stop the video if you need longer. The trading desk holds fifty crore of a State-guaranteed bond with three years left. What is its specific risk charge?
 > 1 S: try card "₹50 cr · State-guaranteed · 3 years left · specific charge?" · H: 10 s
 
 N026 · Check your figure. Three years is over two years, so the rate is one point eight percent. Fifty times zero point zero one eight gives zero point nine crore, or ninety lakh.
@@ -219,7 +220,7 @@ N058 · Take forty crore of listed shares in the trading book. Forty times eleve
 N059 · Keep clear which shares sit here: listed shares held for trading. Shares in the bank's own subsidiaries, associates, and joint ventures, along with unlisted shares, belong in the banking book under credit risk.
 > 1 C: card "listed H-F-T shares → market risk · subsidiaries, associates, J-Vs, unlisted → banking book" [F25]
 
-N060 · Now foreign exchange and gold. The net open position is what the bank is left holding in each foreign currency at day's end, bought minus sold, which the treasury module builds in full. The Board sets a ceiling on how much can stay open overnight, called the net overnight open position limit, N O O P L.
+N060 · Now foreign exchange and gold. The net open position is what the bank is left holding in each foreign currency at day's end, bought minus sold, which the treasury module builds in full. The Board sets a ceiling on how much can stay open overnight, called the net overnight open position limit.
 > 1 S: a currency board "USD · EUR · GBP · JPY" with long and short arrows · 2 C: card "net open position = what's left in each currency at day end, bought − sold · N-O-O-P-L = the Board's overnight limit" (C01b later) [F26]
 
 N061 · Under today's rule, foreign exchange and gold open positions carry a hundred percent risk weight, meaning a nine percent capital charge. And RBI applies that nine percent to the limit or the actual open position, whichever is higher.
@@ -330,19 +331,19 @@ N092 · Tier Three capital. Check your tally; any slip shows exactly which shelf
 
 ## The shelf from memory
 
-N093 · Before we wrap up, walk calmly back across our four board lines so they stay sharp tomorrow.
+N093 · Now the whole desk, from your memory first. Say each line before I say it. Scope: what is charged, and where?
 > 1 M: the lesson-map skeleton, four empty nodes · H: 4 s
 
-N094 · First, scope: bonds and shares only if held for trading; forex and gold across the whole bank, every evening, by the standardised duration approach.
+N094 · Bonds and shares only if held for trading; forex and gold across the whole bank, every evening, by the standardised duration approach. Second, issuer risk?
 > 1 M: node 1 fills · H: 4 s
 
-N095 · Second, issuer risk: specific risk is zero for Government, three life steps for good bonds, nine for unrated, and thirteen and a half for the weakest and security receipts.
+N095 · Specific risk is zero for Government, three life steps for good bonds, nine for unrated, and thirteen and a half for the weakest and security receipts. Third, rate risk?
 > 1 M: node 2 fills · H: 4 s
 
-N096 · Third, rate risk: duration times yield move times value into fifteen bands and three zones; five inside a band, forty and thirty inside zones, forty across neighbours, and one hundred across far ends, plus the net position in full.
+N096 · Duration times yield move times value, into fifteen bands and three zones; five inside a band, forty and thirty inside zones, forty across neighbours, one hundred across the far ends, plus the net position in full. And fourth, shares, forex and the road to RWA?
 > 1 M: node 3 fills · H: 4 s
 
-N097 · And fourth, shares, forex, and RWA: shares twenty point two five percent; forex nine percent on the higher of limit or actual; scale by one point two, two, and one point one, then multiply by twelve point five.
+N097 · Shares twenty point two five percent; forex nine percent on the higher of limit or actual; scale by one point two, two, and one point one, then multiply by twelve point five.
 > 1 M: node 4 fills; the map glows once; the Module B map's branch 4 adds "market RWA"
 
 ## Close
@@ -356,5 +357,5 @@ N099 · One quick number to carry into next class. Suppose a bank's gross income
 N100 · Next class we open the third Pillar One bucket: not borrowers, not market prices, but operational risk from people, systems, and processes failing, and how RBI prices it into capital.
 > 1 S: a third jar beside credit and market, empty, labelled "?"
 
-N101 · That is the bank's entire trading desk weighed, band by band. Rest up tonight, and next time we put that three-year average to work.
+N101 · That is the bank's entire trading desk weighed, band by band. Keep that three-year average handy; next time it turns into capital.
 > 1 N: "that's our class" · 2 S: the page closes; map B with branches 1, 2, 3, 4 and 5 lit

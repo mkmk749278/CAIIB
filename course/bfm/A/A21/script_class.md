@@ -1,4 +1,5 @@
 # A21 · "Who sets the rules: RBI, FEMA, AD categories, FEDAI" · CLASS EDITION (script c5, with cue sheet)
+* Craft: 2026-12-18, live-lecture pass (Gemini, skill caiib-live-lecture-craft v2) checked by Claude; content review `course/bfm/_batches/craft_all/review_A2.md`, all fixes applied. **LOCKED (craft).**
 * Status: **c5 locked (2026-12-13, batch 5)**: strict Gemini listen-and-adjust 7/7 → 9/9 (`gemini_edits_batch5.md`), every edit checked; content review `course/bfm/_batches/review_batch5.md` 0 H / 0 M / 3 L, fixed (N072 asks its question; Claude moved Gemini's inline holds into the cues, checks hold 8 s). Previous version kept as `script_class_c4.md`. Earlier: **c4 (2026-12-06): FEDAI Rule 4.6 added (Vostro-to-Vostro Form A3: 5 working days, ₹1,000 a day, ₹10,000 cap on late claims; N088f–j, one sum); N085 folded into N084 for time; voice page rebuilt, 2 parts 8,374 · 4,703 chars (artifact below is still c3: re-publish); `c4_changes.md`.** Before: **c3 LOCKED (2026-12-06)**: review c1 (ADOPT WITH FIXES) → c2 author pass → re-review c2 (ADOPT WITH FIXES, 0 H, 1 M, 5 L) → c3 applies all six; the reviewer cleared c3 to lock without another round. Voice page: `voice_page_class.html` (2 parts: 8,374 · 4,100 chars) https://claude.ai/artifact/H5RFFdcYiH6FaT6ChtWZpK
 - **pq5 (2026-12-14) LOCKED: past-question pass, batch 5** (Gemini audit + edits checked by Claude; `course/bfm/_batches/review_pastq5.md` 0 H / 7 M / 12 L fixed).
 * Plan: course/bfm/A/plans_A.md §A21 (v3 depth pass; all 6 v3 additions covered; technology moved to A22). Course order v4: A20 → A21 → A22.
@@ -21,11 +22,11 @@
 N001 · Mr Ramesh in Bengaluru needs US dollars for a conference in Singapore, and three counters offer them: an airport money-changer, his bank branch, and his neighbourhood travel agent. Tonight we leave the counter and meet the referees who write its rules.
 > 0 C: rule-version card (as at 31 Dec 2026) · 1 S: notebook page; title "Who Sets the Rules"
 
-N001a · First, check your homework number from last class: what reserve did you get at three percent on six point two million dollars of individual deposits?
-> 1 N: (cue to write: Gemini line) · H: 5 s
+N001a · Your homework from the GIFT City class first: the reserve at three per cent on six point two million dollars of individual deposits?
+> 1 N: "Your homework from the GIFT" · H: 5 s
 
 
-N002 · First, last class's homework: three percent RDRR on six point two million dollars of individual deposits is one hundred eighty-six thousand dollars. Now one quick check from last class: who regulates an IBU inside GIFT City?
+N002 · One hundred eighty-six thousand dollars: three per cent of six point two million. And from the same class: who regulates an IBU inside GIFT City?
 > 1 S: recall card "Last class: Who regulates IBUs at GIFT City?" · H: 3 s
 
 

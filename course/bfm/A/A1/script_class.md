@@ -1,4 +1,5 @@
 # A01 · "Which side of the counter?" · CLASS EDITION (script c9.2, with cue sheet)
+* Craft: 2026-12-18, live-lecture pass (Gemini, skill caiib-live-lecture-craft v2) checked by Claude; content review `course/bfm/_batches/craft_all/review_A1.md`, all fixes applied. **LOCKED (craft).**
 
 - **pq1 (2026-12-14) LOCKED: past-question pass, batch 1** (owner: "cover all previous questions… tell traps, how the examiner asks, how it was asked earlier… case studies"): recalls `research/bfm/recalls/bank_mapped.csv` audited by Gemini (`gemini_edits_pastq1.md`), every edit checked by Claude (out-of-lesson additions dropped and their rows remapped, [FACT?] lines verified or dropped, round questions made new), past-exam mentions only for cycles in the rows, a today's-style case and a past-exam round; content review `course/bfm/_batches/review_pastq1.md` ADOPT WITH FIXES, 2 H / 13 M / 14 L, all fixed.
 - **c9.2 (2026-12-12) LOCKED**: content review `review_c9.md` ADOPT WITH FIXES, 0 H / 0 M / 5 L: L1 header refs fixed; L2 sale-contract cancellation asked in the map (N079–N080); L3 A01 N082 joins only A02 c5 (A02 c5 must lock before A01 is voiced); L4 left (optional, as review_c4); L5 "all seven recent exams" to re-check against `items_tagged.csv` at the freeze. Gate: strict Gemini c9 9 / 8 PASS; blind Claude listener on c6–c7 recorded in `listener_A01_c6.md`.
@@ -155,7 +156,7 @@ N033 · Now close your eyes and say the five rungs, top to bottom. Then tell me:
 N034 · Bill selling, at the top. And at the bottom, bill buying. The bank pays first, and carries the bill until the dollars arrive. So it sits furthest out on the buying side.
 > 1 N: top rung "bill selling" ✓ · 2 N: bottom rung "bill buying"
 
-N035 · Now let's build the board ourselves on your calculator. Today's margins, so you have them in one place: TT selling, plus point one percent. TT buying, less point zero five percent. And both bill rates, point one five percent. Pause the video if you need a moment to grab your calculator and note them down. One tip before the first press: use a multiplier, not the percent key. Divide the percent by a hundred; add that to one when the rate goes up, take it from one when the rate comes down. It works the same on every basic calculator.
+N035 · Now let's build the board ourselves on your calculator. Today's margins, so you have them in one place: TT selling, plus point one percent. TT buying, less point zero five percent. And both bill rates, point one five percent. Your calculator, your pace; pause whenever you need to. One tip before the first press: use a multiplier, not the percent key. Divide the percent by a hundred; add that to one when the rate goes up, take it from one when the rate comes down. It works the same on every basic calculator.
 > 1 N: margins "TT sell +0.1 % · TT buy −0.05 % · bills 0.15 %" · 2 N: "use multipliers, not the % key" · 3 N: "0.1 % → 1.001 · 0.05 % → 0.9995" · H: 5 s after "note them down" · Music bed out
 
 N036 · TT selling first. It's the ask, plus point one percent. Adding point one percent is the same as multiplying by one point zero zero one. So press eighty-five point four two, times one point zero zero one, equals.
@@ -170,7 +171,7 @@ N038 · TT buying next. It's the bid, less point zero five percent. Taking off p
 N038a · Eighty-five point three five seven three.
 > 1 B: box "TT buying 85.3573"
 
-N039 · Your turn. Bill buying also comes off the bid, with the bigger margin: less point one five percent. What do you multiply by? Pause the video if you need longer; press the keys, then come back.
+N039 · Your turn. Bill buying also comes off the bid, with the bigger margin: less point one five percent. What do you multiply by? Press it through yourself first, and pause me if you're mid-way.
 > 1 S: blank box "bill buying = ?" · 2 N: "less 0.15% → × 0.9985?" appears after the hold · H: 12 s
 
 N040 · Eighty-five point four zero, times point nine nine eight five. Eighty-five point two seven one nine.
@@ -384,7 +385,7 @@ N077 · Now build the whole board yourself. Say each answer before I show it. St
 N078 · Is the currency coming in, or going out? In, the bank buys, and B for buying, B for below. Out, it sells. Step two. TT or bill: how do you choose?
 > 1 M: node 1 fills "in = buy · out = sell" · H: 5 s
 
-N079 · Money moving together, TT. Bill means burden, and collection means TT buying. Step three. What happens when a deal is undone? Say an importer cancels the bank's forward sale contract on its due date: which rate?
+N079 · Money moving together, TT. Bank paying first or handling documents, bill: bill means burden. And collection means TT buying. Step three. What happens when a deal is undone? Say an importer cancels the bank's forward sale contract on its due date: which rate?
 > 1 M: node 2 fills "together → TT · pay first / documents → bill" · H: 5 s
 
 N080 · Undo means flip on TT: the bank's sale contract is undone at TT buying. An unpaid import bill is not an undo, so it doesn't flip. That's the whole lesson.

@@ -1,4 +1,5 @@
 # D01b · "ALM, ALCO, treasury and transfer pricing" · CLASS EDITION (script c4, locked, with cue sheet)
+* Craft: 2026-12-18, live-lecture pass (Gemini, skill caiib-live-lecture-craft v2) checked by Claude; content review `course/bfm/_batches/craft_all/review_D.md`, all fixes applied. **LOCKED (craft).**
 * Status: **c4 locked (13 Dec 2026, batch 9)**: strict Gemini listen-and-adjust → 9/9 (`gemini_edits_batch9.md`), every edit checked; content review `course/bfm/_batches/review_batch9.md` 0 H / 0 M / 1 L fixed. Previous version kept as `script_class_c3.md`. Earlier: c4, 2026-12-07: N018a NIM base aligned with D05 (average total assets; review D05 c2 M1). Earlier: c3 locked, 2026-12-07 (review_c2 ADOPT WITH FIXES: M1 homework answer with both homes, M2 six policies taught as the usual bank framework with the RBI reason credit / operational risk sit outside ALCO; L1–L4 applied). Earlier: c2, 2026-12-07 (c1 Gemini draft 2026-11-24; review_c1 ADOPT WITH FIXES, 2 H + 9 M fixed: plain words and confusion points, sameness lines, six policies under one integrated risk policy with credit / operational risk outside ALCO, opening question answered, story to South Bank (Divya; Mr. Venkat, treasury head; Farhan nod), warm-up answers D01 homework and preview, derivatives recalled not previewed, Board approves new products, ALCO vs Treasury on FTP, IRS two meanings, new greeting / goodbye). Lessons up to 18–20 min (owner, 2026-12-07).
 - **pq9 (2026-12-14) LOCKED: past-question pass, batch 9** (Gemini audit + edits checked by Claude; `course/bfm/_batches/review_pastq9.md` 0 H / 5 M / 13 L fixed).
 * Plan: course/bfm/D/plans_D.md §D01b (v4 split from D01; covers all 19 v3 additions). Course order v4: D01 → D01b → D02.
@@ -351,7 +352,7 @@ N069 · Keep the folder rule plain: six written policies approved at the top, re
 
 ## Chapter 4 · Transfer pricing and mixed-risk case
 
-N070 · Quick bridge: for a new over-the-counter derivative, two senior officers sign off first. Who gives final approval?
+N070 · Now a bridge to the policies: a new over-the-counter derivative, a deal made directly between two parties, needs two senior officers to sign off first. Who gives final approval?
 > 1 S: chapter title "4 · Transfer pricing and mixed-risk case" · H: 4 s
 
 
@@ -440,7 +441,7 @@ N084 · Now your turn. Five-year FTP rises to eight point four zero, and the loa
 > 1 C: card "Your turn: Loan 10.20% · 5Y FTP 8.40% · 3Y FTP 7.60% · Deposit 6.80%"
 
 
-N084a · Deposit stays six point eight zero, and three-year FTP stays seven point six zero. Find all three slices. Pause the video if you want a moment with your calculator.
+N084a · Deposit stays six point eight zero, and three-year FTP stays seven point six zero. Find all three slices. Give the keys a go yourself before I go on.
 > 1 C: card "Your turn: Loan 10.20% · 5Y FTP 8.40% · 3Y FTP 7.60% · Deposit 6.80%" · H: 12 s
 
 
@@ -511,7 +512,7 @@ N093f · Step two: what is the one-to-twenty-eight-day gap, and what happens to 
 N093g · Minus six hundred crore: thirty-two hundred minus thirty-eight hundred. A negative gap, so if rates rise, liabilities reprice up first and net interest income falls.
 > 1 N: "3,200 − 3,800 = −600 · rates ↑ → NII ↓ ✓" [F11]
 
-N093h · Step three: what is the eight-to-fourteen-day mismatch as a share of outflows, and is it inside the cap? Pause the video if you want a moment with your calculator.
+N093h · Step three: what is the eight-to-fourteen-day mismatch as a share of outflows, and is it inside the cap? Try it on the calculator; stop the video if you need longer.
 > 1 N: "Step 3: 8–14 d mismatch % of outflows · within cap?" · H: 14 s
 
 N093i · Minus three hundred and sixty crore, which is eighteen per cent of two thousand. The cap is fifteen per cent, three hundred crore, so South Bank is over by sixty crore and ALCO must act.
@@ -523,7 +524,7 @@ N093j · Step four: take that fifty-crore book, with deposit at six point four z
 N093k · Deposit unit: seven point one zero minus six point four zero, zero point seven zero per cent, thirty-five lakh. Lending unit: nine point seven five minus seven point nine zero, one point eight five per cent, ninety-two and a half lakh. Treasury: seven point nine zero minus seven point one zero, zero point eight zero per cent, forty lakh. Check it both ways: the three slices add to three point three five per cent, the same as nine point seven five minus six point four zero, and to one hundred sixty-seven and a half lakh.
 > 1 N: "Deposit 0.70 % = 35 L · lending 1.85 % = 92.5 L · Treasury 0.80 % = 40 L · total 3.35 % = 167.5 L ✓" [F37] · 2 C: round title "Seven questions · paper forms"
 
-N093l · Take a short breather, then seven quick questions in exam style. One, three statements. Statement one: the Board approves the ALM policy and the overall risk tolerance. Statement two: ALCO decides product pricing and the funding mix. Statement three: ALCO approves the credit risk and operational risk policies. Which are correct?
+N093l · Then seven questions, each in a form the papers use. One, three statements. Statement one: the Board approves the ALM policy and the overall risk tolerance. Statement two: ALCO decides product pricing and the funding mix. Statement three: ALCO approves the credit risk and operational risk policies. Which are correct?
 > 1 N: "Q1: statements 1 · 2 · 3 — which correct?" · H: 6 s
 
 N093m · One and two only. Credit and operational risk policies sit with the Board and its Risk Management Committee, not ALCO.

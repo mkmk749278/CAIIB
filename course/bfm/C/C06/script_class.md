@@ -1,4 +1,5 @@
 # C06 · "Duration, modified duration, and BPV" · CLASS EDITION (script c4, with cue sheet)
+* Craft: 2026-12-18, live-lecture pass (Gemini, skill caiib-live-lecture-craft v2) checked by Claude; content review `course/bfm/_batches/craft_all/review_C2.md`, all fixes applied. **LOCKED (craft).**
 * Status: **c4 locked (2026-12-13, batch 7)**: strict Gemini listen-and-adjust 7/7 → 9/9 (`gemini_edits_batch7.md`), every edit checked; content review `course/bfm/_batches/review_batch7.md` 0 H / 0 M / 1 L, fixed. Previous version kept as `script_class_c3.md`. Earlier: **c2** (2026-12-06): review c1 fixes applied (warm-up answers C05 homework without giving it away; Meera's desk continues; per-rupee framing of Bond B; duration drivers; immunisation; PV01 cap deletion trimmed; new greeting / goodbye; hand-over to C07; numbers to two decimals). Re-review c2 ADOPT WITH FIXES (0 H · 1 M · 8 L), all fixed: **c3 LOCKED** (2026-12-06). **c3.1** (2026-12-07): template lines reworded for the owner's anti-sameness rule (lesson_spec "Natural, not a template"); 21 transition lines, no fact, number or line id changed.
 - **pq7 (2026-12-14) LOCKED: past-question pass, batch 7** (Gemini audit + edits checked by Claude; `course/bfm/_batches/review_pastq7.md` 0 H / 6 M / 14 L fixed).
 * Plan: course/bfm/C/plans_C.md §C06 (C5.3 duration part; 4 chapters: Macaulay duration as balance point, Modified duration & % price change, BPV/PV01, Portfolio duration & 5-question case; v3 addition: RBI/2026-27/294 PV01 cap removal trap). Course order v4: C05 → C06 → C07.
@@ -24,8 +25,11 @@ N001 · Two three-year bonds sit side by side on Meera's desk at South Bank, bot
 N002 · Suddenly, market yields jump one full percentage point. Same maturity, same yield: do both bonds fall by the same percentage, or does the zero-coupon bond drop more?
 > 1 S: previous-class homework card "7.20 % G-sec · clean ₹101.20 · 90 days (30/360) · dirty price?" · H: 4 s
 
-N003 · Keep your choice in mind. First, last class's dirty price on the seven point two percent G-sec quoted at one hundred one rupees twenty paise, ninety days after its coupon: accrued interest is seven point two times ninety over three sixty, one rupee eighty paise, giving a dirty price of one hundred three rupees.
-> 1 S: keys "7.2 × 90 ÷ 360 = 1.8 · 101.20 + 1.80 = 103.00" · 2 N: "Dirty price = ₹103.00 ✓" [F27]
+N003 · Keep your choice in mind. First, last class's practice sum: a seven point two percent G-sec quoted at one hundred one rupees twenty paise, ninety days after its coupon. What is its dirty price?
+> 1 S: keys "7.2 × 90 ÷ 360 = 1.8 · 101.20 + 1.80 = 103.00" · 2 N: "Dirty price = ₹103.00 ✓" [F27] · H: 5 s
+
+N003a · Accrued interest is seven point two times ninety over three hundred sixty, one rupee eighty paise, so the dirty price is one hundred three rupees.
+> 1 N: "Accrued interest is seven point"
 
 N004 · And reaching back two classes to payment plumbing: when Meera buys a G-sec outright, on which day does it settle?
 > 1 S: recall card "Outright G-sec trade settles on…?" · H: 4 s
@@ -208,7 +212,7 @@ N058 · Handy desk shortcut: for every one crore rupees of market value, BPV is 
 N058a · For a single bond, always multiply the bond's market price, never its face value, by Modified Duration and zero point zero zero zero one.
 > 1 N: "One bond: BPV = market price × MD × 0.0001 (not face value)" [F14]
 
-N059 · Your turn. Hit pause if you need a moment. Meera holds one crore rupees market value of a bond with Modified Duration four point five.
+N059 · Your turn. Hit Think it through; the pause button is yours. Meera holds one crore rupees market value of a bond with Modified Duration four point five.
 > 1 S: your-turn card "MV = ₹1 crore · MD = 4.50"
 
 N059a · Find its BPV and the rupee loss if yields rise twenty-five basis points.
@@ -264,7 +268,7 @@ N072 · Walk through a five-part exam case on Meera's ten-crore G-sec desk. Bond
 N073 · Bond Y is three crore with MD five, and Bond Z is two crore with MD eight. Step one is already on the board: their weights out of ten crore are zero point five, zero point three, and zero point two.
 > 1 S: "Case Q1: weights" · N: "Q1: weights 0.50 · 0.30 · 0.20 ✓"
 
-N075 · Step two: compute portfolio Modified Duration by multiplying each weight by its MD and adding. Pause the video if you want a moment with your calculator.
+N075 · Step two: compute portfolio Modified Duration by multiplying each weight by its MD and adding. Press it through yourself first, and pause me if you're mid-way.
 > 1 S: "Case Q2: Portfolio MD = ?" · H: 12 s
 
 N076 · Four point three. Zero point five times two point four is one point two, and zero point three times five is one point five.
@@ -306,7 +310,7 @@ N083b · Step one: per hundred, the half-year coupon is four rupees, the half-ye
 N083c · Three point eight eight, three point seven seven, three point six six, and ninety-two point four zero for the final one hundred four. Total price is one hundred three rupees seventy-two paise.
 > 1 N: "3.88 + 3.77 + 3.66 + 92.40 = 103.72 ✓" [F3]
 
-N083d · Step two: multiply those four present values by one, two, three, and four, add them, divide by price, then divide by two. What is Macaulay duration in years? Pause the video if you want a moment with your calculator.
+N083d · Step two: multiply those four present values by one, two, three, and four, add them, divide by price, then divide by two. What is Macaulay duration in years? Run the keys once on your own; I can wait if you pause.
 > 1 N: "× 1, 2, 3, 4 · add · ÷ price · ÷ 2 = ?" [F3] · H: 15 s
 
 N083e · The four weighted pieces are three point eight eight, seven point five four, ten point nine eight, and three hundred sixty-nine point six one, adding to three hundred ninety-two. Divided by one hundred three point seven two gives three point seven eight half-years, or one point eight nine years.
@@ -318,13 +322,13 @@ N083f · Step three: for Modified Duration, which number divides one point eight
 N083g · One point zero three, half the annual yield, giving Modified Duration one point eight three. Dividing by one point zero six gives one point seven eight, the trap answer.
 > 1 N: "÷ 1.03 = 1.83 ✓ · ÷ 1.06 = 1.78 ✗" [F7]
 
-N083h · Step four: find BPV on her five-crore lot and the loss for a forty-basis-point hike, using market value rather than face value. Pause the video if you want a moment with your calculator.
+N083h · Step four: find BPV on her five-crore lot and the loss for a forty-basis-point hike, using market value rather than face value. Stop the video here if you'd like to press the keys yourself.
 > 1 N: "BPV on the lot? loss at +40 bps?" [F14] · H: 12 s
 
 N083i · Five crore times one hundred three point seven two over one hundred gives a market value of about five crore nineteen lakh rupees. Multiply by one point eight three and zero point zero zero zero one: about nine thousand five hundred rupees per basis point, so forty basis points cost about three lakh eighty thousand rupees.
 > 1 N: "MV ≈ ₹5.19 cr × 1.83 × 0.0001 ≈ ₹9,500 per bp · × 40 ≈ ₹3.8 lakh" [F14]
 
-N083j · Six exam-style questions to close. Question one, no options: a bond book drops thirty-six thousand rupees when yields rise zero point two zero percent. What is its BPV?
+N083j · Six questions shaped like the ones IIBF has set. Question one, no options: a bond book drops thirty-six thousand rupees when yields rise zero point two zero percent. What is its BPV?
 > 1 S: board "Past-exam round" · 2 N: "Loss ₹36,000 · yield +0.20% · BPV = ?" [F14] · H: 8 s
 
 N083k · One thousand eight hundred rupees: zero point two zero percent is twenty basis points, and thirty-six thousand divided by twenty is one thousand eight hundred.
@@ -348,13 +352,13 @@ N083p · Question four, no options: a single bond has face value one thousand ru
 N083q · Thirty-eight paise: nine hundred fifty market price times four times zero point zero zero zero one.
 > 1 N: "950 × 4 × 0.0001 = ₹0.38 ✓" [F14]
 
-N083r · Question five, mini-case: a half-yearly G-sec has Macaulay duration five point two zero years and yields eight percent. If yields fall twenty-five basis points, what is the approximate percentage price change? Pause the video if you want a moment with your calculator.
+N083r · Question five, mini-case: a half-yearly G-sec has Macaulay duration five point two zero years and yields eight percent. If yields fall twenty-five basis points, what is the approximate percentage price change? Take the time you need on the calculator, and pause me if it helps.
 > 1 N: "Half-yearly · D 5.20 · YTM 8% · yield −25 bps · price?" [F7] · H: 12 s
 
 N083s · A rise of one point two five percent: five point two zero divided by one point zero four is five, times zero point two five percent.
 > 1 N: "5.20 ÷ 1.04 = 5 × 0.25% = +1.25% ✓" [F7]
 
-N083t · Question six: a desk holds six crore rupees of a bond with MD three and four crore rupees with MD five point five. What is portfolio Modified Duration? Pause the video if you want a moment with your calculator.
+N083t · Question six: a desk holds six crore rupees of a bond with MD three and four crore rupees with MD five point five. What is portfolio Modified Duration? Work it on your own first; the pause button is yours.
 > 1 N: "₹6 cr @ MD 3 · ₹4 cr @ MD 5.5 · portfolio MD?" [F19] · H: 10 s
 
 N083u · Four. Zero point six times three is one point eight, plus zero point four times five point five, two point two. The plain average four point two five is the trap.
@@ -374,5 +378,5 @@ N088 · One practice sum before next time: a ten-crore bond has Modified Duratio
 N089 · And carry this teaser into next class: a dealer's position is two crore rupees down by noon, and we will see who stops him and at what limit.
 > 1 S: preview card "Next class: ₹2 cr down by noon · who stops the dealer, at what number?"
 
-N090 · That measures bond risk in years, percent, and rupees. Take a quiet break, and bring that ten-crore loss figure next time.
+N090 · That measures bond risk in years, percent, and rupees. Take a quiet break, and bring that BPV and rupee loss with you next time.
 > 1 S: closing card; map holds 3 s · H: 3 s

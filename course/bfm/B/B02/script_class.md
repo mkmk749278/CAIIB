@@ -1,4 +1,5 @@
 # B02 · "Managing risk: the framework" · CLASS EDITION (script c2, with cue sheet)
+* Craft: 2026-12-18, live-lecture pass (Gemini, skill caiib-live-lecture-craft v2) checked by Claude; content review `course/bfm/_batches/craft_all/review_B1.md`, all fixes applied. **LOCKED (craft).**
 
 - **c2 (2026-12-14)**: the v1 reviews' High and Medium findings fixed (`review_v1_beginner.md` H1–H2, M1–M9; `review_v1_examiner.md` H1, M1, M3; what was done in `review_ack_v1.md`); file renamed `script_class.md`; sameness pass (no template slots); then the past-question pass with Module B batch 1.
 - **LOCKED c3 (2026-12-14)**: pastqB1 applied and `_batches/review_pastqB1.md` (0 H / 5 M / 6 L) fixed: N076c folded into N082; concurrent audit per the 2026 Directions (F35); past-exam mentions cut to four (N004); Apex case re-based on the 11.5 % floor (minimum + buffer: 1,200 / 8,000 = 15 %, alarm 14 %, stressed 12.5 %); rounds de-duplicated (N108a, N147a–d, N147g, N147k–l); L1–L4 done (S-O-P-S labelled IIBF book / classes in F20; CAMELS opened up); L5–L6 no change (L6 → D05 plan).
@@ -452,7 +453,7 @@ N114 · Now step outside to the test dials in the yard. First, name COSO's four 
 N115 · Strategic, operations, reporting, compliance. And from chapter one: what is risk tolerance?
 > 1 S: the dial, small · H: 4 s
 
-N116 · The maximum deviation from risk appetite the Board will accept. Before the what-if tests, keep three quick names in your pocket for the next few classes, where we actually calculate them: sensitivity, volatility, and downside potential.
+N116 · The variation around the appetite that the bank is willing to tolerate. Before the what-if tests, keep three quick names in your pocket for the next few classes, where we actually calculate them: sensitivity, volatility, and downside potential.
 > 1 S: three gauges in the yard, labelled "risk measures": "sensitivity · volatility · downside potential" [F28a]
 
 N117 · Sensitivity is how much a value changes for a small move in one factor. Volatility is how much it swings around its average. Downside potential is the worst likely loss, which is value at risk.
@@ -527,7 +528,7 @@ N134 · So a bank with low risk and low impact may be inspected only once in two
 N135 · The rating looks at the bank's inherent risks, meaning risks before controls, then its controls and capital, to judge its chance of failure. Then the bank gets a risk mitigation plan, and what passes between RBI and the bank stays confidential.
 > 1 S: three inputs "inherent risk · controls · capital" → "chance of failure" → "mitigation plan" [F32] · 2 N: "confidential"
 
-N135a · Catching trouble early lets RBI take prompt corrective action, and RBI runs a framework by that exact name: PCA, Prompt Corrective Action, which restricts a weak bank's lending or dividends when capital or NPA triggers breach.
+N135a · Catching trouble early lets RBI take prompt corrective action, and RBI runs a framework by that exact name: PCA, Prompt Corrective Action.
 > 1 N: "early detection → prompt corrective action · RBI's PCA framework" [F29, F37]
 
 N135b · Prompt Corrective Action, PCA, is another familiar exam name, appearing in both June and December twenty twenty-three.
@@ -558,7 +559,7 @@ N141b · Start with the bank's capital base. Apex Bank holds one thousand two hu
 > 1 C: case card "Apex Bank (illustrative): capital ₹1,200 cr · RWA ₹8,000 cr · capacity floor 11.5 % · appetite 15 % · tolerance ±1 %"
 
 N141l · Next, jot down its three dial markers: a risk capacity floor of eleven point five per cent, the regulator's minimum with its buffer; a Board-set risk appetite of fifteen per cent; and a tolerance band of plus or minus one per cent.
-> 1 N: (cue to write: Gemini line)
+> 1 N: "Next jot down its three"
 
 N141c · Now the stress shock. The ALM support group runs a single-variable sensitivity test on the bank's two thousand five hundred crore rupee government-bond book: yields jump by two hundred basis points, which is two per cent, and bond values drop four per cent for every one per cent rise in yields.
 > 1 S: case card adds "bond book ₹2,500 cr · yields +200 bps · −4 % per 1 % rise"
@@ -633,7 +634,7 @@ N148 · Now the closing map, five branches. Say each one out loud before I draw 
 N149 · Capacity is what you can carry, appetite is what you choose, set by the Board, and tolerance is how far you may drift. Four responses: avoid, reduce, share, accept. Branch two: the committee tree?
 > 1 M: branch 1 fills · H: 6 s
 
-N150 · The Board sets, the committees run, and the CRO stays independent of business: Board, then RMCB mostly non-executives meeting quarterly, then executives' RMC with credit, market, operational risk committees and ALCO, plus a CRO with no business targets and no dual hatting. Branch three: the three lines?
+N150 · Board, then the RMCB, mostly non-executives, meeting every quarter; below it the executives' RMC, with the credit, market and operational risk committees and ALCO; and a CRO with no business targets and no dual hatting. Branch three: the three lines?
 > 1 M: branch 2 fills · H: 5 s
 
 N151 · The business owns the risk, the risk function and compliance challenge, audit assures. Branch four: all risks together?

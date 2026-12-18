@@ -1,4 +1,5 @@
 # D02 · "The 90-day clock, the crop calendar, and the drawing-power line" · CLASS EDITION (script c4, locked, with cue sheet)
+* Craft: 2026-12-18, live-lecture pass (Gemini, skill caiib-live-lecture-craft v2) checked by Claude; content review `course/bfm/_batches/craft_all/review_D.md`, all fixes applied. **LOCKED (craft).**
 * Status: **c4 locked (13 Dec 2026, batch 9)**: strict Gemini listen-and-adjust → 9/9 (`gemini_edits_batch9.md`), every edit checked; content review `course/bfm/_batches/review_batch9.md` 0 H / 0 M / 1 L fixed. Previous version kept as `script_class_c3.md`. Earlier: c3 locked, 2026-12-07 (review_c2 ADOPT; L1–L5 applied: greeting tail dropped, N118 denominator, N084a link, Divya helps with the Guntur year-end review, F1 cites the 1991 report). Earlier: c2, 2026-12-07 (c1 Gemini draft 2026-11-24; review_c1 ADOPT WITH FIXES, 1 H + 10 M fixed: H1 plain words (short forms hyphenated with full forms, every term one plain line, five confusion points); M1 warm-up answers D01b homework and preview; M2 story to South Bank's Guntur branch (Divya, Sahana, officer Prakash; Subba Rao, Krishna Hardware, Mr. Ravi); M3 erosion jumps only for an account already N-P-A; M4 cane-loan N-P-A date and ageing by dates; M5 "lower of limit and drawing power"; M6 borrower-wise covers the borrower's bonds the bank holds; M7 guarantee shelters the shelf, not the income, and S-M-A two below C-R-I-L-C size; M8 template lines replaced; M9 new greeting / goodbye, provision preview; M10 fact sheet repaired. Lows: L1 book trap card + line N028b; L2 card at N045; L3 no digits spoken; L4 rule card named in full, no dashes in N111; L5 leased-asset card at N028a; L6 card at N081; L7 homework moved to a 31 May due date, practice Q9–Q10 added; L8 header and map_nodes. No Low skipped). Lessons up to 18–20 min (owner, 2026-12-07).
 - **pq9 (2026-12-14) LOCKED: past-question pass, batch 9** (Gemini audit + edits checked by Claude; `course/bfm/_batches/review_pastq9.md` 0 H / 5 M / 13 L fixed).
 * Plan: course/bfm/D/plans_D.md §D02 (v3 additions (1)–(3)). Course order v4: D01b → D02 → D03 → D04.
@@ -232,7 +233,7 @@ N047 · Count exact days, thirty at a time, never calendar months.
 > 1 B: box "Count 30 / 60 / 90 exact days" [F19]
 
 
-N048 · Count the due date itself as day one: thirty days finish on twenty-ninth April, so at day-end on thirtieth April, day thirty-one, it moves into SMA one.
+N048 · April has thirty days. At day-end on thirtieth April, thirty full days of being overdue are complete: SMA one.
 > 1 N: "31 Mar + 30 d = 30 Apr (SMA-1)" [F19]
 
 
@@ -252,7 +253,7 @@ N052 · Your turn. An EMI due thirtieth June stays unpaid, and July has thirty-o
 > 1 C: "Your turn: due 30 Jun → SMA-1 date?" [F19] · 2 H: 15 s · H: 8 s
 
 
-N053 · Thirtieth July, day thirty-one, counting thirtieth June as day one.
+N053 · Thirtieth July. Thirty exact days from thirtieth June end at day-end on thirtieth July.
 > 1 N: "30 Jun + 30 d = 30 Jul (SMA-1)" [F19]
 
 
@@ -568,7 +569,7 @@ N119 · Paddy is standard: it needs two seasons. The card is NPA. And security u
 N119a · Now a full case, with no options, the way June twenty twenty-six set two of them. South Bank's Guntur branch, review date thirty-first December twenty twenty-six.
 > 1 S: case board "South Bank Guntur · review 31 Dec 2026 · no options"
 
-N119b · Account one: a four-crore term loan with an instalment due on thirtieth June twenty twenty-six, still unpaid. Remember July and August both have thirty-one days. Give the SMA one, SMA two, and NPA dates, and say whether it goes to CRILC. Pause the video if you want a moment with your calculator.
+N119b · Account one: a four-crore term loan with an instalment due on thirtieth June twenty twenty-six, still unpaid. Remember July and August both have thirty-one days. Give the SMA one, SMA two, and NPA dates, and say whether it goes to CRILC. Your calculator, your pace; pause whenever you need to.
 > 1 N: "A1: ₹4 cr term loan · due 30 Jun 2026 unpaid → SMA-1? SMA-2? NPA? CRILC?" · H: 14 s
 
 N119c · SMA one on thirtieth July, SMA two on twenty-ninth August, NPA on twenty-eighth September. Count thirty, sixty, and ninety days from the due date. And four crore is under the five-crore CRILC line, so it is not reported there, unless the borrower owes the bank five crore or more in all.
@@ -585,9 +586,6 @@ N119f · Account three: the same trader also has a regular fifteen-lakh car loan
 
 N119g · The car loan turns NPA with him, borrower-wise. The bill under the letter of credit stays standard, because its issuing bank has assured payment.
 > 1 N: "Car loan → NPA (borrower-wise) · LC bill → standard" [F10]
-
-N119s · Take a short breath before we run the final exam checks.
-> 1 N: (cue to write: Gemini line) · H: 3 s
 
 N119h · Five quick ones in exam forms before the map.
 > 1 C: round title "Five questions · exam forms"
@@ -639,7 +637,7 @@ N123 · Provision rates come next class; restructured loans in the case-study cl
 > 1 N: scope note "Next: provisioning · then: case study and upgrades"
 
 
-N124 · Before next class, recall those three rules without peeking, and take an instalment due thirty-first May: find its SMA one, SMA two, and NPA dates.
+N124 · Before next class, write those three headings from memory, and take an instalment due thirty-first May: find its SMA one, SMA two, and NPA dates.
 > 1 C: homework card "Sketch 3 nodes · Due 31 May → SMA-1? SMA-2? NPA?"
 
 

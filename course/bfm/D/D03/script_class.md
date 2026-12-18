@@ -1,4 +1,5 @@
 # D03 · "Putting a rupee price on credit risk" · CLASS EDITION (script c3 locked, 2026-12-07, with cue sheet)
+* Craft: 2026-12-18, live-lecture pass (Gemini, skill caiib-live-lecture-craft v2) checked by Claude; content review `course/bfm/_batches/craft_all/review_D.md`, all fixes applied. **LOCKED (craft).**
 * Status: **c4 locked (13 Dec 2026, batch 9)**: strict Gemini listen-and-adjust → 9/9 (`gemini_edits_batch9.md`), every edit checked; content review `course/bfm/_batches/review_batch9.md` 0 H / 0 M / 1 L fixed (UFCE band cut-offs now spoken). Previous version kept as `script_class_c3.md`. Earlier: c3 locked, 2026-12-07 (review_c2 ADOPT WITH FIXES, 1 M + 6 L fixed: M1 C-R-E-R-H spoken as C-R-E residential housing; L1 ten-basis-point option only without currency data (CRM 58(7)); L2 N016; L3 fact sheet F21 / F49; L4 N072 "Suppose"; L5 thirty-day review period; L6 assets charged to the bank. c2: c1 Gemini draft 2026-11-24; review_c1 ADOPT WITH FIXES, 1 H + 12 M fixed: H1 plain words (short forms hyphenated with full forms, every term one plain line, five confusion points); M1 branch-moment opening, D02 homework answered, Krishna Hardware's day-one provision (N046c); M2 story to South Bank's Guntur branch (Divya, Sahana, Prakash; Ongole Granites, Tenali Paper Mills, Mangalagiri Tools); M3 ageing by time in doubtful with a date sum (N055a–N055d, N062, N070a); M4 the two ten-per-cent tests (N047a–N047c); M5 wilful default defined, twenty-five lakh kept off the provision (N067–N068); M6 book traps on cards and N070b–N070c; M7 delayed plans, countercyclical buffer, floating provisions, E-C-L cut to two lines, N074 cut (card kept on N069); M8 retail, card, paddy lines and "rates are minimums"; M9 template lines replaced; M10 new greeting / goodbye; M11 practice Q4 moved to FY 2025-26; M12 fact sheet repaired. Lows: L1 no digits or dashes spoken; L2 header; L3 via H1; L4 via N060 / N060a; L5 leased-asset card on N047; L6 card on N058a; L7 map_nodes, numericals and practice updated. Skipped: L8 claims.csv (D01–D02 c3 carry none; the repaired fact sheet holds every source); L9 done (review_pending.md deleted, voice files rebuilt). Fraud lines moved to the start of Chapter 3 so Chapter 2 stays near six minutes). Lessons up to 18–20 min (owner, 2026-12-07).
 - **pq9 (2026-12-14) LOCKED: past-question pass, batch 9** (Gemini audit + edits checked by Claude; `course/bfm/_batches/review_pastq9.md` 0 H / 5 M / 13 L fixed).
 * Plan: course/bfm/D/plans_D.md §D03 (v3 depth additions (1)–(4): full standard-asset table by sector; infrastructure-escrow sub-standard rate; definition of "unsecured exposure"; UFCE incremental provisioning card). Course order v4: D02 → D03 → D04.
@@ -348,7 +349,7 @@ N055a · Now the age trap. An NPA spends its first twelve months as sub-standard
 > 1 S: ladder: sub-standard (12 months) → doubtful clock starts [F24]
 
 
-N055b · A loan turned NPA on thirty-first March twenty twenty-five. Balance one crore twenty lakh, security eighty lakh. What is the provision on thirty-first December twenty twenty-six? Pause the video if you want a moment with your calculator.
+N055b · A loan turned NPA on thirty-first March twenty twenty-five. Balance one crore twenty lakh, security eighty lakh. What is the provision on thirty-first December twenty twenty-six? Press it through yourself first, and pause me if you're mid-way.
 > 1 C: card "NPA 31 Mar 2025 · ₹120 L · security ₹80 L · on 31 Dec 2026?" · 2 H: 15 s · H: 12 s
 
 
@@ -476,7 +477,7 @@ N070c · Hiding stress now draws whatever higher provision and penalty RBI decid
 > 1 C: card "RSA 21: concealment / evergreening → higher provisioning + penalty at RBI's discretion" [F45, F47]
 
 
-N072 · Your turn. Suppose Ongole slips to doubtful one, balance one hundred lakh, security sixty lakh. Work out its accelerated provision. Pause the video if you want a moment with your calculator.
+N072 · Your turn. Suppose Ongole slips to doubtful one, balance one hundred lakh, security sixty lakh. Work out its accelerated provision. Run the keys once on your own; I can wait if you pause.
 > 1 S: calculator prompt · 2 N: "Your turn: D1 accelerated · ₹100 L · security ₹60 L" · 3 H: 15 s · H: 12 s
 
 
@@ -572,7 +573,7 @@ N086b · Until used, they reduce net NPA or count in Tier two, within the one po
 > 1 N: "Net from gross NPAs OR Tier 2 (within 1.25% cap)" [F40]
 
 
-N087 · Let us work out PCR. Gross NPAs four hundred crore, specific provisions two sixty crore, floating provisions not in Tier two twenty crore, plus fifteen crore of standard provisions on the books.
+N087 · Let us work out PCR. Gross NPAs four hundred crore, specific provisions two sixty crore, floating provisions not counted in Tier two, twenty crore, plus fifteen crore of standard provisions on the books.
 > 1 S: calculator · 2 N: "GNPA ₹400 cr · specific ₹260 cr · floating ₹20 cr · standard ₹15 cr" (distractor)
 
 
@@ -626,7 +627,7 @@ N092f · Step two: what is the provision on account two?
 N092g · Eight lakh. Unsecured, sub-standard, past six months, under the accelerated table: forty per cent of twenty.
 > 1 N: "Accelerated sub-std unsecured 6–12 m: 40 % × 20 = 8 L ✓" [F34]
 
-N092h · Step three: what is account three's asset class and provision? Pause the video if you want a moment with your calculator.
+N092h · Step three: what is account three's asset class and provision? Stop the video here if you'd like to press the keys yourself.
 > 1 N: "Step 3: A3 shelf + provision?" · H: 14 s
 
 N092i · Sixty lakh. Sub-standard ended on thirty-first March twenty twenty-five; twenty-one months in doubtful makes it D-two. Unsecured forty lakh in full, plus fifty times forty per cent, twenty lakh.
@@ -644,7 +645,7 @@ N092l · Step five: take those three NPA accounts, twenty, ninety, and ten lakh,
 N092m · Gross NPA: twenty plus ninety plus ten is one hundred twenty lakh. Provisions: eight plus sixty plus ten is seventy-eight lakh. Net NPA: forty-two lakh. PCR: seventy-eight divided by one hundred twenty, times one hundred, is sixty-five per cent. Account one's standard provision stays out of all of it.
 > 1 N: "Gross 120 · provisions 78 · net 42 · PCR 78 ÷ 120 = 65 % ✓" [F38, F39]
 
-N092o · Take a short breather before our five quick exam questions. First, three statements. Statement one: an individual housing loan carries zero point two five per cent. Statement two: a teaser-rate home loan carries two per cent at the start. Statement three: a CRE residential housing loan carries one per cent. Which are correct?
+N092o · Five more now, shaped the way the exam shapes them. First, three statements. Statement one: an individual housing loan carries zero point two five per cent. Statement two: a teaser-rate home loan carries two per cent at the start. Statement three: a CRE residential housing loan carries one per cent. Which are correct?
 > 1 N: "Q1: housing 0.25 % · teaser 2 % · CRE-RH 1 % — which correct?" · H: 8 s
 
 N092p · One and two. CRE residential housing carries zero point seven five per cent; one per cent is ordinary CRE.
@@ -668,7 +669,7 @@ N092u · Four: an unsecured infrastructure loan with an escrow, to a company wit
 N092v · Twenty-five per cent. The escrow's twenty per cent is lost under the accelerated table.
 > 1 N: "25 % ✓" [F34, F22]
 
-N092w · Fifth, no options: South Bank has five hundred crore lent to a borrower who owes eighteen hundred crore across lenders. No plan is in place three hundred sixty-five days after the review period began. What is the extra provision? Pause the video if you want a moment with your calculator.
+N092w · Fifth, no options: South Bank has five hundred crore lent to a borrower who owes eighteen hundred crore across lenders. No plan is in place three hundred sixty-five days after the review period began. What is the extra provision? Take the time you need on the calculator, and pause me if it helps.
 > 1 N: "Q5: exposure ₹500 cr · borrower ₹1,800 cr · no plan by day 365 → extra provision?" · H: 14 s
 
 N092x · One hundred seventy-five crore. Twenty per cent after the first hundred and eighty days, plus fifteen more: thirty-five per cent of five hundred.
@@ -693,7 +694,7 @@ N097 · Next class works a full NPA case with guarantee cover from ECGC or CGTMS
 > 1 C: preview card ("Next: multi-borrower case · ECGC / CGTMSE cover · IBC & NARCL")
 
 
-N097a · Hold one question until then: when a bad loan has both security and a guarantee, which comes off first.
+N097a · Hold one question until then: when a bad loan has both security and a guarantee, which comes off first?
 > 1 C: card "Security first, or guarantee first?"
 
 

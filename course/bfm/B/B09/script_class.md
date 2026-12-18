@@ -1,4 +1,5 @@
 # B09 · "Who watches the dealers: market risk organised and controlled" · CLASS EDITION (script c1, with cue sheet)
+* Craft: 2026-12-18, live-lecture pass (Gemini, skill caiib-live-lecture-craft v2) checked by Claude; content review `course/bfm/_batches/craft_all/review_B2.md`, all fixes applied. **LOCKED (craft).**
 
 - **c1.1 (2026-12-15)**: re-based on RBI's Guidance Note of 28 Nov 2025 (the 2002 note is repealed): four tiers with the
   market risk group, RMC approves limits, mandatory leave (14 days = old), five report qualities unranked; round Q4, Q5, Q8 replaced.
@@ -95,7 +96,7 @@ N016 · Watch out for an old textbook slip that says derivative credit risk aris
 N016a · So if an exam question lists several swaps with plus and minus values, add only the positive ones to get current credit exposure.
 > 1 N: "credit exposure = sum of positive MTM only" [F5]
 
-N017 · Pause and check yourself: what are the four market-risk factors in the Basel definition?
+N017 · Check yourself: what are the four market-risk factors in the Basel definition?
 > 1 S: four empty arrows · H: 4 s
 
 N018 · Interest rates, exchange rates, equity prices, and commodity prices. Hold one clean rule for this opening section: price risk moves on four factors, rates, currencies, shares, and commodities; inside the trading book, downgrades hit bond prices, and a derivative carries credit risk only when its value is positive to you.
@@ -109,7 +110,7 @@ N019 · Now that you know what moves prices on Kiran's screen, let us meet the p
 N020 · RBI issued a fresh Guidance Note on Market Risk Management on twenty-eight November twenty twenty-five for all commercial banks, including small finance banks, payments banks, and local area banks, and repealed the old two thousand two note. Old two thousand two figures still float around in older practice books, and I will flag every one of them as we go.
 > 1 C: card "Guidance Note on Market Risk Management, 28 Nov 2025 · the 2002 note repealed" [F1] · 2 S: the staircase appears, steps blank
 
-N021 · The ideal governance structure runs four tiers from top to bottom: the Board, the Risk Management Committee, the Asset Liability Management Committee, ALCO, and the market risk group, or middle office. Which tier at the top sets the bank's overall risk limits?
+N021 · The ideal governance structure runs four tiers from top to bottom: the Board, the Risk Management Committee, the Asset Liability Management Committee, ALCO, and the market risk group, or middle office. Which of these four tiers sets the bank's overall risk limits?
 > 1 S: the four steps fill "Board · R-M-C · ALCO · market risk group / middle office" [F6] · H: 4 s
 
 N022 · The Board. It holds overall responsibility, decides the risk management policy, and sets the limits for liquidity, interest rate, foreign exchange, and equity price risks, along with review, reporting, and audit standards.
@@ -134,15 +135,15 @@ N028 · The back office also owns two vital checks on accounts and prices: timel
 > 1 C: list card "back office: confirmations · nostro and vostro reconciliation · independent rates · limit reports · payments under dual control" [F13]
 
 N028a · It also checks limit usage independently from settlement records alongside the middle office's daily risk watch, and clears every payment under at least dual control, meaning two pairs of hands.
-> 1 N: (cue to write: Gemini line)
+> 1 N: "It also checks limit usage"
 
 N029 · Dealers in the front office sign a written undertaking to obey the dealing-room manual, starting with the codes of conduct of FEDAI, the Foreign Exchange Dealers' Association of India, and FIMMDA, the Fixed Income Money Market and Derivatives Association, plus all internal and RBI limits.
 > 1 C: card "dealer's undertaking: FEDAI and FIMMDA codes · limits · approved brokers · no gifts · hours" [F12]
 
 N029c · That manual also binds dealers to use only brokers from the RMC-approved panel, accept no gifts from brokers, respect dealing hours and overnight cut-offs, and keep deals confidential.
-> 1 N: (cue to write: Gemini line)
+> 1 N: "That manual also binds dealers"
 
-N029a · Watch two broker rules that exam statements like to twist: a broker acts only as an intermediary and never deals as a principal, broker notes must reach the back office the same day, and brokerage is paid only by the back office.
+N029a · Watch three broker rules that exam statements like to twist: a broker acts only as an intermediary and never deals as a principal, broker notes must reach the back office the same day, and brokerage is paid only by the back office.
 > 1 C: card "broker = intermediary, never principal · notes to back office by close of business" [F12]
 
 N029b · And if the dealing room takes proprietary trading positions on the bank's own account, it may do so only inside a discretionary limit granted by the Risk Management Committee.
@@ -188,12 +189,12 @@ N041 · The Risk Management Committee approves them, and the middle office monit
 > 1 S: the limits board beside Kiran's screen, empty · H: 5 s
 
 N041a · Now let us look at the limits themselves. What kinds of limits would you put on Kiran's desk?
-> 1 N: (cue to write: Gemini line) · H: 4 s
+> 1 N: "Now let us look at" · H: 4 s
 
 N042 · Three core kinds. First, a sensitivity limit, such as basis point value, capping how much the book loses for a one-hundredth of a percent rate move. Second, a VaR limit, capping how large a bad day may be. Third, a stop-loss or action trigger, forcing a cut once losses reach a preset amount. Extra limits like basis-risk limits sit inside the product programme.
 > 1 C: limits board fills "sensitivity (B-P-V) · VaR · stop-loss" [F15] · 2 N: "B-P-V: Module C later; VaR: next class"
 
-N043 · RBI's twenty twenty-five note makes sensitivity limits and VaR limits mandatory for every marked-to-market trading activity, measured daily on systems that compute sensitivities daily, along with operational stop-loss or action triggers approved by top management within the Risk Management Committee's overall policy limits.
+N043 · RBI's twenty twenty-five note makes sensitivity limits and VaR limits mandatory for every marked-to-market trading activity, with trades booked on systems that compute sensitivities every day, along with operational stop-loss or action triggers approved by top management within the Risk Management Committee's overall policy limits.
 > 1 C: rule card "compulsory: sensitivity + VaR limits · measured daily · stop-loss on every M-T-M activity, approved by top management" [F15]
 
 N044 · Limit requests go annually to the Risk Management Committee, which judges the front office's capacity, internal controls, audit ratings, and past revenues before approving them.
@@ -351,8 +352,8 @@ N089 · FEDAI and FIMMDA. If a who-does-what question slipped, revisit the three
 
 ## The floor from memory
 
-N090 · Before we leave the dealing floor tonight, walk calmly back over the four anchors we built.
-> 1 M: the lesson-map skeleton, four empty nodes · H: 4 s
+N090 · Before we leave the dealing floor, four boxes sit empty on tonight's map. What goes in each one? Say all four to yourself before I fill them in.
+> 1 M: the lesson-map skeleton, four empty nodes · H: 6 s
 
 N091 · First, think of market risk as price risk across rates, currencies, shares, and commodities, remembering that trading-book downgrades hit prices and derivatives expose you to credit risk only when their value is positive to you.
 > 1 M: node 1 fills · H: 4 s

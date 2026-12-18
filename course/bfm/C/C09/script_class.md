@@ -1,4 +1,5 @@
 # C09 · "Options: choice, premium, and payoff" · CLASS EDITION (script c4, with cue sheet)
+* Craft: 2026-12-18, live-lecture pass (Gemini, skill caiib-live-lecture-craft v2) checked by Claude; content review `course/bfm/_batches/craft_all/review_C2.md`, all fixes applied. **LOCKED (craft).**
 * Status: **c4 locked (13 Dec 2026, batch 8)**: strict Gemini listen-and-adjust 7/7 → 9/9 (`gemini_edits_batch8.md`), every edit checked (MIBOR = Mumbai Interbank Outright Rate; recall lines varied); content review `course/bfm/_batches/review_batch8.md` 0 H / 1 M / 2 L fixed (recall reveal moved after the hold). Previous version kept as `script_class_c3.md`. Earlier: **c3 (2026-12-07): reviews c1, c2 (ADOPT WITH FIXES), fixes applied; LOCKED.**
 - **pq8 (2026-12-14) LOCKED: past-question pass, batch 8** (Gemini audit + edits checked by Claude; `course/bfm/_batches/review_pastq8.md` 0 H / 5 M / 11 L fixed).
 * Plan: course/bfm/C/plans_C.md §C09 (v4 split: C08 = basics/forwards/futures; C08b = FRAs/swaps; C09 = options; C09b = RBI derivative rules & 2025–26 changes; v3 additions: premium = intrinsic + time value & drivers, structured vs vanilla & embedded options, option basics incl. max loss, moneyness for calls & puts separately, European vs American incl. India's exchange style, option payoff case set incl. covered call).
@@ -86,7 +87,7 @@ N027 · Which style do India's exchange-traded currency options and equity optio
 N028 · European. Exchange currency and equity options in India are European, and so are RBI's plain-vanilla, meaning standard no-frills, OTC options for users.
 > 1 N: "India: exchange currency (7 pairs) & stock options (CE/PE) = European · RBI OTC options for users = European (RMIBD 2.2, 3.2(i))" [F7, F8]
 
-N029 · Seven currency pairs trade there, in standard lots of one thousand units of the base currency, such as one thousand dollars, with premium and settlement in rupees.
+N029 · Seven currency pairs trade there, in lots of one thousand dollars, euros or pounds, or one lakh yen for the yen-rupee pair, with premium and settlement in rupees.
 > 1 N: "USD-INR, EUR-INR, GBP-INR, JPY-INR, EUR-USD, GBP-USD, USD-JPY · ≤ 12 months · cash-settled in INR · INR pairs at FBIL Reference Rate · premium in INR · lot USD 1,000 (NSE spec)" [F7]
 
 N030 · Quick check on option basics. First: who carries the binding obligation in an option contract?
@@ -433,5 +434,5 @@ N112a · Work out his net result if the shares fall to four hundred fifty at exp
 N113 · Next class opens RBI's derivative rulebook to test whether a bank may rebook an exporter's cancelled forward in November twenty twenty-six.
 > 1 C: next-class teaser "Forward cancelled, Nov 2026: rebook allowed or barred?"
 
-N114 · Every right has its price, and you can count it now. Take a breather; next class, we open the rulebook behind it.
+N114 · Every right has its price, and you can count it now. Keep that thought; next class, we open the rulebook behind it.
 > 1 S: end card "See you in the next class"

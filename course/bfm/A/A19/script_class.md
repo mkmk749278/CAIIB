@@ -1,4 +1,5 @@
 # A19 · "Borrowing from abroad: ECB, depository receipts, and overseas bonds" · CLASS EDITION (script c3, with cue sheet)
+* Craft: 2026-12-18, live-lecture pass (Gemini, skill caiib-live-lecture-craft v2) checked by Claude; content review `course/bfm/_batches/craft_all/review_A2.md`, all fixes applied. **LOCKED (craft).**
 * Status: **c3 locked (2026-12-12, batch 4)**: strict Gemini listen-and-adjust 7/7 → 9/9 (`gemini_edits_batch4.md`), every edit checked; content review `course/bfm/_batches/review_batch4.md` 0 H / 0 M / 1 L, fixed (N073 recall line); Claude moved Gemini's inline holds into the cues (two-question checks hold 8 s). Previous version kept as `script_class_c2.md`. Earlier: **c2 locked**, 2026-11-24: Gemini draft c1 (skill + Deep Research, gate PASS, 18 primary links), cross-model review by Claude (`review_c1.md`). c1, 2026-11-24.
 - **pq4 (2026-12-14) LOCKED: past-question pass, batch 4** (Gemini audit + edits checked by Claude; `course/bfm/_batches/review_pastq4.md` 0 H / 5 M / 13 L fixed).
 * Plan: course/bfm/A/plans_A.md §A19 (all 10 v3 depth additions covered). Course order v4: A18 → A19 → A19b.
@@ -85,7 +86,7 @@ N017 · Notice the trap: the old seven-fifty-million per financial year cap and 
 N017a · Both caps are old-paper favourites. The borrowing limit was asked in July twenty twenty-four, and an option of seven-fifty-million was still on offer in June twenty twenty-six; the seven-to-one ratio, which applied to loans from a foreign equity holder, came up in July twenty twenty-four. So read every limit question against today's rule.
 > 1 N: 'Asked: limit Jul 2024 · 750M option Jun 2026 · 7:1 foreign equity holder Jul 2024' [F14]
 
-N018 · A manufacturer has audited standalone net worth of four hundred fifty million dollars, and existing domestic loans of two hundred fifty million. Maximum ECB? Pause the video if you want a moment with your calculator.
+N018 · A manufacturer has audited standalone net worth of four hundred fifty million dollars, and existing domestic loans of two hundred fifty million. Maximum ECB? Take the time you need on the calculator, and pause me if it helps.
 > 1 S: sum card 'NW USD 450M · Domestic debt USD 250M (illustrative)' [F25] · H: 10 s
 
 N019 · Three hundred percent means times three: press four-five-zero times three, equals one thousand three hundred fifty million total debt. Minus two-five-zero domestic debt gives one thousand one hundred million.
@@ -94,7 +95,7 @@ N019 · Three hundred percent means times three: press four-five-zero times thre
 N020 · Compare Limb A, one thousand million, against Limb B, one thousand one hundred million. Take the higher figure: one thousand one hundred million dollars.
 > 1 N: 'max(1,000M, 1,100M) = USD 1,100M' [F25] · 2 B: box 'USD 1,100M'
 
-N021 · Your turn. Net worth two hundred fifty million dollars; existing domestic loans one hundred fifty million. What is the maximum ECB? Pause the video if you want a moment with your calculator.
+N021 · Your turn. Net worth two hundred fifty million dollars; existing domestic loans one hundred fifty million. What is the maximum ECB? Pause and work it out.
 > 1 S: Your Turn card 'NW USD 250M · Domestic debt USD 150M (illustrative)' [F26] · H: 10 s
 
 N022 · Three hundred percent of two-five-zero is seven-fifty; minus one-fifty equals six hundred million. Compare with one billion: higher is one billion dollars.
@@ -283,7 +284,7 @@ N073a · Before the round, one branch case built the way recent papers build the
 N073b · Godavari Forgings Limited, an auto-axle maker in Pune, banks with South Bank. Its last audited standalone balance sheet shows paid-up equity of one hundred twenty million dollars, free reserves of one hundred eighty million, and domestic term loans of one hundred forty million. No ECB yet.
 > 1 S: case card 'Godavari Forgings · South Bank · equity USD 120M · reserves 180M · domestic loans 140M · ECB nil (illustrative)'
 
-N073c · Step one: find its net worth, then its maximum ECB. Pause the video if you want a moment with your calculator.
+N073c · Step one: find its net worth, then its maximum ECB. Work it on your own first; the pause button is yours.
 > 1 S: 'Step 1 · Net worth → max ECB?' · H: 12 s
 
 N073d · Net worth: one-two-zero plus one-eight-zero equals three hundred million dollars. Three hundred percent of three hundred million equals nine hundred million total debt; minus one-four-zero leaves seven hundred sixty million. The other limb is one billion, so the higher figure, one billion dollars, is the limit.
@@ -355,7 +356,7 @@ N077 · Foreign equity investment comes next class. Homework: calculate LSF for 
 N078 · Next class, we cross the equity lane of this bridge: telling FDI from FPI when a Singapore investor funds an Indian startup.
 > 1 S: card face down 'Next Class · Foreign Investment (NDI Rules)'
 
-N079 · That finishes our bridge for overseas borrowing and receipts. Put the notebook away, rest well, and we'll cross the equity lane next.
+N079 · That finishes our bridge for overseas borrowing and receipts. Put the notebook away and rest well.
 > 1 S: notebook light dims
 
 

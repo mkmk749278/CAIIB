@@ -1,4 +1,5 @@
 # A18 · "Residency and loans to NRIs: case" · CLASS EDITION (script c5, with cue sheet)
+* Craft: 2026-12-18, live-lecture pass (Gemini, skill caiib-live-lecture-craft v2) checked by Claude; content review `course/bfm/_batches/craft_all/review_A2.md`, all fixes applied. **LOCKED (craft).**
 * Status: **c5 locked (2026-12-12, batch 4)**: strict Gemini listen-and-adjust 7/8 → 9/9 (`gemini_edits_batch4.md`), every edit checked; content review `course/bfm/_batches/review_batch4.md` 0 H / 0 M / 2 L, fixed (N062 'this tax year'; N077 'three topics'). Previous version kept as `script_class_c4.md`. Earlier: **c4 locked**, 2026-12-06: IIBF-book check: new Chapter 4 (NRI property, debt routes, firm capital, don'ts; F26–F33), independent review `review_c4.md` ADOPT WITH FIXES, Medium and Lows applied (`c4_changes.md`). **c2 locked**, 2026-11-24: Gemini draft c1 (skill + Deep Research), cross-model review by Claude (`review_c1.md`: key rows checked in the RBI text, fixes applied). c1, 2026-11-24.
 - **pq4 (2026-12-14) LOCKED: past-question pass, batch 4** (Gemini audit + edits checked by Claude; `course/bfm/_batches/review_pastq4.md` 0 H / 5 M / 13 L fixed).
 * Plan: course/bfm/A/plans_A.md §A18 (all 7 v3 depth additions covered: barred end-uses incl. TDR, no repatriation, no FX benefit on third-party loans, repayment sources, no early withdrawal of pledged deposit, housing loan repayment incl. rent & no NRE/FCNR credit / stage-linked disbursal, and Income-tax Act 2025 residency citations). Course order: A17 → A18 → A19.
@@ -327,7 +328,7 @@ N072a · Now a second branch case, in today's style, where you work out every fi
 N072b · Meet Mrs Farida, an Indian citizen living in Dubai, with no days in India this tax year and no tax to pay anywhere else. She earns nine point five lakh rent from a Bengaluru house, eleven point five lakh profit from a consulting firm controlled from India, and forty-five lakh salary in Dubai.
 > 1 B: write "Mrs Farida · Dubai · 0 days · rent ₹9.5 L · India-controlled consulting ₹11.5 L · Dubai salary ₹45 L"
 
-N072c · Step one. What is her Indian-source income, her Income-tax status, and the income India taxes? Pause the video if you want a moment with your calculator.
+N072c · Step one. What is her Indian-source income, her Income-tax status, and the income India taxes?
 > 1 N: "Step 1: Indian income? status? taxed?" · H: 10 s
 
 N072d · Nine point five plus eleven point five: twenty-one lakh. Above fifteen lakh, and she isn't resident under the normal tests, so she is a Deemed Resident under section six, sub-section seven, and so RNOR. India taxes the twenty-one lakh; the Dubai salary stays outside.
@@ -339,7 +340,7 @@ N072e · Step two. Her brother Rahul, an Indian citizen working in Singapore, vi
 N072f · This year: forty-five plus fifty plus forty, one hundred and thirty-five days. Four years before: ninety-five plus one-ten plus eighty-five plus one-oh-five, three hundred and ninety-five, which clears three hundred and sixty-five. His Indian income is above fifteen lakh, so the one-twenty-day test applies, and he meets it: resident. And with under one-eighty-two days, he is RNOR.
 > 1 S: keys "45 + 50 + 40 = 135 · 95 + 110 + 85 + 105 = 395" · 2 N: "120-day test met → resident · < 182 → RNOR ✓" [F8, F10]
 
-N072g · Step three. Mrs Farida buys a Bengaluru flat for sixty-eight lakh, plus four point seven six lakh stamp duty and registration. At South Bank's lending desk: Pause the video to work all three: the largest housing loan, the margin, and her total cash outlay?
+N072g · Step three. Mrs Farida buys a Bengaluru flat for sixty-eight lakh, plus four point seven six lakh stamp duty and registration. At South Bank's lending desk, work out all three: the largest housing loan, the margin, and her total cash outlay.
 > 1 N: "Step 3: flat ₹68 L + ₹4.76 L stamp duty" · H: 10 s
 
 N072h · Stamp duty stays out. Sixty-eight lakh is in the eighty per cent slab: eighty per cent of sixty-eight lakh is fifty-four point four lakh. Margin: sixty-eight minus fifty-four point four, thirteen point six lakh. Add the stamp duty she pays herself: eighteen point three six lakh in cash.
@@ -357,7 +358,7 @@ N072j · Yes, up to the foreign exchange she paid, EMIs from NRE included, for u
 N073 · Back to our opening question: Vikram is resident under FEMA on one November, not automatically under Income-tax, so his NRE converts immediately.
 > 1 S: opening button resolves: "Resident under FEMA only ✓" [F3, F22]
 
-N073a · Before the mixed check, a past-exam round of four.
+N073a · Before we recall the whole class, a past-exam round of four.
 > 1 S: past-exam round board "four questions"
 
 N073b · One, a mini-case. Priya, an Indian citizen, leaves for Toronto on a one-year diploma course. Her status under FEMA the day she leaves?

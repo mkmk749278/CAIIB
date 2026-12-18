@@ -1,4 +1,5 @@
 # A09 · "Count the days" · CLASS EDITION (script c2, with cue sheet)
+* Craft: 2026-12-18, live-lecture pass (Gemini, skill caiib-live-lecture-craft v2) checked by Claude; content review `course/bfm/_batches/craft_all/review_A1.md`, all fixes applied. **LOCKED (craft).**
 
 - **pq2 (2026-12-14) LOCKED: past-question pass, batch 2** (Gemini audit + edits checked by Claude; `course/bfm/_batches/review_pastq2.md` 0 H / 10 M / 12 L fixed).
 - **Status**: **c5 locked (2026-12-12, batch 2)**: strict Gemini listen-and-adjust 7/7 → 9/9 (`gemini_edits_batch2.md`), every edit and figure checked; content review `course/bfm/_batches/review_batch2.md` ADOPT, no findings; N052 wording fixed by Claude. Previous version kept as `script_class_c4.md`. Earlier: **c4 locked**, 2026-12-06: IIBF-book check fixes (`c4_changes.md`: N013a UCP 37, N085a URR 7 / 11(b)). **c3 locked**, 2026-11-21: re-review c2 ADOPT WITH FIXES (0 H, 2 M), both Mediums and Lows 3–8, 10 applied (mechanical; no further round, per the reviewer). c2, 2026-11-21: every High and Medium of the three c1 reviews fixed (`review_ack_c1.md`). c1,
@@ -264,7 +265,7 @@ N062 · She ships on the eleventh. Eleven plus twenty-one is thirty-two. March h
 N063 · Now expiry, the twenty-eighth, comes first. But it's a Sunday, and Monday the twenty-ninth is a bank holiday. Her bank is simply closed.
 > 1 S: 28 circled · 2 S: 28 and 29 shaded "bank closed"
 
-N064 · For a closure like that, the expiry moves to the first banking day after: Tuesday the thirtieth. That's Article twenty-nine. Keep this line with you: holiday extends twenty-nine, cyclone freezes thirty-six, shipment never moves.
+N064 · For a closure like that, the expiry moves to the first banking day after: Tuesday the thirtieth. That's Article twenty-nine.
 > 1 S: arrow 28 → 30 on "Tuesday the thirtieth" · 2 C: card "Art. 29: bank where documents are presented closed on expiry / last presentation day → first following banking day" [F16]
 
 N065 · So, our opening question. For a holiday, yes, she gets more time. But one date never moves: the latest shipment date.
@@ -285,7 +286,7 @@ N068 · No. That's force majeure, Article thirty-six: events nobody can control,
 N069 · Her way out: an amendment of the expiry, agreed by the banks, and accepted by her.
 > 1 N: "remedy: amend the expiry (issuing bank · confirming bank, if any · beneficiary accepts)" [F17]
 
-N070 · Hold that line again: holiday extends twenty-nine, cyclone freezes thirty-six, shipment never moves.
+N070 · Put one line on the board now: holiday extends, twenty-nine; cyclone gives no extra day, thirty-six; shipment never moves.
 > 1 S: a small sun icon beside the holiday; the cloud fades
 
 N071 · One more rule from the dates and tolerances shelf. About or approximately in an LC allows ten per cent either way, on whatever it refers to.
@@ -306,7 +307,7 @@ N075 · No. Tuesday's closure is force majeure, Article thirty-six. A version of
 N075a · Now work a branch case in today's exam style. You sit on the confirming bank's side of the counter at an Indian branch. A Coimbatore garment exporter presents documents under a confirmed two hundred thousand US dollars CIF credit from a Frankfurt issuing bank. The credit is silent on the presentation period and silent on the insurance percentage. The bill of lading shows shipped on board Monday, the sixth of October twenty twenty-five. The credit expires Sunday, the twenty-sixth of October twenty twenty-five, and Monday, the twenty-seventh of October twenty twenty-five is a bank holiday. Your branch shuts on Saturdays and Sundays.
 > 1 S: title "Branch case · confirming bank" · card "USD 200,000 CIF · shipped Mon 6 Oct 2025 · expiry Sun 26 Oct · Mon 27 holiday · Sat/Sun closed"
 
-N075b · Step one: find the exporter's last valid day to present documents. First derive the twenty-one-calendar-day limit from the sixth of October, compare it with the expiry date, and then check the holiday rule. Pause if you want a moment.
+N075b · Step one: find the exporter's last valid day to present documents. First derive the twenty-one-calendar-day limit from the sixth of October, compare it with the expiry date, and then check the holiday rule. Give it a few seconds; pause if it helps.
 > 1 S: "Step 1: last day to present?" · H: 10 s
 
 N075c · The sixth of October plus twenty-one days is the twenty-seventh of October. Between expiry on the twenty-sixth of October and the twenty-one-day limit on the twenty-seventh of October, the earlier date is Sunday, the twenty-sixth of October. Sunday and Monday the twenty-seventh are ordinary closed days, not force majeure, so Article twenty-nine extends expiry to the first following banking day: Tuesday, the twenty-eighth of October twenty twenty-five.
@@ -315,10 +316,10 @@ N075c · The sixth of October plus twenty-one days is the twenty-seventh of Octo
 N075d · Step two: the insurance policy. The credit is silent on cover. What is the minimum insured amount in US dollars?
 > 1 S: "Step 2: minimum cover?" · H: 8 s
 
-N075e · two hundred and twenty thousand US dollars: one hundred and ten per cent of the CIF value. Two hundred thousand, times, one point one, equals. That's Article twenty-eight; anything below it is a discrepancy.
+N075e · Two hundred and twenty thousand US dollars: one hundred and ten per cent of the CIF value. Two hundred thousand, times, one point one, equals. That's Article twenty-eight; anything below it is a discrepancy.
 > 1 N: keys "200000 × 1.1 = 220,000" · "110 % of CIF (Art. 28)"
 
-N075f · Step three: the exporter presents complying documents at two in the afternoon on Tuesday, the twenty-eighth of October twenty twenty-five. What is your branch's last day to examine them and send any refusal notice? Remember you are closed on Saturdays and Sundays. Pause the video if you want a moment with your calculator.
+N075f · Step three: the exporter presents complying documents at two in the afternoon on Tuesday, the twenty-eighth of October twenty twenty-five. What is your branch's last day to examine them and send any refusal notice? Remember you are closed on Saturdays and Sundays. Stay on it a moment; stop me if you need longer.
 > 1 S: "Step 3: presented Tue 28 Oct, 2 PM · last day to refuse?" · H: 12 s
 
 N075g · Tuesday, the fourth of November twenty twenty-five. Counting five banking days following Tuesday the twenty-eighth: day one is Wednesday the twenty-ninth of October, day two Thursday the thirtieth of October, day three Friday the thirty-first of October, skip Saturday the first of November and Sunday the second of November, day four is Monday the third of November, and day five is Tuesday the fourth of November twenty twenty-five. And note: expiry on the twenty-eighth of October does not shorten your five-day checking clock.
@@ -398,7 +399,7 @@ N089g · The negotiating bank bears the risk; it should have negotiated under re
 N089h · Four, no-options numerical. A credit on CIF terms for one hundred and fifty thousand US dollars says nothing about the insurance percentage. What is the minimum insurance cover in US dollars?
 > 1 S: Q4 card "CIF USD 150,000 · cover silent" · H: 8 s
 
-N089i · one hundred and sixty-five thousand US dollars: one hundred and ten per cent of one hundred and fifty thousand.
+N089i · One hundred and sixty-five thousand US dollars: one hundred and ten per cent of one hundred and fifty thousand.
 > 1 N: "150000 × 1.1 = USD 165,000"
 
 N089j · Five, no-options date count. A branch with working hours ten to four, closed only on Sundays, receives documents at four-thirty in the afternoon on Thursday, the sixth of November twenty twenty-five. Pause the video to count it out: what is the last banking day to send a refusal notice?
@@ -427,7 +428,7 @@ N096 · Five banking days, one single notice, documents only. Third node: the do
 N097 · Invoice, bill of lading, insurance; ISBP is practice. Fourth node: the dates?
 > 1 M: node "documents" fills · H: 4 s
 
-N098 · Twenty-one calendar days, earlier limit wins; holiday extends twenty-nine, cyclone freezes thirty-six, shipment never moves. Fifth node: URR seven twenty-five?
+N098 · Twenty-one calendar days, earlier limit wins; holiday extends, twenty-nine; cyclone gives no extra day, thirty-six; shipment never moves. Fifth node: URR seven twenty-five?
 > 1 M: node "dates" fills · H: 4 s
 
 N099 · URR takes three banking days, never sees a document. That's the whole board.

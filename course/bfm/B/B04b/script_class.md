@@ -1,4 +1,5 @@
 # B04b · "Two mirrors: Pillar Two and Pillar Three" · CLASS EDITION (script c1, with cue sheet)
+* Craft: 2026-12-18, live-lecture pass (Gemini, skill caiib-live-lecture-craft v2) checked by Claude; content review `course/bfm/_batches/craft_all/review_B1.md`, all fixes applied. **LOCKED (craft).**
 
 - **c1 (2026-12-14)**: first full script, written by Claude from the fact sheet, with the past-question pass built in
   (four past-exam mentions, a case just before the round, a past-exam round of eight). Module B batch 2.
@@ -143,6 +144,12 @@ N036 · Then comes the paper itself. The Board-approved ICAAP document goes to R
 N037 · It has eight sections, running from the executive summary to how the bank uses the ICAAP inside daily decisions. RBI expects it to drive real capital allocation, pricing and budgets, not sit unread in a file.
 > 1 S: a document with eight tabs "summary · background · financial and capital position · capital adequacy · sensitivities and scenarios · aggregation · testing · use" [F25] · 2 B: underline "use"
 
+N037a · Check. Who bears the ultimate responsibility for a bank's ICAAP, and at what levels must it be prepared?
+> 1 N: "Check Who bears the ultimate" · H: 4 s
+
+N037b · The Board of Directors, and at two levels, solo and consolidated.
+> 1 N: "The Board of Directors and"
+
 N040 · So ICAAP is the bank's own forward-looking mirror, solo and consolidated, owned by the Board, and sent to RBI by the end of June.
 > 1 S: answer "✓ solo + consolidated" · 2 M: lesson-map node 2 "ICAAP · Board · all risks · document by end-June" · H: 1 s
 
@@ -168,6 +175,12 @@ N046 · If RBI is not satisfied, it can require capital above the minimum and se
 
 N047 · RBI can also hold direct dialogue with top management and bring in independent external experts to review the ICAAP.
 > 1 S: a meeting table "R-B-I · top management" · an outside expert badge [F19]
+
+N047a · Check. Who conducts the SREP, and can RBI ask one bank to hold more than the minimum ratio?
+> 1 N: "Check Who conducts the SREP" · H: 4 s
+
+N047b · RBI conducts it, and yes, it can, under Pillar Two.
+> 1 N: "RBI conducts it and yes"
 
 N050 · Hold both mirrors side by side: ICAAP is done by the bank, SREP is done by RBI, and RBI can require a Pillar Two capital add-on above the minimum.
 > 1 S: answer "✓ yes, a bank-specific add-on" · 2 M: lesson-map node 3 "SREP · R-B-I · add-on" · H: 1 s
@@ -209,6 +222,12 @@ N061 · Basel sets five guiding principles for Pillar Three disclosures: clear, 
 
 N062 · Basel allows one narrow exception: if a detail is genuinely proprietary or confidential, meaning commercially sensitive, a bank may withhold it, provided it gives the general picture and states that it withheld something and why.
 > 1 S: a window with one frosted pane, a note "withheld: why" [F32]
+
+N062a · Check. Which Pillar Three tables go out every quarter, and how many guiding principles does Basel set?
+> 1 N: "Check Which Pillar Three tables" · H: 4 s
+
+N062b · DF two, three and four, the capital adequacy table and the two credit risk tables. And five guiding principles.
+> 1 N: "DF two three and four"
 
 N065 · That is the shop window: Pillar Three is market discipline through disclosure, at least half-yearly, with DF two, three and four every quarter, and five guiding principles.
 > 1 S: answer "✓ 5" · 2 M: lesson-map node 4 "Pillar 3 · half-yearly · D-F 2–4 quarterly · 5 principles" · H: 1 s
@@ -270,16 +289,16 @@ N082 · The reverse stress test, starting from capital wiped out and working bac
 
 ## Rebuilding it
 
-N083 · Let the two mirrors and the shop window settle cleanly before you close the notebook.
+N083 · Let's rebuild the two mirrors and the shop window from memory. Say each part before I say it. Pillar Two: why does it exist, and whose job is each principle?
 > 1 M: the lesson-map skeleton, four empty nodes · H: 4 s
 
-N084 · Pillar Two reaches beyond Pillar One to cover every material risk, splitting its four principles cleanly: one and three for the bank, two and four for the supervisor.
+N084 · Pillar Two reaches beyond Pillar One to cover every material risk: principles one and three for the bank, two and four for the supervisor. The bank's mirror, and RBI's?
 > 1 M: node 1 fills · H: 4 s
 
-N085 · Through ICAAP, the Board steers a forward-looking self-assessment at both solo and consolidated levels and sends the document to RBI by the end of June; through SREP, RBI examines that work and can require an extra capital add-on.
+N085 · Through ICAAP, the Board steers a forward-looking self-assessment at solo and consolidated levels and sends the document to RBI by the end of June; through SREP, RBI examines that work and can require an extra capital add-on. And the shop window?
 > 1 M: node 2 fills · H: 4 s
 
-N086 · And Pillar Three opens the shop window for market discipline under five guiding principles, published at least every half year with disclosure tables DF two, three and four every quarter.
+N086 · Pillar Three: market discipline through disclosure under five guiding principles, at least every half year, with tables DF two, three and four every quarter. That's the map.
 > 1 M: node 3 fills · H: 4 s
 
 ## Close

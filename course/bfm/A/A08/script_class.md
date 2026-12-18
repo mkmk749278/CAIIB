@@ -1,4 +1,5 @@
 # A08 · "Paper you can trust" · CLASS EDITION (script c2, with cue sheet)
+* Craft: 2026-12-18, live-lecture pass (Gemini, skill caiib-live-lecture-craft v2) checked by Claude; content review `course/bfm/_batches/craft_all/review_A1.md`, all fixes applied. **LOCKED (craft).**
 
 - **pq2 (2026-12-14) LOCKED: past-question pass, batch 2** (Gemini audit + edits checked by Claude; `course/bfm/_batches/review_pastq2.md` 0 H / 10 M / 12 L fixed).
 - **Status**: **c4 locked (2026-12-12, batch 1)**: strict Gemini listen-and-adjust 7/7 → 9/9 (`gemini_edits_batch1.md`), every edit checked (give-aways and "real" removed, cues tidied); content review `course/bfm/_batches/review_batch1.md` ADOPT, 0 H / 0 M / 1 L, fixed. Previous version kept as `script_class_c3.md`. Earlier: **c3 locked**, 2026-11-21: re-review c2 ADOPT (`review_c2.md`), its Lows 1, 3–12 applied (Low 2 left out for length). c2, 2026-11-21: every High and Medium of the three c1 reviews fixed (`review_ack_c1.md`). c1,
@@ -319,7 +320,7 @@ N055c · Step one: who is the applicant, and who is the first beneficiary?
 N055d · The Dubai importer is the applicant, and the Mumbai trader is the first beneficiary; the Dubai bank is the issuing bank, and South Bank is the advising bank.
 > 1 N: labels "applicant", "issuing", "advising", "first beneficiary" on the diagram
 
-N055e · Step two: find the total dollar value transferred to both mills. For Mill A, enter six thousand, times, twelve, equals; for Mill B, enter four thousand, times, eleven point five, equals; then add the two totals. Pause if you want a moment on your calculator.
+N055e · Step two: find the total dollar value transferred to both mills. For Mill A, enter six thousand, times, twelve, equals; for Mill B, enter four thousand, times, eleven point five, equals; then add the two totals. Give the keys a go yourself before I go on.
 > 1 S: "Step 2: total transferred?" · keys "6000 × 12 =" · "4000 × 11.5 =" · "+" · H: 12 s
 
 N055f · Seventy-two thousand dollars for Mill A, plus forty-six thousand dollars for Mill B, equals one hundred eighteen thousand dollars transferred in total.
@@ -398,7 +399,7 @@ N062f · Question three, statement check: one, a deferred payment credit pays on
 N062g · Only one and three; acceptance signs a draft, deferred has none, and an LC can never call for a draft drawn on the applicant.
 > 1 N: ticks on 1 and 3, cross on 2 "no draft; never drawn on the applicant"
 
-N062h · Question four, short case without options: a Surat textile exporter receives an irrevocable credit for ninety thousand dollars allowing a fifteen percent pre-shipment advance with no warehouse receipt required. Name the credit type, and the maximum advance in dollars. Pause the video if you want a moment with your calculator.
+N062h · Question four, short case without options: a Surat textile exporter receives an irrevocable credit for ninety thousand dollars allowing a fifteen percent pre-shipment advance with no warehouse receipt required. Name the credit type, and the maximum advance in dollars. Try it on the calculator; stop the video if you need longer.
 > 1 S: Q4 card "$90,000 · 15 % advance · no receipt" · H: 12 s
 
 N062i · Red clause letter of credit, and thirteen thousand five hundred dollars; red is advance alone, green adds the warehouse receipt.

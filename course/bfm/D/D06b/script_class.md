@@ -1,4 +1,5 @@
 # D06b · "Interest rate risk 3: strategies, controls and IRRBB" · CLASS EDITION (script c2, with cue sheet)
+* Craft: 2026-12-18, live-lecture pass (Gemini, skill caiib-live-lecture-craft v2) checked by Claude; content review `course/bfm/_batches/craft_all/review_D.md`, all fixes applied. **LOCKED (craft).**
 * Status: c2, 2026-12-14: rewritten by Claude from the c1 Gemini draft (2026-11-24, never reviewed; kept as `script_class_c1.md`) with the past-question pass (pastq10: Gemini audit + edits checked by Claude). Content review: `course/bfm/_batches/review_pastq10.md`.
 - **pq10 (2026-12-14) LOCKED: past-question pass, batch 10** (Gemini audit + edits checked by Claude; c2 full rewrite of the unreviewed c1 draft, whole script reviewed; `course/bfm/_batches/review_pastq10.md` 1 H / 7 M / 17 L fixed).
 * Plan: course/bfm/D/plans_D.md §D06b (v4 split from D05 / D06). Course order v4: D05 → D06 → D06b → D07.
@@ -56,7 +57,7 @@ N009 · Keep everything overnight, and value stays steady, but earnings jump wit
 > 1 S: see-saw "overnight → value steady · earnings swing" · 2 B: underline "a chosen trade-off inside Board limits" [F1]
 
 
-N010 · Lever one: reshape the balance sheet. ALCO, changes the periods and the mix of the new loans, deposits and investments it takes on.
+N010 · Lever one: reshape the balance sheet. ALCO changes the periods and the mix of the new loans, deposits and investments it takes on.
 > 1 C: lever card "Reshape: maturity and mix of new assets and liabilities" · 2 M: node "Strategies → on the balance sheet" [F2]
 
 
@@ -346,7 +347,7 @@ N072h · Two slips cost marks: dividing by assets instead of equity, and keying 
 > 1 C: trap card "÷ equity ✓ · ÷ assets ✗ · 200 bps = 2 % ✓" [F22]
 
 
-N073 · Take a short breath. Now six quick questions in past-paper style: a which-is-not, statements to judge, and a sum with no options.
+N073 · Now six questions the way past papers ask: a which-is-not, statements to judge, and a sum with no options.
 > 1 C: round card "Past-paper round · 6 questions" · H: 3 s
 
 
@@ -398,7 +399,7 @@ N085 · One and three. The coming rupee parallel shock is two hundred fifty; two
 > 1 N: "(i) ✓ (iii) ✓ · (ii) ✗ (250 bps)" [F26, F27, F29]
 
 
-N086 · Three core pillars anchor today's rate-risk management class. Name all three to yourself before checking mine.
+N086 · Three pillars hold up today's class. Say them in order, with one line each, before the board does.
 > 1 M: branch "Strategies · Controls · IRRBB" with 3 empty boxes · 2 H: 5 s · H: 5 s
 
 

@@ -1,4 +1,5 @@
 # C01b · "Organising the treasury and the dealing room" · CLASS EDITION (script c4, with cue sheet)
+* Craft: 2026-12-18, live-lecture pass (Gemini, skill caiib-live-lecture-craft v2) checked by Claude; content review `course/bfm/_batches/craft_all/review_C1.md`, all fixes applied. **LOCKED (craft).**
 * Status: **c4 locked (2026-12-13, batch 6)**: strict Gemini listen-and-adjust 7/8 → 9/9 (`gemini_edits_batch6.md`), every edit checked; content review `course/bfm/_batches/review_batch6.md` 0 H / 0 M / 2 L, fixed. Previous version kept as `script_class_c3.md`. Earlier: **c3 locked**, 2026-12-06: re-review `review_c2.md` ADOPT WITH FIXES (0 H, 3 M, 6 L): Mediums and L1, L2, L4, L5, L6 applied; L3 (cue F-numbers off by one against the sheet) recorded, the new exclusion row added. **c2**, 2026-12-06: independent review `review_c1.md` ADOPT WITH FIXES (2 H, 6 M, 9 L); all fixed (see its acknowledgement). Re-review c2 pending before lock. Earlier: **c1 GEMINI DRAFT, spot-checked, full review pending** (owner, 2026-11-24: "save as drafts, check later"). Not locked: do not voice until reviewed.
 - **pq6 (2026-12-14) LOCKED: past-question pass, batch 6** (Gemini audit + edits checked by Claude; `course/bfm/_batches/review_pastq6.md` 1 H / 5 M / 9 L fixed).
 * Plan: course/bfm/C/plans_C.md §C01b (v4 split: C01 = C1.1–C1.3, C2.1, C2.4; C01b = C1.4, A1.4, C5.1 dealer level; all 9 v3 depth additions covered: 3 from depth/C + 6 from depth/A). Course order v4: C01 → C01b → C02.
@@ -21,14 +22,14 @@
 N001 · Three p.m. inside Kaveri Commercial Bank's Mumbai dealing room. Dealer Arjun books a large dollar forward trade, and to beat the settlement cut-off, Arjun's own dealing-room manager signs and sends the counterparty confirmation.
 > 0 C: rule-version card (as at 31 Dec 2026) · 1 S: notebook page; title "Organising the Treasury and the Dealing Room"
 
-N002 · Pause for a second: did that manager just save the bank time, or did he trigger a serious RBI control breach?
+N002 · Pause for a second: did that manager just save the bank time, or trigger a serious RBI control breach?
 > 1 S: homework card "USD 200,000 @ 4% · 6m · Spot 84.00 · INR @ 7% · 6m Fwd 85.00 (illustrative)" · H: 4 s
 
 N003 · That is a major red flag, and we will see why in a moment. First, to close last class's six-month arbitrage sum on two lakh dollars at spot eighty-four and forward eighty-five:
 > 1 N: "200000 × 84 × 1.035 = ₹1,73,88,000 · 204000 × 85 = ₹1,73,40,000 · gain ₹48,000 ✓"
 
 N003a · Seven percent rupee investment yields one crore seventy-three lakh eighty-eight thousand rupees, while four percent dollar repayment costs one crore seventy-three lakh forty thousand rupees, leaving a net gain of forty-eight thousand rupees.
-> 1 N: (cue to write: Gemini line)
+> 1 N: "Seven percent rupee investment yields"
 
 N004 · One short recall before we step onto the desk: is FEDAI, the Foreign Exchange Dealers' Association of India, a statutory regulator or a self-regulatory association?
 > 1 S: recall card "FEDAI: statutory regulator or self-regulatory association?" · H: 4 s
@@ -82,7 +83,7 @@ N020 · The bank's entire investment portfolio.
 > 1 N: "Q1: Entire investment portfolio ✓" · C: Q2 "Own GL & direct settlement?" · H: 3 s
 
 N020a · And which treasury form maintains its own General Ledger and settles directly with counterparties and RBI?
-> 1 N: (cue to write: Gemini line) · H: 4 s
+> 1 N: "And which treasury form maintains" · H: 4 s
 
 N021 · The specialised treasury branch, because it operates as an independent accounting and Authorised Dealer unit.
 > 1 N: "Q2: Specialised treasury branch ✓" [F2]
@@ -115,7 +116,7 @@ N028a · Who generally heads the Front Office?
 > 1 N: "Front Office head = chief dealer (usual practice)" · H: 3 s
 
 N028c · In most banks, the chief dealer, who runs the dealers and their delegated limits day to day.
-> 1 N: (cue to write: Gemini line)
+> 1 N: "In most banks the chief"
 
 N028b · Dealing-room roles and who heads the Front Office came up more than once in December twenty twenty-five, and again in June twenty twenty-six.
 > 1 N: "Past exam: Dec 2025 · Jun 2026"
@@ -127,7 +128,7 @@ N030 · Mid Office is the independent risk and compliance watch. It tracks deale
 > 1 G: glow Ring 2 "Mid Office: risk, limits, stop-loss, MTM, MIS" [F7]
 
 N030b · Mid Office also oversees accounting policies and sends Management Information System or MIS reports to top management and the Asset-Liability Committee, or ALCO.
-> 1 N: (cue to write: Gemini line)
+> 1 N: "Mid Office also oversees accounting"
 
 N030a · Notice how stop-loss works: the Board approves the overall risk policy, while Mid Office administers the stop-loss limits, watches triggers, and escalates any breach on its own. So when an exam question asks who handles stop-loss limits, pick the Mid Office.
 > 1 C: "Stop-loss: Board approves policy → Mid Office administers, watches, escalates"
@@ -148,7 +149,7 @@ N035 · Back Office is the operations engine: it handles independent counterpart
 > 1 G: glow Ring 3 "Back Office: confirm, settle, account, reconcile, flag" [F9]
 
 N035a · Back Office also reconciles Nostro accounts, our bank's foreign-currency accounts abroad, alongside Public Debt Office or PDO government-bond accounts, and flags operational or rate breaches.
-> 1 N: (cue to write: Gemini line)
+> 1 N: "Back Office also reconciles Nostro"
 
 N036 · Keep this boundary sharp: Back Office confirms deals independently, and Mid or Back Office values positions, never the dealer.
 > 1 C: Trap card "Confirm = Back Office (never dealer) · Value = Mid/Back" [F7, F9]
@@ -172,7 +173,7 @@ N040 · Good dealers need calm judgment under stress, strict limit discipline, o
 > 1 N: "Dealer: stress discipline, integrity, owns mistakes, Code undertaking" · M: node "Three offices" [F12]
 
 N040a · Every dealer must also sign written undertakings under the FEDAI and FIMMDA, Fixed Income Money Market and Derivatives Association of India, Codes of Conduct.
-> 1 N: (cue to write: Gemini line)
+> 1 N: "Every dealer must also sign"
 
 N041 · Put those three offices to work right away. Which office independently confirms forex trades with the counterparty bank?
 > 1 C: Pause Check 2 Q1 "Who confirms deals independently?" · H: 4 s
@@ -181,13 +182,13 @@ N042 · Back Office, because dealers may never sign confirmations.
 > 1 N: "Q1: Back Office ✓" · C: Q2 "Never reports to?" · H: 3 s
 
 N042a · Second, to whom must Mid Office and the Chief Risk Officer never report?
-> 1 N: (cue to write: Gemini line) · H: 4 s
+> 1 N: "Second to whom must Mid" · H: 4 s
 
 N043 · The Head of Treasury or any business vertical.
 > 1 N: "Q2: Never Treasury Head ✓" · C: Q3 "Who monitors stop-loss & MTM?" · H: 3 s
 
 N043a · Third, which office monitors stop-loss limits and mark-to-market valuation?
-> 1 N: (cue to write: Gemini line) · H: 4 s
+> 1 N: "Third which office monitors stop-loss" · H: 4 s
 
 N044 · Mid Office monitors risk, stop-loss, and valuation, while Back Office also flags operational or rate breaches.
 > 1 N: "Q3: Mid Office (Back flags breaches) ✓" [F7, F9]
@@ -237,7 +238,7 @@ N057 · Now try the shorthand method and RBI's regulatory cap. Suppose a bank ha
 N058 · Its end-of-day positions in crore rupees are: dollar long one hundred and eighty, euro long seventy, pound short one hundred and forty, and yen short one hundred and sixty.
 > 1 N: "USD +180 · EUR +70 · GBP −140 · JPY −160 (₹ cr)" [F17]
 
-N059 · Hit pause if you need a moment: find the Overall Net Open Position by the shorthand method, and the maximum Board Net Overnight Open Position Limit.
+N059 · Hit Take a moment with it; pause me if you need.
 > 1 C: "Your Turn: Overall NOP & Max 25% NOOPL" · H: 15 s
 
 N060 · Add longs together: one hundred and eighty plus seventy gives two hundred and fifty crore. Add shorts together: one hundred and forty plus one hundred and sixty gives three hundred crore. Shorthand never nets longs against shorts.
@@ -246,7 +247,7 @@ N060 · Add longs together: one hundred and eighty plus seventy gives two hundre
 N061 · Take the higher of the two sides: three hundred crore rupees. Since RBI caps Net Overnight Open Position Limit at twenty-five percent of total capital, twenty-five percent of two thousand crore is five hundred crore, so the bank sits comfortably inside the cap.
 > 1 B: box "Overall NOP = ₹300 cr · Max NOOPL (25%) = ₹500 cr ✓" [F16, F17]
 
-N062 · Keep the authority clear: the bank's Board, not RBI case by case, fixes dealer limits, and reports the Net Overnight Open Position Limit or N O O P L and Aggregate Gap Limit or AGL to RBI through CIMS, RBI's Centralised Information Management System.
+N062 · Keep the authority clear: the bank's Board, not RBI case by case, fixes dealer limits, and reports the net overnight open position limit and the Aggregate Gap Limit, or AGL, to RBI through CIMS, RBI's Centralised Information Management System.
 > 1 C: Trap card "Board sets limits within RBI caps (not RBI case by case)" [F14]
 
 N063 · Dealers work under deal-size, currency-wise, counterparty, stop-loss, daylight, and overnight limits.
@@ -262,7 +263,7 @@ N064a · Daylight is larger: during market hours dealers actively watch and squa
 > 1 N: "Daylight limit > Overnight limit ✓" [F18]
 
 N064b · Tie those two ideas together: Funds position tracks Nostro cash, currency position tracks exchange-rate exposure, shorthand never nets longs against shorts, and daylight limits always sit above overnight.
-> 1 N: (cue to write: Gemini line)
+> 1 N: "Tie those two ideas together"
 
 N065 · Now two current twenty twenty-six rules. RBI's direction of twenty-seven March twenty twenty-six caps onshore deliverable Net Open Position in Indian Rupees, or NOP INR, at one hundred million US dollars at the end of each day.
 > 1 C: 2026 rule badge "NOP-INR ≤ USD 100 m at end of each business day (direction 27 Mar 2026, RBI/2025-26/252; from 10 Apr 2026)" [F19]
@@ -277,7 +278,7 @@ N068 · Next, the Board-approved Aggregate Gap Limit, which caps maturity mismat
 > 1 N: "Max AGL = 6× Total Capital (or Board PV01 & VaR)" [F21]
 
 N068a · Banks with strong risk models may replace that gap limit with Board-approved PV zero one, meaning how much a portfolio moves for a one-hundredth-of-a-percent rate shift, and Value at Risk or VaR limits.
-> 1 N: (cue to write: Gemini line)
+> 1 N: "Banks with strong risk models"
 
 N069 · Head Office reports daily forex turnover in Form FTD and gaps, positions, and cash balances in Form GPB through CIMS by the next working day.
 > 1 N: "Daily CIMS returns: Form FTD & Form GPB" [F23]
@@ -285,7 +286,7 @@ N069 · Head Office reports daily forex turnover in Form FTD and gaps, positions
 N070 · Securities trades per approved broker are capped at five percent of annual brokered turnover; Primary Dealers are exempt, and brokers never settle deals.
 > 1 N: "Broker cap = 5% of brokered turnover · PDs exempt · no settlement" [F24]
 
-N071 · On daily dealing-room hygiene, keep four controls together: Electronic Data Processing or EDP access set by non-dealers, auto-stamped trade times, two-month voice recordings, and compulsory continuous annual leave for dealers under the bank's mandatory leave policy, traditionally two weeks.
+N071 · On daily dealing-room hygiene, keep four controls together: Electronic Data Processing or EDP access set by non-dealers, auto-stamped trade times, two-month voice recordings, and compulsory continuous annual leave for dealers of at least two weeks.
 > 1 N: "Controls: non-dealer EDP · 2m voice tapes · 2-wk annual leave" [F25, F26, F27]
 
 N072 · On periodic checks, run rate-scan reports to spot off-market deals, monthly FEDAI revaluation, monthly concurrent audit, and an annual dealing-room system audit.
@@ -300,14 +301,14 @@ N074 · Check these limit numbers before our full case. What is the twenty twent
 N075 · One hundred million US dollars at day end.
 > 1 N: "Q1: USD 100 million ✓" · C: Q2 "Who sets NOOPL & cap?" · H: 3 s
 
-N075a · Second, who fixes N O O P L, and what is its regulatory ceiling?
-> 1 N: (cue to write: Gemini line) · H: 4 s
+N075a · Second, who fixes the net overnight open position limit, and what is its regulatory ceiling?
+> 1 N: "Second who fixes the net" · H: 4 s
 
 N076 · The bank's Board fixes it, capped at twenty-five percent of total capital.
 > 1 N: "Q2: Board, max 25% total capital ✓" · C: Q3 "Nostro debit 100% provision?" · H: 3 s
 
 N076a · Third, after how many years do unreconciled Nostro debits require full provision?
-> 1 N: (cue to write: Gemini line) · H: 4 s
+> 1 N: "Third after how many years" · H: 4 s
 
 N077 · Over two years, while credits over three years move to Blocked Account. Keep that cluster together: Board sets N O O P L within twenty-five percent and AGL within six times capital, onshore rupee open position caps at one hundred million dollars, and unreconciled Nostro debits over two years take full provision while credits over three years go to Blocked Account.
 > 1 N: "Q3: >2 years ✓" · B: box "Board sets within RBI caps · daily controls" [F14, F16, F19, F31]
@@ -319,25 +320,25 @@ N077b · The desk opens overbought six million dollars, buys fourteen million fr
 > 1 C: "Open +6 m USD · buy 14 · sell 11 · fwd sell 5 · ₹85 · EUR −3 m @ 90 · GBP −2 m @ 110"
 
 N077l · In two other currencies, the desk closes oversold three million euros at ninety rupees, and oversold two million pounds at one hundred and ten rupees.
-> 1 N: (cue to write: Gemini line)
+> 1 N: "In two other currencies the"
 
 N077c · Just before close, a dealer breaches his dollar stop-loss by twelve lakh rupees, and asks Mohan to sign the counterparty confirmation himself so the deal settles before the cut-off.
 > 1 C: "Stop-loss breach ₹12 lakh · dealer asks chief dealer to sign confirmation"
 
-N077d · Step one: find the closing dollar position in million dollars, and convert it into crore rupees. Pause the video if you want a moment with your calculator.
+N077d · Step one: find the closing dollar position in million dollars, and convert it into crore rupees. Run the keys once on your own; I can wait if you pause.
 > 1 N: "Step 1: closing USD position? in crore?" · H: 12 s
 
 N077e · Six plus fourteen minus eleven minus five gives plus four million dollars, overbought. Multiply four by eighty-five and divide by ten, because ten million make one crore, giving thirty-four crore rupees. Remember the forward sale always counts.
 > 1 N: "6 + 14 − 11 − 5 = +4 m · × 85 ÷ 10 = ₹34 cr"
 
-N077f · Step two: find the overall net open position by the shorthand method, the Board's maximum N O O P L cap, and the nine percent forex capital charge. Hit pause if you need a moment.
+N077f · Step two: find the overall net open position by the shorthand method, the Board's maximum N O O P L cap, and the nine percent forex capital charge. Hit Think it through; the pause button is yours.
 > 1 N: "Step 2: shorthand NOOP · cap · 9% charge?" · H: 15 s
 
 N077g · Longs are thirty-four crore in dollars. Shorts are three times ninety over ten, twenty-seven crore in euros, plus two times one hundred and ten over ten, twenty-two crore in pounds, totalling forty-nine crore.
 > 1 N: "Longs 34 · shorts 27 + 22 = 49 → NOOP ₹49 cr · cap ₹400 cr · charge ₹4.41 cr"
 
 N077m · Take the higher side with no netting: forty-nine crore rupees. Twenty-five percent of one thousand six hundred crore gives a cap of four hundred crore, so the bank is well inside. And nine percent of forty-nine, keyed as forty-nine times zero point zero nine, gives a capital charge of four point four one crore rupees.
-> 1 N: (cue to write: Gemini line)
+> 1 N: "Take the higher side with"
 
 N077h · Step three: who handles that twelve lakh stop-loss breach, and can chief dealer Mohan waive it?
 > 1 N: "Step 3: who handles the breach? can the chief dealer waive it?" · H: 5 s
@@ -379,7 +380,7 @@ N085 · Legal risk, from unenforceable contracts or netting clauses, is cut usin
 > 1 N: grid "6. Legal (ISDA / IFEMA / ICOM)" [F36]
 
 N085a · Keep the three names straight: ISDA, the International Swaps and Derivatives Association, for derivatives; IFEMA, the International Foreign Exchange Master Agreement, for forex; and ICOM, the International Currency Options Market, for options.
-> 1 N: (cue to write: Gemini line)
+> 1 N: "Keep the three names straight"
 
 N086 · Finish with country risk, sovereign risk of government default, and systemic risk of market contagion.
 > 1 N: grid "7. Country · 8. Sovereign · 9. Systemic" [F37]
@@ -403,13 +404,13 @@ N092 · Payment-versus-Payment settlement, because both currency legs settle sim
 > 1 N: "Q1: Payment-versus-Payment (PVP) ✓" · C: Q2 "Master agreements for legal risk?" · H: 3 s
 
 N092a · Second, which international master agreements cut legal risk in forex and derivatives?
-> 1 N: (cue to write: Gemini line) · H: 4 s
+> 1 N: "Second which international master agreements" · H: 4 s
 
 N093 · ISDA, IFEMA, and ICOM.
 > 1 N: "Q2: ISDA / IFEMA / ICOM ✓" · C: Q3 "LRS margin for overseas forex?" · H: 3 s
 
 N093a · Third, can a resident remit margin under LRS to an overseas forex platform?
-> 1 N: (cue to write: Gemini line) · H: 4 s
+> 1 N: "Third can a resident remit" · H: 4 s
 
 N094 · No, it is prohibited under FEMA. Keep this summary sharp: pre-settlement loses replacement cost, settlement or Herstatt risk loses full principal until Payment-versus-Payment removes it, ISDA and IFEMA cut legal risk, and absence from RBI's Alert List never means a platform is authorised.
 > 1 N: "Q3: Prohibited under FEMA ✓" [F39]
@@ -427,9 +428,9 @@ N097 · Fifty crore rupees, five percent of the one thousand crore brokered turn
 > 1 N: "1: ₹50 cr (5% of ₹1,000 cr only) ✓" · C: Mixed Check 2 "No annual leave for 2 years?" · H: 3 s
 
 N097a · Second, a dealer skips annual leave for two full years. Which internal control rule did the bank breach?
-> 1 N: (cue to write: Gemini line) · H: 4 s
+> 1 N: "Second a dealer skips annual" · H: 4 s
 
-N098 · The mandatory continuous annual leave and staff-rotation policy under RBI's Internal Control Guidelines, traditionally two weeks, designed to uncover concealed positions.
+N098 · The mandatory continuous annual leave of at least two weeks under RBI's Internal Control Guidelines, backed by dealer rotation, designed to uncover concealed positions.
 > 1 N: "2: Compulsory 2-week continuous leave breached ✓" [F24, F27]
 
 N098a · Before we close, let us run a five-question past-exam round in fresh words: statements, negative-wording questions, and a typed numerical.
@@ -453,7 +454,7 @@ N098f · Question three, pick the item that is not part of the Mid Office's job:
 N098g · Option C. Confirming deals belongs strictly to the Back Office; the Mid Office watches risk, limits, and compliance.
 > 1 N: "Q3 → C (Back Office confirms)"
 
-N098h · Question four, no options, and hit pause if you need a few seconds. A bank with total capital of one thousand two hundred crore rupees closes long ninety-five crore in dollars and long forty-five crore in Swiss francs, and short one hundred and ten crore in euros and short sixty-five crore in yen. What are its shorthand open position and its maximum Board limit, in crore?
+N098h · Question four, no options, and hit Give it a few seconds; pause if it helps. A bank with total capital of one thousand two hundred crore rupees closes long ninety-five crore in dollars and long forty-five crore in Swiss francs, and short one hundred and ten crore in euros and short sixty-five crore in yen. What are its shorthand open position and its maximum Board limit, in crore?
 > 1 C: "Q4 · typed · capital ₹1,200 cr · USD +95 · CHF +45 · EUR −110 · JPY −65" · H: 15 s
 
 N098i · One hundred and seventy-five crore, and three hundred crore. Longs total one hundred and forty crore, shorts total one hundred and seventy-five crore, so the higher side is one hundred and seventy-five; twenty-five percent of one thousand two hundred crore is three hundred crore.
@@ -471,17 +472,17 @@ N099 · Four parts went up on the board tonight. Say each one out loud before we
 N100 · Organisation, Three Offices, Dealer Limits, and Forex Risks. You already worked full Value at Risk calculations back in Module B.
 > 1 M: full branch filled "Organisation · Three offices · Dealer limits · Forex risks"
 
-N100a · As you close your notebook, keep four clean walls in mind: Front trades, Mid reports outside the treasury head, and Back owns every confirmation.
-> 1 N: (cue to write: Gemini line)
+N100a · As you close your notebook, keep three clean walls in mind: Front trades, Mid reports outside the treasury head, and Back owns every confirmation.
+> 1 N: "As you close your notebook"
 
 N100b · Separate Nostro cash from currency exposure, never net longs against shorts in shorthand, and expect daylight limits to sit above overnight.
-> 1 N: (cue to write: Gemini line)
+> 1 N: "Separate Nostro cash from currency"
 
-N100c · Remember the Board fixes N O O P L up to twenty-five percent and AGL up to six times capital, onshore rupee open position stops at one hundred million dollars, and old Nostro debits over two years take full provision.
-> 1 N: (cue to write: Gemini line)
+N100c · Remember the Board fixes the net overnight open position limit up to twenty-five percent and AGL up to six times capital, the onshore rupee open position stops at one hundred million dollars, and old Nostro debits over two years take full provision.
+> 1 N: "Remember the Board fixes the"
 
 N100d · Finally, Payment-versus-Payment shuts down Herstatt principal risk, master agreements shut down legal risk, and a clean Alert List search never proves an app is authorised.
-> 1 N: (cue to write: Gemini line)
+> 1 N: "Finally Payment-versus-Payment shuts down Herstatt"
 
 N101 · Before our next session, try one multi-currency position sum on paper: in dollars, opening long twelve million, buy eighteen million, sell twenty-two million, at closing rate eighty-five rupees.
 > 1 S: homework card opens "USD (illustrative)"

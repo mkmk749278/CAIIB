@@ -1,4 +1,5 @@
 # B12 · "Operational risk: seven doors, eight shelves, three lines" · CLASS EDITION (script c1, with cue sheet)
+* Craft: 2026-12-18, live-lecture pass (Gemini, skill caiib-live-lecture-craft v2) checked by Claude; content review `course/bfm/_batches/craft_all/review_B2.md`, all fixes applied. **LOCKED (craft).**
 * Status: LOCKED 2026-12-15 after Gemini past-question pass (pqB4, other session) and full content review `_batches/review_pastqB4.md`, review_pastqB4 fixes (wire transfer → payment and settlement; RCSA square-root formula dropped (no RBI/Basel source); B07b content recalled, not re-taught; round repeats replaced; past-exam mentions within 4). No length target.
 * Plan: course/bfm/B/plans_B.md §B12 (covers B6.1–B6.5; v3 additions (1)–(11); sums already in B07b).
 * Facts: B6.1-B6.5_B12.md only; rows cited as [F1] in the cue sheet.
@@ -61,7 +62,7 @@ N011 · Second, by six financial effects. The first three are direct legal or ph
 > 1 N: "6 Effects: Liability · Penalty · Asset damage · Restitution · Loss of recourse · Write-down" [F4]
 
 N011a · The next three hit client balances and recoveries: customer restitution meaning refunding affected clients, loss of recourse meaning losing the legal right to recover, and asset write-downs.
-> 1 N: (cue to write: Gemini line)
+> 1 N: "The next three hit client"
 
 
 N012 · Next, picture Basel's seven loss-event types in two quick groups. The first three involve people and conduct: internal fraud, external fraud, and employment practices and workplace safety.
@@ -74,7 +75,7 @@ N013 · The remaining four cover business and infrastructure: clients, products,
 N013a · Under Execution, Delivery, and Process Management, a classic branch slip is a duplicate payment where a clerk keys the same customer transfer twice by mistake.
 > 1 S: "One payment keyed twice"
 
-N013b · Because the slip occurs during trade entry or order execution, it is an execution error, not external fraud or market risk.
+N013b · Because the slip happens while entering and executing the transaction, it is an execution error, not external fraud or market risk.
 > 1 N: "Execution error (EDPM), not fraud, not market risk"
 
 N013c · A treasury buy-versus-sell execution error came up in the June twenty twenty-six exam.
@@ -93,7 +94,7 @@ N016 · Two lines sit in the middle at fifteen percent: commercial banking and a
 > 1 N: "15%: Commercial banking · Agency · 12%: Retail banking · Asset mgmt · Retail brokerage" [F6]
 
 N016e · And the last three carry twelve percent: retail banking, asset management, and retail brokerage.
-> 1 N: (cue to write: Gemini line)
+> 1 N: "And the last three carry"
 
 N016a · Know the key sub-activities too: Corporate Finance at eighteen percent covers underwriting public issues, and Trading and Sales at eighteen percent covers market making, proprietary positions, sales, and treasury.
 > 1 N: "Trading & Sales 18 %: market making · proprietary · sales · treasury"
@@ -152,7 +153,7 @@ N027a · RBI's Guidance Note casts a wide net: it covers every commercial bank, 
 > 1 N: "Guidance Note scope: banks (all kinds) · co-op banks · AIFIs · NBFCs"
 
 N027e · Beyond commercial banks, it applies equally to cooperative banks, All-India Financial Institutions, and NBFCs including Housing Finance Companies.
-> 1 N: (cue to write: Gemini line)
+> 1 N: "Beyond commercial banks it applies"
 
 N027b · Under this Guidance Note, operational disruptions stem from events such as cyber attacks, technology failures, natural disasters, pandemics, fraud, or third-party vendor failures.
 > 1 N: "Disruptions: cyber · tech failure · disaster · pandemic · fraud · vendor"
@@ -241,7 +242,7 @@ N047 · KRIs. Second, why do banks run scenario analysis alongside historical lo
 > 1 N: "KRIs ✓" · 2 S: card "Q2: Why scenario analysis?" · H: 4 s
 
 
-N048 · To capture rare, severe tail events that have not yet occurred in internal history. Hold the five-tool toolkit in order: five tools catch operational risk before losses pile up: process mapping, periodic Risk and Control Self-Assessment, frequency-versus-severity loss databases, live Key Risk Indicators, and forward-looking scenario analysis for rare tail shocks.
+N048 · To capture rare, severe tail events that have not yet occurred in internal history. Hold the toolkit in order: process mapping, periodic Risk and Control Self-Assessment, frequency-versus-severity loss databases, live Key Risk Indicators, and forward-looking scenario analysis for rare tail shocks.
 > 1 N: "Rare severe tail events ✓" · 2 S: chapter card "Map · RCSA · Loss Data (Freq×Sev) · KRIs · Scenarios"
 
 ## Chapter 4 · Measurement, mitigation, and operational resilience
@@ -345,7 +346,7 @@ N061 · One quick event check before our exam round: a bank's core banking syste
 N062 · Business disruption and system failures.
 > 1 N: "Q1: Business disruption & system failures ✓" · 2 S: Practice Q2 "Live warning signals against a limit?" · H: 4 s
 
-N064a · Take a breath; now six fresh exam-style questions across tonight's rules. Question one: a forex dealer instructed to sell two lakh fifty thousand euros accidentally enters a buy order in the system. Name the error type and Basel event category.
+N064a · Six questions in the paper's own style now. Question one: a forex dealer instructed to sell two lakh fifty thousand euros accidentally enters a buy order in the system. Name the error type and Basel event category.
 > 1 C: title card "Past-exam round · Q1: sell keyed as buy" · H: 6 s
 
 N064b · Execution error under Execution, Delivery, and Process Management, because reversing a trade direction is an internal order-execution failure.
@@ -384,8 +385,8 @@ N064n · The new Basel Three Standardised Approach built on the Business Indicat
 
 ## Map Recap & Close
 
-N065 · Before we close tonight, walk through all four layers of operational risk in one calm sweep.
-> 1 S: full mind map B12
+N065 · Before we close, four layers of operational risk wait on tonight's map. Can you name all four before I walk through them?
+> 1 S: full mind map B12 · H: 6 s
 
 
 N066 · Definition and taxonomy: legal risk sits inside while strategic and reputational sit outside, mapped across four causes, six effects, seven event types, and eight business lines at eighteen, fifteen, and twelve percent betas.
@@ -408,5 +409,5 @@ N070 · Next class we enter liquidity risk: a rumour on WhatsApp, a Monday morni
 > 1 N: next-class teaser "Next: Liquidity Risk (flows, stress tests & CFP)"
 
 
-N071 · That completes operational risk from cause and event to resilience. Rest up tonight, and next time we open liquidity risk.
+N071 · That completes operational risk from cause and event to resilience. Step away from the screen for a while, and next class we meet a bank that is profitable yet runs short of cash.
 > 1 S: close card "B12 complete"

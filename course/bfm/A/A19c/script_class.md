@@ -1,4 +1,5 @@
 # A19c · "The paper trail of foreign investment" · CLASS EDITION (script c3, with cue sheet)
+* Craft: 2026-12-18, live-lecture pass (Gemini, skill caiib-live-lecture-craft v2) checked by Claude; content review `course/bfm/_batches/craft_all/review_A2.md`, all fixes applied. **LOCKED (craft).**
 * Status: **c3 locked (2026-12-13, batch 5)**: strict Gemini listen-and-adjust 7/7 → 9/9 (`gemini_edits_batch5.md`), every edit checked; content review `course/bfm/_batches/review_batch5.md` 0 H / 1 M / 1 L, fixed (N097 recall no longer names the trays before the pause). Previous version kept as `script_class_c2.md`. Earlier: **c2 locked**, 2026-12-02: independent review `review_c1.md` ADOPT WITH FIXES (2 H, 4 M, 7 L); every High and Medium fixed (ECB 2 event-based recall; next class = A20; BR Act s. 19(2) both 30 % limbs; chapter 2 split into forms and late fee, now four chapters; pre-incorporation cap "whichever is less" + 30 days / 1 year; counter documents for receipt and refund as bank practice) and the Lows applied (N076 'different signer' and N027 'five documents' dropped as unread). c1 = Gemini draft, 2026-11-24.
 - **pq4 (2026-12-14) LOCKED: past-question pass, batch 4** (Gemini audit + edits checked by Claude; `course/bfm/_batches/review_pastq4.md` 0 H / 5 M / 13 L fixed).
 * Plan: course/bfm/A/plans_A.md §A19b/A19c (v4 split: A19c = A6.10, A6.11, A6.13, A6.14; v3 additions (8)–(11) = 4 additions). Course order v4: A19 → A19b → A19c → A20.
@@ -148,7 +149,7 @@ N039 · Start with the company thirty-day forms: Form FC-GPR, Foreign Currency G
 N040 · Still in the company thirty-day tray: Form ESOP on grant, and Form DRR by the domestic custodian from close of a DR issue.
 > 1 N: "ESOP (co, 30d grant) · DRR (domestic custodian, 30d close)" [F20, F21]
 
-N041 · Take a quick breath, then the LLP and fund thirty-day pair: Form LLP One from receipt of consideration, and Form InVI by an investment vehicle from unit issue.
+N041 · Then the LLP and fund thirty-day pair: Form LLP One from receipt of consideration, and Form InVI by an investment vehicle from unit issue.
 > 1 N: "LLP(I) (LLP, 30d receipt) · InVI (Inv Vehicle, 30d unit issue)" [F22, F24]
 
 N042 · Also thirty days: Form CN by a startup on issue, and by the resident party on a convertible-note transfer.
@@ -187,7 +188,7 @@ N050a · In reporting statements, watch three flips: the FC-TRS duty put on the 
 N051a · Forms and windows, tested. Window for FC-GPR versus FC-TRS? And who files Form DRR?
 > 1 S: Pause Check 2 · H: 5 s
 
-N051b · Thirty days and sixty days. The domestic custodian files DRR. Put one crisp line on the board: thirty days to issue, sixty days to transfer, fifteen July for FLA.
+N051b · Thirty days and sixty days. The domestic custodian files DRR. Put one crisp line on the board: thirty days to issue, sixty days to transfer.
 > 1 N: "FC-GPR 30 d · FC-TRS 60 d · DRR: domestic custodian ✓" [F17, F18]
 
 ## Chapter 3 · The late fee
@@ -234,7 +235,7 @@ N061 · Add seven thousand five hundred: thirteen thousand seven hundred fifty. 
 N062 · Try another: an LLP files LLP One for two crore rupees three months and ten days late. What is n?
 > 1 C: numerical card "Q2 (faded): LLP(I) ₹2,00,00,000 · 3 months 10 days late" · H: 4 s
 
-N063 · Round up to four months: four over twelve is zero point three three. Two crore at two thousand five hundred rupees per crore, or times zero point zero zero zero two five on your calculator?
+N063 · Round up to four months: four over twelve is zero point three three. Now two crore times zero point zero zero zero two five: what do you get?
 > 1 S: keys "4 ÷ 12 = 0.33 · 20000000 × 0.025 % = 5000 × 0.33 = 1650" · H: 4 s
 
 N064 · Five thousand. Times zero point three three gives sixteen fifty; add seven thousand five hundred for nine thousand one fifty, rounded up to nine thousand two hundred.
@@ -258,7 +259,7 @@ N069 · Eight months: eight over twelve, zero point six seven. Second: flat LSF 
 N070 · Seven thousand five hundred rupees. Third: what happens if a form is filed four years late?
 > 1 N: "2: ₹7,500 flat ✓" [F30] · 2 S: Pause Check 3 (Q3) · H: 3 s
 
-N071 · Compounding: LSF stops at three years. Hold one simple rule here: seven thousand five hundred rupees plus flow LSF, round months and hundreds up, compounding past three years.
+N071 · Compounding: LSF stops at three years. Hold one simple rule here: seven thousand five hundred, plus the formula for flow returns; round the months up and the fee up to the next hundred; past three years, compounding.
 > 1 N: "3: Compounding (>3 yrs) ✓" [F32] · 2 C: summary strip "30d issue · 60d transfer · 15 Jul FLA · LSF ₹7,500 + 0.025%·A·n (≤3y)"
 
 ## Chapter 4 · Documents for receiving investment and for refunds
@@ -358,7 +359,7 @@ N096b · Step one: Nilgiri allots the shares on day forty-nine. In time?
 N096c · Yes. Allotment is due within sixty days of receiving the money, so day forty-nine is inside.
 > 1 N: 'Day 49 ≤ 60 ✓' [F39]
 
-N096d · Step two: Nilgiri files Form FC-GPR four months and five days after its due date. Pause the video to run all five steps and find the Late Submission Fee, no options given.
+N096d · Step two: Nilgiri files Form FC-GPR four months and five days after its due date. Pause the video and find the Late Submission Fee, no options given.
 > 1 S: 'Step 2 · FC-GPR 4 m 5 d late · A = ₹3 cr · LSF?' · H: 12 s
 
 N096e · Four months and five days rounds up to five months: five divided by twelve is zero point four two, to two decimals. Three crore at zero point zero two five per cent is seven thousand five hundred; times zero point four two is three thousand one hundred fifty; plus seven thousand five hundred is ten thousand six hundred fifty. Rounded up to the next hundred: ten thousand seven hundred rupees.

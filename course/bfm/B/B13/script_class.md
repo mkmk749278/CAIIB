@@ -1,4 +1,5 @@
 # B13 · Liquidity risk 1: drivers, principles, governance, flow approach, stress tests & CFP — Class Script
+* Craft: 2026-12-18, live-lecture pass (Gemini, skill caiib-live-lecture-craft v2) checked by Claude; content review `course/bfm/_batches/craft_all/review_B2.md`, all fixes applied. **LOCKED (craft).**
 Rule cut-off: 31 December 2026 (May/June 2027 exam).
 * Status: LOCKED 2026-12-15 after Gemini past-question pass (pqB4, other session) and full content review `_batches/review_pastqB4.md`, review_pastqB4 fixes (call-risk check; case moved before the round; round repeats replaced; repo vs card-rate basis example). No length target.
 full cue sheet [S/N/G/B/H | visual | F#].
@@ -21,7 +22,7 @@ N003 · First three, people and conduct: internal fraud like rogue trading, exte
 > [S | Reveal 7 pairs: Internal fraud, External fraud, Employment practices, Clients/products, Physical damage, System failure, Execution/delivery | —]
 
 N003a · Next four, business and systems: client mis-selling, physical asset damage like branch fires, system failures like ATM outages, and execution errors like duplicate transfers.
-> 1 N: (cue to write: Gemini line)
+> 1 N: "Next four business and systems"
 
 
 N004 · Liquidity risk has appeared in six of the last eight papers, so locking in tonight's forms, governance, and stress horizons pays off directly.
@@ -158,7 +159,7 @@ N024b · Call risk, because a contingent liability has crystallised into an imme
 > 1 N: "Call risk: contingent → payment today"
 
 N024c · Solvency is positive net worth while liquidity is ready cash today; operationally, deposit outflows bring funding risk, delayed loan inflows bring time risk, and invoked guarantees or commitments bring call risk, alongside Basel's funding, market, and intraday liquidity split.
-> 1 N: (cue to write: Gemini line)
+> 1 N: "Solvency is positive net worth"
 
 
 ## Chapter 2 · BCBS Sound Principles & Four Governance Tiers (5:45 – 9:00)
@@ -245,7 +246,7 @@ N041b · Four principles, principles fourteen through seventeen.
 > [N | Answer: Principles 14 to 17 (4 principles) | F6]
 
 N041c · Liquidity governance pairs Basel's seventeen Sound Principles, thirteen for banks and four for supervisors, with RBI's four tiers where the Board approves policy and minimum survival horizon annually, ALCO headed by the CEO, CMD, or Executive Director enforces limits, and behavioural assumptions are checked every six months.
-> 1 N: (cue to write: Gemini line)
+> 1 N: "Liquidity governance pairs Basel's seventeen"
 
 
 ## Chapter 3 · The Flow Approach & Net Funding Requirement (9:00 – 12:30)
@@ -281,7 +282,7 @@ N049 · Now run a bank-specific crisis: inflows shrink to seven hundred and twen
 N050 · And under a general market freeze, inflows slide to six hundred and eighty crore against nine hundred and sixty crore of outflows, opening a two hundred and eighty crore funding gap.
 > [N | Step 3: General market crisis numbers | F10]
 
-N051 · No treasury desk can patch a three-hundred-crore hole by improvising on Monday morning.
+N051 · No treasury desk can patch a hole that size by improvising on Monday morning.
 > [N | Light remark on crisis planning | F10]
 
 
@@ -353,7 +354,7 @@ N067f · At least annually, alongside regular operational drills.
 > [N | Answer: At least annually | F14]
 
 N067g · Stress tests must span at least five business days for bank-specific stress and one calendar month for market-wide or combined stress, with vulnerabilities reported to the Board and immediately to RBI's Department of Supervision alongside a regularly tested, annually reviewed Contingency Funding Plan.
-> 1 N: (cue to write: Gemini line)
+> 1 N: "Stress tests must span at"
 
 
 ## Practice, Map Recap & Homework (15:00 – 16:30)
@@ -412,7 +413,7 @@ N050l · Yes, with an eight point five crore cushion: only the one hundred and s
 > 1 N: "160 − 151.5 = 8.5 cushion · MAC line doesn't count"
 
 
-N075a · Take a breath; now seven fresh exam-style questions across tonight's rules. Question one, three brief statements. One: the ALM Support Group heads ALCO. Two: ALCO implements the Board-approved liquidity strategy. Three: behavioural assumptions are checked at least once in six months. Which statements are right?
+N075a · Seven exam-style questions now, starting with statements. Question one, three brief statements. One: the ALM Support Group heads ALCO. Two: ALCO implements the Board-approved liquidity strategy. Three: behavioural assumptions are checked at least once in six months. Which statements are right?
 > 1 C: title card "Exam round · Q1: tolerance statements" · H: 12 s
 
 N075b · Statements two and three only: ALCO is headed by the CEO, CMD, or an Executive Director, never the ALM Support Group.
@@ -454,15 +455,18 @@ N075m · Question seven: a bank's Board sets a minimum survival horizon. What do
 N075n · The number of days the bank can meet its obligations without fresh unsecured market funding.
 > 1 N: "days without fresh unsecured funding"
 
+N075o · Before we close, four layers of liquidity risk wait on tonight's map. Can you name them before I fill them in?
+> 1 N: "Before we close four layers" · H: 6 s
 
-N076 · Before we close tonight, land all four layers of liquidity risk in one calm sweep: solvency differs from liquidity, with funding, time, and call risk alongside Basel's funding, market, and intraday split.
+
+N076 · Solvency differs from liquidity, with funding, time, and call risk alongside Basel's funding, market, and intraday split.
 > [B | Mind-map B branch 9 complete: Forms, Drivers, 17 Principles, 4 Tiers, Flow NFR, Stress Tests, CFP | —]
 
 N076a · Governance links Basel's seventeen Sound Principles to RBI's four tiers and six-monthly behavioural checks, backed by three-scenario maturity ladders and diversified funding.
-> 1 N: (cue to write: Gemini line)
+> 1 N: "Governance links Basel's seventeen Sound"
 
 N076b · And stress tests span five business days for bank-specific stress and one calendar month for market-wide or combined stress, backed by immediate reporting to RBI's Department of Supervision and an annually reviewed Contingency Funding Plan.
-> 1 N: (cue to write: Gemini line)
+> 1 N: "And stress tests span five"
 
 
 N077 · Next class we open RBI's quantitative liquidity rulebook: the seven stock ratios, structural liquidity buckets, broad norms, and currency-wise rules.
@@ -473,5 +477,5 @@ N078 · One short exercise to carry to next class: jot down the three stress-tes
 > [S | Homework card | —]
 
 
-N079 · That completes liquidity fundamentals from branch queues to contingency funding plans. Rest up tonight, and next time we open RBI's liquidity rulebook.
+N079 · That completes liquidity fundamentals from branch queues to contingency funding plans. Give the ladders a rest, and next class RBI's liquidity rulebook opens.
 > [S | Goodbye card | —]

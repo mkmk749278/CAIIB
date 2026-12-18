@@ -1,4 +1,5 @@
 # A04 · "Rates through a third currency" · CLASS EDITION (script c3, with cue sheet) · DRILL (N)
+* Craft: 2026-12-18, live-lecture pass (Gemini, skill caiib-live-lecture-craft v2) checked by Claude; content review `course/bfm/_batches/craft_all/review_A1.md`, all fixes applied. **LOCKED (craft).**
 
 - **pq1 (2026-12-14) LOCKED: past-question pass, batch 1** (owner: "cover all previous questions… tell traps, how the examiner asks, how it was asked earlier… case studies"): recalls `research/bfm/recalls/bank_mapped.csv` audited by Gemini (`gemini_edits_pastq1.md`), every edit checked by Claude (out-of-lesson additions dropped and their rows remapped, [FACT?] lines verified or dropped, round questions made new), past-exam mentions only for cycles in the rows, a today's-style case and a past-exam round; content review `course/bfm/_batches/review_pastq1.md` ADOPT WITH FIXES, 2 H / 13 M / 14 L, all fixed.
 - **Status**: **c5 locked (2026-12-12, batch 1)**: strict Gemini listen-and-adjust 7/7 → 9/9 (`gemini_edits_batch1.md`), every edit checked (give-aways and "real" removed, cues tidied); content review `course/bfm/_batches/review_batch1.md` 0 H / 0 M / 3 L, fixed (N040f id left: file order is what counts). Previous version kept as `script_class_c4.md`. Earlier: **c4 locked**. c4 (2026-12-06): book-check fix: a Vostro-funding sum added to chapter 4 (N046h–N046k: a London bank funds its ₹50 lakh Vostro by paying USD into our Nostro → the bank buys USD at TT buying 85.5315 → USD 58,458.00; traps ask and no-margin; F14 (FEDAI 4.4 by analogy: FEDAI has no Vostro-funding rule); numericals Q13; practice P9; checker); N046c "Last one" → "Now one"; `c4_changes.md`. c3 locked, 2026-11-21: re-review `review_c2.md` ADOPT WITH FIXES (0 H, 2 M, 7 L), all applied; no further re-review needed. c2, 2026-11-21: every High and Medium of the three c1 reviews fixed (`review_ack_c1.md`). c1, Voice page: https://claude.ai/artifact/DDf4adcT4qQnwWdtrHrCeQ
@@ -139,7 +140,7 @@ N021d · Notice how the examiner asks it. In December twenty twenty-four the pou
 N021e · So never round either leg before you multiply. Key all four decimals into your twelve-digit calculator, multiply straight through, and round only the final cross rate to four decimal places.
 > 1 C: rule card "never round a leg · round only the final cross rate"
 
-N022 · Your turn on your calculator. Pause the video if you want a moment. Pound-dollar: bid one point two six five zero, ask one point two six six zero. Same dollar-rupee: eighty-five point six zero, eighty-five point six two. Find pound-rupee, bid and ask.
+N022 · Your turn on your calculator. Your calculator, your pace; pause whenever you need to. Pound-dollar: bid one point two six five zero, ask one point two six six zero. Same dollar-rupee: eighty-five point six zero, eighty-five point six two. Find pound-rupee, bid and ask.
 > 1 S: card "GBP/USD 1.2650 / 1.2660 · USD/INR 85.60 / 85.62" (illustrative) · H: 14 s
 
 N023 · Bid, one point two six five, times eighty-five point six. One hundred eight point two eight four zero. Ask, one point two six six, times eighty-five point six two. One hundred eight point three nine four nine.
@@ -234,7 +235,7 @@ N040a · Sometimes a ring starts with a number other than one, such as a hundred
 N040b · Your turn. One pound is one point one seven euro. Zero point nine two one seven euro is one dollar.
 > 1 S: rings "1 GBP = 1.17 EUR" · "0.9217 EUR = 1 USD" (illustrative)
 
-N040c · One dollar is one forty-nine point five yen. A hundred yen is fifty-seven point two two rupees. Rupees for one pound? Pause the video if you need a moment with the keys.
+N040c · One dollar is one forty-nine point five yen. A hundred yen is fifty-seven point two two rupees. Rupees for one pound? Press it through yourself first, and pause me if you're mid-way.
 > 1 S: rings "1 USD = 149.5 JPY" · "100 JPY = 57.22 INR"; left numbers 1 · 0.9217 · 1 · 100 circled · H: 15 s
 
 N040d · Right side: one point one seven, times one forty-nine point five, times fifty-seven point two two. Then divide by zero point nine two one seven, and by a hundred.
@@ -275,7 +276,7 @@ N045 · The bid. The bank buys the base, the euro: ninety-two point eight seven 
 N046 · Forty thousand times ninety-two point eight seven six. Thirty-seven lakh, fifteen thousand, forty rupees. Then the bank's margin comes off.
 > 1 B: box "₹37,15,040.00 (before margin)" · 2 N: "then the merchant margin (A03)"
 
-N046a · Now the opposite deal. A Coimbatore importer pays twenty lakh yen to Japan. Using our yen-rupee quote, fifty-seven point two one nine three, fifty-seven point two seven zero nine per hundred, the bank sells yen. Which side, and how many rupees? Pause if you need a moment.
+N046a · Now the opposite deal. A Coimbatore importer pays twenty lakh yen to Japan. Using our yen-rupee quote, fifty-seven point two one nine three, fifty-seven point two seven zero nine per hundred, the bank sells yen. Which side, and how many rupees? Take a moment with it; pause me if you need.
 > 1 S: card "JPY 20,00,000 out · JPY/INR 57.2193 / 57.2709 per 100" · H: 12 s
 
 N046b · The ask, fifty-seven point two seven zero nine per hundred. Twenty lakh yen is twenty thousand hundreds. Eleven lakh, forty-five thousand, four hundred eighteen rupees.
@@ -359,7 +360,7 @@ N206 · Question three, watch the word not. Which of the following statements is
 N207 · Option C is not correct. When the dollar is the base in both quotes, same side divides, small over big for bid, so you divide the rupee bid by the foreign ask.
 > 1 S: answer "C ✗: cross the sides"
 
-N208 · Question four, no options, type to four decimal places. Dollar-rupee is eighty-two point five four four five, eighty-two point six zero two five. Pound-dollar is one point two two one two, one point two four one three. What is the pound-rupee bid rate? Pause if you need a moment.
+N208 · Question four, no options, type to four decimal places. Dollar-rupee is eighty-two point five four four five, eighty-two point six zero two five. Pound-dollar is one point two two one two, one point two four one three. What is the pound-rupee bid rate? Think it through; the pause button is yours.
 > 1 S: Q4 "82.5445 / 82.6025 · 1.2212 / 1.2413 → GBP/INR bid?" · H: 12 s
 
 N209 · One hundred point eight zero three three. Multiply one point two two one two by eighty-two point five four four five without rounding early, giving one hundred point eight zero three three four three four, which rounds to one hundred point eight zero three three.

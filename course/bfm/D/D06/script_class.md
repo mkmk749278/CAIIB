@@ -1,4 +1,5 @@
 # D06 · "Interest rate risk 2: duration gap, MCLR and EBLR" · CLASS EDITION (script c2, with cue sheet)
+* Craft: 2026-12-18, live-lecture pass (Gemini, skill caiib-live-lecture-craft v2) checked by Claude; content review `course/bfm/_batches/craft_all/review_D.md`, all fixes applied. **LOCKED (craft).**
 * Status: c2, 2026-12-14: rewritten by Claude from the c1 Gemini draft (2026-11-24, never reviewed; kept as `script_class_c1.md`) with the past-question pass (pastq10: Gemini audit + edits checked by Claude). Content review: `course/bfm/_batches/review_pastq10.md`.
 - **pq10 (2026-12-14) LOCKED: past-question pass, batch 10** (Gemini audit + edits checked by Claude; c2 full rewrite of the unreviewed c1 draft, whole script reviewed; `course/bfm/_batches/review_pastq10.md` 1 H / 7 M / 17 L fixed).
 * Plan: course/bfm/D/plans_D.md §D06 (v4 split: D06 = duration gap, change in equity, Base Rate, MCLR, EBLR, case; D06b = strategies, controls, IRRBB). Course order v4: D05 → D06 → D06b.
@@ -122,7 +123,7 @@ N025 · South Bank's figures: RSA ten thousand crore, MDA three point two zero y
 > 1 N: "RSA ₹10,000 cr · MDA 3.20 y · RSL ₹9,000 cr · MDL 1.50 y · net worth ₹1,000 cr" (illustrative)
 
 
-N026 · Nine thousand divided by ten thousand is zero point nine. Multiply by one point five zero to get one point three five.
+N026 · Key in nine thousand, divide, ten thousand: zero point nine. Times one point five zero: one point three five.
 > 1 C: keys "9000 ÷ 10000 = 0.9 × 1.50 = 1.35"
 
 
@@ -150,7 +151,7 @@ N032 · The duration gap formula, with its weight, came more than once in the Ju
 > 1 C: past-exam badge "Jun 2026: D-Gap formula and cases" · 2 N: "Both printed + durations given with total A / L → recalled key used L ÷ A" [F31]
 
 
-N033 · Your turn. RSA eight thousand crore, MDA two point eight zero; RSL seven thousand two hundred, MDL one point two zero. What is the duration gap? Pause the video if you want a moment with your calculator.
+N033 · Your turn. RSA eight thousand crore, MDA two point eight zero; RSL seven thousand two hundred, MDL one point two zero. What is the duration gap? Work it on your own first; the pause button is yours.
 > 1 C: card "RSA 8,000 · MDA 2.80 · RSL 7,200 · MDL 1.20 → MDG?" · 2 H: 15 s · H: 12 s
 
 
@@ -368,7 +369,7 @@ N082 · Nellore Rice Mills is on South Bank's one-year MCLR. Borrowings cost Sou
 > 1 N: "Cost of borrowings 6.20 % · return on net worth 12 %" (illustrative)
 
 
-N083 · Follow the steps by ear: six point two times ninety-two per cent is five point seven zero four, and twelve times eight per cent is zero point nine six. Add them for a marginal cost of funds of six point six six four.
+N083 · Follow the keys: six point two, times, ninety-two, per cent: five point seven zero four. Twelve, times, eight, per cent: zero point nine six. Add them for a marginal cost of funds of six point six six four.
 > 1 C: keys "6.2 × 92 % = 5.704 · 12 × 8 % = 0.96 · 5.704 + 0.96 = 6.664" [F17]
 
 
@@ -408,7 +409,7 @@ N089c · Two thousand five hundred minus two thousand two hundred fifty: equity 
 > 1 C: keys "2500 − 2250 = 250 · 2250 ÷ 2500 = 0.9" [F31]
 
 
-N089d · Step two: find the duration gap. Pause the video if you want a moment with your calculator.
+N089d · Step two: find the duration gap. Give the keys a go yourself before I go on.
 > 1 C: step card "2. DGAP?" · 2 H: 6 s · H: 12 s
 
 
@@ -432,7 +433,7 @@ N089i · Nineteen point six times one point five: twenty-nine point four. A posi
 > 1 C: keys "19.6 × 1.5 = 29.4" · 2 N: "MVE −29.40 %" [F32]
 
 
-N089j · Step five: find the fall in rupees, and check it a second way. Pause the video if you want a moment with your calculator.
+N089j · Step five: find the fall in rupees, and check it a second way. Try it on the calculator; stop the video if you need longer.
 > 1 C: step card "5. ₹ change in equity? Cross-check" · 2 H: 6 s · H: 14 s
 
 
@@ -446,7 +447,7 @@ N089l · If this were its banking book, at the two-hundred-basis-point shock, ni
 
 ## Close
 
-N090 · Take a short breath. Before we close, here are seven quick questions in past-paper style: a which-is-not, numericals with no options, a short case, and statements to judge.
+N090 · Now seven questions the way past papers put them: a which-is-not, numericals with no options, a short case, and statements to judge.
 > 1 C: round card "Past-paper round · 7 questions" · H: 3 s
 
 
@@ -506,7 +507,7 @@ N104 · Three years. The five required are overnight, one month, three months, s
 > 1 N: "3 years ✓ (optional) · required: overnight, 1 m, 3 m, 6 m, 1 y" [F20]
 
 
-N105 · Four core ideas anchor today's class. Name all four to yourself before checking mine.
+N105 · Four things went up on the board today. Say each one aloud before I point to it.
 > 1 M: rate-risk branch with 4 empty boxes · 2 H: 5 s · H: 5 s
 
 

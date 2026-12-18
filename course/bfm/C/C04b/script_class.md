@@ -1,4 +1,5 @@
 # C04b · "How money and bonds actually move" · CLASS EDITION (script c4, with cue sheet)
+* Craft: 2026-12-18, live-lecture pass (Gemini, skill caiib-live-lecture-craft v2) checked by Claude; content review `course/bfm/_batches/craft_all/review_C1.md`, all fixes applied. **LOCKED (craft).**
 * Status: **c4 locked (2026-12-13, batch 7)**: strict Gemini listen-and-adjust 7/7 → 9/9 (`gemini_edits_batch7.md`), every edit checked; content review `course/bfm/_batches/review_batch7.md` 0 H / 0 M / 2 L, fixed. Previous version kept as `script_class_c3.md`. Earlier: **c3** (2026-12-06): review c1 fixes applied (warm-up answers C04 homework at 90 %; T+1 answered; RTGS compensation at repo 6.00 %; PRB nominees; book date trap; new goodbye). Re-review c2 ADOPT (0 H · 0 M · 6 L), Lows fixed: **c3 LOCKED** (2026-12-06).
 - **pq7 (2026-12-14) LOCKED: past-question pass, batch 7** (Gemini audit + edits checked by Claude; `course/bfm/_batches/review_pastq7.md` 0 H / 6 M / 14 L fixed).
 * Plan: course/bfm/C/plans_C.md §C04b (v4 split from C04: C4.3 Payment and settlement systems; v3 additions (1)–(4)). Course order v4: C04 → C04b → C05.
@@ -23,7 +24,7 @@
 N001 · Four fifty-five in the afternoon at South Bank's treasury desk. Dealer Meera buys three hundred crore rupees of government bonds. Two questions hit her desk at once: which payment pipe settles her bond trade, and on which day does the cash move?
 > 0 C: rule-version card "PSS Act 2007 · PRB w.e.f. 9 May 2025 · RTGS/NEFT FAQs Oct–Nov 2026 · NDS-OM MD 2025 (27 Apr 2026) · as at 31 Dec 2026" · 1 S: notebook page; title "Payment and Settlement Systems" · H: 4 s
 
-N002 · Officers split immediately: some say RTGS handles every large transfer, while others say CCIL settles bonds on a net basis. Keep your choice in mind for a moment.
+N002 · Officers split immediately: some say RTGS handles every large transfer, while others say CCIL settles bonds on a net basis. Keep your choice until the end of class.
 > 1 S: calculator icon in corner · 2 S: recall card "Homework: NDTL ₹50,000 cr → CRR? 90% floor? SLR?"
 
 N003 · First, last class's practice sum on fifty thousand crore rupees of NDTL: what were CRR at three percent, the ninety percent daily floor, and SLR at eighteen percent?
@@ -64,7 +65,7 @@ N014b · July twenty twenty-four asked this as a three-statement question, plant
 N015 · RTGS began operations on twenty-sixth March two thousand four, and has run twenty-four by seven since fourteenth December two thousand twenty.
 > 1 C: card "RTGS live: 26 Mar 2004 (4 banks) · customer transfers 29 Apr 2004 · IIBF book: 'fully activated Oct 2004' · 24x7: 14 Dec 2020 · ISO 20022" [F3, F35]
 
-N015a · Watch one date trap: RBI's live launch date is twenty-sixth March two thousand four, with customer transfers from twenty-ninth April, while the IIBF book says fully activated in October two thousand four. Match the exact wording in the stem.
+N015a · Watch one date trap: RBI's live launch date is twenty-sixth March two thousand four, with customer transfers from twenty-ninth April, while the IIBF book says fully activated in October two thousand four. So if a question asks when RTGS was fully activated, pick October; if it asks when it began, pick March.
 > 1 C: trap card "RTGS began 26 Mar 2004 · customer transfers 29 Apr 2004 · 'fully activated' (IIBF book) = Oct 2004" [F35]
 
 N015b · Also separate who owns RTGS from who built its wires. RBI owns and operates RTGS. When July twenty twenty-four asked which institution developed RTGS, the exam answer is IDRBT, the bank technology institute in Hyderabad.
@@ -169,7 +170,7 @@ N047 · Quick check on the wires. Which organisation operates INFINET and SFMS t
 N048 · IFTAS, the wholly owned RBI subsidiary, while IDRBT built them earlier. And does SFMS settle funds between banks?
 > 1 N: "Q1: IFTAS ✓" · H: 4 s
 
-N049 · No, messaging only; settlement occurs in RBI's books. Keep the wire picture simple: INFINET is the road, SFMS is the domestic envelope, and IFTAS runs both.
+N049 · No, messaging only; settlement occurs in RBI's books. Keep the wire picture simple: INFINET is the road, SFMS is the envelope, and IFTAS runs both.
 > 1 N: "Q2: No — messaging only ✓" · 2 S: Ch 2 dims to corner card [F15, F16, F17]
 
 ## Chapter 3 · Market plumbing: NDS-OM, CCIL, DvP, STP, and depositories

@@ -1,4 +1,5 @@
 # B11b · "Credit risk passed on: CRM, securitisation, credit derivatives" · CLASS EDITION (script c1, with cue sheet)
+* Craft: 2026-12-18, live-lecture pass (Gemini, skill caiib-live-lecture-craft v2) checked by Claude; content review `course/bfm/_batches/craft_all/review_B2.md`, all fixes applied. **LOCKED (craft).**
 * Status: c2, 2026-12-15. c1 + past-question pass (pqB3, other session) + review_pastqB3 fixes (round moved before the map recap; haircuts recalled from B06, not re-taught; bullet rule both halves; CLN roles; CLN-issuance claim dropped (no line in Credit Derivatives Directions 2026); repeats cut; short forms expanded). No length target.
 * Syllabus: B5.7–B5.9 (credit risk mitigation, securitisation, credit derivatives), C7.3 (credit derivatives part).
 * Rule version (opening card): "RBI Securitisation of Standard Assets Directions (24 Sep 2021, as amended) · RBI (Credit Derivatives) Directions, 2026 (25 Jun 2026, updated 22 Sep 2026) · as at 31 December 2026".
@@ -186,7 +187,7 @@ N037b · A bank's treasury desk proposes securitising one thousand five hundred 
 > 1 N: "A 450 bullet 30 m · B 520 RMBS · C 330 18 m · D 200 credit cards"
 
 N037l · Pool C has three hundred and thirty crore of eighteen-month commercial vehicle loans, and Pool D has two hundred crore of credit-card receivables.
-> 1 N: (cue to write: Gemini line)
+> 1 N: "Pool C has three hundred"
 
 N037c · Step one: spot which pool RBI bars and add the remaining three eligible pools from four hundred and fifty, five hundred and twenty, three hundred and thirty, and two hundred crore. What is the eligible book value?
 > 1 C: card "Step 1: eligible book?" · H: 12 s
@@ -267,7 +268,7 @@ N048 · Third is a Credit Linked Note, CLN: essentially a bond with a CDS built 
 > 1 S: card "CLN = Funded note + embedded CDS" [F13]
 
 
-N049 · Because the investor pays principal upfront, a CLN is funded and carries double risk: the reference borrower can default, and the bank that issued the note can default too.
+N049 · Because the investor pays principal upfront, a CLN is funded, and that investor is the protection seller, carrying double risk: the reference borrower can default, and the bank that issued the note can default too.
 > 1 N: "Double risk: reference entity + note issuer · investor = protection seller" [F13]
 
 
@@ -334,14 +335,14 @@ N063 · A resident company qualifies as non-retail with five hundred crore net w
 > 1 B: highlight "₹500 cr Net Worth OR ₹1,000 cr Turnover" [F18]
 
 
-N064 · Every other entity is retail, and individuals are completely barred from both CDS and TRS.
+N064 · Every other entity counts as retail.
 > 1 N: "Individuals = PROHIBITED from CDS & TRS" [F19]
 
 N064a · Quick pulse check right there: can an individual buy CDS protection to hedge a corporate bond she owns?
-> 1 N: (cue to write: Gemini line) · H: 4 s
+> 1 N: "Quick pulse check right there" · H: 4 s
 
-N064b · No, individuals are barred completely from both CDS and TRS.
-> 1 N: (cue to write: Gemini line)
+N064b · No. Individuals are completely barred from both CDS and TRS, even for hedging.
+> 1 N: "No Individuals are completely barred"
 
 
 N065 · Resident retail entities may buy protection strictly to hedge an asset they already hold, whereas resident non-retail users may buy CDS or TRS for any purpose.
@@ -360,7 +361,7 @@ N068 · Strictly excluded as reference assets are asset-backed securities, mortg
 > 1 S: Red "EXCLUDED: ABS/MBS · structured/guaranteed · convertibles" · 2 N: "CCIL reporting ≤ 30 min" [F21][F22]
 
 N068c · And on trade reporting, market-makers must report all over-the-counter credit derivative trades to the trade repository of CCIL, the Clearing Corporation of India, within thirty minutes.
-> 1 N: (cue to write: Gemini line)
+> 1 N: "And on trade reporting market-makers"
 
 N068a · Watch two common question traps on India's twenty twenty-six rules: not-or-except questions slip Small Finance Banks, Payment Banks, or convertible bonds into permitted lists, and outdated traps ignore that TRS and the one thousand crore corporate turnover route are now permitted.
 > 1 C: trap card "SFB · PB ✗ · TRS ✓ now"
@@ -398,13 +399,13 @@ N075 · Thirty months exceeds twenty-four months, so MRR is ten percent, or thir
 
 ## Map Recap & Close
 
-N077a · Take a breath; now seven fresh exam-style questions across tonight's rules. Question one, no options: an NBFC securitises seven hundred and forty crore of twenty-five-year residential home loans as RMBS. Find the exact minimum MRR in crore.
+N077a · Seven exam-style questions now, with fresh numbers. Question one, no options: an NBFC securitises seven hundred and forty crore of twenty-five-year residential home loans as RMBS. Find the exact minimum MRR in crore.
 > 1 C: title card "Past-exam round" · 2 C: "Q1: NBFC RMBS 740" · H: 8 s
 
 N077b · Thirty-seven crore: RMBS always carries five percent MRR regardless of maturity, and the same RBI slab applies to NBFCs, so seven hundred and forty times five percent equals thirty-seven.
 > 1 S: answer "✓ 37 cr"
 
-N077c · Question two, no options: a bank securitises two hundred and eighty crore of thirty-six-month bullet-principal loans and three hundred and sixty crore of fifteen-month gold-loan pools. Find the total minimum MRR in crore.
+N077c · Question two, no options: a bank securitises two hundred and eighty crore of thirty-six-month bullet-principal loans and three hundred and sixty crore of fifteen-month two-wheeler loan pools. Find the total minimum MRR in crore.
 > 1 C: card "Q2: 280 bullet 36 m + 360 15 m" · H: 16 s
 
 N077d · Forty-six crore: bullet-principal loans take ten percent, giving twenty-eight crore, and fifteen-month loans take five percent, giving eighteen crore, totalling forty-six crore.
@@ -441,21 +442,21 @@ N077n · Statement two is false: revolving lines such as cash credit and credit-
 > 1 S: answer "✓ cash credit can be securitised ✗"
 
 
-N078 · Before we wrap up tonight, land the four ways credit risk moves off a bank's books in one calm sweep.
-> 1 S: full mind map B11b
+N078 · Before we wrap up, four branches of tonight's map are still empty: mitigation, securitisation, the four instruments, and India's rulebook. Can you fill each one from memory before I do?
+> 1 S: full mind map B11b · H: 8 s
 
 N079 · CRM works at transaction and portfolio levels yet always leaves legal, operational, liquidity, and market risk for Pillar Two.
 > 1 G: branches 1 & 2 glow
 
 N079a · Securitisation runs through a bankruptcy-remote SPE with five percent MRR up to twenty-four months or for RMBS, ten percent above or for bullet principal, a twenty percent originator cap, and three or six months MHP on direct transfers.
-> 1 N: (cue to write: Gemini line)
+> 1 N: "Securitisation runs through a bankruptcy-remote"
 
 
 N080 · Among credit derivatives, CDS moves credit risk alone, TRS moves credit plus market risk, CLN adds issuer risk upfront, and a Credit Spread Option pays on spread widening.
 > 1 G: branches 3 & 4 glow
 
 N080a · Under India's twenty twenty-six rules, both CDS and TRS are permitted, individuals are barred, SFBs and Payment Banks cannot be market-makers, ABS and convertibles are excluded as reference assets, and OTC trades report to CCIL within thirty minutes.
-> 1 N: (cue to write: Gemini line)
+> 1 N: "Under India's twenty twenty-six rules"
 
 
 N081 · One short exercise to carry to next class: sketch a four-row note comparing CDS, TRS, CLN, and Credit Spread Options on what risk each transfers and whether it is funded.
@@ -466,7 +467,7 @@ N082 · Next class we shift from credit risk to operational risk, from a forged 
 > 1 N: next-class teaser "Next: Operational Risk (7 event types, 8 business lines)"
 
 
-N083 · That completes credit risk passed on and the residual pieces that stay behind. Rest up tonight, and next time we open operational risk.
+N083 · That completes credit risk passed on and the residual pieces that stay behind. Let those four instruments settle, and next class a forged cheque opens the door to operational risk.
 > 1 S: close card "B11b complete"
 
 

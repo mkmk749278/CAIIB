@@ -1,4 +1,5 @@
 # C07 · "Who stops Meera? Risk and control on a bank's trading desk" · CLASS EDITION (script c11, with cue sheet)
+* Craft: 2026-12-18, live-lecture pass (Gemini, skill caiib-live-lecture-craft v2) checked by Claude; content review `course/bfm/_batches/craft_all/review_C2.md`, all fixes applied. **LOCKED (craft).**
 * Status: **c11.2 LOCKED (2026-12-08; owner: "lock both"; content review_c7 ADOPT WITH FIXES, fixed): review_c7 fixes M1–M7 and L1–L4, L6–L9, L11–L12 applied (L5: chapters 1, 5 have no check of their own, kept to avoid more stops; L10: 40 bps kept, the numbers chain through the lesson).** c11.1 = c11 plus listener_C07_c11 (clarity 7, flow 6; story through VaR "smooth", cards a list): homework check moved before Meera's stop-loss sum; "a hundred times smaller" for the bp step; two committees said as "don't mix them"; "senior management" named as ALCO and top managers; liquidity bridged ("bigger cousin on the cards", "Meera finds her buyers"); gap limit tied to Imran ("tonight's problem"), "gap" defined; settlement day defined; cards intro "each linked to someone we met today"; transaction vs translation contrasted; card six linked to the morning. c11 was: c11 = c10.1 with an **exam-cards segment** (owner, 2026-12-08, after six versions held at listener clarity 7 / flow 6: "Exam-cards segment"): the story (Meera's loss → three offices → stop-loss and 40 bps → market liquidity → forex limits → counterparty and Herstatt → VaR → "safer, not safe") carries the main ideas; the extras the listeners called "and also…" are seven labelled cards after the story: leave and deal size; brokers and Primary Dealers; the three control names; funding liquidity; the three currency exposures; company bonds, credit spread, specific / general; VaR for capital (Basel 99 % 10-day, √10). Rule date said once, at the cards. Shortcut on screen only. Pre-settlement: no loss if the rate moves our way. Homework hold 20 s ("pause me and take a pen"), audit 10 s, recall 15 s. Palar Cements check dropped (the audit is the closing check). c10.1 was: c10.1 = c10 plus listener_C07_c10 (clarity 7, flow 6): rule date moved after the two-part question; Meera's 40 bps sum done in full before the homework self-check (12 s), the ₹1,000 shortcut given its reason; "yields rose 40 bps this morning, so she was stopped at noon" (story and numbers now match); deal-size cap beside the stop-loss; Board / RMC said once, ALCO checks; funding liquidity as "a bigger cousin, Module D"; one "total capital", with a ₹1,000 cr example (₹250 cr overnight, ₹6,000 cr gaps); translation / economic framed as "not covered by these limits"; broker bridge from counterparty limits, Primary Dealers' reason; Palar check (specific or general) replaces the easy FX check; two pairs said slowly; desk VaR vs capital VaR contrasted; the three control names before the safety answer; quiz holds 5 s. c10 was: c10 is a restructure (c9 kept as `script_class_c9.md`) after the owner's Gemini listener review of c9 (`listener_gemini_c9.md`: clarity 6, flow 4.5) and listener_C07_c9 (clarity 7, flow 6–6.5): both called the half after the stop-loss "a bag of topics". c10 follows one afternoon in the treasury: each topic arrives because something happens and Farhan (Mid-Office) checks it. Two-part question (who stops Meera, at what number; once she is stopped, is the bank safe?). Risks are named where they occur (market at the loss, liquidity when the fuse blows, credit when a counterparty is in trouble), not listed first; desk words taught at the forex desk where they are needed (short with an advance-order example); BPV derived from MD (₹100 cr × 5 % = ₹5 cr per 1 % → ₹5 lakh per bp), the ₹1,000 shortcut kept as an aside; C06 homework answered just before the stop-loss sum; the Board's RMC (fixes limits) vs ALCO (senior managers, sees limits kept) said once; "a quarter of capital vs six times capital" contrasted; the deal came through a broker, so the broker cap follows; the rating cut is the afternoon's second message; VaR is Farhan's evening number for ALCO; the exam's three control names come as a recap of the day; rule date said once, before the story; no two-question pauses, no "Meera or RBI?" pause, try-one sum (25 bps) left to practice.md; retell 10 s with "pause me if you need longer". Nothing testable dropped (diff list in the c10 notes at the end of this header). Earlier history: see `script_class_c9.md`.
 - **pq7 (2026-12-14) LOCKED: past-question pass, batch 7** (Gemini audit + edits checked by Claude; `course/bfm/_batches/review_pastq7.md` 0 H / 6 M / 14 L fixed).
 * Plan: course/bfm/C/plans_C.md §C07 (v5 split: C07 + C07b). Course order v5: C06 → C07 → C07b → C08.
@@ -77,7 +78,7 @@ N026 · Let's meet the watcher first.
 N027 · Recall the three-office walls from our treasury organisation class: Meera deals in the Front Office, the Back Office settles and confirms so no dealer ever confirms her own trade, and Farhan sits in the independent Mid-Office measuring risk daily.
 > 1 S: three offices behind glass walls [F3]
 
-N036 · Because Farhan reports independently through the Chief Risk Officer to ALCO, the Asset Liability Committee, rather than to Meera's treasury head, he has the authority to stop her the same day.
+N036 · Because Farhan's Mid-Office reports to ALCO, the Asset Liability Committee, independently of the treasury, and not to Meera's treasury head, he can stop her the same day.
 > 1 G: question card "Who stops Meera?" glows; "Farhan · Mid-Office" written in · 2 M: node "three offices"
 
 N037 · But a watcher needs something to watch for. He needs a number, fixed before the loss begins.
@@ -113,7 +114,7 @@ N046 · Farhan watches the number. When it is reached, the position is cut, or t
 
 N047 · Now the number itself. To get it, we need one measure that dealers use all day.
 
-N048 · From last class, one basis point is one-hundredth of a percent, so Meera's one-hundred-crore bond book with Modified Duration five moves five percent for a one-percent yield shift, giving a Basis Point Value, BPV, of five lakh rupees per basis point.
+N048 · From last class: Meera's one-hundred-crore bond book has a Modified Duration of five, so a one percent rise in yields cuts it by five percent, five crore. A basis point is one-hundredth of a percent, so her Basis Point Value, BPV, is five lakh rupees per basis point.
 > 1 C: card "1 basis point (bp) = 0.01 % · 100 bps = 1 %"
 
 N057 · Before using BPV on Meera, check last class's practice sum: a ten-crore bond with MD four point five, and yields up ten basis points.
@@ -134,7 +135,7 @@ N063 · How many basis points can yields rise before she has lost two crore rupe
 > 1 S: keys "20000000 ÷ 500000 = 40" [F37] · H: 5 s
 
 N063a · Divide two crore by five lakh: forty basis points.
-> 1 N: (cue to write: Gemini line)
+> 1 N: "Divide two crore by five"
 
 N064 · And that is exactly what happened this morning.
 
@@ -182,7 +183,7 @@ N078 · At half past four, Farhan walks next door, to the forex desk, which buys
 N079 · The dealer there is Imran. Today he has bought two million dollars from exporters without selling them on yet, leaving him long and holding an open position that can move overnight while London and New York trade.
 > 1 S: name plate "Imran · Forex dealer · illustrative" · screen "Bought USD 2 m · not yet sold"
 
-N091 · Recall the two forex open-position ceilings from our treasury organisation class: first, the Net Overnight Open Position Limit, N O O P L, capped at twenty-five percent of total capital, with the Board fixing the bank's actual limit without needing RBI's prior approval.
+N091 · Recall the two forex open-position ceilings from our treasury organisation class. First, the Net Overnight Open Position Limit, the most the bank may leave open overnight, capped at twenty-five percent of total capital.
 > 1 C: card "NOOPL = Net Overnight Open Position Limit" [F8]
 
 N094a · To measure the open position across multiple currencies, convert each to rupees, add all net longs, add all net shorts, and take the higher of the two totals.
@@ -191,11 +192,17 @@ N094a · To measure the open position across multiple currencies, convert each t
 N094b · Never subtract one from the other, and never add both. December twenty twenty-six asked this as a no-options sum. On that open position, the bank holds nine percent capital.
 > 1 C: trap card "longs − shorts ✗ · longs + shorts ✗ · higher of the two ✓ · capital 9%" [F8]
 
-N098 · Second, for mismatched maturity dates across coming months, the Aggregate Gap Limit, AGL, capped at six times total capital, so a bank with one thousand crore capital has a ceiling of two hundred fifty crore overnight and six thousand crore in aggregate gaps.
+N098 · Second, the Aggregate Gap Limit, or AGL, which caps the mismatched dates of dollars received and paid over the coming months, at six times total capital. So a bank with one thousand crore of capital may leave two hundred fifty crore open overnight, while its gaps may add up to six thousand crore.
 > 1 C: card "Aggregate Gap Limit ≤ 6 × total capital (or PV01 / VaR limits instead)" [F9]
+
+N098a · These are RBI's outer ceilings. Inside them, the bank's own Board fixes its actual limits and informs RBI straight away; RBI's prior approval is not needed.
+> 1 N: "These are RBI's outer ceilings"
 
 N102c · A bank with stronger risk systems may set maturity-bucket limits using PV zero one, another name for BPV, and Value at Risk, which we unpack shortly, in place of this gap limit. In December twenty twenty-six, the gap limit came as a case with maturity buckets from overnight to a few months.
 > 1 N: "Stronger banks: tenor-wise PV01 + VaR in place of AGL · Dec 2026: AGL bucket case" [F9]
+
+N102a · The Board's figure is then shared out among the dealers. Imran gets an overnight share, and also a daylight limit for the working day.
+> 1 N: "The Board's figure is then"
 
 N105 · Which would you make larger: his daylight limit or his overnight limit?
 > 1 S: sun vs moon · H: 4 s
@@ -208,7 +215,7 @@ N106a · A December twenty twenty-five paper asked about the daylight limit and 
 
 ## Chapter 5 · Five o'clock: a bank on the other side is in trouble
 
-N108 · By the close, Imran is within his limit.
+N108 · By the close, Imran has sold enough dollars to bring his open position within his overnight share.
 > 1 S: chapter title "5 · Five o'clock"
 
 N108a · Then, at five, a message reaches Farhan: another bank, one that South Bank deals with, is in trouble.
@@ -257,7 +264,7 @@ N122 · Now the loss is the whole eight crore fifty lakh, the full amount paid.
 N123 · Same deal, two very different losses. Ten lakh if it fails before settlement day; eight crore fifty lakh if it fails on the day.
 > 1 C: card "Pre-settlement → replacement cost (₹10 lakh) · Settlement → full principal (₹8.5 crore)" [F16, F17] · 2 M: node "other side fails"
 
-N124 · As you saw in our payment-systems class, that time-zone gap is Herstatt risk from nineteen seventy-four, cured for forex by CLS using Payment versus Payment and for Indian bonds by CCIL using Delivery versus Payment.
+N124 · But how can money go out and nothing come back? Each currency is paid in its own country, in that country's working hours. You met this in our treasury organisation class as Herstatt risk, after a German bank was shut in nineteen seventy-four. For forex, CLS cures it with Payment versus Payment, and for Indian bonds, CCIL uses Delivery versus Payment, whose three models you met in the payment-systems class.
 > 1 S: two clocks "Frankfurt afternoon" · "New York morning" [F17]
 
 N130 · And what control keeps any single counterparty failure small?
@@ -327,10 +334,10 @@ N149 · That wraps up Farhan's afternoon on the floor. Now seven quick rule card
 N150 · All of today's rules are as on thirty-one December twenty twenty-six, the date your exam follows.
 > 1 C: rule-date card "Rules as at 31 Dec 2026"
 
-N151 · Card one, quick recall of desk safeguards: every dealer must take mandatory continuous two-week leave each year so another pair of eyes runs the book, and deal-size caps stop any single ticket from blowing the fuse.
+N151 · Card one, desk safeguards: every dealer must take a continuous two-week leave each year, so another pair of eyes runs the book, and deal-size caps stop any single ticket from blowing the fuse.
 > 1 C: exam card 1 "Two weeks' continuous leave · deal-size limit"
 
-N156 · Card two, brokers: one ordinary broker may get at most five percent of the bank's yearly brokered deal value, with any breach recorded in writing and reported to the Board, while Primary Dealers trade as principals and are excluded from that cap.
+N156 · Card two, brokers: one ordinary broker may get at most five percent of the bank's yearly brokered deal value, and any breach is recorded in writing and reported to the Board. Primary Dealers, the large government-bond dealers approved by RBI, trade for themselves, not as middlemen, so the cap does not apply to them.
 > 1 C: card "One broker ≤ 5 % of a year's brokered deals" [F11] · 2 S: bar "₹6,000 cr brokered → ₹300 cr per broker"
 
 N159 · Card three: the exam's three names for today's controls.
@@ -430,7 +437,7 @@ N190 · So Meera's one crore becomes about three point one six crore over ten da
 N190a · Now a full desk case in recent exam style. Coastal Bank has total capital of eight hundred crore rupees, and its Board's overnight limit is twenty percent of capital.
 > 1 S: case board "Coastal Bank · capital ₹800 cr · Board overnight limit 20%" [F8]
 
-N190b · Step one: its bond desk holds sixty crore rupees with Modified Duration four, and a stop-loss of one crore twenty lakh rupees. What is the BPV? Pause the video if you want a moment with your calculator.
+N190b · Step one: its bond desk holds sixty crore rupees with Modified Duration four, and a stop-loss of one crore twenty lakh rupees. What is the BPV? Give the keys a go yourself before I go on.
 > 1 N: "Bond desk ₹60 cr · MD 4 · stop-loss ₹1.20 cr · BPV?" [F5] · H: 12 s
 
 N190c · Four percent of sixty crore is two crore forty lakh, divided by one hundred: two lakh forty thousand rupees per basis point.
@@ -494,7 +501,7 @@ N195g · Question four, three statements. One: CLS uses Payment versus Payment. 
 N195h · One and three only. DvP One is gross for both; gross bonds with net money is DvP Two.
 > 1 N: "1 and 3 ✓ · DvP-I = gross-gross · 2 = DvP-II" [F18]
 
-N196 · Say three things to yourself before closing: who fixes the stop-loss, the two settlement losses, and what VaR actually means. Pause if you need a moment.
+N196 · Say three things to yourself before closing: who fixes the stop-loss, the two settlement losses, and what VaR actually means. Give it a few seconds; pause if it helps.
 > 1 S: Mind Map C branch "Risk control" with blank twigs · H: 5 s
 
 N197 · Here is how I would say it. The Board's Risk Management Committee fixes the stop-loss, and the Mid-Office watches it.
@@ -516,5 +523,5 @@ N202 · And carry this question forward: before any bond reaches Meera's desk, t
 N203 · Next class we open the bank's bond cupboard and see why that choice changes profit every quarter.
 > 1 S: preview card "Next class: which book does each bond belong in, and why?"
 
-N204 · That is the trading desk, its risks, and the walls that watch it. Take a breather, and bring that broker cap figure along.
+N204 · That is the trading desk, its risks, and the walls that watch it. Step away from the screen for a while, and bring that broker cap figure along.
 > 1 S: full branch glows; fade out

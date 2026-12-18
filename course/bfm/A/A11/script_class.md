@@ -1,4 +1,5 @@
 # A11 · "From the first form to the last dollar" · CLASS EDITION (script c3, with cue sheet)
+* Craft: 2026-12-18, live-lecture pass (Gemini, skill caiib-live-lecture-craft v2) checked by Claude; content review `course/bfm/_batches/craft_all/review_A1.md`, all fixes applied. **LOCKED (craft).**
 
 - **pq2 (2026-12-14) LOCKED: past-question pass, batch 2** (Gemini audit + edits checked by Claude; `course/bfm/_batches/review_pastq2.md` 0 H / 10 M / 12 L fixed).
 - **Status**: **c5 locked (2026-12-12, batch 2)**: strict Gemini listen-and-adjust 7/7 → 9/9 (`gemini_edits_batch2.md`), every edit and figure checked; content review `course/bfm/_batches/review_batch2.md` ADOPT, no findings. Previous version kept as `script_class_c4.md`. Earlier: **c4 locked**, 2026-12-02: IIBF-book check (`research/bfm/depth/book_check_A5.md`): EDF-waiver note on the exempt-list trap (S5); cue sheet only, spoken lines and voice page unchanged. **c3**, 2026-11-22: re-review c2 ADOPT WITH FIXES (0 H, 1 M), the Medium (cuts) and Lows applied; N005a, N055, N073 dropped. c2, 2026-11-22: every High and Medium of the three c1 reviews fixed (`review_ack_c1.md`). c1, 2026-11-22. Standard style (`course/spec/lesson_spec.md`): concepts, one date calendar, no sums
@@ -206,13 +207,13 @@ N045 · The twentieth of October. Count nine months, same date.
 N046 · Now she invoices Hamburg in rupees, not dollars. Same shipment. Take a guess: last day?
 > 1 S: the invoice flips "USD" → "INR" · H: 4 s
 
-N047 · Twelve months: the twentieth of January, twenty twenty-eight. Rupee invoicing gets three months more. Write one clean rule beside it: nine normally, twelve in rupees, warehouse from sale.
+N047 · Twelve months: the twentieth of January, twenty twenty-eight. Rupee invoicing gets three months more.
 > 1 C: card "invoiced or settled in INR: 12 months" [F11] · 2 S: the strip extends; "20 Jan 2028" circled
 
 N048 · A third case. She ships to her own warehouse in Rotterdam, and sells from there later. When does the clock start?
 > 1 S: a warehouse "Rotterdam (illustrative)" on a side road · H: 4 s
 
-N049 · From the date of sale from the warehouse, not the shipment. Nine months from that sale. Older books say fifteen months from shipment. Not now.
+N049 · From the date of sale from the warehouse, not the shipment. Nine months from that sale. Older books say fifteen months from shipment. Not now. Write one clean rule beside it: nine normally, twelve in rupees, warehouse from sale.
 > 1 C: card "warehouse abroad: 9 months from the date of sale ✓ · old MD: 15 months from shipment ✗" [F11]
 
 N049a · Watch the overseas warehouse trap. Older questions paired nine months for normal exports with fifteen months from shipment for warehouse exports, whereas the twenty twenty-six rules run nine months from the date of sale from the warehouse, or twelve months if invoiced or settled in rupees.
@@ -339,13 +340,13 @@ N079a · Now a branch case in today's style. You sit at the forex desk of South 
 N079b · File one: she shipped four thousand shirts to Milan in March at two dollars fifty a shirt, and the shipping bill used eighty-five rupees a dollar. The buyer paid only nine thousand five hundred dollars, and she asks you to reduce the export value and close EDPMS on her own declaration.
 > 1 S: File 1 card "4,000 shirts × $2.50 · ₹85 · paid $9,500"
 
-N079c · First, find the rupee value of the shipping bill. Is her own declaration enough? Pause if you want a moment on your calculator.
+N079c · First, find the rupee value of the shipping bill. Is her own declaration enough? Stop the video here if you'd like to press the keys yourself.
 > 1 S: "File 1: rupee value? declaration enough?" · H: 10 s
 
 N079d · Four thousand, times, two point five, equals: ten thousand dollars. Times eighty-five, equals: eight lakh fifty thousand rupees. That is within rupees ten lakh, so her declaration alone is enough, both for the reduction in value and for closing EDPMS.
 > 1 N: keys "4000 × 2.5 = 10,000 · × 85 = 8,50,000" · "≤ ₹10 lakh ✓ declaration"
 
-N079e · File two: she shipped twenty thousand shirts to Paris on the fifteenth of April twenty twenty-seven, invoiced in Indian rupees at six hundred rupees a shirt. What is her realisation due date, and if Paris short-pays by rupees five lakh, can she close the entry on her declaration alone? Pause the video if you want a moment with your calculator.
+N079e · File two: she shipped twenty thousand shirts to Paris on the fifteenth of April twenty twenty-seven, invoiced in Indian rupees at six hundred rupees a shirt. What is her realisation due date, and if Paris short-pays by rupees five lakh, can she close the entry on her declaration alone? Take the time you need on the calculator, and pause me if it helps.
 > 1 S: File 2 card "20,000 × ₹600 · INR invoice · shipped 15 Apr 2027 · short ₹5 lakh" · H: 12 s
 
 N079f · Invoiced in rupees, so twelve months from shipment: the fifteenth of April twenty twenty-eight. And twenty thousand, times, six hundred, equals: one crore twenty lakh rupees, far above ten lakh.

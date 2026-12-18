@@ -1,4 +1,5 @@
 # B10 · "Credit risk measured" · CLASS EDITION (script c1, with cue sheet)
+* Craft: 2026-12-18, live-lecture pass (Gemini, skill caiib-live-lecture-craft v2) checked by Claude; content review `course/bfm/_batches/craft_all/review_B2.md`, all fixes applied. **LOCKED (craft).**
 * Status: c1, 2026-11-26. Standard style (course/spec/lesson_spec.md): one question per idea, one pause check per chapter, at most one light line per chapter, plain words; 12–15 min.
 * Plan: course/bfm/B/plans_B.md §B10 (v3 additions (1)–(7), no split). Course order v4: B09b → B10 → B11.
 * Syllabus: B5.1 (General; credit risk management framework; organisation structure), B5.2 (Risk identification and measurement).
@@ -59,7 +60,7 @@ N011 · Same twenty-crore loan size, yet very different average expected losses.
 
 ## Chapter 1 · What credit risk is, where it lives, and who runs it
 
-N012 · Hold that answer for a few minutes; we will test it directly once we open the numbers. First, credit risk is the possibility of loss when a borrower's or counterparty's credit quality deteriorates.
+N012 · Keep that answer in mind; we test it once the numbers are on the board. First, credit risk is the possibility of loss when a borrower's or counterparty's credit quality deteriorates.
 > 1 S: chapter title "1 · What credit risk is & who runs it" · 2 C: card "Credit risk = loss from falling credit quality" [F1]
 
 
@@ -119,7 +120,7 @@ N023 · Tier two is the Risk Management Committee of the Board, RMCB, which must
 > 1 S: tier 2 lights "RMCB (Board sub-committee)" [F8]
 
 
-N024 · An independent director chairs the RMCB, and it coordinates integrated risk management across credit, market, and operational risk. If the Board ever rejects an RMCB recommendation, it must record its reasons in writing for auditors.
+N024 · An independent director chairs the RMCB, and it coordinates integrated risk management across credit, market, and operational risk.
 > 1 N: "RMCB: independent chair · meets quarterly · coordinates CRMC & ALCO" [F8]
 
 
@@ -501,7 +502,7 @@ N100 · Multiply the first three in order: one point two times zero point one fi
 > 1 N: "Keys: 0.18 + 0.28 + 0.33 + 0.72 + 1.10 = 2.61" [F35]
 
 N100a · Now the last two: zero point six times one point two zero is zero point seven two, and one point zero times one point one zero is one point one zero.
-> 1 N: (cue to write: Gemini line)
+> 1 N: "Now the last two zero"
 
 
 N101 · Adding those five terms gives a Zed-score of two point six one. Which zone does Southern Gears fall into?
@@ -535,7 +536,7 @@ N107 · The Distress Zone, since one point six zero is below one point eight one
 N108 · Lock this fourth rule down: CreditMetrics tracks rating migration through a transition matrix, KMV treats equity as a call option for Distance to Default, and Altman's five-ratio Zed-score puts higher scores in the safe zone above two point nine nine and distress below one point eight one.
 > 1 C: summary bar "CreditMetrics = migration · KMV = call option · Altman Zed = higher is safer"
 
-N108a · Take a quick breath; now six fresh exam-style questions. Question one, no options: a term loan has EAD of eighty crore, PD of four percent, and a recovery rate of seventy-five percent. Find Expected Loss in lakh rupees.
+N108a · Six fresh questions now, set the way the paper sets them. Question one, no options: a term loan has EAD of eighty crore, PD of four percent, and a recovery rate of seventy-five percent. Find Expected Loss in lakh rupees.
 > 1 C: title card "Past-exam round" · 2 C: "Q1: EAD 80 · PD 4 % · recovery 75 %" · H: 12 s
 
 N108b · Eighty lakh rupees. LGD is one hundred minus seventy-five, which is twenty-five percent; eighty times four percent times twenty-five percent equals zero point eight zero crore, or eighty lakh.
@@ -559,7 +560,7 @@ N108g · Question four: how many ratios does Altman's Zed-score use, and is it b
 N108h · Five ratios, and no: it scores companies from their financial statements and market value, not individuals.
 > 1 S: answer "✓ 5 ratios · companies only"
 
-N108i · Question five, no options: a cash credit facility has thirty crore drawn, twenty crore undrawn at a fifty percent CCF, PD of three percent, and LGD of fifty percent. Pause the video if you need a moment, and find Expected Loss in lakh rupees.
+N108i · Question five, no options: a cash credit facility has thirty crore drawn, twenty crore undrawn at a fifty percent CCF, PD of three percent, and LGD of fifty percent. Stop the video if you want a few more seconds.
 > 1 C: card "Q5: CC 30 + 20 × 50 % · PD 3 % · LGD 50 %" · H: 15 s
 
 N108j · Sixty lakh rupees. EAD is thirty drawn plus half of twenty, which is forty crore; forty times three percent times fifty percent equals zero point six zero crore, or sixty lakh.
@@ -581,15 +582,15 @@ N110 · EAD, by turning undrawn commitments into exposure.
 > 1 N: "1. EAD ✓" · 2 S: card "2. Prudential limits: CRMC or Credit Dept?" · H: 3 s
 
 
-N112 · Before we close the credit desk tonight, land the four big ideas calmly.
-> 1 N: "3. KMV ✓" [F34] · 2 S: blank mind map with 4 empty boxes · H: 5 s
+N112 · Before we close the credit desk, four boxes wait on tonight's map. Can you name all four before I fill them in?
+> 1 N: "3. KMV ✓" [F34] · 2 S: blank mind map with 4 empty boxes · H: 6 s
 
 
 N113 · Governance keeps risk independent from sanction, with CRMC setting prudential limits, CRMD enforcing them, and an independent CRO; rating covers all exposures on an internal scale, keeping scoring for retail.
 > 1 M: all 4 nodes fill: "Credit risk: organisation · rating · EL/UL · models"
 
 N113a · In numbers, pricing and provisions cover Expected Loss while capital covers Unexpected Loss; and among the models, CreditMetrics tracks migration, KMV reads equity as a call option, and higher Altman Zed-scores mean safer firms.
-> 1 N: (cue to write: Gemini line)
+> 1 N: "In numbers pricing and provisions"
 
 
 N114 · With those four pillars in place, you can map credit governance, separate rating from scoring, compute Expected Loss across facilities, and interpret Altman's Zed-score cleanly.
@@ -604,5 +605,5 @@ N116 · Next class we move from measuring credit risk to controlling it after sa
 > 1 S: preview card "Next class: Credit risk controlled, monitoring & LRM"
 
 
-N117 · That wraps up credit governance, Expected Loss, and credit models. Rest up tonight, try that short Zed-score sum, and next class we open the post-sanction loan files.
+N117 · That wraps up credit governance, Expected Loss, and credit models. Leave that Zed-score sum on your desk for the morning, and next class we open the post-sanction loan files.
 > 1 S: closing card; map stays visible

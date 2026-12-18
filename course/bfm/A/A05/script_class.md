@@ -1,4 +1,5 @@
 # A05 · "Today's price for a later date" · CLASS EDITION (script c3, with cue sheet)
+* Craft: 2026-12-18, live-lecture pass (Gemini, skill caiib-live-lecture-craft v2) checked by Claude; content review `course/bfm/_batches/craft_all/review_A1.md`, all fixes applied. **LOCKED (craft).**
 
 - **pq1 (2026-12-14) LOCKED: past-question pass, batch 1** (owner: "cover all previous questions… tell traps, how the examiner asks, how it was asked earlier… case studies"): recalls `research/bfm/recalls/bank_mapped.csv` audited by Gemini (`gemini_edits_pastq1.md`), every edit checked by Claude (out-of-lesson additions dropped and their rows remapped, [FACT?] lines verified or dropped, round questions made new), past-exam mentions only for cycles in the rows, a today's-style case and a past-exam round; content review `course/bfm/_batches/review_pastq1.md` ADOPT WITH FIXES, 2 H / 13 M / 14 L, all fixed.
 - **Status**: **c4 locked (2026-12-12, batch 1)**: strict Gemini listen-and-adjust 6/7 → 9/8 (`gemini_edits_batch1.md`), every edit checked (give-aways and "real" removed, cues tidied); content review `course/bfm/_batches/review_batch1.md` ADOPT, 0 H / 0 M / 2 L, fixed; N045 now gives both bids so the date choice stays a test. Previous version kept as `script_class_c3.md`. Earlier: **c3 locked, 2026-11-21**: re-review `review_c2.md` ADOPT WITH FIXES (0 H, 2 M, 4 L), all applied; no further re-review needed. If the measured take runs over 15:00, cut in order: merge N014–N015; merge N029b into N029a; drop N019's "one thing" sentence. c2, 2026-11-21: every High and Medium of the three c1 reviews fixed (`review_ack_c1.md`). c1,
@@ -220,7 +221,7 @@ N041 · Bring our Coimbatore importer back to the counter. He doesn't know the e
 N042 · The last date, end of month two. Two-month ask, eighty-six point zero one. Plus the TT, telegraphic transfer, selling margin, point one two percent.
 > 1 B: box "2m ask 86.01" · 2 S: margin card "TT selling + 0.12%" (illustrative)
 
-N040a · Let's put all four cases on the board so no option-period question can trip you. Selling at a premium, use the last date. Buying at a premium, the first date. Buying at a discount, the last date. And selling at a discount, the first date, because a smaller discount leaves the bank with a higher selling rate. Don't fall for an option that says use the mid-point; banks price at the date that favours the bank, while the customer holds the option of choosing the delivery day inside the window in every merchant contract except non-deliverable derivative contracts, which settle in rupees without exchanging principal.
+N040a · Let's put all four cases on the board so no option-period question can trip you. Selling at a premium, use the last date. Buying at a premium, the first date. Buying at a discount, the last date. And selling at a discount, the first date, because a smaller discount leaves the bank with a higher selling rate. Don't fall for an option that says use the mid-point; banks price at the date that favours the bank, while the customer holds the option of choosing the delivery day inside the window in every merchant contract except non-deliverable derivative contracts.
 > 1 S: 2×2 grid "buy/sell × premium/discount → first or last date" · 2 B: strike "mid-point ✗"
 
 N043 · Back to our importer's number: eighty-six point zero one, times one point zero zero one two, equals. Eighty-six point one one three two. That's his rate.
@@ -232,7 +233,7 @@ N044 · Round it to four decimals first. Eighty-six point one one three two, tim
 N044a · Watch for a simpler interbank version too: if Bank A contracts on the second of December to buy twenty lakh dollars from Bank B at a fixed forward rate of eighty-three point seven two five zero, settling on the thirty-first of January, ignore both dates and just multiply twenty lakh by eighty-three point seven two five zero, giving sixteen crore, seventy-four lakh, fifty thousand rupees.
 > 1 S: "20,00,000 × 83.7250 = ₹16,74,50,000" · 2 B: strike both dates
 
-N045 · Your turn on your calculator. The bank enters a purchase contract to buy dollars from an exporter, delivery in the third month. TT buying margin, point zero eight percent. Our bids: two months, eighty-five point nine six; three months, eighty-six point one four. Pause the video if you want a moment to work out the rate.
+N045 · Your turn on your calculator. The bank enters a purchase contract to buy dollars from an exporter, delivery in the third month. TT buying margin, point zero eight percent. Our bids: two months, eighty-five point nine six; three months, eighty-six point one four. Run the keys once on your own; I can wait if you pause.
 > 1 S: card "bank buys USD · option: 3rd month · TT buying − 0.08% · bids 2m 85.96 · 3m 86.14" (illustrative) · H: 14 s
 
 N046 · The bank buys at a premium, so only to the first date, the end of month two. Two-month bid, eighty-five point nine six, times point nine nine nine two. Eighty-five point eight nine one two.
@@ -315,7 +316,7 @@ N059d · Step two. The same firm hands you a thirty-thousand-dollar export bill,
 N059e · A foreign-currency bill not under a letter of credit carries a twenty-five-day normal transit period. Sixty plus twenty-five equals eighty-five days. The points are ascending, so the dollar is at a premium, and the bank is buying. Round down to two completed months, so pick the two-month bid.
 > 1 S: "60 + 25 = 85 days → premium, bank buys → 2 months"
 
-N059f · Step three. Calculate the bill buying rate to four decimals, and the rupee payout to the exporter. Pause if you need a moment.
+N059f · Step three. Calculate the bill buying rate to four decimals, and the rupee payout to the exporter. Stop the video here if you'd like to press the keys yourself.
 > 1 S: Q3 "bill buying? ₹?" · H: 14 s
 
 N059g · Two-month forward bid is eighty-four point zero zero zero zero plus zero point three two zero zero, equals eighty-four point three two zero zero. Deduct the point one five percent bill buying margin: press eighty-four point three two, times, point nine nine eight five, equals eighty-four point one nine three five two, rounded to eighty-four point one nine three five. Multiply by thirty thousand: press eighty-four point one nine three five, times, thirty thousand, equals twenty-five lakh, twenty-five thousand, eight hundred five rupees.
@@ -354,7 +355,7 @@ N059q · Question four, no options. Spot dollar-rupee is ninety point zero zero,
 N059r · Two point nine eight percent. Press ninety point six seven, minus, ninety, divided by, ninety, times, four, times, one hundred, equals two point nine seven seven eight percent.
 > 1 S: keys "90.67 − 90 ÷ 90 × 4 × 100 = 2.98%"
 
-N059s · Question five, a short branch table. Spot dollar-rupee is eighty-two point five zero, eighty-two point five two, cash-to-spot is four, six, three-month forward points are forty-five, fifty, and flat TT margin is five paise. What is the three-month export forward rate? Pause the video if you want a moment with your calculator.
+N059s · Question five, a short branch table. Spot dollar-rupee is eighty-two point five zero, eighty-two point five two, cash-to-spot is four, six, three-month forward points are forty-five, fifty, and flat TT margin is five paise. What is the three-month export forward rate? Take the time you need on the calculator, and pause me if it helps.
 > 1 S: Q5 "82.50 / 82.52 · cash/spot 4/6 · 3M 45/50 · flat 5 paise · export forward?" · H: 14 s
 
 N059t · Eighty-two point nine zero. Ignore cash-to-spot for a forward; export means the bank buys, so take spot bid eighty-two point five zero, plus forty-five paise, minus five paise margin.

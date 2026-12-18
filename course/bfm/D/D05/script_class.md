@@ -1,4 +1,5 @@
 # D05 · "Interest rate risk 1: sources, gap, NII, NIM" · CLASS EDITION (script c3 locked, 2026-12-07, with cue sheet)
+* Craft: 2026-12-18, live-lecture pass (Gemini, skill caiib-live-lecture-craft v2) checked by Claude; content review `course/bfm/_batches/craft_all/review_D.md`, all fixes applied. **LOCKED (craft).**
 * Status: c3 locked, 2026-12-07 (review_c2 ADOPT WITH FIXES: M1 NIM base aligned in D01b c4; L1 two situations; L2 guarantee question / answer; L3 Treasury Bill and principal plain lines; L4 borrowings spoken; L5 fact sheet; L6 practice A2 / C5 stretch, NIM and IRR added to keep_spelled; greeting "Head Office"). Earlier: c2, 2026-12-07 (c1 Gemini draft 2026-11-24; review_c1 ADOPT WITH FIXES, 1 H + 12 M fixed: H1 plain words (short forms hyphenated with full forms, every term one plain line, five confusion points, the provisioning rules and S-N-F-A dropped from speech, "earnings at risk" always in full); M1 warm-up answers D04's homework (₹90 crore cash, ₹510 crore security receipts) and its preview (rates up one per cent, one bank gains, one loses); M2 story to South Bank's treasury, Bengaluru (Mr. Venkat, Sahana; rival Coastal Bank; Kaveri, Meera, Godavari removed); M3 basis-risk sum (N102a–N102f); M4 NIM denominator described honestly (RBI statistics use average total assets; some books use earning assets); M5 current deposits non-sensitive, behavioural study without the unconfirmed three-year figure; M6 next-reset bucket question (N061–N062a), "all the buckets up to one year"; M7 SNFA line cut; M8 template lines replaced; M9 new greeting / goodbye, "tonight" dropped; M10 no digits, dashes or symbols spoken; M11 fact sheet repaired (F1–F32 rebuilt as tables, F33–F39 added); M12 length and header. Lows: L1 exam signal to a badge; L2 rule-version card; L3 trap "IRRBB from April 2019 ✗" (N110a); L4 N109 split; L5 coverage D5.5 → D06b; L6 practice reformatted, basis and next-reset items added; L7 numericals renamed and extended; L8 map_nodes; L9 embedded losses written, then cut for length (practice.md item C5 carries it); L10 claims.csv skipped as D01–D04 (the repaired fact sheet carries every source), review_pending.md deleted, voice files rebuilt). Lessons up to 18–20 min (owner, 2026-12-07).
 - **pq10 (2026-12-14) LOCKED: past-question pass, batch 10** (Gemini audit + edits checked by Claude; `course/bfm/_batches/review_pastq10.md` 1 H / 7 M / 17 L fixed).
 * Plan: course/bfm/D/plans_D.md §D05 (v3 additions: six sources + net interest position risk; "which risk?" set; history line; gap blind spots; earnings at risk; techniques ladder; NIM with N-P-A reversal; denominator trap). IRRBB detail and sound practices sit in D06b. Course order v4: D04 → D05 → D06.
@@ -208,7 +209,7 @@ N043 · Each item goes into the period of its maturity or its next rate reset, w
 > 1 B: box "Earlier of: residual maturity · next repricing" [F13]
 
 
-N044 · Banks sort them in RBI's interest rate sensitivity statement across eleven time buckets, starting with one to twenty-eight days, twenty-nine days to three months, over three to six months, and running up to over fifteen years.
+N044 · Banks sort them in RBI's interest rate sensitivity statement, in time buckets that start with one to twenty-eight days, then twenty-nine days to three months, then over three to six months, and run up to over fifteen years, with a separate non-sensitive column.
 > 1 C: bucket strip "1–28 d | 29 d–3 m | 3–6 m | 6 m–1 y | 1–3 y | 3–5 y | 5–7 y | 7–10 y | 10–15 y | > 15 y | non-sensitive" (bucket list: check at the freeze) [F14]
 
 
@@ -484,7 +485,7 @@ N094 · Minus two crore fifty lakh. One thousand times zero point two five per c
 > 1 C: keys "1000 × 0.25 % = 2.5" · 2 N: "ΔNII = −₹2.50 cr ✓" [F20]
 
 
-N095 · Quick link back to asset classification: remember a Central Government guarantee keeps a loan out of NPA until refused, yet income still stops when unpaid. So if a Central Government guaranteed loan is over ninety days overdue, may the bank keep booking its interest?
+N095 · Quick link back to asset classification. A loan with a Central Government guarantee is over ninety days overdue. May the bank keep booking its interest?
 > 1 C: card "Govt-guaranteed loan, > 90 days overdue: keep accruing?" · 2 H: 3 s · H: 5 s
 
 
@@ -621,7 +622,7 @@ N120a · Now one full case, built the way today's papers set it: every middle fi
 N120b · Coastal Bank has a total balance sheet of fifteen thousand crore. Items not rate-sensitive: two thousand two hundred crore of assets, sixteen hundred crore of liabilities.
 > 1 N: "Total ₹15,000 cr · non-sensitive assets ₹2,200 cr · non-sensitive liabilities ₹1,600 cr"
 
-N120c · Step one: work out RSA, RSL, and the gap. Pause the video if you want a moment with your calculator.
+N120c · Step one: work out RSA, RSL, and the gap. Run the keys once on your own; I can wait if you pause.
 > 1 C: step card "1. RSA · RSL · Gap?" · 2 H: 8 s · H: 12 s
 
 N120d · Fifteen thousand minus two thousand two hundred: twelve thousand eight hundred crore of RSA. Fifteen thousand minus sixteen hundred: thirteen thousand four hundred of RSL. The gap is minus six hundred crore.
@@ -633,13 +634,13 @@ N120e · Step two: rates fall fifty basis points for a full year. What is the ch
 N120f · Fifty basis points is zero point five zero per cent. Six hundred times zero point five zero per cent: three crore. A negative gap and a cut: NII rises three crore.
 > 1 C: keys "600 × 0.50 % = 3" · 2 N: "(−) × (−) → ΔNII = +₹3 cr" [F20]
 
-N120g · Step three: interest earned was one thousand one hundred twenty crore, but forty crore of it is unpaid interest on new NPAs. Interest paid, seven hundred eighty. Pause the video to run all three steps: find NII, and the step-two change in per cent.
+N120g · Step three: interest earned was one thousand one hundred twenty crore, but forty crore of it is unpaid interest on new NPAs. Interest paid, seven hundred eighty. Pause the video and work it through: find NII, and the step-two change in per cent.
 > 1 C: step card "3. Earned 1,120 (40 unpaid on new NPAs) · paid 780 → NII? % change?" · 2 H: 10 s · H: 12 s
 
 N120h · One thousand one hundred twenty minus forty: one thousand eighty earned. Minus seven hundred eighty: NII three hundred crore. Three divided by three hundred, times one hundred: plus one per cent.
 > 1 C: keys "1120 − 40 = 1080 · 1080 − 780 = 300 · 3 ÷ 300 × 100 = 1" · 2 N: "NII ₹300 cr · +1 %" [F22, F25]
 
-N120i · Step four: this question asks for NIM on average earning assets. Opening, eleven thousand five hundred crore; closing, twelve thousand five hundred. Work out NIM. Pause the video if you want a moment with your calculator.
+N120i · Step four: this question asks for NIM on average earning assets. Opening, eleven thousand five hundred crore; closing, twelve thousand five hundred. Work out NIM. Stop the video here if you'd like to press the keys yourself.
 > 1 C: step card "4. NIM on average earning assets: opening 11,500 · closing 12,500" · 2 H: 10 s · H: 12 s
 
 N120j · Average: eleven thousand five hundred plus twelve thousand five hundred, divided by two, twelve thousand crore. Three hundred divided by twelve thousand, times one hundred: two point five per cent.
@@ -647,9 +648,6 @@ N120j · Average: eleven thousand five hundred plus twelve thousand five hundred
 
 N120k · Two traps avoided: the forty crore came out first, and because the question named earning assets, we used their average, not the fifteen thousand crore balance sheet.
 > 1 C: trap card "Reverse the 40 first ✓ · earning assets because the question says so ✓ · not ÷ 15,000" [F24, F25]
-
-N901 · Take a short breath before the closing exam round.
-> 1 N: (cue to write: Gemini line) · H: 3 s
 
 N120l · Now seven questions the way past papers put them: statements to judge, a which-is-not, and numericals with no options.
 > 1 C: round card "Past-paper round · 7 questions"
@@ -690,14 +688,14 @@ N120w · Six: gap analysis ignores all of these except one, timing inside a buck
 N120x · Mismatches between buckets. That is what a gap table measures; the other three it cannot see.
 > 1 N: "Mismatch between buckets ✓ (what the gap measures)" [F27]
 
-N120y · Seven: a positive gap of five hundred crore, starting NII two hundred fifty crore, rates up one per cent for the year. What is the change in NII, in per cent? Pause the video if you want a moment with your calculator.
+N120y · Seven: a positive gap of five hundred crore, starting NII two hundred fifty crore, rates up one per cent for the year. What is the change in NII, in per cent? Take the time you need on the calculator, and pause me if it helps.
 > 1 C: card "+Gap ₹500 cr · NII ₹250 cr · Δr +1 % → % change in NII?" · 2 H: 8 s · H: 12 s
 
 N120z · Plus two per cent. NII rises five crore, and five over two hundred fifty, times one hundred, is two.
 > 1 C: keys "500 × 1 % = 5 · 5 ÷ 250 × 100 = 2" · 2 N: "+2 % ✓" [F20]
 
 
-N121 · Five core ideas anchor today's rate-risk class. Name all five to yourself before checking mine.
+N121 · Before the board fills in, say the five things today's rate-risk class added, one by one.
 > 1 M: rate-risk branch with 5 empty boxes · 2 H: 5 s · H: 5 s
 
 

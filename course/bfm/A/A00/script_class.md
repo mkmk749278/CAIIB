@@ -1,4 +1,5 @@
 # A00 · "The market behind the counter" · CLASS EDITION (script c15 draft: three past-exam lines, with cue sheet)
+* Craft: 2026-12-18, live-lecture pass (Gemini, skill caiib-live-lecture-craft v2) checked by Claude; content review `course/bfm/_batches/craft_all/review_A1.md`, all fixes applied. **LOCKED (craft).**
 
 - **pq1 (2026-12-14) LOCKED: past-question pass, batch 1** (owner: "cover all previous questions… tell traps, how the examiner asks, how it was asked earlier… case studies"): recalls `research/bfm/recalls/bank_mapped.csv` audited by Gemini (`gemini_edits_pastq1.md`), every edit checked by Claude (out-of-lesson additions dropped and their rows remapped, [FACT?] lines verified or dropped, round questions made new), past-exam mentions only for cycles in the rows, a today's-style case and a past-exam round; content review `course/bfm/_batches/review_pastq1.md` ADOPT WITH FIXES, 2 H / 13 M / 14 L, all fixed.
 - **Why this file**: owner, 2026-11-21, after watching A00 r3: "narration still not like a class feel; injecting the
@@ -91,7 +92,7 @@ N014 · Keep your answer in mind. This whole class is the road to the right one,
 N015 · First of our four parts: what actually counts as foreign exchange? Try this puzzle. A bank in London writes a draft on an Indian bank, payable in rupees. Is that foreign exchange?
 > 1 S: chapter title "1 · What foreign exchange is" · 2 S: draft card "drawn in London · payable in ₹" · H: 3 s
 
-N016 · It's natural to say no at first glance: it's in rupees, so how can it be foreign? Hold that thought; we'll test it in two minutes.
+N016 · It's natural to say no at first glance: it's in rupees, so how can it be foreign? Hold that thought; we'll test it in a moment.
 > 1 N: "rupees → not forex?" · 2 S: the draft card moves to the margin with a "?" tag
 
 N017 · To test it, we need two terms that sound alike but mean different things: foreign currency, and foreign exchange.
@@ -347,7 +348,7 @@ N088b · Step one: on which date does the importer's Tom deal settle? Watch the 
 N088c · Monday, sixteenth of March twenty twenty-six. Tom is T plus one, the next working day, and Saturday and Sunday do not count.
 > 1 S: calendar Fri 13 → Sat–Sun ✗ → Mon 16 Mar ✓
 
-N088d · Step two: how many rupees must the importer pay for US dollars one lakh fifty thousand at eighty-four point four zero? Pause if you need a few seconds: press one five zero zero zero zero, multiply, eight four point four zero, equals.
+N088d · Step two: how many rupees must the importer pay for US dollars one lakh fifty thousand at eighty-four point four zero? Press one five zero zero zero zero, multiply, eight four point four zero, equals.
 > 1 S: Q2 keys "150000 × 84.40 =" · H: 10 s
 
 N088e · One crore twenty-six lakh sixty thousand rupees. Always check whether the exam asks for the answer in rupees, lakhs, or crores.
@@ -457,7 +458,7 @@ N112g · And what determines that interest rate differential in the first place?
 N112h · One more rule that catches officers out on forward quotes: under a direct quotation, when the forward foreign currency is at a discount, that discount is deducted from both the buying rate and the selling rate, never from just one side.
 > 1 C: rule card "direct quote, forward at discount → deduct from BOTH buying and selling"
 
-N123 · Hold the see-saw in one line: more rupees per dollar means a weaker rupee; higher interest lifts spot today and puts forward at a discount.
+N123 · Hold the see-saw in one line: more rupees per dollar means a weaker rupee; a higher interest rate lifts that currency today, and puts that same currency at a forward discount.
 > 1 B: dial and "more ₹ per $ = weaker ₹" pulse · 2 M: map node 4 "why rates move" · H: 1 s
 
 ## Chapter 5 · Who sets the rate in India?
@@ -569,7 +570,7 @@ N159a · Past-exam question one, a statement check. Which of these move the gap 
 N159b · All three. Each one moves either domestic or foreign interest rates and therefore shifts the gap between them.
 > 1 S: answer "all three ✓"
 
-N159c · Question two, watch the negative wording. Which of these statements is not true about exchange rate quotations? One: India uses the direct quotation method. Two: when the forward dollar is at a discount, you take it off the buying rate but not the selling rate. Three: a higher rupee-per-dollar rate means a weaker rupee.
+N159c · Question two, watch the word not. Which of these statements is not true about exchange rate quotations? One: India uses the direct quotation method. Two: when the forward dollar is at a discount, you take it off the buying rate but not the selling rate. Three: a higher rupee-per-dollar rate means a weaker rupee.
 > 1 S: Q2 three statements, "NOT" boxed · H: 5 s
 
 N159d · Statement two is not true. Under a direct quote, a forward discount is deducted from both the buying rate and the selling rate.

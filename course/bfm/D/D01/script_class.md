@@ -1,4 +1,5 @@
 # D01 · "The bank's balance sheet and P&L" · CLASS EDITION (script c4, locked, with cue sheet)
+* Craft: 2026-12-18, live-lecture pass (Gemini, skill caiib-live-lecture-craft v2) checked by Claude; content review `course/bfm/_batches/craft_all/review_D.md`, all fixes applied. **LOCKED (craft).**
 * Status: **c4 locked (13 Dec 2026, batch 9)**: strict Gemini listen-and-adjust → 9/9 (`gemini_edits_batch9.md`), every edit checked; content review `course/bfm/_batches/review_batch9.md` 0 H / 0 M / 1 L fixed. Previous version kept as `script_class_c3.md`. Earlier: c3 locked, 2026-12-07 (review_c2 ADOPT WITH FIXES: M1 Sch 7 = balances with banks + call / short notice ≤ 14 days, M2 net credit / debit inter-office explained, lows applied, N014 cut). Earlier: c2, 2026-12-07 (c1 Gemini draft 2026-11-24; review_c1 ADOPT WITH FIXES, all H/M fixed: plain words + confusion points, warm-up answers C09b homework, story to South Bank (Divya, Sahana), new greeting/goodbye, rule card, s. 29 "last working day", Sch 17/18, 46,000 add-up, sameness lines, accrued interest / reverse repo / Bills for Collection placements).
 - **pq9 (2026-12-14) LOCKED: past-question pass, batch 9** (Gemini audit + edits checked by Claude; `course/bfm/_batches/review_pastq9.md` 0 H / 5 M / 13 L fixed).
 * Plan: course/bfm/D/plans_D.md §D01 (v4 split: D01 = D1.1; D1.2, D1.3, C7 move to D01b; all 6 v3 additions covered). Course order v4: C09b → D01 → D01b → D02.
@@ -24,7 +25,7 @@ N001 · After closing at her South Bank branch in Bengaluru, Divya opens the ban
 > 0 C: rule-version card (as at 31 Dec 2026) · 1 S: notebook page; title "The Bank's Balance Sheet and P&L" · H: 4 s
 
 
-N002 · Keep your picture of both sides ready. First, a quick warm-up from last class on the foreign exchange risk reserve, FERR: a large importer, not a micro or small firm, buys one and a half million dollars at eighty-seven in late December. Pause if you want to key it in, or just check your answer: what is the reserve?
+N002 · First, a warm-up from last class on the foreign exchange risk reserve, FERR: a large importer, not a micro or small firm, buys one and a half million dollars at eighty-seven in late December. Pause if you want to key it in: what is the reserve?
 > 1 S: homework card "USD 1.5 m @ 87, booked late Dec 2026, not an MSE · FERR?" · H: 8 s
 
 N002a · Two crore sixty-one lakh rupees, twenty per cent of the rupee value. After third December twenty twenty-six, size no longer matters; only micro and small firms escape.
@@ -313,7 +314,7 @@ N066f · And one line on growth: regulators limit how fast a balance sheet can g
 N066a · Sahana adds up South Bank's left shelf, in crore rupees: capital five hundred, reserves fifteen hundred, deposits forty thousand.
 > 1 S: left shelf with figures (illustrative, ₹ crore)
 
-N066b · Borrowings three thousand, other liabilities one thousand. Guarantees outstanding: nine thousand. What is the balance-sheet total? Pause the video if you want a moment with your calculator.
+N066b · Borrowings three thousand, other liabilities one thousand. Guarantees outstanding: nine thousand. What is the balance-sheet total? Stop the video here if you'd like to press the keys yourself.
 > 1 S: question card "Balance-sheet total?" · H: 10 s
 
 N066c · Forty-six thousand crore. The guarantees sit on the dotted shelf, below the total, so they are never added.
@@ -550,7 +551,7 @@ N111a · Now a full case, the kind the December papers set. Coastal Bank, all fi
 N111b · Deposits forty-two thousand, borrowings four thousand, other liabilities and provisions one thousand, and that thousand already includes a hundred and fifty of standard asset provisions. Guarantees outstanding: sixty-five hundred. Intangible assets inside Other Assets: one hundred.
 > 1 S: case board adds "deposits 42,000 · borrowings 4,000 · other liab. 1,000 (incl. std prov. 150) · guarantees 6,500 · intangibles 100"
 
-N111c · Step one: what is Coastal Bank's balance-sheet total? Pause the video if you want a moment with your calculator.
+N111c · Step one: what is Coastal Bank's balance-sheet total? Take the time you need on the calculator, and pause me if it helps.
 > 1 N: "Step 1: balance-sheet total?" · H: 14 s
 
 N111d · Fifty thousand crore. Eight hundred, plus eighteen hundred, plus four hundred, plus forty-two thousand, plus four thousand, plus one thousand. The guarantees stay below the total, and the standard asset provision is already inside the one thousand, so it is not added again.
@@ -562,14 +563,11 @@ N111e · Step two: what is Coastal Bank's net worth?
 N111f · Twenty-five hundred crore. Eight hundred plus eighteen hundred, minus the hundred of intangibles. The revaluation reserve stays out.
 > 1 N: "800 + 1,800 − 100 = 2,500 ✓ · revaluation ✗" [F41]
 
-N111g · Step three: on the right shelf, cash and RBI twenty-five hundred, banks fifteen hundred, investments thirteen thousand, fixed assets one thousand, other assets two thousand. Add those five up and subtract from the fifty-thousand-crore total: what are the advances? Pause the video if you want a moment with your calculator.
+N111g · Step three: on the right shelf, cash and RBI twenty-five hundred, banks fifteen hundred, investments thirteen thousand, fixed assets one thousand, other assets two thousand. Add those five up and subtract from the fifty-thousand-crore total: what are the advances? Work it on your own first; the pause button is yours.
 > 1 N: "Step 3: cash 2,500 · banks 1,500 · inv. 13,000 · fixed 1,000 · other 2,000 → advances?" · H: 14 s
 
 N111h · Thirty thousand crore. The five known shelves add to twenty thousand; fifty thousand minus twenty thousand leaves thirty thousand in Schedule nine.
 > 1 N: "50,000 − 20,000 = 30,000 (Sch 9) ✓"
-
-N111t · Take a short breath before the final five-question sprint.
-> 1 N: (cue to write: Gemini line) · H: 3 s
 
 N111i · Before the map, five quick questions in the forms the recent papers use.
 > 1 C: round title "Five questions · recent forms"
@@ -617,7 +615,7 @@ N115 · Before next time, sketch both shelves and the profit account with every 
 > 1 C: homework card "Draw Sch 1–16 (+17/18) · mark Refinance, Std Asset Prov., Income Tax prov." · C: "You can now (D1.1): Read Form A & Form B · Spot traps · Classify P&L"
 
 
-N116 · And one question to carry into next class: when deposits are short-term and loans are long-term, how does a bank manage that mismatch.
+N116 · And one question to carry into next class: when deposits are short-term and loans are long-term, how does a bank manage that mismatch?
 > 1 S: preview card "Short deposits vs long loans — who manages the mismatch?"
 
 

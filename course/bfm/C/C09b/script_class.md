@@ -1,4 +1,5 @@
 # C09b · "The rulebook on the desk: RBI's derivative rules and 2026 changes" · CLASS EDITION (script c4, with cue sheet)
+* Craft: 2026-12-18, live-lecture pass (Gemini, skill caiib-live-lecture-craft v2) checked by Claude; content review `course/bfm/_batches/craft_all/review_C2.md`, all fixes applied. **LOCKED (craft).**
 * Status: **c4 locked (13 Dec 2026, batch 8)**: strict Gemini listen-and-adjust 7/7 → 9/9 (`gemini_edits_batch8.md`), every edit checked (MIBOR = Mumbai Interbank Outright Rate; recall lines varied); content review `course/bfm/_batches/review_batch8.md` 0 H / 0 M / 1 L fixed. Previous version kept as `script_class_c3.md`. Earlier: **c3 (2026-12-07): reviews c1 (REWORK, fixed in place), c2 (ADOPT WITH FIXES), fixes applied; LOCKED.**
 - **pq8 (2026-12-14) LOCKED: past-question pass, batch 8** (Gemini audit + edits checked by Claude; `course/bfm/_batches/review_pastq8.md` 0 H / 5 M / 11 L fixed).
 * Plan: course/bfm/C/plans_C.md §C09b (v4 split: C6.5 RBI's derivative rules and Indian market developments; v3 additions (1)–(4)). Course order v4: C09 → C09b → D01.
@@ -156,7 +157,7 @@ N050a · A favourite trap swaps the years: FEDAI is nineteen fifty-eight, FIMMDA
 N051 · FIMMDA sets market conventions for bonds and rupee derivatives, and accredits brokers in those markets.
 > 1 N: "FIMMDA (1998): bond / money market / derivatives association · conventions, broker accreditation" [F19]
 
-N052 · FBIL, Financial Benchmarks India Limited, was set up in December twenty fourteen by FIMMDA, FEDAI, and the Indian Banks' Association to run benchmarks independently.
+N052 · FBIL, Financial Benchmarks India Private Limited, was set up in December twenty fourteen by FIMMDA, FEDAI, and the Indian Banks' Association to run benchmarks independently.
 > 1 N: "FBIL (Dec 2014): FIMMDA + FEDAI + IBA · independent benchmark administrator" [F20]
 
 N053 · RBI regulates FBIL, and its six significant benchmarks include Overnight MIBOR, Modified MIFOR, and the dollar-rupee reference rate.
@@ -287,7 +288,7 @@ N090 · Commonest slip: still using October's two-million-dollar line. For deals
 N091 · Check it another way: twenty percent of three million is six lakh dollars; times eighty-six, again five crore sixteen lakh.
 > 1 N: "Check: 3000000 × 20 % = 600000 × 86 = 51600000 ✓"
 
-N092 · Your turn: an importer buys four million dollars at eighty-five fifty for a current-account import. Try twenty percent first, then times eighty-five fifty: what is the FERR reserve? Pause the video if you want a moment with your calculator.
+N092 · Your turn: an importer buys four million dollars at eighty-five fifty for a current-account import. What is the FERR reserve? Your calculator, your pace; pause whenever you need to.
 > 1 N: "Your turn: importer buys USD 4 m @ ₹85.50 · current account · not MSE · FERR = ?" · H: 12 s
 
 N093 · Thirty-four crore twenty lakh notional, so the reserve is six crore eighty-four lakh rupees.
@@ -308,7 +309,7 @@ N093d · Step one: between the large importer, the micro and small enterprise, t
 N093e · A and D, three million dollars. A is a buyer of dollars, booked after the third of December, so any size counts. B is a small enterprise, exempt. C sells dollars, outside it. D is the bank's own balance-sheet hedge, which carries it. The capital-account exclusion is for users, not for the bank's own hedges.
 > 1 N: "A + D = $3 m ✓ · B MSE exempt · C sells $ · D: bank's own hedge carries FERR (user exclusion ≠ own hedge)" [F30, F31, F32]
 
-N093f · Step two: what is the rupee FERR reserve? Pause the video if you want a moment with your calculator.
+N093f · Step two: what is the rupee FERR reserve? Press it through yourself first, and pause me if you're mid-way.
 > 1 N: "Reserve?" · H: 10 s
 
 N093g · Three million times eighty-six fifty is twenty-five crore ninety-five lakh rupees. Twenty percent of that is five crore nineteen lakh rupees, kept from the next working day.
@@ -352,7 +353,7 @@ N106e · Question three: all of these are outside FERR except one. An exporter s
 N106f · The large company's import hedge. After the third of December, every size counts.
 > 1 N: "Large co. import ✓ (any size after 3 Dec)" [F30]
 
-N106g · Question four, no options: on eighteenth December, a large importer buys two point two million dollars forward at eighty-five. What is the FERR reserve, in crore? Pause the video if you want a moment with your calculator.
+N106g · Question four, no options: on eighteenth December, a large importer buys two point two million dollars forward at eighty-five. What is the FERR reserve, in crore? Run the keys once on your own; I can wait if you pause.
 > 1 N: "$2.2 m @ 85 · reserve in ₹ cr?" [F30] · H: 12 s
 
 N106h · Three point seven four crore rupees. Two point two million times eighty-five is eighteen crore seventy lakh, and twenty percent of that is three crore seventy-four lakh.

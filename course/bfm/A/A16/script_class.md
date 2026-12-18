@@ -1,4 +1,5 @@
 # A16 · "Money out of India, by the rules" · CLASS EDITION (script c3, with cue sheet)
+* Craft: 2026-12-18, live-lecture pass (Gemini, skill caiib-live-lecture-craft v2) checked by Claude; content review `course/bfm/_batches/craft_all/review_A2.md`, all fixes applied. **LOCKED (craft).**
 
 - **pq3 (2026-12-14) LOCKED: past-question pass, batch 3** (Gemini audit + edits checked by Claude; `course/bfm/_batches/review_pastq3.md` 0 H / 11 M / 11 L fixed).
 - **Status**: **c5 locked (2026-12-12, batch 3)**: strict Gemini listen-and-adjust 7/7 → 9/9 (`gemini_edits_batch3.md`), every edit checked; content review `course/bfm/_batches/review_batch3.md` 0 H / 1 M / 2 L, fixed (N028: no LRS gift into another resident's account abroad). Previous version kept as `script_class_c4.md`. Earlier: **c4 locked**, 2026-12-06: IIBF-book check (`c4_changes.md`: N040 card wording only; voice page unchanged). **c3 locked**, 2026-11-22: re-review c2 ADOPT (0 H, 0 M, 7 L); Lows applied (ack at the end of
@@ -187,7 +188,7 @@ N028b · Relative here means the Companies Act list: spouse, parents, children, 
 N029 · Money I bring back frees up the limit again. Does it?
 > 1 S: a hand pours coins back into the jar · H: 3 s
 
-N029a · No. What's sent is counted. Put one crisp line on the board: one jar of two lakh fifty thousand dollars a year, refills never count.
+N029a · No. What's sent is counted. Bring it back, and the jar stays used for that year.
 > 1 C: trap card "'money brought back restores the limit' ✗ · once used, used for that financial year ✓ (RBI FAQ)" [F21] · 2 B: underline "stays used"
 
 N030 · What's barred even inside the limit? Margin money or margin calls to exchanges abroad, forex trading abroad, and Schedule one items.
@@ -196,7 +197,7 @@ N030 · What's barred even inside the limit? Margin money or margin calls to exc
 N030a · Also barred: buying Indian companies' FCCBs in the overseas secondary market, capital remittances to countries the Financial Action Task Force, FATF, calls non-co-operative, and anything to persons on terror lists.
 > 1 C: card "also barred: FCCBs bought in the overseas secondary market · capital remittances to FATF non-co-operative countries · terror-listed persons" [F12]
 
-N031 · And above two lakh fifty thousand? Three cases go higher, without RBI: medical treatment, studies, and emigration. For emigration, banks release only what the destination country prescribes plus incidental expenses, never extra funds to earn immigration points.
+N031 · And above two lakh fifty thousand? Three cases go higher, without RBI: medical treatment, studies, and emigration.
 > 1 C: card "above USD 250,000 without RBI: medical treatment · studies · emigration" [F36] · 2 B: box "medical · studies · emigration"
 
 N032 · The bank releases on an estimate: from the hospital, or the university. Falls sick while abroad? The bank can still release.
@@ -284,7 +285,7 @@ N049a · All her remittances in the year add up, from April, whatever the purpos
 N050 · Above ten lakh, the rate depends on purpose. For education or medical treatment, two per cent.
 > 1 C: card "from 1 Apr 2026, above ₹10 lakh: education or medical 2 % · other 20 %" [F45]
 
-N051 · For everything else, gifts, travel, investment, twenty per cent. And if the fees come from a bank education loan? Nil. Keep one short line on the board: ten lakh free, then two for study or health, twenty for the rest, nil on a loan.
+N051 · For everything else, gifts, travel, investment, twenty per cent. And if the fees come from a bank education loan? Nil. Keep one short line on the board: ten lakh free, then two for study or health, twenty for the rest, nil on a loan; tour packages are the odd one out.
 > 1 C: card "education on a bank loan: nil" [F46] · 2 B: box "20 %" and "nil"
 
 N051a · And this TCS is only on LRS, so only on individuals. A company paying for imports? Not this TCS.

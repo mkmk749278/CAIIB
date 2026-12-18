@@ -1,4 +1,5 @@
 # A07 · "Whose ship is it?" (Incoterms) · CLASS EDITION (script c1, with cue sheet)
+* Craft: 2026-12-18, live-lecture pass (Gemini, skill caiib-live-lecture-craft v2) checked by Claude; content review `course/bfm/_batches/craft_all/review_A1.md`, all fixes applied. **LOCKED (craft).**
 
 - **pq (2026-12-14): past-question pass, own pass** (old `script.md` converted to the class edition; recall rows in `research/bfm/recalls/bank_mapped.csv` audited: 11 rules / 4 groups, DDP most for seller and best deal for buyer, CIF cost / insurance / freight = seller, 110 % cover all COVERED; Dec 2023 case and Dec 2025 / Dec 2026 forms added as mentions, a branch case and a 5-question round). **LOCKED 2026-12-14**: content review `course/bfm/_batches/review_pastq5.md` (with A20–A22) 0 H / 7 M / 12 L fixed (A07: L12 case figure).
 - **Old version**: `script.md` (the locked template sample, r5 render); its facts stay in `claims.csv`.
@@ -87,7 +88,7 @@ N14 · Also, Incoterms are not law. They apply only when the parties write them 
 N15 · And the version we follow today is Incoterms twenty twenty. It came into force on the first of January, twenty twenty. ICC has only just begun work on the next version, so for your exam, twenty twenty is the answer.
 > 1 N: 'Incoterms 2020 · in force 1 Jan 2020 · next version: work just begun'
 
-N15a · So the storm at Chennai gives us one line to hold: C rules split the baton from the bill. Risk and cost are two different things. Hold on to that.
+N15a · So the storm at Chennai has taught us the key idea already: risk and cost are two different things. Hold on to that.
 > 1 G: 'risk ≠ cost' · 2 M: node 'What three letters decide'
 
 N15b · Now stretch for a second if you like. Part two is the picture that holds all eleven rules. I need full attention for this one.
@@ -300,7 +301,7 @@ N57t · FCA and CIP. The container leaves the seller's hands before it goes on b
 N58 · So here's the whole lesson on one card. Step one: three letters decide three things. Where risk passes, who pays, who clears customs.
 > 1 M: map recap 'What three letters decide'
 
-N59 · Step two: put the rule on the road. Four touch the ship, seven travel any way; and EXW leaves export to the buyer, DDP leaves import to the seller.
+N59 · Step two: put the rule on the road. E at the seller's door, F at the carrier or the ship, D at the buyer's end. Four touch the ship, seven travel any way; and EXW leaves export to the buyer, DDP leaves import to the seller.
 > 1 M: map recap 'The road (E F C D)'
 
 N60 · Step three: C rules split the baton from the bill. The risk goes early, the cost goes all the way.

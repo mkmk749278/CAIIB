@@ -1,4 +1,5 @@
 # A12 · "When the money is late" · CLASS EDITION (script c3, with cue sheet)
+* Craft: 2026-12-18, live-lecture pass (Gemini, skill caiib-live-lecture-craft v2) checked by Claude; content review `course/bfm/_batches/craft_all/review_A1.md`, all fixes applied. **LOCKED (craft).**
 
 - **pq2 (2026-12-14) LOCKED: past-question pass, batch 2** (Gemini audit + edits checked by Claude; `course/bfm/_batches/review_pastq2.md` 0 H / 10 M / 12 L fixed).
 - **Status**: **c5 locked (2026-12-12, batch 2)**: strict Gemini listen-and-adjust 7/7 → 9/9 (`gemini_edits_batch2.md`), every edit and figure checked; content review `course/bfm/_batches/review_batch2.md` 0 H / 0 M / 1 L, fixed. Previous version kept as `script_class_c4.md`. Earlier: **c4 locked**. c4 (2026-12-02): book-check fixes: trap "bill selling ✗" added to the crystallisation card (N041, cue only); realisation = the Nostro credit (value) date (N048 reworded, N049a added, N049 trimmed; F24; numericals Q5a; practice P13); commission line decided: not in the sums, cue note on N017a's card (charges are each bank's own schedule, FEDAI Rules preamble para 1; F23); not added: the book's Vostro-debit rule for rupee bills (not in FEDAI 10th edition or the CF Directions); `c4_changes.md`. c3 locked, 2026-11-22: re-review c2 ADOPT WITH FIXES (1 H, 1 M, 7 L), all applied (`review_c2.md`). c2, 2026-11-22: every High and Medium of the three c1 reviews fixed (`review_ack_c1.md`). c1, 2026-11-22.
@@ -153,7 +154,7 @@ N024 · A bill due a fixed date after shipment needs no transit period. Its due 
 N024a · As last class: under RBI directions, post-shipment credit on a usance bill cannot exceed three hundred and sixty-five days from the date of shipment, including the normal transit period and any grace period.
 > 1 N: tag "usance post-shipment ≤ 365 days from shipment, transit + grace in"
 
-N025 · Interest at seven point three per cent a year, illustrative, on eighty-five lakh eighty thousand, for eighty-five days. Pause if you want a moment on your calculator, and work it out.
+N025 · Interest at seven point three per cent a year, illustrative, on eighty-five lakh eighty thousand, for eighty-five days. Try it on the calculator; stop the video if you need longer.
 > 1 S: sum card "₹85,80,000 × 7.3% × 85 ÷ 365 (illustrative)" · H: 12 s
 
 N025a · Eighty-five lakh eighty thousand, at seven point three per cent, so times zero point zero seven three, times eighty-five, divided by three sixty-five: one lakh forty-five thousand eight hundred sixty rupees.
@@ -311,7 +312,7 @@ N053e · Interbank spot is eighty-four point seven zero, eighty-four point eight
 N053f · Post-shipment interest is seven point three per cent a year on a three-sixty-five-day year, normal transit period is twenty-five days, and overdue interest is ten point nine five per cent.
 > 1 N: "interest 7.3 % · NTP 25 days · overdue 10.95 % · 365-day year"
 
-N053g · Step one: the bill buying rate and the rupee value. Pause if you need a moment on your calculator.
+N053g · Step one: the bill buying rate and the rupee value. Your calculator, your pace; pause whenever you need to.
 > 1 S: "Step 1: buying rate? rupees?" · H: 12 s
 
 N053h · The bank receives dollars, so it buys. Eighty-four point seven zero, plus the thirty paise premium, is eighty-five. Times zero point nine nine eight: eighty-four point eight three, exactly. Times two hundred thousand: one crore sixty-nine lakh sixty-six thousand.
@@ -326,13 +327,13 @@ N053j · Interest: two lakh eighty-eight thousand four hundred and twenty-two ru
 N053k · Now the bill goes unpaid on its notional due date. Under bank policy, you crystallise it thirty days later, when interbank spot is eighty-five point nine zero, eighty-six point zero zero.
 > 1 N: calendar "due date unpaid → +30 days crystallise · spot 85.90 / 86.00"
 
-N053l · Step three: the crystallisation rate and her rupee debt. Pause the video if you want a moment with your calculator.
+N053l · Step three: the crystallisation rate and her rupee debt. Press it through yourself first, and pause me if you're mid-way.
 > 1 S: "Step 3: crystallisation rate? debt?" · H: 12 s
 
 N053m · The dollars never came, so the bank sells dollars to her: the selling side, eighty-six, plus zero point two five per cent. Eighty-six, times one point zero zero two five: eighty-six point two one five. Her crystallised debt: one crore seventy-two lakh forty-three thousand.
 > 1 N: keys "86 × 1.0025 = 86.215 × 200000 = 1,72,43,000"
 
-N053n · Step four: find her exchange loss and the thirty-day overdue interest payable on crystallisation day. Subtract the original advance from the crystallised debt, and run ten point nine five per cent for thirty days on the original advance of one crore sixty-nine lakh sixty-six thousand: times zero point one zero nine five, times thirty, divided by three sixty-five. Pause the video if you want a moment with your calculator.
+N053n · Step four: find her exchange loss and the thirty-day overdue interest payable on crystallisation day. Subtract the original advance from the crystallised debt, and run ten point nine five per cent for thirty days on the original advance of one crore sixty-nine lakh sixty-six thousand: times zero point one zero nine five, times thirty, divided by three sixty-five. Run the keys once on your own; I can wait if you pause.
 > 1 S: "Step 4: exchange loss? overdue interest?" · keys "16966000 × 10.95 % × 30 ÷ 365 =" · H: 15 s
 
 N053o · Exchange loss: two lakh seventy-seven thousand. Overdue interest: one lakh fifty-two thousand six hundred and ninety-four. Total dues on crystallisation day: one crore seventy-three lakh ninety-five thousand six hundred and ninety-four rupees.
@@ -382,7 +383,7 @@ N064b · Question one, no options: a demand export bill for fifty thousand US do
 N064c · Eighty-three point three one seven five. A demand bill adds no forward premium; spot buying eighty-three point four zero less zero point one zero per cent gives eighty-three point three one six six, which rounds to eighty-three point three one seven five.
 > 1 N: "83.40 × 0.999 = 83.3166 → 83.3175"
 
-N064d · Question two, no options: a negotiated export bill for eighty thousand US dollars remains unpaid and is crystallised when spot is eighty-four point nine zero, eighty-five point zero zero and selling margin is zero point two five per cent. Pause the video if you want a moment, and work out the crystallised rupee amount.
+N064d · Question two, no options: a negotiated export bill for eighty thousand US dollars remains unpaid and is crystallised when spot is eighty-four point nine zero, eighty-five point zero zero and selling margin is zero point two five per cent. Stop the video if you want a few more seconds.
 > 1 S: Q2 card "$80,000 crystallised · 84.90 / 85.00 · sell margin 0.25 %" · H: 12 s
 
 N064e · Sixty-eight lakh seventeen thousand rupees. Crystallisation uses TT selling, so take eighty-five point zero zero plus zero point two five per cent to get eighty-five point two one two five, times eighty thousand.
@@ -400,7 +401,7 @@ N064h · Question four, pick the one that is not true about crystallisation. A: 
 N064i · C. Collection bills involve no bank advance, so nothing is crystallised.
 > 1 N: C ✗ "collection: nothing advanced"
 
-N064j · Question five, rate sum: a ninety-day export bill is presented when spot is eighty-two point six zero, eighty-two point seven zero, three-month forward premium is forty paise, and exchange margin is zero point one five per cent. Find the buying rate rounded to the nearest zero point zero zero two five. Pause the video if you want a moment with your calculator.
+N064j · Question five, rate sum: a ninety-day export bill is presented when spot is eighty-two point six zero, eighty-two point seven zero, three-month forward premium is forty paise, and exchange margin is zero point one five per cent. Find the buying rate rounded to the nearest zero point zero zero two five. Stop the video here if you'd like to press the keys yourself.
 > 1 S: Q5 card "90-day bill · 82.60 / 82.70 · premium 0.40 · margin 0.15 %" · H: 12 s
 
 N064k · Eighty-two point eight seven five zero. Spot buying eighty-two point six zero plus zero point four zero is eighty-three point zero zero; less zero point one five per cent gives eighty-two point eight seven five five, which rounds to the nearest zero point zero zero two five tick, eighty-two point eight seven five zero.
