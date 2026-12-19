@@ -192,9 +192,12 @@ def handle_ready(name, stage_id, rnd, work: Path):
     text = (work / name).read_text(errors='replace')[:6000]
     owner = os.environ['GITHUB_REPOSITORY'].split('/')[0]
     prs = gh('GET', f'pulls?head={owner}:{branch}&state=open')
-    if not prs:
-        drive('move', f'{OUTBOX}/{name}', f'{OUTBOX}/rejected/{name}')
-        note(stage_id, f'{stage_id}_r{rnd}_READY_REJECTED.md', f'# {name}: no open PR for `{branch}`\n')
+    if not prs:  # Actions may not open PRs here: keep the verdict in Drive; Claude is woken by notify_claude
+        drive('move', f'{OUTBOX}/{name}', f'{OUTBOX}/done/{name}')
+        note(stage_id, f'{stage_id}_r{rnd}_READY_noted.md',
+             f'# {name} received\n\nNo open PR for `{branch}`, so nothing was posted on GitHub. '
+             f'Queue notify_claude for the final quality gate.\n')
+        print(f'READY noted (no PR for {branch})')
         return
     gh('POST', f"issues/{prs[0]['number']}/comments", {'body':
         f'## READY FOR OWNER: stage {stage_id} r{rnd}\n\nGemini\'s own verdict (from Drive `{OUTBOX}/{name}`):\n\n'
