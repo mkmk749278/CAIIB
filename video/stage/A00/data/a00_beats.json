@@ -1,0 +1,680 @@
+[
+  {
+    "t": 0.5,
+    "line_id": "N001",
+    "word": "Eleven",
+    "what": "Counter scene opens"
+  },
+  {
+    "t": 8.06,
+    "line_id": "N001",
+    "word": "eighty-five",
+    "what": "Yesterday receipt \u20b985.20"
+  },
+  {
+    "t": 11.32,
+    "line_id": "N001",
+    "word": "sixty-five.",
+    "what": "Today board \u20b985.65"
+  },
+  {
+    "t": 13.46,
+    "line_id": "N001",
+    "word": "RBI?",
+    "what": "Customer asks RBI?"
+  },
+  {
+    "t": 17.5,
+    "line_id": "N003",
+    "word": "Today",
+    "what": "Opening title card"
+  },
+  {
+    "t": 44.94,
+    "line_id": "N005",
+    "word": "thirty-first",
+    "what": "Exam cut-off 31 Dec 2026"
+  },
+  {
+    "t": 66.96,
+    "line_id": "N007",
+    "word": "notebook",
+    "what": "Notebook ground rule"
+  },
+  {
+    "t": 77.62,
+    "line_id": "N008",
+    "word": "dollars",
+    "what": "College fees deal"
+  },
+  {
+    "t": 101.58,
+    "line_id": "N012",
+    "word": "RBI",
+    "what": "Officer A: RBI fixes"
+  },
+  {
+    "t": 108.48,
+    "line_id": "N013",
+    "word": "bank",
+    "what": "Officer B: Bank decides"
+  },
+  {
+    "t": 141.56,
+    "line_id": "N015",
+    "word": "London",
+    "what": "London draft puzzle"
+  },
+  {
+    "t": 168.74,
+    "line_id": "N018",
+    "word": "FEMA,",
+    "what": "FEMA 1999 card"
+  },
+  {
+    "t": 174.16,
+    "line_id": "N018",
+    "word": "June",
+    "what": "In force June 2000"
+  },
+  {
+    "t": 177.28,
+    "line_id": "N018",
+    "word": "FERA,",
+    "what": "FERA 1973 struck through"
+  },
+  {
+    "t": 224.08,
+    "line_id": "N022",
+    "word": "coat:",
+    "what": "Coat + 3 pockets SVG"
+  },
+  {
+    "t": 228.18,
+    "line_id": "N023",
+    "word": "one:",
+    "what": "Pocket 1: FCY balances"
+  },
+  {
+    "t": 239.5,
+    "line_id": "N024",
+    "word": "two:",
+    "what": "Pocket 2: \u20b9 paper, FX pay"
+  },
+  {
+    "t": 263.0,
+    "line_id": "N025",
+    "word": "three",
+    "what": "Pocket 3: Drawn abroad, \u20b9 pay"
+  },
+  {
+    "t": 279.5,
+    "line_id": "N027",
+    "word": "Yes.",
+    "what": "Puzzle solved: Pocket 3"
+  },
+  {
+    "t": 316.8,
+    "line_id": "N037",
+    "word": "Yes.",
+    "what": "Test 1 answer: Pocket 1"
+  },
+  {
+    "t": 329.24,
+    "line_id": "N039",
+    "word": "No.",
+    "what": "Test 2 answer: No"
+  },
+  {
+    "t": 348.64,
+    "line_id": "N041",
+    "word": "Both.",
+    "what": "Test 3 answer: Both"
+  },
+  {
+    "t": 385.48,
+    "line_id": "N033a",
+    "word": "direct",
+    "what": "Direct quote \u20b9/$"
+  },
+  {
+    "t": 390.3,
+    "line_id": "N033a",
+    "word": "indirect",
+    "what": "Indirect quote $/\u20b9"
+  },
+  {
+    "t": 409.3,
+    "line_id": "N033b",
+    "word": "divide",
+    "what": "Calculator 1 \u00f7 85"
+  },
+  {
+    "t": 418.36,
+    "line_id": "N033b",
+    "word": "equals:",
+    "what": "Calculator shows 0.0117647"
+  },
+  {
+    "t": 422.74,
+    "line_id": "N033b",
+    "word": "rounds",
+    "what": "Rounded to 0.0118"
+  },
+  {
+    "t": 447.24,
+    "line_id": "N033d",
+    "word": "pound,",
+    "what": "4 indirect: GBP"
+  },
+  {
+    "t": 448.2,
+    "line_id": "N033d",
+    "word": "euro,",
+    "what": "4 indirect: EUR"
+  },
+  {
+    "t": 449.04,
+    "line_id": "N033d",
+    "word": "Australian",
+    "what": "4 indirect: AUD"
+  },
+  {
+    "t": 450.64,
+    "line_id": "N033d",
+    "word": "Zealand",
+    "what": "4 indirect: NZD"
+  },
+  {
+    "t": 476.5,
+    "line_id": "N033e",
+    "word": "cross",
+    "what": "Cross rate via USD"
+  },
+  {
+    "t": 491.62,
+    "line_id": "N102",
+    "word": "Weaker.",
+    "what": "Direction check: Weaker \u20b9"
+  },
+  {
+    "t": 511.88,
+    "line_id": "N035",
+    "word": "Strong.",
+    "what": "Importer wants Strong \u20b9"
+  },
+  {
+    "t": 537.74,
+    "line_id": "N045",
+    "word": "OTC.",
+    "what": "OTC market no building"
+  },
+  {
+    "t": 557.84,
+    "line_id": "N047",
+    "word": "Sydney",
+    "what": "Global sun map"
+  },
+  {
+    "t": 573.64,
+    "line_id": "N048",
+    "word": "nine",
+    "what": "India hours 9 AM \u2013 5 PM"
+  },
+  {
+    "t": 642.04,
+    "line_id": "N055",
+    "word": "Hedging.",
+    "what": "Motive check: Hedging"
+  },
+  {
+    "t": 648.342,
+    "line_id": "N056",
+    "word": "arbitrage:",
+    "what": "Arbitrage definition"
+  },
+  {
+    "t": 701.722,
+    "line_id": "N057a",
+    "word": "minus,",
+    "what": "Calc 84.35 - 84.20"
+  },
+  {
+    "t": 704.282,
+    "line_id": "N057a",
+    "word": "equals:",
+    "what": "Calc shows 0.15"
+  },
+  {
+    "t": 709.402,
+    "line_id": "N057a",
+    "word": "multiply,",
+    "what": "Calc \u00d7 10000 = 1500"
+  },
+  {
+    "t": 738.582,
+    "line_id": "N055a",
+    "word": "Transaction",
+    "what": "Transaction risk"
+  },
+  {
+    "t": 746.202,
+    "line_id": "N055a",
+    "word": "Translation",
+    "what": "Translation risk"
+  },
+  {
+    "t": 755.702,
+    "line_id": "N055a",
+    "word": "economic",
+    "what": "Economic risk"
+  },
+  {
+    "t": 770.062,
+    "line_id": "N058",
+    "word": "interbank",
+    "what": "Two floors: Interbank"
+  },
+  {
+    "t": 775.182,
+    "line_id": "N059",
+    "word": "merchant",
+    "what": "Two floors: Merchant"
+  },
+  {
+    "t": 795.222,
+    "line_id": "N061",
+    "word": "Compound,",
+    "what": "Check: Compound arbitrage"
+  },
+  {
+    "t": 806.742,
+    "line_id": "N062",
+    "word": "Merchant.",
+    "what": "Check: Merchant market"
+  },
+  {
+    "t": 826.202,
+    "line_id": "N063",
+    "word": "interbank",
+    "what": "Counter = Interbank + Margin"
+  },
+  {
+    "t": 858.142,
+    "line_id": "N066",
+    "word": "Friday",
+    "what": "Friday exporter story"
+  },
+  {
+    "t": 900.942,
+    "line_id": "N070",
+    "word": "FEDAI,",
+    "what": "FEDAI value dates"
+  },
+  {
+    "t": 909.742,
+    "line_id": "N070",
+    "word": "Cash,",
+    "what": "Cash T+0"
+  },
+  {
+    "t": 913.482,
+    "line_id": "N071",
+    "word": "Tom,",
+    "what": "Tom T+1"
+  },
+  {
+    "t": 917.442,
+    "line_id": "N072",
+    "word": "Spot",
+    "what": "Spot T+2"
+  },
+  {
+    "t": 927.782,
+    "line_id": "N074",
+    "word": "Wednesday.",
+    "what": "Monday spot = Wednesday"
+  },
+  {
+    "t": 940.462,
+    "line_id": "N076",
+    "word": "today.",
+    "what": "Trap strike: Spot \u2260 Today"
+  },
+  {
+    "t": 959.282,
+    "line_id": "N075",
+    "word": "forward",
+    "what": "Forward beyond spot"
+  },
+  {
+    "t": 1036.382,
+    "line_id": "N081",
+    "word": "Tuesday,",
+    "what": "Friday exporter spot = Tuesday"
+  },
+  {
+    "t": 1081.082,
+    "line_id": "N082a",
+    "word": "ninth",
+    "what": "Holiday Trap 1: 9 May"
+  },
+  {
+    "t": 1098.462,
+    "line_id": "N082b",
+    "word": "sixth",
+    "what": "Holiday Trap 2: 6 Feb"
+  },
+  {
+    "t": 1126.502,
+    "line_id": "N084",
+    "word": "Monday.",
+    "what": "Thursday spot = Monday"
+  },
+  {
+    "t": 1154.042,
+    "line_id": "N092",
+    "word": "Monday.",
+    "what": "Wed spot + Thu hol = Monday"
+  },
+  {
+    "t": 1179.502,
+    "line_id": "N085",
+    "word": "three",
+    "what": "Forward holiday \u2265 3 days back"
+  },
+  {
+    "t": 1187.442,
+    "line_id": "N086",
+    "word": "suddenly,",
+    "what": "Sudden holiday go forward"
+  },
+  {
+    "t": 1210.062,
+    "line_id": "N088",
+    "word": "Before.",
+    "what": "Forward check: Before"
+  },
+  {
+    "t": 1271.462,
+    "line_id": "N088c",
+    "word": "Monday,",
+    "what": "Branch case Step 1: 16 Mar 2026"
+  },
+  {
+    "t": 1303.942,
+    "line_id": "N088e",
+    "word": "One",
+    "what": "Branch case Step 2: \u20b91,26,60,000"
+  },
+  {
+    "t": 1334.002,
+    "line_id": "N088g",
+    "word": "Zero",
+    "what": "Branch case Step 3: 0.0118"
+  },
+  {
+    "t": 1367.962,
+    "line_id": "N088i",
+    "word": "Five",
+    "what": "Branch case Step 4: \u20b95,41,000"
+  },
+  {
+    "t": 1403.343,
+    "line_id": "N097",
+    "word": "see-saw.",
+    "what": "Dollar see-saw SVG"
+  },
+  {
+    "t": 1465.283,
+    "line_id": "N103",
+    "word": "balance",
+    "what": "Balance of Payments"
+  },
+  {
+    "t": 1508.483,
+    "line_id": "N108",
+    "word": "technical,",
+    "what": "Technical plumbing"
+  },
+  {
+    "t": 1531.963,
+    "line_id": "N109",
+    "word": "speculative,",
+    "what": "Speculative mood"
+  },
+  {
+    "t": 1553.963,
+    "line_id": "N111",
+    "word": "Weaker.",
+    "what": "PPP trap: Weaker \u20b9"
+  },
+  {
+    "t": 1587.363,
+    "line_id": "N118",
+    "word": "foreign",
+    "what": "Seesaw drill: Foreign investment"
+  },
+  {
+    "t": 1608.383,
+    "line_id": "N120",
+    "word": "Japan's",
+    "what": "Curveball: Japan rainfall"
+  },
+  {
+    "t": 1628.043,
+    "line_id": "N122",
+    "word": "Technical.",
+    "what": "Factor check: Technical"
+  },
+  {
+    "t": 1687.683,
+    "line_id": "N112c",
+    "word": "eighty-seven",
+    "what": "IRP 1-yr forward ~\u20b987.50"
+  },
+  {
+    "t": 1706.683,
+    "line_id": "N112d",
+    "word": "discount.",
+    "what": "Rupee at forward discount"
+  },
+  {
+    "t": 1729.063,
+    "line_id": "N112f",
+    "word": "depends",
+    "what": "Dual trap: Today strong, Fwd discount"
+  },
+  {
+    "t": 1796.423,
+    "line_id": "N126",
+    "word": "fixed",
+    "what": "3 rate systems"
+  },
+  {
+    "t": 1819.163,
+    "line_id": "N128",
+    "word": "devaluation.",
+    "what": "Devaluation vs Depreciation"
+  },
+  {
+    "t": 1841.663,
+    "line_id": "N130",
+    "word": "par",
+    "what": "Controlled years road"
+  },
+  {
+    "t": 1869.577,
+    "line_id": "N133",
+    "word": "ninety-one.",
+    "what": "1991 Devaluation ~18%"
+  },
+  {
+    "t": 1885.043,
+    "line_id": "N135",
+    "word": "Devaluation,",
+    "what": "1991 check: Devaluation"
+  },
+  {
+    "t": 1894.283,
+    "line_id": "N136",
+    "word": "LERMS,",
+    "what": "1992 LERMS 40/60"
+  },
+  {
+    "t": 1918.196,
+    "line_id": "N137",
+    "word": "ninety-three.",
+    "what": "1993 Unified market rate"
+  },
+  {
+    "t": 1930.911,
+    "line_id": "N137b",
+    "word": "ninety-four,",
+    "what": "1994 Current A/c convertible"
+  },
+  {
+    "t": 2001.843,
+    "line_id": "N141",
+    "word": "March",
+    "what": "Exam date: March 1993"
+  },
+  {
+    "t": 2016.663,
+    "line_id": "N142",
+    "word": "orderly",
+    "what": "RBI wave smoothing SVG"
+  },
+  {
+    "t": 2050.554,
+    "line_id": "N143a",
+    "word": "FBIL,",
+    "what": "FBIL noon clock SVG"
+  },
+  {
+    "t": 2087.594,
+    "line_id": "N150",
+    "word": "Neither.",
+    "what": "11 AM question: Neither"
+  },
+  {
+    "t": 2115.354,
+    "line_id": "N152",
+    "word": "market",
+    "what": "Officer 1-line counter answer"
+  },
+  {
+    "t": 2149.254,
+    "line_id": "N155",
+    "word": "Yes.",
+    "what": "Mixed Q1: Pocket 2"
+  },
+  {
+    "t": 2159.594,
+    "line_id": "N156",
+    "word": "Monday.",
+    "what": "Mixed Q2: Monday"
+  },
+  {
+    "t": 2172.134,
+    "line_id": "N157",
+    "word": "Nineteen",
+    "what": "Mixed Q3: 1992"
+  },
+  {
+    "t": 2186.734,
+    "line_id": "N158",
+    "word": "Speculative,",
+    "what": "Mixed Q4: Speculative"
+  },
+  {
+    "t": 2203.934,
+    "line_id": "N159",
+    "word": "discount,",
+    "what": "Mixed Q5: Forward discount"
+  },
+  {
+    "t": 2253.074,
+    "line_id": "N159b",
+    "word": "All",
+    "what": "Exam Q1: All three"
+  },
+  {
+    "t": 2286.754,
+    "line_id": "N159d",
+    "word": "Statement",
+    "what": "Exam Q2: Statement 2 not true"
+  },
+  {
+    "t": 2308.074,
+    "line_id": "N159f",
+    "word": "Australian",
+    "what": "Exam Q3: Australian dollar"
+  },
+  {
+    "t": 2339.774,
+    "line_id": "N159h",
+    "word": "Tuesday.",
+    "what": "Exam Q4: Tuesday"
+  },
+  {
+    "t": 2374.874,
+    "line_id": "N159j",
+    "word": "Translation",
+    "what": "Exam Q5: Translation risk"
+  },
+  {
+    "t": 2414.694,
+    "line_id": "N159l",
+    "word": "Settlement",
+    "what": "Exam Q6: Mon 30 Mar + \u20b91,67,00,000"
+  },
+  {
+    "t": 2444.774,
+    "line_id": "N161",
+    "word": "money,",
+    "what": "Mind map Branch 1"
+  },
+  {
+    "t": 2454.434,
+    "line_id": "N162",
+    "word": "Rupees",
+    "what": "Mind map Branch 2"
+  },
+  {
+    "t": 2471.814,
+    "line_id": "N163",
+    "word": "Cash,",
+    "what": "Mind map Branch 3"
+  },
+  {
+    "t": 2490.414,
+    "line_id": "N164",
+    "word": "see-saw,",
+    "what": "Mind map Branch 4"
+  },
+  {
+    "t": 2502.694,
+    "line_id": "N165",
+    "word": "market,",
+    "what": "Mind map Branch 5"
+  },
+  {
+    "t": 2537.774,
+    "line_id": "N168",
+    "word": "homework:",
+    "what": "2-minute sketch homework"
+  },
+  {
+    "t": 2554.274,
+    "line_id": "N169",
+    "word": "buying,",
+    "what": "Next class hook (end-screen safe)"
+  },
+  {
+    "t": 2559.754,
+    "line_id": "N170",
+    "word": "closes",
+    "what": "OfficerOS end card (end-screen safe)"
+  }
+]
