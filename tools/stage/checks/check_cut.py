@@ -103,6 +103,8 @@ def run_cut_checks(cut_path: str, audio_path: str, expected_fps: float = 30.0):
         if (len(frames) - anchor) / 4.0 >= 6.0:
             stretches.append((anchor / 4.0, (len(frames) - anchor) / 4.0))
         for st, du in stretches:
+            if st >= dc - 20.0:
+                continue  # YouTube end-screen zone (last 20 s): the end card is meant to hold still
             failures.append({
                 'check': 'no_board_beat',
                 'time': round(st, 2),
