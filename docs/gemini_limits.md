@@ -24,7 +24,8 @@ Plain answers for planning the CAIIB stage-video pipeline. Every value below is 
 
 ## 3. GitHub Connection (GitHub MCP Server)
 - **Create a branch:** **Yes** (`create_branch`, tried on `gemini/stage-pipeline`).
-- **Commit many files in one commit:** **Yes** (`push_files`, tried) for **UTF-8 text files**.
+- **Commit many files in one commit:** **Yes** (`push_files`, tried) for **UTF-8 text files outside `.github/workflows/`**.
+- **Workflow files (`.github/workflows/*`):** **No** via MCP — pushing to `.github/workflows/*` returns `403 Forbidden` (`TOOL_AGENT_CONSENT_MISSING`) because the GitHub MCP OAuth token lacks the `workflow` scope (tried on `.github/workflows/stage-render.yml`). Workaround: the workflow is staged at `tools/stage/stage-render.yml` in the PR for a 1-command `git mv tools/stage/stage-render.yml .github/workflows/stage-render.yml` on merge. Once active on `main`, Gemini never needs to edit `.github/workflows/*` again — it only pushes to `video/stage/**`.
 - **Binary files (e.g. `.ttf` fonts):** **No** via MCP — `push_files` and `create_or_update_file` accept UTF-8 text strings only and base64-encode them on the server (documented). Workaround built into the pipeline: `video/stage/_shared/ensure_fonts.sh` fetches the pinned SIL OFL `Caveat.ttf` and `DMSans.ttf` automatically in CI if not already present in `<bundle>/fonts/`.
 - **Open a pull request:** **Yes** (`create_pull_request`, tried).
 - **Comment on a pull request / read PR comments:** **Yes** (`add_issue_comment`, `pull_request_read`, `issue_read`, documented & tried).
@@ -52,6 +53,7 @@ Plain answers for planning the CAIIB stage-video pipeline. Every value below is 
 - **Send / reply to mail:** **Yes** (`gmail:send_message`, `gmail:reply` — interactive confirmation card in live chat, automated in scheduled handoff runs; tried).
 
 ## 7. Other Practical Limits for a Hands-Off Loop
+- **GitHub MCP lacks `workflow` scope** — cannot push directly to `.github/workflows/*` (`403 Forbidden`). Workflow files are staged under `tools/stage/` for a one-time `git mv` into `.github/workflows/` by the repo owner/Claude; after that, Gemini only pushes to `video/stage/**`.
 - **UTF-8-only GitHub MCP commits** mean binary `.ttf` fonts should be fetched by `ensure_fonts.sh` in CI (or committed once by Claude).
 - **No Actions trigger/log tools on GitHub MCP** means every CI result must be posted back to the PR comment so Gemini can read it via MCP, and builds must trigger on `push` to `gemini/stage-*`.
 - **Drive MCP ~7.2 MB upload ceiling** means large MP4 renders must be uploaded by GitHub Actions (`tools/drive/drive.sh`), not by Gemini directly.
