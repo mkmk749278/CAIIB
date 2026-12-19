@@ -51,6 +51,9 @@ def main():
         print(f'no next lesson after {a.done}')
         return
     nxt = ids[ids.index(a.done) + 1]
+    if 'to_gemini.md' in drive('ls', f'_gemini/handoff/STAGE_{nxt}'):
+        print(f'{nxt}: already started (handoff exists); nothing sent')
+        return
     have = drive('ls', f'BFM/{nxt}/stage')
     if 'master.wav' not in have or 'words.json' not in have:
         tell_claude(f'[STAGE-NEXT] {a.done} is mastered. Next is {nxt}, but its stage audio '
