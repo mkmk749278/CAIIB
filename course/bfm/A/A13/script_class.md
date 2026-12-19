@@ -465,5 +465,5 @@ N079 · Homework. On crystallisation day, bill selling is eighty-six point two. 
 N080 · Next class, our exporter sells her bills outright through factoring and forfaiting, and we see who carries the risk then.
 > 1 S: card face down "A14"
 
-N081 · That's the importer's side, end to end. Get some rest; the rates will feel familiar next time.
+N081 · That's the importer's side, end to end. Get some rest; the rates will feel familiar when we meet again on OfficerOS.
 > 1 S: the counter turns back; lights dim

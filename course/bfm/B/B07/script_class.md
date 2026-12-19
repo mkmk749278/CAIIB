@@ -357,5 +357,5 @@ N099 · One quick number to carry into next class. Suppose a bank's gross income
 N100 · Next class we open the third Pillar One bucket: not borrowers, not market prices, but operational risk from people, systems, and processes failing, and how RBI prices it into capital.
 > 1 S: a third jar beside credit and market, empty, labelled "?"
 
-N101 · That is the bank's entire trading desk weighed, band by band. Keep that three-year average handy; next time it turns into capital.
+N101 · That is the bank's entire trading desk weighed, band by band. Keep that three-year average handy; in the next OfficerOS class, it turns into capital.
 > 1 N: "that's our class" · 2 S: the page closes; map B with branches 1, 2, 3, 4 and 5 lit

@@ -523,5 +523,5 @@ N108 · And for next class: South Bank's gap is too wide. Should it reshape its 
 > 1 C: preview card "Gap too wide → reshape or hedge?" · H: 4 s
 
 
-N109 · A rate move now carries two price tags: one on net worth, and one on every floating loan. Next, Mr. Venkat decides what to do about them.
+N109 · A rate move now carries two price tags: one on net worth, and one on every floating loan. In the next OfficerOS class, Mr. Venkat decides what to do about them.
 > 1 S: notebook closes

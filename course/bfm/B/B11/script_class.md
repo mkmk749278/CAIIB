@@ -557,6 +557,6 @@ N103 · Next class we learn how banks pass credit risk on, through collateral, s
 > 1 S: preview card "Next class: CRM, securitisation & credit derivatives"
 
 
-N104 · That completes credit risk control from a single branch file to the whole portfolio. Close the file for now, and next class we hand some of that risk to others.
+N104 · That completes credit risk control from a single branch file to the whole portfolio. Close the file for now; in the next OfficerOS class, we hand some of that risk to others.
 > 1 S: closing card; map stays visible
 

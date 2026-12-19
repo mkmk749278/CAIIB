@@ -619,5 +619,5 @@ N116 · And one question to carry into next class: when deposits are short-term 
 > 1 S: preview card "Short deposits vs long loans — who manages the mismatch?"
 
 
-N117 · That is a bank's balance sheet and profit account, shelf by shelf. Keep your sketch close; Divya has a harder question waiting.
+N117 · That is a bank's balance sheet and profit account, shelf by shelf. Keep your sketch close; in the next OfficerOS class, Divya has a harder question waiting.
 > 1 S: closing card with complete two-shelf + dotted-shelf visual

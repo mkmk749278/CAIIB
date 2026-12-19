@@ -467,7 +467,7 @@ N082 · Next class we shift from credit risk to operational risk, from a forged 
 > 1 N: next-class teaser "Next: Operational Risk (7 event types, 8 business lines)"
 
 
-N083 · That completes credit risk passed on and the residual pieces that stay behind. Let those four instruments settle, and next class a forged cheque opens the door to operational risk.
+N083 · That completes credit risk passed on and the residual pieces that stay behind. Let those four instruments settle; next on OfficerOS, a forged cheque opens the door to operational risk.
 > 1 S: close card "B11b complete"
 
 

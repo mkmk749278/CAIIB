@@ -412,5 +412,5 @@ N106 · All four pieces sit cleanly on the money-market map now: the corridor, t
 N107 · One practice sum to try before next class: compute one day's interest on one hundred crore rupees at SDF, five point seven five percent, versus MSF, six point two five percent. Next time we turn a Treasury Bill price into its annualised yield.
 > 1 C: homework "₹100 cr × 1 day: SDF vs MSF" · next-class teaser "91-day T-Bill price → yield"
 
-N108 · Close the notebook for tonight, and bring that interest gap with you when we open the government auction board.
+N108 · Close the notebook for tonight, and bring that interest gap with you when OfficerOS opens the government auction board.
 > 1 S: trading desk light dims

@@ -432,5 +432,5 @@ N087 · Homework. This year: sixty thousand dollars for fees, forty thousand int
 N088 · Next class, people who live abroad, and the four accounts they can hold in India.
 > 1 S: card face down "A17"
 
-N089 · That's the rest of the remittance story. Rest your eyes now; next, money coming home from NRIs.
+N089 · That's the rest of the remittance story. Rest your eyes now; next on OfficerOS, money coming home from NRIs.
 > 1 S: the counter's light dims

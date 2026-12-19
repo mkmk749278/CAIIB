@@ -346,5 +346,5 @@ N091 · One quick sum to carry into next class. Take tonight's year-end bank: to
 N092 · Next class we put one complete bank on a single page and work five full exam-style questions in a row, combining every capital trap from these last four classes.
 > 1 S: a case sheet with five question boxes
 
-N093 · Three risk buckets, one ratio ruler, and a bank fifty crore short of its buffer. Bring that bank with you; next time it sits a full exam paper.
+N093 · Three risk buckets, one ratio ruler, and a bank fifty crore short of its buffer. Bring that bank with you; next time on OfficerOS, it sits a full exam paper.
 > 1 N: "that's our class" · 2 S: the page closes; map B with branches 1, 2, 3, 4 and 5 lit

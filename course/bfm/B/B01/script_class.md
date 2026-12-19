@@ -714,5 +714,5 @@ N166 · If any line made you hesitate, rewatch that chapter. Tonight, sketch the
 N167 · And next class, we ask who manages all this inside a bank: the risk department, or the people who make the loans. Think about that before we meet again.
 > 1 S: two figures "risk department?" "the branch?" · 2 S: the question written large
 
-N168 · That's Module B begun, the whole house drawn. Rest well, and next time we meet the people who guard it.
+N168 · That's Module B begun, the whole house drawn. Rest well, and next time on OfficerOS we meet the people who guard it.
 > 1 N: "that's our class" · 2 S: the page closes softly; map B in the corner with its first branch lit

@@ -606,5 +606,5 @@ N098 · And one puzzle to bring with you: when interest rates rise one per cent,
 > 1 C: preview card "Rates +1 %: bank A gains, bank B loses. Why?"
 
 
-N099 · Three files, two guarantees, and three roads out: that is the bad-loan story told. Mr. Venkat from treasury picks up the rate question next.
+N099 · Three files, two guarantees, and three roads out: that is the bad-loan story told. In the next OfficerOS class, Mr. Venkat from treasury picks up the rate question.
 > 1 S: notebook closes

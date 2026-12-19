@@ -349,5 +349,5 @@ N109 · One quick calculation to carry into next class: a loan of one hundred cr
 N110 · Coming up: where those risk weights come from, loan by loan, and the items that never sit on the balance sheet at all.
 > 1 S: a scale with loans on one pan and weights on the other
 
-N111 · That's the whole stack, brick by brick, with the ruler beside it. Give your mind a rest, and next class we weigh the loans themselves.
+N111 · That's the whole stack, brick by brick, with the ruler beside it. Give your mind a rest; the next OfficerOS class weighs the loans themselves.
 > 1 N: "that's our class" · 2 S: the page closes; map B with branches 1, 2, 3 and 5 lit

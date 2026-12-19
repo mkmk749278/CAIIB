@@ -590,5 +590,5 @@ N097 · Next class moves to loan quality, tracing when a missed instalment turns
 > 1 S: preview card "Next: Standard → SMA → NPA"
 
 
-N098 · Now you know who steers the shelves and how the margin is shared. Draw the three slices once, and we meet again over loan accounts.
+N098 · Now you know who steers the shelves and how the margin is shared. Draw the three slices once, and we meet again on OfficerOS over loan accounts.
 > 1 S: end card; mind map fades out

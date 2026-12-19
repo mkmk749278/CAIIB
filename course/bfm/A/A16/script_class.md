@@ -440,5 +440,5 @@ N074 · Homework. This year she sends six lakh for fees in May, then an eight la
 N075 · Next class, her son wants to buy shares abroad and borrow from his mother, and we see what FEMA says.
 > 1 S: card face down "A16b"
 
-N076 · That's money out of India, by the rules. Switch off, rest up; the jar will still be there tomorrow.
+N076 · That's money out of India, by the rules. Switch off, rest up; the jar will still be there tomorrow, and so will the next OfficerOS class.
 > 1 S: the counter's light dims

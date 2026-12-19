@@ -415,5 +415,5 @@ N089 · And for next class: two branches report the same profit, but one made it
 > 1 C: preview card "Same profit · one from treasury gains → which to plan on?" · H: 4 s
 
 
-N090 · Reshape, hedge, control, report: that is how a bank tames its rate risk. Next, we see whether the profit it earns was worth the risk.
+N090 · Reshape, hedge, control, report: that is how a bank tames its rate risk. Next on OfficerOS, we see whether the profit it earns was worth the risk.
 > 1 S: notebook closes

@@ -473,5 +473,5 @@ N110 · Before our next session, work one short limit check: an Urban Co-operati
 N111 · And one thought for next class: when the overnight call rate climbs above RBI's policy repo rate, which RBI window puts a ceiling on it?
 > 1 C: next-class teaser "Call rate > Repo rate → which ceiling window?" · H: 3 s
 
-N112 · That is the money-market shelf, rung by rung. Rest well tonight, and we will open RBI's liquidity corridor in the next session.
+N112 · That is the money-market shelf, rung by rung. Rest well tonight, and the next OfficerOS session opens RBI's liquidity corridor.
 > 1 S: notebook closes gently; fade out

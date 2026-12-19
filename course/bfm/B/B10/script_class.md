@@ -605,5 +605,5 @@ N116 · Next class we move from measuring credit risk to controlling it after sa
 > 1 S: preview card "Next class: Credit risk controlled, monitoring & LRM"
 
 
-N117 · That wraps up credit governance, Expected Loss, and credit models. Leave that Zed-score sum on your desk for the morning, and next class we open the post-sanction loan files.
+N117 · That wraps up credit governance, Expected Loss, and credit models. Leave that Zed-score sum on your desk for the morning; next class on OfficerOS, we open the post-sanction loan files.
 > 1 S: closing card; map stays visible

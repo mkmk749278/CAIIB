@@ -378,5 +378,5 @@ N096 · One quick number to carry to next class. A trading desk's one-day VaR is
 N097 · Next class we open the VaR engine itself: three ways to build it, how a bank back-tests whether its model told the truth, and how stress testing steps in on extreme days.
 > 1 S: the bell curve returns, the tail shaded
 
-N098 · The dealers trade, the middle office watches, the back office verifies, and the Board draws the lines. Switch off for tonight, and next class we put a number on a bad day, three different ways.
+N098 · The dealers trade, the middle office watches, the back office verifies, and the Board draws the lines. Switch off for tonight; next class on OfficerOS, we put a number on a bad day, three different ways.
 > 1 S: the floor lights dim; the notebook page turns

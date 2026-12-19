@@ -711,5 +711,5 @@ N125 · And next class asks two things: what happens to net worth itself when ra
 > 1 C: preview card "Rate move → net worth? Lending rates → how fast?"
 
 
-N126 · From six sources to one margin figure, the rate story adds up. Next, Mr. Venkat puts a number on net worth itself.
+N126 · From six sources to one margin figure, the rate story adds up. Next on OfficerOS, Mr. Venkat puts a number on net worth itself.
 > 1 S: notebook closes

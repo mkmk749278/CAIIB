@@ -411,5 +411,5 @@ N077 · Homework. Make up your own order, and work out its packing credit limit.
 N078 · Next class, the full case on our Tiruppur exporter: Hamburg doesn't pay on the due date, and we see what your branch does with her bill.
 > 1 S: a bill with a red "overdue" stamp; card face down "A12"
 
-N079 · That's export finance done for today. Keep those four hooks close, and give the numbers a night to settle.
+N079 · That's export finance done for today. Keep those four hooks close, give the numbers a night to settle, and come back to OfficerOS for the bills.
 > 1 S: the money lane settles; lights dim
