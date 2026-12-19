@@ -2,7 +2,7 @@
 """Drive -> GitHub bridge for Gemini's stage lessons (2026-12-19).
 
 Gemini's GitHub connector works only in a live chat, never in its scheduled runs, but Drive works in both.
-So Gemini drops files in Drive `CAIIB/_gemini/stage_outbox/` and this script (run every 15 min by
+So Gemini drops files in Drive `CAIIB/_gemini/stage_outbox/` and this script (run every 5 min by
 .github/workflows/stage-bridge.yml) turns them into GitHub actions:
 
   <ID>_r<N>.zip        a whole stage bundle (the folder video/stage/<ID>/, zipped either with or without the
