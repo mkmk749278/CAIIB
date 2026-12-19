@@ -5,10 +5,20 @@
 # A push made with GITHUB_TOKEN starts no push workflow, so the bridge starts stage-render by workflow_dispatch.
 name: stage-bridge
 
+# How it runs (2026-12-19): GitHub's cron never fired in this repo, so the bridge no longer
+# depends on it. With input watch=true it polls the outbox every minute and stops after
+# 150 min with nothing to do; every stage-render starts one watcher after it emails Gemini
+# (unless one is already running), and a watcher near the 6-hour job limit hands over to a
+# fresh one only while drops keep coming. The cron stays as a backstop if GitHub ever runs it.
 on:
   schedule:
-    - cron: '3-58/5 * * * *'   # off the busy :00 mark; re-registers the schedule
+    - cron: '3-58/5 * * * *'
   workflow_dispatch:
+    inputs:
+      watch:
+        description: 'Keep watching the outbox (every minute, stop after 150 idle minutes)'
+        type: boolean
+        default: false
 
 permissions:
   contents: write
