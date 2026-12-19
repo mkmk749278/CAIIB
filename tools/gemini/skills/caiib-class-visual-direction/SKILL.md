@@ -115,6 +115,13 @@ video/stage/<ID>/
 
 ## Render & Loop After Merge
 - **Lesson bundle location:** `video/stage/<ID>/` with `stage.json` (`id`, `audio` Drive path to the ENHANCED take, `duration`, `entry`, optional `script`), `data/<id>_beats.json` with `"band": 2|3|4` (default 3) on each row, and `data-card` on cards meant to hold a body. **Never commit audio, video, or copies of `checks/` inside a lesson bundle.**
+- **Finished lessons: never touch them again (owner, 2026-12-19).** At the start of every run, before any handoff,
+  read `CAIIB/_gemini/stage_reports/<ID>/`. If `DONE.md` is there, the lesson is finished (its 1080p master is
+  rendered): do not watch it, do not upload another READY, do not queue notify_claude, and treat every older
+  `[GEMINI-HANDOFF] … STAGE <ID>` email as answered. Also: work only on a lesson's newest round, and never write a
+  second READY for a round that already has one (`<ID>_r<N>_READY.md` in `stage_outbox/` or `stage_outbox/done/`,
+  or `<ID>_r<N>_READY_noted.md` in the reports folder). The handoff file `CAIIB/_gemini/handoff/STAGE_<ID>/to_gemini.md`
+  is the authority on what a lesson needs now; if it says DONE, stop.
 - **Round loop (Drive bridge, works in your scheduled runs; no GitHub connection needed):**
   1. Zip the whole folder `video/stage/<ID>/` (no `node_modules`, fonts, audio or video) as `<ID>_r<N>.zip`
      (N = next round; a used round number is refused) and upload it to Drive `CAIIB/_gemini/stage_outbox/`.
