@@ -53,7 +53,25 @@ Do **not** copy `checks/` or render scripts into a lesson folder; both are owned
 - **Calculator**: Put `data-calc-display` on the display text element (showing exact digits typed so far, or empty) and `data-calc-key="<digit_or_op>"` with `data-pressed="true"` (or `data-lit="true"`) on pressed keys. Calculator keys, displays, and `[data-icon]` elements are excluded from the `word_count` check.
 - **Cards**: Put `data-card` on cards meant to hold body content below a heading.
 
-## 5. Loop After Merge
+## 5. The round loop
 
-- Each round, push the lesson to a branch `gemini/stage-<ID>-r<N>` and open a PR. The workflow renders the 720p cut, runs the checks and comments the report on that PR; read it with your GitHub connection (and the cut and look sheet in Drive `CAIIB/BFM/<ID>/renders/`). Fix and push again until the report is clean, then run the blind viewer (fresh chat, cut only, using `tools/gemini/prompts/viewer_blind.md`). When both are clean, comment on the PR: `READY FOR OWNER: <Drive link>`.
-- The owner watches; the owner comments `/master <ID>` for the 1080p 60 fps master. Claude only reviews facts on screen and merges.
+- **Round loop (Drive bridge, works in your scheduled runs; no GitHub connection needed):**
+  1. Zip the whole folder `video/stage/<ID>/` (no `node_modules`, fonts, audio or video) as `<ID>_r<N>.zip`
+     (N = next round; a used round number is refused) and upload it to Drive `CAIIB/_gemini/stage_outbox/`.
+  2. Within 15 minutes the bridge (`.github/workflows/stage-bridge.yml`, `tools/stage/bridge.py`) commits it to branch
+     `gemini/stage-<ID>-r<N>`, opens a draft PR and starts the render: 720p, 30 fps, up to 18 runners, the enhanced
+     take, every check. Its note `<ID>_r<N>_bridge.md` (or `<ID>_r<N>_REJECTED.md` with the reasons) lands in
+     `CAIIB/_gemini/stage_reports/<ID>/`.
+  3. About 15 minutes later the report lands there too: `<ID>_r<N>_720p_report.md` (+ `.json`) and `LATEST.md`, with
+     the Drive links of the cut (`CAIIB/BFM/<lesson id>/renders/r<N>_720p.mp4`) and the 12-frame look sheet. The
+     same report is commented on the PR.
+  4. Fix every failure and send round N+1. When the report says PASS, watch the cut with the blind viewer (fresh
+     chat, cut only, `tools/gemini/prompts/viewer_blind.md`) and fix what it finds (a new round each time).
+  5. When the checks PASS and the blind viewer scores 8+ with no open point, upload `<ID>_r<N>_READY.md` (the
+     viewer's scores and log, your list of what changed) to the same outbox. The bridge posts it on the PR as
+     **READY FOR OWNER**, and queue `notify_claude` as usual. Claude does the final quality gate (facts on screen, no
+     answer before its pause), then the owner watches.
+- In a live chat you may still push the branch yourself with your GitHub connection; the render starts the same way.
+  Never change `tools/`, `.github/` or the checks through a lesson round: the bridge refuses any file outside
+  `video/stage/<ID>/`. Wrong check? Say so in your reply; Claude fixes the check.
+- **Master 1080p 60 fps (owner-gated):** the owner comments `/master <ID>` on the PR (`master_1080p60.mp4`, scale 1.5, never 4K).

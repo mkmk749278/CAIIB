@@ -4,7 +4,10 @@
 # Triggers:
 #   1. push to gemini/stage-* touching video/stage/** -> 720p 30 fps review cut + checks + Drive upload + PR comment
 #   2. issue_comment "/master <ID>" on a PR (OWNER only) -> 1920x1080 60 fps master + checks + Drive upload + PR comment
-#   3. workflow_dispatch (fallback) with inputs id, fps, scale
+#   3. workflow_dispatch with inputs id, fps, scale, pr (the Drive bridge, tools/stage/bridge.py, starts
+#      review cuts this way, because its GITHUB_TOKEN push starts no push workflow)
+# Every report also goes to Drive CAIIB/_gemini/stage_reports/<ID>/ (<ID>_r<N>_report.md + LATEST.md), so
+# Gemini's scheduled runs can read it without GitHub.
 # Drive access via tools/drive/drive.sh using repo secret GDRIVE_RCLONE_TOKEN (never printed or committed).
 name: stage-render
 
@@ -29,6 +32,9 @@ on:
       scale:
         description: "1 = 720p review cut, 1.5 = 1080p master (never 4K)"
         default: "1"
+      pr:
+        description: "PR number for the report comment (optional)"
+        default: ""
 
 permissions:
   contents: read
@@ -54,6 +60,7 @@ jobs:
       run_pipeline: ${{ steps.resolve.outputs.run_pipeline }}
       bundle_dir: ${{ steps.resolve.outputs.bundle_dir }}
       lesson_id: ${{ steps.resolve.outputs.lesson_id }}
+      stage_name: ${{ steps.resolve.outputs.stage_name }}
       audio_drive: ${{ steps.resolve.outputs.audio_drive }}
       script_path: ${{ steps.resolve.outputs.script_path }}
       fps: ${{ steps.resolve.outputs.fps }}
@@ -90,6 +97,7 @@ jobs:
           INPUT_ID: ${{ inputs.id }}
           INPUT_FPS: ${{ inputs.fps }}
           INPUT_SCALE: ${{ inputs.scale }}
+          INPUT_PR: ${{ inputs.pr }}
           COMMENT_BODY: ${{ github.event.comment.body }}
           PR_NUM: ${{ steps.pr_ref.outputs.pr_number }}
           PR_HEAD_SHA: ${{ steps.pr_ref.outputs.ref }}
@@ -111,6 +119,7 @@ jobs:
               scale = float(os.environ.get('INPUT_SCALE', '1'))
               mode = 'master' if scale > 1.0 else 'review'
               ref = os.environ['GITHUB_SHA']
+              pr_num = (os.environ.get('INPUT_PR') or '').strip()
           elif ev == 'issue_comment':
               body = os.environ['COMMENT_BODY'].strip()
               m = re.match(r'^/master\s+([A-Za-z0-9_-]+)', body)
@@ -172,6 +181,7 @@ jobs:
           emit('run_pipeline', 'true')
           emit('bundle_dir', bundle_dir)
           emit('lesson_id', meta['id'])
+          emit('stage_name', stage_name)
           emit('audio_drive', meta['audio'])
           emit('script_path', meta.get('script', ''))
           emit('fps', str(fps))
@@ -260,6 +270,8 @@ jobs:
           if [ "${{ needs.plan.outputs.mode }}" = "master" ]; then
             OUT_NAME="master_1080p60.mp4"
           else
+            # Round from the branch name gemini/stage-<ID>-r<N> (the bridge and Gemini's pushes); else next free r<N>
+            ROUND=$(sed -n 's#^gemini/stage-.*-r\([0-9][0-9]*\)$#\1#p' <<< "${GITHUB_REF_NAME}")
             # Pick next free r<N>_720p.mp4 in Drive CAIIB/BFM/<id>/renders/
             EXISTING=$(tools/drive/drive.sh ls "BFM/${LESSON_ID}/renders" 2>/dev/null || true)
             NEXT_N=$(python3 -c '
@@ -267,7 +279,7 @@ jobs:
           nums = [int(m) for m in re.findall(r"r(\d+)_720p\.mp4", sys.stdin.read())]
           print((max(nums) + 1) if nums else 1)
           ' <<< "$EXISTING")
-            OUT_NAME="r${NEXT_N}_720p.mp4"
+            OUT_NAME="r${ROUND:-$NEXT_N}_720p.mp4"
           fi
 
           ffmpeg -y -loglevel error -i final_out/video_only.mp4 -i audio_in/master.wav \
@@ -304,8 +316,7 @@ jobs:
           SHEET_LINE=$(tools/drive/drive.sh push "BFM/${LESSON_ID}/renders" "final_out/looksheet_12frames.png" | tail -n 1)
           echo "cut_link=$(awk '{print $NF}' <<< "$CUT_LINE")" >> "$GITHUB_OUTPUT"
           echo "sheet_link=$(awk '{print $NF}' <<< "$SHEET_LINE")" >> "$GITHUB_OUTPUT"
-      - name: Post PR report comment
-        if: needs.plan.outputs.pr_number != ''
+      - name: Write the report (PR comment and Drive copy for Gemini)
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           MODE: ${{ needs.plan.outputs.mode }}
@@ -331,6 +342,19 @@ jobs:
               if len(rep['failures']) > 40:
                   print(f"- ... and {len(rep['failures']) - 40} more (see job artifact `report.json`)")
           PY
+          STAGE="${{ needs.plan.outputs.stage_name }}"
+          STEM="${OUT_NAME%.mp4}"
+          { cat final_out/pr_comment.md; echo; echo "- branch / ref: \`${GITHUB_REF_NAME}\` @ \`${{ needs.plan.outputs.checkout_ref }}\`";
+            echo "- PR: ${{ needs.plan.outputs.pr_number || '(none)' }}"; echo; echo '```'; cat final_out/report.txt; echo '```'; } > "final_out/${STAGE}_${STEM}_report.md"
+          cp "final_out/${STAGE}_${STEM}_report.md" final_out/LATEST.md
+          cp final_out/report.json "final_out/${STAGE}_${STEM}_report.json"
+          tools/drive/drive.sh push "_gemini/stage_reports/${STAGE}" "final_out/${STAGE}_${STEM}_report.md" \
+            "final_out/${STAGE}_${STEM}_report.json" final_out/LATEST.md > /dev/null
+      - name: Post PR report comment
+        if: needs.plan.outputs.pr_number != ''
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
           # no gh in the Playwright container: post through the REST API
           python3 -c 'import json,sys; print(json.dumps({"body": open("final_out/pr_comment.md").read()}))' > final_out/pr_comment.json
           curl -sS -f -X POST -H "Authorization: Bearer ${GH_TOKEN}" -H "Accept: application/vnd.github+json" \

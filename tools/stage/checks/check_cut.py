@@ -80,6 +80,36 @@ def run_cut_checks(cut_path: str, audio_path: str, expected_fps: float = 30.0):
             'detail': f"Band 3 frozen for {fd:.2f}s starting at {fmt_ts(ft)} (>= 6.0s)",
         })
 
+    # 2b. Board-beat check (2026-12-19): freezedetect misses boards kept "alive" only by idle
+    # glow / blink / pulse. A real beat changes at least 3 % of Band 3 (pixels moving > 16 grey
+    # levels against the frame where the stretch began). 6 s with no such change = a still board
+    # to the viewer (Gemini's full-motion review of S00 r2 found these at 0:28, 1:43, 4:38, 4:59).
+    bw, bh = 320, 103
+    pb = subprocess.run([
+        'ffmpeg', '-loglevel', 'error', '-i', cut_path,
+        '-vf', f'crop={w}:{crop_h}:0:{crop_y},fps=4,scale={bw}:{bh},format=gray',
+        '-f', 'rawvideo', '-'
+    ], capture_output=True)
+    frames = np.frombuffer(pb.stdout, np.uint8)
+    if frames.size >= bw * bh:
+        frames = frames[: (frames.size // (bw * bh)) * bw * bh].reshape(-1, bh, bw).astype(np.int16)
+        stretches = []
+        anchor = 0
+        for i in range(1, len(frames)):
+            if (np.abs(frames[i] - frames[anchor]) > 16).mean() > 0.03:
+                if (i - anchor) / 4.0 >= 6.0:
+                    stretches.append((anchor / 4.0, (i - anchor) / 4.0))
+                anchor = i
+        if (len(frames) - anchor) / 4.0 >= 6.0:
+            stretches.append((anchor / 4.0, (len(frames) - anchor) / 4.0))
+        for st, du in stretches:
+            failures.append({
+                'check': 'no_board_beat',
+                'time': round(st, 2),
+                'ts': fmt_ts(st),
+                'detail': f"Band 3 shows no real beat (< 3 % of the board changes) for {du:.1f}s from {fmt_ts(st)}: add a beat, reveal or story change",
+            })
+
     # 3. Audio correlation over THREE 10s windows (early 15%, mid 50%, late 85%)
     corrs = []
     for frac in (0.15, 0.50, 0.85):
