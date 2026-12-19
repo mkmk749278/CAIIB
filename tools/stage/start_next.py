@@ -1,0 +1,94 @@
+#!/usr/bin/env python3
+"""After a lesson's 1080p master: start the next lesson in video/stage/ORDER.txt with Gemini, automatically
+(owner, 2026-12-19: "everything has to happen automatically… who tells Gemini to continue to the next lesson?").
+
+Writes `_gemini/handoff/STAGE_<next>/to_gemini.md` and sends the [GEMINI-HANDOFF] email (notify_gemini.send_wake).
+If the next lesson's stage audio (`BFM/<id>/stage/master.wav` + `words.json`) is not in Drive yet, it writes that
+on tracking PR #244 instead, so Claude builds the audio first.
+
+  python3 tools/stage/start_next.py --done A00
+"""
+import argparse, glob, os, subprocess, sys, tempfile
+from datetime import datetime, timedelta, timezone
+from pathlib import Path
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from notify_gemini import drive, send_wake, ROOT, REPO
+
+SPECIAL = {'A01': 'A/A1', 'A07': 'A/A9_incoterms'}
+
+
+def order():
+    return [l.strip() for l in (ROOT / 'video/stage/ORDER.txt').read_text().splitlines()
+            if l.strip() and not l.startswith('#')]
+
+
+def script_of(i):
+    rel = SPECIAL.get(i)
+    hits = [str(ROOT / 'course/bfm' / rel / 'script_class.md')] if rel else \
+        glob.glob(str(ROOT / f'course/bfm/*/{i}/script_class.md'))
+    return os.path.relpath(hits[0], ROOT) if hits and os.path.exists(hits[0]) else f'course/bfm/<module>/{i}/script_class.md'
+
+
+def tell_claude(text):
+    tok = os.environ.get('GH_TOKEN')
+    if not tok:
+        print(text)
+        return
+    subprocess.run(['curl', '-sS', '-X', 'POST', '-H', f'Authorization: Bearer {tok}',
+                    '-H', 'Accept: application/vnd.github+json',
+                    f'https://api.github.com/repos/{os.environ.get("GITHUB_REPOSITORY", "mkmk749278/CAIIB")}'
+                    f'/issues/{os.environ.get("STAGE_TRACK_PR", "244")}/comments',
+                    '-d', __import__('json').dumps({'body': text})], check=False, capture_output=True)
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument('--done', required=True)
+    a = ap.parse_args()
+    ids = order()
+    if a.done not in ids or ids.index(a.done) == len(ids) - 1:
+        print(f'no next lesson after {a.done}')
+        return
+    nxt = ids[ids.index(a.done) + 1]
+    have = drive('ls', f'BFM/{nxt}/stage')
+    if 'master.wav' not in have or 'words.json' not in have:
+        tell_claude(f'[STAGE-NEXT] {a.done} is mastered. Next is {nxt}, but its stage audio '
+                    f'(BFM/{nxt}/stage/master.wav + words.json) is not in Drive. Claude: build it, then start {nxt}.')
+        print(f'{nxt}: stage audio missing; Claude told on the tracking PR')
+        return
+    ist = (datetime.now(timezone.utc) + timedelta(hours=5, minutes=30)).strftime('%Y-%m-%d %H:%M IST')
+    req = f"""# [GEMINI-HANDOFF] {REPO} STAGE {nxt} r1: new lesson · from GitHub, {ist}
+
+{a.done} is finished (1080p master rendered, `_gemini/stage_reports/{a.done}/DONE.md`). Start the next lesson, **{nxt}**,
+by the skill `caiib-class-visual-direction`.
+
+## Inputs
+- Spoken script with its cue sheet: GitHub `mkmk749278/CAIIB`, `{script_of(nxt)}` (the board follows the cues).
+- Enhanced voice master and word timings: Drive `CAIIB/BFM/{nxt}/stage/master.wav` and `words.json`
+  (lines, holds, words with times). Every beat lands on its spoken word; a pause shows the question, never the answer.
+- Look and kit: the finished `video/stage/A00/` and `video/stage/_shared/` (same frame, chapter header, caption bar,
+  OfficerOS opening and end card; the last spoken line is the OfficerOS closing line: make it the end card).
+  The end card never shows our lesson codes (no "A01"): say "See you in the next class".
+
+## Steps
+1. Build `video/stage/{nxt}/` (stage.json with `"id": "{nxt}"`, `"audio": "BFM/{nxt}/stage/master.wav"`, the script path).
+2. Run the preflight kit (`CAIIB/_gemini/stage_kit/`, README_PREFLIGHT.md) until PASS; put preflight.json in the bundle.
+3. Zip as `{nxt}_r1.zip` into `CAIIB/_gemini/stage_outbox/`. The bridge renders it and the report wakes you.
+4. At PASS, watch the cut through its public link as the blind viewer; at 8+ with no open point upload
+   `{nxt}_r<N>_READY.md`. Claude then does the final gate and the master; the next lesson starts by itself.
+"""
+    with tempfile.TemporaryDirectory() as t:
+        p = Path(t) / 'to_gemini.md'
+        p.write_text(req, encoding='utf-8')
+        url = drive('push', f'_gemini/handoff/STAGE_{nxt}', str(p)).split()[-1]
+    print(f'{nxt}: brief {url}')
+    send_wake(f'STAGE {nxt} r1 new lesson', f'STAGE {nxt} (r1) new lesson', url)
+    tell_claude(f'[STAGE-NEXT] {a.done} mastered; Gemini started on {nxt} (brief: {url}).')
+
+
+if __name__ == '__main__':
+    try:
+        main()
+    except Exception as e:
+        print(f'start_next failed: {e}', file=sys.stderr)
