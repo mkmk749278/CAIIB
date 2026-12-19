@@ -40,6 +40,7 @@ permissions:
   contents: read
   pull-requests: write
   issues: write
+  actions: write   # starts the stage-bridge watcher
 
 defaults:
   run:
@@ -387,6 +388,20 @@ jobs:
           fi
           python3 tools/stage/notify_gemini.py --stage "$STAGE" --round "$ROUND" --report final_out/report.json \
             --report-md "final_out/${STAGE}_${STEM}_report.md" ${PR_NUM:+--pr "$PR_NUM"}
+      - name: Start the bridge watcher (picks up Gemini's next zip; GitHub's cron never fires here)
+        if: needs.plan.outputs.mode == 'review'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          API="https://api.github.com/repos/${{ github.repository }}/actions/workflows/stage-bridge.yml"
+          H=(-sS -H "Authorization: Bearer ${GH_TOKEN}" -H "Accept: application/vnd.github+json")
+          BUSY=0
+          for S in in_progress queued; do
+            N=$(curl "${H[@]}" "$API/runs?status=$S&per_page=1" | python3 -c 'import json,sys; print(json.load(sys.stdin).get("total_count",0))')
+            BUSY=$((BUSY + N))
+          done
+          if [ "$BUSY" -gt 0 ]; then echo "a bridge run is already going: no new watcher"; exit 0; fi
+          curl "${H[@]}" -X POST "$API/dispatches" -d '{"ref":"main","inputs":{"watch":true}}' -w 'dispatch HTTP %{http_code}\n' || true
       - name: Fail job if independent checks failed
         if: steps.checks.outputs.exit_code != '0'
         run: |
