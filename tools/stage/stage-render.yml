@@ -259,7 +259,7 @@ jobs:
           AUDIO_DIR=$(dirname "$AUDIO_PATH")
           AUDIO_FILE=$(basename "$AUDIO_PATH")
           GDRIVE_INCLUDE="$AUDIO_FILE" tools/drive/drive.sh pull "$AUDIO_DIR" audio_in
-          mv "audio_in/$AUDIO_FILE" audio_in/master.wav
+          [ "$AUDIO_FILE" = master.wav ] || mv "audio_in/$AUDIO_FILE" audio_in/master.wav
       - name: Join segments and mux enhanced audio once
         id: mux
         run: |
@@ -317,6 +317,29 @@ jobs:
           SHEET_LINE=$(tools/drive/drive.sh push "BFM/${LESSON_ID}/renders" "final_out/looksheet_12frames.png" | tail -n 1)
           echo "cut_link=$(awk '{print $NF}' <<< "$CUT_LINE")" >> "$GITHUB_OUTPUT"
           echo "sheet_link=$(awk '{print $NF}' <<< "$SHEET_LINE")" >> "$GITHUB_OUTPUT"
+      - name: Watch copies for Gemini (one-minute pieces, each under 9.5 MB)
+        id: watch
+        run: |
+          # Gemini's Drive connector downloads at most 10 MB, and a full 720p cut is 25-200 MB, so its blind viewer
+          # could not watch in motion (S00 r10, 2026-12-19). Cut the review into 60 s pieces at 720p (video capped at
+          # 1.1 Mb/s + 64 kb/s audio = at most about 8.7 MB a piece; a still board is about 1-2 MB) and push them beside the report.
+          STAGE="${{ needs.plan.outputs.stage_name }}"; OUT_NAME="${{ steps.mux.outputs.out_name }}"; STEM="${OUT_NAME%.mp4}"
+          mkdir -p final_out/watch
+          ffmpeg -y -loglevel error -i "final_out/${OUT_NAME}" -c:v libx264 -preset veryfast -crf 23 \
+            -maxrate 1100k -bufsize 2200k -g 60 -c:a aac -b:a 64k -ac 1 \
+            -f segment -segment_time 60 -reset_timestamps 1 "final_out/watch/${STEM}_watch_%02d.mp4"
+          for f in final_out/watch/*.mp4; do
+            sz=$(stat -c %s "$f")
+            if [ "$sz" -gt 9500000 ]; then
+              ffmpeg -y -loglevel error -i "$f" -c:v libx264 -preset veryfast -b:v 700k -maxrate 700k -bufsize 1400k \
+                -c:a aac -b:a 48k -ac 1 "${f%.mp4}_s.mp4" && mv "${f%.mp4}_s.mp4" "$f"
+            fi
+          done
+          ls -l final_out/watch
+          N=$(ls final_out/watch/*.mp4 | wc -l)
+          tools/drive/drive.sh push "_gemini/stage_reports/${STAGE}/watch/${STEM}" final_out/watch/*.mp4 > /dev/null
+          echo "pieces=${N}" >> "$GITHUB_OUTPUT"
+          echo "folder=_gemini/stage_reports/${STAGE}/watch/${STEM}" >> "$GITHUB_OUTPUT"
       - name: Write the report (PR comment and Drive copy for Gemini)
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -324,6 +347,8 @@ jobs:
           OUT_NAME: ${{ steps.mux.outputs.out_name }}
           CUT_LINK: ${{ steps.upload.outputs.cut_link }}
           SHEET_LINK: ${{ steps.upload.outputs.sheet_link }}
+          WATCH_DIR: ${{ steps.watch.outputs.folder }}
+          WATCH_N: ${{ steps.watch.outputs.pieces }}
         run: |
           python3 - << 'PY' > final_out/pr_comment.md
           import json, os
@@ -331,7 +356,8 @@ jobs:
           status = "PASS" if rep['passed'] else "FAIL"
           print(f"## Stage Render Report — `{rep['bundle']}` ({os.environ['MODE']}, {os.environ['OUT_NAME']}) — **{status}**\n")
           print(f"- **Cut (Drive):** {os.environ['CUT_LINK']}")
-          print(f"- **12-Frame Look Sheet:** {os.environ['SHEET_LINK']}\n")
+          print(f"- **12-Frame Look Sheet:** {os.environ['SHEET_LINK']}")
+          print(f"- **Watch copies for Gemini (720p, one minute each, under 9.5 MB):** Drive `CAIIB/{os.environ.get('WATCH_DIR','')}/`, {os.environ.get('WATCH_N','?')} pieces, `_watch_00.mp4` = 0:00-1:00, `_01` = 1:00-2:00, ...\n")
           print("| Check Group | Status | Failures |")
           print("| --- | --- | --- |")
           for k, v in rep['summary'].items():

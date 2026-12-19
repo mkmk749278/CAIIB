@@ -402,3 +402,6 @@ N082 · Next class, we follow the father's dollars across the sea into the Nostr
 
 N083 · Well done today. Rest a little, and keep that five-rung ladder in your head.
 > 1 S: the counter from above, lights dimming
+
+N083a · I'll see you here on OfficerOS for the Nostro story.
+> 1 S: the OfficerOS emblem and name settle in, end card
