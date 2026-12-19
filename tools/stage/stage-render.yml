@@ -355,9 +355,9 @@ jobs:
           rep = json.load(open('final_out/report.json'))
           status = "PASS" if rep['passed'] else "FAIL"
           print(f"## Stage Render Report — `{rep['bundle']}` ({os.environ['MODE']}, {os.environ['OUT_NAME']}) — **{status}**\n")
-          print(f"- **Cut (Drive):** {os.environ['CUT_LINK']}")
+          print(f"- **Cut (Drive, public share link: download it through this link, any size):** {os.environ['CUT_LINK']}")
           print(f"- **12-Frame Look Sheet:** {os.environ['SHEET_LINK']}")
-          print(f"- **Watch copies for Gemini (720p, one minute each, under 9.5 MB):** Drive `CAIIB/{os.environ.get('WATCH_DIR','')}/`, {os.environ.get('WATCH_N','?')} pieces, `_watch_00.mp4` = 0:00-1:00, `_01` = 1:00-2:00, ...\n")
+          print(f"- **Watch copies for Gemini (fallback only; 720p, one minute each, under 9.5 MB):** Drive `CAIIB/{os.environ.get('WATCH_DIR','')}/`, {os.environ.get('WATCH_N','?')} pieces, `_watch_00.mp4` = 0:00-1:00, `_01` = 1:00-2:00, ...\n")
           print("| Check Group | Status | Failures |")
           print("| --- | --- | --- |")
           for k, v in rep['summary'].items():
