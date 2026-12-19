@@ -1,0 +1,37 @@
+# Review: Gemini's solo S00 cut (2026-12-19)
+
+Cut: `S00_review_720p.mp4` (1280 × 720, 15 fps, 8:07.8). Bundle: HTML/JS stage, 5 chapters, Playwright + ffmpeg.
+Checked: 81 frames (one per 6 s), board freeze scan, font sizes in the code, captions against the audio, the audio
+against our takes, the render scripts.
+
+## What works (keep)
+- **Sync is right**: reveals start on the spoken word (e.g. "CAIIB coaching has become a big business" at 34.0 s,
+  wipe at 34.0 s). Captions match the voice (143 cues, longest 62 characters).
+- Calm low-glare slate page; colours keep their meaning (coral = wrong / cost, sage = our answer).
+- Strike-throughs land on the correcting word ("Volume = Value", "Outdated RBI limits", "10-hour marathon").
+- The roadmap's focus-and-dim (active module bright, the rest at low opacity) and the 28 + 20 + 15 + 10 = 73 build;
+  the counts match the course plan (A 28, B 20, C 15, D 10).
+- No overlapping text, clean chapter whisper and progress bar, a clean ending.
+
+## What fails (must fix)
+1. **Raw voice, not enhanced.** The audio matches `BFM/00/voice/part_1.mp3` (correlation 0.97), not the enhanced
+   `voice_enhanced/part_1.wav` (0.13). Noise floor −56 dBFS against −80 for the enhanced take: the hiss is in the cut.
+2. **The board stands still for 340 of 488 s**: 47 stretches of ≥ 4 s with no change outside the caption strip, 13 of
+   them 8–15 s (68, 103, 238, 249, 278, 320, 333, 348, 361, 372, 386, 398, 411 s). The roadmap chapter is the worst.
+3. **Text too small for a phone**: 41 of 129 sizes in the code are 11–18 px on the 1280 stage (16–27 px at 1080p);
+   roadmap bullets 11–13 px, tags 11–15 px, picture labels 12–13 px. Captions 20 px (30 at 1080p) are small too.
+4. **Mostly text on an empty page**: the story mode of its own skill hardly appears (a clock, small icons). The promise
+   slides sit top-left with about 70 % of the frame empty; that is unused space, not designed breathing room.
+5. **The roadmap shows up to ~40 words at once** in 11–13 px bullets: unreadable, and against "3–6 words per beat".
+6. **The bundle cannot render as shipped**: `package.json` (still named `a01_storyboard`) has no Playwright and no
+   lockfile, so the workflow's `npm ci` fails; the voice file is inside the bundle (media never goes in git); the review
+   cut is 15 fps, which hides judder and stroke timing.
+7. Small: the closing card says "Class 1"; the first class of Module A is A00, so "the first class of Module A" (as
+   spoken) is safer. The slate theme differs from the locked navy-and-gold theme: the owner decides.
+
+## Verdict
+A good base for sync and calm, not yet a cut to publish: wrong audio, a static and small-type board. The upgraded skill
+`tools/gemini/skills/caiib-class-visual-direction/SKILL.md` (v2) turns each failure into a gate Gemini must pass itself
+before handing over a cut: enhanced audio only, a change at least every 6 s, phone sizes (DM Sans ≥ 32 px, Caveat ≥ 54 px
+on the 720 stage), ≤ 12 words on screen, five fixed bands, a real story beat in every chapter, 30 fps, a renderable
+bundle with no media, and the machine checks with their commands.
