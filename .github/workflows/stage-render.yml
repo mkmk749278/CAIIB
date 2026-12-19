@@ -351,14 +351,21 @@ jobs:
           tools/drive/drive.sh push "_gemini/stage_reports/${STAGE}" "final_out/${STAGE}_${STEM}_report.md" \
             "final_out/${STAGE}_${STEM}_report.json" final_out/LATEST.md > /dev/null
       - name: Post PR report comment
-        if: needs.plan.outputs.pr_number != ''
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PR_NUM: ${{ needs.plan.outputs.pr_number }}
         run: |
+          # the PR may have been opened after the run started (the bridge cannot open PRs): look it up by branch
+          if [ -z "$PR_NUM" ]; then
+            PR_NUM=$(curl -sS -H "Authorization: Bearer ${GH_TOKEN}" -H "Accept: application/vnd.github+json" \
+              "https://api.github.com/repos/${{ github.repository }}/pulls?head=${{ github.repository_owner }}:${GITHUB_REF_NAME}&state=open" \
+              | python3 -c 'import json,sys; d=json.load(sys.stdin); print(d[0]["number"] if isinstance(d, list) and d else "")')
+          fi
+          [ -n "$PR_NUM" ] || { echo "no open PR for ${GITHUB_REF_NAME}: report is in Drive only"; exit 0; }
           # no gh in the Playwright container: post through the REST API
           python3 -c 'import json,sys; print(json.dumps({"body": open("final_out/pr_comment.md").read()}))' > final_out/pr_comment.json
           curl -sS -f -X POST -H "Authorization: Bearer ${GH_TOKEN}" -H "Accept: application/vnd.github+json" \
-            "https://api.github.com/repos/${{ github.repository }}/issues/${{ needs.plan.outputs.pr_number }}/comments" \
+            "https://api.github.com/repos/${{ github.repository }}/issues/${PR_NUM}/comments" \
             --data @final_out/pr_comment.json > /dev/null
       - name: Fail job if independent checks failed
         if: steps.checks.outputs.exit_code != '0'
