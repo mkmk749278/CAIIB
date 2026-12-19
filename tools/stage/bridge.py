@@ -21,7 +21,7 @@ types only, size caps). Checks, tools and workflows can never change through the
   python3 tools/stage/bridge.py            # run (needs GDRIVE_RCLONE_TOKEN, GH_TOKEN, GITHUB_REPOSITORY)
   python3 tools/stage/bridge.py --check Z  # only validate a local zip, print what would be committed
 """
-import json, os, re, shutil, stat, subprocess, sys, tempfile, urllib.request, zipfile
+import json, os, re, shutil, stat, subprocess, sys, tempfile, time, urllib.request, zipfile
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -226,27 +226,63 @@ def main():
         print('PROBLEMS:' if problems else 'OK', *problems, sep='\n  ')
         sys.exit(1 if problems else 0)
 
+    if len(sys.argv) >= 2 and sys.argv[1] == '--watch':
+        idle = float(sys.argv[2]) if len(sys.argv) > 2 else 150
+        cap = float(sys.argv[3]) if len(sys.argv) > 3 else 330
+        sys.exit(watch(idle, cap))
+    handled, errors = run_once()
+    sys.exit(1 if errors else 0)
+
+
+def run_once():
+    """Handle every drop in the outbox once. Returns (items handled, errors)."""
     listing = drive('rclone', 'lsf', '--files-only', '--max-depth', '1', f'gd:{OUTBOX}', check=False)
     names = sorted(n.strip() for n in listing.splitlines() if n.strip())
     if not names:
-        print('outbox empty')
-        return
+        print('outbox empty', flush=True)
+        return 0, 0
     sh('git', 'fetch', '-q', 'origin', 'main')
-    errors = 0
+    handled = errors = 0
     for name in names:
         m, r = ZIP_RE.fullmatch(name), READY_RE.fullmatch(name)
         with tempfile.TemporaryDirectory() as d:
             try:
                 if m:
                     handle_zip(name, m.group(1), m.group(2), Path(d))
+                    handled += 1
                 elif r:
                     handle_ready(name, r.group(1), r.group(2), Path(d))
+                    handled += 1
                 else:
-                    print(f'ignored (unknown name): {name}')
+                    print(f'ignored (unknown name): {name}', flush=True)
             except Exception as e:
                 errors += 1
-                print(f'ERROR {name}: {e}')
-    sys.exit(1 if errors else 0)
+                print(f'ERROR {name}: {e}', flush=True)
+    return handled, errors
+
+
+def watch(idle_min, cap_min, every=60):
+    """Poll the outbox every minute. GitHub's cron never fired in this repo, so each
+    stage-render (and each Gemini handoff) starts one watcher instead. Stops after
+    idle_min with nothing to do. At cap_min (the job limit) it hands over to a fresh
+    watcher, but only if it handled something in the last idle_min: so the chain lasts
+    only while Gemini is working, and ends on its own."""
+    start = last = time.time()
+    while True:
+        handled, errors = run_once()
+        if handled:
+            last = time.time()
+        now = time.time()
+        if now - last > idle_min * 60:
+            print(f'idle {idle_min:.0f} min: watcher stops', flush=True)
+            return 0
+        if now - start > cap_min * 60:
+            print('job limit near: starting a fresh watcher', flush=True)
+            sh('gh', 'api', '-X', 'POST',
+               f'repos/{os.environ.get("GITHUB_REPOSITORY", "mkmk749278/CAIIB")}/actions/workflows/stage-bridge.yml/dispatches',
+               '-f', 'ref=main', '-f', 'inputs[watch]=true')
+            return 0
+        time.sleep(every)
 
 
 if __name__ == '__main__':

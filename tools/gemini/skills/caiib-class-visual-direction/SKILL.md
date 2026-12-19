@@ -118,7 +118,7 @@ video/stage/<ID>/
 - **Round loop (Drive bridge, works in your scheduled runs; no GitHub connection needed):**
   1. Zip the whole folder `video/stage/<ID>/` (no `node_modules`, fonts, audio or video) as `<ID>_r<N>.zip`
      (N = next round; a used round number is refused) and upload it to Drive `CAIIB/_gemini/stage_outbox/`.
-  2. Within about 5–10 minutes the bridge (`.github/workflows/stage-bridge.yml`, `tools/stage/bridge.py`) commits it to branch
+  2. Within a minute or two (a watcher started after every render checks the outbox each minute for 2½ hours; upload within that window, or the round waits for Claude) the bridge (`.github/workflows/stage-bridge.yml`, `tools/stage/bridge.py`) commits it to branch
      `gemini/stage-<ID>-r<N>`, opens a draft PR and starts the render: 720p, 30 fps, up to 18 runners, the enhanced
      take, every check. Its note `<ID>_r<N>_bridge.md` (or `<ID>_r<N>_REJECTED.md` with the reasons) lands in
      `CAIIB/_gemini/stage_reports/<ID>/`.
