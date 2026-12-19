@@ -58,30 +58,56 @@ def part_ranges(voice_md):
     return out
 
 
+NUMW = set("zero oh one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen "
+           "seventeen eighteen nineteen twenty thirty forty fifty sixty seventy eighty ninety hundred thousand lakh "
+           "lakhs crore crores million billion point".split())
+NUMFOLD = {'x': 'times', 'per': 'per', 'percent': 'per'}
+
+
 def align(lines, W):
     """Times for every script word of these lines. lines = [(line_id, text)], W = [[word, start, end], ...].
     Returns per line [(word, start, end)] and the share of script tokens whisper matched."""
-    st, words = [], []  # script tokens -> (word index); words = (line_id, display word)
+    words = []  # (line_id, display word)
+    st = []  # script tokens: (token, [word indices]); a run of number words folds into one '#'
     for lid, text in lines:
         for w in text.replace('^', '').split():
             words.append((lid, w))
             for t in toks(w):
-                st.append((t, len(words) - 1))
-    wt = []  # whisper tokens with times (a word of several tokens shares its span)
+                t = NUMFOLD.get(t, t)
+                if t.isdigit() or t in NUMW:
+                    if st and st[-1][0] == '#':
+                        if st[-1][1][-1] != len(words) - 1:
+                            st[-1][1].append(len(words) - 1)
+                        continue
+                    t = '#'
+                st.append((t, [len(words) - 1]))
+    wt = []  # whisper tokens with times (a word of several tokens shares its span); number runs fold the same way
     for w, s, e in W:
         tt = toks(w)
         for i, t in enumerate(tt):
-            wt.append((t, s + (e - s) * i / len(tt), s + (e - s) * (i + 1) / len(tt)))
+            a, b = s + (e - s) * i / len(tt), s + (e - s) * (i + 1) / len(tt)
+            t = NUMFOLD.get(t, t)
+            if t.isdigit() or t in NUMW:
+                if wt and wt[-1][0] == '#':
+                    wt[-1] = ('#', wt[-1][1], b)
+                    continue
+                t = '#'
+            wt.append((t, a, b))
     sm = difflib.SequenceMatcher(None, [t for t, _ in st], [t for t, _, _ in wt], autojunk=False)
     span = {}
     matched = 0
     for a, b, n in sm.get_matching_blocks():
         for k in range(n):
-            wi = st[a + k][1]
+            wis = st[a + k][1]
             s, e = wt[b + k][1], wt[b + k][2]
-            lo, hi = span.get(wi, (s, e))
-            span[wi] = (min(lo, s), max(hi, e))
-            matched += 1
+            L = [max(1, len(words[i][1])) for i in wis]
+            acc, tot = s, sum(L)
+            for wi, l in zip(wis, L):
+                d = (e - s) * l / tot
+                lo, hi = span.get(wi, (acc, acc + d))
+                span[wi] = (min(lo, acc), max(hi, acc + d))
+                acc += d
+            matched += len(wis)
     # words whisper missed (numbers it wrote as digits, a word it merged): spread them between their neighbours
     out = [None] * len(words)
     for i in range(len(words)):
@@ -108,7 +134,7 @@ def align(lines, W):
     per = {}
     for (lid, w), (s, e) in zip(words, out):
         per.setdefault(lid, []).append((w, s, e))
-    return per, matched / max(1, len(st))
+    return per, len(span) / max(1, len(words))
 
 
 def build(lid, parts_dir, words_dir, out_dir):
