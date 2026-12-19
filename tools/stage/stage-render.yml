@@ -249,7 +249,7 @@ jobs:
         id: mux
         run: |
           mkdir -p final_out
-          ls out_segs/seg_*.mp4 | sort | sed "s/.*/file '&'/" > out_segs/concat.txt
+          (cd out_segs && ls seg_*.mp4 | sort | sed "s/.*/file '&'/" > concat.txt)  # paths are relative to the list file
           ffmpeg -y -loglevel error -f concat -safe 0 -i out_segs/concat.txt -c copy final_out/video_only.mp4
 
           LESSON_ID="${{ needs.plan.outputs.lesson_id }}"
