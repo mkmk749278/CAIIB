@@ -1,0 +1,133 @@
+#!/usr/bin/env python3
+"""Cut-level checks: still board (band 3 freeze >= 6s), enhanced audio correlation (3 windows), noise floor < -70 dBFS, length +-0.1s, fps."""
+import json, re, subprocess, sys
+import numpy as np
+
+
+def fmt_ts(sec: float) -> str:
+    m = int(sec // 60)
+    s = sec - m * 60
+    return f"{m}:{s:04.1f}"
+
+
+def probe(path: str):
+    raw = subprocess.check_output([
+        'ffprobe', '-v', 'quiet', '-print_format', 'json',
+        '-show_format', '-show_streams', path
+    ])
+    return json.loads(raw)
+
+
+def load_pcm(path: str, start: float = None, dur: float = None):
+    cmd = ['ffmpeg', '-v', 'quiet']
+    if start is not None:
+        cmd += ['-ss', f'{start:.3f}']
+    cmd += ['-i', path]
+    if dur is not None:
+        cmd += ['-t', f'{dur:.3f}']
+    cmd += ['-ac', '1', '-ar', '16000', '-f', 'f32le', '-']
+    raw = subprocess.check_output(cmd)
+    return np.frombuffer(raw, dtype=np.float32)
+
+
+def run_cut_checks(cut_path: str, audio_path: str, expected_fps: float = 30.0):
+    failures = []
+    pc = probe(cut_path)
+    pm = probe(audio_path)
+
+    dc = float(pc['format']['duration'])
+    dm = float(pm['format']['duration'])
+    vstream = next(s for s in pc['streams'] if s['codec_type'] == 'video')
+    w = int(vstream['width'])
+    h = int(vstream['height'])
+    num, den = map(int, vstream['r_frame_rate'].split('/'))
+    fps = num / den
+
+    # 1. Duration & FPS
+    if abs(dc - dm) > 0.1:
+        failures.append({
+            'check': 'duration',
+            'time': 0.0,
+            'ts': '0:00.0',
+            'detail': f"Cut duration {dc:.2f}s differs from master {dm:.2f}s by {abs(dc-dm):.3f}s (> 0.1s)",
+        })
+    if abs(fps - expected_fps) > 0.05:
+        failures.append({
+            'check': 'fps',
+            'time': 0.0,
+            'ts': '0:00.0',
+            'detail': f"Cut fps is {fps:.2f}, expected {expected_fps:.2f}",
+        })
+
+    # 2. Still board check (Band 3: y 120..530 on 720 stage, scaled proportionally)
+    sy = h / 720.0
+    crop_h = int(round(410 * sy))
+    crop_y = int(round(120 * sy))
+    p = subprocess.run([
+        'ffmpeg', '-hide_banner', '-i', cut_path,
+        '-vf', f'crop={w}:{crop_h}:0:{crop_y},freezedetect=n=0.001:d=6',
+        '-f', 'null', '-'
+    ], capture_output=True, text=True)
+    freeze_starts = re.findall(r'freeze_start:\s*([0-9.]+)', p.stderr)
+    freeze_durs = re.findall(r'freeze_duration:\s*([0-9.]+)', p.stderr)
+    for idx, fs in enumerate(freeze_starts):
+        ft = float(fs)
+        fd = float(freeze_durs[idx]) if idx < len(freeze_durs) else 6.0
+        failures.append({
+            'check': 'still_board',
+            'time': round(ft, 2),
+            'ts': fmt_ts(ft),
+            'detail': f"Band 3 frozen for {fd:.2f}s starting at {fmt_ts(ft)} (>= 6.0s)",
+        })
+
+    # 3. Audio correlation over THREE 10s windows (early 15%, mid 50%, late 85%)
+    corrs = []
+    for frac in (0.15, 0.50, 0.85):
+        ws = max(0.0, min(dm - 10.5, dm * frac))
+        ac = load_pcm(cut_path, ws, 10.0)
+        am = load_pcm(audio_path, ws, 10.0)
+        n = min(len(ac), len(am))
+        c = float(np.corrcoef(ac[:n], am[:n])[0, 1]) if n > 100 else 0.0
+        corrs.append({'window_start': round(ws, 1), 'corr': round(c, 4)})
+        if c <= 0.9:
+            failures.append({
+                'check': 'audio_match',
+                'time': round(ws, 2),
+                'ts': fmt_ts(ws),
+                'detail': f"Audio correlation {c:.4f} <= 0.90 in 10s window at {fmt_ts(ws)} (raw or mismatched take?)",
+            })
+
+    # 4. Full-file silence noise floor (< -70 dBFS at 5th percentile of 100ms RMS frames)
+    full = load_pcm(cut_path)
+    win = 1600
+    frames = full[:(len(full) // win) * win].reshape(-1, win)
+    rms = np.sqrt(np.mean(frames ** 2, axis=1) + 1e-12)
+    nf_db = float(20.0 * np.log10(np.percentile(rms, 5)))
+    if nf_db >= -70.0:
+        failures.append({
+            'check': 'audio_noise_floor',
+            'time': 0.0,
+            'ts': '0:00.0',
+            'detail': f"Silence noise floor is {nf_db:.1f} dBFS (>= -70 dBFS; hiss or unenhanced take)",
+        })
+
+    return {
+        'passed': len(failures) == 0,
+        'metrics': {
+            'duration_cut': round(dc, 3),
+            'duration_master': round(dm, 3),
+            'fps': round(fps, 2),
+            'resolution': f'{w}x{h}',
+            'audio_correlations': corrs,
+            'noise_floor_dbfs': round(nf_db, 1),
+            'freezes_ge_6s': len(freeze_starts),
+        },
+        'failures': failures,
+    }
+
+
+if __name__ == '__main__':
+    fps = float(sys.argv[3]) if len(sys.argv) > 3 else 30.0
+    res = run_cut_checks(sys.argv[1], sys.argv[2], fps)
+    print(json.dumps(res, indent=2))
+    sys.exit(0 if res['passed'] else 1)

@@ -112,27 +112,25 @@ A phone held sideways shows the frame about 69 mm tall: small type is unreadable
 - Chapter boundaries sit in a silence between sentences (≥ 0.3 s), never mid-word.
 - `data/<id>_beats.json`: one row per reveal `{t, line_id, word, what}`. The checks read it.
 
-## Render
-- **Review cut: 1280 × 720 at 30 fps** (never 15 fps: motion judders and stroke timing cannot be judged), x264 crf 22,
-  the enhanced master as the audio, AAC 192 kbps.
-- **Master after the owner's OK: `deviceScaleFactor` 1.5 → 1920 × 1080 at 30 fps**, crf 18. Never 4K.
-- Chapters render in parallel (one process or runner each), are joined with `ffmpeg -f concat -c copy`, and the full
-  enhanced master is laid under the joined picture once (`-map 0:v -map 1:a -shortest -movflags +faststart`).
-- On GitHub Actions: at most 18 runners, render only; the result goes to Drive `CAIIB/BFM/<ID>/renders/` as
-  `r<N>_720p.mp4` (review) or `master_1080p.mp4`. Nothing rendered is committed.
+## Render (branch → push → CI → blind viewer → owner `/master`)
+- **Lesson bundle location:** `video/stage/<ID>/` with `stage.json` (`id`, `audio` Drive path to the ENHANCED take, `duration`, `entry`, optional `script`). **Never commit audio, video, or copies of `checks/` inside a lesson bundle.**
+- **Automated 720p review cut (on push):** Push changes under `video/stage/<ID>/**` to a branch named `gemini/stage-*` with an open PR. `.github/workflows/stage-render.yml` runs automatically: splits the render across up to 18 parallel runners using `video/stage/_shared/render_segment.js` (1280 × 720, 30 fps, `scale 1`, x264 crf 22, JPEG q=95), joins with `ffmpeg -f concat -c copy`, lays the enhanced master audio from Drive once (`-map 0:v -map 1:a -c:a aac -b:a 192k -shortest -movflags +faststart`), uploads `CAIIB/BFM/<ID>/renders/r<N>_720p.mp4` + 12-frame look sheet, and posts the check report as a PR comment.
+- **Fix loop:** Read the PR report comment, fix every CI failure, push again until CI is green, then run a fresh **blind viewer** audit (`tools/gemini/prompts/viewer_blind.md`) on the cut. Fix every blind-viewer point until all three scores are **8+/10** with zero open faults.
+- **Master 1080p 60 fps (owner-gated):** Only after CI is clean and the blind viewer passes 8+ does the owner watch the cut and comment `/master <ID>` on the PR. That triggers `stage-render.yml` (`scale 1.5`, 1920 × 1080, 60 fps, crf 18) and uploads `CAIIB/BFM/<ID>/renders/master_1080p60.mp4`. Never 4K.
 
-## Machine checks (run them yourself; all must pass before you watch)
-| Check | How | Pass |
+## Machine checks (project-owned in `tools/stage/checks/run_checks.py`)
+All checks are owned centrally by the project (never duplicated inside lesson bundles) and run automatically in CI and locally via:
+`python3 tools/stage/checks/run_checks.py --bundle video/stage/<ID> --cut cut.mp4 --audio master.wav --script <script.md> --out report.json`
+
+| Check | What it verifies | Pass |
 | --- | --- | --- |
-| Still board | `ffmpeg -i cut.mp4 -vf "crop=1280:410:0:120,freezedetect=n=0.001:d=6" -f null -` | no freeze of 6 s or more |
-| Sync | every row of `beats.json` against the word timings | every reveal within 0.25 s |
-| Sizes | render a frame every 2 s with a script that lists each text node's computed `font-size` and font | no DM Sans < 32 px, no Caveat < 54 px |
-| Words on screen | the same pass counts visible words outside the caption | ≤ 12 |
-| Bands | the same pass reads each element's bounding box | nothing crosses its band; nothing outside x 80–1200 |
-| Overlap | bounding boxes of visible text nodes | no two texts overlap |
-| Answers before pauses | each hold's answer text must not be visible before the hold ends | none |
-| Audio | the cut's audio matches the enhanced master (correlation > 0.9 on a 10 s window) and its noise floor is below −70 dBFS | yes |
-| Length | cut length = master length ± 0.1 s; 30 fps | yes |
+| Screen-measured sync | Renders Band 3 pixels before/after every beat word start and every spoken sentence | Pixel change within 0.25 s of beat word; zero static sentences |
+| Captions vs script | Normalised words & numbers against spoken script; detects `or` turned into a range (`–`) | Zero mismatches; ≤ 62 chars; ≤ 2 lines |
+| Empty boxes & empty board | Visible bordered shapes > 120 × 60 px (and tall cards) with no body text for > 1 s; Band 3 empty ≥ 2 s while speaking | Zero empty boxes or blank boards |
+| Calculator display = keys | `[data-calc-display]` matches lit `[data-calc-key]` digits (plus automatic calculator SVG check) | Exact match or blank display |
+| Sizes, words, bands, overlap, end-screen, holds | DM Sans ≥ 32 px, Caveat ≥ 54 px, ≤ 12 words outside caption, safe x 80–1200, zero overlaps, last 20 s upper-center safe, no answer before hold end | Zero violations |
+| Still board | `ffmpeg` `freezedetect=n=0.001:d=6` on Band 3 | Zero freezes ≥ 6 s |
+| Audio & timing | Correlation > 0.9 vs enhanced master across 3 windows (15%, 50%, 85%), full-file silence floor < −70 dBFS, duration ± 0.1 s, exact requested fps | All pass |
 
 ## Watch it as the viewer (after the checks pass)
 Watch the whole 720p cut in motion, at normal speed, with sound, as a bank officer at 9 PM on a phone. Write a short
