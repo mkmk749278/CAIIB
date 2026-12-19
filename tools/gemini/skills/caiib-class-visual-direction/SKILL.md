@@ -147,7 +147,7 @@ video/stage/<ID>/
 - In a live chat you may still push the branch yourself with your GitHub connection; the render starts the same way.
   Never change `tools/`, `.github/` or the checks through a lesson round: the bridge refuses any file outside
   `video/stage/<ID>/`. Wrong check? Say so in your reply; Claude fixes the check.
-- **Master 1080p 60 fps (owner-gated):** the owner comments `/master <ID>` on the PR (`master_1080p60.mp4`, scale 1.5, never 4K).
+- **Master 1080p 60 fps:** Claude starts it after its final gate (`master_1080p60.mp4`, scale 1.5, never 4K). The master marks the lesson DONE and starts the next lesson in `video/stage/ORDER.txt`: its brief arrives in `CAIIB/_gemini/handoff/STAGE_<next>/to_gemini.md` with a `[GEMINI-HANDOFF]` email. Start it at once.
 
 ## Machine checks (project-owned in `tools/stage/checks/run_checks.py`)
 All checks are owned centrally by the project (never duplicated inside lesson bundles) and run automatically in CI and locally via:
