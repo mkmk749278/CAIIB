@@ -70,7 +70,12 @@ window.S00.renderers[4] = function(t, stage) {
     // 347.40–372.05s MODULE B STORY: Basel Risk Shield & Capital Stack SVG (20 classes)
     const pMod = tw(t, 347.53, 0.65);
     const sc = camScale(t, 347.40, 372.05, 1.03);
-    const fillH = 190 * clamp((t - 350.0) / 18.0, 0.15, 1);
+    const pBar1 = clamp((t - 348.5) / 8.0, 0.12, 1);
+    const pBar2 = clamp((t - 355.5) / 8.0, 0.0, 1);
+    const pBar3 = clamp((t - 362.5) / 8.5, 0.0, 1);
+    const w1 = 44 + 126 * pBar1;
+    const w2 = 44 + 152 * pBar2;
+    const w3 = 44 + 180 * pBar3;
 
     let topic = 'BASEL I–III';
     if (t >= 370.6) topic = 'LCR · NSFR';
@@ -90,10 +95,14 @@ window.S00.renderers[4] = function(t, stage) {
           <path d="M260 24 L430 82 L410 236 C396 300 326 334 260 348 C194 334 124 300 110 236 L90 82 Z"
             fill="#1C252E" stroke="#E67A68" stroke-width="5"
             pathLength="1" stroke-dasharray="1" stroke-dashoffset="${draw(pMod)}"/>
-          <!-- Rising Capital Adequacy Stack inside shield -->
-          <rect x="190" y="${(290 - fillH).toFixed(1)}" width="140" height="${fillH.toFixed(1)}" rx="12"
-            fill="rgba(232,176,92,0.22)" stroke="#E8B05C" stroke-width="3.5"/>
-          <text x="260" y="198" text-anchor="middle" font-family="DMSans" font-size="44" font-weight="800" fill="#F5F0E6">CAPITAL</text>
+          <!-- Rising 3-Tier Capital Adequacy Stack inside shield -->
+          <text x="260" y="128" text-anchor="middle" font-family="DMSans" font-size="44" font-weight="800" fill="#F5F0E6">CAPITAL</text>
+          <rect x="${(260 - w1 / 2).toFixed(1)}" y="248" width="${w1.toFixed(1)}" height="34" rx="10"
+            fill="rgba(98,199,155,0.78)" stroke="#62C79B" stroke-width="2.5"/>
+          ${pBar2 > 0.02 ? `<rect x="${(260 - w2 / 2).toFixed(1)}" y="204" width="${w2.toFixed(1)}" height="34" rx="10"
+            fill="rgba(232,176,92,0.78)" stroke="#E8B05C" stroke-width="2.5" opacity="${Math.min(1, pBar2 * 3).toFixed(3)}"/>` : ''}
+          ${pBar3 > 0.02 ? `<rect x="${(260 - w3 / 2).toFixed(1)}" y="160" width="${w3.toFixed(1)}" height="34" rx="10"
+            fill="rgba(230,122,104,0.78)" stroke="#E67A68" stroke-width="2.5" opacity="${Math.min(1, pBar3 * 3).toFixed(3)}"/>` : ''}
         </svg>
 
         <div style="flex:1;display:flex;flex-direction:column;align-items:center;gap:22px;">
