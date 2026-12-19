@@ -35,3 +35,24 @@ A good base for sync and calm, not yet a cut to publish: wrong audio, a static a
 before handing over a cut: enhanced audio only, a change at least every 6 s, phone sizes (DM Sans ≥ 32 px, Caveat ≥ 54 px
 on the 720 stage), ≤ 12 words on screen, five fixed bands, a real story beat in every chapter, 30 fps, a renderable
 bundle with no media, and the machine checks with their commands.
+
+## r2 (2026-12-19, after skill v2)
+Checked: audio, frame rate, length, board freeze scan, 81 frames + spot frames, captions against S00 v3.
+
+**Every v1 failure is fixed.** Audio = the enhanced take (correlation 1.00; noise floor −80 dBFS). 30 fps, 487.6 s.
+No still board of 6 s or more (two of 4–6 s, 9.5 s in all, against 47 stretches / 340 s in r1). Text is phone-sized,
+pictures fill the stage in every chapter (desk at 9 PM, officers → coaching, teaser → lock → price, the video grid going
+half coral, the funnel of recalled questions, ship / shield / screen / balance for the four modules, notebook + pause
++ calculator), and the ending reads "See you in the first class of Module A".
+
+Left to fix (small; one round):
+1. **Caption at 3:03 changes the meaning**: it says "₹10,000–₹15,000"; the voice says "no fee of ten or fifteen
+   thousand rupees". Show "₹10,000 or ₹15,000".
+2. **Empty boxes waiting for their words**: the "5-MARK CASE" frame (1:57), the "RBI" card (3:57) and the "73" box
+   (4:57) sit empty; "Fair question" (2:27) is an empty board. A box appears with its words or not at all.
+3. **The calculator display is a fixed "85.40"** while random keys light up; it should show the digits being typed, or
+   no number.
+4. Tags that are not spoken ("BIG BUSINESS", "HALF CHATTER", "EXTRA FATIGUE", "ZERO SKIPPED") are fine as short echoes,
+   but keep them to words close to the voice.
+
+Verdict: ready for the owner to watch after these four; the 1080p master then follows (scale 1.5).
