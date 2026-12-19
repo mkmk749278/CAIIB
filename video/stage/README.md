@@ -13,13 +13,16 @@ video/stage/<ID>/
   shared.css  shared.js   # layout bands, helpers
   chapters/ch1.js ...     # chapter render modules
   data/<id>_words.json    # word timings from the ENHANCED voice take
-  data/<id>_beats.json    # [{t, line_id, word, what, hold_end?}, ...]
+  data/<id>_beats.json    # [{t, band, line_id, word, what, hold_end?}, ...]
   data/<id>_captions.js   # window.<ID>_CAPTIONS = [{id, s, e, t}, ...]
-  fonts/Caveat.ttf        # SIL OFL (auto-fetched in CI if omitted)
-  fonts/DMSans.ttf        # SIL OFL (auto-fetched in CI if omitted)
+  fonts/Caveat.ttf        # SIL OFL (fetched via _shared/ensure_fonts.sh)
+  fonts/DMSans.ttf        # SIL OFL (fetched via _shared/ensure_fonts.sh)
 ```
 
 Do **not** copy `checks/` or render scripts into a lesson folder; both are owned centrally in `tools/stage/checks/` and `video/stage/_shared/render_segment.js`.
+
+- In `data/<id>_beats.json`, set `"band": 2 | 3 | 4` on every row (defaults to `3` if omitted) so `screen_sync_beat` checks pixel movement in the exact band that beat updates.
+- Put `data-card` on any card box meant to hold a body below its heading so `empty_box` verifies it never sits with a heading and an empty body for > 1 s.
 
 ## 2. `stage.json` Schema
 
@@ -45,16 +48,12 @@ Do **not** copy `checks/` or render scripts into a lesson folder; both are owned
 - `window.renderAt(t)` must be deterministic and side-effect free: no `Date.now()`, no unseeded `Math.random()`, no CSS transitions or keyframe animations.
 - Five fixed bands: Header (`0–54`), Note lane (`54–120`), Main stage (`120–530`), Dock (`530–620`), Captions (`620–720`); safe x `80–1200`; last 20 s upper-center end-screen safe (`y 120–350, x 320–960`).
 
-## 4. Calculator Markup (Required for Checks)
+## 4. Calculator & Card Markup (Required for Checks)
 
-Whenever a lesson shows a 12-digit calculator, mark the display and keys so `tools/stage/checks/run_checks.py` can verify the display matches the keys pressed:
+- **Calculator**: Put `data-calc-display` on the display text element (showing exact digits typed so far, or empty) and `data-calc-key="<digit_or_op>"` with `data-pressed="true"` (or `data-lit="true"`) on pressed keys. Calculator keys, displays, and `[data-icon]` elements are excluded from the `word_count` check.
+- **Cards**: Put `data-card` on cards meant to hold body content below a heading.
 
-- Put `data-calc-display` on the display text element (showing the exact digits typed so far, or empty).
-- Put `data-calc-key="<digit_or_op>"` on each keypad key and set `data-pressed="true"` (or `data-lit="true"`) on keys pressed up to time `t`.
+## 5. Loop After Merge
 
-## 5. Workflow Loop
-
-1. Push changes under `video/stage/<ID>/**` to a branch named `gemini/stage-*` with an open PR.
-2. GitHub Actions (`stage-render.yml`) runs code checks, renders 720p 30 fps across up to 18 parallel segments, lays the enhanced audio from Drive, runs full cut checks, uploads `CAIIB/BFM/<id>/renders/r<N>_720p.mp4` + 12-frame look sheet, and posts the report comment on the PR.
-3. Fix every CI failure and every point from a blind viewer pass (`tools/gemini/prompts/viewer_blind.md`).
-4. Once CI is clean and the blind viewer scores 8+ with zero open points, the owner reviews the cut and comments `/master <ID>` on the PR to trigger the 1920 × 1080 60 fps master (`master_1080p60.mp4`).
+- Each round, push the lesson to a branch `gemini/stage-<ID>-r<N>` and open a PR. The workflow renders the 720p cut, runs the checks and comments the report on that PR; read it with your GitHub connection (and the cut and look sheet in Drive `CAIIB/BFM/<ID>/renders/`). Fix and push again until the report is clean, then run the blind viewer (fresh chat, cut only, using `tools/gemini/prompts/viewer_blind.md`). When both are clean, comment on the PR: `READY FOR OWNER: <Drive link>`.
+- The owner watches; the owner comments `/master <ID>` for the 1080p 60 fps master. Claude only reviews facts on screen and merges.

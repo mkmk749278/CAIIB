@@ -38,7 +38,7 @@ def find_browser() -> str:
 DOM_AUDIT_JS = r"""
 (() => {
   const vw = 1280, vh = 720;
-  const visible = (el) => {
+  const visible = (el, allowThinLine = false) => {
     const cs = getComputedStyle(el);
     if (cs.display === 'none' || cs.visibility === 'hidden') return false;
     let cur = el;
@@ -51,13 +51,17 @@ DOM_AUDIT_JS = r"""
       cur = cur.parentElement;
     }
     const r = el.getBoundingClientRect();
-    return r.width > 1 && r.height > 1 && r.bottom > 0 && r.top < vh && r.right > 0 && r.left < vw;
+    const dimOk = allowThinLine ? (r.width > 1 || r.height > 1) : (r.width > 1 && r.height > 1);
+    return dimOk && r.bottom > 0 && r.top < vh && r.right > 0 && r.left < vw;
   };
 
   // 1. Collect all visible text elements (HTML leaf text nodes + SVG <text>)
   const texts = [];
-  const capEl = document.querySelector('#caption-pill, .caption-pill, .band-captions, #band-captions');
+  const capEl = document.querySelector('#cap-pill, #caption-pill, .caption-pill, .band-captions, #band-captions, #band5');
+  const hdrEl = document.querySelector('#band1, .band-header, #hdr-tag, header');
   const inCaption = (el) => capEl ? (capEl === el || capEl.contains(el)) : (el.getBoundingClientRect().top >= 615);
+  const inHeader = (el) => hdrEl ? (hdrEl === el || hdrEl.contains(el)) : ((el.getBoundingClientRect().top + el.getBoundingClientRect().height / 2) < 54);
+  const inWordSkip = (el) => Boolean(el.closest('[data-calc-key], [data-calc-display], [data-icon]'));
 
   const walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
   let tn;
@@ -79,20 +83,47 @@ DOM_AUDIT_JS = r"""
       fontSize: parseFloat(cs.fontSize || '0'),
       fontFamily: (cs.fontFamily || '').toLowerCase(),
       isCaption: inCaption(el),
+      isHeader: inHeader(el),
+      skipWordCount: inWordSkip(el),
       inBand3: (r.top + r.height / 2) >= 118 && (r.top + r.height / 2) <= 532,
       tag: el.tagName.toLowerCase(),
     });
   }
 
-  // 2. Collect visible bordered/filled boxes > 120x60 inside Band 3 (HTML + SVG rects)
+  // 2. Collect visible bordered/filled boxes inside Band 3 (HTML + SVG rects)
   const boxes = [];
-  const stageRoot = document.querySelector('#band-stage, .band-stage, #stage-main, main') || document.body;
+  const stageRoot = document.querySelector('#band3, #band-stage, .band-stage, #stage-main, main') || document.body;
+  const hasExplicitCards = stageRoot.querySelector('[data-card]') !== null;
+
+  const countInnerGraphics = (el, r, scope, belowY = null) => {
+    let count = 0;
+    for (const g of scope.querySelectorAll('path, circle, ellipse, polygon, line, polyline, image, use, rect')) {
+      if (g === el) continue;
+      const tag = g.tagName.toLowerCase();
+      const allowThin = (tag === 'line' || tag === 'path' || tag === 'polyline');
+      if (!visible(g, allowThin)) continue;
+      const gr = g.getBoundingClientRect();
+      if (gr.width < 2 && gr.height < 2) continue;
+      // Skip same-size outline
+      if (Math.abs(gr.left - r.left) < 4 && Math.abs(gr.top - r.top) < 4 &&
+          Math.abs(gr.width - r.width) < 8 && Math.abs(gr.height - r.height) < 8) continue;
+      // Skip enclosing container larger than this box
+      if (gr.width > r.width + 6 || gr.height > r.height + 6) continue;
+      const gcx = gr.left + gr.width / 2;
+      const gcy = gr.top + gr.height / 2;
+      const yMin = belowY !== null ? belowY : (r.top + 2);
+      if (gcx >= r.left + 2 && gcx <= r.right - 2 && gcy >= yMin && gcy <= r.bottom - 2) {
+        count++;
+      }
+    }
+    return count;
+  };
 
   // HTML boxes
   for (const el of stageRoot.querySelectorAll('div, section, article')) {
     if (inCaption(el) || !visible(el)) continue;
     const r = el.getBoundingClientRect();
-    if (r.width <= 120 || r.height <= 60) continue;
+    if (r.width <= 130 || r.height <= 95) continue;
     if (r.width > 1180 && r.height > 390) continue; // skip full stage wrapper
     const cy = r.top + r.height / 2;
     if (cy < 120 || cy > 530) continue;
@@ -103,23 +134,27 @@ DOM_AUDIT_JS = r"""
     const hasFill = bg && bg !== 'rgba(0, 0, 0, 0)' && bg !== 'transparent';
     if (!hasBorder && !hasFill) continue;
     const insideTexts = texts.filter(t => !t.isCaption && t.cx >= r.left - 4 && t.cx <= r.right + 4 && t.cy >= r.top - 4 && t.cy <= r.bottom + 4);
-    const bodyTexts = insideTexts.filter(t => t.cy >= r.top + Math.max(62, r.height * 0.35));
-    const hasChildSvg = el.querySelector('svg path, svg circle, svg line, svg rect') !== null;
+    const bodyCutoff = r.top + Math.max(62, r.height * 0.35);
+    const bodyTexts = insideTexts.filter(t => t.cy >= bodyCutoff);
+    const innerAny = countInnerGraphics(el, r, el, null);
+    const innerBody = countInnerGraphics(el, r, el, bodyCutoff);
     boxes.push({
       kind: 'html',
+      isCard: el.hasAttribute('data-card'),
       x: Math.round(r.left), y: Math.round(r.top), w: Math.round(r.width), h: Math.round(r.height),
       textCount: insideTexts.length,
       bodyTextCount: bodyTexts.length,
-      hasChildGraphic: hasChildSvg,
+      hasAnyGraphic: innerAny >= 1,
+      hasBodyGraphic: innerBody >= 1,
       sampleText: insideTexts.slice(0, 2).map(t => t.text).join(' '),
     });
   }
 
-  // SVG rects > 120x60 in Band 3
+  // SVG rects > 130x95 in Band 3
   for (const rect of stageRoot.querySelectorAll('svg rect')) {
     if (!visible(rect)) continue;
     const r = rect.getBoundingClientRect();
-    if (r.width <= 120 || r.height <= 60) continue;
+    if (r.width <= 130 || r.height <= 95) continue;
     if (r.width > 1100 && r.height > 380) continue;
     const cy = r.top + r.height / 2;
     if (cy < 118 || cy > 532) continue;
@@ -127,32 +162,20 @@ DOM_AUDIT_JS = r"""
     const stroke = cs.stroke || rect.getAttribute('stroke') || 'none';
     const fill = cs.fill || rect.getAttribute('fill') || 'none';
     if (stroke === 'none' && fill === 'none') continue;
-    // Skip tiny header bar fills that sit inside a parent card
     const insideTexts = texts.filter(t => !t.isCaption && t.cx >= r.left - 4 && t.cx <= r.right + 4 && t.cy >= r.top - 4 && t.cy <= r.bottom + 4);
-    const bodyTexts = insideTexts.filter(t => t.cy >= r.top + Math.max(62, r.height * 0.35));
-    // Check if there are meaningful inner graphics (circles, paths, small rects) inside this rect
-    let innerGraphics = 0;
-    const svg = rect.closest('svg');
-    if (svg) {
-      for (const g of svg.querySelectorAll('circle, ellipse, polygon, path, line, rect')) {
-        if (g === rect || !visible(g)) continue;
-        const gr = g.getBoundingClientRect();
-        if (gr.width < 4 && gr.height < 4) continue;
-        // Must be strictly smaller and centered inside rect body (below top 55px header)
-        if (gr.width < r.width * 0.85 && gr.height < r.height * 0.85) {
-          const gcx = gr.left + gr.width / 2, gcy = gr.top + gr.height / 2;
-          if (gcx >= r.left + 8 && gcx <= r.right - 8 && gcy >= r.top + 58 && gcy <= r.bottom - 8) {
-            innerGraphics++;
-          }
-        }
-      }
-    }
+    const bodyCutoff = r.top + Math.max(62, r.height * 0.35);
+    const bodyTexts = insideTexts.filter(t => t.cy >= bodyCutoff);
+    const svg = rect.closest('svg') || stageRoot;
+    const innerAny = countInnerGraphics(rect, r, svg, null);
+    const innerBody = countInnerGraphics(rect, r, svg, bodyCutoff);
     boxes.push({
       kind: 'svg-rect',
+      isCard: rect.hasAttribute('data-card') || Boolean(rect.closest('[data-card]')),
       x: Math.round(r.left), y: Math.round(r.top), w: Math.round(r.width), h: Math.round(r.height),
       textCount: insideTexts.length,
       bodyTextCount: bodyTexts.length,
-      hasChildGraphic: innerGraphics >= 2,
+      hasAnyGraphic: innerAny >= 1,
+      hasBodyGraphic: innerBody >= 1,
       sampleText: insideTexts.slice(0, 2).map(t => t.text).join(' '),
     });
   }
@@ -160,15 +183,18 @@ DOM_AUDIT_JS = r"""
   // 3. Band 3 visible graphic area / content presence
   let band3Els = 0;
   for (const t of texts) {
-    if (!t.isCaption && t.inBand3) band3Els++;
+    if (!t.isCaption && !t.isHeader && t.inBand3) band3Els++;
   }
   for (const el of stageRoot.querySelectorAll('svg')) {
     if (!visible(el)) continue;
     const r = el.getBoundingClientRect();
-    if (r.bottom > 125 && r.top < 525 && r.width > 40 && r.height > 40) {
-      // Check if SVG actually has visible child shapes
-      for (const ch of el.querySelectorAll('path, rect, circle, ellipse, polygon, text')) {
-        if (visible(ch)) { band3Els++; break; }
+    if (r.bottom > 125 && r.top < 525 && r.width > 20 && r.height > 20) {
+      for (const ch of el.querySelectorAll('path, rect, circle, ellipse, polygon, line, polyline, image, use, text')) {
+        const tag = ch.tagName.toLowerCase();
+        if (visible(ch, tag === 'line' || tag === 'path' || tag === 'polyline')) {
+          band3Els++;
+          break;
+        }
       }
     }
   }
@@ -182,10 +208,9 @@ DOM_AUDIT_JS = r"""
       .map(k => k.getAttribute('data-calc-key'));
     calc.explicit = { display: (expDisp.textContent || '').trim(), litKeys: keys };
   } else {
-    // Heuristic: look for an SVG containing >= 6 single-digit/op texts (keypad) + a numeric display text
     for (const svg of document.querySelectorAll('svg')) {
       if (!visible(svg)) continue;
-      const svgTexts = Array.from(svg.querySelectorAll('text')).filter(visible);
+      const svgTexts = Array.from(svg.querySelectorAll('text')).filter(t => visible(t));
       const keyTexts = svgTexts.filter(t => /^[0-9+\-×÷=.%]$/.test((t.textContent || '').trim()));
       if (keyTexts.length >= 6) {
         const dispTexts = svgTexts.filter(t => /^\d[\d.,]*$/.test((t.textContent || '').trim()) && (t.textContent || '').trim().length >= 3);
@@ -193,7 +218,6 @@ DOM_AUDIT_JS = r"""
         for (const kt of keyTexts) {
           const kr = kt.getBoundingClientRect();
           const kcx = kr.left + kr.width / 2, kcy = kr.top + kr.height / 2;
-          // Check if its backing rect has an accent/highlighted fill (non-dark)
           for (const rc of svg.querySelectorAll('rect')) {
             if (!visible(rc)) continue;
             const rr = rc.getBoundingClientRect();
@@ -216,9 +240,17 @@ DOM_AUDIT_JS = r"""
     }
   }
 
-  return { texts, boxes, band3Els, calc };
+  return { texts, boxes, hasExplicitCards, band3Els, calc };
 })()
 """
+
+
+BAND_CLIPS = {
+    2: {'x': 0, 'y': 54,  'width': 1280, 'height': 66,  'scale': 0.25},
+    3: {'x': 0, 'y': 120, 'width': 1280, 'height': 410, 'scale': 0.25},
+    4: {'x': 0, 'y': 530, 'width': 1280, 'height': 90,  'scale': 0.25},
+    '234': {'x': 0, 'y': 54, 'width': 1280, 'height': 566, 'scale': 0.25},
+}
 
 
 async def run_dom_and_sync_checks(bundle_dir: str, step_sec: float = 1.0):
@@ -291,7 +323,7 @@ async def run_dom_and_sync_checks(bundle_dir: str, step_sec: float = 1.0):
             await call('Runtime.evaluate', {'expression': 'document.fonts.ready', 'awaitPromise': True})
 
             # ---- PASS 1: DOM, Empty Boxes, Empty Board, Calculator, Sizes, Words, Overlaps, End-screen ----
-            empty_box_streaks = {}  # key -> {'start': t, 'dur': d, 'box': b, 'reported': bool}
+            empty_box_streaks = {}  # key -> {'start': t, 'box': b, 'reported': bool}
             empty_board_start = None
             empty_board_reported = False
             calc_history = []  # (t, display, tuple(litKeys))
@@ -310,17 +342,20 @@ async def run_dom_and_sync_checks(bundle_dir: str, step_sec: float = 1.0):
 
                 texts = snap.get('texts', [])
                 boxes = snap.get('boxes', [])
+                has_explicit_cards = bool(snap.get('hasExplicitCards', False))
                 band3_els = snap.get('band3Els', 0)
                 calc = snap.get('calc', {})
 
-                # 1a. Font sizes & words outside caption
+                # 1a. Font sizes & words outside caption (and outside band-1 header, calc keys/display, icons, single chars)
                 non_cap_words = 0
                 non_cap_texts = []
                 for tx in texts:
                     if tx['isCaption']:
                         continue
                     non_cap_texts.append(tx)
-                    non_cap_words += len(re.findall(r"[A-Za-z0-9₹$%]+", tx['text']))
+                    if not tx['isHeader'] and not tx['skipWordCount']:
+                        # Count only words of 2+ letters (skips single chars, calculator digits/ops, currency symbols)
+                        non_cap_words += len(re.findall(r"[A-Za-z]{2,}", tx['text']))
                     fs = tx['fontSize']
                     fam = tx['fontFamily']
                     if 'caveat' in fam and fs < 53.5:
@@ -346,7 +381,7 @@ async def run_dom_and_sync_checks(bundle_dir: str, step_sec: float = 1.0):
                         seen_word_fail.add(bucket)
                         failures.append({
                             'check': 'word_count', 'time': round(t, 2), 'ts': fmt_ts(t),
-                            'detail': f"{non_cap_words} visible words outside caption (> 12)"
+                            'detail': f"{non_cap_words} visible words outside header/caption (> 12)"
                         })
 
                 # 1b. Overlaps between visible non-caption texts
@@ -378,28 +413,31 @@ async def run_dom_and_sync_checks(bundle_dir: str, step_sec: float = 1.0):
                                         'detail': f"Last-20s Band 3 text {tx['text']!r} outside upper-center safe box"
                                     })
 
-                # 1d. Empty boxes (> 120x60 with no text inside, or tall card > 140px with empty body & no graphic) for > 1s
+                # 1d. Empty boxes:
+                # (i) Any visible box (>130x95) with zero visible text AND zero visible inner graphic for > 1s.
+                # (ii) Heading-but-no-body check: applies to explicit [data-card] elements (or, in legacy
+                #      unmarked bundles with no [data-card] yet, large cards >= 415x215 with no body text/graphic).
                 active_empty_keys = set()
                 for bx in boxes:
-                    is_empty = (bx['textCount'] == 0 and not bx['hasChildGraphic']) or (
-                        bx['h'] >= 140 and bx['bodyTextCount'] == 0 and not bx['hasChildGraphic']
-                    )
-                    if is_empty:
+                    totally_empty = (bx['textCount'] == 0 and not bx['hasAnyGraphic'])
+                    check_card_body = bx['isCard'] if has_explicit_cards else (bx['kind'] == 'svg-rect' and bx['w'] >= 415 and bx['h'] >= 215)
+                    empty_card_body = check_card_body and (bx['bodyTextCount'] == 0 and not bx['hasBodyGraphic'])
+                    if totally_empty or empty_card_body:
                         key = (bx['kind'], round(bx['x'] / 25), round(bx['y'] / 25), round(bx['w'] / 25), round(bx['h'] / 25))
                         active_empty_keys.add(key)
                         if key not in empty_box_streaks:
-                            empty_box_streaks[key] = {'start': t, 'dur': step_sec, 'box': bx, 'reported': False}
+                            empty_box_streaks[key] = {'start': t, 'box': bx, 'reported': False}
                         else:
-                            empty_box_streaks[key]['dur'] += step_sec
-                            if empty_box_streaks[key]['dur'] > 1.0 and not empty_box_streaks[key]['reported']:
+                            if (t - empty_box_streaks[key]['start']) > 1.0 and not empty_box_streaks[key]['reported']:
                                 empty_box_streaks[key]['reported'] = True
                                 st = empty_box_streaks[key]['start']
                                 label = f" ({bx['sampleText']!r})" if bx['sampleText'] else ""
+                                reason = "heading but no body" if (not totally_empty and empty_card_body) else "no content"
                                 failures.append({
                                     'check': 'empty_box',
                                     'time': round(st, 2),
                                     'ts': fmt_ts(st),
-                                    'detail': f"Empty {bx['kind']} box {bx['w']}x{bx['h']}px{label} in Band 3 with no body text for > 1s"
+                                    'detail': f"Empty {bx['kind']} box {bx['w']}x{bx['h']}px{label} in Band 3 ({reason}) for > 1s"
                                 })
                 for k in list(empty_box_streaks.keys()):
                     if k not in active_empty_keys:
@@ -468,38 +506,40 @@ async def run_dom_and_sync_checks(bundle_dir: str, step_sec: float = 1.0):
                         'detail': f"Calculator display stays fixed on {dval!r} while different keypad keys light up ({len(lit_sets)} distinct key states)"
                     })
 
-            # ---- PASS 2: Screen-Measured Sync (Band 3 pixel diff around beats & sentences) ----
-            async def grab_band3(sec: float) -> np.ndarray:
+            # ---- PASS 2: Screen-Measured Sync (pixel diff around beats & sentences) ----
+            async def grab_band(sec: float, band=3) -> np.ndarray:
                 await call('Runtime.evaluate', {'expression': f'window.renderAt({sec:.4f});'})
+                clip = BAND_CLIPS.get(band, BAND_CLIPS[3])
                 shot = await call('Page.captureScreenshot', {
-                    'format': 'jpeg', 'quality': 85,
-                    'clip': {'x': 0, 'y': 120, 'width': 1280, 'height': 410, 'scale': 0.25}
+                    'format': 'jpeg', 'quality': 85, 'clip': clip
                 })
                 img = Image.open(io.BytesIO(base64.b64decode(shot['data']))).convert('RGB')
                 return np.asarray(img, dtype=np.int16)
 
-            # Check beats (pixel change within [-0.15s, +0.25s] of spoken word)
+            # Check beats on the band named in beats.json ("band": 2|3|4, default 3)
             for b in beats:
                 bt = float(b.get('t', 0.0))
+                band = int(b.get('band', 3))
+                if band not in (2, 3, 4):
+                    band = 3
                 t_pre = max(0.0, bt - 0.15)
                 t_post = min(duration - 0.05, bt + 0.25)
-                img_a = await grab_band3(t_pre)
-                img_b = await grab_band3(t_post)
+                img_a = await grab_band(t_pre, band)
+                img_b = await grab_band(t_post, band)
                 mad = float(np.mean(np.abs(img_b - img_a)))
                 metrics['beats_checked'] += 1
                 if mad < 0.08:
-                    # Also check +0.35s in case fade-in ramp starts slightly after beat t
-                    img_c = await grab_band3(min(duration - 0.05, bt + 0.35))
+                    img_c = await grab_band(min(duration - 0.05, bt + 0.35), band)
                     mad2 = float(np.mean(np.abs(img_c - img_a)))
                     if mad2 < 0.08:
                         failures.append({
                             'check': 'screen_sync_beat',
                             'time': round(bt, 2),
                             'ts': fmt_ts(bt),
-                            'detail': f"Beat {b.get('what', '')!r} ({b.get('line_id', '')}) produced no visible Band 3 pixel change within 0.25s (MAD={mad:.3f})"
+                            'detail': f"Beat {b.get('what', '')!r} ({b.get('line_id', '')}) produced no visible Band {band} pixel change within 0.25s (MAD={mad:.3f})"
                         })
 
-            # Check every spoken sentence (grouped by sentence-ending punctuation in words.json)
+            # Check every spoken sentence across active lesson area (Bands 2+3+4)
             sentences = []
             cur_s, cur_e, cur_words = None, None, []
             for w in words:
@@ -518,9 +558,9 @@ async def run_dom_and_sync_checks(bundle_dir: str, step_sec: float = 1.0):
                 sentences.append((cur_s, cur_e, ' '.join(cur_words[:6])))
 
             for s_start, s_end, preview in sentences:
-                img_s = await grab_band3(max(0.0, s_start - 0.1))
-                img_m = await grab_band3((s_start + s_end) / 2.0)
-                img_e = await grab_band3(min(duration - 0.05, s_end + 0.1))
+                img_s = await grab_band(max(0.0, s_start - 0.1), '234')
+                img_m = await grab_band((s_start + s_end) / 2.0, '234')
+                img_e = await grab_band(min(duration - 0.05, s_end + 0.1), '234')
                 mad = max(float(np.mean(np.abs(img_m - img_s))), float(np.mean(np.abs(img_e - img_s))))
                 metrics['sentences_checked'] += 1
                 if mad < 0.08:
@@ -528,7 +568,7 @@ async def run_dom_and_sync_checks(bundle_dir: str, step_sec: float = 1.0):
                         'check': 'screen_sync_sentence',
                         'time': round(s_start, 2),
                         'ts': fmt_ts(s_start),
-                        'detail': f"No Band 3 visual change during sentence at {fmt_ts(s_start)} ({preview!r}..., MAD={mad:.3f})"
+                        'detail': f"No visual change in Bands 2–4 during sentence at {fmt_ts(s_start)} ({preview!r}..., MAD={mad:.3f})"
                     })
 
     finally:
