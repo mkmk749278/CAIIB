@@ -1,13 +1,13 @@
 // S00 v2 shared pure-function stage engine (zero CSS animations, zero Date.now(), zero Math.random())
 window.S00 = window.S00 || {};
 
-window.S00.DURATION = 487.55;
+window.S00.DURATION = 497.67;
 window.S00.CHAPTERS = [
-  { id: 1, tag: 'CH 1',       start: 0.00,   end: 27.76  },
-  { id: 2, tag: 'CH 2',    start: 27.76,  end: 154.13 },
-  { id: 3, tag: 'CH 3',   start: 154.13, end: 310.66 },
-  { id: 4, tag: 'CH 4',    start: 310.66, end: 431.73 },
-  { id: 5, tag: 'CH 5',  start: 431.73, end: 487.55 },
+  { id: 1, tag: 'CH 1',       start: 0.00,   end: 36.80  },
+  { id: 2, tag: 'CH 2',    start: 36.80,  end: 163.17 },
+  { id: 3, tag: 'CH 3',   start: 163.17, end: 319.70 },
+  { id: 4, tag: 'CH 4',    start: 319.70, end: 440.77 },
+  { id: 5, tag: 'CH 5',  start: 440.77, end: 497.67 },
 ];
 
 window.S00.clamp = (x, a = 0, b = 1) => (x < a ? a : x > b ? b : x);
