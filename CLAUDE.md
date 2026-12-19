@@ -127,6 +127,20 @@ Never a new loose doc.
   **Drive token:** on 2026-12-13 the cloud env held only a bare access token (`ya29.…`, ~1 h, no refresh);
   `drive.sh` and `radar.sh` use it while it lives. Owner to paste the full rclone token JSON again (with refresh_token).
 - **NARRATION CRAFT PASS LOCKED (2026-12-18): all 73 A, B, C, D lessons.** Owner: "narration should feel like a live lecturer teaching class, not scripted or documentary". Gemini wrote line edits by `tools/gemini/skills/caiib-live-lecture-craft/SKILL.md` v2 (repeat key words, talk to the board, connect the dots, think aloud); blind student reviews preferred them (A02 47 vs 43, A00 tie). Claude applied them, ran seven content reviews (`course/bfm/_batches/craft_all/review_*.md`, 10 H / 90 M / 173 L, all fixed), varied the repeated pause lines, wrote every new cue; voice pages rebuilt (194 parts, lint 0), Drive narration synced, artifact https://claude.ai/artifact/Hs6QusebmHFhuVimNwdwVD updated. Open: `greetings.md` Module B goodbyes; B13b N020 "net worth as of previous 31 March" unverified; Module B key presses now spoken as arithmetic (owner may decide). **Next: owner voices the lessons.** **00 (S00 v3) and A00–A07 voiced and enhanced (2026-12-18)**: 24 takes, raw complete against the scripts, 15 enhancer word swaps re-enhanced and spliced ("rung" needs `--denoise_only`), final takes `BFM/<ID>/voice_enhanced/part_N.wav` (`course/bfm/_batches/voice_check_2026-12-18.md`); next lessons: same check (`kaggle_words.py` → `check_words.py --norm` → `kaggle_clips.py` → re-enhance → `splice_fix.py`). **Drive cleaned (owner, 2026-12-19: "delete older files, keep only finalised")**: every render, every flow mix (built on old takes), old takes, `_unspliced` / `_old_*`, A07 lines / Maya, A00c, `_kit` renders, `_shared/tests`, old voice texts deleted (504 files, 8.4 GB, in Drive trash to ~18 Jan 2027); a lesson folder now holds only `voice/part_N.mp3`, `voice_enhanced/part_N.wav` (final) and `voice_text/voice_class.md` + `voice_page_class.html`. References above to old mixes and renders (A00c r13, A01 r8, A07 master, 00 r9) point at deleted files: rebuild from the new takes.
+- **Stage videos, hands-free (owner, 2026-12-19: "everything has to happen automatically… when Gemini says ready, you
+  have to respond; that's your responsibility").** A lesson is an HTML/JS bundle in `video/stage/<ID>/` (skill
+  `tools/gemini/skills/caiib-class-visual-direction/SKILL.md`, `video/stage/README.md`). Gemini builds it, runs the
+  preflight kit (Drive `_gemini/stage_kit/`, our own checks with `--skip-cut`) and zips `<ID>_r<N>.zip` into
+  `_gemini/stage_outbox/`; the bridge watcher (`tools/stage/bridge.py`) opens `gemini/stage-<ID>-r<N>` + a draft PR;
+  `stage-render` renders 720p30 on 18 runners, checks, reports to the PR and Drive and emails Gemini. Gemini's READY
+  is posted on the round PR **and** as `[GEMINI-READY]` on tracking PR #244, which this session watches: Claude then
+  does the final gate at once (every long pause: no answer before the voice gives it; reveals land; facts on screen;
+  end card without lesson codes), fixes a one-line slip itself or sends a fix list by the handoff email, and when it
+  passes merges the round PR and dispatches the 1080p60 master from `main` (`stage-render`, id, fps 60, scale 1.5,
+  pr) without waiting for the owner. The master writes `DONE.md` and `tools/stage/start_next.py` starts the next lesson
+  in `video/stage/ORDER.txt` with Gemini (brief + email); if that lesson's stage audio is missing it says so on #244
+  and Claude builds it (`tools/stage/stage_audio.py` + the OfficerOS closing clip). Claude sends the owner the master
+  link; the owner uploads to YouTube.
 - **ROLES (owner, 2026-12-15; replaces "You do all the work; Gemini reviews only", 2026-12-08): "give all work to
   Gemini; you act as admin, quality checker and mediator between GitHub, Gemini and you."** Gemini writes and fixes
   (visuals code, narration edits, research hunts) through `handoff.py` / `batch.py`; Claude runs the gates, renders,
