@@ -160,9 +160,7 @@ All checks are owned centrally by the project (never duplicated inside lesson bu
 
 ## Watch it as the viewer (after the checks pass)
 **How to get the cut (owner, 2026-12-19):** open the report's "Cut (Drive)" link (a public share link) and download it
-through that link: it works at any size. Do not fetch it through the Drive connector, which stops at 10 MB. The
-report also lists one-minute 720p watch copies under 9.5 MB (`_gemini/stage_reports/<ID>/watch/<stem>/`) as a
-fallback only. Never block a round on file size.
+through that link: it works at any size. Do not fetch it through the Drive connector, which stops at 10 MB.
 
 Watch the whole 720p cut in motion, at normal speed, with sound, as a bank officer at 9 PM on a phone. Write a short
 log with timestamps: where you looked away, where you could not read something, where the screen and the voice
