@@ -1,4 +1,4 @@
-// Chapter 1 (0.00–27.76s): N001–N002 · Evening Branch Desk (Story) -> Real Grit (Board)
+// Chapter 1 (0.00–36.80s): N001–N002a · Evening Branch Desk -> Real Grit -> OfficerOS Brand Moment
 window.S00.renderers[1] = function(t, stage) {
   const { tw, clamp, camScale, draw, underlineSVG, setNote, setDock } = window.S00;
 
@@ -104,19 +104,25 @@ window.S00.renderers[1] = function(t, stage) {
         </svg>
       </div>
     `;
-  } else {
-    // BOARD MODE (15.10–27.76s): Real grit -> Every minute respected
-    const pTitle = tw(t, 15.16, 0.6);
+  } else if (t < 27.76) {
+    // BOARD MODE (15.10–27.76s): Bank Financial Management -> Real grit -> Every minute respected
+    const pTitle = tw(t, 15.16, 0.55);
+    const pUL1   = tw(t, 16.40, 0.90);
     const pGrit  = tw(t, 19.65, 0.65);
-    const pResp  = tw(t, 23.90, 0.7);
-    const pLine  = tw(t, 24.40, 0.9);
+    const pResp  = tw(t, 23.90, 0.70);
+    const pLine  = tw(t, 24.40, 0.90);
     const sc = camScale(t, 15.10, 27.76, 1.035);
 
+    const titleDim = 1 - 0.52 * pGrit;
     setNote('First promise', tw(t, 21.8, 0.5), '#E8B05C');
     setDock([{ text: 'CAIIB · BFM', tone: 'sage', op: pTitle }]);
 
     stage.innerHTML = `
-      <div class="scene-col" style="transform:scale(${sc});">
+      <div class="scene-col" style="gap:16px;transform:scale(${sc});">
+        <div style="opacity:${(pTitle * titleDim).toFixed(3)}; transform:translateY(${(12*(1-pTitle)).toFixed(1)}px);text-align:center;">
+          <div class="keyline c-ivory">Bank Financial Management</div>
+          <div style="opacity:${(pUL1 * (1 - pGrit)).toFixed(3)};">${underlineSVG(pUL1, '#E8B05C', 460)}</div>
+        </div>
         <div class="hand-big c-amber" style="opacity:${pGrit.toFixed(3)}; transform:translateY(${(14*(1-pGrit)).toFixed(1)}px);">
           Real grit.
         </div>
@@ -125,6 +131,37 @@ window.S00.renderers[1] = function(t, stage) {
         </div>
         <div style="opacity:${pLine.toFixed(3)};">
           ${underlineSVG(pLine, '#62C79B', 520)}
+        </div>
+      </div>
+    `;
+   } else {
+    // BRAND MOMENT #1 (27.76–36.80s): N002a · Welcome to OfficerOS
+    const pEmblem = tw(t, 27.96, 0.70);
+    const pName   = tw(t, 28.55, 0.60);
+    const pRule   = tw(t, 29.25, 0.75);
+    const pTag    = tw(t, 33.45, 0.65);
+    const pDock   = tw(t, 30.45, 0.55);
+    const sc = camScale(t, 27.76, 36.80, 1.028);
+    const emblemScale = (0.92 + 0.08 * pEmblem).toFixed(4);
+    const ruleW = (340 * pRule).toFixed(1);
+
+    setNote('Welcome', tw(t, 27.96, 0.50), '#E8B05C');
+    setDock([{ text: 'JAIIB & CAIIB', tone: 'sage', op: pDock }]);
+
+    stage.innerHTML = `
+      <div class="scene-wrap" style="transform:scale(${sc});">
+        <div style="display:flex;align-items:center;justify-content:center;gap:42px;">
+          <img src="./assets/officeros_mark.png" width="152" height="152" alt="OfficerOS"
+            style="width:152px;height:152px;object-fit:contain;display:block;flex-shrink:0;opacity:${pEmblem.toFixed(3)};transform:scale(${emblemScale});"/>
+          <div style="display:flex;flex-direction:column;align-items:flex-start;gap:14px;">
+            <div style="font-family:var(--sans);font-size:76px;font-weight:800;line-height:1.0;color:#F5F0E6;letter-spacing:-0.01em;opacity:${pName.toFixed(3)};transform:translateY(${(12*(1-pName)).toFixed(1)}px);">
+              OfficerOS
+            </div>
+            <div style="width:${ruleW}px;height:4px;background:#E8B05C;border-radius:2px;opacity:${pRule.toFixed(3)};"></div>
+            <div style="font-family:var(--sans);font-size:34px;font-weight:500;line-height:1.15;color:#C8D3DE;opacity:${pTag.toFixed(3)};transform:translateY(${(10*(1-pTag)).toFixed(1)}px);">
+              Plain English · Visual Classes
+            </div>
+          </div>
         </div>
       </div>
     `;

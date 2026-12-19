@@ -1,100 +1,716 @@
 [
-  {"t": 0.00  , "band": 3, "line_id": "N001", "word": "Nine", "what": "Ch1 story: 9 PM evening bank branch desk & wall clock"},
-  {"t": 6.70  , "band": 4, "line_id": "N001", "word": "branch.", "what": "Dock pill: BRANCH SHIFT DONE"},
-  {"t": 7.24  , "band": 3, "line_id": "N001", "word": "Customer", "what": "Note: After a full shift + ledger stack"},
-  {"t": 11.47 , "band": 3, "line_id": "N001", "word": "daily", "what": "Ledgers slide neatly aside for closing"},
-  {"t": 14.30 , "band": 3, "line_id": "N001", "word": "family.", "what": "Note: Then family + study notebook opens"},
-  {"t": 15.16 , "band": 4, "line_id": "N002", "word": "Choosing", "what": "Ch1 board: CAIIB BFM dock"},
-  {"t": 19.65 , "band": 3, "line_id": "N002", "word": "grit.", "what": "Caveat hero: Real grit."},
-  {"t": 23.90 , "band": 3, "line_id": "N002", "word": "respect", "what": "Hero: Every minute respected + chalk underline"},
-  {"t": 27.97 , "band": 2, "line_id": "N003", "word": "Now,", "what": "Ch2 note: Let us be honest"},
-  {"t": 34.00 , "band": 3, "line_id": "N004", "word": "CAIIB", "what": "Ch2 story: Officers -> Coaching funnel"},
-  {"t": 36.31 , "band": 3, "line_id": "N004", "word": "business.", "what": "Rupee token moves into Coaching Business box"},
-  {"t": 43.56 , "band": 3, "line_id": "N004", "word": "model", "what": "BUSINESS accent reveal"},
-  {"t": 46.19 , "band": 2, "line_id": "N005", "word": "pattern", "what": "Note: Familiar pattern"},
-  {"t": 48.45 , "band": 3, "line_id": "N005", "word": "teaser", "what": "Ch2 story: Free YouTube teaser screen"},
-  {"t": 56.55 , "band": 3, "line_id": "N005", "word": "separate", "what": "Locked separate app with padlock"},
-  {"t": 60.00 , "band": 3, "line_id": "N005", "word": "ten", "what": "Price wall \u20b910,000\u2013\u20b917,000"},
-  {"t": 66.80 , "band": 3, "line_id": "N006", "word": "volume.", "what": "Ch2 story: Towering video grid builds"},
-  {"t": 73.95 , "band": 3, "line_id": "N006", "word": "four", "what": "400+ BFM videos hero"},
-  {"t": 78.00 , "band": 3, "line_id": "N006", "word": "half", "what": "Right half of tiles tint coral: 50% chatter"},
-  {"t": 86.92 , "band": 3, "line_id": "N007", "word": "enough", "what": "Board question: Enough to pass?"},
-  {"t": 87.96 , "band": 3, "line_id": "N008", "word": "Too", "what": "Board: Still fall short"},
-  {"t": 96.10 , "band": 3, "line_id": "N008", "word": "Why", "what": "Item 1: Why formulas work"},
-  {"t": 98.60 , "band": 3, "line_id": "N008", "word": "RBI", "what": "Item 2: RBI rule today (item 1 dims)"},
-  {"t": 100.85, "band": 3, "line_id": "N008", "word": "IIBF", "what": "Item 3: IIBF question twists (items 1-2 dim)"},
-  {"t": 105.80, "band": 3, "line_id": "N009", "word": "crowded", "what": "Ch2 story: Crowded slide SVG"},
-  {"t": 114.60, "band": 3, "line_id": "N009", "word": "five-mark", "what": "Crowded slide struck -> 5-Mark Case screen"},
-  {"t": 117.95, "band": 3, "line_id": "N009", "word": "no", "what": "No-option numerical input box"},
-  {"t": 122.62, "band": 3, "line_id": "N010", "word": "Some", "what": "Board trap: OLD RBI RULE"},
-  {"t": 124.42, "band": 3, "line_id": "N010", "word": "changed", "what": "Coral strike-through on OLD RBI RULE"},
-  {"t": 129.85, "band": 3, "line_id": "N010", "word": "easy", "what": "Costs an easy mark"},
-  {"t": 132.50, "band": 3, "line_id": "N011", "word": "Hindi", "what": "Ch2 story: Hinglish bubble"},
-  {"t": 138.60, "band": 3, "line_id": "N011", "word": "South,", "what": "English exam mind box"},
-  {"t": 140.05, "band": 3, "line_id": "N011", "word": "translating", "what": "Rotating translation loop + EXTRA FATIGUE"},
-  {"t": 148.90, "band": 3, "line_id": "N012", "word": "ten-hour", "what": "10-hour marathon"},
-  {"t": 150.90, "band": 3, "line_id": "N012", "word": "clear", "what": "Marathon struck -> Clear understanding"},
-  {"t": 154.30, "band": 3, "line_id": "N013", "word": "That", "what": "Ch3 intro: CAIIB BFM on YouTube"},
-  {"t": 165.50, "band": 3, "line_id": "N013", "word": "Six", "what": "SIX PROMISES title + 6 dots"},
-  {"t": 167.17, "band": 3, "line_id": "N014", "word": "One.", "what": "Promise 1 story: Open YouTube frame"},
-  {"t": 173.60, "band": 3, "line_id": "N014", "word": "seventy-three", "what": "4 Modules \u00b7 73 classes"},
-  {"t": 175.75, "band": 3, "line_id": "N014", "word": "hundred", "what": "100% FREE highlight"},
-  {"t": 178.30, "band": 3, "line_id": "N014", "word": "No", "what": "\u20b915,000 fee struck in coral"},
-  {"t": 187.76, "band": 3, "line_id": "N015", "word": "Two.", "what": "Promise 2 story: Enough to pass"},
-  {"t": 193.20, "band": 3, "line_id": "N015", "word": "mapped", "what": "4-quadrant IIBF syllabus map lights up"},
-  {"t": 202.75, "band": 3, "line_id": "N016", "word": "Three.", "what": "Promise 3 story: Recalls funnel"},
-  {"t": 207.00, "band": 3, "line_id": "N016", "word": "two", "what": "2,000+ recalled Qs pouring into funnel"},
-  {"t": 219.90, "band": 3, "line_id": "N016", "word": "past-exam", "what": "Past-exam round in every class"},
-  {"t": 226.85, "band": 3, "line_id": "N016", "word": "case", "what": "Format shift 1: Case studies"},
-  {"t": 228.05, "band": 3, "line_id": "N016", "word": "three-statement", "what": "Format shift 2: 3-statement Qs"},
-  {"t": 230.15, "band": 3, "line_id": "N016", "word": "numericals", "what": "Format shift 3: No-option numericals"},
-  {"t": 232.71, "band": 3, "line_id": "N017", "word": "Four.", "what": "Promise 4 story: Rule cut-off plaque"},
-  {"t": 238.45, "band": 3, "line_id": "N017", "word": "thirty-first", "what": "31 DEC 2026 date reveal"},
-  {"t": 242.30, "band": 3, "line_id": "N017", "word": "May", "what": "MAY\u2013JUN 2027 exam window"},
-  {"t": 253.50, "band": 3, "line_id": "N017", "word": "trap", "what": "Live Trap Card: OLD \u2717 struck / NOW \u2713"},
-  {"t": 257.69, "band": 3, "line_id": "N018", "word": "Five.", "what": "Promise 5 story: Plain English + Calculator"},
-  {"t": 268.85, "band": 3, "line_id": "N018", "word": "Indian", "what": "Real Indian branch label"},
-  {"t": 273.50, "band": 3, "line_id": "N018", "word": "twelve-digit", "what": "12-DIGIT BASIC dock + key glow"},
-  {"t": 277.74, "band": 3, "line_id": "N019", "word": "Six.", "what": "Promise 6 story: 400+ bar builds"},
-  {"t": 288.25, "band": 3, "line_id": "N019", "word": "clean", "what": "Coral strike across 400+ bar"},
-  {"t": 292.95, "band": 3, "line_id": "N019", "word": "Seventy-three", "what": "Calm 73 focused classes bar"},
-  {"t": 298.80, "band": 3, "line_id": "N020", "word": "other", "what": "Other papers \u00b7 Small fee"},
-  {"t": 308.80, "band": 3, "line_id": "N020", "word": "stays", "what": "BFM stays free anchor"},
-  {"t": 312.10, "band": 3, "line_id": "N021", "word": "four-module", "what": "Ch4 intro: 4 module blocks A B C D"},
-  {"t": 317.01, "band": 3, "line_id": "N022", "word": "Module", "what": "Module A story: Forex counter & cargo ship"},
-  {"t": 319.20, "band": 4, "line_id": "N022", "word": "twenty-eight", "what": "28 CLASSES dock"},
-  {"t": 332.80, "band": 4, "line_id": "N022", "word": "Incoterms,", "what": "Topic pill: LC \u00b7 UCP 600"},
-  {"t": 337.80, "band": 4, "line_id": "N022", "word": "FEMA", "what": "Topic pill: FEMA \u00b7 NRI"},
-  {"t": 340.00, "band": 4, "line_id": "N022", "word": "External", "what": "Topic pill: ECB \u00b7 GIFT CITY"},
-  {"t": 347.53, "band": 3, "line_id": "N023", "word": "Module", "what": "Module B story: Basel Risk Shield"},
-  {"t": 349.80, "band": 4, "line_id": "N023", "word": "twenty", "what": "20 CLASSES dock"},
-  {"t": 358.60, "band": 4, "line_id": "N023", "word": "credit,", "what": "Topic pill: CREDIT \u00b7 MARKET"},
-  {"t": 362.50, "band": 4, "line_id": "N023", "word": "Value", "what": "Topic pill: VAR \u00b7 STRESS"},
-  {"t": 370.65, "band": 4, "line_id": "N023", "word": "LCR", "what": "Topic pill: LCR \u00b7 NSFR"},
-  {"t": 372.16, "band": 3, "line_id": "N024", "word": "Module", "what": "Module C story: Treasury Dealing Desk"},
-  {"t": 374.30, "band": 4, "line_id": "N024", "word": "fifteen", "what": "15 CLASSES dock"},
-  {"t": 385.55, "band": 4, "line_id": "N024", "word": "CRR", "what": "Topic pill: CRR \u00b7 SLR"},
-  {"t": 386.45, "band": 4, "line_id": "N024", "word": "bond", "what": "Topic pill: BOND DURATION"},
-  {"t": 393.30, "band": 4, "line_id": "N024", "word": "derivatives,", "what": "Topic pill: DERIVATIVES"},
-  {"t": 397.94, "band": 3, "line_id": "N025", "word": "Module", "what": "Module D story: Balance Sheet scale"},
-  {"t": 400.50, "band": 4, "line_id": "N025", "word": "ten", "what": "10 CLASSES dock"},
-  {"t": 409.85, "band": 4, "line_id": "N025", "word": "NPA", "what": "Topic pill: NPA \u00b7 RECOVERY"},
-  {"t": 413.50, "band": 4, "line_id": "N025", "word": "interest-rate", "what": "Topic pill: RATE \u00b7 GAP"},
-  {"t": 419.45, "band": 4, "line_id": "N025", "word": "RAROC", "what": "Topic pill: RAROC \u00b7 EVA"},
-  {"t": 422.00, "band": 3, "line_id": "N026", "word": "Twenty-eight,", "what": "Arithmetic build: 28"},
-  {"t": 423.75, "band": 3, "line_id": "N026", "word": "fifteen,", "what": "Arithmetic build: + 15"},
-  {"t": 424.75, "band": 3, "line_id": "N026", "word": "ten.", "what": "Arithmetic build: + 10"},
-  {"t": 425.20, "band": 3, "line_id": "N026", "word": "Seventy-three", "what": "= 73 classes payoff"},
-  {"t": 432.60, "band": 2, "line_id": "N027", "word": "habit", "what": "Ch5 note: One simple habit"},
-  {"t": 438.45, "band": 3, "line_id": "N027", "word": "smooth.", "what": "Smooth tonight"},
-  {"t": 441.05, "band": 3, "line_id": "N027", "word": "remembered", "what": "Smooth struck -> Remembered in exam"},
-  {"t": 444.00, "band": 3, "line_id": "N028", "word": "notebook", "what": "Ch5 story: Study desk notebook & calculator"},
-  {"t": 448.10, "band": 3, "line_id": "N028", "word": "pause", "what": "Active pause ring builds"},
-  {"t": 457.60, "band": 4, "line_id": "N028", "word": "past-exam", "what": "Dock: PAST-EXAM ROUND"},
-  {"t": 462.00, "band": 4, "line_id": "N028", "word": "take-home", "what": "Dock: TAKE-HOME SUM"},
-  {"t": 468.70, "band": 3, "line_id": "N029", "word": "subscribe", "what": "End-screen safe card: 1. Subscribe now"},
-  {"t": 469.65, "band": 3, "line_id": "N029", "word": "bookmark", "what": "End-screen safe card: 2. Bookmark BFM playlist"},
-  {"t": 471.30, "band": 3, "line_id": "N029", "word": "share", "what": "End-screen safe card: 3. Share with one colleague"},
-  {"t": 480.60, "band": 3, "line_id": "N030", "word": "sip", "what": "End-screen safe close: See you in"},
-  {"t": 485.65, "band": 3, "line_id": "N030", "word": "first", "what": "Closing line: the first class of Module A"}
+  {
+    "t": 0.0,
+    "band": 3,
+    "line_id": "N001",
+    "word": "Nine",
+    "what": "Ch1 story: 9 PM evening bank branch desk & wall clock"
+  },
+  {
+    "t": 6.7,
+    "band": 4,
+    "line_id": "N001",
+    "word": "branch.",
+    "what": "Dock pill: BRANCH SHIFT DONE"
+  },
+  {
+    "t": 7.24,
+    "band": 3,
+    "line_id": "N001",
+    "word": "Customer",
+    "what": "Note: After a full shift + ledger stack"
+  },
+  {
+    "t": 11.47,
+    "band": 3,
+    "line_id": "N001",
+    "word": "daily",
+    "what": "Ledgers slide neatly aside for closing"
+  },
+  {
+    "t": 14.3,
+    "band": 3,
+    "line_id": "N001",
+    "word": "family.",
+    "what": "Note: Then family + study notebook opens"
+  },
+  {
+    "t": 15.16,
+    "band": 4,
+    "line_id": "N002",
+    "word": "Choosing",
+    "what": "Ch1 board: CAIIB BFM dock"
+  },
+  {
+    "t": 19.65,
+    "band": 3,
+    "line_id": "N002",
+    "word": "grit.",
+    "what": "Caveat hero: Real grit."
+  },
+  {
+    "t": 23.9,
+    "band": 3,
+    "line_id": "N002",
+    "word": "respect",
+    "what": "Hero: Every minute respected + chalk underline"
+  },
+  {
+    "t": 28.6,
+    "band": 3,
+    "line_id": "N002a",
+    "word": "OfficerOS.",
+    "what": "Brand Moment #1: OfficerOS emblem + wordmark + gold rule"
+  },
+  {
+    "t": 30.46,
+    "band": 4,
+    "line_id": "N002a",
+    "word": "JAIIB",
+    "what": "Dock pill: JAIIB & CAIIB"
+  },
+  {
+    "t": 33.68,
+    "band": 3,
+    "line_id": "N002a",
+    "word": "plain",
+    "what": "Tagline: Plain English · Visual Classes"
+  },
+  {
+    "t": 37.01,
+    "band": 2,
+    "line_id": "N003",
+    "word": "Now,",
+    "what": "Ch2 note: Let us be honest"
+  },
+  {
+    "t": 43.04,
+    "band": 3,
+    "line_id": "N004",
+    "word": "CAIIB",
+    "what": "Ch2 story: Officers -> Coaching funnel"
+  },
+  {
+    "t": 45.35,
+    "band": 3,
+    "line_id": "N004",
+    "word": "business.",
+    "what": "Rupee token moves into Coaching Business box"
+  },
+  {
+    "t": 52.6,
+    "band": 3,
+    "line_id": "N004",
+    "word": "model",
+    "what": "BUSINESS accent reveal"
+  },
+  {
+    "t": 55.23,
+    "band": 2,
+    "line_id": "N005",
+    "word": "pattern",
+    "what": "Note: Familiar pattern"
+  },
+  {
+    "t": 57.49,
+    "band": 3,
+    "line_id": "N005",
+    "word": "teaser",
+    "what": "Ch2 story: Free YouTube teaser screen"
+  },
+  {
+    "t": 65.59,
+    "band": 3,
+    "line_id": "N005",
+    "word": "separate",
+    "what": "Locked separate app with padlock"
+  },
+  {
+    "t": 69.04,
+    "band": 3,
+    "line_id": "N005",
+    "word": "ten",
+    "what": "Price wall ₹10,000–₹17,000"
+  },
+  {
+    "t": 75.84,
+    "band": 3,
+    "line_id": "N006",
+    "word": "volume.",
+    "what": "Ch2 story: Towering video grid builds"
+  },
+  {
+    "t": 82.99,
+    "band": 3,
+    "line_id": "N006",
+    "word": "four",
+    "what": "400+ BFM videos hero"
+  },
+  {
+    "t": 87.04,
+    "band": 3,
+    "line_id": "N006",
+    "word": "half",
+    "what": "Right half of tiles tint coral: 50% chatter"
+  },
+  {
+    "t": 95.96,
+    "band": 3,
+    "line_id": "N007",
+    "word": "enough",
+    "what": "Board question: Enough to pass?"
+  },
+  {
+    "t": 97.0,
+    "band": 3,
+    "line_id": "N008",
+    "word": "Too",
+    "what": "Board: Still fall short"
+  },
+  {
+    "t": 105.14,
+    "band": 3,
+    "line_id": "N008",
+    "word": "Why",
+    "what": "Item 1: Why formulas work"
+  },
+  {
+    "t": 107.64,
+    "band": 3,
+    "line_id": "N008",
+    "word": "RBI",
+    "what": "Item 2: RBI rule today (item 1 dims)"
+  },
+  {
+    "t": 109.89,
+    "band": 3,
+    "line_id": "N008",
+    "word": "IIBF",
+    "what": "Item 3: IIBF question twists (items 1-2 dim)"
+  },
+  {
+    "t": 114.84,
+    "band": 3,
+    "line_id": "N009",
+    "word": "crowded",
+    "what": "Ch2 story: Crowded slide SVG"
+  },
+  {
+    "t": 123.64,
+    "band": 3,
+    "line_id": "N009",
+    "word": "five-mark",
+    "what": "Crowded slide struck -> 5-Mark Case screen"
+  },
+  {
+    "t": 126.99,
+    "band": 3,
+    "line_id": "N009",
+    "word": "no",
+    "what": "No-option numerical input box"
+  },
+  {
+    "t": 131.66,
+    "band": 3,
+    "line_id": "N010",
+    "word": "Some",
+    "what": "Board trap: OLD RBI RULE"
+  },
+  {
+    "t": 133.46,
+    "band": 3,
+    "line_id": "N010",
+    "word": "changed",
+    "what": "Coral strike-through on OLD RBI RULE"
+  },
+  {
+    "t": 138.89,
+    "band": 3,
+    "line_id": "N010",
+    "word": "easy",
+    "what": "Costs an easy mark"
+  },
+  {
+    "t": 141.54,
+    "band": 3,
+    "line_id": "N011",
+    "word": "Hindi",
+    "what": "Ch2 story: Hinglish bubble"
+  },
+  {
+    "t": 147.64,
+    "band": 3,
+    "line_id": "N011",
+    "word": "South,",
+    "what": "English exam mind box"
+  },
+  {
+    "t": 149.09,
+    "band": 3,
+    "line_id": "N011",
+    "word": "translating",
+    "what": "Rotating translation loop + EXTRA FATIGUE"
+  },
+  {
+    "t": 157.94,
+    "band": 3,
+    "line_id": "N012",
+    "word": "ten-hour",
+    "what": "10-hour marathon"
+  },
+  {
+    "t": 159.94,
+    "band": 3,
+    "line_id": "N012",
+    "word": "clear",
+    "what": "Marathon struck -> Clear understanding"
+  },
+  {
+    "t": 163.34,
+    "band": 3,
+    "line_id": "N013",
+    "word": "That",
+    "what": "Ch3 intro: CAIIB BFM on YouTube"
+  },
+  {
+    "t": 174.54,
+    "band": 3,
+    "line_id": "N013",
+    "word": "Six",
+    "what": "SIX PROMISES title + 6 dots"
+  },
+  {
+    "t": 176.21,
+    "band": 3,
+    "line_id": "N014",
+    "word": "One.",
+    "what": "Promise 1 story: Open YouTube frame"
+  },
+  {
+    "t": 182.64,
+    "band": 3,
+    "line_id": "N014",
+    "word": "seventy-three",
+    "what": "4 Modules · 73 classes"
+  },
+  {
+    "t": 184.79,
+    "band": 3,
+    "line_id": "N014",
+    "word": "hundred",
+    "what": "100% FREE highlight"
+  },
+  {
+    "t": 187.34,
+    "band": 3,
+    "line_id": "N014",
+    "word": "No",
+    "what": "₹15,000 fee struck in coral"
+  },
+  {
+    "t": 196.8,
+    "band": 3,
+    "line_id": "N015",
+    "word": "Two.",
+    "what": "Promise 2 story: Enough to pass"
+  },
+  {
+    "t": 202.24,
+    "band": 3,
+    "line_id": "N015",
+    "word": "mapped",
+    "what": "4-quadrant IIBF syllabus map lights up"
+  },
+  {
+    "t": 211.79,
+    "band": 3,
+    "line_id": "N016",
+    "word": "Three.",
+    "what": "Promise 3 story: Recalls funnel"
+  },
+  {
+    "t": 216.04,
+    "band": 3,
+    "line_id": "N016",
+    "word": "two",
+    "what": "2,000+ recalled Qs pouring into funnel"
+  },
+  {
+    "t": 228.94,
+    "band": 3,
+    "line_id": "N016",
+    "word": "past-exam",
+    "what": "Past-exam round in every class"
+  },
+  {
+    "t": 235.89,
+    "band": 3,
+    "line_id": "N016",
+    "word": "case",
+    "what": "Format shift 1: Case studies"
+  },
+  {
+    "t": 237.09,
+    "band": 3,
+    "line_id": "N016",
+    "word": "three-statement",
+    "what": "Format shift 2: 3-statement Qs"
+  },
+  {
+    "t": 239.19,
+    "band": 3,
+    "line_id": "N016",
+    "word": "numericals",
+    "what": "Format shift 3: No-option numericals"
+  },
+  {
+    "t": 241.75,
+    "band": 3,
+    "line_id": "N017",
+    "word": "Four.",
+    "what": "Promise 4 story: Rule cut-off plaque"
+  },
+  {
+    "t": 247.49,
+    "band": 3,
+    "line_id": "N017",
+    "word": "thirty-first",
+    "what": "31 DEC 2026 date reveal"
+  },
+  {
+    "t": 251.34,
+    "band": 3,
+    "line_id": "N017",
+    "word": "May",
+    "what": "MAY–JUN 2027 exam window"
+  },
+  {
+    "t": 262.54,
+    "band": 3,
+    "line_id": "N017",
+    "word": "trap",
+    "what": "Live Trap Card: OLD ✗ struck / NOW ✓"
+  },
+  {
+    "t": 266.73,
+    "band": 3,
+    "line_id": "N018",
+    "word": "Five.",
+    "what": "Promise 5 story: Plain English + Calculator"
+  },
+  {
+    "t": 277.89,
+    "band": 3,
+    "line_id": "N018",
+    "word": "Indian",
+    "what": "Real Indian branch label"
+  },
+  {
+    "t": 282.54,
+    "band": 3,
+    "line_id": "N018",
+    "word": "twelve-digit",
+    "what": "12-DIGIT BASIC dock + key glow"
+  },
+  {
+    "t": 286.78,
+    "band": 3,
+    "line_id": "N019",
+    "word": "Six.",
+    "what": "Promise 6 story: 400+ bar builds"
+  },
+  {
+    "t": 297.29,
+    "band": 3,
+    "line_id": "N019",
+    "word": "clean",
+    "what": "Coral strike across 400+ bar"
+  },
+  {
+    "t": 301.99,
+    "band": 3,
+    "line_id": "N019",
+    "word": "Seventy-three",
+    "what": "Calm 73 focused classes bar"
+  },
+  {
+    "t": 307.84,
+    "band": 3,
+    "line_id": "N020",
+    "word": "other",
+    "what": "Other papers · Small fee"
+  },
+  {
+    "t": 317.84,
+    "band": 3,
+    "line_id": "N020",
+    "word": "stays",
+    "what": "BFM stays free anchor"
+  },
+  {
+    "t": 321.14,
+    "band": 3,
+    "line_id": "N021",
+    "word": "four-module",
+    "what": "Ch4 intro: 4 module blocks A B C D"
+  },
+  {
+    "t": 326.05,
+    "band": 3,
+    "line_id": "N022",
+    "word": "Module",
+    "what": "Module A story: Forex counter & cargo ship"
+  },
+  {
+    "t": 328.24,
+    "band": 4,
+    "line_id": "N022",
+    "word": "twenty-eight",
+    "what": "28 CLASSES dock"
+  },
+  {
+    "t": 341.84,
+    "band": 4,
+    "line_id": "N022",
+    "word": "Incoterms,",
+    "what": "Topic pill: LC · UCP 600"
+  },
+  {
+    "t": 346.84,
+    "band": 4,
+    "line_id": "N022",
+    "word": "FEMA",
+    "what": "Topic pill: FEMA · NRI"
+  },
+  {
+    "t": 349.04,
+    "band": 4,
+    "line_id": "N022",
+    "word": "External",
+    "what": "Topic pill: ECB · GIFT CITY"
+  },
+  {
+    "t": 356.57,
+    "band": 3,
+    "line_id": "N023",
+    "word": "Module",
+    "what": "Module B story: Basel Risk Shield"
+  },
+  {
+    "t": 358.84,
+    "band": 4,
+    "line_id": "N023",
+    "word": "twenty",
+    "what": "20 CLASSES dock"
+  },
+  {
+    "t": 367.64,
+    "band": 4,
+    "line_id": "N023",
+    "word": "credit,",
+    "what": "Topic pill: CREDIT · MARKET"
+  },
+  {
+    "t": 371.54,
+    "band": 4,
+    "line_id": "N023",
+    "word": "Value",
+    "what": "Topic pill: VAR · STRESS"
+  },
+  {
+    "t": 379.69,
+    "band": 4,
+    "line_id": "N023",
+    "word": "LCR",
+    "what": "Topic pill: LCR · NSFR"
+  },
+  {
+    "t": 381.2,
+    "band": 3,
+    "line_id": "N024",
+    "word": "Module",
+    "what": "Module C story: Treasury Dealing Desk"
+  },
+  {
+    "t": 383.34,
+    "band": 4,
+    "line_id": "N024",
+    "word": "fifteen",
+    "what": "15 CLASSES dock"
+  },
+  {
+    "t": 394.59,
+    "band": 4,
+    "line_id": "N024",
+    "word": "CRR",
+    "what": "Topic pill: CRR · SLR"
+  },
+  {
+    "t": 395.49,
+    "band": 4,
+    "line_id": "N024",
+    "word": "bond",
+    "what": "Topic pill: BOND DURATION"
+  },
+  {
+    "t": 402.34,
+    "band": 4,
+    "line_id": "N024",
+    "word": "derivatives,",
+    "what": "Topic pill: DERIVATIVES"
+  },
+  {
+    "t": 406.98,
+    "band": 3,
+    "line_id": "N025",
+    "word": "Module",
+    "what": "Module D story: Balance Sheet scale"
+  },
+  {
+    "t": 409.54,
+    "band": 4,
+    "line_id": "N025",
+    "word": "ten",
+    "what": "10 CLASSES dock"
+  },
+  {
+    "t": 418.89,
+    "band": 4,
+    "line_id": "N025",
+    "word": "NPA",
+    "what": "Topic pill: NPA · RECOVERY"
+  },
+  {
+    "t": 422.54,
+    "band": 4,
+    "line_id": "N025",
+    "word": "interest-rate",
+    "what": "Topic pill: RATE · GAP"
+  },
+  {
+    "t": 428.49,
+    "band": 4,
+    "line_id": "N025",
+    "word": "RAROC",
+    "what": "Topic pill: RAROC · EVA"
+  },
+  {
+    "t": 431.04,
+    "band": 3,
+    "line_id": "N026",
+    "word": "Twenty-eight,",
+    "what": "Arithmetic build: 28"
+  },
+  {
+    "t": 432.79,
+    "band": 3,
+    "line_id": "N026",
+    "word": "fifteen,",
+    "what": "Arithmetic build: + 15"
+  },
+  {
+    "t": 433.79,
+    "band": 3,
+    "line_id": "N026",
+    "word": "ten.",
+    "what": "Arithmetic build: + 10"
+  },
+  {
+    "t": 434.24,
+    "band": 3,
+    "line_id": "N026",
+    "word": "Seventy-three",
+    "what": "= 73 classes payoff"
+  },
+  {
+    "t": 441.64,
+    "band": 2,
+    "line_id": "N027",
+    "word": "habit",
+    "what": "Ch5 note: One simple habit"
+  },
+  {
+    "t": 447.49,
+    "band": 3,
+    "line_id": "N027",
+    "word": "smooth.",
+    "what": "Smooth tonight"
+  },
+  {
+    "t": 450.09,
+    "band": 3,
+    "line_id": "N027",
+    "word": "remembered",
+    "what": "Smooth struck -> Remembered in exam"
+  },
+  {
+    "t": 453.04,
+    "band": 3,
+    "line_id": "N028",
+    "word": "notebook",
+    "what": "Ch5 story: Study desk notebook & calculator"
+  },
+  {
+    "t": 457.14,
+    "band": 3,
+    "line_id": "N028",
+    "word": "pause",
+    "what": "Active pause ring builds"
+  },
+  {
+    "t": 466.64,
+    "band": 4,
+    "line_id": "N028",
+    "word": "past-exam",
+    "what": "Dock: PAST-EXAM ROUND"
+  },
+  {
+    "t": 471.04,
+    "band": 4,
+    "line_id": "N028",
+    "word": "take-home",
+    "what": "Dock: TAKE-HOME SUM"
+  },
+  {
+    "t": 477.69,
+    "band": 3,
+    "line_id": "N029",
+    "word": "subscribe",
+    "what": "End-screen safe card: 1. Subscribe"
+  },
+  {
+    "t": 478.35,
+    "band": 3,
+    "line_id": "N029",
+    "word": "OfficerOS",
+    "what": "Brand Moment #2: OfficerOS emblem + wordmark on end card"
+  },
+  {
+    "t": 480.33,
+    "band": 3,
+    "line_id": "N029",
+    "word": "bookmark",
+    "what": "End-screen safe card: 2. Bookmark"
+  },
+  {
+    "t": 482.13,
+    "band": 3,
+    "line_id": "N029",
+    "word": "share",
+    "what": "End-screen safe card: 3. Share"
+  },
+  {
+    "t": 490.72,
+    "band": 3,
+    "line_id": "N030",
+    "word": "sip",
+    "what": "End-screen safe close: See you in"
+  },
+  {
+    "t": 495.77,
+    "band": 3,
+    "line_id": "N030",
+    "word": "first",
+    "what": "Closing line: the first class of Module A"
+  }
 ]
