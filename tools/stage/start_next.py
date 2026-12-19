@@ -30,6 +30,13 @@ def script_of(i):
     return os.path.relpath(hits[0], ROOT) if hits and os.path.exists(hits[0]) else f'course/bfm/<module>/{i}/script_class.md'
 
 
+def ls(path):
+    try:
+        return drive('ls', path)
+    except Exception:
+        return ''  # a folder that does not exist yet
+
+
 def tell_claude(text):
     tok = os.environ.get('GH_TOKEN')
     if not tok:
@@ -51,10 +58,10 @@ def main():
         print(f'no next lesson after {a.done}')
         return
     nxt = ids[ids.index(a.done) + 1]
-    if 'to_gemini.md' in drive('ls', f'_gemini/handoff/STAGE_{nxt}'):
+    if 'to_gemini.md' in ls(f'_gemini/handoff/STAGE_{nxt}'):
         print(f'{nxt}: already started (handoff exists); nothing sent')
         return
-    have = drive('ls', f'BFM/{nxt}/stage')
+    have = ls(f'BFM/{nxt}/stage')
     if 'master.wav' not in have or 'words.json' not in have:
         tell_claude(f'[STAGE-NEXT] {a.done} is mastered. Next is {nxt}, but its stage audio '
                     f'(BFM/{nxt}/stage/master.wav + words.json) is not in Drive. Claude: build it, then start {nxt}.')
