@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=1280, initial-scale=1" />
+  <title>CAIIB BFM · S00 Course Intro &amp; Roadmap (v2)</title>
+  <link rel="stylesheet" href="./shared.css" />
+</head>
+<body>
+  <div id="stage">
+    <div id="bg-grid"></div>
+    <header id="band1">
+      <div id="hdr-tag">01 · 9 PM</div>
+      <div id="hdr-dots"></div>
+    </header>
+    <div id="band2">
+      <div id="note-text"></div>
+    </div>
+    <main id="band3"></main>
+    <div id="band4"></div>
+    <footer id="band5">
+      <div id="cap-pill"></div>
+    </footer>
+    <div id="progress-track"><div id="progress-fill"></div></div>
+  </div>
+
+  <script src="./data/s00_captions.js"></script>
+  <script src="./shared.js"></script>
+  <script src="./chapters/ch1.js"></script>
+  <script src="./chapters/ch2.js"></script>
+  <script src="./chapters/ch3.js"></script>
+  <script src="./chapters/ch4.js"></script>
+  <script src="./chapters/ch5.js"></script>
+  <script>
+    if (window.renderAt) window.renderAt(0);
+  </script>
+</body>
+</html>

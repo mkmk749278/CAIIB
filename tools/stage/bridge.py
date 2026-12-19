@@ -1,0 +1,243 @@
+#!/usr/bin/env python3
+"""Drive -> GitHub bridge for Gemini's stage lessons (2026-12-19).
+
+Gemini's GitHub connector works only in a live chat, never in its scheduled runs, but Drive works in both.
+So Gemini drops files in Drive `CAIIB/_gemini/stage_outbox/` and this script (run every 15 min by
+.github/workflows/stage-bridge.yml) turns them into GitHub actions:
+
+  <ID>_r<N>.zip        a whole stage bundle (the folder video/stage/<ID>/, zipped either with or without the
+                       video/stage/<ID>/ prefix). Becomes branch gemini/stage-<ID>-r<N> (from main, only that
+                       folder replaced), a draft PR, and a stage-render run (720p30 review cut + checks).
+  <ID>_r<N>_READY.md   Gemini's own blind-viewer verdict for round N. Posted on that round's PR as
+                       "READY FOR OWNER", so the owner can comment `/master <ID>`.
+
+Every handled file moves to stage_outbox/done/ (or rejected/), and a note goes to
+`_gemini/stage_reports/<ID>/` (the render workflow writes its report there too), so Gemini can follow
+everything from Drive alone.
+
+Safety: a zip may only hold files for video/stage/<ID>/ (no paths outside it, no `..`, no links, allowed file
+types only, size caps). Checks, tools and workflows can never change through the bridge.
+
+  python3 tools/stage/bridge.py            # run (needs GDRIVE_RCLONE_TOKEN, GH_TOKEN, GITHUB_REPOSITORY)
+  python3 tools/stage/bridge.py --check Z  # only validate a local zip, print what would be committed
+"""
+import json, os, re, shutil, stat, subprocess, sys, tempfile, urllib.request, zipfile
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[2]
+DRIVE = str(ROOT / 'tools/drive/drive.sh')
+OUTBOX = '_gemini/stage_outbox'
+REPORTS = '_gemini/stage_reports'
+ZIP_RE = re.compile(r'([A-Za-z0-9]+)_r(\d+)\.zip')
+READY_RE = re.compile(r'([A-Za-z0-9]+)_r(\d+)_READY\.md')
+ALLOWED_EXT = {'.html', '.css', '.js', '.mjs', '.json', '.md', '.txt', '.svg', '.png', '.jpg', '.jpeg', '.webp'}
+MAX_FILE = 5 * 1024 * 1024
+MAX_TOTAL = 40 * 1024 * 1024
+MAX_FILES = 400
+
+
+def sh(*cmd, check=True, cwd=ROOT, env=None):
+    r = subprocess.run(cmd, cwd=cwd, capture_output=True, text=True, env=env)
+    if check and r.returncode:
+        raise RuntimeError(f"{' '.join(cmd[:3])}… failed: {r.stderr.strip()[-500:]}")
+    return r.stdout
+
+
+def drive(*args, check=True, env_extra=None):
+    env = dict(os.environ, **(env_extra or {}))
+    return sh(DRIVE, *args, check=check, env=env)
+
+
+def gh(method, path, body=None):
+    req = urllib.request.Request(
+        f"https://api.github.com/repos/{os.environ['GITHUB_REPOSITORY']}/{path}",
+        data=json.dumps(body).encode() if body is not None else None, method=method,
+        headers={'Authorization': f"Bearer {os.environ['GH_TOKEN']}",
+                 'Accept': 'application/vnd.github+json'})
+    with urllib.request.urlopen(req, timeout=60) as r:
+        txt = r.read().decode()
+        return json.loads(txt) if txt else {}
+
+
+def validate(zip_path: Path, stage_id: str):
+    """Return (list of (member, relative path inside the bundle), problems)."""
+    problems, files, total = [], [], 0
+    with zipfile.ZipFile(zip_path) as z:
+        infos = [i for i in z.infolist() if not i.is_dir()]
+        names = [i.filename for i in infos]
+        prefix = f'video/stage/{stage_id}/'
+        if any(n.startswith(prefix) for n in names):
+            base = prefix
+        elif 'stage.json' in names:
+            base = ''
+        else:
+            # one top folder holding stage.json (e.g. "S00/stage.json")
+            tops = {n.split('/')[0] for n in names if n.count('/') == 1 and n.endswith('/stage.json')}
+            base = (tops.pop() + '/') if len(tops) == 1 else None
+        if base is None:
+            return [], ['no stage.json at the zip root, in video/stage/<ID>/ or in one top folder']
+        if len(infos) > MAX_FILES:
+            problems.append(f'{len(infos)} files (max {MAX_FILES})')
+        for i in infos:
+            n = i.filename
+            if '__MACOSX' in n or n.endswith('.DS_Store'):
+                continue
+            if not n.startswith(base):
+                problems.append(f'outside the bundle: {n}')
+                continue
+            rel = n[len(base):]
+            if n.startswith('/') or '\\' in n or any(p in ('..', '') for p in rel.split('/')):
+                problems.append(f'unsafe path: {n}')
+                continue
+            if stat.S_ISLNK(i.external_attr >> 16):
+                problems.append(f'symlink not allowed: {n}')
+                continue
+            if rel.split('/')[0] == 'node_modules':
+                continue  # never commit dependencies; the renderer installs its own
+            if Path(rel).suffix.lower() not in ALLOWED_EXT:
+                problems.append(f'file type not allowed: {n}')
+                continue
+            if i.file_size > MAX_FILE:
+                problems.append(f'too large ({i.file_size // 1024} KB): {n}')
+            total += i.file_size
+            files.append((n, rel))
+        if total > MAX_TOTAL:
+            problems.append(f'bundle {total // 1024 // 1024} MB (max {MAX_TOTAL // 1024 // 1024} MB)')
+        rels = {r for _, r in files}
+        if 'stage.json' not in rels:
+            problems.append('stage.json missing')
+        else:
+            try:
+                meta = json.loads(z.read(base + 'stage.json'))
+                for k in ('id', 'audio', 'duration'):
+                    if k not in meta:
+                        problems.append(f'stage.json lacks "{k}"')
+            except Exception as e:
+                problems.append(f'stage.json does not parse: {e}')
+    return files, problems
+
+
+def note(stage_id, name, text):
+    with tempfile.TemporaryDirectory() as d:
+        p = Path(d) / name
+        p.write_text(text)
+        drive('push', f'{REPORTS}/{stage_id}', str(p))
+
+
+def handle_zip(name, stage_id, rnd, work: Path):
+    branch = f'gemini/stage-{stage_id}-r{rnd}'
+    drive('pull', OUTBOX, str(work), env_extra={'GDRIVE_INCLUDE': name})
+    zp = work / name
+    files, problems = validate(zp, stage_id)
+    if not problems and sh('git', 'ls-remote', '--heads', 'origin', branch).strip():
+        problems.append(f'branch {branch} already exists: send the next round number')
+    if problems:
+        drive('move', f'{OUTBOX}/{name}', f'{OUTBOX}/rejected/{name}')
+        note(stage_id, f'{stage_id}_r{rnd}_REJECTED.md',
+             f'# {name} rejected by the bridge\n\nNothing was committed or rendered. Fix and send it again '
+             f'(same round number is fine).\n\n' + '\n'.join(f'- {p}' for p in problems) + '\n')
+        print(f'REJECTED {name}: {problems}')
+        return
+
+    sh('git', 'checkout', '-q', '-B', branch, 'origin/main')
+    bundle = ROOT / 'video/stage' / stage_id
+    old_stage = (bundle / 'stage.json').read_text() if (bundle / 'stage.json').exists() else None
+    if bundle.exists():
+        shutil.rmtree(bundle)
+    with zipfile.ZipFile(zp) as z:
+        for member, rel in files:
+            dst = bundle / rel
+            dst.parent.mkdir(parents=True, exist_ok=True)
+            dst.write_bytes(z.read(member))
+    # keep the project's script link if Gemini's stage.json lost it
+    meta = json.loads((bundle / 'stage.json').read_text())
+    if 'script' not in meta and old_stage and 'script' in json.loads(old_stage):
+        meta['script'] = json.loads(old_stage)['script']
+        (bundle / 'stage.json').write_text(json.dumps(meta, indent=2, ensure_ascii=False) + '\n')
+    sh('git', 'add', '-A', f'video/stage/{stage_id}')
+    if not sh('git', 'diff', '--cached', '--name-only').strip():
+        drive('move', f'{OUTBOX}/{name}', f'{OUTBOX}/rejected/{name}')
+        note(stage_id, f'{stage_id}_r{rnd}_REJECTED.md', f'# {name}: no change against main, nothing to render\n')
+        print(f'NO CHANGE {name}')
+        return
+    sh('git', '-c', 'user.name=Gemini (Drive bridge)', '-c', 'user.email=noreply@github.com',
+       'commit', '-q', '-m', f'stage {stage_id} r{rnd}: Gemini bundle via the Drive bridge\n\nSource: Drive CAIIB/{OUTBOX}/{name}')
+    sh('git', 'push', '-q', 'origin', f'HEAD:refs/heads/{branch}')
+
+    pr_num, pr_url = '', ''
+    try:
+        pr = gh('POST', 'pulls', {
+            'title': f'Stage {stage_id} r{rnd} (Gemini, via the Drive bridge)', 'head': branch, 'base': 'main',
+            'draft': True,
+            'body': f'Bundle `{name}` from Drive `CAIIB/{OUTBOX}/`, committed by the bridge.\n\n'
+                    f'The stage-render run posts its report here and in Drive `CAIIB/{REPORTS}/{stage_id}/`.\n'
+                    f'When Gemini\'s blind viewer passes it, the bridge posts **READY FOR OWNER**; '
+                    f'the owner then comments `/master {stage_id}` for the 1080p60 master.\n'})
+        pr_num, pr_url = str(pr['number']), pr['html_url']
+    except Exception as e:  # Actions may not be allowed to open PRs: the report still goes to Drive
+        print(f'PR not opened ({e}); report goes to Drive only')
+    gh('POST', 'actions/workflows/stage-render.yml/dispatches',
+       {'ref': branch, 'inputs': {'id': stage_id, 'fps': '30', 'scale': '1', 'pr': pr_num}})
+    drive('move', f'{OUTBOX}/{name}', f'{OUTBOX}/done/{name}')
+    note(stage_id, f'{stage_id}_r{rnd}_bridge.md',
+         f'# {name} accepted\n\n- branch: `{branch}`\n- PR: {pr_url or "(none)"}\n- files: {len(files)}\n'
+         f'- render started (720p30 review cut). The report arrives in this folder as '
+         f'`{stage_id}_r{rnd}_report.md` and `LATEST.md` in about 15 minutes.\n')
+    print(f'ACCEPTED {name} -> {branch} PR {pr_num or "-"}')
+
+
+def handle_ready(name, stage_id, rnd, work: Path):
+    branch = f'gemini/stage-{stage_id}-r{rnd}'
+    drive('pull', OUTBOX, str(work), env_extra={'GDRIVE_INCLUDE': name})
+    text = (work / name).read_text(errors='replace')[:6000]
+    owner = os.environ['GITHUB_REPOSITORY'].split('/')[0]
+    prs = gh('GET', f'pulls?head={owner}:{branch}&state=open')
+    if not prs:
+        drive('move', f'{OUTBOX}/{name}', f'{OUTBOX}/rejected/{name}')
+        note(stage_id, f'{stage_id}_r{rnd}_READY_REJECTED.md', f'# {name}: no open PR for `{branch}`\n')
+        return
+    gh('POST', f"issues/{prs[0]['number']}/comments", {'body':
+        f'## READY FOR OWNER: stage {stage_id} r{rnd}\n\nGemini\'s own verdict (from Drive `{OUTBOX}/{name}`):\n\n'
+        f'{text}\n\n---\nClaude does the final quality gate next. After that, the owner comments '
+        f'`/master {stage_id}` on this PR for the 1080p60 master.'})
+    drive('move', f'{OUTBOX}/{name}', f'{OUTBOX}/done/{name}')
+    print(f'READY posted on PR {prs[0]["number"]}')
+
+
+def main():
+    if len(sys.argv) == 3 and sys.argv[1] == '--check':
+        zp = Path(sys.argv[2])
+        m = ZIP_RE.fullmatch(zp.name)
+        if not m:
+            sys.exit(f'name must be <ID>_r<N>.zip, got {zp.name}')
+        files, problems = validate(zp, m.group(1))
+        for _, rel in files:
+            print('  ', rel)
+        print('PROBLEMS:' if problems else 'OK', *problems, sep='\n  ')
+        sys.exit(1 if problems else 0)
+
+    listing = drive('rclone', 'lsf', '--files-only', '--max-depth', '1', f'gd:{OUTBOX}', check=False)
+    names = sorted(n.strip() for n in listing.splitlines() if n.strip())
+    if not names:
+        print('outbox empty')
+        return
+    sh('git', 'fetch', '-q', 'origin', 'main')
+    errors = 0
+    for name in names:
+        m, r = ZIP_RE.fullmatch(name), READY_RE.fullmatch(name)
+        with tempfile.TemporaryDirectory() as d:
+            try:
+                if m:
+                    handle_zip(name, m.group(1), m.group(2), Path(d))
+                elif r:
+                    handle_ready(name, r.group(1), r.group(2), Path(d))
+                else:
+                    print(f'ignored (unknown name): {name}')
+            except Exception as e:
+                errors += 1
+                print(f'ERROR {name}: {e}')
+    sys.exit(1 if errors else 0)
+
+
+if __name__ == '__main__':
+    main()

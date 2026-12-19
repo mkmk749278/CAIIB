@@ -1,0 +1,121 @@
+// Chapter 5 (431.73–487.55s): N027–N030 · One Habit Story + End-Screen-Safe Close (last 20s y:120-350 x:320-960)
+window.S00.renderers[5] = function(t, stage) {
+  const { tw, clamp, camScale, draw, strikeSVG, underlineSVG, setNote, setDock } = window.S00;
+
+  if (t < 443.15) {
+    // 431.73–443.15s BOARD: Smooth tonight (struck) -> Remembered in exam
+    const p1 = tw(t, 432.60, 0.6);
+    const pSm = tw(t, 438.45, 0.6);
+    const pRem = tw(t, 441.05, 0.65);
+    const sc = camScale(t, 431.73, 443.15, 1.03);
+
+    setNote('One simple habit', p1, '#E8B05C');
+    if (t < 438.20) {
+      const pLine = tw(t, 434.00, 2.2);
+      stage.innerHTML = `
+        <div class="scene-col" style="gap:24px;transform:scale(${sc});">
+          <div class="hero c-amber" style="opacity:${p1.toFixed(3)};">First-attempt pass</div>
+          <div style="opacity:${pLine.toFixed(3)};">${underlineSVG(pLine, '#E8B05C', 480)}</div>
+        </div>
+      `;
+    } else {
+      stage.innerHTML = `
+        <div class="scene-col" style="gap:28px;transform:scale(${sc});">
+          <div class="strike-wrap" style="opacity:${pSm.toFixed(3)};">
+            <span class="keyline c-slate">Smooth tonight</span>
+            ${strikeSVG(pRem)}
+          </div>
+          <div class="hero c-sage" style="opacity:${pRem.toFixed(3)};">Remembered in exam</div>
+          <div style="opacity:${pRem.toFixed(3)};">${underlineSVG(pRem, '#62C79B', 500)}</div>
+        </div>
+      `;
+    }
+  } else if (t < 467.20) {
+    // 443.15–467.20s STORY: Evening Study Desk (Notebook + 12-Digit Calculator + Active Pause Ring)
+    const pDesk  = tw(t, 444.00, 0.65);
+    const pPause = tw(t, 448.10, 0.65);
+    const pPast  = tw(t, 457.60, 0.65);
+    const pHome  = tw(t, 462.00, 0.65);
+    const sc = camScale(t, 443.15, 467.20, 1.03);
+    const ringProg = clamp((t - 448.10) / 8.5, 0, 1);
+
+    let dockText = 'PAUSE & PUNCH';
+    if (t >= 462.0) dockText = 'TAKE-HOME SUM';
+    else if (t >= 457.6) dockText = 'PAST-EXAM ROUND';
+
+    setNote('Active recall', pPause, '#62C79B');
+    setDock([{ text: dockText, tone: 'amber', op: pPause }]);
+
+    stage.innerHTML = `
+      <div class="scene-wrap" style="transform:scale(${sc});">
+        <svg width="1060" height="360" viewBox="0 0 1060 360" style="display:block;">
+          <!-- Left: Open Notebook -->
+          <g opacity="${pDesk.toFixed(3)}">
+            <rect x="30" y="64" width="310" height="226" rx="16" fill="#F5F0E6" stroke="#E8B05C" stroke-width="4"/>
+            <line x1="185" y1="64" x2="185" y2="290" stroke="#8D99A6" stroke-width="3"/>
+            <line x1="56" y1="114" x2="162" y2="114" stroke="#2F3E4D" stroke-width="4" stroke-linecap="round"/>
+            <line x1="56" y1="150" x2="152" y2="150" stroke="#62C79B" stroke-width="4" stroke-linecap="round"/>
+            <line x1="210" y1="114" x2="314" y2="114" stroke="#2F3E4D" stroke-width="4" stroke-linecap="round"/>
+            <line x1="210" y1="150" x2="298" y2="150" stroke="#E8B05C" stroke-width="4" stroke-linecap="round"/>
+            <text x="185" y="338" text-anchor="middle" font-family="DMSans" font-size="37" font-weight="700" fill="#F5F0E6">NOTEBOOK</text>
+          </g>
+
+          <!-- Center: Pause Ring -->
+          <g transform="translate(530, 174)" opacity="${pPause.toFixed(3)}">
+            <circle cx="0" cy="0" r="88" fill="#18212A" stroke="#2F3E4D" stroke-width="10"/>
+            <circle cx="0" cy="0" r="88" fill="none" stroke="#62C79B" stroke-width="10" stroke-linecap="round"
+              pathLength="1" stroke-dasharray="1" stroke-dashoffset="${draw(ringProg)}" transform="rotate(-90)"/>
+            <rect x="-24" y="-32" width="16" height="64" rx="4" fill="#E8B05C"/>
+            <rect x="8" y="-32" width="16" height="64" rx="4" fill="#E8B05C"/>
+          </g>
+
+          <!-- Right: Basic 12-Digit Calculator -->
+          <g opacity="${pDesk.toFixed(3)}">
+            <rect x="740" y="42" width="260" height="248" rx="20" fill="#18212A" stroke="#62C79B" stroke-width="4"/>
+            <rect x="764" y="66" width="212" height="54" rx="8" fill="#101820" stroke="#E8B05C" stroke-width="2.5"/>
+            <rect x="764" y="138" width="58" height="40" rx="8" fill="#23303D"/>
+            <rect x="841" y="138" width="58" height="40" rx="8" fill="#23303D"/>
+            <rect x="918" y="138" width="58" height="40" rx="8" fill="#E8B05C"/>
+            <rect x="764" y="196" width="58" height="40" rx="8" fill="#23303D"/>
+            <rect x="841" y="196" width="58" height="40" rx="8" fill="#23303D"/>
+            <rect x="918" y="196" width="58" height="40" rx="8" fill="#62C79B"/>
+            <text x="870" y="338" text-anchor="middle" font-family="DMSans" font-size="37" font-weight="700" fill="#62C79B">CALCULATOR</text>
+          </g>
+        </svg>
+      </div>
+    `;
+  } else if (t < 480.20) {
+    // 467.20–480.20s END-SCREEN SAFE (last 20 s: strictly inside y 120–350, x 320–960, lower right clear!)
+    const pSub  = tw(t, 468.70, 0.5);
+    const pBook = tw(t, 469.65, 0.5);
+    const pShr  = tw(t, 471.30, 0.5);
+    const sc = camScale(t, 467.20, 480.20, 1.025);
+
+    const active = t >= 471.30 ? 3 : t >= 469.65 ? 2 : 1;
+    const item = (lbl, p, idx) => {
+      const dim = active > idx ? 0.52 : 1;
+      const col = active === idx ? 'c-amber' : 'c-ivory';
+      return `<div class="label ${col}" style="opacity:${(p * dim).toFixed(3)};">${lbl}</div>`;
+    };
+
+    stage.innerHTML = `
+      <div class="endscreen-safe" style="transform:scale(${sc});">
+        ${item('1. Subscribe', pSub, 1)}
+        ${item('2. Bookmark', pBook, 2)}
+        ${item('3. Share', pShr, 3)}
+      </div>
+    `;
+  } else {
+    // 480.20–487.55s END-SCREEN SAFE CLOSING CARD (y 120–350, x 320–960, fixed wording: "the first class of Module A")
+    const p1 = tw(t, 480.60, 0.6);
+    const p2 = tw(t, 485.60, 0.65);
+    const sc = camScale(t, 480.20, 487.55, 1.025);
+
+    stage.innerHTML = `
+      <div class="endscreen-safe" style="transform:scale(${sc});border-color:#62C79B;">
+        <div class="hand-56 c-amber" style="opacity:${p1.toFixed(3)};">See you in</div>
+        <div class="keyline c-sage" style="opacity:${p2.toFixed(3)};">the first class of Module A</div>
+      </div>
+    `;
+  }
+};
