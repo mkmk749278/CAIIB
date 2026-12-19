@@ -33,4 +33,7 @@ jobs:
         env:
           GDRIVE_RCLONE_TOKEN: ${{ secrets.GDRIVE_RCLONE_TOKEN }}
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GMAIL_ADDRESS: ${{ secrets.GMAIL_ADDRESS }}
+          GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+          HANDOFF_TO: ${{ secrets.HANDOFF_TO }}
         run: python3 tools/stage/bridge.py

@@ -117,11 +117,18 @@ def validate(zip_path: Path, stage_id: str):
     return files, problems
 
 
-def note(stage_id, name, text):
+def note(stage_id, name, text, wake=False):
     with tempfile.TemporaryDirectory() as d:
         p = Path(d) / name
         p.write_text(text)
-        drive('push', f'{REPORTS}/{stage_id}', str(p))
+        url = drive('push', f'{REPORTS}/{stage_id}', str(p)).split()[-1]
+    if wake:  # a refused round must not wait an hour for Gemini's sweep
+        try:
+            sys.path.insert(0, str(ROOT / 'tools/stage'))
+            from notify_gemini import send_wake
+            send_wake(f'STAGE {name[:-3]}', f'STAGE {name[:-3]}: fix and send again', url)
+        except Exception as e:
+            print(f'wake-up email failed: {e}')
 
 
 def handle_zip(name, stage_id, rnd, work: Path):
@@ -135,7 +142,7 @@ def handle_zip(name, stage_id, rnd, work: Path):
         drive('move', f'{OUTBOX}/{name}', f'{OUTBOX}/rejected/{name}')
         note(stage_id, f'{stage_id}_r{rnd}_REJECTED.md',
              f'# {name} rejected by the bridge\n\nNothing was committed or rendered. Fix and send it again '
-             f'(same round number is fine).\n\n' + '\n'.join(f'- {p}' for p in problems) + '\n')
+             f'(same round number is fine).\n\n' + '\n'.join(f'- {p}' for p in problems) + '\n', wake=True)
         print(f'REJECTED {name}: {problems}')
         return
 
@@ -157,7 +164,7 @@ def handle_zip(name, stage_id, rnd, work: Path):
     sh('git', 'add', '-A', f'video/stage/{stage_id}')
     if not sh('git', 'diff', '--cached', '--name-only').strip():
         drive('move', f'{OUTBOX}/{name}', f'{OUTBOX}/rejected/{name}')
-        note(stage_id, f'{stage_id}_r{rnd}_REJECTED.md', f'# {name}: no change against main, nothing to render\n')
+        note(stage_id, f'{stage_id}_r{rnd}_REJECTED.md', f'# {name}: no change against main, nothing to render\n', wake=True)
         print(f'NO CHANGE {name}')
         return
     sh('git', '-c', 'user.name=Gemini (Drive bridge)', '-c', 'user.email=noreply@github.com',

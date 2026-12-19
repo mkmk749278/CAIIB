@@ -360,6 +360,26 @@ jobs:
           curl -sS -f -X POST -H "Authorization: Bearer ${GH_TOKEN}" -H "Accept: application/vnd.github+json" \
             "https://api.github.com/repos/${{ github.repository }}/issues/${{ needs.plan.outputs.pr_number }}/comments" \
             --data @final_out/pr_comment.json > /dev/null
+      - name: Wake Gemini (Drive request + Gmail wake-up email)
+        if: needs.plan.outputs.mode == 'review'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GMAIL_ADDRESS: ${{ secrets.GMAIL_ADDRESS }}
+          GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+          HANDOFF_TO: ${{ secrets.HANDOFF_TO }}
+          OUT_NAME: ${{ steps.mux.outputs.out_name }}
+        run: |
+          STAGE="${{ needs.plan.outputs.stage_name }}"
+          STEM="${OUT_NAME%.mp4}"
+          ROUND=$(sed -n 's#^r\([0-9][0-9]*\)_.*#\1#p' <<< "$STEM")
+          PR_NUM="${{ needs.plan.outputs.pr_number }}"
+          if [ -z "$PR_NUM" ]; then
+            PR_NUM=$(curl -sS -H "Authorization: Bearer ${GH_TOKEN}" -H "Accept: application/vnd.github+json" \
+              "https://api.github.com/repos/${{ github.repository }}/pulls?head=${{ github.repository_owner }}:${GITHUB_REF_NAME}&state=open" \
+              | python3 -c 'import json,sys; d=json.load(sys.stdin); print(d[0]["number"] if isinstance(d, list) and d else "")')
+          fi
+          python3 tools/stage/notify_gemini.py --stage "$STAGE" --round "$ROUND" --report final_out/report.json \
+            --report-md "final_out/${STAGE}_${STEM}_report.md" ${PR_NUM:+--pr "$PR_NUM"}
       - name: Fail job if independent checks failed
         if: steps.checks.outputs.exit_code != '0'
         run: |
