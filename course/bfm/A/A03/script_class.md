@@ -361,3 +361,6 @@ N059 · Next class: cross rates. When the bank has no direct quote for a currenc
 
 N060 · Steady work on your calculator today. Your fingers learn these steps faster than your notes ever will.
 > 1 S: calculator screen dims
+
+N060a · Keep practising, and keep learning with OfficerOS.
+> 1 S: the OfficerOS emblem and name settle in, end card

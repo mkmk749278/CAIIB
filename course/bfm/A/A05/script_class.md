@@ -395,3 +395,6 @@ N067 · Next class, an exporter's buyer pays two months early, and we see what h
 
 N068 · Good session on the calendar and the points today. Keep those four hooks close, and bring your answer to that discount drill next time.
 > 1 S: the calendar strip settles; lights dim
+
+N068a · Thanks for learning with OfficerOS today.
+> 1 S: the OfficerOS emblem and name settle in, end card

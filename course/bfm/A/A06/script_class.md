@@ -413,3 +413,6 @@ N066 · Next class, we move to the goods themselves: who pays the freight and wh
 
 N067 · Steady work through all four forward changes today. Keep those four hooks close, and bring your answer to that market-fall drill next time.
 > 1 S: the amber counter flips back; lights dim
+
+N067a · The Incoterms road opens next, here on OfficerOS.
+> 1 S: the OfficerOS emblem and name settle in, end card
