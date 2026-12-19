@@ -105,18 +105,24 @@ window.S00.renderers[1] = function(t, stage) {
       </div>
     `;
   } else {
-    // BOARD MODE (15.10–27.76s): Real grit -> Every minute respected
-    const pTitle = tw(t, 15.16, 0.6);
+    // BOARD MODE (15.10–27.76s): Bank Financial Management -> Real grit -> Every minute respected
+    const pTitle = tw(t, 15.16, 0.55);
+    const pUL1   = tw(t, 16.40, 0.90);
     const pGrit  = tw(t, 19.65, 0.65);
-    const pResp  = tw(t, 23.90, 0.7);
-    const pLine  = tw(t, 24.40, 0.9);
+    const pResp  = tw(t, 23.90, 0.70);
+    const pLine  = tw(t, 24.40, 0.90);
     const sc = camScale(t, 15.10, 27.76, 1.035);
 
+    const titleDim = 1 - 0.52 * pGrit;
     setNote('First promise', tw(t, 21.8, 0.5), '#E8B05C');
     setDock([{ text: 'CAIIB · BFM', tone: 'sage', op: pTitle }]);
 
     stage.innerHTML = `
-      <div class="scene-col" style="transform:scale(${sc});">
+      <div class="scene-col" style="gap:16px;transform:scale(${sc});">
+        <div style="opacity:${(pTitle * titleDim).toFixed(3)}; transform:translateY(${(12*(1-pTitle)).toFixed(1)}px);text-align:center;">
+          <div class="keyline c-ivory">Bank Financial Management</div>
+          <div style="opacity:${(pUL1 * (1 - pGrit)).toFixed(3)};">${underlineSVG(pUL1, '#E8B05C', 460)}</div>
+        </div>
         <div class="hand-big c-amber" style="opacity:${pGrit.toFixed(3)}; transform:translateY(${(14*(1-pGrit)).toFixed(1)}px);">
           Real grit.
         </div>
