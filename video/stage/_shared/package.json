@@ -1,0 +1,9 @@
+{
+  "name": "caiib-stage-renderer",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Shared Playwright segment renderer for CAIIB HTML/JS stage bundles",
+  "dependencies": {
+    "playwright": "1.52.0"
+  }
+}
