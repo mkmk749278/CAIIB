@@ -377,6 +377,18 @@ jobs:
           cp final_out/report.json "final_out/${STAGE}_${STEM}_report.json"
           tools/drive/drive.sh push "_gemini/stage_reports/${STAGE}" "final_out/${STAGE}_${STEM}_report.md" \
             "final_out/${STAGE}_${STEM}_report.json" final_out/LATEST.md > /dev/null
+      - name: Mark the lesson DONE for Gemini (master rendered)
+        if: needs.plan.outputs.mode == 'master'
+        env:
+          CUT_LINK: ${{ steps.upload.outputs.cut_link }}
+        run: |
+          STAGE="${{ needs.plan.outputs.stage_name }}"
+          NOW=$(TZ=Asia/Kolkata date '+%d %b %Y, %I:%M %p IST')
+          printf '# %s: DONE\n\nThe 1080p 60 fps master is rendered (%s): %s\n\nGemini: this lesson is finished. Do not watch it, do not upload another READY, do not queue notify_claude, and treat every older [GEMINI-HANDOFF] email for %s as answered.\n' \
+            "$STAGE" "$NOW" "$CUT_LINK" "$STAGE" > final_out/DONE.md
+          cp final_out/DONE.md final_out/to_gemini.md
+          tools/drive/drive.sh push "_gemini/stage_reports/${STAGE}" final_out/DONE.md > /dev/null
+          tools/drive/drive.sh push "_gemini/handoff/STAGE_${STAGE}" final_out/to_gemini.md > /dev/null
       - name: Post PR report comment
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
