@@ -381,5 +381,5 @@ N105 · One quick number to bring to next class. Suppose a bank holds a bond por
 N106 · Next class we step inside the dealing room: how Value at Risk measures that bad day, who watches the dealers, and the limits that stop one bad session turning into a disaster.
 > 1 S: a dealing-room door, half open
 
-N107 · One full capital page rehearsed, five linked answers locked in, and every trap spotted. Sleep on it; next time the dealing room opens.
+N107 · One full capital page rehearsed, five linked answers locked in, and every trap spotted. Sleep on it; the dealing room opens in the next OfficerOS class.
 > 1 S: the exam page closes; the notebook page turns

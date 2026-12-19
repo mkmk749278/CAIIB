@@ -577,5 +577,5 @@ N176 · The next day, it settles at eighty-four point nine five. Work out whethe
 N177 · Today each deal locked one price for one date. Next class, a bank trades a whole stream of interest payments, floating for fixed.
 > 1 S: preview card "Next class: trading a stream of interest payments"
 
-N178 · Both sides of the see-saw now sit on your map. Well done for staying the course; next class, we swap the risk.
+N178 · Both sides of the see-saw now sit on your map. Well done for staying the course; next on OfficerOS, we swap the risk.
 > 1 S: full branch glows; fade out

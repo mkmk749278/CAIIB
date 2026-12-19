@@ -372,5 +372,5 @@ N108 · This year it has already sold three hundred crore rupees of HTM bonds, n
 N109 · Bring next time the exact rupee amount it can still sell this year without RBI's approval.
 > 1 C: homework card adds "→ how much more without RBI approval?"
 
-N110 · Every bond now has its bucket, and the trading drawer has its capital behind it. Enjoy the evening; next class, the bank starts using derivatives.
+N110 · Every bond now has its bucket, and the trading drawer has its capital behind it. Enjoy the evening; next class on OfficerOS, the bank starts using derivatives.
 > 1 S: full branch glows; fade out

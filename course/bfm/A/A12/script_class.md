@@ -433,5 +433,5 @@ N074 · Homework. Change the TT selling rate to eighty-seven, and work out her c
 N075 · Next class, we cross the counter: an importer's bill arrives, the bank must pay out dollars, and we see which rate applies.
 > 1 S: the counter turns; the red side lights; card face down "A13"
 
-N076 · That's the full case, start to finish. Breathe out; you've just walked through the hardest sum in exports.
+N076 · That's the full case, start to finish. Breathe out; you've just walked through the hardest sum in exports, and OfficerOS will have the importer's side ready next.
 > 1 S: the money lane settles; lights dim

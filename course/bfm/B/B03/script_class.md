@@ -476,5 +476,5 @@ N106 · If any sum went wrong, redo it from the table. Tonight, try two quick su
 N107 · Next class, a big story: how banks ended up needing capital for every risk, starting with Basel one. Think about why bank regulators from many countries chose to meet in a small Swiss town before we meet again.
 > 1 S: a timeline stub "1988 →" · 2 S: the question written large
 
-N108 · That's the numbers class done. Two more sums on your own tonight, and we meet again next class.
+N108 · That's the numbers class done. Two more sums on your own tonight, and we meet again here on OfficerOS.
 > 1 N: "that's our class" · 2 S: the page closes; map B with branches 1, 2 and 5 lit

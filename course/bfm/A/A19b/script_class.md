@@ -457,5 +457,5 @@ N115 · Homework: a listed company has fifty lakh shares plus ten lakh one-for-o
 N116 · Next class: once Sahyadri allots shares, which FIRMS form is due, and how share pledges work.
 > 1 S: toll booth 5 glows ("Next class: Pledge, FIRMS forms, documents & refunds")
 
-N117 · That's the equity lane mapped out. Rest well tonight, and we'll follow the paper trail next.
+N117 · That's the equity lane mapped out. Rest well tonight, and on OfficerOS we follow the paper trail next.
 > 1 S: end card "Next class: The paper trail of foreign investment"

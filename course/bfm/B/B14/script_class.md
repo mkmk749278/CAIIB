@@ -403,5 +403,5 @@ N070 · Next class finishes liquidity and Module B with the one-year Net Stable 
 N071 · One short exercise to carry into next class: write out the April twenty twenty-six run-off table and both Level two HQLA caps from memory.
 > [S | Homework card | —]
 
-N072 · Check the seventy-five percent inflow cap before you divide, every single time. Let the run-off table sink in, and next class Module B reaches its last page.
+N072 · Check the seventy-five percent inflow cap before you divide, every single time. Let the run-off table sink in; the next OfficerOS class is Module B's last page.
 > [S | Goodbye card | —]

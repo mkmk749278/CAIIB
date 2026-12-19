@@ -312,5 +312,5 @@ N089 · One thinking prompt before next class: last class you saw Basel One's Ti
 N090 · Next class we open the capital stack itself, see which layers count most, and place the buffers on top.
 > 1 S: a stack of blocks, unlabeled, a buffer layer on top
 
-N091 · That's the bank's mirror, the regulator's mirror and the shop window. Rest now, and next class we build the capital stack itself.
+N091 · That's the bank's mirror, the regulator's mirror and the shop window. Rest now; on OfficerOS next, we build the capital stack itself.
 > 1 N: "that's our class" · 2 S: the page closes; map B with branches 1, 2, 3 and 5 lit

@@ -356,7 +356,7 @@ N077 · Foreign equity investment comes next class. Homework: calculate LSF for 
 N078 · Next class, we cross the equity lane of this bridge: telling FDI from FPI when a Singapore investor funds an Indian startup.
 > 1 S: card face down 'Next Class · Foreign Investment (NDI Rules)'
 
-N079 · That finishes our bridge for overseas borrowing and receipts. Put the notebook away and rest well.
+N079 · That finishes our bridge for overseas borrowing and receipts. Put the notebook away, rest well, and join me again on OfficerOS.
 > 1 S: notebook light dims
 
 

@@ -493,5 +493,5 @@ N101a · Add euro short four million at ninety-two rupees, and pound short three
 N102 · And one thought to carry into our next class: when a bank's treasury needs overnight rupee cash at four p.m., which money-market instruments can it tap within minutes?
 > 1 C: Next-class teaser "Overnight rupee cash at 4 p.m. — which instruments?" · H: 3 s
 
-N103 · That is the dealing room mapped and guarded. Rest well tonight, and we will open the money market in the next session.
+N103 · That is the dealing room mapped and guarded. Rest well tonight; on OfficerOS next, we open the money market.
 > 1 S: end card "Next class: Money-market instruments"

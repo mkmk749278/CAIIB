@@ -361,5 +361,5 @@ N065 · Homework. Change one fact in Anand's case, and write the question an exa
 N066 · Next class, we move from the LC to the exporter's whole journey, starting with what she must set up before she even ships.
 > 1 S: a ship at a quay; a checklist "before shipment?"
 
-N067 · Strong run through both LC cases today. Keep that five-item checklist on the desk, and every long case breaks open fast.
+N067 · Strong run through both LC cases today. Keep that five-item checklist on the desk, and every long case breaks open fast. See you at the next OfficerOS class.
 > 1 S: the case card closes; lights dim

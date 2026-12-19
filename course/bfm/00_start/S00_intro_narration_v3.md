@@ -15,6 +15,7 @@
 
 N001 · Nine in the evening. If you are opening this video now, you have already given a full day to the branch. Customer queues, recovery calls, compliance follow-ups, the daily closing, targets, and then your family.
 N002 · Choosing to study Bank Financial Management after all of that takes real grit. So let me promise you one thing first. This course will respect every single minute of that effort.
+N002a · Welcome to OfficerOS. JAIIB and CAIIB, in plain English, with a picture for every idea.
 N003 · Now, let us be honest about what you usually find when you start preparing for CAIIB.
 N004 · CAIIB coaching has become a big business. Every cycle, a huge number of bank officers need to pass, and many providers have built their whole model around that need.
 N005 · The pattern is familiar. A free teaser on YouTube. One chapter, a few tricks, a lot of "join our batch". Then the real course sits behind a separate app, and a full CAIIB bundle costs anywhere from ten thousand to seventeen thousand rupees.
@@ -44,5 +45,5 @@ N025 · Module D is Balance Sheet Management, in ten focused classes. We open a 
 N026 · Twenty-eight, twenty, fifteen, and ten. Seventy-three crisp classes, covering one hundred percent of the BFM syllabus, with no chapter skipped.
 N027 · Now, one simple habit will turn these classes into a first-attempt pass. Watching quietly at nine in the evening feels smooth. But smooth tonight is not the same as remembered in the exam hall.
 N028 · So keep a plain notebook and a basic twelve-digit calculator beside you. Whenever I pause and ask you a question, pause the video, punch the numbers yourself, and say your answer out loud before I write it on the board. Treat every past-exam round as the real exam. And each class closes with one short take-home sum, which we check at the start of the next class.
-N029 · If this is the course you were looking for, subscribe now, bookmark the BFM playlist, and share it with one colleague at your branch who is working just as hard as you are. It costs them nothing, and it might save them a whole attempt.
+N029 · If this is the course you were looking for, subscribe to OfficerOS now, bookmark the BFM playlist, and share it with one colleague at your branch who is working just as hard as you are. It costs them nothing, and it might save them a whole attempt.
 N030 · Take a sip of water, grab your notebook and calculator, and I will see you in the very first class of Module A.

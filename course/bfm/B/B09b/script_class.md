@@ -577,5 +577,5 @@ N113 · Next class we step over to the credit desk, where we meet the three numb
 > 1 N: preview question "Credit risk: what 3 numbers give Expected Loss?"
 
 
-N114 · That completes VaR, back-testing, and stress testing. Rest well tonight, try that short fifty-crore sum, and next time we open the credit desk.
+N114 · That completes VaR, back-testing, and stress testing. Rest well tonight, try that short fifty-crore sum, and OfficerOS opens the credit desk next.
 > 1 S: closing card fades cleanly

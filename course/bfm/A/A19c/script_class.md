@@ -416,5 +416,5 @@ N099 · Homework: a company allots eight crore rupees of equity shares and files
 N100 · Next class, we visit a special zone on Indian soil, GIFT City, where banks deal in foreign currency under their own regulator.
 > 1 S: preview card "Next class: IFSC, GIFT City & IBUs"
 
-N101 · That's the paper trail cleared, form by form. Stretch your legs, sleep well, and we'll visit GIFT City next.
+N101 · That's the paper trail cleared, form by form. Stretch your legs, sleep well, and OfficerOS takes you to GIFT City next.
 > 1 S: end card "Next class: IFSC, GIFT City & IBUs"

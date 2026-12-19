@@ -417,5 +417,5 @@ N071 · One short exercise to carry forward: write out the seven BLR returns wit
 > [S | Homework card | —]
 
 
-N072 · That completes Module B from start to finish. Be genuinely proud of getting through it. Take a well-earned evening off, and next time we pull the whole module together in the revision class.
+N072 · That completes Module B from start to finish. Be genuinely proud of getting through it. Take a well-earned evening off; next time on OfficerOS, we pull the whole module together in the revision class.
 > [S | Goodbye card | —]

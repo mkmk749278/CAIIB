@@ -433,6 +433,6 @@ N114 · One practice sum before next time: a seven point two percent G-sec quote
 N115 · And carry this teaser into next class: two three-year bonds both yield eight percent, one with annual coupons and one with zero coupons. When rates jump one percent, we will see which one falls more.
 > 1 S: preview card "3-y 8 % coupon bond vs 3-y zero, both at 8 % · rates +1 % → which falls more?"
 
-N116 · From coupon to curve, the bond book is open. Stretch your legs, and bring that dirty price with you.
+N116 · From coupon to curve, the bond book is open. Stretch your legs, and bring that dirty price with you when we meet again on OfficerOS.
 > 1 S: closing notebook card · H: 2 s
 

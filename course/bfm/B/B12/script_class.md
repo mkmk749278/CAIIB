@@ -409,5 +409,5 @@ N070 · Next class we enter liquidity risk: a rumour on WhatsApp, a Monday morni
 > 1 N: next-class teaser "Next: Liquidity Risk (flows, stress tests & CFP)"
 
 
-N071 · That completes operational risk from cause and event to resilience. Step away from the screen for a while, and next class we meet a bank that is profitable yet runs short of cash.
+N071 · That completes operational risk from cause and event to resilience. Step away from the screen for a while; next class on OfficerOS, we meet a bank that is profitable yet runs short of cash.
 > 1 S: close card "B12 complete"

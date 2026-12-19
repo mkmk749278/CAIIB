@@ -523,5 +523,5 @@ N202 · And carry this question forward: before any bond reaches Meera's desk, t
 N203 · Next class we open the bank's bond cupboard and see why that choice changes profit every quarter.
 > 1 S: preview card "Next class: which book does each bond belong in, and why?"
 
-N204 · That is the trading desk, its risks, and the walls that watch it. Step away from the screen for a while, and bring that broker cap figure along.
+N204 · That is the trading desk, its risks, and the walls that watch it. Step away from the screen for a while, and bring that broker cap figure back to OfficerOS.
 > 1 S: full branch glows; fade out

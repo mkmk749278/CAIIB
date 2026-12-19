@@ -452,5 +452,5 @@ N104 · One practice sum before next time: on fifty thousand crore rupees of NDT
 N105 · Carry one teaser into next class: at four fifty-five in the afternoon, your treasury pays three hundred crore rupees for a bond, and we will trace which payment pipe settles it and when.
 > 1 S: preview card "4:55 p.m. · ₹300 cr G-sec trade · Which pipe? When final?"
 
-N106 · That closes reserves and monetary policy. Take a breather, and bring that three-hundred-crore question with you.
+N106 · That closes reserves and monetary policy. Take a breather, and bring that three-hundred-crore question with you; OfficerOS answers it next.
 > 1 S: notebook closes gently
