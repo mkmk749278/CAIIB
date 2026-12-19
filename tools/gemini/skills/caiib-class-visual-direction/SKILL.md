@@ -123,6 +123,12 @@ video/stage/<ID>/
   or `<ID>_r<N>_READY_noted.md` in the reports folder). The handoff file `CAIIB/_gemini/handoff/STAGE_<ID>/to_gemini.md`
   is the authority on what a lesson needs now; if it says DONE, stop.
 - **Round loop (Drive bridge, works in your scheduled runs; no GitHub connection needed):**
+  0. **Preflight first (owner, 2026-12-19: aim for one render per lesson).** Download
+     `CAIIB/_gemini/stage_kit/stage_kit.zip` fresh and follow its `README_PREFLIGHT.md`: run the project's own
+     caption, DOM and sync checks on your bundle with `--skip-cut` in your sandbox, fix until PASS, and put
+     `preflight.json` in the bundle. A render is for what only a render can show (audio, fps, still board), never
+     for faults the preflight finds. Keep every sentence moving something on the board, so `no_board_beat` and
+     `still_board` pass first time.
   1. Zip the whole folder `video/stage/<ID>/` (no `node_modules`, fonts, audio or video) as `<ID>_r<N>.zip`
      (N = next round; a used round number is refused) and upload it to Drive `CAIIB/_gemini/stage_outbox/`.
   2. Within a minute or two (a watcher started after every render checks the outbox each minute for 2½ hours; upload within that window, or the round waits for Claude) the bridge (`.github/workflows/stage-bridge.yml`, `tools/stage/bridge.py`) commits it to branch

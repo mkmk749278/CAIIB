@@ -1,0 +1,25 @@
+# Keep Gemini's preflight kit (the project's own stage checks, no-video mode) in Drive in step with main.
+name: stage-kit
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'tools/stage/checks/**'
+      - 'tools/stage/preflight/**'
+      - 'video/stage/_shared/**'
+      - '.github/workflows/stage-kit.yml'
+  workflow_dispatch:
+jobs:
+  kit:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4.2.2
+      - name: Build and push stage_kit.zip
+        env:
+          GDRIVE_RCLONE_TOKEN: ${{ secrets.GDRIVE_RCLONE_TOKEN }}
+        run: |
+          mkdir -p out
+          cp tools/stage/preflight/README_PREFLIGHT.md out/
+          zip -qr out/stage_kit.zip tools/stage/checks video/stage/_shared tools/stage/preflight -x '*__pycache__*'
+          ls -l out
+          tools/drive/drive.sh push _gemini/stage_kit out/stage_kit.zip out/README_PREFLIGHT.md
