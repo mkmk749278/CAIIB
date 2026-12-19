@@ -71,7 +71,7 @@
     // Scene 7C (2547.90 – 2567.902s — LAST 20s): STRICTLY inside .endscreen-safe (y 120–350, x 320–960)!
     // Synced beats: 2548.6s (sentence), 2554.274s (N169 buying), 2559.754s (N170 OfficerOS), 2562.7s (sentence)
     const isClose = t >= 2559.61;
-    setNote(isClose ? 'OfficerOS' : 'Next', 1, '#E8B05C');
+    setNote(isClose ? 'Thank you' : 'Next', 1, '#E8B05C');
     setDock([]);
 
     if (!isClose) {
@@ -92,7 +92,7 @@
         const bgTint = isBoard ? 'rgba(232,176,92,0.18)' : 'rgba(28,37,46,0.94)';
         const titleTxt = isBoard ? 'Rate on Board' : 'Counter Rates';
         stage.innerHTML = `<div class="endscreen-safe" style="opacity:${isIntro ? 1 : 0.35};background:${bgTint};">
-          <div class="tag32 c-amber">NEXT · A01</div>
+          <div class="tag32 c-amber">NEXT CLASS</div>
           <div class="keyline ${isBoard ? 'c-amber' : 'c-ivory'}">${titleTxt}</div>
           <div style="width:${barW}px;height:6px;border-radius:3px;background:#E8B05C;"></div>
         </div>`;
@@ -103,7 +103,7 @@
       const barW = Math.round(140 + 300 * tw(t, 2559.61, 13.5));
       const pulse = (0.12 + 0.08 * Math.sin((t - 2559.61) * 2.0)).toFixed(3);
       const bgTint = isFinal ? `rgba(98,199,155,${pulse})` : (isNextHi ? `rgba(232,176,92,${pulse})` : 'rgba(28,37,46,0.94)');
-      const subTxt = isFinal ? 'See You in A01' : (isNextHi ? 'Next · A01 Counter Rates' : 'CAIIB · BFM');
+      const subTxt = isFinal ? 'See you in the next class' : (isNextHi ? 'Next: Counter Rates' : 'CAIIB · BFM');
       stage.innerHTML = `<div class="endscreen-safe ${isNextHi ? 'glow' : ''}" style="background:${bgTint};">
         <div style="display:flex;align-items:center;gap:18px;">
           <img src="./assets/officeros_mark.png" alt="" style="height:64px;width:auto;display:block;" />
