@@ -1,0 +1,30 @@
+# CAIIB stage preflight: run the project's own checks BEFORE you zip a round
+
+These are the same caption, DOM and sync checks GitHub runs after a render (`tools/stage/checks/`), in their
+no-video mode. They take under a minute and need no render. **Never upload `<ID>_r<N>.zip` until this exits 0.**
+
+## Setup (once per sandbox)
+```
+unzip -o stage_kit.zip -d kit
+pip install numpy pillow websockets playwright
+python3 -m playwright install chromium     # the checks find ~/.cache/ms-playwright/chromium-*/chrome-linux/chrome
+```
+If chromium cannot be installed, say so in your reply (do not guess a pass); the GitHub render still checks it.
+
+## Every round
+Put your bundle at `kit/video/stage/<ID>/` (next to `kit/video/stage/_shared/`), with `data/<ID>_words.json`
+as the renderer uses it, then:
+```
+cd kit
+python3 tools/stage/checks/run_checks.py --bundle video/stage/<ID> --skip-cut --out preflight.json
+```
+Fix every failure and run again until it prints PASS. Copy `preflight.json` into `video/stage/<ID>/` so it travels
+in the zip, then zip and upload.
+
+## What only the render can check
+Duration, fps, audio match and noise floor, `still_board` and `no_board_beat` (picture unchanged for too long while
+the voice runs). Prevent the last two yourself: every spoken sentence moves something on the board, and nothing on the
+board stays the same for 5 s or more while the voice runs.
+
+The kit is rebuilt in Drive `CAIIB/_gemini/stage_kit/stage_kit.zip` whenever the checks change on GitHub, so always
+download it fresh at the start of a run.
