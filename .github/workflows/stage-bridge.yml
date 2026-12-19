@@ -7,7 +7,7 @@ name: stage-bridge
 
 on:
   schedule:
-    - cron: '*/5 * * * *'
+    - cron: '3-58/5 * * * *'   # off the busy :00 mark; re-registers the schedule
   workflow_dispatch:
 
 permissions:
