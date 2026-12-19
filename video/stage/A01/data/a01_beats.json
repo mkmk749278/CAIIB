@@ -1,0 +1,804 @@
+[
+  {
+    "t": 0.5,
+    "line_id": "N001",
+    "word": "Stand",
+    "what": "Beat N001",
+    "hold_start": 16.38,
+    "hold_end": 20.38
+  },
+  {
+    "t": 20.74,
+    "line_id": "N002",
+    "word": "Keep",
+    "what": "Beat N002"
+  },
+  {
+    "t": 31.5,
+    "line_id": "N003",
+    "word": "Picture",
+    "what": "Beat N003"
+  },
+  {
+    "t": 41.02,
+    "line_id": "N004",
+    "word": "Two",
+    "what": "Beat N004"
+  },
+  {
+    "t": 53.9,
+    "line_id": "N004a",
+    "word": "Easy",
+    "what": "Beat N004a",
+    "hold_start": 58.92,
+    "hold_end": 61.92
+  },
+  {
+    "t": 61.92,
+    "line_id": "N004b",
+    "word": "In.",
+    "what": "Beat N004b"
+  },
+  {
+    "t": 66.96,
+    "line_id": "N005",
+    "word": "The",
+    "what": "Beat N005",
+    "hold_start": 74.59,
+    "hold_end": 79.59
+  },
+  {
+    "t": 79.96,
+    "line_id": "N006",
+    "word": "The",
+    "what": "Beat N006"
+  },
+  {
+    "t": 85.12,
+    "line_id": "N007",
+    "word": "It",
+    "what": "Beat N007"
+  },
+  {
+    "t": 88.86,
+    "line_id": "N008",
+    "word": "The",
+    "what": "Beat N008"
+  },
+  {
+    "t": 98.22,
+    "line_id": "N009",
+    "word": "So",
+    "what": "Beat N009"
+  },
+  {
+    "t": 104.34,
+    "line_id": "N010",
+    "word": "Coming",
+    "what": "Beat N010"
+  },
+  {
+    "t": 112.62,
+    "line_id": "N011",
+    "word": "Now,",
+    "what": "Beat N011"
+  },
+  {
+    "t": 126.84,
+    "line_id": "N012",
+    "word": "And",
+    "what": "Beat N012"
+  },
+  {
+    "t": 147.28,
+    "line_id": "N013",
+    "word": "Back",
+    "what": "Beat N013"
+  },
+  {
+    "t": 156.08,
+    "line_id": "N014",
+    "word": "And",
+    "what": "Beat N014"
+  },
+  {
+    "t": 163.32,
+    "line_id": "N015",
+    "word": "If",
+    "what": "Beat N015"
+  },
+  {
+    "t": 170.44,
+    "line_id": "N016",
+    "word": "Let's",
+    "what": "Beat N016",
+    "hold_start": 183.22,
+    "hold_end": 187.22
+  },
+  {
+    "t": 187.48,
+    "line_id": "N017",
+    "word": "Buying.",
+    "what": "Beat N017",
+    "hold_start": 196.86,
+    "hold_end": 200.86
+  },
+  {
+    "t": 201.18,
+    "line_id": "N018",
+    "word": "Selling.",
+    "what": "Beat N018",
+    "hold_start": 210.41,
+    "hold_end": 214.41
+  },
+  {
+    "t": 214.68,
+    "line_id": "N019",
+    "word": "Selling.",
+    "what": "Beat N019"
+  },
+  {
+    "t": 225.12,
+    "line_id": "N020",
+    "word": "So",
+    "what": "Beat N020"
+  },
+  {
+    "t": 235.66,
+    "line_id": "N021",
+    "word": "Good.",
+    "what": "Beat N021"
+  },
+  {
+    "t": 245.56,
+    "line_id": "N023",
+    "word": "Banks",
+    "what": "Beat N023",
+    "hold_start": 257.79,
+    "hold_end": 261.79
+  },
+  {
+    "t": 262.02,
+    "line_id": "N024",
+    "word": "The",
+    "what": "Beat N024"
+  },
+  {
+    "t": 274.52,
+    "line_id": "N025",
+    "word": "The",
+    "what": "Beat N025"
+  },
+  {
+    "t": 279.46,
+    "line_id": "N025a",
+    "word": "In",
+    "what": "Beat N025a"
+  },
+  {
+    "t": 292.94,
+    "line_id": "N026",
+    "word": "Your",
+    "what": "Beat N026"
+  },
+  {
+    "t": 312.26,
+    "line_id": "N027",
+    "word": "How",
+    "what": "Beat N027"
+  },
+  {
+    "t": 328.16,
+    "line_id": "N028",
+    "word": "So",
+    "what": "Beat N028"
+  },
+  {
+    "t": 339.12,
+    "line_id": "N029",
+    "word": "When",
+    "what": "Beat N029"
+  },
+  {
+    "t": 353.52,
+    "line_id": "N029a",
+    "word": "TT",
+    "what": "Beat N029a"
+  },
+  {
+    "t": 358.92,
+    "line_id": "N030",
+    "word": "When",
+    "what": "Beat N030"
+  },
+  {
+    "t": 368.84,
+    "line_id": "N031",
+    "word": "Keep",
+    "what": "Beat N031"
+  },
+  {
+    "t": 396.98,
+    "line_id": "N032",
+    "word": "So",
+    "what": "Beat N032"
+  },
+  {
+    "t": 416.82,
+    "line_id": "N033",
+    "word": "Now",
+    "what": "Beat N033",
+    "hold_start": 423.03,
+    "hold_end": 428.03
+  },
+  {
+    "t": 428.26,
+    "line_id": "N034",
+    "word": "Bill",
+    "what": "Beat N034"
+  },
+  {
+    "t": 438.64,
+    "line_id": "N035",
+    "word": "Now",
+    "what": "Beat N035",
+    "hold_start": 470.66,
+    "hold_end": 475.66
+  },
+  {
+    "t": 475.94,
+    "line_id": "N036",
+    "word": "TT",
+    "what": "Beat N036",
+    "hold_start": 490.14,
+    "hold_end": 496.14
+  },
+  {
+    "t": 496.4,
+    "line_id": "N037",
+    "word": "Your",
+    "what": "Beat N037"
+  },
+  {
+    "t": 509.32,
+    "line_id": "N038",
+    "word": "TT",
+    "what": "Beat N038",
+    "hold_start": 523.8,
+    "hold_end": 529.8
+  },
+  {
+    "t": 529.8,
+    "line_id": "N038a",
+    "word": "Eighty-five",
+    "what": "Beat N038a"
+  },
+  {
+    "t": 532.78,
+    "line_id": "N039",
+    "word": "Your",
+    "what": "Beat N039",
+    "hold_start": 543.7,
+    "hold_end": 555.7
+  },
+  {
+    "t": 555.7,
+    "line_id": "N040",
+    "word": "Eighty-five",
+    "what": "Beat N040"
+  },
+  {
+    "t": 561.54,
+    "line_id": "N041",
+    "word": "Last",
+    "what": "Beat N041"
+  },
+  {
+    "t": 584.9,
+    "line_id": "N042",
+    "word": "So",
+    "what": "Beat N042",
+    "hold_start": 595.08,
+    "hold_end": 603.08
+  },
+  {
+    "t": 603.32,
+    "line_id": "N042a",
+    "word": "Eighty-five",
+    "what": "Beat N042a"
+  },
+  {
+    "t": 615.92,
+    "line_id": "N042b",
+    "word": "Sums",
+    "what": "Beat N042b"
+  },
+  {
+    "t": 632.82,
+    "line_id": "N043",
+    "word": "Now",
+    "what": "Beat N043"
+  },
+  {
+    "t": 639.12,
+    "line_id": "N044",
+    "word": "Two",
+    "what": "Beat N044",
+    "hold_start": 646.11,
+    "hold_end": 649.11
+  },
+  {
+    "t": 649.36,
+    "line_id": "N045",
+    "word": "TT",
+    "what": "Beat N045",
+    "hold_start": 659.7,
+    "hold_end": 663.7
+  },
+  {
+    "t": 663.96,
+    "line_id": "N046",
+    "word": "The",
+    "what": "Beat N046"
+  },
+  {
+    "t": 672.82,
+    "line_id": "N048",
+    "word": "Hold",
+    "what": "Beat N048"
+  },
+  {
+    "t": 681.544,
+    "line_id": "N049",
+    "word": "You",
+    "what": "Beat N049",
+    "hold_start": 689.784,
+    "hold_end": 693.784
+  },
+  {
+    "t": 693.984,
+    "line_id": "N049a",
+    "word": "On",
+    "what": "Beat N049a"
+  },
+  {
+    "t": 708.044,
+    "line_id": "N051",
+    "word": "One.",
+    "what": "Beat N051",
+    "hold_start": 711.764,
+    "hold_end": 715.764
+  },
+  {
+    "t": 716.024,
+    "line_id": "N052",
+    "word": "TT",
+    "what": "Beat N052"
+  },
+  {
+    "t": 719.884,
+    "line_id": "N053",
+    "word": "Two.",
+    "what": "Beat N053",
+    "hold_start": 725.454,
+    "hold_end": 729.454
+  },
+  {
+    "t": 729.684,
+    "line_id": "N054",
+    "word": "TT",
+    "what": "Beat N054"
+  },
+  {
+    "t": 730.864,
+    "line_id": "N055",
+    "word": "Three.",
+    "what": "Beat N055",
+    "hold_start": 742.924,
+    "hold_end": 746.924
+  },
+  {
+    "t": 747.164,
+    "line_id": "N056",
+    "word": "Bill",
+    "what": "Beat N056"
+  },
+  {
+    "t": 750.324,
+    "line_id": "N057",
+    "word": "Four.",
+    "what": "Beat N057",
+    "hold_start": 761.164,
+    "hold_end": 765.164
+  },
+  {
+    "t": 765.164,
+    "line_id": "N058",
+    "word": "If",
+    "what": "Beat N058"
+  },
+  {
+    "t": 775.864,
+    "line_id": "N059",
+    "word": "Five.",
+    "what": "Beat N059",
+    "hold_start": 783.464,
+    "hold_end": 787.464
+  },
+  {
+    "t": 787.704,
+    "line_id": "N060",
+    "word": "Bill",
+    "what": "Beat N060"
+  },
+  {
+    "t": 788.584,
+    "line_id": "N061",
+    "word": "And",
+    "what": "Beat N061"
+  },
+  {
+    "t": 809.384,
+    "line_id": "N062",
+    "word": "Now",
+    "what": "Beat N062",
+    "hold_start": 823.924,
+    "hold_end": 828.924
+  },
+  {
+    "t": 829.124,
+    "line_id": "N063",
+    "word": "It",
+    "what": "Beat N063"
+  },
+  {
+    "t": 834.804,
+    "line_id": "N064",
+    "word": "Think",
+    "what": "Beat N064"
+  },
+  {
+    "t": 843.984,
+    "line_id": "N065",
+    "word": "No",
+    "what": "Beat N065"
+  },
+  {
+    "t": 862.364,
+    "line_id": "N066",
+    "word": "And",
+    "what": "Beat N066",
+    "hold_start": 877.024,
+    "hold_end": 880.024
+  },
+  {
+    "t": 880.284,
+    "line_id": "N067",
+    "word": "Now",
+    "what": "Beat N067"
+  },
+  {
+    "t": 900.444,
+    "line_id": "N067a",
+    "word": "The",
+    "what": "Beat N067a"
+  },
+  {
+    "t": 922.944,
+    "line_id": "N068",
+    "word": "Write",
+    "what": "Beat N068"
+  },
+  {
+    "t": 934.244,
+    "line_id": "N069",
+    "word": "Now",
+    "what": "Beat N069",
+    "hold_start": 952.514,
+    "hold_end": 957.514
+  },
+  {
+    "t": 957.784,
+    "line_id": "N070",
+    "word": "No.",
+    "what": "Beat N070"
+  },
+  {
+    "t": 983.504,
+    "line_id": "N071",
+    "word": "Three",
+    "what": "Beat N071",
+    "hold_start": 992.394,
+    "hold_end": 996.394
+  },
+  {
+    "t": 996.564,
+    "line_id": "N072",
+    "word": "TT",
+    "what": "Beat N072",
+    "hold_start": 1010.564,
+    "hold_end": 1014.564
+  },
+  {
+    "t": 1014.564,
+    "line_id": "N073",
+    "word": "TT",
+    "what": "Beat N073",
+    "hold_start": 1026.984,
+    "hold_end": 1030.984
+  },
+  {
+    "t": 1031.164,
+    "line_id": "N073a",
+    "word": "His",
+    "what": "Beat N073a"
+  },
+  {
+    "t": 1035.984,
+    "line_id": "N074",
+    "word": "Remember",
+    "what": "Beat N074"
+  },
+  {
+    "t": 1044.004,
+    "line_id": "N075",
+    "word": "Now",
+    "what": "Beat N075",
+    "hold_start": 1050.404,
+    "hold_end": 1054.404
+  },
+  {
+    "t": 1054.684,
+    "line_id": "N075a",
+    "word": "TT",
+    "what": "Beat N075a",
+    "hold_start": 1064.454,
+    "hold_end": 1074.454
+  },
+  {
+    "t": 1074.904,
+    "line_id": "N075b",
+    "word": "Fifteen",
+    "what": "Beat N075b"
+  },
+  {
+    "t": 1079.324,
+    "line_id": "N076",
+    "word": "Now",
+    "what": "Beat N076",
+    "hold_start": 1083.974,
+    "hold_end": 1087.974
+  },
+  {
+    "t": 1088.244,
+    "line_id": "N076a",
+    "word": "Bill",
+    "what": "Beat N076a",
+    "hold_start": 1093.974,
+    "hold_end": 1103.974
+  },
+  {
+    "t": 1104.304,
+    "line_id": "N076b",
+    "word": "Thirty-four",
+    "what": "Beat N076b"
+  },
+  {
+    "t": 1110.144,
+    "line_id": "N076c",
+    "word": "Now",
+    "what": "Beat N076c"
+  },
+  {
+    "t": 1123.804,
+    "line_id": "N076d",
+    "word": "An",
+    "what": "Beat N076d"
+  },
+  {
+    "t": 1145.784,
+    "line_id": "N076e",
+    "word": "Step",
+    "what": "Beat N076e",
+    "hold_start": 1149.584,
+    "hold_end": 1154.584
+  },
+  {
+    "t": 1154.584,
+    "line_id": "N076f",
+    "word": "Dollars",
+    "what": "Beat N076f"
+  },
+  {
+    "t": 1166.364,
+    "line_id": "N076g",
+    "word": "Step",
+    "what": "Beat N076g",
+    "hold_start": 1177.344,
+    "hold_end": 1187.344
+  },
+  {
+    "t": 1187.344,
+    "line_id": "N076h",
+    "word": "Eighty-four",
+    "what": "Beat N076h"
+  },
+  {
+    "t": 1193.384,
+    "line_id": "N076i",
+    "word": "Step",
+    "what": "Beat N076i",
+    "hold_start": 1203.664,
+    "hold_end": 1213.664
+  },
+  {
+    "t": 1213.664,
+    "line_id": "N076j",
+    "word": "Eighty-four",
+    "what": "Beat N076j"
+  },
+  {
+    "t": 1224.844,
+    "line_id": "N076k",
+    "word": "Step",
+    "what": "Beat N076k",
+    "hold_start": 1235.144,
+    "hold_end": 1245.144
+  },
+  {
+    "t": 1245.144,
+    "line_id": "N076l",
+    "word": "Twenty-one",
+    "what": "Beat N076l"
+  },
+  {
+    "t": 1255.104,
+    "line_id": "N076m",
+    "word": "Now",
+    "what": "Beat N076m"
+  },
+  {
+    "t": 1262.564,
+    "line_id": "N076n",
+    "word": "One,",
+    "what": "Beat N076n",
+    "hold_start": 1288.964,
+    "hold_end": 1294.964
+  },
+  {
+    "t": 1295.224,
+    "line_id": "N076o",
+    "word": "C.",
+    "what": "Beat N076o"
+  },
+  {
+    "t": 1302.744,
+    "line_id": "N076p",
+    "word": "Two,",
+    "what": "Beat N076p",
+    "hold_start": 1319.344,
+    "hold_end": 1325.344
+  },
+  {
+    "t": 1325.604,
+    "line_id": "N076q",
+    "word": "One",
+    "what": "Beat N076q"
+  },
+  {
+    "t": 1332.864,
+    "line_id": "N076r",
+    "word": "Three.",
+    "what": "Beat N076r",
+    "hold_start": 1343.004,
+    "hold_end": 1348.004
+  },
+  {
+    "t": 1348.224,
+    "line_id": "N076s",
+    "word": "TT",
+    "what": "Beat N076s"
+  },
+  {
+    "t": 1354.784,
+    "line_id": "N076t",
+    "word": "Four,",
+    "what": "Beat N076t",
+    "hold_start": 1371.004,
+    "hold_end": 1383.004
+  },
+  {
+    "t": 1383.304,
+    "line_id": "N076u",
+    "word": "Eight",
+    "what": "Beat N076u"
+  },
+  {
+    "t": 1395.376,
+    "line_id": "N076v",
+    "word": "Five.",
+    "what": "Beat N076v",
+    "hold_start": 1402.734,
+    "hold_end": 1406.734
+  },
+  {
+    "t": 1406.984,
+    "line_id": "N076w",
+    "word": "Bill",
+    "what": "Beat N076w"
+  },
+  {
+    "t": 1410.124,
+    "line_id": "N076x",
+    "word": "Six.",
+    "what": "Beat N076x",
+    "hold_start": 1417.014,
+    "hold_end": 1422.014
+  },
+  {
+    "t": 1422.224,
+    "line_id": "N076y",
+    "word": "One",
+    "what": "Beat N076y"
+  },
+  {
+    "t": 1428.664,
+    "line_id": "N077",
+    "word": "Now",
+    "what": "Beat N077",
+    "hold_start": 1436.853,
+    "hold_end": 1441.853
+  },
+  {
+    "t": 1441.853,
+    "line_id": "N078",
+    "word": "Is",
+    "what": "Beat N078",
+    "hold_start": 1456.543,
+    "hold_end": 1461.543
+  },
+  {
+    "t": 1461.893,
+    "line_id": "N079",
+    "word": "Money",
+    "what": "Beat N079",
+    "hold_start": 1481.143,
+    "hold_end": 1486.143
+  },
+  {
+    "t": 1486.453,
+    "line_id": "N080",
+    "word": "Undo",
+    "what": "Beat N080"
+  },
+  {
+    "t": 1498.593,
+    "line_id": "N080a",
+    "word": "You",
+    "what": "Beat N080a"
+  },
+  {
+    "t": 1510.153,
+    "line_id": "N081",
+    "word": "Small",
+    "what": "Beat N081"
+  },
+  {
+    "t": 1517.133,
+    "line_id": "N082",
+    "word": "Next",
+    "what": "Beat N082"
+  },
+  {
+    "t": 1525.573,
+    "line_id": "N083",
+    "word": "Well",
+    "what": "Beat N083"
+  },
+  {
+    "t": 1531.553,
+    "line_id": "N083a",
+    "word": "I'll",
+    "what": "Beat N083a"
+  }
+]
