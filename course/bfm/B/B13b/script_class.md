@@ -401,5 +401,5 @@ N074 · Next class, we move to Basel Three's thirty-day survival test: the Liqui
 N075 · One short exercise to carry into next class: write out the four cumulative mismatch limits and the periodicity of all five SLS parts from memory.
 > [S | Homework card | —]
 
-N076 · That wraps up RBI's quantitative liquidity rulebook from stock snapshots to supervisory returns. Put the ratios away for the evening, and next class we face the thirty-day survival test.
+N076 · That wraps up RBI's quantitative liquidity rulebook from stock snapshots to supervisory returns. Put the ratios away for the evening; next on OfficerOS, we face the thirty-day survival test.
 > [S | Goodbye card | —]

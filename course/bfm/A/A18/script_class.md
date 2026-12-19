@@ -403,7 +403,7 @@ N080 · Homework: calculate the max housing loan and margin on a twenty-eight-la
 N081 · Next class: how Indian companies raise money abroad, through External Commercial Borrowings, depository receipts, and Masala Bonds.
 > 1 S: card face down "A19"
 
-N082 · That wraps up residency and NRI loans. Close the notebook and take a breather; two doors, one person, you've got it.
+N082 · That wraps up residency and NRI loans. Close the notebook and take a breather; two doors, one person, you've got it. OfficerOS picks up overseas borrowing next.
 > 1 S: notebook light dims
 
 

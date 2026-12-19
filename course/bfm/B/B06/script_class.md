@@ -378,5 +378,5 @@ N108 · One thought to carry into next class. Suppose your bank's trading desk h
 N109 · Next class we move into market risk: bonds and currency positions whose price can move against the bank in a single day, and how RBI turns that movement into a capital charge.
 > 1 S: a bond price chart dipping; a currency board
 
-N110 · That is one full customer file weighed, line by line. Put the calculator down for tonight; next time we open the bank's trading book.
+N110 · That is one full customer file weighed, line by line. Put the calculator down for tonight; next time on OfficerOS, we open the bank's trading book.
 > 1 N: "that's our class" · 2 S: the page closes; map B with branches 1, 2, 3, 4 and 5 lit

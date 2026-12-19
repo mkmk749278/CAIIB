@@ -406,5 +406,5 @@ N104 · One practice sum to try before next time: a bank issues a one-hundred-fo
 N105 · Next time, we put those SLR bills to work: how much CRR and SLR a bank must hold, and its ninety percent daily CRR floor.
 > 1 S: preview card "Next class: CRR, SLR, NDTL & 90 % daily minimum (from 1 Dec 2026)"
 
-N106 · Your auction board and discount bar are set. Take a breather, and bring that CD proceeds figure with you.
+N106 · Your auction board and discount bar are set. Take a breather, and bring that CD proceeds figure to the next OfficerOS class.
 > 1 S: fade out on completed Module C Mind Map

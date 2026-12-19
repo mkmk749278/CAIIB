@@ -393,5 +393,5 @@ N121 · One thinking exercise before next class: Pillar One holds capital for th
 N122 · And carry one question with you until then: if the bank assesses its own capital, who checks the bank's check?
 > 1 S: two mirrors facing each other · 2 S: the question written large · H: 4 s
 
-N123 · That's fifty years of Basel on one road. Let the timeline settle, and next class we open Pillars Two and Three.
+N123 · That's fifty years of Basel on one road. Let the timeline settle; next class on OfficerOS, we open Pillars Two and Three.
 > 1 N: "that's our class" · 2 S: the page closes; map B with branches 1, 2, 3 and 5 lit

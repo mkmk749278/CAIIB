@@ -645,5 +645,5 @@ N125 · Next class asks what happens once Krishna Hardware turns sub-standard: h
 > 1 C: preview card "Next: sub-standard provision on day one?"
 
 
-N126 · That is the calendar every loan lives by, from the first missed day to the loss shelf. Keep your dates exact; provisions are waiting.
+N126 · That is the calendar every loan lives by, from the first missed day to the loss shelf. Keep your dates exact; provisions are waiting in the next OfficerOS class.
 > 1 S: closing card with the completed Asset Quality branch

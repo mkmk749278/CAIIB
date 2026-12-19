@@ -547,7 +547,7 @@ N105 · That completes the Module A topics. Jot down three recent rule changes t
 > 1 C: preview card "Next: Module A full revision"
 
 
-N106 · That wraps up our final topic in Module A. Close the laptop for today, and I'll see you in the revision class.
+N106 · That wraps up our final topic in Module A. Close the laptop for today, and I'll see you in the OfficerOS revision class.
 > 1 S: notebook closes gently
 
 

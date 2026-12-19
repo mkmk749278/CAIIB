@@ -434,5 +434,5 @@ N103 · Homework: an IBU holds six point two million dollars of individual depos
 N104 · Next class, back onshore: an airport money-changer, a bank branch, and a travel agent all sell dollars, and we see who licensed each one.
 > 1 S: preview card "Next class: RBI, FEMA, 2026 AD Categories & FEDAI"
 
-N105 · That is our tour of the special zone complete. Leave GIFT City here for today, and we meet again next class, back onshore.
+N105 · That is our tour of the special zone complete. Leave GIFT City here for today; the next OfficerOS class brings us back onshore.
 > 1 S: closing card "See you next class"

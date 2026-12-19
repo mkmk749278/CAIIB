@@ -490,5 +490,5 @@ N106 · Before our next session, try one short sum on paper: borrow two lakh dol
 N107 · We opened at nine a.m. with three desks sitting together because markets spill over. Next class, a dealer books a large trade and his own manager confirms it. What goes wrong when the same desk checks its own deal?
 > 1 S: preview card "Next class: Front, Mid & Back Office Segregation" · H: 3 s
 
-N108 · Desk closed for tonight. Stretch, switch off, and we will pick up treasury controls in the next session.
+N108 · Desk closed for tonight. Stretch, switch off, and we will pick up treasury controls in the next OfficerOS session.
 > 0 S: end card

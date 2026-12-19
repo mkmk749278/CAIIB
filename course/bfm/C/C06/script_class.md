@@ -378,5 +378,5 @@ N088 · One practice sum before next time: a ten-crore bond has Modified Duratio
 N089 · And carry this teaser into next class: a dealer's position is two crore rupees down by noon, and we will see who stops him and at what limit.
 > 1 S: preview card "Next class: ₹2 cr down by noon · who stops the dealer, at what number?"
 
-N090 · That measures bond risk in years, percent, and rupees. Take a quiet break, and bring that BPV and rupee loss with you next time.
+N090 · That measures bond risk in years, percent, and rupees. Take a quiet break, and bring that BPV and rupee loss to the next class on OfficerOS.
 > 1 S: closing card; map holds 3 s · H: 3 s

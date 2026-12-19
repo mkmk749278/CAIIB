@@ -431,7 +431,7 @@ N103 · Homework: draw the five drawers from memory, and solve twenty-five thous
 N104 · Next class: what happens when an NRI pledges these deposits for a loan, or takes a housing loan in India.
 > 1 S: card face down "A18"
 
-N105 · That's the four drawers and the homecoming drawer sorted. Put your notes away, rest up, and I'll meet you next class.
+N105 · That's the four drawers and the homecoming drawer sorted. Put your notes away, rest up, and I'll meet you in the next class here on OfficerOS.
 > 1 S: notebook light dims
 
 

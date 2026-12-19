@@ -430,5 +430,5 @@ N089 · Homework: draw the export trail, one rule at each milestone.
 N090 · Next class, the money before the money: she has the order, no cash to buy fabric, and we see who funds her.
 > 1 S: a fabric roll, a price tag, an empty wallet; card face down "A11b"
 
-N091 · That's the whole export trail under the twenty twenty-six rules. Keep those four hooks close, and we'll look at export finance next time.
+N091 · That's the whole export trail under the twenty twenty-six rules. Keep those four hooks close; here on OfficerOS, export finance comes next.
 > 1 S: the road settles; lights dim

@@ -446,5 +446,5 @@ N082 · Homework. A third note for two hundred thousand dollars, due in five hun
 N083 · Next class: no one bought the bill, and the buyer's country shuts its doors. Who pays then? ECGC.
 > 1 S: card face down "A15"
 
-N084 · That's the exporter's toolkit, complete. Look after yourselves; next time, export risk and ECGC.
+N084 · That's the exporter's toolkit, complete. Look after yourselves; next time on OfficerOS, export risk and ECGC.
 > 1 S: the two lanes fade; lights dim

@@ -463,5 +463,5 @@ N083 · Homework. The standard policy paid ninety per cent of a forty thousand d
 N084 · Next class, money goes the other way: a mother in Coimbatore wants to send money to her son abroad, and we see how much she can send.
 > 1 S: card face down "A16"
 
-N085 · That's the lender's safety net, and the bank behind our exports. Sleep well; trade finance is behind you.
+N085 · That's the lender's safety net, and the bank behind our exports. Sleep well; trade finance is behind you, and OfficerOS turns to remittances next.
 > 1 S: both umbrellas fold; lights dim

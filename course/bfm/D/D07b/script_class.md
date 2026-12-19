@@ -416,5 +416,5 @@ N085 · RAROC: three steps, expected loss off the top, capital below, judged aga
 
 
 
-N086 · Return against risk, a fair price, and value after every cost: that completes Module D. The revision puts the whole map in one place.
+N086 · Return against risk, a fair price, and value after every cost: that completes Module D. The OfficerOS revision class puts the whole map in one place.
 > 1 S: notebook closes

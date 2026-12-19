@@ -453,5 +453,5 @@ N082 · Homework. A loss of fifty thousand dollars under the Specific Shipment P
 N083 · Next class, her bank asks who covers its packing credit: ECGC's covers for banks, claims, and EXIM Bank.
 > 1 S: card face down "A15b"
 
-N084 · That's risk, named and shared. Take it easy, and let the three owners sink in.
+N084 · That's risk, named and shared. Take it easy, let the three owners sink in, and I'll see you back on OfficerOS.
 > 1 S: the umbrella closes; lights dim

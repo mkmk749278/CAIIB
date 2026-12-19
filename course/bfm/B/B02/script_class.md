@@ -660,5 +660,5 @@ N156 · If any line made you hesitate, rewatch that chapter. Tonight, sketch the
 N157 · Next class, we pick up the one tool every risk number needs: the calculator. Think about whether a basic calculator can find a standard deviation before we meet again.
 > 1 S: the 8-function calculator · 2 S: the question written large
 
-N158 · That's the framework done. Close the notebook, stretch, and bring your calculator next time.
+N158 · That's the framework done. Close the notebook, stretch, and bring your calculator to the next OfficerOS class.
 > 1 N: "that's our class" · 2 S: the page closes; map B in the corner with branches 1 and 2 lit

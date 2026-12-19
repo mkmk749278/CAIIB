@@ -398,5 +398,5 @@ N101 · One quick review before next time: jot down the launch years of NDS, RTG
 N102 · Next class, we stay on Meera's bond desk to see why bond prices drop the moment RBI raises interest rates.
 > 1 S: preview card "Next class: Bonds — why price and yield move like a see-saw"
 
-N103 · Every rupee and every bond now has its pipe. Pour yourself some tea, and bring those four launch years along next time.
+N103 · Every rupee and every bond now has its pipe. Pour yourself some tea, and bring those four launch years along to the next OfficerOS class.
 > 1 S: notebook closes gently

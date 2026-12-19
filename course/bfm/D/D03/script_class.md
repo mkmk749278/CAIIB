@@ -698,5 +698,5 @@ N097a · Hold one question until then: when a bad loan has both security and a g
 > 1 C: card "Security first, or guarantee first?"
 
 
-N098 · Every loan carries its price tag, from a healthy home loan to a fraud. Let the percentages settle; Divya brings the full case file next.
+N098 · Every loan carries its price tag, from a healthy home loan to a fraud. Let the percentages settle; on OfficerOS next, Divya brings the full case file.
 > 1 S: notebook closes

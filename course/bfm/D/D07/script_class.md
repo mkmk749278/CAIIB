@@ -457,5 +457,5 @@ N098 · And for next class: once capital is allocated to a business line, how do
 > 1 C: preview card "Allocated capital → does profit beat the hurdle?" · H: 4 s
 
 
-N099 · Profit you can repeat, a loss curve with two halves, and capital that adds up by its square root. Next class, every rupee of it gets a return.
+N099 · Profit you can repeat, a loss curve with two halves, and capital that adds up by its square root. In the next OfficerOS class, every rupee of it gets a return.
 > 1 S: notebook closes

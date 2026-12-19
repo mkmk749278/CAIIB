@@ -477,5 +477,5 @@ N078 · One short exercise to carry to next class: jot down the three stress-tes
 > [S | Homework card | —]
 
 
-N079 · That completes liquidity fundamentals from branch queues to contingency funding plans. Give the ladders a rest, and next class RBI's liquidity rulebook opens.
+N079 · That completes liquidity fundamentals from branch queues to contingency funding plans. Give the ladders a rest; in the next OfficerOS class, RBI's liquidity rulebook opens.
 > [S | Goodbye card | —]

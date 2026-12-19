@@ -535,5 +535,5 @@ N109 · Next class, we look at how international banking moved from paper and te
 > 1 S: preview card "Next class: Technology in international banking"
 
 
-N110 · Every referee now has a clear job on your map. Give the notebook a rest; the players will feel familiar from here on.
+N110 · Every referee now has a clear job on your map. Give the notebook a rest; the players will feel familiar from here on, class by class on OfficerOS.
 > 1 S: closing notebook screen

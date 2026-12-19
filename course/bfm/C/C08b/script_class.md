@@ -380,5 +380,5 @@ N094a · The reference rate fixes at five point eight zero percent. Work out who
 N095 · Next class looks at how you lock protection when rates move against you while keeping the freedom to walk away when they move your way.
 > 1 S: preview card "Protection without obligation?" · then 1 G: preview card glows
 
-N096 · Pay or receive, that grid is yours now. Give it a calm glance; next class, we buy the right to say no.
+N096 · Pay or receive, that grid is yours now. Give it a calm glance; in the next OfficerOS class, we buy the right to say no.
 > 1 S: desk dims; closing card

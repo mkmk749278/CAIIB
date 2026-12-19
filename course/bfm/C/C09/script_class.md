@@ -434,5 +434,5 @@ N112a · Work out his net result if the shares fall to four hundred fifty at exp
 N113 · Next class opens RBI's derivative rulebook to test whether a bank may rebook an exporter's cancelled forward in November twenty twenty-six.
 > 1 C: next-class teaser "Forward cancelled, Nov 2026: rebook allowed or barred?"
 
-N114 · Every right has its price, and you can count it now. Keep that thought; next class, we open the rulebook behind it.
+N114 · Every right has its price, and you can count it now. Keep that thought; next class on OfficerOS, we open the rulebook behind it.
 > 1 S: end card "See you in the next class"

@@ -383,5 +383,5 @@ N111 · One practice sum before the next module: a large importer buys one point
 N112 · Next class opens Module D on balance-sheet management by checking whether customer deposits sit on the asset side or the liability side.
 > 1 S: preview card "Next: the bank's balance sheet · deposits: asset or liability?"
 
-N113 · Rulebook read, and our treasury module is complete. Take a proper break; a fresh module is waiting for you.
+N113 · Rulebook read, and our treasury module is complete. Take a proper break; a fresh module is waiting for you on OfficerOS.
 > 1 S: rulebook closes on the desk; end card "See you in the next class"
