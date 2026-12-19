@@ -331,7 +331,11 @@ jobs:
               if len(rep['failures']) > 40:
                   print(f"- ... and {len(rep['failures']) - 40} more (see job artifact `report.json`)")
           PY
-          gh pr comment "${{ needs.plan.outputs.pr_number }}" --body-file final_out/pr_comment.md
+          # no gh in the Playwright container: post through the REST API
+          python3 -c 'import json,sys; print(json.dumps({"body": open("final_out/pr_comment.md").read()}))' > final_out/pr_comment.json
+          curl -sS -f -X POST -H "Authorization: Bearer ${GH_TOKEN}" -H "Accept: application/vnd.github+json" \
+            "https://api.github.com/repos/${{ github.repository }}/issues/${{ needs.plan.outputs.pr_number }}/comments" \
+            --data @final_out/pr_comment.json > /dev/null
       - name: Fail job if independent checks failed
         if: steps.checks.outputs.exit_code != '0'
         run: |
