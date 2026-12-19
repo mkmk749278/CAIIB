@@ -29,7 +29,7 @@ DRIVE = str(ROOT / 'tools/drive/drive.sh')
 OUTBOX = '_gemini/stage_outbox'
 REPORTS = '_gemini/stage_reports'
 ZIP_RE = re.compile(r'([A-Za-z0-9]+)_r(\d+)\.zip')
-READY_RE = re.compile(r'([A-Za-z0-9]+)_r(\d+)_READY\.md')
+READY_RE = re.compile(r'([A-Za-z0-9]+)_r(\d+)_READY\.md(?:\.docx)?')  # Gemini's Drive tool saves Google Docs (listed as .docx)
 ALLOWED_EXT = {'.html', '.css', '.js', '.mjs', '.json', '.md', '.txt', '.svg', '.png', '.jpg', '.jpeg', '.webp'}
 MAX_FILE = 5 * 1024 * 1024
 MAX_TOTAL = 40 * 1024 * 1024
@@ -196,7 +196,15 @@ def handle_zip(name, stage_id, rnd, work: Path):
 def handle_ready(name, stage_id, rnd, work: Path):
     branch = f'gemini/stage-{stage_id}-r{rnd}'
     drive('pull', OUTBOX, str(work), env_extra={'GDRIVE_INCLUDE': name})
-    text = (work / name).read_text(errors='replace')[:6000]
+    path = work / name
+    if name.endswith('.docx'):  # a Google Doc, exported by rclone as Word: take the paragraph text
+        with zipfile.ZipFile(path) as z:
+            xml = z.read('word/document.xml').decode('utf-8', 'replace')
+        paras = re.findall(r'<w:p[ >].*?</w:p>', xml, flags=re.S)
+        text = '\n'.join(''.join(re.findall(r'<w:t[^>]*>([^<]*)</w:t>', p_)) for p_ in paras)
+        text = text.replace('&amp;', '&').replace('&lt;', '<').replace('&gt;', '>')[:6000]
+    else:
+        text = path.read_text(errors='replace')[:6000]
     owner = os.environ['GITHUB_REPOSITORY'].split('/')[0]
     prs = gh('GET', f'pulls?head={owner}:{branch}&state=open')
     if not prs:  # Actions may not open PRs here: keep the verdict in Drive; Claude is woken by notify_claude
