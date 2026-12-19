@@ -290,7 +290,20 @@ def watch(idle_min, cap_min, every=60):
     watcher, but only if it handled something in the last idle_min: so the chain lasts
     only while Gemini is working, and ends on its own."""
     start = last = time.time()
+    me = os.path.abspath(__file__)
+    def blob():
+        r = subprocess.run(['git', 'rev-parse', 'origin/main:tools/stage/bridge.py'], capture_output=True, text=True)
+        return r.stdout.strip()
+    code = blob()
     while True:
+        # a watcher lives for hours: pick up a new bridge.py from main instead of running stale code
+        subprocess.run(['git', 'fetch', '-q', 'origin', 'main'], capture_output=True)
+        now_code = blob()
+        if now_code and code and now_code != code:
+            subprocess.run(['git', 'checkout', 'origin/main', '--', 'tools/stage/bridge.py'], check=True)
+            left = max(1.0, cap_min - (time.time() - start) / 60)
+            print('bridge.py changed on main: reloading', flush=True)
+            os.execv(sys.executable, [sys.executable, me, '--watch', str(idle_min), str(left)])
         handled, errors = run_once()
         if handled:
             last = time.time()
