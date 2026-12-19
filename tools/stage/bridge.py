@@ -193,6 +193,18 @@ def handle_zip(name, stage_id, rnd, work: Path):
     print(f'ACCEPTED {name} -> {branch} PR {pr_num or "-"}')
 
 
+TRACK_PR = os.environ.get('STAGE_TRACK_PR', '244')  # the PR Claude's session is subscribed to: READY wakes it there
+
+
+def wake_claude(stage_id, rnd, where):
+    """Round PRs are new each round, so Claude's session never watches them; post on the fixed tracking PR too."""
+    try:
+        gh('POST', f'issues/{TRACK_PR}/comments', {'body':
+            f'[GEMINI-READY] stage {stage_id} r{rnd}: Gemini says READY ({where}). Claude: run the final quality gate.'})
+    except Exception as e:  # never lose the READY over the wake-up
+        print(f'tracking-PR wake failed: {e}')
+
+
 def handle_ready(name, stage_id, rnd, work: Path):
     branch = f'gemini/stage-{stage_id}-r{rnd}'
     drive('pull', OUTBOX, str(work), env_extra={'GDRIVE_INCLUDE': name})
@@ -212,6 +224,7 @@ def handle_ready(name, stage_id, rnd, work: Path):
         note(stage_id, f'{stage_id}_r{rnd}_READY_noted.md',
              f'# {name} received\n\nNo open PR for `{branch}`, so nothing was posted on GitHub. '
              f'Queue notify_claude for the final quality gate.\n')
+        wake_claude(stage_id, rnd, 'no round PR; verdict in Drive')
         print(f'READY noted (no PR for {branch})')
         return
     gh('POST', f"issues/{prs[0]['number']}/comments", {'body':
@@ -219,6 +232,7 @@ def handle_ready(name, stage_id, rnd, work: Path):
         f'{text}\n\n---\nClaude does the final quality gate next. After that, the owner comments '
         f'`/master {stage_id}` on this PR for the 1080p60 master.'})
     drive('move', f'{OUTBOX}/{name}', f'{OUTBOX}/done/{name}')
+    wake_claude(stage_id, rnd, f"PR #{prs[0]['number']}")
     print(f'READY posted on PR {prs[0]["number"]}')
 
 
