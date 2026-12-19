@@ -363,6 +363,16 @@ jobs:
           cp final_out/DONE.md final_out/to_gemini.md
           tools/drive/drive.sh push "_gemini/stage_reports/${STAGE}" final_out/DONE.md > /dev/null
           tools/drive/drive.sh push "_gemini/handoff/STAGE_${STAGE}" final_out/to_gemini.md > /dev/null
+      - name: Start the next lesson with Gemini (after a master)
+        if: needs.plan.outputs.mode == 'master'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GMAIL_ADDRESS: ${{ secrets.GMAIL_ADDRESS }}
+          GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+          HANDOFF_TO: ${{ secrets.HANDOFF_TO }}
+        run: |
+          git fetch -q origin main && git checkout origin/main -- tools/stage/start_next.py tools/stage/notify_gemini.py video/stage/ORDER.txt || true
+          python3 tools/stage/start_next.py --done "${{ needs.plan.outputs.stage_name }}"
       - name: Post PR report comment
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
