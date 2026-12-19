@@ -35,6 +35,10 @@ permissions:
   pull-requests: write
   issues: write
 
+defaults:
+  run:
+    shell: bash  # containers default to sh, which has no <<< or [[ ]]
+
 env:
   GDRIVE_RCLONE_TOKEN: ${{ secrets.GDRIVE_RCLONE_TOKEN }}
 
