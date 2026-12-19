@@ -371,7 +371,8 @@ jobs:
           GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
           HANDOFF_TO: ${{ secrets.HANDOFF_TO }}
         run: |
-          git fetch -q origin main && git checkout origin/main -- tools/stage/start_next.py tools/stage/notify_gemini.py video/stage/ORDER.txt || true
+          git config --global --add safe.directory "$GITHUB_WORKSPACE"
+          git fetch -q origin main && git checkout FETCH_HEAD -- tools/stage/start_next.py tools/stage/notify_gemini.py video/stage/ORDER.txt
           python3 tools/stage/start_next.py --done "${{ needs.plan.outputs.stage_name }}"
       - name: Post PR report comment
         env:
