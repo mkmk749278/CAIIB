@@ -70,7 +70,7 @@ window.S00.renderers[4] = function(t, stage) {
     // 347.40–372.05s MODULE B STORY: Basel Risk Shield & Capital Stack SVG (20 classes)
     const pMod = tw(t, 347.53, 0.65);
     const sc = camScale(t, 347.40, 372.05, 1.03);
-    const fillH = 190 * clamp((t - 350.0) / 18.0, 0.15, 1);
+    const fillH = 140 * clamp((t - 350.0) / 18.0, 0.15, 1);
 
     let topic = 'BASEL I–III';
     if (t >= 370.6) topic = 'LCR · NSFR';
@@ -93,7 +93,7 @@ window.S00.renderers[4] = function(t, stage) {
           <!-- Rising Capital Adequacy Stack inside shield -->
           <rect x="190" y="${(290 - fillH).toFixed(1)}" width="140" height="${fillH.toFixed(1)}" rx="12"
             fill="rgba(232,176,92,0.22)" stroke="#E8B05C" stroke-width="3.5"/>
-          <text x="260" y="198" text-anchor="middle" font-family="DMSans" font-size="44" font-weight="800" fill="#F5F0E6">CAPITAL</text>
+          <text x="260" y="128" text-anchor="middle" font-family="DMSans" font-size="44" font-weight="800" fill="#F5F0E6">CAPITAL</text>
         </svg>
 
         <div style="flex:1;display:flex;flex-direction:column;align-items:center;gap:22px;">

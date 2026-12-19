@@ -49,14 +49,15 @@ window.S00.renderers[5] = function(t, stage) {
     stage.innerHTML = `
       <div class="scene-wrap" style="transform:scale(${sc});">
         <svg width="1060" height="360" viewBox="0 0 1060 360" style="display:block;">
-          <!-- Left: Open Notebook -->
+          <!-- Left: Open Notebook (highlights sage on past-exam round at 457.6s) -->
           <g opacity="${pDesk.toFixed(3)}">
-            <rect x="30" y="64" width="310" height="226" rx="16" fill="#F5F0E6" stroke="#E8B05C" stroke-width="4"/>
+            <rect x="30" y="64" width="310" height="226" rx="16" fill="#F5F0E6" stroke="${pPast > 0.5 ? '#62C79B' : '#E8B05C'}" stroke-width="${pPast > 0.5 ? '6' : '4'}"/>
             <line x1="185" y1="64" x2="185" y2="290" stroke="#8D99A6" stroke-width="3"/>
             <line x1="56" y1="114" x2="162" y2="114" stroke="#2F3E4D" stroke-width="4" stroke-linecap="round"/>
             <line x1="56" y1="150" x2="152" y2="150" stroke="#62C79B" stroke-width="4" stroke-linecap="round"/>
             <line x1="210" y1="114" x2="314" y2="114" stroke="#2F3E4D" stroke-width="4" stroke-linecap="round"/>
             <line x1="210" y1="150" x2="298" y2="150" stroke="#E8B05C" stroke-width="4" stroke-linecap="round"/>
+            <text x="185" y="236" text-anchor="middle" font-family="DMSans" font-size="34" font-weight="800" fill="#1C252E" opacity="${pPast.toFixed(3)}">EXAM ✓</text>
             <text x="185" y="338" text-anchor="middle" font-family="DMSans" font-size="37" font-weight="700" fill="#F5F0E6">NOTEBOOK</text>
           </g>
 
@@ -69,10 +70,11 @@ window.S00.renderers[5] = function(t, stage) {
             <rect x="8" y="-32" width="16" height="64" rx="4" fill="#E8B05C"/>
           </g>
 
-          <!-- Right: Basic 12-Digit Calculator -->
+          <!-- Right: Basic 12-Digit Calculator (shows SUM ✓ on LCD at 462.0s) -->
           <g opacity="${pDesk.toFixed(3)}">
-            <rect x="740" y="42" width="260" height="248" rx="20" fill="#18212A" stroke="#62C79B" stroke-width="4"/>
+            <rect x="740" y="42" width="260" height="248" rx="20" fill="#18212A" stroke="${pHome > 0.5 ? '#E8B05C' : '#62C79B'}" stroke-width="4"/>
             <rect x="764" y="66" width="212" height="54" rx="8" fill="#101820" stroke="#E8B05C" stroke-width="2.5"/>
+            <text x="960" y="105" text-anchor="end" font-family="DMSans" font-size="32" font-weight="800" fill="#62C79B" opacity="${pHome.toFixed(3)}">SUM ✓</text>
             <rect x="764" y="138" width="58" height="40" rx="8" fill="#23303D"/>
             <rect x="841" y="138" width="58" height="40" rx="8" fill="#23303D"/>
             <rect x="918" y="138" width="58" height="40" rx="8" fill="#E8B05C"/>
@@ -86,7 +88,7 @@ window.S00.renderers[5] = function(t, stage) {
     `;
   } else if (t < 480.20) {
     // 467.20–480.20s END-SCREEN SAFE (last 20 s: strictly inside y 120–350, x 320–960, lower right clear!)
-    const pSub  = tw(t, 468.70, 0.5);
+    const pSub  = tw(t, 467.20, 0.5);
     const pBook = tw(t, 469.65, 0.5);
     const pShr  = tw(t, 471.30, 0.5);
     const sc = camScale(t, 467.20, 480.20, 1.025);
