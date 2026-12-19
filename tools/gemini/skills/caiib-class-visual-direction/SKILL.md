@@ -83,14 +83,19 @@ A phone held sideways shows the frame about 69 mm tall: small type is unreadable
 6. Each concept ends on a clean 2–4-word anchor held 2–3 s.
 7. Numericals: direction first (should the number go up or down?), then one line per spoken step, earlier lines dimmed;
    calculator keys shown as typed (basic 12-digit, 8 functions); the display shows the typed digits, no Indian commas.
-8. Motion is calm and monotonic: things move in, settle and stay. No sway loops, no shaking, no hard cuts; crossfades
+8. **No empty boxes**: a card, frame or box appears together with its words; never an empty frame waiting for its
+   text, and never an empty board while the voice talks.
+9. A calculator display shows exactly the digits being typed on the keys shown (or nothing); never a fixed number.
+10. Short tags echo the spoken words ("HALF CHATTER" for "half of that time goes in greetings"), never a new claim.
+11. Motion is calm and monotonic: things move in, settle and stay. No sway loops, no shaking, no hard cuts; crossfades
    only between things in different places.
 
 ## Captions
 - Build cues from the word timings of the enhanced take; merge split numbers first (`$18,000`, `1.001`, `₹10,000`) so a
   number never breaks across cues; break at commas and full stops before 62 characters.
 - Show amounts as the voice means them (`₹10,000`, `USD 5 million`), never half words and half digits.
-- Read every cue containing ₹, $, % or a date against the spoken line before rendering.
+- Read every cue containing ₹, $, % or a date against the spoken line before rendering: "ten or fifteen thousand" is
+  `₹10,000 or ₹15,000`, never a range `₹10,000–₹15,000` (S00 r2).
 
 ## Bundle layout (what you hand over)
 ```
