@@ -1,5 +1,5 @@
 # Drive -> GitHub bridge for Gemini's stage lessons (see tools/stage/bridge.py).
-# Gemini's GitHub connector is gone in its scheduled runs; Drive is not. Every 15 minutes this picks up
+# Gemini's GitHub connector is gone in its scheduled runs; Drive is not. Every 5 minutes (GitHub's shortest; public repo, so no cost) this picks up
 # Drive CAIIB/_gemini/stage_outbox/<ID>_r<N>.zip (-> branch + draft PR + stage-render run) and
 # <ID>_r<N>_READY.md (-> "READY FOR OWNER" comment). Notes and reports go to CAIIB/_gemini/stage_reports/<ID>/.
 # A push made with GITHUB_TOKEN starts no push workflow, so the bridge starts stage-render by workflow_dispatch.
@@ -7,7 +7,7 @@ name: stage-bridge
 
 on:
   schedule:
-    - cron: '*/15 * * * *'
+    - cron: '*/5 * * * *'
   workflow_dispatch:
 
 permissions:
