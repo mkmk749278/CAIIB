@@ -418,3 +418,6 @@ N053 · Next class: forward rates. Why is the dollar dearer three months from no
 
 N054 · Solid work with the keys today. Run one yen cross rate tonight, and check that your bid sits below your ask.
 > 1 S: the balance scale settles; lights dim
+
+N054a · Forward rates are next, right here on OfficerOS.
+> 1 S: the OfficerOS emblem and name settle in, end card

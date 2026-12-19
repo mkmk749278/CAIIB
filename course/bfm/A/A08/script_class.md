@@ -437,3 +437,6 @@ N069 · Next class, we open the UCP articles that get asked, starting with how m
 
 N070 · Good run through the whole LC picture today. Keep those four hooks on the desk, and we'll examine the documents next time.
 > 1 S: the relay settles; lights dim
+
+N070a · Until the next one, keep studying with OfficerOS.
+> 1 S: the OfficerOS emblem and name settle in, end card
