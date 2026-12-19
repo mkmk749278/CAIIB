@@ -157,6 +157,15 @@ log with timestamps: where you looked away, where you could not read something, 
 disagreed, where you were bored, where you felt you understood. Fix every point, re-render only the chapters you
 changed, re-run the checks, watch again.
 
+### What the checks cannot see (Claude's final gate found these in S00 r6, 2026-12-19)
+- **Every result on screen is true.** A calculator answer, a total or a sum is the real result of what is shown:
+  work it out before you type it. S00 r6 showed 789 ÷ 456 × 123 = 85.40; the answer is 212.822368421.
+- **A calculator is built with `data-calc-display` on the LCD and `data-calc-key` on every key**, or the
+  "display = keys" check skips it silently. The LCD shows what a basic 12-digit calculator shows: digits only, no
+  operator signs, no Indian commas; after × or ÷ it shows the running result.
+- **No text on a moving or growing shape.** The overlap check compares text with text only. In S00 r6 the rising
+  capital bar ran up through the word CAPITAL. Look for this yourself in the frames where anything grows or moves.
+
 ## Gate before the owner sees a cut
 All machine checks pass; your viewer log has no open point; a 12-frame look sheet (one frame per ~40 s, at full size)
 shows a big readable idea in every frame. Then hand over: the Drive link to the 720p cut, the look sheet, the check
