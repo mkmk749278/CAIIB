@@ -65,7 +65,16 @@ def main():
 
     # 3. Cut-level checks (freeze, 3-window enhanced audio correlation, noise floor, duration, fps)
     if not args.skip_cut and args.cut and args.audio:
-        cut_res = run_cut_checks(args.cut, args.audio, expected_fps=args.fps)
+        holds = []
+        import glob
+        for wp in sorted(glob.glob(os.path.join(args.bundle, 'data', '*_words.json'))):
+            try:
+                holds = json.load(open(wp, encoding='utf-8')).get('holds', []) or []
+            except Exception:
+                holds = []
+            if holds:
+                break
+        cut_res = run_cut_checks(args.cut, args.audio, expected_fps=args.fps, holds=holds)
         report['summary']['cut'] = {
             'passed': cut_res['passed'],
             'metrics': cut_res['metrics'],
