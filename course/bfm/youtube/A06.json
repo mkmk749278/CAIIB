@@ -1,0 +1,24 @@
+{
+ "title": "CAIIB BFM Module A, Class 7: Forward Contract Cancellation, Early Delivery and Rollover, 2026 Rules",
+ "intro": "An exporter in Ludhiana sold the bank a lakh of dollars three months forward. Her buyer pays two months early. Does she get the contract rate, or does early money carry a price? This class works it out to the paisa.\n\nIn this class:\n• Cancellation: the bank does the mirror deal at its TT rate, and who pays the difference\n• Early delivery: swap cost plus interest on the outlay, worked on the calculator\n• Extension: rollover on maturity at the current rate, and why cancel-and-rebook is now barred\n• RBI's 2026 rules: the five-million-dollar no-documents limit and rebooking\n• When the customer stays silent: automatic cancellation in three working days\n• A full Surat rollover case, then past-exam style questions",
+ "chapters": [
+  ["Warm-up", "Paid two months early: free, or a price?"],
+  ["Chapter 1", "Cancellation: the opposite deal"],
+  ["Chapter 2", "Early delivery: swap cost and outlay interest"],
+  ["Chapter 3", "Extension and the 2026 rules"],
+  ["Chapter 4", "Customer silent, Surat case and exam drill"],
+  ["Close", "What the Ludhiana exporter gets, and the board"]
+ ],
+ "outro": "Keep your calculator beside you: every cancellation and swap sum here is keyed step by step.\n\nRules taught as at 31 December 2026, the cut-off for the May/June 2027 exam. This channel is independent and not affiliated with IIBF.\n\nNext class: Incoterms. Who pays the freight, and where does the risk pass from seller to buyer?\n\n#CAIIB #BFM #ForwardContracts",
+ "tags": ["CAIIB", "CAIIB BFM", "Bank Financial Management", "CAIIB Module A", "forward contract cancellation", "early delivery swap cost", "CAIIB 2027", "CAIIB in English"],
+ "playlist": "A",
+ "pinned": "Quick one: a customer cancels a forward SALE contract (the bank was to sell him dollars). At which rate does the bank cancel it? Answer below.",
+ "thumb": {
+  "kick": "CAIIB BFM · MODULE A · CLASS 7",
+  "big": "CANCEL\nOR ROLL?",
+  "hand": "who pays the gap?",
+  "art": "TT",
+  "artsub": "mirror deal",
+  "pills": ["FREE COURSE", "MODULE A"]
+ }
+}
