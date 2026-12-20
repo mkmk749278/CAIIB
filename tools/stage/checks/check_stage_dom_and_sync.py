@@ -253,6 +253,25 @@ BAND_CLIPS = {
 }
 
 
+OPTION_AUDIT_JS = r"""
+(() => {
+  const out = [];
+  document.querySelectorAll('#band3 .card-box, #band3 [class*="card"]').forEach(el => {
+    const txt = (el.innerText || '').trim();
+    if (!/^[A-D][.)]\s/.test(txt) || txt.length > 80) return;
+    const r = el.getBoundingClientRect();
+    if (r.width < 10 || r.height < 10) return;
+    const cs = getComputedStyle(el);
+    const lab = el.querySelector('*') || el;
+    const ls = getComputedStyle(lab);
+    const cls = [...el.classList].filter(c => c !== 'card-box').sort().join(' ');
+    out.push({text: txt.slice(0, 30), sig: [cls, cs.borderColor, cs.backgroundColor, ls.color].join('|')});
+  });
+  return out;
+})()
+"""
+
+
 async def run_dom_and_sync_checks(bundle_dir: str, step_sec: float = 1.0):
     stage_meta = json.load(open(os.path.join(bundle_dir, 'stage.json'), encoding='utf-8'))
     entry_html = os.path.abspath(os.path.join(bundle_dir, stage_meta.get('entry', 'index.html')))
@@ -271,6 +290,11 @@ async def run_dom_and_sync_checks(bundle_dir: str, step_sec: float = 1.0):
         s = float(w.get('s', w.get('start', 0.0)))
         e = float(w.get('e', w.get('end', s + 0.1)))
         speech_intervals.append((s, e))
+
+    holds = (raw_words.get('holds') or []) if isinstance(raw_words, dict) else []
+
+    def in_hold(t: float) -> bool:
+        return any(float(h['start']) <= t <= float(h['start']) + float(h['dur']) for h in holds)
 
     def is_speaking(t: float) -> bool:
         for s, e in speech_intervals:
@@ -332,6 +356,7 @@ async def run_dom_and_sync_checks(bundle_dir: str, step_sec: float = 1.0):
             seen_overlap_fail = set()
             seen_word_fail = set()
             seen_end_fail = set()
+            seen_opt_fail = set()
 
             t = 0.5
             while t < duration:
@@ -339,6 +364,21 @@ async def run_dom_and_sync_checks(bundle_dir: str, step_sec: float = 1.0):
                 res = await call('Runtime.evaluate', {'expression': DOM_AUDIT_JS, 'returnByValue': True})
                 snap = res.get('result', {}).get('value') or {}
                 metrics['frames_audited'] += 1
+
+                # 0. Lettered options (A. / B) / ...) must look identical during a pause: no option lit before
+                #    the voice reveals it (gate 2026-12-20: A03 and A05 lit the answer card while the learner thought).
+                if in_hold(t):
+                    ores = await call('Runtime.evaluate', {'expression': OPTION_AUDIT_JS, 'returnByValue': True})
+                    opts = ores.get('result', {}).get('value') or []
+                    if len(opts) >= 2 and len({o['sig'] for o in opts}) > 1:
+                        key = tuple(sorted(o['text'] for o in opts))
+                        if key not in seen_opt_fail:
+                            seen_opt_fail.add(key)
+                            lit = [o['text'] for o in opts if o['sig'] != max(set(x['sig'] for x in opts), key=[x['sig'] for x in opts].count)]
+                            failures.append({
+                                'check': 'option_lit_in_hold', 'time': round(t, 2), 'ts': fmt_ts(t),
+                                'detail': f"During a pause, option(s) {lit} look different from the others (class or colour); keep every option identical until the reveal, and skip any card-cycling beat while a hold is active"
+                            })
 
                 texts = snap.get('texts', [])
                 boxes = snap.get('boxes', [])
