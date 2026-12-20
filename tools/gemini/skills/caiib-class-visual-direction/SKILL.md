@@ -79,6 +79,9 @@ A phone held sideways shows the frame about 69 mm tall: small type is unreadable
 3. **Screen = voice**: a number, name or rule appears only when the voice says it; nothing the voice does not say.
 4. **Questions:** the answer is never on screen before its pause ends. During a hold, band 2 shows the thinking ring
    with a countdown; band 3 shows the question, not the answer.
+   **When the question has options (A–D, Bank A vs Bank B, statements), every option looks the same until the reveal:**
+   same border, same colour, no glow, no 'beat' that lights one card. A generic card-cycling beat must skip holds
+   (A03 r3, 2026-12-20: the beat lit option A during a pause, and Bank A, the answer, was styled gold before its reveal).
 5. **Traps:** write the wrong belief, then strike it in coral on the exact word that corrects it.
 6. Each concept ends on a clean 2–4-word anchor held 2–3 s.
 7. Numericals: direction first (should the number go up or down?), then one line per spoken step, earlier lines dimmed;
