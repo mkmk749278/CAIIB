@@ -10,15 +10,15 @@
  "videos": {
   "S00": {
    "videoId": "vKp8gBTVrvw",
-   "publishAt": "2026-12-20T14:00:00Z",
+   "publishAt": "2026-12-20T05:56:27Z",
    "uploadedAt": null,
    "pinned": "Start here, then Module A in order. Which module worries you most: A, B, C or D? Tell us below, and we'll make sure that lesson is extra clear.",
-   "comment": null
+   "comment": "Ugyu8PjOoXUMF-lVkPd4AaABAg"
   },
   "A00": {
    "videoId": "f5Q3DmhqEmE",
    "title": "CAIIB BFM Module A, Class 1: Foreign Exchange Basics, Value Dates and Who Sets the Rupee Rate",
-   "publishAt": "2026-12-21T02:30:00Z",
+   "publishAt": "2026-12-20T14:00:00Z",
    "uploadedAt": "2026-12-20T11:18:22.888383+05:30",
    "pinned": "Quick check before Class 2: a customer gets dollars today at one rate and tomorrow at another. Name one factor that pushes the rupee down. Answer below.",
    "comment": null
@@ -26,7 +26,7 @@
   "A01": {
    "videoId": "hSXupMHtvMI",
    "title": "CAIIB BFM Module A, Class 2: Forex Buying and Selling Rates, TT and Bill Rates Explained",
-   "publishAt": "2026-12-21T14:00:00Z",
+   "publishAt": "2026-12-21T02:30:00Z",
    "uploadedAt": "2026-12-20T11:19:06.444603+05:30",
    "pinned": "Try this: an exporter sells you a 40,000 dollar bill today. Which rate do you use, and why? Write your answer below.",
    "comment": null
@@ -34,7 +34,7 @@
   "A02": {
    "videoId": "4SeRCALxWsU",
    "title": "CAIIB BFM Module A, Class 3: Nostro, Vostro, SWIFT and Correspondent Banking Explained",
-   "publishAt": "2026-12-22T02:30:00Z",
+   "publishAt": "2026-12-21T14:00:00Z",
    "uploadedAt": "2026-12-20T11:19:24.227326+05:30",
    "pinned": "Your turn: a bank in Frankfurt keeps a rupee account with your branch in Mumbai. What do you call it? Answer below.",
    "comment": null
@@ -42,7 +42,7 @@
   "A03": {
    "videoId": "VMhKDqeK_AI",
    "title": "CAIIB BFM Module A, Class 4: Forex Rate Sums on a Basic Calculator, Step by Step",
-   "publishAt": "2026-12-22T14:00:00Z",
+   "publishAt": "2026-12-22T02:30:00Z",
    "uploadedAt": "2026-12-20T11:19:41.844251+05:30",
    "pinned": "Did a sum go wrong? Tell us which one below, with your answer, and we’ll explain the step.",
    "comment": null
