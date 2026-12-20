@@ -1,0 +1,20 @@
+# Posts each scheduled video's first comment soon after it goes public (tools/youtube/publish.py comments; the owner pins it).
+# Light job: a few API reads, no media. Idempotent: skips a video whose comment the channel already posted.
+name: youtube-comments
+on:
+  schedule:
+    - cron: '7,37 * * * *'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency: { group: youtube-comments, cancel-in-progress: false }
+jobs:
+  comments:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Post first comments on videos that went public
+        env:
+          YT_OAUTH_TOKEN: ${{ secrets.YT_OAUTH_TOKEN }}
+        run: python3 tools/youtube/publish.py comments
