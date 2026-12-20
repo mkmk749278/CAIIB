@@ -1,0 +1,772 @@
+{
+  "beats": [
+    {
+      "t": 0.5,
+      "line_id": "N001",
+      "word": "Picture",
+      "what": "line N001"
+    },
+    {
+      "t": 15.78,
+      "line_id": "N001a",
+      "word": "Forex",
+      "what": "line N001a"
+    },
+    {
+      "t": 22.94,
+      "line_id": "N002",
+      "word": "That",
+      "what": "line N002"
+    },
+    {
+      "t": 33.98,
+      "line_id": "N003",
+      "word": "So",
+      "what": "line N003"
+    },
+    {
+      "t": 43.28,
+      "line_id": "N004",
+      "word": "By",
+      "what": "line N004"
+    },
+    {
+      "t": 48.78,
+      "line_id": "N005",
+      "word": "Every",
+      "what": "line N005"
+    },
+    {
+      "t": 59.26,
+      "line_id": "N006",
+      "word": "The",
+      "what": "line N006"
+    },
+    {
+      "t": 68.72,
+      "line_id": "N007",
+      "word": "Quick",
+      "what": "line N007"
+    },
+    {
+      "t": 77.86,
+      "line_id": "N008",
+      "word": "The",
+      "what": "line N008"
+    },
+    {
+      "t": 89.2,
+      "line_id": "N009",
+      "word": "Turn",
+      "what": "line N009"
+    },
+    {
+      "t": 107.34,
+      "line_id": "N009a",
+      "word": "With",
+      "what": "line N009a"
+    },
+    {
+      "t": 128.44,
+      "line_id": "N009b",
+      "word": "Listen",
+      "what": "line N009b"
+    },
+    {
+      "t": 154.78,
+      "line_id": "N010",
+      "word": "And",
+      "what": "line N010"
+    },
+    {
+      "t": 162.38,
+      "line_id": "N011",
+      "word": "Now",
+      "what": "line N011"
+    },
+    {
+      "t": 170.56,
+      "line_id": "N011a",
+      "word": "Keep",
+      "what": "line N011a"
+    },
+    {
+      "t": 186.0,
+      "line_id": "N011b",
+      "word": "You",
+      "what": "line N011b"
+    },
+    {
+      "t": 210.84,
+      "line_id": "N012a",
+      "word": "Let's",
+      "what": "line N012a"
+    },
+    {
+      "t": 220.68,
+      "line_id": "N012b",
+      "word": "The",
+      "what": "line N012b"
+    },
+    {
+      "t": 228.78,
+      "line_id": "N012c",
+      "word": "Direct.",
+      "what": "line N012c"
+    },
+    {
+      "t": 242.58,
+      "line_id": "N012d",
+      "word": "The",
+      "what": "line N012d"
+    },
+    {
+      "t": 249.02,
+      "line_id": "N013",
+      "word": "Look",
+      "what": "line N013"
+    },
+    {
+      "t": 256.48,
+      "line_id": "N014",
+      "word": "Our",
+      "what": "line N014"
+    },
+    {
+      "t": 266.44,
+      "line_id": "N015",
+      "word": "The",
+      "what": "line N015"
+    },
+    {
+      "t": 275.16,
+      "line_id": "N016",
+      "word": "Rule",
+      "what": "line N016"
+    },
+    {
+      "t": 285.68,
+      "line_id": "N017",
+      "word": "And",
+      "what": "line N017"
+    },
+    {
+      "t": 295.72,
+      "line_id": "N018",
+      "word": "Press",
+      "what": "line N018"
+    },
+    {
+      "t": 308.32,
+      "line_id": "N019",
+      "word": "Bid:",
+      "what": "line N019"
+    },
+    {
+      "t": 321.78,
+      "line_id": "N019a",
+      "word": "Ninety-two",
+      "what": "line N019a"
+    },
+    {
+      "t": 324.28,
+      "line_id": "N020",
+      "word": "Ask:",
+      "what": "line N020"
+    },
+    {
+      "t": 336.02,
+      "line_id": "N020a",
+      "word": "Ninety-two",
+      "what": "line N020a"
+    },
+    {
+      "t": 338.44,
+      "line_id": "N021",
+      "word": "Watch",
+      "what": "line N021"
+    },
+    {
+      "t": 350.14,
+      "line_id": "N021a",
+      "word": "A",
+      "what": "line N021a"
+    },
+    {
+      "t": 356.44,
+      "line_id": "N021b",
+      "word": "By",
+      "what": "line N021b"
+    },
+    {
+      "t": 365.92,
+      "line_id": "N021c",
+      "word": "Pound-rupee",
+      "what": "line N021c"
+    },
+    {
+      "t": 380.1,
+      "line_id": "N021d",
+      "word": "Notice",
+      "what": "line N021d"
+    },
+    {
+      "t": 396.06,
+      "line_id": "N021e",
+      "word": "So",
+      "what": "line N021e"
+    },
+    {
+      "t": 408.44,
+      "line_id": "N022",
+      "word": "Your",
+      "what": "line N022"
+    },
+    {
+      "t": 443.5,
+      "line_id": "N023",
+      "word": "Bid,",
+      "what": "line N023"
+    },
+    {
+      "t": 457.98,
+      "line_id": "N024",
+      "word": "Now",
+      "what": "line N024"
+    },
+    {
+      "t": 472.14,
+      "line_id": "N025",
+      "word": "When",
+      "what": "line N025"
+    },
+    {
+      "t": 480.84,
+      "line_id": "N026",
+      "word": "And",
+      "what": "line N026"
+    },
+    {
+      "t": 490.82,
+      "line_id": "N027",
+      "word": "Why?",
+      "what": "line N027"
+    },
+    {
+      "t": 498.94,
+      "line_id": "N027a",
+      "word": "Keep",
+      "what": "line N027a"
+    },
+    {
+      "t": 512.34,
+      "line_id": "N028",
+      "word": "Press",
+      "what": "line N028"
+    },
+    {
+      "t": 527.82,
+      "line_id": "N028a",
+      "word": "Fifty-seven",
+      "what": "line N028a"
+    },
+    {
+      "t": 530.28,
+      "line_id": "N029",
+      "word": "Ask:",
+      "what": "line N029"
+    },
+    {
+      "t": 544.86,
+      "line_id": "N029a",
+      "word": "Fifty-seven",
+      "what": "line N029a"
+    },
+    {
+      "t": 547.64,
+      "line_id": "N030",
+      "word": "If",
+      "what": "line N030"
+    },
+    {
+      "t": 556.86,
+      "line_id": "N030a",
+      "word": "Look.",
+      "what": "line N030a"
+    },
+    {
+      "t": 568.28,
+      "line_id": "N030b",
+      "word": "Same",
+      "what": "line N030b"
+    },
+    {
+      "t": 578.9,
+      "line_id": "N030c",
+      "word": "Two",
+      "what": "line N030c"
+    },
+    {
+      "t": 592.2,
+      "line_id": "N031",
+      "word": "Let's",
+      "what": "line N031"
+    },
+    {
+      "t": 603.04,
+      "line_id": "N032",
+      "word": "Multiply.",
+      "what": "line N032"
+    },
+    {
+      "t": 612.44,
+      "line_id": "N033",
+      "word": "Divide.",
+      "what": "line N033"
+    },
+    {
+      "t": 626.48,
+      "line_id": "N034",
+      "word": "The",
+      "what": "line N034"
+    },
+    {
+      "t": 630.44,
+      "line_id": "N035",
+      "word": "Read",
+      "what": "line N035"
+    },
+    {
+      "t": 640.46,
+      "line_id": "N035a",
+      "word": "One",
+      "what": "line N035a"
+    },
+    {
+      "t": 653.974,
+      "line_id": "N036",
+      "word": "Longer",
+      "what": "line N036"
+    },
+    {
+      "t": 655.914,
+      "line_id": "N037",
+      "word": "Whether",
+      "what": "line N037"
+    },
+    {
+      "t": 668.394,
+      "line_id": "N037a",
+      "word": "The",
+      "what": "line N037a"
+    },
+    {
+      "t": 690.094,
+      "line_id": "N037b",
+      "word": "Watch",
+      "what": "line N037b"
+    },
+    {
+      "t": 704.134,
+      "line_id": "N038",
+      "word": "How",
+      "what": "line N038"
+    },
+    {
+      "t": 718.534,
+      "line_id": "N039",
+      "word": "See",
+      "what": "line N039"
+    },
+    {
+      "t": 725.654,
+      "line_id": "N040",
+      "word": "So",
+      "what": "line N040"
+    },
+    {
+      "t": 742.114,
+      "line_id": "N040f",
+      "word": "One",
+      "what": "line N040f"
+    },
+    {
+      "t": 745.904,
+      "line_id": "N040a",
+      "word": "Sometimes",
+      "what": "line N040a"
+    },
+    {
+      "t": 759.474,
+      "line_id": "N040b",
+      "word": "Your",
+      "what": "line N040b"
+    },
+    {
+      "t": 766.754,
+      "line_id": "N040c",
+      "word": "One",
+      "what": "line N040c"
+    },
+    {
+      "t": 794.154,
+      "line_id": "N040d",
+      "word": "Right",
+      "what": "line N040d"
+    },
+    {
+      "t": 804.483,
+      "line_id": "N040e",
+      "word": "One",
+      "what": "line N040e"
+    },
+    {
+      "t": 815.994,
+      "line_id": "N041",
+      "word": "One",
+      "what": "line N041"
+    },
+    {
+      "t": 840.194,
+      "line_id": "N042",
+      "word": "Divide.",
+      "what": "line N042"
+    },
+    {
+      "t": 856.573,
+      "line_id": "N042a",
+      "word": "Four",
+      "what": "line N042a"
+    },
+    {
+      "t": 860.334,
+      "line_id": "N042b",
+      "word": "Two",
+      "what": "line N042b"
+    },
+    {
+      "t": 869.274,
+      "line_id": "N042c",
+      "word": "The",
+      "what": "line N042c"
+    },
+    {
+      "t": 880.954,
+      "line_id": "N042d",
+      "word": "Divide.",
+      "what": "line N042d"
+    },
+    {
+      "t": 883.914,
+      "line_id": "N043",
+      "word": "So",
+      "what": "line N043"
+    },
+    {
+      "t": 890.594,
+      "line_id": "N044",
+      "word": "Now",
+      "what": "line N044"
+    },
+    {
+      "t": 903.574,
+      "line_id": "N045",
+      "word": "The",
+      "what": "line N045"
+    },
+    {
+      "t": 928.654,
+      "line_id": "N046",
+      "word": "Forty",
+      "what": "line N046"
+    },
+    {
+      "t": 937.514,
+      "line_id": "N046a",
+      "word": "Now",
+      "what": "line N046a"
+    },
+    {
+      "t": 968.814,
+      "line_id": "N046b",
+      "word": "The",
+      "what": "line N046b"
+    },
+    {
+      "t": 979.534,
+      "line_id": "N046c",
+      "word": "Now",
+      "what": "line N046c"
+    },
+    {
+      "t": 989.274,
+      "line_id": "N046d",
+      "word": "Euro-dollar",
+      "what": "line N046d"
+    },
+    {
+      "t": 1012.634,
+      "line_id": "N046e",
+      "word": "Here",
+      "what": "line N046e"
+    },
+    {
+      "t": 1024.365,
+      "line_id": "N046f",
+      "word": "Eighty-five",
+      "what": "line N046f"
+    },
+    {
+      "t": 1035.094,
+      "line_id": "N046g",
+      "word": "If",
+      "what": "line N046g"
+    },
+    {
+      "t": 1042.554,
+      "line_id": "N046h",
+      "word": "One",
+      "what": "line N046h"
+    },
+    {
+      "t": 1055.174,
+      "line_id": "N046i",
+      "word": "The",
+      "what": "line N046i"
+    },
+    {
+      "t": 1062.494,
+      "line_id": "N046j",
+      "word": "Interbank",
+      "what": "line N046j"
+    },
+    {
+      "t": 1077.354,
+      "line_id": "N046k",
+      "word": "Fifty-eight",
+      "what": "line N046k"
+    },
+    {
+      "t": 1086.394,
+      "line_id": "N046l",
+      "word": "Now",
+      "what": "line N046l"
+    },
+    {
+      "t": 1094.614,
+      "line_id": "N046m",
+      "word": "Picture",
+      "what": "line N046m"
+    },
+    {
+      "t": 1108.274,
+      "line_id": "N046n",
+      "word": "Your",
+      "what": "line N046n"
+    },
+    {
+      "t": 1133.794,
+      "line_id": "N046o",
+      "word": "Step",
+      "what": "line N046o"
+    },
+    {
+      "t": 1157.454,
+      "line_id": "N046p",
+      "word": "The",
+      "what": "line N046p"
+    },
+    {
+      "t": 1179.874,
+      "line_id": "N046q",
+      "word": "Step",
+      "what": "line N046q"
+    },
+    {
+      "t": 1206.694,
+      "line_id": "N046r",
+      "word": "On",
+      "what": "line N046r"
+    },
+    {
+      "t": 1238.094,
+      "line_id": "N046s",
+      "word": "Step",
+      "what": "line N046s"
+    },
+    {
+      "t": 1275.254,
+      "line_id": "N046t",
+      "word": "The",
+      "what": "line N046t"
+    },
+    {
+      "t": 1303.094,
+      "line_id": "N046u",
+      "word": "Now",
+      "what": "line N046u"
+    },
+    {
+      "t": 1335.574,
+      "line_id": "N201",
+      "word": "Eight",
+      "what": "line N201"
+    },
+    {
+      "t": 1345.134,
+      "line_id": "N202",
+      "word": "Question",
+      "what": "line N202"
+    },
+    {
+      "t": 1361.554,
+      "line_id": "N203",
+      "word": "The",
+      "what": "line N203"
+    },
+    {
+      "t": 1366.474,
+      "line_id": "N204",
+      "word": "Question",
+      "what": "line N204"
+    },
+    {
+      "t": 1388.494,
+      "line_id": "N205",
+      "word": "One",
+      "what": "line N205"
+    },
+    {
+      "t": 1395.374,
+      "line_id": "N206",
+      "word": "Question",
+      "what": "line N206"
+    },
+    {
+      "t": 1429.095,
+      "line_id": "N207",
+      "word": "Option",
+      "what": "line N207"
+    },
+    {
+      "t": 1441.395,
+      "line_id": "N208",
+      "word": "Question",
+      "what": "line N208"
+    },
+    {
+      "t": 1474.615,
+      "line_id": "N209",
+      "word": "One",
+      "what": "line N209"
+    },
+    {
+      "t": 1490.775,
+      "line_id": "N210",
+      "word": "Question",
+      "what": "line N210"
+    },
+    {
+      "t": 1521.095,
+      "line_id": "N211",
+      "word": "One",
+      "what": "line N211"
+    },
+    {
+      "t": 1534.175,
+      "line_id": "N212",
+      "word": "Question",
+      "what": "line N212"
+    },
+    {
+      "t": 1568.395,
+      "line_id": "N213",
+      "word": "The",
+      "what": "line N213"
+    },
+    {
+      "t": 1584.275,
+      "line_id": "N214",
+      "word": "Question",
+      "what": "line N214"
+    },
+    {
+      "t": 1620.595,
+      "line_id": "N215",
+      "word": "Divide",
+      "what": "line N215"
+    },
+    {
+      "t": 1644.595,
+      "line_id": "N216",
+      "word": "Question",
+      "what": "line N216"
+    },
+    {
+      "t": 1671.575,
+      "line_id": "N217",
+      "word": "One",
+      "what": "line N217"
+    },
+    {
+      "t": 1683.795,
+      "line_id": "N047",
+      "word": "Let's",
+      "what": "line N047"
+    },
+    {
+      "t": 1700.075,
+      "line_id": "N047a",
+      "word": "The",
+      "what": "line N047a"
+    },
+    {
+      "t": 1714.375,
+      "line_id": "N048",
+      "word": "Opposite",
+      "what": "line N048"
+    },
+    {
+      "t": 1725.135,
+      "line_id": "N049",
+      "word": "Same",
+      "what": "line N049"
+    },
+    {
+      "t": 1736.015,
+      "line_id": "N050",
+      "word": "Right",
+      "what": "line N050"
+    },
+    {
+      "t": 1738.335,
+      "line_id": "N051",
+      "word": "So",
+      "what": "line N051"
+    },
+    {
+      "t": 1750.975,
+      "line_id": "N052",
+      "word": "Homework.",
+      "what": "line N052"
+    },
+    {
+      "t": 1764.395,
+      "line_id": "N053",
+      "word": "Next",
+      "what": "line N053"
+    },
+    {
+      "t": 1773.855,
+      "line_id": "N054",
+      "word": "Solid",
+      "what": "line N054"
+    },
+    {
+      "t": 1781.125,
+      "line_id": "N054a",
+      "word": "Forward",
+      "what": "line N054a"
+    }
+  ]
+}

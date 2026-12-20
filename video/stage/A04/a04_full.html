@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>A04 · Cross Rates &amp; Chain Rule</title>
+  <link rel="stylesheet" href="./shared.css" />
+</head>
+<body>
+  <div id="stage">
+    <div id="bg-grid"></div>
+
+    <!-- Band 1: Header (y: 0–54) -->
+    <div id="band1">
+      <div id="hdr-tag">CH 1</div>
+      <div id="hdr-dots"></div>
+    </div>
+
+    <!-- Band 2: Note lane / Hold countdown (y: 54–120) -->
+    <div id="band2">
+      <div id="note-text"></div>
+      <div id="hold-pill" style="display:none;"></div>
+    </div>
+
+    <!-- Band 3: Main stage (y: 120–530) -->
+    <div id="band3"></div>
+
+    <!-- Band 4: Dock (y: 530–620) -->
+    <div id="band4"></div>
+
+    <!-- Band 5: Captions + progress whisper (y: 620–720) -->
+    <div id="band5">
+      <div id="cap-pill"></div>
+    </div>
+    <div id="progress-track"><div id="progress-fill"></div></div>
+  </div>
+
+  <script src="./data/a04_captions.js"></script>
+  <script src="./shared.js"></script>
+  <script src="./chapters/ch1.js"></script>
+  <script src="./chapters/ch2.js"></script>
+  <script src="./chapters/ch3.js"></script>
+  <script src="./chapters/ch4.js"></script>
+  <script src="./chapters/ch5.js"></script>
+  <script src="./chapters/ch6.js"></script>
+</body>
+</html>
