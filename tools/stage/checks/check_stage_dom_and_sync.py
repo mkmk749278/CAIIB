@@ -258,7 +258,7 @@ OPTION_AUDIT_JS = r"""
   const out = [];
   document.querySelectorAll('#band3 .card-box, #band3 [class*="card"]').forEach(el => {
     const txt = (el.innerText || '').trim();
-    if (!/^[A-D][.)]\s/.test(txt) || txt.length > 80) return;
+    if (!/^[A-D]\s*[.)·:]\s/.test(txt) || txt.length > 160) return;
     const r = el.getBoundingClientRect();
     if (r.width < 10 || r.height < 10) return;
     const cs = getComputedStyle(el);
