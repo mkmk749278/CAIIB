@@ -1,0 +1,22 @@
+{
+  "bundle": "caiib_stage/video/stage/A10",
+  "lesson_id": "A10",
+  "passed": true,
+  "summary": {
+    "captions": {
+      "passed": true,
+      "cues_checked": 425,
+      "failures": 0
+    },
+    "dom_and_sync": {
+      "passed": true,
+      "metrics": {
+        "frames_audited": 1272,
+        "beats_checked": 110,
+        "sentences_checked": 250
+      },
+      "failures": 0
+    }
+  },
+  "failures": []
+}
