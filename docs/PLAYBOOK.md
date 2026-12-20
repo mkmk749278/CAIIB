@@ -839,6 +839,8 @@ sites. Every reply goes out only after the owner's OK (outward-facing), in our o
 **10. Licences.** Music, fonts, images and the voice must be licensed for commercial use (hard line); DM Sans and Caveat
 are OFL; ElevenLabs takes only from the paid plan; nothing copied from coaching material or the IIBF book.
 
+**11. Our upload rhythm (2026-12-20, owner: "schedule them to go public with safe limits").** Two public slots a day, 8:00 AM and 7:30 PM IST (morning and the evening study hour), one video a slot, the slot at least 3 hours after the upload, at most 4 API uploads per quota day (6,400 of 10,000 units, room for thumbnails, playlists and comments). A new channel publishing two long, distinct lessons a day is a normal course rhythm, not a flood; it keeps a buffer when Gemini finishes three or four lessons in one day. `videos.update` replaces the whole status object: send embeddable and publicStatsViewable with it, or they switch off (seen on S00). A brand-new playlist answers 409 for a few seconds.
+
 ## 8. Drive: where media lives (2026-11-19)
 - **Why**: git is for text that changes and gets reviewed. Audio, renders and PDFs are big, binary and replaced
   whole; in git they bloat every clone forever. Cloud containers are wiped, so media must live somewhere durable that
