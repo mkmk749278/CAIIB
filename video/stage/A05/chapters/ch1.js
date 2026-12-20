@@ -56,11 +56,11 @@ window.A05.renderers[1] = function(t, stage) {
   if (t < 41.70) {
     A.setNote('Your Call', 1, '#E8B05C');
     stage.innerHTML = `<div class="scene-row" style="transform:scale(${sc});gap:28px;position:relative;z-index:1;">
-      <div class="card-box hi-coral" style="width:420px;text-align:center;">
-        <div class="keyline c-coral">Wait &amp; Hope</div>
+      <div class="card-box" style="width:420px;text-align:center;">
+        <div class="keyline c-ivory">Wait &amp; Hope</div>
       </div>
-      <div class="card-box hi-sage" style="width:420px;text-align:center;">
-        <div class="keyline c-sage">Fix Today</div>
+      <div class="card-box" style="width:420px;text-align:center;">
+        <div class="keyline c-ivory">Fix Today</div>
       </div>
     </div>`;
     return;
