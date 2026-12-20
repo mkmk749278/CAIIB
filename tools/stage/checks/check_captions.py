@@ -36,7 +36,7 @@ def parse_script_lines(script_path: str):
     cur_id = None
     buf = []
     for line in text.splitlines():
-        m = re.match(r'^\s*(?:\*\*|###?\s*)?([A-Z]\d{2,4})\b[:\s\*—-]*', line)
+        m = re.match(r'^\s*(?:\*\*|###?\s*)?([A-Z]\d{2,4}[a-z]?)\b[:\s\*·—-]*', line)
         if m:
             if cur_id and buf:
                 by_id[cur_id] = ' '.join(buf).strip()
