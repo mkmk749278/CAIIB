@@ -1,0 +1,776 @@
+[
+  {
+    "t": 0.5,
+    "line_id": "N001",
+    "word": "Our",
+    "what": "Export Trail"
+  },
+  {
+    "t": 11.42,
+    "line_id": "N002",
+    "word": "First,",
+    "what": "Quick Check"
+  },
+  {
+    "t": 22.18,
+    "line_id": "N003",
+    "word": "No.",
+    "what": "LC Rule \u2713"
+  },
+  {
+    "t": 31.0,
+    "line_id": "N004",
+    "word": "Why",
+    "what": "Exam Weight"
+  },
+  {
+    "t": 38.14,
+    "line_id": "N005",
+    "word": "Keep",
+    "what": "The Shipment"
+  },
+  {
+    "t": 43.8,
+    "line_id": "N006",
+    "word": "Here's",
+    "what": "Your Call"
+  },
+  {
+    "t": 54.18,
+    "line_id": "N007",
+    "word": "By",
+    "what": "Stay Tuned"
+  },
+  {
+    "t": 56.82,
+    "line_id": "N008",
+    "word": "First,",
+    "what": "Two Offices"
+  },
+  {
+    "t": 63.8,
+    "line_id": "N008a",
+    "word": "Who",
+    "what": "Two Regulators"
+  },
+  {
+    "t": 71.54,
+    "line_id": "N009",
+    "word": "The",
+    "what": "Goods Side"
+  },
+  {
+    "t": 79.42,
+    "line_id": "N010",
+    "word": "The",
+    "what": "Money Side"
+  },
+  {
+    "t": 87.02,
+    "line_id": "N011",
+    "word": "Her",
+    "what": "AD Bank"
+  },
+  {
+    "t": 92.22,
+    "line_id": "N012",
+    "word": "Hold",
+    "what": "Step 1 \u00b7 IEC"
+  },
+  {
+    "t": 105.6,
+    "line_id": "N013",
+    "word": "It's",
+    "what": "IEC = PAN"
+  },
+  {
+    "t": 111.6,
+    "line_id": "N013a",
+    "word": "Who",
+    "what": "Exam Hook"
+  },
+  {
+    "t": 119.72,
+    "line_id": "N013b",
+    "word": "For",
+    "what": "Services IEC"
+  },
+  {
+    "t": 128.46,
+    "line_id": "N014",
+    "word": "An",
+    "what": "Annual Update"
+  },
+  {
+    "t": 136.58,
+    "line_id": "N014a",
+    "word": "Even",
+    "what": "Miss It?"
+  },
+  {
+    "t": 140.84,
+    "line_id": "N015",
+    "word": "Step",
+    "what": "Step 2 \u00b7 RBI"
+  },
+  {
+    "t": 152.32,
+    "line_id": "N016",
+    "word": "Why",
+    "what": "Why New?"
+  },
+  {
+    "t": 157.04,
+    "line_id": "N017",
+    "word": "The",
+    "what": "Declare Value"
+  },
+  {
+    "t": 164.38,
+    "line_id": "N018",
+    "word": "For",
+    "what": "EDI Port"
+  },
+  {
+    "t": 175.06,
+    "line_id": "N018a",
+    "word": "For",
+    "what": "Authority"
+  },
+  {
+    "t": 189.56,
+    "line_id": "N019",
+    "word": "Now",
+    "what": "Berlin Service"
+  },
+  {
+    "t": 200.08,
+    "line_id": "N020",
+    "word": "No",
+    "what": "Services EDF"
+  },
+  {
+    "t": 211.62,
+    "line_id": "N020a",
+    "word": "Older",
+    "what": "Old vs New"
+  },
+  {
+    "t": 219.6,
+    "line_id": "N021",
+    "word": "And",
+    "what": "Nov 2026 Relief"
+  },
+  {
+    "t": 230.92,
+    "line_id": "N022",
+    "word": "For",
+    "what": "Deemed Threshold"
+  },
+  {
+    "t": 240.84,
+    "line_id": "N023",
+    "word": "Who",
+    "what": "Only Exemption"
+  },
+  {
+    "t": 251.04,
+    "line_id": "N023b",
+    "word": "So",
+    "what": "Sample Trap"
+  },
+  {
+    "t": 268.86,
+    "line_id": "N024",
+    "word": "Before",
+    "what": "Check 1"
+  },
+  {
+    "t": 277.04,
+    "line_id": "N025",
+    "word": "DGFT.",
+    "what": "Check 2"
+  },
+  {
+    "t": 290.0,
+    "line_id": "N026",
+    "word": "No.",
+    "what": "Deemed \u2713"
+  },
+  {
+    "t": 300.42,
+    "line_id": "N027",
+    "word": "Now",
+    "what": "Recap Check"
+  },
+  {
+    "t": 310.56,
+    "line_id": "N028",
+    "word": "The",
+    "what": "Currency?"
+  },
+  {
+    "t": 320.96,
+    "line_id": "N029",
+    "word": "For",
+    "what": "Most Countries"
+  },
+  {
+    "t": 327.84,
+    "line_id": "N030",
+    "word": "Two",
+    "what": "Exception 1"
+  },
+  {
+    "t": 331.54,
+    "line_id": "N030a",
+    "word": "And",
+    "what": "Exception 2"
+  },
+  {
+    "t": 338.94,
+    "line_id": "N031",
+    "word": "Her",
+    "what": "Bank Credit?"
+  },
+  {
+    "t": 346.16,
+    "line_id": "N032",
+    "word": "Only",
+    "what": "Genuine First"
+  },
+  {
+    "t": 357.22,
+    "line_id": "N033",
+    "word": "What",
+    "what": "Advance Pay"
+  },
+  {
+    "t": 365.08,
+    "line_id": "N034",
+    "word": "Older",
+    "what": "No Cap"
+  },
+  {
+    "t": 374.2,
+    "line_id": "N035",
+    "word": "Can",
+    "what": "Third Party"
+  },
+  {
+    "t": 382.78,
+    "line_id": "N036",
+    "word": "And",
+    "what": "Docs Rule"
+  },
+  {
+    "t": 393.14,
+    "line_id": "N036a",
+    "word": "That",
+    "what": "Dec 2025 Trap"
+  },
+  {
+    "t": 402.94,
+    "line_id": "N037",
+    "word": "Every",
+    "what": "No Delay Fee"
+  },
+  {
+    "t": 413.82,
+    "line_id": "N038",
+    "word": "Follow",
+    "what": "Check 1"
+  },
+  {
+    "t": 421.58,
+    "line_id": "N039",
+    "word": "Rupees.",
+    "what": "Check 2"
+  },
+  {
+    "t": 433.5,
+    "line_id": "N040",
+    "word": "At",
+    "what": "At Once \u2713"
+  },
+  {
+    "t": 441.02,
+    "line_id": "N041",
+    "word": "Now",
+    "what": "Recap Check"
+  },
+  {
+    "t": 449.44,
+    "line_id": "N042",
+    "word": "Her",
+    "what": "Realisation"
+  },
+  {
+    "t": 458.86,
+    "line_id": "N043",
+    "word": "For",
+    "what": "The 9-Month Rule"
+  },
+  {
+    "t": 465.28,
+    "line_id": "N044",
+    "word": "She",
+    "what": "Date Drill 1"
+  },
+  {
+    "t": 474.1,
+    "line_id": "N045",
+    "word": "The",
+    "what": "20 Oct 2027 \u2713"
+  },
+  {
+    "t": 477.98,
+    "line_id": "N046",
+    "word": "Now",
+    "what": "Date Drill 2"
+  },
+  {
+    "t": 488.16,
+    "line_id": "N047",
+    "word": "Twelve",
+    "what": "Rupee Bonus \u2713"
+  },
+  {
+    "t": 494.22,
+    "line_id": "N048",
+    "word": "A",
+    "what": "Warehouse Case"
+  },
+  {
+    "t": 504.98,
+    "line_id": "N049",
+    "word": "From",
+    "what": "From Sale \u2713"
+  },
+  {
+    "t": 519.9,
+    "line_id": "N049a",
+    "word": "Watch",
+    "what": "Warehouse Trap"
+  },
+  {
+    "t": 536.7,
+    "line_id": "N050",
+    "word": "And",
+    "what": "Project & SEZ"
+  },
+  {
+    "t": 545.0,
+    "line_id": "N051",
+    "word": "Hamburg",
+    "what": "Extension?"
+  },
+  {
+    "t": 553.5,
+    "line_id": "N052",
+    "word": "Her",
+    "what": "Extends"
+  },
+  {
+    "t": 562.12,
+    "line_id": "N053",
+    "word": "Now",
+    "what": "9 or 15?"
+  },
+  {
+    "t": 565.96,
+    "line_id": "N054",
+    "word": "For",
+    "what": "The 2025\u201326 Flip"
+  },
+  {
+    "t": 574.44,
+    "line_id": "N056",
+    "word": "If",
+    "what": "Cross Out 15"
+  },
+  {
+    "t": 581.68,
+    "line_id": "N057",
+    "word": "So",
+    "what": "Right Year"
+  },
+  {
+    "t": 586.62,
+    "line_id": "N057a",
+    "word": "Because",
+    "what": "Cut-Off Rule"
+  },
+  {
+    "t": 604.48,
+    "line_id": "N058",
+    "word": "Run",
+    "what": "Clock Drill 1"
+  },
+  {
+    "t": 615.14,
+    "line_id": "N059",
+    "word": "The",
+    "what": "Clock Drill 2"
+  },
+  {
+    "t": 629.8,
+    "line_id": "N060",
+    "word": "From",
+    "what": "From August \u2713"
+  },
+  {
+    "t": 639.182,
+    "line_id": "N061",
+    "word": "And",
+    "what": "Recap Check"
+  },
+  {
+    "t": 647.462,
+    "line_id": "N062",
+    "word": "Her",
+    "what": "EDPMS"
+  },
+  {
+    "t": 657.502,
+    "line_id": "N063",
+    "word": "It's",
+    "what": "Since 2014"
+  },
+  {
+    "t": 665.942,
+    "line_id": "N064",
+    "word": "Who",
+    "what": "EDI Flow"
+  },
+  {
+    "t": 671.382,
+    "line_id": "N064a",
+    "word": "At",
+    "what": "5 Working Days"
+  },
+  {
+    "t": 682.642,
+    "line_id": "N065",
+    "word": "Her",
+    "what": "Bank Loop"
+  },
+  {
+    "t": 688.942,
+    "line_id": "N066",
+    "word": "Before",
+    "what": "Replaced XOS"
+  },
+  {
+    "t": 697.802,
+    "line_id": "N067",
+    "word": "Small",
+    "what": "Small Exports"
+  },
+  {
+    "t": 709.702,
+    "line_id": "N068",
+    "word": "Now",
+    "what": "Short Payment"
+  },
+  {
+    "t": 724.302,
+    "line_id": "N069",
+    "word": "She",
+    "what": "Value Reduction"
+  },
+  {
+    "t": 733.382,
+    "line_id": "N069a",
+    "word": "Her",
+    "what": "Above \u20b910L"
+  },
+  {
+    "t": 741.502,
+    "line_id": "N070",
+    "word": "Older",
+    "what": "Old Rule"
+  },
+  {
+    "t": 749.422,
+    "line_id": "N070b",
+    "word": "Under",
+    "what": "New Rule"
+  },
+  {
+    "t": 763.682,
+    "line_id": "N070a",
+    "word": "Notice",
+    "what": "\u20b910 Lakh \u00d7 3"
+  },
+  {
+    "t": 786.482,
+    "line_id": "N071",
+    "word": "Another",
+    "what": "Set-Off?"
+  },
+  {
+    "t": 796.662,
+    "line_id": "N072",
+    "word": "Yes.",
+    "what": "Set-Off Allowed"
+  },
+  {
+    "t": 806.042,
+    "line_id": "N072a",
+    "word": "And",
+    "what": "Goods vs Services"
+  },
+  {
+    "t": 819.902,
+    "line_id": "N072b",
+    "word": "Watch",
+    "what": "Set-Off Traps"
+  },
+  {
+    "t": 830.282,
+    "line_id": "N074",
+    "word": "And",
+    "what": "1 Year Overdue"
+  },
+  {
+    "t": 842.362,
+    "line_id": "N075",
+    "word": "Keep",
+    "what": "Self-Acting Rule"
+  },
+  {
+    "t": 852.622,
+    "line_id": "N076",
+    "word": "Exporters",
+    "what": "Old Caution List"
+  },
+  {
+    "t": 860.562,
+    "line_id": "N077",
+    "word": "The",
+    "what": "Check 1"
+  },
+  {
+    "t": 871.102,
+    "line_id": "N078",
+    "word": "Five",
+    "what": "Check 2"
+  },
+  {
+    "t": 883.962,
+    "line_id": "N079",
+    "word": "Yes,",
+    "what": "Allowed \u2713"
+  },
+  {
+    "t": 895.282,
+    "line_id": "N050a",
+    "word": "Notice",
+    "what": "Not Realisation"
+  },
+  {
+    "t": 912.542,
+    "line_id": "N050b",
+    "word": "In",
+    "what": "Exam Trap"
+  },
+  {
+    "t": 935.122,
+    "line_id": "N079a",
+    "word": "Now",
+    "what": "South Bank Desk"
+  },
+  {
+    "t": 951.102,
+    "line_id": "N079b",
+    "word": "File",
+    "what": "File 1 \u00b7 Milan"
+  },
+  {
+    "t": 969.502,
+    "line_id": "N079c",
+    "word": "First,",
+    "what": "File 1 \u00b7 Calc"
+  },
+  {
+    "t": 988.542,
+    "line_id": "N079d",
+    "word": "Four",
+    "what": "File 1 \u2713"
+  },
+  {
+    "t": 1006.322,
+    "line_id": "N079e",
+    "word": "File",
+    "what": "File 2 \u00b7 Paris"
+  },
+  {
+    "t": 1041.682,
+    "line_id": "N079f",
+    "word": "Invoiced",
+    "what": "File 2 \u00b7 Calc"
+  },
+  {
+    "t": 1057.042,
+    "line_id": "N079g",
+    "word": "So",
+    "what": "File 2 \u00b7 Verdict"
+  },
+  {
+    "t": 1065.542,
+    "line_id": "N079h",
+    "word": "File",
+    "what": "File 3 \u00b7 Berlin"
+  },
+  {
+    "t": 1082.842,
+    "line_id": "N079i",
+    "word": "No.",
+    "what": "File 3 \u00b7 Blocked"
+  },
+  {
+    "t": 1095.982,
+    "line_id": "N083a",
+    "word": "Now",
+    "what": "Exam Round"
+  },
+  {
+    "t": 1101.922,
+    "line_id": "N083b",
+    "word": "One,",
+    "what": "Q1 / 7"
+  },
+  {
+    "t": 1113.282,
+    "line_id": "N083c",
+    "word": "Both",
+    "what": "Q1 Answer \u2713"
+  },
+  {
+    "t": 1122.202,
+    "line_id": "N083d",
+    "word": "Two,",
+    "what": "Q2 / 7"
+  },
+  {
+    "t": 1152.782,
+    "line_id": "N083e",
+    "word": "Statements",
+    "what": "Q2 Answer \u2713"
+  },
+  {
+    "t": 1165.722,
+    "line_id": "N083f",
+    "word": "Three,",
+    "what": "Q3 / 7"
+  },
+  {
+    "t": 1196.342,
+    "line_id": "N083g",
+    "word": "C",
+    "what": "Q3 Answer \u2713"
+  },
+  {
+    "t": 1209.062,
+    "line_id": "N083h",
+    "word": "Four,",
+    "what": "Q4 / 7"
+  },
+  {
+    "t": 1244.662,
+    "line_id": "N083i",
+    "word": "C",
+    "what": "Q4 Answer \u2713"
+  },
+  {
+    "t": 1254.442,
+    "line_id": "N083j",
+    "word": "Five,",
+    "what": "Q5 / 7"
+  },
+  {
+    "t": 1278.842,
+    "line_id": "N083k",
+    "word": "Neither.",
+    "what": "Q5 Answer \u2713"
+  },
+  {
+    "t": 1290.042,
+    "line_id": "N083l",
+    "word": "Six,",
+    "what": "Q6 / 7"
+  },
+  {
+    "t": 1306.182,
+    "line_id": "N083m",
+    "word": "Five",
+    "what": "Q6 Answer \u2713"
+  },
+  {
+    "t": 1315.342,
+    "line_id": "N083n",
+    "word": "Seven,",
+    "what": "Q7 / 7"
+  },
+  {
+    "t": 1334.342,
+    "line_id": "N083o",
+    "word": "From",
+    "what": "Q7 Answer \u2713"
+  },
+  {
+    "t": 1342.242,
+    "line_id": "N083p",
+    "word": "Now",
+    "what": "Board Review"
+  },
+  {
+    "t": 1351.742,
+    "line_id": "N084",
+    "word": "DGFT",
+    "what": "Node 2"
+  },
+  {
+    "t": 1364.002,
+    "line_id": "N085",
+    "word": "EDF,",
+    "what": "Node 3"
+  },
+  {
+    "t": 1377.182,
+    "line_id": "N086",
+    "word": "Through",
+    "what": "Node 4"
+  },
+  {
+    "t": 1387.562,
+    "line_id": "N087",
+    "word": "Nine",
+    "what": "Node 5"
+  },
+  {
+    "t": 1398.902,
+    "line_id": "N088",
+    "word": "Open",
+    "what": "Whole Board \u2713"
+  },
+  {
+    "t": 1411.502,
+    "line_id": "N089",
+    "word": "Homework:",
+    "what": "Homework"
+  },
+  {
+    "t": 1415.482,
+    "line_id": "N090",
+    "word": "Next",
+    "what": "Next Class"
+  },
+  {
+    "t": 1423.082,
+    "line_id": "N091",
+    "word": "That's",
+    "what": "OfficerOS End Card"
+  }
+]
