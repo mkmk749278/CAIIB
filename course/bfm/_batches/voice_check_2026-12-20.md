@@ -29,3 +29,18 @@ medium.en: two real swaps, both part 1: 5:00 "UCP 600" → "UCB 600", 5:43 "shut
 (gain 1.08), length unchanged, re-heard right. First enhance kept in `BFM/A10/voice_enhanced/_unspliced/part_1.wav`.
 Stage audio: A10 already ends with "See you at the next OfficerOS class." in the take (narration from A10 on carries
 the channel line), so no clip is appended. 110 lines, 36 holds, 21.19 min → `BFM/A10/stage/master.wav`, `words.json`.
+
+## A11 and A11b (2026-12-20, night)
+
+Takes `BFM/<ID>/voice/b1…` → `voice/part_N.mp3` (A11 2 parts, 20.9 min; A11b 3 parts, 21.5 min). Raw vs script: complete
+(flagged spans are numbers in words and spelled F-O-B / C-I-F). Enhanced vs raw (`kaggle_words.py --ends` on both, clip
+pairs large-v3, then medium.en on CPU): real swaps
+- A11 part 2 0:24 "customs-linked port" → "Tustin's linked port";
+- A11b part 1 8:30 "two traps" → "two tracks"; part 2 4:46, 9:49 "packing credit" → "backing credit"; part 2 7:37 and
+  7:40 "TT selling" → "DD selling" (a fact slip, the reason this check exists).
+All re-enhanced with `--denoise_only` straight away (it fixed every one; `--tau 0.1` had failed twice before on such
+P/B and T/D swaps), spliced (A11 p2 17.2–33.2 s; A11b p1 498.3–514.7, p2 277.1–297.0, 446.8–469.6, 531.9–550.6,
+581.3–599.8 s), lengths unchanged, re-heard right. First enhances kept in `voice_enhanced/_unspliced/`.
+Stage audio (the takes end with the OfficerOS line, nothing appended): A11 129 lines, 42 holds, 23.91 min; A11b 122
+lines, 39 holds, 25.11 min → `BFM/<ID>/stage/master.wav`, `words.json`.
+**Lesson:** the enhancer's swaps cluster on stop consonants (P/B, T/D, C/T); go straight to `--denoise_only` for them.
