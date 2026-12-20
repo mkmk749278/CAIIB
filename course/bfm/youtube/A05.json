@@ -1,0 +1,54 @@
+{
+ "title": "CAIIB BFM Module A, Class 6: Forward Rates, Premium and Discount, Option Periods and Usance Bills",
+ "intro": "An importer in Coimbatore owes a US supplier fifty thousand dollars in two months. Wait and hope, or fix the rate with the bank today? This class shows how the bank quotes him the exact forward rate.\n\nIn this class:\n• Value dates: spot is the second working day, forwards count from spot, and what a holiday does\n• Swap points: when to add a premium and when to cut a discount\n• Why the dollar is dearer later: the interest-rate gap, worked on the calculator\n• Option-period forwards: which date's rate the bank picks, and why\n• Usance export bills: transit period, rounding the months, and the bill buying rate\n• A full branch case, then past-exam style questions, some with no options",
+ "chapters": [
+  [
+   "Warm-up",
+   "Wait and hope, or fix the rate?"
+  ],
+  [
+   "Chapter 1",
+   "Value dates and holidays"
+  ],
+  [
+   "Chapter 2",
+   "Swap points: premium and discount"
+  ],
+  [
+   "Chapter 3",
+   "Option-period forwards"
+  ],
+  [
+   "Chapter 4",
+   "Usance bills and exam drill"
+  ],
+  [
+   "Close",
+   "The importer’s rate, and the board"
+  ]
+ ],
+ "outro": "Keep your calculator beside you: every forward rate here is keyed step by step.\n\nRules taught as at 31 December 2026, the cut-off for the May/June 2027 exam. This channel is independent and not affiliated with IIBF.\n\nNext class: forward contracts in practice. An exporter's buyer pays two months early: what happens to the bank's forward contract?\n\n#CAIIB #BFM #ForwardRates",
+ "tags": [
+  "CAIIB",
+  "CAIIB BFM",
+  "Bank Financial Management",
+  "CAIIB Module A",
+  "forward rates",
+  "forward premium",
+  "CAIIB 2027",
+  "CAIIB in English"
+ ],
+ "playlist": "A",
+ "pinned": "Quick one: a deal is struck on a Thursday. Saturday is not a forex working day. Which day is spot? Answer below.",
+ "thumb": {
+  "kick": "CAIIB BFM · MODULE A · CLASS 6",
+  "big": "FORWARD\nRATES",
+  "hand": "premium or discount?",
+  "art": "+ / −",
+  "artsub": "swap points",
+  "pills": [
+   "FREE COURSE",
+   "MODULE A"
+  ]
+ }
+}
