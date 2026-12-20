@@ -30,7 +30,17 @@ def load_pcm(path: str, start: float = None, dur: float = None):
     return np.frombuffer(raw, dtype=np.float32)
 
 
-def run_cut_checks(cut_path: str, audio_path: str, expected_fps: float = 30.0):
+def outside_holds(st: float, du: float, holds) -> float:
+    """Seconds of [st, st+du) that fall outside the lesson's question holds."""
+    left = du
+    for h in holds or []:
+        a, b = max(st, h['start']), min(st + du, h['start'] + h['dur'])
+        if b > a:
+            left -= b - a
+    return left
+
+
+def run_cut_checks(cut_path: str, audio_path: str, expected_fps: float = 30.0, holds=None):
     failures = []
     pc = probe(cut_path)
     pm = probe(audio_path)
@@ -73,6 +83,8 @@ def run_cut_checks(cut_path: str, audio_path: str, expected_fps: float = 30.0):
     for idx, fs in enumerate(freeze_starts):
         ft = float(fs)
         fd = float(freeze_durs[idx]) if idx < len(freeze_durs) else 6.0
+        if outside_holds(ft, fd, holds) < 6.0:
+            continue  # a question pause: the board stays still on purpose, the countdown ring moves
         failures.append({
             'check': 'still_board',
             'time': round(ft, 2),
@@ -105,6 +117,8 @@ def run_cut_checks(cut_path: str, audio_path: str, expected_fps: float = 30.0):
         for st, du in stretches:
             if st >= dc - 20.0:
                 continue  # YouTube end-screen zone (last 20 s): the end card is meant to hold still
+            if outside_holds(st, du, holds) < 6.0:
+                continue  # question pause (2026-12-20): options must stay identical and still; band 2's ring is the motion
             failures.append({
                 'check': 'no_board_beat',
                 'time': round(st, 2),
