@@ -8,7 +8,7 @@
   publish.py status                the schedule
 
 Owner, 2026-12-20: "upload when the lesson is done … schedule them to go public with safe limits". Safe limits here:
-one video per slot, two slots a day (SLOTS, IST), the first slot at least LEAD hours after the upload, and at most
+one video per slot, up to six slots a day (SLOTS, IST; owner: "max 6 per day; if Gemini produces less then less"), the slot at least LEAD hours after the upload, and at most
 MAX_UPLOADS_PER_DAY API uploads per quota day (10,000 units, an upload costs 1,600; the day resets 1:30 PM IST).
 Texts: course/bfm/youtube/<ID>.json. Needs YT_OAUTH_TOKEN (and the Drive token for the master).
 """
@@ -21,11 +21,11 @@ import yt  # noqa: E402
 SCHED = os.path.join(ROOT, 'tools/youtube/schedule.json')
 IST = dt.timezone(dt.timedelta(hours=5, minutes=30))
 PT_RESET = dt.time(13, 30)  # quota day starts 1:30 PM IST (midnight Pacific, standard time)
-SLOTS = ['08:00', '19:30']
-LEAD = 3
+SLOTS = ['07:00', '10:00', '13:00', '16:00', '19:00', '21:30']  # owner 2026-12-20: max 6 a day
+LEAD = 1
 # videos.update replaces the whole status: without these it switched embedding and public stats off (2026-12-20)
 OPEN = {'embeddable': True, 'publicStatsViewable': True, 'license': 'youtube'}
-MAX_UPLOADS_PER_DAY = 4
+MAX_UPLOADS_PER_DAY = 5  # 5 x (1,600 upload + 50 thumbnail + 50 playlist) = 8,500 of 10,000; a 6th would pass the quota
 PLAYLISTS = {'A': 'CAIIB BFM · Module A · International Banking', 'B': 'CAIIB BFM · Module B · Risk Management',
              'C': 'CAIIB BFM · Module C · Treasury Management', 'D': 'CAIIB BFM · Module D · Balance Sheet Management',
              'S': 'CAIIB BFM · Start here'}
@@ -231,6 +231,13 @@ def adopt(ID, vid):
     print(f'{ID} https://youtu.be/{vid} public at {slot:%d %b %I:%M %p} IST')
 
 
+_ME = None
+def me_id():
+    global _ME
+    _ME = _ME or yt.me()['id']
+    return _ME
+
+
 def comments():
     s = load()
     for ID, v in s['videos'].items():
@@ -238,6 +245,15 @@ def comments():
             continue
         st = yt.call(yt.API + 'videos', {'part': 'status', 'id': v['videoId']})[1]['items'][0]['status']
         if st['privacyStatus'] != 'public':
+            continue
+        mine = me_id()
+        have = yt.call(yt.API + 'commentThreads', {'part': 'snippet', 'videoId': v['videoId'], 'maxResults': 100,
+                                                   'textFormat': 'plainText'})[1].get('items', [])
+        done = [t for t in have if t['snippet']['topLevelComment']['snippet'].get('authorChannelId', {}).get('value') == mine
+                and t['snippet']['topLevelComment']['snippet']['textOriginal'].strip() == v['pinned'].strip()]
+        if done:  # posted by an earlier run (the GitHub job does not commit schedule.json)
+            v['comment'] = done[0]['id']
+            save(s)
             continue
         r = yt.call(yt.API + 'commentThreads', {'part': 'snippet'}, body={'snippet': {
             'videoId': v['videoId'], 'topLevelComment': {'snippet': {'textOriginal': v['pinned']}}}})[1]
