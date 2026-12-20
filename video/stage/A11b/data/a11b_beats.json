@@ -1,0 +1,794 @@
+[
+  {
+    "t": 0.5,
+    "line_id": "N001",
+    "word": "Our",
+    "what": "Branch Story"
+  },
+  {
+    "t": 10.3,
+    "line_id": "N002",
+    "word": "Before",
+    "what": "Quick Check"
+  },
+  {
+    "t": 22.58,
+    "line_id": "N003",
+    "word": "The",
+    "what": "9 Months"
+  },
+  {
+    "t": 30.44,
+    "line_id": "N004",
+    "word": "Why",
+    "what": "Exam Weight"
+  },
+  {
+    "t": 42.64,
+    "line_id": "N005",
+    "word": "Put",
+    "what": "The Gap"
+  },
+  {
+    "t": 49.8,
+    "line_id": "N006",
+    "word": "She",
+    "what": "Your Call"
+  },
+  {
+    "t": 60.04,
+    "line_id": "N007",
+    "word": "Keep",
+    "what": "Hold Thought"
+  },
+  {
+    "t": 63.48,
+    "line_id": "N008",
+    "word": "A",
+    "what": "Two Names"
+  },
+  {
+    "t": 69.66,
+    "line_id": "N009",
+    "word": "It",
+    "what": "What It Funds"
+  },
+  {
+    "t": 76.44,
+    "line_id": "N010",
+    "word": "RBI",
+    "what": "RBI Scheme"
+  },
+  {
+    "t": 83.86,
+    "line_id": "N011",
+    "word": "Before",
+    "what": "First Gate"
+  },
+  {
+    "t": 92.72,
+    "line_id": "N012",
+    "word": "An",
+    "what": "Order Proof"
+  },
+  {
+    "t": 99.24,
+    "line_id": "N012a",
+    "word": "Banks",
+    "what": "Bank Checks"
+  },
+  {
+    "t": 111.3,
+    "line_id": "N013",
+    "word": "For",
+    "what": "Order Waiver"
+  },
+  {
+    "t": 118.58,
+    "line_id": "N014",
+    "word": "Some",
+    "what": "Before Orders"
+  },
+  {
+    "t": 125.9,
+    "line_id": "N015",
+    "word": "A",
+    "what": "Running Account"
+  },
+  {
+    "t": 154.44,
+    "line_id": "N016",
+    "word": "The",
+    "what": "Disbursal"
+  },
+  {
+    "t": 160.58,
+    "line_id": "N016a",
+    "word": "If",
+    "what": "Sub-Supplier"
+  },
+  {
+    "t": 168.22,
+    "line_id": "N016b",
+    "word": "And",
+    "what": "Interchangeable"
+  },
+  {
+    "t": 173.46,
+    "line_id": "N017",
+    "word": "Now,",
+    "what": "RBI Principle"
+  },
+  {
+    "t": 183.12,
+    "line_id": "N018",
+    "word": "In",
+    "what": "Core Formula"
+  },
+  {
+    "t": 198.54,
+    "line_id": "N018a",
+    "word": "The",
+    "what": "Margin Share"
+  },
+  {
+    "t": 207.02,
+    "line_id": "N019",
+    "word": "F-O-B,",
+    "what": "FOB Defined"
+  },
+  {
+    "t": 214.02,
+    "line_id": "N020",
+    "word": "Her",
+    "what": "Find FOB"
+  },
+  {
+    "t": 225.909,
+    "line_id": "N021",
+    "word": "A",
+    "what": "FOB Value"
+  },
+  {
+    "t": 234.2,
+    "line_id": "N022",
+    "word": "Take",
+    "what": "Work Limit"
+  },
+  {
+    "t": 256.64,
+    "line_id": "N023",
+    "word": "Let's",
+    "what": "Compare Two"
+  },
+  {
+    "t": 269.12,
+    "line_id": "N024",
+    "word": "Less",
+    "what": "Less Margin"
+  },
+  {
+    "t": 281.34,
+    "line_id": "N025",
+    "word": "So",
+    "what": "Settled!"
+  },
+  {
+    "t": 288.7,
+    "line_id": "N025a",
+    "word": "She",
+    "what": "Staged Drawals"
+  },
+  {
+    "t": 297.24,
+    "line_id": "N025b",
+    "word": "Now",
+    "what": "Final Tranche"
+  },
+  {
+    "t": 309.5,
+    "line_id": "N025c",
+    "word": "Thirty-five",
+    "what": "No Double Margin"
+  },
+  {
+    "t": 322.28,
+    "line_id": "N025d",
+    "word": "Watch",
+    "what": "Exam Framing"
+  },
+  {
+    "t": 333.6,
+    "line_id": "N025e",
+    "word": "And",
+    "what": "No Rounding"
+  },
+  {
+    "t": 340.34,
+    "line_id": "N026",
+    "word": "Now",
+    "what": "Quick Drill 1"
+  },
+  {
+    "t": 349.12,
+    "line_id": "N027",
+    "word": "Before.",
+    "what": "Drill 1"
+  },
+  {
+    "t": 349.8,
+    "line_id": "N027",
+    "word": "Two,",
+    "what": "Quick Drill 2"
+  },
+  {
+    "t": 366.66,
+    "line_id": "N028",
+    "word": "Seventy-two",
+    "what": "FOB Lower!"
+  },
+  {
+    "t": 378.74,
+    "line_id": "N029",
+    "word": "Next,",
+    "what": "Bridge Check"
+  },
+  {
+    "t": 386.92,
+    "line_id": "N030",
+    "word": "C-I-F.",
+    "what": "Never CIF"
+  },
+  {
+    "t": 388.38,
+    "line_id": "N030",
+    "word": "Now",
+    "what": "Tenure Check"
+  },
+  {
+    "t": 396.02,
+    "line_id": "N031",
+    "word": "The",
+    "what": "Case by Case"
+  },
+  {
+    "t": 404.94,
+    "line_id": "N032",
+    "word": "If",
+    "what": "Outer Line"
+  },
+  {
+    "t": 415.44,
+    "line_id": "N032a",
+    "word": "Released",
+    "what": "Date Example"
+  },
+  {
+    "t": 425.06,
+    "line_id": "N033",
+    "word": "And",
+    "what": "No Export"
+  },
+  {
+    "t": 432.58,
+    "line_id": "N034",
+    "word": "You",
+    "what": "Relief Window"
+  },
+  {
+    "t": 442.72,
+    "line_id": "N034a",
+    "word": "For",
+    "what": "New Rule"
+  },
+  {
+    "t": 446.0,
+    "line_id": "N034b",
+    "word": "Under",
+    "what": "Current RBI"
+  },
+  {
+    "t": 458.46,
+    "line_id": "N034c",
+    "word": "Some",
+    "what": "Legacy Trap"
+  },
+  {
+    "t": 470.4,
+    "line_id": "N034d",
+    "word": "Today's",
+    "what": "Two Ceilings"
+  },
+  {
+    "t": 482.1,
+    "line_id": "N035",
+    "word": "How",
+    "what": "Repayment"
+  },
+  {
+    "t": 486.36,
+    "line_id": "N036",
+    "word": "When",
+    "what": "Liquidation"
+  },
+  {
+    "t": 495.3,
+    "line_id": "N037",
+    "word": "By",
+    "what": "Other Routes"
+  },
+  {
+    "t": 506.34,
+    "line_id": "N038",
+    "word": "Hamburg",
+    "what": "Cancelled"
+  },
+  {
+    "t": 516.48,
+    "line_id": "N039",
+    "word": "Yes,",
+    "what": "Substitution"
+  },
+  {
+    "t": 530.16,
+    "line_id": "N039a",
+    "word": "Liquidation",
+    "what": "Statement Qs"
+  },
+  {
+    "t": 535.36,
+    "line_id": "N039b",
+    "word": "First,",
+    "what": "Route 1"
+  },
+  {
+    "t": 544.28,
+    "line_id": "N039c",
+    "word": "Second,",
+    "what": "Route 2"
+  },
+  {
+    "t": 568.52,
+    "line_id": "N039d",
+    "word": "Two",
+    "what": "Two Traps"
+  },
+  {
+    "t": 584.14,
+    "line_id": "N040",
+    "word": "The",
+    "what": "Drill 1"
+  },
+  {
+    "t": 595.08,
+    "line_id": "N041",
+    "word": "Three",
+    "what": "Drill 1"
+  },
+  {
+    "t": 596.209,
+    "line_id": "N041",
+    "word": "Two,",
+    "what": "Drill 2"
+  },
+  {
+    "t": 604.86,
+    "line_id": "N042",
+    "word": "Domestic",
+    "what": "Bad Day"
+  },
+  {
+    "t": 612.369,
+    "line_id": "N043",
+    "word": "After",
+    "what": "Handoff"
+  },
+  {
+    "t": 622.789,
+    "line_id": "N044",
+    "word": "The",
+    "what": "Liquidator"
+  },
+  {
+    "t": 624.369,
+    "line_id": "N044",
+    "word": "Now,",
+    "what": "Post-Ship"
+  },
+  {
+    "t": 634.829,
+    "line_id": "N045",
+    "word": "One,",
+    "what": "Three Forms"
+  },
+  {
+    "t": 646.889,
+    "line_id": "N046",
+    "word": "Duty",
+    "what": "Drawback"
+  },
+  {
+    "t": 655.909,
+    "line_id": "N047",
+    "word": "Let's",
+    "what": "Work Proceeds"
+  },
+  {
+    "t": 679.889,
+    "line_id": "N048",
+    "word": "One",
+    "what": "Bill Proceeds"
+  },
+  {
+    "t": 691.349,
+    "line_id": "N049",
+    "word": "So",
+    "what": "Net Credit"
+  },
+  {
+    "t": 698.229,
+    "line_id": "N049a",
+    "word": "Suppose",
+    "what": "Half Ship"
+  },
+  {
+    "t": 705.529,
+    "line_id": "N049b",
+    "word": "That",
+    "what": "Partial Repay"
+  },
+  {
+    "t": 714.769,
+    "line_id": "N050",
+    "word": "How",
+    "what": "Sight Bills"
+  },
+  {
+    "t": 726.529,
+    "line_id": "N051",
+    "word": "For",
+    "what": "Usance Bills"
+  },
+  {
+    "t": 732.609,
+    "line_id": "N052",
+    "word": "Hold",
+    "what": "Keep Apart!"
+  },
+  {
+    "t": 743.449,
+    "line_id": "N053",
+    "word": "Two",
+    "what": "Undrawn"
+  },
+  {
+    "t": 753.969,
+    "line_id": "N054",
+    "word": "Second,",
+    "what": "Consignment"
+  },
+  {
+    "t": 761.149,
+    "line_id": "N055",
+    "word": "Hamburg",
+    "what": "Overdue Bill"
+  },
+  {
+    "t": 774.569,
+    "line_id": "N056",
+    "word": "Post-shipment,",
+    "what": "Post-Ship Q1"
+  },
+  {
+    "t": 784.929,
+    "line_id": "N057",
+    "word": "Bills",
+    "what": "3 Forms"
+  },
+  {
+    "t": 790.709,
+    "line_id": "N057",
+    "word": "Two,",
+    "what": "Post-Ship Q2"
+  },
+  {
+    "t": 800.169,
+    "line_id": "N058",
+    "word": "From",
+    "what": "Start Date"
+  },
+  {
+    "t": 810.089,
+    "line_id": "N058a",
+    "word": "Now",
+    "what": "5-Mark Case"
+  },
+  {
+    "t": 843.569,
+    "line_id": "N058b",
+    "word": "Step",
+    "what": "Case Step 1"
+  },
+  {
+    "t": 863.189,
+    "line_id": "N058c",
+    "word": "Strip",
+    "what": "Step 1"
+  },
+  {
+    "t": 895.989,
+    "line_id": "N058d",
+    "word": "Step",
+    "what": "Case Step 2"
+  },
+  {
+    "t": 919.149,
+    "line_id": "N058e",
+    "word": "Forty-two",
+    "what": "Step 2"
+  },
+  {
+    "t": 932.809,
+    "line_id": "N058f",
+    "word": "Step",
+    "what": "Case Step 3"
+  },
+  {
+    "t": 979.049,
+    "line_id": "N058g",
+    "word": "She",
+    "what": "Step 3"
+  },
+  {
+    "t": 1012.189,
+    "line_id": "N058h",
+    "word": "Step",
+    "what": "Case Step 4"
+  },
+  {
+    "t": 1030.289,
+    "line_id": "N058i",
+    "word": "It",
+    "what": "Step 4"
+  },
+  {
+    "t": 1042.949,
+    "line_id": "N058j",
+    "word": "That",
+    "what": "Backbone"
+  },
+  {
+    "t": 1052.329,
+    "line_id": "N059",
+    "word": "Last,",
+    "what": "Bridge"
+  },
+  {
+    "t": 1061.229,
+    "line_id": "N060",
+    "word": "The",
+    "what": "PCFC"
+  },
+  {
+    "t": 1070.909,
+    "line_id": "N061",
+    "word": "Why?",
+    "what": "Why PCFC?"
+  },
+  {
+    "t": 1080.629,
+    "line_id": "N062",
+    "word": "It",
+    "what": "PCFC Rules"
+  },
+  {
+    "t": 1092.809,
+    "line_id": "N062a",
+    "word": "Why",
+    "what": "Why Selling?"
+  },
+  {
+    "t": 1099.709,
+    "line_id": "N063",
+    "word": "After",
+    "what": "PCFC Repay"
+  },
+  {
+    "t": 1107.649,
+    "line_id": "N063a",
+    "word": "That",
+    "what": "EBR Scheme"
+  },
+  {
+    "t": 1117.909,
+    "line_id": "N063b",
+    "word": "That",
+    "what": "EBR Rules"
+  },
+  {
+    "t": 1131.609,
+    "line_id": "N064",
+    "word": "Dollars",
+    "what": "Clean Loop"
+  },
+  {
+    "t": 1134.849,
+    "line_id": "N065",
+    "word": "Two",
+    "what": "PCFC Q1"
+  },
+  {
+    "t": 1141.949,
+    "line_id": "N066",
+    "word": "Yes.",
+    "what": "PCFC Rule"
+  },
+  {
+    "t": 1142.289,
+    "line_id": "N066",
+    "word": "Two,",
+    "what": "PCFC Q2"
+  },
+  {
+    "t": 1151.489,
+    "line_id": "N067",
+    "word": "TT",
+    "what": "PCFC Rate"
+  },
+  {
+    "t": 1160.189,
+    "line_id": "N071a",
+    "word": "Before",
+    "what": "Exam Drill"
+  },
+  {
+    "t": 1165.869,
+    "line_id": "N071b",
+    "word": "Question",
+    "what": "Exam Q1"
+  },
+  {
+    "t": 1200.149,
+    "line_id": "N071c",
+    "word": "Statements",
+    "what": "Q1 Answer"
+  },
+  {
+    "t": 1208.909,
+    "line_id": "N071d",
+    "word": "Question",
+    "what": "Exam Q2"
+  },
+  {
+    "t": 1242.769,
+    "line_id": "N071e",
+    "word": "C",
+    "what": "Q2 Answer"
+  },
+  {
+    "t": 1253.069,
+    "line_id": "N071f",
+    "word": "Question",
+    "what": "Exam Q3"
+  },
+  {
+    "t": 1286.429,
+    "line_id": "N071g",
+    "word": "Forty-nine",
+    "what": "Q3 Solved"
+  },
+  {
+    "t": 1304.169,
+    "line_id": "N071h",
+    "word": "Question",
+    "what": "Exam Q4"
+  },
+  {
+    "t": 1330.085,
+    "line_id": "N071i",
+    "word": "Twelve",
+    "what": "Q4 Solved"
+  },
+  {
+    "t": 1341.765,
+    "line_id": "N071j",
+    "word": "Question",
+    "what": "Exam Q5"
+  },
+  {
+    "t": 1357.685,
+    "line_id": "N071k",
+    "word": "Three-sixty",
+    "what": "Q5 Solved"
+  },
+  {
+    "t": 1372.645,
+    "line_id": "N071l",
+    "word": "Question",
+    "what": "Exam Q6"
+  },
+  {
+    "t": 1403.685,
+    "line_id": "N071m",
+    "word": "TT",
+    "what": "Q6 Solved"
+  },
+  {
+    "t": 1417.025,
+    "line_id": "N071n",
+    "word": "Now",
+    "what": "Board Recall"
+  },
+  {
+    "t": 1425.425,
+    "line_id": "N072",
+    "word": "Before",
+    "what": "Node 1"
+  },
+  {
+    "t": 1430.525,
+    "line_id": "N072",
+    "word": "Second",
+    "what": "Node 2"
+  },
+  {
+    "t": 1436.545,
+    "line_id": "N073",
+    "word": "Lower",
+    "what": "Node 2"
+  },
+  {
+    "t": 1442.225,
+    "line_id": "N073",
+    "word": "Third",
+    "what": "Node 3"
+  },
+  {
+    "t": 1448.785,
+    "line_id": "N074",
+    "word": "Three-sixty",
+    "what": "Node 3"
+  },
+  {
+    "t": 1454.105,
+    "line_id": "N074",
+    "word": "Fourth",
+    "what": "Node 4"
+  },
+  {
+    "t": 1460.345,
+    "line_id": "N075",
+    "word": "Bills",
+    "what": "Node 4"
+  },
+  {
+    "t": 1466.245,
+    "line_id": "N075",
+    "word": "Fifth",
+    "what": "Node 5"
+  },
+  {
+    "t": 1473.005,
+    "line_id": "N076",
+    "word": "Dollars,",
+    "what": "Full Board"
+  },
+  {
+    "t": 1483.085,
+    "line_id": "N077",
+    "word": "Homework.",
+    "what": "Homework"
+  },
+  {
+    "t": 1487.825,
+    "line_id": "N078",
+    "word": "Next",
+    "what": "Next Class"
+  },
+  {
+    "t": 1496.185,
+    "line_id": "N079",
+    "word": "That's",
+    "what": "OfficerOS End Card"
+  }
+]
