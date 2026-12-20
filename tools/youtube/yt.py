@@ -31,7 +31,9 @@ def call(url, params=None, body=None, method=None, headers=None, raw=None):
     r = urllib.request.Request(url, data=data, headers=h, method=method)
     try:
         with urllib.request.urlopen(r) as f:
-            return f, (json.load(f) if f.headers.get('Content-Type', '').startswith('application/json') else None)
+            txt = f.read()
+            ok = txt and f.headers.get('Content-Type', '').startswith('application/json')
+            return f, (json.loads(txt) if ok else None)  # a delete answers 204 with no body
     except urllib.error.HTTPError as e:
         sys.exit(f'{e.code}: {e.read().decode()[:600]}')
 
