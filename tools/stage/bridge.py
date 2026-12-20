@@ -219,6 +219,12 @@ def handle_ready(name, stage_id, rnd, work: Path):
         text = path.read_text(errors='replace')[:6000]
     owner = os.environ['GITHUB_REPOSITORY'].split('/')[0]
     prs = gh('GET', f'pulls?head={owner}:{branch}&state=open')
+    done = drive('rclone', 'lsf', f'gd:{REPORTS}/{stage_id}', '--include', 'DONE.md', check=False).strip()
+    closed = [] if prs else gh('GET', f'pulls?head={owner}:{branch}&state=closed')
+    if not prs and (done or closed):  # already gated / mastered (a second copy of the same READY): no second wake
+        drive('move', f'{OUTBOX}/{name}', f'{OUTBOX}/done/{name}', check=False)
+        print(f'READY for {stage_id} r{rnd} already handled (DONE or round PR closed): filed, no wake')
+        return
     if not prs:  # Actions may not open PRs here: keep the verdict in Drive; Claude is woken by notify_claude
         drive('move', f'{OUTBOX}/{name}', f'{OUTBOX}/done/{name}')
         note(stage_id, f'{stage_id}_r{rnd}_READY_noted.md',
