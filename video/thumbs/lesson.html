@@ -1,0 +1,27 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+/* Lesson thumbnail, filled by tools/youtube/publish.py from course/bfm/youtube/<ID>.json ("thumb"). 1280 x 720. */
+@font-face{font-family:D;src:url(fonts/DMSans.ttf);font-weight:100 900}
+@font-face{font-family:H;src:url(fonts/Caveat.ttf);font-weight:400 700}
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1280px;height:720px;overflow:hidden;font-family:D;color:#F5F0E6;
+background:radial-gradient(ellipse at 30% 40%,#22303C 0%,#151C22 60%,#101418 100%)}
+.grid{position:absolute;inset:0;background-image:linear-gradient(#ffffff08 1px,transparent 1px),linear-gradient(90deg,#ffffff08 1px,transparent 1px);background-size:40px 40px}
+.l{position:absolute;left:70px;top:64px;width:700px}
+.kick{font-weight:800;font-size:40px;letter-spacing:3px;color:#E8B05C}
+.big{font-weight:900;font-size:{{BIGSIZE}}px;line-height:.98;margin-top:16px;letter-spacing:-2px}
+.hand{font-family:H;font-weight:700;font-size:66px;color:#62C79B;margin-top:16px}
+.tag{position:absolute;left:70px;bottom:58px;display:flex;gap:16px}
+.pill{border:3px solid #E8B05C;border-radius:16px;padding:10px 22px;font-weight:800;font-size:36px;color:#E8B05C}
+.pill.s{border-color:#62C79B;color:#62C79B}
+.card{position:absolute;right:70px;top:110px;width:400px;height:400px;background:#1C252E;border:3px solid #2F3E4D;border-radius:28px;
+display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:20px}
+.card b{font-size:{{ARTSIZE}}px;font-weight:900;line-height:1.05;color:#E8B05C}
+.card span{font-size:40px;font-weight:700;color:#C9D1D9;margin-top:18px;line-height:1.15}
+.logo{position:absolute;right:70px;bottom:52px;display:flex;align-items:center;gap:14px;font-weight:800;font-size:40px}
+.logo img{height:64px}
+</style></head><body><div class="grid"></div>
+<div class="l"><div class="kick">{{KICK}}</div><div class="big">{{BIG}}</div><div class="hand">{{HAND}}</div></div>
+<div class="card"><b>{{ART}}</b><span>{{ARTSUB}}</span></div>
+<div class="tag">{{PILLS}}</div>
+<div class="logo"><img src="officeros_mark.png">OfficerOS</div>
+</body></html>
