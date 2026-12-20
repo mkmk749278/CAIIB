@@ -772,6 +772,73 @@ never FAIL.
   from `main`, so CI fixes must be merged before Gemini's next comment. Raw ElevenLabs takes are fine for visuals tests;
   the aligner had to learn number-only lines (a spoken answer fell before its pause).
 
+## 7b. YouTube rules for the OfficerOS channel (researched 2026-12-20, before the first uploads)
+
+Owner, 2026-12-20: "we are going to upload many videos, but we should be safe; titles, thumbnails, all details".
+Read from YouTube's own help pages (monetization policies 1311392, AI disclosure 14328491, feature access 9890437,
+spam 2801973, thumbnails 9229980, strikes 2802032, YPP 13429240, memberships 7636690) and the Data API quota and
+upload pages. Re-check these pages before each big upload wave: YouTube changes them without notice.
+
+**1. The real risk is "inauthentic content" (mass-produced / repetitive), not the AI voice.** The policy (renamed from
+"repetitious" on 15 Jul 2025; YouTube restated it in Jul 2026 in three groups: generic or repetitive, unsatisfying or
+off-putting, AI personas on sensitive topics) refuses monetization to "content that looks like it's made with a
+template, or that may feel repetitive to viewers after watching several videos in a row", "image slideshows ...
+or scrolling text with minimal or no narrative ... or educational value" and "AI-generated content made with generic
+or unoriginal templates". It allows "the same intro and outro ... but the bulk of your content is different" and a
+series where "each video has a distinct storyline, focus, or concept" with "educational ... value". Reviewers judge
+the **whole channel** (main theme, most viewed, newest, biggest watch time, titles / thumbnails / descriptions), and a
+finding can switch off monetization on every video. What keeps us safe, all already our method: every lesson has its
+own scripts, cases, numericals and story; the sameness pass and `sameness.py` / `template_lines.py` keep lines from
+repeating; the board teaches (not scrolling text); no reading of other people's material. Keep doing all of it, and
+keep greetings, goodbyes, end cards and descriptions varied.
+
+**2. AI persona rule.** Not monetizable: content that "presents itself as a human expert providing advice" on
+finance, health, law or politics. Our narrator never claims to be a person (hard line already), has no name or
+back-story, and teaches exam rules, not personal financial advice. Never add a face, a name, "Sir" or "your banker
+friend".
+
+**3. AI disclosure ("altered or synthetic content").** Required only for realistic content: a real person made to say
+something, altered real footage, a realistic scene that never happened, AI music as the main focus. Not required for
+animation or for scripts / thumbnails made with AI tools; a text-to-speech voice that imitates no real person is not on
+the list. So the owner's choice (2026-12-08: do not tick the box) fits the policy. YouTube may still add a label
+itself (e.g. from C2PA data); that does not limit reach or earnings. Never use a voice that sounds like a real person.
+
+**4. Titles, descriptions, tags, thumbnails (spam / deceptive practices).** The title and thumbnail must show what the
+video delivers. Never: "100 % pass", "guaranteed", "leaked / actual exam questions", "IIBF official", the IIBF logo,
+or any other creator's name (Ashok, Adda247, ...) in titles, tags or descriptions. "Asked in past exams" only where a
+recall really matches (our narration rule already). Tags matter little to discovery; a few relevant ones only, and no
+tag lists pasted into descriptions ("excessive tags" is named spam). Studio limits: title 100 characters, description
+5,000, tags 500 in all. Thumbnail 1280 × 720 (16:9, min 640 wide), JPG / PNG, under 2 MB; a thumbnail that breaks the
+guidelines can earn a strike, so plain, honest designs.
+
+**5. Upload limits.** YouTube publishes **no daily number**: a per-channel limit over 24 hours, the same for Studio,
+app and API, higher for channels with advanced features and lower after a strike. On hitting it, wait 24 hours. Our
+API project has its own quota: **10,000 units a day, an upload costs 1,600** (about 6 a day; thumbnails.set 50; reset
+at midnight Pacific = 1:30 PM IST). More needs the API audit form, which is also what lifts the **"private only"
+lock on uploads from an unverified API project created after Jul 2020** (Google's upload page; wording inconsistent,
+so test with one private upload first). A video locked private reportedly cannot be made public: re-upload it.
+
+**6. Feature access.** Videos over 15 minutes and custom thumbnails need **intermediate** (phone verification).
+Clickable links, chapters, pinned comments, higher daily limits and applying for monetization need **advanced**
+(channel history, or ID / video verification by the primary owner). Do both before the upload wave.
+
+**7. Strikes.** First violation: a warning (a policy training can expire it after 90 days). Then strike 1 = one-week
+upload freeze, strike 2 within 90 days = two weeks, strike 3 within 90 days = channel terminated. Strikes expire after
+90 days and can be appealed. Never make a second channel to get around a penalty (named in the policy).
+
+**8. Money and members.** India has the expanded YPP. Fan funding, including **memberships**: 500 subscribers,
+3 public uploads in the last 90 days, and 3,000 public long-form watch hours in 365 days or 3 million Shorts views in
+90 days. Ads: 1,000 subscribers and 4,000 hours (or 10 m Shorts views in 90 days). Reaching it is not automatic: a
+human review looks at the channel against point 1. Channels set "made for kids" cannot have memberships: always
+"not made for kids" (`yt.py` sends selfDeclaredMadeForKids false). Members-only videos must be original with no
+claimed music. A third-party page claims higher thresholds from 1 Feb 2027: unconfirmed, re-check in January.
+
+**9. Comments.** Replies count under the spam policy too: no identical copy-paste replies and no links to unrelated
+sites. Every reply goes out only after the owner's OK (outward-facing), in our own words, per comment.
+
+**10. Licences.** Music, fonts, images and the voice must be licensed for commercial use (hard line); DM Sans and Caveat
+are OFL; ElevenLabs takes only from the paid plan; nothing copied from coaching material or the IIBF book.
+
 ## 8. Drive: where media lives (2026-11-19)
 - **Why**: git is for text that changes and gets reviewed. Audio, renders and PDFs are big, binary and replaced
   whole; in git they bloat every clone forever. Cloud containers are wiped, so media must live somewhere durable that
