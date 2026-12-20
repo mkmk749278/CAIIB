@@ -1,0 +1,54 @@
+{
+ "title": "CAIIB BFM Module A, Class 5: Cross Rates and the Chain Rule, Solved on a Basic Calculator",
+ "intro": "An exporter in Tiruppur brings in euros, but your screen shows only euro-dollar and dollar-rupee. What rupee rate does she get? This drill class builds any cross rate cleanly, in under a minute.\n\nIn this class:\n• Reading a quote: base and quote currency, direct and indirect quotes, flip and swap\n• Cross rates: when to multiply and when to divide, decided by where the dollar sits\n• The check that catches most slips: the bid must stay below the ask\n• The chain rule for longer chains, and per-hundred yen quotes\n• Branch cases with margins, then eight past-exam style questions, some with no options",
+ "chapters": [
+  [
+   "Warm-up",
+   "Euros, but no euro-rupee quote"
+  ],
+  [
+   "Chapter 1",
+   "Reading a quote"
+  ],
+  [
+   "Chapter 2",
+   "Cross rates: multiply or divide"
+  ],
+  [
+   "Chapter 3",
+   "The chain rule"
+  ],
+  [
+   "Chapter 4",
+   "Branch cases and exam drill"
+  ],
+  [
+   "Close",
+   "Read the board back"
+  ]
+ ],
+ "outro": "Every sum shows the key presses: press along on your own 12-digit calculator.\n\nRules taught as at 31 December 2026, the cut-off for the May/June 2027 exam. This channel is independent and not affiliated with IIBF.\n\nNext class: forward rates. Why is the dollar dearer three months from now?\n\n#CAIIB #BFM #CrossRates",
+ "tags": [
+  "CAIIB",
+  "CAIIB BFM",
+  "Bank Financial Management",
+  "CAIIB Module A",
+  "cross rates",
+  "chain rule",
+  "CAIIB 2027",
+  "CAIIB in English"
+ ],
+ "playlist": "A",
+ "pinned": "Try one: USD/INR 85.60–85.62 and USD/JPY 149.50–149.60. What is the 100 JPY/INR bid? Write your answer below.",
+ "thumb": {
+  "kick": "CAIIB BFM · MODULE A · CLASS 5",
+  "big": "CROSS\nRATES",
+  "hand": "multiply or divide?",
+  "art": "€ → ₹",
+  "artsub": "through the dollar",
+  "pills": [
+   "FREE COURSE",
+   "MODULE A"
+  ]
+ }
+}
