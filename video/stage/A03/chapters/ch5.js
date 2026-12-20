@@ -109,8 +109,8 @@
       A.setNote(rev ? 'Outward Cheaper' : 'Q5 · Outward', 1, rev ? '#62C79B' : '#E8B05C');
       A.setDock([]);
       stage.innerHTML = `<div class="scene-wrap" style="transform:scale(${sc});gap:28px;position:relative;z-index:1;">
-        <div class="card-box ${rev ? 'hi-sage' : 'hi-amber'}" style="width:480px;text-align:center;">
-          <div class="label ${rev ? 'c-sage' : 'c-amber'}">Bank A</div>
+        <div class="card-box ${rev ? 'hi-sage' : ''}" style="width:480px;text-align:center;">
+          <div class="label ${rev ? 'c-sage' : 'c-slate'}">Bank A</div>
           <div class="hero c-ivory">85.40 / 85.48</div>
           ${rev ? '<div class="keyline c-sage">Winner · 85.48</div>' : ''}
         </div>

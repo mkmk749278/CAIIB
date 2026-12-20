@@ -221,7 +221,7 @@ window.renderAt = function(t) {
     fn(ct, stage);
     if (ct < 1569.59) {
       stage.insertAdjacentHTML('afterbegin', window.A03.ambientBackdrop(ct));
-      if (Math.floor(ct / 4.0) % 2 === 1) {
+      if (!hold && Math.floor(ct / 4.0) % 2 === 1) {  // never light an option during a pause (gate 2026-12-20)
         const cards = stage.querySelectorAll('.card-box');
         if (cards.length > 0) {
           const idx = Math.floor(ct / 8.0) % cards.length;
