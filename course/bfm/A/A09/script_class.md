@@ -442,3 +442,6 @@ N101 · Next class, a full LC case in exam style, where the buyer asks the bank 
 
 N102 · Good work counting every day on the calendar today. Keep those four hooks sharp, and we'll put them to work in the full case next time.
 > 1 S: the calendar settles; lights dim
+
+N102a · Bring your calendar; the full case is next on OfficerOS.
+> 1 S: the OfficerOS emblem and name settle in, end card

@@ -79,6 +79,9 @@ A phone held sideways shows the frame about 69 mm tall: small type is unreadable
 3. **Screen = voice**: a number, name or rule appears only when the voice says it; nothing the voice does not say.
 4. **Questions:** the answer is never on screen before its pause ends. During a hold, band 2 shows the thinking ring
    with a countdown; band 3 shows the question, not the answer.
+   **When the question has options (A–D, Bank A vs Bank B, statements), every option looks the same until the reveal:**
+   same border, same colour, no glow, no 'beat' that lights one card. A generic card-cycling beat must skip holds
+   (A03 r3, 2026-12-20: the beat lit option A during a pause, and Bank A, the answer, was styled gold before its reveal).
 5. **Traps:** write the wrong belief, then strike it in coral on the exact word that corrects it.
 6. Each concept ends on a clean 2–4-word anchor held 2–3 s.
 7. Numericals: direction first (should the number go up or down?), then one line per spoken step, earlier lines dimmed;
@@ -115,7 +118,20 @@ video/stage/<ID>/
 
 ## Render & Loop After Merge
 - **Lesson bundle location:** `video/stage/<ID>/` with `stage.json` (`id`, `audio` Drive path to the ENHANCED take, `duration`, `entry`, optional `script`), `data/<id>_beats.json` with `"band": 2|3|4` (default 3) on each row, and `data-card` on cards meant to hold a body. **Never commit audio, video, or copies of `checks/` inside a lesson bundle.**
+- **Finished lessons: never touch them again (owner, 2026-12-19).** At the start of every run, before any handoff,
+  read `CAIIB/_gemini/stage_reports/<ID>/`. If `DONE.md` is there, the lesson is finished (its 1080p master is
+  rendered): do not watch it, do not upload another READY, do not queue notify_claude, and treat every older
+  `[GEMINI-HANDOFF] … STAGE <ID>` email as answered. Also: work only on a lesson's newest round, and never write a
+  second READY for a round that already has one (`<ID>_r<N>_READY.md` in `stage_outbox/` or `stage_outbox/done/`,
+  or `<ID>_r<N>_READY_noted.md` in the reports folder). The handoff file `CAIIB/_gemini/handoff/STAGE_<ID>/to_gemini.md`
+  is the authority on what a lesson needs now; if it says DONE, stop.
 - **Round loop (Drive bridge, works in your scheduled runs; no GitHub connection needed):**
+  0. **Preflight first (owner, 2026-12-19: aim for one render per lesson).** Download
+     `CAIIB/_gemini/stage_kit/stage_kit.zip` fresh and follow its `README_PREFLIGHT.md`: run the project's own
+     caption, DOM and sync checks on your bundle with `--skip-cut` in your sandbox, fix until PASS, and put
+     `preflight.json` in the bundle. A render is for what only a render can show (audio, fps, still board), never
+     for faults the preflight finds. Keep every sentence moving something on the board, so `no_board_beat` and
+     `still_board` pass first time.
   1. Zip the whole folder `video/stage/<ID>/` (no `node_modules`, fonts, audio or video) as `<ID>_r<N>.zip`
      (N = next round; a used round number is refused) and upload it to Drive `CAIIB/_gemini/stage_outbox/`.
   2. Within a minute or two (a watcher started after every render checks the outbox each minute for 2½ hours; upload within that window, or the round waits for Claude) the bridge (`.github/workflows/stage-bridge.yml`, `tools/stage/bridge.py`) commits it to branch
@@ -134,7 +150,7 @@ video/stage/<ID>/
 - In a live chat you may still push the branch yourself with your GitHub connection; the render starts the same way.
   Never change `tools/`, `.github/` or the checks through a lesson round: the bridge refuses any file outside
   `video/stage/<ID>/`. Wrong check? Say so in your reply; Claude fixes the check.
-- **Master 1080p 60 fps (owner-gated):** the owner comments `/master <ID>` on the PR (`master_1080p60.mp4`, scale 1.5, never 4K).
+- **Master 1080p 60 fps:** Claude starts it after its final gate (`master_1080p60.mp4`, scale 1.5, never 4K). The master marks the lesson DONE and starts the next lesson in `video/stage/ORDER.txt`: its brief arrives in `CAIIB/_gemini/handoff/STAGE_<next>/to_gemini.md` with a `[GEMINI-HANDOFF]` email. Start it at once.
 
 ## Machine checks (project-owned in `tools/stage/checks/run_checks.py`)
 All checks are owned centrally by the project (never duplicated inside lesson bundles) and run automatically in CI and locally via:
@@ -152,6 +168,9 @@ All checks are owned centrally by the project (never duplicated inside lesson bu
 | Audio & timing | Correlation > 0.9 vs enhanced master across 3 windows (15%, 50%, 85%), full-file silence floor < −70 dBFS, duration ± 0.1 s, exact requested fps | All pass |
 
 ## Watch it as the viewer (after the checks pass)
+**How to get the cut (owner, 2026-12-19):** open the report's "Cut (Drive)" link (a public share link) and download it
+through that link: it works at any size. Do not fetch it through the Drive connector, which stops at 10 MB.
+
 Watch the whole 720p cut in motion, at normal speed, with sound, as a bank officer at 9 PM on a phone. Write a short
 log with timestamps: where you looked away, where you could not read something, where the screen and the voice
 disagreed, where you were bored, where you felt you understood. Fix every point, re-render only the chapters you

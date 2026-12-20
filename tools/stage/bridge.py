@@ -193,6 +193,18 @@ def handle_zip(name, stage_id, rnd, work: Path):
     print(f'ACCEPTED {name} -> {branch} PR {pr_num or "-"}')
 
 
+TRACK_PR = os.environ.get('STAGE_TRACK_PR', '244')  # the PR Claude's session is subscribed to: READY wakes it there
+
+
+def wake_claude(stage_id, rnd, where):
+    """Round PRs are new each round, so Claude's session never watches them; post on the fixed tracking PR too."""
+    try:
+        gh('POST', f'issues/{TRACK_PR}/comments', {'body':
+            f'[GEMINI-READY] stage {stage_id} r{rnd}: Gemini says READY ({where}). Claude: run the final quality gate.'})
+    except Exception as e:  # never lose the READY over the wake-up
+        print(f'tracking-PR wake failed: {e}')
+
+
 def handle_ready(name, stage_id, rnd, work: Path):
     branch = f'gemini/stage-{stage_id}-r{rnd}'
     drive('pull', OUTBOX, str(work), env_extra={'GDRIVE_INCLUDE': name})
@@ -207,11 +219,18 @@ def handle_ready(name, stage_id, rnd, work: Path):
         text = path.read_text(errors='replace')[:6000]
     owner = os.environ['GITHUB_REPOSITORY'].split('/')[0]
     prs = gh('GET', f'pulls?head={owner}:{branch}&state=open')
+    done = drive('rclone', 'lsf', f'gd:{REPORTS}/{stage_id}', '--include', 'DONE.md', check=False).strip()
+    closed = [] if prs else gh('GET', f'pulls?head={owner}:{branch}&state=closed')
+    if not prs and (done or closed):  # already gated / mastered (a second copy of the same READY): no second wake
+        drive('move', f'{OUTBOX}/{name}', f'{OUTBOX}/done/{name}', check=False)
+        print(f'READY for {stage_id} r{rnd} already handled (DONE or round PR closed): filed, no wake')
+        return
     if not prs:  # Actions may not open PRs here: keep the verdict in Drive; Claude is woken by notify_claude
         drive('move', f'{OUTBOX}/{name}', f'{OUTBOX}/done/{name}')
         note(stage_id, f'{stage_id}_r{rnd}_READY_noted.md',
              f'# {name} received\n\nNo open PR for `{branch}`, so nothing was posted on GitHub. '
              f'Queue notify_claude for the final quality gate.\n')
+        wake_claude(stage_id, rnd, 'no round PR; verdict in Drive')
         print(f'READY noted (no PR for {branch})')
         return
     gh('POST', f"issues/{prs[0]['number']}/comments", {'body':
@@ -219,6 +238,7 @@ def handle_ready(name, stage_id, rnd, work: Path):
         f'{text}\n\n---\nClaude does the final quality gate next. After that, the owner comments '
         f'`/master {stage_id}` on this PR for the 1080p60 master.'})
     drive('move', f'{OUTBOX}/{name}', f'{OUTBOX}/done/{name}')
+    wake_claude(stage_id, rnd, f"PR #{prs[0]['number']}")
     print(f'READY posted on PR {prs[0]["number"]}')
 
 
@@ -276,7 +296,20 @@ def watch(idle_min, cap_min, every=60):
     watcher, but only if it handled something in the last idle_min: so the chain lasts
     only while Gemini is working, and ends on its own."""
     start = last = time.time()
+    me = os.path.abspath(__file__)
+    def blob():
+        r = subprocess.run(['git', 'rev-parse', 'origin/main:tools/stage/bridge.py'], capture_output=True, text=True)
+        return r.stdout.strip()
+    code = blob()
     while True:
+        # a watcher lives for hours: pick up a new bridge.py from main instead of running stale code
+        subprocess.run(['git', 'fetch', '-q', 'origin', 'main'], capture_output=True)
+        now_code = blob()
+        if now_code and code and now_code != code:
+            subprocess.run(['git', 'checkout', 'origin/main', '--', 'tools/stage/bridge.py'], check=True)
+            left = max(1.0, cap_min - (time.time() - start) / 60)
+            print('bridge.py changed on main: reloading', flush=True)
+            os.execv(sys.executable, [sys.executable, me, '--watch', str(idle_min), str(left)])
         handled, errors = run_once()
         if handled:
             last = time.time()

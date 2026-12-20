@@ -389,3 +389,6 @@ N077 · Next class we step back to the forex counter for full rate calculations 
 
 N078 · Good work staying with every pipe today. Close the notebook, take a breather, and we'll pick up the thread next time.
 > 1 S: the two ledgers across the sea, lights dimming
+
+N078a · Until then, this has been OfficerOS.
+> 1 S: the OfficerOS emblem and name settle in, end card

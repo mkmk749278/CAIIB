@@ -259,7 +259,7 @@ jobs:
           AUDIO_DIR=$(dirname "$AUDIO_PATH")
           AUDIO_FILE=$(basename "$AUDIO_PATH")
           GDRIVE_INCLUDE="$AUDIO_FILE" tools/drive/drive.sh pull "$AUDIO_DIR" audio_in
-          mv "audio_in/$AUDIO_FILE" audio_in/master.wav
+          [ "$AUDIO_FILE" = master.wav ] || mv "audio_in/$AUDIO_FILE" audio_in/master.wav
       - name: Join segments and mux enhanced audio once
         id: mux
         run: |
@@ -330,7 +330,7 @@ jobs:
           rep = json.load(open('final_out/report.json'))
           status = "PASS" if rep['passed'] else "FAIL"
           print(f"## Stage Render Report — `{rep['bundle']}` ({os.environ['MODE']}, {os.environ['OUT_NAME']}) — **{status}**\n")
-          print(f"- **Cut (Drive):** {os.environ['CUT_LINK']}")
+          print(f"- **Cut (Drive, public share link: download it through this link, any size):** {os.environ['CUT_LINK']}")
           print(f"- **12-Frame Look Sheet:** {os.environ['SHEET_LINK']}\n")
           print("| Check Group | Status | Failures |")
           print("| --- | --- | --- |")
@@ -351,6 +351,29 @@ jobs:
           cp final_out/report.json "final_out/${STAGE}_${STEM}_report.json"
           tools/drive/drive.sh push "_gemini/stage_reports/${STAGE}" "final_out/${STAGE}_${STEM}_report.md" \
             "final_out/${STAGE}_${STEM}_report.json" final_out/LATEST.md > /dev/null
+      - name: Mark the lesson DONE for Gemini (master rendered)
+        if: needs.plan.outputs.mode == 'master'
+        env:
+          CUT_LINK: ${{ steps.upload.outputs.cut_link }}
+        run: |
+          STAGE="${{ needs.plan.outputs.stage_name }}"
+          NOW=$(TZ=Asia/Kolkata date '+%d %b %Y, %I:%M %p IST')
+          printf '# %s: DONE\n\nThe 1080p 60 fps master is rendered (%s): %s\n\nGemini: this lesson is finished. Do not watch it, do not upload another READY, do not queue notify_claude, and treat every older [GEMINI-HANDOFF] email for %s as answered.\n' \
+            "$STAGE" "$NOW" "$CUT_LINK" "$STAGE" > final_out/DONE.md
+          cp final_out/DONE.md final_out/to_gemini.md
+          tools/drive/drive.sh push "_gemini/stage_reports/${STAGE}" final_out/DONE.md > /dev/null
+          tools/drive/drive.sh push "_gemini/handoff/STAGE_${STAGE}" final_out/to_gemini.md > /dev/null
+      - name: Start the next lesson with Gemini (after a master)
+        if: needs.plan.outputs.mode == 'master'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GMAIL_ADDRESS: ${{ secrets.GMAIL_ADDRESS }}
+          GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+          HANDOFF_TO: ${{ secrets.HANDOFF_TO }}
+        run: |
+          git config --global --add safe.directory "$GITHUB_WORKSPACE"
+          git fetch -q origin main && git checkout FETCH_HEAD -- tools/stage/start_next.py tools/stage/notify_gemini.py video/stage/ORDER.txt
+          python3 tools/stage/start_next.py --done "${{ needs.plan.outputs.stage_name }}"
       - name: Post PR report comment
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}

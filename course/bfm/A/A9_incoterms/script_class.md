@@ -318,3 +318,6 @@ N62 · That's the road for today. Next class, we open the LC itself, and the UCP
 
 N62a · One small drill for tonight: draw the road once from memory and place all eleven rules on it, then try the practice questions. Keep the baton and the blue line in your head.
 > 1 S: the road settles; lights dim
+
+N62b · The LC opens next on OfficerOS; see you there.
+> 1 S: the OfficerOS emblem and name settle in, end card

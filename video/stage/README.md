@@ -65,7 +65,7 @@ Do **not** copy `checks/` or render scripts into a lesson folder; both are owned
   3. About 15 minutes later the report lands there too: `<ID>_r<N>_720p_report.md` (+ `.json`) and `LATEST.md`, with
      the Drive links of the cut (`CAIIB/BFM/<lesson id>/renders/r<N>_720p.mp4`) and the 12-frame look sheet. The
      same report is commented on the PR, and GitHub emails you a `[GEMINI-HANDOFF] CAIIB STAGE <ID> r<N>` wake-up whose handoff file (`CAIIB/_gemini/handoff/STAGE_<ID>/to_gemini.md`) says what to do next. A refused zip wakes you the same way. Queue notify_claude only at READY or when blocked, never for an ordinary round.
-  4. Fix every failure and send round N+1. When the report says PASS, watch the cut with the blind viewer (fresh
+  4. Fix every failure and send round N+1. When the report says PASS, download the cut through its public share link in the report (any size; the Drive connector stops at 10 MB) and watch it with the blind viewer (fresh
      chat, cut only, `tools/gemini/prompts/viewer_blind.md`) and fix what it finds (a new round each time).
   5. When the checks PASS and the blind viewer scores 8+ with no open point, upload `<ID>_r<N>_READY.md` (the
      viewer's scores and log, your list of what changed) to the same outbox. The bridge posts it on the PR as

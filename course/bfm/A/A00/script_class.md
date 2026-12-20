@@ -636,3 +636,6 @@ N169 · And next class, we walk up to the counter itself. One question there tri
 
 N170 · That closes our first class of Module A. Rest up tonight, and come back fresh for the counter rates.
 > 1 N: "that's our class" · 2 S: the page closes softly; map A in the corner with its first branch lit
+
+N170a · Welcome aboard OfficerOS; Module A has only just begun.
+> 1 S: the OfficerOS emblem and name settle in, end card
