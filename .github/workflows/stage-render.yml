@@ -412,7 +412,8 @@ jobs:
           python3 tools/stage/notify_gemini.py --stage "$STAGE" --round "$ROUND" --report final_out/report.json \
             --report-md "final_out/${STAGE}_${STEM}_report.md" ${PR_NUM:+--pr "$PR_NUM"}
       - name: Start the bridge watcher (picks up Gemini's next zip; GitHub's cron never fires here)
-        if: needs.plan.outputs.mode == 'review'
+        # after a master too: start_next.py has just started Gemini on the next lesson (A14 r1 sat 2 h, 2026-12-22)
+        if: always() && (needs.plan.outputs.mode == 'review' || needs.plan.outputs.mode == 'master')
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
