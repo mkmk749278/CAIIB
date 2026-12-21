@@ -1,0 +1,1563 @@
+[
+  {
+    "t": 3.2,
+    "line_id": "N001",
+    "word": "sits",
+    "what": "Ch 1 · Export Bills · Tiruppur → Hamburg (step 1)",
+    "band": 3
+  },
+  {
+    "t": 6.8,
+    "line_id": "N001",
+    "word": "her",
+    "what": "Ch 1 · Export Bills · Tiruppur → Hamburg (step 2)",
+    "band": 3
+  },
+  {
+    "t": 11.54,
+    "line_id": "N002",
+    "word": "First,",
+    "what": "Ch 1 · Export Bills · Tiruppur → Hamburg (step 3)",
+    "band": 3
+  },
+  {
+    "t": 14.2,
+    "line_id": "N002",
+    "word": "What",
+    "what": "Ch 1 · Export Bills · Tiruppur → Hamburg (step 4)",
+    "band": 3
+  },
+  {
+    "t": 19.8,
+    "line_id": "N003",
+    "word": "The",
+    "what": "Ch 1 · Export Bills · Export Bill (step 0)",
+    "band": 3
+  },
+  {
+    "t": 23.8,
+    "line_id": "N003",
+    "word": "we",
+    "what": "Ch 1 · Export Bills · Export Bill (step 1)",
+    "band": 3
+  },
+  {
+    "t": 29.94,
+    "line_id": "N004",
+    "word": "Why",
+    "what": "Ch 1 · Export Bills · Export Bill (step 2)",
+    "band": 3
+  },
+  {
+    "t": 33.8,
+    "line_id": "N004",
+    "word": "questions.",
+    "what": "Ch 1 · Export Bills · Export Bill (step 3)",
+    "band": 3
+  },
+  {
+    "t": 36.94,
+    "line_id": "N005",
+    "word": "Put",
+    "what": "Ch 1 · Export Bills · Case Board (step 0)",
+    "band": 3
+  },
+  {
+    "t": 40.2,
+    "line_id": "N005",
+    "word": "payable",
+    "what": "Ch 1 · Export Bills · Case Board (step 1)",
+    "band": 3
+  },
+  {
+    "t": 44.24,
+    "line_id": "N006",
+    "word": "Her",
+    "what": "Ch 1 · Export Bills · Case Board (step 2)",
+    "band": 3
+  },
+  {
+    "t": 49.9,
+    "line_id": "N007",
+    "word": "Hamburg",
+    "what": "Ch 1 · Export Bills · Case Board (step 3)",
+    "band": 3
+  },
+  {
+    "t": 53.5,
+    "line_id": "N007",
+    "word": "wait,",
+    "what": "Ch 1 · Export Bills · Case Board (step 4)",
+    "band": 3
+  },
+  {
+    "t": 60.5,
+    "line_id": "N008",
+    "word": "Keep",
+    "what": "Ch 1 · Export Bills · Case Board (step 5)",
+    "band": 3
+  },
+  {
+    "t": 65.72,
+    "line_id": "N009",
+    "word": "Banks",
+    "what": "Ch 1 · Discounting · Three Terms (step 0)",
+    "band": 3
+  },
+  {
+    "t": 69,
+    "line_id": "N009",
+    "word": "purchased.",
+    "what": "Ch 1 · Discounting · Three Terms (step 1)",
+    "band": 3
+  },
+  {
+    "t": 72.5,
+    "line_id": "N009",
+    "word": "an",
+    "what": "Ch 1 · Discounting · Three Terms (step 2)",
+    "band": 3
+  },
+  {
+    "t": 76.5,
+    "line_id": "N009",
+    "word": "is",
+    "what": "Ch 1 · Discounting · Three Terms (step 3)",
+    "band": 3
+  },
+  {
+    "t": 81.2,
+    "line_id": "N009a",
+    "word": "In",
+    "what": "Ch 1 · Discounting · Three Terms (step 4)",
+    "band": 3
+  },
+  {
+    "t": 87,
+    "line_id": "N009a",
+    "word": "Bills",
+    "what": "Ch 1 · Discounting · Three Terms (step 5)",
+    "band": 3
+  },
+  {
+    "t": 93.1,
+    "line_id": "N009b",
+    "word": "Both",
+    "what": "Ch 1 · Discounting · Three Terms (step 6)",
+    "band": 3
+  },
+  {
+    "t": 97.5,
+    "line_id": "N009b",
+    "word": "on",
+    "what": "Ch 1 · Discounting · Three Terms (step 7)",
+    "band": 3
+  },
+  {
+    "t": 102,
+    "line_id": "N009b",
+    "word": "twenty",
+    "what": "Ch 1 · Discounting · Three Terms (step 8)",
+    "band": 3
+  },
+  {
+    "t": 107.28,
+    "line_id": "N010",
+    "word": "All",
+    "what": "Ch 1 · Discounting · Recourse (step 0)",
+    "band": 3
+  },
+  {
+    "t": 113,
+    "line_id": "N010a",
+    "word": "the",
+    "what": "Ch 1 · Discounting · Recourse (step 1)",
+    "band": 3
+  },
+  {
+    "t": 119.2,
+    "line_id": "N011",
+    "word": "bill",
+    "what": "Ch 1 · Discounting · Recourse (step 2)",
+    "band": 3
+  },
+  {
+    "t": 127.8,
+    "line_id": "N012",
+    "word": "Discounted.",
+    "what": "Ch 1 · Discounting · Recourse (step 3)",
+    "band": 3
+  },
+  {
+    "t": 131.6,
+    "line_id": "N013",
+    "word": "Which",
+    "what": "Ch 1 · Discounting · Recourse (step 4)",
+    "band": 3
+  },
+  {
+    "t": 140.5,
+    "line_id": "N014",
+    "word": "The",
+    "what": "Ch 1 · Discounting · Recourse (step 5)",
+    "band": 3
+  },
+  {
+    "t": 143.2,
+    "line_id": "N014",
+    "word": "contract,",
+    "what": "Ch 1 · Discounting · Recourse (step 6)",
+    "band": 3
+  },
+  {
+    "t": 145.58,
+    "line_id": "N015",
+    "word": "Let's",
+    "what": "Ch 1 · Bill Buying Rate · Rate Math (step 0)",
+    "band": 3
+  },
+  {
+    "t": 153.2,
+    "line_id": "N015",
+    "word": "eighty-five",
+    "what": "Ch 1 · Bill Buying Rate · Rate Math (step 1)",
+    "band": 3
+  },
+  {
+    "t": 157,
+    "line_id": "N015a",
+    "word": "Premium",
+    "what": "Ch 1 · Bill Buying Rate · Rate Math (step 2)",
+    "band": 3
+  },
+  {
+    "t": 161.2,
+    "line_id": "N015a",
+    "word": "seven",
+    "what": "Ch 1 · Bill Buying Rate · Rate Math (step 3)",
+    "band": 3
+  },
+  {
+    "t": 178.7,
+    "line_id": "N015b",
+    "word": "Eighty-five",
+    "what": "Ch 1 · Bill Buying Rate · Rate Math (step 4)",
+    "band": 3
+  },
+  {
+    "t": 186.1,
+    "line_id": "N016",
+    "word": "Her",
+    "what": "Ch 1 · Bill Buying Rate · Rate Math (step 5)",
+    "band": 3
+  },
+  {
+    "t": 194.7,
+    "line_id": "N017",
+    "word": "Eighty-five",
+    "what": "Ch 1 · Bill Buying Rate · Rate Math (step 6)",
+    "band": 3
+  },
+  {
+    "t": 197.8,
+    "line_id": "N017",
+    "word": "on",
+    "what": "Ch 1 · Bill Buying Rate · Rate Math (step 7)",
+    "band": 3
+  },
+  {
+    "t": 201.02,
+    "line_id": "N015c",
+    "word": "Watch",
+    "what": "Ch 1 · Rate Rules · Quote (step 0)",
+    "band": 3
+  },
+  {
+    "t": 213,
+    "line_id": "N015d",
+    "word": "bank",
+    "what": "Ch 1 · Rate Rules · Quote (step 1)",
+    "band": 3
+  },
+  {
+    "t": 217.5,
+    "line_id": "N015d",
+    "word": "buying",
+    "what": "Ch 1 · Rate Rules · Quote (step 2)",
+    "band": 3
+  },
+  {
+    "t": 222.2,
+    "line_id": "N015e",
+    "word": "For",
+    "what": "Ch 1 · Rate Rules · Quote (step 3)",
+    "band": 3
+  },
+  {
+    "t": 227.5,
+    "line_id": "N015e",
+    "word": "margin.",
+    "what": "Ch 1 · Rate Rules · Quote (step 4)",
+    "band": 3
+  },
+  {
+    "t": 236.2,
+    "line_id": "N015f",
+    "word": "And",
+    "what": "Ch 1 · Rate Rules · Quote (step 5)",
+    "band": 3
+  },
+  {
+    "t": 242,
+    "line_id": "N017a",
+    "word": "On",
+    "what": "Ch 1 · Rate Rules · Quote (step 6)",
+    "band": 3
+  },
+  {
+    "t": 246.2,
+    "line_id": "N017a",
+    "word": "margin.",
+    "what": "Ch 1 · Rate Rules · Quote (step 7)",
+    "band": 3
+  },
+  {
+    "t": 250.14,
+    "line_id": "N018",
+    "word": "The",
+    "what": "Ch 1 · Drills · Drill 1 (step 0)",
+    "band": 3
+  },
+  {
+    "t": 261.6,
+    "line_id": "N019",
+    "word": "Negotiated.",
+    "what": "Ch 1 · Drills · Drill 1 (step 1)",
+    "band": 3
+  },
+  {
+    "t": 265.2,
+    "line_id": "N019",
+    "word": "forward",
+    "what": "Ch 1 · Drills · Drill 1 (step 2)",
+    "band": 3
+  },
+  {
+    "t": 274.8,
+    "line_id": "N019a",
+    "word": "Eighty-six,",
+    "what": "Ch 1 · Drills · Drill 1 (step 3)",
+    "band": 3
+  },
+  {
+    "t": 278,
+    "line_id": "N019a",
+    "word": "receives",
+    "what": "Ch 1 · Drills · Drill 1 (step 4)",
+    "band": 3
+  },
+  {
+    "t": 281.8,
+    "line_id": "N020",
+    "word": "Now",
+    "what": "Ch 2 · Interest Up Front · Check (step 0)",
+    "band": 3
+  },
+  {
+    "t": 289.7,
+    "line_id": "N021",
+    "word": "Bill",
+    "what": "Ch 2 · Interest Up Front · Check (step 1)",
+    "band": 3
+  },
+  {
+    "t": 293.8,
+    "line_id": "N021",
+    "word": "later.",
+    "what": "Ch 2 · Interest Up Front · Check (step 2)",
+    "band": 3
+  },
+  {
+    "t": 297.7,
+    "line_id": "N022",
+    "word": "For",
+    "what": "Ch 2 · Interest Up Front · Check (step 3)",
+    "band": 3
+  },
+  {
+    "t": 304.1,
+    "line_id": "N023",
+    "word": "So",
+    "what": "Ch 2 · Notional Due Date · NTP (step 0)",
+    "band": 3
+  },
+  {
+    "t": 308.4,
+    "line_id": "N023",
+    "word": "foreign",
+    "what": "Ch 2 · Notional Due Date · NTP (step 1)",
+    "band": 3
+  },
+  {
+    "t": 312.8,
+    "line_id": "N023a",
+    "word": "Nobody",
+    "what": "Ch 2 · Notional Due Date · NTP (step 2)",
+    "band": 3
+  },
+  {
+    "t": 317.2,
+    "line_id": "N023a",
+    "word": "eighty-five",
+    "what": "Ch 2 · Notional Due Date · NTP (step 3)",
+    "band": 3
+  },
+  {
+    "t": 322.1,
+    "line_id": "N024",
+    "word": "A",
+    "what": "Ch 2 · Notional Due Date · NTP (step 4)",
+    "band": 3
+  },
+  {
+    "t": 327,
+    "line_id": "N024",
+    "word": "already",
+    "what": "Ch 2 · Notional Due Date · NTP (step 5)",
+    "band": 3
+  },
+  {
+    "t": 331,
+    "line_id": "N024",
+    "word": "sight",
+    "what": "Ch 2 · Notional Due Date · NTP (step 6)",
+    "band": 3
+  },
+  {
+    "t": 334.4,
+    "line_id": "N024a",
+    "word": "As",
+    "what": "Ch 2 · Notional Due Date · NTP (step 7)",
+    "band": 3
+  },
+  {
+    "t": 339.2,
+    "line_id": "N024a",
+    "word": "cannot",
+    "what": "Ch 2 · Notional Due Date · NTP (step 8)",
+    "band": 3
+  },
+  {
+    "t": 342.8,
+    "line_id": "N024a",
+    "word": "shipment,",
+    "what": "Ch 2 · Notional Due Date · NTP (step 9)",
+    "band": 3
+  },
+  {
+    "t": 346.84,
+    "line_id": "N025",
+    "word": "Interest",
+    "what": "Ch 2 · Interest Math · Interest (step 0)",
+    "band": 3
+  },
+  {
+    "t": 350.5,
+    "line_id": "N025",
+    "word": "eighty-five",
+    "what": "Ch 2 · Interest Math · Interest (step 1)",
+    "band": 3
+  },
+  {
+    "t": 369.3,
+    "line_id": "N025a",
+    "word": "Eighty-five",
+    "what": "Ch 2 · Interest Math · Interest (step 2)",
+    "band": 3
+  },
+  {
+    "t": 373.5,
+    "line_id": "N025a",
+    "word": "zero",
+    "what": "Ch 2 · Interest Math · Interest (step 3)",
+    "band": 3
+  },
+  {
+    "t": 382.9,
+    "line_id": "N025b",
+    "word": "So",
+    "what": "Ch 2 · Interest Math · Interest (step 4)",
+    "band": 3
+  },
+  {
+    "t": 386.8,
+    "line_id": "N025b",
+    "word": "interest.",
+    "what": "Ch 2 · Interest Math · Interest (step 5)",
+    "band": 3
+  },
+  {
+    "t": 390.94,
+    "line_id": "N026",
+    "word": "Your",
+    "what": "Ch 2 · Sight Drill · Sight Drill (step 0)",
+    "band": 3
+  },
+  {
+    "t": 405.3,
+    "line_id": "N026a",
+    "word": "Fifty-one",
+    "what": "Ch 2 · Sight Drill · Sight Drill (step 1)",
+    "band": 3
+  },
+  {
+    "t": 409,
+    "line_id": "N026a",
+    "word": "three",
+    "what": "Ch 2 · Sight Drill · Sight Drill (step 2)",
+    "band": 3
+  },
+  {
+    "t": 423,
+    "line_id": "N027",
+    "word": "Twenty-five",
+    "what": "Ch 2 · Sight Drill · Sight Drill (step 3)",
+    "band": 3
+  },
+  {
+    "t": 427.2,
+    "line_id": "N027",
+    "word": "Her",
+    "what": "Ch 2 · Sight Drill · Sight Drill (step 4)",
+    "band": 3
+  },
+  {
+    "t": 431.2,
+    "line_id": "N028",
+    "word": "It's",
+    "what": "Ch 2 · Sight Drill · Sight Drill (step 5)",
+    "band": 3
+  },
+  {
+    "t": 435,
+    "line_id": "N028",
+    "word": "paid",
+    "what": "Ch 2 · Sight Drill · Sight Drill (step 6)",
+    "band": 3
+  },
+  {
+    "t": 438.88,
+    "line_id": "N029",
+    "word": "What",
+    "what": "Ch 2 · Refund & Checks · Early Pay (step 0)",
+    "band": 3
+  },
+  {
+    "t": 444.2,
+    "line_id": "N030",
+    "word": "Ten",
+    "what": "Ch 2 · Refund & Checks · Early Pay (step 1)",
+    "band": 3
+  },
+  {
+    "t": 447.8,
+    "line_id": "N030",
+    "word": "her:",
+    "what": "Ch 2 · Refund & Checks · Early Pay (step 2)",
+    "band": 3
+  },
+  {
+    "t": 451.3,
+    "line_id": "N031",
+    "word": "Check",
+    "what": "Ch 2 · Refund & Checks · Early Pay (step 3)",
+    "band": 3
+  },
+  {
+    "t": 459.7,
+    "line_id": "N031a",
+    "word": "Up",
+    "what": "Ch 2 · Refund & Checks · Early Pay (step 4)",
+    "band": 3
+  },
+  {
+    "t": 463,
+    "line_id": "N031a",
+    "word": "ninety",
+    "what": "Ch 2 · Refund & Checks · Early Pay (step 5)",
+    "band": 3
+  },
+  {
+    "t": 469.6,
+    "line_id": "N032",
+    "word": "No.",
+    "what": "Ch 2 · Refund & Checks · Early Pay (step 6)",
+    "band": 3
+  },
+  {
+    "t": 473.2,
+    "line_id": "N032",
+    "word": "back:",
+    "what": "Ch 2 · Refund & Checks · Early Pay (step 7)",
+    "band": 3
+  },
+  {
+    "t": 477.4,
+    "line_id": "N033",
+    "word": "Then",
+    "what": "Ch 3 · Crystallisation · Unpaid (step 0)",
+    "band": 3
+  },
+  {
+    "t": 480.8,
+    "line_id": "N033",
+    "word": "date",
+    "what": "Ch 3 · Crystallisation · Unpaid (step 1)",
+    "band": 3
+  },
+  {
+    "t": 486.4,
+    "line_id": "N034",
+    "word": "Eighty-five.",
+    "what": "Ch 3 · Crystallisation · Unpaid (step 2)",
+    "band": 3
+  },
+  {
+    "t": 494.7,
+    "line_id": "N034a",
+    "word": "That's",
+    "what": "Ch 3 · Crystallisation · Unpaid (step 3)",
+    "band": 3
+  },
+  {
+    "t": 499,
+    "line_id": "N034a",
+    "word": "is",
+    "what": "Ch 3 · Crystallisation · Unpaid (step 4)",
+    "band": 3
+  },
+  {
+    "t": 506.7,
+    "line_id": "N035",
+    "word": "Remember,",
+    "what": "Ch 3 · Crystallisation · Unpaid (step 5)",
+    "band": 3
+  },
+  {
+    "t": 515.4,
+    "line_id": "N036",
+    "word": "the",
+    "what": "Ch 3 · Crystallisation · Unpaid (step 6)",
+    "band": 3
+  },
+  {
+    "t": 523.84,
+    "line_id": "N037",
+    "word": "On",
+    "what": "Ch 3 · Crystallisation Day · FEDAI (step 0)",
+    "band": 3
+  },
+  {
+    "t": 531.9,
+    "line_id": "N038",
+    "word": "Older",
+    "what": "Ch 3 · Crystallisation Day · FEDAI (step 1)",
+    "band": 3
+  },
+  {
+    "t": 539,
+    "line_id": "N038a",
+    "word": "A",
+    "what": "Ch 3 · Crystallisation Day · FEDAI (step 2)",
+    "band": 3
+  },
+  {
+    "t": 543.8,
+    "line_id": "N038b",
+    "word": "What",
+    "what": "Ch 3 · Crystallisation Day · FEDAI (step 3)",
+    "band": 3
+  },
+  {
+    "t": 553,
+    "line_id": "N038b",
+    "word": "rules,",
+    "what": "Ch 3 · Crystallisation Day · FEDAI (step 4)",
+    "band": 3
+  },
+  {
+    "t": 561.2,
+    "line_id": "N039",
+    "word": "bank's",
+    "what": "Ch 3 · Crystallisation Day · FEDAI (step 5)",
+    "band": 3
+  },
+  {
+    "t": 572.04,
+    "line_id": "N040",
+    "word": "The",
+    "what": "Ch 3 · TT Selling Rate · 24 June (step 0)",
+    "band": 3
+  },
+  {
+    "t": 585.6,
+    "line_id": "N041",
+    "word": "buying",
+    "what": "Ch 3 · TT Selling Rate · 24 June (step 1)",
+    "band": 3
+  },
+  {
+    "t": 592.7,
+    "line_id": "N042",
+    "word": "TT",
+    "what": "Ch 3 · TT Selling Rate · 24 June (step 2)",
+    "band": 3
+  },
+  {
+    "t": 601.5,
+    "line_id": "N042",
+    "word": "forty",
+    "what": "Ch 3 · TT Selling Rate · 24 June (step 3)",
+    "band": 3
+  },
+  {
+    "t": 612.8,
+    "line_id": "N042a",
+    "word": "Eighty-six",
+    "what": "Ch 3 · TT Selling Rate · 24 June (step 4)",
+    "band": 3
+  },
+  {
+    "t": 624.5,
+    "line_id": "N042b",
+    "word": "favourite",
+    "what": "Ch 3 · TT Selling Rate · 24 June (step 5)",
+    "band": 3
+  },
+  {
+    "t": 629.5,
+    "line_id": "N042b",
+    "word": "dollars",
+    "what": "Ch 3 · TT Selling Rate · 24 June (step 6)",
+    "band": 3
+  },
+  {
+    "t": 634.6,
+    "line_id": "N043",
+    "word": "With",
+    "what": "Ch 3 · TT Selling Rate · 24 June (step 7)",
+    "band": 3
+  },
+  {
+    "t": 645.34,
+    "line_id": "N044",
+    "word": "And",
+    "what": "Ch 3 · Overdue Interest · 30d Overdue (step 0)",
+    "band": 3
+  },
+  {
+    "t": 652,
+    "line_id": "N045",
+    "word": "rate",
+    "what": "Ch 3 · Overdue Interest · 30d Overdue (step 1)",
+    "band": 3
+  },
+  {
+    "t": 661.5,
+    "line_id": "N045",
+    "word": "zero",
+    "what": "Ch 3 · Overdue Interest · 30d Overdue (step 2)",
+    "band": 3
+  },
+  {
+    "t": 677.9,
+    "line_id": "N046",
+    "word": "Seventy-seven",
+    "what": "Ch 3 · Overdue Interest · 30d Overdue (step 3)",
+    "band": 3
+  },
+  {
+    "t": 685.8,
+    "line_id": "N046a",
+    "word": "So",
+    "what": "Ch 3 · Overdue Interest · 30d Overdue (step 4)",
+    "band": 3
+  },
+  {
+    "t": 691.8,
+    "line_id": "N047",
+    "word": "So",
+    "what": "Ch 3 · Overdue Interest · 30d Overdue (step 5)",
+    "band": 3
+  },
+  {
+    "t": 700.92,
+    "line_id": "N048",
+    "word": "Then",
+    "what": "Ch 3 · Late Realisation · 14 Jul (step 0)",
+    "band": 3
+  },
+  {
+    "t": 713.3,
+    "line_id": "N049",
+    "word": "TT",
+    "what": "Ch 3 · Late Realisation · 14 Jul (step 1)",
+    "band": 3
+  },
+  {
+    "t": 720.6,
+    "line_id": "N049a",
+    "word": "Remember",
+    "what": "Ch 3 · Late Realisation · 14 Jul (step 2)",
+    "band": 3
+  },
+  {
+    "t": 735.4,
+    "line_id": "N049b",
+    "word": "this",
+    "what": "Ch 3 · Late Realisation · 14 Jul (step 3)",
+    "band": 3
+  },
+  {
+    "t": 742,
+    "line_id": "N049b",
+    "word": "nothing",
+    "what": "Ch 3 · Late Realisation · 14 Jul (step 4)",
+    "band": 3
+  },
+  {
+    "t": 751.34,
+    "line_id": "N050",
+    "word": "Her",
+    "what": "Ch 3 · Final Settlement · 20d Int (step 0)",
+    "band": 3
+  },
+  {
+    "t": 760.5,
+    "line_id": "N050",
+    "word": "days",
+    "what": "Ch 3 · Final Settlement · 20d Int (step 1)",
+    "band": 3
+  },
+  {
+    "t": 767,
+    "line_id": "N050a",
+    "word": "Debt",
+    "what": "Ch 3 · Final Settlement · 20d Int (step 2)",
+    "band": 3
+  },
+  {
+    "t": 772,
+    "line_id": "N050a",
+    "word": "thousand,",
+    "what": "Ch 3 · Final Settlement · 20d Int (step 3)",
+    "band": 3
+  },
+  {
+    "t": 787.2,
+    "line_id": "N051",
+    "word": "Forty-five",
+    "what": "Ch 3 · Final Settlement · 20d Int (step 4)",
+    "band": 3
+  },
+  {
+    "t": 794.86,
+    "line_id": "N052",
+    "word": "One",
+    "what": "Ch 3 · EDPMS & Set-Off · Dishonour (step 0)",
+    "band": 3
+  },
+  {
+    "t": 803.7,
+    "line_id": "N052a",
+    "word": "her",
+    "what": "Ch 3 · EDPMS & Set-Off · Dishonour (step 1)",
+    "band": 3
+  },
+  {
+    "t": 812.3,
+    "line_id": "N052b",
+    "word": "EDPMS",
+    "what": "Ch 3 · EDPMS & Set-Off · Dishonour (step 2)",
+    "band": 3
+  },
+  {
+    "t": 822.5,
+    "line_id": "N052b",
+    "word": "rupee",
+    "what": "Ch 3 · EDPMS & Set-Off · Dishonour (step 3)",
+    "band": 3
+  },
+  {
+    "t": 831.1,
+    "line_id": "N052c",
+    "word": "One",
+    "what": "Ch 3 · EDPMS & Set-Off · Dishonour (step 4)",
+    "band": 3
+  },
+  {
+    "t": 840.7,
+    "line_id": "N052d",
+    "word": "proceeds",
+    "what": "Ch 3 · EDPMS & Set-Off · Dishonour (step 5)",
+    "band": 3
+  },
+  {
+    "t": 848,
+    "line_id": "N052d",
+    "word": "guarantee,",
+    "what": "Ch 3 · EDPMS & Set-Off · Dishonour (step 6)",
+    "band": 3
+  },
+  {
+    "t": 855.46,
+    "line_id": "N053",
+    "word": "Unpaid",
+    "what": "Ch 3 · Checks · Check 1 (step 0)",
+    "band": 3
+  },
+  {
+    "t": 863.6,
+    "line_id": "N053a",
+    "word": "TT",
+    "what": "Ch 3 · Checks · Check 1 (step 1)",
+    "band": 3
+  },
+  {
+    "t": 867,
+    "line_id": "N053a",
+    "word": "After",
+    "what": "Ch 3 · Checks · Check 1 (step 2)",
+    "band": 3
+  },
+  {
+    "t": 873.6,
+    "line_id": "N053b",
+    "word": "TT",
+    "what": "Ch 3 · Checks · Check 1 (step 3)",
+    "band": 3
+  },
+  {
+    "t": 878,
+    "line_id": "N053b",
+    "word": "dollars",
+    "what": "Ch 3 · Checks · Check 1 (step 4)",
+    "band": 3
+  },
+  {
+    "t": 883,
+    "line_id": "N053c",
+    "word": "Now",
+    "what": "Ch 4 · Pune Branch Case · Pune Case (step 0)",
+    "band": 3
+  },
+  {
+    "t": 893.5,
+    "line_id": "N053d",
+    "word": "after-sight",
+    "what": "Ch 4 · Pune Branch Case · Pune Case (step 1)",
+    "band": 3
+  },
+  {
+    "t": 898,
+    "line_id": "N053d",
+    "word": "not",
+    "what": "Ch 4 · Pune Branch Case · Pune Case (step 2)",
+    "band": 3
+  },
+  {
+    "t": 901.3,
+    "line_id": "N053e",
+    "word": "Interbank",
+    "what": "Ch 4 · Pune Branch Case · Pune Case (step 3)",
+    "band": 3
+  },
+  {
+    "t": 910.8,
+    "line_id": "N053e",
+    "word": "zero.",
+    "what": "Ch 4 · Pune Branch Case · Pune Case (step 4)",
+    "band": 3
+  },
+  {
+    "t": 914.8,
+    "line_id": "N053e",
+    "word": "buying,",
+    "what": "Ch 4 · Pune Branch Case · Pune Case (step 5)",
+    "band": 3
+  },
+  {
+    "t": 918.5,
+    "line_id": "N053f",
+    "word": "Post-shipment",
+    "what": "Ch 4 · Pune Branch Case · Pune Case (step 6)",
+    "band": 3
+  },
+  {
+    "t": 923.5,
+    "line_id": "N053f",
+    "word": "normal",
+    "what": "Ch 4 · Pune Branch Case · Pune Case (step 7)",
+    "band": 3
+  },
+  {
+    "t": 929.22,
+    "line_id": "N053f",
+    "word": "cent.",
+    "what": "Ch 4 · Step 1 · Step 1 (step 0)",
+    "band": 3
+  },
+  {
+    "t": 933.5,
+    "line_id": "N053g",
+    "word": "Your",
+    "what": "Ch 4 · Step 1 · Step 1 (step 1)",
+    "band": 3
+  },
+  {
+    "t": 949.5,
+    "line_id": "N053h",
+    "word": "The",
+    "what": "Ch 4 · Step 1 · Step 1 (step 2)",
+    "band": 3
+  },
+  {
+    "t": 958.5,
+    "line_id": "N053h",
+    "word": "nine",
+    "what": "Ch 4 · Step 1 · Step 1 (step 3)",
+    "band": 3
+  },
+  {
+    "t": 962.8,
+    "line_id": "N053h",
+    "word": "Times",
+    "what": "Ch 4 · Step 1 · Step 1 (step 4)",
+    "band": 3
+  },
+  {
+    "t": 967.82,
+    "line_id": "N053i",
+    "word": "Step",
+    "what": "Ch 4 · Step 2 · Step 2 (step 0)",
+    "band": 3
+  },
+  {
+    "t": 977,
+    "line_id": "N053i",
+    "word": "eighty-five",
+    "what": "Ch 4 · Step 2 · Step 2 (step 1)",
+    "band": 3
+  },
+  {
+    "t": 987.2,
+    "line_id": "N053i",
+    "word": "divided",
+    "what": "Ch 4 · Step 2 · Step 2 (step 2)",
+    "band": 3
+  },
+  {
+    "t": 1004.5,
+    "line_id": "N053j",
+    "word": "Interest:",
+    "what": "Ch 4 · Step 2 · Step 2 (step 3)",
+    "band": 3
+  },
+  {
+    "t": 1009.5,
+    "line_id": "N053j",
+    "word": "credit:",
+    "what": "Ch 4 · Step 2 · Step 2 (step 4)",
+    "band": 3
+  },
+  {
+    "t": 1014.96,
+    "line_id": "N053k",
+    "word": "Now",
+    "what": "Ch 4 · Step 3 · Step 3 (step 0)",
+    "band": 3
+  },
+  {
+    "t": 1024,
+    "line_id": "N053k",
+    "word": "is",
+    "what": "Ch 4 · Step 3 · Step 3 (step 1)",
+    "band": 3
+  },
+  {
+    "t": 1028.2,
+    "line_id": "N053l",
+    "word": "three:",
+    "what": "Ch 4 · Step 3 · Step 3 (step 2)",
+    "band": 3
+  },
+  {
+    "t": 1047.5,
+    "line_id": "N053m",
+    "word": "The",
+    "what": "Ch 4 · Step 3 · Step 3 (step 3)",
+    "band": 3
+  },
+  {
+    "t": 1057.2,
+    "line_id": "N053m",
+    "word": "one",
+    "what": "Ch 4 · Step 3 · Step 3 (step 4)",
+    "band": 3
+  },
+  {
+    "t": 1061.8,
+    "line_id": "N053m",
+    "word": "crystallised",
+    "what": "Ch 4 · Step 3 · Step 3 (step 5)",
+    "band": 3
+  },
+  {
+    "t": 1066.42,
+    "line_id": "N053n",
+    "word": "Step",
+    "what": "Ch 4 · Step 4 · Step 4 (step 0)",
+    "band": 3
+  },
+  {
+    "t": 1076,
+    "line_id": "N053n",
+    "word": "debt,",
+    "what": "Ch 4 · Step 4 · Step 4 (step 1)",
+    "band": 3
+  },
+  {
+    "t": 1086,
+    "line_id": "N053n",
+    "word": "zero",
+    "what": "Ch 4 · Step 4 · Step 4 (step 2)",
+    "band": 3
+  },
+  {
+    "t": 1109.2,
+    "line_id": "N053o",
+    "word": "Exchange",
+    "what": "Ch 4 · Step 4 · Step 4 (step 3)",
+    "band": 3
+  },
+  {
+    "t": 1114.2,
+    "line_id": "N053o",
+    "word": "lakh",
+    "what": "Ch 4 · Step 4 · Step 4 (step 4)",
+    "band": 3
+  },
+  {
+    "t": 1119.5,
+    "line_id": "N053o",
+    "word": "one",
+    "what": "Ch 4 · Step 4 · Step 4 (step 5)",
+    "band": 3
+  },
+  {
+    "t": 1125.18,
+    "line_id": "N054",
+    "word": "Now",
+    "what": "Ch 5 · Exam Cases · Check (step 0)",
+    "band": 3
+  },
+  {
+    "t": 1128.5,
+    "line_id": "N054",
+    "word": "First:",
+    "what": "Ch 5 · Exam Cases · Check (step 1)",
+    "band": 3
+  },
+  {
+    "t": 1134.8,
+    "line_id": "N055",
+    "word": "The",
+    "what": "Ch 5 · Exam Cases · Check (step 2)",
+    "band": 3
+  },
+  {
+    "t": 1139.2,
+    "line_id": "N055",
+    "word": "five",
+    "what": "Ch 5 · Exam Cases · Check (step 3)",
+    "band": 3
+  },
+  {
+    "t": 1143.94,
+    "line_id": "N056",
+    "word": "One.",
+    "what": "Ch 5 · Packing Credit T/F · 1 / 5 (step 0)",
+    "band": 3
+  },
+  {
+    "t": 1148.5,
+    "line_id": "N056",
+    "word": "days",
+    "what": "Ch 5 · Packing Credit T/F · 1 / 5 (step 1)",
+    "band": 3
+  },
+  {
+    "t": 1157.9,
+    "line_id": "N057",
+    "word": "True.",
+    "what": "Ch 5 · Packing Credit T/F · 1 / 5 (step 2)",
+    "band": 3
+  },
+  {
+    "t": 1162,
+    "line_id": "N057",
+    "word": "the",
+    "what": "Ch 5 · Packing Credit T/F · 1 / 5 (step 3)",
+    "band": 3
+  },
+  {
+    "t": 1170.6,
+    "line_id": "N058",
+    "word": "False.",
+    "what": "Ch 5 · Packing Credit T/F · 1 / 5 (step 4)",
+    "band": 3
+  },
+  {
+    "t": 1175,
+    "line_id": "N058",
+    "word": "credit",
+    "what": "Ch 5 · Packing Credit T/F · 1 / 5 (step 5)",
+    "band": 3
+  },
+  {
+    "t": 1183,
+    "line_id": "N059",
+    "word": "True.",
+    "what": "Ch 5 · Packing Credit T/F · 1 / 5 (step 6)",
+    "band": 3
+  },
+  {
+    "t": 1186.8,
+    "line_id": "N059",
+    "word": "have",
+    "what": "Ch 5 · Packing Credit T/F · 1 / 5 (step 7)",
+    "band": 3
+  },
+  {
+    "t": 1195,
+    "line_id": "N060",
+    "word": "False.",
+    "what": "Ch 5 · Packing Credit T/F · 1 / 5 (step 8)",
+    "band": 3
+  },
+  {
+    "t": 1200.5,
+    "line_id": "N060",
+    "word": "units.",
+    "what": "Ch 5 · Packing Credit T/F · 1 / 5 (step 9)",
+    "band": 3
+  },
+  {
+    "t": 1204,
+    "line_id": "N060",
+    "word": "of",
+    "what": "Ch 5 · Packing Credit T/F · 1 / 5 (step 10)",
+    "band": 3
+  },
+  {
+    "t": 1211.6,
+    "line_id": "N061",
+    "word": "False,",
+    "what": "Ch 5 · Packing Credit T/F · 1 / 5 (step 11)",
+    "band": 3
+  },
+  {
+    "t": 1215.5,
+    "line_id": "N061",
+    "word": "The",
+    "what": "Ch 5 · Packing Credit T/F · 1 / 5 (step 12)",
+    "band": 3
+  },
+  {
+    "t": 1219.46,
+    "line_id": "N063",
+    "word": "Two",
+    "what": "Ch 5 · Module Checks · Check 1 (step 0)",
+    "band": 3
+  },
+  {
+    "t": 1228.3,
+    "line_id": "N063a",
+    "word": "Three",
+    "what": "Ch 5 · Module Checks · Check 1 (step 1)",
+    "band": 3
+  },
+  {
+    "t": 1232.2,
+    "line_id": "N063a",
+    "word": "PCFC",
+    "what": "Ch 5 · Module Checks · Check 1 (step 2)",
+    "band": 3
+  },
+  {
+    "t": 1240.3,
+    "line_id": "N064",
+    "word": "TT",
+    "what": "Ch 5 · Module Checks · Check 1 (step 3)",
+    "band": 3
+  },
+  {
+    "t": 1246.1,
+    "line_id": "N064a",
+    "word": "Before",
+    "what": "Ch 5 · Module Checks · Check 1 (step 4)",
+    "band": 3
+  },
+  {
+    "t": 1251.9,
+    "line_id": "N064b",
+    "word": "Question",
+    "what": "Ch 5 · Drill Q1 · Q1 (step 0)",
+    "band": 3
+  },
+  {
+    "t": 1261.2,
+    "line_id": "N064b",
+    "word": "eighty-three",
+    "what": "Ch 5 · Drill Q1 · Q1 (step 1)",
+    "band": 3
+  },
+  {
+    "t": 1280.5,
+    "line_id": "N064c",
+    "word": "Eighty-three",
+    "what": "Ch 5 · Drill Q1 · Q1 (step 3)",
+    "band": 3
+  },
+  {
+    "t": 1285.5,
+    "line_id": "N064c",
+    "word": "premium;",
+    "what": "Ch 5 · Drill Q1 · Q1 (step 4)",
+    "band": 3
+  },
+  {
+    "t": 1296.56,
+    "line_id": "N064d",
+    "word": "Question",
+    "what": "Ch 5 · Drill Q2 · Q2 (step 0)",
+    "band": 3
+  },
+  {
+    "t": 1306,
+    "line_id": "N064d",
+    "word": "eighty-four",
+    "what": "Ch 5 · Drill Q2 · Q2 (step 1)",
+    "band": 3
+  },
+  {
+    "t": 1327.3,
+    "line_id": "N064e",
+    "word": "Sixty-eight",
+    "what": "Ch 5 · Drill Q2 · Q2 (step 2)",
+    "band": 3
+  },
+  {
+    "t": 1332.5,
+    "line_id": "N064e",
+    "word": "selling,",
+    "what": "Ch 5 · Drill Q2 · Q2 (step 3)",
+    "band": 3
+  },
+  {
+    "t": 1342.1,
+    "line_id": "N064f",
+    "word": "Question",
+    "what": "Ch 5 · Drill Q3 · Q3 (step 0)",
+    "band": 3
+  },
+  {
+    "t": 1352.5,
+    "line_id": "N064f",
+    "word": "Statement",
+    "what": "Ch 5 · Drill Q3 · Q3 (step 1)",
+    "band": 3
+  },
+  {
+    "t": 1360,
+    "line_id": "N064f",
+    "word": "three:",
+    "what": "Ch 5 · Drill Q3 · Q3 (step 2)",
+    "band": 3
+  },
+  {
+    "t": 1375.9,
+    "line_id": "N064g",
+    "word": "Only",
+    "what": "Ch 5 · Drill Q3 · Q3 (step 3)",
+    "band": 3
+  },
+  {
+    "t": 1388.16,
+    "line_id": "N064h",
+    "word": "Question",
+    "what": "Ch 5 · Drill Q4 · Q4 (step 0)",
+    "band": 3
+  },
+  {
+    "t": 1393,
+    "line_id": "N064h",
+    "word": "each",
+    "what": "Ch 5 · Drill Q4 · Q4 (step 1)",
+    "band": 3
+  },
+  {
+    "t": 1398,
+    "line_id": "N064h",
+    "word": "converts",
+    "what": "Ch 5 · Drill Q4 · Q4 (step 2)",
+    "band": 3
+  },
+  {
+    "t": 1403,
+    "line_id": "N064h",
+    "word": "sent",
+    "what": "Ch 5 · Drill Q4 · Q4 (step 3)",
+    "band": 3
+  },
+  {
+    "t": 1408,
+    "line_id": "N064h",
+    "word": "D:",
+    "what": "Ch 5 · Drill Q4 · Q4 (step 4)",
+    "band": 3
+  },
+  {
+    "t": 1418.8,
+    "line_id": "N064i",
+    "word": "C.",
+    "what": "Ch 5 · Drill Q4 · Q4 (step 5)",
+    "band": 3
+  },
+  {
+    "t": 1424.76,
+    "line_id": "N064j",
+    "word": "Question",
+    "what": "Ch 5 · Drill Q5 · Q5 (step 0)",
+    "band": 3
+  },
+  {
+    "t": 1434.5,
+    "line_id": "N064j",
+    "word": "premium",
+    "what": "Ch 5 · Drill Q5 · Q5 (step 1)",
+    "band": 3
+  },
+  {
+    "t": 1459.6,
+    "line_id": "N064k",
+    "word": "Eighty-two",
+    "what": "Ch 5 · Drill Q5 · Q5 (step 2)",
+    "band": 3
+  },
+  {
+    "t": 1470.5,
+    "line_id": "N064k",
+    "word": "cent",
+    "what": "Ch 5 · Drill Q5 · Q5 (step 3)",
+    "band": 3
+  },
+  {
+    "t": 1480.21,
+    "line_id": "N068",
+    "word": "Now",
+    "what": "Ch 6 · Recall Map · Recall (step 0)",
+    "band": 3
+  },
+  {
+    "t": 1488.8,
+    "line_id": "N069",
+    "word": "Sight",
+    "what": "Ch 6 · Recall Map · Recall (step 1)",
+    "band": 3
+  },
+  {
+    "t": 1493.8,
+    "line_id": "N069",
+    "word": "bill",
+    "what": "Ch 6 · Recall Map · Recall (step 2)",
+    "band": 3
+  },
+  {
+    "t": 1503,
+    "line_id": "N070",
+    "word": "After",
+    "what": "Ch 6 · Recall Map · Recall (step 3)",
+    "band": 3
+  },
+  {
+    "t": 1506.8,
+    "line_id": "N070",
+    "word": "payment,",
+    "what": "Ch 6 · Recall Map · Recall (step 4)",
+    "band": 3
+  },
+  {
+    "t": 1515,
+    "line_id": "N071",
+    "word": "Usance,",
+    "what": "Ch 6 · Recall Map · Recall (step 5)",
+    "band": 3
+  },
+  {
+    "t": 1519,
+    "line_id": "N071",
+    "word": "and",
+    "what": "Ch 6 · Recall Map · Recall (step 6)",
+    "band": 3
+  },
+  {
+    "t": 1527,
+    "line_id": "N072",
+    "word": "Bank's",
+    "what": "Ch 6 · Recall Map · Recall (step 7)",
+    "band": 3
+  },
+  {
+    "t": 1531.5,
+    "line_id": "N072",
+    "word": "overdue",
+    "what": "Ch 6 · Recall Map · Recall (step 8)",
+    "band": 3
+  },
+  {
+    "t": 1540,
+    "line_id": "N073",
+    "word": "Late",
+    "what": "Ch 6 · Recall Map · Recall (step 9)",
+    "band": 3
+  },
+  {
+    "t": 1545.2,
+    "line_id": "N073",
+    "word": "TT",
+    "what": "Ch 6 · Recall Map · Recall (step 10)",
+    "band": 3
+  },
+  {
+    "t": 1550.77,
+    "line_id": "N074",
+    "word": "Homework.",
+    "what": "Ch 6 · Homework · Homework (step 0)",
+    "band": 3
+  },
+  {
+    "t": 1554.5,
+    "line_id": "N074",
+    "word": "work",
+    "what": "Ch 6 · Homework · Homework (step 1)",
+    "band": 3
+  },
+  {
+    "t": 1558.72,
+    "line_id": "N075",
+    "word": "bill",
+    "what": "OfficerOS end card transition",
+    "band": 3
+  }
+]
