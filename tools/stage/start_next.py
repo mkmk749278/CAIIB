@@ -93,7 +93,7 @@ by the skill `caiib-class-visual-direction`.
         p.write_text(req, encoding='utf-8')
         url = drive('push', f'_gemini/handoff/STAGE_{nxt}', str(p)).split()[-1]
     print(f'{nxt}: brief {url}')
-    send_wake(f'STAGE {nxt} r1 new lesson', f'STAGE {nxt} (r1) new lesson', url)
+    send_wake(f'STAGE {nxt} r1 stage-visuals', f'STAGE {nxt} (r1) stage-visuals', url)  # the stage Gemini acts only on 'stage-visuals' (A11b, A12: 'new lesson' mails were skipped)
     tell_claude(f'[STAGE-NEXT] {a.done} mastered; Gemini started on {nxt} (brief: {url}).')
 
 
