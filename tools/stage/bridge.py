@@ -263,8 +263,9 @@ def main():
 
 
 def rescue_misplaced(hours=12):
-    """Gemini sometimes saves a new zip straight into done/ (A12 r1, 2026-12-21: stalled until moved by hand).
-    A zip in done/ from the last `hours` whose round never got a branch or PR goes back to the outbox."""
+    """Gemini sometimes saves a new zip or READY note straight into done/ (A12 r1 and r2, 2026-12-21: both stalled
+    until moved by hand). A zip in done/ from the last `hours` whose round never got a branch or PR, or a READY note
+    whose round PR has no READY comment, goes back to the outbox."""
     try:
         listing = drive('rclone', 'lsjson', '--files-only', '--max-depth', '1', '--no-mimetype',
                         f'gd:{OUTBOX}/done', check=False)
@@ -275,14 +276,31 @@ def rescue_misplaced(hours=12):
     cutoff = time.time() - hours * 3600
     owner = os.environ['GITHUB_REPOSITORY'].split('/')[0]
     for it in items:
-        name, m = it.get('Name', ''), ZIP_RE.fullmatch(it.get('Name', ''))
-        if not m:
+        name = it.get('Name', '')
+        m, r = ZIP_RE.fullmatch(name), READY_RE.fullmatch(name)
+        if not (m or r):
             continue
         try:
             mt = time.mktime(time.strptime(it['ModTime'][:19], '%Y-%m-%dT%H:%M:%S')) - time.timezone
         except Exception:
             continue
         if mt < cutoff:
+            continue
+        if r:
+            # a READY note saved straight into done/ (A12 r2, 2026-12-21: 2.5 h unseen): rescue it unless its
+            # round PR already carries the bridge's READY comment
+            branch = f'gemini/stage-{r.group(1)}-r{r.group(2)}'
+            try:
+                prs = gh('GET', f'pulls?state=all&head={owner}:{branch}&per_page=1')
+                if not prs:
+                    continue
+                cm = gh('GET', f"issues/{prs[0]['number']}/comments?per_page=100")
+                if any('READY FOR OWNER' in (c.get('body') or '') for c in cm):
+                    continue
+            except Exception:
+                continue  # unsure: leave it
+            print(f'rescue: {name} was saved in done/ and never posted; moving it back to the outbox', flush=True)
+            drive('move', f'{OUTBOX}/done/{name}', f'{OUTBOX}/{name}', check=False)
             continue
         branch = f'gemini/stage-{m.group(1)}-r{m.group(2)}'
         if sh('git', 'ls-remote', '--heads', 'origin', branch, check=False).strip():
