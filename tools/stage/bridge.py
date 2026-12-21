@@ -262,8 +262,43 @@ def main():
     sys.exit(1 if errors else 0)
 
 
+def rescue_misplaced(hours=12):
+    """Gemini sometimes saves a new zip straight into done/ (A12 r1, 2026-12-21: stalled until moved by hand).
+    A zip in done/ from the last `hours` whose round never got a branch or PR goes back to the outbox."""
+    try:
+        listing = drive('rclone', 'lsjson', '--files-only', '--max-depth', '1', '--no-mimetype',
+                        f'gd:{OUTBOX}/done', check=False)
+        items = json.loads(listing or '[]')
+    except Exception as e:
+        print(f'rescue: cannot list done/ ({e})', flush=True)
+        return
+    cutoff = time.time() - hours * 3600
+    owner = os.environ['GITHUB_REPOSITORY'].split('/')[0]
+    for it in items:
+        name, m = it.get('Name', ''), ZIP_RE.fullmatch(it.get('Name', ''))
+        if not m:
+            continue
+        try:
+            mt = time.mktime(time.strptime(it['ModTime'][:19], '%Y-%m-%dT%H:%M:%S')) - time.timezone
+        except Exception:
+            continue
+        if mt < cutoff:
+            continue
+        branch = f'gemini/stage-{m.group(1)}-r{m.group(2)}'
+        if sh('git', 'ls-remote', '--heads', 'origin', branch, check=False).strip():
+            continue
+        try:
+            if gh('GET', f'pulls?state=all&head={owner}:{branch}&per_page=1'):
+                continue
+        except Exception:
+            continue  # unsure: leave it
+        print(f'rescue: {name} was saved in done/ with no branch or PR; moving it back to the outbox', flush=True)
+        drive('move', f'{OUTBOX}/done/{name}', f'{OUTBOX}/{name}', check=False)
+
+
 def run_once():
     """Handle every drop in the outbox once. Returns (items handled, errors)."""
+    rescue_misplaced()
     listing = drive('rclone', 'lsf', '--files-only', '--max-depth', '1', f'gd:{OUTBOX}', check=False)
     names = sorted(n.strip() for n in listing.splitlines() if n.strip())
     if not names:
