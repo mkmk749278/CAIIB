@@ -20,7 +20,7 @@
               <div class="c-lbl">Who Sets Day?</div>
               <div class="c-val big ${rev ? 'sage' : 'amber'}">${rev ? 'Bank Policy' : '?'}</div>
             </div>`,
-            strip: rev ? 'Next: 5 T/F' : 'FEDAI',
+            strip: rev ? 'Next: 5 T/F' : 'Today\'s Rule',
             stripHi: rev ? 'sage' : 'amber'
           };
         }
