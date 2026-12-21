@@ -125,14 +125,15 @@ exam_prep: <n>
 keep_watching: <n>
 verdict: <PASS if clarity and flow are both 8 or more and no STOPS point, else FIX>
 ```
-Then send a short email with the subject `[GEMINI-RESULT] {repo} {lid} {ver} listener-review` (the from_gemini link in the
-body). If something stops you (the file will not open, the prompt is unclear), use `verdict: QUESTION` and ask in
+Do not send any email. If something stops you (the file will not open, the prompt is unclear), use `verdict: QUESTION` and ask in
 short numbered questions instead.
 """
 
 WAKE = """
 ## When you are done: wake Claude (every time)
-After saving from_gemini and sending the [GEMINI-RESULT] email, save one file in Drive Studio-Queue/pending/ named
+Work without asking me anything and without any step that needs my tap: never draft or send an email, never ask
+for permission or confirmation (owner, 2026-12-21: no pop-ups). Only save files in Drive. After saving from_gemini,
+save one file in Drive Studio-Queue/pending/ named
 <YYYYMMDD_HHMM>_{slug}_notify_claude.json (IST time) with exactly this, filling only the three <...> values:
 ```json
 {job}
@@ -197,8 +198,8 @@ def visuals(lid, ver, pr):
            "verdict": "DONE", "doc_url": "<Drive link of " + lid + "_visuals>", "summary": "<one plain line>"}
     if pr:
         job["issue"] = int(pr)
-    req += WAKE.replace("After saving from_gemini and sending the [GEMINI-RESULT] email",
-                        "After saving " + lid + "_visuals").format(slug=slug, job=json.dumps(job))
+    req += WAKE.replace("After saving from_gemini,",
+                        "After saving " + lid + "_visuals,").format(slug=slug, job=json.dumps(job))
     folder = f"_gemini/handoff/{lid}"
     with tempfile.TemporaryDirectory() as t:
         rq = Path(t) / "to_gemini.md"
