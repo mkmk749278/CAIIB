@@ -141,11 +141,13 @@ Never a new loose doc.
   in `video/stage/ORDER.txt` with Gemini (brief + email); if that lesson's stage audio is missing it says so on #244
   and Claude builds it (`tools/stage/stage_audio.py` + the OfficerOS closing clip). Claude sends the owner the master
   link; the owner uploads to YouTube.
-- **Two Gemini lanes, each woken only by its own mails (owner, 2026-12-21):** BFM (stage videos, every
-  `[GEMINI-HANDOFF]`) runs in the Gemini of the main Gmail (the one that owns Drive `CAIIB/` and sends the mails: send
-  BFM wake-ups to that same address); **ABM** (CAIIB Paper I, research first, as BFM was) runs in the second Gmail's
-  Gemini and wakes only on `[ABM-HANDOFF]` (`handoff.py task ABM_<NAME> …`; results → `research/abm/inbox/`; tracking
-  PR #352). Addresses never in git. A12 stalled 4 h because its wake mails went to the second Gmail.
+- **Two Gemini lanes, each woken only by mail it RECEIVES (owner, 2026-12-21):** BFM (stage videos, every
+  `[GEMINI-HANDOFF]`) runs in the Gemini of the main Gmail (the one that owns Drive `CAIIB/`, the session's Gmail
+  connector); it ignores mail it sent itself, so BFM wake-ups come FROM the second Gmail: GitHub's SMTP secrets
+  (`notify_gemini.py`, and for a manual wake-up dispatch `gemini-wake` with subject_tail / task / url), never the
+  Gmail connector. **ABM** (CAIIB Paper I, research first, as BFM was) runs in the second Gmail's Gemini and wakes only
+  on `[ABM-HANDOFF]`, sent with the Gmail connector to the second Gmail (`handoff.py task ABM_<NAME> …`; results →
+  `research/abm/inbox/`; tracking PR #352). Addresses never in git. A12 stalled 4 h on connector-sent BFM mails.
 - **YouTube uploads, hands-free (owner, 2026-12-20: "you post the comment, I pin it; upload when a lesson is done, schedule them to go public with safe limits").** When a lesson's 1080p master passes (the [STAGE-NEXT] wake), Claude writes `course/bfm/youtube/<ID>.json` (title, intro, chapters by script heading, outro, tags, thumbnail words, first comment; varied wording, PLAYBOOK §7b) and runs `tools/youtube/publish.py <ID>` (`--dry` first: look at the thumbnail): it uploads the master private, schedules it in the next free slot (owner, 2026-12-20: "max 6 per day; if Gemini produces less then less": six slots 7:00 AM, 10:00 AM, 1:00 PM, 4:00 PM, 7:00 PM, 9:30 PM IST, one video a slot, at least 1 h after upload; at most 5 uploads per quota day, the API limit), sets the thumbnail, adds it to the module playlist and records it in `tools/youtube/schedule.json` (commit it). `publish.py comments` posts each video's first comment once it is public (GitHub job `youtube-comments` every 30 min); the owner pins it. Then tell the owner the link and the IST time. S00 public 20 Dec 7:30 PM IST, A00–A03 on 21–22 Dec.
 - **ROLES (owner, 2026-12-15; replaces "You do all the work; Gemini reviews only", 2026-12-08): "give all work to
   Gemini; you act as admin, quality checker and mediator between GitHub, Gemini and you."** Gemini writes and fixes
