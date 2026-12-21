@@ -224,7 +224,8 @@ def task(name, ver, pr, file):
         rurl = drive("push", f"_gemini/handoff/{name}", str(rq)).split()[-1]
     print(f"Pushed request: {rurl}\n")
     print("=== WAKE-UP EMAIL (Gmail connector, to the owner's own Gmail, plain text) ===")
-    print(f"Subject: [GEMINI-HANDOFF] {REPO} {name} {ver} research")
+    tag = "ABM-HANDOFF" if name.startswith("ABM_") else "GEMINI-HANDOFF"  # ABM wakes only its own chat (owner, 2026-12-21)
+    print(f"Subject: [{tag}] {REPO} {name} {ver} research")
     print(f"Repo: {REPO}\nTask: {name} ({ver}) research\nHandoff File: {rurl}\n=== END ===")
 
 
