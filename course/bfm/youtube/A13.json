@@ -1,0 +1,24 @@
+{
+ "title": "CAIIB BFM Module A, Class 15: Import Bills, Trade Credit and IDPMS for the Importer",
+ "intro": "A Madurai hospital orders a German MRI machine for 1.2 million dollars. The supplier offers two years to pay, and a Frankfurt bank offers a loan. Is that the same thing? Is either of them an ECB? Today we stand on the importer's side of the counter, from the paying rules to the final proof of import.\n\nIn this class:\n• The rules for paying imports under the 2026 regulations: the contract period, advance payments on the bank's own policy, and the gold and silver exception\n• Retiring an import bill: the bill selling rate built from TT selling, crystallisation on the bank's day, and why an import bill never flips\n• Trade credit: suppliers' credit vs buyers' credit, tenure, the all-in cost cap, and the banned paper\n• Proof of import through IDPMS, the bill of entry, merchanting trade and the old three-month rule as a trap\n• A five-mark branch case on trade credit, and a past-exam round",
+ "chapters": [
+  ["Warm-up", "The MRI machine from Germany"],
+  ["Chapter 1", "The rules for paying"],
+  ["Chapter 2", "Retiring the bill"],
+  ["Chapter 3", "Trade credit"],
+  ["Chapter 4", "Proof of import, the branch case and the past-exam round"],
+  ["Close", "Rebuild the board from memory"]
+ ],
+ "outro": "Rules taught as at 31 December 2026, the cut-off for the May/June 2027 exam (FEMA export and import regulations of 2026, RBI's trade credit rules, FEDAI Rules). Exchange rates and interest rates in the examples are illustrative. This channel is independent and not affiliated with IIBF, RBI or FEDAI.\n\nNext class: the exporter sells her bills outright through factoring and forfaiting, and we see who carries the risk then.\n\n#CAIIB #BFM #TradeCredit",
+ "tags": ["CAIIB", "CAIIB BFM", "Bank Financial Management", "CAIIB Module A", "import bills", "trade credit", "buyers credit", "IDPMS", "bill selling rate", "CAIIB 2027", "CAIIB in English"],
+ "playlist": "A",
+ "pinned": "Try this: an importer booked a forward contract at 86.10 and does not pay the import bill on the bank's crystallisation day. Bill selling is 86.80 and TT selling 86.65. Which rate applies, and why? Answer below.",
+ "thumb": {
+  "kick": "CAIIB BFM · MODULE A · CLASS 15",
+  "big": "IMPORT\nBILL",
+  "hand": "trade credit or ECB?",
+  "art": "BoE",
+  "artsub": "proof of import",
+  "pills": ["FREE COURSE", "MODULE A"]
+ }
+}
