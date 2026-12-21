@@ -139,7 +139,7 @@
           kicker: ans ? 'Old' : '3m Rule?',
           kickerColor: ans ? 'coral' : 'amber',
           html: `<div class="grid-2">
-            ${card('Old', '3m ✗', { size: 'tall', hi: ans ? 'coral' : '', valColor: ans ? 'coral' : '', big: true })}
+            ${card('Old', ans ? '3m ✗' : '3m', { size: 'tall', hi: ans ? 'coral' : '', valColor: ans ? 'coral' : '', big: true })}
             ${card('Today', ans ? 'IDPMS' : '?', { size: 'tall', hi: ans ? 'sage' : 'amber', valColor: ans ? 'sage' : 'amber', big: true })}
           </div>`,
           strip: ans ? 'Bank Follow-Up' : 'Still True?',

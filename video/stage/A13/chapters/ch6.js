@@ -158,7 +158,7 @@
           kicker: ans ? 'Forward' : 'Q7',
           kickerColor: ans ? 'sage' : 'amber',
           html: `<div class="grid-3">
-            ${card('Fwd', '86.10', { size: 'tall', hi: ans ? 'sage' : (inHold ? '' : (s === 0 ? 'sky' : '')), valColor: ans ? 'sage' : 'amber', big: true })}
+            ${card('Fwd', '86.10', { size: 'tall', hi: ans ? 'sage' : (inHold ? '' : (s === 0 ? 'sky' : '')), valColor: ans ? 'sage' : '', big: ans })}
             ${card('Bill', '86.80', { size: 'tall', hi: inHold ? '' : (s === 1 ? 'sky' : '') })}
             ${card('TT', '86.65', { size: 'tall', hi: '' })}
           </div>`,
