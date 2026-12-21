@@ -105,9 +105,9 @@ verdict: <PASS if clarity_after and flow_after are both 8 or more and stops_left
 Then: "What the student lost" (each point: quote, STOPS or POLISH, why), the edits block, "Facts to check" (or
 "none"), and "Numbers checked" (every spoken calculation: right or wrong).
 
-## Email when done
-Subject `[GEMINI-RESULT] {repo} {name} listen-and-adjust`, body: one line per lesson with before / after scores and
-the from_gemini link.
+## When done
+No email and no question to me: never draft or send an email, never ask for permission or confirmation (no pop-ups);
+only save files in Drive, then the queue job below.
 """
 
 
@@ -215,8 +215,9 @@ Then: "Coverage audit" (one line per recall row: row number · COVERED / PARTLY 
 was added), the edits block, "Facts to add" (or "none"), "Facts to check" (or "none"), "Numbers checked" (every
 calculation you wrote, worked twice).
 
-## Email when done
-Subject `[GEMINI-RESULT] {repo} {name} past-questions`, body: one line per lesson with rows / missing before → after.
+## When done
+No email and no question to me: never draft or send an email, never ask for permission or confirmation (no pop-ups);
+only save files in Drive, then the queue job below.
 """
 
 

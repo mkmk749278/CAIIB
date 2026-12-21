@@ -180,7 +180,7 @@ On the lesson **with your edits applied**:
 - Facts: every number in your edited lines appears in the original line or in `<ID>_facts.md`; new ones carry `[FACT?]`.
 - Opening: does not start with a welcome-back; the previous homework answer is present.
 
-## 8. Email when done
+## 8. When done
 
-Subject `[GEMINI-RESULT] CAIIB <batch> live-lecture craft`, body: one line per lesson with before → after scores and
-the link to `from_gemini_<ID>`. Never mark a lesson locked, never edit the repository, never build voice pages.
+No email and no question to the owner: never draft or send an email, never ask for permission or confirmation (no
+pop-ups); only save files in Drive and the queue job the request names. Never mark a lesson locked, never edit the repository, never build voice pages.
