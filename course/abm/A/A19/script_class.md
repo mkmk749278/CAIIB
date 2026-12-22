@@ -1,6 +1,6 @@
 # A19 · "Turning Two Columns into a Forecast: Linear Regression, the Two Lines, and Standard Error of Estimate" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 (23 Dec 2026)** · from Gemini r2 (`research/abm/inbox/gemini_ABM_SCRIPT_A19_r2.md`), corrected by Claude; sums and rules checked · blind listening r1 asked
+- Status: **c1.1 (23 Dec 2026)** · from Gemini r2 (`research/abm/inbox/gemini_ABM_SCRIPT_A19_r2.md`), corrected by Claude; sums and rules checked · blind listening r1: 7 / 7 / 9 / 8, fixed; r2 asked
 - Syllabus: A6.2 (regression). Facts with opened sources: `gemini_ABM_SCRIPT_A19_r2_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module A · May / June 2027".
 - Story: Gomti Bank, Lucknow (illustrative); case: Indravati Bank, Jagdalpur: Mukul, Leela, Tushar.
@@ -30,7 +30,7 @@ N005 · Kalpana wants one plain number before she approves next month's budget: 
 
 > 5 N: "Kalpana's question: Spend X = ₹12 lakh → Forecast deposits Y = ?"
 
-N006 · By the end of this class, you will be able to build both regression lines, forecast safely with a basic calculator, read correlation and its sign straight from two slopes, and measure how wide the usual forecast miss is around the line.
+N006 · By the end you will build both regression lines on a basic calculator, read correlation straight from two slopes, and say how far off a forecast usually is.
 
 > 6 M: Lesson compass — "Y on X · X on Y · r from Slopes · Standard Error · Extrapolation"
 
@@ -60,21 +60,13 @@ N012 · Why do we square every vertical miss before adding them up? Because posi
 
 > 12 G: Show +error and −error cancelling without squares; squares keep every miss positive
 
-N013 · Past exams feed you inputs for the slope of Y on X in three equivalent ways, so let us keep all three side by side.
+N013 · Now the slope. Exams give you the inputs in three ways, and one rule holds in all three: we predict Y from X, so X sits at the bottom. Take the first way now, and the other two when a sheet needs them.
 
-> 13 C: "Slope of Y on X: b_yx = Σdx·dy ÷ Σdx² = Cov(X,Y) ÷ σ_x² = r × (s_y ÷ s_x)"
+> 13 C: "Slope of Y on X → X at the bottom, every time"
 
-N014 · First, from raw deviations, divide the sum of cross products by the sum of squared X deviations, with X sitting on the bottom because we are predicting Y from X.
+N014 · The first way starts from gaps. For each month, how far is X from its average, and how far is Y from its average? Multiply the two gaps and add up: that is the sum of cross products. Divide it by the sum of the squared X gaps.
 
-> 14 G: Highlight Σdx² in denominator
-
-N015 · Second, when a question hands you covariance and standard deviation, divide the covariance of X and Y by the variance of X, which is the standard deviation of X squared.
-
-> 15 G: Highlight Cov(X,Y) ÷ σ_x²
-
-N016 · Third, when a question gives correlation and both standard deviations, multiply correlation by the standard deviation of Y divided by the standard deviation of X, keeping Y on top and X on the bottom just like the words Y on X.
-
-> 16 G: Highlight r × (s_y ÷ s_x)
+> 14 C: "Slope of Y on X = Σdx·dy ÷ Σdx²" · G: Σdx² at the bottom
 
 N017 · Once you know the slope, finding the intercept takes one step because every least squares line is guaranteed to pass straight through the point of averages, mean X and mean Y.
 
@@ -112,6 +104,15 @@ N025 · That gives Alka a grounded answer for Kalpana: a twelve-lakh marketing p
 
 > 25 S: Alka writes ₹31.20 crore on Kalpana's budget memo
 
+N025a · Before the note goes out, Dheeraj has a doubt. X is in lakh rupees and Y is in crore rupees. Is that allowed in one line?
+
+> 1 C: "X in ₹ lakh · Y in ₹ crore → allowed?" · H: 5 s
+
+N025b · Yes. X and Y never need the same unit, and past exams have asked this. X can be square feet and Y can be rupees. The slope only says how much Y changes for one unit of X.
+
+> 1 N: "X and Y may have different units"
+
+
 N026 · Right then, Farooq places a second sheet on the desk from another cluster where the branch manager wants to forecast quarterly fee income Y when outreach spend X reaches fourteen lakh.
 
 > 26 S: Farooq hands Dheeraj a regional summary card
@@ -120,13 +121,18 @@ N027 · The sheet gives four figures: covariance of X and Y is one hundred eight
 
 > 27 B: Regional sheet — "Cov(X,Y) = 108 · σ_x = 6 · x̄ = 10 · ȳ = 45 · Forecast at X = 14"
 
-N028 · Dheeraj reaches for his calculator and starts to divide one hundred eight by six, and Alka taps his wrist immediately: careful here, the denominator is variance, which is standard deviation squared, not plain standard deviation.
+N027a · No gaps this time, so here is the second way. Divide the covariance by the variance of X. X is still at the bottom.
+
+> 1 C: "Slope of Y on X = Cov(X, Y) ÷ variance of X"
+
+
+N028 · Dheeraj starts to divide one hundred eight by six, and Alka taps his wrist. Six is the standard deviation. The variance is its square.
 
 > 28 S: Alka stops Dheeraj at the calculator · N: "Denominator is σ_x², never σ_x"
 
 N029 · Your turn now: build the regression line of Y on X from those four numbers and forecast fee income when spend is fourteen, pausing the video if you want a little extra time on the keys.
 
-> 29 C: "Find Y on X line & ŷ(14) | Cov = 108, σ_x = 6, x̄ = 10, ȳ = 45" · H: 15 s
+> 29 C: "Find Y on X line & ŷ(14) | Cov = 108, σ_x = 6, x̄ = 10, ȳ = 45" · H: 30 s
 
 N030 · Let us work it out step by step: first square the standard deviation of X, so six times six equals thirty-six.
 
@@ -144,9 +150,14 @@ N033 · Plug in fourteen: three times fourteen is forty-two, plus fifteen gives 
 
 > 33 B: Step 4 — "ŷ(14) = 15 + (3 × 14) = 15 + 42 = 57"
 
-N034 · For that branch manager, fourteen lakh of outreach points to fifty-seven lakh in fee income, whereas forgetting to square six would have given an impossible slope of eighteen and thrown the whole budget off course.
+N034 · So fourteen lakh of outreach points to fifty-seven lakh of fee income. If you forget to square the six, the slope comes out as eighteen, six times too steep.
 
 > 34 N: "Forecast = ₹57 lakh · Trap avoided: 108 ÷ 6 = 18 is wrong"
+
+N034a · The third way is for a question that gives the correlation. Multiply it by the standard deviation of Y, and divide by the standard deviation of X. Once more, X is at the bottom.
+
+> 1 C: "Slope of Y on X = r × σ_y ÷ σ_x"
+
 
 ## Rearranging a Jumbled Line, Increments, and Units
 
@@ -166,7 +177,7 @@ N038 · Because every one-unit rise in X lifts Y by four units, divide the targe
 
 > 38 B: Step 3 — "ΔX = ΔY ÷ slope = 28 ÷ 4 = 7"
 
-N039 · Notice that the intercept twenty never even entered that increment sum because a fixed constant drops out whenever you only ask about a change, telling Alka she needs exactly seven extra units of spend to clear the twenty-eight-unit target.
+N039 · The intercept, twenty, never entered this sum. When the question asks only for a change, the fixed part drops out.
 
 > 39 N: "For increments: ΔX = ΔY ÷ slope (intercept cancels)"
 
@@ -177,22 +188,6 @@ N040 · Try a quick increment check for a retail desk whose loan equation is Y e
 N041 · Divide the target rise twenty by the slope eight, and twenty divided by eight gives two point five units, leaving the intercept eighty untouched.
 
 > 41 B: "ΔX = 20 ÷ 8 = 2.5 (intercept 80 cancels)"
-
-N042 · That tells the retail desk manager to add two point five units of effort rather than wasting time plugging values into the full equation twice.
-
-> 42 N: "Clean increment answer: +2.5 units"
-
-N043 · Looking back at Lucknow's sheet, Dheeraj frowns and asks Alka whether it is even valid to mix lakh rupees for X with crore rupees for Y in the same regression line.
-
-> 43 S: Dheeraj points at "₹ lakh" and "₹ crore" headers on Lucknow table
-
-N044 · Alka smiles and sets him straight: regression never requires X and Y to share the same unit, and this has come up in past exams.
-
-> 44 C: "Unit rule: X and Y do NOT need the same unit"
-
-N045 · Even if the independent variable X is measured in litres or millilitres, the dependent variable Y can be measured in any unit at all — rupees, per cent, hours, or loan counts — because the slope simply absorbs the unit conversion.
-
-> 45 N: "X in litres/ml → Y can be in any unit"
 
 ## Why There Are Two Lines: The Line of X on Y
 
@@ -212,7 +207,7 @@ N049 · That second line is the regression line of X on Y, where predicted X equ
 
 > 49 C: "Regression line of X on Y: x̂ = a' + b_xy · y"
 
-N050 · Because we are now predicting X from Y, Y moves into the denominator of all three slope formulas: sum of cross products over sum of squared Y deviations, covariance over variance of Y, or correlation times standard deviation of X over standard deviation of Y.
+N050 · All three ways still work, with one change. We now predict X, so Y goes to the bottom. Divide the cross products by the squared Y gaps, or the covariance by the variance of Y.
 
 > 50 C: "Slope of X on Y: b_xy = Σdx·dy ÷ Σdy² = Cov(X,Y) ÷ σ_y² = r × (s_x ÷ s_y)"
 
@@ -228,11 +223,11 @@ N053 · Divide eighty-eight by one hundred ninety-eight on your calculator, and 
 
 > 53 B: Step 1 — "Slope of X on Y = 88 ÷ 198 = 0.4444"
 
-N054 · Now find the intercept: multiply zero point four four four four by mean deposits eighteen — notice eighty-eight times eighteen divided by one hundred ninety-eight equals exact eight — and subtract eight from mean spend six to get minus two point zero zero.
+N054 · Now the intercept. Zero point four four four four times mean deposits eighteen rounds to eight. Mean spend six minus eight gives minus two.
 
 > 54 B: Step 2 — "(88 ÷ 198) × 18 = 8.00 · a' = 6 − 8 = −2.00"
 
-N055 · So Lucknow's regression line of X on Y is predicted spend equals minus two point zero zero plus zero point four four four four times deposits, telling Alka that each extra crore of deposit target calls for roughly zero point four four lakh of extra marketing spend.
+N055 · So the line of X on Y is: spend equals minus two, plus zero point four four four four times deposits. Each extra crore of target calls for about zero point four four lakh of extra marketing.
 
 > 55 C: "Lucknow X on Y: x̂ = −2.00 + 0.4444y"
 
@@ -258,7 +253,7 @@ N060 · His past records give four numbers: mean hours X is twelve, mean files Y
 
 N061 · Work out the regression line of X on Y and estimate the staffing hours needed for thirty-five files, pausing the video if you want extra time.
 
-> 61 C: "Find X on Y line & x̂(35) | x̄ = 12, ȳ = 30, Cov = 20, σ_y = 5" · H: 15 s
+> 61 C: "Find X on Y line & x̂(35) | x̄ = 12, ȳ = 30, Cov = 20, σ_y = 5" · H: 30 s
 
 N062 · First square the standard deviation of Y: five times five equals twenty-five.
 
@@ -276,7 +271,7 @@ N065 · Now plug in thirty-five files: zero point eight zero times thirty-five i
 
 > 65 B: Step 4 — "x̂(35) = −12 + (0.80 × 35) = −12 + 28 = 16 hours"
 
-N066 · That tells Farooq to roster sixteen staff hours for a thirty-five-file morning instead of overstaffing the desk or leaving borrowers waiting at closing time.
+N066 · Sixteen staff hours for thirty-five files. Farooq writes it on the roster.
 
 > 66 N: "Roster 16 staff hours for 35 loan files"
 
@@ -318,7 +313,7 @@ N075 · Multiply one point six zero by zero point four zero to get zero point si
 
 > 75 B: "1.60 × 0.40 = 0.64 → √0.64 = 0.80 → both negative → r = −0.80"
 
-N076 · A correlation of minus zero point eight zero tells Alka that long counter queues are dragging satisfaction down steeply and need a second teller at peak hours.
+N076 · So long queues and unhappy customers go together strongly. Alka asks for a second teller at peak hours.
 
 > 76 N: "r = −0.80 → strong negative drag from queue wait time"
 
@@ -330,7 +325,7 @@ N078 · Multiply one point two five by zero point two zero to get zero point two
 
 > 78 B: "1.25 × 0.20 = 0.25 → √0.25 = 0.50 → r = −0.50"
 
-N079 · That minus zero point five zero tells the recovery officer that every extra month an account sits overdue drags collections down moderately, so early follow-up pays off.
+N079 · A moderate negative link: the longer an account is overdue, the less of it comes back.
 
 > 79 N: "r = −0.50 → moderate inverse pull"
 
@@ -348,11 +343,11 @@ N082 · For simple linear regression, the standard error of estimate equals the 
 
 > 82 C: "S_e = √[ SSE ÷ (n − 2) ]"
 
-N083 · Notice that denominator: n minus two, never n and never n minus one, because fitting a straight line estimates two parameters — the intercept and the slope — which uses up two degrees of freedom.
+N083 · Look at the bottom: n minus two, never n and never n minus one. The line has already used the data twice, once to fix the intercept and once to fix the slope. Textbooks call this losing two degrees of freedom.
 
 > 83 G: Highlight (n − 2) in denominator · N: "2 parameters estimated (intercept & slope)"
 
-N084 · When you already know the sum of squared Y deviations and the slope of Y on X, a fast shortcut gives the sum of squared errors: take sum of squared Y deviations minus the slope of Y on X times the sum of cross products.
+N084 · There is a quick way to the sum of squared errors. Start with all the movement in Y: the sum of its squared gaps. Take away the part the line explains: the slope times the sum of cross products. What is left over is the error.
 
 > 84 C: "Shortcut: SSE = Σdy² − (slope of Y on X × Σdx·dy)"
 
@@ -372,7 +367,7 @@ N088 · Press the square root key on one point four six six seven, and the stand
 
 > 88 B: Step 3 — "S_e = √1.4667 = 1.2111 crore"
 
-N089 · Alka can now tell Kalpana that Lucknow's deposit forecast typically sits within about one point two one crore rupees of actual collections, giving head office a realistic cushion around the thirty-one point two zero crore target.
+N089 · So Alka tells Kalpana that the forecast of thirty-one point two zero crore is usually off by about one point two one crore, up or down.
 
 > 89 N: "Typical miss ≈ ±₹1.21 crore around the line"
 
@@ -412,7 +407,7 @@ N097 · Leela places their twelve-branch summary sheet on the table: mean credit
 
 N098 · First, Mukul wants the working equation linking credit growth to non-performing asset growth so he can stress-test next year's targets: using covariance sixty, standard deviation of X five, mean X fourteen, and mean Y forty, find the regression line of Y on X, pausing the video if you need longer.
 
-> 98 C: "Case Q1: Find Y on X line | Cov = 60, σ_x = 5, x̄ = 14, ȳ = 40" · H: 15 s
+> 98 C: "Case Q1: Find Y on X line | Cov = 60, σ_x = 5, x̄ = 14, ȳ = 40" · H: 25 s
 
 N099 · Square standard deviation five to get variance twenty-five, then divide covariance sixty by twenty-five to get a slope of Y on X equal to two point four zero.
 
@@ -422,7 +417,7 @@ N100 · Multiply two point four zero by mean credit growth fourteen to get thirt
 
 > 100 B: Q1 Step 2 — "a = 40 − (2.40 × 14) = 6.40 → ŷ = 6.40 + 2.40x"
 
-N101 · The near miss is dividing covariance sixty by plain standard deviation five to get twelve, which forgets to square X's spread; at two point four zero, Mukul sees that every extra one per cent of credit growth tends to add two point four zero per cent to bad-loan growth across Jagdalpur.
+N101 · If you got twelve, you divided by five and forgot to square it. A slope of two point four means that one per cent more credit growth goes with two point four per cent more growth in bad loans.
 
 > 101 N: "Q1: ŷ = 6.40 + 2.40x · Near miss: 60 ÷ 5 = 12"
 
@@ -452,7 +447,7 @@ N107 · Many pick covariance divided by just one standard deviation and land abo
 
 N108 · Fourth, Leela wants to work backward from a capped bad-loan figure to safe credit growth and verify that both lines agree: using covariance sixty and standard deviation of Y fifteen, find the slope of X on Y and check its product with two point four zero against correlation squared.
 
-> 108 C: "Case Q4: Find slope of X on Y & verify product = r² | Cov = 60, σ_y = 15" · H: 12 s
+> 108 C: "Case Q4: Find slope of X on Y & verify product = r² | Cov = 60, σ_y = 15" · H: 20 s
 
 N109 · Square fifteen to get variance two hundred twenty-five, divide sixty by two hundred twenty-five to get zero point two six six seven, and multiply two point four zero by zero point two six six seven to get zero point six four zero zero — which matches zero point eight zero squared.
 
@@ -476,7 +471,7 @@ N113 · Do not fall for dividing by twelve to get nine point zero zero per cent,
 
 ## Six Quick Exam-Style Questions
 
-N114 · Before we close, let us run six short exam-style checks on points we have not tested yet.
+N114 · Mukul has his answers. Four short checks now, on points where easy marks are lost.
 
 > 114 M: Six rapid exam checks — "Unlabeled Lines · Intersection · Angle · Units · Mixed Signs · OLS Target"
 
@@ -488,51 +483,40 @@ N116 · Keep them as written: multiplying slope two by slope zero point three gi
 
 > 116 B: "2 × 0.3 = 0.60 ≤ 1 → assignment valid"
 
-N117 · Question two: the line of Y on X is Y equals two plus two X, and the line of X on Y is X equals one plus zero point four Y. What are the two means?
+N117 · Question two: the line of Y on X is Y equals two plus two X, and the line of X on Y is X equals one plus zero point four Y. What are the two means? Stop the video and work it out.
 
-> 117 C: "Q2: Y = 2 + 2X and X = 1 + 0.4Y → Find (x̄, ȳ)" · H: 25 s
+> 117 C: "Q2: Y = 2 + 2X and X = 1 + 0.4Y → Find (x̄, ȳ)" · H: 40 s
 
-N118 · Both lines pass through the two means, so solve them together. Put the first Y into the second line: X equals one plus zero point eight plus zero point eight X. So zero point two X is one point eight, and mean X is nine. Then mean Y is two plus eighteen: twenty.
+N118 · Both lines pass through the two means, so solve them together. In the second line, put two plus two X in place of Y. Zero point four times two is zero point eight, and zero point four times two X is zero point eight X. So X equals one point eight plus zero point eight X.
 
 > 118 B: "X = 1 + 0.4(2 + 2X) = 1.8 + 0.8X → 0.2X = 1.8 → x̄ = 9 · ȳ = 2 + 18 = 20 · check: 1 + 0.4 × 20 = 9 ✓"
 
+N118a · Take zero point eight X to the left. Zero point two X equals one point eight, so mean X is nine. Now the first line: two plus twice nine is twenty. Mean Y is twenty.
+
+> 1 C: "0.2X = 1.8 → x̄ = 9 · ȳ = 2 + 2 × 9 = 20"
+
+
 N119 · Question three: what is the angle between the two regression lines when correlation is zero, and what happens to them when correlation is plus one or minus one?
 
-> 119 C: "Q3: Angle between lines at r = 0 vs r = ±1?" · H: 5 s
+> 119 C: "Q3: Angle between lines at r = 0 vs r = ±1?" · H: 8 s
 
 N120 · At zero correlation they cross at ninety degrees, perpendicular to each other, and at plus one or minus one they coincide into a single straight line.
 
 > 120 B: "r = 0 → 90° perpendicular · r = ±1 → coincide"
 
-N121 · Question four: if a branch models loan size Y against shop floor area X measured in square feet, must Y also be measured in square feet?
+N123 · Question four: a junior officer reports that the slope of Y on X is plus one point two and the slope of X on Y is minus zero point five — what is wrong with that sheet?
 
-> 121 C: "Q4: X in square feet → what unit for Y?" · H: 5 s
-
-N122 · No — Y can be in any unit at all, such as lakh rupees, because regression never forces the two variables to share units.
-
-> 122 N: "Y can be in any unit"
-
-N123 · Question five: a junior officer reports that the slope of Y on X is plus one point two and the slope of X on Y is minus zero point five — what is wrong with that sheet?
-
-> 123 C: "Q5: b_yx = +1.2, b_xy = −0.5 → What is wrong?" · H: 5 s
+> 123 C: "Q4: b_yx = +1.2, b_xy = −0.5 → What is wrong?" · H: 5 s
 
 N124 · Both slopes must carry the same sign as correlation, so one positive slope and one negative slope is mathematically impossible and signals a calculation error.
 
 > 124 N: "Impossible: both slopes must share one sign"
 
-N125 · Question six: does the ordinary least squares line of Y on X minimize the sum of plain vertical errors, or the sum of squared vertical errors?
-
-> 125 C: "Q6: OLS minimizes plain vertical errors or squared vertical errors?" · H: 5 s
-
-N126 · The sum of squared vertical errors, because squaring stops positive and negative misses from cancelling each other out.
-
-> 126 N: "OLS minimizes Σ(y − ŷ)² (squared vertical errors)"
-
 ## Closing Recall and Next Class
 
-N127 · Pause for a quick memory pull before you close your notebook: name the point where both regression lines always cross, the sign rule for correlation from two slopes, the denominator of the standard error of estimate, and why we do not forecast far beyond our data.
+N127 · Four things from memory. Where do the two lines always cross? Which sign does the correlation take? What do we divide by in the standard error of estimate? And why do we not forecast far beyond our data?
 
-> 127 C: "Closing recall: Intersection · Sign rule · S_e denominator · Extrapolation" · H: 8 s
+> 127 C: "Closing recall: Intersection · Sign rule · S_e denominator · Extrapolation" · H: 20 s
 
 N128 · Both lines cross at the point of averages, correlation takes the common sign of both slopes, the standard error divides by n minus two, and forecasting far beyond observed X is risky extrapolation.
 
@@ -546,6 +530,6 @@ N130 · And carry one homework sum into our next class on time series: given two
 
 > 130 C: "Homework (A19): Y = 10 + 0.8X and X = 5 + 0.5Y → Find r"
 
-N131 · Set Lucknow's two crossing lines beside your calculator, and next time we watch how one branch ledger moves across the calendar.
+N131 · Keep Lucknow's two crossing lines in your notebook. Next time we follow one branch ledger through the calendar.
 
 > 131 C: "Next up: Time Series Analysis"
