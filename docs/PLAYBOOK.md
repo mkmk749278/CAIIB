@@ -910,6 +910,9 @@ are OFL; ElevenLabs takes only from the paid plan; nothing copied from coaching 
   Which projects it serves and where their files go: Drive `Studio-Queue/worker/routes.tsv` (private, never in this public repo); a change there needs the installer line again.
   New job: `{"action":"fetch_captions","repo":"CAIIB","slug":"abm","list":"research/abm/…tsv","dest":"ABM/_downloads/…"}`; it takes 10 videos at a time and gives way to film jobs.
   Not taken from Gemini's proposal: a separate uploader (each project's script uploads its own), tmux windows, Wi-Fi rules.
+- **Replacing the Google Drive key (2026-12-22): `tools/phone/google_key.py`.** New Desktop client in our Google Cloud project → JSON in Downloads → one line on the phone: one sign-in moves the
+  phone's remotes, CAIIB's and Margin of Error's GitHub secrets, and puts the three Claude-environment lines on the clipboard. The three values always change together. Other projects' GitHub
+  secrets are only listed (some of their workflows read the token without a key). Delete the old key only after every place is checked. Reason: the environment held a key and a token that did not match.
 - **Phone Drive repair (2026-12-22):** `curl -sL …/main/tools/drive/termux_fix_drive.sh | bash` copies a working sign-in on the phone (Margin of Error's, on our own Google
   key) into the broken `creator` remote, or signs in again through our own key. The studio worker uses the same remote, so a lost sign-in stops every project's jobs.
 - **Phone lost its Drive sign-in (2026-12-22):** "empty token found" on every upload while the script said YouTube was busy. The script now tests Drive first, signs in
