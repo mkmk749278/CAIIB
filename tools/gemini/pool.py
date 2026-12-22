@@ -8,14 +8,14 @@ lock, two would do the same job), wakes that one by email, and moves the job on 
 
   python3 tools/gemini/pool.py --dry           what it would do now; changes nothing
   python3 tools/gemini/pool.py                 one round
-  python3 tools/gemini/pool.py --watch 60 335  a round every 2 min; ends after 60 min with nothing open (exit 9 = time is
+  python3 tools/gemini/pool.py --watch 60 335  a round about every 1.5 min; ends after 60 min with nothing open (exit 9 = time is
                                                up and jobs are still open: the workflow starts the next watcher)
   python3 tools/gemini/pool.py --start         start the dispatcher on GitHub if none is running
   python3 tools/gemini/pool.py --hello 1 2 3   ask these Geminis for the sign-in job; a Gemini gets work only after it answers
 
 Runs in .github/workflows/gemini-pool.yml, one at a time. Memory: Drive CAIIB/_gemini/pool/state.json. Each Gemini's own
 list, which it reads after every job and in its hourly backup: CAIIB/_gemini/pool/jobs_G<n>.md. Settings: pool.json."""
-import datetime as dt, json, os, re, smtplib, ssl, subprocess, sys, tempfile, time, urllib.request
+import concurrent.futures as cf, datetime as dt, json, os, re, smtplib, ssl, subprocess, sys, tempfile, time, urllib.request
 from email.message import EmailMessage
 from pathlib import Path
 
@@ -77,10 +77,14 @@ def requests_in(files, box=(), done=()):
 
 def scan(days=2):
     age = ('--max-age', f'{days}d', '--fast-list'); jobs = {}; now = time.time()
-    box = [(f['Path'].rpartition('/')[2], f['t']) for f in ls('CAIIB/_gemini/stage_outbox', '-R', *age)]
-    done = {f['Path'].split('/')[0] for f in ls('CAIIB/_gemini/stage_reports', '-R', '--include', '*/DONE.md')}
-    for p in CFG['projects']:
-        for d, n, t, i, a, ai, w in requests_in(ls(p['root'], '-R', '--include', p['glob'], *age), box, done):
+    with cf.ThreadPoolExecutor(8) as ex:  # side by side: one after another took a minute
+        box = ex.submit(ls, 'CAIIB/_gemini/stage_outbox', '-R', *age)
+        done = ex.submit(ls, 'CAIIB/_gemini/stage_reports', '-R', '--include', '*/DONE.md')
+        trees = [(p, ex.submit(ls, p['root'], '-R', '--include', p['glob'], *age)) for p in CFG['projects']]
+    box = [(f['Path'].rpartition('/')[2], f['t']) for f in box.result()]
+    done = {f['Path'].split('/')[0] for f in done.result()}
+    for p, tree in trees:
+        for d, n, t, i, a, ai, w in requests_in(tree.result(), box, done):
             if t < now - days * 86400: continue
             slug = d.split('/')[0]
             home = next((g for k, g in p.get('home_prefix', {}).items() if slug.startswith(k)), p['home'])
@@ -264,7 +268,8 @@ def round_(dry=False):
     open_ = [k for k, j in jobs.items() if not j['answered'] > j['asked']]
     if dry: return len(open_)
     if json.dumps(st, sort_keys=True) != before or acts:
-        for g in CFG['geminis']: put(f'{POOL}/jobs_G{g}.md', list_text(g, jobs, st, now))
+        with cf.ThreadPoolExecutor(3) as ex:
+            list(ex.map(lambda g: put(f'{POOL}/jobs_G{g}.md', list_text(g, jobs, st, now)), CFG['geminis']))
         put(f'{POOL}/state.json', json.dumps(st, indent=1))  # before the mails: a crash must not send them twice
         ids = {f['Name']: f['ID'] for f in ls(POOL)}
         for kind, k, g in acts:
@@ -291,7 +296,7 @@ def main(a):
         except Exception as e: print(f'round failed, trying again: {e}', file=sys.stderr); left = left or 1
         if left: busy = time.time()
         if time.time() - busy > idle * 60: return print('nothing open: done')
-        sys.stdout.flush(); time.sleep(120)
+        sys.stdout.flush(); time.sleep(60)
     if left: sys.exit(9)
 
 
