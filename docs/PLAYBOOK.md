@@ -850,6 +850,13 @@ are OFL; ElevenLabs takes only from the paid plan; nothing copied from coaching 
 
 **11. Our upload rhythm (2026-12-20).** First set at two public slots a day; the owner the same day: "max 6 per day; if Gemini produces less then less; if more, upload max 6". So six slots, 7:00 AM, 10:00 AM, 1:00 PM, 4:00 PM, 7:00 PM and 9:30 PM IST, one video a slot, each at least 1 hour after its upload. The API quota allows 5 uploads per quota day (5 × (1,600 + 50 thumbnail + 50 playlist) = 8,500 of 10,000 units), so a long run averages 5 a day unless Google raises the quota (audit form). Volume is not what the inauthentic-content policy judges; distinct lessons are (point 1). `videos.update` replaces the whole status object: send embeddable and publicStatsViewable with it, or they switch off (seen on S00). A brand-new playlist answers 409 for a few seconds. First comments: GitHub job `youtube-comments` every 30 minutes; the owner pins them.
 
+**12. Rule updates to public videos (owner, 2026-12-22: "make it standard and build the rule list").** YouTube cannot swap a video's file: a corrected copy is a new upload with a new link. So the size of the change decides:
+- *Small* (a rate moves): correct the description, post a comment; the owner pins it.
+- *Medium* (a limit or period changes): the same, plus a short "What changed" video.
+- *Big* (the rule is replaced and the lesson teaches it wrongly): re-voice only the changed lines, render again, upload the new version; it takes the old one's place in the playlist; the old title gets "(old rules, see new version)" and a link. The old copy stays public until memberships open, because private, unlisted and deleted videos do not count towards public watch hours.
+- *Rhythm*: January (rules to 31 Dec, for May/June) and July (rules to 30 June, for Nov/Dec), each with one "All rule changes for this exam" video per subject (BFM: U01).
+- *Finding the lessons*: `python3 tools/check/rule_index.py --find <RBI id or words>` lists every lesson that cites a rule and marks the uploaded ones; the full list is `research/bfm/rule_index.md` (run it with no option after a fact sheet changes). A lead, not proof: also search the key figure.
+
 ## 8. Drive: where media lives (2026-11-19)
 - **Why**: git is for text that changes and gets reviewed. Audio, renders and PDFs are big, binary and replaced
   whole; in git they bloat every clone forever. Cloud containers are wiped, so media must live somewhere durable that
