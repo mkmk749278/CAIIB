@@ -3,6 +3,8 @@
 
   publish.py <ID> [--dry]          master from Drive BFM/<ID>/renders/master_1080p60.mp4 → upload private with publishAt,
                                    thumbnail, module playlist; recorded in tools/youtube/schedule.json (commit it)
+  publish.py replace <ID> [--dry]  a corrected master for a video that is NOT public yet: upload it in the same slot (the next
+                                   free one if under LEAD hours away), then unschedule the old copy, which stays private
   publish.py adopt <ID> <videoId>  schedule an already-uploaded private video (S00) in the next slot
   publish.py comments              post the saved first comment on every video that has gone public (owner pins it)
   publish.py status                the schedule
@@ -66,7 +68,8 @@ def quota_day(t):
 
 def uploads_today(s):
     q = quota_day(now())
-    return sum(1 for v in s['videos'].values() if v.get('uploadedAt') and quota_day(
+    every = [v for v in s['videos'].values()] + s.get('replaced', [])
+    return sum(1 for v in every if v.get('uploadedAt') and quota_day(
         dt.datetime.fromisoformat(v['uploadedAt'])) == q)
 
 
@@ -183,24 +186,47 @@ def set_thumb(vid, jpg):
             raw=open(jpg, 'rb').read(), method='POST', headers={'Content-Type': 'image/jpeg'})
 
 
-def publish(ID, dry=False):
+def retire(s, old):
+    """The replaced copy: no longer scheduled, out of the playlist, kept private (never deleted here)."""
+    yt.call(yt.API + 'videos', {'part': 'status'}, method='PUT', body={'id': old['videoId'], 'status': {
+        'privacyStatus': 'private', 'selfDeclaredMadeForKids': False, 'containsSyntheticMedia': False, **OPEN}})
+    st = yt.call(yt.API + 'videos', {'part': 'status', 'id': old['videoId']})[1]['items'][0]['status']
+    if st['privacyStatus'] != 'private' or st.get('publishAt'):
+        sys.exit(f"old copy {old['videoId']} is still scheduled: {st}")
+    for pid in s['playlists'].values():
+        for it in yt.call(yt.API + 'playlistItems', {'part': 'id', 'playlistId': pid, 'videoId': old['videoId']})[1]['items']:
+            yt.call(yt.API + 'playlistItems', {'id': it['id']}, method='DELETE')
+    print(f"old copy https://youtu.be/{old['videoId']}: unscheduled, private")
+
+
+def publish(ID, dry=False, replace=False):
     s = load()
-    if ID in s['videos'] and s['videos'][ID].get('videoId') and not dry:
+    old = s['videos'].get(ID) if replace else None
+    if replace:
+        if not old:
+            sys.exit(f'{ID}: nothing uploaded to replace')
+        st = yt.call(yt.API + 'videos', {'part': 'status', 'id': old['videoId']})[1]['items'][0]['status']
+        if st['privacyStatus'] != 'private':
+            sys.exit(f"{ID} is already {st['privacyStatus']}: not replaced")
+    elif ID in s['videos'] and s['videos'][ID].get('videoId') and not dry:
         sys.exit(f"{ID} already uploaded: {s['videos'][ID]}")
     m, desc = texts(ID)
     work = os.path.join(ROOT, '.cache/yt', ID)
     os.makedirs(work, exist_ok=True)
     jpg = thumb(ID, m, os.path.join(work, 'thumb.jpg'))
     slot = next_slot(s)
+    if old:
+        own = dt.datetime.fromisoformat(old['publishAt'].replace('Z', '+00:00')).astimezone(IST)
+        slot = own if own >= now() + dt.timedelta(hours=LEAD) else slot
     print(f"{ID}: {m['title']}\nslot {slot:%d %b %Y %I:%M %p} IST\n---\n{desc}\n---\nthumb {jpg}")
     if dry:
         return
     if uploads_today(s) >= MAX_UPLOADS_PER_DAY:
         sys.exit(f'{MAX_UPLOADS_PER_DAY} uploads already this quota day; run again after 1:30 PM IST')
     mp4 = os.path.join(work, 'master_1080p60.mp4')
-    if not os.path.exists(mp4):
-        subprocess.run([os.path.join(ROOT, 'tools/drive/drive.sh'), 'pull', f'BFM/{ID}/renders', work],
-                       check=True, env={**os.environ, 'GDRIVE_INCLUDE': 'master_1080p60.mp4'})
+    # always ask Drive: a corrected master must win over an old local copy (rclone skips an identical file)
+    subprocess.run([os.path.join(ROOT, 'tools/drive/drive.sh'), 'pull', f'BFM/{ID}/renders', work],
+                   check=True, env={**os.environ, 'GDRIVE_INCLUDE': 'master_1080p60.mp4'})
     body = {'snippet': {'title': m['title'], 'description': desc, 'tags': m['tags'], 'categoryId': '27',
                         'defaultLanguage': 'en', 'defaultAudioLanguage': 'en'},
             'status': {'privacyStatus': 'private', 'publishAt': utc(slot), 'selfDeclaredMadeForKids': False,
@@ -214,7 +240,11 @@ def publish(ID, dry=False):
     vid = v['id']
     s['videos'][ID] = {'videoId': vid, 'title': m['title'], 'publishAt': utc(slot), 'uploadedAt': now().isoformat(),
                        'pinned': m.get('pinned'), 'comment': None}
+    if old:
+        s.setdefault('replaced', []).append({'id': ID, **old})
     save(s)
+    if old:
+        retire(s, old)
     set_thumb(vid, jpg)
     add_to_playlist(s, ID, vid)
     print(f'uploaded https://youtu.be/{vid}, public at {slot:%d %b %I:%M %p} IST')
@@ -286,5 +316,7 @@ if __name__ == '__main__':
         comments()
     elif a[0] == 'status':
         status()
+    elif a[0] == 'replace':
+        publish(a[1], dry='--dry' in a, replace=True)
     else:
         publish(a[0], dry='--dry' in a)

@@ -148,7 +148,7 @@ Source: https://www.iibf.org.in/documents/RulesSyllabus/2026/FlagshipCourses/60%
   sub-points, kinds of worked sums and kinds of questions; **no wording, examples, numbers, tables or questions
   copied; no fact taken from it** (it is written to rules of about 2022, before FEM-EIGS 2026, the 2025 RBI Directions,
   the 2026 ECB framework, ISBP 821). Its out-of-date figures are likely wrong options, so they become trap cards. PDF
-  and text in Drive `BFM/_downloads/iibf_book/`, never in git; `tools/research/book_unit.py <unit>`; how a review uses
+  and text in private Drive folder (My Drive, outside the link-shared CAIIB; moved 2026-12-22) `IIBF_books/`, never in git; `tools/research/book_unit.py <unit>`; how a review uses
   it: `research/bfm/depth/iibf_book.md`.
 
 ## 4c. The content method in layers (2026-11-20)
@@ -492,6 +492,15 @@ PASS, one real notes-over-scene spot (5:05), one real clip (the 0:12 kicker touc
 a chip highlight or a grid redrawing, which pixel counts cannot tell from a real card landing on a card, so preflight
 puts the top eight moments on a contact sheet (`cards_review.png`, before / at / after) to look at, and marks it REVIEW,
 never FAIL.
+**Pauses sit in the real silence (2026-12-22).** Gemini, watching A15 r2 with sound, heard "One … [pause] … hundred per cent".
+`stage_audio.py` cut between lines halfway between whisper's word times, which can be half a second off, so the first
+syllable of an answer (or the last of a question) landed on the wrong side of the pause: 163 pauses in A00–A19.
+`tools/stage/fix_holds.py` now moves each cut into the nearest real quiet run (track length unchanged) and `stage_audio.py`
+runs it on every new track; lines it marks CHECK need an ear. A12–A19 tracks are fixed (old ones kept as
+`master_pre_holds.wav`), and so are the A12–A14 masters (sound swapped, picture copied). A00–A12 as uploaded keep the
+flaw: YouTube cannot replace a video's file. The same review found a sentence ElevenLabs had misread in A15 (N049), which the
+word check had missed: **Gemini's full watch with sound is a real gate, keep it.**
+
 ## 5f. Voice: ElevenLabs, and the open voices we tested (2026-11-20)
 - **Decision:** ElevenLabs v3 is the course voice (owner: "still ElevenLabs is the top notch… we can't compromise on
   quality"). The owner generates each part as one take on the phone. **Licence:** only audio made on a paid plan may

@@ -19,9 +19,11 @@ Usage:
 import difflib, glob, json, os, re, subprocess, sys, tempfile
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-sys.path[:0] = [os.path.join(ROOT, 'tools', 'video'), os.path.join(ROOT, 'tools', 'voice')]
+sys.path[:0] = [os.path.join(ROOT, 'tools', 'video'), os.path.join(ROOT, 'tools', 'voice'),
+                os.path.join(ROOT, 'tools', 'stage')]
 from voice_blocks import parse  # noqa: E402  same spoken text as the voice page the owner read
 from cut_lines import script_holds, toks  # noqa: E402
+from fix_holds import fix as fix_holds  # noqa: E402  every pause into the real silence
 
 FPS = 30
 LEAD_IN = 0.5
@@ -201,6 +203,7 @@ def build(lid, parts_dir, words_dir, out_dir):
     print('\n'.join(report), flush=True)
     if drift > 0.05:
         sys.exit(f'{lid}: master length and word timeline disagree by {drift:.3f} s')
+    fix_holds(out_dir)
 
 
 if __name__ == '__main__':

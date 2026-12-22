@@ -4,8 +4,8 @@ Added 2026-11-26. The owner bought the official book and shared a scan: *Bank Fi
 Macmillan Education, **first edition 2023** (ISBN 978-93-5666-028-1), 773 pages, 31 units.
 
 ## Where it is
-- PDF: Drive `BFM/_downloads/iibf_book/BFM_IIBF_2023.pdf` (the owner's upload is also in their My Drive).
-- Text (pdftotext -layout of the scan's text layer): Drive `BFM/_downloads/iibf_book/bfm.txt`.
+- PDF: private Drive folder (My Drive, outside the link-shared CAIIB; moved 2026-12-22) `IIBF_books/BFM_IIBF_2023.pdf` (the owner's upload is also in their My Drive).
+- Text (pdftotext -layout of the scan's text layer): private Drive folder (My Drive, outside the link-shared CAIIB; moved 2026-12-22) `IIBF_books/bfm.txt`.
 - **Neither goes into git.** It is copyrighted, and the owner's copy is for our own study.
 - `python3 -I tools/research/book_unit.py <unit> [--toc | --grep WORD]` prints one unit (it pulls the text into
   `.cache/iibf_book/` the first time). Units are our syllabus ids: A1–A10, B1–B8, C1–C7, D1–D6 (book Units 1–31,
