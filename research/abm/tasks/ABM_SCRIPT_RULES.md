@@ -39,3 +39,9 @@ Learners: bank officers, tired, at night, on a phone, first attempt, exam in May
 - What you are unsure of.
 
 Everything in our own words. Name in the first file that part 2 follows. Work to the end without asking the owner, then wake Claude.
+
+## Added after B01 r1 (22 December 2026)
+- Every idea first happens to somebody in the story, then gets its name. A chapter that is a row of names or definitions is a draft, not a class.
+- A case has exactly one right answer to each question; say why the near miss is wrong.
+- A question of the round may not repeat a check, a trap card or the case.
+- Do not finish early: read the model again after your first draft and compare chapter by chapter.
