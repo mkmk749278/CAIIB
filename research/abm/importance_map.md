@@ -1,7 +1,7 @@
 # ABM importance map, v1: web pages and class captions (2026-12-22)
 
 Built by `tools/research/abm_bank.py`: 5,816 recalled rows from 192 pages and videos; 356 old-syllabus rows left out; repeats joined →
-**3,931 distinct questions** in `recalls/bank.csv`. Recalls are leads: every answer is checked in the primary text before a lesson uses it. Many videos
+**3,918 distinct questions** in `recalls/bank.csv`. Recalls are leads: every answer is checked in the primary text before a lesson uses it. Many videos
 name no exam, so a sub-topic can matter more than its cycle count shows.
 
 Rows per exam: 2019-06 6, 2020-12 69, 2021-06 40, 2021-12 204, 2022-06 171, 2022-12 167, 2023-06 398, 2023-12 344, 2024-06 321, 2024-12 576, 2025-06 551, 2025-12 427, 2026-06 752, 2026-12 921, unknown 869.
@@ -76,29 +76,29 @@ Never recalled: A6.11
 
 | Tier | Sub-topic | Exams | Sources | Questions | Lesson |
 |---|---|---|---|---|---|
-| A | B3.1 Human Behaviour and Individual Differences | 13 | 86 | 101 | B06 |
-| A | B3.4 Theories of Motivation and their Practical Implications | 13 | 79 | 55 | B08 |
-| A | B4.2 Reward and Compensation System | 13 | 42 | 53 | B10 |
+| A | B3.1 Human Behaviour and Individual Differences | 13 | 88 | 103 | B06 |
+| A | B3.4 Theories of Motivation and their Practical Implications | 13 | 84 | 59 | B08 |
+| A | B4.2 Reward and Compensation System | 13 | 42 | 57 | B10 |
 | A | B1.1 The Perspective | 11 | 44 | 25 | B01 |
-| A | B2.2 Learning and Development – Role and Impact of Learning | 11 | 44 | 22 | B03 |
-| A | B2.5 Self-Development | 11 | 31 | 22 | B04 |
+| A | B2.2 Learning and Development – Role and Impact of Learning | 11 | 49 | 27 | B03 |
 | A | B3.3 Diversity at Workplace and Gender Issues | 11 | 43 | 37 | B07 |
 | A | B1.2 Relationship between HRM & HRD and their Structure and Functions | 10 | 42 | 25 | B01 |
-| A | B2.3 Attitude Development | 10 | 46 | 35 | B04 |
-| A | B2.4 Career Path Planning | 10 | 27 | 18 | B05 |
-| A | B3.5 ‘Role’ : Its Concept & Analysis | 10 | 42 | 33 | B09 |
+| A | B2.4 Career Path Planning | 10 | 27 | 19 | B05 |
+| A | B3.5 ‘Role’ : Its Concept & Analysis | 10 | 47 | 44 | B09 |
 | A | B5.1 Appraisal Systems | 10 | 62 | 39 | B11 |
-| A | B1.3 Role of HR Professionals | 9 | 37 | 21 | B02 |
+| A | B1.3 Role of HR Professionals | 9 | 38 | 22 | B02 |
 | A | B2.1 HRD and its Subsystems | 9 | 23 | 11 | B03 |
 | A | B3.2 Employees Behaviour at Work | 9 | 31 | 34 | B06 |
 | A | B4.1 Employees’ Feedback | 9 | 31 | 20 | B10 |
+| A | B2.3 Attitude Development | 8 | 29 | 12 | B04 |
 | A | B6.6 Conflict Resolution | 8 | 24 | 14 | B14 |
 | A | B6.1 Conflict: Concept & Definition | 8 | 19 | 9 | B13 |
+| A | B2.5 Self-Development | 7 | 21 | 9 | B04 |
 | A | B7.5 e–HRM | 7 | 18 | 9 | B15 |
 | A | B5.3 Counselling | 7 | 16 | 11 | B12 |
 | A | B6.2 Characteristics of Conflict | 7 | 14 | 11 | B13 |
 | B | B1.4 Strategic HRM | 6 | 31 | 17 | B02 |
-| B | B2.6 Talent Management | 6 | 38 | 18 | B05 |
+| B | B2.6 Talent Management | 6 | 40 | 18 | B05 |
 | B | B1.5 Development of HR Functions in India | 6 | 19 | 15 | B02 |
 | B | B6.8 Negotiation Skills for Resolution of Conflicts | 4 | 18 | 5 | B14 |
 | B | B6.7 Conflict Management | 6 | 13 | 5 | B14 |
@@ -109,7 +109,7 @@ Never recalled: A6.11
 | B | B6.4 Reasons for Conflict | 4 | 7 | 5 | B13 |
 | B | B2.7 Succession Planning | 4 | 5 | 2 | B05 |
 | B | B7.2 HR Information and Database Management | 4 | 5 | 4 | B15 |
-| C | B7.7 Knowledge Management | 3 | 12 | 7 | B16 |
+| C | B7.7 Knowledge Management | 3 | 13 | 9 | B16 |
 | C | B7.3 Human Resource Information System (HRIS) | 3 | 7 | 5 | B15 |
 | C | B7.4 Human Resource Management System (HRMS) | 3 | 7 | 4 | B15 |
 | C | B6.3 Types of Conflicts | 2 | 7 | 4 | B13 |
@@ -241,12 +241,11 @@ Never recalled: D3.6, D4.8, D5.6
 | Exams | Sources | Lesson | Question |
 |---|---|---|---|
 | 8 | 18 | B08 | Definition of Vroom's expectancy theory of motivation |
+| 7 | 19 | B08 | What is the order of needs in Maslow's hierarchy theory of motivation? |
 | 7 | 17 | D02 | True/false question on the duties of a Chief Compliance Officer (CCO) |
-| 7 | 16 | B08 | What is the order of needs in Maslow's hierarchy theory of motivation? |
 | 6 | 16 | C03 | Case study on Priority Sector Lending (PSL) classification was asked. |
 | 6 | 15 | B11 | Case study on performance appraisal (meaning and steps of appraisal). |
-| 6 | 10 | B04 | Who proposed the Johari Window model? (listed on separate line) |
-| 6 | 9 | B08 | Role of hygiene and maintenance factors in Herzberg's two-factor theory |
+| 6 | 12 | B08 | Question on Herzberg's two-factor theory (motivating factors vs hygiene factors) was asked. |
 | 5 | 12 | C25 | Case study on NPA (Non-Performing Assets) |
 | 5 | 11 | C10 | Question on net working capital (current assets minus current liabilities) |
 | 4 | 7 | C11 | Question on maximum permissible bank finance (MPBF) limit for first and second methods. |
@@ -280,3 +279,4 @@ Never recalled: D3.6, D4.8, D5.6
 | 2 | 6 | C03 | Question on calculation of Adjusted Net Bank Credit (ANBC). |
 | 2 | 6 | C10 | A company has current assets of Rs 660 lakh and a current ratio of 2:1. Calculate its Net Working Capital (NWC). |
 | 2 | 5 | A14 | Case study on standard error (listed in Case Studies section) |
+| 2 | 5 | A03 | Calculation of arithmetic mean from raw data and frequency distribution |

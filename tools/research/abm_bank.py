@@ -25,12 +25,19 @@ MOVE = {'COO receives customer feedback about slow response': 'B2.2', 'newly app
     'faces headwinds from Bangladesh imports': 'C7.2', 'BATNA': 'B6.8', 'First stage of money laundering': None,
     'Periodic KYC updation interval': None, 'resolution framework applies to stressed MSMEs': 'C9.7'}
 
+# questions filed under attitude / self-development (B2.3, B2.5) that belong to another topic (found by the B04 script's proof)
+REFILE = [('Johari', 'B2.5'), ('PQR Bank', 'B4.2'), ('ompensation', 'B4.2'), ('Role Analysis Technique|role ambiguity|role occupant|take charge of the new role', 'B3.5'),
+          ('Pareek and Rao', 'B1.3'), ('Erikson|life stage|Type A', 'B3.1'), ('job enlargement|Maslow|Vroom|Alderfer|Herzberg', 'B3.4'),
+          ('[Jj]ob analysis|[Jj]ob [Dd]escription|qualifications and experience required', 'B3.5'), ('[Kk]nowledge management', 'B7.7'),
+          ('learning theor|training evaluation|earning and development|adult learning', 'B2.2'), ('attrition|talent management', 'B2.6'), ('career anchor', 'B2.4'), ('Rabble', 'B1.1')]
+
 rows = []
 for f in sorted(glob.glob(R + 'recalls/recalls_*.csv')):
     for r in csv.DictReader(open(f)): rows.append({**r, 'file': f[-6:-4]})
 for r in rows:
     for k, v in MOVE.items():
         if k in r['question']: r['syllabus_id'] = v or 'out'
+    if r['syllabus_id'].strip() in ('B2.3', 'B2.5'): r['syllabus_id'] = next((v for k, v in REFILE if re.search(k, r['question'])), r['syllabus_id'])
 old = [r for r in rows if not re.fullmatch(r'[ABCD]\d+\.\d+', r['syllabus_id'].strip())]
 groups = collections.defaultdict(list)
 for r in rows:
