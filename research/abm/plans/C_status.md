@@ -33,3 +33,5 @@ Three classes read against the plans; every time mark exists. Its 24 additions b
 - Its Part 3 (17 wrong or old statements) is our trap list for this module.
 - **C03 split (23 Dec 2026)**: C03 = priority sector only; **C03b = exposure limits and forbidden loans** (r1 put both in one class: a rulebook read aloud). C04 opens on C03b's homework, same words as the plan's C03 homework.
 - **C04 split (23 Dec 2026)**: C04 = set of accounts, concepts, stock valuation; **C04b = opinions, CARO, standards, Ind AS, books, tax audit**. C05 opens on C04b's homework (= the plan's C04 homework).
+
+- **C09 (23 Dec 2026)**: a brother-in-law is not a "relative" (s. 2(77), Rule 4 of the Definitions Rules 2014: closed list), and the voting bar in the second proviso to s. 188(1) does not apply to private companies (G.S.R. 464(E), 5 June 2015, with the filing condition of 13 June 2017); read in ca2013.com's text, 23 Dec 2026: compare with India Code before the lock. A common director: not related under Ind AS 24 para 11, but related under s. 2(76)(iv) if the other is a private company.
