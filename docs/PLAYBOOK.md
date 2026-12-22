@@ -899,6 +899,22 @@ are OFL; ElevenLabs takes only from the paid plan; nothing copied from coaching 
   `pkg install -y gh rclone && { gh auth status >/dev/null 2>&1 || gh auth login -h github.com -p https -w; } && rclone authorize drive | grep -o '{"access_token".*}' | gh secret set GDRIVE_RCLONE_TOKEN -R mkmk749278/CAIIB && gh secret list -R mkmk749278/CAIIB`
   Same as the Creator repo's render workflows. **Measured 2026-11-19** (Incoterms, 17:22 at 720p): one runner
   20 min; 6 runners + sound runner 6.5 min, same length (1042.2 s), clean decode, -16.3 LUFS. The cloud session itself uses the environment variable of the same name.
+- **What we have (owner, 2026-12-22: "every repo has to know what's actually we have").** The one list is in Drive `Radar/where_we_are.md`, COMMON section, which every
+  project's session prints with `scripts/radar.sh pull`: accounts, server, runners, phone, and which set-up fits which job. Never copied into a public repo. Until this day
+  the pull came back empty without a word, because the environment's `GDRIVE_CLIENT_*` belonged to another token; CAIIB's script now uses the key inside the token and stops loudly.
+- **Phone worker v3 (built 2026-12-22): `tools/phone/studio_worker.sh`, installed with `tools/phone/install_worker.sh <commit>`.** Why: v2 ran one job at a time, so a big film
+  download held up the message that wakes a session; a lost Drive sign-in stopped every project silently; and a second wake-up within 5 minutes was marked done without being sent.
+  Two lanes: *quick* (`notify_claude`, `ping`, `gh_workflow`, every 20 s) and *heavy* (`fetch_*`, `upload_vo`: one YouTube download at a time, more gets the phone throttled).
+  A job is claimed by moving it `pending/` → `running/`; after a restart unfinished jobs go back, except a workflow start (it may have run: → `failed/`, look before repeating).
+  Each lane has its own copy of the Drive settings; Drive is tested every round and the phone gets one alert when it refuses. A second wake-up waits its turn. Old job files work unchanged.
+  Which projects it serves and where their files go: Drive `Studio-Queue/worker/routes.tsv` (private, never in this public repo); a change there needs the installer line again.
+  New job: `{"action":"fetch_captions","repo":"CAIIB","slug":"abm","list":"research/abm/…tsv","dest":"ABM/_downloads/…"}`; it takes 10 videos at a time and gives way to film jobs.
+  Not taken from Gemini's proposal: a separate uploader (each project's script uploads its own), tmux windows, Wi-Fi rules.
+- **Replacing the Google Drive key (2026-12-22): `tools/phone/google_key.py`.** New Desktop client in our Google Cloud project → JSON in Downloads → one line on the phone: one sign-in moves the
+  phone's remotes, CAIIB's and Margin of Error's GitHub secrets, and puts the three Claude-environment lines on the clipboard. The three values always change together. Other projects' GitHub
+  secrets are only listed (some of their workflows read the token without a key). Delete the old key only after every place is checked. Reason: the environment held a key and a token that did not match.
+- **Phone Drive repair (2026-12-22):** `curl -sL …/main/tools/drive/termux_fix_drive.sh | bash` copies a working sign-in on the phone (Margin of Error's, on our own Google
+  key) into the broken `creator` remote, or signs in again through our own key. The studio worker uses the same remote, so a lost sign-in stops every project's jobs.
 - **Phone lost its Drive sign-in (2026-12-22):** "empty token found" on every upload while the script said YouTube was busy. The script now tests Drive first, signs in
   again by itself, uploads what is already on the phone, and stops at once if Drive fails.
 - **Phone (Termux) for what the cloud cannot reach (2026-11-20).** YouTube refuses the cloud container ("Sign in to
@@ -948,8 +964,33 @@ every YouTube upload (it adds "Watch this moment"), then update the page.
 **Web address and going live (owner, 2026-12-22: "we do buy it after Jan 1st; meanwhile we do continue with all setup").** Name: officeros.in (free on 22 Dec per the .in
 register; officeros.com was taken in 2022). Hostinger's own page: ₹1,799 for 3 years, then ₹899 a year; tax may be extra; the owner buys it himself, domain only. The app
 now installs on a phone and works with no internet: `python3 tools/app/build.py` makes the web copy in `.cache/app_dist/` (public files only, one version for the
-whole set, refuses faulty questions); `firebase.json` holds the hosting settings. Proposed host: Firebase free plan (Google login on the same account later; free up to 10 GB stored and
-360 MB sent a day). Before launch: year-end rule check of every question, owner's OK, and a privacy page that matches any login added.
+whole set, refuses faulty questions); `firebase.json` holds the hosting settings. Host: Cloudflare, where the owner already has an account (free website hosting, and it runs luminapp.org's
+records); Firebase only when login comes, as a new project, never Lumin's. The Play Console account is already paid for, so the Android app needs no new account. Before launch: year-end rule check of every question, owner's OK, and a privacy page that matches any login added.
+
+**How the app is tested (owner, 2026-12-22: "take reviews on app tests from Gemini; upgrade or make a new skill").** Two halves, and both must pass before students see a paper.
+(1) The machine walk, `tools/app/test/walk.py <built app>`: a student on three phone sizes answers all 100 questions, tries every wrong option and every usual wrong figure, keys
+all sums on the app's calculator, reloads, goes offline; about 90 s, first full run PASS (its one early "fault", the pass-line label, was the walk's own mistake). (2) Gemini by the
+skill `tools/gemini/skills/officeros-app-review/SKILL.md`: it sits the paper blind **before** seeing the answers, then checks every answer and reason against the rule text, runs the walk,
+and uses the app as a tired officer; it may change screens (`app.css`, `app.js`, `index.html`), never a question. Claude reads every changed line as untrusted code, checks every claim, and
+decides. Kit: `node tools/app/make_review_kit.js` → Drive `_gemini/app_kit/`; tasks are named `APP_*` and go to the BFM Gemini by the `gemini-wake` workflow; answers come back
+on PR #244. **The kit's Drive folder opens for anyone with the link: only the free paper goes there. Paid papers need a private folder first.**
+
+**No missed handoffs (owner, 2026-12-22: "once one handoff completed it has to check missed handoffs, then wait for the email trigger").** A Gemini email trigger sees only new mail, and a job sent while it is busy or before the
+trigger exists is lost until the hourly sweep. So `tools/gemini/open_jobs.py` works out every unanswered request from Drive and keeps `_gemini/OPEN_JOBS_BFM.md` and `OPEN_JOBS_ABM.md`, refreshed by every tool that sends or pulls a
+request. Every request now ends with: mark the job as started, answer, open the list, do the oldest open job, repeat; stop only when it is empty. The same command shows Claude which answers it has not pulled.
+
+**The full app (owner, 2026-12-22: "Make the proper full app, we do make connection later").** Four tabs. *Today*: carry on the class where it stopped, cards due, test waiting, exam date with
+classes needed a week, study days. *Classes*: all 73 BFM classes by module; public ones play inside the app in YouTube's own player (chapters, place kept, finished mark), the rest show their opening time or
+"Being made". *Tests*: the mock test as before. *Revise*: cards due after 1, 3, 7, 16, 35 days; a class's cards arrive when it is finished, and every question answered wrong becomes a card. Code: `study.js`
+(new screens), `cards.js` (question and answer pairs taken from the reviewed class scripts, 37 for A00–A05 so far: add 5–7 per class, always at the end of its class), `course.js` made by
+`tools/app/course.py` (**run after every YouTube upload**, with `mock_links.py`). YouTube is contacted only after Play is pressed. `walk.py --only study|exam|coach|misses|offline` runs one part; run them side by side.
+Login, payment and paid subjects are not shown until they exist.
+
+**Streaming plan (2026-12-22, prices read on the providers' own pages; nothing bought).** Free BFM: YouTube's player inside the app, free, adapts to the network. Never put a YouTube video behind payment. Paid subjects: our
+own files in Cloudflare R2 as HLS in 360p / 480p / 720p / 1080p (made on our runners), short-lived signed links from a Worker, the student's name moving on the picture, offline in the Android app (encrypted app storage).
+R2: 10 GB free, then $0.0185 / GB-month from 1 Jan 2027, no charge for data sent; Workers free to 100,000 requests a day, then $5 a month. Cloudflare's terms bar serving video through its plain CDN and name its Developer
+Platform as the paid route, so video goes from R2, not from Pages. Others, for one student watching a 31-hour subject once (about 8 GB at 1080p): Cloudflare Stream about $1.90 plus $10 a month storage; Bunny about $0.25 in Asia; Bunny's
+full DRM $99 a month. DRM only if copying becomes a real loss: nothing stops a second phone filming the screen. Before choosing, test start time and stalls from the owner's phone on mobile data.
 
 **Order.** Preview with ten questions (done 2026-12-22) → full 100-question paper across all four modules, independently reviewed (done 2026-12-22) →
 web address and hosting (owner's go) → login, only once there is something to save across devices.

@@ -82,6 +82,11 @@ A phone held sideways shows the frame about 69 mm tall: small type is unreadable
    **When the question has options (A–D, Bank A vs Bank B, statements), every option looks the same until the reveal:**
    same border, same colour, no glow, no 'beat' that lights one card. A generic card-cycling beat must skip holds
    (A03 r3, 2026-12-20: the beat lit option A during a pause, and Bank A, the answer, was styled gold before its reveal).
+   **During a pause the screen holds only what the voice has already said in the question; a figure, rate or rule the student
+   must remember is a `?`** (A15b r1, 2026-12-22, five slips the checks cannot see: "A/B/D True, Opt-C False?", "90 : 10",
+   "2/3 Share", "+4m", "+1m"). "Which is not true" questions use `UI.svgFourOptions` (A15b `shared.js`): four boards in one
+   colour, each lit as the voice reads it. Before zipping, look at a frame inside every long pause and ask: could I answer
+   from this screen alone?
 5. **Traps:** write the wrong belief, then strike it in coral on the exact word that corrects it.
 6. Each concept ends on a clean 2–4-word anchor held 2–3 s.
 7. Numericals: direction first (should the number go up or down?), then one line per spoken step, earlier lines dimmed;
@@ -125,6 +130,8 @@ video/stage/<ID>/
   second READY for a round that already has one (`<ID>_r<N>_READY.md` in `stage_outbox/` or `stage_outbox/done/`,
   or `<ID>_r<N>_READY_noted.md` in the reports folder). The handoff file `CAIIB/_gemini/handoff/STAGE_<ID>/to_gemini.md`
   is the authority on what a lesson needs now; if it says DONE, stop.
+- **Never stop with a job waiting (owner, 2026-12-22).** Before a run ends, open `CAIIB/_gemini/OPEN_JOBS_BFM.md` fresh: it lists
+  every request still unanswered, oldest first, email or no email. Do the oldest, open the list again, and end only when nothing is open.
 - **Round loop (Drive bridge, works in your scheduled runs; no GitHub connection needed):**
   0. **Preflight first (owner, 2026-12-19: aim for one render per lesson).** Download
      `CAIIB/_gemini/stage_kit/stage_kit.zip` fresh and follow its `README_PREFLIGHT.md`: run the project's own

@@ -121,9 +121,52 @@
    "publishAt": "2026-12-22T07:30:00Z",
    "uploadedAt": "2026-12-21T13:42:04.959985+05:30",
    "pinned": "Quick one: domestic cost ₹95 lakh, FOB value ₹80 lakh, margin 10%. What is the packing credit limit? Answer below.",
-   "comment": null
+   "comment": "UgwUZFrE3062oRHfWYd4AaABAg"
   },
   "A12": {
+   "videoId": "eXDK8eTHPb4",
+   "title": "CAIIB BFM Module A, Class 14: Export Bill Discounting and Crystallisation Solved Step by Step",
+   "publishAt": "2026-12-22T10:30:00Z",
+   "uploadedAt": "2026-12-22T13:36:13.050237+05:30",
+   "pinned": "Quick one: a bill payable ninety days from the date of shipment is discounted. Do you add the transit period when you charge interest up front? Answer below.",
+   "comment": null
+  },
+  "A13": {
+   "videoId": "Q9hyAVEnxy8",
+   "title": "CAIIB BFM Module A, Class 15: Import Bills, Trade Credit and IDPMS for the Importer",
+   "publishAt": "2026-12-22T13:30:00Z",
+   "uploadedAt": "2026-12-22T13:36:27.288823+05:30",
+   "pinned": "Try this: an importer booked a forward contract at 86.10 and does not pay the import bill on the bank's crystallisation day. Bill selling is 86.80 and TT selling 86.65. Which rate applies, and why? Answer below.",
+   "comment": null
+  },
+  "A14": {
+   "videoId": "bxBbip4cgDs",
+   "title": "CAIIB BFM Module A, Class 16: Factoring vs Forfaiting, Gold Card, EEFC and Diamond Dollar Accounts",
+   "publishAt": "2026-12-22T16:00:00Z",
+   "uploadedAt": "2026-12-22T13:36:40.618864+05:30",
+   "pinned": "Quick one: a forfaiter commits to buy an exporter's notes and charges a commitment fee. The export deal then falls through. Does the exporter usually get that fee back? Answer below.",
+   "comment": null
+  },
+  "A15": {
+   "videoId": "Gf9sK3bOvAU",
+   "title": "CAIIB BFM Module A, Class 17: Country Risk Provisioning and ECGC Policies, Solved with Numericals",
+   "publishAt": "2026-12-23T01:30:00Z",
+   "uploadedAt": "2026-12-22T13:36:55.803702+05:30",
+   "pinned": "Quick one: a bank's total assets are ₹1,00,000 crore and its net funded exposure to a B1 country is ₹900 crore, all long-term. How much country risk provision does it need? Answer below.",
+   "comment": null
+  },
+  "A15b": {
+   "videoId": "FA5xhJo70nA",
+   "title": "CAIIB BFM Module A, Class 18: ECGC Covers for Banks (ECIB), Claim Deadlines and EXIM Bank",
+   "publishAt": "2026-12-23T04:30:00Z",
+   "uploadedAt": "2026-12-22T15:01:38.513429+05:30",
+   "pinned": "Quick one: an exporter defaults and the bank's eligible packing credit loss is ₹45 lakh, under the individual packing credit cover. How much does ECGC pay, and how much does the bank bear? Answer below.",
+   "comment": null
+  }
+ },
+ "replaced": [
+  {
+   "id": "A12",
    "videoId": "vGbStIoecNw",
    "title": "CAIIB BFM Module A, Class 14: Export Bill Discounting and Crystallisation Solved Step by Step",
    "publishAt": "2026-12-22T10:30:00Z",
@@ -131,5 +174,5 @@
    "pinned": "Quick one: a bill payable ninety days from the date of shipment is discounted. Do you add the transit period when you charge interest up front? Answer below.",
    "comment": null
   }
- }
+ ]
 }
