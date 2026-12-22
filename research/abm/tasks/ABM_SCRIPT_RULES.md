@@ -79,5 +79,5 @@ C03 and C04 came back. Every fact was right, and no student could follow them by
 6. **Laws are said once by name and year, then by a short name.** No notification numbers, paragraph numbers or rule numbers in the voice (part 2 has them), except a section number that past papers ask.
 7. **No shouting**: no "NEVER!", "STOP right here", "deadliest trap", "pure gold", "master the", "lock in". No exclamation marks. A calm teacher says "Careful here."
 8. **The people stay in the scene.** Omkar asks what a beginner asks, Vaishali answers in one or two sentences. A chapter where nobody speaks or does anything is a lecture note.
-9. **Sarang Pumps is one small company** in every lesson: paid-up capital ₹3 crore, turnover ₹42 crore unless the plan of the lesson gives another year. It never asks for hundreds of crores.
+9. **Sarang Pumps is one small company** in every lesson: its accounts stand in `story_C.md` (sales ₹20 crore, paid-up capital ₹5 crore). It never asks for hundreds of crores.
 10. **Before you save, count**: longest line (40 words or less), figures in each chapter (twelve or fewer, sums apart), lines without a person, a reason or an example (none in a row of three). Write the counts in part 2.
