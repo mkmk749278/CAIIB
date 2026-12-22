@@ -66,3 +66,18 @@ Both were good classes with one shared fault: the case and the round asked again
 - No names of researchers and years in a row. Only what past papers ask; the rest on the card.
 - Never tell the listener how many seconds they have; never "calculator ready", "lock it in", "seal", "crisp".
 - A sum with more than three calculator steps: 15 s, and the voice says once, in its own words, to stop the video if they need longer. A symbol (d, f, N) is named aloud before a question uses it. In a case, repeat the two or three numbers a question needs. No word for a table before the listener has met it.
+
+## Pace: the reason scripts come back (added 23 December, night; wins over any order that lists more)
+
+C03 and C04 came back. Every fact was right, and no student could follow them by ear: they read a rulebook aloud. The student is a counter clerk, tired, on a phone, hearing this for the first time. So:
+
+1. **One new thing to a line.** One figure, or one name, or one section. A line longer than **forty words** comes back. No line carries a list of four or more items: the list goes on the card, and the voice says what they have in common and picks the one the exam asks.
+2. **After three new facts, something happens at the desk** that uses them: somebody makes a mistake, a borrower asks, a sum. Then a check. Only then the next three.
+3. **Say why before what.** "Why does RBI stop at twenty per cent? Because if this one borrower falls, the bank must still stand." Then the figure. A figure without its reason is not taught.
+4. **Your order lists more than one class can carry? Choose.** What past papers asked is taught in the voice. What they never asked goes on a card, one card for each group, or stays in part 2. If two real subjects are left, write the first properly and say in part 2: "the rest needs a lesson b", with its list.
+5. **No revision board that reads every figure again.** At the end the learner says three or four things from memory, with a pause.
+6. **Laws are said once by name and year, then by a short name.** No notification numbers, paragraph numbers or rule numbers in the voice (part 2 has them), except a section number that past papers ask.
+7. **No shouting**: no "NEVER!", "STOP right here", "deadliest trap", "pure gold", "master the", "lock in". No exclamation marks. A calm teacher says "Careful here."
+8. **The people stay in the scene.** Omkar asks what a beginner asks, Vaishali answers in one or two sentences. A chapter where nobody speaks or does anything is a lecture note.
+9. **Sarang Pumps is one small company** in every lesson: paid-up capital ₹3 crore, turnover ₹42 crore unless the plan of the lesson gives another year. It never asks for hundreds of crores.
+10. **Before you save, count**: longest line (40 words or less), figures in each chapter (twelve or fewer, sums apart), lines without a person, a reason or an example (none in a row of three). Write the counts in part 2.

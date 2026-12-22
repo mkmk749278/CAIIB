@@ -32,3 +32,4 @@ Three classes read against the plans; every time mark exists. Its 24 additions b
 - Break-even limits (50 % / 85 %) are a rule of thumb: say so.
 - Its Part 3 (17 wrong or old statements) is our trap list for this module.
 - **C03 split (23 Dec 2026)**: C03 = priority sector only; **C03b = exposure limits and forbidden loans** (r1 put both in one class: a rulebook read aloud). C04 opens on C03b's homework, same words as the plan's C03 homework.
+- **C04 split (23 Dec 2026)**: C04 = set of accounts, concepts, stock valuation; **C04b = opinions, CARO, standards, Ind AS, books, tax audit**. C05 opens on C04b's homework (= the plan's C04 homework).
