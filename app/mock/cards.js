@@ -152,4 +152,12 @@ const CARDS = [
   ['A18', 'Can an NRI home loan be credited to his NRE account?', 'Never. And never to FCNR(B).'],
   ['A18', 'Which property can an NRI not buy, only inherit?', 'Farmland, plantations and farm houses.'],
   ['A18', 'Homes paid for in foreign exchange: sale money of how many can go abroad?', 'Two.'],
+
+  ['A19', 'ECB today: what is the borrowing limit?', 'The higher of 1 billion US dollars outstanding, or 300 per cent of net worth counted with all other debt.'],
+  ['A19', 'An option says 750 million dollars a year for ECB. Pick it?', 'No. That cap went on 16 February 2026.'],
+  ['A19', 'What is the usual minimum average maturity of an ECB?', 'Three years. A manufacturer may go for one to three years, up to 150 million dollars.'],
+  ['A19', 'Can an Indian bank give a standby LC for a customer’s ECB?', 'No. RBI-regulated entities cannot guarantee an ECB in any form.'],
+  ['A19', 'No drawdown and no repayment this month. File Form ECB 2?', 'No. It is filed only when something happens, within 7 days of the month-end.'],
+  ['A19', 'In which currency are IDRs issued, and by whom?', 'In rupees, by a foreign company, through a depository in India.'],
+  ['A19', 'Masala bond: who loses if the rupee falls?', 'The foreign investor. Principal and interest are fixed in rupees.'],
 ];
