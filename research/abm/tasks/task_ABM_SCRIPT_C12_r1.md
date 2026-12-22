@@ -2,6 +2,7 @@
 
 **Read `script_rules/ABM_SCRIPT_RULES.md` first, down to its last section (added on 23 December), and follow it to the letter**, then **`script_rules/model_script_B05.md`** for the style, `script_rules/model_script_A02.md` for the form and for how we teach a sum, and **`script_rules/story_C.md`** for the people and the file that run through this module (Drive `CAIIB/_gemini/abm_inputs/`, https://drive.google.com/drive/folders/1XcWO9O6hdGVwnU_MbPqqFd6xjFySqsoq).
 
+- **Before you write, read `script_rules/ABM_SCRIPT_RULES.md`, section "Pace" (its last section, 23 December, night), and the last sections of `story_C.md`. Before you save, run `script_rules/script_check.py` on your script: only a script for which it prints PASS is finished; paste its output at the top of part 2.**
 - Plan: lesson C12 in `gemini_ABM_PLAN_C_r1_part2.md`; status `C_status.md` and `C1_status.md` (they win over the plan); your rows in `gemini_ABM_DEPTH_C_r1.md`; bank rows of C3.5 and C3.10, wherever they were tagged.
 - A software exporter has no stock at all, only people and invoices. (Another customer.) Then a very large borrower wants everything as cash credit.
 - **Teach properly**: how a software firm is assessed (cash budget or receivables); the loan system: **13153 para 92** (`C_status.md`): limits of ₹150 crore and above, at least 60 per cent as a loan of seven days or more, export credit and inland bills left out first, with one sum by you and one by the learner.

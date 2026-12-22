@@ -2,6 +2,7 @@
 
 **Read `script_rules/ABM_SCRIPT_RULES.md` first, down to its last section (added on 23 December), and follow it to the letter**, then **`script_rules/model_script_B05.md`** for the style, `script_rules/model_script_A02.md` for the form and for how we teach a sum, and **`script_rules/story_C.md`** for the people and the file that run through this module (Drive `CAIIB/_gemini/abm_inputs/`, https://drive.google.com/drive/folders/1XcWO9O6hdGVwnU_MbPqqFd6xjFySqsoq).
 
+- **Before you write, read `script_rules/ABM_SCRIPT_RULES.md`, section "Pace" (its last section, 23 December, night), and the last sections of `story_C.md`. Before you save, run `script_rules/script_check.py` on your script: only a script for which it prints PASS is finished; paste its output at the top of part 2.**
 - Plan: lesson C31 in `gemini_ABM_PLAN_C_r1_part3.md`; status `C_status.md` and `C9_status.md` (they win over the plan); your rows in `gemini_ABM_DEPTH_C_r1.md`; bank rows of C9.6 and C9.7, wherever they were tagged.
 - One hundred and forty crore came in from the sale. Eight people stand in the queue, and each says he is first.
 - **The most asked sum of this unit. Teach properly**: the queue, person by person, each with the reason why he stands there; the secured lender whose machine is worth less than his loan; the tax office; a whole waterfall by you, then one by the learner; the fourteen days in which a secured lender must speak; then the pre-packed way for a small firm: who starts it, the votes, the days, who runs the firm meanwhile.

@@ -2,6 +2,7 @@
 
 **Read `script_rules/ABM_SCRIPT_RULES.md` first, down to its last section (added on 23 December), and follow it to the letter**, then **`script_rules/model_script_B05.md`** for the style, `script_rules/model_script_A02.md` for the form and for how we teach a sum, and **`script_rules/story_C.md`** for the people and the file that run through this module (Drive `CAIIB/_gemini/abm_inputs/`, https://drive.google.com/drive/folders/1XcWO9O6hdGVwnU_MbPqqFd6xjFySqsoq).
 
+- **Before you write, read `script_rules/ABM_SCRIPT_RULES.md`, section "Pace" (its last section, 23 December, night), and the last sections of `story_C.md`. Before you save, run `script_rules/script_check.py` on your script: only a script for which it prints PASS is finished; paste its output at the top of part 2.**
 - Plan: lesson C30 in `gemini_ABM_PLAN_C_r1_part3.md`; status `C_status.md` and `C9_status.md` (they win over the plan); your rows in `gemini_ABM_DEPTH_C_r1.md`; bank rows of C9.5, wherever they were tagged.
 - Our bank files against a company that owes it forty crore. From that day a clock runs, and Vaishali pins it on the wall.
 - **Teach properly, along one time line**: who may file and with what paper; the order of the tribunal and what stops that day; the interim professional, the claims, the committee; who votes and who only sits there; which decision needs how many votes, with one voting sum by you and one by the learner; 180, 90 and 330 days with a date sum; the plan, and what a lender who said no receives today; leaving the process: only between two moments.

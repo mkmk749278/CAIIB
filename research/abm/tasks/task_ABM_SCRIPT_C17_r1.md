@@ -2,6 +2,7 @@
 
 **Read `script_rules/ABM_SCRIPT_RULES.md` first, down to its last section (added on 23 December), and follow it to the letter**, then **`script_rules/model_script_B05.md`** for the style, `script_rules/model_script_A02.md` for the form and for how we teach a sum, and **`script_rules/story_C.md`** for the people and the file that run through this module (Drive `CAIIB/_gemini/abm_inputs/`, https://drive.google.com/drive/folders/1XcWO9O6hdGVwnU_MbPqqFd6xjFySqsoq).
 
+- **Before you write, read `script_rules/ABM_SCRIPT_RULES.md`, section "Pace" (its last section, 23 December, night), and the last sections of `story_C.md`. Before you save, run `script_rules/script_check.py` on your script: only a script for which it prints PASS is finished; paste its output at the top of part 2.**
 - Plan: lesson C17 in `gemini_ABM_PLAN_C_r1_part2.md`; status `C_status.md` and `C1_status.md` (they win over the plan); your rows in `gemini_ABM_DEPTH_C_r1.md`; bank rows of C4.5, wherever they were tagged.
 - A highway is fourteen months late because the land did not come. (Another customer; Vaishali was asked to join the committee that looks at it.)
 - **Teach properly**: why these loans are different; who pays in the road models that past papers asked (BOT, toll, annuity, hybrid annuity), each as one short story; the date of commercial operations and how long it may move; the provision while building and after, with a sum by you and one by the learner; take-out finance.

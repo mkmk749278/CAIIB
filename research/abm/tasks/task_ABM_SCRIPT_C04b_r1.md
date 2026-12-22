@@ -20,4 +20,4 @@
 - Blind-listen to your own script as a first-time student and fix it until clarity and flow are 8 or more.
 
 
-Save `from_gemini_ABM_SCRIPT_C04b_r1.md` and `from_gemini_ABM_SCRIPT_C04b_r1_part2.md` (facts with opened sources and exact words, coverage of the bank rows, every sum worked twice, the counts of the pace section, your blind listening).
+Save `from_gemini_ABM_SCRIPT_C04b_r1.md` and `from_gemini_ABM_SCRIPT_C04b_r1_part2.md` (facts with opened sources and exact words, coverage of the bank rows, every sum worked twice, the output of script_check.py, your blind listening).

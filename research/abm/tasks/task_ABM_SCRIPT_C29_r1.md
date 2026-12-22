@@ -2,6 +2,7 @@
 
 **Read `script_rules/ABM_SCRIPT_RULES.md` first, down to its last section (added on 23 December), and follow it to the letter**, then **`script_rules/model_script_B05.md`** for the style, `script_rules/model_script_A02.md` for the form and for how we teach a sum, and **`script_rules/story_C.md`** for the people and the file that run through this module (Drive `CAIIB/_gemini/abm_inputs/`, https://drive.google.com/drive/folders/1XcWO9O6hdGVwnU_MbPqqFd6xjFySqsoq).
 
+- **Before you write, read `script_rules/ABM_SCRIPT_RULES.md`, section "Pace" (its last section, 23 December, night), and the last sections of `story_C.md`. Before you save, run `script_rules/script_check.py` on your script: only a script for which it prints PASS is finished; paste its output at the top of part 2.**
 - Plan: lesson C29 in `gemini_ABM_PLAN_C_r2.md`; status `C_status.md` and `C9_status.md` (they win over the plan); your rows in `gemini_ABM_DEPTH_C_r1.md`; bank rows of C9.1, C9.2, C9.3 and C9.4, wherever they were tagged.
 - "We are not bankrupt, our factory is worth twenty crore." The promoter is right about the factory. Is he right about the word?
 - **Teach properly**: insolvency, bankruptcy, liquidation, each through one person; whom the code covers and whom not; who does what: the tribunal, the appeal body, the board, the professional, the information utility, **as people in a story, not a list**; before the code and after it: who sits in the owner's chair; the guarantor of a company.

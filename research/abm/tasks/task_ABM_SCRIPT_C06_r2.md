@@ -11,6 +11,6 @@
 - One sum for the learner on operating cash, one on sources and uses. No options read aloud in the case. The case (Cauvery Urban Cooperative Bank, Salem) may stay, with corrected figures and no question that repeats a check: one sum on operating cash **with** interest; one event that moves no cash; the diversion and what the bank should ask next; one classification for a **bank**, not the mill; what Karthik writes in the note.
 - No "lock in", "Trap Number", "Golden Banker Rule", lesson numbers in the voice, exclamation marks.
 - **The chain**: open by answering C05's homework, close with the plan's C06 homework.
-- Before you save, count and write in part 2: longest line (forty words or less), figures in each chapter outside sums (twelve or fewer), every sum twice, the blind listening.
+- Before you save, count and write in part 2: the output of `script_rules/script_check.py` (it must print PASS), every sum twice, the blind listening.
 
 Save `from_gemini_ABM_SCRIPT_C06_r2.md` and `from_gemini_ABM_SCRIPT_C06_r2_part2.md`.

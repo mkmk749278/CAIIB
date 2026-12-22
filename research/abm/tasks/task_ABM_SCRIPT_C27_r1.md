@@ -2,6 +2,7 @@
 
 **Read `script_rules/ABM_SCRIPT_RULES.md` first, down to its last section (added on 23 December), and follow it to the letter**, then **`script_rules/model_script_B05.md`** for the style, `script_rules/model_script_A02.md` for the form and for how we teach a sum, and **`script_rules/story_C.md`** for the people and the file that run through this module (Drive `CAIIB/_gemini/abm_inputs/`, https://drive.google.com/drive/folders/1XcWO9O6hdGVwnU_MbPqqFd6xjFySqsoq).
 
+- **Before you write, read `script_rules/ABM_SCRIPT_RULES.md`, section "Pace" (its last section, 23 December, night), and the last sections of `story_C.md`. Before you save, run `script_rules/script_check.py` on your script: only a script for which it prints PASS is finished; paste its output at the top of part 2.**
 - Plan: lesson C27 in `gemini_ABM_PLAN_C_r2.md`; status `C_status.md` and `C2_status.md` (they win over the plan); your rows in `gemini_ABM_DEPTH_C_r1.md`; bank rows of C8.4, C8.5 and C8.6, wherever they were tagged.
 - Three borrowers cannot pay: twelve lakh without security, forty-five lakh against a house, and one company that owes many banks more than fifteen hundred crore.
 - **Teach properly**: which door for which loan (settlement at a Lok Adalat, the tribunal, taking possession, a compromise), sorted by amount and security; writing off in the books, which forgives nobody; then the large borrower: the thirty days, the hundred and eighty and the three hundred and sixty-five, **one time line drawn slowly**, one date-and-provision sum by you and one by the learner.

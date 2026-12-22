@@ -20,6 +20,6 @@
 - Greeting and goodbye in words that no row of `greetings.md` uses.
 - Blind-listen to your own script as a first-time student and fix it until clarity and flow are 8 or more.
 
-- **Pace is the test of this lesson.** One new figure to a line, at most three new figures before somebody at the desk uses them. A line longer than forty words comes back. Read `script_rules/model_script_B05.md` once more before you write: that is the pace.
+- **Pace is the test of this lesson.** One new figure to a line, at most three new figures before somebody at the desk uses them. `script_rules/script_check.py` must print PASS. Read `script_rules/model_script_B05.md` once more before you write: that is the pace.
 
 Save `from_gemini_ABM_SCRIPT_C03_r2.md` and `from_gemini_ABM_SCRIPT_C03_r2_part2.md` (facts with opened sources and exact words, coverage of the bank rows, every sum worked twice, your blind listening).

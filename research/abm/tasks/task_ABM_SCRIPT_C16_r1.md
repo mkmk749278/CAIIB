@@ -2,6 +2,7 @@
 
 **Read `script_rules/ABM_SCRIPT_RULES.md` first, down to its last section (added on 23 December), and follow it to the letter**, then **`script_rules/model_script_B05.md`** for the style, `script_rules/model_script_A02.md` for the form and for how we teach a sum, and **`script_rules/story_C.md`** for the people and the file that run through this module (Drive `CAIIB/_gemini/abm_inputs/`, https://drive.google.com/drive/folders/1XcWO9O6hdGVwnU_MbPqqFd6xjFySqsoq).
 
+- **Before you write, read `script_rules/ABM_SCRIPT_RULES.md`, section "Pace" (its last section, 23 December, night), and the last sections of `story_C.md`. Before you save, run `script_rules/script_check.py` on your script: only a script for which it prints PASS is finished; paste its output at the top of part 2.**
 - Plan: lesson C16 in `gemini_ABM_PLAN_C_r1_part2.md`; status `C_status.md` and `C1_status.md` (they win over the plan); your rows in `gemini_ABM_DEPTH_C_r1.md`; bank rows of C4.4, wherever they were tagged.
 - A project with a fine return, and in its second year it cannot pay the bank.
 - **The most asked sums after MPBF. Teach properly, slowly, each with a sum by you and one by the learner**: DSCR for one year and the average over the loan; payback; NPV with discount factors made on the basic calculator; IRR by trying two rates; break-even in units, in rupees and **as a share of capacity (asked 11 times)**; the margin of safety.

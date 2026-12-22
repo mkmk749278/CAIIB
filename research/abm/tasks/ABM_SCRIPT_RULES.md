@@ -71,7 +71,7 @@ Both were good classes with one shared fault: the case and the round asked again
 
 C03 and C04 came back. Every fact was right, and no student could follow them by ear: they read a rulebook aloud. The student is a counter clerk, tired, on a phone, hearing this for the first time. So:
 
-1. **One new thing to a line.** One figure, or one name, or one section. A line longer than **forty words** comes back. No line carries a list of four or more items: the list goes on the card, and the voice says what they have in common and picks the one the exam asks.
+1. **One new thing to a line.** One figure, or one name, or one section. **There is no word limit**: a line may be as long as clarity needs, but it carries one thing. No line carries a list of four or more items: the list goes on the card, and the voice says what they have in common and picks the one the exam asks.
 2. **After three new facts, something happens at the desk** that uses them: somebody makes a mistake, a borrower asks, a sum. Then a check. Only then the next three.
 3. **Say why before what.** "Why does RBI stop at twenty per cent? Because if this one borrower falls, the bank must still stand." Then the figure. A figure without its reason is not taught.
 4. **Your order lists more than one class can carry? Choose.** What past papers asked is taught in the voice. What they never asked goes on a card, one card for each group, or stays in part 2. If two real subjects are left, write the first properly and say in part 2: "the rest needs a lesson b", with its list.
@@ -80,4 +80,4 @@ C03 and C04 came back. Every fact was right, and no student could follow them by
 7. **No shouting**: no "NEVER!", "STOP right here", "deadliest trap", "pure gold", "master the", "lock in". No exclamation marks. A calm teacher says "Careful here."
 8. **The people stay in the scene.** Omkar asks what a beginner asks, Vaishali answers in one or two sentences. A chapter where nobody speaks or does anything is a lecture note.
 9. **Sarang Pumps is one small company** in every lesson: its accounts stand in `story_C.md` (sales ₹20 crore, paid-up capital ₹5 crore). It never asks for hundreds of crores.
-10. **Before you save, count**: longest line (40 words or less), figures in each chapter (twelve or fewer, sums apart), lines without a person, a reason or an example (none in a row of three). Write the counts in part 2.
+10. **Before you save, run the checker**: `script_rules/script_check.py` (Python, no packages): `python3 script_check.py <your script>`. It must print PASS. Paste its output at the top of part 2. Then read the script aloud once as the tired counter clerk and mend every place where you had to hold four things in your head.

@@ -2,6 +2,7 @@
 
 **Read `script_rules/ABM_SCRIPT_RULES.md` first, down to its last section (added on 23 December), and follow it to the letter**, then **`script_rules/model_script_B05.md`** for the style, `script_rules/model_script_A02.md` for the form and for how we teach a sum, and **`script_rules/story_C.md`** for the people and the file that run through this module (Drive `CAIIB/_gemini/abm_inputs/`, https://drive.google.com/drive/folders/1XcWO9O6hdGVwnU_MbPqqFd6xjFySqsoq).
 
+- **Before you write, read `script_rules/ABM_SCRIPT_RULES.md`, section "Pace" (its last section, 23 December, night), and the last sections of `story_C.md`. Before you save, run `script_rules/script_check.py` on your script: only a script for which it prints PASS is finished; paste its output at the top of part 2.**
 - Plan: lesson C18 in `gemini_ABM_PLAN_C_r1_part2.md`; status `C_status.md` and `C1_status.md` (they win over the plan); your rows in `gemini_ABM_DEPTH_C_r1.md`; bank rows of C5.1 and C5.2, wherever they were tagged.
 - A promissory note is three years and two months old, and nobody took a letter from the borrower. Can the bank still sue?
 - **Teach properly**: which paper for which loan; the three-year clock, when it starts, what starts it again **before** it runs out (section 18 and section 19) and the only way after (section 25(3) of the Contract Act), with one date sum by you and one by the learner; the guarantor: how far he is bound, what frees him, his rights after he pays.
