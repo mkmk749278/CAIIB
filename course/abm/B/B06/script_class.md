@@ -1,5 +1,5 @@
 # B06 · "Behaviour at Work and Personality" · CLASS EDITION (r2, with cue sheet)
-- Status: **c1 (22 Dec 2026)** · Claude: Murray corrected to psychologist, faces added to the right side, case split into short lines, recap shortened; base: Gemini r2
+- Status: **c2 (22 Dec 2026)** · after blind listening c1 7 / 8 / 9 / 8 · Claude: Murray corrected to psychologist, faces added to the right side, case split into short lines, recap shortened; base: Gemini r2
 - Plan: gemini_ABM_PLAN_B_r1.md §B06 + B_status.md + gemini_ABM_DEPTH_BD_r1.md. Course order: B05 → B06 → B06b → B07.
 - Syllabus: B3.1 (Individual Behaviour at Work — Lewin's B = f(P, E), Kluckhohn & Murray maxim, four factor categories, whole person, Davis & Newstrom four OB models; Left/Right brain hemispheres + modern caveat; Type A & Type B; Trait theories — Allport, Cattell 16PF, Eysenck PEN, Big Five OCEAN; MBTI; Freud's Id/Ego/Superego; Erikson's eight psychosocial stages; Rogers' Self-Concept; Holland's RIASEC personality-job fit).
 - Facts & Proof: from_gemini_ABM_SCRIPT_B06_r2_part2.md, rows cited as [F1]–[F19] (all academic/university pages opened in full).
@@ -34,10 +34,10 @@ N005 · Same table, same backlog, four different reactions. We will spend today 
 
 ## Chapter 1 · Behaviour at Work, the Four Factors, and Organisational Behaviour Models
 
-N006 · Start with the simplest equation in workplace psychology. Kurt Lewin wrote it in nineteen thirty-six: behaviour is a function of the person and the environment.
+N006 · Start with one line, the simplest in this subject. Kurt Lewin wrote it in nineteen thirty-six. B equals f of P and E. Behaviour is a function of the person and the environment.
 > 1 M: Davanagere Behaviour Map · Node 1 appears: "Lewin: B = f(P, E)" [F1]
 
-N007 · Watch what that letter f means. It does not mean multiplying person by environment. It simply means behaviour depends on both — who sits in the chair, and what surrounds the chair.
+N007 · What is that small f doing there? It does not mean multiply. It means depends on. Behaviour depends on both: who sits in the chair, and what is around the chair.
 > 1 C: "B = f(P, E) · Behaviour depends on Person & Environment (not multiplication)" [F1]
 
 N008 · Change the environment — say Girish removes the noon deadline — and Prashant softens. Keep the same noon deadline and put Harish in that chair, and the room stays calm. Neither the person nor the setting works alone.
@@ -96,7 +96,7 @@ N024 · Custodial. Money and security keep people dependent and comfortable, whi
 N025 · Back in Davanagere, Girish watches Revathi and Neha work on the exact same home-loan bottleneck. Revathi breaks the file into twelve timed steps and checks each calculation in sequence. Neha sketches a single visual customer journey on the whiteboard and talks about how anxious a first-time buyer feels.
 > 1 S: split view · Revathi writing numbered formula steps · Neha sketching customer emotions on board
 
-N026 · Past papers often ask about the classic split-brain model of the left and right hemispheres. Hear the classic pairing cleanly first.
+N026 · Same problem, two very different heads. There is a classic picture for this, and past papers like it: the left and the right side of the brain.
 > 1 S: two-hemisphere diagram appears on board [F2] [F3]
 
 N027 · In the classic view, the left hemisphere handles analytical, logical, sequential tasks — calculating, reading, language, and step-by-step order. Think of Revathi checking ratios in sequence.
@@ -126,8 +126,8 @@ N034 · Type A officers carry intense ambition, fierce competitiveness, and a co
 N035 · Type B officers are relaxed, patient, and steady. They do not measure their worth by how fast they race through lunch, and they often make calmer strategic decisions because they pause to think.
 > 1 N: "Type B: relaxed · patient · steady · reflective" [F4]
 
-N036 · Quick check. Prashant finishes two reports before noon, snaps at the printer for taking ten seconds, and feels guilty whenever he sits idle. Is he Type A or Type B?
-> 1 N: "Check: Prashant rushing, snapping at printer, guilt when idle → Type A or Type B?" · H: 4 s
+N036 · Quick check, with somebody new. Gayatri works at the clearing desk. She eats lunch standing, finishes other people's sentences, and feels guilty when she sits idle. Type A or Type B?
+> 1 N: "Check: Gayatri, clearing desk → Type A or Type B?" · H: 4 s
 
 N037 · Type A. That restless urgency and impatience with delays is the exact signature Friedman and Rosenman described.
 > 1 N: "Type A ✓" [F4]
@@ -149,7 +149,7 @@ N041 · A cardinal trait is one rare ruling passion that defines an entire life 
 N042 · Next came Raymond Cattell. He defined personality as the pattern that lets us predict what a person will do in a given situation, and used a statistical tool called factor analysis to distil thousands of words down to sixteen basic personality factors, known as sixteen P-F.
 > 1 N: "Cattell: predicts behaviour · 16 Personality Factors (16PF) via factor analysis" [F6]
 
-N043 · Third came Hans Eysenck, who squeezed personality even tighter into just three biologically grounded dimensions, called the PEN model: Psychoticism, Extraversion, and Neuroticism.
+N043 · Third came Hans Eysenck, with only three, and he tied them to the body itself. They spell PEN. Psychoticism: how tough and impulsive a person is. Extraversion: how much he goes out to people. And Neuroticism: how easily he worries.
 > 1 N: "Eysenck PEN (3 biological dimensions): Psychoticism · Extraversion · Neuroticism" [F7]
 
 N044 · Here is a twist papers have used. P, E and N: that is all Eysenck has. So Openness is not in his model. It belongs to the next one.
@@ -182,8 +182,8 @@ N052 · And N is Neuroticism — the tendency toward emotional instability, worr
 N053 · Lock the five traits with one short line: OCEAN keeps five traits afloat — Open, Careful, Outgoing, Kind, Tense.
 > 1 C: "Memory hook: OCEAN = Open · Careful · Outgoing · Kind · Tense"
 
-N054 · Mixed check on OCEAN and Eysenck. First: an officer stays calm during a sudden audit, rarely worries, and never panics. Is she high or low on Neuroticism? Second: does Openness belong to Eysenck's PEN model, or to the Big Five?
-> 1 N: "Mixed check: (1) calm under audit = high/low Neuroticism? · (2) Openness = PEN or Big Five?" · H: 6 s
+N054 · Two on this part. First: an officer stays calm in a sudden audit, and rarely worries. Is she high or low on Neuroticism? Second: whose model has Openness, Eysenck's PEN or the Big Five?
+> 1 N: "(1) calm under audit → high / low Neuroticism? · (2) Openness → PEN or Big Five?" · H: 9 s
 
 N055 · First, low on Neuroticism — emotional stability is the low end of that scale. Second, Openness belongs to the Big Five, never to Eysenck's PEN.
 > 1 N: "(1) Low Neuroticism ✓ · (2) Big Five ✓" [F7] [F8]
@@ -191,7 +191,7 @@ N055 · First, low on Neuroticism — emotional stability is the low end of that
 N056 · Notice one thing about the Big Five: every trait is a sliding scale, from low to high. Now contrast that with a famous box-based test banks use in workshops: the Myers-Briggs Type Indicator, or MBTI, built by Isabel Briggs Myers and Katharine Briggs from Carl Jung's ideas.
 > 1 N: "MBTI (Myers & Briggs / Jung): 4 dichotomies → 16 discrete types" [F9]
 
-N057 · MBTI uses four either-or pairs — Extraversion or Introversion, Sensing or Intuition, Thinking or Feeling, Judging or Perceiving — to sort people into sixteen discrete personality types, such as an analytical, structured planner or a warm, flexible communicator.
+N057 · MBTI asks four either-or questions. Extraversion or Introversion. Sensing or Intuition. Thinking or Feeling. Judging or Perceiving, and that last pair only means: do you like things settled, or open? Two choices, four times, gives sixteen types.
 > 1 N: "4 pairs (E/I · S/N · T/F · J/P) → 2×2×2×2 = 16 types" [F9]
 
 N058 · Quick check. Which tool sorts people into sixteen discrete types using four either-or pairs, and which one measures sixteen continuous factors through factor analysis?
@@ -202,7 +202,7 @@ N059 · MBTI gives sixteen discrete types from four pairs; Cattell's sixteen P-F
 
 ## Chapter 4 · Freud, Erikson, Rogers, and Holland's RIASEC
 
-N060 · By Friday Girish has another question. Two people can have similar traits and still fight very different battles inside. Four thinkers help here, and we need only the heart of each one: Freud, Erikson, Rogers and Holland.
+N060 · By Friday Girish has another question. Two people can have similar traits, and still differ in what they struggle with, in their stage of life, and in the work that suits them. Four thinkers help here, and we need only the heart of each one: Freud, Erikson, Rogers and Holland.
 > 1 M: Node 4 appears: "Freud · Erikson · Rogers · Holland"
 
 N061 · Prashant is about to shout at Neha. One voice in him says: shout, now. Sigmund Freud called that the Id; it wants pleasure and relief at once. Another voice says: a good man never insults a colleague. That is the Superego, the conscience. And the one that makes him breathe, and ask for the file quietly, is the Ego. It deals with reality, and keeps peace between the other two.
@@ -211,8 +211,8 @@ N061 · Prashant is about to shout at Neha. One voice in him says: shout, now. S
 N062 · Second, Erik Erikson, who trained in Freud's circle in Vienna, looked beyond childhood and argued that personality keeps growing across eight psychosocial stages across a whole lifetime.
 > 1 M: Erikson 8-stage timeline (4 childhood + 4 from adolescence onward) [F11]
 
-N063 · The first four happen in childhood — Trust versus Mistrust in infancy, Autonomy versus Shame in toddlerhood, Initiative versus Guilt in early childhood, and Industry versus Inferiority in school years. Now watch the four stages from adolescence onward as four short scenes, because these are the ones that show up most in banking life.
-> 1 N: "Childhood (1–4): Trust · Autonomy · Initiative · Industry" [F11]
+N063 · Four of the eight belong to childhood. A baby learns to trust. A small child learns to do things alone. Then he starts things on his own, and at school he learns to work. Trust, Autonomy, Initiative, Industry. The other four are the ones we meet in a bank, so let us see them as four short scenes.
+> 1 N: "1 Trust vs Mistrust · 2 Autonomy vs Shame · 3 Initiative vs Guilt · 4 Industry vs Inferiority" [F11]
 
 N064 · Stage five is Adolescence: Identity versus Role Confusion. Picture a seventeen-year-old student trying to decide who she is and what path fits her before college.
 > 1 G: "5. Adolescence: Identity vs Role Confusion" [F11]
@@ -227,7 +227,7 @@ N067 · And stage eight is Maturity, or late adulthood: Ego Integrity versus Des
 > 1 G: "8. Maturity: Ego Integrity vs Despair" [F11]
 
 N068 · Quick check with two new people. First, a nineteen-year-old college fresher changes her subjects twice because she still cannot figure out who she wants to be. Second, a forty-eight-year-old branch head feels empty because he has only chased his own transfers and never guided a younger officer. Which Erikson stage is each one facing?
-> 1 N: "Check: (1) 19-year-old unsure who to be · (2) 48-year-old feeling stuck, never mentoring" · H: 6 s
+> 1 N: "Check: (1) 19-year-old unsure who to be · (2) 48-year-old feeling stuck, never mentoring" · H: 9 s
 
 N069 · First, Identity versus Role Confusion, in Adolescence. Second, Generativity versus Stagnation, in Middle Adulthood.
 > 1 N: "(1) Identity vs Role Confusion ✓ · (2) Generativity vs Stagnation ✓" [F11]
@@ -310,7 +310,7 @@ N090 · Generativity versus Stagnation, in Middle Adulthood — giving back and 
 > 1 N: "Q4: Generativity vs Stagnation ✓ (near miss: Ego Integrity = late adulthood reflection)" [F11]
 
 N091 · Question five. Whose theory directly explains Farhan's stress between the hesitant beginner he sees today and the confident banker he wishes to become, and what are those two pictures called?
-> 1 N: "Q5: Farhan's gap between today's self & desired self → whose theory + 2 terms?" · H: 6 s
+> 1 N: "Q5: Farhan's gap between today's self & desired self → whose theory + 2 terms?" · H: 8 s
 
 N092 · Carl Rogers's Self-Concept theory — the gap between his real self and his ideal self. The near miss is Freud's Id and Superego, which is a clash between impulse and moral rules, not two pictures of who you are.
 > 1 N: "Q5: Carl Rogers — Real Self vs Ideal Self ✓ (near miss: Freud Id vs Superego)" [F12]
@@ -355,7 +355,7 @@ N104 · Investigative.
 
 ## Close
 
-N105 · End of week one in Davanagere. Four parts today. Before I say them, try to name them.
+N105 · That brings us to the end of week one in Davanagere. We covered four big parts today. Before I say them, try to name them.
 > 1 S: Davanagere conference room · 4 officers looking calmer across the table · H: 8 s
 
 N106 · Why people behave as they do: the person, the setting, and the boss's way of treating them. Then the two sides of the brain, and the two kinds of clock, Type A and Type B. Then traits, from Allport to OCEAN, with MBTI beside them. And last, what grows inside us and which job fits us: Freud, Erikson, Rogers and Holland.
