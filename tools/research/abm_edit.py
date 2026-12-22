@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Edit an ABM script by line id: abm_edit.py B02 edits.json
-edits: {"set": {"N010": ["spoken", "cue or null"]}, "drop": ["N011"], "move": {"N023": "N020"}, "hold": {"N019": 7}}
+edits: {"set": {"N010": ["spoken", "cue or null"]}, "drop": ["N011"], "move": {"N023": "N020"}, "hold": {"N019": 7},
+        "insert": {"N076a": ["N076", "spoken", "cue"]}}
 move = put the line (with its cue) after the given line."""
 import json, re, sys
 les, f = sys.argv[1:3]
@@ -25,6 +26,8 @@ blocks = [b for b in blocks if b[0] not in e.get('drop', [])]
 for k, after in e.get('move', {}).items():
     b = next(x for x in blocks if x[0] == k); blocks.remove(b)
     blocks.insert(next(i for i, x in enumerate(blocks) if x[0] == after) + 1, b)
+for k, (after, t, c) in e.get('insert', {}).items():
+    blocks.insert(next(i for i, x in enumerate(blocks) if x[0] == after) + 1, [k, t, '> ' + c])
 out = [(f'{b[0]} · {b[1]}\n' + b[2].strip()) if b[0] else b[1] for b in blocks]
 open(p, 'w').write(head + '\n---\n\n' + '\n\n'.join(out) + '\n')
 print(len(blocks), 'blocks')

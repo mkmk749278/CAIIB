@@ -37,22 +37,19 @@ N006 · Lakshmi keeps the audit report face up on the table. By the end, you and
 
 ## Chapter 1 · HRD and Its Subsystems
 
-N009 · Imran sets his chair down and asks Lakshmi a blunt question: I already sat through induction training last year, so why am I back at Human Resource Development?
+N009 · Imran sets his chair down and asks Lakshmi a blunt question: I already sat through induction training last year, so why am I back in training again? Because training is only one part of it, says Lakshmi.
 > 1 S: Imran sitting across from Lakshmi at the Chennai learning centre table
 
-N010 · Lakshmi smiles and draws a big outer circle called Human Resource Management, and a bright inner engine called Human Resource Development, or HRD. Human Resource Management runs the whole people machinery of the bank, from hiring and payroll to compliance and industrial relations.
-> 1 M: outer circle "HRM" with glowing inner engine "HRD"
-
-N011 · HRD is the part of Human Resource Management that builds people: their skills, competencies, commitment and culture, so they can handle today's desk and tomorrow's changes. If a question asks for the primary focus of HRD inside HRM, look for training and developing employees to build competencies.
+N011 · You know HRD from our earlier classes, as the part of Human Resource Management that grows people. If a question asks for its primary focus, look for training and developing employees to build competencies. But look how many tools it has for that.
 > 1 C: definition card "HRD = developmental subsystem of HRM · primary focus: competencies, training & development"
 
-N012 · Banks did not always think this way. For a long time, developing people simply meant sending them to a classroom. Then personal computers reached the branch desks in the nineteen nineties, and suddenly young officers knew software their managers had never touched. People had to keep growing, whatever their age or grade.
+N012 · It was not always so. For a long time, developing people simply meant sending them to a classroom. Then personal computers reached the branch desks in the nineteen nineties, and suddenly young officers knew software their managers had never touched. People had to keep growing, whatever their age or grade.
 > 1 M: timeline "Classroom only → computers at the desk, 1990s → everyone keeps learning"
 
 N013 · When Indian pioneers Udai Pareek and T. V. Rao designed HRD for Indian institutions, they highlighted four core human qualities HRD tries to awaken in every officer: concern for excellence, imagination, creativity, and genuine interest in the work.
 > 1 N: Pareek & Rao four attributes — "Excellence · Imagination · Creativity · Interest"
 
-N014 · Now Lakshmi lays ten index cards across her desk. These are the ten classic HRD subsystems mapped by Pareek and Rao, and together they explain why training is only one card in the pack.
+N014 · Lakshmi lays ten index cards across her desk. These are the ten classic subsystems of HRD, from Pareek and Rao, and training is only one card in the pack.
 > 1 S: Lakshmi fanning ten subsystem cards across the wooden table
 
 N015 · Card one is Performance Appraisal — reviewing how Imran handled his counter targets this year. Card two is Potential Appraisal — asking not just what he did yesterday, but whether he has the makings of a future credit manager.
@@ -70,19 +67,13 @@ N018 · Card seven is Organisational Development, or OD — planned, bank-wide c
 N019 · Card nine is Quality of Work Life, or QWL — safe, respectful, manageable working conditions that keep burnout away. And card ten is the Human Resource Information System, or HRIS — the digital backbone tracking skills, postings, appraisals, and training history across every branch.
 > 1 C: cards 9–10 "Quality of Work Life (QWL)" & "HRIS"
 
-N020 · People work at a bank also follows a natural order in an officer's life at the bank. First comes Recruitment to bring the person in, second comes Development to build their capability, third comes Appraisal to evaluate their performance on the job, and fourth comes Promotion to move them up.
+N020 · Now see these cards at work in Imran's own career. He was recruited last year. This year he is being developed, here in Chennai. In March his work will be appraised. And one day, a promotion.
 > 1 M: four-step arrow "1 Recruitment → 2 Development → 3 Appraisal → 4 Promotion"
 
-N021 · Where do people slip? They put appraisal before development. Remember it as a story: you hire, you develop, you appraise, and then you promote.
+N021 · That is the order a question may ask for: Recruitment, Development, Appraisal, Promotion. People slip by putting appraisal before development. But a bank must first give an officer the skill, and only then judge how well he uses it.
 > 1 G: glow on "Development → Appraisal" link · B: check mark over the 4-step order
 
-N025 · Try it from the other end. A question gives you these four, all mixed up: promotion, appraisal, development, recruitment. Say the right order in your head.
-> 1 B: scrambled tags "Promotion · Appraisal · Development · Recruitment" · H: 5 s
-
-N026 · Recruitment, then Development, then Appraisal, and finally Promotion.
-> 1 G: correct sequence "Recruitment → Development → Appraisal → Promotion" highlighted
-
-N027 · One more fast check: which of the ten HRD subsystems looks ahead at whether Imran can handle a higher post in the future, rather than grading last year's numbers?
+N027 · Quick check on the ten cards: which one looks ahead, at whether Imran can handle a higher post, and does not grade last year's numbers?
 > 1 C: prompt "Past results vs Future readiness?" · H: 4 s
 
 N028 · Potential Appraisal. Performance appraisal looks backward at the year gone by; potential appraisal looks forward at what the officer can grow into.
@@ -93,7 +84,7 @@ N028 · Potential Appraisal. Performance appraisal looks backward at the year go
 N029 · Imran looks at the ten cards and sighs. Ma'am, my branch has appraisal forms and job rotation on paper, yet nobody tells me when I am making a mistake until the quarterly audit lands. Why do the same subsystems work in one branch and fail in another?
 > 1 S: Imran tapping the appraisal card on Lakshmi's desk
 
-N030 · Lakshmi nods — that is the exact bridge from HRD systems to HRD culture and climate. Udai Pareek explained that culture sits at three levels: core values form the ethos at the root, perceived everyday practices form the climate in the middle, and the immediate feeling in a branch forms the atmosphere.
+N030 · That question, says Lakshmi, takes us from systems to culture. Udai Pareek saw three layers. The deepest is ethos, the values a bank really lives by, such as honesty even when it costs something. Above it is climate, the way people find things done here every day, such as whether you may speak up in a meeting. And on top is atmosphere, the mood you feel when you walk in.
 > 1 M: three concentric layers "Ethos (Values) → Climate → Atmosphere"
 
 N031 · To make these subsystems actually work, Pareek and Rao mapped eight values under one famous eight-letter word: OCTAPACE. One of its letters hides a trap, so listen for it.
@@ -117,8 +108,8 @@ N036 · The second C is Collaboration — working together as a team and valuing
 N037 · Hear all eight once together: Openness, Confrontation, Trust, Authenticity, Pro-action, Autonomy, Collaboration, Experimentation. Notice how not one of those eight words is about bossing people around.
 > 1 M: full OCTAPACE wheel complete and glowing
 
-N038 · Now Lakshmi turns the whiteboard over. OCTAPACE is the deep value ethos; when a bank actually surveys branches to measure how the workplace feels day to day, it runs an Organisational Climate Survey.
-> 1 S: Lakshmi flipping the whiteboard to reveal a blank three-by-three grid
+N038 · Those eight are the deep values. But how does a bank find out what its branches are really like, day after day? It asks its people, through an Organisational Climate Survey. Lakshmi goes to the whiteboard on the wall.
+> 1 S: Lakshmi at the whiteboard, drawing a blank three-by-three grid
 
 N039 · The framework to know comes from George Litwin and Robert Stringer, in nineteen sixty-eight. It has nine dimensions, and we will learn all nine, including the one that quick summaries often drop: Risk.
 > 1 C: header "Litwin & Stringer (1968) · All 9 Climate Dimensions" · Risk badge highlighted
@@ -182,13 +173,13 @@ N057 · Horizon two is Education. In Nadler's definition, Education is learning 
 N058 · Horizon three is Development. In Nadler's definition, Development is broad, long-term personal and organisational growth that is NOT tied to any single current or future job. When the bank puts Imran through strategic leadership readings, cross-functional projects, and coaching to deepen his judgement over a decade, that is Development.
 > 1 G: Horizon 3 "Development = Not Tied to One Job · Long-Term Growth"
 
-N059 · Lock all three in with one clean line: Training fixes today's desk, Education prepares tomorrow's named desk, and Development grows the person beyond any single desk.
+N059 · Lock all three in with our second memory hook: Training fixes today's desk, Education prepares tomorrow's named desk, and Development grows the person beyond any single desk.
 > 1 C: memory hook card "Today's desk = Training · Tomorrow's named desk = Education · Beyond any single desk = Development"
 
 N060 · And if a match-the-following question includes Learning as a fourth item alongside those three, remember Learning is the overarching umbrella — the relatively permanent change in knowledge, skill, or behaviour that powers all three.
 > 1 M: overarching umbrella "Learning" spanning Training, Education, and Development
 
-N061 · Imran is still thinking about the money. Ma'am, why does the top management pay for all this? Because growth needs skills that the bank does not have yet. Learning and Development supports business growth when each programme is tied to a skill the bank will need, and not run just to fill a calendar.
+N061 · Imran does a small sum in his head: his weeks in Chennai, his salary, the trainers. Ma'am, why does the top management pay for all this? Because growth needs skills that the bank does not have yet. Learning and Development supports the business when each programme is tied to a skill the bank will need, and not run just to fill a calendar.
 > 1 C: business link card "L&D → Future Skill Requirements → Business Growth"
 
 N062 · Lakshmi shows him two letters lying on her desk. The first is from the Chief Operating Officer: customers are complaining about slow service and long waiting at the branches. What does she send back? Targeted training for the branch staff, in customer service and counter speed. Not a motivational speech, and not a general course for everybody.
@@ -197,7 +188,7 @@ N062 · Lakshmi shows him two letters lying on her desk. The first is from the C
 N063 · The second letter is from a consulting agency, called in because too many people are leaving. Its advice: give people targeted training that serves their own career goals. When officers gain real knowledge and can see where they are going, they have a reason to stay.
 > 1 C: retention card "High Attrition → Targeted Goal-Oriented Training → Growth Prospects"
 
-N064 · She adds one line that exams like to borrow. In the agrarian era, when people lived by farming, land was the main source of wealth. In the knowledge era, it is human capital: what people know, can do and can imagine.
+N064 · So is this money a cost? Lakshmi answers with a little history. In the agrarian era, when people lived by farming, land was the main source of wealth. In today's knowledge era it is human capital, what people know, can do and can imagine. A bank that trains its people is buying its land.
 > 1 M: comparison "Agrarian Era: Land → Knowledge Era: Human Capital"
 
 N065 · Time for a quick check on Nadler's three horizons. Suppose Narmada Bank sends a branch cashier to a six-week formal diploma specifically because she has been shortlisted to take over as forex dealer next quarter. Is that Training, Education, or Development?
@@ -238,46 +229,55 @@ N075 · Third, Role of Experience — adults connect new concepts to their own b
 N076 · Fifth, Orientation to Learning — adults are problem-centred rather than subject-centred. And sixth, Intrinsic Motivation — inner pride, confidence, and mastery drive adults far harder than external threats.
 > 1 N: Knowles principles 5–6 "Problem-Centred Orientation" · "Intrinsic Motivation"
 
-N077 · Two special adult-learning ideas also show up in banking exams. One is Transformational Learning — where an adult does not just add a new fact, but critically reflects and shifts an old assumption about how work or customers operate. The other is Mentorship — where a seasoned branch manager guides a newer officer through real dilemmas, sharing judgement rather than just rules.
-> 1 C: twin cards "Transformational Learning (Shifting Assumptions)" & "Mentorship (Seasoned Guide)"
+N076a · A quick one before we go on. Imran says: teach me the difficult-customer part first, I meet one every day. Which of the two is he, the pedagogy learner or the andragogy learner, and what gives it away?
+> 1 N: "Teach me the difficult customer first; I meet one every day → pedagogy or andragogy? Why?" · H: 6 s
 
-N078 · Behind adult learning sit three classic Learning Theories that every banking officer should be able to tell apart cleanly. Theory one is the Mechanistic or Behaviouristic theory: it views the learner as relatively passive, responding to external stimuli, drills, and rewards or punishments.
+N076b · Andragogy. He is not asking for the next page of a syllabus. He starts from a problem on his own desk.
+> 1 G: "Andragogy: starts from his own problem"
+
+N077 · Imran did not come here with a problem alone. He came with a belief: a good officer never asks a question in front of a customer. After a week with a veteran manager, he sees that a good officer asks, and asks early. When an adult looks hard at an old belief and changes it, that is Transformational Learning. And the veteran who guides him through real situations, sharing judgement and not just rules, is giving Mentorship.
+> 1 C: twin cards "Transformational Learning: an old belief changes" & "Mentorship: a veteran shares judgement"
+
+N078 · Three trainers at the centre now teach Imran the same Know Your Customer circular, each in his own way. The first makes him repeat the steps, praises every right answer and marks every wrong one. This is the Behaviouristic theory, also called Mechanistic: the learner is passive and responds to what comes from outside.
 > 1 M: three-column strip — col 1 "Behaviouristic / Mechanistic: Passive, Stimulus–Response"
 
-N079 · Theory two is the Cognitive theory: it views the learner as active, using the brain, memory, reasoning, and critical thinking to interpret information and solve problems.
+N079 · The second gives him a doubtful document and says, you tell me what is wrong here. This is the Cognitive theory: the learner is active, and uses memory, reasoning and critical thinking to solve the problem.
 > 1 M: col 2 "Cognitive: Active Mind, Reasoning & Problem-Solving"
 
-N080 · Theory three is the Organismic or Humanistic theory. It views learning as personal growth of the whole person, self-directed and driven from within.
+N079a · And the third trainer closes the circular and asks Imran, what kind of officer do you want to become?
+> 1 S: third trainer closing the circular, facing Imran
+
+N080 · That is the Humanistic theory, also called Organismic: learning is the growth of the whole person, self-directed, and driven from within.
 > 1 M: col 3 "Humanistic / Organismic: whole person, self-directed, from within"
 
-N081 · Now, how does Lakshmi design a programme from scratch instead of guessing? She follows the Systematic Approach to Training, or SAT — a four-step loop.
+N081 · Good trainers, yet Lakshmi's old workshop had good trainers too. What was missing was a plan. This time she uses the Systematic Approach to Training, or SAT, a loop of four steps.
 > 1 M: four-step circular loop "1 TNA → 2 Design → 3 Delivery → 4 Evaluation"
 
-N082 · Step one is Training Needs Analysis, or TNA — diagnosing the exact gap between what the branch needs and what the officer can currently do, across the organisation, the task, and the individual. Step two is Training Plan Design — setting clear learning objectives, content, and trainer selection or development.
+N082 · Step one, Training Needs Analysis. She does not ask what Imran would like to attend. She compares what his counter needs with what he can do today, and finds the gap: he knows the rules, but he freezes in front of a person. Step two, Design. She writes down what he must be able to do at the end, and chooses the content and the trainer for that.
 > 1 G: steps 1–2 "Training Needs Analysis (TNA)" & "Training Design & Trainer Prep"
 
-N083 · Step three is Delivery — actually running the learning experience using the right mix of methods. And step four is Evaluation — checking whether the gap actually closed, which feeds straight back into the next Needs Analysis.
+N083 · Step three, Delivery, the training itself. Step four, Evaluation: did the gap close? And that answer goes back into the next needs analysis, so the loop never really ends.
 > 1 G: steps 3–4 "Delivery" & "Evaluation" closing the loop
 
-N084 · For Step three — Delivery — Lakshmi chooses between two broad families plus a digital partner. On-the-job training happens right at the actual work desk using live systems and real customers: mentorship, coaching, apprenticeship, and job rotation.
+N084 · For the delivery, she has two families to choose from. On-the-job training happens at the real desk, with real customers: coaching, mentorship, apprenticeship, job rotation.
 > 1 M: delivery split left "On-the-Job: Mentorship · Coaching · Apprenticeship · Job Rotation"
 
-N085 · Off-the-job training pulls the officer away from the daily counter into a safe practice space: classroom lectures, case studies, role plays, and simulations — exactly like Imran practising an angry-customer script in Chennai before facing a real queue.
+N085 · Off-the-job training takes the officer away from the counter into a safe place: lectures, case studies, role plays, simulations. Imran practises an angry customer in Chennai before he meets one in the queue.
 > 1 M: delivery split right "Off-the-Job: Lectures · Case Studies · Role Plays · Simulations"
 
-N086 · And bridging both is E-learning — digital, self-paced modules that let a bank train thousands of officers across rural and urban branches consistently, anytime, at lower travel cost, and with instant progress tracking. In a blended design, Imran finishes his circular rules on e-learning first, then uses his live Chennai session for role play and mentorship.
+N086 · And there is E-learning: lessons on a screen, at your own pace. A bank can reach thousands of officers at low cost, all with the same content, and see who has finished. So Imran learns the rules on the screen first, and the days in Chennai are kept for practice with people.
 > 1 C: card "E-Learning: Self-Paced · Scalable · Consistent · Cost-Effective"
 
-N087 · Let us run two fast checks on this chapter. First: a senior officer joins a leadership programme where he chooses his own pace, works on real branch challenges, draws on past experience, and takes guidance from a veteran banker. Which approach is at work — Pedagogy or Andragogy — and what is that veteran guidance called?
-> 1 C: scenario prompt "Self-paced + real challenges + veteran guide" · H: 5 s
+N087 · Two checks on this part. First: a senior officer joins a leadership programme. He sets his own pace, works on a real problem of his branch, and a veteran banker guides him. Is this pedagogy or andragogy, and what is the veteran's guidance called?
+> 1 C: scenario prompt "Self-paced + real challenges + veteran guide" · H: 7 s
 
 N088 · Andragogy — self-directed, experiential adult learning — and the veteran guidance is Mentorship.
 > 1 G: "Andragogy" and "Mentorship" lighting up
 
-N089 · Second check: true or false — humanistic learning theory says adults learn only when placed under strict external control?
+N089 · Second, true or false: humanistic theory says that adults learn only under strict external control.
 > 1 C: statement card "Humanistic = strict external control?" · H: 4 s
 
-N090 · False. Humanistic theory is about growth that comes from within. A passive learner, moved by outside rewards and punishments, belongs to the behaviouristic theory. The option simply swaps the two.
+N090 · False. Humanistic theory is about growth that comes from within. Control from outside, with rewards and punishments, is the first trainer's way, the behaviouristic one. The statement simply swaps the two.
 > 1 B: red FALSE stamp · green label "Humanistic = Self-Directed"
 
 ## Chapter 5 · Measuring What Worked — Kirkpatrick's Four Levels
@@ -313,7 +313,7 @@ N100 · Watch the one confusion that traps officers in case studies: mixing up L
 > 1 M: contrast badge "Classroom Test = Level 2 Learning" vs "Live Branch Desk = Level 3 Behaviour"
 
 N101 · Quick check on Kirkpatrick's ladder. Three months after Imran returns from Chennai, his branch manager notices that Imran now verifies Know Your Customer proofs smoothly without freezing, and the branch's quarterly audit exceptions fall by half. Which level is Imran's new counter habit, and which level is the drop in audit exceptions?
-> 1 C: two-part prompt "New counter habit = ? · Audit exceptions falling = ?" · H: 5 s
+> 1 C: two-part prompt "New counter habit = ? · Audit exceptions falling = ?" · H: 7 s
 
 N102 · Imran's new counter habit back on the job is Level Three, Behaviour. The drop in branch audit exceptions is Level Four, Results.
 > 1 G: Rung 3 "Behaviour" and Rung 4 "Results" lighting up together
@@ -368,11 +368,11 @@ N117 · Five short ones now, on points we have not tested yet. One: in the Syste
 N118 · Training Needs Analysis. Find the gap first; design comes after.
 > 1 G: Practice 1 answer "Training Needs Analysis (TNA)"
 
-N119 · Two: an agency studies a bank that is losing too many employees. Which advice fits best: cut the training budget, or give targeted training that serves people's career goals?
-> 1 C: Practice 2 "Best strategy for high attrition?" · H: 5 s
+N119 · Two: put these four in the right order: appraisal, promotion, recruitment, development.
+> 1 C: Practice 2 "Put in order: Appraisal · Promotion · Recruitment · Development" · H: 7 s
 
-N120 · Targeted training. People stay where they learn something useful and can see a path.
-> 1 G: Practice 2 answer "Targeted goal-oriented training"
+N120 · Recruitment, Development, Appraisal, Promotion. Think of Imran: hired, trained in Chennai, appraised in March, and then a promotion.
+> 1 G: Practice 2 answer "Recruitment → Development → Appraisal → Promotion"
 
 N121 · Three: two statements. Behaviouristic theory sees the learner as passive, responding to things outside. Cognitive theory sees the learner as active, reasoning and solving problems. Are both true, or only one?
 > 1 C: Practice 3 "Behaviouristic = passive stimulus; Cognitive = active reasoning — True?" · H: 6 s
@@ -394,7 +394,7 @@ N126 · Need to Know. Give an adult the reason first, and the effort follows.
 
 ## Close
 
-N127 · Back at Narmada Bank's Chennai learning centre, six weeks later, Lakshmi pins a fresh branch report next to those green feedback sheets. Imran is back at his counter, guided by a mentor, clearing Know Your Customer checks calmly, and his branch's audit exceptions have finally dropped — all four rungs of Kirkpatrick's ladder climbed together.
+N127 · Back at Narmada Bank's Chennai learning centre, three months later, Lakshmi pins a fresh branch report next to those green feedback sheets. Imran is back at his counter, guided by a mentor, clearing Know Your Customer checks calmly, and his branch's audit exceptions have finally dropped — all four rungs of Kirkpatrick's ladder climbed together.
 > 1 S: Chennai learning centre board showing Imran's branch audit errors dropping; Lakshmi smiling
 
 N128 · One small thing for your own branch. Take the last training you attended. Was it Training for today's desk, Education for a named next desk, or broad Development? And did anybody measure it beyond the feedback sheet?
