@@ -143,7 +143,7 @@
           html: `<div class="grid-3">
             ${card('1', 'Resident', { size: 'tall', hi: ans ? 'sage' : (s === 0 ? 'amber' : 'sky'), valColor: ans ? 'sage' : 'sky', sub: ans ? '✓' : '' })}
             ${card('2', '100%', { size: 'tall', hi: ans ? 'sage' : (s === 1 ? 'amber' : 'sky'), valColor: ans ? 'sage' : 'sky', sub: ans ? '✓' : '' })}
-            ${card('3', 'Interest', { size: 'tall', hi: ans ? 'coral' : (s === 2 ? 'amber' : 'sky'), valColor: ans ? 'coral' : 'amber', sub: ans ? '✗' : '' })}
+            ${card('3', 'Interest', { size: 'tall', hi: ans ? 'coral' : 'sky', valColor: ans ? 'coral' : 'sky', sub: ans ? '✗' : '' })}
           </div>`,
           strip: ans ? '1 & 2 Only' : '',
           stripHi: ans ? 'sage' : 'amber'
@@ -164,7 +164,7 @@
           kickerColor: ans ? 'sage' : 'amber',
           html: `<div class="grid-2x2">
             ${card('A', 'USD', { size: 'compact', hi: ans ? 'sage' : 'sky', valColor: ans ? 'sage' : 'sky' })}
-            ${card('B', 'Any FC', { size: 'compact', hi: ans ? 'coral' : 'amber', valColor: ans ? 'coral' : 'amber' })}
+            ${card('B', 'Any FC', { size: 'compact', hi: ans ? 'coral' : 'sky', valColor: ans ? 'coral' : 'sky' })}
             ${card('C', '0% Int', { size: 'compact', hi: ans ? 'sage' : 'sky', valColor: ans ? 'sage' : 'sky' })}
             ${card('D', 'CRR+SLR', { size: 'compact', hi: ans ? 'sage' : 'sky', valColor: ans ? 'sage' : 'sky' })}
           </div>`,
