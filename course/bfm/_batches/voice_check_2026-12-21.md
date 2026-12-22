@@ -28,3 +28,28 @@ A15b 136 / 44 / 23.95; A16 128 / 43 / 22.07; A16b 124 / 41 / 21.21 → `BFM/<ID>
 
 **Lesson:** the enhancer can drop a whole spoken number line, not only swap a consonant; the raw-vs-enhanced word
 check catches it. Word times for stage audio can come from the raw take.
+
+## A17, A18, A19 (same evening)
+
+Takes `BFM/<ID>/voice/b1, b2` → `voice/part_N.mp3`; enhanced on Kaggle (`caiib-a17-a19-enh`), words with
+`kaggle_words.py --ends` on raw and enhanced takes.
+
+**Raw vs script:** complete except **A18 part 2, which stopped at "That wraps up residency and NRI loans."**: the
+closing three sentences (breather, OfficerOS line) were missing. The owner generated them as one short clip starting
+with that sentence (`voice/part_3.mp3`); enhanced on its own (`caiib-a18-tail-enh`), level-matched and joined after
+"masala bonds." (cut at the pause, 0.12 s gap); its word times come from a local whisper pass, offset onto the take.
+
+**Enhanced vs raw:** 52 suspect spots, clip-checked on large-v3 (`caiib-clips-a17a19-1221`; `kaggle_clips.py` ids now
+carry their folder, since every lesson names its takes `part_N`). Real swaps:
+- A17 "tax form trap" → "tax bomb trap"; "current account" → "torrent account"; "Does an RFC" → "Doesn't RFC";
+  homework "FCNR B" → "FCNR lead", "NRI" → "NRP".
+- A18 "N R" / "R N O R" → "R&R" / "R&OR" (p1), "RNOR" → "are in OR" (p2); "end uses" → "end-users".
+- A19 "Godavari" → "Bodhavari".
+
+All 8 windows re-enhanced with `--denoise_only` (`caiib-fix-a17a19-1221-enh`), heard again, spliced with
+`splice_fix.py`; first enhances in `voice_enhanced/_unspliced/`.
+
+**Stage audio:** A17 132 lines, 40 holds, 24.30 min; A18 122 / 41 / 24.32; A19 108 / 29 / 23.83 →
+`BFM/<ID>/stage/master.wav`, `words.json`.
+
+**Lesson:** check the end of every take against the script's last line: a take can stop a few sentences short.

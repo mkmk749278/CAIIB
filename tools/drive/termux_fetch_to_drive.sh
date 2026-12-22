@@ -9,6 +9,10 @@
 #   curl -sL https://raw.githubusercontent.com/mkmk749278/CAIIB/main/tools/drive/termux_fetch_to_drive.sh | bash -s -- \
 #     BFM/_downloads/class_captions https://youtu.be/ID1 https://youtu.be/ID2
 #
+# A long list: give @<file in the repo> instead of URLs (first column = video id, # = comment). It skips captions that are
+# already in Drive and uploads after every video, so if the phone stops, the same line carries on where it left off:
+#   curl -sL .../termux_fetch_to_drive.sh | bash -s -- ABM/_downloads/captions @research/abm/recalls/videos.tsv
+#
 # Drive access: reuses the rclone remote "creator" that the Creator repo's Termux script set up on the phone, pointed
 # at the CAIIB folder instead (same Google account). First run on a phone without it: a browser opens; sign in with the
 # account that owns the CAIIB folder and tap Allow.
@@ -32,9 +36,15 @@ REMOTE="creator,root_folder_id=$CAIIB_FOLDER_ID:"
 
 # A search term (ytsearchN:words) or a playlist URL is expanded into its videos first, so each video is fetched (and retried) on its own with a pause
 # between, instead of one burst (2026-11-21: a whole playlist in one go got 429 at once).
-urls=()
+urls=(); LIST=""
 for u in "$@"; do
-  if [[ "$u" == ytsearch* ]]; then
+  if [[ "$u" == @* ]]; then
+    LIST=1; inDrive=" $(rclone lsf "${REMOTE}$DEST" 2>/dev/null | sed -n 's/^\(.\{11\}\)\..*vtt$/\1/p' | sort -u | tr '\n' ' ')"
+    mapfile -t ids < <(curl -fsSL "https://raw.githubusercontent.com/mkmk749278/CAIIB/main/${u#@}" | grep -v '^#' | cut -f1)
+    for id in "${ids[@]}"; do [[ -z "$id" || "$inDrive" == *" $id "* ]] || urls+=("https://youtu.be/$id"); done
+    echo "List: ${#ids[@]} videos, ${#urls[@]} still to fetch"
+    [[ ${#ids[@]} -gt 0 && ${#urls[@]} -eq 0 ]] && { echo "All done already. Tell Claude: the captions are in Drive, CAIIB/$DEST."; exit 0; }
+  elif [[ "$u" == ytsearch* ]]; then
     # A search ("ytsearch30:CAIIB BFM memory based questions"): its videos, newest first, without repeats.
     mapfile -t ids < <(yt-dlp --js-runtimes node --flat-playlist --no-warnings -q --print "%(id)s" "$u")
     echo "Search '${u#*:}': ${#ids[@]} videos"
@@ -52,12 +62,25 @@ set -- "${urls[@]}"
 # between videos and retry a failure once after two minutes. Only the ORIGINAL-language track ("<lang>-orig": English
 # for English classes, Hindi for Hindi ones), never YouTube's machine translation into English: the translated track
 # is what YouTube throttles hardest (2026-11-21), and we translate Hindi ourselves in the session.
-fetch() { yt-dlp --js-runtimes node --skip-download --write-auto-subs --write-subs --sub-langs ".*-orig" --sub-format vtt \
-            --no-warnings -q --sleep-requests 2 --sleep-subtitles 5 -o "%(id)s.%(ext)s" "$1"; }
+# In list mode a video counts only when a caption file arrived, and each one goes to Drive at once.
+command -v termux-wake-lock >/dev/null && termux-wake-lock
+raw() { yt-dlp --js-runtimes node --skip-download --write-auto-subs --write-subs --sub-langs ".*-orig" --sub-format vtt \
+            --no-warnings -q --sleep-requests 2 --sleep-subtitles 5 -o "%(id)s.%(ext)s" "$1" </dev/null; }
+nocap=()
+fetch() {
+  raw "$1" || return 1
+  [[ -n "$LIST" ]] || return 0
+  local id="${1##*/}"
+  if compgen -G "./$id*.vtt" >/dev/null; then rclone copy --include "$id*.vtt" . "${REMOTE}$DEST" </dev/null
+  else nocap+=("$id"); echo "   no captions on this video"; fi
+}
+bad=0
 ok=0; n=0; failed=()
 for url in "$@"; do
   n=$((n + 1)); echo "== $n $url"
-  if fetch "$url"; then ok=$((ok + 1)); else failed+=("$url"); echo "   busy, will retry" >&2; fi
+  if fetch "$url"; then ok=$((ok + 1)); bad=0; else failed+=("$url"); bad=$((bad + 1)); echo "   busy, will retry" >&2; fi
+  # Five refusals in a row = YouTube is throttling this connection: rest ten minutes instead of making it worse.
+  if [[ $bad -ge 5 ]]; then echo "YouTube is busy; resting 10 minutes…"; sleep 600; bad=0; fi
   sleep 25
 done
 if [[ ${#failed[@]} -gt 0 ]]; then
@@ -70,8 +93,9 @@ if [[ ${#failed[@]} -gt 0 ]]; then
   done
   [[ ${#still[@]} -gt 0 ]] && echo "Still failed (send these to Claude, or run again later or on Wi-Fi): ${still[*]}" >&2
 fi
-yt-dlp --js-runtimes node --skip-download --no-warnings -q --print "%(id)s,%(channel)s,%(duration)s,%(title)s" "$@" \
+[[ -n "$LIST" ]] || yt-dlp --js-runtimes node --skip-download --no-warnings -q --print "%(id)s,%(channel)s,%(duration)s,%(title)s" "$@" \
   > captions_index.csv 2>/dev/null || true
+[[ ${#nocap[@]} -gt 0 ]] && echo "No captions: ${nocap[*]}"
 echo "$ok of $n fetched. Uploading to Drive: CAIIB/$DEST/"
 rclone copy --include "*.vtt" --include "captions_index.csv" . "${REMOTE}$DEST" && {
   echo "Done. Tell Claude: captions are in Drive, CAIIB/$DEST ($ok videos)."

@@ -82,7 +82,12 @@ def script_of(ID):
 
 
 def chapters(ID, spec):
-    w = json.load(open(os.path.join(ROOT, f'video/stage/{ID}/data/{ID.lower()}_words.json')))
+    d = os.path.join(ROOT, f'video/stage/{ID}/data')
+    f = next((os.path.join(d, n) for n in (f'{ID.lower()}_words.json', f'{ID}_words.json')
+              if os.path.exists(os.path.join(d, n))), None)  # Gemini's bundles use either case (A12, 2026-12-21)
+    if not f:
+        sys.exit(f'{ID}: no words.json in {d}')
+    w = json.load(open(f))
     start = {l['line_id']: l['start'] for l in w['lines']}
     first, head = {}, None
     for line in open(script_of(ID)):

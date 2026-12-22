@@ -16,6 +16,7 @@ on:
         required: true
 permissions:
   contents: read
+  actions: write   # starts the stage-bridge watcher
 jobs:
   wake:
     runs-on: ubuntu-latest
@@ -32,3 +33,17 @@ jobs:
           URL: ${{ inputs.url }}
         run: |
           python3 -c "import os,sys; sys.path.insert(0,'tools/stage'); from notify_gemini import send_wake; sys.exit(0 if send_wake(os.environ['SUBJ'], os.environ['TASK'], os.environ['URL']) else 1)"
+      - name: Start the bridge watcher (the answer to this wake-up is a zip in the outbox)
+        if: always()
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          API="https://api.github.com/repos/${{ github.repository }}/actions/workflows/stage-bridge.yml"
+          H=(-sS -H "Authorization: Bearer ${GH_TOKEN}" -H "Accept: application/vnd.github+json")
+          BUSY=0
+          for S in in_progress queued; do
+            N=$(curl "${H[@]}" "$API/runs?status=$S&per_page=1" | python3 -c 'import json,sys; print(json.load(sys.stdin).get("total_count",0))')
+            BUSY=$((BUSY + N))
+          done
+          if [ "$BUSY" -gt 0 ]; then echo "a bridge run is already going: no new watcher"; exit 0; fi
+          curl "${H[@]}" -X POST "$API/dispatches" -d '{"ref":"main","inputs":{"watch":true}}' -w 'dispatch HTTP %{http_code}\n' || true

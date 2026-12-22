@@ -3,7 +3,8 @@ enhanced take is transcribed with faster-whisper large-v3. A full-take transcrip
 a short clip of both takes through the strongest model shows whether the enhancer really changed a word.
 
 Usage: python tools/voice/kaggle_clips.py <slug> <spots.json> --datasets <raw takes ds> --kernels <enhance job>
-spots.json = [{"id": "A00_part_2", "t": 199.1}, ...] (raw file <id>.mp3, enhanced <id>.wav, found under the sources)
+spots.json = [{"id": "A00_part_2", "t": 199.1}, ...] (raw file <id>.mp3, enhanced <id>.wav, found under the sources;
+an id may carry its folder, "caiib-a17-voice/part_1", when several lessons share file names: exactly one match or the job stops)
 Output /kaggle/working/clips.json = [{"id", "t", "raw", "enh"}].
 """
 import argparse, json, os, sys, tempfile
@@ -21,7 +22,13 @@ if not os.environ.get("CW_READY"):
 import numpy as np
 from faster_whisper import WhisperModel
 m = WhisperModel("large-v3", device="cuda", compute_type="float16")
-files = {os.path.basename(f): f for f in glob.glob("/kaggle/input/**/*", recursive=True) if f.endswith((".mp3", ".wav"))}
+all_files = [f for f in glob.glob("/kaggle/input/**/*", recursive=True) if f.endswith((".mp3", ".wav"))]
+def find(name):
+    # an id may carry its folder ("caiib-a17-voice/part_1") when several lessons share file names (2026-12-21)
+    hits = [f for f in all_files if f.endswith("/" + name)]
+    if len(hits) != 1:
+        raise SystemExit(f"{name}: {len(hits)} matching files")
+    return hits[0]
 spots = __SPOTS__
 out = []
 def text(f, t0, dur):
@@ -32,7 +39,7 @@ def text(f, t0, dur):
     return " ".join(s.text.strip() for s in segs)
 for s in spots:
     t0 = max(0, s["t"] - 3)
-    out.append(dict(s, raw=text(files[s["id"] + ".mp3"], t0, 9), enh=text(files[s["id"] + ".wav"], t0, 9)))
+    out.append(dict(s, raw=text(find(s["id"] + ".mp3"), t0, 9), enh=text(find(s["id"] + ".wav"), t0, 9)))
     print(len(out), s["id"], s["t"], flush=True)
 json.dump(out, open("/kaggle/working/clips.json", "w"), indent=0)
 print("DONE")
