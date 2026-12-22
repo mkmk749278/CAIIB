@@ -228,7 +228,8 @@ def task(name, ver, pr, file):
         rurl = drive("push", f"_gemini/handoff/{name}", str(rq)).split()[-1]
     print(f"Pushed request: {rurl}\n")
     print("=== WAKE-UP EMAIL (Gmail connector, to the owner's own Gmail, plain text) ===")
-    print(f"Subject: [GEMINI-HANDOFF] {REPO} {name} {ver} research")
+    tag = "ABM-HANDOFF" if name.startswith("ABM_") else "GEMINI-HANDOFF"  # ABM wakes only its own chat (owner, 2026-12-21)
+    print(f"Subject: [{tag}] {REPO} {name} {ver} research")
     print(f"Repo: {REPO}\nTask: {name} ({ver}) research\nHandoff File: {rurl}\n=== END ===")
 
 
@@ -256,7 +257,9 @@ def pull(lid, ver):
     try:
         out = lesson_dir(lid) / f"gemini_listener_{ver}.md"
     except SystemExit:  # a research task, not a lesson
-        out = ROOT / f"research/bfm/inbox/gemini_{lid}_{ver}.md"
+        subj = lid.split("_")[0].lower()  # ABM_RECALLS -> research/abm/inbox (a second subject, 2026-12-21)
+        box = ROOT / f"research/{subj}/inbox"
+        out = (box if box.is_dir() else ROOT / "research/bfm/inbox") / f"gemini_{lid}_{ver}.md"
     out.write_text(text, encoding="utf-8")
     fm = {}
     for line in text.splitlines()[:25]:
