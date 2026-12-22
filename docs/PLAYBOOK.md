@@ -923,3 +923,19 @@ are OFL; ElevenLabs takes only from the paid plan; nothing copied from coaching 
   review, fix, PR and the parallel Module B session work on them through git. `drive.sh` now uses the owner's own
   OAuth client (`GDRIVE_CLIENT_ID` / `GDRIVE_CLIENT_SECRET`) when set: the token was re-authorised with it, and the
   shared rclone client then fails with `unauthorized_client`.
+
+## 9. The OfficerOS app (2026-12-22)
+**Why our own app.** YouTube memberships keep 30 % after GST, need 1,000 subscribers and 4,000 hours on our channel, and bill monthly; an own web app needs none
+of that and can sell a pass that lasts until the exam. Google Play allows an app where students only log in and use what they bought elsewhere (Help 10281818), so
+the Android app sells nothing inside it. Offline video needs the Android app; browsers may delete saved files. The one-page plan with costs is a private doc of the owner's.
+
+**What makes it next-gen (keep these).**
+- The first screen is a question, not a sign-up: the student answers within seconds and the board line writes itself.
+- "How sure are you?" on each answer. The result starts with **sure, but wrong**: the mistakes nobody re-checks in the exam.
+- Every wrong option and every usual wrong figure is matched to the slip that produces it.
+- Sums are typed in, as in the exam, with the basic calculator IIBF allows, and the answer replays key by key.
+- "Watch this moment" opens the lesson at the second it is taught (from `video/stage/<ID>/data/*_beats.json`).
+- Brand look: slate board, ivory, amber, sage for right, coral for slips; Caveat only for board lines, DM Sans for the rest.
+
+**Order.** Preview with ten Module A questions (done 2026-12-22) → owner's feedback → a full 100-question paper across all four modules, independently reviewed →
+web address and hosting (owner's go) → login, only once there is something to save across devices.

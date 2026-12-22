@@ -143,6 +143,13 @@ Never a new loose doc.
   link; the owner uploads to YouTube.
 - **YouTube uploads, hands-free (owner, 2026-12-20: "you post the comment, I pin it; upload when a lesson is done, schedule them to go public with safe limits").** When a lesson's 1080p master passes (the [STAGE-NEXT] wake), Claude writes `course/bfm/youtube/<ID>.json` (title, intro, chapters by script heading, outro, tags, thumbnail words, first comment; varied wording, PLAYBOOK §7b) and runs `tools/youtube/publish.py <ID>` (`--dry` first: look at the thumbnail): it uploads the master private, schedules it in the next free slot (owner, 2026-12-20: "max 6 per day; if Gemini produces less then less": six slots 7:00 AM, 10:00 AM, 1:00 PM, 4:00 PM, 7:00 PM, 9:30 PM IST, one video a slot, at least 1 h after upload; at most 5 uploads per quota day, the API limit), sets the thumbnail, adds it to the module playlist and records it in `tools/youtube/schedule.json` (commit it). `publish.py comments` posts each video's first comment once it is public (GitHub job `youtube-comments` every 30 min); the owner pins it. Then tell the owner the link and the IST time. S00 public 20 Dec 7:30 PM IST, A00–A03 on 21–22 Dec.
 - **Rule updates (owner, 2026-12-22: standard plan; PLAYBOOK §7b point 12).** On any rule change run `python3 tools/check/rule_index.py --find <RBI id or words>` (marks lessons already on YouTube), then: small = description + comment for the owner to pin; medium = also a short "What changed" video; big = re-voice the changed lines and upload a new version. Checks every January and July.
+- **OfficerOS app (owner, 2026-12-22: "We need to build next gen app, remember it; should fall in love").** BFM stays free on
+  YouTube; the paid subjects and mock tests go on our own app: web app first (free BFM mock test, January 2027), Android app with
+  offline videos when ABM is ready. **No Shorts** ("they get swiped away"). Every screen is judged by the owner's bar: would a tired
+  bank officer love using it on a phone at night? Code `app/mock/` (no build step), private preview
+  https://claude.ai/artifact/QBL9iB2ES2izdmtqVhUhax; check questions with `node tools/check/mock_questions.js`. Every question is our
+  own, cites its script line, names the slip behind each wrong option and links to the second of the lesson that teaches it. **This
+  repo is public: never commit paid questions or their answers here.** PLAYBOOK §9.
 - **ROLES (owner, 2026-12-15; replaces "You do all the work; Gemini reviews only", 2026-12-08): "give all work to
   Gemini; you act as admin, quality checker and mediator between GitHub, Gemini and you."** Gemini writes and fixes
   (visuals code, narration edits, research hunts) through `handoff.py` / `batch.py`; Claude runs the gates, renders,
