@@ -4,7 +4,7 @@ const CARDS = [
   ['A00', 'A bank in London draws a draft on an Indian bank, payable in rupees. Is it foreign exchange?', 'Yes. It says rupees, but it was drawn abroad.'],
   ['A00', 'You need more rupees to buy one dollar. Is the rupee stronger or weaker?', 'Weaker. Each rupee buys less of a dollar.'],
   ['A00', 'A spot deal is struck on a Friday. On which day does it settle?', 'Tuesday, the second working day. Saturday and Sunday don’t count.'],
-  ['A00', 'A customer’s forward falls due on a holiday known a month ago. Deliver before or after?', 'Before. A known holiday pulls back, a sudden one pushes forward.'],
+  ['A00', 'A customer’s forward falls due on a known holiday. Deliver on the working day before or after?', 'Before. A known holiday pulls back, a sudden one pushes forward.'],
   ['A00', 'Since when has the market set the rupee’s rate?', 'March 1993. 1991 was the devaluation, and 1992 the dual rate, LERMS.'],
   ['A00', 'Inflation in India runs above inflation in the US. What happens to the rupee?', 'It weakens. The same goods get dearer faster in India.'],
   ['A00', 'Which four currencies are quoted as US dollars for one unit?', 'The pound, the euro, the Australian dollar and the New Zealand dollar.'],
@@ -25,9 +25,9 @@ const CARDS = [
   ['A02', 'Who developed RTGS, and who runs it?', 'IDRBT developed it. RBI runs it.'],
 
   ['A03', 'Where do buying rates start, and where do selling rates start?', 'Buying from the bid, selling from the ask.'],
-  ['A03', 'The margin is 0.15%, taken off a buying rate. What do you multiply by?', '0.9985. For a selling rate you would multiply by 1.0015.'],
+  ['A03', 'The margin is 0.15%, taken off a buying rate. What do you multiply by?', '0.9985.'],
   ['A03', 'You rounded TT selling to four decimals. Which figure goes into bill selling?', 'The full one. Round to show, keep full to build.'],
-  ['A03', 'The margin is given in paise. Multiply, or add and take away?', 'Add or take away. Per cent means multiply.'],
+  ['A03', 'The margin is given in paise. Multiply, or add or subtract?', 'Add or subtract. Per cent means multiply.'],
   ['A03', 'An NRI’s FCNR(B) deposit matures and he wants rupees. Which rate?', 'TT buying. The dollars are already with the bank.'],
   ['A03', 'The bank buys a customer’s foreign cheque today. Which rate?', 'Bill buying. The bank pays first and collects later.'],
 
