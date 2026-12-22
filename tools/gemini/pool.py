@@ -140,7 +140,8 @@ def decide(jobs, st, now):
         elif fresh: g = min(fresh, key=lambda g: (G[g].get('jobs', 0), g))
         elif [g for g in can if g not in tried]: g = min([g for g in can if g not in tried], key=lambda g: (g != first, g))
         else: continue
-        held[k] = dict(g=g, asked=j['asked'], given=now); acts.append(('give', k, g))
+        # first time given but someone already saved a working note (a job from before the pool, or by hand): it counts as started
+        held[k] = dict(g=g, asked=j['asked'], given=min(now, j['working']) if j['working'] and not tried else now); acts.append(('give', k, g))
     for k in [k for k in st['tried'] if k not in jobs or jobs[k]['answered'] > jobs[k]['asked']]: st['tried'].pop(k)
     return acts
 
