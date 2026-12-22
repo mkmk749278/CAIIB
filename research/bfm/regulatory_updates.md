@@ -157,3 +157,17 @@ Outside BFM (noted, not taught here): loan-recovery conduct Directions from 1 Ja
 5. **Before the 31 Dec 2026 fact freeze**: MPC 2–4 Dec 2026 outcome; Vision Dec 2026 and Jan 2027 issues; RBI
    notifications 11 Nov – 31 Dec 2026; full text of CRR 99% (RBI/2026-27/290) and CVA Directions; dates marked
    "verify" in the July–December section.
+
+## RBI notifications 23 Nov to 22 Dec 2026 (read from RBI's own feed and pages RBI/2026-27/304 to 338, 2026-12-22)
+Quick way to repeat this: `https://www.rbi.org.in/notifications_rss.xml` lists the newest ten; `NotificationUser.aspx?Id=<n>` gives each one (last seen Id 13794).
+
+| Item | Date | Our lessons | Do |
+|---|---|---|---|
+| **Secondary Market Transactions in Government Securities Directions, 2026** (Id 13794; PR 2026-2027/1752): a consolidation of existing rules, says RBI; Repo Directions 2025 updated the same day (market timings, repo of a security sold outright) | 21 Dec | C01 (short sale, N103), C04b (T+1; repo), C05 | **Full text not read** (rbidocs PDF does not open from the cloud). Before the freeze: confirm T+1 and the short-sale scope, change the source names on the C01 / C04b opening cards |
+| FCNR(B) swap facility: on the depositor's death inside the one-year lock-in the bank may settle the claim; the swap with RBI is not cancelled (RBI/2026-27/331) | 15 Dec | A17 | clarification, no change |
+| Securitisation Transactions Amendment Directions (RBI/2026-27/304 to 307) | 23 Nov | B11b | read 2026-12-22: in force 1 Apr 2027; notes only in demat form, ticket ₹1 crore at issue and at every later transfer. B11b does not state a ticket size: no change |
+| KYC Second Amendment: money mules (RBI/2026-27/311 to 316) | 27 Nov | ABM D7 | use in ABM |
+| Branch Authorisation amendments: business correspondents (332 to 338, in force 1 Apr 2027); guidance on AI in the financial sector (327); rural co-operative bank exposure rules (328 to 330) | 10 to 15 Dec | none in BFM (AI: A22, one line at most) | none |
+| Already in our lessons: daily CRR 90 % (310), FERR (320), repo 6.00 % (322), penal rate (324), non-resident debt (325) | 27 Nov to 4 Dec | done | none |
+
+**Year-end check (1 to 3 Jan 2027):** everything RBI issues from 22 to 31 Dec 2026, then stamp the lessons. Rules issued after 31 Dec 2026 are outside the May / June 2027 exam.

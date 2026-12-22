@@ -841,6 +841,10 @@ upload freeze, strike 2 within 90 days = two weeks, strike 3 within 90 days = ch
 human review looks at the channel against point 1. Channels set "made for kids" cannot have memberships: always
 "not made for kids" (`yt.py` sends selfDeclaredMadeForKids false). Members-only videos must be original with no
 claimed music. A third-party page claims higher thresholds from 1 Feb 2027: unconfirmed, re-check in January.
+**Our own channel (2026-12-22, owner's Studio screens, phone and desktop):** the Earn page shows only **1,000 subscribers + 4,000 qualified
+watch hours (or 1 crore Shorts views in 90 days)**, with Memberships listed under it; no 500 / 3,000 tier. YouTube Help
+13429240 still lists India for the 500 tier, and the channel is IN and not made for kids, so the reason is unknown. Plan for 1,000 / 4,000;
+the 500 tier is a bonus if it appears. Help 72851 confirms YPP "updates" from 1 Feb 2027 but shows no new threshold: re-check then.
 
 **9. Comments.** Replies count under the spam policy too: no identical copy-paste replies and no links to unrelated
 sites. Every reply goes out only after the owner's OK (outward-facing), in our own words, per comment.
@@ -849,6 +853,13 @@ sites. Every reply goes out only after the owner's OK (outward-facing), in our o
 are OFL; ElevenLabs takes only from the paid plan; nothing copied from coaching material or the IIBF book.
 
 **11. Our upload rhythm (2026-12-20).** First set at two public slots a day; the owner the same day: "max 6 per day; if Gemini produces less then less; if more, upload max 6". So six slots, 7:00 AM, 10:00 AM, 1:00 PM, 4:00 PM, 7:00 PM and 9:30 PM IST, one video a slot, each at least 1 hour after its upload. The API quota allows 5 uploads per quota day (5 × (1,600 + 50 thumbnail + 50 playlist) = 8,500 of 10,000 units), so a long run averages 5 a day unless Google raises the quota (audit form). Volume is not what the inauthentic-content policy judges; distinct lessons are (point 1). `videos.update` replaces the whole status object: send embeddable and publicStatsViewable with it, or they switch off (seen on S00). A brand-new playlist answers 409 for a few seconds. First comments: GitHub job `youtube-comments` every 30 minutes; the owner pins them.
+
+**12. Rule updates to public videos (owner, 2026-12-22: "make it standard and build the rule list").** YouTube cannot swap a video's file: a corrected copy is a new upload with a new link. So the size of the change decides:
+- *Small* (a rate moves): correct the description, post a comment; the owner pins it.
+- *Medium* (a limit or period changes): the same, plus a short "What changed" video.
+- *Big* (the rule is replaced and the lesson teaches it wrongly): re-voice only the changed lines, render again, upload the new version; it takes the old one's place in the playlist; the old title gets "(old rules, see new version)" and a link. The old copy stays public until memberships open, because private, unlisted and deleted videos do not count towards public watch hours.
+- *Rhythm*: January (rules to 31 Dec, for May/June) and July (rules to 30 June, for Nov/Dec), each with one "All rule changes for this exam" video per subject (BFM: U01).
+- *Finding the lessons*: `python3 tools/check/rule_index.py --find <RBI id or words>` lists every lesson that cites a rule and marks the uploaded ones; the full list is `research/bfm/rule_index.md` (run it with no option after a fact sheet changes). A lead, not proof: also search the key figure.
 
 ## 8. Drive: where media lives (2026-11-19)
 - **Why**: git is for text that changes and gets reviewed. Audio, renders and PDFs are big, binary and replaced
@@ -888,6 +899,8 @@ are OFL; ElevenLabs takes only from the paid plan; nothing copied from coaching 
   `pkg install -y gh rclone && { gh auth status >/dev/null 2>&1 || gh auth login -h github.com -p https -w; } && rclone authorize drive | grep -o '{"access_token".*}' | gh secret set GDRIVE_RCLONE_TOKEN -R mkmk749278/CAIIB && gh secret list -R mkmk749278/CAIIB`
   Same as the Creator repo's render workflows. **Measured 2026-11-19** (Incoterms, 17:22 at 720p): one runner
   20 min; 6 runners + sound runner 6.5 min, same length (1042.2 s), clean decode, -16.3 LUFS. The cloud session itself uses the environment variable of the same name.
+- **Phone lost its Drive sign-in (2026-12-22):** "empty token found" on every upload while the script said YouTube was busy. The script now tests Drive first, signs in
+  again by itself, uploads what is already on the phone, and stops at once if Drive fails.
 - **Phone (Termux) for what the cloud cannot reach (2026-11-20).** YouTube refuses the cloud container ("Sign in to
   confirm you're not a bot") even for captions; the owner's phone works. The pattern is the Creator repo's
   (`scripts/termux_fetch_to_drive.sh` there): one `curl … | bash -s -- …` line the owner pastes into Termux; the
@@ -912,3 +925,31 @@ are OFL; ElevenLabs takes only from the paid plan; nothing copied from coaching 
   review, fix, PR and the parallel Module B session work on them through git. `drive.sh` now uses the owner's own
   OAuth client (`GDRIVE_CLIENT_ID` / `GDRIVE_CLIENT_SECRET`) when set: the token was re-authorised with it, and the
   shared rclone client then fails with `unauthorized_client`.
+
+## 9. The OfficerOS app (2026-12-22)
+**Why our own app.** YouTube memberships keep 30 % after GST, need 1,000 subscribers and 4,000 hours on our channel, and bill monthly; an own web app needs none
+of that and can sell a pass that lasts until the exam. Google Play allows an app where students only log in and use what they bought elsewhere (Help 10281818), so
+the Android app sells nothing inside it. Offline video needs the Android app; browsers may delete saved files. The one-page plan with costs is a private doc of the owner's.
+
+**What makes it next-gen (keep these).**
+- The first screen is a question, not a sign-up: the student answers within seconds and the board line writes itself.
+- "How sure are you?" on each answer. The result starts with **sure, but wrong**: the mistakes nobody re-checks in the exam.
+- Every wrong option and every usual wrong figure is matched to the slip that produces it.
+- Sums are typed in, as in the exam, with the basic calculator IIBF allows, and the answer replays key by key.
+- "Watch this moment" opens the lesson at the second it is taught (from `video/stage/<ID>/data/*_beats.json`).
+- Brand look: slate board, ivory, amber, sage for right, coral for slips; Caveat only for board lines, DM Sans for the rest.
+
+**Full paper 1 (2026-12-22; `app/mock/paper.js`, review `app/mock/review_paper_v1.md`).** 28 A / 30 B / 27 C / 15 D as in the recalled Dec 2025 paper, 29 typed sums,
+four cases. The independent review found 1 High (a case condition that broke the figures) and 5 Medium. For the next papers: solve every case part with all its own
+conditions; never let the false statement always be the last one; keep typed sums near 30; state "already scaled", loan type and day count; take fresh situations, not
+the lessons' round questions with new figures (fair for the free paper only); cover LC, LCR and wilful defaulters as cases. Run `python3 tools/check/mock_links.py` after
+every YouTube upload (it adds "Watch this moment"), then update the page.
+
+**Web address and going live (owner, 2026-12-22: "we do buy it after Jan 1st; meanwhile we do continue with all setup").** Name: officeros.in (free on 22 Dec per the .in
+register; officeros.com was taken in 2022). Hostinger's own page: ₹1,799 for 3 years, then ₹899 a year; tax may be extra; the owner buys it himself, domain only. The app
+now installs on a phone and works with no internet: `python3 tools/app/build.py` makes the web copy in `.cache/app_dist/` (public files only, one version for the
+whole set, refuses faulty questions); `firebase.json` holds the hosting settings. Proposed host: Firebase free plan (Google login on the same account later; free up to 10 GB stored and
+360 MB sent a day). Before launch: year-end rule check of every question, owner's OK, and a privacy page that matches any login added.
+
+**Order.** Preview with ten questions (done 2026-12-22) → full 100-question paper across all four modules, independently reviewed (done 2026-12-22) →
+web address and hosting (owner's go) → login, only once there is something to save across devices.
