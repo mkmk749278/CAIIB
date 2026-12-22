@@ -68,6 +68,10 @@ def parse(path, keep_tags=False, auto=None):
         # Keep only the spoken text: cue-sheet lines (">") are picture directions and must never be voiced.
         # (2026-11-20: the A00 takes were voiced with the cue sheet read aloud; 23,000 characters of credits lost.)
         para = "\n".join(l for l in para.splitlines() if not l.lstrip().startswith(">"))
+        # A heading stuck to the line above (no blank line) was voiced: A19b said "Close" (2026-12-22).
+        head = re.search(r"(?m)^[NMR]\d{2,3}\w* · [^\n]*(?:\n[^#\n]*)*\n(##+ .*)$", para)
+        if head:
+            raise SystemExit(f"{path}: put a blank line before '{head.group(1)}', or it is voiced")
         p = " ".join(para.split())
         if p.startswith("## "):
             section = p[3:]
