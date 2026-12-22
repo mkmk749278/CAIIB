@@ -1,6 +1,6 @@
 # A12 · "Reading the Bell: The Normal Curve and the Z Table" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_A12_r1.md`), corrected by Claude; every sum checked · blind listening r1 asked
+- Status: **c1.1 (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_A12_r1.md`), corrected by Claude; every sum checked · blind listening r1 asked
 - Syllabus: A6.8. Facts with opened sources: `gemini_ABM_SCRIPT_A12_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module A · May / June 2027".
 - Story: Gomti Bank, Lucknow (illustrative), as in A01 and A02; case: Vamsadhara Bank, Visakhapatnam: Murali, Aruna, Venkatesh.
@@ -88,7 +88,7 @@ N019 · Right here is a subtle number that catches many officers off guard: plus
 
 > 1 C: "Trap: μ ± 2σ = 95.44%, NOT 95.00% exactly"
 
-N020 · If a question asks for the exact middle ninety-five per cent, you step out one point nine six standard deviations on each side — not two.
+N020 · If a question asks for the exact middle ninety-five per cent, you step out one point nine six standard deviations on each side — not two — and for an exact ninety-nine per cent, you step out two point five eight standard deviations.
 
 > 1 B: Mark ±1.96σ = exact 95.00% · N: "Exact 95% → μ ± 1.96σ" [F3]
 
@@ -270,7 +270,7 @@ N063 · Press zero point four three three two, minus, zero point one nine one fi
 
 > 1 B: Keys — "0.4332 − 0.1915 = [0.2417] = 24.17%"
 
-N064 · Quick second check using cumulative areas: zero point nine three three two minus zero point six nine one five equals zero point two four one seven. Exact match.
+N064 · Quick second check using cumulative areas, each slice with the left half added: zero point nine three three two minus zero point six nine one five equals zero point two four one seven. Exact match.
 
 > 1 N: "Check 2: 0.9332 − 0.6915 = 0.2417 ✓"
 
@@ -354,7 +354,7 @@ N083 · Let us step away from Lucknow and test every piece on a fresh five-quest
 
 > 1 S: Vamsadhara Bank, Visakhapatnam main ATM lobby (illustrative)
 
-N084 · At Vamsadhara Bank's Visakhapatnam main automated teller machine — ATM for short — daily cash withdrawals follow a normal distribution with a mean of twelve lakh rupees and a standard deviation of two point five lakh rupees.
+N084 · At Vamsadhara Bank's Visakhapatnam main ATM, daily cash withdrawals follow a normal distribution with a mean of twelve lakh rupees and a standard deviation of two point five lakh rupees.
 
 > 1 B: Case Data — "Vamsadhara Bank, Visakhapatnam ATM · μ = ₹12L · σ = ₹2.5L · 200 operating days"
 
@@ -404,7 +404,7 @@ N095 · Do not mix it up with adding the two areas to get sixty-seven point thre
 
 N096 · Question four: Branch Head Aruna tells Murali to load enough cash so stockout risk stays at or below five per cent. Using mean twelve lakh, standard deviation two point five lakh, and one-tailed five per cent z of one point six four five, how many lakh rupees must Murali load?
 
-> 1 N: "Case Q4: Stockout ≤ 5% (z = 1.645) · μ=12L, σ=2.5L · Cash load = ?" · H: 10 s
+> 1 N: "Case Q4: Stockout ≤ 5% (z = 1.645) · μ=12L, σ=2.5L · Cash load = ?" · H: 15 s
 
 N097 · Multiply first: press one point six four five times two point five equals four point one one two five. Then press plus twelve equals sixteen point one one two five lakh rupees — about sixteen lakh eleven thousand two hundred fifty rupees.
 
@@ -458,9 +458,9 @@ N108 · Press fifty-three minus fifty equals three, divided by two equals one po
 
 N109 · Question four: a clearing cell checks four hundred cheques where half are local, so the count of cheques, n, is four hundred and the local-cheque chance, p, is zero point five. Before using a normal bell to approximate this binomial count, what mean and standard deviation do you feed into the curve?
 
-> 1 N: "Q4: Binomial n = 400, p = 0.5 · Normal approx μ and σ?" · H: 10 s
+> 1 N: "Q4: Binomial n = 400, p = 0.5 · Normal approx μ and σ?" · H: 15 s
 
-N110 · Mean is n times p: four hundred times zero point five equals two hundred. Variance is two hundred times zero point five equals one hundred, and pressing the square root key gives a standard deviation of ten.
+N110 · Mean is n times p: four hundred times zero point five equals two hundred. From our binomial formula, variance is n times p times one minus p — so two hundred times zero point five equals one hundred — and pressing the square root key gives a standard deviation of ten.
 
 > 1 B: Keys — "400 × 0.5 = [200] (μ) · 200 × 0.5 = [100] → √ = [10] (σ) ✓"
 
