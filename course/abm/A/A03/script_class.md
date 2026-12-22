@@ -1,6 +1,6 @@
 # A03 · "One Number for the Whole Table: Arithmetic Mean, Missing Frequency, and Combined Mean" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1.1 (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_A03_r1.md`), corrected by Claude; every sum checked · blind listening r1 7/8/–/8, every point fixed, r2 asked
+- Status: **c1.2 LOCKED (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_A03_r1.md`), corrected by Claude; every sum checked · blind listening r1 7/8/–/8, every point fixed, r2 8/8/9/8, every point fixed
 - Syllabus: A3.1, A3.2. Facts with opened sources: `gemini_ABM_SCRIPT_A03_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module A · May / June 2027".
 - Story: Gomti Bank, Lucknow (illustrative), as in A01 and A02; case: Sabarmati Bank, Surat: Hemant, Sarita, Zafar.
@@ -14,7 +14,7 @@ N001 · Back at Gomti Bank's Lucknow branch, Regional Credit Head Kalpana holds 
 
 > 0 C: edition card "CAIIB ABM · Arithmetic Mean: Simple, Grouped & Combined · May / June 2027" · 1 S: Lucknow branch desk; Kalpana holding the printed loan table, Alka, Dheeraj and Farooq listening
 
-N002 · Before Alka answers, Dheeraj checks the practice slip from our previous class — fifty accounts with fourteen under ten lakh and thirty-eight under thirty lakh — and confirms twenty-four accounts sit in the ten-to-thirty lakh slab, a relative frequency of zero point four eight and a frequency density of one point two.
+N002 · Before Alka answers, Dheeraj checks last class's fifty-account practice slip — fourteen under ten lakh and thirty-eight under thirty lakh — confirming twenty-four accounts in the ten-to-thirty lakh slab, relative frequency zero point four eight and frequency density one point two.
 
 > 1 N: "Previous homework check: f = 38 − 14 = 24 · RF = 24 ÷ 50 = 0.48 · FD = 24 ÷ 20 = 1.2 ✓"
 
@@ -170,7 +170,7 @@ N039 · For each row, subtract thirty-five from the midpoint and divide by ten �
 
 > 1 B: "fd: 4×(−2)=−8 · 8×(−1)=−8 · 14×0=0 · 10×(+1)=+10 · 4×(+2)=+8 → Σfd = +2"
 
-N040 · Multiply each tiny step d by its frequency — four, eight, fourteen, ten, and four — giving minus eight, minus eight, zero, plus ten, and plus eight. Add them up: minus sixteen plus eighteen gives just plus two.
+N040 · Multiply each frequency on the board by its tiny step d: four times minus two is minus eight, eight times minus one is minus eight, fourteen times zero is zero, ten times plus one is plus ten, and four times plus two is plus eight. Add them up: minus sixteen plus eighteen gives just plus two.
 
 > 1 B: "Calc: 2 ÷ 40 = 0.05 → × 10 = 0.50 → + 35 = ₹35.50 lakh ✓"
 
@@ -382,7 +382,7 @@ N090 · Let us leave Lucknow for a five-question branch case at Sabarmati Bank i
 
 > 1 S: Sabarmati Bank, Surat branch · Hemant (Branch Manager), Sarita (Credit Officer), Zafar (Accounts Officer)
 
-N091 · Question one. Zafar's payroll sheet shows sixty clerks averaging forty-five thousand rupees a month, and twenty officers averaging one point zero five lakh rupees a month. Notice the mixed units. What is the combined monthly average salary of all eighty staff in thousand rupees?
+N091 · Question one. Zafar's payroll sheet shows sixty clerks averaging forty-five thousand rupees a month, and twenty officers averaging one point zero five lakh rupees a month. Notice the mixed units. What is the combined monthly average salary of all eighty staff in thousand rupees? Stop the video if you need longer.
 
 > 1 N: "Case Q1: 60 clerks @ ₹45k · 20 officers @ ₹1.05 lakh (mixed units!) → Combined mean (₹k)?" · H: 15 s
 
@@ -398,7 +398,7 @@ N094 · Yes, and the combined mean is seventy-five thousand rupees. Do not mix t
 
 > 1 G: "Case Q2: Yes, ₹75k ✓ (Only because N₁ = N₂ = 40; (45 + 105) ÷ 2 = 75)"
 
-N095 · Question three. Sarita reviews ten corporate loans whose reported mean was eighty lakh rupees, and discovers two keying errors at once: a loan of sixty-four lakh was entered as forty-four lakh, and another loan of ninety lakh was entered as one hundred lakh. Find the corrected mean of all ten loans.
+N095 · Question three. Sarita puts ten corporate loans on the board with a reported mean of eighty lakh rupees, and spots two keying errors at once: sixty-four lakh was entered as forty-four lakh, and ninety lakh was entered as one hundred lakh. Find the corrected mean of all ten loans. Stop me here if you want more time.
 
 > 1 N: "Case Q3 (Board): 10 loans avg ₹80L · ₹64L entered as ₹44L AND ₹90L entered as ₹100L → Corrected mean?" · H: 15 s
 
@@ -470,7 +470,7 @@ N111 · Nine hundred and fifty rupees. Six times five hundred is three thousand;
 
 ## Close
 
-N112 · Before we close the Lucknow desk, four big tools carried this whole lesson. Pull all four names back from memory first.
+N112 · Before we close today's notebook, four big tools carried this whole lesson. Pull all four names back from memory first.
 
 > 1 S: 4-branch Mind Map with "Arithmetic Mean" at centre · H: 8 s
 

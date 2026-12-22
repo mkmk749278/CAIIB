@@ -54,7 +54,7 @@ N010 · Multiply the two growth factors: one point two five times zero point eig
 
 N011 · Notice a clean rule right away. For two observations, taking the square root once gives the geometric mean. For four observations, taking the square root twice — square root, then square root again — gives the fourth root directly on your basic eight-function calculator, with no fancy keys needed at all.
 
-> 1 N: "n = 2 → press √ once · n = 4 → press √ twice (since √(√x) = x ^(1/4))"
+> 1 N: "n = 2 → press √ once · n = 4 → press √ twice (since √(√x) = x to the power 1/4)"
 
 N012 · Let us work a full four-year branch sum together. Kalpana hands Dheeraj the four-year annual deposit growth rates of Lucknow's NRI desk: plus twenty per cent in year one, minus ten per cent in year two, plus twenty-five per cent in year three, and plus twelve per cent in year four. Find the compound annual growth rate, or CAGR.
 
@@ -112,7 +112,7 @@ N024 · There is a standard basic-calculator approximation that finds any nth ro
 
 N025 · Why does it work? Pressing square root twelve times shrinks any number right down near one, where dividing the tiny extra bit by n safely splits the power; pressing multiply-equals twelve times then builds the answer right back up.
 
-> 1 N: "√ × 12 takes x ^(1/4096); scaling excess by 1/n and squaring 12 times recovers x ^(1/n)"
+> 1 N: "√ × 12 takes x to the power 1/4096; scaling excess by 1/n and squaring 12 times recovers x to the power 1/n"
 
 N026 · Let us warm up on the cube root of twenty-seven, where we already know the exact answer is three. Pick up your basic calculator and press every key with me.
 
@@ -166,7 +166,7 @@ N037 · Think back to what a frequency means: it simply tells you how many times
 
 N038 · In textbooks with large numbers, you take logarithms, sum f times log x, divide by N, and take the antilog. Inside a CAIIB exam hall without log tables, small-frequency tables solve cleanly by multiplying out the powers directly and using either repeated square roots or the twelve-press method.
 
-> 1 N: "Textbook form: GM = Antilog(Σf·log x ÷ N) · Basic-calculator form: multiply x^f terms, then Nth root"
+> 1 N: "Textbook form: GM = Antilog(Σf·log x ÷ N) · Basic-calculator form: multiply x (to the power f) terms, then Nth root"
 
 N039 · Let us work a grouped geometric mean together. Let us read a small three-row table off the board: value two appears twice, value four appears three times, and value eight appears once. Find the geometric mean.
 
