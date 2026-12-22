@@ -62,7 +62,7 @@
         return { kicker: '1&2', kickerColor: 'sage', html: UI.svgTwoPanel('left', 'True', '1&2', 'True', 'False', 'Stmt 3', 'ECGC', '#62c79b', '#e67a68'), strip: '' };
       }
       if (s === 4 || (inHold && t >= 1209)) {
-        return { kicker: 'Q3·False?', html: UI.svgFourOptions([['A·ECGC', 'Commerce·IRDAI'], ['B·EXIM', '1981·RBI'], ['C·EXIM', 'SB+6m Deposits'], ['D·ECGC', 'Since 1957']], t >= 1229.19 ? 4 : t >= 1223.83 ? 3 : t >= 1218.83 ? 2 : t >= 1213.51 ? 1 : 0), strip: '' };
+        return { kicker: 'Q3·False?', html: UI.svgFourOptions([['A·ECGC', 'Commerce·IRDAI'], ['B·EXIM', '1981·RBI'], ['C·EXIM', 'Savings+6m'], ['D·ECGC', 'Since 1957']], t >= 1229.19 ? 4 : t >= 1223.83 ? 3 : t >= 1218.83 ? 2 : t >= 1213.51 ? 1 : 0), strip: '' };
       }
       return { kicker: 'Opt-C', kickerColor: 'coral', html: UI.svgTwoPanel('right', 'Opt-C', 'False!', 'No-SB/CA', 'Act', '≥12m', 'Deposits', '#e67a68', '#62c79b'), strip: 'RULE', stripHi: 'coral' };
     }
