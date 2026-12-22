@@ -312,7 +312,7 @@ N073 · That acquirer must also have earned a net profit after tax, PAT for shor
 
 > 1 C: "Guardrail 1b: Positive PAT in each of previous 3 consecutive financial years (unlisted: BBB− or above)"
 
-N074 · Guardrail two, how much banks may fund: total bank financing cannot exceed seventy-five per cent of the independently assessed acquisition value, and the acquirer must bring the remaining twenty-five per cent from its own funds, never from other borrowings.
+N074 · Guardrail two, how much banks may fund: total bank financing cannot exceed seventy-five per cent of the independently assessed acquisition value, and the acquirer must bring the remaining twenty-five per cent from its own funds: profits kept, assets sold or fresh shares. Another loan does not count, except a short bridge that RBI allows a listed company.
 
 > 1 C: "Guardrail 2: Max 75% bank funding · Min 25% acquirer's own funds (no borrowings)"
 
