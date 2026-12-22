@@ -1,6 +1,6 @@
 # A10 · "From Single Odds to Expected Rupees: Random Variables, Expectation, and Standard Deviation" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_A10_r1.md`), corrected by Claude; every sum checked · blind listening r1 asked
+- Status: **c1.1 (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_A10_r1.md`), corrected by Claude; every sum checked · blind listening r1 asked
 - Syllabus: A6.3, A6.4, A6.5. Facts with opened sources: `gemini_ABM_SCRIPT_A10_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module A · May / June 2027".
 - Story: Gomti Bank, Lucknow (illustrative), as in A01 and A02; case: Subarnarekha Bank, Jamshedpur: Dipankar, Barnali, Pranjal.
@@ -101,6 +101,14 @@ N021 · Add the three given probabilities: zero point four zero plus zero point 
 N022 · For Alka, checking that probabilities sum to one guarantees no economic scenario has been accidentally left out of the branch's risk model.
 
 > 1 N: "Branch takeaway: Checking ∑ P(x) = 1 ensures no scenario is missing"
+
+N022a · The same table can be read as a running total. Zero cash-outs, zero point four zero. One or fewer, zero point four zero plus zero point three zero, that is zero point seven zero. Two or fewer, zero point nine zero. Three or fewer, one.
+
+> 1 B: "0: 0.40 | ≤ 1: 0.70 | ≤ 2: 0.90 | ≤ 3: 1.00"
+
+N022b · This running total has its own name: the Cumulative Distribution Function, or CDF, written capital F of x. It answers the question "at most how many", and at the top value it always reaches one.
+
+> 1 C: "CDF, F(x) = chance that X is x or less"
 
 ## Expected Value: The Probability-Weighted Long-Term Average
 
@@ -206,7 +214,7 @@ N047 · Look at what that number tells Alka immediately: expected profit is thre
 
 > 1 N: "Branch takeaway: SD (₹5.55L) > E(X) (₹3.80L) → high risk, needs credit cap"
 
-N048 · Now your turn on a four-row board table that closely mirrors a past exam sum. The table is up on the board: daily ATM outages X take the values zero, one, two, and three, with probabilities zero point two five, zero point one five, zero point two zero, and zero point four zero. First check they add to one, then find E of X, Variance, and Standard Deviation.
+N048 · Now your turn on a four-row board table that closely mirrors a past exam sum. The table is up on the board: daily ATM outages X take the values zero, one, two, and three, with probabilities zero point two five, zero point one five, zero point two zero, and zero point four zero. First check they add to one, then find E of X, Variance, and Standard Deviation. Stop the video while you work through the four rows.
 
 > 1 C: "Board Table (ATM Outages): X = 0 (0.25) · 1 (0.15) · 2 (0.20) · 3 (0.40) · Find E(X), Var(X), SD(X)" · H: 15 s
 
@@ -229,6 +237,18 @@ N052 · Now square the mean: press one point seven five, times, one point seven 
 N053 · Finally, press the square-root key on one point four eight seven five: you get one point two one nine six — roughly one point two two outages. Notice how fast the basic calculator handled a four-row distribution with zero brackets and zero x-squared keys.
 
 > 1 B: "SD(X) = √1.4875 ≈ 1.22 outages"
+
+N053a · One small table comes back in every paper: a trial with only two results, yes or no. Say a customer renews a deposit with probability zero point eight zero, and does not with probability zero point two zero. Write one for yes and zero for no.
+
+> 1 B: "Yes = 1 · p = 0.80 | No = 0 · q = 0.20"
+
+N053b · The mean is one times zero point eight zero, that is zero point eight zero. One times one is still one, so E of X squared is also zero point eight zero. Take away zero point eight zero times zero point eight zero, which is zero point six four, and the variance is zero point one six.
+
+> 1 B: "0.80 − 0.64 = 0.16"
+
+N053c · Now multiply the two chances: zero point eight zero times zero point two zero is also zero point one six. That is the short way for one yes-or-no trial: variance is p times q, the chance of yes times the chance of no.
+
+> 1 G: "One trial: variance = p × q = 0.80 × 0.20 = 0.16"
 
 ## Linear Transformations: What Happens to Mean and Variance Under a + bX
 
@@ -370,23 +390,23 @@ N086 · Zero — continuous probability is always measured over an interval, nev
 
 N087 · Five. In a single loan trial, a borrower either pays the Equated Monthly Instalment, or EMI, on time with probability zero point nine zero, or defaults with probability zero point one zero. What is the variance of this single trial?
 
-> 1 C: "RF 5: Single trial · p = 0.90, q = 0.10 · Find Variance (p × q)" · H: 7 s
+> 1 C: "RF 5: Single trial · p = 0.90, q = 0.10 · Variance?" · H: 7 s
 
 N088 · Multiply p times q: zero point nine zero times zero point one zero equals zero point zero nine.
 
 > 1 B: "RF 5 Answer: Var = p × q = 0.90 × 0.10 = 0.09"
 
-N089 · Six. What does a Cumulative Distribution Function, or CDF, written capital F of x, measure for any random variable X?
+N089 · Six. A question paper prints capital F of three. In words, which probability is it asking for?
 
-> 1 C: "RF 6: What does Cumulative Distribution Function F(x) measure?" · H: 5 s
+> 1 C: "6: F(3) = the chance of what?" · H: 5 s
 
-N090 · It measures the cumulative probability that X is less than or equal to x, climbing steadily until it reaches one at the top value.
+N090 · The probability that X is three or less. Capital F is the cumulative function, the running total up to that value, not the chance of exactly three.
 
 > 1 B: "RF 6 Answer: F(x) = P(X ≤ x), rising to 1"
 
 ## Close
 
-N091 · Before we close Lucknow's product sheet, pause for a moment and recall the four core steps we used to judge any uncertain bank product today.
+N091 · Before we close today's notebook, pause for a moment and recall the four core steps we used to judge any uncertain bank product today.
 
 > 1 C: "Final Recall: Name the 4 steps to evaluate a discrete random variable" · H: 8 s
 
