@@ -51,9 +51,24 @@ const LINKS = {
   "t": "Class 4: Forex Rate Sums on a Basic Calculator"
  },
  "A12": {
-  "v": "vGbStIoecNw",
+  "v": "eXDK8eTHPb4",
   "on": "2026-12-22T10:30:00Z",
   "t": "Class 14: Export Bill Discounting and Crystallisation Solved Step by Step"
+ },
+ "A13": {
+  "v": "Q9hyAVEnxy8",
+  "on": "2026-12-22T13:30:00Z",
+  "t": "Class 15: Import Bills"
+ },
+ "A14": {
+  "v": "bxBbip4cgDs",
+  "on": "2026-12-22T16:00:00Z",
+  "t": "Class 16: Factoring vs Forfaiting"
+ },
+ "A15": {
+  "v": "Gf9sK3bOvAU",
+  "on": "2026-12-23T01:30:00Z",
+  "t": "Class 17: Country Risk Provisioning and ECGC Policies"
  }
 };
-const AT = {"nostro": 170, "spot": 64, "cross": 275, "lcgoods": 182, "five": 260, "cif": 123, "premium": 499, "cancel": 102, "pclimit": 183, "pcdraw": 297, "perunit": 2307, "billbuy": 1382, "billsell": 1463, "crystal": 1327};
+const AT = {"nostro": 170, "spot": 64, "cross": 275, "lcgoods": 182, "five": 260, "cif": 123, "premium": 499, "cancel": 102, "pclimit": 183, "pcdraw": 297, "perunit": 2307, "billbuy": 1382, "billsell": 1463, "crystal": 1327, "shipyard": 1238, "fwdimport": 1291, "eefc": 1134, "country": 426, "confirmed": 1205};
