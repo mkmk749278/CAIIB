@@ -375,7 +375,7 @@
       const circum = 2 * Math.PI * 16;
       holdRing.setAttribute('stroke-dasharray', circum.toFixed(1));
       holdRing.setAttribute('stroke-dashoffset', (circum * (1 - frac)).toFixed(1));
-      holdText.textContent = `YOUR CALL · ${Math.ceil(rem)}s`;
+      holdText.textContent = `${['N022', 'N069'].includes(hold.after) ? 'NOTE IT' : 'YOUR CALL'} · ${Math.ceil(rem)}s`;
     } else {
       holdPill.classList.remove('active');
       stepDots.style.display = 'flex';

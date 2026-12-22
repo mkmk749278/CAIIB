@@ -261,7 +261,7 @@
             <rect data-card="1" x="260" y="14" width="600" height="186" rx="22" fill="#2c2415" stroke="#e8b05c" stroke-width="2.5"/>
             <text x="560" y="68" text-anchor="middle" fill="#e8b05c" font-size="32" font-weight="700" font-family="Plus Jakarta Sans, sans-serif">BACK ONSHORE</text>
             <text x="560" y="124" text-anchor="middle" fill="#f3f4f6" font-size="36" font-weight="800" font-family="Plus Jakarta Sans, sans-serif">Airport · Bank · Agent</text>
-            <text x="560" y="172" text-anchor="middle" fill="#c9b898" font-size="30" font-weight="600" font-family="Plus Jakarta Sans, sans-serif">All Three Sell Dollars</text>
+            <text x="560" y="172" text-anchor="middle" fill="#c9b898" font-size="32" font-weight="600" font-family="Plus Jakarta Sans, sans-serif">All Three Sell Dollars</text>
           </svg>`,
           strip: ''
         };
