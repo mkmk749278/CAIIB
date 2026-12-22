@@ -95,6 +95,8 @@ A phone held sideways shows the frame about 69 mm tall: small type is unreadable
    text, and never an empty board while the voice talks.
 9. A calculator display shows exactly the digits being typed on the keys shown (or nothing); never a fixed number.
 10. Short tags echo the spoken words ("HALF CHATTER" for "half of that time goes in greetings"), never a new claim.
+11. **Who is who (A16b, 2026-12-22):** every person card carries the right name, place and status from the script (resident / NRI,
+    exporter / importer, buyer / seller, bank / customer). A shared drawing has no default person: pass the name each time.
 11. Motion is calm and monotonic: things move in, settle and stay. No sway loops, no shaking, no hard cuts; crossfades
    only between things in different places.
 
