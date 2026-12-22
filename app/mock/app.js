@@ -7,7 +7,7 @@ let QS, N, MINUTES;
 const app = $('#app'), sheet = $('#sheet'), live = $('#live');
 const store = { get() { try { return JSON.parse(localStorage.getItem(KEY)) || {}; } catch { return {}; } }, set(v) { try { localStorage.setItem(KEY, JSON.stringify(v)); } catch {} } };
 let S = store.get(); if (S.run) { S.runs = { ten: S.run }; S.lasts = { ten: S.last }; delete S.run; delete S.last; } S.runs ||= {}; S.lasts ||= {}; S.paper ||= 'full';
-let calc = new Calc(), tick, demo, opener;
+let calc = new Calc(), tick, demo, opener, keep;
 const save = () => store.set(S);
 const run = () => S.runs[S.paper];
 function load(p) { // full, ten, or fix: only the ones missed last time
@@ -68,7 +68,8 @@ function home() {
     <button class="main" data-go="start">Start the test</button>`}
     ${last && r?.done ? `<button class="text" data-go="result">See your last result: ${last.score} of ${N}</button>` : ''}
   </section>
-  <p class="foot">Rules as at 31 December 2026, for the May/June 2027 exam. OfficerOS is independent and not affiliated with IIBF.</p>`;
+  ${keep ? '<button class="text keep" data-go="keep">Keep it on your phone</button>' : ''}
+  <p class="foot">Rules as at 31 December 2026, for the May/June 2027 exam. OfficerOS is independent and not affiliated with IIBF. <a href="privacy.html">Privacy</a></p>`;
 }
 
 /* test */
@@ -210,6 +211,7 @@ document.addEventListener('click', e => {
   if (d.warm) { S.warm = +d.warm; save(); buzz(12); home(); live.textContent = $('.after p:last-child').textContent; return; }
   if (d.mode) { S.mode = d.mode; save(); $$('[data-mode]').forEach(x => x.setAttribute('aria-checked', x === b)); return; }
   if (d.paper) { load(d.paper); save(); home(); $(`[data-paper="${d.paper}"]`).focus({ preventScroll: true }); return; }
+  if (d.go === 'keep') { const k = keep; keep = null; k?.prompt(); return home(); }
   if (d.go === 'fix') return start('fix', QS.filter((q, i) => !right(q, r.a[i])).map(q => q.id));
   if (d.go) return d.go === 'start' || d.go === 'fresh' ? start(S.paper, r?.ids) : go({ home: '', resume: 'test', result: 'result' }[d.go]);
   if (d.keys) return play(b);
@@ -246,5 +248,9 @@ document.addEventListener('visibilitychange', () => { if (document.hidden) save(
 function go(v) { const now = location.hash.slice(1); if (now === v) route(); else location.hash = v; }
 function route() { const v = location.hash.slice(1); shut(); scrollTo(0, 0); v === 'test' ? test() : v === 'result' ? result() : home(); }
 addEventListener('hashchange', route);
+/* on the phone: install button when the browser offers it, and a full copy for use without internet */
+addEventListener('beforeinstallprompt', e => { e.preventDefault(); keep = e; if (document.body.className === 'home') home(); });
+addEventListener('appinstalled', () => { keep = null; if (document.body.className === 'home') home(); });
+if (location.protocol === 'https:' || location.hostname === 'localhost') navigator.serviceWorker?.register('sw.js').catch(() => {});
 route();
 }

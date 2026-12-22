@@ -1,0 +1,3 @@
+{ "id": "/", "name": "OfficerOS: CAIIB mock test", "short_name": "OfficerOS", "description": "A free full mock test for the CAIIB Bank Financial Management paper, with a reason for every wrong answer.",
+  "lang": "en-IN", "start_url": "./", "scope": "./", "display": "standalone", "orientation": "portrait", "background_color": "#12171c", "theme_color": "#12171c", "categories": ["education"],
+  "icons": [ { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" }, { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" }, { "src": "icon-mask.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" } ] }

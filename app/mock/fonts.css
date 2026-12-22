@@ -1,0 +1,5 @@
+/* DM Sans and Caveat, SIL Open Font Licence (fonts/LICENSE-*.txt). Kept with the app so it works without internet; the rupee sign is in the -ext files. */
+@font-face{font-family:"DM Sans";font-weight:100 1000;font-display:swap;src:url(fonts/dm-sans-latin-wght-normal.woff2) format("woff2")}
+@font-face{font-family:"DM Sans";font-weight:100 1000;font-display:swap;src:url(fonts/dm-sans-latin-ext-wght-normal.woff2) format("woff2");unicode-range:U+0100-02FF,U+1E00-1EFF,U+20A0-20AB,U+20AD-20C0}
+@font-face{font-family:Caveat;font-weight:400 700;font-display:swap;src:url(fonts/caveat-latin-wght-normal.woff2) format("woff2")}
+@font-face{font-family:Caveat;font-weight:400 700;font-display:swap;src:url(fonts/caveat-latin-ext-wght-normal.woff2) format("woff2");unicode-range:U+0100-02FF,U+1E00-1EFF,U+20A0-20AB,U+20AD-20C0}

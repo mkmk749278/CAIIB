@@ -149,3 +149,5 @@ details .story{margin:10px 0 0}
 .pad button{min-height:52px;border-radius:14px;font-size:21px;font-weight:500;box-shadow:0 3px 0 #0b0f13}
 .pad .n{background:#4a5865}.pad .o{background:var(--lift);font-size:18px}.pad .eq{background:var(--amber);color:#1c1509;grid-row:span 2;font-size:26px}.pad .wide{grid-column:span 2}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.keep{display:block;margin:26px auto 0}.foot a{color:inherit}
+.plain h1{font-size:26px;margin:22px 0 8px}.plain h2{font-size:18px;margin:26px 0 6px}.plain p{line-height:1.6}.plain .text{padding:0}

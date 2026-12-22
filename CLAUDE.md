@@ -147,7 +147,7 @@ Never a new loose doc.
   YouTube; the paid subjects and mock tests go on our own app: web app first (free BFM mock test, January 2027), Android app with
   offline videos when ABM is ready. **No Shorts** ("they get swiped away"). Every screen is judged by the owner's bar: would a tired
   bank officer love using it on a phone at night? Code `app/mock/` (no build step), private preview
-  https://claude.ai/artifact/QBL9iB2ES2izdmtqVhUhax; check questions with `node tools/check/mock_questions.js`. Full paper 1 (100 questions) built and reviewed 2026-12-22; after every YouTube upload run `tools/check/mock_links.py` and update the page. Every question is our
+  https://claude.ai/artifact/QBL9iB2ES2izdmtqVhUhax; check questions with `node tools/check/mock_questions.js`. Full paper 1 (100 questions) built and reviewed 2026-12-22; after every YouTube upload run `tools/check/mock_links.py` and update the page. Address officeros.in, bought by the owner after 1 Jan 2027; web copy by `tools/app/build.py`; not public before the year-end rule check and the owner's OK. Every question is our
   own, cites its script line, names the slip behind each wrong option and links to the second of the lesson that teaches it. **This
   repo is public: never commit paid questions or their answers here.** PLAYBOOK §9.
 - **ROLES (owner, 2026-12-15; replaces "You do all the work; Gemini reviews only", 2026-12-08): "give all work to
