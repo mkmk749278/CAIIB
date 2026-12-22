@@ -3,7 +3,7 @@
 - Status: **c1 (23 Dec 2026)** · from Gemini r2 (`research/abm/inbox/gemini_ABM_SCRIPT_C06_r2.md`), corrected by Claude; sums and rules checked · blind listening r1 asked
 - Syllabus: C2.3 (cash flow and funds flow). Facts with opened sources: `gemini_ABM_SCRIPT_C06_r2_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module C · May / June 2027".
-- Story: Bhima Bank, Kolhapur (illustrative), see story_C.md; case: Arasalar Urban Cooperative Bank, Kumbakonam: Thenmozhi, Sivakumar; Swamimalai Spinning Mills (Murugesan).
+- Story: Bhima Bank, Kolhapur (illustrative), see story_C.md; case: Arasalar Urban Cooperative Bank, Kumbakonam: Thenmozhi, Aravindan; Swamimalai Spinning Mills (Murugesan).
 - Greeting / goodbye: see greetings.md.
 
 ---
@@ -242,9 +242,9 @@ N055 · Subtract: one hundred fifty minus one hundred thirty equals plus twenty 
 
 ## Part 6 — Case Study: Arasalar Urban Cooperative Bank, Kumbakonam
 
-N056 · Now step out of Kolhapur into Arasalar Urban Cooperative Bank in Kumbakonam, where credit officer Sivakumar is preparing a review note for branch manager Thenmozhi on Swamimalai Spinning Mills Private Limited, run by Murugesan.
+N056 · Now step out of Kolhapur into Arasalar Urban Cooperative Bank in Kumbakonam, where credit officer Aravindan is preparing a review note for branch manager Thenmozhi on Swamimalai Spinning Mills Private Limited, run by Murugesan.
 
-> 1 C: "CASE STUDY: Arasalar Urban Cooperative Bank, Kumbakonam · Sivakumar, Thenmozhi & Murugesan (Swamimalai Spinning Mills Pvt Ltd)"
+> 1 C: "CASE STUDY: Arasalar Urban Cooperative Bank, Kumbakonam · Aravindan, Thenmozhi & Murugesan (Swamimalai Spinning Mills Pvt Ltd)"
 
 N057 · Put these figures from Swamimalai Spinning Mills' year beside your calculator. Net Profit is ninety lakh rupees and depreciation is thirty lakh rupees.
 
@@ -282,7 +282,7 @@ N065 · Notice how easy it would be to land on seventy lakh rupees if you forgot
 
 > 1 C: "DOUBLE-CHECK: Cash profit before WC (122) + Net WC (−40 − 25 + 15 = −50) = ₹72 L"
 
-N066 · Question two. How should Sivakumar report Murugesan's twenty-five lakh rupee conversion of promoter debt into equity shares in the Cash Flow Statement?
+N066 · Question two. How should Aravindan report Murugesan's twenty-five lakh rupee conversion of promoter debt into equity shares in the Cash Flow Statement?
 
 > 1 C: "CASE Q2: ₹25 L promoter debt converted into equity (no cash) — how is it reported?" · H: 10 s
 
@@ -310,11 +310,11 @@ N072 · For a bank, interest received on loans and interest paid on deposits are
 
 > 1 C: "ANSWER Q4: Interest received & interest paid → Operating · Dividends paid → Financing."
 
-N073 · Question five. Putting all four findings together, what should Sivakumar recommend in his credit note to branch manager Thenmozhi?
+N073 · Question five. Putting all four findings together, what should Aravindan recommend in his credit note to branch manager Thenmozhi?
 
-> 1 C: "CASE Q5: What should Sivakumar write in his credit note to Thenmozhi?" · H: 10 s
+> 1 C: "CASE Q5: What should Aravindan write in his credit note to Thenmozhi?" · H: 10 s
 
-N074 · Sivakumar should note that while net profit of ninety lakh rupees looks comfortable, operating cash was squeezed to seventy-two lakh rupees by rising debtors and stock, and thirty lakh rupees of short-term funds were diverted into looms — so the bank should hold any limit increase until Murugesan restores long-term margin and tightens collections.
+N074 · Aravindan should note that while net profit of ninety lakh rupees looks comfortable, operating cash was squeezed to seventy-two lakh rupees by rising debtors and stock, and thirty lakh rupees of short-term funds were diverted into looms — so the bank should hold any limit increase until Murugesan restores long-term margin and tightens collections.
 
 > 1 C: "ANSWER Q5: Hold limit enhancement; require ₹30 L long-term fund infusion + tighter debtor/stock control."
 

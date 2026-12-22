@@ -10,7 +10,7 @@
 
 ## Warm-up & The Two Counting Worlds
 
-N001 · Good to see you back at the desk—keep your basic calculator beside your notebook, and let us count what repeats.
+N001 · Keep your basic calculator beside your notebook, and let us count what repeats.
 
 > 1 S: "Gomti Bank, Lucknow morning desk"
 > 2 C: "Opening card: CAIIB Advanced Bank Management · Module A · Binomial & Poisson Distributions (OpenStax §4.3 & §4.6 · NIST) · May / June 2027"
@@ -55,11 +55,11 @@ N010 · S stands for Same probability: the probability of success p stays consta
 
 N011 · Whenever all four BINS conditions hold, the probability of getting exactly r successes out of n trials equals n C r, multiplied by p raised to the power r, multiplied by q raised to the power n minus r.
 
-> 1 C: "Binomial PMF: P(X = r) = nCr × p^r × q^(n−r)"
+> 1 C: "Binomial PMF: P(X = r) = nCr × p to the power r × q to the power n−r"
 
 N012 · Remember from our probability class that n C r counts how many ways r successes can land inside n slots, while p to the power r times q to the power n minus r gives the chance of each specific sequence.
 
-> 1 G: "nCr = ways to arrange r successes | p^r · q^(n−r) = chance of one sequence"
+> 1 G: "nCr = ways to arrange r successes | p to the power r · q to the power n−r = chance of one sequence"
 
 N013 · Let us work Credit Officer Dheeraj's first small batch right now on a basic eight-function calculator with no power key and no brackets.
 
@@ -243,11 +243,11 @@ N056 · Notice the signature identity that separates Poisson from Binomial in on
 
 N057 · The Poisson probability formula for exactly x events is e raised to the power minus lambda, times lambda raised to the power x, all divided by x factorial.
 
-> 1 C: "Poisson PMF: P(X = x) = [ e^(−λ) × λ^x ] ÷ x!"
+> 1 C: "Poisson PMF: P(X = x) = [ e to the power −λ × λ^x ] ÷ x!"
 
 N058 · And on a basic calculator, you do not even need factorials after P of zero: since P of zero equals e to the minus lambda, each new probability P of x equals the previous probability times lambda, divided by that new count x.
 
-> 1 B: "Basic-calc recurrence: P(0) = e^(−λ) | P(x) = P(x−1) × (λ ÷ x)"
+> 1 B: "Basic-calc recurrence: P(0) = e to the power −λ | P(x) = P(x−1) × (λ ÷ x)"
 
 N059 · One quick warning about the letter e in this formula: e is not an error term—it is the mathematical constant approximately equal to two point seven one eight.
 
@@ -255,11 +255,11 @@ N059 · One quick warning about the letter e in this formula: e is not an error 
 
 N060 · Usually the exam prints e to the minus lambda right inside the question, and if it ever omits it, you can still compute e to the minus lambda on a basic calculator by dividing one by two point seven one eight multiplied by itself lambda times.
 
-> 1 B: "If omitted: e^(−λ) = 1 ÷ (2.718 × 2.718 × ... λ times)"
+> 1 B: "If omitted: e to the power −λ = 1 ÷ (2.718 × 2.718 × ... λ times)"
 
 N061 · Let us work Farooq's ATM log together: breakdowns average lambda equal to three per day, and we are given e to the minus three equal to zero point zero four nine eight; find the Standard Deviation, P of zero, P of two, and P of at most two breakdowns.
 
-> 1 S: "Teacher Sum 5: λ = 3/day, e^(−3) = 0.0498 | Find: SD, P(0), P(2), P(≤2)"
+> 1 S: "Teacher Sum 5: λ = 3/day, e to the power −3 = 0.0498 | Find: SD, P(0), P(2), P(≤2)"
 
 N062 · First, Standard Deviation is the square root of three—press three, press square root, and the display shows one point seven three two one. Next, P of zero is simply e to the minus three, which is zero point zero four nine eight.
 
@@ -283,7 +283,7 @@ N066 · Quick check by factoring out e to the minus three: one, plus three, plus
 
 N067 · Now your turn on the basic calculator: suppose helpdesk errors average lambda equal to two per shift, with e to the minus two given as zero point one three five three; find P of one error, and P of at least one error.
 
-> 1 B: "Learner Sum 4: λ = 2, e^(−2) = 0.1353 | Find: P(1) and P(≥1)" · H: 15 s
+> 1 B: "Learner Sum 4: λ = 2, e to the power −2 = 0.1353 | Find: P(1) and P(≥1)" · H: 15 s
 
 N068 · P of one equals zero point one three five three times two, which is zero point two seven zero six.
 
@@ -315,7 +315,7 @@ N074 · Now apply the Poisson formula with lambda equal to two: P of two equals 
 
 N075 · Try scaling lambda yourself: a branch server averages one glitch every two hours; find the probability of exactly one glitch during a six-hour banking day, given e to the minus three equal to zero point zero four nine eight.
 
-> 1 B: "Learner Sum 5: 1 glitch per 2 hr → 6 hr window, e^(−3) = 0.0498 | Find: P(1)" · H: 10 s
+> 1 B: "Learner Sum 5: 1 glitch per 2 hr → 6 hr window, e to the power −3 = 0.0498 | Find: P(1)" · H: 10 s
 
 N076 · Six hours is three blocks of two hours, so scale lambda first: one times six divided by two equals three glitches per six-hour day.
 
@@ -339,7 +339,7 @@ N080 · Whenever a Binomial problem has a very large number of trials n and a ve
 
 N081 · Suppose Lucknow's clearing cell processes two hundred cheques with a one per cent—zero point zero one—bounce probability, and we are given e to the minus two equal to zero point one three five three.
 
-> 1 B: "λ = 200 × 0.01 = 2 | e^(−2) = 0.1353"
+> 1 B: "λ = 200 × 0.01 = 2 | e to the power −2 = 0.1353"
 
 N082 · Set lambda equal to two hundred times zero point zero one, which is two. Then P of zero bounces is zero point one three five three, and P of one bounce is zero point one three five three times two, which is zero point two seven zero six.
 
@@ -355,7 +355,7 @@ N084 · Check how close the two spreads are: exact Binomial Standard Deviation i
 
 N085 · Try one fast Poisson approximation yourself: five hundred new debit cards are issued with a defect rate of zero point zero zero two, and e to the minus one is given as zero point three six seven nine; find the probability that zero cards are defective.
 
-> 1 B: "Learner Sum 6: n = 500, p = 0.002, e^(−1) = 0.3679 | Find: P(0)" · H: 10 s
+> 1 B: "Learner Sum 6: n = 500, p = 0.002, e to the power −1 = 0.3679 | Find: P(0)" · H: 10 s
 
 N086 · Multiply five hundred by zero point zero zero two to get lambda equal to one.
 
@@ -363,7 +363,7 @@ N086 · Multiply five hundred by zero point zero zero two to get lambda equal to
 
 N087 · With lambda equal to one, P of zero is simply e to the minus one, which is zero point three six seven nine.
 
-> 1 G: "P(0) = e^(−1) = 0.3679"
+> 1 G: "P(0) = e to the power −1 = 0.3679"
 
 ## Part 4 · Shape Card: Skewness and Kurtosis of Binomial and Poisson
 
@@ -407,7 +407,7 @@ N096 · Five plus one is six, times zero point five zero equals exactly three—
 
 N097 · Question three: Arjun reviews lobby ATM cash-jam logs averaging lambda equal to two jams per day, with e to the minus two equal to zero point one three five three; find the probability of strictly fewer than two jams in a day.
 
-> 1 B: "Case Q3: λ = 2, e^(−2) = 0.1353 | Find: P(X < 2)" · H: 15 s
+> 1 B: "Case Q3: λ = 2, e to the power −2 = 0.1353 | Find: P(X < 2)" · H: 15 s
 
 N098 · Strictly fewer than two means zero jams plus one jam: P of zero is zero point one three five three, P of one is zero point one three five three times two equal to zero point two seven zero six, and adding them gives zero point four zero five nine.
 
