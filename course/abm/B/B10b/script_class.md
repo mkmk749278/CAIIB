@@ -1,6 +1,6 @@
 # B10b · "The Bonus That Broke a Bank" · CLASS EDITION (r2, with cue sheet)
 
-- Status: **c1 (22 Dec 2026)** · Full classroom rewrite matching model_script_B05.md: one boardroom story at Triveni Commercial Bank, Mumbai (MD & CEO Siddharth, NRC Chair Nandini, CRO Rohit, Treasury Head Tanvi); desk-prompt → pause → answer → why; ≤ 1 new number per spoken line (outside calculator sums); zero spoken digits; exact teaching order (covered → how much → in what form → when → taken back → control staff → surprise leave); varied turn openings; corrected card-only 150%/50%-of-fixed-pay rule; soft RBI "may not be necessary" wording for cash < ₹25 lakh; Black-Scholes, NED ₹30 lakh & extra MRT tests on cards only; Panchsheel Private Bank Pune 5-mark case.
+- Status: **c1.1 (23 Dec 2026)** · blind listening r1 7/9/9/9, every point fixed, r2 asked · Full classroom rewrite matching model_script_B05.md: one boardroom story at Triveni Commercial Bank, Mumbai (MD & CEO Siddharth, NRC Chair Nandini, CRO Rohit, Treasury Head Tanvi); desk-prompt → pause → answer → why; ≤ 1 new number per spoken line (outside calculator sums); zero spoken digits; exact teaching order (covered → how much → in what form → when → taken back → control staff → surprise leave); varied turn openings; corrected card-only 150%/50%-of-fixed-pay rule; soft RBI "may not be necessary" wording for cash < ₹25 lakh; Black-Scholes, NED ₹30 lakh & extra MRT tests on cards only; Panchsheel Private Bank Pune 5-mark case.
 
 - Plan: Unit B4.2 (Part 2) · Course order: B10 → B10b → B11.
 
@@ -66,7 +66,7 @@ N008 · That phrase — Material Risk Taker, or MRT — makes Siddharth blink. H
 
 > 1 N: "Corporate lending head: unilateral sanction authority + top 0.2% pay → MRT?" · H: 5 s
 
-N009 · Yes. Anyone whose decisions can materially move the bank's risk profile AND who sits in the top zero point three per cent highest-paid staff is a Material Risk Taker. Two other quantitative tests sit on your card for reference.
+N009 · Yes. Anyone whose decisions can materially move the bank's risk profile AND who sits in the top zero point three per cent highest-paid staff is a Material Risk Taker.
 
 > 1 C: "MRT = Qualitative (risk authority) + ANY ONE Quantitative: (1) top 0.3% highest-paid staff · (2) pay ≥ Board threshold · (3) pay ≥ lowest senior risk-taker" [F10]
 
@@ -122,7 +122,7 @@ N021 · Because whenever variable pay is up to two hundred per cent of fixed pay
 
 > 1 G: tier 1 "Variable ≤ 200% of fixed → at least 50% NON-CASH (share-linked)" [F8]
 
-N022 · Now push the number higher. What if Siddharth's approved variable pay climbs to two hundred fifty per cent of fixed pay — crossing the two hundred per cent bridge? How much must be non-cash now?
+N022 · Now push the number higher. What if Siddharth's approved variable pay climbs to two hundred fifty per cent of fixed pay — crossing the two hundred per cent bridge? Does the non-cash share stay at half, or jump higher?
 
 > 1 N: "Variable pay > 200% of fixed (e.g. 250%) → minimum non-cash share?" · H: 5 s
 
@@ -152,7 +152,7 @@ N028 · At least sixty per cent of total variable pay must be deferred for a min
 
 > 1 G: deferral card "Deferral: ≥ 60% of TOTAL variable pay · minimum 3 years" [F9]
 
-N029 · What about the cash portion sitting inside that variable pay? Pause — how much of the cash bonus itself must be deferred?
+N029 · What about the cash portion sitting inside that variable pay? Pause and guess — can Siddharth take the entire cash slice today, or must part of the cash bonus also be deferred?
 
 > 1 N: "Minimum deferral on the CASH portion of variable pay?" · H: 5 s
 
@@ -172,7 +172,7 @@ N033 · Siddharth tries one last timing trick: fine, defer sixty per cent for th
 
 > 1 N: "Can deferred pay vest in month 6, or front-loaded at 80% in Year 1?" · H: 5 s
 
-N034 · Because vesting cannot start before one full year, happens no more than once a year, and can never run faster than pro-rata.
+N034 · Because vesting — the point when deferred pay actually becomes yours to take — cannot start before one full year, happens no more than once a year, and can never run faster than pro-rata.
 
 > 1 B: vesting rule "First vesting ≥ 1 year · max once yearly · no faster than pro-rata" [F9]
 
@@ -194,7 +194,7 @@ N038 · Malus. Malus lets the bank prevent the vesting of all or part of deferre
 
 > 1 G: left card "Malus = prevents vesting of UNVESTED deferred pay" [F10]
 
-N039 · Watch one sharp regulatory trigger here: if the Reserve Bank's assessed NPA provisioning or asset-classification divergence crosses the public disclosure threshold, the bank must invoke Malus and bar unvested variable pay for that assessment year.
+N039 · Watch one sharp regulatory trigger here: if the Reserve Bank's inspection finds much higher bad loans or provisioning than the bank reported — an NPA or asset-classification divergence crossing the public disclosure threshold — the bank must invoke Malus and bar unvested variable pay for that assessment year.
 
 > 1 B: trigger badge "NPA divergence > public disclosure threshold → Malus mandatory for that assessment year" [F10]
 
@@ -238,13 +238,13 @@ N048 · Why send a trusted dealer home without a single day's warning? Because e
 
 > 1 N: "Fraud control: a hand-over without warning exposes hidden entries"
 
-N049 · Know the live home of this rule. The older twenty twenty-one circular was repealed on twenty-eighth November twenty twenty-five and folded into the Commercial Banks Miscellaneous Directions of twenty twenty-five. The paragraph numbers are on your card.
+N049 · Know the live home of this rule. The older twenty twenty-one circular was repealed on twenty-eighth November twenty twenty-five and folded into the Commercial Banks Miscellaneous Directions of twenty twenty-five.
 
 > 1 C: "RBI (Commercial Banks – Miscellaneous) Directions, 2025 (updated Oct 2026) · Chapter IX, Paras 61–63B" [F11]
 
-N050 · Every commercial bank must keep a Board-reviewed list of sensitive positions. How many minimum working days must an officer on that list be sent away each year, and can she split it into two five-day holidays with a week's notice? Pause and decide.
+N050 · Every commercial bank must keep a Board-reviewed list of sensitive positions. Pause and decide: should an officer on that list be sent away in one unbroken spell with zero warning, or can she split it into two five-day holidays with a week's notice?
 
-> 1 N: "Sensitive seat: minimum working days/year? · Can it be split into two 5-day spells with 1 week notice?" · H: 6 s
+> 1 N: "Sensitive seat: one unbroken spell, no warning? · or two 5-day spells with a week's notice?" · H: 6 s
 
 N051 · Not less than ten working days, in one single unbroken spell every year, with zero prior intimation. Splitting it or giving advance warning destroys the surprise.
 
@@ -352,7 +352,7 @@ N075 · A first-year joining bonus, paid strictly in share-linked instruments.
 
 ## Close
 
-N076 · Pause for eight seconds on the empty board and walk back through Triveni's boardroom: who is covered, the floor and ceiling, cash versus shares, deferral and vesting, malus versus clawback, control staff, and the ten-day surprise leave.
+N076 · Walk back through Triveni's boardroom from memory — from who the rules cover, through the pay caps and deferral teeth, down to the ten-day surprise leave.
 
 > 1 S: blank 7-branch Mind Map "Triveni Commercial Bank · RBI Pay & Leave Rules" · H: 8 s
 
