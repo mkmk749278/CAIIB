@@ -1,6 +1,6 @@
 # A05 · "When One Giant Loan Spoils the Average: Median, Quartiles, and Mode" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1.1 (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_A05_r1.md`), corrected by Claude; every sum checked · blind listening r1 7/7/8/7, every point fixed, r2 asked
+- Status: **c1.2 LOCKED (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_A05_r1.md`), corrected by Claude; every sum checked · blind listening r1 7/7/8/7, every point fixed, r2 asked
 - Syllabus: A3.5, A3.6. Facts with opened sources: `gemini_ABM_SCRIPT_A05_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module A · May / June 2027".
 - Story: Gomti Bank, Lucknow (illustrative), as in A01 and A02; case: Chambal Bank, Kota: Sangeeta, Pankaj, Manish.
@@ -276,7 +276,7 @@ N065 · Always peel off the lower boundary and the width first so the algebra st
 
 > 65 B: "Step 1: (116 − 110) ÷ 10 = 6 ÷ 10 = 0.6"
 
-N066 · That means our whole fraction equals zero point six: f-one minus twelve, divided by two f-one minus twelve minus sixteen — which is two f-one minus twenty-eight — equals zero point six.
+N066 · That means our fraction equals zero point six. On top we have f-one minus twelve, and on the bottom two f-one minus twelve minus sixteen simplifies cleanly to two f-one minus twenty-eight.
 
 > 66 B: "(f1 − 12) ÷ (2f1 − 28) = 0.6"
 
@@ -292,7 +292,7 @@ N069 · On the basic calculator: four point eight, divide by zero point two, equ
 
 > 69 C: "Calc: 4.8 ÷ 0.2 = 24 · Verify: 110 + (12 ÷ 20) × 10 = 116"
 
-N070 · Now you try the partner version — where the succeeding frequency f-two is the smudged number. The figures stand on the board: printed mode is twenty-four, modal class is twenty to thirty with width ten, modal frequency f-one is twenty, and preceding frequency f-zero is twelve. Find the missing succeeding frequency f-two. Give yourself a minute; stop me here.
+N070 · Now you try the partner version — where the succeeding frequency f-two is the smudged number. The figures stand on the board: printed mode is twenty-four, modal class is twenty to thirty with width ten, modal frequency f-one is twenty, and preceding frequency f-zero is twelve. Find the missing succeeding frequency f-two. Stop the video if you want a full minute for it.
 
 > 70 B: "Mode = 24 · Class 20–30 (L = 20, h = 10) · f1 = 20 · f0 = 12 · Find f2" · H: 15 s
 
