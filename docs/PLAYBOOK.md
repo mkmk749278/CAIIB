@@ -967,5 +967,13 @@ now installs on a phone and works with no internet: `python3 tools/app/build.py`
 whole set, refuses faulty questions); `firebase.json` holds the hosting settings. Host: Cloudflare, where the owner already has an account (free website hosting, and it runs luminapp.org's
 records); Firebase only when login comes, as a new project, never Lumin's. The Play Console account is already paid for, so the Android app needs no new account. Before launch: year-end rule check of every question, owner's OK, and a privacy page that matches any login added.
 
+**How the app is tested (owner, 2026-12-22: "take reviews on app tests from Gemini; upgrade or make a new skill").** Two halves, and both must pass before students see a paper.
+(1) The machine walk, `tools/app/test/walk.py <built app>`: a student on three phone sizes answers all 100 questions, tries every wrong option and every usual wrong figure, keys
+all sums on the app's calculator, reloads, goes offline; about 90 s, first full run PASS (its one early "fault", the pass-line label, was the walk's own mistake). (2) Gemini by the
+skill `tools/gemini/skills/officeros-app-review/SKILL.md`: it sits the paper blind **before** seeing the answers, then checks every answer and reason against the rule text, runs the walk,
+and uses the app as a tired officer; it may change screens (`app.css`, `app.js`, `index.html`), never a question. Claude reads every changed line as untrusted code, checks every claim, and
+decides. Kit: `node tools/app/make_review_kit.js` → Drive `_gemini/app_kit/`; tasks are named `APP_*` and go to the BFM Gemini by the `gemini-wake` workflow; answers come back
+on PR #244. **The kit's Drive folder opens for anyone with the link: only the free paper goes there. Paid papers need a private folder first.**
+
 **Order.** Preview with ten questions (done 2026-12-22) → full 100-question paper across all four modules, independently reviewed (done 2026-12-22) →
 web address and hosting (owner's go) → login, only once there is something to save across devices.
