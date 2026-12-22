@@ -937,5 +937,11 @@ the Android app sells nothing inside it. Offline video needs the Android app; br
 - "Watch this moment" opens the lesson at the second it is taught (from `video/stage/<ID>/data/*_beats.json`).
 - Brand look: slate board, ivory, amber, sage for right, coral for slips; Caveat only for board lines, DM Sans for the rest.
 
-**Order.** Preview with ten Module A questions (done 2026-12-22) → owner's feedback → a full 100-question paper across all four modules, independently reviewed →
+**Full paper 1 (2026-12-22; `app/mock/paper.js`, review `app/mock/review_paper_v1.md`).** 28 A / 30 B / 27 C / 15 D as in the recalled Dec 2025 paper, 29 typed sums,
+four cases. The independent review found 1 High (a case condition that broke the figures) and 5 Medium. For the next papers: solve every case part with all its own
+conditions; never let the false statement always be the last one; keep typed sums near 30; state "already scaled", loan type and day count; take fresh situations, not
+the lessons' round questions with new figures (fair for the free paper only); cover LC, LCR and wilful defaulters as cases. Run `python3 tools/check/mock_links.py` after
+every YouTube upload (it adds "Watch this moment"), then update the page.
+
+**Order.** Preview with ten questions (done 2026-12-22) → full 100-question paper across all four modules, independently reviewed (done 2026-12-22) →
 web address and hosting (owner's go) → login, only once there is something to save across devices.

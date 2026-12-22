@@ -8,6 +8,7 @@ const WARM = {
   right: 'Yes. The first figure is smaller, so you add: the dollar costs more later.',
   wrong: 'The first figure is smaller, so you add the points: the dollar costs more later.'
 };
+const PAPERS = {};
 const QS = [
   { id: 'nostro', topic: 'Correspondent banking', type: 'one', src: 'A02 N010',
     q: 'Your bank in Mumbai keeps a dollar account with a bank in New York. The New York bank writes to you about that account. What does it call the account?',
@@ -31,7 +32,7 @@ const QS = [
     board: 'documents pay, never the goods', why: 'Banks deal in documents, not goods. If the presentation complies, the bank must honour its promise.',
     vid: '8mWP_8pyza8', at: 200, lesson: 'Letters of credit' },
   { id: 'five', topic: 'Letters of credit', type: 'one', src: 'A09 N025',
-    q: 'Documents under a credit reach the issuing bank on a Wednesday, during working hours. The bank shuts only on Saturday and Sunday. By when must it decide whether they comply?',
+    q: 'Documents under a credit reach the issuing bank on a Wednesday, during working hours. The bank shuts only on Saturday and Sunday. By when, at the latest, must it decide whether they comply?',
     opts: [['The next Monday', 'You counted five calendar days.'], ['The next Wednesday'], ['The next Tuesday', 'You counted the day of presentation as day one.'], ['The next Friday', 'That is seven banking days, the old UCP 500 limit.']], a: 1,
     board: 'five banking days, one notice', why: 'Five banking days, counted from the day after presentation: Thursday, Friday, Monday, Tuesday, Wednesday.',
     vid: 'W7jiAIevTrU', at: 260, lesson: 'How banks check documents' },

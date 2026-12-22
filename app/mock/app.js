@@ -1,12 +1,20 @@
 {
 const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
 const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
-const KEY = 'officeros-mock-v1', MINUTES = 12, N = QS.length;
+const KEY = 'officeros-mock-v1', ALL = PAPERS.full;
+const MODULES = { A: 'International banking', B: 'Risk management', C: 'Treasury', D: 'Balance sheet' };
+let QS, N, MINUTES;
 const app = $('#app'), sheet = $('#sheet'), live = $('#live');
 const store = { get() { try { return JSON.parse(localStorage.getItem(KEY)) || {}; } catch { return {}; } }, set(v) { try { localStorage.setItem(KEY, JSON.stringify(v)); } catch {} } };
-let S = store.get(), calc = new Calc(), tick, demo, opener;
+let S = store.get(); if (S.run) { S.runs = { ten: S.run }; S.lasts = { ten: S.last }; delete S.run; delete S.last; } S.runs ||= {}; S.lasts ||= {}; S.paper ||= 'full';
+let calc = new Calc(), tick, demo, opener;
 const save = () => store.set(S);
-const run = () => S.run;
+const run = () => S.runs[S.paper];
+function load(p) { // full, ten, or fix: only the ones missed last time
+  if (p) S.paper = p; if (S.paper === 'fix' && !S.runs.fix) S.paper = 'full';
+  QS = S.paper === 'fix' ? S.runs.fix.ids.map(id => ALL.find(q => q.id === id)) : PAPERS[S.paper]; N = QS.length; MINUTES = Math.ceil(N * 1.2);
+  if (run() && run().a.length !== N) delete S.runs[S.paper];
+}
 const calm = matchMedia('(prefers-reduced-motion:reduce)').matches;
 const buzz = ms => { try { navigator.vibrate?.(ms); } catch {} };
 const mmss = s => `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).padStart(2, '0')}`;
@@ -32,12 +40,13 @@ const reason = (q, r) => {
   const hit = q.slips.find(s => Math.abs(s[0] - num(r.v)) <= s[1]);
   return hit ? hit[2] : 'That is not one of the usual slips. Follow the keys below and find where yours turned.';
 };
-const mark = q => esc(q.type === 'one' ? q.opts[q.a][0] : `${q.show} ${q.unit}`);
+const money = (v, u) => u === 'rupees' ? `₹${v}` : u[0] === '₹' ? `₹${v}${u.slice(1)}` : u[0] === '%' ? v + u : `${v} ${u}`.trim();
+const mark = q => esc(q.type === 'one' ? q.opts[q.a][0] : money(q.show, q.unit));
 
 /* home */
 function home() {
   stop();
-  const r = run(), open = r && !r.done, last = S.last, warm = S.warm;
+  load(); const r = run(), open = r && !r.done, last = S.lasts[S.paper], warm = S.warm, sums = QS.filter(q => q.type === 'key').length, fix = S.paper === 'fix';
   document.body.className = 'home';
   app.innerHTML = `
   <header><img src="logo.png" alt="" width="34" height="34"><b>OfficerOS</b><span>CAIIB BFM</span></header>
@@ -48,9 +57,10 @@ function home() {
     <div class="after">${warm == null ? '' : board(WARM.board) + `<p>${esc(warm === WARM.a ? WARM.right : WARM.wrong)}</p>`}</div>
   </section>
   <section class="go">
-    <h2>${open ? 'Your test is waiting' : 'Now ten, at exam pace'}</h2>
+    <div class="tabs" role="radiogroup" aria-label="Which test">${[['full', 'Full paper', '100 in 2 hours'], ['ten', 'Quick ten', '10 in 12 minutes'], ...(S.runs.fix ? [['fix', 'Your misses', `${S.runs.fix.ids.length} to fix`]] : [])].map(t => `<button role="radio" data-paper="${t[0]}" aria-checked="${S.paper === t[0]}"><b>${t[1]}</b><span>${t[2]}</span></button>`).join('')}</div>
+    <h2>${open ? 'Your test is waiting' : fix ? 'Only what you missed' : N > 20 ? 'The whole paper' : 'Ten, at exam pace'}</h2>
     ${open ? `<p>${r.a.filter(answered).length} of ${N} answered, ${mmss(r.left)} left.</p><button class="main" data-go="resume">Continue the test</button><button class="text" data-go="fresh">Start again</button>`
-    : `<p>${N} questions in ${MINUTES} minutes: the pace of the real paper, 100 in 120. ${['', 'One', 'Two', 'Three', 'Four'][QS.filter(q => q.type === 'key').length]} sums have no options, as in the exam.</p>
+    : `<p>${fix ? `${N} ${N === 1 ? 'question' : 'questions'} from your last test.` : N > 20 ? `All four modules, mixed as in the exam, with four case studies. ${sums} sums have no options. Close it any time: it keeps your place and stops the clock.` : `${N} questions in ${MINUTES} minutes. ${sums} sums have no options, as in the exam.`}</p>
     <div class="pick" role="radiogroup" aria-label="How to take the test">
       <button role="radio" data-mode="exam" aria-checked="${(S.mode || 'exam') === 'exam'}"><b>Exam</b><span>Answers at the end</span></button>
       <button role="radio" data-mode="coach" aria-checked="${S.mode === 'coach'}"><b>Coach</b><span>Explained as you go</span></button>
@@ -62,9 +72,9 @@ function home() {
 }
 
 /* test */
-function start() { S.run = { mode: S.mode || 'exam', i: 0, left: MINUTES * 60, a: QS.map(() => ({})), done: false }; save(); go('test'); }
+function start(p, ids) { if (ids) S.runs.fix = { ids, a: ids.map(() => ({})) }; load(p); S.runs[S.paper] = { ids, mode: S.mode || 'exam', i: 0, left: MINUTES * 60, a: QS.map(() => ({})), done: false }; if (ids) S.runs.fix.mode = 'coach'; save(); go('test'); }
 function test() {
-  const r = run(); if (!r || r.done) return go('');
+  load(); const r = run(); if (!r || r.done) return go('');
   document.body.className = 'test'; clock(); question();
 }
 function clock() {
@@ -84,7 +94,7 @@ function question() {
   const ok = right(q, me);
   app.innerHTML = `
   <header><button class="ico" data-go="home" aria-label="Pause and go home">${icon.back}</button>
-    <div class="dots" aria-hidden="true">${QS.map((_, k) => `<i class="${k === i ? 'here' : ''} ${answered(r.a[k]) ? 'has' : ''} ${r.a[k].flag ? 'flag' : ''}"></i>`).join('')}</div>
+    ${N > 20 ? `<div class="long" aria-hidden="true"><i style="width:${r.a.filter(answered).length / N * 100}%"></i><u style="left:${(i + .5) / N * 100}%"></u></div>` : `<div class="dots" aria-hidden="true">${QS.map((_, k) => `<i class="${k === i ? 'here' : ''} ${answered(r.a[k]) ? 'has' : ''} ${r.a[k].flag ? 'flag' : ''}"></i>`).join('')}</div>`}
     <span id="time" class="${r.left < 120 ? 'late' : ''}">${mmss(r.left)}</span></header>
   <article>
     <p class="where">Question ${i + 1} of ${N}${q.group ? ' · Case' : ''}</p>
@@ -104,6 +114,11 @@ function question() {
 }
 function refresh() { const y = scrollY; question(); scrollTo(0, y); }
 
+function watch(q) {
+  const l = LINKS[q.src.split(' ')[0]], at = q.at ?? AT[q.id];
+  if (!l || Date.parse(l.on) > Date.now()) return '';
+  return `<a class="watch" href="https://youtu.be/${l.v}?t=${at}" target="_blank" rel="noopener">${icon.play}<span><b>Watch this moment</b>${esc(l.t)}, from ${mmss(at)}</span></a>`;
+}
 function explain(q, me) {
   const ok = right(q, me);
   return `<div class="tell ${ok ? 'ok' : 'miss'}">
@@ -112,7 +127,7 @@ function explain(q, me) {
     ${board(q.board)}
     <p>${esc(q.why)}</p>
     ${q.keys ? `<div class="keys"><button data-keys="${q.id}">${icon.play}Show it on the calculator</button><p class="lcd" hidden></p><p class="tape">${q.keys.split(' ').map(k => `<kbd>${k}</kbd>`).join('')}</p>${q.keyNote ? `<small>${esc(q.keyNote)}</small>` : ''}</div>` : ''}
-    <a class="watch" href="https://youtu.be/${q.vid}?t=${q.at}" target="_blank" rel="noopener">${icon.play}<span><b>Watch this moment</b>${esc(q.lesson)}, from ${mmss(q.at)}</span></a>
+    ${watch(q)}
   </div>`;
 }
 
@@ -130,7 +145,7 @@ function to(i) { run().i = i; save(); shut(); question(); scrollTo(0, 0); $('art
 
 function finish() {
   const r = run(); if (!r || r.done) return;
-  r.done = true; S.last = { score: QS.filter((q, i) => right(q, r.a[i])).length }; clearInterval(tick); save(); shut(); go('result');
+  r.done = true; S.lasts[S.paper] = { score: QS.filter((q, i) => right(q, r.a[i])).length }; clearInterval(tick); save(); shut(); go('result');
 }
 
 /* result */
@@ -141,23 +156,26 @@ const GROUPS = [
   ['ok', 'You know these', 'Leave them alone until revision week.', (ok, a) => ok && a.sure !== 0]
 ];
 function result() {
-  const r = run(); if (!r || !r.done) return go('');
+  load(); const r = run(); if (!r || !r.done) return go('');
   stop(); document.body.className = 'result';
-  const n = S.last.score, sets = GROUPS.map(g => [...g, QS.map((q, i) => i).filter(i => g[3](right(QS[i], r.a[i]), r.a[i]))]);
+  const n = S.lasts[S.paper].score, sets = GROUPS.map(g => [...g, QS.map((q, i) => i).filter(i => g[3](right(QS[i], r.a[i]), r.a[i]))]);
   const danger = sets[0][4].length, first = (sets[0][4][0] ?? sets[1][4][0]);
   const line = n === N ? 'Every one right.' : danger ? `You were sure of ${danger === 1 ? 'one answer that was' : danger + ' answers that were'} wrong. Start there.` : n >= N / 2 ? 'Past the halfway line. Now close the gaps.' : 'Below the halfway line today. The list below is your plan.';
+  const missed = [...sets[0][4], ...sets[1][4]], mods = N > 20 ? Object.entries(MODULES).map(([m, name]) => { const k = QS.map((q, i) => i).filter(i => QS[i].src[0] === m); return { m, name, of: k.length, got: k.filter(i => right(QS[i], r.a[i])).length }; }) : [], low = mods.length && Math.min(...mods.map(x => x.got / x.of));
   app.innerHTML = `
   <header><button class="ico" data-go="home" aria-label="Home">${icon.back}</button><b>Your result</b><span></span></header>
   <section class="slate score">
     <h1><strong>${n}</strong> of ${N}</h1>
-    <div class="bar" role="img" aria-label="${n} right out of ${N}; the pass line is at half">${sets.slice().reverse().flatMap(g => g[4].map(() => `<i class="${g[0]}"></i>`)).join('')}<u><em>pass line, 50%</em></u></div>
+    <div class="bar" role="img" aria-label="${n} right out of ${N}; the pass line is at half">${sets.slice().reverse().filter(g => g[4].length).flatMap(g => N > 20 ? `<i class="${g[0]}" style="flex:${g[4].length}"></i>` : g[4].map(() => `<i class="${g[0]}"></i>`)).join('')}<u><em>pass line, 50%</em></u></div>
     <p>${line}</p>
     <p class="quiet">${mmss(MINUTES * 60 - r.left)} used of ${MINUTES}:00</p>
   </section>
+  ${mods.length ? `<section class="mods"><h2>By module</h2>${mods.map(x => `<div class="${x.got / x.of === low && n < N ? 'low' : ''}"><b>${x.m}</b><span>${x.name}</span><em>${x.got} of ${x.of}</em><i><s style="width:${x.got / x.of * 100}%"></s></i></div>`).join('')}</section>` : ''}
+  ${missed.length ? `<div class="again"><button class="main" data-go="fix">Practise the ${missed.length === 1 ? 'one' : missed.length} you missed</button></div>` : ''}
   ${sets.filter(g => g[4].length).map(g => `<section class="set ${g[0]}"><h2>${g[1]} <span>${g[4].length}</span></h2><p>${g[2]}</p>
-    ${g[4].map(i => `<details ${i === first ? 'open' : ''}><summary><span><small>${esc(QS[i].topic)}</small>${esc(QS[i].q)}</span></summary>${QS[i].list ? `<ol>${QS[i].list.map(x => `<li>${esc(x)}</li>`).join('')}</ol>` : ''}${answered(r.a[i]) ? `<p class="yours">Your answer: ${esc(QS[i].type === 'one' ? QS[i].opts[r.a[i].v][0] : r.a[i].v + ' ' + QS[i].unit)}</p>` : ''}${explain(QS[i], r.a[i])}</details>`).join('')}</section>`).join('')}
-  <div class="again"><button class="main" data-go="start">Take it again</button></div>
-  <p class="foot">Ten questions show where to look, not whether you will pass.</p>`;
+    ${g[4].map(i => `<details data-i="${i}" ${i === first ? 'open' : ''}><summary><span><small>${esc(QS[i].topic)}</small>${esc(QS[i].q)}</span></summary>${QS[i].list ? `<ol>${QS[i].list.map(x => `<li>${esc(x)}</li>`).join('')}</ol>` : ''}${answered(r.a[i]) ? `<p class="yours">Your answer: ${esc(QS[i].type === 'one' ? QS[i].opts[r.a[i].v][0] : money(r.a[i].v, QS[i].unit))}</p>` : ''}${QS[i].story ? `<p class="story">${esc(QS[i].story)}</p>` : ''}${i === first ? explain(QS[i], r.a[i]) : '<div class="slot"></div>'}</details>`).join('')}</section>`).join('')}
+  <div class="again"><button class="${missed.length ? 'text' : 'main'}" data-go="start">Take it again</button></div>
+  <p class="foot">A practice score shows where to look, not whether you will pass.</p>`;
 }
 
 /* sheets */
@@ -166,7 +184,7 @@ function shut() { if (sheet.hidden) return; sheet.hidden = true; sheet.innerHTML
 function grid(note) {
   const r = run();
   openSheet(`<div class="top"><h2>All questions</h2><button class="text" data-shut>Close</button></div>${note ? `<p>${note}</p>` : ''}
-  <div class="cells">${QS.map((q, i) => `<button data-to="${i}" class="${answered(r.a[i]) ? 'has' : ''} ${r.a[i].flag ? 'flag' : ''} ${i === r.i ? 'here' : ''}" aria-label="Question ${i + 1}, ${answered(r.a[i]) ? 'answered' : 'blank'}${r.a[i].flag ? ', marked' : ''}">${i + 1}</button>`).join('')}</div>
+  <div class="cells ${N > 20 ? 'many' : ''}">${QS.map((q, i) => `<button data-to="${i}" class="${answered(r.a[i]) ? 'has' : ''} ${r.a[i].flag ? 'flag' : ''} ${i === r.i ? 'here' : ''}" aria-label="Question ${i + 1}, ${answered(r.a[i]) ? 'answered' : 'blank'}${r.a[i].flag ? ', marked' : ''}">${i + 1}</button>`).join('')}</div>
   <p class="keyline"><i class="has"></i>Answered <i class="flag"></i>Marked <i></i>Blank</p><button class="main" data-act="finish">Finish the test</button>`, 'All questions');
 }
 const PAD = ['AC', '⌫', '√', '%', 'TAX−', 'TAX+', '÷', '×', '7', '8', '9', '−', '4', '5', '6', '+', '1', '2', '3', '=', '0', '.'];
@@ -191,7 +209,9 @@ document.addEventListener('click', e => {
   if ('shut' in d) return shut();
   if (d.warm) { S.warm = +d.warm; save(); buzz(12); home(); live.textContent = $('.after p:last-child').textContent; return; }
   if (d.mode) { S.mode = d.mode; save(); $$('[data-mode]').forEach(x => x.setAttribute('aria-checked', x === b)); return; }
-  if (d.go) return d.go === 'start' || d.go === 'fresh' ? start() : go({ home: '', resume: 'test', result: 'result' }[d.go]);
+  if (d.paper) { load(d.paper); save(); home(); $(`[data-paper="${d.paper}"]`).focus({ preventScroll: true }); return; }
+  if (d.go === 'fix') return start('fix', QS.filter((q, i) => !right(q, r.a[i])).map(q => q.id));
+  if (d.go) return d.go === 'start' || d.go === 'fresh' ? start(S.paper, r?.ids) : go({ home: '', resume: 'test', result: 'result' }[d.go]);
   if (d.keys) return play(b);
   if (d.k) { calc.press(d.k); buzz(6); $('#lcd').textContent = lcd(calc.shown); return; }
   if (d.to) return to(+d.to);
@@ -220,6 +240,7 @@ document.addEventListener('keydown', e => {
   const k = { '*': '×', '/': '÷', '-': '−', Enter: '=', Backspace: '⌫', Delete: 'AC' }[e.key] || e.key;
   if (PAD.includes(k)) { e.preventDefault(); $(`[data-k="${k}"]`).click(); }
 });
+document.addEventListener('toggle', e => { const s = e.target.open && $('.slot', e.target); if (s) s.outerHTML = explain(QS[e.target.dataset.i], run().a[e.target.dataset.i]); }, true);
 document.addEventListener('visibilitychange', () => { if (document.hidden) save(); });
 
 function go(v) { const now = location.hash.slice(1); if (now === v) route(); else location.hash = v; }

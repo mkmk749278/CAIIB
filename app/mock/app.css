@@ -50,12 +50,21 @@ header>span{margin-left:auto;color:var(--soft);font-size:15px}
 .pick b,.pick span{display:block}.pick span{color:var(--soft);font-size:14px}
 .pick [aria-checked=true]{background:var(--lift);box-shadow:inset 0 0 0 2.5px var(--amber)}
 
+.tabs{display:flex;gap:4px;margin:0 0 24px;border-bottom:1.5px solid var(--line)}
+.tabs button{flex:1;text-align:left;padding:4px 4px 12px;margin-bottom:-1.5px;border-bottom:3px solid transparent;color:var(--soft)}
+.tabs b,.tabs span{display:block}.tabs b{font-size:18px}.tabs span{font-size:14px}
+.tabs [aria-checked=true]{border-color:var(--amber)}.tabs [aria-checked=true] b{color:var(--ivory)}
+
 /* test */
+.long{position:relative;flex:1;height:6px;border-radius:3px;background:var(--line);margin:0 8px}
+.long i{display:block;height:100%;border-radius:3px;background:var(--soft)}
+.long u{position:absolute;top:-6px;width:4px;height:18px;margin-left:-2px;border-radius:2px;background:var(--ivory);box-shadow:0 0 0 2px var(--ground)}
+
 .test header{position:sticky;top:0;z-index:2;background:var(--ground);margin-left:-12px}
 .dots{display:flex;gap:5px;flex:1}
 .dots i{flex:1;height:6px;border-radius:3px;background:var(--line)}
 .dots .has{background:var(--soft)}.dots .flag{background:var(--amber)}.dots .here{box-shadow:0 0 0 2px var(--ground),0 0 0 4px var(--ivory)}
-#time{font-variant-numeric:tabular-nums;font-weight:700;color:var(--ivory);width:54px;text-align:right}#time.late{color:var(--coral)}
+#time{font-variant-numeric:tabular-nums;font-weight:700;color:var(--ivory);min-width:54px;text-align:right}#time.late{color:var(--coral)}
 article{padding:10px 0 120px}
 .where{color:var(--soft);font-size:15px;margin-bottom:10px}
 article h1{font-size:23px;line-height:1.34;font-weight:500;letter-spacing:-.005em;text-wrap:pretty}
@@ -116,6 +125,13 @@ details[open] summary::after{transform:rotate(-135deg);margin-bottom:-6px}
 .yours{color:var(--soft)}details .tell{padding:8px 0 22px}
 .again{padding-top:34px}
 
+details .story{margin:10px 0 0}
+.mods{padding-top:32px}.mods h2{font-size:24px;margin-bottom:8px}
+.mods div{display:grid;grid-template-columns:26px 1fr auto;padding:10px 0;row-gap:8px}.mods em{font-style:normal;font-variant-numeric:tabular-nums}
+.mods i{grid-column:1/-1;height:8px;border-radius:4px;background:var(--line);overflow:hidden}.mods s{display:block;height:100%;background:var(--sage)}
+.mods .low em{color:var(--amber);font-weight:700}.mods .low s{background:var(--amber)}
+.again .text{display:block;margin:auto}
+
 /* sheets */
 #sheet{position:fixed;inset:0;z-index:9;display:flex;align-items:flex-end;justify-content:center}
 .veil{position:absolute;inset:0;background:#070a0dcc}
@@ -125,6 +141,7 @@ details[open] summary::after{transform:rotate(-135deg);margin-bottom:-6px}
 .panel .main{margin-top:14px}
 .cells{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin:14px 0}
 .cells button{min-height:56px;border-radius:14px;box-shadow:inset 0 0 0 1.5px var(--line);font-weight:700}
+.cells.many{grid-template-columns:repeat(6,1fr);gap:7px}.cells.many button{min-height:48px}
 .cells .has{background:#4a5865}.cells .flag{box-shadow:inset 0 0 0 3px var(--amber)}.cells .here{text-decoration:underline;text-underline-offset:5px}
 .keyline{display:flex;align-items:center;gap:8px;color:var(--soft);font-size:14px}.keyline i{width:16px;height:16px;border-radius:5px;box-shadow:inset 0 0 0 1.5px var(--line)}.keyline i:not(:first-child){margin-left:12px}.keyline .has{background:#4a5865}.keyline .flag{box-shadow:inset 0 0 0 3px var(--amber)}
 .panel .lcd{font-size:38px;padding:12px 16px}
