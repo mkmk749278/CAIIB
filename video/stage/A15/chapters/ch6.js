@@ -77,7 +77,7 @@
     kicker: 'Q3',
     start: 1184.1,
     end: 1214.9,
-    beats: [1192.0, 1206.45],
+    beats: [1192.0, 1206.0],
     render: (t, s, inHold) => {
       if (inHold || s < 2) {
         return {

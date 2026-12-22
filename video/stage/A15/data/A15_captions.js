@@ -96,11 +96,11 @@ window.A15_CAPTIONS = [
   },
   {
     "s": 58.38,
-    "e": 59.86,
+    "e": 59.905,
     "t": "Who carries this loss?"
   },
   {
-    "s": 63.86,
+    "s": 64.255,
     "e": 65.76,
     "t": "The buyer? The exporter?"
   },
@@ -401,11 +401,11 @@ window.A15_CAPTIONS = [
   },
   {
     "s": 239.92,
-    "e": 241.56,
+    "e": 241.6,
     "t": "Commercial or political risk?"
   },
   {
-    "s": 244.56,
+    "s": 244.98,
     "e": 247.1,
     "t": "Commercial. Now, country risk."
   },
@@ -506,11 +506,11 @@ window.A15_CAPTIONS = [
   },
   {
     "s": 301.36,
-    "e": 302.08,
+    "e": 302.14,
     "t": "How many grades?"
   },
   {
-    "s": 305.08,
+    "s": 305.48,
     "e": 309.523,
     "t": "Seven. A-one, A-two, B-one, B-two, C-one,"
   },
@@ -846,11 +846,11 @@ window.A15_CAPTIONS = [
   },
   {
     "s": 531.24,
-    "e": 532.86,
+    "e": 532.95,
     "t": "all long-term. Provision?"
   },
   {
-    "s": 540.86,
+    "s": 541.19,
     "e": 545.32,
     "t": "Nil. Fifteen hundred over two lakh is point seven five per"
   },
@@ -1096,12 +1096,12 @@ window.A15_CAPTIONS = [
   },
   {
     "s": 722.72,
-    "e": 725.303,
+    "e": 725.72,
     "t": "Say that short rule back: grades by ECGC,"
   },
   {
-    "s": 725.303,
-    "e": 727.36,
+    "s": 726.08,
+    "e": 728.44,
     "t": "provisions by RBI, go by the letter."
   },
   {
@@ -1115,7 +1115,7 @@ window.A15_CAPTIONS = [
     "t": "provision?"
   },
   {
-    "s": 738.036,
+    "s": 737.086,
     "e": 738.756,
     "t": "One hundred per cent."
   },
@@ -1811,11 +1811,11 @@ window.A15_CAPTIONS = [
   },
   {
     "s": 1199.286,
-    "e": 1200.606,
+    "e": 1200.496,
     "t": "or exchange risk?"
   },
   {
-    "s": 1206.446,
+    "s": 1205.896,
     "e": 1209.146,
     "t": "Exchange risk. The confirming bank absorbs buyer,"
   },
@@ -2030,7 +2030,7 @@ window.A15_CAPTIONS = [
     "t": "Third node: ECGC?"
   },
   {
-    "s": 1370.686,
+    "s": 1370.351,
     "e": 1374.346,
     "t": "Nineteen fifty-seven, E-R-I-C; Government-owned;"
   },

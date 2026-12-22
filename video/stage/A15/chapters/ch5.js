@@ -9,7 +9,7 @@
     kicker: 'Recall',
     start: 728.0,
     end: 764.8,
-    beats: [738.04, 743.38, 750.68, 756.36],
+    beats: [737.2, 743.38, 750.68, 756.36],
     render: (t, s, inHold) => {
       if (s === 0) {
         return {
