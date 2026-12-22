@@ -1,6 +1,6 @@
 # A22 · "Four Corners, One Best Mix: Linear Programming with a Graph" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_A22_r1.md`), corrected by Claude; every sum checked · blind listening r1 asked
+- Status: **c1.1 (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_A22_r1.md`), corrected by Claude; every sum checked · blind listening r1: 7.5 / 8 / 9 / 8.5, fixed; r2 asked
 - Syllabus: A8.1. Facts with opened sources: `gemini_ABM_SCRIPT_A22_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module A · May / June 2027".
 - Story: Gomti Bank, Lucknow (illustrative), as in A01 and A02; case: Kshipra Bank, Ujjain: Devendra, Meenakshi, Harsh.
@@ -30,7 +30,7 @@ N005 · This week, credit officer Dheeraj and his team have exactly one hundred 
 
 > 1 C: "Capacity card: Credit officer hours <= 100 | Audit hours <= 110."
 
-N006 · Alka's branch can process two loan products: housing loans, earning a net contribution of fifty thousand rupees per file, and micro, small, and medium enterprise loans, or MSME loans, earning forty thousand rupees per file.
+N006 · Alka's branch can process two loan products: housing loans, earning fifty thousand rupees per file after its direct costs, which the papers call its contribution, and micro, small, and medium enterprise loans, or MSME loans, earning forty thousand rupees per file.
 
 > 1 C: "Product card: Housing Loan (x) = ₹50,000 net | MSME Loan (y) = ₹40,000 net."
 
@@ -82,7 +82,7 @@ N018 · A trap that many fall into. To find where a line meets the X axis, put Y
 
 > 1 G: "Red warning: X-intercept -> set y = 0! Y-intercept -> set x = 0!"
 
-N019 · Try it on a line from a past paper. Take five X plus two Y greater than or equal to thirty. Turn it into an equals line: five X plus two Y equals thirty.
+N019 · Before we draw Alka's bigger Lucknow numbers, let us test that rule on a small line from a past paper: five X plus two Y greater than or equal to thirty. Turn it into an equals line: five X plus two Y equals thirty.
 
 > 1 B: "Example: 5x + 2y = 30."
 
@@ -122,7 +122,7 @@ N028 · Now comes the biggest time saver in linear programming. You do not need 
 
 > 1 C: "Fundamental Theorem card: Optimal solution ALWAYS lies at a corner (extreme) point — never strictly inside."
 
-N029 · Look at Alka's shaded four sided shape. Three corners are already sitting right on the axes: zero comma zero, fifty comma zero, and zero comma fifty five.
+N029 · Alka's shaded area forms a four-sided shape, and three of its corners sit right on the axes: zero comma zero, fifty comma zero, and zero comma fifty five — because one hundred ten comma zero breaks the credit hour cap, and zero comma one hundred breaks the audit hour cap.
 
 > 1 B: "Circle 3 axis corners: (0,0), (50,0), (0,55)."
 
@@ -138,7 +138,7 @@ N032 · Four X minus one X leaves three X, the two Y terms cancel out, and two h
 
 > 1 B: "Step 2: 90 ÷ 3 = 30 -> x = 30."
 
-N033 · Plug X equals thirty back into line one: two times thirty is sixty. Subtract sixty from one hundred, and Y equals forty MSME loans. Let us check line two as a double check: thirty plus two times forty is thirty plus eighty, which equals one hundred ten. Exact match.
+N033 · Plug X equals thirty back into line one: two times thirty is sixty. Subtract sixty from one hundred, and Y equals forty MSME loans. Let us check line two as a double check: thirty plus two times forty is thirty plus eighty, which equals one hundred ten.
 
 > 1 B: "Step 3: y = 100 - 60 = 40. Check Line 2: 30 + 2(40) = 110. Corner = (30, 40)."
 
@@ -190,7 +190,7 @@ N045 · Now find the intersection of two X plus Y equals eighty and X plus Y equ
 
 > 1 B: "Intersection: (2x + y = 80) - (x + y = 50) -> x = 30."
 
-N046 · Plug X equals thirty into X plus Y equals fifty, so Y equals twenty. Double check in the first line: two times thirty is sixty, plus twenty equals eighty. Exact match.
+N046 · Plug X equals thirty into X plus Y equals fifty, so Y equals twenty. Double check in the first line: two times thirty is sixty, plus twenty equals eighty, so both limits hold.
 
 > 1 B: "y = 50 - 30 = 20 -> Corner (30, 20). Check: 2(30) + 20 = 80."
 
@@ -230,7 +230,7 @@ N055 · Now test the origin zero comma zero. Zero is NOT greater than or equal t
 
 > 1 B: "Shade above/right of BOTH lines -> open feasible region bounded from below."
 
-N056 · Look at the lower boundary of this open shaded region. It has three corners: on the Y axis, zero comma twenty, because zero comma eight point three three fails the reach floor; on the X axis, twenty five comma zero, because ten comma zero fails the leads floor; and in the middle, where the two lines cross.
+N056 · Follow the bottom edge of this open shaded region. It has three corners: on the Y axis, zero comma twenty, because zero comma eight point three three fails the reach floor; on the X axis, twenty five comma zero, because ten comma zero fails the leads floor; and in the middle, where the two lines cross.
 
 > 1 B: "Circle the 3 lower corners: (0, 20), (25, 0), and the intersection."
 
@@ -242,7 +242,7 @@ N058 · Subtract line one, two X plus Y equals twenty, from two X plus six Y equ
 
 > 1 B: "(2x + 6y = 50) - (2x + y = 20) -> 5y = 30 -> y = 6."
 
-N059 · Plug Y equals six into two X plus Y equals twenty: twenty minus six is fourteen; fourteen divided by two gives X equals seven radio spots. Check line two: seven plus three times six is seven plus eighteen, which equals twenty five. Exact match.
+N059 · Plug Y equals six into two X plus Y equals twenty: twenty minus six is fourteen; fourteen divided by two gives X equals seven radio spots. Check line two: seven plus three times six is seven plus eighteen, which equals twenty five — right on the floor.
 
 > 1 B: "x = (20 - 6) ÷ 2 = 7 -> Corner (7, 6). Check: 7 + 3(6) = 25."
 
@@ -266,7 +266,7 @@ N064 · The graph can also end in three other ways, and theory questions ask the
 
 > 1 C: "Special Graphical Results Card (3 outcomes): (1) Many answers (Multiple optimal), (2) No answer (Infeasible), (3) No limit (Unbounded)."
 
-N065 · Result one: many answers, called multiple optimal solutions. This happens when your isoprofit or isocost line runs strictly parallel to a binding constraint wall, so two neighbouring corners give the same best value, and every point on the edge joining them is equally optimal.
+N065 · Result one: many answers, called multiple optimal solutions. This happens when your same-profit or same-cost line runs parallel to a fully used limit wall, so two neighbouring corners tie for the best value, and every mix along the edge between them is equally optimal.
 
 > 1 B: "Diagram 1: Objective line parallel to edge -> tie between two adjacent corners."
 
@@ -282,7 +282,7 @@ N068 · Remember two quick method boundaries too. First, a flat graph has only t
 
 > 1 C: "Boundary note 1: 2 variables -> Graphical Method | 3+ variables -> Simplex Method (A22b)."
 
-N069 · Second, in a past exam, officers were asked about the assignment problem: an assignment problem is a special linear programming case where you match an equal number of officers to tasks on a strict one to one basis in a square cost table to minimise total cost or time, solved neatly by the Hungarian method.
+N069 · Second, past exams also ask about a special linear programming case called the assignment problem: matching an equal number of officers to jobs, one officer per job, in a square cost table to keep total cost or time as low as possible, which is solved by the Hungarian method.
 
 > 1 C: "Boundary note 2 (Dec 2026 PYQ): Assignment Problem = n×n square matrix, 1-to-1 matching (1 officer -> 1 task), solved by Hungarian Method."
 
@@ -300,7 +300,7 @@ N072 · Meenakshi has two strict weekly hour limits. Valuation desk hours allow 
 
 N073 · Question one: write both constraint inequalities and find the X intercept and Y intercept of the valuation line three X plus two Y equals one hundred twenty.
 
-> 1 C: "Case Q1: Write constraints + find x- and y-intercepts of 3x + 2y = 120" · H: 12 s
+> 1 C: "Case Q1: Write constraints + find x- and y-intercepts of 3x + 2y = 120" · H: 15 s
 
 N074 · Let us check question one. The two constraints are three X plus two Y less than or equal to one hundred twenty, and X plus two Y less than or equal to eighty. For the valuation line, put Y as zero: one hundred twenty divided by three gives X intercept forty. Put X as zero: one hundred twenty divided by two gives Y intercept sixty.
 
@@ -314,13 +314,13 @@ N076 · Subtract the legal line straight from the valuation line because both al
 
 > 1 B: "Q2 Step 1: (3x + 2y = 120) - (x + 2y = 80) -> 2x = 40 -> x = 20."
 
-N077 · Plug X equals twenty into X plus two Y equals eighty: eighty minus twenty is sixty; sixty divided by two gives Y equals thirty vehicle loan batches. Double check in the valuation line: three times twenty is sixty, plus two times thirty which is sixty, equals one hundred twenty. Exact match.
+N077 · Plug X equals twenty into X plus two Y equals eighty: eighty minus twenty is sixty; sixty divided by two gives Y equals thirty vehicle loan batches. Double check in the valuation line: three times twenty is sixty, plus two times thirty which is sixty, equals one hundred twenty.
 
 > 1 B: "Q2 Step 2: 2y = 60 -> y = 30. Corner = (20, 30). Check: 3(20) + 2(30) = 120."
 
 N078 · Question three: compute total contribution Z equals sixty X plus forty five Y at all feasible corners — zero comma zero, forty comma zero, twenty comma thirty, and zero comma forty — and tell Devendra the highest earning mix.
 
-> 1 C: "Case Q3: Evaluate Z = 60x + 45y at (0,0), (40,0), (20,30), (0,40)" · H: 18 s
+> 1 C: "Case Q3: Evaluate Z = 60x + 45y at (0,0), (40,0), (20,30), (0,40)" · H: 25 s
 
 N079 · Let us check every corner. Zero comma zero earns zero. Forty comma zero earns sixty times forty, which is two thousand four hundred thousand, or twenty four lakh rupees. Zero comma forty earns forty five times forty, which is one thousand eight hundred thousand, or eighteen lakh rupees.
 
@@ -334,9 +334,9 @@ N081 · So twenty gold loan batches and thirty vehicle loan batches earn the max
 
 > 1 G: "Green tick on (20, 30) -> ₹25.50 lakh."
 
-N082 · Question four: Harsh would like more gold loans: thirty gold batches and twenty vehicle batches. Is that mix inside the shaded region?
+N082 · Question four: Harsh wants thirty gold batches and twenty vehicle batches — with valuation capped at three X plus two Y up to one hundred twenty and legal capped at X plus two Y up to eighty, is that mix inside the shaded region?
 
-> 1 C: "Q4: 30 gold + 20 vehicle: inside the region?" · H: 10 s
+> 1 C: "Q4: 30 gold + 20 vehicle: inside the region?" · H: 15 s
 
 N083 · No. The legal desk could do it: thirty plus forty is seventy hours. But the valuation desk needs three times thirty, plus two times twenty: one hundred thirty hours, and it has one hundred twenty. A mix must pass every limit, not only one.
 
@@ -346,7 +346,7 @@ N084 · Question five, the final twist: suppose vehicle loan contribution drops 
 
 > 1 C: "Case Q5: With Z = 60x + 40y, evaluate (40,0) and (20,30) and name the special outcome" · H: 15 s
 
-N085 · At forty comma zero: sixty times forty equals two thousand four hundred. At twenty comma thirty: sixty times twenty is one thousand two hundred, plus forty times thirty which is one thousand two hundred, also equals two thousand four hundred!
+N085 · At forty comma zero: sixty times forty equals two thousand four hundred. At twenty comma thirty: sixty times twenty is one thousand two hundred, plus forty times thirty which is one thousand two hundred, also equals two thousand four hundred.
 
 > 1 B: "Q5 Calc: (40,0) -> 2,400 | (20,30) -> 1,200 + 1,200 = 2,400 (TIE!)."
 
