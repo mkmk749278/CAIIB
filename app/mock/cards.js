@@ -160,4 +160,19 @@ const CARDS = [
   ['A19', 'No drawdown and no repayment this month. File Form ECB 2?', 'No. It is filed only when something happens, within 7 days of the month-end.'],
   ['A19', 'In which currency are IDRs issued, and by whom?', 'In rupees, by a foreign company, through a depository in India.'],
   ['A19', 'Masala bond: who loses if the rupee falls?', 'The foreign investor. Principal and interest are fixed in rupees.'],
+
+  ['A19b', 'One per cent of an unlisted Indian company, repatriable. FDI or FPI?', 'FDI. The ten per cent line is only for listed companies.'],
+  ['A19b', '60 lakh shares plus 15 lakh convertible preference shares. An FPI holds 8 lakh. FDI or FPI?', 'FDI. 8 ÷ 75 × 100 = 10.67 per cent on the fully diluted base.'],
+  ['A19b', 'An FDI stake falls from 12 to 7 per cent. FPI now?', 'No. Once FDI, always FDI.'],
+  ['A19b', 'An FPI crosses ten per cent. How long to sell the excess?', 'Five trading days from settlement. Or it turns the whole stake into FDI.'],
+  ['A19b', 'Partly paid shares and share warrants: by when must the balance come?', 'Shares in 12 months, warrants in 18. Both need 25 per cent at the start.'],
+  ['A19b', 'Convertible note: who issues it, and what is the smallest amount?', 'Only a DPIIT-recognised startup. 25 lakh rupees in one tranche.'],
+
+  ['A19c', 'A pledge is invoked two years later. Which date’s cap and pricing apply?', 'The date the pledge was created.'],
+  ['A19c', 'Can a pledge to an overseas bank fund the investor’s Indian subsidiary?', 'No. That loan is for genuine business abroad only.'],
+  ['A19c', 'FC-GPR and FC-TRS: how many days each?', '30 days from the issue of shares. 60 days from the transfer or the payment, whichever is earlier.'],
+  ['A19c', 'FC-TRS between a resident and a non-resident: who must file it?', 'The resident party.'],
+  ['A19c', 'FLA Return: by which date, and what is the late fee?', '15 July. A flat 7,500 rupees.'],
+  ['A19c', 'Form for 5 crore rupees filed six months late. Late fee?', '7,500 + 0.025% × 5 crore × 0.50 = 13,750. Round up to 13,800 rupees.'],
+  ['A19c', 'Shares not allotted. By which day must the money go back?', 'Day 75: 60 days to allot, then 15 days to refund.'],
 ];
