@@ -1,6 +1,6 @@
 # C11 · "Four Ways to Size the Limit: Turnover, MPBF, Cash Budget, and Drawing Power" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_C11_r1.md`), corrected by Claude; sums and rules checked · cash budget now carries the deficit forward; r1 listen asked
+- Status: **c1.1 LOCKED (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_C11_r1.md`), corrected by Claude; sums and rules checked · cash budget now carries the deficit forward; blind listening r1: 8 / 8 / 9 / 9
 - Syllabus: C3.4. Facts with opened sources: `gemini_ABM_SCRIPT_C11_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module C · May / June 2027".
 - Story: Bhima Bank, Kolhapur (illustrative), see story_C.md; case: Purna Bank, Akola: Archana, Girish; Vidarbha Agro Tools, Mr. Kadu.
@@ -22,7 +22,7 @@ N003 · The short answer is that banks never fund a business's entire working ca
 
 > 1 N: "Rule behind every method: Borrower brings margin (NWC) + Bank funds the balance"
 
-N004 · Pull your chair up to Omkar's desk in Kolhapur and keep your basic calculator beside your notebook. Today we turn a borrower's sales plan, balance sheet, and monthly stock sheet into an exact rupee limit you can defend before any sanctioning committee.
+N004 · Sit with Omkar for this one, and take out your basic calculator. Today we turn a borrower's sales plan, balance sheet, and monthly stock sheet into an exact rupee limit you can defend before any sanctioning committee.
 
 > 1 C: "Allowed exam calculator: + − × ÷ % √ · 12 digits · no brackets · no x²"
 
@@ -84,7 +84,7 @@ N018 · Keep this one-line hook in your head: twenty-five is the whole pot; twen
 
 > 1 C: "Hook 1: 25% is the whole pot — 20% Bank + 5% Owner"
 
-N019 · What if the small unit's owner already brings more than five per cent as actual Net Working Capital, say twenty-six lakh rupees? Then the bank need not lend the full twenty per cent: it looks at the real gap that is left. And if he has less than five per cent, he must bring the rest.
+N019 · What if the small unit's owner already brings more than five per cent as actual Net Working Capital, say twenty-six lakh rupees? The need is one hundred lakh, so the bank fills the gap that is left: seventy-four lakh, not eighty. And if he has less than five per cent, he must bring the rest.
 
 > 1 N: "If actual NWC < 5% of turnover → borrower must bring shortfall · If actual NWC > 5% → bank funds genuine balance"
 
@@ -134,7 +134,7 @@ N030 · Three hundred times twenty per cent gives sixty lakh rupees of minimum b
 
 ## Chapter 2 · Tandon Committee MPBF Methods One, Two, and Three
 
-N031 · Vaishali now pushes Sarang Pumps' thick balance-sheet file across the desk. Twenty per cent of its sales would be four hundred lakh rupees. But the turnover method assumes money stays away for ninety days, and Sarang Pumps gets it back in sixty. So Vaishali wants to see the real need in the balance sheet.
+N031 · Vaishali now pushes Sarang Pumps' thick balance-sheet file across the desk. Its sales are two thousand lakh rupees, so twenty per cent would be four hundred lakh. But the turnover method assumes money stays away for ninety days, and Sarang Pumps gets it back in sixty. So Vaishali wants to see the real need in the balance sheet.
 
 > 1 S: Sarang Pumps balance-sheet folder open beside Omkar's calculator
 
@@ -198,7 +198,7 @@ N046 · Now subtract that one hundred lakh rupees from the Working Capital Gap o
 
 > 1 B: "Method II MPBF = 280 − 100 = ₹180 lakh · Check: (0.75 × 400) − 120 = 300 − 120 = 180"
 
-N047 · Compare the two answers side by side: Method One gave two hundred ten lakh rupees, while Method Two gave one hundred eighty lakh rupees — thirty lakh rupees less. In short: Method One taxes the gap; Method Two taxes every current rupee.
+N047 · Compare the two answers side by side: Method One gave two hundred ten lakh rupees, while Method Two gave one hundred eighty lakh rupees — thirty lakh rupees less. In short: Method One takes the owner's twenty-five per cent on the gap. Method Two takes it on all the current assets.
 
 > 1 C: "Hook 2: Method I = 25% of WCG (₹70L → MPBF ₹210L) · Method II = 25% of TCA (₹100L → MPBF ₹180L)"
 
@@ -220,7 +220,7 @@ N051 · One last conceptual line on Tandon Method Three, which shows up in multi
 
 N052 · Let us check your calculator speed on Tandon Method One and Method Two side by side. A Kolhapur casting unit projects Total Current Assets of two hundred lakh rupees and Other Current Liabilities of sixty lakh rupees. Find the Working Capital Gap, MPBF under Method One, and MPBF under Method Two.
 
-> 1 C: "Learner Sum 2 · TCA = ₹200L · OCL = ₹60L · Find WCG, Method I MPBF, Method II MPBF, and Method II Current Ratio" · H: 10 s
+> 1 C: "Learner Sum 2 · TCA = ₹200L · OCL = ₹60L · Find WCG, Method I MPBF, Method II MPBF, and Method II Current Ratio" · H: 25 s
 
 N053 · Walk through the keys step by step. First, two hundred minus sixty gives a Working Capital Gap of one hundred forty lakh rupees.
 
@@ -314,7 +314,7 @@ N074 · One line for the counter: the limit is fixed once a year, the drawing po
 
 N075 · Your turn on Drawing Power, with a twist at the end. A Kolhapur fastener maker has a sanctioned limit of ninety lakh rupees. Its monthly statement shows stock of one hundred lakh rupees, sundry creditors of twenty lakh rupees with a twenty-five per cent stock margin, and total debtors of seventy lakh rupees of which ten lakh rupees are older than ninety days, with a forty per cent debtor margin. Find the Drawing Power and the operative limit.
 
-> 1 C: "Learner Sum 3 · Limit ₹90L · Stock ₹100L (Cred ₹20L, 25% margin) · Debtors ₹70L (>90d ₹10L, 40% margin) · Find DP & Operative Limit" · H: 10 s
+> 1 C: "Learner Sum 3 · Limit ₹90L · Stock ₹100L (Cred ₹20L, 25% margin) · Debtors ₹70L (>90d ₹10L, 40% margin) · Find DP & Operative Limit" · H: 30 s
 
 N076 · Let us check each step. First, paid stock is one hundred minus twenty, which is eighty lakh rupees.
 
@@ -390,7 +390,7 @@ N093 · May alone is short by one hundred ten minus forty-five: sixty-five. On t
 
 > 1 B: "May alone 110 − 45 = 65 · owed 45 + 65 = ₹110 lakh (PEAK) · June 110 − 10 = ₹100 lakh"
 
-N094 · So the peak is in May: one hundred ten lakh rupees. The near miss is sixty-five, which forgets that April is not yet repaid.
+N094 · So the peak is in May: one hundred ten lakh rupees. If you said sixty-five, you forgot that April's forty-five is still not repaid.
 
 > 1 B: "Answer: May · Peak Cash Deficit = ₹110 lakh"
 
@@ -400,7 +400,7 @@ N095 · Now step away from Kolhapur and walk into a completely fresh branch for 
 
 > 1 S: Purna Bank, Akola branch — Branch Manager Archana and Credit Officer Girish reviewing a file
 
-N096 · Branch Manager Archana hands Credit Officer Girish the renewal file of Vidarbha Agro Tools Private Limited, run by Mr. Kadu. Keep your basic calculator beside you — we will solve all five questions one by one.
+N096 · Branch Manager Archana hands Credit Officer Girish the renewal file of Vidarbha Agro Tools Private Limited, run by Mr. Kadu. Five questions wait on it.
 
 > 1 C: "Case: Vidarbha Agro Tools Pvt. Ltd. (Purna Bank, Akola) · TCA ₹300L · OCL ₹80L · Existing NWC ₹60L"
 
@@ -426,7 +426,7 @@ N101 · Twenty-five per cent of two hundred twenty is fifty-five lakh rupees. Su
 
 N102 · Question three: compute the Maximum Permissible Bank Finance under Tandon Method Two, and check whether Mr. Kadu has a Net Working Capital shortfall.
 
-> 1 C: "Q3: Find MPBF under Tandon Method II (WCG − 25% of TCA) & check NWC shortfall vs Existing ₹60L" · H: 10 s
+> 1 C: "Q3: Find MPBF under Tandon Method II (WCG − 25% of TCA) & check NWC shortfall vs Existing ₹60L" · H: 20 s
 
 N103 · Under Method Two, minimum Net Working Capital is twenty-five per cent of Total Current Assets: three hundred times twenty-five per cent equals seventy-five lakh rupees.
 
@@ -442,7 +442,7 @@ N105 · Now Girish opens Mr. Kadu's latest monthly stock statement against a san
 
 N106 · Question four: calculate the monthly Drawing Power for Vidarbha Agro Tools.
 
-> 1 C: "Q4: Calculate Drawing Power" · H: 10 s
+> 1 C: "Q4: Calculate Drawing Power" · H: 25 s
 
 N107 · Paid stock is one hundred sixty minus forty, which is one hundred twenty lakh rupees. Multiply one hundred twenty by zero point seven five to get ninety lakh rupees.
 
@@ -462,7 +462,7 @@ N110 · Always pick the lower of the two: between one hundred forty lakh rupees 
 
 ## Chapter 6 · Quick Exam Checks and Wrap-Up
 
-N111 · Before we close the Kolhapur ledger, let us run three rapid-fire exam checks. First: which committee recommended making Tandon Method Two the standard lending method for larger working capital borrowers, with a minimum Current Ratio of one point three three?
+N111 · Mr. Kadu's file is done. Three quick checks before we stop. First: which committee recommended making Tandon Method Two the standard lending method for larger working capital borrowers, with a minimum Current Ratio of one point three three?
 
 > 1 C: "Quick Check 1: Which committee standardised Tandon Method II (1.33:1 CR)?" · H: 5 s
 
@@ -488,8 +488,8 @@ N116 · Twenty-five per cent total working capital, twenty per cent minimum bank
 
 N117 · Here is your homework puzzle before we meet again: what if the borrower is an information technology or software firm with zero raw material and zero factory stock — how do banks finance its working capital? We will answer that right at the start of our next class.
 
-> 1 C: "Homework for C12: How do banks finance an IT/software firm with zero raw material and zero factory stock?" · H: 8 s
+> 1 C: "Homework for C12: How do banks finance an IT/software firm with zero raw material and zero factory stock?" · H: 2 s
 
-N118 · Close the notebook on that lower figure, and I will meet you back at Bhima Bank Kolhapur when a software founder walks in with laptops instead of a godown.
+N118 · Think about that software firm, and I will meet you back at Bhima Bank Kolhapur when a software founder walks in with laptops instead of a godown.
 
 > 1 S: Kolhapur desk closing card — "C11 Complete · Next: C12 (IT/Software WC, Loan System & Delivery)"

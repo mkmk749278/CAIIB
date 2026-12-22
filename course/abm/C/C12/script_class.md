@@ -1,6 +1,6 @@
 # C12 · "Software Firms, the Loan System, and Other Working Capital Questions" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_C12_r1.md`), corrected by Claude; sums and rules checked · software yardstick taught as the earlier RBI circular (Loans and Advances master circular 2.3.17), not in the 2025 Directions; r1 listen asked
+- Status: **c1.1 LOCKED (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_C12_r1.md`), corrected by Claude; sums and rules checked · software yardstick taught as the earlier RBI circular (Loans and Advances master circular 2.3.17), not in the 2025 Directions; blind listening r1: 8 / 8 / 9 / 9
 - Syllabus: C3.5 (software, loan system, CP). Facts with opened sources: `gemini_ABM_SCRIPT_C12_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module C · May / June 2027".
 - Story: Bhima Bank, Kolhapur (illustrative), see story_C.md; case: Indrayani Commercial Bank, Solapur: Aarti, Milind; Vidyut Cables Limited.
@@ -90,7 +90,7 @@ N019 · Vaishali explains the reason before she quotes a single number. When a v
 
 > 1 N: "Why Loan System exists: stops sudden huge CC drawals · improves bank liquidity & borrower discipline" [F2]
 
-N020 · To fix that problem, the Reserve Bank of India enforces the Loan System for Delivery of Bank Credit under the Reserve Bank of India Commercial Banks Credit Risk Management Directions, two thousand twenty-five, updated in October two thousand twenty-six. Let us call these the Credit Risk Directions for short.
+N020 · To fix that problem, the Reserve Bank of India enforces the Loan System for Delivery of Bank Credit in its Credit Risk Management Directions for commercial banks. They came in two thousand twenty-five and were updated in October two thousand twenty-six. Let us call these the Credit Risk Directions for short.
 
 > 1 C: "RBI Credit Risk Management Directions, 2025 (updated Oct 2026)" [F2]
 
@@ -134,7 +134,7 @@ N030 · Second, what if a large borrower banks with a consortium of four or five
 
 > 1 C: "Consortium & MBA: 60/40 split maintained at INDIVIDUAL bank level in all cases" [F3]
 
-N031 · A few special exposures stay outside this minimum loan component rule altogether, and you can see the short list on the board: intra-day credit facilities, the Food Credit Consortium, Central Counterparties, and credit facilities given by overseas branches of the bank.
+N031 · A few special exposures stay outside this minimum loan component rule altogether, and you can see the short list on the board: intra-day credit facilities, the Food Credit Consortium, Central Counterparties, which are the clearing houses that settle market trades, and credit facilities given by overseas branches of the bank.
 
 > 1 C: "Exempt from 60% WCL rule: Intra-day credit · Food Credit Consortium · Central Counterparties · Overseas branches" [F2]
 
@@ -176,7 +176,7 @@ N040 · Omkar guesses that unused money is sitting safely inside the bank, so it
 
 > 1 N: "Why undrawn CC carries capital charge: borrower can draw at short notice" [F5]
 
-N041 · Under the Reserve Bank of India Prudential Norms on Capital Adequacy Directions, two thousand twenty-five, for borrowers with aggregate fund-based working capital limits of one hundred fifty crore rupees and above, the undrawn portion of Cash Credit or Overdraft attracts a Credit Conversion Factor, CCF for short, of twenty per cent.
+N041 · Under the Reserve Bank of India Prudential Norms on Capital Adequacy Directions, two thousand twenty-five, for borrowers with aggregate fund-based working capital limits of one hundred fifty crore rupees and above, the bank must count twenty per cent of the undrawn Cash Credit or Overdraft as if it were already lent, and keep capital for it. That twenty per cent is called the Credit Conversion Factor, CCF for short.
 
 > 1 C: "Undrawn CC/OD (borrowers ≥ ₹150 cr): 20% Credit Conversion Factor (CCF)" [F5]
 
@@ -216,7 +216,7 @@ N050 · Fourth, because Commercial Paper is completely unsecured, how does an in
 
 > 1 C: "CP Eligibility: Standard asset status + minimum credit rating A3 (SEBI)" [F8]
 
-N051 · Four safeguards stand beside A three. A Scheduled Commercial Bank acts as Issuing and Paying Agent, IPA for short, and no underwriting, co-acceptance, call or put option, or grace period on repayment is allowed.
+N051 · Four safeguards stand beside A three. A Scheduled Commercial Bank must act as the Issuing and Paying Agent, IPA for short. No one may underwrite the paper or co-accept it. It has no call or put option, so neither side can end it early. And there is no grace period on repayment.
 
 > 1 C: "CP Safeguards: Scheduled Bank IPA · No grace period · No underwriting / co-acceptance / call-put options · Buyback only after 7 days" [F9]
 
@@ -248,13 +248,13 @@ N057 · Out of the remaining eighty crore rupees with Indrayani Commercial Bank,
 
 N058 · Question one: Aarti wonders whether the Reserve Bank's sixty per cent Loan System rule applies to Indrayani Commercial Bank's share, since Indrayani's own limit is only one hundred crore rupees, below one hundred fifty crore rupees. Does the rule apply to Indrayani Bank's share, and why?
 
-> 1 N: "Case Q1: Indrayani share ₹100 cr, total banking system WC ₹300 cr → Does 60% rule apply?" · H: 5 s
+> 1 N: "Case Q1: Indrayani share ₹100 cr, total banking system WC ₹300 cr → Does 60% rule apply?" · H: 10 s
 
 N059 · Yes, it applies. The one hundred fifty crore rupee threshold is tested on the borrower's aggregate fund-based working capital limit from the entire banking system, which is three hundred crore rupees here, and under the Credit Risk Directions the sixty-forty split must be maintained at the individual bank level even in a consortium.
 
 > 1 N: "Q1: Yes — aggregate system WC is ₹300 cr (≥ ₹150 cr) & split applies at individual bank level ✓" [F2, F3]
 
-N060 · The near miss is treating Indrayani Bank as exempt because its own slice is one hundred crore rupees. Always check the banking system total first, then apply the split inside each bank's share.
+N060 · The common slip is to treat Indrayani Bank as exempt because its own slice is one hundred crore rupees. Always check the banking system total first, then apply the split inside each bank's share.
 
 > 1 N: "Avoid: checking only single-bank share instead of banking-system total"
 
@@ -342,9 +342,9 @@ N080 · No to both. Commercial Paper is an unsecured promissory note, and call o
 
 ## Close
 
-N081 · Before we close the Kolhapur desk, pull three things up from your own memory with no sheet in front of you: how a larger software firm without stock is assessed, the threshold and loan share under the Reserve Bank's Loan System, and the maturity window and minimum rating of Commercial Paper.
+N081 · Pull three things up from your own memory with no sheet in front of you: how a larger software firm without stock is assessed, the threshold and loan share under the Reserve Bank's Loan System, and the maturity window and minimum rating of Commercial Paper.
 
-> 1 M: 3 blank memory boxes "Software > ₹2 cr" · "RBI Loan System" · "Commercial Paper" · H: 8 s
+> 1 M: 3 blank memory boxes "Software > ₹2 cr" · "RBI Loan System" · "Commercial Paper" · H: 15 s
 
 N082 · Check your three answers: above two crore rupees, software firms use the monthly cash budget; at or above one hundred fifty crore rupees, at least sixty per cent goes to the loan component after removing export credit and inland bills; and Commercial Paper runs seven days to one year with an A three floor.
 

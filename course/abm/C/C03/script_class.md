@@ -1,6 +1,6 @@
 # C03 · "Priority Sector Lending: Targets, Categories, and Shortfall" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 (23 Dec 2026)** · from Gemini r2 (`research/abm/inbox/gemini_ABM_SCRIPT_C03_r2.md`), corrected by Claude; sums and rules checked · blind listening r1 asked
+- Status: **c1.1 LOCKED (23 Dec 2026)** · from Gemini r2 (`research/abm/inbox/gemini_ABM_SCRIPT_C03_r2.md`), corrected by Claude; sums and rules checked · blind listening r1: 8 / 9 / 9 / 9
 - Syllabus: C1.5 (priority sector). Facts with opened sources: `gemini_ABM_SCRIPT_C03_r2_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module C · May / June 2027".
 - Story: Bhima Bank, Kolhapur (illustrative), see story_C.md; case: Manjira Commercial Bank, Nizamabad: Prashanthi, Raghavendra, Sushma.
@@ -64,7 +64,7 @@ N013 · And on which date do you take that figure? Not today's balance sheet. Yo
 
 > 1 N: "Reference date (Para 7.1): corresponding date of the PRECEDING year" [F2]
 
-N014 · In plain words, what is ANBC? Start with the bank's total loans in India, subtract bills rediscounted with RBI and approved institutions to get Net Bank Credit, then make RBI's adjustments for shortfall deposits, Priority Sector Lending Certificates, certain exempt bonds, and non-statutory bonds held to maturity.
+N014 · In plain words, what is ANBC? Start with the bank's total loans in India, subtract bills rediscounted with RBI and approved institutions to get Net Bank Credit, then make a few adjustments that RBI lists; they are on the board. In an exam sum, ANBC is usually given to you.
 
 > 1 C: "ANBC Formula (Para 6.1): Bank Credit in India (I) − Bills rediscounted with RBI/approved FIs (II) = Net Bank Credit (III) + Outstanding RIDF/eligible shortfall funds & PSLCs (IV) − Eligible infra/affordable housing long-term bonds (V) − Eligible FCNR(B)/NRE advances (VI) − PSB GoI Recapitalization Bonds (VII) + Other PSL-eligible investments (VIII) + Non-SLR HTM bonds (IX). Note: Do not deduct provisions or accrued interest from NBC." [F2]
 
@@ -104,7 +104,7 @@ N022 · Now your turn at the counter. Suppose another domestic bank had an ANBC 
 
 N023 · Which base do you pick, and what is its forty per cent overall priority sector target? Take a moment with your basic calculator.
 
-> 1 H: 6 s
+> 1 H: 10 s
 
 N024 · Let us check. One thousand six hundred crore is higher than one thousand five hundred crore, so CEOBSE becomes the base.
 
@@ -176,13 +176,13 @@ N040 · Shobha's workshop is a micro enterprise, so her forty thousand rupee loa
 
 > 1 G: Shobha's ₹40,000 loan lights up Micro Enterprises (7.5%) + Weaker Sections (12%)
 
-N041 · Put all five domestic bank numbers together as one rhythm before we move on: forty total, eighteen farm, ten small farm, seven point five micro, twelve weaker.
+N041 · Put the domestic bank numbers together before we move on: forty total, eighteen farm, seven point five micro, twelve weaker. And inside the eighteen: fourteen for non-corporate farmers, ten for small and marginal farmers.
 
 > 1 C: "Domestic SCB & Foreign ≥20 Branches Targets: Total 40% · Agriculture 18% (NCF 14%, SMF 10%) · Micro 7.5% · Weaker Sections 12%" [F3]
 
 N042 · Quick check on Bhima Bank's two thousand crore base: how much is its twelve per cent Weaker Sections target, and how much is its seven point five per cent Micro Enterprises target?
 
-> 1 H: 5 s
+> 1 H: 12 s
 
 N043 · Twelve per cent of two thousand crore is two hundred forty crore rupees for Weaker Sections. And seven point five per cent of two thousand crore is one hundred fifty crore rupees for Micro Enterprises.
 
@@ -300,7 +300,7 @@ N070 · No, says Vaishali. RBI matches the target to what each kind of bank was 
 
 > 1 N: "Principle: PSL target reflects each bank type's mandate and branch footprint"
 
-N071 · Row one is Domestic Commercial Banks and Foreign Banks with twenty or more branches—our anchor row: forty per cent total, eighteen per cent Agriculture, seven point five per cent Micro, and twelve per cent Weaker Sections.
+N071 · First, Domestic Commercial Banks and Foreign Banks with twenty or more branches—the group to remember first: forty per cent total, eighteen per cent Agriculture, seven point five per cent Micro, and twelve per cent Weaker Sections.
 
 > 1 M: Row 1 — Domestic SCBs & Foreign ≥20 branches: 40% Total · 18% Agri (14% NCF, 10% SMF) · 7.5% Micro · 12% Weaker [F10]
 
@@ -420,7 +420,7 @@ N099 · Assume the Bank Rate is six point five per cent, and the bank normally e
 
 N100 · Two questions: what interest rate will this bank earn on its RIDF deposit, and how many crore rupees of annual interest income does it lose compared to normal lending?
 
-> 1 H: 8 s
+> 1 H: 25 s
 
 N101 · Let us walk it together. Forty per cent minus thirty-six per cent is a shortfall of four percentage points. Four per cent of ten thousand crore is four hundred crore rupees.
 
@@ -450,7 +450,7 @@ N106 · Prashanthi, the branch manager, places last year's figures on the table 
 
 N107 · Question one, on base and targets: what base must Manjira Commercial Bank use, and what are its rupee targets for overall priority sector, Agriculture, and Weaker Sections? Take a few seconds.
 
-> 1 H: 8 s
+> 1 H: 20 s
 
 N108 · Between five thousand crore and five thousand four hundred crore, the higher figure is five thousand four hundred crore rupees—so CEOBSE is the base.
 
@@ -462,7 +462,7 @@ N109 · Forty per cent of five thousand four hundred crore is two thousand one h
 
 N110 · Question two, on one loan under multiple heads: Raghavendra sanctions a four lakh rupee crop loan to a marginal farmer owning zero point eight hectares of paddy land. Under which priority sector heads does this single loan count?
 
-> 1 H: 6 s
+> 1 H: 10 s
 
 N111 · Its one main category is Agriculture. Because zero point eight hectares is up to one hectare, the borrower is a Marginal Farmer—so this single four lakh rupee loan counts toward Agriculture, Non-Corporate Farmers, Small and Marginal Farmers, Weaker Sections, and overall priority sector.
 
@@ -482,7 +482,7 @@ N114 · Second, the education loan ceiling is twenty-five lakh rupees, so a thir
 
 N115 · Question four, on shortfall cost: Manjira Commercial Bank averages thirty-four per cent overall priority sector across four quarters—a shortfall of six percentage points on its five thousand four hundred crore base. What is the rupee shortfall, what RIDF rate applies, and how much annual interest does the bank lose against ten point five per cent?
 
-> 1 H: 8 s
+> 1 H: 25 s
 
 N116 · Let us compute step by step. Six per cent of five thousand four hundred crore is three hundred twenty-four crore rupees of shortfall.
 
@@ -502,7 +502,7 @@ N119 · The difference—thirty-four point zero two minus eleven point three fou
 
 N120 · Question five, on PSLCs: to avoid RIDF next year, Prashanthi plans to buy one hundred crore rupees of PSLC Small and Marginal Farmers on e-Kuber in February. Does the credit risk move to Manjira Commercial Bank, which targets does it help, and when does it expire?
 
-> 1 H: 6 s
+> 1 H: 12 s
 
 N121 · Credit risk and loan assets do not move—they stay with the selling bank; only the priority sector obligation transfers. PSLC Small and Marginal Farmers helps SMF, Weaker Sections, Non-Corporate Farmers, Agriculture, and overall priority sector—and it expires on thirty-first March.
 
@@ -510,9 +510,9 @@ N121 · Credit risk and loan assets do not move—they stay with the selling ban
 
 ## Closing Recall and Next Step
 
-N122 · Before we close the Kolhapur register, pull back four things from memory: the base rule, the five domestic percentages, the housing and charge ceilings, and the two PSLC truths.
+N122 · Before we finish, pull back four things from memory: the base rule, the domestic percentages, the housing and charge ceilings, and the two PSLC truths.
 
-> 1 H: 8 s
+> 1 H: 20 s
 
 N123 · Higher of ANBC or CEOBSE from last year's same date. Forty total, eighteen farm, ten small farm, seven point five micro, twelve weaker—with Small Finance Banks and Urban Co-operative Banks now at sixty per cent.
 
