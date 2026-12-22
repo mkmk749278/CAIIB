@@ -1,6 +1,6 @@
 # A20 · "Four Forces in One Ledger: Time Series Components and Trend" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_A20_r1.md`), corrected by Claude; every sum checked · blind listening r1 asked
+- Status: **c1.1 LOCKED (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_A20_r1.md`), corrected by Claude; every sum checked · blind listening r1: 8 / 8 / 9 / 8.5
 - Syllabus: A7.3. Facts with opened sources: `gemini_ABM_SCRIPT_A20_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module A · May / June 2027".
 - Story: Gomti Bank, Lucknow (illustrative), as in A01 and A02; case: Mahi Bank, Udaipur: Vikram, Shraddha, Narendar.
@@ -64,7 +64,7 @@ N013 · Force three is Cyclical Variation, capital C: wave-like business swings 
 
 > 1 B: "C · Cyclical Variation (> 1 year): Prosperity → Recession → Depression → Recovery"
 
-N014 · Every business cycle moves through four classic phases: prosperity, recession, depression, and recovery. In past exams, whenever a question lists prosperity, recession, and depression, the answer is always cyclical variation — and the standard way to isolate it after removing trend and season is called the residual method.
+N014 · Every business cycle moves through four classic phases: prosperity, recession, depression, and recovery. In past exams, whenever a question lists prosperity, recession, and depression, the answer is always cyclical variation — and the standard way to isolate it after removing trend and season is called the residual method, meaning what is left over.
 
 > 1 N: "Cyclical measurement: Residual Method (remove T and S to leave C × I, then smooth I)"
 
@@ -88,7 +88,7 @@ N019 · Diwali repeats inside one year on the calendar, so it is seasonal; the t
 
 > 1 G: "Answer: Diwali = Seasonal (≤ 1 yr) · 3-year downturn = Cyclical (> 1 yr)"
 
-N020 · Now how do those four forces combine to make the actual deposit number capital Y? Statistics uses two decomposition models: additive and multiplicative.
+N020 · Now how do those four forces combine to make the actual deposit number capital Y, and how do we break them back apart? Statistics uses two decomposition models: additive and multiplicative.
 
 > 1 C: "Additive: Y = T + S + C + I | Multiplicative: Y = T × S × C × I"
 
@@ -100,7 +100,7 @@ N022 · In the multiplicative model, capital Y equals T times S times C times I.
 
 > 1 N: "Multiplicative (Y = T × S × C × I): proportional swings · quarterly SI sum = 400 (monthly = 1,200)"
 
-N023 · Under the multiplicative model, seasonal indices average one hundred — so four quarterly indices sum to four hundred, and twelve monthly indices sum to one thousand two hundred.
+N023 · Under the multiplicative model, seasonal indices — percentage scores where one hundred means normal — average one hundred, so four quarterly indices sum to four hundred, and twelve monthly indices sum to one thousand two hundred.
 
 > 1 G: Highlight "Multiplicative = default in banking · Quarterly ΣSI = 400 · Monthly ΣSI = 1,200"
 
@@ -142,9 +142,9 @@ N032 · For Alka, that gives a fast desk check: underlying deposits are climbing
 
 > 1 S: Alka jots ₹22.50 cr/yr on her rough pad
 
-N033 · Your turn. Gomti Bank's retail advances in crore rupees over five consecutive years are forty, forty-eight, fifty-five, sixty-two, and seventy. Find both semi-averages and the annual trend rise using the Semi-Average Method.
+N033 · Your turn — pause the video if you need a moment. Gomti Bank's retail advances in crore rupees over five consecutive years are forty, forty-eight, fifty-five, sixty-two, and seventy. Find both semi-averages and the annual trend rise using the Semi-Average Method.
 
-> 1 B: "Your turn (Semi-Averages, odd n = 5): 40, 48, 55, 62, 70 · Find Half 1 mean, Half 2 mean, and annual rise" · H: 10 s
+> 1 B: "Your turn (Semi-Averages, odd n = 5): 40, 48, 55, 62, 70 · Find Half 1 mean, Half 2 mean, and annual rise" · H: 20 s
 
 N034 · Let us check your calculator. Five is odd, so discard the middle value fifty-five. First half: forty plus forty-eight equals eighty-eight, divided by two equals forty-four crore at Year one point five.
 
@@ -188,11 +188,11 @@ N043 · Average Quarters one, two, three, and four, and where is the middle? Hal
 
 > 1 N: "4-Quarter MA of Q1–Q4 falls at 2.5 (between Q2 and Q3)"
 
-N044 · To bring an even moving average back onto actual quarters, we smooth the smoothed values by taking a two-period average of consecutive moving averages — called the Centred Moving Average, or CMA.
+N044 · To bring an even moving average back onto actual quarters, we take a two-period average of each consecutive pair of moving averages — called the Centred Moving Average, or CMA.
 
 > 1 B: "Centred MA (CMA) = average of 2 consecutive 4-Quarter MAs"
 
-N045 · Let us work Farooq's six-quarter cash deposit table right now: Quarters one through six hold forty, fifty-two, sixty, forty-eight, forty-four, and fifty-six crore rupees.
+N045 · Let us work branch officer Farooq's six-quarter cash deposit table right now: Quarters one through six hold forty, fifty-two, sixty, forty-eight, forty-four, and fifty-six crore rupees.
 
 > 1 B: "6 Quarters (₹ cr): Q1=40 · Q2=52 · Q3=60 · Q4=48 · Q5=44 · Q6=56"
 
@@ -216,9 +216,9 @@ N050 · Average fifty-one point zero and fifty-two point zero: press fifty-one p
 
 > 1 B: "Q4 Centred MA = (51.0 + 52.0) ÷ 2 = 51.50" · G: Highlight 50.50 and 51.50
 
-N051 · Now your turn. Five consecutive quarters of branch card spend in crore rupees are twenty, twenty-eight, thirty-six, twenty-four, and twenty-eight. Find the first two four-quarter moving averages, and then the Centred Moving Average for Quarter three.
+N051 · Now your turn — pause the video if you need a moment. Five consecutive quarters of branch card spend in crore rupees are twenty, twenty-eight, thirty-six, twenty-four, and twenty-eight. Find the first two four-quarter moving averages, and then the Centred Moving Average for Quarter three.
 
-> 1 B: "Your turn (4Q Centred MA): [20, 28, 36, 24, 28] · Find 4Q MA 1, 4Q MA 2, and Q3 Centred MA" · H: 10 s
+> 1 B: "Your turn (4Q Centred MA): [20, 28, 36, 24, 28] · Find 4Q MA 1, 4Q MA 2, and Q3 Centred MA" · H: 20 s
 
 N052 · Check your calculator line by line. First four quarters: twenty plus twenty-eight plus thirty-six plus twenty-four equals one hundred eight, divided by four equals twenty-seven point zero.
 
@@ -318,9 +318,9 @@ N075 · Press thirty-two divided by twenty equals one point six zero crore per h
 
 > 1 B: "Forecast Yr 5 (X = +5): 1.60 [×] 5 [=] 8 [+] 15 [=] ₹23.00 cr"
 
-N076 · Your turn. Kalpana's digital transactions in lakh over four years are twenty, twenty-four, thirty, and thirty-four. Using X equal to minus three, minus one, plus one, plus three, find a, find b, and forecast Year five at X equal to plus five.
+N076 · Your turn — hit pause if you need a little extra time on your calculator. Kalpana's digital transactions in lakh over four years are twenty, twenty-four, thirty, and thirty-four. Using X equal to minus three, minus one, plus one, plus three, find a, find b, and forecast Year five at X equal to plus five.
 
-> 1 B: "Your turn (Even n = 4): Y = [20, 24, 30, 34] · X = [−3, −1, +1, +3] · Find a, b, and Yr 5 (X = +5)" · H: 15 s
+> 1 B: "Your turn (Even n = 4): Y = [20, 24, 30, 34] · X = [−3, −1, +1, +3] · Find a, b, and Yr 5 (X = +5)" · H: 25 s
 
 N077 · Sum of Y: twenty plus twenty-four plus thirty plus thirty-four equals one hundred eight; divided by four equals twenty-seven point zero. So a equals twenty-seven.
 
@@ -334,11 +334,11 @@ N079 · Finally, Year five sits at X equal to plus five: press two point four ze
 
 > 1 B: "Forecast Yr 5 (X = +5): 2.40 [×] 5 [=] 12 [+] 27 [=] 39 lakh" · G: Highlight 39 lakh
 
-N080 · Before our case study, tuck two quick one-card concepts from standard time-series textbooks into your pocket — both have appeared as crisp one-mark questions in past exams.
+N080 · Before our case study, keep two quick extra rules in your pocket — both have appeared as crisp one-mark questions in past exams.
 
 > 1 C: "Curved (Parabolic) Trend: Y_c = a + bX + cX² · When ΣX = 0 & ΣX³ = 0, middle slope is still b = ΣXY ÷ ΣX²"
 
-N081 · First, when growth curves upward or bends instead of moving in a straight line, we fit a second-degree parabola, Y-c equals a plus b times X plus c times X squared — and whenever X is centred so sum of X and sum of X cubed are zero, the middle coefficient b is still simply sum of XY divided by sum of X squared.
+N081 · First, when growth curves upward or bends instead of moving in a straight line, we fit a curve called a second-degree parabola: Y-c equals a plus b times X plus c times X squared. The one exam shortcut to remember is that whenever X is centred so sum of X and sum of X cubed are zero, the middle coefficient b is still simply sum of XY divided by sum of X squared.
 
 > 1 C: "Percentage of Trend = (Actual Y ÷ Trend Y_c) × 100 · Example: (250 ÷ 200) × 100 = 125%"
 
@@ -372,7 +372,7 @@ N087 · Five questions follow, in the style of the exam.
 
 N088 · Question one: assign coded X values with origin at Year three so that sum of X equals zero, and calculate the least-squares intercept a in crore rupees.
 
-> 1 B: "Case Q1: Code X (origin Yr 3, ΣX = 0) and find intercept a = ΣY ÷ n" · H: 7 s
+> 1 B: "Case Q1: Code X (origin Yr 3, ΣX = 0) and find intercept a = ΣY ÷ n" · H: 15 s
 
 N089 · Because five is odd, X runs minus two, minus one, zero, plus one, plus two, summing to zero. Add all five figures: eighty plus ninety-two plus one hundred plus one hundred twelve plus one hundred twenty-six equals five hundred ten. Divide five hundred ten by five: intercept a equals one hundred two crore rupees.
 
@@ -380,7 +380,7 @@ N089 · Because five is odd, X runs minus two, minus one, zero, plus one, plus t
 
 N090 · Question two: calculate sum of XY, sum of X squared, and the annual slope b of the least-squares linear trend line.
 
-> 1 B: "Case Q2: Find ΣXY, ΣX², and slope b = ΣXY ÷ ΣX²" · H: 15 s
+> 1 B: "Case Q2: Find ΣXY, ΣX², and slope b = ΣXY ÷ ΣX²" · H: 25 s
 
 N091 · Let us check each product. Minus two times eighty is minus one hundred sixty; minus one times ninety-two is minus ninety-two; zero times one hundred is zero; plus one times one hundred twelve is plus one hundred twelve; plus two times one hundred twenty-six is plus two hundred fifty-two.
 

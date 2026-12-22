@@ -1,6 +1,6 @@
 # A12 · "Reading the Bell: The Normal Curve and the Z Table" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1.1 (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_A12_r1.md`), corrected by Claude; every sum checked · blind listening r1 asked
+- Status: **c1.2 LOCKED (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_A12_r1.md`), corrected by Claude; every sum checked · blind listening r2: 9 / 9 / 9.5 / 9
 - Syllabus: A6.8. Facts with opened sources: `gemini_ABM_SCRIPT_A12_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module A · May / June 2027".
 - Story: Gomti Bank, Lucknow (illustrative), as in A01 and A02; case: Vamsadhara Bank, Visakhapatnam: Murali, Aruna, Venkatesh.
@@ -484,7 +484,7 @@ N114 · Because the normal bell is perfectly symmetric around its single central
 
 N115 · Pause for a moment and pull back the four core ideas from today's desk before I name them.
 
-> 1 S: 4-branch recall diagram with "Normal Curve" at centre · H: 8 s
+> 1 S: 4-branch recall diagram with "Normal Curve" at centre · H: 12 s
 
 N116 · First, the bell and its bands: sixty-eight point two six, ninety-five point four four, and ninety-nine point seven three per cent, with one point nine six for an exact ninety-five. Second, the z-score: raw value minus mean, divided by standard deviation, where a minus sign only means left of average. Third, reading a centre-to-z table: sketch the bell first, subtract from zero point five for a tail, add across zero, and subtract on the same side. Fourth, working backwards: multiply z by standard deviation first, then add to the mean to get your branch cut-off.
 
