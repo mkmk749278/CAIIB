@@ -275,6 +275,23 @@ recover() {
   rm -r "${d:?}"
 }
 
+# The film projects only leave a request in Drive; the shared Gemini pool (GitHub gemini-pool, CAIIB tools/gemini/pool.py) sleeps when
+# nothing is open. So every 5 minutes: a request file that was not there before starts it (2026-12-22).
+wake_pool() {
+  local now r list; now=$(date +%s)
+  [ $((now - ${POOL_LAST:-0})) -ge "${POOL_SEC:-300}" ] || return 0
+  POOL_LAST=$now
+  list=$(for r in Creator/English Margin-of-Error Lumin-Studio/episodes The-Mechanical-Paradox; do
+    rclone lsf -R --files-only --format tp --max-age 1d --include '/*/handoff/to_gemini*.md' "creator,root_folder_id=root:$r" </dev/null 2>/dev/null | sed "s|^|$r;|"
+  done | sort)
+  [ -n "$list" ] && [ "$list" != "$(cat "$WORK/pool_seen" 2>/dev/null)" ] || return 0
+  if [ -z "$(gh run list -R "$GH_OWNER/CAIIB" --workflow gemini-pool.yml --limit 5 --json status --jq '.[]|select(.status!="completed")|.status' 2>/dev/null)" ]; then
+    gh workflow run gemini-pool.yml -R "$GH_OWNER/CAIIB" --ref main >/dev/null 2>&1 || { say "could not start the Gemini pool; trying again in 5 minutes"; return 0; }
+    say "New request for Gemini: pool started"
+  fi
+  echo "$list" > "$WORK/pool_seen"
+}
+
 # running = its lock is held (a saved process number can belong to something else after the phone restarts)
 alive() { [ -e "$WORK/$1.lock" ] && ! flock -n "$WORK/$1.lock" true; }
 
@@ -298,7 +315,7 @@ case "${1:-start}" in
     recover
     [ "$LANE" = quick ] && every=$QUICK_SEC || every=$HEAVY_SEC
     while true; do
-      if check_drive; then round; sleep "$every"; else sleep "$DOWN_SEC"; fi
+      if check_drive; then round; [ "$LANE" = quick ] && wake_pool; sleep "$every"; else sleep "$DOWN_SEC"; fi
     done ;;
   status)
     for l in quick heavy; do alive $l && echo "Lane $l: RUNNING" || echo "Lane $l: STOPPED"; done
