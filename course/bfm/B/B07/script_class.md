@@ -1,5 +1,6 @@
 # B07 · "The risk in the bank's own bonds: market-risk capital" · CLASS EDITION (script c1, with cue sheet)
 * Craft: 2026-12-18, live-lecture pass (Gemini, skill caiib-live-lecture-craft v2) checked by Claude; content review `course/bfm/_batches/craft_all/review_B1.md`, all fixes applied. **LOCKED (craft).**
+* Past-question lines: 2026-12-23, Gemini pqB8 (PR #222) rewritten into the class voice and checked by Claude (facts in RBI text or the fact sheet, sums worked twice). **LOCKED.**
 
 - **c1 (2026-12-14)**: first full script, written by Claude from the fact sheet, with the past-question pass built in
   (four past-exam mentions, a case just before the round, a past-exam round of eight). Module B batch 5.
@@ -142,6 +143,9 @@ N033 · A brief reminder from your JAIIB days: modified duration tells you rough
 
 N034 · RBI measures how much a bond would lose if yields rise by a prescribed shock. The bond's sensitivity charge is simply modified duration, times the assumed yield change, times the bond's market value.
 > 1 C: formula card "general market risk charge = modified duration × assumed yield change × market value" [F17] · 2 B: underline "assumed yield change"
+
+N034a · If the paper asks for the change in price as a percentage, put a minus sign in front of that same product. Yield up, price down.
+> 1 C: "% price change = − modified duration × change in yield" [F17]
 
 N035 · The assumed yield shock depends on how much life the bond has left. Up to one year, RBI assumes a full one percent yield move. From there it steps down gradually to zero point six percent for bonds with more than seven point three years left, because long-term yields swing less sharply than short-term rates and duration already magnifies length.
 > 1 S: the shelf gets labels: fifteen boxes, yield changes "1.00 × 4 · 0.90 · 0.80 · 0.75 · 0.75 · 0.70 · 0.65 · 0.60 × 5" [F18]
@@ -299,6 +303,27 @@ N082 · Twenty-one times twelve point five equals two hundred and sixty-two poin
 
 N083 · Spot the two traps you avoided: charging forex on the sixty-crore actual instead of the higher hundred-crore limit, and multiplying by twelve point five before scaling.
 > 1 C: trap card "forex on the actual when the limit is higher ✗ · skipping the scalars ✗"
+
+N083a · One more desk, and this time only the ladder, because the paper has set the zones as a case. Vertical matching is done and cost zero point two seven crore. Here is what is left, in crore. Zone one: three and a half long, one and a half short. Zone two: one long, two point two short. Zone three: half long, one short.
+> 1 C: three zone boxes "Z1 L 3.5 · S 1.5 | Z2 L 1.0 · S 2.2 | Z3 L 0.5 · S 1.0" · 2 S: tag "vertical done: 0.27" [F19, F20]
+
+N083b · Start inside each zone. What does the matching cost, and what is left in each?
+> 1 S: the three zone boxes, a pencil hovering · H: 25 s [F19]
+
+N083c · Zone one matches one and a half at forty percent: zero point six, and two long is left. Zone two matches one at thirty percent: zero point three, and one point two short is left. Zone three matches half at thirty percent: zero point one five, and half short is left. Together, one point zero five.
+> 1 C: keys "1.5 × 0.4 = 0.60 · 1 × 0.3 = 0.30 · 0.5 × 0.3 = 0.15 · total 1.05" · 2 S: left over "Z1 +2.0 · Z2 −1.2 · Z3 −0.5" [F19, F20]
+
+N083d · Now go across the zones, neighbours first and the far ends last. What does that cost, and what is left at the end?
+> 1 S: arrows Z1↔Z2, then Z1↔Z3 · H: 25 s [F19, F20]
+
+N083e · Zone one is two long and zone two is one point two short, so one point two matches at forty percent: zero point four eight. Zone two is now empty. Zone one still has zero point eight long, and zone three takes half of a crore from it at one hundred percent: zero point five. Zero point three long is left, and it is charged in full.
+> 1 C: keys "1.2 × 0.4 = 0.48 · 0.5 × 1 = 0.50 · left 0.8 − 0.5 = 0.30" [F19, F20]
+
+N083f · You have every piece now. Add them up for the general market risk charge, then scale it and turn it into RWA.
+> 1 S: the jar, empty; the pieces "0.27 · 1.05 · 0.48 · 0.50 · 0.30" · H: 20 s [F17]
+
+N083g · The five pieces add to two point six crore. Scaled by one point two, that is three point one two. Times twelve point five: thirty-nine crore of RWA.
+> 1 C: keys "0.27 + 1.05 + 0.48 + 0.50 + 0.30 = 2.60 · × 1.2 = 3.12 · × 12.5 = 39" · 2 B: box "₹39 cr RWA" [F19, F29, F28]
 
 ## Past-exam round
 
