@@ -1,0 +1,323 @@
+#!/data/data/com.termux/files/usr/bin/bash
+# Studio worker v3: the owner's phone runs jobs from Drive Studio-Queue/pending/ for every project (v2: 2026-12-04; v3: 2026-12-22, docs/PLAYBOOK.md §8).
+# Two lanes run side by side: "quick" (messages, workflow starts, ping) and "heavy" (one download at a time; caption lists give way to everything else).
+# A job is claimed by moving it pending/ -> running/, then done/ or failed/. Projects and their Drive places: ~/.studio_worker/routes.tsv (private, from Drive).
+# Install or update: tools/phone/install_worker.sh. Commands: studio start | status | retry | stop | restart
+set -uo pipefail
+
+GH_OWNER="mkmk749278"
+QUEUE="creator,root_folder_id=${STUDIO_QUEUE_ID:-1ZCYM-FJBtC7UBVg46yzmpuk6kK8EdLPt}:"
+WORK="$HOME/.studio_worker"
+DAEMON_LOG="$WORK/daemon.log"
+ROUTES="$WORK/routes.tsv"
+QUICK_SEC=${QUICK_SEC:-20}; HEAVY_SEC=${HEAVY_SEC:-60}; DOWN_SEC=${DOWN_SEC:-300}
+NOTIFY_COOLDOWN=${NOTIFY_COOLDOWN:-300}
+RETRY_STEP=${RETRY_STEP:-15}
+RCLONE_FLAGS=(--retries 10 --low-level-retries 20 --retries-sleep 10s --contimeout 30s)
+mkdir -p "$WORK/inbox" "$WORK/logs"
+LANE=main
+
+say() { echo "[$(date '+%Y-%m-%d %H:%M:%S')] [$LANE] $*"; }
+
+notify_phone() {
+  local title="$1"
+  local content="$2"
+  local nid="${3:-studio-worker}"
+  if command -v termux-notification >/dev/null 2>&1; then
+    timeout 5 termux-notification --id "$nid" --title "$title" --content "$content" --priority default >/dev/null 2>&1 || true
+  fi
+}
+
+wait_for_net() {
+  local down_since=0
+  while ! curl -sI --max-time 5 https://www.google.com/generate_204 >/dev/null 2>&1; do
+    if [ "$down_since" -eq 0 ]; then
+      down_since=$(date +%s)
+      echo "[$(date '+%Y-%m-%d %H:%M:%S')] [$LANE] [NET] Offline — waiting for Wi-Fi/5G..."
+    fi
+    sleep 15
+  done
+  if [ "$down_since" -gt 0 ]; then
+    local elapsed=$(( $(date +%s) - down_since ))
+    echo "[$(date '+%Y-%m-%d %H:%M:%S')] [$LANE] [NET] Back online after ${elapsed}s."
+  fi
+}
+
+run_with_retry() {
+  local max_attempts=5
+  local attempt=1
+  while [ "$attempt" -le "$max_attempts" ]; do
+    wait_for_net
+    echo "[$(date '+%H:%M:%S')] [RUN] Attempt $attempt/$max_attempts..."
+    if "$@"; then
+      return 0
+    fi
+    echo "[$(date '+%H:%M:%S')] [WARN] Attempt $attempt failed (network/upload hiccup)."
+    if [ "$attempt" -lt "$max_attempts" ]; then
+      local wait_s=$((attempt * RETRY_STEP))
+      echo "[$(date '+%H:%M:%S')] [WAIT] Retrying in ${wait_s}s..."
+      sleep "$wait_s"
+    fi
+    attempt=$((attempt + 1))
+  done
+  return 1
+}
+
+fetch_repo_script() {
+  local repo="$1"
+  local path="$2"
+  local out="$3"
+  if gh auth status >/dev/null 2>&1; then
+    gh api "repos/${GH_OWNER}/${repo}/contents/${path}" --jq '.content' | tr -d '\n' | base64 -d > "$out"
+  else
+    curl -fsSL "https://raw.githubusercontent.com/${GH_OWNER}/${repo}/main/${path}" -o "$out"
+  fi
+}
+
+# route <repo> <column>: 2 results folder, 3 fetch_media target prefix, 4 voice folder, 5 the project's fetch script. "-" = not offered. {} = the job's slug.
+route() { awk -F'\t' -v r="$1" -v c="$2" -v s="$SLUG" '$1==r {v=$c; gsub(/[{][}]/, s, v); if (v!="-") print v; exit}' "$ROUTES"; }
+known_repo() { awk -F'\t' -v r="$1" '$1==r {f=1} END {exit !f}' "$ROUTES"; }
+
+lane_of() { case "$1" in fetch_*|upload_vo) echo heavy;; *) echo quick;; esac; }
+
+# Each lane reads its own copy of the Drive settings, so two rclones never write one file at the same moment (a lost sign-in on 2026-12-22 stopped every project).
+use_conf() {
+  local main; main=$(unset RCLONE_CONFIG; rclone config file </dev/null | tail -1)
+  local mine="$WORK/rclone_$LANE.conf"
+  if [ ! -f "$mine" ] || [ "$main" -nt "$mine" ]; then (umask 077; cp "$main" "$mine"); fi
+  export RCLONE_CONFIG="$mine"
+}
+
+drive_ok() { rclone lsf "${QUEUE}pending" --max-depth 1 --retries 1 --contimeout 20s </dev/null >/dev/null 2>"$WORK/drive_err_$LANE"; }
+
+# Drive is tested before every round. When it refuses, the phone says so once and the lane waits; it never goes on as if the queue were empty.
+check_drive() {
+  use_conf; wait_for_net
+  if drive_ok; then
+    if [ -f "$WORK/drive_down" ] && [ "$LANE" = quick ]; then rm -f "$WORK/drive_down"; say "Drive is back."; notify_phone "Studio: Drive is back" "Jobs are running again." studio-drive; fi
+    return 0
+  fi
+  wait_for_net
+  if [ "$LANE" = quick ] && [ ! -f "$WORK/drive_down" ]; then
+    # one failure can be the network: test again before calling the owner
+    sleep "$RETRY_STEP"; drive_ok && return 0
+    touch "$WORK/drive_down"; say "Drive refuses: $(tail -c 200 "$WORK/drive_err_quick")"
+    notify_phone "Studio STOPPED: Google Drive sign-in" "Jobs of every project are waiting. Tell Claude: Drive sign-in lost." studio-drive
+  fi
+  return 1
+}
+
+
+reject() { echo "REJECTED: $*" | tee -a "$LOG_FILE"; STATUS=failed; }
+field() { jq -r "$1" "$LOCAL_JOB"; }
+logged() { "$@" 2>&1 | tee -a "$LOG_FILE"; return "${PIPESTATUS[0]}"; }
+safe_urls() {  # fills SAFE_URLS or rejects the job
+  local u; SAFE_URLS=()
+  while IFS= read -r u; do
+    if [[ "$u" =~ ^https://[^[:space:]\;|\&\$\`]+$ ]]; then SAFE_URLS+=("$u"); else reject "URL $u"; return 1; fi
+  done < <(field '.urls[]?')
+  [ "${#SAFE_URLS[@]}" -gt 0 ] || { reject "no URLs"; return 1; }
+}
+
+run_action() {  # the job itself; sets STATUS: done, failed, or again (goes back to pending/)
+  STATUS=done
+  if [[ "$ACTION" != ping ]]; then
+    known_repo "$REPO" || { reject "unknown repo '$REPO'"; return; }
+    [[ "$ACTION" == gh_workflow || "$SLUG" =~ ^[a-z0-9-]+$ ]] || { reject "invalid slug '$SLUG'"; return; }
+  fi
+  case "$ACTION" in
+    ping)
+      {
+        echo "STATUS=ONLINE"; echo "VERSION=v3"
+        echo "REMOTES=$(rclone listremotes </dev/null | tr '\n' ' ')"
+        echo "YT_DLP=$(yt-dlp --version 2>/dev/null || echo missing)"
+        echo "GH_AUTH=$(gh auth status >/dev/null 2>&1 && echo OK || echo NOT_LOGGED_IN)"
+        echo "TERMUX_API=$(command -v termux-notification >/dev/null 2>&1 && echo OK || echo MISSING)"
+        df -h "$HOME" | tail -n 1
+      } | tee -a "$LOG_FILE" ;;
+
+    fetch_media)
+      local script target tmp; script=$(route "$REPO" 5); target=$(route "$REPO" 3); tmp="$WORK/fetch_${REPO}.sh"
+      [ -n "$script" ] && [ -n "$target" ] || { reject "fetch_media not offered for $REPO"; return; }
+      safe_urls || return
+      do_fetch() { fetch_repo_script "$REPO" "$script" "$tmp" && logged bash "$tmp" "$target" "${SAFE_URLS[@]}"; }
+      run_with_retry do_fetch || STATUS=failed ;;
+
+    fetch_captions)  # a list file in the project's repo, a slice at a time: {"list": "research/x/videos.tsv", "dest": "<Drive folder>"}
+      local script list dest tmp rc; script=$(route "$REPO" 6); list=$(field '.list // ""'); dest=$(field '.dest // ""'); tmp="$WORK/caps_${REPO}.sh"
+      [ -n "$script" ] || { reject "fetch_captions not offered for $REPO"; return; }
+      [[ "$list" =~ ^[A-Za-z0-9._/-]+$ && "$dest" =~ ^[A-Za-z0-9._/-]+$ && "$list$dest" != *..* ]] || { reject "list or dest"; return; }
+      fetch_repo_script "$REPO" "$script" "$tmp" && logged env MAX="${CAPTIONS_SLICE:-10}" bash "$tmp" "$dest" "@$list"; rc=$?
+      case $rc in 0) ;; 75) STATUS=again;; *) STATUS=failed;; esac ;;
+
+    fetch_transcript)
+      local dir dest; dir=$(mktemp -d "$WORK/tmp_subs.XXXXXX") || { STATUS=failed; return; }; dest="$(route "$REPO" 2)/transcripts/"
+      safe_urls || return
+      do_subs() {
+        logged yt-dlp --skip-download --write-subs --write-auto-subs --sub-lang "en.*,en" --convert-subs srt --no-playlist --no-progress \
+          -o "$dir/%(id)s_%(title).60B.%(ext)s" "${SAFE_URLS[@]}" || return 1
+        logged rclone copy "$dir" "$dest" "${RCLONE_FLAGS[@]}" --include "*.srt" --include "*.vtt"
+      }
+      run_with_retry do_subs || STATUS=failed
+      rm -r "${dir:?}" ;;
+
+    fetch_clip)
+      local url name s dir dest secs=(); url=$(field '.url // ""'); name=$(field '.name // "clip"'); dest="$(route "$REPO" 2)/clips/"
+      [[ "$url" =~ ^https://[^[:space:]\;|\&\$\`]+$ ]] || { reject "URL $url"; return; }
+      [[ "$name" =~ ^[A-Za-z0-9._-]+$ ]] || { reject "name $name"; return; }
+      while IFS= read -r s; do
+        [[ "$s" =~ ^[0-9:]+-[0-9:]+$ ]] || { reject "section $s"; return; }
+        secs+=(--download-sections "*$s")
+      done < <(field '.sections[]?')
+      [ "${#secs[@]}" -gt 0 ] || { reject "sections array is empty"; return; }
+      dir=$(mktemp -d "$WORK/tmp_clips.XXXXXX") || { STATUS=failed; return; }
+      do_clip() {
+        logged yt-dlp --no-playlist --no-progress -f "bv*[height<=1080][ext=mp4]+ba[ext=m4a]/b[height<=1080][ext=mp4]/b" --merge-output-format mp4 --force-keyframes-at-cuts \
+          "${secs[@]}" -o "$dir/${name}_%(section_start)s-%(section_end)s.%(ext)s" "$url" || return 1
+        logged rclone copy "$dir" "$dest" "${RCLONE_FLAGS[@]}"
+      }
+      run_with_retry do_clip || STATUS=failed
+      rm -r "${dir:?}" ;;
+
+    upload_vo)
+      local dest; dest=$(route "$REPO" 4); [ -n "$dest" ] || { reject "upload_vo not offered for $REPO"; return; }
+      do_vo() { logged rclone copy "${DOWNLOADS:-/sdcard/Download}" "$dest" "${RCLONE_FLAGS[@]}" --include "${SLUG}*vo*.mp3" --include "${SLUG}*take*.mp3"; }
+      run_with_retry do_vo || STATUS=failed ;;
+
+    notify_claude)
+      local issue task verdict doc summary body title; issue=$(field '.issue // ""'); task=$(field '.task_type // "review"'); verdict=$(field '.verdict // "DONE"')
+      doc=$(field '.doc_url // ""'); summary=$(field '.summary // ""'); title="[STUDIO-BRIDGE] ${SLUG}"
+      body=$(printf "@claude [GEMINI-RESULT] %s %s %s\n\n- **Verdict:** %s\n- **Drive Reply:** %s\n- **Summary:** %s\n\nPull \`from_gemini\` from Drive and proceed to the next step (stop at Owner Gates as usual)." \
+        "$REPO" "$SLUG" "$task" "$verdict" "$doc" "$summary")
+      do_notify() {
+        [ -n "$issue" ] || issue=$(gh issue list -R "$GH_OWNER/$REPO" --search "in:title \"$title\"" --state open --json number --jq '.[0].number // ""')
+        if [ -z "$issue" ]; then
+          issue=$(gh issue create -R "$GH_OWNER/$REPO" --title "$title" --body "Automated studio handoff bridge for \`$SLUG\`.") || return 1
+          issue="${issue##*/}"
+        fi
+        logged gh issue comment "$issue" -R "$GH_OWNER/$REPO" --body "$body"
+      }
+      if run_with_retry do_notify; then date +%s > "$WORK/last_notify_$REPO"; else STATUS=failed; fi ;;
+
+    gh_workflow)  # started here, then watched beside the lane, so a long render never holds up a message
+      local wf ref watch k v args=() run; wf=$(field '.workflow // ""'); ref=$(field '.ref // "main"'); watch=$(field 'if has("watch") then (.watch|tostring) else "true" end')
+      [[ "$wf" =~ ^[A-Za-z0-9._-]+\.(yml|yaml)$ ]] || { reject "workflow '$wf'"; return; }
+      [[ "$ref" =~ ^[A-Za-z0-9._/-]+$ ]] || { reject "ref '$ref'"; return; }
+      while IFS='=' read -r k v; do [ -n "$k" ] && args+=(-f "$k=$v"); done < <(field '(.inputs // {}) | to_entries[] | "\(.key)=\(.value)"')
+      do_wf() { logged gh workflow run "$wf" -R "$GH_OWNER/$REPO" --ref "$ref" "${args[@]}"; }
+      run_with_retry do_wf || { STATUS=failed; return; }
+      [ "$watch" = true ] || return
+      sleep "${WF_WAIT:-8}"
+      run=$(gh run list -R "$GH_OWNER/$REPO" --workflow "$wf" --limit 1 --json databaseId --jq '.[0].databaseId // ""')
+      [ -n "$run" ] || return
+      echo "Watching GitHub Actions run #$run" | tee -a "$LOG_FILE"
+      if ! gh run watch "$run" -R "$GH_OWNER/$REPO" --exit-status >> "$LOG_FILE" 2>&1; then
+        { echo "--- Failed run, last lines ---"; gh run view "$run" -R "$GH_OWNER/$REPO" --log-failed 2>&1 | tail -n 80; } >> "$LOG_FILE"
+        STATUS=failed
+      fi ;;
+
+    *) reject "action '$ACTION' not in allowlist" ;;
+  esac
+}
+
+finish() {  # log up, job out of running/
+  wait_for_net
+  rclone copyto "$LOG_FILE" "${QUEUE}logs/${JOB%.json}.log" "${RCLONE_FLAGS[@]}" </dev/null 2>/dev/null
+  local to=$STATUS; [ "$STATUS" = again ] && to=pending
+  rclone moveto "${QUEUE}running/$JOB" "${QUEUE}$to/$JOB" "${RCLONE_FLAGS[@]}" </dev/null 2>/dev/null || say "could not move $JOB to $to/"
+  say "Finished $JOB -> $STATUS"
+  case $STATUS in
+    done) notify_phone "Studio OK: $ACTION" "${REPO:+$REPO }${SLUG:-$JOB} finished cleanly." "studio-$JOB" ;;
+    failed) notify_phone "Studio FAILED: $ACTION" "${REPO:+$REPO }${SLUG:-$JOB}: tap Termux or check Drive logs." "studio-$JOB" ;;
+  esac
+}
+
+one_job() { run_action; finish; }
+
+round() {  # one look at the queue: this lane's jobs, oldest first, caption lists last
+  local f last now in mine=() late=(); in=$(mktemp -d "$WORK/inbox/$LANE.XXXXXX") || return 1
+  rclone copy "${QUEUE}pending" "$in" --include "*.json" --max-depth 1 --retries 2 </dev/null 2>/dev/null
+  for f in "$in"/*.json; do
+    [ -f "$f" ] || continue
+    ACTION=$(jq -r '.action // ""' "$f" 2>/dev/null); [ "$(lane_of "$ACTION")" = "$LANE" ] || continue
+    if [ "$ACTION" = fetch_captions ]; then late+=("$f"); else mine+=("$f"); fi
+  done
+  for f in "${mine[@]}" "${late[@]}"; do
+    LOCAL_JOB="$f"; JOB=$(basename "$f"); LOG_FILE="$WORK/logs/${JOB%.json}.log"
+    ACTION=$(field '.action // ""'); REPO=$(field '.repo // ""'); SLUG=$(field '.slug // ""')
+    if [ "$ACTION" = notify_claude ] && [[ "$REPO" =~ ^[A-Za-z0-9._-]+$ ]]; then
+      # two wake-ups for one project stay NOTIFY_COOLDOWN apart; the second one waits its turn (v2 marked it done without sending it)
+      now=$(date +%s); last=$(cat "$WORK/last_notify_$REPO" 2>/dev/null || echo 0)
+      (( now - last < NOTIFY_COOLDOWN )) && continue
+    fi
+    rclone moveto "${QUEUE}pending/$JOB" "${QUEUE}running/$JOB" --retries 3 </dev/null 2>/dev/null || { say "could not claim $JOB"; continue; }
+    : > "$LOG_FILE"; say "Starting $JOB" | tee -a "$LOG_FILE"
+    if [ "$ACTION" = gh_workflow ]; then
+      # its own copy of the job file and shell: the lane goes on
+      cp "$LOCAL_JOB" "$WORK/inbox/$JOB"; ( LOCAL_JOB="$WORK/inbox/$JOB"; one_job ) &
+    else one_job; fi
+    # after a caption slice, look at the queue again: a film job may have arrived
+    [ "$ACTION" = fetch_captions ] && break
+  done
+  rm -r "${in:?}"
+}
+
+# Jobs left in running/ by a stop or a dead phone go back to the queue. A workflow start is never repeated: it may have run (a second render).
+recover() {
+  local d f j a to; d=$(mktemp -d "$WORK/inbox/recover.XXXXXX") || return 1
+  rclone copy "${QUEUE}running" "$d" --include "*.json" --retries 2 </dev/null 2>/dev/null
+  for f in "$d"/*.json; do
+    [ -f "$f" ] || continue
+    j=$(basename "$f"); a=$(jq -r '.action // ""' "$f"); [ "$(lane_of "$a")" = "$LANE" ] || continue
+    to=pending; [ "$a" = gh_workflow ] && to=failed
+    rclone moveto "${QUEUE}running/$j" "${QUEUE}$to/$j" --retries 3 </dev/null 2>/dev/null && say "Left over from the last run: $j -> $to/"
+  done
+  rm -r "${d:?}"
+}
+
+# running = its lock is held (a saved process number can belong to something else after the phone restarts)
+alive() { [ -e "$WORK/$1.lock" ] && ! flock -n "$WORK/$1.lock" true; }
+
+case "${1:-start}" in
+  start)
+    [ -s "$ROUTES" ] || { echo "routes.tsv is missing: run the installer line again."; exit 1; }
+    command -v termux-wake-lock >/dev/null && termux-wake-lock 2>/dev/null
+    for l in quick heavy; do
+      if alive $l; then echo "Lane $l is already running."; else setsid nohup bash "$0" _loop $l </dev/null >> "$DAEMON_LOG" 2>&1 & fi
+    done
+    sleep 2
+    for l in quick heavy; do alive $l && echo "Lane $l: RUNNING" || echo "Lane $l: NOT RUNNING"; done
+    gh auth status >/dev/null 2>&1 && echo "GitHub: CONNECTED" || echo "GitHub: NOT LOGGED IN (run: gh auth login)" ;;
+  _loop)
+    LANE="${2:?lane}"
+    exec 9>"$WORK/$LANE.lock"; flock -n 9 || { say "already running; this copy stops"; exit 0; }
+    echo "$$" > "$WORK/$LANE.pid"
+    if [ "$LANE" = quick ] && [ "$(stat -c %s "$DAEMON_LOG" 2>/dev/null || echo 0)" -gt 2000000 ]; then t=$(tail -n 2000 "$DAEMON_LOG"); echo "$t" > "$DAEMON_LOG"; fi
+    say "Worker v3 online (PID $$)"
+    until check_drive; do sleep "$DOWN_SEC"; done
+    recover
+    [ "$LANE" = quick ] && every=$QUICK_SEC || every=$HEAVY_SEC
+    while true; do
+      if check_drive; then round; sleep "$every"; else sleep "$DOWN_SEC"; fi
+    done ;;
+  status)
+    for l in quick heavy; do alive $l && echo "Lane $l: RUNNING" || echo "Lane $l: STOPPED"; done
+    [ -f "$WORK/drive_down" ] && echo "GOOGLE DRIVE SIGN-IN LOST: tell Claude" || echo "Google Drive: OK at the last check"
+    echo "Now: $(rclone lsf "${QUEUE}running" --files-only </dev/null 2>/dev/null | tr '\n' ' ')"
+    echo "Waiting: $(rclone lsf "${QUEUE}pending" --files-only </dev/null 2>/dev/null | wc -l)"
+    echo "--- Recent log ---"; tail -n 12 "$DAEMON_LOG" 2>/dev/null ;;
+  retry)
+    n=0
+    while IFS= read -r j; do rclone moveto "${QUEUE}failed/$j" "${QUEUE}pending/$j" "${RCLONE_FLAGS[@]}" </dev/null && { echo "Re-queued: $j"; n=$((n+1)); }; done \
+      < <(rclone lsf "${QUEUE}failed" --files-only --include "*.json" "${RCLONE_FLAGS[@]}" </dev/null 2>/dev/null)
+    [ "$n" -gt 0 ] && notify_phone "Studio Retry" "Re-queued $n failed job(s)." studio-retry || echo "No failed jobs to retry." ;;
+  stop)
+    for l in quick heavy; do
+      # each lane leads its own process group, so its downloads stop with it
+      if alive $l; then kill -TERM -- "-$(cat "$WORK/$l.pid")" 2>/dev/null; echo "Lane $l stopped."; else echo "Lane $l is not running."; fi
+      : > "$WORK/$l.pid"
+    done
+    command -v termux-wake-unlock >/dev/null && termux-wake-unlock 2>/dev/null; true ;;
+  restart) bash "$0" stop; sleep 2; bash "$0" start ;;
+  *) echo "Usage: studio [start|status|retry|stop|restart]" ;;
+esac

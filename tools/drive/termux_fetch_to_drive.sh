@@ -54,7 +54,7 @@ if [[ -z "$NODRIVE" ]] && compgen -G "./*.vtt" >/dev/null; then echo "Saving the
 urls=(); LIST=""
 for u in "$@"; do
   if [[ "$u" == @* ]]; then
-    LIST=1; inDrive=" $({ ls -1 2>/dev/null; [[ -n "$NODRIVE" ]] || rclone lsf "${REMOTE}$DEST" </dev/null 2>/dev/null; } | sed -n 's/^\(.\{11\}\)\..*vtt$/\1/p' | sort -u | tr '\n' ' ')"
+    LIST=1; inDrive=" $({ ls -1 2>/dev/null; [[ -n "$NODRIVE" ]] || rclone lsf "${REMOTE}$DEST" </dev/null 2>/dev/null; } | sed -n 's/^\(.\{11\}\)\..*vtt$/\1/p' | sort -u | tr '\n' ' ')$(cat nocap.txt 2>/dev/null | tr '\n' ' ')"
     mapfile -t ids < <(curl -fsSL "https://raw.githubusercontent.com/mkmk749278/CAIIB/main/${u#@}" | grep -v '^#' | cut -f1)
     for id in "${ids[@]}"; do [[ -z "$id" || "$inDrive" == *" $id "* ]] || urls+=("https://youtu.be/$id"); done
     echo "List: ${#ids[@]} videos, ${#urls[@]} still to fetch"
@@ -70,6 +70,8 @@ for u in "$@"; do
     for id in "${ids[@]}"; do urls+=("https://youtu.be/$id"); done
   else urls+=("$u"); fi
 done
+# MAX=10 (the studio worker's fetch_captions job): only that many this time; exit 75 = more left, the worker comes back for them.
+MORE=""; if [[ -n "$LIST" && -n "${MAX:-}" && ${#urls[@]} -gt $MAX ]]; then urls=("${urls[@]:0:MAX}"); MORE=1; fi
 set -- "${urls[@]}"
 [[ $# -ge 1 ]] || { echo "no videos found" >&2; exit 2; }
 
@@ -98,7 +100,7 @@ fetch() {
     rclone copy --include "$id*.vtt" . "${REMOTE}$DEST" </dev/null && return 0
     drive_ok || { echo "Google Drive stopped working. The captions so far are safe on this phone. Run the same line again." >&2; exit 3; }
     return 1
-  else nocap+=("$id"); echo "   no captions on this video"; fi
+  else nocap+=("$id"); [[ -z "${MAX:-}" ]] || echo "$id" >> nocap.txt; echo "   no captions on this video"; fi
 }
 bad=0
 ok=0; n=0; failed=()
@@ -127,4 +129,6 @@ echo "$ok of $n fetched. Uploading to Drive: CAIIB/$DEST/"
 rclone copy --include "*.vtt" --include "captions_index.csv" . "${REMOTE}$DEST" && {
   echo "Done. Tell Claude: captions are in Drive, CAIIB/$DEST ($ok videos)."
   rclone ls "${REMOTE}$DEST" | tail -5
+  # nothing at all arrived: stop as failed instead of coming back for ever
+  if [[ -n "$MORE" ]]; then [[ $ok -gt 0 ]] && exit 75; exit 1; fi
 }
