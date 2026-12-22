@@ -41,13 +41,20 @@ PY
 )
 export RCLONE_CONFIG=/dev/null RCLONE_CONFIG_GD_TYPE=drive RCLONE_CONFIG_GD_SCOPE=drive RCLONE_CONFIG_GD_TOKEN="$TOKEN"
 export RCLONE_CONFIG_GD_ROOT_FOLDER_ID=root
+# A token refreshes only with the Google key that made it. When the token carries its own key, that one wins (2026-12-22: the environment's
+# GDRIVE_CLIENT_* belonged to another token, so every pull came back empty without a word).
+IFS=$'\t' read -r TC TS < <(python3 -c 'import json,os
+try: j=json.loads(os.environ["GDRIVE_RCLONE_TOKEN"])
+except ValueError: j={}
+print(j.get("client_id",""),j.get("client_secret",""),sep="\t")') || true
+[[ -n ${TC:-} && -n ${TS:-} ]] && GDRIVE_CLIENT_ID=$TC GDRIVE_CLIENT_SECRET=$TS
 [[ -n ${GDRIVE_CLIENT_ID:-} ]] && export RCLONE_DRIVE_CLIENT_ID=$GDRIVE_CLIENT_ID RCLONE_DRIVE_CLIENT_SECRET=${GDRIVE_CLIENT_SECRET:-}
 section() {
   awk -v p="$PROJECT" '/^=== COMMON ===/{on=1; print; next} /^=== PROJECT: /{on=(index($0,p)>0); if(on) print; next} on' "$1"
 }
 case $cmd in
   pull)
-    T=$(mktemp -d); "$RC" copy --drive-export-formats txt gd:Radar "$T" 2>/dev/null || true
+    T=$(mktemp -d); "$RC" copy --drive-export-formats txt gd:Radar "$T" --retries 1 2>"$T/err" || { echo "RADAR DID NOT LOAD: Drive refused. Fix this first; do not work without it." >&2; grep -m1 -oiE "invalid_[a-z]+|unauthorized[a-z_]*|quota[^\"]*" "$T/err" >&2 || tail -c 200 "$T/err" >&2; exit 4; }
     f=$(ls "$T"/radar.md.txt "$T"/radar.txt 2>/dev/null | head -1) || true
     [[ -n ${f:-} ]] && sed 's/^\xEF\xBB\xBF//' "$f" > "$D/radar.md"
     for x in where_we_are.md scorecard.csv; do [[ -f $T/$x ]] && cp "$T/$x" "$D/$x"; done

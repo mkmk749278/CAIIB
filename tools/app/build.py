@@ -11,6 +11,7 @@ KEEP = {'.html', '.css', '.js', '.png', '.woff2', '.webmanifest', '.txt'}
 if subprocess.run(['node', R / 'tools/check/mock_questions.js']).returncode: sys.exit('questions have a fault: not built')
 shutil.rmtree(OUT, ignore_errors=True)
 files = sorted(p.relative_to(SRC).as_posix() for p in SRC.rglob('*') if p.is_file() and p.suffix in KEEP)
+shutil.copytree(SRC, OUT, ignore=lambda d, n: set(n) - {'_headers'})  # Cloudflare's header rules
 for f in files: (OUT / f).parent.mkdir(parents=True, exist_ok=True); shutil.copy(SRC / f, OUT / f)
 html = (OUT / 'index.html').read_text(encoding='utf-8')
 (OUT / 'index.html').write_text(re.sub(r'<meta name="claude:search"[^\n]+\n', '', html), encoding='utf-8')
