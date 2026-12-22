@@ -1,5 +1,8 @@
 # Write the ABM lesson script C15: term loans, deferred payment guarantees, and loan appraisal against project appraisal
 
+> **Sent again (23 Dec 2026):** only the `_part2` file (sources and self-checks) arrived. The script itself, `from_gemini_ABM_SCRIPT_C15_r1.md`, is not in the folder. If you still have it, save it now; otherwise write it again. Save both files.
+
+
 **Read `script_rules/ABM_SCRIPT_RULES.md` first, down to its last section (added on 23 December), and follow it to the letter**, then **`script_rules/model_script_B05.md`** for the style, `script_rules/model_script_A02.md` for the form and for how we teach a sum, and **`script_rules/story_C.md`** for the people and the file that run through this module (Drive `CAIIB/_gemini/abm_inputs/`, https://drive.google.com/drive/folders/1XcWO9O6hdGVwnU_MbPqqFd6xjFySqsoq).
 
 - **Before you write, read `script_rules/ABM_SCRIPT_RULES.md`, section "Pace" (its last section, 23 December, night), and the last sections of `story_C.md`. Before you save, run `script_rules/script_check.py` on your script: only a script for which it prints PASS is finished; paste its output at the top of part 2.**
