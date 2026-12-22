@@ -191,4 +191,12 @@ const CARDS = [
   ['A21', 'Who can appoint a Forex Correspondent?', 'Only AD Category I and II banks. A money changer cannot.'],
   ['A21', 'Month-end revaluation rate, and the daily reference rate: whose?', 'FEDAI month-end. FBIL every day.'],
   ['A21', 'Form A3 comes 9 days after the transfer, claimed in time. The bank pays?', '9 − 5 = 4 days × ₹1,000 = ₹4,000.'],
+
+  ['A22', 'The tracking code of a SWIFT gpi payment: how long, and in which field?', '36 characters, field 121. It is the UETR, and no bank on the way may change it.'],
+  ['A22', 'Does eUCP 2.1 replace UCP 600?', 'No. It only adds rules for electronic documents.'],
+  ['A22', 'SFMS: who built it, and who runs it today?', 'IDRBT built it. IFTAS, an RBI subsidiary, runs it.'],
+  ['A22', 'A buyer does not pay a bill discounted on TReDS. Can the financier go back to the small seller?', 'No. TReDS is without recourse to the seller.'],
+  ['A22', 'RBI’s Regulatory Sandbox: minimum net worth?', '₹10 lakh. It was ₹25 lakh before, and the sandbox waives no law.'],
+  ['A22', 'Can an RPA bot decide on a loan?', 'No. RPA follows fixed rules. AI learns from data.'],
+  ['A22', 'An LC runs on a blockchain. What moves the money?', 'Nostro accounts and RTGS. The ledger only sends the instruction.'],
 ];
