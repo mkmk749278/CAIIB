@@ -145,6 +145,23 @@ class Run:
         if 'waiting' in await p.text_content('.rows'): self.bad('usual', 'an unanswered test is shown as waiting')
         await p.evaluate("location.hash='tests'"); await p.click('[data-paper=ten]'); await p.wait_for_selector('[data-go=resume]'); self.facts['old data'] = f'opens; {w} questions link to a class moment'; await ctx.close()
 
+    async def modules(self, b, phone):
+        """One module tonight, the bar that resumes another open test, the misses as text, and the button to the weakest module."""
+        ctx, p = await self.page(b, phone); need = lambda ok, what, *m: ok or self.bad(phone, what, *m)
+        await p.click('[data-paper^=mod]'); await p.wait_for_selector('.modpick'); await self.look(p, f'{phone} module picker', f'{phone}_p_modules'); left = 0
+        for m, n in (('A', 28), ('B', 30), ('C', 27), ('D', 15)):
+            await p.click(f'[data-tmod={m}]'); t = await p.text_content('.modpick [aria-checked=true]'); left += n; need(f'{n} Qs' in t, 'module size', m, t)
+            need(await p.evaluate("m=>{const g=PAPERS.full.map((q,i)=>[q.group,q.src[0]]).filter(x=>x[0]);return g.every(x=>g.filter(y=>y[0]===x[0]).every(y=>y[1]===x[1]))}", m), 'a case study is split between modules')
+        await p.click('[data-mode=exam]'); await p.click('[data-go=start]'); await p.wait_for_selector('.where'); need('of 15' in await p.text_content('.where'), 'module D is not 15 questions')
+        await (p.click('[data-opt="0"]') if await p.locator('[data-opt="0"]').count() else p.fill('#typed', '5')); await p.click('[data-go=home]'); await p.click('[data-paper=full]'); await p.wait_for_selector('.resume-bar'); await self.look(p, f'{phone} resume bar', f'{phone}_q_resume')
+        await p.click('.resume-bar'); await p.wait_for_selector('.where'); need('of 15' in await p.text_content('.where'), 'the resume bar opened another test')
+        await p.click('[data-go=home]'); await p.click('[data-paper=full]'); await p.click('[data-go=start]'); await p.wait_for_selector('.where')
+        await p.evaluate("()=>{const s=JSON.parse(localStorage['officeros-mock-v1']);s.runs.full.a=PAPERS.full.map(q=>({v:q.type==='one'?(q.src[0]==='B'?(q.a+1)%4:q.a):String(q.src[0]==='B'?0.0001:q.ans),sure:1}));localStorage['officeros-mock-v1']=JSON.stringify(s);Storage.prototype.setItem=()=>{}}")
+        await p.reload(); await p.wait_for_selector('.where'); await p.click('[data-act=grid]'); await p.click('[data-act=finish]'); await p.wait_for_selector('.score'); need('Module B' in await p.text_content('.planbtn'), 'the weakest module is wrong')
+        await p.evaluate("navigator.clipboard.writeText=t=>{window.copied=t;return Promise.resolve()};0"); await p.click('[data-act=copy]'); await p.wait_for_timeout(100); c = (await p.evaluate('copied')).split('\n'); need(len(c) == 32, 'copied lines', len(c)); await self.look(p, f'{phone} copied', f'{phone}_r_copied')
+        await p.evaluate("navigator.clipboard.writeText=()=>Promise.reject();0"); await p.click('[data-act=copy]'); await p.wait_for_selector('.copybox'); await self.look(p, f'{phone} copy by hand', f'{phone}_s_copy_sheet'); await p.click('.top [data-shut]')
+        await p.click('.planbtn'); await p.wait_for_selector('.where'); need('of 30' in await p.text_content('.where'), 'the plan button opened another test'); self.facts[f'{phone} modules'] = 'four papers, resume bar, copy, weakest'; await ctx.close()
+
     async def offline(self, b):
         ctx, p = await self.page(b, 'usual'); await p.evaluate('navigator.serviceWorker.ready'); await p.wait_for_timeout(700); await ctx.set_offline(True); await p.reload()
         await p.click('[data-paper=ten]'); await p.click('[data-go=start]'); self.facts['no internet'] = await p.text_content('.where')
@@ -162,7 +179,7 @@ async def main():
     r = Run(f'http://localhost:{srv.server_port}/', out)
     async with async_playwright() as pw:
         b = await pw.chromium.launch(executable_path=os.environ.get('CHROMIUM') or None)
-        jobs = {f'exam {k}': r.exam(b, k) for k in PHONES} | {f'coach {i}': r.coach(b, i, i + 20) for i in range(0, 100, 20)} | {'offline': r.offline(b), 'misses': r.misses(b)} | {f'study {k}': r.study(b, k) for k in PHONES}
+        jobs = {f'exam {k}': r.exam(b, k) for k in PHONES} | {f'coach {i}': r.coach(b, i, i + 20) for i in range(0, 100, 20)} | {'offline': r.offline(b), 'misses': r.misses(b)} | {f'study {k}': r.study(b, k) for k in PHONES} | {f'modules {k}': r.modules(b, k) for k in PHONES}
         jobs = {k: v for k, v in jobs.items() if k.startswith(a.only) or v.close()}
         for name, res in zip(jobs, await asyncio.gather(*jobs.values(), return_exceptions=True)):
             if isinstance(res, Exception): r.bad(name, 'the walk stopped', str(res).split('\n')[0])
