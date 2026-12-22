@@ -1,5 +1,5 @@
 # B05 · "Career Path, Talent Management, and Succession Planning" · CLASS EDITION (r1, with cue sheet)
-- Status: **c1 (22 Dec 2026)** · Claude: job design left to B08 and job specification to B09; case and round rewritten; two unsupported claims dropped ("Mentor to Sponsor is the hardest jump", "Changing is the hardest stage"); book pairing of career stages and roles added; base: Gemini r1
+- Status: **c2.1 LOCKED (22 Dec 2026)** · Gemini blind listening r2 9 / 9 / 9 / 9; last open facts read in open papers: Schein's eight anchors (PMC5600941, PMC9821735), Hankin 1997 (PMC6372409), replacement against succession planning (PMC4825495, PMC13183841)
 - Plan: gemini_ABM_PLAN_B_r1.md §B05 + B_status.md + gemini_ABM_DEPTH_BD_r1.md Part 2 & Part 3. Course order: B04 → B05 → B06.
 - Syllabus: B2.4 (Career Path Planning — career planning vs management vs development, four career stages and book variations, Driver's four career concepts, Schein's career anchors, Rousseau's psychological contract, Dalton–Thompson–Price four career roles), B2.6 (Talent Management — McKinsey 'War for Talent', Kahn's employee engagement, Ulrich's multiplicative 3 Cs of Talent vs Attracting/Retaining 3 Cs), B2.7 (Succession Planning — succession vs career vs replacement planning, Kurt Lewin's 3-step change model, knowledge management link).
 - Facts & Proof: from_gemini_ABM_SCRIPT_B05_r1_part2.md, rows cited as [F1]–[F11]. Sums: one conceptual multiplicative illustration for Ulrich's 3 Cs (explicitly framed as a way to picture the idea, not a measured score; verified two ways with basic calculator key presses).
@@ -36,7 +36,7 @@ N005 · The sender is Raghavan, the Deputy General Manager in charge of the zone
 N006 · First, the head of the zonal treasury desk retires in two years, and nobody is being prepared for that chair. Second, a branch with forty staff needs a new head next month. For that one he has picked Karthik, thirty-six years old, twelve years in the bank.
 > 1 S: split screen · left: empty treasury head chair with 2-year clock · right: transfer order addressed to Karthik
 
-N007 · Karthik reads the order, closes his laptop, and sits still. He loves building a difficult credit proposal and watching treasury risk. Administration meetings, he dreads. By lunch he is quietly updating his resume.
+N007 · Karthik reads the order, closes his laptop, and sits still. He loves building a difficult credit proposal and watching treasury risk. He dreads administration meetings. By lunch he is quietly updating his resume.
 > 1 N: "Karthik (36, 12 yrs): deep credit specialist handed general admin transfer → considers quitting"
 
 N008 · Across the hall, Ananya reads the same circular of transfers and thinks the opposite. She wants to run a branch one day, then a region, and she wants to know which steps will take her there.
@@ -446,5 +446,5 @@ N147 · Something small to do before your next working day. Write down the one a
 N148 · And one question to carry until then. Karthik snaps and Ananya goes silent, in the same branch, on the same bad day. Why do two officers behave so differently? What shapes a personality, and what turns a group of officers into a real team?
 > 1 S: preview card "Next class: Personality, Erikson's stages, Holland's RIASEC & Team Development"
 
-N149 · Keep that career map open on your desk, and I will see you in the next class.
+N149 · Keep that note open on your desk, and I will see you in the next class.
 > 1 S: closing card with complete Two-Track Roadmap + Ulrich 3 Cs bar

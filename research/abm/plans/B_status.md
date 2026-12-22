@@ -19,3 +19,7 @@ How a script uses them: a row that past exams ask, or that two classes teach, is
 - **B01 grows most** (Owen, Babbage, Taylor, Weber, Hawthorne, HR planning): give the thinkers one timeline picture, not a list. If it gets heavy, HR planning moves to B02.
 - **B10 has six additions**: if feedback, pay rules, wage kinds, job evaluation and compa-ratio do not sit together in the script, split B10 by topic (never for length).
 - Named models (Katz, Driver, Schutz, Litwin and Stringer, …) come from the classes: open the author's work or an open textbook before the script. The compa-ratio bands need a source too.
+
+## Scripts
+- **Locked (listening 9 / 9 / 9 / 9, voice pages built)**: B01, B02, B03, B04, B05.
+- In listening: B06, B06b. With Gemini: B07 and B07b (told as a story, second version), B08 and B08b.
