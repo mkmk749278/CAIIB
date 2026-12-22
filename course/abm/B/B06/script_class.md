@@ -1,5 +1,5 @@
 # B06 · "Behaviour at Work and Personality" · CLASS EDITION (r2, with cue sheet)
-- Status: **c2 (22 Dec 2026)** · after blind listening c1 7 / 8 / 9 / 8 · Claude: Murray corrected to psychologist, faces added to the right side, case split into short lines, recap shortened; base: Gemini r2
+- Status: **c2.1 LOCKED (22 Dec 2026)** · Gemini blind listening r2 9 / 9 / 9 / 9, its three wording edits applied (`listener_c2.md`)
 - Plan: gemini_ABM_PLAN_B_r1.md §B06 + B_status.md + gemini_ABM_DEPTH_BD_r1.md. Course order: B05 → B06 → B06b → B07.
 - Syllabus: B3.1 (Individual Behaviour at Work — Lewin's B = f(P, E), Kluckhohn & Murray maxim, four factor categories, whole person, Davis & Newstrom four OB models; Left/Right brain hemispheres + modern caveat; Type A & Type B; Trait theories — Allport, Cattell 16PF, Eysenck PEN, Big Five OCEAN; MBTI; Freud's Id/Ego/Superego; Erikson's eight psychosocial stages; Rogers' Self-Concept; Holland's RIASEC personality-job fit).
 - Facts & Proof: from_gemini_ABM_SCRIPT_B06_r2_part2.md, rows cited as [F1]–[F19] (all academic/university pages opened in full).
@@ -294,13 +294,13 @@ N084 · Autocratic. It relies on power and authority and expects obedience. The 
 N085 · Question two. In the Big Five OCEAN model, which single trait stands out most clearly in Bhavna?
 > 1 N: "Q2: Bhavna early, thorough, never misses deadlines → which Big Five trait?" · H: 5 s
 
-N086 · Conscientiousness — organised, disciplined, and dependable. The near miss is Openness, which is about curiosity and trying new ideas rather than disciplined follow-through.
+N086 · Conscientiousness — organised, disciplined, and dependable. Do not confuse this with Openness, which is about curiosity and trying new ideas rather than disciplined follow-through.
 > 1 N: "Q2: Conscientiousness ✓ (near miss: Openness = curiosity/novelty)" [F8]
 
 N087 · Question three. In John Holland's RIASEC model, which personality type matches Chetan best?
 > 1 N: "Q3: Chetan pitches loans, negotiates, rallies sales → which RIASEC type?" · H: 5 s
 
-N088 · Enterprising — persuading, leading, and chasing business goals. The near miss is Social, which focuses on counselling and helping people rather than selling and leading deals.
+N088 · Enterprising — persuading, leading, and chasing business goals. It is not Social, because that focuses on counselling and helping people rather than selling and leading deals.
 > 1 N: "Q3: Enterprising ✓ (near miss: Social = helping/counselling)" [F13]
 
 N089 · Question four. Which of Erik Erikson's psychosocial stages is Divya living out through her Friday coaching?
@@ -312,7 +312,7 @@ N090 · Generativity versus Stagnation, in Middle Adulthood — giving back and 
 N091 · Question five. Whose theory directly explains Farhan's stress between the hesitant beginner he sees today and the confident banker he wishes to become, and what are those two pictures called?
 > 1 N: "Q5: Farhan's gap between today's self & desired self → whose theory + 2 terms?" · H: 8 s
 
-N092 · Carl Rogers's Self-Concept theory — the gap between his real self and his ideal self. The near miss is Freud's Id and Superego, which is a clash between impulse and moral rules, not two pictures of who you are.
+N092 · Carl Rogers's Self-Concept theory — the gap between his real self and his ideal self. That is different from Freud's Id and Superego, which is a clash between impulse and moral rules, not two pictures of who you are.
 > 1 N: "Q5: Carl Rogers — Real Self vs Ideal Self ✓ (near miss: Freud Id vs Superego)" [F12]
 
 ## Quick Round · Six Past-Exam Style Questions

@@ -1,5 +1,5 @@
 # B06b · "Learning, Power, and Teams" · CLASS EDITION (r2, with cue sheet)
-- Status: **c1 (22 Dec 2026)** · Claude: goals and recap lines shortened, case split into short lines, visual-only words removed; base: Gemini r2
+- Status: **c1.1 LOCKED (22 Dec 2026)** · Gemini blind listening r1 9 / 8 / 9 / 9, its four wording edits and one longer pause applied (`listener_c1.md`)
 - Plan: gemini_ABM_PLAN_B_r1.md §B06 + B_status.md + gemini_ABM_DEPTH_BD_r1.md. Course order: B05 → B06 → B06b → B07.
 - Syllabus: B3.1 & B3.2 (Locus of Control — Rotter vs Self-Efficacy — Bandura; Learning at Work — Thorndike's Law of Effect, Skinner's Operant Conditioning, Bandura's Social Learning Theory; Perception & Fundamental Attribution Error — Ross; Bases of Power — French & Raven's five bases + reflected power as exam-paper term; Group vs Team; Tuckman's five stages of group development).
 - Facts & Proof: from_gemini_ABM_SCRIPT_B06_r2_part2.md, rows cited as [F14]–[F20] (academic/university pages opened in full; reflected power taught in one line as an exam-paper term without an invented source).
@@ -98,7 +98,7 @@ N025 · Public praise that builds the habit is Positive Reinforcement. Withholdi
 
 ## Chapter 3 · Perception and Attribution
 
-N026 · The habits are better. Then, on Thursday, one small misunderstanding almost breaks the meeting. Revathi comes in ten minutes late, sits down, and says nothing.
+N026 · The habits are better. But before we come to power, blame sneaks back in once more, on Thursday, through one small misunderstanding. Revathi comes in ten minutes late, sits down, and says nothing.
 > 1 M: Node 3 appears: "Perception & Attribution" [F19]
 
 N027 · Prashant immediately thinks: Revathi is careless and does not respect the team's time. What he does not know is that a branch manager caught Revathi in the corridor with an urgent fraud alert right before the meeting.
@@ -218,13 +218,13 @@ N058 · External locus of control — attributing outcomes to outside forces bey
 N059 · Question two. In B. F. Skinner's operant conditioning, which lever is Hema using when she excuses clean desks from the dreaded Saturday-morning compliance call?
 > 1 N: "Q2: Hema removes dreaded Saturday call to increase clean KYC → which Skinner lever?" · H: 5 s
 
-N060 · Negative reinforcement — removing an unpleasant requirement to increase a desired behaviour. The near miss is Punishment, which adds something unpleasant to stop a bad habit rather than lifting a burden to grow a good one.
+N060 · Negative reinforcement — removing an unpleasant requirement to increase a desired behaviour. Do not confuse this with Punishment, which adds something unpleasant to stop a bad habit rather than lifting a burden to grow a good one.
 > 1 N: "Q2: Negative Reinforcement ✓ (near miss: Punishment stops a bad habit)" [F15]
 
 N061 · Question three. Which of French and Raven's five bases of power does Irfan hold across the Ballari branches?
 > 1 N: "Q3: Irfan has no formal title, called for rare hedging skill → which power base?" · H: 5 s
 
-N062 · Expert power — influence flowing from rare, specialised skill. The near miss is Legitimate power, which flows from a formal rank or chair, whereas Irfan holds no formal authority over those branch heads.
+N062 · Expert power — influence flowing from rare, specialised skill. It is not Legitimate power, because that flows from a formal rank or chair, whereas Irfan holds no formal authority over those branch heads.
 > 1 N: "Q3: Expert Power ✓ (near miss: Legitimate = formal title)" [F16]
 
 N063 · Question four. Whose learning theory best explains how Jyoti picked up the veteran's calm customer-handling steps simply by watching?
@@ -236,7 +236,7 @@ N064 · Albert Bandura's Social Learning Theory — observational learning and m
 N065 · Question five. Which of Bruce Tuckman's five stages has Ballari's credit-speed committee just entered?
 > 1 N: "Q5: Ballari committee past arguments, agrees on checklists & trust → which Tuckman stage?" · H: 5 s
 
-N066 · Norming — setting shared ground rules, clarifying roles, and building trust after conflict. The near miss is Storming, which was the earlier three weeks of heated arguments they have now moved past.
+N066 · Norming — setting shared ground rules, clarifying roles, and building trust after conflict. They have already moved past Storming, which was those three weeks of heated arguments.
 > 1 N: "Q5: Norming ✓ (near miss: Storming = active conflict)" [F17]
 
 ## Quick Round · Six Past-Exam Style Questions
@@ -266,7 +266,7 @@ N074 · Reflected power.
 > 1 N: "R4: Reflected Power ✓" [F20]
 
 N075 · Five. What separates a true team from a simple working group when it comes to accountability and results?
-> 1 N: "R5: Working group vs true team → key difference?" · H: 5 s
+> 1 N: "R5: Working group vs true team → key difference?" · H: 8 s
 
 N076 · A working group has individual accountability and adds up separate efforts; a true team shares mutual accountability and creates synergy through complementary skills.
 > 1 N: "R5: Shared accountability & synergy vs individual accountability ✓"
