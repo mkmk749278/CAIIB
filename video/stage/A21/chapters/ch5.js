@@ -48,7 +48,7 @@
         return {
           kicker: 'Jun 2023',
           kickerColor: 'amber',
-          html: UI.svgTwoPanel('both', 'Not FEDAI', 'Supervision', 'RBI Does It', 'Not FEDAI', 'Daily Rate', 'FBIL Does It', '#e67a68', '#e67a68'),
+          html: UI.svgTwoPanel('both', 'Not FEDAI', 'Supervision', 'RBI', 'Not FEDAI', 'Daily Rate', 'FBIL', '#e67a68', '#e67a68'),
           strip: ''
         };
       }
@@ -69,7 +69,7 @@
         html: UI.svgThreeParty([
           { top: 'Supervises', mid: 'RBI', bot: 'Statutory', color: '#78bce8', bg: '#183044' },
           { top: 'SRO', mid: 'FEDAI', bot: 'Rules', color: '#62c79b', bg: '#173a2c' },
-          { top: 'At ICC', mid: 'ICC India', bot: 'Represents', color: '#e8b05c', bg: '#2c2415' }
+          { top: 'ICC', mid: 'ICC India', bot: 'Represents', color: '#e8b05c', bg: '#2c2415' }
         ], 3),
         strip: ''
       };
@@ -88,7 +88,7 @@
         return {
           kicker: 'FEDAI 5',
           kickerColor: 'sky',
-          html: UI.svgFourDrawers(4, ['Rules', 'Rates', 'Brokers', 'Train'], ['Forex', 'Month-End', 'Accredits', '+ Advise RBI']),
+          html: UI.svgFourDrawers(4, ['Rules', 'Rates', 'Brokers', 'Train'], ['Forex', 'Month-End', 'Accredits', 'Advice']),
           strip: ''
         };
       }
@@ -108,8 +108,8 @@
           kicker: '10th Edition',
           kickerColor: 'amber',
           html: UI.svgThreeParty([
-            { top: 'Updated', mid: 'Aug 2026', bot: '10th Edition', color: '#78bce8', bg: '#183044' },
-            { top: 'Structure', mid: '8 Rules', bot: '5 Guidelines', color: '#e8b05c', bg: '#2c2415' },
+            { top: 'Updated', mid: 'Aug 2026', bot: 'Latest', color: '#78bce8', bg: '#183044' },
+            { top: 'Structure', mid: '8 Rules', bot: 'Guidelines', color: '#e8b05c', bg: '#2c2415' },
             { top: 'Charges', mid: 'Own', bot: 'Fees', color: '#62c79b', bg: '#173a2c' }
           ], 3),
           strip: ''
@@ -122,7 +122,7 @@
           html: UI.svgThreeParty([
             { top: 'Hours', mid: '9 to 5', bot: 'Market', color: '#78bce8', bg: '#183044' },
             { top: 'Overdue', mid: '3 Days', bot: 'Then Cancel', color: '#e8b05c', bg: '#2c2415' },
-            { top: 'Inward', mid: '2 Days', bot: 'To Credit', color: '#62c79b', bg: '#173a2c' }
+            { top: 'Inward', mid: '2 Days', bot: 'Credited', color: '#62c79b', bg: '#173a2c' }
           ], 3),
           strip: ''
         };
@@ -171,7 +171,7 @@
       return {
         kicker: 'Old Note',
         kickerColor: 'amber',
-        html: UI.svgTwoPanel('right', 'Old Notes', 'Up to $10,000', 'At Once', 'Today', 'Bank Policy', 'Sets Amount', '#e67a68', '#62c79b'),
+        html: UI.svgTwoPanel('right', 'Old Notes', 'Up to $10,000', 'At Once', 'Today', 'Bank Policy', 'Decides', '#e67a68', '#62c79b'),
         strip: ''
       };
     }

@@ -37,7 +37,7 @@
         return {
           kicker: 'Old Books',
           kickerColor: 'coral',
-          html: UI.svgTwoPanel('left', 'Old AD Two', 'No Trade', 'Short Licence', 'May 2026', 'New Rules', 'Old Gone', '#e67a68', '#62c79b'),
+          html: UI.svgTwoPanel('left', 'Old AD-II', 'No Trade', 'Short', 'May 2026', 'Replaced', 'Now', '#e67a68', '#62c79b'),
           strip: ''
         };
       }
@@ -55,7 +55,7 @@
       return {
         kicker: 'FFMCs',
         kickerColor: 'amber',
-        html: UI.svgTwoPanel('both', 'New FFMC', 'Stopped', 'No Fresh Licence', 'Existing', 'Category 4', 'Can Renew ✓', '#e67a68', '#e8b05c'),
+        html: UI.svgTwoPanel('both', 'New FFMC', 'Stopped', 'Closed', 'Existing', 'Category 4', 'Renews ✓', '#e67a68', '#e8b05c'),
         strip: ''
       };
     }
@@ -92,7 +92,7 @@
         return {
           kicker: '4 Criteria',
           kickerColor: 'sky',
-          html: UI.svgFourDrawers(1, ['₹500 cr', 'Capital', '3% or Less', 'Profit'], ['Net Worth', 'Prescribed Min', 'Net NPA', 'Last 3 Years']),
+          html: UI.svgFourDrawers(1, ['₹500cr', 'Capital', 'NPA', 'Profit'], ['Net Worth', 'Minimum', '3% Max', '3-Year']),
           strip: ''
         };
       }
@@ -100,7 +100,7 @@
         return {
           kicker: '4 Criteria',
           kickerColor: 'sage',
-          html: UI.svgFourDrawers(4, ['₹500 cr', 'Capital', '3% or Less', 'Profit'], ['Net Worth', 'With Buffer', 'Net NPA', 'Last 3 Years']),
+          html: UI.svgFourDrawers(4, ['₹500cr', 'Capital', 'NPA', 'Profit'], ['Net Worth', '+Buffer', '3% Max', '3-Year']),
           strip: ''
         };
       }

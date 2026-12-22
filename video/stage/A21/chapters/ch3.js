@@ -53,7 +53,7 @@
         return {
           kicker: 'RBI Slabs',
           kickerColor: 'sky',
-          html: UI.svgFourDrawers(1, ['AGM', 'DGM', 'GM', 'CGM'], ['Up to ₹60L', 'To ₹2.5 cr', 'To ₹5 cr', 'Above ₹5 cr']),
+          html: UI.svgFourDrawers(1, ['AGM', 'DGM', 'GM', 'CGM'], ['₹60L', '₹2.5cr', '₹5cr', 'Above']),
           strip: ''
         };
       }
@@ -61,7 +61,7 @@
         return {
           kicker: 'RBI Slabs',
           kickerColor: 'sage',
-          html: UI.svgFourDrawers(3, ['AGM', 'DGM', 'GM', 'CGM'], ['Up to ₹60L', 'To ₹2.5 cr', 'To ₹5 cr', 'Above ₹5 cr']),
+          html: UI.svgFourDrawers(3, ['AGM', 'DGM', 'GM', 'CGM'], ['₹60L', '₹2.5cr', '₹5cr', 'Above']),
           strip: ''
         };
       }
@@ -116,9 +116,9 @@
         };
       }
       return {
-        kicker: 'Not Compoundable',
+        kicker: 'Excluded',
         kickerColor: 'coral',
-        html: UI.svgFourDrawers(s === 3 ? 1 : 4, ['Repeat', 'No Amount', 's. 37A', 'Laundering'], ['In 3 Years', 'Can’t Count', 'Seized Assets', 'Suspected']),
+        html: UI.svgFourDrawers(s === 3 ? 1 : 4, ['Repeat', 'No Amount', 's. 37A', 'Laundering'], ['3 Years', 'Uncountable', 'Seized', 'Suspected']),
         strip: ''
       };
     }
@@ -159,7 +159,7 @@
       return {
         kicker: 'Core Rule',
         kickerColor: 'sage',
-        html: UI.svgTwoPanel(s === 5 ? 'left' : 'both', 'Timeline', '1939·73·99', 'War to Civil', 'Who Writes', 'Govt · RBI', 'Rules · Regulations', '#e8b05c', '#62c79b'),
+        html: UI.svgTwoPanel(s === 5 ? 'left' : 'both', 'Timeline', '1939–1999', 'War–Civil', 'Writers', 'Govt, RBI', 'Rules, Regulations', '#e8b05c', '#62c79b'),
         strip: ''
       };
     }

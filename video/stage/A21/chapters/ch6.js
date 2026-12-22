@@ -172,8 +172,8 @@
           kicker: inHold ? 'Q1 · Your Call' : 'Q1 · Currency Member',
           kickerColor: 'amber',
           html: UI.svgThreeParty([
-            { top: '1', mid: '₹500 cr', bot: 'Net Worth?' },
-            { top: '2', mid: 'Up to 5%', bot: 'Net NPA?' },
+            { top: '1', mid: '₹500 cr', bot: 'Worth?' },
+            { top: '2', mid: '5%', bot: 'Net NPA?' },
             { top: '3', mid: 'Profit', bot: '3 Years?' }
           ], s === 1 ? 0 : (s === 2 ? 1 : 2)),
           strip: ''
@@ -185,7 +185,7 @@
           kickerColor: 'sage',
           html: UI.svgThreeParty([
             { top: '1 ✓', mid: '₹500 cr', bot: 'True', color: '#62c79b', bg: '#173a2c' },
-            { top: '2 ✗', mid: 'Not 5%', bot: '3% or Less', color: '#e67a68', bg: '#3f201b' },
+            { top: '2 ✗', mid: 'Not 5%', bot: 'Max 3%', color: '#e67a68', bg: '#3f201b' },
             { top: '3 ✓', mid: 'Profit', bot: 'True', color: '#62c79b', bg: '#173a2c' }
           ], 3),
           strip: ''
@@ -196,7 +196,7 @@
         return {
           kicker: inHold ? 'Q2 · Your Call' : 'Q2 · NOT Valid',
           kickerColor: 'amber',
-          html: UI.svgFourDrawers(s === 5 ? 1 : -1, ['A', 'B', 'C', 'D'], ['Declaration', 'Refuse + Report', 'Outside Licence', 'File Returns']),
+          html: UI.svgFourDrawers(s === 5 ? 1 : -1, ['A', 'B', 'C', 'D'], ['Declaration', 'Refuse', 'Outside Licence', 'Returns']),
           strip: ''
         };
       }
@@ -224,7 +224,7 @@
         return {
           kicker: 'Q3',
           kickerColor: 'sage',
-          html: UI.svgTwoPanel('both', 'Import ✓', '₹22L', 'Under ₹25L', 'Agency ✓', 'Allowed', 'AD-II Can Appoint', '#62c79b', '#62c79b'),
+          html: UI.svgTwoPanel('both', 'Import ✓', '₹22L', 'Under ₹25L', 'Agency ✓', 'Allowed', 'OK', '#62c79b', '#62c79b'),
           strip: ''
         };
       }
@@ -235,8 +235,8 @@
           kickerColor: 'amber',
           html: UI.svgThreeParty([
             { top: '1', mid: 'Full Form', bot: 'Right?' },
-            { top: '2', mid: 'Supervises', bot: 'With RBI?' },
-            { top: '3', mid: 'Rates', bot: 'Split Right?' }
+            { top: '2', mid: 'Supervises', bot: '+RBI?' },
+            { top: '3', mid: 'Rates', bot: 'Split?' }
           ], s === 11 ? 0 : (s === 12 ? 1 : 2)),
           strip: ''
         };
@@ -246,7 +246,7 @@
         kickerColor: 'sage',
         html: UI.svgThreeParty([
           { top: '1 ✓', mid: 'Full Form', bot: 'True', color: '#62c79b', bg: '#173a2c' },
-          { top: '2 ✗', mid: 'RBI Alone', bot: 'Supervises', color: '#e67a68', bg: '#3f201b' },
+          { top: '2 ✗', mid: 'RBI', bot: 'Supervises', color: '#e67a68', bg: '#3f201b' },
           { top: '3 ✓', mid: 'Rates', bot: 'True', color: '#62c79b', bg: '#173a2c' }
         ], 3),
         strip: ''
@@ -274,7 +274,7 @@
         return {
           kicker: 'Full Map',
           kickerColor: 'sage',
-          html: UI.svgFourDrawers(4, ['RBI · FEMA', 'FEDAI', 'AD Ladder', 'Global'], ['The Law', 'Rules + Rates', 'Who May Deal', '4 Bodies']),
+          html: UI.svgFourDrawers(4, ['RBI, FEMA', 'FEDAI', 'AD', 'Global'], ['Law', 'Rules', 'Licences', '4 Bodies']),
           strip: ''
         };
       }
