@@ -1,6 +1,6 @@
 # A07 · "How Wide Is the Wobble: Standard Deviation, Variance, and Coefficient of Variation" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_A07_r1.md`), corrected by Claude; every sum checked · blind listening r1 asked
+- Status: **c1.1 (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_A07_r1.md`), corrected by Claude; every sum checked · blind listening r1 asked
 - Syllabus: A3.10. Facts with opened sources: `gemini_ABM_SCRIPT_A07_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module A · May / June 2027".
 - Story: Gomti Bank, Lucknow (illustrative), as in A01 and A02; case: Vedavati Bank, Kadapa: Prakash, Meenakshi, Arvind, Jyoti.
@@ -14,7 +14,7 @@ N001 · Back at Gomti Bank's Lucknow branch, Regional Credit Head Kalpana lays t
 
 > 0 C: edition card "CAIIB ABM · Standard Deviation, Variance & Coefficient of Variation · May / June 2027" · 1 S: Lucknow branch desk; Kalpana placing Lucknow and Kanpur collection sheets before Alka, Dheeraj and Farooq
 
-N002 · Before Alka answers, Dheeraj clears the quick conceptual question from our previous class on an open-ended loan turnaround table reading above sixty days at the top: Range breaks because there is no fixed maximum to subtract from, whereas Quartile Deviation still works smoothly because it depends only on the first and third quartiles inside the middle fifty per cent.
+N002 · Before Alka answers Kalpana, Dheeraj quickly closes last class's homework on an open-ended loan turnaround table reading above sixty days at the top: Range breaks because there is no fixed maximum, whereas Quartile Deviation still works smoothly because it uses only the first and third quartiles inside the middle fifty per cent.
 
 > 1 N: "Previous homework check: Open-ended top class breaks Range (no max), but QD = (Q₃ − Q₁) ÷ 2 still works ✓"
 
@@ -24,7 +24,7 @@ N003 · Good to be back at the Lucknow counter with you. Today you will learn ho
 
 ## Part 1: Why Standard Deviation Beats Range — Ungrouped Variance and SD
 
-N004 · Look closely at Kalpana's question first, because it explains why every banker cares about spread. Knowing a branch averages forty lakh tells you the centre, not the risk. One branch might collect thirty-eight to forty-two lakh like clockwork, while another swings wildly from ten lakh to seventy lakh and still averages forty lakh.
+N004 · Stay with Kalpana's question first, because it explains why every banker cares about spread. Knowing a branch averages forty lakh tells you the centre, not the risk. One branch might collect thirty-eight to forty-two lakh like clockwork, while another swings wildly from ten lakh to seventy lakh and still averages forty lakh.
 
 > 1 S: Two-Branch Target Boards — tight cluster around bullseye vs wide scatter around same bullseye
 
@@ -72,11 +72,11 @@ N015 · Now pause right at the division step, because this is where a classic ex
 
 > 1 C: fork card "Population (all N items) → divide by N (5) · Sample (subset of n items) → divide by n − 1 (4)"
 
-N016 · If those five days are the entire population we care about — say all five working days of that audit week — we divide by N, which is five. One hundred sixty divided by five equals thirty-two. That is the population variance, written sigma squared. Press the square-root key on thirty-two: your screen shows five point six six alerts — the population standard deviation, sigma.
+N016 · If those five days are the entire population we care about — say all five working days of that audit week — we divide by N, which is five. One hundred sixty divided by five equals thirty-two. That is the population variance, written sigma squared. Press the square-root key on thirty-two: your calculator display shows five point six six alerts — the population standard deviation, sigma.
 
 > 1 B: "Population: σ² = 160 ÷ 5 = 32 · σ = √32 = 5.66 alerts"
 
-N017 · If instead those five days are a sample taken to estimate a whole year's ATM behaviour, we divide by n minus one — five minus one equals four — known as Bessel's correction. One hundred sixty divided by four equals forty. That is the sample variance, written s squared. Press the square-root key on forty: your screen shows six point three two alerts — the sample standard deviation, s.
+N017 · If instead those five days are a sample taken to estimate a whole year's ATM behaviour, we divide by n minus one — five minus one equals four. One hundred sixty divided by four equals forty. That is the sample variance, written s squared. Press the square-root key on forty: your calculator shows six point three two alerts — the sample standard deviation, s.
 
 > 1 B: "Sample: s² = 160 ÷ (5 − 1) = 40 · s = √40 = 6.32 alerts"
 
@@ -88,7 +88,7 @@ N019 · Let us check our sum of squares of one hundred sixty by a second, indepe
 
 > 1 C: shortcut card "Shortcut: Σ(x − x̄)² = Σx² − n × x̄ × x̄"
 
-N020 · Square each raw number by pressing multiply and the number again. Fourteen times fourteen is one hundred ninety-six. Eighteen times eighteen is three hundred twenty-four. Twenty-two times twenty-two is four hundred eighty-four. Twenty-six times twenty-six is six hundred seventy-six. Thirty times thirty is nine hundred. Add all five squares: one hundred ninety-six plus three hundred twenty-four plus four hundred eighty-four plus six hundred seventy-six plus nine hundred equals two thousand five hundred eighty.
+N020 · Square each raw number by pressing multiply and the number again. The five squares go into the last column one by one, and we keep a running total beside them. You only need the last figure of that running total: two thousand five hundred eighty.
 
 > 1 B: "Σx² = 196 + 324 + 484 + 676 + 900 = 2,580"
 
@@ -108,11 +108,11 @@ N024 · Also watch a fast one-tap question that has appeared in a past exam: if 
 
 > 1 N: "Given Variance → press √ once to get SD · Given SD → multiply SD × SD to get Variance"
 
-N025 · Keep this pair of lines together: population divides by N; sample divides by n minus one.
+N025 · Keep that as our second memory line: population divides by N; sample divides by n minus one.
 
 > 1 C: hook card 2 "Population divides by N; sample divides by n minus one"
 
-N026 · Your turn at the basic calculator. Five days of cheque-clearing delays at a rural counter are six, eight, ten, twelve, and fourteen minutes. Compute the arithmetic mean, the population standard deviation, and the sample standard deviation — remember to square each gap by pressing multiply and the gap again.
+N026 · Your turn at the basic calculator. Five days of cheque-clearing delays at a rural counter are six, eight, ten, twelve, and fourteen minutes. Compute the arithmetic mean, the population standard deviation, and the sample standard deviation — remember to square each gap by pressing multiply and the gap again. Stop the video and take the time you need.
 
 > 1 C: Learner Sum L1 "5 days: 6, 8, 10, 12, 14 → Find Mean, Population SD (σ), and Sample SD (s)" · H: 15 s
 
@@ -134,7 +134,7 @@ N030 · Almost nothing changes at all. Each class midpoint m stands in for every
 
 > 1 C: formula card "Grouped Population SD: σ = √[ Σ f·(m − x̄)² ÷ N ], where N = Σf"
 
-N031 · Let us work a clean four-row grouped table on the board together, small enough to read on a phone screen. Lucknow groups ten branch loan turnaround times into four classes with midpoints ten, twenty, thirty, and forty hours, and frequencies two, three, three, and two. Find the population standard deviation.
+N031 · Let us work a clean four-row grouped table together. Lucknow groups ten branch loan turnaround times into four classes with midpoints ten, twenty, thirty, and forty hours, and frequencies two, three, three, and two. Find the population standard deviation.
 
 > 1 C: Teacher Sum T2 table "Midpoint m: 10, 20, 30, 40 | Frequency f: 2, 3, 3, 2 · Find Population SD"
 
@@ -150,11 +150,11 @@ N034 · Step three: square each gap by pressing multiply and the number again, t
 
 > 1 B: "f·(m−25)²: 2×225=450 · 3×25=75 · 3×25=75 · 2×225=450"
 
-N035 · Step four: add the four weighted squares: four hundred fifty plus seventy-five is five hundred twenty-five, plus seventy-five is six hundred, plus four hundred fifty equals one thousand fifty. Divide one thousand fifty by total frequency ten: population variance is one hundred five. Press square root once on one hundred five: your screen shows ten point two five hours.
+N035 · Step four: add the four weighted squares: four hundred fifty plus seventy-five is five hundred twenty-five, plus seventy-five is six hundred, plus four hundred fifty equals one thousand fifty. Divide one thousand fifty by total frequency ten: population variance is one hundred five. Press square root once on one hundred five: your calculator shows ten point two five hours.
 
 > 1 G: "Σf·(m−25)² = 1,050 · σ² = 1,050 ÷ 10 = 105 · σ = √105 = 10.25 hours ✓"
 
-N036 · Let us verify one thousand fifty using the grouped shortcut: sum of f times m squared, minus N times mean squared. Ten times ten is one hundred, times two is two hundred. Twenty times twenty is four hundred, times three is one thousand two hundred. Thirty times thirty is nine hundred, times three is two thousand seven hundred. Forty times forty is one thousand six hundred, times two is three thousand two hundred. Add them: two hundred plus one thousand two hundred plus two thousand seven hundred plus three thousand two hundred equals seven thousand three hundred.
+N036 · Let us verify one thousand fifty using the grouped shortcut: sum of f times m squared, minus N times mean squared. Take the first row: ten times ten is one hundred, times its frequency two is two hundred. The other three rows work the same way, and the column adds up to seven thousand three hundred.
 
 > 1 B: "Shortcut check: Σ(f·m²) = 200 + 1,200 + 2,700 + 3,200 = 7,300"
 
@@ -166,7 +166,7 @@ N038 · Watch out for one common slip on grouped tables: never forget to multipl
 
 > 1 C: trap box "Grouped SD traps: Always weight (m − x̄)² by f · Always divide by N = Σf, NOT by row count"
 
-N039 · Your turn on a clean three-row grouped table on the board. Value ten has frequency two, value twenty has frequency six, and value thirty has frequency two. Compute the population standard deviation on your basic calculator.
+N039 · Your turn on a clean three-row grouped table on the board. Value ten has frequency two, value twenty has frequency six, and value thirty has frequency two. Compute the population standard deviation on your basic calculator. Stop the video and take the time you need.
 
 > 1 C: Learner Sum L2 table "x: 10, 20, 30 | f: 2, 6, 2 → Find Population SD (σ)" · H: 15 s
 
@@ -176,7 +176,7 @@ N040 · Let us check row by row. Total frequency N is two plus six plus two equa
 
 ## Part 3: Zero Spread, Shifting Every Number, and Scaling Every Number
 
-N041 · Before we return to Kalpana's Lucknow-versus-Kanpur puzzle, three fast algebraic properties of standard deviation and variance earn easy marks in multiple-choice and no-option questions alike.
+N041 · Before Alka settles Kalpana's Lucknow-versus-Kanpur puzzle, let us see how spread reacts when a bank gives a flat bonus or scales up every branch target — three fast rules that earn easy exam marks.
 
 > 1 S: Origin-Shift & Scale-Stretch Bar diagram
 
@@ -230,7 +230,7 @@ N053 · Not so fast! A six lakh swing on a forty lakh branch is a much bigger pr
 
 > 1 N: "Raw SD is an absolute measure — fails when units differ OR means sit far apart"
 
-N054 · To compare relative spread fairly, Karl Pearson gave us the Coefficient of Variation, or CV: divide standard deviation by arithmetic mean, and multiply by one hundred to express spread as a pure percentage of the mean.
+N054 · To compare relative spread fairly, we use the Coefficient of Variation, or CV: divide standard deviation by arithmetic mean, and multiply by one hundred to express spread as a pure percentage of the mean.
 
 > 1 C: formula card "Coefficient of Variation (CV) = (SD ÷ Mean) × 100 [%]"
 
@@ -292,11 +292,11 @@ N068 · Question two moves to Jyoti's treasury audit. A full census of Kadapa's 
 
 > 1 C: Case Q2 "Census population variance = 54.76 → Find Population SD (σ)" · H: 10 s
 
-N069 · Variance is already the square of standard deviation, so press fifty-four point seven six and tap the square-root key once: your screen displays an exact seven point four zero. Check it by multiplying seven point four times seven point four: fifty-four point seven six.
+N069 · Variance is already the square of standard deviation, so press fifty-four point seven six and tap the square-root key once: your calculator displays an exact seven point four zero. Check it by multiplying seven point four times seven point four: fifty-four point seven six.
 
 > 1 G: "σ = √54.76 = 7.40 · Check: 7.4 × 7.4 = 54.76 ✓"
 
-N070 · Question three comes from Arvind's teller desk. Over four days, the teller queue counts were ten, fourteen, eighteen, and twenty-two customers. Compute both the population standard deviation and the sample standard deviation — pressing multiply and the gap again for every square.
+N070 · Question three comes from Arvind's teller desk. Over four days, the teller queue counts were ten, fourteen, eighteen, and twenty-two customers. Compute both the population standard deviation and the sample standard deviation. Stop the video and take the time you need.
 
 > 1 C: Case Q3 "4 days: 10, 14, 18, 22 → Find Population SD (σ) and Sample SD (s)" · H: 15 s
 
