@@ -58,13 +58,13 @@ N015 · Card one is Performance Appraisal — reviewing how Imran handled his co
 N016 · Card three is Feedback and Counselling — sitting down with Imran calmly so his mistakes turn into coaching rather than fear. Card four is Training and Learning — the structured workshops and practice sessions right here in Chennai.
 > 1 C: cards 3–4 "Feedback & Counselling" & "Training & Learning"
 
-N017 · Card five is Career Planning — charting Imran's path across scales over the next decade. Card six is Job Rotation — moving him from cash and Know Your Customer counters to deposits and advances so he sees the whole branch.
+N017 · Two cards about where he goes next. Card five is Career Planning, his path over the coming years. Card six is Job Rotation: from the cash counter to deposits, and then to advances, so that he sees the whole branch.
 > 1 C: cards 5–6 "Career Planning" & "Job Rotation"
 
-N018 · Card seven is Organisational Development, or OD — planned, bank-wide change to make teams work better together. Card eight is Rewards — recognising growth and good work fairly, not just seniority.
+N018 · The last four are about the bank around him. Card seven is Organisational Development, or OD, a planned change across the bank so that teams work better together. Card eight is Rewards, fair recognition for good work, and not only for years of service.
 > 1 C: cards 7–8 "Organisational Development (OD)" & "Rewards"
 
-N019 · Card nine is Quality of Work Life, or QWL — safe, respectful, manageable working conditions that keep burnout away. And card ten is the Human Resource Information System, or HRIS — the digital backbone tracking skills, postings, appraisals, and training history across every branch.
+N019 · Card nine is Quality of Work Life, or QWL, work that is safe, respectful, and leaves him some energy for home. And card ten is the Human Resource Information System, or HRIS, the record of everybody's skills, postings, appraisals and training.
 > 1 C: cards 9–10 "Quality of Work Life (QWL)" & "HRIS"
 
 N020 · Now see these cards at work in Imran's own career. He was recruited last year. This year he is being developed, here in Chennai. In March his work will be appraised. And one day, a promotion.
@@ -141,10 +141,10 @@ N047 · One check on each framework before we move on. In OCTAPACE, what do the 
 N048 · Authenticity and Autonomy. If Authority came to your mind even for a second, cross it out now.
 > 1 G: "Authenticity" and "Autonomy" lighting up green
 
-N049 · Second check: recall the Three Fuels of the People from Litwin and Stringer's nine climate dimensions. Which three words sit in that middle row?
-> 1 M: 3x3 grid with row 2 blank · H: 5 s
+N049 · Second check. In Litwin and Stringer's nine, one group of three keeps people going: the Fuels of the People. Which three are they?
+> 1 M: 3x3 grid with row 2 blank · H: 8 s
 
-N050 · Reward, Risk, and Conflict. Keep Risk firmly anchored right between Reward and Conflict.
+N050 · Reward, Risk, and Conflict. And Conflict here is the healthy kind: people may disagree openly, and nobody is punished for it. Without that, the engine goes cold.
 > 1 G: row 2 "Reward · Risk · Conflict" illuminating
 
 ## Chapter 3 · Training, Learning, Education, and Development
@@ -160,6 +160,12 @@ N053 · Giving information or knowledge through speech, written manuals, or live
 
 N054 · That explains why a trainer can deliver ten hours of crisp Training and still leave zero Learning behind if the listener never absorbs it. Keep that exact pair sharp — giving is Training, absorbing is Learning.
 > 1 G: arrows showing Training flowing out of trainer, Learning sticking inside officer
+
+N067 · Tell me which is which. The trainer explains for an hour. And a week later, the officer does it alone at the counter, without help. Which of the two shows Training, and which shows Learning?
+> 1 N: "The trainer explains for an hour · the officer does it alone a week later → which is which?" · H: 5 s
+
+N068 · The hour of explaining is Training; it was given. Doing it alone is Learning; it was absorbed.
+> 1 G: "Training" and "Learning" snapping into the blanks
 
 N055 · Next, Lakshmi draws three time horizons on the board. This is Leonard Nadler's distinction from nineteen seventy, and it has come up in past exams many times, often as a match-the-following.
 > 1 M: Nadler (1970) three-horizon timeline "Present → Future Named Job → Broad Long-Term Growth"
@@ -179,6 +185,12 @@ N059 · Lock all three in with our second memory hook: Training fixes today's de
 N060 · And if a match-the-following question includes Learning as a fourth item alongside those three, remember Learning is the overarching umbrella — the relatively permanent change in knowledge, skill, or behaviour that powers all three.
 > 1 M: overarching umbrella "Learning" spanning Training, Education, and Development
 
+N065 · Try one. The bank picks a cashier to take over as forex dealer next quarter, and sends her for a six-week diploma. Training, Education, or Development?
+> 1 C: scenario prompt "Cashier → shortlisted forex dealer next quarter → 6-week diploma" · H: 5 s
+
+N066 · Education. The next job already has a name, forex dealer. It is not for her cash counter, and it is not general growth.
+> 1 G: Horizon 2 "Education" glowing bright
+
 N061 · Imran does a small sum in his head: his weeks in Chennai, his salary, the trainers. Ma'am, why does the top management pay for all this? Because growth needs skills that the bank does not have yet. Learning and Development supports the business when each programme is tied to a skill the bank will need, and not run just to fill a calendar.
 > 1 C: business link card "L&D → Future Skill Requirements → Business Growth"
 
@@ -190,18 +202,6 @@ N063 · The second letter is from a consulting agency, called in because too man
 
 N064 · So is this money a cost? Lakshmi answers with a little history. In the agrarian era, when people lived by farming, land was the main source of wealth. In today's knowledge era it is human capital, what people know, can do and can imagine. A bank that trains its people is buying its land.
 > 1 M: comparison "Agrarian Era: Land → Knowledge Era: Human Capital"
-
-N065 · Time for a quick check on Nadler's three horizons. Suppose Narmada Bank sends a branch cashier to a six-week formal diploma specifically because she has been shortlisted to take over as forex dealer next quarter. Is that Training, Education, or Development?
-> 1 C: scenario prompt "Cashier → shortlisted forex dealer next quarter → 6-week diploma" · H: 5 s
-
-N066 · Education. Why? Because it prepares her for an identified future job — forex dealer — not her current cashier counter and not untargeted general growth.
-> 1 G: Horizon 2 "Education" glowing bright
-
-N067 · Second quick check: fill in the two blanks cleanly. Giving knowledge through speech, writing, or demonstration is blank, while absorbing it to increase skill or ability is blank.
-> 1 C: two-blank card "Giving = ___ · Absorbing = ___" · H: 4 s
-
-N068 · Training first, then Learning. Giving is Training; absorbing is Learning.
-> 1 G: "Training" and "Learning" snapping into the blanks
 
 ## Chapter 4 · How Adults Learn, Learning Theories, SAT, and Delivery
 
@@ -235,22 +235,22 @@ N076a · A quick one before we go on. Imran says: teach me the difficult-custome
 N076b · Andragogy. He is not asking for the next page of a syllabus. He starts from a problem on his own desk.
 > 1 G: "Andragogy: starts from his own problem"
 
-N077 · Imran did not come here with a problem alone. He came with a belief: a good officer never asks a question in front of a customer. After a week with a veteran manager, he sees that a good officer asks, and asks early. When an adult looks hard at an old belief and changes it, that is Transformational Learning. And the veteran who guides him through real situations, sharing judgement and not just rules, is giving Mentorship.
+N077 · But adults also carry beliefs, and some of them are wrong. Imran came with one: a good officer never asks a question in front of a customer. Then he sits for some days beside a veteran manager, and he sees that a good officer asks, and asks early. When an adult looks hard at an old belief and changes it, that is Transformational Learning. And the veteran who guides him, sharing judgement and not just rules, is giving Mentorship.
 > 1 C: twin cards "Transformational Learning: an old belief changes" & "Mentorship: a veteran shares judgement"
 
-N078 · Three trainers at the centre now teach Imran the same Know Your Customer circular, each in his own way. The first makes him repeat the steps, praises every right answer and marks every wrong one. This is the Behaviouristic theory, also called Mechanistic: the learner is passive and responds to what comes from outside.
-> 1 M: three-column strip — col 1 "Behaviouristic / Mechanistic: Passive, Stimulus–Response"
+N078 · So far we asked how adults learn. The older question is how anybody learns, and there are three classic answers. Watch three trainers teach one topic, spotting a doubtful document, and you will see all three. The first makes the class repeat the steps, praises every right answer and marks every wrong one. That is the Behaviouristic theory, also called Mechanistic, because it treats the learner almost like a machine: something goes in from outside, and a response comes out. The learner is passive.
+> 1 S: three trainers, one document; first: repeat, praise, mark · N: "Behaviouristic = Mechanistic: passive learner, outside control"
 
-N079 · The second gives him a doubtful document and says, you tell me what is wrong here. This is the Cognitive theory: the learner is active, and uses memory, reasoning and critical thinking to solve the problem.
+N079 · The second puts the document on the table and says, you tell me what is wrong here. That is the Cognitive theory: the learner is active, and works it out with memory, reasoning and critical thinking.
 > 1 M: col 2 "Cognitive: Active Mind, Reasoning & Problem-Solving"
 
-N079a · And the third trainer closes the circular and asks Imran, what kind of officer do you want to become?
+N079a · And the third puts the document aside and asks, what kind of officer do you want to become?
 > 1 S: third trainer closing the circular, facing Imran
 
-N080 · That is the Humanistic theory, also called Organismic: learning is the growth of the whole person, self-directed, and driven from within.
+N080 · That is the Humanistic theory, also called Organismic, from organism, a living thing. A plant grows from inside; you cannot pull it up by the leaves. Learning here is the growth of the whole person, self-directed, and driven from within.
 > 1 M: col 3 "Humanistic / Organismic: whole person, self-directed, from within"
 
-N081 · Good trainers, yet Lakshmi's old workshop had good trainers too. What was missing was a plan. This time she uses the Systematic Approach to Training, or SAT, a loop of four steps.
+N081 · So good trainers and good theories are there. But Lakshmi's old workshop had good trainers too. What it did not have was a plan. This time she uses the Systematic Approach to Training, or SAT, a loop of four steps.
 > 1 M: four-step circular loop "1 TNA → 2 Design → 3 Delivery → 4 Evaluation"
 
 N082 · Step one, Training Needs Analysis. She does not ask what Imran would like to attend. She compares what his counter needs with what he can do today, and finds the gap: he knows the rules, but he freezes in front of a person. Step two, Design. She writes down what he must be able to do at the end, and chooses the content and the trainer for that.
@@ -259,13 +259,13 @@ N082 · Step one, Training Needs Analysis. She does not ask what Imran would lik
 N083 · Step three, Delivery, the training itself. Step four, Evaluation: did the gap close? And that answer goes back into the next needs analysis, so the loop never really ends.
 > 1 G: steps 3–4 "Delivery" & "Evaluation" closing the loop
 
-N084 · For the delivery, she has two families to choose from. On-the-job training happens at the real desk, with real customers: coaching, mentorship, apprenticeship, job rotation.
+N084 · Delivery can happen in three places. The first is the real desk, with real customers. That is on-the-job training: coaching, mentorship, apprenticeship, job rotation.
 > 1 M: delivery split left "On-the-Job: Mentorship · Coaching · Apprenticeship · Job Rotation"
 
-N085 · Off-the-job training takes the officer away from the counter into a safe place: lectures, case studies, role plays, simulations. Imran practises an angry customer in Chennai before he meets one in the queue.
+N085 · The second is away from the counter, somewhere safe. That is off-the-job training: lectures, case studies, role plays, simulations. Imran practises an angry customer in Chennai before he meets one in the queue.
 > 1 M: delivery split right "Off-the-Job: Lectures · Case Studies · Role Plays · Simulations"
 
-N086 · And there is E-learning: lessons on a screen, at your own pace. A bank can reach thousands of officers at low cost, all with the same content, and see who has finished. So Imran learns the rules on the screen first, and the days in Chennai are kept for practice with people.
+N086 · And the third is a screen, at your own pace: E-learning. A bank can reach thousands of officers at a low cost, all with the same content, and see who has finished. So Imran learns the rules on the screen first, and the days in Chennai are kept for practice with people.
 > 1 C: card "E-Learning: Self-Paced · Scalable · Consistent · Cost-Effective"
 
 N087 · Two checks on this part. First: a senior officer joins a leadership programme. He sets his own pace, works on a real problem of his branch, and a veteran banker guides him. Is this pedagogy or andragogy, and what is the veteran's guidance called?
@@ -303,7 +303,7 @@ N096 · Now climb outside the classroom to Rung three: Behaviour. Behaviour meas
 N097 · And at the top sits Rung four: Results. Results measure hard organisational impact — did branch Know Your Customer audit exceptions drop, did turnaround times shrink, did customer complaints fall, or did business productivity rise?
 > 1 G: Rung 4 "Results (Branch KPIs & Audit Errors)" · audit report pinned to Rung 4
 
-N098 · Rungs three and four — Behaviour and Results — are external criteria, measured back in the real workplace. That is why Lakshmi's mystery happened: the bank celebrated Rung one Reaction, checked Rung two Learning, and forgot to support Rung three Behaviour back at the branch — so Rung four Results never moved.
+N098 · Rungs three and four — Behaviour and Results — are external criteria, measured back in the real workplace. That is why Lakshmi's mystery happened: the bank celebrated Rung one Reaction, never tested Rung two Learning, and forgot to support Rung three Behaviour back at the branch — so Rung four Results never moved.
 > 1 B: bracket around Rungs 3 & 4 labelled "External (Back at Branch)" · glowing gap between Rung 2 and Rung 3
 
 N099 · Lock all four rungs in exact order with our fourth and final memory hook: Smile in the room, Score on the test, Shift at the desk, Show in the branch numbers. Smile is Reaction, Score is Learning, Shift is Behaviour, Show is Results.
@@ -357,12 +357,12 @@ N114 · Support. The near miss is Warmth, but Warmth is only friendliness. A fri
 > 1 G: "Support (Warmth = friendliness only)"
 
 N115 · Question five: the ninety per cent in the quiz sits on which rung of Kirkpatrick's ladder? And the audit errors have not moved, so which rung should Meenakshi look at next to find out why?
-> 1 C: Case Q5 "Quiz 90% = which rung? · Errors same: which rung to check next?" · H: 7 s
+> 1 C: Case Q5 "Quiz 90% = which rung? · Errors same: which rung to check next?" · H: 9 s
 
 N116 · The quiz is rung two, Learning. She should look at rung three, Behaviour: are the clerks using the new steps at the counter at all? If the desk has not changed, the numbers cannot.
 > 1 G: "Quiz = 2 Learning · Check next: 3 Behaviour"
 
-N117 · Five short ones now, on points we have not tested yet. One: in the Systematic Approach to Training, which step comes first?
+N117 · Four short ones, on points we have not tested yet. One: in the Systematic Approach to Training, which step comes first?
 > 1 C: Practice 1 "First step of SAT?" · H: 5 s
 
 N118 · Training Needs Analysis. Find the gap first; design comes after.
@@ -374,19 +374,13 @@ N119 · Two: put these four in the right order: appraisal, promotion, recruitmen
 N120 · Recruitment, Development, Appraisal, Promotion. Think of Imran: hired, trained in Chennai, appraised in March, and then a promotion.
 > 1 G: Practice 2 answer "Recruitment → Development → Appraisal → Promotion"
 
-N121 · Three: two statements. Behaviouristic theory sees the learner as passive, responding to things outside. Cognitive theory sees the learner as active, reasoning and solving problems. Are both true, or only one?
-> 1 C: Practice 3 "Behaviouristic = passive stimulus; Cognitive = active reasoning — True?" · H: 6 s
-
-N122 · Both are true.
-> 1 G: Practice 3 answer "Both True"
-
-N123 · Four: in the agrarian era, land was the main source of wealth. What is it in the knowledge era?
+N123 · Three: in the agrarian era, land was the main source of wealth. What is it in the knowledge era?
 > 1 C: Practice 4 "Agrarian era: land · Knowledge era: ?" · H: 4 s
 
 N124 · Human capital: the knowledge, skill and imagination of people.
 > 1 G: Practice 4 answer "Human capital"
 
-N125 · Five: before she puts in any effort, an officer asks the trainer, why should I learn this at all? Which of Knowles's six principles is she showing?
+N125 · Four: before she puts in any effort, an officer asks the trainer, why should I learn this at all? Which of Knowles's six principles is she showing?
 > 1 C: Practice 5 "Why should I learn this? = which Knowles principle?" · H: 5 s
 
 N126 · Need to Know. Give an adult the reason first, and the effort follows.

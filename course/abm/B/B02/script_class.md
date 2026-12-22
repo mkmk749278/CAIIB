@@ -171,7 +171,7 @@ N053 · Quick check with two pieces of work. Joseph corrects a mistake in the ov
 N054 · Correcting the payment is Technical HRM: a basic, delivered well. Redesigning everything together is Strategic HRM, and what she is building is a High-Performance Work System.
 > 1 G: "Basics = Technical HRM ✓ · HPWS = Strategic HRM ✓" [F1]
 
-N055 · Now comes the single most important design concept in Strategic HRM: the idea of fit. Shanthi draws a bridge with two beams — one running top to bottom, and one running left to right.
+N055 · Now the most important idea in Strategic HRM: fit. Shanthi draws a bridge, with a pillar standing top to bottom, and a beam lying left to right.
 > 1 S: Shanthi drawing a bridge with a vertical pillar and a horizontal beam
 
 N056 · The top-to-bottom pillar is called vertical fit, also known as external fit. Vertical fit means aligning HR policies consistently with the organisation's overarching business strategy across every level of hierarchy.

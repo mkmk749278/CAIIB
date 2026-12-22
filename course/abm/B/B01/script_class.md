@@ -49,7 +49,7 @@ N012 · Lock that in with our first memory hook. HRM runs the house. HRD grows t
 N013 · Inside that big HRM umbrella sit several broad subsystems. The Acquisition subsystem handles recruitment, selection, and placement so the right people enter the bank. Compensation and maintenance handle pay, benefits, safety, and industrial relations. HRD handles learning, capability building, appraisal, and career growth.
 > 1 M: HRM subsystems diagram "Acquisition · Compensation & Maintenance · Industrial Relations · HRD"
 
-N014 · Notice how HRM acts as an enabler across the whole bank. HR professionals do not replace branch managers. Their primary enabling role is to equip line managers to handle employee needs, solve people bottlenecks, and lift team potential.
+N014 · HRM is an enabler. HR people do not replace the branch manager. They help the managers who run the daily business, called line managers, to look after their people, solve problems early, and bring out more from the team.
 > 1 N: enabler card "HR enables line managers to grow and support their teams"
 
 N015 · One question has come up in past exams more than once. You get four choices and are asked which one is NOT a function of HRM, such as recruitment, training, performance appraisal, and financial management.
@@ -58,7 +58,7 @@ N015 · One question has come up in past exams more than once. You get four choi
 N016 · Financial management belongs to the finance and treasury department, never to HRM. Cross it out the moment you see it.
 > 1 B: red cross over "Financial Management" · green ticks on HRM functions
 
-N017 · Check yourself on Joseph's four files. First, is HRD an independent department standing beside HRM, or is it a subsystem inside HRM? Second, which subsystem of HRM handles recruitment, selection, and placement?
+N017 · Quick check. First, is HRD a separate department standing beside HRM, or is it a part inside HRM? Second, which subsystem of HRM handles recruitment, selection and placement?
 > 1 C: two-part check "1. HRD vs HRM relationship? · 2. Subsystem for recruitment & selection?" · H: 7 s
 
 N018 · HRD is a developmental subsystem inside HRM. And recruitment, selection, and placement belong to the Acquisition subsystem.

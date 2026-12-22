@@ -71,7 +71,7 @@ N017 · Stage one is Exploration, typically under age thirty and roughly the fir
 N018 · Stage two is Establishment, between about thirty and forty-five, when an officer has a few years behind them. Karthik has built real expertise, he works without being watched, and his decisions now carry weight.
 > 1 G: highlight "Establishment (30–45 yrs · book: ~2–10 yrs exp)" [F1]
 
-N019 · Stage three is Maintenance, between about forty-five and sixty, with more than ten years of experience. A senior like Raghavan keeps his skills fresh, helps to make policy, and trains the newer staff.
+N019 · Stage three is Maintenance, between about forty-five and sixty, usually well past ten years in the job. A senior like Raghavan keeps his skills fresh, helps to make policy, and trains the newer staff.
 > 1 G: highlight "Maintenance (45–60 yrs · 10+ yrs exp)" [F1]
 
 N020 · Stage four is Disengagement, above sixty or so. The officer slowly hands over the work, prepares for retirement, and life outside the bank takes the larger share.
@@ -323,7 +323,7 @@ N107 · Changing is the crossing itself. The two ladders start, the mentoring st
 N108 · Refreezing makes it stay. The new rule goes into the promotion policy and the appraisal form, and people who follow it are rewarded. Skip this step, and in six months everyone is back to seniority.
 > 1 G: stage 3 "Refreezing: anchor new norms in policy, rewards & culture" [F11]
 
-N109 · And if a question speaks of an eight-step change model, that is John Kotter, not Lewin.
+N109 · Three steps, then: that is Lewin. If a question speaks of eight steps, it means another man, John Kotter.
 > 1 B: comparison note "Lewin = 3 steps (Unfreeze → Change → Refreeze) · Kotter = 8 steps"
 
 N110 · Our last memory line: Unfreeze the old, Move to the new, Refreeze to make it stay.
@@ -377,7 +377,7 @@ N126 · Commitment, the hands and feet, being there. His head is excellent, and 
 > 1 N: "Case Q3: Commitment ✓" [F9]
 
 N127 · Question four. Which of the four career roles is Kavita in today, and which one did she have in retail loans?
-> 1 N: "Case Q4: Kavita today? Kavita in retail loans?" · H: 6 s
+> 1 N: "Case Q4: Kavita today? Kavita in retail loans?" · H: 8 s
 
 N128 · Today she is a Sponsor: money, people, the outside world and future leaders. In retail loans, working on her own, she was a Colleague. If you said Mentor for today, look again: she is not teaching the daily work, she is choosing and deciding.
 > 1 N: "Case Q4: Sponsor ✓ · earlier: Colleague" [F6]
@@ -418,7 +418,7 @@ N139 · Career planning by the officer, succession planning by the bank.
 > 1 N: "Q4: Career planning = individual ✓ · Succession planning = organisation ✓" [F1] [F10]
 
 N140 · Five. Name Kahn's three conditions for engagement.
-> 1 N: "Q5: Kahn's 3 psychological conditions for employee engagement?" · H: 5 s
+> 1 N: "Q5: Kahn's 3 psychological conditions for employee engagement?" · H: 8 s
 
 N141 · Meaningfulness, safety, and availability.
 > 1 N: "Q5: Meaningfulness · Safety · Availability ✓" [F8]
@@ -431,10 +431,10 @@ N143 · Exploration, Establishment, Maintenance, Disengagement.
 
 ## Close
 
-N144 · Before we close, look at the empty map. Five branches, one for each part of Raghavan's week. Say them to yourself first.
-> 1 S: blank Mind Map with Narmada Bank at centre and 5 empty branches · H: 8 s
+N144 · Before we close, go back over it yourself. Five big parts, from the stages of a career to a block of ice. Try to name them before I do.
+> 1 M: empty map, five branches · H: 10 s
 
-N145 · The stages, and Driver's four pictures of a career. Schein's anchors, and the promise nobody wrote down. The four roles, from Apprentice to Sponsor. Talent: Kahn's three conditions, Ulrich's three Cs, and the three Cs that keep people. And last, succession, replacement, and Lewin's block of ice.
+N145 · One, the stages, and Driver's four pictures of a career. Two, Schein's anchors, and the promise nobody wrote down. Three, the four roles, from Apprentice to Sponsor. Four, talent: Kahn's three conditions, Ulrich's three Cs, and the three Cs that keep people. And five, succession, replacement, and Lewin's block of ice.
 > 1 M: reveal all 5 nodes "Career Stages & Driver" · "Schein Anchors & Contract" · "4 Career Roles" · "Talent, Kahn & Both 3 Cs" · "Succession & Lewin"
 
 N146 · Take the four lines with you. Explore, Establish, Maintain, Disengage, four chapters of a working life. Apprentice learns, Colleague stands alone, Mentor lifts juniors, Sponsor steers the bank. Head is Competence, Hands are Commitment, Heart is Contribution, multiply, never add. Unfreeze the old, Move to the new, Refreeze to make it stay.
