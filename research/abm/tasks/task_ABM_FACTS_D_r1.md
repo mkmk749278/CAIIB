@@ -7,7 +7,7 @@ for Module D; we check every row against the same text by machine, so a row that
 ## Input
 - Drive folder `CAIIB/ABM/_downloads/rbi_text/D/` (https://drive.google.com/drive/folders/1RV9JNDflKfMC3tyn1JUlVEjcAq1gNDtG): 9 RBI Directions as plain
   text (line 1 = the official link). These are the current texts. Use them, not coaching sites and not your memory.
-- `syllabus_official.md` in Drive `_gemini/handoff/ABM_RESEARCH/` for the ids. This task: **D1.1 to D7.7** (39 sub-topics).
+- `syllabus_official.md` in Drive `_gemini/handoff/ABM_RESEARCH/` for the ids. This task: **D1.1 to D7.7** (40 sub-topics).
 - Your own `from_gemini_ABM_RECALLS_r2` shows what the exam has asked: cover those points first, then everything else that is testable.
 
 ## Which text for which unit
@@ -31,5 +31,5 @@ D6: 12965 (scale-based regulation), 13593 (NBFC compliance function). D7: 13641 
 a r2 row asks it.) Quote every field that has a comma.
 
 ## Output
-One file `from_gemini_ABM_FACTS_D_r1` in this task's Drive folder: first a table of the 39 sub-topics with rows written and the documents used, then "No source yet", then all
+One file `from_gemini_ABM_FACTS_D_r1` in this task's Drive folder: first a table of the 40 sub-topics with rows written and the documents used, then "No source yet", then all
 rows in one ```csv block. If too long, continue in `..._part2`. Then wake Claude as below. Do not ask the owner anything; work to the end.
