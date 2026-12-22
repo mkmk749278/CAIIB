@@ -175,4 +175,20 @@ const CARDS = [
   ['A19c', 'FLA Return: by which date, and what is the late fee?', '15 July. A flat 7,500 rupees.'],
   ['A19c', 'Form for 5 crore rupees filed six months late. Late fee?', '7,500 + 0.025% × 5 crore × 0.50 = 13,750. Round up to 13,800 rupees.'],
   ['A19c', 'Shares not allotted. By which day must the money go back?', 'Day 75: 60 days to allot, then 15 days to refund.'],
+
+  ['A20', 'Who licenses an Indian bank’s unit at GIFT City?', 'IFSCA. RBI gives only the no-objection letter.'],
+  ['A20', 'Smallest capital for an IBU, and for an IFSC banking company?', '20 million dollars at parent level. 50 million for the company.'],
+  ['A20', 'Is an IFSC outside India for every law?', 'No. Only for FEMA. Other Indian laws apply unless exempted.'],
+  ['A20', 'An IBU holds 6 million dollars from individuals and 9 million from companies. Daily reserve?', '3% of 6 million: 180,000 dollars. Company deposits are exempt.'],
+  ['A20', 'Tax-free years for an IFSC unit?', '20 years in a row, out of 25. The old answer was 10 out of 15.'],
+  ['A20', 'Can an IBU borrow in Mumbai’s call money market, or from RBI in a crisis?', 'Neither. The parent bank stands behind it.'],
+  ['A20', 'One bank, one IBU: still the rule?', 'No. That limit went in July 2023.'],
+
+  ['A21', 'Who makes FEMA Rules, and who makes Regulations?', 'The Government makes Rules (section 46). RBI makes Regulations (section 47).'],
+  ['A21', 'Largest FEMA penalty when the amount is known?', 'Three times the amount. ₹2 lakh is only for amounts nobody can count.'],
+  ['A21', 'Can every breach go to RBI for compounding?', 'No. Unauthorised dealing, section 3(a), goes to the Enforcement Directorate.'],
+  ['A21', 'AD Category II: how big a trade payment since May 2026?', 'Up to ₹25 lakh a transaction. Older books say no trade at all.'],
+  ['A21', 'Who can appoint a Forex Correspondent?', 'Only AD Category I and II banks. A money changer cannot.'],
+  ['A21', 'Month-end revaluation rate, and the daily reference rate: whose?', 'FEDAI month-end. FBIL every day.'],
+  ['A21', 'Form A3 comes 9 days after the transfer, claimed in time. The bank pays?', '9 − 5 = 4 days × ₹1,000 = ₹4,000.'],
 ];
