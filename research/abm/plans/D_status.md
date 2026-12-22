@@ -8,4 +8,4 @@ All 40 sub-topics and all 230 fact rows are placed. The sums in D04, D07, D08, D
 3. **D06 (internal controls)**: no RBI row and no past question. Keep it as a short bridge before D07; no merge, so the order and ids stay.
 4. **D07**: the 1–10 score table and "annihilation risk" come from recalled questions only. Find a primary source, or say "as the exam has asked it".
 5. **D13**: Companies Act s. 447 and BNS s. 336 are still from a mirror site: open the official text first.
-6. The eight mis-tagged bank rows in the plan's last table are to be moved in `tools/research/abm_bank.py`, not by hand in `bank.csv`.
+6. The mis-filed bank rows from the B and D plans are moved by `MOVE` in `tools/research/abm_bank.py` (done).

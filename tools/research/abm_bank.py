@@ -19,9 +19,18 @@ def same(a, b):
     na, nb = ({w for w in x if w[0].isdigit()} for x in (a, b))
     k = len(a & b); return k / len(a | b) >= .6 or (len(na & nb) >= 3 and k / min(len(a), len(b)) >= .6)
 
+# recalls filed under the wrong sub-topic, found while the lesson plans were checked; None = not in the ABM syllabus
+MOVE = {'COO receives customer feedback about slow response': 'B2.2', 'newly appointed COO faces issues': None,
+    'COO of a mid-sized bank is concerned about rising': None, 'statements on credit rating models are correct': 'C7.5',
+    'faces headwinds from Bangladesh imports': 'C7.2', 'BATNA': 'B6.8', 'First stage of money laundering': None,
+    'Periodic KYC updation interval': None, 'resolution framework applies to stressed MSMEs': 'C9.7'}
+
 rows = []
 for f in sorted(glob.glob(R + 'recalls/recalls_*.csv')):
     for r in csv.DictReader(open(f)): rows.append({**r, 'file': f[-6:-4]})
+for r in rows:
+    for k, v in MOVE.items():
+        if k in r['question']: r['syllabus_id'] = v or 'out'
 old = [r for r in rows if not re.fullmatch(r'[ABCD]\d+\.\d+', r['syllabus_id'].strip())]
 groups = collections.defaultdict(list)
 for r in rows:

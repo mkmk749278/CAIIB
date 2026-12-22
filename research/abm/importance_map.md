@@ -1,7 +1,7 @@
 # ABM importance map, v1: web pages and class captions (2026-12-22)
 
-Built by `tools/research/abm_bank.py`: 5,805 recalled rows from 188 pages and videos; 352 old-syllabus rows left out; repeats joined →
-**3,929 distinct questions** in `recalls/bank.csv`. Recalls are leads: every answer is checked in the primary text before a lesson uses it. Many videos
+Built by `tools/research/abm_bank.py`: 5,805 recalled rows from 188 pages and videos; 356 old-syllabus rows left out; repeats joined →
+**3,922 distinct questions** in `recalls/bank.csv`. Recalls are leads: every answer is checked in the primary text before a lesson uses it. Many videos
 name no exam, so a sub-topic can matter more than its cycle count shows.
 
 Rows per exam: 2019-06 6, 2020-12 69, 2021-06 40, 2021-12 204, 2022-06 171, 2022-12 167, 2023-06 398, 2023-12 344, 2024-06 321, 2024-12 576, 2025-06 551, 2025-12 426, 2026-06 750, 2026-12 921, unknown 861.
@@ -78,9 +78,9 @@ Never recalled: A6.11
 |---|---|---|---|---|---|
 | A | B3.1 Human Behaviour and Individual Differences | 13 | 86 | 101 | B06 |
 | A | B3.4 Theories of Motivation and their Practical Implications | 13 | 79 | 55 | B08 |
-| A | B4.2 Reward and Compensation System | 13 | 42 | 54 | B10 |
+| A | B4.2 Reward and Compensation System | 13 | 42 | 53 | B10 |
 | A | B1.1 The Perspective | 11 | 43 | 24 | B01 |
-| A | B2.2 Learning and Development – Role and Impact of Learning | 11 | 43 | 21 | B03 |
+| A | B2.2 Learning and Development – Role and Impact of Learning | 11 | 44 | 22 | B03 |
 | A | B2.5 Self-Development | 11 | 31 | 22 | B04 |
 | A | B3.3 Diversity at Workplace and Gender Issues | 11 | 43 | 37 | B07 |
 | A | B1.2 Relationship between HRM & HRD and their Structure and Functions | 10 | 42 | 25 | B01 |
@@ -96,17 +96,17 @@ Never recalled: A6.11
 | A | B6.1 Conflict: Concept & Definition | 8 | 19 | 9 | B13 |
 | A | B7.5 e–HRM | 7 | 18 | 9 | B15 |
 | A | B5.3 Counselling | 7 | 16 | 11 | B12 |
-| A | B6.2 Characteristics of Conflict | 7 | 15 | 12 | B13 |
+| A | B6.2 Characteristics of Conflict | 7 | 14 | 11 | B13 |
 | B | B1.4 Strategic HRM | 6 | 31 | 17 | B02 |
 | B | B2.6 Talent Management | 6 | 38 | 18 | B05 |
 | B | B1.5 Development of HR Functions in India | 6 | 19 | 15 | B02 |
-| B | B5.5 Assessment Centres | 6 | 13 | 9 | B12 |
+| B | B6.8 Negotiation Skills for Resolution of Conflicts | 4 | 18 | 5 | B14 |
 | B | B6.7 Conflict Management | 6 | 13 | 5 | B14 |
-| B | B6.8 Negotiation Skills for Resolution of Conflicts | 4 | 12 | 3 | B14 |
+| B | B5.5 Assessment Centres | 5 | 12 | 8 | B12 |
 | B | B5.4 Competency Mapping and Assessment of Competencies | 6 | 7 | 5 | B12 |
 | B | B5.6 Behavioural Event Interview (BEI) | 4 | 11 | 6 | B12 |
 | B | B5.2 Performance Review and Feedback | 5 | 8 | 13 | B11 |
-| B | B6.4 Reasons for Conflict | 4 | 8 | 7 | B13 |
+| B | B6.4 Reasons for Conflict | 4 | 7 | 5 | B13 |
 | B | B2.7 Succession Planning | 4 | 5 | 2 | B05 |
 | B | B7.2 HR Information and Database Management | 4 | 5 | 4 | B15 |
 | C | B7.7 Knowledge Management | 3 | 12 | 7 | B16 |
@@ -137,8 +137,8 @@ Never recalled: B7.9
 | A | C6.2 Available Tools for Credit Monitoring/Loan Review Mechanism (LRM) | 9 | 28 | 20 | C21 |
 | A | C1.4 Types of Borrowers | 8 | 23 | 21 | C02 |
 | A | C2.6 Balance Sheet | 8 | 32 | 21 | C05 |
+| A | C7.2 Factors Affecting Credit Risk | 8 | 20 | 23 | C22 |
 | A | C7.1 Meaning of Credit Risk | 8 | 19 | 10 | C22 |
-| A | C7.2 Factors Affecting Credit Risk | 8 | 19 | 22 | C22 |
 | A | C4.5 Appraisal and Financing of Infrastructure Projects | 8 | 18 | 13 | C17 |
 | A | C6.1 Importance and Purpose | 8 | 18 | 18 | C21 |
 | A | C9.1 Definition of Insolvency and Bankruptcy | 8 | 18 | 15 | C29 |
@@ -150,7 +150,7 @@ Never recalled: B7.9
 | A | C3.2 Working Capital Cycle | 7 | 15 | 11 | C10 |
 | A | C2.7 Profit and Loss Account | 7 | 13 | 7 | C05 |
 | B | C8.2 Wilful Defaulters | 6 | 23 | 14 | C26 |
-| B | C9.7 Pre-packed Insolvency Resolution Process for stressed MSMEs | 6 | 17 | 7 | C31 |
+| B | C9.7 Pre-packed Insolvency Resolution Process for stressed MSMEs | 6 | 18 | 8 | C31 |
 | B | C2.4 Accounting Standards (AS) | 5 | 18 | 15 | C04 |
 | B | C8.5 RBI Guidelines on Restructuring of Advances by Banks | 5 | 18 | 18 | C27 |
 | B | C1.1 Importance of Credit | 5 | 17 | 18 | C01 |
@@ -163,9 +163,9 @@ Never recalled: B7.9
 | B | C3.10 Other Issues Related to Working Capital Finance | 5 | 12 | 8 | C12 |
 | B | C4.3 Difference between Term Loan Appraisal and Project Appraisal | 5 | 12 | 11 | C15 |
 | B | C5.4 Possession of Security | 6 | 10 | 13 | C19 |
+| B | C7.5 Internal and External Ratings | 5 | 12 | 5 | C23 |
 | B | C3.5 Working Capital Finance to Information Technology and Software Industry | 6 | 9 | 7 | C12 |
 | B | C5.6 Lending under Consortium/Multiple Banking Arrangements | 6 | 9 | 6 | C20 |
-| B | C7.5 Internal and External Ratings | 5 | 11 | 4 | C23 |
 | B | C9.3 Legal Elements of the Code | 5 | 11 | 8 | C29 |
 | B | C2.5 Legal Position Regarding Financial Statements | 4 | 12 | 13 | C04 |
 | B | C2.3 Basic Concepts Used in Preparation of Financial Statements | 5 | 9 | 5 | C04 |
@@ -197,15 +197,15 @@ Never recalled: C2.11, C2.15, C5.7, C5.8, C8.7
 | Tier | Sub-topic | Exams | Sources | Questions | Lesson |
 |---|---|---|---|---|---|
 | A | D1.5 Role & Responsibilities of Chief Compliance Officer (CCO) | 8 | 53 | 44 | D02 |
-| A | D2.1 Role of Risk Based Internal Audit and Inspection | 8 | 35 | 23 | D03 |
 | A | D4.2 Compliance Risk | 8 | 22 | 16 | D07 |
 | A | D5.4 Whistle-blower Policy | 8 | 28 | 12 | D10 |
 | A | D6.1 Framework for Scale Based Regulation for Non-Banking Financial Companies | 8 | 44 | 32 | D11 |
 | A | D1.1 Compliance Policy | 7 | 22 | 14 | D01 |
+| A | D2.1 Role of Risk Based Internal Audit and Inspection | 7 | 34 | 20 | D03 |
 | A | D3.2 Responsibility of the Board and Senior Management | 7 | 21 | 22 | D05 |
 | A | D5.2 Governance, Risk and Compliance – GRC Framework | 7 | 32 | 16 | D09 |
 | A | D2.2 Reporting Framework and Monitoring Compliance | 7 | 16 | 12 | D03 |
-| A | D3.1 Organisational Structure | 7 | 16 | 18 | D05 |
+| A | D3.1 Organisational Structure | 7 | 16 | 16 | D05 |
 | B | D7.5 Fraud Reporting and Monitoring System | 6 | 36 | 36 | D15 |
 | B | D7.6 Vigilance Function in Banks | 6 | 23 | 12 | D16 |
 | B | D5.1 How to Create Compliance Culture Across the Organisation | 6 | 19 | 16 | D09 |
@@ -214,9 +214,9 @@ Never recalled: C2.11, C2.15, C5.7, C5.8, C8.7
 | B | D1.4 Scope of Compliance Function | 6 | 13 | 10 | D01 |
 | B | D2.3 Disclosure Requirements | 6 | 13 | 9 | D04 |
 | B | D6.3 Framework for Compliance Function and Role of Chief Compliance Officer in Non-Ba | 7 | 11 | 9 | D12 |
-| B | D4.1 Compliance Issues | 5 | 12 | 14 | D07 |
 | B | D6.2 Transition Path | 5 | 11 | 13 | D11 |
 | B | D3.5 Compliance Structure at Field Levels | 4 | 10 | 5 | D05 |
+| B | D4.1 Compliance Issues | 4 | 10 | 12 | D07 |
 | B | D4.7 Loan Review Mechanism/Credit Audit | 5 | 8 | 2 | D08 |
 | B | D1.3 Compliance Programme | 5 | 7 | 5 | D01 |
 | B | D4.4 Independent Testing and Effective Audit Programme | 4 | 8 | 7 | D08 |
@@ -225,8 +225,8 @@ Never recalled: C2.11, C2.15, C5.7, C5.8, C8.7
 | B | D2.4 Accounting Standards | 4 | 5 | 5 | D04 |
 | B | D5.3 Benefits of an Integrated GRC Approach | 4 | 5 | 3 | D09 |
 | C | D2.5 Disclosures under Listing Regulations of SEBI | 3 | 7 | 4 | D04 |
-| C | D4.3 Inherent Risk and Control Risk | 2 | 7 | 3 | D07 |
 | C | D5.5 The Components of a Whistle-blower Policy | 3 | 5 | 4 | D10 |
+| C | D4.3 Inherent Risk and Control Risk | 2 | 6 | 2 | D07 |
 | C | D7.3 Areas in which Frauds are committed in Banks | 3 | 4 | 4 | D13 |
 | C | D7.7 RBI Guidelines for Private Sector and Foreign | 2 | 5 | 4 | D16 |
 | C | D3.3 Compliance Structure at the Corporate Office | 2 | 3 | 2 | D05 |
@@ -259,6 +259,7 @@ Never recalled: D3.6, D4.8, D5.6
 | 3 | 6 | C03 | Collateral-free loan limit under PMEGP |
 | 3 | 6 | D09 | Case study on GRC (Governance, Risk and Compliance) framework |
 | 3 | 5 | A03 | Numerical problem on arithmetic mean (201 / 347) |
+| 3 | 5 | B14 | Question on full form of BATNA (Best Alternative to a Negotiated Agreement). |
 | 3 | 4 | A05 | Empirical relationship formula between mean, median, and mode |
 | 3 | 4 | B05 | Of the 3 Cs of talent management (competence, commitment, contribution), which is NOT a component? |
 | 3 | 4 | B06 | Match-the-following question on left hemisphere vs right hemisphere brain functions |
@@ -279,4 +280,3 @@ Never recalled: D3.6, D4.8, D5.6
 | 2 | 6 | C03 | Question on calculation of Adjusted Net Bank Credit (ANBC). |
 | 2 | 6 | C10 | A company has current assets of Rs 660 lakh and a current ratio of 2:1. Calculate its Net Working Capital (NWC). |
 | 2 | 5 | A14 | Case study on standard error (listed in Case Studies section) |
-| 2 | 5 | A03 | Calculation of arithmetic mean from raw data and frequency distribution |
