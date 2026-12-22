@@ -54,3 +54,14 @@ Both were good classes with one shared fault: the case and the round asked again
 - Every case answer names the near miss and says why it is wrong.
 - No roadmap of six steps at the start: one line on what the learner will be able to do.
 - No "sacred", "gold standard", "biggest trap in the module", "exams love".
+
+## Added after the listening tests of B11 to B15, and A01, B15, B16 r1 (23 December 2026)
+- **Form, checked by a machine**: every spoken line is `N001 · text` with its cue under it on its own line, `> 1 N: "…"`, and the pause inside that cue (`· H: 5 s`). No `[C: …]`, no `[VISUAL: …]`, no `[H: 5 s]` inside or before the spoken line, no bold. A file in another form comes back.
+- The listener hears, and may not be looking. Never "on your card", "the blank map", "Option D" (unless you said A, B, C and D aloud), "Chapter One".
+- By ear at most four numbers before a sum. A sum with more numbers stands on the board, the line says so, and the pause is 15 s.
+- What you ask for in a pause must fit in the pause: two things in 7 s, a sum in 10 s. The closing recall asks for at most four names, and the voice then says them.
+- If you announce three, teach three and repeat three.
+- "The near miss is" once in a case at most; the other four answers say it in other words ("Do not mix it up with …", "Many pick …").
+- The question may not carry its own answer ("skips Step two … which step?").
+- No names of researchers and years in a row. Only what past papers ask; the rest on the card.
+- Never tell the listener how many seconds they have; never "calculator ready", "lock it in", "seal", "crisp".

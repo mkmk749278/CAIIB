@@ -22,4 +22,4 @@ How a script uses them: a row that past exams ask, or that two classes teach, is
 
 ## Scripts
 - **Locked (listening 8 or more for clarity and flow, voice pages built)**: B01, B02, B03, B04, B05, B06, B06b, B07, B07b, B08, B08b, B09, B12, B13, B14, B15.
-- In blind listening: B10, B10b, B11 (second time). With Gemini: B16, A01, A02 (scripts ordered).
+- In blind listening: B10, B10b, B11 (second time), B16. Module A: A01, A02 in listening; A03 to A07 ordered.
