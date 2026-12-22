@@ -165,7 +165,7 @@ Quick way to repeat this: `https://www.rbi.org.in/notifications_rss.xml` lists t
 |---|---|---|---|
 | **Secondary Market Transactions in Government Securities Directions, 2026** (Id 13794; PR 2026-2027/1752): a consolidation of existing rules, says RBI; Repo Directions 2025 updated the same day (market timings, repo of a security sold outright) | 21 Dec | C01 (short sale, N103), C04b (T+1; repo), C05 | **Full text not read** (rbidocs PDF does not open from the cloud). Before the freeze: confirm T+1 and the short-sale scope, change the source names on the C01 / C04b opening cards |
 | FCNR(B) swap facility: on the depositor's death inside the one-year lock-in the bank may settle the claim; the swap with RBI is not cancelled (RBI/2026-27/331) | 15 Dec | A17 | clarification, no change |
-| Securitisation Transactions Amendment Directions (RBI/2026-27/304 to 307) | 23 Nov | B11b | **not read yet**: check against B11b |
+| Securitisation Transactions Amendment Directions (RBI/2026-27/304 to 307) | 23 Nov | B11b | read 2026-12-22: in force 1 Apr 2027; notes only in demat form, ticket ₹1 crore at issue and at every later transfer. B11b does not state a ticket size: no change |
 | KYC Second Amendment: money mules (RBI/2026-27/311 to 316) | 27 Nov | ABM D7 | use in ABM |
 | Branch Authorisation amendments: business correspondents (332 to 338, in force 1 Apr 2027); guidance on AI in the financial sector (327); rural co-operative bank exposure rules (328 to 330) | 10 to 15 Dec | none in BFM (AI: A22, one line at most) | none |
 | Already in our lessons: daily CRR 90 % (310), FERR (320), repo 6.00 % (322), penal rate (324), non-resident debt (325) | 27 Nov to 4 Dec | done | none |
