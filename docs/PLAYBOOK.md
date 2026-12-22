@@ -841,6 +841,10 @@ upload freeze, strike 2 within 90 days = two weeks, strike 3 within 90 days = ch
 human review looks at the channel against point 1. Channels set "made for kids" cannot have memberships: always
 "not made for kids" (`yt.py` sends selfDeclaredMadeForKids false). Members-only videos must be original with no
 claimed music. A third-party page claims higher thresholds from 1 Feb 2027: unconfirmed, re-check in January.
+**Our own channel (2026-12-22, owner's Studio screens, phone and desktop):** the Earn page shows only **1,000 subscribers + 4,000 qualified
+watch hours (or 1 crore Shorts views in 90 days)**, with Memberships listed under it; no 500 / 3,000 tier. YouTube Help
+13429240 still lists India for the 500 tier, and the channel is IN and not made for kids, so the reason is unknown. Plan for 1,000 / 4,000;
+the 500 tier is a bonus if it appears. Help 72851 confirms YPP "updates" from 1 Feb 2027 but shows no new threshold: re-check then.
 
 **9. Comments.** Replies count under the spam policy too: no identical copy-paste replies and no links to unrelated
 sites. Every reply goes out only after the owner's OK (outward-facing), in our own words, per comment.
