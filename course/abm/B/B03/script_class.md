@@ -1,5 +1,5 @@
 # B03 · "HRD Subsystems, Learning and Development" · CLASS EDITION (script r1, with cue sheet)
-- Status: **c1 (22 Dec 2026)** · Claude: job analysis moved to B09, case and round rewritten so that no question repeats a check; base: · Gemini 2 draft following ABM_SCRIPT_RULES.md and model_script_B04.md; self-audited on spoken-only clarity, flow, zero spoken digits, and 1-to-1 cue pairing. **Part 2 follows** in from_gemini_ABM_SCRIPT_B03_r1_part2.md (verified facts table with opened URLs and quotes, full 62-row bank.csv coverage map, spoken-only listening pass, and uncertainty notes).
+- Status: **c3.1 LOCKED (22 Dec 2026)** · Gemini blind listening r3 9 / 9 / 9 / 9; "group" in place of "row"; voice page built. Note for the freeze: "Organismic = Humanistic" is the exam label (class 9QOfPz-Zg7M, bank); some psychologists put cognitive theory under organismic too, said on the card
 - Plan: gemini_ABM_PLAN_B_r1.md §B03 + B_status.md + gemini_ABM_DEPTH_BD_r1.md (B03 depth additions: 1970s–1990s HRD evolution, functional vs competency-based job analysis, three learning theories, Systematic Approach to Training, on-the-job vs off-the-job delivery and e-learning). Course order: B02 → B03 → B04.
 - Syllabus: B2.1 (HRD and its Subsystems — role & focus of HRD, Pareek & Rao's ten HRD subsystems, OCTAPACE culture values, Litwin & Stringer's nine organisational climate dimensions including Risk, HR sequence, functional vs competency-based job analysis), B2.2 (Learning and Development — Training vs Learning, Nadler's Training vs Education vs Development, Knowles's Andragogy vs Pedagogy, mentorship & transformational learning, three learning theories, Systematic Approach to Training, on-the-job / off-the-job / e-learning delivery, Kirkpatrick's four-level evaluation model).
 - Facts & Proof: from_gemini_ABM_SCRIPT_B03_r1_part2.md, rows cited as [F1]–[F12]. Sums: none (conceptual, sequence, and case-based lesson).
@@ -117,13 +117,13 @@ N039 · The framework to know comes from George Litwin and Robert Stringer, in n
 N040 · Why do people forget one or two when they try to mug up nine random words? Because nine loose words slip out of memory under exam pressure. So let us lock all nine into three tiny groups of three — our own memory hook for this class.
 > 1 M: 3x3 grid splitting into three colour-coded rows of three
 
-N041 · Row one is the Three Rules of the Desk: Structure, Responsibility, and Standards. Structure is how clear the rules, roles, and red tape are; Responsibility is feeling you are your own boss on your desk without double-checking every step; Standards is the pride and pressure to do high-quality work.
+N041 · Group one is the Three Rules of the Desk: Structure, Responsibility, and Standards. Structure is how clear the rules, roles, and red tape are; Responsibility is feeling you are your own boss on your desk without double-checking every step; Standards is the pride and pressure to do high-quality work.
 > 1 G: row 1 "Rules of the Desk: Structure · Responsibility · Standards"
 
-N042 · Row two is the Three Fuels of the People: Reward, Risk, and Conflict. Reward is being recognised for good work rather than only punished for errors; Risk is the sense of challenge and willingness to take calculated chances rather than playing it dead safe; Conflict is whether managers welcome open debate and resolve disagreements constructively.
+N042 · Group two is the Three Fuels of the People: Reward, Risk, and Conflict. Reward is being recognised for good work rather than only punished for errors; Risk is the sense of challenge and willingness to take calculated chances rather than playing it dead safe; Conflict is whether managers welcome open debate and resolve disagreements constructively.
 > 1 G: row 2 "Fuels of the People: Reward · Risk · Conflict" · bright star on "Risk"
 
-N043 · Row three is the Three Bonds of the Team: Warmth, Support, and Identity. Warmth is genuine friendliness and good fellowship across the branch; Support is knowing seniors and peers will back you up when the counter gets tough; Identity is the sense of pride and belonging to the bank.
+N043 · Group three is the Three Bonds of the Team: Warmth, Support, and Identity. Warmth is genuine friendliness and good fellowship across the branch; Support is knowing seniors and peers will back you up when the counter gets tough; Identity is the sense of pride and belonging to the bank.
 > 1 G: row 3 "Bonds of the Team: Warmth · Support · Identity"
 
 N044 · Say the hook once in rhythm: Three Rules of the Desk — Structure, Responsibility, Standards. Three Fuels of the People — Reward, Risk, Conflict. Three Bonds of the Team — Warmth, Support, Identity. All nine dimensions, with Risk sitting safely right in the middle.
@@ -248,7 +248,7 @@ N079a · And the third puts the document aside and asks, what kind of officer do
 > 1 S: third trainer closing the circular, facing Imran
 
 N080 · That is the Humanistic theory, also called Organismic, from organism, a living thing. A plant grows from inside; you cannot pull it up by the leaves. Learning here is the growth of the whole person, self-directed, and driven from within.
-> 1 M: col 3 "Humanistic / Organismic: whole person, self-directed, from within"
+> 1 M: col 3 "Humanistic / Organismic: whole person, self-directed, from within" · C: "exam label: Humanistic = Organismic (some authors also count Cognitive as organismic)"
 
 N081 · So good trainers and good theories are there. But Lakshmi's old workshop had good trainers too. What it did not have was a plan. This time she uses the Systematic Approach to Training, or SAT, a loop of four steps.
 > 1 M: four-step circular loop "1 TNA → 2 Design → 3 Delivery → 4 Evaluation"
