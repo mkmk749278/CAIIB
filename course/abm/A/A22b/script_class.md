@@ -1,6 +1,6 @@
 # A22b · "Table by Table to the Best Mix: The Simplex Method" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1.1 (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_A22b_r1.md`), corrected by Claude; every sum checked · blind listening r1: 7.5 / 9 / 9.5 / 8.5, fixed; r2 asked
+- Status: **c1.2 LOCKED (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_A22b_r1.md`), corrected by Claude; every sum checked · blind listening r1: 7.5 / 9 / 9.5 / 8.5, fixed; r2: 8.5 / 9 / 9 / 9
 - Syllabus: A8.2. Facts with opened sources: `gemini_ABM_SCRIPT_A22b_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module A · May / June 2027".
 - Story: Gomti Bank, Lucknow (illustrative), as in A01 and A02; case: Nagavali Bank, Srikakulam: Srinivas, Kavitha, Ramesh.
@@ -58,7 +58,7 @@ N012 · Step two is setting up the first table. Where does simplex always start?
 
 > 1 C: "Table 0 (Origin corner: x = 0, y = 0, Z = 0). Highlight Basic column: s1 = 100, s2 = 110."
 
-N013 · When X is zero and Y is zero, all one hundred credit hours sit in S one, all one hundred ten audit hours sit in S two, and total profit Z is zero. So S one and S two are our starting basic variables.
+N013 · When X is zero and Y is zero, all one hundred credit hours sit in S one, all one hundred ten audit hours sit in S two, and total profit Z is zero. So S one and S two are our starting basic variables, the ones that are active in the plan now.
 
 > 1 C: "Keep ONLY Basic & RHS columns lit: s1 = 100, s2 = 110, Z = 0."
 
@@ -220,7 +220,7 @@ N052 · Now subtract from old row S two: three minus three is zero; five minus o
 
 N053 · Now try reading a finished final table. A final maximisation table shows basic variables X one equals twenty five earning forty thousand each, and X two equals fifteen earning thirty thousand each, with bottom Z minus C row showing zero, zero, plus fifteen under S one, and plus eight under S two. Is it optimal, what is total profit Z, and what is one extra hour of resource one worth?
 
-> 1 C: "Learner Drill 3 (Read Final Table): x1 = 25 (c=40), x2 = 15 (c=30), z_j - c_j = [0, 0, +15, +8]" · H: 15 s
+> 1 C: "Learner Drill 3 (Read Final Table): x1 = 25 (c=40), x2 = 15 (c=30), z_j - c_j = [0, 0, +15, +8]" · H: 20 s
 
 N054 · Let us check. First, every Z minus C entry is zero or positive, so yes, it is optimal. Second, press forty times twenty five to get one thousand; press thirty times fifteen to get four hundred fifty; add them to get one thousand four hundred fifty thousand, or fourteen point five lakh rupees. Third, the shadow price under S one is fifteen, so one extra hour of resource one is worth fifteen thousand rupees.
 
@@ -264,7 +264,7 @@ N063 · Divide eighty by four to get twenty for row S one. Divide ninety by thre
 
 N064 · Question four: pivoting on four — with old right hand sides eighty and ninety, entry three in row S two, and sixty thousand profit per crop batch — find the new right hand side of row X one, the new right hand side of row S two, and total profit Z after iteration one.
 
-> 1 C: "Case Q4: Find new x1 RHS, new s2 RHS, and Z after Iteration 1" · H: 15 s
+> 1 C: "Case Q4: Find new x1 RHS, new s2 RHS, and Z after Iteration 1" · H: 20 s
 
 N065 · First, new X one right hand side: eighty divided by pivot four equals twenty. Second, new S two right hand side: old ninety minus three times twenty, which is ninety minus sixty, equals thirty. Third, total profit Z: sixty times twenty equals one thousand two hundred thousand, or twelve lakh rupees.
 
