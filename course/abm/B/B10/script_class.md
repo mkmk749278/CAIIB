@@ -1,6 +1,6 @@
 # B10 · "What Is This Job Worth?" · CLASS EDITION (r2, with cue sheet)
 
-- Status: **c1.1 (23 Dec 2026)** · Full classroom rewrite matching model_script_B05.md: one idea per beat, desk-prompt → pause → answer → why, ≤ 1 new number per spoken line (outside calculator sums), zero spoken digits, slowed down on 4 core concepts (job evaluation on branch cash officer, wage ladder on one family's month, wages/salary/remuneration, PLI slabs one employee at a time), fresh names & town (Bhopal; Pranav, Ritu, Lokesh, Umesh; Mahanadi Bank Raipur: Harish, Bharti, Charan, Devika).
+- Status: **c1.2 LOCKED (23 Dec 2026)** · Full classroom rewrite matching model_script_B05.md: one idea per beat, desk-prompt → pause → answer → why, ≤ 1 new number per spoken line (outside calculator sums), zero spoken digits, slowed down on 4 core concepts (job evaluation on branch cash officer, wage ladder on one family's month, wages/salary/remuneration, PLI slabs one employee at a time), fresh names & town (Bhopal; Pranav, Ritu, Lokesh, Umesh; Mahanadi Bank Raipur: Harish, Bharti, Charan, Devika). · r2: 9 / 9 / 9 / 9
 
 - Plan: Unit B4.1 & B4.2 · Course order: B09 → B10 → B10b.
 
@@ -144,7 +144,7 @@ N027 · Now Lokesh shifts to the two quantitative methods, where Umesh's seat is
 
 > 1 G: box 3 "3. Point Rating (Quantitative): break job into weighted factors & sum points"
 
-N028 · In Point Rating, the bank lists compensable factors — Skill, Responsibility, Effort, and Working Conditions — gives each factor a weight, and scores Umesh's Cash Officer seat on each one. Add the points, and you get the seat's score.
+N028 · In Point Rating, the bank lists the key pay factors — called compensable factors: Skill, Responsibility, Effort, and Working Conditions — gives each factor a weight, and scores Umesh's Cash Officer seat on each one. Add the points, and you get the seat's score.
 
 > 1 N: "Compensable factors: Skill · Responsibility · Effort · Working Conditions → sum of points"
 
@@ -314,11 +314,11 @@ N068 · Above ten up to fifteen per cent pays ten days. Above fifteen per cent p
 
 > 1 M: rows 3–4 "> 10% to 15% = 10 days* · > 15% = 15 days*" [F6]
 
-N069 · Now spot the asterisk next to ten days and fifteen days. Suppose a bank grows its Operating Profit by twelve per cent, yet heavy bad-loan provisions push it into a Net Loss. Does staff still get ten days? Pause and think.
+N069 · Now watch one strict condition on ten days and fifteen days. Suppose a bank grows its Operating Profit by twelve per cent, yet heavy bad-loan provisions push it into a Net Loss. Do the staff still get ten days? Pause and think.
 
 > 1 N: "Operating Profit +12%, but Net Loss → do staff get 10 days, 5 days, or Nil?" · H: 5 s
 
-N070 · Five days. The third and fourth slabs — ten days and fifteen days — are payable only if the bank earns a Net Profit. When Operating Profit grows five per cent or more without a Net Profit, staff still receive the minimum second slab of five days.
+N070 · No — they get five days. The third and fourth slabs — ten days and fifteen days — are payable only if the bank earns a Net Profit. When Operating Profit grows five per cent or more without a Net Profit, staff still receive the minimum second slab of five days.
 
 > 1 B: safeguard badge "3rd & 4th slabs require Net Profit · ≥ 5% Op Profit + Net Loss → 5 days (2nd slab)" [F6]
 
