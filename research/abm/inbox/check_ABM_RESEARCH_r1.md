@@ -19,3 +19,8 @@
 - **Not confirmed**: "SFB PSL 60 %" (the PSL Directions give 60 % for UCBs; no SFB figure found there); "EWS / RFA threshold cut from Rs 50 crore to
   Rs 3 crore" as a 2025-26 change (only today's Rs 3 crore reporting line is read; when it changed is open).
 - **Do not open from the cloud**: 2 CVC PDFs, 3 India Code PDFs (a 7 KB web page comes back, not the Act). SEBI LODR: page opens, text not read. Gemini's own `[CHECK]` items stay open.
+
+## RECALLS r2, web pages (checked 2026-12-22): ACCEPTED as leads -> `recalls/recalls_web_r2.csv`
+1,807 rows from 21 pages (the 22nd is a practice quiz: 0), 10 exam cycles, 154 of 208 sub-topics touched. All links are ours; every figure given is on its page;
+16 random rows read by eye fit their page. 893 rows are only a topic name (`low`), 1,286 distinct wordings: the same exam is reported by several sites,
+so do not count rows as marks until the bank is de-duplicated. 35 old-syllabus rows have no id.
