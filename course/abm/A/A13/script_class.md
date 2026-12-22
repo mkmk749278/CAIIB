@@ -1,6 +1,6 @@
 # A13 · "One Morning at Three Desks: Expected Loss, Value at Risk, and Options" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_A13_r1.md`), corrected by Claude; every sum checked · blind listening r1 asked
+- Status: **c1.1 LOCKED (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_A13_r1.md`), corrected by Claude; every sum checked · blind listening r1: 8 / 8 / 9 / 9
 - Syllabus: A6.9, A6.10, A6.11. Facts with opened sources: `gemini_ABM_SCRIPT_A13_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module A · May / June 2027".
 - Story: Gomti Bank, Lucknow (illustrative), as in A01 and A02; case: Hooghly Commercial Bank, Kolkata: Subir, Anindita, Debashish.
@@ -24,7 +24,7 @@ N003 · Branch Manager Alka walks the floor before ten with three folders tucked
 
 N004 · Every single folder asks the same practical question in a different dress: how much money could this bank lose, or how should it price the risk before signing?
 
-> 4 B: Three-Desk Morning Board (5-row compact table) — Row 1: Credit Desk · Expected Loss = PD × LGD × EAD · Row 2: Treasury Desk · 1-Day VaR = Position × z × σ · Row 3: Multi-Day / Month→Day · × √t or ÷ √(trading days) · Row 4: Mean-Adjusted VaR · Position × (z·σ − μ) · Row 5: Options Desk · European Parity: C + K·e^(-rT) = P + S
+> 4 B: Three-Desk Morning Board (5-row compact table) — Row 1: Credit Desk · Expected Loss = PD × LGD × EAD · Row 2: Treasury Desk · 1-Day VaR = Position × z × σ · Row 3: Multi-Day / Month→Day · × √t or ÷ √(trading days) · Row 4: Mean-Adjusted VaR · Position × (z·σ − μ) · Row 5: Options Desk · European Parity: C + K·e⁻ʳᵀ = P + S
 
 N005 · By the end of this class, you will calculate credit Expected Loss without falling into the recovery-rate trap, compute one-day, multi-day, monthly-to-daily, and mean-adjusted Value at Risk on your basic exam calculator, and price European options using Put-Call Parity while keeping the five inputs of the classic option pricing model straight.
 
@@ -184,7 +184,7 @@ N042 · Hold this third hook whenever the horizon shrinks: month to day divides 
 
 N043 · Your turn on the basic calculator. A treasury book of twenty-five crore rupees has a monthly volatility of six per cent across twenty-five trading days. Find its one-day ninety-five per cent Value at Risk using z equal to one point six four five.
 
-> 43 C: "Learner Sum 3 · Position = ₹25 cr · Monthly σ = 6% (25 days) · 95% (z = 1.645) → Find 1-day VaR" · H: 10 s
+> 43 C: "Learner Sum 3 · Position = ₹25 cr · Monthly σ = 6% (25 days) · 95% (z = 1.645) → Find 1-day VaR" · H: 15 s
 
 N044 · Check your display. First scale volatility down from month to day: square root of twenty-five is five, so press zero point zero six, divide, five, equals zero point zero one two, or one point two per cent daily. Now press twenty-five, times, one point six four five, equals — forty-one point one two five — then times, zero point zero one two, equals zero point four nine three five crore rupees, or forty-nine point three five lakh rupees.
 
@@ -214,7 +214,7 @@ N050 · Your turn on the basic calculator. A portfolio is worth fifty thousand r
 
 > 50 C: "Learner Sum 4 · Position = ₹50,000 · μ = 8% (0.08) · σ = 15% (0.15) · 95% (z = 1.645) → Find 1-month VaR" · H: 15 s
 
-N051 · Check your display. Step one: press one point six four five, times, zero point one five, equals — zero point two four six seven five. Step two: press minus, zero point zero eight, equals — zero point one six six seven five. Step three: press times, fifty thousand, equals eight thousand three hundred thirty-seven rupees and fifty paise. For Farooq, subtracting the expected return keeps the bank from locking up excess risk capital on a portfolio that earns steady monthly carry.
+N051 · Check your display. Step one: press one point six four five, times, zero point one five, equals — zero point two four six seven five. Step two: press minus, zero point zero eight, equals — zero point one six six seven five. Step three: press times, fifty thousand, equals eight thousand three hundred thirty-seven rupees and fifty paise. For Farooq, subtracting the expected return keeps the bank from locking up excess risk capital on a portfolio that earns a steady monthly return.
 
 > 51 B: Calc tape — 1.645 × 0.15 = 0.24675 · − 0.08 = 0.16675 · × 50,000 = ₹8,337.50
 
@@ -240,13 +240,13 @@ N056 · Now comes the central equation at the options desk: Put-Call Parity. Con
 
 > 56 S: Farooq draws a balance scale on the options whiteboard · [F5]
 
-N057 · On the left pan, hold one European call option plus cash equal to the Present Value — written P V — of the strike price, which is K times the discount factor e to the minus r T. On the right pan, hold one European put option plus one unit of the underlying asset at today's spot price S.
+N057 · On the left pan, hold one European call option plus cash equal to the Present Value — written P V — of the strike price, which is K times the discount factor e to the minus r T that the exam question gives you as a decimal. On the right pan, hold one European put option plus one unit of the underlying asset at today's spot price S.
 
-> 57 B: Put-Call Parity Balance Scale — Left pan: C + K·e^(-rT) · Right pan: P + S · [F6]
+> 57 B: Put-Call Parity Balance Scale — Left pan: C + K·e⁻ʳᵀ · Right pan: P + S · [F6]
 
 N058 · At expiry, whether the market finishes above the strike or below the strike, both pans pay the exact same rupee amount. Therefore, to prevent risk-free arbitrage profit, both pans must cost the exact same amount today: Call price plus Present Value of strike equals Put price plus Spot price.
 
-> 58 C: "Put-Call Parity (European, no dividend): C + K·e^(-rT) = P + S" · [F6]
+> 58 C: "Put-Call Parity (European, no dividend): C + K·e⁻ʳᵀ = P + S" · [F6]
 
 N059 · Catch the fourth trap right here: Put-Call Parity holds as an exact equality for European options ONLY. If the options are American, the holder can exercise early, which breaks the clean balance between the two pans. Hold this fourth hook: parity balances European options only.
 
@@ -254,7 +254,7 @@ N059 · Catch the fourth trap right here: Put-Call Parity holds as an exact equa
 
 N060 · Let us work Kalpana's option quote on the basic calculator. A non-dividend stock trades today at a spot price of five hundred twenty rupees. A European call with a strike price of five hundred rupees costs forty-two rupees, and the discount factor e to the minus r T is given as zero point nine six. What is the fair price of the matching European put?
 
-> 60 N: "Teacher Sum 5 · S = ₹520 · K = ₹500 · C = ₹42 · e^(-rT) = 0.96 → Find European Put P"
+> 60 N: "Teacher Sum 5 · S = ₹520 · K = ₹500 · C = ₹42 · e⁻ʳᵀ = 0.96 → Find European Put P"
 
 N061 · Step one: find the Present Value of the strike price. Press five hundred, times, zero point nine six, equals — your display shows four hundred eighty rupees.
 
@@ -270,7 +270,7 @@ N063 · Let us check that a second way by weighing both pans of the scale: the l
 
 N064 · Your turn on the basic calculator. A non-dividend stock trades at a spot price of three hundred ten rupees. A European put with a strike price of three hundred rupees costs eight rupees, and the discount factor e to the minus r T is zero point nine five. Find the fair price of the matching European call.
 
-> 64 C: "Learner Sum 5 · S = ₹310 · K = ₹300 · P = ₹8 · e^(-rT) = 0.95 → Find European Call C" · H: 10 s
+> 64 C: "Learner Sum 5 · S = ₹310 · K = ₹300 · P = ₹8 · e⁻ʳᵀ = 0.95 → Find European Call C" · H: 15 s
 
 N065 · Check your display. First compute the Present Value of the strike: press three hundred, times, zero point nine five, equals two hundred eighty-five rupees. Next isolate the call on the balance scale — Call equals Put plus Spot minus Present Value of strike: press eight, plus, three hundred ten, equals — three hundred eighteen — then minus, two hundred eighty-five, equals thirty-three rupees. Check both pans: thirty-three plus two hundred eighty-five is three hundred eighteen, and eight plus three hundred ten is three hundred eighteen.
 
@@ -280,7 +280,7 @@ N066 · Finally, before we leave the options desk, Farooq pins one compact refer
 
 > 66 C: "Black–Scholes 5 Inputs (European, no dividend): 1. Spot price (S) · 2. Strike price (K) · 3. Time to maturity (T) · 4. Risk-free rate (r) · 5. Volatility (σ)" · [F7]
 
-N067 · Notice what is NOT one of those five inputs: the expected future growth rate of the stock does not enter the classic formula at all, because the pricing relies on risk-neutral hedging. Keep those exact five inputs clear for any quick objective question.
+N067 · Notice what is NOT one of those five inputs: the expected future growth rate of the stock does not enter the classic formula at all, because the pricing relies on hedging the payoff rather than guessing which way the stock will grow. Keep those exact five inputs clear for any quick objective question.
 
 > 67 N: "Note: Expected stock return is NOT an input; Volatility (σ) is the only unobservable input" · [F7]
 
@@ -322,13 +322,13 @@ N076 · Question four: Debashish checks a European call option with a strike pri
 
 > 76 C: "Case Q4 · European Call · Strike K = ₹100 · Spot at expiry S_T = ₹92 → Payoff?" · H: 5 s
 
-N077 · The payoff is zero rupees — never minus eight rupees. The near miss is subtracting one hundred from ninety-two and writing minus eight, forgetting that an option holder simply lets an out-of-the-money right expire worthless.
+N077 · The payoff is zero rupees — never minus eight rupees. The near miss is subtracting one hundred from ninety-two and writing minus eight, forgetting that an option holder simply lets a losing right expire worthless.
 
 > 77 N: "Call payoff = max(92 − 100, 0) = ₹0 (right without obligation)"
 
 N078 · Question five: a non-dividend stock trades at a spot price of four hundred ten rupees. A European call with a strike price of four hundred rupees trades at thirty-six rupees, and the discount factor e to the minus r T is zero point nine five. Using Put-Call Parity, find the fair price of the matching European put.
 
-> 78 C: "Case Q5 · S = ₹410 · K = ₹400 · C = ₹36 · e^(-rT) = 0.95 → Find European Put P" · H: 10 s
+> 78 C: "Case Q5 · S = ₹410 · K = ₹400 · C = ₹36 · e⁻ʳᵀ = 0.95 → Find European Put P" · H: 15 s
 
 N079 · Check your display. First compute the Present Value of the strike: press four hundred, times, zero point nine five, equals three hundred eighty rupees. Now press three hundred eighty, plus, thirty-six, equals — four hundred sixteen — then minus, four hundred ten, equals six rupees. Check both pans: thirty-six plus three hundred eighty equals four hundred sixteen, and six plus four hundred ten equals four hundred sixteen.
 

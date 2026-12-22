@@ -1,6 +1,6 @@
 # A17 · "How Wide Should the Net Be? Confidence Intervals for a Mean and a Proportion" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_A17_r1.md`), corrected by Claude; every sum checked · blind listening r1 asked
+- Status: **c1.1 LOCKED (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_A17_r1.md`), corrected by Claude; every sum checked · blind listening r1: 8 / 8 / 9 / 9
 - Syllabus: A7.4, A7.5, A7.6, A7.7 (and one card: Type I and Type II error). Facts with opened sources: `gemini_ABM_SCRIPT_A17_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module A · May / June 2027".
 - Story: Gomti Bank, Lucknow (illustrative), as in A01 and A02; case: Godavari Commercial Bank, Rajahmundry: Bhaskar, Anuradha, Madhukar.
@@ -10,7 +10,7 @@
 
 ## Warm-up
 
-N001 · Pick up the dish we left on the plate last time, and let us build a safety lane around it.
+N001 · Pick up the single point estimate we left on the table last time, and let us build a safety lane around it.
 
 > 1 S: "Gomti Bank, Lucknow morning desk"
 > 2 C: "Opening card: CAIIB Advanced Bank Management · Module A · Confidence Intervals for Mean & Proportion (IGNOU Unit 7 · IGNOU Unit 13) · May / June 2027"
@@ -207,9 +207,9 @@ N047 · Now pick up your basic exam calculator and try a mean Confidence Interva
 
 N048 · Dheeraj samples one hundred gold loans and finds a sample mean of sixty thousand rupees, with a known population Standard Deviation of fifteen thousand rupees; calculate the Standard Error, the ninety-five per cent Margin of Error, and the ninety-five per cent Confidence Interval.
 
-> 1 B: "Given: n = 100, x̄ = ₹60,000, σ = ₹15,000 | Find: SE, E (95%), 95% CI" · H: 10 s
+> 1 B: "Given: n = 100, x̄ = ₹60,000, σ = ₹15,000 | Find: SE, E (95%), 95% CI" · H: 15 s
 
-N049 · Let us check your calculator keys: press fifteen, divide by one hundred, press the square root key, press equals, and you get one point five—that is a Standard Error of one thousand five hundred rupees.
+N049 · Let us check your calculator keys, working in thousands: press fifteen, divide by one hundred, press the square root key, press equals, and you get one point five—that is a Standard Error of one thousand five hundred rupees.
 
 > 1 B: "Keys: 15 ÷ 100 √ = → SE = ₹1.50 thousand (₹1,500)"
 
@@ -261,7 +261,7 @@ N060 · Now it is your turn on the calculator with a clean set of numbers.
 
 N061 · Farooq inspects four hundred debit cards and finds two hundred and fifty-six are active on digital channels; find the sample proportion, the Standard Error of the proportion, and the ninety-five per cent Confidence Interval.
 
-> 1 B: "Given: n = 400, x = 256 active | Find: p̂, SE(p̂), 95% CI" · H: 10 s
+> 1 B: "Given: n = 400, x = 256 active | Find: p̂, SE(p̂), 95% CI" · H: 20 s
 
 N062 · Let us verify together: two hundred and fifty-six divided by four hundred gives a sample proportion of zero point six four, so one minus the proportion is zero point three six.
 
@@ -361,7 +361,7 @@ N084 · Before we move to our five-question case study, let us put one clean car
 
 > 1 C: "Error Card (2×2): Type I Error (α) vs Type II Error (β)"
 
-N085 · A Type One error occurs when you reject a null hypothesis that is actually true—a false alarm whose probability is alpha, matching the tail risk outside your confidence level.
+N085 · A Type One error occurs when you reject a starting assumption—called a null hypothesis—that is actually true: a false alarm whose probability is alpha, matching the tail risk outside your confidence level.
 
 > 1 G: "Type I Error (α): Reject a TRUE null hypothesis (False Alarm)"
 
