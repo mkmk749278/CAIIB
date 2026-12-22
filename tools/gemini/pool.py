@@ -190,7 +190,7 @@ def wake_claude(j):
     text = rc('cat', f"gd:{j['folder']}/{j['name']}", check=False)
     m = re.search(r'```json\s*(\{"action": "notify_claude".*?\})\s*```', text, re.S)
     if not m: return print(f"  {j['slug']}: the request asks for no wake-up")
-    job = json.loads(m[1]); slug = str(job.get('slug', ''))
+    job = json.loads(m[1]); slug = job['slug'] = re.sub(r'[^a-z0-9]+', '-', str(job.get('slug', '')).lower()).strip('-')  # the phone refuses an underscore
     if any(slug and f'_{slug}_notify' in f['Name'] and f['t'] >= j['answered'] - 120 for x in ('pending', 'running', 'done') for f in ls(f'{QUEUE}/{x}', '--max-age', '3h')): return
     job.update(verdict='DONE', doc_url=view(j['answer_id']), summary='Answer saved in Drive (wake-up sent by the pool).')
     put(f"{QUEUE}/pending/{dt.datetime.now(IST):%Y%m%d_%H%M}_{slug}_notify_claude.json", json.dumps(job))
