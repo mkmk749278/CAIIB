@@ -1,6 +1,6 @@
 # C09 · "Spotless on Thirty-First March, Cracked by Fifth April: Creative Accounting and Related-Party Transactions" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_C09_r1.md`), corrected by Claude; sums and rules checked · blind listening r1 asked
+- Status: **c1.1 (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_C09_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 7 / 7 / 8.5 / 7.5, fixed; r2 asked
 - Syllabus: C2.14, C2.15. Facts with opened sources: `gemini_ABM_SCRIPT_C09_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module C · May / June 2027".
 - Story: Bhima Bank, Kolhapur (illustrative), see story_C.md; case: Bhadravati Bank, Belagavi: Avinash, Usha; Malaprabha Cables Limited, Mr. Vasant.
@@ -22,15 +22,15 @@ N003 · Remember the puzzle from our previous class: what if a borrower's ratios
 
 > 1 N: "Previous puzzle: What if great ratios come from window dressing or sister-firm paper sales?"
 
-N004 · Today you get the direct answer: polished thirty-first March ratios mean very little until you check the bank statement five days later and test profit against real cash from operations.
+N004 · The answer is that thirty-first March ratios mean very little until you do two things: look at the bank statement five days later, and compare the profit with the cash that came in.
 
 > 1 C: "Answer: Test 31 March ratios against 5 April bank statements and Operating Cash Flow"
 
-N005 · Step up beside Omkar's desk in Kolhapur; today we learn how to read past a polished thirty-first March balance sheet.
+N005 · Omkar has not done either yet. Let us do both with him.
 
 > 1 C: "Goal: Spot creative accounting red flags · Apply Companies Act s. 2(76) & s. 188 · Check AS 18 & Ind AS 24"
 
-N006 · By the time we wrap up, you will spot the classic balance-sheet dressing tricks from the lender's side, tell who is and who is not a related party under Indian law, and test related-party deals for arm's-length fairness and proper approval.
+N006 · By the end, you will know the common tricks, who is a related party under Indian law and who is not, and how to tell whether a deal inside the family was fair and properly approved.
 
 > 1 M: "Today's path: 1. Window dressing → 2. Profit vs Cash & AS checks → 3. Who is a related party → 4. Section 188 & Round-trip sales"
 
@@ -76,19 +76,15 @@ N016 · One quick hundred-lakh deposit for four days artificially lifted the cur
 
 > 1 G: "31 March: 1.60 (dressed) vs 5 April: 1.20 (real)"
 
-N017 · Omkar frowns and asks Vaishali whether window dressing automatically means the borrower committed criminal fraud on day one.
+N017 · Omkar frowns. Does window dressing always mean the borrower has committed a crime? What would you say?
 
-> 1 S: Omkar asking Vaishali across the desk
+> 1 N: "Is every window dressing a crime?" · H: 5 s
 
-N018 · Vaishali shakes her head: creative accounting often stretches grey areas allowed inside accounting rules, whereas fraud means deliberate falsification of facts or forged documents.
+N018 · Not always. It often stays in the grey areas that accounting rules allow. Fraud is different: false facts on purpose, or forged papers.
 
 > 1 C: "Creative accounting = stretching grey areas · Fraud = deliberate falsification · Both distort credit risk"
 
-N019 · Let us check that distinction right away: does every act of window dressing immediately break criminal law on day one, or can it sit inside accounting grey areas while still misleading the lender?
-
-> 1 N: "Check: Always illegal on day one, or grey areas that still distort credit risk?" · H: 5 s
-
-N020 · It often sits inside accounting grey areas rather than outright forgery, yet for a credit officer both are dangerous because both hide the true repayment risk.
+N020 · For a credit officer both are dangerous, because both hide whether the loan can be repaid.
 
 > 1 G: "Correct: Grey areas vs forgery — both distort credit risk for the bank"
 
@@ -114,15 +110,11 @@ N025 · Next, Omkar checks the cash flow statement and freezes: net profit climb
 
 > 1 C: "Red Flag #1: Net Profit ↑ while Operating Cash Flow ↓ = paper profit / uncollected debtors"
 
-N026 · Why is that divergence the sharpest warning on any file? Because real sales bring real cash into the bank account, whereas paper sales only pile up unpaid debtors and unsold stock.
-
-> 1 B: "Real sales → Cash in bank · Paper sales → Bloated debtors & stock"
-
-N027 · Let us check that right here: if a borrower's net profit climbs sharply for two straight years while operating cash flow turns negative, what should a credit officer suspect first?
+N027 · Profit is up and cash from operations is negative. What should a credit officer suspect first?
 
 > 1 N: "Check: Net Profit up, Operating Cash Flow negative — what is the first warning?" · H: 5 s
 
-N028 · Suspect aggressive revenue booking or rising uncollectible debtors, because profit on paper is not turning into cash to repay the bank.
+N028 · Paper sales, or debtors who are not paying. Real sales bring cash into the bank account. Paper sales only pile up unpaid bills and unsold stock. That is why this is the sharpest warning on any file.
 
 > 1 G: "Correct: Aggressive revenue booking / fake or uncollectible debtors"
 
@@ -152,7 +144,7 @@ N034 · Under Accounting Standard twenty-nine on Provisions, Contingent Liabilit
 
 N035 · Let us pause for a quick two-part check on the standards you just met: which Accounting Standard governs revenue recognition, and which one governs provisions and contingent liabilities?
 
-> 1 C: "Two-part check: (1) Revenue Recognition = AS ? · (2) Provisions & Contingent Liabilities = AS ?" · H: 7 s
+> 1 C: "Two-part check: (1) Revenue Recognition = AS ? · (2) Provisions & Contingent Liabilities = AS ?" · H: 10 s
 
 N036 · Accounting Standard nine governs revenue recognition, and Accounting Standard twenty-nine governs provisions, contingent liabilities and contingent assets.
 
@@ -176,11 +168,19 @@ N040 · In the Companies Act, two thousand thirteen, Section two sub-section sev
 
 > 1 C: "Companies Act, 2013 — Section 2(76) Related Party: Directors, KMP & relatives · Partner firms · Private cos where director/relative is member/director · Public cos (>2% holding) · Holding/Subsidiary/Associate/Fellow Subsidiary"
 
-N041 · On the personal side, it covers a director or key managerial personnel and their relatives, any partnership firm where they are partners, and any private company where a director or his relative is a member or director.
+N041 · Start with the people. It covers the directors, and the top officers such as the managing director and the chief financial officer, whom the Act calls key managerial personnel. It covers their relatives too.
 
 > 1 N: "Key Managerial Personnel (KMP): MD, CEO, Manager, CFO, CS, Whole-time Director"
 
-N042 · On the corporate side, it covers holding, subsidiary, associate and fellow subsidiary companies, while for a public company a director or manager must be a director there and hold, along with relatives, more than two per cent of its paid-up share capital.
+N041a · Then the businesses those people are in. A partnership firm where a director, a manager or a relative is a partner. And a private company where any of them is a member or a director.
+
+> 1 N: "Their firms (partner) · their private companies (member or director)"
+
+N041b · A public company needs more. The director or manager must sit on its Board, and must also hold, with relatives, more than two per cent of its paid-up share capital.
+
+> 1 N: "Public company: on its Board AND holds > 2% with relatives"
+
+N042 · Last, the group itself: the holding company, the subsidiary, the associate, and a fellow subsidiary.
 
 > 1 B: "Private company: director/relative is member or director · Public company: director + >2% paid-up share capital with relatives · Associate: ≥20% voting power"
 
@@ -196,41 +196,29 @@ N043b · No. The Act has a closed list, and a brother-in-law is not on it. The s
 
 > 1 C: "Relatives (s. 2(77), Rule 4): HUF members · spouse · father · mother · son · son's wife · daughter · daughter's husband · brother · sister | brother-in-law ✗ · sister-in-law ✗"
 
-N044 · Now Omkar asks a classic beginner question: Bhima Bank lends money to Koyna Foundry, and Koyna Foundry also shares one independent director with another Kolhapur workshop — does that make Bhima Bank or that other workshop a related party?
+N044 · The net looks wide now, and Omkar wonders about two everyday links. Bhima Bank lends to Koyna Foundry. And one of the foundry's directors also sits on the Board of another workshop. Is the bank a related party? Is the workshop?
 
-> 1 S: Omkar pointing to Bhima Bank's name and an independent director's name on the file
+> 1 C: "Lending bank → related? · Shares one director → related?" · H: 8 s
 
-N045 · Vaishali says: the exam likes this one, so read which rule book the question names. She opens Indian Accounting Standard twenty-four, called Ind AS twenty-four, on Related Party Disclosures, alongside Accounting Standard eighteen.
+N045 · It depends on which rule book the question names, Vaishali says, and the exam likes that. She opens two accounting standards first: Ind AS twenty-four, and Accounting Standard eighteen. Both are called Related Party Disclosures.
 
 > 1 C: "Ind AS 24 (Para 11) & AS 18 (Para 4) — NOT Related Parties by themselves: 1. Two entities sharing only one common director · 2. Co-venturers sharing joint control · 3. Providers of finance (lenders) · 4. Trade unions · 5. Public utilities · 6. Single major customer/supplier (economic dependence alone)"
 
-N046 · Ind AS twenty-four states plainly that certain everyday relationships are not related parties simply by virtue of normal dealings, even if they hold strong influence over the business.
+N046 · Ind AS twenty-four says that ordinary business ties do not make two parties related.
 
 > 1 N: "Hook: Lender, union, utility, one shared director — not related by themselves"
 
-N047 · Specifically, two companies are not related parties merely because they share one common director, and two co-venturers are not related merely because they share joint control of a joint venture.
+N047 · So two companies are not related merely because they share one director. Two partners in a joint venture are not related merely because they control it together.
 
 > 1 B: "Not related: One common director alone · Two co-venturers alone"
 
-N048 · Likewise, a provider of finance such as a lending bank, a trade union, a public utility like an electricity board, or a single big customer or supplier is not a related party merely because of normal dealings or economic dependence.
+N048 · A bank that lends in the normal course is not a related party either. Nor is a trade union, or a public utility such as the electricity board, or one big customer or supplier.
 
 > 1 G: "Not related: Lenders · Trade unions · Public utilities · Major customer/supplier (normal dealings)"
 
-N049 · Let us check both of those traps right now: first, are two companies automatically related parties under Ind AS twenty-four simply because they share one common director?
-
-> 1 C: "Check 1: Two companies share only one common director — automatically related under Ind AS 24?" · H: 5 s
-
-N050 · No, under Ind AS twenty-four a common director alone is not enough. The Companies Act is stricter: a private company where our director also sits on the Board is a related party there. So first see which of the two the question names.
+N050 · But the Companies Act is stricter on the shared director. If that workshop is a private company and our director sits on its Board, it is a related party there. So first see which of the two the question names.
 
 > 1 G: "Correct: NOT related merely because of one common director (Ind AS 24 para 11(a))"
-
-N051 · Second check: does Bhima Bank automatically become a related party of Koyna Foundry simply because it provides working capital finance?
-
-> 1 C: "Check 2: Is a lending bank automatically a related party under Ind AS 24?" · H: 5 s
-
-N052 · No — providers of finance in the course of their normal lending dealings are explicitly excluded under Ind AS twenty-four and Accounting Standard eighteen.
-
-> 1 G: "Correct: Providers of finance are NOT related parties in normal dealings"
 
 ## Chapter Four: Section One Eighty-Eight, Disclosures, and Round-Trip Sales
 
@@ -242,7 +230,7 @@ N054 · Careful here — this is one of the commonest exam misconceptions. A tra
 
 > 1 C: "Key Rule: Related-party deals are NOT illegal — they must be fair (arm's length) and disclosed"
 
-N055 · Under Section one hundred eighty-eight of the Companies Act, two thousand thirteen, seven categories of related-party contracts — covering goods, property, leasing, services and special appointments shown in the list — require Board of Directors approval by resolution at a Board meeting.
+N055 · Section one hundred eighty-eight of the Companies Act lists seven kinds of related-party contracts, from buying and selling goods to renting property and taking services. The full list is on the board. Each of them needs the Board's approval, by a resolution at a Board meeting.
 
 > 1 N: "Companies Act s. 188(1): Board resolution needed for 7 RPT categories (goods, property, leasing, services, agent, office of profit, underwriting)"
 
@@ -258,11 +246,15 @@ N058 · What if a deal is not at arm's length or not in the ordinary course of b
 
 > 1 C: "Rule 15(3) Shareholder Approval Limits (Ordinary Resolution; preceding audited year): Goods/Services/Leasing ≥10% of Turnover · Property ≥10% of Net Worth · Office of profit >₹2.5L/month · Underwriting >1% of Net Worth"
 
-N059 · Then the company must also take prior approval of the shareholders by an ordinary resolution, and any shareholder who is a related party is barred from voting on that resolution unless ninety per cent or more of the members are relatives of the promoters or related parties. In a private company this voting bar does not apply.
+N059 · Then the shareholders must approve it first, by an ordinary resolution. That means a simple majority.
 
 > 1 B: "Above Rule 15 limits: Prior Shareholders' Ordinary Resolution · Interested related-party member cannot vote"
 
-N060 · The key limits to remember are ten per cent or more of turnover for goods, leasing or services, ten per cent or more of net worth for buying or selling property, and monthly pay exceeding two and a half lakh rupees for appointing a related party to an office or place of profit.
+N059a · A shareholder who is a related party cannot vote on it. There are two exceptions. A private company does not have this bar. Nor does a company where ninety per cent or more of the members are relatives of the promoters or related parties.
+
+> 1 C: "Related shareholder cannot vote — except: private company · 90% or more members related"
+
+N060 · Now the limits. For goods, leasing and services: ten per cent or more of turnover. For property: ten per cent or more of net worth. For giving a related party a paid post, which the Act calls an office or place of profit: monthly pay above two and a half lakh rupees.
 
 > 1 C: "Key Limits: Goods/Leasing/Services ≥10% Turnover · Property ≥10% Net Worth · Office of Profit >₹2.5L/month · Underwriting >1% Net Worth"
 
@@ -286,25 +278,17 @@ N065 · Three thousand times ten per cent equals three hundred lakh rupees, conf
 
 > 1 B: "Keys: 3000 × 10 % = 300L (check: 3000 ÷ 10 = 300L) · ₹360L ≥ ₹300L (12% of turnover) → Prior Shareholders' Ordinary Resolution required"
 
-N066 · Now here is the subtle point every credit officer must remember: even when a related-party deal is in the ordinary course of business and at arm's length, so it skips Section one hundred eighty-eight approval, it still cannot be hidden.
+N066 · Now take the opposite case. The sale is in the ordinary course of business and at a true market price, so Section one hundred eighty-eight needs no approval. Can the company leave that sale out of the notes to its accounts?
 
-> 1 G: "Hook: Ordinary course + arm's length skips s. 188, NEVER AS 18 / Ind AS 24 disclosure"
+> 1 C: "Ordinary course + arm's length → skip the AS 18 note?" · H: 6 s
 
-N067 · Under Accounting Standard eighteen on Related Party Disclosures, wherever control exists — such as between a holding company and its subsidiary — the company must disclose the party's name and relationship even if zero transactions happened during the year.
+N067 · No. The approval is excused, the disclosure is not. Accounting Standard eighteen goes even further. Where one company controls another, the name and the relationship must be shown even if there was no deal at all that year.
 
 > 1 N: "AS 18 (Para 21): Where control exists, disclose name & relationship even with ZERO transactions"
 
-N068 · And whenever transactions do take place, the company must disclose the party's name, relationship, nature and volume of transactions, and year-end outstanding balances and doubtful debt provisions — with any single deal above ten per cent of that transaction type disclosed separately as material.
+N068 · Where there were deals, the notes must show the party's name, the relationship, what kind of deals and how large, and what is still unpaid at the year end. A deal above ten per cent of all deals of that type is shown separately.
 
 > 1 C: "AS 18 (Para 23 & 27): Disclose name, relationship, nature, volume, year-end balances & provisions · Single RPT >10% of same type = material (disclose separately)"
-
-N069 · Let us check that rule right now: if a borrower sells goods to a sister concern in the ordinary course of business and at true market price, can the borrower leave that transaction out of its Accounting Standard eighteen disclosures?
-
-> 1 C: "Check: Ordinary course + arm's length — can the borrower skip AS 18 disclosure?" · H: 5 s
-
-N070 · No — arm's-length and ordinary-course status only exempts the deal from Section one hundred eighty-eight Board and shareholder consent, never from Accounting Standard eighteen disclosure in the financial statements.
-
-> 1 G: "Correct: AS 18 disclosure is still mandatory even for arm's-length deals"
 
 N071 · Finally, Faizan walks back in from the field with the clincher: Sahyadri Castings has no factory of its own, and Koyna Foundry's three hundred sixty lakh rupee sale to Sahyadri Castings was matched by a nearly identical purchase of scrap iron from a third firm linked to the same family, with no trucks ever leaving the gate.
 
@@ -328,7 +312,7 @@ N075 · Let us move to a fresh credit desk — Bhadravati Bank in Belagavi — w
 
 > 1 S: Bhadravati Bank, Belagavi · Avinash & Usha reviewing Malaprabha Cables Ltd
 
-N076 · Keep these four facts in mind as we work through five exam-style questions: first, Malaprabha's profit and loss account reports net sales of four thousand lakh rupees, while its annual GST filings show only three thousand lakh rupees.
+N076 · Four facts before the five questions, and they stay on the board. First, Malaprabha's profit and loss account reports sales of four thousand lakh rupees. Its GST filings for the year show three thousand lakh.
 
 > 1 C: "Malaprabha Cables (Belagavi) · Fact 1: P&L Sales = ₹4,000L · GST Filings = ₹3,000L"
 
@@ -340,13 +324,13 @@ N078 · Third, against its audited turnover of four thousand lakh rupees, Malapr
 
 > 1 C: "Fact 3: Non-arm's-length service contract = ₹480L with spouse's firm (Turnover = ₹4,000L)"
 
-N079 · Fourth, Malaprabha sold five hundred lakh rupees of finished cables to a sister concern and bought five hundred lakh rupees of copper back through a friendly dealer with no factory movement, while its local electricity utility supplies all its power and has an overdue bill.
+N079 · Fourth, Malaprabha sold five hundred lakh rupees of finished cables to a sister concern and bought five hundred lakh rupees of copper back through a friendly dealer with no goods moving. One side detail: its electricity utility supplies all its power, and has a bill overdue.
 
 > 1 C: "Fact 4: ₹500L closed-loop cable/copper invoices (no goods moved) · Local electricity utility has overdue bill"
 
 N080 · Question one, using your basic calculator: with reported profit and loss sales of four thousand lakh rupees and GST filings of three thousand lakh rupees, what percentage of Malaprabha's reported sales is missing from its GST returns?
 
-> 1 C: "Case Q1: P&L Sales ₹4,000L vs GST ₹3,000L — percentage gap?" · H: 10 s
+> 1 C: "Case Q1: P&L Sales ₹4,000L vs GST ₹3,000L — percentage gap?" · H: 15 s
 
 N081 · Subtract three thousand from four thousand to get a gap of one thousand lakh rupees, then divide one thousand by four thousand and multiply by one hundred to get twenty-five per cent; checking back, twenty-five per cent of four thousand is one thousand.
 
@@ -358,7 +342,7 @@ N082 · The near miss is dividing one thousand by three thousand to get thirty-t
 
 N083 · Question two: when Malaprabha parks one hundred eighty lakh rupees of routine machine repair bills inside fixed assets, what is this creative accounting trick called, and how does it distort both profit and net worth?
 
-> 1 C: "Case Q2: Parking ₹180L routine repairs in Fixed Assets — name the trick & its effect" · H: 7 s
+> 1 C: "Case Q2: Parking ₹180L routine repairs in Fixed Assets — name the trick & its effect" · H: 10 s
 
 N084 · It is called capitalising routine revenue expenses as fixed assets, and it artificially inflates both current-year net profit and net worth by keeping expenses out of the profit and loss account.
 
@@ -370,7 +354,7 @@ N085 · Do not mix it up with under-providing depreciation, which keeps a genuin
 
 N086 · Question three: Malaprabha signed a non-arm's-length service contract of four hundred eighty lakh rupees with Mister Vasant's wife's firm against audited turnover of four thousand lakh rupees — under Section one hundred eighty-eight and its rules, what approval is needed beyond the Board, and who is barred from voting?
 
-> 1 C: "Case Q3: ₹480L non-arm's-length services vs ₹4,000L turnover — what approval & who cannot vote?" · H: 10 s
+> 1 C: "Case Q3: ₹480L non-arm's-length services vs ₹4,000L turnover — what approval & who cannot vote?" · H: 15 s
 
 N087 · Ten per cent of four thousand lakh rupees is four hundred lakh rupees, and four hundred eighty lakh rupees is twelve per cent of turnover, crossing the ten per cent limit for services; so prior shareholders' approval by an ordinary resolution is required, and any related-party shareholder is barred from voting.
 
@@ -406,7 +390,7 @@ N094 · Avoid falling for the economic-dependence trap: supplying one hundred pe
 
 ## Chapter Six: Past-Exam Style Rapid Round
 
-N095 · Let us run six quick exam-style questions on rules we have not tested yet.
+N095 · Usha has her answers. Six quick questions now, on rules we have not tested yet.
 
 > 1 C: "Rapid Exam Round — 6 Fresh Questions"
 
@@ -460,9 +444,9 @@ N107 · No — both Accounting Standard eighteen and Ind AS twenty-four explicit
 
 ## Closing Recall and Next Step
 
-N108 · Before we close Koyna Foundry's file, pause and name four things from memory: the one cash-flow warning that exposes paper profit, the two conditions that exempt a related-party deal from Section one hundred eighty-eight approval, and one party explicitly excluded under Ind AS twenty-four.
+N108 · Name four things from memory: the one cash-flow warning that exposes paper profit, the two conditions that exempt a related-party deal from Section one hundred eighty-eight approval, and one party explicitly excluded under Ind AS twenty-four.
 
-> 1 C: "Recall from memory: 1. Profit vs Cash warning · 2–3. Two s. 188 carve-out conditions · 4. One Ind AS 24 exclusion" · H: 8 s
+> 1 C: "Recall from memory: 1. Profit vs Cash warning · 2–3. Two s. 188 carve-out conditions · 4. One Ind AS 24 exclusion" · H: 15 s
 
 N109 · Net profit rising while operating cash flow falls warns of paper profit; ordinary course of business plus arm's-length pricing exempts a deal from Section one hundred eighty-eight consent though never from Accounting Standard eighteen disclosure; and a shared director, lender, trade union, public utility or single major customer is not automatically a related party.
 
