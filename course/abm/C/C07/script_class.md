@@ -1,6 +1,6 @@
 # C07 · "From the Past Year to the Next One: Projected Statements, Purpose of Analysis, and Rearranging for CMA" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 (23 Dec 2026)** · from Gemini r2 (`research/abm/inbox/gemini_ABM_SCRIPT_C07_r2.md`), corrected by Claude; sums and rules checked · blind listening r1 asked
+- Status: **c1.1 LOCKED (23 Dec 2026)** · from Gemini r2 (`research/abm/inbox/gemini_ABM_SCRIPT_C07_r2.md`), corrected by Claude; sums and rules checked · blind listening r1: 8 / 9 / 9 / 9, fixed
 - Syllabus: C2.6 to C2.8 (projections, CMA). Facts with opened sources: `gemini_ABM_SCRIPT_C07_r2_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module C · May / June 2027".
 - Story: Bhima Bank, Kolhapur (illustrative), see story_C.md; case: Hagari Grameen Bank, Sindhanur: Basavaraj, Girija; Vijayanagara Agro Mills Private Limited, Mr. Lingaraj.
@@ -26,9 +26,9 @@ N004 · Let us step right into Bhima Bank in Kolhapur, where Vaishali has just o
 
 > 1 C: "S: Vaishali at credit desk, Omkar leaning over the file, Tejal seated across with her ledger · N: Sarang Pumps Private Limited"
 
-N005 · The folder carries next year's projected accounts. On the very first page, sales jump by forty-five per cent, and stock holding shrinks from sixty days down to twenty days.
+N005 · The folder carries next year's projected accounts. On the very first page, sales jump by forty-five per cent, and stock holding shrinks from forty-six days down to twenty days.
 
-> 1 C: "C: Sarang Pumps Sunny Projection Card — Sales +45% · Stock 60d → 20d · Fresh owner capital ₹0 · G: amber warning border"
+> 1 C: "C: Sarang Pumps Sunny Projection Card — Sales +45% · Stock 46d → 20d · Fresh owner capital ₹0 · G: amber warning border"
 
 N006 · And at the bottom of the sheet, the owners bring in no fresh capital at all.
 
@@ -90,9 +90,9 @@ N019 · Those confirmed orders and a realistic second shift support part of the 
 
 > 1 C: "B: Cross out +45% on board, write 'verify against capacity & orders'"
 
-N020 · Now move to the second guess on the sheet: stock holding dropping from sixty days all the way down to twenty days.
+N020 · Now move to the second guess on the sheet: stock holding dropping from forty-six days all the way down to twenty days.
 
-> 1 C: "C: Sarang Pumps Guess 2 — Stock days: 60d → 20d? (Actual last year: stock 46d, debtors 41d)"
+> 1 C: "C: Sarang Pumps Guess 2 — Stock days: 46d → 20d? (Debtors last year: 41d)"
 
 N021 · Why would a borrower show super-fast stock and debtors in a projection? Because fewer days of stock and debtors make the working-capital gap look tiny and the cash balance look rich.
 
@@ -148,7 +148,7 @@ N033 · Suppose a unit projects sales of one thousand lakh, variable costs of se
 
 > 1 C: "B: Write 1,000 − 700 − 200 = 100"
 
-N034 · Subtract both costs from sales, and the base profit is one hundred lakh. That leaves thirty paise of contribution on every rupee of sales to cover fixed costs and profit.
+N034 · Sales minus variable costs leaves three hundred lakh. That is called the contribution: thirty paise on every rupee of sales. Take away the fixed costs of two hundred lakh, and the profit is one hundred lakh.
 
 > 1 C: "N: Contribution = ₹1,000L − ₹700L = ₹300L (30% of sales)"
 
@@ -222,7 +222,7 @@ N051 · You need not learn the form numbers. What matters in the exam and at the
 
 > 1 C: "C: Focus on the 4 banker moves — not CMA form numbers"
 
-N052 · Three of those moves were already taught in our earlier Balance Sheet class. Let us do a quick recall, and I want you to answer before I reveal each move.
+N052 · You already know three of those moves from our balance sheet class. Say each one yourself before I show it.
 
 > 1 C: "C: 1-Minute Recall from C05 — 3 moves you already know"
 
@@ -340,7 +340,7 @@ N080 · Let us walk through five sharp questions that Girija and Basavaraj must 
 
 > 1 C: "M: 5 Case Questions — 1. Weakest guess · 2. Extra debtors rupee cost · 3. Raw-grain cost stress · 4. What to ask Lingaraj · 5. Which figures to sanction on"
 
-N081 · Question one: looking at the board, which guesses in Lingaraj's projection fail first, and why?
+N081 · Question one: which guesses in Lingaraj's projection fail first, and why?
 
 > 1 C: "C: Q1 — Which guesses fail first, and why?" · H: 8 s
 
@@ -358,7 +358,7 @@ N084 · Next is a pure calculator sum. Suppose sales do reach one thousand four 
 
 N085 · If buyers keep paying in seventy-five days instead of thirty days, how many extra lakh rupees get stuck in debtors? Work it out carefully.
 
-> 1 C: "C: Q2 — 75d vs 30d debtors → Extra ₹ stuck?" · H: 15 s
+> 1 C: "C: Q2 — 75d vs 30d debtors → Extra ₹ stuck?" · H: 25 s
 
 N086 · Let us check step by step. First, divide one thousand four hundred forty lakh by three hundred sixty days: that gives four lakh of sales per day.
 
@@ -376,7 +376,7 @@ N089 · Think about what Girija just uncovered: a single hopeful change in the d
 
 > 1 C: "G: Circle ₹180L hidden cash gap"
 
-N090 · Now run a what-if cost stress on Lingaraj's sheet. Keep his projected sales and fixed costs from the board, but suppose grain prices push variable costs of one thousand lakh up by six per cent. What is the new stressed profit?
+N090 · Now run a what-if cost stress on Lingaraj's sheet. Keep his sales and fixed costs the same, but suppose grain prices push variable costs of one thousand lakh up by six per cent. What is the new stressed profit?
 
 > 1 C: "C: Q3 — Base Profit ₹150L · Variable Costs ₹1,000L rise by 6% → Stressed Profit?" · H: 12 s
 

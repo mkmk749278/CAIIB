@@ -1,6 +1,6 @@
 # ABM Script — Financial Statements: Balance Sheet and Profit & Loss (r2)
 
-- Status: **c1 (23 Dec 2026)** · from Gemini r2 (`research/abm/inbox/gemini_ABM_SCRIPT_C05_r2.md`), corrected by Claude; sums and rules checked · blind listening r1 asked
+- Status: **c1.1 LOCKED (23 Dec 2026)** · from Gemini r2 (`research/abm/inbox/gemini_ABM_SCRIPT_C05_r2.md`), corrected by Claude; sums and rules checked · blind listening r1: 8 / 8 / 9 / 9, fixed
 - Syllabus: C2.1 to C2.5 (reading the accounts). Facts with opened sources: `gemini_ABM_SCRIPT_C05_r2_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module C · May / June 2027".
 - Story: Bhima Bank, Kolhapur (illustrative), see story_C.md; case: Swarnamukhi Mercantile Bank, Nellore: Harish, Swathi; Simhapuri Auto Forgings Private Limited, Mr. Subbarao.
@@ -122,7 +122,7 @@ N027 · Omkar answers that preliminary expenses are old company-formation costs 
 
 > 27 N: "Preliminary Expenses = Fictitious asset · Past cost, no real asset"
 
-N028 · Together, goodwill and preliminary expenses total one hundred fifty lakh rupees.
+N028 · Goodwill is an intangible asset: it is there, but you cannot touch it or sell it alone. Preliminary expenses are a fictitious asset: money already spent. Together they total one hundred fifty lakh rupees.
 
 > 28 N: "Intangibles + Fictitious Assets = ₹120L + ₹30L = ₹150 lakh"
 
@@ -166,13 +166,13 @@ N038 · Without that signed letter, the promoter could pull his money out the da
 
 > 38 N: "With letter → Quasi-Equity (add to TNW) | Without letter → Outside Liability"
 
-N039 · Quick check before we move on: suppose a borrower creates a forty-lakh-rupee revaluation reserve after a fresh land valuation — does that increase Tangible Net Worth, and why?
+N039 · Quick check before we move on: one company revalues its land and adds forty lakh to its books. Another brings in forty lakh of cash as fresh share capital. Whose Tangible Net Worth goes up?
 
-> 39 N: "Check: Does ₹40L land revaluation reserve raise TNW? · H: 5 s"
+> 39 N: "₹40L land revaluation · ₹40L fresh share capital → whose TNW rises? · H: 5 s"
 
-N040 · No, it does not change TNW at all, because a revaluation reserve is only a paper gain and never represents real cash contributed or earned.
+N040 · Only the second. Real cash came in there. In the first, only a number on paper changed.
 
-> 40 N: "Answer: No — paper gain only, excluded from TNW"
+> 40 N: "Answer: only the fresh capital — revaluation is excluded"
 
 ## Chapter 3 — Strikes Three and Four: The Working Capital Squeeze
 
@@ -192,7 +192,7 @@ N044 · Faizan, the field officer who checked Sarang Pumps' ledgers yesterday, o
 
 > 44 N: "Faizan's field note: Ageing of debtors"
 
-N045 · Inside that five hundred lakh of current assets sit sixty lakh rupees of customer receivables that have been overdue for nine months.
+N045 · Inside that five hundred lakh of current assets sit sixty lakh rupees of customer receivables that have been overdue for nine months. Banks stop counting a debtor as current after six months.
 
 > 45 N: "₹60 lakh debtors overdue > 6 months (stuck 9 months)"
 
@@ -290,13 +290,9 @@ N068 · A small borrower shows current assets of five lakh rupees and current li
 
 > 68 N: "Given: Reported CA = ₹5.0L | Reported CL = ₹3.0L"
 
-N069 · First, find the reported NWC and NWC Ratio; then suppose fifty thousand rupees of term-loan instalments due in six months was hidden in long-term debt — find the adjusted NWC and adjusted NWC Ratio.
+N069 · First, find the reported NWC and NWC Ratio; then suppose fifty thousand rupees of term-loan instalments due in six months was hidden in long-term debt — find the adjusted NWC and the adjusted ratio. Pause the video if you need more time.
 
-> 69 N: "Find: (1) Reported NWC & Ratio · (2) Adjusted NWC & Ratio (if ₹0.5L due in 6m) · H: 15 s"
-
-N070 · Take your time and pause the video if you need a few extra seconds on the keys.
-
-> 70 N: "Pause if needed · Basic calculator keys: − , + , ÷ , ×"
+> 69 N: "Find: (1) Reported NWC & Ratio · (2) Adjusted NWC & Ratio (if ₹0.5L due in 6m) · H: 20 s"
 
 N071 · Let us check both parts together: first, five minus three gives a reported NWC of two lakh rupees, and two divided by five times one hundred equals forty per cent.
 
@@ -424,7 +420,7 @@ N100 · Separately, the accountant also booked a one-time profit of sixty lakh r
 
 N101 · Pause the video if you need longer, and find three numbers from the core business alone: Core EBITDA, Core PAT, and Core Cash Accruals.
 
-> 101 N: "Find: Core EBITDA · Core PAT · Core Cash Accruals · H: 15 s"
+> 101 N: "Find: Core EBITDA · Core PAT · Core Cash Accruals · H: 25 s"
 
 N102 · Let us check the keys step by step: one thousand minus six hundred fifty gives gross profit of three hundred fifty lakh, and minus one hundred forty gives Core EBITDA of two hundred ten lakh rupees.
 
@@ -476,11 +472,11 @@ N113 · With the signed subordination letter, the one hundred lakh qualifies as 
 
 > 113 N: "Answer Q1: With letter = ₹850L (Quasi-Equity) | Without letter = ₹750L"
 
-N114 · The near miss is treating Subbarao's verbal promise as equity without a signed non-withdrawal letter, which leaves the bank exposed if he pulls his cash out during a downturn.
+N114 · The mistake is to treat Subbarao's verbal promise as equity without a signed non-withdrawal letter, which leaves the bank exposed if he pulls his cash out during a downturn.
 
 > 114 N: "Near miss: Verbal assurance ≠ Quasi-Equity"
 
-N115 · Second, on the working capital sheet standing on the board, reported current assets are four hundred sixty lakh, including sixty lakh of debtors overdue for nine months.
+N115 · Second, on Simhapuri's working capital sheet, reported current assets are four hundred sixty lakh, including sixty lakh of debtors overdue for nine months.
 
 > 115 N: "Reported CA: ₹460L (includes ₹60L debtors overdue 9 months)"
 
@@ -608,9 +604,9 @@ N145 · EBITDA, because depreciation and amortisation have not yet been subtract
 
 ## Closing Recall and Next Step
 
-N146 · Before we close the Kolhapur folder, pause and pull four things straight from your own memory: what do we strip out for TNW, what two lines shift for Adjusted NWC, what do we drop from EBITDA, and what do we add back to PAT for Cash Accruals?
+N146 · Four things from your own memory: what do we strip out for TNW, what two lines shift for Adjusted NWC, what do we drop from EBITDA, and what do we add back to PAT for Cash Accruals?
 
-> 146 N: "Recall 4 checks from memory · H: 8 s"
+> 146 N: "Recall 4 checks from memory · H: 20 s"
 
 N147 · Check yourself: strip intangibles, fictitious assets, and revaluation reserves for TNW; remove debtors past six months and add twelve-month loan instalments for Adjusted NWC; drop one-off non-operating gains from EBITDA; and add depreciation back to PAT for Cash Accruals.
 

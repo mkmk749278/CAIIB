@@ -1,6 +1,6 @@
 # A22 · "Four Corners, One Best Mix: Linear Programming with a Graph" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1.1 (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_A22_r1.md`), corrected by Claude; every sum checked · blind listening r1: 7.5 / 8 / 9 / 8.5, fixed; r2 asked
+- Status: **c1.2 LOCKED (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_A22_r1.md`), corrected by Claude; every sum checked · blind listening r1: 7.5 / 8 / 9 / 8.5, fixed; r2: 9 / 8.5 / 9 / 9
 - Syllabus: A8.1. Facts with opened sources: `gemini_ABM_SCRIPT_A22_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module A · May / June 2027".
 - Story: Gomti Bank, Lucknow (illustrative), as in A01 and A02; case: Kshipra Bank, Ujjain: Devendra, Meenakshi, Harsh.
@@ -182,7 +182,7 @@ N043 · For X plus Y equals fifty, putting Y as zero gives X equals fifty, and p
 
 > 1 B: "Line 2 intercepts: (50, 0) and (0, 50). Axis corners: (0,0), (40,0), (0,50)."
 
-N044 · Notice why fifty comma zero and zero comma eighty are left out: fifty comma zero breaks the appraisal cap of eighty hours, and zero comma eighty breaks the documentation cap of fifty hours. The near miss is testing an outer intercept like fifty comma zero that violates the other constraint.
+N044 · Notice why fifty comma zero and zero comma eighty are left out: fifty comma zero breaks the appraisal cap of eighty hours, and zero comma eighty breaks the documentation cap of fifty hours. The common slip is testing an outer intercept like fifty comma zero that violates the other constraint.
 
 > 1 G: "Warning: Outer intercepts (50,0) and (0,80) are OUTSIDE the feasible region!"
 
@@ -350,7 +350,7 @@ N085 · At forty comma zero: sixty times forty equals two thousand four hundred.
 
 > 1 B: "Q5 Calc: (40,0) -> 2,400 | (20,30) -> 1,200 + 1,200 = 2,400 (TIE!)."
 
-N086 · Because the objective line sixty X plus forty Y now has the same slope as the binding valuation wall three X plus two Y equals one hundred twenty, both corners tie at twenty four lakh rupees. That is multiple optimal solutions — every mix on the line segment between twenty comma thirty and forty comma zero earns the same twenty four lakh rupees.
+N086 · Because the objective line sixty X plus forty Y now has the same slope as the valuation wall, the one that is fully used, three X plus two Y equals one hundred twenty, both corners tie at twenty four lakh rupees. That is multiple optimal solutions — every mix on the line segment between twenty comma thirty and forty comma zero earns the same twenty four lakh rupees.
 
 > 1 G: "Q5 Answer: Multiple optimal solutions along the edge from (20,30) to (40,0)."
 
