@@ -1002,3 +1002,4 @@ full DRM $99 a month. DRM only if copying becomes a real loss: nothing stops a s
 
 **Order.** Preview with ten questions (done 2026-12-22) → full 100-question paper across all four modules, independently reviewed (done 2026-12-22) →
 web address and hosting (owner's go) → login, only once there is something to save across devices.
+- **ABM voice page (2026-12-22, private):** https://claude.ai/artifact/5LKfeuCjvswX8LRTmYaDPz, slug 2317309b-6c80-4de5-81dc-b3c8d2491dfd: the BFM page's copy buttons and ticks, locked ABM classes only. At each lock: copy its live ticks (index.html, `<script id="state">`) into a JSON file, run `tools/voice/voice_artifact/build.py <state.json> abm <folder with course/abm>`, publish `.cache/voice_artifact_abm/`. The owner drops the takes in Drive `ABM/<ID>/voice/part_N.mp3`.
