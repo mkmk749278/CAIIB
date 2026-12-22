@@ -127,7 +127,7 @@ N028 · Now pick up your basic calculator and try a four-loan batch yourself.
 
 N029 · Out of four independent loans, each has a zero point two zero chance of late payment and a zero point eight zero chance of timely payment; find the probability of zero late loans, exactly one late loan, at least one late loan, and at most one late loan.
 
-> 1 B: "Given: n = 4, p = 0.20, q = 0.80 | Find: P(0), P(1), P(≥1), P(≤1) | H 15 s"
+> 1 B: "Given: n = 4, p = 0.20, q = 0.80 | Find: P(0), P(1), P(≥1), P(≤1)" · H: 15 s
 
 N030 · Check your display step by step: P of zero is zero point eight to the fourth power—zero point eight times zero point eight is zero point six four, times zero point six four gives zero point four zero nine six; so P of at least one is one minus zero point four zero nine six, equal to zero point five nine zero four.
 
@@ -185,7 +185,7 @@ N042 · Check it forward: twenty times zero point three zero is six, and six tim
 
 N043 · Your turn on the calculator: a Binomial distribution has a Mean of eight and a Variance of four point eight; find q, p, and n.
 
-> 1 B: "Learner Sum 2: Mean = 8, Var = 4.8 | Find: q, p, n | H 10 s"
+> 1 B: "Learner Sum 2: Mean = 8, Var = 4.8 | Find: q, p, n" · H: 10 s
 
 N044 · Divide four point eight by eight to get q equal to zero point six zero; subtract from one to get p equal to zero point four zero; divide eight by zero point four zero to get n equal to twenty—verify: twenty times zero point four is eight, times zero point six is four point eight.
 
@@ -221,7 +221,7 @@ N051 · Keep that rule clear in one line: non-integer drops the decimal; exact i
 
 N052 · Your turn right now: a Binomial batch has n equal to fourteen and p equal to zero point four zero; find its mode or modes.
 
-> 1 B: "Learner Sum 3: n = 14, p = 0.40 | Find: Mode(s) | H 10 s"
+> 1 B: "Learner Sum 3: n = 14, p = 0.40 | Find: Mode(s)" · H: 10 s
 
 N053 · Fourteen plus one is fifteen, times zero point four zero equals exactly six—an exact integer, so the distribution is bimodal with two modes, five and six.
 
@@ -283,7 +283,7 @@ N066 · Quick check by factoring out e to the minus three: one plus three plus f
 
 N067 · Now your turn on the basic calculator: suppose helpdesk errors average lambda equal to two per shift, with e to the minus two given as zero point one three five three; find P of one error, and P of at least one error.
 
-> 1 B: "Learner Sum 4: λ = 2, e^(−2) = 0.1353 | Find: P(1) and P(≥1) | H 10 s"
+> 1 B: "Learner Sum 4: λ = 2, e^(−2) = 0.1353 | Find: P(1) and P(≥1)" · H: 10 s
 
 N068 · P of one equals zero point one three five three times two, which is zero point two seven zero six.
 
@@ -315,7 +315,7 @@ N074 · Now apply the Poisson formula with lambda equal to two: P of two equals 
 
 N075 · Try scaling lambda yourself: a branch server averages one glitch every two hours; find the probability of exactly one glitch during a six-hour banking day, given e to the minus three equal to zero point zero four nine eight.
 
-> 1 B: "Learner Sum 5: 1 glitch per 2 hr → 6 hr window, e^(−3) = 0.0498 | Find: P(1) | H 10 s"
+> 1 B: "Learner Sum 5: 1 glitch per 2 hr → 6 hr window, e^(−3) = 0.0498 | Find: P(1)" · H: 10 s
 
 N076 · Six hours is three blocks of two hours, so scale lambda first: one times six divided by two equals three glitches per six-hour day.
 
@@ -355,7 +355,7 @@ N084 · Check how close the two spreads are: exact Binomial Standard Deviation i
 
 N085 · Try one fast Poisson approximation yourself: five hundred new debit cards are issued with a defect rate of zero point zero zero two, and e to the minus one is given as zero point three six seven nine; find the probability that zero cards are defective.
 
-> 1 B: "Learner Sum 6: n = 500, p = 0.002, e^(−1) = 0.3679 | Find: P(0) | H 10 s"
+> 1 B: "Learner Sum 6: n = 500, p = 0.002, e^(−1) = 0.3679 | Find: P(0)" · H: 10 s
 
 N086 · Multiply five hundred by zero point zero zero two to get lambda equal to one.
 
@@ -391,7 +391,7 @@ N092 · Now let us test every tool together at another branch: Mahakoshal Bank i
 
 N093 · Question one: Nidhi tracks one hundred independent microloans where forty per cent—zero point four zero—are repeat borrowers and sixty per cent—zero point six zero—are first-timers; calculate the Binomial Variance and Standard Deviation of repeat borrowers.
 
-> 1 B: "Case Q1: n = 100, p = 0.40, q = 0.60 | Find: Variance & SD | H 10 s"
+> 1 B: "Case Q1: n = 100, p = 0.40, q = 0.60 | Find: Variance & SD" · H: 10 s
 
 N094 · Variance is one hundred times zero point four zero times zero point six zero, equal to twenty-four; press square root on twenty-four, and the display shows four point eight nine nine zero.
 
@@ -399,7 +399,7 @@ N094 · Variance is one hundred times zero point four zero times zero point six 
 
 N095 · Question two: Sudhakar checks a small batch of five independent loan files where each has an equal zero point five zero chance of needing collateral re-valuation; find the mode or modes of this Binomial count.
 
-> 1 B: "Case Q2: n = 5, p = 0.50 | Find: Mode(s) | H 7 s"
+> 1 B: "Case Q2: n = 5, p = 0.50 | Find: Mode(s)" · H: 7 s
 
 N096 · Five plus one is six, times zero point five zero equals exactly three—an exact integer, so the distribution is bimodal with modes two and three.
 
@@ -407,7 +407,7 @@ N096 · Five plus one is six, times zero point five zero equals exactly three—
 
 N097 · Question three: Arjun reviews lobby ATM cash-jam logs averaging lambda equal to two jams per day, with e to the minus two equal to zero point one three five three; find the probability of strictly fewer than two jams in a day.
 
-> 1 B: "Case Q3: λ = 2, e^(−2) = 0.1353 | Find: P(X < 2) | H 10 s"
+> 1 B: "Case Q3: λ = 2, e^(−2) = 0.1353 | Find: P(X < 2)" · H: 10 s
 
 N098 · Strictly fewer than two means zero jams plus one jam: P of zero is zero point one three five three, P of one is zero point one three five three times two equal to zero point two seven zero six, and adding them gives zero point four zero five nine.
 
@@ -415,7 +415,7 @@ N098 · Strictly fewer than two means zero jams plus one jam: P of zero is zero 
 
 N099 · Question four: on peak festival days, Arjun's ATM alert rate rises to a Poisson mean of lambda equal to four per day; state the Variance and compute the Standard Deviation.
 
-> 1 B: "Case Q4: Poisson λ = 4 | Find: Variance & SD | H 7 s"
+> 1 B: "Case Q4: Poisson λ = 4 | Find: Variance & SD" · H: 7 s
 
 N100 · In a Poisson distribution, Variance equals the Mean, so Variance is four, and Standard Deviation is the square root of four, which is exactly two.
 
@@ -423,7 +423,7 @@ N100 · In a Poisson distribution, Variance equals the Mean, so Variance is four
 
 N101 · Question five: if Arjun's daily Poisson rate climbs further from four to six, does the skewness of the distribution increase or decrease?
 
-> 1 B: "Case Q5: λ rises 4 → 6 | Effect on Poisson skewness? | H 7 s"
+> 1 B: "Case Q5: λ rises 4 → 6 | Effect on Poisson skewness?" · H: 7 s
 
 N102 · It decreases: Poisson skewness is one divided by the square root of lambda, so it drops from zero point five zero at lambda four down to zero point four zero eight two at lambda six as the curve grows more symmetrical.
 
@@ -433,7 +433,7 @@ N102 · It decreases: Poisson skewness is one divided by the square root of lamb
 
 N103 · Let us finish with five fast exam-style questions. Question one: in which distribution is Variance strictly smaller than the Mean, and in which distribution does Variance equal the Mean?
 
-> 1 B: "Exam Round Q1: Var < Mean vs Var = Mean | H 5 s"
+> 1 B: "Exam Round Q1: Var < Mean vs Var = Mean" · H: 5 s
 
 N104 · Variance is strictly smaller than Mean in the Binomial distribution, and Variance equals Mean in the Poisson distribution.
 
@@ -441,7 +441,7 @@ N104 · Variance is strictly smaller than Mean in the Binomial distribution, and
 
 N105 · Question two: in the Poisson probability formula, what does the letter e represent, and what is its approximate numerical value?
 
-> 1 B: "Exam Round Q2: Meaning & value of e | H 5 s"
+> 1 B: "Exam Round Q2: Meaning & value of e" · H: 5 s
 
 N106 · It is a mathematical constant approximately equal to two point seven one eight—never an error term.
 
@@ -449,7 +449,7 @@ N106 · It is a mathematical constant approximately equal to two point seven one
 
 N107 · Question three, in the style of a past paper: a call centre averages one hundred calls per day under a Poisson distribution; if the daily average rises from one hundred to one hundred and twenty calls, what happens to the probability of receiving exactly one hundred calls?
 
-> 1 B: "Exam Round Q3: λ rises 100 → 120 | Effect on P(X = 100)? | H 7 s"
+> 1 B: "Exam Round Q3: λ rises 100 → 120 | Effect on P(X = 100)?" · H: 7 s
 
 N108 · That probability decreases, because the peak of the Poisson curve shifts rightward from one hundred toward one hundred and twenty.
 
@@ -457,7 +457,7 @@ N108 · That probability decreases, because the peak of the Poisson curve shifts
 
 N109 · Question four: if a branch averages two errors per hour, can you compute the hourly probability of one error and multiply that probability by three to get the three-hour probability?
 
-> 1 B: "Exam Round Q4: Scaling trap | H 5 s"
+> 1 B: "Exam Round Q4: Scaling trap" · H: 5 s
 
 N110 · No—never multiply probabilities by time; scale lambda to six first, then compute the Poisson probability.
 
@@ -465,7 +465,7 @@ N110 · No—never multiply probabilities by time; scale lambda to six first, th
 
 N111 · Question five: what is the formula for the skewness of a Binomial distribution, and when does it equal zero?
 
-> 1 B: "Exam Round Q5: Binomial skewness formula | H 7 s"
+> 1 B: "Exam Round Q5: Binomial skewness formula" · H: 7 s
 
 N112 · Skewness equals q minus p divided by the square root of n p q, and it equals zero whenever p equals zero point five zero.
 
@@ -473,7 +473,7 @@ N112 · Skewness equals q minus p divided by the square root of n p q, and it eq
 
 N113 · Before we close today's notebook, take a moment to recall the four core rules we built today.
 
-> 1 C: "H 8 s | Closing recall: 4 core rules of A11"
+> 1 C: "Closing recall: 4 core rules of A11" · H: 8 s
 
 N114 · Binomial needs fixed n independent yes-or-no trials with Variance smaller than Mean; Binomial mode drops decimals on non-integers and is bimodal on exact integers; Poisson has Mean equal to Variance equal to lambda and always scales lambda before computing; and large n with small p links Binomial to Poisson via lambda equal to n p.
 
