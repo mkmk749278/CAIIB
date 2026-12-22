@@ -34,10 +34,10 @@ N004 · Joseph spent six years on the loans desk, so he already knows how a bran
 N008 · Before Shanthi defines a single term, she pushes a tray of four live files across Joseph's desk. File one is an advertisement to recruit twenty probationary officers. File two is a salary revision sheet.
 > 1 S: Shanthi sliding four colour-coded files across Joseph's desk
 
-N009 · File three is a branch union notice about overtime hours. File four is that credit appraisal workshop memo Joseph noticed earlier. Every one of these four files belongs to Human Resource Management, or HRM.
+N009 · File three is a branch union notice about overtime hours. File four is the credit appraisal workshop memo that Joseph noticed earlier. She draws one big circle on her notepad and writes all four files inside it. Every one of them belongs to Human Resource Management, or HRM.
 > 1 M: four files grouped inside a large outer circle labelled "HRM"
 
-N010 · Now Shanthi taps only file four, the workshop memo, and slips a glowing ring around it inside the big circle. That inner ring is Human Resource Development, or HRD.
+N010 · Then, inside the big circle, she draws a smaller one around file four alone, the workshop. That inner circle is Human Resource Development, or HRD.
 > 1 G: inner glowing circle "HRD" appearing inside the outer "HRM" circle
 
 N011 · This is the single relationship you must never mix up. HRM is the broad umbrella that manages people from the day they apply until the day they retire. HRD is a developmental subsystem inside HRM.
@@ -59,7 +59,7 @@ N016 · Financial management belongs to the finance and treasury department, nev
 > 1 B: red cross over "Financial Management" · green ticks on HRM functions
 
 N017 · Check yourself on Joseph's four files. First, is HRD an independent department standing beside HRM, or is it a subsystem inside HRM? Second, which subsystem of HRM handles recruitment, selection, and placement?
-> 1 C: two-part check "1. HRD vs HRM relationship? · 2. Subsystem for recruitment & selection?" · H: 5 s
+> 1 C: two-part check "1. HRD vs HRM relationship? · 2. Subsystem for recruitment & selection?" · H: 7 s
 
 N018 · HRD is a developmental subsystem inside HRM. And recruitment, selection, and placement belong to the Acquisition subsystem.
 > 1 G: "Subsystem of HRM" and "Acquisition" lighting up green
@@ -110,7 +110,7 @@ N031 · Before lunch, Joseph sits in on Shanthi's weekly review call with branch
 N032 · Shanthi laughs gently and writes four bold letters on the board: V, U, C, A. This is the VUCA framework, which describes the turbulent modern world every banker operates in.
 > 1 M: four-quadrant VUCA sky appearing on the board
 
-N033 · Where did this acronym come from? Documentary curriculum records from the United States Army War College show the term VUCA entering their curriculum in Fall nineteen eighty-seven for the nineteen eighty-eight academic year, to describe the messy post-Cold War world. Management leaders soon adopted it because modern banking faces the exact same four storms.
+N033 · Where did this word come from? From the army, not from a bank. The records of the United States Army War College show VUCA entering its course in the autumn of nineteen eighty-seven, to describe a world that was becoming hard to read. Managers took it up later, because business faces the same four storms.
 > 1 N: origin badge "U.S. Army War College · Fall 1987 (AY 1988)"
 
 N034 · Let us unpack each letter cleanly using our third memory hook. Volatility is speed. Uncertainty is fog. Complexity is tangles. Ambiguity is no map.
@@ -128,11 +128,11 @@ N037 · C stands for Complexity. It means many interconnected moving parts, rule
 N038 · A stands for Ambiguity. It means hazy reality with no historical precedent and no clear cause-and-effect rulebook. You have no map because nobody has walked this exact road before.
 > 1 G: quadrant A "Ambiguity = No Precedent / No Map"
 
-N039 · One quick modern footnote. Some newer exam shifts also mention a cousin acronym called BANI, standing for Brittle, Anxious, Nonlinear, and Incomprehensible. If you ever see a one-mark question asking what the letter I stands for in BANI, remember I is Incomprehensible.
+N039 · Before she wipes the board, Shanthi adds a younger cousin of VUCA: BANI. Brittle, Anxious, Nonlinear, Incomprehensible. It has come up only a few times, so keep just the four words, and that the last letter, I, is Incomprehensible.
 > 1 N: side badge "BANI: Brittle · Anxious · Nonlinear · Incomprehensible (I)"
 
 N040 · Quick check on VUCA. First, what does the letter C stand for in VUCA? Second, which institution introduced the term VUCA in its nineteen eighty-seven curriculum?
-> 1 C: two-part check "1. C in VUCA? · 2. Originating institution (1987)?" · H: 5 s
+> 1 C: two-part check "1. C in VUCA? · 2. Originating institution (1987)?" · H: 7 s
 
 N041 · C stands for Complexity. And the term entered the curriculum of the United States Army War College in Fall nineteen eighty-seven.
 > 1 G: "Complexity" and "U.S. Army War College" glowing
@@ -169,10 +169,10 @@ N050 · This is the exact lesson of the famous Hawthorne Studies, led by Elton M
 N051 · Mayo also pushed back against an old cynical view called the Rabble Hypothesis, which claimed that workers in a group act only out of narrow individual self-interest. The Hawthorne findings showed that people at work are deeply social beings, not isolated gears.
 > 1 N: note card "Rabble Hypothesis: narrow self-interest view rejected by Hawthorne findings"
 
-N052 · Walking back to her room, Shanthi points to two modern thinkers who connect that history to today's banking floor. In nineteen fifty-nine, in his book The Landmarks of Tomorrow, Peter Drucker introduced the idea of the knowledge worker, showing that modern employees create value with their minds rather than manual muscle.
-> 1 C: thinker card "Peter Drucker (1959) · The Landmarks of Tomorrow & Knowledge Worker"
+N052 · Back near her room, a young officer is building a sheet that spots risky loans. He lifts nothing and carries nothing; he is paid for what he knows. Peter Drucker had a name for him already in nineteen fifty-nine, in his book The Landmarks of Tomorrow: the knowledge worker.
+> 1 C: thinker card "Peter Drucker (1959) · The Landmarks of Tomorrow · knowledge worker"
 
-N053 · And finally, Joseph notices how junior officers at Bengaluru always double-check a senior's tone before speaking up, even though no rulebook requires it. Shanthi credits Edgar Schein, whose landmark work on organisational culture showed that workplace culture operates on three layers: visible artefacts, stated values, and deep unspoken assumptions that quietly govern daily behaviour.
+N053 · And Joseph notices one more thing. Junior officers here always study a senior's face before they speak, and no rule book asks them to. Shanthi credits Edgar Schein, who showed that culture has three layers. On top are artefacts, the things you can see, like the dress and the seating. Then the stated values, what the bank says it believes. And deepest, the unspoken assumptions, like this one: do not speak before the senior does.
 > 1 C: thinker card "Edgar Schein (1985) · 3 Layers of Organisational Culture"
 
 N054 · Quick check on Joseph's floor walk. When that tight-knit clearing team slowed down purely because their social group was split apart, which classic management study and thinker explained why social relationships and supervisor attention drive productivity?
@@ -198,7 +198,7 @@ N059 · Let us work through Bengaluru zone's real numbers for the coming twelve 
 N060 · Suppose Bengaluru zone has one hundred twenty branch officers on its rolls today. Over the next twelve months, eight officers will retire and four officers will move up on promotion to the regional credit office. Subtract eight and four from one hundred twenty, and your internal Supply Forecast is one hundred eight available officers.
 > 1 B: Supply calculation "120 current − 8 retirements − 4 promotions = 108 internal supply"
 
-N061 · Step two is the Demand Forecast. You look at business expansion plans, new branches, product launches, and workload trends to predict how many officers the zone will need. Managers forecast demand using managerial judgement, past workload ratios, work study, or expert consensus such as the Delphi technique.
+N061 · Step two is the Demand Forecast. You look at new branches, new products and the workload, to predict how many officers the zone will need. How do managers predict it? By their own judgement, by past workload, by timing the tasks, which is called work study, or by asking a group of experts in several rounds until they agree, which is the Delphi technique.
 > 1 M: Demand box appearing on the right of Shanthi's whiteboard
 
 N062 · In Bengaluru zone, Narmada Bank is keeping all one hundred twenty existing branch seats active and opening three new suburban branches that need fifteen additional officers. Add fifteen to one hundred twenty, and your total Demand Forecast is one hundred thirty-five officers.
@@ -219,11 +219,11 @@ N066 · What if the numbers flip and Supply exceeds Demand, say after a bank mer
 N067 · First come gentler, humane steps: a hiring freeze so you do not replace people who retire or resign naturally, redeploying and retraining surplus staff into growing digital or sales desks, and offering Voluntary Retirement Schemes, or VRS, to encourage early retirement. Layoffs or retrenchment sit strictly as a painful last resort.
 > 1 G: Surplus ladder "1. Hiring Freeze / Attrition · 2. Redeploy & Retrain · 3. VRS / Early Retirement · 4. Layoff (Last Resort)"
 
-N068 · Quick check on HR Planning before we jump into our case study. Suppose a bank merges two overlapping city branches and ends up with ten extra clerical staff whose workload has shrunk. Name two humane HR Planning remedies the bank should use before ever thinking about layoffs.
-> 1 C: prompt "Surplus of 10 staff after merger → 2 humane remedies?" · H: 5 s
+N068 · Quick check. A bank merges two branches in the same street and now has ten clerks too many. Three ideas are on the table: overtime for the others, hiring a few trainees, or not replacing the two clerks who retire in May. Which one fits a surplus?
+> 1 C: "10 clerks too many: Overtime? · Hire trainees? · Do not replace two retirements?" · H: 6 s
 
-N069 · Redeploying and retraining them into growing branches or desks, freezing new hiring so natural attrition absorbs the excess, or offering a Voluntary Retirement Scheme. Notice that hiring externally or paying overtime would make a surplus worse.
-> 1 G: "Redeploy / Retrain · Hiring Freeze · VRS" glowing green
+N069 · Not replacing the two who retire. That is a hiring freeze, and the number comes down without hurting anybody. Overtime and hiring are for a shortage; here they would make things worse.
+> 1 G: "Surplus → hiring freeze · Overtime and hiring are for a shortage"
 
 ## Chapter 6 · Raghav's Regional Case and Six Fresh Practice Checks
 
@@ -236,8 +236,8 @@ N071 · Listen carefully to two distinct challenges hitting Raghav's zone this q
 N072 · Challenge two: the bank launches a brand-new digital co-lending product with zero historical data and no established cause-and-effect rulebook. When applications suddenly double in week two, Raghav's branch managers genuinely cannot interpret whether the surge means healthy new borrowers or hidden default risk.
 > 1 C: Case Fact 2 "Brand-new product · zero precedent · unclear cause and effect"
 
-N073 · Here is the clean two-part case question. Which EXACT two letters of VUCA match Challenge one and Challenge two, and why do the other two letters NOT fit?
-> 1 C: Case Question "Match the exact 2 VUCA letters & rule out the other 2" · H: 7 s
+N073 · Now the question. Which letter of VUCA is challenge one, and which is challenge two? And why not the other two letters?
+> 1 C: Case Question "Match the exact 2 VUCA letters & rule out the other 2" · H: 10 s
 
 N074 · Challenge one is Volatility, and Challenge two is Ambiguity. Look how cleanly they separate from the other two letters.
 > 1 G: "Challenge 1 = Volatility · Challenge 2 = Ambiguity" illuminated
