@@ -975,6 +975,10 @@ and uses the app as a tired officer; it may change screens (`app.css`, `app.js`,
 decides. Kit: `node tools/app/make_review_kit.js` → Drive `_gemini/app_kit/`; tasks are named `APP_*` and go to the BFM Gemini by the `gemini-wake` workflow; answers come back
 on PR #244. **The kit's Drive folder opens for anyone with the link: only the free paper goes there. Paid papers need a private folder first.**
 
+**No missed handoffs (owner, 2026-12-22: "once one handoff completed it has to check missed handoffs, then wait for the email trigger").** A Gemini email trigger sees only new mail, and a job sent while it is busy or before the
+trigger exists is lost until the hourly sweep. So `tools/gemini/open_jobs.py` works out every unanswered request from Drive and keeps `_gemini/OPEN_JOBS_BFM.md` and `OPEN_JOBS_ABM.md`, refreshed by every tool that sends or pulls a
+request. Every request now ends with: mark the job as started, answer, open the list, do the oldest open job, repeat; stop only when it is empty. The same command shows Claude which answers it has not pulled.
+
 **The full app (owner, 2026-12-22: "Make the proper full app, we do make connection later").** Four tabs. *Today*: carry on the class where it stopped, cards due, test waiting, exam date with
 classes needed a week, study days. *Classes*: all 73 BFM classes by module; public ones play inside the app in YouTube's own player (chapters, place kept, finished mark), the rest show their opening time or
 "Being made". *Tests*: the mock test as before. *Revise*: cards due after 1, 3, 7, 16, 35 days; a class's cards arrive when it is finished, and every question answered wrong becomes a card. Code: `study.js`

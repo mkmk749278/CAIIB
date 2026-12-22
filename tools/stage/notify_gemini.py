@@ -16,6 +16,9 @@ from datetime import datetime, timedelta, timezone
 from email.message import EmailMessage
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'gemini'))
+from open_jobs import next_job, refresh_quietly
+
 ROOT = Path(__file__).resolve().parents[2]
 DRIVE = str(ROOT / 'tools/drive/drive.sh')
 REPO = 'CAIIB'
@@ -60,13 +63,14 @@ def main():
            f'## Next\n{todo}\n\n## Report\n{report_md}\n\n'
            f'## Wake Claude only at READY or when blocked\nThen save one file in Drive Studio-Queue/pending/ named '
            f'<YYYYMMDD_HHMM>_stage-{st.lower()}_notify_claude.json (IST time) with exactly this, filling only the three '
-           f'<...> values:\n```json\n{json.dumps(job)}\n```\nDo not queue it for an ordinary round.\n')
+           f'<...> values:\n```json\n{json.dumps(job)}\n```\nDo not queue it for an ordinary round.\n' + next_job(f'STAGE_{st}'))
 
     with tempfile.TemporaryDirectory() as t:
         p = Path(t) / 'to_gemini.md'
         p.write_text(req, encoding='utf-8')
         url = drive('push', f'_gemini/handoff/STAGE_{st}', str(p)).split()[-1]
     print(f'request: {url}')
+    refresh_quietly()
 
     send_wake(f'STAGE {st} r{rnd} stage-visuals', f'STAGE {st} (r{rnd}) stage-visuals', url)
 

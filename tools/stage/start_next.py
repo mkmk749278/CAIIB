@@ -13,7 +13,7 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from notify_gemini import drive, send_wake, ROOT, REPO
+from notify_gemini import drive, send_wake, next_job, refresh_quietly, ROOT, REPO
 
 SPECIAL = {'A01': 'A/A1', 'A07': 'A/A9_incoterms'}
 
@@ -87,12 +87,13 @@ by the skill `caiib-class-visual-direction`.
 3. Zip as `{nxt}_r1.zip` into `CAIIB/_gemini/stage_outbox/`. The bridge renders it and the report wakes you.
 4. At PASS, watch the cut through its public link as the blind viewer; at 8+ with no open point upload
    `{nxt}_r<N>_READY.md`. Claude then does the final gate and the master; the next lesson starts by itself.
-"""
+""" + next_job(f'STAGE_{nxt}')
     with tempfile.TemporaryDirectory() as t:
         p = Path(t) / 'to_gemini.md'
         p.write_text(req, encoding='utf-8')
         url = drive('push', f'_gemini/handoff/STAGE_{nxt}', str(p)).split()[-1]
     print(f'{nxt}: brief {url}')
+    refresh_quietly()
     send_wake(f'STAGE {nxt} r1 stage-visuals', f'STAGE {nxt} (r1) stage-visuals', url)  # the stage Gemini acts only on 'stage-visuals' (A11b, A12: 'new lesson' mails were skipped)
     tell_claude(f'[STAGE-NEXT] {a.done} mastered; Gemini started on {nxt} (brief: {url}).')
 

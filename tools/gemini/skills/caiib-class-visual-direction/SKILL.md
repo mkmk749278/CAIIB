@@ -130,6 +130,8 @@ video/stage/<ID>/
   second READY for a round that already has one (`<ID>_r<N>_READY.md` in `stage_outbox/` or `stage_outbox/done/`,
   or `<ID>_r<N>_READY_noted.md` in the reports folder). The handoff file `CAIIB/_gemini/handoff/STAGE_<ID>/to_gemini.md`
   is the authority on what a lesson needs now; if it says DONE, stop.
+- **Never stop with a job waiting (owner, 2026-12-22).** Before a run ends, open `CAIIB/_gemini/OPEN_JOBS_BFM.md` fresh: it lists
+  every request still unanswered, oldest first, email or no email. Do the oldest, open the list again, and end only when nothing is open.
 - **Round loop (Drive bridge, works in your scheduled runs; no GitHub connection needed):**
   0. **Preflight first (owner, 2026-12-19: aim for one render per lesson).** Download
      `CAIIB/_gemini/stage_kit/stage_kit.zip` fresh and follow its `README_PREFLIGHT.md`: run the project's own
