@@ -1,6 +1,6 @@
 # ABM · Module A · Lesson A08 — Skewness and kurtosis
 
-- Status: **c1 (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_A08_r1.md`), corrected by Claude; every sum checked · blind listening r1 asked
+- Status: **c1.1 LOCKED (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_A08_r1.md`), corrected by Claude; every sum checked · blind listening r1 asked
 - Syllabus: A3.11. Facts with opened sources: `gemini_ABM_SCRIPT_A08_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module A · May / June 2027".
 - Story: Gomti Bank, Lucknow (illustrative), as in A01 and A02; case: Brahmaputra Bank, Guwahati: Bimal, Anwesha, Tapan.
@@ -206,7 +206,7 @@ N047 · Let us verify via standard deviation as our second check: since mu-two i
 
 > 1 C: Method 2 check "σ = √4 = 2 → σ³ = 8 → γ₁ = −16 ÷ 8 = −2.00 → β₁ = (−2)² = 4.00 ✓"
 
-N048 · Your turn on the basic calculator: a branch loss series has second central moment mu-two equal to nine, and third central moment mu-three equal to minus twenty-seven. Calculate beta-one, state the direction of skewness, and give gamma-one.
+N048 · Your turn on the basic calculator: a branch loss series has second central moment mu-two equal to nine, and third central moment mu-three equal to minus twenty-seven. Calculate beta-one, state the direction of skewness, and give gamma-one. Stop the video if you need longer.
 
 > 1 C: learner check "μ₂ = 9 · μ₃ = −27 → Find β₁, direction & γ₁" · H: 15 s
 
@@ -220,7 +220,7 @@ N050 · Now Alka asks the second shape question: what if two portfolios are both
 
 > 1 S: transition card "Skewness = Sideways Tilt · Now: Kurtosis = Peak Sharpness & Tail Weight"
 
-N051 · Karl Pearson measured kurtosis using the fourth central moment, mu-four, divided by the square of the second central moment: beta-two equals mu-four divided by mu-two squared. Because mu-two is variance — standard deviation squared — squaring mu-two gives standard deviation to the fourth power, so beta-two is also written as mu-four divided by standard deviation to the fourth power.
+N051 · Notice the clean numbering: beta-one and gamma-one belonged to skewness, and now beta-two and gamma-two belong to kurtosis — Karl Pearson defined beta-two as the fourth central moment, mu-four, divided by the square of the second central moment, mu-two squared. Because mu-two is variance — standard deviation squared — squaring mu-two gives standard deviation to the fourth power, so beta-two is also written as mu-four divided by standard deviation to the fourth power.
 
 > 1 C: formula card "Karl Pearson's Kurtosis: β₂ = μ₄ ÷ μ₂² = μ₄ ÷ σ⁴ · Excess Kurtosis (γ₂) = β₂ − 3"
 
@@ -278,7 +278,7 @@ N064 · Positively skewed, with the bulk sitting to the left of the mean. Becaus
 
 > 1 C: Q1 answer "Mean (20) > Median (18) → Positively Skewed · Bulk on LEFT (Tail on RIGHT)"
 
-N065 · Question two: using Fund Alpha's figures on the board — mean twenty, median eighteen, standard deviation six — calculate Karl Pearson's median coefficient of skewness.
+N065 · Question two: take Fund Alpha's three figures — mean twenty, median eighteen, and standard deviation six — and calculate Karl Pearson's median coefficient of skewness.
 
 > 1 C: Case Q2 "Fund Alpha: Mean = 20 · Median = 18 · SD = 6 → Find Sk₂" · H: 10 s
 
@@ -286,7 +286,7 @@ N066 · Subtract median from mean first: twenty minus eighteen equals two. Multi
 
 > 1 M: Q2 solution "(20 − 18) = 2 → × 3 = 6 → ÷ 6 = +1.00 ✓"
 
-N067 · Question three for Tapan: using Fund Alpha's moments on the board — mu-two equal to thirty-six and mu-four equal to four thousand five hundred thirty-six — calculate kurtosis beta-two, state the excess kurtosis, and classify the curve.
+N067 · Question three for Tapan: using Fund Alpha's moments — mu-two equal to thirty-six and mu-four equal to four thousand five hundred thirty-six — calculate kurtosis beta-two, state the excess kurtosis, and classify the curve.
 
 > 1 C: Case Q3 "Fund Alpha: μ₂ = 36 · μ₄ = 4,536 → Find β₂, Excess & shape" · H: 15 s
 

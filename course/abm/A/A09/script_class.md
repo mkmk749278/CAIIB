@@ -1,6 +1,6 @@
 # A09 · "What Are the Odds? Probability Rules, Conditional Probability, and Bayes' Theorem" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_A09_r1.md`), corrected by Claude; every sum checked · blind listening r1 asked
+- Status: **c1.1 LOCKED (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_A09_r1.md`), corrected by Claude; every sum checked · blind listening r1 asked
 - Syllabus: A6.1, A6.2. Facts with opened sources: `gemini_ABM_SCRIPT_A09_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module A · May / June 2027".
 - Story: Gomti Bank, Lucknow (illustrative), as in A01 and A02; case: Shipra Bank, Gwalior: Mukesh, Vandana, Tarun.
@@ -68,9 +68,9 @@ N014 · In exams, classical probability often shows up with a standard deck of f
 
 > 1 B: "Single Ace: 4 ÷ 52 = 1/13 ≈ 0.0769"
 
-N015 · Now try a classic dice problem that has come up in past exams. Two fair six-sided dice are thrown together, giving thirty-six equally likely pairs. What is the probability that the sum of the two numbers is a prime number? Count the pairs that add to two, three, five, seven, or eleven, divide by thirty-six, and reduce the fraction.
+N015 · Now try a classic dice problem that has come up in past exams. Two fair six-sided dice are thrown together, giving thirty-six equally likely pairs. What is the probability that the sum of the two numbers is a prime number? Count the pairs that add to two, three, five, seven, or eleven, divide by thirty-six, and reduce the fraction. Stop the video if you need longer.
 
-> 1 C: "Two dice (36 pairs) · Prime sums: 2, 3, 5, 7, 11 · Find P(prime sum)" · H: 10 s
+> 1 C: "Two dice (36 pairs) · Prime sums: 2, 3, 5, 7, 11 · Find P(prime sum)" · H: 15 s
 
 N016 · Let us count carefully. A sum of two happens one way; three happens two ways; five happens four ways; seven happens six ways; and eleven happens two ways. Remember that one is not prime, and nine is not prime.
 
@@ -192,7 +192,7 @@ N044 · For Lucknow's audit team, sampling without replacement matters whenever 
 
 > 1 N: "Branch takeaway: In small audit batches, each draw alters the odds of the next"
 
-N045 · Before we leave this chapter, let us defuse one notorious mix-up. Many officers assume that mutually exclusive events and independent events mean the same thing. They are exact opposites.
+N045 · Before we move on from the multiplication rule, let us defuse one notorious mix-up. Many officers assume that mutually exclusive events and independent events mean the same thing. They are exact opposites.
 
 > 1 C: "Trap Alert: Mutually Exclusive ≠ Independent"
 
@@ -482,7 +482,7 @@ N113 · Permutations, because the two posts are distinct; six times five equals 
 
 N114 · Five. A box holds ten bulbs: four working and six defective. Each day three bulbs are tested, any defective ones found are replaced with working bulbs, and all are returned. Under the best case, how many bulbs are working after four consecutive days?
 
-> 1 C: "RF 5: 10 bulbs (4 working, 6 defective) · Test 3/day & replace defective · Best case after 4 days?" · H: 7 s
+> 1 C: "RF 5: 10 bulbs (4 working, 6 defective) · Test 3/day & replace defective · Best case after 4 days?" · H: 10 s
 
 N115 · All ten bulbs. In the best case, day one catches three defective bulbs and replaces them, bringing working bulbs to seven; day two replaces the remaining three defective bulbs, reaching ten; and days three and four stay at ten.
 
@@ -498,7 +498,7 @@ N117 · Prior probability before the new evidence, and posterior probability aft
 
 ## Close
 
-N118 · Before we close Lucknow's audit file, take a quiet breath and recall the four core rules we put to work today.
+N118 · Before we close today's notebook, take a quiet breath and recall the four core rules we put to work today.
 
 > 1 C: "Final Recall: Name the 4 core rules from today's class" · H: 8 s
 
