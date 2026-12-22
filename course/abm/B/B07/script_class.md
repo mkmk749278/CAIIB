@@ -1,6 +1,6 @@
 # B07 · "Diversity at Work, and a Safe Workplace: Who and Where" · CLASS EDITION (r2, with cue sheet)
 
-- Status: **c1 (22 Dec 2026)** · Claude read every line against the Act: dense lists loosened, section 3 and IPC 354A / 354 against BNS 75 / 74 now spoken (the section number is what past exams ask most); base: Gemini r2
+- Status: **c2 (22 Dec 2026)** · blind listening r1 7/8/9/8, every fix made · · Claude read every line against the Act: dense lists loosened, section 3 and IPC 354A / 354 against BNS 75 / 74 now spoken (the section number is what past exams ask most); base: Gemini r2
 
 - Plan: gemini_ABM_PLAN_B_r1.md §B07 + B_status.md + gemini_ABM_DEPTH_BD_r1.md. Course order: B06 → B07 → B07b → B08.
 
@@ -48,12 +48,12 @@ N005 · For the past few weeks, though, a senior operations officer named Prakas
 N006 · On the fifth of March, after another remark, Kavya decides this must stop formally. She sits at her desk with one plain question: where does my file go?
 > 1 S: Kavya at desk, calendar open to 5 March 2026 · C: "Kavya's first question: Where does my file go?"
 
-N007 · We will walk Kavya to the right door. But look around her branch floor first. Why do different people make a branch stronger, and what holds good officers back?
+N007 · We will walk Kavya to the right door in a few minutes. First, let us look around her branch floor, to see what makes a mixed team strong and where the unfair barriers begin.
 > 1 N: "Part 1: Diversity & Gender Barriers → Part 2: POSH Act (Who, What, Where, Committees)"
 
 ## Chapter 1 · Workplace Diversity, Gender Barriers, and Three Ways to Manage It
 
-N008 · Look at Kavya's fourteen colleagues in Ujjain. Young graduates sit beside clerks two years from retirement, speaking three regional languages, men and women from very different homes.
+N008 · Look at the fourteen people working together in Ujjain. Young graduates sit beside clerks two years from retirement, speaking three regional languages, men and women from very different homes.
 > 1 S: Iceberg of Diversity appears · waterline divides top (visible) and bottom (unseen)
 
 N009 · That mix is workplace diversity: identity-based differences among people that shape how they experience work as applicants, staff, and customers.
@@ -92,7 +92,7 @@ N019 · What just happened to Kavya? Someone took a sweeping belief about a whol
 N020 · When those unspoken prejudices keep qualified women from rising past middle management into senior chairs, even with no written rule against them, that invisible wall is the glass ceiling.
 > 1 B: "Glass Ceiling: invisible barrier blocking qualified women from senior leadership" [F2]
 
-N021 · Two more walls stand beside it. Fewer chances at the big desks. And rigid hours that push good officers into quiet support jobs, where nobody sees their work.
+N021 · Two more walls stand beside it: fewer chances at the big desks, and rigid hours that push good officers into quiet support jobs where nobody sees their work.
 > 1 N: "Other barriers: opportunity gaps · rigid work-life policies · support-track steering" [F3]
 
 N022 · Suppose Ramakant, the Branch Manager, wants to fix this. Traditional Human Resources management uses three distinct approaches, and each goes one layer deeper than the last.
@@ -172,7 +172,7 @@ N045 · Workplace circumstances count too, such as an implied or explicit promis
 N046 · They also include interfering with her work to create an intimidating or hostile environment, or humiliating treatment likely to affect her health or safety.
 > 1 N: "s. 3(2) hostile environment: work interference · intimidating/hostile environment · humiliating treatment" [F6]
 
-N046a · And which section says no? Section three. No woman shall be subjected to sexual harassment at any workplace. If a question asks for the section that protects her, it is three.
+N046a · Which section puts that protection into law? Section three. It says plainly that no woman shall be subjected to sexual harassment at any workplace. Past papers have asked for that section number.
 > 1 C: "s. 3: No woman shall be subjected to sexual harassment at any workplace" · 1 N: "Asked in past exams: which section?"
 
 N047 · Prakash's repeated remarks make Kavya dread walking past the operations counter. So her complaint fits twice: unwelcome remarks, and a hostile place to work.
@@ -232,7 +232,7 @@ N064 · Now look quickly at the Local Committee under section six. The State Gov
 N065 · The District Officer appoints a Nodal Officer in every block, taluka, or ward to receive complaints and forward them to the Local Committee within seven days.
 > 1 N: "Nodal Officer (s. 6(2)): block/taluka/tehsil/ward · forwards complaints to LC within 7 days" [F7]
 
-N066 · On the Local Committee, the Chairperson is a woman respected for her social work. With her sits a woman who works in that block or ward, and the district's social welfare officer.
+N066 · Five members sit on the Local Committee. The Chairperson is a woman respected for her social work. With her sits a woman who works in that block or ward, and the district's social welfare officer. That makes three.
 > 1 N: "LC (s. 7): Chairperson (eminent woman) + 1 local woman + ex-officio District Social Welfare/WCD officer" [F7]
 
 N067 · Two more members come from women's organisations or know this subject well. At least one of the two is a woman. And here too, nobody serves for more than three years.
@@ -241,8 +241,8 @@ N067 · Two more members come from women's organisations or know this subject we
 N068 · Kavya checks the branch notice board, sees Vasudha's and Sunita's names, and knows her file has found the right door.
 > 1 S: Kavya reads IC notice board in Ujjain branch · "Right door found: Internal Committee"
 
-N069 · Two quick checks before our practice case. A woman customer visits Ujjain branch to renew her fixed deposit and faces unwelcome remarks from a clerk. Can she complain under the POSH Act?
-> 1 N: "Check 2A: woman customer (not an employee) → covered under POSH Act?" · H: 5 s
+N069 · Two quick checks before our practice case. A woman from a courier company comes to the branch with a parcel and faces unwelcome remarks from a clerk. Can she complain under the POSH Act?
+> 1 N: "Check 2A: a courier woman, not an employee → covered under POSH Act?" · H: 5 s
 
 N070 · Yes. The Act protects a woman of any age at a workplace, whether employed or not, which includes customers, visitors, and job applicants.
 > 1 N: "Check 2A: Yes ✓ (s. 2(a)(i) — whether employed or not)" [F6]
@@ -268,7 +268,7 @@ N076 · Because the district headquarters is far away, Meghna hands her written 
 > 1 N: "Meghna files with block Nodal Officer"
 
 N077 · Question one. Which diversity approach is Chitra proposing, and why is it not enough on its own?
-> 1 N: "Case Q1: hiring more women without changing culture → which approach?" · H: 5 s
+> 1 N: "Case Q1: hiring more women without changing culture → which approach?" · H: 7 s
 
 N078 · Diversity enlargement. It improves headcount numbers, unlike sensitivity training or a cultural audit, yet without changing branch culture and appraisal systems, old barriers remain.
 > 1 N: "Case Q1: Diversity Enlargement ✓ (not Sensitivity, not Cultural Audit)" [F3]
@@ -288,7 +288,7 @@ N082 · The district's Local Committee, for two reasons. The Nashik branch has f
 N083 · Question four. Within how many days must the block Nodal Officer forward Meghna's complaint to the Local Committee?
 > 1 N: "Case Q4: block Nodal Officer forwarding deadline?" · H: 5 s
 
-N084 · Within seven days. If you guessed ten days, keep ten days for the inquiry report that comes in our next class.
+N084 · Within seven days. The Nodal Officer must send it on to the Local Committee within seven days, so keep that number.
 > 1 N: "Case Q4: 7 days ✓ (s. 6(2))" [F7]
 
 ## Quick Four-Question Exam Round
