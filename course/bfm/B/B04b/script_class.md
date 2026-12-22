@@ -1,5 +1,6 @@
 # B04b · "Two mirrors: Pillar Two and Pillar Three" · CLASS EDITION (script c1, with cue sheet)
 * Craft: 2026-12-18, live-lecture pass (Gemini, skill caiib-live-lecture-craft v2) checked by Claude; content review `course/bfm/_batches/craft_all/review_B1.md`, all fixes applied. **LOCKED (craft).**
+* Past-question lines: 2026-12-23, Gemini pqB8 (PR #222) rewritten into the class voice and checked by Claude (facts in RBI text or the fact sheet, sums worked twice). **LOCKED.**
 
 - **c1 (2026-12-14)**: first full script, written by Claude from the fact sheet, with the past-question pass built in
   (four past-exam mentions, a case just before the round, a past-exam round of eight). Module B batch 2.
@@ -54,6 +55,9 @@ N007 · In India, RBI calls Pillar Two the Supervisory Review and Evaluation Pro
 
 N008 · Pillar Two closes three kinds of gap: risks Pillar One counts only partly, like credit concentration; risks Pillar One does not count at all, like interest rate risk in the banking book or strategic risk; and forces outside the bank, like the business cycle.
 > 1 S: three gap cards "not fully counted: concentration · not counted at all: banking-book rates, strategic · outside the bank: business cycle" [F4, F15]
+
+N008a · Pillar Two has one more job. Some banks use their own models under Pillar One, and somebody must keep checking that those models still deserve it.
+> 1 C: fourth row under the three gaps "own models under Pillar 1 → still good enough?" [F4]
 
 N009 · Watch a common coaching-key slip: some notes say Pillar Two asks for capital against credit, market and operational risk. That is Pillar One's list. Pillar Two's answer is all material risks, meaning those three plus everything Pillar One misses.
 > 1 C: trap card "Pillar 2 = credit, market, operational only ✗ · all material risks ✓" [F1, F8, F16]
@@ -123,6 +127,9 @@ N029 · Beneath the Board sit the risk function and the Chief Risk Officer, CRO,
 N030 · Every material risk goes into the ICAAP. RBI's illustrative list has fifteen items; you don't need all fifteen by heart, just know the major ones: interest rate risk in the banking book, concentration, liquidity, settlement risk when a trade fails to settle, reputational, strategic, model risk when a bank's own formula misreads risk, and the newer ones, cyber and outsourcing.
 > 1 C: list card "ICAAP risks (examples): banking-book rates · concentration · liquidity · settlement · reputation · strategic · model · cyber / I-T · outsourcing" · 2 N: "R-B-I lists 15" [F16]
 
+N030a · So what does a serious ICAAP look like? Basel looks for five things. The Board watches. Capital is properly assessed. Every risk is counted, not only the easy ones. Results are reported. And someone inside the bank checks the whole process.
+> 1 C: card "a rigorous ICAAP · 5: board oversight · sound capital assessment · all risks · monitoring and reporting · internal control review" · 2 N: "R-B-I's five for a risk system: board · policies and limits · identify to report · MIS · internal controls" [F6, F22]
+
 N031 · RBI also names one risk specifically for Indian borrowers: currency-induced credit risk. When a borrower holds an unhedged foreign currency loan and the rupee falls, their repayment trouble turns into the bank's credit loss, so the ICAAP must quantify it.
 > 1 S: a borrower, a falling rupee arrow, a red credit tag · 2 C: card "currency-induced credit risk must be in the ICAAP" [F16]
 
@@ -138,8 +145,8 @@ N034 · Stress-testing depth scales by bank size, measured by total risk-weighte
 N035 · Reverse stress test: start from the result, the bank's capital wiped out, and ask what would have to happen to get there. The big banks must do it regularly.
 > 1 S: an arrow drawn backwards from "capital gone" to "what would cause it?" [F26]
 
-N036 · Then comes the paper itself. The Board-approved ICAAP document goes to RBI every year, and it must reach RBI by the end of the first quarter of the financial year, meaning the end of June.
-> 1 C: rule card "ICAAP document · Board-approved · reaches R-B-I by end of Q1 (April–June)" [F23, F25] · 2 B: circle "end of June"
+N036 · Then comes the paper itself. The Board-approved ICAAP document goes to RBI's Department of Supervision every year, by the end of the first quarter of the financial year, meaning the end of June. It also looks ahead: how much capital the bank will need in the coming year, and how it plans to get there.
+> 1 C: rule card "ICAAP document · Board-approved · reaches R-B-I (Department of Supervision) by end of Q1 (April–June) · projections for the coming year" [F23, F25, F17] · 2 B: circle "end of June"
 
 N037 · It has eight sections, running from the executive summary to how the bank uses the ICAAP inside daily decisions. RBI expects it to drive real capital allocation, pricing and budgets, not sit unread in a file.
 > 1 S: a document with eight tabs "summary · background · financial and capital position · capital adequacy · sensitivities and scenarios · aggregation · testing · use" [F25] · 2 B: underline "use"
@@ -205,6 +212,12 @@ N055 · The Board approves a formal disclosure policy. Disclosures must be check
 N056 · Now the frequency rule that comes up often: Pillar Three disclosures go out at least half-yearly. Three disclosure format tables go out at least every quarter: capital adequacy, general credit risk, and credit risk under the standardised approach, numbered DF two, DF three and DF four.
 > 1 C: rule card "Pillar 3: at least half-yearly · capital adequacy + credit risk tables (D-F 2, 3, 4): at least quarterly" [F29] · 2 B: circle "quarterly"
 
+N056a · And the written summaries that go with the numbers? Under the Basel base rule, once a year is enough.
+> 1 C: frequency strip adds "written summaries · yearly" [F13]
+
+N056b · Four more tables describe the capital itself, DF eleven to DF fourteen. Remember one: DF thirteen, the main features of each capital instrument. It does not wait for the half-year. The day the bank issues, repays or changes an instrument, that table is updated.
+> 1 C: four tabs "DF-11 composition · DF-12 reconciliation · DF-13 features · DF-14 full terms" · 2 B: box DF-13 "update on issue / repay / change" [F30]
+
 N057 · Disclosure frequency, with exactly those three tables, was asked in December twenty twenty-six.
 > 1 C: past-exam tag "Dec 2026 · D-F 2, 3, 4 · quarterly"
 
@@ -260,8 +273,8 @@ N073 · Watch the two slips in that case: dividing by one thousand instead of on
 
 ## Past-exam round
 
-N074 · Now eight exam-style questions on Pillars Two and Three. Tally your score as you go. Question one: what is the full form of ICAAP?
-> 1 C: practice card "Past-exam round · 8" · 2 S: Q1 · H: 4 s
+N074 · Now twelve exam-style questions on Pillars Two and Three. Tally your score as you go. Question one: what is the full form of ICAAP?
+> 1 C: practice card "Past-exam round · 12" · 2 S: Q1 · H: 4 s
 
 N075 · Internal Capital Adequacy Assessment Process. Question two: how many key principles did Basel set for the supervisory review process?
 > 1 S: ✓ Q1 · 2 S: Q2 · H: 4 s
@@ -284,8 +297,20 @@ N080 · By the end of the first quarter of the financial year, the end of June. 
 N081 · Second and third only, because external audit is not required unless specified. Question eight: which stress test must the largest banks, Group A, run regularly that small banks need not?
 > 1 S: ✓ Q7 "2 and 3" · 2 S: Q8 · H: 5 s
 
-N082 · The reverse stress test, starting from capital wiped out and working backward to see what could cause it. Six or more right means both mirrors and the shop window are clear; fewer tells you which chapter to replay.
-> 1 S: ✓ Q8 "reverse stress test" · 2 N: "6–8: clear · fewer: replay that chapter"
+N082 · The reverse stress test, starting from capital wiped out and working backward to see what could cause it. Question nine: one of these is not a Basel principle of supervisory review. A, a bank should have a process to judge its own capital. B, supervisors should expect banks to stay above the minimum. C, supervisors should step in early. D, the supervisor must make the bank's own capital figure match its Pillar One figure.
+> 1 S: ✓ Q8 "reverse stress test" · 2 S: Q9 four statements A–D · H: 8 s
+
+N082a · D. The two figures cover different risks, so nobody forces them to match. Question ten: which of these is not among the five things Basel looks for in a serious ICAAP? Board oversight, sound capital assessment, a complex mathematical model, or internal control review?
+> 1 S: ✓ Q9 "D" · 2 S: Q10 four tiles · H: 6 s [F19, F6]
+
+N082b · The complex model. A small bank can have a serious ICAAP without one. Question eleven: a bank issues a new Tier Two bond in August, between two half-yearly reports. Which disclosure table must it update, and when?
+> 1 S: ✓ Q10 "complex model ✗" · 2 S: Q11 "Tier 2 bond · August" · H: 6 s [F6, F30]
+
+N082c · DF thirteen, and at once. Last, question twelve, a sum to type without options. Risk-weighted assets are sixty thousand crore and total capital is seven thousand eight hundred crore. After its review, RBI asks for two percentage points over the usual eleven point five per cent. What is the ratio now, and how much more capital does the bank need?
+> 1 S: ✓ Q11 "DF-13 · on issue" · 2 C: Q12 "RWA 60,000 · capital 7,800 · need 11.5 + 2" · H: 25 s [F30, F17]
+
+N082d · Seven thousand eight hundred divided by sixty thousand is thirteen per cent. The new line is thirteen point five, so half a per cent is missing. Half a per cent of sixty thousand is three hundred crore. Nine or more right means both mirrors and the shop window are clear; fewer tells you which chapter to replay.
+> 1 C: keys "7800 ÷ 60000 × 100 = 13" · "60000 × 0.5 ÷ 100 = 300" · 2 N: "9–12: clear · fewer: replay that chapter" [F17]
 
 ## Rebuilding it
 

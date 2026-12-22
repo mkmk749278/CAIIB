@@ -1,5 +1,6 @@
 # B07b · "People, systems and floods: operational-risk capital and the full CRAR" · CLASS EDITION (script c1, with cue sheet)
 * Craft: 2026-12-18, live-lecture pass (Gemini, skill caiib-live-lecture-craft v2) checked by Claude; content review `course/bfm/_batches/craft_all/review_B1.md`, all fixes applied. **LOCKED (craft).**
+* Past-question lines: 2026-12-23, Gemini pqB8 (PR #222) rewritten into the class voice and checked by Claude (facts in RBI text or the fact sheet, sums worked twice). **LOCKED.**
 
 - **c1 (2026-12-14)**: first full script, written by Claude from the fact sheet, with the past-question pass built in
   (four past-exam mentions, a case just before the round, a past-exam round of eight). Module B batch 6.
@@ -118,6 +119,9 @@ N023 · Bring back your three hundred and sixty crore average from the start of 
 N024 · Three hundred and sixty times fifteen percent, zero point one five, gives fifty-four crore of capital charge. Multiply fifty-four by twelve point five, just as we did for market risk, and you get six hundred and seventy-five crore of operational-risk RWA.
 > 1 S: the calculator "360 × 15 % = 54 · 54 × 12.5 = 675" · 2 S: answer box "charge ₹54 cr · R-W-A ₹675 cr" [F3, F6] · 3 S: the third jar fills a little
 
+N024a · Why twelve point five? It is one hundred divided by eight, from Basel's eight percent minimum. India asks for nine, but RBI's rule still uses the same twelve point five.
+> 1 C: keys "100 ÷ 8 = 12.5" [F6]
+
 N025 · Now look at what happens when one of the three years goes badly. Suppose gross income was four hundred crore, then minus forty crore, then five hundred crore. What happens to that negative year?
 > 1 S: a bar chart "400 · −40 · 500", the middle bar red · H: 4 s
 
@@ -192,6 +196,9 @@ N045 · Basel Two's third method is the Advanced Measurement Approach, AMA, wher
 N045a · Two headline numbers to remember for AMA: the model must meet a ninety-nine point nine percent confidence level over a one-year holding period, and insurance can cut the capital charge by up to twenty percent. A later operational-risk class picks up the loss-data governance side.
 > 1 C: card "A-M-A: 99.9 % over one year · internal and external data, scenarios, control factors · 5 years of loss data · insurance up to 20 %" [F10] · 2 N: "loss events and their management → B12"
 
+N045b · One name does not belong in this family. Foundation internal ratings-based is a credit-risk method, from our Basel class. Papers slip it in beside BIA, the Standardised Approach and AMA.
+> 1 C: trap card "F-IRB = credit risk, not operational ✗" [F11]
+
 N046 · Now one future footnote to keep separate from today's BIA sums. From April twenty twenty-seven, RBI replaces BIA with Basel Three's new standardised approach, with no parallel run. It applies to commercial banks, excluding small finance banks, local area banks, payments banks, and regional rural banks.
 > 1 C: card "issued, coming 1 Apr 2027: Basel III standardised approach replaces B-I-A · no parallel run · not for SFBs, LABs, payments banks, RRBs" [F12]
 
@@ -235,6 +242,9 @@ N057 · Total RWA equals credit RWA, plus the market-risk capital charge times t
 
 N058 · Watch the one trap that catches tired candidates: credit risk already arrives as RWA, while market and operational risk arrive as capital charges. Multiply only the two charges by twelve point five, never credit RWA.
 > 1 C: trap card "12.5 × credit R-W-A ✗ · only the two charges × 12.5" [F7]
+
+N058a · So read the label on every figure. If the paper already gives market and operational RWA, not charges, just add the three.
+> 1 S: two labels "charge → × 12.5" · "RWA → add as it is" [F7]
 
 N059 · Try one quick build. Credit RWA is five thousand crore, the market-risk charge, already scaled, is twenty crore, and the operational-risk charge is forty crore. What is the bank's total RWA?
 > 1 S: try card "credit R-W-A ₹5,000 cr · market charge ₹20 cr · operational charge ₹40 cr · total R-W-A?" · H: 10 s
@@ -291,8 +301,8 @@ N075 · Spot the two traps you just beat: seeing eleven percent total capital, t
 
 ## Past-exam round
 
-N076 · Now an eight-question exam round across every operational-risk angle. Keep a tally as we go. Question one: gross income over three years is two hundred crore, zero, and three hundred crore. What is the BIA capital charge?
-> 1 C: practice card "Past-exam round · 8" · 2 S: Q1 "200 · 0 · 300" · H: 10 s
+N076 · Now a ten-question exam round across every operational-risk angle. Keep a tally as we go. Question one: gross income over three years is two hundred crore, zero, and three hundred crore. What is the BIA capital charge?
+> 1 C: practice card "Past-exam round · 10" · 2 S: Q1 "200 · 0 · 300" · H: 10 s
 
 N077 · Thirty-seven point five crore: drop the zero year, average two hundred and three hundred over two years to get two hundred and fifty crore, then multiply by fifteen percent. Next, question two: under TSA, commercial banking gross income is two hundred and forty crore. What is that line's charge?
 > 1 S: ✓ Q1 "200 + 300 = 500 · 500 ÷ 2 = 250 · 250 × 15 % = 37.5" · 2 S: Q2 · H: 8 s
@@ -312,11 +322,17 @@ N081 · Ninety-nine point nine percent over a one-year horizon. Next, question s
 N082 · No, insurance claims are stripped out as one-off items. Next, question seven: under TSA, one year's combined total across all eight lines comes out negative. How does that year count in the three-year average?
 > 1 S: ✓ Q6 "no, taken out" · 2 S: Q7 · H: 6 s
 
-N083 · It counts as zero in the sum, and still stays in the three-year divisor. Last one, question eight: from April twenty twenty-seven, what replaces BIA for commercial banks in India?
+N083 · It counts as zero in the sum, and still stays in the three-year divisor. Question eight: from April twenty twenty-seven, what replaces BIA for commercial banks in India?
 > 1 S: ✓ Q7 "zero, still ÷ 3" · 2 S: Q8 · H: 6 s
 
-N084 · Basel Three's new standardised approach, built on the business indicator. Check your score; any miss points straight to either the gross-income exclusions or the beta and slab numbers.
-> 1 S: ✓ Q8 "Basel III standardised approach" · 2 N: "missed a % → chapter 3 · missed income → chapter 1"
+N084 · Basel Three's new standardised approach, built on the business indicator. Question nine: which of these is not one of Basel Two's operational-risk methods? Basic Indicator, Standardised, foundation internal ratings-based, or Advanced Measurement?
+> 1 S: ✓ Q8 "Basel III standardised approach" · 2 S: Q9 four tiles · H: 6 s [F11]
+
+N084a · Foundation internal ratings-based. Last, question ten: one desk of a bank works as escrow agent and paying agent for corporate bonds, with gross income of one hundred and sixty crore. Which business line is it, which beta, and what is that desk's charge for the year?
+> 1 S: ✓ Q9 "F-IRB" · 2 C: Q10 "escrow + paying agent · gross income 160" · H: 12 s [F8]
+
+N084b · Agency services, fifteen percent, so twenty-four crore. Check your score; any miss points straight to either the gross-income exclusions or the beta and slab numbers.
+> 1 C: keys "160 × 15 ÷ 100 = 24" · 2 N: "missed a % → chapter 3 · missed income → chapter 1" [F8]
 
 ## The jars from memory
 

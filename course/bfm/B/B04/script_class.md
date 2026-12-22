@@ -1,5 +1,6 @@
 # B04 · "Why banks are regulated: Basel One to Basel Three" · CLASS EDITION (script c1, with cue sheet)
 * Craft: 2026-12-18, live-lecture pass (Gemini, skill caiib-live-lecture-craft v2) checked by Claude; content review `course/bfm/_batches/craft_all/review_B1.md`, all fixes applied. **LOCKED (craft).**
+* Past-question lines: 2026-12-23, Gemini pqB8 (PR #222) rewritten into the class voice and checked by Claude (facts in RBI text or the fact sheet, sums worked twice). **LOCKED.**
 
 - **c1 (2026-12-14)**: first full script, written by Claude from the fact sheet, with the past-question pass built in
   (four past-exam mentions, a case just before the round, a past-exam round of eight). Module B batch 2.
@@ -103,6 +104,9 @@ N026 · Two more names. In nineteen seventy-five came the Basel Concordat. It se
 
 N027 · And in nineteen ninety-seven, the Core Principles for Effective Banking Supervision: twenty-five principles then, and twenty-nine since the twenty twelve revision, a number the April twenty twenty-four update kept. These are the rules for supervisors, not for banks.
 > 1 C: card "Core Principles · 1997: 25 · 2012: 29 · Apr 2024 update: still 29" · 2 B: underline "for supervisors" [F8]
+
+N027a · One of those twenty-nine is worth a name, because it brings back our nineteen seventy-five story of who watches a foreign branch. Principle Thirteen: home and host relationships.
+> 1 S: under "29 principles" a tag "No. 13 · home–host" linked by a line to the 1975 Concordat [F33]
 
 N028 · Check yourself on one detail: if a new Basel standard comes out today, does it bind your bank tomorrow?
 > 1 S: question card · H: 4 s
@@ -286,6 +290,9 @@ N086 · The global financial crisis of two thousand seven to two thousand nine. 
 N087 · So Basel Three, issued in two thousand ten and finalised in two thousand seventeen, fixed both: higher-quality capital that absorbs losses while the bank is still running, more of it, and a leverage ratio as a simple cap on borrowing regardless of risk weights.
 > 1 S: milestones "2010" and "2017 · finalised" · 2 C: list "better quality · more capital · leverage ratio" [F25, F26]
 
+N087a · The Committee says its aim in one line: to strengthen the regulation, supervision and risk management of banks.
+> 1 C: banner over the Basel III list "aim: strengthen regulation · supervision · risk management" [F25]
+
 N088 · It added buffers built up in good times and drawn down in bad ones, an extra buffer for systemically important banks, a large-exposures limit, and two liquidity ratios: LCR, the liquidity coverage ratio, requiring enough liquid assets to survive thirty days of stress, and NSFR, the net stable funding ratio, requiring stable long-term funding for long-term loans.
 > 1 C: list adds "buffers (good times → bad times) · extra for systemically important banks · large exposures · L-C-R · N-S-F-R" [F26]
 
@@ -338,8 +345,8 @@ N104 · Notice the two slips that cost marks in this case: counting all sixteen 
 
 ## Past-exam round
 
-N105 · Now let's test how much stayed with you across eight exam-style questions. Tally your score as you go. One: under Basel One, at what discount did latent revaluation reserves count in Tier Two?
-> 1 C: practice card "Past-exam round · 8" · 2 S: Q1 · H: 4 s
+N105 · Now let's test how much stayed with you across nine exam-style questions. Tally your score as you go. One: under Basel One, at what discount did latent revaluation reserves count in Tier Two?
+> 1 C: practice card "Past-exam round · 9" · 2 S: Q1 · H: 4 s
 
 N106 · Fifty-five per cent. Two: which risk did the nineteen ninety-six amendment bring into the accord?
 > 1 S: ✓ Q1 "55%" · 2 S: Q2 · H: 4 s
@@ -362,8 +369,11 @@ N111 · The first of April, twenty thirteen, phased in. Seven, a calculation wit
 N112 · Four times three point two is twelve point eight crore, higher than nine, so the charge is twelve point eight crore; times twelve point five gives one hundred and sixty crore of risk-weighted assets. Eight: which of these is not part of Basel Three? A, a leverage ratio. B, the liquidity coverage ratio. C, Tier Three capital. D, a buffer built in good times.
 > 1 S: the calculator "4 × 3.2 = 12.8 · 12.8 × 12.5 = 160" · 2 S: ✓ Q7 "₹12.8 cr · ₹160 cr" · 3 S: Q8, options A to D · H: 6 s
 
-N113 · C, because Basel Three removed Tier Three. Six or more right means the Basel timeline is yours; fewer tells you which chapter to replay.
-> 1 S: ✓ Q8 "C" · 2 N: "6–8: the road is yours · fewer: replay that chapter"
+N113 · C, because Basel Three removed Tier Three. Last, question nine, and read the word except. The Basel definition of operational risk covers all of these except two: failed internal processes, outside events, strategic risk, reputational risk. Which two are left out?
+> 1 S: ✓ Q8 "C" · 2 S: Q9 "op risk leaves out: ?" · H: 6 s
+
+N113a · Strategic risk and reputational risk. Seven or more right means the Basel timeline is yours; fewer tells you which chapter to replay.
+> 1 S: "strategic · reputational" ticked as left out · 2 N: "7–9: the road is yours · fewer: replay that chapter" [F22]
 
 ## The map, from memory
 
