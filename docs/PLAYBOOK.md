@@ -148,7 +148,7 @@ Source: https://www.iibf.org.in/documents/RulesSyllabus/2026/FlagshipCourses/60%
   sub-points, kinds of worked sums and kinds of questions; **no wording, examples, numbers, tables or questions
   copied; no fact taken from it** (it is written to rules of about 2022, before FEM-EIGS 2026, the 2025 RBI Directions,
   the 2026 ECB framework, ISBP 821). Its out-of-date figures are likely wrong options, so they become trap cards. PDF
-  and text in Drive `BFM/_downloads/iibf_book/`, never in git; `tools/research/book_unit.py <unit>`; how a review uses
+  and text in private Drive folder (My Drive, outside the link-shared CAIIB; moved 2026-12-22) `IIBF_books/`, never in git; `tools/research/book_unit.py <unit>`; how a review uses
   it: `research/bfm/depth/iibf_book.md`.
 
 ## 4c. The content method in layers (2026-11-20)

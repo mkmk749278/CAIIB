@@ -2,7 +2,7 @@
 """Print one unit of the IIBF BFM textbook (Macmillan, 1st ed. 2023) as text, for a depth check.
 
 The book is a LEAD, never a source and never copied (CLAUDE.md hard lines; research/bfm/depth/iibf_book.md).
-Its text lives in Drive `BFM/_downloads/iibf_book/bfm.txt` (pdftotext -layout of the PDF); never in git.
+Its text lives in the private Drive folder `IIBF_books/bfm.txt` (My Drive, outside CAIIB) (pdftotext -layout of the PDF); never in git.
 
   python3 -I tools/research/book_unit.py A4            # whole unit A4 (book Unit 4) to stdout
   python3 -I tools/research/book_unit.py A4 --toc      # the unit's section list only
@@ -23,8 +23,8 @@ UNITS = [f"A{i}" for i in range(1, 11)] + [f"B{i}" for i in range(1, 9)] + \
 def load():
     if not os.path.exists(TXT):
         os.makedirs(CACHE, exist_ok=True)
-        subprocess.run([os.path.join(ROOT, "tools/drive/drive.sh"), "pull", "BFM/_downloads/iibf_book", CACHE],
-                       check=True, env={**os.environ, "GDRIVE_INCLUDE": "bfm.txt"})
+        subprocess.run([os.path.join(ROOT, "tools/drive/drive.sh"), "pull", "IIBF_books", CACHE],
+                       check=True, env={**os.environ, "GDRIVE_INCLUDE": "bfm.txt", "GDRIVE_CAIIB_FOLDER_ID": "root"})
     return open(TXT, encoding="utf-8").read().split("\n")
 
 
