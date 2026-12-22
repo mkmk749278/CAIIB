@@ -1,0 +1,17 @@
+{
+ "note": "The shared Gemini work pool (owner, 2026-12-22). No addresses here: they are repo secrets. Paths start in My Drive.",
+ "live": false,
+ "geminis": {
+  "1": {"tag": "GEMINI-1", "to": "HANDOFF_TO"},
+  "2": {"tag": "GEMINI-2", "to": "GEMINI2_TO"},
+  "3": {"tag": "GEMINI-3", "to": "HANDOFF_TO"}
+ },
+ "projects": [
+  {"repo": "CAIIB", "root": "CAIIB/_gemini/handoff", "glob": "/*/*", "home": "1", "home_prefix": {"ABM_": "3"}, "rules": "the skill files named in the request (CAIIB/_gemini/skill_files/)"},
+  {"repo": "Be-Practical-with-Kishore", "root": "Creator/English", "glob": "/*/handoff/*", "home": "2", "rules": "Creator/English/GEMINI.md"},
+  {"repo": "Margin-of-Error", "root": "Margin-of-Error", "glob": "/*/handoff/*", "home": "2", "rules": "Margin-of-Error/GEMINI.md"},
+  {"repo": "lumin-studio", "root": "Lumin-Studio/episodes", "glob": "/*/handoff/*", "home": "2", "rules": "the request itself"},
+  {"repo": "The-Mechanical-Paradox", "root": "The-Mechanical-Paradox", "glob": "/*/handoff/*", "home": "2", "rules": "the request itself"}
+ ],
+ "minutes": {"start": 35, "work": 90, "work_stage": 150, "rest": 120, "keep_with_same": 30}
+}

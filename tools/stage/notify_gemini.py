@@ -17,7 +17,7 @@ from email.message import EmailMessage
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'gemini'))
-from open_jobs import next_job, refresh_quietly
+from open_jobs import LIVE, next_job, refresh_quietly
 
 ROOT = Path(__file__).resolve().parents[2]
 DRIVE = str(ROOT / 'tools/drive/drive.sh')
@@ -77,6 +77,10 @@ def main():
 
 def send_wake(subject_tail, task, url):
     """Send the [GEMINI-HANDOFF] wake-up by Gmail SMTP; returns False (and says so) without the secrets."""
+    if LIVE:  # the shared pool wakes one free Gemini itself (2026-12-22)
+        from pool import start
+        start()
+        return True
     user, pw = os.environ.get('GMAIL_ADDRESS', ''), os.environ.get('GMAIL_APP_PASSWORD', '')
     to = os.environ.get('HANDOFF_TO', '') or user
     if not (user and pw):

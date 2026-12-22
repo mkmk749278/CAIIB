@@ -15,10 +15,17 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 DRIVE = str(ROOT / 'tools/drive/drive.sh')
 IST = dt.timezone(dt.timedelta(hours=5, minutes=30))
+LIVE = json.loads((ROOT / 'tools/gemini/pool.json').read_text())['live']  # the shared pool (pool.py) gives the jobs out
 lane = lambda name: 'ABM' if name.startswith('ABM_') else 'BFM'
 
 
 def next_job(name):
+    if LIVE:
+        return """
+## Before you start, and before you stop (every run)
+Follow the top lines of your own job list, `CAIIB/_gemini/pool/jobs_G<your number>.md`: save `working_G<your number>.md` in this
+request's folder first, and open the list again after you save your answer. The job is yours only while it stands on your list.
+"""
     f = f'CAIIB/_gemini/OPEN_JOBS_{lane(name)}.md'
     return f"""
 ## Before you start, and before you stop (every run)
@@ -63,6 +70,7 @@ def refresh(write=True):
         text = f'# Open jobs for the {L} Gemini · {now:%d %b %Y, %I:%M %p} IST\n\nOldest first. Do every one that is still unanswered; each request file says how.\n\n' + \
             ('\n'.join(f'{i}. **{d}** · asked {t.astimezone(IST):%d %b, %I:%M %p} IST · folder `CAIIB/_gemini/handoff/{d}/` · https://drive.google.com/file/d/{k}/view' for i, (t, d, k) in enumerate(rows, 1)) or 'Nothing is open. Wait for the next email.') + '\n'
         print(text)
+        if write and LIVE: text = f'# This list has moved ({now:%d %b %Y})\n\nYour jobs are now in `CAIIB/_gemini/pool/jobs_G<your number>.md`.\n'
         if write:
             with tempfile.TemporaryDirectory() as tmp:
                 p = Path(tmp) / f'OPEN_JOBS_{L}.md'; p.write_text(text, encoding='utf-8')
@@ -75,6 +83,9 @@ def refresh_quietly():
     """For the tools that just sent a request: the list is a help, never a reason to fail."""
     try: refresh()
     except Exception as e: print(f'open_jobs not refreshed: {e}', file=sys.stderr)
+    if LIVE:
+        from pool import start
+        start(); print('=== The pool is live and wakes one free Gemini itself: do NOT send the email printed above. ===')
 
 
 if __name__ == '__main__':
