@@ -116,13 +116,13 @@ window.A22_CAPTIONS = [
   },
   {
     "s": 88.04,
-    "e": 91.38,
-    "t": "December twenty twenty-five, and twice in June twenty"
+    "e": 90.76,
+    "t": "December twenty twenty-five, and twice in"
   },
   {
-    "s": 91.38,
+    "s": 90.76,
     "e": 92.04,
-    "t": "twenty-six."
+    "t": "June twenty twenty-six."
   },
   {
     "s": 92.54,
@@ -751,13 +751,13 @@ window.A22_CAPTIONS = [
   },
   {
     "s": 515.78,
-    "e": 519.25,
-    "t": "live market rates, free of platform charges up to fifty"
+    "e": 518.94,
+    "t": "live market rates, free of platform charges up to"
   },
   {
-    "s": 519.25,
+    "s": 518.94,
     "e": 520.4,
-    "t": "thousand dollars a day."
+    "t": "fifty thousand dollars a day."
   },
   {
     "s": 523.4,
@@ -1756,13 +1756,13 @@ window.A22_CAPTIONS = [
   },
   {
     "s": 1202.34,
-    "e": 1204.58,
-    "t": "thirty-eight thousand in the morning and twenty-six"
+    "e": 1204.00,
+    "t": "thirty-eight thousand in the morning and"
   },
   {
-    "s": 1204.58,
+    "s": 1204.00,
     "e": 1205.82,
-    "t": "thousand in the afternoon."
+    "t": "twenty-six thousand in the afternoon."
   },
   {
     "s": 1206.26,
