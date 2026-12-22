@@ -1,0 +1,59 @@
+/* made by tools/check/mock_links.py; do not edit */
+const LINKS = {
+ "A02": {
+  "v": "4SeRCALxWsU",
+  "on": "2026-12-20T13:30:00Z",
+  "t": "Class 3: Nostro"
+ },
+ "A05": {
+  "v": "Xwj_-u08HjY",
+  "on": "2026-12-21T04:30:00Z",
+  "t": "Class 6: Forward Rates"
+ },
+ "A04": {
+  "v": "htrIpDA-OS4",
+  "on": "2026-12-21T01:30:00Z",
+  "t": "Class 5: Cross Rates and the Chain Rule"
+ },
+ "A08": {
+  "v": "8mWP_8pyza8",
+  "on": "2026-12-21T13:30:00Z",
+  "t": "Class 9: Letters of Credit"
+ },
+ "A09": {
+  "v": "W7jiAIevTrU",
+  "on": "2026-12-21T16:00:00Z",
+  "t": "Class 10: UCP 600 Articles That Get Asked"
+ },
+ "A07": {
+  "v": "5xsE5iuMnDc",
+  "on": "2026-12-21T10:30:00Z",
+  "t": "Class 8: Incoterms 2020"
+ },
+ "A06": {
+  "v": "B012o6q8B-8",
+  "on": "2026-12-21T07:30:00Z",
+  "t": "Class 7: Forward Contract Cancellation"
+ },
+ "A11b": {
+  "v": "H6KeXQ2axTE",
+  "on": "2026-12-22T07:30:00Z",
+  "t": "Class 13: Export Finance"
+ },
+ "A00": {
+  "v": "f5Q3DmhqEmE",
+  "on": "2026-12-20T07:30:00Z",
+  "t": "Class 1: Foreign Exchange Basics"
+ },
+ "A03": {
+  "v": "VMhKDqeK_AI",
+  "on": "2026-12-20T16:00:00Z",
+  "t": "Class 4: Forex Rate Sums on a Basic Calculator"
+ },
+ "A12": {
+  "v": "vGbStIoecNw",
+  "on": "2026-12-22T10:30:00Z",
+  "t": "Class 14: Export Bill Discounting and Crystallisation Solved Step by Step"
+ }
+};
+const AT = {"nostro": 170, "spot": 64, "cross": 275, "lcgoods": 182, "five": 260, "cif": 123, "premium": 499, "cancel": 102, "pclimit": 183, "pcdraw": 297, "perunit": 2307, "billbuy": 1382, "billsell": 1463, "crystal": 1327};
