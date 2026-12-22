@@ -454,8 +454,8 @@ N080b · Old notes say one hundred eighty plus ninety, two hundred seventy days.
 > 1 C: trap card "270 days ✗ (before the 2019 amendment) · 330 days incl. litigation ✓" [F29, F43]
 
 
-N081 · The code was amended again in April twenty twenty-six. Its parts start in stages, so keep to these basics for the exam.
-> 1 C: card "IBC (Amendment) Act, 2026 (Act 6 of 2026, assent 6 Apr 2026): commencement in stages · re-check at the freeze" [F31, F42] · H: 2 s
+N081 · The code was amended again in twenty twenty-six, and most of that has been in force since the twenty-sixth of May. The basics you just heard stay the same.
+> 1 C: card "IBC (Amendment) Act, 2026 (Act 6 of 2026, assent 6 Apr 2026): most sections in force from 26 May 2026 (S.O. 2625(E)) · fast-track process removed · creditor-initiated, group and cross-border insolvency NOT yet in force" [F31, F42] · H: 2 s
 
 
 N082 · Road three: sell the bad loan. An ARC, an asset reconstruction company, buys bad loans from banks and works to recover them.
