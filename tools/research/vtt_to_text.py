@@ -3,7 +3,7 @@
 
   python3 -I tools/research/vtt_to_text.py <vtt dir> <videos.tsv> <out dir> [--group recall] [--skip DIR ...]
 
-One track per video: Hindi, then English, then any other (YouTube's auto-dubs give up to 20). Line 1 = id, link, channel, title.
+One track per video: the spoken language if it can be told, then Hindi, English, any other (YouTube's auto-dubs give up to 20). Line 1 = id, link, channel, title.
 --skip: leave out videos whose <id>.txt is already in these folders (batches sent earlier).
 """
 import argparse, html, re
@@ -15,7 +15,9 @@ ap.add_argument("--group"); ap.add_argument("--skip", nargs="*", default=[])
 a = ap.parse_args()
 out = Path(a.out); out.mkdir(parents=True, exist_ok=True)
 done = {f.stem for d in a.skip for f in Path(d).glob("*.txt")}
-rank = lambda f: next((i for i, l in enumerate((".hi", ".en")) if l in f.name[11:]), 9)
+# Only the spoken language's track has ">>" speaker marks; an auto-dub never does (checked on 6 dubbed videos, 2026-12-22).
+rank = lambda f: (0 if "&gt;&gt;" in f.read_text(encoding="utf-8") else 1,
+                  next((i for i, l in enumerate((".hi", ".en")) if l in f.name[11:]), 9))
 n = words = 0
 for row in Path(a.tsv).read_text(encoding="utf-8").splitlines():
     if not row or row.startswith("#"):
