@@ -1,6 +1,6 @@
 # A16 · "Six Files on the Desk: Estimators, Four Qualities, and Point Estimates" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_A16_r1.md`), corrected by Claude; every sum checked · blind listening r1 asked
+- Status: **c1.1 (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_A16_r1.md`), corrected by Claude; every sum checked · blind listening r1: 7 / 8 / 8 / 8, fixed; r2 asked
 - Syllabus: A7.1, A7.2, A7.3. Facts with opened sources: `gemini_ABM_SCRIPT_A16_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module A · May / June 2027".
 - Story: Gomti Bank, Lucknow (illustrative), as in A01 and A02; case: Kaveri Grameen Bank, Thanjavur: Senthil, Lavanya, Prabhakar.
@@ -112,7 +112,7 @@ N024 · Quality one is Unbiasedness. Imagine Dheeraj drawing six random loan fil
 
 > 1 C: "Panel 1 (Unbiasedness): E(θ̂) = θ at a fixed sample size n (arrows centered on bullseye)"
 
-N025 · In symbols, expected value of theta-hat equals theta. For example, the sample mean x-bar is an unbiased estimator of the population mean mu, because on average it neither systematically overstates nor understates mu.
+N025 · If we use the Greek letter theta for any unknown population number and theta-hat for our estimator, then unbiased simply means the expected value of theta-hat equals theta. For example, the sample mean x-bar is an unbiased estimator of the population mean mu, because on average it neither systematically overstates nor understates mu.
 
 > 1 B: "Note: E(x̄) = μ (unbiased) | E(p̂) = p (unbiased) | E(s²) = σ² with n−1 (unbiased)"
 
@@ -148,7 +148,7 @@ N033 · An estimator is consistent if, as sample size small n grows indefinitely
 
 > 1 B: "Sufficient conditions: E(θ̂) → θ AND Var(θ̂) → 0 as n → ∞"
 
-N034 · Pause and catch a classic past exam trap: officers often think Unbiasedness and Consistency mean the same thing. They do not!
+N034 · Now watch a classic exam trap: officers often think Unbiasedness and Consistency mean the same thing. They do not.
 
 > 1 C: "Trap card: Unbiasedness (fixed n) vs Consistency (n → ∞)"
 
@@ -156,7 +156,7 @@ N035 · Unbiasedness is a fixed-sample-size property: does the center hit the ta
 
 > 1 B: "Left: Unbiasedness = fixed n | Right: Consistency = large n (n → ∞)"
 
-N036 · Here is proof they are distinct. Suppose a clerk always reports only the very first loan file he pulls and ignores the other ninety-nine files. That one-file rule is unbiased—its expected value is mu—yet it is NOT consistent, because even if you hand him ten thousand files, his variance never shrinks!
+N036 · Here is proof they are distinct. Suppose a clerk always reports only the very first loan file he pulls and ignores the other ninety-nine files. That one-file rule is unbiased—its expected value is mu—yet it is NOT consistent, because even if you hand him ten thousand files, his variance never shrinks.
 
 > 1 N: "Example: First file X₁ alone → Unbiased, NOT consistent!"
 
@@ -192,7 +192,7 @@ N044 · Part one is Consistency—accuracy improving toward the true parameter a
 
 > 1 B: "Reveal: (1) Consistency | (2) Efficiency ✓"
 
-N045 · Watch the single trap that catches hurried readers in past exam multiple-choice questions: The near miss is picking Unbiased when a question explicitly says the estimate gets closer to the true parameter as sample size grows larger—that wording always points to Consistency.
+N045 · Watch one trap that catches hurried readers in exam questions: do not pick Unbiased when a question says the estimate gets closer to the true value as sample size grows larger—that wording always points to Consistency.
 
 > 1 N: "Near miss alert: 'closer as n grows' → Consistency (not Unbiasedness)"
 
@@ -238,11 +238,11 @@ N055 · Add those six squared gaps on your calculator: eighty-one plus twenty-fi
 
 > 1 B: "Keys: 81 + 25 + 1 + 1 + 25 + 81 = (214)"
 
-N056 · Now stop at the exact spot where exam candidates lose marks! Do we divide two hundred fourteen by six, or by six minus one—which is five?
+N056 · Here is the spot where candidates lose marks. Do we divide two hundred fourteen by six, or by six minus one—which is five?
 
 > 1 G: "Warning banner: Divide by (n − 1) = 5, NOT n = 6!"
 
-N057 · We MUST divide by five—that is n minus one. Press two hundred fourteen, divide by five, equals: forty-two point eight. That is our unbiased sample variance s squared.
+N057 · We must divide by five—that is n minus one. Press two hundred fourteen, divide by five, equals: forty-two point eight. That is our unbiased sample variance s squared.
 
 > 1 B: "Keys: 214 ÷ 5 = (42.8) → Unbiased s² = 42.80 ✓"
 
@@ -250,15 +250,11 @@ N058 · Now press the square root key right away on forty-two point eight: you g
 
 > 1 B: "Keys: 42.8 √ (6.542171) → s ≈ ₹6.54 lakh ✓"
 
-N059 · Let us double-check that sum of squares by an independent shortcut without computing deviations. Square each raw loan and add: four hundred plus five hundred seventy-six plus seven hundred eighty-four plus nine hundred plus one thousand one hundred fifty-six plus one thousand four hundred forty-four equals five thousand two hundred sixty.
+N059 · You can check two hundred fourteen in another way: add the squares of the raw loans, five thousand two hundred sixty, and take away six times the mean squared, five thousand forty-six. Two hundred fourteen again.
 
 > 1 B: "Method 2 Check: Σx² = 400 + 576 + 784 + 900 + 1,156 + 1,444 = 5,260"
 
-N060 · Now compute n times x-bar squared: twenty-nine times twenty-nine is eight hundred forty-one; multiply by six to get five thousand forty-six. Subtract five thousand forty-six from five thousand two hundred sixty: two hundred fourteen! Divide by five: forty-two point eight; square root: six point five four lakh rupees. Exact match.
-
-> 1 B: "Method 2: 5,260 − (6 × 29 × 29) = 5,260 − 5,046 = 214 → 214 ÷ 5 = 42.80 → √42.80 = 6.5422 ✓"
-
-N061 · Why does dividing by six go wrong? Check what two hundred fourteen divided by six gives: thirty-five point six seven—much smaller than forty-two point eight! Because a sample's values always huddle slightly closer to their own sample mean than to the true population mean, dividing by small n makes the spread look artificially too small. Remember: divide by n minus one so the spread does not shrink short.
+N061 · Why does dividing by six go wrong? Check what two hundred fourteen divided by six gives: thirty-five point six seven—much smaller than forty-two point eight. Because a sample's values always huddle slightly closer to their own sample mean than to the true population mean, dividing by small n makes the spread look artificially too small. Remember: divide by n minus one so the spread does not shrink short.
 
 > 1 G: "Anchor: 'Divide by n − 1 so the spread does not shrink short' | Biased (÷6) = 35.67 (too small) vs Unbiased (÷5) = 42.80"
 
@@ -266,9 +262,9 @@ N062 · For Alka at the branch, those two numbers tell a clear story: the typica
 
 > 1 N: "Branch meaning: Center ₹29L, typical file scatter ~₹6.54L"
 
-N063 · Now your turn on the calculator! Look at the five-row gold-loan table on the board—five sampled gold loans in lakh rupees: ten, twelve, fourteen, sixteen, and eighteen. Compute three point estimates: the sample mean x-bar, the unbiased sample variance s squared using n minus one, and the sample standard deviation small s.
+N063 · Now your turn on the calculator. Look at the five-row gold-loan table on the board—five sampled gold loans in lakh rupees: ten, twelve, fourteen, sixteen, and eighteen. Compute three point estimates: the sample mean x-bar, the unbiased sample variance s squared using n minus one, and the sample standard deviation small s.
 
-> 1 C: "Board table (5 rows): Gold Loans (₹ lakh): 10 | 12 | 14 | 16 | 18 | Find x̄, unbiased s², and s" · H: 15 s
+> 1 C: "Board table (5 rows): Gold Loans (₹ lakh): 10 | 12 | 14 | 16 | 18 | Find x̄, unbiased s², and s" · H: 25 s
 
 N064 · Let us check your work step by step. First, add the five loans: ten plus twelve plus fourteen plus sixteen plus eighteen equals seventy. Divide seventy by five: fourteen lakh rupees is your point estimate of the population mean.
 
@@ -278,11 +274,11 @@ N065 · Second, find the gaps from fourteen: minus four, minus two, zero, plus t
 
 > 1 B: "Step 2: Deviations −4, −2, 0, +2, +4 → Squares 16, 4, 0, 4, 16 → SS = 40"
 
-N066 · Third, divide forty by n minus one—five minus one is four. Press forty, divide by four, equals: ten. Notice how dividing by five would have given eight, understating the true variance! Finally, press the square root key on ten: three point one six two three—about three point one six lakh rupees.
+N066 · Third, divide forty by n minus one—five minus one is four. Press forty, divide by four, equals: ten. Notice how dividing by five would have given eight, understating the true variance. Finally, press the square root key on ten: three point one six two three—about three point one six lakh rupees.
 
 > 1 B: "Step 3: s² = 40 ÷ 4 = 10.00 (not 40 ÷ 5 = 8) | s = √10 ≈ ₹3.16 lakh ✓"
 
-N067 · Quick independent check via raw squares: one hundred plus one hundred forty-four plus one hundred ninety-six plus two hundred fifty-six plus three hundred twenty-four equals one thousand twenty. Subtract five times fourteen times fourteen—which is nine hundred eighty—to get forty. Forty divided by four is ten, square root is three point one six. Exact match.
+N067 · A quick shortcut check—raw squares total one thousand twenty minus nine hundred eighty—confirms forty, giving variance ten and standard deviation three point one six.
 
 > 1 B: "Method 2 Check: 1,020 − (5 × 196) = 1,020 − 980 = 40 → 40 ÷ 4 = 10 ✓"
 
@@ -318,7 +314,7 @@ N074 · Check your screen: press thirty-five, divide by two hundred fifty, equal
 
 ## Why Past Exams Test Small-Sample Point Estimates
 
-N075 · Before we move to our case study, pause for one quick observation from past exam papers. Many candidates expect long formulas here, and then freeze when the exam hands them five plain numbers and simply asks for the point estimate of the population mean!
+N075 · Before we move to our case study, pause for one quick observation from past exam papers. Many candidates expect long formulas here, and then freeze when the exam hands them five plain numbers and simply asks for the point estimate of the population mean.
 
 > 1 N: "Past exam pattern: direct small-sample point estimate of μ"
 
@@ -336,11 +332,11 @@ N078 · Now let us travel south to Kaveri Grameen Bank in Thanjavur for a five-q
 
 > 1 S: "Kaveri Grameen Bank, Thanjavur regional cabin — Senthil, Lavanya, Prabhakar"
 
-N079 · Branch Manager Senthil, Credit Analyst Lavanya, and Inspection Officer Prabhakar are reviewing their farm-equipment loan portfolio. Look at the five-row table on the board showing five randomly selected farm-equipment loans in lakh rupees: sixteen, eighteen, twenty-two, twenty-four, and thirty. In addition, out of two hundred loan files checked for collateral compliance, thirty-six lacked updated insurance policies.
+N079 · Branch Manager Senthil, Credit Analyst Lavanya, and Inspection Officer Prabhakar are reviewing their farm-equipment loan portfolio. Five farm-equipment loans, picked at random, stand on the board, in lakh rupees: sixteen, eighteen, twenty-two, twenty-four, and thirty. In addition, out of two hundred loan files checked for collateral compliance, thirty-six lacked updated insurance policies.
 
-> 1 C: "Board table (Thanjavur Case): 5 Loans (₹ lakh): 16 | 18 | 22 | 24 | 30 || Compliance check: 36 of 200 lacked updated insurance" · H: 15 s
+> 1 C: "Board table (Thanjavur Case): 5 Loans (₹ lakh): 16 | 18 | 22 | 24 | 30 || Compliance check: 36 of 200 lacked updated insurance"
 
-N080 · Question one. Using the five sampled farm-equipment loans on the board, compute the unbiased point estimate of the population mean loan size.
+N080 · Question one. What is the best single guess for the average farm-equipment loan of the whole branch?
 
 > 1 B: "Q1: Sample = 16, 18, 22, 24, 30 → find point estimate of μ" · H: 10 s
 
@@ -348,21 +344,21 @@ N081 · Check your calculator: sixteen plus eighteen is thirty-four; plus twenty
 
 > 1 B: "Q1 Answer: 110 ÷ 5 = ₹22.00 lakh ✓"
 
-N082 · Question two. Using the same five loans and your mean of twenty-two lakh rupees, compute the unbiased sample variance s squared and the sample standard deviation small s.
+N082 · Question two. A clerk already has the five squared gaps from the mean: together they come to one hundred twenty. He divides by five. What variance does he report, what should it be, and which of the four qualities has he lost?
 
-> 1 B: "Q2: Sample = 16, 18, 22, 24, 30 (x̄ = 22) → find unbiased s² (÷ 4) and s" · H: 15 s
+> 1 B: "Q2: 16, 18, 22, 24, 30 · mean 22 · sum of squared gaps = 120 · the clerk writes 120 ÷ 5. Right? Which quality is lost?" · H: 15 s
 
-N083 · Let us check each step carefully. The five gaps from twenty-two are minus six, minus four, zero, plus two, and plus eight. Square each gap: thirty-six, sixteen, zero, four, and sixty-four.
+N083 · He reports twenty-four. It should be one hundred twenty divided by four, five minus one: thirty.
 
-> 1 B: "Q2 Gaps: −6, −4, 0, +2, +8 → Squares: 36, 16, 0, 4, 64"
+> 1 B: "Clerk: 120 ÷ 5 = 24 ✗ · Right: 120 ÷ (5 − 1) = 30 ✓"
 
-N084 · Add the five squares: thirty-six plus sixteen is fifty-two; plus zero is fifty-two; plus four is fifty-six; plus sixty-four equals one hundred twenty. Divide one hundred twenty by n minus one—five minus one is four—to get thirty as the unbiased sample variance.
+N084 · And the quality he lost is unbiasedness. Dividing by the full count comes out too small on average, so the loans look steadier than they are.
 
-> 1 B: "Q2 SS = 120 → s² = 120 ÷ 4 = 30.00 ✓"
+> 1 B: "÷ n is too small on average → biased · ÷ (n − 1) is unbiased"
 
-N085 · Press the square root key on thirty: five point four seven seven two—about five point four eight lakh rupees for the sample standard deviation. Independent check via raw squares: two hundred fifty-six plus three hundred twenty-four plus four hundred eighty-four plus five hundred seventy-six plus nine hundred equals two thousand five hundred forty; subtract five times twenty-two times twenty-two—which is two thousand four hundred twenty—to get one hundred twenty again. Exact match.
+N085 · The sample standard deviation is the square root of thirty, about five point four eight lakh rupees.
 
-> 1 B: "Q2 s = √30 ≈ ₹5.48 lakh | Method 2: 2,540 − 2,420 = 120 → 120 ÷ 4 = 30 ✓"
+> 1 B: "s = √30 ≈ ₹5.48 lakh"
 
 N086 · Question three. From Prabhakar's collateral check—thirty-six files lacking updated insurance out of two hundred files inspected—compute the unbiased point estimate p-hat of the non-compliance proportion, in decimal and percentage.
 
@@ -372,25 +368,25 @@ N087 · Press thirty-six, divide by two hundred, equals: zero point one eight, o
 
 > 1 B: "Q3 Answer: 36 ÷ 200 = 0.18 (18%) ✓"
 
-N088 · Question four. Next, Senthil wants to estimate the average balance of a normally distributed deposit book. Lavanya proposes using the sample mean x-bar, while Prabhakar proposes using the sample median. Both estimators are unbiased—which estimator is more efficient, and why?
+N088 · Question four. Lavanya tests two formulas for the average deposit, where the true average is fifty thousand rupees. The first gives fifty thousand on average, even with small samples. The second gives fifty-two thousand with small samples, and closes in on fifty thousand as the samples grow. Which one is unbiased, and what do we call the second?
 
-> 1 B: "Q4: Normal population → Sample Mean x̄ vs Sample Median (both unbiased) → which is more efficient?" · H: 7 s
+> 1 B: "Q4: true mean ₹50,000 · Formula 1: ₹50,000 on average at every n · Formula 2: ₹52,000 at small n → ₹50,000 as n grows" · H: 10 s
 
-N089 · Lavanya's sample mean x-bar is more efficient, because for a normal population the sample mean has a smaller sampling variance than the sample median—meaning its estimates cluster more tightly around the true population mean.
+N089 · The first is unbiased: it is right on average at any sample size. The second is biased in small samples, and still consistent, because it closes in on the truth as the sample grows. So an estimator can have one quality without the other.
 
-> 1 B: "Q4 Answer: Sample Mean x̄ — smaller sampling variance (σ² ÷ n < ~1.57 σ² ÷ n) ✓"
+> 1 B: "Formula 1: unbiased · Formula 2: biased in small samples, but consistent"
 
-N090 · Question five. A junior clerk at Thanjavur suggests an even faster shortcut: average only the very first deposit account and the very last deposit account in the sample, throwing away all the accounts in between. Which of the four properties of a good estimator does that shortcut violate directly?
+N090 · Question five. Senthil writes in his note: the average farm-equipment loan of this branch is twenty-two lakh rupees. The auditor asks, how sure are you, and how far off can it be? What kind of estimate has Senthil given, and what kind does the auditor want?
 
-> 1 B: "Q5: Averaging only first & last account (ignoring all middle accounts) → which property violated?" · H: 5 s
+> 1 B: "Q5: 'Average loan: ₹22 lakh.' · Auditor: how sure, how far off? → which two kinds of estimate?" · H: 7 s
 
-N091 · That violates Sufficiency—by discarding all the middle observations, the clerk throws away valuable sample information about the population mean.
+N091 · Senthil gave a point estimate: one number, and nothing about its error. The auditor wants an interval estimate: a range, with a confidence level.
 
-> 1 B: "Q5 Answer: Sufficiency ✓"
+> 1 B: "Point estimate: one number · Interval estimate: range + confidence level"
 
 ## Rapid Recall and Homework
 
-N092 · Let us lock down the core ideas from today's desk session with a quick four-question recall. Answer each one in your head during the pause.
+N092 · Before we close, let us review four core ideas from today's desk session in a quick recall. Answer each one in your head during the pause.
 
 > 1 C: "Recap card: 4 Checks (Estimator vs Estimate · 4 Qualities · n − 1 Trap · Point vs Interval)"
 

@@ -38,3 +38,5 @@ Inside current assets of 500: stock 220 (40 of it has not moved for over a year)
 Current ratio 400 ÷ 320 = 1.25 · quick ratio 220 ÷ 320 = 0.69 · debt to equity 320 ÷ 650 = 0.49 · TOL to TNW 640 ÷ 650 = 0.98 · interest cover 270 ÷ 70 = 3.86 · DSCR (150 + 80 + 70) ÷ (70 + 80) = 300 ÷ 150 = 2.00 · stock turnover 1,400 ÷ 175 = 8 times, 46 days · debtors 2,000 ÷ 225 = 8.89 times, 41 days · net margin 7.5 % · ROCE 270 ÷ 970 = 27.84 % · ROE 150 ÷ 650 = 23.08 % = 7.5 % × 1.5504 × 1.9846.
 
 What they tell: safe on debt and earnings, thin on daily cash. That is why the instalment bounced in C06.
+
+Days (C10): raw material 20, work in progress 10, finished pumps 16 (46 together), dealers 41: gross cycle 87; suppliers 27: net cycle 60 days. Cash operating cost 1,650 a year (1,400 + 250): 6 cycles of 360 days, 275 lakh.
