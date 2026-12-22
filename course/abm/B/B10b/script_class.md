@@ -124,7 +124,7 @@ N021 · Because whenever variable pay is up to two hundred per cent of fixed pay
 
 N022 · Now push the number higher. What if Siddharth's approved variable pay climbs to two hundred fifty per cent of fixed pay — crossing the two hundred per cent bridge? Does the non-cash share stay at half, or jump higher?
 
-> 1 N: "Variable pay > 200% of fixed (e.g. 250%) → minimum non-cash share?" · H: 5 s
+> 1 N: "Variable pay > 200% of fixed (e.g. 250%) → non-cash share: still half, or higher?" · H: 5 s
 
 N023 · At least sixty-seven per cent — roughly two-thirds — must be non-cash share-linked instruments. That way, if reckless loans sink the share price later, Siddharth loses alongside shareholders.
 
@@ -154,7 +154,7 @@ N028 · At least sixty per cent of total variable pay must be deferred for a min
 
 N029 · What about the cash portion sitting inside that variable pay? Pause and guess — can Siddharth take the entire cash slice today, or must part of the cash bonus also be deferred?
 
-> 1 N: "Minimum deferral on the CASH portion of variable pay?" · H: 5 s
+> 1 N: "Cash portion: all today, or part of it deferred?" · H: 5 s
 
 N030 · At least fifty per cent of the cash bonus must also be deferred under the same minimum three-year horizon.
 
