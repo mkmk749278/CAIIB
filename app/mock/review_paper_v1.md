@@ -68,3 +68,20 @@ Right option: `No, ₹7 lakh is still unpaid`
   Nothing from A10, A11, A16b, A19c, A22, B09, B13, D06b. No NSFR sum, no MCLR.
 - **Suggested swaps, not blocking:** `notreasury` → T-bill yield sum; `sfb` → agricultural NPA by crop season; `beta` → haircut sum;
   `backoffice` → TCS on an LRS remittance; `basel1` → a D-SIB / countercyclical buffer statement question.
+
+# Round 2 (22 Dec 2026)
+
+**Verdict: ADOPT.** No High, Medium or Low finding left open. `tools/check/mock_questions.js`: no faults (100 questions, 28 / 30 / 27 / 15, 29 typed).
+
+1. **Round 1 fixes: all landed.** `payout` (AT1 1.5%, Tier 2 2%, CET1 7.2%: keep 60% is now the only answer), `crwa` / `crar` story, `mrr`, `student`,
+   `eefc` (2 and 3), `cmb` (1 and 3), `upgrade` (15 + 7 = 22), `noplan`, `crystal`, `billbuy`, `dirty`, `billsell`, `inherit`, `rwa`, `five`.
+   `sfb` is gone (question replaced).
+2. **New questions, solved first, then checked:**
+   - `dsib`: all three right (B05 N052, N064).
+   - `kmv`: KMV (B10 N086-N088).
+   - `nsfr`: 500 + 950 + 200 = 1,650; ÷ 1,375 = 120%. Wrong options recomputed: 105.45, 116.36, 138.18 all come from the slip named (B14b N013-N015).
+   - `auction`: coupon of a new security (C03 N044-N045).
+   - `crop`: 2 and 3 (D02 N065-N067; fact sheet D3.1_D02 F22).
+   No question or option in the paper gives these answers away.
+3. **Typed sums turned into options** (`country`, `lrs`, `volscale`, `tier2`, `fxcharge`, `noop`, `noncomp`, `htm`, `networth`): one right option each,
+   every wrong value still comes from its slip, and the reasons read correctly.
