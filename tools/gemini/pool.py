@@ -262,7 +262,7 @@ def workflow(name, inputs=None):
         path = f'repos/{repo}/actions/workflows/{name}/{path}'
         if tok:
             r = urllib.request.Request(f'https://api.github.com/{path}', data=json.dumps(body).encode() if body else None,
-                                       headers={'Authorization': f'Bearer {tok}', 'Accept': 'application/vnd.github+json'})
+                                       headers={'Authorization': f'Bearer {tok}', 'Accept': 'application/vnd.github+json', 'Content-Type': 'application/json'})
             with urllib.request.urlopen(r, timeout=60) as x: out = x.read().decode()
         else:
             r = subprocess.run(['gh', 'api', path, *(['-X', 'POST', '--input', '-'] if body else [])], input=json.dumps(body) if body else None, capture_output=True, text=True)
