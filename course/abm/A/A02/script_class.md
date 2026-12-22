@@ -1,6 +1,6 @@
 # A02 · "From a Drawer of Files to One Table: Collecting Data, Tabulation, and Frequency Distributions" · CLASS EDITION (r1, with cue sheet)
 
-- Status: **c2 (23 Dec 2026)** · Gemini 1 draft following ABM_SCRIPT_RULES.md + model_script_B05.md + A_status.md + gemini_ABM_PLAN_A_r1.md §A02
+- Status: **c2.1 LOCKED (23 Dec 2026)** · blind listening r1 7/8.5, r2 9/9 and 9, every point fixed · Gemini 1 draft following ABM_SCRIPT_RULES.md + model_script_B05.md + A_status.md + gemini_ABM_PLAN_A_r1.md §A02
 
 - Plan: gemini_ABM_PLAN_A_r1.md §A02 + A_status.md (wins over plan: teach class width = (highest − lowest) ÷ number of classes with teacher + learner sum; one-way, two-way and many-way tables on a card) + bank.csv A1.5–A1.7 (and mis-tagged A1.1–A1.4 rows). Course order: A01 → A02 → A03.
 
@@ -170,7 +170,7 @@ N033 · Now Dheeraj opens the quantitative file of forty-two loans to group them
 
 > 1 S: Lucknow loan list showing 41 loans in ₹12L–₹48L and one stray ₹90L loan
 
-N034 · A value that sits far away from the rest of the observations — like ninety sitting beside three, seven, and nine — is called an outlier. This has come up in past exams: an outlier is an unusual data point far removed from the rest of the dataset, and spotting it early stops it from distorting your whole table.
+N034 · A value that sits far away from the rest of the observations — whether it is ninety lakh sitting way past forty-eight lakh, or a small list with ninety sitting beside three, seven, and nine — is called an outlier. This has come up in past exams: an outlier is an unusual data point far removed from the rest of the dataset, and spotting it early stops it from distorting your whole table.
 
 > 1 C: "Outlier = unusual value far from the rest (e.g. 3, 7, 9, 90 → 90)"
 
@@ -396,7 +396,7 @@ N088 · Seal all three curves with one memory line: Less-than rises on upper wal
 
 N089 · Quick check. Alka wants to compare the housing-loan size distributions of Lucknow branch and Kanpur branch on one single graph without overlapping bars hiding each other. Which frequency diagram should Dheeraj choose, and what goes on the horizontal axis?
 
-> 1 N: "Check 3: Compare 2 branches on one graph → (1) Which frequency diagram? (2) What on x-axis?" · H: 5 s
+> 1 N: "Check 3: Compare 2 branches on one graph → (1) Which frequency diagram? (2) What on x-axis?" · H: 7 s
 
 N090 · A frequency polygon, plotting the class marks — or midpoints — on the horizontal axis.
 
@@ -428,15 +428,15 @@ N096 · First find the five-to-ten lakh frequency: press five two, minus, two se
 
 > 1 B: "Case Q2: 5–10L f = 52 − 27 = 25 → FD = 25 ÷ 5 = 5.0 · Ratio = 5.0 ÷ 2.0 = 2.5× taller ✓ (Raw 25 ÷ 20 = 1.25× is wrong)" [F11]
 
-N097 · Question three: out of eighty deposits, fifty-two are below ten lakh. How many are ten lakh or more — the more-than cumulative frequency at ten lakh.
+N097 · Question three: out of eighty deposits, fifty-two are below ten lakh. How many are ten lakh or more? That is the more-than cumulative frequency at ten lakh.
 
-> 1 N: "Case Q3: How many deposits are ₹10L or more? (N = 80, <10L = 52)" · H: 5 s
+> 1 N: "Case Q3: How many deposits are ₹10L or more? (N = 80, <10L = 52)" · H: 7 s
 
 N098 · Twenty-eight deposits. Take total eighty minus fifty-two below ten lakh — press eight zero, minus, five two, equals twenty-eight. Checking the second way: twenty deposits in ten to twenty lakh plus eight deposits in twenty to forty lakh also equals twenty-eight. The near miss of fifty-two counts deposits below ten lakh instead of ten lakh and above, while taking only twenty leaves out the eight deposits in twenty to forty lakh.
 
 > 1 B: "Case Q3: 80 − 52 = 28 ✓ (Check: 20 + 8 = 28 ✓ · 52 is <10L; 20 misses 20–40L)" [F10]
 
-N099 · Question four: if Radhika plots both the less-than ogive and the more-than ogive for these eighty deposits, which slab contains the crossing point, and which average does that crossing give?
+N099 · Question four: remember twenty-seven deposits are below five lakh and fifty-two are below ten lakh. If Radhika plots both the less-than ogive and the more-than ogive for these eighty deposits, which slab contains the crossing point, and which average does that crossing give?
 
 > 1 N: "Case Q4: Both ogives plotted (N = 80) → (1) Which slab holds the crossing? (2) Which average?" · H: 7 s
 
@@ -466,7 +466,7 @@ N105 · Question two: a frequency table uses the classes zero to four, five to n
 
 > 1 N: "Q2: Classes 0–4, 5–9, 10–14, 15–19 → (1) Inclusive or Exclusive? (2) True class width?" · H: 7 s
 
-N106 · Inclusive, and the true class width is five — not four. Four does not repeat as the next lower limit, and with the adjustment of zero point five the true boundaries are minus zero point five to four point five, whose width is five.
+N106 · Inclusive, and the true class width is five — not four. Four does not repeat as the next lower limit, and applying the standard zero point five adjustment gives true boundaries of minus zero point five to four point five, whose width is five.
 
 > 1 N: "Q2: Inclusive ✓ · True width = 5 ✓ (4.5 − (−0.5) = 5, never 4)" [F7] [F8]
 

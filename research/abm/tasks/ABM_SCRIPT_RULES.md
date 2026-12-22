@@ -65,3 +65,4 @@ Both were good classes with one shared fault: the case and the round asked again
 - The question may not carry its own answer ("skips Step two … which step?").
 - No names of researchers and years in a row. Only what past papers ask; the rest on the card.
 - Never tell the listener how many seconds they have; never "calculator ready", "lock it in", "seal", "crisp".
+- A sum with more than three calculator steps: 15 s, and the voice says once, in its own words, to stop the video if they need longer. A symbol (d, f, N) is named aloud before a question uses it. In a case, repeat the two or three numbers a question needs. No word for a table before the listener has met it.

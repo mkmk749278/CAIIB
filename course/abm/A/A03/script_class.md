@@ -1,6 +1,6 @@
 # A03 · "One Number for the Whole Table: Arithmetic Mean, Missing Frequency, and Combined Mean" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_A03_r1.md`), corrected by Claude; every sum checked · blind listening r1 asked
+- Status: **c1.1 (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_A03_r1.md`), corrected by Claude; every sum checked · blind listening r1 7/8/–/8, every point fixed, r2 asked
 - Syllabus: A3.1, A3.2. Facts with opened sources: `gemini_ABM_SCRIPT_A03_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module A · May / June 2027".
 - Story: Gomti Bank, Lucknow (illustrative), as in A01 and A02; case: Sabarmati Bank, Surat: Hemant, Sarita, Zafar.
@@ -32,7 +32,7 @@ N005 · In statistics, a single representative value that summarises an entire s
 
 ## Simple Arithmetic Mean and Its Properties
 
-N006 · Before touching the big forty-day table, Alka picks up four small-business loan files sitting on her desk: twelve lakh, eighteen lakh, twenty-four lakh, and twenty-six lakh.
+N006 · Before touching a full grouped table, Alka picks up four small-business loan files sitting on her desk: twelve lakh, eighteen lakh, twenty-four lakh, and twenty-six lakh.
 
 > 1 S: Four loan files on Alka's desk: ₹12L, ₹18L, ₹24L, ₹26L
 
@@ -166,11 +166,11 @@ N038 · Look at how it works as our second check on the exact same NEFT table. P
 
 > 1 B: "Step-Deviation Check: A = 35, i = 10 · d = (m − 35) ÷ 10 → −2, −1, 0, +1, +2"
 
-N039 · For each row, subtract thirty-five from the midpoint and divide by ten. Fifteen becomes minus two; twenty-five becomes minus one; thirty-five becomes zero; forty-five becomes plus one; fifty-five becomes plus two.
+N039 · For each row, subtract thirty-five from the midpoint and divide by ten — call this tiny step d. Fifteen becomes minus two; twenty-five becomes minus one; thirty-five becomes zero; forty-five becomes plus one; fifty-five becomes plus two.
 
 > 1 B: "fd: 4×(−2)=−8 · 8×(−1)=−8 · 14×0=0 · 10×(+1)=+10 · 4×(+2)=+8 → Σfd = +2"
 
-N040 · Multiply each tiny step by its frequency: minus eight, minus eight, zero, plus ten, plus eight. Add them up: minus sixteen plus eighteen gives just plus two.
+N040 · Multiply each tiny step d by its frequency — four, eight, fourteen, ten, and four — giving minus eight, minus eight, zero, plus ten, and plus eight. Add them up: minus sixteen plus eighteen gives just plus two.
 
 > 1 B: "Calc: 2 ÷ 40 = 0.05 → × 10 = 0.50 → + 35 = ₹35.50 lakh ✓"
 
@@ -186,7 +186,7 @@ N043 · One quick boundary rule before you try a grouped sum yourself: what if a
 
 > 1 C: "Limitation: Arithmetic Mean cannot be computed cleanly for open-ended classes (no midpoint)" [F7]
 
-N044 · Your turn on a small three-row table standing on the board. Twenty housing loans at Lucknow sit in three slabs: ten to twenty lakh has four loans, twenty to thirty lakh has ten loans, and thirty to forty lakh has six loans. Find the grouped arithmetic mean in lakh rupees.
+N044 · Your turn on a small three-row table standing on the board. Twenty housing loans at Lucknow sit in three slabs: ten to twenty lakh has four loans, twenty to thirty lakh has ten loans, and thirty to forty lakh has six loans. Find the grouped arithmetic mean in lakh rupees. Pause me here; this one takes a minute.
 
 > 1 N: "Your turn (Board): 10–20 (f=4) · 20–30 (f=10) · 30–40 (f=6) · N=20 → Mean?" · H: 15 s
 
@@ -244,7 +244,7 @@ N057 · Always verify by plugging fourteen back in. Total accounts become twenty
 
 > 1 B: "Check 2 (Plug x=14): (670 + 14×25) ÷ (20 + 14) = 1,020 ÷ 34 = 30 ✓"
 
-N058 · Now your turn on a four-row table standing on the board. A branch table has a given arithmetic mean of twenty-three lakh. Zero to ten lakh has three accounts; ten to twenty lakh has seven accounts; twenty to thirty lakh has x accounts; thirty to forty lakh has eight accounts. Find the missing frequency x.
+N058 · Now your turn on a four-row table standing on the board. A branch table has a given arithmetic mean of twenty-three lakh. Zero to ten lakh has three accounts; ten to twenty lakh has seven accounts; twenty to thirty lakh has x accounts; thirty to forty lakh has eight accounts. Find the missing frequency x. Stop the video if you need longer.
 
 > 1 N: "Your turn (Board): 0–10 (f=3) · 10–20 (f=7) · 20–30 (f=x) · 30–40 (f=8) · Mean = 23 → Find x" · H: 15 s
 
@@ -366,7 +366,7 @@ N086 · Watch the classic slip on reverse-mean sums: officers subtract the total
 
 N087 · Your turn on the basic calculator. Over a week, Farooq's team makes forty recovery calls with an overall average recovery of fifteen thousand rupees. The first twenty-five calls averaged twelve thousand rupees. What is the average recovery of the remaining fifteen calls?
 
-> 1 N: "Your turn: 40 calls avg ₹15k · First 25 calls avg ₹12k → Remaining 15 calls avg?" · H: 10 s
+> 1 N: "Your turn: 40 calls avg ₹15k · First 25 calls avg ₹12k → Remaining 15 calls avg?" · H: 15 s
 
 N088 · Press four zero, times, one five, equals — six hundred, the grand total. Press two five, times, one two, equals — three hundred, the first group's total. Subtract: six zero zero, minus, three zero zero, equals — three hundred leftover. Leftover count is forty minus twenty-five, fifteen. Press three zero zero, divide, one five, equals — twenty thousand rupees.
 
@@ -384,7 +384,7 @@ N090 · Let us leave Lucknow for a five-question branch case at Sabarmati Bank i
 
 N091 · Question one. Zafar's payroll sheet shows sixty clerks averaging forty-five thousand rupees a month, and twenty officers averaging one point zero five lakh rupees a month. Notice the mixed units. What is the combined monthly average salary of all eighty staff in thousand rupees?
 
-> 1 N: "Case Q1: 60 clerks @ ₹45k · 20 officers @ ₹1.05 lakh (mixed units!) → Combined mean (₹k)?" · H: 10 s
+> 1 N: "Case Q1: 60 clerks @ ₹45k · 20 officers @ ₹1.05 lakh (mixed units!) → Combined mean (₹k)?" · H: 15 s
 
 N092 · Sixty thousand rupees. First convert one point zero five lakh into one hundred and five thousand rupees so both groups share the same unit. Then sixty times forty-five is two thousand seven hundred; twenty times one hundred and five is two thousand one hundred; add them to get four thousand eight hundred, and divide by eighty staff to get sixty thousand. Seventy-five thousand is the near miss: it comes from averaging forty-five and one hundred and five without weighting by the unequal headcounts of sixty and twenty.
 
@@ -414,7 +414,7 @@ N098 · Twenty-four crore rupees. Six months at fourteen crore needs a total of 
 
 > 1 B: "Case Q4: Target 6×14 = 84 · Current 5×12 = 60 · 6th month = 84 − 60 = ₹24 cr ✓"
 
-N099 · Question five. In Surat's retail book, home loans average fifty lakh, vehicle loans average ten lakh, and the combined average of both together is twenty lakh. Without knowing the total number of loans, what is the ratio of home loans to vehicle loans?
+N099 · Question five uses that same see-saw balance idea in reverse. In Surat's retail book, home loans average fifty lakh, vehicle loans average ten lakh, and the combined average of both together is twenty lakh. Without knowing the total number of loans, what is the ratio of home loans to vehicle loans?
 
 > 1 N: "Case Q5: Home avg ₹50L · Vehicle avg ₹10L · Combined avg ₹20L → Ratio of Home : Vehicle loans?" · H: 10 s
 
