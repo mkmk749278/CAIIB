@@ -1,6 +1,6 @@
 # Lesson A23 · Simulation
 
-- Status: **c1 (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_A23_r1.md`), corrected by Claude; every sum checked · blind listening r1 asked
+- Status: **c1.1 (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_A23_r1.md`), corrected by Claude; every sum checked · blind listening r1: 7 / 8 / 9 / 8, fixed; r2 asked
 - Syllabus: A9.1, A9.2 (simulation). Facts with opened sources: `gemini_ABM_SCRIPT_A23_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module A · May / June 2027".
 - Story: Gomti Bank, Lucknow (illustrative), as in A01 and A02; case: Musi Commercial Bank, Warangal: Srinath, Padmaja, Raghuram.
@@ -28,15 +28,15 @@ N004 · Alka steps over and asks why Dheeraj cannot simply run linear programmin
 
 > 4 S: Deterministic Model (fixed inputs → exact optimum, e.g. LP) vs Stochastic Model (random inputs → "what-if" outcomes)
 
-N005 · That is what simulation does. In plain words, simulation means imitating a real banking system through a mathematical model so you can test what-if plans safely on paper or on a computer without disrupting live counters. Banks and industries use it whenever a problem is too large or too complex for a direct formula—from teller queues, ATM cash buffers, and inventory reorders to air-traffic control, assembly-line scheduling, and credit-portfolio stress tests.
+N005 · That is what simulation does. In plain words, simulation means imitating a real banking system through a mathematical model so you can test what-if plans safely on paper or on a computer without disrupting live counters. It is used when a problem is too complex for a direct formula: a teller queue, the cash in an ATM, a stress test on the loan book. Outside banking, air-traffic control uses it too.
 
 > 5 S: Simulation = imitating a real system via a model to test "what-if" plans · Uses: teller queues, ATM cash, inventory, air traffic, facility layout
 
-N006 · One quick check before we touch any numbers. Can simulation be used to study past causes as well as forecast future effects, and can it work alongside traditional statistical and management tools? Take a moment to think.
+N006 · One quick thought before we touch any numbers. Simulation imitates a real system. So can a bank use it to look back at an old bottleneck, or only to plan ahead?
 
 > 6 N: "Past causes + future effects? Alongside traditional tools?" · H: 5 s
 
-N007 · Yes to both. Simulation helps trace why past bottlenecks happened and forecasts how a new policy will behave tomorrow, and managers routinely combine it with probability, queuing, and standard management tools.
+N007 · Both. It helps trace why a past queue built up, and it forecasts how a new plan will behave tomorrow. And managers use it along with their other statistical tools, not in place of them.
 
 > 7 S: Check Answer · Both past causes & future effects · Used WITH statistical & management techniques
 
@@ -54,7 +54,7 @@ N010 · Step three: assign non-overlapping two-digit random-number tags to each 
 
 > 10 S: Step 3: Assign non-overlapping 00–99 tags · Step 4: Map random numbers to days · Step 5: Compute simulated average (and profit/cost)
 
-N011 · Here is Farooq's table, built from his last one hundred working days. Follow the first row. Ten packets were needed on twenty days out of one hundred, so the probability is zero point two zero. Twenty packets were needed on thirty-five days: zero point three five. Add the two, and the cumulative probability is zero point five five. The other two rows go the same way, and the last one ends at one.
+N011 · Here is Farooq's table, built from his last one hundred working days. Follow the first row. Ten packets were needed on twenty days out of one hundred, so the probability is zero point two zero. Twenty packets were needed on thirty-five days: zero point three five. Add the two, and the cumulative probability is zero point five five. Thirty packets on thirty days is zero point three zero, and the total climbs to zero point eight five. Forty packets on fifteen days is zero point one five, and the total ends at one.
 
 > 11 S: Lucknow Cash Packets (100 days) · 10: P=0.20, Cum=0.20 | 20: P=0.35, Cum=0.55 | 30: P=0.30, Cum=0.85 | 40: P=0.15, Cum=1.00
 
@@ -84,13 +84,13 @@ N017 · Day one: fourteen sits inside zero zero to one nine, so demand is ten pa
 
 > 17 S: Mapped Demands · 14→10 | 62→30 | 45→20 | 91→40 | 28→20
 
-N018 · Now pick up your basic exam calculator and press the keys from left to right. Key in ten, press plus, thirty, press plus, twenty, press plus, forty, press plus, twenty, press equals—the screen shows one hundred twenty total packets. Now press divide by five, press equals—the screen shows twenty-four packets per day.
+N018 · Now pick up your basic exam calculator and add the five demands: ten, thirty, twenty, forty and twenty. The screen shows one hundred twenty packets. Divide by five: twenty-four packets a day.
 
 > 18 S: Basic Calculator · 10 + 30 + 20 + 40 + 20 = 120 → ÷ 5 = 24.00 packets/day
 
 N019 · Now it is your turn on the same Lucknow table, which stays on the board in front of you. Simulate the next five days using these five random numbers on the board: zero five, eighty-nine, sixty-four, ninety-two, and fifty-eight. Map each number to its packet demand, add the five demands, and divide by five to get your simulated average.
 
-> 19 S: Your Turn (Lucknow Table: 10: 00–19 | 20: 20–54 | 30: 55–84 | 40: 85–99) · RNs: 05, 89, 64, 92, 58 · Find 5-day average · H: 15 s
+> 19 S: Your Turn (Lucknow Table: 10: 00–19 | 20: 20–54 | 30: 55–84 | 40: 85–99) · RNs: 05, 89, 64, 92, 58 · Find 5-day average · H: 30 s
 
 N020 · Let us check every day together. Zero five falls in zero zero to one nine, giving ten packets. Eighty-nine falls in eight five to nine nine, giving forty packets. Sixty-four falls in five five to eight four, giving thirty packets. Ninety-two falls in eight five to nine nine, giving forty packets. Fifty-eight falls in five five to eight four, giving thirty packets.
 
@@ -132,15 +132,15 @@ N028 · No. Simulation does not find the best answer on its own, and papers ask 
 
 > 28 S: TRAP · Simulation ≠ Optimisation · It evaluates the policy you test ("what-if" tool)
 
-N029 · Three more ideas about simulation come up in papers. One line for each.
+N029 · Before we leave Farooq's counter, three terms from his own set-up that come up in papers.
 
 > 29 N: "Three Methodology Building Blocks"
 
-N030 · First, every simulation separates controllable inputs—the levers a manager sets, such as how many tellers to open or how many packets to stock—from uncontrollable inputs—outside forces like random customer arrivals or weather.
+N030 · First, every simulation separates controllable inputs, the ones Farooq decides, such as how many packets to stock, from uncontrollable inputs, such as how many customers walk in.
 
 > 30 S: Controllable Inputs (decision levers: servers, stock) vs Uncontrollable Inputs (random demand, weather)
 
-N031 · Second, a simulation clock can advance in two ways: fixed-increment time steps move the clock forward in equal ticks—which can blur exact event timings—while next-event or variable time steps jump straight from one customer arrival or departure to the next, skipping quiet gaps.
+N031 · Second, a simulation clock can advance in two ways: With fixed time steps, we check the counter at equal gaps, say every five minutes, and we may miss exactly when something happened. With next-event steps, the clock jumps straight from one customer to the next and skips the quiet minutes.
 
 > 31 S: Time Advance · Fixed-increment (equal ticks; accuracy tradeoff) vs Next-event / variable (jumps event to event)
 
@@ -160,7 +160,7 @@ N034 · Over the past fifty working days, daily demand for travel cards was twen
 
 N035 · Question one. Using the zero zero to nine nine convention, what is the probability for a demand of thirty cards, and what exact two-digit random-number tag interval does Padmaja assign to that row?
 
-> 35 S: Q1 · Find P(30 cards) and its 00–99 tag interval · H: 10 s
+> 35 S: Q1 · Find P(30 cards) and its 00–99 tag interval · H: 20 s
 
 N036 · Twenty days divided by fifty total days equals zero point four zero. The first row, twenty cards, took fifteen divided by fifty, or zero point three zero—tags zero zero to two nine. Adding zero point four zero brings cumulative probability to zero point seven zero, so thirty cards gets tags three zero to six nine. The near miss is writing three zero to seven zero, which sneaks in forty-one numbers instead of forty.
 
@@ -180,7 +180,7 @@ N039 · Map each random number: eighteen gives twenty cards, seventy-four gives 
 
 N040 · Question three. Remember that Warangal stocks exactly thirty cards each morning, earns eighty rupees per card sold, and loses twenty rupees per unsold card. What is the branch's net profit across all four simulated days combined?
 
-> 40 S: Q3 · Stock = 30/day · Demands: 20, 40, 30, 50 · Profit ₹80/sold, Loss ₹20/unsold · Find 4-day net profit · H: 15 s
+> 40 S: Q3 · Stock = 30/day · Demands: 20, 40, 30, 50 · Profit ₹80/sold, Loss ₹20/unsold · Find 4-day net profit · H: 25 s
 
 N041 · Go day by day. On day one only twenty are asked for: twenty sold, ten left over. On the other three days demand reaches the stock or passes it, so all thirty are sold. That makes one hundred ten cards sold and ten left. One hundred ten times eighty is eight thousand eight hundred. Ten times twenty is two hundred. The profit is eight thousand six hundred rupees. Whoever answers eight thousand eight hundred forgot the ten cards nobody bought.
 
@@ -196,7 +196,7 @@ N043 · Random number twelve sits in zero zero to two nine, so day five demand i
 
 N044 · Question five. Srinath looks at the four-day net profit of eight thousand six hundred rupees and asks Raghuram: does this run prove that stocking thirty cards is the mathematically best policy for Warangal? Give the two reasons why Raghuram should say no.
 
-> 44 S: Q5 · Does a 4-day run prove stock = 30 is mathematically optimal? Give 2 reasons · H: 7 s
+> 44 S: Q5 · Does a 4-day run prove stock = 30 is mathematically optimal? Give 2 reasons · H: 10 s
 
 N045 · First, simulation is a what-if testing tool, not an optimisation tool—it only measures the policy you feed into it, so we have not even tested stocking thirty-five or forty cards. Second, four days is far too short a run; random luck makes small samples wander wildly, so Raghuram needs many more simulated days before recommending a permanent branch policy. Another common slip is blaming the random-number table itself, when the real flaw is treating a tiny what-if trial as an exact optimum.
 
@@ -206,7 +206,7 @@ N045 · First, simulation is a what-if testing tool, not an optimisation tool—
 
 N046 · Before we close Module A, pause and say four things from memory: the two-digit tag end rule, what a short run does, what simulation cannot guarantee, and the two ways a simulation clock can advance.
 
-> 46 N: "Recall 4 pillars: tag end rule · short run · no optimum · clock advance" · H: 10 s
+> 46 N: "Recall 4 pillars: tag end rule · short run · no optimum · clock advance" · H: 20 s
 
 N047 · Here they are: for zero zero to nine nine tags, each row ends one below the cumulative percentage so zero zero to one nine holds twenty numbers; a short run wanders around the true expected value; simulation tests a policy rather than finding a guaranteed mathematical optimum; and a simulation clock advances either in fixed time ticks or by jumping from one event to the next.
 

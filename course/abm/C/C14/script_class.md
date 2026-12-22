@@ -440,10 +440,10 @@ N104 · Next time you see a Bank Guarantee or Letter of Credit register at your 
 
 > 1 C: "N: Branch desk habit — check expiry, margin, and devolvement risk"
 
-N105 · Carry one question with you to our next class: working capital finances day-to-day inventory and receivables, so think about what changes when a borrower asks for a seven-year loan to build an entire factory.
+N105 · Carry one question with you to our next class: working capital finances day-to-day inventory and receivables, so think about what changes when a borrower asks for a term loan for a machine.
 
 > 1 C: "C: C14 Homework → Next Class (C15): Term Loans & Deferred Payment Guarantees"
 
-N106 · Fold that non-fund-to-fund boundary into your credit notebook, and we will step into Sarang Pumps' new factory shed together in the next class.
+N106 · Fold that non-fund-to-fund boundary into your credit notebook, and we will look at Sarang Pumps' new winding machine together in the next class.
 
 > 1 C: "S: Bhima Bank Kolhapur ledger closing cleanly · C: Next up — C15: Term Loans & Deferred Payment Guarantees"
