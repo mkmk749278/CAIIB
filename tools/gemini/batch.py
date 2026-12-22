@@ -23,6 +23,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from handoff import ROOT, REPO, drive, ist, lesson_dir, WAKE  # noqa: E402
+from open_jobs import next_job, refresh_quietly  # noqa: E402
 
 SPOKEN = re.compile(r"^([NMRC]\d{2,3}[a-z]?) · (.*)$")
 
@@ -276,12 +277,13 @@ def push_pastq(name, ids, pr):
                "summary": "<one plain line>"}
         if pr:
             job["issue"] = int(pr)
-        req += WAKE.format(slug=name.lower(), job=json.dumps(job))
+        req += WAKE.format(slug=name.lower(), job=json.dumps(job)) + next_job(name)
         rq = Path(t) / "to_gemini.md"
         rq.write_text(req, encoding="utf-8")
         (ROOT / "course/bfm/_batches").mkdir(exist_ok=True)
         (ROOT / f"course/bfm/_batches/to_gemini_{name}.md").write_text(req, encoding="utf-8")
         rurl = drive("push", folder, str(rq)).split()[-1]
+    refresh_quietly()
     print(f"Pushed request: {rurl}\n")
     print("=== WAKE-UP EMAIL (Gmail connector, to the owner's own Gmail, plain text) ===")
     print(f"Subject: [GEMINI-HANDOFF] {REPO} {name} past-questions")
@@ -325,12 +327,13 @@ def push(name, ids, pr):
                "summary": "<one plain line>"}
         if pr:
             job["issue"] = int(pr)
-        req += WAKE.format(slug=name.lower(), job=json.dumps(job))
+        req += WAKE.format(slug=name.lower(), job=json.dumps(job)) + next_job(name)
         rq = Path(t) / "to_gemini.md"
         rq.write_text(req, encoding="utf-8")
         (ROOT / f"course/bfm/_batches").mkdir(exist_ok=True)
         (ROOT / f"course/bfm/_batches/to_gemini_{name}.md").write_text(req, encoding="utf-8")
         rurl = drive("push", folder, str(rq)).split()[-1]
+    refresh_quietly()
     print(f"Pushed request: {rurl}\n")
     print("=== WAKE-UP EMAIL (Gmail connector, to the owner's own Gmail, plain text) ===")
     print(f"Subject: [GEMINI-HANDOFF] {REPO} {name} listen-and-adjust")
@@ -367,6 +370,8 @@ def pull(name):
     if not got_any:
         print(f"no reply in CAIIB/{folder}/ newer than the request", file=sys.stderr)
         sys.exit(4)
+    drive("rclone", "touch", f"gd:{folder}/claude_read")
+    refresh_quietly()
 
 
 NUM = re.compile(r"\d|\b(zero|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|fifteen|twenty|thirty|"

@@ -31,6 +31,9 @@ import sys
 import tempfile
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from open_jobs import next_job, refresh_quietly
+
 ROOT = Path(__file__).resolve().parents[2]
 DRIVE = ROOT / "tools/drive/drive.sh"
 REPO = "CAIIB"
@@ -159,7 +162,7 @@ def push(lid, ver, pr):
                "verdict": "<your verdict>", "doc_url": "<Drive link of from_gemini>", "summary": "<one plain line>"}
         if pr:
             job["issue"] = int(pr)
-        req += WAKE.format(slug=slug, job=json.dumps(job))
+        req += WAKE.format(slug=slug, job=json.dumps(job)) + next_job(lid)
         rq = Path(t) / "to_gemini.md"
         rq.write_text(req, encoding="utf-8")
         local = lesson_dir(lid) / f"to_gemini_{ver}.md"
@@ -199,7 +202,7 @@ def visuals(lid, ver, pr):
     if pr:
         job["issue"] = int(pr)
     req += WAKE.replace("After saving from_gemini,",
-                        "After saving " + lid + "_visuals,").format(slug=slug, job=json.dumps(job))
+                        "After saving " + lid + "_visuals,").format(slug=slug, job=json.dumps(job)) + next_job(lid)
     folder = f"_gemini/handoff/{lid}"
     with tempfile.TemporaryDirectory() as t:
         rq = Path(t) / "to_gemini.md"
@@ -218,7 +221,7 @@ def task(name, ver, pr, file):
            "verdict": "DONE", "doc_url": "<Drive link of from_gemini>", "summary": "<one plain line>"}
     if pr:
         job["issue"] = int(pr)
-    req += WAKE.format(slug=slug, job=json.dumps(job))
+    req += WAKE.format(slug=slug, job=json.dumps(job)) + next_job(name)
     with tempfile.TemporaryDirectory() as t:
         rq = Path(t) / "to_gemini.md"
         rq.write_text(req, encoding="utf-8")
@@ -262,6 +265,7 @@ def pull(lid, ver):
             fm[m[1]] = m[2].strip("* ")
     print(f"{f['Name']} ({f['ModTime']}) -> {out.relative_to(ROOT)}")
     print("  ".join(f"{k}: {v}" for k, v in fm.items()))
+    drive("rclone", "touch", f"gd:{folder}/claude_read")  # open_jobs.py lists the answers without this mark
     if fm.get("version") and fm["version"] != ver:
         print(f"WARNING: the reply is for version {fm['version']}, not {ver}", file=sys.stderr)
 
@@ -277,10 +281,12 @@ def main(a):
     if pr and not pr.isdigit():
         sys.exit(f"bad PR number {pr}")
     if a[0] == "visuals":
-        return visuals(lid, ver, pr)
-    if a[0] == "task":
-        return task(lid, ver, pr, a[a.index("--file") + 1])
-    push(lid, ver, pr) if a[0] == "push" else pull(lid, ver)
+        visuals(lid, ver, pr)
+    elif a[0] == "task":
+        task(lid, ver, pr, a[a.index("--file") + 1])
+    else:
+        push(lid, ver, pr) if a[0] == "push" else pull(lid, ver)
+    refresh_quietly()
 
 
 if __name__ == "__main__":
