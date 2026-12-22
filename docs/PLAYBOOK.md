@@ -943,5 +943,11 @@ conditions; never let the false statement always be the last one; keep typed sum
 the lessons' round questions with new figures (fair for the free paper only); cover LC, LCR and wilful defaulters as cases. Run `python3 tools/check/mock_links.py` after
 every YouTube upload (it adds "Watch this moment"), then update the page.
 
+**Web address and going live (owner, 2026-12-22: "we do buy it after Jan 1st; meanwhile we do continue with all setup").** Name: officeros.in (free on 22 Dec per the .in
+register; officeros.com was taken in 2022). Hostinger's own page: ₹1,799 for 3 years, then ₹899 a year; tax may be extra; the owner buys it himself, domain only. The app
+now installs on a phone and works with no internet: `python3 tools/app/build.py` makes the web copy in `.cache/app_dist/` (public files only, one version for the
+whole set, refuses faulty questions); `firebase.json` holds the hosting settings. Proposed host: Firebase free plan (Google login on the same account later; free up to 10 GB stored and
+360 MB sent a day). Before launch: year-end rule check of every question, owner's OK, and a privacy page that matches any login added.
+
 **Order.** Preview with ten questions (done 2026-12-22) → full 100-question paper across all four modules, independently reviewed (done 2026-12-22) →
 web address and hosting (owner's go) → login, only once there is something to save across devices.
