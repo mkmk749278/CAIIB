@@ -60,7 +60,7 @@ def requests_in(files, box=(), done=()):
     for d, fs in by.items():
         asks = {}
         for n, t, i in fs:
-            m = re.fullmatch(r'to_gemini(_.+?)?(_add\d+)?\.md', n)
+            m = re.fullmatch(r'to_gemini(_(?!add\d+\.md).+?)?(_add\d+)?\.md', n)
             if not m: continue
             old = asks.get(m[1] or '')
             asks[m[1] or ''] = (max(t, old[0]) if old else t, (old[1] if old and m[2] else i), (old[2] if old and m[2] else n))
