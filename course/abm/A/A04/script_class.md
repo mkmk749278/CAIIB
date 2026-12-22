@@ -1,6 +1,6 @@
 # A04 · "When Numbers Multiply or Flip: Geometric Mean, Harmonic Mean, and the Three-Mean Ladder" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_A04_r1.md`), corrected by Claude; every sum checked · blind listening r1 asked
+- Status: **c1.1 LOCKED (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_A04_r1.md`), corrected by Claude; every sum checked · blind listening r1 8/8/8/8, every point fixed
 - Syllabus: A3.3, A3.4. Facts with opened sources: `gemini_ABM_SCRIPT_A04_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module A · May / June 2027".
 - Story: Gomti Bank, Lucknow (illustrative), as in A01 and A02; case: Yamuna Grameen Bank, Dehradun: Naveen, Shilpa, Jitendra, Rekha.
@@ -18,7 +18,7 @@ N002 · Before Alka opens the brochure, Farooq checks the quick practice sum fro
 
 > 1 N: "Previous homework check: (15 × 20 − 15 + 45) ÷ 15 = 330 ÷ 15 = ₹22L ✓"
 
-N003 · Welcome back to the Lucknow desk — pull up a chair and keep your basic calculator within reach. Today you will master the two averages that take over where the arithmetic mean breaks down: the geometric mean for compounding growth, including a twelve-press basic-calculator method for any root, and the harmonic mean for fixed-rupee purchases and equal-distance speeds, plus the three-mean ladder that connects all three.
+N003 · Welcome back to the Lucknow desk — pull up a chair and keep your basic calculator within reach. Today you will learn the two averages that step in whenever the arithmetic mean misleads a banker — one for compounding growth, one for fixed-rupee investments and equal-distance trips — and how all three averages line up together.
 
 > 1 M: 4-branch lesson map — "GM & CAGR" · "12-Press Any Root" · "Harmonic Mean" · "AM ≥ GM ≥ HM & GM² = AM × HM"
 
@@ -110,7 +110,7 @@ N024 · There is a standard basic-calculator approximation that finds any nth ro
 
 > 1 C: Twelve-Press Calculator Strip (card note: "Seen in class notes / standard basic-calculator approximation") "1. Type X → press √ 12 times · 2. − 1 = · 3. ÷ n = · 4. + 1 = · 5. press × = 12 times"
 
-N025 · Why does it work? Pressing square root twelve times takes the four thousand ninety-sixth root of your number, shrinking it so close to one that dividing the tiny excess above one by n scales the exponent accurately; then pressing multiply-equals twelve times squares the result twelve times to bring it right back up.
+N025 · Why does it work? Pressing square root twelve times shrinks any number right down near one, where dividing the tiny extra bit by n safely splits the power; pressing multiply-equals twelve times then builds the answer right back up.
 
 > 1 N: "√ × 12 takes x^(1/4096); scaling excess by 1/n and squaring 12 times recovers x^(1/n)"
 
@@ -146,7 +146,7 @@ N033 · Keep this second memory line in rhythm: twelve roots, minus one, divide 
 
 > 1 C: hook card 2 "Twelve roots, minus one, divide by n, add one, twelve squares"
 
-N034 · Your turn to run the twelve-press method by hand. Find the geometric mean of three numbers: three, nine, and twenty-seven. Multiply them first, run the twelve-press cube root, and check your answer by cubing it back. Pause me here; the twelve presses take a minute.
+N034 · Your turn to run the twelve-press method by hand. Find the geometric mean of three numbers: three, nine, and twenty-seven. Multiply them first, run the twelve-press cube root, and check your answer by cubing it back. Stop the video here, and give yourself a full minute.
 
 > 1 C: Learner Sum L2 "Find GM of 3, 9, 27 using 12-press method (n = 3)" · H: 15 s
 
@@ -168,7 +168,7 @@ N038 · In textbooks with large numbers, you take logarithms, sum f times log x,
 
 > 1 N: "Textbook form: GM = Antilog(Σf·log x ÷ N) · Basic-calculator form: multiply x^f terms, then Nth root"
 
-N039 · Let us work a grouped geometric mean together. Look at the board: value two has frequency two, value four has frequency three, and value eight has frequency one. Find the geometric mean.
+N039 · Let us work a grouped geometric mean together. Let us read a small three-row table off the board: value two appears twice, value four appears three times, and value eight appears once. Find the geometric mean.
 
 > 1 C: Teacher Sum T3 table "x: 2, 4, 8 | f: 2, 3, 1 · N = 6 → Find Grouped GM"
 
@@ -222,7 +222,7 @@ N051 · Why was the true cost so much lower? Because when you spend a fixed rupe
 
 > 1 C: definition card "Harmonic Mean (HM) = n ÷ Σ(1/x) · Reciprocal of the arithmetic mean of reciprocals"
 
-N052 · Formally, the harmonic mean is the reciprocal of the arithmetic mean of the reciprocals of the observations: count n divided by the sum of one over each x. Let us verify it on the four NAVs right now without even knowing the monthly rupee amount.
+N052 · To compute the harmonic mean, flip each number into one over x, add those reciprocals up, and divide the count n by that total — in formal books, that is called the reciprocal of the arithmetic mean of the reciprocals. Let us verify it on the four NAVs right now without even knowing the monthly rupee amount.
 
 > 1 C: Teacher Sum T4 "SIP NAVs: 25, 40, 50, 100 (equal ₹ each month) → Find HM"
 
@@ -254,7 +254,7 @@ N059 · Your turn at the desk. Gomti Bank's cash van travels from Lucknow to Bar
 
 > 1 C: Learner Sum L4 "Outward: 40 km/h · Return (same distance): 60 km/h → Find round-trip average speed" · H: 10 s
 
-N060 · Let us check. Using the two-value shortcut: two times forty times sixty is four thousand eight hundred; divide by forty plus sixty, which is one hundred, giving forty-eight kilometres per hour. Check with reciprocals: one over forty is zero point zero two five, one over sixty is zero point zero one six six seven; sum is zero point zero four one six seven; two divided by that sum is forty-eight kilometres per hour — always below the arithmetic mean of fifty.
+N060 · Match your screen with mine. Two times forty times sixty is four thousand eight hundred; divide by forty plus sixty, which is one hundred, giving forty-eight kilometres per hour. Check with reciprocals: one over forty is zero point zero two five, one over sixty is zero point zero one six six seven; sum is zero point zero four one six seven; two divided by that sum is forty-eight kilometres per hour — always below the arithmetic mean of fifty.
 
 > 1 G: "HM = (2 × 40 × 60) ÷ (40 + 60) = 4,800 ÷ 100 = 48 km/h ✓"
 
@@ -364,7 +364,7 @@ N085 · Since the geometric mean of two numbers is the square root of their prod
 
 N086 · Question two moves to Jitendra's wealth desk. A Dehradun depositor invests a fixed twelve thousand rupees every month for three months into a balanced fund at NAVs of thirty rupees, forty rupees, and one hundred twenty rupees. Find the depositor's true average purchase cost per unit.
 
-> 1 C: Case Q2 "SIP: ₹12,000/month for 3 months · NAVs: ₹30, ₹40, ₹120 → Find avg cost per unit" · H: 10 s
+> 1 C: Case Q2 "SIP: ₹12,000/month for 3 months · NAVs: ₹30, ₹40, ₹120 → Find avg cost per unit" · H: 15 s
 
 N087 · Equal rupees each month means harmonic mean. Compute the three reciprocals and keep five decimal places so rounding does not drift: one over thirty is zero point zero three three three three, one over forty is zero point zero two five, and one over one hundred twenty is zero point zero zero eight three three. Add them to get zero point zero six six six seven, divide three by zero point zero six six six seven, and you get forty-five rupees per unit. Check by units: four hundred plus three hundred plus one hundred equals eight hundred units for thirty-six thousand rupees — thirty-six thousand divided by eight hundred is forty-five rupees.
 
@@ -400,13 +400,13 @@ N094 · Five quick questions to finish, in the style of past papers.
 
 > 1 C: banner "EXAM ROUND · 5 Questions"
 
-N095 · Question one: for any set of distinct positive observations, which of the three mathematical means is always the largest — and under what sole condition do all three become equal?
+N095 · Question one: a colleague claims that for three positive numbers, GM squared is still guaranteed to equal AM times HM — is that true or false, and which ladder rule still holds?
 
-> 1 C: Exam Q1 "Distinct positive values: largest mean? When are all three equal?" · H: 7 s
+> 1 C: Exam Q1 "Three positive numbers: is GM² = AM × HM guaranteed? What still holds?" · H: 7 s
 
-N096 · Arithmetic mean is always the largest, followed by geometric mean, with harmonic mean the smallest. All three become equal if and only if every observation in the dataset has the exact same value.
+N096 · False. That equation belongs to two numbers only. For three or more, only the ladder is sure: arithmetic mean at the top, geometric in the middle, harmonic at the base.
 
-> 1 G: "Largest: AM (AM > GM > HM) · Equal only when all observations are identical ✓"
+> 1 N: "False: only for two numbers · always AM ≥ GM ≥ HM"
 
 N097 · Question two: a branch data sheet lists four figures — ten, zero, twenty-five, and forty. Can you compute the geometric mean and the harmonic mean of this series? Explain why or why not in one line each.
 
@@ -450,7 +450,7 @@ N106 · First, geometric mean and CAGR for compounding growth over years, plus g
 
 > 1 M: reveal 4 nodes "GM & CAGR" · "12-Press Any Root" · "Harmonic Mean" · "AM ≥ GM ≥ HM & GM² = AM × HM"
 
-N107 · Keep our four memory lines close. Growth multiplies — add one, multiply, take the root, then drop one. Twelve roots, minus one, divide by n, add one, twelve squares. Fixed rupees or fixed distance means harmonic; fixed units or fixed time means arithmetic. AM at the top, GM in the middle, HM at the base — and for two positive numbers, GM squared equals AM times HM.
+N107 · Keep those four one-liners handy in your margin notes whenever you practice sums.
 
 > 1 C: 4-hook summary card
 

@@ -1,6 +1,6 @@
 # A05 · "When One Giant Loan Spoils the Average: Median, Quartiles, and Mode" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_A05_r1.md`), corrected by Claude; every sum checked · blind listening r1 asked
+- Status: **c1.1 (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_A05_r1.md`), corrected by Claude; every sum checked · blind listening r1 7/7/8/7, every point fixed, r2 asked
 - Syllabus: A3.5, A3.6. Facts with opened sources: `gemini_ABM_SCRIPT_A05_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module A · May / June 2027".
 - Story: Gomti Bank, Lucknow (illustrative), as in A01 and A02; case: Chambal Bank, Kota: Sangeeta, Pankaj, Manish.
@@ -14,7 +14,7 @@ N001 · At Gomti Bank's Lucknow branch, Dheeraj closes his notebook on last clas
 
 > 1 N: "Homework from last class: 30 out, 60 back, same distance → HM = 2 × 30 × 60 ÷ 90 = 40 km/h ✓ (not 45)"
 
-N002 · Step back into Lucknow with me — take a steady breath, and let us see what happens when one giant loan breaks the arithmetic mean.
+N002 · Now let us see what happens at the same Lucknow desk when one giant loan breaks the arithmetic mean.
 
 > 2 C: "CAIIB Advanced Bank Management · Module A · Median, Quartiles & Mode (OpenStax · NCERT 2026–27 · IGNOU Unit 8) · May / June 2027"
 
@@ -134,7 +134,7 @@ N030 · Never average tied modes into seventeen point five: the mode must be an 
 
 ## Grouped Median and Grouped Quartiles
 
-N031 · Next morning, Regional Credit Head Kalpana sends over the full quarter's sheet for Lucknow: eighty personal loans grouped into five equal exclusive brackets in lakh rupees, and that five-row table now stands on the board.
+N031 · Next morning, Regional Credit Head Kalpana sends over the full quarter's sheet for Lucknow: eighty personal loans grouped into five equal exclusive brackets in lakh rupees — where each bracket meets the next with no gap — and that five-row table now stands on the board.
 
 > 31 S: Kalpana's 5-row Lucknow table opens on the board · B: "0–10: 5 | 10–20: 13 | 20–30: 27 | 30–40: 20 | 40–50: 15 (N = 80)"
 
@@ -154,7 +154,7 @@ N035 · Follow the cumulative column for the first running total that reaches or
 
 > 35 G: Highlight row "20–30 | f = 27 | CF = 45" as Median Class
 
-N036 · Now write the grouped median formula: lower boundary of the median class, plus the fraction total divided by two minus preceding cumulative frequency, divided by the median class frequency, the whole fraction multiplied by the class width.
+N036 · Here is the grouped median formula in two clean parts: start at the lower boundary of the median class, then add a fraction — total divided by two minus the preceding cumulative frequency, divided by the median class frequency — and multiply that fraction by the class width.
 
 > 36 C: "Median = L + [(N/2 − cf) ÷ f] × h"
 
@@ -206,7 +206,7 @@ N048 · For the third quartile, replace total divided by four with three times t
 
 > 48 C: "Q3 = L + [(3N/4 − cf) ÷ f] × h · 3N/4 = 60"
 
-N049 · Now your turn on the eighty-loan Lucknow table standing on the board: find the third quartile in lakh rupees.
+N049 · Now your turn on the eighty-loan Lucknow table standing on the board: find the third quartile in lakh rupees. Stop the video if you need longer.
 
 > 49 B: Lucknow 5-row table visible — "0–10:5 (5) | 10–20:13 (18) | 20–30:27 (45) | 30–40:20 (65) | 40–50:15 (80) · Find Q3 (3N/4 = 60)" · H: 15 s
 
@@ -280,11 +280,11 @@ N066 · That means our whole fraction equals zero point six: f-one minus twelve,
 
 > 66 B: "(f1 − 12) ÷ (2f1 − 28) = 0.6"
 
-N067 · Cross-multiply cleanly: f-one minus twelve equals zero point six times two f-one, which is one point two f-one, minus zero point six times twenty-eight, which is sixteen point eight.
+N067 · Now cross-multiply one side at a time: keep f-one minus twelve on the left, and on the right multiply zero point six by two f-one to get one point two f-one, minus zero point six times twenty-eight, which is sixteen point eight.
 
 > 67 B: "f1 − 12 = 1.2 f1 − 16.8"
 
-N068 · Bring the f-one terms together and the plain numbers together: sixteen point eight minus twelve equals four point eight, and one point two minus one equals zero point two f-one.
+N068 · Now move the plain numbers to one side and the f-one terms to the other: sixteen point eight minus twelve gives four point eight, and one point two f-one minus one f-one leaves zero point two f-one.
 
 > 68 B: "16.8 − 12 = 1.2 f1 − f1 → 4.8 = 0.2 f1"
 
@@ -292,7 +292,7 @@ N069 · On the basic calculator: four point eight, divide by zero point two, equ
 
 > 69 C: "Calc: 4.8 ÷ 0.2 = 24 · Verify: 110 + (12 ÷ 20) × 10 = 116"
 
-N070 · Now you try the partner version — where the succeeding frequency f-two is the smudged number. The figures stand on the board: printed mode is twenty-four, modal class is twenty to thirty with width ten, modal frequency f-one is twenty, and preceding frequency f-zero is twelve. Find the missing succeeding frequency f-two.
+N070 · Now you try the partner version — where the succeeding frequency f-two is the smudged number. The figures stand on the board: printed mode is twenty-four, modal class is twenty to thirty with width ten, modal frequency f-one is twenty, and preceding frequency f-zero is twelve. Find the missing succeeding frequency f-two. Give yourself a minute; stop me here.
 
 > 70 B: "Mode = 24 · Class 20–30 (L = 20, h = 10) · f1 = 20 · f0 = 12 · Find f2" · H: 15 s
 
@@ -324,9 +324,9 @@ N077 · Plug twenty back in: twelve divided by twenty is zero point six, times t
 
 > 77 N: "Peel off L first, then solve for the missing piece"
 
-N078 · Let us run one quick learner check on a smudged median table using four clean numbers: total count is eighty, printed median is thirty-five in the thirty to forty bracket of width ten, and the median class frequency is twenty-four. Find the missing preceding cumulative frequency.
+N078 · Let us run one quick learner check on a smudged median table standing on the board: total count is eighty, printed median is thirty-five in the thirty to forty bracket of width ten, and the median class frequency is twenty-four. Find the missing preceding cumulative frequency.
 
-> 78 B: "N = 80 (N/2 = 40) · Median = 35 · Class 30–40 (L = 30, h = 10) · f = 24 · Find cf" · H: 10 s
+> 78 B: "N = 80 (N/2 = 40) · Median = 35 · Class 30–40 (L = 30, h = 10) · f = 24 · Find cf" · H: 15 s
 
 N079 · Thirty-five minus thirty is five; five divided by width ten is zero point five; zero point five times frequency twenty-four is twelve; so forty minus preceding cumulative frequency equals twelve, which gives twenty-eight. Plug twenty-eight back in: forty minus twenty-eight is twelve, divided by twenty-four is zero point five, times ten is five, plus thirty equals thirty-five.
 
@@ -334,7 +334,7 @@ N079 · Thirty-five minus thirty is five; five divided by width ten is zero poin
 
 ## The Empirical Relation
 
-N080 · Just before lunch, Kalpana rings Alka about a sister branch whose deposit file is moderately lopsided — only the mean and the median are on her screen, and she wants a quick estimate of the mode without pulling the full frequency table.
+N080 · That wraps up frequency tables — now for our fourth tool, when you do not have a table at all: just before lunch, Kalpana rings Alka about a sister branch whose deposit file is moderately lopsided, with only the mean and the median on her screen, and asks for a quick estimate of the mode.
 
 > 80 S: Alka on phone with Kalpana; Mean and Median on her desk pad
 
@@ -388,7 +388,7 @@ N092 · Question one for Pankaj: total divided by two is thirty, which lands in 
 
 > 92 B: "Q1: Inclusive median class 21–30 → What exact L?" · H: 5 s
 
-N093 · Twenty point five lakh. Because Kota's brackets are inclusive with a gap between twenty and twenty-one, Pankaj must subtract zero point five to reach the true lower boundary twenty point five. The near miss is twenty-one, which forgets the continuity adjustment and pushes every answer half a lakh too high.
+N093 · Twenty point five lakh. Because Kota's brackets are inclusive with a gap between twenty and twenty-one, Pankaj must subtract zero point five to reach the true lower boundary twenty point five. The near miss is twenty-one, which forgets that zero point five boundary adjustment and pushes every answer half a lakh too high.
 
 > 93 C: "Q1 Ans: L = 20.5 (not 21 — inclusive gap adjustment)"
 
@@ -412,7 +412,7 @@ N098 · Question four: Manish pulls a separate moderately skewed retail desk in 
 
 > 98 B: "Q4: Mean = 32L · Median = 29L → Estimate Mode" · H: 10 s
 
-N099 · Mode equals three times twenty-nine minus two times thirty-two: eighty-seven minus sixty-four gives twenty-three lakh rupees. Watch out for thirty-eight lakh, which happens if you accidentally swap mean and median, or minus six lakh if you swap the weights into two median minus three mean.
+N099 · Mode equals three times twenty-nine minus two times thirty-two: eighty-seven minus sixty-four gives twenty-three lakh rupees. Watch out for thirty-eight lakh, which happens if you accidentally swap mean and median, or minus thirty-eight lakh if you swap the weights into two median minus three mean.
 
 > 99 C: "Q4 Ans: 3(29) − 2(32) = 87 − 64 = ₹23L"
 
@@ -480,7 +480,7 @@ N114 · Two mean equals three median minus mode: three times twenty is sixty, mi
 
 ## Close
 
-N115 · Before we pack up the Lucknow desk, name the four tools we built today.
+N115 · Before we close today's notebook, name the four tools we built today.
 
 > 115 M: Four-item closing recall prompt · H: 8 s
 

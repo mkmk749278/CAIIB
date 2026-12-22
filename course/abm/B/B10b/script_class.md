@@ -1,6 +1,6 @@
 # B10b · "The Bonus That Broke a Bank" · CLASS EDITION (r2, with cue sheet)
 
-- Status: **c1.1 (23 Dec 2026)** · blind listening r1 7/9/9/9, every point fixed, r2 asked · Full classroom rewrite matching model_script_B05.md: one boardroom story at Triveni Commercial Bank, Mumbai (MD & CEO Siddharth, NRC Chair Nandini, CRO Rohit, Treasury Head Tanvi); desk-prompt → pause → answer → why; ≤ 1 new number per spoken line (outside calculator sums); zero spoken digits; exact teaching order (covered → how much → in what form → when → taken back → control staff → surprise leave); varied turn openings; corrected card-only 150%/50%-of-fixed-pay rule; soft RBI "may not be necessary" wording for cash < ₹25 lakh; Black-Scholes, NED ₹30 lakh & extra MRT tests on cards only; Panchsheel Private Bank Pune 5-mark case.
+- Status: **c1.2 LOCKED (23 Dec 2026)** · blind listening r1 7/9/9/9, r2 9/9/–/9, every point fixed · Full classroom rewrite matching model_script_B05.md: one boardroom story at Triveni Commercial Bank, Mumbai (MD & CEO Siddharth, NRC Chair Nandini, CRO Rohit, Treasury Head Tanvi); desk-prompt → pause → answer → why; ≤ 1 new number per spoken line (outside calculator sums); zero spoken digits; exact teaching order (covered → how much → in what form → when → taken back → control staff → surprise leave); varied turn openings; corrected card-only 150%/50%-of-fixed-pay rule; soft RBI "may not be necessary" wording for cash < ₹25 lakh; Black-Scholes, NED ₹30 lakh & extra MRT tests on cards only; Panchsheel Private Bank Pune 5-mark case.
 
 - Plan: Unit B4.2 (Part 2) · Course order: B10 → B10b → B11.
 
@@ -280,7 +280,7 @@ N058 · Question one of five. Express Gaurav's four crore eighty lakh rupee vari
 
 > 1 N: "Case Q1: Variable ₹480 lakh ÷ Fixed ₹200 lakh × 100 = ? · Within 300% cap?" · H: 8 s
 
-N059 · Four hundred eighty divided by two hundred times one hundred equals two hundred forty per cent. That sits safely inside the three hundred per cent ceiling.
+N059 · In lakh, four hundred eighty divided by two hundred times one hundred equals two hundred forty per cent. That sits safely inside the three hundred per cent ceiling.
 
 > 1 N: "Calc: [480] [÷] [200] [×] [100] [=] → 240% (≤ 300% cap ✓)" [F8]
 
@@ -294,7 +294,7 @@ N061 · Above two hundred per cent of fixed pay, at least sixty-seven per cent m
 
 N062 · Question three. What minimum rupee amount of Gaurav's total variable pay must be deferred, and for at least how many years? Pause and compute.
 
-> 1 N: "Case Q3: Min 60% of ₹480 lakh deferred → ₹ amount & minimum years?" · H: 8 s
+> 1 N: "Case Q3: Min 60% of ₹480 lakh deferred → ₹ amount & minimum years?" · H: 10 s
 
 N063 · At least sixty per cent of total variable pay must be deferred for a minimum of three years. Four hundred eighty lakh times zero point six zero gives two hundred eighty-eight lakh, or two crore eighty-eight lakh rupees.
 

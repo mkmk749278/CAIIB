@@ -1,6 +1,6 @@
 # A06 · "Same Average, Wildly Different Risk: Range, Quartile Deviation, and Mean Deviation" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_A06_r1.md`), corrected by Claude; every sum checked · blind listening r1 asked
+- Status: **c1.1 LOCKED (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_A06_r1.md`), corrected by Claude; every sum checked · blind listening r1 9/9/–/9, every point fixed
 - Syllabus: A3.7, A3.8, A3.9. Facts with opened sources: `gemini_ABM_SCRIPT_A06_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module A · May / June 2027".
 - Story: Gomti Bank, Lucknow (illustrative), as in A01 and A02; case: Betwa Bank, Jhansi: Brijesh, Priyanka, Nilesh.
@@ -220,13 +220,13 @@ N051 · Add those five gaps: four plus two plus zero plus four plus twelve equal
 
 > 51 C: "MD from Median = 22 ÷ 5 = ₹4.4L < ₹4.8L (always minimum from Median!)"
 
-N052 · Remember both rules together: mean deviation is always least when measured from the median, and to find its coefficient, drop the minus signs for mean deviation and divide by the average you started from — here four point four divided by median fourteen gives zero point three one four three.
+N052 · Remember both rules together: mean deviation is always least when measured from the median, and to find its coefficient, divide by the exact average you started from. Here, four point four divided by median fourteen gives zero point three one four three.
 
 > 52 C: "Drop the minus signs for Mean Deviation, and divide by the average you started from"
 
 N053 · Now your turn with four numbers: daily cheque-clearing counts at Lucknow's counter over four days are twelve, sixteen, twenty, and thirty-two. Find the mean deviation from the mean and its coefficient.
 
-> 53 B: "4 Daily Clearing Counts: 12, 16, 20, 32 → Find MD from Mean & Coeff. of MD" · H: 10 s
+> 53 B: "4 Daily Clearing Counts: 12, 16, 20, 32 → Find MD from Mean & Coeff. of MD" · H: 15 s
 
 N054 · First find the mean: twelve plus sixteen plus twenty plus thirty-two equals eighty, divided by four gives twenty.
 
@@ -240,7 +240,7 @@ N056 · Balance check on your answer: twelve and sixteen sit twelve units below 
 
 > 56 N: "Balance check: 12 below + 12 above = 24 ÷ 4 = 6"
 
-N057 · What if the exam hands you a small grouped frequency table and asks for mean deviation or its coefficient? A four-row Lucknow table of twenty accounts now stands on the board: ten to twenty has four accounts, twenty to thirty has six, thirty to forty has six, and forty to fifty has four.
+N057 · What if the exam hands you a small grouped frequency table and asks for mean deviation or its coefficient? A four-row Lucknow table of twenty accounts in lakh rupees now stands on the board: ten to twenty has four accounts, twenty to thirty has six, thirty to forty has six, and forty to fifty has four.
 
 > 57 B: "Grouped Table (N=20): 10–20: 4 (m=15) | 20–30: 6 (m=25) | 30–40: 6 (m=35) | 40–50: 4 (m=45)"
 
