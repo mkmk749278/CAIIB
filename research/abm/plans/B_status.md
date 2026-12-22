@@ -9,3 +9,13 @@ All 42 sub-topics placed; the sums recomputed, right. Order B01 → B16 stands, 
 3. **B05, "3 Cs" sum**: a picture of the idea, not a measured score. Say so.
 4. The plan's bank references give the sub-topic and the exam cycles, not the row. Before a line says "asked in past exams", find the row in `../recalls/bank.csv`.
 5. Every lesson's item 9 (sources still closed) is done before its script.
+
+## Depth check (2026-12-22): `../inbox/gemini_ABM_DEPTH_BD_r1.md`, accepted
+Three classes read against the plans. All 292 time marks used (B and D) exist in the captions; five points opened by us, right. **The 47 or so B rows of its Part 2 belong to the plan.**
+How a script uses them: a row that past exams ask, or that two classes teach, is taught properly; a row with one class and no question gets one spoken line or a card. None is left out.
+- **Asked most, so taught in full**: job enrichment, enlargement, rotation, simplification (B08, 25 questions); climate dimensions (16); wage kinds (B10, 9); Katz's four functions of attitude (B04, 8); job evaluation methods (B10, 7); Pareek and Rao's HR roles (B02, 6); training methods (B03, 5).
+- **Climate dimensions**: taught once, in **B03**, which already lists them; the list must have all nine (B03 lacks **Risk**). B10 only recalls it.
+- **French and Raven's bases of power: keep in B06.** Gemini drops it as outside the syllabus, but past exams asked it (5+ sources), and it belongs to behaviour at work.
+- **B01 grows most** (Owen, Babbage, Taylor, Weber, Hawthorne, HR planning): give the thinkers one timeline picture, not a list. If it gets heavy, HR planning moves to B02.
+- **B10 has six additions**: if feedback, pay rules, wage kinds, job evaluation and compa-ratio do not sit together in the script, split B10 by topic (never for length).
+- Named models (Katz, Driver, Schutz, Litwin and Stringer, …) come from the classes: open the author's work or an open textbook before the script. The compa-ratio bands need a source too.

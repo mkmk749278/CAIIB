@@ -1,10 +1,10 @@
 # ABM importance map, v1: web pages and class captions (2026-12-22)
 
-Built by `tools/research/abm_bank.py`: 5,805 recalled rows from 188 pages and videos; 356 old-syllabus rows left out; repeats joined →
-**3,922 distinct questions** in `recalls/bank.csv`. Recalls are leads: every answer is checked in the primary text before a lesson uses it. Many videos
+Built by `tools/research/abm_bank.py`: 5,814 recalled rows from 191 pages and videos; 356 old-syllabus rows left out; repeats joined →
+**3,929 distinct questions** in `recalls/bank.csv`. Recalls are leads: every answer is checked in the primary text before a lesson uses it. Many videos
 name no exam, so a sub-topic can matter more than its cycle count shows.
 
-Rows per exam: 2019-06 6, 2020-12 69, 2021-06 40, 2021-12 204, 2022-06 171, 2022-12 167, 2023-06 398, 2023-12 344, 2024-06 321, 2024-12 576, 2025-06 551, 2025-12 426, 2026-06 750, 2026-12 921, unknown 861.
+Rows per exam: 2019-06 6, 2020-12 69, 2021-06 40, 2021-12 204, 2022-06 171, 2022-12 167, 2023-06 398, 2023-12 344, 2024-06 321, 2024-12 576, 2025-06 551, 2025-12 427, 2026-06 752, 2026-12 921, unknown 867.
 
 Tier A = asked in 7+ exams and 12+ sources, B = 4+ exams, C = recalled at all, D = never recalled (still taught: the exam draws on the whole
 syllabus). **Tiers set practice volume only.** Sub-topics: A 82, B 80, C 36, D 10.
@@ -79,12 +79,12 @@ Never recalled: A6.11
 | A | B3.1 Human Behaviour and Individual Differences | 13 | 86 | 101 | B06 |
 | A | B3.4 Theories of Motivation and their Practical Implications | 13 | 79 | 55 | B08 |
 | A | B4.2 Reward and Compensation System | 13 | 42 | 53 | B10 |
-| A | B1.1 The Perspective | 11 | 43 | 24 | B01 |
+| A | B1.1 The Perspective | 11 | 44 | 25 | B01 |
 | A | B2.2 Learning and Development – Role and Impact of Learning | 11 | 44 | 22 | B03 |
 | A | B2.5 Self-Development | 11 | 31 | 22 | B04 |
 | A | B3.3 Diversity at Workplace and Gender Issues | 11 | 43 | 37 | B07 |
 | A | B1.2 Relationship between HRM & HRD and their Structure and Functions | 10 | 42 | 25 | B01 |
-| A | B2.3 Attitude Development | 10 | 45 | 35 | B04 |
+| A | B2.3 Attitude Development | 10 | 46 | 35 | B04 |
 | A | B2.4 Career Path Planning | 10 | 27 | 18 | B05 |
 | A | B3.5 ‘Role’ : Its Concept & Analysis | 10 | 42 | 33 | B09 |
 | A | B5.1 Appraisal Systems | 10 | 62 | 39 | B11 |
@@ -196,8 +196,8 @@ Never recalled: C2.11, C2.15, C5.7, C5.8, C8.7
 
 | Tier | Sub-topic | Exams | Sources | Questions | Lesson |
 |---|---|---|---|---|---|
-| A | D1.5 Role & Responsibilities of Chief Compliance Officer (CCO) | 8 | 53 | 44 | D02 |
-| A | D4.2 Compliance Risk | 8 | 22 | 16 | D07 |
+| A | D1.5 Role & Responsibilities of Chief Compliance Officer (CCO) | 8 | 55 | 47 | D02 |
+| A | D4.2 Compliance Risk | 8 | 23 | 16 | D07 |
 | A | D5.4 Whistle-blower Policy | 8 | 28 | 12 | D10 |
 | A | D6.1 Framework for Scale Based Regulation for Non-Banking Financial Companies | 8 | 44 | 32 | D11 |
 | A | D1.1 Compliance Policy | 7 | 22 | 14 | D01 |
@@ -206,13 +206,13 @@ Never recalled: C2.11, C2.15, C5.7, C5.8, C8.7
 | A | D5.2 Governance, Risk and Compliance – GRC Framework | 7 | 32 | 16 | D09 |
 | A | D2.2 Reporting Framework and Monitoring Compliance | 7 | 16 | 12 | D03 |
 | A | D3.1 Organisational Structure | 7 | 16 | 16 | D05 |
+| B | D7.4 Banking and Cyber Frauds | 6 | 31 | 29 | D14 |
 | B | D7.5 Fraud Reporting and Monitoring System | 6 | 36 | 36 | D15 |
 | B | D7.6 Vigilance Function in Banks | 6 | 23 | 12 | D16 |
 | B | D5.1 How to Create Compliance Culture Across the Organisation | 6 | 19 | 16 | D09 |
-| B | D7.4 Banking and Cyber Frauds | 5 | 30 | 28 | D14 |
 | B | D1.2 Compliance Principles, Process and Procedures | 6 | 15 | 12 | D01 |
+| B | D2.3 Disclosure Requirements | 6 | 14 | 10 | D04 |
 | B | D1.4 Scope of Compliance Function | 6 | 13 | 10 | D01 |
-| B | D2.3 Disclosure Requirements | 6 | 13 | 9 | D04 |
 | B | D6.3 Framework for Compliance Function and Role of Chief Compliance Officer in Non-Ba | 7 | 11 | 9 | D12 |
 | B | D6.2 Transition Path | 5 | 11 | 13 | D11 |
 | B | D3.5 Compliance Structure at Field Levels | 4 | 10 | 5 | D05 |

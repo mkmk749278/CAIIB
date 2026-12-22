@@ -55,14 +55,14 @@ A8.1,Graphic Approach,A22,10,42,23,A
 A8.2,Simplex Method,A22b,4,15,10,B
 A9.1,Simulation Exercise,A23,7,25,9,A
 A9.2,Simulation Methodology,A23,2,2,1,C
-B1.1,The Perspective,B01,11,43,24,A
+B1.1,The Perspective,B01,11,44,25,A
 B1.2,Relationship between HRM & HRD and their Structure and Functions,B01,10,42,25,A
 B1.3,Role of HR Professionals,B02,9,37,21,A
 B1.4,Strategic HRM,B02,6,31,17,B
 B1.5,Development of HR Functions in India,B02,6,19,15,B
 B2.1,HRD and its Subsystems,B03,9,23,11,A
 B2.2,Learning and Development – Role and Impact of Learning,B03,11,44,22,A
-B2.3,Attitude Development,B04,10,45,35,A
+B2.3,Attitude Development,B04,10,46,35,A
 B2.4,Career Path Planning,B05,10,27,18,A
 B2.5,Self-Development,B04,11,31,22,A
 B2.6,Talent Management,B05,6,38,18,B
@@ -171,10 +171,10 @@ D1.1,Compliance Policy,D01,7,22,14,A
 D1.2,"Compliance Principles, Process and Procedures",D01,6,15,12,B
 D1.3,Compliance Programme,D01,5,7,5,B
 D1.4,Scope of Compliance Function,D01,6,13,10,B
-D1.5,Role & Responsibilities of Chief Compliance Officer (CCO),D02,8,53,44,A
+D1.5,Role & Responsibilities of Chief Compliance Officer (CCO),D02,8,55,47,A
 D2.1,Role of Risk Based Internal Audit and Inspection,D03,7,34,20,A
 D2.2,Reporting Framework and Monitoring Compliance,D03,7,16,12,A
-D2.3,Disclosure Requirements,D04,6,13,9,B
+D2.3,Disclosure Requirements,D04,6,14,10,B
 D2.4,Accounting Standards,D04,4,5,5,B
 D2.5,Disclosures under Listing Regulations of SEBI,D04,3,7,4,C
 D3.1,Organisational Structure,D05,7,16,16,A
@@ -184,7 +184,7 @@ D3.4,Functional Departments,D05,2,3,3,C
 D3.5,Compliance Structure at Field Levels,D05,4,10,5,B
 D3.6,Internal Controls and its Importance,D06,0,0,0,D
 D4.1,Compliance Issues,D07,4,10,12,B
-D4.2,Compliance Risk,D07,8,22,16,A
+D4.2,Compliance Risk,D07,8,23,16,A
 D4.3,Inherent Risk and Control Risk,D07,2,6,2,C
 D4.4,Independent Testing and Effective Audit Programme,D08,4,8,7,B
 D4.5,Reporting Framework and Monitoring Compliance,D08,2,3,3,C
@@ -203,7 +203,7 @@ D6.3,Framework for Compliance Function and Role of Chief Compliance Officer in N
 D7.1,Definition of Fraud,D13,5,6,7,B
 D7.2,Definition of Forgery,D13,4,7,3,B
 D7.3,Areas in which Frauds are committed in Banks,D13,3,4,4,C
-D7.4,Banking and Cyber Frauds,D14,5,30,28,B
+D7.4,Banking and Cyber Frauds,D14,6,31,29,B
 D7.5,Fraud Reporting and Monitoring System,D15,6,36,36,B
 D7.6,Vigilance Function in Banks,D16,6,23,12,B
 D7.7,RBI Guidelines for Private Sector and Foreign,D16,2,5,4,C

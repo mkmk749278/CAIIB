@@ -9,3 +9,12 @@ All 40 sub-topics and all 230 fact rows are placed. The sums in D04, D07, D08, D
 4. **D07**: the 1–10 score table and "annihilation risk" come from recalled questions only. Find a primary source, or say "as the exam has asked it".
 5. **D13**: Companies Act s. 447 and BNS s. 336 are still from a mirror site: open the official text first.
 6. The mis-filed bank rows from the B and D plans are moved by `MOVE` in `tools/research/abm_bank.py` (done).
+
+## Depth check (2026-12-22): `../inbox/gemini_ABM_DEPTH_BD_r1.md`, accepted
+Four classes read against the plans; the D rows of its Part 2 belong to the plan, used as in `B_status.md` (asked or in two classes = taught; else one line or a card).
+- **D10**: Companies Act s. 177(9) with Rule 7, who must have a vigil mechanism (10 questions). Open the Act and the Rule first.
+- **D04**: SEBI Regulations 29, 30, 32, 33, 46, 47 (8 questions). The class says two working days for all matters: read the amended text.
+- **D11**: exposure limits differ by layer: Upper Layer 20 % (25 % with the Board) single, 25 % group; Middle Layer 25 % / 40 %. Read today's NBFC Directions, not only the 2022 circular.
+- **D08 / D05**: the branch, regional and overseas certificate days are in the coaching books, **not found in RBI's text**: say "in the model many banks follow", never "RBI says". The same for the 15-day inquiry by two of three AGMs.
+- **D14**: the added attack names (pharming, whaling, juice jacking, …); **D15**: payment frauds on DAKSH within 7 days.
+- Its Part 3 is our **trap list**: old fraud limits the classes still teach (₹50 crore red-flag line, flash report, monthly certificate, ₹10,000 cash shortage, IPC sections). RBI paragraphs are given; read each again when its lesson is written.
