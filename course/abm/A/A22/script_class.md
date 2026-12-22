@@ -168,7 +168,7 @@ N039 · Picture one extra term that past exams ask about: the isoprofit line. An
 
 N040 · Your turn, from start to finish.
 
-> 1 C: "Learner Max-Profit Sum card: Maximise Z = 30x + 20y (₹ thousand) s.t. Appraisal 2x + y <= 80, Docs x + y <= 50, x, y >= 0" · H: 20 s
+> 1 C: "Learner Max-Profit Sum card: Maximise Z = 30x + 20y (₹ thousand) s.t. Appraisal 2x + y <= 80, Docs x + y <= 50, x, y >= 0"
 
 N041 · A branch earns thirty thousand rupees on each gold loan batch X, and twenty thousand rupees on each personal loan batch Y. Appraisal hours limit two X plus Y to at most eighty, and documentation hours limit X plus Y to at most fifty. Find the four corners and the maximum profit Z. This one is long, so stop the video if you need to.
 
@@ -340,7 +340,7 @@ N082 · Question four: Harsh would like more gold loans: thirty gold batches and
 
 N083 · No. The legal desk could do it: thirty plus forty is seventy hours. But the valuation desk needs three times thirty, plus two times twenty: one hundred thirty hours, and it has one hundred twenty. A mix must pass every limit, not only one.
 
-> 1 B: "Q4 Answer: No — 3+ variables require the Simplex Method."
+> 1 B: "3 × 30 + 2 × 20 = 130 > 120 ✗ · legal 30 + 40 = 70 ✓"
 
 N084 · Question five, the final twist: suppose vehicle loan contribution drops from forty five thousand to forty thousand rupees, so the objective becomes Z equals sixty X plus forty Y. Compute Z at forty comma zero and at twenty comma thirty, and name the special graphical result that appears.
 
