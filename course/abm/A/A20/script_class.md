@@ -348,11 +348,11 @@ N082 · Second, Percentage of Trend equals actual Y divided by trend value Y-c t
 
 ## Summary Board Before the Case Study
 
-N083 · The four forces, the two models and the four ways to find a trend: that is the whole class. Now to a new branch.
+N083 · The four forces, the two models and the four ways to find a trend: that is the whole class.
 
 > 1 B: Six-Row Summary Board: Row 1: TSCI · S ≤ 1 yr (calendar) · C > 1 yr (Prosperity→Recession→Depression→Recovery) Row 2: Additive Y = T+S+C+I (ΣS = 0) · Multiplicative Y = T×S×C×I (ΣSI = 400 / 1200) Row 3: Semi-Averages (odd N) → Discard middle year, join half means Row 4: Moving Average → Odd fits middle · Even MUST centre (2-period CMA) Row 5: Least Squares (ΣX = 0) → a = ΣY÷n, b = ΣXY÷ΣX² (Even X: −3, −1, +1, +3) Row 6: Parabolic Y = a+bX+cX² · % of Trend = (Y ÷ Y_c) × 100
 
-N084 · Copy them once in your own hand; then we go to a new branch.
+N084 · Copy the board once in your own hand, and then come with me to a new branch.
 
 > 1 G: Sweep highlight down rows 1 to 6 of the Summary Board
 
