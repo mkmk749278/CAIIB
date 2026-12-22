@@ -975,5 +975,18 @@ and uses the app as a tired officer; it may change screens (`app.css`, `app.js`,
 decides. Kit: `node tools/app/make_review_kit.js` → Drive `_gemini/app_kit/`; tasks are named `APP_*` and go to the BFM Gemini by the `gemini-wake` workflow; answers come back
 on PR #244. **The kit's Drive folder opens for anyone with the link: only the free paper goes there. Paid papers need a private folder first.**
 
+**The full app (owner, 2026-12-22: "Make the proper full app, we do make connection later").** Four tabs. *Today*: carry on the class where it stopped, cards due, test waiting, exam date with
+classes needed a week, study days. *Classes*: all 73 BFM classes by module; public ones play inside the app in YouTube's own player (chapters, place kept, finished mark), the rest show their opening time or
+"Being made". *Tests*: the mock test as before. *Revise*: cards due after 1, 3, 7, 16, 35 days; a class's cards arrive when it is finished, and every question answered wrong becomes a card. Code: `study.js`
+(new screens), `cards.js` (question and answer pairs taken from the reviewed class scripts, 37 for A00–A05 so far: add 5–7 per class, always at the end of its class), `course.js` made by
+`tools/app/course.py` (**run after every YouTube upload**, with `mock_links.py`). YouTube is contacted only after Play is pressed. `walk.py --only study|exam|coach|misses|offline` runs one part; run them side by side.
+Login, payment and paid subjects are not shown until they exist.
+
+**Streaming plan (2026-12-22, prices read on the providers' own pages; nothing bought).** Free BFM: YouTube's player inside the app, free, adapts to the network. Never put a YouTube video behind payment. Paid subjects: our
+own files in Cloudflare R2 as HLS in 360p / 480p / 720p / 1080p (made on our runners), short-lived signed links from a Worker, the student's name moving on the picture, offline in the Android app (encrypted app storage).
+R2: 10 GB free, then $0.0185 / GB-month from 1 Jan 2027, no charge for data sent; Workers free to 100,000 requests a day, then $5 a month. Cloudflare's terms bar serving video through its plain CDN and name its Developer
+Platform as the paid route, so video goes from R2, not from Pages. Others, for one student watching a 31-hour subject once (about 8 GB at 1080p): Cloudflare Stream about $1.90 plus $10 a month storage; Bunny about $0.25 in Asia; Bunny's
+full DRM $99 a month. DRM only if copying becomes a real loss: nothing stops a second phone filming the screen. Before choosing, test start time and stalls from the owner's phone on mobile data.
+
 **Order.** Preview with ten questions (done 2026-12-22) → full 100-question paper across all four modules, independently reviewed (done 2026-12-22) →
 web address and hosting (owner's go) → login, only once there is something to save across devices.

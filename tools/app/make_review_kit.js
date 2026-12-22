@@ -16,6 +16,6 @@ PAPERS.full.forEach((q, i) => {
     + `Board: ${q.board}\nWhy: ${q.why}\n${q.keys ? `Keys: ${q.keys}\n` : ''}Taught in ${q.src}${t.length ? ':\n' + t.map(x => `> ${x}\n`).join('') : ' (line not found)\n'}`;
 });
 fs.writeFileSync(K + '/1_blind_paper.md', blind); fs.writeFileSync(K + '/2_answers.md', key);
-fs.cpSync(R + '/.cache/app_dist', K + '/app', { recursive: true }); for (const f of ['app.css', 'app.js', 'index.html']) fs.copyFileSync(M + f, K + '/src/' + f);
+fs.cpSync(R + '/.cache/app_dist', K + '/app', { recursive: true }); for (const f of ['app.css', 'app.js', 'study.js', 'cards.js', 'index.html']) fs.copyFileSync(M + f, K + '/src/' + f);
 fs.copyFileSync(R + '/tools/app/test/walk.py', K + '/walk.py'); fs.copyFileSync(R + '/tools/gemini/skills/officeros-app-review/SKILL.md', K + '/SKILL.md');
 cp.execSync('rm -f ../app_kit.zip && zip -qr ../app_kit.zip .', { cwd: K }); console.log(PAPERS.full.length, 'questions,', no, 'without a script line;', (fs.statSync(K + '/../app_kit.zip').size / 1024 | 0) + ' KB');

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Use the mock-test app like a student, on three phone sizes, and list every fault it can measure.
+"""Use the whole app like a student, on three phone sizes, and list every fault it can measure.
 
   python3 walk.py APP_DIR [--out DIR]        APP_DIR = the built web copy (.cache/app_dist, or app/ in the kit)
 
@@ -7,7 +7,8 @@ Needs: pip install playwright, python3 -m playwright install chromium (or CHROMI
 It takes about a minute. Writes DIR/report.json and DIR/shots/*.png, prints PASS or the faults, exit 1 on a fault.
 What it proves: every question can be answered; the score is right; every wrong option and every usual wrong figure shows its reason; each sum
 typed on the app's own calculator is marked right; a reload keeps the place; the app works with no internet; nothing runs off the side; text is
-big enough and stands out; buttons are big enough for a thumb. What it can't prove: that the app is pleasant, clear or worth coming back to."""
+big enough and stands out; buttons are big enough for a thumb;
+a class plays, seeks and keeps its place (with a stand-in for YouTube's player); cards come back on the right day; YouTube is not contacted before Play. What it can't prove: that the app is pleasant, clear or worth coming back to."""
 import argparse, asyncio, http.server, json, os, pathlib, sys, threading
 from functools import partial
 from playwright.async_api import async_playwright
@@ -46,7 +47,7 @@ class Run:
         p = await ctx.new_page(); p.set_default_timeout(8000)
         p.on('pageerror', lambda e: self.bad(phone, 'script error', e))
         p.on('console', lambda m: m.type == 'error' and 'ERR_' not in m.text and 'Failed to load' not in m.text and self.bad(phone, 'console error', m.text))
-        await p.goto(self.url); await p.wait_for_selector('.go'); return ctx, p
+        await p.goto(self.url + '#tests'); await p.wait_for_selector('.go'); return ctx, p
 
     async def look(self, p, where, shot=None):
         await p.evaluate("document.getAnimations().forEach(a=>{try{a.finish()}catch{}})")  # measure what the eye ends up seeing, not the fade
@@ -103,6 +104,47 @@ class Run:
             if i % 10 == 0: await self.look(p, f"usual {q['id']}", f"coach_{q['id']}")
         self.facts[f'coach {lo + 1}-{min(hi, len(qs))}'] = f'{tried} wrong answers explained, {sums} sums keyed'; await ctx.close()
 
+    async def study(self, b, phone):
+        """Today, a class, its cards, the exam date. The player is a stand-in that answers as YouTube's does."""
+        ctx, p = await self.page(b, phone); asked = []
+        async def yt(route): asked.append(route.request.url); await route.fulfill(content_type='text/html', body='''<body style="background:#234"><script>let t=+new URL(location).searchParams.get('start');const say=()=>parent.postMessage(JSON.stringify({event:'infoDelivery',info:{currentTime:t}}),'*');
+          onmessage=e=>{const d=JSON.parse(e.data);if(d.func==='seekTo')t=d.args[0];if(d.event==='listening'||d.func)say()}</script>''')
+        await ctx.route('**://*.youtube-nocookie.com/**', yt); await ctx.route('**://*.youtube.com/**', yt)
+        async def go(h, sel): await p.evaluate('h=>{location.hash=h}', h); await p.wait_for_selector(sel)
+        def need(ok, what, *more): ok or self.bad(phone, what, *more)
+        saved = lambda js: p.evaluate("()=>{const s=JSON.parse(localStorage['officeros-mock-v1']);return " + js + "}")
+        await go('', '.tonight'); await self.look(p, f'{phone} today', f'{phone}_a_today_new')
+        for m in 'ABCD': await go(f'classes/{m}', f'[data-mod={m}][aria-selected=true]'); await self.look(p, f'{phone} classes', f'{phone}_b_classes_{m}')
+        await p.click('[data-mod=A]'); await p.click('.list a >> nth=0'); await p.wait_for_selector('.player'); await self.look(p, f'{phone} class', f'{phone}_c_class'); need(not asked, 'YouTube was contacted before Play', asked)
+        await p.click('.player button'); await p.wait_for_selector('.player iframe'); await p.wait_for_timeout(700); need(len(asked) == 1 and 'youtube-nocookie.com/embed/' in asked[0], 'the player did not open', asked)
+        await p.click('.chap li:nth-child(3) button'); await p.wait_for_timeout(300); want = await p.evaluate("CLASSES[0].ch[2][0]"); need(await saved('s.seen.A00.at') == want, 'a chapter tap did not move the video', want)
+        need(await p.locator('.chap li.here').inner_text() == await p.locator('.chap li:nth-child(3)').inner_text(), 'the playing chapter is not marked'); await self.look(p, f'{phone} class', f'{phone}_d_class_playing')
+        await p.reload(); await p.wait_for_selector('.player'); need('Play from' in await p.text_content('.player button'), 'a reload lost the place in the class')
+        await go('', '.tonight'); need('Continue at' in await p.text_content('.tonight .main'), 'Today does not offer to carry on'); await self.look(p, f'{phone} today', f'{phone}_e_today_going')
+        await go('class/A00', '.player'); await p.click('[data-st=done]'); await self.look(p, f'{phone} class', f'{phone}_f_class_done'); n = await p.evaluate("CARDS.filter(c=>c[0]==='A00').length")
+        await go('revise', '.slate'); need(f'{n} cards are due' in await p.text_content('.slate p'), 'finishing a class did not bring its cards'); await self.look(p, f'{phone} revise', f'{phone}_g_revise'); await p.click('.slate .main')
+        for i in range(n + 1):  # know all but the first; the first must come round again
+            await p.wait_for_selector('[data-st=show]'); await self.look(p, f'{phone} card', f'{phone}_h_card' if i == 0 else None); await p.click('[data-st=show]'); await self.look(p, f'{phone} card', f'{phone}_i_card_answer' if i == 0 else None); await p.click('[data-st=again]' if i == 0 else '[data-st=knew]')
+        need(f'{n - 1} of {n}' in await p.text_content('.slate p'), 'the card count is wrong', await p.text_content('.slate p')); await self.look(p, f'{phone} cards done', f'{phone}_j_cards_done')
+        need(await saved("Object.values(s.cards).filter(c=>c.b===1).length") == n - 1, 'cards were not moved to a later day'); await go('revise', '.slate'); need('tomorrow' in await p.text_content('.slate p'), 'cards do not come back tomorrow')
+        await p.evaluate("()=>{const s=JSON.parse(localStorage['officeros-mock-v1']);for(const c of Object.values(s.cards))c.d-=1;localStorage['officeros-mock-v1']=JSON.stringify(s);Storage.prototype.setItem=()=>{}}"); await p.reload(); await p.wait_for_selector('.slate'); need(f'{n} cards are due' in await p.text_content('.slate p'), 'cards did not come back the next day')
+        await go('', '.rows'); await p.click('[data-st=exam]'); await p.fill('#exam', await p.evaluate("new Date(Date.now()+100*864e5).toISOString().slice(0,10)")); await self.look(p, f'{phone} exam date', f'{phone}_k_exam_date'); await p.click('[data-st=saveexam]')
+        need('days to your exam' in await p.text_content('[data-st=exam]'), 'the exam date is not kept'); await self.look(p, f'{phone} today', f'{phone}_l_today_dated')
+        q = await p.evaluate("CLASSES.filter(c=>!c.v)[0].id")
+        await go(f'class/{q}', '.list'); await go('nowhere', '.tonight'); self.facts[f'{phone} study'] = f'class, {n} cards, exam date'; await ctx.close()
+
+    async def misses(self, b):
+        """Questions answered wrong become cards; blanks do not. A watch link opens the class inside the app. Data saved by the first version still opens."""
+        ctx, p = await self.page(b, 'usual'); await p.click('[data-paper=ten]'); await p.click('[data-go=start]')
+        await p.evaluate("()=>{const s=JSON.parse(localStorage['officeros-mock-v1']);s.runs.ten.a=PAPERS.ten.map((q,i)=>i<4?{v:q.type==='one'?(q.a+1)%4:'0.0001',sure:1}:{});localStorage['officeros-mock-v1']=JSON.stringify(s);Storage.prototype.setItem=()=>{}}"); await p.reload(); await p.wait_for_selector('.where')
+        await p.click('[data-act=grid]'); await p.click('[data-act=finish]'); await p.wait_for_selector('.score'); await p.locator('#nav a[href="#revise"]').click(); await p.wait_for_selector('.slate')
+        if '4 cards are due' not in await p.text_content('.slate p'): self.bad('usual', 'wrong answers did not become cards', await p.text_content('.slate p'))
+        await p.click('.slate .main')
+        for i in range(4): await self.look(p, 'usual miss card', f'usual_m_miss_{i}'); await p.click('[data-st=show]'); await self.look(p, 'usual miss card', f'usual_n_miss_{i}_answer'); await p.click('[data-st=knew]')
+        w = await p.evaluate("Object.keys(AT).length"); await p.evaluate("()=>{localStorage['officeros-mock-v1']=JSON.stringify({warm:1,mode:'coach',run:{mode:'exam',i:2,left:300,a:PAPERS.ten.map(()=>({})),done:false}});Storage.prototype.setItem=()=>{}}"); await p.goto(self.url + '?old'); await p.wait_for_selector('.rows')
+        if 'waiting' in await p.text_content('.rows'): self.bad('usual', 'an unanswered test is shown as waiting')
+        await p.evaluate("location.hash='tests'"); await p.click('[data-paper=ten]'); await p.wait_for_selector('[data-go=resume]'); self.facts['old data'] = f'opens; {w} questions link to a class moment'; await ctx.close()
+
     async def offline(self, b):
         ctx, p = await self.page(b, 'usual'); await p.evaluate('navigator.serviceWorker.ready'); await p.wait_for_timeout(700); await ctx.set_offline(True); await p.reload()
         await p.click('[data-paper=ten]'); await p.click('[data-go=start]'); self.facts['no internet'] = await p.text_content('.where')
@@ -112,7 +154,7 @@ class Run:
 
 
 async def main():
-    ap = argparse.ArgumentParser(); ap.add_argument('app'); ap.add_argument('--out', default='app_report'); a = ap.parse_args()
+    ap = argparse.ArgumentParser(); ap.add_argument('app'); ap.add_argument('--out', default='app_report'); ap.add_argument('--only', default='', help='run only the parts whose name starts with this, e.g. study'); a = ap.parse_args()
     out = pathlib.Path(a.out); (out / 'shots').mkdir(parents=True, exist_ok=True)
     class H(http.server.SimpleHTTPRequestHandler):
         def log_message(self, *_): pass
@@ -120,7 +162,8 @@ async def main():
     r = Run(f'http://localhost:{srv.server_port}/', out)
     async with async_playwright() as pw:
         b = await pw.chromium.launch(executable_path=os.environ.get('CHROMIUM') or None)
-        jobs = {f'exam {k}': r.exam(b, k) for k in PHONES} | {f'coach {i}': r.coach(b, i, i + 20) for i in range(0, 100, 20)} | {'offline': r.offline(b)}
+        jobs = {f'exam {k}': r.exam(b, k) for k in PHONES} | {f'coach {i}': r.coach(b, i, i + 20) for i in range(0, 100, 20)} | {'offline': r.offline(b), 'misses': r.misses(b)} | {f'study {k}': r.study(b, k) for k in PHONES}
+        jobs = {k: v for k, v in jobs.items() if k.startswith(a.only) or v.close()}
         for name, res in zip(jobs, await asyncio.gather(*jobs.values(), return_exceptions=True)):
             if isinstance(res, Exception): r.bad(name, 'the walk stopped', str(res).split('\n')[0])
         await b.close()

@@ -2,11 +2,11 @@
 <html lang="en-IN">
 <head>
 <meta charset="utf-8">
-<title>OfficerOS mock test</title>
-<meta name="claude:search" content="A practice exam app for the CAIIB Bank Financial Management paper. The student takes a full 100-question paper or a quick ten with a bank-style calculator, says how sure they are, then sees which mistakes to fix and opens the exact moment of the video lesson. Dark slate look with a handwritten class board. Also called a mock test, quiz or CBT practice.">
+<title>OfficerOS</title>
+<meta name="claude:search" content="A study app for the CAIIB Bank Financial Management paper: free video classes that keep your place, spaced revision cards, and a full 100-question mock test with a bank-style calculator and a reason for every wrong answer. Dark slate look with a handwritten class board.">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#12171c">
-<meta name="description" content="A free full mock test for the CAIIB Bank Financial Management paper: 100 questions, a bank-style calculator and a reason for every wrong answer.">
+<meta name="description" content="CAIIB Bank Financial Management in one place: free classes, revision cards and a full mock test with a reason for every wrong answer.">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="logo.png">
 <link rel="apple-touch-icon" href="icon-192.png">
@@ -15,12 +15,21 @@
 </head>
 <body>
 <main id="app"></main>
+<nav id="nav" aria-label="Main">
+<a href="#"><svg viewBox="0 0 24 24"><path d="M4 11l8-7 8 7v8.5a1.5 1.5 0 0 1-1.5 1.5H15v-6H9v6H5.5A1.5 1.5 0 0 1 4 19.5z"/></svg>Today</a>
+<a href="#classes"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M10.5 9.3v5.4l4.5-2.7z"/></svg>Classes</a>
+<a href="#tests"><svg viewBox="0 0 24 24"><rect x="5" y="4" width="14" height="17" rx="2.5"/><path d="M9 3.5h6v2.5H9zM8.8 13l2.2 2.2 4.2-4.4"/></svg>Tests</a>
+<a href="#revise"><svg viewBox="0 0 24 24"><rect x="3.5" y="7.5" width="13" height="13" rx="2.5"/><path d="M8 4h10a2.5 2.5 0 0 1 2.5 2.5V16"/></svg>Revise</a>
+</nav>
 <div id="sheet" hidden></div>
 <p id="live" class="sr" aria-live="polite"></p>
 <script src="questions.js"></script>
 <script src="paper.js"></script>
 <script src="links.js"></script>
 <script src="calc.js"></script>
+<script src="course.js"></script>
+<script src="cards.js"></script>
+<script src="study.js"></script>
 <script src="app.js"></script>
 </body>
 </html>
