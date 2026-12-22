@@ -45,3 +45,12 @@ Everything in our own words. Name in the first file that part 2 follows. Work to
 - A case has exactly one right answer to each question; say why the near miss is wrong.
 - A question of the round may not repeat a check, a trap card or the case.
 - Do not finish early: read the model again after your first draft and compare chapter by chapter.
+
+## Added after B02 r1 and B03 r1 (22 December 2026)
+Both were good classes with one shared fault: the case and the round asked again what the chapters had already asked, so the learner only repeated an answer. Before you write the case:
+- List every question already asked in the chapters. **No question of the case or the round may have the same answer for the same reason as one of these.** Same framework, another element, another person, another near miss: yes. The same trick with a new name: no.
+- If the lesson has one big trap, keep it for the case, and teach only the rule in the chapter, with a different example.
+- A check may not come right after the line that says its answer ("mark it false immediately", then "true or false?").
+- Every case answer names the near miss and says why it is wrong.
+- No roadmap of six steps at the start: one line on what the learner will be able to do.
+- No "sacred", "gold standard", "biggest trap in the module", "exams love".
