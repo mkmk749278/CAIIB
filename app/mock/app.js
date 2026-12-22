@@ -3,6 +3,10 @@ const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [..
 const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const KEY = 'officeros-mock-v1', ALL = PAPERS.full;
 const MODULES = { A: 'International banking', B: 'Risk management', C: 'Treasury', D: 'Balance sheet' };
+const MOD_KEYS = ['A', 'B', 'C', 'D'];
+const MOD_PAPERS = Object.fromEntries(MOD_KEYS.map(m => [`mod${m}`, ALL.filter(q => q.src[0] === m)]));
+const isMod = p => /^mod[ABCD]$/.test(p);
+const modOf = p => isMod(p) ? p[3] : null;
 let QS, N, MINUTES;
 const app = $('#app'), sheet = $('#sheet'), live = $('#live');
 const store = { get() { try { return JSON.parse(localStorage.getItem(KEY)) || {}; } catch { return {}; } }, set(v) { try { localStorage.setItem(KEY, JSON.stringify(v)); } catch {} } };
@@ -10,9 +14,15 @@ let S = store.get(); if (S.run) { S.runs = { ten: S.run }; S.lasts = { ten: S.la
 let calc = new Calc(), tick, demo, opener, keep;
 const save = () => store.set(S);
 const run = () => S.runs[S.paper];
-function load(p) { // full, ten, or fix: only the ones missed last time
+function qsFor(p) {
+  if (p === 'fix') return S.runs.fix ? S.runs.fix.ids.map(id => ALL.find(q => q.id === id)).filter(Boolean) : [];
+  return MOD_PAPERS[p] || PAPERS[p] || PAPERS.full;
+}
+function load(p) { // full, ten, modA..modD, or fix: only the ones missed last time
   if (p) S.paper = p; if (S.paper === 'fix' && !S.runs.fix) S.paper = 'full';
-  QS = S.paper === 'fix' ? S.runs.fix.ids.map(id => ALL.find(q => q.id === id)) : PAPERS[S.paper]; N = QS.length; MINUTES = Math.ceil(N * 1.2);
+  if (!PAPERS[S.paper] && !MOD_PAPERS[S.paper] && S.paper !== 'fix') S.paper = 'full';
+  if (isMod(S.paper)) S.mod = modOf(S.paper);
+  QS = qsFor(S.paper); N = QS.length; MINUTES = Math.ceil(N * 1.2);
   if (run() && run().a.length !== N) delete S.runs[S.paper];
 }
 const calm = matchMedia('(prefers-reduced-motion:reduce)').matches;
@@ -45,10 +55,60 @@ const reason = (q, r) => {
 const money = (v, u) => u === 'rupees' ? `₹${v}` : u[0] === '₹' ? `₹${v}${u.slice(1)}` : u[0] === '%' ? v + u : `${v} ${u}`.trim();
 const mark = q => esc(q.type === 'one' ? q.opts[q.a][0] : money(q.show, q.unit));
 
+function paperTitle(p) {
+  if (p === 'full') return 'Full paper';
+  if (p === 'ten') return 'Quick ten';
+  if (p === 'fix') return 'Your misses';
+  if (isMod(p)) return `Module ${modOf(p)}`;
+  return 'Full paper';
+}
+function weakestMod() {
+  const fr = S.runs.full;
+  if (fr && fr.done && fr.a.length === ALL.length) {
+    const stats = MOD_KEYS.map(m => {
+      const idx = ALL.map((q, i) => i).filter(i => ALL[i].src[0] === m);
+      const got = idx.filter(i => right(ALL[i], fr.a[i])).length;
+      return { m, name: MODULES[m], got, of: idx.length };
+    });
+    const low = Math.min(...stats.map(x => x.got / x.of));
+    if (low < 1) return stats.find(x => x.got / x.of === low);
+  }
+  const doneMods = MOD_KEYS.map(m => {
+    const l = S.lasts[`mod${m}`];
+    if (!l) return null;
+    const of = MOD_PAPERS[`mod${m}`].length;
+    return { m, name: MODULES[m], got: l.score, of };
+  }).filter(Boolean);
+  if (doneMods.length) {
+    const low = Math.min(...doneMods.map(x => x.got / x.of));
+    if (low < 1) return doneMods.find(x => x.got / x.of === low);
+  }
+  return null;
+}
+function otherUnfinished() {
+  const order = ['full', 'ten', 'modA', 'modB', 'modC', 'modD', 'fix'];
+  for (const p of order) {
+    if (p === S.paper) continue;
+    const r = S.runs[p], qs = qsFor(p);
+    if (r && !r.done && qs.length && r.a.length === qs.length && r.a.some(answered)) {
+      return { p, title: paperTitle(p), done: r.a.filter(answered).length, of: qs.length, left: r.left };
+    }
+  }
+  return null;
+}
+
 /* the tests page */
 function home() {
   stop();
-  load(); const r = run(), open = r && !r.done, last = S.lasts[S.paper], warm = S.warm, sums = QS.filter(q => q.type === 'key').length, fix = S.paper === 'fix';
+  load(); const r = run(), open = r && !r.done, last = S.lasts[S.paper], warm = S.warm, sums = QS.filter(q => q.type === 'key').length, fix = S.paper === 'fix', mod = modOf(S.paper);
+  const weak = weakestMod(), other = !open ? otherUnfinished() : null;
+  const modTabTarget = `mod${S.mod || (weak ? weak.m : 'A')}`;
+  const tabs = [
+    ['full', 'Full paper', '100 in 2 hours', S.paper === 'full'],
+    ['ten', 'Quick ten', '10 in 12 minutes', S.paper === 'ten'],
+    [modTabTarget, 'One module', '15–30 tonight', !!mod],
+    ...(S.runs.fix ? [['fix', 'Your misses', `${S.runs.fix.ids.length} to fix`, fix]] : [])
+  ];
   document.body.className = 'home';
   app.innerHTML = `
   <header><img src="logo.png" alt="" width="34" height="34"><b>Tests</b><span>CAIIB BFM</span></header>
@@ -59,10 +119,16 @@ function home() {
     <div class="after">${warm == null ? '' : board(WARM.board) + `<p>${esc(warm === WARM.a ? WARM.right : WARM.wrong)}</p>`}</div>
   </section>
   <section class="go">
-    <div class="tabs" role="radiogroup" aria-label="Which test">${[['full', 'Full paper', '100 in 2 hours'], ['ten', 'Quick ten', '10 in 12 minutes'], ...(S.runs.fix ? [['fix', 'Your misses', `${S.runs.fix.ids.length} to fix`]] : [])].map(t => `<button role="radio" data-paper="${t[0]}" aria-checked="${S.paper === t[0]}"><b>${t[1]}</b><span>${t[2]}</span></button>`).join('')}</div>
-    <h2>${open ? 'Your test is waiting' : fix ? 'Only what you missed' : N > 20 ? 'The whole paper' : 'Ten, at exam pace'}</h2>
+    ${other ? `<button class="resume-bar" data-resume="${other.p}"><b>Pick up where you left off: ${other.title}</b><span>${other.done} of ${other.of} answered · ${mmss(other.left)} left</span></button>` : ''}
+    <div class="tabs${tabs.length === 4 ? ' four' : ''}" role="radiogroup" aria-label="Which test">${tabs.map(t => `<button role="radio" data-paper="${t[0]}" aria-checked="${t[3]}"><b>${t[1]}</b><span>${t[2]}</span></button>`).join('')}</div>
+    ${mod ? `${weak ? `<p class="weaknote">Weakest last time: Module ${weak.m} (${weak.name}, ${weak.got} of ${weak.of}).</p>` : ''}<div class="modpick" role="radiogroup" aria-label="Which module">${MOD_KEYS.map(m => {
+      const pid = `mod${m}`, cnt = MOD_PAPERS[pid].length, mr = S.runs[pid], ml = S.lasts[pid];
+      const sub = mr && !mr.done ? `${mr.a.filter(answered).length} of ${cnt} done` : ml ? `Last: ${ml.score} of ${cnt}` : `${cnt} Qs · ${Math.ceil(cnt * 1.2)} min`;
+      return `<button role="radio" data-tmod="${m}" aria-checked="${mod === m}"><b>${m} · ${{ A: 'International', B: 'Risk', C: 'Treasury', D: 'Balance sheet' }[m]}</b><span>${sub}</span></button>`;
+    }).join('')}</div>` : ''}
+    <h2>${open ? 'Your test is waiting' : fix ? 'Only what you missed' : mod ? `Module ${mod}: ${MODULES[mod]}` : N > 20 ? 'The whole paper' : 'Ten, at exam pace'}</h2>
     ${open ? `<p>${r.a.filter(answered).length} of ${N} answered, ${mmss(r.left)} left.</p><button class="main" data-go="resume">Continue the test</button><button class="text" data-go="fresh">Start again</button>`
-    : `<p>${fix ? `${N} ${N === 1 ? 'question' : 'questions'} from your last test.` : N > 20 ? `All four modules, mixed as in the exam, with four case studies. ${sums} sums have no options. Close it any time: it keeps your place and stops the clock.` : `${N} questions in ${MINUTES} minutes. ${sums} sums have no options, as in the exam.`}</p>
+    : `<p>${fix ? `${N} ${N === 1 ? 'question' : 'questions'} from your last test.` : mod ? `${N} questions in ${MINUTES} minutes, at exam pace. ${sums ? `${sums} sums have no options.` : 'Close it any time: it keeps your place.'}` : N > 20 ? `All four modules, mixed as in the exam, with four case studies. ${sums} sums have no options. Close it any time: it keeps your place and stops the clock.` : `${N} questions in ${MINUTES} minutes. ${sums} sums have no options, as in the exam.`}</p>
     <div class="pick" role="radiogroup" aria-label="How to take the test">
       <button role="radio" data-mode="exam" aria-checked="${(S.mode || 'exam') === 'exam'}"><b>Exam</b><span>Answers at the end</span></button>
       <button role="radio" data-mode="coach" aria-checked="${S.mode === 'coach'}"><b>Coach</b><span>Explained as you go</span></button>
@@ -157,15 +223,40 @@ const GROUPS = [
   ['lucky', 'Right, but guessing', 'You got the mark. Make it safe.', (ok, a) => ok && a.sure === 0],
   ['ok', 'You know these', 'Leave them alone until revision week.', (ok, a) => ok && a.sure !== 0]
 ];
+function missesText() {
+  const r = run(); if (!r) return '';
+  const danger = QS.map((q, i) => i).filter(i => !right(QS[i], r.a[i]) && r.a[i].sure === 1);
+  const other = QS.map((q, i) => i).filter(i => !right(QS[i], r.a[i]) && r.a[i].sure !== 1);
+  const lines = [...danger, ...other].slice(0, 100).map(i => `${QS[i].topic}: ${QS[i].board}`);
+  return `OfficerOS · CAIIB BFM · my misses\n\n${lines.join('\n')}`;
+}
+function copyMisses(btn) {
+  const txt = missesText(); if (!txt) return;
+  const fallback = () => {
+    openSheet(`<div class="top"><h2>Take these with me</h2><button class="text" data-shut>Close</button></div>
+    <p class="quiet">Copy and paste into WhatsApp or your notes.</p>
+    <textarea class="copybox" readonly aria-label="Missed board lines">${esc(txt)}</textarea>
+    <button class="main" data-shut>Done</button>`, 'Take these with me');
+    const ta = $('.copybox', sheet); if (ta) { ta.focus(); ta.select(); }
+  };
+  if (navigator.clipboard?.writeText) {
+    navigator.clipboard.writeText(txt).then(() => {
+      const count = txt.split('\n').length - 2;
+      btn.textContent = `Copied ${count} ${count === 1 ? 'line' : 'lines'}`;
+      live.textContent = `Copied ${count} missed board lines.`;
+    }).catch(fallback);
+  } else fallback();
+}
 function result() {
   load(); const r = run(); if (!r || !r.done) return go('tests');
   stop(); document.body.className = 'result';
   const n = S.lasts[S.paper].score, sets = GROUPS.map(g => [...g, QS.map((q, i) => i).filter(i => g[3](right(QS[i], r.a[i]), r.a[i]))]);
   const danger = sets[0][4].length, first = (sets[0][4][0] ?? sets[1][4][0]);
   const line = n === N ? 'Every one right.' : danger ? `You were sure of ${danger === 1 ? 'one answer that was' : danger + ' answers that were'} wrong. Start there.` : n >= N / 2 ? 'Past the halfway line. Now close the gaps.' : 'Below the halfway line today. The list below is your plan.';
-  const missed = [...sets[0][4], ...sets[1][4]], mods = N > 20 ? Object.entries(MODULES).map(([m, name]) => { const k = QS.map((q, i) => i).filter(i => QS[i].src[0] === m); return { m, name, of: k.length, got: k.filter(i => right(QS[i], r.a[i])).length }; }) : [], low = mods.length && Math.min(...mods.map(x => x.got / x.of));
+  const missed = [...sets[0][4], ...sets[1][4]], mods = S.paper === 'full' ? Object.entries(MODULES).map(([m, name]) => { const k = QS.map((q, i) => i).filter(i => QS[i].src[0] === m); return { m, name, of: k.length, got: k.filter(i => right(QS[i], r.a[i])).length }; }) : [], low = mods.length && Math.min(...mods.map(x => x.got / x.of));
+  const weak = mods.length && n < N ? mods.find(x => x.got / x.of === low) : null;
   app.innerHTML = `
-  <header><button class="ico" data-go="home" aria-label="Back to tests">${icon.back}</button><b>Your result</b><span></span></header>
+  <header><button class="ico" data-go="home" aria-label="Back to tests">${icon.back}</button><b>Your result</b><span>${isMod(S.paper) ? `Module ${modOf(S.paper)}` : ''}</span></header>
   <section class="slate score">
     <h1><strong>${n}</strong> of ${N}</h1>
     <div class="bar" role="img" aria-label="${n} right out of ${N}; the pass line is at half">${sets.slice().reverse().filter(g => g[4].length).flatMap(g => N > 20 ? `<i class="${g[0]}" style="flex:${g[4].length}"></i>` : g[4].map(() => `<i class="${g[0]}"></i>`)).join('')}<u><em>pass line, 50%</em></u></div>
@@ -173,8 +264,8 @@ function result() {
     <p class="quiet">${mmss(MINUTES * 60 - r.left)} used of ${MINUTES}:00</p>
   </section>
   ${mods.length ? `<section class="mods"><h2>By module</h2>${mods.map(x => `<div class="${x.got / x.of === low && n < N ? 'low' : ''}"><b>${x.m}</b><span>${x.name}</span><em>${x.got} of ${x.of}</em><i><s style="width:${x.got / x.of * 100}%"></s></i></div>`).join('')}</section>` : ''}
-  ${mods.length && n < N ? (() => { const w = mods.find(x => x.got / x.of === low); return w ? `<p class="plan">Tomorrow night: start with Module ${w.m} (${w.name}), where you got ${w.got} of ${w.of}.</p>` : ''; })() : ''}
-  ${missed.length ? `<div class="again">${danger && missed.length > danger ? `<button class="main" data-go="fixdanger">Fix the ${danger === 1 ? 'one' : danger} you were sure of first</button><button class="text" data-go="fix">Or practise all ${missed.length} you missed</button>` : `<button class="main" data-go="fix">Practise the ${missed.length === 1 ? 'one' : missed.length} you missed</button>`}</div>` : ''}
+  ${weak ? `<button class="planbtn" data-startmod="${weak.m}"><b>Tomorrow night: start with Module ${weak.m}</b><span>${weak.name} · ${weak.got} of ${weak.of} · ${MOD_PAPERS[`mod${weak.m}`].length} questions at exam pace</span></button>` : ''}
+  ${missed.length ? `<div class="again">${danger && missed.length > danger ? `<button class="main" data-go="fixdanger">Fix the ${danger === 1 ? 'one' : danger} you were sure of first</button><button class="text" data-go="fix">Or practise all ${missed.length} you missed</button>` : `<button class="main" data-go="fix">Practise the ${missed.length === 1 ? 'one' : missed.length} you missed</button>`}<button class="text copybtn" data-act="copy">Take these with me</button></div>` : ''}
   ${sets.filter(g => g[4].length).map(g => `<section class="set ${g[0]}"><h2>${g[1]} <span>${g[4].length}</span></h2><p>${g[2]}</p>
     ${g[4].map(i => `<details data-i="${i}" ${i === first ? 'open' : ''}><summary><span><small>${esc(QS[i].topic)}</small>${esc(QS[i].q)}</span></summary>${QS[i].list ? `<ol>${QS[i].list.map(x => `<li>${esc(x)}</li>`).join('')}</ol>` : ''}${answered(r.a[i]) ? `<p class="yours">Your answer: ${esc(QS[i].type === 'one' ? QS[i].opts[r.a[i].v][0] : money(r.a[i].v, QS[i].unit))}</p>` : ''}${QS[i].story ? `<p class="story">${esc(QS[i].story)}</p>` : ''}${i === first ? explain(QS[i], r.a[i]) : '<div class="slot"></div>'}</details>`).join('')}</section>`).join('')}
   <div class="again"><button class="${missed.length ? 'text' : 'main'}" data-go="start">Take it again</button></div>
@@ -218,7 +309,10 @@ document.addEventListener('click', e => {
   if (study.click(b)) return;
   if (d.warm) { S.warm = +d.warm; save(); buzz(12); home(); live.textContent = $('.after p:last-child').textContent; return; }
   if (d.mode) { S.mode = d.mode; save(); $$('[data-mode]').forEach(x => x.setAttribute('aria-checked', x === b)); return; }
-  if (d.paper) { load(d.paper); save(); home(); $(`[data-paper="${d.paper}"]`).focus({ preventScroll: true }); return; }
+  if (d.paper) { load(d.paper); save(); home(); $(`[data-paper="${d.paper}"]`)?.focus({ preventScroll: true }); return; }
+  if (d.tmod) { load(`mod${d.tmod}`); save(); home(); $(`[data-tmod="${d.tmod}"]`)?.focus({ preventScroll: true }); return; }
+  if (d.resume) { load(d.resume); save(); go('test'); return; }
+  if (d.startmod) { return start(`mod${d.startmod}`); }
   if (d.go === 'keep') { const k = keep; keep = null; k?.prompt(); return route(); }
   if (d.go === 'fixdanger') return start('fix', QS.filter((q, i) => !right(q, r.a[i]) && r.a[i].sure === 1).map(q => q.id));
   if (d.go === 'fix') return start('fix', QS.filter((q, i) => !right(q, r.a[i])).map(q => q.id));
@@ -229,6 +323,7 @@ document.addEventListener('click', e => {
   if (d.opt) { r.a[r.i].v = +d.opt; study.did(); save(); buzz(8); refresh(); $(`[data-opt="${d.opt}"]`).focus({ preventScroll: true }); return; }
   if (d.sure) { r.a[r.i].sure = +d.sure; save(); refresh(); $(`[data-sure="${d.sure}"]`).focus({ preventScroll: true }); return; }
   if (d.gfilt) return grid('', d.gfilt);
+  if (d.act === 'copy') return copyMisses(b);
   if (d.act === 'prev' && r.i > 0) return to(r.i - 1);
   if (d.act === 'calc') calculator();
   if (d.act === 'grid') grid();
