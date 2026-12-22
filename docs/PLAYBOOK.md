@@ -589,6 +589,10 @@ word check had missed: **Gemini's full watch with sound is a real gate, keep it.
   is one continuous take → owner uploads to Drive `BFM/<video>/voice/` → word check against the script → Resemble
   Enhance → `BFM/<video>/voice_enhanced/` → build.
 
+**2026-12-22, short repairs without Kaggle.** When Kaggle refuses (429), install Resemble Enhance in the session (Python 3.11,
+torch 2.1.1 CPU, uv venv in `.cache/re`) and run it with `--device cpu --denoise_only` on the short clips only: 24 clips of 12 s
+took under two minutes. Full takes still need a Kaggle GPU. Details: `course/bfm/_batches/voice_check_2026-12-22.md`.
+
 ## 6. Next-gen PDF (draft)
 - One mind map per module; a traps page; a formula sheet with a worked example per formula; a rule-version stamp
   (which cut-off date it follows); a QR code to the lesson on every page; a one-page night-before sheet per module.
