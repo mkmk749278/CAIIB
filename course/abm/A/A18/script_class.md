@@ -1,6 +1,6 @@
 # A18 · "Two Columns Side by Side: Scatter Diagrams and Correlation" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_A18_r1.md`), corrected by Claude; every sum checked · blind listening r1 asked
+- Status: **c1.1 LOCKED (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_A18_r1.md`), corrected by Claude; every sum checked · blind listening r1: 8 / 8 / 9 / 8.5
 - Syllabus: A7.1. Facts with opened sources: `gemini_ABM_SCRIPT_A18_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module A · May / June 2027".
 - Story: Gomti Bank, Lucknow (illustrative), as in A01 and A02; case: Wainganga Bank, Amravati: Rohini, Uday, Kiran.
@@ -162,7 +162,7 @@ N037 · Now divide the top total by that denominator: eighty-eight divided by ei
 
 > 1 N: "88 ÷ 88.9944 = +0.9888"
 
-N038 · Plus zero point nine eight eight eight! Dheeraj tells Alka, Lucknow's five months show a very strong positive linear correlation between local marketing spend and new deposits.
+N038 · Plus zero point nine eight eight eight. Dheeraj tells Alka, Lucknow's five months show a very strong positive linear correlation between local marketing spend and new deposits.
 
 > 1 C: result "Lucknow 5 months: r = +0.9888 (very strong positive linear correlation)"
 
@@ -192,7 +192,7 @@ N044 · In past exams, you will not always be handed raw pairs. Very often the q
 
 > 1 C: heading "3 · Correlation from Covariance & Given Totals"
 
-N045 · Shortcut one: when you are given covariance of X and Y, standard deviation of X, and standard deviation of Y, Pearson r is simply covariance divided by the product of the two standard deviations.
+N045 · Shortcut one: when you are given covariance of X and Y — which simply measures how X and Y move together in raw units — along with the standard deviation of X and the standard deviation of Y, Pearson r is simply covariance divided by the product of the two standard deviations.
 
 > 1 C: formula "r = Cov(X, Y) ÷ (SD_X × SD_Y)"
 
@@ -200,7 +200,7 @@ N046 · Watch how fast it runs. Suppose a credit report gives covariance equal t
 
 > 1 N: "5 × 4.5 = 22.5 · 18 ÷ 22.5 = +0.80"
 
-N047 · And remember our boundary check: if covariance ever came out larger than the product of the two standard deviations — say twenty-four over twenty giving one point two zero — stop right there. That number is impossible because r can never cross plus one or minus one.
+N047 · And remember our boundary check: if covariance ever came out larger than the product of the two standard deviations — say twenty-four over twenty giving one point two zero — something is wrong. Check the figures again. That number is impossible because r can never cross plus one or minus one.
 
 > 1 C: warning "If |Cov(X, Y)| > SD_X × SD_Y → impossible (|r| cannot exceed 1)"
 
@@ -308,15 +308,15 @@ N072 · And for Lucknow's own five-month result of zero point nine eight eight e
 
 > 1 N: "0.9888² = 0.9778 (97.78% explained · 2.22% unexplained)"
 
-N073 · Now a pair of measures that past papers have asked, and that many officers mix up: the standard error of r, written as SE of r, and the probable error, written as PE. Keep them firmly apart on two halves of one card.
+N073 · Now a pair of measures that past papers have asked, and that many officers mix up: the standard error of r, written as SE of r, and the probable error, written as PE. Two formulas, easy to mix up.
 
 > 1 C: split comparison card — Left: "Standard Error: SE(r) = √( (1 − r²) ÷ (n − 2) )" · Right: "Probable Error (older): PE = 0.6745 × (1 − r²) ÷ √n · Significant if |r| > 6 × PE"
 
-N074 · On the left side: the standard error of r. Take one minus r squared, divide by n minus two, and take the square root of that whole fraction. This is the standard error used when testing whether a sample correlation is significantly different from zero with n minus two degrees of freedom.
+N074 · First, the standard error of r. Take one minus r squared, divide by n minus two, and take the square root of that whole fraction. This is the standard error used when testing whether a sample correlation is significantly different from zero, using n minus two — the number of paired observations left free after estimating both variables.
 
 > 1 C: highlight left half "SE(r) = √( (1 − r²) ÷ (n − 2) ) · df = n − 2"
 
-N075 · On the right side: probable error, an older classical measure still asked in Indian banking exams. Multiply zero point six seven four five by one minus r squared, and divide by the square root of n. Notice two sharp differences: probable error uses zero point six seven four five, and only n sits inside the square root — one minus r squared stays outside the root.
+N075 · Second, probable error, an older classical measure still asked in Indian banking exams. Multiply zero point six seven four five by one minus r squared, and divide by the square root of n. Notice two sharp differences: probable error uses zero point six seven four five, and only n sits inside the square root — one minus r squared stays outside the root.
 
 > 1 C: highlight right half "PE = 0.6745 × (1 − r²) ÷ √n · Limits: r ± PE · Significant if |r| > 6 × PE"
 
@@ -344,9 +344,9 @@ N081 · Carry this fourth line with you: square r for the share explained; divid
 
 > 1 C: memory hook 4 "Square r for explained share · √((1 − r²) ÷ (n − 2)) for SE(r) · 0.6745 × (1 − r²) ÷ √n for PE"
 
-N082 · Your turn by ear. Across thirty-eight branches, n equals thirty-eight, a regional analyst finds Pearson r equal to minus zero point six zero. Work out the coefficient of determination r squared, and the standard error SE of r.
+N082 · Your turn by ear. Across thirty-eight branches, n equals thirty-eight, a regional analyst finds Pearson r equal to minus zero point six zero. Work out the coefficient of determination r squared, and the standard error SE of r — feel free to pause the video while you tap through the keys.
 
-> 1 N: "n = 38 · r = −0.60 → Find r² and SE(r)" · H: 10 s
+> 1 N: "n = 38 · r = −0.60 → Find r² and SE(r)" · H: 20 s
 
 N083 · First, r squared: minus zero point six zero times minus zero point six zero equals plus zero point three six, so thirty-six per cent of the variation is linearly explained, leaving zero point six four unexplained.
 
@@ -422,9 +422,9 @@ N100 · Do not mix up r with r squared when a question asks for percentage of va
 
 > 1 C: Q4 trap note "Never read |r| as % explained; always square r"
 
-N101 · Question five — final check at Amravati. Across twenty-five branches of Wainganga Bank, n equals twenty-five, Rohini finds Pearson r equal to plus zero point six zero. Compute the probable error PE, and state whether this correlation is significant under the six-times-PE rule.
+N101 · Question five — final check at Amravati. Across twenty-five branches of Wainganga Bank, n equals twenty-five, Rohini finds Pearson r equal to plus zero point six zero. Compute the probable error PE, and state whether this correlation is significant under the six-times-PE rule — pause the video if you need a few extra moments on the calculator.
 
-> 1 N: "Q5 · n = 25 · r = +0.60 → Find PE and test |r| > 6 × PE" · H: 10 s
+> 1 N: "Q5 · n = 25 · r = +0.60 → Find PE and test |r| > 6 × PE" · H: 20 s
 
 N102 · First find one minus r squared: zero point six zero squared is zero point three six, so one minus zero point three six equals zero point six four. Next find the square root of twenty-five, which is five.
 
@@ -452,13 +452,9 @@ N107 · First, the scatter diagram — plot the dots first to spot direction, st
 
 > 1 C: reveal all 4 nodes "1. Scatter Diagram" · "2. Pearson r (−1 to +1)" · "3. Spearman ρ (+ tie term)" · "4. r², SE(r) & PE"
 
-N108 · Carry our four pocket lines with you into the exam hall. Plot the dots before you press a key — a tight U still scores near zero. Correlation stays inside minus one and plus one, and correlation never proves cause. Share the rank, then add m cubed minus m over twelve. Square r for the share explained; divide by n minus two under the root for standard error, and by root n with zero point six seven four five for probable error.
+N109 · One short homework sum before our next class. Pearson r is minus zero point seven zero. What is the coefficient of determination, and what percentage of the variation in Y stays unexplained by X?
 
-> 1 C: 4-hook summary card
-
-N109 · One short homework sum before our next class: if Pearson r equals minus zero point six zero, what is the coefficient of determination r squared, and what percentage of variation in Y remains unexplained by X?
-
-> 1 C: homework card "Given r = −0.60 → Find r² and % unexplained variation in Y"
+> 1 C: homework card "Given r = −0.70 → Find r² and % unexplained variation in Y"
 
 N110 · Back in Lucknow, Alka sends Kalpana the confirmed correlation of plus zero point nine eight eight eight — and Kalpana's reply lands right away: now that we know marketing spend and deposits move tightly together, give me the exact line to forecast next quarter's deposits.
 

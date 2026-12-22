@@ -34,3 +34,5 @@ Rule as for B, C, D: asked in past exams or taught in two classes = taught prope
 
 **Trap list from the classes** (their slips, never repeated by us): expected loss uses loss given default, not 1 − LGD; quartile range is Q3 − Q1; AM ≥ GM ≥ HM; kurtosis β2 is compared with 3; e in the Poisson formula is 2.718, not "error"; events that cannot happen together are not independent; an interval uses the standard error, never the plain standard deviation; monthly volatility must be scaled down for a daily VaR.
 Before the script: the pages marked "not checked" or "standard" there need an open textbook page (A20 curved trend and percentage of trend, A21 quotas, A23).
+
+The homework of A18 changed on 23 December (r = -0.70, so r squared 0.49 and 51 per cent unexplained): A19 opens with that answer.
