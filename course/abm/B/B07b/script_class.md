@@ -316,5 +316,5 @@ N090 · One small thing before you put your phone down: write the five calendar 
 N091 · Ujjain branch is safe and fair now. Yet fairness is only the floor: once officers feel respected, what actually drives them to give their best every day? That is where motivation begins in our next class.
 > 1 S: preview card "Next class (B08): Employee Motivation Theories & Job Design"
 
-N092 · Keep that calendar close when exam day comes, and I will see you in the next class.
+N092 · Keep that calendar close when exam day comes. We leave Ujjain here, and Kavya goes back to her loan files.
 > 1 S: closing card "POSH Calendar & Safeguards"
