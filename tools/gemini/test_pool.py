@@ -46,4 +46,9 @@ ok('film files', r([f('t/handoff/to_gemini_audio.md', 5), f('t/handoff/from_gemi
 ok('CAIIB answers with a round', r([f('ABM/to_gemini.md', 4), f('ABM/from_gemini_ABM_r6.md.docx', 7)]), {('ABM', 'to_gemini.md'): (4, True, False)})
 ok('a stage zip counts', r([f('STAGE_A16b/to_gemini.md', 4)], box=[('A16b_r1.zip', 8)]), {('STAGE_A16b', 'to_gemini.md'): (4, True, False)})
 ok('another lesson\'s zip does not', r([f('STAGE_A16/to_gemini.md', 4)], box=[('A16b_r1.zip', 8)]), {('STAGE_A16', 'to_gemini.md'): (4, False, False)})
+A = 'from_gemini_ABM_PLAN_A_r1'
+ok('part 1 of 3 is not the whole answer', pool.missing([A + '.md.docx'], f'({A}_part2.md) ... ({A}_part3.md)', A + '.md.docx'), [2, 3])
+ok('all parts saved', pool.missing([A + '.md.docx', A + '_part2.md.docx', A + '_part3.md.docx'], f'{A}_part2 {A}_part3', A + '_part3.md.docx'), [])
+ok('another task\'s part2 in the text does not count', pool.missing([A + '.md'], 'read gemini_ABM_FACTS_AB_r1_part2.md', A + '.md'), [])
+ok('an older round does not count', pool.missing([A + '.md', 'from_gemini_ABM_PLAN_A_r2.md'], 'Part 1 of 2: x', 'from_gemini_ABM_PLAN_A_r2.md'), [2])
 print(f'pool: {n} cases PASS')
