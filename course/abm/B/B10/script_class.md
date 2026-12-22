@@ -1,6 +1,6 @@
 # B10 · "What Is This Job Worth?" · CLASS EDITION (r2, with cue sheet)
 
-- Status: **c1 (22 Dec 2026)** · Full classroom rewrite matching model_script_B05.md: one idea per beat, desk-prompt → pause → answer → why, ≤ 1 new number per spoken line (outside calculator sums), zero spoken digits, slowed down on 4 core concepts (job evaluation on branch cash officer, wage ladder on one family's month, wages/salary/remuneration, PLI slabs one employee at a time), fresh names & town (Bhopal; Pranav, Ritu, Lokesh, Umesh; Mahanadi Bank Raipur: Harish, Bharti, Charan, Devika).
+- Status: **c1.1 (23 Dec 2026)** · Full classroom rewrite matching model_script_B05.md: one idea per beat, desk-prompt → pause → answer → why, ≤ 1 new number per spoken line (outside calculator sums), zero spoken digits, slowed down on 4 core concepts (job evaluation on branch cash officer, wage ladder on one family's month, wages/salary/remuneration, PLI slabs one employee at a time), fresh names & town (Bhopal; Pranav, Ritu, Lokesh, Umesh; Mahanadi Bank Raipur: Harish, Bharti, Charan, Devika).
 
 - Plan: Unit B4.1 & B4.2 · Course order: B09 → B10 → B10b.
 
@@ -78,7 +78,7 @@ N011 · Waiting until people resign is obviously late. To measure the temperatur
 
 > 1 S: Organisational Climate Survey card: "Measures employee perceptions — morale, fairness, leadership, clarity"
 
-N012 · Quick recall from our third class: we already learned the nine dimensions of organisational climate — structure, responsibility, reward, risk, warmth, support, standards, conflict, and identity — so we will not repeat them here.
+N012 · Quick recall from our third class: we already unpacked all nine dimensions of organisational climate — from structure and responsibility right through to reward, warmth, and identity — so we will not re-teach them today.
 
 > 1 N: "Recall (B03): 9 climate dimensions — Structure, Responsibility, Reward, Risk, Warmth, Support, Standards, Conflict, Identity"
 
@@ -132,7 +132,7 @@ N024 · Now try Method Two: Job Grading, also called Classification. Here the ba
 
 > 1 G: box 2 "2. Job Grading / Classification (Non-Quantitative): slot whole job into pre-defined grade descriptions"
 
-N025 · Think for a second: both Ranking and Grading look at the whole job without assigning numeric points. So when an exam asks for the two non-quantitative methods, which two names do you pick?
+N025 · Notice that neither of these first two methods uses numeric points or breaks the job into factors. So when an exam asks for the two non-quantitative methods, which two names do you pick?
 
 > 1 N: "Which two methods are Non-Quantitative?" · H: 5 s
 
@@ -148,7 +148,7 @@ N028 · In Point Rating, the bank lists compensable factors — Skill, Responsib
 
 > 1 N: "Compensable factors: Skill · Responsibility · Effort · Working Conditions → sum of points"
 
-N029 · Method Four is Factor Comparison. Instead of using an abstract point scale, Lokesh picks a few benchmark jobs whose pay everyone trusts, splits each benchmark salary across those same factors, and slots Umesh's Cash Officer seat against those rupee benchmarks factor by factor.
+N029 · Method Four is Factor Comparison. Instead of abstract points, Lokesh takes a few benchmark jobs whose pay everyone trusts, divides each benchmark salary into rupee shares for those same factors, and compares Umesh's Cash Officer seat directly in rupees factor by factor.
 
 > 1 G: box 4 "4. Factor Comparison (Quantitative): price key benchmark jobs factor-by-factor in rupees"
 
@@ -158,7 +158,7 @@ N030 · Keep all four methods straight in one short line: Rank the whole, Grade 
 
 N031 · Let us work a quick Point-Rating sum on your calculator. Suppose a Branch Manager seat scores thirty-two points on Skill, twenty-four on Responsibility, sixteen on Effort, and eight on Working Conditions. Pause and add those four numbers.
 
-> 1 N: "Point-Rating sum: Skill 32 · Responsibility 24 · Effort 16 · Working Conditions 8 → Total?" · H: 8 s
+> 1 N: "Point-Rating sum: Skill 32 · Responsibility 24 · Effort 16 · Working Conditions 8 → Total?" · H: 10 s
 
 N032 · Thirty-two plus twenty-four is fifty-six. Plus sixteen is seventy-two. Plus eight gives eighty points — a clean numeric worth for that seat.
 
@@ -194,13 +194,13 @@ N039 · Step up to Rung Two: the Need-Based Minimum Wage, defined by the fifteen
 
 > 1 G: rung 2 "2. Need-Based Minimum Wage (15th ILC, July 1957)" · C: "Norms: 3 consumption units · 2,700 calories/adult · 72 yards cloth/yr · subsidised housing · 20% fuel/lighting/misc" [F2]
 
-N040 · For one earning member, it budgeted three consumption units — a standard family — with food calories, yearly cloth, subsidised housing rent, and twenty per cent extra for fuel, lighting, and miscellaneous needs. Every exact norm sits on your card.
+N040 · For one earning member, it counted the family — husband, wife and two children — as three consumption units, that is, three adult shares, with food calories, yearly cloth, subsidised housing rent, and twenty per cent extra for fuel, lighting, and miscellaneous needs. The exact household norms are listed beside us for revision.
 
 > 1 N: "15th ILC (1957): quantifies minimum human needs for a 3-unit family" [F2]
 
-N041 · Now step up to Rung Three: Fair Wage, the concept past exams ask most often. Where does Fair Wage sit on the ladder, and what caps its upper limit? Think for five seconds.
+N041 · Now step up to Rung Three: Fair Wage, the concept past exams ask most often. Before I tell you the exact rule, take a quick guess — between a basic legal floor and a comfortable ideal, what do you think limits how high a Fair Wage can go?
 
-> 1 N: "Fair Wage: sits between which two rungs, and what sets its upper limit?" · H: 5 s
+> 1 N: "Fair Wage: what limits how high it can go?" · H: 5 s
 
 N042 · Fair Wage sits between the Minimum Wage at the bottom and the Living Wage at the top. Its upper limit is set by the industry's capacity to pay, weighing productivity and local prevailing rates.
 
@@ -282,7 +282,7 @@ N060 · Compa-Ratio is your actual salary divided by the midpoint of your grade'
 
 N061 · Try Pranav's own numbers on your calculator. His annual pay is eleven lakh forty thousand rupees. The Scale Two midpoint is twelve lakh rupees. Pause, divide actual pay by midpoint, and multiply by one hundred.
 
-> 1 N: "Pranav: Actual ₹11,40,000 · Midpoint ₹12,00,000 → Compa-Ratio (%)?" · H: 8 s
+> 1 N: "Pranav: Actual ₹11,40,000 · Midpoint ₹12,00,000 → Compa-Ratio (%)?" · H: 10 s
 
 N062 · Eleven lakh forty thousand divided by twelve lakh gives zero point nine five. Multiply by one hundred: ninety-five per cent.
 
@@ -326,7 +326,7 @@ N071 · Hold that whole table in one line. From five per cent, five days. Past t
 
 > 1 C: hook card 4 "Five gives five, Ten gives ten, Fifteen gives fifteen — no Net Profit stops at five"
 
-N072 · And what changed under the ninth Joint Note signed on eighth March twenty twenty-four? Instead of jumping only in steps of five, ten, and fifteen days on operating profit alone, banks moved to a continuous five-to-fifteen-day scale.
+N072 · And what changed under the ninth Joint Note signed on eighth March twenty twenty-four? The old plan jumped in steps of five, ten and fifteen days, on operating profit alone. The new one is a continuous scale, running anywhere from five days to fifteen.
 
 > 1 C: "9th Joint Note (8 Mar 2024, modified Jun 2024): continuous 5, 6, 7… up to 15 days" [F7]
 
@@ -344,13 +344,13 @@ N075 · Look at Mahanadi Bank's annual numbers on the board. Last year's Operati
 
 > 1 N: "Operating Profit: Y1 ₹1,200 cr → Y2 ₹1,350 cr · Net Profit: ₹420 cr"
 
-N076 · Four Raipur staff sit in our table — Harish, Bharti, Charan, and Devika — with each person's monthly Basic Pay and DA shown cleanly on the card.
+N076 · Our Raipur payroll table lists four staff — Harish, Bharti, Charan, and Devika — with each person's monthly Basic Pay and DA, and we will test two of them directly in our sums.
 
 > 1 M: table "Harish: Basic ₹24,000, DA ₹6,000 · Bharti: Basic ₹36,000, DA ₹9,000 · Charan: Basic ₹54,000, DA ₹13,500 · Devika: Basic ₹72,000, DA ₹18,000"
 
-N077 · Question one of five. What is Mahanadi Bank's year-on-year Operating Profit growth percentage? Pause and work it on your calculator.
+N077 · Question one of five. What is Mahanadi Bank's year-on-year Operating Profit growth percentage? Work it on your calculator, and stop me if you need longer.
 
-> 1 N: "Case Q1: Operating Profit ₹1,200 cr → ₹1,350 cr → YoY growth (%)?" · H: 8 s
+> 1 N: "Case Q1: Operating Profit ₹1,200 cr → ₹1,350 cr → YoY growth (%)?" · H: 10 s
 
 N078 · One thousand three hundred fifty minus one thousand two hundred is one hundred fifty crore. Divide one hundred fifty by one thousand two hundred and multiply by one hundred: twelve point five per cent.
 
@@ -364,7 +364,7 @@ N080 · Ten days. Twelve point five per cent sits in the above ten to fifteen pe
 
 > 1 N: "Case Q2: 3rd slab (>10% to 15%) → 10 days ✓ (Net Profit condition met)" [F6]
 
-N081 · Question three. Let us meet clerk Bharti first: Basic Pay thirty-six thousand rupees and DA nine thousand rupees. Using the thirty-day month given on the card, what is Bharti's PLI payout in rupees? Pause and punch it in.
+N081 · Question three. Let us meet clerk Bharti first: Basic Pay thirty-six thousand rupees and DA nine thousand rupees. Taking a standard thirty-day month, what is Bharti's PLI payout in rupees? Pause and punch it in.
 
 > 1 N: "Case Q3 (Bharti): Basic ₹36,000 + DA ₹9,000 · 10 days · 1 day = (Basic+DA) ÷ 30 → PLI (₹)?" · H: 10 s
 
@@ -390,7 +390,7 @@ N086 · Without a Net Profit, the third slab is barred, so Devika drops to the m
 
 ## Quick Four-Question Exam Round
 
-N087 · Four quick fire questions to seal the lesson. One: which two job evaluation methods assign numeric scores to factors?
+N087 · Four quick-fire questions to wrap up the lesson. One: which two job evaluation methods assign numeric scores to factors?
 
 > 1 N: "Q1: Which two job evaluation methods are Quantitative?" · H: 5 s
 
@@ -424,7 +424,7 @@ N094 · Nil. Below five per cent Operating Profit growth pays zero days, even wi
 
 ## Close
 
-N095 · Look at the empty board for eight seconds and trace Pranav's afternoon in Bhopal: listening tools, four ways to price a seat, four rungs of the wage ladder, three pay words plus Compa-Ratio, and the PLI slabs.
+N095 · Pause with the blank board for a moment and trace Pranav's afternoon in Bhopal: listening tools, four ways to price a seat, four rungs of the wage ladder, three pay words plus Compa-Ratio, and the PLI slabs.
 
 > 1 S: blank 5-branch Mind Map "Bhopal Branch · Compensation & Feedback" · H: 8 s
 

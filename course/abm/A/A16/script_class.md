@@ -434,6 +434,6 @@ N102 · Here is your question: a branch's point estimate of average Small and Me
 
 > 1 N: "Save answer for A17 warm-up"
 
-N103 · Leave the dish on the plate for tonight; next time we put a safety lane around it.
+N103 · Leave the dish on the plate for now; next time we put a safety lane around it.
 
 > 1 S: "Gomti Bank desk closes; end slate"
