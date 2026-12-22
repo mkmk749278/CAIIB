@@ -170,7 +170,7 @@
           kicker: 'Check 2',
           kickerColor: 'amber',
           html: `<div class="row-2">` +
-            UI.card('Bank Loan', 'US Shares', { hi: 'coral' }) +
+            UI.card('Bank Loan', 'US Shares', { hi: 'sky' }) +
             UI.card('Allowed?', '?', { big: true, hi: 'amber', valColor: 'amber' }) +
             `</div>`,
           strip: ''

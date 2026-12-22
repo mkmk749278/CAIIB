@@ -149,7 +149,7 @@
         return {
           kicker: 'Gift Allowed ✓',
           kickerColor: 'sage',
-          html: UI.svgTwoPanel('left', 'Gift ✓', 'Anyone', '$250k', 'Maint.', 'Relatives', 's.2(77)', '#62c79b', '#78bce8'),
+          html: UI.svgTwoPanel('both', 'Gift ✓', 'Anyone', '$250k', 'Maint.', 'Relatives', 's.2(77)', '#62c79b', '#78bce8'),
           strip: '',
           stripHi: 'sage'
         };

@@ -78,7 +78,7 @@
           kickerColor: 'amber',
           html: UI.calcScene('Gift TCS?', [
             ['Jun + Sep', '$10k + $10k'],
-            ['Gift (20%)', '@ 84.50']
+            ['Sep · Gift', '@ 84.50']
           ], 1, '?', 'amber'),
           strip: ''
         };
@@ -175,7 +175,7 @@
           html: UI.svgThreeParty([
             { top: '1', mid: '$250k', bot: 'Donor', color: '#78bce8', bg: '#173347' },
             { top: '2', mid: 'Cheque', bot: 'E-Pay', color: '#78bce8', bg: '#173347' },
-            { top: '3', mid: 'NRE?', bot: 'Credit', color: '#e8b05c', bg: '#3b2d17' }
+            { top: '3', mid: 'NRE', bot: 'Credit', color: '#78bce8', bg: '#173347' }
           ], 3),
           strip: ''
         };
@@ -199,7 +199,7 @@
           html: UI.svgThreeParty([
             { top: '1', mid: 'Flat', bot: 'Current?', color: '#78bce8', bg: '#173347' },
             { top: '2', mid: 'Bhutan', bot: 'In LRS?', color: '#78bce8', bg: '#173347' },
-            { top: '3', mid: 'Lottery', bot: 'Sched I?', color: '#e8b05c', bg: '#3b2d17' }
+            { top: '3', mid: 'Lottery', bot: 'Sched I?', color: '#78bce8', bg: '#173347' }
           ], 3),
           strip: ''
         };
@@ -230,7 +230,7 @@
           kicker: 'Q4 · Emigration',
           kickerColor: 'amber',
           html: `<div class="row-2">` +
-            UI.card('Canada Land', '+$3L Points', { hi: 'coral' }) +
+            UI.card('Canada Land', '+$3L Points', { hi: 'sky' }) +
             UI.card('Release?', '?', { big: true, hi: 'amber', valColor: 'amber' }) +
             `</div>`,
           strip: ''
@@ -254,7 +254,7 @@
           kickerColor: 'amber',
           html: UI.calcScene('Combined?', [
             ['Family', '2 Parents + 1 Minor'],
-            ['Each FY', '$250,000']
+            ['Each FY', '1 jar']
           ], 0, '?', 'amber'),
           strip: ''
         };
@@ -265,8 +265,8 @@
           kickerColor: 'sage',
           html: UI.calcScene('Combined', [
             ['3 Residents', 'Minor Included'],
-            ['3 × $250k', '$7,50,000']
-          ], 1, '$7,50,000', 'sage'),
+            ['3 × $250k', '$750,000']
+          ], 1, '$750,000', 'sage'),
           strip: 'Minor Gets Full Jar',
           stripHi: 'sage'
         };

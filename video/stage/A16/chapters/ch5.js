@@ -287,7 +287,7 @@
           kicker: 'Check 2',
           kickerColor: 'amber',
           html: `<div class="row-2">` +
-            UI.card('₹10L Line', '= LRS Limit?', { hi: 'coral' }) +
+            UI.card('₹10L Line', '= LRS Limit?', { hi: 'sky' }) +
             UI.card('Same?', '?', { big: true, hi: 'amber', valColor: 'amber' }) +
             `</div>`,
           strip: ''
