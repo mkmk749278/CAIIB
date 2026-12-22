@@ -17,3 +17,17 @@ Small points for the scripts:
 - **C15**: "cash accruals" = net profit + depreciation. Term-loan interest is added only in the DSCR numerator (C16).
 - **C27**: the 25 % doubtful provision in the example is given data on the whole ₹400 crore. In life the asset-class provision falls on the funded, secured part; say "provision already held ₹100 crore".
 - **C27**: the Lok Adalat, DRT and SARFAESI figures are read in the Acts and rules before the script.
+
+## Depth check (2026-12-22): `../inbox/gemini_ABM_DEPTH_C_r1.md`, accepted with corrections
+Three classes read against the plans; every time mark exists. Its 24 additions belong to the plan, used as in `B_status.md` (asked, or in two classes = taught; else one line or a card). Asked most: **break-even as a share of capacity** (C16, 11 questions), MSE growth targets (C03, 7).
+**Read by us in RBI's text, use these:**
+- **C03, charges on small priority loans: no charges up to ₹50,000** (12799, para on service charges). The class and Gemini say ₹25,000: old, a trap card.
+- **C03, shortfall funds (RIDF)**: Bank Rate minus 2 / 3 / 4 points for a shortfall below 5 / 5 to below 10 / 10 points and above; minus 2 when only a sub-target is missed.
+- **C14, broker guarantees**: at least 50 % collateral, 25 % in cash (**13156 paras 219X–219Y**, not 12889). Guarantees for a broker's own trading: fully secured, half of it cash or fixed deposits with the bank (219ZA).
+- **Loan system**: **13153 para 92** (not 13156): working capital limits of ₹150 crore and above, at least 60 % as a loan of 7 days or more; export credit and inland bills are left out first. Open check closed.
+- **C26, photographs** of wilful defaulters: the bank's own Board policy (13144). Its "barred for education loans": not found there, leave out until seen.
+- **C28 / C27, exit from a joint agreement**: 75 % by value and 60 % by number (13151), as the plan has it.
+**Found in none of the RBI texts we hold, so not taught as today's rule until a current text is opened**: specified borrower rule (2016), legal audit at ₹5 crore, two signatures on co-accepted bills above ₹10,000, bar on guarantee commission, non-cooperative borrowers, current-account balances of ₹1 crore on CRILC.
+- **MSME revival**: 13145 para 4 leaves MSMEs to the circular of 17 March 2016 as amended: open that one.
+- Break-even limits (50 % / 85 %) are a rule of thumb: say so.
+- Its Part 3 (17 wrong or old statements) is our trap list for this module.

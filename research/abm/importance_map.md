@@ -1,10 +1,10 @@
 # ABM importance map, v1: web pages and class captions (2026-12-22)
 
-Built by `tools/research/abm_bank.py`: 5,814 recalled rows from 191 pages and videos; 356 old-syllabus rows left out; repeats joined →
-**3,929 distinct questions** in `recalls/bank.csv`. Recalls are leads: every answer is checked in the primary text before a lesson uses it. Many videos
+Built by `tools/research/abm_bank.py`: 5,816 recalled rows from 192 pages and videos; 356 old-syllabus rows left out; repeats joined →
+**3,931 distinct questions** in `recalls/bank.csv`. Recalls are leads: every answer is checked in the primary text before a lesson uses it. Many videos
 name no exam, so a sub-topic can matter more than its cycle count shows.
 
-Rows per exam: 2019-06 6, 2020-12 69, 2021-06 40, 2021-12 204, 2022-06 171, 2022-12 167, 2023-06 398, 2023-12 344, 2024-06 321, 2024-12 576, 2025-06 551, 2025-12 427, 2026-06 752, 2026-12 921, unknown 867.
+Rows per exam: 2019-06 6, 2020-12 69, 2021-06 40, 2021-12 204, 2022-06 171, 2022-12 167, 2023-06 398, 2023-12 344, 2024-06 321, 2024-12 576, 2025-06 551, 2025-12 427, 2026-06 752, 2026-12 921, unknown 869.
 
 Tier A = asked in 7+ exams and 12+ sources, B = 4+ exams, C = recalled at all, D = never recalled (still taught: the exam draws on the whole
 syllabus). **Tiers set practice volume only.** Sub-topics: A 82, B 80, C 36, D 10.
@@ -131,11 +131,11 @@ Never recalled: B7.9
 | A | C4.4 Project Appraisal | 11 | 42 | 31 | C16 |
 | A | C8.1 Credit Default/Stressed Assets/NPAs | 11 | 69 | 61 | C25 |
 | A | C3.4 Methods of Assessment of Bank Finance | 10 | 52 | 48 | C11 |
-| A | C8.4 Options Available to Banks for Stressed Assets | 10 | 38 | 25 | C27 |
+| A | C8.4 Options Available to Banks for Stressed Assets | 10 | 39 | 26 | C27 |
 | A | C3.3 Importance of Liquidity Ratios | 9 | 39 | 20 | C10 |
 | A | C5.1 Documentation | 9 | 25 | 20 | C18 |
 | A | C6.2 Available Tools for Credit Monitoring/Loan Review Mechanism (LRM) | 9 | 28 | 20 | C21 |
-| A | C1.4 Types of Borrowers | 8 | 23 | 21 | C02 |
+| A | C1.4 Types of Borrowers | 8 | 24 | 22 | C02 |
 | A | C2.6 Balance Sheet | 8 | 32 | 21 | C05 |
 | A | C7.2 Factors Affecting Credit Risk | 8 | 20 | 23 | C22 |
 | A | C7.1 Meaning of Credit Risk | 8 | 19 | 10 | C22 |
