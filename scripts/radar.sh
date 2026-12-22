@@ -60,8 +60,8 @@ case $cmd in
     for x in where_we_are.md scorecard.csv; do [[ -f $T/$x ]] && cp "$T/$x" "$D/$x"; done
     echo "##### RADAR (Gemini) · COMMON + $PROJECT"
     if [[ -f $D/radar.md ]]; then
-      if grep -q '^=== COMMON ===' "$D/radar.md"; then section "$D/radar.md" | head -150
-      else head -120 "$D/radar.md"; echo "(radar not yet in sections: top shown)"; fi
+      if grep -q '^=== COMMON ===' "$D/radar.md"; then section "$D/radar.md" | sed -n 1,150p
+      else sed -n 1,120p "$D/radar.md"; echo "(radar not yet in sections: top shown)"; fi
     fi
     echo; echo "##### WHERE WE ARE (Claude) · COMMON + $PROJECT"; [[ -f $D/where_we_are.md ]] && section "$D/where_we_are.md"
     echo; echo "##### SCORECARD"; [[ -f $D/scorecard.csv ]] && { head -1 "$D/scorecard.csv"; tail -12 "$D/scorecard.csv"; } ;;
