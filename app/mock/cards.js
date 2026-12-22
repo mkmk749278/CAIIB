@@ -183,4 +183,12 @@ const CARDS = [
   ['A20', 'Tax-free years for an IFSC unit?', '20 years in a row, out of 25. The old answer was 10 out of 15.'],
   ['A20', 'Can an IBU borrow in Mumbai’s call money market, or from RBI in a crisis?', 'Neither. The parent bank stands behind it.'],
   ['A20', 'One bank, one IBU: still the rule?', 'No. That limit went in July 2023.'],
+
+  ['A21', 'Who makes FEMA Rules, and who makes Regulations?', 'The Government makes Rules (section 46). RBI makes Regulations (section 47).'],
+  ['A21', 'Largest FEMA penalty when the amount is known?', 'Three times the amount. ₹2 lakh is only for amounts nobody can count.'],
+  ['A21', 'Can every breach go to RBI for compounding?', 'No. Unauthorised dealing, section 3(a), goes to the Enforcement Directorate.'],
+  ['A21', 'AD Category II: how big a trade payment since May 2026?', 'Up to ₹25 lakh a transaction. Older books say no trade at all.'],
+  ['A21', 'Who can appoint a Forex Correspondent?', 'Only AD Category I and II banks. A money changer cannot.'],
+  ['A21', 'Month-end revaluation rate, and the daily reference rate: whose?', 'FEDAI month-end. FBIL every day.'],
+  ['A21', 'Form A3 comes 9 days after the transfer, claimed in time. The bank pays?', '9 − 5 = 4 days × ₹1,000 = ₹4,000.'],
 ];
