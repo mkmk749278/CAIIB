@@ -54,7 +54,7 @@ N010 · Multiply the two growth factors: one point two five times zero point eig
 
 N011 · Notice a clean rule right away. For two observations, taking the square root once gives the geometric mean. For four observations, taking the square root twice — square root, then square root again — gives the fourth root directly on your basic eight-function calculator, with no fancy keys needed at all.
 
-> 1 N: "n = 2 → press √ once · n = 4 → press √ twice (since √(√x) = x^(1/4))"
+> 1 N: "n = 2 → press √ once · n = 4 → press √ twice (since √(√x) = x ^(1/4))"
 
 N012 · Let us work a full four-year branch sum together. Kalpana hands Dheeraj the four-year annual deposit growth rates of Lucknow's NRI desk: plus twenty per cent in year one, minus ten per cent in year two, plus twenty-five per cent in year three, and plus twelve per cent in year four. Find the compound annual growth rate, or CAGR.
 
@@ -112,7 +112,7 @@ N024 · There is a standard basic-calculator approximation that finds any nth ro
 
 N025 · Why does it work? Pressing square root twelve times shrinks any number right down near one, where dividing the tiny extra bit by n safely splits the power; pressing multiply-equals twelve times then builds the answer right back up.
 
-> 1 N: "√ × 12 takes x^(1/4096); scaling excess by 1/n and squaring 12 times recovers x^(1/n)"
+> 1 N: "√ × 12 takes x ^(1/4096); scaling excess by 1/n and squaring 12 times recovers x ^(1/n)"
 
 N026 · Let us warm up on the cube root of twenty-seven, where we already know the exact answer is three. Pick up your basic calculator and press every key with me.
 
@@ -300,11 +300,11 @@ N070 · Look back at the numbers we just calculated and see the ladder hold ever
 
 > 1 B: "SIP NAVs (25, 40, 50, 100): AM 53.75 > GM 47.29 > HM 42.11 ✓"
 
-N071 · Notice the greater-than-or-equal-to sign on the ladder. When do all three rungs collapse into one single point so that AM equals GM equals HM? 
+N071 · Notice the greater-than-or-equal-to sign on the ladder. When do all three rungs collapse into one single point so that arithmetic mean equals geometric mean equals harmonic mean? 
 
 > 1 N: "When does AM = GM = HM?" · H: 5 s
 
-N072 · Only when every single observation in the dataset is identical. If four months all have the exact same NAV of fifty, the arithmetic mean is fifty, the geometric mean is fifty, and the harmonic mean is fifty. The moment even two observations differ, the strict inequality kicks in: AM is strictly greater than GM, which is strictly greater than HM.
+N072 · Only when every single observation in the dataset is identical. If four months all have the exact same NAV of fifty, the arithmetic mean is fifty, the geometric mean is fifty, and the harmonic mean is fifty. The moment even two observations differ, the strict inequality kicks in: arithmetic mean is strictly greater than geometric mean, which is strictly greater than harmonic mean.
 
 > 1 G: "All values identical → AM = GM = HM · Any spread → AM > GM > HM"
 
@@ -312,11 +312,11 @@ N073 · Now one identity that has come up in past exams again and again. When yo
 
 > 1 C: formula card "For TWO positive numbers a and b: GM² = AM × HM · so GM = √(AM × HM)"
 
-N074 · Watch how cleanly that algebra works in one breath. Arithmetic mean is a plus b over two. Harmonic mean is two times a times b over a plus b. Multiply them: the two cancels the two, the a plus b cancels the a plus b, and all that remains is a times b — which is GM squared.
+N074 · Watch how cleanly that algebra works in one breath. Arithmetic mean is a plus b over two. Harmonic mean is two times a times b over a plus b. Multiply them: the two cancels the two, the a plus b cancels the a plus b, and all that remains is a times b — which is geometric mean squared.
 
 > 1 B: "[(a+b)/2] × [2ab/(a+b)] = ab = (√(ab))² = GM² ✓"
 
-N075 · That one equation answers three kinds of question. Given AM and HM, multiply them and press square root to find GM. Given AM and GM, square GM and divide by AM to find HM. Given GM and HM, square GM and divide by HM to find AM.
+N075 · That one equation answers three kinds of question. Given arithmetic mean and harmonic mean, multiply them and press square root to find geometric mean. Given arithmetic mean and geometric mean, square geometric mean and divide by arithmetic mean to find harmonic mean. Given geometric mean and harmonic mean, square geometric mean and divide by harmonic mean to find arithmetic mean.
 
 > 1 C: 3-way rearrangement card "GM = √(AM × HM) · HM = (GM × GM) ÷ AM · AM = (GM × GM) ÷ HM"
 
@@ -324,7 +324,7 @@ N076 · Let us work a teacher sum together. For two positive numbers, the arithm
 
 > 1 C: Teacher Sum T6 "Two positive numbers: AM = 32 · HM = 18 → Find GM"
 
-N077 · Multiply thirty-two by eighteen on your basic calculator: you get five hundred seventy-six. Press the square-root key once: the square root of five hundred seventy-six is twenty-four. Quick ladder check: thirty-two is greater than twenty-four, which is greater than eighteen — AM, GM, HM sit in exact order.
+N077 · Multiply thirty-two by eighteen on your basic calculator: you get five hundred seventy-six. Press the square-root key once: the square root of five hundred seventy-six is twenty-four. Quick ladder check: thirty-two is greater than twenty-four, which is greater than eighteen — arithmetic mean, geometric mean, harmonic mean sit in exact order.
 
 > 1 G: "GM = √(32 × 18) = √576 = 24 · Ladder: 32 > 24 > 18 ✓"
 
@@ -332,7 +332,7 @@ N078 · And just to see the real numbers sitting behind that clean identity, the
 
 > 1 N: "Underlying pair: a ≈ 10.83, b ≈ 53.17 → (a+b)/2 = 32, √(ab) = 24 ✓"
 
-N079 · One caution before your practice sum: the exact identity GM squared equals AM times HM holds strictly for two positive numbers. For three or more numbers, the ladder AM greater than or equal to GM greater than or equal to HM still holds always, but GM squared is no longer guaranteed to equal AM times HM.
+N079 · One caution before your practice sum: the exact identity geometric mean squared equals arithmetic mean times harmonic mean holds strictly for two positive numbers. For three or more numbers, the ladder arithmetic mean greater than or equal to geometric mean greater than or equal to harmonic mean still holds always, but geometric mean squared is no longer guaranteed to equal arithmetic mean times harmonic mean.
 
 > 1 C: caution box "AM ≥ GM ≥ HM: ALWAYS (any n) · GM² = AM × HM: EXACT ONLY FOR n = 2"
 
@@ -344,7 +344,7 @@ N081 · Let us check. Twenty-four times twenty-four equals five hundred seventy-
 
 > 1 G: "HM = (24 × 24) ÷ 30 = 576 ÷ 30 = 19.20 · (Pair: 12 & 48) ✓"
 
-N082 · Carry this fourth memory line with you: AM at the top, GM in the middle, HM at the base — and for two positive numbers, GM squared equals AM times HM.
+N082 · Carry this fourth memory line with you: arithmetic mean at the top, geometric mean in the middle, harmonic mean at the base — and for two positive numbers, geometric mean squared equals arithmetic mean times harmonic mean.
 
 > 1 C: hook card 4 "AM at the top, GM in the middle, HM at the base — and for two positive numbers, GM² = AM × HM"
 
@@ -390,7 +390,7 @@ N092 · Question five closes Naveen's audit. For two positive branch efficiency 
 
 > 1 C: Case Q5 "Two positive numbers: GM = 18 · HM = 12 → Find AM" · H: 10 s
 
-N093 · Use GM squared equals AM times HM. Square eighteen: eighteen times eighteen equals three hundred twenty-four. Divide three hundred twenty-four by twelve, and you land on an exact arithmetic mean of twenty-seven. Ladder check: twenty-seven is greater than eighteen, which is greater than twelve.
+N093 · Use geometric mean squared equals arithmetic mean times harmonic mean. Square eighteen: eighteen times eighteen equals three hundred twenty-four. Divide three hundred twenty-four by twelve, and you land on an exact arithmetic mean of twenty-seven. Ladder check: twenty-seven is greater than eighteen, which is greater than twelve.
 
 > 1 G: "AM = (18 × 18) ÷ 12 = 324 ÷ 12 = 27 · Ladder: 27 > 18 > 12 ✓"
 
@@ -400,7 +400,7 @@ N094 · Five quick questions to finish, in the style of past papers.
 
 > 1 C: banner "EXAM ROUND · 5 Questions"
 
-N095 · Question one: a colleague claims that for three positive numbers, GM squared is still guaranteed to equal AM times HM — is that true or false, and which ladder rule still holds?
+N095 · Question one: a colleague claims that for three positive numbers, geometric mean squared is still guaranteed to equal arithmetic mean times harmonic mean — is that true or false, and which ladder rule still holds?
 
 > 1 C: Exam Q1 "Three positive numbers: is GM² = AM × HM guaranteed? What still holds?" · H: 7 s
 
@@ -446,7 +446,7 @@ N105 · Before we close the Lucknow desk, four big tools carried this whole clas
 
 > 1 S: 4-branch Mind Map with "GM & HM" at centre · H: 8 s
 
-N106 · First, geometric mean and CAGR for compounding growth over years, plus grouped geometric mean with frequencies. Second, the twelve-press basic-calculator method for finding any nth root without a log table. Third, harmonic mean for fixed-rupee purchases and equal-distance speeds, plus grouped harmonic mean. Fourth, the three-mean ladder AM greater than or equal to GM greater than or equal to HM, and GM squared equals AM times HM for two positive numbers.
+N106 · First, geometric mean and CAGR for compounding growth over years, plus grouped geometric mean with frequencies. Second, the twelve-press basic-calculator method for finding any nth root without a log table. Third, harmonic mean for fixed-rupee purchases and equal-distance speeds, plus grouped harmonic mean. Fourth, the three-mean ladder arithmetic mean greater than or equal to geometric mean greater than or equal to harmonic mean, and geometric mean squared equals arithmetic mean times harmonic mean for two positive numbers.
 
 > 1 M: reveal 4 nodes "GM & CAGR" · "12-Press Any Root" · "Harmonic Mean" · "AM ≥ GM ≥ HM & GM² = AM × HM"
 
