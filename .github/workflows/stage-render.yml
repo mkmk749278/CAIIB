@@ -372,7 +372,7 @@ jobs:
           HANDOFF_TO: ${{ secrets.HANDOFF_TO }}
         run: |
           git config --global --add safe.directory "$GITHUB_WORKSPACE"
-          git fetch -q origin main && git checkout FETCH_HEAD -- tools/stage/start_next.py tools/stage/notify_gemini.py video/stage/ORDER.txt
+          git fetch -q origin main && git checkout FETCH_HEAD -- tools/stage/start_next.py tools/stage/notify_gemini.py tools/gemini/open_jobs.py tools/gemini/pool.py tools/gemini/pool.json video/stage/ORDER.txt
           python3 tools/stage/start_next.py --done "${{ needs.plan.outputs.stage_name }}"
       - name: Post PR report comment
         env:
