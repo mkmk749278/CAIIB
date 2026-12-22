@@ -22,4 +22,4 @@ How a script uses them: a row that past exams ask, or that two classes teach, is
 
 ## Scripts
 - **Locked (listening 9 / 9 / 9 / 9, voice pages built)**: B01, B02, B03, B04, B05, B06, B06b.
-- With Gemini: B07 and B07b (told as a story, second version), B08 and B08b.
+- With Gemini: B07 and B07b (told as a story, second version), B08 and B08b, B09, B10 and B10b (split by topic: what a job is worth; RBI pay rules).
