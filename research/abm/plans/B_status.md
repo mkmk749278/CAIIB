@@ -1,7 +1,7 @@
 # Module B plans: status (2026-12-22)
 
 Plans: `../inbox/gemini_ABM_PLAN_B_r1.md` (B01–B08), `…_part2.md` (B09–B16 and the audit). **Accepted, with these corrections. This file wins.**
-All 42 sub-topics placed; the sums recomputed, right. Order B01 → B16 stands, no split. Tuckman's group stages are taught once, in B06.
+All 42 sub-topics placed; the sums recomputed, right. Order B01 → B16 stands; three splits by topic since (B06, B07, B08 each have a "b" class). Tuckman's group stages are taught once, in B06.
 
 1. **B02, welfare officer: the plan's opening and case are wrong as they stand.** The labour code (s. 24(2)(iv)) asks for a welfare officer "in every **factory, mine or plantation** wherein two hundred and fifty or more workers are ordinarily employed" (read in the 2020 Bill text on prsindia.org; the enacted Act on India Code did not open: read it before the script).
    A bank's back office with 280 staff does not need one. Keep both stories: the answer becomes "No: it is not a factory, mine or plantation", a better trap than the number.
