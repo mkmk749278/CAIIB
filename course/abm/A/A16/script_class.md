@@ -1,6 +1,6 @@
 # A16 · "Six Files on the Desk: Estimators, Four Qualities, and Point Estimates" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1.1 (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_A16_r1.md`), corrected by Claude; every sum checked · blind listening r1: 7 / 8 / 8 / 8, fixed; r2 asked
+- Status: **c1.2 LOCKED (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_A16_r1.md`), corrected by Claude; every sum checked · blind listening r1: 7 / 8 / 8 / 8, fixed; r2: 8 / 8 / 8.5 / 7, fixed
 - Syllabus: A7.1, A7.2, A7.3. Facts with opened sources: `gemini_ABM_SCRIPT_A16_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module A · May / June 2027".
 - Story: Gomti Bank, Lucknow (illustrative), as in A01 and A02; case: Kaveri Grameen Bank, Thanjavur: Senthil, Lavanya, Prabhakar.
@@ -58,15 +58,15 @@ N011 · Hold this plain anchor: Estimator is the recipe; Estimate is the dish on
 
 > 1 G: "Anchor banner: 'Estimator = Recipe (formula) · Estimate = Dish on the plate (number)'"
 
-N012 · Quick check before we move forward. Farooq inspects one hundred fifty Know Your Customer—or KYC—files and computes the formula x divided by small n to get zero point one two. Which one is the estimator, and which one is the estimate?
+N012 · Quick check before we move forward. At the next desk, Alka's colleague Farooq adds up ten savings balances, divides by ten, and gets forty-two thousand rupees. Which one is the estimator, and which one is the estimate?
 
 > 1 C: "the question stays on the board" · H: 5 s
 
-N013 · The formula x divided by small n is the estimator; the number zero point one two is the estimate.
+N013 · Adding up and dividing by ten is the estimator. The answer, forty-two thousand rupees, is the estimate.
 
-> 1 B: "Reveal: Formula (x ÷ n) = Estimator | Value (0.12) = Estimate ✓"
+> 1 B: "Reveal: Σx ÷ n = Estimator | ₹42,000 = Estimate ✓"
 
-N014 · Now look at what Alka asks next: should we send Kalpana just the single number twenty-nine lakh rupees, or should we send a range around it?
+N014 · Now Branch Manager Alka asks the next question: should we send Kalpana just the single number twenty-nine lakh rupees, or should we send a range around it?
 
 > 1 C: "Split card: Point Estimate (single number) vs Interval Estimate (range + confidence level)"
 
@@ -82,7 +82,7 @@ N017 · An interval estimate gives a lower limit and an upper limit—a range co
 
 > 1 B: "Right: Interval Estimate = Range (Point Estimate ± Margin of Error) with confidence level (e.g. 95%)"
 
-N018 · We will build full confidence intervals in our next class. Today we master point estimation and the four qualities that make one estimator better than another.
+N018 · We will build full confidence intervals in our next class. Today we stay with point estimation and the four qualities that make one estimator better than another.
 
 > 1 N: "Full confidence intervals come in A17"
 
@@ -202,7 +202,7 @@ N046 · Now let us put the calculator to work on Dheeraj's desk at Gomti Bank.
 
 > 1 M: "Roadmap glow: Part 3 — Computing Point Estimates (x̄, s², s, p̂)"
 
-N047 · Look at the compact six-row table on the board showing the six randomly selected vehicle loans in lakh rupees: twenty, twenty-four, twenty-eight, thirty, thirty-four, and thirty-eight.
+N047 · Here are Dheeraj's six vehicle loans, picked at random, in lakh rupees: twenty, twenty-four, twenty-eight, thirty, thirty-four, and thirty-eight.
 
 > 1 C: "Board table (6 rows): Loan 1: ₹20L | Loan 2: ₹24L | Loan 3: ₹28L | Loan 4: ₹30L | Loan 5: ₹34L | Loan 6: ₹38L"
 
@@ -250,7 +250,7 @@ N058 · Now press the square root key right away on forty-two point eight: you g
 
 > 1 B: "Keys: 42.8 √ (6.542171) → s ≈ ₹6.54 lakh ✓"
 
-N059 · You can check two hundred fourteen in another way: add the squares of the raw loans, five thousand two hundred sixty, and take away six times the mean squared, five thousand forty-six. Two hundred fourteen again.
+N059 · There is a second way to reach two hundred fourteen, and it is only a check. Square the six loans and add them: five thousand two hundred sixty. Then take away six times the mean squared, five thousand forty-six. Two hundred fourteen again.
 
 > 1 B: "Method 2 Check: Σx² = 400 + 576 + 784 + 900 + 1,156 + 1,444 = 5,260"
 
@@ -262,7 +262,7 @@ N062 · For Alka at the branch, those two numbers tell a clear story: the typica
 
 > 1 N: "Branch meaning: Center ₹29L, typical file scatter ~₹6.54L"
 
-N063 · Now your turn on the calculator. Look at the five-row gold-loan table on the board—five sampled gold loans in lakh rupees: ten, twelve, fourteen, sixteen, and eighteen. Compute three point estimates: the sample mean x-bar, the unbiased sample variance s squared using n minus one, and the sample standard deviation small s.
+N063 · Now your turn on the calculator. Here are five sampled gold loans in lakh rupees: ten, twelve, fourteen, sixteen, and eighteen. Compute three point estimates: the sample mean x-bar, the unbiased sample variance s squared using n minus one, and the sample standard deviation small s. Pause the video if you want more time on your calculator.
 
 > 1 C: "Board table (5 rows): Gold Loans (₹ lakh): 10 | 12 | 14 | 16 | 18 | Find x̄, unbiased s², and s" · H: 25 s
 
@@ -278,7 +278,7 @@ N066 · Third, divide forty by n minus one—five minus one is four. Press forty
 
 > 1 B: "Step 3: s² = 40 ÷ 4 = 10.00 (not 40 ÷ 5 = 8) | s = √10 ≈ ₹3.16 lakh ✓"
 
-N067 · A quick shortcut check—raw squares total one thousand twenty minus nine hundred eighty—confirms forty, giving variance ten and standard deviation three point one six.
+N067 · The same check works here: the five squares add to one thousand twenty, less five times fourteen squared, nine hundred eighty, and forty is left. So variance ten, and standard deviation three point one six.
 
 > 1 B: "Method 2 Check: 1,020 − (5 × 196) = 1,020 − 980 = 40 → 40 ÷ 4 = 10 ✓"
 
@@ -336,7 +336,7 @@ N079 · Branch Manager Senthil, Credit Analyst Lavanya, and Inspection Officer P
 
 > 1 C: "Board table (Thanjavur Case): 5 Loans (₹ lakh): 16 | 18 | 22 | 24 | 30 || Compliance check: 36 of 200 lacked updated insurance"
 
-N080 · Question one. What is the best single guess for the average farm-equipment loan of the whole branch?
+N080 · Question one. Take the five loans again: sixteen, eighteen, twenty-two, twenty-four and thirty. What is the best single guess for the average farm-equipment loan of the whole branch?
 
 > 1 B: "Q1: Sample = 16, 18, 22, 24, 30 → find point estimate of μ" · H: 10 s
 
@@ -386,7 +386,7 @@ N091 · Senthil gave a point estimate: one number, and nothing about its error. 
 
 ## Rapid Recall and Homework
 
-N092 · Before we close, let us review four core ideas from today's desk session in a quick recall. Answer each one in your head during the pause.
+N092 · Four short questions on what Dheeraj learned today. Answer each one in your head during the pause.
 
 > 1 C: "Recap card: 4 Checks (Estimator vs Estimate · 4 Qualities · n − 1 Trap · Point vs Interval)"
 
