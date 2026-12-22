@@ -33,6 +33,17 @@ if ! rclone listremotes | grep -q "^creator:$"; then
   rclone config create creator drive scope=drive || { echo "rclone sign-in failed" >&2; exit 3; }
 fi
 REMOTE="creator,root_folder_id=$CAIIB_FOLDER_ID:"
+# The saved sign-in can be lost ("empty token found", 2026-12-22: captions were fetched but never reached Drive, and the script blamed YouTube).
+# So test Drive before fetching anything, sign in again when it fails, and never go on without it. </dev/null: stdin is this script itself.
+drive_ok() { rclone lsd "$REMOTE" --max-depth 1 </dev/null >/dev/null 2>&1; }
+if ! drive_ok; then
+  echo "Google Drive sign-in is needed again: a browser opens; choose the account that owns the CAIIB folder and tap Allow."
+  rclone config reconnect creator: --auto-confirm </dev/null
+  drive_ok || { echo "Google Drive still refuses. Nothing was fetched. Send Claude a screenshot of this." >&2; exit 3; }
+fi
+echo "Google Drive is connected."
+# captions already on the phone from a run that lost Drive go up first
+if compgen -G "./*.vtt" >/dev/null; then echo "Saving the captions already on this phone…"; rclone copy --include "*.vtt" . "${REMOTE}$DEST" </dev/null || exit 3; fi
 
 # A search term (ytsearchN:words) or a playlist URL is expanded into its videos first, so each video is fetched (and retried) on its own with a pause
 # between, instead of one burst (2026-11-21: a whole playlist in one go got 429 at once).
@@ -78,7 +89,10 @@ fetch() {
   raw "$1" || return 1
   [[ -n "$LIST" ]] || return 0
   local id="${1##*/}"
-  if compgen -G "./$id*.vtt" >/dev/null; then rclone copy --include "$id*.vtt" . "${REMOTE}$DEST" </dev/null
+  if compgen -G "./$id*.vtt" >/dev/null; then
+    rclone copy --include "$id*.vtt" . "${REMOTE}$DEST" </dev/null && return 0
+    drive_ok || { echo "Google Drive stopped working. The captions so far are safe on this phone. Run the same line again." >&2; exit 3; }
+    return 1
   else nocap+=("$id"); echo "   no captions on this video"; fi
 }
 bad=0

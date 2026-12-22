@@ -899,6 +899,8 @@ are OFL; ElevenLabs takes only from the paid plan; nothing copied from coaching 
   `pkg install -y gh rclone && { gh auth status >/dev/null 2>&1 || gh auth login -h github.com -p https -w; } && rclone authorize drive | grep -o '{"access_token".*}' | gh secret set GDRIVE_RCLONE_TOKEN -R mkmk749278/CAIIB && gh secret list -R mkmk749278/CAIIB`
   Same as the Creator repo's render workflows. **Measured 2026-11-19** (Incoterms, 17:22 at 720p): one runner
   20 min; 6 runners + sound runner 6.5 min, same length (1042.2 s), clean decode, -16.3 LUFS. The cloud session itself uses the environment variable of the same name.
+- **Phone lost its Drive sign-in (2026-12-22):** "empty token found" on every upload while the script said YouTube was busy. The script now tests Drive first, signs in
+  again by itself, uploads what is already on the phone, and stops at once if Drive fails.
 - **Phone (Termux) for what the cloud cannot reach (2026-11-20).** YouTube refuses the cloud container ("Sign in to
   confirm you're not a bot") even for captions; the owner's phone works. The pattern is the Creator repo's
   (`scripts/termux_fetch_to_drive.sh` there): one `curl … | bash -s -- …` line the owner pastes into Termux; the
