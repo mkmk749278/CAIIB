@@ -1,0 +1,22 @@
+{
+  "bundle": "stage_a19c_r1/video/stage/A19c",
+  "lesson_id": "A19c",
+  "passed": true,
+  "summary": {
+    "captions": {
+      "passed": true,
+      "cues_checked": 403,
+      "failures": 0
+    },
+    "dom_and_sync": {
+      "passed": true,
+      "metrics": {
+        "frames_audited": 1330,
+        "beats_checked": 0,
+        "sentences_checked": 191
+      },
+      "failures": 0
+    }
+  },
+  "failures": []
+}
