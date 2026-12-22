@@ -15,7 +15,7 @@ lock, two would do the same job), wakes that one by email, and moves the job on 
 
 Runs in .github/workflows/gemini-pool.yml, one at a time. Memory: Drive CAIIB/_gemini/pool/state.json. Each Gemini's own
 list, which it reads after every job and in its hourly backup: CAIIB/_gemini/pool/jobs_G<n>.md. Settings: pool.json."""
-import concurrent.futures as cf, datetime as dt, json, os, re, smtplib, ssl, subprocess, sys, tempfile, time, urllib.request
+import concurrent.futures as cf, datetime as dt, io, json, os, re, smtplib, ssl, subprocess, sys, tempfile, time, urllib.request, zipfile
 from email.message import EmailMessage
 from pathlib import Path
 
@@ -185,6 +185,26 @@ def mail(g, j, list_url):
         s.login(user, pw.replace(' ', '')); s.send_message(m)
 
 
+def missing(names, text, newest):
+    """A long answer comes in parts (…_part2, …_part3). -> the part numbers its first file promises and nobody has saved yet."""
+    stem = re.sub(r'(_part\d+)?(\.\w+)*$', '', newest)
+    have = {int(m[1] or 1) for x in names if (m := re.fullmatch(rf'{re.escape(stem)}(?:_part(\d+))?(\.\w+)*', x))}
+    said = {int(x) for x in re.findall(rf'{re.escape(stem)}_part(\d+)', text)} | {int(x) for x in re.findall(r'[Pp]art 1 of (\d+)', text[:3000])}
+    return [i for i in range(1, max(said | have, default=1) + 1) if i not in have]
+
+
+def parts_left(j):
+    names = {f['Name']: f['t'] for f in ls(j['folder']) if f['Name'].startswith('from_gemini')}
+    if not names: return []
+    new = max(names, key=names.get); stem = re.sub(r'(_part\d+)?(\.\w+)*$', '', new)
+    first = next((n for n in names if re.fullmatch(rf'{re.escape(stem)}(\.\w+)*', n)), new)
+    with tempfile.TemporaryDirectory() as d:
+        rc('copyto', f"gd:{j['folder']}/{first}", f'{d}/a'); raw = (Path(d) / 'a').read_bytes()
+    if raw[:2] == b'PK':
+        with zipfile.ZipFile(io.BytesIO(raw)) as z: raw = re.sub(rb'<[^>]+>', b'', z.read('word/document.xml').replace(b'</w:p>', b'\n'))
+    return missing(names, raw.decode('utf-8', 'ignore'), new)
+
+
 def wake_claude(j):
     """Gemini should leave the notify_claude job itself; when it did not, leave it here (stage lessons: the bridge tells Claude)."""
     text = rc('cat', f"gd:{j['folder']}/{j['name']}", check=False)
@@ -192,7 +212,14 @@ def wake_claude(j):
     if not m: return print(f"  {j['slug']}: the request asks for no wake-up")
     job = json.loads(m[1]); slug = job['slug'] = re.sub(r'[^a-z0-9]+', '-', str(job.get('slug', '')).lower()).strip('-')  # the phone refuses an underscore
     if any(slug and f'_{slug}_notify' in f['Name'] and f['t'] >= j['answered'] - 120 for x in ('pending', 'running', 'done') for f in ls(f'{QUEUE}/{x}', '--max-age', '3h')): return
-    job.update(verdict='DONE', doc_url=view(j['answer_id']), summary='Answer saved in Drive (wake-up sent by the pool).')
+    left = parts_left(j)
+    if left and time.time() - j['answered'] < 45 * 60: print(f"  {j['slug']}: part {left} still to come, waiting"); return 'later'
+    add = f"{j['name'][:-3]}_add1.md"
+    if left and not any(f['Name'] == add for f in ls(j['folder'])):  # its writer stopped: the request opens again, for the missing parts only
+        put(f"{j['folder']}/{add}", f"# Finish this answer: part {', '.join(map(str, left))} is missing\n\nThe request is `{j['name']}` in this folder and still holds. The parts already saved here are "
+            "good: read them first, keep their form, and do not write them again. Write only the missing part or parts, under the same file name with `_part<N>`. Then wake Claude as the request says.\n")
+        print(f"  {j['slug']}: asked again for part {left}"); return
+    job.update(verdict='DONE', doc_url=view(j['answer_id']), summary='Answer saved in Drive (wake-up sent by the pool).' + (f' Part {left} is still missing after a second request.' if left else ''))
     put(f"{QUEUE}/pending/{dt.datetime.now(IST):%Y%m%d_%H%M}_{slug}_notify_claude.json", json.dumps(job))
     print(f"  {j['slug']}: wake-up for Claude queued")
 
@@ -281,7 +308,7 @@ def round_(dry=False):
     if due:
         for k in due:
             st['notify'].pop(k)
-            if k in jobs: wake_claude(jobs[k])
+            if k in jobs and wake_claude(jobs[k]) == 'later': st['notify'][k] = now + 240
         put(f'{POOL}/state.json', json.dumps(st, indent=1))
     return len(open_) + len(st['notify'])
 
