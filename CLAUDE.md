@@ -31,7 +31,7 @@ Never a new loose doc.
   (we space them at fixed times; YouTube publishes no daily number; its inauthentic / mass-produced rule is judged
   across the whole channel); (4) **do not tick YouTube's "altered or synthetic content" box** (owner chose this over
   the recommendation; YouTube may still add its label). Members-only needs memberships, which open at 500
-  subscribers + 3,000 public watch hours in 12 months (or 3 m Shorts views in 90 days): BFM public builds that first.
+  subscribers + 3,000 public watch hours in 12 months (or 3 m Shorts views in 90 days): BFM public builds that first. **2026-12-22: our Studio shows only 1,000 subscribers + 4,000 hours, Memberships included; plan for that (PLAYBOOK §7b point 8).**
   Upload order = course order (00, then Module A in order) unless the owner reorders. PLAYBOOK §7 (2026-12-08).
 - **NOW (owner, 2026-11-21): write every BFM script first. No recording, no video, no builds until all scripts are
   done.** Per lesson: fact sheet → script with cue sheet → three independent reviews → fix until ADOPT → voice page
