@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Build the voice-pages + progress artifact into .cache/voice_artifact/.
 
-Usage: build.py <state.json>
+Usage: build.py <state.json> [abm <folder that holds course/abm>]
+  "abm" builds the private ABM page (slug in PLAYBOOK §9) into .cache/voice_artifact_abm/.
   state.json = the live tick state. ALWAYS take it from the live artifact first
   (read index.html of slug 8890be13-c503-4cdf-899c-2307549f769c and copy the JSON
   in <script id="state">), or the owner's ticks are lost. Then set "enh" / "vid"
@@ -13,6 +14,11 @@ import glob, json, os, re, shutil, sys
 H = os.path.dirname(os.path.abspath(__file__))
 R = os.path.dirname(os.path.dirname(os.path.dirname(H)))
 OUT = R + '/.cache/voice_artifact'
+ABM = 'abm' in sys.argv[2:3]
+COURSE = R + '/course/bfm'
+TITLE = 'BFM voice pages: Modules A, B, C and D'
+if ABM:
+    OUT += '_abm'; COURSE = (sys.argv[3] if len(sys.argv) > 3 else R) + '/course/abm'; TITLE = 'ABM voice pages'
 SPECIAL = {'A/A1': 'A01', 'A/A9_incoterms': 'A07', '00_start': '00'}
 
 def key(i):
@@ -21,11 +27,13 @@ def key(i):
 
 def lessons():
     out = []
-    for p in [R + '/course/bfm/00_start'] + sorted(glob.glob(R + '/course/bfm/[ABCD]/*')):
+    for p in [COURSE + '/00_start'] + sorted(glob.glob(COURSE + '/[ABCD]/*')):
         f, s = p + '/voice_page_class.html', p + '/script_class.md'
         if not (os.path.exists(f) and os.path.exists(s)):
             continue
-        i = SPECIAL.get(os.path.relpath(p, R + '/course/bfm'), os.path.basename(p))
+        if ABM and 'LOCKED' not in open(s).read(3000):
+            continue
+        i = SPECIAL.get(os.path.relpath(p, COURSE), os.path.basename(p))
         head = next(l for l in open(s) if l.startswith('# '))
         m = re.search(r'"([^"]+)"', head)
         name = m.group(1) if m else re.split(r'\s·\s*CLASS EDITION', head[2:])[0].split('·', 1)[-1].strip()
@@ -45,10 +53,14 @@ def main():
         json.dump([{'file': x['file'], 'section': x['section'], 'text': ' '.join(t['text'] for t in x['turns'])}
                    for x in parts], open(f'{OUT}/{i}.json', 'w'), ensure_ascii=False)
     shutil.copy(H + '/officeros.webp', OUT + '/officeros.webp')
-    app = open(H + '/app.js').read().replace('__LESSONS__', json.dumps([l[:3] for l in les]))
+    app = open(H + '/app.js').read().replace('__LESSONS__', json.dumps([l[:3] for l in les])).replace('BFM voice pages: Modules A, B, C and D', TITLE)
+    if ABM:
+        app = app.replace('BFM voice pages and progress', 'ABM voice pages and progress')
+        for a, b in (('International Banking', 'Statistics'), ('Risk Management', 'Human Resource Management'), ('Treasury Management', 'Credit Management'), ('Balance Sheet Management', 'Compliance and Governance')):
+            app = app.replace(a, b)
     js = json.dumps(state).replace('<', '\\u003c')
     html = ('<!DOCTYPE html>\n<html lang="en"><head><meta charset="utf-8"><meta name="viewport" '
-            'content="width=device-width,initial-scale=1">\n<title>BFM voice pages: Modules A, B, C and D</title>\n'
+            'content="width=device-width,initial-scale=1">\n<title>' + TITLE + '</title>\n'
             f'<style id="css">{open(H + "/style.css").read()}</style></head>\n<body><div id="root"></div>\n'
             f'<script id="state" type="application/json">{js}</script>\n<script id="app">{app}</script>\n</body></html>\n')
     open(OUT + '/index.html', 'w').write(html)
