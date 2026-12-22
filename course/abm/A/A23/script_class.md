@@ -140,7 +140,7 @@ N030 · First, every simulation separates controllable inputs, the ones Farooq d
 
 > 30 S: Controllable Inputs (decision levers: servers, stock) vs Uncontrollable Inputs (random demand, weather)
 
-N031 · Second, a simulation clock can advance in two ways: With fixed time steps, we check the counter at equal gaps, say every five minutes, and we may miss exactly when something happened. With next-event steps, the clock jumps straight from one customer to the next and skips the quiet minutes.
+N031 · Second, a simulation clock can advance in two ways. With fixed time steps, we check the counter at equal gaps, say every five minutes, and we may miss exactly when something happened. With next-event steps, the clock jumps straight from one customer to the next and skips the quiet minutes.
 
 > 31 S: Time Advance · Fixed-increment (equal ticks; accuracy tradeoff) vs Next-event / variable (jumps event to event)
 
