@@ -31,3 +31,4 @@ Three classes read against the plans; every time mark exists. Its 24 additions b
 - **MSME revival**: 13145 para 4 leaves MSMEs to the circular of 17 March 2016 as amended: open that one.
 - Break-even limits (50 % / 85 %) are a rule of thumb: say so.
 - Its Part 3 (17 wrong or old statements) is our trap list for this module.
+- **C03 split (23 Dec 2026)**: C03 = priority sector only; **C03b = exposure limits and forbidden loans** (r1 put both in one class: a rulebook read aloud). C04 opens on C03b's homework, same words as the plan's C03 homework.
