@@ -1,6 +1,6 @@
 # B12 · "Finding What a Rating Cannot See" · CLASS EDITION (r1, with cue sheet)
 
-- Status: **c1 (22 Dec 2026)** · Gemini draft following ABM_SCRIPT_RULES.md and model_script_B05.md.
+- Status: **c1.1 LOCKED (22 Dec 2026)** · blind listening r1 7/8/9/8, every point fixed · · Gemini draft following ABM_SCRIPT_RULES.md and model_script_B05.md.
 
 - Plan: gemini_ABM_PLAN_B_r1_part2.md §B12 + B_status.md + gemini_ABM_DEPTH_BD_r1.md rows B5.3–B5.6. Course order: B11 → B12 → B13.
 
@@ -42,15 +42,15 @@ N002 · In our last class, we finished the annual performance appraisal cycle. W
 
 > 1 S: Narmada Bank, Vadodara branch · appraisal folder open on desk with two sticky notes: "Gap" and "Ready?"
 
-N003 · At Narmada Bank's Vadodara branch, Branch Manager Harshad is staring at both problems on the same Monday morning.
+N003 · At Narmada Bank, two managers are staring at those two problems on the same Monday morning.
 
 > 1 N: "Harshad · Branch Manager, Narmada Bank, Vadodara"
 
-N004 · First, look at Prerna, his Scale Two credit officer. For four years her Small and Medium Enterprise loan files were spotless. This quarter, her sanction turnaround doubled and two Know Your Customer checks came back incomplete. The appraisal score flags the drop, yet the score cannot tell Harshad why it happened.
+N004 · The first is Harshad, who runs the Vadodara branch. Look at Prerna, his Scale Two credit officer. For four years her Small and Medium Enterprise loan files were spotless. This quarter, her sanction turnaround doubled and two Know Your Customer checks came back incomplete. The appraisal score flags the drop, yet the score cannot tell Harshad why it happened.
 
 > 1 S: Vadodara credit desk · stack of SME loan files · card: "Prerna (Scale 2): turnaround 2x slower · 2 KYC slips"
 
-N005 · Second, one hundred kilometres away at the Ahmedabad Zonal Office, Deputy General Manager Jayanth has a different headache. A Regional Head is retiring, and two Scale Three officers sit tied at the top of the appraisal chart.
+N005 · The second manager sits one hundred kilometres away, at the Ahmedabad Zonal Office. Deputy General Manager Jayanth has a different headache. A Regional Head is retiring, and two Scale Three officers sit tied at the top of the appraisal chart.
 
 > 1 S: Ahmedabad Zonal Office · two identical "Outstanding" appraisal sheets side by side
 
@@ -166,7 +166,7 @@ N032 · Competency is person-focused and behaviour-oriented. It looks at the und
 
 > 1 N: "Competency: person/behaviour-focused · underlying traits & behaviours driving superior performance" [F5]
 
-N033 · Try that one-line test on a fresh example right now. Suppose a bank says, "A forex officer must accurately settle a letter of credit within twenty-four hours." Is that competence or competency? Hold your answer.
+N033 · Try that one-line test on a fresh example right now. Suppose a bank says, "A forex officer must accurately settle a letter of credit within twenty-four hours." Is that competence or competency?
 
 > 1 N: "Test A: 'Settle a letter of credit within 24 hours' → Competence or Competency?" · H: 5 s
 
@@ -222,7 +222,7 @@ N046 · Deeper still are Traits: physical and consistent psychological responses
 
 > 1 N: "Below waterline 2: Traits (consistent responses under pressure)" [F5]
 
-N047 · And at the very base of the iceberg sit Motives: the core inner drives that consistently direct a person's choices, such as a deep drive for achievement, influence, or affiliation.
+N047 · And at the very base of the iceberg sit Motives: the core inner drives that consistently direct a person's choices, such as a deep drive for achievement, influence, or affiliation, which simply means wanting to belong and get along with people.
 
 > 1 N: "Below waterline 3: Motives (core inner drives steering behaviour)" [F5]
 
@@ -238,7 +238,7 @@ N050 · Lock in our third memory line: Above the waterline: Skills and Knowledge
 
 > 1 C: Hook 3 · "Above the waterline: Skills and Knowledge; below it: Self-Concept, Traits, and Motives"
 
-N051 · Quick check on Chapter Two. Bhavesh is a credit analyst at the Rajkot branch. He knows every ratio in the credit manual, yet whenever a branch head challenges his note, he loses his temper and shuts down. On Spencer and Spencer's iceberg, which layer is strong for Bhavesh, and which side of the waterline is failing him?
+N051 · Meet Bhavesh for a moment. He is a credit analyst at the Rajkot branch. He knows every ratio in the credit manual, yet whenever a branch head challenges his note, he loses his temper and shuts down. On Spencer and Spencer's iceberg, what is strong in Bhavesh above the waterline, and what is failing him below it?
 
 > 1 N: "Check 2: Bhavesh knows ratios well but loses temper under challenge → strong layer & failing side?" · H: 7 s
 
@@ -260,7 +260,7 @@ N055 · An Assessment Centre is NOT a physical building, a training college, or 
 
 > 1 N: "Assessment Centre = structured method (multiple exercises + multiple assessors + simulations)" [F6]
 
-N056 · Let us catch a second past-exam trap right alongside it. In Human Resources, which broad function does an Assessment Centre belong to? Is it campus recruitment of fresh graduates, employee benefits, or performance management and appraisal? Hold your answer.
+N056 · Let us catch a second past-exam trap right alongside it. In Human Resources, which broad function does an Assessment Centre belong to? Is it campus recruitment of fresh graduates, employee benefits, or performance management and appraisal?
 
 > 1 N: "Exam trap: Assessment Centre belongs to which HRM area?" · H: 5 s
 
@@ -320,7 +320,7 @@ N070 · Notice what happened across those two days. Jayanth and his fellow asses
 
 > 1 S: 3 assessor clipboards combining scores into one developmental & promotion report [F6]
 
-N071 · Quick check on Chapter Three. Two parts, so take a moment. First, a candidate is placed alone at a desk with fifteen urgent memos and emails and one hour to decide what to act on, what to delegate, and what to defer — which exercise is this? Second, if a bank holds a one-hour written multiple-choice test in a big hall called "The Regional Assessment Centre," is that an Assessment Centre?
+N071 · Now two questions in one, so take a moment. First, a candidate is placed alone at a desk with fifteen urgent memos and emails and one hour to decide what to act on, what to delegate, and what to defer — which exercise is this? Second, if a bank holds a one-hour written multiple-choice test in a big hall called "The Regional Assessment Centre," is that an Assessment Centre?
 
 > 1 N: "Check 3: (1) 15 urgent memos in 1 hr = which exercise? (2) 1-hr MCQ in a hall = Assessment Centre?" · H: 7 s
 
@@ -338,7 +338,7 @@ N074 · Pause and think about two interview questions Jayanth could ask Madhuri.
 
 > 1 S: Split comparison: "Hypothetical: What would you do?" vs "Past event: Tell me about a real time..."
 
-N075 · Which question is harder to bluff? Hold your answer.
+N075 · Which question is harder to bluff?
 
 > 1 N: "Which question is harder to bluff — hypothetical or real past event?" · H: 5 s
 
@@ -370,7 +370,7 @@ N082 · A stands for Action: the specific steps YOU personally took — not "we"
 
 > 1 G: "A · Action" block glows bright (60% of answer) · "Specific steps YOU took — never drop Action!" [F7]
 
-N083 · Here is a handy time guide for a strong STAR answer: roughly twenty per cent Situation, ten per cent Task, sixty per cent Action, and ten per cent Result — adding up to one hundred percent. If you drop Action, the interviewer has zero proof of your competency.
+N083 · So never let the middle go missing. If you drop Action, the interviewer has no proof of what you can do.
 
 > 1 N: "STAR balance: S 20% + T 10% + A 60% + R 10% = 100%" [F7]
 
@@ -390,7 +390,7 @@ N087 · Lock in our fourth and final memory line: STAR looks back at what you di
 
 > 1 C: Hook 4 · "STAR looks back at what you did; SMART looks ahead at what you will hit"
 
-N088 · Quick check on Chapter Four. A panel asks a candidate, "Tell me about a time you handled a serious branch audit lapse." The candidate describes the audit finding, states her role, and then jumps straight to saying the branch cleared the re-audit with zero penalties. Which letter of STAR is missing, and why does that break the Behavioural Event Interview?
+N088 · Back to the interview room. A panel asks a candidate, "Tell me about a time you handled a serious branch audit lapse." The candidate describes the audit finding, states her role, and then jumps straight to saying the branch cleared the re-audit with zero penalties. Which letter of STAR is missing, and why does that break the Behavioural Event Interview?
 
 > 1 N: "Check 4: Situation + Task + Result given, middle skipped → missing letter & why it matters?" · H: 7 s
 
@@ -404,7 +404,7 @@ N090 · Let us put all four tools to work on a completely fresh bank and five ex
 
 > 1 S: Konark Bank, Bhubaneswar & Cuttack · cast card: "Subhash (BM) · Komal (Ops) · Ritika (Scale 3) · Tanmay (AGM) · Sabita (Assessor)"
 
-N091 · At Cuttack branch, Branch Manager Subhash notices that Komal, a reliable operations officer, has started arriving late and snapping at customers. In a closed-door talk, Subhash listens carefully, shares his operational concerns, and together they agree on a rotating counter schedule and a weekly check-in. Meanwhile, at Bhubaneswar Regional Office, Assistant General Manager Tanmay and senior assessor Sabita run a two-day promotion exercise for Scale Three officer Ritika, including a group problem with no chairperson, a tense customer simulation, and a structured past-incident interview.
+N091 · First the Cuttack branch. Subhash is the manager there. He notices that Komal, a reliable operations officer, has started arriving late and snapping at customers. In a closed-door talk, Subhash listens carefully, shares his operational concerns, and together they agree on a rotating counter schedule and a weekly check-in. Now the regional office in Bhubaneswar. Tanmay and Sabita are two assessors there. They run a two-day promotion exercise for Scale Three officer Ritika, including a group problem with no chairperson, a tense customer simulation, and a structured past-incident interview.
 
 > 1 C: "Konark Bank Case: Subhash + Komal (branch talk) · Tanmay + Sabita + Ritika (2-day panel + interview)"
 
@@ -446,7 +446,7 @@ N100 · Role Play, inside Performance Management and Appraisal. The near miss is
 
 N101 · Question Five. In the final interview, Tanmay says, "Ritika, imagine a branch under you misses its deposit target next quarter — what would you do?" Sabita gently stops him and says that question breaks the rule of a Behavioural Event Interview. Why is Sabita right, and what should Tanmay ask instead?
 
-> 1 N: "Case Q5: 'What would you do next quarter?' → why does this break BEI & what should Tanmay ask?" · H: 7 s
+> 1 N: "Case Q5: 'What would you do next quarter?' → why does this break BEI & what should Tanmay ask?" · H: 10 s
 
 N102 · Sabita is right because Tanmay asked a hypothetical future question, which invites rehearsed textbook answers. In a Behavioural Event Interview, Tanmay must ask about a real past incident — for example, "Tell me about a real quarter when your branch fell behind target, and walk me through what you did." The near miss is confusing a hypothetical scenario with a STAR question; STAR only works on real past events.
 
@@ -498,7 +498,7 @@ N113 · Situation, Task, Action, Result — and Action carries the largest share
 
 > 1 N: "Q5: Situation, Task, Action, Result · Action (~60%) ✓" [F7]
 
-N114 · Six. An officer uses SMART to set next year's recovery targets and STAR during a promotion interview. Which one looks forward to future goals, and which one looks back at past behaviour?
+N114 · Six. An officer uses SMART in one meeting and STAR in another. Which one looks forward, and which one looks back?
 
 > 1 N: "Q6: SMART vs STAR — which looks forward & which looks back?" · H: 7 s
 
@@ -508,9 +508,9 @@ N115 · SMART looks forward to future goals; STAR looks back at past behaviour.
 
 ## Close
 
-N116 · Before we wrap up, picture the blank four-branch map of today's class. Say all four branches to yourself first.
+N116 · Before we wrap up, say the four tools of today's class to yourself, and one thing about each.
 
-> 1 S: blank Mind Map with "Finding What a Rating Cannot See" at centre and 4 empty branches · H: 8 s
+> 1 S: blank Mind Map with "Finding What a Rating Cannot See" at centre and 4 empty branches · H: 10 s
 
 N117 · Employee counselling — directive, non-directive, and participative. Competence versus competency, and Spencer and Spencer's iceberg. Assessment centres — a multi-exercise, multi-assessor method inside performance management, never a building. And Behavioural Event Interviews structured with STAR, kept cleanly apart from SMART.
 
