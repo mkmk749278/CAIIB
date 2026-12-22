@@ -10,7 +10,7 @@ const teach = src => { const [les, ref] = src.split(' '); if (!line[les]) { line
 let blind = '# BFM free mock paper: questions only\n\nRules as at 31 December 2026. 100 questions, one mark each, no negative marking. Answer before you open any other file.\n', key = '# Answers, reasons and where each is taught\n\nClosed until pass 1 is saved.\n', no = 0;
 PAPERS.full.forEach((q, i) => {
   const head = `\n## ${i + 1} · ${q.id}\n`, body = `${q.story ? `*Case:* ${q.story}\n\n` : ''}${q.q}\n${(q.list || []).map((x, k) => `${k + 1}. ${x}\n`).join('')}${q.ask ? q.ask + '\n' : ''}`;
-  blind += head + body + (q.type === 'one' ? q.opts.map((o, k) => `- ${'ABCD'[k]}. ${o[0]}\n`).join('') : `Type the figure (${q.unit}).\n`);
+  blind += head + body + (q.type === 'one' ? q.opts.map((o, k) => `- ${'ABCD'[k]}. ${o[0]}\n`).join('') : `Type the figure${q.unit ? ` (${q.unit})` : ""}.\n`);
   const t = teach(q.src); if (!t.length) no++;
   key += head + (q.type === 'one' ? `**${'ABCD'[q.a]}. ${q.opts[q.a][0]}**\n` + q.opts.map((o, k) => o[1] ? `- if ${'ABCD'[k]}: ${o[1]}\n` : '').join('') : `**${q.show} ${q.unit}** (accepted within ${q.tol})\n` + q.slips.map(s => `- if ${s[0]}: ${s[2]}\n`).join(''))
     + `Board: ${q.board}\nWhy: ${q.why}\n${q.keys ? `Keys: ${q.keys}\n` : ''}Taught in ${q.src}${t.length ? ':\n' + t.map(x => `> ${x}\n`).join('') : ' (line not found)\n'}`;

@@ -110,7 +110,7 @@ function question() {
     <div class="sure ${answered(me) && !shut ? 'on' : ''}"><span>How sure are you?</span><button data-sure="1" aria-pressed="${me.sure === 1}">Sure</button><button data-sure="0" aria-pressed="${me.sure === 0}">Guessing</button></div>
     ${shut ? explain(q, me) : ''}
   </article>
-  <footer><button class="ico" data-act="calc" aria-label="Calculator">${icon.calc}</button><button class="ico" data-act="flag" aria-pressed="${!!me.flag}" aria-label="Mark for review">${icon.flag}</button><button class="ico" data-act="grid" aria-label="All questions">${icon.grid}</button>
+  <footer><button class="ico" data-act="prev" aria-label="Previous question" ${i === 0 ? 'disabled' : ''}>${icon.back}</button><button class="ico" data-act="calc" aria-label="Calculator">${icon.calc}</button><button class="ico" data-act="flag" aria-pressed="${!!me.flag}" aria-label="Mark for review">${icon.flag}</button><button class="ico" data-act="grid" aria-label="All questions">${icon.grid}</button>
     <button class="main" data-act="next">${r.mode === 'coach' && !shut && answered(me) ? 'Check' : i === N - 1 ? 'Finish' : answered(me) ? 'Next' : 'Skip'}</button></footer>`;
 }
 function refresh() { const y = scrollY; question(); scrollTo(0, y); }
@@ -123,7 +123,7 @@ function watch(q) {
 function explain(q, me) {
   const ok = right(q, me);
   return `<div class="tell ${ok ? 'ok' : 'miss'}">
-    <p class="verdict">${ok ? 'Right.' : `The answer is ${mark(q)}.`}</p>
+    <p class="verdict">${ok ? (S.paper === 'fix' ? `Right. Fixed ${QS.filter((x, k) => run().a[k]?.shown && right(x, run().a[k])).length} of ${N}.` : 'Right.') : `The answer is ${mark(q)}.`}</p>
     ${ok ? '' : `<p class="slip">${esc(reason(q, me))}</p>`}
     ${board(q.board)}
     <p>${esc(q.why)}</p>
@@ -140,7 +140,7 @@ function next() {
   }
   if (r.i < N - 1) return to(r.i + 1);
   const left = r.a.filter(a => !answered(a)).length;
-  left ? grid(`${left} ${left === 1 ? 'question is' : 'questions are'} still blank. There is no negative marking, so answer every one.`) : finish();
+  left ? grid(`${left} ${left === 1 ? 'question is' : 'questions are'} still blank. There is no negative marking, so answer every one.`, 'blank') : finish();
 }
 function to(i) { run().i = i; save(); shut(); question(); scrollTo(0, 0); $('article h1').focus({ preventScroll: true }); }
 
@@ -172,7 +172,8 @@ function result() {
     <p class="quiet">${mmss(MINUTES * 60 - r.left)} used of ${MINUTES}:00</p>
   </section>
   ${mods.length ? `<section class="mods"><h2>By module</h2>${mods.map(x => `<div class="${x.got / x.of === low && n < N ? 'low' : ''}"><b>${x.m}</b><span>${x.name}</span><em>${x.got} of ${x.of}</em><i><s style="width:${x.got / x.of * 100}%"></s></i></div>`).join('')}</section>` : ''}
-  ${missed.length ? `<div class="again"><button class="main" data-go="fix">Practise the ${missed.length === 1 ? 'one' : missed.length} you missed</button></div>` : ''}
+  ${mods.length && n < N ? (() => { const w = mods.find(x => x.got / x.of === low); return w ? `<p class="plan">Tomorrow night: start with Module ${w.m} (${w.name}), where you got ${w.got} of ${w.of}.</p>` : ''; })() : ''}
+  ${missed.length ? `<div class="again">${danger && missed.length > danger ? `<button class="main" data-go="fixdanger">Fix the ${danger === 1 ? 'one' : danger} you were sure of first</button><button class="text" data-go="fix">Or practise all ${missed.length} you missed</button>` : `<button class="main" data-go="fix">Practise the ${missed.length === 1 ? 'one' : missed.length} you missed</button>`}</div>` : ''}
   ${sets.filter(g => g[4].length).map(g => `<section class="set ${g[0]}"><h2>${g[1]} <span>${g[4].length}</span></h2><p>${g[2]}</p>
     ${g[4].map(i => `<details data-i="${i}" ${i === first ? 'open' : ''}><summary><span><small>${esc(QS[i].topic)}</small>${esc(QS[i].q)}</span></summary>${QS[i].list ? `<ol>${QS[i].list.map(x => `<li>${esc(x)}</li>`).join('')}</ol>` : ''}${answered(r.a[i]) ? `<p class="yours">Your answer: ${esc(QS[i].type === 'one' ? QS[i].opts[r.a[i].v][0] : money(r.a[i].v, QS[i].unit))}</p>` : ''}${QS[i].story ? `<p class="story">${esc(QS[i].story)}</p>` : ''}${i === first ? explain(QS[i], r.a[i]) : '<div class="slot"></div>'}</details>`).join('')}</section>`).join('')}
   <div class="again"><button class="${missed.length ? 'text' : 'main'}" data-go="start">Take it again</button></div>
@@ -182,11 +183,16 @@ function result() {
 /* sheets */
 function openSheet(html, label) { opener = document.activeElement; sheet.innerHTML = `<div class="veil" data-shut></div><div class="panel" role="dialog" aria-modal="true" aria-label="${label}">${html}</div>`; sheet.hidden = false; $('.panel button', sheet)?.focus({ preventScroll: true }); }
 function shut() { if (sheet.hidden) return; sheet.hidden = true; sheet.innerHTML = ''; opener?.isConnected && opener.focus({ preventScroll: true }); }
-function grid(note) {
+function grid(note, filt = 'all') {
   const r = run();
-  openSheet(`<div class="top"><h2>All questions</h2><button class="text" data-shut>Close</button></div>${note ? `<p>${note}</p>` : ''}
-  <div class="cells ${N > 20 ? 'many' : ''}">${QS.map((q, i) => `<button data-to="${i}" class="${answered(r.a[i]) ? 'has' : ''} ${r.a[i].flag ? 'flag' : ''} ${i === r.i ? 'here' : ''}" aria-label="Question ${i + 1}, ${answered(r.a[i]) ? 'answered' : 'blank'}${r.a[i].flag ? ', marked' : ''}">${i + 1}</button>`).join('')}</div>
-  <p class="keyline"><i class="has"></i>Answered <i class="flag"></i>Marked <i></i>Blank</p><button class="main" data-act="finish">Finish the test</button>`, 'All questions');
+  const hasN = r.a.filter(answered).length, blankN = N - hasN, flagN = r.a.filter(a => a.flag).length;
+  const shown = QS.map((q, i) => i).filter(i => filt === 'blank' ? !answered(r.a[i]) : filt === 'flag' ? !!r.a[i].flag : true);
+  openSheet(`<div class="grid-wrap"><div class="grid-head"><div class="top"><h2>All questions</h2><button class="text" data-shut>Close</button></div>
+  <p class="quiet">${hasN} answered · ${blankN} blank · ${flagN} marked</p>
+  ${note ? `<p class="grid-note">${note}</p>` : ''}
+  <div class="gfilt" role="tablist" aria-label="Filter questions"><button role="tab" data-gfilt="all" aria-selected="${filt === 'all'}">All (${N})</button><button role="tab" data-gfilt="blank" aria-selected="${filt === 'blank'}">Blank (${blankN})</button><button role="tab" data-gfilt="flag" aria-selected="${filt === 'flag'}">Marked (${flagN})</button></div></div>
+  <div class="grid-body">${shown.length ? `<div class="cells ${N > 20 ? 'many' : ''}">${shown.map(i => `<button data-to="${i}" class="${answered(r.a[i]) ? 'has' : ''} ${r.a[i].flag ? 'flag' : ''} ${i === r.i ? 'here' : ''}" aria-label="Question ${i + 1}, ${answered(r.a[i]) ? 'answered' : 'blank'}${r.a[i].flag ? ', marked' : ''}">${i + 1}</button>`).join('')}</div>` : `<p class="quiet grid-empty">${filt === 'blank' ? 'No blank questions left.' : 'No marked questions yet.'}</p>`}</div>
+  <div class="grid-foot"><p class="keyline"><i class="has"></i>Answered <i class="flag"></i>Marked <i></i>Blank</p><button class="main" data-act="finish">Finish the test</button></div></div>`, 'All questions');
 }
 const PAD = ['AC', '⌫', '√', '%', 'TAX−', 'TAX+', '÷', '×', '7', '8', '9', '−', '4', '5', '6', '+', '1', '2', '3', '=', '0', '.'];
 const lcd = s => s === 'Error' ? s : s.replace(/^(-?)(\d+)/, (_, m, d) => m + d.replace(/\B(?=(\d{3})+$)/g, ','));
@@ -212,6 +218,7 @@ document.addEventListener('click', e => {
   if (d.mode) { S.mode = d.mode; save(); $$('[data-mode]').forEach(x => x.setAttribute('aria-checked', x === b)); return; }
   if (d.paper) { load(d.paper); save(); home(); $(`[data-paper="${d.paper}"]`).focus({ preventScroll: true }); return; }
   if (d.go === 'keep') { const k = keep; keep = null; k?.prompt(); return home(); }
+  if (d.go === 'fixdanger') return start('fix', QS.filter((q, i) => !right(q, r.a[i]) && r.a[i].sure === 1).map(q => q.id));
   if (d.go === 'fix') return start('fix', QS.filter((q, i) => !right(q, r.a[i])).map(q => q.id));
   if (d.go) return d.go === 'start' || d.go === 'fresh' ? start(S.paper, r?.ids) : go({ home: '', resume: 'test', result: 'result' }[d.go]);
   if (d.keys) return play(b);
@@ -219,6 +226,8 @@ document.addEventListener('click', e => {
   if (d.to) return to(+d.to);
   if (d.opt) { r.a[r.i].v = +d.opt; save(); buzz(8); refresh(); $(`[data-opt="${d.opt}"]`).focus({ preventScroll: true }); return; }
   if (d.sure) { r.a[r.i].sure = +d.sure; save(); refresh(); $(`[data-sure="${d.sure}"]`).focus({ preventScroll: true }); return; }
+  if (d.gfilt) return grid('', d.gfilt);
+  if (d.act === 'prev' && r.i > 0) return to(r.i - 1);
   if (d.act === 'calc') calculator();
   if (d.act === 'grid') grid();
   if (d.act === 'flag') { r.a[r.i].flag = !r.a[r.i].flag; save(); refresh(); $('[data-act=flag]').focus({ preventScroll: true }); }
