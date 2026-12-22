@@ -1,6 +1,6 @@
 # A22b · "Table by Table to the Best Mix: The Simplex Method" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_A22b_r1.md`), corrected by Claude; every sum checked · blind listening r1 asked
+- Status: **c1.1 (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_A22b_r1.md`), corrected by Claude; every sum checked · blind listening r1: 7.5 / 9 / 9.5 / 8.5, fixed; r2 asked
 - Syllabus: A8.2. Facts with opened sources: `gemini_ABM_SCRIPT_A22b_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module A · May / June 2027".
 - Story: Gomti Bank, Lucknow (illustrative), as in A01 and A02; case: Nagavali Bank, Srikakulam: Srinivas, Kavitha, Ramesh.
@@ -50,7 +50,7 @@ N010 · One question here: how much profit does a slack variable earn in the obj
 
 > 1 G: "Red callout: Slack variables ALWAYS carry profit coefficient 0 in Z!"
 
-N011 · One quick contrast for theory questions: less than or equal to adds a slack variable; greater than or equal to subtracts a surplus variable and adds an artificial variable; and an exact equals constraint adds an artificial variable.
+N011 · One quick contrast for theory questions: less than or equal to adds a slack variable for unused hours; greater than or equal to subtracts a surplus variable for the extra above a floor and adds an artificial placeholder variable; and an exact equals constraint adds an artificial variable.
 
 > 1 C: "Mini-card: <= adds slack | >= subtracts surplus + adds artificial | = adds artificial."
 
@@ -70,11 +70,11 @@ N015 · Habit one is Z minus C: here, a negative number means profit still has r
 
 > 1 G: "Highlight Habit 1 (z_j - c_j): Pick MOST NEGATIVE to enter -> Stop when ALL >= 0."
 
-N016 · Habit two is C minus Z: here, the signs are simply flipped, so you pick the largest positive column to enter, and you stop when every entry is zero or negative. Look at the first row of numbers in your exam table to spot which habit the paper uses.
+N016 · Habit two is C minus Z: here, the signs are simply flipped, so you pick the largest positive column to enter, and you stop when every entry is zero or negative. Check the sign of the bottom row in your exam table to spot which habit the paper uses.
 
 > 1 G: "Highlight Habit 2 (c_j - z_j): Pick LARGEST POSITIVE to enter -> Stop when ALL <= 0."
 
-N017 · In our Lucknow table, we will use Z minus C. At the start, both basic slack variables earn zero, so Z j is zero everywhere. Subtracting C j gives minus fifty under X, minus forty under Y, zero under S one, and zero under S two.
+N017 · In our Lucknow table, we will use Z minus C. Here C is what one unit of a column earns. Z is what we give up to bring that unit in. At the start only idle hours are in the plan, and they earn nothing, so Z is zero everywhere. Z minus C is then minus fifty under X, minus forty under Y, zero under S one, and zero under S two.
 
 > 1 B: "Spotlight ONLY bottom row (z_j - c_j): x = -50, y = -40, s1 = 0, s2 = 0."
 
@@ -202,13 +202,13 @@ N048 · Check it on your calculator: twenty times one hundred credit hours is tw
 
 > 1 G: "Green tick on 3,100 duality match."
 
-N049 · Now your turn to practice the two remaining table skills in pauses: first, computing one new row; second, reading a finished table.
+N049 · Now your turn to practice the two remaining table skills: first, computing one new row, and second, reading a finished table.
 
 > 1 C: "Learner Drill 2 (New Row Elimination)."
 
-N050 · Suppose a new pivot row for X one is one, zero point five, zero point two five, zero, with right hand side twenty. An old row S two is three, five, zero, one, with right hand side ninety. Notice old row S two has three in the pivot column. Compute the new S two row.
+N050 · Suppose a new pivot row for X one is one, zero point five, zero point two five, zero, with right hand side twenty. An old row S two is three, five, zero, one, with right hand side ninety. Notice old row S two has three in the pivot column. Compute the new S two row, and pause the video if you want a little extra time.
 
-> 1 B: "Old s2: [3, 5, 0, 1 | 90] minus 3 × New pivot [1, 0.5, 0.25, 0 | 20]" · H: 18 s
+> 1 B: "Old s2: [3, 5, 0, 1 | 90] minus 3 × New pivot [1, 0.5, 0.25, 0 | 20]" · H: 25 s
 
 N051 · Let us check each cell calmly. Multiply the new pivot row by three first: three, one point five, zero point seven five, zero, and sixty.
 
@@ -262,7 +262,7 @@ N063 · Divide eighty by four to get twenty for row S one. Divide ninety by thre
 
 > 1 B: "Q3 Answer: Ratios 20 vs 30 -> s1 departs; pivot element = 4."
 
-N064 · Question four: after pivoting on four, find the new right hand side of the X one row, the new right hand side of the S two row, and total profit Z at the end of iteration one.
+N064 · Question four: pivoting on four — with old right hand sides eighty and ninety, entry three in row S two, and sixty thousand profit per crop batch — find the new right hand side of row X one, the new right hand side of row S two, and total profit Z after iteration one.
 
 > 1 C: "Case Q4: Find new x1 RHS, new s2 RHS, and Z after Iteration 1" · H: 15 s
 

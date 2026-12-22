@@ -1,6 +1,6 @@
 # CAIIB ABM · Module C · Lesson C01
 
-- Status: **c1 (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_C01_r1.md`), corrected by Claude; sums and rules checked · blind listening r1 asked
+- Status: **c1.1 LOCKED (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_C01_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 8.5 / 9 / 9 / 9
 - Syllabus: C1.1, C1.2, C1.3. Facts with opened sources: `gemini_ABM_SCRIPT_C01_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module C · May / June 2027".
 - Story: Bhima Bank, Kolhapur (illustrative), see story_C.md; case: Tapi Commercial Bank, Jalgaon: Yogesh, Chaitali, Damodar, Santosh.
@@ -18,7 +18,7 @@ N002 · Every class in this module walks you through a real loan file from the f
 
 > 1 S: Module C roadmap — from first appraisal to repayment
 
-N003 · At Bhima Bank's Kolhapur branch, an illustrative branch we will visit right through this module, Omkar is three months into his credit desk after years at the cash counter.
+N003 · At Bhima Bank's Kolhapur branch — our home branch for this whole module — Omkar is three months into his credit desk after years at the cash counter.
 
 > 1 S: Omkar (Credit Officer) · Vaishali (Branch Manager, 20 yrs in credit) · Faizan (Field Officer)
 
@@ -104,7 +104,7 @@ N023 · The direct economic result of non-productive bank credit is inflationary
 
 > 1 S: Exam point: Non-productive credit creates inflationary pressure
 
-N024 · One more foundational point before we test this chapter: what exactly is credit risk, and where does it come from?
+N024 · One more foundational point before our first quick check: what exactly is credit risk, and where does it come from?
 
 > 1 S: Credit risk — definition and sources
 
@@ -142,7 +142,7 @@ N032 · False — internal lapses are one half of the story, while external shoc
 
 ## Chapter 2 · How Indian credit moved from security to need
 
-N033 · Omkar asks Vaishali why older clerks in the branch still talk about property papers first, and Vaishali gives him a brisk walk through Indian banking history.
+N033 · Omkar asks Vaishali why older clerks in the branch still talk about property papers first, and Vaishali walks him through Indian banking history in three waves: nationalisation and need-based lending, the nineteen ninety-one reforms, and modern recovery laws.
 
 > 1 S: C1.2 — History of Credit in India
 
@@ -174,7 +174,7 @@ N040 · Branch expansion was dramatic: population served per bank office dropped
 
 > 1 S: Outreach leap (1969–1990): 65,000 → 14,000 people per branch
 
-N041 · Yet by nineteen ninety-one, heavy statutory pre-emptions, administered interest rates, and weak asset quality left banks strained.
+N041 · Yet by nineteen ninety-one, heavy statutory pre-emptions — high CRR and SLR lock-ups — along with administered interest rates and weak asset quality left banks strained.
 
 > 1 S: By 1991: High CRR/SLR (63.5%), controlled rates, rising bad loans
 
@@ -212,7 +212,7 @@ N049 · The Tandon Committee — its August nineteen seventy-five report anchore
 
 N050 · Second: when were the first fourteen major banks nationalised, and which scheme launched in December of that same year introduced the district-level Area Approach?
 
-> 1 S: Q2: Date of 14-bank nationalisation + December scheme name? · H: 5 s
+> 1 S: Q2: Date of 14-bank nationalisation + December scheme name? · H: 8 s
 
 N051 · Nineteenth July nineteen sixty-nine for the fourteen banks, followed in December nineteen sixty-nine by the Lead Bank Scheme.
 
