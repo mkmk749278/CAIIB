@@ -1,0 +1,41 @@
+# How to write an ABM lesson script (standard for every lesson)
+
+The model is **B04** (`script_rules/model_script_B04.md`): it scored clarity 9, flow 8.5, exam 9, keep watching 9 with a listener who had never seen it. Copy its form and its feel, never its sentences, people or story.
+Learners: bank officers, tired, at night, on a phone, first attempt, exam in May / June 2027. English only, plain warm Indian English.
+
+## Read, in this order (Drive `CAIIB/_gemini/abm_inputs/`, https://drive.google.com/drive/folders/1XcWO9O6hdGVwnU_MbPqqFd6xjFySqsoq)
+1. `script_rules/model_script_B04.md`, then `script_rules/lesson_spec.md`, `SKILL_live_lecture.md`, `teaching_method.md`.
+2. Your lesson's plan (`gemini_ABM_PLAN_<module>…`), then `<module>_status.md`: **the status file wins over the plan**. Then your lesson's rows in the depth check (`gemini_ABM_DEPTH_…`).
+3. The fact files of the module, and every row of `bank.csv` with your syllabus ids.
+4. `script_rules/greetings.md`: greetings, last lines, banks and people already used.
+
+## How it must teach
+- One story carries the lesson; every idea grows out of the next thing that happens in it. **Nothing is piled on at the end** ("two more tools now"): place the small points where the story needs them.
+- Open with the story, then one short welcome. Answer last class's homework in **one or two lines inside the story**, not as a separate quiz.
+- **Questions come at the end of an idea, never at the start of a chapter.** No "quick recall before we go on". One check per idea.
+- Never ask for a word the learner has not heard yet. If two terms are the answer, name them first and ask which goes where.
+- A line must work **without the picture**: no "left column", "the wall moves down", "look at the screen".
+- Explain a hard word in plain words at the moment it comes ("peripheral simply means on the side").
+- Never announce a count and then leave items out ("four levels" with one named).
+- What is asked most gets the most room. The 3 to 5 points officers mix up are spoon-fed; what they know gets one line.
+- The answer is never said, shown or hinted before the pause ends, also not in an earlier line or cue near it.
+- Holds stand only in the cue (`H: 5 s`): 4–5 s for one item, 7–8 s for two or more items or a sum with key presses, 8 s for the last recall.
+- "This has come up in past exams" only where `bank.csv` shows it, at most 4 times.
+- Near the end one 5-mark case, then **5 to 6** past-exam style questions on points the case and the checks did **not** touch.
+- One close: a small thing to do, then the question that opens the next class, then one last line. Say each only once. Never "tonight" or "good evening": people watch at all hours.
+- No length target. Never cut a reason or an example; never pad; never make fun of or generalise about older staff, women, a region or a community.
+- Years and numbers in words in spoken lines. No lesson codes, no other channel, no coaching name, no "AI voice", no claim of a human teacher's past.
+- Sums: a basic calculator only (+ − × ÷ √ %), key presses shown, every sum done in two ways.
+- Cues: one simple, large picture per idea, a few words on a card.
+
+## The form
+- A header as in the model, then a line with only `---`, then the chapters. Line ids `N001 · …`, one cue line `> …` under every spoken line.
+
+## Two files
+1. `from_gemini_<TASK>.md`: the full script. 2. `…_part2.md`: the proof:
+- Facts: fact, line, source (law / RBI direction with paragraph, or author, work, year), URL you opened, exact quote of at most 25 words, `opened: yes / no`. Class captions, coaching sites and Wikipedia are never the source of a rule or a number. Not opened = `no`; never from memory.
+- Coverage: every `bank.csv` row of your ids → the line that answers it, or `not answered` and why.
+- Your listening: spoken lines only, as a first-time student. Every jump, hard word and clumsy line you found **and fixed**; work until clarity and flow are both 9.
+- What you are unsure of.
+
+Everything in our own words. Name in the first file that part 2 follows. Work to the end without asking the owner, then wake Claude.

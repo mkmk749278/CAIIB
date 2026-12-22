@@ -1,6 +1,6 @@
 # B04 · "Attitudes and Self-Development" · CLASS EDITION (pilot script r1, with cue sheet)
 
-- Status: **Draft c2 (22 Dec 2026; c1 + the blind listening `listener_c1.md`): Gemini's pilot script r1, read in full and corrected by Claude; NOT locked, a second Gemini's blind listening is pending** · First ABM lesson script (form template for the ABM course); strict read-aloud listening audit completed in from_gemini_ABM_SCRIPT_B04_r1_part2.md.
+- Status: **LOCKED c2.1 (22 Dec 2026)** · Gemini draft, read in full and corrected by Claude; blind listening c1 7 / 7, c2 **9 / 8.5 / 9 / 9** (`listener_c2.md`), its three edits applied · first ABM script, the form model for the course.
 
 - Plan: gemini_ABM_PLAN_B_r1.md §B04 + B_status.md + gemini_ABM_DEPTH_BD_r1.md Part 2 (Katz's four functions of attitude, Schutz's FIRO-B, self-awareness tools) & Part 3. Course order: B03 → B04 → B05.
 
@@ -10,7 +10,7 @@
 
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module B · Core Behavioural Models (Rosenberg & Hovland 1960 · Festinger 1957 · Katz 1960 · Luft & Ingham 1955 · Berne 1961 · Harris 1969 · Goleman 1998 · Schutz 1958) · May / June 2027".
 
-- Greeting / goodbye (new): greeting (after opening branch moment) "Good evening, and welcome to our class on attitudes and self-development."; goodbye "Look at one habit you want to move from Blind to Open this week. Next time, we follow Karthik and Ananya into a thirty-year career map."
+- Greeting / goodbye: see `../../greetings.md`.
 
 - Story: Narmada Bank, Mysuru branch (illustrative). Karthik is a twelve-year senior credit manager, sharp with balance sheets, quick to snap under pressure, and privately uneasy about the bank's new digital appraisal portal. Ananya is a six-month Scale One probationary officer who stays quiet in meetings because she assumes Karthik dislikes her. Salim is the calm branch manager who sits with them after closing. Case study near the end uses a fresh branch officer, Nandini (Scale Two credit officer). All names and situations illustrative.
 
@@ -24,7 +24,7 @@
 
 - Not in this video: Freud's Id-Ego-Superego in depth and Type A / Type B personality (later behavioural lesson); 360-degree performance appraisal mechanics (appraisal lesson); career anchors and succession planning (next class).
 
-- Length: 4,776 spoken words across 157 lines ÷ 140 wpm + 170 s of holds ≈ 36.9 min (0 spoken digits, 0 lesson codes, 0 banned phrases).
+- Length: about 4,600 spoken words, 155 lines, about 36 min with the holds.
 
 - Cue sheet: S scene · N note · G glow · M map · C card · B board mark · H hold. Stable pictures: ABC three-part triangle · Katz four-door chart · 2×2 Johari Window panes growing/shrinking live · P-A-C three-circle stack · Goleman 3+2 bar · FIRO-B 3×2 grid.
 
@@ -49,7 +49,7 @@ N005 · Training builds the skill in your head, but attitude and self-awareness 
 
 ## Opening Branch Moment
 
-N008 · Look back at Karthik at Narmada Bank. The bank rolled out a new digital loan appraisal portal last month, and Karthik tells everyone at lunch that the old paper file was far safer.
+N008 · Now stay with Karthik at Narmada Bank. The bank rolled out a new digital loan appraisal portal last month, and Karthik tells everyone at lunch that the old paper file was far safer.
 > 1 S: Karthik pushing away the new portal screen, holding a paper file
 
 N009 · Some officers watching him would say Karthik simply dislikes technology. Others would say he is just stubborn.
@@ -211,7 +211,7 @@ N061 · Now turn it around. I know it, but others do not. This is the Hidden are
 N062 · And no and no: neither I nor anybody else knows it. This is the Unknown area, also called the Dark area. Neither Ananya nor Salim yet knows that she has a rare calm talent for handling corporate restructurings, because she has never faced one.
 > 1 G: bottom-right pane lights up grey · N: "Unknown (Dark): Not Known to Self + Not Known to Others" [F5]
 
-N063 · Now, here is the single point where bank officers lose the easiest marks in the exam. The goal of self-development is to make the Open Arena bigger, and it can only grow if the other panes shrink. How do you shrink the Blind pane, and how do you shrink the Hidden pane? Decide in your head before I draw the arrows.
+N063 · Now, here is the single point where bank officers lose the easiest marks in the exam. The goal of self-development is to make the Open Arena bigger, and it can only grow if the other panes shrink. Two actions make the Open Arena bigger: Feedback from others, and Self-disclosure by you. Which one shrinks the Blind pane, and which one the Hidden pane? Decide in your head before I draw the arrows.
 > 1 S: 2×2 window with two blank arrows pushing out from Open · question "Which action shrinks Blind? Which shrinks Hidden?" · H: 5 s
 
 N064 · Think about it cleanly. You cannot disclose something you do not know about yourself! So the Blind pane shrinks through Feedback from others. And the Hidden pane shrinks through Self-disclosure, when you yourself speak up. Others tell you your Blind spot; you open your own Hidden door.
@@ -419,7 +419,7 @@ N131 · She slipped into the Critical Parent ego state, creating a crossed trans
 > 1 N: "Q4: Critical Parent (crossed) · Adult = factual, calm fix ✓" [F6, F7]
 
 N132 · Question five: looking at Daniel Goleman's five Emotional Intelligence components, which two components does Nandini need to build right away to handle that moment better?
-> 1 N: "Case Q5: which two Goleman EI components needed first?" · H: 5 s
+> 1 N: "Case Q5: which two Goleman EI components needed first?" · H: 7 s
 
 N133 · Self-awareness, to notice her own defensiveness and interrupting habit, and Self-regulation, to pause before snapping back.
 > 1 N: "Q5: Self-awareness + Self-regulation ✓" [F9]
@@ -480,5 +480,5 @@ N154 · Before your next working day, draw the four-pane Johari Window on a slip
 N155 · And one question to carry with you until next time: once an officer like Karthik or Ananya knows their strengths and blind spots, how does a bank plan their career path across thirty years and keep its best talent from walking out?
 > 1 S: preview card "Self-awareness built — how does a bank map a 30-year career path?"
 
-N156 · Look at one habit you want to move from Blind to Open this week. Next time, we follow Karthik and Ananya into a thirty-year career map.
+N156 · Next time, we follow the two of them onto that thirty-year career map.
 > 1 S: closing card with complete 2×2 Johari Window + P-A-C stack
