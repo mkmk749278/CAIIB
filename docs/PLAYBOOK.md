@@ -899,6 +899,15 @@ are OFL; ElevenLabs takes only from the paid plan; nothing copied from coaching 
   `pkg install -y gh rclone && { gh auth status >/dev/null 2>&1 || gh auth login -h github.com -p https -w; } && rclone authorize drive | grep -o '{"access_token".*}' | gh secret set GDRIVE_RCLONE_TOKEN -R mkmk749278/CAIIB && gh secret list -R mkmk749278/CAIIB`
   Same as the Creator repo's render workflows. **Measured 2026-11-19** (Incoterms, 17:22 at 720p): one runner
   20 min; 6 runners + sound runner 6.5 min, same length (1042.2 s), clean decode, -16.3 LUFS. The cloud session itself uses the environment variable of the same name.
+- **What we have (owner, 2026-12-22: "every repo has to know what's actually we have").** The one list is in Drive `Radar/where_we_are.md`, COMMON section, which every
+  project's session prints with `scripts/radar.sh pull`: accounts, server, runners, phone, and which set-up fits which job. Never copied into a public repo. Until this day
+  the pull came back empty without a word, because the environment's `GDRIVE_CLIENT_*` belonged to another token; CAIIB's script now uses the key inside the token and stops loudly.
+- **Phone worker v3, design (2026-12-22; build after reading v2, whose only copy was on the phone).** Why: v2 runs one job at a time, so a 500 MB film download holds up the
+  message that wakes a session, long caption runs sit in a second window by hand, and a lost Drive sign-in stops everything silently.
+  Two lanes in one script kept in git: *quick* (`notify_claude`, `ping`, `gh_workflow`, every 20 s) and *heavy* (`fetch_*`, `upload_vo`, one YouTube download at a time: more
+  gets the phone throttled), with the upload running beside the next download. A job is claimed by moving it `pending/` → `running/`; a restart puts its own unfinished jobs back.
+  Each lane keeps its own copy of the Drive settings. Drive is tested every round: a failure sends a phone notification and pauses, never "busy". New job `fetch_captions` with a
+  list file, so no more hand-pasted lines. Old job files keep working, for all repos. (From Gemini's proposal: lanes, claiming, separate upload, sign-in alert. Left out: Wi-Fi rules, unless the owner asks.)
 - **Phone Drive repair (2026-12-22):** `curl -sL …/main/tools/drive/termux_fix_drive.sh | bash` copies a working sign-in on the phone (Margin of Error's, on our own Google
   key) into the broken `creator` remote, or signs in again through our own key. The studio worker uses the same remote, so a lost sign-in stops every project's jobs.
 - **Phone lost its Drive sign-in (2026-12-22):** "empty token found" on every upload while the script said YouTube was busy. The script now tests Drive first, signs in
@@ -950,8 +959,8 @@ every YouTube upload (it adds "Watch this moment"), then update the page.
 **Web address and going live (owner, 2026-12-22: "we do buy it after Jan 1st; meanwhile we do continue with all setup").** Name: officeros.in (free on 22 Dec per the .in
 register; officeros.com was taken in 2022). Hostinger's own page: ₹1,799 for 3 years, then ₹899 a year; tax may be extra; the owner buys it himself, domain only. The app
 now installs on a phone and works with no internet: `python3 tools/app/build.py` makes the web copy in `.cache/app_dist/` (public files only, one version for the
-whole set, refuses faulty questions); `firebase.json` holds the hosting settings. Proposed host: Firebase free plan (Google login on the same account later; free up to 10 GB stored and
-360 MB sent a day). Before launch: year-end rule check of every question, owner's OK, and a privacy page that matches any login added.
+whole set, refuses faulty questions); `firebase.json` holds the hosting settings. Host: Cloudflare, where the owner already has an account (free website hosting, and it runs luminapp.org's
+records); Firebase only when login comes, as a new project, never Lumin's. The Play Console account is already paid for, so the Android app needs no new account. Before launch: year-end rule check of every question, owner's OK, and a privacy page that matches any login added.
 
 **Order.** Preview with ten questions (done 2026-12-22) → full 100-question paper across all four modules, independently reviewed (done 2026-12-22) →
 web address and hosting (owner's go) → login, only once there is something to save across devices.
