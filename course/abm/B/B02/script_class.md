@@ -32,22 +32,10 @@ N004 · At the close of our previous class, I left you with the four hats of an 
 N005 · Every single pile on Joseph's table belongs to one of those hats. Once you see which hat fits which job, the whole chapter clicks into place.
 > 1 N: "4 piles on desk → 4 clear HR roles"
 
-## Part One · Role of HR Professionals
+## Role of HR Professionals
 
-N006 · Let us stay at Shanthi's whiteboard in Bengaluru. Joseph asks a fair first question: if the bank already has a Human Resource Management department, why do seniors keep talking about Human Resource Development as if it were separate?
-> 1 S: Shanthi writing two headings on the whiteboard: "HRM" and "HRD"
-
-N007 · Shanthi draws one big circle labelled Human Resource Management, and a smaller circle inside it labelled Human Resource Development. Human Resource Development is a subset of Human Resource Management.
-> 1 M: nested circles; outer ring "HRM (broad management)" · inner circle "HRD (continuous growth)"
-
-N008 · Human Resource Management covers the full sweep of hiring, pay, leave, rules, industrial relations, and compliance. Human Resource Development is the continuous process inside it that builds an employee's skills, knowledge, competence, and leadership over time.
-> 1 N: "HRM = full people management · HRD = continuous skill, knowledge & leadership growth (subset of HRM)"
-
-N009 · Quick check before we move on: if an exam asks whether Human Resource Development is a subset of Human Resource Management, or the other way around, which one sits inside the other?
-> 1 N: "Quick check: Which is the subset — HRD inside HRM, or HRM inside HRD?" · H: 4 s
-
-N010 · Human Resource Development sits inside Human Resource Management. Keep that nested circle in your head; it clears up a classic one-mark trap.
-> 1 G: inner circle "HRD ⊂ HRM ✓"
+N006 · Shanthi turns to the whiteboard. Joseph remembers the two circles from last class: HRM runs the whole house, and HRD, inside it, grows the people. So today they go one step further: what does the person who runs all this actually do?
+> 1 M: nested circles from the last class, HRD inside HRM · N "What does the HR professional do?"
 
 N011 · Now Joseph points back at his three messy piles and asks: how do textbooks organise all the roles an HR professional plays? Shanthi puts up the most famous map in the subject, built by Dave Ulrich in nineteen ninety-seven.
 > 1 S: Shanthi drawing a clean 2×2 grid titled "Dave Ulrich (1997) · Four HR Roles"
@@ -74,30 +62,30 @@ N018 · Notice that Ulrich's model has been asked in past exams as a match-the-f
 > 1 C: matching pairs card "Strategic Partner ↔ Strategic HR · Admin Expert ↔ Firm Infrastructure · Employee Champion ↔ Employee Contribution · Change Agent ↔ Transformation & Change" [F1]
 
 N019 · Let us test that right now. At Narmada Bank, Joseph streamlines the medical-reimbursement portal so claims settle in two days instead of twenty. Which Ulrich role is he performing, and which axis pair does it sit on?
-> 1 N: "Check: faster medical claims portal → which Ulrich role & axes?" · H: 5 s
+> 1 N: "Check: faster medical claims portal → which Ulrich role & axes?" · H: 7 s
 
 N020 · Administrative Expert — management of firm infrastructure — sitting on day-to-day operations and processes.
 > 1 G: bottom-left box lights up "Administrative Expert · Day-to-Day + Processes ✓" [F1]
 
-N021 · Watch for a second naming layer you will see in banking exam papers. Alongside Ulrich's labels, Indian banking study material often groups HR's work into four parallel role titles: the Core role, the People role, the Value-Added or Organisational Value role, and the Business Transformation role.
+N023 · Four boxes, one short line to carry them: Strategy, Systems, People, Change. Ulrich's four chairs.
+> 1 C: memory hook 1 "Strategy, Systems, People, Change — Ulrich's four chairs"
+
+N021 · Now a second set of names. Indian banking study material also gives HR work four role titles: the Core role, the People role, the Organisational Value role, also called the Value-Added role, and the Business Transformation role. They describe much the same work, in simpler words.
 > 1 C: 4-row parallel table "Core role · People role · Value-Added / Org Value role · Business Transformation role"
 
-N022 · See each one on Shanthi's desk. The Core role is foundational HR delivery like hiring, pay, and compliance; the People role is employee support, morale, and capability; the Value-Added or Organisational Value role improves productivity and measurable output; and the Business Transformation role steers culture and large-scale strategic change.
-> 1 M: four cards, one label and its one-line meaning on each
-
-N023 · Carry this short line out of the room for Ulrich's grid: Strategy, Systems, People, Change — Ulrich's four chairs.
-> 1 C: memory hook 1 "Strategy, Systems, People, Change — Ulrich's four chairs"
+N022 · Hear each one on Shanthi's desk. Core is the daily foundation: hiring, pay, compliance. People is support, morale and capability. Organisational Value is work that raises productivity and shows in the results. Business Transformation carries the bank through a big change. So when an option says role titles like Core or People, use this set; when it says infrastructure or contribution, it is Ulrich.
+> 1 M: two cards side by side "Ulrich: strategic HR · infrastructure · contribution · change" and "Exam titles: Core · People · Organisational Value · Business Transformation"
 
 N024 · One more role question pops up again and again, and it has been asked in past exams directly: what is the primary role of an HR professional as an enabler?
 > 1 N: "Exam favourite: HR professional as an Enabler"
 
-N025 · Joseph thought an HR officer runs branches from the regional office. Shanthi corrects him gently: HR does not run the cash counter or sanction loans. As an enabler, HR's primary role is to support and empower line managers and employees — giving them the right tools, training, policies, and work climate so they can perform better and deliver organisational goals.
+N025 · Joseph thought an HR officer runs branches from the regional office. Shanthi corrects him gently: HR does not run the cash counter or sanction loans. HR's primary role as an enabler is to support the managers who run the business, and their staff, with the right tools, training, policies and work climate, so that they can do their best work.
 > 1 S: Shanthi sketching HR supporting a branch manager who leads branch staff
 
-N026 · Look at the difference between a controller and an enabler. A controller sits in headquarters saying no; an enabler removes roadblocks so a branch manager can coach, appraise, and motivate the team on the ground.
+N026 · Look at the difference between a controller and an enabler. A controller sits in headquarters saying no. An enabler removes the roadblocks, so that a branch manager can coach and motivate the team.
 > 1 N: "Controller = blocks · Enabler = equips line managers & staff to deliver"
 
-N027 · That leads directly into a favourite distinction: line functions versus staff or corporate functions. Who is a line manager in Narmada Bank?
+N027 · That branch manager has a name in management books: a line manager. And that brings us to a favourite distinction, line functions and staff functions. Who is on the line at Narmada Bank?
 > 1 S: two columns on board "Line Function" vs "Staff / Corporate Function"
 
 N028 · A branch manager, a regional business head, or a credit-sanctioning head performs a line function — they directly deliver the bank's core business of deposits, loans, and customer service, and hold direct authority over branch teams.
@@ -106,16 +94,16 @@ N028 · A branch manager, a regional business head, or a credit-sanctioning head
 N029 · Now contrast that with a staff or corporate function. Framing corporate HR policy, designing appraisal systems, or advising top management on labour compliance is a staff or corporate function, not a line function.
 > 1 N: right column "Staff / Corporate Function: policy framing, advisory, specialised support"
 
-N030 · Quick commit check: suppose a question lists four activities — sanctioning a branch loan, opening a customer account, supervising tellers, and framing corporate HR policy. Which one is not a line function?
-> 1 N: "Check: which is NOT a line function? Loan sanction / Account opening / Supervising tellers / Framing corporate HR policy" · H: 4 s
+N030 · Quick check with four activities: sanctioning a branch loan, opening a customer's account, supervising the tellers, and drafting the leave rules for the whole bank. Which one is not a line function?
+> 1 N: "Which is NOT a line function? Loan sanction / Account opening / Supervising tellers / Drafting leave rules for the whole bank" · H: 5 s
 
-N031 · Framing corporate HR policy. That is a staff or corporate function.
-> 1 G: "Framing corporate HR policy = Staff / Corporate function ✓"
+N031 · Drafting the leave rules. Nobody at the counter is served by it directly; it is advice and policy for the whole bank, so it is a staff function, also called a corporate function.
+> 1 G: "Leave rules for the whole bank = Staff / Corporate function"
 
-N032 · The two sides meet at one place, though. Udai Pareek pointed it out back in nineteen ninety: even line managers work as Human Resource Development facilitators. Every time a branch manager coaches a probationary officer on credit risk or gives calm feedback after a tough customer call, that line manager is doing HRD on the floor.
+N032 · The two sides meet at one place, though. Udai Pareek, the scholar who helped to start HRD in India, pointed it out in nineteen ninety: even line managers work as Human Resource Development facilitators. Every time a branch manager coaches a probationary officer on credit risk, or gives calm feedback after a tough customer call, that manager is doing HRD on the floor.
 > 1 N: "Pareek (1990): Line managers also act as HRD facilitators" [F3]
 
-N033 · And inside the HR department itself, Shanthi still has supervisory and managerial duties over her own team — assigning work to Joseph, reviewing turnaround times, and keeping her own professionals sharp through higher qualifications, study circles, and technical exposure.
+N033 · It works the other way too. Shanthi is an HR person, but for Joseph she is simply his manager. She gives him work, checks how long it takes, and keeps him growing: a higher qualification, a study circle, time with technical experts.
 > 1 N: "HR managers also build their own team: qualifications, study circles, technical exposure"
 
 N034 · Let us lock the Line-versus-Staff idea with our second hook.
@@ -124,13 +112,13 @@ N034 · Let us lock the Line-versus-Staff idea with our second hook.
 N035 · HR builds the road; line managers drive the car.
 > 1 C: memory hook 2 "HR builds the road; line managers drive the car"
 
-N036 · Before we leave Part One, Joseph asks Shanthi what qualities make a strong HRD manager. Shanthi turns to the classic Indian framework by Udai Pareek and T.V. Rao.
+N036 · Would Joseph make a good HRD manager himself? He asks Shanthi what it takes. She turns to the classic Indian answer, by Udai Pareek and T.V. Rao.
 > 1 S: Shanthi drawing 3 columns titled "Pareek & Rao · HRD Manager Attributes"
 
 N037 · Pareek and Rao grouped the qualities of an effective HRD manager into three clean buckets: Technical, Managerial, and Personality attributes.
 > 1 M: 3 buckets "1. Technical · 2. Managerial · 3. Personality"
 
-N038 · Technical attributes cover mastery of HR tools and methods — knowing how training, performance appraisal, career planning, organisational diagnosis, and human psychology actually work.
+N038 · Technical attributes are about knowing the craft: how training, appraisal and career planning work, how to find out what is going wrong inside an organisation, and how the human mind works.
 > 1 N: bucket 1 "Technical: HR systems, appraisal, training, understanding human psychology"
 
 N039 · Managerial attributes cover running the function smoothly — planning, organising, coordinating with line heads, communicating clearly, and getting work executed on time.
@@ -139,16 +127,16 @@ N039 · Managerial attributes cover running the function smoothly — planning, 
 N040 · Personality attributes cover the inner human qualities of the HR professional — empathy, objectivity and fairness, openness to feedback, integrity, and one phrase that has been asked in past exams more than once: concern for excellence.
 > 1 N: bucket 3 "Personality: empathy, objectivity & fairness, integrity, CONCERN FOR EXCELLENCE"
 
-N041 · Stay on that phrase, because students miss it all the time. Why does concern for excellence sit under Personality rather than Managerial? Because managerial skills are about organising tasks, whereas a deep personal drive for high standards is part of a person's character and disposition.
+N041 · Stay on that phrase, because it is easy to file in the wrong place. A manager also cares about good work, so why not Managerial? Because Managerial is about organising the work. Wanting it to be excellent, even when nobody is checking, is the person.
 > 1 B: circle around "Concern for excellence → Personality (NOT Managerial)"
 
-N042 · Test yourself right now without looking back: under Pareek and Rao's three-bucket classification, which bucket holds concern for excellence, and which bucket holds understanding human psychology?
-> 1 N: "Check: 'concern for excellence' → ? · 'understanding human psychology' → ?" · H: 7 s
+N042 · Now two people. Officer one listens to both sides and never plays favourites. Officer two can build a good appraisal system from a blank page. Which bucket is each one showing?
+> 1 N: "Fair to both sides → ? · Builds an appraisal system → ?" · H: 6 s
 
-N043 · Concern for excellence sits under Personality attributes, and understanding human psychology sits under Technical attributes.
-> 1 G: "Concern for excellence = Personality ✓ · Human psychology = Technical ✓"
+N043 · Fairness is Personality; it is who the person is. Building an appraisal system is Technical; it is knowledge of the craft.
+> 1 G: "Fairness = Personality · Builds an appraisal system = Technical"
 
-## Part Two · Strategic Human Resource Management
+## Strategic Human Resource Management
 
 N044 · Later that afternoon, the regional head walks into Shanthi's cabin. Narmada Bank has just announced a three-year goal: double small-business digital loans in Karnataka while cutting branch turnaround time in half.
 > 1 S: regional head placing a 3-year strategy folder on Shanthi's table
@@ -177,10 +165,10 @@ N051 · Technical HRM deals with the reliable delivery of HR basics — recruitm
 N052 · Strategic HRM goes beyond basics to build what Becker, Huselid, and Ulrich called a High-Performance Work System, or HPWS — a system where every element of HR is designed to lift the overall quality of human capital across the whole organisation.
 > 1 N: right card "Strategic HRM → HPWS (every HR element lifts human capital quality)" [F1]
 
-N053 · Quick check: in Becker, Huselid, and Ulrich's distinction, running monthly payroll and basic recruitment falls under which side, and building a High-Performance Work System falls under which side?
-> 1 N: "Check: payroll & basic hiring → ? · HPWS → ?" · H: 5 s
+N053 · Quick check with two pieces of work. Joseph corrects a mistake in the overtime payment of twelve clerks. Shanthi redesigns hiring, training and rewards together, so that every officer in the region becomes stronger. Which one is Technical HRM, and which is Strategic HRM?
+> 1 N: "Overtime payment corrected → ? · Hiring, training, rewards redesigned together → ?" · H: 6 s
 
-N054 · Payroll and basic recruitment fall under Technical HRM; building a High-Performance Work System falls under Strategic HRM.
+N054 · Correcting the payment is Technical HRM: a basic, delivered well. Redesigning everything together is Strategic HRM, and what she is building is a High-Performance Work System.
 > 1 G: "Basics = Technical HRM ✓ · HPWS = Strategic HRM ✓" [F1]
 
 N055 · Now comes the single most important design concept in Strategic HRM: the idea of fit. Shanthi draws a bridge with two beams — one running top to bottom, and one running left to right.
@@ -216,8 +204,8 @@ N064 · Let us test that bridge on a live example. Suppose Narmada Bank decides 
 N065 · Matching hiring to the agri-finance business goal is vertical or external fit. Making allowance, training, and appraisal reinforce one another is horizontal or internal fit, also called bundling.
 > 1 G: "Strategy match = Vertical/External ✓ · Practice alignment = Horizontal/Internal (Bundling) ✓" [F2]
 
-N066 · Before we leave Strategic HRM, Joseph pulls one more file from the regional head's folder: an annual HR climate survey. Why does a bank spend time running an HR climate survey?
-> 1 S: Joseph holding a sheet titled "Narmada Bank · Annual HR Climate Survey"
+N066 · But how will Shanthi know whether all this is really holding on the branch floor? She cannot see it from the regional office. So she asks the people who work there, once a year, through an HR climate survey.
+> 1 S: Shanthi opening the sheet "Narmada Bank · Annual HR Climate Survey"
 
 N067 · An HR climate survey measures how employees actually experience the workplace — their morale, engagement, trust in leadership, clarity of communication, and whether HR policies feel fair on the branch floor.
 > 1 N: "HR Climate Survey = measures workplace climate, engagement, leadership trust, communication & fairness"
@@ -225,7 +213,7 @@ N067 · An HR climate survey measures how employees actually experience the work
 N068 · Think of it as a stethoscope for Strategic HRM. Strategy looks tidy on headquarters slides; an HR climate survey tells Shanthi whether that strategy is energising branches or quietly burning them out.
 > 1 S: stethoscope icon over a branch map showing climate feedback flowing back to HR
 
-## Part Three · Development of HR Functions in India
+## Development of HR Functions in India
 
 N069 · Now Joseph asks a question that puts everything in perspective: how did Indian organisations move from the old factory-clerk era to Strategic HRM? Shanthi clears the whiteboard and draws one timeline stretching across a full century, from nineteen twenty-three to twenty twenty-six.
 > 1 S: long horizontal timeline across the whiteboard "1923 → 1948 → 1959 → 1961 → 1975 → 1985/90 → 2025/2026"
@@ -242,7 +230,7 @@ N072 · Right after Independence came nineteen forty-eight, a landmark year with
 N073 · Second, in the very same year, the Factories Act of nineteen forty-eight. Under Section forty-nine of that Act, every factory ordinarily employing five hundred or more workers had to appoint a dedicated Welfare Officer. That single clause created the earliest generation of full-time personnel and welfare officers in Indian industry.
 > 1 M: pin 3 "1948 · Factories Act, s. 49 (Welfare Officer mandatory at 500+ workers)" [F4]
 
-N074 · Eleven years later came the Employment Exchanges, Compulsory Notification of Vacancies, Act of nineteen fifty-nine. Its core rule made it mandatory for covered employers to notify vacancies to public employment exchanges before filling them.
+N074 · Eleven years later came an Act with a long name and a simple rule: the Employment Exchanges, Compulsory Notification of Vacancies, Act of nineteen fifty-nine. Before filling certain posts, employers had to tell the public employment exchange about the vacancy.
 > 1 M: pin 4 "1959 · Employment Exchanges (Compulsory Notification of Vacancies) Act"
 
 N075 · Two years after that came the Apprentices Act of nineteen sixty-one, built to regulate and promote structured on-the-job apprenticeship training across Indian industry. Hold on to that name, because unlike many older laws, the Apprentices Act of nineteen sixty-one is still in force today.
@@ -281,7 +269,7 @@ N085 · Start with the OSHWC Code of two thousand and twenty. It replaces thirte
 N086 · Look at three practical shifts under the OSHWC Code that change how an HR desk works. First, every employee must be given a formal appointment letter in the prescribed format.
 > 1 N: "OSHWC shift 1: mandatory appointment letters in prescribed format" [F6]
 
-N087 · Second, instead of the old adversarial inspector, the Code introduces an Inspector-cum-Facilitator backed by a randomised web-based inspection system — shifting the posture toward compliance facilitation.
+N087 · Second, the old inspector who came to find faults becomes an Inspector-cum-Facilitator, and a computer picks at random whom to inspect. The idea is to help employers follow the law, not only to catch them.
 > 1 N: "OSHWC shift 2: Inspector-cum-Facilitator + randomised web-based inspection" [F6]
 
 N088 · Third, and go slowly here, because this one is easy to get half right. What happened to the Welfare Officer rule from Section forty-nine of the old Factories Act?
@@ -317,19 +305,19 @@ N097 · Remember the old nineteen fifty-nine Employment Exchanges Act we pinned 
 N098 · And remember the Apprentices Act of nineteen sixty-one? Section two, clause twenty-six of the Code on Social Security explicitly carves out apprentices engaged under the Apprentices Act of nineteen sixty-one from the definition of employee — confirming that the nineteen sixty-one Act still stands on its own.
 > 1 N: "s. 2(26): carves out Apprentices Act, 1961 (still in force)" [F8]
 
-N099 · Next, three headline changes under the Code on Social Security. First, Fixed-Term Employees, or FTEs. Under Section fifty-three, when a fixed term ends, the five years of continuous service are not needed, and gratuity is paid pro rata, in proportion to the time worked. The Labour Ministry explains it as eligible after one year instead of five.
+N099 · Next, three headline changes under the Code on Social Security. First, Fixed-Term Employees, or FTEs, hired for a fixed period. For regular staff, gratuity normally needs five years of service. Under Section fifty-three, that five-year rule is not needed when a fixed term ends. The Labour Ministry puts the line at one year of service. So for the exam: one year, not five, and the amount is pro rata, in proportion to the time worked.
 > 1 C: card "s. 53 · fixed term ends: five-year rule not needed, gratuity pro rata · Labour Ministry: eligible after 1 year" [F8, F9]
 
-N100 · Second, gig and platform workers: under Sections one hundred and thirteen and one hundred and fourteen, social security coverage extends to unorganised, gig, and platform workers. Aggregators must contribute one to two per cent of their annual turnover toward this fund, capped at five per cent of the amount paid or payable to gig and platform workers.
+N100 · Second, gig and platform workers, like the riders who bring your food. Sections one hundred and thirteen and one hundred and fourteen bring them under social security. The Code calls their platform companies aggregators. An aggregator contributes one to two per cent of its annual turnover, but never more than five per cent of what it pays, or has to pay, to these workers.
 > 1 C: card "ss. 113–114 · Gig & Platform Workers · Aggregator contribution: 1–2% of annual turnover, capped at 5% of amount paid/payable" [F5, F9]
 
-N101 · Third, Employees' Provident Fund, or EPF, coverage now applies universally across all establishments employing twenty or more employees, removing the old schedule-of-industries restriction.
+N101 · Third, Employees' Provident Fund, or EPF. Earlier it covered only the industries named in a list. Now it covers every establishment with twenty or more employees.
 > 1 C: card "EPF coverage: universal for all establishments with 20+ employees" [F9]
 
-N102 · Quick check. A food-delivery platform asks its banker what it will owe under this Code. What share of its yearly turnover does it contribute, and what is the ceiling on that amount?
+N102 · Quick check. A taxi app asks its banker what it will owe under this Code. What share of its yearly turnover does it contribute, and what is the ceiling?
 > 1 N: "Check: aggregator's share of turnover? · ceiling?" · H: 7 s
 
-N103 · One to two per cent of its annual turnover, and never more than five per cent of what it pays, or has to pay, to its gig and platform workers.
+N103 · One to two per cent of turnover, with a ceiling of five per cent of what it pays its drivers.
 > 1 G: "1–2% of annual turnover · ceiling 5% of amount paid/payable" [F5, F9]
 
 ## Five-Mark Case Study · Narmada Bank's Bengaluru Central Operations Hub
@@ -378,7 +366,7 @@ N117 · The first is the Strategic Partner, because she ties an HR system to the
 
 ## Six Questions · Past-Exam Style
 
-N118 · Now, six fast questions in the style of recent papers, targeting points the case did not test.
+N118 · Six short questions to finish, on points the case did not touch.
 > 1 C: round title "Six Questions · Past-Exam Style"
 
 N119 · Question one: under Dave Ulrich's nineteen ninety-seven model, which role focuses on day-to-day operations and people, formally termed the management of employee contribution?
@@ -419,8 +407,8 @@ N130 · No. A Welfare Officer may not appear for the management against workers,
 
 ## Close
 
-N131 · Let us pull the whole day at Narmada Bank's Bengaluru office together. Five big blocks built this board. Name all five to yourself before I reveal them.
-> 1 S: blank Mind Map with "Narmada Bank · Regional HR, Bengaluru" at centre and 5 empty branches · H: 8 s
+N131 · Let us pull the day at Shanthi's office together. It had five big parts. Say as many of them as you can before I do.
+> 1 S: blank Mind Map with "Narmada Bank · Regional HR, Bengaluru" at centre and 5 empty branches · H: 12 s
 
 N132 · First, HR roles — Ulrich's four chairs, the four parallel banking-exam labels, HR as an enabler, and line versus staff. Second, Pareek and Rao's Technical, Managerial, and Personality attributes. Third, Strategic HRM — Ulrich and Lake's triangle, Technical versus Strategic HRM and HPWS, vertical versus horizontal fit, and HR climate surveys. Fourth, India's HR journey from nineteen twenty-three through nineteen seventy-five at Larsen and Toubro and State Bank of India. And fifth, the Four Labour Codes effective twenty-first November two thousand and twenty-five — especially the OSHWC Welfare Officer trap and Social Security Code rules for Fixed-Term Employees and gig workers.
 > 1 M: reveal all 5 nodes "HR Roles & Enabler" · "Pareek & Rao Attributes" · "SHRM & Fit" · "India HR Timeline" · "Four Labour Codes (2025/2026)"
