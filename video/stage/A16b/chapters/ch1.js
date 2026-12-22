@@ -11,10 +11,10 @@
     end: 15.68,
     beats: [4.0, 7.94, 11.16],
     render: (t, s) => {
-      if (s === 0) return { kicker: 'Karthik', html: UI.svgForexCounter(0, '2 Plans', 'USA', { rMid: 'ODI · Loan', rBot: 'Tonight?' }), strip: '' };
+      if (s === 0) return { kicker: 'Karthik', html: UI.svgForexCounter(0, '2 Plans', 'USA', { rMid: 'ODI · Loan', rBot: 'Today' }), strip: '' };
       if (s === 1) return { kicker: 'Plan 1', html: UI.svgForexCounter(1, '20%', 'Start-up', { rMid: 'Unlisted', rBot: 'ODI?' }), strip: '' };
       if (s === 2) return { kicker: 'Plan 2', html: UI.svgForexCounter(2, '₹5L', 'Loan', { rMid: 'NRI Son', rBot: 'US Rent?' }), strip: '' };
-      return { kicker: 'Tonight', kickerColor: 'amber', html: UI.svgForexCounter(3, 'ODI', 'Travel', { rMid: '4 Parts', rBot: 'Tonight' }), strip: '' };
+      return { kicker: 'Today', kickerColor: 'amber', html: UI.svgForexCounter(3, 'ODI', 'Travel', { rMid: '4 Parts', rBot: 'Today' }), strip: '' };
     }
   });
 

@@ -141,7 +141,7 @@
     const mVal = midVal || 'LRS';
     const rVal = rightVal || 'USA';
     const lTop = o.lTop || 'Coimbatore';
-    const lMid = o.lMid || 'Karthik';
+    const lMid = o.lMid || 'Lakshmi';
     const lBot = o.lBot || 'Resident';
     const mTop = o.mTop || 'Counter';
     const mBot = o.mBot || 'AD Bank';
