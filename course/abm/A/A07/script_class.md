@@ -158,7 +158,7 @@ N036 · Let us verify one thousand fifty using the grouped shortcut: sum of f ti
 
 > 1 B: "Shortcut check: Σ(f·m²) = 200 + 1,200 + 2,700 + 3,200 = 7,300"
 
-N037 · Subtract N times mean times mean: ten times twenty-five is two hundred fifty, times twenty-five is six thousand two hundred fifty. Seven thousand three hundred minus six thousand two hundred fifty equals one thousand fifty �.
+N037 · Subtract N times mean times mean: ten times twenty-five is two hundred fifty, times twenty-five is six thousand two hundred fifty. Seven thousand three hundred minus six thousand two hundred fifty equals one thousand fifty .
 
 > 1 N: "7,300 − (10 × 25 × 25) = 7,300 − 6,250 = 1,050 → σ = √(1,050 ÷ 10) = 10.25 ✓"
 
@@ -204,7 +204,7 @@ N047 · This exact scaling rule has been tested in a past exam. Let us check it 
 
 > 1 C: Teacher Sum T3 "SD(X) = 5, Var(X) = 25 · Transform Y = 3X + 10 → Find SD(Y) and Var(Y)"
 
-N048 · First drop the plus ten completely — adding ten shifts the whole set without changing spread. Next scale by three: new standard deviation is three times five equals fifteen. For variance, multiply three by three to get nine, then nine times twenty-five equals two hundred twenty-five. Check: fifteen times fifteen equals two hundred twenty-five �.
+N048 · First drop the plus ten completely — adding ten shifts the whole set without changing spread. Next scale by three: new standard deviation is three times five equals fifteen. For variance, multiply three by three to get nine, then nine times twenty-five equals two hundred twenty-five. Check: fifteen times fifteen equals two hundred twenty-five .
 
 > 1 G: "SD(Y) = 3 × 5 = 15 · Var(Y) = (3 × 3) × 25 = 9 × 25 = 225 · Check: 15 × 15 = 225 ✓"
 
@@ -254,7 +254,7 @@ N059 · Let us work one together so you never fall into the dropped-hundred trap
 
 > 1 C: Teacher Sum T4 "SD = ₹12L · CV = 25% → Find Arithmetic Mean"
 
-N060 · Press twelve divided by twenty-five equals zero point four eight. Now do NOT stop there — multiply by one hundred. Zero point four eight times one hundred equals forty-eight lakh. Quick check: twelve divided by forty-eight is zero point two five, times one hundred equals twenty-five per cent �.
+N060 · Press twelve divided by twenty-five equals zero point four eight. Now do NOT stop there — multiply by one hundred. Zero point four eight times one hundred equals forty-eight lakh. Quick check: twelve divided by forty-eight is zero point two five, times one hundred equals twenty-five per cent .
 
 > 1 G: "Mean = (12 ÷ 25) × 100 = 0.48 × 100 = ₹48L · Check: (12 ÷ 48) × 100 = 25% ✓"
 
