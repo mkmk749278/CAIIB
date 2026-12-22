@@ -12,7 +12,7 @@
 
 N001 · Come in and sit down; there is a sheet here that looks too good.
 
-> 1 C: "S: Pune branch evening desk, warm lamp · C: Title card — C07: From the Past Year to the Next One · Rule note: MCA Schedule III G.S.R. 404(E) & Indian Banking CMA Practice · May / June 2027"
+> 1 C: "S: Kolhapur branch evening desk, warm lamp · C: Title card — C07: From the Past Year to the Next One · Rule note: MCA Schedule III G.S.R. 404(E) & Indian Banking CMA Practice · May / June 2027"
 
 N002 · Last class ended with a simple question: past accounts tell you what happened yesterday, so how does a banker rearrange them and test a borrower's plan for tomorrow?
 
@@ -66,7 +66,7 @@ N013 · Keep this simple line with you: owners read for the ceiling, while banke
 
 N014 · That single shift in outlook explains everything Vaishali is about to do with Tejal's projection.
 
-> 1 C: "S: Back to the Pune credit desk"
+> 1 C: "S: Back to the Kolhapur credit desk"
 
 ## Testing the Projection Guess by Guess
 
@@ -440,4 +440,4 @@ N104 · Before you leave, here is your homework question to carry into our next 
 
 N105 · Think about that before we meet again, because next class we put Sarang Pumps' rearranged numbers straight to work in the ratio formulas. Leave the sheet on the table, just as we changed it.
 
-> 1 C: "S: Pune branch desk lamps dimming · C: Next up — C08: Ratio Analysis & DuPont"
+> 1 C: "S: Kolhapur branch desk lamps dimming · C: Next up — C08: Ratio Analysis & DuPont"
