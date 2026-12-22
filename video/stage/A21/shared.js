@@ -205,9 +205,10 @@
   function svgTwoPanel(side, lTop, lVal, lSub, rTop, rVal, rSub, lCol, rCol) {
     const lc = lCol || '#e67a68';
     const rc = rCol || '#62c79b';
-    const lFill = side === 'left' ? '#3f201b' : (side === 'both' ? '#173347' : '#18252b');
+    const tint = c => ({ '#e67a68': '#3f201b', '#62c79b': '#173a2c', '#78bce8': '#173347' }[c] || '#3b2d17');
+    const lFill = side === 'left' ? tint(lc) : (side === 'both' ? '#173347' : '#18252b');
     const lStroke = side === 'left' ? lc : (side === 'both' ? '#78bce8' : '#2e424c');
-    const rFill = side === 'right' ? '#173a2c' : (side === 'both' ? '#3b2d17' : '#18252b');
+    const rFill = side === 'right' ? tint(rc) : (side === 'both' ? '#3b2d17' : '#18252b');
     const rStroke = side === 'right' ? rc : (side === 'both' ? '#e8b05c' : '#2e424c');
     return `<div class="story-wrap"><svg viewBox="0 0 1180 370" width="1180" height="370">
       <rect x="30" y="36" width="520" height="296" rx="24" fill="${lFill}" stroke="${lStroke}" stroke-width="4"/>
@@ -287,7 +288,7 @@
     const shieldStroke = stage === 2 ? '#62c79b' : '#e8b05c';
     const checkStroke = stage === 1 ? '#e8b05c' : '#62c79b';
     const extraStyle = stage === 2 ? ' style="background:#132f24;border-color:#62c79b;box-shadow:0 0 42px rgba(98,199,155,0.28);"' : '';
-    const brandText = stage === 2 ? 'OfficerOS · Back Onshore Next' : 'OfficerOS';
+    const brandText = stage === 2 ? 'OfficerOS' : 'OfficerOS';
     return `<div class="${cls}"${extraStyle}>
       <svg data-icon="1" viewBox="0 0 80 80" width="60" height="60">
         <path d="M40 6 L68 18 L68 42 C68 58 55 70 40 75 C25 70 12 58 12 42 L12 18 Z" fill="${shieldFill}" stroke="${shieldStroke}" stroke-width="4"/>

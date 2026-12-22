@@ -28,7 +28,7 @@
           kickerColor: 'sage',
           html: `<div class="grid-2">` +
             UI.card('Inspection', 'Section 12 ✓', { big: true, hi: 'sage', valColor: 'sage' }) +
-            UI.card('Supervisor', 'RBI', { hi: 'sky', valColor: 'sky', sub: 'Other' }) +
+            UI.card('Supervisor', 'RBI', { hi: 'sky', valColor: 'sky', sub: 'Not FEDAI' }) +
             `</div>`,
           strip: ''
         };
@@ -48,13 +48,13 @@
         return {
           kicker: 'Jun 2023',
           kickerColor: 'amber',
-          html: UI.svgTwoPanel('both', 'Other', 'Superv.', 'RBI', 'Other', 'Daily', 'FBIL', '#e67a68', '#e67a68'),
+          html: UI.svgTwoPanel('both', 'Not FEDAI', 'Supervision', 'RBI Does It', 'Not FEDAI', 'Daily Rate', 'FBIL Does It', '#e67a68', '#e67a68'),
           strip: ''
         };
       }
       if (s === 5) {
         return {
-          kicker: '14 Jan',
+          kicker: 'Jan 2026',
           kickerColor: 'sage',
           html: `<div class="grid-2">` +
             UI.card('RBI Recognition', 'SRO ✓', { big: true, hi: 'sage', valColor: 'sage', sub: '14 Jan 2026' }) +
@@ -69,7 +69,7 @@
         html: UI.svgThreeParty([
           { top: 'Supervises', mid: 'RBI', bot: 'Statutory', color: '#78bce8', bg: '#183044' },
           { top: 'SRO', mid: 'FEDAI', bot: 'Rules', color: '#62c79b', bg: '#173a2c' },
-          { top: 'ICC', mid: 'ICC-IN', bot: 'Other', color: '#e8b05c', bg: '#2c2415' }
+          { top: 'At ICC', mid: 'ICC India', bot: 'Represents', color: '#e8b05c', bg: '#2c2415' }
         ], 3),
         strip: ''
       };
@@ -88,13 +88,13 @@
         return {
           kicker: 'FEDAI 5',
           kickerColor: 'sky',
-          html: UI.svgFourDrawers(4, ['Rules', 'Rates', 'Brokers', 'Train'], ['10th', 'Reval', 'Accred', 'Advise']),
+          html: UI.svgFourDrawers(4, ['Rules', 'Rates', 'Brokers', 'Train'], ['Forex', 'Month-End', 'Accredits', '+ Advise RBI']),
           strip: ''
         };
       }
       if (s === 1) {
         return {
-          kicker: 'Code of',
+          kicker: 'Code of Conduct',
           kickerColor: 'sage',
           html: `<div class="grid-2">` +
             UI.card('Annual', 'April', { hi: 'sage', valColor: 'sage', sub: 'Dealers Sign' }) +
@@ -108,8 +108,8 @@
           kicker: '10th Edition',
           kickerColor: 'amber',
           html: UI.svgThreeParty([
-            { top: 'Updated', mid: 'Aug 26', bot: '10th Ed', color: '#78bce8', bg: '#183044' },
-            { top: 'Structure', mid: '8-Rules', bot: '5G/8R', color: '#e8b05c', bg: '#2c2415' },
+            { top: 'Updated', mid: 'Aug 2026', bot: '10th Edition', color: '#78bce8', bg: '#183044' },
+            { top: 'Structure', mid: '8 Rules', bot: '5 Guidelines', color: '#e8b05c', bg: '#2c2415' },
             { top: 'Charges', mid: 'Own', bot: 'Fees', color: '#62c79b', bg: '#173a2c' }
           ], 3),
           strip: ''
@@ -121,8 +121,8 @@
           kickerColor: 'sky',
           html: UI.svgThreeParty([
             { top: 'Hours', mid: '9 to 5', bot: 'Market', color: '#78bce8', bg: '#183044' },
-            { top: 'Overdue', mid: '3 WD', bot: 'Cancel', color: '#e8b05c', bg: '#2c2415' },
-            { top: 'Inward', mid: '2 WD', bot: 'Credit', color: '#62c79b', bg: '#173a2c' }
+            { top: 'Overdue', mid: '3 Days', bot: 'Then Cancel', color: '#e8b05c', bg: '#2c2415' },
+            { top: 'Inward', mid: '2 Days', bot: 'To Credit', color: '#62c79b', bg: '#173a2c' }
           ], 3),
           strip: ''
         };
@@ -142,7 +142,7 @@
         return {
           kicker: 'Rule 7',
           kickerColor: 'sky',
-          html: UI.svgTwoPanel('both', 'Allowed', 'Accredited', 'FEDAI/RBI', 'Forbidden', 'Broker', 'Prin. ✗', '#62c79b', '#e67a68'),
+          html: UI.svgTwoPanel('both', 'Allowed', 'Accredited', 'FEDAI/RBI', 'Forbidden', 'Broker', 'As Principal ✗', '#62c79b', '#e67a68'),
           strip: ''
         };
       }
@@ -171,7 +171,7 @@
       return {
         kicker: 'Old Note',
         kickerColor: 'amber',
-        html: UI.svgTwoPanel('right', 'Old Notes', '$10,000 Cap', 'Auto', 'Today', 'Policy', 'Policy', '#e67a68', '#62c79b'),
+        html: UI.svgTwoPanel('right', 'Old Notes', 'Up to $10,000', 'At Once', 'Today', 'Bank Policy', 'Sets Amount', '#e67a68', '#62c79b'),
         strip: ''
       };
     }
@@ -265,7 +265,7 @@
         return {
           kicker: 'Benchmark Split',
           kickerColor: 'amber',
-          html: UI.svgTwoPanel('both', 'FEDAI', 'Month-End', 'Reval', 'FBIL', 'Daily', '2018 ✓', '#62c79b', '#e8b05c'),
+          html: UI.svgTwoPanel('both', 'FEDAI', 'Month-End', 'Revaluation', 'FBIL', 'Daily', '2018 ✓', '#62c79b', '#e8b05c'),
           strip: ''
         };
       }
@@ -273,13 +273,13 @@
         return {
           kicker: 'Global 1',
           kickerColor: 'sky',
-          html: UI.svgFourDrawers(0, ['BIS ✓', 'ICC', 'SWIFT', 'WB'], ['1930', 'Paris', 'Belg.', 'DC']),
+          html: UI.svgFourDrawers(0, ['BIS ✓', 'ICC', 'SWIFT', 'WB'], ['1930', 'Paris', 'Belgium', 'DC']),
           strip: ''
         };
       }
       if (s === 3) {
         return {
-          kicker: 'BIS &',
+          kicker: 'BIS and BCBS',
           kickerColor: 'sky',
           html: `<div class="grid-2">` +
             UI.card('BIS', 'Central Banks', { hi: 'sky', valColor: 'sky', sub: 'Basel' }) +
@@ -292,7 +292,7 @@
         return {
           kicker: 'Global 2',
           kickerColor: 'sage',
-          html: UI.svgFourDrawers(1, ['BIS', 'ICC ✓', 'SWIFT', 'WB'], ['Basel', '1919', 'Belg.', 'DC']),
+          html: UI.svgFourDrawers(1, ['BIS', 'ICC ✓', 'SWIFT', 'WB'], ['Basel', '1919', 'Belgium', 'DC']),
           strip: ''
         };
       }
@@ -338,8 +338,8 @@
           kicker: 'Answers ✓',
           kickerColor: 'sage',
           html: UI.svgThreeParty([
-            { top: 'Q1 ✓', mid: 'ICC-IN', bot: 'Other', color: '#62c79b', bg: '#173a2c' },
-            { top: 'Q2 ✓', mid: '8 Rules', bot: '10th Ed', color: '#62c79b', bg: '#173a2c' },
+            { top: 'Q1 ✓', mid: 'ICC India', bot: 'Represents', color: '#62c79b', bg: '#173a2c' },
+            { top: 'Q2 ✓', mid: '8 Rules', bot: '10th Edition', color: '#62c79b', bg: '#173a2c' },
             { top: 'Q3 ✓', mid: 'Basel', bot: 'Switzerland', color: '#62c79b', bg: '#173a2c' }
           ], 3),
           strip: ''

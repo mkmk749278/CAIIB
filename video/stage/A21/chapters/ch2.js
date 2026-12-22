@@ -50,7 +50,7 @@
         return {
           kicker: 'FERA 1947',
           kickerColor: 'sky',
-          html: UI.svgFourDrawers(1, ['1939', '1947 ✓', '1973', '1999'], ['DIR', 'FERA Act', 'Criminal', 'FEMA']),
+          html: UI.svgFourDrawers(1, ['1939', '1947 ✓', '1973', '1999'], ['War Rules', 'FERA', 'Criminal', 'FEMA']),
           strip: ''
         };
       }
@@ -58,14 +58,14 @@
         return {
           kicker: 'FERA 1973',
           kickerColor: 'coral',
-          html: UI.svgFourDrawers(2, ['1939', '1947', '1973 ✓', '1999'], ['DIR', 'FERA', '1974', 'FEMA']),
+          html: UI.svgFourDrawers(2, ['1939', '1947', '1973 ✓', '1999'], ['War Rules', 'FERA', 'From 1974', 'FEMA']),
           strip: ''
         };
       }
       return {
         kicker: 'FEMA 1999',
         kickerColor: 'sage',
-        html: UI.svgFourDrawers(3, ['1939', '1947', '1973', '1999 ✓'], ['War', 'Act', 'Crim', '2000']),
+        html: UI.svgFourDrawers(3, ['1939', '1947', '1973', '1999 ✓'], ['War Rules', 'FERA', 'Criminal', 'From 2000']),
         strip: ''
       };
     }
@@ -112,7 +112,7 @@
           kicker: 'RBI Tools',
           kickerColor: 'sky',
           html: UI.svgThreeParty([
-            { top: '1', mid: 'Regs', bot: 'FEMA', color: '#78bce8', bg: '#183044' },
+            { top: '1', mid: 'Rulebooks', bot: 'Regulations', color: '#78bce8', bg: '#183044' },
             { top: '2', mid: 'Master', bot: 'Directions', color: '#62c79b', bg: '#173a2c' },
             { top: '3', mid: 'Circulars', bot: 'Banks', color: '#e8b05c', bg: '#2c2415' }
           ], 2),
@@ -182,7 +182,7 @@
         return {
           kicker: 'ss. 3–8',
           kickerColor: 'sky',
-          html: UI.svgFourDrawers(4, ['Dealing', 'Holding', 'Curr/Cap', 'Exports'], ['s. 3', 's. 4', 'ss. 5–6', 'ss. 7–8']),
+          html: UI.svgFourDrawers(4, ['Dealing', 'Holding', 'Cur. + Cap.', 'Exports'], ['s. 3', 's. 4', 'ss. 5–6', 'ss. 7–8']),
           strip: ''
         };
       }
@@ -299,7 +299,7 @@
       }
       if (s === 2) {
         return {
-          kicker: 'Extra &',
+          kicker: 'Extra Penalties',
           kickerColor: 'coral',
           html: `<div class="grid-2">` +
             UI.card('Continuing', '+ ₹5,000 / day', { hi: 'amber', valColor: 'amber' }) +

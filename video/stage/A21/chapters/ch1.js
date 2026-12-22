@@ -78,7 +78,7 @@
         kickerColor: 'sage',
         html: UI.calcScene('Reserve', [
           ['$6.2M × 3%', '$186,000'],
-          ['Status', 'Exact ✓']
+          ['Status', '3% Daily ✓']
         ], s === 2 ? 0 : 1, '$186,000 ✓', 'sage'),
         strip: '$186,000'
       };

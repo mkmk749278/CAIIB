@@ -6,7 +6,7 @@
   // 3.1 Compounding Process & Ceilings (327.5 – 372.0s) [N036–N040]
   scenes.push({
     chapter: 'Compounding',
-    kicker: '2024 &',
+    kicker: 'Compounding',
     start: 327.5,
     end: 372.0,
     beats: [334.64, 343.62, 351.18, 357.5, 363.22, 367.5],
@@ -45,7 +45,7 @@
         return {
           kicker: 'RBI Scope',
           kickerColor: 'sky',
-          html: UI.svgTwoPanel('left', 'RBI', 'All', 'Ex-3(a)', 's. 3(a)', 'Unauthorised', 'FX', '#62c79b', '#e67a68'),
+          html: UI.svgTwoPanel('left', 'RBI', 'All Others', 'Compounds', 's. 3(a)', 'Unauthorised', 'Forex Dealing', '#62c79b', '#e67a68'),
           strip: ''
         };
       }
@@ -53,7 +53,7 @@
         return {
           kicker: 'RBI Slabs',
           kickerColor: 'sky',
-          html: UI.svgFourDrawers(1, ['AGM', 'DGM', 'GM', 'CGM'], ['₹60L', '₹2.5cr', '₹5cr', '>₹5cr']),
+          html: UI.svgFourDrawers(1, ['AGM', 'DGM', 'GM', 'CGM'], ['Up to ₹60L', 'To ₹2.5 cr', 'To ₹5 cr', 'Above ₹5 cr']),
           strip: ''
         };
       }
@@ -61,7 +61,7 @@
         return {
           kicker: 'RBI Slabs',
           kickerColor: 'sage',
-          html: UI.svgFourDrawers(3, ['AGM', 'DGM', 'GM', 'CGM'], ['₹60L', '₹2.5cr', '₹5cr', '>₹5cr']),
+          html: UI.svgFourDrawers(3, ['AGM', 'DGM', 'GM', 'CGM'], ['Up to ₹60L', 'To ₹2.5 cr', 'To ₹5 cr', 'Above ₹5 cr']),
           strip: ''
         };
       }
@@ -118,7 +118,7 @@
       return {
         kicker: 'Not Compoundable',
         kickerColor: 'coral',
-        html: UI.svgFourDrawers(s === 3 ? 1 : 4, ['Repeat', 'No Sum', 's. 37A', 'AML'], ['<3Yr', 'No-Sum', 'Seize', 'AML']),
+        html: UI.svgFourDrawers(s === 3 ? 1 : 4, ['Repeat', 'No Amount', 's. 37A', 'Laundering'], ['In 3 Years', 'Can’t Count', 'Seized Assets', 'Suspected']),
         strip: ''
       };
     }
@@ -149,7 +149,7 @@
           kicker: 'Answers ✓',
           kickerColor: 'sage',
           html: UI.svgThreeParty([
-            { top: 'Q1 ✓', mid: '1939', bot: 'DIR', color: '#62c79b', bg: '#173a2c' },
+            { top: 'Q1 ✓', mid: '1939', bot: 'War Rules', color: '#62c79b', bg: '#173a2c' },
             { top: 'Q2 ✓', mid: 'RBI', bot: 's. 47', color: '#62c79b', bg: '#173a2c' },
             { top: 'Q3 ✓', mid: 'ED', bot: 's. 3(a)', color: '#62c79b', bg: '#173a2c' }
           ], 3),
@@ -159,7 +159,7 @@
       return {
         kicker: 'Core Rule',
         kickerColor: 'sage',
-        html: UI.svgTwoPanel(s === 5 ? 'left' : 'both', 'Timeline', '39/73/99', 'War/Civ', 'Split', 'Govt/RBI', 'Rules/Regs', '#e8b05c', '#62c79b'),
+        html: UI.svgTwoPanel(s === 5 ? 'left' : 'both', 'Timeline', '1939·73·99', 'War to Civil', 'Who Writes', 'Govt · RBI', 'Rules · Regulations', '#e8b05c', '#62c79b'),
         strip: ''
       };
     }

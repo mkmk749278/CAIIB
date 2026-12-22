@@ -37,7 +37,7 @@
         return {
           kicker: 'Old Books',
           kickerColor: 'coral',
-          html: UI.svgTwoPanel('left', 'Old Rules', 'Short', 'No-Trade', 'May 2026', 'Replaced', 'Gone', '#e67a68', '#62c79b'),
+          html: UI.svgTwoPanel('left', 'Old AD Two', 'No Trade', 'Short Licence', 'May 2026', 'New Rules', 'Old Gone', '#e67a68', '#62c79b'),
           strip: ''
         };
       }
@@ -55,7 +55,7 @@
       return {
         kicker: 'FFMCs',
         kickerColor: 'amber',
-        html: UI.svgTwoPanel('both', 'Fresh', 'Stopped', 'Stopped', 'Old', 'Cat-4', 'Renew ✓', '#e67a68', '#e8b05c'),
+        html: UI.svgTwoPanel('both', 'New FFMC', 'Stopped', 'No Fresh Licence', 'Existing', 'Category 4', 'Can Renew ✓', '#e67a68', '#e8b05c'),
         strip: ''
       };
     }
@@ -82,9 +82,9 @@
       }
       if (s === 1 || s === 2) {
         return {
-          kicker: 'Jul &',
+          kicker: 'Past Exams',
           kickerColor: 'amber',
-          html: UI.svgTwoPanel('both', 'Past Exam', 'AD-I', 'FX', 'Role', 'Trade/', 'Clearing', '#e8b05c', '#78bce8'),
+          html: UI.svgTwoPanel('both', 'AD-I Bank', 'Join How?', 'Four Conditions', 'Exchange', 'Trading +', 'Clearing Member', '#e8b05c', '#78bce8'),
           strip: ''
         };
       }
@@ -92,7 +92,7 @@
         return {
           kicker: '4 Criteria',
           kickerColor: 'sky',
-          html: UI.svgFourDrawers(1, ['₹500cr', 'Cap', 'NPA≤3%', 'Profit'], ['NW', 'Min', 'NPA', '3-Yr']),
+          html: UI.svgFourDrawers(1, ['₹500 cr', 'Capital', '3% or Less', 'Profit'], ['Net Worth', 'Prescribed Min', 'Net NPA', 'Last 3 Years']),
           strip: ''
         };
       }
@@ -100,14 +100,14 @@
         return {
           kicker: '4 Criteria',
           kickerColor: 'sage',
-          html: UI.svgFourDrawers(4, ['₹500cr', 'Cap', 'NPA≤3%', 'Profit'], ['NW', 'Buffer', 'NPA', '3-Yr']),
+          html: UI.svgFourDrawers(4, ['₹500 cr', 'Capital', '3% or Less', 'Profit'], ['Net Worth', 'With Buffer', 'Net NPA', 'Last 3 Years']),
           strip: ''
         };
       }
       return {
         kicker: 'Updated Rule',
         kickerColor: 'amber',
-        html: UI.svgTwoPanel('right', 'Older Lists', 'CRAR 10%', 'Outdated', 'Today', 'Min Capital', 'Buffer', '#e67a68', '#62c79b'),
+        html: UI.svgTwoPanel('right', 'Older Lists', 'CRAR 10%', 'Outdated', 'Today', 'Prescribed Min', 'With Buffer', '#e67a68', '#62c79b'),
         strip: ''
       };
     }
@@ -134,7 +134,7 @@
       }
       if (s === 1) {
         return {
-          kicker: 'AD-II Net',
+          kicker: 'Net Worth',
           kickerColor: 'sky',
           html: `<div class="grid-2">` +
             UI.card('Positive NW', '₹10cr', { big: true, hi: 'sage', valColor: 'sage' }) +
@@ -177,9 +177,9 @@
         kicker: 'Existing FFMCs',
         kickerColor: 'amber',
         html: UI.svgThreeParty([
-          { top: '1-Br', mid: '₹25L', bot: 'NW', color: '#78bce8', bg: '#183044' },
-          { top: 'Multi', mid: '₹50L', bot: 'NW', color: '#62c79b', bg: '#173a2c' },
-          { top: 'Turnover', mid: '₹10cr', bot: 'Floor', color: '#e8b05c', bg: '#2c2415' }
+          { top: '1 Branch', mid: '₹25L', bot: 'Net Worth', color: '#78bce8', bg: '#183044' },
+          { top: 'Many', mid: '₹50L', bot: 'Net Worth', color: '#62c79b', bg: '#173a2c' },
+          { top: 'Turnover', mid: '₹10 cr', bot: 'Yearly', color: '#e8b05c', bg: '#2c2415' }
         ], 3),
         strip: ''
       };
@@ -231,7 +231,7 @@
       return {
         kicker: 'Upgrade',
         kickerColor: 'sage',
-        html: UI.svgTwoPanel('right', 'Old', 'Buy Only', 'No-Sell', 'FxC', 'Buy/Sell', 'Books', '#e67a68', '#62c79b'),
+        html: UI.svgTwoPanel('right', 'Old', 'Buy Only', 'Franchisee', 'New', 'Buy + Sell', 'Correspondent', '#e67a68', '#62c79b'),
         strip: ''
       };
     }
@@ -282,7 +282,7 @@
         return {
           kicker: 'Common Mistake',
           kickerColor: 'coral',
-          html: UI.svgTwoPanel('right', 'Wrong Cap', '₹2 Lakh ✗', 'Unquant.', 'Correct Rule', '3× Sum ✓', '₹40L', '#e67a68', '#62c79b'),
+          html: UI.svgTwoPanel('right', 'Wrong Cap', '₹2 Lakh ✗', 'Amount Known', 'Correct Rule', '3× Sum ✓', '₹40L', '#e67a68', '#62c79b'),
           strip: ''
         };
       }
@@ -345,8 +345,8 @@
           kickerColor: 'amber',
           html: UI.svgThreeParty([
             { top: 'Q1', mid: 'AD-II', bot: 'Cap?' },
-            { top: 'Q2', mid: 'FFMC', bot: 'FxC?' },
-            { top: 'Q3', mid: 'Franch.', bot: 'Date?' }
+            { top: 'Q2', mid: 'FFMC', bot: 'Appoints?' },
+            { top: 'Q3', mid: 'Franchisee', bot: 'Till When?' }
           ], s < 1 ? 0 : (s === 1 ? 1 : 2)),
           strip: ''
         };
@@ -357,19 +357,19 @@
           kickerColor: 'sage',
           html: UI.svgThreeParty([
             { top: 'Q1 ✓', mid: '₹25L', bot: 'Trade', color: '#62c79b', bg: '#173a2c' },
-            { top: 'Q2 ✓', mid: 'No', bot: 'AD-I/II', color: '#62c79b', bg: '#173a2c' },
-            { top: 'Q3 ✓', mid: 'May 2028', bot: 'Sunset', color: '#62c79b', bg: '#173a2c' }
+            { top: 'Q2 ✓', mid: 'No', bot: 'Only AD-I, II', color: '#62c79b', bg: '#173a2c' },
+            { top: 'Q3 ✓', mid: 'May 2028', bot: 'Last Date', color: '#62c79b', bg: '#173a2c' }
           ], 3),
           strip: ''
         };
       }
       return {
-        kicker: '2026 in',
+        kicker: 'What Changed',
         kickerColor: 'sage',
         html: UI.svgThreeParty([
-          { top: 'Licences', mid: 'Perpetual', bot: '3-Lane', color: '#78bce8', bg: '#183044' },
+          { top: 'Licences', mid: 'Perpetual', bot: '3 Lanes', color: '#78bce8', bg: '#183044' },
           { top: 'AD-II', mid: '₹25L', bot: 'Trade', color: '#e8b05c', bg: '#2c2415' },
-          { top: 'Agents', mid: 'FxC', bot: 'Agents', color: '#62c79b', bg: '#173a2c' }
+          { top: 'Agents', mid: 'New', bot: 'Correspondent', color: '#62c79b', bg: '#173a2c' }
         ], s === 5 ? 1 : 3),
         strip: ''
       };
