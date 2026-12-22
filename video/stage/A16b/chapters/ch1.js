@@ -95,7 +95,7 @@
         return {
           kicker: inHold ? 'Your Call' : 'Plan 2',
           kickerColor: 'amber',
-          html: UI.svgTwoPanel('both', '1', '20%', 'Start-up', '2', '₹5L', 'US Rent', '#62c79b', '#e8b05c'),
+          html: UI.svgTwoPanel('both', '1', '20%', 'Start-up', '2', '₹5L', 'US Rent', '#38bdf8', '#e8b05c'),
           strip: '',
           stripHi: 'amber'
         };

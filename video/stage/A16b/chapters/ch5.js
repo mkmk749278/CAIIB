@@ -104,7 +104,7 @@
         return {
           kicker: 'Cash Rule',
           kickerColor: 'coral',
-          html: UI.svgTwoPanel('both', 'A', 'Up to', '₹50k', 'B', 'Below', '<₹50k', '#e67a68', '#62c79b'),
+          html: UI.svgTwoPanel('both', 'A', 'Up to', '₹50k', 'B', 'Below', '₹50k', '#38bdf8', '#e8b05c'),
           strip: '',
           stripHi: 'coral'
         };
@@ -313,7 +313,7 @@
         return {
           kicker: 'Opening',
           kickerColor: 'amber',
-          html: UI.svgTwoPanel('both', '1', '20% Stake', 'US Start-up', '2', '₹5L Loan', 'US Rent', '#62c79b', '#e8b05c'),
+          html: UI.svgTwoPanel('both', '1', '20% Stake', 'US Start-up', '2', '₹5L Loan', 'US Rent', '#38bdf8', '#e8b05c'),
           strip: 'Both Fine?',
           stripHi: 'amber'
         };

@@ -163,13 +163,13 @@
         return { kicker: 'Q1 ✓', kickerColor: 'sage', html: `<div class="row-3">` + UI.card('Interest', '0% Free', { hi: 'sage', valColor: 'sage' }) + UI.card('Period', '≥ 1 Year', { hi: 'amber', valColor: 'amber' }) + UI.card('Account', 'NRO', { hi: 'sky', valColor: 'sky' }) + `</div>`, strip: '0% · ≥1 Yr · NRO', stripHi: 'sage' };
       }
       if (s === 2 || (inHold && t < 1117)) {
-        return { kicker: 'Q2', kickerColor: 'amber', html: `<div class="row-3">` + UI.card('1', 'Shares = Cap', { hi: 'sky' }) + UI.card('2', 'Bank Loan?', { hi: 'amber' }) + UI.card('3', 'Med > $250k', { hi: 'sky' }) + `</div>`, strip: '', stripHi: 'amber' };
+        return { kicker: 'Q2', kickerColor: 'amber', html: `<div class="row-3">` + UI.card('1', 'Shares = Cap', { hi: 'sky' }) + UI.card('2', 'Bank Loan', { hi: 'sky' }) + UI.card('3', 'Med > $250k', { hi: 'sky' }) + `</div>`, strip: '', stripHi: 'amber' };
       }
       if (s === 3) {
         return { kicker: 'Q2 ✓', kickerColor: 'sage', html: `<div class="row-2">` + UI.card('True', '1 and 3 ✓', { big: true, hi: 'sage', valColor: 'sage' }) + UI.card('False', 'No Bank Credit', { hi: 'coral', valColor: 'coral' }) + `</div>`, strip: '1 & 3 Only', stripHi: 'sage' };
       }
       if (s === 4 || (inHold && t < 1139)) {
-        return { kicker: 'Q3', kickerColor: 'amber', html: `<div class="row-3">` + UI.card('A', 'London', { hi: 'sky' }) + UI.card('B', 'Moscow', { hi: 'amber' }) + UI.card('C', 'Tokyo', { hi: 'sky' }) + `</div>`, strip: '', stripHi: 'amber' };
+        return { kicker: 'Q3', kickerColor: 'amber', html: `<div class="row-3">` + UI.card('A', 'London', { hi: 'sky' }) + UI.card('B', 'Moscow', { hi: 'sky' }) + UI.card('C', 'Tokyo', { hi: 'sky' }) + `</div>`, strip: '', stripHi: 'amber' };
       }
       if (s === 5) {
         return { kicker: 'Q3 ✓', kickerColor: 'sage', html: `<div class="row-2">` + UI.card('Answer', 'Moscow ✓', { big: true, hi: 'sage', valColor: 'sage' }) + UI.card('Rule', 'Russia / CIS Full', { hi: 'sky', valColor: 'sky' }) + `</div>`, strip: 'Russia · Iran · CIS', stripHi: 'sage' };
@@ -181,7 +181,7 @@
         return { kicker: 'Q4 ✓', kickerColor: 'sage', html: `<div class="row-2">` + UI.card('Haj Cash', 'Full', { hi: 'sage', valColor: 'sage' }) + UI.card('Or Limit', 'Haj Comm', { hi: 'sky', valColor: 'sky' }) + `</div>`, strip: '', stripHi: 'sage' };
       }
       if (s === 8 || inHold) {
-        return { kicker: 'Q5', kickerColor: 'amber', html: `<div class="row-3">` + UI.card('A', 'Mo XBRL', { hi: 'coral' }) + UI.card('B', 'Mo CIMS', { hi: 'coral' }) + UI.card('C', 'Daily CIMS', { hi: 'amber' }) + `</div>`, strip: '', stripHi: 'amber' };
+        return { kicker: 'Q5', kickerColor: 'amber', html: `<div class="row-3">` + UI.card('A', 'Mo XBRL', { hi: 'sky' }) + UI.card('B', 'Mo CIMS', { hi: 'sky' }) + UI.card('C', 'Daily CIMS', { hi: 'sky' }) + `</div>`, strip: '', stripHi: 'amber' };
       }
       return { kicker: 'Q5 ✓', kickerColor: 'sage', html: `<div class="row-2">` + UI.card('Answer', 'Daily CIMS ✓', { big: true, hi: 'sage', valColor: 'sage' }) + UI.card('Due', 'Next Day · Nil', { hi: 'sky', valColor: 'sky' }) + `</div>`, strip: 'Daily on CIMS', stripHi: 'sage' };
     }

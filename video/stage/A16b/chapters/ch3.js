@@ -15,7 +15,7 @@
         return {
           kicker: 'Shares Abroad',
           kickerColor: 'amber',
-          html: UI.svgTwoPanel('both', 'A', 'RBI', 'Debt', 'B', 'Govt', 'Shares', '#38bdf8', '#e8b05c'),
+          html: UI.svgTwoPanel('both', 'A', 'RBI', 'Shares?', 'B', 'Govt', 'Shares?', '#38bdf8', '#e8b05c'),
           strip: '',
           stripHi: 'amber'
         };
@@ -171,7 +171,7 @@
           kicker: 'Property Business?',
           kickerColor: 'amber',
           html: `<div class="row-2">` +
-            UI.card('LRS Funds', 'Property Biz', { hi: 'coral', valColor: 'coral' }) +
+            UI.card('LRS Funds', 'Property Biz', { hi: 'sky', valColor: 'sky' }) +
             UI.card('Allowed?', '?', { big: true, hi: 'amber', valColor: 'amber' }) +
             `</div>`,
           strip: ''
@@ -245,7 +245,7 @@
         return {
           kicker: 'Loan',
           kickerColor: 'amber',
-          html: UI.svgThreeParty('Mom', 'NRO', 'Son', '₹5L', '?'),
+          html: UI.svgThreeParty('Mom', 'Loan?', 'Son', '₹5L', '?'),
           strip: '',
           stripHi: 'amber'
         };
@@ -343,7 +343,7 @@
           kicker: 'Check 2',
           kickerColor: 'amber',
           html: `<div class="row-2">` +
-            UI.card('₹5L Loan', 'US Rent', { hi: 'coral', valColor: 'coral' }) +
+            UI.card('₹5L Loan', 'US Rent', { hi: 'sky', valColor: 'sky' }) +
             UI.card('Allowed?', '?', { big: true, hi: 'amber', valColor: 'amber' }) +
             `</div>`,
           strip: ''
