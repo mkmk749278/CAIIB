@@ -902,12 +902,14 @@ are OFL; ElevenLabs takes only from the paid plan; nothing copied from coaching 
 - **What we have (owner, 2026-12-22: "every repo has to know what's actually we have").** The one list is in Drive `Radar/where_we_are.md`, COMMON section, which every
   project's session prints with `scripts/radar.sh pull`: accounts, server, runners, phone, and which set-up fits which job. Never copied into a public repo. Until this day
   the pull came back empty without a word, because the environment's `GDRIVE_CLIENT_*` belonged to another token; CAIIB's script now uses the key inside the token and stops loudly.
-- **Phone worker v3, design (2026-12-22; build after reading v2, whose only copy was on the phone).** Why: v2 runs one job at a time, so a 500 MB film download holds up the
-  message that wakes a session, long caption runs sit in a second window by hand, and a lost Drive sign-in stops everything silently.
-  Two lanes in one script kept in git: *quick* (`notify_claude`, `ping`, `gh_workflow`, every 20 s) and *heavy* (`fetch_*`, `upload_vo`, one YouTube download at a time: more
-  gets the phone throttled), with the upload running beside the next download. A job is claimed by moving it `pending/` → `running/`; a restart puts its own unfinished jobs back.
-  Each lane keeps its own copy of the Drive settings. Drive is tested every round: a failure sends a phone notification and pauses, never "busy". New job `fetch_captions` with a
-  list file, so no more hand-pasted lines. Old job files keep working, for all repos. (From Gemini's proposal: lanes, claiming, separate upload, sign-in alert. Left out: Wi-Fi rules, unless the owner asks.)
+- **Phone worker v3 (built 2026-12-22): `tools/phone/studio_worker.sh`, installed with `tools/phone/install_worker.sh <commit>`.** Why: v2 ran one job at a time, so a big film
+  download held up the message that wakes a session; a lost Drive sign-in stopped every project silently; and a second wake-up within 5 minutes was marked done without being sent.
+  Two lanes: *quick* (`notify_claude`, `ping`, `gh_workflow`, every 20 s) and *heavy* (`fetch_*`, `upload_vo`: one YouTube download at a time, more gets the phone throttled).
+  A job is claimed by moving it `pending/` → `running/`; after a restart unfinished jobs go back, except a workflow start (it may have run: → `failed/`, look before repeating).
+  Each lane has its own copy of the Drive settings; Drive is tested every round and the phone gets one alert when it refuses. A second wake-up waits its turn. Old job files work unchanged.
+  Which projects it serves and where their files go: Drive `Studio-Queue/worker/routes.tsv` (private, never in this public repo); a change there needs the installer line again.
+  New job: `{"action":"fetch_captions","repo":"CAIIB","slug":"abm","list":"research/abm/…tsv","dest":"ABM/_downloads/…"}`; it takes 10 videos at a time and gives way to film jobs.
+  Not taken from Gemini's proposal: a separate uploader (each project's script uploads its own), tmux windows, Wi-Fi rules.
 - **Phone Drive repair (2026-12-22):** `curl -sL …/main/tools/drive/termux_fix_drive.sh | bash` copies a working sign-in on the phone (Margin of Error's, on our own Google
   key) into the broken `creator` remote, or signs in again through our own key. The studio worker uses the same remote, so a lost sign-in stops every project's jobs.
 - **Phone lost its Drive sign-in (2026-12-22):** "empty token found" on every upload while the script said YouTube was busy. The script now tests Drive first, signs in
