@@ -20,6 +20,8 @@ ok('36 min without a start (limit reached): next Gemini', gives(pool.decide(J, s
 J['e'] = job(T + 37 * MIN); ok('the silent one rests, a new job skips it', gives(pool.decide(J, s, T + 38 * MIN)), [('e', '3')])
 J['a']['answered'] = J['e']['answered'] = T + 50 * MIN; pool.decide(J, s, T + 51 * MIN)
 J['f'] = job(T + 160 * MIN); ok('after its rest it works again', gives(pool.decide(J, s, T + 161 * MIN)), [('f', '1')])
+s = state('1'); J = {'a': job(T), 'b': job(T + 1)}; pool.decide(J, s, T + 2); s['geminis']['1']['rest'] = T + 200 * MIN; J['b']['answered'] = T + 9; J['c'] = job(T + 10)
+ok('an answer ends the rest', gives(pool.decide(J, s, T + 5 * MIN)), [('c', '1')])
 s = state('1', '2'); J = {'a': job(T)}; pool.decide(J, s, T); J['a']['working'] = T + 5 * MIN
 ok('working 80 min: leave it', gives(pool.decide(J, s, T + 85 * MIN)), [])
 ok('silent 91 min after its last working note: move on', gives(pool.decide(J, s, T + 96 * MIN)), [('a', '2')])

@@ -101,7 +101,8 @@ def decide(jobs, st, now):
         j, h = jobs.get(k), held[k]
         if not j: held.pop(k); continue
         if j['answered'] > j['asked']:
-            held.pop(k); G[h['g']]['free_at'] = now; G[h['g']]['jobs'] = G[h['g']].get('jobs', 0) + 1; st['last'][k] = h['g']
+            held.pop(k); G[h['g']]['rest'] = 0; G[h['g']]['free_at'] = now  # an answer shows it is awake: no more rest
+            G[h['g']]['jobs'] = G[h['g']].get('jobs', 0) + 1; st['last'][k] = h['g']
             acts.append(('done', k, h['g'])); continue
         if j['asked'] > h['asked']:  # a new round of the same request: same Gemini, clock starts again
             h.update(asked=j['asked'], given=now, tried=[]); acts.append(('give', k, h['g']))
