@@ -7,6 +7,10 @@ If the next lesson's stage audio (`BFM/<id>/stage/master.wav` + `words.json`) is
 on tracking PR #244 instead, so Claude builds the audio first.
 
   python3 tools/stage/start_next.py --done A00
+  python3 tools/stage/start_next.py --start A19b   # another lesson beside the ones in work
+
+Several lessons are built side by side (three Geminis, owner 2026-12-22): --done starts the first lesson after it
+that nobody has started, so each finished video brings in one new one.
 """
 import argparse, glob, os, subprocess, sys, tempfile
 from datetime import datetime, timedelta, timezone
@@ -51,26 +55,35 @@ def tell_claude(text):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument('--done', required=True)
+    g = ap.add_mutually_exclusive_group(required=True)
+    g.add_argument('--done')
+    g.add_argument('--start')
     a = ap.parse_args()
     ids = order()
-    if a.done not in ids or ids.index(a.done) == len(ids) - 1:
-        print(f'no next lesson after {a.done}')
-        return
-    nxt = ids[ids.index(a.done) + 1]
-    if 'to_gemini.md' in ls(f'_gemini/handoff/STAGE_{nxt}'):
-        print(f'{nxt}: already started (handoff exists); nothing sent')
-        return
+    started = lambda i: 'to_gemini.md' in ls(f'_gemini/handoff/STAGE_{i}')
+    if a.start:
+        if a.start not in ids or started(a.start):
+            print(f'{a.start}: not in ORDER.txt, or already started; nothing sent')
+            return
+        nxt = a.start
+    else:
+        later = ids[ids.index(a.done) + 1:] if a.done in ids else []
+        nxt = next((i for i in later if not started(i)), None)
+        if not nxt:
+            print(f'no lesson left to start after {a.done}')
+            return
     have = ls(f'BFM/{nxt}/stage')
     if 'master.wav' not in have or 'words.json' not in have:
-        tell_claude(f'[STAGE-NEXT] {a.done} is mastered. Next is {nxt}, but its stage audio '
+        tell_claude(f'[STAGE-NEXT] {a.done or "(start)"} is mastered. Next is {nxt}, but its stage audio '
                     f'(BFM/{nxt}/stage/master.wav + words.json) is not in Drive. Claude: build it, then start {nxt}.')
         print(f'{nxt}: stage audio missing; Claude told on the tracking PR')
         return
     ist = (datetime.now(timezone.utc) + timedelta(hours=5, minutes=30)).strftime('%Y-%m-%d %H:%M IST')
+    why = (f'{a.done} is finished (1080p master rendered, `_gemini/stage_reports/{a.done}/DONE.md`).' if a.done
+           else 'Other lessons are in work beside this one; build only this one.')
     req = f"""# [GEMINI-HANDOFF] {REPO} STAGE {nxt} r1: new lesson · from GitHub, {ist}
 
-{a.done} is finished (1080p master rendered, `_gemini/stage_reports/{a.done}/DONE.md`). Start the next lesson, **{nxt}**,
+{why} Start the lesson **{nxt}**,
 by the skill `caiib-class-visual-direction`.
 
 ## Inputs
@@ -95,7 +108,8 @@ by the skill `caiib-class-visual-direction`.
     print(f'{nxt}: brief {url}')
     refresh_quietly()
     send_wake(f'STAGE {nxt} r1 stage-visuals', f'STAGE {nxt} (r1) stage-visuals', url)  # the stage Gemini acts only on 'stage-visuals' (A11b, A12: 'new lesson' mails were skipped)
-    tell_claude(f'[STAGE-NEXT] {a.done} mastered; Gemini started on {nxt} (brief: {url}).')
+    if a.done:
+        tell_claude(f'[STAGE-NEXT] {a.done} mastered; Gemini started on {nxt} (brief: {url}).')
 
 
 if __name__ == '__main__':
