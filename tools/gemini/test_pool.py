@@ -41,6 +41,7 @@ ok('and waits there, no second email', gives(pool.decide(J, s, T + 500 * MIN)), 
 s = state('1', '2'); J = {'a': job(T)}; s['tried'] = {'a': ['1', '2', '1', '2']}
 ok('four tries: Claude is told', pool.decide(J, s, T), [('stuck', 'a', '')]); ok('once', pool.decide(J, s, T + 1), [])
 f = lambda p, t: dict(Path=p, t=t, ID=p); r = lambda fs, **k: {(x[0], x[1]): (x[2], bool(x[4]), bool(x[6])) for x in pool.requests_in(fs, **k)}
+ok('an add-on to a plain request is answered by its next part', r([f('P/to_gemini.md', 1), f('P/from_gemini_P_r1.docx', 2), f('P/to_gemini_add1.md', 3), f('P/from_gemini_P_r1_part2.docx', 4)]), {('P', 'to_gemini.md'): (3, True, False)})
 ok('film files', r([f('t/handoff/to_gemini_audio.md', 5), f('t/handoff/from_gemini_feel.docx', 9), f('t/handoff/to_gemini_feel.md', 3), f('t/handoff/to_gemini_feel_add1.md', 6), f('m/handoff/to_gemini.md', 4), f('m/handoff/from_gemini.docx', 3), f('m/handoff/working_G2.md', 5)]),
    {('t/handoff', 'to_gemini_audio.md'): (5, False, False), ('t/handoff', 'to_gemini_feel.md'): (6, True, False), ('m/handoff', 'to_gemini.md'): (4, False, True)})
 ok('CAIIB answers with a round', r([f('ABM/to_gemini.md', 4), f('ABM/from_gemini_ABM_r6.md.docx', 7)]), {('ABM', 'to_gemini.md'): (4, True, False)})
