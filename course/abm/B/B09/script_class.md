@@ -1,6 +1,6 @@
 # B09 · "Who Is Supposed to Do This?" · CLASS EDITION (r1, with cue sheet)
 
-- Status: **c1 (22 Dec 2026)** · Gemini r1, read in full and corrected by Claude (cues moved under their lines, pauses added, names changed)
+- Status: **c1.1 LOCKED (22 Dec 2026)** · blind listening r1 9/8/9/9, every fix made · · Gemini r1, read in full and corrected by Claude (cues moved under their lines, pauses added, names changed)
 
 - Syllabus: B3.5: task, position, job and role; job analysis; Role Analysis Technique; Pareek's ten role stresses.
 
@@ -57,7 +57,7 @@ N012 · Let us test that right now with a quick check. Suppose Narmada Bank open
 N013 · That single seat for one person is a position. Only when you group all similar agricultural loan officer seats across branches do you call it a job.
 > 1 N: Answer reveal: Position (one seat, one person)
 
-N014 · Think back to the cash counter in Coimbatore. If the bank adds two more routine counter tasks at the same level to that officer's seat, is that job enlargement or job enrichment?
+N014 · Before we move ahead, one quick question from last class, from the cash counter in Coimbatore. If the bank adds two more routine counter tasks at the same level to that officer's seat, is that job enlargement or job enrichment?
 > 1 N: Recall bridge to B08b: Enlargement vs Enrichment · H: 5 s
 
 N015 · Job enlargement — horizontal loading at the same level. Adding decision authority and deeper ownership would be vertical loading, or job enrichment.
@@ -144,11 +144,11 @@ N039 · In step four, the agreed purpose, activities, and mutual expectations ar
 N040 · Notice RAT's real payoff: instead of a top-down manual nobody reads, RAT clarifies expectations and obligations face to face, strengthening communication, collaboration, and team effectiveness.
 > 1 N: Advantage banner: clarifies expectations & obligations, boosts communication and team effectiveness
 
-N041 · Quick check on a new scene. Two relationship managers and a credit analyst in a newly merged corporate desk keep duplicating borrower calls and blaming each other for missed covenants. Which intervention directly resolves their overlapping expectations?
-> 1 N: Fresh check card: newly merged corporate credit cell · H: 5 s
+N041 · Quick check on a new scene. Two relationship managers and a credit analyst share a newly merged corporate desk. They already agree on why the desk exists and who does which task. Yet each feels the others never deliver what is needed on time. Which of the four steps must they sit down and do now?
+> 1 N: Fresh check card: merged corporate desk · which of the four RAT steps? · H: 7 s
 
-N042 · Role Analysis Technique. Putting the focal role and role set in one room to agree on activities and mutual expectations produces a shared role profile and stops the blame game.
-> 1 N: Answer reveal: Role Analysis Technique (RAT)
+N042 · Step three, mutual expectations. Purpose was step one and activities were step two, and those are settled. Now each one says what they need from the others, and hears what the others need from them.
+> 1 N: Answer reveal: Step 3 · mutual expectations
 
 ## Pareek's Ten Role Stresses — Nandita's First Month in Four Groups
 
@@ -166,10 +166,10 @@ N045 · Week one opens with the feeling of I don't know. Nobody tells Nandita he
 N046 · When a role occupant lacks clarity about what is expected, where authority starts and stops, or how performance is judged, Pareek calls it role ambiguity.
 > 1 N: Definition: Lack of clarity about role expectations, scope, and evaluation
 
-N047 · Check yourself on a fresh scene. A bank moves an experienced operations officer into a brand-new digital partnerships desk, hands over a laptop, and never explains her approval powers or targets. Which stress is she facing?
-> 1 N: Fresh check card: new digital lending vertical · H: 5 s
+N047 · Check yourself on a fresh scene. A bank moves an experienced operations officer into a brand-new digital partnerships desk, hands over a laptop, and leaves her alone with it. She is anxious every morning. What would end this stress: a bigger team, a training course, or a written page with her powers and targets?
+> 1 N: Fresh check card: bigger team · training course · written powers and targets · H: 6 s
 
-N048 · Role ambiguity — pure lack of clarity about expectations, authority, and evaluation criteria.
+N048 · The written page. She has the skill and nobody is overloading her. What she lacks is clarity about expectations, authority, and how she is judged. That is role ambiguity.
 > 1 N: Answer reveal: Role Ambiguity
 
 ## Group Two — They Pull Me Two Ways (REC · IRD · SRD)
@@ -206,7 +206,7 @@ N057 · First, audit season arrives on top of monthly deposit targets, KYC remed
 N058 · Pause for an important exam watch-out here. In Pareek's actual framework, too many expectations is role overload, while conflicting expectations from different people is role expectation conflict.
 > 1 N: Exam watch-out callout: 'Too many expectations' -> RO in Pareek; watch options for REC
 
-N059 · So if a question says too many expectations and offers role overload, pick role overload. Only if the stem pairs it with competing people to please — or leaves role overload off the options — should you look at role expectation conflict.
+N059 · So if a question says too many expectations and offers role overload, pick role overload. Only if the question speaks of competing people to please, or leaves role overload off the options, should you look at role expectation conflict.
 > 1 N: Decision rule card: RO if offered; check for competing senders if REC is keyed
 
 N060 · Second, Nandita is told to double gold-loan turnaround speed, yet her branch has no approved appraiser and two slow terminals that freeze every afternoon. Missing external support — people, tools, budget, or information — is resource inadequacy.

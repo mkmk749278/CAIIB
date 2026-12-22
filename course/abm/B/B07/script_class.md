@@ -1,6 +1,6 @@
 # B07 · "Diversity at Work, and a Safe Workplace: Who and Where" · CLASS EDITION (r2, with cue sheet)
 
-- Status: **c2 (22 Dec 2026)** · blind listening r1 7/8/9/8, every fix made · · Claude read every line against the Act: dense lists loosened, section 3 and IPC 354A / 354 against BNS 75 / 74 now spoken (the section number is what past exams ask most); base: Gemini r2
+- Status: **c2.1 LOCKED (22 Dec 2026)** · blind listening r2 9/8/9/9 · · blind listening r1 7/8/9/8, every fix made · · Claude read every line against the Act: dense lists loosened, section 3 and IPC 354A / 354 against BNS 75 / 74 now spoken (the section number is what past exams ask most); base: Gemini r2
 
 - Plan: gemini_ABM_PLAN_B_r1.md §B07 + B_status.md + gemini_ABM_DEPTH_BD_r1.md. Course order: B06 → B07 → B07b → B08.
 
@@ -166,7 +166,7 @@ N043 · Next, what behaviour counts as sexual harassment? Any unwelcome physical
 N044 · It also covers showing pornography, or any other unwelcome physical, verbal, or non-verbal conduct of a sexual nature, whether direct or implied.
 > 1 N: "s. 2(n) contd.: showing pornography · any other unwelcome physical/verbal/non-verbal sexual conduct" [F6]
 
-N045 · Workplace circumstances count too, such as an implied or explicit promise of preferential treatment, or a threat of harm to her present or future job status.
+N045 · It also covers pressure tied to such conduct, like promising her special favour in her job, or threatening harm to her present or future career.
 > 1 N: "s. 3(2) quid pro quo: promise of preferential treatment · threat to employment status" [F6]
 
 N046 · They also include interfering with her work to create an intimidating or hostile environment, or humiliating treatment likely to affect her health or safety.
@@ -190,7 +190,7 @@ N050 · Now comes Kavya's big question: where does her file go? Should she just 
 N051 · An informal chat alone is not enough. The Act has two committees, and one number decides between them: ten workers.
 > 1 N: "Two-tier system: read s. 4 (IC) and s. 6 (LC) together" [F7]
 
-N052 · Every employer must set up an Internal Committee by a written order, and where offices sit at different places, at every office or administrative unit. That is section four.
+N052 · At any workplace with ten or more workers, the employer must set up an Internal Committee by a written order. If offices sit at different places, it is one at every office or administrative unit. That is section four.
 > 1 G: left gate "Internal Committee (s. 4): written order at each office/unit (≥10 workers)" [F7]
 
 N053 · What if a small rural branch has fewer than ten workers, so no Internal Committee exists? Is that branch exempt from the law? Think for a moment.
@@ -280,7 +280,7 @@ N080 · Yes to both. Trainees are explicitly covered as employees, and the Act e
 > 1 N: "Case Q2: Yes to both ✓ (s. 2(f) trainee · s. 2(o)(v) employer-provided transport)" [F6]
 
 N081 · Question three. Which committee must hear Meghna's complaint, and give both reasons why?
-> 1 N: "Case Q3: Nashik (6 staff) + complaint against Branch Manager → which committee & why?" · H: 6 s
+> 1 N: "Case Q3: Nashik (6 staff) + complaint against Branch Manager → which committee & why?" · H: 8 s
 
 N082 · The district's Local Committee, for two reasons. The Nashik branch has fewer than ten workers. And Sandeep manages that branch, so he counts as the employer.
 > 1 N: "Case Q3: District Local Committee ✓ (s. 6: <10 workers AND against employer s. 2(g))" [F7] [F13]
@@ -288,7 +288,7 @@ N082 · The district's Local Committee, for two reasons. The Nashik branch has f
 N083 · Question four. Within how many days must the block Nodal Officer forward Meghna's complaint to the Local Committee?
 > 1 N: "Case Q4: block Nodal Officer forwarding deadline?" · H: 5 s
 
-N084 · Within seven days. The Nodal Officer must send it on to the Local Committee within seven days, so keep that number.
+N084 · Within seven days. Once the block Nodal Officer receives the complaint, it must reach the Local Committee within seven days.
 > 1 N: "Case Q4: 7 days ✓ (s. 6(2))" [F7]
 
 ## Quick Four-Question Exam Round
