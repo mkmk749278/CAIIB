@@ -207,7 +207,7 @@
     const isNeutral = side === 'neutral';
     const lc = isNeutral ? (lCol || '#78bce8') : (lCol || '#e67a68');
     const rc = isNeutral ? (rCol || '#78bce8') : (rCol || '#62c79b');
-    const lFill = isNeutral ? '#18252b' : (side === 'left' ? '#3f201b' : (side === 'both' ? '#173347' : '#18252b'));
+    const lFill = isNeutral ? '#18252b' : (side === 'left' ? (lc === '#62c79b' ? '#173a2c' : '#3f201b') : (side === 'both' ? '#173347' : '#18252b'));
     const lStroke = isNeutral ? '#78bce8' : (side === 'left' ? lc : (side === 'both' ? '#78bce8' : '#2e424c'));
     const rFill = isNeutral ? '#18252b' : (side === 'right' ? '#173a2c' : (side === 'both' ? '#3b2d17' : '#18252b'));
     const rStroke = isNeutral ? '#78bce8' : (side === 'right' ? rc : (side === 'both' ? '#e8b05c' : '#2e424c'));
