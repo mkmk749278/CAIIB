@@ -1,6 +1,6 @@
 # A11 · "Ten Loans in a Row, or Three Outages a Day? Binomial and Poisson Distributions" · CLASS EDITION (r2, with cue sheet)
 
-- Status: **c1.1 (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_A11_r1.md`), corrected by Claude; every sum checked · blind listening r1: 7 / 8 / 9 / 8.5, fixed; r2 asked
+- Status: **c1.2 LOCKED (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_A11_r1.md`), corrected by Claude; every sum checked · blind listening r1: 7 / 8 / 9 / 8.5, fixed; r2: 9 / 8.5 / 9 / 8.5
 - Syllabus: A6.6 and A6.7. Facts with opened sources: `gemini_ABM_SCRIPT_A11_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module A · May / June 2027".
 - Story: Gomti Bank, Lucknow (illustrative), as in A01 and A02; case: Mahakoshal Bank, Jabalpur: Sudhakar, Nidhi, Arjun.
@@ -33,7 +33,7 @@ N005 · Those two branch problems introduce the two most tested discrete probabi
 
 ## Part 1 · The Binomial Distribution: Conditions and Probability Formula
 
-N006 · Let us start with Alka's fixed loan batch and lock down the four conditions a Binomial setting must satisfy, remembered cleanly by the letters B, I, N, S.
+N006 · Let us start with Alka's fixed loan batch and set out the four conditions a Binomial setting must satisfy, remembered cleanly by the letters B, I, N, S.
 
 > 1 C: "BINS Card: Binary · Independent · Number fixed (n) · Same probability (p)"
 
@@ -367,7 +367,7 @@ N087 · With lambda equal to one, P of zero is simply e to the minus one, which 
 
 ## Part 4 · Shape Card: Skewness and Kurtosis of Binomial and Poisson
 
-N088 · Before we test everything in a branch audit, past exams also ask the shape of these two curves. A Poisson curve is highest near lambda. Four short formulas give the rest: skewness and kurtosis.
+N088 · Before we test everything in a branch audit, past exams also ask how these two curves are shaped. A Poisson curve is highest near its average, lambda. Two measures tell us more: skewness, how far a curve leans, and kurtosis, how sharp its peak is. Each curve has one short formula for each.
 
 > 1 C: "Shape Card: Binomial vs Poisson Skewness & Kurtosis"
 
@@ -471,7 +471,7 @@ N112 · Skewness equals q minus p divided by the square root of n p q, and it eq
 
 > 1 G: "Skewness = (q − p) ÷ √(npq); equals 0 when p = 0.50"
 
-N113 · Before we close today's notebook, take a moment to recall the four core rules we built today.
+N113 · Before we close today's notebook, recall four things: the Binomial conditions and spread, the Binomial mode, the Poisson mean and its scaling, and the bridge from Binomial to Poisson.
 
 > 1 C: "Closing recall: 4 core rules of A11" · H: 12 s
 
@@ -479,7 +479,7 @@ N114 · Binomial needs fixed n independent yes-or-no trials with Variance smalle
 
 > 1 G: "4 core rules recapped"
 
-N115 · The near miss is picking four point five as the Binomial mode for eight trials at half probability, or forgetting P of zero inside an at-most Poisson sum—never let either cost you a mark.
+N115 · Watch two slips: picking four point five as the Binomial mode for eight trials at half probability, and forgetting P of zero inside an at-most Poisson sum.
 
 > 1 C: "Near-miss watch: Floor non-integer mode (4.5 → 4) | Always include P(0)"
 

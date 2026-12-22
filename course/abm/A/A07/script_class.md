@@ -1,6 +1,6 @@
 # A07 · "How Wide Is the Wobble: Standard Deviation, Variance, and Coefficient of Variation" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1.2 (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_A07_r1.md`), corrected by Claude; every sum checked · blind listening r1, r2: 7 / 7 / 9 / 7.5, fixed; r3 asked
+- Status: **c1.3 LOCKED (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_A07_r1.md`), corrected by Claude; every sum checked · blind listening r1, r2: 7 / 7 / 9 / 7.5, fixed; r3: 9 / 9 / 9.5 / 9
 - Syllabus: A3.10. Facts with opened sources: `gemini_ABM_SCRIPT_A07_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module A · May / June 2027".
 - Story: Gomti Bank, Lucknow (illustrative), as in A01 and A02; case: Vedavati Bank, Kadapa: Prakash, Meenakshi, Arvind, Jyoti.
@@ -18,7 +18,7 @@ N002 · Now Kalpana lays two collection reports side by side on Alka's desk. Luc
 
 > 1 N: "Previous homework check: Open-ended top class breaks Range (no max), but QD = (Q₃ − Q₁) ÷ 2 still works ✓"
 
-N003 · Today you will learn how to measure spread accurately using variance and standard deviation — both for a short list of figures and for a grouped table, pressing every key on a basic calculator with no square button — how shifting or scaling branch numbers changes spread, and how the coefficient of variation settles Kalpana's two-branch steadiness contest.
+N003 · Today you will learn to measure spread with variance and standard deviation on a basic calculator, for a short list of figures and for a grouped table. Then we will see what happens to the spread when every figure is shifted or scaled, and the coefficient of variation will settle Kalpana's two-branch contest.
 
 > 1 M: 4-branch lesson map — "Ungrouped SD & Variance" · "Grouped Table SD" · "Zero SD, Shift & Scale" · "Coefficient of Variation"
 
@@ -88,7 +88,7 @@ N019 · Let us check our sum of squares of one hundred sixty by a second, indepe
 
 > 1 C: shortcut card "Shortcut: Σ(x − x̄)² = Σx² − n × x̄ × x̄"
 
-N020 · Square each raw number by pressing multiply and the number again. Square each of the five figures — fourteen, eighteen, twenty-two, twenty-six, and thirty — and add them up in the last column; that running total comes to two thousand five hundred eighty.
+N020 · Square each raw number by pressing multiply and the number again. Square each of the five figures — fourteen, eighteen, twenty-two, twenty-six, and thirty — and add the five squares; the total comes to two thousand five hundred eighty.
 
 > 1 B: "Σx² = 196 + 324 + 484 + 676 + 900 = 2,580"
 
