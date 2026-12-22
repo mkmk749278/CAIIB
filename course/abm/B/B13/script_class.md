@@ -1,6 +1,6 @@
 # B13 · "Is Every Quarrel Bad? Conflict: Concept, Types, Reasons, and Phases" · CLASS EDITION (r1, with cue sheet)
 
-- Status: **c1 (22 Dec 2026)** · Gemini draft following ABM_SCRIPT_RULES.md and model_script_B05.md; blind-listened and audited (clarity 9 / flow 9).
+- Status: **c1.1 LOCKED (23 Dec 2026)** · blind listening r1 8/8/9/8.5, every point fixed · from Gemini r1.
 
 - Plan: gemini_ABM_PLAN_B_r1_part2.md §B13 + B_status.md + gemini_ABM_DEPTH_BD_r1.md (B6.1–B6.5) + bank.csv (all B6.1–B6.5 and conflict rows). Course order: B12 → B13 → B14.
 
@@ -132,7 +132,7 @@ N024 · Look at the far side where conflict is zero. People nod along to every w
 
 > 1 G: far left of Inverted-U curve "Zero / Too Little Conflict → apathy, complacency, groupthink" [F2]
 
-N025 · That gives us the classic inverted-U curve adapted from David Brown: too little conflict breeds complacency, moderate functional conflict drives peak performance, and excessive dysfunctional conflict wrecks the team.
+N025 · Picture an upside-down U. This is the inverted-U curve, adapted from David Brown: too little conflict breeds complacency, moderate functional conflict drives peak performance, and excessive dysfunctional conflict wrecks the team.
 
 > 1 N: "Inverted-U Curve (Brown, 1986): Low = apathy · Moderate = optimal · High = breakdown" [F2]
 
@@ -222,7 +222,7 @@ N046 · Watch a subtle exam trap here. If a statement claims that value conflict
 
 > 1 B: trap badge "Value conflict = personal, ethical & cultural beliefs — NEVER 'only organisational policies'" [F7]
 
-N047 · Now look at the third lens: whether the clash sits in goals, ideas, or feelings — Goal, Cognitive, and Affective conflict.
+N047 · Now look at the third lens: whether the clash sits in goals, ideas, feelings, or behaviour. The names are Goal, Cognitive, Affective, and Behavioural conflict.
 
 > 1 M: 3 badges: Goal Conflict · Cognitive Conflict · Affective Conflict (plus Behavioural on card) [F5]
 
@@ -238,13 +238,13 @@ N050 · Affective conflict happens when feelings and emotions clash — anger, r
 
 > 1 G: badge 3 "Affective Conflict: incompatible feelings/emotions · Behavioural: unacceptable actions" [F5]
 
-N051 · One quick recall from our class on roles: when a boss demands speed while a customer demands slow quality checks inside the same job, that is intra-role conflict; and when a job asks you to do something against your own ethics, that is person-role conflict. We will not re-teach those here, only note where they sit beside today's types.
+N051 · One quick recall from our class on roles: when a boss demands speed while a customer demands slow quality checks inside the same job, that is intra-role conflict; and when a job asks you to do something against your own ethics, that is person-role conflict.
 
 > 1 N: "Recall from Roles class: intra-role (competing demands in one role) · person-role (job vs personal ethics)"
 
-N052 · Two quick questions to lock this chapter in. First: an officer must choose between two painful options — accept an unpopular remote transfer or lose promotion eligibility for two years. Which intrapersonal conflict is that? Second: two colleagues agree on the credit figures, yet clash bitterly because one finds the other's blunt tone insulting. Is that task, relationship, or value conflict?
+N052 · Quick question. An officer must choose between two painful options — accept an unpopular remote transfer or lose promotion eligibility for two years. Which conflict inside one person is that? And one more: two colleagues agree on the credit figures, yet clash bitterly because one finds the other's blunt tone insulting. Is that task, relationship, or value conflict?
 
-> 1 N: "Check 2: (a) two painful options → which intrapersonal type? · (b) agree on numbers, clash over tone → task, relationship, or value?" · H: 7 s
+> 1 N: "Check 2: (a) two painful options → which intrapersonal type? · (b) agree on numbers, clash over tone → task, relationship, or value?" · H: 10 s
 
 N053 · First answer: Avoidance–Avoidance conflict, because both options are unattractive. Second answer: Relationship conflict, because the friction is personal and stylistic rather than about the work numbers or ethical values.
 
@@ -280,7 +280,7 @@ N060 · Fifth: communication breakdowns and status inconsistencies. When an urge
 
 > 1 G: node 5 "Communication Breakdowns & Status Inconsistencies (unequal perks or missing info)" [F8]
 
-N061 · Add individual differences — temperament, tolerance for ambiguity, working style — and remember from our earlier class on roles that Role Expectation Conflict and Resource Inadequacy also feed this pressure. We already studied those ten role stressors, so we simply connect the wire here.
+N061 · Add individual differences — temperament, tolerance for ambiguity, working style — and remember from our earlier class on roles that Role Expectation Conflict and Resource Inadequacy also feed this pressure. They add to the same pressure.
 
 > 1 N: "Also connects to Individual Differences + Role Expectation Conflict & Resource Inadequacy (Roles class)" [F8]
 
@@ -288,7 +288,7 @@ N062 · Now pause on one vital distinction that has tripped up candidates in pas
 
 > 1 S: split card · "Why conflict starts / why people react" vs "How a manager should respond"
 
-N063 · Question one: why do two officers react differently when a manager says the exact same thing, or what drives a person's personal reaction to conflict? As we saw in Chapter One, the answer is Perception.
+N063 · Question one: why do two officers react differently when a manager says the exact same thing, or what drives a person's personal reaction to conflict? As we saw at the start, the answer is Perception.
 
 > 1 G: side 1 "Why a person reacts / why conflict starts = PERCEPTION" [F3]
 
@@ -374,7 +374,7 @@ N083 · Phase two, Triggering Event, is the specific spark — a sharp refusal, 
 
 > 1 N: "Triggering Event: the spark (rebuff, criticism) — needs Prelude conditions to escalate" [F11]
 
-N084 · Phase three, Initiation, is when the conflict actually begins openly — one person confronts the other, or sharp words start flying. Phase four, Differentiation, is when both sides voice their differences and reasons, and the conflict is either contained or escalated. Phase five, Resolution, is exploring options to settle it.
+N084 · Phase three, Initiation, is the first open move: Jignesh finally confronts Madhavi at the credit desk. Phase four, Differentiation, is the back-and-forth after that. Both sides give their reasons, and the quarrel either cools down or grows. Phase five, Resolution, is exploring options to settle it.
 
 > 1 N: "Initiation (clash begins) → Differentiation (differences voiced) → Resolution (options to settle)" [F11]
 
@@ -390,7 +390,7 @@ N087 · Quick check on the three lists. An exam question asks which stage immedi
 
 > 1 N: "Check 4: stage right after Frustration → which scholar's list, and which stage?" · H: 7 s
 
-N088 · It is using Kenneth Thomas's four-stage model, and the stage right after Frustration is Conceptualisation — where each side frames the problem and thinks through its options before taking Behaviour.
+N088 · It is using Kenneth Thomas's four-stage model, and the stage right after Frustration is Conceptualisation — where each side frames the problem and thinks through its options before acting. Thomas calls that next stage Behaviour.
 
 > 1 N: "Check 4: Kenneth Thomas (4 stages) ✓ · Next stage: Conceptualisation ✓" [F10]
 
@@ -502,7 +502,7 @@ N114 · Cognitive conflict. Incompatible feelings or emotions are Affective conf
 
 > 1 N: "Q5: Cognitive Conflict ✓ (feelings = Affective)" [F5]
 
-N115 · Six. In the five-phase conflict list that begins with Prelude, what is the very next phase, and can that event escalate into full conflict if no prelude conditions exist?
+N115 · Six. In the five-phase conflict list that begins with Prelude, what is the very next phase, and can it grow into full conflict if no prelude conditions exist?
 
 > 1 N: "Q6: phase after Prelude? · Can it escalate without Prelude conditions?" · H: 7 s
 
@@ -512,11 +512,11 @@ N116 · Triggering Event. And without prelude conditions already present in the 
 
 ## Close
 
-N117 · Before we wrap up, take eight seconds with the blank map. Four branches for our Rajkot day — say each one to yourself before it opens.
+N117 · Before we wrap up, name the four big parts of our Rajkot day to yourself.
 
 > 1 S: blank Mind Map with "Conflict in a Bank" at centre and 4 empty branches · H: 8 s
 
-N118 · First, the concept, the twenty per cent time share, the three views, and the inverted-U curve of functional versus dysfunctional conflict. Second, the types — levels from intrapersonal to interorganisational, task-relationship-value, and goal-cognitive-affective. Third, the structural reasons inside a bank, plus perception versus facts. Fourth, the three phase lists: Pondy's five, Thomas's four, and the prelude five.
+N118 · First, the concept, the twenty per cent time share, the three views, and the inverted-U curve of functional versus dysfunctional conflict. Second, the types — levels from intrapersonal to interorganisational, task-relationship-value, and goal, cognitive, affective and behavioural. Third, the structural reasons inside a bank, plus perception versus facts. Fourth, the three phase lists: Pondy's five, Thomas's four, and the prelude five.
 
 > 1 M: reveal 4 nodes "Concept, 3 Views & Inverted-U" · "Types & Levels" · "Bank Structural Causes" · "3 Phase Lists (Pondy · Thomas · Prelude)"
 
@@ -528,10 +528,10 @@ N120 · One small thing to do on your next working day: the next time two desks 
 
 > 1 C: homework card "Next working day: spot one branch disagreement — Functional Task debate or Dysfunctional Relationship clash?" · C: "You can now (B6.1–B6.5): Separate Functional vs Dysfunctional · Classify conflict types & structural causes · Decode Pondy, Thomas & Prelude phase lists"
 
-N121 · And carry this question into our next class. The quarrel between Jignesh and Madhavi is now out in the open, manifest on the branch floor. Which exact way out do you pick — compete, accommodate, avoid, compromise, or collaborate — and how do you negotiate a settlement that holds?
+N121 · And carry this question into our next class. Once a quarrel is out in the open, which way out do you pick — compete, accommodate, avoid, compromise, or collaborate — and how do you negotiate a settlement that holds?
 
 > 1 S: preview card "Next class: Follett's 3 Methods, Thomas–Kilmann's 5 Modes, Blake & Mouton Grid & Negotiation (BATNA, ZOPA, LTR)"
 
-N122 · Keep those three lenses steady at your desk, and we will walk straight into resolving the Rajkot quarrel next time.
+N122 · Keep those three lenses steady at your desk, and next time we learn the ways out, in a new city with a new quarrel.
 
 > 1 S: closing card with Inverted-U Curve + Pondy 5-Stage Track

@@ -1,6 +1,6 @@
 # B15 · "The Staff Records Behind One Login" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 (22 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_B15_r1.md`), form changed and corrected by Claude.
+- Status: **c1.1 LOCKED (23 Dec 2026)** · blind listening r1 8/9/9/8.5, every point fixed · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_B15_r1.md`), form changed and corrected by Claude.
 - Syllabus: B7.1 to B7.5. Facts with opened sources: `gemini_ABM_SCRIPT_B15_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module B · DPDP Act 2023: main duties in force 18 months after the Rules of Nov 2025, G.S.R. 843(E) of 13 Nov 2025, so from May 2027 (read in secondary copies only; at the freeze read the gazette text and any 2026 change) · May / June 2027".
 - Story: Narmada Bank, Kochi Zonal Office and Aluva branch (illustrative): Bindu, Tomy, Shaji, Sreeja. Case: Satluj Bank Chandigarh: Gurpreet, Simran, Karan, Parul.
@@ -10,7 +10,7 @@
 
 ## Warm-up
 
-N001 · Take a quiet moment and picture the single password you typed before opening your mail today, and let us look behind that screen.
+N001 · Take a quiet moment, picture the single password you typed before opening your mail today, and let us look behind that screen.
 
 > 1 N: "Title card — B15: The staff records behind one login | Narmada Bank, Kochi Zonal Office"
 
@@ -26,7 +26,7 @@ N004 · That is what we unpack today at Narmada Bank's Kochi Zonal Office. It is
 
 > 1 N: "Character strip — Bindu (Zonal HR Manager, Kochi) | Tomy (IT Systems Lead) | Shaji (Senior Manager, Ernakulam Main) | Sreeja (Scale-One Officer, Aluva)"
 
-N005 · Down at Aluva branch, Sreeja logs in with one password and sees her payslip, her e-learning courses, and an internal job posting on the very same dashboard. Over at Ernakulam Main, Shaji wants to know why Aluva keeps losing young officers.
+N005 · Down at Aluva branch, Sreeja logs in with one password and sees her payslip, her e-learning courses, and an internal job posting on the very same dashboard. Over at Ernakulam Main, Shaji, who heads this group of branches, wants to know why Aluva keeps losing young officers.
 
 > 1 N: "Narmada One dashboard preview — Payslip | Learning & Appraisal | Internal Job Radar"
 
@@ -48,7 +48,7 @@ N009 · Look at those individual rows. A single resignation date or one officer'
 
 > 1 N: "Definition card — Data: raw, unprocessed facts (dates, leave counts, basic pay figures)"
 
-N010 · Now Bindu asks Tomy to run a zone summary across her four branches for the year. Ernakulam Main started with forty staff and had two exits. Aluva started with twenty-five staff and had five exits. Thrissur started with twenty staff and had one exit. Kottayam started with fifteen staff and had zero exits.
+N010 · Now Bindu asks Tomy to run a zone summary across her four branches for the year. Ernakulam Main started with forty staff and had two exits. Aluva started with twenty-five staff and had five exits. Thrissur started with twenty staff and had one exit. Kottayam started with fifteen staff and had zero exits. That is one hundred staff in all.
 
 > 1 N: "Kochi Zone Staffing Table — Ernakulam Main: 40 staff, 2 exits | Aluva: 25 staff, 5 exits | Thrissur: 20 staff, 1 exit | Kottayam: 15 staff, 0 exits"
 
@@ -126,7 +126,7 @@ N028 · Here is a negative question of the kind that has come up before. Which o
 
 > 1 N: "Four-option check — A: Employee master data | B: Payroll & attendance | C: Statutory reports | D: Autonomous AI strategic decisions" · H: 5 s
 
-N029 · Option D is the odd one out. An HRIS is a structured information and reporting backbone; it feeds clean records to managers, it does not replace human decision-making with autonomous AI judgments.
+N029 · The fourth one, AI judgment without a human, is the odd one out. An HRIS is a structured information and reporting backbone; it feeds clean records to managers, it does not replace human decision-making with autonomous AI judgments.
 
 > 1 N: "Answer highlight — D is NOT a core HRIS function; HRIS supports reporting, not autonomous human judgment"
 
@@ -156,7 +156,7 @@ N035 · Screen Three lets Bindu and top management map digital-banking and risk 
 
 > 1 N: "Screen 3 — Bank-wide digital skills map & internal talent pipeline for 5-year strategy"
 
-N036 · Look at those three screens. Before I name the three levels, tell yourself two things: which screen is pure routine administration, and which screen is about long-term bank strategy? And what is Screen Two doing in the middle?
+N036 · Look at those three screens. Before I name the three levels, sort them yourself. Which screen is routine office work, which one is about long-term bank strategy, and what is Screen Two doing in the middle?
 
 > 1 N: "Sorting prompt — Screen 1: ? | Screen 2: ? | Screen 3: ?" · H: 7 s
 
@@ -172,7 +172,7 @@ N039 · Screen Two — online recruitment and interviews, e-learning, e-appraisa
 
 > 1 N: "Middle tier highlighted — Relational e-HRM: e-Recruitment, e-Learning, e-Appraisal, Rewards → Supporting HR interactions & virtual relationships"
 
-N040 · Now the trap of this chapter. When an exam asks about Relational e-HRM, many candidates see the word "relational" and pick the option mentioning a relational database or SQL tables.
+N040 · Now the trap of this chapter. When an exam asks about Relational e-HRM, many candidates see the word "relational" and pick the option mentioning a relational database.
 
 > 1 N: "Warning banner — TRAP ALERT: 'Relational e-HRM' ≠ Relational SQL Database!"
 
@@ -202,7 +202,7 @@ N046 · Should Tomy share that file? Of course not. Good HRIS design relies on r
 
 > 1 N: "Access ladder — Employee (own profile) | Line Manager (direct team operational view) | Authorised HR (restricted sensitive fields)"
 
-N047 · A law now stands behind this: the Digital Personal Data Protection Act of twenty twenty-three. Its Rules came in November twenty twenty-five, and they give eighteen months for the main duties. So those duties bind from May twenty twenty-seven. Learn them as law that is made, and coming into force.
+N047 · A law now stands behind this: the Digital Personal Data Protection Act of twenty twenty-three. Its Rules came in November twenty twenty-five, and they give eighteen months for the main duties. So those duties bind from May twenty twenty-seven. Learn it as a law that is passed and coming into force.
 
 > 1 N: "Law timeline card — DPDP Act, 2023 (enacted 11 Aug 2023) | DPDP Rules, 2025 (notified 14 Nov 2025; 18-month phased compliance)"
 
@@ -260,7 +260,7 @@ N060 · That is Transformational e-HRM, because it aligns workforce competencies
 
 > 1 N: "Case A3 — Transformational e-HRM (strategic competence alignment & change)"
 
-N061 · Question Four puts numbers on Gurpreet's dashboard. During the year, Karan's Ludhiana cluster started with fifty officers and recorded six resignations. Parul's Patiala cluster also started with fifty officers and recorded two resignations. Calculate Ludhiana's attrition per centage and the combined attrition per centage across both clusters.
+N061 · Question Four puts numbers on Gurpreet's dashboard. During the year, Karan's Ludhiana cluster started with fifty officers and recorded six resignations. Parul's Patiala cluster also started with fifty officers and recorded two resignations. Calculate Ludhiana's attrition rate and the combined attrition rate across both clusters.
 
 > 1 N: "Case Q4 — Ludhiana: 50 officers, 6 exits | Patiala: 50 officers, 2 exits → Find Ludhiana % and Combined %" · H: 10 s
 
@@ -324,11 +324,11 @@ N075 · Any of coaching, handling interpersonal conflict, empathy, or fair human
 
 ## Closing recall
 
-N076 · Before we close, tell yourself three things from today. What turns data into information? What are the three levels of e-HRM? And which sits inside which: HRIS, HRMS, Cloud HRM?
+N076 · Before we close, tell yourself two things. What are the three levels of e-HRM? And which sits inside which: HRIS, HRMS, Cloud HRM?
 
 > 1 N: "3-Anchor Recap Card — 1. Data → Information (Aluva 20% vs Zone 8%) | 2. HRIS ⊂ HRMS ⊂ Cloud HRM | 3. e-HRM: Operational / Relational (Interactions, NOT SQL) / Transformational + DPDP 2023/2025" · H: 8 s
 
-N077 · Data becomes information when it is arranged to answer a question. The three levels are operational, relational and transformational, and relational means relationships. And HRIS sits inside HRMS, and both can sit in the cloud.
+N077 · The three levels are operational, relational and transformational, and relational means relationships. And HRIS sits inside HRMS, and both can sit in the cloud.
 
 > 1 N: "Data → information · operational, relational, transformational · HRIS inside HRMS inside Cloud HRM"
 

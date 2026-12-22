@@ -1,6 +1,6 @@
 # B14 · "Which Way Out of a Quarrel? Conflict Resolution and Negotiation" · CLASS EDITION (r1, with cue sheet)
 
-- Status: **c1 (22 Dec 2026)** · Gemini 2 draft; blind-listened and self-audited; Part 2 (from_gemini_ABM_SCRIPT_B14_r1_part2.md) accompanies this script with opened primary sources, full bank.csv coverage (B6.6–B6.8 and mis-tagged rows), double-checked rupee sums, and blind-listening log.
+- Status: **c1.1 LOCKED (23 Dec 2026)** · blind listening r1 9/9/9/8.5, every point fixed · from Gemini r1. Part 2 (from_gemini_ABM_SCRIPT_B14_r1_part2.md) accompanies this script with opened primary sources, full bank.csv coverage (B6.6–B6.8 and mis-tagged rows), double-checked rupee sums, and blind-listening log.
 
 - Plan: gemini_ABM_PLAN_B_r1_part2.md §B14 + B_status.md + gemini_ABM_DEPTH_BD_r1.md (rows B6.6–B6.8). Course order: B13 → B14 → B15.
 
@@ -44,7 +44,7 @@ N003 · Rohan introduced a forty-crore-rupee consortium loan, while Yashwant's b
 
 > 1 N: "₹40 cr consortium account (illustrative) · Rohan introduced · Yashwant services · Both claim full credit"
 
-N004 · Good to sit with you for this class on conflict resolution and negotiation. By the end of this session, you will know how to pick the right way out of a workplace quarrel and how to map a lawful bank negotiation down to the last rupee.
+N004 · Good to sit with you for this class on conflict resolution and negotiation. By the end of this session, you will know how to pick the right way out of a workplace quarrel and how to plan a bank negotiation down to the last rupee.
 
 > 1 N: title bar "Which Way Out of a Quarrel? Conflict Resolution & Negotiation"
 
@@ -98,7 +98,7 @@ N016 · Two practical habits made that meeting work. First, Sujata based her res
 
 > 1 N: "Core habits: respond on Facts · practise Active Listening"
 
-N017 · Past exams have also tested a short three-step sequence for resolving workplace conflict: Listen, Talk, Resolve, shortened to L T R. Keep that exact order on your card: Listen first, then Talk, then Resolve.
+N017 · Past exams have also tested a short three-step sequence for resolving workplace conflict: Listen, Talk, Resolve, shortened to L T R. Keep that order: Listen first, then Talk, then Resolve.
 
 > 1 C: "LTR = Listen, Talk, Resolve (three-step sequence as asked in past exams; Dec 2025 & Jun 2026)"
 
@@ -206,7 +206,7 @@ N042 · One manager pushes deposit and loan targets relentlessly while ignoring 
 
 > 1 S: two branch manager silhouettes plotted on opposite corners of the 9×9 grid
 
-N043 · In nineteen sixty-four, Robert Blake and Jane Mouton mapped these everyday leadership patterns in The Managerial Grid. Their grid uses two scales from one to nine: Concern for Production across the horizontal axis, and Concern for People up the vertical axis.
+N043 · In nineteen sixty-four, Robert Blake and Jane Mouton mapped these everyday leadership patterns in The Managerial Grid. The axes change here, so listen carefully. Their grid uses two scales from one to nine: Concern for Production across the horizontal axis, and Concern for People up the vertical axis.
 
 > 1 C: "Blake & Mouton Managerial Grid (1964): Horizontal = Concern for Production (1–9) · Vertical = Concern for People (1–9)" [F3]
 
@@ -252,7 +252,7 @@ N053 · Now Sujata moves from internal staff disputes to an external negotiation
 
 > 1 S: Sujata and Keshav reviewing Coastal Cold-Chain Enterprises NPA file (illustrative)
 
-N054 · Under Narmada Bank's Board-approved One-Time Settlement, or OTS, policy, the bank can lawfully negotiate a lump-sum settlement with Srinivas. If talks fail, the bank's lawful alternative is to enforce its security interest under the Securitisation and Reconstruction of Financial Assets and Enforcement of Security Interest Act, or SARFAESI Act, and auction the mortgaged plant.
+N054 · Under Narmada Bank's Board-approved One-Time Settlement, or OTS, policy, the bank can negotiate a lump-sum settlement with Srinivas. If talks fail, the bank's alternative is to enforce its security interest under the Securitisation and Reconstruction of Financial Assets and Enforcement of Security Interest Act, or SARFAESI Act, and auction the mortgaged plant.
 
 > 1 C: "Lawful bank recovery options: Board-approved OTS policy OR lawful SARFAESI Act enforcement · All figures illustrative"
 
@@ -288,15 +288,15 @@ N062 · Notice two crucial rules about BATNA. First, it is kept in the negotiato
 
 > 1 N: "Keep BATNA in negotiator's mind (Plan B) → sets Reservation Price (walk-away point)" [F6][F7]
 
-N063 · Now put real illustrative rupees on the table for Coastal Cold-Chain Enterprises and run the numbers carefully. Remember, every figure here is illustrative.
+N063 · Now put real illustrative rupees on the table for Coastal Cold-Chain Enterprises and run the numbers slowly.
 
 > 1 S: Negotiation ZOPA Range Bar appears · badge "Illustrative Bank OTS Settlement Case"
 
-N064 · The borrower's total dues stand at ten crore rupees. Srinivas opens the meeting with an offer of six crore rupees. Meanwhile, Narmada Bank's independent valuation shows that a lawful SARFAESI auction, after legal and sale costs, will net seven point five crore rupees.
+N064 · The borrower's total dues stand at ten crore rupees. Srinivas opens the meeting with an offer of six crore rupees. Meanwhile, Narmada Bank's independent valuation shows that a SARFAESI auction, after legal and sale costs, will net seven point five crore rupees.
 
 > 1 N: "Illustrative dues: ₹10 cr · Opening offer: ₹6 cr · Bank SARFAESI net BATNA: ₹7.5 cr"
 
-N065 · That seven point five crore rupees is Narmada Bank's reservation price — its walk-away floor. Below seven point five crore rupees, the bank says no and lawfully proceeds to auction.
+N065 · That seven point five crore rupees is Narmada Bank's reservation price — its walk-away floor. Below seven point five crore rupees, the bank says no and proceeds to auction.
 
 > 1 M: mark Bank Reservation Price = ₹7.5 cr on range bar [F7]
 
@@ -320,7 +320,7 @@ N070 · What about Srinivas's opening offer of six crore rupees? Seven point fiv
 
 > 1 N: "₹6.0 cr is ₹1.5 cr below Bank floor (7.5 − 6.0 = 1.5; check 6.0 + 1.5 = 7.5) → reject offer, keep negotiating"
 
-N071 · Now flip the numbers for a moment. What if the bank's lawful auction estimate were nine point five crore rupees while the borrower's ceiling stayed at nine crore rupees? Nine minus nine point five gives minus zero point five crore — no overlap, zero ZOPA. In that case, Keshav politely walks away to the bank's BATNA.
+N071 · Now flip the numbers for a moment. What if the bank's auction estimate were nine point five crore rupees while the borrower's ceiling stayed at nine crore rupees? Nine minus nine point five gives minus zero point five crore — no overlap, zero ZOPA. In that case, Keshav politely walks away to the bank's BATNA.
 
 > 1 B: "No-ZOPA test: 9.0 − 9.5 = −0.5 cr → no overlap → walk away to BATNA"
 
@@ -328,7 +328,7 @@ N072 · Lock in the three terms with one hook: BATNA is your exit door, Reservat
 
 > 1 C: hook "BATNA is your exit door, Reservation Price is your floor, ZOPA is the shared room"
 
-N073 · Two questions, no options. First, say the exact full form of BATNA. Second, during negotiation talks, whose mind should BATNA stay in — the negotiator's own mind, or handed over to the opposing party?
+N073 · Two questions, no options. First, say the exact full form of BATNA. Second, during negotiation talks, should you keep your BATNA to yourself, or tell it to the other side?
 
 > 1 C: "Check 4 (no options): (a) Full form of BATNA? · (b) Whose mind should BATNA stay in?" · 2 H: 7 s
 
@@ -342,17 +342,17 @@ N075 · Now step into a fresh five-question exam case with completely new people
 
 > 1 S: Pennar Bank, Nellore Zonal Office · "5-Question Case Study · All names & figures illustrative"
 
-N076 · Vasavi is the Regional Head. Her team includes Gopal, the Senior Credit Manager, and Lavanya, a Branch Manager. They are preparing a lawful One-Time Settlement under the bank's Board-approved policy for Nellore Rice Mills, owned by Chandra.
+N076 · Vasavi is the Regional Head. Her team includes Gopal, the Senior Credit Manager, and Lavanya, a Branch Manager. They are preparing a One-Time Settlement under the bank's Board-approved policy for Nellore Rice Mills, owned by Chandra.
 
 > 1 N: "Pennar Bank Nellore · Vasavi (Regional Head), Gopal (Credit), Lavanya (Branch), Chandra (Borrower)"
 
-N077 · Here are the illustrative figures. Chandra opens with an offer of three point five crore rupees. Pennar Bank's lawful SARFAESI auction estimate, net of costs, is four crore rupees. Privately, Chandra can arrange up to five point two crore rupees to keep his mill operating.
+N077 · Here are the illustrative figures. Chandra opens with an offer of three point five crore rupees. Pennar Bank's SARFAESI auction estimate, net of costs, is four crore rupees. Privately, Chandra can arrange up to five point two crore rupees to keep his mill operating.
 
 > 1 C: "Illustrative OTS data: Opening offer ₹3.5 cr · Bank SARFAESI net BATNA ₹4.0 cr · Borrower max ₹5.2 cr"
 
 N078 · Question one: identify the Zone of Possible Agreement and compute its width in crore rupees.
 
-> 1 C: "Case Q1: What is the ZOPA and its width?" · 2 H: 7 s
+> 1 C: "Case Q1: What is the ZOPA and its width?" · 2 H: 10 s
 
 N079 · The ZOPA runs from four crore rupees to five point two crore rupees, with a width of one point two crore rupees. On the calculator: five point two minus four equals one point two; second check, four plus one point two equals five point two. Note the near miss: three point five to five point two crore is wrong because three point five crore sits zero point five crore below the bank's walk-away floor.
 
@@ -362,7 +362,7 @@ N080 · Question two: before the borrower meeting, Lavanya gives up her preferre
 
 > 1 C: "Case Q2: Lavanya yields her slot to help a colleague — which TKI mode?" · 2 H: 5 s
 
-N081 · That is Accommodating — low assertiveness and high cooperativeness. The near miss is Avoiding, which is wrong because Lavanya does not dodge the issue; she actively yields to satisfy the colleague's concern.
+N081 · That is Accommodating — low assertiveness and high cooperativeness. Do not confuse this with Avoiding, which is wrong because Lavanya does not dodge the issue; she actively yields to satisfy the colleague's concern.
 
 > 1 G: "Accommodating (Low Assertive, High Coop) · Not Avoiding (she yields rather than withdraws)"
 
@@ -370,7 +370,7 @@ N082 · Question three: when Chandra argues that the mill is worth far less than
 
 > 1 C: "Case Q3: Independent registered valuer's report — which Principled Negotiation element?" · 2 H: 5 s
 
-N083 · Gopal is applying Insist on Objective Criteria — grounding the figure in a fair, independent standard. The near miss is Focus on Interests, which is about uncovering underlying needs rather than citing an external benchmark.
+N083 · Gopal is applying Insist on Objective Criteria — grounding the figure in a fair, independent standard. Students often pick Focus on Interests here, but that is about uncovering underlying needs rather than citing an external benchmark.
 
 > 1 G: "Insist on Objective Criteria · Not Focus on Interests (external standard vs underlying needs)"
 
@@ -378,7 +378,7 @@ N084 · Question four: at a neighbouring branch in the same zone, a disengaged m
 
 > 1 C: "Case Q4: Minimum effort on targets AND people — Blake & Mouton coordinate & name?" · 2 H: 5 s
 
-N085 · That is one-one, Impoverished Management — low concern for production and low concern for people. The near miss is five-five, Middle-of-the-Road Management, which represents moderate balanced effort rather than minimum disengagement.
+N085 · That is one-one, Impoverished Management — low concern for production and low concern for people. Watch out for five-five, Middle-of-the-Road Management, which represents moderate balanced effort rather than minimum disengagement.
 
 > 1 G: "(1,1) Impoverished Management · Not (5,5) Middle-of-the-Road (moderate effort)"
 
@@ -386,7 +386,7 @@ N086 · Question five: after the settlement, Gopal and Lavanya disagree over who
 
 > 1 C: "Case Q5: Shared dashboard meeting both goals fully without sacrifice — which Follett method?" · 2 H: 5 s
 
-N087 · That is Integration — neither officer sacrifices a core goal, and a new solution solves the root problem. The near miss is Compromise, which would have forced both officers to give up part of what they needed.
+N087 · That is Integration — neither officer sacrifices a core goal, and a new solution solves the root problem. The common mistake here is Compromise, which would have forced both officers to give up part of what they needed.
 
 > 1 G: "Integration · Not Compromise (no sacrifice by either side)"
 
@@ -420,7 +420,7 @@ N094 · Listen, Talk, Resolve — always in that exact order.
 
 > 1 G: "Listen, Talk, Resolve (LTR)"
 
-N095 · Four: when a manager is called to settle a dispute between two team members, which single personal attribute matters most — strict authority, or active listening?
+N095 · Four: when a manager is called to settle a dispute between two team members, which single personal quality matters most?
 
 > 1 C: "R4: Most important manager attribute in resolving team conflict?" · 2 H: 5 s
 
@@ -428,7 +428,7 @@ N096 · Active listening — understanding each side's real concern before propo
 
 > 1 G: "Active Listening"
 
-N097 · Five: compare Distributive and Integrative negotiation on two things — payoff structure and time horizon of the relationship.
+N097 · Five: compare Distributive and Integrative negotiation on two things — how they treat the pie, and how long the relationship is meant to last.
 
 > 1 C: "R5: Distributive vs Integrative — payoff structure & relationship horizon?" · 2 H: 7 s
 
@@ -438,7 +438,7 @@ N098 · Distributive negotiation divides a fixed pie in a win-lose, short-term e
 
 ## Chapter 7 · Map Recap and Close
 
-N099 · Look at our blank lesson map for a moment and pull the four blocks back from memory: Follett's three ways, Thomas–Kilmann's two axes and five modes, Blake and Mouton's five grid coordinates, and negotiation's BATNA, Reservation Price, and ZOPA.
+N099 · Before we close, name the four big frameworks of today's class to yourself.
 
 > 1 M: blank 4-block lesson map on screen · 2 H: 8 s
 

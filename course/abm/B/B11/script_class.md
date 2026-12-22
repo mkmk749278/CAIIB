@@ -1,6 +1,6 @@
 # B11 · "Is This Rating Fair?" · CLASS EDITION (r1, with cue sheet)
 
-- Status: **c1 (22 Dec 2026)** · Gemini draft, self-audited with blind listening pass (clarity 9, flow 9); ready for Claude review.
+- Status: **c2 (23 Dec 2026)** · blind listening r1 7/7.5/8.5/8, every point fixed, r2 asked · from Gemini r1.
 
 - Plan: gemini_ABM_PLAN_B_r1.md §B11 + B_status.md + gemini_ABM_DEPTH_BD_r1.md Part 2 & Part 3. Course order: B10b → B11 → B12.
 
@@ -102,7 +102,7 @@ N017 · Hold those six steps in one clean line: Set, Share, Measure, Compare, Ta
 
 > 1 C: hook card 1 "Set, Share, Measure, Compare, Talk, Act — six steps in order"
 
-N018 · Quick check before we open the methods drawer. Suppose a branch head skips Step two — never sharing the year's audit benchmarks with a new credit officer — and then deducts twenty marks in March for missing those benchmarks. Which exact step broke down, and which of the two broad appraisal purposes — judging or developing — is harmed when an officer is too scared of losing pay to admit a training need?
+N018 · Quick check before we open the methods drawer. Suppose a branch head sets the year's audit benchmarks in April, never shares them with a new credit officer, and then deducts twenty marks in March for missing them. Which of the six steps broke down, and which of the two broad appraisal purposes — judging or developing — is harmed when an officer is too scared of losing pay to admit a training need?
 
 > 1 C: Check 1 "1) Which step broke down? · 2) Which purpose is harmed?" · H: 7 s
 
@@ -136,7 +136,7 @@ N025 · It stops a soft manager from marking everybody outstanding, but look at 
 
 > 1 B: "Catch: small strong team still has someone forced into bottom bucket" [F2]
 
-N026 · Pause right here and separate a famous lookalike: Forced Choice. People mix up Forced Distribution and Forced Choice all the time, so let us split them cleanly.
+N026 · Right beside it sits a lookalike that officers often mix up with it: Forced Choice. People mix up Forced Distribution and Forced Choice all the time, so let us split them cleanly.
 
 > 1 S: side-by-side split card "Forced Distribution" vs "Forced Choice" [F1] [F2]
 
@@ -176,11 +176,11 @@ N035 · Method eight: Confidential Report. Familiar in government departments an
 
 > 1 N: "8. Confidential Report: sealed upward report, traditionally not shared with officer"
 
-N036 · Now stop for a moment on a past-exam question that caught many candidates off guard. In two recent cycles, the exam asked — with no options given — how many traditional methods of performance appraisal exist.
+N036 · How many forms is that? It matters, because past candidates were asked exactly this. In two recent cycles, the exam asked — with no options given — how many traditional methods of performance appraisal exist.
 
 > 1 B: exam alert "Past no-option question: How many traditional appraisal methods?"
 
-N037 · Here is the honest truth from the textbooks. Different authors count differently. One university syllabus lists seven traditional methods; another splits Grading and Man-to-Man comparison out and counts nine; and the Indian banking course text groups them into eight core traditional methods — Ranking, Paired Comparison, Grading or Forced Distribution, Forced Choice, Checklist, Graphic Rating Scale, Critical Incident, and Essay or Confidential Report.
+N037 · Books count differently. One university syllabus lists seven traditional methods; another splits Grading and Man-to-Man comparison out and counts nine; and the Indian banking course text counts Essay and Confidential Report as one, and so reaches eight — Ranking, Paired Comparison, Grading or Forced Distribution, Forced Choice, Checklist, Graphic Rating Scale, Critical Incident, and Essay or Confidential Report.
 
 > 1 N: "Textbooks vary (IGNOU: 7 · some texts: 9 · CAIIB course text count: 8)" [F1] [F2]
 
@@ -188,7 +188,7 @@ N038 · So here is your practical rule for the exam hall. If a question with no 
 
 > 1 C: exam-hall rule "No-option count of traditional methods → 8 · Traditional = past-focused, single-rater"
 
-N039 · Before we move to modern methods, let us do the one calculation every banker meets on an appraisal sheet: a weighted Key Result Area score, or KRA score. Pick up your basic calculator.
+N039 · Before Suhas puts the traditional forms away, he has to total Nirmala's own sheet. That is the one calculation every banker meets here: a weighted Key Result Area score, or KRA score. Pick up your basic calculator.
 
 > 1 S: Weighted KRA Calculator Card appears for Nirmala at Vadodara branch
 
@@ -196,9 +196,9 @@ N040 · Nirmala has four Key Result Areas, each scored out of a hundred, with we
 
 > 1 N: "Nirmala KRAs: CASA 30%×80 · Advances 40%×75 · NPA Recovery 20%×90 · Audit 10%×70"
 
-N041 · Compute Nirmala's weighted score out of a hundred on your basic calculator. Multiply each score by its percentage weight and add the four pieces together.
+N041 · Compute Nirmala's weighted score out of a hundred on your basic calculator. Multiply each score by its percentage weight and add the four pieces together. The four are on the board. Pause the video if you need more time.
 
-> 1 C: "Key presses: 80 × 30 % = M+ · 75 × 40 % = M+ · 90 × 20 % = M+ · 70 × 10 % = M+ · MR" · H: 7 s
+> 1 C: "CASA 30 % × 80 · Advances 40 % × 75 · NPA recovery 20 % × 90 · Audit 10 % × 70 · write each answer, then add" · H: 15 s
 
 N042 · Let us check every press. Eighty times thirty per cent gives twenty-four. Seventy-five times forty per cent gives thirty. Ninety times twenty per cent gives eighteen. Seventy times ten per cent gives seven. Add them up: twenty-four plus thirty is fifty-four, plus eighteen is seventy-two, plus seven is seventy-nine out of a hundred.
 
@@ -208,7 +208,7 @@ N043 · Always verify a second way so a stray key never costs you a mark. Multip
 
 > 1 B: "Way 2 check: (2400 + 3000 + 1800 + 700) ÷ 100 = 7900 ÷ 100 = 79.0 (exact)"
 
-N044 · Quick check. A bank wants a traditional form that evaluates both employee traits like dependability and quantitative work output on a numbered continuum from one to five. Which traditional method is that?
+N044 · Quick check. A bank wants a traditional form that evaluates both employee traits like dependability and quantitative work output on a numbered line from one to five. Which traditional method is that?
 
 > 1 C: Check 2 "Traits (dependability) + work quality/quantity on a 1–5 continuum = ?" · H: 5 s
 
@@ -226,7 +226,7 @@ N047 · First is Management by Objectives, or MBO, introduced by Peter Drucker i
 
 > 1 N: "1. MBO (Peter Drucker, 1954): joint goal setting, action plan, self-control, periodic review" [F2] [F6]
 
-N048 · Across the year, Nirmala monitors her own progress through self-control, and Suhas acts as a coach in periodic progress reviews — two or three times a year — rather than a judge waiting until March. Because the officer helped build the goals, commitment rises and role confusion drops.
+N048 · Across the year, Nirmala checks and corrects her own progress. Drucker calls this self-control: you manage your own target without being policed. Suhas acts as a coach in periodic progress reviews — two or three times a year — rather than a judge waiting until March. Because the officer helped build the goals, commitment rises and role confusion drops.
 
 > 1 B: "MBO: manager = coach · focus on results + employee participation" [F1] [F2]
 
@@ -262,7 +262,7 @@ N056 · Notice what seven-twenty is not: it does not simply double the number of
 
 > 1 C: trap card "720° ≠ double raters once · 720° = 2 rounds (targets first, follow-up guidance second)" [F8] [F9]
 
-N057 · Head Office HR also mentions three more modern lenses Suhas should recognise by name. First, Psychological Appraisal focuses on future potential rather than past output, taking employee motivation, emotional stability, and analytical ability into account through in-depth interviews and psychological tests.
+N057 · Head Office HR then names three special tools. The bank does not use them for every branch rating, but Suhas should know their names. First, Psychological Appraisal focuses on future potential rather than past output, taking employee motivation, emotional stability, and analytical ability into account through in-depth interviews and psychological tests.
 
 > 1 N: "Psychological Appraisal: assesses future potential & employee motivation (interviews + tests)" [F8]
 
@@ -274,9 +274,9 @@ N059 · And third, Assessment Centres — multi-assessor job simulations for lea
 
 > 1 N: "Assessment Centres: multi-assessor simulations (covered in detail next class)" [F1]
 
-N060 · Two-part check on modern methods. First: who provides feedback in a Three-Sixty-Degree Appraisal besides the immediate boss? Second: who introduced Management by Objectives in nineteen fifty-four, and what separates it from a top-down target circular?
+N060 · Two-part check on modern methods. First: who provides feedback in a Three-Sixty-Degree Appraisal besides the immediate boss? Second: who introduced Management by Objectives in nineteen fifty-four?
 
-> 1 C: Check 3 "1) Who rates in 360° besides the boss? · 2) Who introduced MBO (1954) & what makes it different?" · H: 7 s
+> 1 C: Check 3 "1) Who rates in 360° besides the boss? · 2) Who introduced MBO (1954) & what makes it different?" · H: 8 s
 
 N061 · First, Three-Sixty-Degree Appraisal collects feedback from peers, subordinates, self-assessment, and often customers alongside the superior. Second, Peter Drucker introduced Management by Objectives in nineteen fifty-four, and its defining feature is collaborative, participative goal setting paired with self-control and periodic coaching reviews.
 
@@ -332,7 +332,7 @@ N073 · Judging an employee against the previous person you just rated — inste
 
 > 1 M: Lens 6 "Contrast Error: judging against another person instead of fixed standards" [F7]
 
-N074 · One more quiet bias to recognise if you see it in a question: Similar-to-Me Error, where a rater unconsciously favours someone who shares their own background or style, and Spillover Error, where last year's rating bleeds into this year's sheet.
+N074 · Two smaller biases can appear as options: Similar-to-Me Error, where a rater unconsciously favours someone who shares their own background or style, and Spillover Error, where last year's rating bleeds into this year's sheet.
 
 > 1 N: "Bonus biases: Similar-to-Me (favouring own traits) · Spillover (last year colouring this year)" [F2] [F7]
 
@@ -362,7 +362,7 @@ N080 · Now, what does a good performance review talk actually sound like? Watch
 
 > 1 S: quiet Vadodara cabin; Suhas and Nirmala seated with dated work log, no interruptions [F2]
 
-N081 · First, he picks a quiet, familiar setting and opens with a non-directive question: tell me how you think this year went. Letting the employee speak first lowers defensiveness and lets Suhas listen before judging.
+N081 · First, he picks a quiet, familiar setting and opens with a non-directive question, one that does not push the answer: tell me how you think this year went. Letting the employee speak first lowers defensiveness and lets Suhas listen before judging.
 
 > 1 N: "1. Familiar private setting · 2. Employee-led opening (non-directive: 'Tell me how you think you are doing')" [F2]
 
@@ -404,7 +404,7 @@ N090 · Question two: Eapen wants a modern scale that stops managers from guessi
 
 > 1 C: "Case Q2: Numeric scale anchored to specific observed behaviours = ?" · H: 5 s
 
-N091 · Behaviourally Anchored Rating Scales, or BARS, developed by Patricia Smith and Lorne Kendall. The near miss is the Graphic Rating Scale, which also uses numbers on a line but relies on broad trait labels rather than specific behavioural anchors.
+N091 · Behaviourally Anchored Rating Scales, or BARS, developed by Patricia Smith and Lorne Kendall. Do not mix it up with the Graphic Rating Scale, which also uses numbers on a line but relies on broad trait labels rather than specific behavioural anchors.
 
 > 1 N: "Case A2: BARS (near miss: Graphic Rating Scale lacks concrete behavioural anchors)" [F1] [F2] [F5]
 
@@ -412,7 +412,7 @@ N092 · Question three: Eapen suggests Seven-Twenty-Degree Appraisal for senior 
 
 > 1 C: "Case Q3: How does 720° differ from 360°?" · H: 5 s
 
-N093 · Seven-Twenty-Degree Appraisal does not mean doubling the number of raters in one round. It means conducting a three-sixty-degree appraisal twice — an initial round to evaluate performance and set targets, followed months later by a second round to review progress and provide feedback and guidance. The near miss is treating seven-twenty as a larger one-shot survey.
+N093 · Seven-Twenty-Degree Appraisal does not mean doubling the number of raters in one round. It means conducting a three-sixty-degree appraisal twice — an initial round to evaluate performance and set targets, followed months later by a second round to review progress and provide feedback and guidance. The trap is treating seven-twenty as a larger one-shot survey.
 
 > 1 N: "Case A3: 360° done twice — Round 1 targets + Round 2 follow-up guidance (not double raters once)" [F8] [F9]
 
@@ -420,7 +420,7 @@ N094 · Question four: Eapen also wants a method for a fast-track officer pool t
 
 > 1 C: "Case Q4: Method considering employee motivation & future potential via interviews/tests = ?" · H: 5 s
 
-N095 · Psychological Appraisal — it looks forward at future potential and motivational factors through interviews and tests. The near miss is Critical Incident, which records past observed on-the-job events rather than testing underlying motivation and potential.
+N095 · Psychological Appraisal — it looks forward at future potential and motivational factors through interviews and tests. Critical Incident looks close, but it records past observed on-the-job events rather than testing underlying motivation and potential.
 
 > 1 N: "Case A4: Psychological Appraisal (near miss: Critical Incident logs past events)" [F8]
 
@@ -428,7 +428,7 @@ N096 · Question five: Venu opened Lata's review by comparing her with Shobha an
 
 > 1 C: "Case Q5: Name 2 review-talk principles Venu broke with Lata" · H: 7 s
 
-N097 · First, never make peer comparisons — judge Lata against her own standards and observed behaviours, not against Shobha. Second, keep developmental review and counselling discussions separate from salary or punishment threats, because linking pay kills open dialogue. The near miss is blaming only Venu's tone while missing the structural breach of peer comparison and pay linkage.
+N097 · First, never make peer comparisons — judge Lata against her own standards and observed behaviours, not against Shobha. Second, keep developmental review and counselling discussions separate from salary or punishment threats, because linking pay kills open dialogue. It would be easy to stop at blaming only Venu's tone and miss the bigger fault: peer comparison and pay linkage.
 
 > 1 N: "Case A5: 1) No peer comparisons · 2) Keep developmental talk separate from pay/punishment" [F2]
 
@@ -480,11 +480,11 @@ N108 · John Flanagan pioneered the Critical Incident technique in nineteen fift
 
 ## Closing
 
-N109 · Here is one small habit to try at your own desk before the next review season: write down two dated, concrete work behaviours from the first half of the year before you ever open an appraisal rating scale — that single habit blocks Recency, Halo, and Horns in one stroke. Now picture our six steps and six errors one last time.
+N109 · Here is one small habit to try at your own desk before the next review season: write down two dated, concrete work behaviours from the first half of the year before you ever open an appraisal rating scale — that single habit blocks Recency, Halo, and Horns in one stroke. Now say our six steps to yourself, one last time.
 
 > 1 C: Closing recall "6 Steps (Set-Share-Measure-Compare-Talk-Act) · 6 Errors (Halo, Horns, Recency, Central Tendency, Leniency/Strictness, Contrast)" · H: 8 s
 
-N110 · Now Suhas's ratings in Vadodara are finally fair — yet a fair rating only starts the real work. When an appraisal uncovers a clear performance gap, or spots an officer with hidden leadership potential, how do banks counsel staff and objectively test what they can handle next? That is our next class.
+N110 · Set, Share, Measure, Compare, Talk, Act. And the errors to watch: Halo, Horns, Recency, Central Tendency, Leniency or Strictness, and Contrast. Now Suhas's ratings in Vadodara are finally fair — yet a fair rating only starts the real work. When an appraisal uncovers a clear performance gap, or spots an officer with hidden leadership potential, how do banks counsel staff and objectively test what they can handle next? That is our next class.
 
 > 1 S: bridge card to next class "Performance Counselling, Competency Mapping & Assessment Centres"
 

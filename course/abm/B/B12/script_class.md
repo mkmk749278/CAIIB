@@ -1,6 +1,6 @@
 # B12 · "Finding What a Rating Cannot See" · CLASS EDITION (r1, with cue sheet)
 
-- Status: **c2 (22 Dec 2026)** · blind listening r1 7/8/9/8, every point fixed, r2 asked · · Gemini draft following ABM_SCRIPT_RULES.md and model_script_B05.md.
+- Status: **c2.1 LOCKED (23 Dec 2026)** · blind listening r1 7/8/9/8, every point fixed, r2 9/8.5/9/9 · from Gemini r1.
 
 - Plan: gemini_ABM_PLAN_B_r1_part2.md §B12 + B_status.md + gemini_ABM_DEPTH_BD_r1.md rows B5.3–B5.6. Course order: B11 → B12 → B13.
 
@@ -34,7 +34,7 @@
 
 ## Warm-up
 
-N001 · Welcome in, and settle your desk. Today we step past the appraisal form and ask what a rating sheet still hides from a manager.
+N001 · Welcome in, and settle in. Today we step past the appraisal form and ask what a rating sheet still hides from a manager.
 
 > 1 S: title card "Finding What a Rating Cannot See" · subtitle "CAIIB Advanced Bank Management · Module B · May / June 2027"
 
@@ -54,7 +54,7 @@ N005 · The second manager sits one hundred kilometres away, at the Ahmedabad Zo
 
 > 1 S: Ahmedabad Zonal Office · two identical "Outstanding" appraisal sheets side by side
 
-N006 · One is Nirav from Vadodara. The other is Madhuri from Surat. Both scored Outstanding three years in a row. Both know banking rules cold. Yet Jayanth knows a hard truth: doing today's branch job well does not prove you can lead twelve branches tomorrow.
+N006 · One is Nirav from Vadodara. The other is Madhuri from Surat. Both scored Outstanding three years in a row. Both know the banking rules inside out. Yet Jayanth knows a hard truth: doing today's branch job well does not prove you can lead twelve branches tomorrow.
 
 > 1 N: "Nirav (Vadodara) vs Madhuri (Surat) · identical Outstanding ratings · 1 Regional Head chair"
 
@@ -354,7 +354,7 @@ N078 · Now, how do both the interviewer and the candidate keep a real past stor
 
 > 1 S: STAR 4-Block Card appears · "S · T · A · R" [F7]
 
-N079 · Pay close attention here. The third letter is the one people drop: they jump straight from the problem to the outcome. Learn all four letters, in order, and know what each one proves.
+N079 · Pay close attention here. Many people drop one letter: they jump straight from the problem to the outcome. Learn all four letters, in order, and know what each one proves.
 
 > 1 B: "All 4 letters required: S - T - A - R (never drop Action!)"
 
@@ -372,11 +372,11 @@ N082 · A stands for Action: the specific steps YOU personally took — not "we"
 
 N083 · So never let the middle go missing. If you drop Action, the interviewer has no proof of what you can do.
 
-> 1 N: "STAR balance: S 20% + T 10% + A 60% + R 10% = 100%" [F7]
+> 1 G: "A · Action" block stays lit, the others dim
 
 N084 · R stands for Result: the measurable outcome and what you learned. Madhuri says, "The alert was filed on time, the account was restructured before slipping into default, and that officer now flags early warning signs himself."
 
-> 1 G: "R · Result" block glows (10% of answer) · "Measurable outcome & learning" [F7]
+> 1 G: "R · Result" block glows (10% of answer) · "Measurable outcome & learning" · then "S 20% + T 10% + A 60% + R 10% = 100%" [F7]
 
 N085 · Now catch the classic acronym trap before the exam sets it for you: STAR versus SMART. Both are famous acronyms in Module B, and exam questions frequently swap them.
 
@@ -404,7 +404,7 @@ N090 · Let us put all four tools to work on a completely fresh bank and five ex
 
 > 1 S: Konark Bank, Bhubaneswar & Cuttack · cast card: "Subhash (BM) · Komal (Ops) · Ritika (Scale 3) · Tanmay (AGM) · Sabita (Assessor)"
 
-N091 · First the Cuttack branch. Subhash is the manager there. He notices that Komal, a reliable operations officer, has started arriving late and snapping at customers. In a closed-door talk, Subhash listens carefully, shares his operational concerns, and together they agree on a rotating counter schedule and a weekly check-in. Now the regional office in Bhubaneswar. Tanmay and Sabita are two assessors there. They run a two-day promotion exercise for Scale Three officer Ritika, including a group problem with no chairperson, a tense customer simulation, and a structured past-incident interview.
+N091 · At the Cuttack branch, the manager, Subhash, notices that Komal, a reliable operations officer, has started arriving late and snapping at customers. In a closed-door talk, Subhash listens carefully, shares his operational concerns, and together they agree on a rotating counter schedule and a weekly check-in. Meanwhile, at the regional office in Bhubaneswar, two assessors, Tanmay and Sabita, are running a two-day promotion exercise for Scale Three officer Ritika, including a group problem with no chairperson, a tense customer simulation, and a structured past-incident interview.
 
 > 1 C: "Konark Bank Case: Subhash + Komal (branch talk) · Tanmay + Sabita + Ritika (2-day panel + interview)"
 
@@ -424,7 +424,7 @@ N095 · Question Two. On Ritika's promotion profile, Human Resources lists two i
 
 > 1 N: "Case Q2: Clearing reconciliation vs staying calm under outage → below waterline + competence or competency?" · H: 7 s
 
-N096 · Item Two — staying calm when staff panic — sits below the waterline as a Trait, and it is a competency. The near miss is Item One, clearing reconciliation, which is a task-focused Skill above the waterline — that is competence, not a hidden behavioural trait.
+N096 · Item Two — staying calm when staff panic — sits below the waterline as a Trait, and it is a competency. The trap is Item One, clearing reconciliation, which is a task-focused Skill above the waterline — that is competence, not a hidden behavioural trait.
 
 > 1 N: "Case Q2: Item 2 (calm tone) = below waterline (Trait) & Competency ✓ · Near miss: Item 1 (Skill / Competence above water)" [F4] [F5]
 
@@ -432,7 +432,7 @@ N097 · Question Three. On Day One at Bhubaneswar, Ritika and five peers are ask
 
 > 1 N: "Case Q3: 6 peers, 45 min, no chairperson → which exercise?" · H: 5 s
 
-N098 · Leaderless Group Discussion, or LGD. The near miss is Case Analysis, which is wrong because Case Analysis focuses on an individual analysing a written dossier and presenting recommendations, whereas LGD specifically tests unstructured group leadership with no assigned chair.
+N098 · Leaderless Group Discussion, or LGD. Do not mix it up with Case Analysis. That has an individual analysing a written dossier and presenting recommendations, whereas LGD specifically tests unstructured group leadership with no assigned chair.
 
 > 1 N: "Case Q3: Leaderless Group Discussion (LGD) ✓ · Near miss: Case Analysis (individual dossier & presentation)" [F6]
 
@@ -440,7 +440,7 @@ N099 · Question Four. On Day Two, Sabita plays an upset senior citizen whose pe
 
 > 1 N: "Case Q4: Sabita plays upset pensioner → which exercise & which broad HRM function?" · H: 7 s
 
-N100 · Role Play, inside Performance Management and Appraisal. The near miss is calling the panel a campus recruitment drive, which is wrong because Assessment Centres in banking HR evaluate managerial potential and readiness for higher roles within performance management, not entry-level campus hiring.
+N100 · Role Play, inside Performance Management and Appraisal. The mistake to avoid is calling the panel a campus recruitment drive, which is wrong because Assessment Centres in banking HR evaluate managerial potential and readiness for higher roles within performance management, not entry-level campus hiring.
 
 > 1 N: "Case Q4: Role Play · Performance Management / Appraisal ✓ · Near miss: Campus recruitment" [F6]
 
@@ -448,7 +448,7 @@ N101 · Question Five. In the final interview, Tanmay says, "Ritika, imagine a b
 
 > 1 N: "Case Q5: 'What would you do next quarter?' → why does this break BEI & what should Tanmay ask?" · H: 10 s
 
-N102 · Sabita is right because Tanmay asked a hypothetical future question, which invites rehearsed textbook answers. In a Behavioural Event Interview, Tanmay must ask about a real past incident — for example, "Tell me about a real quarter when your branch fell behind target, and walk me through what you did." The near miss is confusing a hypothetical scenario with a STAR question; STAR only works on real past events.
+N102 · Sabita is right because Tanmay asked a hypothetical future question, which invites rehearsed textbook answers. In a Behavioural Event Interview, Tanmay must ask about a real past incident — for example, "Tell me about a real quarter when your branch fell behind target, and walk me through what you did." A "what would you do" question is never a STAR question. STAR only works on real past events.
 
 > 1 N: "Case Q5: Hypothetical breaks BEI → ask for a real past incident (STAR) ✓ · Near miss: treating hypothetical as BEI" [F7]
 
@@ -508,7 +508,7 @@ N115 · SMART looks forward to future goals; STAR looks back at past behaviour.
 
 ## Close
 
-N116 · Before we wrap up, say the four tools of today's class to yourself, and one thing about each.
+N116 · Before we wrap up, name the four tools of today's class to yourself.
 
 > 1 S: blank Mind Map with "Finding What a Rating Cannot See" at centre and 4 empty branches · H: 10 s
 
