@@ -277,6 +277,20 @@
     return out;
   }
 
+  /* Four exam statements A–D: each lights as the voice reads it, all in one colour so none looks like the answer */
+  function svgFourOptions(rows, spoken) {
+    let out = '<div class="story-wrap"><svg viewBox="0 0 1180 370" width="1180" height="370">';
+    const coords = [[24, 18], [604, 18], [24, 194], [604, 194]];
+    for (let i = 0; i < 4; i++) {
+      const on = i < spoken, x = coords[i][0], y = coords[i][1];
+      out += `<rect x="${x}" y="${y}" width="552" height="156" rx="20" fill="${on ? '#173347' : '#18252b'}" stroke="${on ? '#78bce8' : '#2e424c'}" stroke-width="4"/>`;
+      out += `<text x="${x + 276}" y="${y + 62}" text-anchor="middle" fill="${on ? '#78bce8' : '#8d99a6'}" font-family="DM Sans" font-size="34" font-weight="700">${on ? rows[i][0] : 'ABCD'[i]}</text>`;
+      out += `<text x="${x + 276}" y="${y + 122}" text-anchor="middle" fill="#f4f0e6" font-family="DM Sans" font-size="38" font-weight="700">${on ? rows[i][1] : ''}</text>`;
+    }
+    out += '</svg></div>';
+    return out;
+  }
+
   /* Helper: Chalkboard Formula + Result Layout */
   function calcScene(title, exprLines, activeLine, displayVal, resultColor) {
     const col = resultColor || 'amber';
@@ -311,7 +325,7 @@
     </div>`;
   }
 
-  window.A15b_UI = { card, svgBankDesk, svgTwoPanel, svgThreeParty, svgCoverShelf, svgFourNodes, calcScene };
+  window.A15b_UI = { card, svgBankDesk, svgTwoPanel, svgThreeParty, svgCoverShelf, svgFourNodes, svgFourOptions, calcScene };
 
   window.renderAt = function renderAt(t) {
     const band1 = document.getElementById('band1');

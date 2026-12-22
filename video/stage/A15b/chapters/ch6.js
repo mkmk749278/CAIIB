@@ -30,7 +30,7 @@
         return { kicker: '4 Months', kickerColor: 'sage', html: UI.svgTwoPanel('right', 'Her Policy', 'Non-Payment', 'After Due', 'Payable', '4 Months', 'Waiting'), strip: '' };
       }
       if (s === 6 || (inHold && t >= 1150)) {
-        return { kicker: 'Mix 3', html: UI.svgTwoPanel('both', 'LOC', 'ECGC?', 'Insurer', 'LOC', 'EXIM Bank?', 'Lender', '#78bce8', '#e8b05c'), strip: '' };
+        return { kicker: 'Mix 3', html: UI.svgTwoPanel('both', 'LOC', 'ECGC?', 'Who?', 'LOC', 'EXIM Bank?', 'Who?', '#78bce8', '#e8b05c'), strip: '' };
       }
       return { kicker: 'EXIM', kickerColor: 'sage', html: UI.svgTwoPanel('right', 'LOC', 'Lending', 'Not ECGC', 'Answer', 'EXIM', 'Next: 6 Qs'), strip: '' };
     }
@@ -62,7 +62,7 @@
         return { kicker: '1&2', kickerColor: 'sage', html: UI.svgTwoPanel('left', 'True', '1&2', 'True', 'False', 'Stmt 3', 'ECGC', '#62c79b', '#e67a68'), strip: '' };
       }
       if (s === 4 || (inHold && t >= 1209)) {
-        return { kicker: 'Q3·False?', html: UI.svgTwoPanel('both', 'A/B/D', 'True', 'Check', 'Opt-C', 'SB+6m', 'False?', '#78bce8', '#e8b05c'), strip: '' };
+        return { kicker: 'Q3·False?', html: UI.svgFourOptions([['A·ECGC', 'Commerce·IRDAI'], ['B·EXIM', '1981·RBI'], ['C·EXIM', 'SB+6m Deposits'], ['D·ECGC', 'Since 1957']], t >= 1229.19 ? 4 : t >= 1223.83 ? 3 : t >= 1218.83 ? 2 : t >= 1213.51 ? 1 : 0), strip: '' };
       }
       return { kicker: 'Opt-C', kickerColor: 'coral', html: UI.svgTwoPanel('right', 'Opt-C', 'False!', 'No-SB/CA', 'Act', '≥12m', 'Deposits', '#e67a68', '#62c79b'), strip: 'RULE', stripHi: 'coral' };
     }
@@ -107,8 +107,8 @@
         return {
           kicker: 'Q6·Date?',
           html: UI.calcScene('Last Date?', [
-            ['Due Date', '10 Jun (+4m)'],
-            ['Recalled', '20 Aug (+1m)']
+            ['Due Date', '10 June'],
+            ['Recalled', '20 August']
           ], 1, '?', 'amber'),
           strip: ''
         };

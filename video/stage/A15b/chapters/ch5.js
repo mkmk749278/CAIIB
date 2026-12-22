@@ -21,7 +21,7 @@
         return {
           kicker: 'Q1·NEIA',
           html: UI.calcScene('Loan & Who?', [
-            ['Contract', '₹40 Cr × 85%'],
+            ['Contract', '₹40 Cr · 85%'],
             ['Borrower', '?']
           ], 1, '?', 'amber'),
           strip: ''
@@ -136,7 +136,7 @@
           kicker: 'PC Default',
           html: UI.calcScene('ECGC Pays?', [
             ['PC Loss', '₹12 Crore'],
-            ['Ind-PC', '2/3 Share']
+            ['Ind-PC Share', '?']
           ], 1, '?', 'amber'),
           strip: ''
         };

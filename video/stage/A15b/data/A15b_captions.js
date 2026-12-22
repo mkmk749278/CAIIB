@@ -2256,13 +2256,13 @@ window.A15b_CAPTIONS = [
   },
   {
     "s": 1266.771,
-    "e": 1269.018,
-    "t": "A question like this came up in December twenty"
+    "e": 1268.011,
+    "t": "A question like this came up"
   },
   {
-    "s": 1269.018,
+    "s": 1268.011,
     "e": 1269.874,
-    "t": "twenty-five."
+    "t": "in December twenty twenty-five."
   },
   {
     "s": 1269.874,

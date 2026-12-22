@@ -211,7 +211,7 @@
           kicker: '$20k Back',
           html: UI.calcScene('Whose?', [
             ['Recovered', '$20,000'],
-            ['Ratio', '90 : 10']
+            ['Loss / Paid', '$80k / $72k']
           ], 1, '?', 'amber'),
           strip: ''
         };
@@ -304,8 +304,8 @@
         return {
           kicker: 'Q2 · Report?',
           html: UI.calcScene('Report By?', [
-            ['Due Date', '1 Mar (+4m)'],
-            ['Recalled', '10 Apr (+1m)']
+            ['Due Date', '1 March'],
+            ['Recalled', '10 April']
           ], 1, '?', 'amber'),
           strip: ''
         };
