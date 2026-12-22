@@ -1,6 +1,6 @@
 # A11 · "Ten Loans in a Row, or Three Outages a Day? Binomial and Poisson Distributions" · CLASS EDITION (r2, with cue sheet)
 
-- Status: **c1 (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_A11_r1.md`), corrected by Claude; every sum checked · blind listening r1 asked
+- Status: **c1.1 (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_A11_r1.md`), corrected by Claude; every sum checked · blind listening r1: 7 / 8 / 9 / 8.5, fixed; r2 asked
 - Syllabus: A6.6 and A6.7. Facts with opened sources: `gemini_ABM_SCRIPT_A11_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module A · May / June 2027".
 - Story: Gomti Bank, Lucknow (illustrative), as in A01 and A02; case: Mahakoshal Bank, Jabalpur: Sudhakar, Nidhi, Arjun.
@@ -15,7 +15,7 @@ N001 · Good to see you back at the desk—keep your basic calculator beside you
 > 1 S: "Gomti Bank, Lucknow morning desk"
 > 2 C: "Opening card: CAIIB Advanced Bank Management · Module A · Binomial & Poisson Distributions (OpenStax §4.3 & §4.6 · NIST) · May / June 2027"
 
-N002 · Last class ended with one yes-or-no trial: one borrower pays the Equated Monthly Instalment, the EMI, or does not. We found that its variance is simply p times q, the chance of yes times the chance of no. Keep that p and q; today they carry the whole class.
+N002 · Last class ended with one yes-or-no trial: one borrower pays the EMI, or does not. We found that its variance is simply p times q, the chance of yes times the chance of no. Keep that p and q; today they carry the whole class.
 
 > 1 B: "Single yes/no trial recap: p = 0.05, q = 0.95 → E(X) = 0.05, Var = 0.0475, SD = 0.2179"
 
@@ -23,7 +23,7 @@ N003 · Now Branch Manager Alka puts the exact follow-up question on the confere
 
 > 1 S: "Alka, Dheeraj, and Farooq at Lucknow conference table"
 
-N004 · Right beside Alka's loan batch sits a second counting problem from Operations Officer Farooq: unexpected breakdowns at the lobby Automated Teller Machine, or ATM, averaging three breakdowns a day, with no fixed upper limit on how many could strike.
+N004 · Right beside Alka's loan batch sits a second counting problem from Operations Officer Farooq: unexpected breakdowns at the lobby ATM, averaging three breakdowns a day, with no fixed upper limit on how many could strike.
 
 > 1 C: "Two Counting Worlds: Left — Fixed batch of 10 loans (Binomial) | Right — Rare ATM breakdowns per day (Poisson)"
 
@@ -97,7 +97,7 @@ N021 · Instead of adding one, two, three, four, and five defaults separately, c
 
 > 1 B: "P(X = 0) = (0.90)^5"
 
-N022 · On your basic calculator, multiply zero point nine five times—zero point nine, times zero point nine, times zero point nine, times zero point nine, times zero point nine—and the display reads zero point five nine zero four nine.
+N022 · On your basic calculator, multiply zero point nine by itself five times in a row, and the display reads zero point five nine zero four nine.
 
 > 1 B: "Keys: 0.9 × 0.9 × 0.9 × 0.9 × 0.9 = 0.59049"
 
@@ -105,11 +105,11 @@ N023 · Subtract from one: press one, minus, zero point five nine zero four nine
 
 > 1 G: "P(X ≥ 1) = 1 − 0.59049 = 0.4095 (40.95%)"
 
-N024 · One more slice from the exact same five-loan batch: what is the probability of at most one default, meaning X less than or equal to one?
+N024 · One more slice from the same five-loan batch: what is the probability of at most one default, meaning X less than or equal to one?
 
 > 1 B: "Find P(X ≤ 1) = P(0) + P(1)"
 
-N025 · Never forget zero! At most one always means zero defaults plus one default.
+N025 · Never forget zero. At most one always means zero defaults plus one default.
 
 > 1 G: "Trap watch: 'At most 1' ALWAYS includes X = 0!"
 
@@ -125,7 +125,7 @@ N028 · Now pick up your basic calculator and try a four-loan batch yourself.
 
 > 1 S: "Learner Practice 1: n = 4 loans, p = 0.20, q = 0.80"
 
-N029 · Out of four independent loans, each has a zero point two zero chance of late payment and a zero point eight zero chance of timely payment; find the probability of zero late loans, exactly one late loan, at least one late loan, and at most one late loan.
+N029 · Out of four independent loans, each has a zero point two zero chance of late payment and a zero point eight zero chance of timely payment; pause the video and take a minute to find the probability of zero late loans, exactly one late loan, at least one late loan, and at most one late loan.
 
 > 1 B: "Given: n = 4, p = 0.20, q = 0.80 | Find: P(0), P(1), P(≥1), P(≤1)" · H: 15 s
 
@@ -155,7 +155,7 @@ N035 · Here is the most asked rule of the Binomial distribution: because Varian
 
 > 1 C: "Memory Hook 1: 'In Binomial, Variance is always smaller than Mean because you multiply by q.'"
 
-N036 · If an exam option claims a Binomial distribution has a Mean of five and a Variance of six, cross it out instantly—that is mathematically impossible!
+N036 · If an exam option claims a Binomial distribution has a Mean of five and a Variance of six, cross it out instantly—that is mathematically impossible.
 
 > 1 G: "Trap: Binomial Var > Mean → IMPOSSIBLE!"
 
@@ -179,13 +179,13 @@ N041 · Step three: divide Mean by p to recover n—press six, divided by, zero 
 
 > 1 G: "n = Mean ÷ p = 6 ÷ 0.30 = 20 loans"
 
-N042 · Check it forward: twenty times zero point three zero is six, and six times zero point seven zero is four point two—exact match.
+N042 · Check it forward: twenty times zero point three zero is six, and six times zero point seven zero is four point two.
 
 > 1 B: "Verify: 20 × 0.30 = 6.0 | 6.0 × 0.70 = 4.2"
 
 N043 · Your turn on the calculator: a Binomial distribution has a Mean of eight and a Variance of four point eight; find q, p, and n.
 
-> 1 B: "Learner Sum 2: Mean = 8, Var = 4.8 | Find: q, p, n" · H: 10 s
+> 1 B: "Learner Sum 2: Mean = 8, Var = 4.8 | Find: q, p, n" · H: 15 s
 
 N044 · Divide four point eight by eight to get q equal to zero point six zero; subtract from one to get p equal to zero point four zero; divide eight by zero point four zero to get n equal to twenty—verify: twenty times zero point four is eight, times zero point six is four point eight.
 
@@ -203,7 +203,7 @@ N047 · Look at our first case, Alka's ten-loan batch with p equal to zero point
 
 > 1 B: "Case 1: (10 + 1) × 0.20 = 2.2 → Unique mode = 2"
 
-N048 · Now take the famous past-exam trap: n equals eight and p equals zero point five zero. Eight plus one is nine, times zero point five zero equals four point five—never pick four point five as the mode! A discrete loan count cannot be four point five, so drop the decimal to get the unique mode of four.
+N048 · Now take the famous past-exam trap: n equals eight and p equals zero point five zero. Eight plus one is nine, times zero point five zero equals four point five—never pick four point five as the mode. A discrete loan count cannot be four point five, so drop the decimal to get the unique mode of four.
 
 > 1 G: "Classic Trap: n = 8, p = 0.50 → (8 + 1) × 0.50 = 4.5 → Mode = 4 (NEVER 4.5!)"
 
@@ -211,7 +211,7 @@ N049 · Now take the second case, where m lands on an exact whole integer: suppo
 
 > 1 B: "Case 2: (11 + 1) × 0.25 = 3.0 (exact integer!)"
 
-N050 · Whenever n plus one times p is an exact integer, the Binomial distribution is bimodal—two neighbouring counts tie for the peak, at m minus one and m, so here both two and three are modes with the exact same probability.
+N050 · Whenever n plus one times p is an exact integer, the Binomial distribution is bimodal—two neighbouring counts tie for the peak, at m minus one and m, so here both two and three are modes with the same probability.
 
 > 1 G: "Exact integer m = 3 → Bimodal: modes are 2 and 3"
 
@@ -245,7 +245,7 @@ N057 · The Poisson probability formula for exactly x events is e raised to the 
 
 > 1 C: "Poisson PMF: P(X = x) = [ e^(−λ) × λ^x ] ÷ x!"
 
-N058 · And on a basic calculator, you do not even need factorials after P of zero: since P of zero equals e to the minus lambda, every next probability equals the previous probability times lambda divided by x.
+N058 · And on a basic calculator, you do not even need factorials after P of zero: since P of zero equals e to the minus lambda, each new probability P of x equals the previous probability times lambda, divided by that new count x.
 
 > 1 B: "Basic-calc recurrence: P(0) = e^(−λ) | P(x) = P(x−1) × (λ ÷ x)"
 
@@ -273,17 +273,17 @@ N064 · With zero point one four nine four still on display, press times three, 
 
 > 1 B: "P(2) = 0.1494 × 3 ÷ 2 = 0.2241"
 
-N065 · Finally, for at most two breakdowns, add all three counts—never forget zero! Zero point zero four nine eight plus zero point one four nine four plus zero point two two four one equals zero point four two three three.
+N065 · Finally, for at most two breakdowns, add all three counts—never forget zero. Zero point zero four nine eight plus zero point one four nine four plus zero point two two four one equals zero point four two three three.
 
 > 1 G: "P(X ≤ 2) = 0.0498 + 0.1494 + 0.2241 = 0.4233"
 
-N066 · Quick check by factoring out e to the minus three: one plus three plus four point five equals eight point five, times zero point zero four nine eight equals zero point four two three three—exact match.
+N066 · Quick check by factoring out e to the minus three: one, plus three, plus three squared over two — which is four point five — equals eight point five, times zero point zero four nine eight equals zero point four two three three.
 
 > 1 B: "Verify: 0.0498 × (1 + 3 + 4.5) = 0.0498 × 8.5 = 0.4233"
 
 N067 · Now your turn on the basic calculator: suppose helpdesk errors average lambda equal to two per shift, with e to the minus two given as zero point one three five three; find P of one error, and P of at least one error.
 
-> 1 B: "Learner Sum 4: λ = 2, e^(−2) = 0.1353 | Find: P(1) and P(≥1)" · H: 10 s
+> 1 B: "Learner Sum 4: λ = 2, e^(−2) = 0.1353 | Find: P(1) and P(≥1)" · H: 15 s
 
 N068 · P of one equals zero point one three five three times two, which is zero point two seven zero six.
 
@@ -301,7 +301,7 @@ N071 · Suppose Farooq's call desk receives an average of six calls per hour, an
 
 > 1 S: "Teacher Sum 6: 6 calls/hour → 20-minute window"
 
-N072 · Never compute an hourly probability and divide it by three—always scale lambda proportionally first!
+N072 · Never compute an hourly probability and divide it by three—always scale lambda proportionally first.
 
 > 1 B: "λ_new = 6 × (20 ÷ 60) = 2 calls per 20 min"
 
@@ -349,7 +349,7 @@ N083 · Adding P of zero and P of one gives zero point four zero five nine for a
 
 > 1 G: "P(≤1) = 0.4059 | P(≥2) = 1 − 0.4059 = 0.5941"
 
-N084 · Check how close the two spreads are: exact Binomial Standard Deviation is the square root of two hundred times zero point zero one times zero point nine nine—square root of one point nine eight, equal to one point four zero seven one—while Poisson Standard Deviation is square root of two, equal to one point four one four two; almost identical!
+N084 · Check how close the two spreads are: exact Binomial Standard Deviation is the square root of two hundred times zero point zero one times zero point nine nine—square root of one point nine eight, equal to one point four zero seven one—while Poisson Standard Deviation is square root of two, equal to one point four one four two; almost identical.
 
 > 1 B: "Binomial SD = √1.98 = 1.4071 vs Poisson SD = √2 = 1.4142"
 
@@ -367,11 +367,11 @@ N087 · With lambda equal to one, P of zero is simply e to the minus one, which 
 
 ## Part 4 · Shape Card: Skewness and Kurtosis of Binomial and Poisson
 
-N088 · Past exams have also asked the shape of these two curves, with the skewness and kurtosis we learnt earlier. Four short formulas, one card.
+N088 · Before we test everything in a branch audit, past exams also ask the shape of these two curves. A Poisson curve is highest near lambda. Four short formulas give the rest: skewness and kurtosis.
 
 > 1 C: "Shape Card: Binomial vs Poisson Skewness & Kurtosis"
 
-N089 · For a Binomial distribution, skewness equals q minus p divided by the square root of n times p times q—so when p equals zero point five, q minus p is zero and the Binomial curve is perfectly symmetrical—and kurtosis beta-two equals three plus one minus six p q, all divided by n p q.
+N089 · For a Binomial distribution, skewness equals q minus p divided by the square root of n times p times q—so when p equals zero point five, q minus p is zero and the Binomial curve is perfectly symmetrical—and kurtosis beta-two equals three, plus the fraction one minus six p q divided by n p q.
 
 > 1 B: "Binomial: Skewness = (q − p) ÷ √(npq) | Kurtosis β₂ = 3 + (1 − 6pq) ÷ (npq)"
 
@@ -407,7 +407,7 @@ N096 · Five plus one is six, times zero point five zero equals exactly three—
 
 N097 · Question three: Arjun reviews lobby ATM cash-jam logs averaging lambda equal to two jams per day, with e to the minus two equal to zero point one three five three; find the probability of strictly fewer than two jams in a day.
 
-> 1 B: "Case Q3: λ = 2, e^(−2) = 0.1353 | Find: P(X < 2)" · H: 10 s
+> 1 B: "Case Q3: λ = 2, e^(−2) = 0.1353 | Find: P(X < 2)" · H: 15 s
 
 N098 · Strictly fewer than two means zero jams plus one jam: P of zero is zero point one three five three, P of one is zero point one three five three times two equal to zero point two seven zero six, and adding them gives zero point four zero five nine.
 
@@ -449,7 +449,7 @@ N106 · It is a mathematical constant approximately equal to two point seven one
 
 N107 · Question three, in the style of a past paper: a call centre averages one hundred calls per day under a Poisson distribution; if the daily average rises from one hundred to one hundred and twenty calls, what happens to the probability of receiving exactly one hundred calls?
 
-> 1 B: "Exam Round Q3: λ rises 100 → 120 | Effect on P(X = 100)?" · H: 7 s
+> 1 B: "Exam Round Q3: λ rises 100 → 120 | Effect on P(X = 100)?" · H: 10 s
 
 N108 · That probability decreases, because the peak of the Poisson curve shifts rightward from one hundred toward one hundred and twenty.
 
@@ -473,7 +473,7 @@ N112 · Skewness equals q minus p divided by the square root of n p q, and it eq
 
 N113 · Before we close today's notebook, take a moment to recall the four core rules we built today.
 
-> 1 C: "Closing recall: 4 core rules of A11" · H: 8 s
+> 1 C: "Closing recall: 4 core rules of A11" · H: 12 s
 
 N114 · Binomial needs fixed n independent yes-or-no trials with Variance smaller than Mean; Binomial mode drops decimals on non-integers and is bimodal on exact integers; Poisson has Mean equal to Variance equal to lambda and always scales lambda before computing; and large n with small p links Binomial to Poisson via lambda equal to n p.
 

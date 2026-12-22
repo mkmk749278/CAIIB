@@ -1,6 +1,6 @@
 # A07 · "How Wide Is the Wobble: Standard Deviation, Variance, and Coefficient of Variation" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1.1 (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_A07_r1.md`), corrected by Claude; every sum checked · blind listening r1 asked
+- Status: **c1.2 (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_A07_r1.md`), corrected by Claude; every sum checked · blind listening r1, r2: 7 / 7 / 9 / 7.5, fixed; r3 asked
 - Syllabus: A3.10. Facts with opened sources: `gemini_ABM_SCRIPT_A07_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module A · May / June 2027".
 - Story: Gomti Bank, Lucknow (illustrative), as in A01 and A02; case: Vedavati Bank, Kadapa: Prakash, Meenakshi, Arvind, Jyoti.
@@ -10,15 +10,15 @@
 
 ## Warm-up
 
-N001 · Back at Gomti Bank's Lucknow branch, Regional Credit Head Kalpana lays two monthly collection reports side by side on Alka's desk and asks a sharp operational question: Lucknow averages forty lakh with a wobble of six lakh, while Kanpur averages eighty lakh with a wobble of eight lakh — which branch is actually steadier?
+N001 · Good to be back at the Lucknow counter with you. First, last class's homework: a loan table whose last class reads above sixty days. Range breaks, because there is no highest figure. Quartile deviation still works, because it uses only the middle fifty per cent.
 
 > 0 C: edition card "CAIIB ABM · Standard Deviation, Variance & Coefficient of Variation · May / June 2027" · 1 S: Lucknow branch desk; Kalpana placing Lucknow and Kanpur collection sheets before Alka, Dheeraj and Farooq
 
-N002 · Before Alka answers Kalpana, Dheeraj quickly closes last class's homework on an open-ended loan turnaround table reading above sixty days at the top: Range breaks because there is no fixed maximum, whereas Quartile Deviation still works smoothly because it uses only the first and third quartiles inside the middle fifty per cent.
+N002 · Now Kalpana lays two collection reports side by side on Alka's desk. Lucknow averages forty lakh with a wobble of six lakh. Kanpur averages eighty lakh with a wobble of eight. Which branch is steadier?
 
 > 1 N: "Previous homework check: Open-ended top class breaks Range (no max), but QD = (Q₃ − Q₁) ÷ 2 still works ✓"
 
-N003 · Good to be back at the Lucknow counter with you. Today you will learn how to measure spread accurately using variance and standard deviation — both for a short list of figures and for a grouped table, pressing every key on a basic calculator with no square button — how shifting or scaling branch numbers changes spread, and how the coefficient of variation settles Kalpana's two-branch steadiness contest.
+N003 · Today you will learn how to measure spread accurately using variance and standard deviation — both for a short list of figures and for a grouped table, pressing every key on a basic calculator with no square button — how shifting or scaling branch numbers changes spread, and how the coefficient of variation settles Kalpana's two-branch steadiness contest.
 
 > 1 M: 4-branch lesson map — "Ungrouped SD & Variance" · "Grouped Table SD" · "Zero SD, Shift & Scale" · "Coefficient of Variation"
 
@@ -88,11 +88,11 @@ N019 · Let us check our sum of squares of one hundred sixty by a second, indepe
 
 > 1 C: shortcut card "Shortcut: Σ(x − x̄)² = Σx² − n × x̄ × x̄"
 
-N020 · Square each raw number by pressing multiply and the number again. The five squares go into the last column one by one, and we keep a running total beside them. You only need the last figure of that running total: two thousand five hundred eighty.
+N020 · Square each raw number by pressing multiply and the number again. Square each of the five figures — fourteen, eighteen, twenty-two, twenty-six, and thirty — and add them up in the last column; that running total comes to two thousand five hundred eighty.
 
 > 1 B: "Σx² = 196 + 324 + 484 + 676 + 900 = 2,580"
 
-N021 · Now compute n times mean times mean on your calculator: five times twenty-two equals one hundred ten, times twenty-two equals two thousand four hundred twenty. Subtract: two thousand five hundred eighty minus two thousand four hundred twenty equals one hundred sixty — exact match with our deviation table!
+N021 · Now compute n times mean times mean on your calculator: five times twenty-two equals one hundred ten, times twenty-two equals two thousand four hundred twenty. Subtract: two thousand five hundred eighty minus two thousand four hundred twenty equals one hundred sixty — exact match with our deviation table.
 
 > 1 G: "n·x̄² = 5 × 22 × 22 = 2,420 · SS = 2,580 − 2,420 = 160 ✓"
 
@@ -104,11 +104,11 @@ N023 · One quick exam-hall habit: check whether the question says population, c
 
 > 1 N: "Exam check: 'population / census' → ÷ N · 'sample' → ÷ (n − 1)"
 
-N024 · Also watch a fast one-tap question that has appeared in a past exam: if the question already hands you the variance — say population variance equals sixty-four — do not re-square anything! Standard deviation is simply the square root of variance, so press the square-root key once and you are done.
+N024 · Also watch a fast one-tap question that has appeared in a past exam: if the question already hands you the variance — say population variance equals sixty-four — do not re-square anything. Standard deviation is simply the square root of variance, so press the square-root key once and you are done.
 
 > 1 N: "Given Variance → press √ once to get SD · Given SD → multiply SD × SD to get Variance"
 
-N025 · Keep that as our second memory line: population divides by N; sample divides by n minus one.
+N025 · Remember it like this: a population divides by N, a sample divides by n minus one.
 
 > 1 C: hook card 2 "Population divides by N; sample divides by n minus one"
 
@@ -120,7 +120,7 @@ N027 · Let us check your steps. Sum is six plus eight plus ten plus twelve plus
 
 > 1 G: "Mean = 10 · SS = 16+4+0+4+16 = 40 · σ = √(40÷5) = √8 = 2.83 · s = √(40÷4) = √10 = 3.16 ✓"
 
-N028 · Keep our first memory line for the whole procedure: mean first, gaps next, square each gap by multiplying it by itself, average, then square root.
+N028 · So the whole procedure is: mean first, gaps next, square each gap, average, then square root.
 
 > 1 C: hook card 1 "Mean first, gaps next, square each gap by multiplying it by itself, average, then square root"
 
@@ -154,11 +154,11 @@ N035 · Step four: add the four weighted squares: four hundred fifty plus sevent
 
 > 1 G: "Σf·(m−25)² = 1,050 · σ² = 1,050 ÷ 10 = 105 · σ = √105 = 10.25 hours ✓"
 
-N036 · Let us verify one thousand fifty using the grouped shortcut: sum of f times m squared, minus N times mean squared. Take the first row: ten times ten is one hundred, times its frequency two is two hundred. The other three rows work the same way, and the column adds up to seven thousand three hundred.
+N036 · Let us verify one thousand fifty using the grouped shortcut: sum of f times m squared, minus N times mean squared. Take the first row: ten times ten is one hundred, times its frequency two is two hundred. Do the same for the other three rows — squaring twenty, thirty, and forty and multiplying each by its frequency — and the column adds up to seven thousand three hundred.
 
 > 1 B: "Shortcut check: Σ(f·m²) = 200 + 1,200 + 2,700 + 3,200 = 7,300"
 
-N037 · Subtract N times mean times mean: ten times twenty-five is two hundred fifty, times twenty-five is six thousand two hundred fifty. Seven thousand three hundred minus six thousand two hundred fifty equals one thousand fifty — exact match!
+N037 · Subtract N times mean times mean: ten times twenty-five is two hundred fifty, times twenty-five is six thousand two hundred fifty. Seven thousand three hundred minus six thousand two hundred fifty equals one thousand fifty �.
 
 > 1 N: "7,300 − (10 × 25 × 25) = 7,300 − 6,250 = 1,050 → σ = √(1,050 ÷ 10) = 10.25 ✓"
 
@@ -184,11 +184,11 @@ N042 · Property one takes one clean sentence: when every single observation in 
 
 > 1 C: property card 1 "All observations identical → Variance = 0 and SD = 0"
 
-N043 · Property two is change of origin — adding or subtracting the exact same fixed amount to every observation. Suppose Gomti Bank pays every officer in Lucknow a flat ten thousand rupee festival allowance on top of their monthly salary. The average salary rises by ten thousand, but did the gap between any two officers change?
+N043 · Property two is change of origin — adding or subtracting the same fixed amount to every observation. Suppose Gomti Bank pays every officer in Lucknow a flat ten thousand rupee festival allowance on top of their monthly salary. The average salary rises by ten thousand, but did the gap between any two officers change?
 
 > 1 B: "Every x → x + 10 · Mean shifts by +10 · Gaps (x − x̄) unchanged!"
 
-N044 · Not by a single rupee! Every data point moves right by ten thousand, and the mean also moves right by ten thousand, so every distance from the mean stays frozen. Therefore, adding or subtracting a constant leaves both standard deviation and variance completely unchanged.
+N044 · Not by a single rupee. Every data point moves right by ten thousand, and the mean also moves right by ten thousand, so every distance from the mean stays frozen. Therefore, adding or subtracting a constant leaves both standard deviation and variance completely unchanged.
 
 > 1 C: property card 2 "Change of origin (X + b or X − b): SD unchanged · Variance unchanged"
 
@@ -196,7 +196,7 @@ N045 · Property three is change of scale — multiplying every observation by a
 
 > 1 B: "Every x → 3x · SD multiplies by 3 · Variance multiplies by 3 × 3 = 9"
 
-N046 · Now watch what happens to Variance when you multiply every value by three. Because Variance squares every gap, multiplying every value by three multiplies Variance by three squared — which is nine! That is why Variance of a times X plus b equals a squared times Variance of X: drop the added constant b completely, and multiply old variance by a times a.
+N046 · Now watch what happens to Variance when you multiply every value by three. Because Variance squares every gap, multiplying every value by three multiplies Variance by three squared — which is nine. That is why Variance of a times X plus b equals a squared times Variance of X: drop the added constant b completely, and multiply old variance by a times a.
 
 > 1 C: property card 3 "Y = aX + b → SD(Y) = |a| × SD(X) · Var(Y) = (a × a) × Var(X)"
 
@@ -204,11 +204,11 @@ N047 · This exact scaling rule has been tested in a past exam. Let us check it 
 
 > 1 C: Teacher Sum T3 "SD(X) = 5, Var(X) = 25 · Transform Y = 3X + 10 → Find SD(Y) and Var(Y)"
 
-N048 · First drop the plus ten completely — adding ten shifts the whole set without changing spread. Next scale by three: new standard deviation is three times five equals fifteen. For variance, multiply three by three to get nine, then nine times twenty-five equals two hundred twenty-five. Check: fifteen times fifteen equals two hundred twenty-five — exact match!
+N048 · First drop the plus ten completely — adding ten shifts the whole set without changing spread. Next scale by three: new standard deviation is three times five equals fifteen. For variance, multiply three by three to get nine, then nine times twenty-five equals two hundred twenty-five. Check: fifteen times fifteen equals two hundred twenty-five �.
 
 > 1 G: "SD(Y) = 3 × 5 = 15 · Var(Y) = (3 × 3) × 25 = 9 × 25 = 225 · Check: 15 × 15 = 225 ✓"
 
-N049 · Keep our third memory line sharp: add a constant and spread stands still; multiply by k and SD scales by k, variance by k squared.
+N049 · In one line: add a constant and spread stands still; multiply by k and SD scales by k, variance by k squared.
 
 > 1 C: hook card 3 "Add a constant and spread stands still; multiply by k and SD scales by k, variance by k squared"
 
@@ -226,7 +226,7 @@ N052 · Now Alka turns back to Kalpana's opening question on the Lucknow desk. L
 
 > 1 S: CV Consistency Gauge — Lucknow (Mean ₹40L, SD ₹6L) vs Kanpur (Mean ₹80L, SD ₹8L)
 
-N053 · Not so fast! A six lakh swing on a forty lakh branch is a much bigger proportional wobble than an eight lakh swing on an eighty lakh branch. Just as you cannot compare standard deviations measured in different units — like centimetres versus kilograms — you also cannot compare raw standard deviations fairly when two branches have very different averages.
+N053 · Not so fast. A six lakh swing on a forty lakh branch is a much bigger proportional wobble than an eight lakh swing on an eighty lakh branch. Just as you cannot compare standard deviations measured in different units — like centimetres versus kilograms — you also cannot compare raw standard deviations fairly when two branches have very different averages.
 
 > 1 N: "Raw SD is an absolute measure — fails when units differ OR means sit far apart"
 
@@ -254,7 +254,7 @@ N059 · Let us work one together so you never fall into the dropped-hundred trap
 
 > 1 C: Teacher Sum T4 "SD = ₹12L · CV = 25% → Find Arithmetic Mean"
 
-N060 · Press twelve divided by twenty-five equals zero point four eight. Now do NOT stop there — multiply by one hundred! Zero point four eight times one hundred equals forty-eight lakh. Quick check: twelve divided by forty-eight is zero point two five, times one hundred equals twenty-five per cent — exact match!
+N060 · Press twelve divided by twenty-five equals zero point four eight. Now do NOT stop there — multiply by one hundred. Zero point four eight times one hundred equals forty-eight lakh. Quick check: twelve divided by forty-eight is zero point two five, times one hundred equals twenty-five per cent �.
 
 > 1 G: "Mean = (12 ÷ 25) × 100 = 0.48 × 100 = ₹48L · Check: (12 ÷ 48) × 100 = 25% ✓"
 
@@ -262,7 +262,7 @@ N061 · Notice the two traps we just dodged: first, never forget the times one h
 
 > 1 C: trap box "Trap: Dropping × 100 gives 0.48 instead of 48 · Mean keeps original units (₹L), never %"
 
-N062 · Hold onto our fourth memory line: CV is SD over Mean times one hundred — lower CV means steadier performance.
+N062 · So: CV is SD over Mean times one hundred — lower CV means steadier performance.
 
 > 1 C: hook card 4 "CV is SD over Mean times one hundred — lower CV means steadier performance"
 
@@ -282,7 +282,7 @@ N065 · Now let us put every tool to work at another bank. At Vedavati Bank's Ka
 
 N066 · Question one comes from Meenakshi's recovery comparison. Kadapa's North Wing averages fifty lakh rupees in monthly recoveries with a standard deviation of nine lakh, while the South Wing averages seventy-five lakh with a standard deviation of twelve lakh. Compute both coefficients of variation and name which wing is more consistent.
 
-> 1 C: Case Q1 "North: Mean ₹50L, SD ₹9L · South: Mean ₹75L, SD ₹12L → Find both CVs & steadier wing" · H: 10 s
+> 1 C: Case Q1 "North: Mean ₹50L, SD ₹9L · South: Mean ₹75L, SD ₹12L → Find both CVs & steadier wing" · H: 20 s
 
 N067 · For North Wing: nine divided by fifty equals zero point one eight, times one hundred gives eighteen per cent. For South Wing: twelve divided by seventy-five equals zero point one six, times one hundred gives sixteen per cent. Because sixteen per cent is lower than eighteen per cent, South Wing is more consistent. The near miss is picking North Wing merely because its raw standard deviation of nine lakh is smaller than twelve lakh.
 
@@ -304,17 +304,17 @@ N071 · Add ten plus fourteen plus eighteen plus twenty-two equals sixty-four, d
 
 > 1 G: "Mean = 16 · SS = 80 · σ = √(80÷4) = √20 = 4.47 · s = √(80÷3) = √26.67 = 5.16 ✓"
 
-N072 · Question four tests Kadapa's budget revision. South Wing's monthly recoveries currently have a standard deviation of twelve lakh and a variance of one hundred forty-four. Next year, Prakash adds a flat five lakh bonus to every month's figure and then doubles every resulting figure — written as Y equals two X plus ten. What are the new standard deviation and the new variance?
+N072 · Question four tests Kadapa's budget revision. South Wing's monthly recoveries currently have a standard deviation of twelve lakh and a variance of one hundred forty-four. Next year, Prakash adds a flat five lakh bonus to every month's figure and then doubles every resulting figure — so that five doubles to ten, written as Y equals two X plus ten. What are the new standard deviation and the new variance?
 
-> 1 C: Case Q4 "Old SD = ₹12L, Var = 144 · Y = 2X + 10 → Find new SD and new Variance" · H: 10 s
+> 1 C: Case Q4 "Old SD = ₹12L, Var = 144 · Y = 2X + 10 → Find new SD and new Variance" · H: 15 s
 
 N073 · Drop the plus ten completely because adding a constant leaves spread untouched. Multiply old standard deviation by two: two times twelve equals twenty-four lakh. For variance, square the multiplier two — two times two equals four — and multiply by one hundred forty-four: four times one hundred forty-four equals five hundred seventy-six. Check: twenty-four times twenty-four equals five hundred seventy-six.
 
 > 1 G: "New SD = 2 × 12 = ₹24L · New Var = (2 × 2) × 144 = 576 · Check: 24 × 24 = 576 ✓"
 
-N074 · Question five closes Prakash's review. Kadapa's fee-income desk targets a mean of sixty lakh rupees and reports a coefficient of variation of twelve point five per cent. Back-solve the standard deviation in lakh rupees.
+N074 · Question five closes Prakash's review. Kadapa's fee-income desk targets a mean of sixty lakh rupees and reports a coefficient of variation of twelve point five per cent. This time the mean is given and the spread is missing. Find the standard deviation in lakh rupees.
 
-> 1 C: Case Q5 "Mean = ₹60L · CV = 12.5% → Find SD" · H: 10 s
+> 1 C: Case Q5 "Mean = ₹60L · CV = 12.5% → Find SD" · H: 15 s
 
 N075 · Rearranging CV equals SD over Mean times one hundred gives SD equals CV times Mean, divided by one hundred. Multiply twelve point five by sixty to get seven hundred fifty, divide by one hundred, and the standard deviation is seven point five zero lakh rupees. Check: seven point five divided by sixty is zero point one two five, times one hundred equals twelve point five per cent.
 
@@ -322,9 +322,9 @@ N075 · Rearranging CV equals SD over Mean times one hundred gives SD equals CV 
 
 ## Exam Round
 
-N076 · Five quick checks to finish.
+N076 · Two last questions, and no calculator.
 
-> 1 C: banner "EXAM ROUND · 5 Questions"
+> 1 C: banner "EXAM ROUND · 2 Questions"
 
 N077 · Question one: a branch records four consecutive daily closing balances of forty lakh, forty lakh, forty lakh, and forty lakh. Without touching your calculator, state both the variance and the standard deviation.
 
@@ -334,57 +334,29 @@ N078 · Both variance and standard deviation are exactly zero, because every obs
 
 > 1 G: "All observations identical → Variance = 0, SD = 0 ✓"
 
-N079 · Question two: an exam table already hands you the sum of squared deviations from the mean as one hundred eighty across ten observations. Compute both the population standard deviation and the sample standard deviation.
+N085 · Question two: a new branch made a profit in some months and a loss in others, and its average came to zero. Why can nobody give its coefficient of variation?
 
-> 1 C: Exam Q2 "Σ(x − x̄)² = 180, n = 10 → Find Population SD (σ) and Sample SD (s)" · H: 10 s
+> 1 C: Exam Q2 "Average = 0 → CV = ?" · H: 7 s
 
-N080 · For population standard deviation, divide one hundred eighty by ten to get eighteen, press square root: four point two four. For sample standard deviation, divide one hundred eighty by nine to get twenty, press square root: four point four seven.
+N086 · Because the mean stands below the line, and nothing can be divided by zero. For such a branch you report the standard deviation itself, in rupees.
 
-> 1 G: "σ = √(180÷10) = √18 = 4.24 · s = √(180÷9) = √20 = 4.47 ✓"
-
-N081 · Question three: if the standard deviation of a dataset is fourteen and its coefficient of variation is thirty-five per cent, find the arithmetic mean.
-
-> 1 C: Exam Q3 "SD = 14 · CV = 35% → Find Mean" · H: 10 s
-
-N082 · Divide fourteen by thirty-five to get zero point four zero, then multiply by one hundred: the arithmetic mean is forty. Check: fourteen divided by forty equals zero point three five, times one hundred equals thirty-five per cent.
-
-> 1 G: "Mean = (14 ÷ 35) × 100 = 40 ✓"
-
-N083 · Question four: if the variance of a variable X is six, what is the variance of three X minus eight?
-
-> 1 C: Exam Q4 "Var(X) = 6 → Find Var(3X − 8)" · H: 7 s
-
-N084 · Drop minus eight because subtracting a constant never changes variance. Multiply three by three to get nine, then multiply nine by six: the new variance is fifty-four.
-
-> 1 G: "Var(3X − 8) = (3 × 3) × 6 = 9 × 6 = 54 ✓"
-
-N085 · Question five: state two quick conceptual rules about Coefficient of Variation — when does a lower CV win, and why can CV not be computed when the arithmetic mean is zero?
-
-> 1 C: Exam Q5 "CV rules: Lower CV means...? Why fails when Mean = 0?" · H: 7 s
-
-N086 · A lower CV means less relative variability and greater consistency. And CV cannot be computed when the mean is zero because the mean sits in the denominator, making division by zero undefined.
-
-> 1 G: "Lower CV = more consistent · Mean = 0 → division by zero (undefined) ✓"
+> 1 G: "Mean = 0 → SD ÷ 0: not defined · report the SD in ₹ ✓"
 
 ## Close
 
 N087 · Before we close the Lucknow desk: four tools carried this lesson. Say all four names from memory first.
 
-> 1 S: 4-branch Mind Map with "SD & CV" at centre · H: 8 s
+> 1 S: 4-branch Mind Map with "SD & CV" at centre · H: 12 s
 
 N088 · First, ungrouped variance and standard deviation — using N for a population and n minus one for a sample, squaring each gap by pressing multiply and the number again. Second, grouped table standard deviation weighting every squared gap by its frequency f. Third, zero spread for identical values plus the origin-and-scale rules. Fourth, Coefficient of Variation to compare relative consistency across different averages and back-solve missing means.
 
 > 1 M: reveal 4 nodes "Ungrouped SD & Variance" · "Grouped Table SD" · "Zero SD, Shift & Scale" · "Coefficient of Variation"
 
-N089 · Keep our four memory lines close. Mean first, gaps next, square each gap by multiplying it by itself, average, then square root. Population divides by N; sample divides by n minus one. Add a constant and spread stands still; multiply by k and SD scales by k, variance by k squared. CV is SD over Mean times one hundred — lower CV means steadier performance.
-
-> 1 C: 4-hook summary card
-
 N090 · One quick practice sum for your desk before we meet again: two equity funds both show an identical coefficient of variation of twenty-five per cent, but Fund One averages twelve per cent return while Fund Two averages sixteen per cent return. Work out the standard deviation of each fund on your basic calculator.
 
 > 1 C: homework card "Both funds CV = 25% · Fund 1 Mean = 12% · Fund 2 Mean = 16% → Find SD of each" · C: "You can now (A3.10): Compute population & sample SD/Variance (raw & grouped) · Apply shift & scale rules · Compare consistency via CV & back-solve Mean/SD"
 
-N091 · Kalpana closes both Lucknow and Kanpur folders, satisfied that Kanpur is steadier at ten per cent CV. Then she slides one last pair of sheets across to Alka: both tables have the exact same arithmetic mean and the exact same standard deviation — yet one branch leans heavily toward small loans with a long tail of jumbo defaults, while the other is perfectly balanced. Next time, we measure that shape.
+N091 · Kalpana closes both Lucknow and Kanpur folders, satisfied that Kanpur is steadier at ten per cent CV. Then she slides one last pair of sheets across to Alka: both tables have the same arithmetic mean and the same standard deviation — yet one branch leans heavily toward small loans with a long tail of jumbo defaults, while the other is perfectly balanced. Next time, we measure that shape.
 
 > 1 S: preview card "Next class (A08): Skewness & Kurtosis — Measuring Distribution Shape"
 
