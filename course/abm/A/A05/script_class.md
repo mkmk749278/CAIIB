@@ -10,9 +10,9 @@
 
 ## Warm-up
 
-N001 · At Gomti Bank's Lucknow branch, Dheeraj closes his notebook on last class's gold exchange-traded fund note: twelve thousand rupees at sixty rupees bought two hundred units, and twelve thousand at one hundred twenty bought one hundred units, so twenty-four thousand divided by three hundred units came to eighty rupees a unit, the harmonic mean, not ninety.
+N001 · At Gomti Bank's Lucknow branch, Dheeraj closes his notebook on last class's cash van: out at thirty kilometres per hour, back over the same road at sixty. Two times thirty times sixty is three thousand six hundred; divided by ninety, that is forty kilometres per hour, not forty-five.
 
-> 1 S: Lucknow credit desk; Dheeraj closes gold ETF notebook · N: "₹24,000 ÷ 300 units = ₹80 (HM)"
+> 1 N: "Homework from last class: 30 out, 60 back, same distance → HM = 2 × 30 × 60 ÷ 90 = 40 km/h ✓ (not 45)"
 
 N002 · Step back into Lucknow with me — take a steady breath, and let us see what happens when one giant loan breaks the arithmetic mean.
 
