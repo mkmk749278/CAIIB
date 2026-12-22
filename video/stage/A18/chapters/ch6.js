@@ -207,8 +207,8 @@
         return {
           kicker: 'Step 3 · Flat',
           html: UI.calcScene('Loan / Cash?', [
-            ['Bengaluru Flat', '₹68L (80% LTV)'],
-            ['Stamp + Reg', '₹4.76L Excl.']
+            ['Bengaluru Flat', '₹68 Lakh'],
+            ['Stamp + Reg', '₹4.76 Lakh']
           ], 1, '?', 'amber'),
           strip: ''
         };
@@ -339,9 +339,9 @@
         return {
           kicker: 'Q4?',
           html: UI.svgShelf([
-            { top: '1', mid: 'FCNR', bot: 'NoCap?', col: '#78bce8', bg: '#173347' },
+            { top: '1', mid: 'FCNR', bot: 'NoCap?', col: '#e8b05c', bg: '#3b2d17' },
             { top: '2', mid: 'Abroad', bot: 'NRO?', col: '#e8b05c', bg: '#3b2d17' },
-            { top: '3', mid: 'Home', bot: 'ToNRE?', col: '#62c79b', bg: '#173a2c' }
+            { top: '3', mid: 'Home', bot: 'ToNRE?', col: '#e8b05c', bg: '#3b2d17' }
           ], 3),
           strip: ''
         };

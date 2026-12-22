@@ -146,7 +146,7 @@
     const b2Strk = stageIdx === 1 ? '#e8b05c' : '#2e424c';
     const b3Fill = stageIdx === 2 ? '#3f201b' : (stageIdx === 3 ? '#173a2c' : '#18252b');
     const b3Strk = stageIdx === 2 ? '#e67a68' : (stageIdx === 3 ? '#62c79b' : '#2e424c');
-    const arrowCol = stageIdx === 2 ? '#e67a68' : '#62c79b';
+    const arrowCol = stageIdx === 2 ? '#e67a68' : (stageIdx === 1 ? '#e8b05c' : '#62c79b');
     return `<div class="story-wrap"><svg viewBox="0 0 1180 370" width="1180" height="370">
       <rect x="20" y="48" width="320" height="274" rx="22" fill="${b1Fill}" stroke="${b1Strk}" stroke-width="4"/>
       <g data-icon="1">
@@ -172,7 +172,7 @@
       <polygon points="838,185 820,173 820,197" fill="${arrowCol}"/>
 
       <rect x="840" y="48" width="320" height="274" rx="22" fill="${b3Fill}" stroke="${b3Strk}" stroke-width="4"/>
-      <text x="1000" y="132" text-anchor="middle" fill="${stageIdx === 3 ? '#62c79b' : '#e67a68'}" font-family="DM Sans" font-size="34" font-weight="700">${rTop}</text>
+      <text x="1000" y="132" text-anchor="middle" fill="${stageIdx === 3 ? '#62c79b' : (stageIdx === 1 ? '#e8b05c' : '#e67a68')}" font-family="DM Sans" font-size="34" font-weight="700">${rTop}</text>
       <text x="1000" y="212" text-anchor="middle" fill="#f4f0e6" font-family="DM Sans" font-size="40" font-weight="700">${rVal}</text>
       <text x="1000" y="274" text-anchor="middle" fill="#d7d0c2" font-family="DM Sans" font-size="32" font-weight="600">${rSub}</text>
     </svg></div>`;

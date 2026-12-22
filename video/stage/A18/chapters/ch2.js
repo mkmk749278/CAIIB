@@ -72,7 +72,7 @@
         return {
           kicker: 'Check',
           kickerColor: 'amber',
-          html: UI.svgVikramReturn(2, '1 Nov', 'Resident?', 'FEMA?'),
+          html: UI.svgVikramReturn(1, '1 Nov', 'Resident?', 'FEMA?'),
           strip: ''
         };
       }
@@ -89,7 +89,7 @@
         return {
           kicker: 'Trap',
           kickerColor: 'coral',
-          html: UI.svgTwoPanel('left', '200d', 'Tourist', 'No Intent', 'FEMA', 'Res?', 'Or NR?', '#e67a68', '#e8b05c'),
+          html: UI.svgTwoPanel('both', '200d', 'Tourist', 'Holiday', 'FEMA', 'Res?', 'Or NR?', '#78bce8', '#e8b05c'),
           strip: 'TRAP',
           stripHi: 'coral'
         };

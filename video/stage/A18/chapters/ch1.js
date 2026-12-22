@@ -108,7 +108,7 @@
         return {
           kicker: 'Ask',
           kickerColor: 'amber',
-          html: UI.svgVikramReturn(2, 'NRE', 'Till Mar?', 'Status?'),
+          html: UI.svgVikramReturn(1, 'NRE', 'Till Mar?', 'Status?'),
           strip: ''
         };
       }
