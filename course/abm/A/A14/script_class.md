@@ -1,6 +1,6 @@
 # A14 · "One Hundred Files from Two Thousand: Sampling Methods and the Standard Error" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_A14_r1.md`), corrected by Claude; every sum checked · blind listening r1 asked
+- Status: **c1.1 LOCKED (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_A14_r1.md`), corrected by Claude; every sum checked · blind listening r1: 8 / 8 / 9 / 9
 - Syllabus: A2.1, A2.2. Facts with opened sources: `gemini_ABM_SCRIPT_A14_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module A · May / June 2027".
 - Story: Gomti Bank, Lucknow (illustrative), as in A01 and A02; case: Vaigai Commercial Bank, Tiruchirappalli: Subramani, Revathi, Harikrishna.
@@ -176,7 +176,7 @@ N039 · Then you draw a random sample from every single stratum. Notice that wor
 
 > 1 G: "Highlight: Homogeneous INSIDE each stratum; sample from EVERY stratum"
 
-N040 · How many files should come from each stratum under proportionate allocation? Each stratum gets the exact same share of the sample as its share of the population: small n sub i equals small n multiplied by capital N sub i, divided by capital N.
+N040 · How many files should come from each stratum under proportionate allocation? Each stratum gets the exact same share of the sample as its share of the population: multiply the total sample size by that group's size, then divide by the total population.
 
 > 1 B: "Formula: n_i = n × (N_i ÷ N) | Or sampling fraction f = n ÷ N, then n_i = N_i × f"
 
@@ -194,7 +194,7 @@ N043 · Let us double-check using the direct share formula: one hundred times on
 
 N044 · Your turn now. Look at the three-row deposit table on the board: a branch has eight hundred deposit accounts—four hundred forty Savings, two hundred forty Current, and one hundred twenty Term Deposit. Audit wants a proportionate stratified sample of forty accounts. Find the sample count for each of the three categories.
 
-> 1 C: "Board table (4 rows): Savings 440 | Current 240 | Term Deposit 120 | Total N = 800 | Planned n = 40" · H: 15 s
+> 1 C: "Board table (4 rows): Savings 440 | Current 240 | Term Deposit 120 | Total N = 800 | Planned n = 40" · H: 20 s
 
 N045 · Let us check on the calculator. First find the sampling fraction: forty divided by eight hundred equals zero point zero five, again five per cent. Multiply each row by zero point zero five: four hundred forty gives twenty-two Savings accounts, two hundred forty gives twelve Current accounts, and one hundred twenty gives six Term Deposit accounts. Quick check: twenty-two plus twelve plus six equals forty.
 
@@ -268,7 +268,7 @@ N061 · Fourth is Snowball Sampling. You start with a few hard-to-find responden
 
 > 1 B: "4. Snowball = referrals from existing subjects (rare / hidden populations)"
 
-N062 · One quick past exam detail worth tucking into memory: Television Rating Points—or TRP—are measured by placing people-meters in a representative sample of households selected across regions and viewer segments, a classic applied sampling question.
+N062 · Before we test non-probability traps, note one real-world sampling fact from past papers: Television Rating Points, or TRP, use people-meters placed in a representative sample of households across regions and viewer segments.
 
 > 1 N: "Quick exam note: TRP uses sample panel households (applied stratified/multi-stage sampling)"
 
@@ -422,7 +422,7 @@ N097 · Now let us leave Lucknow and travel south to Vaigai Commercial Bank in T
 
 N098 · Branch Manager Subramani, Audit Officer Revathi, and Credit Officer Harikrishna are designing an audit of their zone's three thousand active borrowers spread across thirty branches. Look at the four-row table on the board: one thousand eight hundred Salaried borrowers, nine hundred Self-Employed borrowers, and three hundred Corporate borrowers, with a population standard deviation of loan balance equal to thirty lakh rupees. Audit plans a sample of one hundred files.
 
-> 1 C: "Board table (Trichy Case): Salaried 1,800 | Self-Employed 900 | Corporate 300 | Total N = 3,000 across 30 branches | σ = ₹30 lakh | Planned n = 100" · H: 15 s
+> 1 C: "Board table (Trichy Case): Salaried 1,800 | Self-Employed 900 | Corporate 300 | Total N = 3,000 across 30 branches | σ = ₹30 lakh | Planned n = 100"
 
 N099 · Question one. Revathi first tests Systematic Sampling on the full register of three thousand borrowers to draw one hundred files. What is the sampling interval k, and if she draws a random starting number of nine, which file number is the second file she picks?
 
@@ -466,7 +466,7 @@ N108 · Halving the Standard Error takes four times the sample size: one hundred
 
 ## Rapid Recall and Homework
 
-N109 · Before we wrap up, let us run a quick four-line recall of today's core anchors—try answering each one in your head during the pause.
+N109 · Before we wrap up, three short questions on what we built today.
 
 > 1 C: "Recap card: 4 Anchors (Strata vs Cluster · Parameter vs Statistic · SD vs SE · 4× Rule)"
 
