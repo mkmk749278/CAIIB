@@ -175,4 +175,12 @@ const CARDS = [
   ['A19c', 'FLA Return: by which date, and what is the late fee?', '15 July. A flat 7,500 rupees.'],
   ['A19c', 'Form for 5 crore rupees filed six months late. Late fee?', '7,500 + 0.025% × 5 crore × 0.50 = 13,750. Round up to 13,800 rupees.'],
   ['A19c', 'Shares not allotted. By which day must the money go back?', 'Day 75: 60 days to allot, then 15 days to refund.'],
+
+  ['A20', 'Who licenses an Indian bank’s unit at GIFT City?', 'IFSCA. RBI gives only the no-objection letter.'],
+  ['A20', 'Smallest capital for an IBU, and for an IFSC banking company?', '20 million dollars at parent level. 50 million for the company.'],
+  ['A20', 'Is an IFSC outside India for every law?', 'No. Only for FEMA. Other Indian laws apply unless exempted.'],
+  ['A20', 'An IBU holds 6 million dollars from individuals and 9 million from companies. Daily reserve?', '3% of 6 million: 180,000 dollars. Company deposits are exempt.'],
+  ['A20', 'Tax-free years for an IFSC unit?', '20 years in a row, out of 25. The old answer was 10 out of 15.'],
+  ['A20', 'Can an IBU borrow in Mumbai’s call money market, or from RBI in a crisis?', 'Neither. The parent bank stands behind it.'],
+  ['A20', 'One bank, one IBU: still the rule?', 'No. That limit went in July 2023.'],
 ];
