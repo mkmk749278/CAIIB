@@ -1,6 +1,6 @@
 # B08b · "How Does Effort Start, and How Is a Job Built?" · CLASS EDITION (r1, with cue sheet)
 
-- Status: **c1 (22 Dec 2026)** · Gemini r1, read in full and corrected by Claude
+- Status: **c1.1 LOCKED (22 Dec 2026)** · blind listening r1 all 8 or 9, every fix made · · Gemini r1, read in full and corrected by Claude
 
 - Plan: gemini_ABM_PLAN_B_r1.md §B08 + B_status.md + gemini_ABM_DEPTH_BD_r1.md Part 2 & Part 3. Course order: B08 → B08b → B09.
 
@@ -116,7 +116,7 @@ N025 · **Inputs** are what you bring to the desk: hours worked, effort, educati
 N026 · Let us run one clean number example so you can feel how Adams' scale tips. Picture two officers at the same grade, Kiran and Nikhil. Both earn sixty thousand rupees a month.
 > 1 M: Adams Two-Pan Equity Scale — Left pan: Kiran · Right pan: Nikhil
 
-N027 · Kiran works forty hours a week. Divide his sixty thousand by forty hours on a basic calculator: that works out to **one thousand five hundred** rupees per weekly hour of effort. Check backward: one thousand five hundred times forty gives sixty thousand.
+N027 · Kiran works forty hours a week. To compare the two cleanly, divide his sixty thousand of monthly pay by his forty weekly hours: that gives an index of **one thousand five hundred** rupees per weekly hour of effort.
 > 1 N: "Kiran: 60,000 ÷ 40 = 1,500 per weekly hour (check: 1,500 × 40 = 60,000)"
 
 N028 · Nikhil earns the exact same sixty thousand, yet because his desk is overloaded, he puts in fifty hours every week. Divide sixty thousand by fifty: **one thousand two hundred** rupees per weekly hour. Check backward: one thousand two hundred times fifty gives sixty thousand.
@@ -152,7 +152,7 @@ N037 · That satisfaction then loops back to shape how strongly the officer valu
 N038 · Lock in our third memory line: **Effort needs skill and clear role before performance pays.**
 > 1 C: Hook 3 — "Effort needs skill and clear role before performance pays"
 
-N039 · Before we walk over to Vinod's desk, pick up two crisp one-liners that round out the process picture.
+N039 · Before we walk over to Vinod's desk, two more ideas about how effort is shaped on the branch floor.
 > 1 S: two quick side-cards on screen
 
 N040 · First, remember **B. F. Skinner's operant conditioning** from our earlier learning class: people repeat behaviour that is followed by a reward and stop behaviour followed by punishment — positive reinforcement keeps good habits alive on the branch floor.
@@ -319,8 +319,8 @@ N091 · **Job Enrichment.**
 
 ## Close
 
-N092 · Pause and look at our empty map of Coimbatore branch — four clean branches waiting for your voice. Call them out first.
-> 1 S: blank Mind Map with "Coimbatore · How Effort Starts & How Jobs Are Built" at centre and 4 empty branches · H: 8 s
+N092 · Pause and picture our empty map: Coimbatore in the centre, and four arms waiting for your voice. Call them out first.
+> 1 S: blank Mind Map with "Coimbatore · How Effort Starts & How Jobs Are Built" at centre and 4 empty branches · H: 13 s
 
 N093 · First, Vroom's three-link VIE chain and its zero-collapse multiplication. Second, Adams' two-pan equity scale comparing Outcomes over Inputs. Third, Porter and Lawler's complete loop — plus Skinner's reinforcement and the Pygmalion effect. Fourth, one counter job changed four ways: Simplification, Rotation, Enlargement, and Enrichment.
 > 1 M: reveal all 4 nodes "Vroom VIE (V×I×E)" · "Adams Equity (O/I)" · "Porter-Lawler, Skinner & Pygmalion" · "Job Design (4 Ways & Herzberg)"

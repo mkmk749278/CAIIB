@@ -21,5 +21,5 @@ How a script uses them: a row that past exams ask, or that two classes teach, is
 - Named models (Katz, Driver, Schutz, Litwin and Stringer, …) come from the classes: open the author's work or an open textbook before the script. The compa-ratio bands need a source too.
 
 ## Scripts
-- **Locked (listening 9 / 9 / 9 / 9, voice pages built)**: B01, B02, B03, B04, B05, B06, B06b.
-- With Gemini: B07 and B07b (told as a story, second version), B08 and B08b, B09, B10 and B10b (split by topic: what a job is worth; RBI pay rules).
+- **Locked (listening 9 / 9 / 9 / 9, voice pages built)**: B01, B02, B03, B04, B05, B06, B06b, B07b, B08, B08b.
+- With Gemini: B07 (second listening), B09 (listening), B10 and B10b, B11 to B14 (scripts ordered).

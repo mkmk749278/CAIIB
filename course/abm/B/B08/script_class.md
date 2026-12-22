@@ -1,6 +1,6 @@
 # B08 · "What Do People Want?" · CLASS EDITION (r1, with cue sheet)
 
-- Status: **c1 (22 Dec 2026)** · Gemini r1, read in full and corrected by Claude
+- Status: **c1.1 LOCKED (22 Dec 2026)** · blind listening r1 all 8 or 9, every fix made · · Gemini r1, read in full and corrected by Claude
 
 - Plan: gemini_ABM_PLAN_B_r1.md §B08 + B_status.md + gemini_ABM_DEPTH_BD_r1.md Part 2 & Part 3. Course order: B07b → B08 → B08b → B09.
 
@@ -16,7 +16,7 @@
 
 - Confusion points (spoon-fed): (a) Rabble Hypothesis (classical economic view of workers as an unorganised self-interested crowd driven by money — criticised by Elton Mayo in 1945, often paired with Taylor in exam questions) (N013–N018); (b) McGregor's Theory X and Theory Y are two sets of manager assumptions, not two permanent types of workers (N021–N028); (c) Maslow's strict five-step exam ladder vs Maslow's own 1943 note that the order is not rigid and needs do not have to be 100 per cent satisfied before the next emerges (N036–N045); (d) Alderfer's ERG simultaneous activation and frustration-regression vs Maslow's upward progression (N048–N055); (e) Herzberg's Hygiene factors (prevent dissatisfaction, do not create lasting motivation) vs Motivators (create true satisfaction and motivation) — pay and job security are hygiene factors (N063–N073); (f) McClelland's personal power vs institutional/social power (N084–N087); (g) Content ("what") vs Process ("how") theories (N092–N095).
 
-- Memory hooks (4, all original to this lesson): (1) "X watches the clock, Y trusts the mind" (N028); (2) "Bread, Shield, Bond, Pride, Peak — five steps up Maslow's ladder" (N043); (3) "Blocked at Growth, slide back to Bond — that is Alderfer's frustration-regression" (N055); (4) "Hygiene stops the ache, Motivators light the spark" (N072).
+- Memory hooks (4, all original to this lesson): (1) "X watches the clock, Y trusts the mind" (N028); (2) "Bread, Shield, Bond, Pride, Peak — five steps up Maslow's ladder" (N043); (3) "Blocked at Growth, slide back down: that is Alderfer's frustration-regression" (N055); (4) "Hygiene stops the ache, Motivators light the spark" (N072).
 
 - Holds: quick commit/check questions 4–5 s; recall and case questions 5–8 s; closing recall 8 s.
 
@@ -63,7 +63,7 @@ N009 · Why did extra money not move Vinod at all, while extra ownership lit a f
 
 ## Chapter 1 · The Old View, the Rabble Hypothesis, and McGregor's Two Lenses
 
-N010 · Before we look at modern need theories, take a quick ten-second glance back at two names we already met in our first class of Module B: Frederick Taylor and Elton Mayo.
+N010 · Before we look at modern need theories, glance back at two names we already met in our first class on people at work: Frederick Taylor and Elton Mayo.
 > 1 C: "Quick Recall (from B01): F. W. Taylor (1911) · Elton Mayo (Hawthorne Studies)"
 
 N011 · Remember Taylor's scientific management from nineteen eleven. Taylor believed you measure the best way to do a job, build in proper rest periods so the worker does not burn out, and pay higher wages for higher output. In his view, clear tasks and a bigger pay packet were the main levers.
@@ -197,17 +197,17 @@ N052 · Picture Vinod five years ago. He asked twice for credit-desk training �
 N053 · That is frustration-regression in plain branch life: when Growth is blocked, people demand more comfort, more chat, or more money instead.
 > 1 N: "Growth blocked → louder demands for pay or social comfort" [F5]
 
-N054 · Remember: Maslow's exam model moves one way up — satisfaction-progression. Alderfer's ERG moves **both ways** — satisfaction-progression upward, and frustration-regression downward.
+N054 · Maslow's exam model moves only one way: up, to the next level once a need is met. Textbooks call that satisfaction-progression. Alderfer's ERG moves **both ways**: up when a need is met, and back down when the way up is blocked.
 > 1 G: two-way arrows on ERG diagram
 
-N055 · Lock in our third memory line: **Blocked at Growth, slide back to Bond — that is Alderfer's frustration-regression.**
-> 1 C: Hook 3 — "Blocked at Growth, slide back to Bond — that is Alderfer's frustration-regression"
+N056 · Quick check. Tarun, a branch officer, is denied a chance to lead a new digital-lending pilot for the third time in a row. Soon after, he stops volunteering for stretch work and begins insisting on higher travel allowances and longer tea breaks with colleagues. Whose model explains Tarun, Maslow's exam ladder or Alderfer's, and why?
+> 1 N: "Check 2: Tarun denied pilot → focuses on allowances & tea breaks · Maslow or Alderfer, and why?" · H: 6 s
 
-N056 · Quick check. Tarun, a branch officer, is denied a chance to lead a new digital-lending pilot for the third time in a row. Soon after, he stops volunteering for stretch work and begins insisting strictly on higher travel allowances and longer tea breaks with colleagues. Which theory and which exact mechanism explain Tarun's shift?
-> 1 N: "Check 2: Tarun denied pilot → focuses on allowances & tea breaks · Theory & mechanism?" · H: 4 s
-
-N057 · **Alderfer's ERG theory**, specifically **frustration-regression**. Blocked at Growth, Tarun regressed to Existence and Relatedness needs.
+N057 · **Alderfer's.** Maslow's ladder has no road down. Blocked at Growth, Tarun slid back to Existence, the allowances, and Relatedness, the tea breaks: **frustration-regression**.
 > 1 N: "Check 2 Answer: Alderfer's ERG · Frustration-Regression ✓" [F5]
+
+N055 · Lock in our third memory line: **Blocked at Growth, slide back down. That is Alderfer's frustration-regression.**
+> 1 C: Hook 3 — "Blocked at Growth, slide back down: Alderfer's frustration-regression"
 
 ## Chapter 3 · Herzberg's Two Scales, McClelland's Three Drives, and Content vs Process
 
@@ -250,7 +250,7 @@ N069 · One honest real-world note before we leave Herzberg: later researchers p
 N070 · And note one bridge forward: Herzberg's research directly inspired **job enrichment** — redesigning a role to add motivators — which we will build step by step in our next class.
 > 1 N: "Herzberg's direct legacy → Job Enrichment (taught in B08b)" [F6]
 
-N071 · Wait — let us pause on one more word. In Herzberg's model, the opposite of **satisfaction** is **no satisfaction**, not dissatisfaction. And the opposite of **dissatisfaction** is **no dissatisfaction**, not satisfaction. Two separate scales!
+N071 · Before we move to our next thinker, one Herzberg rule trips up many candidates. In his model, the opposite of **satisfaction** is **no satisfaction**, not dissatisfaction. And the opposite of **dissatisfaction** is **no dissatisfaction**, not satisfaction. Two separate scales!
 > 1 B: "Satisfaction ↔ No Satisfaction · Dissatisfaction ↔ No Dissatisfaction"
 
 N072 · Lock in our fourth memory line: **Hygiene stops the ache, Motivators light the spark.**
@@ -383,7 +383,7 @@ N112 · Three. In Maslow's own nineteen forty-three paper, must a lower need be 
 N113 · **No.** Maslow wrote that the order is not rigid and partial satisfaction is enough for higher needs to emerge.
 > 1 N: "Q3: No — order not rigid; partial satisfaction suffices ✓" [F4]
 
-N114 · Four. In McClelland's theory, which type of power makes the most effective senior manager: personal power or institutional social power?
+N114 · Four. In McClelland's theory, which type of power makes the most effective senior manager: personal power, or institutional power, also called social power?
 > 1 N: "Q4: Personal power or Institutional (social) power for effective managers?" · H: 4 s
 
 N115 · **Institutional** — or **social** — **power**, because it directs influence toward the organisation's goals rather than personal ego.
@@ -403,13 +403,13 @@ N119 · Content theories ask **what** motivates people; Process theories ask **h
 
 ## Close
 
-N120 · Before we pack up, picture an empty map of Coimbatore branch with four blank branches. Say the four big blocks to yourself first.
-> 1 S: blank Mind Map with "Coimbatore Branch · What Do People Want?" at centre and 4 empty branches · H: 8 s
+N120 · Before we pack up, picture an empty map with Coimbatore branch at the centre and four blank arms. Say the four big blocks to yourself first.
+> 1 S: blank Mind Map with "Coimbatore Branch · What Do People Want?" at centre and 4 empty branches · H: 13 s
 
 N121 · First, the shift from Taylor and the rabble hypothesis to Mayo and McGregor's Theory X and Theory Y. Second, Maslow's five steps — with his own non-rigid caveat — and Alderfer's three-band ERG bridge. Third, Herzberg's two separate scales of hygiene and motivators. Fourth, McClelland's three learned drives and the line separating content from process.
 > 1 M: reveal all 4 nodes "Taylor, Mayo, Rabble & Theory X/Y" · "Maslow 5 & Alderfer ERG" · "Herzberg 2 Scales" · "McClelland 3 Needs & Content vs Process"
 
-N122 · Take our four short lines with you. X watches the clock, Y trusts the mind. Bread, Shield, Bond, Pride, Peak — five steps up Maslow's ladder. Blocked at Growth, slide back to Bond — that is Alderfer's frustration-regression. Hygiene stops the ache, Motivators light the spark.
+N122 · Take our four short lines with you. X watches the clock, Y trusts the mind. Bread, Shield, Bond, Pride, Peak: five steps up Maslow's ladder. Blocked at Growth, slide back down: that is Alderfer. Hygiene stops the ache, Motivators light the spark.
 > 1 C: 4-hook summary card
 
 N123 · One small exercise before your next shift at the branch: pick one complaint you heard this week and tag it — was it a missing hygiene factor, or a missing motivator?

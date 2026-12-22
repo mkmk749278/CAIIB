@@ -1,6 +1,6 @@
 # B07b · "The Complaint: Dates, Inquiry and Safeguards" · CLASS EDITION (r2, with cue sheet)
 
-- Status: **c1 (22 Dec 2026)** · Claude read every line against the Act: dense lists loosened, section 3 and IPC 354A / 354 against BNS 75 / 74 now spoken (the section number is what past exams ask most); base: Gemini r2
+- Status: **c1.1 LOCKED (22 Dec 2026)** · blind listening r1 all 8 or 9, every fix made · · Claude read every line against the Act: dense lists loosened, section 3 and IPC 354A / 354 against BNS 75 / 74 now spoken (the section number is what past exams ask most); base: Gemini r2
 
 - Plan: gemini_ABM_PLAN_B_r1.md §B07 + B_status.md + gemini_ABM_DEPTH_BD_r1.md. Course order: B07 → B07b → B08.
 
@@ -104,7 +104,7 @@ N023 · Ten days from the first of July is the eleventh of July, with copies to 
 N024 · How much? The committee weighs her mental trauma, the career chance she lost, and her medical bills. It also looks at what he earns. He can pay at once, or in instalments.
 > 1 N: "s. 15 factors: mental trauma, career loss, medical costs, respondent's income" [F9]
 
-N025 · And if he leaves the job, or does not pay? Then the money can be recovered the way the government recovers unpaid land revenue.
+N025 · And if he leaves the job, or does not pay? Then the committee can send the order to the District Officer, who recovers the money the way overdue government dues are recovered, as unpaid land revenue.
 > 1 N: "Unpaid compensation recoverable as arrears of land revenue (s. 13(3))" [F9]
 
 N026 · The report is on Narmada Bank's table now. Can the bank keep it there till next year? No. It has sixty days to act under section thirteen.
@@ -126,13 +126,13 @@ N031 · Three months from the twelfth of February is the twelfth of May. With th
 > 1 N: "Check 1A: 12 May 2026 · Extended: 12 Aug 2026 ✓ (s. 9)" [F8]
 
 N032 · Second, a written complaint arrives on the first of June, two thousand twenty-six. By what exact date must the ninety-day inquiry finish?
-> 1 N: "Check 1B: Complaint 1 Jun 2026 → 90-day inquiry deadline?" · H: 6 s
+> 1 N: "Check 1B: Complaint 1 Jun 2026 → 90-day inquiry deadline?" · H: 10 s
 
 N033 · Twenty-nine days left in June, thirty-one in July, and thirty in August make ninety days. The deadline is the thirtieth of August.
 > 1 N: "Check 1B: 30 Aug 2026 ✓ (29 Jun + 31 Jul + 30 Aug = 90 days; s. 11)" [F9]
 
 N034 · Third, the inquiry report reaches the employer on the fifteenth of September, two thousand twenty-six. By what exact date must the employer act?
-> 1 N: "Check 1C: Report received 15 Sep 2026 → 60-day action deadline?" · H: 6 s
+> 1 N: "Check 1C: Report received 15 Sep 2026 → 60-day action deadline?" · H: 10 s
 
 N035 · Fifteen days left in September, thirty-one in October, and fourteen in November make sixty days. The employer must act by the fourteenth of November.
 > 1 N: "Check 1C: 14 Nov 2026 ✓ (15 Sep + 31 Oct + 14 Nov = 60 days; s. 13)" [F9]
@@ -163,7 +163,7 @@ N042 · No. Section sixteen overrides the Right to Information Act and forbids d
 N043 · Only the justice secured may be shared, with zero identifying details. Anyone who leaks protected information faces service-rule action or a five-thousand-rupee penalty recovered by the employer.
 > 1 N: "s. 17 + Rule 12: breach of confidentiality → service-rule action / ₹5,000 penalty" [F10]
 
-N044 · Now sit in the employer's chair. The bank must keep the workplace safe, even from outsiders who walk in. It must put the committee's names and the penalties on the wall, and train its staff regularly.
+N044 · We have seen how the law shields Kavya's name. Now look at the employer's side. The bank must keep the workplace safe, even from outsiders who walk in. It must put the committee's names and the penalties on the wall, and train its staff regularly.
 > 1 S: Employer Duties & Penalty Panel (s. 19, ss. 21–22, s. 26) [F10]
 
 N045 · The employer must also give the committee facilities and witnesses, help the woman if she files a criminal complaint, and treat harassment as misconduct.
@@ -199,10 +199,10 @@ N053 · What if a woman does not know her committee's contacts, or works in the 
 N054 · SHe-Box lets any woman in the public or private, organised or unorganised sector file and track a complaint online. Revamped in August two thousand twenty-four, it links with the Mission Shakti app and lists committees centrally.
 > 1 G: "SHe-Box 2.0 (Aug 2024): public & private, organised & unorganised · Mission Shakti · central IC/LC registry" [F12]
 
-N055 · One line on updates. Since the change of name in two thousand sixteen, Parliament has not amended the POSH Act. You may read about bills in the news; they are only proposals.
+N055 · One quick update before we test ourselves. Since the committees' names were shortened in two thousand sixteen, Parliament has not amended the POSH Act. You may read about bills in the news; they are only proposals.
 > 1 N: "Status Dec 2026: POSH Act 2013 (amended 2016) active · Private Member Bills not enacted" [F4] [F7]
 
-N056 · Two quick checks on Chapter Two. During Kavya's inquiry, she takes two months of interim leave, and the Human Resources clerk deducts those sixty days from her earned leave. Lawful or unlawful?
+N056 · Two quick checks on these protections. During Kavya's inquiry, she takes two months of interim leave, and the Human Resources clerk deducts those sixty days from her earned leave. Lawful or unlawful?
 > 1 N: "Check 2A: deducting s. 12 interim leave from earned leave → lawful?" · H: 5 s
 
 N057 · Unlawful. Under section twelve, interim leave of up to three months is extra, in addition to the leave she is already entitled to.
@@ -250,7 +250,7 @@ N070 · No, for two reasons under section ten: conciliation is allowed only at t
 > 1 N: "Case Q3: Unlawful ✗ (s. 10: woman's request only + NO monetary settlement)" [F8]
 
 N071 · Question four. The inquiry ended on the tenth of August, and the report reached the District Officer on the twentieth of August. Was the report on time, and by what exact date must the District Officer act?
-> 1 N: "Case Q4: 10 Aug → report 20 Aug (on time?) · 60-day action deadline from 20 Aug?" · H: 8 s
+> 1 N: "Case Q4: 10 Aug → report 20 Aug (on time?) · 60-day action deadline from 20 Aug?" · H: 12 s
 
 N072 · Yes, ten days meets section thirteen. Sixty days from the twentieth of August is eleven days left in August, thirty in September, and nineteen in October, landing on the nineteenth of October.
 > 1 N: "Case Q4: 20 Aug = 10 days ✓ · Action deadline = 19 Oct 2026 ✓ (11 Aug + 30 Sep + 19 Oct = 60d; s. 13)" [F9]
