@@ -124,4 +124,32 @@ const CARDS = [
   ['A15b', 'Individual post-shipment cover: 75 per cent or 60?', '75 if the exporter has her own ECGC policy. Otherwise 60.'],
   ['A15b', 'What is the old ‘export performance guarantee’ called now?', 'Surety Cover.'],
   ['A15b', 'The premium is 12 paise per Rs 100 a month. The highest balance is Rs 50 lakh. How much?', 'Rs 6,000 for the month.'],
+
+  ['A16', 'Buying shares abroad: current or capital account?', 'Capital. It leaves you owning something abroad.'],
+  ['A16', 'Which schedule of the current account rules is the banned list?', 'Schedule one.'],
+  ['A16', 'How much can one person send under LRS in a year?', '2,50,000 US dollars, for current and capital uses together.'],
+  ['A16', 'She sends money, then brings it back. Does her limit refill?', 'No. What is sent stays counted for that year.'],
+  ['A16', 'Can a bank lend for LRS shares abroad?', 'No loan for capital uses. For fees or travel, a loan is fine.'],
+  ['A16', '₹15 lakh for medical treatment, own funds, the only one this year. TCS?', '₹10,000: 2 per cent of the ₹5 lakh above ₹10 lakh.'],
+
+  ['A16b', 'Forex bought for fees is spent on something not allowed. Which FEMA section?', 'Section 10(6).'],
+  ['A16b', 'Unlisted foreign start-up, 20 per cent stake: ODI or OPI?', 'ODI. In an unlisted company, any equity stake is ODI.'],
+  ['A16b', 'Rupee loan to an NRI relative: how long, and at what interest?', 'At least one year, and interest-free.'],
+  ['A16b', 'When does a bank report an LRS remittance to RBI?', 'By the close of the next working day. Nothing that day? A nil report.'],
+  ['A16b', 'Foreign notes for one trip: the usual limit, and for Iraq or Libya?', '3,000 dollars. For Iraq or Libya, 5,000.'],
+  ['A16b', 'Back from a trip: how much may she keep, and by when is the rest surrendered?', '2,000 dollars in notes and traveller’s cheques. The rest within 180 days.'],
+
+  ['A17', 'Rent from a flat in India: NRE or NRO?', 'NRO. Rent is Indian income.'],
+  ['A17', 'Can FCNR(B) be a savings account?', 'No. Only a fixed deposit, for 1 to 5 years.'],
+  ['A17', 'NRE account: who carries the exchange risk?', 'The depositor. In FCNR(B), it is the bank.'],
+  ['A17', 'NRO interest: base TDS rate, and with cess?', '30 per cent, and 31.2 with the 4 per cent cess.'],
+  ['A17', 'FCNR(B) closed before one year. How much interest?', 'None.'],
+  ['A17', 'RFC(D): does it earn interest?', 'No. It is a current account for residents.'],
+
+  ['A18', 'He returns for good on 1 November. Resident under FEMA from when?', 'That same day. Intention beats the day count.'],
+  ['A18', 'The 182 days: which year does FEMA count, and which does income tax?', 'FEMA: the year before. Income tax: this tax year.'],
+  ['A18', 'Deemed Resident: how much Indian income triggers it?', 'More than ₹15 lakh, for an Indian citizen who is not liable to tax in any other country.'],
+  ['A18', 'Can an NRI home loan be credited to his NRE account?', 'Never. And never to FCNR(B).'],
+  ['A18', 'Which property can an NRI not buy, only inherit?', 'Farmland, plantations and farm houses.'],
+  ['A18', 'Homes paid for in foreign exchange: sale money of how many can go abroad?', 'Two.'],
 ];
