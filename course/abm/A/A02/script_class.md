@@ -1,6 +1,6 @@
 # A02 · "From a Drawer of Files to One Table: Collecting Data, Tabulation, and Frequency Distributions" · CLASS EDITION (r1, with cue sheet)
 
-- Status: **c1 (23 Dec 2026)** · Gemini 1 draft following ABM_SCRIPT_RULES.md + model_script_B05.md + A_status.md + gemini_ABM_PLAN_A_r1.md §A02
+- Status: **c2 (23 Dec 2026)** · Gemini 1 draft following ABM_SCRIPT_RULES.md + model_script_B05.md + A_status.md + gemini_ABM_PLAN_A_r1.md §A02
 
 - Plan: gemini_ABM_PLAN_A_r1.md §A02 + A_status.md (wins over plan: teach class width = (highest − lowest) ÷ number of classes with teacher + learner sum; one-way, two-way and many-way tables on a card) + bank.csv A1.5–A1.7 (and mis-tagged A1.1–A1.4 rows). Course order: A01 → A02 → A03.
 
@@ -60,7 +60,7 @@ N006 · Alka calls Credit Officer Dheeraj and Farooq from operations to her tabl
 
 ## Chapter 1 · Collecting Data, Sorting the Drawer, and Parts of a Table
 
-N007 · Half the small-business files in the drawer are missing the borrower's current monthly turnover. Alka asks Farooq to visit forty shopkeepers and small-workshop owners across Lucknow and record their fresh figures directly.
+N007 · Almost all the small-business files in the drawer are missing the borrower's current monthly turnover. Alka asks Farooq to visit forty shopkeepers and small-workshop owners across Lucknow and record their fresh figures directly.
 
 > 1 S: Farooq with a short clipboard form visiting a Lucknow workshop owner
 
@@ -96,7 +96,7 @@ N015 · Third, for borrowers in far-off villages, Farooq can send a short form b
 
 > 1 C: "3. Mailed / Online Questionnaire · Cheapest, reaches remote areas, no interviewer bias · Low response, needs literacy" [F2]
 
-N016 · Before Farooq prints five hundred copies of any form, Dheeraj suggests testing the questions on ten borrowers first to catch confusing wording. That small try-out is called a pilot survey, or pre-testing.
+N016 · Before any form is printed in bulk, Dheeraj suggests testing the questions on ten borrowers first to catch confusing wording. That small try-out is called a pilot survey, or pre-testing.
 
 > 1 N: "Pilot Survey = small pre-test of the questionnaire before full rollout" [F2]
 
@@ -346,7 +346,7 @@ N076 · Never mix up relative frequency and frequency density. Hold this one lin
 
 N077 · Your turn on the basic calculator with the exact same sixty-loan table. Less than twenty lakh has six loans, and less than thirty lakh has fifteen loans. For the twenty-to-thirty lakh slab, find three numbers: its class frequency, its relative frequency, and its frequency density.
 
-> 1 N: "Your turn (N = 60): <20L = 6, <30L = 15 → For 20–30L find: (1) f, (2) RF, (3) FD" · H: 10 s
+> 1 N: "Your turn (N = 60): <20L = 6, <30L = 15 → For 20–30L find: (1) f, (2) RF, (3) FD" · H: 15 s
 
 N078 · Step one, class frequency: press one five, minus, six, equals — nine loans. Step two, relative frequency: press nine, divide, six zero, equals — zero point one five, or fifteen per cent. Step three, clear the screen for frequency density: width is thirty minus twenty, which is ten, so press nine, divide, one zero, equals — zero point nine loans per lakh.
 
@@ -412,7 +412,7 @@ N092 · Vinay has handed Radhika a five-row less-than table with unequal deposit
 
 > 1 C: "Tunga Bank Tirupati (N = 80 FDs) · <2L: 12 | <5L: 27 | <10L: 52 | <20L: 72 | <40L: 80"
 
-N093 · Five questions on this table, basic calculator ready. Question one: how many fixed deposits sit in the ten-to-twenty lakh slab, and what is the frequency density of that slab?
+N093 · Five questions on this table, basic calculator ready. Question one: fifty-two deposits are below ten lakh, and seventy-two below twenty lakh. How many fixed deposits sit in the ten-to-twenty lakh slab, and what is the frequency density of that slab?
 
 > 1 N: "Case Q1: For 10–20L slab (<10L = 52, <20L = 72) → (1) Class frequency? (2) Frequency density?" · H: 10 s
 
@@ -420,15 +420,15 @@ N094 · Unpack the frequency first: press seven two, minus, five two, equals —
 
 > 1 B: "Case Q1: f = 72 − 52 = 20 ✓ · FD = 20 ÷ 10 = 2.0 ✓ (Near misses: 72 is CF; 20 ÷ 80 = 0.25 is RF)" [F10] [F11]
 
-N095 · Question two: compare the five-to-ten lakh slab against the ten-to-twenty lakh slab. On a properly drawn histogram, which bar stands taller, and how many times taller is it?
+N095 · Question two: twenty-seven deposits are below five lakh, and fifty-two below ten lakh. Compare the five-to-ten lakh slab against the ten-to-twenty lakh slab. On a properly drawn histogram, which bar stands taller, and how many times taller is it?
 
-> 1 N: "Case Q2: Compare 5–10L (<5L = 27, <10L = 52) vs 10–20L (FD = 2.0) → Which histogram bar is taller, and how many times taller?" · H: 10 s
+> 1 N: "Case Q2: Compare 5–10L (<5L = 27, <10L = 52) vs 10–20L (FD = 2.0) → Which histogram bar is taller, and how many times taller?" · H: 15 s
 
 N096 · First find the five-to-ten lakh frequency: press five two, minus, two seven, equals — twenty-five deposits. Width is ten minus five, which is five lakh. Press two five, divide, five, equals — frequency density five point zero. Now press five, divide, two, equals — two point five. So the five-to-ten lakh bar stands two point five times taller. The near miss is comparing raw counts twenty-five against twenty, which falsely makes it look only one point two five times taller because it ignores that ten to twenty lakh is twice as wide.
 
 > 1 B: "Case Q2: 5–10L f = 52 − 27 = 25 → FD = 25 ÷ 5 = 5.0 · Ratio = 5.0 ÷ 2.0 = 2.5× taller ✓ (Raw 25 ÷ 20 = 1.25× is wrong)" [F11]
 
-N097 · Question three: Radhika asks how many retail fixed deposits at Tirupati are ten lakh or more — the more-than cumulative frequency at ten lakh.
+N097 · Question three: out of eighty deposits, fifty-two are below ten lakh. How many are ten lakh or more — the more-than cumulative frequency at ten lakh.
 
 > 1 N: "Case Q3: How many deposits are ₹10L or more? (N = 80, <10L = 52)" · H: 5 s
 
@@ -466,7 +466,7 @@ N105 · Question two: a frequency table uses the classes zero to four, five to n
 
 > 1 N: "Q2: Classes 0–4, 5–9, 10–14, 15–19 → (1) Inclusive or Exclusive? (2) True class width?" · H: 7 s
 
-N106 · Inclusive, and the true class width is five — not four. Four does not repeat as the next lower limit, and adjusting by zero point five gives true boundaries minus zero point five to four point five, whose width is five.
+N106 · Inclusive, and the true class width is five — not four. Four does not repeat as the next lower limit, and with the adjustment of zero point five the true boundaries are minus zero point five to four point five, whose width is five.
 
 > 1 N: "Q2: Inclusive ✓ · True width = 5 ✓ (4.5 − (−0.5) = 5, never 4)" [F7] [F8]
 

@@ -1,6 +1,6 @@
 # B11 · "Is This Rating Fair?" · CLASS EDITION (r1, with cue sheet)
 
-- Status: **c2 (23 Dec 2026)** · blind listening r1 7/7.5/8.5/8, every point fixed, r2 asked · from Gemini r1.
+- Status: **c2.1 LOCKED (23 Dec 2026)** · blind listening r1 7/7.5, r2 9/8.5, every point fixed · from Gemini r1.
 
 - Plan: gemini_ABM_PLAN_B_r1.md §B11 + B_status.md + gemini_ABM_DEPTH_BD_r1.md Part 2 & Part 3. Course order: B10b → B11 → B12.
 
@@ -204,11 +204,11 @@ N042 · Let us check every press. Eighty times thirty per cent gives twenty-four
 
 > 1 N: "Way 1: 24 + 30 + 18 + 7 = 79.0 / 100"
 
-N043 · Always verify a second way so a stray key never costs you a mark. Multiply by the whole-number weights first: thirty times eighty is two thousand four hundred, forty times seventy-five is three thousand, twenty times ninety is one thousand eight hundred, and ten times seventy is seven hundred. Add them to get seven thousand nine hundred, divide by one hundred, and you land on seventy-nine again. Exact.
+N043 · Always verify a second way so a stray key never costs you a mark. Multiply by the whole-number weights first: thirty times eighty is two thousand four hundred, forty times seventy-five is three thousand, twenty times ninety is one thousand eight hundred, and ten times seventy is seven hundred. Add them to get seven thousand nine hundred, divide by one hundred, and you land on seventy-nine again.
 
 > 1 B: "Way 2 check: (2400 + 3000 + 1800 + 700) ÷ 100 = 7900 ÷ 100 = 79.0 (exact)"
 
-N044 · Quick check. A bank wants a traditional form that evaluates both employee traits like dependability and quantitative work output on a numbered line from one to five. Which traditional method is that?
+N044 · One quick check before Suhas puts the old manual away. A bank wants a traditional form that evaluates both employee traits like dependability and quantitative work output on a numbered line from one to five. Which traditional method is that?
 
 > 1 C: Check 2 "Traits (dependability) + work quality/quantity on a 1–5 continuum = ?" · H: 5 s
 

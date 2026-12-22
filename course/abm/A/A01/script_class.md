@@ -1,6 +1,6 @@
 # A01 · "What Statistics Is For, and Where It Misleads" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_A01_r1.md`), form changed and corrected by Claude. Class intervals, width and class mark moved to A02, which teaches them in full.
+- Status: **c1.1 LOCKED (23 Dec 2026)** · blind listening r1 8.5/8 and 8.5, every point fixed · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_A01_r1.md`), form changed and corrected by Claude. Class intervals, width and class mark moved to A02, which teaches them in full.
 - Syllabus: A1.1 to A1.4. Facts with opened sources: `gemini_ABM_SCRIPT_A01_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module A · May / June 2027".
 - Story: Gomti Bank, Lucknow branch (illustrative): Alka, Dheeraj, Farooq.
@@ -43,7 +43,7 @@ N007 · That fourth job splits statistics into two halves you will meet througho
 
 ## Chapter 2 · Three ways a true figure misleads
 
-N008 · Before we learn a single formula, Alka teaches Dheeraj and Farooq a lesson every exam paper loves to test: where statistics stops working, and how honest numbers still mislead. Let us look at three figures from that Lucknow branch sheet. Do not rush — see if each headline convinces you first.
+N008 · Before we learn a single formula, Alka teaches Dheeraj and Farooq where statistics stops working, and how honest numbers still mislead. Let us look at three figures from that Lucknow branch sheet. Do not rush — see if each headline convinces you first.
 
 > 1 N: "Section card — Three Traps on Alka's Desk | Watch the figure first · Spot what it hides"
 
@@ -107,11 +107,11 @@ N021 · False. Statistics works only with quantitative, numerically expressed fa
 
 > 1 N: "Statement 2 — FALSE | Statistics deals only with quantitative facts (qualities must first be scored or counted)"
 
-N022 · Statement three: statistical laws hold true with hundred per cent certainty for every individual case. True or false?
+N022 · Statement three: statistical laws hold true on average and in the long run, not with certainty for every single case. True or false?
 
 > 1 N: "Statement 3 — 'Statistical laws hold true with hundred per cent certainty for every individual case.' | Pause" · H: 6 s
 
-N023 · False. Unlike laws of physics, statistical laws hold true only on average and in the long run. Knowing that branch default rates average two per cent does not tell you with certainty whether the very next borrower will default.
+N023 · True. A statistical law describes the group, not one account. Knowing that branch default rates average two per cent does not tell you with certainty whether the very next borrower will default.
 
 > 1 N: "Statement 3 — FALSE | Statistical laws are true only on average and in the long run"
 
@@ -145,7 +145,7 @@ N030 · Now four items for you: customers visiting the branch, time taken to cle
 
 > 1 N: "Quick sort check — Classify each: (1) Customers visiting branch (2) Time to clear a cheque (3) Percentage of marks (4) Borrower's district" · H: 8 s
 
-N031 · Check your list. Customers visiting the branch is discrete — you count whole people. Time taken to clear a cheque and percentage of marks are both continuous — they can take decimals and fractions inside a range. And a borrower's district is an attribute, specifically geographical classification.
+N031 · Check your list. Customers visiting the branch is discrete — you count whole people. Time taken to clear a cheque and percentage of marks are both continuous — they can take decimals and fractions inside a range. And a borrower's district is an attribute. It is a quality, not a measured number.
 
 > 1 N: "Answer card — (1) Discrete | (2) Continuous | (3) Continuous | (4) Attribute (geographical classification)"
 
@@ -153,15 +153,15 @@ N031 · Check your list. Customers visiting the branch is discrete — you count
 
 N032 · Before we close our very first class, three quick questions.
 
-> 1 N: "Recall Check — 4 Rapid Questions | Pause after each"
+> 1 N: "Recall check · 3 questions | Pause after each"
 
-N033 · Question one: what is a non-numerical characteristic that varies from individual to individual called?
+N033 · Question one: Alka works out the average balance of all five thousand accounts. Is that number a parameter or a statistic?
 
-> 1 N: "Q1 — What is a non-numerical characteristic that varies from individual to individual called?" · H: 6 s
+> 1 N: "Average of all 5,000 accounts: parameter or statistic?" · H: 6 s
 
-N034 · An attribute.
+N034 · A parameter. P for population, P for parameter.
 
-> 1 N: "A1 — Attribute"
+> 1 N: "Parameter · P for population, P for parameter"
 
 N035 · Question two: a dataset reads five, seven, three, four, and ninety-eight. What is ninety-eight called?
 
@@ -171,13 +171,13 @@ N036 · An outlier.
 
 > 1 N: "A2 — Outlier"
 
-N037 · Question three: income, expenditure, and percentage of marks — are these discrete or continuous variables?
+N037 · Question three: Alka copies state deposit growth from a published Reserve Bank bulletin. Is that primary or secondary data?
 
-> 1 N: "Q3 — Income, expenditure, and percentage of marks: discrete or continuous?" · H: 6 s
+> 1 N: "State deposit growth copied from an RBI bulletin: primary or secondary?" · H: 6 s
 
-N038 · Continuous variables, because they can take any whole or decimal value within a range.
+N038 · Secondary data. Somebody else had already collected and published it.
 
-> 1 N: "A3 — Continuous variables"
+> 1 N: "Secondary data · collected by someone else"
 
 N039 · So you know what statistics is for, three ways a true figure can fool you, and the words the paper uses. Next class, Alka opens a drawer of loan files, and we turn that pile into one clean table.
 

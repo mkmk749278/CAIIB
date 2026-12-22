@@ -1,6 +1,6 @@
 # B16 · "What a Bank Can Learn From Its Own Records" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_B16_r1.md`), form changed and corrected by Claude.
+- Status: **c1.1 LOCKED (23 Dec 2026)** · blind listening r1 8.5/9.5/9/9.5, every point fixed · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_B16_r1.md`), form changed and corrected by Claude.
 - Syllabus: B7.6 to B7.9 and the Module B round-up. Facts with opened sources: `gemini_ABM_SCRIPT_B16_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module B · May / June 2027".
 - Story: Narmada Bank, Jaipur Zonal Office and Ajmer branch (illustrative): Raghuveer, Lakshya, Meenal, Devansh. Case: Mahanadi Bank Bilaspur: Pradeep, Nivedita, Rakesh, Shruti.
@@ -144,7 +144,7 @@ N032 · The trains running on those tracks are the content formats, and a smart 
 
 > 1 N: "Matching table — Compliance updates → WBT / Micro-learning | Live Q&A across zones → VILT | High-risk drills → VR / Simulations"
 
-N033 · For uniform rules like KYC or anti-money-laundering updates across ten thousand staff, asynchronous Web-Based Training (WBT) or short mobile micro-learning modules on the LMS work best because officers learn at their own pace. For interactive discussion on a brand-new RBI circular, Virtual Instructor-Led Training (VILT) connects an expert live with dispersed branches. And for high-stakes practical skills — like handling a simulated branch security drill or complex treasury dealing — Virtual Reality (VR) or interactive simulations let officers practise safely without real-world loss.
+N033 · For uniform rules like KYC or anti-money-laundering updates across ten thousand staff, self-paced Web-Based Training, or WBT, and short mobile micro-learning modules on the LMS work best because officers learn at their own pace. For interactive discussion on a brand-new RBI circular, Virtual Instructor-Led Training (VILT) connects an expert live with dispersed branches. And for high-stakes practical skills — like handling a simulated branch security drill or complex treasury dealing — Virtual Reality (VR) or interactive simulations let officers practise safely without real-world loss.
 
 > 1 N: "Method guide — WBT/CBT (self-paced scale) | VILT (live remote interaction) | VR/AR & Simulations (safe hands-on practice)"
 
@@ -156,9 +156,9 @@ N035 · And remember Kirkpatrick's four levels of training evaluation from our t
 
 > 1 N: "Kirkpatrick link (from B03) — Don't stop at LMS completion clicks; track on-the-job behaviour & error reduction"
 
-N036 · Quick check: if a bank buys a cloud software system to enrol employees, send automated course reminders, and log completion certificates, is that software an LMS or a VR simulation?
+N036 · Quick check: if a bank buys a cloud software system to enrol employees, send automated course reminders, and log completion certificates, is that the LMS, or the training content?
 
-> 1 N: "Quick check — Enrolment + reminders + completion tracking = LMS or VR simulation?" · H: 5 s
+> 1 N: "Quick check — Enrolment + reminders + completion tracking = LMS or training content?" · H: 5 s
 
 N037 · That is an Enterprise LMS — the delivery and tracking platform, not the content format.
 
@@ -178,7 +178,7 @@ N040 · Tier One — Descriptive Analytics asks: "What happened?" It summarises 
 
 > 1 N: "Tier 1 — Descriptive: 'What happened?' (Historical headcount, attrition rate)"
 
-N041 · Tier Two — Diagnostic Analytics asks: "Why did it happen?" It digs into correlations, exit-interview patterns, and manager spans to find the root cause of a spike.
+N041 · Tier Two — Diagnostic Analytics asks: "Why did it happen?" It digs into correlations, exit-interview patterns, and how many staff each manager handles, to find the root cause of a spike.
 
 > 1 N: "Tier 2 — Diagnostic: 'Why did it happen?' (Root-cause & correlation analysis)"
 
@@ -198,7 +198,7 @@ N045 · Forecasting who is likely to quit is Predictive Analytics. Recommending 
 
 > 1 N: "Answer card — Forecast = Predictive | Recommend action = Prescriptive"
 
-N046 · Now pick up your basic eight-function calculator for two sums from Jaipur Zonal Office.
+N046 · Now pick up your basic calculator for two sums from Jaipur Zonal Office.
 
 > 1 N: "the board stays"
 
@@ -210,7 +210,7 @@ N048 · Let us punch it in step by step. Opening four hundred eighty plus closin
 
 > 1 N: "Sum 1 Solution — Avg Strength = (480 + 520) / 2 = 500 | Attrition Rate = (45 / 500) × 100 = 9.0% | Check: 9% × 500 = 45"
 
-N049 · Sum Two — Training Return on Investment (ROI). Devansh spent four lakh rupees rolling out the digital Agri-Credit training module across Jaipur zone. Over the year, lower documentation errors and faster loan turnarounds produced a measurable benefit of five lakh twenty thousand rupees. Calculate the net benefit and the Training ROI percentage.
+N049 · Sum Two — Training Return on Investment, or ROI. It is the net benefit divided by the cost, times one hundred. Devansh spent four lakh rupees rolling out the digital Agri-Credit training module across Jaipur zone. Over the year, lower documentation errors and faster loan turnarounds produced a measurable benefit of five lakh twenty thousand rupees. Calculate the net benefit and the Training ROI percentage.
 
 > 1 N: "Sum 2 — Training Cost = ₹4,00,000 | Measurable Benefit = ₹5,20,000 → Find Net Benefit & Training ROI %" · H: 10 s
 
@@ -256,7 +256,7 @@ N059 · Output B explains why resignations happened, so it is Diagnostic Analyti
 
 > 1 N: "Case A4 — Output B: Diagnostic Analytics | Output D: Prescriptive Analytics"
 
-N060 · Question Five — calculator ready. Bilaspur zone opened the year with one hundred eighty officers, closed with two hundred twenty officers, and recorded sixteen voluntary exits during the year. Calculate Bilaspur's average strength and annual attrition percentage.
+N060 · Question Five — calculator ready. Bilaspur cluster opened the year with one hundred eighty officers, closed with two hundred twenty officers, and recorded sixteen voluntary exits during the year. Calculate Bilaspur's average strength and annual attrition percentage.
 
 > 1 N: "Case Q5 — Opening = 180 | Closing = 220 | Exits = 16 → Find Average Strength & Attrition Rate %" · H: 10 s
 
