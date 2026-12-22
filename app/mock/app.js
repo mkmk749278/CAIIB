@@ -24,7 +24,9 @@ const icon = {
   flag: '<svg viewBox="0 0 24 24"><path d="M6 21V4h11l-2 4 2 4H6"/></svg>',
   grid: '<svg viewBox="0 0 24 24"><rect x="4" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="13.5" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="4" y="13.5" width="6.5" height="6.5" rx="1.5"/><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1.5"/></svg>',
   play: '<svg viewBox="0 0 24 24"><path d="M8 5.5v13l10.5-6.5z"/></svg>',
-  back: '<svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg>'
+  back: '<svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg>',
+  tick: '<svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>',
+  cards: '<svg viewBox="0 0 24 24"><rect x="3.5" y="7.5" width="13" height="13" rx="2.5"/><path d="M8 4h10a2.5 2.5 0 0 1 2.5 2.5V16"/></svg>'
 };
 const ring = '<svg class="ring" viewBox="0 0 300 70" preserveAspectRatio="none" aria-hidden="true"><path d="M26 18C80 2 236 0 280 22c24 14 8 36-52 42C150 72 40 70 14 48 0 34 12 20 52 12"/></svg>';
 const under = '<svg class="under" viewBox="0 0 300 12" preserveAspectRatio="none" aria-hidden="true"><path d="M4 7C70 2 190 3 296 6"/></svg>';
@@ -43,13 +45,13 @@ const reason = (q, r) => {
 const money = (v, u) => u === 'rupees' ? `₹${v}` : u[0] === '₹' ? `₹${v}${u.slice(1)}` : u[0] === '%' ? v + u : `${v} ${u}`.trim();
 const mark = q => esc(q.type === 'one' ? q.opts[q.a][0] : money(q.show, q.unit));
 
-/* home */
+/* the tests page */
 function home() {
   stop();
   load(); const r = run(), open = r && !r.done, last = S.lasts[S.paper], warm = S.warm, sums = QS.filter(q => q.type === 'key').length, fix = S.paper === 'fix';
   document.body.className = 'home';
   app.innerHTML = `
-  <header><img src="logo.png" alt="" width="34" height="34"><b>OfficerOS</b><span>CAIIB BFM</span></header>
+  <header><img src="logo.png" alt="" width="34" height="34"><b>Tests</b><span>CAIIB BFM</span></header>
   <section class="slate">
     <h1>Try one now</h1>
     <p class="ask">${esc(WARM.q)}</p>
@@ -68,14 +70,13 @@ function home() {
     <button class="main" data-go="start">Start the test</button>`}
     ${last && r?.done ? `<button class="text" data-go="result">See your last result: ${last.score} of ${N}</button>` : ''}
   </section>
-  ${keep ? '<button class="text keep" data-go="keep">Keep it on your phone</button>' : ''}
-  <p class="foot">Rules as at 31 December 2026, for the May/June 2027 exam. OfficerOS is independent and not affiliated with IIBF. <a href="privacy.html">Privacy</a></p>`;
+  <p class="foot">The questions are our own, not IIBF’s. Rules as at 31 December 2026, for the May/June 2027 exam.</p>`;
 }
 
 /* test */
 function start(p, ids) { if (ids) S.runs.fix = { ids, a: ids.map(() => ({})) }; load(p); S.runs[S.paper] = { ids, mode: S.mode || 'exam', i: 0, left: MINUTES * 60, a: QS.map(() => ({})), done: false }; if (ids) S.runs.fix.mode = 'coach'; save(); go('test'); }
 function test() {
-  load(); const r = run(); if (!r || r.done) return go('');
+  load(); const r = run(); if (!r || r.done) return go('tests');
   document.body.className = 'test'; clock(); question();
 }
 function clock() {
@@ -94,7 +95,7 @@ function question() {
   const r = run(), i = r.i, q = QS[i], me = r.a[i], shut = r.mode === 'coach' && me.shown;
   const ok = right(q, me);
   app.innerHTML = `
-  <header><button class="ico" data-go="home" aria-label="Pause and go home">${icon.back}</button>
+  <header><button class="ico" data-go="home" aria-label="Pause and go back">${icon.back}</button>
     ${N > 20 ? `<div class="long" aria-hidden="true"><i style="width:${r.a.filter(answered).length / N * 100}%"></i><u style="left:${(i + .5) / N * 100}%"></u></div>` : `<div class="dots" aria-hidden="true">${QS.map((_, k) => `<i class="${k === i ? 'here' : ''} ${answered(r.a[k]) ? 'has' : ''} ${r.a[k].flag ? 'flag' : ''}"></i>`).join('')}</div>`}
     <span id="time" class="${r.left < 120 ? 'late' : ''}">${mmss(r.left)}</span></header>
   <article>
@@ -118,7 +119,7 @@ function refresh() { const y = scrollY; question(); scrollTo(0, y); }
 function watch(q) {
   const l = LINKS[q.src.split(' ')[0]], at = q.at ?? AT[q.id];
   if (!l || Date.parse(l.on) > Date.now()) return '';
-  return `<a class="watch" href="https://youtu.be/${l.v}?t=${at}" target="_blank" rel="noopener">${icon.play}<span><b>Watch this moment</b>${esc(l.t)}, from ${mmss(at)}</span></a>`;
+  return `<a class="watch" href="#class/${q.src.split(' ')[0]}/${at}">${icon.play}<span><b>Watch this moment</b>${esc(l.t)}, from ${mmss(at)}</span></a>`;
 }
 function explain(q, me) {
   const ok = right(q, me);
@@ -146,7 +147,7 @@ function to(i) { run().i = i; save(); shut(); question(); scrollTo(0, 0); $('art
 
 function finish() {
   const r = run(); if (!r || r.done) return;
-  r.done = true; S.lasts[S.paper] = { score: QS.filter((q, i) => right(q, r.a[i])).length }; clearInterval(tick); save(); shut(); go('result');
+  r.done = true; S.lasts[S.paper] = { score: QS.filter((q, i) => right(q, r.a[i])).length }; study.keep(QS.filter((q, i) => answered(r.a[i]) && !right(q, r.a[i])).map(q => q.id)); clearInterval(tick); save(); shut(); go('result');
 }
 
 /* result */
@@ -157,14 +158,14 @@ const GROUPS = [
   ['ok', 'You know these', 'Leave them alone until revision week.', (ok, a) => ok && a.sure !== 0]
 ];
 function result() {
-  load(); const r = run(); if (!r || !r.done) return go('');
+  load(); const r = run(); if (!r || !r.done) return go('tests');
   stop(); document.body.className = 'result';
   const n = S.lasts[S.paper].score, sets = GROUPS.map(g => [...g, QS.map((q, i) => i).filter(i => g[3](right(QS[i], r.a[i]), r.a[i]))]);
   const danger = sets[0][4].length, first = (sets[0][4][0] ?? sets[1][4][0]);
   const line = n === N ? 'Every one right.' : danger ? `You were sure of ${danger === 1 ? 'one answer that was' : danger + ' answers that were'} wrong. Start there.` : n >= N / 2 ? 'Past the halfway line. Now close the gaps.' : 'Below the halfway line today. The list below is your plan.';
   const missed = [...sets[0][4], ...sets[1][4]], mods = N > 20 ? Object.entries(MODULES).map(([m, name]) => { const k = QS.map((q, i) => i).filter(i => QS[i].src[0] === m); return { m, name, of: k.length, got: k.filter(i => right(QS[i], r.a[i])).length }; }) : [], low = mods.length && Math.min(...mods.map(x => x.got / x.of));
   app.innerHTML = `
-  <header><button class="ico" data-go="home" aria-label="Home">${icon.back}</button><b>Your result</b><span></span></header>
+  <header><button class="ico" data-go="home" aria-label="Back to tests">${icon.back}</button><b>Your result</b><span></span></header>
   <section class="slate score">
     <h1><strong>${n}</strong> of ${N}</h1>
     <div class="bar" role="img" aria-label="${n} right out of ${N}; the pass line is at half">${sets.slice().reverse().filter(g => g[4].length).flatMap(g => N > 20 ? `<i class="${g[0]}" style="flex:${g[4].length}"></i>` : g[4].map(() => `<i class="${g[0]}"></i>`)).join('')}<u><em>pass line, 50%</em></u></div>
@@ -214,17 +215,18 @@ document.addEventListener('click', e => {
   const b = e.target.closest('button,[data-shut]'); if (!b) return;
   const d = b.dataset, r = run();
   if ('shut' in d) return shut();
+  if (study.click(b)) return;
   if (d.warm) { S.warm = +d.warm; save(); buzz(12); home(); live.textContent = $('.after p:last-child').textContent; return; }
   if (d.mode) { S.mode = d.mode; save(); $$('[data-mode]').forEach(x => x.setAttribute('aria-checked', x === b)); return; }
   if (d.paper) { load(d.paper); save(); home(); $(`[data-paper="${d.paper}"]`).focus({ preventScroll: true }); return; }
-  if (d.go === 'keep') { const k = keep; keep = null; k?.prompt(); return home(); }
+  if (d.go === 'keep') { const k = keep; keep = null; k?.prompt(); return route(); }
   if (d.go === 'fixdanger') return start('fix', QS.filter((q, i) => !right(q, r.a[i]) && r.a[i].sure === 1).map(q => q.id));
   if (d.go === 'fix') return start('fix', QS.filter((q, i) => !right(q, r.a[i])).map(q => q.id));
-  if (d.go) return d.go === 'start' || d.go === 'fresh' ? start(S.paper, r?.ids) : go({ home: '', resume: 'test', result: 'result' }[d.go]);
+  if (d.go) return d.go === 'start' || d.go === 'fresh' ? start(S.paper, r?.ids) : go({ home: 'tests', resume: 'test', result: 'result' }[d.go]);
   if (d.keys) return play(b);
   if (d.k) { calc.press(d.k); buzz(6); $('#lcd').textContent = lcd(calc.shown); return; }
   if (d.to) return to(+d.to);
-  if (d.opt) { r.a[r.i].v = +d.opt; save(); buzz(8); refresh(); $(`[data-opt="${d.opt}"]`).focus({ preventScroll: true }); return; }
+  if (d.opt) { r.a[r.i].v = +d.opt; study.did(); save(); buzz(8); refresh(); $(`[data-opt="${d.opt}"]`).focus({ preventScroll: true }); return; }
   if (d.sure) { r.a[r.i].sure = +d.sure; save(); refresh(); $(`[data-sure="${d.sure}"]`).focus({ preventScroll: true }); return; }
   if (d.gfilt) return grid('', d.gfilt);
   if (d.act === 'prev' && r.i > 0) return to(r.i - 1);
@@ -255,11 +257,16 @@ document.addEventListener('toggle', e => { const s = e.target.open && $('.slot',
 document.addEventListener('visibilitychange', () => { if (document.hidden) save(); });
 
 function go(v) { const now = location.hash.slice(1); if (now === v) route(); else location.hash = v; }
-function route() { const v = location.hash.slice(1); shut(); scrollTo(0, 0); v === 'test' ? test() : v === 'result' ? result() : home(); }
+const study = Study({ $, $$, esc, S, save, icon, board, mmss, go, openSheet, shut, stop, run, answered, mark, ALL, MODULES, app, live, buzz, installer: () => keep });
+const ROUTES = { ...study.routes, tests: home, test, result }, TAB = { '': '', classes: 'classes', class: 'classes', tests: 'tests', result: 'tests', revise: 'revise' };
+function route() {
+  const [name, ...rest] = location.hash.slice(1).split('/'), v = Object.hasOwn(ROUTES, name) ? name : ''; shut(); scrollTo(0, 0);
+  $('#nav').hidden = !(v in TAB); $$('#nav a').forEach(a => a.getAttribute('href').slice(1) === TAB[v] ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current')); ROUTES[v](...rest);
+}
 addEventListener('hashchange', route);
 /* on the phone: install button when the browser offers it, and a full copy for use without internet */
-addEventListener('beforeinstallprompt', e => { e.preventDefault(); keep = e; if (document.body.className === 'home') home(); });
-addEventListener('appinstalled', () => { keep = null; if (document.body.className === 'home') home(); });
+addEventListener('beforeinstallprompt', e => { e.preventDefault(); keep = e; if (document.body.className === 'today') study.today(); });
+addEventListener('appinstalled', () => { keep = null; if (document.body.className === 'today') study.today(); });
 if (location.protocol === 'https:' || location.hostname === 'localhost') navigator.serviceWorker?.register('sw.js').catch(() => {});
 route();
 }
