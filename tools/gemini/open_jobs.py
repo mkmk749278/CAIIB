@@ -50,7 +50,7 @@ def find(days=4):
         ask = [x for x in fs if x[0] == 'to_gemini.md']; st = d[6:] if d.startswith('STAGE_') else ''
         if not ask or ask[0][1] < since or st in done: continue
         t = ask[0][1]; ans = [x[1] for x in fs if x[0].lower().startswith('from_gemini')]
-        if st: ans += [x[1] for x in box if re.match(rf'{re.escape(st)}_r\d+(_READY\.md|\.zip)$', x[0])]
+        if st: ans += [x[1] for x in box if re.match(rf'{re.escape(st)}_r\d+(_READY\.md.*|\.zip)$', x[0])]
         if not [a for a in ans if a > t]: todo.append((t, d, ask[0][2]))
         elif not st and not [x for x in fs if x[0] == 'claude_read' and x[1] >= max(ans)]: unread.append((max(ans), d))
     return sorted(todo), sorted(unread)
