@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=1280, height=720, initial-scale=1.0" />
+  <title>OfficerOS · BFM Factoring, Forfaiting &amp; Export Privileges</title>
+  <link rel="stylesheet" href="shared.css" />
+</head>
+<body>
+  <div id="stage">
+    <header id="band1">
+      <div class="brand-left">
+        <span>OfficerOS</span>
+        <span class="brand-sep">·</span>
+        <span class="brand-course">CAIIB BFM</span>
+      </div>
+      <div id="chap-title" class="chap-title">Factoring</div>
+    </header>
+
+    <section id="band2">
+      <div id="kicker" class="kicker">Tiruppur ↔ Coimbatore</div>
+      <div id="hold-pill" class="hold-pill">
+        <svg data-icon="1" width="40" height="40" viewBox="0 0 40 40">
+          <circle cx="20" cy="20" r="16" fill="none" stroke="#4a3a20" stroke-width="4" />
+          <circle id="hold-ring-prog" cx="20" cy="20" r="16" fill="none" stroke="#e8b05c" stroke-width="4"
+                  stroke-linecap="round" transform="rotate(-90 20 20)" />
+        </svg>
+        <span id="hold-text" class="hold-text">YOUR CALL · 4s</span>
+      </div>
+      <div id="step-dots" class="step-dots"></div>
+    </section>
+
+    <main id="band3"></main>
+
+    <section id="band4"></section>
+
+    <footer id="band5">
+      <div id="cap-pill" class="empty"></div>
+    </footer>
+  </div>
+
+  <script src="data/A14_captions.js"></script>
+  <script src="data/A14_timings.js"></script>
+  <script src="shared.js"></script>
+  <script src="chapters/ch1.js"></script>
+  <script src="chapters/ch2.js"></script>
+  <script src="chapters/ch3.js"></script>
+  <script src="chapters/ch4.js"></script>
+  <script src="chapters/ch5.js"></script>
+  <script src="chapters/ch6.js"></script>
+  <script>
+    window.renderAt(0.5);
+  </script>
+</body>
+</html>
