@@ -1,6 +1,6 @@
 # B12 · "Finding What a Rating Cannot See" · CLASS EDITION (r1, with cue sheet)
 
-- Status: **c1.1 LOCKED (22 Dec 2026)** · blind listening r1 7/8/9/8, every point fixed · · Gemini draft following ABM_SCRIPT_RULES.md and model_script_B05.md.
+- Status: **c2 (22 Dec 2026)** · blind listening r1 7/8/9/8, every point fixed, r2 asked · · Gemini draft following ABM_SCRIPT_RULES.md and model_script_B05.md.
 
 - Plan: gemini_ABM_PLAN_B_r1_part2.md §B12 + B_status.md + gemini_ABM_DEPTH_BD_r1.md rows B5.3–B5.6. Course order: B11 → B12 → B13.
 
