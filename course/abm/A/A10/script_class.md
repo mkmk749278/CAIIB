@@ -1,6 +1,6 @@
 # A10 · "From Single Odds to Expected Rupees: Random Variables, Expectation, and Standard Deviation" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1.1 (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_A10_r1.md`), corrected by Claude; every sum checked · blind listening r1 asked
+- Status: **c1.2 LOCKED (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_A10_r1.md`), corrected by Claude; every sum checked · blind listening r1 asked
 - Syllabus: A6.3, A6.4, A6.5. Facts with opened sources: `gemini_ABM_SCRIPT_A10_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module A · May / June 2027".
 - Story: Gomti Bank, Lucknow (illustrative), as in A01 and A02; case: Subarnarekha Bank, Jamshedpur: Dipankar, Barnali, Pranjal.
@@ -238,7 +238,7 @@ N053 · Finally, press the square-root key on one point four eight seven five: y
 
 > 1 B: "SD(X) = √1.4875 ≈ 1.22 outages"
 
-N053a · One small table comes back in every paper: a trial with only two results, yes or no. Say a customer renews a deposit with probability zero point eight zero, and does not with probability zero point two zero. Write one for yes and zero for no.
+N053a · Before we convert Lucknow's ATM outages into rupees, one small two-row table that past papers ask: a single trial with only two results, yes or no. Say a customer renews a deposit with probability zero point eight zero, and does not with probability zero point two zero. Write one for yes and zero for no.
 
 > 1 B: "Yes = 1 · p = 0.80 | No = 0 · q = 0.20"
 
@@ -260,7 +260,7 @@ N055 · Do we need to rebuild the entire four-row table from scratch in rupees? 
 
 > 1 C: "Linear Transform Y = a + bX · Mean: E(a + bX) = a + b·E(X)"
 
-N056 · First, the mean follows both the fixed shift a and the multiplier b. Expected daily cost equals two hundred plus five hundred times one point seven five. Press five hundred, times, one point seven five, equals eight hundred and seventy-five; plus two hundred equals one thousand and seventy-five rupees per day.
+N056 · First, the mean follows both the fixed shift — two hundred here — and the multiplier — five hundred here. Expected daily cost equals two hundred plus five hundred times one point seven five. Press five hundred, times, one point seven five, equals eight hundred and seventy-five; plus two hundred equals one thousand and seventy-five rupees per day.
 
 > 1 B: "E(Y) = 200 + (500 × 1.75) = 200 + 875 = ₹1,075/day"
 
@@ -372,7 +372,7 @@ N082 · The number of coins landing heads when three coins are flipped — that 
 
 > 1 B: "RF 2 Answer: Number of heads in 3 coin flips (Discrete)"
 
-N083 · Three. Is the Normal distribution an example of a discrete probability distribution or a continuous probability distribution?
+N083 · Three. The Normal distribution is the smooth bell curve of measured things, like exact waiting times. Is it an example of a discrete probability distribution or a continuous probability distribution?
 
 > 1 C: "RF 3: Normal distribution — Discrete or Continuous?" · H: 5 s
 

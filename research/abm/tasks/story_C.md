@@ -31,3 +31,10 @@ Profit and loss for the year: net sales 2,000; cost of goods sold 1,400; gross p
 As the banker reads it (C05): tangible net worth 650; current assets 440; current liabilities 320; net working capital 120.
 
 A lesson that needs a figure not in this table says so in part 2 and keeps it in proportion. The new term loan they ask for: ₹1 crore, for a winding machine.
+
+### Sarang Pumps' ratios (C07 and C08; from the same accounts, checked)
+Inside current assets of 500: stock 220 (40 of it has not moved for over a year), debtors 260 (60 overdue), cash 20. After the banker's four moves: current assets **400** (stock 180, debtors 200, cash 20), current liabilities **320**, long-term loan **320**, tangible net worth **650**, total assets **1,290**. Stock a year ago 130, debtors 190 (so averages 175 and 225).
+
+Current ratio 400 ÷ 320 = 1.25 · quick ratio 220 ÷ 320 = 0.69 · debt to equity 320 ÷ 650 = 0.49 · TOL to TNW 640 ÷ 650 = 0.98 · interest cover 270 ÷ 70 = 3.86 · DSCR (150 + 80 + 70) ÷ (70 + 80) = 300 ÷ 150 = 2.00 · stock turnover 1,400 ÷ 175 = 8 times, 46 days · debtors 2,000 ÷ 225 = 8.89 times, 41 days · net margin 7.5 % · ROCE 270 ÷ 970 = 27.84 % · ROE 150 ÷ 650 = 23.08 % = 7.5 % × 1.5504 × 1.9846.
+
+What they tell: safe on debt and earnings, thin on daily cash. That is why the instalment bounced in C06.
