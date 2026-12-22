@@ -348,7 +348,7 @@ N082 · Second, Percentage of Trend equals actual Y divided by trend value Y-c t
 
 ## Summary Board Before the Case Study
 
-N083 · Six rows on one board now hold the whole class.
+N083 · The four forces, the two models and the four ways to find a trend: that is the whole class. Now to a new branch.
 
 > 1 B: Six-Row Summary Board: Row 1: TSCI · S ≤ 1 yr (calendar) · C > 1 yr (Prosperity→Recession→Depression→Recovery) Row 2: Additive Y = T+S+C+I (ΣS = 0) · Multiplicative Y = T×S×C×I (ΣSI = 400 / 1200) Row 3: Semi-Averages (odd N) → Discard middle year, join half means Row 4: Moving Average → Odd fits middle · Even MUST centre (2-period CMA) Row 5: Least Squares (ΣX = 0) → a = ΣY÷n, b = ΣXY÷ΣX² (Even X: −3, −1, +1, +3) Row 6: Parabolic Y = a+bX+cX² · % of Trend = (Y ÷ Y_c) × 100
 
@@ -426,7 +426,7 @@ N100 · Part b: recurring autumn wedding demand repeats on the calendar inside o
 
 N101 · Put your pen down and say all four memory hooks back to yourself: seasonal versus cyclical clock, odd semi-averages and even moving averages, the least-squares shortcut condition, and the even-year X steps.
 
-> 1 C: "8-Second Active Recall: 1. S vs C clock · 2. Odd SA & Even MA · 3. LS shortcut gate · 4. Even-year X" · H: 8 s
+> 1 C: "8-Second Active Recall: 1. S vs C clock · 2. Odd SA & Even MA · 3. LS shortcut gate · 4. Even-year X" · H: 12 s
 
 N102 · Check all four hooks aloud. One: inside one year is seasonal; past one year is cyclical. Two: odd semi-averages drop the middle; even moving averages centre in two.
 
