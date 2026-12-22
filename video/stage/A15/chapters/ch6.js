@@ -25,9 +25,9 @@
         return {
           kicker: 'Q1',
           html: `<div class="row-3">` +
-            UI.card('S1', 'Transit', { hi: s === 1 ? 'sky' : '' }) +
-            UI.card('S2', 'Marine', { hi: s === 2 ? 'sky' : '' }) +
-            UI.card('S3', 'Importer', { hi: s === 3 ? 'amber' : '' }) +
+            UI.card('S1', 'Transit', { hi: s === 1 && !inHold ? 'sky' : '' }) +
+            UI.card('S2', 'Marine', { hi: s === 2 && !inHold ? 'sky' : '' }) +
+            UI.card('S3', 'Importer', { hi: s === 3 && !inHold ? 'sky' : '' }) +
             `</div>`,
           strip: ''
         };

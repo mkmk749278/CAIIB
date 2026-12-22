@@ -87,7 +87,7 @@
           UI.card('2', 'Exporter', { hi: 'amber' }) +
           UI.card('3', '3rd Name', { hi: 'sage', valColor: 'sage' }) +
           `</div>`,
-        strip: 'Keep Answer',
+        strip: '',
         stripHi: 'sage'
       };
     }

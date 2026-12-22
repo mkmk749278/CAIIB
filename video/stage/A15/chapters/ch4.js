@@ -38,7 +38,7 @@
           kickerColor: 'amber',
           html: UI.calcScene('Total?', [
             ['LT · 20%', '₹2,000 cr'],
-            ['ST · 5%', '₹1,000 cr']
+            ['ST · ?', '₹1,000 cr']
           ], 1, '?', 'amber'),
           strip: ''
         };
