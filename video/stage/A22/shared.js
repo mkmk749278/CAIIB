@@ -205,7 +205,7 @@
   function svgTwoPanel(side, lTop, lVal, lSub, rTop, rVal, rSub, lCol, rCol) {
     const lc = lCol || '#e67a68';
     const rc = rCol || '#62c79b';
-    const lFill = side === 'left' ? '#3f201b' : (side === 'both' ? '#173347' : '#18252b');
+    const lFill = side === 'left' ? (lc === '#62c79b' ? '#173a2c' : '#3f201b') : (side === 'both' ? '#173347' : '#18252b');
     const lStroke = side === 'left' ? lc : (side === 'both' ? '#78bce8' : '#2e424c');
     const rFill = side === 'right' ? '#173a2c' : (side === 'both' ? '#3b2d17' : '#18252b');
     const rStroke = side === 'right' ? rc : (side === 'both' ? '#e8b05c' : '#2e424c');
