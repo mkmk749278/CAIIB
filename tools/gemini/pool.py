@@ -125,8 +125,12 @@ def decide(jobs, st, now):
         g = held[k]['g']
         if not started(k) and any(o != k and held[o]['given'] <= held[k]['given'] for o in on(g)) and any(ready(x) and not on(x) for x in G if x != g):
             held.pop(k)
-    todo = sorted((k for k, j in jobs.items() if k not in held and not j['answered'] > j['asked']), key=lambda k: jobs[k]['asked'])
-    for k in todo:
+    # oldest first, but a project that has no job with any Gemini goes ahead of one that has (2026-12-22: five ABM
+    # orders at once kept a film job waiting); checked again after every job given
+    todo = [k for k, j in jobs.items() if k not in held and not j['answered'] > j['asked']]
+    while todo:
+        busy = {x.split('|')[0] for x in held}
+        k = min(todo, key=lambda k: (k.split('|')[0] in busy, jobs[k]['asked'])); todo.remove(k)
         j = jobs[k]; hello = re.fullmatch(r'POOL_HELLO_G(\d)', j['slug'])
         if hello:
             if hello[1] in G: held[k] = dict(g=hello[1], asked=j['asked'], given=now); acts.append(('give', k, hello[1]))

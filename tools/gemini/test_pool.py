@@ -36,6 +36,8 @@ s = state('1'); J = {'a': job(T)}; pool.decide(J, s, T); J['a']['asked'] = T + 1
 ok('a new round goes to the same Gemini', gives(pool.decide(J, s, T + 101)), [('a', '1')])
 s = state('1', '2'); J = {'a': job(T, working=T + 5 * MIN)}; pool.decide(J, s, T + 20 * MIN)
 ok('a job already being worked on is not moved after 35 min', gives(pool.decide(J, s, T + 60 * MIN)), [])
+s = state('1'); J = {'X|1': job(T), 'X|2': job(T + 1), 'X|3': job(T + 2), 'Y|1': job(T + 9)}
+ok('a project with no job yet goes ahead', gives(pool.decide(J, s, T + 9)), [('X|1', '1'), ('Y|1', '1')])
 s = state(); J = {'h': job(T, slug='POOL_HELLO_G2')}; ok('sign-in goes to its own Gemini', gives(pool.decide(J, s, T)), [('h', '2')])
 ok('and waits there, no second email', gives(pool.decide(J, s, T + 500 * MIN)), [])
 s = state('1', '2'); J = {'a': job(T)}; s['tried'] = {'a': ['1', '2', '1', '2']}
