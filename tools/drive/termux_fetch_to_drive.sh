@@ -64,8 +64,15 @@ set -- "${urls[@]}"
 # is what YouTube throttles hardest (2026-11-21), and we translate Hindi ourselves in the session.
 # In list mode a video counts only when a caption file arrived, and each one goes to Drive at once.
 command -v termux-wake-lock >/dev/null && termux-wake-lock
-raw() { yt-dlp --js-runtimes node --skip-download --write-auto-subs --write-subs --sub-langs ".*-orig" --sub-format vtt \
+# YouTube auto-dubs some videos into ~20 languages and each dub has its own "-orig" track (2026-12-22: 21 files and two
+# minutes per video), so ask for Hindi and English only, and for the rest only when a video has neither.
+subs() { yt-dlp --js-runtimes node --skip-download --write-auto-subs --write-subs --sub-langs "$2" --sub-format vtt \
             --no-warnings -q --sleep-requests 2 --sleep-subtitles 5 -o "%(id)s.%(ext)s" "$1" </dev/null; }
+raw() {
+  local id="${1##*/}"; id="${id#watch?v=}"; id="${id%%[&?]*}"
+  subs "$1" "hi-orig,en-orig" || return 1
+  compgen -G "./$id*.vtt" >/dev/null || subs "$1" ".*-orig"
+}
 nocap=()
 fetch() {
   raw "$1" || return 1
