@@ -589,6 +589,10 @@ word check had missed: **Gemini's full watch with sound is a real gate, keep it.
   is one continuous take → owner uploads to Drive `BFM/<video>/voice/` → word check against the script → Resemble
   Enhance → `BFM/<video>/voice_enhanced/` → build.
 
+**2026-12-22, short repairs without Kaggle.** When Kaggle refuses (429), install Resemble Enhance in the session (Python 3.11,
+torch 2.1.1 CPU, uv venv in `.cache/re`) and run it with `--device cpu --denoise_only` on the short clips only: 24 clips of 12 s
+took under two minutes. Full takes still need a Kaggle GPU. Details: `course/bfm/_batches/voice_check_2026-12-22.md`.
+
 ## 6. Next-gen PDF (draft)
 - One mind map per module; a traps page; a formula sheet with a worked example per formula; a rule-version stamp
   (which cut-off date it follows); a QR code to the lesson on every page; a one-page night-before sheet per module.
@@ -862,6 +866,8 @@ are OFL; ElevenLabs takes only from the paid plan; nothing copied from coaching 
 - *Finding the lessons*: `python3 tools/check/rule_index.py --find <RBI id or words>` lists every lesson that cites a rule and marks the uploaded ones; the full list is `research/bfm/rule_index.md` (run it with no option after a fact sheet changes). A lead, not proof: also search the key figure.
 
 ## 8. Drive: where media lives (2026-11-19)
+
+**2026-12-23, public folder closed.** Gemini 1 refused to save its answers: "a safety check against creating publicly accessible files". The CAIIB folder had an "anyone with the link" share since 19 December, put there so that Gemini could fetch whole videos (its Drive connector stops at 10 MB). Now the folder is Restricted, and only the one review cut is public, through its own link (tested on A22: opens within seconds of `share`, closed within 30 s of `unshare`).
 - **Why**: git is for text that changes and gets reviewed. Audio, renders and PDFs are big, binary and replaced
   whole; in git they bloat every clone forever. Cloud containers are wiped, so media must live somewhere durable that
   opens on the owner's phone: Drive.
@@ -909,6 +915,9 @@ are OFL; ElevenLabs takes only from the paid plan; nothing copied from coaching 
   Each lane has its own copy of the Drive settings; Drive is tested every round and the phone gets one alert when it refuses. A second wake-up waits its turn. Old job files work unchanged.
   Which projects it serves and where their files go: Drive `Studio-Queue/worker/routes.tsv` (private, never in this public repo); a change there needs the installer line again.
   New job: `{"action":"fetch_captions","repo":"CAIIB","slug":"abm","list":"research/abm/…tsv","dest":"ABM/_downloads/…"}`; it takes 10 videos at a time and gives way to film jobs.
+  **2026-12-23:** the heavy lane had been still since 22 Dec 6:21 PM while the quick lane went on, so two films waited for their clips. The installer showed it was
+  frozen, not dead. Now the queue's Drive calls have time limits, and the quick lane restarts a heavy lane that has stopped or shows no sign of life for 20 minutes (4 hours inside a job). The same day 176 notices for finished ABM work sat in `pending/`, sent one every 5 minutes: moved to `done/`; listening, batch and research requests
+  no longer ask Gemini for a notice (Claude reads the answer in Drive), only visuals rounds do.
   Not taken from Gemini's proposal: a separate uploader (each project's script uploads its own), tmux windows, Wi-Fi rules.
 - **Replacing the Google Drive key (2026-12-22): `tools/phone/google_key.py`.** New Desktop client in our Google Cloud project → JSON in Downloads → one line on the phone: one sign-in moves the
   phone's remotes, CAIIB's and Margin of Error's GitHub secrets, and puts the three Claude-environment lines on the clipboard. The three values always change together. Other projects' GitHub
@@ -981,6 +990,7 @@ the "Tomorrow night" line made into a button. Two button names clashed with the 
 **No missed handoffs (owner, 2026-12-22: "once one handoff completed it has to check missed handoffs, then wait for the email trigger").** A Gemini email trigger sees only new mail, and a job sent while it is busy or before the
 trigger exists is lost until the hourly sweep. So `tools/gemini/open_jobs.py` works out every unanswered request from Drive and keeps `_gemini/OPEN_JOBS_BFM.md` and `OPEN_JOBS_ABM.md`, refreshed by every tool that sends or pulls a
 request. Every request now ends with: mark the job as started, answer, open the list, do the oldest open job, repeat; stop only when it is empty. The same command shows Claude which answers it has not pulled.
+- **One pool for all Geminis (owner, 2026-12-22):** "all gemini accounts work together… one takes charge… if gemini 1 reaches its limit it goes to another". We wake one, not all: Drive has no lock, so two would do the same job, and every wake-up spends that account's limit. The dispatcher reads only Drive (`to_gemini*.md` against newer `from_gemini*`), so the film projects ask exactly as before. Gemini cannot tell us its limit is over; silence can: no `working` note in 35 min (Gmail triggers pause 15–20 min after a run) or no answer 90 min after the last note (lessons 150) sends the job to the next Gemini and rests the silent one for 2 h. A lesson stays with its builder when it can. Google's terms and the Gemini limits page say nothing against one person using several of his own accounts, but they forbid "bypassing our systems or protective measures" and Google may suspend an account: so three real accounts, no more, each inside its own limit. Never put the crypto project, keys or paid questions in the pool: every Gemini in it can read all its folders.
 
 **The full app (owner, 2026-12-22: "Make the proper full app, we do make connection later").** Four tabs. *Today*: carry on the class where it stopped, cards due, test waiting, exam date with
 classes needed a week, study days. *Classes*: all 73 BFM classes by module; public ones play inside the app in YouTube's own player (chapters, place kept, finished mark), the rest show their opening time or
@@ -997,3 +1007,4 @@ full DRM $99 a month. DRM only if copying becomes a real loss: nothing stops a s
 
 **Order.** Preview with ten questions (done 2026-12-22) → full 100-question paper across all four modules, independently reviewed (done 2026-12-22) →
 web address and hosting (owner's go) → login, only once there is something to save across devices.
+- **ABM voice page (2026-12-22, private):** https://claude.ai/artifact/5LKfeuCjvswX8LRTmYaDPz, slug 2317309b-6c80-4de5-81dc-b3c8d2491dfd: the BFM page's copy buttons and ticks, locked ABM classes only. At each lock: copy its live ticks (index.html, `<script id="state">`) into a JSON file, run `tools/voice/voice_artifact/build.py <state.json> abm <folder with course/abm>`, publish `.cache/voice_artifact_abm/`. The owner drops the takes in Drive `ABM/<ID>/voice/part_N.mp3`.

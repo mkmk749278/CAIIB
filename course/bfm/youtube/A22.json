@@ -1,0 +1,64 @@
+{
+ "title": "CAIIB BFM Module A, Class 28: SWIFT gpi, ISO 20022, TReDS and Blockchain in Trade Finance",
+ "intro": "Meena in Tiruppur wants her LC on a blockchain. If the ledger is shared by every bank in the deal, does the money move on it too?\n\nIn this class:\n• From telex to ISO 20022, SWIFT gpi and the 36-character tracking code\n• Electronic documents: what eUCP 2.1 adds to UCP 600\n• India's platforms: EDPMS, IDPMS, FIRMS, SFMS, TReDS, FX-Retail and the FETERS return\n• RBI's Regulatory Sandbox: net worth, cohorts and what it never waives\n• AI, big data, robotic process automation and blockchain, told apart\n• An export LC on a permissioned ledger, in six steps\n• Gains and risks on one balance scale: cyber, local data, stablecoins\n• Four jobs from a branch file and a quick exam round",
+ "chapters": [
+  [
+   "Warm-up",
+   "The FEMA penalty sum, and what SWIFT does"
+  ],
+  [
+   "Opening",
+   "Meena's blockchain question"
+  ],
+  [
+   "Chapter 1",
+   "ISO 20022, SWIFT gpi and eUCP"
+  ],
+  [
+   "Chapter 2",
+   "TReDS, SFMS, FX-Retail and the Sandbox"
+  ],
+  [
+   "Chapter 3",
+   "An LC on blockchain in six steps"
+  ],
+  [
+   "Chapter 4",
+   "Benefits against risks"
+  ],
+  [
+   "Close",
+   "Branch file, exam round and the map"
+  ]
+ ],
+ "outro": "Rules taught as at 31 December 2026, the cut-off for the May/June 2027 exam (RBI's TReDS Directions 2026, the Payment Aggregators Directions 2025, the Regulatory Sandbox framework, ICC eUCP 2.1). People and firms in the examples are illustrative. For exam study only, not legal or investment advice. This channel is independent and not affiliated with IIBF, RBI or SWIFT.\n\nThis is the last topic of Module A. Next: the whole module revised in one sitting.\n\n#CAIIB #BFM #TradeFinance",
+ "tags": [
+  "CAIIB",
+  "CAIIB BFM",
+  "Bank Financial Management",
+  "CAIIB Module A",
+  "SWIFT gpi",
+  "ISO 20022",
+  "eUCP",
+  "TReDS",
+  "SFMS IFTAS",
+  "FETERS",
+  "Regulatory Sandbox RBI",
+  "blockchain trade finance",
+  "CAIIB 2027",
+  "CAIIB in English"
+ ],
+ "playlist": "A",
+ "pinned": "An exporter sells 45,000 dollars on FX-Retail in the morning and 20,000 in the afternoon of the same day. How much is above the free limit? Write your sum below.",
+ "thumb": {
+  "kick": "CAIIB BFM · CLASS 28",
+  "big": "Does blockchain\nmove the money?",
+  "hand": "an LC, step by step",
+  "art": "SWIFT",
+  "artsub": "gpi, TReDS, ledger",
+  "pills": [
+   "FREE COURSE",
+   "MODULE A"
+  ]
+ }
+}

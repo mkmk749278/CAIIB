@@ -22,7 +22,7 @@ import tempfile
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from handoff import ROOT, REPO, drive, ist, lesson_dir, WAKE  # noqa: E402
+from handoff import ROOT, REPO, drive, ist, lesson_dir, WAKE, wake_name  # noqa: E402
 from open_jobs import next_job, refresh_quietly  # noqa: E402
 
 SPOKEN = re.compile(r"^([NMRC]\d{2,3}[a-z]?) · (.*)$")
@@ -272,12 +272,12 @@ def push_pastq(name, ids, pr):
         req = PASTQ.format(repo=REPO, name=name, ids=" ".join(ids), now=ist(), files="\n".join(files), pattern=pat)
         if re.search(r"[\w.+-]+@[\w-]+\.[\w.]+|ya29\.|AIza|gh[pousr]_", req):
             sys.exit("request looks like it holds an email address or a secret: not pushed")
-        job = {"action": "notify_claude", "repo": REPO, "slug": name.lower(), "task_type": "past-questions",
+        job = {"action": "notify_claude", "repo": REPO, "slug": wake_name(name), "task_type": "past-questions",
                "verdict": "<PASS if every lesson passed, else FIX>", "doc_url": "<Drive link of from_gemini>",
                "summary": "<one plain line>"}
         if pr:
             job["issue"] = int(pr)
-        req += WAKE.format(slug=name.lower(), job=json.dumps(job)) + next_job(name)
+        req += WAKE.format(slug=wake_name(name), job=json.dumps(job)) + next_job(name)
         rq = Path(t) / "to_gemini.md"
         rq.write_text(req, encoding="utf-8")
         (ROOT / "course/bfm/_batches").mkdir(exist_ok=True)
@@ -322,12 +322,12 @@ def push(name, ids, pr):
         req = REQUEST.format(repo=REPO, name=name, ids=" ".join(ids), now=ist(), files="\n".join(files))
         if re.search(r"[\w.+-]+@[\w-]+\.[\w.]+|ya29\.|AIza|gh[pousr]_", req):
             sys.exit("request looks like it holds an email address or a secret: not pushed")
-        job = {"action": "notify_claude", "repo": REPO, "slug": name.lower(), "task_type": "listen-and-adjust",
+        job = {"action": "notify_claude", "repo": REPO, "slug": wake_name(name), "task_type": "listen-and-adjust",
                "verdict": "<PASS if every lesson passed, else FIX>", "doc_url": "<Drive link of from_gemini>",
                "summary": "<one plain line>"}
         if pr:
             job["issue"] = int(pr)
-        req += WAKE.format(slug=name.lower(), job=json.dumps(job)) + next_job(name)
+        req += WAKE.format(slug=wake_name(name), job=json.dumps(job)) + next_job(name)
         rq = Path(t) / "to_gemini.md"
         rq.write_text(req, encoding="utf-8")
         (ROOT / f"course/bfm/_batches").mkdir(exist_ok=True)

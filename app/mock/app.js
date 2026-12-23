@@ -11,7 +11,7 @@ let QS, N, MINUTES;
 const app = $('#app'), sheet = $('#sheet'), live = $('#live');
 const store = { get() { try { return JSON.parse(localStorage.getItem(KEY)) || {}; } catch { return {}; } }, set(v) { try { localStorage.setItem(KEY, JSON.stringify(v)); } catch {} } };
 let S = store.get(); if (S.run) { S.runs = { ten: S.run }; S.lasts = { ten: S.last }; delete S.run; delete S.last; } S.runs ||= {}; S.lasts ||= {}; S.paper ||= 'full';
-let calc = new Calc(), tick, demo, opener, keep;
+let calc = new Calc(), tick, demo, opener, keep, justWarmed = false;
 const save = () => store.set(S);
 const run = () => S.runs[S.paper];
 function qsFor(p) {
@@ -109,15 +109,17 @@ function home() {
     [modTabTarget, 'One module', '15–30 tonight', !!mod],
     ...(S.runs.fix ? [['fix', 'Your misses', `${S.runs.fix.ids.length} to fix`, fix]] : [])
   ];
-  document.body.className = 'home';
-  app.innerHTML = `
-  <header><img src="logo.png" alt="" width="34" height="34"><b>Tests</b><span>CAIIB BFM</span></header>
-  <section class="slate">
+  const warmHtml = `<section class="slate${warm != null && !justWarmed ? ' warm-after' : ''}">
     <h1>Try one now</h1>
     <p class="ask">${esc(WARM.q)}</p>
     <div class="two">${WARM.opts.map((o, i) => `<button data-warm="${i}" class="${warm == null ? '' : i === WARM.a ? 'yes' : i === warm ? 'no' : 'dim'}" ${warm == null ? '' : 'disabled'}>${esc(o)}${warm != null && i === WARM.a ? ring : ''}</button>`).join('')}</div>
     <div class="after">${warm == null ? '' : board(WARM.board) + `<p>${esc(warm === WARM.a ? WARM.right : WARM.wrong)}</p>`}</div>
-  </section>
+  </section>`;
+  const warmTop = (warm == null && !open && !other) || justWarmed;
+  document.body.className = 'home';
+  app.innerHTML = `
+  <header><img src="logo.png" alt="" width="34" height="34"><b>Tests</b><span>CAIIB BFM</span></header>
+  ${warmTop ? warmHtml : ''}
   <section class="go">
     ${other ? `<button class="resume-bar" data-resume="${other.p}"><b>Pick up where you left off: ${other.title}</b><span>${other.done} of ${other.of} answered · ${mmss(other.left)} left</span></button>` : ''}
     <div class="tabs${tabs.length === 4 ? ' four' : ''}" role="radiogroup" aria-label="Which test">${tabs.map(t => `<button role="radio" data-paper="${t[0]}" aria-checked="${t[3]}"><b>${t[1]}</b><span>${t[2]}</span></button>`).join('')}</div>
@@ -136,6 +138,7 @@ function home() {
     <button class="main" data-go="start">Start the test</button>`}
     ${last && r?.done ? `<button class="text" data-go="result">See your last result: ${last.score} of ${N}</button>` : ''}
   </section>
+  ${warmTop ? '' : warmHtml}
   <p class="foot">The questions are our own, not IIBF’s. Rules as at 31 December 2026, for the May/June 2027 exam.</p>`;
 }
 
@@ -284,7 +287,7 @@ function grid(note, filt = 'all') {
   ${note ? `<p class="grid-note">${note}</p>` : ''}
   <div class="gfilt" role="tablist" aria-label="Filter questions"><button role="tab" data-gfilt="all" aria-selected="${filt === 'all'}">All (${N})</button><button role="tab" data-gfilt="blank" aria-selected="${filt === 'blank'}">Blank (${blankN})</button><button role="tab" data-gfilt="flag" aria-selected="${filt === 'flag'}">Marked (${flagN})</button></div></div>
   <div class="grid-body">${shown.length ? `<div class="cells ${N > 20 ? 'many' : ''}">${shown.map(i => `<button data-to="${i}" class="${answered(r.a[i]) ? 'has' : ''} ${r.a[i].flag ? 'flag' : ''} ${i === r.i ? 'here' : ''}" aria-label="Question ${i + 1}, ${answered(r.a[i]) ? 'answered' : 'blank'}${r.a[i].flag ? ', marked' : ''}">${i + 1}</button>`).join('')}</div>` : `<p class="quiet grid-empty">${filt === 'blank' ? 'No blank questions left.' : 'No marked questions yet.'}</p>`}</div>
-  <div class="grid-foot"><p class="keyline"><i class="has"></i>Answered <i class="flag"></i>Marked <i></i>Blank</p><button class="main" data-act="finish">Finish the test</button></div></div>`, 'All questions');
+  <div class="grid-foot"><p class="keyline"><i class="has"></i>Answered <i class="flag"></i>Marked <i></i>Blank</p><button class="main" data-act="finish">${blankN ? `Finish with ${blankN} blank` : 'Finish the test'}</button></div></div>`, 'All questions');
 }
 const PAD = ['AC', '⌫', '√', '%', 'TAX−', 'TAX+', '÷', '×', '7', '8', '9', '−', '4', '5', '6', '+', '1', '2', '3', '=', '0', '.'];
 const lcd = s => s === 'Error' ? s : s.replace(/^(-?)(\d+)/, (_, m, d) => m + d.replace(/\B(?=(\d{3})+$)/g, ','));
@@ -307,7 +310,7 @@ document.addEventListener('click', e => {
   const d = b.dataset, r = run();
   if ('shut' in d) return shut();
   if (study.click(b)) return;
-  if (d.warm) { S.warm = +d.warm; save(); buzz(12); home(); live.textContent = $('.after p:last-child').textContent; return; }
+  if (d.warm) { S.warm = +d.warm; justWarmed = true; save(); buzz(12); home(); live.textContent = $('.after p:last-child').textContent; return; }
   if (d.mode) { S.mode = d.mode; save(); $$('[data-mode]').forEach(x => x.setAttribute('aria-checked', x === b)); return; }
   if (d.paper) { load(d.paper); save(); home(); $(`[data-paper="${d.paper}"]`)?.focus({ preventScroll: true }); return; }
   if (d.tmod) { load(`mod${d.tmod}`); save(); home(); $(`[data-tmod="${d.tmod}"]`)?.focus({ preventScroll: true }); return; }
@@ -352,10 +355,10 @@ document.addEventListener('toggle', e => { const s = e.target.open && $('.slot',
 document.addEventListener('visibilitychange', () => { if (document.hidden) save(); });
 
 function go(v) { const now = location.hash.slice(1); if (now === v) route(); else location.hash = v; }
-const study = Study({ $, $$, esc, S, save, icon, board, mmss, go, openSheet, shut, stop, run, answered, mark, ALL, MODULES, app, live, buzz, installer: () => keep });
+const study = Study({ $, $$, esc, S, save, icon, board, mmss, go, openSheet, shut, stop, run, answered, mark, watch, ALL, MODULES, app, live, buzz, installer: () => keep });
 const ROUTES = { ...study.routes, tests: home, test, result }, TAB = { '': '', classes: 'classes', class: 'classes', tests: 'tests', result: 'tests', revise: 'revise' };
 function route() {
-  const [name, ...rest] = location.hash.slice(1).split('/'), v = Object.hasOwn(ROUTES, name) ? name : ''; shut(); scrollTo(0, 0);
+  const [name, ...rest] = location.hash.slice(1).split('/'), v = Object.hasOwn(ROUTES, name) ? name : ''; if (v !== 'tests') justWarmed = false; shut(); scrollTo(0, 0);
   $('#nav').hidden = !(v in TAB); $$('#nav a').forEach(a => a.getAttribute('href').slice(1) === TAB[v] ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current')); ROUTES[v](...rest);
 }
 addEventListener('hashchange', route);

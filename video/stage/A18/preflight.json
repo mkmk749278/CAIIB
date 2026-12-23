@@ -1,0 +1,22 @@
+{
+  "bundle": "video/stage/A18",
+  "lesson_id": "A18",
+  "passed": true,
+  "summary": {
+    "captions": {
+      "passed": true,
+      "cues_checked": 518,
+      "failures": 0
+    },
+    "dom_and_sync": {
+      "passed": true,
+      "metrics": {
+        "frames_audited": 1459,
+        "beats_checked": 0,
+        "sentences_checked": 227
+      },
+      "failures": 0
+    }
+  },
+  "failures": []
+}

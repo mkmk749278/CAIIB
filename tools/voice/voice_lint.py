@@ -117,7 +117,7 @@ def main(argv):
     maxc = int(argv[argv.index("--max") + 1]) if "--max" in argv else 10000
     fresh, allv = "--fresh" in argv, "--all-voice" in argv
     paths = [a for i, a in enumerate(argv) if not a.startswith("--") and (i == 0 or argv[i - 1] != "--max")]
-    paths = paths or [os.path.join(ROOT, "course/bfm/A"), os.path.join(ROOT, "course/bfm/C")]
+    paths = paths or [os.path.join(ROOT, "course/bfm")]
     pat = "voice*.md" if allv else "voice_class.md"
     files = []
     for p in paths:

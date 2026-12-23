@@ -1,0 +1,46 @@
+# The shared Gemini work pool (tools/gemini/pool.py; owner, 2026-12-22): gives every project's open Drive request to one
+# free Gemini and moves it on when that one is silent. Started by each new request (pool.start(), or a gh_workflow job
+# through the phone's studio worker for the film projects); ends after an hour with nothing open.
+name: gemini-pool
+on:
+  schedule:
+    - cron: '17 * * * *'
+  workflow_dispatch:
+    inputs:
+      hello:
+        description: 'Geminis to ask for the sign-in job first, e.g. "1 2 3" (empty = none)'
+        default: ''
+permissions:
+  contents: read
+  issues: write
+  pull-requests: write
+  actions: write
+concurrency:
+  group: gemini-pool
+  cancel-in-progress: false
+jobs:
+  pool:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 350
+    env:
+      GDRIVE_RCLONE_TOKEN: ${{ secrets.GDRIVE_RCLONE_TOKEN }}
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      GMAIL_ADDRESS: ${{ secrets.GMAIL_ADDRESS }}
+      GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+      HANDOFF_TO: ${{ secrets.HANDOFF_TO }}
+      GEMINI2_TO: ${{ secrets.GEMINI2_TO }}
+      HELLO: ${{ inputs.hello }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - run: python3 tools/gemini/test_pool.py
+      - if: inputs.hello != ''
+        run: |
+          [[ "$HELLO" =~ ^[1-3](\ [1-3])*$ ]] || { echo "hello takes numbers like '1 2 3'"; exit 1; }
+          python3 tools/gemini/pool.py --hello $HELLO
+      - run: |
+          rc=0; python3 tools/gemini/pool.py --watch 60 335 || rc=$?
+          [ "$rc" = 0 ] && exit 0
+          [ "$rc" = 9 ] || exit "$rc"
+          gh workflow run gemini-pool.yml -R "$GITHUB_REPOSITORY" --ref main

@@ -1,5 +1,6 @@
 # B05 · "The capital stack: layers, buffers and the leverage ratio" · CLASS EDITION (script c1, with cue sheet)
 * Craft: 2026-12-18, live-lecture pass (Gemini, skill caiib-live-lecture-craft v2) checked by Claude; content review `course/bfm/_batches/craft_all/review_B1.md`, all fixes applied. **LOCKED (craft).**
+* Past-question lines: 2026-12-23, Gemini pqB8 (PR #222) rewritten into the class voice and checked by Claude (facts in RBI text or the fact sheet, sums worked twice). **LOCKED.**
 
 - **c1 (2026-12-14)**: first full script, written by Claude from the fact sheet, with the past-question pass built in
   (four past-exam mentions, a case just before the round, a past-exam round of eight). Module B batch 3.
@@ -89,6 +90,9 @@ N017 · Two hundred crore. Two and a half years sits in the two-to-three-year ba
 N018 · Next come deductions, items that look like capital on paper but cannot absorb real losses: goodwill and other intangibles, current and brought-forward losses, deferred tax assets arising from past losses, and any investments in the bank's own shares. All of these are deducted straight from common equity.
 > 1 S: a hand pulling bricks out "goodwill · intangibles · losses · tax assets from losses · own shares" [F10] · 2 B: arrow "out of C-E-T 1"
 
+N018a · Two smaller ones to know. If two banks buy each other's capital, no new money has come in, so that cross holding is deducted. And tax assets that come only from timing differences are allowed, but only up to ten per cent of common equity.
+> 1 S: two more bricks "cross holdings: out in full · timing-difference tax assets: only the part above 10 % out (15 % together with significant investments)" [F10]
+
 N019 · Revaluation reserves on bank premises are another favourite question: upward gains on a building can count, but after a fifty-five per cent discount, so forty-five per cent counts, provided two independent valuers assess the property at least once every three years. The bank may place the qualifying portion in common equity or Tier Two.
 > 1 S: a branch building with a price tag rising · 2 C: rule card "property revaluation: 55 % discount → 45 % counts · 2 valuers, every 3 years · C-E-T 1 or Tier 2, bank's choice" [F4] · 3 B: circle "discount"
 
@@ -112,6 +116,12 @@ N027 · Minimum CET one is five point five per cent. Minimum Tier One is seven p
 N028 · Subtract those minimums and the caps fall right out: seven minus five point five means AT one can fill at most one point five per cent of the minimum, and nine minus seven means Tier Two can fill at most two per cent.
 > 1 S: the gaps on the ruler "7 − 5.5 = 1.5 (A-T 1 max) · 9 − 7 = 2 (Tier 2 max)" [F13, F14]
 
+N028a · Put rupees on it. Say risk-weighted assets are forty thousand crore. One and a half per cent of that is six hundred crore, the most AT one can fill. Two per cent is eight hundred crore, the most Tier Two can fill.
+> 1 C: keys "40000 × 1.5 ÷ 100 = 600 (AT 1 room)" · "40000 × 2 ÷ 100 = 800 (Tier 2 room)" [F13, F14]
+
+N028b · Papers also ask it backwards. Tier One is three thousand six hundred crore and the Tier One ratio is nine per cent. So what were the risk-weighted assets? Three thousand six hundred, divided by nine, times one hundred: forty thousand crore.
+> 1 C: keys "3600 ÷ 9 × 100 = 40,000" · 2 B: arrow "ratio → RWA" [F15]
+
 N029 · Extra common equity can always step up to fill Tier One or total capital gaps, and extra AT one can fill a Tier Two gap, but nothing lower can ever stand in for common equity.
 > 1 B: an arrow from the bottom brick up into the gaps [F14]
 
@@ -123,6 +133,9 @@ N031 · Now add the first buffer: the capital conservation buffer, CCB, equal to
 
 N032 · On top. The nine per cent is the floor and the buffer sits above it. Add two point five to each step: CET one plus buffer is eight per cent, Tier One plus buffer is nine point five per cent, and total capital plus buffer is eleven point five per cent.
 > 1 C: rule card "C-C-B 2.5 % in C-E-T 1, above the 9 % · C-E-T 1 + C-C-B = 8 · Tier 1 + C-C-B = 9.5 · C-R-A-R + C-C-B = 11.5" [F13, F17] · 2 C: trap card "C-C-B inside the 9 % ✗"
+
+N032a · So when the paper shows a table of banks, test each line by itself. A bank can clear nine per cent in total and still fail Tier One at seven, or miss the eleven point five with the buffer.
+> 1 S: a three-row table, ticks and crosses per column "CET 1 · Tier 1 · total · total + CCB" [F13, F17]
 
 N033 · Basel's global minimums are one percentage point lower at every step: four point five, six, and eight, plus the same two point five buffer, giving ten point five per cent in all. India keeps its bar one full point higher.
 > 1 S: two rulers side by side "Basel: 4.5 · 6 · 8 · +2.5 = 10.5 | India: 5.5 · 7 · 9 · +2.5 = 11.5" [F40]
@@ -294,8 +307,8 @@ N093 · Watch the two slips in that case: using total capital instead of Tier On
 
 ## Past-exam round
 
-N094 · Now eight short exam-style questions on the capital stack. Tally your score as you go. Question one: a bank revalues its premises and creates a reserve of six hundred crore. How much counts as capital?
-> 1 C: practice card "Past-exam round · 8" · 2 S: Q1 · H: 5 s
+N094 · Now ten short exam-style questions on the capital stack. Tally your score as you go. Question one: a bank revalues its premises and creates a reserve of six hundred crore. How much counts as capital?
+> 1 C: practice card "Past-exam round · 10" · 2 S: Q1 · H: 5 s
 
 N095 · Two hundred and seventy crore, because forty-five per cent of six hundred counts after the fifty-five per cent discount. Next, question two, spot the one false statement. First: minimum CET one is five point five per cent. Second: the conservation buffer is two point five per cent. Third: minimum Tier One is nine per cent. Which statement is false?
 > 1 S: ✓ Q1 "600 × 45 % = 270" · 2 S: Q2, four statements · H: 6 s
@@ -315,11 +328,17 @@ N099 · One lakh eighty thousand crore: nine thousand divided by five is one tho
 N100 · The credit-to-GDP gap, read alongside gross NPA growth. Next, question seven: a Tier Two bond of two hundred crore has one and a half years remaining. How much counts as capital?
 > 1 S: ✓ Q6 "credit to G-D-P gap" · 2 S: Q7 · H: 10 s
 
-N101 · Forty crore, because the one-to-two-year band knocks off eighty per cent, leaving twenty per cent of two hundred. Last, question eight: in the twenty twenty-six dividend rules, what does the letter zed stand for?
+N101 · Forty crore, because the one-to-two-year band knocks off eighty per cent, leaving twenty per cent of two hundred. Question eight: in the twenty twenty-six dividend rules, what does the letter zed stand for?
 > 1 S: ✓ Q7 "200 × 20 % = 40" · 2 S: Q8 · H: 4 s
 
-N102 · The bank's D-SIB surcharge, zero if it is not a D-SIB. If most of those came easily, the capital stack is solid; if leverage or payout bands slowed you down, replay those two sections.
-> 1 S: ✓ Q8 "z = D-S-I-B charge" · 2 N: "most right: built · sums tripped you: chapters 2 and 4 again"
+N102 · The bank's D-SIB surcharge, zero if it is not a D-SIB. Question nine, to type without options. Corporate loans of six hundred crore at one hundred per cent, housing loans of six hundred crore at fifty per cent, and common equity of forty-two crore. How much is missing against the five point five per cent minimum?
+> 1 S: ✓ Q8 "z = D-S-I-B charge" · 2 C: Q9 "600 @ 100 % · 600 @ 50 % · CET 1 42" · H: 20 s [F13]
+
+N102a · Seven and a half crore. The risk-weighted assets are six hundred plus three hundred, nine hundred. Five point five per cent of nine hundred is forty-nine and a half, and the bank has forty-two. Last, question ten: Tier One is two thousand eight hundred crore and the Tier One ratio is eight per cent. Find the risk-weighted assets, and the most AT one can fill inside the minimum.
+> 1 C: keys "600 + 300 = 900 · 900 × 5.5 ÷ 100 = 49.5 · − 42 = 7.5" · 2 C: Q10 "Tier 1 2,800 · ratio 8 %" · H: 20 s [F13, F15]
+
+N102b · Two thousand eight hundred, divided by eight, times one hundred: thirty-five thousand crore. One and a half per cent of that is five hundred and twenty-five crore. If most of these came easily, the capital stack is solid; if leverage or payout bands slowed you down, replay those two sections.
+> 1 C: keys "2800 ÷ 8 × 100 = 35,000 · 35000 × 1.5 ÷ 100 = 525" · 2 N: "most right: built · sums tripped you: chapters 2 and 4 again" [F13, F14]
 
 ## Building it back
 

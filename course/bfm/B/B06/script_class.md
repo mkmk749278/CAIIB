@@ -1,5 +1,6 @@
 # B06 · "Weighing one customer: credit risk-weighted assets" · CLASS EDITION (script c1, with cue sheet)
 * Craft: 2026-12-18, live-lecture pass (Gemini, skill caiib-live-lecture-craft v2) checked by Claude; content review `course/bfm/_batches/craft_all/review_B1.md`, all fixes applied. **LOCKED (craft).**
+* Past-question lines: 2026-12-23, Gemini pqB8 (PR #222) rewritten into the class voice and checked by Claude (facts in RBI text or the fact sheet, sums worked twice). **LOCKED.**
 
 - **c1 (2026-12-14)**: first full script, written by Claude from the fact sheet, with the past-question pass built in
   (four past-exam mentions, a case just before the round, a past-exam round of eight). Module B batch 4.
@@ -48,6 +49,9 @@ N004 · So the risk weight decides how much capital a loan eats. Today we trace 
 
 N005 · The starting rule is simple. Risk-weighted assets, RWA, equal the exposure times its risk weight. And that weight depends first on who the borrower is.
 > 1 C: formula card "R-W-A = exposure × risk weight" [F2] · 2 S: the scale; a tag "who is the borrower?"
+
+N005a · That works straight away for a loan. A guarantee is not a loan yet, so first we turn it into a loan-like amount. That is chapter three.
+> 1 S: two trays "on the balance sheet · off it → converted first" [F2, F20]
 
 N006 · India uses the standardised approach for credit risk. That means RBI prescribes the risk weights, mostly from the borrower's external credit rating given by an approved agency.
 > 1 C: card "standardised approach · weights from R-B-I · by approved ratings" [F1]
@@ -250,6 +254,9 @@ N069 · Hear the supervisory collateral haircuts as one easy pattern. First, the
 N069a · Corporate bonds simply step up from that Government line on the same three maturity bands: top-rated triple A and double A bonds double it to one, four, and eight percent, and single A to triple B bonds move to two, six, and twelve percent.
 > 1 N: "Corporate bonds simply step up"
 
+N069b · And four kinds of security lose nothing at all: the bank's own deposits, National Savings Certificates, Kisan Vikas Patras, and the surrender value of a life policy.
+> 1 C: haircut table adds a row "0 %: own deposits · NSC · KVP · policy surrender value" [F29]
+
 N070 · Put this on your calculator. A loan of one hundred crore to a triple B company, secured by Government securities worth sixty crore with three years left. Find the exposure after mitigation and the risk-weighted assets. Stop the video here if you'd like to press the keys yourself.
 > 1 S: try card "loan ₹100 cr · BBB · Govt securities ₹60 cr, 3 years · E*? · R-W-A?" · H: 12 s
 
@@ -323,8 +330,8 @@ N092 · Notice the two classic traps you just avoided: giving the trade letter o
 
 ## Past-exam round
 
-N093 · Now for an eight-question exam round built in the style of recent papers. Keep a rough tally as we go. Question one: a company has three external ratings, double A, single A, and triple B. What is its risk weight?
-> 1 C: practice card "Past-exam round · 8" · 2 S: Q1, three ratings "AA · A · BBB" · H: 8 s
+N093 · Now for a ten-question exam round built in the style of recent papers. Keep a rough tally as we go. Question one: a company has three external ratings, double A, single A, and triple B. What is its risk weight?
+> 1 C: practice card "Past-exam round · 10" · 2 S: Q1, three ratings "AA · A · BBB" · H: 8 s
 
 N094 · Fifty percent. The three weights are thirty, fifty, and one hundred, and with three ratings you take the second lowest. Next, question two: for what purpose has RBI accredited external credit rating agencies?
 > 1 S: ✓ Q1 "30 · 50 · 100 → second lowest = 50 %" · 2 S: Q2 · H: 6 s
@@ -344,11 +351,17 @@ N098 · Twenty percent. Once working-capital limits reach one hundred and fifty 
 N099 · Sixty lakh, from eighty times zero point seven five. Next, question seven: what is the risk weight on a clearing-member bank's trade exposure to a qualifying central counterparty?
 > 1 S: ✓ Q6 "80 × 75 % = 60" · 2 S: Q7 · H: 6 s
 
-N100 · Two percent. Last one, question eight: a bank holds corporate loans of one hundred and twenty lakh at one hundred percent, housing loans of eighty lakh at fifty percent, and Government securities of fifty lakh at zero percent. What are the total risk-weighted assets?
+N100 · Two percent. Question eight: a bank holds corporate loans of one hundred and twenty lakh at one hundred percent, housing loans of eighty lakh at fifty percent, and Government securities of fifty lakh at zero percent. What are the total risk-weighted assets?
 > 1 S: ✓ Q7 "2 %" · 2 S: Q8 · H: 12 s
 
-N101 · One hundred and twenty, plus forty, plus zero: one hundred and sixty lakh. Check your score; any miss points straight to the tray worth revising: borrower weights, conversion factors, or collateral haircuts.
-> 1 S: ✓ Q8 "120 + 40 + 0 = 160" · 2 N: "each miss → weights, conversion or collateral → replay that part"
+N101 · One hundred and twenty, plus forty, plus zero: one hundred and sixty lakh. Question nine, with three statements. One: on a plain loan, the haircut on the exposure is zero. Two: a currency mismatch between loan and security adds eight percent. Three: a guarantee that was only ever nine months long still counts, scaled down. Which are correct?
+> 1 S: ✓ Q8 "120 + 40 + 0 = 160" · 2 S: Q9 three statements · H: 8 s [F29, F32]
+
+N101a · One and two only; protection that was under a year from the start does not count. Last, question ten, a sum to type. An unrated company, whose bank loans together are eighty crore, has a term loan of fifty crore with four years left. Its security is thirty crore of Government bonds with two years left. What are the risk-weighted assets of that loan?
+> 1 S: ✓ Q9 "1 and 2" · 2 C: Q10 "loan 50 · 4 y · G-sec 30 · 2 y · unrated" · H: 30 s [F29, F32]
+
+N101b · Thirty-six point two eight crore. Two years falls in the middle band, so two percent comes off the thirty: twenty-nine point four. Then the time: multiply by one point seven five, divide by three point seven five, and thirteen point seven two is left. Fifty minus that is thirty-six point two eight, at one hundred percent. Check your score; any miss points straight to the tray worth revising: borrower weights, conversion factors, or collateral haircuts.
+> 1 C: keys "30 × 2 ÷ 100 = 0.6 → 29.4 · 29.4 × 1.75 ÷ 3.75 = 13.72 · 50 − 13.72 = 36.28" · 2 N: "each miss → weights, conversion or collateral → replay that part" [F29, F32]
 
 ## Putting it on the scale
 

@@ -314,6 +314,10 @@ jobs:
         run: |
           LESSON_ID="${{ needs.plan.outputs.lesson_id }}"
           CUT_LINE=$(tools/drive/drive.sh push "BFM/${LESSON_ID}/renders" "final_out/${{ steps.mux.outputs.out_name }}" | tail -n 1)
+          # a review cut gets its own public link (Gemini's Drive connector stops at 10 MB); a master stays private
+          if [ "${{ needs.plan.outputs.mode }}" = "review" ]; then
+            tools/drive/drive.sh share "BFM/${LESSON_ID}/renders/${{ steps.mux.outputs.out_name }}" > /dev/null || echo "::warning::the cut has no public link"
+          fi
           SHEET_LINE=$(tools/drive/drive.sh push "BFM/${LESSON_ID}/renders" "final_out/looksheet_12frames.png" | tail -n 1)
           echo "cut_link=$(awk '{print $NF}' <<< "$CUT_LINE")" >> "$GITHUB_OUTPUT"
           echo "sheet_link=$(awk '{print $NF}' <<< "$SHEET_LINE")" >> "$GITHUB_OUTPUT"
@@ -330,7 +334,7 @@ jobs:
           rep = json.load(open('final_out/report.json'))
           status = "PASS" if rep['passed'] else "FAIL"
           print(f"## Stage Render Report — `{rep['bundle']}` ({os.environ['MODE']}, {os.environ['OUT_NAME']}) — **{status}**\n")
-          print(f"- **Cut (Drive, public share link: download it through this link, any size):** {os.environ['CUT_LINK']}")
+          print(f"- **Cut (Drive, this one file is public: download it through this link, any size):** {os.environ['CUT_LINK']}")
           print(f"- **12-Frame Look Sheet:** {os.environ['SHEET_LINK']}\n")
           print("| Check Group | Status | Failures |")
           print("| --- | --- | --- |")
@@ -372,7 +376,7 @@ jobs:
           HANDOFF_TO: ${{ secrets.HANDOFF_TO }}
         run: |
           git config --global --add safe.directory "$GITHUB_WORKSPACE"
-          git fetch -q origin main && git checkout FETCH_HEAD -- tools/stage/start_next.py tools/stage/notify_gemini.py video/stage/ORDER.txt
+          git fetch -q origin main && git checkout FETCH_HEAD -- tools/stage/start_next.py tools/stage/notify_gemini.py tools/gemini/open_jobs.py tools/gemini/pool.py tools/gemini/pool.json video/stage/ORDER.txt
           python3 tools/stage/start_next.py --done "${{ needs.plan.outputs.stage_name }}"
       - name: Post PR report comment
         env:

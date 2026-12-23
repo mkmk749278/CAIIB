@@ -371,6 +371,7 @@ N107 · No, foreign technology collaboration is barred for gambling and betting.
 
 N108 · Yes, non-repatriably without limit. Keep this line with you: eight red sectors, with carve-outs for NRI chit funds, construction, broking, and rail infrastructure.
 > 1 N: "3: Yes, non-repatriable ✓" [F46] · 2 C: summary strip "8 prohibited · Carve-outs: NRI/OCI chit fund, construction/REITs/broking, rail infra"
+
 ## Close
 
 N109 · Let's settle our opening case. Meridian of Singapore puts eight per cent equity and thirty lakh convertible notes into Sahyadri Sensors.

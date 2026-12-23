@@ -1,0 +1,342 @@
+#!/usr/bin/env python3
+"""One work list for all our Geminis (owner, 2026-12-22: "all gemini accounts work together… one takes charge; if another
+job comes it goes to another gemini; if gemini 1 reaches its limit it goes to another").
+
+Every project already leaves its requests in Drive as <folder>/to_gemini*.md and gets from_gemini* back, so this reads
+Drive only: no project has to change how it asks. It gives each open request to ONE Gemini (never to all: Drive has no
+lock, two would do the same job), wakes that one by email, and moves the job on when it does not start or stops midway.
+
+  python3 tools/gemini/pool.py --dry           what it would do now; changes nothing
+  python3 tools/gemini/pool.py                 one round
+  python3 tools/gemini/pool.py --watch 60 335  a round about every 1.5 min; ends after 60 min with nothing open (exit 9 = time is
+                                               up and jobs are still open: the workflow starts the next watcher)
+  python3 tools/gemini/pool.py --start         start the dispatcher on GitHub if none is running
+  python3 tools/gemini/pool.py --hello 1 2 3   ask these Geminis for the sign-in job; a Gemini gets work only after it answers
+
+Runs in .github/workflows/gemini-pool.yml, one at a time. Memory: Drive CAIIB/_gemini/pool/state.json. Each Gemini's own
+list, which it reads after every job and in its hourly backup: CAIIB/_gemini/pool/jobs_G<n>.md. Settings: pool.json."""
+import concurrent.futures as cf, datetime as dt, io, json, os, re, smtplib, ssl, subprocess, sys, tempfile, time, urllib.request, zipfile
+from email.message import EmailMessage
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[2]
+CFG = json.loads((ROOT / 'tools/gemini/pool.json').read_text())
+M = CFG['minutes']
+IST = dt.timezone(dt.timedelta(hours=5, minutes=30))
+POOL = 'CAIIB/_gemini/pool'
+QUEUE = 'Studio-Queue'
+clock = lambda t: dt.datetime.fromtimestamp(t, IST).strftime('%d %b %I:%M %p')
+
+
+# ---------- Drive
+def rc(*a, check=True):
+    r = subprocess.run([str(ROOT / 'tools/drive/drive.sh'), 'rclone', *a], capture_output=True, text=True, cwd=ROOT,
+                       env=dict(os.environ, GDRIVE_CAIIB_FOLDER_ID='root'))
+    if r.returncode and check: raise RuntimeError(f'rclone {a[0]} {a[-1]}: {r.stderr.strip()[-300:]}')
+    return r.stdout
+
+
+def ls(path, *flags):
+    try: out = json.loads(rc('lsjson', '--files-only', '--no-mimetype', *flags, f'gd:{path}') or '[]')
+    except RuntimeError as e:
+        if 'directory not found' in str(e): return []
+        raise  # a Drive fault must end the round: an empty list would look like "every job is gone"
+    for f in out: f['t'] = dt.datetime.fromisoformat(f['ModTime'].replace('Z', '+00:00')).timestamp()
+    return out
+
+
+def put(path, text):
+    with tempfile.TemporaryDirectory() as d:
+        p = Path(d) / 'x'; p.write_text(text, encoding='utf-8'); rc('copyto', str(p), f'gd:{path}')
+
+
+# ---------- the open requests
+def requests_in(files, box=(), done=()):
+    """files of one handoff folder tree -> [(folder, request name, asked, id, answer time or 0, answer id, working time or 0)].
+    to_gemini_<X>.md is answered by a newer from_gemini_<X>* or a plain newer from_gemini; an _add<N> file renews its request."""
+    by, out = {}, []
+    for f in files:
+        d, _, n = f['Path'].rpartition('/'); by.setdefault(d, []).append((n, f['t'], f['ID']))
+    for d, fs in by.items():
+        asks = {}
+        for n, t, i in fs:
+            m = re.fullmatch(r'to_gemini(_(?!add\d+\.md).+?)?(_add\d+)?\.md', n)
+            if not m: continue
+            old = asks.get(m[1] or '')
+            asks[m[1] or ''] = (max(t, old[0]) if old else t, (old[1] if old and m[2] else i), (old[2] if old and m[2] else n))
+        name = d.split('/')[0]; stage = name[6:] if name.startswith('STAGE_') else ''
+        for x, (t, i, n) in asks.items():
+            ans = [(at, ai) for an, at, ai in fs if at > t and (re.match(rf'from_gemini{re.escape(x)}([._]|$)', an, re.I) or re.fullmatch(r'from_gemini(\.\w+)*', an, re.I))]
+            if stage: ans += [(b[1], '') for b in box if b[1] > t and re.match(rf'{re.escape(stage)}_r\d+(_READY\.md.*|\.zip)$', b[0])]
+            if stage in done and stage: ans.append((t + 1, ''))
+            work = max([wt for wn, wt, _ in fs if wn.startswith('working') and wt > t], default=0)
+            a = max(ans, default=(0, ''))
+            out.append((d, n, t, i, a[0], a[1], work))
+    return out
+
+
+def scan(days=2):
+    age = ('--max-age', f'{days}d', '--fast-list'); jobs = {}; now = time.time()
+    with cf.ThreadPoolExecutor(8) as ex:  # side by side: one after another took a minute
+        box = ex.submit(ls, 'CAIIB/_gemini/stage_outbox', '-R', *age)
+        done = ex.submit(ls, 'CAIIB/_gemini/stage_reports', '-R', '--include', '*/DONE.md')
+        trees = [(p, ex.submit(ls, p['root'], '-R', '--include', p['glob'], *age)) for p in CFG['projects']]
+    box = [(f['Path'].rpartition('/')[2], f['t']) for f in box.result()]
+    done = {f['Path'].split('/')[0] for f in done.result()}
+    for p, tree in trees:
+        for d, n, t, i, a, ai, w in requests_in(tree.result(), box, done):
+            if t < now - days * 86400: continue
+            slug = d.split('/')[0]
+            home = next((g for k, g in p.get('home_prefix', {}).items() if slug.startswith(k)), p['home'])
+            jobs[f"{p['repo']}|{p['root']}/{d}|{n}"] = dict(repo=p['repo'], folder=f"{p['root']}/{d}", name=n, slug=slug, asked=t, id=i, answered=a,
+                                                         answer_id=ai, working=w, home=home, rules=p['rules'], stage=slug.startswith('STAGE_'))
+    return jobs
+
+
+# ---------- who does what (no Drive, no mail: tested by tools/gemini/test_pool.py)
+def decide(jobs, st, now):
+    """Changes st; returns [(kind, job key, gemini)]: 'give' = wake this Gemini, 'done' = answered, 'stuck' = tell Claude."""
+    acts, G, held = [], st['geminis'], st['held']
+    for k in list(held):
+        j, h = jobs.get(k), held[k]
+        if not j: held.pop(k); continue
+        if j['answered'] > j['asked']:
+            held.pop(k); G[h['g']]['rest'] = 0; G[h['g']]['free_at'] = now  # an answer shows it is awake: no more rest
+            G[h['g']]['jobs'] = G[h['g']].get('jobs', 0) + 1; st['last'][k] = h['g']
+            G[h['g']]['done_given'] = max(G[h['g']].get('done_given', 0), h['given'])
+            acts.append(('done', k, h['g'])); continue
+        if j['asked'] > h['asked']:  # a new round of the same request: same Gemini, clock starts again
+            h.update(asked=j['asked'], given=now, tried=[]); acts.append(('give', k, h['g']))
+    started = lambda k: jobs[k]['working'] >= held[k]['given'] - 60
+    on = lambda g: [k for k in held if held[k]['g'] == g]
+    for k in sorted(held, key=lambda k: held[k]['given']):
+        h, j = held[k], jobs[k]; g = h['g']; late = None
+        if j['slug'].startswith('POOL_HELLO_G'): continue  # it waits until the owner has set that Gemini up
+        if started(k):
+            if now - j['working'] > (M['work_stage'] if j['stage'] else M['work']) * 60: late = 'stopped midway'
+        else:
+            others = [o for o in on(g) if o != k and held[o]['given'] <= h['given']]
+            since = max(h['given'], G[g].get('free_at', 0))
+            if not others and now - since > M['start'] * 60: late = 'did not start'
+            # it answered a job given later and left this one (2026-12-23: A15 and A21 waited over an hour): pass it on, no rest
+            if G[g].get('done_given', 0) > h['given'] and now - h['given'] > M['start'] * 60:
+                st['tried'].setdefault(k, []).append(g); held.pop(k); continue
+        if late:
+            G[g]['rest'] = now + M['rest'] * 60; G[g]['why'] = f"{late}: {j['slug']}"
+            st['tried'].setdefault(k, []).append(g); held.pop(k)
+    ready = lambda g: G[g].get('signed_in') and G[g].get('rest', 0) <= now
+    # a job that waits behind another one goes to a Gemini that has become free
+    for k in list(held):
+        g = held[k]['g']
+        if not started(k) and any(o != k and held[o]['given'] <= held[k]['given'] for o in on(g)) and any(ready(x) and not on(x) for x in G if x != g):
+            held.pop(k)
+    # oldest first, but a project that has no job with any Gemini goes ahead of one that has (2026-12-22: five ABM
+    # orders at once kept a film job waiting); checked again after every job given
+    todo = [k for k, j in jobs.items() if k not in held and not j['answered'] > j['asked']]
+    while todo:
+        busy = {x.split('|')[0] for x in held}
+        k = min(todo, key=lambda k: (k.split('|')[0] in busy, jobs[k]['asked'])); todo.remove(k)
+        j = jobs[k]; hello = re.fullmatch(r'POOL_HELLO_G(\d)', j['slug'])
+        if hello:
+            if hello[1] in G: held[k] = dict(g=hello[1], asked=j['asked'], given=now); acts.append(('give', k, hello[1]))
+            continue
+        tried = st['tried'].get(k, [])
+        if len(tried) >= 4:
+            if not tried[-1] == 'told': tried.append('told'); acts.append(('stuck', k, ''))
+            continue
+        same = st['last'].get(k); first = same if same in G else j['home']
+        can = [g for g in G if ready(g) and len(on(g)) < 2]
+        free = [g for g in can if not on(g)]
+        fresh = [g for g in free if g not in tried]
+        if not fresh and not [g for g in G if ready(g) and g not in tried]: fresh = free  # back to one that left it only when nobody else is awake
+        if first in fresh: g = first
+        elif j['stage'] and same and ready(first) and now - j['asked'] < M['keep_with_same'] * 60: continue  # a lesson stays with its builder
+        elif fresh: g = min(fresh, key=lambda g: (G[g].get('jobs', 0), g))
+        elif [g for g in can if g not in tried]: g = min([g for g in can if g not in tried], key=lambda g: (g != first, g))
+        else: continue
+        # first time given but someone already saved a working note (a job from before the pool, or by hand): it counts as started
+        held[k] = dict(g=g, asked=j['asked'], given=min(now, j['working']) if j['working'] and not tried else now); acts.append(('give', k, g))
+    for k in [k for k in st['tried'] if k not in jobs or jobs[k]['answered'] > jobs[k]['asked']]: st['tried'].pop(k)
+    return acts
+
+
+# ---------- words for Gemini
+view = lambda i: f'https://drive.google.com/file/d/{i}/view'
+
+
+def line(n, k, j, h):
+    return (f"{n}. **{j['repo']} · {j['slug']}** · given {clock(h['given'])} IST\n   - Request: {view(j['id'])} (`{j['folder']}/{j['name']}`)\n"
+            f"   - Rules of this project: {j['rules']}\n")
+
+
+def list_text(g, jobs, st, now):
+    mine = sorted((k for k in st['held'] if st['held'][k]['g'] == g), key=lambda k: st['held'][k]['given'])
+    head = f"""# Jobs of Gemini {g} · {clock(now)} IST
+
+Only these jobs are yours. Do them from the top, one at a time.
+1. Before a job: open its folder. If a `from_gemini` answer newer than the request is there, skip it. Else save
+   `working_G{g}.md` there (one line: the IST time). On a long job save it again every 45 minutes.
+2. Do exactly what the request says and save the answer where it says. Each job belongs to one project: use only that
+   project's rules and files, and never name or use another project in it.
+3. After saving, open this file again (fresh). If a job is no longer listed here, it was given to another Gemini: leave it.
+4. A job listed here is open, also if you paused it or could not save it earlier: the CAIIB folder is private since
+   23 Dec 07:01 AM IST, so that block is gone. Try it again now. If a save is refused, wait a minute and try once more.
+5. Work in Drive only: no email, no draft, no question to the owner. Stop when nothing is left here.
+
+"""
+    return head + ('\n'.join(line(n, k, jobs[k], st['held'][k]) for n, k in enumerate(mine, 1)) or 'Nothing now. Wait for the next email.\n')
+
+
+def mail(g, j, list_url):
+    c = CFG['geminis'][g]; user, pw, to = (os.environ.get(x, '') for x in ('GMAIL_ADDRESS', 'GMAIL_APP_PASSWORD', c['to']))
+    if not (user and pw and to): print(f'  no mail secret for Gemini {g}: it finds the job in its hourly backup'); return
+    m = EmailMessage(); m['From'], m['To'] = user, to
+    m['Subject'] = f"[{c['tag']}] {j['repo']} {j['slug']} · {dt.datetime.now(IST):%d %b %H:%M}"  # always a new thread
+    m.set_content(f"A job for Gemini {g}.\nProject: {j['repo']}\nRequest: {view(j['id'])}\nYour job list (read it first): {list_url}\n")
+    with smtplib.SMTP_SSL('smtp.gmail.com', 465, context=ssl.create_default_context(), timeout=60) as s:
+        s.login(user, pw.replace(' ', '')); s.send_message(m)
+
+
+def missing(names, text, newest):
+    """A long answer comes in parts (…_part2, …_part3). -> the part numbers its first file promises and nobody has saved yet."""
+    stem = re.sub(r'(_part\d+)?(\.\w+)*$', '', newest)
+    have = {int(m[1] or 1) for x in names if (m := re.fullmatch(rf'{re.escape(stem)}(?:_part(\d+))?(\.\w+)*', x))}
+    said = {int(x) for x in re.findall(rf'{re.escape(stem)}_part(\d+)', text)} | {int(x) for x in re.findall(r'[Pp]art 1 of (\d+)', text[:3000])}
+    return [i for i in range(1, max(said | have, default=1) + 1) if i not in have]
+
+
+def parts_left(j):
+    names = {f['Name']: f['t'] for f in ls(j['folder']) if f['Name'].startswith('from_gemini')}
+    if not names: return []
+    new = max(names, key=names.get); stem = re.sub(r'(_part\d+)?(\.\w+)*$', '', new)
+    first = next((n for n in names if re.fullmatch(rf'{re.escape(stem)}(\.\w+)*', n)), new)
+    with tempfile.TemporaryDirectory() as d:
+        rc('copyto', f"gd:{j['folder']}/{first}", f'{d}/a'); raw = (Path(d) / 'a').read_bytes()
+    if raw[:2] == b'PK':
+        with zipfile.ZipFile(io.BytesIO(raw)) as z: raw = re.sub(rb'<[^>]+>', b'', z.read('word/document.xml').replace(b'</w:p>', b'\n'))
+    return missing(names, raw.decode('utf-8', 'ignore'), new)
+
+
+def wake_claude(j):
+    """Gemini should leave the notify_claude job itself; when it did not, leave it here (stage lessons: the bridge tells Claude)."""
+    text = rc('cat', f"gd:{j['folder']}/{j['name']}", check=False)
+    m = re.search(r'```json\s*(\{"action": "notify_claude".*?\})\s*```', text, re.S)
+    if not m: return print(f"  {j['slug']}: the request asks for no wake-up")
+    job = json.loads(m[1]); slug = job['slug'] = re.sub(r'[^a-z0-9]+', '-', str(job.get('slug', '')).lower()).strip('-')  # the phone refuses an underscore
+    if any(slug and f'_{slug}_notify' in f['Name'] and f['t'] >= j['answered'] - 120 for x in ('pending', 'running', 'done') for f in ls(f'{QUEUE}/{x}', '--max-age', '3h')): return
+    left = parts_left(j)
+    if left and time.time() - j['answered'] < 45 * 60: print(f"  {j['slug']}: part {left} still to come, waiting"); return 'later'
+    add = f"{j['name'][:-3]}_add1.md"
+    if left and not any(f['Name'] == add for f in ls(j['folder'])):  # its writer stopped: the request opens again, for the missing parts only
+        put(f"{j['folder']}/{add}", f"# Finish this answer: part {', '.join(map(str, left))} is missing\n\nThe request is `{j['name']}` in this folder and still holds. The parts already saved here are "
+            "good: read them first, keep their form, and do not write them again. Write only the missing part or parts, under the same file name with `_part<N>`. Then wake Claude as the request says.\n")
+        print(f"  {j['slug']}: asked again for part {left}"); return
+    job.update(verdict='DONE', doc_url=view(j['answer_id']), summary='Answer saved in Drive (wake-up sent by the pool).' + (f' Part {left} is still missing after a second request.' if left else ''))
+    put(f"{QUEUE}/pending/{dt.datetime.now(IST):%Y%m%d_%H%M}_{slug}_notify_claude.json", json.dumps(job))
+    print(f"  {j['slug']}: wake-up for Claude queued")
+
+
+def tell_claude(text):
+    tok = os.environ.get('GH_TOKEN')
+    if not tok: return print(text)
+    subprocess.run(['curl', '-sS', '-X', 'POST', '-H', f'Authorization: Bearer {tok}', f"https://api.github.com/repos/{os.environ['GITHUB_REPOSITORY']}/issues/244/comments",
+                    '-d', json.dumps({'body': text})], capture_output=True)
+
+
+HELLO = """# Sign-in for Gemini {g} of the shared work pool · {now} IST
+
+You are **Gemini {g}**. Several Geminis of the same owner now share the work of several projects. A dispatcher gives every
+job to one of you. Your jobs are only the ones in Drive `CAIIB/_gemini/pool/jobs_G{g}.md`, whose top lines are your rules.
+Check these and answer each with YES or NO and one line:
+1. Open and list these Drive folders: `CAIIB/_gemini/`, `Creator/English/`, `Margin-of-Error/`, `Lumin-Studio/episodes/`,
+   `The-Mechanical-Paradox/`, `Studio-Queue/pending/`.
+2. Save and read back a small file in this request's folder (`write_test.md`).
+3. Which triggers do you have now? Give each one's title, when it runs and its full text.
+4. Can you fetch a public web page, run code in a sandbox, and watch a video from a public Drive link?
+Save the answers as `from_gemini_POOL_HELLO_G{g}` in this folder. Do not send any email and do not ask the owner anything.
+"""
+
+
+def hello(who):
+    for g in who:
+        put(f'CAIIB/_gemini/handoff/POOL_HELLO_G{g}/to_gemini.md', HELLO.format(g=g, now=clock(time.time()))); print(f'sign-in request for Gemini {g} saved')
+
+
+def workflow(name, inputs=None):
+    """Start a workflow of this repo unless one is already going. True = one is going or was started. The render container has no
+    gh, a session has no token of its own: so REST with the token, else gh."""
+    repo = os.environ.get('GITHUB_REPOSITORY') or 'mkmk749278/CAIIB'; tok = os.environ.get('GH_TOKEN', '')
+    def call(path, body=None):
+        path = f'repos/{repo}/actions/workflows/{name}/{path}'
+        if tok:
+            r = urllib.request.Request(f'https://api.github.com/{path}', data=json.dumps(body).encode() if body else None,
+                                       headers={'Authorization': f'Bearer {tok}', 'Accept': 'application/vnd.github+json', 'Content-Type': 'application/json'})
+            with urllib.request.urlopen(r, timeout=60) as x: out = x.read().decode()
+        else:
+            r = subprocess.run(['gh', 'api', path, *(['-X', 'POST', '--input', '-'] if body else [])], input=json.dumps(body) if body else None, capture_output=True, text=True)
+            if r.returncode: raise OSError(r.stderr.strip()[-200:])
+            out = r.stdout
+        return json.loads(out) if out.strip() else {}
+    try:
+        if any(call(f'runs?status={s}&per_page=1').get('total_count') for s in ('in_progress', 'queued', 'pending')): print(f'{name}: already running'); return True
+        call('dispatches', dict(ref='main', **({'inputs': inputs} if inputs else {}))); print(f'{name}: started'); return True
+    except (OSError, ValueError) as e: print(f'{name}: not started: {e}'); return False
+
+
+def start():
+    """A new request is in Drive: make sure a dispatcher is running; it gives the job out within about 3 minutes."""
+    return workflow('gemini-pool.yml')
+
+
+def load():
+    st = json.loads(rc('cat', f'gd:{POOL}/state.json', check=False) or '{}')
+    for k, v in (('held', {}), ('last', {}), ('tried', {}), ('geminis', {}), ('notify', {})): st.setdefault(k, v)
+    for g in CFG['geminis']: st['geminis'].setdefault(g, {})
+    return st
+
+
+def round_(dry=False):
+    now = time.time(); st, jobs = load(), scan(); before = json.dumps(st, sort_keys=True)
+    if not CFG['live']: jobs = {k: j for k, j in jobs.items() if j['slug'].startswith('POOL_HELLO_G')}
+    acts = decide(jobs, st, now)
+    for kind, k, g in acts:
+        j = jobs[k]; print(f"{clock(now)} {kind:5} {j['repo']} {j['slug']} ({j['name']})" + (f' -> Gemini {g}' if g else ''))
+        if kind == 'done':
+            if j['slug'].startswith('POOL_HELLO_G'): st['geminis'][g]['signed_in'] = True; st['geminis'][g]['rest'] = 0
+            elif not j['stage']: st['notify'][k] = now + 240
+    open_ = [k for k, j in jobs.items() if not j['answered'] > j['asked']]
+    if dry: return len(open_)
+    if json.dumps(st, sort_keys=True) != before or acts:
+        with cf.ThreadPoolExecutor(3) as ex:
+            list(ex.map(lambda g: put(f'{POOL}/jobs_G{g}.md', list_text(g, jobs, st, now)), CFG['geminis']))
+        put(f'{POOL}/state.json', json.dumps(st, indent=1))  # before the mails: a crash must not send them twice
+        ids = {f['Name']: f['ID'] for f in ls(POOL)}
+        for kind, k, g in acts:
+            if kind == 'give': mail(g, jobs[k], view(ids.get(f'jobs_G{g}.md', '')))
+            if kind == 'stuck': tell_claude(f"[GEMINI-POOL] {jobs[k]['repo']} {jobs[k]['slug']}: four tries, no answer. Claude: look at it.")
+    if any('/' not in f['Path'] and re.search(r'\.zip$|_READY\.md', f['Path']) and f['t'] < now - 300 for f in ls('CAIIB/_gemini/stage_outbox', '--max-age', '1d')):
+        workflow('stage-bridge.yml', {'watch': 'true'})  # a lesson waits and nobody picks it up
+    due = [k for k, t in st['notify'].items() if t <= now]
+    if due:
+        for k in due:
+            st['notify'].pop(k)
+            if k in jobs and wake_claude(jobs[k]) == 'later': st['notify'][k] = now + 240
+        put(f'{POOL}/state.json', json.dumps(st, indent=1))
+    return len(open_) + len(st['notify'])
+
+
+def main(a):
+    if '--start' in a: return start()
+    if '--hello' in a: return hello(a[a.index('--hello') + 1:])
+    if '--watch' not in a: return print(f"open: {round_('--dry' in a)}")
+    idle, most = (int(x) for x in a[a.index('--watch') + 1:][:2]); t0 = busy = time.time(); left = 0
+    while time.time() - t0 < most * 60:
+        try: left = round_()
+        except Exception as e: print(f'round failed, trying again: {e}', file=sys.stderr); left = left or 1
+        if left: busy = time.time()
+        if time.time() - busy > idle * 60: return print('nothing open: done')
+        sys.stdout.flush(); time.sleep(60)
+    if left: sys.exit(9)
+
+
+if __name__ == '__main__': main(sys.argv[1:])

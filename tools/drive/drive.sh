@@ -10,6 +10,7 @@
 #   tools/drive/drive.sh sync BFM/A07/lines LOCAL_DIR      upload a whole folder in one go (fast; no links)
 #   tools/drive/drive.sh pull BFM/A07/voice LOCAL_DIR      download a folder (GDRIVE_INCLUDE='*.mp3' to filter)
 #   tools/drive/drive.sh link BFM/A07/renders/r1.mp4       print the view link of one file
+#   tools/drive/drive.sh share BFM/B01/renders/r1.mp4      public link for this one file (unshare closes it again)
 #   tools/drive/drive.sh move _inbox/x BFM/_downloads/x       move a file or folder inside CAIIB/
 # Optional GDRIVE_CAIIB_FOLDER_ID overrides the CAIIB folder id below.
 set -euo pipefail
@@ -89,5 +90,10 @@ case $cmd in
   rclone) shift 0; "$RCLONE" "$@" ;;  # raw rclone with the CAIIB remote "gd:" (e.g. lsjson by folder)
   move) "$RCLONE" moveto "gd:${1:?from}" "gd:${2:?to}" && echo "moved CAIIB/$1 -> CAIIB/$2" ;;
   link) link "${1:?Drive file path}" ;;
-  *)    sed -n 2,14p "$0"; exit 2 ;;
+  # The CAIIB folder is Restricted (owner, 2026-12-23: Gemini refuses to save into a public folder). One review video
+  # at a time gets a public link, because Gemini's Drive connector stops at 10 MB; unshare closes it again.
+  share) "$RCLONE" link "gd:${1:?Drive file path}" > /dev/null; link "$1" ;;
+  unshare) if [[ ${1:?Drive file path, or / for CAIIB itself} == / ]]; then id=$FOLDER_ID; else id=$(link "$1" | grep -oE '[-_A-Za-z0-9]{25,}' | tail -1); fi
+        SHARE_ID=$id python3 "$(dirname "${BASH_SOURCE[0]}")/unshare.py" ;;
+  *)    sed -n 2,15p "$0"; exit 2 ;;
 esac

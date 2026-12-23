@@ -39,6 +39,11 @@ DRIVE = ROOT / "tools/drive/drive.sh"
 REPO = "CAIIB"
 
 
+def wake_name(name):
+    """The phone worker takes small letters, digits and hyphens only; an underscore made every ABM wake-up fail (2026-12-22)."""
+    return re.sub(r'[^a-z0-9]+', '-', name.lower()).strip('-')
+
+
 def ist():
     return (dt.datetime.now(dt.timezone.utc) + dt.timedelta(hours=5, minutes=30)).strftime("%Y-%m-%d %H:%M IST")
 
@@ -132,7 +137,16 @@ Do not send any email. If something stops you (the file will not open, the promp
 short numbered questions instead.
 """
 
+# Listening, batch and research answers are read straight from Drive (2026-12-23: 176 notices for finished work had
+# filled the phone's queue, one every 5 minutes). Only visuals rounds still wake through the phone (WAKE_PHONE).
 WAKE = """
+## When you are done
+Work without asking me anything and without any step that needs my tap: never draft or send an email, never ask
+for permission or confirmation (owner, 2026-12-21: no pop-ups). Only save files in Drive. Saving from_gemini in this
+folder is the finish: Claude looks there itself. Do not save anything in Drive Studio-Queue/.
+"""
+
+WAKE_PHONE = """
 ## When you are done: wake Claude (every time)
 Work without asking me anything and without any step that needs my tap: never draft or send an email, never ask
 for permission or confirmation (owner, 2026-12-21: no pop-ups). Only save files in Drive. After saving from_gemini,
@@ -157,7 +171,7 @@ def push(lid, ver, pr):
         req = REQUEST.format(repo=REPO, lid=lid, ver=ver, now=ist(), spoken_url=url)
         if re.search(r"[\w.+-]+@[\w-]+\.[\w.]+|ya29\.|AIza|gh[pousr]_", req):
             sys.exit("request looks like it holds an email address or a secret: not pushed")
-        slug = lid.lower()
+        slug = wake_name(lid)
         job = {"action": "notify_claude", "repo": REPO, "slug": slug, "task_type": "listener-review",
                "verdict": "<your verdict>", "doc_url": "<Drive link of from_gemini>", "summary": "<one plain line>"}
         if pr:
@@ -195,13 +209,13 @@ you the next fix list the same way or sends the cut to the owner.
 
 
 def visuals(lid, ver, pr):
-    slug = lid.lower()
+    slug = wake_name(lid)
     req = VISUALS.format(repo=REPO, lid=lid, ver=ver, now=ist())
     job = {"action": "notify_claude", "repo": REPO, "slug": slug, "task_type": "visuals-fix",
            "verdict": "DONE", "doc_url": "<Drive link of " + lid + "_visuals>", "summary": "<one plain line>"}
     if pr:
         job["issue"] = int(pr)
-    req += WAKE.replace("After saving from_gemini,",
+    req += WAKE_PHONE.replace("After saving from_gemini,",
                         "After saving " + lid + "_visuals,").format(slug=slug, job=json.dumps(job)) + next_job(lid)
     folder = f"_gemini/handoff/{lid}"
     with tempfile.TemporaryDirectory() as t:
@@ -215,7 +229,7 @@ def visuals(lid, ver, pr):
 
 
 def task(name, ver, pr, file):
-    slug = name.lower()
+    slug = wake_name(name)
     req = Path(file).read_text(encoding="utf-8").replace("{now}", ist())
     job = {"action": "notify_claude", "repo": REPO, "slug": slug, "task_type": "research",
            "verdict": "DONE", "doc_url": "<Drive link of from_gemini>", "summary": "<one plain line>"}
