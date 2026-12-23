@@ -1,0 +1,150 @@
+<title>D05 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>D05 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From .cache/wtabm/course/abm/D/D05/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Warm-up + The top floor + Sunanda's floor + Who pays her? + Two bosses + And now down to the branch + Panaji, Zuari Bank + The lift goes up again (N001–N073)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N073", "text": "Monday morning in a small regional office of Teesta Bank. The regional manager has a good idea. We are only nine people here, he says to his compliance officer. You are free on Thursday, aren't you? Then please inspect two branches for me. She calls Tenzin at Head Office. Can I do that? What do you think, can she? Keep your answer. For that you must know who does what, and this was also your homework. Who makes sure that nobody forgets a rule? Who at the top, and who in the branch? We go down through the bank floor by floor, as in a lift. We begin on the top floor, with the Board. The Board carries the overall responsibility. Not Sunanda, though she is the Chief Compliance Officer. If something goes wrong, the Board cannot say, that was her department. Four times a year the Board or its Audit Committee looks at how compliance is working. Once a year it looks very closely. And Sunanda is invited to the table. And the Board keeps two people apart, the one who helps you to follow the rules, and the one who later checks if you did. Compliance and internal audit are never one department. One floor below sits the Managing Director. He must see that there really is a compliance department, and that it is independent. Around him are the general managers, the senior management. They write the compliance policy, and the Board approves it. When a rule is broken in a big way, they must tell the Board at once, and not at the next quarterly meeting. Who has the overall responsibility for compliance in the bank? The CCO, the Managing Director or the Board? The Board. The CCO is the nearest wrong answer, and many people take it. Now the lift stops at Sunanda's floor. Every bank must have a compliance department at its Head Office, and she leads it. A foreign bank has it at its main office in India. But she cannot sit in four hundred branches. So in every department, every regional office and every branch, one person is named. This person does the compliance work there and reports to Sunanda. In a small branch it may be the same person who opens accounts in the morning. Small banks may give their compliance people other work too, if the two jobs do not clash. So the regional manager is right, says Tenzin. We are a small office. Is he? No. There is one kind of work that RBI never allows them, not even in the smallest bank. Audit and inspection. Why? Last month she told a branch, do it like this. On Thursday she would come and check if this was right. She would give marks to her own advice. Now think of a compliance officer in the treasury. The dealers there earn a lot of money, and the bank says, you belong to the team, so you also get a part of the trading profit. Kind, isn't it? It is a trap. The day she stops a wrong deal, she cuts her own bonus. So her pay must never depend on the business that she watches. May it depend on how the whole bank has done? Yes, that is allowed. Try it. A compliance officer looks after home loans. Bonus A depends on how many home loans were given. Bonus B depends on the profit of the whole bank. Which one is allowed? B. Some compliance people sit inside a business department. In the morning their boss there tells them what to do. May they have such a boss? Yes. But they need a second line, straight to Sunanda. Otherwise the business boss could say, keep it quiet, and nobody would ever know. In departments that do not sell anything, for example legal or risk, it is easier. They do not always need this second line. But they must have a fixed way of working with Sunanda. And abroad? The bank opens a branch in Singapore. There the rules of Singapore count. So somebody does the work who knows them. Two compliance officers. One sits in the legal department, one in the loan sales department. Which one must have a line to Sunanda? The one in loan sales. That is where somebody might want her to be quiet. We are on the ground floor. How does Sunanda know what happens here? In many banks the branch sends a certificate, we have followed the rules, and here is where we have not. The regional office collects them and sends them to her department. By which day these papers must be ready is not in RBI's rules. Each bank fixes it itself. But one number has come up in past exams. A branch abroad sends it every month, within five days. Now a bank that has not done its homework. In Panaji there is Zuari Bank. Anselm is its new Managing Director, and he has a list with four ideas. Cynthia, his CCO, has only a pencil. One: the Audit Committee is busy, so it will look at compliance once a year. Not enough. Every quarter, and once a year in detail. Two: to save money, I put compliance and internal audit together in one department, and you will lead both. No. The Board must keep them apart. Three: our officer in the Dubai branch reports only to the branch manager there. He knows the place best. He may report there. But he also needs a line to Cynthia. Four: all compliance people get a small bonus if the whole bank makes a good profit. That is fine. And Cynthia puts her first tick on the list. Who carries the overall responsibility? How often does the Board look? What may a compliance officer never do? And on what may her pay never depend? The Board. Every quarter, and once a year in detail. No audit and no inspection. And not on the business that she watches. Now you know the people. But people forget, and people get tired. Look at your counter tomorrow and ask yourself: what stops a mistake there, before any auditor sees it? On Thursday the two branches in the hills are inspected, but by somebody else. And the compliance officer stays at her desk, where she belongs. Good luck, and lock your drawer."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

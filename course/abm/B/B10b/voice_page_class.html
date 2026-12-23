@@ -1,0 +1,150 @@
+<title>B10b Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>B10b voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>Say: short forms written plain in spoken text (RBI, MD, CEO, WTD, MRT, NRC, CRO, CCO, NPA, VPN); every short form expanded on first spoken use. Years and numbers written in words in every spoken line (zero spoken digits).</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From .cache/wtabm/course/abm/B/B10b/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Warm-up + Chapter 1 · Who Is Covered — Directors, Risk Takers, and RBI Sign-Off + Chapter 2 · How Much — Floor, Ceiling, and Symmetry + Chapter 3 · In What Form — Cash vs Share-Linked Pay + Chapter 4 · When — Deferral, Soft Relief, and Pro-Rata Vesting + Chapter 5 · What Can Be Taken Back — Malus vs Clawback + Chapter 6 · Who Is Kept Apart — Control Function Staff (N001–N046)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N046", "text": "Welcome back. Keep your calculator handy, and step with me out of a quiet public sector branch into a glass-walled boardroom in Mumbai. Last class we saw how modest performance incentives work in public sector banks. Today we sit inside Triveni Commercial Bank, a fast-growing private sector bank, where a giant bonus proposal is about to collide head-on with the Reserve Bank of India. Managing Director and Chief Executive Officer Siddharth has doubled corporate lending in twelve months. He slides a single sheet across the table: a massive all-cash bonus, paid in full next Friday. Across from him sits Nandini, Chair of the Nomination and Remuneration Committee. She does not raise her voice. She simply opens the Reserve Bank of India Commercial Banks Governance Directions of twenty twenty-five. Every time Siddharth pushes a demand across that table, Nandini says no. Your job in this class is to guess why before she speaks. Let us start with who these rules actually cover. Siddharth leans forward with his first argument: surely these strict Reserve Bank pay rules apply only to the Managing Director, not to my star business heads. What would Nandini say? No, the net is much wider. In private sector banks, and foreign banks with suitable modifications, the rules cover Whole-Time Directors, the MD and CEO, Material Risk Takers, and Control Function staff. That phrase, Material Risk Taker, or MRT, makes Siddharth blink. His corporate lending head sits in the top zero point two per cent of bank pay and can sanction huge loans alone. Is that officer an MRT? Yes. Anyone whose decisions can materially move the bank's risk profile and who sits in the top zero point three per cent highest-paid staff is a Material Risk Taker. Siddharth shrugs and reaches for his pen to sign his own bonus memo. Nandini stops his hand: can Triveni's Board pay its MD and CEO without asking the Reserve Bank first? No. Every remuneration grant for Whole-Time Directors or the MD and CEO requires prior Reserve Bank approval under Section thirty-five B of the Banking Regulation Act, filed on the Pravaah portal. Fine, says Siddharth, I will wait for Reserve Bank approval. Let us make my fixed salary huge and keep the variable bonus tiny so my income is guaranteed. Why does Nandini cross that out immediately? Because the Reserve Bank sets a mandatory variable floor: for Whole-Time Directors, the MD and CEO, and Material Risk Takers, at least fifty per cent of total pay must be variable. Why force half of total pay to be variable? So that an executive's wallet actually hurts if the bank performs poorly. Siddharth laughs and flips the page: great, then give me a variable bonus equal to four hundred per cent of my fixed pay! Pause, does the Reserve Bank allow four hundred per cent? No. Variable pay is capped at a maximum of three hundred per cent of fixed pay. Watch one subtle wording trap: the fifty per cent floor is measured on total pay, whereas the three hundred per cent ceiling is measured on fixed pay. Hold both in one line: Fifty of total to start, Three hundred of fixed to stop. One more twist on how much. Suppose next year Triveni Bank's profits collapse. Can Siddharth still claim a minimum guaranteed bonus? No. When financial performance deteriorates, total variable pay generally has to shrink, and it can even fall to zero. Siddharth scales his bonus back to one hundred eighty per cent of fixed pay and asks for one hundred per cent in cash. Nandini slides a red marker across the word cash. Why? Because whenever variable pay is up to two hundred per cent of fixed pay, at least fifty per cent of that variable pay must be paid as non-cash, share-linked instruments. Now push the number higher. What if Siddharth's approved variable pay climbs to two hundred fifty per cent of fixed pay: crossing the two hundred per cent bridge? Does the non-cash share stay at half, or jump higher? At least sixty-seven per cent, roughly two-thirds, must be non-cash share-linked instruments. That way, if reckless loans sink the share price later, Siddharth loses alongside shareholders. Lock that step-up with one clear image: Two hundred is the bridge: half in shares below, two-thirds in shares above. Before moving on, Siddharth asks two quick favours: can we promise a guaranteed bonus to recruit a rival CEO, and can I buy an insurance hedge to protect my bank shares? What does Nandini answer on both? Guaranteed bonuses are banned: the sole exception is a first-year joining bonus paid strictly in share-linked instruments, never cash. And hedging or insuring your pay to defeat risk alignment is strictly prohibited. Alright, Siddharth sighs, give me half in shares and half in cash: just hand it all over next Friday. Nandini taps her watch. Why can he not pocket it next Friday? At least sixty per cent of total variable pay must be deferred for a minimum of three years. Why three years? Because bad corporate loans rarely default in month one: they surface two or three years later. What about the cash portion sitting inside that variable pay? Pause and guess: can Siddharth take the entire cash slice today, or must part of the cash bonus also be deferred? At least fifty per cent of the cash bonus must also be deferred under the same minimum three-year horizon. Now watch a gentle exception for smaller payouts. Suppose a junior Material Risk Taker receives a cash bonus of eighteen lakh rupees alongside stock options. Must the bank strictly defer that cash? Not necessarily. Where the cash component of variable pay is under twenty-five lakh rupees, the Reserve Bank uses soft wording: deferral requirements may not be necessary. Siddharth tries one last timing trick: fine, defer sixty per cent for three years, but let me take eighty per cent of the deferred pool in month six. Why does Nandini shut that down? Because vesting, the point when deferred pay actually becomes yours to take, cannot start before one full year, happens no more than once a year, and can never run faster than pro-rata. Over a three-year deferral, pro-rata means at most thirty-three point three three per cent by the end of year one, and at most sixty-six point six seven per cent by year two. No front-loading allowed. The room falls quiet. Siddharth looks straight at Nandini: what if those corporate loans actually do turn sour two years from now? She points to two separate teeth written into his contract: Malus and Clawback. First, suppose two years later an inspection finds serious bad-loan concealment, and Siddharth still has deferred pay waiting to vest next year. Which tool lets the bank freeze and cancel that waiting pay? Malus. Malus lets the bank prevent the vesting of all or part of deferred, unvested pay, without reversing anything already paid out. Watch one sharp regulatory trigger here: if the Reserve Bank's inspection finds much higher bad loans or provisioning than the bank reported, an NPA or asset-classification divergence crossing the public disclosure threshold, the bank must invoke Malus and bar unvested variable pay for that assessment year. Now flip the clock. Suppose the fraud surfaces only after Siddharth has already received and encashed his vested bonus. Can Malus touch money already in his bank account? No, that is Clawback. Clawback is a contractual agreement requiring the executive to return remuneration already paid or vested when fraud, misconduct, or misreporting surfaces later. Hold the contrast in one line: Malus locks what is waiting, Clawback pulls back what was paid. Sitting quietly at the far end of the boardroom is Rohit, Triveni's Chief Risk Officer. Siddharth waves at him: if I must take fifty per cent variable pay, surely Risk, Compliance, and Internal Audit should too! Think like a cricket fan for five seconds. If you pay the umpire a bonus every time the home team hits a six, what happens to the match? Should the fifty per cent variable floor apply to Rohit? Never. Under Guideline four, Control Function staff must be compensated independently of the business verticals they oversee, with pay weighted in favour of fixed compensation. The fifty per cent variable floor does not apply to them. Still, do they get zero variable pay? Not quite. Banks keep a modest variable slice for Control staff so that Malus and Clawback remain usable if controls fail."}]}, {"file": "part_2.mp3", "section": "Chapter 7 · The Surprise Leave That Catches What a Bonus Hides + Case Study · Panchsheel Private Bank, Pune (Five-Mark Case) + Quick Four-Question Exam Round + Close (N047–N078)", "turns": [{"speaker": "Teacher", "first": "N047", "last": "N078", "text": "The boardroom meeting ends at five o'clock on Friday. Down on the treasury floor, HR walks up to Tanvi, Head of Treasury, taps her lightly on the shoulder, and tells her to log off right now and stay at home until HR calls. Why send a trusted dealer home without a single day's warning? Because even the smartest bonus rules cannot catch someone who hides daily losses by never letting another officer sit at their terminal. Know the live home of this rule. The older twenty twenty-one circular was repealed on twenty-eighth November twenty twenty-five and folded into the Commercial Banks Miscellaneous Directions of twenty twenty-five. Every commercial bank must keep a Board-reviewed list of sensitive positions. Pause and decide: should an officer on that list be sent away in one unbroken spell with zero warning, or can she split it into two five-day holidays with a week's notice? Not less than ten working days, in one single unbroken spell every year, with zero prior intimation. Splitting it or giving advance warning destroys the surprise. One more detail on Tanvi's desk. While she is away on those ten working days, can she log into the treasury system through a home VPN just to check rates? Strictly forbidden. During mandatory leave, the officer must have zero physical or virtual access to any work systems: except ordinary general corporate email. And internal and concurrent auditors must flag breaches and inspect transactions of anyone who skipped leave. Keep all three mandatory-leave rules in one line: Ten straight days, zero warning, email only. Now test the whole boardroom toolkit in a five-mark case at Panchsheel Private Bank in Pune. Keep your calculator ready. The Board proposes a pay package for Managing Director Gaurav: Fixed Pay of two crore rupees, and Variable Pay of four crore eighty lakh rupees. At the same meeting, directors review Chief Compliance Officer Seema's fixed-heavy package, and read an audit note showing that forex dealer Kunal kept VPN access to the dealing terminal during his ten-day mandatory leave. Question one of five. Express Gaurav's four crore eighty lakh rupee variable pay as a percentage of his two crore rupee fixed pay, and state whether it stays within the Reserve Bank ceiling. Pause and calculate. In lakh, four hundred eighty divided by two hundred times one hundred equals two hundred forty per cent. That sits safely inside the three hundred per cent ceiling. Question two. Because two hundred forty per cent crosses two hundred per cent of fixed pay, what minimum percentage and rupee amount of Gaurav's variable pay must be non-cash? Pause and work it out. Above two hundred per cent of fixed pay, at least sixty-seven per cent must be non-cash. Four hundred eighty lakh times zero point six seven equals three hundred twenty-one point six lakh rupees, or three crore twenty-one point six lakh. Question three. What minimum rupee amount of Gaurav's total variable pay must be deferred, and for at least how many years? Pause and compute. At least sixty per cent of total variable pay must be deferred for a minimum of three years. Four hundred eighty lakh times zero point six zero gives two hundred eighty-eight lakh, or two crore eighty-eight lakh rupees. Question four. A Board member asks whether Chief Compliance Officer Seema must also have at least fifty per cent variable pay. What does Guideline four say? No. Seema is Control Function staff, so her pay must be weighted toward fixed compensation and kept independent of business verticals. The fifty per cent variable floor does not apply to her. Question five. What exact rule did Panchsheel Private Bank violate when forex dealer Kunal kept VPN access to his dealing terminal during mandatory leave? During mandatory leave, staff in sensitive positions must have zero physical or virtual access to work systems, except general corporate email. Keeping dealing-terminal VPN access defeats the entire fraud-detection control. Four rapid checks before we wrap up. One: under which Section of the Banking Regulation Act must a private bank seek prior Reserve Bank approval for its MD and CEO's pay? Section thirty-five B, filed through the Pravaah portal. Two: over a three-year deferral, what is the maximum percentage of deferred pay that may vest at the end of year one? Thirty-three point three three per cent: never faster than pro-rata. Three: a bank's assessed NPA divergence crosses the public disclosure threshold. Which tool must the bank invoke on unvested variable pay for that assessment year? Malus. Four: what is the sole exception to the Reserve Bank's ban on guaranteed bonuses? A first-year joining bonus, paid strictly in share-linked instruments. Walk back through Triveni's boardroom from memory: from who the rules cover, through the pay caps and deferral teeth, down to the ten-day surprise leave. Carry our four lines with you: Fifty of total to start, Three hundred of fixed to stop. Two hundred is the bridge: half in shares below, two-thirds in shares above. Malus locks what is waiting, Clawback pulls back what was paid. Ten straight days, zero warning, email only. And carry one sharp question into our next class. Every reward we studied across both lessons, from a public sector clerk's PLI to a private bank CEO's deferred shares, rests on one foundation: a performance rating. Next class we ask the hardest question in Human Resources: who says that rating is actually fair?"}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

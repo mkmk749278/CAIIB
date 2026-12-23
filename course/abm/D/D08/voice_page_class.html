@@ -1,0 +1,150 @@
+<title>D08 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>D08 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From .cache/wtabm/course/abm/D/D08/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Warm-up + The first tester sits inside + The firm that signs the accounts + How many firms? + The one who reads the loan files + An ordinary Tuesday + Kollam, Pamba Bank + Four testers (N001–N080)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N080", "text": "An office note is going from table to table at Teesta Bank, and everybody who reads it signs it. Then it comes to Sunanda. She does not sign. She takes out a ruler and a pencil. Last time we left one question open. You say that your brakes are good, but who tests them? Today we meet four testers. In the note are two wishes. The first: we are so happy with our statutory auditors, the outside firm that signs the yearly accounts. They have been here for three years. Let us keep them for a fourth. The second: the firm that sits in our main branch as concurrent auditor knows us very well. Let us make it our statutory auditor from April. Would you sign? Sunanda draws a line through the first, and then a line through the second. You will see why. The compliance department itself is the first tester. It picks a few cases, goes to the branches, and checks whether the rule is really followed. The result goes to the Board, its Audit Committee, or the Managing Director. And who tests the compliance department? Zubin, the internal auditor. But he works for the same bank. So there is also a stranger. The compliance department must have a programme to check its own quality, and somebody from outside must review this programme at least once in three years. And the policy of the compliance department, how often is that looked at? Do you still know it? Every year. So keep the two apart. The policy every year, and the stranger at least once in three years. And if compliance finds something ugly, and the big bosses do not want to hear it? Then it may go straight to the Board, past all of them. Now the second tester, the one from the note. A firm of chartered accountants comes from outside, checks the yearly accounts and signs them. This is the statutory auditor. Such a firm stays for three years. After three years people drink tea together, they know the children's names, and nobody asks a hard question any more. So it must go. And it may not come back soon. It stays away for six years, that is two full terms. Suppose a firm leaves after only one year. Is its waiting time shorter? No. Six years, even after a part of a term. And the bank cannot throw the firm out early either. For that it needs RBI's permission first. That was the first wish. And the second? The concurrent auditor checks the bank's daily work. If the same firm also signs the yearly accounts, it gives marks to itself. Not allowed. It is the same with other work. If a firm has advised the bank, for example, there must be a gap of at least one year before it may audit the accounts. A bank may not simply hire its auditor. Every year it asks RBI first, before the thirty-first of July. When the work is done, the auditors write a second, much longer report, about loans, controls and compliance. It is called the Long Form Audit Report, LFAR. After the bank has received it, it has sixty days to send it on to RBI. And if the auditors themselves have been careless, the bank must report that too, within two months after the audit. Two numbers from memory. How long does the firm stay, and how long does it stay away? Three years, and then six. In a large bank, the signature of one audit firm is not enough. So how big is the bank? Add up everything it owns, the total assets. From fifteen thousand crore rupees, it needs at least two firms, and they audit together. The two must really be strangers. No partner may belong to both. There is also an upper limit, and this too goes by the total assets. Up to five lakh crore rupees, four firms. Up to ten lakh crore, six. Up to twenty lakh crore, eight. And above twenty lakh crore, twelve. These firms cannot visit every branch. But they must see the big loans. So they take the twenty branches with the largest advances, and together these must cover at least fifteen per cent of all advances of the bank. Take a bank with advances of five lakh crore rupees. Its top twenty branches have eighty thousand crore. Eighty thousand divided by five lakh, times one hundred, is sixteen per cent. Enough. Now yours. The advances are four lakh crore, and the top twenty have fifty-six thousand crore. Is that enough? Only fourteen per cent, so not enough. More branches must be added. The third tester looks only at loans. After a big loan is given, somebody who had nothing to do with it opens the file again. This is credit audit. Banks also call it the loan review mechanism. He asks three things. Did we follow our own loan policy? Did we follow the conditions of the sanction? And do we see the first signs of trouble? An exam statement says: credit audit finds early warning signs, and then it starts the court case against the borrower. Which half is wrong? The second half. He writes his report and goes home. The court case is the work of the recovery people. And the fourth tester is the legal audit. A lawyer reads only one kind of paper, the title deeds of the property. RBI is afraid of false deeds. So for every loan of five crore rupees or more, the deeds are checked again and again. Until when? Until the loan is fully repaid. Tenzin has a heavy head. So many testers. Tell me, he asks Sunanda, how does a bank look where all this works? Boring, she says. Nobody runs around on the evening before an inspection. A new product goes to compliance before it is sold, not after. The top people follow the rules themselves. And a young clerk who has made a mistake says so at eleven o'clock, not after three months. Now you sit at the table yourself. In Kollam there is Pamba Bank, a public sector bank with total assets of eighteen lakh crore rupees. Sumitra prepares the Board meeting, and Anirban has brought her five papers. First paper: we want ten audit firms this year. Possible? No. Up to twenty lakh crore, the limit is eight. Second: the advances are six lakh crore, and the top twenty branches have ninety-six thousand crore. Do they cover enough? Ninety-six thousand divided by six lakh, that is sixteen per cent. Yes. Third: a firm left us four years ago, after only two years of work. We liked them. Can they come back? Not yet. They need two more years. Fourth: the auditors gave us the long report seventy days ago. It is still on somebody's table. Is there a problem? Yes. It should have been with RBI ten days ago. Fifth: to save money, the lawyer should look at title deeds only for loans above ten crore. And once is enough. What do you say? Two mistakes. It begins at five crore, and it goes on until the loan is paid back. Now the four testers, without looking. Who are they? And one number: how often does the stranger come to the compliance department? Compliance testing, the statutory auditor, credit audit, and the legal audit of the deeds. And Zubin, the internal auditor, stands behind them all. The stranger comes at least once in three years. Take one thought home. All these people look at the work of others. But at night, when the last tester has gone, what makes an officer follow the rule when nobody is watching? Sunanda puts the paper back into its envelope, with two lines through it and without a signature. Sometimes the best work of a day is a signature that is not there."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

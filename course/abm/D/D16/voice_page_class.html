@@ -1,0 +1,150 @@
+<title>D16 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>D16 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From .cache/wtabm/course/abm/D/D16/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Warm-up + Did money or a gift change hands? + Three kinds of work + In a public sector bank + In a private or a foreign bank + Yamini by the sea + The young man again (N001–N080)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N080", "text": "The chair outside Sunanda's door is taken. A young man sits on it with his cap in his hands. He is the officer who signed the paper about the rice mill. On the paper it says, four hundred sacks of rice. In the sacks was husk. Come in, she says. And he says, madam, I never opened a sack. It was so hot, and I had a train to catch. But I did not take one rupee. You had this question for the night. A mistake, or something worse? And who decides that? This is the work of vigilance. Vigilance looks for one thing, and that is corruption. So the first question is always the same. Did he get something for it? RBI names five signs. He took a bribe. He got a valuable thing from a customer, for nothing or too cheap. He misused his position to get an advantage for himself or a friend. He owns much more than his salary can explain. Or he stole, forged or cheated. One of these is enough, and it is a vigilance case. Now three people, and you tell me for each one, vigilance case, yes or no. A manager gets a new car from a borrower, for almost nothing. A clerk types a wrong digit and reports it herself. And a cashier signs with the name of a customer. The car, yes. The wrong digit, no. The false signature, yes. But our young man is in between. He was very careless, and he took nothing, or so he says. For such cases there is no quick answer. The bank must look at everything carefully and then ask, do we have a good reason to doubt his honesty? So Sunanda does not decide it alone, and not today. She sends the papers to the vigilance department. There a woman gets up from behind a high pile of files. Most people think I only punish, she says. But look, my work has three parts. Before anything happens, I make it hard to do wrong. I move people to other desks, and I send them on leave. That is preventive vigilance. While it happens, I try to see it. Surprise visits, strange accounts, people who live too well. That is surveillance and detection. Some books say detective vigilance. And when it has happened, there is an inquiry, and then a punishment. That is punitive vigilance. Past exams like to add a fourth one, corrective vigilance. It sounds good, but it is not one of the three. Which of the three is it? One, an officer has sat at the cash desk for five years and must now change. Two, an officer loses two increments after an inquiry. Three, somebody notices that the same signature is on every bill. Preventive. Punitive. And detective. Who watches over this work from above? Here there are two worlds, and you must not mix them. In a public sector bank, the road goes up to Delhi. There sits the Central Vigilance Commission, the CVC. You know it already from the letter without a name. It started in nineteen sixty-four, after the Santhanam Committee had looked into corruption. Since two thousand and three it stands on its own law. How many people sit at the top? At most three. One Central Vigilance Commissioner, and not more than two Vigilance Commissioners. The President appoints them. But first three people must give their advice, the Prime Minister, the Home Minister, and the leader of the opposition in the Lok Sabha. They stay four years, or until they are sixty-five, whichever comes first. So take a commissioner who starts at sixty-three. How long can she stay? Two years. Then she is sixty-five. Does the CVC look at every clerk in the country? No, only at the senior people. In public sector banks, from Scale Five up. And inside each public sector bank there is a Chief Vigilance Officer, the CVO. Can the bank take one of its own officers for this? No. He comes from another bank. Would you like to investigate your old friends? He stays three years, and two more are possible. The names are so similar that people mix them up. So who is the head of the CVC, the Chief Vigilance Officer or the Central Vigilance Commissioner? The commissioner. The officer sits in one bank. Teesta Bank is private. No CVC, no CVO. But RBI wants the same work here too. The woman with the pile of files has this job. She is the Chief of Internal Vigilance, the CIV. She advises the head of the bank, and she speaks with the police. But she must stay away from the daily business. She does not sanction loans, and she does not buy things for the bank. Why not? Because then one day she would have to investigate herself. How long does she stay? Also three years, and up to two more, so five in one bank. If she goes to another private bank with the same job, all her years together may not be more than six. In the first week of every month she goes through all her open cases. No file should sleep here. The police are different in the two worlds as well. From last time, a private bank with a fraud of one crore or more. Who gets it? The state police, and the SFIO, the Serious Fraud Investigation Office. And the CBI, that was for public sector banks, from six crore. Now it is your turn, with four files. We go to Machilipatnam, to Kolleru Bank, a public sector bank. Yamini works there. She has just started in the vigilance department, and her boss, Mathew, puts them on her table. File one. A branch head in Scale Five is under suspicion. In file two it is an officer in Scale Two. Which of the two goes to the CVC for advice? The branch head. From Scale Five up. File three. A manager in our own bank wants to become our new CVO. He is honest, and everybody likes him. Can he? Not here. He may apply for this post in another bank. And file four. A clerk has bought a flat, a farm and two cars in one year, and the salary is small. Nobody has complained. Is that a matter for us? Yes. Assets that the known income can't explain. And the officer with the cap in his hands? Three weeks later he sits in front of Sunanda again, and gets his answer. The woman has gone through his accounts and all the papers, and has talked to the people at the mill. He took nothing. So it is no vigilance case. Is he free then? No. He signed for something that he never saw. For this the bank holds an ordinary inquiry against him, as for any other serious carelessness. But nobody calls him a thief. Before you go, fill in the two worlds. Public sector bank, who watches inside the bank, and who watches above? And in a private bank, who is it inside? The CVO inside, and the CVC above. In the private bank it is the CIV. And the three parts of the work? Preventive, detective, punitive. Before, during, after. The young man still works at Teesta Bank. They say that now he opens every sack himself, and that he has a small knife for it. Tenzin has heard all this, and goes back to his table. Not so long ago he came up from the branches and did not know what a compliance officer does all day. Now a girl from a branch is standing at his table, and she asks him exactly this. He pulls out a chair for her. Sleep well, and thank you for walking this whole road with us."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

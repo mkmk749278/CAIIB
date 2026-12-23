@@ -1,0 +1,15 @@
+# Write the ABM lesson scripts B08 and B08b: motivation, and job design
+
+**Read `script_rules/ABM_SCRIPT_RULES.md` first and follow it to the letter**, then **`script_rules/model_script_B05.md`**: that is the style (Drive `CAIIB/_gemini/abm_inputs/`, https://drive.google.com/drive/folders/1XcWO9O6hdGVwnU_MbPqqFd6xjFySqsoq). Short spoken sentences, a question before the answer, the idea comes out of something that happened. A name and a year alone teach nothing: every thinker must explain one person on the branch floor.
+
+- Plan: lesson B08 in `gemini_ABM_PLAN_B_r1.md`; status `B_status.md`; depth check `gemini_ABM_DEPTH_BD_r1.md`; bank rows of B3.4 and every motivation or job design row filed elsewhere. This is the most asked topic of Module B.
+- **Two classes, by topic:**
+  - **B08 · "What Do People Want?"** (the *what* theories): Taylor and Mayo in one short look back (both were taught in B01: recall, do not teach again; the "rabble hypothesis" is new, so teach it), McGregor's X and Y, Maslow, Alderfer, Herzberg, McClelland, and the difference between *what* and *how* theories.
+  - **B08b · "How Does Effort Start, and How Is a Job Built?"**: Vroom with the sum, Adams with the sum, Porter and Lawler, Skinner in one line (taught in B06b), the Pygmalion effect in a line or two; then job design, which past exams asked about 25 times: simplification, rotation, enlargement, enrichment, each with the same job changed four ways, and which of them motivates by Herzberg's logic. Look in open textbooks whether Hackman and Oldham's job characteristics belong here, and in the bank whether they were asked.
+- Your story: one branch of Narmada Bank in a new town, new people (no name or place that is in `greetings.md`, and not Prashant, Revathi, Harish, Neha, Girish, Kavya, Ramakant, Prakash, Vasudha, Sunita). The bank raises an allowance for everybody, and nothing changes; one officer who got no raise starts staying late. Why? B08b goes on with the same people.
+- Opens from the last class: a safe branch prevents harm, but what makes people give their best? Leads to the next class (B09): even a willing officer breaks down when nobody has told her what her job is.
+- **Sources**: the author's own work or an open textbook page (OpenStax, IGNOU, a university library) opened for each theory, with a quote. Two places need care: say what Maslow himself wrote about the order of needs, next to what the exam expects; and McClelland's three needs with what each one looks like at work. Taylor's words on rest and pay should not be made up.
+- **Sums**: worked twice, on a basic calculator, with the key presses on the card. Vroom's numbers are an illustration, not a measured score: say so in the class.
+- **The case** (one in each class) has new people, and no question that a check already asked.
+
+Save `from_gemini_ABM_SCRIPT_B08_r1.md`, `from_gemini_ABM_SCRIPT_B08b_r1.md` and `from_gemini_ABM_SCRIPT_B08_r1_part2.md` (facts with opened sources, coverage of the bank rows, sums, your own blind listening of both).

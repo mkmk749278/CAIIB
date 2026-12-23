@@ -1,0 +1,150 @@
+<title>A22b Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>A22b voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From .cache/wtabm/course/abm/A/A22b/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Warm-up (N001–N046)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N046", "text": "Last time we left some hours lying idle on a legal desk in Ujjain. Let us count them. Ten gold batches take ten hours, thirty vehicle batches take sixty. Seventy used out of eighty, so ten legal hours stay unused. Those ten idle hours now get a name: slack. Add the slack to the hours used, and at most eighty becomes exactly eighty. On that one small step the whole simplex method stands. And unlike our flat graph, it works for four products as well as for two. A recent paper gave a whole five mark case on it: the slack, the column that enters, the row that leaves, the final profit. We take the table calmly, one row and one column at a time. And we take it on numbers you know. Branch manager Alka, credit officer Dheeraj, and operations officer Farooq are solving the same Lucknow loan mix from our last class, so you can watch each table hop cleanly from one corner of the graph to the next. Remember the numbers: housing loans X earn fifty thousand rupees each, MSME loans Y earn forty thousand rupees each, credit officer hours are capped at one hundred, and audit hours are capped at one hundred ten. Step one is standard form: turn every less than or equal to wall into an exact equals equation by adding a slack variable. For credit hours, write two X plus Y plus S one equals one hundred. Here S one is simply the unused credit officer hours sitting idle. For audit hours, write X plus two Y plus S two equals one hundred ten. Here S two is the unused audit hours sitting idle. One question here: how much profit does a slack variable earn in the objective function Z? Zero rupees. Idle hours earn nothing, so Z equals fifty X plus forty Y plus zero S one plus zero S two. One quick contrast for theory questions: less than or equal to adds a slack variable for unused hours; greater than or equal to subtracts a surplus variable for the extra above a floor and adds an artificial placeholder variable; and an exact equals constraint adds an artificial variable. Step two is setting up the first table. Where does simplex always start? Right at the origin corner, where Alka sanctions zero housing loans and zero MSME loans. When X is zero and Y is zero, all one hundred credit hours sit in S one, all one hundred ten audit hours sit in S two, and total profit Z is zero. So S one and S two are our starting basic variables, the ones that are active in the plan now. Now look at the bottom net evaluation row. Before we pick which loan enters the mix, let us clear up the two sign habits that confuse officers across different textbooks and exam papers. Habit one is Z minus C: here, a negative number means profit still has room to rise, so you pick the most negative column to enter, and you stop when every entry is zero or positive. Habit two is C minus Z: here, the signs are simply flipped, so you pick the largest positive column to enter, and you stop when every entry is zero or negative. Check the sign of the bottom row in your exam table to spot which habit the paper uses. In our Lucknow table, we will use Z minus C. Here C is what one unit of a column earns. Z is what we give up to bring that unit in. At the start only idle hours are in the plan, and they earn nothing, so Z is zero everywhere. Z minus C is then minus fifty under X, minus forty under Y, zero under S one, and zero under S two. Step three: which column enters the basis? Under Z minus C, look for the most negative number. Minus fifty beats minus forty, so X, housing loans, enters the basis. We call the X column the pivot column. Step four: which row leaves the basis? We run the minimum positive ratio test, dividing each row's right hand side by its positive entry in the pivot column. For row S one, divide one hundred by two on your calculator: that gives fifty. For row S two, divide one hundred ten by one: that gives one hundred ten. Why do we pick the smaller ratio, fifty? Because credit hours run out at fifty housing loans, long before audit hours run out at one hundred ten. So S one leaves the basis, and the number two sitting at the crossing of column X and row S one is our pivot element. One warning: in the minimum ratio test, never divide by zero and never divide by a negative number. Ignore any row whose pivot column entry is zero or negative. And if every single entry in the entering column is zero or negative, the solution is unbounded. Your turn for a quick ratio test. Suppose an entering column has three rows: row S one has entry four and right hand side eighty; row S two has entry minus two and right hand side sixty; row S three has entry three and right hand side ninety. Which row leaves, and what is the minimum ratio? Let us check together. First, skip row S two completely because minus two is negative. The near miss is dividing sixty by minus two and picking a negative ratio as the smallest. Now test the two positive rows. Row S one: eighty divided by four equals twenty. Row S three: ninety divided by three equals thirty. The smaller positive ratio is twenty, so row S one leaves the basis. Now back to Alka's Lucknow table for step five: building the new pivot row and clearing the other row. Never stare at the whole table: work one row at a time. First, replace row S one with our new X row by dividing every single number in old row S one by the pivot element two. Two divided by two is one. One divided by two is zero point five. One divided by two is zero point five. Zero divided by two is zero. And right hand side one hundred divided by two is fifty. Next, update row S two so its entry in the X column becomes zero. The rule is simple: new row equals old row minus its pivot column number times the new pivot row. Old row S two has one in the X column, so we simply subtract one times our new X row from old row S two, cell by cell. One minus one is zero. Two minus zero point five is one point five. Zero minus zero point five is minus zero point five. One minus zero is one. And right hand side one hundred ten minus fifty equals sixty. Pause and see where we just landed. We are at X equals fifty, Y equals zero, and profit Z equals fifty times fifty, which is two thousand five hundred thousand, or twenty five lakh rupees: the exact second corner of our graphical lesson. Now let us recompute the bottom Z minus C row for Table one. Our basic profit coefficients are now fifty for X and zero for S two. Check the Y column: fifty times zero point five equals twenty five, plus zero times one point five equals zero, so Z for Y is twenty five. Subtract C for Y, which is forty: twenty five minus forty equals minus fifteen. Check the S one column: fifty times zero point five equals twenty five, minus zero equals plus twenty five. Under X it is zero, and under S two it is zero. Can we stop? No, because column Y still shows minus fifteen. That means every MSME loan we bring in still adds fifteen thousand rupees of net extra profit after freeing up credit hours. So Y enters. Run the ratio test on column Y and the right hand side. Row X: fifty divided by zero point five equals one hundred. Row S two: sixty divided by one point five equals forty. Forty is smaller than one hundred, so row S two leaves the basis, and one point five is our new pivot element. Build the new Y row by dividing every entry of row S two by one point five: zero stays zero; one point five divided by one point five is one; minus zero point five divided by one point five is minus one third; one divided by one point five is two thirds; and sixty divided by one point five is forty. Now update row X: subtract zero point five times the new Y row from old row X. The right hand side: fifty minus half of forty, thirty. Under S one: zero point five plus half of one third, which is two thirds. Under S two: zero minus half of two thirds, which is minus one third. Now check the final bottom row Z minus C with basic profits fifty for X and forty for Y. Under X and Y we get zero and zero. Under S one: fifty times two thirds is one hundred thirds, plus forty times minus one third is minus forty thirds, giving sixty thirds, which equals plus twenty. Under S two: fifty times minus one third is minus fifty thirds, plus forty times two thirds is eighty thirds, giving thirty thirds, which equals plus ten. Look at the entire bottom row: zero, zero, plus twenty, plus ten. Not a single negative number remains. That is the end test: we have reached the optimal table. Read Alka's final answer straight off the right hand side: X equals thirty housing loans, Y equals forty MSME loans, S one and S two are zero, and total profit Z is fifty times thirty, one thousand five hundred, plus forty times forty, one thousand six hundred, equals three thousand one hundred thousand, or thirty one lakh rupees: matching our graph to the exact rupee. And that last row tells Alka one thing more. Look at plus twenty under S one and plus ten under S two. Those two numbers are the shadow prices."}]}, {"file": "part_2.mp3", "section": "Warm-up (N047–N071)", "turns": [{"speaker": "Teacher", "first": "N047", "last": "N071", "text": "What does a shadow price of twenty under S one tell Alka? If she arranges one extra credit officer hour next week, branch profit jumps by twenty thousand rupees. And one extra audit hour is worth ten thousand rupees. Check it on your calculator: twenty times one hundred credit hours is two thousand; ten times one hundred ten audit hours is one thousand one hundred; two thousand plus one thousand one hundred equals exact three thousand one hundred. Every rupee of profit is accounted for by the value of the hours. Now your turn to practice the two remaining table skills: first, computing one new row, and second, reading a finished table. Suppose a new pivot row for X one is one, zero point five, zero point two five, zero, with right hand side twenty. An old row S two is three, five, zero, one, with right hand side ninety. Notice old row S two has three in the pivot column. Compute the new S two row, and pause the video if you want a little extra time. Let us check each cell calmly. Multiply the new pivot row by three first: three, one point five, zero point seven five, zero, and sixty. Now subtract from old row S two: three minus three is zero; five minus one point five is three point five; zero minus zero point seven five is minus zero point seven five; one minus zero is one; and ninety minus sixty is thirty. Let us verify the right hand side: three times twenty is sixty, ninety minus sixty is thirty. Clean. Now try reading a finished final table. A final maximisation table shows basic variables X one equals twenty five earning forty thousand each, and X two equals fifteen earning thirty thousand each, with bottom Z minus C row showing zero, zero, plus fifteen under S one, and plus eight under S two. Is it optimal, what is total profit Z, and what is one extra hour of resource one worth? Let us check. First, every Z minus C entry is zero or positive, so yes, it is optimal. Second, press forty times twenty five to get one thousand; press thirty times fifteen to get four hundred fifty; add them to get one thousand four hundred fifty thousand, or fourteen point five lakh rupees. Third, the shadow price under S one is fifteen, so one extra hour of resource one is worth fifteen thousand rupees. Now a new bank, and five questions in the style of the exam. This is Nagavali Bank in Srikakulam. Branch manager Srinivas, credit officer Kavitha, and audit officer Ramesh are allocating weekly hours between crop loan batches X one, earning sixty thousand rupees each, and farm equipment loan batches X two, earning forty four thousand rupees each. Field inspection hours are capped at eighty: four X one plus two X two less than or equal to eighty. Credit appraisal hours are capped at ninety: three X one plus five X two less than or equal to ninety. Both X one and X two are zero or more. Question one: write both constraints in standard simplex form using slack variables S one and S two, and state their coefficients in the objective function Z. Let us check question one. Four X one plus two X two plus S one equals eighty, and three X one plus five X two plus S two equals ninety. Both S one and S two carry coefficient zero in Z because unused hours earn nothing. Question two: in the initial table at the origin, the Z minus C row shows minus sixty under X one, minus forty four under X two, zero under S one, and zero under S two. Which variable enters the basis? Minus sixty is the most negative entry in Z minus C, so X one, crop loan batches, enters the basis. Question three: in the entering X one column, row S one has entry four with right hand side eighty, and row S two has entry three with right hand side ninety. Compute both ratios, name the departing variable, and identify the pivot element. Divide eighty by four to get twenty for row S one. Divide ninety by three to get thirty for row S two. Since twenty is smaller than thirty, row S one departs the basis, and the pivot element is four. Question four: pivoting on four, with old right hand sides eighty and ninety, entry three in row S two, and sixty thousand profit per crop batch, find the new right hand side of row X one, the new right hand side of row S two, and total profit Z after iteration one. First, new X one right hand side: eighty divided by pivot four equals twenty. Second, new S two right hand side: old ninety minus three times twenty, which is ninety minus sixty, equals thirty. Third, total profit Z: sixty times twenty equals one thousand two hundred thousand, or twelve lakh rupees. Twelve lakh after one step, and the table can still improve. Question five, the final step: suppose a later table reaches Z minus C equal to zero under X one, zero under X two, plus twelve under S one, and plus four under S two. Is this table optimal, and what do plus twelve and plus four tell Srinivas about hiring extra staff hours? Every Z minus C value is zero or positive, so the table is optimal. Plus twelve under S one means one extra field inspection hour adds twelve thousand rupees; plus four under S two means one extra appraisal hour adds four thousand. So if Srinivas can add hours at only one desk, he adds them at inspection. That closes our linear programming pair. Before we move to simulation in our final Module A class, take this quick check home with you. In a simplex maximisation table where the entering column has entries minus two with right hand side forty, and plus five with right hand side one hundred, which row leaves the basis and what is the minimum ratio? Bring the answer along. Next time the numbers stop standing still, and we let chance run the counter for a day."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

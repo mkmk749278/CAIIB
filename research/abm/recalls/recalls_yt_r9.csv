@@ -1,0 +1,10 @@
+cycle,exam_date,shift,source_url,source_type,timestamp,question,numbers_given,claimed_answer,syllabus_id,confidence
+unknown,unknown,unknown,https://youtu.be/9QOfPz-Zg7M,youtube,[460:39],Who authored the book 'The Landmarks of Tomorrow'?,none,Peter Drucker,B1.1,channel says PYQ; medium
+2023 & 2024 (both cycles),unknown,unknown,https://youtu.be/9QOfPz-Zg7M,youtube,[470:10],What is the full form of VUCA?,none,"Volatility, Uncertainty, Complexity, Ambiguity",B1.1,named exam; high
+unknown,unknown,unknown,https://youtu.be/9QOfPz-Zg7M,youtube,[514:57],What are the types / components of attitude?,3,"Cognitive, Affective, Behavioural",B2.3,channel says PYQ; medium
+Dec 2025,,,https://youtu.be/zbPXb9c4_LM,youtube,[16:26],One case study from CCO in the current cycle and two questions from CCO in Dec 2025 (exact question text not stated),,,D1.5,named exam; low
+unknown,,,https://youtu.be/zbPXb9c4_LM,youtube,[65:44],Who are the three different types of people/authorities the CCO reports to?,3,"Board of Directors, Audit Committee of the Board (ACB), and MD & CEO",D1.5,named exam; medium
+May 2026,2026-05-31,,https://youtu.be/zbPXb9c4_LM,youtube,[244:59],Question asked on spear phishing (exact question wording not stated),,,D7.4,named exam; medium
+June 2026,,,https://youtu.be/5bzILQ7MhRs,youtube,[370:39],What is annihilation risk?,,RBI imposes a ban preventing a bank from doing business (shutting down its business).,D4.2,named exam; high
+unspecified,,,https://youtu.be/5bzILQ7MhRs,youtube,[409:39],Under which schedules are Summary of Significant Accounting Policies and Notes to Accounts disclosed?,,Schedule 17 (Significant Accounting Policies) and Schedule 18 (Notes to Accounts).,D2.3,named exam; medium
+unspecified,,,https://youtu.be/5bzILQ7MhRs,youtube,[459:00],How frequently is compliance risk assessment conducted?,,Once in a year (annually).,D1.5,named exam; medium

@@ -1,0 +1,150 @@
+<title>A01 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>A01 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/abm/A/A01/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Warm-up + Chapter 1 · One page of figures + Chapter 2 · Three ways a true figure misleads + Chapter 3 · The words the paper uses + Close (N001–N039)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N039", "text": "Welcome to Advanced Bank Management, ABM for short. This is our first class, so let us begin with what the paper holds. The ABM paper has four modules. Module A is Statistics, Module B is Human Resource Management, Module C is Credit Management, and Module D is Compliance and Corporate Governance. In recent exams, Credit Management and Human Resource Management have carried the largest shares of recalled questions, Statistics sits right beside them with steady numerical caselets, and Compliance rounds out the paper. In Module A, a calm method earns the marks. Here is our promise for Module A. We start from zero. Even if you have not touched mathematics since school, you will not be left behind. Every sum we solve in this course uses only the plain twelve-digit exam calculator: plus, minus, multiply, divide, per cent, and square root. No brackets, no square key. Whenever we pick up the calculator, I will call out every key in the exact order you press it, one step to a line. Let us step into the Gomti Bank branch in Lucknow on a Monday morning. Alka, the branch manager, places a single sheet of paper in front of two officers: Dheeraj from credit and Farooq from operations. On that page sit four branch numbers from last week: new savings balances, gold-loan sanctions, customer ages, and a quick survey on mobile banking. What is statistics doing on that desk? The word itself comes from the state: the Latin word status. It first meant the facts a government kept about its land and people. Today statistics is the science of collecting, analysing, interpreting, and presenting data. Notice the goal: statistics is not about punching endless formulas for their own sake. Its real job is to help a banker understand what the figures actually mean before taking a decision. Look at the four practical functions statistics performs for Alka that morning. First, it simplifies a messy heap of raw vouchers and loan files into one readable summary. Second, it lets Alka compare this week against last month, or Lucknow against Kanpur. Third, it helps test relationships and forecast trends: for instance, whether deposit growth is keeping pace with credit demand. Fourth, it guides branch policy under uncertainty. That fourth job splits statistics into two halves you will meet throughout Module A. When you organise and summarise the data already on your desk, through tables, charts, or averages, you are doing descriptive statistics. When you inspect fifty loan files out of five thousand and use them to judge the health of the whole branch book, you are doing inferential statistics. Before we learn a single formula, Alka teaches Dheeraj and Farooq where statistics stops working, and how honest numbers still mislead. Let us look at three figures from that Lucknow branch sheet. Do not rush: see if each headline convinces you first. Farooq reads the first headline aloud with a big smile. Last week the branch opened five new savings accounts, and the average opening balance is two lakh rupees. Pause for a moment and picture that branch. Two lakh rupees per new account sounds like a very wealthy neighbourhood, does it not? What would you ask Farooq? Now Alka turns the page over and shows the five actual accounts. Four ordinary salaried depositors put in twenty thousand, twenty-five thousand, twenty-two thousand, and twenty-eight thousand rupees. The fifth account was a local temple trust that deposited nine lakh five thousand rupees. Check the arithmetic on your basic calculator. Key in twenty thousand, plus twenty-five thousand, plus twenty-two thousand, plus twenty-eight thousand, plus nine lakh five thousand, press equals: you see ten lakh. Now press divide, five, equals: you get two lakh rupees. Farooq's arithmetic was completely right, yet the average told a misleading story because one extreme figure pulled the entire mean upward. In statistics, that extreme value sitting far away from the rest of the group is called an outlier. One outlier can make an ordinary average look ten times richer than the typical customer. Now Dheeraj reads the second headline. Our gold-loan sanctions jumped one hundred per cent this week! If you heard that in a regional review meeting, what would you assume? Alka asks one quiet question: one hundred per cent of what? Dheeraj flips to the register. Last week the branch sanctioned one gold loan. This week it sanctioned two. On your calculator: two minus one equals one; divide by one equals one; multiply by one hundred equals one hundred per cent. Without the base figure, a percentage turns one extra file into a headline boom. Here is the third headline. Farooq stood near the cash counter between ten and eleven in the morning, asked thirty walk-in customers whether they wanted mobile banking, and twenty-four said no. Eighty per cent against mobile banking! Should Alka cancel the digital helpdesk? Look at who walks up to a bank counter at ten on a weekday morning: mostly retired pensioners, cash depositors, and people who specifically prefer counter service. Customers who already love mobile banking had no reason to walk through the door that morning. Farooq took a convenience sample, the easiest people to reach, instead of a representative sample of the whole branch. Those three traps bring us straight to the formal limitations of statistics: a favourite exam area for true-or-false questions. Here are four statements. Statement one: statistics studies a single isolated customer account on its own. True or false? False. Statistics deals with aggregates, groups of observations, never a single isolated case. One borrower's income is just a fact; the incomes of five hundred borrowers form statistical data. Statement two: statistics can directly analyse qualities like honesty or politeness without converting them into numbers. True or false? False. Statistics works only with quantitative, numerically expressed facts. Qualitative traits like honesty, health, or customer satisfaction enter statistics only after we code them into counts or scores. Statement three: statistical laws hold true on average and in the long run, not with certainty for every single case. True or false? True. A statistical law describes the group, not one account. Knowing that branch default rates average two per cent does not tell you with certainty whether the very next borrower will default. Statement four: statistical figures are self-explanatory and cannot mislead once the arithmetic is checked. True or false? False. Every single calculation on Alka's desk was arithmetically correct, and all three still misled until she checked the outlier, the base, and the sample. Now that we know what statistics does and where it breaks, let us get the basic words right. First pair: population and sample. The population is the complete set of every item under study: all five thousand savings accounts at Gomti Bank Lucknow. A numerical measure computed from the entire population is called a parameter. Remember P for population, P for parameter. A sample is a subset drawn from that population: say, fifty accounts. A numerical measure computed from that sample is called a statistic. Remember S for sample, S for statistic. Second pair: primary and secondary data. When Dheeraj and his field officers visit forty small-business borrowers and record their turnover directly for this study, that is primary data: fresh, first-hand, collected for your own purpose. When Alka pulls state deposit growth from a published Reserve Bank of India bulletin or a census report, that is secondary data: already collected by someone else for another purpose. Third pair, which past papers have asked directly: attribute versus variate. A non-numerical characteristic that varies from individual to individual, such as a customer's occupation, gender, loan category, or district, is called an attribute. When a characteristic is expressed as a number, such as account balance, age, or number of visits, it is called a variate, or quantitative variable. Now split that numerical variate into two kinds. A discrete variable takes countable whole-number jumps with gaps between values: the number of customers entering Gomti Bank today, the number of cheques bounced this month, or the number of doctors among one hundred students. You cannot have three point four customers walk through the door. A continuous variable is measured on a scale and can take any whole or fractional value within an interval: percentage of marks, income, expenditure, time taken to finish a test, height, or weight. Now four items for you: customers visiting the branch, time taken to clear a cheque, percentage of marks, and a borrower's district. Which is discrete, which are continuous, and which is an attribute? Check your list. Customers visiting the branch is discrete: you count whole people. Time taken to clear a cheque and percentage of marks are both continuous: they can take decimals and fractions inside a range. And a borrower's district is an attribute. It is a quality, not a measured number. Before we close our very first class, three quick questions. Question one: Alka works out the average balance of all five thousand accounts. Is that number a parameter or a statistic? A parameter. P for population, P for parameter. Question two: a dataset reads five, seven, three, four, and ninety-eight. What is ninety-eight called? An outlier. Question three: Alka copies state deposit growth from a published Reserve Bank bulletin. Is that primary or secondary data? Secondary data. Somebody else had already collected and published it. So you know what statistics is for, three ways a true figure can fool you, and the words the paper uses. Next class, Alka opens a drawer of loan files, and we turn that pile into one clean table."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

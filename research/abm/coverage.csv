@@ -1,0 +1,209 @@
+id,subtopic,video,asked_cycles,asked_sources,asked_questions,tier
+A1.1,Importance of Statistics,A01,3,10,7,C
+A1.2,Functions of Statistics,A01,5,9,11,B
+A1.3,Limitation or Demerits of Statistics,A01,6,16,19,B
+A1.4,Definitions,A01,6,17,13,B
+A1.5,Collection of Data,A02,4,4,3,B
+A1.6,Classification and Tabulation,A02,4,6,2,B
+A1.7,Frequency Distribution,A02,8,39,25,A
+A2.1,Random Sampling,A14,7,31,27,A
+A2.2,Sampling Distributions,A14,9,38,30,A
+A2.3,Sampling from Normal Populations,A15,4,7,4,B
+A2.4,Sampling from Non- Normal Populations,A15,7,14,11,A
+A2.5,Central Limit Theorem,A15,7,16,5,A
+A2.6,Finite Population Multiplier,A15,9,20,12,A
+A3.1,Arithmetic Mean,A03,10,58,45,A
+A3.2,Combined Arithmetic Mean,A03,9,24,18,A
+A3.3,Geometric Mean,A04,6,34,25,B
+A3.4,Harmonic Mean,A04,8,29,18,A
+A3.5,Median and Quartiles,A05,8,37,18,A
+A3.6,Mode,A05,9,41,22,A
+A3.7,Introduction to Measures of Dispersion,A06,5,13,3,B
+A3.8,Range and Coefficient of Range,A06,4,6,2,B
+A3.9,Quartile Deviation and Coefficient of Quartile Deviation,A06,5,7,5,B
+A3.10,Standard Deviation and Coefficient of Variation,A07,11,40,23,A
+A3.11,Skewness and Kurtosis,A08,4,21,9,B
+A4.1,Scatter Diagrams,A18,10,17,14,A
+A4.2,Correlation,A18,11,59,27,A
+A4.3,Regression,A19,13,45,25,A
+A4.4,Standard Error of Estimate,A19,6,8,5,B
+A5.1,Variations in Time Series,A20,10,37,18,A
+A5.2,Trend Analysis,A20,9,38,22,A
+A5.3,Cyclical Variation,A20,5,13,11,B
+A5.4,Seasonal Variation,A21,9,22,11,A
+A5.5,Irregular Variation,A21,1,1,1,C
+A5.6,Forecasting Techniques,A21,4,10,4,B
+A6.1,Mathematical Definition of Probability,A09,10,47,26,A
+A6.2,Conditional Probability,A09,9,23,13,A
+A6.3,Random Variable,A10,7,13,8,A
+A6.4,Probability Distribution of Random Variable,A10,4,10,4,B
+A6.5,Expectation and Standard Deviation,A10,4,9,5,B
+A6.6,Binomial Distribution,A11,8,27,12,A
+A6.7,Poisson Distribution,A11,5,22,8,B
+A6.8,Normal Distribution,A12,8,20,9,A
+A6.9,Credit Risk,A13,1,7,6,C
+A6.10,Value at Risk,A13,2,9,4,C
+A6.11,Option Valuation,A13,0,0,0,D
+A7.1,Estimates,A16,12,28,13,A
+A7.2,Estimator and Estimates,A16,5,12,6,B
+A7.3,Point Estimates,A16,6,15,4,B
+A7.4,Interval Estimates,A17,3,4,4,C
+A7.5,Interval Estimates and Confidence Intervals,A17,5,10,11,B
+A7.6,Interval Estimates of the Mean from Large Samples,A17,2,2,1,C
+A7.7,Interval Estimates of the Proportion from Large Samples,A17,5,12,6,B
+A8.1,Graphic Approach,A22,10,42,23,A
+A8.2,Simplex Method,A22b,4,15,10,B
+A9.1,Simulation Exercise,A23,7,25,9,A
+A9.2,Simulation Methodology,A23,2,2,1,C
+B1.1,The Perspective,B01,11,44,25,A
+B1.2,Relationship between HRM & HRD and their Structure and Functions,B01,10,42,25,A
+B1.3,Role of HR Professionals,B02,9,38,22,A
+B1.4,Strategic HRM,B02,6,31,17,B
+B1.5,Development of HR Functions in India,B02,6,19,15,B
+B2.1,HRD and its Subsystems,B03,9,23,11,A
+B2.2,Learning and Development – Role and Impact of Learning,B03,11,49,27,A
+B2.3,Attitude Development,B04,8,29,12,A
+B2.4,Career Path Planning,B05,10,27,19,A
+B2.5,Self-Development,B04,7,21,9,A
+B2.6,Talent Management,B05,6,40,18,B
+B2.7,Succession Planning,B05,4,5,2,B
+B3.1,Human Behaviour and Individual Differences,B06,13,88,103,A
+B3.2,Employees Behaviour at Work,B06,9,31,34,A
+B3.3,Diversity at Workplace and Gender Issues,B07,11,43,37,A
+B3.4,Theories of Motivation and their Practical Implications,B08,13,84,59,A
+B3.5,‘Role’ : Its Concept & Analysis,B09,10,47,44,A
+B4.1,Employees’ Feedback,B10,9,31,20,A
+B4.2,Reward and Compensation System,B10,13,42,57,A
+B5.1,Appraisal Systems,B11,10,62,39,A
+B5.2,Performance Review and Feedback,B11,5,8,13,B
+B5.3,Counselling,B12,7,16,11,A
+B5.4,Competency Mapping and Assessment of Competencies,B12,6,7,5,B
+B5.5,Assessment Centres,B12,5,12,8,B
+B5.6,Behavioural Event Interview (BEI),B12,4,11,6,B
+B6.1,Conflict: Concept & Definition,B13,8,19,9,A
+B6.2,Characteristics of Conflict,B13,7,14,11,A
+B6.3,Types of Conflicts,B13,2,7,4,C
+B6.4,Reasons for Conflict,B13,4,7,5,B
+B6.5,Different Phases of Conflict,B13,3,5,3,C
+B6.6,Conflict Resolution,B14,8,24,14,A
+B6.7,Conflict Management,B14,6,13,5,B
+B6.8,Negotiation Skills for Resolution of Conflicts,B14,4,18,5,B
+B7.1,Role of Information Technology in HRM,B15,2,4,1,C
+B7.2,HR Information and Database Management,B15,4,5,4,B
+B7.3,Human Resource Information System (HRIS),B15,3,7,5,C
+B7.4,Human Resource Management System (HRMS),B15,3,7,4,C
+B7.5,e–HRM,B15,7,18,9,A
+B7.6,HR Research,B16,1,1,0,C
+B7.7,Knowledge Management,B16,3,13,9,C
+B7.8,Technology in Training,B16,2,4,3,C
+B7.9,HR Analytics,B16,0,0,0,D
+C1.1,Importance of Credit,C01,5,17,18,B
+C1.2,Historical Background of Credit in India,C01,4,16,7,B
+C1.3,Principles of Credit,C01,5,7,2,B
+C1.4,Types of Borrowers,C02,8,24,22,A
+C1.5,Types of Credit,C02,3,6,5,C
+C1.6,Components of Credit Management,C02,3,5,6,C
+C1.7,Role of RBI Guidelines in Bank’s Credit Management,C03,11,65,72,A
+C2.1,Which are the Financial Statements,C04,8,16,14,A
+C2.2,Users of Financial Statements,C04,4,8,6,B
+C2.3,Basic Concepts Used in Preparation of Financial Statements,C04,5,9,5,B
+C2.4,Accounting Standards (AS),C04,5,18,15,B
+C2.5,Legal Position Regarding Financial Statements,C04,4,12,13,B
+C2.6,Balance Sheet,C05,8,32,21,A
+C2.7,Profit and Loss Account,C05,7,13,7,A
+C2.8,Cash Flow Statement,C06,5,9,9,B
+C2.9,Funds Flow Statement,C06,2,4,0,C
+C2.10,Projected Financial Statements,C07,6,7,8,B
+C2.11,Purpose of Analysis of Financial Statements by Bankers,C07,0,0,0,D
+C2.12,Rearranging the Financial Statements for Analysis,C07,1,1,1,C
+C2.13,Techniques used in Analysis of Financial Statements,C08,12,51,38,A
+C2.14,Creative Accounting,C09,2,2,4,C
+C2.15,Related Party Transactions,C09,0,0,0,D
+C3.1,Concept of Working Capital,C10,13,40,17,A
+C3.2,Working Capital Cycle,C10,7,15,11,A
+C3.3,Importance of Liquidity Ratios,C10,9,39,20,A
+C3.4,Methods of Assessment of Bank Finance,C11,10,52,48,A
+C3.5,Working Capital Finance to Information Technology and Software Industry,C12,6,9,7,B
+C3.6,Bills/Receivables Finance by the Banks,C13,5,9,5,B
+C3.7,Guidelines of RBI for Discounting/Rediscounting of Bills by Banks,C13,3,3,1,C
+C3.8,Trade Receivables Discounting System (TReDS),C13,5,16,8,B
+C3.9,Non-Fund Based Working Capital Limits,C14,11,56,41,A
+C3.10,Other Issues Related to Working Capital Finance,C12,5,12,8,B
+C4.1,Important Points about Term Loans,C15,5,13,14,B
+C4.2,Deferred Payment Guarantees (DPGs),C15,6,15,15,B
+C4.3,Difference between Term Loan Appraisal and Project Appraisal,C15,5,12,11,B
+C4.4,Project Appraisal,C16,11,42,31,A
+C4.5,Appraisal and Financing of Infrastructure Projects,C17,8,18,13,A
+C5.1,Documentation,C18,9,25,20,A
+C5.2,Third-Party Guarantees,C18,7,18,12,A
+C5.3,Charge over Securities,C19,7,19,17,A
+C5.4,Possession of Security,C19,6,10,13,B
+C5.5,Disbursal of Loans,C20,2,5,4,C
+C5.6,Lending under Consortium/Multiple Banking Arrangements,C20,6,9,6,B
+C5.7,Syndication of Loans,C20,0,0,0,D
+C5.8,Straight- Through Loan Processing or Credit Underwriting Engines,C20,0,0,0,D
+C6.1,Importance and Purpose,C21,8,18,18,A
+C6.2,Available Tools for Credit Monitoring/Loan Review Mechanism (LRM),C21,9,28,20,A
+C7.1,Meaning of Credit Risk,C22,8,19,10,A
+C7.2,Factors Affecting Credit Risk,C22,8,20,23,A
+C7.3,Steps taken to Mitigate Credit Risks,C22,7,18,12,A
+C7.4,Credit Ratings,C23,7,16,9,A
+C7.5,Internal and External Ratings,C23,5,12,5,B
+C7.6,Methodology of Credit Rating,C23,4,5,4,B
+C7.7,Use of Credit Derivatives for Risk Management,C24,2,2,2,C
+C7.8,RBI guidelines on Credit Risk Management,C22,3,6,3,C
+C7.9,Credit Information System,C24,4,4,1,B
+C8.1,Credit Default/Stressed Assets/NPAs,C25,11,69,61,A
+C8.2,Wilful Defaulters,C26,6,23,14,B
+C8.3,Non-cooperative borrowers,C26,7,11,5,B
+C8.4,Options Available to Banks for Stressed Assets,C27,10,39,26,A
+C8.5,RBI Guidelines on Restructuring of Advances by Banks,C27,5,18,18,B
+C8.6,Available Frameworks for Restructuring of Assets,C27,3,5,5,C
+C8.7,Sale of Financial Assets,C28,0,0,0,D
+C9.1,Definition of Insolvency and Bankruptcy,C29,8,18,15,A
+C9.2,To Whom the Code is Applicable,C29,5,8,6,B
+C9.3,Legal Elements of the Code,C29,5,11,8,B
+C9.4,Paradigm Shift,C29,2,5,3,C
+C9.5,Corporate Insolvency Resolution Process,C30,6,15,13,B
+C9.6,Liquidation process,C31,3,7,4,C
+C9.7,Pre-packed Insolvency Resolution Process for stressed MSMEs,C31,6,18,8,B
+D1.1,Compliance Policy,D01,7,22,14,A
+D1.2,"Compliance Principles, Process and Procedures",D01,6,15,12,B
+D1.3,Compliance Programme,D01,5,7,5,B
+D1.4,Scope of Compliance Function,D01,6,13,10,B
+D1.5,Role & Responsibilities of Chief Compliance Officer (CCO),D02,8,55,47,A
+D2.1,Role of Risk Based Internal Audit and Inspection,D03,7,34,20,A
+D2.2,Reporting Framework and Monitoring Compliance,D03,7,16,12,A
+D2.3,Disclosure Requirements,D04,6,14,10,B
+D2.4,Accounting Standards,D04,4,5,5,B
+D2.5,Disclosures under Listing Regulations of SEBI,D04,3,7,4,C
+D3.1,Organisational Structure,D05,7,16,16,A
+D3.2,Responsibility of the Board and Senior Management,D05,7,21,22,A
+D3.3,Compliance Structure at the Corporate Office,D05,2,3,2,C
+D3.4,Functional Departments,D05,2,3,3,C
+D3.5,Compliance Structure at Field Levels,D05,4,10,5,B
+D3.6,Internal Controls and its Importance,D06,0,0,0,D
+D4.1,Compliance Issues,D07,4,10,12,B
+D4.2,Compliance Risk,D07,8,23,16,A
+D4.3,Inherent Risk and Control Risk,D07,2,6,2,C
+D4.4,Independent Testing and Effective Audit Programme,D08,4,8,7,B
+D4.5,Reporting Framework and Monitoring Compliance,D08,2,3,3,C
+D4.6,Role of Inspection and Audit,D08,1,1,1,C
+D4.7,Loan Review Mechanism/Credit Audit,D08,5,8,2,B
+D4.8,What is Good Compliance,D08,0,0,0,D
+D5.1,How to Create Compliance Culture Across the Organisation,D09,6,19,16,B
+D5.2,"Governance, Risk and Compliance – GRC Framework",D09,7,32,16,A
+D5.3,Benefits of an Integrated GRC Approach,D09,4,5,3,B
+D5.4,Whistle-blower Policy,D10,8,28,12,A
+D5.5,The Components of a Whistle-blower Policy,D10,3,5,4,C
+D5.6,Reasons for Compliance Failures,D09,0,0,0,D
+D6.1,Framework for Scale Based Regulation for Non-Banking Financial Companies,D11,8,44,32,A
+D6.2,Transition Path,D11,5,11,13,B
+D6.3,Framework for Compliance Function and Role of Chief Compliance Officer in Non-Banking Financial Companies in Upper Layer and Middle Layer (NBFC-UL & NBFC-ML),D12,7,11,9,B
+D7.1,Definition of Fraud,D13,5,6,7,B
+D7.2,Definition of Forgery,D13,4,7,3,B
+D7.3,Areas in which Frauds are committed in Banks,D13,3,4,4,C
+D7.4,Banking and Cyber Frauds,D14,6,31,29,B
+D7.5,Fraud Reporting and Monitoring System,D15,6,36,36,B
+D7.6,Vigilance Function in Banks,D16,6,23,12,B
+D7.7,RBI Guidelines for Private Sector and Foreign,D16,2,5,4,C

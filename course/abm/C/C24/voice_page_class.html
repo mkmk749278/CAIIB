@@ -1,0 +1,150 @@
+<title>C24 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>C24 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From .cache/wtabm/course/abm/C/C24/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Warm-up + Passing on the risk + Two relatives of the CDS + Credit bureaus + Big borrowers: CRILC and LEI + Practice case: Yeldari Mercantile Bank, Parli + Closing recall (N001–N091)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N091", "text": "Two pieces of bad news on one Tuesday morning. One comes from Mumbai by phone. The other comes with Faizan, and his shirt is still wet from the rain. The phone call first. Bhima Bank's treasury office in Mumbai holds bonds of a steel company, Deccan Ferro Alloys. Fifty crore rupees. And steel is having a bad year. The bank is nervous. But the company is an old customer, and the bank does not want to sell the bonds. This is the question we ended with last time. Can a bank keep the loan and give only the risk to somebody else? Now Faizan's news. Sahyadri Auto Components pays us on time, every month. But a supplier in the market told him that last week it missed an instalment at another bank. Omkar asks, must we depend on market gossip for this? No. There is a proper way to know. So we have two jobs today, and we take the bond first. When you hold a bond, you have two things in your hand: the money you will get back, and the risk that you will not. A credit derivative takes away only the second. The best known one is the Credit Default Swap, CDS. It works very much like insurance. Bhima Bank is the protection buyer. It pays a small premium every quarter. The other side is the protection seller. If the steel company defaults, the seller pays the loss. On the first day, does Bhima Bank get or give fifty crore rupees? No. That amount is only used for the calculation. So a CDS is called unfunded. Nobody puts in the full money at the start. If the company pays its bonds till the end, the seller keeps the premiums, and that is all. But if there is a credit event, the seller must pay. A credit event means, for example, that the company goes bankrupt, fails to pay, or changes its loan terms because it is in trouble. Let us see the money. The premium is one point two per cent a year, paid every quarter, on fifty crore rupees. Fifty crore is five thousand lakh. One point two per cent of that is sixty lakh rupees a year. Divide by four. Fifteen lakh rupees every quarter. After two quarters, the company fails. A bond of one hundred rupees now sells in the market for forty. So sixty out of every hundred is lost. Sixty per cent of fifty crore is thirty crore rupees, and the seller pays that. This is cash settlement. There is another way. Bhima Bank gives the bad bond to the seller, and the seller gives it the full fifty crore. This is physical settlement. And if many contracts are open on the same company, one auction can fix one price for everybody. Now you. Another bank has bonds of eighty crore rupees. The premium is one point five per cent a year, paid quarterly. The company fails, and the bond is worth thirty-five out of a hundred. How much is the premium for a quarter? And how much does the seller pay? Eight thousand lakh at one point five per cent is one hundred twenty lakh a year. So thirty lakh a quarter. The loss is sixty-five per cent, and on eighty crore that is fifty-two crore rupees. In India, RBI decides who can do this, and on what. On what? Rupee corporate bonds that have a rating, and short-term money market papers. Unrated bonds are allowed only if they belong to a special company made for an infrastructure project. Who can sell and quote prices as a market-maker? Commercial banks, primary dealers, the bigger finance companies, and institutions such as NABARD. The small, special kinds of banks cannot: small finance banks, payments banks, local area banks and regional rural banks. You and I, as individuals, cannot buy a CDS at all. A small company can buy one only to protect a bond that it holds. If it sells the bond, it must close the CDS within one month. And every such deal between two parties must be reported to the Clearing Corporation, CCIL, within thirty minutes. There is one weak point in a CDS. What if the seller himself has no money on that day? So some people take the money in advance. This is a Credit-Linked Note, CLN. The bank sells a note, and the investor pays the full amount on the first day. He gets a higher interest, because he is taking the risk of the steel company. If the company fails, the bank keeps the loss from his money and gives him the rest. So a CLN is funded. The third one is the Total Return Swap, TRS. Here the bank gives away everything that the bond brings: the interest, and also the rise and fall in its price. In return it gets a steady rate. So in a TRS, the price risk goes too. In a CDS, only the default risk goes. The price of a bond falls because interest rates went up. The company is perfectly healthy. Which of the two covers this fall, the CDS or the TRS? The TRS. In a CDS nothing has happened, because there is no credit event. Good, the bond is safe. Now Sahyadri Auto Components. When you take a loan, your record goes to a credit bureau. The law calls it a Credit Information Company, CIC. This law was made in two thousand five. India has four of them: CIBIL, Equifax, Experian, and CRIF High Mark. Most of us say CIBIL and stop there. But a bank must be a member of all four. The fees are kept low. The bank's joining fee cannot be more than ten thousand rupees at each bureau, and its yearly fee not more than five thousand. And because the law itself allows this sharing, the bank does not need a separate consent from the customer. How often do banks send the data? Old books say every month. That has changed. From July twenty twenty-six, it goes four times a month. On the ninth, the sixteenth, the twenty-third, and the last day. The last-day file is the full one, and it must reach them by the fifth of the next month. In the other three, only the changes are sent, within four days. And when a bank reports that a customer has not paid, it must tell him too, by SMS or email. What about a young person who never took a loan? He has no record. A bank must not refuse him only for that reason. Sometimes the record is wrong. You paid, and the bureau still shows a default. You complain. How long can they take? Thirty days in all, from the day you first complained. The bank has twenty-one days to send the correction. The other nine are for the bureau. After thirty days, you get one hundred rupees for every day of delay. It must reach your account within five working days after the complaint is settled. A customer complains, and the correction comes on the thirty-sixth day. How much will he get? Six days late. Six hundred rupees. The bureaus hold everybody, from your credit card to a big factory. For big borrowers alone, RBI has its own record too. It is called CRILC, the Central Repository of Information on Large Credits. Every borrower who has five crore rupees or more with a bank is reported there. This is his total: loans, and also guarantees and letters of credit. The bank sends this every month. And if such a borrower defaults, it goes in a weekly report every Friday. So we can see on CRILC whether Sahyadri is late at another bank. But companies have similar names. How do you know that it is the same Sahyadri? For that there is a number, the Legal Entity Identifier, LEI. It has twenty letters and digits, and no two companies in the world have the same one. A company that owes five crore rupees or more to all banks and finance companies together must have an LEI. Without it, the bank cannot give a new loan, or renew the old one. This is not for individuals. Government departments are also exempt. But a government-owned company is not; it needs one like everybody else. A private company has a term loan of four crore rupees and a bank guarantee of two crore. It wants to renew, and it has no LEI. The officer says, the loan is only four crore, so it is fine. Is he right? No. The guarantee also counts. Four and two make six crore, so it needs an LEI first. Let us go to Parli, to Yeldari Mercantile Bank. Vedanti is the credit manager, and Prasanna is the new officer. The bank holds bonds of forty crore rupees. It has bought a CDS on them at one point six per cent a year, paid quarterly. It also has a borrower, Digambar Agro Mills Private Limited. The loan limit is six crore rupees, and guarantees are two crore. The renewal is next week, and there is no LEI on the file. Its owner had also complained of a mistake in his own bureau record. It was corrected on the thirty-eighth day. Five questions. Question one: how much premium does the bank pay every quarter? One point six per cent of four thousand lakh is sixty-four lakh a year. So sixteen lakh rupees a quarter. Question two: the bond company fails, and the bond is worth thirty out of a hundred. How much will the seller pay in cash? Seventy per cent is lost. On forty crore, that is twenty-eight crore rupees. Question three: Prasanna worries, what if the seller cannot pay that day? With which product does this worry go away? The Credit-Linked Note. The investor's money is already with the bank. Question four: how much compensation does the owner get for the late correction? Eight days late. Eight hundred rupees. Question five: must the bank report this mill on CRILC? And can Vedanti renew the limit next week? The total is eight crore rupees. So yes, it goes on CRILC. And no, she cannot renew it until the LEI comes. Now from memory. Which is funded, the CDS or the Credit-Linked Note? How many bureaus must a bank join? And on which four dates does the data go? The Credit-Linked Note. All four. And the ninth, the sixteenth, the twenty-third, and the last day of the month. Now, Sahyadri. Suppose it misses an instalment with us also. What do we call that loan after thirty days? After sixty? And on which day does it become a bad loan? The two files go back into the drawer. Next time we take one late loan and follow it, day by day, on the calendar."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

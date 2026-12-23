@@ -1,0 +1,150 @@
+<title>C06 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>C06 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From .cache/wtabm/course/abm/C/C06/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Warm-up + Part 1 — Tracing Sarang Pumps' Operating Cash Flow + Part 2 — The Three Cash Flow Heads and the Bounced Cheque + Part 3 — Interest and Dividends: Company versus Bank + Part 4 — Learner Sum 1: Operating Cash Flow with Interest + Part 5 — Funds Flow Statement: One Good Year, One Bad Year + Part 6 — Case Study: Arasalar Urban Cooperative Bank, Kumbakonam + Closing Recall and Homework (N001–N081)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N081", "text": "Good to have you here. This morning a cheque from Sarang Pumps came back to Bhima Bank's Kolhapur branch. There was no money in the account. It was the instalment for its term loan. And this is a company that made a net profit of one crore fifty lakh rupees last year. You had this puzzle as homework. How can a company make a good profit and still have no money? Two statements answer it. The Cash Flow Statement shows where the cash went. The Funds Flow Statement shows something else, which a banker fears more. We will come to it. Vaishali puts the full year on Omkar's table. Do not guess, she says. Follow every rupee. We begin with the net profit, one hundred fifty lakh rupees. From there we go back, step by step, to the real cash. This way of working is called the Indirect Method. First, depreciation, eighty lakh. It made the profit smaller on paper, but nobody was paid. So add it back. One hundred fifty plus eighty is two hundred thirty. Now a step that many students miss. The company paid seventy lakh rupees of interest on its loans. That was already cut before we got the net profit. But interest is not a cost of making pumps. It is a cost of borrowing, and it has its own place later. So here we add it back, or we would count it twice. Two hundred thirty plus seventy is three hundred. If the company had also earned interest on a fixed deposit, we would subtract that here. It is inside the profit, but it did not come from pumps. So the pumps should have brought in three hundred lakh. And still the account is empty, says Omkar. Look at the godown in Shiroli. The stock went up by ninety lakh rupees. The money is lying there as copper and unsold pumps. Three hundred minus ninety is two hundred ten. Look at the dealers. They took pumps and have not paid. Debtors went up by seventy lakh. Two hundred ten minus seventy is one hundred forty. One thing helped. The suppliers gave more credit, twenty lakh rupees more. That cash stayed with the company. So add twenty: one hundred sixty. This is the Cash Flow from Operating Activities: one hundred sixty lakh rupees. One hundred sixty is still good money. So something else took it. Every movement of cash goes under one of three heads: operating, investing and financing. Cash here means money in hand and in the bank. It also covers cash equivalents, very safe investments that turn into cash within three months from the day they were bought. Operating is the daily business, making and selling pumps. That is our one hundred sixty. Investing is buying and selling things that last long. This year Sarang Pumps paid one hundred twenty lakh rupees in cash for a casting machine. Financing is money from owners and lenders, and money going back to them. The company repaid eighty lakh of its term loan. And the interest of seventy lakh comes here. Now put them together. One hundred sixty minus one hundred twenty is forty. Then minus eighty, and minus seventy. We are at minus one hundred ten lakh rupees. The company had one hundred thirty lakh on the first day of the year. Take away one hundred ten, and only twenty was left on thirty-first March. In April the wages and the suppliers took that. So the profit was real. But the cash went into stock, into dealers' hands, into a machine, and back to the bank. That is why the cheque came back. Two small rules before we go on. If something happens without cash, it does not come in this statement at all. It is only written in the notes to the accounts. The other rule is about two accounting standards. Indian companies prepare this statement under Accounting Standard three, and the bigger ones under Ind A-S seven. One difference is asked in exams. Under Ind A-S seven, a bank overdraft that goes up and down every day is counted as part of cash. Under Accounting Standard three, it is not. Now a question that past papers love. Where do interest and dividends go? The answer depends on who is asking, a company or a bank. Take a company, like a pump maker or a textile mill. Interest it pays and dividends it pays go under financing. That is money going back to lenders and owners. Interest and dividends it receives go under investing. They come from its investments. Now take a bank. Borrowing and lending is its daily business. So interest paid, interest received and dividends received are all operating. But the dividend that a bank pays to its own shareholders is still financing. Its shareholders are owners, like any other. This has come up in a past exam. A company that builds roads pays a dividend. Which head does it go under? Financing. Dividends paid are always financing, for a company and for a bank. Now you do one. Take your calculator. A factory has a net profit of eighty lakh rupees and depreciation of twenty-five. It paid interest of fifteen lakh, and it received five lakh as interest on a fixed deposit. Its debtors went up by thirty lakh and its stock by twenty. Its creditors went up by ten. Find the operating cash flow. Eighty plus twenty-five, plus fifteen, is one hundred twenty. Minus five, because the deposit interest did not come from the factory. One hundred fifteen. Now minus thirty and minus twenty, and plus ten. The answer is seventy-five lakh rupees. In some questions there is no interest at all. Then just skip that step. Vaishali is not finished. The cash was short, she says. But did Mr. Mohite, the owner, do the one thing that a banker fears? Did he buy that machine with money we gave him for daily business? The Funds Flow Statement answers this. It looks at net working capital, that is, current assets minus current liabilities. And it compares two lists. The first list is long-term money that came in: new shares, a new term loan, and the sale of a fixed asset. It also has cash accruals, that is, net profit after tax plus depreciation. The second list is long-term use: buying a machine, repaying a term loan, paying dividends, and long-term investments. For Sarang Pumps, what came in was its cash accruals. One hundred fifty plus eighty is two hundred thirty lakh. What went out was one hundred twenty for the machine and eighty for the term loan. That is two hundred. The interest we do not count again, it was already cut before the net profit. Two hundred thirty is more than two hundred. So the machine was paid from long-term money, with thirty lakh to spare. Mr. Mohite did nothing wrong. Now another borrower. He brings in fifty lakh of new shares and has forty lakh of cash accruals. That is ninety. But he builds a factory shed for one hundred thirty. Ninety minus one hundred thirty. He is short by forty lakh rupees. And yet the shed is standing there. So who paid the forty lakh? His cash credit did, or his unpaid suppliers. This is called diversion of short-term funds, and it is a red flag for every bank. One for you. A borrower has cash accruals of seventy lakh rupees and takes a new term loan of eighty lakh. He buys a machine for ninety-five lakh, repays twenty-five lakh of an old term loan, and pays a dividend of ten lakh. What is the change in net working capital? And is there diversion? One hundred fifty came in. Ninety-five, twenty-five and ten make one hundred thirty going out. So plus twenty lakh rupees, and no diversion. Now to Kumbakonam, to Arasalar Urban Cooperative Bank. Thenmozhi is the branch manager and Aravindan is the credit officer. Their borrower is Swamimalai Spinning Mills, and its owner is Murugesan. First only what we need for the cash. The net profit is ninety lakh rupees and the depreciation is thirty. The mill paid twelve lakh of interest on loans, and received ten lakh on fixed deposits. Debtors went up by forty lakh, stock by twenty-five, and creditors by fifteen. Question one: what is the operating cash flow? Ninety, plus thirty, plus twelve, minus ten. That is one hundred twenty-two. Minus forty, minus twenty-five, plus fifteen. Seventy-two lakh rupees. If you got seventy, you forgot the two interest lines. Question two: Murugesan had also given the mill twenty-five lakh rupees as a loan. This year he took shares in place of it. No money moved. Where does this go in the Cash Flow Statement? Nowhere. No cash moved, so it is only told in the notes to the accounts. Question three: this year the mill had cash accruals of one hundred twenty lakh rupees and took a new term loan of sixty. It bought looms for one hundred eighty, repaid twenty of an old term loan, and paid ten as dividend. What happened to its net working capital? And what should the bank ask for? One hundred eighty came in. Two hundred ten went out. It is short by thirty lakh rupees. So thirty lakh of short-term money is now sitting in looms. The bank should ask Murugesan to bring in thirty lakh of long-term money of his own. Question four: now the bank's own Cash Flow Statement, not the mill's. Where do these three go? Interest it receives on loans, interest it pays on deposits, and the dividend it pays to its shareholders. Both kinds of interest are operating. The dividend is financing. Question five: Murugesan wants a higher cash credit limit. What should Aravindan write to Thenmozhi? Not now. The profit is ninety lakh, but the cash is less, because stock and debtors went up. And thirty lakh has already gone from short-term money into looms. First he must bring his own money and collect from his customers. Close your notes. A company pays interest: which head? A bank pays interest: which head? And in Funds Flow, what does it mean if the long-term use is more than the long-term money? For a company, financing. For a bank, operating. And the last one means that short-term money has gone into long-term things. One question to take home. All this is about last year. But the loan is for next year. How does a banker test figures that have not happened yet? Omkar closes last year's accounts. Next time we open a sheet about the year that has not come yet."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

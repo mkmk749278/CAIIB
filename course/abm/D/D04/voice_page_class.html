@@ -1,0 +1,150 @@
+<title>D04 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>D04 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From .cache/wtabm/course/abm/D/D04/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Warm-up + RBI counted differently + The old entries + A part of the profit stays + When the usual rule does not fit a bank + Two days, thirty minutes, forty-eight hours + Kakinada, Subansiri Commercial Bank + How old is old? (N001–N094)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N094", "text": "It is the thirty-first of March, past nine in the evening, and at Teesta Bank nobody has gone home. The year ends tonight. On Tenzin's table there is cold tea and a page called Notes to Accounts. You have two columns from the last class, the compliance head and the audit head. Keep them near. The question under them was this: when the auditors have finished, what must a bank tell the public? Not everything. But some bad news it must print, even if nobody asks. Tonight Tenzin meets three pieces of such news. First, where is this page? Every bank's accounts have numbered schedules. The rules that the bank used for its accounts are Schedule seventeen. The Notes to Accounts are Schedule eighteen. Old papers have asked for these two numbers. The first piece of news lies in an envelope from RBI. Its inspectors have looked at the loans of Teesta Bank, and they have counted more bad loans than the bank did. For those loans the bank should have kept thirty-five point two crore rupees more as a provision. Tenzin wants to be nice to the depositors. Let us make the provision, and say nothing. Why frighten people? Because people trusted the profit that we printed, says Sunanda. If RBI finds that it was too high, they must hear it from us. The gap between the bank's count and RBI's count has a name: divergence. A small gap need not be printed. RBI has two tests, both with five per cent. If the bank crosses even one of them, it must be in the Notes. The first test looks at the extra provision. Is it more than five per cent of the profit, the profit before provisions and contingencies? That is what the bank earned in the year, before it put anything aside for bad loans or tax. The second test looks at the bad loans themselves. RBI found some more. Is that more than five per cent of the bad loans that the bank itself added in the year? Now Teesta Bank. The profit before provisions is six hundred forty crore rupees. Five per cent of six hundred forty is thirty-two crore. Thirty-five point two is more than thirty-two. So it goes into the Notes. Now you, with the second test. A bank wrote that it added two hundred crore rupees of bad loans this year. RBI found twelve crore more. Must the bank print it? Five per cent of two hundred is ten crore. Twelve is more. Yes, it must. The second piece of news is shorter. If RBI fined the bank during the year, the fine is printed here too. And also for what, and how often. Half past ten. Zubin comes with two long lists. Entries that nobody could match for months or years. It is our third piece of news, and exams like it the most. One list is about the Nostro accounts. A Nostro account is our own account in a bank abroad, for example dollars in New York. The other list is about entries between our own branches. Siliguri wrote, I have sent this money to Malda. And Malda says, what money? Take an old debit first. Money went out, and we cannot say where it is. Probably it is lost. So the bank must be ready for the full loss: a provision of one hundred per cent. An old credit is the opposite. Money is lying with us, and we do not know whose it is. Tenzin's eyes shine. Then it is our profit, he says. No. Somebody may come and ask for it. It goes into a separate drawer, the Blocked Account. Only one question remains: how old is old? For Nostro, a debit is old after two years, and a credit after three. Between branches, a debit is old already after six months. And a credit after five years. Why so strict with the branches? Because that is inside our own house. Malda is one phone call away. New York is not. On Zubin's lists there are two entries. One is a debit between two branches, eight months old. The other is a credit in the New York account, four years old. What does Tenzin do with each? The first is older than six months, so a full provision. The second is older than three years, so into the Blocked Account. Midnight is near, and now there is a net profit. Four hundred eighty crore rupees. The directors are already thinking of the dividend. But first a part must stay in the bank, in the Statutory Reserve. Tenzin has the Banking Regulation Act open. Section seventeen says, at least twenty per cent. The Act is right, and still it is the wrong answer. The Act gives only the lowest limit. RBI wants more from the commercial banks: twenty-five per cent. One fourth of four hundred eighty is one hundred twenty crore rupees. That much stays. Another bank has earned two hundred crore. How much must go to the Statutory Reserve? Fifty crore rupees. If you got forty, you stopped at the Act. Now the auditor's own list. All companies in India follow the Accounting Standards. But a bank is a special animal, so for some of them RBI has said how a bank should read them. You need only a few. Tenzin finds an old bill from last year that nobody booked. Is it worth a separate note? Under Accounting Standard five, yes, if it is more than one per cent of the bank's total expenditure. Next, interest. On a bad loan the bank does not book interest until it comes. Will the auditor write a bad remark for that? No. Accounting Standard nine is about revenue, and it says the same: no income that you may never see. Then the offices abroad. A foreign branch does its own business, it lives its own life. In Accounting Standard eleven it is called non-integral. A representative office only helps the head office, so it is integral. Teesta Bank opens a small office in Singapore. It takes no deposits, and it only sends the names of customers to Siliguri. Integral or non-integral? Integral. It is only a longer arm of the head office. One is new. In Accounting Standard seventeen the bank shows its business in parts, for example treasury and retail. And RBI says that retail must be split again: digital banking, and all other retail. Now a delicate one, Accounting Standard eighteen: business with people and companies close to the bank. The bank must show it, group by group. But suppose there is only one company in a group. Then everybody would know its private figures. Then the bank prints only the relationship, and no amounts. The secrecy of the customer is stronger. And many banks have a Regional Rural Bank under their wing. In the group accounts, by Accounting Standard twenty-three, it is an associate, not a joint venture. The Malda branch and the Cooch Behar branch become one next month. Is that a discontinued business, Accounting Standard twenty-four? No. The loans and deposits only move to another room in the same house. And the last one. Accounting Standard twenty-eight is about things that lose their value. In a bank it is mainly for buildings and machines. For loans, the bank has RBI's provisioning rules. Teesta Bank is also listed on the stock exchange. So SEBI wants to hear from it too, and this is a matter of days and hours. The Board will meet to approve the results. The bank must tell the exchange at least two working days before. The day of the letter and the day of the meeting do not count. After the meeting, the results must be out in thirty minutes. If the market has already closed for the day, there are three hours. And within forty-eight hours comes the advertisement in the newspaper, with a QR code that opens the full results. The Board meets on a Thursday. The letter goes to the exchange on Tuesday. All are working days. Is that early enough? No. Tuesday and Thursday do not count, so only Wednesday is left. The letter should have gone on Monday. Now to Kakinada, to Subansiri Commercial Bank. Vasanthi looks after its accounts, and young Debajit helps her. The auditors come in the morning, and Debajit has five questions. Question one: our profit before provisions is five hundred crore rupees. RBI wants a provision of twenty-eight crore more. Must we print it? Five per cent of five hundred is twenty-five. Twenty-eight is more, so yes. Question two: a debit of three crore rupees in our London account is open for two and a half years. I have made a provision of fifty per cent. Fine? No. After two years it is one hundred per cent. Question three: a credit from another branch is six years old. May I take it into the profit? No. It belongs in the Blocked Account, after five years. Question four: our net profit is three hundred sixty crore. How much goes to the Statutory Reserve? One fourth, so ninety crore rupees. Question five: the auditor says that we did not book interest on our bad loans, and he will write a remark. Can he? No. RBI wants it so, and Accounting Standard nine agrees. Now close your eyes for the four times. Nostro debit, Nostro credit. Branch debit, branch credit. How old is old? Two years and three years. Six months and five years. Tomorrow, find the annual report of your own bank. Go to Schedule eighteen and look for two words, divergence and penalty. And ask yourself: in a big bank, who makes sure that nobody forgets a rule? Who at the top, and who in the branch? At one o'clock at night the year is closed. Tenzin has told the public more about the bank than he ever wanted to. Next time we see who has to do all this, from the Board down to the smallest branch."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

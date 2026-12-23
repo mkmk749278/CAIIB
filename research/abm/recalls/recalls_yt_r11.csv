@@ -1,0 +1,7 @@
+cycle,exam_date,shift,source_url,source_type,timestamp,question,numbers_given,claimed_answer,syllabus_id,confidence
+,,,https://youtu.be/BlH4ACNXTnI,youtube_caption,8:38,"From which language/root word is the term Statistics derived (Status / Statista / Statistik)?","",Latin Status / Italian Statista / German Statistik,A1.4,"channel says PYQ; high"
+,,,https://youtu.be/BlH4ACNXTnI,youtube_caption,30:56,"Term deposits follow a normal distribution with mean Rs 1,00,000 and standard deviation Rs 25,000; find the standard error of the mean for a sample of 2,500 accounts.","mean=100000; sd=25000; n=2500","500",A2.2,"channel says PYQ; high"
+,,,https://youtu.be/BlH4ACNXTnI,youtube_caption,92:26,"Find the mode of a Binomial distribution with n = 7 and p = 1/2.","n=7; p=0.5","Bimodal: 3 and 4",A6.6,"channel says PYQ; high"
+Jun 2026,,,https://youtu.be/9QOfPz-Zg7M,youtube_caption,138:53,"Find the missing frequency x of the modal class 105-120 when Mode = 115, f0 = 60, and f2 = 70.","Mode=115; L=105; h=15; f0=60; f2=70","80",A3.6,"named exam; high"
+,,,https://youtu.be/9QOfPz-Zg7M,youtube_caption,205:48,"Calculate Karl Pearson correlation coefficient r from given covariance numerator and variances.","sum((x-xbar)(y-ybar))=740; Var(X)=204; Var(Y)=506; n=20","0.1152",A4.2,"channel says PYQ; medium"
+2024,,,https://youtu.be/9QOfPz-Zg7M,youtube_caption,356:57,"Identify the mode rule for a Binomial distribution using m = (n+1)p (integer vs non-integer cases).","","m = (n+1)p rule (note: teacher misstated non-integer case; see Part 3 #3)",A6.6,"named exam; medium"

@@ -1,0 +1,150 @@
+<title>C14 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>C14 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From .cache/wtabm/course/abm/C/C14/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Warm-up + The Guarantee Called on Its Last Day + RBI Safeguards and Guarantees for Brokers + Letter of Credit: Sarang Pumps Buys Steel (N001–N047)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N047", "text": "A sealed government envelope lands on Omkar's desk at Bhima Bank in Kolhapur, fifteen minutes before closing on the final day of a fifty-lakh-rupee bank guarantee. Leave your bag on the chair and come and see it. That envelope brings us straight to last time's question: how Bank Guarantees and Letters of Credit work when a customer wants the bank's written promise instead of cash today. Both are non-fund-based credit facilities. The bank does not hand out cash on day one; it lends its name and written promise to pay if the customer fails to honour a deal or a bill. By the end of this class, you will be able to handle an invoked guarantee at the counter, trace a Letter of Credit step by step, calculate an LC limit on your basic calculator, and spot when a promise turns into a live loan. Let us stay at Omkar's desk. The envelope is from the Maharashtra Irrigation Department, invoking a fifty-lakh-rupee guarantee issued for Milind Kulkarni of Kulkarni Earthmovers, a local civil contractor. Invoking simply means the beneficiary is formally demanding payment under the guarantee. Milind rushes into Vaishali's cabin, sweating, and begs the bank to hold payment for a week because the department's claim is unfair. Omkar reaches for the phone to tell the department to wait, because he spent years at the counter and hates seeing a regular customer hurt. Vaishali gently puts her hand on the receiver and asks one question: who is our contract with? With the beneficiary, the Irrigation Department. Under the Indian Contract Act, a guarantee is a contract to perform the promise or discharge the liability of a third person if that person defaults. Before Vaishali answers Milind, notice the two main kinds of guarantees every bank issues, because past exams test this split often. A Financial Guarantee promises payment of money if the customer fails to pay, such as earnest money for a tender, a security deposit, or disputed tax dues. A Performance Guarantee promises that the customer will carry out a physical contract properly and on time, such as building a canal or supplying machinery. That is what Milind gave the Irrigation Department. There is also a third type called a Deferred Payment Guarantee, or DPG, where a bank backs multi-year instalments for buying capital machinery. Because it runs for years, banks appraise a DPG just like a term loan, which we take up in our next class. Now return to Milind's plea. Under the Reserve Bank of India's Non-Fund Based Credit Facilities Directions, two thousand twenty-five, effective from April one, two thousand twenty-six, a bank guarantee is irrevocable, unconditional, and incontrovertible. In plain words, irrevocable means the bank cannot cancel it on its own, and unconditional means the bank must pay without arguing the moment a valid claim arrives within the guarantee terms. Why does the Reserve Bank enforce this so strictly? Because if banks start arguing over road quality or cement bills, no government department or supplier will ever trust an Indian bank guarantee again. Keep this line steady at your desk: a bank guarantee is a promise to the beneficiary, not a referee for the quarrel. Omkar looks up from the deed and asks Vaishali whether there is any way at all to stop payment when a customer shouts foul. Vaishali answers cleanly: only a restraining order from a court can stop payment. And as the Supreme Court of India has settled, courts interfere only in two rare situations. The first exception is clear, established fraud: egregious fraud that poisons the very root of the guarantee. The second exception is irretrievable harm, or irretrievable injustice, where allowing encashment would cause irreversible damage that the party could never recover later. An ordinary billing quarrel with a government engineer is neither fraud nor irretrievable harm. So Vaishali tells Milind gently that Bhima Bank must honour the fifty-lakh-rupee claim today, and Milind can pursue his dispute with the department separately. Quick check before we move on. Suppose a builder's Performance Guarantee is invoked within its validity, and the builder shows Omkar photos proving the bridge is finished. There is no court stay. Should Bhima Bank pay the beneficiary or hold payment until the engineer visits? Bhima Bank must pay immediately. Without a court order grounded in fraud or irretrievable harm, the bank cannot judge the underlying bridge dispute. After Milind leaves, Omkar wonders aloud whether any walk-in customer can pay a small commission and ask Bhima Bank to issue a guarantee this binding. Why does the Reserve Bank restrict who can get a non-fund facility? Because if the promise is called, the bank must have already studied the borrower's cash flows and repayment strength. That is why the general rule is simple: a bank issues a non-fund facility only to a customer who already enjoys a funded credit facility with that bank. There are narrow exemptions: for instance, if the customer has no funded limit with any bank in India, or brings a No Objection Certificate from their funding bank, or gives full eligible financial collateral, or another bank gives a counter-guarantee. Also, banks must never issue a guarantee promising to redeem deposits, corporate bonds, or other debt raised by a company, unless specifically permitted by regulation. Now look at one special rule that past exams ask about: bank guarantees issued on behalf of stockbrokers or commodity brokers to stock exchanges or clearing houses. Why are broker guarantees held to strict collateral floors? Because stock and commodity markets swing sharply in a single afternoon, and a broker's shortfall can hit the bank overnight. So when a commercial bank issues a guarantee to an exchange for a broker's client margin or security deposit, the Reserve Bank requires at least fifty per cent collateral, and at least twenty-five per cent must be in cash. And if the guarantee backs the broker's own proprietary trading, meaning trading on the broker's own book, it must be fully secured, one hundred per cent, by cash, cash equivalents, or Government Securities, with at least half held as cash or fixed deposits with the lending bank. Let us check that rule cleanly. A stockbroker asks Bhima Bank for a twenty-lakh-rupee guarantee to cover his own proprietary trading margin at the exchange. How much minimum collateral must he give, and how much of that must be cash or fixed deposits with the bank? Because this is for proprietary trading, he must pledge full one hundred per cent collateral, twenty lakh rupees, with at least half, ten lakh rupees, in cash or fixed deposits with Bhima Bank. Do not mix that up with regular exchange client margin guarantees, where the minimum collateral is fifty per cent with twenty-five per cent in cash. Now our regular customer walks in. Tejal from Sarang Pumps Private Limited sits across from Omkar with a quotation for high-grade steel sheets from a mill in Jamshedpur. The Jamshedpur mill does not know a small Kolhapur pump maker yet, so it refuses to send steel on open credit. At the same time, Sarang Pumps does not want to send full cash in advance before the steel even leaves Jharkhand. That is the problem a Letter of Credit, or LC, solves. It is a written undertaking by Bhima Bank promising to pay the Jamshedpur mill as soon as the mill submits the shipping and invoice papers stated in the letter. Both domestic and cross-border LCs follow one global rulebook published by the International Chamber of Commerce: Uniform Customs and Practice for Documentary Credits, known as UCP six hundred. Let us trace Sarang Pumps' steel LC step by step so every party name sticks naturally without cramming. Step one: Sarang Pumps, the buyer, is called the Applicant. Tejal applies to Bhima Bank to open an LC in favour of the Jamshedpur mill. Step two: Bhima Bank checks Sarang Pumps' credit limit and opens the LC. Bhima Bank is the Issuing Bank, also called the Opening Bank, and it carries the primary promise to pay. Step three: Bhima Bank sends the LC to a bank in Jamshedpur to verify that the letter is genuine and hand it to the steel mill. That local bank is the Advising Bank, and it gives no payment guarantee of its own. Step four: the steel mill is the Beneficiary. If the mill wants a second payment promise from a bank in its own city, a bank can add its guarantee: that bank is called a Confirming Bank. Step five: the mill loads the steel onto trucks, collects the lorry receipt, invoice, and insurance paper, and submits them to its local bank, the Negotiating Bank, which checks the papers and claims payment from Bhima Bank. Under UCP six hundred, every bank examining the documents gets a maximum of five banking days following the day of presentation to accept them or send a refusal notice. Now pause for a classic mistake that trips up counter staff and exam candidates alike. Omkar asks Vaishali whether Bhima Bank can refuse to pay the Jamshedpur mill if Faizan opens the steel bundles at Shiroli and finds rust."}]}, {"file": "part_2.mp3", "section": "Letter of Credit: Sarang Pumps Buys Steel + How Much LC Limit Does Sarang Pumps Need? + When the Bank Must Pay: Devolvement and Co-Acceptance + Case Study: Bhavani Commercial Bank, Salem (N048–N101)", "turns": [{"speaker": "Teacher", "first": "N048", "last": "N101", "text": "Careful here. Under UCP six hundred, banks deal strictly in documents, never in physical goods. If the invoice, weight certificate, and transport receipt match every term of the LC on their face, Bhima Bank must pay. Sarang Pumps has to settle any quality complaint directly with the steel mill outside the LC. And notice how the main flavours of LCs work. Under UCP six hundred, an LC is automatically Irrevocable: it cannot be cancelled or amended without the consent of the issuing bank, confirming bank if any, and the beneficiary. Two flavours of payment timing matter right away for our limit sum: a Sight LC is paid as soon as complying papers arrive, while a Usance LC gives the buyer an agreed credit period, say sixty days, before payment falls due. Now one name that sounds like something it is not: the Red Clause LC. Many new officers hear the word red and guess it means a warning, a default, or a non-performing account. That is completely wrong. A Red Clause LC is an LC with a special clause, historically printed in red ink, authorising the seller's bank to grant a pre-shipment cash advance to the seller to buy raw materials or pack the goods before shipment. A Green Clause LC goes one step further: it allows that pre-shipment advance plus warehousing or storage cover at the port or godown before shipment. Tuck this line away: red means ready cash before shipment; green adds godown cover. Let us do a quick check. Tejal hears the Jamshedpur supplier ask for a Red Clause LC, and Omkar whispers to Vaishali that the supplier's account must be stressed. Is Omkar right, or what is the supplier actually asking for? Omkar is wrong. Red Clause has nothing to do with stress or default; the supplier is simply asking for a pre-shipment advance to fund production before loading the steel. Past exams have asked this sum many times. Take out your calculator, and let us do two of them step by step. Why do we need a formula for an LC limit? Because while one steel shipment is still on the road or waiting out its credit period, Sarang Pumps will already need to open the next LC so the factory never runs out of steel. That means the required LC limit depends on two things: how much raw material is bought on LC each month, and how long each LC stays alive on the bank's books. Two words define how long an LC stays alive. Lead time is the time from opening the LC until the goods are delivered and complying documents reach the bank. Usance period is the extra credit time the seller gives after that before the bill falls due. Let us work Sarang Pumps' own steel requirement together first. Sarang Pumps plans to buy two hundred forty lakh rupees of steel in a year under LC. The Jamshedpur mill takes one month of lead time from LC opening to delivery, and gives two months of usance credit. Step one on your calculator: divide annual LC purchases of two hundred forty lakh rupees by twelve months. That gives twenty lakh rupees of steel bought on LC every month. Step two: add lead time of one month and usance period of two months to get a total cycle of three months. Step three: multiply twenty lakh rupees per month by three months. Sarang Pumps needs an LC limit of sixty lakh rupees. Let us check that a second way on your calculator: three months is one-quarter of a year, and two hundred forty divided by four gives the same sixty lakh rupees. Now it is your turn on the calculator, with a slight twist that past exams love to put in the first line. If you need extra time, pause the video and work it cleanly. A manufacturing unit buys four hundred eighty lakh rupees of raw material in a year, of which seventy-five per cent is purchased on inland LC. Lead time for delivery is fifteen days, and the supplier grants a usance period of seventy-five days. Using a three-hundred-sixty-day year, what LC limit in lakh rupees does this unit need? Let us check step by step. First, find the annual purchases actually made on LC: press four hundred eighty times seventy-five per cent, which gives three hundred sixty lakh rupees a year. Second, divide three hundred sixty lakh rupees by twelve months, giving thirty lakh rupees of LC purchases per month. Third, add lead time of fifteen days and usance of seventy-five days to get ninety days, which is three months. Multiply thirty lakh rupees by three months, and you get an LC limit of ninety lakh rupees. Check it a second way: three hundred sixty times ninety divided by three hundred sixty lands on the same ninety lakh rupees. Notice why that seventy-five per cent step mattered: if you forgot to strip out the cash purchases and used all four hundred eighty lakh rupees, you would have over-sanctioned the limit at one hundred twenty lakh rupees. Now look at the sobering question Vaishali always weighs before signing any non-fund sanction: what happens on the sixtieth day if Sarang Pumps has no cash in its account when the Jamshedpur LC falls due. Bhima Bank cannot tell the Jamshedpur mill to wait, because the bank's own name is on the LC. Bhima Bank must pay the bill on the due date by debiting the borrower's account or creating a devolved bill advance. When a bank is forced to pay out of its own pocket on an invoked guarantee or a matured LC because the borrower could not fund it, we call that devolvement. Under the Reserve Bank's Non-Fund Based Credit Facilities Directions, the moment a non-fund facility devolves and converts into a fund-based facility, all fund-based prudential norms apply immediately: including interest, margin adjustment, and asset classification. Keep this third memory line with you: the day a promise devolves, off-balance-sheet turns into a live loan. Before we leave Kolhapur, one brief word on a close cousin of the LC: co-acceptance of bills, where a buyer's bank puts its own signature on a trade bill promising to pay the seller if the buyer defaults on the due date. Under the Reserve Bank's rules, a bank may co-accept only genuine trade bills where the goods actually enter the borrower's stock accounts. It must never co-accept accommodation bills, which have no real sale of goods behind them. The same goes for bills drawn by another regulated entity, or bills already funded by another bank. Now let us take everything you have learned to a fresh branch: Bhavani Commercial Bank in Salem. Branch Manager Natarajan and Credit Officer Thenmozhi are reviewing an inland LC proposal from Karthikeyan, who runs Shevaroy Yarn Mills Private Limited. All the figures stand on the board. The mill buys three hundred sixty lakh rupees of cotton yarn on LC every year, and its Economic Order Quantity, the fixed size of each individual order and LC, is thirty lakh rupees. Each LC has a combined lead time, transit time, and usance period of ninety days, which is three months. Let us walk through five exam-style questions for Thenmozhi and Natarajan. Question one: with annual LC yarn purchases of three hundred sixty lakh rupees and an Economic Order Quantity of thirty lakh rupees per order, how many LCs will the mill open in a year? Twelve LCs a year: three hundred sixty divided by thirty equals twelve, meaning one LC opened every month. If you divided by three months, you used how long each LC lives. Here we want how many orders there are. Question two: since one thirty-lakh-rupee LC is opened every month and each LC stays alive for three months, what total LC limit in lakh rupees should Thenmozhi assess? Ninety lakh rupees. Three LCs stay open at the same time, and three times thirty lakh rupees gives ninety lakh rupees. Many candidates pick thirty lakh rupees thinking only one order matters, forgetting that two earlier orders are still running before the first one matures. Question three: the supplier ships yarn and submits matching papers under UCP six hundred, but Karthikeyan calls Thenmozhi saying the yarn arrived damp. Within how many banking days must Bhavani Bank decide on the documents, and can it refuse payment for damp yarn? Bhavani Bank has a maximum of five banking days after presentation to examine the documents, and no, it cannot refuse payment for damp yarn. Do not mix up physical quality with documentary compliance: under UCP six hundred, banks deal only in papers, not goods. Question four: on the maturity date of one thirty-lakh-rupee LC, Karthikeyan has no balance in his account, so Bhavani Bank pays the supplier's bank. Does that thirty lakh rupees stay off-balance-sheet as a non-fund limit, or what does it become? It devolves and immediately becomes a fund-based advance, governed by all fund-based prudential and asset classification norms. Some assume it stays non-fund until the quarterly review, which is wrong: conversion is instant upon payment. Question five: Karthikeyan's cousin runs a separate firm that has a Cash Credit account with another bank and no funded limit at Bhavani Bank. He asks Thenmozhi for a ten-lakh-rupee Bank Guarantee without a No Objection Certificate and without full financial collateral. May Thenmozhi issue it? No. Under the Reserve Bank's Non-Fund Based Directions, a bank normally issues non-fund limits only to its own funded borrowers, and this cousin meets none of the exemptions such as an NOC from his funding bank or full eligible financial collateral. Saying yes simply because his relative is a good customer would breach the rule."}]}, {"file": "part_3.mp3", "section": "Closing Recall & Homework (N102–N106)", "turns": [{"speaker": "Teacher", "first": "N102", "last": "N106", "text": "Before we close, try naming four things from memory: the two narrow court exceptions that can stop an invoked bank guarantee, what a Red Clause LC actually means, the maximum banking days to examine LC documents under UCP six hundred, and what happens to a non-fund limit on devolvement. Let us check them together: fraud and irretrievable harm are the two court exceptions; a Red Clause LC means a pre-shipment cash advance; UCP six hundred gives a maximum of five banking days; and devolvement converts a non-fund facility immediately into a fund-based advance. Next time you see a Bank Guarantee or Letter of Credit register at your branch, glance at the expiry date and the margin held: you will spot the real risk at a glance. Carry one question with you to our next class: working capital finances day-to-day inventory and receivables, so think about what changes when a borrower asks for a term loan for a machine. Fold that non-fund-to-fund boundary into your credit notebook, and we will look at Sarang Pumps' new winding machine together in the next class."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

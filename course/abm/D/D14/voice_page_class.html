@@ -1,0 +1,150 @@
+<title>D14 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>D14 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From .cache/wtabm/course/abm/D/D14/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Warm-up + The first door, the person + The second door, the way + The third door, the machine + Who guards the doors? + A bad Friday in Silchar + The three doors, once more (N001–N058)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N058", "text": "A young man puts a new phone on the counter. It is real, it works, and he got it cheap, twenty thousand rupees. But this morning the police called him. Somebody else paid for this phone, they said, and that somebody knows nothing about it. His name is Bikram, and he has done nothing wrong. Last time I asked you, how can somebody reach your money without a pen and without a counter? Here is one way. Can you guess what happened? There was a false shop on the internet. Bikram paid twenty thousand there. The thief kept the money, went to a real shop, and bought the phone with the stolen card of a third person. The real shop sent it to Bikram. Three sides, the buyer, the real shop, and the owner of the card. That is why it is called triangulation. In the exam you get such a story, and four names below it. So today we do it like that. First the story, then the name. And there are only three doors for a thief. The person, the way, and the machine. The easiest door is you. Why break a lock, when somebody opens it for you? All tricks of this kind together are called social engineering. An email comes, it looks like your bank, and it wants your password on a page that is also false. This is phishing. Like fishing with a net, and somebody always bites. The same trick as an SMS is smishing. And as a call, with a friendly voice, it is vishing. Listen to the first letters. S for SMS, V for voice. With a net you catch anybody. But this thief wants only one person, and he takes his time. He writes to Tenzin. He knows his name, his branch, and even his boss. What do we call that? Spear phishing. One spear, for one fish. And if he hunts the very big fish, the head of the bank, it is whaling. Try one. A woman gets a call. I am from your card department, there is a penalty, tell me the OTP quickly. Which name? Vishing. And did you hear the word quickly? They always want you to hurry, so that you do not think. There is one more trick at this door. Somebody shows you a QR code and says, scan it, enter your PIN, and you will receive money. Is that possible? Never. A PIN is only for paying. Now a careful customer. She never gives anything away. So the thief does not go to her. He waits somewhere on the way between her and the bank. He can put on a mask. A call shows the name of your bank, and it is not your bank. A false number, a false address, a false website. This is spoofing. Or he sits down in the middle, between you and the bank, and listens to both sides. That is the man in the middle. And from there he can do something worse. You have already logged in, the door is open. He takes over your place, puts his own address where yours was, and goes on as if he were you. This is session hijacking. So what is the difference between spoofing and session hijacking? Spoofing is a false face at the door. In session hijacking the door is already open, and he takes your chair. Some thieves want your phone number. They go to the phone company with your papers and say, I have lost my SIM. They get a new one, with your number. What will you notice first? Your phone goes silent. No network, although everybody around you has it. And every OTP goes to him now. This is SIM swapping, or SIM cloning. Others want your card, but not in your pocket. They fix a small reader on the ATM, and it copies the strip on the back. A tiny camera watches your fingers. That is skimming. And at the airport there is a free charging point. You plug in your phone, and with the current comes a thief. A funny name, juice jacking. Then there is one who does not want to come in at all. He sends thousands of computers to the bank's website at the same moment, until the site crashes, and no customer gets through. Its name is long, Distributed Denial of Service, DDoS. Come with me to the server room. It is cold here, and it hums. The people here fear one word, malware, bad software. There are many kinds. Do not learn how they are built, only ask, what does it do? The first one brings a present. A nice free game, or a tool. Inside sits something else, and it opens the back door. In an old story, soldiers came into a city in this way. What is it called? The Trojan, like the wooden horse of Troy. It does not copy itself from computer to computer, that is a worm. A Trojan waits until you invite it in. The second one breaks nothing. It only watches, and writes down every key that you press. Spyware. The third one locks all your files, and then a letter comes. Pay, and you get the key. Ransomware. This is the one that has come up most in past exams. What helps against ransomware? Copies of all your data, kept somewhere else, and tested. Updates on time. One thing never helps, and a past question had it in the list. Clicking on the link in a strange email, just to test it. And the last guest is the quiet one. He gets into the network of the bank, and stays for months. Nobody hears him. He takes a little every day. Advanced Persistent Threat, APT. An exam statement says, an APT hits at once, makes a lot of noise, and is gone again. True? False. It is persistent, it stays. The noisy one is the DDoS. All three doors are full now. In the exam you may still meet four rare names, and it is enough to hear them once. Pharming, you type the right address and still land on a false page. Malvertising, the poison is in an advertisement. Sniffing, somebody reads the data while it travels. And zero-day, a hole in a program that even its maker does not know yet. Tenzin asks, and what does the bank do all day against this? A lot. Since July twenty twenty-six RBI has one big rule book for it. It begins at the top. The Board has a committee for I-T, and an independent director who really understands computers leads it. It meets every quarter. Then there is one person who guards everything, the Chief Information Security Officer, the CISO. In an earlier class we saw the compliance officer, who must be free of the business. Now guess. Can the CISO have sales targets? And can the CISO report to the head of I-T? No, and no. It is the same idea as in compliance. Who guards must not sell, and must not work for the one that he guards. The bank also attacks itself. Every six months it looks for holes in its most important systems, this is the vulnerability assessment. And once a year friendly hackers really try to get in, this is the penetration test. And if it still happens, one night, at two? Then a very short clock runs. Within six hours RBI must know it, on the platform DAKSH. The national computer emergency team, CERT-In, must be told as well. So much for the bank. And what about you, when you are the customer? No link from a stranger. No OTP and no PIN to anybody. And if your money goes, block the card and call nineteen thirty. The faster you call, the better the chance that the money can still be stopped. One more warning, for your children too. Somebody offers you a small commission for letting his money pass through your account. Say no. You would be a money mule, and the police come to you first. Two numbers, quickly. How often is the vulnerability assessment? And after an attack, how many hours does the bank have to tell RBI? Six months, and six hours. Now you sit at the desk, and I only tell the story. We are at Dhansiri Bank in Silchar, on a Friday afternoon. Tripti gets an SMS. Your account closes in two hours, click here. She clicks, and types in her login. What was that? Smishing. An hour later her phone has no network any more, and four and a half lakh rupees leave her account. How did they get the OTP? With a second SIM. SIM swapping. She wants to look at her account from another computer, but the bank's website is dead. Thousands of machines call it at the same time. Is this an APT? No, a DDoS. An APT would not make a sound. In the back office Partha opens an email. New salary list. He clicks on it, and all files are locked. On his screen there is a price. And this one? Ransomware. Close the three doors with me. Who comes through the person? Who waits on the way? And who sits in the machine? Say as many names as you can. Through the person come phishing, smishing, vishing and spear phishing. On the way wait spoofing, session hijacking, SIM swapping, skimming and DDoS. And in the machine sit the Trojan, spyware, ransomware, and the quiet APT. If you found more than ten, you are ready for this topic. And now something for tonight. The thief is gone, and so is the money. The bank has found it out. Who must be told, and how fast? Bikram's phone stays with the police for now. He goes home with an old one that has real buttons, and says it is not so bad. Put yours away too, and charge it with your own plug."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

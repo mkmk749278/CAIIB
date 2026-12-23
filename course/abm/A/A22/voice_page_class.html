@@ -1,0 +1,150 @@
+<title>A22 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>A22 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From .cache/wtabm/course/abm/A/A22/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Warm-up (N001–N047)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N047", "text": "First, the smoothing sum from last time, and then a Monday morning with too many files. May actual branch deposits were two hundred crore rupees, May forecast was one hundred ninety crore rupees, and the smoothing constant alpha was zero point two zero. Take the gap between actual and forecast: two hundred minus one hundred ninety equals ten crore. Multiply ten by zero point two zero to get two crore, and add that to one hundred ninety. Your June forecast is one hundred ninety two crore rupees. Monday morning at Gomti Bank, Lucknow. Kalpana has called Alka with one question: what is the best your branch can earn this week? This week, credit officer Dheeraj and his team have exactly one hundred credit officer hours available, and operations officer Farooq's audit desk has exactly one hundred ten audit hours available. Alka's branch can process two loan products: housing loans, earning fifty thousand rupees per file after its direct costs, which the papers call its contribution, and micro, small, and medium enterprise loans, or MSME loans, earning forty thousand rupees per file. Each housing loan needs two credit officer hours and one audit hour. Each MSME loan needs one credit officer hour and two audit hours. Alka asks Dheeraj: which mix of housing and MSME loans earns the highest total profit without breaking either hour limit? Guessing mixes by trial and error wastes half the morning. Linear programming gives Alka the exact highest profit mix in three minutes on a simple flat graph. Every such problem is built from three pieces. Piece one is what we decide: the decision variables. Let X be the number of housing loans, and let Y be the number of MSME loans processed this week. Notice one commonsense rule: a branch cannot sanction minus five loans. So X must be zero or more, and Y must be zero or more. We call this the non-negativity constraint, and it keeps our graph strictly inside the top right quadrant. Piece two is what we want: the objective function. Alka wants to maximise total net contribution Z, in thousand rupees, equal to fifty X plus forty Y. Piece three is what limits us: the constraints. These are straight line equations or inequalities caused by limited resources like hours, capital, or manpower. For credit hours, two hours per housing loan plus one hour per MSME loan cannot exceed one hundred. So two X plus Y is less than or equal to one hundred. For audit hours, one hour per housing loan plus two hours per MSME loan cannot exceed one hundred ten. So X plus two Y is less than or equal to one hundred ten. One check that past papers have asked. In a standard maximisation problem with resource caps, constraints use the less than or equal to sign. And remember: a target like achieving two hundred lakh in sales is an objective, not a constraint. Now how do we draw those two constraints on a graph? Every straight line needs just two anchor points: where it cuts the horizontal X axis, and where it cuts the vertical Y axis. A trap that many fall into. To find where a line meets the X axis, put Y equal to zero, never X equal to zero. Before we draw Alka's bigger Lucknow numbers, let us test that rule on a small line from a past paper: five X plus two Y greater than or equal to thirty. Turn it into an equals line: five X plus two Y equals thirty. To find the X intercept, put Y as zero. That leaves five X equals thirty. Divide thirty by five, and the X intercept is six. To find the Y intercept, put X as zero. That leaves two Y equals thirty. Divide thirty by two, and the Y intercept is fifteen. Try one quick intercept drill yourself. For the line three X plus four Y equals thirty, find both the X intercept and the Y intercept. Put Y as zero: thirty divided by three equals ten, so the X intercept is ten. Put X as zero: thirty divided by four equals seven point five, so the Y intercept is seven point five. Now let us draw Alka's two Lucknow lines. Line one is two X plus Y equals one hundred. Put Y as zero: one hundred divided by two gives fifty, so it hits the X axis at fifty comma zero. Put X as zero: Y equals one hundred, so it hits the Y axis at zero comma one hundred. Line two is X plus two Y equals one hundred ten. Put Y as zero: X equals one hundred ten, so it hits the X axis at one hundred ten comma zero. Put X as zero: one hundred ten divided by two gives fifty five, so it hits the Y axis at zero comma fifty five. Next, which side of each line do we shade? Test the origin, zero comma zero. For line one, zero plus zero is zero, which is less than one hundred. That is true, so we shade toward the origin. For line two, zero plus zero is zero, which is less than one hundred ten. That is also true, so we shade toward the origin again. The shaded overlap that obeys both hour limits and stays in the top right quadrant is called the feasible region. Every point inside or on its border is a valid loan mix that Alka's team can actually deliver. Now comes the biggest time saver in linear programming. You do not need to test a single point strictly inside the shaded area. Because both the profit formula and the walls are straight lines, the best mix always sits at a corner, also called an extreme point. Alka's shaded area forms a four-sided shape, and three of its corners sit right on the axes: zero comma zero, fifty comma zero, and zero comma fifty five: because one hundred ten comma zero breaks the credit hour cap, and zero comma one hundred breaks the audit hour cap. We only need the fourth corner, where line one and line two cross each other. Let us solve two X plus Y equals one hundred and X plus two Y equals one hundred ten by taking one from the other. Double every term of line one so the Y terms match: four X plus two Y equals two hundred. Now subtract line two, X plus two Y equals one hundred ten, from it. Four X minus one X leaves three X, the two Y terms cancel out, and two hundred minus one hundred ten leaves ninety. Divide ninety by three on your calculator: X equals thirty housing loans. Plug X equals thirty back into line one: two times thirty is sixty. Subtract sixty from one hundred, and Y equals forty MSME loans. Let us check line two as a double check: thirty plus two times forty is thirty plus eighty, which equals one hundred ten. Now let us test Alka's profit formula, Z equals fifty X plus forty Y, at all four corners using a basic calculator. Corner one, zero comma zero: zero profit. Corner two, fifty comma zero: press fifty times fifty, equals two thousand five hundred thousand, or twenty five lakh rupees. Corner three, zero comma fifty five: press forty times fifty five, equals two thousand two hundred thousand, or twenty two lakh rupees. Corner four, thirty comma forty: press fifty times thirty, equals one thousand five hundred. Note that down. Next press forty times forty, equals one thousand six hundred. Now add one thousand five hundred plus one thousand six hundred, equals three thousand one hundred thousand, or thirty one lakh rupees. Both hour limits are used completely, and Alka reports to Kalpana that thirty housing loans and forty MSME loans earn the maximum thirty one lakh rupees. Picture one extra term that past exams ask about: the isoprofit line. An isoprofit line is simply a straight line connecting all loan mixes that earn the same profit. As you slide that parallel line outward away from the origin, the very last corner it touches is thirty comma forty. Your turn, from start to finish. A branch earns thirty thousand rupees on each gold loan batch X, and twenty thousand rupees on each personal loan batch Y. Appraisal hours limit two X plus Y to at most eighty, and documentation hours limit X plus Y to at most fifty. Find the four corners and the maximum profit Z. This one is long, so stop the video if you need to. Let us check your work step by step. First, the intercepts. For two X plus Y equals eighty, putting Y as zero gives X equals forty, and putting X as zero gives Y equals eighty. For X plus Y equals fifty, putting Y as zero gives X equals fifty, and putting X as zero gives Y equals fifty. So the axis corners of the shaded overlap are zero comma zero, forty comma zero, and zero comma fifty. Notice why fifty comma zero and zero comma eighty are left out: fifty comma zero breaks the appraisal cap of eighty hours, and zero comma eighty breaks the documentation cap of fifty hours. The common slip is testing an outer intercept like fifty comma zero that violates the other constraint. Now find the intersection of two X plus Y equals eighty and X plus Y equals fifty. Subtract the second equation straight from the first: two X minus X gives X, Y minus Y cancels, and eighty minus fifty equals thirty. Plug X equals thirty into X plus Y equals fifty, so Y equals twenty. Double check in the first line: two times thirty is sixty, plus twenty equals eighty, so both limits hold. Now test Z equals thirty X plus twenty Y at all four corners. Zero comma zero gives zero. Forty comma zero gives thirty times forty, which is one thousand two hundred. Zero comma fifty gives twenty times fifty, which is one thousand."}]}, {"file": "part_2.mp3", "section": "Warm-up (N048–N088)", "turns": [{"speaker": "Teacher", "first": "N048", "last": "N088", "text": "At thirty comma twenty: press thirty times thirty to get nine hundred. Press twenty times twenty to get four hundred. Add nine hundred plus four hundred to get one thousand three hundred thousand, or thirteen lakh rupees. That beats one thousand two hundred and one thousand. So thirty gold loan batches and twenty personal loan batches earn the top thirteen lakh rupees. Now let us flip the problem around. Not every banking decision is about maximising profit. Often, a branch manager has to meet minimum targets at the smallest possible cost. Farooq needs to run a local deposit campaign using radio spots X, costing four thousand rupees each, and digital ads Y, costing five thousand rupees each. He wants to minimise total cost C equals four X plus five Y, in thousand rupees. Kalpana sets two strict minimum floors. First, local reach: two X plus Y must be at least twenty, so greater than or equal to twenty. Second, walk-in leads: X plus three Y must be at least twenty five, so greater than or equal to twenty five. And both X and Y are zero or more. Notice the sign change: minimum requirements use greater than or equal to. Let us find the intercepts of both lines. For two X plus Y equals twenty: put Y as zero to get X equals ten; put X as zero to get Y equals twenty. For X plus three Y equals twenty five: put Y as zero to get X equals twenty five; put X as zero and divide twenty five by three to get eight point three three. Now test the origin zero comma zero. Zero is not greater than or equal to twenty, and zero is not greater than or equal to twenty five. So we shade away from the origin, upward and to the right. Follow the bottom edge of this open shaded region. It has three corners: on the Y axis, zero comma twenty, because zero comma eight point three three fails the reach floor; on the X axis, twenty five comma zero, because ten comma zero fails the leads floor; and in the middle, where the two lines cross. Let us solve the intersection of two X plus Y equals twenty and X plus three Y equals twenty five. Multiply the second equation by two: two X plus six Y equals fifty. Subtract line one, two X plus Y equals twenty, from two X plus six Y equals fifty. Two X cancels, six Y minus Y leaves five Y, and fifty minus twenty leaves thirty. Divide thirty by five: Y equals six digital ads. Plug Y equals six into two X plus Y equals twenty: twenty minus six is fourteen; fourteen divided by two gives X equals seven radio spots. Check line two: seven plus three times six is seven plus eighteen, which equals twenty five: right on the floor. Now evaluate total cost C equals four X plus five Y at all three corners, looking for the smallest number. At zero comma twenty: five times twenty equals one hundred thousand rupees. At twenty five comma zero: four times twenty five also equals one hundred thousand rupees. At seven comma six: press four times seven to get twenty eight. Press five times six to get thirty. Add twenty eight plus thirty, equals fifty eight thousand rupees. Seven radio spots and six digital ads, saving Farooq forty two thousand rupees compared to using only radio or only digital ads. The graph can also end in three other ways, and theory questions ask their names. Result one: many answers, called multiple optimal solutions. This happens when your same-profit or same-cost line runs parallel to a fully used limit wall, so two neighbouring corners tie for the best value, and every mix along the edge between them is equally optimal. Result two: no answer, called an infeasible problem. This happens when the shaded constraint regions do not overlap at all, leaving an empty feasible region because two rules contradict each other. Result three: no limit, called an unbounded solution. This happens when the feasible region opens outward forever in the direction of higher profit, so Z can grow without limit: which in real banking always signals a missing resource cap or a formulation mistake. Remember two quick method boundaries too. First, a flat graph has only two axes, X and Y, so whenever a bank has three or more loan products, the graphical method cannot be used and you must switch to the simplex method, which we will learn in our very next class. Second, past exams also ask about a special linear programming case called the assignment problem: matching an equal number of officers to jobs, one officer per job, in a square cost table to keep total cost or time as low as possible, which is solved by the Hungarian method. Now a new bank, and five questions. Welcome to Kshipra Bank in Ujjain. Branch manager Devendra, credit officer Meenakshi, and audit officer Harsh are planning next week's mix of gold loan batches X, earning sixty thousand rupees per batch, and vehicle loan batches Y, earning forty five thousand rupees per batch. Meenakshi has two strict weekly hour limits. Valuation desk hours allow at most one hundred twenty hours: three hours per gold batch plus two hours per vehicle batch. Legal desk hours allow at most eighty hours: one hour per gold batch plus two hours per vehicle batch. Both X and Y must be zero or more. Question one: write both constraint inequalities and find the X intercept and Y intercept of the valuation line three X plus two Y equals one hundred twenty. Let us check question one. The two constraints are three X plus two Y less than or equal to one hundred twenty, and X plus two Y less than or equal to eighty. For the valuation line, put Y as zero: one hundred twenty divided by three gives X intercept forty. Put X as zero: one hundred twenty divided by two gives Y intercept sixty. Question two: find the corner point where the valuation line three X plus two Y equals one hundred twenty crosses the legal line X plus two Y equals eighty. Subtract the legal line straight from the valuation line because both already have two Y. Three X minus X leaves two X; one hundred twenty minus eighty leaves forty. Divide forty by two: X equals twenty gold loan batches. Plug X equals twenty into X plus two Y equals eighty: eighty minus twenty is sixty; sixty divided by two gives Y equals thirty vehicle loan batches. Double check in the valuation line: three times twenty is sixty, plus two times thirty which is sixty, equals one hundred twenty. Question three: compute total contribution Z equals sixty X plus forty five Y at all feasible corners, zero comma zero, forty comma zero, twenty comma thirty, and zero comma forty, and tell Devendra the highest earning mix. Let us check every corner. Zero comma zero earns zero. Forty comma zero earns sixty times forty, which is two thousand four hundred thousand, or twenty four lakh rupees. Zero comma forty earns forty five times forty, which is one thousand eight hundred thousand, or eighteen lakh rupees. At twenty comma thirty: press sixty times twenty to get one thousand two hundred. Press forty five times thirty to get one thousand three hundred fifty. Add one thousand two hundred plus one thousand three hundred fifty, equals two thousand five hundred fifty thousand, or twenty five point five lakh rupees. So twenty gold loan batches and thirty vehicle loan batches earn the maximum twenty five point five lakh rupees. Question four: Harsh wants thirty gold batches and twenty vehicle batches: with valuation capped at three X plus two Y up to one hundred twenty and legal capped at X plus two Y up to eighty, is that mix inside the shaded region? No. The legal desk could do it: thirty plus forty is seventy hours. But the valuation desk needs three times thirty, plus two times twenty: one hundred thirty hours, and it has one hundred twenty. A mix must pass every limit, not only one. Question five, the final twist: suppose vehicle loan contribution drops from forty five thousand to forty thousand rupees, so the objective becomes Z equals sixty X plus forty Y. Compute Z at forty comma zero and at twenty comma thirty, and name the special graphical result that appears. At forty comma zero: sixty times forty equals two thousand four hundred. At twenty comma thirty: sixty times twenty is one thousand two hundred, plus forty times thirty which is one thousand two hundred, also equals two thousand four hundred. Because the objective line sixty X plus forty Y now has the same slope as the valuation wall, the one that is fully used, three X plus two Y equals one hundred twenty, both corners tie at twenty four lakh rupees. That is multiple optimal solutions: every mix on the line segment between twenty comma thirty and forty comma zero earns the same twenty four lakh rupees. Homework, for the simplex method. Devendra makes ten gold batches and thirty vehicle batches. His legal desk had eighty hours: one hour for a gold batch, two for a vehicle batch. How many legal hours stay unused? Keep the number: next time those unused hours get a name, and a column of their own. Walk to the corners first, always."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

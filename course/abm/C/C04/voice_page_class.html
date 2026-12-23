@@ -1,0 +1,150 @@
+<title>C04 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>C04 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From .cache/wtabm/course/abm/C/C04/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Warm-up + Part 1 — The Five Parts of Financial Statements + Part 2 — Cash Flow Exemption and the New Small Company Limits + Part 3 — Who Reads Financial Statements + Part 4 — Core Accounting Concepts in Action (N001–N070)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N070", "text": "Good to have you with us again. We are at Bhima Bank's Kolhapur branch, and a renewal file is waiting for Omkar. Before we open today's file, let us answer the question we left on your desk last time. Before a banker trusts any profit figure, what must he check first? Whether the borrower has brought the full set of accounts. Then he looks at the rules under those figures. Today we do both. Right on cue, Tejal Mohite walks into the Kolhapur branch to renew the working capital limit for Sarang Pumps Private Limited. She places a single printed sheet on Omkar's desk. It is just a one-page profit summary signed by her accountant. Omkar looks up politely and tells Tejal that a single profit sheet is not a financial statement set. Vaishali leans across from the next desk and asks what the law says a full set of company accounts must contain. Under section two, sub-section forty of the Companies Act, two thousand thirteen, a company's financial statements have five distinct parts. The first part is the Balance Sheet, which takes a still photograph of what the business owns and owes on the closing day of the financial year. The second part is the Statement of Profit and Loss, which measures revenue earned and expenses incurred across the full twelve-month period. If a company is a not-for-profit entity registered under section eight, this second sheet is called the Income and Expenditure Account instead. The third part is the Cash Flow Statement, which traces real rupees moving in and out across operating, investing, and financing activities. Profit on paper can look healthy while the bank account sits empty, so lenders watch the Cash Flow Statement very closely. The fourth part is the Statement of Changes in Equity, wherever applicable, showing how share capital and reserves moved during the year. The fifth part is the Explanatory Notes. They carry the accounting policies, the details of the assets, and the contingent liabilities. A contingent liability is a payment that may come later, such as a court case the company may lose. Two more sections of the same Act matter here. Section one twenty-eight says the books must be kept on an accrual basis, by the double-entry system. We come to both of these in a few minutes. And section one twenty-nine says the accounts must give a true and fair view of the company. Pause here for a quick check. Which of the five parts of a company's financial statements carries its accounting policies and contingent liabilities? The Explanatory Notes. Read them before you sign any appraisal. Tejal has one more point. Her accountant told her that Sarang Pumps does not need a Cash Flow Statement at all. Is he right? The Act does allow it for some companies. There are four of them: a One Person Company, a Small Company, a Dormant Company, and a start-up that is a private company. So the real question for Omkar is simple: does Sarang Pumps qualify as a Small Company today? The limits for a Small Company were raised sharply on the first of December, two thousand twenty-five. A private company now qualifies as a Small Company if its paid-up share capital does not exceed ten crore rupees and its turnover does not exceed one hundred crore rupees. Notice the word and. Both limits must be satisfied together. Crossing either one takes the company out of the Small Company bracket. Watch out for an outdated figure from older study books. Before December two thousand twenty-five, the limits were four crore rupees for capital and forty crore rupees for turnover. Now check Sarang Pumps against the current limits. Paid-up capital is five crore rupees, which is within ten crore. Annual sales are twenty crore rupees, which is within one hundred crore. So Tejal's accountant is legally right under company law. Under the old limits Sarang Pumps would have missed out, but under the current limits it is a Small Company and may omit the Cash Flow Statement. Now comes the banker's twist. Vaishali steps in and explains that a statutory exemption under company law never stops a lender from asking for a Cash Flow Statement as a credit condition. Bhima Bank is putting public deposits at risk, so Vaishali politely tells Tejal to return tomorrow with all five parts, including a Cash Flow Statement. Let us test this rule right away. A private company has paid-up capital of eight crore rupees and annual turnover of one hundred fifteen crore rupees. May it omit the Cash Flow Statement as a Small Company? No. Although paid-up capital is within ten crore rupees, turnover exceeds one hundred crore rupees, and both conditions must hold together. After Tejal leaves, Omkar asks Vaishali who else reads a company's accounts besides the lending bank. Users of financial statements fall neatly into two groups: internal users inside the organisation and external users outside it. Inside, the management uses them to control costs and plan. Employees use them too, to see how safe their jobs are. External users start with bankers and lenders like Bhima Bank, who check repayment capacity, liquidity, and the safety of their security cover. Investors and shareholders read the same pages to judge earnings growth, dividends, and whether to buy, hold, or sell their shares. Trade creditors and suppliers study short-term liquidity to decide whether the firm will pay their invoices on time. Government and tax authorities inspect revenue and profit to verify income tax, goods and services tax, and regulatory compliance. Customers want to know whether the firm will still be there next year. Credit rating agencies want to know how strong it is. Next morning Tejal is back with the full draft accounts. Omkar opens them, and he finds something to correct on almost every page. On page three, inside the factory vehicles schedule, Omkar spots Tejal's personal family sedan that never visits the plant. Omkar strikes it out. For accounts, the business and its owner are two separate persons. The owner's car does not belong in the company's books. That rule is called the Business Entity Concept. It also explains why the owner's own capital sits on the liabilities side of the Balance Sheet: the business owes that capital back to the owner. Two pages later, Omkar finds an unusual entry: Chief engineer's twenty years of pump design skill: fifty lakh rupees listed as an asset. Omkar removes it at once. Accounts record only what can be measured in rupees. Skill and loyalty cannot. That is the Money Measurement Concept. The engineer is valuable, but he is not an asset on the Balance Sheet. Next, Tejal asks why the factory's lathe machines are carried at depreciated book value instead of the quick scrap price a dealer would pay tomorrow. Omkar explains: the accounts assume that Sarang Pumps will keep running, with no plan to shut down. That is the Going Concern Concept. Only when a firm is about to close or liquidate do we switch to realisable scrap values. But if the business runs on and on, when do we measure its profit? We cannot wait until it closes, so we cut its life into years. That is the Accounting Period Concept. In India the year usually runs from the first of April to the thirty-first of March. Turning to the land schedule, Tejal remarks that her Kolhapur factory plot was bought ten years ago for one crore rupees, though brokers say it is worth four crore today. Yet the Balance Sheet still shows one crore. We record an asset at the price we paid for it, not at what people say it is worth. That is the Historical Cost Concept. Why? A sale deed can be checked. A broker's opinion cannot. Five rules so far. For the sixth, take a quick look at the total. After every correction Omkar makes, the two sides of the Balance Sheet still agree. That is the Dual Aspect Concept. Every transaction has two sides, a debit and an equal credit. Next, two entries at the end of March. The factory's electricity bill for March is not yet paid. And some pumps went out on credit in March, with the money coming in April. Both belong to this year. We record income when it is earned and an expense when it is incurred. The day the cash moves does not matter. That is the Accrual Concept. And the March electricity helped to make the March sales, so the two must sit in the same year. That is the Matching Concept. Without these two, a borrower could pay his bills in April and make March look better than it was. The last one is the boldest. Thirty lakh rupees are booked as March sales, and the only proof is an email enquiry from a dealer in Nashik. No pump was made or sent. Omkar cancels the entry. This is the Realisation Concept, also called Revenue Recognition. A sale is booked only when the goods are delivered or the work is done, and the right to the money is clear. An enquiry is not a sale, and an order is not a sale. Let us pause for a quick check. A proprietor pays his daughter's college tuition from the firm's current account and his clerk books it as office expense. Which concept is breached? That breaches the Business Entity Concept. Personal expenses paid from business funds must be recorded as drawings, never as a business expense."}]}, {"file": "part_2.mp3", "section": "Part 5 — The Four Accounting Conventions and AS One Assumptions + Part 6 — Stock Valuation at Lower of Cost and NRV + Part 7 — Case Study: Pranhita Commercial Bank, Karimnagar + Part 8 — Quick-Fire Past-Exam Check + Closing Recall and Homework (N071–N140)", "turns": [{"speaker": "Teacher", "first": "N071", "last": "N140", "text": "Those were the concepts. Now four habits that accountants follow when they must use their judgement. They are called conventions. The first is Prudence, also called Conservatism. Provide for every probable loss, but never book a profit before it comes. It protects the banker, because the borrower cannot show hopes as profit or hide bad debts. The second is Consistency. Use the same method, for example for depreciation, year after year. Then the bank can compare the years. A company may change a policy only if law or a standard requires it, or if the change gives a truer presentation, and even then it must disclose the rupee impact. The third is Full Disclosure. Everything that matters to the reader must be told, in the accounts or in the Notes. The fourth is Materiality. Give your effort to the items big enough to change a reader's decision. A fifty-rupee stapler lasts three years, but nobody spreads its cost over three years. It goes to stationery the same day. Now join the two lists. Accounting Standard One, on accounting policies, picks a few of these rules and gives them a special place. Exams love this one. It calls three of them fundamental assumptions: Going Concern, Consistency, and Accrual. If a company follows all three, it need not say so. If it leaves even one, it must tell the reader. The standard also names three points for choosing a policy: Prudence, Materiality, and Substance over Form. Substance over Form means: look at what really happened, not only at what the paper says. Try this one. A company's accounts say nothing about its assumptions. What may the reader take for granted? That it follows all three: Going Concern, Consistency and Accrual. And if an option adds Prudence as a fourth, it is wrong. Prudence helps to choose a policy; it is not a fundamental assumption. Prudence is easiest to see in one item of the file, and it is often the biggest current asset of a factory: closing stock. Accounting Standard Two gives the rule. Value the stock at its cost or at its Net Realisable Value, whichever is lower. We say NRV for short. Net Realisable Value is the estimated selling price in the ordinary course of business, minus estimated costs of completion and estimated selling expenses. Why take the lower figure? If stock will fetch more than cost, we do not book that gain early. If it will fetch less than cost, we recognise the loss right now. One special rule applies to raw materials. If the finished product made from that raw material will sell at or above cost, keep the raw material at its original cost even if its replacement price has dipped. You write raw material down to replacement cost only when the finished goods using it will sell below cost. Now we need the calculator. Let us value Sarang Pumps' three batches of closing inventory together. Batch A consists of finished submersible pumps. Their cost is eighteen lakh rupees, estimated selling price is twenty-two lakh rupees, and selling expenses are one lakh rupees. First find Net Realisable Value for Batch A: twenty-two minus one equals twenty-one lakh rupees. Compare cost of eighteen lakh with NRV of twenty-one lakh. Taking the lower figure, Batch A is valued at eighteen lakh rupees. Batch B consists of obsolete agricultural motors. Their cost is twelve lakh rupees, estimated selling price is ten lakh rupees, and repair plus selling expenses are one point five lakh rupees. Calculate Net Realisable Value for Batch B: ten minus one point five equals eight point five lakh rupees. Compare cost of twelve lakh with NRV of eight point five lakh. Taking the lower figure, Batch B must be written down to eight point five lakh rupees. Batch C is copper windings held as raw material exclusively for Batch A submersible pumps. Cost is six lakh rupees, while current replacement cost has dipped to five point five lakh rupees. Do not jump at five point five lakh. Check the finished product first: Batch A submersible pumps have an NRV of twenty-one lakh against cost of eighteen lakh, so they sell comfortably above cost. Because the finished product sells above cost, Accounting Standard Two keeps the raw material at its original cost of six lakh rupees. Now add the three accepted values on your calculator: eighteen plus eight point five plus six equals thirty-two point five lakh rupees, or thirty-two lakh fifty thousand rupees. Tejal's accountant had booked all three batches at cost: eighteen plus twelve plus six equals thirty-six lakh rupees. Subtract the two totals: thirty-six minus thirty-two point five equals three point five lakh rupees. A higher closing stock makes the cost of goods sold look lower. So it overstated Sarang Pumps' profit by three lakh fifty thousand rupees. Quick check to test that formula on a fresh item. A batch of finished valves has a cost of twenty-five lakh rupees, an estimated selling price of twenty-six lakh rupees, and selling expenses of three lakh rupees. What value enters the Balance Sheet? Net Realisable Value is twenty-six minus three, which equals twenty-three lakh rupees. Comparing cost of twenty-five lakh with NRV of twenty-three lakh, the lower figure is twenty-three lakh rupees. Now test all of this on one full case, at another branch. Pranhita Commercial Bank in Karimnagar has a renewal file. Sudheer is the branch manager, and Keerthi is his credit officer. The borrower is Manair Agro Components Private Limited, and its director is Madan. Note four facts from his draft accounts. First, Manair Agro has paid-up share capital of six crore rupees and annual turnover of sixty crore rupees, and it has omitted the Cash Flow Statement. Second, closing stock includes obsolete harvester blades carried at their cost of one hundred twenty lakh rupees, even though their Net Realisable Value is only forty lakh rupees. Third, the accountant quietly changed the depreciation method from Written Down Value to Straight Line this year without disclosing the change or its rupee impact in the Notes. Fourth, March factory wages of fifteen lakh rupees were left out of the Profit and Loss Account and recorded only when cash was paid in April. Question one. Under current company law, is Manair Agro legally exempt from preparing a Cash Flow Statement as a Small Company, and can Pranhita Commercial Bank still insist on receiving one? Yes to both parts. Under the December two thousand twenty-five Small Company limits of ten crore rupees paid-up capital and one hundred crore rupees turnover, Manair Agro is legally a Small Company and may omit the Cash Flow Statement. Even so, a statutory exemption never binds a lender. Pranhita Commercial Bank can still require a Cash Flow Statement as a credit condition before renewing the limit. Question two. By how many lakh rupees has Manair Agro overstated its profit by carrying the obsolete harvester blades at cost instead of Net Realisable Value? Under Accounting Standard Two, the blades must be carried at the lower figure of forty lakh rupees. Subtracting forty from one hundred twenty gives an overstatement of eighty lakh rupees. Question three. By switching the depreciation method silently with no note on the rupee impact, which two accounting conventions did Madan's accountant breach? That breaches Consistency, because the policy changed without justification across years, and Full Disclosure, because the change and its impact were hidden from the Notes. Question four. Leaving fifteen lakh rupees of March factory wages out of this year's accounts until paid in April breaches which core accounting concepts? That breaches the Accrual Concept, because expenses must be booked when incurred, and the Matching Concept, because March labour costs must match March production revenue. Question five. Once Keerthi writes down those obsolete harvester blades by eighty lakh rupees, what happens to Manair Agro's Drawing Power on its cash credit account? Because the eligible stock securing the cash credit facility is now smaller by eighty lakh rupees, Drawing Power drops sharply, and Pranhita Commercial Bank must reduce the borrower's permitted drawings before releasing any further funds. The case is over. Four short ones now, the way past papers ask them. First: under the Companies Act, two thousand thirteen, which section mandates that books of account be kept on an accrual basis and according to the double-entry system? Section one twenty-eight. Second: four kinds of company may leave out the Cash Flow Statement. Name them. A One Person Company, a Small Company, a Dormant Company, and a start-up that is a private company. Third: a borrower shows you a signed purchase order and has already booked the sale. Why do you reject it? The goods have not been delivered. An order is not a sale. That is the Realisation Concept. Fourth: under Accounting Standard Two, when is a raw material written down to its replacement cost? Only when the finished product made from it will sell below its cost. Close your notes for a moment. How many parts does a full set of accounts have? What are the two limits for a Small Company? Which three assumptions are fundamental? And at what value do we take closing stock? Five parts, and never accept a single profit page in their place. Ten crore rupees of capital and one hundred crore of turnover, both together. And even then, the bank can still ask for the Cash Flow Statement. Going Concern, Consistency, and Accrual. And stock goes in at cost or NRV, whichever is lower. Raw material stays at cost as long as the finished product sells above its cost. Before we wrap up, take one homework question with you for next time. The auditor of Sarang Pumps writes that the accounts are true and fair, except for one thing. Is that a clean report? Hold on to that question. When Sarang Pumps' audited accounts reach Omkar's desk, we will open them from the back pages first."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>
