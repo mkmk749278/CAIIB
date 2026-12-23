@@ -80,7 +80,7 @@ N020 · Stage four is Disengagement, above sixty or so. The officer slowly hands
 N021 · Keep those four words in order with one short line: Explore, Establish, Maintain, Disengage, four chapters of a working life.
 > 1 C: hook card 1 "Explore, Establish, Maintain, Disengage — four chapters of a working life"
 
-N022 · The names and ages change from book to book. One university text says trial, advancement, mid-career and late career. Douglas Hall has five stages: entry, progress, mid-career, later career, and end of career. So if an option uses a different label, match the idea and not the birthday.
+N022 · The names and ages change from book to book. One university text says trial, advancement, mid-career and late career. Douglas Hall has five stages. They begin with entry and progress. Then come mid-career and later career, and last, the end of career. So if an option uses a different label, match the idea and not the birthday.
 > 1 N: "Note: books differ on labels & ages (Trial/Advancement/Mid/Late · Hall: Entry→Progress→Mid→Later→End)" [F2] [F3]
 
 N024 · Karthik and Ananya are only a few desks apart, and yet the same order would make one of them happy and the other one leave. Why? Because, as Michael Driver showed, people carry four very different pictures of what a good career looks like.
@@ -441,7 +441,7 @@ N144 · Before we close, go back over it yourself. Five big parts, from the stag
 N145 · One is the stages and Driver's four pictures of a career. Two is Schein's anchors and the promise nobody wrote down. Three is the four roles from Apprentice to Sponsor. Four is talent: Kahn's three conditions, Ulrich's three Cs, and the three Cs that keep people. Five is succession, replacement, and Lewin's block of ice.
 > 1 M: reveal all 5 nodes "Career Stages & Driver" · "Schein Anchors & Contract" · "4 Career Roles" · "Talent, Kahn & Both 3 Cs" · "Succession & Lewin"
 
-N146 · Take the four lines with you. Explore, Establish, Maintain, Disengage, four chapters of a working life. Apprentice learns, Colleague stands alone, Mentor lifts juniors, Sponsor steers the bank. Head is Competence, Hands are Commitment, Heart is Contribution, multiply, never add. Unfreeze the old, Move to the new, Refreeze to make it stay.
+N146 · Take the four lines with you. A working life has four chapters: Explore, Establish, Maintain, Disengage. The Apprentice learns and the Colleague stands alone. The Mentor lifts juniors and the Sponsor steers the bank. Head is Competence, Hands are Commitment, Heart is Contribution. Multiply them, never add. And for any change: unfreeze the old, move to the new, refreeze to make it stay.
 > 1 C: 4-hook summary card
 
 N147 · Something small to do before your next working day. Write down the one anchor you would not give up, and one skill you want to go deeper in this year.

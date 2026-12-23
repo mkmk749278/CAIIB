@@ -46,7 +46,7 @@ N011 · This is the single relationship you must never mix up. HRM is the broad 
 N012 · Lock that in with our first memory hook. HRM runs the house. HRD grows the people inside it.
 > 1 C: memory hook "HRM runs the house; HRD grows the people inside it"
 
-N013 · Inside that big HRM umbrella sit several broad subsystems. The Acquisition subsystem handles recruitment, selection, and placement so the right people enter the bank. Compensation and maintenance handle pay, benefits, safety, and industrial relations. HRD handles learning, capability building, appraisal, and career growth.
+N013 · Inside that big HRM umbrella sit several broad subsystems. Acquisition brings the right people in: recruitment, selection and placement. Compensation and maintenance look after them: pay and benefits, safety and industrial relations. And HRD makes them grow: learning, appraisal and career.
 > 1 M: HRM subsystems diagram "Acquisition · Compensation & Maintenance · Industrial Relations · HRD"
 
 N014 · HRM is an enabler. HR people do not replace the branch manager. They help the managers who run the daily business, called line managers, to look after their people, solve problems early, and bring out more from the team.

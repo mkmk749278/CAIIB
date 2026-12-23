@@ -116,7 +116,7 @@ N026 · Your turn at the basic calculator. Five days of cheque-clearing delays a
 
 > 1 C: Learner Sum L1 "5 days: 6, 8, 10, 12, 14 → Find Mean, Population SD (σ), and Sample SD (s)" · H: 15 s
 
-N027 · Let us check your steps. Sum is six plus eight plus ten plus twelve plus fourteen equals fifty, divided by five gives a mean of ten. Gaps from ten are minus four, minus two, zero, plus two, plus four. Square each gap by multiplying by itself: four times four is sixteen, two times two is four, zero, four, sixteen. Total sum of squares is forty. Population variance is forty divided by five equals eight, square root of eight is two point eight three minutes. Sample variance is forty divided by four equals ten, square root of ten is three point one six minutes.
+N027 · Let us check your steps. The five values add up to fifty. Divide by five, and the mean is ten. The gaps from ten are four and two on each side, and one zero. Square them: sixteen and four, then zero, then four and sixteen. That is forty in total. Population variance is forty divided by five, which is eight, and its square root is two point eight three minutes. Sample variance is forty divided by four, which is ten, and its square root is three point one six minutes.
 
 > 1 G: "Mean = 10 · SS = 16+4+0+4+16 = 40 · σ = √(40÷5) = √8 = 2.83 · s = √(40÷4) = √10 = 3.16 ✓"
 
@@ -170,7 +170,7 @@ N039 · Your turn on a clean three-row grouped table on the board. Value ten has
 
 > 1 C: Learner Sum L2 table "x: 10, 20, 30 | f: 2, 6, 2 → Find Population SD (σ)" · H: 15 s
 
-N040 · Let us check row by row. Total frequency N is two plus six plus two equals ten. Mean is twenty plus one hundred twenty plus sixty equals two hundred, divided by ten equals twenty. Gaps from twenty are minus ten, zero, and plus ten. Square each gap by multiplying it by itself and multiply by frequency: row one, ten times ten is one hundred, times two is two hundred; row two, zero times zero is zero, times six is zero; row three, ten times ten is one hundred, times two is two hundred. Sum of weighted squares is four hundred. Divide four hundred by ten to get variance forty, and press square root on forty: population standard deviation is six point three two.
+N040 · Let us check row by row. Total frequency N is ten. The mean is two hundred divided by ten, which is twenty. The gaps from twenty are minus ten, zero, and plus ten. Now square each gap and multiply by its frequency. Row one: one hundred times two is two hundred. Row two is zero. Row three is two hundred again. The sum is four hundred. Divide by ten to get variance forty. Press square root, and the population standard deviation is six point three two.
 
 > 1 G: "N = 10 · Mean = 20 · Σf(x−20)² = 200 + 0 + 200 = 400 · σ = √(400÷10) = √40 = 6.32 ✓"
 
@@ -244,7 +244,7 @@ N051p · If the two groups are not equal in size, we weight each group by its co
 
 > 1 B: "Group 1: n 40, mean 10, SD 3 · Group 2: n 60, mean 15, SD 4 · combined mean = 1300 ÷ 100 = 13"
 
-N051q · Now find two parts for each group: its own variance plus the square of its gap from thirteen. Group one has variance three squared, nine, plus gap three squared, nine, making eighteen. Group two has variance four squared, sixteen, plus gap two squared, four, making twenty.
+N051q · Now each group has two parts: its own variance, and the square of its distance from thirteen. Group one: the variance is nine. The distance is three, squared is nine. Together eighteen. Group two: the variance is sixteen. The distance is two, squared is four. Together twenty.
 
 > 1 B: "Group 1: 3² + (10 − 13)² = 9 + 9 = 18 · Group 2: 4² + (15 − 13)² = 16 + 4 = 20"
 
@@ -348,7 +348,7 @@ N070 · Question three comes from Arvind's teller desk. Over four days, the tell
 
 > 1 C: Case Q3 "4 days: 10, 14, 18, 22 → Find Population SD (σ) and Sample SD (s)" · H: 15 s
 
-N071 · Add ten plus fourteen plus eighteen plus twenty-two equals sixty-four, divided by four gives a mean of sixteen. Gaps from sixteen are minus six, minus two, plus two, and plus six. Square each gap by multiplying it by itself: six times six is thirty-six, two times two is four, two times two is four, six times six is thirty-six. Sum of squares is eighty. Population variance is eighty divided by four equals twenty, square root of twenty is four point four seven. Sample variance is eighty divided by three equals twenty-six point six seven, square root is five point one six.
+N071 · The four values add up to sixty-four. Divide by four, and the mean is sixteen. The gaps from sixteen are six and two on each side. Square them: thirty-six and four, then four and thirty-six. That is eighty in total. Population variance is eighty divided by four, which is twenty, and its square root is four point four seven. Sample variance is eighty divided by three, which is twenty-six point six seven, and its square root is five point one six.
 
 > 1 G: "Mean = 16 · SS = 80 · σ = √(80÷4) = √20 = 4.47 · s = √(80÷3) = √26.67 = 5.16 ✓"
 

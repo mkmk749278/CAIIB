@@ -53,7 +53,7 @@ N010 · All four want respect. In that they are like everybody. Prashant and Rev
 N011 · Now ask: what actually pushes an officer's behaviour on a Tuesday morning? Textbooks group the causes into four buckets: personal, psychological, organisational, and environmental.
 > 1 M: 4-bucket bar: "Personal · Psychological · Organisational · Environmental"
 
-N012 · Personal factors are who you are physically and demographically — age, gender, education, and physical health. Psychological factors live inside the mind — perception, attitudes, values, learning, and personality.
+N012 · Personal factors are who you are in body and background: age and gender, education and physical health. Psychological factors live inside the mind: perception and attitudes, values and learning, and personality.
 > 1 N: "Personal: age, education, health · Psychological: attitudes, perception, personality"
 
 N013 · Organisational factors come from the bank itself — structure, leadership style, pay, reward systems, and the nature of the job. Environmental factors sit outside the bank's walls — family life, local economy, and social culture.
@@ -331,7 +331,7 @@ N076 · E is Enterprising — persuasive, ambitious leaders who enjoy influencin
 N077 · And C is Conventional — structured, rule-following people who thrive on clean ledgers, compliance, and orderly records. Picture Sunita, the clearing and reconciliation officer whose books tally to the last paisa every evening.
 > 1 G: "C · Conventional (orderly, rules, records) → Sunita" [F13]
 
-N078 · Say all six in one rhythm: Hands fix, Minds probe, Art creates, Hearts help, Leaders sell, Clerks order — Realistic, Investigative, Artistic, Social, Enterprising, Conventional.
+N078 · Say all six in one rhythm. Hands fix and minds probe. Art creates and hearts help. Leaders sell and clerks order. And in the exam's own words: Realistic and Investigative, Artistic and Social, Enterprising and Conventional.
 > 1 C: "Memory hook: Hands fix (R) · Minds probe (I) · Art creates (A) · Hearts help (S) · Leaders sell (E) · Clerks order (C)"
 
 N079 · Mixed check on Holland. One officer loves troubleshooting branch server racks and backup power panels, while his colleague prefers designing fresh visual posters and customer onboarding stories. Name each one's Holland type.
