@@ -142,6 +142,10 @@ N034 · The fourth tool looks at the business itself. Many banks take a report e
 
 > 1 C: "Tool 4A — QIS (Forms I, II, III) & MSOD: Quarterly funds-flow and operational tracking for large working capital borrowers"
 
+N034a · An older name also comes in the options: Monthly Select Operational Data, or MSOD. It is the same idea, but every month: a few figures of sales, stock and dues from the borrower. If a list of monitoring tools has it, do not strike it off.
+
+> 1 C: "Post-sanction follow-up · MSOD (monthly) · QIS (quarterly) · audited balance sheet (yearly)"
+
 N034b · And once a year, the bank reviews the whole limit with the audited accounts. No limit should run on for years without this.
 
 > 1 C: "Tool 4B — Annual Review / Renewal: Yearly assessment on audited balance sheet"

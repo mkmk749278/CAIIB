@@ -60,6 +60,10 @@ N012 · Sarang Pumps holds the stock and uses it every day. The stock keeps chan
 
 > 1 C: "B: 'Stock changes daily -> Floating Charge until default'"
 
+N012a · A fixed charge is the opposite. It sits on one named asset, like a machine or a building, and the owner cannot sell that asset without the bank's consent. With a floating charge, he sells the stock every day in the normal course of business.
+
+> 1 C: "Fixed charge: one named asset, no sale without consent · Floating charge: changing assets, free sale until default (crystallises)"
+
 N013 · A transport operator takes a loan for a new truck and drives it every morning. Pledge or hypothecation?
 
 > 1 C: "C: 'Quick Check: Truck driven daily by borrower — Pledge or Hypothecation?'" · H: 5 s
@@ -67,6 +71,16 @@ N013 · A transport operator takes a loan for a new truck and drives it every mo
 N014 · Hypothecation. A truck can be moved, and it stays with the borrower. If the bank holds it, it is a pledge. If the borrower holds it, hypothecation.
 
 > 1 C: "G: 'Bank holds the pledge; borrower runs the hypothecation'"
+
+N014a · December twenty twenty-six asked these two by their law. Pledge is in the Indian Contract Act, section one hundred seventy-two. Hypothecation is in the SARFAESI Act, section two.
+
+> 1 C: "Pledge: Contract Act, s. 172, lender holds · Hypothecation: SARFAESI Act, s. 2(1)(n), borrower holds"
+N014b · One more thing can be pledged: a paper. A trader keeps his grain in a registered warehouse and gets a Negotiable Warehouse Receipt, NWR for short. Whoever holds it by a proper transfer has the right to the grain.
+
+> 1 C: "Negotiable Warehouse Receipt (NWR / e-NWR) · Warehousing (Development and Regulation) Act, 2007 · transferred by endorsement"
+N014c · So the bank lends against the receipt, and the grain stays in the warehouse. Today most of these receipts are electronic. The warehouse must be registered with the warehousing regulator, WDRA.
+
+> 1 C: "e-NWR pledged to the bank -> warehouse gives the grain only when the bank releases it"
 
 N015 · Next, the factory shed and its plot. Land and buildings cannot be moved, so neither of those two will work.
 
@@ -120,6 +134,16 @@ N027 · Once LIC or the buyer gets notice of it, the money must come to the bank
 
 > 1 C: "N: 'Once notified, LIC or debtor pays directly to the bank'"
 
+N027a · Papers ask the steps for a life policy, so let us do Mr. Mohite's. He signs the assignment on the policy itself or on a separate paper, before a witness, and a notice goes to LIC. This is section thirty-eight of the Insurance Act.
+
+> 1 C: "LIC policy: endorsement or separate deed · at least one witness · notice to the insurer, who registers it · Insurance Act, 1938, s. 38"
+N027b · The assignment can be absolute, where all his rights pass to the bank. Or it can be conditional, where they come back to him when a condition is met. Banks take the absolute one, and assign the policy back when the loan is repaid.
+
+> 1 C: "Absolute: all rights pass · Conditional: rights return on a stated event · Bank takes absolute, then re-assigns"
+N027c · And how much can he borrow? Do not look at the sum assured. Look at the surrender value, the amount LIC would pay if he closed the policy today. Banks usually lend about eighty-five to ninety per cent of that.
+
+> 1 C: "Loan is based on SURRENDER VALUE, not sum assured · usual bank practice: about 85 to 90 % · premiums must be paid up to date"
+
 N028 · What if Mr. Mohite also has share certificates in the bank's custody, or money in another account? Here the bank has two rights of its own.
 
 > 1 C: "S: Fixed deposit receipt beside current account ledger"
@@ -127,6 +151,13 @@ N028 · What if Mr. Mohite also has share certificates in the bank's custody, or
 N029 · The first is the General Lien. The bank may hold back goods and securities that came to it in the ordinary course of banking, until the customer clears his dues, unless there is a contract against it.
 
 > 1 C: "C: 'Banker's General Lien (Contract Act s. 171): Implied pledge over goods/securities held by BANK (unless contract excludes it)'"
+
+N029a · The law is section one hundred seventy-one of the Indian Contract Act. General means it covers everything the customer owes. A watch repairer has only a particular lien: he may keep your watch for the repair bill of that watch, nothing else.
+
+> 1 C: "General lien (s. 171): any dues of the customer · Particular lien: only the dues on that one article"
+N029b · But not everything in the bank can be held. A locker, a sealed box left for safe custody, a cheque given for one stated purpose: the lien does not touch these.
+
+> 1 C: "No general lien on: safe custody articles, locker contents, goods or money given for a specific purpose"
 
 N030 · The second is Set-off. The bank may use the money in one account to clear the dues in another. Both accounts must belong to the same customer in the same right, and the bank gives notice first.
 
@@ -144,6 +175,16 @@ N033 · An assignment, and LIC must register it in its books.
 
 > 1 C: "G: 'Answer: Assignment'"
 
+N033a · Now a small sum that comes in case questions. How well does the security cover the loan? Divide the security by the loan outstanding, and multiply by one hundred. That is the Security Coverage Ratio.
+
+> 1 B: "Security Coverage Ratio = security available today / loan outstanding today x 100"
+N033b · A company borrowed eight crore rupees, with security worth ten crore. Three years later, it still owes five crore, and the security has lost four crore of its value. What is the ratio now?
+
+> 1 B: "Then: loan 8, security 10 · Now: owes 5, security lost 4 · ratio today = ?" · H: 10 s
+N033c · Ten minus four leaves six crore. Six divided by five, times one hundred, is one hundred twenty per cent. Use today's figures on both sides. If you put the old loan of eight below, you got seventy-five.
+
+> 1 B: "10 - 4 = 6 · 6 / 5 x 100 = 120 % · trap: 6 / 8 = 75 %"
+
 ## Part 2: Registering the Charge — RoC and CERSAI
 
 N034 · Vaishali taps the folder. A charge on paper is half the job. If the branch forgets to register it, the bank can lose its place in the line, or even its right to act.
@@ -157,6 +198,10 @@ N035 · Sarang Pumps is a company, so the first office is the Registrar of Compa
 N036 · The company must register the charge within thirty days of creating it.
 
 > 1 C: "C: 'Companies Act s. 77(1): Register within 30 days of creation'"
+
+N036a · This is section seventy-seven of the Companies Act. For the exam, keep the pair together: section seventy-seven, thirty days.
+
+> 1 C: "Companies Act, 2013, s. 77 · 30 days from creation"
 
 N037 · If it misses that, the Registrar may still allow it up to sixty days from creation, with extra fees. After that there is one more window of sixty days, with a higher fee based on the amount. So one hundred twenty days is the end.
 
@@ -173,6 +218,10 @@ N039 · And if the company does nothing, the bank can apply itself. The Registra
 N040 · The second office is for every borrower, a person or a company. It is the central registry called CERSAI, set up under the SARFAESI Act.
 
 > 1 C: "C: 'CERSAI (SARFAESI Chapter IV & IVA): Covers mortgages, hypothecations & assignments for ALL borrowers'"
+
+N040a · One exam question asks only the law behind it: section twenty of the SARFAESI Act. The body that runs it is a company of the not-for-profit kind, a section eight company under the Companies Act.
+
+> 1 C: "CERSAI: registry under SARFAESI Act, s. 20 · run by a Section 8 (not-for-profit) company"
 
 N041 · CERSAI has real power. If the bank's charge is not registered there, the bank cannot use SARFAESI at all. That is section twenty-six D.
 
