@@ -50,6 +50,8 @@ except FileNotFoundError: old = {}
 for d in F:
     for v, w in fix.items():
         if d['syllabus_id'] == v.split('f')[0] and d['point'].startswith(w): old[k(d)] = v
+# JUNK: answer rows ("YES") that slipped into the facts
+F = [d for d in F if len(d['point']) > 11]
 top = collections.Counter()
 for v in old.values(): i, n = v.split('f'); top[i] = max(top[i], int(n))
 for d in F:
