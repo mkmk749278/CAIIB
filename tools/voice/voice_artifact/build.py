@@ -23,7 +23,7 @@ SPECIAL = {'A/A1': 'A01', 'A/A9_incoterms': 'A07', '00_start': '00'}
 
 def key(i):
     m = re.match(r'([0A-D])(\d*)(\w*)', i)
-    return ('0ABCD'.index(m.group(1)), int(m.group(2) or 0), m.group(3))
+    return ('0ABCD'.index(m.group(1)), int(m.group(2) or (99 if m.group(3) else 0)), m.group(3))  # a revision (AR) comes last
 
 def lessons():
     out = []
