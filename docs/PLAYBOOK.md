@@ -152,6 +152,7 @@ Source: https://www.iibf.org.in/documents/RulesSyllabus/2026/FlagshipCourses/60%
   it: `research/bfm/depth/iibf_book.md`.
 
 ## 4c. The content method in layers (2026-11-20)
+- **Proof before plans (2026-12-24, ABFM / BRBL).** Every distinct past question is answered from the numbered facts (`facts_all.csv`, a fact keeps its number for ever), gaps are filled and proved again (`tools/research/check_proof.py`), then every fact is read again for clashes, old rules and claims its quote does not support; Claude's corrections go into `fact_fixes.csv`. Lessons: (1) Gemini sees only the first part of a big Drive file (it missed 35 rows at the end of a 166 KB table and never knew): give files under about 90 KB, name the first and last row and ask it to confirm them; (2) a keyword-filled answer table looks perfect: read a random sample; (3) the Gemini that writes a fact also marks it, so a second check by another job is needed.
 - **Why layers**: the owner cannot judge the subject, there is no human beta group, and the official courseware is not
   available; so no single source can be trusted to decide the course. Each layer catches what the one before misses:
   the syllabus gives the scope; the **source documents** give the depth (IIBF's question writers and its book both

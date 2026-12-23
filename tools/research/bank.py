@@ -42,12 +42,23 @@ for f in sorted(glob.glob(R + f'inbox/gemini_{S.upper()}_*')):
         seen.add(k); src = ' '.join(x for x in (d.get('source') or d.get('source_url') or d.get('document') or '', d.get('section', '')) if x)
         F.append(dict(syllabus_id=m[1], point=(d['name'] + ': ' if d.get('name') else '') + p, source=src, quote=d['quote'].strip('`"'), other=d.get('other_version', ''), trap=d.get('trap') or d.get('common_mistake') or '', file=f.split('gemini_')[1][:-3]))
 F.sort(key=lambda d: key(d['syllabus_id'])); c = collections.Counter(d['syllabus_id'] for d in F); k = lambda d: (d['syllabus_id'], re.sub(r'\W+', '', d['point'].lower())[:200])
+fix = {}
+try: fix = {r['fid']: r['first_words'] for r in csv.DictReader(open(R + 'fact_fixes.csv', encoding='utf-8'))}
+except FileNotFoundError: pass
 try: old = {k(r): r['fid'] for r in csv.DictReader(open(R + 'facts_all.csv', encoding='utf-8'))}   # a fact keeps its number for ever
 except FileNotFoundError: old = {}
+for d in F:
+    for v, w in fix.items():
+        if d['syllabus_id'] == v.split('f')[0] and d['point'].startswith(w): old[k(d)] = v
 top = collections.Counter()
 for v in old.values(): i, n = v.split('f'); top[i] = max(top[i], int(n))
 for d in F:
     d['fid'] = old.get(k(d))
     if not d['fid']: top[d['syllabus_id']] += 1; d['fid'] = f"{d['syllabus_id']}f{top[d['syllabus_id']]}"
+try:   # corrections by Claude, with the reason: fid,first_words,point,other,trap,why
+    X = {r['fid']: r for r in csv.DictReader(open(R + 'fact_fixes.csv', encoding='utf-8'))}
+except FileNotFoundError: X = {}
+for d in F:
+    if d['fid'] in X: d.update({c: X[d['fid']][c] for c in ('point', 'other', 'trap')})
 w = csv.DictWriter(open(R + 'facts_all.csv', 'w', encoding='utf-8'), fieldnames=['fid', 'syllabus_id', 'point', 'source', 'quote', 'other', 'trap', 'file']); w.writeheader(); w.writerows(F)
 print(S, len(rows), 'recalls ->', len(out), 'distinct', dict(sorted(collections.Counter(o['syllabus_id'][0] for o in out).items())), '| facts', len(F), dict(sorted(collections.Counter(d['syllabus_id'][0] for d in F).items())), '| no fact', [i for i in ids if not c[i]], '| fewer than 3 facts', sum(0 < c[i] < 3 for i in ids))

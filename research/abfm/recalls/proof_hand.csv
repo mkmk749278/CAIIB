@@ -1,0 +1,7 @@
+qid,verdict,answer,fids,missing,right_id,printed_answer_ok
+D7.12-2,YES,"At the IPO: underwriting, trust, warrant, sponsor letter, private placement and administrative services agreements. At the merger: business combination agreement and PIPE subscription agreements.",D7.12f1;D7.12f2;D7.12f3;D7.12f4;D7.12f5;D7.12f6;D7.13f2,,,
+D7.13-1,YES,Bare topic: the SPAC facts (D7) and the data analytics facts (D5).,D7.13f1;D5.2f1,,,
+D7.13-2,YES,A SPAC is a listed shell with trust money; the de-SPAC is its merger with a private target.,D7.13f1;D7.13f2;D7.13f3;D7.13f4;D7.13f5,,,
+D7.13-3,YES,Approval by the SPAC shareholders in a vote; those who do not agree can redeem their shares.,D7.13f4;D7.13f5,,,
+NONE-1,YES,Same question as D2.10-12.,see D2.10-12,,,
+NONE-2,YES,Same question as D2.10-13 and D2.10-14.,see D2.10-13,,,

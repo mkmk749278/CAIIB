@@ -7,7 +7,8 @@ for f in a[1:]:
     H = None; ok = web = 0; bad = []; ids = collections.Counter()
     for l in open(f, encoding="utf-8").read().replace("\r", "").split("\n"):
         l = l.strip()
-        if "syllabus_id" in l and "quote" in l: md = l.startswith("|"); H = [c.strip() for c in (l.strip("|").split("|") if md else l.split(","))]; continue
+        if "syllabus_id" in l and "quote" in l and not re.match(r"[A-D]\d+\.", l): md = l.startswith("|"); H = [c.strip() for c in (l.strip("|").split("|") if md else l.split(","))]; continue
+        if l.startswith(("qid,", "```")): H = None
         if not H or not l: continue
         r = [c.strip() for c in l.strip("|").split("|")] if md else next(csv.reader(io.StringIO(l)))
         if not re.match(r"[A-D]\d+\.\d+", r[0]): continue
