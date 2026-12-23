@@ -122,6 +122,14 @@ N026a · Pre-shipment credit is also called packing credit. The exporter has an 
 
 > 1 C: "Pre-shipment (packing) credit: against an export order or LC, before shipment · repaid from the export money"
 
+N026b · How long? For as long as he needs to make and ship, the bank decides. But if no export papers come within three hundred sixty days, it was never export credit, and he loses the cheaper rate from the first day.
+
+> 1 C: "Packing credit: bank fixes the period · no export documents in 360 days → not export credit from day one"
+
+N026c · A good old exporter gets it even before the order has come. This is a running account, and the oldest loan is closed first. And he can take it in dollars too. That is PCFC.
+
+> 1 C: "Running account: no prior order or LC, good track record, first in first out · PCFC = Pre-shipment Credit in Foreign Currency"
+
 N027 · Keep one short line in your pocket for this whole chapter: exclude export and inland bills first, then sixty loan, forty cash credit.
 
 > 1 N: "Hook: Exclude export & inland bills first → 60% loan, 40% CC"

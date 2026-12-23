@@ -205,6 +205,10 @@ N044 · A delay also costs money. The banks may give up to ten per cent of the o
 
 > 1 C: "C: 'Cost Overrun: Standby Credit Facility (SBCF) up to 10% of original project cost (in addition to IDC)'"
 
+N044a · And only if the project does not become weaker by it. The owners must put in their share too, so that debt to equity stays the same or gets better. The rating also must not fall. If there was no standby limit, the extra loan is dearer.
+
+> 1 C: "Cost overrun: ≤ 10 % of original cost + IDC · D/E and rating unchanged or better · no SBCF (infrastructure): extra risk premium"
+
 N045 · And if the government now says, make it six lanes, not four? If the cost goes up by twenty-five per cent or more, the date can be fixed again, and the loan stays standard. But a project gets this only once in its life.
 
 > 1 C: "C: 'Scope & Size Change: Cost rise >= 25% of original outlay · Permitted ONLY ONCE in project lifetime'"

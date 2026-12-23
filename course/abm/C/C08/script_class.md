@@ -162,6 +162,10 @@ N034 · Divide by six hundred fifty: zero point nine eight. Outsiders have put i
 
 > 1 G: "TOL / TNW = 640 ÷ 650 = 0.98 (low leverage)"
 
+N034a · One paper put the total tangible assets below the line, not the net worth. These are all the assets except goodwill and the like. Here that is six hundred forty of the outsiders plus six hundred fifty of the family, one thousand two hundred ninety. So the ratio is about zero point five.
+
+> 1 B: "Total outside liabilities ÷ total tangible assets = 640 ÷ 1,290 = 0.50"
+
 N035 · Another borrower has long-term debt of two hundred lakh rupees, current liabilities of one hundred lakh, and a tangible net worth of one hundred lakh. Find both ratios.
 
 > 1 B: "Learner Sum 2 · LT Debt ₹200 L · CL ₹100 L · TNW ₹100 L → Find D/E & TOL/TNW" · H: 20 s

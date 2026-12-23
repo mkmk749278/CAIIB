@@ -261,6 +261,18 @@ N046b · If the steel comes from Korea, it is a foreign LC. The rules are the sa
 
 > 1 C: "Foreign LC: UCP 600 · SWIFT MT 700 · FEMA rules · 11 Incoterms 2020 (EXW FCA CPT CIP DAP DPU DDP | FAS FOB CFR CIF)"
 
+N046g · Four families are enough here. With E, the buyer collects the goods at the factory. With F, the seller hands them to the carrier, and the buyer pays the freight. With C, the seller pays the freight, but the risk is already the buyer's. With D, the seller carries everything until the goods arrive.
+
+> 1 C: "E: EXW · F: FCA FAS FOB · C: CPT CIP CFR CIF (CIP, CIF: seller insures) · D: DAP DPU DDP · only sea: FAS FOB CFR CIF"
+
+N046h · A pump is sold on CIF terms. It falls into the sea in the middle of the way. Whose loss is it?
+
+> 1 C: "CIF · lost at sea · whose risk?" · H: 4 s
+
+N046i · The buyer's. The risk passed when the pump was on board. But the seller had to buy the insurance, so the buyer claims there.
+
+> 1 C: "CIF: risk passes on board at the port of shipment · seller pays freight + insurance"
+
 N046c · One case. The seller's bank buys his papers without recourse. Then the issuing bank fails and does not pay. Can the seller's bank take the money back from the seller?
 
 > 1 C: "Bought WITHOUT recourse · issuing bank does not pay · back to the seller?" · H: 4 s
@@ -414,6 +426,10 @@ N079 · Notice why that seventy-five per cent step mattered: if you forgot to st
 N079a · One small step can come after this. The customer puts his own money with the bank against the LC, the margin. For a sixty lakh LC with a margin of twenty per cent, he puts in twelve. The bank's own risk is then forty-eight.
 
 > 1 B: "LC 60 · margin 20 % = 12 · bank's net exposure = ₹48 lakh"
+
+N079b · And how much margin does RBI ask for on an ordinary guarantee? No number. The bank's own policy decides. One answer in the papers was one hundred ten per cent. That is one bank's habit, not a rule.
+
+> 1 C: "Margin on guarantees: bank's Board policy · RBI fixes it only for stockbrokers (50 % / 100 %) · '110 %' = recalled answer, bank policy"
 
 ## When the Bank Must Pay: Devolvement and Co-Acceptance
 

@@ -188,6 +188,14 @@ N043 · Now go from the other side. Take the long-term funds, and subtract the f
 
 > 1 B: "NWC = Owner's long-term margin inside Current Assets"
 
+N043a · Some questions hide the current liabilities, and you must use this other side. The owners' funds are four hundred lakh, the term loan is one hundred, the cash credit two hundred. The machines and the building stand at three hundred eighty. What is the Net Working Capital?
+
+> 1 B: "Net worth 400 · term loan 100 · cash credit 200 · fixed assets 380 → NWC = ?" · H: 8 s
+
+N043b · Four hundred and one hundred are long-term, five hundred. Minus three hundred eighty is one hundred twenty. The cash credit is short-term money, so it stays out.
+
+> 1 B: "(400 + 100) − 380 = ₹120 lakh · cash credit is NOT a long-term source"
+
 N044 · Divide that eighty lakh rupees of Net Working Capital by four hundred lakh rupees of Current Assets and multiply by one hundred: twenty per cent. That is Sarang Pumps' Net Working Capital ratio.
 
 > 1 C: "NWC Ratio = (80 ÷ 400) × 100 = 20%"

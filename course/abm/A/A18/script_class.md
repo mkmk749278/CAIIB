@@ -356,6 +356,10 @@ N079 · For the standard error of r: n minus two is fifty-two minus two, which e
 
 > 1 N: "0.36 ÷ 50 = 0.0072 → √ = 0.0849 · SE(r) = 0.0849"
 
+N079a · Is this correlation real, or only luck? To test whether the true correlation is zero, divide r by its standard error. Zero point eight zero by zero point zero eight four nine is nine point four two. That is far above one point nine six. So the correlation is real.
+
+> 1 B: "Test ρ = 0: r ÷ SE(r) = 0.80 ÷ 0.0849 = 9.42 · above 1.96 → significant"
+
 N080 · Now for the probable error: first find the square root of fifty-two — press fifty-two and square root to get seven point two one one one. Multiply zero point six seven four five by zero point three six to get zero point two four two eight. Divide zero point two four two eight by seven point two one one one — probable error equals zero point zero three three seven. Multiply by six to get zero point two zero two zero. Since zero point eight zero is far above zero point two zero two zero, the correlation is highly significant.
 
 > 1 N: "√52 = 7.2111 · 0.6745 × 0.36 = 0.2428 · 0.2428 ÷ 7.2111 = 0.0337 · 6 × PE = 0.2020 < 0.80"

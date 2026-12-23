@@ -277,6 +277,14 @@ N055 · Subtract the initial outlay of one hundred twenty-five lakh rupees, and 
 
 > 55 N: "NPV @ 10% = 152.08 − 125.00 = +₹27.08 lakh (Accept: NPV > 0)"
 
+N055a · If the same amount comes every year, it has a name, an annuity. Then you need not multiply each year. Add the factors first. One lakh a year for three years at ten per cent: what is it worth today?
+
+> 1 B: "Annuity ₹1 lakh × 3 years · 10 % → 0.9091 + 0.8264 + 0.7513 = ? → PV = ?" · H: 6 s
+
+N055b · The factors add up to two point four eight seven. So about two lakh forty-nine thousand rupees. If the first lakh comes today and not after a year, multiply once more by one point one.
+
+> 1 B: "2.487 × 1 lakh = ₹2.49 lakh · annuity due (paid at the start): × 1.10 = ₹2.74 lakh"
+
 N056 · Next, Vaishali asks for the Internal Rate of Return, or IRR — simply the discount rate that pushes NPV down to zero.
 
 > 56 N: "IRR = Discount rate where NPV = 0 (Accept if IRR > Cost of Capital)"
