@@ -1,6 +1,6 @@
 # A21 · "Growth or the Festival? Seasonal Index, Irregular Shocks, and Forecasting" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_A21_r1.md`), corrected by Claude; every sum checked · blind listening r1 asked
+- Status: **c1.1 (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_A21_r1.md`), corrected by Claude; every sum checked · blind listening r1: 7 / 8 / 9 / 8, fixed; r2 asked
 - Syllabus: A7.4, A7.5, A7.6. Facts with opened sources: `gemini_ABM_SCRIPT_A21_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module A · May / June 2027".
 - Story: Gomti Bank, Lucknow (illustrative), as in A01 and A02; case: Sone Commercial Bank, Ranchi: Manoj, Pallavi, Vikas.
@@ -20,7 +20,7 @@ N002 · First, let us check the homework from last time on coding an even number
 
 N003 · In a six-year time series from two thousand twenty-one to two thousand twenty-six — an even count of six years — what coded X values can you assign so that the sum of X equals zero without using any decimals?
 
-> 1 N: "2021, 2022, 2023, 2024, 2025, 2026 → X = ? (ΣX = 0, no decimals)" · H: 5 s
+> 1 N: "2021, 2022, 2023, 2024, 2025, 2026 → X = ? (ΣX = 0, no decimals)" · H: 8 s
 
 N004 · Place the origin right between the two middle years, two thousand twenty-three and two thousand twenty-four, and step by two half-years at a time: minus five, minus three, minus one, plus one, plus three, plus five. They add neatly to zero, with not a single decimal in sight.
 
@@ -40,15 +40,15 @@ N007 · By the end of this class, you will be able to build a seasonal index, st
 
 ## Seasonal index by simple averages and taking the season out
 
-N008 · Recall from last class that a multiplicative time series blends four pieces: trend, seasonal, cyclical, and irregular. Today we isolate the seasonal piece first.
+N008 · In the last class we split a time series into four pieces: trend, seasonal, cyclical and irregular. Today we begin with the seasonal piece.
 
 > 1 C: heading "1 · Seasonal Index (SI) & Deseasonalising" · "Y = T × S × C × I"
 
-N009 · A seasonal index — SI for short — compares each quarter or month against an ordinary average period set to one hundred. An index of one hundred eighteen means that quarter normally runs eighteen per cent above the overall quarterly average; an index of eighty means it normally runs twenty per cent below.
+N009 · We measure it with a seasonal index, SI. An ordinary quarter is one hundred. If a quarter has an index of one hundred eighteen, it normally runs eighteen per cent above the average. An index of eighty means twenty per cent below.
 
 > 1 C: meaning of SI "SI = 100 (average) · SI = 118 (+18% peak) · SI = 80 (−20% trough)"
 
-N010 · When there is no steep trend distorting the series, the cleanest way to compute seasonal indices is the method of simple averages. Let us run it on Lucknow's two-year table on the board.
+N010 · When the figures are not climbing steeply from year to year, there is a simple way to find it, called the method of simple averages. Let us do it with Lucknow's two years on the board.
 
 > 1 C: Lucknow table — Y1: [80, 100, 120, 100] · Y2: [88, 108, 128, 116]
 
@@ -72,11 +72,11 @@ N015 · On your basic eight-function calculator, one step per line. First quarte
 
 > 1 N: "Q1 SI: 84 ÷ 105 = 0.80 → × 100 = 80.00"
 
-N016 · Second quarter: one hundred four divided by one hundred five equals zero point nine nine zero five; times one hundred equals ninety-nine point zero five.
+N016 · Do the second quarter the same way: one hundred four divided by one hundred five, times one hundred. You get ninety-nine point zero five.
 
 > 1 N: "Q2 SI: 104 ÷ 105 = 0.9905 → × 100 = 99.05"
 
-N017 · Third quarter: one hundred twenty-four divided by one hundred five equals one point one eight one zero; times one hundred equals one hundred eighteen point one zero. Fourth quarter: one hundred eight divided by one hundred five equals one point zero two eight six; times one hundred equals one hundred two point eight six.
+N017 · And the other two come to one hundred eighteen point one zero for the third quarter, and one hundred two point eight six for the fourth.
 
 > 1 N: "Q3 SI = 118.10 · Q4 SI = 102.86"
 
@@ -88,7 +88,7 @@ N019 · Now Alka asks the real question: take the festival season out of that on
 
 > 1 C: formula "Deseasonalised Y = (Actual Y ÷ SI) × 100"
 
-N020 · The most common slip sits here. To take the season out, you always divide by the seasonal index, never multiply. Think why — third quarter is already inflated by the festival, with an index of one hundred eighteen point one zero. If you multiplied, you would blow it up even bigger. Dividing brings it back down to normal ground.
+N020 · This is where most people slip. To take the season out, divide by the index. Do not multiply. The third quarter is already pushed up by the festival. If you multiply, you push it up even more. Dividing brings it back to an ordinary quarter.
 
 > 1 C: trap warning "Take season OUT → DIVIDE by SI (never multiply!)"
 
@@ -96,15 +96,21 @@ N021 · Run it on the basic calculator: one hundred twenty-four divided by one h
 
 > 1 N: "Q3 Deseasonalised: 124 ÷ 118.0952 × 100 = ₹105.00 cr"
 
-N022 · Now check the first quarter too: eighty-four divided by eighty times one hundred equals one hundred five crore rupees. Once Dheeraj strips the festival calendar away, both quarters sit at the same underlying level of one hundred five crore. That forty-eight per cent jump was the festival, not a sudden structural boom.
+N022 · Now the first quarter: eighty-four divided by eighty, times one hundred. Again one hundred five crore. So without the festival, both quarters are at the same level. That forty-eight per cent was the calendar, not growth.
 
 > 1 C: Lucknow verdict "Q1 deseasonalised = ₹105 cr · Q3 deseasonalised = ₹105 cr → Festival lift, not structural boom"
 
-N023 · What when the series has a strong trend as well as seasonality? Then analysts use the ratio-to-moving-average method. The five steps stand on a single summary card: compute four-quarter moving averages, center them with a two-period moving average — called CMA — express each actual figure as a percentage of its CMA, average each quarter across years, and normalise so the four quarters sum to four hundred.
+N023 · But what if the sales are also climbing every year? Then the simple method mixes growth with season, and we use another one, the ratio-to-moving-average method. Its five steps are on the card.
 
 > 1 C: Ratio-to-Moving-Average 5-step card "1. 4-quarter MA → 2. 2-period Centered MA (CMA) → 3. (Actual Y ÷ CMA) × 100 → 4. Average per quarter → 5. Normalise to 400 (or 1,200 for months)"
 
-N024 · That normalization rule applies to every seasonal-index method: four quarterly indices must sum to four hundred, and twelve monthly indices must sum to one thousand two hundred. If raw quarterly indices sum to something else, multiply each raw index by four hundred divided by their actual sum.
+N023a · First, take the average of every four quarters in a row. This is the moving average. It has all four seasons inside it, so the season goes out. But four is an even number, so the middle of four quarters falls between two quarters.
+> 1 C: "Q1 Q2 | Q3 Q4 → the middle falls between Q2 and Q3"
+
+N023b · So we take the average of two such averages, one after the other. Now it sits exactly on one quarter. This is the centred moving average, CMA. Then we see each real figure as a percentage of its CMA, average those for each quarter, and bring the total to four hundred.
+> 1 C: "Centred Moving Average (CMA) → actual ÷ CMA × 100 → average each quarter → total 400"
+
+N024 · That last step is needed in every method. Four quarterly indices must add up to four hundred, and twelve monthly ones to one thousand two hundred. If they do not, multiply each one by four hundred and divide by the total you have.
 
 > 1 C: normalization rule "Adjusted SI = Raw SI × (400 ÷ Sum of Raw SIs) · Monthly: use 1,200"
 
@@ -142,9 +148,9 @@ N032 · Seasonal indices solve that cleanly. To turn an annual target into fair 
 
 > 1 C: formula "Quarterly Quota = (Annual Target ÷ 4) × (SI ÷ 100)"
 
-N033 · Let us build all four quotas for Lucknow's four hundred eighty crore target using our clean seasonal indices of eighty, ninety-five, one hundred twenty, and one hundred five. First, divide four hundred eighty by four — the average quarter is one hundred twenty crore rupees.
+N033 · To keep the sum easy, let us take new, round indices for the coming year: eighty, ninety-five, one hundred twenty and one hundred five. First, four hundred eighty divided by four. An average quarter is one hundred twenty crore rupees.
 
-> 1 N: "Average quarter = 480 ÷ 4 = ₹120 cr · SIs = [80, 95, 120, 105]"
+> 1 N: "Average quarter = 480 ÷ 4 = ₹120 cr · new round indices = [80, 95, 120, 105]"
 
 N034 · Now multiply one hundred twenty by each index divided by one hundred. First quarter: one hundred twenty times eighty divided by one hundred equals ninety-six crore. Second quarter: one hundred twenty times ninety-five divided by one hundred equals one hundred fourteen crore.
 
@@ -176,17 +182,17 @@ N040 · In an additive model, irregular variation is what is left after subtract
 
 > 1 C: formulas "Additive: I = Y − (T + S + C) · Multiplicative: I = Y ÷ (T × S × C)"
 
-N041 · Irregular variation captures sudden, unpredictable one-off shocks — a flash flood shutting branch roads, an unannounced strike, an earthquake, or an overnight policy shock. Because these shocks follow no calendar and no rhythm, you never project irregular variation into future forecasts.
+N041 · It is the sudden shock: a flood that closes the roads, a strike, an earthquake, a policy that changes overnight. It follows no calendar. So we never put it into a forecast.
 
 > 1 C: irregular examples "Floods · Strikes · Earthquakes · Sudden policy shocks → Random, never extrapolated"
 
-N042 · Past papers ask you to separate seasonal, cyclical, and irregular variations on sight. Keep the three clocks apart.
+N042 · Past papers give an example and ask you which kind it is. Look at the clock.
 
 > 1 C: 3-way split "Seasonal: fixed calendar ≤ 1 year · Cyclical: multi-year boom/recession > 1 year · Irregular: sudden random one-off shock"
 
-N043 · Seasonal variation repeats inside one calendar year on a fixed schedule — more heat-stroke visits at a hospital every summer, higher sweet sales every Diwali, or stronger gold-loan demand every harvest quarter. Cyclical variation stretches over several years in economic booms and slowdowns. Irregular variation hits without warning and does not repeat.
+N043 · Seasonal comes back within one year, at the same time: raincoats every monsoon, sweets every Diwali. Cyclical takes several years, when the economy goes up and then slows down. Irregular comes without warning, and it need not come again.
 
-> 1 C: examples "Summer heat-stroke / Diwali sweets = Seasonal · Multi-year recession = Cyclical · Sudden flood/strike = Irregular"
+> 1 C: examples "Monsoon raincoats / Diwali sweets = Seasonal · Multi-year recession = Cyclical · Sudden flood/strike = Irregular"
 
 N044 · Quick check by ear. A hospital sees a sharp rise in heat-stroke patients every May, and a bank sees a sharp rise in retail gift-card purchases every October. Which time-series component do both examples represent?
 
@@ -198,7 +204,7 @@ N045 · Seasonal variation — both repeat on a fixed annual calendar cycle of o
 
 ## Single exponential smoothing
 
-N046 · Now Alka wants a short-term forecast for next month's retail loan logins without keeping ten years of ledgers open on the desk. That is the job of single exponential smoothing.
+N046 · Now a different need. Alka wants a forecast for next month's loan logins only, and she does not want to keep ten years of figures for it. A small formula does this. It is called single exponential smoothing.
 
 > 1 C: heading "4 · Single Exponential Smoothing"
 
@@ -214,7 +220,7 @@ N049 · There is an equivalent error-correction way to read the same formula: st
 
 > 1 C: "Why 'exponential'? Older observations get weights α(1−α), α(1−α)², α(1−α)³... fading geometrically"
 
-N050 · Why is it called exponential smoothing? Because each older period gets multiplied again by one minus alpha, so past observations lose weight geometrically — fast when alpha is large, slowly when alpha is small.
+N050 · Why exponential? Last month's figure gets the biggest share. The month before gets a smaller share, the one before that still smaller. Every step back, the share shrinks by the same proportion.
 
 > 1 V: balance beam — α weight on Latest Actual D_{t−1}, (1 − α) weight on Old Forecast F_{t−1}
 
@@ -384,7 +390,7 @@ N090 · Watch out for the wording trap that associates a big smoothing constant 
 
 N091 · Question five — final check at Ranchi. Manoj compares two deposit-forecast models over two months. Model A had forecast errors of plus four and minus four crore rupees. Model B had forecast errors of plus one and minus seven crore rupees. Both models have a MAD of four crore, so Vikas claims they are equally accurate. Compute MSE for both models and state which model wins on MSE.
 
-> 1 N: "Q5 · Model A errors: +4, −4 · Model B errors: +1, −7 · Both MAD = 4 → Find MSE(A) and MSE(B)" · H: 10 s
+> 1 N: "Q5 · Model A errors: +4, −4 · Model B errors: +1, −7 · Both MAD = 4 → Find MSE(A) and MSE(B)" · H: 20 s
 
 N092 · For Model A: four squared is sixteen, minus four squared is sixteen; sixteen plus sixteen is thirty-two, divided by two gives an MSE of sixteen. For Model B: one squared is one, minus seven squared is forty-nine; one plus forty-nine is fifty, divided by two gives an MSE of twenty-five. Model A wins clearly on MSE — sixteen against twenty-five.
 
@@ -394,21 +400,21 @@ N093 · The common slip here is assuming equal MAD means equal MSE — squaring 
 
 > 1 C: Q5 trap note "MSE squares errors, penalising one large miss far more heavily than MAD"
 
-N094 · Five clean calls at Ranchi — Manoj signs off the ATM cash plan and deposit model with clear eyes.
+N094 · Manoj signs the plan for the ATM cash.
 
 > 1 S: Ranchi team closing the quarterly cash-planning ledger
 
 ## Closing
 
-N095 · Before we close, try a quick recall without peeking at your notes. Name the four main ideas we worked through today to handle seasonality and short-term forecasting.
+N095 · Now without your notes. What must the four quarterly indices add up to? To take the season out, do we divide or multiply? Which alpha gives a smooth line, a small one or a big one? And which error measure punishes one big miss the most?
 
-> 1 C: blank 4-slot recall card · H: 8 s
+> 1 C: "1. Total of four quarterly indices? · 2. Take the season out: ÷ or ×? · 3. Smooth line: small α or big α? · 4. One big miss hurts most in …?" · H: 20 s
 
-N096 · First, the seasonal index — built by simple averages or ratio-to-moving-average, always normalised to four hundred for quarters or one thousand two hundred for months. Second, deseasonalising and quarterly quotas — dividing by the seasonal index to strip the season out, and multiplying by it to build fair quotas in. Third, irregular variation and single exponential smoothing — leaving random one-off shocks out of forecasts, and using a small alpha when you want a smooth line. Fourth, the three forecast error measures — MAD in original units, MSE penalising big misses, and MAPE as a scale-free percentage.
+N096 · Four hundred. We divide to take the season out, and multiply to build a quota. A small alpha is smooth. And MSE punishes the big miss, because it squares it.
 
 > 1 C: reveal all 4 nodes "1. Seasonal Index (400 / 1,200)" · "2. Deseasonalise (÷) & Quotas (×)" · "3. Irregular & Exp. Smoothing" · "4. MAD, MSE & MAPE"
 
-N097 · Tuck our four pocket lines into the front of your notebook. Four quarters total four hundred, twelve months total twelve hundred. Divide to strip the season out, multiply to build the quota in. Small alpha smooths the noise, big alpha chases the latest month. Absolute for MAD, squared for MSE, divided by actual for MAPE.
+N097 · And one thing we never carried into next year: the strike and the flood.
 
 > 1 C: 4-hook summary card
 

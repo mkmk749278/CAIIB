@@ -1,6 +1,6 @@
 # Lesson A23 · Simulation
 
-- Status: **c1.1 (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_A23_r1.md`), corrected by Claude; every sum checked · blind listening r1: 7 / 8 / 9 / 8, fixed; r2 asked
+- Status: **c1.2 LOCKED (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_A23_r1.md`), corrected by Claude; every sum checked · blind listening r1: 7 / 8 / 9 / 8, fixed; r2: 9 / 9 / 9 / 9, fixed
 - Syllabus: A9.1, A9.2 (simulation). Facts with opened sources: `gemini_ABM_SCRIPT_A23_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module A · May / June 2027".
 - Story: Gomti Bank, Lucknow (illustrative), as in A01 and A02; case: Musi Commercial Bank, Warangal: Srinath, Padmaja, Raghuram.
@@ -42,7 +42,7 @@ N007 · Both. It helps trace why a past queue built up, and it forecasts how a n
 
 ## The Five Steps and Random-Number Tags
 
-N008 · To rehearse Farooq's mornings without moving real cash, we use Monte Carlo simulation—a method that feeds random numbers into a probability table to generate artificial days of demand. Let us walk through the five steps, one by one.
+N008 · To rehearse Farooq's mornings without moving real cash, we use Monte Carlo simulation—a method that feeds random numbers into a probability table to generate artificial days of demand. Here are the five steps. Do not learn them now; we will do each one with Farooq's numbers right after.
 
 > 8 N: "Monte Carlo Simulation · 5 Steps"
 
@@ -144,7 +144,7 @@ N031 · Second, a simulation clock can advance in two ways. With fixed time step
 
 > 31 S: Time Advance · Fixed-increment (equal ticks; accuracy tradeoff) vs Next-event / variable (jumps event to event)
 
-N032 · Third, you must set a clear stopping rule: stop after a fixed simulated period such as an eight-hour banking day, stop after a fixed count of customers or trials, or run until the performance average settles into a steady state.
+N032 · Third, you must set a clear stopping rule: stop after a fixed simulated period such as an eight-hour banking day, stop after a fixed count of customers or trials, or run until the average stops moving much, which is called a steady state.
 
 > 32 S: Stopping Rules · Fixed time period (e.g. 8 hrs) · Fixed event/trial count (n) · Steady-state equilibrium
 
