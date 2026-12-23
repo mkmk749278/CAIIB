@@ -268,6 +268,10 @@ N063s · For this a bank writes limits for itself. So much for steel at the most
 
 > 1 C: "Own limits for each sector · Micro: one loan · Macro: the whole portfolio"
 
+N063t · And when a loan shows stress, there are three ways, and the papers call them the three Rs. Rectification: the borrower puts the account in order. Restructuring: he gets easier terms. Recovery: the bank goes for its money.
+
+> 1 C: "Stress → Rectification · Restructuring · Recovery (details in the class on restructuring)"
+
 N063a · For the bank's own investments it is the same. Some in Government bonds, some in company bonds, a little in shares. When one falls, another may stand. The papers call it diversification.
 
 > 1 C: "Government bonds + corporate bonds + shares: diversify the portfolio"

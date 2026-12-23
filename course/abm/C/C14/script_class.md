@@ -277,6 +277,10 @@ N046s · There are eleven terms in all. Four are only for ships: FAS, FOB, CFR a
 
 > 1 C: "11 terms · ships only: FAS FOB CFR CIF · any transport: EXW FCA CPT CIP DAP DPU DDP · least for the seller: EXW · most: DDP"
 
+N046t · In between come five that people mix up. FCA, the seller gives the goods to the buyer's carrier. CPT, he also pays the freight. CIP, he pays the freight and the insurance. DAP, the goods arrive and the buyer unloads them. DPU, the seller unloads them too, and it is the only term where he must.
+
+> 1 C: "FCA Free Carrier · CPT Carriage Paid To · CIP Carriage and Insurance Paid To · DAP Delivered at Place (buyer unloads) · DPU Delivered at Place Unloaded (seller unloads; was DAT)"
+
 N046c · One case. The seller's bank buys his papers without recourse. Then the issuing bank fails and does not pay. Can the seller's bank take the money back from the seller?
 
 > 1 C: "Bought WITHOUT recourse · issuing bank does not pay · back to the seller?" · H: 4 s
