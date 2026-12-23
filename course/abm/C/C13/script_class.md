@@ -446,6 +446,8 @@ N107 · Check yourself: demand bills are purchased and usance bills are discount
 
 > 1 C: "N: '1. Demand=Purchase, Usance=Discount · 2. No Accommodation Bills · 3. >₹250 cr TReDS · 4. Without Recourse'"
 
+> 1 M: centre "Bills Finance and TReDS" · "Bill Types and Discount: NI Act 1881: drawer, drawee, payee; Demand bill purchased, usance bill discounted; Clean vs Documentary, DP vs DA; Discount = FV x Rate x Days/365" · "RBI Bill Prohibitions: Accommodation/kite bills strictly banned (trap); Branch bills stay with recourse; Rediscounting = bank usance only, no services; No Repo using discounted bills" · "TReDS 2026 Directions: PSS Act 2007, MSME sellers only; Buyers > ₹250 crore plus CPSEs (trap); 5 participants including insurers, guarantee trust; Operator net worth ₹25cr by Mar 2028" · "TReDS Mechanics: Buyer-uploaded Factoring Unit = Reverse Factoring; Strictly without recourse to MSME seller; Register receivable assignment with CERSAI; Insurance = no seller charge, no CRM" · "Factoring vs Forfaiting: Factoring covers short-term domestic/export receivables; Forfaiting covers medium-term exports without recourse"
+
 N108 · Next time an MSME customer walks up to your desk holding a long-dated invoice on a large corporate buyer, check whether that buyer is already on TReDS before locking up the borrower's Cash Credit limit.
 
 > 1 C: "N: 'Desk habit: Check TReDS eligibility before blocking Cash Credit limits'"

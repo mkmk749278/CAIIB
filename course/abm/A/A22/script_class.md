@@ -354,6 +354,8 @@ N086 · Because the objective line sixty X plus forty Y now has the same slope a
 
 > 1 G: "Q5 Answer: Multiple optimal solutions along the edge from (20,30) to (40,0)."
 
+> 1 M: centre "Linear Programming Graph" · "Three LP Pieces: Decision variables X, Y >= 0; Objective function Z = profit/cost; Constraints use <= cap, >= floor" · "Plotting and Shading: Put Y=0 for X-intercept (trap); Put X=0 for Y-intercept; Test origin (0,0) to shade" · "Feasible Corners: Optimal sits at feasible corner point; Solve crossing walls for inner corner; Evaluate Z at every corner point; Isoprofit line slides to farthest corner" · "Three Special Outcomes: Multiple optimal when Z parallels wall; Infeasible when shaded regions never overlap; Unbounded when region opens, missing cap" · "Method Boundaries: Graphical method handles 2 variables only (trap); 3+ variables need Simplex method; Assignment problem uses Hungarian method"
+
 N087 · Homework, for the simplex method. Devendra makes ten gold batches and thirty vehicle batches. His legal desk had eighty hours: one hour for a gold batch, two for a vehicle batch. How many legal hours stay unused?
 
 > 1 C: "Homework card (A22): (1) Why can't graphical method solve 4 products (x1, x2, x3, x4)? (2) What happens to a <= constraint when converted into an = equation?"

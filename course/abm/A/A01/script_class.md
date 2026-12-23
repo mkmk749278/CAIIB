@@ -182,3 +182,6 @@ N038 · Secondary data. Somebody else had already collected and published it.
 N039 · So you know what statistics is for, three ways a true figure can fool you, and the words the paper uses. Next class, Alka opens a drawer of loan files, and we turn that pile into one clean table.
 
 > 1 N: "Bridge card — Next Class: A02 | 40 raw loan files on Alka's desk → One clean frequency table, cumulative frequencies, and charts"
+
+> 1 M: centre "Statistics and Data" · "What Statistics Does: Latin status means state facts; Collect, organise, present, analyse, interpret; Descriptive summarises observed sample data; Inferential predicts the whole population" · "Three Data Traps: Outlier pulls average off centre; Percentage without base misleads (trap); Convenience sample hides quiet customers" · "Four Limitations: Studies aggregates, never one case; Needs numbers, misses pure feelings; True on average, not always; Never self-explanatory, easily misused" · "Population vs Sample: Population = whole group, gives Parameter; Sample = part, gives Statistic (trap); P for Population and Parameter; S for Sample and Statistic" · "Data Sources: Primary = collected fresh first-hand; Secondary = already collected and published" · "Attribute vs Variate: Attribute = non-numeric quality or label; Discrete variate = counted whole numbers; Continuous variate = measured any fraction"
+

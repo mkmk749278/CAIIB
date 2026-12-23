@@ -275,6 +275,7 @@ N065 · Twenty-one days, and then fifteen. The Managing Director. And twenty-fiv
 N074 · Now think of the other shop. Sadanand is honest, and his customers will come back if he can open again. What can the bank do for him? And if he cannot be saved, which courts and laws does the bank have?
 
 
+> 1 M: centre "Wilful and Large Defaulters" · "Five Wilful Acts: Can pay but refuses to pay; Diversion inside business without approval; Siphoning money completely outside business; Selling charged security, withholding promised equity" · "Three Threshold Amounts: Wilful defaulter = ₹25 lakh and above; Large defaulter = ₹1 crore+ suit/D/L (trap); Non-cooperative ₹5 crore removed Jul 2024" · "Two-Committee Process: Identification Committee: WTD + 2 seniors; Review Committee: MD + 2 independent directors; Finish within 6 months of NPA date; 21d show-cause reply, 15d Review + hearing" · "Penalties and Cooling: No credit for 1 year post-removal; No new venture credit for 5 years; No restructuring unless old promoters exit; Remove in 30d if dues <₹25 lakh" · "Compromise and Persons: Compromise removes name on full payment (trap); Independent/nominee director safe if objection recorded; Guarantor liable immediately, can be wilful too"
 > 1 C: "Homework: Sadanand: can the loan be repaired? If not, which courts and laws?" · H: 2 s
 N075 · Vaishali locks away one file and keeps the other one open. That second shop can still be saved, and next time we see how.
 

@@ -84,7 +84,7 @@ N012 · Group those one-off exclusions in two quick threes. First, one-off gains
 N013 · We strip them out because they do not come from running the bank every day, so they tell you nothing about day-to-day operational scale.
 > 1 N: "one-off items ≠ size of the everyday business" [F4]
 
-N014 · Try one on your calculator in two short steps, and Your calculator, your pace; pause whenever you need to. First, the add-back side: net profit is one hundred and twenty crore, provisions and contingencies are ninety crore, and operating expenses are two hundred and fifty crore.
+N014 · Try one on your calculator in two short steps, at your own pace; pause whenever you need to. First, the add-back side: net profit is one hundred and twenty crore, provisions and contingencies are ninety crore, and operating expenses are two hundred and fifty crore.
 > 1 S: try card "net profit 120 · provisions 90 · operating expenses 250 · building sale 15 · H-T-M bonds sale 25 · write-back 10 · gross income?" · H: 30 s
 
 N014a · Now the three one-offs sitting inside income to subtract: fifteen crore profit from selling an old building, twenty-five crore from selling held-to-maturity bonds, and ten crore of last year's provision written back. What is the gross income?

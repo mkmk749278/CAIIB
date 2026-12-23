@@ -176,7 +176,7 @@ N038 · Cumulatively from day one. The tolerance limit always applies to the net
 > [N | Reveal: Cumulative negative mismatch from day 1 | F9]
 
 
-N039a · Try a quick cumulative sum, and feel free to Give the keys a go yourself before I go on. Next day has outflows of three hundred crore and a gap of minus twelve crore; days two to seven have outflows of nine hundred crore and a gap of minus eighty-four crore. Is the seven-day cumulative mismatch within the ten percent cap?
+N039a · Try a quick cumulative sum, and give the keys a go yourself before I go on. Next day has outflows of three hundred crore and a gap of minus twelve crore; days two to seven have outflows of nine hundred crore and a gap of minus eighty-four crore. Is the seven-day cumulative mismatch within the ten percent cap?
 > 1 S: check "next day 300 out, −12 · days 2–7 900 out, −84 · within 10 %?" · H: 12 s
 
 N039b · Yes, it sits inside the cap. Add the crore gaps first: twelve plus eighty-four gives ninety-six crore. Add the crore outflows: three hundred plus nine hundred gives one thousand two hundred crore. Ninety-six divided by one thousand two hundred is eight percent, safely under ten percent. Always add the crore gaps and crore outflows, never the two percentages.
@@ -371,7 +371,7 @@ N072d · Question five, no options, and feel free to pause for the sum. Day one 
 N072e · Eleven percent, breaching the ten percent two-to-seven-day cap by one percentage point. Cumulative negative mismatch is sixteen plus ninety-four, or one hundred and ten crore, divided by cumulative outflows of one thousand crore, giving eleven percent.
 > 1 N: "110 ÷ 1,000 = 11 % ✗"
 
-N072f · Question six, branch case, and Think it through; the pause button is yours. Is it within RBI's inter-bank liability cap?
+N072f · Question six, a branch case. A bank has a Net Worth of five hundred crore and a CRAR of twelve percent. It has borrowed one thousand two hundred crore from other domestic banks, and two hundred crore more through collateralised TREPS. Is it within RBI's inter-bank liability cap? Think it through; the pause button is yours.
 > 1 S: "Q6: NW 500 · CRAR 12 % · IBL 1,200 + TREPS 200" · H: 15 s
 
 N072g · Yes. Because CRAR is at or above eleven point two five percent, the ceiling is three hundred percent of Net Worth, or one thousand five hundred crore. Collateralised TREPS is excluded, leaving one thousand two hundred crore safely inside the cap.

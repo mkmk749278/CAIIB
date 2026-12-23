@@ -432,6 +432,8 @@ N115 · Three years. Twelve years. Section twenty-five, sub-section three of the
 
 > 1 C: "3 years (DPN) · 12 years (Mortgage) · Contract Act s. 25(3) · 30 days (RBI deed release)"
 
+> 1 M: centre "Loan Docs and Guarantors" · "Core Loan Documents: Sanction letter alone never proves debt; Cash credit: DPN + Letter of Continuity; Term loan needs Term Loan Agreement" · "Stamps and Deed Return: Stamp Act S.35 bars unstamped evidence; DPN/bill cannot be cured by penalty (trap); Return personal property deeds within 30 days; Delay ₹5,000/day, lost deeds get 60 days" · "Limitation Act Clocks: Time-barred stops suit, never wipes debt; DPN = 3 years from note date; Mortgage = 12 years from due date; Guarantee = 3 years from demand refusal" · "Restarting Limitation: S.18 AOD signed before 3 years expire; S.19 part-payment signed by borrower (trap); Clock restarts from signature/payment date; Expired debt needs Contract Act S.25(3) promise" · "Guarantor Liability: Contract Act S.126: creditor, debtor, surety; S.128 liability is co-extensive with borrower; Continuing guarantee notice stops future draws only" · "Discharge and Rights: Variance, release, time-agreement discharge surety; S.137 mere forbearance never discharges surety; Lost security discharges up to its value; Rights: Subrogation, Indemnity, Equal co-surety share"
+
 N116 · At your branch tomorrow, open one live loan file. Look at the date on its promissory note or its last acknowledgement, and see how much of the three years is left.
 
 > 1 N: "Desk habit: check one live file's DPN / AOD date against 3 years"

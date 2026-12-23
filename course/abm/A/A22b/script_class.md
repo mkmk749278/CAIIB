@@ -286,6 +286,8 @@ N069 · That closes our linear programming pair. Before we move to simulation in
 
 > 1 C: "Homework card (A22b): Entering column has a1 = -2 (RHS = 40) and a2 = +5 (RHS = 100). Which row leaves, and what is the minimum ratio?"
 
+> 1 M: centre "Simplex Method" · "Standard Form: <= adds slack S, profit 0; >= subtracts surplus, adds artificial variable; = constraint adds artificial variable; Initial table starts at origin (0,0)" · "Entering Variable: Z-C row, most negative enters; Z-C optimal when all >= 0; C-Z row, largest positive enters; C-Z optimal when all <= 0" · "Leaving Row Ratio: Ratio = RHS / positive key entry; Smallest positive ratio leaves basis; Skip zero or negative entries (trap); All entries <= 0 means unbounded" · "Pivot and Update: New pivot row = Old / pivot; Other row = Old minus coeff*new; Zero out rest of key column" · "Optimal and Shadow Price: Shadow price sits under slack column; Extra profit per extra resource unit (trap); Unused resource gives zero shadow price"
+
 N070 · In a simplex maximisation table where the entering column has entries minus two with right hand side forty, and plus five with right hand side one hundred, which row leaves the basis and what is the minimum ratio?
 
 > 1 C: "Keep homework card visible."

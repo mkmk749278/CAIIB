@@ -342,6 +342,7 @@ N100 · She saw how job analysis splits into two papers — job description for 
 
 N101 · And whenever clarity broke down, she could name every pressure across Pareek's ten stresses: I don't know, they pull me two ways, too much or too little, and I am shrinking.
 > 1 N: Recap visual: Four stress groups
+> 1 M: centre "Job and Role Analysis" · "Four Basic Terms: Task = single unit of work; Position = tasks of one person; Job = group of similar positions; Role = expected behaviour in position" · "Job Analysis Outputs: Job Description = duties of job; Job Specification = skills of person; Salary/benefits sit outside JD and JS (trap)" · "Four Data Methods: Observation of employee at work; Interview with job holder or boss; Structured questionnaire across branches; Outside specialists or HR consultants" · "Role Set and RAT: Role Set = people linked to role; Dayal-Thomas 4-step Role Analysis Technique; Purpose, activities, mutual expectations, role profile" · "Pareek 10 Role Stresses: Clarity = Role Ambiguity; Conflict = REC, Inter-Role, Self-Role Distance (trap); Load = Overload, Resource, Personal Inadequacy; Growth = Erosion, Stagnation, Role Isolation"
 
 N102 · By Friday evening, Nandita, Prabhakar, Smita, Ajay, and Tejas sign a one-page role profile, and the branch finally breathes easy.
 > 1 N: Closing bridge to B10: Job Evaluation & Compensation

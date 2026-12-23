@@ -447,6 +447,8 @@ N089 · Second is the KMV model, built on Robert Merton's nineteen seventy-four 
 N090 · Using share-price value and volatility, KMV calculates Distance to Default and maps it to an Expected Default Frequency, EDF, measuring how far firm asset value sits above the debt threshold, called the default point, where default triggers.
 > 1 N: "Default if asset value < default point" [F34]
 
+N090a · A fourth name sometimes stands in the options: CreditRisk Plus, from Credit Suisse, in nineteen ninety-seven. It looks only at default, like an insurance company counts accidents. Downgrades do not interest it.
+> 1 C: "CreditRisk+ · Credit Suisse 1997 · default only"
 
 N091 · Third is Edward Altman's Zed-score from nineteen sixty-eight, a multiple discriminant analysis statistical model built for listed manufacturing companies.
 > 1 S: Zed-score thermometer with three coloured zones [F35, F37]

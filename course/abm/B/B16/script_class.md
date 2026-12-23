@@ -302,6 +302,8 @@ N070 · And behind all of it sit the records: one login last time, and today wha
 
 > 1 N: "Arc 7 — HRIS, HRMS, e-HRM, HR audit, SECI, analytics"
 
+> 1 M: centre "HR Audit, KM, Analytics" · "HR Research and Audit: HR Audit is voluntary diagnostic check; Comparative, Outside Authority, Statistical approaches; Compliance and MBO audit approaches" · "Knowledge Management: Polanyi: Explicit written vs Tacit personal; Chief Knowledge Officer leads KM; People, Process, Tech, Structure, Culture (trap)" · "Nonaka-Takeuchi SECI: Socialisation = Tacit to Tacit; Externalisation = Tacit to Explicit; Combination = Explicit to Explicit; Internalisation = Explicit to Tacit" · "Tech in Training: Enterprise LMS = platform and tracking (trap); WBT, VILT, VR = training content; Kirkpatrick 4 levels evaluate training" · "HR Analytics Tiers: Descriptive shows what happened in past; Diagnostic explains why it happened; Predictive forecasts what will happen next; Prescriptive recommends what action to take" · "Two Exam Formulas: Attrition = (Exits/Avg Strength) x 100; Training ROI = ((Benefit-Cost)/Cost) x 100"
+
 N071 · Close your Module B notebook. Next time a stranger walks into the branch and asks the bank for money, and Module C begins.
 
 > 1 N: "Next Module Card — Module C: Credit Management — 'A stranger walks into the branch and asks the bank for money'"

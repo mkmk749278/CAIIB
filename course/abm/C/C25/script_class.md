@@ -310,6 +310,7 @@ N086 · Now from memory. A cash credit skips one SMA step. Which one? What must 
 
 N086a · SMA zero. All the arrears, in all his loans. And forty per cent on the covered part, one hundred on the rest.
 > 1 C: "SMA-0 · all arrears, all facilities · 40 % and 100 %"
+> 1 M: centre "SMA, NPA, and Provisions" · "SMA Warning Buckets: Day-end overdue: SMA-0 1-30 days; SMA-1 31-60 days, SMA-2 61-90 days; Cash credit skips SMA-0 completely (trap)" · "NPA Triggers: Term loan/bill overdue >90 days; CC out of order for 90 days; Unrenewed limit past 180 days; Farm: 2 short crop, 1 long crop" · "Borrower-Wise and Upgrade: Borrower-wise: one bad loan taints all; Upgrade needs all arrears cleared (trap); NPA interest counted on cash basis only" · "Standard Asset Provisions: Farm, home, micro/small = 0.25%; CRE 1%, Residential Housing CRE 0.75%; Other standard loans = 0.40%" · "NPA Provision Rates: Sub-standard <=12m: 15% secured, 25% unsecured; Unsecured infra escrow = 20%; Doubtful secured: D1=25%, D2=40%, D3=100%; Doubtful unsecured and Loss = 100%" · "Erosion, ECGC, and PCR: Security <50% Doubtful, <10% Loss; ECGC/CGTMSE applies after deducting security; PCR = Provisions/Gross NPA, no RBI floor; ECL framework starts 1 April 2027"
 
 N087 · Now a harder question. All these borrowers were unlucky or slow. What if a man has the money and simply does not pay? Or what if he took our loan and quietly bought flats with it?
 

@@ -285,6 +285,7 @@ N073 · Now from memory. What is the difference between bankruptcy and liquidati
 
 N073a · Bankruptcy is for a person or a firm, and liquidation is for a company. The NCLT, and then the NCLAT. Thirty days, and fifteen more for a good reason.
 > 1 C: "Person or firm · company · NCLT → NCLAT · 30 + 15 days"
+> 1 M: centre "IBC Framework 2026" · "Three Distinct Words: Insolvency = unable to pay debts due; Bankruptcy = individuals and partnership firms (trap); Liquidation = closing and selling a company" · "Scope and Threshold: IBC 2016 overrides conflicting laws; Default threshold ₹1 crore (Mar 2020); Excludes banks, insurers, NBFCs unless notified" · "IBC Institutions: Information Utility NeSL record proves default; NCLT for companies/LLPs, DRT for individuals; IBBI regulator (10 members), IP runs case" · "Appeals and Timelines: NCLT to NCLAT: 30d+15d, decide 3 months; NCLAT to Supreme Court: 45d + 15d; Supreme Court hears question of law only" · "Control and 2026 Guarantors: Admission suspends board, creditor-in-control; Company guarantor case goes to same NCLT; May 2026 ends guarantor interim moratorium (trap); RP report 21 days, fast-track closed"
 
 N074 · Now think of the mill. The case is admitted, and the professional has the keys. Who will decide its future? How many days do they have? And what about a bank that does not agree?
 

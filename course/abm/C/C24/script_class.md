@@ -315,6 +315,7 @@ N089 · Now from memory. Which is funded, the CDS or the Credit-Linked Note? How
 
 N089a · The Credit-Linked Note. All four. And the ninth, the sixteenth, the twenty-third, and the last day of the month.
 > 1 C: "CLN · all four · 9th, 16th, 23rd, last day"
+> 1 M: centre "Derivatives and Credit Bureaus" · "Credit Default Swap: Transfers default risk without selling bond; CDS is unfunded, pays quarterly premium; Cash, physical, or auction settlement; Report OTC deals to CCIL in 30m" · "RBI CDS Rules: Rated rupee bonds and money-market paper; SFBs, PBs, LABs, RRBs cannot market-make; Individuals barred, small firm hedges only" · "CLN and TRS: CLN is funded upfront by investor (trap); TRS transfers default plus price risk; CDS ignores interest-rate price drops" · "Credit Bureaus (CICs): CIC Act 2005, join all 4 bureaus; CIBIL, Equifax, Experian, CRIF High Mark; Join cap ₹10,000, annual cap ₹5,000; Report 9th, 16th, 23rd, month-end (trap)" · "CIC Disputes and Rules: Resolve in 30d (21d bank, 9d CIC); Late ₹100/day, pay within 5 working days; Never reject first-time borrower without history" · "CRILC and LEI: CRILC: ₹5 crore+, monthly + Friday default; LEI: 20-char code for ₹5 crore+ non-individuals; Count fund plus non-fund limits together; No renewal without LEI, PSUs need LEI"
 
 N090 · Now, Sahyadri. Suppose it misses an instalment with us also. What do we call that loan after thirty days? After sixty? And on which day does it become a bad loan?
 

@@ -645,6 +645,8 @@ N147 · Check yourself: strip intangibles, fictitious assets, and revaluation re
 
 > 147 N: "1. TNW · 2. Adjusted NWC · 3. Core EBITDA · 4. Cash Accruals"
 
+> 1 M: centre "Balance Sheet and P&L" · "Schedule III Current Rule: Current = within 12 months or cycle; Unclear operating cycle defaults to 12 months; Capital advances, DTA/DTL are non-current; Contingent liabilities sit in notes only" · "Tangible Net Worth: TNW = Capital + Free Reserves; Deduct goodwill and preliminary expenses; Exclude Revaluation Reserve from TNW (trap); Quasi-Equity needs signed subordination letter" · "Adjusted NWC: Drop debtors overdue past 6 months; Add 12-month term-loan instalments to CL (trap); Cash Credit is a current liability; NWC Ratio = NWC / Current Assets" · "P&L Ladder: Sales minus COGS equals Gross Profit; EBITDA sits before depreciation and interest; Depreciation uses Straight-Line or WDV method; EBIT-Interest=PBT, PBT-Tax=PAT" · "Core EBITDA and Cash: Core EBITDA strips one-off Other Income; Cash Accruals = PAT + Depreciation"
+
 N148 · Next time a borrower's balance sheet lands on your branch desk, pick up a red pencil and scan those four lines before you glance at the grand total.
 
 > 148 N: "Desk habit: Check those 4 lines before the totals"

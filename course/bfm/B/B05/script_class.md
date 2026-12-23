@@ -102,6 +102,9 @@ N018a · Two smaller ones to know. If two banks buy each other's capital, no new
 N019 · Revaluation reserves on bank premises are another favourite question: upward gains on a building can count, but after a fifty-five per cent discount, so forty-five per cent counts, provided two independent valuers assess the property at least once every three years. The bank may place the qualifying portion in common equity or Tier Two.
 > 1 S: a branch building with a price tag rising · 2 C: rule card "property revaluation: 55 % discount → 45 % counts · 2 valuers, every 3 years · C-E-T 1 or Tier 2, bank's choice" [F4] · 3 B: circle "discount"
 
+N019a · One small brother of it: a bank with branches abroad keeps a Foreign Currency Translation Reserve, FCTR, for the rate differences in their accounts. It counts as common equity after a twenty-five percent discount, so seventy-five percent counts.
+> 1 C: "Revaluation reserve 55 % off · FCTR 25 % off" [CA25: CET1 elements]
+
 N020 · That fifty-five per cent discount came up in December twenty twenty-six. Watch the wording closely: a fifty-five per cent discount means forty-five per cent counts.
 > 1 C: past-exam tag "Dec 2026 · revaluation · 55 % discount" · 2 C: trap card "55 % counts ✗ · 45 % counts ✓"
 

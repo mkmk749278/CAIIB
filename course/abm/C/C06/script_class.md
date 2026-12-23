@@ -338,6 +338,8 @@ N076 · For a company, financing. For a bank, operating. And the last one means 
 
 > 1 G: "Company: Financing · Bank: Operating · Use > money in → diversion of short-term funds"
 
+> 1 M: centre "Cash and Funds Flow" · "Cash Flow Structure: 3 heads: Operating, Investing, Financing; Cash equivalents mature within 3 months; Non-cash items stay in notes only; Ind AS-7 includes overdraft, AS-3 excludes" · "Indirect Operating Cash: Start with Net Profit, add Depreciation; Add Interest Paid, deduct Interest Received; Current Assets up deduct, Liabilities up add" · "Company vs Bank Heads: Dividends paid = Financing for all; Company interest paid = Financing head; Bank interest paid/received = Operating (trap); Bank dividend received = Operating head" · "Funds Flow Statement: Needs 2 balance sheets plus P&L; Funds mean Net Working Capital change; Long-term uses > sources = diversion (trap); Short-term money diverted to fixed assets"
+
 N080 · One question to take home. All this is about last year. But the loan is for next year. How does a banker test figures that have not happened yet?
 
 > 1 C: "HOMEWORK: 'Historical statements tell you what happened last year — how do bankers rearrange statements and test a borrower's future financial projections?'"

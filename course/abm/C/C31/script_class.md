@@ -272,6 +272,8 @@ N075 · Costs. Then workers for twenty-four months, with the secured banks. Othe
 
 > 1 C: "a costs · b workmen 24 m + secured · c employees 12 m · d unsecured financial · e government 2 y + shortfall · f others · g preference · h equity"
 
+> 1 M: centre "Liquidation and Pre-Pack" · "Liquidation Triggers: 330d expiry, rejected plan, 66% CoC, breach; May 2026 allows one 120d reopen (66%); IBBI names new liquidator in 10d (trap); 180d+90d sell, PF/pension/gratuity excluded" · "Secured Creditor Choice: Relinquish to pool or realise outside; Notify outside sale within 14 days; Joint charge needs 66% by value" · "Section 53 Waterfall (a-d): a = CIRP and liquidation costs; b = Workmen 24m + relinquished secured; c = Other employees 12 months (trap); d = Unsecured financial + uncovered shortfall" · "Section 53 Waterfall (e-h): e = Govt 2yrs + outside-sale shortfall; Statutory tax first charge stays at e; f = Other dues, suppliers, older taxes; g = Preference, h = Equity last" · "Pre-Pack (PPIRP): MSMEs, default >=₹10 lakh, 3-yr gap; Special resolution + 51% lenders (May 2026); 120 days (90 CoC, 30 NCLT), fixed; Debtor in control, haircut invites rival bids"
+
 ## The end of Module C
 
 N080 · In the evening Vaishali puts the foundry's file on the shelf. Beside it is a thin old folder. Sarang Pumps, the first one that Omkar opened in this module.

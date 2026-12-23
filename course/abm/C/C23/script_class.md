@@ -362,6 +362,8 @@ N098 · Financial, business, management and facility. Obligor for the borrower, 
 
 > 1 G: "4 Pillars: Financial · Business/Industry · Management · Facility/Security"
 
+> 1 M: centre "Internal and External Ratings" · "Internal vs External: Rating = opinion, never a guarantee; Internal sets sanction authority, rate, monitoring; External sets regulatory capital risk weight; Internal = Point-in-Time, External = Through-the-Cycle" · "Internal Rating Sheet: 4 heads: Financial, Business, Management, Facility; Interest rate is never an input (trap); Rating Migration Matrix estimates annual PD" · "Famous Scoring Models: Altman Z-score: <1.81 distress, >2.99 safe; 1.81 to 2.99 = grey zone; CAMELS rates banks, S = Systems India" · "Two-Dimensional Rating: Obligor Rating = borrower PD; Facility Rating = loan LGD; Extra collateral lifts Facility, not Obligor (trap)" · "External ECAIs and Grades: SEBI-registered, RBI-approved = 7 Indian ECAIs; Foreign: Fitch, Moody's, S&P, CareEdge Global; BBB- and above = investment grade; Short-term scale runs A1+ to A4, D" · "Risk Weights: AAA=20%, AA=30%, A=50%, BBB=100%; BB and below = 150% risk weight; Unrated >₹200 crore = 150% weight; Dropped rating >₹100 crore = 150% weight"
+
 N100 · Now think about this. A bank likes a customer and wants to keep his loan, but it does not want all the risk. Can it pass on only the risk, to somebody else? And who keeps the record of how you and I repaid all our old loans?
 
 > 1 H: 3 s · C: "Homework for C24: Transferring credit risk without selling the loan & credit bureau checks"

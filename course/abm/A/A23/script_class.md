@@ -212,6 +212,8 @@ N047 · Here they are: for zero zero to nine nine tags, each row ends one below 
 
 > 47 S: 4 Pillars · 00–19 = 20 nums · Short run wanders · Tests policy (no optimum) · Fixed vs next-event clock
 
+> 1 M: centre "Monte Carlo Simulation" · "Deterministic vs Stochastic: Linear programming is deterministic, optimises; Simulation is stochastic, tests what-if plans; Simulation never guarantees mathematical optimum (trap)" · "Monte Carlo Steps: List outcomes and past probabilities; Build cumulative probability column; Assign random-number tag intervals; Draw random numbers and simulate days" · "Random Number Tags: 00-99 table ends 1 below cumulative; 20% gets 00-19, not 00-20 (trap); Next row starts at prior cumulative" · "Run Length and Inputs: Short runs wander from expected value; Long runs settle near true mean; Controllable inputs = stock we decide; Uncontrollable inputs = random customer demand" · "Clock and Stopping: Fixed-time clock steps at equal gaps; Next-event clock jumps event to event; Stop by period, trials, or steady state"
+
 N048 · Here is one quick homework problem for your Module A revision. In a zero zero to nine nine random-number table, if an event has a probability of zero point one five and the previous cumulative probability was zero point four zero, what exact two-digit random-number interval do you assign to this event?
 
 > 48 S: A23 Homework · 00–99 table · Prior Cum P = 0.40, Event P = 0.15 · Find exact 2-digit interval

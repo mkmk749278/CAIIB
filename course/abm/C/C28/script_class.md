@@ -302,6 +302,8 @@ N075 · And it is a must when one buyer was called and all lenders together have
 
 > 1 C: "Bilateral + ₹100 crore of all lenders · or joint exit under an ICA"
 
+> 1 M: centre "Selling Stressed Loans" · "Buyers and True Sale: Stressed loans include NPA and SMA; Buyers: ARCs, banks, NBFCs, S.29A barred; True sale by assignment/novation, no buyback; No fresh loan for 12 months" · "Security Receipts (SRs): ARC issues trust SRs, 5-8 yr recovery; Unpaid after period = 100% loss provision; Book at lower of NAV or NBV; NBV = Outstanding minus Provisions held" · "Profit and Loss Rules: Loss below NBV hits profit immediately; ARC profit = Cash minus NBV (trap); Cash < NBV means zero profit today; Bank/NBFC buyer must pay 100% cash" · "Govt-Guaranteed SRs: Full excess over NBV booked as profit; Non-cash excess deducted from CET-1; No dividend paid from non-cash excess" · "Swiss Challenge Auction: Minimum mark-up = 5%-15% of base; Mandatory bilateral >=₹100 crore all lenders (trap); Mandatory on ICA 75%/60% joint exit; >=₹100 crore sale needs 2 valuations"
+
 N077 · Now a question to take home. In the newspaper you read that one company is insolvent, and that one man is bankrupt. Is it the same thing?
 
 > 1 C: "Homework: insolvent and bankrupt: the same?" · H: 2 s

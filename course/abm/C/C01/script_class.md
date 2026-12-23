@@ -503,6 +503,8 @@ N117 · Back at Bhima Bank in Kolhapur, Omkar closes the day with Sarang Pumps' 
 
 > 1 S: Key takeaway: Cash flow & purpose first · Security is the safety net
 
+> 1 M: centre "Principles of Sound Lending" · "Role of Credit: Financial intermediation moves savings to borrowers; Non-productive credit causes inflationary pressure (trap); Credit risk is internal plus external" · "Banking History Milestones: 1967 Social Control, Jul 1969 14 banks; Dec 1969 Lead Bank by Gadgil, Nariman; Aug 1975 Tandon need-based, 1980 6 banks; Dec 1980 Chore, 1991/98 Narasimham consolidation" · "Recovery Laws: DRT 1993 and SARFAESI Act 2002; IBC May 2016 brought creditor-in-control regime" · "Six Cardinal Principles: Safety first, Liquidity second, Profitability third; Purpose fourth means productive, never speculative; Diversification fifth spreads sector concentration risk; Security sixth is fallback cushion only (trap)" · "Five Cs and Appraisal: Classic 3 Cs = Character, Capacity, Capital; Plus Collateral and external Conditions; Independent appraisal never trusts borrower consultant"
+
 N118 · Before our next class, take one question home with you: once you know the principles of lending, how do legal borrower types — a sole proprietor, a partnership, a limited liability partnership, a company, or a trust — change the way a bank lends?
 
 > 1 S: Homework for C02: How do legal borrower types change the way a bank lends?

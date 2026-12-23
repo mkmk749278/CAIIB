@@ -414,6 +414,8 @@ N096 · Four hundred. We divide to take the season out, and multiply to build a 
 
 > 1 C: reveal all 4 nodes "1. Seasonal Index (400 / 1,200)" · "2. Deseasonalise (÷) & Quotas (×)" · "3. Irregular & Exp. Smoothing" · "4. MAD, MSE & MAPE"
 
+> 1 M: centre "Seasonality and Smoothing" · "Seasonal Index Rules: Simple averages vs ratio-to-moving-average CMA; 4 quarters sum to 400; 12 months sum to 1200; Scale by 400 / raw sum" · "Deseasonalise vs Quota: Deseasonalise = Actual / SI x 100; Multiplying instead of dividing (trap); Quarterly quota = Avg quarter x SI/100" · "Time-Series Components: Seasonal repeats within one calendar year; Cyclical swings span several years; Irregular = strike/flood, never project; Additive subtracts, multiplicative divides by TxSxC" · "Exponential Smoothing: Next F = alpha*D + (1-alpha)*F; Error form = F + alpha(D-F); Alpha lies in (0, 1]; Small alpha = smoother line (trap)" · "Forecast Error Measures: Forecast error e = Actual - Forecast; MAD = average of absolute errors; MSE = average of squared errors; MAPE = avg(|e|/Actual)%, breaks at zero"
+
 N097 · And keep one last rule: a strike or a flood of this year never goes into next year's target.
 
 > 1 C: 4-hook summary card

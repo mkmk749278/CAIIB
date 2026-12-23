@@ -252,6 +252,7 @@ N054 · Now from memory. From what amount does the DRT take a case? After how ma
 
 N054a · Twenty lakh rupees. One hundred eighty days, from the end of the Review Period. And three hundred sixty-five days, from its start.
 > 1 C: "₹20 lakh · 180 days from the END · 365 days from the START"
+> 1 M: centre "Recovery and Restructuring" · "Recovery Forums: Civil Lok Adalat up to ₹20 lakh; DRT Lok Adalat from ₹10 lakh; DRT ₹20 lakh+, DRAT appeal 30 days; SARFAESI skips court, bars farm, <=1L, <20%" · "Compromise and Write-Off: Compromise/OTS paid within 3 months (trap); Above 3 months counts as restructuring; 12-month cooling period, higher authority approves; Technical write-off keeps recovery alive, net unchanged" · "Restructuring Rules: Calamity relief: <=30d late, act within 45d; Standard loan drops to sub-standard on restructuring; Upgrade: 1yr clean, >=₹25cr needs 10% repaid; MSME scheme Mar 2016 up to ₹25cr" · "Stressed Assets Calendar: 7 Jun 2019 / 2025 RBI Directions; 30-day Review Period and ICA signing; ICA binds at 75% value, 60% number; Dissenting lender gets at least liquidation value" · "ICE and Extra Provisions: ICE: >=₹100cr 1 ECAI, >=₹500cr 2, >=RP4; Extra provision applies for >=₹1,500 crore; +20% 180d post-Review, +15% 365d default (trap); IBC reverses 50% filing, 50% admission"
 
 N064 · Now think about this. A bank is tired of a bad loan. It does not want courts, meetings and calendars. Can it sell the loan to somebody? Who will buy it, and how will he pay?
 

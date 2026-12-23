@@ -89,7 +89,7 @@ N014 · Two quick tie-break rules on ratings. A plus or a minus does not change 
 N014a · For short-term facilities of one year or less, you do not have to learn new numbers: the short-term ladder uses the exact same five weights, twenty, thirty, fifty, one hundred, and one hundred and fifty, mapped to A one plus, A one, A two, A three, and below A three. One exam favourite: cash credit always uses the long-term rating, even though it is renewed every year.
 > 1 S: a second ladder "A1+ 20 · A1 30 · A2 50 · A3 100 · A4 & D 150 · unrated 100" · 2 C: card "cash credit → long-term rating" [F8, F10]
 
-N015 · Try one on your calculator, and feel free to Run the keys once on your own; I can wait if you pause. A loan of two hundred crore to a company rated double A. Work out its risk-weighted assets, and the capital needed at the nine percent minimum. This kind of sum, turning a top-rated corporate loan into capital, appeared in June twenty twenty-six.
+N015 · Try one on your calculator, and run the keys once on your own; I can wait if you pause. A loan of two hundred crore to a company rated double A. Work out its risk-weighted assets, and the capital needed at the nine percent minimum. This kind of sum, turning a top-rated corporate loan into capital, appeared in June twenty twenty-six.
 > 1 S: try card "₹200 cr · AA · R-W-A? · capital at 9 %?" · 2 C: past-exam tag "Jun 2026 · AAA 20 % → capital" · H: 12 s
 
 N016 · Check your figure. Double A carries thirty percent, so two hundred times zero point three gives sixty crore of risk-weighted assets. Then sixty times nine percent, zero point zero nine, gives five point four crore of capital.

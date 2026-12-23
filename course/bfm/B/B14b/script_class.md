@@ -155,6 +155,14 @@ N026c · Keep the contrast sharp: a one-year-plus loan to a financial institutio
 N027 · Do not miss off-balance-sheet exposures: irrevocable or conditionally revocable credit and liquidity facilities carry five percent RSF, while trade-finance guarantees and letters of credit carry three percent.
 > [S | OBS RSF Card: Credit/Liquidity facilities = 5%; Trade-finance LCs/Guarantees = 3% | F8]
 
+N027a · And a credit line that the bank may cancel at any time, without a reason? You might expect zero. Here it is five percent too.
+> 1 C: trap card "Cancellable line = 0 ✗ · 5 % ✓ (NSFR)" [ALM25 para 238]
+
+N027b · Two more surprises carry the full one hundred percent. One: restructured loans, even if the bank still calls them standard, when they need extra provision or a higher risk weight. Two: assets that are pledged for a year or longer, because the bank cannot use them.
+> 1 C: "100 % RSF: standard restructured loans with extra provision or risk weight · assets encumbered 1 year or more" [ALM25 para 237]
+
+N027c · What if the asset is pledged for a shorter time? Below six months, you treat it as if it were free. From six months up to a year, it gets at least fifty percent.
+> 1 S: a small ladder "pledged < 6 months: as free · 6 months to < 1 year: at least 50 % · 1 year or more: 100 %" [ALM25 para 235]
 
 N028 · Just listen along to a quick worked sum so you see how both sides fit together, no calculator needed yet. On liabilities: two hundred crore capital at one hundred percent, five hundred crore stable retail deposits at ninety-five percent, three hundred crore corporate deposits at fifty percent, and one hundred crore short inter-bank debt at zero percent.
 > [N | Worked Numerical: ASF ₹825 cr ÷ RSF ₹610 cr = 135.25% | F4–F8]
@@ -259,6 +267,8 @@ N043 · Five returns are filed monthly within fifteen days of month-end: BLR one
 N044 · Only two returns are filed quarterly within twenty-one days of quarter-end: BLR three for available unencumbered assets and BLR seven for NSFR.
 > [S | Quarterly (21 days): BLR-3 (Unencumbered Assets) & BLR-7 (NSFR) | F12]
 
+N044a · And what must the public see? The bank publishes its LCR for all four quarters in its yearly accounts, and its NSFR together with its results, or as a clear link on its website.
+> 1 C: "Public disclosure: LCR of all four quarters · NSFR with the results, or by a link on the website" [FS Directions 2025]
 
 N045 · That gives you the easiest shortcut on the exam: just remember the quarterly pair is three and seven, and every other BLR return runs monthly within fifteen days.
 > [N | Light remark on BLR numbering | F11–F12]
@@ -383,7 +393,7 @@ N068i · Question five: what RSF factor applies to gold held by the bank, and wh
 N068j · Eighty-five percent for both.
 > 1 N: "85 % · 85 %"
 
-N068k · Question six, mini-case, and Pause here if you'd like a little longer. What is its NSFR to two decimal places?
+N068k · Question six is a small case. A bank has six hundred crore of stable retail deposits and one hundred and forty crore of ten-month funding from companies. Its Required Stable Funding is seven hundred crore. What is its NSFR to two decimal places? Pause here if you'd like a little longer.
 > 1 S: "Q6: stable 600 · corporate 10 m 140 · RSF 700" · H: 16 s
 
 N068l · Ninety-one point four three percent, non-compliant. Six hundred times zero point nine five is five hundred and seventy crore, plus one hundred and forty times zero point five zero is seventy crore, giving six hundred and forty crore ASF. Dividing six hundred and forty by seven hundred times one hundred equals ninety-one point four three percent.

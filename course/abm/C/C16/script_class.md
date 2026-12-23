@@ -522,6 +522,8 @@ N122 · Check yourself: interest sits in both numerator and denominator of DSCR;
 
 > 122 N: "1. Interest top & bottom · 2. Worst year > 1.0 · 3. NPV > 0 / IRR > Cost · 4. Lower BEP = safer"
 
+> 1 M: centre "Project Appraisal Tools" · "Four Appraisal Pillars: Technical, Commercial/Market, Managerial, Financial; BEP and sensitivity sit in Financial (trap)" · "DSCR: Gross DSCR = (PAT+Dep+Int)/(Int+Principal); Net DSCR drops interest both sides; Average DSCR = total cash/total service; Every single year must exceed 1 (trap)" · "Payback Period: Years to recover initial project outlay; Ignores time value and post-payback cash; Discounted payback always exceeds simple payback" · "NPV, IRR, and PI: Accept when NPV>0 and PI>1; IRR = rate making NPV equal zero; Mutually exclusive projects follow NPV rule; Negative NPV means IRR < discount rate" · "Break-Even and Safety: Contribution = Selling Price - Variable Cost; BEP units = Fixed Cost / Contribution; BEP rupees = Fixed Cost / PV-ratio; Cash BEP drops depreciation from Fixed Cost" · "Capacity and Stress: Lower BEP percentage means safer project; Thumb rule: <50% healthy, >=85% risky; Margin of Safety = (Sales - BEP)/Sales; Sensitivity tests price drop or cost rise"
+
 N123 · Next time a term-loan proposal reaches your branch, check the weakest single year's DSCR and the break-even share of capacity before you admire the headline return.
 
 > 123 N: "Desk habit: Check worst-year DSCR & BEP % capacity first"

@@ -414,6 +414,8 @@ N119 · PD, LGD and EAD. Security brings down the LGD. Capital is for the Unexpe
 
 > 1 G: "Recap: EL = PD×LGD×EAD · Collateral → LGD · Capital → UL · LEF 20% / 25% of Tier 1"
 
+> 1 M: centre "Credit Risk and Mitigants" · "Types of Credit Risk: Default risk = missed payment; Migration/spread risk = rating downgrade; Concentration = one borrower, group, trade; Country/transfer, settlement, and tail risk" · "Expected vs Unexpected Loss: Expected Loss = PDxLGDxEAD; LGD = 100% minus recovery rate; Security lowers LGD, never PD (trap); EL in pricing/provisions, UL in capital" · "Five Mitigants: Security >=₹50 crore needs 2 valuations; Register security charge with CERSAI; Guarantees (ECGC, CGTMSE) and Netting; Diversification and positive/negative Covenants" · "Partial Credit Enhancement: Irrevocable credit line, never guarantee (trap); Cap = 50% of bond issue total; Bank aggregate cap = 20% Tier 1; Min BBB-, 2 ratings, 30d+90d NPA" · "Policy and Exposure Limits: LEI 20-character code from ₹5 crore; Country rating needed at >=1% total assets; Single borrower 20% Tier 1 (+5% Board); Group 25% Tier-1, Gold NBFC 7.5% total"
+
 N120 · One thing is still open. We said three per cent for Panhala Castings. Who decides that number? And is the bank's own rating the same as the rating of an outside agency? Think of it before the next class.
 
 > 1 C: "C22 Homework: How do banks score a borrower from AAA to D — and what is the difference between internal and external ratings?"
