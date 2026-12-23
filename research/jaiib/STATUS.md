@@ -8,7 +8,8 @@ Folders: `research/jaiib/<paper>/`, later `course/jaiib/<paper>/`; Drive `CAIIB/
 | 1 Official syllabus (units / sub-topics) | 45 / 380 done | 55 / 417 done | 35 / 291 done | 30 / 278 done |
 | 2a Video list (recall + previous-year classes) | 141 | 148 | 155 | 148 |
 | 2b Captions fetched (Drive `JAIIB/<PAPER>/_downloads/captions`) | 0 | queued first | 0 | 0 |
-| 2c Web pages and papers | 0 | 0 | 0 | 0 |
+| 2c Papers with Gemini (`JAIIB_<PAPER>_PAPERS` r1, Drive `JAIIB/<PAPER>/_downloads/web_recalls/papers`) | 10 files | 12 files | 8 files | 9 files |
+| 2c Web pages (`JAIIB_<PAPER>_PAGES` r1) | fetching | fetching | fetching | fetching |
 | 2d Question bank closed | no | no | no | no |
 
 **Exam:** next cycle expected May 2027, so rules as at 31 Dec 2026 (dates for 2027 not yet on IIBF's page, 2026-12-23).
@@ -18,3 +19,9 @@ Past cycles on this syllabus: May and Oct/Nov of 2023, 2024, 2025, 2026 (Nov 202
 
 ## Wanted in shared files
 - (none yet)
+
+## Sources
+Public pages of pw.live, bankersadda, adda247, oliveboard, careerpower, edutap, ambitiousbaba, learningsessions, one page at a time (no refusals on 2026-12-23).
+Guidely's papers need a login: left out. All raw text is in Drive, never in git.
+Request files: `tasks/make.py`; pull with `tools/gemini/handoff.py pull JAIIB_<PAPER>_PAPERS r1`.
+**Stop point (owner, 2026-12-23): JAIIB pauses Fri 25 Dec 12:30 PM IST; everything merged by 12:00 PM.**
