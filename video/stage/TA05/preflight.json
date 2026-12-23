@@ -1,0 +1,22 @@
+{
+  "bundle": "ta05_r6/TA05",
+  "lesson_id": "TA05",
+  "passed": true,
+  "summary": {
+    "captions": {
+      "passed": true,
+      "cues_checked": 30,
+      "failures": 0
+    },
+    "dom_and_sync": {
+      "passed": true,
+      "metrics": {
+        "frames_audited": 120,
+        "beats_checked": 18,
+        "sentences_checked": 26
+      },
+      "failures": 0
+    }
+  },
+  "failures": []
+}
