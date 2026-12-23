@@ -1,6 +1,6 @@
 # D10 · "The Unsigned Letter on the Desk: Whistle-Blowers, the PIDPI Resolution, and Vigil Mechanisms" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1.1 (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_D10_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 7 / 7 / 8 / 8, fixed; r2 asked
+- Status: **c1.2 LOCKED (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_D10_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 7 / 7 / 8 / 8, fixed; r2: 9 / 9 / 9 / 9
 - Syllabus: D5.4, D5.5 whistle-blowing: PIDPI, RBI Protected Disclosure Scheme, vigil mechanism, whistle-blower policy. Facts with opened sources: `gemini_ABM_SCRIPT_D10_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module D · May / June 2027".
 - Story: see story_D.md; case: Rushikulya Bank, Berhampur (public sector): Sujatha, Naresh.
@@ -82,7 +82,7 @@ N033 · Then you wait. You get no receipt. That is not rude, it protects you. If
 
 > 1 C: "No acknowledgement: to protect you"
 
-N034 · So the CVC asks you quietly, was it really you? Then it takes your name away, and sends only the rest to the bank.
+N034 · So the CVC asks you quietly, was it really you? Then it removes your name, and sends only the rest to the bank.
 
 > 1 C: "CVC confirms with you → hides your name → sends the matter to the bank's Chief Vigilance Officer"
 
@@ -132,7 +132,7 @@ N050 · What belongs in such a policy? Four things. A proper way to report. Your
 
 > 1 C: "Four parts: formal channel · confidentiality · protection from retaliation · investigation and correction"
 
-N051 · An exam statement says: under a good policy, staff may report through any informal way. Right?
+N051 · An exam statement says: under a good policy, staff may report through any informal channel. Right?
 
 > 1 C: "'Report through any informal channel.' Right?" · H: 5 s
 

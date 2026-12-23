@@ -1,6 +1,6 @@
 # D16 · Who watches the watchers? The vigilance function
 
-- Status: **c1.1 (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_D16_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 7 / 7 / 9 / 8, fixed; r2 asked
+- Status: **c1.2 LOCKED (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_D16_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 7 / 7 / 9 / 8, fixed; r2: 9 / 9 / 9 / 9
 - Syllabus: D7.6 vigilance in public sector banks (CVC, CVO), D7.7 vigilance in private and foreign banks (CIV). Facts with opened sources: `gemini_ABM_SCRIPT_D16_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module D · May / June 2027".
 - Story: see story_D.md; case: Kolleru Bank, Machilipatnam (public sector): Yamini, Mathew.
@@ -88,7 +88,7 @@ N023 · Who watches over this work from above? Here there are two worlds, and yo
 
 > 1 C: "Public sector: Central Vigilance Commission (CVC), New Delhi"
 
-N024 · It started in nineteen sixty-four, after a committee under Mister Santhanam had looked into corruption. Since two thousand and three it stands on its own law.
+N024 · It started in nineteen sixty-four, after the Santhanam Committee had looked into corruption. Since two thousand and three it stands on its own law.
 
 > 1 C: "1964, Santhanam Committee · CVC Act, 2003"
 
@@ -160,7 +160,7 @@ N057 · The state police, and the SFIO, the Serious Fraud Investigation Office. 
 
 ## Yamini by the sea
 
-N060 · Now you get a file yourself, four of them. We go to Machilipatnam, to Kolleru Bank, a public sector bank. Yamini works there. She has just started in the vigilance department, and her boss, Mathew, puts them on her table.
+N060 · Now it is your turn, with four files. We go to Machilipatnam, to Kolleru Bank, a public sector bank. Yamini works there. She has just started in the vigilance department, and her boss, Mathew, puts them on her table.
 
 > 1 C: "Kolleru Bank (public sector), Machilipatnam · Yamini · Mathew"
 
@@ -176,7 +176,7 @@ N065 · File three. A manager in our own bank wants to become our new CVO. He is
 
 > 1 C: "2. Our own manager as our CVO?" · H: 5 s
 
-N066 · Not here. He may ask for another bank.
+N066 · Not here. He may apply for this post in another bank.
 
 > 1 C: "Not in his parent organisation"
 

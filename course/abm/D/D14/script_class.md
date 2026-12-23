@@ -1,6 +1,6 @@
 # ABM · D14 · Banking and Cyber Frauds
 
-- Status: **c1 (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_D14_r1.md`), corrected by Claude; sums and rules checked · blind listening r1 asked
+- Status: **c1.1 (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_D14_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 7 / 9 / 9 / 9, fixed; r2 asked
 - Syllabus: D7.4 banking and cyber frauds: attacks on people, on the way and on machines; what bank and customer do. Facts with opened sources: `gemini_ABM_SCRIPT_D14_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module D · May / June 2027".
 - Story: see story_D.md; case: Dhansiri Bank, Silchar (private): Tripti, Partha.
@@ -44,7 +44,7 @@ N008 · The same trick as an SMS is smishing. And as a call, with a friendly voi
 
 > 1 C: "Smishing: SMS · Vishing: voice call"
 
-N009 · Now the thief gets lazy with the net and takes a spear. He writes only to Tenzin. He knows his name, his branch, and even his boss. What do we call that?
+N009 · Now the thief puts the net down and takes a spear. He writes only to Tenzin. He knows his name, his branch, and even his boss. What do we call that?
 
 > 1 C: "One person, by name, with details?" · H: 5 s
 
@@ -166,7 +166,7 @@ N037 · It begins at the top. The Board has a committee for IT, and an independe
 
 > 1 C: "IT Strategy Committee of the Board: independent director in the chair · at least quarterly"
 
-N038 · Then there is one person who guards everything, the Chief Information Security Officer, the CISO. Now think of Sunanda. What do you think, may this person have sales targets? And may the boss be the head of IT?
+N038 · Then there is one person who guards everything, the Chief Information Security Officer, the CISO. Now think of Sunanda. What do you think, may this person have sales targets? And may this person report to the head of IT?
 
 > 1 C: "CISO: business targets? · reports to the head of IT?" · H: 6 s
 
@@ -194,7 +194,7 @@ N044 · Quickly. How often does the bank look for holes in its most important sy
 
 > 1 C: "Every ? months · within ? hours" · H: 6 s
 
-N045 · Six and six.
+N045 · Six months, and six hours.
 
 > 1 C: "6 months · 6 hours"
 
@@ -246,11 +246,11 @@ N056 · Through the person come the false email, the SMS, the call, and the spea
 
 > 1 C: "Person: phishing, smishing, vishing, spear phishing, whaling · Way: spoofing, session hijacking, SIM swap, skimming, DDoS"
 
-N056b · And in the machine sit the wooden horse, the spy, the one with the lock, and the quiet guest. For each picture, say the name on the card once.
+N056b · And in the machine sit the wooden horse, the spy, the one with the lock, and the quiet guest. If you found more than ten names, you are ready for this topic.
 
-> 1 C: "Machine: Trojan · spyware · ransomware · APT" · H: 6 s
+> 1 C: "Machine: Trojan · spyware · ransomware · APT"
 
-N057 · And now something for tonight. The thief is away, and so is the money. The bank has found it out. Who must be told, and how fast?
+N057 · And now something for tonight. The thief is gone, and so is the money. The bank has found it out. Who must be told, and how fast?
 
 > 1 C: "The money is gone: who must be told, and how fast?"
 

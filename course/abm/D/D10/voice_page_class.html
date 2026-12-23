@@ -1,0 +1,150 @@
+<title>D10 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>D10 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From .cache/wtabm/course/abm/D/D10/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Warm-up + The envelope to Delhi + A name inside, nothing outside + Teesta Bank does not belong to the Government + Companies need one too + Berhampur, Rushikulya Bank + Close the envelope (N001–N102)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N102", "text": "There is no name on the letter, and no date. It lies on Sunanda's table, written in block letters, as if somebody was afraid even of his own handwriting. In our branch, it says, nine people have accounts, and none of the nine exists. You had this question. You see something really bad in your branch, and your boss is a part of it. Whom can you tell without losing your job? The writer of this letter had the same fear. So he left out his name. Was that a good idea? It feels safe. But for the protection that the law can give you, it is the one big mistake. Today you will see how to do it better. A person who sees something wrong and reports it is called a whistle-blower. Like a referee, he blows the whistle. Let us begin with the public sector banks, which belong to the Government. Since two thousand and four, a resolution of the Government of India protects the people who write such letters. Its name is long, so everybody says PIDPI. Public Interest Disclosure and Protection of Informers. Past exams want the full name, and the year. Anybody may write, an officer, a customer, or an organisation. About corruption, or about somebody who misuses his post. And to whom? To the Central Vigilance Commission in Delhi, the CVC. Exams put the CBI next to it as a decoy. The CVC can call the CBI for help, but your letter goes to the CVC. Now the letter without a name. The resolution says it in one sentence. If the complaint is anonymous, no action. Hard, isn't it? But think. The CVC must ask you, did you really write this? And how can it protect a person when it does not know who it is? A clerk sends a letter without a name. But he puts photos of all nine false papers into it. Now they must look at it, he thinks. Must they? No. No name, no action, even with the best proof. This has come up in past exams as a false statement. So you must give your name. But your boss must not see it. With a closed envelope. On the outside you write, Complaint under the Public Interest Disclosure. Your own name is not on the outside, and the post office will still accept it. Your name is inside, at the beginning, at the end, or on a separate page. And in the text you write nothing that shows who you are. Not, I sit next to the manager. Then you wait. You get no receipt. That is not rude, it protects you. If a letter from the CVC arrived at your branch, everybody would know who has written. So the CVC asks you quietly, was it really you? Then it removes your name, and sends only the rest to the bank. The vigilance officer of the bank looks into it. A first report, only from the records, is due in one month. A full investigation, in twelve weeks. The CVC keeps your name secret. But there is one person who can spoil it all, and that is you. An officer has done everything right with the envelope. Then she sends a copy to a newspaper. Must the CVC still keep her name secret? No. She has opened the envelope herself. And if the boss finds out, and sends you to a branch four hundred kilometres away? Then you go back to the CVC, and it can give orders to protect you. And not only you. The witnesses too. But the whistle is not a toy. If somebody writes only to hurt a colleague, the CVC can act against him. Sunanda looks at the letter again. Teesta Bank is a private bank. Who receives the envelope then? Many people say, nobody. Private banks have nothing. That is wrong. For private and foreign banks it is RBI itself. It works almost in the same way. A closed envelope, and on it, Complaint under Protected Disclosure Scheme for Banks. The name inside. Letters without a name are not accepted here either. And the bank must have its own scheme too, approved by the Board. Everybody who joins the bank should hear about it. What belongs in such a policy? Four things. A proper way to report. Your name stays secret. Nobody may punish you. And somebody really looks into it. An exam statement says: under a good policy, staff may report through any informal channel. Right? No. If you only say it over tea, nobody has to do anything about it. There must be a fixed channel. And if you were wrong? You reported it honestly, and then it was no fraud at all. A good policy still protects you. And what about a company that is not a bank? The Companies Act asks some of them for the same thing, and calls it a vigil mechanism. Three kinds of companies need it. Those that are listed on a stock exchange. Those that take deposits from the public. And those that have borrowed more than fifty crore rupees from banks and public financial institutions. The Audit Committee looks after it. If a company has no such committee, the Board names one director for it. In exceptional cases you may go straight to the chairperson of that committee. And the company must write about it on its website and in the Board's report. A company makes biscuits. It is not listed, and it takes no deposits. But it has loans of sixty crore from two banks. Does it need a vigil mechanism? Yes, because sixty is more than fifty. Now somebody who does nearly everything wrong. Rushikulya Bank is a public sector bank. In its branch in Berhampur, Sujatha finds out that her manager Naresh pays subsidies to people who do not exist. She is very angry, and she does three things. On Monday she sends a letter without a name to the CBI. On Tuesday she sends a signed letter in an open envelope to her zonal office. On Wednesday she tells a reporter everything, with her name. What was wrong on Monday? There are two things. No name, and the wrong address. It should have gone to the CVC. On Tuesday she did sign. Is she protected under PIDPI now? No. The zonal office cannot receive such letters. And the envelope was open. And if a perfect envelope goes to the CVC on Thursday, can her name still be kept secret? No. Since Wednesday the whole town knows it. A colleague helped Sujatha to collect the papers, and now Naresh makes his life hard. Can the CVC protect him too? Yes, if the matter comes to the CVC in the right way. Witnesses are included. Back to the letter on Sunanda's table. Somebody in a public sector bank wants to write one, and somebody in a private bank. Where does each envelope go? To the Central Vigilance Commission. And to RBI. And what must be inside, but never outside? Your name. Now you know the way for a bank. But across the street from Teesta Bank there is a finance company. It also gives loans. Think about it until next time: does RBI want the same from it? In the evening Sunanda puts the letter into a drawer and locks it. Somewhere in the hills somebody is sitting at a kitchen table with a pen, thinking about a name. Sleep well, and see you across the street."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>
