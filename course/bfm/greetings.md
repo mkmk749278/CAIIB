@@ -35,6 +35,7 @@ videos running.
 | A20 | "Welcome to class, everyone. Today we step into a special financial zone right on Indian soil." | "That is our tour of the special zone complete. Leave GIFT City here for today, and we meet again next class, back onshore." |
 | A21 | "Good evening, everyone. Tonight we leave the counter and meet the referees who write its rules." | "Every referee now has a clear job on your map. Give the notebook a rest; the players will feel familiar from here on." |
 | A22 | "Hello everyone, glad to have you with me. Today, the courier envelope turns into data, and we see what really changes." | "That wraps up our final topic in this module. Close the laptop for today, and I'll see you in the revision class." |
+| AR (c1.1 locked) | Twenty-eight classes, one clock face. Come behind the forex counter one more time, and let us walk round it together. | Module A is behind you now. Take a day of rest, and I will meet you in Module B, where OfficerOS takes up risk. |
 
 Note: 00 and A07 are close to each other (both "good evening … good night"). They are not neighbours in the course
 order, so they stand; change A07's lines if it is ever re-voiced.
