@@ -11,7 +11,9 @@ Folders: `research/jaiib/<paper>/`, later `course/jaiib/<paper>/`; Drive `CAIIB/
 | 2c Papers and web pages (rows, raw) | 2,973 | 2,854 | 2,366 | 1,849 |
 | 2c Late papers with Gemini (files) | 4 | 2 | 4 | 3 |
 | 2d Question bank closed | no | no | no | no |
+| 4 Fact sources asked from Gemini | no | A, B (`JAIIB_PPB_SOURCES_A1`-`A4`, `B1`, `B2`); C, D next | no | no |
 
+**First paper: PPB**: most sub-topics (417), 2,854 raw recalled rows, and it shares lending, KYC and digital topics with RBWM.
 **Exam:** next cycle expected May 2027, so rules as at 31 Dec 2026 (dates for 2027 not yet on IIBF's page, 2026-12-23).
 Past cycles on this syllabus: May and Oct/Nov of 2023, 2024, 2025, 2026 (Nov 2026: 1, 22, 28, 29 Nov).
 **Syllabus splits** come from the bold headings and commas of IIBF's PDF (`build_syllabus.py`), checked word for word: a few ids are single words
@@ -41,4 +43,5 @@ Oliveboard's "PPB May 2023" paper is really AFM: it is in `JAIIB_AFM_LATE`.
 Third set `JAIIB_<PAPER>_LATE` r1 (Drive `web_recalls/late`): Ambitious Baba's 2023 papers and the papers Physics Wallah links openly (2024, 2025). Files behind a login are left out.
 
 Collect with `python3 research/jaiib/tasks/collect.py <PAPER> <PAPERS|PAGES> <folder with the input files>` (joins all parts; `handoff.py pull` keeps only the last one).
+Fact-source requests: `tasks/make_sources.py` (template beside it); each quote is then checked by machine against the text before it enters a fact sheet.
 Raw rows stay in Drive `JAIIB/<PAPER>/research/`: some follow the sites' own wording, and this repo is public. Git gets our own-worded bank only.
