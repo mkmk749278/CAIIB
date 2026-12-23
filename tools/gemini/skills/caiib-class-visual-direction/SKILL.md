@@ -2,7 +2,59 @@
 name: caiib-class-visual-direction
 description: Design, build, render and self-audit CAIIB video classes (BFM first; any lesson id such as 00, A01, B05, C07, D03) as an HTML/JS board stage rendered frame by frame with Playwright + ffmpeg, in the Story-to-Chalkboard style, from the lesson's ENHANCED voice take and word timings. Use for every CAIIB visual build, redesign, storyboard, review cut or audit. Gemini works alone end to end: build → render 720p → machine checks → watch as a tired officer → fix → repeat until every gate passes, then hand ONE cut to the owner. v2 (2026-12-19) folds in the review of the S00 cut and the project's phone-readability, zone and sync rules.
 ---
-# CAIIB Class Visual Direction (v2)
+# CAIIB Class Visual Direction (v3)
+
+## Which look? (owner, 2026-12-23)
+- **The room look: AR and every lesson from Module B on.** The owner chose the refined A05 test clip ("far better than
+  the old one"); two blind students scored that style 9 and 9.5 out of 10 for "I understood why", the old one 5 and 7.
+- The chalkboard look (the sections "The style" and "The stage" below) only finishes Module A and S00.
+- For the room look, this section wins wherever another section disagrees. Everything else below still counts:
+  inputs, sync, questions and pauses, captions text, true results, bundle, rounds, viewing, hard lines.
+
+### You are the director
+For each idea choose your own place, picture and movement. Do not fill in a template and do not reuse one slide with new
+words. Five rules never bend: **facts right · readable on a phone · with the voice · no answer early · our own work.**
+
+### The same in every class (so a student knows OfficerOS in two seconds)
+1. **Warm midnight palette:** espresso-obsidian `#0F0D0B`, cream ink `#F6F1E7`, burnished gold = the rupee / main side,
+   sea-mint teal = the dollar / the compared side, coral = only the myth or the trap.
+2. **Brass hardware:** balance beams, vault locks, countdown rings, the banker's lamp.
+3. **The caption pill:** a phrase at a time, high contrast, figures in tabular numerals. It stands low, and steps aside
+   when the picture needs the place; it never covers it. Its element is `#cap-pill`.
+4. **The exam calculator** for every worked sum.
+5. **One picture to remember,** 5 seconds, near the opening and again at the close; the class mind map before it.
+
+Take the palette, caption pill, countdown ring, calculator and people from `video/stage/_shared/room/` when that
+folder is there; do not draw them again.
+
+### The owner's four fixes on the test clip (check each one before you zip)
+1. **Brighter and more varied, with people.** Not every scene is a dark room at 10 PM: a morning branch, a busy counter,
+   a factory yard, a port, a kitchen table, a train. In every act at least one person does something (hands over a bill,
+   points, worries, signs). The background stays calm so that the words win. Never two acts in the same room in a row,
+   except the bookend.
+2. **No half-empty screen.** From the first second of every act the frame is composed: the idea stands large in the
+   middle, about two thirds of the width. Nothing waits alone in a corner.
+3. **The calculator is a real one.** A basic calculator shows ONE number at a time. Press 85.6, it shows 85.6. Press ×,
+   still 85.6. Press 1.01625, it shows only 1.01625. Never the whole sum in the display: the sum stands beside it on
+   paper. Keys light as they are pressed. Mark the display `data-calc-display` with `data-typed="85.6×1.01625"` (every key
+   so far) and each key `data-calc-key`; the check works out the right display from that.
+4. **Bigger small labels.** Nothing the student must read is under 32 px (calculator keys 22 px). Lettering that is only
+   part of the room (a shop sign, a book spine) gets `data-scenery` and must never be needed to understand.
+   A stamp that lands across words on purpose (NOT QUITE.) gets `data-stamp`.
+
+### Pauses
+The countdown ring shows the seconds left and the room keeps living (light, steam, rain), and the screen holds the full
+question: every option as a phrase, every figure the sum needs. Up to 24 words are allowed on screen for this; outside
+pauses stay near 12.
+
+### How to build a 25-minute class
+- Put `"look": "room"` in `stage.json`: the checks then drop the five bands and keep everything else. Cards carry
+  `data-card`. `data/` needs `_words.json`, `_captions.js` and `_beats.json` as below.
+- Split the class at its chapters into 5 to 7 scenes of 3 to 5 minutes. For each write one line first: what must he
+  understand, which place, which people, which object changes. Then build it, look at rendered frames, go on.
+- Give every scene its own file in `chapters/`. If your working time ends before the class is finished, save what is done in the
+  handoff folder and say which scenes are left.
+- Reference: `CAIIB/_gemini/stage_kit/reference/` (the test clip's bundle). Its way of thinking, not its rooms again.
 
 ## What changed from v1 and why (S00 review, 2026-12-19)
 The S00 cut built alone with v1 got the hard parts right (reveals land on the spoken word, calm palette, clean
