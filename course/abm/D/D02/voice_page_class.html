@@ -1,0 +1,150 @@
+<title>D02 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>D02 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From .cache/wtabm/course/abm/D/D02/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Warm-up + Who may sit in this chair? + How long, and how high? + Whom does he answer to? + His year + Dibrugarh, Barak Commercial Bank + From memory (N001–N106)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N106", "text": "A letter lies on Sunanda's table, from another bank. Kosi Commercial Bank has chosen its new compliance head, and it asks her, friendly and informal, does this look all right to you? You had a question to think about since the last class. Who runs the compliance policy every day, and can the Managing Director simply transfer that person next month? The person is the Chief Compliance Officer, the CCO. And the second part we answer today. Tenzin reads the letter aloud. The Managing Director, Birendra, wants Lokanath for the job. They have worked together in corporate loans for twenty years. Lokanath is fifty-seven. He gets the post for two years. And because he knows loans so well, he will stay a member of the committee that sanctions them. Sounds fine, says Tenzin. Sunanda takes a red pen. Four circles, she says. Let us find them one by one. First think what this person does all day. He tells powerful people that they may not do what they want. So everything in RBI's rules asks one thing: can he say no, and still have his job tomorrow? Must he come from inside the bank? No. The bank may also take somebody from outside. Who chooses him? Not Birendra alone. That would be like one team choosing its own umpire. The Board forms a selection committee of senior people. It looks at three things: is he able, is he honest, and is there any conflict of interest? This is the fit and proper check. Then it writes the names in order, the best one first. But the committee only recommends. The Board decides. There must be no vigilance case waiting against him, and nothing adverse from RBI. Now his age. Lokanath is fifty-seven. In a short time he will be thinking about his farewell party. On the day of appointment, a Chief Compliance Officer must not be older than fifty-five. That is the first red circle. There is one door for older people. Think of a lady who has worked in compliance since she was forty-eight. Today she is fifty-six, and she may still be chosen. Why? If somebody was already in compliance before fifty-five, and stayed in it without a break, RBI looks at the age when that work began. Lokanath cannot use this door. He comes straight from loans. Now his experience. To be CCO, one must know banking, and one must also have done some checking work. RBI says fifteen years in banking or financial services. And five of those fifteen in audit, finance, compliance, legal or risk management. Suppose a zonal head never sat in any of these departments. But for six years he was responsible for the controls in his business. That also counts. Try one. An officer joined a bank at thirty-seven. She did eleven years in branches, and then four years in risk management. Can she become CCO today? Her age: thirty-seven plus eleven plus four is fifty-two. Fine. Her experience: eleven plus four is fifteen. Fine. But in control work she has only four years, and she needs five. So, one more year. The second circle. Kosi Bank gives him the post for two years. After one year he will ask himself, will Birendra renew me? And then he will not say no so easily. So the term is fixed, and it is at least three years. And in these three years, can Birendra send him to another department, because he said no once too often? Only in a really exceptional case. The Board must agree before it happens, not after. And the bank must follow a clear and open procedure. And there is a second pair of eyes. Before the bank appoints a CCO, or moves him early, or removes him, it must tell RBI. The letter goes to the Senior Supervisory Manager, the officer at RBI who looks after that bank. With the letter goes his full profile, and a certificate that he is fit and proper. The Managing Director signs that certificate. One bank did it like this. After twenty-two months the Managing Director moved the CCO to Treasury, and on Monday he wrote to RBI. How many mistakes do you see? Two, at least. He needed the Board's approval first. And RBI should have known before, not on Monday. Next, the rank. If the CCO is a junior officer, the general managers will not even open his mail. So he must be a senior executive, best a General Manager. And not lower than two levels below the Managing Director. Tenzin asks Sunanda, and who is your boss? She may report to the Managing Director, or to the Board or its Audit Committee, or to both. But to nobody from the business side, and she gets no business target. Now suppose she reports to the Managing Director, and it is the Managing Director himself who did something wrong. To whom can she say it? For that there is a room without him. Every quarter, the Audit Committee must meet her alone. No Managing Director, no senior management. And her yearly appraisal is also not left to one man. The Board or the Audit Committee reviews it. One more expression that exams like: dual hatting. One head, two hats. If the CCO is also head of sales, then the sales head clears his own product. So that is forbidden. But some hats fit together. The bank also needs an officer against money laundering. If the bank's size and business justify it, the CCO may do that work too. And here is the third circle. Lokanath wants to stay on the committee that sanctions loans. In the morning he votes for a loan, and in the evening he must ask if it was against the rules. So the CCO cannot be a member of a committee where his two roles conflict. RBI names the ones for purchases and for sanctions. In other committees he may sit, but only to advise. A bank asks its CCO for two extra things. To be the officer against money laundering also, and to vote in the purchase committee. Which one is possible? The first, if the bank's size and business justify it. The vote is not possible. And the fourth circle? Tenzin looks at the letter again and finds nothing. Sunanda points at the first line. Birendra has chosen him. There was no selection committee, and no word about the Board. And I have not even asked yet, she says, where his five years of control work are. So he has a safe chair. What does he do in it the whole year? At least once a year he looks at the whole bank and asks where a rule could be broken. From that he makes a plan, what to check first. The Audit Committee approves this plan, and Zubin's people get a copy. He is also a member of the committee for new products. You remember the gold loan on Monday morning. Better that he hears of it there, and not from the telephone. And he is the bank's door to RBI, the nodal point. When RBI writes something, he sees that it is really done, and in time. RBI also holds informal talks with the bank every quarter, and the CCO must be there. In some quarter there may be no such meeting. Then he goes himself, to the Chief General Manager at RBI's Central Office who is in charge of his bank. From July to September RBI held no meeting with a bank. The CCO says, good, one trip less. Is he right? No. Then he must meet the Chief General Manager in that quarter. Now you take the red pen. Barak Commercial Bank in Dibrugarh wants Debasis as CCO. Niharika sits on the Board, and the file is in her hand. Question one. Debasis is fifty-six. He has worked in the compliance department without a break since he was forty-nine. Is he too old? No. He was in compliance before fifty-five and stayed there, so the age is fine. Question two. The selection committee has put him first. So the Managing Director, Ashutosh, signed the appointment the same day. Is that right? No. The committee recommends, and the Board decides. What Ashutosh signs is the fit and proper certificate for RBI. Question three. Debasis will sit three levels below the Managing Director, and he will report to the Chief Risk Officer. What is wrong? Both. Not lower than two levels. And he reports to the Managing Director, or to the Board or its Audit Committee. Question four. The letter says, his appraisal is done by Ashutosh and stays with him. What should Niharika change? The Board or the Audit Committee must review it. Question five. He has to assess the compliance risk of the bank once in two years. Is that enough? No. At least once a year. Now without paper, four numbers. The highest age. The years in banking, and in control work. The shortest term. And how often does the Audit Committee meet the CCO alone, if his boss is the Managing Director? Fifty-five. Fifteen, and five of them in control work. Three years. And every quarter. Take one question home. Compliance checks the business. But who checks compliance? The letter goes back to Kosi Bank with four red circles on it. And Tenzin has understood why Sunanda sleeps well at night. Next time Zubin opens his bag, and we go with him to a branch."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

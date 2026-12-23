@@ -1,6 +1,6 @@
 # C28 · "Selling a Stressed Loan: ARCs, Security Receipts, and Swiss Challenge" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_C28_r1.md`), corrected by Claude; sums and rules checked · blind listening r1 asked
+- Status: **c1.1 LOCKED (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_C28_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 8.5 / 9 / 9 / 9, fixed
 - Syllabus: C8.5 transfer of stressed loans, ARCs, security receipts, Swiss Challenge. Facts with opened sources: `gemini_ABM_SCRIPT_C28_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module C · May / June 2027".
 - Story: Bhima Bank, Kolhapur (illustrative), see story_C.md; case: Bhogawati Commercial Bank, Solapur: Kedar, Mandakini; Kundalika Looms.
@@ -182,7 +182,7 @@ N047 · For Damsa, that is sixty minus fifty, ten crore rupees.
 
 > 1 C: "60 − 50 = ₹10 crore"
 
-N048 · But a part of that ten is not cash. That part must be subtracted from the bank's best capital, CET One. And no dividend can be paid from it.
+N048 · But a part of that ten is not cash. That part must be subtracted from the bank's best capital, Common Equity Tier One, CET One in short. And no dividend can be paid from it.
 
 > 1 C: "Non-cash part: deducted from CET1 · no dividend from it"
 
@@ -218,7 +218,7 @@ N052 · When must a bank do this? If it has talked to only one buyer, and the bo
 
 > 1 C: "Mandatory 1: bilateral deal + all lenders' exposure ₹100 crore or more"
 
-N053 · There is a second case. The lenders have an Inter-Creditor Agreement, and with the usual seventy-five and sixty per cent, they decide that all of them will sell and go. Then the Swiss Challenge is a must for any amount.
+N053 · There is a second case. The lenders have an Inter-Creditor Agreement, and with seventy-five per cent by value and sixty per cent by number, they decide that all of them will sell and go. Then the Swiss Challenge is a must for any amount.
 
 > 1 C: "Mandatory 2: all lenders exit together under an ICA (75 % by value, 60 % by number) → any amount"
 

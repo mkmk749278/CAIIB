@@ -1,0 +1,150 @@
+<title>C28 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>C28 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From .cache/wtabm/course/abm/C/C28/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Warm-up + Who can buy, and what a sale means + Paper instead of cash + When is it a profit? + If the Government stands behind the paper + Asking for a better price + Practice case: Bhogawati Commercial Bank, Solapur + Closing recall (N001–N078)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N078", "text": "Yeshwant, the accountant, comes into Vaishali's cabin with a printed paper and a very big smile. Madam, he says, we have made ten crore rupees today. In the last class we asked if a bank can sell a bad loan, who buys it, and how he pays. Here is a real offer. The loan is Damsa Auto Parts. In our books it stands at fifty crore rupees, and somebody offers sixty. Vaishali takes the paper and puts her finger on one small line at the bottom. We have made nothing yet, she says. By the end of this class you will know why. First, which loans are these? RBI calls them stressed loans. It means a loan that is already an NPA, or one that is late and on the way there, an SMA. The best known buyer is an Asset Reconstruction Company, an A-R-C. RBI gives it a licence to buy bad loans and recover them. It has the time and the people for this work. Another bank can also buy, or a finance company, or an institution such as NABARD. But the old owner cannot come back through another door. Those whom the insolvency law bars, under section twenty-nine A, cannot buy. Even a fraud loan can be sold to an A-R-C. But the bank must still finish the inquiry into its own staff. Omkar asks, can we keep the loan in our name, and only share the risk with the buyer? For a good loan, yes, that is called loan participation. For a stressed loan, no. The loan must go fully into the buyer's name. The papers call this assignment or novation. RBI wants a true sale. After it, the bank has nothing more to do with that loan. If the buyer recovers less than he hoped, he cannot come back to us for the difference. And we cannot promise to share his loss, or to buy the loan back. The borrower must also wait. For at least twelve months after the sale, the bank cannot give him a new loan. A buyer writes: I pay you full price today, but if I lose money in two years, you give me back half of my loss. Can the bank accept? No. Then the risk is still with the bank, and it is not a true sale. Now the small line at the bottom. The offer is sixty crore rupees. But only nine crore is cash. The other fifty-one crore comes as Security Receipts. What is a Security Receipt? The A-R-C puts the loan in a trust, and gives the bank a paper from that trust. The paper says: when I recover money from this factory, I will pay you. If nothing is recovered, nothing is paid. So the bank must not value it too high. In our books it is the lower of two figures: what the A-R-C says it is worth today, or the book value of the loan on the day we sold it. An A-R-C gets five years to recover, and sometimes eight. If the paper is still unpaid after that, it is a loss asset, and the bank provides one hundred per cent. And where did our fifty crore come from? Damsa owes one hundred twenty crore rupees. The bank had already set aside seventy crore for it. One hundred twenty minus seventy is fifty. This is the Net Book Value, NBV. It is what the loan is still worth in our books. Suppose somebody offers only forty-two crore. Then eight crore is lost. It goes out of this year's profit, all of it. If the bank has kept some extra provisions for bad times, floating or countercyclical, it may use them to cover this loss. Now back to Yeshwant. Our value is fifty, and the offer is sixty. He says, ten crore profit. Then he looks at the small line again and says, all right, not ten. We got nine crore in cash, so let us take nine as profit. This is a favourite wrong option in exams. Think of it like this. You sell something that cost you fifty rupees, and you have nine in your hand. Have you earned anything? You have not even got your own money back. RBI says exactly that. When we sell to an A-R-C, count only the cash. If the cash is more than the net book value, the extra is profit. If it is less, there is no profit yet. Nine is less than fifty. So the profit today is zero. Then a second A-R-C comes. It offers seventy crore rupees, and fifty-six of it in cash. Fifty-six minus fifty is six crore rupees. That much can go to profit today. The other fourteen crore is paper. It becomes profit only when the cash comes. If the buyer is another bank, there is no such question. A bank or a finance company must pay everything in cash on that day. Now you. A paper mill owes a bank ninety crore rupees. The bank has set aside forty-five crore. An A-R-C buys the loan for sixty-five crore. Fifty-two crore is cash, and thirteen crore is Security Receipts. How much goes to profit today? The net book value is ninety minus forty-five, forty-five. The cash is fifty-two. So seven crore rupees. Yeshwant tries once more. What if the Government of India guarantees these receipts? Then he can smile a little. If the price is only cash and such guaranteed receipts, the bank can take the full extra to profit in the same year. For Damsa, that is sixty minus fifty, ten crore rupees. But a part of that ten is not cash. That part must be subtracted from the bank's best capital, Common Equity Tier One, CET One in short. And no dividend can be paid from it. The extra is ten, and the cash was nine. So one crore rupees is subtracted. Faizan asks a simple thing. This A-R-C came to us on its own. How do we know that nobody would pay more? For this RBI has an auction with a strange name, the Swiss Challenge. The first offer is called the base bid. The bank shows it to everybody and asks, who can do better? But one rupee more is not enough. The bank fixes a minimum step, between five and fifteen per cent of the base bid. Our base bid is sixty crore rupees. If the step is ten per cent, a new buyer must offer at least sixty-six. Suppose somebody offers sixty-eight. Now the first A-R-C gets a chance. If it matches sixty-eight or goes higher, it wins. If not, the new buyer wins. The bank may still say no to the winner. But then it must at once make a provision. It is the discount in that bid or the normal provision, whichever is higher. When must a bank do this? If it has talked to only one buyer, and the borrower owes one hundred crore rupees or more to all his lenders together. Not to us alone, to all of them. There is a second case. The lenders have an Inter-Creditor Agreement, and with seventy-five per cent by value and sixty per cent by number, they decide that all of them will sell and go. Then the Swiss Challenge is a must for any amount. And for a sale of one hundred crore rupees or more, the bank needs two outside valuations. Old notes say fifty crore. That has changed. Five banks have lent sixty crore rupees in all to one company. Under their Inter-Creditor Agreement, they vote to sell the loan, and all five will exit. Can they skip the Swiss Challenge? No. For such a joint exit, the amount does not matter. Now to Solapur, to Bhogawati Commercial Bank. Kedar is the credit head, and Mandakini is the accounts officer. Their bad loan is Kundalika Looms. It owes this bank forty crore rupees, and the bank has set aside twenty. With three other banks, the company owes one hundred thirty crore in all. One A-R-C has made an offer of twenty-eight crore rupees: twelve in cash and sixteen in ordinary Security Receipts. Five questions. Question one: Kedar says, our loan is only forty crore, so we need no Swiss Challenge. Is he right? No. We count all the lenders. One hundred thirty is above one hundred. Question two: on this first offer, how much can Mandakini take to profit? The net book value is forty minus twenty, twenty crore. The cash is only twelve. So nothing. Question three: in the auction, another A-R-C wins with thirty crore rupees. Twenty-three is cash, and seven is Security Receipts. How much goes to profit now? Twenty-three minus twenty, three crore rupees. The seven crore waits. Question four: go back to the first offer, twelve in cash and sixteen in paper. Suppose the Government of India had guaranteed that paper. How much goes to profit? And how much is subtracted from CET One? Twenty-eight minus twenty is eight crore, all to profit. And from CET One, nothing. The extra is eight, and the cash of twelve is more than that. Question five: the winner asks for one small letter. If I cannot recover in two years, you will buy the loan back. Can Kedar sign it? No. With that letter, it is not a true sale. Now from memory. We sell to an A-R-C. When do we have a profit, and how much is it? What is the minimum step in a Swiss Challenge? And when is the auction a must? Only when the cash is more than the net book value, and only the difference. Five to fifteen per cent of the base bid. And it is a must when one buyer was called and all lenders together have one hundred crore or more, or when all the lenders exit together. Now a question to take home. In the newspaper you read that one company is insolvent, and that one man is bankrupt. Is it the same thing? Yeshwant folds the paper and puts it back into the file, without the smile. Next time a factory owner tells us, I am not bankrupt. And he is right."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

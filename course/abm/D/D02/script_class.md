@@ -1,6 +1,6 @@
 # D02 · "The Chief Compliance Officer: Independence by Rule" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_D02_r1.md`), corrected by Claude; sums and rules checked · blind listening r1 asked
+- Status: **c1.1 LOCKED (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_D02_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 9 / 9 / 9 / 9, fixed
 - Syllabus: D1.5 Chief Compliance Officer. Facts with opened sources: `gemini_ABM_SCRIPT_D02_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module D · May / June 2027".
 - Story: see story_D.md; case: Barak Commercial Bank, Dibrugarh: Niharika, Ashutosh, Debasis (opening: Kosi Commercial Bank: Birendra, Lokanath).
@@ -64,11 +64,11 @@ N015 · On the day of appointment, a Chief Compliance Officer must not be older 
 
 > 1 C: "Not more than 55 years at appointment · Circle 1"
 
-N016 · Then what about a lady who has worked in compliance since she was forty-eight, and today she is fifty-six?
+N016 · There is one door for older people. Think of a lady who has worked in compliance since she was forty-eight. Today she is fifty-six, and she may still be chosen.
 
-> 1 C: "In compliance since 48, today 56. Allowed?" · H: 5 s
+> 1 C: "In compliance since 48, today 56 → allowed"
 
-N017 · She is allowed. If somebody was already in compliance before fifty-five, and stayed in it without a break, RBI looks at the age when that work began.
+N017 · Why? If somebody was already in compliance before fifty-five, and stayed in it without a break, RBI looks at the age when that work began.
 
 > 1 C: "Allowed: continuous compliance work since before 55 → age counted from the start of that work"
 
