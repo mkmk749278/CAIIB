@@ -1,0 +1,10 @@
+{
+  "audio": "BFM/TA05/stage/master.wav",
+  "id": "TA05",
+  "entry": "ta05_full.html",
+  "look": "room",
+  "duration": 120.4,
+  "fps": 30,
+  "width": 1280,
+  "height": 720
+}

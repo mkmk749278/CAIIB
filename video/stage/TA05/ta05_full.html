@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=1280, initial-scale=1.0" />
+<title>TA05 — Why the Dollar Is Dearer Later (OfficerOS Room Look)</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body {
+    width: 1280px; height: 720px; overflow: hidden;
+    background: #0F0D0B; color: #F6F1E7;
+    font-family: 'DM Sans', 'Inter', system-ui, -apple-system, sans-serif;
+  }
+  #stage { position: relative; width: 1280px; height: 720px; overflow: hidden; }
+  #scene { display: block; width: 1280px; height: 720px; }
+</style>
+</head>
+<body>
+<div id="stage">
+  <svg id="scene" viewBox="0 0 1280 720" width="1280" height="720" xmlns="http://www.w3.org/2000/svg"></svg>
+</div>
+
+<!-- Shared OfficerOS Room Kit -->
+<script src="room/tokens.js"></script>
+<script src="room/caption.js"></script>
+<script src="room/countdown.js"></script>
+<script src="room/calculator.js"></script>
+<script src="room/people.js"></script>
+<script src="room/places.js"></script>
+<script src="room/props.js"></script>
+<script src="data/ta05_captions.js"></script>
+
+<script>
+(function () {
+  const { PALETTE, TYPE, clamp, lerp, step, easeBack } = window.RoomTokens;
+  const stageEl = document.getElementById('stage');
+  const svgEl = document.getElementById('scene');
+
+  // Exact voice-synced keypresses for Act 5 (85.6 × 1.01625 ÷ 1.01125 = 86.0232 at 86.84s)
+  const CALC_PRESSES = [
+    { t: 69.32, k: '8' },
+    { t: 69.62, k: '5' },
+    { t: 69.94, k: '.' },
+    { t: 70.22, k: '6' },
+    { t: 70.44, k: '×' },
+    { t: 70.90, k: '1' },
+    { t: 71.14, k: '.' },
+    { t: 71.53, k: '0' },
+    { t: 71.85, k: '1' },
+    { t: 72.09, k: '6' },
+    { t: 72.33, k: '2' },
+    { t: 72.56, k: '5' },
+    { t: 72.96, k: '÷' },
+    { t: 74.02, k: '1' },
+    { t: 74.25, k: '.' },
+    { t: 74.63, k: '0' },
+    { t: 74.93, k: '1' },
+    { t: 75.16, k: '1' },
+    { t: 75.39, k: '2' },
+    { t: 75.62, k: '5' },
+    { t: 86.84, k: '=' },
+  ];
+
+  // ACT 1 (0.00 - 13.70s): Morning Forex Counter — Customer & Officer, Question + Myth + NOT QUITE stamp
+  function renderAct1(t) {
+    let out = RoomPlaces.svg('branch_counter', 'day', t);
+
+    // People acting on left & right sides (calm frame around central idea)
+    const custPose = t < 5.4 ? 'thinks' : t < 12.8 ? 'worries' : 'thinks';
+    const offPose = t < 5.4 ? 'talks' : t < 12.8 ? 'points' : 'talks';
+    out += RoomPeople.svg('customer', { x: 135, y: 558, scale: 1.05, pose: custPose, t });
+    out += RoomPeople.svg('officer', { x: 1145, y: 558, scale: 1.05, flip: true, pose: offPose, t });
+
+    // Large central board from t = 0.00s (about 2/3 width: 780px wide)
+    const rise = step(t, 0.0, 0.35);
+    const mythIn = step(t, 5.4, 0.45);
+    const stampIn = step(t, 12.80, 0.25, easeBack);
+    const arrowLift = lerp(0, -14, step(t, 2.7, 0.9));
+
+    out += `
+      <g transform="translate(250, 74)" data-card="true">
+        <rect width="780" height="232" rx="20" fill="${PALETTE.panel}" stroke="${PALETTE.brass}" stroke-width="3.5" opacity="${(0.92 + 0.08 * rise).toFixed(2)}"/>
+        <text x="390" y="64" text-anchor="middle" font-family="${TYPE.font}" font-size="${TYPE.label}" font-weight="800" fill="${PALETTE.gold}">LAST CLASS QUESTION</text>
+        <text x="390" y="130" text-anchor="middle" font-family="${TYPE.font}" font-size="${TYPE.title}" font-weight="900" fill="${PALETTE.ink}">Why is the dollar dearer later?</text>
+        <g transform="translate(170, 186)">
+          <text x="0" y="0" font-family="${TYPE.font}" font-size="${TYPE.heading}" font-weight="800" fill="${PALETTE.teal}">$ Today</text>
+          <path d="M162 -12 Q220 ${(-34 + arrowLift).toFixed(1)} 278 -12" fill="none" stroke="${PALETTE.gold}" stroke-width="5" stroke-linecap="round"/>
+          <polygon points="286,-12 268,-21 268,-3" fill="${PALETTE.gold}"/>
+          <text x="304" y="0" font-family="${TYPE.font}" font-size="${TYPE.heading}" font-weight="800" fill="${PALETTE.goldBright}">$ Later ↑</text>
+        </g>
+      </g>
+    `;
+
+    // Popular myth card (visible from 5.4s, or soft prompt before 5.4s so screen never looks empty)
+    if (t >= 5.3) {
+      out += `
+        <g transform="translate(250, 330)" opacity="${mythIn.toFixed(2)}" data-card="true">
+          <rect width="780" height="170" rx="20" fill="#2A1715" stroke="${PALETTE.coral}" stroke-width="3.5"/>
+          <text x="390" y="58" text-anchor="middle" font-family="${TYPE.font}" font-size="${TYPE.label}" font-weight="800" fill="${PALETTE.coral}">THE POPULAR ANSWER</text>
+          <text x="390" y="122" text-anchor="middle" font-family="${TYPE.font}" font-size="${TYPE.heading}" font-weight="800" fill="${PALETTE.ink}">Market expects the rupee to fall</text>
+        </g>
+      `;
+    } else {
+      // Rate board card visible in 0-5.3s so lower middle is composed from second 0
+      const pulse = 0.75 + 0.25 * Math.sin(t * 4);
+      out += `
+        <g transform="translate(250, 330)" data-card="true">
+          <rect width="780" height="170" rx="20" fill="${PALETTE.panelSoft}" stroke="${PALETTE.brassDark}" stroke-width="3"/>
+          <text x="210" y="68" text-anchor="middle" font-family="${TYPE.font}" font-size="${TYPE.label}" font-weight="800" fill="${PALETTE.teal}">SPOT (TODAY)</text>
+          <text x="210" y="126" text-anchor="middle" font-family="${TYPE.mono}" font-size="${TYPE.title}" font-weight="900" fill="${PALETTE.ink}">₹ 85.60</text>
+          <line x1="390" y1="26" x2="390" y2="144" stroke="${PALETTE.brassDark}" stroke-width="2.5"/>
+          <text x="570" y="68" text-anchor="middle" font-family="${TYPE.font}" font-size="${TYPE.label}" font-weight="800" fill="${PALETTE.gold}">3M FORWARD</text>
+          <text x="570" y="126" text-anchor="middle" font-family="${TYPE.mono}" font-size="${TYPE.title}" font-weight="900" fill="${PALETTE.goldBright}" opacity="${pulse.toFixed(2)}">Higher — Why?</text>
+        </g>
+      `;
+    }
+
+    // Live countdown ring during 9.14 - 12.80s pause
+    out += RoomCountdown.svg(t, { start: 9.14, end: 12.80, cx: 970, cy: 132, r: 42 });
+
+    // NOT QUITE. stamp (data-stamp so intentional overlap passes check)
+    if (t >= 12.80) {
+      const sc = lerp(1.5, 1.0, stampIn);
+      out += `
+        <g data-stamp="true" transform="translate(640, 415) rotate(-8) scale(${sc.toFixed(3)})">
+          <rect x="-210" y="-48" width="420" height="96" rx="14" fill="rgba(139,52,38,0.92)" stroke="${PALETTE.coral}" stroke-width="6"/>
+          <text x="0" y="18" text-anchor="middle" font-family="${TYPE.font}" font-size="${TYPE.hero}" font-weight="900" fill="${PALETTE.ink}">NOT QUITE.</text>
+        </g>
+      `;
+    }
+    return out;
+  }
+
+  // ACT 2 (13.70 - 21.75s): Daytime Manager's Cabin — Manager + Brass Balance Beam
+  function renderAct2(t) {
+    let out = RoomPlaces.svg('managers_cabin', 'day', t);
+    const mgrPose = t < 18.8 ? 'points' : 'glad';
+    out += RoomPeople.svg('manager', { x: 145, y: 575, scale: 1.05, pose: mgrPose, t });
+
+    // Balance tilts heavy on Rupee side (-12 deg), then levels to 0 deg as Forward Rate lands at 18.8s
+    const levelP = step(t, 18.8, 1.3);
+    const tilt = lerp(-11, 0, levelP);
+    const badge = t >= 18.8 ? 'FORWARD RATE EVENS IT' : 'INTEREST RATE GAP';
+
+    out += `
+      <text x="680" y="92" text-anchor="middle" font-family="${TYPE.font}" font-size="${TYPE.title}" font-weight="900" fill="${PALETTE.ink}">The Premium Comes From Interest Rates</text>
+    `;
+    out += RoomProps.balance({
+      cx: 690, cy: 320, width: 620, tiltDeg: tilt,
+      leftLabel: '₹ 6.5% p.a.', rightLabel: '$ 4.5% p.a.',
+      leftSub: 'Rupee pays more', rightSub: t >= 18.8 ? '+ Forward Premium' : 'Dollar pays less',
+      badge,
+    });
+    return out;
+  }
+
+  // ACT 3 (21.65 - 37.35s): Evening Port — Exporter & Officer + Borrow/Change-Back Loop + Vault Door
+  function renderAct3(t) {
+    let out = RoomPlaces.svg('port', 'evening', t);
+    const expPose = t < 27.5 ? 'hands' : t < 31.0 ? 'glad' : 'worries';
+    const offPose = t < 30.8 ? 'talks' : 'points';
+    out += RoomPeople.svg('exporter', { x: 118, y: 585, scale: 1.0, pose: expPose, t });
+    out += RoomPeople.svg('officer', { x: 1162, y: 585, scale: 1.0, flip: true, pose: offPose, t });
+
+    const closeP = step(t, 30.8, 1.4);
+
+    // Top & bottom cards + moving money arrows forming the loop
+    out += `
+      <g transform="translate(260, 62)" data-card="true">
+        <rect width="340" height="112" rx="16" fill="${PALETTE.panel}" stroke="${PALETTE.teal}" stroke-width="3"/>
+        <text x="170" y="46" text-anchor="middle" font-family="${TYPE.font}" font-size="${TYPE.label}" font-weight="800" fill="${PALETTE.inkMuted}">BORROW $</text>
+        <text x="170" y="92" text-anchor="middle" font-family="${TYPE.mono}" font-size="${TYPE.body}" font-weight="900" fill="${PALETTE.teal}">at 4.5% p.a.</text>
+      </g>
+      <g transform="translate(680, 62)" data-card="true">
+        <rect width="340" height="112" rx="16" fill="${PALETTE.panel}" stroke="${PALETTE.gold}" stroke-width="3"/>
+        <text x="170" y="46" text-anchor="middle" font-family="${TYPE.font}" font-size="${TYPE.label}" font-weight="800" fill="${PALETTE.inkMuted}">EARN ₹</text>
+        <text x="170" y="92" text-anchor="middle" font-family="${TYPE.mono}" font-size="${TYPE.body}" font-weight="900" fill="${PALETTE.gold}">at 6.5% p.a.</text>
+      </g>
+    `;
+
+    // Animated money flow arrows
+    out += RoomProps.moneyArrows({ x1: 605, y1: 120, x2: 675, y2: 120, color: PALETTE.gold, token: '₹', t });
+    if (t >= 27.2) {
+      out += RoomProps.moneyArrows({
+        x1: 960, y1: 500, x2: 320, y2: 500,
+        color: t >= 31.0 ? PALETTE.coral : PALETTE.teal,
+        token: '$', t,
+        label: t >= 31.0 ? 'Buying $ back costs more' : 'Change back at same rate',
+      });
+    }
+
+    // Center Vault Door: opens on 2% FREE, slams shut at 30.8s
+    out += RoomProps.vaultDoor({
+      cx: 640, cy: 318, w: 340, h: 210,
+      closeProgress: closeP,
+      openText: '2% FREE',
+      closedText: 'DOOR SHUT',
+    });
+
+    return out;
+  }
+
+  // ACT 4 (37.35 - 64.45s): Evening Treasury Room — Officer + 4 Top Cards + Bridge Step (1 + 0.01625)
+  function renderAct4(t) {
+    let out = RoomPlaces.svg('treasury_room', 'evening', t);
+    out += RoomPeople.svg('officer', { x: 1160, y: 595, scale: 0.98, flip: true, pose: t < 47.6 ? 'talks' : 'points', t });
+
+    // Four top cards visible from 37.35s (never half-empty!)
+    const cards = [
+      { x: 70,  title: 'SPOT',     val: '85.60',  col: PALETTE.ink },
+      { x: 345, title: 'RUPEE',    val: '6.5%',   col: PALETTE.gold },
+      { x: 620, title: 'DOLLAR',   val: '4.5%',   col: PALETTE.teal },
+      { x: 895, title: 'TENOR',    val: '3 Mon',  col: PALETTE.brassLight },
+    ];
+    for (const c of cards) {
+      out += `
+        <g transform="translate(${c.x}, 48)" data-card="true">
+          <rect width="250" height="114" rx="16" fill="${PALETTE.panel}" stroke="${c.col}" stroke-width="3"/>
+          <text x="125" y="44" text-anchor="middle" font-family="${TYPE.font}" font-size="${TYPE.label}" font-weight="800" fill="${PALETTE.inkMuted}">${c.title}</text>
+          <text x="125" y="96" text-anchor="middle" font-family="${TYPE.mono}" font-size="${TYPE.heading}" font-weight="900" fill="${c.col}">${c.val}</text>
+        </g>
+      `;
+    }
+
+    // Quarter-year split bar (12 months -> 3 months = 1/4)
+    const barP = step(t, 45.4, 0.6);
+    out += RoomProps.splitBar({
+      x: 110, y: 186, w: 920, h: 52,
+      parts: [
+        { frac: 0.25, label: '3m = 1/4 yr', fill: PALETTE.gold, textColor: PALETTE.inkDark },
+        { frac: 0.75, label: 'Remaining 9 months', fill: PALETTE.panelSoft, textColor: PALETTE.inkMuted },
+      ],
+    });
+
+    // Two large central growth cards with explicit bridge step 1 + 0.01625 & 1 + 0.01125
+    const ruStep = step(t, 47.6, 0.5);
+    const ruGrow = step(t, 52.0, 0.5);
+    const usStep = step(t, 56.2, 0.5);
+    const usGrow = step(t, 60.1, 0.5);
+
+    out += `
+      <g transform="translate(110, 264)" data-card="true">
+        <rect width="445" height="295" rx="20" fill="${PALETTE.panel}" stroke="${PALETTE.gold}" stroke-width="3.5"/>
+        <text x="222" y="54" text-anchor="middle" font-family="${TYPE.font}" font-size="${TYPE.body}" font-weight="800" fill="${PALETTE.gold}">RUPEE (3M)</text>
+        <text x="222" y="114" text-anchor="middle" font-family="${TYPE.mono}" font-size="${TYPE.body}" font-weight="800" fill="${PALETTE.ink}" opacity="${(0.45 + 0.55 * ruStep).toFixed(2)}">6.5% ÷ 4 = 1.625%</text>
+        <rect x="34" y="140" width="377" height="58" rx="12" fill="${PALETTE.panelSoft}" stroke="${PALETTE.goldDark}" stroke-width="2"/>
+        <text x="222" y="180" text-anchor="middle" font-family="${TYPE.mono}" font-size="${TYPE.label}" font-weight="800" fill="${PALETTE.goldBright}">1 + 0.01625</text>
+        <text x="222" y="260" text-anchor="middle" font-family="${TYPE.mono}" font-size="${TYPE.title}" font-weight="900" fill="${PALETTE.gold}" opacity="${(0.35 + 0.65 * ruGrow).toFixed(2)}">1.01625</text>
+      </g>
+      <g transform="translate(585, 264)" data-card="true">
+        <rect width="445" height="295" rx="20" fill="${PALETTE.panel}" stroke="${PALETTE.teal}" stroke-width="3.5"/>
+        <text x="222" y="54" text-anchor="middle" font-family="${TYPE.font}" font-size="${TYPE.body}" font-weight="800" fill="${PALETTE.teal}">DOLLAR (3M)</text>
+        <text x="222" y="114" text-anchor="middle" font-family="${TYPE.mono}" font-size="${TYPE.body}" font-weight="800" fill="${PALETTE.ink}" opacity="${(0.45 + 0.55 * usStep).toFixed(2)}">4.5% ÷ 4 = 1.125%</text>
+        <rect x="34" y="140" width="377" height="58" rx="12" fill="${PALETTE.panelSoft}" stroke="${PALETTE.tealDark}" stroke-width="2"/>
+        <text x="222" y="180" text-anchor="middle" font-family="${TYPE.mono}" font-size="${TYPE.label}" font-weight="800" fill="${PALETTE.tealBright}">1 + 0.01125</text>
+        <text x="222" y="260" text-anchor="middle" font-family="${TYPE.mono}" font-size="${TYPE.title}" font-weight="900" fill="${PALETTE.teal}" opacity="${(0.35 + 0.65 * usGrow).toFixed(2)}">1.01125</text>
+      </g>
+    `;
+    return out;
+  }
+
+  // ACT 5 (64.40 - 89.70s): Night Home Table (Night 1 of 2) — Officer + Ruled Paper Fraction + Real Calculator + 10s Ring
+  function renderAct5(t) {
+    let out = RoomPlaces.svg('home_table', 'night', t);
+    const offPose = t < 76.84 ? 'points' : t < 86.84 ? 'thinks' : 'glad';
+    out += RoomPeople.svg('officer', { x: 112, y: 580, scale: 0.95, pose: offPose, t });
+
+    // Paper sheet with the whole sum written beside the calculator (never inside calculator LCD!)
+    const showAns = t >= 86.84;
+    out += RoomProps.paperNote({
+      x: 205, y: 92, w: 625, h: 425,
+      title: '3-MONTH FORWARD SUM',
+      lines: [
+        { text: 'Spot × Rupee ÷ Dollar', color: PALETTE.inkDark, size: TYPE.body, align: 'center' },
+      ],
+      footer: showAns ? 'Forward Rate = ₹ 86.0232' : 'Punch it on your calculator',
+    });
+
+    // Gold-over-teal big fraction drawn cleanly on the paper
+    out += `
+      <g transform="translate(245, 255)">
+        <text x="115" y="66" text-anchor="middle" font-family="${TYPE.mono}" font-size="46" font-weight="900" fill="${PALETTE.inkDark}">85.6 ×</text>
+        <text x="360" y="28" text-anchor="middle" font-family="${TYPE.mono}" font-size="48" font-weight="900" fill="${PALETTE.goldDark}">1.01625</text>
+        <line x1="235" y1="48" x2="485" y2="48" stroke="${PALETTE.inkDark}" stroke-width="5" stroke-linecap="round"/>
+        <text x="360" y="102" text-anchor="middle" font-family="${TYPE.mono}" font-size="48" font-weight="900" fill="${PALETTE.tealDark}">1.01125</text>
+      </g>
+    `;
+
+    // Real one-number-at-a-time calculator
+    out += RoomCalculator.svg(t, {
+      x: 868, y: 175,
+      presses: CALC_PRESSES,
+      highlightEquals: t >= 76.00 && t < 86.84,
+      maxDecimals: 4,
+    });
+
+    // Live 10-second brass countdown ring during pause 76.84 - 86.84s
+    out += RoomCountdown.svg(t, { start: 76.84, end: 86.84, cx: 1010, cy: 104, r: 44 });
+
+    return out;
+  }
+
+  // ACT 6 (89.70 - 115.00s): Daytime Factory Yard — Exporter + 6-Month SplitBar + 6-Month Cards
+  // Keep all Band-3 text inside x: 300..980 and y+h <= 360 so last-20s end_screen_safe passes cleanly!
+  function renderAct6(t) {
+    let out = RoomPlaces.svg('factory_yard', 'day', t);
+    const expPose = t < 112.64 ? 'talks' : 'glad';
+    out += RoomPeople.svg('exporter', { x: 145, y: 575, scale: 1.05, pose: expPose, t });
+    out += RoomPeople.svg('officer', { x: 1135, y: 575, scale: 1.05, flip: true, pose: 'points', t });
+
+    // Top title above Band 3 (cy < 118)
+    out += `
+      <text x="640" y="76" text-anchor="middle" font-family="${TYPE.font}" font-size="${TYPE.title}" font-weight="900" fill="${PALETTE.ink}">Same Habit: 6 Months (6 ÷ 12 = ½)</text>
+    `;
+
+    // Upper-center safe box (x: 310..970, y: 120..355) holds all Band-3 text cleanly
+    const showAns = t >= 112.64;
+    const rateP = step(t, 103.1, 0.5);
+
+    out += `
+      <g transform="translate(310, 126)" data-card="true">
+        <rect width="660" height="226" rx="18" fill="${PALETTE.panel}" stroke="${PALETTE.brass}" stroke-width="3.5"/>
+        <text x="330" y="54" text-anchor="middle" font-family="${TYPE.mono}" font-size="${TYPE.body}" font-weight="800" fill="${PALETTE.ink}">Spot 85.85 · India 6% · US 2%</text>
+        <text x="330" y="114" text-anchor="middle" font-family="${TYPE.mono}" font-size="${TYPE.body}" font-weight="800" fill="${PALETTE.goldBright}" opacity="${(0.5 + 0.5 * rateP).toFixed(2)}">6m: ₹ 3% (1.03) · $ 1% (1.01)</text>
+        <text x="330" y="184" text-anchor="middle" font-family="${TYPE.mono}" font-size="${TYPE.heading}" font-weight="900" fill="${showAns ? PALETTE.tealBright : PALETTE.gold}">
+          ${showAns ? '85.85 × 1.03 ÷ 1.01 = 87.55' : '85.85 × 1.03 ÷ 1.01 = ?'}
+        </text>
+      </g>
+    `;
+
+    // Pure graphic 6-month split bar (no Band-3 text below y=360)
+    const barFill = clamp((t - 89.7) / 22.0, 0.15, 1);
+    out += `
+      <g transform="translate(310, 396)">
+        <rect width="660" height="44" rx="12" fill="${PALETTE.panelSoft}" stroke="${PALETTE.brassDark}" stroke-width="2.5"/>
+        <rect width="${(330 * barFill).toFixed(1)}" height="44" rx="12" fill="${PALETTE.gold}"/>
+        <line x1="330" y1="0" x2="330" y2="44" stroke="${PALETTE.ink}" stroke-width="3"/>
+      </g>
+    `;
+    return out;
+  }
+
+  // ACT 7 (115.00 - 120.40s): Night Treasury Room Bookend (Night 2 of 2) — Closing Balance + Memory Anchor
+  // Caption steps aside to TOP; Band-3 text stays inside upper-center safe box (x: 300..980, y+h <= 360)!
+  function renderAct7(t) {
+    let out = RoomPlaces.svg('treasury_room', 'night', t);
+    out += RoomPeople.svg('officer', { x: 145, y: 585, scale: 1.0, pose: 'glad', t });
+
+    const settle = step(t, 115.0, 0.8);
+    const tilt = lerp(0, -10, settle);
+
+    // Upper-center safe box memory anchor (y: 120..350, x: 310..970)
+    out += `
+      <g transform="translate(310, 126)" data-card="true">
+        <rect width="660" height="222" rx="20" fill="${PALETTE.panel}" stroke="${PALETTE.brass}" stroke-width="3.5"/>
+        <text x="330" y="64" text-anchor="middle" font-family="${TYPE.font}" font-size="${TYPE.heading}" font-weight="900" fill="${PALETTE.tealBright}">DOLLAR ↑ PREMIUM</text>
+        <line x1="70" y1="108" x2="590" y2="108" stroke="${PALETTE.brassDark}" stroke-width="2.5"/>
+        <text x="330" y="176" text-anchor="middle" font-family="${TYPE.font}" font-size="${TYPE.heading}" font-weight="900" fill="${PALETTE.goldBright}">RUPEE ↓ DISCOUNT</text>
+      </g>
+    `;
+
+    // Pure graphic brass seesaw below y=370 (no Band-3 text outside safe box)
+    const rad = (tilt * Math.PI) / 180;
+    const lx = -220 * Math.cos(rad), ly = -220 * Math.sin(rad);
+    const rx = 220 * Math.cos(rad), ry = 220 * Math.sin(rad);
+    out += `
+      <g transform="translate(640, 480)">
+        <rect x="-10" y="0" width="20" height="90" rx="5" fill="${PALETTE.brassDark}" stroke="${PALETTE.brass}" stroke-width="2"/>
+        <rect x="-70" y="84" width="140" height="18" rx="7" fill="${PALETTE.brassDark}" stroke="${PALETTE.brass}" stroke-width="2"/>
+        <g transform="rotate(${tilt.toFixed(2)})">
+          <rect x="-220" y="-8" width="440" height="16" rx="8" fill="${PALETTE.brass}"/>
+        </g>
+        <circle cx="0" cy="0" r="15" fill="${PALETTE.brassLight}" stroke="${PALETTE.brassDark}" stroke-width="3"/>
+        <circle cx="${lx.toFixed(1)}" cy="${(ly + 36).toFixed(1)}" r="26" fill="${PALETTE.gold}" stroke="${PALETTE.brassLight}" stroke-width="3"/>
+        <circle cx="${rx.toFixed(1)}" cy="${(ry + 36).toFixed(1)}" r="26" fill="${PALETTE.teal}" stroke="${PALETTE.brassLight}" stroke-width="3"/>
+      </g>
+    `;
+    return out;
+  }
+
+  window.renderAt = function (t) {
+    let svg = '';
+    if (t < 13.70) svg = renderAct1(t);
+    else if (t < 21.70) svg = renderAct2(t);
+    else if (t < 37.35) svg = renderAct3(t);
+    else if (t < 64.40) svg = renderAct4(t);
+    else if (t < 89.70) svg = renderAct5(t);
+    else if (t < 115.00) svg = renderAct6(t);
+    else svg = renderAct7(t);
+
+    svgEl.innerHTML = svg;
+
+    // Caption pill steps aside to TOP in Act 7 so it never covers the closing balance
+    RoomCaption.render(t, window.TA05_CAPTIONS, {
+      container: stageEl,
+      position: t >= 115.0 ? 'top' : 'bottom',
+      yOffset: 18,
+    });
+  };
+
+  window.renderAt(0);
+})();
+</script>
+</body>
+</html>

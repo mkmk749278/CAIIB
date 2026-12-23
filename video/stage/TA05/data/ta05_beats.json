@@ -1,0 +1,96 @@
+[
+  {
+    "t": 0.32,
+    "line_id": "N026",
+    "what": "Morning forex counter & question card"
+  },
+  {
+    "t": 5.5,
+    "line_id": "N026",
+    "what": "Popular myth card appears"
+  },
+  {
+    "t": 12.8,
+    "line_id": "N027",
+    "what": "NOT QUITE stamp slams on myth card"
+  },
+  {
+    "t": 13.8,
+    "line_id": "N027",
+    "what": "Manager cabin & tilted brass balance"
+  },
+  {
+    "t": 18.8,
+    "line_id": "N027",
+    "what": "Forward rate levels the balance"
+  },
+  {
+    "t": 21.75,
+    "line_id": "N028",
+    "what": "Evening port & borrow-dollar loop"
+  },
+  {
+    "t": 27.5,
+    "line_id": "N028a",
+    "what": "2% FREE vault door opens"
+  },
+  {
+    "t": 31.0,
+    "line_id": "N028a",
+    "what": "Vault door slams shut on 2% FREE"
+  },
+  {
+    "t": 37.4,
+    "line_id": "N029",
+    "what": "Treasury room & four input cards"
+  },
+  {
+    "t": 47.6,
+    "line_id": "N029a",
+    "what": "Rupee quarter growth 1 + 0.01625 = 1.01625"
+  },
+  {
+    "t": 56.3,
+    "line_id": "N029b",
+    "what": "Dollar quarter growth 1 + 0.01125 = 1.01125"
+  },
+  {
+    "t": 64.5,
+    "line_id": "N029c",
+    "what": "Home table with gold-over-teal fraction & calculator"
+  },
+  {
+    "t": 69.35,
+    "line_id": "N030",
+    "what": "Calculator types 85.6 x 1.01625 / 1.01125"
+  },
+  {
+    "t": 76.9,
+    "line_id": "N030",
+    "what": "10-second brass countdown ring"
+  },
+  {
+    "t": 86.84,
+    "line_id": "N030a",
+    "what": "Calculator reveals 86.0232",
+    "hold_end": 86.84,
+    "answer": "86.0232"
+  },
+  {
+    "t": 89.8,
+    "line_id": "N029d",
+    "what": "Daytime factory yard & 6-month scaling bar"
+  },
+  {
+    "t": 112.64,
+    "line_id": "N029d",
+    "what": "6-month forward reveals 87.55",
+    "hold_end": 112.64,
+    "answer": "87.55"
+  },
+  {
+    "t": 115.1,
+    "line_id": "N031",
+    "what": "Night treasury bookend balance & takeaway"
+  }
+]
