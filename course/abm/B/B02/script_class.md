@@ -293,6 +293,10 @@ N083 · On the twenty-first of November, two thousand and twenty-five, the Gover
 N084 · Those four codes are the Code on Wages, the Industrial Relations Code, the Occupational Safety, Health and Working Conditions Code — shortened to OSHWC Code — and the Code on Social Security. Today we focus closely on the two codes that reshape HR administration and welfare directly: the OSHWC Code and the Code on Social Security.
 > 1 M: 4 Code tiles; "OSHWC Code, 2020" and "Code on Social Security, 2020" highlighted [F5]
 
+N084a · The Industrial Relations Code took the place of three old Acts. A paper asked only the year of one: the Trade Unions Act is from nineteen twenty-six. The Standing Orders Act is nineteen forty-six, and the Industrial Disputes Act is nineteen forty-seven.
+
+> 1 C: "Industrial Relations Code replaced: Trade Unions Act 1926 · Standing Orders Act 1946 · Industrial Disputes Act 1947"
+
 N085 · Start with the OSHWC Code of two thousand and twenty. It replaces thirteen central labour laws — including the old Factories Act of nineteen forty-eight — with one single legislation.
 > 1 N: "OSHWC Code, 2020: replaces 13 central labour laws (incl. Factories Act, 1948)" [F6]
 

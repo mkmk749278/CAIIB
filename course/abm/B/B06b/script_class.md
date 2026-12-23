@@ -152,6 +152,22 @@ N040a · Raven himself later added a sixth one, Informational power. You hold a 
 N041 · Lock French and Raven's five in one rhythm: Title gives Legitimate, Prizes give Reward, Fear gives Coercive, Skill gives Expert, Respect gives Referent.
 > 1 C: "Memory hook: Title = Legitimate · Prizes = Reward · Fear = Coercive · Skill = Expert · Respect = Referent"
 
+N041a · Power is what you hold. Leadership is how you use it, and the papers ask for two kinds. A transactional leader works by exchange. Finish the target, get the reward. Miss it, and he corrects you.
+
+> 1 C: "Transactional leader: exchange · target → reward, slip → correction"
+
+N041b · A transformational leader changes what people want. He gives them a picture of the future, asks for new ideas, cares about each person, and they do more than they were asked.
+
+> 1 C: "Transformational leader: vision · new ideas · care for each person · example"
+
+N041c · Girish tells the team, clear forty files and you leave early on Saturday. Harish says, let us become the desk that no customer has to chase. Who is transactional, and who is transformational?
+
+> 1 B: "Girish: 40 files → early Saturday · Harish: the desk no customer has to chase" · H: 6 s
+
+N041d · Girish is transactional there, and Harish transformational. A good branch needs both.
+
+> 1 G: "Girish = transactional · Harish = transformational"
+
 N042 · Quick check. First: branch officers willingly adopt Harish's new audit routine simply because they deeply admire his integrity and want to work like him. Second: a manager warns clerks that anyone leaving before seven in the evening will get an adverse remark in their file. Name each base of power.
 > 1 N: "Check: (1) followed out of admiration for Harish · (2) threat of adverse file remark" · H: 6 s
 

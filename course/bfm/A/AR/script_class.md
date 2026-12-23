@@ -247,6 +247,16 @@ N046a · And when Meena's money has come, the bank sends an electronic certifica
 
 > 1 C: "e-BRC: electronic bank realisation certificate · bank → DGFT"
 
+N046b · Suppose Meena takes her goods to a trade fair in Paris and sells them there. She may open a foreign currency account abroad for that money. After the fair closes, how long can she keep it there?
+
+
+> 1 S: Meena's stall at a trade fair · "account abroad for sale proceeds" · H: 5 s
+
+N046c · One month from the day the fair closes. Then the balance must come home to India.
+
+
+> 1 C: "Exhibition / trade fair account: bring the balance home within 1 month of closing"
+
 N047 · October twenty twenty-six changed this branch the most. The old twenty-one days to give the export documents to the bank? Now each bank decides, in its own policy.
 
 > 1 C: "Old vs New (9) · Export doc submission = bank policy (old: 21 days from shipment)"
@@ -310,6 +320,16 @@ N060 · Eight o'clock is insurance and risk. ECGC protects Meena with a policy. 
 N061 · A cover, called ECIB. Old books call it a guarantee. The policy protects the exporter if the buyer fails. The cover protects the bank if the exporter fails.
 
 > 1 C: "Old vs New (15) · ECGC for banks = Cover (ECIB) · Surety Cover & EF Cover (old: EPG & EFG) · Small exporter WT: 90%"
+
+N061a · ECGC also covers exporters who sell IT services, not goods. There are two policies. One for a specific customer, one for many customers. The papers call them SITES and MITES. S for single, M for multi.
+
+
+> 1 C: "IT-enabled services: Specific Customer (SITES) · Multi Customer (MITES)"
+
+N061b · Both pay eighty per cent, and both run for twelve months. They cover commercial and political risk.
+
+
+> 1 C: "80% cover · 12 months · commercial + political risk"
 
 ## Branch Eight (Nine O'Clock) · Referees
 

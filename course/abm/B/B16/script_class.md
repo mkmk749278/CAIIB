@@ -94,6 +94,11 @@ N020 · Who leads a bank's formal effort to capture and protect this institution
 
 > 1 N: "Role card — Chief Knowledge Officer (CKO): Leads knowledge capture & sharing to prevent brain drain | Note (seen in class notes): Knowledge workers include creators, handlers, and processors"
 
+N020b · So why does a bank spend money on all this? Past case studies ask for the main goal. Better work from employees, better decisions, and new ideas. If one option says raise employee productivity, and the others say cut cost, or enter new markets, take productivity.
+
+
+> 1 C: "Goals of KM: employee productivity ↑ · better decisions · innovation" · 2 N: "not: cost-cutting, advertising, market reach"
+
 N021 · Before we trace how Raghuveer's wisdom moves from his head into the bank's system, learn one list that past papers ask often: the five core components of Knowledge Management.
 
 > 1 N: "High-weight badge — Five Core Components of KM (10+ exam sources): People, Process, Technology, Structure, Culture"
@@ -147,6 +152,11 @@ N032 · The trains running on those tracks are the content formats, and a smart 
 N033 · For uniform rules like KYC or anti-money-laundering updates across ten thousand staff, self-paced Web-Based Training, or WBT, and short mobile micro-learning modules on the LMS work best because officers learn at their own pace. For interactive discussion on a brand-new RBI circular, Virtual Instructor-Led Training (VILT) connects an expert live with dispersed branches. And for high-stakes practical skills — like handling a simulated branch security drill or complex treasury dealing — Virtual Reality (VR) or interactive simulations let officers practise safely without real-world loss.
 
 > 1 N: "Method guide — WBT/CBT (self-paced scale) | VILT (live remote interaction) | VR/AR & Simulations (safe hands-on practice)"
+
+N033a · Don't mix up VR and AR. In Virtual Reality, you wear the headset and the whole world is made by the computer. In Augmented Reality, you still see your real counter, and the computer adds labels and instructions on top of it.
+
+
+> 1 S: left, officer inside a computer-made vault "VR: all computer" · right, a real counter with floating labels "AR: real + added"
 
 N034 · Past papers have also asked which statements about e-learning are true. It lets learners study at their own pace, can induce a sense of isolation when done alone, and can be both cost-effective at scale and costly to develop upfront — all three are true.
 

@@ -110,6 +110,46 @@ N022b · This running total has its own name: the Cumulative Distribution Functi
 
 > 1 C: "CDF, F(x) = chance that X is x or less"
 
+N022c · Three short names look alike in the options, so sort them now. PMF, probability mass function, is for things you count. It gives the chance of each exact value.
+
+
+> 1 C: "PMF · counted · chance of each exact value"
+
+N022d · PDF, probability density function, is for things you measure. It is the height of the smooth curve. The height is not a chance. The area under the curve is the chance, and the whole area is one.
+
+
+> 1 C: "PDF · measured · height of the curve · area = probability · total area = 1"
+
+N022e · And CDF works for both. It is the running total up to a value. So for a measured thing, which one gives you a probability straight away: the PDF, or the CDF?
+
+
+> 1 B: "PDF or CDF: which one is already a probability?" · H: 5 s
+
+N022f · The CDF. With the PDF, you still have to find an area.
+
+
+> 1 G: "CDF ✓"
+
+N022g · One smooth curve has come up as a sum: the exponential distribution. It is used for how long you wait, or how long a machine lasts. You need only the mean.
+
+
+> 1 S: a curve that starts high and falls away · "exponential: waiting time, lifetime"
+
+N022h · The chance that it lasts longer than a certain time is e to the power minus time over mean. For less than that time, take it away from one.
+
+
+> 1 C: "P(X > t) = e to the power −(t ÷ mean) · P(X < t) = 1 − that" · 2 N: "mean = SD in this curve"
+
+N022i · A bulb lasts one thousand hours on average. What is the chance that it fails before five hundred hours? The paper gives e to the power minus zero point five as zero point six zero six five.
+
+
+> 1 B: "mean 1,000 h · t = 500 h · e to the power −0.5 = 0.6065 · P(X < 500) = ?" · H: 8 s
+
+N022j · Five hundred over one thousand is zero point five. One minus zero point six zero six five is zero point three nine three five. So about thirty-nine per cent, not fifty.
+
+
+> 1 B: "1 − 0.6065 = 0.3935" · 2 N: "half the mean ≠ half the chance"
+
 ## Expected Value: The Probability-Weighted Long-Term Average
 
 N023 · Now Dheeraj answers Alka's first big question: what profit can Gomti Bank expect on average from this new retail loan product?
@@ -249,6 +289,11 @@ N053b · The mean is one times zero point eight zero, that is zero point eight z
 N053c · Now multiply the two chances: zero point eight zero times zero point two zero is also zero point one six. That is the short way for one yes-or-no trial: variance is p times q, the chance of yes times the chance of no.
 
 > 1 G: "One trial: variance = p × q = 0.80 × 0.20 = 0.16"
+
+N053d · And one yes-or-no trial has a name in the papers: a Bernoulli trial.
+
+
+> 1 C: "Bernoulli trial = one trial, two results · variance = p × q"
 
 ## Linear Transformations: What Happens to Mean and Variance Under a + bX
 

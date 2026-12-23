@@ -365,6 +365,26 @@ N087 · With lambda equal to one, P of zero is simply e to the minus one, which 
 
 > 1 G: "P(0) = e to the power −1 = 0.3679"
 
+N087a · One strange-looking question came up once. A restaurant gets one hundred visitors a day on average, Poisson. What is the chance of exactly one hundred? Your calculator can't work out the factorial of one hundred.
+
+
+> 1 B: "λ = 100 · P(X = 100) = ?" · 2 N: "100! → calculator error"
+
+N087b · When the count asked is the average itself, and it is large, there is a short way. One, divided by the square root of two times pi times lambda.
+
+
+> 1 C: "large λ: P(X = λ) ≈ 1 ÷ √(2 × π × λ)"
+
+N087c · Two times three point one four one six, times a hundred, is six hundred and twenty-eight point three two. Its square root is twenty-five point zero seven. One divided by that is about zero point zero four.
+
+
+> 1 B: "2 × 3.1416 × 100 = 628.32 → √ = 25.07 → 1 ÷ 25.07 = 0.0399"
+
+N087d · So even the most likely number has only a four per cent chance. The options were close to that, so pick the one near zero point zero four.
+
+
+> 1 N: "past option: 0.0398 · choose the nearest"
+
 ## Part 4 · Shape Card: Skewness and Kurtosis of Binomial and Poisson
 
 N088 · Before we test everything in a branch audit, past exams also ask how these two curves are shaped. A Poisson curve is highest near its average, lambda. Two measures tell us more: skewness, how far a curve leans, and kurtosis, how sharp its peak is. Each curve has one short formula for each.

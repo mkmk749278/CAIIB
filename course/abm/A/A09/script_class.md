@@ -64,6 +64,11 @@ N013 · What if you cannot list equally likely outcomes ahead of time — say, y
 
 > 1 C: "Empirical / Relative Frequency: Observed count ÷ Total trials (from stable past data)"
 
+N013a · And when there is no count and no record at all, say, the chance that a brand-new scheme works in its first year, an experienced officer gives his own estimate. That is subjective probability. So three kinds: classical, empirical and subjective.
+
+
+> 1 C: "Three kinds: classical (equal chances) · empirical (past records) · subjective (expert's judgement)"
+
 N014 · In exams, classical probability often shows up with a standard deck of fifty-two playing cards. There are four aces in the deck, so the chance of drawing an ace on one pick is four divided by fifty-two, which simplifies to one over thirteen, or about zero point zero seven six nine.
 
 > 1 B: "Single Ace: 4 ÷ 52 = 1/13 ≈ 0.0769"
@@ -322,6 +327,11 @@ N075 · Look at what just happened, and not one Greek letter in it. You just app
 
 > 1 C: "Bayes' Theorem: Prior P(DSA) = 40% + Evidence (NPA) → Posterior P(DSA | NPA) = 62.5%"
 
+N075a · Some papers print it only as a formula, so know its face. On top, one branch of the tree: the prior, times the chance of the evidence on that branch. Below, the same product for every branch, added together.
+
+
+> 1 C: "P(A₁ | B) = P(A₁) × P(B | A₁) ÷ [ P(A₁) × P(B | A₁) + P(A₂) × P(B | A₂) ]"
+
 N076 · If you ever want the formal equation, it is the exact same arithmetic written in decimals: numerator zero point four zero times zero point zero five, divided by the sum of zero point six zero times zero point zero two plus zero point four zero times zero point zero five. Both routes give zero point six two five.
 
 > 1 C: "Bayes Formula: P(D|NPA) = [P(D)·P(NPA|D)] ÷ [P(B)·P(NPA|B) + P(D)·P(NPA|D)]"
@@ -375,6 +385,16 @@ N087 · Second, favorable ways to pick one ace from four aces and one non-ace fr
 N088 · Third, divide favorable by total: press one hundred and ninety-two, divided by, one thousand three hundred and twenty-six, equals zero point one four four eight. Divide top and bottom by six and you get the exact fraction thirty-two over two hundred and twenty-one.
 
 > 1 B: "192 ÷ 1326 = 32/221 ≈ 0.1448"
+
+N088a · Now change one word. Not exactly one ace, but at least one ace. Two aces are also allowed now. What will you do?
+
+
+> 1 B: "2 cards · P(at least one ace) = ?" · H: 10 s
+
+N088b · Go through none. Pairs with no ace: forty-eight times forty-seven, divided by two, one thousand one hundred and twenty-eight. Take that from one thousand three hundred and twenty-six, and one hundred and ninety-eight pairs remain. Divide, and it is zero point one four nine three.
+
+
+> 1 B: "1,326 − 1,128 = 198 · 198 ÷ 1,326 = 0.1493" · 2 N: "exactly one 0.1448 · at least one 0.1493"
 
 N089 · Try a short branch combination sum yourself. From a folder of six loan files — two gold loans and four housing loans — an auditor picks two files at random. Using combinations on your calculator, what is the probability that both picked files are gold loans?
 

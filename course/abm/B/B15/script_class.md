@@ -168,6 +168,11 @@ N038 · Screen One — payslips, leave applications, and personal address update
 
 > 1 N: "Base tier highlighted — Operational e-HRM: Payroll, leave, personal data updates → Efficiency & cost savings"
 
+N038a · A past question calls this first level Transactional e-HRM. It is the same thing. Payslips and leave are daily transactions.
+
+
+> 1 N: "Operational = Transactional e-HRM in some papers"
+
 N039 · Screen Two — online recruitment and interviews, e-learning, e-appraisal, and reward communication — is Relational e-HRM. Its focus is supporting HR business processes and strengthening virtual relationships, communication, and service quality between employees, managers, and HR.
 
 > 1 N: "Middle tier highlighted — Relational e-HRM: e-Recruitment, e-Learning, e-Appraisal, Rewards → Supporting HR interactions & virtual relationships"

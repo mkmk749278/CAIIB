@@ -92,6 +92,11 @@ N020 · If a question asks for the exact middle ninety-five per cent, you step o
 
 > 1 B: Mark ±1.96σ = exact 95.00% · N: "Exact 95% → μ ± 1.96σ" [F3]
 
+N020a · And for the exact middle ninety per cent, it is one point six four five on each side. So keep the three together: ninety, one point six four five. Ninety-five, one point nine six. Ninety-nine, two point five eight.
+
+
+> 1 C: "Middle 90% → ±1.645 · 95% → ±1.96 · 99% → ±2.58"
+
 N021 · On Lucknow's desk, press one point nine six times four equals seven point eight four; then eighteen minus seven point eight four is ten point one six days, and eighteen plus seven point eight four is twenty-five point eight four days. Keep this rhyme handy: sixty-eight, ninety-five, ninety-nine point seven — and one point nine six for ninety-five clean.
 
 > 1 N: "1.96 × 4 = 7.84 → 18 − 7.84 = 10.16; 18 + 7.84 = 25.84 days" · C: "Hook: 68, 95, 99.7 — and 1.96 for 95 clean"
@@ -171,6 +176,16 @@ N038 · Almost every exam table in this paper gives the area from the centre, z 
 N039 · Read the row for z equals one point five zero: the table gives zero point four three three two.
 
 > 1 G: Highlight row "z = 1.50 → 0.4332"
+
+N039a · Some papers print another kind of table, which starts from the far left. How do you know? Look at the row for z equals zero. If it says zero, the table starts from the centre, like ours. If it says zero point five, it starts from the far left.
+
+
+> 1 C: "z = 0 row → 0.0000: from the centre · 0.5000: from the far left"
+
+N039b · In that second table, one point five zero shows zero point nine three three two. It has already added the left half. So for the upper tail, take it from one, not from half.
+
+
+> 1 B: "from the far left: 1.50 → 0.9332 · upper tail = 1 − 0.9332 = 0.0668"
 
 N040 · Stop right here before pressing a single key. This is the commonest slip in the whole lesson, and past papers go for it again and again.
 

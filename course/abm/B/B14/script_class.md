@@ -102,6 +102,16 @@ N017 · Past exams have also tested a short three-step sequence for resolving wo
 
 > 1 C: "LTR = Listen, Talk, Resolve (three-step sequence as asked in past exams; Dec 2025 & Jun 2026)"
 
+N017a · One paper wrote the middle step as mediate: listen, mediate, resolve. It is the same order. In mediation, a neutral person helps the two sides to agree, but does not decide for them.
+
+
+> 1 C: "listen → talk / mediate → resolve" · 2 N: "mediator helps, does not decide"
+
+N017b · If the neutral person does decide, and both must accept it, that is arbitration.
+
+
+> 1 C: "mediation = helps them agree · arbitration = gives a binding decision"
+
 N018 · Quick check. Suppose a branch head settles a leave clash by cutting both officers' requested holidays in half, and both leave the room unhappy. Under Follett's framework, which method was used, and why did Follett warn against relying on it?
 
 > 1 C: "Check 1: Both officers' leave cut in half — which Follett method, and why does it fail?" · 2 H: 5 s
