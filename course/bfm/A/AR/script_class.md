@@ -165,6 +165,10 @@ N031d · And if a man invests abroad under LRS, and the income lies there unused
 
 > 1 C: "LRS income not reinvested: bring it back in 180 days" [LRS Master Direction para 17]
 
+N031e · One more from this table. A man lends rupees to his son, who is an NRI. The son may use the money in India, but not for everything. No chit fund, no Nidhi company, no farming or plantation, no real estate business, no farm houses, and no trading in development rights, TDRs.
+
+> 1 C: "Rupee loan to an NRI relative ✗ chit fund · Nidhi company · agriculture / plantation · real estate business · farm houses · TDRs"
+
 ## Branch Three (Two O'Clock) · People Abroad
 
 N032 · Two o'clock is people abroad. Meera works as a nurse in Dubai and gets rent from her flat in Kochi. Where does the rent go: her NRE account or her NRO account?
@@ -224,6 +228,10 @@ N039f · Vikram is home now, with dollars in his RFC Domestic account. Next year
 
 
 > 1 C: "Resident again → non-resident: RFC(D) balance → NRE / FCNR(B)"
+
+N039p · What is this RFC Domestic account? A resident comes back from a trip with some dollars left, or he gets a gift in dollars from abroad. He can keep them in this account, as foreign money. But not for long. What comes in during one month must be changed into rupees by the last day of the next month, except what he needs for an allowed payment.
+
+> 1 C: "RFC(D): resident individual · leftover travel money, gifts, honorarium from abroad · convert to ₹ by the last day of the NEXT month"
 
 N039g · And two old report names. STAT five was the return for FCNR B deposits. STAT eight was for NRE and NRO. Today one monthly return, NRD-CSR, covers non-resident deposits.
 
@@ -386,6 +394,10 @@ N061b · Both pay eighty per cent, and both run for twelve months. They cover co
 
 
 > 1 C: "80% cover · 12 months · commercial + political risk"
+
+N061p · And three letters: SAL. Specific Approval List. These are exporters with whom ECGC has had trouble. If a bank wants cover on a loan to one of them, it must first ask ECGC.
+
+> 1 C: "SAL = Specific Approval List (ECGC): bank needs ECGC's prior approval for these exporters"
 
 ## Branch Eight (Nine O'Clock) · Referees
 

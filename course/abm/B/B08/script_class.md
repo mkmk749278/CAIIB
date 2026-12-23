@@ -137,6 +137,10 @@ N027b · Four things lift morale, and a past paper gave all four. Tell people th
 
 > 1 C: "Morale: share goals · value ideas · recognise milestones · wellness and participation"
 
+N027c · A paper put the same thing in other words: individual level and organisation level. At the individual level, ask what this one person needs. Growth, respect, money. At the organisation level, ask what the bank does for everybody: fair rewards, a good culture, a clear goal.
+
+> 1 C: "Individual level: one person's needs · Organisation level: rewards, culture, shared goal for all"
+
 N028 · Lock in our first memory line: **X watches the clock, Y trusts the mind.**
 > 1 C: Hook 1 — "X watches the clock, Y trusts the mind"
 
