@@ -1,6 +1,6 @@
 # ABM · D06 · Internal Controls and Its Importance
 
-- Status: **c1.1 LOCKED (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_D06_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 8 / 8 / 8 / 9, fixed
+- Status: **c2 (23 Dec 2026): past-question gaps filled, mind map added; not locked until the zero-miss check passes** · c1 was · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_D06_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 8 / 8 / 8 / 9, fixed
 - Syllabus: D3.3 internal controls: types, five parts, two people, compulsory leave, limits. Facts with opened sources: `gemini_ABM_SCRIPT_D06_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module D · May / June 2027".
 - Story: see story_D.md; case: Beas Bank, Kangra branch: Chandan, Poonam, Saurabh.
@@ -66,6 +66,10 @@ N026 · In nineteen ninety-eight the Basel Committee, the club of the bank super
 
 > 1 C: "Basel Committee 1998: five parts of an internal control system"
 
+N026a · The same club has also written the Core Principles for good supervision, and there are twenty-nine of them. This number has come up in past papers. It is for the supervisors, not for your branch.
+
+> 1 C: "Basel Core Principles: 29 · for bank supervisors"
+
 N027 · The first is the people at the top. If the manager says, today we forget the rules, there is a queue, then the other four parts do not help you any more.
 
 > 1 C: "1. Management oversight and control culture"
@@ -123,6 +127,14 @@ N045 · An officer in the treasury says, please give me five days in May and fiv
 N046 · No, twice no. The ten days must be at a stretch, and they must be a surprise.
 
 > 1 C: "One spell · surprise"
+
+N046a · And one with no options. A cashier went on leave on Monday and came back on the next Friday, with one bank holiday in between. How many working days was he away? The week has five working days.
+
+> 1 C: "Leave Monday to Thursday of next week · 5-day week · 1 holiday → working days?" · H: 7 s
+
+N046b · Five days in the first week, and four in the second, from Monday to Thursday. That is nine. Take away the holiday, eight. Too short, he needs ten.
+
+> 1 C: "5 + 4 − 1 = 8 → less than 10 ✗"
 
 ## What no check can do
 
@@ -201,6 +213,10 @@ N069 · Three kinds of checks, and four things that can beat them. Say them once
 N070 · Preventive, detective, corrective. A tired eye, two who agree, a boss who pushes, and the cost.
 
 > 1 C: "Preventive · detective · corrective | error · collusion · override · cost"
+
+N070a · You can hang all of it on one key ring. Three keys for the kinds of checks. Five for the parts of a good system. And four rusty ones, for what can still go wrong.
+
+> 1 M: centre "Internal control" · "3 kinds: before, after, repair" · "5 parts: top, risk, checks, information, monitoring" · "4 limits: error, collusion, override, cost" · "Daily: maker-checker, 10 days' leave"
 
 N071 · Tomorrow, at your own desk, look for two checks. One that stops a mistake before it happens, and one that finds it in the evening.
 

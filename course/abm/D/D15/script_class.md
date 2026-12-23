@@ -1,6 +1,6 @@
 # ABM · Module D · Lesson D15 · Reporting a Fraud: Red Flags, Days and Provision
 
-- Status: **c1.1 LOCKED (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_D15_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 9 / 8 / 9 / 9, fixed
+- Status: **c2 (23 Dec 2026): past-question gaps filled, mind map added; not locked until the zero-miss check passes** · c1 was · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_D15_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 9 / 8 / 9 / 9, fixed
 - Syllabus: D7.5 fraud: early warning, red flag, natural justice, reporting to police, RBI and DAKSH, provisions, after a fraud. Facts with opened sources: `gemini_ABM_SCRIPT_D15_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module D · May / June 2027".
 - Story: see story_D.md; case: Chilika Bank, Gopalpur (private): Manjari, Ratna.
@@ -47,6 +47,10 @@ N017 · If all loans and guarantees to this customer together make three crore r
 N018 · Old books say fifty crore here. That was the rule before. Today it is three.
 
 > 1 C: "Old trap: ₹50 crore ✗ · now ₹3 crore"
+
+N018a · Whose three crore? What this one bank has given him. It may be alone, or three banks may lend together. Each bank looks at its own part.
+
+> 1 C: "₹3 crore: this bank's own exposure · sole, multiple or consortium"
 
 N021 · And a flag cannot wave for years. Within one hundred and eighty days the bank decides, fraud or no fraud. If it needs longer, it must explain that to a special committee of the Board.
 
@@ -98,6 +102,10 @@ N038 · Ten million is one crore. So it is six crore, and the C-B-I gets it.
 
 > 1 C: "60 million = ₹6 crore → CBI"
 
+N038a · In old papers you see other steps for the public sector banks. Three crore, twenty-five crore, fifty crore, and a joint director in Delhi. All gone. Only one line is left, six crore.
+
+> 1 C: "Old steps ₹3 / 25 / 50 crore, CBI Joint Director ✗ · Now one line: ₹6 crore"
+
 N039 · The second door is RBI. There is an online form, the Fraud Monitoring Return, FMR. It goes in for every fraud, even for five hundred rupees, within fourteen days from that date of classification.
 
 > 1 C: "FMR (Fraud Monitoring Return): every amount · within 14 days of classification"
@@ -113,6 +121,14 @@ N041 · Older teachers tell you about a flash report and a monthly certificate. 
 N043 · Now another kind. A customer calls, somebody has paid with my card. That is a payment fraud, and it has its own quick road, a system called DAKSH. Seven days, and every amount. Even if somebody only tried and failed.
 
 > 1 C: "Payment fraud: DAKSH, within 7 calendar days · any amount · attempted ones too"
+
+N043a · Such cases also have a list of their own, the Central Payments Fraud Information Registry, CPFIR. The card fraud goes there. The rice mill goes into the other one.
+
+> 1 C: "CPFIR: payment frauds · CFR: frauds reported in the FMR"
+
+N043b · And if somebody comes with a real gun, and not with a computer? A robbery or a theft goes to RBI within seven days too, even if they ran away with nothing. And after every quarter there is a list of all of them, within fifteen days.
+
+> 1 C: "Robbery, theft, dacoity, burglary (attempts too): RBI in 7 days · quarterly return in 15 days"
 
 N040 · So, two forms. A loan fraud goes into the FMR, in how many days? And the card fraud into DAKSH, in how many?
 
@@ -135,6 +151,10 @@ N056 · Four crore rupees are gone. The bank must take them out of its profit. T
 N059 · And if you were late with the report? Then the whole amount, at once.
 
 > 1 C: "Reported late: 100 % at once"
+
+N059a · And RBI may also fine the bank for being late. That power is in the Banking Regulation Act, Section forty-seven A.
+
+> 1 C: "Late or missing report: RBI's penalty power, BR Act s. 47A"
 
 N060 · A sum. A fraud of sixteen crore, found in quarter three, October to December, and reported in time. We take four equal parts. How much is one part?
 
@@ -185,6 +205,14 @@ N072 · But suppose the mill goes through the insolvency court and gets new, hon
 N051 · Who watches all this from above? The special committee of the Board for frauds. At least three members of the Board. And the chair is never the Managing Director, but an independent or a non-executive director.
 
 > 1 C: "SCBMF: at least 3 Board members (1 whole-time + at least 2 independent / non-executive) · headed by an independent / non-executive director"
+
+N051a · Its short name in the exam is SCBMF. One of the three is a whole-time director, and at least two come from outside the daily business.
+
+> 1 C: "SCBMF: at least 3 = 1 whole-time + 2 independent / non-executive · chair not the MD"
+
+N051b · What does it do? It asks why the fraud was possible, and what must change. And the Board looks at the whole fraud policy again, at least once in three years.
+
+> 1 C: "SCBMF: root cause, better controls · Fraud policy: Board review at least once in 3 years"
 
 ## Gopalpur, Chilika Bank
 
@@ -241,6 +269,10 @@ N086 · Four clocks, and you give me the thing that belongs to each. Seven. Four
 N086b · Seven for the red flag on CRILC, and for a payment fraud on DAKSH. Fourteen for the FMR. Twenty-one for the customer's answer. One hundred and eighty for the decision.
 
 > 1 C: "7: CRILC, DAKSH · 14: FMR · 21: reply · 180: decision"
+
+N086c · Now see the road from above. First a smell, then a flag. A letter, and then the order. There the road splits, left to the police and right to RBI. And at the far end stand the bill, the staff, and the five years.
+
+> 1 M: road "Sign 30 days → Flag 7 / 180 days → Notice 21 days → Order" · left "Police: ₹1 lakh+ · PSB CBI from ₹6 cr · private SFIO from ₹1 cr" · right "RBI: FMR 14 · DAKSH 7" · end "Provision 4 quarters · staff, ABBFF ₹3 cr · 5 years no credit"
 
 N087 · The young officer who wrote rice is sitting outside Sunanda's door. He says, I made a mistake, I did not steal. Is there a difference? And who decides that?
 

@@ -1,6 +1,6 @@
 # D08 · "Who Tests the Testers: Compliance Testing, Statutory Audit, Credit Audit, and Good Compliance" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1.2 LOCKED (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_D08_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 7 / 7 / 8 / 8, fixed; r2: 8 / 8 / 9 / 9, fixed
+- Status: **c2 (23 Dec 2026): past-question gaps filled, mind map added; not locked until the zero-miss check passes** · c1 was · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_D08_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 7 / 7 / 8 / 8, fixed; r2: 8 / 8 / 9 / 9, fixed
 - Syllabus: D4.4 to D4.8 compliance testing, statutory audit, credit audit, good compliance. Facts with opened sources: `gemini_ABM_SCRIPT_D08_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module D · May / June 2027".
 - Story: see story_D.md; case: Pamba Bank, Kollam (public sector): Anirban, Sumitra.
@@ -51,6 +51,10 @@ N013 · So there is also a stranger. The compliance department must have a progr
 N015 · And the policy of the compliance department, how often is that looked at? Do you still know it?
 
 > 1 C: "The compliance policy: reviewed how often?" · H: 6 s
+
+N015a · You know the name for this programme from the first class. QAIP.
+
+> 1 C: "QAIP: outside review, at least once in 3 years"
 
 N016 · Every year. So keep the two apart. The policy every year, and the stranger at least once in three years.
 
@@ -158,6 +162,22 @@ N050 · He asks three things. Did we follow our own loan policy? Did we follow t
 
 > 1 C: "Policy? · Sanction terms? · Early warning signals?"
 
+N050a · When does he come? For a new or a renewed loan, three to six months after the sanction. He reads all the big ones. From the small ones he pulls a few without looking, say five to ten out of a hundred.
+
+> 1 C: "New / renewed loans: within 3–6 months of sanction · all above the cut-off · random 5–10 % of the rest"
+
+N050b · Then he comes back by the danger. High risk every three months, average risk every six, low risk once a year.
+
+> 1 C: "High risk 3 months · Average 6 months · Low risk 1 year"
+
+N050c · And where does he sit? Must he go and see the borrower's factory?
+
+> 1 C: "Credit audit: at the factory?" · H: 4 s
+
+N050d · No. He sits in the branch, with the files. This has come up as a trap.
+
+> 1 C: "At the branch, on site · no visit to the borrower's factory"
+
 N053 · An exam statement says: credit audit finds early warning signs, and then it starts the court case against the borrower. Which half is wrong?
 
 > 1 C: "'Finds early warnings and starts legal action.' Which half is wrong?" · H: 6 s
@@ -234,6 +254,14 @@ N071 · Two mistakes. It begins at five crore, and it goes on until the loan is 
 
 > 1 C: "From ₹5 crore · periodically, till full repayment"
 
+N071a · Sumitra has a sixth paper for you. A loan of high risk was last read by the credit audit in April. It is now August. And a low-risk loan was read last December. Which one is late?
+
+> 1 C: "High risk: last in April, now August · Low risk: last December → who is late?" · H: 6 s
+
+N071b · The first. High risk means three months, so July. The other one has time until December.
+
+> 1 C: "High risk: due July → late · Low risk: due December"
+
 ## Four testers
 
 N072 · Now the four testers, without looking. Who are they? And one number: how often does the stranger come to the compliance department?
@@ -243,6 +271,10 @@ N072 · Now the four testers, without looking. Who are they? And one number: how
 N074 · Compliance testing, the statutory auditor, credit audit, and the legal audit of the deeds. And Zubin, the internal auditor, stands behind them all. The stranger comes at least once in three years.
 
 > 1 C: "Compliance testing · statutory audit · credit audit · legal audit of title deeds · 3 years"
+
+N074a · See them as four people round your desk. On your left compliance with a few samples, and in front of you the firm that signs the accounts. On your right the credit auditor with the loan files. The lawyer stands behind you and holds the deeds. And at the door waits the stranger, who comes every three years.
+
+> 1 M: centre "Who tests the brakes?" · "Compliance testing: samples" · "Statutory: 3 years, 6 away, 15 %" · "Credit audit: 3–6 months, 3 / 6 / 12" · "Legal audit: ₹5 crore, till repaid" · door "QAIP: 3 years"
 
 N079 · Take one thought home. All these people look at the work of others. But at night, when the last tester has gone, what makes an officer follow the rule when nobody is watching?
 

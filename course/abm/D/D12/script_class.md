@@ -1,6 +1,6 @@
 # D12 · "Twice Tenzin Got It Wrong: The Compliance Officer in a Finance Company" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1.1 LOCKED (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_D12_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 9 / 8 / 9 / 9, fixed
+- Status: **c2 (23 Dec 2026): past-question gaps filled, mind map added; not locked until the zero-miss check passes** · c1 was · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_D12_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 9 / 8 / 9 / 9, fixed
 - Syllabus: D6.3 compliance function and CCO in finance companies, compared with banks. Facts with opened sources: `gemini_ABM_SCRIPT_D12_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module D · May / June 2027".
 - Story: see story_D.md; case: Brahmani Credit and Brahmani Housing Finance, Durgapur: Debabrata, Indrani.
@@ -21,6 +21,10 @@ N002 · Must every finance company have such a person? That was your question. R
 N009 · Only from the Middle Layer upwards. On the ground floor these rules do not apply.
 
 > 1 C: "Compliance Function rules: Middle Layer and Upper Layer only · not the Base Layer"
+
+N009a · That is the answer for today. But RBI has written a new rule on the twenty-second of December, twenty twenty-six, and it will change this from the first of April, twenty twenty-seven. We come back to it at the end.
+
+> 1 C: "Today: Middle and Upper Layer · Change coming on 1 April 2027"
 
 N004 · Mechi is in the Middle Layer, you remember, because the three small companies were added up. So the chair must be filled.
 
@@ -106,6 +110,10 @@ N019 · And when RBI has inspected the company, the answer to RBI always goes th
 
 > 1 C: "Reply to RBI's inspection report: necessarily through the compliance office"
 
+N019a · The policy of the compliance office is looked at every year, as in the bank. And once a year she asks where the company could break a rule.
+
+> 1 C: "Policy review: yearly · Compliance risk assessment: yearly"
+
 ## Durgapur, two sisters
 
 N028 · And now without Sunanda's help. In Durgapur, Debabrata runs two sister companies. Brahmani Credit is in the Middle Layer. Brahmani Housing Finance is so big that it is in the Upper Layer.
@@ -152,6 +160,28 @@ N040 · No. First his table, then the market.
 
 > 1 C: "CCO evaluates before launch"
 
+## After the first of April
+
+N040a · Now the new rule. From the first of April, twenty twenty-seven, every finance company needs a compliance head and an audit head. The ground floor too. Only there, a suitable senior person is enough.
+
+> 1 C: "From 1 April 2027: CCO and Head of Internal Audit in EVERY NBFC · Base Layer: 'suitably senior'"
+
+N040b · Do you remember the second door, three levels in the Middle Layer? RBI closes it. Two levels below the chief executive, for the Middle and the Upper Layer.
+
+> 1 C: "Second door closed: 2 levels for Middle and Upper"
+
+N040c · And this work can't be given to an outside firm. Before a big company changes one of these people, RBI must know it five working days earlier.
+
+> 1 C: "No outsourcing · Middle and Upper: 5 working days' notice to RBI"
+
+N040d · So Indrani, three levels below the chief executive. Could Debabrata appoint her in May twenty twenty-seven?
+
+> 1 C: "3 levels below, Middle Layer, May 2027 → possible?" · H: 5 s
+
+N040e · No. In December, yes, in May, no. So always look for the date in the question.
+
+> 1 C: "Dec 2026 ✓ · May 2027 ✗ → read the date"
+
 ## Two doors
 
 N041 · Say the two doors once more. What may be shorter, what may be lower, and on which floors?
@@ -161,6 +191,10 @@ N041 · Say the two doors once more. What may be shorter, what may be lower, and
 N041b · The time, one year shorter, in the Middle and the Upper Layer. The rank, one level lower, only in the Middle Layer.
 
 > 1 C: "Tenure: 3 → 2 years (Middle, Upper) · Rank: 2 → 3 levels (Middle only)"
+
+N041c · A small drawing for the notebook. The chair stands in the middle. On the left, everything that is the same as in a bank. On the right, the two doors. And below, in another colour, the first of April.
+
+> 1 M: centre "NBFC's CCO" · left "Same: Board decides · RBI before · no dual hat · new products" · right "Doors: 2 years (exception) · 3 levels (Middle)" · below "1 April 2027: every NBFC · 2 levels · 5 days"
 
 N042 · Tomorrow we leave the quiet world of rules. Somebody has copied the signature of a customer on a cheque, and has taken the money. Is this forgery, or is it fraud? Or is it both?
 

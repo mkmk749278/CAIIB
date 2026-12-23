@@ -1,6 +1,6 @@
 # D07 · "Ten Deals, Nine Unchecked Months: Compliance Risk, Inherent Risk, and Control Risk" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1.2 LOCKED (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_D07_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 7 / 8 / 7.5 / 8.5, fixed; r2: 9 / 9 / 9 / 9
+- Status: **c2 (23 Dec 2026): past-question gaps filled, mind map added; not locked until the zero-miss check passes** · c1 was · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_D07_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 7 / 8 / 7.5 / 8.5, fixed; r2: 9 / 9 / 9 / 9
 - Syllabus: D4.1 compliance issues, D4.2 compliance risk, D4.3 inherent risk, control risk and scoring. Facts with opened sources: `gemini_ABM_SCRIPT_D07_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module D · May / June 2027".
 - Story: see story_D.md; case: Netravati Commercial Bank, Mangaluru: Soumya, Madhumita.
@@ -68,6 +68,14 @@ N023 · The people at the desk can also look at themselves. They sit together an
 
 > 1 C: "RCSA = Risk and Control Self-Assessment, done by the desk itself"
 
+N023a · Two more tools stand beside it. One looks forward. You watch a number, for example how many entries are open, and when it climbs, you wake up before the accident. This is a key risk indicator, KRI.
+
+> 1 C: "KRI = key risk indicator · looks forward · early warning"
+
+N023b · The other looks back. The accident has happened, and you ask why, and again why, until you reach the real reason. This is root cause analysis.
+
+> 1 C: "Root cause analysis · looks back · why did it happen?"
+
 N017 · Tenzin wants to say it back. Compliance risk is the risk that RBI fines us. What did he forget?
 
 > 1 C: "'The risk that RBI fines us.' What is missing?" · H: 7 s
@@ -85,6 +93,22 @@ N026 · Two neighbours have come up in past exams, so meet them quickly. If the 
 N027 · And if a fraud eats the whole capital, or a ban closes the bank, the exam calls it annihilation risk. You will not find this word in RBI's rules, only in question papers.
 
 > 1 C: "Annihilation risk (exam term): loss, fraud or ban that ends the bank"
+
+N027a · And the big neighbour, operational risk. A process fails, a person fails, a system fails, or something comes from outside, like a flood. RBI's sentence has a tail that exams love. Legal risk is inside. Strategic risk and reputation risk are outside.
+
+> 1 C: "Operational risk: process · people · systems · external events · legal risk IN · strategic and reputational risk OUT"
+
+N027b · A customer wins a court case against the bank, because a form was badly written. Is this operational risk?
+
+> 1 C: "Lost court case over a bad form → operational risk?" · H: 4 s
+
+N027c · Yes, legal risk belongs to it. But if the newspaper writes about it and people leave, that part is reputational risk.
+
+> 1 C: "Legal → operational ✓ · Lost trust → reputational"
+
+N027d · And liquidity risk is the simplest. The bank is healthy, but today it has no cash in hand for the people at the counter.
+
+> 1 C: "Liquidity risk: cannot pay when the money is due"
 
 ## The road and the brakes
 
@@ -137,6 +161,10 @@ N045 · No, it is high risk. Good brakes do not make the mountain flat. And when
 N050 · Only if both are low is the risk low, that is box G. And beside the box Zubin always writes one more word, better, worse, or the same. If a box is already very high, and it says worse, he does not wait for his next turn. He goes there at once.
 
 > 1 C: "G: Low Risk · Very High (B or F) + increasing trend → immediate audit attention"
+
+N050a · Now fill the boxes that are left. In the middle of the square sits box E, and it is high. Beside it on the left, D, is medium. Box F on the right is very high. And H, a village lane with middling brakes, is medium.
+
+> 1 C: "A High · B Very high · C Extremely high / D Medium · E High · F Very high / G Low · H Medium · I High"
 
 ## Two small multiplications
 
@@ -191,6 +219,14 @@ N072 · One branch gets a two. Tenzin wants to send them a sad letter, only two 
 N073 · He should send flowers. On this thermometer two means well controlled.
 
 > 1 C: "2 → well controlled"
+
+N073a · One more habit belongs to the compliance risk of every branch, and that is the report about cash. A customer brings ten lakh rupees or more in cash. The report goes to the Government's financial intelligence unit in Delhi by the fifteenth of the next month.
+
+> 1 C: "CTR: cash ₹10 lakh and above · to FIU-IND by the 15th of next month"
+
+N073b · And if something looks wrong, the amount does not matter at all. That is the suspicious transaction report, and nobody tells the customer about it.
+
+> 1 C: "STR: any amount · do not tip off the customer"
 
 ## Mangaluru, Netravati Commercial Bank
 
@@ -255,6 +291,10 @@ N091 · Without your notebook now. In what three ways can a broken rule hurt the
 N092 · Sanctions, a financial loss, and the good name. Inherent before, residual after.
 
 > 1 C: "Sanctions · financial loss · reputation · inherent → residual"
+
+N092a · On a clean page, draw the road with the brakes in the middle. On one side the three ways to get hurt, on the other side the nine boxes. Below them the two small multiplications. And above, the neighbours, beginning with operational risk.
+
+> 1 M: centre "Road × brakes" · "3 hurts: sanction, loss, name" · "9 boxes: A High … C Extremely high … I High" · "Threat × vulnerability × control" · "Neighbours: operational, strategic, reputational, liquidity"
 
 N097 · Tomorrow, take one job from your own desk. Write down two things, how dangerous the road is, and how good the brakes are. And then think one step further. You say that your brakes are good. Who tests them?
 

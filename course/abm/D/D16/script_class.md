@@ -1,6 +1,6 @@
 # D16 · Who watches the watchers? The vigilance function
 
-- Status: **c1.2 LOCKED (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_D16_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 7 / 7 / 9 / 8, fixed; r2: 9 / 9 / 9 / 9
+- Status: **c2 (23 Dec 2026): past-question gaps filled, mind map added; not locked until the zero-miss check passes** · c1 was · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_D16_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 7 / 7 / 9 / 8, fixed; r2: 9 / 9 / 9 / 9
 - Syllabus: D7.6 vigilance in public sector banks (CVC, CVO), D7.7 vigilance in private and foreign banks (CIV). Facts with opened sources: `gemini_ABM_SCRIPT_D16_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module D · May / June 2027".
 - Story: see story_D.md; case: Kolleru Bank, Machilipatnam (public sector): Yamini, Mathew.
@@ -74,6 +74,10 @@ N019 · Past exams like to add a fourth one, corrective vigilance. It sounds goo
 
 > 1 C: "Trap: “corrective vigilance” ✗"
 
+N019a · Another word that you may meet is participative vigilance. The CVC wants the customers and the citizens to take part, for example in the Vigilance Awareness Week. That is an idea of the CVC, not a fourth box in this list.
+
+> 1 C: "Participative vigilance: citizens and customers join in · CVC's idea"
+
 N020 · Which of the three is it? One, an officer has sat at the cash desk for five years and must now change. Two, an officer loses two increments after an inquiry. Three, somebody notices that the same signature is on every bill.
 
 > 1 C: "1. Desk change after 5 years · 2. Loses increments · 3. Same signature on every bill" · H: 12 s
@@ -128,6 +132,10 @@ N037 · The commissioner. The officer sits in one bank.
 
 > 1 C: "CVC: Commissioner · CVO: in one bank"
 
+N037a · How does RBI see this work in the public sector? Four times a year the bank sends a return about its fight against corruption, the Vigilance Monitoring Return, VMR.
+
+> 1 C: "Vigilance Monitoring Return (VMR-I): quarterly"
+
 ## In a private or a foreign bank
 
 N043 · Teesta Bank is private. No CVC, no CVO. But RBI wants the same work here too. The woman with the pile of files has this job. She is the Chief of Internal Vigilance, the CIV.
@@ -142,6 +150,10 @@ N047 · Because then one day she would have to investigate herself.
 
 > 1 C: "She would investigate herself"
 
+N047a · And why must she speak with the police at all? Because they hear one half of the story, and she hears the other. So they meet from time to time and put the halves together.
+
+> 1 C: "CIV and police / SFIO: cross-check information, regular meetings"
+
 N049 · How long does she stay? Also three years, and up to two more, so five in one bank. If she goes to another private bank with the same job, all her years together may not be more than six.
 
 > 1 C: "CIV: 3 years + up to 2 · with a change of bank: 6 years overall"
@@ -149,6 +161,14 @@ N049 · How long does she stay? Also three years, and up to two more, so five in
 N051 · In the first week of every month she goes through all her open cases. No file should sleep here.
 
 > 1 C: "First week of every month: review of all pending matters"
+
+N051a · Now a surprise. A letter without a name arrives on her table. For the CVC, and for RBI, it would be a dead letter. Is it dead for her too?
+
+> 1 C: "Letter without a name → to the CIV: dead?" · H: 5 s
+
+N051b · No. RBI says, she may look at it, if there is something in it. This difference is a lovely trap.
+
+> 1 C: "Unsigned complaint: CVC ✗ · RBI's scheme ✗ · CIV may act on merit ✓"
 
 N056 · The police are different in the two worlds as well. From last time, a private bank with a fraud of one crore or more. Who gets it?
 
@@ -198,6 +218,10 @@ N072 · Is he free then? No. He signed for something that he never saw. For this
 
 > 1 C: "Not free: ordinary disciplinary case for negligence"
 
+N072a · Tenzin asks, and if somebody finds such a mistake only after ten years? Past papers give this answer. After four years, or after two internal audits have seen nothing, one normally lets an honest mistake rest. But never a fraud, never a crime, and never bad intention.
+
+> 1 C: "As past papers put it: normally no action after 4 years or 2 internal audits · not for fraud, crime or bad intention"
+
 N074 · Before you go, fill in the two worlds. Public sector bank, who watches inside the bank, and who watches above? And in a private bank, who is it inside?
 
 > 1 C: "Public: inside ? above ? · Private: inside ?" · H: 12 s
@@ -213,6 +237,10 @@ N076 · And the three parts of the work?
 N077 · Preventive, detective, punitive. Before, during, after.
 
 > 1 C: "Preventive · Detective · Punitive"
+
+N077a · And the whole module ends with one picture. Two houses. On the left the public sector bank, with the CVO inside and the CVC far above it. On the right the private bank, with the CIV inside and RBI above. In the garden between them stand three trees, for before, during and after.
+
+> 1 M: left house "PSB: CVO (3 + 2 years) → CVC (3 members, Scale 5+)" · right house "Private: CIV (3 + 2, total 6) → RBI" · trees "Preventive · Detective · Punitive" · gate "5 signs of a vigilance case"
 
 N079 · The young man still works at Teesta Bank. They say that now he opens every sack himself, and that he has a small knife for it.
 

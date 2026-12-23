@@ -1,6 +1,6 @@
 # D02 · "The Chief Compliance Officer: Independence by Rule" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1.1 LOCKED (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_D02_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 9 / 9 / 9 / 9, fixed
+- Status: **c2 (23 Dec 2026): past-question gaps filled, mind map added; not locked until the zero-miss check passes** · c1 was · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_D02_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 9 / 9 / 9 / 9, fixed
 - Syllabus: D1.5 Chief Compliance Officer. Facts with opened sources: `gemini_ABM_SCRIPT_D02_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module D · May / June 2027".
 - Story: see story_D.md; case: Barak Commercial Bank, Dibrugarh: Niharika, Ashutosh, Debasis (opening: Kosi Commercial Bank: Birendra, Lokanath).
@@ -122,6 +122,10 @@ N041 · And there is a second pair of eyes. Before the bank appoints a CCO, or m
 
 > 1 C: "BEFORE appointment, early transfer or removal: tell RBI's Senior Supervisory Manager"
 
+N041a · Which department of RBI is that? The Department of Supervision. Past papers have asked for this name again and again, and they put the Department of Regulation beside it.
+
+> 1 C: "Intimation goes to RBI's Department of Supervision (not Regulation)"
+
 N042 · With the letter goes his full profile, and a certificate that he is fit and proper. The Managing Director signs that certificate.
 
 > 1 C: "Profile + fit and proper certificate signed by the MD & CEO + reasons for any change"
@@ -172,6 +176,10 @@ N058 · But some hats fit together. The bank also needs an officer against money
 
 > 1 C: "CCO + anti-money laundering officer: allowed where the bank's size and complexity justify it"
 
+N058a · In the question papers this second hat has a short name, AMLO, the Anti-Money Laundering Officer.
+
+> 1 C: "AMLO = Anti-Money Laundering Officer · allowed with the CCO's hat"
+
 N059 · And here is the third circle. Lokanath wants to stay on the committee that sanctions loans. In the morning he votes for a loan, and in the evening he must ask if it was against the rules.
 
 > 1 C: "Morning: votes for the loan · Evening: checks it"
@@ -179,6 +187,10 @@ N059 · And here is the third circle. Lokanath wants to stay on the committee th
 N060 · So the CCO cannot be a member of a committee where his two roles conflict. RBI names the ones for purchases and for sanctions. In other committees he may sit, but only to advise.
 
 > 1 C: "No conflicting committee (purchases, sanctions) · elsewhere: advisory role only · Circle 3"
+
+N060a · You may meet an answer that says, a CCO can sit on three committees at most. Look for that number in RBI's rules. It is not there. The question is never how many. It is always, does it clash?
+
+> 1 C: "'At most 3 committees' ✗ no such number in RBI's rules · Test: conflict of interest"
 
 N063 · A bank asks its CCO for two extra things. To be the officer against money laundering also, and to vote in the purchase committee. Which one is possible?
 
@@ -225,6 +237,32 @@ N075 · From July to September RBI held no meeting with a bank. The CCO says, go
 N076 · No. Then he must meet the Chief General Manager in that quarter.
 
 > 1 C: "No: meets the CGM, once every quarter"
+
+## A new letter from RBI
+
+N076a · At the end of twenty twenty-six a new letter came from RBI, and Sunanda read it two times. It is from the twenty-second of December. But it begins to work only on the first of April, twenty twenty-seven.
+
+> 1 C: "RBI, 22 December 2026 · in force from 1 April 2027"
+
+N076b · Until now the compliance head, the audit head and the risk head each had rules of their own. Now all three come into one room, and RBI calls them the control functions.
+
+> 1 C: "Control functions: CRO + CCO + Head of Internal Audit → one set of rules"
+
+N076c · For your four numbers this means something. The fifty-five years and the fifteen years go away. The bank writes its own age limit, and asks for good knowledge and the right experience. But three years in the chair, and not lower than two levels, these stay.
+
+> 1 C: "From April 2027: age limit = bank's own policy · 15 years → 'relevant experience' · Stay: 3 years, 2 levels"
+
+N076d · And the letter to RBI gets a date. At least five working days before. In the very biggest banks, the ones the whole country depends on, that is not enough. There RBI must first say yes.
+
+> 1 C: "Intimation: at least 5 working days before · D-SIBs: RBI's prior approval"
+
+N076e · May a bank give the compliance work to a big law firm? The new letter says no, for all three. The firm may help with one special question. The responsibility stays inside the house.
+
+> 1 C: "Control functions cannot be outsourced · Experts may assist"
+
+N076f · So which one do you write in the exam? Look for the date in the question. No date, and you see fifty-five among the options? Then it is asking about the rule you learnt first.
+
+> 1 C: "Before April 2027: 55 / 15 / 5 · From April 2027: bank's policy"
 
 ## Dibrugarh, Barak Commercial Bank
 
@@ -282,6 +320,10 @@ N102 · Now without paper, four numbers. The highest age. The years in banking, 
 N103 · Fifty-five. Fifteen, and five of them in control work. Three years. And every quarter.
 
 > 1 C: "55 · 15 and 5 · 3 years · every quarter"
+
+N103a · Draw it like a chair with four legs. Who may sit there. How long, and how high. Whom he answers to. And what he does in his year. On the back of the chair you write one sentence, can he say no and still have his job tomorrow?
+
+> 1 M: centre "CCO's chair" · "Who: up to 55, 15 + 5 years" · "How long: 3 years, 2 levels" · "Boss: MD or Board, alone with ACB" · "Year: risk plan, products, RBI"
 
 N105 · Take one question home. Compliance checks the business. But who checks compliance?
 

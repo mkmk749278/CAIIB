@@ -1,6 +1,6 @@
 # D05 · Who does what: from the Board to the branch
 
-- Status: **c1.1 LOCKED (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_D05_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 9 / 8 / 9 / 9, fixed
+- Status: **c2 (23 Dec 2026): past-question gaps filled, mind map added; not locked until the zero-miss check passes** · c1 was · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_D05_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 9 / 8 / 9 / 9, fixed
 - Syllabus: D3.1, D3.2, D3.4, D3.5 organisation of compliance: Board, senior management, Head Office, departments, field, overseas. Facts with opened sources: `gemini_ABM_SCRIPT_D05_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module D · May / June 2027".
 - Story: see story_D.md; case: Zuari Bank, Panaji: Cynthia, Anselm.
@@ -39,6 +39,64 @@ N012 · Four times a year the Board or its Audit Committee looks at how complian
 N013 · And the Board keeps two people apart, the one who helps you to follow the rules, and the one who later checks if you did. Compliance and internal audit are never one department.
 
 > 1 C: "Compliance ≠ internal audit: kept separate"
+
+N013a · Before we go down, look at the people round this table. And first ask, for whom are they sitting here? A shoe factory works for its owners. A bank has a second group, and it is much bigger.
+
+> 1 C: "For whom does a bank's Board work?" · H: 4 s
+
+N013b · The depositors. In a bank most of the money belongs to them, not to the shareholders. Then come the borrowers, the staff, RBI, the Government and the people of the town. All of them get hurt when the bank falls. They are its stakeholders.
+
+> 1 C: "Stakeholders: depositors · shareholders · customers · staff · regulators · Government, society"
+
+N013c · A question may put a stranger in this list. A rival bank, for example. It watches you, but it has no stake in you.
+
+> 1 C: "Which is NOT a stakeholder? A competitor"
+
+N013d · Next, who may sit here? At least fifty-one per cent of the directors must know something useful, says the Banking Regulation Act. Accounts, law, farming, small industry, economics. A table full of friends is not enough.
+
+> 1 C: "BR Act s. 10A: at least 51 % of directors with special knowledge"
+
+N013e · Some of them must also be strangers to the owners. They are the independent directors. How many? If a chairperson who does no daily work leads the Board, one third. If the boss himself is in that chair, or somebody close to the owners, then half.
+
+> 1 C: "Independent directors (SEBI, listed bank): one third if the chair is non-executive · half if executive, or a promoter"
+
+N013f · A Board has ten directors, and an executive chairperson. How many must be independent?
+
+> 1 C: "10 directors · executive chair → independent = ?" · H: 5 s
+
+N013g · Five. With a chairperson from outside it would be one third of ten, and because you cannot cut a director into pieces, four.
+
+> 1 C: "Half of 10 = 5 · one third of 10 = 3.33 → 4"
+
+## The table inside the table
+
+N013h · The Audit Committee is the smaller table. Nobody who runs the bank may sit there, only non-executive directors. Even the chairperson of the Board has to stay outside.
+
+> 1 C: "ACB: only non-executive directors · Chair of the Board is not a member"
+
+N013i · Who leads it? An independent director, who leads no other committee, and who never sits where loans are given. Guess why.
+
+> 1 C: "ACB chair: independent · chairs no other committee · in no credit committee · Why?" · H: 4 s
+
+N013j · In the morning he would say yes to a loan. In the afternoon he would have to ask if it was a good one.
+
+> 1 C: "Nobody audits his own decision"
+
+N013k · It meets at least once in every quarter. Three members must be there, and of those in the room, two out of three must be independent. One of them must really understand accounts.
+
+> 1 C: "ACB: every quarter · quorum 3 · two thirds of those present independent · one accounts expert"
+
+N013l · SEBI says it for listed companies in its own words. Never more than one hundred and twenty days between two meetings.
+
+> 1 C: "SEBI: at most 120 days between two audit committee meetings"
+
+N013m · And the Managing Director himself? Can the Board of a private bank choose him, and he starts on Monday? No. RBI must agree first, when he comes, when he is chosen again, and also when he is sent away. In a public sector bank the Government appoints him.
+
+> 1 C: "Private bank's MD & CEO: RBI's prior approval (BR Act s. 35B) · appointment, reappointment, removal"
+
+N013n · Keep the two jobs apart. The Board shows the direction and watches, that is governance. The people below do the daily work, that is management. A director who starts to sanction loans at the counter has forgotten where he sits.
+
+> 1 C: "Governance = direct and oversee (Board) · Management = run the bank (MD and team)"
 
 N014 · One floor below sits the Managing Director. He must see that there really is a compliance department, and that it is independent.
 
@@ -178,6 +236,14 @@ N068 · That is fine. And Cynthia puts her first tick on the list.
 
 > 1 C: "Allowed"
 
+N068a · She has one question left for him. The Audit Committee met with four directors, and two of them were independent. Was that a good meeting?
+
+> 1 C: "ACB meeting: 4 present, 2 independent → valid?" · H: 5 s
+
+N068b · No. Two thirds of four is more than two. She needed three.
+
+> 1 C: "Two thirds of 4 = 2.67 → 3 needed"
+
 ## The lift goes up again
 
 N070 · Who carries the overall responsibility? How often does the Board look? What may a compliance officer never do? And on what may her pay never depend?
@@ -187,6 +253,10 @@ N070 · Who carries the overall responsibility? How often does the Board look? W
 N071 · The Board. Every quarter, and once a year in detail. No audit and no inspection. And not on the business that she watches.
 
 > 1 C: "Board · quarterly + annual · audit / inspection · business line overseen"
+
+N071a · Now draw your house. On the top floor the Board, with the small table of the audit people in it. Under it the Managing Director. Then Sunanda. Then the officer in every branch, with a thin line up to her. And beside the house, with a door of his own, the internal auditor.
+
+> 1 M: "Board: overall responsibility" · "ACB: non-executive, quarterly, 2/3 independent" · "MD & CEO: independent department" · "CCO: head office" · "Branch officer: line to CCO, no audit" · side door "Internal audit: separate"
 
 N072 · Now you know the people. But people forget, and people get tired. Look at your counter tomorrow and ask yourself: what stops a mistake there, before any auditor sees it?
 

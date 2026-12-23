@@ -1,6 +1,6 @@
 # ABM · D14 · Banking and Cyber Frauds
 
-- Status: **c1.3 LOCKED (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_D14_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 7 / 9 / 9 / 9, fixed; r2: 7 / 8 / 7 / 8, fixed; r3: 9 / 9 / 9 / 9
+- Status: **c2 (23 Dec 2026): past-question gaps filled, mind map added; not locked until the zero-miss check passes** · c1 was · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_D14_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 7 / 9 / 9 / 9, fixed; r2: 7 / 8 / 7 / 8, fixed; r3: 9 / 9 / 9 / 9
 - Syllabus: D7.4 banking and cyber frauds: attacks on people, on the way and on machines; what bank and customer do. Facts with opened sources: `gemini_ABM_SCRIPT_D14_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module D · May / June 2027".
 - Story: see story_D.md; case: Dhansiri Bank, Silchar (private): Tripti, Partha.
@@ -29,6 +29,10 @@ N004 · Three sides, the buyer, the real shop, and the owner of the card. That i
 N005 · And there are only three doors for a thief. The person, the way, and the machine.
 
 > 1 C: "Three doors: person · way · machine"
+
+N005a · One name stands above all the others. A cyber attack is every attempt, through a computer or a network, to steal data, to spy on it, to damage it or to destroy it.
+
+> 1 C: "Cyber attack: steal · spy · damage · destroy data"
 
 ## The first door, the person
 
@@ -67,6 +71,14 @@ N013 · There is one more trick at this door. Somebody shows you a QR code and s
 N014 · Never. A PIN is only for paying.
 
 > 1 C: "PIN = money goes out"
+
+N014a · And some thieves simply guess. A program tries thousands of passwords in a minute, until one opens the door. This is a password attack. If they try every possible combination, it is called brute force.
+
+> 1 C: "Password attack · brute force = every combination"
+
+N014b · And if somebody collects your PAN, your photo and your birthday, and opens a loan in your name, he has stolen more than money. He has stolen you. Identity theft.
+
+> 1 C: "Identity theft: your KYC details used in your name"
 
 ## The second door, the way
 
@@ -182,6 +194,14 @@ N041 · And if it still happens, one night, at two? Then a very short clock runs
 
 > 1 C: "Cyber incident: report to RBI on DAKSH within 6 hours of detection · notify CERT-In"
 
+N041a · Sometimes a question comes from the other side, from the bank that wants to start a new loan app. Which risks come with it? People who do not pay back, that is credit risk. A system that fails, or a hacker, that is operational risk.
+
+> 1 C: "New loan app: credit · operational and cyber · liquidity · market · strategic · fraud"
+
+N041b · Too many loans at the same time, and no cash left, that is liquidity risk. And if nobody wants the app, it was the wrong road from the beginning. That is strategic risk.
+
+> 1 C: add "no cash → liquidity · wrong idea → strategic"
+
 N042 · So much for the bank. And what about you, when you are the customer? No link from a stranger. No OTP and no PIN to anybody. And if your money goes, block the card and call nineteen thirty. The faster you call, the better the chance that the money can still be stopped.
 
 > 1 C: "Customer: block the card · call 1930 or cybercrime.gov.in at once"
@@ -249,6 +269,10 @@ N056 · Through the person come phishing, smishing, vishing and spear phishing. 
 N056b · And in the machine sit the Trojan, spyware, ransomware, and the quiet APT. If you found more than ten, you are ready for this topic.
 
 > 1 C: "Machine: Trojan · spyware · ransomware · APT"
+
+N056c · So your picture is easy today. A house with three doors. On each door you hang the names, with the weapon beside it. And on the roof sits the guard, the CISO, with three numbers on his cap. Every six months, once a year, six hours.
+
+> 1 M: house · door 1 "Person: phishing, smishing, vishing, spear" · door 2 "Way: spoofing, hijacking, SIM swap, skimming, DDoS" · door 3 "Machine: Trojan, spyware, ransomware, APT" · roof "CISO: VA 6 months · PT yearly · RBI 6 hours"
 
 N057 · And now something for tonight. The thief is gone, and so is the money. The bank has found it out. Who must be told, and how fast?
 

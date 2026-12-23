@@ -1,6 +1,6 @@
 # D10 · "The Unsigned Letter on the Desk: Whistle-Blowers, the PIDPI Resolution, and Vigil Mechanisms" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1.2 LOCKED (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_D10_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 7 / 7 / 8 / 8, fixed; r2: 9 / 9 / 9 / 9
+- Status: **c2 (23 Dec 2026): past-question gaps filled, mind map added; not locked until the zero-miss check passes** · c1 was · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_D10_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 7 / 7 / 8 / 8, fixed; r2: 9 / 9 / 9 / 9
 - Syllabus: D5.4, D5.5 whistle-blowing: PIDPI, RBI Protected Disclosure Scheme, vigil mechanism, whistle-blower policy. Facts with opened sources: `gemini_ABM_SCRIPT_D10_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module D · May / June 2027".
 - Story: see story_D.md; case: Rushikulya Bank, Berhampur (public sector): Sujatha, Naresh.
@@ -29,6 +29,14 @@ N007 · It feels safe. But for the protection that the law can give you, it is t
 N007b · A person who sees something wrong and reports it is called a whistle-blower. Like a referee, he blows the whistle.
 
 > 1 C: "Whistle-blower"
+
+N007c · So four things must come together. A person who blows the whistle. Something wrong that he has seen. Somebody who may receive it. And a policy that shows the way. Textbooks call these the four parts of whistle-blowing.
+
+> 1 C: "4 parts: whistle-blower · wrongdoing · authority · policy"
+
+N007d · If he tells somebody inside his own bank, it is internal whistle-blowing. If he goes to somebody outside, it is external. The envelope that you will see now goes outside.
+
+> 1 C: "Internal: inside the organisation · External: to an outside authority"
 
 ## The envelope to Delhi
 
@@ -162,6 +170,10 @@ N070 · In exceptional cases you may go straight to the chairperson of that comm
 
 > 1 C: "Direct access to the chairperson · disclosed on the website and in the Board's report"
 
+N070a · For listed companies SEBI says the same in its own rules, in Regulation twenty-two. And the finance companies? From the Middle Layer upwards, RBI wants a whistle-blower system for directors and staff.
+
+> 1 C: "Listed: SEBI LODR reg. 22 · NBFC Middle and Upper Layer: RBI"
+
 N072 · A company makes biscuits. It is not listed, and it takes no deposits. But it has loans of sixty crore from two banks. Does it need a vigil mechanism?
 
 > 1 C: "Not listed · no deposits · bank loans ₹60 crore · Needed?" · H: 7 s
@@ -169,6 +181,14 @@ N072 · A company makes biscuits. It is not listed, and it takes no deposits. Bu
 N073 · Yes, because sixty is more than fifty.
 
 > 1 C: "Yes"
+
+N073a · One statement to think about. India has one single law that is in force and protects every whistle-blower, in private companies too. Right?
+
+> 1 C: "'One law in force protects every whistle-blower' → right?" · H: 5 s
+
+N073b · Wrong. You saw it today. A resolution for the public sector, RBI's scheme for private banks, and the Companies Act for some companies. A patchwork, not one coat.
+
+> 1 C: "PIDPI resolution · RBI's scheme · Companies Act s. 177 · SEBI reg. 22 → a patchwork"
 
 ## Berhampur, Rushikulya Bank
 
@@ -229,6 +249,10 @@ N100 · And what must be inside, but never outside?
 N100b · Your name.
 
 > 1 C: "The name"
+
+N100c · Put the envelope in the middle of a page and draw three arrows. Public sector bank, to the CVC. Private or foreign bank, to RBI. A company, to its Audit Committee. And under the envelope three small words. Closed. Signed inside. Silent outside.
+
+> 1 M: centre "Closed envelope" · arrow "PSB → CVC (PIDPI 2004)" · arrow "Private / foreign → RBI" · arrow "Company → Audit Committee (listed, deposits, > ₹50 crore)" · below "Name inside · no receipt · 1 month, 12 weeks"
 
 N101 · Now you know the way for a bank. But across the street from Teesta Bank there is a finance company. It also gives loans. Think about it until next time: does RBI want the same from it?
 

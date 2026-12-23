@@ -1,6 +1,6 @@
 # Lesson D04 — What a Bank Must Disclose, Accounting Standards and Listing Rules
 
-- Status: **c1.1 LOCKED (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_D04_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 9 / 9 / 9 / 9, fixed
+- Status: **c2 (23 Dec 2026): past-question gaps filled, mind map added; not locked until the zero-miss check passes** · c1 was · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_D04_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 9 / 9 / 9 / 9, fixed
 - Syllabus: D2.3 disclosures, D2.4 accounting standards in banks. Facts with opened sources: `gemini_ABM_SCRIPT_D04_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module D · May / June 2027".
 - Story: see story_D.md; case: Subansiri Commercial Bank, Kakinada: Vasanthi, Debajit.
@@ -25,6 +25,10 @@ N003 · Not everything. But some bad news it must print, even if nobody asks. To
 N024 · First, where is this page? Every bank's accounts have numbered schedules. The rules that the bank used for its accounts are Schedule seventeen. The Notes to Accounts are Schedule eighteen. Old papers have asked for these two numbers.
 
 > 1 C: "Schedule 17: significant accounting policies · Schedule 18: Notes to Accounts"
+
+N024a · And who decides how a bank's balance sheet looks? The Banking Regulation Act does, in Section twenty-nine and the Third Schedule. Form A is the balance sheet, Form B is the profit and loss account.
+
+> 1 C: "s. 29 + Third Schedule: Form A = balance sheet · Form B = profit and loss"
 
 ## RBI counted differently
 
@@ -148,6 +152,10 @@ N043 · One fourth of four hundred eighty is one hundred twenty crore rupees. Th
 
 > 1 C: "480 × 25 % = ₹120 crore"
 
+N043a · And a foreign bank, which has no shares here? For it the same idea stands in Section eleven. One fifth of its profit in India goes into a deposit with RBI under the Act, and in the books RBI again wants one fourth.
+
+> 1 C: "Indian bank: s. 17 · Foreign bank: s. 11(2) · Act 20 % · RBI 25 %"
+
 N045 · Another bank has earned two hundred crore. How much must go to the Statutory Reserve?
 
 > 1 C: "Net profit ₹200 crore → Statutory Reserve?" · H: 8 s
@@ -216,6 +224,18 @@ N068 · The Board will meet to approve the results. The bank must tell the excha
 
 > 1 C: "Regulation 29: at least 2 working days before, both days excluded"
 
+N068a · Not for every meeting. Exams like to give a list and ask which one does not belong. The results are on it, and the dividend, and bonus shares. So is a buyback, and leaving the stock exchange. So is raising money, for example with a rights issue.
+
+> 1 C: "Tell the exchange before: results · dividend · bonus · buyback · delisting · fund raising (+ changing rights of a security, or its interest / redemption date)"
+
+N068b · And if the Board only wants to move the registered office? Which side of the list?
+
+> 1 C: "Moving the registered office → tell before?" · H: 4 s
+
+N068c · Not on it. For that you need no letter two days before.
+
+> 1 C: "Registered office: NOT on the list"
+
 N069 · After the meeting, the results must be out in thirty minutes. If the market has already closed for the day, there are three hours.
 
 > 1 C: "Regulation 30: results within 30 minutes · 3 hours if the meeting ends after trading hours"
@@ -231,6 +251,22 @@ N071 · The Board meets on a Thursday. The letter goes to the exchange on Tuesda
 N072 · No. Tuesday and Thursday do not count, so only Wednesday is left. The letter should have gone on Monday.
 
 > 1 C: "Only Wednesday counts → 1 day. Send it by Monday"
+
+N070a · How late may the results come at all? Forty-five days after a quarter. For the full year, sixty days, because the auditors must sign first.
+
+> 1 C: "Results: quarter 45 days · year 60 days (audited)"
+
+N070b · And other news? A big fire, a big loss, a director who leaves. If the Board decided it, thirty minutes. If it happened inside the bank, twelve hours. If it came from outside, twenty-four.
+
+> 1 C: "Material news: Board decision 30 min · from inside 12 h · from outside 24 h"
+
+N070c · Who says what is big? For some events SEBI has already decided, they are always big. For the others there are three measures, two per cent of the turnover, two per cent of the net worth, five per cent of the average profit. The smallest of them counts.
+
+> 1 C: "Material: 2 % turnover · 2 % net worth · 5 % average profit → the lowest"
+
+N070d · Old books give you twenty-one days for the governance report and for the list of complaints. Since the end of twenty twenty-four that is gone from the regulation, and SEBI fixes the day itself. For the list of shareholders, twenty-one days are still right.
+
+> 1 C: "21 days: shareholding pattern ✓ · governance report, complaints: SEBI fixes the date"
 
 ## Kakinada, Subansiri Commercial Bank
 
@@ -287,6 +323,10 @@ N091 · Now close your eyes for the four times. Nostro debit, Nostro credit. Bra
 N092 · Two years and three years. Six months and five years.
 
 > 1 C: "2 years, 3 years · 6 months, 5 years"
+
+N092a · One page for tonight's cold tea. In the middle, Schedule eighteen. Around it, five words. Divergence, twice five per cent. Old entries, four ages. Reserve, one fourth. The standards that a bank reads in its own way. And the stock exchange with its clock.
+
+> 1 M: centre "Notes to Accounts (Sch 18)" · "Divergence: 5 % + 5 %" · "Old entries: 2, 3 y · 6 m, 5 y" · "Reserve: 25 %" · "AS 5, 9, 11, 17, 18" · "SEBI: 2 days · 30 min · 48 h"
 
 N093 · Tomorrow, find the annual report of your own bank. Go to Schedule eighteen and look for two words, divergence and penalty. And ask yourself: in a big bank, who makes sure that nobody forgets a rule? Who at the top, and who in the branch?
 

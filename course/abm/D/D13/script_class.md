@@ -1,6 +1,6 @@
 # ABM · D13 · Fraud and Forgery: Definitions, Penalties and Where They Happen
 
-- Status: **c1.1 LOCKED (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_D13_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 9 / 9 / 9 / 9, fixed
+- Status: **c2 (23 Dec 2026): past-question gaps filled, mind map added; not locked until the zero-miss check passes** · c1 was · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_D13_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 9 / 9 / 9 / 9, fixed
 - Syllabus: D7.1, D7.2, D7.3 fraud and forgery: what they are, the punishments, and where they happen in a bank. Facts with opened sources: `gemini_ABM_SCRIPT_D13_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module D · May / June 2027".
 - Story: see story_D.md; case: Chenab Bank, Jammu (private): Farida, Rajinder; illustrative companies.
@@ -35,6 +35,18 @@ N005 · First, fraud. Two people come into a branch. One forgot to write a secon
 N006 · What they wanted. The first one made a mistake. The second one wanted to deceive. Without the wish to deceive there is no fraud. The Indian Contract Act has said so since eighteen seventy-two.
 
 > 1 C: "Fraud needs intent to deceive · Indian Contract Act 1872, Section 17 · An honest mistake is not fraud"
+
+N006a · The Contract Act looks at two people who make a deal. It counts it as fraud if one says something that he does not believe himself. If he hides a fact. If he makes a promise that he will never keep. Or if he deceives in any other way.
+
+> 1 C: "Contract Act s. 17: false statement · active hiding · promise without intention · any other act to deceive"
+
+N006b · And if he only says nothing? He sells you an old scooter, and you do not ask about the engine. Fraud?
+
+> 1 C: "Only silent → fraud under s. 17?" · H: 4 s
+
+N006c · Usually not. Silence alone is not fraud, unless it was his duty to speak.
+
+> 1 C: "Mere silence ≠ fraud, unless there is a duty to speak"
 
 N007 · For companies there is a newer and harder law. The Companies Act, twenty thirteen, Section four hundred and forty-seven. Keep this number, it is asked again and again.
 
@@ -148,6 +160,26 @@ N033 · And the man who did not make the false paper, but uses it and knows that
 
 > 1 C: "Using a forged document as genuine: punished like the forger (Section 340)"
 
+N033a · Forgery has three relatives in the new law, and exams mix them. Cheating. You trick somebody, and he gives you his money himself. That is Section three hundred and eighteen.
+
+> 1 C: "Cheating: BNS s. 318 · old IPC s. 420"
+
+N033b · Criminal breach of trust. The money was given to you, honestly, to look after it. And then you use it for yourself. Section three hundred and sixteen.
+
+> 1 C: "Criminal breach of trust: BNS s. 316 · entrusted first, misused later"
+
+N033c · And if two people plan it together, that alone is a crime, criminal conspiracy, Section sixty-one.
+
+> 1 C: "Criminal conspiracy: BNS s. 61 · two or more agree"
+
+N033d · Now sort two. A cashier takes home the bank's money that he keeps every day. A stranger sells you a flat that is not his. Which is which?
+
+> 1 C: "Cashier with the bank's cash · Stranger with a false flat → which section?" · H: 6 s
+
+N033e · The cashier, breach of trust, because he was trusted first. The stranger, cheating.
+
+> 1 C: "Cashier: s. 316 · Stranger: s. 318"
+
 N034 · Now without looking. The old section and the new one for forgery?
 
 > 1 C: "Forgery: old section? · new section?" · H: 5 s
@@ -174,6 +206,10 @@ N039 · Then trade and forex, with false bills for goods that no ship has ever c
 
 > 1 C: "Trade and forex: false bills, false letters of credit"
 
+N039a · And how do you make it hard for the thief? Blank drafts lie under two keys and are counted every day. Every year somebody checks whether the bank keeps the law in its deals. And an alert clerk who stops a fraud gets a reward.
+
+> 1 C: "Prevention: blank drafts in joint custody, balanced daily · yearly legal compliance audit · reward alert staff"
+
 N040 · And the cash. One evening five thousand rupees are missing. The cashier was tired, and counted wrong. Is this a fraud?
 
 > 1 C: "Cash short by ₹5,000: a counting mistake" · H: 5 s
@@ -181,6 +217,10 @@ N040 · And the cash. One evening five thousand rupees are missing. The cashier 
 N041 · No. A mistake is a shortage, not a fraud. It becomes one when somebody has taken the money and hidden it.
 
 > 1 C: "Shortage by mistake ✗ · cash shortage on account of fraud ✓"
+
+N041a · Old books had amounts for this. A shortage above ten thousand rupees was called fraud. That rule is gone. Today only one thing counts, was it fraud?
+
+> 1 C: "Old: shortage above ₹10,000 = fraud ✗ · Now: only 'cash shortage on account of fraud'"
 
 N042 · For all this RBI has a list with eleven kinds of fraud, so that every bank uses the same words. Forged instruments are on it, false books, false foreign exchange deals, digital payments. And the last one is simply called other.
 
@@ -241,6 +281,10 @@ N054 · Close your eyes. The line between a big and a small fraud? The three ste
 N055 · Ten lakh or one per cent, whichever is lower. Two, three and seven years. And the bank that paid.
 
 > 1 C: "₹10 lakh or 1 %, lower · 2, 3, 7 · paying bank"
+
+N055a · Two hands for tonight. In the left hand the lie, that is fraud. In the right hand the false paper, that is forgery. Write the section and the years on each palm. Mister Dorjee's cheque needs both hands.
+
+> 1 M: left hand "Fraud: s. 447 · ₹10 lakh or 1 %, lower · 6 months–10 years" · right hand "Forgery: s. 336 · 2 / 3 / 7 · cheque s. 338" · fingers "Cheating 318 · Breach of trust 316 · Conspiracy 61" · both "Dorjee's cheque → paying bank reports"
 
 N056 · This thief was old-fashioned. He needed a pen, and a steady hand. But most thieves today never touch paper, and never see a counter. Tonight, look at your own phone. How could somebody reach your money through it?
 
