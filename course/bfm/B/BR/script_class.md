@@ -1,6 +1,6 @@
 # BR · "Module B in one sitting" · CLASS EDITION (revision, with cue sheet)
 
-- Status: **c1 (23 Dec 2026)** · from Gemini r1, rewritten by Claude; every figure taken from the locked Module B classes · blind listening r1 asked
+- Status: **c1 (23 Dec 2026)** · from Gemini r1, rewritten by Claude; every figure taken from the locked Module B classes · **LOCKED** · blind listening r1: 9 / 9 / 9 / 9, fixed
 - Syllabus: Module B, all of it (revision; no new facts).
 - Rule / Edition note (opening card): "CAIIB Bank Financial Management · Module B revision · May / June 2027".
 - Story: Godavari Bank on one bad day, with Kiran (dealer) and Lata (middle office) from the market-risk class (illustrative).
@@ -64,7 +64,7 @@ N012 · Seven o'clock. A young officer asks, who invented all these rules? An ol
 
 > 1 M: branch 3 "Basel" · 1 S: Bankhaus Herstatt, 1974
 
-N013 · It gave us three pillars. The first one is the smallest capital. The third is openness, so that the market can see you. And the second?
+N013 · It gave us three pillars. The first one is the minimum capital. The third is openness, so that the market can see you. And the second?
 
 > 1 B: "Pillar 1 minimum capital · Pillar 2 ? · Pillar 3 market discipline" · H: 6 s
 
@@ -158,7 +158,7 @@ N034 · Where did the ninety-six come from? Take the gross income of the last th
 
 > 1 N: "Basic Indicator Approach: 15 % of average gross income · negative year?" · H: 6 s
 
-N035 · You leave that year out completely, above and below the line. From April twenty twenty-seven there will be a new method. For your exam it is, issued and coming.
+N035 · You leave that year out completely, from the total, and also from the number of years. From April twenty twenty-seven there will be a new method. For your exam it is, issued and coming.
 
 > 1 N: "Drop the year from both sum and count · New Standardised Approach from 1 April 2027"
 
@@ -278,7 +278,7 @@ N062 · One thousand two hundred minus nine hundred is three hundred. And three 
 
 > 1 B: "360 ÷ (1,200 − 900) × 100 = 120 %"
 
-N063 · There is one change since April twenty twenty-six. People can run away with a phone now. So for deposits with internet or mobile banking, the bank must expect two and a half per cent more to leave.
+N063 · There is one change since April twenty twenty-six. People can take their money out with a phone now, in one minute. So for deposits with internet or mobile banking, the bank must expect two and a half per cent more to leave.
 
 > 1 N: "Digital retail deposits: 5 → 7.5 % · 10 → 12.5 % (from 1 April 2026)"
 
@@ -296,7 +296,7 @@ N066 · One. Our Tier Two bond has two and a half years left. How much of it may
 
 > 1 N: "Q1 · Tier 2 bond, 2½ years left" · H: 9 s
 
-N067 · Forty per cent. Sixty are already cut off.
+N067 · Forty per cent. The other sixty per cent is already cut off.
 
 > 1 G: "40 % counts"
 
@@ -356,7 +356,7 @@ N081 · No longer. Only held for trading is in the trading book. Available for s
 
 > 1 G: "Trading book: HFT only · AFS: banking book"
 
-N082 · Nine. More money goes out than comes in, over the first thirty days. RBI has four limits for this gap, for four time steps. The first one is five per cent. And the other three?
+N082 · Nine. More money goes out than comes in, over the first thirty days. RBI has four limits for this gap, for four time buckets. The first one is five per cent. And the other three?
 
 > 1 N: "Q9 · 5 % · ? · ? · ?" · H: 7 s
 
@@ -374,7 +374,7 @@ N085 · No. It only gives a line that we should rarely cross. How deep it goes b
 
 ## Close
 
-N086 · Put your pencil down. Ten things happened to this bank today, from the phone in the morning to the line in front of the door. Say the ten branches, in order.
+N086 · Put your pencil down. Ten things happened to this bank today, from the phone in the morning to the line in front of the door. Say all ten, in order.
 
 > 1 M: ten empty branches · H: 30 s
 
