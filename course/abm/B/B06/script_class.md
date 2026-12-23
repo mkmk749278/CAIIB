@@ -124,13 +124,13 @@ N028b · He showed a strange thing. The halves work crosswise. The left half mov
 
 
 
-N028c · Revathi lifts her right hand to write a number. Which half of her brain gives the order?
+N028c · Revathi talks to a customer on the phone, and with her right hand she notes the account number. Which half of her brain is doing both jobs?
 
-> 1 C: "Right hand moves → which half?" · H: 4 s
+> 1 C: "Talking + writing with the right hand → which half?" · H: 6 s
 
 
 
-N028d · The left one.
+N028d · The left one. Speaking sits there, and it moves the right hand.
 
 > 1 C: "→ left hemisphere"
 
@@ -192,7 +192,7 @@ N043a · Eysenck did not begin with three. First he had only two, Extraversion a
 N044 · Here is a twist papers have used. P, E and N: that is all Eysenck has. So Openness is not in his model. It belongs to the next one.
 > 1 C: "Trap guard: Eysenck PEN = P, E, N only (NO Openness!)" [F7]
 
-N045 · Quick check on those three pioneers before we reach the Big Five. Which theorist used factor analysis to produce sixteen basic traits to predict behaviour: Allport, Cattell, or Eysenck?
+N045 · Quick check on those three pioneers first. Which theorist used factor analysis to produce sixteen basic traits to predict behaviour: Allport, Cattell, or Eysenck?
 > 1 N: "Check: 16 basic traits via factor analysis → Allport, Cattell, or Eysenck?" · H: 4 s
 
 N046 · Raymond Cattell. Allport gave the three layers; Eysenck gave the three PEN dimensions; Cattell gave the sixteen factors.
@@ -270,10 +270,10 @@ N062 · Second, Erik Erikson, who trained in Freud's circle in Vienna, looked be
 N062a · At every stage there is one struggle that must be settled. Erikson calls it a psychosocial crisis, and the books also call it a period of creative tension. A paper gave both, and the answer was both.
 > 1 C: "Each Erikson stage = a definite psychosocial crisis = a period of creative tension (both)"
 
-N063 · Four of the eight belong to childhood. A baby learns to trust. A small child learns to do things alone. Then he starts things on his own, and at school he learns to work. Trust, Autonomy, Initiative, Industry. The other four are the ones we meet in a bank, so let us see them as four short scenes.
+N063 · Four of the eight belong to childhood. A baby learns to trust. A small child learns to do things alone. Then he starts things on his own, and at school he learns to work. Trust, Autonomy, Initiative, Industry.
 > 1 N: "1 Trust vs Mistrust · 2 Autonomy vs Shame · 3 Initiative vs Guilt · 4 Industry vs Inferiority" [F11]
 
-N063a · And if it goes wrong? The baby who can't rely on anybody learns mistrust. The small child who is always laughed at feels shame and doubt. The one who hears stop it all day feels guilt. And at school, the one who never manages feels inferior.
+N063a · And what if one of these four goes wrong? The baby who can't rely on anybody learns mistrust. The small child who is always laughed at feels shame and doubt. The one who hears stop it all day feels guilt. And at school, the one who never manages feels inferior.
 
 > 1 C: "Trust ↔ mistrust · Autonomy ↔ shame and doubt · Initiative ↔ guilt · Industry ↔ inferiority"
 
@@ -285,7 +285,7 @@ N063b · A boy of nine gets bad marks again and again, and he says, I am worth l
 
 
 
-N063c · Industry and inferiority, the school years.
+N063c · Industry and inferiority, the school years. Now the other four stages, as four short scenes.
 
 > 1 C: "→ Industry vs Inferiority"
 
@@ -431,7 +431,7 @@ N104 · Investigative.
 ## Close
 
 N105 · That brings us to the end of week one in Davanagere. We covered four big parts today. Before I say them, try to name them.
-> 1 S: Davanagere conference room · 4 officers looking calmer across the table · H: 8 s
+> 1 S: Davanagere conference room · 4 officers looking calmer across the table · H: 12 s
 
 N106 · First is why people behave as they do: the person, the setting, and the boss's way of treating them. Second is the two sides of the brain and Type A versus Type B. Third is traits from Allport to OCEAN with MBTI beside them. Last is what grows inside us and which job fits us — Freud, Erikson, Rogers, and Holland.
 > 1 M: complete Davanagere Personality Map reveals all 4 nodes

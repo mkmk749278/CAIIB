@@ -153,7 +153,7 @@ N027a · There are two lists, one for cases where a suit is filed, and one where
 
 > 1 C: "Suit-filed list + non-suit-filed list · every month · to all credit information companies · directors checked by DIN and PAN"
 
-N028 · And if the dues later fall below twenty-five lakh rupees, the bank must tell them to remove the name within thirty days.
+N028 · And if the dues later fall below twenty-five lakh rupees, the bank must tell the credit information companies to remove the name within thirty days.
 
 
 > 1 C: "Dues below ₹25 lakh → name removed within 30 days"
