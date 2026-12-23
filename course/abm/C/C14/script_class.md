@@ -166,7 +166,7 @@ N028 · Also, banks must never issue a guarantee promising to redeem deposits, c
 
 > 1 C: "N: No BG assuring repayment of deposits or bonds"
 
-N028a · One permitted door has the name Partial Credit Enhancement, P C E. The bank stands behind a company's bonds with a line of credit, not with a guarantee, and never for more than half of the bond issue. You will meet it again in the credit risk class.
+N028a · One permitted door has the name Partial Credit Enhancement, PCE. The bank stands behind a company's bonds with a line of credit, not with a guarantee, and never for more than half of the bond issue. You will meet it again in the credit risk class.
 
 
 > 1 C: "PCE: a line of credit, not a guarantee · up to 50 % of the bond issue · all lenders together" [NFB Directions 2025 para 28]
