@@ -154,7 +154,7 @@ N035 · Step four: add the four weighted squares: four hundred fifty plus sevent
 
 > 1 G: "Σf·(m−25)² = 1,050 · σ² = 1,050 ÷ 10 = 105 · σ = √105 = 10.25 hours ✓"
 
-N036 · Let us verify one thousand fifty using the grouped shortcut: sum of f times m squared, minus N times mean squared. Take the first row: ten times ten is one hundred, times its frequency two is two hundred. Do the same for the other three rows — squaring twenty, thirty, and forty and multiplying each by its frequency — and the column adds up to seven thousand three hundred.
+N036 · Let us verify one thousand fifty using the grouped shortcut: sum of f times m squared, minus N times mean squared. Take the first row: ten times ten is one hundred, times its frequency two is two hundred. Do the same for the other three rows — squaring twenty, thirty, and forty and multiplying each by its frequency — and all four rows add up to seven thousand three hundred.
 
 > 1 B: "Shortcut check: Σ(f·m²) = 200 + 1,200 + 2,700 + 3,200 = 7,300"
 
@@ -214,21 +214,21 @@ N049 · In one line: add a constant and spread stands still; multiply by k and S
 
 N050 · Your turn on the scaling rule. A loan-yield series X has a variance of seven. Every observation is transformed into Y equals five X minus four. Find the new variance and the new standard deviation on your basic calculator.
 
-> 1 C: Learner Sum L3 "Var(X) = 7 · Y = 5X − 4 → Find Var(Y) and SD(Y)" · H: 10 s
+> 1 C: Learner Sum L3 "Var(X) = 7 · Y = 5X − 4 → Find Var(Y) and SD(Y)" · H: 15 s
 
 N051 · Let us check. Drop the minus four completely because subtracting a constant never changes spread. Square the multiplier five: five times five equals twenty-five. Multiply twenty-five by seven: new variance is one hundred seventy-five. Press the square-root key on one hundred seventy-five: new standard deviation is thirteen point two three.
 
 > 1 G: "Var(Y) = (5 × 5) × 7 = 25 × 7 = 175 · SD(Y) = √175 = 13.23 ✓"
 
-N051a · One more sum type before Alka's question. Two groups become one. What happens to the spread? It has two parts now: the spread inside each group, and the distance between the two groups.
+N051a · One more spread sum comes up in the exam, and then we answer Kalpana. Two groups become one. What happens to the spread? It has two parts now: the spread inside each group, and the distance between the two groups.
 
 
 > 1 S: two small clouds of dots, arrows inside each "within the group", one long arrow between them "between the groups"
 
-N051b · Two teams have ten clerks each. Team one clears four files an hour on average, team two eight, and both have a standard deviation of three. What is the standard deviation of all twenty together?
+N051b · So the rule is: variance inside, plus the square of the distance from the combined mean. Then the root. Try it. Two teams have ten clerks each. Team one clears four files an hour on average, team two eight, and both have a standard deviation of three. What is the standard deviation of all twenty together?
 
 
-> 1 C: "10 clerks, mean 4, SD 3 · 10 clerks, mean 8, SD 3 · together SD = ?" · H: 12 s
+> 1 C: "variance inside + distance² , then √" · "10 clerks, mean 4, SD 3 · 10 clerks, mean 8, SD 3 · together SD = ?" · H: 20 s
 
 N051c · Since both teams have the same size, the combined mean is six. Inside each team, the variance is three squared, which is nine. Between each team and the combined mean, the gap is two, and two squared is four. Add nine and four to get thirteen, and take the square root: three point six one.
 
@@ -294,15 +294,7 @@ N059 · Let us work one together so you never fall into the dropped-hundred trap
 
 > 1 C: Teacher Sum T4 "SD = ₹12L · CV = 25% → Find Arithmetic Mean"
 
-N059a · Before we key that mean into the calculator, note that past papers often ask for one more number alongside it: the standard error. Its own class comes later, but the sum is short: standard deviation divided by the square root of the number of values. Try a quick side check: variance one point zero six and forty values. What are the standard deviation and the standard error?
-
-> 1 B: "SE = SD ÷ √n · variance 1.06 · n = 40 → SD = ? SE = ?" · H: 8 s
-
-N059b · The root of one point zero six is one point zero three. The root of forty is six point three two. Divide, and you have zero point one six. Many divide by forty itself. That is the slip.
-
-> 1 B: "SD = √1.06 = 1.03 · √40 = 6.32 · SE = 1.03 ÷ 6.32 = 0.16 · not ÷ 40"
-
-N060 · Now back to our twelve-lakh credit portfolio with twenty-five per cent CV. Press twelve divided by twenty-five equals zero point four eight. Do not stop there — multiply by one hundred. Zero point four eight times one hundred equals forty-eight lakh. Quick check: twelve divided by forty-eight is zero point two five, times one hundred equals twenty-five per cent.
+N060 · Press twelve divided by twenty-five equals zero point four eight. Do not stop there — multiply by one hundred. Zero point four eight times one hundred equals forty-eight lakh. Quick check: twelve divided by forty-eight is zero point two five, times one hundred equals twenty-five per cent.
 
 > 1 G: "Mean = (12 ÷ 25) × 100 = 0.48 × 100 = ₹48L · Check: (12 ÷ 48) × 100 = 25% ✓"
 
@@ -322,9 +314,17 @@ N064 · Let us check your calculator. Nine divided by fifteen equals zero point 
 
 > 1 G: "Mean = (9 ÷ 15) × 100 = 0.60 × 100 = ₹60L ✓"
 
+N064a · One more short sum that past papers put beside these: the standard error. It has its own class later. The sum is the standard deviation, divided by the square root of the number of values. Try it, and pause the video if you need to. The variance is one point zero six, and there are forty values. What are the standard deviation and the standard error?
+
+> 1 B: "SE = SD ÷ √n · variance 1.06 · n = 40 → SD = ? SE = ?" · H: 15 s
+
+N064b · The root of one point zero six is one point zero three. The root of forty is six point three two. Divide, and you have zero point one six. Many divide by forty itself. That is the slip.
+
+> 1 B: "SD = √1.06 = 1.03 · √40 = 6.32 · SE = 1.03 ÷ 6.32 = 0.16 · not ÷ 40"
+
 ## Case Study: Vedavati Bank, Kadapa
 
-N065 · Now let us put every tool to work at another bank. At Vedavati Bank's Kadapa branch, Branch Manager Prakash gathers Credit Officer Meenakshi, Operations Officer Arvind, and Treasury Officer Jyoti for a five-question quarterly risk and consistency review.
+N065 · Now let us put every tool to work at another bank. At Vedavati Bank's Kadapa branch, Branch Manager Prakash sits down with his officers, Meenakshi, Arvind and Jyoti, for a five-question quarterly risk and consistency review.
 
 > 1 S: Vedavati Bank, Kadapa branch — Prakash, Meenakshi, Arvind, and Jyoti at the review table
 
