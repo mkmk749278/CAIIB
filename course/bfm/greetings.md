@@ -64,6 +64,7 @@ order, so they stand; change A07's lines if it is ever re-voiced.
 | B13b | "Good evening, everyone. Today we open R-B-I's liquidity rulebook." | "Keep those ratios sharp. Grab a cup of tea, and we'll take on the thirty-day survival test next class." |
 | B14 | "Good to have you here, everyone. Today, Basel Three's thirty-day liquidity shield." | "Check the inflow cap before you divide, every time. That's it for today; we'll finish liquidity, and Module B, next class." |
 | B14b | "Hello, everyone, and well done for getting here. This is our last liquidity class, and the last class of Module B." | "That's Module B, every branch of it. Be proud of that. Take tonight off, and we'll pull the whole module together in the revision class." |
+| BR (c1) | Six o'clock in the morning at Godavari Bank. The lights are still off, and the phone on the risk desk is ringing. | Go home, he says, tomorrow is another day. Next time we go upstairs to Kiran's floor and stay there for a whole module. Sleep well. |
 
 ## Module C
 
