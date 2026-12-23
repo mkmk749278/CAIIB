@@ -97,6 +97,9 @@ def scan(days=2):
 def decide(jobs, st, now):
     """Changes st; returns [(kind, job key, gemini)]: 'give' = wake this Gemini, 'done' = answered, 'stuck' = tell Claude."""
     acts, G, held = [], st['geminis'], st['held']
+    for j in jobs.values():  # a sign-in answered before its list existed counts too (2026-12-23: Gemini 4 and 5)
+        h = re.fullmatch(r'POOL_HELLO_G(\d)', j['slug'])
+        if h and h[1] in G and j['answered'] > j['asked']: G[h[1]]['signed_in'] = True
     for k in list(held):
         j, h = jobs.get(k), held[k]
         if not j: held.pop(k); continue
