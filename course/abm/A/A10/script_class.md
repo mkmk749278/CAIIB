@@ -130,7 +130,7 @@ N022f · The CDF. With the PDF, you still have to find an area.
 
 > 1 G: "CDF ✓"
 
-N022g · Before we return to Alka's loan product, one smooth continuous curve has come up as a sum in past papers: the exponential distribution. It is used for how long you wait or how long a machine lasts, and you need only the mean.
+N022g · While continuous curves are fresh in your mind, note one smooth curve that has come up as a sum in past papers: the exponential distribution. It is used for how long you wait or how long a machine lasts, and you need only the mean.
 
 
 > 1 S: a curve that starts high and falls away · "exponential: waiting time, lifetime"
@@ -143,7 +143,7 @@ N022h · The chance that it lasts longer than a certain time is e to the power m
 N022i · A bulb lasts one thousand hours on average. What is the chance that it fails before five hundred hours? The paper gives e to the power minus zero point five as zero point six zero six five.
 
 
-> 1 B: "mean 1,000 h · t = 500 h · e to the power −0.5 = 0.6065 · P(X < 500) = ?" · H: 8 s
+> 1 B: "mean 1,000 h · t = 500 h · e to the power −0.5 = 0.6065 · P(X < 500) = ?" · H: 12 s
 
 N022j · Five hundred over one thousand is zero point five. One minus zero point six zero six five is zero point three nine three five. So about thirty-nine per cent, not fifty.
 
@@ -254,9 +254,9 @@ N047 · Look at what that number tells Alka right away: expected profit is three
 
 > 1 N: "Branch takeaway: SD (₹5.55L) > E(X) (₹3.80L) → high risk, needs credit cap"
 
-N048 · Now your turn on a four-row board table of daily ATM outages that mirrors a past exam sum. The values from zero to three outages and their probabilities are on the board — starting with zero at zero point two five and ending with three at zero point four zero. First check that they add to one, then find E of X, Variance, and Standard Deviation. Stop the video while you work through the four rows.
+N048 · Now your turn on a four-row board table of daily ATM outages that mirrors a past exam sum. The four rows on the board give zero outages at zero point two five, one outage at zero point one five, two outages at zero point two zero, and three outages at zero point four zero. First check that they add to one, then find E of X, Variance, and Standard Deviation. Stop the video while you work through the four rows.
 
-> 1 C: "Board Table (ATM Outages): X = 0 (0.25) · 1 (0.15) · 2 (0.20) · 3 (0.40) · Find E(X), Var(X), SD(X)" · H: 15 s
+> 1 C: "Board Table (ATM Outages): X = 0 (0.25) · 1 (0.15) · 2 (0.20) · 3 (0.40) · Find E(X), Var(X), SD(X)" · H: 25 s
 
 N049 · Let us walk every key press together. First check sum of probabilities: zero point two five plus zero point one five plus zero point two zero plus zero point four zero equals exactly one.
 
@@ -278,11 +278,11 @@ N053 · Finally, press the square-root key on one point four eight seven five: y
 
 > 1 B: "SD(X) = √1.4875 ≈ 1.22 outages"
 
-N053x · And if a paper gives you forty days and asks for the standard error of that average? Divide the standard deviation by the square root of forty. One point two one nine six divided by six point three two four six is zero point one nine two eight.
+N053x · One quick exam extension on this same standard deviation: if a paper gives you forty days and asks for the standard error of that average, simply divide the standard deviation by the square root of forty, so one point two one nine six divided by six point three two four six gives zero point one nine two eight.
 
 > 1 B: "n = 40: SE = 1.2196 ÷ √40 = 1.2196 ÷ 6.3246 = 0.1928 · (÷ 40 ✗)"
 
-N053a · Before we convert Lucknow's ATM outages into rupees, one small two-row table that past papers ask: a single trial with only two results, yes or no. Say a customer renews a deposit with probability zero point eight zero, and does not with probability zero point two zero. Write one for yes and zero for no.
+N053a · One more tiny two-row table comes up in past papers right here: a single trial with only two results, yes or no. Say a customer renews a deposit with probability zero point eight zero, and does not with probability zero point two zero. Write one for yes and zero for no.
 
 > 1 B: "Yes = 1 · p = 0.80 | No = 0 · q = 0.20"
 
@@ -325,7 +325,7 @@ N058a · Books change the letters. One writes a times X plus b, another writes a
 
 > 1 C: "aX + b or a + bX: the ADDED number drops out · the MULTIPLIER stays (squared in variance)"
 
-N058b · One quick chart note before we move on: when any discrete probability table is drawn as a bar chart, the height of each bar is the probability of that value, and all the bar heights together make one.
+N058b · And how does such a table look as a picture? When any discrete probability table is drawn as a bar chart, the height of each bar is the probability of that value, and all the bar heights together make one.
 
 > 1 C: "Probability chart: bar height = P(X = x) · heights add to 1"
 
@@ -339,7 +339,7 @@ N060 · Let us check Lucknow's daily cost spread. Standard deviation of outages 
 
 N061 · Now try a past-exam favorite yourself — it takes three key presses. If the variance of a random variable X is three, what is the variance of four X plus two?
 
-> 1 C: "Given Var(X) = 3 · Find Var(4X + 2)" · H: 10 s
+> 1 C: "Given Var(X) = 3 · Find Var(4X + 2)" · H: 12 s
 
 N062 · The constant plus two drops out completely. The multiplier four gets squared: four times four equals sixteen. Now multiply sixteen times three to get forty-eight. Never multiply three by four to get twelve, and never add two.
 
@@ -355,7 +355,7 @@ N064 · Now let us step out of Lucknow and test our full toolkit at a fresh bran
 
 > 1 S: Subarnarekha Bank, Jamshedpur branch · Dipankar, Barnali and Pranjal reviewing POS support sheets
 
-N065 · Jamshedpur has rolled out a Point of Sale, or POS, card-machine scheme for small merchants, and the board shows the three-row daily service-ticket table. Tickets X run from zero to two, with known probabilities for zero and one tickets and a missing value k for two tickets.
+N065 · Jamshedpur has rolled out a Point of Sale, or POS, card-machine scheme for small merchants, and the board shows the three-row daily service-ticket table. Tickets X run from zero to two, with probability zero point two zero for zero tickets, zero point five zero for one ticket, and a missing value k for two tickets.
 
 > 1 C: "Jamshedpur POS Tickets (X): 0 (P = 0.20) · 1 (P = 0.50) · 2 (P = k)"
 
@@ -365,7 +365,7 @@ N066 · Each technician visit costs four hundred rupees per ticket, plus a fixed
 
 N067 · Question one. What must the missing probability k be for two daily tickets so that Barnali's table is a valid probability distribution?
 
-> 1 C: "Case Q1: P(0) = 0.20 · P(1) = 0.50 · P(2) = k · Find k" · H: 7 s
+> 1 C: "Case Q1: P(0) = 0.20 · P(1) = 0.50 · P(2) = k · Find k" · H: 10 s
 
 N068 · Zero point two zero plus zero point five zero equals zero point seven zero. Subtract from one: one minus zero point seven zero equals zero point three zero. Do not mix it up with zero point seven zero, which is the sum of the first two rows rather than the remaining share.
 
@@ -465,7 +465,7 @@ N090 · The probability that X is three or less. Capital F is the cumulative fun
 
 N091 · Before we close today's notebook, pause for a moment and recall the four core steps we used to judge any uncertain bank product today.
 
-> 1 C: "Final Recall: Name the 4 steps to evaluate a discrete random variable" · H: 8 s
+> 1 C: "Final Recall: Name the 4 steps to evaluate a discrete random variable" · H: 12 s
 
 N092 · First, verify that all probabilities add to one; second, compute Expected Value by summing x times P of x; third, find Variance and Standard Deviation by summing x times x times P of x and subtracting the mean squared; and fourth, apply a plus b X linear rules whenever fixed fees or scaling change.
 

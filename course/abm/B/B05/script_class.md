@@ -306,7 +306,7 @@ N101a · Some books make the list longer, five parts. They add the technology th
 
 > 1 C: "Knowledge Management: people · process · structure · technology · culture of sharing"
 
-N102 · So Raghavan calls a zonal meeting and announces a change. From now on, officers can grow on two ladders: the branch management ladder, or a specialist ladder for treasury and credit. And for the top posts, seniority alone will not be enough.
+N102 · To put these new career and succession plans into action across the zone, Raghavan calls a zonal meeting and announces a change. From now on, officers can grow on two ladders: the branch management ladder, or a specialist ladder for treasury and credit. And for the top posts, seniority alone will not be enough.
 > 1 S: Zonal meeting room · several senior managers frown and murmur against changing the old seniority rule
 
 N103 · The room goes quiet. Then an old hand says: sir, we have always gone by seniority. Why disturb what is working?

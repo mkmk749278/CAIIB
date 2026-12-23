@@ -75,7 +75,7 @@ N020 · Shanthi points through the glass toward the branch officers working on t
 N021 · In today's knowledge era, the primary source of wealth creation is Human Capital. Human capital means the collective knowledge, skills, abilities, and experience carried inside a bank's employees. Competitors can buy the same software tomorrow, yet they cannot copy a skilled, committed team overnight.
 > 1 G: "Knowledge Era: Human Capital (Knowledge, Skills, Abilities)" glowing
 
-N021a · One short form from this knowledge era has been asked directly: ITES. It means Information Technology Enabled Services, work like call centres and back offices that lives on people and computers.
+N021a · This knowledge era has a short form that exams have asked directly: ITES. It means Information Technology Enabled Services, work like call centres and back offices that lives on people and computers. Now, back to human capital.
 > 1 C: "ITES = Information Technology Enabled Services"
 
 N022 · That shift in how banks value people did not happen in one leap. Management scholar Dave Ulrich and his co-authors mapped the evolution of human resources across four clear waves. To feel the difference instead of mugging up labels, let us put one single branch headache into all four waves: long customer wait times at the branch loan desk.
@@ -178,7 +178,7 @@ N049 · Their third stop is the cheque clearing bay, and something looks odd. Fo
 N050 · This is the exact lesson of the famous Hawthorne Studies, led by Elton Mayo and his team in the nineteen twenties and thirties, which launched the Human Relations movement. Researchers expected lighting and pay alone to explain factory output, yet they discovered that social bonds, group belonging, supervisor attention, and employee attitudes shape productivity powerfully.
 > 1 C: thinker card "Elton Mayo & Hawthorne Studies · Human Relations & Social Bonds"
 
-N050a · Two words now sum up the whole walk. Taylor and Weber saw the organisation as a machine: rules, process, system. That is the mechanistic approach. Owen and Mayo saw people, with their feelings and their culture. That is the humanistic approach.
+N050a · Two words cleanly separate these early thinkers so far. Taylor and Weber saw the organisation as a machine of rules, process, and system, which is the mechanistic approach. Owen and Mayo saw people with their feelings and culture, which is the humanistic approach.
 > 1 S: a gear wheel "Mechanistic: process · system · rules (Taylor, Weber)" beside a group of people "Humanistic: people · culture (Owen, Mayo)"
 
 N050b · Test it. A bank wants to improve its service. One manager says, measure every step and write a stricter manual. The other says, sit with the team and find out what bothers them. Which approach is each?
@@ -210,10 +210,10 @@ N056 · Back at Shanthi's desk at three in the afternoon, the phone rings. The I
 N057 · Shanthi gently puts her hand over the form. Wait, Joseph, she says. Before we hire even one person, HR asks three disciplined questions. How many people will we need? Whom do we already have? And what is the exact gap between the two?
 > 1 M: three-question board "1. Demand (Need) · 2. Supply (Have) · 3. Gap (Shortage or Surplus)"
 
-N057a · And where do you look for that person? Inside the bank, or outside? Promoting your own people is quick, and it keeps them happy. But if a bank only ever looks inside, no new ideas come in, and slowly the performance itself goes down. A paper asked exactly this.
+N057a · And where do you look for that person? Inside the bank, or outside? Promoting your own people is quick, and it keeps them happy. But if a bank only ever looks inside, no new ideas come in, and slowly the performance itself goes down. Papers have asked exactly this.
 > 1 C: "Only internal hiring, always → no fresh ideas → job performance declines (asked)"
 
-N057b · A second one from the papers. People keep leaving a bank, one after another. Which HR function should work on it first? Not recruitment. Employee relations: listening to people, settling their grievances, making them want to stay.
+N057b · And a second one. Suppose people keep leaving a bank, one after another. Which HR function should work on it first? Not recruitment. Employee relations: listening to people, settling their grievances, making them want to stay.
 > 1 C: "High turnover → Employee Relations (listen, settle grievances, retain)"
 
 N058 · Now come back to Shanthi's three questions before hiring. That disciplined process is Human Resource Planning, or HR Planning. Its goal is simple and vital: having the right number of people, with the right skills, in the right branches, at the right time.
@@ -246,7 +246,7 @@ N066 · What if the numbers flip and Supply exceeds Demand, say after a bank mer
 N067 · First come gentler, humane steps: a hiring freeze so you do not replace people who retire or resign naturally, redeploying and retraining surplus staff into growing digital or sales desks, and offering Voluntary Retirement Schemes, or VRS, to encourage early retirement. Layoffs or retrenchment sit strictly as a painful last resort.
 > 1 G: Surplus ladder "1. Hiring Freeze / Attrition · 2. Redeploy & Retrain · 3. VRS / Early Retirement · 4. Layoff (Last Resort)"
 
-N067a · Mergers, by the way, have a name in Indian banking papers: Narasimham. His committee said, bring the banks together into fewer but stronger ones, so that they become more efficient and more stable. It is asked with wrong options like, open more banks, or only private banks may merge.
+N067a · And since we just mentioned bank mergers, remember one Indian banking exam name: the Narasimham Committee, which recommended merging banks into fewer, stronger institutions for greater efficiency and stability, not opening more banks or restricting mergers to private banks alone.
 > 1 C: "Narasimham Committee on mergers: fewer but stronger banks, for efficiency and stability"
 
 N068 · Quick check. A bank merges two branches in the same street and now has ten clerks too many. Three ideas are on the table: overtime for the others, hiring a few trainees, or not replacing the two clerks who retire in May. Which one fits a surplus?
@@ -267,7 +267,7 @@ N072 · Challenge two: the bank launches a brand-new digital co-lending product 
 > 1 C: Case Fact 2 "Brand-new product · zero precedent · unclear cause and effect"
 
 N073 · Now the question. Which letter of VUCA is challenge one, and which is challenge two? And why not the other two letters?
-> 1 C: Case Question "Match the exact 2 VUCA letters & rule out the other 2" · H: 10 s
+> 1 C: Case Question "Match the exact 2 VUCA letters & rule out the other 2" · H: 15 s
 
 N074 · Challenge one is Volatility, and Challenge two is Ambiguity. Look how cleanly they separate from the other two letters.
 > 1 G: "Challenge 1 = Volatility · Challenge 2 = Ambiguity" illuminated

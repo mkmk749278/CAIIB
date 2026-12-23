@@ -14,7 +14,7 @@ N001 · At Gomti Bank's Lucknow branch, Credit Officer Dheeraj closes the skewne
 
 > 1 S: title card "What Are the Odds?" · subtitle "CAIIB Advanced Bank Management · Module A · May / June 2027"
 
-N002 · Before filing it away, he checks the homework sum from last time: twenty-five times twenty-five is six hundred twenty-five, and one thousand eight hundred seventy-five divided by that is three. Exactly three, so the excess is zero: mesokurtic, the normal shape.
+N002 · Before filing it away, he checks the kurtosis homework sum from last time: twenty-five times twenty-five is six hundred twenty-five, and one thousand eight hundred seventy-five divided by that is three. Exactly three, so the excess is zero: mesokurtic, the normal shape.
 
 > 1 N: "Last class check: σ = 2 → σ⁴ = 16 · β₂ = 64 ÷ 16 = 4 (> 3, leptokurtic)"
 
@@ -187,7 +187,7 @@ N041 · Keep that second memory hook handy: No replacement shrinks the pot on ev
 
 N042 · Now try a past-exam card sum yourself. Two cards are drawn one after another without replacement from a standard deck of fifty-two cards. Remember there are four aces in the deck. What is the probability that both cards are aces?
 
-> 1 C: "52 cards · 4 aces · Draw 2 without replacement · Find P(both aces)" · H: 10 s
+> 1 C: "52 cards · 4 aces · Draw 2 without replacement · Find P(both aces)" · H: 15 s
 
 N043 · Check your key presses. First ace: four over fifty-two. Second ace without replacement: three over fifty-one. Multiply the tops: four times three equals twelve. Multiply the bottoms: fifty-two times fifty-one equals two thousand six hundred and fifty-two. Divide twelve by two thousand six hundred and fifty-two: zero point zero zero four five, which simplifies to one over two hundred and twenty-one.
 
@@ -277,7 +277,7 @@ N062a · As a formula it is short. Both together, divided by the condition. Eigh
 
 > 1 B: "P(B|A) = P(A and B) ÷ P(A) = 0.09 ÷ 0.40 = 0.225"
 
-N062b · Turn that formula round, and you get the multiplication rule for dependent events: the chance of A times the chance of B given A. Here eighty over two hundred is zero point four, and zero point four times zero point two two five gives zero point zero nine, which is eighteen over two hundred.
+N062b · Turn that formula round, and you get the multiplication rule for dependent events: the chance of A times the chance of B given A. Here eighty over two hundred is zero point four, and zero point four times zero point two two five gives zero point zero nine, which is eighteen over two hundred, the chance of being both self-employed and overdue.
 
 > 1 B: "P(A and B) = P(A) × P(B|A) = 0.40 × 0.225 = 0.09"
 
@@ -340,7 +340,7 @@ N075a · Some papers print it only as a formula, so know its face. On top, one b
 
 > 1 C: "P(A₁ | B) = P(A₁) × P(B | A₁) ÷ [ P(A₁) × P(B | A₁) + P(A₂) × P(B | A₂) ]"
 
-N076 · In our Lucknow numbers, that formula is the same arithmetic in decimals: numerator zero point four zero times zero point zero five, divided by the sum of zero point six zero times zero point zero two plus zero point four zero times zero point zero five. Both routes give zero point six two five.
+N076 · In our Lucknow numbers, that formula is the same arithmetic in decimals. The top is zero point four zero times zero point zero five, and the bottom adds zero point six zero times zero point zero two to zero point four zero times zero point zero five. Both routes give zero point six two five.
 
 > 1 C: "Bayes Formula: P(D|NPA) = [P(D)·P(NPA|D)] ÷ [P(B)·P(NPA|B) + P(D)·P(NPA|D)]"
 
@@ -350,7 +350,7 @@ N077 · Remember our fourth memory hook: Given shrinks the room; Bayes builds a 
 
 N078 · Your turn with the thousand-loan tree, and the four numbers are on the board. Next quarter, suppose Branch Desk originates fifty per cent of loans with a four per cent NPA rate, and Direct Selling Agents originate fifty per cent with a six per cent NPA rate. If a loan turns NPA, what is the probability it came from a Direct Selling Agent?
 
-> 1 C: "Board: 1,000 loans · Branch 50% (4% NPA) · DSA 50% (6% NPA) · Find P(DSA | NPA)" · H: 15 s
+> 1 C: "Board: 1,000 loans · Branch 50% (4% NPA) · DSA 50% (6% NPA) · Find P(DSA | NPA)" · H: 20 s
 
 N079 · Walk the tree. Branch Desk has five hundred loans; four per cent of five hundred is twenty NPAs. Direct Selling Agents have five hundred loans; six per cent of five hundred is thirty NPAs. Total NPAs equal twenty plus thirty, which is fifty. Now press thirty, divided by, fifty, equals zero point six zero — sixty per cent.
 
@@ -394,7 +394,7 @@ N088 · Third, divide favorable by total: press one hundred and ninety-two, divi
 
 > 1 B: "192 ÷ 1326 = 32/221 ≈ 0.1448"
 
-N088a · Now change one word. Not exactly one ace, but at least one ace. Two aces are also allowed now. What will you do?
+N088a · Now change one word. Not exactly one ace, but at least one ace. Two aces are also allowed now. Which shortcut will you use?
 
 
 > 1 B: "2 cards · P(at least one ace) = ?" · H: 10 s
@@ -406,7 +406,7 @@ N088b · Go through none. Pairs with no ace: forty-eight times forty-seven divid
 
 N089 · Try a short branch combination sum yourself. From a folder of six loan files — two gold loans and four housing loans — an auditor picks two files at random. Using combinations on your calculator, what is the probability that both picked files are gold loans?
 
-> 1 C: "6 files (2 gold, 4 housing) · Pick 2 · Find P(both gold)" · H: 10 s
+> 1 C: "6 files (2 gold, 4 housing) · Pick 2 · Find P(both gold)" · H: 15 s
 
 N090 · Total pairs is six C two: six times five divided by two equals fifteen. Favorable pairs is two C two: there is only one way to pick both gold loans. Divide one by fifteen: zero point zero six six seven, or one over fifteen. Notice that multiplying without replacement — two over six times one over five — gives two over thirty, which is the same one over fifteen.
 
@@ -456,7 +456,7 @@ N100 · Total NPAs equal fourteen plus twenty-one, which is thirty-five. Press t
 
 N101 · Question four. Shipra Bank runs three independent Automated Teller Machines, or ATMs, in Gwalior. On salary day, each machine has a ten per cent chance of going down and a ninety per cent chance of staying up. What is the probability that at least one ATM goes down?
 
-> 1 C: "Case Q4: 3 independent ATMs · 10% down (90% up) each · Find P(at least one down)" · H: 10 s
+> 1 C: "Case Q4: 3 independent ATMs · 10% down (90% up) each · Find P(at least one down)" · H: 15 s
 
 N102 · Use the complement rule. The chance all three stay up is zero point nine zero times zero point nine zero times zero point nine zero, which equals zero point seven two nine. Subtract from one: one minus zero point seven two nine equals zero point two seven one, or twenty-seven point one per cent. Watch out for zero point three zero — adding ten per cent three times ignores the overlap when multiple machines fail together.
 
@@ -508,7 +508,7 @@ N113 · Permutations, because the two posts are distinct; six times five equals 
 
 > 1 B: "RF 4 Answer: Permutations · 6P2 = 6 × 5 = 30 ways"
 
-N114 · Five. A box holds ten bulbs: four working and six defective. Each day three bulbs are tested, any defective ones found are replaced with working bulbs, and all are returned. Under the best case, how many bulbs are working after four consecutive days?
+N114 · Five, a quick counting puzzle that past papers pair with this bulb question. A box holds ten bulbs: four working and six defective. Each day three bulbs are tested, any defective ones found are replaced with working bulbs, and all are returned. Under the best case, how many bulbs are working after four consecutive days?
 
 > 1 C: "RF 5: 10 bulbs (4 working, 6 defective) · Test 3/day & replace defective · Best case after 4 days?" · H: 10 s
 

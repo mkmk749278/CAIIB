@@ -291,12 +291,12 @@ N069a · Let us do a small one. Three officers and three jobs. Alka's table show
 
 > 1 B: "Hours · Officer 1: 9, 2, 7 · Officer 2: 6, 4, 3 · Officer 3: 5, 8, 1"
 
-N069b · Step one, go row by row. In each row, find the smallest number and subtract it from that row. Now each row has a zero.
+N069b · Step one, go row by row. In each row, find the smallest number and take it away from the whole row. Row one drops by two. Row two drops by three. Row three drops by one. Now every row has a zero.
 
 
 > 1 B: "Row step · 7, 0, 5 · 3, 1, 0 · 4, 7, 0"
 
-N069c · Step two, do the same column by column. Only the first column has no zero. Its smallest is three, so take three away.
+N069c · Step two, do the same column by column. Only the first column has no zero. Its smallest is three, so take three away. Now see where the zeros stand. Officer one has a zero at job two. Officer two has zeros at jobs one and three. Officer three has a zero at job three.
 
 
 > 1 B: "Column step · 4, 0, 5 · 0, 1, 0 · 1, 7, 0"
@@ -304,7 +304,7 @@ N069c · Step two, do the same column by column. Only the first column has no ze
 N069d · Step three, cover all the zeros with as few straight lines as you can. If the number of lines equals the number of officers, you can assign. Here it takes three lines for three officers. So who gets which job? Choose zeros, one in each row, and one in each column.
 
 
-> 1 B: "3 officers = 3 lines → assign at the zeros" · H: 12 s
+> 1 B: "3 officers = 3 lines → assign at the zeros" · H: 18 s
 
 N069e · Officer one takes job two, officer two takes job one, and officer three takes job three. Now go back to the first table for the hours: two, six and one. Nine hours in all.
 
@@ -316,7 +316,7 @@ N069f · And if the lines are fewer than the officers? Take the smallest number 
 
 > 1 C: "Lines fewer than n: smallest uncovered number → subtract from uncovered, add at crossings, repeat"
 
-N069g · Three questions on this from the papers. The table must be square, so if the numbers are unequal, add a dummy row or column of zeros. Each officer gets only one job. And if the table shows profits, subtract every number from the largest one first, then do the same steps.
+N069g · Three exam rules on this from past papers: first, the table must be square, so if the numbers are unequal, add a dummy row or column of zeros. Each officer gets only one job. And if the table shows profits, subtract every number from the largest one first, then do the same steps.
 
 
 > 1 C: "Square table (else dummy of zeros) · one officer, one job · profits: largest − each number first"
@@ -343,7 +343,7 @@ N074 · Let us check question one. The two constraints are three X plus two Y le
 
 N075 · Question two: find the corner point where the valuation line three X plus two Y equals one hundred twenty crosses the legal line X plus two Y equals eighty.
 
-> 1 C: "Case Q2: Find intersection of 3x + 2y = 120 and x + 2y = 80" · H: 15 s
+> 1 C: "Case Q2: Find intersection of 3x + 2y = 120 and x + 2y = 80" · H: 20 s
 
 N076 · Subtract the legal line straight from the valuation line because both already have two Y. Three X minus X leaves two X; one hundred twenty minus eighty leaves forty. Divide forty by two: X equals twenty gold loan batches.
 
@@ -379,7 +379,7 @@ N083 · No. The legal desk could do it: thirty plus forty is seventy hours. But 
 
 N084 · Question five, the final twist: suppose vehicle loan contribution drops from forty five thousand to forty thousand rupees, so the objective becomes Z equals sixty X plus forty Y. Compute Z at forty comma zero and at twenty comma thirty, and name the special graphical result that appears.
 
-> 1 C: "Case Q5: With Z = 60x + 40y, evaluate (40,0) and (20,30) and name the special outcome" · H: 15 s
+> 1 C: "Case Q5: With Z = 60x + 40y, evaluate (40,0) and (20,30) and name the special outcome" · H: 20 s
 
 N085 · At forty comma zero: sixty times forty equals two thousand four hundred. At twenty comma thirty: sixty times twenty is one thousand two hundred, plus forty times thirty which is one thousand two hundred, also equals two thousand four hundred.
 

@@ -140,7 +140,7 @@ N031 · Ask this question to separate Efficiency from Unbiasedness: if two estim
 
 > 1 N: "Separating question: Unbiased = right center; Efficient = smallest variance"
 
-N031a · One name from old papers fits here. An estimator that is a simple weighted sum of the sample values is called linear. If it is linear, unbiased, and has the smallest variance of all such estimators, it is called the best linear unbiased estimator, BLUE. The sample mean is one.
+N031a · One classic term from past papers belongs right here: an estimator that is a simple weighted sum of the sample values is called linear. If it is linear, unbiased, and has the smallest variance of all such estimators, it is called the best linear unbiased estimator, BLUE. The sample mean is one.
 
 
 > 1 C: "BLUE = Best Linear Unbiased Estimator · best = smallest variance · the sample mean"
@@ -341,9 +341,9 @@ N079 · Branch Manager Senthil, Credit Analyst Lavanya, and Inspection Officer P
 
 > 1 C: "Board table (Thanjavur Case): 5 Loans (₹ lakh): 16 | 18 | 22 | 24 | 30 || Compliance check: 36 of 200 lacked updated insurance"
 
-N080 · Question one. Take the five loans again: sixteen, eighteen, twenty-two, twenty-four and thirty. What is the best single guess for the average farm-equipment loan of the whole branch?
+N080 · Question one. Here are the five loans: sixteen, eighteen, twenty-two, twenty-four and thirty. What is the best single guess for the average farm-equipment loan of the whole branch?
 
-> 1 B: "Q1: Sample = 16, 18, 22, 24, 30 → find point estimate of μ" · H: 10 s
+> 1 B: "Q1: Sample = 16, 18, 22, 24, 30 → find point estimate of μ" · H: 15 s
 
 N081 · Check your calculator: sixteen plus eighteen is thirty-four; plus twenty-two is fifty-six; plus twenty-four is eighty; plus thirty equals one hundred ten. Press divide by five, equals: twenty-two lakh rupees.
 

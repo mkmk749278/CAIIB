@@ -136,7 +136,7 @@ N029 · Suppose Alka draws the number seven at random. Then she picks file numbe
 
 N030 · Now your turn on the calculator. Suppose a regional office has one thousand five hundred small-business accounts in a numbered list, and Audit wants a systematic sample of sixty files. Find the interval k, and if the random start is twelve, name the first three file numbers picked.
 
-> 1 C: "Board: N = 1,500 | n = 60 | Random start = 12 | Find k and first 3 file numbers" · H: 10 s
+> 1 C: "Board: N = 1,500 | n = 60 | Random start = 12 | Find k and first 3 file numbers" · H: 15 s
 
 N031 · Let us check your steps. Press one thousand five hundred, divide by sixty, equals: you get twenty-five. Double-check: twenty-five times sixty is one thousand five hundred.
 
@@ -244,7 +244,7 @@ N055 · Part one is Stratified Random Sampling—homogeneous product groups, sam
 
 ## Non-Probability Sampling Contrast
 
-N056 · Before we leave sampling methods, remember Farooq grabbing the first one hundred files from the front drawer. That belongs to a separate family: Non-Probability Sampling.
+N056 · Now recall Farooq grabbing the first one hundred files from the front drawer. That belongs to a separate family: Non-Probability Sampling.
 
 > 1 C: "Single summary card: Non-Probability Sampling (Convenience · Judgment/Purposive · Quota · Snowball)"
 
@@ -268,11 +268,11 @@ N061 · Fourth is Snowball Sampling. You start with a few hard-to-find responden
 
 > 1 B: "4. Snowball = referrals from existing subjects (rare / hidden populations)"
 
-N062 · Before we test non-probability traps, note one real-world sampling fact from past papers: Television Rating Points, or TRP, use people-meters placed in a representative sample of households across regions and viewer segments.
+N062 · One real-world probability sampling fact also turns up in past papers: Television Rating Points, or TRP, use people-meters placed in a representative sample of households across regions and viewer segments.
 
 > 1 N: "Quick exam note: TRP uses sample panel households (applied stratified/multi-stage sampling)"
 
-N062a · Older papers wanted a shorter answer to "which sampling is used for TRP": simple random sampling, because the homes are picked by chance. If the options also offer stratified or multi-stage sampling, that fits the real panel better.
+N062a · Older papers wanted a shorter answer to "which sampling is used for TRP": simple random sampling, because the homes are picked by chance. If the options also offer stratified or multi-stage sampling, where sampling happens in two or more steps, that fits the real panel better.
 
 > 1 C: "TRP question: random sampling · if stratified or multi-stage is offered, take it"
 
@@ -427,7 +427,7 @@ N096a · Till now we took an average, in rupees. Sometimes the answer is only ye
 
 > 1 S: ten file icons, some marked "overdue" · 2 C: "p = share of yes · q = 1 − p"
 
-N096b · The Standard Error of a proportion is the square root of p times q, divided by n. This sum has come up in past exams more than once.
+N096b · The Standard Error of a proportion is the square root of the whole fraction p times q divided by n. This sum has come up in past exams more than once.
 
 
 > 1 C: "SE of a proportion = √(p × q ÷ n)"
@@ -440,7 +440,7 @@ N096c · Suppose twenty per cent of a sample of one hundred files are overdue. S
 N096d · Your turn. Thirty per cent say yes in a sample of eighty-four. What is the Standard Error of the proportion?
 
 
-> 1 C: "p = 0.30 · n = 84 · SE = ?" · H: 12 s
+> 1 C: "p = 0.30 · n = 84 · SE = ?" · H: 18 s
 
 N096e · Zero point three times zero point seven is zero point two one. Divide by eighty-four, zero point zero zero two five. The square root is zero point zero five, five per cent. If you got zero point zero zero two five, you forgot the root key at the end.
 
@@ -453,7 +453,7 @@ N097 · Now let us leave Lucknow and travel south to Vaigai Commercial Bank in T
 
 > 1 S: "Vaigai Commercial Bank, Tiruchirappalli zonal office — Subramani, Revathi, Harikrishna"
 
-N098 · Branch Manager Subramani, Audit Officer Revathi, and Credit Officer Harikrishna are designing an audit of their zone's three thousand active borrowers spread across thirty branches. Look at the four-row table on the board: one thousand eight hundred Salaried borrowers, nine hundred Self-Employed borrowers, and three hundred Corporate borrowers, with a population standard deviation of loan balance equal to thirty lakh rupees. Audit plans a sample of one hundred files.
+N098 · Branch Manager Subramani, Audit Officer Revathi, and Credit Officer Harikrishna are designing an audit of their zone's three thousand active borrowers spread across thirty branches. Look at the four-row table on the board: one thousand eight hundred Salaried borrowers, nine hundred Self-Employed borrowers, and three hundred Corporate borrowers, plus the total row of three thousand, with a population standard deviation of loan balance equal to thirty lakh rupees. Audit plans a sample of one hundred files.
 
 > 1 C: "Board table (Trichy Case): Salaried 1,800 | Self-Employed 900 | Corporate 300 | Total N = 3,000 across 30 branches | σ = ₹30 lakh | Planned n = 100"
 
@@ -499,7 +499,7 @@ N108 · Halving the Standard Error takes four times the sample size: one hundred
 
 ## Rapid Recall and Homework
 
-N109 · Before we wrap up, three short questions on what we built today.
+N109 · To close today's class, try three short questions on what we built.
 
 > 1 C: "Recap card: 4 Anchors (Strata vs Cluster · Parameter vs Statistic · SD vs SE · 4× Rule)"
 

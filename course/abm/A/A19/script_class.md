@@ -376,17 +376,17 @@ N089a · Kalpana wants more than "usually". She wants a band that is right ninet
 
 > 1 S: the regression line with a shaded band on both sides "forecast ± 1.96 × standard error · 95 %"
 
-N089b · So if a forecast is fifty crore, and the standard error is three crore, what is the band for ninety-five per cent?
+N089b · So if a forecast is fifty crore and the standard error is three crore, pause the video if you need a moment and find the ninety-five per cent band.
 
 
-> 1 C: "50 ± 1.96 × 3 = ? to ?" · H: 8 s
+> 1 C: "50 ± 1.96 × 3 = ? to ?" · H: 18 s
 
 N089c · Five point eight eight on each side. From forty-four point one two to fifty-five point eight eight crore.
 
 
 > 1 B: calculator "1.96 × 3 = 5.88 · 50 − 5.88 = 44.12 · 50 + 5.88 = 55.88"
 
-N090 · Try one yourself: a branch analyst fits a simple linear regression across six branches and gets a sum of squared errors equal to sixteen — what is the standard error of estimate?
+N090 · Now try a standard error of estimate sum yourself: a branch analyst fits a simple linear regression across six branches and gets a sum of squared errors equal to sixteen, so what is the standard error of estimate?
 
 > 90 C: "n = 6 · SSE = 16 → Find Standard Error of Estimate" · H: 10 s
 
@@ -410,15 +410,15 @@ N095 · Plugging in fifty lakh is dangerous extrapolation far outside the observ
 
 > 95 N: "Extrapolation far outside observed X is a risky guess, not a forecast"
 
-N095a · Before our branch case study, one more shortcut for the slope. Sometimes the paper does not give you the gaps from the mean, only plain totals. Then the slope equals n times the sum of XY, minus sum of X times sum of Y, divided by n times the sum of X squared, minus the square of the sum of X.
+N095a · One last slope shortcut shows up in past papers when a question does not give you the gaps from the mean, only plain totals. Then the slope equals n times the sum of XY, minus sum of X times sum of Y, divided by n times the sum of X squared, minus the square of the sum of X.
 
 
 > 1 C: "b = (n × ΣXY − ΣX × ΣY) ÷ (n × ΣX² − (ΣX)²)"
 
-N095b · Try it. Five branches. Sum of X is fifteen, sum of Y is forty, sum of XY is one hundred forty, and sum of X squared is fifty-five. What is the slope?
+N095b · Pause the video and try it on five branches where the sum of X is fifteen, the sum of Y is forty, the sum of XY is one hundred forty, and the sum of X squared is fifty-five: what is the slope?
 
 
-> 1 C: "n 5 · ΣX 15 · ΣY 40 · ΣXY 140 · ΣX² 55 · b = ?" · H: 14 s
+> 1 C: "n 5 · ΣX 15 · ΣY 40 · ΣXY 140 · ΣX² 55 · b = ?" · H: 30 s
 
 N095c · On top, seven hundred minus six hundred is one hundred. Below, two hundred seventy-five minus two hundred twenty-five is fifty. The slope is two.
 
@@ -458,7 +458,7 @@ N101 · If you got twelve, you divided by five and forgot to square it. A slope 
 
 N102 · Second, Mukul plans eighteen per cent credit growth next year while a zonal circular asks about fifty per cent growth: using the line six point four zero plus two point four zero X, forecast non-performing asset growth at eighteen per cent and decide whether the line holds at fifty per cent.
 
-> 102 C: "Case Q2: Forecast ŷ at X = 18%, and judge X = 50%" · H: 12 s
+> 102 C: "Case Q2: Forecast ŷ at X = 18%, and judge X = 50%" · H: 15 s
 
 N103 · Multiply two point four zero by eighteen to get forty-three point two zero, and add six point four zero to get forty-nine point six zero per cent.
 
@@ -494,7 +494,7 @@ N110 · Avoid dividing covariance by twenty-five instead of two hundred twenty-f
 
 N111 · Fifth, Tushar asks how wide the usual forecast miss is around Jagdalpur's line so Mukul can set his budget: with twelve branches and a sum of squared errors of nine hundred seventy-two, calculate the standard error of estimate.
 
-> 111 C: "Case Q5: Find S_e | n = 12, SSE = 972" · H: 12 s
+> 111 C: "Case Q5: Find S_e | n = 12, SSE = 972" · H: 15 s
 
 N112 · Subtract two from twelve to get ten, divide nine hundred seventy-two by ten to get ninety-seven point two, and press the square root key to get nine point eight six per cent.
 

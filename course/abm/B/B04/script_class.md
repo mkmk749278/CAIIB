@@ -118,7 +118,7 @@ N029 · Cognitive, because it is a belief or piece of information, not yet a fee
 > 1 N: "Cognitive (belief/informational) ✓" [F1]
 
 N030 · Second: a credit officer knows rushing loan checks is risky, yet rushes them anyway to hit month-end numbers, and then tells himself that rushing is not really risky after all. Which concept and which reduction route is he using?
-> 1 S: question card "Rushes checks, then tells himself rushing isn't risky → concept & route?" · H: 5 s
+> 1 S: question card "Rushes checks, then tells himself rushing isn't risky → concept & route?" · H: 7 s
 
 N031 · Cognitive dissonance, reduced by rationalising or changing his belief instead of fixing his behaviour.
 > 1 N: "Cognitive Dissonance → rationalising belief ✓" [F3] · M: add node "ABC & Dissonance"
@@ -212,7 +212,7 @@ N062 · And no and no: neither I nor anybody else knows it. This is the Unknown 
 > 1 G: bottom-right pane lights up grey · N: "Unknown (Dark): Not Known to Self + Not Known to Others" [F5]
 
 N063 · Now, here is the single point where bank officers lose the easiest marks in the exam. The goal of self-development is to make the Open Arena bigger, and it can only grow if the other panes shrink. Two actions make the Open Arena bigger: Feedback from others, and Self-disclosure by you. Which one shrinks the Blind pane, and which one the Hidden pane? Decide in your head before I draw the arrows.
-> 1 S: 2×2 window with two blank arrows pushing out from Open · question "Which action shrinks Blind? Which shrinks Hidden?" · H: 5 s
+> 1 S: 2×2 window with two blank arrows pushing out from Open · question "Which action shrinks Blind? Which shrinks Hidden?" · H: 7 s
 
 N064 · Think about it cleanly. You cannot disclose something you do not know about yourself. So the Blind pane shrinks through Feedback from others, and the Hidden pane shrinks through Self-disclosure when you yourself speak up. Others tell you your Blind spot; you open your own Hidden door.
 > 1 S: vertical wall slides right with arrow "Feedback → shrinks Blind" · horizontal wall slides down with arrow "Self-disclosure ↓ shrinks Hidden" · Open pane expands [F5]
@@ -229,17 +229,17 @@ N067 · What about the Unknown pane? Feedback alone cannot unlock what nobody kn
 N068 · One quick trap to clear before we test this. Do not confuse the Johari Window with three-sixty-degree feedback. Johari Window is a personal self-awareness and communication model by Luft and Ingham; three-sixty-degree feedback is a formal performance appraisal method where bosses, peers, and subordinates rate you.
 > 1 C: trap card "Johari Window = self-awareness model (Luft & Ingham) ≠ 360-degree appraisal"
 
-N068a · And one case from the papers. A team is spread over five countries, and the Johari Window is not working well. Why? In some cultures people do not speak about themselves in front of others, and nobody tells the boss his fault. So people do not open up, the feedback does not come, and the open pane stays small.
+N068a · Also keep one past paper case in mind where the Johari Window fails in a team spread across five countries. Why? In some cultures people do not speak about themselves in front of others, and nobody tells the boss his fault. So people do not open up, the feedback does not come, and the open pane stays small.
 > 1 C: "Global team: culture can inhibit open communication → less sharing, less feedback → Open pane stays small"
 
 N069 · Let us run three sharp checks on the window. First: a branch manager has a habit of tapping his pen impatiently while customers speak. Every clerk notices it, but the manager has no idea. Which pane is that, and what shrinks it?
-> 1 S: question card "1. Habit noticed by staff, unknown to manager → pane & action?" · H: 5 s
+> 1 S: question card "1. Habit noticed by staff, unknown to manager → pane & action?" · H: 7 s
 
 N070 · The Blind pane, or Blind Spot, and honest Feedback from others shrinks it.
 > 1 N: "1. Blind Spot → shrunk by Feedback ✓" [F5]
 
 N071 · Second: an officer secretly plans to apply for a treasury transfer next year and tells nobody at the branch. Which pane holds that plan, and what shrinks it?
-> 1 S: question card "2. Secret transfer plan known only to self → pane & action?" · H: 5 s
+> 1 S: question card "2. Secret transfer plan known only to self → pane & action?" · H: 7 s
 
 N072 · The Hidden pane, also called the Facade or Closed area, and Self-disclosure shrinks it.
 > 1 N: "2. Hidden (Facade / Closed) → shrunk by Self-disclosure ✓" [F5]
@@ -270,7 +270,7 @@ N081 · Middle circle, A for Adult. The Adult ego state is our calm, rational, o
 N082 · Bottom circle is C for Child. The Child ego state carries our raw feelings, curiosity, and early coping habits. It also has two sides: the Free or Natural Child — playful, curious, and enjoying the moment — and the Adapted Child, who either obeys meekly to avoid trouble or rebels and sulks when pushed.
 > 1 G: bottom circle C glows · N: "Child: Free/Natural (curious, spontaneous) · Adapted (compliant or rebellious)" [F6]
 
-N082a · Some books add a third child called the Little Professor. Give a small boy a locked box. Nobody has taught him — yet he looks, guesses, tries, and opens it. That is the clever and curious part of the Child that works things out by feeling.
+N082a · Some books also mention a third part of this Child state called the Little Professor. Picture a small boy handed a locked box. Nobody has taught him — yet he looks, guesses, tries, and opens it. That is the clever and curious part of the Child that works things out by feeling.
 > 1 C: "Child: Natural (plays) · Adapted (obeys or rebels) · Little Professor (curious, intuitive, works it out)"
 
 N083 · One caution here. If you have heard of Sigmund Freud's Id, Ego and Superego, that is a different set of three. We meet it properly in a later class.
@@ -319,7 +319,7 @@ N096 · A crossed transaction, because an Adult-to-Adult stimulus was met with a
 > 1 N: "2. Crossed transaction ✓" [F7]
 
 N097 · Third: a manager believes nobody on his team can do anything right and constantly blames them while praising his own methods. Which life position is he operating from?
-> 1 S: question card "3. Blames staff, sees self as superior → which life position?" · H: 4 s
+> 1 S: question card "3. Blames staff, sees self as superior → which life position?" · H: 6 s
 
 N098 · I am OK, You are not OK.
 > 1 N: "3. I'm OK – You're not OK ✓" [F8] · M: add node "TA & Life Positions"
@@ -378,7 +378,7 @@ N114a · Then come three wider circles around that person: between two people, i
 N115 · Two quick tools help an officer examine that individual self. First is a personal SWOT analysis — short for Strengths, Weaknesses, Opportunities, and Threats. Strengths and Weaknesses are internal to you like Karthik's credit skill and short temper; Opportunities and Threats are external like a new digital credit role opening up or faster competitors.
 > 1 S: 2×2 personal SWOT card · top row "Internal: Strengths · Weaknesses" · bottom row "External: Opportunities · Threats" [F11]
 
-N116 · Second, your two selves. The Patent Self is the one open to view, the face the branch sees. The Inner Self holds your values, feelings and motives. Karthik's Patent Self was the strict expert; his Inner Self was a man afraid of a new screen. Self-awareness means looking at both.
+N116 · Second, your two selves. Patent simply means open to view, so your Patent Self is the outer face the branch sees, while your Inner Self holds your private values, feelings, and motives. Karthik's Patent Self was the strict expert; his Inner Self was a man afraid of a new screen. Self-awareness means looking at both.
 > 1 S: two circles · outer ring "Patent Self: strict expert" · core "Inner Self: afraid of the new screen" [F12]
 
 N117 · Two quick checks to lock this chapter in. First: under Goleman's five components, pausing to cool down instead of sending an angry reply email is an example of which component?
@@ -388,7 +388,7 @@ N118 · Self-regulation. Recognising that you are angry is self-awareness; holdi
 > 1 N: "1. Self-regulation ✓ (spotting anger = self-awareness; holding back = self-regulation)" [F9]
 
 N119 · Second: in Schutz's FIRO-B, what are the three needs people carry into a group?
-> 1 S: question card "2. FIRO-B: the 3 needs?" · H: 5 s
+> 1 S: question card "2. FIRO-B: the 3 needs?" · H: 7 s
 
 N120 · Inclusion, Control and Affection. And each is measured both ways: what you express, and what you want from others.
 > 1 N: "2. Inclusion · Control · Affection ✓ · Expressed / Wanted" [F10] · M: add node "EI, FIRO-B & Tools"
@@ -417,7 +417,7 @@ N127 · The Blind quadrant, or Blind Spot, because her colleagues see it clearly
 > 1 N: "Q2: Blind (Blind Spot) ✓" [F5]
 
 N128 · Question three: which exact action shrinks her Hidden pane, and which action shrinks her Blind pane?
-> 1 N: "Case Q3: action to shrink Hidden? action to shrink Blind?" · H: 5 s
+> 1 N: "Case Q3: action to shrink Hidden? action to shrink Blind?" · H: 7 s
 
 N129 · Self-disclosure shrinks her Hidden pane when she asks for derivatives help; Feedback from colleagues shrinks her Blind pane when she listens to it.
 > 1 N: "Q3: Self-disclosure → Hidden · Feedback → Blind ✓" [F5]
@@ -450,7 +450,7 @@ N138 · The Knowledge function, organising complex information into a clear, pre
 > 1 N: "Q2: Knowledge function ✓" [F4]
 
 N139 · Question three: an officer agrees to back a new deposit campaign only because a popular regional head gave an energetic speech, without checking the scheme's fine print. Which persuasion route changed his attitude, and is it likely to last?
-> 1 N: "Q3: swayed by speaker's energy, not fine print → route & durability?" · H: 5 s
+> 1 N: "Q3: swayed by speaker's energy, not fine print → route & durability?" · H: 7 s
 
 N140 · The peripheral route, and it usually produces shorter-lived change than the logic-driven central route.
 > 1 N: "Q3: Peripheral route · shorter-lived change ✓" [F2]
@@ -476,7 +476,7 @@ N150 · T for Threat. It comes from outside you, so it cannot be a weakness, and
 ## Close
 
 N151 · Let us pull the whole branch day together from Narmada Bank. Five big blocks built this board. Name all five to yourself before I uncover them.
-> 1 S: blank Mind Map with Narmada Bank at centre and 5 empty branches · H: 8 s
+> 1 S: blank Mind Map with Narmada Bank at centre and 5 empty branches · H: 12 s
 
 N152 · First is the ABC attitude parts and cognitive dissonance. Second is Katz's four attitude functions. Third is the four-pane Johari Window. Fourth is Berne's Transactional Analysis and four life positions. Fifth is Goleman's five Emotional Intelligence parts, Schutz's FIRO-B, and personal self-awareness tools.
 > 1 M: reveal all 5 nodes "ABC & Dissonance" · "Katz's 4 Functions" · "Johari Window" · "TA & Life Positions" · "EI, FIRO-B & Tools"

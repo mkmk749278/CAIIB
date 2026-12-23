@@ -67,9 +67,9 @@ N012a · There is a second property, and papers like to put it right beside the 
 
 
 
-N012b · Try it. From twenty the squares are sixty-four, four, sixteen and thirty-six, together one hundred twenty. Now measure from twenty-one. Eighty-one, nine, nine and twenty-five.
+N012b · Try it. From twenty the squares are sixty-four, four, sixteen and thirty-six, together one hundred twenty. Now measure the same four loans from twenty-one instead. The squared distances are eighty-one, nine, nine, and twenty-five. Add those four numbers.
 
-> 1 B: "from 20: 64 + 4 + 16 + 36 = 120 · from 21: 81 + 9 + 9 + 25 = ?" · H: 6 s
+> 1 B: "from 20: 64 + 4 + 16 + 36 = 120 · from 21: 81 + 9 + 9 + 25 = ?" · H: 10 s
 
 
 
@@ -77,13 +77,13 @@ N012c · One hundred twenty-four, so it became more. Wherever you go, away from 
 
 > 1 B: "124 > 120"
 
-N013 · Keep that in one easy line: add all, divide by count — and deviations around the mean always cancel to zero.
+N013 · Keep the whole idea in one easy line: add all and divide by count, deviations around the mean cancel to zero, and their squared total is the smallest possible.
 
 > 1 C: "Hook 1 · Add all, divide by count — and deviations around the mean always cancel to zero"
 
 N014 · Your turn on the basic calculator. Over four mornings, Farooq counts fifteen, twenty-one, twenty-seven, and thirty-three cash-counter tokens. Find the arithmetic mean.
 
-> 1 N: "Your turn: Tokens = 15, 21, 27, 33 → Arithmetic Mean?" · H: 10 s
+> 1 N: "Your turn: Tokens = 15, 21, 27, 33 → Arithmetic Mean?" · H: 15 s
 
 N015 · Press one five plus two one equals — thirty-six. Plus two seven equals — sixty-three. Plus three three equals — ninety-six. Divide four equals — twenty-four tokens. Checking a second way: the numbers rise evenly by six, so fifteen plus thirty-three is forty-eight, divided by two gives twenty-four.
 
@@ -143,7 +143,7 @@ N028 · Now look at a continuous grouped table — class intervals like ten to t
 
 > 1 C: "Continuous Grouped Mean: x̄ = Σ(f × m) ÷ Σf · where m = (LL + UL) ÷ 2" [F2] [F3]
 
-N028a · Sometimes the classes are written ten to nineteen, twenty to twenty-nine. Do you have to repair them first? Not for the mean. Ten plus nineteen, by two, is fourteen point five. And nine point five plus nineteen point five, by two, is the same.
+N028a · Sometimes a table has gaps between rows, like ten to nineteen and twenty to twenty-nine. You do not need to close those gaps by half a unit before finding the mean, because ten plus nineteen divided by two is fourteen point five, and the adjusted nine point five plus nineteen point five divided by two gives the same midpoint.
 
 > 1 B: "(10 + 19) ÷ 2 = 14.5 = (9.5 + 19.5) ÷ 2"
 
@@ -299,25 +299,25 @@ N061c · First fact, the number of accounts. Thirty minus five minus ten is fift
 
 
 
-N061d · Second fact, the total. Thirty times twenty-five is seven hundred fifty. The two rows that we can read give fifty and three hundred. So four hundred is left for the stains.
+N061d · Second fact, the total. Thirty times twenty-five is seven hundred fifty. The two rows that we can read give fifty and three hundred. So four hundred is left for the two stained rows, whose midpoints are twenty and forty.
 
 > 1 B: "750 − 50 − 300 = 400 = 20x + 40y"
 
 
 
-N061e · Now a small trick. Pretend that all fifteen sit in the lower class, with twenty each. That gives only three hundred. One hundred is missing. And every account that moves up from twenty to forty brings twenty more.
+N061e · Now a small trick. Pretend that all fifteen missing accounts sit at twenty. That gives only three hundred. One hundred is missing. And every account that moves up from twenty to forty brings twenty more.
 
 > 1 B: "15 × 20 = 300 · missing 100 · each move + 20"
 
 
 
-N061f · One hundred by twenty, so five accounts must move up. Then ten remain below.
+N061f · One hundred divided by twenty is five, so five accounts must move up to forty. Ten stay at twenty.
 
 > 1 B: "y = 5 · x = 10 · check: 50 + 200 + 300 + 200 = 750"
 
-N061p · There is one more missing number in old papers: a missing term in a series. Eleven, blank, blank, twenty-six. The gap between the numbers is always the same. Find the two in the middle.
+N061p · While we are on missing numbers, past papers also test a quick non-table puzzle: finding missing terms in an equally spaced number series. Look at eleven, blank, blank, twenty-six. The gap between the numbers is always the same. Find the two in the middle.
 
-> 1 B: "11 · ? · ? · 26 (equal gaps)" · H: 8 s
+> 1 B: "11 · ? · ? · 26 (equal gaps)" · H: 12 s
 
 N061q · From eleven to twenty-six is fifteen, and there are three gaps. Fifteen divided by three is five. So sixteen and twenty-one. And the mean of such a series needs no adding: first plus last, divided by two. Eighteen point five.
 
@@ -351,7 +351,7 @@ N067 · Notice why that matters on the desk: if Alka had left the eighty-five la
 
 N068 · Your turn on the basic calculator. The mean of twenty deposit accounts is fifty thousand rupees. Later, you find one deposit of seventy-two thousand was wrongly entered as thirty-two thousand. Find the corrected mean in thousand rupees.
 
-> 1 N: "Your turn: N = 20 · Wrong mean = ₹50k · ₹72k misread as ₹32k → Corrected mean?" · H: 10 s
+> 1 N: "Your turn: N = 20 · Wrong mean = ₹50k · ₹72k misread as ₹32k → Corrected mean?" · H: 15 s
 
 N069 · Press two zero times five zero equals — one thousand, the wrong total. Subtract the wrong entry: minus three two equals — nine hundred and sixty-eight. Add the right entry: plus seven two equals — one thousand and forty. Divide two zero equals — fifty-two thousand rupees.
 
@@ -401,17 +401,17 @@ N078a · You have just weighted a mean. Each group mean counted as heavily as it
 
 
 
-N078b · Suppose a bank counts recovery three times, deposits two times, and service once. A branch gets sixty, seventy-five and ninety points. What is its weighted mean?
+N078b · Suppose a branch scores sixty in recovery with a weight of three, seventy-five in deposits with a weight of two, and ninety in service with a weight of one. Pause me if you need a moment, and find its weighted mean.
 
-> 1 C: "Weights 3 · 2 · 1 | points 60 · 75 · 90 → ?" · H: 15 s
+> 1 C: "Weights 3 · 2 · 1 | points 60 · 75 · 90 → ?" · H: 20 s
 
 
 
-N078c · One hundred eighty, and one hundred fifty, and ninety. Together four hundred twenty. Divided by six, not by three. Seventy.
+N078c · One hundred eighty, and one hundred fifty, and ninety. Together four hundred twenty. Now divide four hundred and twenty by the sum of the weights, three plus two plus one which is six, not by three. That gives seventy.
 
 > 1 B: "(180 + 150 + 90) ÷ 6 = 70"
 
-N079 · Before we move on, watch a trap that catches many officers on salary questions: mixed units. If one staff group is given in rupees lakh — say seven lakh — and another group is given in rupees thousand — say fifty thousand — never plug seven and fifty into the same formula. Convert every group to the same unit first, all in thousands or all in rupees, before multiplying.
+N079 · Now back to combined mean on salary sheets, and watch one trap that catches many officers: mixed units. If one staff group is given in rupees lakh — say seven lakh — and another group is given in rupees thousand — say fifty thousand — never plug seven and fifty into the same formula. Convert every group to the same unit first, all in thousands or all in rupees, before multiplying.
 
 > 1 C: "Mixed-Units Trap: Convert ALL groups to one unit (all ₹k or all ₹ lakh) BEFORE multiplying!"
 
@@ -487,15 +487,15 @@ N096 · Eighty-one lakh rupees. Start with the wrong total: ten times eighty equ
 
 N097 · Question four. Over the first five months of the half-year, Surat mobilised an average of twelve crore rupees in fresh deposits per month. How many crore rupees must Surat mobilise in the sixth month to lift the six-month average to fourteen crore?
 
-> 1 N: "Case Q4: 5-month avg = ₹12 cr · Target 6-month avg = ₹14 cr → 6th-month deposits?" · H: 10 s
+> 1 N: "Case Q4: 5-month avg = ₹12 cr · Target 6-month avg = ₹14 cr → 6th-month deposits?" · H: 15 s
 
 N098 · Twenty-four crore rupees. Six months at fourteen crore needs a total of eighty-four crore. Five months at twelve crore already gave sixty crore. Subtract: eighty-four minus sixty equals twenty-four crore. Avoid picking sixteen crore — adding just two crore to fourteen ignores that the sixth month must lift all five earlier months by two crore each as well.
 
 > 1 B: "Case Q4: Target 6×14 = 84 · Current 5×12 = 60 · 6th month = 84 − 60 = ₹24 cr ✓"
 
-N099 · Question five uses that same see-saw balance idea in reverse. In Surat's retail book, home loans average fifty lakh, vehicle loans average ten lakh, and the combined average of both together is twenty lakh. Without knowing the total number of loans, what is the ratio of home loans to vehicle loans?
+N099 · Question five stretches that see-saw balance idea one step further, so pause the video and think how far each group sits from the combined mean. In Surat's retail book, home loans average fifty lakh, vehicle loans average ten lakh, and the combined average of both together is twenty lakh. Without knowing the total number of loans, what is the ratio of home loans to vehicle loans?
 
-> 1 N: "Case Q5: Home avg ₹50L · Vehicle avg ₹10L · Combined avg ₹20L → Ratio of Home : Vehicle loans?" · H: 10 s
+> 1 N: "Case Q5: Home avg ₹50L · Vehicle avg ₹10L · Combined avg ₹20L → Ratio of Home : Vehicle loans?" · H: 15 s
 
 N100 · One is to three. Think of the balance beam at twenty: home loans sit thirty lakh above twenty, while vehicle loans sit ten lakh below twenty. To balance, there must be three times as many vehicle loans as home loans — ten to thirty simplifies to one to three. A common slip is writing three to one in reverse order; check by testing one home loan at fifty and three vehicle loans at ten: fifty plus thirty is eighty, divided by four equals twenty.
 
@@ -525,7 +525,7 @@ N105 · Thirty lakh rupees. Multiplying every value by a constant is a change of
 
 N106 · Question three. In a grouped table solved by the step-deviation method, the assumed mean is forty-five, the class width is ten, the total frequency is fifty, and the sum of f times d is minus fifteen. Find the arithmetic mean.
 
-> 1 N: "Q3: Step-deviation · A = 45, i = 10, N = 50, Σfd = −15 → Mean?" · H: 10 s
+> 1 N: "Q3: Step-deviation · A = 45, i = 10, N = 50, Σfd = −15 → Mean?" · H: 15 s
 
 N107 · Forty-two. Divide minus fifteen by fifty to get minus zero point three; multiply by the class width ten to get minus three; add forty-five: forty-five minus three equals forty-two.
 

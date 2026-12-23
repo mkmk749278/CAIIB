@@ -92,7 +92,7 @@ N020 · If a question asks for the exact middle ninety-five per cent, you step o
 
 > 1 B: Mark ±1.96σ = exact 95.00% · N: "Exact 95% → μ ± 1.96σ" [F3]
 
-N020a · And for the exact middle ninety per cent, it is one point six four five on each side. So keep the three together: ninety, one point six four five. Ninety-five, one point nine six. Ninety-nine, two point five eight.
+N020a · And for the exact middle ninety per cent, you step out one point six four five standard deviations on each side. Keep all three exact pairs together: ninety per cent uses one point six four five, ninety-five per cent uses one point nine six, and ninety-nine per cent uses two point five eight.
 
 
 > 1 C: "Middle 90% → ±1.645 · 95% → ±1.96 · 99% → ±2.58"
@@ -103,7 +103,7 @@ N021 · Now let us find that middle ninety-five per cent band on Lucknow's desk.
 
 N022 · Your turn for a quick check on the bands: suppose a branch's account-opening time follows a normal curve with a mean of twenty minutes and a standard deviation of three minutes. Between which two minute marks do ninety-five point four four per cent of accounts fall?
 
-> 1 N: "Check 1: μ = 20 min, σ = 3 min · 95.44% band = ?" · H: 7 s
+> 1 N: "Check 1: μ = 20 min, σ = 3 min · 95.44% band = ?" · H: 10 s
 
 N023 · Ninety-five point four four per cent is the plus-or-minus two standard deviation band: two times three is six, so twenty minus six is fourteen minutes, and twenty plus six is twenty-six minutes.
 
@@ -139,7 +139,7 @@ N030 · Press twenty-four, minus, eighteen, equals — the screen shows six. Now
 
 > 1 B: Keys — "24 − 18 = [6] → ÷ 4 = [1.5]"
 
-N031 · That equals key after the subtraction is a good habit. On paper, or on a phone, eighteen divided by four would be worked first and spoil the answer, so finish the top line, then divide.
+N031 · That equals key after the subtraction is a good habit. On a phone or scientific calculator, typing it in one line makes eighteen divided by four run first and spoil the answer, so always finish the top line, hit equals, and then divide.
 
 > 1 C: "Basic calculator rule: finish (x − μ) with = before pressing ÷ σ"
 
@@ -177,12 +177,12 @@ N039 · Read the row for z equals one point five zero: the table gives zero poin
 
 > 1 G: Highlight row "z = 1.50 → 0.4332"
 
-N039a · Some papers print another kind of table, which starts from the far left. How do you know? Look at the row for z equals zero. If it says zero, the table starts from the centre, like ours. If it says zero point five, it starts from the far left.
+N039a · One caution about the table itself. Some papers print another kind, which starts from the far left. How do you know which one you have? Look at the row for z equals zero. If it says zero, the table starts from the centre, like ours. If it says zero point five, it starts from the far left.
 
 
 > 1 C: "z = 0 row → 0.0000: from the centre · 0.5000: from the far left"
 
-N039b · In that second table, one point five zero shows zero point nine three three two. It has already added the left half. So for the upper tail, take it from one, not from half.
+N039b · In that second table, one point five zero shows zero point nine three three two. It has already added the left half. So for the upper tail, take it from one, not from half. We stay with our own table, the one from the centre.
 
 
 > 1 B: "from the far left: 1.50 → 0.9332 · upper tail = 1 − 0.9332 = 0.0668"
@@ -237,7 +237,7 @@ N051 · Notice again: a negative z-score never gives a negative probability. You
 
 N052 · Your turn to solve a lower-tail sum on your calculator: at the same Lucknow desk, where mean is eighteen days and standard deviation is four days, what share of files clear in fewer than thirteen days? The question gives you the centre-to-z table value for one point two five as zero point three nine four four.
 
-> 1 N: "Check 3: μ = 18, σ = 4 · Find P(X < 13) · Given A(1.25) = 0.3944" · H: 10 s
+> 1 N: "Check 3: μ = 18, σ = 4 · Find P(X < 13) · Given A(1.25) = 0.3944" · H: 15 s
 
 N053 · First find z: press thirteen minus eighteen equals minus five, divide by four equals minus one point two five. Sketch the left tail below minus one point two five: press zero point five minus zero point three nine four four equals zero point one zero five six, or ten point five six per cent of files.
 
@@ -379,7 +379,7 @@ N085 · Cash Officer Murali tracks two hundred operating days, Branch Head Aruna
 
 N086 · Question one: Murali loads fifteen lakh rupees into the ATM for the day. With mean twelve lakh, standard deviation two point five lakh, and table value zero point three eight four nine for one point two zero, what is the probability that daily withdrawals exceed fifteen lakh rupees and the machine runs dry?
 
-> 1 N: "Case Q1: μ=12L, σ=2.5L · Load=15L · P(X > 15)? · A(1.20)=0.3849" · H: 10 s
+> 1 N: "Case Q1: μ=12L, σ=2.5L · Load=15L · P(X > 15)? · A(1.20)=0.3849" · H: 15 s
 
 N087 · Press fifteen minus twelve equals three, divide by two point five equals plus one point two zero. Sketch the upper tail above fifteen lakh: press zero point five minus zero point three eight four nine equals zero point one one five one, or eleven point five one per cent.
 
@@ -391,7 +391,7 @@ N088 · The near miss is stopping at zero point three eight four nine, or thirty
 
 N089 · Question two: over two hundred operating days, on about how many days do withdrawals sit between ten lakh rupees and the twelve-lakh average? Use mean twelve lakh, standard deviation two point five lakh, and table value zero point two eight eight one for zero point eight zero.
 
-> 1 N: "Case Q2: 200 days · μ=12L, σ=2.5L · Days between ₹10L and ₹12L? · A(0.80)=0.2881" · H: 10 s
+> 1 N: "Case Q2: 200 days · μ=12L, σ=2.5L · Days between ₹10L and ₹12L? · A(0.80)=0.2881" · H: 15 s
 
 N090 · Press ten minus twelve equals minus two, divide by two point five equals minus zero point eight zero. Now picture the bell: the window asked is from ten lakh right up to the twelve-lakh mean — that window IS the centre-to-z slice itself, zero point two eight eight one, with no subtraction from zero point five.
 

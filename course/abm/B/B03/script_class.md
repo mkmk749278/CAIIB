@@ -84,7 +84,7 @@ N028 · Potential Appraisal. Performance appraisal looks backward at the year go
 N029 · Imran looks at the ten cards and sighs. Ma'am, my branch has appraisal forms and job rotation on paper, yet nobody tells me when I am making a mistake until the quarterly audit lands. Why do the same subsystems work in one branch and fail in another?
 > 1 S: Imran tapping the appraisal card on Lakshmi's desk
 
-N030 · That question takes us from systems to culture. Udai Pareek saw three layers shown on the card. Deepest is ethos, the values a bank truly lives by such as honesty. Above it is climate, the way things are done every day such as speaking up in meetings. On top is atmosphere, the mood you feel when you walk in.
+N030 · That question takes us from systems to culture. Udai Pareek saw culture in three layers, from deepest to shallowest. Deepest is ethos, the values a bank truly lives by such as honesty. Above it is climate, the way things are done every day such as speaking up in meetings. On top is atmosphere, the mood you feel when you walk in.
 > 1 M: three concentric layers "Ethos (Values) → Climate → Atmosphere"
 
 N031 · To make these subsystems actually work, Pareek and Rao mapped eight values under one famous eight-letter word: OCTAPACE. One of its letters hides a trap, so listen for it.
@@ -126,7 +126,7 @@ N042 · Group two is the Three Fuels of the People: Reward, Risk, and Conflict. 
 N043 · Group three is the Three Bonds of the Team: Warmth, Support, and Identity. Warmth is genuine friendliness and good fellowship across the branch; Support is knowing seniors and peers will back you up when the counter gets tough; Identity is the sense of pride and belonging to the bank.
 > 1 G: row 3 "Bonds of the Team: Warmth · Support · Identity"
 
-N044 · Keep the three groups on the card together: Three Rules of the Desk, Three Fuels of the People and Three Bonds of the Team. All nine dimensions sit there, with Risk right in the middle.
+N044 · Hold those three groups together in your head: Three Rules of the Desk, Three Fuels of the People, and Three Bonds of the Team, all nine dimensions with Risk right in the middle.
 > 1 M: complete 3x3 grid pulsing row by row
 
 N045 · Climate surveys have come up in past exams as an odd-one-out. Which of these is not part of an organisational climate survey: Structure, Support, Standards, or Financial Audit?
@@ -256,10 +256,10 @@ N081 · So good trainers and good theories are there. But Lakshmi's old workshop
 N082 · Step one, Training Needs Analysis. She does not ask what Imran would like to attend. She compares what his counter needs with what he can do today, and finds the gap: he knows the rules, but he freezes in front of a person. Step two, Design. She writes down what he must be able to do at the end, and chooses the content and the trainer for that.
 > 1 G: steps 1–2 "Training Needs Analysis (TNA)" & "Training Design & Trainer Prep"
 
-N082p · While we look at Imran's work, three words can be confused. A company function is a whole area of the bank, like credit or human resources. A job function is the kind of work done inside it, like appraising loans. A position function is what one particular chair must do: this officer, at this branch.
+N082p · Now, when Lakshmi writes down what Imran must do in that design step, she has to be careful not to mix up three similar words. A company function is a whole area of the bank, like credit or human resources. A job function is the kind of work done inside it, like appraising loans. A position function is what one particular chair must do: this officer, at this branch.
 > 1 C: "Company function = an area of the bank · Job function = a kind of work · Position function = the duties of one chair"
 
-N083 · Back to the four-step training loop. Step three is Delivery, the training itself. Step four is Evaluation: did the gap close? And that answer goes back into the next needs analysis, so the loop never really ends.
+N083 · With the design clear, we move to step three of the loop, which is Delivery, the training itself. Step four is Evaluation: did the gap close? And that answer goes back into the next needs analysis, so the loop never really ends.
 > 1 G: steps 3–4 "Delivery" & "Evaluation" closing the loop
 
 N084 · Delivery can happen in three places. The first is the real desk, with real customers. That is on-the-job training: coaching, mentorship, apprenticeship, job rotation.
@@ -268,23 +268,23 @@ N084 · Delivery can happen in three places. The first is the real desk, with re
 N085 · The second is away from the counter, somewhere safe. That is off-the-job training: lectures, case studies, role plays, simulations. Imran practises an angry customer in Chennai before he meets one in the queue.
 > 1 M: delivery split right "Off-the-Job: Lectures · Case Studies · Role Plays · Simulations"
 
-N085a · Two old names come with these lists. Demonstration: the trainer does the job in front of you, at the desk itself. That is on-the-job. Vestibule training: a copy of the counter is built in another room, with the same machine and the same forms, but no real customer. That is off-the-job.
+N085a · While those two lists are fresh, watch out for two classic exam terms that fit right into them. Demonstration: the trainer does the job in front of you, at the desk itself. That is on-the-job. Vestibule training: a copy of the counter is built in another room, with the same machine and the same forms, but no real customer. That is off-the-job.
 > 1 C: "On-the-job: coaching, apprenticeship, rotation, demonstration · Off-the-job: vestibule (a copy of the workplace), role play, lecture"
 
 N085b · A paper gave five names: coaching, vestibule, demonstration, role playing, apprenticeship. Which three are on-the-job?
-> 1 C: "coaching · vestibule · demonstration · role playing · apprenticeship: which three are on-the-job?" · H: 7 s
+> 1 C: "coaching · vestibule · demonstration · role playing · apprenticeship: which three are on-the-job?" · H: 10 s
 
 N085c · Coaching, demonstration and apprenticeship. In the other two, nobody is at the real desk.
 > 1 G: "Coaching ✓ Demonstration ✓ Apprenticeship ✓"
 
-N086 · And the third is a screen, at your own pace: E-learning. A bank can reach thousands of officers at a low cost, all with the same content, and see who has finished. So Imran learns the rules on the screen first, and the days in Chennai are kept for practice with people.
+N086 · Now for the third place where delivery happens, which is on a screen at your own pace: E-learning. A bank can reach thousands of officers at a low cost, all with the same content, and see who has finished. So Imran learns the rules on the screen first, and the days in Chennai are kept for practice with people.
 > 1 C: card "E-Learning: Self-Paced · Scalable · Consistent · Cost-Effective"
 
 N086a · It has a weak side too. You sit alone, and nobody laughs with you when you get it wrong. Books call it a sense of isolation. And the first cost is high, because somebody must make the course.
 
 > 1 S: scale: "own pace · low cost for many" against "alone · costly to make"
 
-N086b · People also do not take in things the same way. An old trio is called VAK. Visual, those who want to see it. Auditory, those who want to hear it. Kinaesthetic, those who must do it with their hands.
+N086b · Even with the best E-learning course on a screen, not every officer absorbs material the same way, which brings us to a classic trio called VAK. Visual, those who want to see it. Auditory, those who want to hear it. Kinaesthetic, those who must do it with their hands.
 
 > 1 C: "VAK: Visual sees · Auditory hears · Kinaesthetic does"
 
@@ -381,7 +381,7 @@ N112 · Pro-action. It is not Autonomy; Autonomy is the freedom to plan and act 
 N113 · Question four: staff feel that a senior will back them when the counter gets tough. Which of Litwin and Stringer's nine climate dimensions is that?
 > 1 C: Case Q4 "A senior backs you up = which climate dimension?" · H: 5 s
 
-N114 · Support. The near miss is Warmth, but Warmth is only friendliness. A friendly branch can still leave you alone with an angry customer.
+N114 · Support. Many people pick Warmth by mistake, but Warmth is only friendliness. A friendly branch can still leave you alone with an angry customer.
 > 1 G: "Support (Warmth = friendliness only)"
 
 N115 · Question five: the ninety per cent in the quiz sits on which rung of Kirkpatrick's ladder? And the audit errors have not moved, so which rung should Meenakshi look at next to find out why?
@@ -397,7 +397,7 @@ N118 · Training Needs Analysis. Find the gap first; design comes after.
 > 1 G: Practice 1 answer "Training Needs Analysis (TNA)"
 
 N119 · Two: put these four in the right order: appraisal, promotion, recruitment, development.
-> 1 C: Practice 2 "Put in order: Appraisal · Promotion · Recruitment · Development" · H: 7 s
+> 1 C: Practice 2 "Put in order: Appraisal · Promotion · Recruitment · Development" · H: 9 s
 
 N120 · Recruitment, Development, Appraisal, Promotion. Think of Imran: hired, trained in Chennai, appraised in March, and then a promotion.
 > 1 G: Practice 2 answer "Recruitment → Development → Appraisal → Promotion"

@@ -57,7 +57,7 @@ N012 · Let us test that right now with a quick check. Suppose Narmada Bank open
 N013 · That single seat for one person is a position. Only when you group all similar agricultural loan officer seats across branches do you call it a job.
 > 1 N: Answer reveal: Position (one seat, one person)
 
-N014 · Before we move ahead, one quick question from last class, from the cash counter in Coimbatore. If the bank adds two more routine counter tasks at the same level to that officer's seat, is that job enlargement or job enrichment?
+N014 · One quick link back to last class at the cash counter in Coimbatore. If the bank adds two more routine counter tasks at the same level to that officer's seat, is that job enlargement or job enrichment?
 > 1 N: Recall bridge to B08b: Enlargement vs Enrichment · H: 5 s
 
 N015 · Job enlargement — horizontal loading at the same level. Adding decision authority and deeper ownership would be vertical loading, or job enrichment.

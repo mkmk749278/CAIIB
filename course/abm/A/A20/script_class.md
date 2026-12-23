@@ -318,7 +318,7 @@ N075 · Press thirty-two divided by twenty equals one point six zero crore per h
 
 > 1 B: "Forecast Yr 5 (X = +5): 1.60 [×] 5 [=] 8 [+] 15 [=] ₹23.00 cr"
 
-N076 · Your turn — pause the video if you need extra time on your calculator. Look at Kalpana's four-year digital transactions in lakh on the board, from twenty up to thirty-four, with the even-year X codes beside them. Find a and b, then forecast Year five at X equal to plus five.
+N076 · Your turn — pause the video if you need extra time on your calculator. Look at Kalpana's four-year digital transactions in lakh on the board: twenty, twenty-four, thirty, and thirty-four, with the even-year X codes beside them. Find a and b, then forecast Year five at X equal to plus five.
 
 > 1 B: "Your turn (Even n = 4): Y = [20, 24, 30, 34] · X = [−3, −1, +1, +3] · Find a, b, and Yr 5 (X = +5)" · H: 25 s
 
@@ -334,7 +334,7 @@ N079 · Finally, Year five sits at X equal to plus five: press two point four ze
 
 > 1 B: "Forecast Yr 5 (X = +5): 2.40 [×] 5 [=] 12 [+] 27 [=] 39 lakh" · G: Highlight 39 lakh
 
-N080 · Before our case study, keep two quick extra rules in your pocket — both have appeared as direct one-mark questions in past exams.
+N080 · Before our case study, keep two quick extra topics in your pocket, the second-degree parabola and trend percentages, both of which have appeared in past exams.
 
 > 1 C: "Curved (Parabolic) Trend: Y_c = a + bX + cX² · When ΣX = 0 & ΣX³ = 0, middle slope is still b = ΣXY ÷ ΣX²"
 
@@ -350,7 +350,7 @@ N082p · Take care, a similar name means another sum. A trend percentage against
 
 > 1 B: "Trend % against a base year = (current − base) ÷ base × 100 = (250 − 200) ÷ 200 × 100 = 25 %"
 
-N082a · Now come back to Percentage of Trend. It has a second version with a small change: take actual minus trend and divide by the trend. This is the relative cyclical residual.
+N082a · Returning to Percentage of Trend, there is one close cousin called the relative cyclical residual: take actual minus trend, divide by the trend, and multiply by one hundred.
 
 
 > 1 C: "Relative cyclical residual = (Actual − Trend) ÷ Trend × 100"
@@ -358,7 +358,7 @@ N082a · Now come back to Percentage of Trend. It has a second version with a sm
 N082b · Another branch has two hundred twenty-five crore, against a trend of two hundred fifty. What is its percentage of trend, and what is its relative cyclical residual?
 
 
-> 1 C: "Actual 225 · Trend 250 · % of trend = ? · residual = ?" · H: 8 s
+> 1 C: "Actual 225 · Trend 250 · % of trend = ? · residual = ?" · H: 12 s
 
 N082c · Ninety per cent of trend. And the residual is minus ten per cent, because the branch is ten per cent below its trend. The two always differ by one hundred.
 
@@ -370,7 +370,7 @@ N082d · These two figures also show you an outlier, a figure that lies far away
 
 > 1 S: small bars near a line, one bar far above, circled "outlier"
 
-N082e · Now come back to the second-degree parabola for a moment. Its middle number, b, was easy. To find a and c, the paper gives two equations.
+N082e · Now come back to the second-degree parabola for a moment. Its middle number, b, was easy. To find a and c, there are two equations. The sum of Y is n times a, plus c times the sum of X squared. And the sum of X squared Y is a times the sum of X squared, plus c times the sum of X to the power four. Both stay on the card.
 
 
 > 1 C: "ΣY = n·a + c·ΣX² · ΣX²Y = a·ΣX² + c·ΣX⁴"
@@ -441,7 +441,7 @@ N092 · Positive side is three hundred sixty-four, minus two hundred fifty-two g
 
 N093 · Question three: using Udaipur's trend equation, forecast the gold-loan book for Year seven.
 
-> 1 B: "Case Q3: Forecast Year 7 using Y_c = 102 + 11.20X (origin Yr 3)" · H: 7 s
+> 1 B: "Case Q3: Forecast Year 7 using Y_c = 102 + 11.20X (origin Yr 3)" · H: 12 s
 
 N094 · Year seven is four years past Year three, so X equals plus four. Press eleven point two zero times four equals forty-four point eight zero, then plus one hundred two equals one hundred forty-six point eight zero crore rupees.
 
@@ -449,7 +449,7 @@ N094 · Year seven is four years past Year three, so X equals plus four. Press e
 
 N095 · Now Question four: Shraddha calculates the three-year moving average for Year three — and Narendar remarks that taking a moving average eliminates the secular trend along with seasonal noise. First compute the Year three moving average, and second say whether Narendar is right.
 
-> 1 B: "Case Q4: (a) Find 3-Yr MA for Yr 3 · (b) Does MA eliminate secular trend? Is Narendar right?" · H: 10 s
+> 1 B: "Case Q4: (a) Find 3-Yr MA for Yr 3 · (b) Does MA eliminate secular trend? Is Narendar right?" · H: 15 s
 
 N096 · Part a: average Years two, three, and four — press ninety-two plus one hundred plus one hundred twelve equals three hundred four, divided by three equals one hundred one point three three crore rupees.
 
@@ -461,7 +461,7 @@ N097 · Part b — watch out for a near miss here: moving averages smooth out se
 
 N098 · Now Question five — the closing twist at Udaipur. In Year five, actual gold loans were one hundred twenty-six crore against a least-squares trend value of one hundred twenty-four point four zero crore — check it: one hundred two plus eleven point two zero times two. First find the Percentage of Trend for Year five; second, if wedding demand lifts gold loans every autumn quarter inside the year, which time-series component is that?
 
-> 1 B: "Case Q5: (a) % of Trend for Yr 5 (Actual 126, Trend 124.40) · (b) Recurring autumn wedding surge = which component?" · H: 10 s
+> 1 B: "Case Q5: (a) % of Trend for Yr 5 (Actual 126, Trend 124.40) · (b) Recurring autumn wedding surge = which component?" · H: 15 s
 
 N099 · Part a: press one hundred twenty-six divided by one hundred twenty-four point four zero equals one point zero one two eight six, times one hundred equals one hundred one point two nine per cent — actual gold loans sat about one point three per cent above trend.
 

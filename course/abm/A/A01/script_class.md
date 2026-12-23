@@ -37,7 +37,7 @@ N006 · Look at the four practical functions statistics performs for Alka that m
 
 > 1 N: "4-bullet card — Four Functions of Statistics (A1.2) | 1. Simplifies raw mass into one readable table | 2. Permits comparison across time or branches | 3. Tests relationships and forecasts trends | 4. Guides policy under uncertainty (Descriptive vs Inferential)"
 
-N006a · The word has two meanings, and exams use both. Statistics can mean the figures themselves, like the deposit statistics of a bank. And it can mean the method: collect, arrange, present, analyse, and then draw a conclusion. The method never speaks about one single person. It speaks about the group.
+N006a · One quick note on the word itself, because exams use it in two ways. Statistics can mean the figures themselves, like the deposit statistics of a bank. And it can mean the method: collect, arrange, present, analyse, and then draw a conclusion. Both meanings show up in exam questions, so keep both in mind.
 
 > 1 C: "Statistics (plural) = the figures · Statistics (singular) = the method: collect → organise → present → analyse → interpret · always about a group"
 
@@ -141,18 +141,18 @@ N028 · Third pair, which past papers have asked directly: attribute versus vari
 
 > 1 N: "Split card — Attribute (Qualitative) vs Variate (Quantitative) | Attribute: non-numerical trait that varies across individuals (occupation, gender, district, NPA status) | Variate: numerical variable"
 
-N028a · Some old papers left out the word non-numerical. They only asked: what do we call a characteristic that varies from person to person? If the word variable is not among the options, choose attribute.
+N028a · One exam tip here, some old papers dropped the word non numerical and simply asked what we call a characteristic that varies from person to person. If the word variable is not among the options, choose attribute.
 
 
 > 1 C: "Varies from person to person = ? · no 'variable' in the options → attribute"
 
-N029 · Now split that numerical variate into two kinds. A discrete variable takes countable whole-number jumps with gaps between values — like the number of customers entering Gomti Bank today, cheques bounced this month, or doctors among one hundred students. You cannot have three point four customers walk through the door. A continuous variable is measured on a scale and can take any whole or fractional value within an interval — such as percentage of marks, income, or time taken to finish a test.
+N029 · Now split that numerical variate into two kinds. A discrete variable takes countable whole number jumps with gaps between values, like the number of customers entering Gomti Bank today, cheques bounced this month, or how many students in a group of one hundred become doctors. You cannot have three point four customers walk through the door. A continuous variable is measured on a scale and can take any whole or fractional value within an interval — such as percentage of marks, income, or time taken to finish a test.
 
 > 1 N: "Split card — Discrete vs Continuous Variates | Discrete (counted in whole jumps): daily branch visitors, bounced cheques, doctors among 100 students | Continuous (measured; takes any decimal/fraction in a range): income, expenditure, % marks, time, height, weight"
 
 N030 · Now four items for you: customers visiting the branch, time taken to clear a cheque, percentage of marks, and a borrower's district. Which is discrete, which are continuous, and which is an attribute?
 
-> 1 N: "Quick sort check — Classify each: (1) Customers visiting branch (2) Time to clear a cheque (3) Percentage of marks (4) Borrower's district" · H: 8 s
+> 1 N: "Quick sort check — Classify each: (1) Customers visiting branch (2) Time to clear a cheque (3) Percentage of marks (4) Borrower's district" · H: 12 s
 
 N031 · Check your list. Customers visiting the branch is discrete — you count whole people. Time taken to clear a cheque and percentage of marks are both continuous — they can take decimals and fractions inside a range. And a borrower's district is an attribute. It is a quality, not a measured number.
 

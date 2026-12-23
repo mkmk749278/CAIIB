@@ -93,7 +93,7 @@ N018 · Now keep Padma's skill at zero point eight and her desire at plus eight,
 N019 · And what if the reward for top performance is a sudden transfer she dreads — Valence of minus five? Zero point eight times zero point nine times minus five gives minus three point six. Instead of working harder, a rational officer slows down to avoid the unwanted outcome.
 > 1 N: "Negative Valence: 0.8 × 0.9 × (−5) = −3.6 (effort moves backward)"
 
-N019a · Our scale went from minus ten to plus ten, only to make the sum easy. The books use a smaller one. Expectancy and instrumentality go from zero to one. Valence goes from minus one to plus one.
+N019a · We used minus ten to plus ten there just to keep the mental maths easy, whereas textbooks use a smaller range. Expectancy and instrumentality go from zero to one. Valence goes from minus one to plus one.
 
 > 1 C: "Expectancy 0 to 1 · Instrumentality 0 to 1 · Valence −1 to +1"
 
@@ -114,7 +114,7 @@ N023 · Now step away from Padma's desk and listen to a quiet conversation in th
 N024 · In the nineteen sixties, J. Stacy Adams captured this in Equity Theory. Adams showed that employees do not judge their pay or rewards in isolation — they compare their own ratio of Outcomes to Inputs against the ratio of a colleague they view as a fair comparison.
 > 1 C: "J. Stacy Adams (1963/1965): Equity Theory · Compare (My Outcomes ÷ My Inputs) vs (Peer's Outcomes ÷ Peer's Inputs)" [F10]
 
-N025 · Inputs are what you bring to the desk — like hours worked, effort, and experience. Outcomes are what you get back — like salary, bonus, and recognition — with all five of each shown on the card.
+N025 · Inputs are what you bring to the desk — like hours worked, effort, and experience. Outcomes are what you get back, like salary, bonus, and recognition.
 > 1 N: "Inputs: hours, effort, education, experience, loyalty · Outcomes: salary, bonus, recognition, learning, respect" [F10]
 
 N026 · Let us run one clean number example so you can feel how Adams' scale tips. Picture two officers at the same grade, Kiran and Nikhil. Both earn sixty thousand rupees a month.
@@ -212,7 +212,7 @@ N055 · Now connect these four designs straight back to Herzberg's Two-Factor Th
 N056 · Job Enrichment. Simplification strips meaning away. Rotation moves you from one routine chair to another. Enlargement adds more same-level tasks, and Herzberg said the arithmetic there is adding zero to zero. Only job enrichment builds his true motivators directly into the job: responsibility, achievement, meaningful work, and growth.
 > 1 G: highlight "Job Enrichment = Herzberg's Motivators built into the job" [F6] [F14]
 
-N057 · One quick note from standard management textbooks to complete the picture: in the nineteen seventies, Hackman and Oldham turned job enrichment into a five-part checklist called the Job Characteristics Model.
+N057 · To make job enrichment practical for managers, Hackman and Oldham turned it in the nineteen seventies into a five part checklist called the Job Characteristics Model.
 > 1 C: "Hackman & Oldham (1975/1976): 5 Core Job Dimensions" [F14]
 
 N058 · They said a job motivates naturally when it scores well on five traits: Skill Variety (using several real skills), Task Identity (completing a whole piece of work from start to finish), Task Significance (knowing your work matters to others), Autonomy (freedom to decide how to do it), and Feedback (seeing clearly how well you did).
@@ -298,7 +298,7 @@ N083 · After performance and perceived equitable rewards — and satisfaction t
 > 1 N: "Q2: After performance & perceived equitable rewards ✓" [F11]
 
 N084 · Three. What is the Pygmalion effect in one short sentence?
-> 1 N: "Q3: Define the Pygmalion effect in one line" · H: 5 s
+> 1 N: "Q3: Define the Pygmalion effect in one line" · H: 7 s
 
 N085 · A self-fulfilling prophecy: a manager's high expectations help lift an employee's actual performance.
 > 1 N: "Q3: High expectations → self-fulfilling higher performance ✓" [F13]

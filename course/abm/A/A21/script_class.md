@@ -122,7 +122,7 @@ N024a · One small exam twist inside that averaging step: papers often ask for t
 N024b · For the first quarter, the ratios are eighty-two, eighty-six, eighty-eight, ninety, and one hundred fourteen. What is the modified mean?
 
 
-> 1 C: "82 · 86 · 88 · 90 · 114 → modified mean = ?" · H: 9 s
+> 1 C: "82 · 86 · 88 · 90 · 114 → modified mean = ?" · H: 12 s
 
 N024c · Throw out eighty-two and one hundred fourteen. The other three add up to two hundred sixty-four, and divided by three, that is eighty-eight. The ordinary average would say ninety-two, only because of that one strange year.
 
@@ -138,7 +138,7 @@ N025 · Keep this first pocket line steady: four quarters total four hundred, tw
 
 > 1 C: memory hook 1 "Four quarters total four hundred, twelve months total twelve hundred"
 
-N026 · Your turn on the board. Two years of quarterly gold-loan disbursals in crore rupees are shown on the card. Compute the third-quarter seasonal index by simple averages, and then deseasonalise an actual third-quarter disbursal of one hundred forty-four crore rupees. Pause the video if you need longer.
+N026 · Your turn on the board, with two years of quarterly gold-loan disbursals in crore rupees: first quarter sixty and sixty-eight, second quarter seventy-two and eighty, third quarter ninety-two and one hundred, and fourth quarter eighty and eighty-eight. Compute the third-quarter seasonal index by simple averages, and then deseasonalise an actual third-quarter disbursal of one hundred forty-four crore rupees. Pause the video if you need longer.
 
 > 1 C: learner sum on board "Y1: 60, 72, 92, 80 · Y2: 68, 80, 100, 88 · Find Q3 SI & deseasonalise actual Q3 = ₹144 cr" · H: 15 s
 
@@ -278,7 +278,7 @@ N058 · Notice how cleanly the error-correction check confirms F four: month thr
 
 N059 · Your turn by ear. Alpha equals zero point four zero, last month's forecast was one hundred fifty accounts, and last month's actual figure came in at one hundred sixty-five accounts. Compute next month's forecast using single exponential smoothing.
 
-> 1 N: "α = 0.40 · F_old = 150 · D_old = 165 → F_next = ?" · H: 10 s
+> 1 N: "α = 0.40 · F_old = 150 · D_old = 165 → F_next = ?" · H: 12 s
 
 N060 · Multiply zero point four zero by one hundred sixty-five to get sixty-six. One minus zero point four zero is zero point six zero; multiply zero point six zero by one hundred fifty to get ninety. Add sixty-six and ninety — next month's forecast is one hundred fifty-six accounts.
 
@@ -374,7 +374,7 @@ N081 · The near miss is leaving one hundred twenty untouched because three hund
 
 N082 · Question two. Using that normalised third-quarter seasonal index of one hundred twenty-two point four five, Pallavi looks at actual third-quarter ATM cash outflow of two hundred forty-five lakh rupees. Strip out the seasonal effect to find the deseasonalised cash outflow.
 
-> 1 N: "Q2 · Actual Q3 = ₹245 lakh · Adjusted Q3 SI = 122.45 → Deseasonalised outflow = ?" · H: 10 s
+> 1 N: "Q2 · Actual Q3 = ₹245 lakh · Adjusted Q3 SI = 122.45 → Deseasonalised outflow = ?" · H: 12 s
 
 N083 · Divide actual outflow by the seasonal index and multiply by one hundred: two hundred forty-five divided by one hundred twenty-two point four five equals two point zero zero zero eight; multiply by one hundred — the deseasonalised outflow is two hundred point zero eight lakh rupees.
 
@@ -420,7 +420,7 @@ N093 · The common slip here is assuming equal MAD means equal MSE — squaring 
 
 > 1 C: Q5 trap note "MSE squares errors, penalising one large miss far more heavily than MAD"
 
-N093a · Before we close Ranchi's file, one name that came again and again in twenty twenty-six: ARMA. It sounds hard, but you already know both halves of it.
+N093a · Manoj signs off on Ranchi's ATM cash plan, and before we close today's class, take one forecasting name that came up repeatedly in twenty twenty-six exam papers: ARMA. It sounds hard, but you already know both halves of it.
 
 
 > 1 C: "ARMA = AR + MA"

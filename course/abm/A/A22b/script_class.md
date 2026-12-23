@@ -203,7 +203,7 @@ N047 · What does a shadow price of twenty under S one tell Alka? If she arrange
 
 > 1 B: "Duality cross-check: (20 × 100) + (10 × 110) = 2,000 + 1,100 = 3,100!"
 
-N048 · Check it on your calculator: twenty times one hundred credit hours is two thousand; ten times one hundred ten audit hours is one thousand one hundred; two thousand plus one thousand one hundred equals exact three thousand one hundred. Every rupee of profit is accounted for by the value of the hours.
+N048 · Check it on your calculator: twenty times one hundred credit hours is two thousand, ten times one hundred ten audit hours is one thousand one hundred, and two thousand plus one thousand one hundred equals exactly three thousand one hundred. Every rupee of profit is accounted for by the value of the hours.
 
 > 1 G: "Green tick on 3,100 duality match."
 
@@ -216,7 +216,7 @@ N049 · Now your turn to practice the two remaining table skills: first, computi
 
 > 1 C: "Learner Drill 2 (New Row Elimination)."
 
-N050 · Look at the two rows on the board: our new pivot row for X one has right hand side twenty, and old row S two has three in the pivot column with right hand side ninety. Compute the new S two row, and pause the video if you want a little extra time.
+N050 · Look at the two rows on the board: our new pivot row for X one reads one, zero point five, zero point two five, zero, with right hand side twenty; and old row S two reads three, five, zero, one, with right hand side ninety. Compute the new S two row, and pause the video if you want a little extra time.
 
 > 1 B: "Old s2: [3, 5, 0, 1 | 90] minus 3 × New pivot [1, 0.5, 0.25, 0 | 20]" · H: 25 s
 
@@ -312,7 +312,7 @@ N068 · Every Z minus C value is zero or positive, so the table is optimal. Plus
 
 > 1 B: "Q5 Answer: Optimal! Shadow prices -> ₹12k/hr for inspection (s1), ₹4k/hr for appraisal (s2)."
 
-N069 · That closes our linear programming pair. Before we move to simulation in our final Module A class, take this quick check home with you.
+N069 · That closes our linear programming pair. To wrap up today before simulation in our final Module A class, take this quick check home with you.
 
 > 1 C: "Homework card (A22b): Entering column has a1 = -2 (RHS = 40) and a2 = +5 (RHS = 100). Which row leaves, and what is the minimum ratio?"
 

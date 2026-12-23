@@ -218,11 +218,11 @@ N045 · In the first style — thirty to forty, forty to fifty, fifty to sixty �
 
 > 1 N: "Exclusive Method: upper limit repeats as next lower limit · upper limit is EXCLUDED from that row" [F7]
 
-N045a · So where does the very highest value go, if it sits exactly on the last upper limit? Nobody opens a new class for one value. We let the last class keep both its ends, and we write a small note under the table.
+N045a · There is one small exception, only for the very highest value in the table. If it sits exactly on the last upper limit, nobody opens a new class for one value. The last class keeps both its ends, and a small note goes under the table.
 
 > 1 N: "Highest value = last upper limit → the last class includes it (note under the table)"
 
-N046 · So under exclusive classes forty to fifty and fifty to sixty, where does a borrower aged exactly fifty go? Fifty is kicked out of forty to fifty and counted inside fifty to sixty.
+N046 · Now back to our borrower. Under exclusive classes forty to fifty and fifty to sixty, where does a borrower aged exactly fifty go? Fifty is kicked out of forty to fifty and counted inside fifty to sixty.
 
 > 1 G: "Exclusive 40–50, 50–60 → value 50 goes into 50–60 ✓ (never 40–50)" [F7]
 
@@ -254,7 +254,7 @@ N053 · And check the true class width of thirty-one to forty now: forty point f
 
 > 1 B: "True Width of 31–40 = 40.5 − 30.5 = 10 ✓ (Check: 40 − 31 + 1 = 10 ✓)" [F8]
 
-N053a · Papers have another name for these true boundaries. They call them the actual class limits.
+N053a · One exam name to keep in mind for these true class boundaries: past papers also call them the actual class limits.
 
 
 > 1 C: "True class boundaries = actual class limits"
@@ -353,7 +353,7 @@ N076 · Never mix up relative frequency and frequency density. Hold this one lin
 
 > 1 C: "Hook 3 · Divide by total for share (RF = f ÷ N), divide by width for density (FD = f ÷ width)" [F1] [F11]
 
-N076a · Two more names from the papers. Relative frequency times one hundred is the percentage frequency. And frequency density is also called class density.
+N076a · Exam papers also use two quick alternate names here: relative frequency multiplied by one hundred is called percentage frequency, and frequency density is also called class density.
 
 
 > 1 C: "Relative frequency × 100 = percentage frequency · frequency density = class density"
@@ -361,16 +361,16 @@ N076a · Two more names from the papers. Relative frequency times one hundred is
 N076b · Eighteen loans out of sixty fall in one class, and the class is six lakh wide. What is the percentage frequency, and what is the class density?
 
 
-> 1 C: "18 of 60 loans · width 6 · percentage = ? · density = ?" · H: 8 s
+> 1 C: "18 of 60 loans · width 6 · percentage = ? · density = ?" · H: 12 s
 
-N076c · Thirty per cent. And three loans per lakh.
+N076c · Eighteen divided by sixty times one hundred gives thirty per cent for percentage frequency, and eighteen divided by six gives three loans per lakh for class density.
 
 
 > 1 B: "18 ÷ 60 × 100 = 30 % · 18 ÷ 6 = 3"
 
 N077 · Your turn on the basic calculator with that sixty-loan table. Less than twenty lakh has six loans, and less than thirty lakh has fifteen loans. For the twenty-to-thirty lakh slab, find three numbers: its class frequency, its relative frequency, and its frequency density.
 
-> 1 N: "Your turn (N = 60): <20L = 6, <30L = 15 → For 20–30L find: (1) f, (2) RF, (3) FD" · H: 15 s
+> 1 N: "Your turn (N = 60): <20L = 6, <30L = 15 → For 20–30L find: (1) f, (2) RF, (3) FD" · H: 20 s
 
 N078 · Step one, class frequency: press one five minus six equals — nine loans. Step two, relative frequency: press nine divide six zero equals — zero point one five, or fifteen per cent. Step three, clear the screen for frequency density: width is thirty minus twenty, which is ten. Press nine divide one zero equals — zero point nine loans per lakh.
 
@@ -438,7 +438,7 @@ N092 · Vinay has handed Radhika a five-row less-than table with unequal deposit
 
 N093 · Five questions on this table — pick up your basic calculator. Question one: fifty-two deposits are below ten lakh, and seventy-two below twenty lakh. How many fixed deposits sit in the ten-to-twenty lakh slab, and what is the frequency density of that slab?
 
-> 1 N: "Case Q1: For 10–20L slab (<10L = 52, <20L = 72) → (1) Class frequency? (2) Frequency density?" · H: 10 s
+> 1 N: "Case Q1: For 10–20L slab (<10L = 52, <20L = 72) → (1) Class frequency? (2) Frequency density?" · H: 12 s
 
 N094 · Unpack the frequency first: press seven two minus five two equals — twenty deposits. Width is twenty minus ten, which is ten lakh. Press two zero divide one zero equals — two point zero deposits per lakh. Notice why the two near misses fail: reading seventy-two directly forgets it is cumulative and gives seven point two, while dividing twenty by eighty gives zero point two five — relative frequency, not frequency density.
 
@@ -446,7 +446,7 @@ N094 · Unpack the frequency first: press seven two minus five two equals — tw
 
 N095 · Question two: twenty-seven deposits are below five lakh, and fifty-two below ten lakh. Compare the five-to-ten lakh slab against the ten-to-twenty lakh slab. On a properly drawn histogram, which bar stands taller, and how many times taller is it?
 
-> 1 N: "Case Q2: Compare 5–10L (<5L = 27, <10L = 52) vs 10–20L (FD = 2.0) → Which histogram bar is taller, and how many times taller?" · H: 15 s
+> 1 N: "Case Q2: Compare 5–10L (<5L = 27, <10L = 52) vs 10–20L (FD = 2.0) → Which histogram bar is taller, and how many times taller?" · H: 20 s
 
 N096 · First find the five-to-ten lakh frequency: press five two minus two seven equals — twenty-five deposits. Width is ten minus five, which is five lakh. Press two five divide five equals — frequency density five point zero. Now press five divide two equals — two point five. So the five-to-ten lakh bar stands two point five times taller. The near miss is comparing raw counts twenty-five against twenty — that falsely looks like one point two five times because it ignores that ten to twenty lakh is twice as wide.
 
@@ -454,7 +454,7 @@ N096 · First find the five-to-ten lakh frequency: press five two minus two seve
 
 N097 · Question three: out of eighty deposits, fifty-two are below ten lakh. How many are ten lakh or more? That is the more-than cumulative frequency at ten lakh.
 
-> 1 N: "Case Q3: How many deposits are ₹10L or more? (N = 80, <10L = 52)" · H: 7 s
+> 1 N: "Case Q3: How many deposits are ₹10L or more? (N = 80, <10L = 52)" · H: 10 s
 
 N098 · Twenty-eight deposits. Take total eighty minus fifty-two below ten lakh — press eight zero, minus, five two, equals twenty-eight. Checking the second way: twenty deposits in ten to twenty lakh plus eight deposits in twenty to forty lakh also equals twenty-eight. The near miss of fifty-two counts deposits below ten lakh instead of ten lakh and above, while taking only twenty leaves out the eight deposits in twenty to forty lakh.
 
@@ -480,7 +480,7 @@ N102 · The footnote. A source note only tells the reader where the data came fr
 
 N103 · Now six quick exam-style questions across the rest of today's ground. Question one, with your calculator: a branch's daily clearing cheque counts run from a lowest value of one hundred twenty to a highest value of two hundred twenty-five, and each class interval has a width of fifteen. How many class intervals will the table have?
 
-> 1 N: "Q1: Lowest = 120, Highest = 225, Class Width = 15 → Number of classes?" · H: 10 s
+> 1 N: "Q1: Lowest = 120, Highest = 225, Class Width = 15 → Number of classes?" · H: 12 s
 
 N104 · Seven classes. Press two two five, minus, one two zero, equals — one hundred five. Press divide, one five, equals — seven. Checking the second way: one hundred twenty plus seven times fifteen lands right on two hundred twenty-five.
 
@@ -530,7 +530,7 @@ N114 · Upper class boundaries for the less-than ogive, and lower class boundari
 
 N115 · Before we wrap up, four steps took us from a messy drawer to a finished chart. Say all four to yourself first.
 
-> 1 S: blank 4-branch Mind Map with "Lucknow Loan Table" at centre · H: 8 s
+> 1 S: blank 4-branch Mind Map with "Lucknow Loan Table" at centre · H: 12 s
 
 N116 · Let us review the four steps on the card in front of you. First comes gathering and sorting your data. Second comes building the frequency table with proper limits and class marks. Third comes unpacking cumulative tables into relative frequency and frequency density. Fourth comes turning that table into histograms, polygons, and ogives that meet at the median.
 

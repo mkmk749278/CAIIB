@@ -180,7 +180,7 @@ N036 · How many forms is that? It matters, because past candidates were asked e
 
 > 1 B: exam alert "Past no-option question: How many traditional appraisal methods?"
 
-N037 · Books count differently. One university syllabus lists seven traditional methods, and another splits Grading and Man-to-Man comparison out to count nine. The Indian banking course text counts Essay and Confidential Report as one, so it reaches eight past-focused single-boss methods — such as Ranking, Graphic Rating Scale, and Critical Incident. All eight names are on the card beside us.
+N037 · Books count differently. One university syllabus lists seven traditional methods, and another splits Grading and Man-to-Man comparison out to count nine. Including Forced Choice, we just met nine names, and the Indian banking course text merges Essay and Confidential Report into one, which brings the total to eight past focused single boss methods.
 
 > 1 N: "Textbooks vary (IGNOU: 7 · some texts: 9 · CAIIB course text: 8) — Ranking · Paired Comparison · Grading / Forced Distribution · Forced Choice · Checklist · Graphic Rating Scale · Critical Incident · Essay / Confidential Report" [F1] [F2]
 
@@ -372,7 +372,7 @@ N082 · Second, he stays descriptive rather than evaluative — citing specific 
 
 N083 · One more. A branch manager says, I do not need to talk to my staff during the year because we already hold a thorough annual appraisal every March. Why is that manager confusing Performance Appraisal with Performance Management?
 
-> 1 C: Check 5 "Annual March form only vs year-round coaching = ?" · H: 5 s
+> 1 C: Check 5 "Annual March form only vs year-round coaching = ?" · H: 7 s
 
 N084 · Because Performance Appraisal is only one periodic snapshot inside Performance Management. True Performance Management is continuous — combining goal alignment, ongoing coaching, timely feedback, and development throughout the year so the annual review holds no surprises.
 
@@ -396,7 +396,7 @@ N088 · Question one: which specific rater error did Venu commit when he marked 
 
 > 1 C: "Case Q1: Marking Anoop down right after Shobha = which rater error?" · H: 5 s
 
-N089 · Contrast Error — judging Anoop against the colleague rated right before him instead of against fixed performance standards. The near miss is Horns Effect, which would require one specific negative trait in Anoop himself dragging down his own scores; here the distortion came from comparing him with Shobha.
+N089 · Contrast Error — judging Anoop against the colleague rated right before him instead of against fixed performance standards. Do not pick Horns Effect by mistake, because that needs one negative trait in Anoop himself dragging down his scores, whereas here the distortion came from comparing him with Shobha.
 
 > 1 N: "Case A1: Contrast Error (near miss: Horns = own negative trait, not peer comparison)" [F7]
 
@@ -410,7 +410,7 @@ N091 · Behaviourally Anchored Rating Scales, or BARS, developed by Patricia Smi
 
 N092 · Question three: Eapen suggests Seven-Twenty-Degree Appraisal for senior branch heads, and Venu objects, saying, we do not have twice as many raters to survey. How should Eapen correct Venu?
 
-> 1 C: "Case Q3: How does 720° differ from 360°?" · H: 5 s
+> 1 C: "Case Q3: How does 720° differ from 360°?" · H: 8 s
 
 N093 · Seven-Twenty-Degree Appraisal does not mean doubling the number of raters in one round. It means conducting a three-sixty-degree appraisal twice — an initial round to evaluate performance and set targets, followed months later by a second round to review progress and provide feedback and guidance. The trap is treating seven-twenty as a larger one-shot survey.
 
@@ -484,7 +484,7 @@ N109 · Here is one small habit to try at your own desk before the next review s
 
 > 1 C: Closing recall "6 Steps (Set-Share-Measure-Compare-Talk-Act) · 6 Errors (Halo, Horns, Recency, Central Tendency, Leniency/Strictness, Contrast)" · H: 8 s
 
-N110 · Those six steps in order — from setting standards to taking action — and all six rater errors, like Halo, Horns, and Contrast, are sitting together on the card. Now Suhas's ratings in Vadodara are finally fair, yet a fair rating only starts the real work. When an appraisal uncovers a clear performance gap or spots an officer with hidden leadership potential, how do banks counsel staff and objectively test what they can handle next? That is our next class.
+N110 · Those six steps are Set, Share, Measure, Compare, Talk, and Act, and alongside them keep your six rater errors like Halo, Horns, and Contrast ready for the exam hall. Now Suhas's ratings in Vadodara are finally fair, yet a fair rating only starts the real work. When an appraisal uncovers a clear performance gap or spots an officer with hidden leadership potential, how do banks counsel staff and objectively test what they can handle next? That is our next class.
 
 > 1 C: "Set → Share → Measure → Compare → Talk → Act · Errors: Halo · Horns · Recency · Central Tendency · Leniency / Strictness · Contrast" · S: bridge card to next class "Performance Counselling, Competency Mapping & Assessment Centres"
 

@@ -87,7 +87,7 @@ N018 · Suppose Alka asks Dheeraj to raise the confidence level from ninety per 
 
 N019 · Think for a moment: as the confidence level goes up from ninety per cent to ninety-five per cent, does the interval become wider or narrower, and does the Standard Error change?
 
-> 1 C: "Confidence 90% → 95% → Width? SE?" · H: 5 s
+> 1 C: "Confidence 90% → 95% → Width? SE?" · H: 7 s
 
 N020 · If you want to be ninety-nine per cent sure your net catches the true mean instead of ninety per cent sure, you must cast a wider net—so the interval gets wider, meaning more certainty but less precision.
 
@@ -189,16 +189,16 @@ N043 · Guardrail one: never multiply Z by the raw Standard Deviation sixteen—
 
 > 1 B: "Trap: Z × σ (WRONG!) vs Z × (σ ÷ √n) (RIGHT!)"
 
-N044 · Guardrail two: if you are sampling without replacement from a finite branch portfolio and your sample exceeds five per cent of the population, multiply the Standard Error by the Finite Population Multiplier before multiplying by Z.
+N044 · Guardrail two: if you are sampling without replacement from a finite branch portfolio and your sample exceeds five per cent of the population, multiply the Standard Error by the Finite Population Multiplier before multiplying by Z. The multiplier is a square root: the population minus the sample, divided by the population minus one.
 
 > 1 B: "Finite population (n/N > 5%): SE_adj = (σ ÷ √n) × √[(N − n) ÷ (N − 1)]"
 
-N044a · A quick example, so that it stays. Sigma is twelve, the sample is one hundred and forty-four, and the whole branch has only four hundred accounts. What is the corrected Standard Error?
+N044a · A quick example, so that it stays. The population standard deviation is twelve, the sample is one hundred and forty-four, and the whole branch has only four hundred accounts. What is the corrected Standard Error?
 
 
-> 1 S: Given box "σ = 12 · n = 144 · N = 400" · 2 N: "multiplier = √((N − n) ÷ (N − 1))" · H: 14 s
+> 1 S: Given box "σ = 12 · n = 144 · N = 400" · 2 N: "multiplier = √((N − n) ÷ (N − 1))" · H: 18 s
 
-N044b · Twelve divided by twelve is one. Now the multiplier. Two hundred and fifty-six divided by three hundred and ninety-nine is zero point six four one six, and its square root is zero point eight zero. So the Standard Error shrinks from one to zero point eight.
+N044b · First, twelve divided by the square root of one hundred and forty-four gives twelve divided by twelve, which is one. For the multiplier, four hundred minus one hundred and forty-four is two hundred and fifty-six, divided by four hundred minus one, which is three hundred and ninety-nine, giving zero point six four one six; its square root is zero point eight zero, so the Standard Error shrinks from one to zero point eight.
 
 
 > 1 B: calculator "256 ÷ 399 = 0.6416 · √ = 0.80 · 1 × 0.80 = 0.80"
@@ -217,7 +217,7 @@ N047 · Now pick up your basic exam calculator and try a mean Confidence Interva
 
 N048 · Dheeraj samples one hundred gold loans and finds a sample mean of sixty thousand rupees, with a known population Standard Deviation of fifteen thousand rupees; calculate the Standard Error, the ninety-five per cent Margin of Error, and the ninety-five per cent Confidence Interval.
 
-> 1 B: "Given: n = 100, x̄ = ₹60,000, σ = ₹15,000 | Find: SE, E (95%), 95% CI" · H: 15 s
+> 1 B: "Given: n = 100, x̄ = ₹60,000, σ = ₹15,000 | Find: SE, E (95%), 95% CI" · H: 20 s
 
 N049 · Let us check your calculator keys, working in thousands: press fifteen, divide by one hundred, press the square root key, press equals, and you get one point five—that is a Standard Error of one thousand five hundred rupees.
 
@@ -238,7 +238,7 @@ N052 · No—because sample size is below thirty and population Standard Deviati
 N052a · Let us do one with t. The sample is twenty-five accounts, the mean is forty thousand rupees, and the sample Standard Deviation is ten thousand. The paper gives you the t value for twenty-four degrees of freedom, two point zero six four. What is the ninety-five per cent interval?
 
 
-> 1 S: Given box "n = 25 · mean 40 · s = 10 (₹ thousand) · t = 2.064" · H: 15 s
+> 1 S: Given box "n = 25 · mean 40 · s = 10 (₹ thousand) · t = 2.064" · H: 18 s
 
 N052b · Ten divided by five is two. Two times two point zero six four is four point one two eight. So the interval runs from thirty-five point eight seven two to forty-four point one two eight thousand rupees. With one point nine six it would be a little narrower, and wrong.
 
@@ -295,7 +295,7 @@ N064 · Multiply zero point zero two four by one point nine six to get a Margin 
 
 > 1 G: "95% CI = [59.30%, 68.70%]"
 
-N064s · An older paper used a small sample. Forty files, and fifteen per cent of them were bad. It asked for two spreads. The spread of the share, the Standard Error, is zero point zero five six five. The spread of the count, how many bad files out of forty, is forty times that, about two point two six files.
+N064s · One quick twist from an older exam paper used forty files where fifteen per cent were defective, and asked for two Standard Errors. The Standard Error of the proportion — square root of zero point one five times zero point eight five divided by forty — is zero point zero five six five, while the Standard Error of the count of defective files is simply forty times that, about two point two six files.
 
 > 1 B: "n = 40 · p = 0.15 · SE of the share = √(0.15 × 0.85 ÷ 40) = 0.0565 · SD of the count = √(40 × 0.15 × 0.85) = 2.26"
 
@@ -337,7 +337,7 @@ N073 · Let us compute it on the basic calculator: since the square root of zero
 
 > 1 B: "Keys: 1.96 × 0.5 ÷ 0.04 = (24.5) → × = → 600.25 → n = 601 accounts"
 
-N073a · And if an old survey does give a proportion? Then use it in place of the half. Say twenty per cent, and a margin of five per cent. One point nine six squared, times zero point two, times zero point eight, divided by zero point zero five squared. That is two hundred and forty-five point nine, so two hundred and forty-six accounts.
+N073a · If an earlier survey already gives you a prior proportion, plug that proportion and one minus that proportion into the formula instead of zero point five zero. For example, with twenty per cent and a five per cent margin, one point nine six squared times zero point two zero times zero point eight zero, divided by zero point zero five squared, gives two hundred and forty-five point nine, which rounds up to two hundred and forty-six accounts.
 
 
 > 1 C: "n = Z² × p × q ÷ E²" · 2 B: "3.8416 × 0.16 ÷ 0.0025 = 245.9 → 246"
@@ -353,7 +353,7 @@ N074 · Now test your own hand with a quick sample-size problem for teller waiti
 
 N075 · Suppose population Standard Deviation of daily teller waiting time is six minutes, and Alka wants a ninety-five per cent Confidence Interval with a Margin of Error no greater than one point five minutes; how many customers must she time?
 
-> 1 B: "Given: σ = 6 min, E = 1.5 min, 95% (Z = 1.96) | Find: minimum n" · H: 10 s
+> 1 B: "Given: σ = 6 min, E = 1.5 min, 95% (Z = 1.96) | Find: minimum n" · H: 15 s
 
 N076 · Check your steps: press one point nine six, times six, divided by one point five, equals seven point eight four; multiply seven point eight four by itself to get sixty-one point four seven, and climb up to the next whole number—sixty-two customers.
 
@@ -411,7 +411,7 @@ N088 · That is a Type One error—rejecting what is true is always Type One.
 
 > 1 B: "Reject true H₀ → Type I Error (α)"
 
-N088a · One more test has a name you should know. To compare the means of two groups, the t-test or the Z-test is enough. To compare three or more groups at once, say the average deposits of three branches, we use Analysis of Variance, ANOVA. It works with the F ratio: the variation between the groups, divided by the variation inside the groups.
+N088a · One final test name to keep ready before our case study: to compare the means of two groups, a t-test or Z-test is enough, while to compare three or more groups at once, such as average deposits across three branches, we use Analysis of Variance, or ANOVA. It works with the F ratio: the variation between the groups, divided by the variation inside the groups.
 
 
 > 1 C: "ANOVA: 3 or more means at once · F = variation between groups ÷ variation within groups"
@@ -454,7 +454,7 @@ N094 · Twelve divided by the square root of sixty-four is twelve divided by eig
 
 N095 · Question two: using that Standard Error, calculate the ninety-five per cent Confidence Interval for the true mean working-capital balance; note that Z is not printed in the prompt.
 
-> 1 B: "Case Q2: Find 95% CI (recall Z = 1.96)" · H: 10 s
+> 1 B: "Case Q2: Find 95% CI (recall Z = 1.96)" · H: 15 s
 
 N096 · Recall Z equal to one point nine six, multiply by one point five zero to get a Margin of Error of two point nine four lakh rupees, then subtract from and add to fifty lakh—giving forty-seven point zero six lakh to fifty-two point nine four lakh.
 
@@ -462,7 +462,7 @@ N096 · Recall Z equal to one point nine six, multiply by one point five zero to
 
 N097 · Question three: if Bhaskar asks Anuradha to raise confidence from ninety-five per cent to ninety-nine per cent on the same sixty-four accounts, what happens to the Standard Error and the interval width, and what is the new Margin of Error?
 
-> 1 B: "Case Q3: 95% → 99% (Z = 2.58): effect on SE & width + new E" · H: 10 s
+> 1 B: "Case Q3: 95% → 99% (Z = 2.58): effect on SE & width + new E" · H: 15 s
 
 N098 · The Standard Error stays unchanged at one point five zero lakh rupees, the interval gets wider, and the new Margin of Error is two point five eight times one point five zero, which equals three point eight seven lakh rupees—stretching the interval to forty-six point one three lakh up to fifty-three point eight seven lakh.
 
@@ -470,7 +470,7 @@ N098 · The Standard Error stays unchanged at one point five zero lakh rupees, t
 
 N099 · Question four: turn to Madhukar's mobile-banking survey of four hundred customers where two hundred and sixty are active; compute the Standard Error of the sample proportion and the ninety-five per cent Confidence Interval.
 
-> 1 B: "Case Q4: n = 400, x = 260 (p̂ = 0.65) → Find SE(p̂) and 95% CI" · H: 15 s
+> 1 B: "Case Q4: n = 400, x = 260 (p̂ = 0.65) → Find SE(p̂) and 95% CI" · H: 25 s
 
 N100 · Sample proportion is two hundred and sixty divided by four hundred, which is zero point six five, so one minus the proportion is zero point three five. Press zero point six five times zero point three five divided by four hundred equals zero point zero zero zero five six eight seven five. Press the square root key and you get a Standard Error of zero point zero two three eight five.
 
@@ -482,7 +482,7 @@ N101 · Multiply that by one point nine six to get a Margin of Error of zero poi
 
 N102 · Question five: next quarter, Head Office wants a ninety-five per cent Confidence Interval for mobile-banking share with a Margin of Error within plus or minus two per cent, using the conservative worst-case proportion of zero point five zero; how many customers must Madhukar survey?
 
-> 1 B: "Case Q5: 95% (Z = 1.96), p = q = 0.50, E = 0.02 → Find minimum n" · H: 10 s
+> 1 B: "Case Q5: 95% (Z = 1.96), p = q = 0.50, E = 0.02 → Find minimum n" · H: 15 s
 
 N103 · Press one point nine six, times zero point five, divided by zero point zero two, equals forty-nine; multiply forty-nine by forty-nine, and it lands on an exact whole number—two thousand four hundred and one customers.
 

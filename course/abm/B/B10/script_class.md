@@ -181,7 +181,7 @@ N034a · But how does Lokesh know what other banks pay for the same seat? He ask
 
 > 1 C: "Benchmarking pay: salary survey = most popular, most reliable (asked)"
 
-N034b · There is also a small word game. We say wages for the unskilled worker, salary for the clerk and the supervisor, and remuneration for the top management. A paper gave four pairs, and the wrong one was: supervisor, remuneration.
+N034b · While we are on market pay, watch one quick exam pairing on pay words: older papers pair wages with the unskilled worker, salary with the clerk and the supervisor, and remuneration with top management. A paper gave four pairs, and the wrong one was: supervisor, remuneration.
 
 > 1 C: "Unskilled → wages · Clerical, supervisory → salary · Top management → remuneration"
 
@@ -240,7 +240,7 @@ N045b · Three rules from these old Acts live on in the Code. Monthly wages must
 
 > 1 C: "Pay by the 7th of next month · deductions at most 50 % · overtime at least 2 × normal rate"
 
-N045c · And minimum wages must be looked at again, at the latest every five years. One more trap: which Act governs compensation, the Payment of Wages Act, the Payment of Bonus Act, or the Industrial Disputes Act? All of them. The last one because of the money paid when people are laid off or retrenched.
+N045c · And minimum wages must be looked at again, at the latest every five years. Watch one more exam trap: if a question asks whether compensation is governed by the Payment of Wages Act, the Payment of Bonus Act, or the Industrial Disputes Act, the answer is all of them, because the Industrial Disputes Act covers layoff and retrenchment pay.
 
 > 1 C: "Minimum wage revised within 5 years · Compensation: Wages Act + Bonus Act + Industrial Disputes Act (lay-off, retrenchment) = all"
 
@@ -262,7 +262,7 @@ N049 · Fair Wage — anchored above the minimum floor by the industry's capacit
 
 ## Chapter 4 · Wages, Salary, Remuneration, Pay Mix, and Compa-Ratio
 
-N050 · Back at the Bhopal table, Pranav says, sir, wages, salary, remuneration — do they not all mean the same thing? Lokesh shakes his head and slows right down.
+N050 · Back at the Bhopal table, Pranav remembers those three pay words and asks, sir, beyond exam labels, how do wages, salary, and remuneration actually differ on our branch floor? Lokesh shakes his head and slows right down.
 
 > 1 S: 3 distinct desk cards appear: "Wages" · "Salary" · "Remuneration"
 
@@ -452,7 +452,7 @@ N094 · Nil. Below five per cent Operating Profit growth pays zero days, even wi
 
 N095 · Pause with the blank board for a moment and trace Pranav's afternoon in Bhopal: listening tools, four ways to price a seat, four rungs of the wage ladder, three pay words plus Compa-Ratio, and the PLI slabs.
 
-> 1 S: blank 5-branch Mind Map "Bhopal Branch · Compensation & Feedback" · H: 8 s
+> 1 S: blank 5-branch Mind Map "Bhopal Branch · Compensation & Feedback" · H: 15 s
 
 > 1 M: centre "Feedback Evaluation and Pay" · "Listening Tools: Formal surveys, appraisals, informal open-door chats; Exit interview captures candid departing feedback; Climate survey excludes financial audit (trap); 360-degree feedback gathers multi-rater workplace views" · "Job Evaluation Methods: Prices the seat, never the person (trap); Non-quantitative whole-job: Ranking and Job Grading; Quantitative factor-based: Point Rating, Factor Comparison; Salary survey checks market pay most reliably" · "Four Wage Concepts: Minimum Wage mandatory regardless capacity to pay; Need-Based 1957 ILC: 3 units, 20% extras; Fair Wage 1948 capped by paying capacity; Living Wage Article 43 comfort, leisure, security" · "Code on Wages 2019: Effective Nov 2025, merges 4 wage Acts; Pay 7th, max 50% cuts, 2x overtime; Review minimum wages every 5 years; Central Floor Wage: no state pays below" · "Pay Terms Compa-Ratio: Wages hours, Salary months, Remuneration everything; Fixed, Variable, Cafeteria Pay form Total Rewards; Compa-Ratio = actual salary/midpoint * 100" · "Bank PLI Slabs: 2020 Note: <5% nil, 5-10% 5 days; >10-15% 10 days, >15% 15 days; No Net Profit caps at 5 days; 2024 9th Note: continuous 5-15, 5/8 parameters"
 

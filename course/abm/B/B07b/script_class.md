@@ -126,13 +126,13 @@ N031 · Three months from the twelfth of February is the twelfth of May. With th
 > 1 N: "Check 1A: 12 May 2026 · Extended: 12 Aug 2026 ✓ (s. 9)" [F8]
 
 N032 · Second, a written complaint arrives on the first of June, two thousand twenty-six. By what exact date must the ninety-day inquiry finish?
-> 1 N: "Check 1B: Complaint 1 Jun 2026 → 90-day inquiry deadline?" · H: 10 s
+> 1 N: "Check 1B: Complaint 1 Jun 2026 → 90-day inquiry deadline?" · H: 15 s
 
 N033 · Twenty-nine days left in June, thirty-one in July, and thirty in August make ninety days. The deadline is the thirtieth of August.
 > 1 N: "Check 1B: 30 Aug 2026 ✓ (29 Jun + 31 Jul + 30 Aug = 90 days; s. 11)" [F9]
 
 N034 · Third, the inquiry report reaches the employer on the fifteenth of September, two thousand twenty-six. By what exact date must the employer act?
-> 1 N: "Check 1C: Report received 15 Sep 2026 → 60-day action deadline?" · H: 10 s
+> 1 N: "Check 1C: Report received 15 Sep 2026 → 60-day action deadline?" · H: 15 s
 
 N035 · Fifteen days left in September, thirty-one in October, and fourteen in November make sixty days. The employer must act by the fourteenth of November.
 > 1 N: "Check 1C: 14 Nov 2026 ✓ (15 Sep + 31 Oct + 14 Nov = 60 days; s. 13)" [F9]
@@ -175,7 +175,7 @@ N046 · Every year, the committee submits an annual report of cases to the emplo
 N047 · What if an employer ignores all this, or never forms an Internal Committee? Section twenty-six: a fine of up to fifty thousand rupees the first time.
 > 1 B: "s. 26: 1st offence fine up to ₹50,000" [F10]
 
-N047a · Papers also ask some sections of this Act only by number. Four are enough. Section eight is about grants: the Government pays the fees of the Local Committee. Section fifteen is how the compensation is decided.
+N047a · While we are on section numbers, past papers also test four specific sections of this Act directly. Section eight is about grants: the Government pays the fees of the Local Committee. Section fifteen is how the compensation is decided.
 
 > 1 C: "POSH Act: s. 8 grants for the Local Committee · s. 15 compensation"
 
@@ -183,7 +183,7 @@ N047b · Section seventeen is the penalty for telling the names, and section nin
 
 > 1 C: "s. 17 penalty for breaking confidentiality · s. 19 employer's duties"
 
-N047c · The rule that keeps the names secret, and the penalty for breaking it. Which two sections?
+N047c · Put the confidentiality rule and its penalty together: which two section numbers sit side by side?
 
 > 1 C: "secret = s. ? · penalty = s. ?" · H: 5 s
 
@@ -266,7 +266,7 @@ N070 · No, for two reasons under section ten: conciliation is allowed only at t
 > 1 N: "Case Q3: Unlawful ✗ (s. 10: woman's request only + NO monetary settlement)" [F8]
 
 N071 · Question four. The inquiry ended on the tenth of August, and the report reached the District Officer on the twentieth of August. Was the report on time, and by what exact date must the District Officer act?
-> 1 N: "Case Q4: 10 Aug → report 20 Aug (on time?) · 60-day action deadline from 20 Aug?" · H: 12 s
+> 1 N: "Case Q4: 10 Aug → report 20 Aug (on time?) · 60-day action deadline from 20 Aug?" · H: 15 s
 
 N072 · Yes, ten days meets section thirteen. Sixty days from the twentieth of August is eleven days left in August, thirty in September, and nineteen in October, landing on the nineteenth of October.
 > 1 N: "Case Q4: 20 Aug = 10 days ✓ · Action deadline = 19 Oct 2026 ✓ (11 Aug + 30 Sep + 19 Oct = 60d; s. 13)" [F9]

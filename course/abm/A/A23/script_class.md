@@ -88,7 +88,7 @@ N018 · Now pick up your basic exam calculator and add the five demands: ten, th
 
 > 18 S: Basic Calculator · 10 + 30 + 20 + 40 + 20 = 120 → ÷ 5 = 24.00 packets/day
 
-N019 · Now it is your turn on the same Lucknow table in front of you. Simulate the next five days using the five random numbers shown on the board — starting with zero five and ending with fifty-eight. Map each number to its packet demand, add the five demands, and divide by five to get your simulated average.
+N019 · Now it is your turn on the same Lucknow table in front of you. Simulate the next five days using the five random numbers on the board: zero five, eighty-nine, sixty-four, ninety-two, and fifty-eight. Map each number to its packet demand, add the five demands, and divide by five to get your simulated average.
 
 > 19 S: Your Turn (Lucknow Table: 10: 00–19 | 20: 20–54 | 30: 55–84 | 40: 85–99) · RNs: 05, 89, 64, 92, 58 · Find 5-day average · H: 30 s
 
@@ -147,7 +147,7 @@ N028c · All three. And if they ask where it is not used, look for the job where
 
 > 1 C: "Fits: queues · stock · traffic · weather · Not needed: exact formula, e.g. simple interest"
 
-N029 · Before we leave Farooq's counter, three terms from his own set-up that come up in papers.
+N029 · Three terms from Farooq's own set-up also come up in past papers.
 
 > 29 N: "Three Methodology Building Blocks"
 
@@ -155,7 +155,7 @@ N030 · First, every simulation separates controllable inputs, the ones Farooq d
 
 > 30 S: Controllable Inputs (decision levers: servers, stock) vs Uncontrollable Inputs (random demand, weather)
 
-N030a · One quick aside before the second term: two checks come before anyone trusts the model, and their names look alike. Verification asks: did we build the model correctly, with no mistakes in the program? Validation asks: does it behave like the real branch?
+N030a · Before anyone trusts those inputs and the model, two look-alike checks matter in exams. Verification asks: did we build the model correctly, with no mistakes in the program? Validation asks: does it behave like the real branch?
 
 
 > 1 C: "Verification = model built correctly · Validation = model matches the real world"
@@ -174,7 +174,7 @@ N033 · Time to put all of this to work in a five-question exam-style case at a 
 
 > 33 S: Case · Musi Commercial Bank, Warangal · Stock = 30 cards/day · Profit/sold = ₹80 · Loss/unsold = ₹20
 
-N034 · Over the past fifty working days, daily demand for travel cards ranged from twenty to fifty cards across the four rows on the board. That table stays on the board for all five questions, along with the four random numbers for a four-day trial — starting with eighteen and ending with ninety-five.
+N034 · Over the past fifty working days, daily demand for travel cards across the four rows on the board was twenty cards on fifteen days, thirty cards on twenty days, forty cards on ten days, and fifty cards on five days. That table stays on the board for all five questions, along with the four random numbers for a four-day trial — starting with eighteen and ending with ninety-five.
 
 > 34 S: Warangal Demand (50 days) · 20: 15d | 30: 20d | 40: 10d | 50: 5d · 4-Day RNs: 18, 74, 42, 95
 
@@ -192,7 +192,7 @@ N037 · Let us finish the remaining two tag rows on the board before Question tw
 
 N038 · Question two. Using the four random numbers on the board—eighteen, seventy-four, forty-two, and ninety-five—compute the average simulated daily demand over those four days.
 
-> 38 S: Q2 · RNs: 18, 74, 42, 95 → Find 4-day average simulated demand · H: 15 s
+> 38 S: Q2 · RNs: 18, 74, 42, 95 → Find 4-day average simulated demand · H: 20 s
 
 N039 · Map each random number: eighteen gives twenty cards, seventy-four gives forty cards, forty-two gives thirty cards, and ninety-five gives fifty cards. On your basic calculator: twenty plus forty plus thirty plus fifty equals one hundred forty; divide by four equals thirty-five cards per day. Do not mix it up with twenty-seven point five—that happens if you cap demand at the stock of thirty before averaging, which gives average sales rather than average demand.
 
@@ -208,7 +208,7 @@ N041 · Go day by day. On day one only twenty are asked for: twenty sold, ten le
 
 N042 · Question four. Suppose on day five, Padmaja tests a dynamic stocking rule: order whatever number of cards was demanded the previous day. Day four's demand was fifty cards, so she stocks fifty cards on day five, and day five's random number is twelve. What is day five's net profit?
 
-> 42 S: Q4 · Day 5 stock = Day 4 demand (50) · Day 5 RN = 12 · Profit ₹80/sold, Loss ₹20/unsold · Find Day 5 net profit · H: 15 s
+> 42 S: Q4 · Day 5 stock = Day 4 demand (50) · Day 5 RN = 12 · Profit ₹80/sold, Loss ₹20/unsold · Find Day 5 net profit · H: 20 s
 
 N043 · Random number twelve sits in zero zero to two nine, so day five demand is twenty cards. Having stocked fifty cards, Padmaja sells twenty cards and is left with thirty unsold cards. On your basic calculator: twenty times eighty equals one thousand six hundred rupees; thirty times twenty equals six hundred rupees; one thousand six hundred minus six hundred equals one thousand rupees net profit. Watch out for one thousand six hundred rupees—that ignores the steep six hundred rupee loss from over-ordering based on yesterday's spike.
 

@@ -315,7 +315,7 @@ N074 · Now apply the Poisson formula with lambda equal to two: P of two equals 
 
 N075 · Try scaling lambda yourself: a branch server averages one glitch every two hours; find the probability of exactly one glitch during a six-hour banking day, given e to the minus three equal to zero point zero four nine eight.
 
-> 1 B: "Learner Sum 5: 1 glitch per 2 hr → 6 hr window, e to the power −3 = 0.0498 | Find: P(1)" · H: 10 s
+> 1 B: "Learner Sum 5: 1 glitch per 2 hr → 6 hr window, e to the power −3 = 0.0498 | Find: P(1)" · H: 15 s
 
 N076 · Six hours is three blocks of two hours, so scale lambda first: one times six divided by two equals three glitches per six-hour day.
 
@@ -365,12 +365,12 @@ N087 · With lambda equal to one, P of zero is simply e to the minus one, which 
 
 > 1 G: "P(0) = e to the power −1 = 0.3679"
 
-N087a · Before we look at curve shapes, one unusual Poisson question came up in a past paper. A restaurant gets one hundred visitors a day on average, and the question asks for the chance of exactly one hundred. Your calculator cannot work out the factorial of one hundred.
+N087a · One unusual Poisson question also came up in a past paper when lambda is very large: a restaurant gets one hundred visitors a day on average, and the question asks for the chance of getting exactly one hundred. Your calculator cannot work out the factorial of one hundred.
 
 
 > 1 B: "λ = 100 · P(X = 100) = ?" · 2 N: "100! → calculator error"
 
-N087b · When the count asked is the average itself, and it is large, there is a short way. One, divided by the square root of two times pi times lambda.
+N087b · When the count asked equals a large average lambda, use a quick exam shortcut: one divided by the square root of two times pi times lambda.
 
 
 > 1 C: "large λ: P(X = λ) ≈ 1 ÷ √(2 × π × λ)"
@@ -380,18 +380,18 @@ N087c · Two times three point one four one six, times a hundred, is six hundred
 
 > 1 B: "2 × 3.1416 × 100 = 628.32 → √ = 25.07 → 1 ÷ 25.07 = 0.0399"
 
-N087d · So even the most likely number has only a four per cent chance. The options were close to that, so pick the one near zero point zero four.
+N087d · So even the most likely number has only a four per cent chance. In the exam, pick the option closest to zero point zero four.
 
 
 > 1 N: "past option: 0.0398 · choose the nearest"
 
-N087e · And how far can the crowd go on a normal day? For a large lambda, use the bell curve. The standard deviation is the square root of lambda, so ten. Ninety-five per cent of days lie within one point nine six times ten: from about eighty to about one hundred twenty visitors.
+N087e · And how far can the crowd go on a normal day? For a large lambda, you can also approximate the spread with the bell curve, which we will study in full next class. The standard deviation is the square root of lambda, which is ten, and under that curve ninety-five per cent of days lie within one point nine six times ten, from about eighty to about one hundred twenty visitors.
 
 > 1 B: "95 % range for large λ: λ ± 1.96 × √λ = 100 ± 19.6 → 80.4 to 119.6"
 
 ## Part 4 · Shape Card: Skewness and Kurtosis of Binomial and Poisson
 
-N088 · Before we test everything in a branch audit, past exams also ask how these two curves are shaped. A Poisson curve is highest near its average, lambda. Two measures tell us more: skewness, how far a curve leans, and kurtosis, how sharp its peak is. Each curve has one short formula for each.
+N088 · Past exams also ask how the Binomial and Poisson curves are shaped, starting with the fact that a Poisson curve sits highest near its average, lambda. Two measures tell us more: skewness, how far a curve leans, and kurtosis, how sharp its peak is. Each curve has one short formula for each.
 
 > 1 C: "Shape Card: Binomial vs Poisson Skewness & Kurtosis"
 
@@ -415,7 +415,7 @@ N092 · Now let us test every tool together at another branch: Mahakoshal Bank i
 
 N093 · Question one: Nidhi tracks one hundred independent microloans where forty per cent—zero point four zero—are repeat borrowers and sixty per cent—zero point six zero—are first-timers; calculate the Binomial Variance and Standard Deviation of repeat borrowers.
 
-> 1 B: "Case Q1: n = 100, p = 0.40, q = 0.60 | Find: Variance & SD" · H: 10 s
+> 1 B: "Case Q1: n = 100, p = 0.40, q = 0.60 | Find: Variance & SD" · H: 15 s
 
 N094 · Variance is one hundred times zero point four zero times zero point six zero, equal to twenty-four; press square root on twenty-four, and the display shows four point eight nine nine zero.
 
@@ -423,7 +423,7 @@ N094 · Variance is one hundred times zero point four zero times zero point six 
 
 N095 · Question two: Sudhakar checks a small batch of five independent loan files where each has an equal zero point five zero chance of needing collateral re-valuation; find the mode or modes of this Binomial count.
 
-> 1 B: "Case Q2: n = 5, p = 0.50 | Find: Mode(s)" · H: 7 s
+> 1 B: "Case Q2: n = 5, p = 0.50 | Find: Mode(s)" · H: 10 s
 
 N096 · Five plus one is six, times zero point five zero equals exactly three—an exact integer, so the distribution is bimodal with modes two and three.
 
@@ -431,7 +431,7 @@ N096 · Five plus one is six, times zero point five zero equals exactly three—
 
 N097 · Question three: Arjun reviews lobby ATM cash-jam logs averaging lambda equal to two jams per day, with e to the minus two equal to zero point one three five three; find the probability of strictly fewer than two jams in a day.
 
-> 1 B: "Case Q3: λ = 2, e to the power −2 = 0.1353 | Find: P(X < 2)" · H: 15 s
+> 1 B: "Case Q3: λ = 2, e to the power −2 = 0.1353 | Find: P(X < 2)" · H: 20 s
 
 N098 · Strictly fewer than two means zero jams plus one jam: P of zero is zero point one three five three, P of one is zero point one three five three times two equal to zero point two seven zero six, and adding them gives zero point four zero five nine.
 
@@ -489,7 +489,7 @@ N110 · No—never multiply probabilities by time; scale lambda to six first, th
 
 N111 · Question five: what is the formula for the skewness of a Binomial distribution, and when does it equal zero?
 
-> 1 B: "Exam Round Q5: Binomial skewness formula" · H: 7 s
+> 1 B: "Exam Round Q5: Binomial skewness formula" · H: 10 s
 
 N112 · Skewness equals q minus p divided by the square root of n p q, and it equals zero whenever p equals zero point five zero.
 

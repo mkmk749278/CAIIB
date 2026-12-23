@@ -48,11 +48,11 @@ N009 · Those two questions are the entire heart of today's lesson: the Central 
 
 ## Pillar 1: Sampling from Normal vs Non-Normal Populations & the Central Limit Theorem
 
-N010 · Let us quickly name the six short symbols we will use. Do not memorise them now. Every time, I will say the plain words beside them.
+N010 · We will use six short symbols today. Do not memorise them now.
 
 > 1 B: Symbol key on board: μ = population mean · σ = population SD · x̄ = sample mean · n = sample size · N = population size · SE = Standard Error
 
-N011 · The card on your screen shows all six symbols we will use today — like mu for the true population mean, sigma for the population standard deviation, and SE for Standard Error — and every time one comes up, I will say the plain words beside it.
+N011 · Mu is the true population mean. Sigma is the population standard deviation. SE is the Standard Error. The others are on the card, and every time one comes up, I will say the plain words beside it.
 
 > 1 G: Highlight each symbol as spoken: μ, σ, x̄, n, N, SE
 
@@ -130,7 +130,7 @@ N029 · Gomti Bank's lopsided personal-loan book has population mean mu equal to
 
 > 1 B: "Given: μ = ₹18L · σ = ₹12L · N = 4,000 (skewed) · n = 36"
 
-N030 · Dheeraj picks a random sample of thirty-six loans. Notice two checks right away: thirty-six is at least thirty, so CLT lets us use the normal bell curve for the sample mean; and thirty-six out of four thousand is under one per cent, well below five per cent, so no small-population adjustment is needed.
+N030 · Dheeraj picks a random sample of thirty-six loans. Notice two checks right away: thirty-six is at least thirty, so CLT lets us use the normal bell curve for the sample mean; and thirty-six out of four thousand is under one per cent, well below the five per cent small-population cut-off we will cover in a moment, so no adjustment is needed.
 
 > 1 N: "Check 1: n = 36 ≥ 30 ⇒ CLT applies · Check 2: 36 ÷ 4,000 = 0.9% ≤ 5% ⇒ no FPC"
 
@@ -190,7 +190,7 @@ N044 · If you reached two point two eight per cent, you just nailed the full Ce
 
 > 1 S: Dheeraj gives a thumbs-up across the desk
 
-N044a · One more shape of this question. Not above, not below, but between. Back to the sample of thirty-six loans, with a Standard Error of two lakh. What is the chance that the average falls between sixteen lakh and twenty-one lakh?
+N044a · One more shape of this question. Not above, not below, but between. Take the same thirty-six loans, with a mean of eighteen lakh and a Standard Error of two lakh. What is the chance that the average falls between sixteen lakh and twenty-one lakh?
 
 
 > 1 S: the bell, centre 18, marks at 16 and 21, the middle part empty
@@ -363,7 +363,7 @@ N081 · On your calculator: press four hundred minus one hundred equals three hu
 
 N082 · Question three: first find the plain infinite-population Standard Error, and then compute the finite-population Standard Error of the sample mean in lakh rupees.
 
-> 1 B: "Case Q3: Find Infinite SE and Finite SE (σ = ₹20L, n = 100, FPC = 0.8671)" · H: 10 s
+> 1 B: "Case Q3: Find Infinite SE and Finite SE (σ = ₹20L, n = 100, FPC = 0.8671)" · H: 15 s
 
 N083 · First, the plain Standard Error: twenty divided by the square root of one hundred is twenty divided by ten, which is exactly two lakh rupees.
 
@@ -433,7 +433,7 @@ N098 · Now press six thousand two hundred fifty minus nine hundred equals five 
 
 N099 · Rapid question three: a bank's gold-loan ticket sizes are already normally distributed with a mean of ten lakh rupees and a standard deviation of three lakh rupees. A manager pulls a tiny sample of nine loans from a regional pool of five thousand loans. Can she use the normal distribution for the sample mean, and what is the Standard Error?
 
-> 1 B: "Rapid Q3: Already Normal pop (μ = ₹10L, σ = ₹3L) · N = 5,000 · n = 9 · Normal valid? SE?" · H: 7 s
+> 1 B: "Rapid Q3: Already Normal pop (μ = ₹10L, σ = ₹3L) · N = 5,000 · n = 9 · Normal valid? SE?" · H: 10 s
 
 N100 · Yes, she can. Because the population is already normal, the sampling distribution of the sample mean is exact normal for any sample size — even nine, well below thirty.
 
