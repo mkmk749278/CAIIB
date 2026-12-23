@@ -174,6 +174,16 @@ Source: https://www.iibf.org.in/documents/RulesSyllabus/2026/FlagshipCourses/60%
   rules (old TCS slabs, pre-2026 ECB, CRR above 3%, 90% daily CRR, old LCR run-offs, IFR as capital). Teaching the rule
   as at the cut-off is part of our quality edge.
 - Rules in CLAUDE.md ("What the course must cover"). Fact sheets live in `research/bfm/facts/`.
+- **Order of work for every new subject (2026-12-23, ABFM and BRBL first; what ABM taught).** Owner: "in a hurry don't lose the quality as you did earlier for ABM… our followers should be able to answer every
+  question of previous exams". ABM was written first and checked against the past questions afterwards: gaps, late-added points that broke the flow, and two repair rounds on 95 classes. So the checks now come **before** the writing:
+  1. official syllabus split into ids (`syllabus_official.md`);
+  2. **past questions first and complete**: exam-analysis captions (phone queue), memory-based pages and papers, every cycle since 2023; one bank with repeats counted; the bank is closed before any plan is written;
+  3. the examiner's pattern (forms, cases, typed answers, traps) from the same sources;
+  4. fact sheets from primary texts, every quote checked by machine; the owner's copy of the book used only as a list of topics (never copied);
+  5. the class plan: each class lists its syllabus ids, **every bank question it must answer**, today's question forms, the two ideas most easily confused, and its mind map. No question may be without a class;
+  6. the script is written from that plan, so nothing is squeezed in later. It is accepted only when the words answer each listed question (quote each), every sum is solved twice, and the mind map is in;
+  7. a fresh listener who has seen nothing hears it: 8+ for clarity and flow, numbers spoken aloud and not only "on the board"; fix, then a second fresh listen;
+  8. lock, then the voice page. One module at a time; a lesson is never called ready on the writer's own score.
 
 ## 5. Lesson design (proven on two samples: A1 and Incoterms; template locked 2026-11-20)
 - After a short warm-up (§5b), open on a real branch situation with a question (A1: a father sending a university fee and a shrimp exporter with a
