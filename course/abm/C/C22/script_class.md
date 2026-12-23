@@ -252,7 +252,7 @@ N061a · A case has come on this. A company sells abroad and takes an export gua
 
 > 1 C: "Export guarantee, main purpose? profit · market share · tax · risk" · H: 4 s
 
-N061b · Less risk. If the buyer abroad does not pay, the loss is covered. Before claiming the guarantee, the bank and the exporter first sit together and talk to the buyer, and if the guarantee agency sets more money aside, the reason is the same. It wants to be ready, if many buyers fail.
+N061b · Less risk. If the buyer abroad does not pay, the loss is covered. Before claiming the guarantee, the bank and the exporter first sit together and talk to the buyer. And if the guarantee agency sets more money aside in reserves, the reason is simple: it wants to be ready in case many buyers fail.
 
 > 1 C: "Purpose: reduce export risk · buyer delays: bank and exporter negotiate first, then claim · stricter provisions = ready for defaults"
 
