@@ -1,4 +1,4 @@
-C24 · "Protection Without Selling: Credit Derivatives and Credit Information Companies" · CLASS EDITION (c1, with cue sheet)
+# C24 · "Protection Without Selling: Credit Derivatives and Credit Information Companies" · CLASS EDITION (c1, with cue sheet)
 
 - Status: **c1 (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_C24_r1.md`), corrected by Claude; sums and rules checked · blind listening r1 asked
 - Syllabus: C7.1 credit derivatives; C7.2 credit information companies, CRILC, LEI. Facts with opened sources: `gemini_ABM_SCRIPT_C24_r1_part2.md`.

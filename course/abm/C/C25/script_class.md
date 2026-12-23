@@ -1,4 +1,4 @@
-C25 · "Evening of the Thirty-First: Warning Buckets, NPA Classes, and Provisions" · CLASS EDITION (c1, with cue sheet)
+# C25 · "Evening of the Thirty-First: Warning Buckets, NPA Classes, and Provisions" · CLASS EDITION (c1, with cue sheet)
 
 - Status: **c1 (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_C25_r1.md`), corrected by Claude; sums and rules checked · blind listening r1 asked
 - Syllabus: C8.1 SMA, NPA, asset classes, provisioning. Facts with opened sources: `gemini_ABM_SCRIPT_C25_r1_part2.md`.

@@ -1,4 +1,4 @@
-C17 · "Infrastructure Projects and RBI's Project Finance Rules" · CLASS EDITION (c1, with cue sheet)
+# C17 · "Infrastructure Projects and RBI's Project Finance Rules" · CLASS EDITION (c1, with cue sheet)
 
 - Status: **c2 (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_C17_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 7 / 7.5 / 8.5 / 8, rewritten in plain words; r2 asked
 - Syllabus: C4.5 infrastructure projects and RBI project finance rules. Facts with opened sources: `gemini_ABM_SCRIPT_C17_r1_part2.md`.

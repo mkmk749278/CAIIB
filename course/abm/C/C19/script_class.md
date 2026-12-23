@@ -1,4 +1,4 @@
-C19 · "Charges Over Securities, CERSAI, and Taking Possession" · CLASS EDITION (c1, with cue sheet)
+# C19 · "Charges Over Securities, CERSAI, and Taking Possession" · CLASS EDITION (c1, with cue sheet)
 
 - Status: **c1.1 LOCKED (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_C19_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 8 / 8 / 9 / 8.5, fixed
 - Syllabus: C5.2 charges, registration and SARFAESI enforcement. Facts with opened sources: `gemini_ABM_SCRIPT_C19_r1_part2.md`.
