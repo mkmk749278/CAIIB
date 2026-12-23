@@ -1,0 +1,6 @@
+{
+  "name": "caiib-bfm-ta05-stage",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Deterministic 1280x720 HTML stage for TA05: Why is the dollar dearer later?"
+}
