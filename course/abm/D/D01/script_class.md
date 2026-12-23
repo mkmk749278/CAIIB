@@ -1,6 +1,6 @@
 # D01 · "Who Says Not Yet: Compliance Policy, Programme, and Scope" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_D01_r1.md`), corrected by Claude; sums and rules checked · blind listening r1 asked
+- Status: **c1.1 LOCKED (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_D01_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 9 / 9 / 9 / 9, fixed
 - Syllabus: D1.1 to D1.4 compliance function: policy, programme, scope. Facts with opened sources: `gemini_ABM_SCRIPT_D01_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module D · May / June 2027".
 - Story: see story_D.md; case: Sileru Commercial Bank, Warangal: Raghuvir, Naveed, Sumathi.
@@ -136,7 +136,7 @@ N034 · And their rights. They may see any paper that they need. And they may te
 
 N035 · A quick look back at the blue file. Who writes it? And how often must the Board look at it again?
 
-> 1 C: "Who writes the policy? · Board's review: how often?" · H: 6 s
+> 1 C: "Who writes the policy? · Board's review: how often?" · H: 8 s
 
 N036 · The senior management writes it. The Board reviews it at least once a year.
 

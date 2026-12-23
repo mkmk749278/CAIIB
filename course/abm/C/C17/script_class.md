@@ -1,6 +1,6 @@
 # C17 · "Infrastructure Projects and RBI's Project Finance Rules" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c2 (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_C17_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 7 / 7.5 / 8.5 / 8, rewritten in plain words; r2 asked
+- Status: **c2.1 LOCKED (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_C17_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 7 / 7.5 / 8.5 / 8, rewritten in plain words; r2: 8 / 8.5 / 9 / 8.5, fixed
 - Syllabus: C4.5 infrastructure projects and RBI project finance rules. Facts with opened sources: `gemini_ABM_SCRIPT_C17_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module C · May / June 2027".
 - Story: Bhima Bank, Kolhapur (illustrative), see story_C.md; case: Terna Commercial Bank, Dharashiv: Mahendra, Snehal, Rajaram.
@@ -24,7 +24,7 @@ N003 · The banks must decide today what to do with it.
 
 N004 · In the last class we asked: a factory is ready in a year or two, but a road loan runs for twenty years. What special rules does RBI have for such loans?
 
-> 1 C: "C: 'C16 Homework: What special RBI rules govern 20-year roads, power plants & ports?'" · H: 4 s
+> 1 C: "C: 'C16 Homework: What special RBI rules govern 20-year roads, power plants & ports?'" · H: 6 s
 
 N005 · They are RBI's project finance rules of twenty twenty-five, in force since first October that year. By the end of this meeting you will have seen all the main ones at work.
 
@@ -213,7 +213,7 @@ N050 · No. A mall is commercial real estate, so it gets only two years, twenty-
 
 ## Part 4: Provisioning While Building, After DCCO, and During Deferment (Two Worked Sums)
 
-N053 · So the loan stays standard. Omkar is happy. But it is not free, says Vaishali. The bank must set aside some money today.
+N053 · Back to our road, the Tamhini Expressway. Its delay is allowed, so the loan stays standard. Omkar is happy. But it is not free, says Vaishali. The bank must set aside some money today.
 
 > 1 C: "S: Vaishali opening the Provisioning Matrix on the committee table"
 
@@ -221,7 +221,7 @@ N054 · Even for a good loan, a bank keeps a small general provision. For a proj
 
 > 1 C: "C: 'General Standard-Asset Provision (on funded outstanding): Construction vs Operational'"
 
-N055 · During construction it is one per cent of the outstanding. Only for commercial real estate it is one point two five.
+N055 · During construction it is one per cent of the outstanding, also when it is a housing project. Only for other commercial real estate it is one point two five.
 
 > 1 C: "C: 'Construction Phase Rates: Infra & All Others = 1.00% · CRE-RH = 1.00% · CRE = 1.25%'"
 
