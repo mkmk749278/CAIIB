@@ -1,6 +1,6 @@
 # ABM C04 (r2) — Financial Statements, Accounting Concepts, Conventions, and Stock Valuation
 
-- Status: **c1.1 (23 Dec 2026)** · from Gemini r2 (`research/abm/inbox/gemini_ABM_SCRIPT_C04_r2.md`), corrected by Claude; sums and rules checked · blind listening r1: 7 / 7 / 8 / 8, fixed; r2 asked
+- Status: **c1.2 LOCKED (23 Dec 2026)** · from Gemini r2 (`research/abm/inbox/gemini_ABM_SCRIPT_C04_r2.md`), corrected by Claude; sums and rules checked · blind listening r1: 7 / 7 / 8 / 8, fixed; r2: 8 / 8.5 / 9 / 8.5, fixed
 - Syllabus: C2.1 (financial statements, concepts, conventions, stock). Facts with opened sources: `gemini_ABM_SCRIPT_C04_r2_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module C · May / June 2027".
 - Story: Bhima Bank, Kolhapur (illustrative), see story_C.md; case: Pranhita Commercial Bank, Karimnagar: Sudheer, Keerthi; Manair Agro Components (Madan).
@@ -76,7 +76,7 @@ N016 · The fifth part is the Explanatory Notes. They carry the accounting polic
 
 > 1 C: "PART 5: Explanatory Notes — Accounting policies, schedules, contingent liabilities"
 
-N017 · Two more sections of the same Act matter here. Section one twenty-eight says the books must be kept on an accrual basis, by the double-entry system.
+N017 · Two more sections of the same Act matter here. Section one twenty-eight says the books must be kept on an accrual basis, by the double-entry system. We come to both of these in a few minutes.
 
 > 1 C: "LAW CARD: Section 128(1) — Accrual basis + Double-entry system"
 
@@ -246,7 +246,7 @@ N059 · Why? A sale deed can be checked. A broker's opinion cannot.
 
 > 1 C: "BENEFIT: Objective and verifiable against original documents."
 
-N060 · Five rules so far. Before the sixth, a quick look at the total. After every correction Omkar makes, the two sides of the Balance Sheet still agree.
+N060 · Five rules so far. For the sixth, take a quick look at the total. After every correction Omkar makes, the two sides of the Balance Sheet still agree.
 
 > 1 C: "FINDING 5: Every entry keeps Assets = Liabilities + Capital balanced."
 
@@ -258,7 +258,7 @@ N062 · Next, two entries at the end of March. The factory's electricity bill fo
 
 > 1 C: "FINDING 6: Unpaid March electricity bill + March credit sales collected in April."
 
-N063 · Both belong to this year. We record income when it is earned and an expense when it is incurred, whenever the cash moves. That is the Accrual Concept.
+N063 · Both belong to this year. We record income when it is earned and an expense when it is incurred. The day the cash moves does not matter. That is the Accrual Concept.
 
 > 1 C: "CONCEPT 7: Accrual Concept — Record income when earned & expenses when incurred, not when cash moves."
 
@@ -374,7 +374,7 @@ N090 · You write raw material down to replacement cost only when the finished g
 
 > 1 C: "RAW MATERIAL EXCEPTION: Finished goods sold < cost → value raw material at Replacement Cost (if lower)."
 
-N091 · Keep your basic calculator beside you. Let us value Sarang Pumps' three batches of closing inventory together.
+N091 · Now we need the calculator. Let us value Sarang Pumps' three batches of closing inventory together.
 
 > 1 C: "WORKED SUM: Sarang Pumps — 3-Batch Inventory Valuation (₹ lakh)"
 
@@ -422,7 +422,7 @@ N102 · Tejal's accountant had booked all three batches at cost: eighteen plus t
 
 > 1 C: "BOOKED AT COST: 18 + 12 + 6 = ₹36.00 L"
 
-N103 · Subtract the two totals: thirty-six minus thirty-two point five equals three point five lakh rupees. Overstating closing stock directly overstated Sarang Pumps' profit by three lakh fifty thousand rupees.
+N103 · Subtract the two totals: thirty-six minus thirty-two point five equals three point five lakh rupees. A higher closing stock makes the cost of goods sold look lower. So it overstated Sarang Pumps' profit by three lakh fifty thousand rupees.
 
 > 1 C: "OVERSTATEMENT: ₹36.00 L − ₹32.50 L = ₹3.50 L overstated stock & profit"
 
@@ -452,7 +452,7 @@ N109 · Second, closing stock includes obsolete harvester blades carried at thei
 
 > 1 C: "FACT 2: Obsolete harvester blades — Cost ₹120 L · NRV ₹40 L (booked at cost)"
 
-N110 · Third, the accountant quietly switched depreciation from Written Down Value to Straight Line this year without disclosing the change or its rupee impact in the Notes.
+N110 · Third, the accountant quietly changed the depreciation method from Written Down Value to Straight Line this year without disclosing the change or its rupee impact in the Notes.
 
 > 1 C: "FACT 3: Depreciation method changed WDV → SLM silently (no disclosure)"
 
@@ -546,7 +546,7 @@ N133 · Only when the finished product made from it will sell below its cost.
 
 N134 · Close your notes for a moment. How many parts does a full set of accounts have? What are the two limits for a Small Company? Which three assumptions are fundamental? And at what value do we take closing stock?
 
-> 1 N: "Full set: how many parts? · Small Company: two limits? · AS 1: three assumptions? · Stock: at what value?" · H: 20 s
+> 1 N: "Full set: how many parts? · Small Company: two limits? · AS 1: three assumptions? · Stock: at what value?" · H: 30 s
 
 N135 · Five parts, and never accept a single profit page in their place.
 
