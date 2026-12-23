@@ -1,6 +1,6 @@
 # C10 · "How Many Days the Money Is Away: Working Capital, the Operating Cycle, and the Liquidity Cushion" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 (23 Dec 2026)** · from Gemini r2 (`research/abm/inbox/gemini_ABM_SCRIPT_C10_r2.md`), corrected by Claude; sums and rules checked · blind listening r1 asked
+- Status: **c1.1 LOCKED (23 Dec 2026)** · from Gemini r2 (`research/abm/inbox/gemini_ABM_SCRIPT_C10_r2.md`), corrected by Claude; sums and rules checked · blind listening r1: 8 / 9 / 9 / 9, fixed
 - Syllabus: C3.1 (operating cycle, working capital). Facts with opened sources: `gemini_ABM_SCRIPT_C10_r2_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module C · May / June 2027".
 - Story: Bhima Bank, Kolhapur (illustrative), see story_C.md; case: Wardha Commercial Bank, Wardha: Nandkishore, Vaijayanti, Abhijit; Vidarbha Cotton Yarns.
@@ -148,7 +148,7 @@ N033 · It gives buyers thirty-five days of credit, receives thirty-seven days o
 
 N034 · Find its Gross Operating Cycle, its Net Operating Cycle, the number of cycles in a three hundred sixty-five day year, and the working capital required in rupees.
 
-> 1 C: "the question stays on the board" · H: 10 s
+> 1 C: "the question stays on the board" · H: 30 s
 
 N035 · Let us check step by step. Add forty plus fifteen plus twenty plus thirty-five: Gross Operating Cycle is one hundred ten days.
 
@@ -184,7 +184,7 @@ N042 · Here is the new insight for today: where does that eighty lakh rupees ac
 
 > 1 C: "Board Check: Long-Term Sources ₹970L − Long-Term Uses ₹890L = ₹80L = NWC"
 
-N043 · The long-term arithmetic sits on the board, and it lands on the very same eighty lakh rupees—proving that Net Working Capital is the borrower's own long-term cushion inside current assets.
+N043 · Now go from the other side. Take the long-term funds, and subtract the fixed assets and other long-term uses. You get the same eighty lakh rupees. So Net Working Capital is the borrower's own long-term cushion inside current assets.
 
 > 1 B: "NWC = Owner's long-term margin inside Current Assets"
 
@@ -240,9 +240,9 @@ N055 · Debtors at seventy days. Collecting from buyers takes more than half the
 
 N056 · Question two: suppose raw-cotton suppliers suddenly cut credit from thirty days down to fifteen days, while everything else stays unchanged. How much extra working capital will Vidarbha Cotton Yarns need?
 
-> 1 C: "Case Q2: Suppliers cut credit 30d → 15d · Find EXTRA working capital" · H: 10 s
+> 1 C: "Case Q2: Suppliers cut credit 30d → 15d · Find EXTRA working capital" · H: 20 s
 
-N057 · With fifteen fewer supplier days, the Net Operating Cycle jumps from ninety days to one hundred five days. Multiply seven hundred twenty by one hundred five and divide by three hundred sixty: new working capital is two hundred ten lakh rupees. Subtract the old one hundred eighty lakh rupees: thirty lakh rupees of extra working capital.
+N057 · With fifteen fewer supplier days, the Net Operating Cycle jumps from ninety days to one hundred five days. This time we can do it in one go: seven hundred twenty multiplied by one hundred five, divided by three hundred sixty. The new working capital is two hundred ten lakh rupees. Subtract the old one hundred eighty lakh rupees: thirty lakh rupees of extra working capital.
 
 > 1 G: "Q2 Answer: ₹30 lakh extra (120 − 15 = 105d → 720 × 105 ÷ 360 = ₹210L; 210 − 180 = ₹30L)"
 
@@ -264,7 +264,7 @@ N061 · Because dead, unsold stock inflates Current Assets on paper without turn
 
 N062 · Question five: File Three has Current Assets of two hundred fifty lakh rupees and Current Liabilities of one hundred fifty lakh rupees. If Nandkishore wants the Current Ratio not to dip below one point two five to one, what is the maximum additional short-term borrowing allowed, assuming Current Assets stay at two hundred fifty lakh rupees?
 
-> 1 C: "Case Q5: CA ₹250L, CL ₹150L · Min CR 1.25:1 · Max additional short-term borrowing" · H: 10 s
+> 1 C: "Case Q5: CA ₹250L, CL ₹150L · Min CR 1.25:1 · Max additional short-term borrowing" · H: 20 s
 
 N063 · Divide two hundred fifty by one point two five on your calculator: maximum allowed Current Liabilities is two hundred lakh rupees. Subtract existing Current Liabilities of one hundred fifty lakh rupees: at most fifty lakh rupees of additional short-term borrowing.
 

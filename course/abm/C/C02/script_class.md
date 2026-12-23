@@ -1,6 +1,6 @@
 # C02 · "Who May Sign? Types of Borrowers, Types of Credit, and Credit Management" · CLASS EDITION (c1, paced for the ear, with cue sheet)
 
-- Status: **c1.1 (23 Dec 2026)** · from Gemini r2 (`research/abm/inbox/gemini_ABM_SCRIPT_C02_r2.md`), corrected by Claude; sums and rules checked · blind listening r1: 7 / 8 / 8 / 8, fixed; r2 asked
+- Status: **c1.2 LOCKED (23 Dec 2026)** · from Gemini r2 (`research/abm/inbox/gemini_ABM_SCRIPT_C02_r2.md`), corrected by Claude; sums and rules checked · blind listening r1: 7 / 8 / 8 / 8, fixed; r2: 9 / 8.5 / 9 / 9, fixed
 - Syllabus: C1.3, C1.4 (types of borrowers, facilities, credit policy). Facts with opened sources: `gemini_ABM_SCRIPT_C02_r2_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module C · May / June 2027".
 - Story: Bhima Bank, Kolhapur (illustrative), see story_C.md; case: Gomai Commercial Bank, Dhule: Anant, Deepali, Pravin; Khandesh Precision Private Limited.
@@ -84,7 +84,7 @@ N018 · Because they are one person, Ganpatrao carries unlimited personal liabil
 
 > 1 C: "N: Default → bank can reach business and personal assets"
 
-N019 · So with a sole shop, the owner and the shop are one. A company or an LLP is a separate person.
+N019 · So in a sole proprietorship, a shop with one owner, the owner and the shop are one. A company or an LLP is a separate person.
 
 > 1 C: "G: Shop and owner share one skin; company and LLP stand apart"
 
@@ -98,7 +98,7 @@ N021 · Now Omkar opens the first big folder: Dattatray and Shantanu of Kalamba 
 
 > 1 C: "S: Dattatray and Shantanu across Omkar's desk · third partner absent"
 
-N022 · A traditional partnership firm is governed by the Indian Partnership Act, and just like a sole shop, it is not a separate legal person from its partners.
+N022 · A traditional partnership firm is governed by the Indian Partnership Act, and just like a proprietorship, it is not a separate legal person from its partners.
 
 > 1 C: "N: Partnership Firm → Indian Partnership Act, 1932"
 
@@ -122,7 +122,7 @@ N027 · Yet section nineteen draws a hard line: one partner cannot open a firm b
 
 > 1 C: "B: Section 19(2) bars: no firm account in own name · no buying or mortgaging firm land alone"
 
-N028 · And under section twenty-two, every loan paper must be signed in the firm name, or clearly show intent to bind the firm. Hold this second memory line: sign in the firm name, and never mortgage firm land alone.
+N028 · And under section twenty-two, every loan paper must be signed in the firm name, or clearly show intent to bind the firm. So sign in the firm name, and never mortgage firm land alone.
 
 > 1 C: "G: Sign in the firm name, and never mortgage firm land alone"
 
@@ -308,7 +308,7 @@ N072 · In a non-fund-based facility, zero cash leaves on day one. The bank lend
 
 > 1 C: "C: Non-Fund-Based (Contingent): Bank Guarantee (BG) · Letter of Credit (LC) · Co-acceptance of Bills"
 
-N074 · Bank guarantees, letters of credit and co-acceptance of bills stay off the balance sheet as contingent liabilities. They become real loans only if someone claims the guarantee, or if the borrower fails to pay a bill on its due date and the bank has to pay. In that second case we say the bill has devolved.
+N074 · Bank guarantees, letters of credit, and co-acceptance, where the bank also signs a buyer's bill, all stay off the balance sheet as contingent liabilities. They become real loans only if someone claims the guarantee, or if the borrower fails to pay a bill on its due date and the bank has to pay. In that second case we say the bill has devolved.
 
 > 1 C: "N: Contingent liabilities → become funded loans only on invocation or devolvement"
 
@@ -460,7 +460,7 @@ N111 · Four things from memory. Which borrowers are separate legal persons? In 
 
 > 1 C: "C: Final Recall: Sole vs Corporate · Partnership · Borrowing Ceiling · Fund vs Non-Fund" · H: 20 s
 
-N112 · A company and an LLP are separate persons; a sole shop is not. A partner signs in the firm's name, and alone he can never mortgage the firm's land. The ceiling is capital, free reserves and securities premium. And in a fund-based limit, cash leaves the bank on day one.
+N112 · A company and an LLP are separate persons; a sole proprietorship is not. A partner signs in the firm's name, and alone he can never mortgage the firm's land. The ceiling is capital, free reserves and securities premium. And in a fund-based limit, cash leaves the bank on day one.
 
 > 1 C: "G: All four on the board"
 

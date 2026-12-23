@@ -1,0 +1,150 @@
+<title>C02 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>C02 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From .cache/wtabm/course/abm/C/C02/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Warm-up + Individuals, Minors, and Sole Proprietors + Partnership Firms and Limited Liability Partnerships + Companies, the Borrowing Ceiling, and the Private-Company Exemption (N001–N053)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N053", "text": "The morning bell has barely rung at Bhima Bank's Kolhapur branch, and new credit officer Omkar already has two folders on his desk and a row of impatient people in front of it. Stand behind Omkar for a minute. Last time left us with one practical question: how a borrower's legal form changes the way a bank lends. The answer sits right in front of Omkar today. A borrower's legal form decides three things: who has the right to sign, whose assets stand behind the debt, and what papers must sit in the file before money leaves the branch. On the left sit Dattatray and Shantanu, two partners of Kalamba Agro Spares, asking for a one-crore-rupee cash credit limit and offering to mortgage a firm plot. On the right sits the file of Sarang Pumps Private Limited from Shiroli, where Mr. Mohite and his daughter Tejal want a one-crore-rupee term loan for a winding machine, without bringing a Board resolution. Branch Manager Vaishali pauses beside Omkar and asks one quiet question: before we open a single balance sheet, who here actually has the legal power to bind the borrower? By the end of this class, you will match every borrower type to its signing check, separate fund-based credit from non-fund-based promises, and spot the six guardrails of a bank's Credit Policy. Before Omkar opens the two big files, a college student walks up asking for a small personal loan to buy a laptop. Vaishali gently taps the form and tells Omkar to check the date of birth first. An individual borrower is governed by the Indian Contract Act: this has come up in past exams as a direct match question. Why does age matter so much? Because the law protects people who cannot legally bind themselves. Only an adult of sound mind who is not barred by law can sign a binding loan contract. A minor, anyone under eighteen, cannot make a binding contract, so a loan signed by a minor is void from the very start. That means the bank cannot sue the minor to recover the money, and even a fresh promise after turning eighteen cannot bring a dead contract back to life. What if a seventeen-year-old genuinely needs an education loan? Then a parent or legal guardian signs as co-borrower or guardian under bank policy, so a competent adult is legally bound. Let us check that right away. A bank grants a personal loan directly to a seventeen-year-old who signs alone, and at eighteen he writes a letter promising to repay. Can the bank enforce that original loan? No. A minor's agreement is void from the start under the Indian Contract Act, so a later letter at eighteen cannot revive it. Next, field officer Faizan brings in a small file for Ganpatrao Hardware, a one-man shop owned by Ganpatrao Patil. Omkar asks whether he should treat the shop as a separate legal person. Careful here: this is a common credit-desk slip. A sole proprietorship has no separate legal personality from its owner; the shop and Ganpatrao are legally one person. Because they are one person, Ganpatrao carries unlimited personal liability, meaning the bank can claim both shop stock and personal assets if he defaults. So in a sole proprietorship, a shop with one owner, the owner and the shop are one. A company or an LLP is a separate person. For Ganpatrao's file, Omkar verifies identity and address proof, a simple proprietorship declaration, business registration such as a shop licence, and Ganpatrao's personal signature. Now Omkar opens the first big folder: Dattatray and Shantanu of Kalamba Agro Spares, a three-partner trading firm whose third partner is away in Pune today. A traditional partnership firm is governed by the Indian Partnership Act, and just like a proprietorship, it is not a separate legal person from its partners. Every partner carries unlimited liability that is joint and several: meaning the bank can recover the full firm debt from all partners together, or from any single partner's personal wealth. Dattatray pulls out a pen and offers to sign the cash credit papers and also mortgage the firm's warehouse plot right now, so the third partner need not travel from Pune. Vaishali stops him calmly. Why does Vaishali stop him? Because two sections of the Partnership Act protect the branch from an invalid signature: section nineteen and section twenty-two. Under section nineteen, one partner's implied authority covers ordinary day-to-day business acts: like routine borrowing for a trading firm, unless the partnership deed restricts it. Yet section nineteen draws a hard line: one partner cannot open a firm bank account in his own personal name, and cannot buy, sell, or mortgage the firm's immovable property alone without express consent of all partners. And under section twenty-two, every loan paper must be signed in the firm name, or clearly show intent to bind the firm. So sign in the firm name, and never mortgage firm land alone. So Vaishali tells Omkar to read the partnership deed, bring all three partners to sign the plot mortgage, and ensure every document is signed for and on behalf of Kalamba Agro Spares. Quick check at the desk. One partner of a three-partner firm walks in alone and offers to mortgage the firm's godown without written consent from the others. Under section nineteen, can the branch accept his solo signature? No. Section nineteen excludes transferring or mortgaging the firm's immovable property from implied authority; the branch needs express authority or signatures of all partners. After the partners leave, Omkar asks Vaishali how a Limited Liability Partnership, LLP for short, is different from Kalamba Agro Spares. Under the LLP Act, an LLP is a body corporate, a legal person of its own. The partners' liability is limited. And partners may come and go, but the LLP continues. The law calls that perpetual succession. So for an LLP file, Omkar checks the Certificate of Incorporation, the LLP Agreement for borrowing powers, and a resolution signed by the designated partners. Keep one sharp rule from section five of the LLP Act: it has come up in past exams. Only an individual or a body corporate can be a partner in an LLP, so a traditional partnership firm cannot join an LLP as a partner. Now Omkar opens the second big folder: Sarang Pumps Private Limited from Shiroli, where Mr. Mohite and Tejal want a one-crore-rupee term loan for a winding machine. A company incorporated under the Companies Act is a separate legal person with limited liability. Omkar checks its Memorandum of Association for allowed business objects, and its Articles of Association for internal borrowing rules. Next comes the rule that stops disbursement today. Under section one hundred seventy-nine of the Companies Act, the Board of Directors can borrow money only by passing a resolution at a Board meeting. Without a certified copy of that Board resolution naming the loan limit and who may sign, Mr. Mohite cannot bind Sarang Pumps: even though he founded the company. Now Omkar asks a deeper question that past exams test often: when does a company also need a shareholders' special resolution, three-fourths approval in a general meeting, over and above the Board resolution? Start with the reason first. When directors borrow heavily, they put the shareholders' safety cushion at risk: so once borrowing crosses that equity cushion, the shareholders themselves must agree. That rule sits in section one hundred eighty, sub-section one, clause c of the Companies Act: from here on, let us call it the borrowing-limit section. The ceiling adds three things. Paid-up share capital. Free reserves, which are past profits kept in the company. And securities premium, the extra that investors paid above the face value of the shares. What is left out when counting the company's borrowings? Temporary loans from the company's bankers in the ordinary course of business: loans repayable on demand or within six months, such as cash credit or bill discounting. Watch one important catch inside that exclusion: a short-term loan taken to buy machinery or other capital expenditure is never treated as a temporary loan, so it is always counted. So on one side: capital, free reserves and securities premium. On the other: all borrowings, except the bank's short-term loans. Let us work one clean public company example together on your basic exam calculator, one figure at a time. First, build the ceiling. Paid-up share capital is six crore rupees. Add free reserves of three crore rupees: your display shows nine. Add securities premium of one crore rupees: your borrowing ceiling is ten crore rupees. Now count the company's borrowings. It already has an existing term loan of seven crore rupees. It also has a two-crore-rupee cash credit limit repayable on demand: leave that out because it is a temporary bank loan. Now the company asks for a fresh four-crore-rupee term loan. Press seven plus four: counted borrowing reaches eleven crore rupees, which crosses the ten-crore ceiling."}]}, {"file": "part_2.mp3", "section": "Companies, the Borrowing Ceiling, and the Private-Company Exemption + Hindu Undivided Families, Trusts, and Societies + Fund-Based vs. Non-Fund-Based Credit Facilities + How a Bank Manages Credit: Six Times the Policy Says No + Case Study: Gomai Commercial Bank, Dhule + Past-Exam Quick Round (N054–N110)", "turns": [{"speaker": "Teacher", "first": "N054", "last": "N110", "text": "Check it a second way: ten minus seven leaves only three crore rupees of room, so a four-crore term loan exceeds the limit by one crore rupees and needs a shareholders' special resolution. Now comes the vital twist for Sarang Pumps Private Limited. Under a Ministry of Corporate Affairs notification, the borrowing-limit section does not apply to a private company at all. One condition sits behind that exemption: the private company must not have defaulted in filing its financial statements or its annual return with the Registrar. So for Sarang Pumps Private Limited, with clean Registrar filings and no extra bar in its Articles, Mr. Mohite does not need a shareholders' special resolution, yet he still must bring a Board resolution before Omkar can disburse the one-crore winding-machine loan. Your turn, with a public limited company. Paid-up share capital is five crore rupees, free reserves two crore, and securities premium one crore. It already has a term loan of four crore, and a cash credit limit of three crore repayable on demand. Now it wants one more term loan of five crore. What is the ceiling, and does it need a shareholders' special resolution? The figures are on the board; stop the video if you need more time. Check your display. Five plus two plus one gives a ceiling of eight crore rupees. Leave out the three-crore cash credit because it is repayable on demand. Four plus five equals nine crore rupees, which crosses eight crore: yes, this public company needs a shareholders' special resolution. Double-check it: eight minus four leaves four crore rupees of room, so a five-crore term loan exceeds the limit by one crore rupees. Before lunch, Faizan brings two last borrower enquiries to complete Omkar's desk map: a joint family textile shop and a local charitable school. A Hindu Undivided Family, H-U-F for short, is not created by contract; it arises from family status under Hindu law, not the Partnership Act or Companies Act. The senior-most managing member, called the Karta, may borrow for legal necessity or the ancestral family business. The Karta carries unlimited personal liability, while other family members, coparceners, are liable only up to their share in joint family property. For the charitable school, a Trust or registered Society, borrowing power is never automatic. Omkar must read the Trust Deed or Society Bye-laws to confirm borrowing is expressly allowed, verify registration, and take a trustees' or committee resolution. Quick check: in an H-U-F loan taken for the family business, whose liability is unlimited and whose liability stays limited to their share in joint family property? The Karta carries unlimited personal liability, while the coparceners are liable only up to their share in the joint family property. Back to Sarang Pumps. Tejal wants three things: the term loan of one crore for the winding machine, a cash credit limit for castings, and a bank guarantee for a state tender. Why does the branch not treat them alike? Vaishali draws one clean line on the board: cash leaving the bank today, versus a written promise to pay later. In a fund-based facility, actual cash leaves the bank on day one: whether through Cash Credit or Overdraft for daily expenses, a Term Loan for machinery, or Bill Discounting where the bank pays the seller up front. In a non-fund-based facility, zero cash leaves on day one. The bank lends its name by promising to pay a third party only if the borrower fails to perform or pay. Bank guarantees, letters of credit, and co-acceptance, where the bank also signs a buyer's bill, all stay off the balance sheet as contingent liabilities. They become real loans only if someone claims the guarantee, or if the borrower fails to pay a bill on its due date and the bank has to pay. In that second case we say the bill has devolved. Alongside that split sits a simple time split: working capital funds short-term stock and receivables, while term finance funds long-term fixed assets like Sarang Pumps' winding machine. Quick check: Omkar puts a bill discounting limit and a bank guarantee together as non-fund-based because both involve trade papers. Is he right? No. A Bank Guarantee is non-fund-based because no cash leaves on day one, whereas Bill Discounting is fund-based because the bank pays cash up front when discounting the bill. Before sending the files upward, Omkar asks Vaishali how Bhima Bank keeps branch officers from lending by personal guesswork. Vaishali taps her blue binder: every bank lends under a formal, Board-approved Credit Policy. Watch six moments at the desk where that Credit Policy quietly says no to Omkar. First, exposure ceilings: Omkar wants to approve one more sugar mill in Kolhapur, and the system says no because the bank's sugar-sector cap is already full. Second, delegation of powers: Omkar brings a large file to Vaishali, and Vaishali says no because her branch sanctioning ladder stops lower: the regional committee must sign. Third, risk-based pricing: Omkar offers a brand-new, higher-risk borrower the same low rate as a seasoned client, and the pricing sheet says no: higher risk must carry a higher spread. Fourth, appraisal standards: Omkar wants to skip the cash-flow check because the borrower owns a big bungalow, and Vaishali says no: uniform appraisal rules put repayment capacity before collateral. Fifth, post-sanction monitoring: three months after disbursement, Omkar assumes a loan is fine because no instalment bounced, and Faizan says no: he still inspects stock and verifies end-use. Sixth, recovery framework: when a stressed borrower misses two instalments and asks Omkar to informally wait six months, the policy binder says no: written recovery and restructuring steps take over on schedule. Quick check: a branch manager wants to sanction a loan to a profitable hotel chain, even though the bank has already hit its internal hospitality sector cap. Which pillar of the Credit Policy stops the sanction? Exposure ceilings: the Board-approved industry cap stops the bank from putting too many eggs in one sector. Now let us step out of Kolhapur to a fresh branch: Gomai Commercial Bank in Dhule, where Branch Manager Anant, Credit Officer Deepali, and Audit Officer Pravin are reviewing a file for Khandesh Precision Private Limited. Audit Officer Pravin pulls up the Registrar record and spots a problem: Khandesh Precision is a private company whose proposed term loan crosses its equity ceiling, and it missed filing one annual return with the Registrar last year. Alongside the term loan, the company asks for a fifty-lakh-rupee performance bank guarantee and a forty-lakh-rupee letter of credit, and total proposed exposure exceeds Branch Manager Anant's five-crore-rupee sanction limit. Question one: Khandesh Precision is a private company, but it missed filing one annual return with the Registrar. Does its private-company exemption from the borrowing-limit section still hold? No. A private company gets this exemption only while its annual returns and financial statements are filed. It has missed one, so the borrowing-limit section applies in full. Question two: now that the exemption is lost and total counted term loans exceed its equity ceiling, is a Board resolution alone enough for Khandesh Precision's new term loan? No. It now needs two: a Board resolution passed at a meeting, and a special resolution of the shareholders. Question three: the promoter offers to give Deepali a handwritten letter promising to file the missing return next month if the branch disburses today. What must Anant and Deepali do? Hold the money. Either the company files the missing return and brings the Board resolution, or it brings both resolutions. A handwritten letter protects nobody: the extra debt could be challenged later. Question four: the company also has a bank guarantee of fifty lakh and a letter of credit of forty lakh. Are these fund-based, and how much cash leaves the bank on day one? They are non-fund-based. Both have a limit in rupees, but no cash leaves on day one. Question five: total proposed exposure to Khandesh Precision exceeds Anant's five-crore-rupee delegated limit. Can Anant split the proposal into two smaller files under five crore rupees each to sanction them at the branch? No. The power to sanction looks at everything the borrower owes the bank, not at one file. Anant must send the full proposal to the higher authority. The case is closed. Four quick ones, and a yes or no is enough for the first three. Can an ordinary partnership firm become a partner in an LLP? No. Only an individual or a body corporate can, and a partnership firm is neither. A partner signs a promissory note in his own name, and nothing in it shows that he meant the firm. Is the firm bound? No. It must be signed in the firm's name, or show clearly that the firm was meant. A charitable trust wants a building loan, and its Trust Deed says nothing about borrowing. Can the trustees borrow by passing a resolution? No. The power to borrow must be written in the Trust Deed. Last one. A company takes a four-month loan to buy seasonal cotton, and a five-month loan to buy a factory boiler. When you count its borrowings for the ceiling, which one do you leave out? Only the cotton loan. The boiler is a fixed asset, so that loan counts, even though it is repaid within six months."}]}, {"file": "part_3.mp3", "section": "Closing Recall & Homework (N111–N115)", "turns": [{"speaker": "Teacher", "first": "N111", "last": "N115", "text": "Four things from memory. Which borrowers are separate legal persons? In whose name must a partner sign? What makes up a company's borrowing ceiling? And what separates fund-based from non-fund-based? A company and an LLP are separate persons; a sole proprietorship is not. A partner signs in the firm's name, and alone he can never mortgage the firm's land. The ceiling is capital, free reserves and securities premium. And in a fund-based limit, cash leaves the bank on day one. Next time you open a real loan file at your branch, spot two things: the borrower's constitutional paper and whether each limit is fund-based or non-fund-based. Carry one question to our next class: even when a borrower is good and the papers are right, what can still stop the loan? Pin Omkar's signing checklist beside your desk, and we will open the next chapter of Kolhapur's credit story together."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>
