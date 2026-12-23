@@ -1,3 +1,5 @@
+**Only the script itself is missing (06:10 AM IST, 23 December).** Part 2 is saved, the main file `from_gemini_ABM_SCRIPT_C21_r1` is not in the folder. If you still have the script, just save it now; if not, write it again from part 2.
+
 # Write the ABM lesson script C21: watching the loan: monitoring, supervision and loan review
 
 **Read `script_rules/ABM_SCRIPT_RULES.md` first, down to its last section (added on 23 December), and follow it to the letter**, then **`script_rules/model_script_B05.md`** for the style, `script_rules/model_script_A02.md` for the form and for how we teach a sum, and **`script_rules/story_C.md`** for the people and the file that run through this module (Drive `CAIIB/_gemini/abm_inputs/`, https://drive.google.com/drive/folders/1XcWO9O6hdGVwnU_MbPqqFd6xjFySqsoq).

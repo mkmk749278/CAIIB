@@ -524,7 +524,7 @@ N128 · Second: four kinds of company may leave out the Cash Flow Statement. Nam
 
 N129 · A One Person Company, a Small Company, a Dormant Company, and a start-up that is a private company.
 
-> 1 C: "ANSWER QF3: OPC, Small Company, Dormant Company, and eligible Start-up Private Company."
+> 1 C: "ANSWER QF2: OPC, Small Company, Dormant Company, and eligible Start-up Private Company."
 
 N130 · Third: a borrower shows you a signed purchase order and has already booked the sale. Why do you reject it?
 
@@ -532,7 +532,7 @@ N130 · Third: a borrower shows you a signed purchase order and has already book
 
 N131 · The goods have not been delivered. An order is not a sale. That is the Realisation Concept.
 
-> 1 C: "ANSWER QF4: Realisation (Revenue Recognition) Concept — requires transfer of ownership/delivery."
+> 1 C: "ANSWER QF3: Realisation (Revenue Recognition) Concept — requires transfer of ownership/delivery."
 
 N132 · Fourth: under Accounting Standard Two, when is a raw material written down to its replacement cost?
 
@@ -540,7 +540,7 @@ N132 · Fourth: under Accounting Standard Two, when is a raw material written do
 
 N133 · Only when the finished product made from it will sell below its cost.
 
-> 1 C: "ANSWER QF5: Only when the finished product is expected to sell below cost (and replacement cost < cost)."
+> 1 C: "ANSWER QF4: Only when the finished product is expected to sell below cost (and replacement cost < cost)."
 
 ## Closing Recall and Homework
 
