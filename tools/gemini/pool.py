@@ -179,7 +179,9 @@ Only these jobs are yours. Do them from the top, one at a time.
 2. Do exactly what the request says and save the answer where it says. Each job belongs to one project: use only that
    project's rules and files, and never name or use another project in it.
 3. After saving, open this file again (fresh). If a job is no longer listed here, it was given to another Gemini: leave it.
-4. Work in Drive only: no email, no draft, no question to the owner. Stop when nothing is left here.
+4. A job listed here is open, also if you paused it or could not save it earlier: the CAIIB folder is private since
+   23 Dec 07:01 AM IST, so that block is gone. Try it again now. If a save is refused, wait a minute and try once more.
+5. Work in Drive only: no email, no draft, no question to the owner. Stop when nothing is left here.
 
 """
     return head + ('\n'.join(line(n, k, jobs[k], st['held'][k]) for n, k in enumerate(mine, 1)) or 'Nothing now. Wait for the next email.\n')
