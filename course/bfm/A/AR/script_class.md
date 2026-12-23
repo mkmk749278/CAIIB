@@ -1,6 +1,6 @@
 # AR · "Module A in one sitting" · CLASS EDITION (revision, with cue sheet)
 
-- Status: **c1.1 (23 Dec 2026)** · from Gemini r1, rewritten by Claude; every figure taken from the 28 locked classes · blind listening r1: 7 / 8 / 9 / 8, fixed; r2 asked
+- Status: **c1.1 LOCKED (23 Dec 2026)** · from Gemini r1, rewritten by Claude; every figure taken from the 28 locked classes · blind listening r1: 7 / 8 / 9 / 8, fixed; r2: 9 / 9 / 9 / 9
 - Syllabus: Module A, all of it (revision; no new facts).
 - Rule / Edition note (opening card): "CAIIB Bank Financial Management · Module A revision · May / June 2027".
 - Story: Meena's garment order and the people met at the counter in A00 to A22 (illustrative).
