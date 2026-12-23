@@ -137,7 +137,16 @@ Do not send any email. If something stops you (the file will not open, the promp
 short numbered questions instead.
 """
 
+# Listening, batch and research answers are read straight from Drive (2026-12-23: 176 notices for finished work had
+# filled the phone's queue, one every 5 minutes). Only visuals rounds still wake through the phone (WAKE_PHONE).
 WAKE = """
+## When you are done
+Work without asking me anything and without any step that needs my tap: never draft or send an email, never ask
+for permission or confirmation (owner, 2026-12-21: no pop-ups). Only save files in Drive. Saving from_gemini in this
+folder is the finish: Claude looks there itself. Do not save anything in Drive Studio-Queue/.
+"""
+
+WAKE_PHONE = """
 ## When you are done: wake Claude (every time)
 Work without asking me anything and without any step that needs my tap: never draft or send an email, never ask
 for permission or confirmation (owner, 2026-12-21: no pop-ups). Only save files in Drive. After saving from_gemini,
@@ -206,7 +215,7 @@ def visuals(lid, ver, pr):
            "verdict": "DONE", "doc_url": "<Drive link of " + lid + "_visuals>", "summary": "<one plain line>"}
     if pr:
         job["issue"] = int(pr)
-    req += WAKE.replace("After saving from_gemini,",
+    req += WAKE_PHONE.replace("After saving from_gemini,",
                         "After saving " + lid + "_visuals,").format(slug=slug, job=json.dumps(job)) + next_job(lid)
     folder = f"_gemini/handoff/{lid}"
     with tempfile.TemporaryDirectory() as t:

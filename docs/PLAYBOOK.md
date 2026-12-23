@@ -915,6 +915,9 @@ are OFL; ElevenLabs takes only from the paid plan; nothing copied from coaching 
   Each lane has its own copy of the Drive settings; Drive is tested every round and the phone gets one alert when it refuses. A second wake-up waits its turn. Old job files work unchanged.
   Which projects it serves and where their files go: Drive `Studio-Queue/worker/routes.tsv` (private, never in this public repo); a change there needs the installer line again.
   New job: `{"action":"fetch_captions","repo":"CAIIB","slug":"abm","list":"research/abm/…tsv","dest":"ABM/_downloads/…"}`; it takes 10 videos at a time and gives way to film jobs.
+  **2026-12-23:** the heavy lane had been still since 22 Dec 6:21 PM while the quick lane went on, so two films waited for their clips. The quick lane now starts a stopped
+  heavy lane again. The same day 176 notices for finished ABM work sat in `pending/`, sent one every 5 minutes: moved to `done/`; listening, batch and research requests
+  no longer ask Gemini for a notice (Claude reads the answer in Drive), only visuals rounds do.
   Not taken from Gemini's proposal: a separate uploader (each project's script uploads its own), tmux windows, Wi-Fi rules.
 - **Replacing the Google Drive key (2026-12-22): `tools/phone/google_key.py`.** New Desktop client in our Google Cloud project → JSON in Downloads → one line on the phone: one sign-in moves the
   phone's remotes, CAIIB's and Margin of Error's GitHub secrets, and puts the three Claude-environment lines on the clipboard. The three values always change together. Other projects' GitHub

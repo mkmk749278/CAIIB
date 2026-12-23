@@ -292,6 +292,14 @@ wake_pool() {
   echo "$list" > "$WORK/pool_seen"
 }
 
+# The quick lane looks after the heavy one: Android can stop one lane alone, and then downloads wait without a word (2026-12-23: 16 hours).
+# 9>&- : the new lane must not inherit this lane's lock.
+revive_heavy() {
+  alive heavy && return 0
+  say "Lane heavy had stopped; starting it again"
+  setsid nohup bash "$0" _loop heavy </dev/null >> "$DAEMON_LOG" 2>&1 9>&- &
+}
+
 # running = its lock is held (a saved process number can belong to something else after the phone restarts)
 alive() { [ -e "$WORK/$1.lock" ] && ! flock -n "$WORK/$1.lock" true; }
 
@@ -315,7 +323,7 @@ case "${1:-start}" in
     recover
     [ "$LANE" = quick ] && every=$QUICK_SEC || every=$HEAVY_SEC
     while true; do
-      if check_drive; then round; [ "$LANE" = quick ] && wake_pool; sleep "$every"; else sleep "$DOWN_SEC"; fi
+      if check_drive; then round; [ "$LANE" = quick ] && { revive_heavy; wake_pool; }; sleep "$every"; else sleep "$DOWN_SEC"; fi
     done ;;
   status)
     for l in quick heavy; do alive $l && echo "Lane $l: RUNNING" || echo "Lane $l: STOPPED"; done
