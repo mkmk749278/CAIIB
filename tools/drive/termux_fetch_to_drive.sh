@@ -98,7 +98,15 @@ fetch() {
   if compgen -G "./$id*.vtt" >/dev/null; then
     [[ -z "$NODRIVE" ]] || { echo "   saved on this phone"; return 0; }
     rclone copy --include "$id*.vtt" . "${REMOTE}$DEST" </dev/null && return 0
+    # The phone loses its network for a minute now and then (2026-12-23: a whole job failed on one DNS error), so wait up
+    # to about 20 minutes for Drive to come back before giving up.
+    local w
+    for w in 30 60 120 240 300 450; do
+      drive_ok && break
+      echo "   no connection to Google Drive, trying again in $w seconds"; sleep "$w"
+    done
     drive_ok || { echo "Google Drive stopped working. The captions so far are safe on this phone. Run the same line again." >&2; exit 3; }
+    rclone copy --include "$id*.vtt" . "${REMOTE}$DEST" </dev/null && return 0
     return 1
   else nocap+=("$id"); [[ -z "${MAX:-}" ]] || echo "$id" >> nocap.txt; echo "   no captions on this video"; fi
 }
