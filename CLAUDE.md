@@ -141,7 +141,7 @@ Never a new loose doc.
   in `video/stage/ORDER.txt` with Gemini (brief + email); if that lesson's stage audio is missing it says so on #244
   and Claude builds it (`tools/stage/stage_audio.py` + the OfficerOS closing clip). Claude sends the owner the master
   link; the owner uploads to YouTube.
-- **ABM (CAIIB Paper 1, our second subject): all 93 class scripts LOCKED (2026-12-23)**: A 24, B 20, C 33, D 16, in `course/abm/<module>/<ID>/`; plans, facts, bank of 3,918 recalled questions
+- **ABM (CAIIB Paper 1, our second subject): all 93 class scripts written; RE-OPENED 2026-12-23 for the past-question check (point 11 below), do not record yet**: A 24, B 20, C 33, D 16, in `course/abm/<module>/<ID>/`; plans, facts, bank of 3,918 recalled questions
   in `research/abm/` (`plans/*_status.md` win over the plans). Listening 8+ on every class. Private voice page (all 93): https://claude.ai/artifact/5LKfeuCjvswX8LRTmYaDPz. Next: owner records into Drive
   `ABM/<ID>/voice/part_N.mp3`, then enhance → stage video (give ABM its own id prefix, e.g. `ABM_A01`, before the first build). Scripts stay in this repo (owner, 2026-12-23: "keep them no problem"); paid test questions still never.
   **BFM: all 78 scripts LOCKED** (revision classes AR, BR, CR, DR included); 00 and A00–A22 voiced and built; to record: AR, then B, C, D (49 classes).
@@ -465,6 +465,9 @@ a large bank; few questions repeat. So content is built in layers, each checked 
 9. **After launch**: after every exam cycle, check what learners recall against the ledger; keep an errata list.
    (No human beta group is available, owner 2026-11-20, so layers 7 and 8 carry that weight.)
 10. RBI changes up to the cut-off: taught in their lesson and collected in U01.
+
+11. **No script locks before its past-question check (owner, 2026-12-23: "how you accepted without checking?").** Right facts and a good listening score are not enough: `tools/research/abm_depth_task.py <module>` sends every
+    recalled question, syllabus point, today's question forms, learning steps and a mind map to Gemini against the spoken words; Claude verifies and fills every gap; each class has a mind map. ABM A–D: check running, results in `research/abm/plans/*_gaps_*.md`; ABM is not final and not to be recorded until those lists are closed.
 
 ## Teaching method (owner, 2026-11-21: "injecting the concept into the brain is important… students should satisfy")
 Every script follows `research/pedagogy/teaching_method.md` (deep research on learning science, video evidence and master
