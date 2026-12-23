@@ -29,6 +29,8 @@ s = state('1', '2', '3'); J = {}; who = []
 for i in range(6):  # all of one project, each answered before the next comes
     J[f'r{i}'] = job(T + i * 600); who += [g for _, g in gives(pool.decide(J, s, T + i * 600 + 1))]; J[f'r{i}']['answered'] = T + i * 600 + 300; pool.decide(J, s, T + i * 600 + 301)
 ok('jobs go round in turn, whatever the project', ''.join(who), '123123')
+s = state('1', '2', '3', '4', '5'); s['geminis'].update({g: dict(signed_in=True) for g in '45'}); J = {f'j{i}': job(T + i) for i in range(5)}
+ok('five signed in: five jobs, one each', ''.join(sorted(g for _, g in gives(pool.decide(J, s, T + 9)))), '12345')
 s = state('1'); J = {'a': job(T), 'b': job(T, home='2')}
 ok('Geminis that have not signed in get nothing', gives(pool.decide(J, s, T)), [('a', '1'), ('b', '1')])
 J['a']['working'] = T + MIN; ok('the waiting job has no clock yet', gives(pool.decide(J, s, T + 60 * MIN)), [])
