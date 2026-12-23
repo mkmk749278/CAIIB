@@ -1,6 +1,6 @@
 # C21 · "Watching the Loan: Monitoring, Supervision, and Loan Review" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_C21_r1.md`), corrected by Claude; sums and rules checked · blind listening r1 asked
+- Status: **c1.1 (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_C21_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 7 / 7.5 / 8.5 / 8, fixed; r2 asked
 - Syllabus: C6.1, C6.2 monitoring, supervision and loan review. Facts with opened sources: `gemini_ABM_SCRIPT_C21_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module C · May / June 2027".
 - Story: Bhima Bank, Kolhapur (illustrative), see story_C.md; case: Ghataprabha Commercial Bank, Gokak: Ningappa, Shantala, loan review officer Nagendra; borrower Gokak Weaves.
@@ -10,7 +10,7 @@
 
 ## Warm-up
 
-N001 · Faizan is back from the industrial estate. He puts down his dusty helmet and lays one blue file on Vaishali's desk.
+N001 · Faizan is back from the industrial estate. He puts down his dusty helmet and lays one blue file on Vaishali's desk in Kolhapur.
 
 > 1 S: title card "Watching the Loan: Monitoring, Supervision, and Loan Review" · subtitle "CAIIB Advanced Bank Management · Module C · May / June 2027"
 
@@ -56,7 +56,7 @@ N013 · What does the bank look for? Three things.
 
 > 1 C: "Three Objectives of Credit Monitoring: 1. End-use of funds · 2. Security stays intact · 3. Business runs on projected lines"
 
-N014 · One, was the money used for what it was given? It should be in raw material or a machine, not in a cousin's plot of land.
+N014 · One, was the money used for the purpose it was given for? It should be in raw material or a machine, not in a cousin's plot of land.
 
 > 1 G: highlight "1. End-use of funds" on the objectives card
 
@@ -64,7 +64,7 @@ N015 · Two, the security. Is it still there, and still worth the same? Stock mo
 
 > 1 G: highlight "2. Security stays intact" on the objectives card
 
-N016 · Three, is the business running as planned? The bank said yes because of certain sales and certain cash, and they must come.
+N016 · Three, is the business running as planned? The bank expected a certain amount of sales and cash when it said yes. Now these must really come in.
 
 > 1 G: highlight "3. Business runs on projected lines" on the objectives card
 
@@ -104,13 +104,13 @@ N025 · April, when the money goes out.
 
 > 1 G: reveal "Day of first disbursal (Day One)"
 
-N026 · And which of these is not a danger sign? Late stock statements. Letters of credit that the bank had to pay itself. Bills that come back unpaid. Or a request for a higher limit.
+N026 · And which of these is not a danger sign? Late stock statements. A customer whose orders are growing asks for more money. Cheques that bounce twice a week. Or sales that stop coming through our account.
 
-> 1 C: "Check 1B: Which is NOT a danger sign? (Delayed stock statement / Devolved LC / Dishonoured bills / Request for higher limit)" · H: 5 s
+> 1 C: "Check 1B: Which is NOT a danger sign? (Late stock statements / More orders, asks for a higher limit / Cheques bounce / Sales go elsewhere)" · H: 9 s
 
-N027 · The request for a higher limit.
+N027 · The customer who asks for more money because his orders are growing.
 
-> 1 G: reveal "Request for a higher limit (not a danger sign)"
+> 1 G: reveal "More orders, asks for a higher limit"
 
 ## Part 2 · The Five Monitoring Tools on a Banker's Desk
 
@@ -154,7 +154,7 @@ N036 · But one thing is still hidden. Warana Castings may be paying us with mon
 
 > 1 S: Vaishali tapping the Warana Castings folder; Omkar thinking
 
-N037 · Our branch cannot see that. RBI can. It keeps a database of large borrowers from all banks, called CRILC.
+N037 · Our branch cannot see that. RBI can, and this is our fifth tool. It keeps one database of the large borrowers of all banks. The name is CRILC, Central Repository of Information on Large Credits.
 
 > 1 C: "Tool 5 — CRILC: Central Repository of Information on Large Credits (RBI national register)"
 
@@ -236,7 +236,7 @@ N056 · When? For a high-value loan, usually within three months of the sanction
 
 > 1 C: "LRM Timing: High-value loans reviewed usually within 3 months of sanction or renewal"
 
-N057 · Three months is early enough. If a paper is missing or the rating was too kind, it can still be put right, because the borrower still wants to help.
+N057 · Three months is early enough. If a paper is missing or the rating was too good, it can still be put right. The borrower is new, and he still picks up the phone.
 
 > 1 N: "Why 3 months? Early enough to fix missing covenants or wrong ratings before trouble hardens."
 
@@ -256,7 +256,7 @@ N061 · They do not count vouchers, and they do not file cases for recovery.
 
 > 1 C: "What LRM is NOT: Not voucher/arithmetic checking · Not initiating legal recovery suits"
 
-N062 · Two more, before we visit another bank.
+N062 · Two more questions, before we visit another bank.
 
 > 1 N: "Desk Check 3"
 
@@ -270,7 +270,7 @@ N064 · It should cover at least thirty to forty per cent in a year. And it shou
 
 N065 · The branch manager asks the review officer to show him the report first and soften it a little. Why is this wrong?
 
-> 1 C: "Show me the report first … · Why is this wrong?" · H: 6 s
+> 1 C: "Show me the report first … · Why is this wrong?" · H: 9 s
 
 N066 · The officer must stay independent. The report goes to the Board or its committee, as it is.
 
@@ -304,7 +304,7 @@ N073 · Do not wait. Any two of the four will do: the late statement, the two le
 
 N074 · Question two: Ningappa no longer trusts the stock figures. He wants someone from outside to check the stock, the debtors and the books. What should he order?
 
-> 1 C: "Q2: Which monitoring tool independently verifies stock, debtors, and balance sheet figures?" · H: 5 s
+> 1 C: "Q2: Which monitoring tool independently verifies stock, debtors, and balance sheet figures?" · H: 8 s
 
 N075 · A stock and receivables audit, by an outside chartered accountant.
 
@@ -320,7 +320,7 @@ N077 · Yes. Nine and three make twelve crore, and the line is five. If you took
 
 N078 · Question four: the bank finds signs of fraud and red-flags the account. What must it do on CRILC, and in how many days?
 
-> 1 C: "Q4: Red Flagged Account (₹12 cr exposure) — reporting deadline on CRILC?" · H: 5 s
+> 1 C: "Q4: Red Flagged Account (₹12 cr exposure) — reporting deadline on CRILC?" · H: 9 s
 
 N079 · Report it within seven days, because twelve crore is above three.
 
@@ -328,7 +328,7 @@ N079 · Report it within seven days, because twelve crore is above three.
 
 N080 · Question five: Nagendra finds that the rating was too high. Who gets his report? And what is his work called?
 
-> 1 C: "Q5: Who receives Nagendra's report, and what is this review called?" · H: 7 s
+> 1 C: "Q5: Who receives Nagendra's report, and what is this review called?" · H: 10 s
 
 N081 · The Board, or its committee, and not Ningappa. His work is the Loan Review Mechanism, or Credit Audit.
 
@@ -336,7 +336,7 @@ N081 · The Board, or its committee, and not Ningappa. His work is the Loan Revi
 
 ## Closing Recall & Homework
 
-N082 · Back in Kolhapur, Vaishali orders a stock audit at Warana Castings. No payment has been missed yet.
+N082 · Back at Bhima Bank in Kolhapur, Vaishali orders a stock audit at Warana Castings. No payment has been missed yet.
 
 > 1 S: Kolhapur desk at dusk, Warana Castings folder closed with stock audit order clipped on top
 
