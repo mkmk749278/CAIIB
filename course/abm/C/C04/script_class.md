@@ -1,6 +1,6 @@
 # ABM C04 (r2) — Financial Statements, Accounting Concepts, Conventions, and Stock Valuation
 
-- Status: **c1 (23 Dec 2026)** · from Gemini r2 (`research/abm/inbox/gemini_ABM_SCRIPT_C04_r2.md`), corrected by Claude; sums and rules checked · blind listening r1 asked
+- Status: **c1.1 (23 Dec 2026)** · from Gemini r2 (`research/abm/inbox/gemini_ABM_SCRIPT_C04_r2.md`), corrected by Claude; sums and rules checked · blind listening r1: 7 / 7 / 8 / 8, fixed; r2 asked
 - Syllabus: C2.1 (financial statements, concepts, conventions, stock). Facts with opened sources: `gemini_ABM_SCRIPT_C04_r2_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module C · May / June 2027".
 - Story: Bhima Bank, Kolhapur (illustrative), see story_C.md; case: Pranhita Commercial Bank, Karimnagar: Sudheer, Keerthi; Manair Agro Components (Madan).
@@ -10,7 +10,7 @@
 
 ## Warm-up
 
-N001 · Morning light hits Omkar's renewal tray at Bhima Bank's Kolhapur branch. Good to have you beside us for this lesson.
+N001 · Good to have you with us again. We are at Bhima Bank's Kolhapur branch, and a renewal file is waiting for Omkar.
 
 > 1 C: "TITLE CARD: ABM C04 · Reading the Borrower's Accounts — Part 1 · Bhima Bank, Kolhapur"
 
@@ -18,11 +18,11 @@ N002 · Before we open today's file, let us answer the question we left on your 
 
 > 1 C: "RECAP CARD: Last class homework — 'Once a loan passes these gates, how does a banker read the borrower's own accounts to see whether he can repay?'"
 
-N003 · Before trusting a single rupee of profit, a banker first checks whether the borrower has brought a complete, legally valid set of financial statements.
+N003 · Before a banker trusts any profit figure, what must he check first? Whether the borrower has brought the full set of accounts.
 
 > 1 C: "STEP 1: Check for a complete, legally valid set of accounts."
 
-N004 · Only after that do we examine the accounting rules sitting underneath every figure on those pages.
+N004 · Then he looks at the rules under those figures. Today we do both.
 
 > 1 C: "STEP 2: Check the accounting concepts, conventions, and valuation rules behind the numbers."
 
@@ -72,15 +72,15 @@ N015 · The fourth part is the Statement of Changes in Equity, wherever applicab
 
 > 1 C: "PART 4: Statement of Changes in Equity (if applicable)"
 
-N016 · The fifth part is the Explanatory Notes, which carry the accounting policies, asset schedules, and contingent liabilities that never fit on the main face.
+N016 · The fifth part is the Explanatory Notes. They carry the accounting policies, the details of the assets, and the contingent liabilities. A contingent liability is a payment that may come later, such as a court case the company may lose.
 
 > 1 C: "PART 5: Explanatory Notes — Accounting policies, schedules, contingent liabilities"
 
-N017 · Two companion rules in the same Act bind these five parts together. Section one twenty-eight requires books on an accrual basis under the double-entry system.
+N017 · Two more sections of the same Act matter here. Section one twenty-eight says the books must be kept on an accrual basis, by the double-entry system.
 
 > 1 C: "LAW CARD: Section 128(1) — Accrual basis + Double-entry system"
 
-N018 · And section one twenty-nine requires the finished financial statements to give a true and fair view of the company's state of affairs.
+N018 · And section one twenty-nine says the accounts must give a true and fair view of the company.
 
 > 1 C: "LAW CARD: Section 129(1) — Must give a 'true and fair view'"
 
@@ -88,21 +88,21 @@ N019 · Pause here for a quick check. Which of the five parts of a company's fin
 
 > 1 C: "CHECKPOINT Q1: Which part of financial statements under Sec. 2(40) carries accounting policies and contingent liabilities?" · H: 8 s
 
-N020 · That is the Explanatory Notes. A seasoned credit officer always reads the Notes before signing off on any appraisal.
+N020 · The Explanatory Notes. Read them before you sign any appraisal.
 
 > 1 C: "ANSWER Q1: Explanatory Notes (Part 5 of Sec. 2(40))"
 
 ## Part 2 — Cash Flow Exemption and the New Small Company Limits
 
-N021 · Hearing the five-part list, Tejal raises a hand. She says her accountant told her Sarang Pumps does not need to prepare a Cash Flow Statement.
+N021 · Tejal has one more point. Her accountant told her that Sarang Pumps does not need a Cash Flow Statement at all.
 
 > 1 C: "SCENE: Tejal — 'My accountant says Sarang Pumps is exempt from the Cash Flow Statement.'"
 
-N022 · Tejal's accountant is pointing to the proviso to section two, sub-section forty of the Companies Act, two thousand thirteen.
+N022 · Is he right? The Act does allow it for some companies.
 
 > 1 C: "LAW CARD: Proviso to Section 2(40) — Exemption from Cash Flow Statement"
 
-N023 · That proviso lets four categories of companies leave out the Cash Flow Statement: a One Person Company, a Small Company, a Dormant Company, and an eligible start-up private company.
+N023 · There are four of them: a One Person Company, a Small Company, a Dormant Company, and a start-up that is a private company.
 
 > 1 C: "EXEMPT FROM CFS: 1. One Person Company (OPC) · 2. Small Company · 3. Dormant Company · 4. Eligible Start-up Private Company"
 
@@ -110,7 +110,7 @@ N024 · So the real question for Omkar is simple: does Sarang Pumps qualify as a
 
 > 1 C: "QUESTION: Does Sarang Pumps (Paid-up capital ₹5 cr, Turnover ₹20 cr) qualify as a Small Company?"
 
-N025 · Under Ministry of Corporate Affairs notification GSR eight eighty E, effective from one December two thousand twenty-five, the Small Company limits were raised sharply.
+N025 · The limits for a Small Company were raised sharply on the first of December, two thousand twenty-five.
 
 > 1 C: "UPDATE CARD: MCA Notification G.S.R. 880(E) — Effective 1 December 2025"
 
@@ -160,7 +160,7 @@ N036 · Users of financial statements fall neatly into two groups: internal user
 
 > 1 C: "TWO GROUPS: Internal Users vs. External Users"
 
-N037 · Internal users include management, who track costs and plan expansion, alongside employees who gauge job stability and retirement security.
+N037 · Inside, the management uses them to control costs and plan. Employees use them too, to see how safe their jobs are.
 
 > 1 C: "INTERNAL USERS: Management (decisions, planning) · Employees (job security, bonus, benefits)"
 
@@ -180,21 +180,13 @@ N041 · Government and tax authorities inspect revenue and profit to verify inco
 
 > 1 C: "EXTERNAL USER 4: Government & Tax Authorities — Tax assessment and statutory compliance"
 
-N042 · Finally, customers and credit rating agencies look at financial strength to judge whether the firm will remain a reliable long-term supplier.
+N042 · Customers want to know whether the firm will still be there next year. Credit rating agencies want to know how strong it is.
 
 > 1 C: "EXTERNAL USER 5: Customers & Rating Agencies — Continuity of supply and creditworthiness"
 
-N043 · Quick check from past exams. Are financial statements prepared only for lenders, only for investors, only for employees, or for all external and internal stakeholders together?
-
-> 1 C: "CHECKPOINT Q3: Financial statements are prepared for which primary stakeholders?" · H: 8 s
-
-N044 · They serve all of those stakeholders together: lenders, creditors, investors, government departments, employees, and other users. That is why general-purpose statements follow common rules.
-
-> 1 C: "ANSWER Q3: Lenders, creditors, investors, government departments, and other stakeholders together."
-
 ## Part 4 — Core Accounting Concepts in Action
 
-N045 · Next morning, Tejal returns with Sarang Pumps' full draft set of accounts. Omkar opens the binder and begins checking the schedules line by line.
+N045 · Next morning Tejal is back with the full draft accounts. Omkar opens them, and he finds something to correct on almost every page.
 
 > 1 C: "SCENE: Next morning — Omkar inspects Sarang Pumps' draft financial statements."
 
@@ -202,7 +194,7 @@ N046 · On page three, inside the factory vehicles schedule, Omkar spots Tejal's
 
 > 1 C: "FINDING 1: Tejal's personal family car listed under Factory Vehicles."
 
-N047 · Omkar strikes it out. In accounting, the business is treated as a separate unit from its owner, so personal assets and expenses never belong in company books.
+N047 · Omkar strikes it out. For accounts, the business and its owner are two separate persons. The owner's car does not belong in the company's books.
 
 > 1 C: "CONCEPT 1: Business Entity Concept — Business is separate from its owner."
 
@@ -214,11 +206,11 @@ N049 · Two pages later, Omkar finds an unusual entry: "Chief engineer's twenty 
 
 > 1 C: "FINDING 2: Chief engineer's skill valued at ₹50 lakh listed as an asset."
 
-N050 · Omkar removes it at once. Accounting records only events and items that can be measured reliably in rupees, not human skill, staff morale, or loyalty.
+N050 · Omkar removes it at once. Accounts record only what can be measured in rupees. Skill and loyalty cannot.
 
 > 1 C: "CONCEPT 2: Money Measurement Concept — Only transactions measurable in money enter the books."
 
-N051 · That is the Money Measurement Concept. Valuable as a great engineer is, his talent cannot be booked as a rupee asset on the Balance Sheet.
+N051 · That is the Money Measurement Concept. The engineer is valuable, but he is not an asset on the Balance Sheet.
 
 > 1 C: "RULE: Non-monetary qualities (skill, loyalty, reputation) are excluded unless purchased for money."
 
@@ -226,7 +218,7 @@ N052 · Next, Tejal asks why the factory's lathe machines are carried at depreci
 
 > 1 C: "FINDING 3: Machinery valued for ongoing use, not distress scrap sale."
 
-N053 · Omkar explains that accounts are prepared on the assumption that Sarang Pumps will keep operating for the foreseeable future, with no plan to shut down.
+N053 · Omkar explains: the accounts assume that Sarang Pumps will keep running, with no plan to shut down.
 
 > 1 C: "CONCEPT 3: Going Concern Concept — Business will continue operating in the foreseeable future."
 
@@ -234,11 +226,11 @@ N054 · That is the Going Concern Concept. Only when a firm is about to close or
 
 > 1 C: "CONTRAST: Going Concern (ongoing use) vs. Liquidation Basis (distress scrap value)"
 
-N055 · Because we assume the business runs indefinitely, we cannot wait until it closes to measure profit. We slice its life into twelve-month financial years.
+N055 · But if the business runs on and on, when do we measure its profit? We cannot wait until it closes, so we cut its life into years.
 
 > 1 C: "CONCEPT 4: Accounting Period Concept — Continuous business life divided into 12-month periods."
 
-N056 · Slicing an ongoing business into annual reporting windows is the Accounting Period Concept, which in India typically runs from one April to thirty-one March.
+N056 · That is the Accounting Period Concept. In India the year usually runs from the first of April to the thirty-first of March.
 
 > 1 C: "INDIAN FINANCIAL YEAR: 1 April to 31 March"
 
@@ -246,47 +238,47 @@ N057 · Turning to the land schedule, Tejal remarks that her Kolhapur factory pl
 
 > 1 C: "FINDING 4: Factory land carried at purchase cost (₹1 cr), not today's broker quote (₹4 cr)."
 
-N058 · Yet the Balance Sheet still carries that land at one crore rupees. Recording assets at their original acquisition price rather than market gossip is the Historical Cost Concept.
+N058 · Yet the Balance Sheet still shows one crore. We record an asset at the price we paid for it, not at what people say it is worth. That is the Historical Cost Concept.
 
 > 1 C: "CONCEPT 5: Historical Cost Concept — Assets recorded at original purchase cost."
 
-N059 · Historical cost keeps accounts objective and verifiable from sale deeds and invoices, instead of swinging with every broker's opinion.
+N059 · Why? A sale deed can be checked. A broker's opinion cannot.
 
 > 1 C: "BENEFIT: Objective and verifiable against original documents."
 
-N060 · As Omkar checks the totals, he notices that every adjustment he makes keeps Assets equal to Liabilities plus Capital.
+N060 · Five rules so far. Before the sixth, a quick look at the total. After every correction Omkar makes, the two sides of the Balance Sheet still agree.
 
 > 1 C: "FINDING 5: Every entry keeps Assets = Liabilities + Capital balanced."
 
-N061 · That balance comes from the Dual Aspect Concept: every transaction has two equal and opposite sides — a debit and a credit — forming the foundation of double-entry bookkeeping.
+N061 · That is the Dual Aspect Concept. Every transaction has two sides, a debit and an equal credit.
 
 > 1 C: "CONCEPT 6: Dual Aspect Concept — Assets = Liabilities + Capital (Every debit has an equal credit)"
 
-N062 · Next, Omkar spots March's factory electricity bill sitting unpaid on thirty-one March, alongside pumps dispatched on credit in March whose payment will arrive in April.
+N062 · Next, two entries at the end of March. The factory's electricity bill for March is not yet paid. And some pumps went out on credit in March, with the money coming in April.
 
 > 1 C: "FINDING 6: Unpaid March electricity bill + March credit sales collected in April."
 
-N063 · Both items still belong inside this year's Profit and Loss Account. Recording revenue when earned and expenses when incurred — regardless of when cash changes hands — is the Accrual Concept.
+N063 · Both belong to this year. We record income when it is earned and an expense when it is incurred, whenever the cash moves. That is the Accrual Concept.
 
 > 1 C: "CONCEPT 7: Accrual Concept — Record income when earned & expenses when incurred, not when cash moves."
 
-N064 · And pairing March's electricity expense against the March sales it helped produce in the very same period is the Matching Concept.
+N064 · And the March electricity helped to make the March sales, so the two must sit in the same year. That is the Matching Concept.
 
 > 1 C: "CONCEPT 8: Matching Concept — Match expenses to the revenue they generated in the same period."
 
-N065 · Without accrual and matching, a borrower could delay paying bills until April and make March's profit look artificially fat.
+N065 · Without these two, a borrower could pay his bills in April and make March look better than it was.
 
 > 1 C: "BANKER'S LENS: Prevents profit inflation by hiding unpaid bills across year-end."
 
-N066 · Finally, Omkar catches one bold entry in the sales ledger: thirty lakh rupees booked as March sales based solely on a warm email enquiry from a Nashik dealer.
+N066 · The last one is the boldest. Thirty lakh rupees are booked as March sales, and the only proof is an email enquiry from a dealer in Nashik.
 
 > 1 C: "FINDING 7: ₹30 lakh booked as March sales on a dealer's email enquiry (no dispatch yet)."
 
-N067 · No pumps have been manufactured, invoiced, or dispatched. Omkar cancels the entry under the Realisation Concept, also known as Revenue Recognition.
+N067 · No pump was made or sent. Omkar cancels the entry. This is the Realisation Concept, also called Revenue Recognition.
 
 > 1 C: "CONCEPT 9: Realisation (Revenue Recognition) Concept — Book revenue only when ownership/control transfers."
 
-N068 · Revenue enters the Profit and Loss Account only when goods are delivered or services are performed and the right to receive payment is legally established — never on an enquiry or order.
+N068 · A sale is booked only when the goods are delivered or the work is done, and the right to the money is clear. An enquiry is not a sale, and an order is not a sale.
 
 > 1 C: "RULE: Enquiry or purchase order ≠ revenue."
 
@@ -300,19 +292,19 @@ N070 · That breaches the Business Entity Concept. Personal expenses paid from b
 
 ## Part 5 — The Four Accounting Conventions and AS One Assumptions
 
-N071 · Beyond core concepts, four practical habits — called accounting conventions — guide how accountants handle judgement calls.
+N071 · Those were the concepts. Now four habits that accountants follow when they must use their judgement. They are called conventions.
 
 > 1 C: "SECTION CARD: The Four Accounting Conventions"
 
-N072 · The first convention is Prudence, also called Conservatism. Under this rule, anticipate and provide for all probable losses, but never anticipate unrealised profits.
+N072 · The first is Prudence, also called Conservatism. Provide for every probable loss, but never book a profit before it comes.
 
 > 1 C: "CONVENTION 1: Prudence (Conservatism) — Provide for all probable losses; never anticipate unrealised gains."
 
-N073 · For a banker, prudence is a shield. It stops borrowers from inflating profits on hopeful future gains while ignoring real bad debts or damaged stock.
+N073 · It protects the banker, because the borrower cannot show hopes as profit or hide bad debts.
 
 > 1 C: "BANKER'S LENS: Prudence guards against overstated profit and overstated collateral."
 
-N074 · The second convention is Consistency. A company should apply the same accounting policies — such as its depreciation method — year after year so lenders can compare trends cleanly.
+N074 · The second is Consistency. Use the same method, for example for depreciation, year after year. Then the bank can compare the years.
 
 > 1 C: "CONVENTION 2: Consistency — Use the same accounting policies across periods for comparability."
 
@@ -320,49 +312,49 @@ N075 · A company may change a policy only if law or a standard requires it, or 
 
 > 1 C: "RULE: Policy changes must be justified and their financial impact disclosed."
 
-N076 · The third convention is Full Disclosure. Every material fact, accounting policy, and contingent liability must be laid out plainly in the statements or Explanatory Notes.
+N076 · The third is Full Disclosure. Everything that matters to the reader must be told, in the accounts or in the Notes.
 
 > 1 C: "CONVENTION 3: Full Disclosure — Reveal all material facts, policies, and contingent liabilities in Notes."
 
-N077 · The fourth convention is Materiality. Reporting effort should focus on items large enough to influence a reader's decision, without cluttering the ledger with trivia.
+N077 · The fourth is Materiality. Give your effort to the items big enough to change a reader's decision.
 
 > 1 C: "CONVENTION 4: Materiality — Focus on items large enough to change a decision."
 
-N078 · For example, a fifty-rupee stapler lasts three years, yet writing it off immediately as stationery expense makes complete sense under materiality.
+N078 · A fifty-rupee stapler lasts three years, but nobody spreads its cost over three years. It goes to stationery the same day.
 
 > 1 C: "EXAMPLE: ₹50 stapler expensed immediately instead of depreciated over 3 years."
 
-N079 · Before we move to stock valuation, note one exam favourite from Accounting Standard One, Disclosure of Accounting Policies.
+N079 · Now join the two lists. Accounting Standard One, on accounting policies, picks a few of these rules and gives them a special place. Exams love this one.
 
 > 1 C: "STANDARD CARD: AS 1 — Disclosure of Accounting Policies"
 
-N080 · Accounting Standard One names exactly three Fundamental Accounting Assumptions: Going Concern, Consistency, and Accrual.
+N080 · It calls three of them fundamental assumptions: Going Concern, Consistency, and Accrual.
 
 > 1 C: "AS 1 FUNDAMENTAL ASSUMPTIONS (3): 1. Going Concern · 2. Consistency · 3. Accrual"
 
-N081 · If a company follows all three assumptions, it does not need to state them separately. Only if it departs from any of the three must it disclose that fact in the Notes.
+N081 · If a company follows all three, it need not say so. If it leaves even one, it must tell the reader.
 
 > 1 C: "RULE: Followed → no separate disclosure needed · Departed → mandatory disclosure."
 
-N082 · Meanwhile, Prudence, Substance over Form, and Materiality are listed under Accounting Standard One as the three considerations for selecting accounting policies — not fundamental assumptions.
+N082 · The standard also names three points for choosing a policy: Prudence, Materiality, and Substance over Form. Substance over Form means: look at what really happened, not only at what the paper says.
 
 > 1 C: "AS 1 POLICY SELECTION PRINCIPLES: Prudence · Substance over Form · Materiality"
 
-N083 · Quick check right here. Which of the following is not one of the three fundamental accounting assumptions under Accounting Standard One: Going Concern, Consistency, Accrual, or Conservatism?
+N083 · Try this one. A company's accounts say nothing about its assumptions. What may the reader take for granted?
 
-> 1 C: "CHECKPOINT Q5: Which is NOT a fundamental accounting assumption under AS 1 — Going Concern, Consistency, Accrual, or Conservatism?" · H: 8 s
+> 1 C: "CHECKPOINT: the accounts say nothing about their assumptions. What may the reader take for granted?" · H: 8 s
 
-N084 · Conservatism, or Prudence. It is a convention and a policy-selection principle under Accounting Standard One, whereas the three fundamental assumptions are Going Concern, Consistency, and Accrual.
+N084 · That it follows all three: Going Concern, Consistency and Accrual. And if an option adds Prudence as a fourth, it is wrong. Prudence helps to choose a policy; it is not a fundamental assumption.
 
-> 1 C: "ANSWER Q5: Conservatism (Prudence) — it is a selection principle, not one of the 3 fundamental assumptions."
+> 1 C: "Going Concern · Consistency · Accrual ✓ · Prudence ✗ (helps to choose a policy)"
 
 ## Part 6 — Stock Valuation at Lower of Cost and NRV
 
-N085 · Now let us see Prudence at work on the biggest current asset in most manufacturing loan files: closing stock.
+N085 · Prudence is easiest to see in one item of the file, and it is often the biggest current asset of a factory: closing stock.
 
 > 1 C: "SECTION CARD: AS 2 — Valuation of Inventories (Prudence in Action)"
 
-N086 · Under Accounting Standard Two, Valuation of Inventories, closing stock must be valued at the lower of Cost and Net Realisable Value, written as NRV.
+N086 · Accounting Standard Two gives the rule. Value the stock at its cost or at its Net Realisable Value, whichever is lower. We say NRV for short.
 
 > 1 C: "CORE RULE (AS 2): Closing Inventory = Lower of Cost and Net Realisable Value (NRV)"
 
@@ -436,7 +428,7 @@ N103 · Subtract the two totals: thirty-six minus thirty-two point five equals t
 
 N104 · Quick check to test that formula on a fresh item. A batch of finished valves has a cost of twenty-five lakh rupees, an estimated selling price of twenty-six lakh rupees, and selling expenses of three lakh rupees. What value enters the Balance Sheet?
 
-> 1 C: "CHECKPOINT Q6: Finished valves — Cost ₹25 L · Est. SP ₹26 L · Selling Exp ₹3 L. Closing stock value?" · H: 10 s
+> 1 C: "CHECKPOINT Q6: Finished valves — Cost ₹25 L · Est. SP ₹26 L · Selling Exp ₹3 L. Closing stock value?" · H: 20 s
 
 N105 · Net Realisable Value is twenty-six minus three, which equals twenty-three lakh rupees. Comparing cost of twenty-five lakh with NRV of twenty-three lakh, the lower figure is twenty-three lakh rupees.
 
@@ -444,11 +436,11 @@ N105 · Net Realisable Value is twenty-six minus three, which equals twenty-thre
 
 ## Part 7 — Case Study: Pranhita Commercial Bank, Karimnagar
 
-N106 · Now step out of Kolhapur into Pranhita Commercial Bank in Karimnagar, where branch manager Sudheer and credit officer Keerthi are reviewing a renewal file.
+N106 · Now test all of this on one full case, at another branch. Pranhita Commercial Bank in Karimnagar has a renewal file. Sudheer is the branch manager, and Keerthi is his credit officer.
 
 > 1 C: "CASE STUDY: Pranhita Commercial Bank, Karimnagar · Sudheer (BM) & Keerthi (Credit Officer)"
 
-N107 · The borrower is Manair Agro Components Private Limited, run by director Madan. Put these five facts from Madan's draft accounts on your desk.
+N107 · The borrower is Manair Agro Components Private Limited, and its director is Madan. Note four facts from his draft accounts.
 
 > 1 C: "BORROWER: Manair Agro Components Pvt Ltd (Director: Madan)"
 
@@ -514,69 +506,61 @@ N122 · Because the eligible stock securing the cash credit facility is now smal
 
 ## Part 8 — Quick-Fire Past-Exam Check
 
-N123 · Five quick-fire checks to test untouched corners of today's lesson before we close.
+N123 · The case is over. Four short ones now, the way past papers ask them.
 
-> 1 C: "SECTION CARD: Quick-Fire Past-Exam Check (5 Questions)"
+> 1 C: "SECTION CARD: Quick-Fire Past-Exam Check (4 Questions)"
 
 N124 · First: under the Companies Act, two thousand thirteen, which section mandates that books of account be kept on an accrual basis and according to the double-entry system?
 
 > 1 C: "QF1: Which Companies Act, 2013 section requires accrual basis and double-entry books?" · H: 8 s
 
-N125 · Section one twenty-eight, sub-section one.
+N125 · Section one twenty-eight.
 
 > 1 C: "ANSWER QF1: Section 128(1) of the Companies Act, 2013."
 
-N126 · Second: on a company's Balance Sheet, how is an advance paid to a supplier classified?
+N128 · Second: four kinds of company may leave out the Cash Flow Statement. Name them.
 
-> 1 C: "QF2: How is an advance paid to a supplier classified on the Balance Sheet?" · H: 8 s
+> 1 C: "QF2: Which 4 categories of companies may omit the Cash Flow Statement under Sec. 2(40)?" · H: 12 s
 
-N127 · It is classified as a Current Asset, because the business holds a short-term right to receive goods or a refund within the operating cycle.
-
-> 1 C: "ANSWER QF2: Current Asset."
-
-N128 · Third: name the four categories of companies that may legally omit the Cash Flow Statement under the proviso to section two, sub-section forty.
-
-> 1 C: "QF3: Which 4 categories of companies may omit the Cash Flow Statement under Sec. 2(40)?" · H: 10 s
-
-N129 · A One Person Company, a Small Company, a Dormant Company, and an eligible start-up private company.
+N129 · A One Person Company, a Small Company, a Dormant Company, and a start-up that is a private company.
 
 > 1 C: "ANSWER QF3: OPC, Small Company, Dormant Company, and eligible Start-up Private Company."
 
-N130 · Fourth: why must a banker reject a borrower's attempt to book sales revenue based purely on a signed purchase order before dispatch?
+N130 · Third: a borrower shows you a signed purchase order and has already booked the sale. Why do you reject it?
 
-> 1 C: "QF4: Why can a borrower not book revenue on a mere purchase order?" · H: 8 s
+> 1 C: "QF3: Why can a borrower not book revenue on a mere purchase order?" · H: 8 s
 
-N131 · Under the Realisation Concept, revenue is recognised only when goods are delivered or ownership transfers, never on an enquiry or unexecuted order.
+N131 · The goods have not been delivered. An order is not a sale. That is the Realisation Concept.
 
 > 1 C: "ANSWER QF4: Realisation (Revenue Recognition) Concept — requires transfer of ownership/delivery."
 
-N132 · Fifth: under Accounting Standard Two, when is a raw material written down to its replacement cost instead of being carried at purchase cost?
+N132 · Fourth: under Accounting Standard Two, when is a raw material written down to its replacement cost?
 
-> 1 C: "QF5: When is raw material valued at replacement cost under AS 2?" · H: 8 s
+> 1 C: "QF4: When is raw material valued at replacement cost under AS 2?" · H: 8 s
 
-N133 · Only when the finished product in which that raw material is used is expected to sell below cost, and replacement cost is lower than original cost.
+N133 · Only when the finished product made from it will sell below its cost.
 
 > 1 C: "ANSWER QF5: Only when the finished product is expected to sell below cost (and replacement cost < cost)."
 
 ## Closing Recall and Homework
 
-N134 · Let us hold four clear takeaways from today's class on one clean board.
+N134 · Close your notes for a moment. How many parts does a full set of accounts have? What are the two limits for a Small Company? Which three assumptions are fundamental? And at what value do we take closing stock?
 
-> 1 C: "CLOSING RECALL: 1. 5 parts of financial statements (Sec. 2(40)) · 2. Small Co. limits w.e.f. 1 Dec 2025: ₹10 cr capital / ₹100 cr turnover (bank can still ask for CFS) · 3. Core concepts & 3 AS 1 assumptions (Going Concern, Consistency, Accrual) · 4. AS 2 stock at lower of Cost & NRV" · H: 8 s
+> 1 N: "Full set: how many parts? · Small Company: two limits? · AS 1: three assumptions? · Stock: at what value?" · H: 20 s
 
-N135 · First, check all five parts of the financial statements under section two, sub-section forty — never settle for a single profit page.
+N135 · Five parts, and never accept a single profit page in their place.
 
 > 1 C: "RECALL 1: Complete 5-part set under Sec. 2(40)."
 
-N136 · Second, remember the current Small Company limits of ten crore rupees capital and one hundred crore rupees turnover, and remember that legal exemption never stops a bank from asking for a Cash Flow Statement.
+N136 · Ten crore rupees of capital and one hundred crore of turnover, both together. And even then, the bank can still ask for the Cash Flow Statement.
 
 > 1 C: "RECALL 2: ₹10 cr / ₹100 cr Small Company limits — bank can still demand CFS."
 
-N137 · Third, check the core concepts behind every figure and keep the three Accounting Standard One fundamental assumptions clear: Going Concern, Consistency, and Accrual.
+N137 · Going Concern, Consistency, and Accrual.
 
 > 1 C: "RECALL 3: Concepts behind figures + AS 1 assumptions (Going Concern, Consistency, Accrual)."
 
-N138 · Fourth, value closing stock at the lower of cost and Net Realisable Value under Accounting Standard Two, and never write down raw material if the finished product still sells above cost.
+N138 · And stock goes in at cost or NRV, whichever is lower. Raw material stays at cost as long as the finished product sells above its cost.
 
 > 1 C: "RECALL 4: AS 2 — Lower of Cost & NRV; RM at cost if FG sells ≥ cost."
 

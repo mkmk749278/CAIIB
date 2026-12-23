@@ -1,6 +1,6 @@
 # C04b · "Reading from the Back: Auditor's Report, Standards, and Tax Audit" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_C04b_r1.md`), corrected by Claude; sums and rules checked · blind listening r1 asked
+- Status: **c1.1 (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_C04b_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 7 / 7 / 9 / 8, fixed; r2 asked
 - Syllabus: C2.1, C2.2 (audit reports, accounting standards, legal position). Facts with opened sources: `gemini_ABM_SCRIPT_C04b_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module C · May / June 2027".
 - Story: Bhima Bank, Kolhapur (illustrative), see story_C.md; case: Noyyal Commercial Bank, Erode: Subramanian, Gayathri, Selvam; Bhavanisagar Spices Private Limited, Nandakumar.
@@ -96,7 +96,7 @@ N021 · Vaishali recalls a Kolhapur trader whose auditor verified the books and 
 
 > 21 S: Archive file showing inflated sales and omitted loans across the statements
 
-N022 · When the auditor has evidence that misstatements are both material and pervasive, meaning spread across the whole statements, the auditor issues an Adverse Opinion.
+N022 · When the auditor has proof, and the errors are both large and spread across the entire accounts, the auditor gives an Adverse Opinion. The word for spread everywhere is pervasive.
 
 > 22 B: Box 3 (Red) — "3. Adverse Opinion (Material & Pervasive Misstatement)"
 
@@ -142,7 +142,7 @@ N032 · Why does CARO exist? Because a clean Balance Sheet can still hide daily 
 
 > 32 C: "CARO 2020 — Operational red-flag checklist attached to company audit reports"
 
-N033 · Note that CARO does not apply to every company: banking companies, insurance companies, charitable section eight companies, one-person companies, small companies, and qualifying small private companies are exempt.
+N033 · CARO does not cover every company. Banks, insurance companies, section eight charities and one-person companies are outside it. So are small companies, and private companies that stay below certain limits.
 
 > 33 C: "CARO 2020 Exemptions: Banks · Insurance · Sec. 8 · OPC · Small Co. · Qualifying small Pvt Ltd"
 
@@ -200,7 +200,7 @@ N046 · First, undisputed statutory arrears beyond six months signal acute cash-
 
 ## Accounting Standards Met Inside Those Remarks
 
-N047 · Omkar flips back from the CARO annexure to the "except for" paragraph in Sarang Pumps' report, and sees a short code: Accounting Standard two.
+N047 · Omkar closes Panchganga's file and comes back to Sarang Pumps. He still has to find out what that one matter was. The auditor's paragraph after the words except for gives a number: Accounting Standard two.
 
 > 47 S: Omkar pointing to "AS 2" inside Sarang Pumps' qualified opinion
 
@@ -208,19 +208,19 @@ N048 · Why do Accounting Standards exist at all? Because if every borrower inve
 
 > 48 N: "Why AS? Common rules so profit and assets mean the same thing across firms"
 
-N049 · Under Section one hundred thirty-three of the Companies Act, two thousand thirteen, the Central Government prescribes Accounting Standards recommended by the Institute of Chartered Accountants of India after examination by the National Financial Reporting Authority.
+N049 · Who makes these standards? The Institute of Chartered Accountants of India recommends them. The National Financial Reporting Authority examines them. And the Central Government prescribes them, under section one hundred thirty-three of the Companies Act.
 
 > 49 C: "Companies Act, 2013 s. 133 → Central Govt notifies AS (ICAI recommendation + NFRA review)"
 
-N050 · Past exams frequently test eight key Accounting Standards by their exact number, so let us meet three of them live inside Sarang Pumps' file, and then step cleanly through the other five one by one.
+N050 · Past exams ask for eight of these standards by number. Three of them are sitting in the files on this desk, so let us start there.
 
 > 50 M: "8 Exam-Key Standards — 3 Live Scenes (AS 2, AS 9, AS 29) + 5 Quick Cards (AS 1, 3, 5, 10, 18)"
 
-N051 · First live scene: Accounting Standard two, Valuation of Inventories, which caused Sarang Pumps' qualification.
+N051 · First, Accounting Standard two, Valuation of Inventories. This is what the auditor's words were about.
 
 > 51 B: Scene 1 — "AS 2: Valuation of Inventories"
 
-N052 · In Sarang Pumps' Shiroli godown sits an older lot of farm pumps that cost eighteen lakh rupees to make, and Tejal kept it in the Balance Sheet at eighteen lakh rupees.
+N052 · In the Shiroli godown lies an older lot of farm pumps. They cost eighteen lakh rupees to make. Tejal Mohite, who runs the company with her father, kept them in the Balance Sheet at eighteen lakh.
 
 > 52 S: Shiroli godown stock lot · N: "Cost = ₹18 lakh"
 
@@ -244,7 +244,7 @@ N057 · Checking the reverse way, fifteen lakh plus the three lakh write-down br
 
 > 57 B: Reverse check — "15 + 3 = 18 lakh"
 
-N058 · Second live scene: Accounting Standard nine, Revenue Recognition, which has come up repeatedly in past exams.
+N058 · Second, Accounting Standard nine, Revenue Recognition. It has come up again and again in past exams.
 
 > 58 B: Scene 2 — "AS 9: Revenue Recognition"
 
@@ -256,7 +256,7 @@ N060 · Under Accounting Standard nine, a firm cannot book sales revenue simply 
 
 > 60 C: "AS 9: Do NOT recognise revenue if ultimate collection is uncertain"
 
-N061 · Third live scene: Accounting Standard twenty-nine, Provisions, Contingent Liabilities, and Contingent Assets.
+N061 · Third, Accounting Standard twenty-nine. It is about losses that may come: Provisions and Contingent Liabilities.
 
 > 61 B: Scene 3 — "AS 29: Provisions, Contingent Liabilities & Contingent Assets"
 
@@ -276,27 +276,27 @@ N065 · By contrast, if losing is only possible rather than probable, the firm d
 
 > 65 C: "Possible → Contingent Liability (Notes only) · Remote → No disclosure"
 
-N066 · Now let us step through the remaining five past-paper Accounting Standards one by one, each in one clear line.
+N066 · Five more numbers. For each one, ask what a borrower could hide without it.
 
 > 66 M: 5-card stack — "AS 1 · AS 3 · AS 5 · AS 10 · AS 18"
 
-N067 · Accounting Standard one is Disclosure of Accounting Policies: it requires the borrower to state clearly which policies they chose, such as how they depreciate machines or value stock.
+N067 · How does he value his stock, and how does he write off his machines? Accounting Standard one makes him state his accounting policies.
 
 > 67 C: "AS 1 — Disclosure of Accounting Policies"
 
-N068 · Accounting Standard three is Cash Flow Statements: it tracks real cash across operating, investing, and financing activities, and notice one past-paper point — even for a bank or financial enterprise, dividend paid to shareholders stays a financing activity, not operating.
+N068 · Where did the cash really go? That is Accounting Standard three, the Cash Flow Statement. One point from past papers: dividend paid is always a financing activity, even for a bank.
 
 > 68 C: "AS 3 — Cash Flow Statements (Dividend paid = Financing even for banks)"
 
-N069 · Accounting Standard five is Net Profit or Loss for the Period, Prior Period Items, and Changes in Accounting Policies: it stops a company from quietly hiding last year's missed expenses inside this year's routine profit.
+N069 · Did last year's missed expense slip quietly into this year's profit? Accounting Standard five makes him show it separately, as a prior period item. It also covers a change in accounting policy.
 
 > 69 C: "AS 5 — Net Profit/Loss, Prior Period Items & Policy Changes"
 
-N070 · Accounting Standard ten is Property, Plant, and Equipment: it governs fixed assets like factory sheds and machines, and also covers depreciation now that old Accounting Standard six has been merged into it.
+N070 · What about the factory shed and the machines? Accounting Standard ten: Property, Plant and Equipment. Depreciation is in it too. It once had its own standard, number six, but that is now part of ten.
 
 > 70 C: "AS 10 — Property, Plant & Equipment (includes depreciation after AS 6 merger)"
 
-N071 · Accounting Standard eighteen is Related Party Disclosures: it forces the company to disclose loans, sales, and purchases with directors, their relatives, and group concerns, so a banker can spot money quietly leaving through family entities.
+N071 · And is money going out to the family? Accounting Standard eighteen, Related Party Disclosures. He must show the loans, sales and purchases with directors, their relatives and their other firms.
 
 > 71 C: "AS 18 — Related Party Disclosures"
 
@@ -322,7 +322,7 @@ N076 · Two main corporate groups must follow Ind AS: first, all listed companie
 
 > 76 C: "Ind AS Mandatory — Group 1: Listed companies (excluding SME exchange)"
 
-N077 · Second, unlisted companies and non-banking finance companies whose net worth is two hundred fifty crore rupees or more — along with their holding, subsidiary, associate, and joint venture companies.
+N077 · Second, a company that is not listed, if its net worth is two hundred fifty crore rupees or more. NBFCs have the same limit. And if a company must follow Ind AS, the other companies of its group follow it too.
 
 > 77 C: "Ind AS Mandatory — Group 2: Unlisted companies & NBFCs with Net Worth ≥ ₹250 crore (+ group entities)"
 
@@ -344,7 +344,7 @@ N081 · Why the wait? Because moving banks to Ind AS requires legislative amendm
 
 N082 · Let us check both rules side by side. Suppose an unlisted manufacturing company has a net worth of three hundred crore rupees. Must it follow Ind AS, and do Scheduled Commercial Banks follow Ind AS today?
 
-> 82 C: "Check: Unlisted company (NW ₹300 cr) vs. Scheduled Commercial Banks — Ind AS today?" · H: 5 s
+> 82 C: "Check: Unlisted company (NW ₹300 cr) vs. Scheduled Commercial Banks — Ind AS today?" · H: 8 s
 
 N083 · Yes for the unlisted company because its net worth exceeds two hundred fifty crore rupees; no for Scheduled Commercial Banks because the Reserve Bank of India deferred Ind AS for banks till further notice.
 
@@ -502,7 +502,7 @@ N120 · Waiting until the next annual renewal is the classic mistake here, becau
 
 > 120 N: "Never wait for annual renewal — inflated stock creates immediate unbacked exposure"
 
-N121 · Question five, a calculator check using the figures standing on the board. Perundurai Agro Traders, an Erode partnership firm, reports annual turnover of six crore forty lakh rupees.
+N121 · Question five needs your calculator. Perundurai Agro Traders is a partnership firm in Erode, with a turnover of six crore forty lakh rupees.
 
 > 121 B: "Board — Perundurai Agro Traders · Turnover: ₹6.40 crore"
 
@@ -512,7 +512,7 @@ N122 · Their total receipts are six hundred fifty lakh rupees with twenty-six l
 
 N123 · Under Section sixty-three of the Income-tax Act, two thousand twenty-five, is a tax audit mandatory for Perundurai Agro Traders?
 
-> 123 C: "Case Q5: Is a tax audit mandatory?" · H: 15 s
+> 123 C: "Case Q5: Is a tax audit mandatory?" · H: 25 s
 
 N124 · No, a tax audit is not mandatory. Check cash receipts first: twenty-six divided by six hundred fifty times one hundred equals four per cent.
 
@@ -556,7 +556,7 @@ N133 · Financing activity. Even for a financial enterprise, paying dividend to 
 
 > 133 G: Answer — "Financing activity (even for banks and NBFCs)"
 
-N134 · Third: under Section sixty-three of the Income-tax Act, two thousand twenty-five, applicable from Tax Year two thousand twenty-six to twenty-seven, what is the single prescribed form number for furnishing the tax audit report?
+N134 · Third: under the new Income-tax Act of two thousand twenty-five, what is the number of the tax audit form?
 
 > 134 C: "QF3: Section 63 (IT Act, 2025, from TY 2026–27) → prescribed Form number?" · H: 5 s
 
@@ -584,7 +584,7 @@ N139 · Accounting Standard ten, Property, Plant, and Equipment.
 
 N140 · Pause for a moment and pull four names from memory without looking back: what are the four auditor opinions a statutory auditor can issue at the back of an annual report?
 
-> 140 M: Closing recall — "Name the 4 Auditor Opinions from memory" · H: 8 s
+> 140 M: Closing recall — "Name the 4 Auditor Opinions from memory" · H: 12 s
 
 N141 · Unmodified or clean, Qualified, Adverse, and Disclaimer of Opinion.
 
