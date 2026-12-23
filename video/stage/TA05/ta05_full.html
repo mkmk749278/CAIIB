@@ -1,0 +1,880 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=1280, initial-scale=1.0" />
+<title>TA05 — Why is the dollar dearer later?</title>
+<style>
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+  html, body {
+    width: 1280px;
+    height: 720px;
+    overflow: hidden;
+    background: #12110F;
+    color: #F6F1E7;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    font-variant-numeric: tabular-nums;
+    user-select: none;
+  }
+  #stage {
+    position: relative;
+    width: 1280px;
+    height: 720px;
+    overflow: hidden;
+    background: radial-gradient(ellipse at 50% 32%, #23201B 0%, #161411 58%, #0E0D0B 100%);
+  }
+  svg#scene {
+    position: absolute;
+    inset: 0;
+    width: 1280px;
+    height: 720px;
+    display: block;
+  }
+</style>
+</head>
+<body>
+<div id="stage">
+  <svg id="scene" viewBox="0 0 1280 720" width="1280" height="720" xmlns="http://www.w3.org/2000/svg"></svg>
+</div>
+
+<script>
+(function () {
+  const DURATION = 120.4;
+  const svg = document.getElementById("scene");
+
+  // Pure deterministic math helpers
+  function clamp(v, lo = 0, hi = 1) {
+    return Math.max(lo, Math.min(hi, v));
+  }
+  function lin(t, t0, t1) {
+    if (t1 <= t0) return t >= t1 ? 1 : 0;
+    return clamp((t - t0) / (t1 - t0), 0, 1);
+  }
+  function easeOutCubic(x) {
+    x = clamp(x);
+    return 1 - Math.pow(1 - x, 3);
+  }
+  function easeInOutCubic(x) {
+    x = clamp(x);
+    return x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2;
+  }
+  function easeOutBack(x) {
+    x = clamp(x);
+    const c1 = 1.45;
+    const c3 = c1 + 1;
+    return 1 + c3 * Math.pow(x - 1, 3) + c1 * Math.pow(x - 1, 2);
+  }
+  function lerp(a, b, p) {
+    return a + (b - a) * p;
+  }
+  function fadeInOut(t, in0, in1, out0, out1) {
+    const fin = easeOutCubic(lin(t, in0, in1));
+    const fout = 1 - easeInOutCubic(lin(t, out0, out1));
+    return clamp(Math.min(fin, fout));
+  }
+
+  // Palette (warm midnight study — effortless at 10 PM on a phone)
+  const C = {
+    cream: "#F6F1E7",
+    creamSoft: "#CFC7B8",
+    muted: "#958C7D",
+    cardBg: "#1F1C18",
+    cardBg2: "#26221D",
+    cardStroke: "#3B352C",
+    gold: "#F2B84B",
+    goldLight: "#FFD884",
+    goldDeep: "#5A3F12",
+    teal: "#4DD0B1",
+    tealLight: "#8CF0D7",
+    tealDeep: "#124238",
+    coral: "#E86A58",
+    coralDeep: "#4B1E18",
+    emerald: "#3FD685",
+    emeraldDeep: "#123C25",
+    brass: "#D8A648",
+    brassDark: "#7D5B1E"
+  };
+
+  function defsMarkup() {
+    return `
+      <defs>
+        <radialGradient id="glowGold" cx="50%" cy="50%" r="50%">
+          <stop offset="0%" stop-color="#F2B84B" stop-opacity="0.28"/>
+          <stop offset="100%" stop-color="#F2B84B" stop-opacity="0"/>
+        </radialGradient>
+        <radialGradient id="glowTeal" cx="50%" cy="50%" r="50%">
+          <stop offset="0%" stop-color="#4DD0B1" stop-opacity="0.25"/>
+          <stop offset="100%" stop-color="#4DD0B1" stop-opacity="0"/>
+        </radialGradient>
+        <radialGradient id="glowEmerald" cx="50%" cy="50%" r="50%">
+          <stop offset="0%" stop-color="#3FD685" stop-opacity="0.34"/>
+          <stop offset="100%" stop-color="#3FD685" stop-opacity="0"/>
+        </radialGradient>
+        <linearGradient id="brassBeam" x1="0%" y1="0%" x2="0%" y2="100%">
+          <stop offset="0%" stop-color="#F5CF7A"/>
+          <stop offset="50%" stop-color="#C99436"/>
+          <stop offset="100%" stop-color="#8A611C"/>
+        </linearGradient>
+        <linearGradient id="rupeeFill" x1="0%" y1="0%" x2="0%" y2="100%">
+          <stop offset="0%" stop-color="#FFD275"/>
+          <stop offset="100%" stop-color="#D99326"/>
+        </linearGradient>
+        <linearGradient id="dollarFill" x1="0%" y1="0%" x2="0%" y2="100%">
+          <stop offset="0%" stop-color="#7AE8CD"/>
+          <stop offset="100%" stop-color="#2FA68B"/>
+        </linearGradient>
+        <linearGradient id="vaultDoorGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+          <stop offset="0%" stop-color="#353028"/>
+          <stop offset="100%" stop-color="#1E1B16"/>
+        </linearGradient>
+        <filter id="softShadow" x="-15%" y="-15%" width="130%" height="130%">
+          <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#000000" flood-opacity="0.48"/>
+        </filter>
+      </defs>
+    `;
+  }
+
+  function subtleBackdrop(t) {
+    // Calm architectural dots + warm hairline frame
+    let dots = "";
+    for (let x = 80; x <= 1200; x += 80) {
+      for (let y = 72; y <= 648; y += 72) {
+        dots += `<circle cx="${x}" cy="${y}" r="1.2" fill="#F6F1E7" opacity="0.045"/>`;
+      }
+    }
+    const progressW = clamp(t / DURATION) * 1280;
+    return `
+      <g>
+        ${dots}
+        <rect x="0" y="715" width="1280" height="5" fill="#2A2620"/>
+        <rect x="0" y="715" width="${progressW.toFixed(1)}" height="5" fill="${C.brass}" opacity="0.85"/>
+      </g>
+    `;
+  }
+
+  // =========================================================================
+  // ACT 1: 0.00 - 13.70s — THE QUESTION & THE POPULAR MYTH
+  // =========================================================================
+  function renderAct1(t) {
+    if (t > 14.0) return "";
+    const actAlpha = t < 13.25 ? 1 : 1 - easeInOutCubic(lin(t, 13.25, 13.95));
+    if (actAlpha <= 0.001) return "";
+
+    const eyebrowP = easeOutCubic(lin(t, 0.30, 1.10));
+    const qLine1P = easeOutCubic(lin(t, 2.75, 3.60));
+    const qLine2P = easeOutCubic(lin(t, 3.85, 4.70));
+    const riseP = easeOutCubic(lin(t, 3.45, 5.10));
+
+    // Myth card enters at 5.50s
+    const mythCardP = easeOutBack(lin(t, 5.50, 6.45));
+    const mythTextP = easeOutCubic(lin(t, 6.80, 8.30));
+    const fallArrowP = easeOutCubic(lin(t, 8.20, 9.10));
+
+    // Quiet thinking pulse during 9.14 - 12.80s silence
+    const thinkP = lin(t, 9.20, 12.75);
+    const pulse = thinkP > 0 ? 0.5 + 0.5 * Math.sin(thinkP * Math.PI * 3.0) : 0;
+
+    // "Not quite." at 12.80s slashes the myth
+    const slashP = easeOutCubic(lin(t, 12.78, 13.25));
+    const notQuiteP = easeOutBack(lin(t, 12.78, 13.30));
+
+    // Rising dollar visual on right
+    const dollarLaterY = lerp(255, 175, riseP);
+
+    return `
+      <g opacity="${actAlpha.toFixed(3)}">
+        <circle cx="960" cy="240" r="240" fill="url(#glowTeal)" opacity="${(0.55 * qLine1P).toFixed(3)}"/>
+
+        <!-- Eyebrow -->
+        <g opacity="${eyebrowP.toFixed(3)}" transform="translate(0, ${lerp(18, 0, eyebrowP).toFixed(1)})">
+          <rect x="88" y="68" width="292" height="40" rx="20" fill="${C.cardBg2}" stroke="${C.brass}" stroke-width="1.5" opacity="0.9"/>
+          <text x="234" y="95" text-anchor="middle" fill="${C.gold}" font-size="20" font-weight="700" letter-spacing="2.2">LAST CLASS'S QUESTION</text>
+        </g>
+
+        <!-- Main Headline -->
+        <g opacity="${qLine1P.toFixed(3)}" transform="translate(0, ${lerp(24, 0, qLine1P).toFixed(1)})">
+          <text x="88" y="205" fill="${C.cream}" font-size="68" font-weight="800" letter-spacing="-1">Why is the <tspan fill="${C.teal}">dollar</tspan></text>
+        </g>
+        <g opacity="${qLine2P.toFixed(3)}" transform="translate(0, ${lerp(24, 0, qLine2P).toFixed(1)})">
+          <text x="88" y="286" fill="${C.gold}" font-size="74" font-weight="800" letter-spacing="-1">dearer later?</text>
+        </g>
+
+        <!-- Clean visual: $ Today vs $ Later rising -->
+        <g opacity="${qLine1P.toFixed(3)}" filter="url(#softShadow)">
+          <!-- Today pedestal -->
+          <rect x="780" y="255" width="160" height="86" rx="18" fill="${C.cardBg2}" stroke="${C.cardStroke}" stroke-width="2"/>
+          <text x="860" y="294" text-anchor="middle" fill="${C.creamSoft}" font-size="22" font-weight="700" letter-spacing="1.5">TODAY</text>
+          <text x="860" y="328" text-anchor="middle" fill="${C.teal}" font-size="34" font-weight="800">$</text>
+
+          <!-- Upward arc -->
+          <path d="M 946 276 Q 985 215 1024 ${ (dollarLaterY + 34).toFixed(1) }" fill="none" stroke="${C.gold}" stroke-width="4" stroke-dasharray="180" stroke-dashoffset="${((1 - riseP) * 180).toFixed(1)}" stroke-linecap="round"/>
+
+          <!-- Later pedestal (elevated) -->
+          <g transform="translate(0, ${(dollarLaterY - 255).toFixed(1)})">
+            <rect x="1030" y="255" width="166" height="94" rx="18" fill="${C.tealDeep}" stroke="${C.teal}" stroke-width="2.5"/>
+            <text x="1113" y="293" text-anchor="middle" fill="${C.tealLight}" font-size="22" font-weight="700" letter-spacing="1.5">LATER</text>
+            <text x="1113" y="334" text-anchor="middle" fill="${C.goldLight}" font-size="38" font-weight="800">$ ↑</text>
+          </g>
+        </g>
+
+        <!-- Popular Answer / Myth Card -->
+        ${t >= 5.45 ? `
+        <g opacity="${clamp(mythCardP).toFixed(3)}" transform="translate(0, ${lerp(42, 0, clamp(mythCardP)).toFixed(1)})" filter="url(#softShadow)">
+          <rect x="88" y="388" width="1104" height="222" rx="26" fill="${C.cardBg}" stroke="${slashP > 0.05 ? C.coral : C.cardStroke}" stroke-width="${slashP > 0.05 ? 3 : 2}"/>
+          <rect x="122" y="420" width="278" height="38" rx="19" fill="${C.coralDeep}" stroke="${C.coral}" stroke-width="1.5"/>
+          <text x="261" y="446" text-anchor="middle" fill="${C.coral}" font-size="20" font-weight="800" letter-spacing="1.8">THE POPULAR ANSWER</text>
+
+          <text x="122" y="532" fill="${slashP > 0.2 ? C.muted : C.cream}" font-size="48" font-weight="700" opacity="${mythTextP.toFixed(3)}">
+            “The market expects the rupee to fall.”
+          </text>
+
+          <!-- Downward rupee icon -->
+          <g opacity="${fallArrowP.toFixed(3)}" transform="translate(1070, 514)">
+            <circle cx="0" cy="0" r="44" fill="${C.coralDeep}" stroke="${C.coral}" stroke-width="2.5" opacity="${(0.85 + 0.15 * pulse).toFixed(3)}"/>
+            <text x="0" y="13" text-anchor="middle" fill="${C.coral}" font-size="38" font-weight="800">₹ ↓</text>
+          </g>
+
+          <!-- Thinking cue during silence 9.2 - 12.7s -->
+          ${(thinkP > 0 && slashP <= 0.01) ? `
+            <text x="122" y="582" fill="${C.gold}" font-size="24" font-weight="600" opacity="${(0.55 + 0.45 * pulse).toFixed(3)}">
+              Is that really why?
+            </text>
+          ` : ""}
+
+          <!-- Diagonal strike-through at 12.80s -->
+          ${slashP > 0.01 ? `
+            <line x1="114" y1="520" x2="${lerp(114, 960, slashP).toFixed(1)}" y2="514" stroke="${C.coral}" stroke-width="7" stroke-linecap="round"/>
+          ` : ""}
+        </g>
+        ` : ""}
+
+        <!-- NOT QUITE stamp -->
+        ${t >= 12.75 ? `
+        <g transform="translate(640, 444) scale(${lerp(0.65, 1.0, clamp(notQuiteP)).toFixed(3)})" opacity="${clamp(notQuiteP).toFixed(3)}" filter="url(#softShadow)">
+          <rect x="-195" y="-52" width="390" height="104" rx="22" fill="${C.coral}" stroke="${C.cream}" stroke-width="3"/>
+          <text x="0" y="18" text-anchor="middle" fill="#12110F" font-size="52" font-weight="900" letter-spacing="2">NOT QUITE.</text>
+        </g>
+        ` : ""}
+      </g>
+    `;
+  }
+
+  // =========================================================================
+  // ACT 2: 13.70 - 21.75s — INTEREST RATES & THE BRASS BALANCE BEAM
+  // =========================================================================
+  function renderAct2(t) {
+    if (t < 13.55 || t > 22.15) return "";
+    const actAlpha = fadeInOut(t, 13.65, 14.20, 21.35, 22.05);
+    if (actAlpha <= 0.001) return "";
+
+    const headP = easeOutCubic(lin(t, 13.85, 15.60));
+    const beamInP = easeOutCubic(lin(t, 14.30, 15.60));
+
+    // Rupee side grows heavy at 16.60s; Dollar side appears lighter at 18.26s
+    const rupeeGrowP = easeOutCubic(lin(t, 16.60, 17.90));
+    const dollarGrowP = easeOutCubic(lin(t, 18.20, 19.15));
+
+    // Forward rate evens it out at 19.64 - 21.15s
+    const levelP = easeInOutCubic(lin(t, 19.64, 21.05));
+
+    // Beam angle: tilts left (-11 deg) when Rupee pays more, then levels to 0 deg!
+    const tiltDeg = lerp(0, -11.5, rupeeGrowP) * (1 - levelP);
+
+    const rupeeBarH = lerp(18, 168, rupeeGrowP);
+    const dollarBarH = lerp(18, 102, dollarGrowP);
+    const fwdWeightP = easeOutBack(lin(t, 19.55, 20.45));
+
+    return `
+      <g opacity="${actAlpha.toFixed(3)}">
+        <circle cx="420" cy="400" r="240" fill="url(#glowGold)" opacity="${(0.55 * rupeeGrowP).toFixed(3)}"/>
+        <circle cx="860" cy="400" r="220" fill="url(#glowTeal)" opacity="${(0.45 * dollarGrowP).toFixed(3)}"/>
+
+        <!-- Headline -->
+        <g opacity="${headP.toFixed(3)}" transform="translate(0, ${lerp(20, 0, headP).toFixed(1)})">
+          <text x="640" y="96" text-anchor="middle" fill="${C.cream}" font-size="48" font-weight="800">
+            The premium comes from <tspan fill="${C.gold}">interest rates</tspan>.
+          </text>
+        </g>
+
+        <!-- Fulcrum & Brass Balance Beam -->
+        <g opacity="${beamInP.toFixed(3)}" filter="url(#softShadow)">
+          <!-- Center pedestal -->
+          <polygon points="640,468 598,556 682,556" fill="url(#brassBeam)"/>
+          <rect x="556" y="556" width="168" height="20" rx="10" fill="${C.brassDark}"/>
+          <circle cx="640" cy="466" r="14" fill="${C.goldLight}" stroke="${C.brassDark}" stroke-width="4"/>
+
+          <!-- Rotating beam group -->
+          <g transform="translate(640, 466) rotate(${tiltDeg.toFixed(2)})">
+            <!-- Beam bar -->
+            <rect x="-330" y="-10" width="660" height="20" rx="10" fill="url(#brassBeam)"/>
+
+            <!-- LEFT PAN: RUPEE DEPOSITS -->
+            <g transform="translate(-250, -10)">
+              <rect x="-118" y="-12" width="236" height="12" rx="6" fill="${C.brass}"/>
+              <!-- Growing gold cylinder/bar -->
+              <rect x="-86" y="${(-14 - rupeeBarH).toFixed(1)}" width="172" height="${rupeeBarH.toFixed(1)}" rx="16" fill="url(#rupeeFill)" opacity="${clamp(rupeeGrowP * 1.4).toFixed(3)}"/>
+              <text x="0" y="${(-36 - rupeeBarH * 0.55).toFixed(1)}" text-anchor="middle" fill="#18140C" font-size="38" font-weight="900" opacity="${easeOutCubic(lin(t, 16.9, 17.6)).toFixed(3)}">₹ PAYS</text>
+              <text x="0" y="${(2 - rupeeBarH * 0.55).toFixed(1)}" text-anchor="middle" fill="#18140C" font-size="34" font-weight="900" opacity="${easeOutCubic(lin(t, 17.2, 17.9)).toFixed(3)}">MORE</text>
+              <text x="0" y="52" text-anchor="middle" fill="${C.goldLight}" font-size="28" font-weight="800" opacity="${rupeeGrowP.toFixed(3)}">RUPEE DEPOSITS</text>
+            </g>
+
+            <!-- RIGHT PAN: DOLLAR DEPOSITS + FORWARD COUNTERWEIGHT -->
+            <g transform="translate(250, -10)">
+              <rect x="-118" y="-12" width="236" height="12" rx="6" fill="${C.brass}"/>
+              <!-- Shorter teal bar -->
+              <rect x="-86" y="${(-14 - dollarBarH).toFixed(1)}" width="172" height="${dollarBarH.toFixed(1)}" rx="16" fill="url(#dollarFill)" opacity="${clamp(dollarGrowP * 1.4).toFixed(3)}"/>
+              <text x="0" y="${(-44).toFixed(1)}" text-anchor="middle" fill="#0B221D" font-size="34" font-weight="900" opacity="${easeOutCubic(lin(t, 18.4, 19.0)).toFixed(3)}">$ LESS</text>
+
+              <!-- Forward Rate counterweight drops onto right bar to match height! -->
+              ${t >= 19.50 ? `
+                <g transform="translate(0, ${lerp(-120, 0, clamp(fwdWeightP)).toFixed(1)})" opacity="${clamp(fwdWeightP).toFixed(3)}">
+                  <rect x="-116" y="${(-14 - 168).toFixed(1)}" width="232" height="62" rx="14" fill="${C.cardBg2}" stroke="${C.goldLight}" stroke-width="3"/>
+                  <text x="0" y="${(-14 - 168 + 39).toFixed(1)}" text-anchor="middle" fill="${C.goldLight}" font-size="22" font-weight="900" letter-spacing="1.2">FORWARD RATE</text>
+                </g>
+              ` : ""}
+
+              <text x="0" y="52" text-anchor="middle" fill="${C.tealLight}" font-size="28" font-weight="800" opacity="${dollarGrowP.toFixed(3)}">DOLLAR DEPOSITS</text>
+            </g>
+          </g>
+        </g>
+
+        <!-- Bottom punchline when balanced -->
+        ${t >= 19.60 ? `
+        <g opacity="${easeOutCubic(lin(t, 19.65, 20.60)).toFixed(3)}">
+          <rect x="340" y="608" width="600" height="64" rx="32" fill="${C.goldDeep}" stroke="${C.gold}" stroke-width="2"/>
+          <text x="640" y="650" text-anchor="middle" fill="${C.goldLight}" font-size="30" font-weight="800">
+            The forward rate evens that out.
+          </text>
+        </g>
+        ` : ""}
+      </g>
+    `;
+  }
+
+  // =========================================================================
+  // ACT 3: 21.65 - 37.35s — THE FREE-MONEY DOOR (THE "OH, THAT'S WHY" MOMENT)
+  // =========================================================================
+  function renderAct3(t) {
+    if (t < 21.55 || t > 37.65) return "";
+    const actAlpha = fadeInOut(t, 21.65, 22.15, 36.95, 37.55);
+    if (actAlpha <= 0.001) return "";
+
+    const step1P = easeOutBack(lin(t, 21.85, 23.60));      // Borrow $ at 4.5%
+    const arrowTopP = easeOutCubic(lin(t, 24.35, 25.45));  // Change to ₹
+    const step2P = easeOutBack(lin(t, 25.25, 26.80));      // Earn ₹ at 6.5%
+    const arrowBotP = easeOutCubic(lin(t, 27.44, 28.90));  // Change back same rate
+    const freeDoorP = easeOutBack(lin(t, 29.45, 30.65));   // 2% FREE open door!
+
+    // "The premium closes that door." at 31.48 - 33.14s
+    const slamP = easeInOutCubic(lin(t, 31.48, 32.85));
+    const boltP = easeOutBack(lin(t, 32.65, 33.25));
+
+    // "Buying dollars back costs more, and eats the 2%." at 33.66 - 37.08s
+    const eatP = easeInOutCubic(lin(t, 34.40, 36.65));
+
+    // Door panels slide shut from sides toward center x=640
+    const leftDoorX = lerp(494, 540, slamP);
+    const rightDoorX = lerp(786, 640, slamP);
+    const doorW = lerp(0, 100, slamP);
+
+    const remainingBarW = lerp(340, 0, eatP);
+
+    return `
+      <g opacity="${actAlpha.toFixed(3)}">
+        <!-- Emerald glow while free-money door is open; shifts to gold when shut -->
+        <circle cx="640" cy="340" r="240" fill="url(#glowEmerald)" opacity="${((1 - slamP) * 0.8 * clamp(freeDoorP)).toFixed(3)}"/>
+        <circle cx="640" cy="340" r="240" fill="url(#glowGold)" opacity="${(slamP * 0.65).toFixed(3)}"/>
+
+        <!-- Top caption strip -->
+        <text x="640" y="76" text-anchor="middle" fill="${slamP > 0.4 ? C.goldLight : C.creamSoft}" font-size="28" font-weight="800" letter-spacing="1.6">
+          ${slamP > 0.4 ? "THE PREMIUM CLOSES THAT DOOR" : "WHAT IF THE RATE STAYED THE SAME?"}
+        </text>
+
+        <!-- LEFT NODE: BORROW DOLLARS 4.5% -->
+        <g opacity="${clamp(step1P).toFixed(3)}" transform="translate(${lerp(-40, 0, clamp(step1P)).toFixed(1)}, 0)" filter="url(#softShadow)">
+          <rect x="76" y="168" width="336" height="232" rx="26" fill="${C.tealDeep}" stroke="${C.teal}" stroke-width="3"/>
+          <text x="244" y="226" text-anchor="middle" fill="${C.tealLight}" font-size="26" font-weight="800" letter-spacing="1.5">BORROW DOLLARS</text>
+          <text x="244" y="330" text-anchor="middle" fill="${C.cream}" font-size="84" font-weight="900">4.5%</text>
+        </g>
+
+        <!-- TOP ARROW: CHANGE TO RUPEES -->
+        <g opacity="${arrowTopP.toFixed(3)}">
+          <line x1="428" y1="216" x2="${lerp(428, 842, arrowTopP).toFixed(1)}" y2="216" stroke="${C.gold}" stroke-width="6" stroke-linecap="round"/>
+          ${arrowTopP > 0.85 ? `<polygon points="854,216 832,202 832,230" fill="${C.gold}"/>` : ""}
+          <rect x="526" y="164" width="228" height="40" rx="20" fill="${C.cardBg2}" stroke="${C.gold}" stroke-width="1.5"/>
+          <text x="640" y="191" text-anchor="middle" fill="${C.goldLight}" font-size="21" font-weight="800">CHANGE TO ₹</text>
+        </g>
+
+        <!-- RIGHT NODE: EARN RUPEES 6.5% -->
+        <g opacity="${clamp(step2P).toFixed(3)}" transform="translate(${lerp(40, 0, clamp(step2P)).toFixed(1)}, 0)" filter="url(#softShadow)">
+          <rect x="868" y="168" width="336" height="232" rx="26" fill="${C.goldDeep}" stroke="${C.gold}" stroke-width="3"/>
+          <text x="1036" y="226" text-anchor="middle" fill="${C.goldLight}" font-size="26" font-weight="800" letter-spacing="1.5">EARN RUPEES</text>
+          <text x="1036" y="330" text-anchor="middle" fill="${C.cream}" font-size="84" font-weight="900">6.5%</text>
+        </g>
+
+        <!-- CENTER VAULT DOORWAY: +2% FREE -> SLAMS SHUT! -->
+        ${t >= 29.40 ? `
+        <g opacity="${clamp(freeDoorP).toFixed(3)}" filter="url(#softShadow)">
+          <!-- Doorway frame -->
+          <rect x="530" y="246" width="220" height="176" rx="20" fill="${C.emeraldDeep}" stroke="${slamP > 0.5 ? C.gold : C.emerald}" stroke-width="4"/>
+          <!-- Glowing 2% FREE interior -->
+          <text x="640" y="336" text-anchor="middle" fill="${C.emerald}" font-size="66" font-weight="900">2%</text>
+          <text x="640" y="384" text-anchor="middle" fill="${C.cream}" font-size="28" font-weight="800" letter-spacing="2">FREE</text>
+
+          <!-- Sliding Vault Doors (close at 31.48 - 32.85s) -->
+          ${slamP > 0.01 ? `
+            <rect x="534" y="250" width="${(106 * slamP).toFixed(1)}" height="168" rx="12" fill="url(#vaultDoorGrad)" stroke="${C.brass}" stroke-width="2.5"/>
+            <rect x="${(746 - 106 * slamP).toFixed(1)}" y="250" width="${(106 * slamP).toFixed(1)}" height="168" rx="12" fill="url(#vaultDoorGrad)" stroke="${C.brass}" stroke-width="2.5"/>
+          ` : ""}
+
+          <!-- Brass Lock / Bolt badge when closed -->
+          ${boltP > 0.05 ? `
+            <g transform="translate(640, 334) scale(${clamp(boltP).toFixed(3)})">
+              <rect x="-92" y="-34" width="184" height="68" rx="16" fill="${C.gold}" stroke="#12110F" stroke-width="3"/>
+              <text x="0" y="10" text-anchor="middle" fill="#12110F" font-size="28" font-weight="900" letter-spacing="1.5">DOOR SHUT</text>
+            </g>
+          ` : ""}
+        </g>
+        ` : ""}
+
+        <!-- BOTTOM RETURN ARROW: SAME RATE -> COSTS MORE -->
+        <g opacity="${arrowBotP.toFixed(3)}">
+          <path d="M 1036 414 L 1036 488 L 244 488 L 244 414" fill="none" stroke="${t >= 33.66 ? C.gold : C.emerald}" stroke-width="6" stroke-dasharray="1050" stroke-dashoffset="${((1 - arrowBotP) * 1050).toFixed(1)}" stroke-linecap="round" stroke-linejoin="round"/>
+          ${arrowBotP > 0.9 ? `<polygon points="244,404 230,426 258,426" fill="${t >= 33.66 ? C.gold : C.emerald}"/>` : ""}
+
+          <rect x="442" y="458" width="396" height="58" rx="29" fill="${C.cardBg2}" stroke="${t >= 33.66 ? C.gold : C.emerald}" stroke-width="2.5"/>
+          <text x="640" y="497" text-anchor="middle" fill="${t >= 33.66 ? C.goldLight : C.emerald}" font-size="26" font-weight="800">
+            ${t >= 33.66 ? "BUYING $ BACK COSTS MORE" : "CHANGE BACK AT SAME RATE"}
+          </text>
+        </g>
+
+        <!-- BOTTOM BAR: PREMIUM EATS THE 2% (34.4 - 37.08s) -->
+        ${t >= 33.80 ? `
+        <g opacity="${easeOutCubic(lin(t, 33.80, 34.45)).toFixed(3)}">
+          <text x="270" y="608" text-anchor="end" fill="${C.creamSoft}" font-size="26" font-weight="700">FREE 2% GAP</text>
+          <rect x="294" y="574" width="340" height="46" rx="14" fill="#25211C" stroke="${C.cardStroke}" stroke-width="2"/>
+          ${remainingBarW > 2 ? `<rect x="294" y="574" width="${remainingBarW.toFixed(1)}" height="46" rx="14" fill="${C.emerald}"/>` : ""}
+          <!-- Gold premium bar eating from right to left -->
+          <rect x="${(294 + remainingBarW).toFixed(1)}" y="574" width="${(340 - remainingBarW).toFixed(1)}" height="46" rx="14" fill="${C.gold}" opacity="0.9"/>
+          <text x="664" y="608" fill="${C.goldLight}" font-size="28" font-weight="800">
+            ${eatP > 0.78 ? "Eaten by the forward premium." : "Forward premium eats the 2%…"}
+          </text>
+        </g>
+        ` : ""}
+      </g>
+    `;
+  }
+
+  // =========================================================================
+  // ACT 4: 37.35 - 64.45s — 3-MONTH SETUP & QUARTER-YEAR GROWTH FACTORS
+  // =========================================================================
+  function renderAct4(t) {
+    if (t < 37.15 || t > 64.65) return "";
+    const actAlpha = fadeInOut(t, 37.25, 37.85, 63.90, 64.50);
+    if (actAlpha <= 0.001) return "";
+
+    const spotP = easeOutBack(lin(t, 38.45, 39.40));
+    const rRateP = easeOutBack(lin(t, 40.35, 41.60));
+    const dRateP = easeOutBack(lin(t, 42.80, 43.75));
+    const tenP = easeOutBack(lin(t, 44.45, 45.20));
+
+    // Quarter year badge at 45.42 - 47.48s
+    const qtrP = easeOutCubic(lin(t, 45.45, 46.90));
+
+    // Left card: Rupee growth
+    const rCardP = easeOutCubic(lin(t, 47.60, 48.60));
+    const rPctP = easeOutBack(lin(t, 49.95, 51.00));
+    const rGrowP = easeOutBack(lin(t, 52.50, 54.40));
+
+    // Right card: Dollar growth
+    const dCardP = easeOutCubic(lin(t, 56.25, 57.30));
+    const dPctP = easeOutBack(lin(t, 58.45, 59.45));
+    const dGrowP = easeOutBack(lin(t, 60.70, 62.30));
+
+    return `
+      <g opacity="${actAlpha.toFixed(3)}">
+        <!-- Top Givens Strip (big phone-readable pills) -->
+        <g filter="url(#softShadow)">
+          <!-- SPOT 85.60 -->
+          <g opacity="${clamp(spotP).toFixed(3)}" transform="translate(0, ${lerp(-20, 0, clamp(spotP)).toFixed(1)})">
+            <rect x="64" y="48" width="286" height="92" rx="20" fill="${C.cardBg2}" stroke="${C.creamSoft}" stroke-width="2.5"/>
+            <text x="207" y="82" text-anchor="middle" fill="${C.creamSoft}" font-size="20" font-weight="700" letter-spacing="1.6">SPOT</text>
+            <text x="207" y="126" text-anchor="middle" fill="${C.cream}" font-size="42" font-weight="900">85.60</text>
+          </g>
+
+          <!-- RUPEE 6.5% -->
+          <g opacity="${clamp(rRateP).toFixed(3)}" transform="translate(0, ${lerp(-20, 0, clamp(rRateP)).toFixed(1)})">
+            <rect x="374" y="48" width="268" height="92" rx="20" fill="${C.goldDeep}" stroke="${C.gold}" stroke-width="2.5"/>
+            <text x="508" y="82" text-anchor="middle" fill="${C.goldLight}" font-size="20" font-weight="700" letter-spacing="1.6">RUPEE RATE</text>
+            <text x="508" y="126" text-anchor="middle" fill="${C.cream}" font-size="42" font-weight="900">6.5%</text>
+          </g>
+
+          <!-- DOLLAR 4.5% -->
+          <g opacity="${clamp(dRateP).toFixed(3)}" transform="translate(0, ${lerp(-20, 0, clamp(dRateP)).toFixed(1)})">
+            <rect x="666" y="48" width="268" height="92" rx="20" fill="${C.tealDeep}" stroke="${C.teal}" stroke-width="2.5"/>
+            <text x="800" y="82" text-anchor="middle" fill="${C.tealLight}" font-size="20" font-weight="700" letter-spacing="1.6">DOLLAR RATE</text>
+            <text x="800" y="126" text-anchor="middle" fill="${C.cream}" font-size="42" font-weight="900">4.5%</text>
+          </g>
+
+          <!-- 3 MONTHS -->
+          <g opacity="${clamp(tenP).toFixed(3)}" transform="translate(0, ${lerp(-20, 0, clamp(tenP)).toFixed(1)})">
+            <rect x="958" y="48" width="258" height="92" rx="20" fill="${C.cardBg2}" stroke="${C.brass}" stroke-width="2.5"/>
+            <text x="1087" y="82" text-anchor="middle" fill="${C.gold}" font-size="20" font-weight="700" letter-spacing="1.6">TENOR</text>
+            <text x="1087" y="126" text-anchor="middle" fill="${C.cream}" font-size="36" font-weight="900">3 MONTHS</text>
+          </g>
+        </g>
+
+        <!-- Quarter-Year Visual Pill (45.45s) -->
+        ${t >= 45.40 ? `
+        <g opacity="${qtrP.toFixed(3)}" transform="translate(0, ${lerp(18, 0, qtrP).toFixed(1)})">
+          <rect x="372" y="170" width="536" height="66" rx="33" fill="${C.cardBg}" stroke="${C.brass}" stroke-width="2"/>
+          <!-- Mini quarter-circle pie -->
+          <g transform="translate(422, 203)">
+            <circle cx="0" cy="0" r="20" fill="#2D2923" stroke="${C.muted}" stroke-width="1.5"/>
+            <path d="M 0 0 L 0 -20 A 20 20 0 0 1 20 0 Z" fill="${C.gold}"/>
+          </g>
+          <text x="660" y="214" text-anchor="middle" fill="${C.cream}" font-size="30" font-weight="800">
+            3 months = <tspan fill="${C.goldLight}">a quarter year</tspan>
+          </text>
+        </g>
+        ` : ""}
+
+        <!-- LEFT CARD: RUPEE GROWTH -->
+        ${t >= 47.55 ? `
+        <g opacity="${rCardP.toFixed(3)}" transform="translate(0, ${lerp(28, 0, rCardP).toFixed(1)})" filter="url(#softShadow)">
+          <rect x="64" y="268" width="552" height="388" rx="28" fill="${C.cardBg}" stroke="${C.gold}" stroke-width="3"/>
+          <rect x="96" y="298" width="236" height="40" rx="20" fill="${C.goldDeep}"/>
+          <text x="214" y="325" text-anchor="middle" fill="${C.goldLight}" font-size="22" font-weight="800" letter-spacing="1.4">RUPEE GROWTH</text>
+
+          <text x="96" y="408" fill="${C.creamSoft}" font-size="34" font-weight="700">
+            Quarter of <tspan fill="${C.goldLight}" font-weight="800">6.5%</tspan>
+          </text>
+          <text x="96" y="468" fill="${C.gold}" font-size="52" font-weight="900" opacity="${clamp(rPctP).toFixed(3)}">
+            = 1.625%
+          </text>
+
+          <line x1="96" y1="504" x2="584" y2="504" stroke="${C.cardStroke}" stroke-width="2"/>
+
+          <g opacity="${clamp(rGrowP).toFixed(3)}" transform="translate(0, ${lerp(18, 0, clamp(rGrowP)).toFixed(1)})">
+            <text x="96" y="556" fill="${C.creamSoft}" font-size="28" font-weight="700">1 rupee grows to</text>
+            <text x="96" y="626" fill="${C.goldLight}" font-size="68" font-weight="900">1.01625</text>
+          </g>
+        </g>
+        ` : ""}
+
+        <!-- RIGHT CARD: DOLLAR GROWTH -->
+        ${t >= 56.20 ? `
+        <g opacity="${dCardP.toFixed(3)}" transform="translate(0, ${lerp(28, 0, dCardP).toFixed(1)})" filter="url(#softShadow)">
+          <rect x="664" y="268" width="552" height="388" rx="28" fill="${C.cardBg}" stroke="${C.teal}" stroke-width="3"/>
+          <rect x="696" y="298" width="246" height="40" rx="20" fill="${C.tealDeep}"/>
+          <text x="819" y="325" text-anchor="middle" fill="${C.tealLight}" font-size="22" font-weight="800" letter-spacing="1.4">DOLLAR GROWTH</text>
+
+          <text x="696" y="408" fill="${C.creamSoft}" font-size="34" font-weight="700">
+            Quarter of <tspan fill="${C.tealLight}" font-weight="800">4.5%</tspan>
+          </text>
+          <text x="696" y="468" fill="${C.teal}" font-size="52" font-weight="900" opacity="${clamp(dPctP).toFixed(3)}">
+            = 1.125%
+          </text>
+
+          <line x1="696" y1="504" x2="1184" y2="504" stroke="${C.cardStroke}" stroke-width="2"/>
+
+          <g opacity="${clamp(dGrowP).toFixed(3)}" transform="translate(0, ${lerp(18, 0, clamp(dGrowP)).toFixed(1)})">
+            <text x="696" y="556" fill="${C.creamSoft}" font-size="28" font-weight="700">1 dollar grows to</text>
+            <text x="696" y="626" fill="${C.tealLight}" font-size="68" font-weight="900">1.01125</text>
+          </g>
+        </g>
+        ` : ""}
+      </g>
+    `;
+  }
+
+  // =========================================================================
+  // ACT 5: 64.40 - 89.70s — THE FORMULA, 10s WAIT (NO SPOILER!), AND 86.0232
+  // =========================================================================
+  function renderAct5(t) {
+    if (t < 64.25 || t > 89.95) return "";
+    const actAlpha = fadeInOut(t, 64.35, 64.85, 89.20, 89.80);
+    if (actAlpha <= 0.001) return "";
+
+    // Word-by-word formula (64.44 - 68.98s)
+    const fFwdP = easeOutCubic(lin(t, 64.44, 65.10));
+    const fSpotP = easeOutCubic(lin(t, 65.25, 65.80));
+    const fNumP = easeOutCubic(lin(t, 66.20, 67.05));
+    const fDenP = easeOutCubic(lin(t, 67.20, 68.60));
+
+    // Calculation strip (69.32 - 76.84s)
+    const nSpotP = easeOutBack(lin(t, 69.32, 70.10));
+    const nMulP = easeOutBack(lin(t, 70.60, 71.70));
+    const nDivP = easeOutBack(lin(t, 73.10, 74.60));
+    const nEqP = easeOutCubic(lin(t, 76.00, 76.60));
+
+    // STRICT RULE 4: 76.84 to 86.84s = 10-second hold. ZERO answer before 86.84s!
+    const inWait = (t >= 76.65 && t < 86.84);
+    const waitFrac = clamp(lin(t, 76.84, 86.84));
+    const revealAnswer = (t >= 86.84);
+    const ansP = easeOutBack(lin(t, 86.84, 87.55));
+
+    // Circular progress ring circumference (r=54 => C = 339.29)
+    const ringC = 2 * Math.PI * 54;
+    const ringDashOffset = ringC * (1 - waitFrac);
+
+    return `
+      <g opacity="${actAlpha.toFixed(3)}">
+        ${revealAnswer ? `<circle cx="980" cy="485" r="240" fill="url(#glowGold)" opacity="${(0.85 * clamp(ansP)).toFixed(3)}"/>` : ""}
+
+        <!-- TOP: CLEAN VISUAL FORMULA CARD -->
+        <g filter="url(#softShadow)">
+          <rect x="88" y="58" width="1104" height="214" rx="28" fill="${C.cardBg}" stroke="${C.cardStroke}" stroke-width="2.5"/>
+
+          <text x="150" y="182" fill="${C.cream}" font-size="48" font-weight="900" opacity="${fFwdP.toFixed(3)}">Forward  =</text>
+          <text x="454" y="182" fill="${C.cream}" font-size="48" font-weight="900" opacity="${fSpotP.toFixed(3)}">Spot  ×</text>
+
+          <!-- Fraction bar -->
+          <g opacity="${fNumP.toFixed(3)}">
+            <text x="895" y="140" text-anchor="middle" fill="${C.goldLight}" font-size="44" font-weight="900">Rupee growth</text>
+          </g>
+          <line x1="690" y1="166" x2="1100" y2="166" stroke="${C.creamSoft}" stroke-width="4" opacity="${fDenP.toFixed(3)}"/>
+          <g opacity="${fDenP.toFixed(3)}">
+            <text x="895" y="222" text-anchor="middle" fill="${C.tealLight}" font-size="44" font-weight="900">Dollar growth</text>
+          </g>
+        </g>
+
+        <!-- BOTTOM: TACTILE PHONE-SCALE CALCULATION -->
+        ${t >= 69.25 ? `
+        <g filter="url(#softShadow)">
+          <rect x="88" y="324" width="1104" height="320" rx="30" fill="${C.cardBg2}" stroke="${revealAnswer ? C.gold : C.brassDark}" stroke-width="3"/>
+
+          <!-- 85.6 -->
+          <text x="148" y="502" fill="${C.cream}" font-size="68" font-weight="900" opacity="${clamp(nSpotP).toFixed(3)}">85.6</text>
+
+          <!-- × 1.01625 / 1.01125 -->
+          <text x="326" y="502" fill="${C.creamSoft}" font-size="56" font-weight="800" opacity="${clamp(nMulP).toFixed(3)}">×</text>
+
+          <g opacity="${clamp(nMulP).toFixed(3)}">
+            <text x="536" y="454" text-anchor="middle" fill="${C.goldLight}" font-size="60" font-weight="900">1.01625</text>
+          </g>
+          <line x1="392" y1="484" x2="680" y2="484" stroke="${C.creamSoft}" stroke-width="4.5" opacity="${clamp(nDivP).toFixed(3)}"/>
+          <g opacity="${clamp(nDivP).toFixed(3)}">
+            <text x="536" y="556" text-anchor="middle" fill="${C.tealLight}" font-size="60" font-weight="900">1.01125</text>
+          </g>
+
+          <!-- = -->
+          <text x="726" y="502" fill="${C.cream}" font-size="68" font-weight="900" opacity="${nEqP.toFixed(3)}">=</text>
+
+          <!-- 10-SECOND HOLD (76.84 - 86.84s): NO ANSWER EARLY! -->
+          ${inWait ? `
+          <g transform="translate(972, 484)">
+            <rect x="-170" y="-114" width="340" height="228" rx="24" fill="${C.cardBg}" stroke="${C.brass}" stroke-width="2.5"/>
+            <!-- Calm sweeping brass ring (zero unvoiced numbers) -->
+            <circle cx="0" cy="-18" r="54" fill="none" stroke="#302B24" stroke-width="8"/>
+            <circle cx="0" cy="-18" r="54" fill="none" stroke="${C.gold}" stroke-width="8"
+                    stroke-dasharray="${ringC.toFixed(2)}" stroke-dashoffset="${ringDashOffset.toFixed(2)}"
+                    stroke-linecap="round" transform="rotate(-90 0 -18)"/>
+            <text x="0" y="-2" text-anchor="middle" fill="${C.goldLight}" font-size="48" font-weight="900">?</text>
+            <text x="0" y="76" text-anchor="middle" fill="${C.creamSoft}" font-size="24" font-weight="700" letter-spacing="0.8">Try it yourself…</text>
+          </g>
+          ` : ""}
+
+          <!-- ANSWER REVEAL STRICTLY AT t >= 86.84s -->
+          ${revealAnswer ? `
+          <g transform="translate(972, 484) scale(${lerp(0.72, 1.0, clamp(ansP)).toFixed(3)})" opacity="${clamp(ansP).toFixed(3)}">
+            <rect x="-176" y="-86" width="352" height="172" rx="24" fill="${C.gold}" stroke="${C.cream}" stroke-width="3"/>
+            <text x="0" y="24" text-anchor="middle" fill="#12110F" font-size="68" font-weight="900">86.0232</text>
+          </g>
+          ` : ""}
+        </g>
+        ` : ""}
+      </g>
+    `;
+  }
+
+  // =========================================================================
+  // ACT 6: 89.70 - 115.05s — SAME HABIT FOR 6 MONTHS (SPEED DRILL)
+  // =========================================================================
+  function renderAct6(t) {
+    if (t < 89.65 || t > 115.20) return "";
+    const actAlpha = fadeInOut(t, 89.75, 90.30, 114.55, 115.10);
+    if (actAlpha <= 0.001) return "";
+
+    const headP = easeOutCubic(lin(t, 89.75, 91.50));
+    const scaleRuleP = easeOutBack(lin(t, 92.60, 96.40));
+
+    const spotP = easeOutBack(lin(t, 97.54, 98.90));
+    const inYrP = easeOutBack(lin(t, 99.50, 101.00));
+    const usYrP = easeOutBack(lin(t, 101.80, 102.95));
+
+    // Scale to 6 months: 3% (104.44s) and 1% (105.44s)
+    const in6mP = easeOutBack(lin(t, 104.10, 104.95));
+    const us6mP = easeOutBack(lin(t, 105.25, 106.05));
+
+    // Equation line: 85.85 × 1.03 ÷ 1.01 = 87.55
+    const eqSpotP = easeOutCubic(lin(t, 106.40, 107.40));
+    const eqMulP = easeOutCubic(lin(t, 107.80, 109.10));
+    const eqDivP = easeOutCubic(lin(t, 109.60, 111.20));
+    const eqSignP = easeOutCubic(lin(t, 111.88, 112.40));
+    const eqAnsP = easeOutBack(lin(t, 112.64, 113.55)); // Strictly at 112.64s!
+
+    return `
+      <g opacity="${actAlpha.toFixed(3)}">
+        ${t >= 112.64 ? `<circle cx="1040" cy="548" r="210" fill="url(#glowGold)" opacity="${(0.75 * clamp(eqAnsP)).toFixed(3)}"/>` : ""}
+
+        <!-- Header + Scaling Habit Rule -->
+        <g opacity="${headP.toFixed(3)}">
+          <text x="80" y="92" fill="${C.cream}" font-size="44" font-weight="900">Same habit · <tspan fill="${C.goldLight}">6 months</tspan></text>
+        </g>
+        <g opacity="${clamp(scaleRuleP).toFixed(3)}" transform="translate(${lerp(30, 0, clamp(scaleRuleP)).toFixed(1)}, 0)">
+          <rect x="646" y="42" width="554" height="72" rx="36" fill="${C.cardBg2}" stroke="${C.brass}" stroke-width="2.5"/>
+          <text x="923" y="88" text-anchor="middle" fill="${C.cream}" font-size="28" font-weight="800">
+            Per-annum  ×  <tspan fill="${C.goldLight}">months / 12</tspan>
+          </text>
+        </g>
+
+        <!-- MIDDLE ROW: SPOT + INDIA + US -->
+        <g filter="url(#softShadow)">
+          <!-- SPOT 85.85 -->
+          <g opacity="${clamp(spotP).toFixed(3)}" transform="translate(0, ${lerp(20, 0, clamp(spotP)).toFixed(1)})">
+            <rect x="80" y="154" width="280" height="222" rx="26" fill="${C.cardBg}" stroke="${C.creamSoft}" stroke-width="2.5"/>
+            <text x="220" y="214" text-anchor="middle" fill="${C.creamSoft}" font-size="24" font-weight="800" letter-spacing="1.6">SPOT</text>
+            <text x="220" y="308" text-anchor="middle" fill="${C.cream}" font-size="68" font-weight="900">85.85</text>
+          </g>
+
+          <!-- INDIA: 6%/yr -> 3% -->
+          <g opacity="${clamp(inYrP).toFixed(3)}" transform="translate(0, ${lerp(20, 0, clamp(inYrP)).toFixed(1)})">
+            <rect x="392" y="154" width="388" height="222" rx="26" fill="${C.goldDeep}" stroke="${C.gold}" stroke-width="3"/>
+            <text x="586" y="206" text-anchor="middle" fill="${C.goldLight}" font-size="24" font-weight="800" letter-spacing="1.6">INDIA (₹)</text>
+            <text x="488" y="302" text-anchor="middle" fill="${C.creamSoft}" font-size="46" font-weight="800">6% / yr</text>
+            <g opacity="${clamp(in6mP).toFixed(3)}">
+              <text x="598" y="300" text-anchor="middle" fill="${C.gold}" font-size="40" font-weight="900">→</text>
+              <text x="692" y="310" text-anchor="middle" fill="${C.goldLight}" font-size="64" font-weight="900">3%</text>
+              <text x="692" y="352" text-anchor="middle" fill="${C.creamSoft}" font-size="22" font-weight="700">6 months</text>
+            </g>
+          </g>
+
+          <!-- US: 2%/yr -> 1% -->
+          <g opacity="${clamp(usYrP).toFixed(3)}" transform="translate(0, ${lerp(20, 0, clamp(usYrP)).toFixed(1)})">
+            <rect x="812" y="154" width="388" height="222" rx="26" fill="${C.tealDeep}" stroke="${C.teal}" stroke-width="3"/>
+            <text x="1006" y="206" text-anchor="middle" fill="${C.tealLight}" font-size="24" font-weight="800" letter-spacing="1.6">US ($)</text>
+            <text x="908" y="302" text-anchor="middle" fill="${C.creamSoft}" font-size="46" font-weight="800">2% / yr</text>
+            <g opacity="${clamp(us6mP).toFixed(3)}">
+              <text x="1018" y="300" text-anchor="middle" fill="${C.teal}" font-size="40" font-weight="900">→</text>
+              <text x="1112" y="310" text-anchor="middle" fill="${C.tealLight}" font-size="64" font-weight="900">1%</text>
+              <text x="1112" y="352" text-anchor="middle" fill="${C.creamSoft}" font-size="22" font-weight="700">6 months</text>
+            </g>
+          </g>
+        </g>
+
+        <!-- BOTTOM EQUATION STRIP -->
+        ${t >= 106.35 ? `
+        <g filter="url(#softShadow)">
+          <rect x="80" y="424" width="1120" height="228" rx="28" fill="${C.cardBg2}" stroke="${t >= 112.64 ? C.gold : C.cardStroke}" stroke-width="3"/>
+
+          <text x="140" y="562" fill="${C.cream}" font-size="68" font-weight="900" opacity="${eqSpotP.toFixed(3)}">85.85</text>
+          <text x="364" y="562" fill="${C.creamSoft}" font-size="56" font-weight="800" opacity="${eqMulP.toFixed(3)}">×</text>
+
+          <!-- 1.03 / 1.01 -->
+          <text x="536" y="514" text-anchor="middle" fill="${C.goldLight}" font-size="64" font-weight="900" opacity="${eqMulP.toFixed(3)}">1.03</text>
+          <line x1="444" y1="544" x2="628" y2="544" stroke="${C.creamSoft}" stroke-width="4.5" opacity="${eqDivP.toFixed(3)}"/>
+          <text x="536" y="612" text-anchor="middle" fill="${C.tealLight}" font-size="64" font-weight="900" opacity="${eqDivP.toFixed(3)}">1.01</text>
+
+          <text x="706" y="562" fill="${C.cream}" font-size="68" font-weight="900" opacity="${eqSignP.toFixed(3)}">=</text>
+
+          ${t >= 112.64 ? `
+          <g transform="translate(972, 538) scale(${lerp(0.75, 1.0, clamp(eqAnsP)).toFixed(3)})" opacity="${clamp(eqAnsP).toFixed(3)}">
+            <rect x="-170" y="-76" width="340" height="152" rx="24" fill="${C.gold}" stroke="${C.cream}" stroke-width="3"/>
+            <text x="0" y="26" text-anchor="middle" fill="#12110F" font-size="76" font-weight="900">87.55</text>
+          </g>
+          ` : ""}
+        </g>
+        ` : ""}
+      </g>
+    `;
+  }
+
+  // =========================================================================
+  // ACT 7: 115.00 - 120.40s — TOMORROW-MORNING MEMORY ANCHOR (THE SEESAW)
+  // =========================================================================
+  function renderAct7(t) {
+    if (t < 114.95) return "";
+    const actAlpha = easeOutCubic(lin(t, 115.00, 115.55));
+
+    const dolP = easeOutBack(lin(t, 115.06, 116.05));
+    const rupP = easeOutBack(lin(t, 116.80, 117.75));
+    const hiIntP = easeOutCubic(lin(t, 117.60, 118.45));
+    const discP = easeOutBack(lin(t, 118.80, 119.65));
+
+    // Seesaw tilts smoothly: left (Dollar) UP, right (Rupee) DOWN (+10 deg)
+    const tiltDeg = lerp(0, 9.5, easeInOutCubic(lin(t, 115.30, 117.60)));
+
+    return `
+      <g opacity="${actAlpha.toFixed(3)}">
+        <circle cx="340" cy="280" r="240" fill="url(#glowTeal)" opacity="${(0.55 * clamp(dolP)).toFixed(3)}"/>
+        <circle cx="940" cy="420" r="240" fill="url(#glowGold)" opacity="${(0.55 * clamp(rupP)).toFixed(3)}"/>
+
+        <!-- Eyebrow -->
+        <text x="640" y="84" text-anchor="middle" fill="${C.gold}" font-size="24" font-weight="800" letter-spacing="2.4">REMEMBER THIS RULE</text>
+
+        <!-- Iconic Seesaw -->
+        <g filter="url(#softShadow)">
+          <!-- Fulcrum -->
+          <polygon points="640,470 594,568 686,568" fill="url(#brassBeam)"/>
+          <rect x="546" y="568" width="188" height="22" rx="11" fill="${C.brassDark}"/>
+          <circle cx="640" cy="468" r="16" fill="${C.goldLight}" stroke="${C.brassDark}" stroke-width="4"/>
+
+          <!-- Tilting Beam -->
+          <g transform="translate(640, 468) rotate(${tiltDeg.toFixed(2)})">
+            <rect x="-410" y="-12" width="820" height="24" rx="12" fill="url(#brassBeam)"/>
+
+            <!-- LEFT (HIGHER): DOLLAR AT A PREMIUM -->
+            <g transform="translate(-290, -14)" opacity="${clamp(dolP).toFixed(3)}">
+              <rect x="-175" y="-232" width="350" height="218" rx="28" fill="${C.tealDeep}" stroke="${C.teal}" stroke-width="4"/>
+              <text x="0" y="-154" text-anchor="middle" fill="${C.cream}" font-size="48" font-weight="900">DOLLAR  ↑</text>
+              <rect x="-130" y="-114" width="260" height="64" rx="18" fill="${C.teal}"/>
+              <text x="0" y="-69" text-anchor="middle" fill="#0B221D" font-size="34" font-weight="900" letter-spacing="1.5">PREMIUM</text>
+            </g>
+
+            <!-- RIGHT (LOWER): RUPEE AT A DISCOUNT -->
+            <g transform="translate(290, -14)" opacity="${clamp(rupP).toFixed(3)}">
+              <rect x="-185" y="-254" width="370" height="240" rx="28" fill="${C.goldDeep}" stroke="${C.gold}" stroke-width="4"/>
+              <text x="0" y="-184" text-anchor="middle" fill="${C.cream}" font-size="48" font-weight="900">RUPEE  ↓</text>
+              <text x="0" y="-138" text-anchor="middle" fill="${C.goldLight}" font-size="24" font-weight="800" letter-spacing="1" opacity="${hiIntP.toFixed(3)}">HIGHER INTEREST</text>
+              <g opacity="${clamp(discP).toFixed(3)}">
+                <rect x="-136" y="-108" width="272" height="64" rx="18" fill="${C.gold}"/>
+                <text x="0" y="-63" text-anchor="middle" fill="#181207" font-size="34" font-weight="900" letter-spacing="1.5">DISCOUNT</text>
+              </g>
+            </g>
+          </g>
+        </g>
+
+        <!-- Bottom crisp takeaway line -->
+        <text x="640" y="656" text-anchor="middle" fill="${C.cream}" font-size="34" font-weight="800" opacity="${clamp(discP).toFixed(3)}">
+          Higher-interest currency trades at a <tspan fill="${C.goldLight}">discount</tspan>.
+        </text>
+      </g>
+    `;
+  }
+
+  window.renderAt = function (t) {
+    const time = clamp(Number(t) || 0, 0, DURATION);
+    svg.innerHTML =
+      defsMarkup() +
+      subtleBackdrop(time) +
+      renderAct1(time) +
+      renderAct2(time) +
+      renderAct3(time) +
+      renderAct4(time) +
+      renderAct5(time) +
+      renderAct6(time) +
+      renderAct7(time);
+  };
+
+  // Render initial frame deterministically
+  window.renderAt(0);
+})();
+</script>
+</body>
+</html>
