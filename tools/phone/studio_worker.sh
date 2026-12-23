@@ -13,6 +13,7 @@ ROUTES="$WORK/routes.tsv"
 QUICK_SEC=${QUICK_SEC:-20}; HEAVY_SEC=${HEAVY_SEC:-60}; DOWN_SEC=${DOWN_SEC:-300}
 NOTIFY_COOLDOWN=${NOTIFY_COOLDOWN:-300}
 RETRY_STEP=${RETRY_STEP:-15}
+HEAVY_QUIET=${HEAVY_QUIET:-1200}; HEAVY_JOB_MAX=${HEAVY_JOB_MAX:-14400}
 RCLONE_FLAGS=(--retries 10 --low-level-retries 20 --retries-sleep 10s --contimeout 30s)
 mkdir -p "$WORK/inbox" "$WORK/logs"
 LANE=main
@@ -88,7 +89,7 @@ use_conf() {
   export RCLONE_CONFIG="$mine"
 }
 
-drive_ok() { rclone lsf "${QUEUE}pending" --max-depth 1 --retries 1 --contimeout 20s </dev/null >/dev/null 2>"$WORK/drive_err_$LANE"; }
+drive_ok() { timeout 120 rclone lsf "${QUEUE}pending" --max-depth 1 --retries 1 --contimeout 20s </dev/null >/dev/null 2>"$WORK/drive_err_$LANE"; }
 
 # Drive is tested before every round. When it refuses, the phone says so once and the lane waits; it never goes on as if the queue were empty.
 check_drive() {
@@ -222,9 +223,9 @@ run_action() {  # the job itself; sets STATUS: done, failed, or again (goes back
 
 finish() {  # log up, job out of running/
   wait_for_net
-  rclone copyto "$LOG_FILE" "${QUEUE}logs/${JOB%.json}.log" "${RCLONE_FLAGS[@]}" </dev/null 2>/dev/null
+  timeout 600 rclone copyto "$LOG_FILE" "${QUEUE}logs/${JOB%.json}.log" "${RCLONE_FLAGS[@]}" </dev/null 2>/dev/null
   local to=$STATUS; [ "$STATUS" = again ] && to=pending
-  rclone moveto "${QUEUE}running/$JOB" "${QUEUE}$to/$JOB" "${RCLONE_FLAGS[@]}" </dev/null 2>/dev/null || say "could not move $JOB to $to/"
+  timeout 600 rclone moveto "${QUEUE}running/$JOB" "${QUEUE}$to/$JOB" "${RCLONE_FLAGS[@]}" </dev/null 2>/dev/null || say "could not move $JOB to $to/"
   say "Finished $JOB -> $STATUS"
   case $STATUS in
     done) notify_phone "Studio OK: $ACTION" "${REPO:+$REPO }${SLUG:-$JOB} finished cleanly." "studio-$JOB" ;;
@@ -232,11 +233,15 @@ finish() {  # log up, job out of running/
   esac
 }
 
-one_job() { run_action; finish; }
+one_job() {
+  if [ "$LANE" = heavy ]; then touch "$WORK/beat_heavy" "$WORK/busy_heavy"; fi
+  run_action; finish
+  if [ "$LANE" = heavy ]; then rm -f "$WORK/busy_heavy"; touch "$WORK/beat_heavy"; fi
+}
 
 round() {  # one look at the queue: this lane's jobs, oldest first, caption lists last
   local f last now in mine=() late=(); in=$(mktemp -d "$WORK/inbox/$LANE.XXXXXX") || return 1
-  rclone copy "${QUEUE}pending" "$in" --include "*.json" --max-depth 1 --retries 2 </dev/null 2>/dev/null
+  timeout 300 rclone copy "${QUEUE}pending" "$in" --include "*.json" --max-depth 1 --retries 2 </dev/null 2>/dev/null
   for f in "$in"/*.json; do
     [ -f "$f" ] || continue
     ACTION=$(jq -r '.action // ""' "$f" 2>/dev/null); [ "$(lane_of "$ACTION")" = "$LANE" ] || continue
@@ -250,7 +255,7 @@ round() {  # one look at the queue: this lane's jobs, oldest first, caption list
       now=$(date +%s); last=$(cat "$WORK/last_notify_$REPO" 2>/dev/null || echo 0)
       (( now - last < NOTIFY_COOLDOWN )) && continue
     fi
-    rclone moveto "${QUEUE}pending/$JOB" "${QUEUE}running/$JOB" --retries 3 </dev/null 2>/dev/null || { say "could not claim $JOB"; continue; }
+    timeout 300 rclone moveto "${QUEUE}pending/$JOB" "${QUEUE}running/$JOB" --retries 3 </dev/null 2>/dev/null || { say "could not claim $JOB"; continue; }
     : > "$LOG_FILE"; say "Starting $JOB" | tee -a "$LOG_FILE"
     if [ "$ACTION" = gh_workflow ]; then
       # its own copy of the job file and shell: the lane goes on
@@ -265,7 +270,7 @@ round() {  # one look at the queue: this lane's jobs, oldest first, caption list
 # Jobs left in running/ by a stop or a dead phone go back to the queue. A workflow start is never repeated: it may have run (a second render).
 recover() {
   local d f j a to; d=$(mktemp -d "$WORK/inbox/recover.XXXXXX") || return 1
-  rclone copy "${QUEUE}running" "$d" --include "*.json" --retries 2 </dev/null 2>/dev/null
+  timeout 300 rclone copy "${QUEUE}running" "$d" --include "*.json" --retries 2 </dev/null 2>/dev/null
   for f in "$d"/*.json; do
     [ -f "$f" ] || continue
     j=$(basename "$f"); a=$(jq -r '.action // ""' "$f"); [ "$(lane_of "$a")" = "$LANE" ] || continue
@@ -292,11 +297,20 @@ wake_pool() {
   echo "$list" > "$WORK/pool_seen"
 }
 
-# The quick lane looks after the heavy one: Android can stop one lane alone, and then downloads wait without a word (2026-12-23: 16 hours).
+# The quick lane looks after the heavy one. On 2026-12-22 it froze between two jobs, still "running", and downloads waited 16 hours.
+# The heavy lane touches beat_heavy every round and keeps busy_heavy while a job runs. Dead, or no beat for 20 minutes (4 hours inside a job): start it again.
 # 9>&- : the new lane must not inherit this lane's lock.
 revive_heavy() {
-  alive heavy && return 0
-  say "Lane heavy had stopped; starting it again"
+  local limit=$HEAVY_QUIET age why=stopped
+  if alive heavy; then
+    [ -f "$WORK/busy_heavy" ] && limit=$HEAVY_JOB_MAX
+    age=$(( $(date +%s) - $(stat -c %Y "$WORK/beat_heavy" 2>/dev/null || date +%s) ))
+    [ "$age" -lt "$limit" ] && return 0
+    why="frozen for $((age / 60)) minutes"
+    kill -TERM -- "-$(cat "$WORK/heavy.pid")" 2>/dev/null; sleep 3; kill -KILL -- "-$(cat "$WORK/heavy.pid")" 2>/dev/null; sleep 1
+  fi
+  say "Lane heavy was $why; starting it again"
+  touch "$WORK/beat_heavy"
   setsid nohup bash "$0" _loop heavy </dev/null >> "$DAEMON_LOG" 2>&1 9>&- &
 }
 
@@ -317,12 +331,14 @@ case "${1:-start}" in
     LANE="${2:?lane}"
     exec 9>"$WORK/$LANE.lock"; flock -n 9 || { say "already running; this copy stops"; exit 0; }
     echo "$$" > "$WORK/$LANE.pid"
+    [ "$LANE" = heavy ] && { rm -f "$WORK/busy_heavy"; touch "$WORK/beat_heavy"; }
     if [ "$LANE" = quick ] && [ "$(stat -c %s "$DAEMON_LOG" 2>/dev/null || echo 0)" -gt 2000000 ]; then t=$(tail -n 2000 "$DAEMON_LOG"); echo "$t" > "$DAEMON_LOG"; fi
     say "Worker v3 online (PID $$)"
     until check_drive; do sleep "$DOWN_SEC"; done
     recover
     [ "$LANE" = quick ] && every=$QUICK_SEC || every=$HEAVY_SEC
     while true; do
+      [ "$LANE" = heavy ] && touch "$WORK/beat_heavy"
       if check_drive; then round; [ "$LANE" = quick ] && { revive_heavy; wake_pool; }; sleep "$every"; else sleep "$DOWN_SEC"; fi
     done ;;
   status)
