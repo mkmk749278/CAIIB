@@ -75,6 +75,9 @@ N020 · Shanthi points through the glass toward the branch officers working on t
 N021 · In today's knowledge era, the primary source of wealth creation is Human Capital. Human capital means the collective knowledge, skills, abilities, and experience carried inside a bank's employees. Competitors can buy the same software tomorrow, yet they cannot copy a skilled, committed team overnight.
 > 1 G: "Knowledge Era: Human Capital (Knowledge, Skills, Abilities)" glowing
 
+N021a · One short form from this knowledge era has been asked directly: ITES. It means Information Technology Enabled Services, work like call centres and back offices that lives on people and computers.
+> 1 C: "ITES = Information Technology Enabled Services"
+
 N022 · That shift in how banks value people did not happen in one leap. Management scholar Dave Ulrich and his co-authors mapped the evolution of human resources across four clear waves. To feel the difference instead of mugging up labels, let us put one single branch headache into all four waves: long customer wait times at the branch loan desk.
 > 1 M: 4-step staircase appearing beside a card "Shared Problem: Slow Branch Loan Desk"
 
@@ -118,6 +121,9 @@ N034 · Let us unpack each letter cleanly using our third memory hook. Volatilit
 
 N035 · V stands for Volatility. It means rapid, sudden, large swings in the environment, like interest rates or bond yields jumping sharply in a matter of days. The key clue is speed and size of change.
 > 1 G: quadrant V "Volatility = Speed & Size of Swings"
+
+N035a · If a question uses the word turmoil, it wants this letter. Turmoil is Volatility.
+> 1 C: "turmoil → Volatility"
 
 N036 · U stands for Uncertainty. It means lack of predictability about what will happen next, like waiting in thick fog for a pending regulatory decision or a competitor's next move. Even if you know the past, the future outcome is not yet visible.
 > 1 G: quadrant U "Uncertainty = Fog / Unpredictable Future"
@@ -165,6 +171,15 @@ N049 · Their third stop is the cheque clearing bay, and something looks odd. Fo
 
 N050 · This is the exact lesson of the famous Hawthorne Studies, led by Elton Mayo and his team in the nineteen twenties and thirties, which launched the Human Relations movement. Researchers expected lighting and pay alone to explain factory output, yet they discovered that social bonds, group belonging, supervisor attention, and employee attitudes shape productivity powerfully.
 > 1 C: thinker card "Elton Mayo & Hawthorne Studies · Human Relations & Social Bonds"
+
+N050a · Two words now sum up the whole walk. Taylor and Weber saw the organisation as a machine: rules, process, system. That is the mechanistic approach. Owen and Mayo saw people, with their feelings and their culture. That is the humanistic approach.
+> 1 S: a gear wheel "Mechanistic: process · system · rules (Taylor, Weber)" beside a group of people "Humanistic: people · culture (Owen, Mayo)"
+
+N050b · Test it. A bank wants to improve its service. One manager says, measure every step and write a stricter manual. The other says, sit with the team and find out what bothers them. Which approach is each?
+> 1 C: "Stricter manual = ? · Sit with the team = ?" · H: 5 s
+
+N050c · The manual is mechanistic. Sitting with the team is humanistic.
+> 1 C: "Manual: mechanistic · Team talk: humanistic"
 
 N051 · Mayo also pushed back against an old cynical view called the Rabble Hypothesis, which claimed that workers in a group act only out of narrow individual self-interest. The Hawthorne findings showed that people at work are deeply social beings, not isolated gears.
 > 1 N: note card "Rabble Hypothesis: narrow self-interest view rejected by Hawthorne findings"
@@ -218,6 +233,9 @@ N066 · What if the numbers flip and Supply exceeds Demand, say after a bank mer
 
 N067 · First come gentler, humane steps: a hiring freeze so you do not replace people who retire or resign naturally, redeploying and retraining surplus staff into growing digital or sales desks, and offering Voluntary Retirement Schemes, or VRS, to encourage early retirement. Layoffs or retrenchment sit strictly as a painful last resort.
 > 1 G: Surplus ladder "1. Hiring Freeze / Attrition · 2. Redeploy & Retrain · 3. VRS / Early Retirement · 4. Layoff (Last Resort)"
+
+N067a · Mergers, by the way, have a name in Indian banking papers: Narasimham. His committee said, bring the banks together into fewer but stronger ones, so that they become more efficient and more stable. It is asked with wrong options like, open more banks, or only private banks may merge.
+> 1 C: "Narasimham Committee on mergers: fewer but stronger banks, for efficiency and stability"
 
 N068 · Quick check. A bank merges two branches in the same street and now has ten clerks too many. Three ideas are on the table: overtime for the others, hiring a few trainees, or not replacing the two clerks who retire in May. Which one fits a surplus?
 > 1 C: "10 clerks too many: Overtime? · Hire trainees? · Do not replace two retirements?" · H: 6 s

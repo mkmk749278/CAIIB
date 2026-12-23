@@ -66,6 +66,9 @@ N007 · Notice one sharp boundary: one risk sits inside operational risk, and tw
 N008 · No. Reputational risk is excluded, and so is strategic risk, meaning a poor business decision. Neither gets an operational-risk capital charge.
 > 1 C: card "operational risk includes legal risk · excludes strategic and reputational risk" [F1] · 2 B: circle "excludes"
 
+N008a · Before you calculate anything, though, what does the Basel paper want a bank to look at? A recalled question gave three things: how big and complex the bank is, what its risk profile looks like, and how good its internal controls are.
+> 1 C: card "Size and complexity · risk profile · internal controls"
+
 N009 · Sizing operational risk poses a puzzle because there is no loan amount or bond value to weigh. Basel's practical answer is that the bigger a bank's day-to-day business, the more can go wrong, so it measures bank size through gross income.
 > 1 N: "bigger business → more things can go wrong → measure size by gross income" [F3]
 
@@ -196,7 +199,13 @@ N045 · Basel Two's third method is the Advanced Measurement Approach, AMA, wher
 N045a · Two headline numbers to remember for AMA: the model must meet a ninety-nine point nine percent confidence level over a one-year holding period, and insurance can cut the capital charge by up to twenty percent. A later operational-risk class picks up the loss-data governance side.
 > 1 C: card "A-M-A: 99.9 % over one year · internal and external data, scenarios, control factors · 5 years of loss data · insurance up to 20 %" [F10] · 2 N: "loss events and their management → B12"
 
-N045b · One name does not belong in this family. Foundation internal ratings-based is a credit-risk method, from our Basel class. Papers slip it in beside BIA, the Standardised Approach and AMA.
+N045c · What goes into such a model? Four kinds of input: the bank's own losses, losses of other banks, scenarios that experts imagine, and how the business and its controls look today. From them the model estimates three things: how likely an event is, how much it could cost, and how much the controls take away.
+> 1 S: four pipes into a box "own losses · outside losses · scenarios · business and controls" · 2 S: three outputs "how likely · how costly · what controls save"
+
+N045d · And how small a loss must the bank still write down? Under RBI's Advanced Measurement guidelines the cut-off could not be more than fifty thousand rupees. That figure was asked in December twenty twenty-six. In the new rules from April twenty twenty-seven, it is one lakh.
+> 1 C: card "Loss-data cut-off · AMA: not more than ₹50,000 · new standardised approach: ₹1 lakh" [AMA circular 2011; OR Directions 2023]
+
+N045b · Back to the three approaches: one name does not belong with them. Foundation internal ratings-based is a credit-risk method, from our Basel class. Papers slip it in beside BIA, the Standardised Approach and AMA.
 > 1 C: trap card "F-IRB = credit risk, not operational ✗" [F11]
 
 N046 · Now one future footnote to keep separate from today's BIA sums. From April twenty twenty-seven, RBI replaces BIA with Basel Three's new standardised approach, with no parallel run. It applies to commercial banks, excluding small finance banks, local area banks, payments banks, and regional rural banks.

@@ -70,6 +70,18 @@ N020 · Administrative Expert — management of firm infrastructure — sitting 
 N023 · Four boxes, one short line to carry them: Strategy, Systems, People, Change. Ulrich's four chairs.
 > 1 C: memory hook 1 "Strategy, Systems, People, Change — Ulrich's four chairs"
 
+N023a · A second list has been asked too, with five roles. Watch Joseph do all five in one week. He helps a branch that is short of people: the supportive role. He studies why officers leave, and builds a better transfer system: system development and research.
+> 1 C: "1 Supportive · 2 System development and research"
+
+N023b · He plans the training budget and follows it up: the managerial role. He teaches new officers a skill: developing competence. And he helps two quarrelling teams to talk to each other again: the process role.
+> 1 C: "3 Managerial · 4 Developing competence · 5 Process"
+
+N023c · Joseph runs a survey to find out why so many clerks fall sick in March. Which of the five is it?
+> 1 C: "Survey on sick leave = which role?" · H: 5 s
+
+N023d · System development and research. He is looking for the cause.
+> 1 C: "System development and research"
+
 N021 · Now a second set of names. Indian banking study material also gives HR work four role titles: the Core role, the People role, the Organisational Value role, also called the Value-Added role, and the Business Transformation role. They describe much the same work, in simpler words.
 > 1 C: 4-row parallel table "Core role · People role · Value-Added / Org Value role · Business Transformation role"
 
@@ -106,6 +118,9 @@ N032 · The two sides meet at one place, though. Udai Pareek, the scholar who he
 N033 · It works the other way too. Shanthi is an HR person, but for Joseph she is simply his manager. She gives him work, checks how long it takes, and keeps him growing: a higher qualification, a study circle, time with technical experts.
 > 1 N: "HR managers also build their own team: qualifications, study circles, technical exposure"
 
+N033a · And one thing more, a real problem to solve as a small project. So there are four ways to make HR people better: qualification, study circle, experts, and project study. A past question listed all four, and all four were right.
+> 1 C: "Higher qualification · study circle · technical experts · problem-based project study: all four"
+
 N034 · Let us lock the Line-versus-Staff idea with our second hook.
 > 1 S: simple road graphic with HR laying the road and a branch manager driving
 
@@ -126,6 +141,9 @@ N039 · Managerial attributes cover running the function smoothly — planning, 
 
 N040 · Personality attributes cover the inner human qualities of the HR professional — empathy, objectivity and fairness, openness to feedback, integrity, and one phrase that has been asked in past exams more than once: concern for excellence.
 > 1 N: bucket 3 "Personality: empathy, objectivity & fairness, integrity, CONCERN FOR EXCELLENCE"
+
+N040a · One more from a past matching question. When the team wins, he shares the credit. When it fails, he does not point at others.
+> 1 C: "Shares credit · accepts the team's failure"
 
 N041 · Stay on that phrase, because it is easy to file in the wrong place. A manager also cares about good work, so why not Managerial? Because Managerial is about organising the work. Wanting it to be excellent, even when nobody is checking, is the person.
 > 1 B: circle around "Concern for excellence → Personality (NOT Managerial)"
@@ -170,6 +188,18 @@ N053 · Quick check with two pieces of work. Joseph corrects a mistake in the ov
 
 N054 · Correcting the payment is Technical HRM: a basic, delivered well. Redesigning everything together is Strategic HRM, and what she is building is a High-Performance Work System.
 > 1 G: "Basics = Technical HRM ✓ · HPWS = Strategic HRM ✓" [F1]
+
+N054a · What must a person be able to do for such work? The American society for HR people, also shortened to SHRM, has a list of nine competencies, and papers have asked three or four of them. Let us sort them into three groups.
+> 1 C: "SHRM list: 9 competencies"
+
+N054b · About people: relationship management, communication, and global and cultural effectiveness. About character: leadership, and ethical practice. About the job: business acumen, consultation, critical evaluation, and of course HR expertise.
+> 1 S: three boxes "People: relationship management · communication · global and cultural" "Character: leadership · ethical practice" "Job: business acumen · consultation · critical evaluation · HR expertise"
+
+N054c · Which set comes fully from that list? One: communication, cash handling, business acumen. Two: relationship management, communication, business acumen.
+> 1 C: "Set 1: communication, cash handling, business acumen · Set 2: relationship management, communication, business acumen" · H: 6 s
+
+N054d · Set two. Cash handling is a good thing at a counter, but it is not on the list.
+> 1 C: "Set 2"
 
 N055 · Now the most important idea in Strategic HRM: fit. Shanthi draws a bridge, with a pillar standing top to bottom, and a beam lying left to right.
 > 1 S: Shanthi drawing a bridge with a vertical pillar and a horizontal beam

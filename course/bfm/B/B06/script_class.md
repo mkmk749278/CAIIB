@@ -68,6 +68,12 @@ N009 · Because a guarantee has to be invoked and honoured, and that takes time 
 N010 · Two more from the guarantee family. The Credit Guarantee Fund Trust for Micro and Small Enterprises, CGTMSE, which backs small business loans, carries zero percent on the portion it guarantees. The Export Credit Guarantee Corporation, ECGC, the export credit insurer, carries twenty percent.
 > 1 C: card "C-G-T-M-S-E guaranteed portion · 0 % · rest at the borrower's weight · E-C-G-C · 20 %" [F4, F5]
 
+N010a · And foreign governments? Here the rating counts. Triple A down to double A is zero percent. Single A is twenty, triple B is fifty, double B and single B are one hundred, and anything below single B is one hundred and fifty. Unrated is one hundred. So India's own Government bonds need no rating, but a foreign government's bonds do.
+> 1 C: ladder card "Foreign government: AAA–AA 0 · A 20 · BBB 50 · BB–B 100 · below B 150 · unrated 100" [CA25 para 37, Table 5]
+
+N010b · One surprise in this family. The World Bank, the Asian Development Bank and the IMF look as safe as anything, so many officers write zero. RBI's text says twenty percent.
+> 1 C: trap card "World Bank · ADB · IMF · BIS = 20 % (not 0)" [CA25 para 41]
+
 N011 · Now loans to other banks, and here is a quiet surprise. A loan to another Indian bank is not weighted by its credit rating. It is weighted by that bank's own capital position. A scheduled Indian bank meeting its minimum common equity and its full conservation buffer gets twenty percent; weaker capital means a higher weight. A foreign bank goes by its rating, and an unrated foreign bank takes fifty percent.
 > 1 C: card "Indian bank: by its C-E-T 1 + buffer · full buffer → 20 % · weaker → 50 / 100 / 150 / 625 % · foreign bank: by rating · unrated 50 %" [F7]
 
@@ -88,6 +94,15 @@ N015 · Try one on your calculator, and feel free to Run the keys once on your o
 
 N016 · Check your figure. Double A carries thirty percent, so two hundred times zero point three gives sixty crore of risk-weighted assets. Then sixty times nine percent, zero point zero nine, gives five point four crore of capital.
 > 1 S: the calculator "200 × 30 % = 60" · 2 S: "60 × 9 % = 5.4" · 3 S: answer box "R-W-A ₹60 cr · capital ₹5.4 cr" [F8]
+
+N016a · One more use of the same calculator. Papers like to say that risk-weighted assets grow by a fixed percentage every year, and ask for the figure after three years. Let's take sixty thousand crore today, growing twenty percent a year. What will it be after three years?
+> 1 S: Given box "RWA 60,000 crore · +20 % a year · 3 years" · H: 10 s
+
+N016b · Multiply by one point two, three times. Seventy-two thousand, then eighty-six thousand four hundred, then one lakh three thousand six hundred and eighty crore.
+> 1 S: three rising bars "72,000 · 86,400 · 1,03,680" · 2 C: keys "60000 × 1.2 × 1.2 × 1.2"
+
+N016c · The quick wrong answer is twenty times three, sixty percent, which gives ninety-six thousand. It forgets that the second year grows on the first year's growth.
+> 1 C: trap card "3 × 20 % = 60 % ✗ · 96,000 ✗"
 
 N017 · Non-banking financial companies, NBFCs, follow the same corporate rating table today. In November twenty twenty-three RBI had added twenty-five percentage points to their weights, and from April twenty twenty-five that add-on was rolled back. So any exam option still using the old extra twenty-five points is out of date.
 > 1 C: card "N-B-F-Cs: same rating table · +25 points (Nov 2023, only where the rating weight < 100 %) reversed from 1 Apr 2025 · CICs 100 %" [F12] · 2 C: trap card "N-B-F-C add-on still applies ✗"
@@ -147,6 +162,9 @@ N034 · It can feel backwards that a bad loan needs less capital once it is prov
 
 N035 · Walk through an example. An unsecured NPA of ten crore with three crore provided. Three out of ten is thirty percent, which is at least twenty, so the weight is one hundred percent. The net balance is seven crore, and seven times one hundred percent gives seven crore of risk-weighted assets.
 > 1 S: the calculator "3 ÷ 10 = 0.3 → 30 %" · 2 S: "10 − 3 = 7 · 7 × 100 % = 7" · 3 S: answer box "R-W-A ₹7 cr" [F17]
+
+N035a · Home loans that turn bad are treated more gently, because the house still stands behind them. One hundred percent at first, seventy-five once provisions reach twenty percent, and fifty once they reach half.
+> 1 C: two columns "Unsecured NPA: 150 · 100 · 50 | Home-loan NPA: 100 · 75 · 50" with the provision steps "below 20 % · 20 % · 50 %" [CA25 paras 63, 68]
 
 N036 · Four smaller lines you will meet on the sheet. Alternative investment funds, privately pooled funds, carry one hundred and fifty percent. Capital market exposure, such as loans against shares or equity investments, carries one hundred and twenty-five percent, or the rating's weight if higher. Staff loans backed by retirement benefits or a house mortgage carry twenty percent, while other staff loans carry seventy-five. Anything else on the books takes one hundred percent.
 > 1 C: card "AIFs 150 % · capital market 125 % or rating if higher · staff loans 20 % / 75 % · other assets 100 %" [F18]
