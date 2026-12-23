@@ -1,6 +1,6 @@
 # D05 · Who does what: from the Board to the branch
 
-- Status: **c1 (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_D05_r1.md`), corrected by Claude; sums and rules checked · blind listening r1 asked
+- Status: **c1.1 LOCKED (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_D05_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 9 / 8 / 9 / 9, fixed
 - Syllabus: D3.1, D3.2, D3.4, D3.5 organisation of compliance: Board, senior management, Head Office, departments, field, overseas. Facts with opened sources: `gemini_ABM_SCRIPT_D05_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module D · May / June 2027".
 - Story: see story_D.md; case: Zuari Bank, Panaji: Cynthia, Anselm.
@@ -24,7 +24,7 @@ N003 · Keep your answer. For that you must know who does what, and this was als
 
 ## The top floor
 
-N010 · We go down through the bank like in a lift. We begin on the top floor, with the Board.
+N010 · We go down through the bank floor by floor, as in a lift. We begin on the top floor, with the Board.
 
 > 1 C: "1. The Board"
 
@@ -66,7 +66,7 @@ N021 · But she cannot sit in four hundred branches. So in every department, eve
 
 > 1 C: "4. A named compliance official in each department, controlling office and branch → reports to the CCO"
 
-N022 · In a small branch it may be the same person who opens accounts in the morning. Small banks may give their compliance people other work too, if the two jobs do not fight with each other.
+N022 · In a small branch it may be the same person who opens accounts in the morning. Small banks may give their compliance people other work too, if the two jobs do not clash.
 
 > 1 C: "Small bank: other duties allowed, if no conflict of interest"
 
@@ -136,13 +136,13 @@ N050 · We are on the ground floor. How does Sunanda know what happens here? In 
 
 > 1 C: "Branch → regional office → Head Office Compliance Department"
 
-N051 · The days for this are not in RBI's rules. Each bank writes them itself. But one number has come up in past exams. A branch abroad sends it every month, within five days.
+N051 · By which day these papers must be ready is not in RBI's rules. Each bank fixes it itself. But one number has come up in past exams. A branch abroad sends it every month, within five days.
 
 > 1 C: "In the model many banks follow: overseas branch, monthly, within 5 days of month-end"
 
 ## Panaji, Zuari Bank
 
-N060 · In Panaji there is Zuari Bank. Anselm is its new Managing Director, and he has a list with four ideas. Cynthia, his CCO, has only a pencil.
+N060 · Now a bank that has not done its homework. In Panaji there is Zuari Bank. Anselm is its new Managing Director, and he has a list with four ideas. Cynthia, his CCO, has only a pencil.
 
 > 1 C: "Zuari Bank, Panaji · Anselm: MD & CEO · Cynthia: CCO"
 

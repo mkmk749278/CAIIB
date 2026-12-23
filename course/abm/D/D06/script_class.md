@@ -1,6 +1,6 @@
 # ABM · D06 · Internal Controls and Its Importance
 
-- Status: **c1 (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_D06_r1.md`), corrected by Claude; sums and rules checked · blind listening r1 asked
+- Status: **c1.1 LOCKED (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_D06_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 8 / 8 / 8 / 9, fixed
 - Syllabus: D3.3 internal controls: types, five parts, two people, compulsory leave, limits. Facts with opened sources: `gemini_ABM_SCRIPT_D06_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module D · May / June 2027".
 - Story: see story_D.md; case: Beas Bank, Kangra branch: Chandan, Poonam, Saurabh.
@@ -36,7 +36,7 @@ N009 · A thing like this second approval is called an internal control. It is n
 
 > 1 C: "Internal control = a process, done by everybody, every day"
 
-N012 · It wants three things. The work should run well, the books should be right, and the law should be kept.
+N012 · It wants three things. The work should run well, the books should be right, and nobody should break the law.
 
 > 1 C: "Aims: operations · reliable reports · compliance"
 
@@ -78,11 +78,11 @@ N029 · The third is what you do all day. The second approval, the two keys. And
 
 > 1 C: "3. Control activities and segregation of duties"
 
-N030 · The fourth: people must know. The new circular reaches the counter, and a bad smell at the counter reaches the manager.
+N030 · The fourth: people must know. The new circular reaches the counter, and a warning from the counter reaches the manager.
 
 > 1 C: "4. Information and communication"
 
-N031 · The fifth: somebody looks whether the other four still work, and repairs what is broken. That is where Zubin comes in.
+N031 · The fifth: somebody checks whether the other four still work, and repairs what is broken. That is where Zubin comes in, from internal audit.
 
 > 1 C: "5. Monitoring and correcting deficiencies"
 
@@ -96,7 +96,7 @@ N033 · The first, the people at the top. From now on everybody knows that depos
 
 ## Two people, and a holiday
 
-N036 · One enters, and another one approves. Banks call them maker and checker. If one person did both, nobody would ever see his typing mistake. And nobody would see his theft.
+N036 · Let us look closer at the checks of every day. One person enters, and another one approves. Banks call them maker and checker. If one person did both, nobody would ever see his typing mistake. And nobody would see his theft.
 
 > 1 C: "Maker-checker = segregation of duties"
 
@@ -108,7 +108,7 @@ N039 · Then one morning somebody else sits on his chair. And by eleven o'clock 
 
 > 1 C: "Another person on the chair: the hole appears"
 
-N041 · So RBI says: in sensitive jobs you go on leave for at least ten working days in one piece, every year. And nobody tells you before.
+N041 · So RBI says: in sensitive jobs you go on leave for at least ten working days at a stretch, every year. And nobody tells you before.
 
 > 1 C: "Mandatory leave: ≥ 10 working days · one spell · every year · no prior intimation"
 
@@ -120,7 +120,7 @@ N045 · An officer in the treasury says, please give me five days in May and fiv
 
 > 1 C: "5 + 5 days, told in advance · Allowed?" · H: 6 s
 
-N046 · No, twice no. The ten days must be in one piece, and they must be a surprise.
+N046 · No, twice no. The ten days must be at a stretch, and they must be a surprise.
 
 > 1 C: "One spell · surprise"
 
@@ -138,7 +138,7 @@ N049 · People get tired. Even a good checker reads a seven for a one.
 
 > 1 C: "1. Human error"
 
-N050 · Two people can agree. If maker and checker steal together, two are as bad as one. This is called collusion.
+N050 · Two people can plan it together. If maker and checker steal together, two are as bad as one. This is called collusion.
 
 > 1 C: "2. Collusion"
 
@@ -152,7 +152,7 @@ N052 · And a check costs money. Nobody pays ten lakh rupees to protect one lakh
 
 ## A locker room in Kangra
 
-N057 · In Kangra, in the hills, there is a branch of Beas Bank. Chandan works there. For four years he has kept the locker keys, he has written the rent book, and he has allowed customers not to pay a late fee. All alone.
+N057 · Now a branch where you must find the holes yourself. It is in Kangra, in the hills, and belongs to Beas Bank. Chandan works there. For four years he has kept the locker keys, he has written the rent book, and he has allowed customers not to pay a late fee. All alone.
 
 > 1 C: "Beas Bank, Kangra · Chandan: keys + rent book + fee waivers, 4 years"
 
@@ -202,9 +202,9 @@ N070 · Preventive, detective, corrective. A tired eye, two who agree, a boss wh
 
 > 1 C: "Preventive · detective · corrective | error · collusion · override · cost"
 
-N071 · Tomorrow, at your own desk, look for two checks. One that stops the wrong voucher before it is posted, and one that finds a wrong entry in the evening. Which one is preventive, and which one is detective?
+N071 · Tomorrow, at your own desk, look for two checks. One that stops a mistake before it happens, and one that finds it in the evening.
 
-> 1 C: "One check before, one check after: which is which?" · H: 3 s
+> 1 C: "At your own desk: one check before, one check after" · H: 3 s
 
 N072 · The queue in Siliguri has gone home, the shutter is down, and Tenzin's password is still only in Tenzin's head. Lock your screen when you get up. See you at the forex desk.
 

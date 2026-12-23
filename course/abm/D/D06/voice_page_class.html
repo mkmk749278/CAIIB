@@ -1,0 +1,150 @@
+<title>D06 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>D06 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From .cache/wtabm/course/abm/D/D06/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Warm-up + Three kinds of checks + A day with five parts + Two people, and a holiday + What no check can do + A locker room in Kangra + Before the shutter comes down (N001–N072)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N072", "text": "Half past three at the Siliguri main branch, last day of the month. The queue goes out of the door. A young clerk calls across the counter, sir, please, only for five minutes, give me your password. He means Tenzin. Tenzin has come from Head Office for one day to help. The clerk enters the payments, and Tenzin approves them. With both passwords the clerk could do it alone, and the queue would be gone. And the clerk is honest. Everybody knows him. Would you give it to him? Tenzin says no. Because from that minute only one pair of hands would be doing everything. And the computer would write down that there were two. The computer would lie for you. Last time you saw who looks after the rules in a big bank, from the Board down to the branch. Today is a short class about the last metre, your own counter. A thing like this second approval is called an internal control. It is not the thick book in the cupboard. If nobody opens the book, it protects nobody. It wants three things. The work should run well, the books should be right, and nobody should break the law. Some checks work before the mistake. The second approval is one. The vault with two keys is another. They stop it before it happens, so they are preventive. Some work after the mistake. You count the cash in the evening, and a hundred rupees are missing. This check did not stop anything, but it found it. It is detective. And then somebody must clean up. The wrong entry is reversed, the clerk is trained again. This is corrective. At six in the evening Tenzin goes through the suspense account. He finds a transfer from the morning that never went out. Which kind of check was that? Detective. The mistake was already there. When he sends the transfer now, that is corrective. In nineteen ninety-eight the Basel Committee, the club of the bank supervisors of the world, wrote down what a good control system needs. It has five parts. You can see all five in one day at a branch. The first is the people at the top. If the manager says, today we forget the rules, there is a queue, then the other four parts do not help you any more. The second: before the day begins, somebody asks, what could go wrong today? Month end, a new clerk, a lot of cash. The third is what you do all day. The second approval, the two keys. And one person never does a whole job alone. The fourth: people must know. The new circular reaches the counter, and a warning from the counter reaches the manager. The fifth: somebody checks whether the other four still work, and repairs what is broken. That is where Zubin comes in, from internal audit. A manager sees that two clerks share one password. He says nothing, because both bring many deposits. Which of the five parts has broken first? The first, the people at the top. From now on everybody knows that deposits count more than rules. Let us look closer at the checks of every day. One person enters, and another one approves. Banks call them maker and checker. If one person did both, nobody would ever see his typing mistake. And nobody would see his theft. Now a strange rule. In some jobs the bank forces you to take a holiday. Why? Think of a man who hides a hole in the books. Every morning he must move it a little, so that nobody sees it. As long as he comes every day, it works. Then one morning somebody else sits on his chair. And by eleven o'clock the hole is there for everybody to see. So RBI says: in sensitive jobs you go on leave for at least ten working days at a stretch, every year. And nobody tells you before. While you are away, you may read the general office mail, and nothing else. No files, no system. An officer in the treasury says, please give me five days in May and five in October, and tell me in time, because I must book a train. Is that all right? No, twice no. The ten days must be at a stretch, and they must be a surprise. Tenzin is proud of his branch now. Two people for everything, surprise holidays. So nothing can happen to us any more, he says. Sunanda smiles. A control gives you reasonable assurance, she says, never a guarantee. Four things can still beat it. People get tired. Even a good checker reads a seven for a one. Two people can plan it together. If maker and checker steal together, two are as bad as one. This is called collusion. The boss can push it aside. Skip the check, I take the responsibility. This is management override. And a check costs money. Nobody pays ten lakh rupees to protect one lakh. Now a branch where you must find the holes yourself. It is in Kangra, in the hills, and belongs to Beas Bank. Chandan works there. For four years he has kept the locker keys, he has written the rent book, and he has allowed customers not to pay a late fee. All alone. Every year his long leave came up, and every year Poonam, the branch manager, cancelled it. We have too few people, she wrote. Last evening Saurabh compared the rent book with the ledger. Two payments are missing. What was wrong here from the first day? One man did the whole job. Keys, books and approval should never be in one hand. Segregation of duties was missing. Saurabh compared the two books and found the hole. Now the branch collects the money and gives the keys to somebody else. Two kinds of checks. Which is which? The comparison was detective, and the clean-up is corrective. Poonam had the power to cancel the leave, and she used it. What do we call that? Collusion? No. For collusion two people must make a secret plan. She only pushed the rule aside because she was the boss. It is management override. This morning the auditor is there. Poonam shows him her letter about too few people. May he accept it and close the file? No. RBI wants him to report it, whatever the reason is. And he must look closely at everything that Chandan did in this job. Three kinds of checks, and four things that can beat them. Say them once. Preventive, detective, corrective. A tired eye, two who agree, a boss who pushes, and the cost. Tomorrow, at your own desk, look for two checks. One that stops a mistake before it happens, and one that finds it in the evening. The queue in Siliguri has gone home, the shutter is down, and Tenzin's password is still only in Tenzin's head. Lock your screen when you get up. See you at the forex desk."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

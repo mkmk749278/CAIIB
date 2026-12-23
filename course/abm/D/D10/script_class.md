@@ -1,6 +1,6 @@
 # D10 · "The Unsigned Letter on the Desk: Whistle-Blowers, the PIDPI Resolution, and Vigil Mechanisms" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_D10_r1.md`), corrected by Claude; sums and rules checked · blind listening r1 asked
+- Status: **c1.1 (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_D10_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 7 / 7 / 8 / 8, fixed; r2 asked
 - Syllabus: D5.4, D5.5 whistle-blowing: PIDPI, RBI Protected Disclosure Scheme, vigil mechanism, whistle-blower policy. Facts with opened sources: `gemini_ABM_SCRIPT_D10_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module D · May / June 2027".
 - Story: see story_D.md; case: Rushikulya Bank, Berhampur (public sector): Sujatha, Naresh.
@@ -32,7 +32,7 @@ N007b · A person who sees something wrong and reports it is called a whistle-bl
 
 ## The envelope to Delhi
 
-N009 · First the public sector banks. They belong to the Government. For their people there is a resolution of the Government of India from two thousand and four. Its name is long, so everybody says PIDPI.
+N009 · Let us begin with the public sector banks, which belong to the Government. Since two thousand and four, a resolution of the Government of India protects the people who write such letters. Its name is long, so everybody says PIDPI.
 
 > 1 C: "PIDPI Resolution, 2004"
 
@@ -66,11 +66,11 @@ N024 · No. No name, no action, even with the best proof. This has come up in pa
 
 ## A name inside, nothing outside
 
-N025 · So you must give your name. But your boss must not see it. How can both be possible?
+N025 · So you must give your name. But your boss must not see it.
 
-> 1 C: "Name yes, seen no: how?" · H: 3 s
+> 1 C: "Name yes, seen no"
 
-N027 · With a closed envelope. On the outside you write, Complaint under the Public Interest Disclosure. Your own name is not on the outside, and the post office takes it all the same.
+N027 · With a closed envelope. On the outside you write, Complaint under the Public Interest Disclosure. Your own name is not on the outside, and the post office will still accept it.
 
 > 1 C: "Closed envelope · to the Secretary, CVC · 'Complaint under the Public Interest Disclosure' · no sender's name outside"
 
@@ -78,19 +78,19 @@ N030 · Your name is inside, at the beginning, at the end, or on a separate page
 
 > 1 C: "Name and address inside or on a separate sheet · no clue in the text"
 
-N033 · Then you wait. You get no receipt. That is not rude, it protects you. Suppose a letter from the CVC came to your branch.
+N033 · Then you wait. You get no receipt. That is not rude, it protects you. If a letter from the CVC arrived at your branch, everybody would know who has written.
 
 > 1 C: "No acknowledgement: to protect you"
 
-N034 · The CVC asks you quietly, was it you? Then it takes your name away, and sends only the rest to the bank.
+N034 · So the CVC asks you quietly, was it really you? Then it takes your name away, and sends only the rest to the bank.
 
 > 1 C: "CVC confirms with you → hides your name → sends the matter to the bank's Chief Vigilance Officer"
 
-N035 · The vigilance officer of the bank looks into it. A first report from the papers takes one month. A full investigation takes twelve weeks.
+N035 · The vigilance officer of the bank looks into it. A first report, only from the records, is due in one month. A full investigation, in twelve weeks.
 
 > 1 C: "Factual report: 1 month · investigation and report: 12 weeks"
 
-N038 · There is one thing that breaks your protection, and you do it yourself. You tell somebody else.
+N038 · The CVC keeps your name secret. But there is one person who can spoil it all, and that is you.
 
 > 1 C: "The secret holds only while you keep it"
 
@@ -132,11 +132,11 @@ N050 · What belongs in such a policy? Four things. A proper way to report. Your
 
 > 1 C: "Four parts: formal channel · confidentiality · protection from retaliation · investigation and correction"
 
-N051 · An exam statement says: under a good policy, staff may report by any informal way, for example over tea. Right?
+N051 · An exam statement says: under a good policy, staff may report through any informal way. Right?
 
 > 1 C: "'Report through any informal channel.' Right?" · H: 5 s
 
-N052 · No. What is said over tea, nobody has to answer for. There must be a fixed channel.
+N052 · No. If you only say it over tea, nobody has to do anything about it. There must be a fixed channel.
 
 > 1 C: "Wrong: a formal channel"
 
@@ -146,7 +146,7 @@ N057 · And if you were wrong? You reported it honestly, and then it was no frau
 
 ## Companies need one too
 
-N059 · Not only banks. The Companies Act asks some companies for the same thing, and calls it a vigil mechanism. Three kinds of companies need it.
+N059 · And what about a company that is not a bank? The Companies Act asks some of them for the same thing, and calls it a vigil mechanism. Three kinds of companies need it.
 
 > 1 C: "Vigil mechanism: Companies Act, 2013, section 177(9) and Rule 7"
 
@@ -162,7 +162,7 @@ N070 · In exceptional cases you may go straight to the chairperson of that comm
 
 > 1 C: "Direct access to the chairperson · disclosed on the website and in the Board's report"
 
-N072 · A company makes biscuits. It is not listed, and it takes no deposits. From two banks it has loans of sixty crore. Does it need a vigil mechanism?
+N072 · A company makes biscuits. It is not listed, and it takes no deposits. But it has loans of sixty crore from two banks. Does it need a vigil mechanism?
 
 > 1 C: "Not listed · no deposits · bank loans ₹60 crore · Needed?" · H: 7 s
 
@@ -172,7 +172,7 @@ N073 · Yes, because sixty is more than fifty.
 
 ## Berhampur, Rushikulya Bank
 
-N077 · Rushikulya Bank is a public sector bank. In its branch in Berhampur, Sujatha finds out that her manager Naresh pays subsidies to people who do not exist. She is very angry, and she does three things.
+N077 · Now somebody who does nearly everything wrong. Rushikulya Bank is a public sector bank. In its branch in Berhampur, Sujatha finds out that her manager Naresh pays subsidies to people who do not exist. She is very angry, and she does three things.
 
 > 1 C: "Rushikulya Bank (public sector), Berhampur · Sujatha · her manager Naresh"
 
@@ -196,11 +196,11 @@ N082 · No. The zonal office cannot receive such letters. And the envelope was o
 
 > 1 C: "Wrong receiver · open envelope"
 
-N083 · And after Wednesday, can anybody still keep her name secret?
+N083 · And if a perfect envelope goes to the CVC on Thursday, can her name still be kept secret?
 
-> 1 C: "3. After Wednesday?" · H: 4 s
+> 1 C: "3. A perfect envelope on Thursday: still secret?" · H: 5 s
 
-N084 · No, the whole town has read it.
+N084 · No. Since Wednesday the whole town knows it.
 
 > 1 C: "Secrecy is gone"
 
@@ -214,7 +214,7 @@ N088 · Yes, if the matter comes to the CVC in the right way. Witnesses are incl
 
 ## Close the envelope
 
-N089 · One line for a public sector bank, and one for a private bank. Where does the envelope go?
+N089 · Back to the letter on Sunanda's table. Somebody in a public sector bank wants to write one, and somebody in a private bank. Where does each envelope go?
 
 > 1 C: "1. Public sector bank → ? · 2. Private bank → ?" · H: 8 s
 
@@ -230,7 +230,7 @@ N100b · Your name.
 
 > 1 C: "The name"
 
-N101 · Everything so far was about banks. But across the street from Teesta Bank there is a finance company. It also gives loans. Think about it until next time: does RBI want the same from it?
+N101 · Now you know the way for a bank. But across the street from Teesta Bank there is a finance company. It also gives loans. Think about it until next time: does RBI want the same from it?
 
 > 1 C: "And the finance company across the street?" · H: 3 s
 

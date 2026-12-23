@@ -1,6 +1,6 @@
 # D12 · "Twice Tenzin Got It Wrong: The Compliance Officer in a Finance Company" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_D12_r1.md`), corrected by Claude; sums and rules checked · blind listening r1 asked
+- Status: **c1.1 LOCKED (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_D12_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 9 / 8 / 9 / 9, fixed
 - Syllabus: D6.3 compliance function and CCO in finance companies, compared with banks. Facts with opened sources: `gemini_ABM_SCRIPT_D12_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module D · May / June 2027".
 - Story: see story_D.md; case: Brahmani Credit and Brahmani Housing Finance, Durgapur: Debabrata, Indrani.
@@ -32,11 +32,11 @@ N005 · Tenzin says, this is easy, I know these rules by heart. At least three y
 
 > 1 C: "A bank's CCO: at least 3 years · not below 2 levels from the MD & CEO"
 
-N006 · For a bank he is right. But here he is wrong, two times. The rules for finance companies open two small doors.
+N006 · For a bank he is right. But here he is wrong on two points. The rules for finance companies open two small doors.
 
 > 1 C: "NBFC: two small doors"
 
-N011 · The first door is the time. Three years, yes. But in an exceptional case the Board may make it one year shorter, if it already has a plan who comes next.
+N011 · The first door is the time. Three years, yes. But in an exceptional case the Board may make it one year shorter, if it already has a plan for who comes next.
 
 > 1 C: "Door 1, tenure: 3 years; in exceptional cases 1 year less, with succession planning · Middle and Upper Layer"
 
@@ -108,7 +108,7 @@ N019 · And when RBI has inspected the company, the answer to RBI always goes th
 
 ## Durgapur, two sisters
 
-N028 · In Durgapur, Debabrata runs two sister companies. Brahmani Credit is in the Middle Layer. Brahmani Housing Finance is so big that it is in the Upper Layer.
+N028 · And now without Sunanda's help. In Durgapur, Debabrata runs two sister companies. Brahmani Credit is in the Middle Layer. Brahmani Housing Finance is so big that it is in the Upper Layer.
 
 > 1 C: "Durgapur · Brahmani Credit: Middle Layer · Brahmani Housing Finance: Upper Layer"
 
@@ -120,7 +120,7 @@ N032 · Yes, both. From outside is allowed, and three levels are allowed in the 
 
 > 1 C: "Yes · yes"
 
-N033 · To save a salary, she shall also lead the collection of bad loans.
+N033 · To save a salary, she will also head the collection of bad loans.
 
 > 1 C: "2. CCO + head of collections?" · H: 5 s
 
@@ -128,7 +128,7 @@ N034 · No. Dual hatting.
 
 > 1 C: "Not allowed"
 
-N037 · Now the big sister. Her CCO has served two years, and there is a family reason why he must go. A good successor is ready, and the Board agrees. Is this possible in the Upper Layer?
+N037 · Now the bigger of the two companies. Its CCO has served two years, and there is a family reason why he must go. A good successor is ready, and the Board agrees. Is this possible in the Upper Layer?
 
 > 1 C: "3. Upper Layer · leaves after 2 years · exceptional, successor ready?" · H: 8 s
 
@@ -144,7 +144,7 @@ N036 · No. RBI must know before.
 
 > 1 C: "Prior intimation"
 
-N039 · And the last one. The big sister has a new home loan. The sales people want to start on Monday, and the CCO will look at it when he has time.
+N039 · And the last one. The bigger company has a new home loan. The sales people want to start on Monday, and the CCO will look at it when he has time.
 
 > 1 C: "5. New product first, CCO later?" · H: 5 s
 

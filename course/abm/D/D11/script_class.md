@@ -1,6 +1,6 @@
 # D11 · "Three Small Finance Companies, One Big Layer: NBFC Scale-Based Regulation" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_D11_r1.md`), corrected by Claude; sums and rules checked · blind listening r1 asked
+- Status: **c1.1 (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_D11_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 7 / 7 / 8 / 8, fixed; r2 asked
 - Syllabus: D2.1, D2.3 finance companies: scale based regulation, layers, group test, 50-50 test, NOF, limits. Facts with opened sources: `gemini_ABM_SCRIPT_D11_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module D · May / June 2027".
 - Story: see story_D.md; case: Chaliyar Group, Kannur: Hemalatha, Srivatsa.
@@ -112,7 +112,7 @@ N025 · This adding up is only for the Middle Layer. For the Upper Layer, RBI lo
 
 ## Who may call himself a finance company?
 
-N030 · A shoe factory has some money in shares. Is it a finance company? RBI has a simple test with two halves.
+N030 · But how do we know that a company is a finance company at all? Take a shoe factory that also has some money in shares. RBI has a simple test with two halves.
 
 > 1 C: "Principal business test (50-50)"
 
@@ -128,9 +128,9 @@ N037 · No. One half is not enough.
 
 > 1 C: "Both tests must be met"
 
-N032 · There is one trap in the sum. Things that you cannot touch, like goodwill, must first be taken out of the total assets. Look: total assets two hundred and forty crore, of these twenty crore goodwill. And the financial assets are one hundred and fifteen crore.
+N032 · There is one trap in the sum. Things that you cannot touch, like goodwill, must first be taken out of the total assets. Try it. Total assets, two hundred and forty crore, and twenty of these are goodwill. Financial assets, one hundred and fifteen crore. Is it more than half?
 
-> 1 C: "Total assets ₹240 crore · goodwill ₹20 crore · financial assets ₹115 crore · Above 50 %?" · H: 15 s
+> 1 C: "Total assets ₹240 crore · goodwill ₹20 crore · financial assets ₹115 crore · Above 50 %?" · H: 22 s
 
 N033 · Two hundred and forty minus twenty is two hundred and twenty. One hundred and fifteen divided by that is a little more than fifty-two per cent. Passed. If you forgot the goodwill, you got less than forty-eight, and the wrong answer.
 
@@ -148,7 +148,7 @@ N040 · Many old companies started with much less than ten crore. They have time
 
 > 1 C: "Existing ICC / MFI / Factor: ₹10 crore by 31 March 2027, else no registration"
 
-N041 · RBI also looks where the owners come from. There is a list of countries that do too little against dirty money. New investors from there must stay below twenty per cent of the votes, all of them together.
+N041 · RBI also looks where the owners come from. There is a list of countries that do too little against dirty money. New investors from there must stay below twenty per cent of the votes, all of them together. And at the Board's table, on every floor, at least one director must have worked in a bank or a finance company before.
 
 > 1 C: "New investors from FATF non-compliant countries: together below 20 % of voting power"
 
@@ -180,7 +180,7 @@ N052 · No. A sick patient does not get less care. It may leave early only if it
 
 ## Four numbers for the notebook
 
-N053 · Tenzin opens his notebook. You need a few numbers from this house, and I give you a picture for each.
+N053 · Tenzin opens his notebook. There are four rules in this house that come with a number, and he writes them down one by one.
 
 > 1 C: "Numbers by layer"
 
@@ -188,7 +188,7 @@ N057 · Capital first. A bank needs nine per cent plus a buffer. A finance compa
 
 > 1 C: "Middle Layer and above: CRAR 15 % · Tier 1 10 %"
 
-N058 · In the Upper Layer nine per cent must even be pure share capital and reserves, C-E-T One. And on the ground floor? There RBI only says, do not borrow more than seven times your own money.
+N058 · In the Upper Layer, at least nine per cent must be pure share capital and reserves, CET One. And on the ground floor? There RBI only says, do not borrow more than seven times your own money.
 
 > 1 C: "Upper Layer: CET1 9 % · Base Layer: leverage not more than 7"
 
@@ -204,7 +204,7 @@ N059 · Third, somebody wants a loan to buy new shares, an IPO. No finance compa
 
 > 1 C: "IPO funding: maximum ₹1 crore per borrower"
 
-N055 · And the computer. A company in the Middle or Upper Layer with ten or more branches needs one central system for all of them, like the core banking of a bank. Offices that never see a customer do not count as branches.
+N055 · The fourth rule is about the computer. A company in the Middle or Upper Layer with ten or more branches needs one central system for all of them, like the core banking of a bank. Offices that never see a customer do not count as branches.
 
 > 1 C: "Core Financial Services Solution (CFSS): Middle / Upper with 10 or more service units · back offices not counted"
 
@@ -218,7 +218,7 @@ N064 · Twenty-five, and twenty.
 
 ## Kannur, the Chaliyar Group
 
-N066 · By the sea in Kannur, the Chaliyar Group has three finance companies. A loan company with six hundred and forty crore, a factoring company with three hundred and ninety, and an account aggregator with thirty.
+N066 · Tenzin has understood the house. Have you? By the sea in Kannur, the Chaliyar Group has three finance companies. A loan company with six hundred and forty crore, a factoring company with three hundred and ninety, and an account aggregator with thirty.
 
 > 1 C: "Chaliyar Group, Kannur: loans ₹640 crore · factoring ₹390 crore · account aggregator ₹30 crore"
 
@@ -230,7 +230,7 @@ N069 · Together one thousand and sixty crore. Loans and factoring go to the Mid
 
 > 1 C: "640 + 390 + 30 = 1,060 → Middle, Middle, Base"
 
-N070 · The loan company has eight branches, and three offices at the back where no customer ever comes. Must it have the central computer system?
+N070 · The loan company has eight branches, and three back offices where no customer ever comes. Must it have the central computer system?
 
 > 1 C: "2. 8 branches + 3 back offices · CFSS needed?" · H: 7 s
 
@@ -238,11 +238,11 @@ N071 · No. Only the eight count, and the line is ten.
 
 > 1 C: "8 < 10 → not mandatory"
 
-N072 · Srivatsa is looking for a new Board. All his candidates are shoe makers and doctors. Is one thing missing?
+N072 · Srivatsa, one of the owners, is looking for new directors. All his candidates are shoe makers and doctors. Is one thing missing?
 
 > 1 C: "3. A Board without any banker?" · H: 6 s
 
-N073 · At least one director must have worked in a bank or in a finance company. This is so on every floor.
+N073 · Yes, somebody who has worked in a bank or in a finance company. One is enough.
 
 > 1 C: "At least one director with bank / NBFC experience: all layers"
 
