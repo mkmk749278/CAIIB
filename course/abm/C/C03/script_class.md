@@ -1,6 +1,7 @@
 # C03 · "Priority Sector Lending: Targets, Categories, and Shortfall" · CLASS EDITION (c1, with cue sheet)
 
 - Status: **c1.1 LOCKED (23 Dec 2026)** · from Gemini r2 (`research/abm/inbox/gemini_ABM_SCRIPT_C03_r2.md`), corrected by Claude; sums and rules checked · blind listening r1: 8 / 9 / 9 / 9
+- 2026-12-23: past-question gaps filled (zero-miss check); not locked until the re-check passes.
 - Syllabus: C1.5 (priority sector). Facts with opened sources: `gemini_ABM_SCRIPT_C03_r2_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module C · May / June 2027".
 - Story: Bhima Bank, Kolhapur (illustrative), see story_C.md; case: Manjira Commercial Bank, Nizamabad: Prashanthi, Raghavendra, Sushma.
@@ -67,6 +68,34 @@ N013 · And on which date do you take that figure? Not today's balance sheet. Yo
 N014 · In plain words, what is ANBC? Start with the bank's total loans in India, subtract bills rediscounted with RBI and approved institutions to get Net Bank Credit, then make a few adjustments that RBI lists; they are on the board. In an exam sum, ANBC is usually given to you.
 
 > 1 C: "ANBC Formula (Para 6.1): Bank Credit in India (I) − Bills rediscounted with RBI/approved FIs (II) = Net Bank Credit (III) + Outstanding RIDF/eligible shortfall funds & PSLCs (IV) − Eligible infra/affordable housing long-term bonds (V) − Eligible FCNR(B)/NRE advances (VI) − PSB GoI Recapitalization Bonds (VII) + Other PSL-eligible investments (VIII) + Non-SLR HTM bonds (IX). Note: Do not deduct provisions or accrued interest from NBC." [F2]
+
+N014a · In the newer papers you must do these adjustments yourself. So let us give them a meaning. Three things are added, because they are priority money in another coat. What the bank had to park with NABARD when it missed a target. Investments that count as priority sector. And bonds outside the SLR that it holds until the end.
+
+> 1 C: "ADD: deposits with NABARD / SIDBI / NHB / MUDRA for shortfall + net PSLCs · investments that count as priority sector · non-SLR bonds held to maturity (HTM)"
+
+
+
+N014b · And three are taken away, because there the Government or RBI wants to help the bank. Loans that stand on its own long bonds for infrastructure and cheap houses. Loans from fresh NRI deposits that are free from CRR. And in public sector banks, the recapitalisation bonds.
+
+> 1 C: "SUBTRACT: exempt long-term infra / affordable housing bonds · advances from eligible FCNR(B) / NRE deposits · recapitalisation bonds (PSBs)"
+
+
+
+N014c · Try one. Bank credit is nine hundred crore, and bills rediscounted are fifty. Deposits with NABARD are thirty, exempt infrastructure bonds sixty, and non-SLR bonds held to maturity twenty. What is the ANBC?
+
+> 1 C: "900 · bills 50 · NABARD 30 · infra bonds 60 · non-SLR HTM 20 → ANBC = ?" · H: 20 s
+
+
+
+N014d · Nine hundred minus fifty is eight hundred fifty. Plus thirty, minus sixty, plus twenty. Eight hundred forty crore rupees.
+
+> 1 B: "900 − 50 = 850 (net bank credit) · + 30 − 60 + 20 = 840"
+
+
+
+N014e · And if they tell you the provisions too, put them aside. They are never taken off here.
+
+> 1 C: "Do not deduct provisions or accrued interest"
 
 N015 · Why does RBI also compare ANBC against CEOBSE? Because some banks—especially foreign banks—do huge business through guarantees and derivatives off the balance sheet rather than funded loans.
 
