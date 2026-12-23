@@ -785,6 +785,17 @@ took under two minutes. Full takes still need a Kaggle GPU. Details: `course/bfm
   from `main`, so CI fixes must be merged before Gemini's next comment. Raw ElevenLabs takes are fine for visuals tests;
   the aligner had to learn number-only lines (a spoken answer fell before its pause).
 
+**2026-12-23: "How did you accept it without checking?" (owner).** ABM scripts were locked on right facts and a good listening score, but
+nobody had put the 3,918 recalled questions against the spoken words. The first check of Module D found 53 missing and 51 partly taught of 592.
+Lessons: (1) a script locks only after the **zero-miss check**: each bank question answered from the spoken words with a quote. (2) What
+stands only on a card or "in a table for your revision" counts as not taught (C03 lost six limits that way). (3) A topic with 10 or more
+questions and no class needs its own class (C03c loan pricing, C03d MSME). (4) The checker sees 3–5 classes at a time: search the whole subject
+before writing a "missing" point (Statutory Reserve was in D04). (5) Read RBI's text on the day: loans against shares were rewritten from
+1 July 2026, and both our notes and Gemini's still had the old limits. (6) Topic-only recalls ("GRC question") are covered when the class carries a case.
+**Student reviews of our YouTube videos (Gemini, same day).** Clear 9, trust 9, pictures 4–8. False when checked in the master: "answers shown
+early", a cut and a stutter in S00. True: options shown as two words, sums without their figures during the pause, too many plain boxes, no full
+map at the end. In the visual skill as sync rules 4 and 12–15. **Never act on a review of a video before looking at the master.**
+
 ## 7b. YouTube rules for the OfficerOS channel (researched 2026-12-20, before the first uploads)
 
 Owner, 2026-12-20: "we are going to upload many videos, but we should be safe; titles, thumbnails, all details".

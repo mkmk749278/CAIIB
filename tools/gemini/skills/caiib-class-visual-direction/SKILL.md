@@ -101,7 +101,15 @@ A phone held sideways shows the frame about 69 mm tall: small type is unreadable
 10. Short tags echo the spoken words ("HALF CHATTER" for "half of that time goes in greetings"), never a new claim.
 11. **Who is who (A16b, 2026-12-22):** every person card carries the right name, place and status from the script (resident / NRI,
     exporter / importer, buyer / seller, bank / customer). A shared drawing has no default person: pass the name each time.
-11. Motion is calm and monotonic: things move in, settle and stay. No sway loops, no shaking, no hard cuts; crossfades
+12. **Draw how it works, not boxes with two words** (student review of A05 and A14 plus Claude's look, 2026-12-23). At most one
+    screen in four may be plain cards. Dates and periods = a timeline or calendar; money split = one bar that breaks into its
+    parts; who pays whom = people with moving arrows; a ladder of limits = steps; a comparison = a scale. The object of the
+    story (her $60,000 bill) stays on screen and changes, instead of a new set of boxes.
+13. **Whole words**: "Interest for 90 days", never "Int ÷ 360"; "Without recourse", never "Without".
+14. **The last picture is one full mind map** with every branch the voice names (five topics = five branches), whole on the screen
+    for 5 s, so a student can take a screenshot and revise from it.
+15. **No slide that only says "Asked" or "Exam"**: a small tag in the corner is enough, the idea stays in the middle.
+16. Motion is calm and monotonic: things move in, settle and stay. No sway loops, no shaking, no hard cuts; crossfades
    only between things in different places.
 
 ## Captions
