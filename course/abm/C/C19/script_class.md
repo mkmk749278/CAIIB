@@ -1,6 +1,6 @@
 C19 · "Charges Over Securities, CERSAI, and Taking Possession" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_C19_r1.md`), corrected by Claude; sums and rules checked · blind listening r1 asked
+- Status: **c1.1 LOCKED (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_C19_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 8 / 8 / 9 / 8.5, fixed
 - Syllabus: C5.2 charges, registration and SARFAESI enforcement. Facts with opened sources: `gemini_ABM_SCRIPT_C19_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module C · May / June 2027".
 - Story: Bhima Bank, Kolhapur (illustrative), see story_C.md; case: Udgir Commercial Bank, Udgir: Suryakant, Sulabha, Pandurang.
@@ -52,7 +52,7 @@ N010 · Now the stock: iron castings and finished pumps in the Shiroli workshop.
 
 > 1 C: "S: Shiroli workshop floor with stacked pump castings"
 
-N011 · So the bank takes a charge and leaves the goods with the borrower. That is Hypothecation, and the SARFAESI Act defines it: a charge on movable things, now or in future, without giving possession to the lender.
+N011 · So the bank takes a charge and leaves the goods with the borrower. That is Hypothecation, and you will find it in the SARFAESI Act, the law for recovering bad loans that we open a little later. It is a charge on movable things, now or in future, without giving possession to the lender.
 
 > 1 C: "C: 'Hypothecation (SARFAESI s. 2(1)(n)): Movable goods · Possession stays with BORROWER · Floating charge on changing stock'"
 
@@ -100,13 +100,13 @@ N022 · The fifth is the one Indian banks like most: the Equitable Mortgage, or 
 
 > 1 C: "C: 'Equitable Mortgage (s. 58f): Deposit of original title deeds in notified town · Saves heavy deed stamp duty'"
 
-N023 · And the sixth, an Anomalous Mortgage, is any mix that fits none of the five. Now ask our question about Mr. Mohite's equitable mortgage. Who holds the shed, and who holds the deeds?
+N023 · And the sixth, an Anomalous Mortgage, is any mix that fits none of the five. Now one question on the equitable mortgage. Mr. Mohite wants to run his machines in that shed tomorrow. Does he need the bank's permission to enter it?
 
-> 1 C: "C: 'Quick Check: In an Equitable Mortgage, who holds the factory shed and who holds the title deeds?'" · H: 5 s
+> 1 C: "Equitable mortgage: may the owner still use the shed?" · H: 5 s
 
-N024 · Sarang Pumps keeps the shed and works in it. The bank keeps the deeds in its vault.
+N024 · He does not. Sarang Pumps keeps the shed and works in it. Only the deeds are in the bank's vault.
 
-> 1 C: "G: 'Deeds in the vault, shed on the ground — equitable mortgage keeps business running'"
+> 1 G: "Shed with the owner · deeds with the bank"
 
 N025 · Two things are left on the table: the list of debtors, and Mr. Mohite's policy from Life Insurance Corporation, LIC for short. You cannot touch either of them. Each one is a right to receive money, and the law calls that an actionable claim.
 
@@ -136,7 +136,7 @@ N031 · One name can mislead you: the Negative Lien. It is only a promise. The b
 
 > 1 C: "C: 'Negative Lien: Promise NOT to encumber/sell asset · Creates NO legal charge'"
 
-N032 · Check one. A customer offers an LIC policy for a loan. Which charge does the bank take?
+N032 · Let us test this once. A customer offers an LIC policy for a loan. Which charge does the bank take?
 
 > 1 C: "C: 'Quick Check: Which legal charge applies to an LIC policy?'" · H: 5 s
 
@@ -182,7 +182,7 @@ N042 · If it is registered, the bank is paid before all other debts, even befor
 
 > 1 C: "C: 'SARFAESI s. 26E: Registered secured creditor gets PRIORITY over other debts & Govt taxes (subject to IBC)'"
 
-N043 · One rule works the other way. Once a personal loan is fully repaid, the bank must return the property papers and remove its charge within thirty days. For every day of delay, it pays the borrower five thousand rupees.
+N043 · And when the loan is over, all this must be undone, and quickly. Once a personal loan is fully repaid, the bank must return the property papers and remove its charge within thirty days. For every day of delay, it pays the borrower five thousand rupees.
 
 > 1 C: "C: 'RBI Circular 12535 (Sept 2023): Return original deeds & clear registry within 30 days of closure · Penalty = ₹5,000/day'"
 
@@ -260,11 +260,11 @@ N062 · Third, the sale. For the first auction, the borrower gets thirty days' n
 
 > 1 C: "M: 'Step 5 -> Sale Notice (Rules 8 & 9): 30 days for first sale · 15 days for subsequent sale'"
 
-N063 · What if several banks have lent to the same borrower? Then lenders with at least sixty per cent of the amount outstanding must agree. Old notes say seventy-five; that is gone.
+N063 · What if several banks have lent to the same borrower, and one of them wants to use SARFAESI? Then lenders with at least sixty per cent of the amount outstanding must agree. Old notes say seventy-five; that is gone.
 
 > 1 C: "B: 'TRAP 2 (s. 13(9)): Consortium SARFAESI needs >= 60% by value (NO LONGER 75%)'"
 
-N064 · The borrower can fight back too. Within forty-five days of the bank's step, he can apply to the Debts Recovery Tribunal, DRT for short, under section seventeen.
+N064 · The borrower can fight back too. If the bank has taken possession, or any other step under SARFAESI, he has forty-five days. In that time he can apply to the Debts Recovery Tribunal, DRT for short, under section seventeen.
 
 > 1 C: "M: 'Step 6 -> s. 17 DRT Application: Within 45 days of s. 13(4) measure'"
 
@@ -320,7 +320,7 @@ N077 · No. Farm land is outside SARFAESI, whatever the size of the loan.
 
 N078 · Question two: on the godown loan, the other two banks have not replied. Can Udgir Bank go ahead with its fifty lakh alone?
 
-> 1 C: "C: 'Case Q2: Udgir Bank holds ₹50L of ₹80L consortium loan -> Meets s. 13(9) threshold?'" · H: 12 s
+> 1 C: "C: 'Case Q2: Udgir Bank holds ₹50L of ₹80L consortium loan -> Meets s. 13(9) threshold?'" · H: 20 s
 
 N079 · Press fifty, divide by eighty, multiply by one hundred: sixty-two point five per cent. That is above sixty, so it can. If you said no, you were using the old seventy-five.
 
@@ -328,7 +328,7 @@ N079 · Press fifty, divide by eighty, multiply by one hundred: sixty-two point 
 
 N080 · Question three: the machinery loan was fifty lakh with interest, and only eight lakh is unpaid. Can the bank use SARFAESI here?
 
-> 1 C: "C: 'Case Q3: ₹50L loan, only ₹8L remaining due -> Can SARFAESI apply?'" · H: 12 s
+> 1 C: "C: 'Case Q3: ₹50L loan, only ₹8L remaining due -> Can SARFAESI apply?'" · H: 20 s
 
 N081 · Eight divided by fifty, times one hundred, is sixteen per cent. Below twenty, SARFAESI does not apply. The bank must recover it another way.
 
@@ -354,7 +354,7 @@ N085 · No. RoC alone is not enough. Without CERSAI, there is no SARFAESI.
 
 N086 · Four things from memory. The charge for gold in the vault, and for stock in the factory. What the bank holds in an equitable mortgage. The days for RoC. And the four time limits of SARFAESI.
 
-> 1 C: "C: 'Final Recall: Pledge/Hypo · Equitable Mortgage · RoC & CERSAI · SARFAESI Days'" · H: 20 s
+> 1 C: "C: 'Final Recall: Pledge/Hypo · Equitable Mortgage · RoC & CERSAI · SARFAESI Days'" · H: 30 s
 
 N087 · Pledge for the gold, hypothecation for the stock. In an equitable mortgage, the bank holds only the title deeds.
 

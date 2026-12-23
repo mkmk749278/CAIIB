@@ -1,6 +1,6 @@
 # C20 · "Paying Out the Loan: Consortium, Syndication, Straight-Through Lending, and Co-Lending" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_C20_r1.md`), corrected by Claude; sums and rules checked · blind listening r1 asked
+- Status: **c1.1 (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_C20_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 7 / 7 / 8.5 / 8, fixed; r2 asked
 - Syllabus: C5.3 disbursal, consortium, syndication, straight-through processing and co-lending. Facts with opened sources: `gemini_ABM_SCRIPT_C20_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module C · May / June 2027".
 - Story: Bhima Bank, Kolhapur (illustrative), see story_C.md; case: Bhandara Commercial Bank, Bhandara: Ramling, Manjula; borrower Kailash.
@@ -84,10 +84,6 @@ N019 · He matches the serial number on the machine with the invoice. He checks 
 
 > 1 N: "Post-disbursal verification: serial number, invoice, delivery challan, installation" [F2]
 
-N020 · One number while we are here. Banks report their large borrowers to an RBI database called CRILC. It starts at five crore rupees.
-
-> 1 N: "CRILC credit reporting threshold: ₹5 crore and above" [F3]
-
 N021 · At another branch, the manager puts an equipment loan of thirty lakh rupees into a good customer's current account. The customer has promised to pay the supplier that evening. Is this all right?
 
 > 1 H: 5 s · C: "Quick check · a branch manager's desk: loan credited to borrower's current account on promise to pay vendor"
@@ -98,7 +94,7 @@ N022 · No. Even with a good customer, the bank pays the seller.
 
 ## Chapter 2 · Consortium Lending and Multiple Banking Arrangements
 
-N024 · Now a bigger file from the regional office. Shivneri Steels needs eighty crore rupees for working capital. For one bank, that is too much risk on a single borrower.
+N024 · Until now it was one bank and one loan. Now a bigger file comes from the regional office. Shivneri Steels needs eighty crore rupees for working capital. For one bank, that is too much risk on a single borrower.
 
 > 1 S: Four-Column Lending Architecture Grid opens · Columns 1 & 2 (Consortium vs MBA) light up
 
@@ -138,7 +134,7 @@ N035 · First, a declaration. The borrower writes down every loan he has from ev
 
 > 1 N: "Para 128(1) · Annex I: Borrower declaration of credit from all other lenders" [F6]
 
-N036 · When? Before any new facility. And from an existing borrower too, when his limits are five crore rupees or more, or when the bank knows that he borrows elsewhere.
+N036 · When? Before any new facility. And from an existing borrower too, when his limits are five crore rupees or more, or when the bank knows that he borrows elsewhere. Five crore is also the amount from which banks report a borrower to CRILC, RBI's database of large loans.
 
 > 1 G: "Annex I trigger: fresh facilities + existing borrowers with sanctioned limits ₹5 crore and above" [F6]
 
@@ -154,15 +150,15 @@ N040 · And fourth, the bank must use the reports of the credit information comp
 
 > 1 N: "Para 128(4): Mandatory Credit Information Company (CIC) reports" [F6]
 
-N041 · One more duty. The borrower has foreign currency loans that are not protected against a fall in the rupee. Which bank must take the lead in watching this?
+N041 · One more duty. The borrower has loans in dollars, and nothing protects him if the rupee falls. Somebody must watch this risk for all the banks.
 
-> 1 H: 5 s · B: "Who monitors unhedged FX exposure under 13151 para 129?"
+> 1 C: "Unhedged foreign currency exposure: who watches it?"
 
-N042 · In a consortium, the leader. In multiple banking, the bank with the largest exposure.
+N042 · In a consortium, the leader does it. In multiple banking, the bank with the largest exposure.
 
 > 1 N: "Para 129: Lead Bank (consortium) / Largest-exposure bank (MBA) leads unhedged FX monitoring" [F6]
 
-N043 · So keep three things: five crore for the declaration, every quarter for the exchange, and a professional for the certificate.
+N043 · From these duties, exams ask three figures most: five crore for the declaration, every quarter for the exchange, and a professional for the certificate.
 
 > 1 B: "Hook 2: Five crore asks (Annex I), quarterly shares (Annex II), professional certifies (Annex III)"
 
@@ -242,7 +238,7 @@ N062 · Next comes the Scorecard. It weighs the cash flow and the repayment reco
 
 > 1 N: "Layer 2: Statistical / ML Scorecard = eligibility, limit, and risk pricing" [F9]
 
-N063 · If the loan is approved, the customer gets a Key Facts Statement with the interest, the fees and the yearly cost. He signs online, sets up his repayment, and the money goes to his own bank account.
+N063 · If the loan is approved, the customer gets a Key Facts Statement with the interest, the fees and the yearly cost. He signs online and sets up his repayment. This is a small working capital loan, not a machine loan with a seller to pay, so the money can go straight to his own account.
 
 > 1 N: "Output: auto-generated KFS → e-Sign + e-NACH → direct bank-to-borrower disbursal" [F9]
 
@@ -334,25 +330,13 @@ N085 · Zero point seven five times ten is seven point five. Zero point two five
 
 ## Chapter 6 · Case Study: Bhandara Commercial Bank
 
-N086 · Now all of it in one file. At Bhandara Commercial Bank, Chief Manager Ramling and Credit Officer Manjula have a busy customer. His name is Kailash, and he runs Kailash Cold Chain.
+N086 · Now all of it in one file. At Bhandara Commercial Bank, Chief Manager Ramling and Credit Officer Manjula have a busy customer. His name is Kailash, and he runs Kailash Cold Chain. We take his requests one at a time.
 
 > 1 S: Bhandara Bank, Akola branch · Ramling and Manjula reviewing Kailash Cold Chain file
 
 N087 · First, he wants a loan of sixty lakh rupees for a compressor, paid into his current account, so that he can bargain with the supplier.
 
 > 1 N: "Case: Kailash Cold Chain (Kailash) · 4 facilities on Akola branch desk"
-
-N088 · Second, three banks have each given him four crore rupees for working capital, on separate papers and without a lead bank.
-
-> 1 N: "1) ₹60L compressor loan requested in current a/c · 2) ₹4 cr × 3 banks = ₹12 cr total, separate docs, no Lead Bank"
-
-N089 · Third, he has asked a large bank to arrange a term loan of five hundred crore rupees on a best-efforts basis.
-
-> 1 N: "3) ₹500 cr Term Loan via Best-Efforts Syndication"
-
-N090 · And the bank has its own plan: co-lending with an NBFC. The bank gives ninety per cent at nine per cent interest, and the NBFC ten per cent at fifteen. The NBFC starts the loan. It offers to cover eight per cent of the losses, and it will pass on the bank's share on day twenty.
-
-> 1 N: "5) CLA (Mar 2026): Bank 90% @ 9% + NBFC 10% @ 15% · proposed 8% DLG · transfer on Day 20"
 
 N091 · Question one: should Manjula put the sixty lakh into his current account?
 
@@ -362,13 +346,21 @@ N092 · No. He brings his margin, and the bank pays the supplier directly. After
 
 > 1 G: "A1: No — promoter margin first, direct payment to supplier, post-disbursal verification"
 
-N093 · Question two: are the three banks a consortium? And how often must they tell each other about his account?
+N088 · Second, three banks have each given him four crore rupees for working capital, on separate papers and without a lead bank.
 
-> 1 H: 6 s · C: "Case Q2: Consortium or MBA? How often is Annex II exchanged?"
+> 1 N: "1) ₹60L compressor loan requested in current a/c · 2) ₹4 cr × 3 banks = ₹12 cr total, separate docs, no Lead Bank"
+
+N093 · Question two: are these three banks a consortium? And how often must they tell each other about his account?
+
+> 1 H: 12 s · C: "Case Q2: Consortium or MBA? How often is Annex II exchanged?"
 
 N094 · They have no lead bank and no common agreement, so it is multiple banking. They must exchange information at least once a quarter.
 
 > 1 G: "A2: MBA (not Consortium) · ₹12 cr ≥ ₹5 cr → Annex I declaration + Annex II exchange at least quarterly"
+
+N089 · Third, he has asked a large bank to arrange a term loan of five hundred crore rupees on a best-efforts basis.
+
+> 1 N: "3) ₹500 cr Term Loan via Best-Efforts Syndication"
 
 N095 · Question three: lenders bring only four hundred crore out of the five hundred. Must the arranger give the rest?
 
@@ -378,9 +370,13 @@ N096 · No. Best efforts means he only had to try. In an underwritten deal, he w
 
 > 1 G: "A3: No — Best-Efforts carries no underwriting guarantee (only Underwritten Syndication owns the gap)"
 
-N099 · Question four, on the co-lending plan: what is the blended rate, and which two RBI rules does the plan break?
+N090 · And the bank has its own plan: co-lending with an NBFC. The bank gives ninety per cent at nine per cent interest, and the NBFC ten per cent at fifteen. The NBFC starts the loan. It offers to cover eight per cent of the losses, and it will pass on the bank's share on day twenty.
 
-> 1 H: 30 s · C: "Case Q4: Blended rate (90% @ 9% + 10% @ 15%) + identify 2 CLA violations"
+> 1 N: "5) CLA (Mar 2026): Bank 90% @ 9% + NBFC 10% @ 15% · proposed 8% DLG · transfer on Day 20"
+
+N099 · So, question four. Bank ninety per cent at nine, NBFC ten per cent at fifteen, loss cover eight per cent, and the share moves on day twenty. What is the blended rate? And which two RBI rules does this plan break?
+
+> 1 H: 35 s · C: "Case Q4: Blended rate (90% @ 9% + 10% @ 15%) + identify 2 CLA violations"
 
 N100 · Zero point nine times nine is eight point one. Zero point one times fifteen is one point five. So the rate is nine point six per cent.
 
@@ -392,11 +388,11 @@ N101 · The ten per cent share is fine. But eight per cent of loss cover is abov
 
 ## Closing & Homework
 
-N102 · Four things from memory. Whom does the bank pay for a machine? What makes a group of banks a consortium? Who carries the gap in an underwritten syndication? And what are the three numbers of co-lending?
+N102 · Four things from memory. Whom does the bank pay for a machine? What makes a group of banks a consortium? Who fills the gap in an underwritten syndication? And in co-lending, how much must each lender keep, and by which day must the share move?
 
-> 1 H: 20 s · C: "Say it from memory: Pay whom? · Consortium · Underwritten gap · Co-lending numbers"
+> 1 H: 30 s · C: "Say it from memory: Pay whom? · Consortium · Underwritten gap · Co-lending numbers"
 
-N103 · The seller, directly. A formal agreement, a lead bank and joint papers. The arranger. And in co-lending: keep ten per cent, move the share in fifteen days, cover losses up to five per cent.
+N103 · The seller, directly. A formal agreement, a lead bank and joint papers. The arranger. And each lender keeps ten per cent, and the share moves within fifteen days.
 
 > 1 C: "Summary: Direct vendor pay · MBA ≠ Consortium (Annex II quarterly) · MLA Syndication · STP APIs · CLA 10% / 15d / 5%"
 
