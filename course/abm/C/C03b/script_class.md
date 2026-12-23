@@ -1,6 +1,6 @@
 # C03b · "When the Reserve Bank Says Stop: Exposure Limits and Loans a Bank May Not Give" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_C03b_r1.md`), corrected by Claude; sums and rules checked · blind listening r1 asked
+- Status: **c1.1 LOCKED (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_C03b_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 8 / 8 / 9 / 9, fixed
 - Syllabus: C1.5 (exposure limits and bans). Facts with opened sources: `gemini_ABM_SCRIPT_C03b_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module C · May / June 2027".
 - Story: Bhima Bank, Kolhapur (illustrative), see story_C.md; case: Nira Commercial Bank, Satara: Mangesh, Kalyani; Deccan Textiles, Satara Yarns, Karad Spices (Raosaheb).
@@ -112,7 +112,7 @@ N025 · On Bhima Bank's eight thousand crore rupees of Tier One capital, type ei
 
 > 1 C: "Calc: 8000 × 25 % = ₹2,000 cr (Group cap)"
 
-N026 · Add Pratap Steel Mills's one thousand seven hundred crore rupees and Pratap Logistics's four hundred crore rupees: the combined exposure is two thousand one hundred crore rupees, which breaches the group ceiling by one hundred crore rupees.
+N026 · Add one thousand seven hundred crore rupees for Pratap Steel Mills and four hundred crore rupees for Pratap Logistics: the combined exposure is two thousand one hundred crore rupees, which breaches the group ceiling by one hundred crore rupees.
 
 > 1 B: "₹1,700 + ₹400 = ₹2,100 cr > ₹2,000 cr (breach by ₹100 cr)"
 
@@ -126,7 +126,7 @@ N028 · Your turn now with a smaller bank. Suppose a bank has Tier One capital o
 
 N029 · Find the normal single-borrower ceiling and the connected-group ceiling using your basic calculator.
 
-> 1 C: "the question stays on the board" · H: 10 s
+> 1 C: "the question stays on the board" · H: 20 s
 
 N030 · Ignore the two hundred fifty crore rupees of Tier Two capital. Five hundred multiplied by twenty per cent gives one hundred crore rupees for a single borrower, and five hundred multiplied by twenty-five per cent gives one hundred twenty-five crore rupees for a connected group.
 
@@ -154,7 +154,7 @@ N035 · Careful here on an exam habit: older textbooks measured that forty per c
 
 > 1 C: "Trap Card: Old rule = 40% of Net Worth · Current (w.e.f. 1 Jul 2026) = 40% of Eligible Capital Base (Tier 1)"
 
-N036 · Alongside RBI's market cap sits an older law passed by Parliament: the Banking Regulation Act, nineteen forty-nine.
+N036 · Alongside RBI's market cap sits an older law passed by Parliament: the Banking Regulation Act, nineteen forty-nine. And its base is different. Here we count on paid-up share capital and reserves, not on Tier One.
 
 > 1 M: "Statutory gate: Banking Regulation Act, 1949"
 
@@ -216,7 +216,7 @@ N050 · Section twenty, sub-section one, clause b of the Banking Regulation Act 
 
 > 1 C: "BR Act s. 20(1)(b): Ban on loans/commitments to bank directors or firms/companies where director is interested"
 
-N051 · The same ban covers companies where a bank director is a director or holds substantial interest, unless that company is a subsidiary of the bank, a not-for-profit Section Eight company, or a government company. Own shares, own directors, never on the bank's own risk.
+N051 · The same ban covers companies where a bank director is a director or holds a substantial interest, that is, a big share in it, unless that company is a subsidiary of the bank, a not-for-profit Section Eight company, or a government company. Own shares, own directors, never on the bank's own risk.
 
 > 1 N: "Hook: 'Own shares, own directors, never on the bank's own risk'"
 
@@ -230,7 +230,7 @@ N053 · For instance, a director may take a personal loan against their own fixe
 
 N054 · One quick check before we move on: suppose a bank director already had a housing loan from the bank two years before joining the board. Can the bank let that old loan run to maturity, or can it enhance the limit today?
 
-> 1 C: "the question stays on the board" · H: 5 s
+> 1 C: "the question stays on the board" · H: 8 s
 
 N055 · The pre-existing loan may run its original course, but the bank cannot renew, alter, or enhance it while that person remains a director.
 
@@ -274,9 +274,9 @@ N064 · Why does RBI say no here? Because funding land purchases by private buil
 
 > 1 C: "RBI Prohibition 3: No fund-based or non-fund-based facility to private builders for acquiring land (even as part of a housing project)"
 
-N065 · Neither fund-based loans nor bank guarantees may be given to private builders to buy land, though project-linked construction finance on approved land is a different matter.
+N065 · A bank may not give a private builder a loan or a guarantee to buy land.
 
-> 1 B: "Land acquisition barred for private builders; approved construction distinct"
+> 1 B: "Private builder · buying land: no loan, no guarantee"
 
 N066 · Fourth, a businessman walks into the branch holding a fixed deposit receipt issued by another commercial bank and asks for an overdraft against it.
 
@@ -286,13 +286,13 @@ N067 · RBI advises banks to desist from granting advances against fixed deposit
 
 > 1 C: "RBI Prohibition 4: Desist from advances against FDRs / term deposits of other banks"
 
-N068 · Quick desk check: a private builder asks for a bank guarantee—not a cash loan—to pay a landowner for buying a plot. Is that permitted?
+N068 · The same builder has already bought his land, and the plan is approved. Now he wants money to put up the building. May the bank lend for that?
 
-> 1 C: "the question stays on the board" · H: 5 s
+> 1 C: "Check: land already bought, plan approved · loan for the construction?" · H: 5 s
 
-N069 · No. The restriction bars both fund-based and non-fund-based facilities to private builders for acquiring land.
+N069 · Yes. The ban is only on buying the land. For construction on approved land, the bank can lend.
 
-> 1 G: "Both FB and NFB barred for private-builder land acquisition"
+> 1 C: "Buying the land ✗ · Building on approved land ✓"
 
 ## 5 · Acquisition Finance: Four Guardrails from Twenty Twenty-Six
 
@@ -312,11 +312,11 @@ N073 · That acquirer must also have earned a net profit after tax, PAT for shor
 
 > 1 C: "Guardrail 1b: Positive PAT in each of previous 3 consecutive financial years (unlisted: BBB− or above)"
 
-N074 · Guardrail two, how much banks may fund: total bank financing cannot exceed seventy-five per cent of the independently assessed acquisition value, and the acquirer must bring the remaining twenty-five per cent from its own funds: profits kept, assets sold or fresh shares. Another loan does not count, except a short bridge that RBI allows a listed company.
+N074 · Guardrail two, how much banks may fund: total bank financing cannot exceed seventy-five per cent of the independently assessed acquisition value, and the acquirer must bring the remaining twenty-five per cent from its own funds: profits kept, assets sold or fresh shares. Another loan does not count, except a short bridge loan, which RBI allows a listed company until its own funds arrive.
 
 > 1 C: "Guardrail 2: Max 75% bank funding · Min 25% acquirer's own funds (no borrowings)"
 
-N075 · Guardrail three, the leverage limit: after the acquisition, the acquirer's consolidated debt-to-equity ratio cannot exceed three to one on a continuous basis.
+N075 · Guardrail three, the leverage limit: after the acquisition, the debt-to-equity ratio of the acquirer and its whole group together cannot exceed three to one on a continuous basis.
 
 > 1 C: "Guardrail 3: Post-acquisition consolidated Debt-to-Equity ≤ 3:1"
 
@@ -324,7 +324,7 @@ N076 · Guardrail four, the bank's own roof: a bank's total acquisition finance 
 
 > 1 C: "Guardrail 4: Bank's aggregate acquisition finance ≤ 20% of eligible capital base (inside 40% CME)"
 
-N077 · Hold those four numbers together in one line: five hundred net worth, three years profit, seventy-five bank, three to one debt.
+N077 · So four numbers: five hundred crore of net worth, three years of profit, seventy-five per cent from the bank, and debt not more than three times equity.
 
 > 1 N: "Hook: 'Five hundred net worth, three years profit, seventy-five bank, three to one debt'"
 
@@ -366,7 +366,7 @@ N085 · Nira Bank has Tier One capital of one thousand two hundred crore rupees,
 
 N086 · Question one: Deccan Textiles, a single corporate borrower, asks for a fresh exposure of two hundred sixty crore rupees. Can the credit committee sanction this on its own, or does it need Board approval?
 
-> 1 C: "Case Q1: Deccan Textiles asks ₹260 cr" · H: 10 s
+> 1 C: "Case Q1: Deccan Textiles asks ₹260 cr" · H: 20 s
 
 N087 · Work strictly on the one thousand two hundred crore rupees of Tier One capital, ignoring Tier Two. Type one thousand two hundred, multiply by twenty, press per cent: the normal single-borrower ceiling is two hundred forty crore rupees.
 
@@ -378,7 +378,7 @@ N088 · Two hundred sixty crore rupees exceeds the normal ceiling by twenty cror
 
 N089 · Question two: while checking files, Kalyani discovers that Deccan Textiles guarantees every loan of Satara Yarns, and the guarantee is so large that a claim would sink Deccan Textiles too. Satara Yarns already has seventy crore rupees with Nira Bank. Can even the Board approve the full two hundred sixty crore rupees now?
 
-> 1 C: "Case Q2: Satara Yarns ₹70 cr (guaranteed by Deccan Textiles)" · H: 10 s
+> 1 C: "Case Q2: Satara Yarns ₹70 cr (guaranteed by Deccan Textiles)" · H: 20 s
 
 N090 · Because of that guarantee, the two firms are economically interdependent and form one group of connected counterparties. Their combined exposure would be two hundred sixty plus seventy, which is three hundred thirty crore rupees.
 
@@ -414,7 +414,7 @@ N097 · Yes. Under RBI's Credit Risk Management Directions, a non-fund-based fac
 
 ## Closing Recall
 
-N098 · Before we step off the platform, let us test three essentials from memory—no notes in front of you.
+N098 · Three things from today, without your notes.
 
 > 1 S: "Quiet recall check"
 
