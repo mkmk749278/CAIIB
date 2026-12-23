@@ -82,7 +82,7 @@ N017 · Every valid discrete probability distribution must pass two checks. Firs
 
 > 1 C: "Two Validity Checks: (1) 0 ≤ P(x) ≤ 1 for every x · (2) ∑ P(x) = 1 exactly"
 
-N018 · Notice our second memory hook: Every table adds to one before you multiply. Always run that sum check first!
+N018 · Remember this simple check before you multiply: every probability table must add up to one. Always run that sum check first.
 
 > 1 C: "Hook: Every table adds to one before you multiply"
 
@@ -102,7 +102,7 @@ N022 · For Alka, checking that probabilities sum to one guarantees no economic 
 
 > 1 N: "Branch takeaway: Checking ∑ P(x) = 1 ensures no scenario is missing"
 
-N022a · The same table can be read as a running total. Zero cash-outs, zero point four zero. One or fewer, zero point four zero plus zero point three zero, that is zero point seven zero. Two or fewer, zero point nine zero. Three or fewer, one.
+N022a · Now look back at Farooq's ATM cash-outs table. That same table can also be read as a running total: zero cash-outs is zero point four zero; one or fewer is zero point four zero plus zero point three zero, which is zero point seven zero; two or fewer is zero point nine zero; and three or fewer is one.
 
 > 1 B: "0: 0.40 | ≤ 1: 0.70 | ≤ 2: 0.90 | ≤ 3: 1.00"
 
@@ -130,7 +130,7 @@ N022f · The CDF. With the PDF, you still have to find an area.
 
 > 1 G: "CDF ✓"
 
-N022g · One smooth curve has come up as a sum: the exponential distribution. It is used for how long you wait, or how long a machine lasts. You need only the mean.
+N022g · Before we return to Alka's loan product, one smooth continuous curve has come up as a sum in past papers: the exponential distribution. It is used for how long you wait or how long a machine lasts, and you need only the mean.
 
 
 > 1 S: a curve that starts high and falls away · "exponential: waiting time, lifetime"
@@ -176,11 +176,11 @@ N028 · Row two, normal year: press four, times, zero point five zero, equals tw
 
 > 1 B: "Row 2: 4 × 0.50 = +2.0"
 
-N029 · Row three, downturn: watch the minus sign! The loss is minus six lakh. Press six, times, zero point two zero, equals one point two — and remember it is a loss, so jot down minus one point two.
+N029 · Row three, downturn: watch the minus sign. The loss is minus six lakh. Press six times zero point two zero to get one point two, and because it is a loss, jot down minus one point two.
 
 > 1 B: "Row 3: −6 × 0.20 = −1.2 (keep the minus sign!)"
 
-N030 · Now combine the three jotted figures: press three point zero, plus, two point zero, minus, one point two, equals three point eight. The expected profit is plus three point eight lakh rupees!
+N030 · Now combine the three jotted figures: press three point zero plus two point zero minus one point two, which equals three point eight. The expected profit is plus three point eight lakh rupees.
 
 > 1 B: "E(X) = 3.0 + 2.0 − 1.2 = +3.8 lakh rupees"
 
@@ -230,7 +230,7 @@ N041 · Row two: press four, times, four, times, zero point five zero, equals ei
 
 > 1 B: "Row 2: 4 × 4 × 0.50 = 8.0"
 
-N042 · Row three: remember that minus six times minus six is positive thirty-six! A squared number is never negative. Press six, times, six, times, zero point two zero, equals seven point two. Jot down seven point two.
+N042 · Row three: remember that minus six times minus six is positive thirty-six. A squared number is never negative. Press six times six times zero point two zero to get seven point two, and jot down seven point two.
 
 > 1 B: "Row 3: (−6) × (−6) × 0.20 = 36 × 0.20 = 7.2 (always positive!)"
 
@@ -246,15 +246,15 @@ N045 · Step three: subtract to get Variance. Press forty-five point two, minus,
 
 > 1 B: "Var(X) = 45.2 − 14.44 = 30.76"
 
-N046 · Step four: take the square root for Standard Deviation. With thirty point seven six on screen, press the square-root key: you get five point five four six — about five point five five lakh rupees!
+N046 · Step four: take the square root for Standard Deviation. With thirty point seven six on screen, press the square-root key and you get five point five four six, or about five point five five lakh rupees.
 
 > 1 B: "SD(X) = √30.76 ≈ 5.546 lakh rupees"
 
-N047 · Look at what that number tells Alka immediately: expected profit is three point eight lakh, while the typical swing is five point five five lakh — bigger than the average profit itself! That is a high-volatility product that needs a tight credit cap before launch.
+N047 · Look at what that number tells Alka right away: expected profit is three point eight lakh, while the typical swing is five point five five lakh, bigger than the average profit itself. That is a high-volatility product that needs a tight credit cap before launch.
 
 > 1 N: "Branch takeaway: SD (₹5.55L) > E(X) (₹3.80L) → high risk, needs credit cap"
 
-N048 · Now your turn on a four-row board table that closely mirrors a past exam sum. The table is up on the board: daily ATM outages X take the values zero, one, two, and three, with probabilities zero point two five, zero point one five, zero point two zero, and zero point four zero. First check they add to one, then find E of X, Variance, and Standard Deviation. Stop the video while you work through the four rows.
+N048 · Now your turn on a four-row board table of daily ATM outages that mirrors a past exam sum. The values from zero to three outages and their probabilities are on the board — starting with zero at zero point two five and ending with three at zero point four zero. First check that they add to one, then find E of X, Variance, and Standard Deviation. Stop the video while you work through the four rows.
 
 > 1 C: "Board Table (ATM Outages): X = 0 (0.25) · 1 (0.15) · 2 (0.20) · 3 (0.40) · Find E(X), Var(X), SD(X)" · H: 15 s
 
@@ -278,7 +278,7 @@ N053 · Finally, press the square-root key on one point four eight seven five: y
 
 > 1 B: "SD(X) = √1.4875 ≈ 1.22 outages"
 
-N053x · And if the paper gives you forty days and asks for the standard error too? Divide by the root of forty. One point two one nine six by six point three two four six is zero point one nine two eight.
+N053x · And if a paper gives you forty days and asks for the standard error of that average? Divide the standard deviation by the square root of forty. One point two one nine six divided by six point three two four six is zero point one nine two eight.
 
 > 1 B: "n = 40: SE = 1.2196 ÷ √40 = 1.2196 ÷ 6.3246 = 0.1928 · (÷ 40 ✗)"
 
@@ -305,7 +305,7 @@ N054 · Now Farooq brings in the rupee bill for those ATM outages. Every time Lu
 
 > 1 S: Farooq's cash-van invoice · Daily Cost Y = ₹200 fixed + ₹500 × X outages
 
-N055 · Do we need to rebuild the entire four-row table from scratch in rupees? Not at all! Linear transformation rules update the mean, variance, and standard deviation in one quick step.
+N055 · Do we need to rebuild the entire four-row table from scratch in rupees? Not at all. Linear transformation rules update the mean, variance, and standard deviation in one quick step.
 
 > 1 C: "Linear Transform Y = a + bX · Mean: E(a + bX) = a + b·E(X)"
 
@@ -313,11 +313,11 @@ N056 · First, the mean follows both the fixed shift — two hundred here — an
 
 > 1 B: "E(Y) = 200 + (500 × 1.75) = 200 + 875 = ₹1,075/day"
 
-N057 · Now pause and think about spread! Adding a fixed two hundred rupee fee to every single day lifts Monday, Tuesday, and Wednesday by the exact same two hundred rupees. Did the gap between a busy day and a quiet day change by even one paisa? No!
+N057 · Now pause and think about spread. Adding a fixed two hundred rupee fee to every single day lifts Monday, Tuesday, and Wednesday by the same two hundred rupees. Did the gap between a busy day and a quiet day change by even one paisa? No.
 
 > 1 G: "Fixed shift (+a) moves all values equally → adds ZERO to Variance or SD!"
 
-N058 · That is why the constant a vanishes completely from Variance and Standard Deviation. Only the multiplier b affects spread: Standard Deviation gets multiplied by the absolute value of b, while Variance — because it is in squared units — gets multiplied by b squared!
+N058 · That is why the constant a vanishes completely from Variance and Standard Deviation. Only the multiplier b affects spread: Standard Deviation gets multiplied by the absolute value of b, while Variance — because it is in squared units — gets multiplied by b squared.
 
 > 1 C: "Spread Rules: SD(a + bX) = |b| · SD(X) · Var(a + bX) = b² · Var(X)"
 
@@ -325,7 +325,7 @@ N058a · Books change the letters. One writes a times X plus b, another writes a
 
 > 1 C: "aX + b or a + bX: the ADDED number drops out · the MULTIPLIER stays (squared in variance)"
 
-N058b · And if you see such a table as a chart, the height of each bar is the probability of that value. All the heights together make one.
+N058b · One quick chart note before we move on: when any discrete probability table is drawn as a bar chart, the height of each bar is the probability of that value, and all the bar heights together make one.
 
 > 1 C: "Probability chart: bar height = P(X = x) · heights add to 1"
 
@@ -341,7 +341,7 @@ N061 · Now try a past-exam favorite yourself — it takes three key presses. If
 
 > 1 C: "Given Var(X) = 3 · Find Var(4X + 2)" · H: 10 s
 
-N062 · The constant plus two drops out completely. The multiplier four gets squared: four times four equals sixteen. Now multiply sixteen times three to get forty-eight. Never multiply three by four to get twelve, and never add two!
+N062 · The constant plus two drops out completely. The multiplier four gets squared: four times four equals sixteen. Now multiply sixteen times three to get forty-eight. Never multiply three by four to get twelve, and never add two.
 
 > 1 B: "Var(4X + 2) = 4² × Var(X) = 16 × 3 = 48"
 
@@ -355,7 +355,7 @@ N064 · Now let us step out of Lucknow and test our full toolkit at a fresh bran
 
 > 1 S: Subarnarekha Bank, Jamshedpur branch · Dipankar, Barnali and Pranjal reviewing POS support sheets
 
-N065 · Jamshedpur has rolled out a Point of Sale, or POS, card-machine scheme for small merchants, and the board displays the branch's three-row daily service-ticket distribution. Daily service tickets X take the values zero, one, or two, with probabilities zero point two zero for zero tickets, zero point five zero for one ticket, and a missing value k for two tickets.
+N065 · Jamshedpur has rolled out a Point of Sale, or POS, card-machine scheme for small merchants, and the board shows the three-row daily service-ticket table. Tickets X run from zero to two, with known probabilities for zero and one tickets and a missing value k for two tickets.
 
 > 1 C: "Jamshedpur POS Tickets (X): 0 (P = 0.20) · 1 (P = 0.50) · 2 (P = k)"
 
@@ -475,7 +475,7 @@ N093 · Try this one small habit at your desk this week: whenever a new deposit 
 
 > 1 N: "Desk habit: Always ask for scenario probabilities behind any projected return"
 
-N094 · Today we finished with a single yes-or-no borrower EMI check; next class, Alka asks what happens when Lucknow runs that exact same yes-or-no check across ten independent loans in a row — moving straight into the Binomial and Poisson distributions.
+N094 · Today we finished with a single yes-or-no borrower EMI check; next class, Alka asks what happens when Lucknow runs that same yes-or-no check across ten independent loans in a row — moving straight into the Binomial and Poisson distributions.
 
 > 1 C: "Next class (A11): Binomial & Poisson Distributions"
 

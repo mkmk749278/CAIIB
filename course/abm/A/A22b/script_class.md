@@ -191,7 +191,7 @@ N044 · Look at the entire bottom row: zero, zero, plus twenty, plus ten. Not a 
 
 > 1 G: "Optimal Table 2 bottom row: [0, 0, +20, +10] >= 0 -> OPTIMAL!"
 
-N045 · Read Alka's final answer straight off the right hand side: X equals thirty housing loans, Y equals forty MSME loans, S one and S two are zero, and total profit Z is fifty times thirty, one thousand five hundred, plus forty times forty, one thousand six hundred, equals three thousand one hundred thousand, or thirty one lakh rupees — matching our graph to the exact rupee.
+N045 · Read Alka's final answer straight off the right hand side: X equals thirty housing loans, Y equals forty MSME loans, and both S one and S two are zero. Total profit Z is fifty times thirty — one thousand five hundred — plus forty times forty — one thousand six hundred — which equals three thousand one hundred thousand, or thirty one lakh rupees, matching our graph to the exact rupee.
 
 > 1 B: "Final answer: x = 30, y = 40, s1 = 0, s2 = 0, Z = 3,100 (₹31.00 lakh)."
 
@@ -216,7 +216,7 @@ N049 · Now your turn to practice the two remaining table skills: first, computi
 
 > 1 C: "Learner Drill 2 (New Row Elimination)."
 
-N050 · Suppose a new pivot row for X one is one, zero point five, zero point two five, zero, with right hand side twenty. An old row S two is three, five, zero, one, with right hand side ninety. Notice old row S two has three in the pivot column. Compute the new S two row, and pause the video if you want a little extra time.
+N050 · Look at the two rows on the board: our new pivot row for X one has right hand side twenty, and old row S two has three in the pivot column with right hand side ninety. Compute the new S two row, and pause the video if you want a little extra time.
 
 > 1 B: "Old s2: [3, 5, 0, 1 | 90] minus 3 × New pivot [1, 0.5, 0.25, 0 | 20]" · H: 25 s
 
@@ -228,11 +228,11 @@ N052 · Now subtract from old row S two: three minus three is zero; five minus o
 
 > 1 B: "New s2 row: [0, 3.5, -0.75, 1 | 30]."
 
-N053 · Now try reading a finished final table. A final maximisation table shows basic variables X one equals twenty five earning forty thousand each, and X two equals fifteen earning thirty thousand each, with bottom Z minus C row showing zero, zero, plus fifteen under S one, and plus eight under S two. Is it optimal, what is total profit Z, and what is one extra hour of resource one worth?
+N053 · Now try reading a finished final table. Basic variable X one equals twenty five earning forty thousand each, and X two equals fifteen earning thirty thousand each. The bottom Z minus C row shows zero under X one and X two — plus fifteen under S one and plus eight under S two. Is this table optimal, what is total profit Z, and what is one extra hour of resource one worth?
 
 > 1 C: "Learner Drill 3 (Read Final Table): x1 = 25 (c=40), x2 = 15 (c=30), z_j - c_j = [0, 0, +15, +8]" · H: 20 s
 
-N054 · Let us check. First, every Z minus C entry is zero or positive, so yes, it is optimal. Second, press forty times twenty five to get one thousand; press thirty times fifteen to get four hundred fifty; add them to get one thousand four hundred fifty thousand, or fourteen point five lakh rupees. Third, the shadow price under S one is fifteen, so one extra hour of resource one is worth fifteen thousand rupees.
+N054 · Let us check. First, every Z minus C entry is zero or positive so the table is optimal. Second, press forty times twenty five to get one thousand and thirty times fifteen to get four hundred fifty; add them to get one thousand four hundred fifty thousand, or fourteen point five lakh rupees. Third, the shadow price under S one is fifteen — so one extra hour of resource one is worth fifteen thousand rupees.
 
 > 1 B: "Solution: Optimal (all >= 0) | Z = 1,000 + 450 = 1,450 (₹14.50 lakh) | Shadow price s1 = ₹12k."
 

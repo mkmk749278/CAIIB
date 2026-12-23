@@ -93,7 +93,7 @@ N020 · Now watch how fast the complement rule handles the follow-up question of
 
 > 1 B: "Find P(X ≥ 1) = 1 − P(X = 0)"
 
-N021 · Instead of adding one, two, three, four, and five defaults separately, compute zero defaults first: five C zero is one, zero point one to the zero is one, so P of zero is simply zero point nine to the fifth power.
+N021 · Instead of adding every positive default count from one up to five separately, compute zero defaults first: five C zero is one and zero point one to the zero is one, so P of zero is simply zero point nine to the fifth power.
 
 > 1 B: "P(X = 0) = (0.90)^5"
 
@@ -325,7 +325,7 @@ N077 · Now multiply e to the minus three by three: zero point zero four nine ei
 
 > 1 G: "P(1) = 0.0498 × 3 = 0.1494"
 
-N078 · Keep that scaling rule locked: change the window, scale lambda first, then compute the probability.
+N078 · Remember this simple order: when the time window changes, scale lambda first, then compute the probability.
 
 > 1 C: "Memory Hook 4: 'Change the window, scale lambda first, then touch the formula.'"
 
@@ -365,7 +365,7 @@ N087 · With lambda equal to one, P of zero is simply e to the minus one, which 
 
 > 1 G: "P(0) = e to the power −1 = 0.3679"
 
-N087a · One strange-looking question came up once. A restaurant gets one hundred visitors a day on average, Poisson. What is the chance of exactly one hundred? Your calculator can't work out the factorial of one hundred.
+N087a · Before we look at curve shapes, one unusual Poisson question came up in a past paper. A restaurant gets one hundred visitors a day on average, and the question asks for the chance of exactly one hundred. Your calculator cannot work out the factorial of one hundred.
 
 
 > 1 B: "λ = 100 · P(X = 100) = ?" · 2 N: "100! → calculator error"

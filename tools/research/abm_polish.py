@@ -3,7 +3,7 @@
 
   abm_polish.py write <round> <ID> [<ID> ...]   task files research/abm/tasks/task_ABM_POLISH<round>_<i>_r1.md
   abm_polish.py show <JOB>                      scores and the stops Gemini named
-  abm_polish.py apply <JOB> [--skip ID:line,..] put its line edits into the scripts; refuses an edit that changes a number or a name
+  abm_polish.py apply <JOB> [--skip ID:line,..] [--force ID:line,..] put its line edits into the scripts; refuses an edit that changes a number or a name
 """
 import re, subprocess, sys
 from collections import Counter
@@ -75,7 +75,7 @@ def blocks(job):
 
 def nums(t): return Counter(w for w in re.findall(r"[a-z]+", t.lower()) if w in NUM and w not in ('no', 'only', 'first', 'second', 'one', 'not'))
 
-def apply(job, skip):
+def apply(job, skip, force=None):  # force: only these ID:line edits, checked by hand
     for i, part in blocks(job):
         p = script(i); s = p.read_text(); done = 0
         for raw in part.split('\n'):
@@ -85,6 +85,7 @@ def apply(job, skip):
             card = '[CARD]' in new; new = new.split('[CARD]')[0].strip()
             new = re.sub(r'\s*\(pause \d+ s\)', '', new)
             if f'{i}:{n}' in skip: print(f'  {i} {n}: skipped by hand'); continue
+            if force is not None and (plus or f'{i}:{n}' not in force): continue
             old = re.search(rf'(?m)^{n} · (.*)$', s)
             if not old: print(f'  {i} {n}: no such line'); continue
             if plus:
@@ -95,7 +96,7 @@ def apply(job, skip):
             if new == old[1]: continue
             if re.search(r'\d', new): print(f'  {i} {n}: digits, refused: {new}'); continue
             a, b = nums(old[1]), nums(new)
-            if a != b and not card:
+            if a != b and not card and force is None:
                 print(f'  {i} {n}: numbers differ {dict((a - b) + (b - a))}\n     OLD {old[1]}\n     NEW {new}'); continue
             if card: print(f'  {i} {n}: CARD, check the cue\n     OLD {old[1]}\n     NEW {new}')
             s = s[:old.start(1)] + new + s[old.end(1):]; done += 1
@@ -107,4 +108,6 @@ if __name__ == '__main__':
     elif c == 'show':
         for j in a:
             for i, part in blocks(j): print(j, part.split('\n')[0]); print('   ', ' '.join(re.findall(r'(?m)^\**Stops?:?.*$', part))[:400])
-    elif c == 'apply': apply(a[0], set(a[a.index('--skip') + 1].split(',')) if '--skip' in a else set())
+    elif c == 'apply':
+        opt = lambda o: set(a[a.index(o) + 1].split(',')) if o in a else None
+        apply(a[0], opt('--skip') or set(), opt('--force'))

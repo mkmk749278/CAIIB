@@ -176,7 +176,7 @@ N039 · Then you draw a random sample from every single stratum. Notice that wor
 
 > 1 G: "Highlight: Homogeneous INSIDE each stratum; sample from EVERY stratum"
 
-N040 · How many files should come from each stratum under proportionate allocation? Each stratum gets the exact same share of the sample as its share of the population: multiply the total sample size by that group's size, then divide by the total population.
+N040 · How many files should come from each stratum under proportionate allocation? Each stratum gets the same share of the sample as its share of the population: multiply the total sample size by that group's size, then divide by the total population.
 
 > 1 B: "Formula: n_i = n × (N_i ÷ N) | Or sampling fraction f = n ÷ N, then n_i = N_i × f"
 
@@ -188,7 +188,7 @@ N042 · Now multiply each stratum size by zero point zero five. Retail: one thou
 
 > 1 B: "Table fill: Retail 55 | MSME 30 | Agri 15 | Total = 55 + 30 + 15 = 100 ✓"
 
-N043 · Let us double-check using the direct share formula: one hundred times one thousand one hundred, divided by two thousand, is fifty-five; one hundred times six hundred, divided by two thousand, is thirty; one hundred times three hundred, divided by two thousand, is fifteen. Add them up: fifty-five plus thirty plus fifteen equals one hundred. Exact match.
+N043 · Let us double-check using the direct share formula: one hundred times one thousand one hundred divided by two thousand is fifty-five; one hundred times six hundred divided by two thousand is thirty; one hundred times three hundred divided by two thousand is fifteen. Add them up: fifty-five plus thirty plus fifteen equals one hundred — both ways give the same counts.
 
 > 1 B: "Check: 55 + 30 + 15 = 100 ✓"
 
@@ -298,7 +298,7 @@ N067 · Any summary measure—mean, median, mode, or standard deviation—calcul
 
 > 1 B: "Left: Parameter = Population measure (μ, σ, N) — fixed, usually unknown"
 
-N068 · When the exact same summary measure—mean, median, mode, or standard deviation—is calculated from a sample of one hundred loans, it is called a Statistic. We write the sample mean as x-bar and the sample standard deviation as small s.
+N068 · When the same summary measure—mean, median, mode, or standard deviation—is calculated from a sample of one hundred loans, it is called a Statistic. We write the sample mean as x-bar and the sample standard deviation as small s.
 
 > 1 B: "Right: Statistic = Sample measure (x̄, s, n) — varies from sample to sample"
 
@@ -352,7 +352,7 @@ N079 · On your basic eight-function calculator, take the square root of the sam
 
 > 1 B: "Method 1: √81 = 9 → SE = 36 ÷ 9 = ₹4.00 lakh | Keys: 81 √ (9); 36 ÷ 9 = (4)"
 
-N080 · Let us double-check by an independent route—through the variance of the sample mean. Square thirty-six by pressing thirty-six times thirty-six: one thousand two hundred ninety-six. Divide by eighty-one: you get sixteen. Press the square root key on sixteen: you get four lakh rupees again. Exact match.
+N080 · Let us double-check by an independent route—through the variance of the sample mean. Square thirty-six by pressing thirty-six times thirty-six: one thousand two hundred ninety-six. Divide by eighty-one: you get sixteen. Press the square root key on sixteen: you get four lakh rupees again — the same answer.
 
 > 1 B: "Method 2: Var(x̄) = (36 × 36) ÷ 81 = 1,296 ÷ 81 = 16 → SE = √16 = ₹4.00 lakh ✓"
 
@@ -386,11 +386,11 @@ N087 · Now watch Farooq walk into a trap that many of us fall into. Suppose at 
 
 > 1 C: "Board: σ = ₹24 lakh | n = 36 → SE = 24 ÷ √36 = 24 ÷ 6 = ₹4 lakh"
 
-N088 · Kalpana asks Alka to cut that Standard Error in half—from four lakh rupees down to two lakh rupees. Farooq immediately volunteers: let us double the sample from thirty-six files to seventy-two files!
+N088 · Kalpana asks Alka to cut that Standard Error in half—from four lakh rupees down to two lakh rupees. Farooq immediately volunteers: let us double the sample from thirty-six files to seventy-two files.
 
 > 1 S: "Farooq suggesting n = 72 to halve the error"
 
-N089 · Let us test Farooq's guess on the calculator. Press seventy-two, then square root: you get roughly eight point four eight five three. Now divide twenty-four by eight point four eight five three: you get about two point eight three lakh rupees—nowhere near two lakh rupees!
+N089 · Let us test Farooq's guess on the calculator. Press seventy-two, then square root: you get roughly eight point four eight five three. Now divide twenty-four by eight point four eight five three: you get about two point eight three lakh rupees—nowhere near two lakh rupees.
 
 > 1 B: "Test n = 72: √72 ≈ 8.4853 → SE = 24 ÷ 8.4853 ≈ ₹2.83 lakh ≠ ₹2 lakh ✗"
 
@@ -418,7 +418,7 @@ N095 · Let us check both ways. Directly by the four-times rule: press forty-nin
 
 > 1 B: "Method 1: 49 × 4 = 196 accounts ✓"
 
-N096 · Independent check via implied sigma: at forty-nine accounts, the square root is seven, so implied sigma is eight times seven, which is fifty-six lakh rupees. To reach a Standard Error of four, divide fifty-six by four to get fourteen, then fourteen times fourteen equals one hundred ninety-six accounts. Exact match.
+N096 · Independent check via implied sigma: at forty-nine accounts, the square root is seven, so implied sigma is eight times seven, which is fifty-six lakh rupees. To reach a Standard Error of four, divide fifty-six by four to get fourteen, then fourteen times fourteen equals one hundred ninety-six accounts — the same figure.
 
 > 1 B: "Method 2: σ = 8 × √49 = 56 → √n = 56 ÷ 4 = 14 → n = 14 × 14 = 196 ✓"
 
@@ -432,7 +432,7 @@ N096b · The Standard Error of a proportion is the square root of p times q, div
 
 > 1 C: "SE of a proportion = √(p × q ÷ n)"
 
-N096c · Suppose twenty per cent of a sample of one hundred files are overdue. So p is zero point two, and q is zero point eight. Press zero point two, times, zero point eight, equals, zero point one six. Divide by one hundred, zero point zero zero one six. Now the square root key: zero point zero four, or four per cent.
+N096c · Suppose twenty per cent of a sample of one hundred files are overdue. So p is zero point two and q is zero point eight. Press zero point two times zero point eight equals zero point one six. Divide by one hundred to get zero point zero zero one six. Now press the square root key: you get zero point zero four, or four per cent.
 
 
 > 1 B: calculator "0.2 × 0.8 = 0.16 · ÷ 100 = 0.0016 · √ = 0.04"

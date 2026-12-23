@@ -44,11 +44,11 @@ N008 · Let us name our terms and letters aloud first, so every symbol is plain 
 
 > 1 B: "Time Series: observations recorded at successive regular intervals of time · Y = actual value · X = coded time"
 
-N009 · A time series is simply a sequence of observations recorded at regular intervals of time — every day, every month, every quarter, or every year. We call the observed figure capital Y, and the four forces inside it TSCI: capital T for Secular Trend, capital S for Seasonal Variation, capital C for Cyclical Variation, and capital I for Irregular Variation.
+N009 · A time series is a sequence of observations recorded at regular time intervals such as monthly or quarterly. We call the observed figure capital Y, and the four forces inside it TSCI, standing for Trend, Seasonal, Cyclical and Irregular variation.
 
 > 1 G: Highlight T, S, C, I on board
 
-N010 · Force one is Secular Trend, capital T: the smooth, broad, long-term direction of the series — upward, downward, or steady — over many years, like Gomti Bank's steady multi-year deposit growth or the long-run rise in the Consumer Price Index, CPI.
+N010 · Force one is Secular Trend, written as capital T. It is the smooth long-term direction over many years — upward, downward or steady — like Gomti Bank's multi-year deposit growth or the long-run rise in the Consumer Price Index, CPI.
 
 > 1 N: "T · Secular Trend: smooth long-term upward or downward drift over many years"
 
@@ -164,7 +164,7 @@ N037 · When the window length is an odd number — like three years or five yea
 
 > 1 N: "Odd period k (3, 5): MA sits cleanly on the middle period"
 
-N038 · Watch a three-year moving average on Dheeraj's exact same five-year deposit numbers: two hundred ten, two hundred thirty-five, two hundred fifty, two hundred seventy-five, and three hundred five.
+N038 · Watch a three-year moving average on Dheeraj's same five-year deposit table on the board, starting at two hundred ten and rising to three hundred five.
 
 > 1 B: "3-Yr MA on [210, 235, 250, 275, 305]:"
 
@@ -254,7 +254,7 @@ N059 · But if we code the middle of the time periods as zero so that the sum of
 
 > 1 B: "When ΣX = 0: a = ΣY ÷ n | b = ΣXY ÷ ΣX²"
 
-N060 · But there is a condition: those two shortcut formulas work only when the coded X values add up to zero. If you code years as one, two, three, four, five, their sum is fifteen, not zero, and the shortcuts give a wrong answer.
+N060 · There is one condition: those two shortcut formulas work only when the coded X values add up to zero. If you code five years as one through five, their sum is fifteen, not zero, so the shortcuts give a wrong answer.
 
 > 1 G: "Trap alert: Check ΣX = 0 BEFORE using a = ΣY ÷ n and b = ΣXY ÷ ΣX²!"
 
@@ -294,7 +294,7 @@ N069 · If you have four years — Years one, two, three, four — the centre fa
 
 > 1 N: "Even n = 4: origin between Yr 2 & Yr 3 · 1 unit of X = HALF a year"
 
-N070 · So Year one gets minus three, Year two gets minus one, Year three gets plus one, and Year four gets plus three. Notice two vital things: first, minus three minus one plus one plus three still sums cleanly to zero; second, every consecutive year jumps by two units of X, so Year five will be plus five, not plus four.
+N070 · So the four years take the odd steps minus three, minus one, plus one and plus three. Notice two things: they still sum cleanly to zero, and every consecutive year jumps by two units of X, so Year five will be plus five and not plus four.
 
 > 1 G: "Each full year = +2 steps in X (Yr 4 is +3 ⇒ Yr 5 is +5!)"
 
@@ -318,7 +318,7 @@ N075 · Press thirty-two divided by twenty equals one point six zero crore per h
 
 > 1 B: "Forecast Yr 5 (X = +5): 1.60 [×] 5 [=] 8 [+] 15 [=] ₹23.00 cr"
 
-N076 · Your turn — hit pause if you need a little extra time on your calculator. Kalpana's digital transactions in lakh over four years are twenty, twenty-four, thirty, and thirty-four. Using X equal to minus three, minus one, plus one, plus three, find a, find b, and forecast Year five at X equal to plus five.
+N076 · Your turn — pause the video if you need extra time on your calculator. Look at Kalpana's four-year digital transactions in lakh on the board, from twenty up to thirty-four, with the even-year X codes beside them. Find a and b, then forecast Year five at X equal to plus five.
 
 > 1 B: "Your turn (Even n = 4): Y = [20, 24, 30, 34] · X = [−3, −1, +1, +3] · Find a, b, and Yr 5 (X = +5)" · H: 25 s
 
@@ -334,7 +334,7 @@ N079 · Finally, Year five sits at X equal to plus five: press two point four ze
 
 > 1 B: "Forecast Yr 5 (X = +5): 2.40 [×] 5 [=] 12 [+] 27 [=] 39 lakh" · G: Highlight 39 lakh
 
-N080 · Before our case study, keep two quick extra rules in your pocket — both have appeared as crisp one-mark questions in past exams.
+N080 · Before our case study, keep two quick extra rules in your pocket — both have appeared as direct one-mark questions in past exams.
 
 > 1 C: "Curved (Parabolic) Trend: Y_c = a + bX + cX² · When ΣX = 0 & ΣX³ = 0, middle slope is still b = ΣXY ÷ ΣX²"
 
@@ -350,7 +350,7 @@ N082p · Take care, a similar name means another sum. A trend percentage against
 
 > 1 B: "Trend % against a base year = (current − base) ÷ base × 100 = (250 − 200) ÷ 200 × 100 = 25 %"
 
-N082a · The same thing has a second name, with a small change. Take actual minus trend, and divide it by the trend. This is the relative cyclical residual.
+N082a · Now come back to Percentage of Trend. It has a second version with a small change: take actual minus trend and divide by the trend. This is the relative cyclical residual.
 
 
 > 1 C: "Relative cyclical residual = (Actual − Trend) ÷ Trend × 100"
@@ -370,7 +370,7 @@ N082d · These two figures also show you an outlier, a figure that lies far away
 
 > 1 S: small bars near a line, one bar far above, circled "outlier"
 
-N082e · Now back to the curve for a moment. Its middle number, b, was easy. To find a and c, the paper gives two equations.
+N082e · Now come back to the second-degree parabola for a moment. Its middle number, b, was easy. To find a and c, the paper gives two equations.
 
 
 > 1 C: "ΣY = n·a + c·ΣX² · ΣX²Y = a·ΣX² + c·ΣX⁴"

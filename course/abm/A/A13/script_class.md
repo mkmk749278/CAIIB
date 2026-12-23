@@ -10,7 +10,7 @@
 
 ## Warm-up
 
-N001 · At Gomti Bank's Lucknow branch, Dheeraj finishes checking the normal-curve homework from our last class before the shutters even go up: for exam scores with a mean of sixty and a standard deviation of ten, a score of seventy-five sits one point five zero standard deviations above the mean — seventy-five minus sixty, divided by ten, equals plus one point five zero — and the band from fifty to seventy is one standard deviation on each side, which holds sixty-eight point two six per cent, or roughly sixty-eight per cent, of all candidates.
+N001 · At Gomti Bank's Lucknow branch, Dheeraj finishes checking the normal-curve homework from our last class before the shutters even go up. For exam scores with a mean of sixty and a standard deviation of ten, a score of seventy-five sits one point five zero standard deviations above the mean: seventy-five minus sixty divided by ten equals plus one point five zero. The band from fifty to seventy is one standard deviation on each side, which holds sixty-eight point two six per cent — roughly sixty-eight per cent — of all candidates.
 
 > 1 S: Lucknow credit desk; Dheeraj closes normal-curve notebook · N: "z = (75 − 60) ÷ 10 = +1.50 · 50 to 70 = μ ± 1σ = 68.26% (≈ 68%)"
 
@@ -36,19 +36,19 @@ N006 · Alka stops first at Dheeraj's credit desk. Regional Credit Head Kalpana 
 
 > 6 S: Lucknow credit desk; Dheeraj opens corporate term-loan file for Alka
 
-N007 · In plain banking words, Expected Loss — written E L — is the average rupee loss a bank anticipates on a loan over a given horizon, usually one year, taking together how likely the borrower is to default, how much money is exposed when default happens, and what share of that exposure is actually lost after collateral is sold.
+N007 · In plain banking words, Expected Loss — written EL — is the average rupee loss a bank anticipates on a loan over a given horizon, usually one year, taking together how likely the borrower is to default, how much money is exposed when default happens, and what share of that exposure is actually lost after collateral is sold.
 
 > 7 N: "Expected Loss (EL) = anticipated average credit loss over 1 year" · [F1]
 
-N008 · Notice the three building blocks. First is Probability of Default — written P D — the chance, as a decimal or percentage, that the borrower defaults within the year. Second is Exposure at Default — written E A D — the total rupee amount outstanding when default strikes.
+N008 · Notice the three building blocks. First is Probability of Default — written PD — the chance, as a decimal or percentage, that the borrower defaults within the year. Second is Exposure at Default — written EAD — the total rupee amount outstanding when default strikes.
 
 > 8 B: Credit Desk card — "PD = Probability of Default · EAD = Exposure at Default"
 
-N009 · Third is Loss Given Default — written L G D — the fraction of that exposure the bank still loses after selling security and collecting recoveries. Multiply all three together and you have the core credit-risk formula: Expected Loss equals Probability of Default times Loss Given Default times Exposure at Default.
+N009 · Third is Loss Given Default — written LGD — the fraction of that exposure the bank still loses after selling security and collecting recoveries. Multiply all three together and you have the core credit-risk formula: Expected Loss equals Probability of Default times Loss Given Default times Exposure at Default.
 
 > 9 C: "EL = PD × LGD × EAD" · [F1][F2]
 
-N010 · Here is the biggest trap at the credit desk, and it has caught many candidates in past exams. A question often gives you the Recovery Rate — say sixty-five per cent — instead of giving you Loss Given Default directly.
+N010 · Here is a common trap at the credit desk, and it has caught many candidates in past exams. A question often gives you the Recovery Rate — say sixty-five per cent — instead of giving you Loss Given Default directly.
 
 > 10 G: Highlight warning — "LGD = 1 − Recovery Rate (NEVER plug Recovery Rate directly, NEVER use 1 − LGD)"
 
@@ -60,7 +60,7 @@ N012 · Hold this hook at the credit desk: recovery is what you save; Loss Given
 
 > 12 C: Hook 1 — "Recovery is what you save; Loss Given Default is what you lose"
 
-N013 · Let us also separate Expected Loss from Unexpected Loss — written U L — in one clean sentence, because banks fund them from two different pockets. Expected Loss is a normal cost of doing lending business, so the bank covers it through loan interest pricing and provisions. Unexpected Loss — the rare, severe spike in defaults during a slump — is absorbed by the bank's regulatory capital.
+N013 · Let us also separate Expected Loss from Unexpected Loss — written UL — in one clean sentence, because banks fund them from two different pockets. Expected Loss is a normal cost of doing lending business, so the bank covers it through loan interest pricing and provisions. Unexpected Loss — the rare, severe spike in defaults during a slump — is absorbed by the bank's regulatory capital.
 
 > 13 B: Two pockets — "Expected Loss (EL) → Loan pricing & provisions · Unexpected Loss (UL) → Regulatory capital"
 
@@ -72,15 +72,15 @@ N015 · Step one: convert recovery into Loss Given Default. Press one, minus, ze
 
 > 15 B: Calc tape — 1 − 0.65 = 0.35 (LGD)
 
-N016 · Step two: multiply Exposure at Default, Probability of Default, and Loss Given Default straight across. Press forty, times, zero point zero two five, equals — your display shows one — then times, zero point three five, equals. Your final display shows zero point three five crore rupees, which is thirty-five lakh rupees.
+N016 · Step two: multiply Exposure at Default, Probability of Default, and Loss Given Default straight across. Press forty times zero point zero two five equals. Your display shows one. Now press times zero point three five equals. Your final display shows zero point three five crore rupees, which is thirty-five lakh rupees.
 
 > 16 B: Calc tape — 40 × 0.025 = 1 · × 0.35 = 0.35 cr (₹35.00 lakh)
 
-N017 · Let us verify that a second way by finding the Expected Loss percentage rate first: press zero point zero two five, times, zero point three five, equals — zero point zero zero eight seven five, or zero point eight seven five per cent of the loan — then times, forty, equals zero point three five crore rupees. Exact match. That tells Alka that Dheeraj must build at least eighty-seven point five basis points of expected credit cost into the loan's pricing and provisioning budget.
+N017 · Let us verify that a second way by finding the Expected Loss percentage rate first. Press zero point zero two five times zero point three five equals. That gives zero point zero zero eight seven five, or zero point eight seven five per cent of the loan. Multiply that by forty to get zero point three five crore rupees — the same figure. That tells Alka that Dheeraj must build at least eighty-seven point five basis points of expected credit cost into the loan's pricing and provisioning budget.
 
 > 17 N: "Check: EL rate = 0.025 × 0.35 = 0.00875 (0.875%) · 40 × 0.00875 = ₹0.35 cr (₹35 lakh)"
 
-N017a · What if the customer has not drawn the full limit? A borrower in trouble usually draws more before he fails. So the bank counts the drawn amount plus a part of the undrawn amount. That part is called the Credit Conversion Factor, C C F.
+N017a · One more credit-desk detail before you try a sum: what if the customer has not drawn the full limit? A borrower in trouble usually draws more before he fails. So the bank counts the drawn amount plus a part of the undrawn amount. That part is called the Credit Conversion Factor, or CCF.
 
 
 > 1 C: "EAD = drawn + undrawn × CCF"
@@ -113,7 +113,7 @@ N021 · Alka now crosses the hall to Operations Officer Farooq, who is reviewing
 
 > 21 S: Lucknow treasury desk; Farooq holds daily government-bond valuation sheet
 
-N022 · To measure that market risk in one rupee number, banks use Value at Risk — written V a R. In plain words, Value at Risk is the maximum expected loss a portfolio could suffer over a chosen holding period at a chosen confidence level under normal market conditions.
+N022 · To measure that market risk in one rupee number, banks use Value at Risk — written VaR. In plain words, Value at Risk is the maximum expected loss a portfolio could suffer over a chosen holding period at a chosen confidence level under normal market conditions.
 
 > 22 N: "Value at Risk (VaR) = maximum expected loss over holding period t at a chosen confidence level" · [F3]
 
@@ -142,7 +142,7 @@ N027 · Let us work Farooq's bond portfolio together. The portfolio is worth fif
 
 > 27 N: "Teacher Sum 2a · Position = ₹50 cr · σ_daily = 1.2% (0.012) · 95% (z = 1.645)"
 
-N028 · On your basic calculator, press fifty, times, one point six four five, equals — your display shows eighty-two point two five — then times, zero point zero one two, equals. Your final display shows zero point nine eight seven crore rupees, or ninety-eight point seven zero lakh rupees.
+N028 · On your basic calculator, press fifty times one point six four five equals. Your display shows eighty-two point two five. Now press times zero point zero one two equals. Your final display shows zero point nine eight seven crore rupees, or ninety-eight point seven zero lakh rupees.
 
 > 28 B: Calc tape — 50 × 1.645 = 82.25 · × 0.012 = ₹0.9870 cr (₹98.70 lakh)
 
@@ -162,7 +162,7 @@ N032 · Let us press the keys cleanly on the basic calculator, starting with the
 
 > 32 B: Calc tape — 10 √ = 3.162278 · × 0.987 = ₹3.1212 cr
 
-N033 · Do the same for ninety-nine per cent ten-day VaR: press ten, square root — three point one six two two seven seven six — then times, one point three nine eight, equals. Your display shows four point four two zero nine crore rupees. Let us check a second way by scaling daily volatility first: zero point zero one two times square root of ten is zero point zero three seven nine four seven three, times two point three three, times fifty, equals four point four two zero nine crore rupees. Exact match. Hold this hook: VaR guards one tail, and time grows by its square root.
+N033 · Do the same for ninety-nine per cent ten-day VaR: press ten and hit the square root key to get three point one six two two seven seven six. Multiply by one point three nine eight equals four point four two zero nine crore rupees. Let us check a second way by scaling daily volatility first: zero point zero one two times square root of ten is zero point zero three seven nine four seven three. Multiply by two point three three and then by fifty to get four point four two zero nine crore rupees — the same figure. Hold this hook: VaR guards one tail, and time grows by its square root.
 
 > 33 C: Hook 2 — "VaR guards one tail, and time grows by its square root" · Check: 0.012 × √10 × 2.33 × 50 = ₹4.4209 cr
 
@@ -170,7 +170,7 @@ N034 · Your turn on the basic calculator. Farooq's desk holds a twenty-crore-ru
 
 > 34 C: "Learner Sum 2 · Position = ₹20 cr · σ_daily = 1% (0.01) · 99% (z = 2.33) → Find 1-day & 10-day VaR" · H: 15 s
 
-N035 · Check your display. For one-day VaR, press twenty, times, two point three three, equals — forty-six point six — then times, zero point zero one, equals zero point four six six zero crore rupees, or forty-six point six zero lakh rupees.
+N035 · Check your display. For one-day VaR, press twenty times two point three three equals. Your display shows forty-six point six. Now press times zero point zero one equals to get zero point four six six zero crore rupees, or forty-six point six zero lakh rupees.
 
 > 35 B: Calc tape — 20 × 2.33 × 0.01 = ₹0.4660 cr (₹46.60 lakh)
 
@@ -194,7 +194,7 @@ N040 · Step one: find daily volatility. The square root of twenty-five is five,
 
 > 40 B: Calc tape — √25 = 5 · 0.05 ÷ 5 = 0.01 (1% daily σ)
 
-N041 · Step two: multiply Position, z, and daily volatility. Press forty, times, one point six five, equals — sixty-six — then times, zero point zero one, equals zero point six six crore rupees, or sixty-six lakh rupees. Let us check a second way by computing monthly VaR first and dividing by five: forty times one point six five times zero point zero five equals three point three zero crore, divide by five equals zero point six six crore. Exact match.
+N041 · Step two: multiply Position, z, and daily volatility. Press forty times one point six five equals sixty-six. Now press times zero point zero one equals zero point six six crore rupees, or sixty-six lakh rupees. Let us check a second way by computing monthly VaR first and dividing by five: forty times one point six five times zero point zero five equals three point three zero crore. Divide by five and you get zero point six six crore — the same figure.
 
 > 41 B: Calc tape — 40 × 1.65 × 0.01 = ₹0.66 cr (₹66 lakh) · Check: (40 × 1.65 × 0.05) ÷ 5 = ₹0.66 cr
 
@@ -206,7 +206,7 @@ N043 · Your turn on the basic calculator. A treasury book of twenty-five crore 
 
 > 43 C: "Learner Sum 3 · Position = ₹25 cr · Monthly σ = 6% (25 days) · 95% (z = 1.645) → Find 1-day VaR" · H: 15 s
 
-N044 · Check your display. First scale volatility down from month to day: square root of twenty-five is five, so press zero point zero six, divide, five, equals zero point zero one two, or one point two per cent daily. Now press twenty-five, times, one point six four five, equals — forty-one point one two five — then times, zero point zero one two, equals zero point four nine three five crore rupees, or forty-nine point three five lakh rupees.
+N044 · Check your display. First scale volatility down from month to day: the square root of twenty-five is five, so press zero point zero six divided by five equals zero point zero one two, or one point two per cent daily. Now press twenty-five times one point six four five equals forty-one point one two five. Multiply by zero point zero one two equals zero point four nine three five crore rupees, or forty-nine point three five lakh rupees.
 
 > 44 B: Calc tape — 0.06 ÷ 5 = 0.012 · 25 × 1.645 × 0.012 = ₹0.4935 cr (₹49.35 lakh)
 
@@ -234,7 +234,7 @@ N050 · Your turn on the basic calculator. A portfolio is worth fifty thousand r
 
 > 50 C: "Learner Sum 4 · Position = ₹50,000 · μ = 8% (0.08) · σ = 15% (0.15) · 95% (z = 1.645) → Find 1-month VaR" · H: 15 s
 
-N051 · Check your display. Step one: press one point six four five, times, zero point one five, equals — zero point two four six seven five. Step two: press minus, zero point zero eight, equals — zero point one six six seven five. Step three: press times, fifty thousand, equals eight thousand three hundred thirty-seven rupees and fifty paise. For Farooq, subtracting the expected return keeps the bank from locking up excess risk capital on a portfolio that earns a steady monthly return.
+N051 · Check your display. Step one: press one point six four five times zero point one five equals zero point two four six seven five. Step two: press minus zero point zero eight equals zero point one six six seven five. Step three: press times fifty thousand equals eight thousand three hundred thirty-seven rupees and fifty paise. For Farooq, subtracting the expected return keeps the bank from locking up excess risk capital on a portfolio that earns a steady monthly return.
 
 > 51 B: Calc tape — 1.645 × 0.15 = 0.24675 · − 0.08 = 0.16675 · × 50,000 = ₹8,337.50
 
@@ -243,7 +243,7 @@ N051a · What we did till now is only one way to find Value at Risk. It is calle
 
 > 1 S: three boxes "Parametric: bell curve" "Historical: past days" "Monte Carlo: computer paths"
 
-N051p · Some papers call it the correlation method. It takes how sensitive each part of the portfolio is, and joins them with volatilities and correlations. It needs a holding period and a confidence level. And no random scenarios are thrown; that is the Monte Carlo method.
+N051p · Some papers call it the correlation method. It takes how sensitive each part of the portfolio is and joins them with volatilities and correlations. It needs a holding period and a confidence level, and it does not generate random scenarios — we will see that in the Monte Carlo method in a moment.
 
 > 1 C: "Parametric = variance-covariance = correlation method · inputs: sensitivities, volatility, correlation, holding period, confidence · Monte Carlo = random scenarios"
 
@@ -264,7 +264,7 @@ N051d · Historical simulation.
 
 ## Chapter 3 · The Options Desk: Payoffs, Put-Call Parity, and Five Pricing Inputs
 
-N052 · Alka now walks to the third desk of the morning, where Kalpana has forwarded a client enquiry on options. Let us recall in one plain line what an option is: imagine an Indian importer who must pay dollars three months from now and buys a call option to lock in a ceiling exchange rate — the option gives the importer the right, but never the obligation, to buy at that agreed strike price while walking away if the market rate turns cheaper.
+N052 · Alka now walks to the third desk of the morning, where Kalpana has forwarded a client enquiry on options. Let us recall in one plain line what an option is: imagine an Indian importer who must pay dollars three months from now and buys a call option to fix a ceiling exchange rate — the option gives the importer the right, but never the obligation, to buy at that agreed strike price while walking away if the market rate turns cheaper.
 
 > 52 S: Options desk; importer's currency hedge quote from Kalpana · N: "Option = right without obligation to buy (Call) or sell (Put) at strike K"
 
@@ -280,15 +280,15 @@ N055 · Before expiry, an option's market price has two parts: Intrinsic Value �
 
 > 55 N: "Option Price = Intrinsic Value + Time Value · Higher volatility (σ) raises BOTH Call and Put values"
 
-N056 · Now comes the central equation at the options desk: Put-Call Parity. Consider two portfolios built on the same non-dividend-paying asset, with the exact same strike price K and the exact same expiry date T.
+N056 · Now comes the central equation at the options desk: Put-Call Parity. Consider two portfolios built on the same non-dividend-paying asset, with the same strike price K and the same expiry date T.
 
 > 56 S: Farooq draws a balance scale on the options whiteboard · [F5]
 
-N057 · On the left pan, hold one European call option plus cash equal to the Present Value — written P V — of the strike price, which is K times the discount factor e to the minus r T that the exam question gives you as a decimal. On the right pan, hold one European put option plus one unit of the underlying asset at today's spot price S.
+N057 · On the left pan, hold one European call option plus cash equal to the Present Value — written PV — of the strike price, which is K times the discount factor e to the minus r T that the exam question gives you as a decimal. On the right pan, hold one European put option plus one unit of the underlying asset at today's spot price S.
 
 > 57 B: Put-Call Parity Balance Scale — Left pan: C + K·e⁻ʳᵀ · Right pan: P + S · [F6]
 
-N058 · At expiry, whether the market finishes above the strike or below the strike, both pans pay the exact same rupee amount. Therefore, to prevent risk-free arbitrage profit, both pans must cost the exact same amount today: Call price plus Present Value of strike equals Put price plus Spot price.
+N058 · At expiry, whether the market finishes above the strike or below the strike, both pans pay the same rupee amount. Therefore, to prevent risk-free arbitrage profit, both pans must cost the same amount today: Call price plus Present Value of strike equals Put price plus Spot price.
 
 > 58 C: "Put-Call Parity (European, no dividend): C + K·e⁻ʳᵀ = P + S" · [F6]
 
@@ -316,7 +316,7 @@ N064 · Your turn on the basic calculator. A non-dividend stock trades at a spot
 
 > 64 C: "Learner Sum 5 · S = ₹310 · K = ₹300 · P = ₹8 · e⁻ʳᵀ = 0.95 → Find European Call C" · H: 15 s
 
-N065 · Check your display. First compute the Present Value of the strike: press three hundred, times, zero point nine five, equals two hundred eighty-five rupees. Next isolate the call on the balance scale — Call equals Put plus Spot minus Present Value of strike: press eight, plus, three hundred ten, equals — three hundred eighteen — then minus, two hundred eighty-five, equals thirty-three rupees. Check both pans: thirty-three plus two hundred eighty-five is three hundred eighteen, and eight plus three hundred ten is three hundred eighteen.
+N065 · Check your display. First compute the Present Value of the strike: press three hundred times zero point nine five equals two hundred eighty-five rupees. Next isolate the call on the balance scale — Call equals Put plus Spot minus Present Value of strike. Press eight plus three hundred ten equals three hundred eighteen. Now press minus two hundred eighty-five equals thirty-three rupees. Check both pans: thirty-three plus two hundred eighty-five is three hundred eighteen, and eight plus three hundred ten is three hundred eighteen.
 
 > 65 B: Calc tape — 300 × 0.95 = 285 · 8 + 310 − 285 = ₹33.00 · Check: 33 + 285 = 318 = 8 + 310
 
@@ -394,7 +394,7 @@ N078 · Question five: a non-dividend stock trades at a spot price of four hundr
 
 > 78 C: "Case Q5 · S = ₹410 · K = ₹400 · C = ₹36 · e⁻ʳᵀ = 0.95 → Find European Put P" · H: 15 s
 
-N079 · Check your display. First compute the Present Value of the strike: press four hundred, times, zero point nine five, equals three hundred eighty rupees. Now press three hundred eighty, plus, thirty-six, equals — four hundred sixteen — then minus, four hundred ten, equals six rupees. Check both pans: thirty-six plus three hundred eighty equals four hundred sixteen, and six plus four hundred ten equals four hundred sixteen.
+N079 · Check your display. First compute the Present Value of the strike: press four hundred times zero point nine five equals three hundred eighty rupees. Now press three hundred eighty plus thirty-six equals four hundred sixteen. Then press minus four hundred ten equals six rupees. Check both pans: thirty-six plus three hundred eighty equals four hundred sixteen, and six plus four hundred ten equals four hundred sixteen.
 
 > 79 B: Calc tape — 400 × 0.95 = 380 · 380 + 36 − 410 = ₹6.00 · Check: 416 = 416
 

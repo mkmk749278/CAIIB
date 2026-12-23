@@ -20,7 +20,7 @@ N002 · First, the simplex homework. The entering column had minus two against f
 
 ## Why Simulation Exists
 
-N003 · Now look at Farooq's morning headache. Every weekday at nine thirty, he has to requisition wrapped cash packets from the currency chest for the teller counters. Over the past one hundred working days, daily demand has bounced randomly between ten, twenty, thirty, and forty packets, with no neat pattern. If he orders too few, counters run dry before lunch; if he orders too many, idle cash sits in the branch vault earning nothing.
+N003 · Now look at Farooq's morning headache. Every weekday at nine thirty he has to requisition wrapped cash packets from the currency chest for the teller counters. Over the past one hundred working days, daily demand has bounced randomly between ten and forty packets in steps of ten with no neat pattern. If he orders too few, counters run dry before lunch. If he orders too many, idle cash sits in the branch vault earning nothing.
 
 > 3 S: Gomti Bank Cash-Packet Demand · 10, 20, 30, or 40 packets/day (random)
 
@@ -88,7 +88,7 @@ N018 · Now pick up your basic exam calculator and add the five demands: ten, th
 
 > 18 S: Basic Calculator · 10 + 30 + 20 + 40 + 20 = 120 → ÷ 5 = 24.00 packets/day
 
-N019 · Now it is your turn on the same Lucknow table, which stays on the board in front of you. Simulate the next five days using these five random numbers on the board: zero five, eighty-nine, sixty-four, ninety-two, and fifty-eight. Map each number to its packet demand, add the five demands, and divide by five to get your simulated average.
+N019 · Now it is your turn on the same Lucknow table in front of you. Simulate the next five days using the five random numbers shown on the board — starting with zero five and ending with fifty-eight. Map each number to its packet demand, add the five demands, and divide by five to get your simulated average.
 
 > 19 S: Your Turn (Lucknow Table: 10: 00–19 | 20: 20–54 | 30: 55–84 | 40: 85–99) · RNs: 05, 89, 64, 92, 58 · Find 5-day average · H: 30 s
 
@@ -155,7 +155,7 @@ N030 · First, every simulation separates controllable inputs, the ones Farooq d
 
 > 30 S: Controllable Inputs (decision levers: servers, stock) vs Uncontrollable Inputs (random demand, weather)
 
-N030a · Two checks come before anyone trusts the model, and their names look alike. Verification asks: did we build the model correctly, with no mistakes in the program? Validation asks: does it behave like the real branch?
+N030a · One quick aside before the second term: two checks come before anyone trusts the model, and their names look alike. Verification asks: did we build the model correctly, with no mistakes in the program? Validation asks: does it behave like the real branch?
 
 
 > 1 C: "Verification = model built correctly · Validation = model matches the real world"
@@ -174,7 +174,7 @@ N033 · Time to put all of this to work in a five-question exam-style case at a 
 
 > 33 S: Case · Musi Commercial Bank, Warangal · Stock = 30 cards/day · Profit/sold = ₹80 · Loss/unsold = ₹20
 
-N034 · Over the past fifty working days, daily demand for travel cards was twenty cards on fifteen days, thirty cards on twenty days, forty cards on ten days, and fifty cards on five days. That table stays on the board for all five questions, along with four random numbers for a four-day trial: eighteen, seventy-four, forty-two, and ninety-five.
+N034 · Over the past fifty working days, daily demand for travel cards ranged from twenty to fifty cards across the four rows on the board. That table stays on the board for all five questions, along with the four random numbers for a four-day trial — starting with eighteen and ending with ninety-five.
 
 > 34 S: Warangal Demand (50 days) · 20: 15d | 30: 20d | 40: 10d | 50: 5d · 4-Day RNs: 18, 74, 42, 95
 

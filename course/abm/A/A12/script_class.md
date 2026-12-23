@@ -48,7 +48,7 @@ N009 · This has come up in past exams as a straight recognition question: the n
 
 > 1 C: "Normal curve: Bell-shaped · Continuous probability distribution" [F1]
 
-N010 · Picture the peak right in the middle: because both halves are exact mirror images, the mean, the median, and the mode all sit at that exact same centre point of eighteen days.
+N010 · Picture the peak right in the middle: because both halves are mirror images, the mean, the median, and the mode all sit at that one centre point of eighteen days.
 
 > 1 B: Vertical centre line at μ = 18 · N: "Mean = Median = Mode = 18 days"
 
@@ -97,7 +97,7 @@ N020a · And for the exact middle ninety per cent, it is one point six four five
 
 > 1 C: "Middle 90% → ±1.645 · 95% → ±1.96 · 99% → ±2.58"
 
-N021 · On Lucknow's desk, press one point nine six times four equals seven point eight four; then eighteen minus seven point eight four is ten point one six days, and eighteen plus seven point eight four is twenty-five point eight four days. Keep this rhyme handy: sixty-eight, ninety-five, ninety-nine point seven — and one point nine six for ninety-five clean.
+N021 · Now let us find that middle ninety-five per cent band on Lucknow's desk. Press one point nine six times four to get seven point eight four; then eighteen minus seven point eight four is ten point one six days, and eighteen plus seven point eight four is twenty-five point eight four days. Remember the three bands — sixty-eight, ninety-five, and ninety-nine point seven — and use one point nine six for an exact ninety-five.
 
 > 1 N: "1.96 × 4 = 7.84 → 18 − 7.84 = 10.16; 18 + 7.84 = 25.84 days" · C: "Hook: 68, 95, 99.7 — and 1.96 for 95 clean"
 
@@ -187,7 +187,7 @@ N039b · In that second table, one point five zero shows zero point nine three t
 
 > 1 B: "from the far left: 1.50 → 0.9332 · upper tail = 1 − 0.9332 = 0.0668"
 
-N040 · Stop right here before pressing a single key. This is the commonest slip in the whole lesson, and past papers go for it again and again.
+N040 · Now pause before pressing a single key on our centre-to-z table. This is the commonest slip in the whole lesson, and past papers test it again and again.
 
 > 1 C: "Trap: 0.4332 is the CENTRE slice (0 to 1.50), NOT the tail!"
 
@@ -215,7 +215,7 @@ N046 · Multiply by one hundred to read it as a percentage: six point six eight 
 
 > 1 B: Keys — "1000 × 0.0668 = [66.8] ≈ 67 files"
 
-N047 · Let us double-check that another way: the full cumulative area to the left of z equals one point five is the left half zero point five zero zero zero plus the centre slice zero point four three three two, which is zero point nine three three two; subtracting from one gives one minus zero point nine three three two equals zero point zero six six eight. Exact match.
+N047 · Let us double-check that another way: the full cumulative area to the left of z equals one point five is the left half zero point five zero zero zero plus the centre slice zero point four three three two, which is zero point nine three three two; subtracting from one gives one minus zero point nine three three two equals zero point zero six six eight — the same answer.
 
 > 1 N: "Check 2: 1 − (0.5000 + 0.4332) = 1 − 0.9332 = 0.0668 ✓"
 
@@ -223,7 +223,7 @@ N048 · Now Farooq asks about the lower tail: what share of Lucknow loans finish
 
 > 1 S: Farooq pointing to the left tail below 12 days
 
-N049 · Because the normal bell is a perfect mirror image, the slice from the centre down to minus one point five has the exact same area as the slice from the centre up to plus one point five: zero point four three three two.
+N049 · Because the normal bell is a perfect mirror image, the slice from the centre down to minus one point five has the same area as the slice from the centre up to plus one point five: zero point four three three two.
 
 > 1 G: Mirror left slice (−1.50 to 0) = 0.4332 on bell curve
 
@@ -285,7 +285,7 @@ N063 · Press zero point four three three two, minus, zero point one nine one fi
 
 > 1 B: Keys — "0.4332 − 0.1915 = [0.2417] = 24.17%"
 
-N064 · Quick second check using cumulative areas, each slice with the left half added: zero point nine three three two minus zero point six nine one five equals zero point two four one seven. Exact match.
+N064 · Quick second check using cumulative areas, each slice with the left half added: zero point nine three three two minus zero point six nine one five equals zero point two four one seven — the same answer.
 
 > 1 N: "Check 2: 0.9332 − 0.6915 = 0.2417 ✓"
 
@@ -335,15 +335,15 @@ N075 · Now reverse the z-score formula: since z counts how many standard deviat
 
 > 1 C: "Reverse formula: x = μ + (z × σ)" [F4]
 
-N076 · Watch your basic calculator order here! Never type eighteen plus one point six four five times four, because a simple left-to-right calculator will add eighteen and one point six four five first and wreck the sum.
+N076 · Watch your basic calculator order here. Never type eighteen plus one point six four five times four, because a simple left-to-right calculator will add eighteen and one point six four five first and spoil the sum.
 
 > 1 C: "Trap: Never type 18 + 1.645 × 4 on a basic calculator!"
 
-N077 · Instead, multiply z by the standard deviation first, then add the mean: press one point six four five, times, four, equals — the screen shows six point five eight. Now press plus, eighteen, equals — the screen shows twenty-four point five eight days.
+N077 · Instead, multiply z by the standard deviation first and then add the mean: press one point six four five times four and hit equals to see six point five eight, then press plus eighteen and hit equals to get twenty-four point five eight days.
 
 > 1 B: Keys — "1.645 × 4 = [6.58] → + 18 = [24.58 days]"
 
-N078 · Let us verify by plugging twenty-four point five eight back into the forward z formula: twenty-four point five eight minus eighteen equals six point five eight, divided by four equals one point six four five. Exact match. Keep the keystroke rule simple: multiply z by spread first, then add to the mean.
+N078 · Let us verify by plugging twenty-four point five eight back into the forward z formula: twenty-four point five eight minus eighteen equals six point five eight, divided by four equals one point six four five — confirmed. Keep the keystroke order simple: multiply z by spread first, then add to the mean.
 
 > 1 N: "Check 2: (24.58 − 18) ÷ 4 = 1.645 ✓" · C: "Hook: Multiply z by spread first, then add to the mean"
 
@@ -501,7 +501,7 @@ N115 · Pause for a moment and pull back the four core ideas from today's desk b
 
 > 1 S: 4-branch recall diagram with "Normal Curve" at centre · H: 12 s
 
-N116 · First, the bell and its bands: sixty-eight point two six, ninety-five point four four, and ninety-nine point seven three per cent, with one point nine six for an exact ninety-five. Second, the z-score: raw value minus mean, divided by standard deviation, where a minus sign only means left of average. Third, reading a centre-to-z table: sketch the bell first, subtract from zero point five for a tail, add across zero, and subtract on the same side. Fourth, working backwards: multiply z by standard deviation first, then add to the mean to get your branch cut-off.
+N116 · All four ideas sit on your summary card: the bell curve and its three bands; turning any figure into a z-score; sketching before you read a centre-to-z table; and working backwards by multiplying z by spread before adding the mean.
 
 > 1 M: reveal 4 nodes — "Bell & Bands" · "Z-Score" · "Tails & Slices" · "Reverse Cut-Off"
 

@@ -49,7 +49,7 @@ N009 · By the end of this class, you will build confidence intervals for both a
 
 ## Part 1 · What a Confidence Interval Really Means and Why Width Changes
 
-N010 · Every Confidence Interval has the exact same two-part skeleton: you start at your point estimate in the middle, and you step out by one Margin of Error to the left and one Margin of Error to the right.
+N010 · Every Confidence Interval has the same two-part skeleton: you start at your point estimate in the middle, and you step out by one Margin of Error to the left and one Margin of Error to the right.
 
 > 1 C: "Skeleton Card: Confidence Interval = Point Estimate ± Margin of Error (E)"
 
@@ -61,7 +61,7 @@ N012 · Here is a question that trips up even experienced bankers: when we repor
 
 > 1 N: "Concept check: What does 95% confidence mean?"
 
-N013 · Imagine Dheeraj drew one hundred separate random samples of sixty-four loans from the same branch portfolio and built one hundred separate confidence intervals using the exact same formula.
+N013 · Imagine Dheeraj drew one hundred separate random samples of sixty-four loans from the same branch portfolio and built one hundred separate confidence intervals using the same formula.
 
 > 1 S: "Visual: 100 horizontal intervals stacked vertically around a fixed vertical line μ"
 
@@ -127,7 +127,7 @@ N028 · That is why you must carry three two-sided critical Z numbers in your he
 
 > 1 B: "90% CI → 1.645 | 95% CI → 1.96 | 99% CI → 2.58 (2.576)"
 
-N029 · For ninety per cent confidence, five per cent sits in each tail, and Z is one point six four five; for ninety-five per cent confidence, two point five per cent sits in each tail, and Z is one point nine six; for ninety-nine per cent confidence, half a per cent sits in each tail, and Z is two point five eight, or two point five seven six in full.
+N029 · For ninety per cent confidence, five per cent sits in each tail and Z is one point six four five. For ninety-five per cent confidence, two point five per cent sits in each tail and Z is one point nine six. For ninety-nine per cent confidence, half a per cent sits in each tail and Z is two point five eight — two point five seven six in full.
 
 > 1 G: "Two-tail splits: 90% (5% each tail) | 95% (2.5% each tail) | 99% (0.5% each tail)"
 
@@ -177,7 +177,7 @@ N040 · Step three: subtract three point nine two from forty-five to get forty-o
 
 > 1 G: "95% CI = [₹41.08L, ₹48.92L] (width = ₹7.84L)"
 
-N041 · Now compare that against ninety-nine per cent confidence on the exact same sixty-four loans: multiply Standard Error two by two point five eight to get a Margin of Error of five point one six lakh rupees, which stretches the interval out to thirty-nine point eight four lakh up to fifty point one six lakh—a wider span of ten point three two lakh.
+N041 · Now compare that against ninety-nine per cent confidence on the same sixty-four loans: multiply Standard Error two by two point five eight to get a Margin of Error of five point one six lakh rupees, which stretches the interval out to thirty-nine point eight four lakh up to fifty point one six lakh—a wider span of ten point three two lakh.
 
 > 1 G: "99% CI = [₹39.84L, ₹50.16L] (width = ₹10.32L) | 90% CI = [₹41.71L, ₹48.29L] (width = ₹6.58L)"
 
@@ -255,7 +255,7 @@ N054 · Farooq checked two hundred savings accounts and found forty accounts wit
 
 > 1 B: "p̂ = 40 ÷ 200 = 0.20 (20%) | q̂ = 1 − 0.20 = 0.80 (80%)"
 
-N055 · The proportion Confidence Interval uses the exact same skeleton—point estimate plus or minus Z times Standard Error—except now the Standard Error of a proportion is the square root of sample proportion times one minus sample proportion, all divided by sample size.
+N055 · The proportion Confidence Interval uses the same skeleton—point estimate plus or minus Z times Standard Error—except now the Standard Error of a proportion is the square root of sample proportion times one minus sample proportion, all divided by sample size.
 
 > 1 C: "Formula: p̂ ± Z_(α/2) × √[ p̂ × (1 − p̂) ÷ n ]"
 
@@ -287,7 +287,7 @@ N062 · Let us verify together: two hundred and fifty-six divided by four hundre
 
 > 1 B: "p̂ = 256 ÷ 400 = 0.64 | q̂ = 1 − 0.64 = 0.36"
 
-N063 · Press zero point six four, times zero point three six, divided by four hundred, equals zero point zero zero zero five seven six, and press square root—it lands cleanly on zero point zero two four, or two point four percent!
+N063 · Press zero point six four, times zero point three six, divided by four hundred, equals zero point zero zero zero five seven six, and press square root—it lands cleanly on zero point zero two four, or two point four per cent.
 
 > 1 B: "Keys: 0.64 × 0.36 ÷ 400 = √ → SE(p̂) = 0.024 (exact!)"
 
@@ -317,7 +317,7 @@ N068 · On a basic calculator without a squaring key, compute the inside first: 
 
 > 1 B: "Keys: 1.96 × 16 ÷ 2.5 = (12.544) → × = → 157.3519"
 
-N069 · Stop right here—do not round one hundred and fifty-seven point three five down to one hundred and fifty-seven!
+N069 · Be careful here — do not round one hundred and fifty-seven point three five down to one hundred and fifty-seven.
 
 > 1 G: "TRAP: 157.35 → 158 (NEVER 157!)"
 
@@ -333,7 +333,7 @@ N072 · When no prior proportion is given, we plug in the conservative worst-cas
 
 > 1 C: "Memory Hook 4: 'Any fraction in sample size climbs up to the next whole number.'"
 
-N073 · Let us compute it on the basic calculator: since the square root of zero point two five is zero point five zero, press one point nine six, times zero point five, divided by zero point zero four, equals twenty-four point five; then multiply twenty-four point five by itself to get six hundred point two five—and round up to six hundred and one accounts!
+N073 · Let us compute it on the basic calculator: since the square root of zero point two five is zero point five zero, press one point nine six, times zero point five, divided by zero point zero four, equals twenty-four point five; then multiply twenty-four point five by itself to get six hundred point two five—and round up to six hundred and one accounts.
 
 > 1 B: "Keys: 1.96 × 0.5 ÷ 0.04 = (24.5) → × = → 600.25 → n = 601 accounts"
 
@@ -472,7 +472,7 @@ N099 · Question four: turn to Madhukar's mobile-banking survey of four hundred 
 
 > 1 B: "Case Q4: n = 400, x = 260 (p̂ = 0.65) → Find SE(p̂) and 95% CI" · H: 15 s
 
-N100 · Sample proportion is two hundred and sixty divided by four hundred, which is zero point six five, so one minus the proportion is zero point three five; press zero point six five, times zero point three five, divided by four hundred, equals zero point zero zero zero five six eight seven five, press square root, and you get a Standard Error of zero point zero two three eight five.
+N100 · Sample proportion is two hundred and sixty divided by four hundred, which is zero point six five, so one minus the proportion is zero point three five. Press zero point six five times zero point three five divided by four hundred equals zero point zero zero zero five six eight seven five. Press the square root key and you get a Standard Error of zero point zero two three eight five.
 
 > 1 B: "Keys: 0.65 × 0.35 ÷ 400 = √ → SE(p̂) = 0.023848 (~2.385%)"
 
@@ -484,7 +484,7 @@ N102 · Question five: next quarter, Head Office wants a ninety-five per cent Co
 
 > 1 B: "Case Q5: 95% (Z = 1.96), p = q = 0.50, E = 0.02 → Find minimum n" · H: 10 s
 
-N103 · Press one point nine six, times zero point five, divided by zero point zero two, equals forty-nine; multiply forty-nine by forty-nine, and it lands on an exact whole number—two thousand four hundred and one customers!
+N103 · Press one point nine six, times zero point five, divided by zero point zero two, equals forty-nine; multiply forty-nine by forty-nine, and it lands on an exact whole number—two thousand four hundred and one customers.
 
 > 1 G: "Q5 Answer: (1.96 × 0.5 ÷ 0.02)² = 49² = 2,401 customers"
 

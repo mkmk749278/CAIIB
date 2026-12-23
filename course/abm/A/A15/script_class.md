@@ -18,7 +18,7 @@ N002 · Twenty-five times nine gives two hundred twenty-five accounts, and you c
 
 > 1 N: "Check: σ = 6 × √25 = 30L · 30 ÷ √225 = 30 ÷ 15 = 2L"
 
-N003 · Good to have your pen and basic calculator ready beside Lucknow's credit ledger today.
+N003 · Keep your pen and basic calculator beside Lucknow's credit ledger today.
 
 > 1 C: "CAIIB Advanced Bank Management · Module A · Central Limit Theorem & Finite Population Multiplier · May / June 2027"
 
@@ -52,7 +52,7 @@ N010 · Let us quickly name the six short symbols we will use. Do not memorise t
 
 > 1 B: Symbol key on board: μ = population mean · σ = population SD · x̄ = sample mean · n = sample size · N = population size · SE = Standard Error
 
-N011 · Small Greek letter mu stands for the true population mean, small Greek letter sigma stands for the population standard deviation, x-bar stands for the sample mean, small n is the sample size, capital N is the total population size, and SE stands for Standard Error — the standard deviation of sample means.
+N011 · The card on your screen shows all six symbols we will use today — like mu for the true population mean, sigma for the population standard deviation, and SE for Standard Error — and every time one comes up, I will say the plain words beside it.
 
 > 1 G: Highlight each symbol as spoken: μ, σ, x̄, n, N, SE
 
@@ -166,7 +166,7 @@ N038 · So even though the branch loan book is skewed, there is only about a six
 
 > 1 S: Alka nods and notes 6.68% on Kalpana's memo
 
-N039 · Your turn now. Keep the exact same Gomti Bank loan book — mean eighteen lakh rupees, population standard deviation twelve lakh rupees, large regional pool — but now Alka pulls a bigger sample of sixty-four loans.
+N039 · Your turn now. Keep the same Gomti Bank loan book — mean eighteen lakh rupees, population standard deviation twelve lakh rupees, large regional pool — but now Alka pulls a bigger sample of sixty-four loans.
 
 > 1 B: "Your turn: μ = ₹18L · σ = ₹12L · n = 64 · Find P(x̄ < ₹15L)"
 
@@ -341,7 +341,7 @@ N076 · The individual loan balances are heavily right-skewed, with a true popul
 
 > 1 N: "Population: skewed right · μ = ₹50L · σ = ₹20L"
 
-N077 · Elango asks Credit Analyst Malathi and Audit Officer Kannan to pull a random sample of one hundred accounts without replacement. Five crisp questions follow, just like a five-mark exam caselet.
+N077 · Elango asks Credit Analyst Malathi and Audit Officer Kannan to pull a random sample of one hundred accounts without replacement. Five short questions follow, just like a five-mark exam caselet.
 
 > 1 N: "Sample: n = 100 without replacement · 5 Questions"
 
@@ -415,7 +415,7 @@ N094 · Rapid question one: which of the following statements about the Central 
 
 > 1 B: "Rapid Q1 (Find INCORRECT): A) n ≥ 50 · B) works without knowing pop shape · C) x̄ approaches normal as n grows" · H: 10 s
 
-N095 · Statement A is incorrect! The Central Limit Theorem threshold for a non-normal population is thirty or more, not fifty. Statements B and C are both true.
+N095 · Statement A is incorrect. The Central Limit Theorem threshold for a non-normal population is thirty or more, not fifty. Statements B and C are both true.
 
 > 1 G: "Q1 Answer: A is INCORRECT (threshold is n ≥ 30, not 50)"
 
@@ -435,7 +435,7 @@ N099 · Rapid question three: a bank's gold-loan ticket sizes are already normal
 
 > 1 B: "Rapid Q3: Already Normal pop (μ = ₹10L, σ = ₹3L) · N = 5,000 · n = 9 · Normal valid? SE?" · H: 7 s
 
-N100 · Yes, she can! Because the population is already normal, the sampling distribution of the sample mean is exact normal for any sample size — even nine, well below thirty.
+N100 · Yes, she can. Because the population is already normal, the sampling distribution of the sample mean is exact normal for any sample size — even nine, well below thirty.
 
 > 1 B: "Q3 Answer (Part 1): YES — Normal parent works for ANY n (even n = 9)"
 

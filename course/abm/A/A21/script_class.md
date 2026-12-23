@@ -22,7 +22,7 @@ N003 · In a six-year time series from two thousand twenty-one to two thousand t
 
 > 1 N: "2021, 2022, 2023, 2024, 2025, 2026 → X = ? (ΣX = 0, no decimals)" · H: 8 s
 
-N004 · Place the origin right between the two middle years, two thousand twenty-three and two thousand twenty-four, and step by two half-years at a time: minus five, minus three, minus one, plus one, plus three, plus five. They add neatly to zero, with not a single decimal in sight.
+N004 · Place the origin right between the two middle years, two thousand twenty-three and two thousand twenty-four, and step by two half-years at a time in odd numbers from minus five up to plus five. They add neatly to zero with no decimals in sight.
 
 > 1 N: "X = −5, −3, −1, +1, +3, +5 · ΣX = 0"
 
@@ -114,7 +114,7 @@ N024 · That last step is needed in every method. Four quarterly indices must ad
 
 > 1 C: normalization rule "Adjusted SI = Raw SI × (400 ÷ Sum of Raw SIs) · Monthly: use 1,200"
 
-N024a · Papers also say, find the modified mean. Some call it the revised mean. You have several ratios for the same quarter, one from each year. Before you take their average, you throw out the highest and the lowest, because one strange year can pull the average away.
+N024a · One small exam twist inside that averaging step: papers often ask for the modified mean, also called the revised mean. When you have several ratios for the same quarter across different years, throw out the highest and the lowest before averaging, because one strange year can pull the average away.
 
 
 > 1 S: five ratios in a row, the smallest and the largest crossed out "modified (revised) mean"
@@ -138,7 +138,7 @@ N025 · Keep this first pocket line steady: four quarters total four hundred, tw
 
 > 1 C: memory hook 1 "Four quarters total four hundred, twelve months total twelve hundred"
 
-N026 · Your turn on the board. Two years of gold-loan disbursals stand on the board in crore rupees: year one is sixty, seventy-two, ninety-two, eighty; year two is sixty-eight, eighty, one hundred, eighty-eight. Compute the third-quarter seasonal index by simple averages, and then deseasonalise an actual third-quarter disbursal of one hundred forty-four crore rupees. Because this takes more than three calculator steps, pause the video if you need longer.
+N026 · Your turn on the board. Two years of quarterly gold-loan disbursals in crore rupees are shown on the card. Compute the third-quarter seasonal index by simple averages, and then deseasonalise an actual third-quarter disbursal of one hundred forty-four crore rupees. Pause the video if you need longer.
 
 > 1 C: learner sum on board "Y1: 60, 72, 92, 80 · Y2: 68, 80, 100, 88 · Find Q3 SI & deseasonalise actual Q3 = ₹144 cr" · H: 15 s
 

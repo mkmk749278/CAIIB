@@ -207,7 +207,7 @@ N046 · Now let us put the calculator to work on Dheeraj's desk at Gomti Bank.
 
 > 1 M: "Roadmap glow: Part 3 — Computing Point Estimates (x̄, s², s, p̂)"
 
-N047 · Here are Dheeraj's six vehicle loans, picked at random, in lakh rupees: twenty, twenty-four, twenty-eight, thirty, thirty-four, and thirty-eight.
+N047 · Here are Dheeraj's six random vehicle loans on the board, ranging from twenty lakh to thirty-eight lakh rupees.
 
 > 1 C: "Board table (6 rows): Loan 1: ₹20L | Loan 2: ₹24L | Loan 3: ₹28L | Loan 4: ₹30L | Loan 5: ₹34L | Loan 6: ₹38L"
 
@@ -275,7 +275,7 @@ N064 · Let us check your work step by step. First, add the five loans: ten plus
 
 > 1 B: "Step 1: 10 + 12 + 14 + 16 + 18 = 70 → 70 ÷ 5 = ₹14.00 lakh ✓"
 
-N065 · Second, find the gaps from fourteen: minus four, minus two, zero, plus two, plus four. Square each gap: sixteen, four, zero, four, sixteen. Add those five squares: sixteen plus four plus zero plus four plus sixteen equals forty.
+N065 · Second, take each gap from fourteen and square it. Minus four and plus four each square to sixteen. Minus two and plus two each square to four, and zero squares to zero. Add those five squares: sixteen plus four plus zero plus four plus sixteen equals forty.
 
 > 1 B: "Step 2: Deviations −4, −2, 0, +2, +4 → Squares 16, 4, 0, 4, 16 → SS = 40"
 
@@ -337,7 +337,7 @@ N078 · Now let us travel south to Kaveri Grameen Bank in Thanjavur for a five-q
 
 > 1 S: "Kaveri Grameen Bank, Thanjavur regional cabin — Senthil, Lavanya, Prabhakar"
 
-N079 · Branch Manager Senthil, Credit Analyst Lavanya, and Inspection Officer Prabhakar are reviewing their farm-equipment loan portfolio. Five farm-equipment loans, picked at random, stand on the board, in lakh rupees: sixteen, eighteen, twenty-two, twenty-four, and thirty. In addition, out of two hundred loan files checked for collateral compliance, thirty-six lacked updated insurance policies.
+N079 · Branch Manager Senthil, Credit Analyst Lavanya, and Inspection Officer Prabhakar are reviewing their farm-equipment loan portfolio. Five random farm-equipment loans ranging from sixteen to thirty lakh rupees stand on the board. In addition, out of two hundred loan files checked for collateral compliance, thirty-six lacked updated insurance policies.
 
 > 1 C: "Board table (Thanjavur Case): 5 Loans (₹ lakh): 16 | 18 | 22 | 24 | 30 || Compliance check: 36 of 200 lacked updated insurance"
 

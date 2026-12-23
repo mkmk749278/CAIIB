@@ -46,7 +46,7 @@ N009 · Alka smiles and says, before we promise Kalpana a forecasting formula ne
 
 > 1 C: today's goal "Read a scatter diagram · Compute Pearson r (pairs, totals, covariance) & Spearman ρ (with and without ties) · Interpret r² · Separate SE(r) from PE"
 
-N010 · By the end of this class, you will be able to read a scatter diagram, compute correlation from raw pairs, totals, covariance, and ranks, explain what the square of correlation really tells you, and separate standard error from probable error.
+N010 · By the end of this class, you will be able to read a scatter diagram and compute correlation from raw pairs, totals, covariance, or ranks. You will also explain what the square of correlation really tells you and separate standard error from probable error.
 
 > 1 C: hold goal banner
 
@@ -134,11 +134,11 @@ N030 · Now let us compute r for Lucknow's five months using the deviation metho
 
 > 1 C: Lucknow 5-pair table on board — X (Marketing ₹ lakh): 2, 4, 6, 8, 10 · Y (Deposits ₹ crore): 10, 13, 18, 21, 28
 
-N031 · First, find the two means. The five marketing spends — two, four, six, eight, ten — add up to thirty; divide by five and the mean of X is six. The five deposit figures — ten, thirteen, eighteen, twenty-one, twenty-eight — add up to ninety; divide by five and the mean of Y is eighteen.
+N031 · First, find the two means from the five pairs on the board. The five marketing spends — starting at two and stepping up to ten — add up to thirty; divide by five and the mean of X is six. The five deposit figures — running from ten up to twenty-eight — add up to ninety; divide by five and the mean of Y is eighteen.
 
 > 1 N: "x̄ = 30 ÷ 5 = 6 · ȳ = 90 ÷ 5 = 18"
 
-N032 · Second, subtract each mean from its column to get the deviations, called dx and dy. Subtracting six from X gives minus four, minus two, zero, plus two, plus four. Subtracting eighteen from Y gives minus eight, minus five, zero, plus three, plus ten.
+N032 · Second, subtract each mean from its column to get the deviations, called dx and dy, shown row by row on the board. Subtracting six from X gives deviations from minus four up to plus four. Subtracting eighteen from Y gives deviations from minus eight up to plus ten.
 
 > 1 C: add columns dx = [−4, −2, 0, +2, +4] · dy = [−8, −5, 0, +3, +10]
 
@@ -146,7 +146,7 @@ N033 · Third, build three totals: the sum of squared dx, the sum of squared dy,
 
 > 1 C: formula "r = Σ(dx · dy) ÷ √(Σdx² × Σdy²)"
 
-N034 · Square each dx: sixteen, four, zero, four, sixteen — they add up to forty. Square each dy: sixty-four, twenty-five, zero, nine, one hundred — they add up to one hundred and ninety-eight. Multiply each pair of dx and dy: thirty-two, ten, zero, six, forty — they add up to eighty-eight.
+N034 · Square each dx on the board — from sixteen down to zero and back to sixteen — and they add up to forty. Square each dy — from sixty-four up to one hundred — and they add up to one hundred and ninety-eight. Multiply each pair of dx and dy — from thirty-two to forty — and they add up to eighty-eight.
 
 > 1 N: "Σdx² = 40 · Σdy² = 198 · Σ(dx·dy) = 88"
 
@@ -166,7 +166,7 @@ N038 · Plus zero point nine eight eight eight. Dheeraj tells Alka, Lucknow's fi
 
 > 1 C: result "Lucknow 5 months: r = +0.9888 (very strong positive linear correlation)"
 
-N039 · Your turn on the board. Five nearby branches track monthly staff training hours, X, against monthly customer complaints, Y. The five pairs stand on the board: X is one, two, three, four, five; Y is ten, nine, six, four, one. Work out Pearson r using the deviation method. Because this takes more than three calculator steps, pause the video if you want extra time.
+N039 · Your turn on the board. Five nearby branches track monthly staff training hours as X against monthly customer complaints as Y. The five pairs stand on the board: training hours rise from one to five while complaints drop from ten down to one. Work out Pearson r using the deviation method. Because this takes more than three calculator steps, pause the video if you want extra time.
 
 > 1 C: learner sum on board "X (Training hrs): 1, 2, 3, 4, 5 · Y (Complaints): 10, 9, 6, 4, 1 · Find Pearson r" · H: 15 s
 
@@ -174,11 +174,11 @@ N040 · Let us walk through it step by step. The mean of X is fifteen divided by
 
 > 1 N: "x̄ = 15 ÷ 5 = 3 · ȳ = 30 ÷ 5 = 6"
 
-N041 · Subtract the means: dx is minus two, minus one, zero, plus one, plus two; dy is plus four, plus three, zero, minus two, minus five. Notice how the signs point in opposite directions — expect a negative r.
+N041 · Subtract the means on the board: dx runs from minus two up to plus two while dy runs in reverse from plus four down to minus five. Notice how the signs point in opposite directions — expect a negative r.
 
 > 1 C: "dx = [−2, −1, 0, +1, +2] · dy = [+4, +3, 0, −2, −5]"
 
-N042 · Now total the three columns. Sum of squared dx is four plus one plus zero plus one plus four, which equals ten. Sum of squared dy is sixteen plus nine plus zero plus four plus twenty-five, which equals fifty-four. Sum of dx times dy is minus eight, minus three, zero, minus two, minus ten, which equals minus twenty-three.
+N042 · Now total the three columns on the board. The squared dx values add up to ten. The squared dy values add up to fifty-four. The five products of dx and dy — all zero or negative — add up to minus twenty-three.
 
 > 1 N: "Σdx² = 10 · Σdy² = 54 · Σ(dx·dy) = −23"
 
@@ -266,7 +266,7 @@ N057 · Let us name the two symbols clearly before we calculate: n is the number
 
 > 1 C: Lucknow 5 sub-branches on board "R_x (Service): 1, 2, 3, 4, 5 · R_y (Deposits): 1, 3, 2, 5, 4"
 
-N058 · Look at the five sub-branches on the board: service ranks are one, two, three, four, five; deposit-growth ranks are one, three, two, five, four. Subtracting rank of Y from rank of X gives d equal to zero, minus one, plus one, minus one, plus one. Notice they add up to zero.
+N058 · Look at the five sub-branches on the board: service ranks run from one to five, and deposit-growth ranks stay close behind them. Subtracting rank of Y from rank of X gives five small rank differences — zero, minus one, and plus one — and notice they add up to zero.
 
 > 1 N: "d = [0, −1, +1, −1, +1] · Σd = 0 · d² = [0, 1, 1, 1, 1] → Σd² = 4"
 
@@ -282,11 +282,11 @@ N061 · Memorise the two numbers you will meet most often: when two items tie, m
 
 > 1 C: tied-rank formula "ρ = 1 − [ 6 · (Σd² + Σ(m³ − m)/12) ÷ (n · (n² − 1)) ]"
 
-N062 · Let us work one tie on the board. Suppose our second and third sub-branches tie in service, so rank of X is one, two point five, two point five, four, five, while rank of Y stays one, two, three, five, four.
+N062 · Let us work one tie on the board. Suppose our second and third sub-branches tie in service: both share rank two point five in column X, while column Y keeps its five distinct ranks from one to five.
 
 > 1 C: tied example on board "R_x: 1, 2.5, 2.5, 4, 5 · R_y: 1, 2, 3, 5, 4 · m = 2 (one pair tied)"
 
-N063 · Subtract rank of Y from rank of X: d is zero, plus zero point five, minus zero point five, minus one, plus one. Square each d: zero, zero point two five, zero point two five, one, one — the sum of d squared is two point five.
+N063 · Subtract rank of Y from rank of X on the board: the five differences range from minus one to plus one, with the tied pair giving plus zero point five and minus zero point five. Square each difference and add them up — the sum of d squared is two point five.
 
 > 1 N: "d = [0, +0.5, −0.5, −1, +1] → Σd² = 2.5"
 
@@ -294,11 +294,11 @@ N064 · Now add the tie adjustment for that one tied pair: zero point five. Two 
 
 > 1 N: "2.5 + 0.5 = 3 · 6 × 3 = 18 · 18 ÷ 120 = 0.15 · ρ = 1 − 0.15 = +0.85"
 
-N065 · Your turn on the board. Five loan officers are ranked on audit quality and recovery speed, with one tied pair in the first column, so m equals two. The five rank pairs stand on the board: rank of X is one, two point five, two point five, four, five; rank of Y is one, four, two, five, three. Compute Spearman rho with the tie adjustment. Pause the video if you need a few extra moments.
+N065 · Your turn on the board. Five loan officers are ranked on audit quality and recovery speed, with one tied pair in the first column so m equals two. Both rank columns stand on the board — column X has the tie at two point five, and column Y has all five distinct ranks. Compute Spearman rho with the tie adjustment. Pause the video if you need a few extra moments.
 
 > 1 C: learner sum on board "n = 5 · R_x: 1, 2.5, 2.5, 4, 5 · R_y: 1, 4, 2, 5, 3 · Find Spearman ρ (with tie)" · H: 15 s
 
-N066 · Let us check each line. Subtracting rank of Y from rank of X gives d equal to zero, minus one point five, plus zero point five, minus one, plus two. Squaring each gives zero, two point two five, zero point two five, one, four — sum of d squared equals seven point five.
+N066 · Let us check each line on the board. Subtracting rank of Y from rank of X gives five differences running from minus one point five up to plus two. Squaring each difference and adding them gives a sum of d squared equal to seven point five.
 
 > 1 N: "d = [0, −1.5, +0.5, −1, +2] → Σd² = 7.5"
 
@@ -380,7 +380,7 @@ N084 · Second, the standard error: n minus two is thirty-eight minus two, which
 
 > 1 N: "0.64 ÷ 36 = 0.017778 → √ = 0.1333 · SE(r) = 0.1333"
 
-N084a · What is this Standard Error good for? For one question: is the correlation real, or did it come by chance? Divide r by its Standard Error. The answer is a t value.
+N084a · Remember how we just used this Standard Error to test whether a correlation is real or came by chance: dividing r by its Standard Error gives a t value.
 
 
 > 1 C: "t = r ÷ SE of r · degrees of freedom n − 2"
@@ -434,7 +434,7 @@ N092 · Many pick an answer like extra-strong positive correlation when they see
 
 > 1 C: trap note "|r| > 1 is always an error, never 'extra-strong'"
 
-N093 · Question three stands on the board. Across five quarters of Wainganga Bank's gold-loan desk, n equals five, sum of X is fifteen, sum of Y is fifty, sum of X squared is fifty-five, sum of Y squared is five hundred forty, and sum of X times Y is one hundred thirty-four, where X is turnaround time in hours and Y is customer satisfaction score. Compute Pearson r from these totals. Pause the video if you need a few extra moments.
+N093 · Question three stands on the board. Across five quarters of Wainganga Bank's gold-loan desk, X is turnaround time in hours and Y is customer satisfaction score, with all six column totals — n equal to five through sum of X times Y equal to one hundred thirty-four — shown on the card. Compute Pearson r from these totals. Pause the video if you need a few extra moments.
 
 > 1 C: Q3 on board "n = 5 · ΣX = 15 · ΣY = 50 · ΣX² = 55 · ΣY² = 540 · ΣXY = 134 → Find Pearson r" · H: 15 s
 
@@ -492,7 +492,7 @@ N106 · Before we wrap up, try a quick recall without looking back. Name the fou
 
 > 1 C: blank 4-slot recall card · H: 8 s
 
-N107 · First, the scatter diagram — plot the dots first to spot direction, strength, curves, and outliers. Second, Pearson correlation r — from deviations, raw totals, or covariance over the two standard deviations, always between minus one and plus one. Third, Spearman rank correlation rho — using rank differences, and adding m cubed minus m over twelve whenever ranks tie. Fourth, the coefficient of determination r squared — the share of variation explained, paired with standard error on n minus two under the root and probable error on zero point six seven four five over root n.
+N107 · First is the scatter diagram: plot the dots first to spot direction, strength, curves, and outliers. Second is Pearson correlation r — built from deviations or raw totals or covariance over the two standard deviations — always between minus one and plus one. Third is Spearman rank correlation rho using rank differences and adding m cubed minus m over twelve whenever ranks tie. Fourth is the coefficient of determination r squared for the share of variation explained, paired with standard error on n minus two under the root and probable error on zero point six seven four five over root n.
 
 > 1 C: reveal all 4 nodes "1. Scatter Diagram" · "2. Pearson r (−1 to +1)" · "3. Spearman ρ (+ tie term)" · "4. r², SE(r) & PE"
 

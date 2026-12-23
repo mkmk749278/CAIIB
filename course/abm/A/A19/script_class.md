@@ -410,7 +410,7 @@ N095 · Plugging in fifty lakh is dangerous extrapolation far outside the observ
 
 > 95 N: "Extrapolation far outside observed X is a risky guess, not a forecast"
 
-N095a · One more thing. Sometimes the paper does not give you the gaps from the mean. It gives only plain totals. Then the slope has its own formula: n times the sum of XY, minus sum of X times sum of Y. All that, divided by n times the sum of X squared, minus sum of X, squared.
+N095a · Before our branch case study, one more shortcut for the slope. Sometimes the paper does not give you the gaps from the mean, only plain totals. Then the slope equals n times the sum of XY, minus sum of X times sum of Y, divided by n times the sum of X squared, minus the square of the sum of X.
 
 
 > 1 C: "b = (n × ΣXY − ΣX × ΣY) ÷ (n × ΣX² − (ΣX)²)"
@@ -425,7 +425,7 @@ N095c · On top, seven hundred minus six hundred is one hundred. Below, two hund
 
 > 1 B: calculator "5 × 140 − 15 × 40 = 100 · 5 × 55 − 15 × 15 = 50 · 100 ÷ 50 = 2"
 
-N095d · And the intercept, as always: mean of Y minus slope times mean of X. Eight minus two times three is two.
+N095d · And the intercept, as always, is mean of Y minus slope times mean of X. Here mean of Y is forty divided by five, which is eight, and mean of X is fifteen divided by five, which is three. So eight minus two times three is two.
 
 
 > 1 B: "a = 8 − 2 × 3 = 2 · line: Y = 2 + 2X"
