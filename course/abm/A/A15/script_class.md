@@ -1,6 +1,6 @@
 # A15 · "Lopsided Loans, Smooth Averages: Central Limit Theorem and Small Populations" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_A15_r1.md`), corrected by Claude; every sum checked · blind listening r1 asked
+- Status: **c1.1 LOCKED (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_A15_r1.md`), corrected by Claude; every sum checked · blind listening r1: 8 / 9 / 9 / 9, fixed
 - Syllabus: A2.3 to A2.6. Facts with opened sources: `gemini_ABM_SCRIPT_A15_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module A · May / June 2027".
 - Story: Gomti Bank, Lucknow (illustrative), as in A01 and A02; case: Palar Bank, Vellore: Elango, Malathi, Kannan.
@@ -48,7 +48,7 @@ N009 · Those two questions are the entire heart of today's lesson: the Central 
 
 ## Pillar 1: Sampling from Normal vs Non-Normal Populations & the Central Limit Theorem
 
-N010 · Let us start by clearing the deck on the symbols we will speak and write for the next half hour, one letter at a time.
+N010 · Let us quickly name the six short symbols we will use. Do not memorise them now. Every time, I will say the plain words beside them.
 
 > 1 B: Symbol key on board: μ = population mean · σ = population SD · x̄ = sample mean · n = sample size · N = population size · SE = Standard Error
 
@@ -72,9 +72,9 @@ N015 · What turns smooth is the average of each batch of thirty-six loans: one 
 
 > 1 M: Right panel builds a smooth, symmetric bell curve of sample means x̄ centred at ₹18L
 
-N016 · Lock this first memory hook into your head right now: single loans stay lopsided; only their averages grow a bell.
+N016 · Keep this first simple rule in mind: single loans stay lopsided; only their averages grow a bell.
 
-> 1 C: "Hook 1: Single loans stay lopsided; only their averages grow a bell."
+> 1 C: "Rule 1: Single loans stay lopsided; only their averages grow a bell."
 
 N017 · That smoothing has a formal name in statistics: the Central Limit Theorem, or CLT for short.
 
@@ -96,9 +96,9 @@ N021 · First, what if the population is already normal to begin with — say, s
 
 > 1 B: "Population already Normal ⇒ x̄ is Normal for ANY n (even n < 30)"
 
-N022 · Second, what if the population is non-normal or skewed, like Gomti Bank's lopsided personal-loan book? Then the standard rule for the Central Limit Theorem is a sample size of thirty or more. Remember this second hook: normal parent, any size; skewed parent, thirty or more.
+N022 · Second, what if the population is non-normal or skewed, like Gomti Bank's lopsided personal-loan book? Then the standard rule for the Central Limit Theorem is a sample size of thirty or more. So the second rule is: normal parent, any size; skewed parent, thirty or more.
 
-> 1 C: "Hook 2: Normal parent, any size; skewed parent, n ≥ 30 — never 50."
+> 1 C: "Rule 2: Normal parent, any size; skewed parent, n ≥ 30 — never 50."
 
 N023 · Hold on to that number, thirty. In past exams, a favourite trick question asks you to spot the incorrect statement about the Central Limit Theorem, and slips in a decoy claiming the normal approximation only starts at sample size fifty. The textbook cut-off is thirty.
 
@@ -172,7 +172,7 @@ N039 · Your turn now. Keep the exact same Gomti Bank loan book — mean eightee
 
 N040 · What is the probability that Alka's sample average falls below fifteen lakh rupees? The exam paper gives you the centre-to-z table area from zero to two point zero as zero point four seven seven two. Work out Standard Error, z-score, and the tail probability. Stop the video if you need longer.
 
-> 1 N: "Given: table area (0 to 2.00) = 0.4772 · Find SE, z, and P(x̄ < ₹15L)" · H: 10 s
+> 1 N: "Given: table area (0 to 2.00) = 0.4772 · Find SE, z, and P(x̄ < ₹15L)" · H: 25 s
 
 N041 · Let us check your calculator line by line. First, Standard Error: press sixty-four square root to get eight, then twelve divided by eight equals one point five lakh rupees. Notice how raising the sample size from thirty-six to sixty-four shrank the Standard Error from two lakh down to one point five lakh.
 
@@ -224,9 +224,9 @@ N052 · The bare ratio capital N minus small n divided by capital N minus one ad
 
 > 1 B: "SE(finite) = (σ ÷ √n) × √( (N − n) ÷ (N − 1) )"
 
-N053 · Lock in our third memory hook: root the ratio, shrink the error. Notice also that because small n is at least one, capital N minus small n can never exceed capital N minus one, so the multiplier is always less than or equal to one and always shrinks the Standard Error.
+N053 · Our third rule: root the ratio, shrink the error. Notice also that because small n is at least one, capital N minus small n can never exceed capital N minus one, so the multiplier is always less than or equal to one and always shrinks the Standard Error.
 
-> 1 C: "Hook 3: Root the ratio, shrink the error. (FPC is always ≤ 1)"
+> 1 C: "Rule 3: Root the ratio, shrink the error. (FPC is always ≤ 1)"
 
 N054 · Think about the extreme edge case to prove why this makes complete sense: what if you inspect every single account in the branch — a full census where small n equals capital N? Then capital N minus small n is zero, the multiplier becomes zero, and Standard Error becomes zero, because when you measure everyone, there is zero sampling error left.
 
@@ -244,9 +244,9 @@ N057 · Key two: your sampling fraction, small n divided by capital N, must be s
 
 > 1 N: "If n ÷ N ≤ 5% ⇒ FPC ≈ 1 ⇒ skip FPC, use plain σ ÷ √n"
 
-N058 · Remember our fourth memory hook: without replacement and over five per cent — both keys must turn.
+N058 · And the fourth rule: without replacement and over five per cent — both keys must turn.
 
-> 1 C: "Hook 4: Without replacement and over five per cent — both keys must turn."
+> 1 C: "Rule 4: Without replacement and over five per cent — both keys must turn."
 
 ## Worked Sum 2 (Teacher) & Practice Sum 2 (Learner): FPC and Finite SE
 
@@ -288,7 +288,7 @@ N067 · Now your turn, with a branch-audit sum in the style of past exams.
 
 N068 · Kalpana reviews a large city branch with two thousand two hundred personal-segment loan accounts and draws two hundred accounts without replacement. First check the sampling fraction small n divided by capital N, and then compute the Finite Population Multiplier to two decimal places.
 
-> 1 N: "Find: 1) n ÷ N in % · 2) FPC = √((2200 − 200) ÷ (2200 − 1))" · H: 10 s
+> 1 N: "Find: 1) n ÷ N in % · 2) FPC = √((2200 − 200) ÷ (2200 − 1))" · H: 25 s
 
 N069 · Let us check your steps. First, two hundred divided by two thousand two hundred equals zero point zero nine zero nine, or nine point zero nine per cent. Since that is above five per cent and the draw is without replacement, we use the multiplier.
 
@@ -304,9 +304,9 @@ N071 · Zero point nine five — clean, fast, and zero brackets needed on a basi
 
 ## Summary Board Before the Case Study
 
-N072 · Before we step out of Lucknow into a brand-new branch for our five-question case study, glance at our six-row pocket board to anchor every rule in one frame.
+N072 · Before we step out of Lucknow into a brand-new branch for our five-question case study, keep these five short rules together.
 
-> 1 B: Six-Row Summary Board: Row 1: Normal population → x̄ is Normal for ANY n Row 2: Non-normal / skewed → CLT needs n ≥ 30 (NOT 50) Row 3: Infinite / n÷N ≤ 5% → SE = σ ÷ √n Row 4: Finite, without repl., n÷N > 5% → FPC = √((N−n)÷(N−1)) Row 5: Finite SE → (σ ÷ √n) × FPC (always smaller) Row 6: Z-score for sample mean → z = (x̄ − μ) ÷ SE
+> 1 B: Summary board: Row 1: Normal population → x̄ is Normal for ANY n Row 2: Non-normal / skewed → CLT needs n ≥ 30 (NOT 50) Row 3: Infinite / n÷N ≤ 5% → SE = σ ÷ √n Row 4: Finite, without repl., n÷N > 5% → FPC = √((N−n)÷(N−1)) Row 5: Finite SE → (σ ÷ √n) × FPC (always smaller) Row 6: Z-score for sample mean → z = (x̄ − μ) ÷ SE
 
 N073 · Normal parent means any n; skewed parent means thirty or more; plain Standard Error is sigma over root n; when both finite keys turn, multiply by root of N minus n over N minus one; and always use Standard Error in the denominator of your z-score.
 
@@ -340,7 +340,7 @@ N079 · One hundred divided by four hundred equals zero point two five, or twent
 
 N080 · Question two: calculate the Finite Population Multiplier for Malathi's sample to four decimal places, and state it to two decimal places as well.
 
-> 1 B: "Case Q2: Compute FPC = √((400 − 100) ÷ (400 − 1))" · H: 10 s
+> 1 B: "Case Q2: Compute FPC = √((400 − 100) ÷ (400 − 1))" · H: 20 s
 
 N081 · On your calculator: press four hundred minus one hundred equals three hundred. Press divided by three hundred ninety-nine equals zero point seven five one eight eight. Now press the square root key once: you get zero point eight six seven one, which rounds to zero point eight seven.
 
@@ -376,7 +376,7 @@ N088 · Individual MSME loans stay right-skewed forever — sampling never resha
 
 N089 · Now Question five — the what-if twist that tests whether you truly understand the two keys. Suppose Elango changes the plan in two separate ways: first, what happens to the multiplier and Standard Error if he audits all four hundred accounts as a full census; and second, what happens to the Standard Error if Malathi samples one hundred accounts with replacement instead?
 
-> 1 B: "Case Q5: (a) Full census n = 400 ⇒ FPC & SE? · (b) n = 100 WITH replacement ⇒ SE?" · H: 7 s
+> 1 B: "Case Q5: (a) Full census n = 400 ⇒ FPC & SE? · (b) n = 100 WITH replacement ⇒ SE?" · H: 12 s
 
 N090 · Part a: in a full census where small n equals four hundred, four hundred minus four hundred is zero, so the Finite Population Multiplier drops to zero and the Standard Error drops to zero — zero sampling error when every account is counted.
 
@@ -398,7 +398,7 @@ N093 · Three quick questions to close, in the style of past papers.
 
 N094 · Rapid question one: which of the following statements about the Central Limit Theorem is incorrect? Statement A: the normal approximation for the sample mean applies when sample size is at least fifty. Statement B: it allows inference about the population mean even when the population shape is unknown. Statement C: the sampling distribution of the mean approaches normal as sample size increases.
 
-> 1 B: "Rapid Q1 (Find INCORRECT): A) n ≥ 50 · B) works without knowing pop shape · C) x̄ approaches normal as n grows" · H: 5 s
+> 1 B: "Rapid Q1 (Find INCORRECT): A) n ≥ 50 · B) works without knowing pop shape · C) x̄ approaches normal as n grows" · H: 10 s
 
 N095 · Statement A is incorrect! The Central Limit Theorem threshold for a non-normal population is thirty or more, not fifty. Statements B and C are both true.
 
@@ -406,7 +406,7 @@ N095 · Statement A is incorrect! The Central Limit Theorem threshold for a non-
 
 N096 · Rapid question two: a regional portfolio has six thousand two hundred fifty accounts, and an audit team draws nine hundred accounts without replacement. Calculate the Finite Population Multiplier to four decimal places. Stop the video if you need longer.
 
-> 1 B: "Rapid Q2: N = 6,250 · n = 900 (without replacement) · Find FPC (4 dp)" · H: 15 s
+> 1 B: "Rapid Q2: N = 6,250 · n = 900 (without replacement) · Find FPC (4 dp)" · H: 25 s
 
 N097 · Let us verify the keys together. First, nine hundred divided by six thousand two hundred fifty is fourteen point four per cent, well above five per cent, so the multiplier applies.
 
@@ -430,11 +430,11 @@ N101 · And since nine out of five thousand is zero point one eight per cent —
 
 ## Closing Recall, Homework & Bridge to Next Class
 
-N102 · Now set your pen down and say all four memory hooks back to yourself from memory: what happens to single loans versus averages, the size rule for normal versus skewed populations, how the Finite Population Multiplier works, and the two keys required to turn it on.
+N102 · Now set your pen down and say all four rules back to yourself from memory: what happens to single loans versus averages, the size rule for normal versus skewed populations, how the Finite Population Multiplier works, and the two keys required to turn it on.
 
-> 1 C: "8-Second Active Recall: 1. Single vs averages · 2. Normal vs skewed n · 3. FPC action · 4. Two keys" · H: 8 s
+> 1 C: "8-Second Active Recall: 1. Single vs averages · 2. Normal vs skewed n · 3. FPC action · 4. Two keys" · H: 15 s
 
-N103 · Let us check your four hooks aloud. One: single loans stay lopsided; only their averages grow a bell. Two: normal parent, any size; skewed parent, thirty or more.
+N103 · Let us check your four rules. One: single loans stay lopsided; only their averages grow a bell. Two: normal parent, any size; skewed parent, thirty or more.
 
 > 1 B: "1. Single loans stay lopsided; averages grow a bell · 2. Normal = any n; Skewed = n ≥ 30 (not 50)"
 
