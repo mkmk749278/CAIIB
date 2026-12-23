@@ -1,6 +1,6 @@
 # C15 · "Seven Years Ahead: Term Loans, Deferred Payment Guarantees, and Loan Appraisal vs. Project Appraisal" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_C15_r1.md`), corrected by Claude; sums and rules checked · blind listening r1 asked
+- Status: **c1.1 LOCKED (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_C15_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 8 / 8 / 9 / 9, fixed
 - Syllabus: C4.1, C4.2, C4.3 (term loans, deferred payment guarantees, appraisal). Facts with opened sources: `gemini_ABM_SCRIPT_C15_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module C · May / June 2027".
 - Story: Bhima Bank, Kolhapur (illustrative), see story_C.md; case: Vashishti Commercial Bank, Chiplun: Shrikant, Roshni; Lote Auto Parts, Greenleaf Paper Mills.
@@ -30,9 +30,9 @@ N005 · Half an hour later, a brand-new company called Varna Paper Mills walks i
 
 > 1 S: "Second file: Varna Paper Mills (₹40 cr greenfield mill)"
 
-N006 · Omkar pulls out one standard loan checklist for all three proposals, and Vaishali stops him gently: do all three really use the same yardstick?
+N006 · Omkar takes out one checklist for all three. Vaishali stops him gently. These three are not the same kind of loan, she says, and today we see why.
 
-> 1 M: "Core question: 'Winding machine · German machine on DPG · Greenfield paper mill — same checklist?'" · H: 5 s
+> 1 M: "Core question: 'Winding machine · German machine on DPG · Greenfield paper mill — same checklist?'"
 
 ## 1 · What Changes When Money Comes Back Over Years
 
@@ -150,7 +150,7 @@ N034 · Vaishali stops his hand. Why must a bank appraise a Deferred Payment Gua
 
 > 1 G: "Reason first: 'Why appraise a DPG like a Term Loan?'" · H: 5 s
 
-N035 · Because both finance fixed assets over several years, and a guarantee is unconditional. The Reserve Bank of India, RBI for short, wants it honoured without demur when it is invoked. If the buyer misses even one instalment, the bank pays.
+N035 · Both pay for fixed assets over several years. And a guarantee has no conditions. When the supplier claims, RBI wants the bank to pay at once, without argument. If the buyer misses even one instalment, the bank pays.
 
 > 1 C: "RBI Master Circular 12820 (Paras 2.1.4, 2.5.1, 2.5.7): Same credit appraisal diligence as fund-based Term Loan; immediate payment on invocation"
 
@@ -188,7 +188,7 @@ N043 · Add thirty lakh rupees of principal and nine lakh rupees of interest: Ye
 
 N044 · Now you compute Year Two and Year Three, plus the bank's total initial DPG liability covering both principal and interest.
 
-> 1 C: "the question stays on the board" · H: 10 s
+> 1 C: "the question stays on the board" · H: 40 s
 
 N045 · In Year Two, interest is ten per cent of sixty lakh rupees, which is six lakh rupees; add thirty lakh rupees principal to get thirty-six lakh rupees, leaving thirty lakh rupees outstanding.
 
@@ -240,21 +240,21 @@ N056 · That is why a greenfield project or a major expansion demands a full Pro
 
 > 1 M: "Four Formal Pillars of Project Appraisal"
 
-N057 · Pillar one is Technical Feasibility: does the chosen technology work, is the location right, and are land, power, water, raw materials, and the construction timeline realistic?
+N057 · The first is technical feasibility. Will the technology work? Is the place right? Are land, power, water and raw material really available, and can it be built in time? A paper mill without water is only a building.
 
-> 1 C: "Pillar 1 — Technical Feasibility: technology, location, utilities, raw materials, schedule" · H: 5 s
+> 1 C: "Pillar 1 — Technical Feasibility: technology, location, utilities, raw materials, schedule"
 
-N058 · Pillar two is Commercial or Market Viability: will customers actually buy the paper at the projected price, what is the demand-supply gap, and how does the project handle break-even and sensitivity shocks?
+N058 · The second is market viability. Will people buy this paper at this price, and how much can the mill sell? And if sales fall or costs go up a little, does it still survive? That last test is called sensitivity analysis.
 
-> 1 C: "Pillar 2 — Commercial / Market Viability: demand, pricing, competition, break-even, sensitivity" · H: 5 s
+> 1 C: "Pillar 2 — Commercial / Market Viability: demand, pricing, competition, break-even, sensitivity"
 
-N059 · Pillar three is Managerial Competence: do the promoters have the integrity, experience, and execution team needed to build and run a forty crore rupee mill?
+N059 · The third is managerial competence. Can these people build and run a forty crore rupee mill? We look at their honesty, their experience and their team.
 
-> 1 C: "Pillar 3 — Managerial Competence: promoter track record, integrity, execution team" · H: 5 s
+> 1 C: "Pillar 3 — Managerial Competence: promoter track record, integrity, execution team"
 
-N060 · Pillar four is Financial and Economic Viability: what is the total Cost of Project, how is it funded between debt and equity, and do ratios like Debt Service Coverage Ratio, Net Present Value, and Internal Rate of Return pass the test?
+N060 · The fourth is financial viability. What will the whole project cost, and how much of it is debt? And does it pass the three tests of our next class: the Debt Service Coverage Ratio, Net Present Value and the Internal Rate of Return?
 
-> 1 C: "Pillar 4 — Financial & Economic Viability: Cost of Project, Means of Finance, DER, DSCR, NPV, IRR (taught in C16)" · H: 5 s
+> 1 C: "Pillar 4 — Financial & Economic Viability: Cost of Project, Means of Finance, DER, DSCR, NPV, IRR (taught in C16)"
 
 N061 · Notice how examiners test those four pillars: break-even and sensitivity analysis belong to commercial and financial viability, not technical feasibility.
 
@@ -322,7 +322,7 @@ N076 · Question four: what is the main difference between this DPG and a direct
 
 > 1 C: "Case Q4: Main difference vs. Term Loan & why Term Loan appraisal applies" · H: 7 s
 
-N077 · The main difference is outlay of funds—no cash leaves Vashishti Bank on day one. Yet Shrikant must appraise it like a Term Loan because it finances fixed assets over years and devolves into an immediate cash payout if Lote Auto Parts defaults.
+N077 · The main difference is outlay of funds: no cash leaves Vashishti Bank on the first day. But it pays for a fixed asset over years, and if Lote Auto Parts does not pay, the bank must. So he appraises it like a term loan.
 
 > 1 G: "Q4 Answer: Outlay of funds; finances fixed assets over years and turns funded on default"
 

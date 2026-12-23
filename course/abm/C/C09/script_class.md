@@ -1,6 +1,6 @@
 # C09 · "Spotless on Thirty-First March, Cracked by Fifth April: Creative Accounting and Related-Party Transactions" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1.1 (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_C09_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 7 / 7 / 8.5 / 7.5, fixed; r2 asked
+- Status: **c1.2 LOCKED (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_C09_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 7 / 7 / 8.5 / 7.5, fixed; r2: 8 / 8 / 9 / 9, fixed
 - Syllabus: C2.14, C2.15. Facts with opened sources: `gemini_ABM_SCRIPT_C09_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module C · May / June 2027".
 - Story: Bhima Bank, Kolhapur (illustrative), see story_C.md; case: Bhadravati Bank, Belagavi: Avinash, Usha; Malaprabha Cables Limited, Mr. Vasant.
@@ -172,7 +172,7 @@ N041 · Start with the people. It covers the directors, and the top officers suc
 
 > 1 N: "Key Managerial Personnel (KMP): MD, CEO, Manager, CFO, CS, Whole-time Director"
 
-N041a · Then the businesses those people are in. A partnership firm where a director, a manager or a relative is a partner. And a private company where any of them is a member or a director.
+N041a · Then the businesses those people are in. A partnership firm where a director, a manager or a relative is a partner. And a private company where any of them is a director or a shareholder. The Act calls a shareholder a member.
 
 > 1 N: "Their firms (partner) · their private companies (member or director)"
 
@@ -262,7 +262,7 @@ N061 · Omkar asks Vaishali what happens if a director skips Board or shareholde
 
 > 1 S: Omkar asking Vaishali about consequences of skipping approval
 
-N062 · Vaishali explains that the contract becomes voidable unless ratified within three months, and the defaulting director or employee faces a statutory penalty of twenty-five lakh rupees in a listed company or five lakh rupees in any other company.
+N062 · If nobody approves the deal within three months, it is voidable. The company can cancel it. And the director or employee who made it pays a penalty: twenty-five lakh rupees in a listed company, five lakh in any other.
 
 > 1 N: "s. 188(3) & (5): Ratify within 3 months or voidable · Penalty: ₹25L (listed company) / ₹5L (any other company)"
 
@@ -390,7 +390,7 @@ N094 · Avoid falling for the economic-dependence trap: supplying one hundred pe
 
 ## Chapter Six: Past-Exam Style Rapid Round
 
-N095 · Usha has her answers. Six quick questions now, on rules we have not tested yet.
+N095 · Usha has her answers. Now six quick ones on the small numbers and rules, the kind that past papers like.
 
 > 1 C: "Rapid Exam Round — 6 Fresh Questions"
 
