@@ -1,6 +1,6 @@
 # C31 · "Who Is Paid First? Liquidation, Section 53 and the Pre-Pack" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_C31_r1.md`), corrected by Claude; sums and rules checked · blind listening r1 asked
+- Status: **c1.1 LOCKED (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_C31_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 9 / 9 / 9 / 9, fixed
 - Syllabus: C8.6 liquidation, Section 53 order of payment, pre-packaged insolvency. Facts with opened sources: `gemini_ABM_SCRIPT_C31_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module C · May / June 2027".
 - Story: Bhima Bank, Kolhapur (illustrative), see story_C.md; case: Adan Commercial Bank, Karanja: Medha, Dagdu; Karanja Cotton Mills, Shilpa Garments.
@@ -32,7 +32,7 @@ N008 · Before that, the committee may ask for one last chance, also with sixty-
 
 > 1 C: "One last chance: CoC 66 % → process restored once, up to 120 days (new)"
 
-N009 · For the foundry nobody asked. So now comes the liquidator, the person who sells everything. The professional who ran the case until now cannot take this job. IBBI sends a new name within ten days, and the committee keeps an eye on him.
+N009 · For the foundry nobody asked. So now comes the liquidator, the person who sells everything. The professional who ran the case until now cannot take this job. The Insolvency and Bankruptcy Board of India, IBBI, sends a new name within ten days, and the committee keeps an eye on him.
 
 > 1 C: "Liquidator: NOT the earlier Resolution Professional · name from IBBI in 10 days · supervised by the CoC (new)"
 
@@ -162,9 +162,9 @@ N041 · The costs are six crore. The workers have fourteen. Bank X has a loan of
 
 > 1 C: "Costs 6 · workmen 14 · Bank X loan 40, machine 30 · Bank Y 20, fully covered"
 
-N042 · The office employees have six. A lender without security has ten. The tax office wants eight for two years. And a bank that sold outside is short of eight. How much does the tax office get?
+N042 · The office employees have six. A lender without security has ten. The tax office wants eight for two years. And a bank that sold outside is short of eight. How much does the tax office get? Stop the video if you need longer.
 
-> 1 C: "Employees 6 · unsecured lender 10 · tax 8 (2 years) · outside bank short by 8 · Tax office gets?" · H: 50 s
+> 1 C: "Employees 6 · unsecured lender 10 · tax 8 (2 years) · outside bank short by 8 · Tax office gets?" · H: 30 s
 
 N043 · One hundred minus six is ninety-four.
 
@@ -218,13 +218,13 @@ N055 · Now to Karanja, to Adan Commercial Bank. Medha is the branch manager and
 
 > 1 C: "Adan Commercial Bank, Karanja · File 1: Karanja Cotton Mills Ltd, liquidation · File 2: Shilpa Garments Pvt Ltd, Pre-Pack"
 
-N056 · Question one. The cotton mill was sold for eighty crore rupees. The costs are five, and the workers have fifteen. Medha's bank has a loan of forty crore, and its plant was worth twenty-five.
+N056 · Question one has many numbers, so take a pen. The cotton mill was sold for eighty crore rupees. The costs are five, and the workers have fifteen. Medha's bank has a loan of forty crore, and its plant was worth twenty-five.
 
 > 1 C: "Q1: Sale ₹80 crore · costs 5 · workmen 15 · our loan 40, plant 25"
 
 N057 · The office employees have five. A finance firm without security has fifteen. The tax office wants ten crore for two years. How much does the tax office get?
 
-> 1 C: "Employees 5 · unsecured finance firm 15 · tax 10 · Tax office gets?" · H: 45 s
+> 1 C: "Employees 5 · unsecured finance firm 15 · tax 10 · Tax office gets?" · H: 30 s
 
 N058 · Eighty minus five is seventy-five. At b, fifteen and twenty-five, so thirty-five is left. Five for the employees leaves thirty. At d there is fifteen, and the fifteen of Medha's bank. Now nothing is left. The tax office gets zero.
 
@@ -264,13 +264,13 @@ N066 · No. When suppliers lose, others must first get the chance to offer a bet
 
 ## Closing recall
 
-N074 · Now the whole line from memory, from the first place to the last. And then two numbers of the Pre-Pack: how many days, and what vote?
+N074 · Now the whole line from memory, from the first place to the last.
 
-> 1 C: "1. Places a to h? · 2. Pre-Pack: days? vote?" · H: 30 s
+> 1 C: "Places a to h?" · H: 26 s
 
-N075 · Costs. Then workers for twenty-four months, with the secured banks. Other employees for twelve months. Lenders without security. Government for two years, with the shortfall of a bank that sold outside. All other dues. Preference shareholders. Equity shareholders. And the Pre-Pack: one hundred twenty days, and fifty-one per cent.
+N075 · Costs. Then workers for twenty-four months, with the secured banks. Other employees for twelve months. Lenders without security. Government for two years, with the shortfall of a bank that sold outside. All other dues. Preference shareholders. Equity shareholders.
 
-> 1 C: "a costs · b workmen 24 m + secured · c employees 12 m · d unsecured financial · e government 2 y + shortfall · f others · g preference · h equity · PPIRP 120 days, 51 %"
+> 1 C: "a costs · b workmen 24 m + secured · c employees 12 m · d unsecured financial · e government 2 y + shortfall · f others · g preference · h equity"
 
 ## The end of Module C
 
@@ -286,6 +286,6 @@ N082 · Before Module D, do one thing. Take one borrower of your own branch, and
 
 > 1 C: "Your task: one real borrower, from balance sheet to last day"
 
-N083 · Omkar came to this desk without knowing how to read a balance sheet. Tonight he locks the credit room himself. Module C is over. Well done to him, and to you.
+N083 · Omkar came to this desk without knowing how to read a balance sheet. This evening he locks the credit room himself. Module C is over. Well done to him, and to you.
 
 > 1 C: "Module C complete · Next: Module D"

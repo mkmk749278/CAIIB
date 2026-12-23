@@ -1,6 +1,6 @@
 # C27 · "Which Door, Which Clock: Recovery Options, Restructuring, and RBI's Stressed Assets Framework" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_C27_r1.md`), corrected by Claude; sums and rules checked · blind listening r1 asked
+- Status: **c1.1 LOCKED (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_C27_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 9 / 9 / 9 / 9, fixed
 - Syllabus: C8.3–C8.4 stressed assets: legal forums, compromise, technical write-off, resolution framework. Facts with opened sources: `gemini_ABM_SCRIPT_C27_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module C · May / June 2027".
 - Story: Bhima Bank, Kolhapur (illustrative), see story_C.md; case: Manjra Commercial Bank, Kaij: Anagha, Vinayak; Dhondiba; Wagh Steels.
@@ -40,7 +40,7 @@ N007 · A bank can send cases up to twenty lakh rupees to the Lok Adalats of the
 
 > 1 C: "Civil court Lok Adalat: up to ₹20 lakh"
 
-N007a · The Tribunals also hold Lok Adalats, for ten lakh rupees and above.
+N007a · For ten lakh rupees and above there is another kind of Lok Adalat. It is held by a tribunal, and that is our next door.
 > 1 C: "Lok Adalat of the DRT / DRAT: ₹10 lakh and above"
 
 N008 · Now the Debts Recovery Tribunal, DRT. It is a special court only for the dues of banks and financial institutions. It takes a case only if the debt is twenty lakh rupees or more. So Bhimrao cannot go there.
@@ -69,7 +69,7 @@ N014 · To the DRT. SARFAESI is closed because of the farm land, and the amount 
 
 ## Settling for less, and writing off
 
-N015 · Sometimes the best answer is to talk. Take Hirabai, who owes forty-five lakh rupees on a house loan. She says, I can bring thirty-six lakh in two months, please close the loan. If the bank agrees, it is a compromise settlement. People also call it a one-time settlement.
+N015 · Sometimes the best answer is to talk. Vaishali puts one more file on the desk, Hirabai's. She owes forty-five lakh rupees on a house loan. She says, I can bring thirty-six lakh in two months, please close the loan. If the bank agrees, it is a compromise settlement. People also call it a one-time settlement.
 
 > 1 C: "Hirabai: owes ₹45 lakh · offers ₹36 lakh in 2 months · Compromise settlement (one-time settlement)"
 
@@ -139,7 +139,7 @@ N025 · And the bank that said no? It must get at least the liquidation value, w
 
 > 1 C: "Dissenting lender: at least the liquidation value"
 
-N026 · For a big loan, an outside eye must also check the plan. A rating agency gives an Independent Credit Evaluation. From one hundred crore rupees, one agency is needed. From five hundred crore, two. The mark must be RP four or better, and RP one is the best.
+N026 · For a big loan, an outside eye must also check the plan. A rating agency gives an Independent Credit Evaluation. From one hundred crore rupees, one agency is needed. From five hundred crore, two. The mark is written RP, for resolution plan, with a number. It must be RP four or better, and RP one is the best.
 
 > 1 C: "Independent Credit Evaluation: ₹100 crore and above: 1 · ₹500 crore and above: 2 · RP4 or better"
 
@@ -178,9 +178,9 @@ N034 · And from first April to the next first April is three hundred sixty-five
 
 > 1 C: "1 April 2027 · 400 × 15 % = 60 · 180 + 60 = ₹240 crore"
 
-N035 · Your turn. A company owes all lenders two thousand two hundred crore rupees. It defaulted on tenth June. Our share is three hundred crore, and we hold ninety crore. No plan comes at all. How much do we hold after the first date, and after the second? And what is the second date?
+N035 · Your turn. A company owes all lenders two thousand two hundred crore rupees. It defaulted on tenth June. Our share is three hundred crore, and we hold ninety crore. No plan comes at all. How much do we hold after the first date, and after the second? And what is the second date? Stop the video if you need longer.
 
-> 1 C: "All lenders ₹2,200 crore · default 10 June 2026 · our share ₹300 crore · held ₹90 crore · Provision after 1st date? After 2nd? · 2nd date?" · H: 45 s
+> 1 C: "All lenders ₹2,200 crore · default 10 June 2026 · our share ₹300 crore · held ₹90 crore · Provision after 1st date? After 2nd? · 2nd date?" · H: 30 s
 
 N036 · After the first date, sixty crore more, so one hundred fifty.
 
@@ -238,7 +238,7 @@ N051 · Two, because the loan is above five hundred crore. And RP four.
 
 N052 · Question five: one hundred eighty days pass after the Review Period, and the plan is not in place. How much provision must Manjra Bank hold now?
 
-> 1 C: "Q5: 180 days over, no plan · share ₹200 crore, held ₹50 crore · Provision?" · H: 20 s
+> 1 C: "Q5: 180 days over, no plan · share ₹200 crore, held ₹50 crore · Provision?" · H: 14 s
 
 N053 · Twenty per cent of two hundred is forty. With the fifty, it is ninety crore rupees.
 
