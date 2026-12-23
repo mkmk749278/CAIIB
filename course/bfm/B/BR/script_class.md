@@ -386,6 +386,6 @@ N088 · Did one of them come slowly? Then watch only that class again.
 
 > 1 N: "Only the branch that was slow"
 
-N089 · The Managing Director takes the empty glasses with him. Go home, he says, tomorrow is another day. Next time we go upstairs to Kiran's floor and stay there for a whole module. There it is about the bank's own money. Sleep well.
+N089 · The Managing Director takes the empty glasses with him. Go home, he says, tomorrow is another day. Next time we visit another bank, South Bank, and stay in its dealing room for a whole module. There it is about the bank's own money. Sleep well.
 
 > 1 S: lights go off on the risk desk · bridge card "Next: Module C · Treasury Management"
