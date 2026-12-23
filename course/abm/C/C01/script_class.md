@@ -81,7 +81,7 @@ N017 · That is why bank credit drives capital formation, creates employment, an
 
 > 1 S: Real-economy impact: Capital formation · Jobs · Production
 
-N017a · So a banker also watches the country. If the national income, the GDP, is growing, people build, buy and borrow, and loans grow too. If the trend turns down, he becomes careful.
+N017a · Because bank credit moves with the wider economy, a lending officer also watches national growth: when GDP rises, businesses build and borrow, and loans expand too. If the trend turns down, he becomes careful.
 
 > 1 C: "GDP trend up → demand for credit up · trend down → banks careful"
 
@@ -89,11 +89,11 @@ N017b · And two words from the Government's budget. Fiscal deficit: all it spen
 
 > 1 C: "Fiscal deficit = total expenditure − receipts without borrowings · Revenue deficit = revenue expenditure − revenue receipts"
 
-N017c · If the Government borrows much, less money may be left for companies, and interest can rise. And one economist's name for a one-mark question: Hugh Dalton. Public spending is right as long as the good it does is bigger than the pain of the tax.
+N017c · If the Government borrows much, less money may be left for companies, and interest can rise. While we are on public spending, keep one economist's name ready for a one mark question: Hugh Dalton, who said public spending is justified as long as the good it does outweighs the pain of taxation.
 
 > 1 C: "High government borrowing → less for others, rates up · Dalton: maximum social advantage"
 
-N018 · Inside the bank's own balance sheet, loans and advances are usually the single largest earning asset, bringing in the interest income that pays depositors and staff.
+N018 · Now bring that wider picture back inside the bank's own balance sheet, where loans and advances are usually the single largest earning asset, bringing in the interest income that pays depositors and staff.
 
 > 1 S: On the bank's balance sheet: Largest earning asset
 
@@ -207,7 +207,7 @@ N044 · One recommendation of his that past papers ask: the Narasimham Committee
 
 > 1 S: Exam point: Narasimham Committee recommended bank mergers & consolidation
 
-N044a · He also drew a picture of how the banks should look one day. At the top three big banks that work in the whole world. Below them eight to ten banks for the whole country. And under these, local and regional banks.
+N044a · He also drew a picture of how the banks should look one day. At the top he pictured three large international banks, and below them eight to ten national banks serving the whole country. And under these, local and regional banks.
 
 > 1 S: pyramid of three steps · C: "Narasimham 1991: 3 international banks · 8 to 10 national banks · local and regional banks"
 
@@ -335,7 +335,7 @@ N074 · Vaishali sends Faizan, the field officer, to Shiroli and gives Omkar the
 
 > 1 S: Five Cs: Character · Capacity · Capital · Collateral · Conditions
 
-N074a · Before the five Cs, a word that you will hear in every credit department. Due diligence. It only means, look yourself before you believe. Does this man exist, does the land belong to him, what do other banks say about him?
+N074a · To test those five Cs properly, Faizan first performs due diligence, a phrase you will hear in every credit department. It only means, look yourself before you believe. Does this man exist, does the land belong to him, what do other banks say about him?
 
 > 1 C: "Due diligence = check for yourself before lending: identity · title search · credit report · other banks · defaulter lists"
 
@@ -385,7 +385,7 @@ N085 · Character for integrity and willingness to pay, and Capital for the borr
 
 N086 · Second: why should a bank conduct its own independent credit appraisal instead of simply adopting a favourable report prepared by an outside consultant?
 
-> 1 S: Q2: Why do independent appraisal instead of relying on an outside consultant? · H: 5 s
+> 1 S: Q2: Why do independent appraisal instead of relying on an outside consultant? · H: 7 s
 
 N087 · Because outside consultants may have a conflict of interest, especially when engaged or paid by the borrower, so independent verification protects the bank's depositors.
 
@@ -429,7 +429,7 @@ N096 · Question two is a small sum. The branch has lent fifty crore rupees in a
 
 > 1 S: Case Q2: Total ₹50 crore, cotton 60%. New non-cotton loans needed for a 50% share? · H: 15 s
 
-N097 · Cotton is sixty per cent of fifty: thirty crore. For thirty to be half, the whole must be sixty. Sixty minus fifty: ten crore rupees of new loans, none of them in cotton. The near miss is five crore, ten per cent of today's fifty; it forgets that the total grows too.
+N097 · Cotton is sixty per cent of fifty: thirty crore. For thirty to be half, the whole must be sixty. Sixty minus fifty: ten crore rupees of new loans, none of them in cotton. Many candidates pick five crore by mistake, taking ten per cent of today's fifty and forgetting that the total loan book grows too.
 
 > 1 S: 50 × 60% = 30 · 30 ÷ 0.50 = 60 · 60 − 50 = ₹10 crore
 
@@ -505,7 +505,7 @@ N114 · False. Fourteen banks, those with deposits above fifty crore rupees. Six
 
 N115 · Sixth: in the six cardinal principles of lending, where does Security stand relative to Safety and Liquidity, and why?
 
-> 1 S: Q 6: Where does Security stand among the cardinal principles? · H: 5 s
+> 1 S: Q 6: Where does Security stand among the cardinal principles? · H: 7 s
 
 N116 · Security stands last as a fallback cushion — Safety of repayment and timely Liquidity from productive cash flows always come first.
 

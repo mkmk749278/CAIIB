@@ -150,7 +150,7 @@ N028 · The Human Relations view. Traditional would try to stamp it out complete
 
 ## Chapter 2 · Types of Conflict: Inside One Head, Between People, and Across Teams
 
-N029 · After lunch, Rustom sits down with the branch staff to untangle what is actually happening, because calling everything "a fight" hides the real problem. You can classify conflict in three practical ways: by how many people are involved, by what the clash is about, and by whether it sits in goals, ideas, or feelings.
+N029 · After lunch, Rustom sits down with the branch staff to untangle what is actually happening, because calling everything "a fight" hides the real problem. You can classify conflict in three practical ways: by how many people are involved, by what the clash is about, and by whether it sits in goals, ideas, feelings, or behaviour.
 
 > 1 S: three branching doors on board: "Who Is Involved" · "What It Is About" · "Goals, Ideas, Feelings"
 
@@ -238,7 +238,7 @@ N050 · Affective conflict happens when feelings and emotions clash — anger, r
 
 > 1 G: badge 3 "Affective Conflict: incompatible feelings/emotions · Behavioural: unacceptable actions" [F5]
 
-N051 · One quick recall from our class on roles: when a boss demands speed while a customer demands slow quality checks inside the same job, that is intra-role conflict; and when a job asks you to do something against your own ethics, that is person-role conflict.
+N051 · And tie this back for a moment to our earlier class on roles: when a boss demands speed while a customer demands slow checks in the same job, that is intra-role conflict, and when a job clashes with your own ethics, like the value conflict we just saw, that is person-role conflict.
 
 > 1 N: "Recall from Roles class: intra-role (competing demands in one role) · person-role (job vs personal ethics)"
 
@@ -280,7 +280,7 @@ N060 · Fifth: communication breakdowns and status inconsistencies. When an urge
 
 > 1 G: node 5 "Communication Breakdowns & Status Inconsistencies (unequal perks or missing info)" [F8]
 
-N061 · Add individual differences such as temperament, tolerance for ambiguity, and working style. Remember too from our earlier class on roles that Role Expectation Conflict and Resource Inadequacy add to the same pressure.
+N061 · Add individual differences such as temperament, tolerance for ambiguity, and working style. Remember too from our earlier class on roles that Role Expectation Conflict, when people expect clashing things from your desk, and Resource Inadequacy, when you lack the tools or staff to deliver, add to the same pressure.
 
 > 1 N: "Also connects to Individual Differences + Role Expectation Conflict & Resource Inadequacy (Roles class)" [F8]
 
@@ -374,7 +374,7 @@ N083 · Phase two, Triggering Event, is the specific spark — a sharp refusal, 
 
 > 1 N: "Triggering Event: the spark (rebuff, criticism) — needs Prelude conditions to escalate" [F11]
 
-N084 · Next come the final three phases on the card. Phase three is Initiation, when Jignesh first confronts Madhavi at the credit desk. Phase four is Differentiation, where both sides give their reasons and the quarrel either cools down or grows. Phase five is Resolution, where they explore options to settle it.
+N084 · Next come the final three phases. Phase three is Initiation, when Jignesh first confronts Madhavi at the credit desk. Phase four is Differentiation, where both sides give their reasons and the quarrel either cools down or grows. Phase five is Resolution, where they explore options to settle it.
 
 > 1 N: "Initiation (clash begins) → Differentiation (differences voiced) → Resolution (options to settle)" [F11]
 
@@ -382,7 +382,7 @@ N085 · Notice how cleanly you can decode any exam question on conflict phases i
 
 > 1 C: hook card 4 "Latent means Pondy, Frustration means Thomas, Prelude means the five-phase communication track"
 
-N086 · One last boundary before our case study, shown cleanly on the card. Do not mix Pondy's five conflict stages with Thomas and Kilmann's five conflict-handling modes like competing and collaborating, which belong to our next class. And do not mix them with Bruce Tuckman's five group stages from Forming to Adjourning.
+N086 · One last boundary to keep clear before our case study. Do not mix Pondy's five conflict stages with Thomas and Kilmann's five conflict-handling modes like competing and collaborating, which belong to our next class. And do not mix them with Bruce Tuckman's five group stages from Forming to Adjourning.
 
 > 1 B: comparison card "Pondy = 5 conflict STAGES · Thomas–Kilmann = 5 response MODES (next class) · Tuckman = 5 GROUP stages"
 
@@ -534,6 +534,6 @@ N121 · And carry this question into our next class. Once a quarrel is out in th
 
 > 1 S: preview card "Next class: Follett's 3 Methods, Thomas–Kilmann's 5 Modes, Blake & Mouton Grid & Negotiation (BATNA, ZOPA, LTR)"
 
-N122 · Keep those three lenses steady at your desk, and next time we learn the ways out, in a new city with a new quarrel.
+N122 · Keep these conflict tools steady at your desk, and next time we learn the ways out, in a new city with a new quarrel.
 
 > 1 S: closing card with Inverted-U Curve + Pondy 5-Stage Track

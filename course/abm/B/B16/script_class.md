@@ -94,7 +94,7 @@ N020 · Who leads a bank's formal effort to capture and protect this institution
 
 > 1 N: "Role card — Chief Knowledge Officer (CKO): Leads knowledge capture & sharing to prevent brain drain | Note (seen in class notes): Knowledge workers include creators, handlers, and processors"
 
-N020b · So why does a bank spend money on all this? Past case studies ask for the main goal. Better work from employees, better decisions, and new ideas. If one option says raise employee productivity, and the others say cut cost, or enter new markets, take productivity.
+N020b · So why does a bank spend money on all this? Past case studies often ask for the main goal, which is better work from employees, sharper decisions, and fresh ideas. If one option says raise employee productivity, and the others say cut cost, or enter new markets, take productivity.
 
 
 > 1 C: "Goals of KM: employee productivity ↑ · better decisions · innovation" · 2 N: "not: cost-cutting, advertising, market reach"
@@ -158,7 +158,7 @@ N033a · Don't mix up VR and AR. In Virtual Reality, you wear the headset and th
 
 > 1 S: left, officer inside a computer-made vault "VR: all computer" · right, a real counter with floating labels "AR: real + added"
 
-N034 · Past papers have also asked which statements about e-learning are true. It lets learners study at their own pace, can induce a sense of isolation when done alone, and can be both cost-effective at scale and costly to develop upfront — all three are true.
+N034 · Past papers have also asked which statements about e-learning are true. It lets learners study at their own pace, can make a lone learner feel isolated, and can be both cost effective at scale and costly to develop upfront, and all three are true.
 
 > 1 N: "E-learning reality card — Self-paced (True) | Can feel isolating (True) | Cost-effective at scale yet costly to build upfront (True)"
 
@@ -200,9 +200,9 @@ N043 · Tier Four — Prescriptive Analytics asks: "What should we do about it?"
 
 > 1 N: "Tier 4 — Prescriptive: 'What should we do?' (Recommending optimal action — like a doctor's prescription)"
 
-N044 · Before we touch the calculator: which tier forecasts which officers are likely to quit next quarter, and which tier recommends the exact retention step the bank should take?
+N044 · Now try a quick check before the calculator comes out, which tier forecasts which officers are likely to quit next quarter, and which tier recommends the exact retention step the bank should take?
 
-> 1 N: "Quick check — Forecast flight risk = ? | Recommend retention intervention = ?" · H: 5 s
+> 1 N: "Quick check — Forecast flight risk = ? | Recommend retention intervention = ?" · H: 7 s
 
 N045 · Forecasting who is likely to quit is Predictive Analytics. Recommending the optimal retention step is Prescriptive Analytics.
 
@@ -214,7 +214,7 @@ N046 · Now pick up your basic calculator for two sums from Jaipur Zonal Office.
 
 N047 · Sum One — Annual Attrition Rate on Average Strength. Jaipur zone opened the year with four hundred eighty officers, closed the year with five hundred twenty officers, and saw forty-five voluntary exits during the year. First compute the average headcount, then compute the annual attrition percentage.
 
-> 1 N: "Sum 1 — Opening = 480 | Closing = 520 | Voluntary Exits = 45 → Find Average Strength & Attrition Rate %" · H: 10 s
+> 1 N: "Sum 1 — Opening = 480 | Closing = 520 | Voluntary Exits = 45 → Find Average Strength & Attrition Rate %" · H: 14 s
 
 N048 · Let us work it out step by step. Opening four hundred eighty plus closing five hundred twenty equals one thousand. Divide by two, and average strength is five hundred. Now divide forty-five exits by five hundred and multiply by one hundred: forty-five divided by five hundred is zero point zero nine, times one hundred equals nine per cent. Double-check backwards: nine per cent of five hundred is exactly forty-five.
 
@@ -222,7 +222,7 @@ N048 · Let us work it out step by step. Opening four hundred eighty plus closin
 
 N049 · Sum Two — Training Return on Investment, or ROI. It is the net benefit divided by the cost, times one hundred. Devansh spent four lakh rupees rolling out the digital Agri-Credit training module across Jaipur zone. Over the year, lower documentation errors and faster loan turnarounds produced a measurable benefit of five lakh twenty thousand rupees. Calculate the net benefit and the Training ROI percentage.
 
-> 1 N: "Sum 2 — Training Cost = ₹4,00,000 | Measurable Benefit = ₹5,20,000 → Find Net Benefit & Training ROI %" · H: 10 s
+> 1 N: "Sum 2 — Training Cost = ₹4,00,000 | Measurable Benefit = ₹5,20,000 → Find Net Benefit & Training ROI %" · H: 14 s
 
 N050 · Let us work it together. Five lakh twenty thousand minus four lakh gives a net benefit of one lakh twenty thousand rupees. Now divide net benefit by training cost and multiply by one hundred: one lakh twenty thousand divided by four lakh equals zero point three zero, times one hundred equals thirty per cent. Double-check backwards: thirty per cent of four lakh is exactly one lakh twenty thousand.
 
@@ -236,7 +236,7 @@ N051 · Now a new bank and five questions. Move east to Mahanadi Bank in Raipur.
 
 N052 · Here is Question One. Before Rakesh retires, Shruti accompanies him on factory inspections for ten days; next, Rakesh documents his unwritten borrower red flags into a written MSME playbook; finally, Nivedita merges that playbook with bank credit circulars onto the intranet. Name all three SECI moves in order.
 
-> 1 N: "Case Q1 — Shadowing (Step 1) → Written playbook (Step 2) → Intranet merger with circulars (Step 3): Name all 3 SECI moves" · H: 7 s
+> 1 N: "Case Q1 — Shadowing (Step 1) → Written playbook (Step 2) → Intranet merger with circulars (Step 3): Name all 3 SECI moves" · H: 9 s
 
 N053 · Step One is Socialisation (tacit to tacit). Step Two is Externalisation (tacit to explicit). Step Three is Combination (explicit to explicit).
 
@@ -244,7 +244,7 @@ N053 · Step One is Socialisation (tacit to tacit). Step Two is Externalisation 
 
 N054 · Question Two. Pradeep launches a Knowledge Management assessment across Mahanadi Bank, and a trainee suggests adding "Advertising" as a sixth core component of Knowledge Management. Name the five that belong in Pradeep's KM framework.
 
-> 1 N: "Case Q2 — Name the exact five core components of Knowledge Management" · H: 5 s
+> 1 N: "Case Q2 — Name the exact five core components of Knowledge Management" · H: 10 s
 
 N055 · People, Process, Technology, Structure, and Culture — advertising is not one of the five.
 
@@ -268,7 +268,7 @@ N059 · Output B explains why resignations happened, so it is Diagnostic Analyti
 
 N060 · Question Five is a short sum. Bilaspur cluster opened the year with one hundred eighty officers, closed with two hundred twenty officers, and recorded sixteen voluntary exits during the year. Calculate Bilaspur's average strength and annual attrition percentage.
 
-> 1 N: "Case Q5 — Opening = 180 | Closing = 220 | Exits = 16 → Find Average Strength & Attrition Rate %" · H: 10 s
+> 1 N: "Case Q5 — Opening = 180 | Closing = 220 | Exits = 16 → Find Average Strength & Attrition Rate %" · H: 14 s
 
 N061 · One hundred eighty plus two hundred twenty equals four hundred; divide by two for an average strength of two hundred officers. Sixteen exits divided by two hundred is zero point zero eight, times one hundred equals eight per cent. Double-check: eight per cent of two hundred is sixteen.
 

@@ -182,7 +182,7 @@ N035 · Over a three-year deferral, pro-rata means at most thirty-three point th
 
 ## Chapter 5 · What Can Be Taken Back — Malus vs Clawback
 
-N036 · The room falls quiet. Siddharth looks straight at Nandini: what if those corporate loans actually do turn sour two years from now? She points to two separate teeth written into his contract: Malus and Clawback.
+N036 · The room falls quiet. Siddharth looks straight at Nandini: what if those corporate loans actually do turn sour two years from now? She points to two separate penalty clauses written into his contract, called Malus and Clawback.
 
 > 1 S: split board "Malus (stops UNVESTED pay)" vs "Clawback (recovers ALREADY PAID/VESTED pay)" [F10]
 
@@ -220,7 +220,7 @@ N044 · Think like a cricket fan for five seconds. If you pay the umpire a bonus
 
 > 1 N: "Does the 50% variable pay floor apply to Risk, Compliance & Audit staff?" · H: 5 s
 
-N045 · Never. Under Guideline four, Control Function staff must be compensated independently of the business verticals they oversee, with pay weighted in favour of fixed compensation. The fifty per cent variable floor does not apply to them.
+N045 · Never. Under Guideline four of the Reserve Bank's pay rules, Control Function staff must be compensated independently of the business verticals they oversee, with pay weighted in favour of fixed compensation. The fifty per cent variable floor does not apply to them.
 
 > 1 B: rule badge "Control Function Staff: weighted toward FIXED pay · 50% variable floor does NOT apply" [F10]
 
@@ -238,7 +238,7 @@ N048 · Why send a trusted dealer home without a single day's warning? Because e
 
 > 1 N: "Fraud control: a hand-over without warning exposes hidden entries"
 
-N049 · Know the live home of this rule. The older twenty twenty-one circular was repealed on twenty-eighth November twenty twenty-five and folded into the Commercial Banks Miscellaneous Directions of twenty twenty-five.
+N049 · Remember where this rule now sits in the regulations. The older twenty twenty-one circular was repealed on twenty-eighth November twenty twenty-five and folded into the Commercial Banks Miscellaneous Directions of twenty twenty-five.
 
 > 1 C: "RBI (Commercial Banks – Miscellaneous) Directions, 2025 (updated Oct 2026) · Chapter IX, Paras 61–63B" [F11]
 
@@ -278,7 +278,7 @@ N057 · At the same meeting, directors review Chief Compliance Officer Seema's f
 
 N058 · Question one of five. Express Gaurav's four crore eighty lakh rupee variable pay as a percentage of his two crore rupee fixed pay, and state whether it stays within the Reserve Bank ceiling. Pause and calculate.
 
-> 1 N: "Case Q1: Variable ₹480 lakh ÷ Fixed ₹200 lakh × 100 = ? · Within 300% cap?" · H: 8 s
+> 1 N: "Case Q1: Variable ₹480 lakh ÷ Fixed ₹200 lakh × 100 = ? · Within 300% cap?" · H: 12 s
 
 N059 · In lakh, four hundred eighty divided by two hundred times one hundred equals two hundred forty per cent. That sits safely inside the three hundred per cent ceiling.
 
@@ -286,7 +286,7 @@ N059 · In lakh, four hundred eighty divided by two hundred times one hundred eq
 
 N060 · Question two. Because two hundred forty per cent crosses two hundred per cent of fixed pay, what minimum percentage and rupee amount of Gaurav's variable pay must be non-cash? Pause and work it out.
 
-> 1 N: "Case Q2: 240% > 200% fixed → min non-cash % and ₹ amount on ₹480 lakh?" · H: 10 s
+> 1 N: "Case Q2: 240% > 200% fixed → min non-cash % and ₹ amount on ₹480 lakh?" · H: 15 s
 
 N061 · Above two hundred per cent of fixed pay, at least sixty-seven per cent must be non-cash. Four hundred eighty lakh times zero point six seven equals three hundred twenty-one point six lakh rupees, or three crore twenty-one point six lakh.
 
@@ -294,7 +294,7 @@ N061 · Above two hundred per cent of fixed pay, at least sixty-seven per cent m
 
 N062 · Question three. What minimum rupee amount of Gaurav's total variable pay must be deferred, and for at least how many years? Pause and compute.
 
-> 1 N: "Case Q3: Min 60% of ₹480 lakh deferred → ₹ amount & minimum years?" · H: 10 s
+> 1 N: "Case Q3: Min 60% of ₹480 lakh deferred → ₹ amount & minimum years?" · H: 12 s
 
 N063 · At least sixty per cent of total variable pay must be deferred for a minimum of three years. Four hundred eighty lakh times zero point six zero gives two hundred eighty-eight lakh, or two crore eighty-eight lakh rupees.
 
@@ -354,7 +354,7 @@ N075 · A first-year joining bonus, paid strictly in share-linked instruments.
 
 N076 · Walk back through Triveni's boardroom from memory — from who the rules cover, through the pay caps and deferral teeth, down to the ten-day surprise leave.
 
-> 1 S: blank 7-branch Mind Map "Triveni Commercial Bank · RBI Pay & Leave Rules" · H: 8 s
+> 1 S: blank 7-branch Mind Map "Triveni Commercial Bank · RBI Pay & Leave Rules" · H: 12 s
 
 N077 · Carry our four lines with you: Fifty of total to start, Three hundred of fixed to stop. Two hundred is the bridge: half in shares below, two-thirds in shares above. Malus locks what is waiting, Clawback pulls back what was paid. Ten straight days, zero warning, email only.
 

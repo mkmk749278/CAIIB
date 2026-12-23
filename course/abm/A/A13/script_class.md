@@ -166,9 +166,9 @@ N033 · Do the same for ninety-nine per cent ten-day VaR: press ten and hit the 
 
 > 33 C: Hook 2 — "VaR guards one tail, and time grows by its square root" · Check: 0.012 × √10 × 2.33 × 50 = ₹4.4209 cr
 
-N034 · Your turn on the basic calculator. Farooq's desk holds a twenty-crore-rupee government-securities position with daily volatility of one per cent — zero point zero one. Calculate both the one-day and the ten-day ninety-nine per cent Value at Risk using z equal to two point three three.
+N034 · Your turn on the basic calculator. Farooq's desk holds a twenty-crore-rupee government-securities position with daily volatility of one per cent — zero point zero one. Pause if you need your calculator, and find both the one day and the ten day ninety nine per cent Value at Risk using z equal to two point three three.
 
-> 34 C: "Learner Sum 2 · Position = ₹20 cr · σ_daily = 1% (0.01) · 99% (z = 2.33) → Find 1-day & 10-day VaR" · H: 15 s
+> 34 C: "Learner Sum 2 · Position = ₹20 cr · σ_daily = 1% (0.01) · 99% (z = 2.33) → Find 1-day & 10-day VaR" · H: 22 s
 
 N035 · Check your display. For one-day VaR, press twenty times two point three three equals. Your display shows forty-six point six. Now press times zero point zero one equals to get zero point four six six zero crore rupees, or forty-six point six zero lakh rupees.
 
@@ -204,7 +204,7 @@ N042 · Hold this third hook whenever the horizon shrinks: month to day divides 
 
 N043 · Your turn on the basic calculator. A treasury book of twenty-five crore rupees has a monthly volatility of six per cent across twenty-five trading days. Find its one-day ninety-five per cent Value at Risk using z equal to one point six four five.
 
-> 43 C: "Learner Sum 3 · Position = ₹25 cr · Monthly σ = 6% (25 days) · 95% (z = 1.645) → Find 1-day VaR" · H: 15 s
+> 43 C: "Learner Sum 3 · Position = ₹25 cr · Monthly σ = 6% (25 days) · 95% (z = 1.645) → Find 1-day VaR" · H: 20 s
 
 N044 · Check your display. First scale volatility down from month to day: the square root of twenty-five is five, so press zero point zero six divided by five equals zero point zero one two, or one point two per cent daily. Now press twenty-five times one point six four five equals forty-one point one two five. Multiply by zero point zero one two equals zero point four nine three five crore rupees, or forty-nine point three five lakh rupees.
 
@@ -232,7 +232,7 @@ N049 · Let us verify that a second way by multiplying each piece by thirty thou
 
 N050 · Your turn on the basic calculator. A portfolio is worth fifty thousand rupees, with a one-month average return of eight per cent and a one-month standard deviation of fifteen per cent. Find the one-month ninety-five per cent Value at Risk using z equal to one point six four five.
 
-> 50 C: "Learner Sum 4 · Position = ₹50,000 · μ = 8% (0.08) · σ = 15% (0.15) · 95% (z = 1.645) → Find 1-month VaR" · H: 15 s
+> 50 C: "Learner Sum 4 · Position = ₹50,000 · μ = 8% (0.08) · σ = 15% (0.15) · 95% (z = 1.645) → Find 1-month VaR" · H: 20 s
 
 N051 · Check your display. Step one: press one point six four five times zero point one five equals zero point two four six seven five. Step two: press minus zero point zero eight equals zero point one six six seven five. Step three: press times fifty thousand equals eight thousand three hundred thirty-seven rupees and fifty paise. For Farooq, subtracting the expected return keeps the bank from locking up excess risk capital on a portfolio that earns a steady monthly return.
 
@@ -243,7 +243,7 @@ N051a · What we did till now is only one way to find Value at Risk. It is calle
 
 > 1 S: three boxes "Parametric: bell curve" "Historical: past days" "Monte Carlo: computer paths"
 
-N051p · Some papers call it the correlation method. It takes how sensitive each part of the portfolio is and joins them with volatilities and correlations. It needs a holding period and a confidence level, and it does not generate random scenarios — we will see that in the Monte Carlo method in a moment.
+N051p · Some papers call it the correlation method. It combines each holding's sensitivity with volatilities and correlations, using a holding period and a confidence level, without generating random price paths.
 
 > 1 C: "Parametric = variance-covariance = correlation method · inputs: sensitivities, volatility, correlation, holding period, confidence · Monte Carlo = random scenarios"
 
@@ -255,7 +255,7 @@ N051b · The second way is historical simulation. Take the last, say, five hundr
 N051c · So which method needs no bell curve and uses only what really happened?
 
 
-> 1 C: "No bell curve · only real past prices = ?" · H: 4 s
+> 1 C: "No bell curve · only real past prices = ?" · H: 7 s
 
 N051d · Historical simulation.
 
@@ -368,7 +368,7 @@ N071 · Check your display. Subtract sixty per cent recovery from one hundred pe
 
 N072 · Question two: compute the one-day ninety-nine per cent Value at Risk on Debashish's twenty-crore government-bond position, using z equal to two point three three.
 
-> 72 C: "Case Q2 · Position = ₹20 cr · σ_daily = 0.8% (0.008) · 99% (z = 2.33) → Find 1-day VaR" · H: 10 s
+> 72 C: "Case Q2 · Position = ₹20 cr · σ_daily = 0.8% (0.008) · 99% (z = 2.33) → Find 1-day VaR" · H: 15 s
 
 N073 · Check your display. Press twenty, times, two point three three, equals — forty-six point six — then times, zero point zero zero eight, equals zero point three seven two eight crore rupees, or thirty-seven point two eight lakh rupees.
 
@@ -376,7 +376,7 @@ N073 · Check your display. Press twenty, times, two point three three, equals �
 
 N074 · Question three: using that one-day figure from question two, compute the nine-day ninety-nine per cent Value at Risk on Debashish's bond position, and tell Subir why the nine-day figure does not multiply by nine.
 
-> 74 C: "Case Q3 · Scale Q2 1-day VaR (₹0.3728 cr) to 9-day 99% VaR" · H: 10 s
+> 74 C: "Case Q3 · Scale Q2 1-day VaR (₹0.3728 cr) to 9-day 99% VaR" · H: 15 s
 
 N075 · Check your display. The square root of nine is exactly three. Press zero point three seven two eight, times, three, equals one point one one eight four crore rupees. It triples rather than multiplying by nine because under independent daily returns, risk scales with the square root of the holding period, never linearly with the number of days.
 
@@ -414,7 +414,7 @@ N082 · Expected Loss is covered by loan pricing and provisions; Unexpected Loss
 
 N083 · Question two: a junior analyst uses a z-score of one point nine six to calculate a ninety-five per cent one-day Value at Risk. What is wrong with that choice, and which z-value should be used instead?
 
-> 83 C: "Exam Q2 · Why is z = 1.96 wrong for 95% VaR?" · H: 5 s
+> 83 C: "Exam Q2 · Why is z = 1.96 wrong for 95% VaR?" · H: 8 s
 
 N084 · One point nine six is a two-tailed cutoff that splits five per cent across both ends of the curve. Value at Risk is strictly one-tailed on the loss side, so ninety-five per cent uses one point six four five — or one point six five if stated in the question.
 
@@ -448,7 +448,7 @@ N090 · Both rise — higher volatility increases the upside payoff potential fo
 
 N091 · Before we step away from Lucknow's three desks, pause and name all four hooks that carried this class.
 
-> 91 C: "Pause & recall all 4 hooks" · H: 8 s
+> 91 C: "Pause & recall all 4 hooks" · H: 12 s
 
 N092 · First: recovery is what you save; Loss Given Default is what you lose, so Expected Loss equals Probability of Default times one minus recovery times Exposure at Default. Second: VaR guards one tail, and time grows by its square root. Third: month to day divides by root of trading days. Fourth: parity balances European options only.
 

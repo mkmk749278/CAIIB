@@ -170,7 +170,7 @@ N038 · Work the two gaps cleanly: upper gap is thirty-five minus twenty-seven e
 
 ## Part 4: Skewness From Moments — and the Beta-One Sign Trap
 
-N039 · Karl Pearson and Bowley rely on averages or quartiles, yet quantitative risk teams also measure shape directly from central moments — averages of powers of deviations from the mean. You already know the second central moment, called mu-two: it is simply the variance, or standard deviation squared.
+N039 · Karl Pearson and Bowley use averages or quartiles, while risk teams also measure shape from central moments, which simply average the squared, cubed, or fourth power gaps from the mean. You already know the second central moment, called mu-two: it is simply the variance, or standard deviation squared.
 
 > 1 C: moments ladder "μ₁ = 0 (always) · μ₂ = σ² (Variance) · μ₃ = avg of (X − Mean)³ · μ₄ = avg of (X − Mean)⁴"
 
@@ -252,9 +252,9 @@ N058 · Let us verify a second way: if someone forgot to square mu-two and divid
 
 > 1 C: Method 2 check "β₂ × μ₂² = 3.80 × 25 = 95 = μ₄ ✓ (Don't forget to square μ₂!)"
 
-N059 · Your turn on the basic calculator: a branch deposit-flow series has second central moment mu-two equal to six, and fourth central moment mu-four equal to ninety. Calculate beta-two, find the excess kurtosis, and classify the peak shape.
+N059 · Your turn on the calculator, and pause the video if you need a moment. A branch deposit flow series has second central moment mu two equal to six, and fourth central moment mu four equal to ninety. Calculate beta two, find the excess kurtosis, and classify the peak shape.
 
-> 1 C: learner check "μ₂ = 6 · μ₄ = 90 → Find β₂, Excess Kurtosis & shape" · H: 12 s
+> 1 C: learner check "μ₂ = 6 · μ₄ = 90 → Find β₂, Excess Kurtosis & shape" · H: 18 s
 
 N060 · Square mu-two first: six times six equals thirty-six. Divide ninety by thirty-six: equals two point five zero. Subtract three: minus zero point five zero. Because beta-two of two point five zero is below three — and excess kurtosis is negative — the curve is platykurtic, meaning a flatter peak with thinner tails. Back-check: two point five zero times thirty-six equals ninety.
 
@@ -286,9 +286,9 @@ N066 · Subtract median from mean first: twenty minus eighteen equals two. Multi
 
 > 1 M: Q2 solution "(20 − 18) = 2 → × 3 = 6 → ÷ 6 = +1.00 ✓"
 
-N067 · Question three for Tapan: using Fund Alpha's moments — mu-two equal to thirty-six and mu-four equal to four thousand five hundred thirty-six — calculate kurtosis beta-two, state the excess kurtosis, and classify the curve.
+N067 · Question three for Tapan, and pause here for the bigger numbers. Using Fund Alpha's moments, mu two equal to thirty six and mu four equal to four thousand five hundred thirty six, calculate kurtosis beta two, state the excess kurtosis, and classify the curve.
 
-> 1 C: Case Q3 "Fund Alpha: μ₂ = 36 · μ₄ = 4,536 → Find β₂, Excess & shape" · H: 15 s
+> 1 C: Case Q3 "Fund Alpha: μ₂ = 36 · μ₄ = 4,536 → Find β₂, Excess & shape" · H: 25 s
 
 N068 · First square mu-two on your basic calculator: thirty-six times thirty-six equals one thousand two hundred ninety-six. Now divide four thousand five hundred thirty-six by one thousand two hundred ninety-six to get three point five zero. Subtract three for an excess kurtosis of plus zero point five zero. Because beta-two exceeds three, Fund Alpha is leptokurtic. Check via SD to the fourth power: six times six times six times six is also one thousand two hundred ninety-six, and multiplying by three point five zero returns four thousand five hundred thirty-six.
 
@@ -314,7 +314,7 @@ N072 · Fund Alpha. Its leptokurtic beta-two of three point five zero signals fa
 
 N073 · Before we close the notebook, six quick checks in the style of past papers. Question one: a test prints three statements — first, distortion from a symmetrical bell curve is kurtosis; second, kurtosis measures only flatness; third, skewness measures peakedness. Which of those three statements is correct?
 
-> 1 C: Quick Q1 "3 swapped statements: (1) Asymmetry = kurtosis · (2) Kurtosis = flatness only · (3) Skewness = peakedness → Which is correct?" · H: 7 s
+> 1 C: Quick Q1 "3 swapped statements: (1) Asymmetry = kurtosis · (2) Kurtosis = flatness only · (3) Skewness = peakedness → Which is correct?" · H: 12 s
 
 N074 · None of them. Statement one and statement three swap skewness and kurtosis, and statement two wrongly restricts kurtosis to flatness when kurtosis measures both peakedness and flatness relative to a normal bell. Always check for the definition-swap trap.
 
@@ -354,7 +354,7 @@ N082 · Negatively skewed. Beta-one is a squared ratio so it is always positive;
 
 N083 · Question six: why can Bowley's coefficient of skewness still be calculated on an open-ended income table where Karl Pearson's skewness fails?
 
-> 1 C: Quick Q6 "Why does Bowley work on open-ended tables where Pearson fails?" · H: 5 s
+> 1 C: Quick Q6 "Why does Bowley work on open-ended tables where Pearson fails?" · H: 8 s
 
 N084 · Because Bowley uses only the three quartiles — Q-one, median, and Q-three — which never need the finite midpoints of the first or last open brackets, whereas Karl Pearson needs the arithmetic mean and standard deviation.
 
@@ -362,9 +362,9 @@ N084 · Because Bowley uses only the three quartiles — Q-one, median, and Q-th
 
 ## Close
 
-N085 · Before we pack away today's shape sheets, pull the four tools we built today back from memory first.
+N085 · Now put your pen down for a moment and pull the four tools we built today back from memory.
 
-> 1 S: 4-branch Mind Map with "Shape: Skewness & Kurtosis" at centre · H: 8 s
+> 1 S: 4-branch Mind Map with "Shape: Skewness & Kurtosis" at centre · H: 12 s
 
 N086 · First is Karl Pearson's skewness in both its mode and median forms, including back-solving a missing mean. Second is Bowley's quartile skewness between minus one and plus one for open-ended tables. Third is moment skewness with beta-one and gamma-one, always reading direction from mu-three. Fourth is kurtosis beta-two and excess kurtosis for mesokurtic, leptokurtic, and platykurtic curves.
 

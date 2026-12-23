@@ -114,7 +114,7 @@ N017b · If the neutral person does decide, and both must accept it, that is arb
 
 N018 · Quick check. Suppose a branch head settles a leave clash by cutting both officers' requested holidays in half, and both leave the room unhappy. Under Follett's framework, which method was used, and why did Follett warn against relying on it?
 
-> 1 C: "Check 1: Both officers' leave cut in half — which Follett method, and why does it fail?" · 2 H: 5 s
+> 1 C: "Check 1: Both officers' leave cut in half — which Follett method, and why does it fail?" · 2 H: 7 s
 
 N019 · That is Compromise, because both sides gave up part of what they wanted. Follett warned that Compromise does not settle the root desire, so the same conflict returns later in another form.
 
@@ -364,7 +364,7 @@ N078 · Question one: identify the Zone of Possible Agreement and compute its wi
 
 > 1 C: "Case Q1: What is the ZOPA and its width?" · 2 H: 10 s
 
-N079 · The ZOPA runs from four crore rupees to five point two crore rupees, with a width of one point two crore rupees. On the calculator: five point two minus four equals one point two; second check, four plus one point two equals five point two. Note the near miss: three point five to five point two crore is wrong because three point five crore sits zero point five crore below the bank's walk-away floor.
+N079 · The ZOPA runs from four crore rupees to five point two crore rupees, with a width of one point two crore rupees. On the calculator: five point two minus four equals one point two; second check, four plus one point two equals five point two. Watch out for a common mistake: three point five to five point two crore is wrong because three point five crore sits zero point five crore below the bank's walk away floor.
 
 > 1 B: "ZOPA: ₹4.0 cr to ₹5.2 cr · Width: 5.2 − 4.0 = 1.2 cr (check: 4.0 + 1.2 = 5.2) · Near miss ₹3.5–5.2 cr wrong"
 
@@ -416,7 +416,7 @@ N090 · Assertiveness — concern for your own needs — and Cooperativeness —
 
 N091 · Two: where does Compromising sit on those two Thomas–Kilmann axes, and when is it the right choice?
 
-> 1 C: "R2: Compromising on TKI axes + when is it right?" · 2 H: 5 s
+> 1 C: "R2: Compromising on TKI axes + when is it right?" · 2 H: 7 s
 
 N092 · Moderate assertiveness and moderate cooperativeness. It is right when equally matched parties face a tight deadline and need a quick, workable middle ground.
 
@@ -452,7 +452,7 @@ N099 · Before we close, name the four big frameworks of today's class to yourse
 
 > 1 M: blank 4-block lesson map on screen · 2 H: 8 s
 
-N100 · Every framework from today sits together on the card: Follett's three ways with LTR, Thomas–Kilmann's five modes across Assertiveness and Cooperativeness, Blake and Mouton's production-first coordinates from one-one to nine-nine, and your BATNA exit door framing the shared ZOPA room.
+N100 · Every framework from today fits together cleanly: Follett's three ways with LTR, Thomas Kilmann's five modes across Assertiveness and Cooperativeness, Blake and Mouton's production first coordinates from one one to nine nine, and your BATNA exit door framing the shared ZOPA room.
 
 > 1 M: all 4 blocks populate in full on screen
 

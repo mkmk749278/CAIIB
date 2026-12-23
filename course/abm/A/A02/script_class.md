@@ -462,7 +462,7 @@ N098 · Twenty-eight deposits. Take total eighty minus fifty-two below ten lakh 
 
 N099 · Question four: remember twenty-seven deposits are below five lakh and fifty-two are below ten lakh. If Radhika plots both the less-than ogive and the more-than ogive for these eighty deposits, which slab contains the crossing point, and which average does that crossing give?
 
-> 1 N: "Case Q4: Both ogives plotted (N = 80) → (1) Which slab holds the crossing? (2) Which average?" · H: 7 s
+> 1 N: "Case Q4: Both ogives plotted (N = 80) → (1) Which slab holds the crossing? (2) Which average?" · H: 10 s
 
 N100 · Five to ten lakh, and it gives the median. Half of eighty is forty; the less-than cumulative count is twenty-seven at five lakh and crosses forty inside five to ten lakh, where it reaches fifty-two. Picking ten to twenty lakh just because it looks near the middle ignores the actual counts, and calling the crossing the arithmetic mean confuses the median with the mean.
 
