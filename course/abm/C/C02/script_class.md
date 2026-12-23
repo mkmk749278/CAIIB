@@ -1,6 +1,6 @@
 # C02 · "Who May Sign? Types of Borrowers, Types of Credit, and Credit Management" · CLASS EDITION (c1, paced for the ear, with cue sheet)
 
-- Status: **c1 (23 Dec 2026)** · from Gemini r2 (`research/abm/inbox/gemini_ABM_SCRIPT_C02_r2.md`), corrected by Claude; sums and rules checked · blind listening r1 asked
+- Status: **c1.1 (23 Dec 2026)** · from Gemini r2 (`research/abm/inbox/gemini_ABM_SCRIPT_C02_r2.md`), corrected by Claude; sums and rules checked · blind listening r1: 7 / 8 / 8 / 8, fixed; r2 asked
 - Syllabus: C1.3, C1.4 (types of borrowers, facilities, credit policy). Facts with opened sources: `gemini_ABM_SCRIPT_C02_r2_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module C · May / June 2027".
 - Story: Bhima Bank, Kolhapur (illustrative), see story_C.md; case: Gomai Commercial Bank, Dhule: Anant, Deepali, Pravin; Khandesh Precision Private Limited.
@@ -10,7 +10,7 @@
 
 ## Warm-up
 
-N001 · At Bhima Bank's Kolhapur branch, the morning bell has barely rung when new credit officer Omkar looks up at two folders and three impatient visitors across his desk.
+N001 · The morning bell has barely rung at Bhima Bank's Kolhapur branch, and new credit officer Omkar already has two folders on his desk and a row of impatient people in front of it.
 
 > 1 C: "S: Title card 'Who May Sign?' · CAIIB Advanced Bank Management · Module C · May / June 2027"
 
@@ -84,9 +84,9 @@ N018 · Because they are one person, Ganpatrao carries unlimited personal liabil
 
 > 1 C: "N: Default → bank can reach business and personal assets"
 
-N019 · Hold this first memory line: shop and owner share one skin; company and LLP stand apart.
+N019 · So with a sole shop, the owner and the shop are one. A company or an LLP is a separate person.
 
-> 1 C: "G: Hook 1: Shop and owner share one skin; company and LLP stand apart"
+> 1 C: "G: Shop and owner share one skin; company and LLP stand apart"
 
 N020 · For Ganpatrao's file, Omkar verifies identity and address proof, a simple proprietorship declaration, business registration such as a shop licence, and Ganpatrao's personal signature.
 
@@ -124,7 +124,7 @@ N027 · Yet section nineteen draws a hard line: one partner cannot open a firm b
 
 N028 · And under section twenty-two, every loan paper must be signed in the firm name, or clearly show intent to bind the firm. Hold this second memory line: sign in the firm name, and never mortgage firm land alone.
 
-> 1 C: "G: Hook 2: Sign in the firm name, and never mortgage firm land alone"
+> 1 C: "G: Sign in the firm name, and never mortgage firm land alone"
 
 N029 · So Vaishali tells Omkar to read the partnership deed, bring all three partners to sign the plot mortgage, and ensure every document is signed for and on behalf of Kalamba Agro Spares.
 
@@ -142,7 +142,7 @@ N032 · After the partners leave, Omkar asks Vaishali how a Limited Liability Pa
 
 > 1 C: "C: Partnership Firm (1932 Act) vs LLP (LLP Act, 2008)"
 
-N033 · Under the LLP Act, an LLP is a body corporate — a legal person completely separate from its partners, with perpetual succession and limited liability.
+N033 · Under the LLP Act, an LLP is a body corporate, a legal person of its own. The partners' liability is limited. And partners may come and go, but the LLP continues. The law calls that perpetual succession.
 
 > 1 C: "N: LLP Act, 2008 (s. 3) · Separate legal entity · Perpetual succession · Limited liability"
 
@@ -184,7 +184,7 @@ N042 · That rule sits in section one hundred eighty, sub-section one, clause c 
 
 > 1 C: "C: Companies Act, 2013 · Section 180(1)(c) (Amended w.e.f. 9 Feb 2018)"
 
-N043 · The borrowing ceiling adds three equity items together: paid-up share capital, free reserves, and securities premium.
+N043 · The ceiling adds three things. Paid-up share capital. Free reserves, which are past profits kept in the company. And securities premium, the extra that investors paid above the face value of the shares.
 
 > 1 C: "B: Ceiling = Paid-up Share Capital + Free Reserves + Securities Premium"
 
@@ -196,9 +196,9 @@ N045 · Watch one important catch inside that exclusion: a short-term loan taken
 
 > 1 C: "B: Catch: loans raised for capital expenditure are NEVER excluded"
 
-N046 · Hold this third memory line: capital, free reserves, and securities premium — minus short-term bank loans.
+N046 · So on one side: capital, free reserves and securities premium. On the other: all borrowings, except the bank's short-term loans.
 
-> 1 C: "G: Hook 3: Capital, free reserves, and securities premium — minus short-term bank loans"
+> 1 C: "G: Capital, free reserves, and securities premium — minus short-term bank loans"
 
 N047 · Let us work one clean public company example together on your basic exam calculator, one figure at a time.
 
@@ -244,13 +244,13 @@ N057 · So for Sarang Pumps Private Limited — with clean Registrar filings and
 
 > 1 C: "G: Sarang Pumps Pvt. Ltd. · No s. 180 Special Resolution (if filings clean) · YES s. 179(3)(d) Board Resolution"
 
-N058 · Your turn on the basic calculator, for a public limited company. Paid-up share capital is five crore rupees, free reserves are two crore rupees, and securities premium is one crore rupees.
+N058 · Your turn, with a public limited company. Paid-up share capital is five crore rupees, free reserves two crore, and securities premium one crore.
 
 > 1 C: "C: Learner Sum · Public Co. · Capital ₹5 cr · Reserves ₹2 cr · Sec. Prem. ₹1 cr"
 
-N059 · It already has a four-crore-rupee term loan and a three-crore-rupee cash credit limit repayable on demand, and now applies for a fresh five-crore-rupee term loan. What is the ceiling, and does it need a shareholders' special resolution?
+N059 · It already has a term loan of four crore, and a cash credit limit of three crore repayable on demand. Now it wants one more term loan of five crore. What is the ceiling, and does it need a shareholders' special resolution? The figures are on the board; stop the video if you need more time.
 
-> 1 C: "C: Existing TL ₹4 cr · CC ₹3 cr (on demand) · Fresh TL ₹5 cr · Ceiling & Special Resolution?" · H: 10 s
+> 1 C: "C: Existing TL ₹4 cr · CC ₹3 cr (on demand) · Fresh TL ₹5 cr · Ceiling & Special Resolution?" · H: 25 s
 
 N060 · Check your display. Five plus two plus one gives a ceiling of eight crore rupees.
 
@@ -292,7 +292,7 @@ N068 · The Karta carries unlimited personal liability, while the coparceners ar
 
 ## Fund-Based vs. Non-Fund-Based Credit Facilities
 
-N069 · Once signing authority is clear, Tejal asks a practical question: alongside their one-crore term loan for the winding machine, Sarang Pumps wants a cash credit limit for castings and a bank guarantee for a state tender. Why does the branch classify them differently?
+N069 · Back to Sarang Pumps. Tejal wants three things: the term loan of one crore for the winding machine, a cash credit limit for castings, and a bank guarantee for a state tender. Why does the branch not treat them alike?
 
 > 1 C: "S: Tejal holding three request slips: ₹1 cr Term Loan, Cash Credit, Bank Guarantee"
 
@@ -308,11 +308,7 @@ N072 · In a non-fund-based facility, zero cash leaves on day one. The bank lend
 
 > 1 C: "C: Non-Fund-Based (Contingent): Bank Guarantee (BG) · Letter of Credit (LC) · Co-acceptance of Bills"
 
-N073 · Hold this fourth memory line: fund-based pays today; non-fund-based promises for tomorrow.
-
-> 1 C: "G: Hook 4: Fund-based pays today; non-fund-based promises for tomorrow"
-
-N074 · Bank Guarantees, Letters of Credit, and Co-acceptance of Bills sit off the balance sheet as contingent liabilities — they turn into funded loans only if a guarantee is invoked or a bill devolves.
+N074 · Bank guarantees, letters of credit and co-acceptance of bills stay off the balance sheet as contingent liabilities. They become real loans only if someone claims the guarantee, or if the borrower fails to pay a bill on its due date and the bank has to pay. In that second case we say the bill has devolved.
 
 > 1 C: "N: Contingent liabilities → become funded loans only on invocation or devolvement"
 
@@ -388,7 +384,7 @@ N091 · Question one: Khandesh Precision is a private company, but it missed fil
 
 > 1 C: "C: Case Q1: Private company missed 1 annual return · does the s. 180 exemption still hold?" · H: 5 s
 
-N092 · No. The private-company exemption applies only when the company has not defaulted in filing its annual return or financial statements; one missed annual return strips the exemption away, so the borrowing-limit section applies in full. The near miss is treating private-company status as a blanket lifetime exemption regardless of filings.
+N092 · No. A private company gets this exemption only while its annual returns and financial statements are filed. It has missed one, so the borrowing-limit section applies in full.
 
 > 1 C: "G: Q1 Answer: No — filing default strips the s. 180 exemption (MCA G.S.R. 583(E))"
 
@@ -396,7 +392,7 @@ N093 · Question two: now that the exemption is lost and total counted term loan
 
 > 1 C: "C: Case Q2: Exemption lost & debt > ceiling · is a Board resolution alone enough?" · H: 5 s
 
-N094 · No. It now needs both a Board resolution passed at a Board meeting and a shareholders' special resolution before the excess borrowing is valid. Do not mix it up with thinking a Board resolution always suffices for a private company once compliance slips.
+N094 · No. It now needs two: a Board resolution passed at a meeting, and a special resolution of the shareholders.
 
 > 1 C: "G: Q2 Answer: No — needs BOTH Board resolution (s. 179) AND Special Resolution (s. 180)"
 
@@ -404,15 +400,15 @@ N095 · Question three: the promoter offers to give Deepali a handwritten letter
 
 > 1 C: "C: Case Q3: Promoter offers handwritten promise to file later · what must the branch do?" · H: 5 s
 
-N096 · Hold disbursement until the defect is cured — either regularise the Registrar filings and take the required Board resolution, or obtain both the Board resolution and the shareholders' special resolution before releasing money. Many pick disbursing against an informal letter, which leaves excess debt open to challenge.
+N096 · Hold the money. Either the company files the missing return and brings the Board resolution, or it brings both resolutions. A handwritten letter protects nobody: the extra debt could be challenged later.
 
 > 1 C: "G: Q3 Answer: Hold disbursement until legal authority & filings are regularised"
 
-N097 · Question four: for Khandesh Precision's fifty-lakh-rupee bank guarantee and forty-lakh-rupee letter of credit, what class of facilities are they, and how much cash leaves the bank on day one?
+N097 · Question four: the company also has a bank guarantee of fifty lakh and a letter of credit of forty lakh. Are these fund-based, and how much cash leaves the bank on day one?
 
-> 1 C: "C: Case Q4: ₹50 L BG + ₹40 L LC · credit class & day-1 cash outflow?" · H: 5 s
+> 1 C: "C: Case Q4: ₹50 L BG + ₹40 L LC · credit class & day-1 cash outflow?" · H: 8 s
 
-N098 · Both are non-fund-based contingent facilities, and zero rupees leave the bank on day one; cash moves only if the guarantee is invoked or a bill devolves. Watch out for calling them fund-based simply because they carry rupee limits.
+N098 · They are non-fund-based. Both have a limit in rupees, but no cash leaves on day one.
 
 > 1 C: "G: Q4 Answer: Non-fund-based (contingent) · Zero rupees on day 1"
 
@@ -420,61 +416,53 @@ N099 · Question five: total proposed exposure to Khandesh Precision exceeds Ana
 
 > 1 C: "C: Case Q5: Total exposure > BM's ₹5 cr limit · can Anant split into two files?" · H: 5 s
 
-N100 · No. Delegation of powers applies to total exposure to the borrower, so splitting files violates the Credit Policy; Anant must escalate the full proposal to the higher sanctioning authority. Avoid thinking that keeping each facility below five crore satisfies delegation rules.
+N100 · No. The power to sanction looks at everything the borrower owes the bank, not at one file. Anant must send the full proposal to the higher authority.
 
 > 1 C: "G: Q5 Answer: No — escalate full exposure to the higher sanctioning committee"
 
 ## Past-Exam Quick Round
 
-N101 · Five quick questions now on points our checks and the Dhule case did not touch. Question one: which Indian statute governs individual borrowers when they sign a bank loan contract?
-
-> 1 C: "C: Quick Q1: Which Act governs individual borrowers' loan contracts?" · H: 5 s
-
-N102 · The Indian Contract Act.
-
-> 1 C: "G: Answer: Indian Contract Act, 1872"
-
-N103 · Question two: can a traditional partnership firm become a partner in a Limited Liability Partnership under section five of the LLP Act?
+N103 · The case is closed. Four quick ones, and a yes or no is enough for the first three. Can an ordinary partnership firm become a partner in an LLP?
 
 > 1 C: "C: Quick Q2: Can a traditional partnership firm be a partner in an LLP?" · H: 5 s
 
-N104 · No. Section five allows only an individual or a body corporate to be a partner in an LLP, and a traditional partnership firm is not a body corporate.
+N104 · No. Only an individual or a body corporate can, and a partnership firm is neither.
 
 > 1 C: "G: Answer: No — only an individual or body corporate (LLP Act s. 5)"
 
-N105 · Question three: a partner signs a promissory note in his own personal name without mentioning the firm or showing any intent to bind the firm. Under section twenty-two of the Partnership Act, does that note bind the firm?
+N105 · A partner signs a promissory note in his own name, and nothing in it shows that he meant the firm. Is the firm bound?
 
 > 1 C: "C: Quick Q3: Partner signs in personal name only · binds firm u/s 22?" · H: 5 s
 
-N106 · No. Section twenty-two requires the instrument to be executed in the firm name, or in a way clearly showing intent to bind the firm.
+N106 · No. It must be signed in the firm's name, or show clearly that the firm was meant.
 
 > 1 C: "G: Answer: No — s. 22 requires execution in the firm name"
 
-N107 · Question four: a registered charitable trust asks for a building loan, and its Trust Deed is completely silent on borrowing. Can the trustees borrow automatically by passing a resolution?
+N107 · A charitable trust wants a building loan, and its Trust Deed says nothing about borrowing. Can the trustees borrow by passing a resolution?
 
 > 1 C: "C: Quick Q4: Trust Deed silent on borrowing · can trustees borrow automatically?" · H: 5 s
 
-N108 · No. A trust's borrowing power must be expressly stated in the Trust Deed; without express power, the bank should not lend.
+N108 · No. The power to borrow must be written in the Trust Deed.
 
 > 1 C: "G: Answer: No — express borrowing power in Trust Deed is mandatory"
 
-N109 · Question five: a company takes a four-month working-capital loan to buy seasonal cotton, and a five-month bridge loan to buy a new factory boiler. Which one is excluded as a temporary loan under the borrowing-limit section?
+N109 · Last one. A company takes a four-month loan to buy seasonal cotton, and a five-month loan to buy a factory boiler. When you count its borrowings for the ceiling, which one do you leave out?
 
 > 1 C: "C: Quick Q5: 4-month cotton loan vs 5-month boiler loan · which is excluded?" · H: 7 s
 
-N110 · Only the four-month seasonal cotton loan is excluded. Loans raised for capital expenditure like a factory boiler are never treated as temporary loans, even if repayable within six months.
+N110 · Only the cotton loan. The boiler is a fixed asset, so that loan counts, even though it is repaid within six months.
 
 > 1 C: "G: Answer: Only the cotton loan (capital expenditure loans are never excluded)"
 
 ## Closing Recall & Homework
 
-N111 · Pause for a moment and recall our four memory hooks from today's desk before I say them aloud.
+N111 · Four things from memory. Which borrowers are separate legal persons? In whose name must a partner sign? What makes up a company's borrowing ceiling? And what separates fund-based from non-fund-based?
 
-> 1 C: "C: Final Recall: 4 Hooks — Sole vs Corporate · Partnership · Borrowing Ceiling · Fund vs Non-Fund" · H: 8 s
+> 1 C: "C: Final Recall: Sole vs Corporate · Partnership · Borrowing Ceiling · Fund vs Non-Fund" · H: 20 s
 
-N112 · First: shop and owner share one skin; company and LLP stand apart. Second: sign in the firm name, and never mortgage firm land alone. Third: capital, free reserves, and securities premium — minus short-term bank loans. Fourth: fund-based pays today; non-fund-based promises for tomorrow.
+N112 · A company and an LLP are separate persons; a sole shop is not. A partner signs in the firm's name, and alone he can never mortgage the firm's land. The ceiling is capital, free reserves and securities premium. And in a fund-based limit, cash leaves the bank on day one.
 
-> 1 C: "G: 4 Hooks anchored"
+> 1 C: "G: All four on the board"
 
 N113 · Next time you open a real loan file at your branch, spot two things — the borrower's constitutional paper and whether each limit is fund-based or non-fund-based.
 

@@ -1,6 +1,6 @@
 # C14 · "A Written Promise Instead of Cash: Bank Guarantees and Letters of Credit" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_C14_r1.md`), corrected by Claude; sums and rules checked · blind listening r1 asked
+- Status: **c1.1 LOCKED (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_C14_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 8 / 9 / 9 / 9, fixed
 - Syllabus: C3.8 (non-fund limits: LC and guarantee). Facts with opened sources: `gemini_ABM_SCRIPT_C14_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module C · May / June 2027".
 - Story: Bhima Bank, Kolhapur (illustrative), see story_C.md; case: Bhavani Commercial Bank, Salem: Natarajan, Thenmozhi; Shevaroy Yarn Mills Private Limited, Karthikeyan.
@@ -38,9 +38,9 @@ N006 · Invoking simply means the beneficiary is formally demanding payment unde
 
 N007 · Omkar reaches for the phone to tell the department to wait, because he spent years at the counter and hates seeing a regular customer hurt. Vaishali gently puts her hand on the receiver and asks one question: who is our contract with?
 
-> 1 C: "G: Pause on Vaishali's question — 'Who is our contract with?'" · H: 3 s
+> 1 C: "G: Pause on Vaishali's question — 'Who is our contract with?'" · H: 5 s
 
-N008 · Under the Indian Contract Act, eighteen seventy-two, a guarantee is a contract to perform the promise or discharge the liability of a third person if that person defaults.
+N008 · With the beneficiary, the Irrigation Department. Under the Indian Contract Act, a guarantee is a contract to perform the promise or discharge the liability of a third person if that person defaults.
 
 > 1 C: "C: Three parties — Applicant (Milind / Principal Debtor) · Guarantor (Bhima Bank) · Beneficiary (Irrigation Dept)"
 
@@ -64,7 +64,7 @@ N013 · Now return to Milind's plea. Under the Reserve Bank of India's Non-Fund 
 
 > 1 C: "C: RBI NFB Directions 2025 (eff. 1 Apr 2026) — Irrevocable · Unconditional · Incontrovertible"
 
-N014 · In plain words, irrevocable means the bank cannot cancel it on its own, and unconditional means the bank must pay without demur the moment a valid claim arrives within the guarantee terms.
+N014 · In plain words, irrevocable means the bank cannot cancel it on its own, and unconditional means the bank must pay without arguing the moment a valid claim arrives within the guarantee terms.
 
 > 1 C: "N: Without demur = without raising objections or stalling"
 
@@ -250,7 +250,7 @@ N058 · Omkar is wrong. Red Clause has nothing to do with stress or default; the
 
 ## How Much LC Limit Does Sarang Pumps Need?
 
-N059 · This calculation has come up repeatedly in past exams, so let us keep your basic exam calculator beside you and work two clean sums step by step.
+N059 · Past exams have asked this sum many times. Take out your calculator, and let us do two of them step by step.
 
 > 1 C: "S: Omkar opening his calculator beside Tejal's steel schedule · C: LC Limit Assessment — Basic 8-Function Calculator"
 
@@ -308,7 +308,7 @@ N072 · A manufacturing unit buys four hundred eighty lakh rupees of raw materia
 
 N073 · Lead time for delivery is fifteen days, and the supplier grants a usance period of seventy-five days. Using a three-hundred-sixty-day year, what LC limit in lakh rupees does this unit need?
 
-> 1 C: "C: Prompt — Annual ₹480L · 75% on LC · Lead 15d + Usance 75d → LC Limit?" · H: 15 s
+> 1 C: "C: Prompt — Annual ₹480L · 75% on LC · Lead 15d + Usance 75d → LC Limit?" · H: 20 s
 
 N074 · Let us check step by step. First, find the annual purchases actually made on LC: press four hundred eighty times seventy-five per cent, which gives three hundred sixty lakh rupees a year.
 
@@ -360,7 +360,7 @@ N085 · Before we leave Kolhapur, one brief word on a close cousin of the LC: co
 
 > 1 C: "C: Co-Acceptance Safeguards (RBI NFB Directions 2025) — Genuine trade bills only · Goods received in stock · Never co-accept bills drawn by another RE or already funded by any RE"
 
-N086 · Under the Reserve Bank's rules, a bank may co-accept only genuine trade bills where the goods actually enter the borrower's stock accounts. It must never co-accept accommodation bills, bills drawn by another regulated entity, or trade bills already funded by any other bank.
+N086 · Under the Reserve Bank's rules, a bank may co-accept only genuine trade bills where the goods actually enter the borrower's stock accounts. It must never co-accept accommodation bills, which have no real sale of goods behind them. The same goes for bills drawn by another regulated entity, or bills already funded by another bank.
 
 > 1 C: "N: No accommodation bills · No double-financing"
 
@@ -386,7 +386,7 @@ N091 · Question one: with annual LC yarn purchases of three hundred sixty lakh 
 
 > 1 C: "C: Q1 — Annual ₹360L ÷ EOQ ₹30L → Number of LCs per year?" · H: 10 s
 
-N092 · Twelve LCs a year — three hundred sixty divided by thirty equals twelve, meaning one LC opened every month. The near miss is dividing by three months instead of the thirty-lakh-rupee order size, which mixes up duration with order frequency.
+N092 · Twelve LCs a year — three hundred sixty divided by thirty equals twelve, meaning one LC opened every month. If you divided by three months, you used how long each LC lives. Here we want how many orders there are.
 
 > 1 C: "B: Q1 Answer — 360 ÷ 30 = 12 LCs/year (1 LC every month)"
 
@@ -430,7 +430,7 @@ N101 · No. Under the Reserve Bank's Non-Fund Based Directions, a bank normally 
 
 N102 · Before we close, try naming four things from memory: the two narrow court exceptions that can stop an invoked bank guarantee, what a Red Clause LC actually means, the maximum banking days to examine LC documents under UCP six hundred, and what happens to a non-fund limit on devolvement.
 
-> 1 C: "C: Closing Recall — 4 points from memory" · H: 8 s
+> 1 C: "C: Closing Recall — 4 points from memory" · H: 15 s
 
 N103 · Let us check them together: fraud and irretrievable harm are the two court exceptions; a Red Clause LC means a pre-shipment cash advance; UCP six hundred gives a maximum of five banking days; and devolvement converts a non-fund facility immediately into a fund-based advance.
 
