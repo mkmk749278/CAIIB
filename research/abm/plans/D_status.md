@@ -1,5 +1,7 @@
 # Module D plans: status (2026-12-22)
 
+**All 16 Module D scripts locked on 23 Dec 2026** (listening 8 or more on every point). With A 24, B 20 and C 33, all 93 ABM scripts are ready to voice.
+
 Plans: `../inbox/gemini_ABM_PLAN_D_r1.md` (D01–D08), `…_part2.md` (D09–D16 and the audit). **Accepted, with these corrections. This file wins.**
 All 40 sub-topics and all 230 fact rows are placed. The sums in D04, D07, D08, D11, D13 and D15 were recomputed and are right. Order stands, no split.
 
