@@ -212,6 +212,31 @@ N050b · What is in the big one? The failures of the year, and what they cost. T
 
 > 1 C: "Annual review: failures and losses · new rules and steps · independence · procedures · fair practices · plan for next year"
 
+N050c · The Board does not wait for the big one only. It, or its Audit Committee, looks at the compliance work every quarter, and the Chief Compliance Officer sits in that meeting.
+
+
+> 1 C: "Policy: at least once a year · compliance work: every quarter, by the Board or ACB" [CF26 para 9]
+
+N050d · In some banks all of this still lives in fifty Excel sheets. RBI wants one system for the whole bank, where every rule has an owner, a delay needs somebody's approval, and the senior management sees everything on one screen, a dashboard.
+
+
+> 1 S: many small sheets fly into one screen "Compliance dashboard" [CF26 para 74]
+
+N050e · And the public also gets to know. If a regulator has punished the bank, it must write that in its annual report, with the steps it took afterwards.
+
+
+> 1 C: "Penalties and corrective steps: disclosed in the annual report" [CF26 para 43]
+
+N050f · So keep two clocks apart. The compliance policy, how often? And the compliance work, how often?
+
+
+> 1 C: "Policy: ? · Compliance work: ?" · H: 5 s
+
+N050g · The policy once a year at least. The work, every quarter.
+
+
+> 1 C: "Policy: yearly · work: every quarter"
+
 N051 · Another region wants to start a new home loan. It writes in its note: compliance will clear it before the launch, and we will watch it closely for three months. What must change?
 
 > 1 C: "Clear before launch ✓ · watch for three months ?" · H: 6 s

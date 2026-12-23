@@ -48,9 +48,9 @@ N009 · Before Vaishali answers Milind, notice the two main kinds of guarantees 
 
 > 1 C: "C: Two core BG types — Financial Guarantee vs Performance Guarantee"
 
-N010 · A Financial Guarantee promises payment of money if the customer fails to pay, such as earnest money for a tender, a security deposit, or disputed tax dues.
+N010 · A Financial Guarantee promises payment of money if the customer fails to pay, such as a loan from another lender, a tax bill he is fighting in court, or an advance he has already received.
 
-> 1 C: "B: Financial Guarantee = promises money (EMD, tax, security deposit)"
+> 1 C: "B: Financial Guarantee = promises money (loan, disputed tax, mobilisation advance)"
 
 N011 · A Performance Guarantee promises that the customer will carry out a physical contract properly and on time, such as building a canal or supplying machinery. That is what Milind gave the Irrigation Department.
 
@@ -59,6 +59,46 @@ N011 · A Performance Guarantee promises that the customer will carry out a phys
 N012 · There is also a third type called a Deferred Payment Guarantee, or DPG, where a bank backs multi-year instalments for buying capital machinery. Because it runs for years, banks appraise a DPG just like a term loan, which we take up in our next class.
 
 > 1 C: "N: DPG = capital-goods instalments → appraised like a Term Loan (next class)"
+
+N012a · One contractor often needs three guarantees from the same tender, so follow Milind for a minute. First he only wants to take part. He gives a bid bond, in place of earnest money, so that he does not run away after winning.
+
+
+> 1 S: a tender timeline, three doors: "Bid bond" lit
+
+N012b · Then he wins. The bid bond comes back, and he gives a performance guarantee for the work. And if the department pays him some money before he starts, it wants an advance payment guarantee for that money.
+
+
+> 1 B: door two "Performance guarantee" · 2 B: door three "Advance payment guarantee"
+
+N012c · Which of these three do you think is a financial guarantee?
+
+
+> 1 C: "Bid bond · Performance guarantee · Advance payment guarantee: which one is financial?" · H: 6 s
+
+N012d · Only the third, because there real money has been received and must go back. A bid bond sounds like money, but RBI puts it with the performance guarantees.
+
+
+> 1 C: "Advance payment guarantee = financial · bid bond, earnest money guarantee = performance" [CA25]
+
+N012e · Why does the exam care? Because of capital. A guarantee is only a promise, so the bank first turns it into a loan amount with the Credit Conversion Factor. Financial guarantee, one hundred per cent. Performance guarantee and bid bond, fifty. A short trade Letter of Credit, twenty.
+
+
+> 1 C: "CCF: financial guarantee 100 % · performance, bid bond 50 % · short-term trade LC 20 %" [CA25]
+
+N012f · Now a sum. Milind's guarantee limit is one hundred lakh. Forty lakh is already in use. He has won a tender of five hundred lakh, and his bid bond is back. He must give five per cent as performance guarantee and ten per cent as advance payment guarantee. Is his limit enough?
+
+
+> 1 S: Given box "Limit ₹100 lakh · in use ₹40 lakh · tender ₹500 lakh · PG 5 % · APG 10 %" · H: 15 s
+
+N012g · Twenty-five lakh and fifty lakh, that is seventy-five lakh of new guarantees. With the forty it makes one hundred and fifteen. So he is fifteen lakh short. The bid bond must not be counted any more.
+
+
+> 1 B: "25 + 50 = 75 · 40 + 75 = 115" · 2 C: "Short by ₹15 lakh" · 3 N: "Bid bond already returned: do not count it"
+
+N012h · And the capital side? The performance guarantee counts for half, twelve and a half lakh. The advance payment guarantee counts in full, fifty lakh. Together, sixty-two and a half lakh of credit exposure.
+
+
+> 1 C: "25 × 50 % = 12.5 · 50 × 100 % = 50 · total ₹62.5 lakh"
 
 N013 · Now return to Milind's plea. Under the Reserve Bank of India's Non-Fund Based Credit Facilities Directions, two thousand twenty-five, effective from April one, two thousand twenty-six, a bank guarantee is irrevocable, unconditional, and incontrovertible.
 
@@ -125,6 +165,11 @@ N027 · There are narrow exemptions — for instance, if the customer has no fun
 N028 · Also, banks must never issue a guarantee promising to redeem deposits, corporate bonds, or other debt raised by a company, unless specifically permitted by regulation.
 
 > 1 C: "N: No BG assuring repayment of deposits or bonds"
+
+N028a · One permitted door has the name Partial Credit Enhancement, P C E. The bank stands behind a company's bonds with a line of credit, not with a guarantee, and never for more than half of the bond issue. You will meet it again in the credit risk class.
+
+
+> 1 C: "PCE: a line of credit, not a guarantee · up to 50 % of the bond issue · all lenders together" [NFB Directions 2025 para 28]
 
 N029 · Now look at one special rule that past exams ask about: bank guarantees issued on behalf of stockbrokers or commodity brokers to stock exchanges or clearing houses.
 
@@ -389,6 +434,21 @@ N091 · Question one: with annual LC yarn purchases of three hundred sixty lakh 
 N092 · Twelve LCs a year — three hundred sixty divided by thirty equals twelve, meaning one LC opened every month. If you divided by three months, you used how long each LC lives. Here we want how many orders there are.
 
 > 1 C: "B: Q1 Answer — 360 ÷ 30 = 12 LCs/year (1 LC every month)"
+
+N092a · Karthikeyan's order size did not fall from the sky. There is a formula for the Economic Order Quantity: two, times yearly demand, times the cost of one order, divided by the cost of keeping one unit for a year. Then the square root.
+
+
+> 1 C: "EOQ = √(2 × yearly demand × cost per order ÷ yearly holding cost per unit)"
+
+N092b · Say a shop sells twelve hundred bags a year. One order costs three hundred rupees. Keeping one bag for a year costs twenty rupees. How many bags should it order each time?
+
+
+> 1 S: Given box "Demand 1,200 · per order ₹300 · holding ₹20" · H: 12 s
+
+N092c · Two times twelve hundred times three hundred is seven lakh twenty thousand. Divide by twenty, thirty-six thousand. The square root is about one hundred and ninety bags.
+
+
+> 1 B: calculator "2 × 1,200 × 300 = 7,20,000 · ÷ 20 = 36,000 · √ = 189.7"
 
 N093 · Question two: since one thirty-lakh-rupee LC is opened every month and each LC stays alive for three months, what total LC limit in lakh rupees should Thenmozhi assess?
 

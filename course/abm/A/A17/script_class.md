@@ -193,6 +193,16 @@ N044 · Guardrail two: if you are sampling without replacement from a finite bra
 
 > 1 B: "Finite population (n/N > 5%): SE_adj = (σ ÷ √n) × √[(N − n) ÷ (N − 1)]"
 
+N044a · A quick example, so that it stays. Sigma is twelve, the sample is one hundred and forty-four, and the whole branch has only four hundred accounts. What is the corrected Standard Error?
+
+
+> 1 S: Given box "σ = 12 · n = 144 · N = 400" · 2 N: "multiplier = √((N − n) ÷ (N − 1))" · H: 14 s
+
+N044b · Twelve divided by twelve is one. Now the multiplier. Two hundred and fifty-six divided by three hundred and ninety-nine is zero point six four one six, and its square root is zero point eight zero. So the Standard Error shrinks from one to zero point eight.
+
+
+> 1 B: calculator "256 ÷ 399 = 0.6416 · √ = 0.80 · 1 × 0.80 = 0.80"
+
 N045 · Guardrail three—and this is critical: when the sample size is large, meaning thirty or more, you may use Z even if you only have the sample Standard Deviation; when the sample size is small, meaning below thirty, Z is valid only if the population Standard Deviation is known from a normal population.
 
 > 1 G: "n ≥ 30 → Z valid | n < 30 & σ KNOWN (normal) → Z valid"
@@ -224,6 +234,16 @@ N051 · Quick follow-up check: if Dheeraj had sampled only twenty-five gold loan
 N052 · No—because sample size is below thirty and population Standard Deviation is unknown, he must use the t-distribution with twenty-four degrees of freedom instead of Z.
 
 > 1 G: "n = 25 < 30 & σ unknown → t-distribution (df = 24)"
+
+N052a · Let us do one with t. The sample is twenty-five accounts, the mean is forty thousand rupees, and the sample Standard Deviation is ten thousand. The paper gives you the t value for twenty-four degrees of freedom, two point zero six four. What is the ninety-five per cent interval?
+
+
+> 1 S: Given box "n = 25 · mean 40 · s = 10 (₹ thousand) · t = 2.064" · H: 15 s
+
+N052b · Ten divided by five is two. Two times two point zero six four is four point one two eight. So the interval runs from thirty-five point eight seven two to forty-four point one two eight thousand rupees. With one point nine six it would be a little narrower, and wrong.
+
+
+> 1 B: "SE = 10 ÷ 5 = 2 · margin 4.128 · 35.872 to 44.128"
 
 ## Part 4 · Confidence Interval for a Population Proportion
 
@@ -313,6 +333,16 @@ N073 · Let us compute it on the basic calculator: since the square root of zero
 
 > 1 B: "Keys: 1.96 × 0.5 ÷ 0.04 = (24.5) → × = → 600.25 → n = 601 accounts"
 
+N073a · And if an old survey does give a proportion? Then use it in place of the half. Say twenty per cent, and a margin of five per cent. One point nine six squared, times zero point two, times zero point eight, divided by zero point zero five squared. That is two hundred and forty-five point nine, so two hundred and forty-six accounts.
+
+
+> 1 C: "n = Z² × p × q ÷ E²" · 2 B: "3.8416 × 0.16 ÷ 0.0025 = 245.9 → 246"
+
+N073b · One small check before you use Z for a proportion. The expected number of yes answers, n times p, and of no answers, n times q, should both be at least five.
+
+
+> 1 C: "n × p ≥ 5 and n × q ≥ 5"
+
 N074 · Now test your own hand with a quick sample-size problem for teller waiting time.
 
 > 1 S: "Learner Practice Card: Teller Waiting Time Sample Size"
@@ -376,6 +406,21 @@ N087 · Quick check: if an audit test rejects a true null hypothesis, is that a 
 N088 · That is a Type One error—rejecting what is true is always Type One.
 
 > 1 B: "Reject true H₀ → Type I Error (α)"
+
+N088a · One more test has a name you should know. To compare the means of two groups, the t-test or the Z-test is enough. To compare three or more groups at once, say the average deposits of three branches, we use Analysis of Variance, ANOVA. It works with the F ratio: the variation between the groups, divided by the variation inside the groups.
+
+
+> 1 C: "ANOVA: 3 or more means at once · F = variation between groups ÷ variation within groups"
+
+N088b · An officer wants to compare the average waiting time in five branches in one test. t-test or ANOVA?
+
+
+> 1 C: "Five averages, one test: t-test or ANOVA?" · H: 4 s
+
+N088c · ANOVA, because there are more than two averages.
+
+
+> 1 C: "ANOVA"
 
 ## Part 8 · Five-Question Case Study: Godavari Commercial Bank, Rajahmundry
 

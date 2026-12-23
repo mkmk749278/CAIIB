@@ -140,6 +140,11 @@ N031 · Ask this question to separate Efficiency from Unbiasedness: if two estim
 
 > 1 N: "Separating question: Unbiased = right center; Efficient = smallest variance"
 
+N031a · One name from old papers fits here. An estimator that is a simple weighted sum of the sample values is called linear. If it is linear, unbiased, and has the smallest variance of all such estimators, it is called the best linear unbiased estimator, BLUE. The sample mean is one.
+
+
+> 1 C: "BLUE = Best Linear Unbiased Estimator · best = smallest variance · the sample mean"
+
 N032 · Now look at Quality three: Consistency. What happens when Kalpana gives Dheeraj more time so his sample size small n grows larger—from six files to sixty, to six hundred, and conceptually toward infinity?
 
 > 1 C: "Panel 3 (Consistency): As n → ∞, estimator converges in probability to true parameter θ (variance → 0)"

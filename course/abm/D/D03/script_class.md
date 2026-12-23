@@ -206,6 +206,11 @@ N075 · It is done online. A paper by post, or a file by email, counts as not se
 
 > 1 C: "Online only · portal down: email as a stop-gap, then file online again"
 
+N075a · The portal has a name that you may meet in the paper, CIMS. That is Centralised Information Management System.
+
+
+> 1 C: "CIMS = Centralised Information Management System · RBI's portal for returns"
+
 N082 · How much time does she have? The more often a return comes, the shorter the time. For the weekly one the week ends on Friday, and by Wednesday it must be there.
 
 > 1 C: "Weekly: Friday → by next Wednesday"
@@ -245,6 +250,11 @@ N040 · And why does RBI collect all these returns? It wants to see how healthy 
 N041 · The last letter is a trap. In the international version it means sensitivity to market risk. In RBI's own version for Indian banks it meant systems and controls. So read whether the question asks about India.
 
 > 1 C: "S = Systems and Controls (RBI, Indian banks) · S = Sensitivity to market risk (international)"
+
+N041a · The marks themselves went from one to five in the American system where CAMELS was born. And one was the best, not five.
+
+
+> 1 C: "CAMELS marks: 1 = best · 5 = worst"
 
 ## Shillong, Umiam Commercial Bank
 

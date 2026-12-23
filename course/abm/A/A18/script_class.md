@@ -212,6 +212,26 @@ N049 · Multiply three point five by six to get twenty-one. Divide minus twelve 
 
 > 1 N: "3.5 × 6 = 21 · −12.6 ÷ 21 = −0.60"
 
+N049a · Sometimes the paper wants the covariance itself. We have already done most of the work. In Lucknow, the deviations multiplied and added gave eighty-eight. Divide by the five months: seventeen point six. That is the covariance.
+
+
+> 1 S: "Σ(dx × dy) = 88" · 2 B: "÷ 5 = 17.6 = covariance" · 3 N: "for a sample: ÷ (n − 1) = 88 ÷ 4 = 22"
+
+N049b · So covariance is the average of the products of the deviations. If the question says the data are only a sample, divide by one less, by four, and you get twenty-two.
+
+
+> 1 C: "Population: ÷ n · Sample: ÷ (n − 1)"
+
+N049c · And it also goes backwards. The correlation is zero point six, and the two Standard Deviations are five and four. What is the covariance?
+
+
+> 1 C: "r = 0.6 · SD of X = 5 · SD of Y = 4 · covariance = ?" · H: 7 s
+
+N049d · Zero point six times five times four, twelve.
+
+
+> 1 C: "Cov = r × SD of X × SD of Y = 12"
+
 N050 · Now shortcut two: when the question gives you raw totals straight away — n, sum of X, sum of Y, sum of X squared, sum of Y squared, and sum of X times Y. You do not need to find means or deviations at all.
 
 > 1 C: raw-totals formula "r = [ n·ΣXY − (ΣX)(ΣY) ] ÷ √( [ n·ΣX² − (ΣX)² ] × [ n·ΣY² − (ΣY)² ] )"
@@ -355,6 +375,26 @@ N083 · First, r squared: minus zero point six zero times minus zero point six z
 N084 · Second, the standard error: n minus two is thirty-eight minus two, which equals thirty-six. Divide zero point six four by thirty-six to get zero point zero one seven eight. Press the square root key — you get zero point one three three three.
 
 > 1 N: "0.64 ÷ 36 = 0.017778 → √ = 0.1333 · SE(r) = 0.1333"
+
+N084a · What is this Standard Error good for? For one question: is the correlation real, or did it come by chance? Divide r by its Standard Error. The answer is a t value.
+
+
+> 1 C: "t = r ÷ SE of r · degrees of freedom n − 2"
+
+N084b · Try it. Eighteen branches, and r is zero point six. What is t?
+
+
+> 1 S: Given box "n = 18 · r = 0.6" · 2 N: "SE of r = √((1 − r²) ÷ (n − 2))" · H: 14 s
+
+N084c · One minus zero point three six is zero point six four. Divide by sixteen, zero point zero four, and the root is zero point two. Zero point six divided by zero point two is three. The table value for sixteen degrees of freedom is two point one two. Three is bigger, so the correlation is real, not chance.
+
+
+> 1 B: "0.64 ÷ 16 = 0.04 · √ = 0.2 · t = 0.6 ÷ 0.2 = 3" · 2 C: "3 > 2.12: significant"
+
+N084d · For a rough ninety-five per cent range around r, papers simply take r, plus or minus one point nine six Standard Errors, as you did for the mean.
+
+
+> 1 C: "Rough 95 % range: r ± 1.96 × SE of r"
 
 ## Practice case
 

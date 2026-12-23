@@ -212,6 +212,11 @@ N049 · Third, what are the shortest and longest maturities allowed? Under the C
 
 > 1 C: "CP Tenor: minimum 7 days · maximum 1 year" [F7]
 
+N049a · Two hundred and seventy days often stands among the options. It is not in these Directions. One year is the limit.
+
+
+> 1 C: trap "270 days ✗ · one year ✓"
+
 N050 · Fourth, because Commercial Paper is completely unsecured, how does an investor know the company can repay? The Reserve Bank sets a strict quality floor: all fund-based facilities of the issuer from banks, financial institutions, and NBFCs must be classified as Standard, and the minimum credit rating from a SEBI-registered Credit Rating Agency must be A three.
 
 > 1 C: "CP Eligibility: Standard asset status + minimum credit rating A3 (SEBI)" [F8]
@@ -219,6 +224,16 @@ N050 · Fourth, because Commercial Paper is completely unsecured, how does an in
 N051 · Four safeguards stand beside A three. A Scheduled Commercial Bank must act as the Issuing and Paying Agent, IPA for short. No one may underwrite the paper or co-accept it. It has no call or put option, so neither side can end it early. And there is no grace period on repayment.
 
 > 1 C: "CP Safeguards: Scheduled Bank IPA · No grace period · No underwriting / co-acceptance / call-put options · Buyback only after 7 days" [F9]
+
+N051a · A few more numbers the paper likes. All individuals together may take at most twenty-five per cent of an issue. The deal must be settled within four working days. And the company can buy its paper back only after seven days, with the same offer to all investors.
+
+
+> 1 C: "Individuals and HUFs: up to 25 % of an issue · settlement within T + 4 · buyback only after 7 days"
+
+N051b · And if the company fails to repay? Then it cannot issue any new paper for six months, or until it has paid everything, whichever comes first.
+
+
+> 1 C: "After a default: no new CP till full repayment or 6 months, whichever is earlier"
 
 N052 · Keep this one-line hook for Commercial Paper: seven days to one year, five lakh steps, A three floor.
 
