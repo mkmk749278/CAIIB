@@ -247,6 +247,7 @@ N042 · Incoterms twenty twenty has eleven rules: seven for any transport, and f
 N042a · Two more changes came in twenty twenty. Under FCA, the buyer can tell his carrier to give the seller an on-board bill of lading, because many letters of credit ask for one. And in FCA and the three D rules, the seller or buyer may use his own truck.
 
 > 1 C: "Incoterms 2020: FCA with on-board bill of lading · own transport allowed in FCA, DAP, DPU, DDP"
+
 N042b · And one trap. DDP is the most the seller can do, but he does not unload. The buyer does. Only in DPU does the seller unload.
 
 > 1 C: "DDP: seller pays import duty, buyer unloads · DPU: seller unloads, buyer pays import duty"

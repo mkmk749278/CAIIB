@@ -169,24 +169,31 @@ N043 · From these duties, exams ask three figures most: five crore for the decl
 N043a · There is one more way to hide things from your lenders: open a current account in some other bank, and let the sales money go there. RBI has rules for this, and they became new on the first of April, twenty twenty-six.
 
 > 1 C: "Who may open a current account for a borrower? · CRM Directions, Chapter XIA · from 1 April 2026"
+
 N043b · Start with the free ones. A cash credit account has no restriction at all here, because it is tied to stock and debtors. And if the customer's total borrowing from all banks is less than ten crore rupees, any bank may open his current account or overdraft.
 
 > 1 C: "Cash credit: no restriction · Current account / overdraft: no restriction if all banks' exposure is below ₹10 crore"
+
 N043c · From ten crore rupees, the bank must have a real share. At least ten per cent of the total exposure, or at least ten per cent of the fund-based part. Either one is enough.
 
 > 1 C: "₹10 crore or more: bank needs 10 % of total exposure OR 10 % of fund-based exposure"
+
 N043d · What if no bank reaches ten per cent, or only one does? Then the two banks with the largest exposure may keep these accounts.
 
 > 1 C: "None or only one bank at 10 % -> the two largest lenders may keep them"
+
 N043e · Any other bank can keep only a collection account. Money may come in, but within two working days it must go to the borrower's main account.
 
 > 1 C: "Other banks: collection account only · money moved within 2 working days to the designated account"
+
 N043f · Banks must check all this at least once every half year. And here is the trap. Until March twenty twenty-six, the line was five crore rupees, not ten. Your options may have both.
 
 > 1 C: "Check at least half-yearly · old line: ₹5 crore (2022 circular) · now: ₹10 crore"
+
 N043g · Try one. A company has borrowed twenty crore rupees from many banks. Your bank's share is one crore, all of it a guarantee. The company wants a current account with you. Two other banks hold more than ten per cent each. Can you open it?
 
 > 1 C: "Total ₹20 crore · your bank ₹1 crore, only a guarantee · current account?" · H: 8 s
+
 N043h · Not a normal one. One out of twenty is five per cent, and your fund-based share is zero. You can offer only a collection account.
 
 > 1 B: "1 / 20 = 5 %, below 10 % · fund-based share 0 -> collection account only"

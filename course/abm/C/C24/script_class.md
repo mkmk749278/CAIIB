@@ -254,6 +254,7 @@ N069 · A company that owes five crore rupees or more to all banks and finance c
 N069a · The number is valid for one year, and then it must be renewed. RBI brought it in steps. The biggest borrowers came first, and those above twenty-five crore had to take it by April twenty twenty-three.
 
 > 1 C: "LEI: 20 characters, valid 1 year, renew every year · above ₹25 crore: by 30 April 2023"
+
 N069b · Those above ten crore had time until April twenty twenty-four, and the last group, from five crore up to ten, until April twenty twenty-five. So now all three groups are in.
 
 > 1 C: "Above ₹10 crore up to ₹25 crore: 30 April 2024 · ₹5 crore up to ₹10 crore: 30 April 2025"

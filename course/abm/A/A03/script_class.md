@@ -318,6 +318,7 @@ N061f · One hundred by twenty, so five accounts must move up. Then ten remain b
 N061p · There is one more missing number in old papers: a missing term in a series. Eleven, blank, blank, twenty-six. The gap between the numbers is always the same. Find the two in the middle.
 
 > 1 B: "11 · ? · ? · 26 (equal gaps)" · H: 8 s
+
 N061q · From eleven to twenty-six is fifteen, and there are three gaps. Fifteen divided by three is five. So sixteen and twenty-one. And the mean of such a series needs no adding: first plus last, divided by two. Eighteen point five.
 
 > 1 B: "(26 − 11) ÷ 3 = 5 → 11, 16, 21, 26 · mean = (11 + 26) ÷ 2 = 18.5"

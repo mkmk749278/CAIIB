@@ -75,9 +75,11 @@ N014 · Hypothecation. A truck can be moved, and it stays with the borrower. If 
 N014a · December twenty twenty-six asked these two by their law. Pledge is in the Indian Contract Act, section one hundred seventy-two. Hypothecation is in the SARFAESI Act, section two.
 
 > 1 C: "Pledge: Contract Act, s. 172, lender holds · Hypothecation: SARFAESI Act, s. 2(1)(n), borrower holds"
+
 N014b · One more thing can be pledged: a paper. A trader keeps his grain in a registered warehouse and gets a Negotiable Warehouse Receipt, NWR for short. Whoever holds it by a proper transfer has the right to the grain.
 
 > 1 C: "Negotiable Warehouse Receipt (NWR / e-NWR) · Warehousing (Development and Regulation) Act, 2007 · transferred by endorsement"
+
 N014c · So the bank lends against the receipt, and the grain stays in the warehouse. Today most of these receipts are electronic. The warehouse must be registered with the warehousing regulator, WDRA.
 
 > 1 C: "e-NWR pledged to the bank -> warehouse gives the grain only when the bank releases it"
@@ -137,9 +139,11 @@ N027 · Once LIC or the buyer gets notice of it, the money must come to the bank
 N027a · Papers ask the steps for a life policy, so let us do Mr. Mohite's. He signs the assignment on the policy itself or on a separate paper, before a witness, and a notice goes to LIC. This is section thirty-eight of the Insurance Act.
 
 > 1 C: "LIC policy: endorsement or separate deed · at least one witness · notice to the insurer, who registers it · Insurance Act, 1938, s. 38"
+
 N027b · The assignment can be absolute, where all his rights pass to the bank. Or it can be conditional, where they come back to him when a condition is met. Banks take the absolute one, and assign the policy back when the loan is repaid.
 
 > 1 C: "Absolute: all rights pass · Conditional: rights return on a stated event · Bank takes absolute, then re-assigns"
+
 N027c · And how much can he borrow? Do not look at the sum assured. Look at the surrender value, the amount LIC would pay if he closed the policy today. Banks usually lend about eighty-five to ninety per cent of that.
 
 > 1 C: "Loan is based on SURRENDER VALUE, not sum assured · usual bank practice: about 85 to 90 % · premiums must be paid up to date"
@@ -155,6 +159,7 @@ N029 · The first is the General Lien. The bank may hold back goods and securiti
 N029a · The law is section one hundred seventy-one of the Indian Contract Act. General means it covers everything the customer owes. A watch repairer has only a particular lien: he may keep your watch for the repair bill of that watch, nothing else.
 
 > 1 C: "General lien (s. 171): any dues of the customer · Particular lien: only the dues on that one article"
+
 N029b · But not everything in the bank can be held. A locker, a sealed box left for safe custody, a cheque given for one stated purpose: the lien does not touch these.
 
 > 1 C: "No general lien on: safe custody articles, locker contents, goods or money given for a specific purpose"
@@ -178,9 +183,11 @@ N033 · An assignment, and LIC must register it in its books.
 N033a · Now a small sum that comes in case questions. How well does the security cover the loan? Divide the security by the loan outstanding, and multiply by one hundred. That is the Security Coverage Ratio.
 
 > 1 B: "Security Coverage Ratio = security available today / loan outstanding today x 100"
+
 N033b · A company borrowed eight crore rupees, with security worth ten crore. Three years later, it still owes five crore, and the security has lost four crore of its value. What is the ratio now?
 
 > 1 B: "Then: loan 8, security 10 · Now: owes 5, security lost 4 · ratio today = ?" · H: 10 s
+
 N033c · Ten minus four leaves six crore. Six divided by five, times one hundred, is one hundred twenty per cent. Use today's figures on both sides. If you put the old loan of eight below, you got seventy-five.
 
 > 1 B: "10 - 4 = 6 · 6 / 5 x 100 = 120 % · trap: 6 / 8 = 75 %"
