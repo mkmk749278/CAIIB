@@ -118,6 +118,10 @@ N026 · You must exclude export credit limits, both pre-shipment and post-shipme
 
 > 1 C: "Carve out FIRST: (1) Export credit (pre & post-shipment) · (2) Inland sales bills limit" [F2]
 
+N026a · Pre-shipment credit is also called packing credit. The exporter has an order or an LC from abroad, but the ship has not left. He needs money now, to buy, to make and to pack. When the buyer's money comes, it closes this loan first. In BFM it has its own class.
+
+> 1 C: "Pre-shipment (packing) credit: against an export order or LC, before shipment · repaid from the export money"
+
 N027 · Keep one short line in your pocket for this whole chapter: exclude export and inland bills first, then sixty loan, forty cash credit.
 
 > 1 N: "Hook: Exclude export & inland bills first → 60% loan, 40% CC"
@@ -207,6 +211,10 @@ N047 · First, what exactly is Commercial Paper? It is an unsecured money market
 N048 · Second, how much must an investor put in? Commercial Paper is issued in a minimum denomination of five lakh rupees, and in multiples of five lakh rupees thereafter.
 
 > 1 C: "CP Denomination: minimum ₹5 lakh and multiples of ₹5 lakh" [F7]
+
+N048a · And who may issue it? Companies and finance companies. The old rule asked a company for a net worth of four crore. That has gone. Today only other bodies, like a co-operative society or an LLP, need a net worth, and it is one hundred crore.
+
+> 1 C: "CP issuers: companies, NBFCs, AIFIs, REITs / InvITs · other body corporate, co-operative society, LLP: net worth ≥ ₹100 crore · old ₹4 crore rule ✗"
 
 N049 · Third, what are the shortest and longest maturities allowed? Under the Commercial Paper Directions, the tenor of a Commercial Paper shall not be less than seven days and shall not be more than one year.
 

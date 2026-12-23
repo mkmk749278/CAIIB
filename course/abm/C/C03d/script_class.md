@@ -146,9 +146,9 @@ N029 · How large may such a loan be? The ceiling went from five crore to ten cr
 
 > 1 C: "CGTMSE ceiling: ₹10 crore from 1 April 2025 · before: ₹5 crore"
 
-N029a · And how much of the loss does the trust pay? Between seventy-five and ninety per cent. The smallest loans and women get the better share, so if a paper asks about a woman entrepreneur, look for ninety.
+N029a · And how much of the loss does the trust pay? Between seventy-five and ninety per cent. The usual share is seventy-five. The smallest loans, women, and SC and ST owners get more. For them one paper's answer was eighty-five; for women it is ninety now.
 
-> 1 C: "CGTMSE pays 75–90 % of the amount in default · women entrepreneurs: 90 % (recalled) · bank pays a yearly fee"
+> 1 C: "CGTMSE pays 75–90 % of the amount in default · usual 75 % · micro loans to ₹5 lakh, women, SC / ST: 85 % (asked in 2025) · women now 90 % · bank pays a yearly fee"
 
 N029b · Now a case. A small unit does not fit the trust's rules. But the business is good, and the plan to repay is sound. Should Omkar send the man away?
 

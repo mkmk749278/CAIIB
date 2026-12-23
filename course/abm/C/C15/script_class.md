@@ -275,6 +275,10 @@ N060a · Two numbers bankers like to see: a debt-to-equity ratio not above two t
 
 > 1 C: "Usual comfort: debt–equity ≤ 2 : 1 (infrastructure up to 3 : 1) · DSCR about 1.5 · bank practice, not an RBI limit"
 
+N060b · The Government can help too. There is a scheme called Production Linked Incentive, PLI. A factory that makes phones or medicines sells more than before, and gets a part of the extra sales as a reward. In a bank the same three letters mean the staff's bonus.
+
+> 1 C: "PLI = Production Linked Incentive: % of incremental sales, chosen sectors · (HR: Performance Linked Incentive)"
+
 N061 · Notice how examiners test those four pillars: break-even and sensitivity analysis belong to commercial and financial viability, not technical feasibility.
 
 > 1 B: "Exam caution: Break-even & sensitivity = commercial/financial, not technical"

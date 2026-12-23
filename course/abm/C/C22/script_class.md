@@ -142,6 +142,10 @@ N035 · How much will we lose? This is the Loss Given Default, LGD. If the bank 
 
 > 1 C: "LGD (Loss Given Default) = 100% − Recovery Rate"
 
+N035a · And nobody knows this number before. The bank may get less than it hoped, or much later. That is recovery risk. So a loan has four risks in the papers: default, spread, downgrade and recovery.
+
+> 1 C: "Transaction risk: default · spread · downgrade · recovery (how much comes back, and when)"
+
 N036 · How much will he owe? This is the Exposure at Default, EAD. Count what he has drawn, and also what he may still draw before he fails.
 
 > 1 N: "EAD (Exposure at Default) = drawn balance + expected draw on undrawn commitments"
@@ -244,6 +248,14 @@ N061 · The second is a guarantee. Someone stronger promises to pay. ECGC does i
 
 > 1 C: "2. Guarantees: third-party / ECGC / CGTMSE backstops (full ECGC & CGTMSE mechanics in C25)"
 
+N061a · A case has come on this. A company sells abroad and takes an export guarantee. What is the main purpose: more profit, more customers, less tax, or less risk?
+
+> 1 C: "Export guarantee, main purpose? profit · market share · tax · risk" · H: 4 s
+
+N061b · Less risk. If the buyer abroad does not pay, the loss is covered. And first the bank and the exporter sit together and talk to the buyer. If the guarantee agency itself must keep more money aside, the reason is the same. It wants to be ready, if many buyers fail.
+
+> 1 C: "Purpose: reduce export risk · buyer delays: bank and exporter negotiate first, then claim · stricter provisions = ready for defaults"
+
 N062 · The third is netting. If the borrower also has a deposit with us, and we have the legal right, we set it off against the loan. Only the difference is at risk.
 
 > 1 N: "3. Netting: legally enforceable set-off of loans against deposits lowers net exposure"
@@ -251,6 +263,10 @@ N062 · The third is netting. If the borrower also has a deposit with us, and we
 N063 · The fourth is to spread. Lend to different industries and places, and share the very big loans with other banks.
 
 > 1 N: "4. Diversification & Syndication: spread across sectors, geographies, and multiple lenders"
+
+N063a · For the bank's own investments it is the same. Some in Government bonds, some in company bonds, a little in shares. When one falls, another may stand. The papers call it diversification.
+
+> 1 C: "Government bonds + corporate bonds + shares: diversify the portfolio"
 
 N064 · The fifth is covenants, the borrower's written promises. Some say what he will do: insure the machine, send his accounts. Others say what he will not do without asking us: take a new loan, or sell a fixed asset.
 

@@ -138,6 +138,18 @@ N036 · When? Before any new facility. And from an existing borrower too, when h
 
 > 1 G: "Annex I trigger: fresh facilities + existing borrowers with sanctioned limits ₹5 crore and above" [F6]
 
+N036a · In CRILC there is one more number. For a current account, banks report from a balance of one crore rupees. So one crore for the current account, five crore for the loans.
+
+> 1 C: "CRILC: loans ₹5 crore and above · current account balance ₹1 crore and above"
+
+N036b · And can a borrower open a current account anywhere he likes? Up to ten crore of loans from all banks, yes. From ten crore, only with a bank that gives at least ten per cent of his loans. Any other bank may only collect money for him, and must pass it on within two working days.
+
+> 1 C: "Current / OD account: below ₹10 crore total exposure: free · ₹10 crore and above: bank with ≥ 10 % share · others: collection account, remit within 2 working days"
+
+N036c · Older papers have five crore and fifty crore here. Those were the lines of the old circular.
+
+> 1 C: "Old lines ₹5 crore, ₹50 crore (escrow) ✗ · today ₹10 crore"
+
 N037 · Second, the banks tell each other how the account is running, at least once in every quarter.
 
 > 1 N: "Para 128(2) · Annex II: Account-conduct exchange among lenders at least quarterly" [F6]

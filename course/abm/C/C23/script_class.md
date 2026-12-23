@@ -229,6 +229,10 @@ N050 · There are seven Indian ones. CRISIL, ICRA and CARE are the names you kno
 
 > 1 C: "7 Accredited Domestic ECAIs: CARE · CRISIL · India Ratings · ICRA · Brickwork (restrictions lifted Jun 2025) · Acuite · INFOMERICS" [F8]
 
+N050p · CARE was once a long name: Credit Analysis and Research Limited.
+
+> 1 C: "CARE = Credit Analysis and Research Limited (now CARE Ratings)"
+
 N050a · The other four are India Ratings, Acuite, Brickwork and Infomerics.
 
 

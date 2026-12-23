@@ -64,6 +64,14 @@ N014 · No. Only forty per cent comes from the new plant, and it must be at leas
 
 > 1 C: "G: 'Answer: At least 51% from project cash flows'"
 
+N014a · And who may get a project loan? Only companies? No. Any business, a partnership too, if the project is sound.
+
+> 1 C: "Project loan: any business entity, if viable"
+
+N014b · Is a road infrastructure because it costs more than one hundred crore? No. The cost does not decide. The Government has a list, the harmonised master list. What stands on it is infrastructure: roads, power, water, telecom.
+
+> 1 C: "Infrastructure = on the Government's Harmonised Master List · '₹100 crore construction cost' ✗"
+
 N015 · RBI divides the life of a project into three phases: design, construction and operation.
 
 > 1 C: "M: 'Three Phases: Design -> Financial Closure -> Construction -> Actual DCCO -> Operational'"

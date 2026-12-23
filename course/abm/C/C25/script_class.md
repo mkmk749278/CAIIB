@@ -200,6 +200,18 @@ N047a · Hold these two apart. If the security was ten per cent or less from the
 
 > 1 C: "Never had security: 25 % in the first year · Had it and lost it: loss asset, 100 %"
 
+N047b · There is a faster table too, accelerated provisioning. It is for companies with a director whose name stands more than once in the list of wilful defaulters. For the first six months nothing changes. After six months, fifteen becomes twenty-five, and for a loan without security, twenty-five becomes forty.
+
+> 1 C: "Accelerated, 6 months to 1 year as NPA: secured 15 → 25 % · unsecured 25 → 40 % (infrastructure 20 %)"
+
+N047c · In the second year, forty on the covered part. From the third year, one hundred on everything. Now such a loan, eighty crore, without security, seven months bad. How much?
+
+> 1 B: "Accelerated · unsecured · ₹80 crore · 7 months as NPA = ?" · H: 6 s
+
+N047d · Forty per cent of eighty, thirty-two crore. And even a good loan to such a company needs five per cent.
+
+> 1 B: "80 × 40 % = ₹32 crore · standard account of such a company: 5 %"
+
 N049 · Vaishali has four files for this closing. Take your calculator.
 
 > 1 C: "Four files · provision?"

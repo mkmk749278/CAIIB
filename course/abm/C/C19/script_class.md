@@ -124,6 +124,14 @@ N024 · He does not. Sarang Pumps keeps the shed and works in it. Only the deeds
 
 > 1 G: "Shed with the owner · deeds with the bank"
 
+N024a · Something sad can happen in between. The owner of a mortgaged house dies. Is the bank's security gone, even on a very big loan?
+
+> 1 C: "The owner of the mortgaged property dies. Security gone?" · H: 4 s
+
+N024b · No. The house goes to his heirs, but with the mortgage on it. The bank tells them, and its right stays.
+
+> 1 C: "Heirs take the property subject to the mortgage"
+
 N025 · Two things are left on the table: the list of debtors, and Mr. Mohite's policy from Life Insurance Corporation, LIC for short. You cannot touch either of them. Each one is a right to receive money, and the law calls that an actionable claim.
 
 > 1 C: "S: LIC policy bond and trade debtors ledger sheet"
@@ -259,6 +267,10 @@ N047 · Now Vaishali closes this healthy file and opens a red one. Shirala Cold 
 N048 · The bank has a mortgage on its building, registered with CERSAI. So it can use the SARFAESI Act: take the property and sell it, without waiting years for a court.
 
 > 1 C: "C: 'SARFAESI s. 13(1): Enforce security interest WITHOUT intervention of civil court or tribunal'"
+
+N048a · SARFAESI is a law of two thousand two. And not every officer may take the property. The bank names an Authorised Officer. In a public sector bank he must be a Chief Manager or higher.
+
+> 1 C: "SARFAESI Act, 2002 · Authorised Officer: Chief Manager or above (public sector bank), or equal rank named by the Board"
 
 N049 · But Omkar must first check section thirty-one. It is the list of cases where SARFAESI does not apply.
 

@@ -199,6 +199,10 @@ N046 · First, undisputed statutory arrears beyond six months signal acute cash-
 
 > 46 G: Answer — "1. Cash-flow stress (statutory arrears > 6 months) · 2. Short-term funds diverted to long-term asset"
 
+N046a · And a small firm that is not a company, a trader for example? Must his accounts be audited too? RBI wants the bank to insist on it when the loan is large. The number is in the bank's own policy, and in the papers it is working capital of twenty-five lakh and above.
+
+> 1 C: "Borrower not a company: audited accounts for working capital of ₹25 lakh and above (bank policy, asked)"
+
 ## Accounting Standards Met Inside Those Remarks
 
 N047 · Omkar closes Panchganga's file and comes back to Sarang Pumps. He still has to find out what that one matter was. The auditor's paragraph after the words except for gives a number: Accounting Standard two.

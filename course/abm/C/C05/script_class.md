@@ -459,6 +459,10 @@ N102 · Let us check the keys step by step: one thousand minus six hundred fifty
 
 > 102 N: "Core EBITDA: 1,000 − 650 − 140 = ₹210 lakh"
 
+N102a · And as a part of the sales? Two hundred ten by one thousand is twenty-one per cent. This is the EBITDA margin.
+
+> 1 B: "EBITDA margin = EBITDA ÷ net sales = 210 ÷ 1,000 = 21 %"
+
 N103 · Now subtract depreciation of fifty, interest of forty, and tax of thirty — one hundred twenty lakh in total — leaving Core PAT of ninety lakh rupees.
 
 > 103 N: "Core PAT: 210 − 50 − 40 − 30 = ₹90 lakh (Land gain ₹60L excluded)"

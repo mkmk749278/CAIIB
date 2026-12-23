@@ -288,6 +288,22 @@ N065 · Notice how cleanly that contrasts with ordinary branch discounting: at a
 
 > 1 C: "N: 'Contrast: Branch Bill Discounting = WITH recourse | TReDS = WITHOUT recourse to MSME'"
 
+N065a · What Tejal did here has an old name, factoring. A factor buys her unpaid bills. For a bill of fifty thousand rupees he usually gives about eighty per cent at once, forty thousand. When the buyer has paid, she gets the rest, minus his fee.
+
+> 1 B: "Bill 50,000 → 80 % now = 40,000 · fee say 1,000 → rest later = 9,000"
+
+N065b · He also keeps the list of her customers and collects from them. With recourse, she must pay back if the buyer fails. Without recourse, the factor loses. Can a bank do this work itself, or only through a subsidiary?
+
+> 1 C: "Factor: finance · sales ledger · collection · credit protection (without recourse)" · H: 4 s
+
+N065c · Both. In its own department, or through a subsidiary. A paper had the sentence, only departmentally, and that was the wrong one.
+
+> 1 C: "Banks: factoring departmentally ✓ or through a subsidiary ✓ · 'only departmentally' ✗"
+
+N065d · And forfaiting? Its cousin for exports. The bills are for a longer time, often for machines. The forfaiter pays the exporter and never comes back to him. So forfaiting is always without recourse.
+
+> 1 C: "Factoring: short bills, mostly home trade, with or without recourse · Forfaiting: export bills, medium to long, always without recourse"
+
 N066 · Three quick two thousand twenty-six TReDS rules round out the syllabus: first, every TReDS operator must maintain a minimum net-worth of twenty-five crore rupees on an ongoing basis, with existing operators given until thirty-first March, two thousand twenty-eight to comply.
 
 > 1 C: "N: '2026 Rule 1 (Paras 9–11): TReDS operator minimum net-worth = ₹25 crore (existing by 31 Mar 2028)'"

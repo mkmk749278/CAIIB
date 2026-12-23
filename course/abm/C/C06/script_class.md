@@ -344,6 +344,18 @@ N080 · One question to take home. All this is about last year. But the loan is 
 
 > 1 C: "HOMEWORK: 'Historical statements tell you what happened last year — how do bankers rearrange statements and test a borrower's future financial projections?'"
 
+N080a · Two small things before you go. A company pays a dividend of ten thousand rupees, and it rises by ten per cent every year. How much flows out in the first year after that, and in the second?
+
+> 1 B: "Dividend 10,000 · +10 % a year → year 1 = ? · year 2 = ?" · H: 6 s
+
+N080b · Eleven thousand, then twelve thousand one hundred. The second ten per cent is counted on eleven, not on ten. And in the cash flow statement it stands under financing.
+
+> 1 B: "10,000 × 1.10 = 11,000 · × 1.10 = 12,100 · dividend paid = financing activity"
+
+N080c · And how does a good company manage its cash? It plans the money for the coming weeks, a cash budget. It collects fast from its customers. It pays its suppliers on the due day, not before. And what lies idle, it puts to work for a short time.
+
+> 1 C: "Fund management: cash budget · collect fast · pay on the due date · invest idle money short-term"
+
 N081 · Omkar closes last year's accounts. Next time we open a sheet about the year that has not come yet.
 
 > 1 C: "END CARD: Next class — ABM C07"

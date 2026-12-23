@@ -167,6 +167,10 @@ N049 · India has four of them: CIBIL, Equifax, Experian, and CRIF High Mark.
 
 > 1 C: "TransUnion CIBIL · Equifax · Experian · CRIF High Mark"
 
+N049a · How much capital does such a bureau need? In the Act of two thousand five it is an authorised capital of thirty crore and an issued capital of twenty crore, three fourths of it paid. One recalled answer said one hundred crore for the net owned fund. That is not in the Act.
+
+> 1 C: "CIC, Act of 2005: authorised ₹30 crore · issued ₹20 crore · 75 % paid up · (one recalled answer: ₹100 crore)"
+
 N050 · Most of us say CIBIL and stop there. But a bank must be a member of all four.
 
 > 1 C: "A bank must join ALL FOUR"

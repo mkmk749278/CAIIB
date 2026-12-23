@@ -120,6 +120,14 @@ N021 · The loans fall by forty, to one hundred sixty. The provisions also fall 
 
 > 1 C: "160 − 80 = ₹80 crore · no change"
 
+N021p · And if not everything was set aside? A loan of ten crore, with six set aside. The bank writes it off. How much goes out of this year's profit?
+
+> 1 B: "Loan 10 · provision held 6 · write-off → charge to profit = ?" · H: 4 s
+
+N021q · Only the four that were missing.
+
+> 1 B: "10 − 6 = ₹4 crore"
+
 N021b · So, Sadanand. Selling his shop would finish him, and the bank would get little for a wet building. Vaishali wants to know whether his business can live again.
 > 1 C: "Sadanand: can the business live again?"
 
@@ -139,6 +147,10 @@ N021l · The same thought helps a small customer. A man loses his job and cannot
 N021m · Talk now. Offer him some months without instalments, or smaller ones, before he defaults. It protects his credit score, and the bank's money too.
 
 > 1 C: "Act before the default: deferment or smaller instalments"
+
+N021r · Some customers also have an insurance for the loan. If they die, or lose the job, it pays the instalments. It is called loan payment protection. The bank may offer it, but never force it.
+
+> 1 C: "Loan payment protection insurance: pays instalments on death, disability or job loss · optional, never forced"
 
 N021f · When does it become good again? For a small firm like his, with loans below twenty-five crore rupees, after one year of clean payment, counted from the first instalment. He must never be late by more than thirty days.
 > 1 C: "MSME below ₹25 crore: 1 year of satisfactory performance from the first payment due · never more than 30 days late"

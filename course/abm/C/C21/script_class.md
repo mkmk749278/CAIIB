@@ -202,6 +202,10 @@ N047 · Yes. Three and two make five, and the guarantees count too.
 
 > 1 G: reveal "YES — ₹3 cr (fund) + ₹2 cr (non-fund) = ₹5 cr aggregate exposure"
 
+N047a · One kind of loan is never on this list: crop loans. They are exempt from CRILC. Other farm loans are not.
+
+> 1 C: "CRILC exempt: crop loans · other agricultural loans of ₹5 crore and above are reported"
+
 N048 · Another borrower has four crore rupees in all. The bank red-flags his account on a Monday. Is it reported, and by when?
 
 > 1 C: "₹4 crore in all · red-flagged on Monday · Report? By when?" · H: 8 s
