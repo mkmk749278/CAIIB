@@ -1,6 +1,6 @@
 # D03 · "Audit Where the Risk Lives: Risk-Based Internal Audit, Concurrent Audit, and Supervisory Returns" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_D03_r1.md`), corrected by Claude; sums and rules checked · blind listening r1 asked
+- Status: **c1.1 LOCKED (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_D03_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 9 / 8 / 9 / 9, fixed
 - Syllabus: D2.1 internal audit, D2.2 reporting to RBI. Facts with opened sources: `gemini_ABM_SCRIPT_D03_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module D · May / June 2027".
 - Story: see story_D.md; case: Umiam Commercial Bank, Shillong: Bharathi, Hemanta.
@@ -40,7 +40,7 @@ N012 · Be careful with the name, the exam plays with it. Zubin does not come to
 
 > 1 C: "RBIA: assurance to the Board on risk management and controls · it does not manage the risk itself"
 
-N028 · To choose the branch he asks only two questions. The first: how much can go wrong here at all, because of the business? A big branch with foreign trade can lose more than a small one with savings accounts.
+N028 · To choose the branch he asks only two questions. The first: how much can go wrong here at all, because of the business? A big branch with foreign trade can lose more than a small one with savings accounts. RBI calls this the inherent business risk.
 
 > 1 C: "Question 1: inherent business risk (low, medium, high)"
 
@@ -222,7 +222,7 @@ N092 · Thursday is one, Friday two. Then Monday, Tuesday, Wednesday. So the nex
 
 > 1 C: "Thu 1 · Fri 2 · Mon 3 · Tue 4 · Wed 5"
 
-N040 · And RBI gives marks to the banks. In its old system the marks had a name, CAMELS. The letters stand for capital adequacy, asset quality, management, earnings, liquidity.
+N040 · And why does RBI collect all these returns? It wants to see how healthy each bank is. In its old system it gave marks, and the marks had a name, CAMELS. The letters stand for capital adequacy, asset quality, management, earnings, liquidity.
 
 > 1 C: "CAMELS: Capital adequacy, Asset quality, Management, Earnings, Liquidity, S"
 
@@ -232,7 +232,7 @@ N041 · The last letter is a trap. In the international version it means sensiti
 
 ## Shillong, Umiam Commercial Bank
 
-N095 · A phone call comes from Shillong. Hemanta is the Head of Internal Audit at Umiam Commercial Bank. His Managing Director, Bharathi, wants to save money, and she has made a list.
+N095 · Now a phone call from another bank, with five questions for you. It comes from Shillong. Hemanta is the Head of Internal Audit at Umiam Commercial Bank. His Managing Director, Bharathi, wants to save money, and she has made a list.
 
 > 1 C: "Umiam Commercial Bank, Shillong · Hemanta: Head of Internal Audit · Bharathi: Managing Director"
 
@@ -252,7 +252,7 @@ N102 · No. The Audit Committee reviews it and the Board accepts it. And the com
 
 > 1 C: "No: ACB reviews, Board accepts · quarterly meeting without the MD"
 
-N105 · Third: the concurrent auditor at the main branch is an outside firm. It has been there for three years and does good work. Bharathi wants to keep it there for one year more.
+N105 · Third: the concurrent auditor at the main branch is an outside firm. It has been there for three years and does good work. Bharathi wants to keep it there for one year more. Can she?
 
 > 1 C: "3. External firm, 3 years at the main branch · one more year there?" · H: 6 s
 
@@ -260,7 +260,7 @@ N106 · Not at this branch. But it may go to another branch, because in the bank
 
 > 1 C: "Not at that branch · another branch: yes, up to 5 years in the bank"
 
-N107 · Fourth: for another branch she knows a very cheap firm. One of its partners is a director of Umiam Bank, but he promises to stay away from this work.
+N107 · Fourth: for another branch she knows a very cheap firm. One of its partners is a director of Umiam Bank, but he promises to stay away from this work. Is that allowed?
 
 > 1 C: "4. Firm with a partner on the bank's Board · he stays away?" · H: 6 s
 

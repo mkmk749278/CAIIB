@@ -1,0 +1,150 @@
+<title>D03 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>D03 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From .cache/wtabm/course/abm/D/D03/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Warm-up + Which branch first? + Nobody may buy the auditor + The auditor who sits in the branch + RBI is waiting for the numbers + Shillong, Umiam Commercial Bank + In the car (N001–N122)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N122", "text": "Zubin travels light. One bag, one torch, and a red pen. This morning he takes Tenzin along to the branches of Teesta Bank, and Tenzin has a question before the car has even started. You check the branches, he says. Compliance checks the branches too. But who checks compliance? You had this question at home. What is your answer? Zubin laughs. I do. Compliance, the loan department, the risk department, all of them. Internal audit can look into every room of the bank. Today there are two branches. One is in the middle of the city, large, always full, and its files are in a mess. The other lies between tea gardens. Small, quiet, everything in order. In the old days both got the same visit, once a year, one after the other, like the milkman. Zubin says that is a waste of time. Where would you send your best people? To the place where the most can go wrong. This is the whole idea of Risk-Based Internal Audit, RBIA in short. Be careful with the name, the exam plays with it. Zubin does not come to manage the risk. That is the work of the risk department. He looks whether the bank manages its risks well, and tells the Board honestly. To choose the branch he asks only two questions. The first: how much can go wrong here at all, because of the business? A big branch with foreign trade can lose more than a small one with savings accounts. RBI calls this the inherent business risk. The second: how good are the locks on the doors? If nobody checks the files and the cash, the locks are bad. RBI calls it control risk. Two questions, three answers each. That gives nine boxes, with letters from A to I. You need not learn nine boxes. Look for one. Much can go wrong, and the locks are bad. It is box C, and its name is Extremely High Risk. That is our city branch. In box C Zubin does not take a sample. He checks the transactions one hundred per cent. And he comes at once. Beside it are two boxes, B and F, with Very High Risk. If things there are getting worse, they too are audited at once. And there the bank may consider testing one hundred per cent. A quiet branch can become a wild one. So the bank does this whole exercise again at least once a year. And the tea garden branch? May Zubin forget it for ten years, because it is always in order? No. The policy must set a longest time, and after that even the quietest branch gets a visit. Now you be Zubin. A branch does only small savings accounts, but its locks are very bad. Another does big loans, and its locks are also bad. In which one do you test every single transaction? In the second one. There both answers are high. The first is box I, high risk, but not extremely high. At the city branch the manager is very friendly. Tea, sweets, and a proposal. This branch made so much profit this year, he says. The bank should give the auditors a share of it. Zubin leaves the sweets on the plate. If my salary rises with your profit, how hard will I look for your mistakes? So RBI forbids it. For the same reason he may not do accounting or daily branch work. Nobody finds his own mistakes. Tenzin has a cheaper idea. Why not give the whole audit department to an outside firm? Not allowed. The bank must do its own internal audit. But suppose nobody here understands cyber security. Then it may hire an expert on contract. The expert helps, and the report still belongs to the bank's own auditors. The expert can also be somebody who has retired from the bank. For at most three years. Zubin's boss is the Head of Internal Audit. She has no deposit target and no loan target. She should stay for a long time, preferably three years at least. And whom does she report to? There are three choices: the Audit Committee of the Board, or the Managing Director, or a whole-time director. With the second and the third there is a danger. What if she finds something about the Managing Director himself, and he writes her yearly report? So he may write it, but it goes up two more steps. The Audit Committee reviews it. And the Board accepts it. And once in every quarter the Audit Committee meets her alone, without the Managing Director in the room. You know this from the compliance head. The same idea, the same quarter. Say it back in the right order. The Managing Director writes the report. Who reviews it, and who accepts it? The Audit Committee reviews, the Board accepts. On the way to the tea gardens Tenzin does some counting. If you come once a year, a clever cashier can steal for eleven months. That is why there is a second kind of auditor. He does not come after the year, he works beside the branch and looks at the business while it is still warm. It is called concurrent audit. No bank can pay for this everywhere. So it goes to the risky places. And to every Centralised Processing Centre, because there the files of many branches come together. Who can do it? The bank's own people, if they are senior and do not belong to that branch. Or an outside audit firm. Or a retired officer of the bank. But no firm that has a partner sitting on the bank's Board. Not even another partner of the same firm. With time, auditor and branch become friends, and friends look away. So there are limits. At one branch three years. In the whole bank an outside auditor gets five years. And a retired officer may do it only up to the age of seventy. What does he do when he finds something? A small mistake is corrected on the spot. A big one goes to the Head Office at once. And fraud? It goes to internal audit at the Head Office and to the Chief Vigilance Officer. The branch manager is told too. Except in one case. Which one? When the manager is part of it. The last stop is not a branch. In Siliguri a young officer sits in front of a screen and sends the bank's numbers to RBI. Such reports are called supervisory returns. It is done online. A paper by post, or a file by email, counts as not sent. Only if the portal is down may RBI ask for an email, and then you send it online again as soon as the portal works. How much time does she have? The more often a return comes, the shorter the time. For the weekly one the week ends on Friday, and by Wednesday it must be there. For the fortnightly return, seven days. For the monthly, fifteen. And for everything longer, the quarter, the half year and the year, twenty-one days. One monthly return you will meet again and again, with the name CRILC. It is the list of the large borrowers, from five crore rupees upwards. If the bank has none, it still sends a return, and writes nil. Try it. The month ends on the thirty-first of March. By which date must the CRILC return be there? And the quarterly return for the same day? The fifteenth of April, and the twenty-first of April. One more. Some returns carry audited figures. Here the clock starts when the auditor signs, and there are only five working days. The auditor signs on a Wednesday. In this office Saturday and Sunday are free. What is the last day? Thursday is one, Friday two. Then Monday, Tuesday, Wednesday. So the next Wednesday. And why does RBI collect all these returns? It wants to see how healthy each bank is. In its old system it gave marks, and the marks had a name, CAMELS. The letters stand for capital adequacy, asset quality, management, earnings, liquidity. The last letter is a trap. In the international version it means sensitivity to market risk. In RBI's own version for Indian banks it meant systems and controls. So read whether the question asks about India. Now a phone call from another bank, with five questions for you. It comes from Shillong. Hemanta is the Head of Internal Audit at Umiam Commercial Bank. His Managing Director, Bharathi, wants to save money, and she has made a list. First: she wants to give the whole internal audit to a consulting firm. One clerk of the bank will sign the reports. Is it allowed? No. Only a missing skill may be hired. The work and the reports stay with the bank's own auditors. Second: Hemanta reports to her. She says, then I write his appraisal, and the matter is closed. Is it? No. The Audit Committee reviews it and the Board accepts it. And the committee meets Hemanta every quarter without her. Third: the concurrent auditor at the main branch is an outside firm. It has been there for three years and does good work. Bharathi wants to keep it there for one year more. Can she? Not at this branch. But it may go to another branch, because in the bank as a whole it can work for five years. Fourth: for another branch she knows a very cheap firm. One of its partners is a director of Umiam Bank, but he promises to stay away from this work. Is that allowed? It does not help. The whole firm is out. And last, a sixty-eight-year-old retired officer of the bank. She would like him as concurrent auditor. Here Hemanta can finally say yes. For how long? Until he is seventy. In the car back, Tenzin closes his eyes and goes through the day. Do it with him. Which box means one hundred per cent testing? How often is the risk looked at again? And how many days for a monthly return? Box C. At least once a year. Fifteen days. For tonight, take a page and make two columns. On the left the Chief Compliance Officer, on the right the Head of Internal Audit. Who is the boss, how long do they stay, and who meets them alone? You will see how alike they are. And one question to think about. Zubin has now found everything. How much of it must the bank tell the public? It is dark when the car is back in Siliguri. Zubin puts the red pen into his bag. Tomorrow another branch will not be happy to see him, and that is a good sign."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

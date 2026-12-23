@@ -1,6 +1,6 @@
 # C30 · "Day One to Day Three Hundred Thirty: The Insolvency Process" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_C30_r1.md`), corrected by Claude; sums and rules checked · blind listening r1 asked
+- Status: **c1.1 LOCKED (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_C30_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 8.5 / 9 / 9.5 / 9, fixed
 - Syllabus: C8.6 corporate insolvency resolution process: filing, moratorium, CoC, votes, timeline, plan. Facts with opened sources: `gemini_ABM_SCRIPT_C30_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module C · May / June 2027".
 - Story: Bhima Bank, Kolhapur (illustrative), see story_C.md; case: Kayadhu Commercial Bank, Hingoli: Rupali, Umakant; Asna Oil Mills.
@@ -24,7 +24,7 @@ N003 · The law changed on twenty-sixth May twenty twenty-six, and many books st
 
 ## Before day one: who can go to the tribunal
 
-N008 · Three kinds of people can go to the NCLT, if the default is one crore rupees or more.
+N008 · Three kinds of people can go to the National Company Law Tribunal, NCLT, if the default is one crore rupees or more.
 
 > 1 C: "Default ₹1 crore or more · three kinds of applicants"
 
@@ -218,7 +218,7 @@ N065 · Let us put real dates. Suppose a case is admitted on first June twenty t
 
 > 1 C: "Admitted: 1 June 2026"
 
-N067 · We count one hundred eighty days. Twenty-nine are left in June. Then thirty-one, thirty-one, thirty and thirty-one, up to the end of October. That makes one hundred fifty-two, so we need twenty-eight more. Twenty-eighth November.
+N067 · We count one hundred eighty days. Twenty-nine are left in June. Then thirty-one in July, thirty-one in August, thirty in September, and thirty-one in October. That makes one hundred fifty-two, so we need twenty-eight more. Twenty-eighth November.
 
 > 1 C: "29 + 31 + 31 + 30 + 31 = 152 · 180 − 152 = 28 → 28 November 2026"
 
