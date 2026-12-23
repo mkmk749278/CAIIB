@@ -1,6 +1,6 @@
 # C23 · "Credit Ratings: Inside the Bank and Outside It" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_C23_r1.md`), corrected by Claude; sums and rules checked · blind listening r1 asked
+- Status: **c1.1 LOCKED (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_C23_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 9 / 8 / 9 / 9, fixed
 - Syllabus: C7.4 credit rating: internal and external, models, migration. Facts with opened sources: `gemini_ABM_SCRIPT_C23_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module C · May / June 2027".
 - Story: Bhima Bank, Kolhapur (illustrative), see story_C.md; case: Pachora Mercantile Bank, Chalisgaon: Charulata, Murlidhar; Amalner Textiles, Girish.
@@ -158,7 +158,7 @@ N037 · Think about the order. First we measure the risk, and then we decide the
 
 > 1 N: "Cause → Effect: Risk parameters → Credit Rating → Interest Rate (output)" [F6]
 
-N038a · Two more names come in papers. The first is Altman's Z-score. It uses a few ratios to warn that a manufacturing company may fail. Below one point eight one is the distress zone. Above two point nine nine is safe. Between them is the grey zone.
+N038a · Before we leave the rating sheet, two famous scoring models. One is for a company, and one is for the bank itself. The first is Altman's Z-score. It uses a few ratios to warn that a manufacturing company may fail. Below one point eight one is the distress zone. Above two point nine nine is safe. Between them is the grey zone.
 
 > 1 N: "Altman Z-score: < 1.81 Distress · 1.81–2.99 Grey · > 2.99 Safe" [F14]
 
@@ -210,7 +210,7 @@ N049 · It must be registered with SEBI, and it must also be accepted by RBI. RB
 
 > 1 N: "RBI Capital Adequacy Directions, 2025 (updated Oct 7, 2026): SEBI-registered + RBI-accredited ECAIs" [F8]
 
-N050 · There are seven Indian ones. You know the names CRISIL, ICRA and CARE; all seven are on the card.
+N050 · There are seven Indian ones. CRISIL, ICRA and CARE are the names you know.
 
 > 1 C: "7 Accredited Domestic ECAIs: CARE · CRISIL · India Ratings · ICRA · Brickwork (restrictions lifted Jun 2025) · Acuite · INFOMERICS" [F8]
 
@@ -364,7 +364,7 @@ N098 · Financial, business, management and facility. Obligor for the borrower, 
 
 N100 · Now think about this. A bank likes a customer and wants to keep his loan, but it does not want all the risk. Can it pass on only the risk, to somebody else? And who keeps the record of how you and I repaid all our old loans?
 
-> 1 H: 8 s · C: "Homework for C24: Transferring credit risk without selling the loan & credit bureau checks"
+> 1 H: 3 s · C: "Homework for C24: Transferring credit risk without selling the loan & credit bureau checks"
 
 N101 · Omkar pins the two papers together and signs his note. Next time, a bank keeps its loan but gives the risk to somebody else.
 

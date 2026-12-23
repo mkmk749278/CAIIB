@@ -18,3 +18,6 @@ Four classes read against the plans; the D rows of its Part 2 belong to the plan
 - **D08 / D05**: the branch, regional and overseas certificate days are in the coaching books, **not found in RBI's text**: say "in the model many banks follow", never "RBI says". The same for the 15-day inquiry by two of three AGMs.
 - **D14**: the added attack names (pharming, whaling, juice jacking, …); **D15**: payment frauds on DAKSH within 7 days.
 - Its Part 3 is our **trap list**: old fraud limits the classes still teach (₹50 crore red-flag line, flash report, monthly certificate, ₹10,000 cash shortage, IPC sections). RBI paragraphs are given; read each again when its lesson is written.
+
+## Rule checks at the script stage
+- **D01, D02 (23 Dec 2026)**: every rule read in RBI's Commercial Banks – Compliance Function Directions, 2026 (13645, 31 Jul 2026), paras 3–17, 19, 24, 30–36, 46, 50, 53, 55–73. Right. Dropped from the voice: 'overseen by the Department of Supervision', the finance-company three-level contrast (D12 teaches it), the past-exam rounds.
